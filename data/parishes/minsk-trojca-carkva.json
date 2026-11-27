@@ -1,0 +1,281 @@
+{
+ "id": "minsk-trojca-carkva",
+ "name": {
+  "ru": "Минск, Свято-Троицкая церковь",
+  "be": "Мінск, Свята-Траецкая царква",
+  "en": "Minsk, Holy Trinity Church"
+ },
+ "church": {
+  "ru": "Свято-Троицкая церковь, униатская · Минск",
+  "be": "Свята-Траецкая царква, уніяцкая · Мінск",
+  "en": "Holy Trinity Church, Uniate · Minsk"
+ },
+ "rite": "east",
+ "panorama": "img/minsk-trojca-carkva-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь Святой Троицы в Минске. В индексе две подлинные книги: 1749–1761 и 1761–1800 годов. Приходом управляли Якуб Пастернацкий, Василий Жураковский, Ян Котлович и другие. Прихожане — минские мещане разных юридик (митрополичьей, радзивилловской, базилианской) и крестьяне Цны Митрополичьей, Слепянки, Якубовичей, Дубовлян и Зацени.",
+  "be": "Уніяцкая царква Святой Тройцы ў Мінску. У індэксе дзве сапраўдныя кнігі: 1749–1761 і 1761–1800 гадоў. Парафіяй кіравалі Якуб Пастарнацкі, Васіль Жураковскі, Ян Катловіч і іншыя. Парафіяне — мінскія мяшчане розных юрыдык (мітрапалічай, радзівілаўскай, базыльянскай) і сяляне Цны Мітрапалічай, Слепянкі, Якубовічаў, Дубоўлянаў і Зацені.",
+  "en": "The Uniate Church of the Holy Trinity in Minsk. The index covers two original registers, 1749–1761 and 1761–1800. The parish was run by Jakub Pasternacki, Bazyli Żurakowski, Jan Kotłowicz and others. Parishioners were Minsk townspeople of several jurisdictions (the metropolitan's, the Radziwiłłs', the Basilians') and peasants of Metropolitan Cna, Slapianka, Jakubovičy, Dubaŭlany and Zaciennie."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/minsk-trojca-carkva/kreshchenija.csv",
+  "braki": "data/parishes/minsk-trojca-carkva/braki.csv",
+  "pogrebenija": "data/parishes/minsk-trojca-carkva/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/minsk-trojca-carkva-1748-1800-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/minsk-trojca-carkva-1748-1800.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/minsk-trojca-carkva/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/minsk-trojca-carkva/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/minsk-trojca-carkva/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "1775–1778 — записей почти нет",
+  "be": "1775–1778 — запісаў амаль няма",
+  "en": "almost no entries for 1775–1778"
+ },
+ "finds": [
+  {
+   "id": "MTC-F-01",
+   "kind": "fact",
+   "date": "1749–1761",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1298",
+   "tag": {
+    "ru": "Два имени каждому",
+    "be": "Два імёны кожнаму",
+    "en": "Two names for everyone"
+   },
+   "text": {
+    "ru": "При парохе Якубе Пастернацком почти все дети получали по два имени — Ежи и Роман, Агата Констанция: так записаны 340 из 429 крещений.",
+    "be": "Пры параху Якубе Пастарнацкім амаль усе дзеці атрымлівалі па два імёны — Юрый і Раман, Агата Канстанцыя: так запісаныя 340 з 429 хрышчэнняў.",
+    "en": "Under parish priest Jakub Pasternacki almost every child received two names — Jerzy and Roman, Agata Konstancja: 340 of 429 baptisms are recorded this way."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MTC-F-02",
+   "kind": "fact",
+   "date": "1749–1800",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1298, 1306",
+   "tag": {
+    "ru": "Цна Митрополичья",
+    "be": "Цна Мітрапалічая",
+    "en": "Metropolitan Cna"
+   },
+   "text": {
+    "ru": "Главная деревня прихода — Цна, владение униатской митрополии: в крещениях 191 запись «из Цны Митрополичьей», в основном семьи Нехайчиков, Товстиков и Шилков.",
+    "be": "Галоўная вёска парафіі — Цна, уладанне ўніяцкай мітраполіі: у хрышчэннях 191 запіс «з Цны Мітрапалічай», пераважна сем'і Нехайчыкаў, Таўсцікаў і Шылкаў.",
+    "en": "The parish's main village was Cna, an estate of the Uniate metropolitan see: 191 baptisms are “from Metropolitan Cna”, mostly of the Niechajczyk, Towścik and Szyłko families."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MTC-F-03",
+   "kind": "record",
+   "date": "08.04.1749",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1298, л. 45",
+   "tag": {
+    "ru": "Сёстры Троицкого братства",
+    "be": "Сёстры Траецкага брацтва",
+    "en": "The sisters of the Trinity brotherhood"
+   },
+   "text": {
+    "ru": "«С согласия всех сестёр братства Свято-Троицкого» выбраны старшие сёстры; такие выборы записаны в 1749–1752 годах, однажды старшей сестрой стала попадья Виктория Пастернацкая.",
+    "be": "«За згодай усіх сясцёр брацтва Свята-Траецкага» абраныя старэйшыя сёстры; такія выбары запісаныя ў 1749–1752 гадах, аднойчы старэйшай сястрой стала святарыха Вікторыя Пастарнацкая.",
+    "en": "“With the consent of all the sisters of the Holy Trinity brotherhood” senior sisters were elected; such elections are recorded in 1749–1752, and once the priest's wife Wiktoria Pasternacka became a senior sister."
+   },
+   "long": {
+    "ru": "На отдельном листе книги 1749–1761 годов записаны дела женского сестричества при Свято-Троицком братстве. 8 апреля 1749 года «на сессионном собрании» старшей сестрой выбрана пани Евдокия Щитникова (?) вместе с Катажиной Щиткович (?); в следующие годы — снова выборы, в том числе шляхетной пани Елены Леткусевич (?) и попадьи Виктории Пастернацкой, жены троицкого пароха. На обороте первого листа, вверх ногами, — денежная ведомость с взносами женщин «на Пасху» и заметка о том, как после смерти отца Островского доходы церкви забирал себе некий Миколай Кедыш (?). В индекс крещений и браков эти записи не входят, но они показывают, как была устроена приходская жизнь.",
+    "be": "На асобным аркушы кнігі 1749–1761 гадоў запісаныя справы жаночага сястрыцтва пры Свята-Траецкім брацтве. 8 красавіка 1749 года «на сесійным сходзе» старэйшай сястрой абрана пані Еўдакія Шчытнікава (?) разам з Кацярынай Шчыткавіч (?); у наступныя гады — зноў выбары, у тым ліку шляхетнай пані Алены Леткусевіч (?) і святарыхі Вікторыі Пастарнацкай, жонкі траецкага пароха. На адвароце першага аркуша, дагары нагамі, — грашовая ведамасць з укладамі жанчын «на Вялікдзень» і нататка пра тое, як пасля смерці айца Астроўскага даходы царквы забіраў сабе нейкі Мікалай Кедыш (?). У індэкс хрышчэнняў і шлюбаў гэтыя запісы не ўваходзяць, але яны паказваюць, як было ўладкавана парафіяльнае жыццё.",
+    "en": "A separate leaf of the 1749–1761 register records the affairs of the women's sisterhood of the Holy Trinity brotherhood. On 8 April 1749, “at a session meeting”, Pani Eudokia Szczytnikowa (?) and Katarzyna Szczytkowicz (?) were elected senior sisters; in later years there were further elections, including the noblewoman Helena Letkusiewicz (?) and Wiktoria Pasternacka, wife of the Trinity parish priest. On the back of the first leaf, upside down, is an account of women's contributions “for Easter” and a note that after the death of Father Ostrowski a certain Mikołaj Kiedysz (?) had been taking the church's income for himself. These entries are not part of the index of baptisms and marriages, but they show how parish life was organised."
+   }
+  },
+  {
+   "id": "MTC-F-04",
+   "kind": "fact",
+   "date": "1761",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1306, л. 1об",
+   "tag": {
+    "ru": "По распоряжению митрополита",
+    "be": "Па загадзе мітрапаліта",
+    "en": "By order of the metropolitan"
+   },
+   "text": {
+    "ru": "Новая книга 1761 года открывается словами о том, что метрика заведена по распоряжению митрополита Флориана Гребницкого.",
+    "be": "Новая кніга 1761 года адкрываецца словамі пра тое, што метрыка заведзена па загадзе мітрапаліта Фларыяна Грабніцкага.",
+    "en": "The new register of 1761 opens with a note that it was begun on the instructions of Metropolitan Florian Hrebnicki."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MTC-F-05",
+   "kind": "fact",
+   "date": "1775–1778",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1306, л. 54",
+   "tag": {
+    "ru": "Брошенная книга",
+    "be": "Кінутая кніга",
+    "en": "An abandoned register"
+   },
+   "text": {
+    "ru": "После сентября 1774 года священник начал страницу «Roku 177…» и бросил: за 1775–1778 годы крещений почти нет, следующий лист сразу начинается 1779 годом.",
+    "be": "Пасля верасня 1774 года святар пачаў старонку «Roku 177…» і кінуў: за 1775–1778 гады хрышчэнняў амаль няма, наступны аркуш адразу пачынаецца 1779 годам.",
+    "en": "After September 1774 the priest began a page headed “Roku 177…” and abandoned it: there are almost no baptisms for 1775–1778, and the next leaf begins straight away with 1779."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MTC-F-06",
+   "kind": "fact",
+   "date": "1763–1783",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1306, лл. 6, 8, 70об",
+   "tag": {
+    "ru": "Дети священников",
+    "be": "Дзеці святароў",
+    "en": "Priests' children"
+   },
+   "text": {
+    "ru": "Униатские священники были женаты: в книге крещены дочери пароха Василия Жураковского (1763, 1764) и администратора Яна Котловича (1783).",
+    "be": "Уніяцкія святары былі жанатыя: у кнізе ахрышчаныя дочкі пароха Васіля Жураковскага (1763, 1764) і адміністратара Яна Катловіча (1783).",
+    "en": "Uniate priests were married: the register records the baptisms of daughters of parish priest Bazyli Żurakowski (1763, 1764) and of administrator Jan Kotłowicz (1783)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MTC-F-07",
+   "kind": "record",
+   "date": "08.03.1790",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1306, л. 98",
+   "tag": {
+    "ru": "Подброшен к дому",
+    "be": "Падкінуты да дома",
+    "en": "Left at a door"
+   },
+   "text": {
+    "ru": "Крещён Василий «неизвестных родителей, ибо подброшен 26 февраля» Яну Нарушевичу; кумой была троицкая попадья. В 1769 году так же крещён подкидыш Филипп.",
+    "be": "Ахрышчаны Васіль «невядомых бацькоў, бо падкінуты 26 лютага» Яну Нарушэвічу; кумой была траецкая святарыха. У 1769 годзе гэтак жа ахрышчаны падкідыш Піліп.",
+    "en": "Bazyli was baptised, “of unknown parents, for he was abandoned on 26 February” at the house of Jan Naruszewicz; his godmother was the wife of the Trinity priest. In 1769 another foundling, Filip, was baptised in the same way."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MTC-F-08",
+   "kind": "fact",
+   "date": "1755–1759",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1298",
+   "tag": {
+    "ru": "Замковые солдаты",
+    "be": "Замкавыя салдаты",
+    "en": "Castle soldiers"
+   },
+   "text": {
+    "ru": "Дважды женихами записаны «замковые солдаты» Минска — Антоний Минковский (1755) и Станислав Стоецкий (?) (1759).",
+    "be": "Двойчы жаніхамі запісаныя «замкавыя салдаты» Мінска — Антоні Мінкоўскі (1755) і Станіслаў Стаэцкі (?) (1759).",
+    "en": "Twice the groom is recorded as a Minsk “castle soldier” — Antoni Minkowski (1755) and Stanisław Stoecki (?) (1759)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MTC-F-09",
+   "kind": "record",
+   "date": "20.02.1799",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1306",
+   "tag": {
+    "ru": "Жених из Лошицы",
+    "be": "Жаніх з Лошыцы",
+    "en": "A groom from Łošyca"
+   },
+   "text": {
+    "ru": "Мацей Зажицкий (?) из Лошицы Сенницкого прихода женился на Катажине Нехайчик (?) из Цны; свидетели тоже были из Сенницкого прихода.",
+    "be": "Мацей Зажыцкі (?) з Лошыцы Сенніцкай парафіі ажаніўся з Кацярынай Нехайчык (?) з Цны; сведкі таксама былі з Сенніцкай парафіі.",
+    "en": "Maciej Zarzycki (?) of Łošyca in Siennica parish married Katarzyna Niechajczyk (?) of Cna; the witnesses also came from Siennica parish."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MTC-F-10",
+   "kind": "fact",
+   "date": "1749–1800",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 1348 крещений и 263 брака; около 23 пар близнецов; больше всего свадеб в ноябре (46) и январе (45).",
+    "be": "У індэксе 1348 хрышчэнняў і 263 шлюбы; каля 23 пар блізнят; найбольш вяселляў у лістападзе (46) і студзені (45).",
+    "en": "The index holds 1,348 baptisms and 263 marriages; about 23 pairs of twins; most weddings took place in November (46) and January (45)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1298",
+   "years": "1749–1761",
+   "records": "крещения 429, браки 55",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-3Q1M-D?i=407&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1306",
+   "years": "1760–1800",
+   "records": "крещения 919, браки 208",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-LS17-Z?i=171&groupId=4158550&lang=ru"
+  }
+ ],
+ "alt": "Минск Мінск Mińsk Minsk Троицкая Траецкая Troycka Троицкая гора Траецкае прадмесце",
+ "sheet": "1WzYeFFa5BVe_dRgxlg-0uPFAjldY4W1WcjAhYTLjl9k"
+}

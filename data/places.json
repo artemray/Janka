@@ -596,5 +596,57 @@
   "icon": "img/koski-icon.webp",
   "page": true,
   "alt": "Коски Коскі Koski"
+ },
+ {
+  "id": "minsk-trojca-carkva",
+  "name": {
+   "ru": "Минск, Святая Троица",
+   "be": "Мінск, Святая Тройца",
+   "en": "Minsk, Holy Trinity"
+  },
+  "church": {
+   "ru": "Монастырь базилианок, униатская",
+   "be": "Манастыр базыльянак, уніяцкая",
+   "en": "Basilian convent, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.9103,
+  "lng": 27.5543,
+  "coverage": 1,
+  "years": "1748–1800",
+  "stats": {
+   "b": 1348,
+   "m": 263,
+   "d": 0
+  },
+  "icon": "img/minsk-trojca-carkva-icon.webp",
+  "page": true,
+  "alt": "Минск Мінск Mińsk Minsk Троицкая Траецкая Troycka Троицкая гора Траецкае прадмесце"
+ },
+ {
+  "id": "minsk-vaskrasienskaja",
+  "name": {
+   "ru": "Минск, Воскресенская",
+   "be": "Мінск, Уваскрасенская",
+   "en": "Minsk, Resurrection"
+  },
+  "church": {
+   "ru": "Воскресенская церковь, униатская",
+   "be": "Уваскрасенская царква, уніяцкая",
+   "en": "Church of the Resurrection, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.9068,
+  "lng": 27.5488,
+  "coverage": 1,
+  "years": "1752–1789",
+  "stats": {
+   "b": 1987,
+   "m": 395,
+   "d": 1
+  },
+  "icon": "img/minsk-vaskrasienskaja-icon.webp",
+  "page": true,
+  "alt": "Минск Мінск Mińsk Minsk Воскресенская Уваскрасенская Woskresenska Воскресение"
  }
 ]

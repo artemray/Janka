@@ -1,0 +1,350 @@
+{
+ "id": "minsk-vaskrasienskaja",
+ "name": {
+  "ru": "Минск, Воскресенская церковь",
+  "be": "Мінск, Уваскрасенская царква",
+  "en": "Minsk, Church of the Resurrection"
+ },
+ "church": {
+  "ru": "Воскресенская церковь, униатская · Минск",
+  "be": "Уваскрасенская царква, уніяцкая · Мінск",
+  "en": "Church of the Resurrection, Uniate · Minsk"
+ },
+ "rite": "east",
+ "panorama": "img/minsk-vaskrasienskaja-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь Воскресения Христова в Минске. В индексе три подлинные книги: 1752–1760, 1760–1775 и 1775–1789 годов. Приходом управляли Стефан и Ян Барановские (Ян был также инстигатором Минской консистории). Прихожане — минские мещане «из города» и «с замка», а также Сухарево, Слобода, Петровщина, Волковщина, Михалово и Крупец.",
+  "be": "Уніяцкая царква Уваскрасення Хрыстова ў Мінску. У індэксе тры сапраўдныя кнігі: 1752–1760, 1760–1775 і 1775–1789 гадоў. Парафіяй кіравалі Стэфан і Ян Бараноўскія (Ян быў таксама інстыгатарам Мінскай кансісторыі). Парафіяне — мінскія мяшчане «з горада» і «з замка», а таксама Сухарава, Слабада, Пятроўшчына, Ваўкоўшчына, Міхалова і Крупец.",
+  "en": "The Uniate Church of the Resurrection in Minsk. The index covers three original registers: 1752–1760, 1760–1775 and 1775–1789. The parish was run by Stefan and Jan Baranowski (Jan was also instigator of the Minsk consistory). Parishioners were Minsk townspeople “from the town” and “from the castle”, and people from Sucharava, Slabada, Piatroŭščyna, Vaŭkoŭščyna, Michalova and Krupiec."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/minsk-vaskrasienskaja/kreshchenija.csv",
+  "braki": "data/parishes/minsk-vaskrasienskaja/braki.csv",
+  "pogrebenija": "data/parishes/minsk-vaskrasienskaja/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/minsk-vaskrasienskaja-1752-1789-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/minsk-vaskrasienskaja-1752-1789.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/minsk-vaskrasienskaja/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/minsk-vaskrasienskaja/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/minsk-vaskrasienskaja/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "книги 1752–1789 без больших пропусков",
+  "be": "кнігі 1752–1789 без вялікіх прапускаў",
+  "en": "registers for 1752–1789 without major gaps"
+ },
+ "finds": [
+  {
+   "id": "MVS-F-01",
+   "kind": "fact",
+   "date": "1754–1787",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1300, 1305, 1310",
+   "tag": {
+    "ru": "Православные женихи и невесты",
+    "be": "Праваслаўныя жаніхі і нявесты",
+    "en": "Orthodox brides and grooms"
+   },
+   "text": {
+    "ru": "В 19 браках один из супругов был православным («дизунитом»); чаще всего он перед свадьбой «ревоковал на Унию», но с конца 1760-х встречаются браки с православными и без пометки о переходе.",
+    "be": "У 19 шлюбах адзін з мужа і жонкі быў праваслаўным («дызунітам»); часцей за ўсё ён перад вяселлем «рэвакаваў на Унію», але з канца 1760-х сустракаюцца шлюбы з праваслаўнымі і без паметкі пра пераход.",
+    "en": "In 19 marriages one spouse was Orthodox (a “disunite”); usually they “revoked to the Union” before the wedding, but from the late 1760s there are also marriages with Orthodox spouses with no note of conversion."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MVS-F-02",
+   "kind": "record",
+   "date": "10.02.1762",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1305",
+   "tag": {
+    "ru": "Казак из Чигирина",
+    "be": "Казак з Чыгірына",
+    "en": "A Cossack from Chyhyryn"
+   },
+   "text": {
+    "ru": "Жених Якуб Нетяга (?) — «казак чигиринский», который, поступив на службу к минским братьям-бонифратрам, в 1760 году перешёл из православия в унию в базилианской Свято-Духовской церкви.",
+    "be": "Жаніх Якуб Нецяга (?) — «казак чыгірынскі», які, паступіўшы на службу да мінскіх братоў-баніфратраў, у 1760 годзе перайшоў з праваслаўя ва унію ў базыльянскай Свята-Духаўскай царкве.",
+    "en": "The groom, Jakub Netiaha (?), was “a Cossack of Chyhyryn” who had entered the service of the Minsk Brothers Hospitallers and in 1760 passed from Orthodoxy to the Union in the Basilian Holy Spirit church."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MVS-F-03",
+   "kind": "fact",
+   "date": "1754–1761",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1300, л. 28; 1305",
+   "tag": {
+    "ru": "«Москали»",
+    "be": "«Маскалі»",
+    "en": "The “Muscovites”"
+   },
+   "text": {
+    "ru": "Дважды женихами записаны «москали»: Якуб Сивицкий (?) в 1754 году и Карп Иванович в 1761-м; оба перед свадьбой приняли унию.",
+    "be": "Двойчы жаніхамі запісаныя «маскалі»: Якуб Сівіцкі (?) у 1754 годзе і Карп Іванавіч у 1761-м; абодва перад вяселлем прынялі унію.",
+    "en": "Twice the groom is recorded as a “Muscovite”: Jakub Siwicki (?) in 1754 and Karp Iwanowicz in 1761; both accepted the Union before the wedding."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MVS-F-04",
+   "kind": "fact",
+   "date": "1753–1772",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1300, лл. 6, 15, 23об; 1305, лл. 26об, 44об, 58",
+   "tag": {
+    "ru": "Дети пароха",
+    "be": "Дзеці пароха",
+    "en": "The priest's children"
+   },
+   "text": {
+    "ru": "В книгах крещены дети двух воскресенских парохов Барановских: Стефана и Зофии из Зелинских (1753, 1756, 1758) и Яна и Марианны из Марцинковских (1767, 1769, 1772).",
+    "be": "У кнігах ахрышчаныя дзеці двух уваскрасенскіх парахаў Бараноўскіх: Стэфана і Зофіі з Зялінскіх (1753, 1756, 1758) і Яна і Марыяны з Марцінкоўскіх (1767, 1769, 1772).",
+    "en": "The registers record the baptisms of children of two Baranowski parish priests of the Resurrection church: Stefan and Zofia née Zielińska (1753, 1756, 1758) and Jan and Marianna née Marcinkowska (1767, 1769, 1772)."
+   },
+   "long": {
+    "ru": "Униатское духовенство было семейным, и это хорошо видно по Воскресенской церкви. 15 августа 1753 года крещён Флориан Людвик, сын «вельможного отца Стефана и Зофии из Зелинских Барановских»; в 1756 году — дочь Елена, в 1758-м — Теодора Барбара, у которой при миропомазании восприемником был староста и хорунжий петигорский Бернард Оборский (?). Следующий парох, Ян Барановский, «инстигатор Минской консистории», крестил здесь своих детей: Тимофея Юзефа (1767), Барбару Анну (1769) и Антонину Францишку (1772). Кумом у первых двух был шляхтич Анджей Петрович из Сухарева.",
+    "be": "Уніяцкае духавенства было сямейным, і гэта добра відаць па Ўваскрасенскай царкве. 15 жніўня 1753 года ахрышчаны Фларыян Людвік, сын «вяльможнага айца Стэфана і Зофіі з Зялінскіх Бараноўскіх»; у 1756 годзе — дачка Алена, у 1758-м — Тэадора Барбара, у якой пры міраназанні хросным быў стараста і харунжы пяцігорскі Бернард Аборскі (?). Наступны парах, Ян Бараноўскі, «інстыгатар Мінскай кансісторыі», хрысціў тут сваіх дзяцей: Цімафея Юзафа (1767), Барбару Ганну (1769) і Антаніну Францішку (1772). Кумам у першых двух быў шляхціц Анджэй Пятровіч з Сухарава.",
+    "en": "The Uniate clergy had families, and the Resurrection church shows it clearly. On 15 August 1753 Florian Ludwik was baptised, son of “the venerable Father Stefan and Zofia née Zielińska Baranowski”; in 1756 a daughter Helena, and in 1758 Teodora Barbara, whose sponsor at chrismation was Bernard Oborski (?), starost and standard-bearer of the Petyhorcy. The next parish priest, Jan Baranowski, “instigator of the Minsk consistory”, baptised his own children here: Tymoteusz Józef (1767), Barbara Anna (1769) and Antonina Franciszka (1772). Godfather to the first two was the nobleman Andrzej Piotrowicz of Sucharava."
+   }
+  },
+  {
+   "id": "MVS-F-05",
+   "kind": "record",
+   "date": "01.11.1756",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1300, л. 30",
+   "tag": {
+    "ru": "Погребён в церкви",
+    "be": "Пахаваны ў царкве",
+    "en": "Buried inside the church"
+   },
+   "text": {
+    "ru": "Единственное погребение в книгах — Константин Филипович, минский радца: его тело положено в самой Воскресенской церкви, «слева от входа, у стены».",
+    "be": "Адзінае пахаванне ў кнігах — Канстанцін Філіповіч, мінскі радца: яго цела пакладзена ў самой Уваскрасенскай царкве, «злева ад уваходу, каля сцяны».",
+    "en": "The only burial in the registers is that of Konstanty Filipowicz, a Minsk town councillor: his body was laid in the Resurrection church itself, “on the left as you enter, by the wall”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MVS-F-06",
+   "kind": "fact",
+   "date": "1756–1781",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1300, лл. 13об, 23; 1310, л. 42",
+   "tag": {
+    "ru": "Найдёныши",
+    "be": "Знойдзеныя",
+    "en": "Foundlings"
+   },
+   "text": {
+    "ru": "Крещены дети, найденные на улице в Минске (1756), под домом Марцина Лобковского (1758) и на Татарской улице — эту девочку подбросили «с запиской с именами отца и матери» (1781).",
+    "be": "Ахрышчаныя дзеці, знойдзеныя на вуліцы ў Мінску (1756), пад домам Марціна Лабкоўскага (1758) і на Татарскай вуліцы — гэтую дзяўчынку падкінулі «з запіскай з імёнамі бацькі і маці» (1781).",
+    "en": "Children were baptised who had been found in a Minsk street (1756), under the house of Marcin Łobkowski (1758) and in Tatarskaja street — that girl was left “with a note giving the names of her father and mother” (1781)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MVS-F-07",
+   "kind": "fact",
+   "date": "1764–1781",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1305, лл. 13, 41об, 43об, 69; 1310, л. 44об",
+   "tag": {
+    "ru": "Русские солдаты в кумовьях",
+    "be": "Рускія салдаты ў кумах",
+    "en": "Russian soldiers as godparents"
+   },
+   "text": {
+    "ru": "В 1764–1781 годах кумами минских детей не раз становились военные российской армии: офицер, подпоручик, «москаль из артиллерии», вахмистры.",
+    "be": "У 1764–1781 гадах кумамі мінскіх дзяцей не раз станавіліся вайскоўцы расійскай арміі: афіцэр, падпаручнік, «маскаль з артылерыі», вахмістры.",
+    "en": "In 1764–1781 soldiers of the Russian army repeatedly stood godparent to Minsk children: an officer, a second lieutenant, “a Muscovite of the artillery”, sergeant-majors."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MVS-F-08",
+   "kind": "record",
+   "date": "13.01.1782",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1310, л. 46об",
+   "tag": {
+    "ru": "Присоединение на смертном одре",
+    "be": "Далучэнне на смяротным ложы",
+    "en": "Received on her deathbed"
+   },
+   "text": {
+    "ru": "Взрослая Евфросиния Шпиркевич (?) была присоединена «из религии дизунитов» к униатской церкви — исповедана, причащена и сразу соборована.",
+    "be": "Дарослая Еўфрасіння Шпіркевіч (?) была далучаная «з рэлігіі дызунітаў» да ўніяцкай царквы — выспавядана, прычашчана і адразу асобавана.",
+    "en": "An adult woman, Eufrozyna Szpirkiewicz (?), was received “from the religion of the disunites” into the Uniate Church — she made her confession, received communion and was immediately given the last rites."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MVS-F-09",
+   "kind": "record",
+   "date": "17.01.1787",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1310, лл. 48–49",
+   "tag": {
+    "ru": "Жених из-за кордона",
+    "be": "Жаніх з-за кардону",
+    "en": "A groom from beyond the border"
+   },
+   "text": {
+    "ru": "Свидетели под присягой подтвердили, что жених Григорий Грыдзевский (?), «прибывший из-за кордона» и несколько лет служивший в Минске, свободен для брака — после 1772 года граница с Россией проходила совсем рядом.",
+    "be": "Сведкі пад прысягай пацвердзілі, што жаніх Рыгор Грыдзеўскі (?), «які прыбыў з-за кардону» і некалькі гадоў служыў у Мінску, вольны для шлюбу — пасля 1772 года мяжа з Расіяй праходзіла зусім побач.",
+    "en": "Witnesses confirmed under oath that the groom, Grzegorz Hrydzewski (?), “who came from beyond the border” and had served in Minsk for some years, was free to marry — after 1772 the Russian border ran very close by."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MVS-F-10",
+   "kind": "fact",
+   "date": "1752–1785",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1300, л. 23; 1305, л. 11об; 1310",
+   "tag": {
+    "ru": "Петровичи из Сухарева",
+    "be": "Пятровічы з Сухарава",
+    "en": "The Piotrowiczs of Sucharava"
+   },
+   "text": {
+    "ru": "Шляхтич Анджей Петрович из Сухарева встречается в 21 записи за 1752–1784 годы — как отец (Мария, 1758; Юзеф, 1764) и как постоянный кум; позже кумом часто бывает Казимир Петрович, скарбник.",
+    "be": "Шляхціц Анджэй Пятровіч з Сухарава сустракаецца ў 21 запісе за 1752–1784 гады — як бацька (Марыя, 1758; Юзаф, 1764) і як пастаянны кум; пазней кумам часта бывае Казімір Пятровіч, скарбнік.",
+    "en": "The nobleman Andrzej Piotrowicz of Sucharava appears in 21 entries between 1752 and 1784 — as a father (Marya, 1758; Józef, 1764) and as a regular godfather; later Kazimierz Piotrowicz, a treasurer (skarbnik), is often godfather."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MVS-F-11",
+   "kind": "fact",
+   "date": "1753–1788",
+   "source": "О файле",
+   "tag": {
+    "ru": "Соседи из Сенницкого прихода",
+    "be": "Суседзі з Сенніцкай парафіі",
+    "en": "Neighbours from Siennica parish"
+   },
+   "text": {
+    "ru": "Сюда венчаться и крестить детей приходили крестьяне соседних сельских приходов — Сенницкого (Скориничи, Курасовщина, Лошица), Хатовского, Прилуцкого.",
+    "be": "Сюды вянчацца і хрысціць дзяцей прыходзілі сяляне суседніх сельскіх парафій — Сенніцкай (Скарынічы, Курасоўшчына, Лошыца), Хатаўскай, Прылуцкай.",
+    "en": "Peasants from neighbouring rural parishes — Siennica (Skaryničy, Kurasoŭščyna, Łošyca), Chatava and Pryluki — came here to marry and baptise their children."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MVS-F-12",
+   "kind": "fact",
+   "date": "1789",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1310, л. 109об",
+   "tag": {
+    "ru": "«Ищи в новой метрике»",
+    "be": "«Шукай у новай метрыцы»",
+    "en": "“Look in the new register”"
+   },
+   "text": {
+    "ru": "Вторая книга заканчивается 11 января 1789 года записью: «Здесь конец метрики крещений. Ищи в новой метрике с 1 января 1789».",
+    "be": "Другая кніга заканчваецца 11 студзеня 1789 года запісам: «Тут канец метрыкі хрышчэнняў. Шукай у новай метрыцы з 1 студзеня 1789».",
+    "en": "The second register ends on 11 January 1789 with the note: “Here ends the register of baptisms. Look in the new register from 1 January 1789”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MVS-F-13",
+   "kind": "fact",
+   "date": "1752–1789",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 1987 крещений, 395 браков и одно погребение; 46 детей без названного отца, около 25 пар близнецов; больше всего свадеб в январе (86).",
+    "be": "У індэксе 1987 хрышчэнняў, 395 шлюбаў і адно пахаванне; 46 дзяцей без названага бацькі, каля 25 пар блізнят; найбольш вяселляў у студзені (86).",
+    "en": "The index holds 1,987 baptisms, 395 marriages and one burial; 46 children with no father named and about 25 pairs of twins; most weddings took place in January (86)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1300",
+   "years": "1752–1760",
+   "records": "крещения 393, браки 70, погребения 1",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-37QM-Q?i=699&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1305",
+   "years": "1760–1775",
+   "records": "крещения 697, браки 146",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-LSYT-R?i=58&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1310",
+   "years": "1775–1789",
+   "records": "крещения 897, браки 179",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-6Q16-7?i=299&lang=ru"
+  }
+ ],
+ "alt": "Минск Мінск Mińsk Minsk Воскресенская Уваскрасенская Woskresenska Воскресение",
+ "sheet": "169Ne1EKnFxDnGyCbnK_hBQcSqYP534dJRycx8zrar6s"
+}
