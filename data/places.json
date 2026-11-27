@@ -50,5 +50,31 @@
   "icon": "img/piacieuscyna-icon.webp",
   "page": true,
   "alt": "Пятевщина Пяцеўшчына Piatewszczyzna Pyatevshchina Пяцовщизна"
+ },
+ {
+  "id": "pryluki",
+  "name": {
+   "ru": "Прилуки",
+   "be": "Прылукі",
+   "en": "Pryłuki"
+  },
+  "church": {
+   "ru": "Свято-Духовская церковь, униатская",
+   "be": "Царква Святога Духа, уніяцкая",
+   "en": "Church of the Holy Spirit, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.7861,
+  "lng": 27.4407,
+  "coverage": 1,
+  "years": "1797–1834",
+  "stats": {
+   "b": 1024,
+   "m": 238,
+   "d": 595
+  },
+  "icon": "img/pryluki-icon.webp",
+  "page": true,
+  "alt": "Прилуки Прылукі Przyłuki Pryłuki Priluki"
  }
 ]
