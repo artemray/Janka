@@ -1,0 +1,344 @@
+{
+ "id": "minsk-sviaty-duch",
+ "name": {
+  "ru": "Минск, Свято-Духовская церковь",
+  "be": "Мінск, Свята-Духаўская царква",
+  "en": "Minsk, Holy Spirit Church"
+ },
+ "church": {
+  "ru": "Свято-Духовская церковь при базилианском монастыре, униатская · Минск",
+  "be": "Свята-Духаўская царква пры базыльянскім манастыры, уніяцкая · Мінск",
+  "en": "Holy Spirit Church of the Basilian monastery, Uniate · Minsk"
+ },
+ "rite": "east",
+ "panorama": "img/minsk-sviaty-duch-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь Святого Духа при базилианском монастыре в Минске. В индексе две подлинные книги: 1726–1757 и 1752–1795 годов, записи в них вели монахи-базилиане. Прихожане — минские мещане (улицы Боровая, Францисканская, Татарская, юрисдикция базилиан), Слободка, Ляховка, Малявка, Грабелька, Петровщина и Рыловщина.",
+  "be": "Уніяцкая царква Святога Духа пры базыльянскім манастыры ў Мінску. У індэксе дзве сапраўдныя кнігі: 1726–1757 і 1752–1795 гадоў, запісы ў іх вялі манахі-базыльяне. Парафіяне — мінскія мяшчане (вуліцы Баравая, Францысканская, Татарская, юрысдыкцыя базыльян), Слабодка, Ляхаўка, Малявка, Грабелька, Пятроўшчына і Рылоўшчына.",
+  "en": "The Uniate Church of the Holy Spirit at the Basilian monastery in Minsk. The index covers two original registers, 1726–1757 and 1752–1795, kept by Basilian monks. Parishioners were Minsk townspeople (Baravaja, Franciskanskaja and Tatarskaja streets, the Basilian jurisdiction), and people from Slabodka, Lachaŭka, Malaŭka, Hrabielka, Piatroŭščyna and Ryłoŭščyna."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/minsk-sviaty-duch/kreshchenija.csv",
+  "braki": "data/parishes/minsk-sviaty-duch/braki.csv",
+  "pogrebenija": "data/parishes/minsk-sviaty-duch/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/minsk-sviaty-duch-1726-1795-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/minsk-sviaty-duch-1726-1795.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/minsk-sviaty-duch/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/minsk-sviaty-duch/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/minsk-sviaty-duch/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "книги 1726–1776, позже единичные записи",
+  "be": "кнігі 1726–1776, пазней адзінкавыя запісы",
+  "en": "registers for 1726–1776, isolated entries later"
+ },
+ "finds": [
+  {
+   "id": "MSD-F-01",
+   "kind": "fact",
+   "date": "10.09.1726",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1293, л. 1",
+   "tag": {
+    "ru": "Самая ранняя минская книга",
+    "be": "Самая ранняя мінская кніга",
+    "en": "The earliest Minsk register"
+   },
+   "text": {
+    "ru": "Книга Свято-Духовской церкви начинается в сентябре 1726 года — это самые ранние метрики Минска в индексе; первые листы повреждены.",
+    "be": "Кніга Свята-Духаўскай царквы пачынаецца ў верасні 1726 года — гэта самыя раннія метрыкі Мінска ў індэксе; першыя аркушы пашкоджаныя.",
+    "en": "The Holy Spirit church register begins in September 1726 — the earliest Minsk records in the index; its first leaves are damaged."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MSD-F-02",
+   "kind": "fact",
+   "date": "1726–1795",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1293, 1301",
+   "tag": {
+    "ru": "Церковь базилиан",
+    "be": "Царква базыльян",
+    "en": "The Basilian church"
+   },
+   "text": {
+    "ru": "Церковь при базилианском монастыре: записи вели монахи-иеромонахи, чаще всего «закристиан минский», а не приходской священник.",
+    "be": "Царква пры базыльянскім манастыры: запісы вялі манахі-іераманахі, часцей за ўсё «закрыстыян мінскі», а не парафіяльны святар.",
+    "en": "The church belonged to the Basilian monastery: entries were made by hieromonks, most often the “sacristan of Minsk”, rather than by a parish priest."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MSD-F-03",
+   "kind": "record",
+   "date": "22.11.1733",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1293, л. 53",
+   "tag": {
+    "ru": "Около ста лет",
+    "be": "Каля ста гадоў",
+    "en": "About a hundred years"
+   },
+   "text": {
+    "ru": "Пан Захарий Станислав Бельский, сын Иеронима, умер «около ста лет» и был похоронен в базилианской церкви «с позволения Римского костёла».",
+    "be": "Пан Захарыя Станіслаў Бельскі, сын Іераніма, памёр «каля ста гадоў» і быў пахаваны ў базыльянскай царкве «з дазволу Рымскага касцёла».",
+    "en": "Pan Zachariasz Stanisław Bielski, son of Hieronim, died “about a hundred years old” and was buried in the Basilian church “with the permission of the Roman Church”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MSD-F-04",
+   "kind": "fact",
+   "date": "1733–1751",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1293, лл. 9об, 38, 53, 54, 61об, 106об",
+   "tag": {
+    "ru": "Шляхта в церкви",
+    "be": "Шляхта ў царкве",
+    "en": "Gentry buried in the church"
+   },
+   "text": {
+    "ru": "Все семь погребений книги — шляхта, похороненная в базилианской церкви «с позволения Римского костёла», то есть католики латинского обряда; среди них Ежи Смогоржевский, хорунжий цесарских войск (1751).",
+    "be": "Усе сем пахаванняў кнігі — шляхта, пахаваная ў базыльянскай царкве «з дазволу Рымскага касцёла», гэта значыць католікі лацінскага абраду; сярод іх Юрый Смагаржэўскі, харунжы цэсарскіх войскаў (1751).",
+    "en": "All seven burials in the register are of gentry buried in the Basilian church “with the permission of the Roman Church”, that is, Latin-rite Catholics; among them Jerzy Smogorzewski, a standard-bearer of the Imperial army (1751)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MSD-F-05",
+   "kind": "record",
+   "date": "08.02.1731",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1293, л. 68",
+   "tag": {
+    "ru": "Старший и младший",
+    "be": "Старэйшы і малодшы",
+    "en": "The elder and the younger"
+   },
+   "text": {
+    "ru": "У минских мещан Дмитрия и Евдокии Лазневичей родились близнецы; священник отметил, что «Василий старший, а Григорий младший».",
+    "be": "У мінскіх мяшчан Дзмітрыя і Еўдакіі Лазневічаў нарадзіліся блізняты; святар адзначыў, што «Васіль старэйшы, а Рыгор малодшы».",
+    "en": "Dymitr and Eudokia Łazniewicz, townspeople of Minsk, had twins; the priest noted that “Bazyli is the elder and Grzegorz the younger”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MSD-F-06",
+   "kind": "fact",
+   "date": "1742–1773",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1293, лл. 45, 105; 1301, л. 91",
+   "tag": {
+    "ru": "Подкидыши",
+    "be": "Падкідышы",
+    "en": "Foundlings"
+   },
+   "text": {
+    "ru": "В книгах крещены дети «от родителей неизвестных» (1742, 1749) и мальчик Григорий, который был «подброшен» (1773); у него кумом был мастер скорняжного цеха.",
+    "be": "У кнігах ахрышчаны дзеці «ад бацькоў невядомых» (1742, 1749) і хлопчык Рыгор, якога «падкінулі» (1773); у яго кумам быў майстар кушнерскага цэху.",
+    "en": "The registers record baptisms of children “of unknown parents” (1742, 1749) and of a boy, Grzegorz, who had been “abandoned” (1773); his godfather was a master of the furriers' guild."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MSD-F-07",
+   "kind": "record",
+   "date": "04.02.1742",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1293, л. 79об",
+   "tag": {
+    "ru": "Переход перед свадьбой",
+    "be": "Пераход перад вяселлем",
+    "en": "A change of faith before the wedding"
+   },
+   "text": {
+    "ru": "Перед венчанием жених Гелиаш Некисты (?) отрёкся от «схизматических заблуждений» и из православного стал униатом.",
+    "be": "Перад вянчаннем жаніх Геліяш Некісты (?) адрокся ад «схізматычных памылак» і з праваслаўнага стаў уніятам.",
+    "en": "Before the wedding the groom, Heliasz Nekisty (?), renounced his “schismatic errors” and passed from Orthodoxy to the Uniate Church."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MSD-F-08",
+   "kind": "fact",
+   "date": "1754",
+   "source": "О файле; НИАБ, ф. 136, оп. 13, д. 1293, лл. 116–118об",
+   "tag": {
+    "ru": "Браки не записывали",
+    "be": "Шлюбы не запісвалі",
+    "en": "Marriages went unrecorded"
+   },
+   "text": {
+    "ru": "За 30 лет в книге всего 38 браков: визитатор 1754 года отметил, что прежде браки здесь не записывались.",
+    "be": "За 30 гадоў у кнізе ўсяго 38 шлюбаў: візітатар 1754 года адзначыў, што раней шлюбы тут не запісваліся.",
+    "en": "The register holds only 38 marriages over 30 years: the visitor of 1754 noted that marriages had not been recorded here before."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MSD-F-09",
+   "kind": "record",
+   "date": "28.09.1766",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1301, л. 62",
+   "tag": {
+    "ru": "Итальянский часовщик",
+    "be": "Італьянскі гадзіннікавы майстар",
+    "en": "An Italian clockmaker"
+   },
+   "text": {
+    "ru": "Крещена Кристина, дочь Юзефа Гранелло (?), «итальянца-часовщика», и его жены Катажины.",
+    "be": "Ахрышчана Крысціна, дачка Юзафа Гранела (?), «італьянца-гадзіннікавага майстра», і яго жонкі Кацярыны.",
+    "en": "Krystyna was baptised, daughter of Józef Granello (?), “an Italian clockmaker”, and his wife Katarzyna."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MSD-F-10",
+   "kind": "record",
+   "date": "30.10.1769",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1301, л. 72об",
+   "tag": {
+    "ru": "Русские офицеры в кумовьях",
+    "be": "Рускія афіцэры ў кумах",
+    "en": "Russian officers as godparents"
+   },
+   "text": {
+    "ru": "У сына Кристиана и Марианны Добровских (?) кумовьями были капитан российского войска Иван Энгиллер и штаб-лекарь того же войска; в 1768 году кумом незаконнорождённой Елены был русский солдат Фёдор Кондратов.",
+    "be": "У сына Крыстыяна і Марыяны Дабраўскіх (?) кумамі былі капітан расійскага войска Іван Энгілер і штаб-лекар таго ж войска; у 1768 годзе кумам пазашлюбнай Алены быў рускі салдат Фёдар Кандратаў.",
+    "en": "The son of Krystian and Marianna Dobrowski (?) had as godparents Ivan Engiller, a captain of the Russian army, and the same army's staff physician; in 1768 the godfather of the illegitimate Helena was a Russian soldier, Fiodor Kondratow."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MSD-F-11",
+   "kind": "fact",
+   "date": "1756–1773",
+   "source": "О файле; НИАБ, ф. 136, оп. 13, д. 1301",
+   "tag": {
+    "ru": "Подданные из Лошицы",
+    "be": "Падданыя з Лошыцы",
+    "en": "Subjects from Łošyca"
+   },
+   "text": {
+    "ru": "В книгу то и дело попадают крестьяне Лошицы — имения минских базилианок, хотя деревня относилась к другому приходу.",
+    "be": "У кнігу раз-пораз трапляюць сяляне Лошыцы — маёнтка мінскіх базыльянак, хоць вёска належала да іншай парафіі.",
+    "en": "Peasants of Łošyca, an estate of the Minsk Basilian nuns, appear in the register again and again, although the village belonged to another parish."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MSD-F-12",
+   "kind": "fact",
+   "date": "1770-е",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1301",
+   "tag": {
+    "ru": "Дети латинского обряда",
+    "be": "Дзеці лацінскага абраду",
+    "en": "Children of the Latin rite"
+   },
+   "text": {
+    "ru": "С 1770-х годов базилиане всё чаще крестят детей католиков латинского обряда: в книге 1752–1795 годов их 19.",
+    "be": "З 1770-х гадоў базыльяне ўсё часцей хрысцяць дзяцей католікаў лацінскага абраду: у кнізе 1752–1795 гадоў іх 19.",
+    "en": "From the 1770s the Basilians increasingly baptised children of Latin-rite Catholics: the 1752–1795 register has 19 of them."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MSD-F-13",
+   "kind": "fact",
+   "date": "1726–1795",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 1455 крещений, 102 брака и 7 погребений; около 18 пар близнецов и 24 ребёнка без названного отца.",
+    "be": "У індэксе 1455 хрышчэнняў, 102 шлюбы і 7 пахаванняў; каля 18 пар блізнят і 24 дзіцяці без названага бацькі.",
+    "en": "The index holds 1,455 baptisms, 102 marriages and 7 burials; about 18 pairs of twins and 24 children with no father named."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1293",
+   "years": "1726–1757",
+   "records": "крещения 674, браки 38, погребения 7",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-49F6-L?i=990&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1301",
+   "years": "1752–1795",
+   "records": "крещения 781, браки 64",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-379D-F?i=748&groupId=4158550&lang=ru"
+  }
+ ],
+ "alt": "Минск Мінск Mińsk Minsk Свято-Духовская Свята-Духаўская Świętoduska базилиане",
+ "sheet": "1QKUYZNHRuK7Niyv3ZFpRAEIz4wMpuRZzfZmQRSbmtg8"
+}

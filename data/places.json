@@ -246,8 +246,8 @@
    "en": "Church of the Protection of the Theotokos, Uniate"
   },
   "rite": "east",
-  "lat": null,
-  "lng": null,
+  "lat": 53.802495,
+  "lng": 27.157824,
   "coverage": 1,
   "years": "1773–1834",
   "stats": {
@@ -324,8 +324,8 @@
    "en": "St John the Baptist, Uniate"
   },
   "rite": "east",
-  "lat": null,
-  "lng": null,
+  "lat": 53.798168,
+  "lng": 27.288336,
   "coverage": 1,
   "years": "1766–1835",
   "stats": {
@@ -350,8 +350,8 @@
    "en": "Nativity of the Theotokos, Uniate"
   },
   "rite": "east",
-  "lat": null,
-  "lng": null,
+  "lat": 53.889521,
+  "lng": 27.262415,
   "coverage": 1,
   "years": "1797–1834",
   "stats": {
@@ -376,8 +376,8 @@
    "en": "Church of the Nativity of the Theotokos, Uniate"
   },
   "rite": "east",
-  "lat": null,
-  "lng": null,
+  "lat": 53.719826,
+  "lng": 27.378981,
   "coverage": 1,
   "years": "1749–1834",
   "stats": {
@@ -442,32 +442,6 @@
   "alt": "Крысово Крысава Krysów Krysava Krysovo"
  },
  {
-  "id": "koski",
-  "name": {
-   "ru": "Коски",
-   "be": "Коскі",
-   "en": "Koski"
-  },
-  "church": {
-   "ru": "Аннинская церковь, православная",
-   "be": "Ганнінская царква, праваслаўная",
-   "en": "St Anne's church, Orthodox"
-  },
-  "rite": "east",
-  "lat": null,
-  "lng": null,
-  "coverage": 1,
-  "years": "1895–1899",
-  "stats": {
-   "b": 615,
-   "m": 61,
-   "d": 0
-  },
-  "icon": null,
-  "page": true,
-  "alt": "Коски Коскі Koski"
- },
- {
   "id": "hatava",
   "name": {
    "ru": "Гатово",
@@ -506,8 +480,8 @@
    "en": "Daniłavičy chapel, Uniate (filial)"
   },
   "rite": "east",
-  "lat": null,
-  "lng": null,
+  "lat": 53.616781,
+  "lng": 27.374969,
   "coverage": 1,
   "years": "1742–1789",
   "stats": {
@@ -558,8 +532,8 @@
    "en": "Church of St Nicholas, Uniate"
   },
   "rite": "east",
-  "lat": null,
-  "lng": null,
+  "lat": 53.830581,
+  "lng": 27.33717,
   "coverage": 1,
   "years": "1776–1925",
   "stats": {
@@ -570,5 +544,57 @@
   "icon": "img/haradzisca-icon.webp",
   "page": true,
   "alt": "Городище Гарадзішча Horodyszcze Haradzišča Gorodishche"
+ },
+ {
+  "id": "minsk-sviaty-duch",
+  "name": {
+   "ru": "Минск, Святой Дух",
+   "be": "Мінск, Святы Дух",
+   "en": "Minsk, Holy Spirit"
+  },
+  "church": {
+   "ru": "Базилианский монастырь, униатская",
+   "be": "Базыльянскі манастыр, уніяцкая",
+   "en": "Basilian monastery, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.9039,
+  "lng": 27.5545,
+  "coverage": 1,
+  "years": "1726–1795",
+  "stats": {
+   "b": 1455,
+   "m": 102,
+   "d": 7
+  },
+  "icon": "img/minsk-sviaty-duch-icon.webp",
+  "page": true,
+  "alt": "Минск Мінск Mińsk Minsk Свято-Духовская Свята-Духаўская Świętoduska базилиане"
+ },
+ {
+  "id": "koski",
+  "name": {
+   "ru": "Коски",
+   "be": "Коскі",
+   "en": "Koski"
+  },
+  "church": {
+   "ru": "Аннинская церковь, православная",
+   "be": "Ганнінская царква, праваслаўная",
+   "en": "St Anne's church, Orthodox"
+  },
+  "rite": "east",
+  "lat": 53.668176,
+  "lng": 27.245303,
+  "coverage": 1,
+  "years": "1895–1899",
+  "stats": {
+   "b": 615,
+   "m": 61,
+   "d": 0
+  },
+  "icon": "img/koski-icon.webp",
+  "page": true,
+  "alt": "Коски Коскі Koski"
  }
 ]
