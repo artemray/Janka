@@ -90,7 +90,7 @@
   drawMarkers();
   if (places.length) {
     const bounds = L.latLngBounds(places.map((p) => [p.lat, p.lng]));
-    map.fitBounds(bounds.pad(0.6), { maxZoom: 12 });
+    map.fitBounds(bounds.pad(1.2), { maxZoom: 13 });
     const start = places[0];
     select(start.id).then(() => {
       const data = parishCache[start.id];

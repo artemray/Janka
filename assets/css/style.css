@@ -43,7 +43,8 @@ img { max-width: 100%; }
 /* map block */
 .mapbox { display: flex; flex-wrap: wrap; border-radius: 12px; overflow: hidden; background: var(--paper); box-shadow: 0 1px 0 var(--line), 0 12px 32px rgba(43,39,35,.10); }
 #map { flex: 999 1 560px; height: 454px; background: #EDF0E6; }
-.card { flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px; padding: 18px 20px; border-left: 1px solid var(--line2); }
+.card { flex: 1 1 320px; height: 454px; overflow: hidden; display: flex; flex-direction: column; gap: 12px; padding: 18px 20px; border-left: 1px solid var(--line2); }
+@media (max-width: 900px) { .card { height: auto; } }
 .card h2 { margin: 0; font: 700 26px/1.15 var(--serif); hyphens: auto; }
 .card .church { display: block; margin-top: 2px; font-size: 14px; color: var(--muted); }
 .status { display: flex; align-items: center; gap: 8px; font-size: 14px; }
@@ -55,8 +56,8 @@ img { max-width: 100%; }
 .quote { margin: 0; padding: 12px 14px; background: var(--bg); border-radius: 10px; }
 .quote figcaption { display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 700; color: var(--muted); }
 .quote figcaption button { border: 0; background: none; color: var(--teal); font-size: 13px; font-weight: 400; min-height: 32px; }
-.quote blockquote { margin: 4px 0 6px; font: 15px/1.45 var(--serif); }
-.quote span { font-size: 12px; color: var(--muted); }
+.quote blockquote { margin: 4px 0 6px; font: 15px/1.45 var(--serif); height: calc(1.45em * 4); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.quote span { display: block; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .btn-line { display: flex; align-items: center; justify-content: center; min-height: 44px; border: 1px solid var(--ink); border-radius: 8px; text-decoration: none; margin-top: auto; }
 .legend { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 12px; font-size: 13px; color: var(--ink2); }
 .legend span { display: flex; align-items: center; gap: 8px; }
