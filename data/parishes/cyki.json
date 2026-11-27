@@ -1,0 +1,460 @@
+{
+ "id": "cyki",
+ "name": {
+  "ru": "Чики",
+  "be": "Чыкі",
+  "en": "Čyki"
+ },
+ "church": {
+  "ru": "Церковь св. Иоанна Предтечи, униатская · Минский повет",
+  "be": "Царква Святога Яна Прадцечы, уніяцкая · Мінскі павет",
+  "en": "Church of St John the Baptist, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Униатская церковь святого Иоанна Предтечи в Чиках Минского повета. Самые ранние записи (1766–1801) известны по копиям в РГИА, дальше — русская тетрадь 1797 года, польские копии и сборные дела консистории до 1835 года. С 1766 по 1801 год приходом управлял Константин Пекарский, позже Симеон Сасиновский и Михаил Пархимович. В приход входили Чики, Вязынка, Лабода, Обротки, Каверляны и шляхетские застенки.",
+  "be": "Уніяцкая царква святога Яна Прадцечы ў Чыках Мінскага павета. Самыя раннія запісы (1766–1801) вядомыя па копіях у РДГА, далей — рускі сшытак 1797 года, польскія копіі і зборныя справы кансісторыі да 1835 года. З 1766 па 1801 год парафіяй кіраваў Канстанцін Пякарскі, пазней Сямён Сасіноўскі і Міхаіл Пархімовіч. У парафію ўваходзілі Чыкі, Вязынка, Лабода, Абротакі, Каверляны і шляхецкія засценкі.",
+  "en": "The Uniate Church of St John the Baptist at Čyki, Minsk district. The earliest entries (1766–1801) survive as copies in the Russian State Historical Archive, followed by a Russian-language book of 1797, Polish copies and the consistory's collective files up to 1835. From 1766 to 1801 the parish was run by Konstanty Piekarski, later by Symeon Sasinowski and Michał Parchimowicz. It included Čyki, Viazynka, Łaboda, Abrotki, Kavierlany and gentry hamlets."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/cyki/kreshchenija.csv",
+  "braki": "data/parishes/cyki/braki.csv",
+  "pogrebenija": "data/parishes/cyki/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/cyki-1766-1835-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/cyki-1766-1835.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/cyki/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/cyki/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/cyki/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "1802–1817 — книг нет",
+  "be": "1802–1817 — кніг няма",
+  "en": "no registers for 1802–1817"
+ },
+ "finds": [
+  {
+   "id": "CYK-F-01",
+   "kind": "fact",
+   "date": "1766–1801",
+   "source": "РГИА, ф. 823, оп. 2, д. 67",
+   "tag": {
+    "ru": "Метрики из Петербурга",
+    "be": "Метрыкі з Пецярбурга",
+    "en": "Registers from St Petersburg"
+   },
+   "text": {
+    "ru": "Записи 1766–1801 годов известны по копиям в Российском государственном историческом архиве — подлинные книги Чиков не сохранились.",
+    "be": "Запісы 1766–1801 гадоў вядомыя па копіях у Расійскім дзяржаўным гістарычным архіве — сапраўдныя кнігі Чыкаў не захаваліся.",
+    "en": "The entries for 1766–1801 survive as copies in the Russian State Historical Archive — the original Čyki registers are lost."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "CYK-F-02",
+   "kind": "fact",
+   "date": "1766–1801",
+   "source": "РГИА, ф. 823, оп. 2, д. 67",
+   "tag": {
+    "ru": "Отец Константин Пекарский",
+    "be": "Айцец Канстанцін Пякарскі",
+    "en": "Father Konstanty Piekarski"
+   },
+   "text": {
+    "ru": "Почти 35 лет, с 1766 по 1801 год, все копии подписывал священник Константин Пекарский.",
+    "be": "Амаль 35 гадоў, з 1766 па 1801 год, усе копіі падпісваў святар Канстанцін Пякарскі.",
+    "en": "For almost 35 years, from 1766 to 1801, every copy was signed by Fr Konstanty Piekarski."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "CYK-F-03",
+   "kind": "record",
+   "date": "25.03.1830",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386а, л. 252об",
+   "tag": {
+    "ru": "Утонул в половодье",
+    "be": "Утапіўся ў разводдзе",
+    "en": "Drowned in the spring flood"
+   },
+   "text": {
+    "ru": "Лаврентий Хоружный из Обротков, 18 лет, утонул в Курьянове во время половодья, возвращаясь из Минска.",
+    "be": "Лаўрэн Харужны з Абротак, 18 гадоў, утапіўся ў Кур'янаве падчас разводдзя, вяртаючыся з Мінска.",
+    "en": "Ławrenty Chorużny of Abrotki, 18, drowned at Kurjanava in the spring flood on his way back from Minsk."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "CYK-F-04",
+   "kind": "record",
+   "date": "1831",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1387, л. 313",
+   "tag": {
+    "ru": "Холера у Скоробогатых",
+    "be": "Халера ў Скарабагатых",
+    "en": "Cholera in the Skorobohaty family"
+   },
+   "text": {
+    "ru": "Летом 1831 года от холеры в Пацках умерли трое Скоробогатых — Данила, 45 лет, его двенадцатилетняя дочь Теодора и шестидесятилетняя Марыся.",
+    "be": "Летам 1831 года ад халеры ў Пацках памерлі трое Скарабагатых — Даніла, 45 гадоў, яго дванаццацігадовая дачка Тэадора і шасцідзесяцігадовая Марыся.",
+    "en": "In the summer of 1831 three of the Skorobohaty family of Packi died of cholera — Daniło, 45, his twelve-year-old daughter Teodora and Marysia, 60."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "CYK-F-05",
+   "kind": "record",
+   "date": "10.01.1830",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386а, л. 252",
+   "tag": {
+    "ru": "«От апоплексии»",
+    "be": "«Ад апаплексіі»",
+    "en": "“From apoplexy”"
+   },
+   "text": {
+    "ru": "Симон Ладкевич из Пацков, 26 лет, умер внезапно «от апоплексии» — инсульта; в том же месяце Степана Симицу похоронили после следствия.",
+    "be": "Сымон Ладкевіч з Пацкаў, 26 гадоў, памёр раптоўна «ад апаплексіі» — інсульту; у тым жа месяцы Сцяпана Сіміцу пахавалі пасля следства.",
+    "en": "Symon Ładkiewicz of Packi, 26, died suddenly “from apoplexy” — a stroke; the same month Stefan Simica was buried after an inquiry."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "CYK-F-06",
+   "kind": "record",
+   "date": "01.12.1792",
+   "source": "РГИА, ф. 823, оп. 2, д. 67, л. 633",
+   "tag": {
+    "ru": "Сто лет",
+    "be": "Сто гадоў",
+    "en": "A hundred years"
+   },
+   "text": {
+    "ru": "Похоронен Мацей Анисевский из Лабоды, 100 лет; в 1833 году умерла 98-летняя Агата Кмитова из Чиков.",
+    "be": "Пахаваны Мацей Анісеўскі з Лабоды, 100 гадоў; у 1833 годзе памерла 98-гадовая Агата Кмітава з Чыкаў.",
+    "en": "Maciej Anisiewski of Łaboda was buried aged 100; in 1833 Agata Kmitowa of Čyki died at 98."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "CYK-F-07",
+   "kind": "fact",
+   "date": "1767–1792",
+   "source": "РГИА, ф. 823, оп. 2, д. 67",
+   "tag": {
+    "ru": "Декан Будай",
+    "be": "Дэкан Будай",
+    "en": "Dean Budaj"
+   },
+   "text": {
+    "ru": "Минский декан Франциск Будай проверял книги Чиков не меньше девяти раз — с 1767 по 1792 год; его визитации отмечены прямо между записями.",
+    "be": "Мінскі дэкан Францішак Будай правяраў кнігі Чыкаў не менш за дзевяць разоў — з 1767 па 1792 год; яго візітацыі адзначаны проста паміж запісамі.",
+    "en": "Franciszek Budaj, dean of Minsk, inspected the Čyki registers at least nine times between 1767 and 1792; his visitations are noted right between the entries."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "CYK-F-08",
+   "kind": "fact",
+   "date": "1766–1835",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Октябрьские свадьбы",
+    "be": "Кастрычніцкія вяселлі",
+    "en": "October weddings"
+   },
+   "text": {
+    "ru": "Больше всего браков пришлось на октябрь (36 из 163) и февраль (31).",
+    "be": "Найбольш шлюбаў прыпала на кастрычнік (36 з 163) і люты (31).",
+    "en": "Most marriages took place in October (36 of 163) and February (31)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "CYK-F-09",
+   "kind": "fact",
+   "date": "1766–1835",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Кмиты (75), Лабоды (53), Сенкевичи (39) и Бойдаки (38).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Кміты (75), Лабоды (53), Сянкевічы (39) і Бойдакі (38).",
+    "en": "The most frequent surnames in the baptisms are Kmita (75), Łaboda (53), Sienkiewicz (39) and Boydak (38)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "CYK-F-10",
+   "kind": "fact",
+   "date": "1766–1835",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 1223 крещения, 163 брака и 415 погребений; больше всего крещений — из Чиков, Вязынки, Лабоды, Обротков и Каверлян.",
+    "be": "У індэксе 1223 хрышчэнні, 163 шлюбы і 415 пахаванняў; найбольш хрышчэнняў — з Чыкаў, Вязынкі, Лабоды, Абротак і Каверлян.",
+    "en": "The index holds 1,223 baptisms, 163 marriages and 415 burials; most baptisms come from Čyki, Viazynka, Łaboda, Abrotki and Kavierlany."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "РГИА, ф. 823, оп. 2, д. 67",
+   "years": "1766–1801",
+   "records": "крещения 810, браки 110, погребения 221",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 358б",
+   "years": "1797",
+   "records": "крещения 9, браки 3, погребения 6",
+   "link": ""
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 13, д. 1329",
+   "years": "1798",
+   "records": "крещения 15, погребения 3",
+   "link": ""
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 13, д. 1333",
+   "years": "1799",
+   "records": "крещения 3, браки 1, погребения 1",
+   "link": ""
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 13, д. 1339",
+   "years": "1800",
+   "records": "крещения 12",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 494",
+   "years": "1801",
+   "records": "крещения 22, браки 4, погребения 16",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1358",
+   "years": "1818",
+   "records": "браки 4",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ9L?i=14&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1359",
+   "years": "1818",
+   "records": "крещения 6",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQNJ?i=181&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1360",
+   "years": "1818",
+   "records": "погребения 7",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ8T?i=305&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1362",
+   "years": "1819",
+   "records": "крещения 5",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQZ6?i=394&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 1",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQBK?i=595&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1364",
+   "years": "1819",
+   "records": "погребения 1",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ5P?i=723&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1365",
+   "years": "1820",
+   "records": "крещения 10",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQF4?i=957&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1366",
+   "years": "1820",
+   "records": "погребения 3",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-739B-5?i=16&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1368",
+   "years": "1821",
+   "records": "погребения 2",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-73MT-4?i=260&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1370",
+   "years": "1821",
+   "records": "крещения 15",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-7339-P?i=410&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1371",
+   "years": "1822",
+   "records": "браки 2",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-7S1V-Q?i=607&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1377",
+   "years": "1822",
+   "records": "крещения 8",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-7SBC-L?i=936&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1379",
+   "years": "1822",
+   "records": "погребения 5",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q3LL-H?i=63&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1380",
+   "years": "1823",
+   "records": "крещения 4, браки 1",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q3G1-6?i=370&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1381",
+   "years": "1824",
+   "records": "крещения 8, браки 3, погребения 4",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q3GW-Z?i=975&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1382",
+   "years": "1825",
+   "records": "крещения 10, браки 3, погребения 3",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-89N7-K?i=277&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1383",
+   "years": "1826",
+   "records": "крещения 6, браки 2, погребения 3",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-89F8-L?i=666&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "years": "1827",
+   "records": "крещения 11, браки 5, погребения 5",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-89NW-J?i=1064&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1385",
+   "years": "1828",
+   "records": "крещения 7, браки 3, погребения 4",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-63XR-3?i=281&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386",
+   "years": "1829",
+   "records": "крещения 38, браки 1, погребения 15",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-6368-Z?i=640&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "крещения 40, браки 4, погребения 27",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-63XR-9?i=996&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "years": "1831",
+   "records": "крещения 43, погребения 31",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-QSXK-W?i=289&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1832",
+   "records": "крещения 35, браки 3, погребения 14",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-QS8N-H?i=767&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1390",
+   "years": "1833",
+   "records": "крещения 54, браки 9, погребения 23",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSF5-V?i=55&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391",
+   "years": "1834",
+   "records": "крещения 36, браки 1, погребения 11",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XS61-S?i=546&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391-а",
+   "years": "1835",
+   "records": "крещения 16, браки 3, погребения 10",
+   "link": ""
+  }
+ ],
+ "alt": "Чики Чыкі Czyki Čyki Chiki",
+ "sheet": "1fOeR_BwJJsZxgap-1JlMvmiZ9GYEMPvmY0wJXVz-90Y"
+}

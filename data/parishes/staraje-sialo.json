@@ -1,0 +1,56 @@
+{
+ "id": "staraje-sialo",
+ "name": {
+  "ru": "Старое Село",
+  "be": "Старое Сяло",
+  "en": "Staraje Sialo"
+ },
+ "church": {
+  "ru": "Рождество-Богородичная церковь, униатская · Минский повет",
+  "be": "Царква Нараджэння Багародзіцы, уніяцкая · Мінскі павет",
+  "en": "Church of the Nativity of the Theotokos, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "records": {
+  "kreshchenija": "data/parishes/staraje-sialo/kreshchenija.csv",
+  "braki": "data/parishes/staraje-sialo/braki.csv",
+  "pogrebenija": "data/parishes/staraje-sialo/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/staraje-sialo-1797-1834-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/staraje-sialo-1797-1834.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/staraje-sialo/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/staraje-sialo/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/staraje-sialo/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "finds": [],
+ "sources": [],
+ "alt": "Старое Село Старое Сяло Stare Sioło Staraje Sialo Staroye Selo",
+ "sheet": "1lR9TPDPr0qKzdu-xHFhC10atqpjSqeHbgOcbLAbovdY"
+}

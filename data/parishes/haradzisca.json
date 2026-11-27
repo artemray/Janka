@@ -1,0 +1,56 @@
+{
+ "id": "haradzisca",
+ "name": {
+  "ru": "Городище",
+  "be": "Гарадзішча",
+  "en": "Haradzišča"
+ },
+ "church": {
+  "ru": "Николаевская церковь, униатская, с 1839 года православная · Минский повет",
+  "be": "Царква Святога Мікалая, уніяцкая, з 1839 года праваслаўная · Мінскі павет",
+  "en": "Church of St Nicholas, Uniate, Orthodox from 1839 · Minsk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "records": {
+  "kreshchenija": "data/parishes/haradzisca/kreshchenija.csv",
+  "braki": "data/parishes/haradzisca/braki.csv",
+  "pogrebenija": "data/parishes/haradzisca/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/haradzisca-1776-1925-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/haradzisca-1776-1925.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/haradzisca/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/haradzisca/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/haradzisca/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "finds": [],
+ "sources": [],
+ "alt": "Городище Гарадзішча Horodyszcze Haradzišča Gorodishche",
+ "sheet": "1GJ1yLswGjD6idjF_m5nPYjuyK0PWK8nExVJILGuawN0"
+}

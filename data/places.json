@@ -338,32 +338,6 @@
   "alt": "Коски Коскі Koski"
  },
  {
-  "id": "litviany",
-  "name": {
-   "ru": "Литвяны",
-   "be": "Літвяны",
-   "en": "Litviany"
-  },
-  "church": {
-   "ru": "Литвянская церковь, униатская",
-   "be": "Літвянская царква, уніяцкая",
-   "en": "Litviany church, Uniate"
-  },
-  "rite": "east",
-  "lat": 53.51,
-  "lng": 27.14,
-  "coverage": 1,
-  "years": "1724–1823",
-  "stats": {
-   "b": 2386,
-   "m": 199,
-   "d": 100
-  },
-  "icon": null,
-  "page": true,
-  "alt": "Литвяны Літвяны Litwiany Litviany Litvyany"
- },
- {
   "id": "haruciski",
   "name": {
    "ru": "Горутишки",
@@ -492,5 +466,109 @@
   "icon": "img/krysava-icon.webp",
   "page": true,
   "alt": "Крысово Крысава Krysów Krysava Krysovo"
+ },
+ {
+  "id": "cyki",
+  "name": {
+   "ru": "Чики",
+   "be": "Чыкі",
+   "en": "Čyki"
+  },
+  "church": {
+   "ru": "Иоанно-Предтеченская, униатская",
+   "be": "Царква Яна Прадцечы, уніяцкая",
+   "en": "St John the Baptist, Uniate"
+  },
+  "rite": "east",
+  "lat": null,
+  "lng": null,
+  "coverage": 1,
+  "years": "1766–1835",
+  "stats": {
+   "b": 1223,
+   "m": 163,
+   "d": 415
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Чики Чыкі Czyki Čyki Chiki"
+ },
+ {
+  "id": "staraje-sialo",
+  "name": {
+   "ru": "Старое Село",
+   "be": "Старое Сяло",
+   "en": "Staraje Sialo"
+  },
+  "church": {
+   "ru": "Рождество-Богородичная, униатская",
+   "be": "Нараджэння Багародзіцы, уніяцкая",
+   "en": "Nativity of the Theotokos, Uniate"
+  },
+  "rite": "east",
+  "lat": null,
+  "lng": null,
+  "coverage": 1,
+  "years": "1797–1834",
+  "stats": {
+   "b": 2148,
+   "m": 452,
+   "d": 1280
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Старое Село Старое Сяло Stare Sioło Staraje Sialo Staroye Selo"
+ },
+ {
+  "id": "haradzisca",
+  "name": {
+   "ru": "Городище",
+   "be": "Гарадзішча",
+   "en": "Haradzišča"
+  },
+  "church": {
+   "ru": "Николаевская церковь, униатская",
+   "be": "Царква Святога Мікалая, уніяцкая",
+   "en": "Church of St Nicholas, Uniate"
+  },
+  "rite": "east",
+  "lat": null,
+  "lng": null,
+  "coverage": 1,
+  "years": "1776–1925",
+  "stats": {
+   "b": 2891,
+   "m": 658,
+   "d": 708
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Городище Гарадзішча Horodyszcze Haradzišča Gorodishche"
+ },
+ {
+  "id": "litviany",
+  "name": {
+   "ru": "Литвяны",
+   "be": "Літвяны",
+   "en": "Litviany"
+  },
+  "church": {
+   "ru": "Литвянская церковь, униатская",
+   "be": "Літвянская царква, уніяцкая",
+   "en": "Litviany church, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.51,
+  "lng": 27.14,
+  "coverage": 1,
+  "years": "1724–1823",
+  "stats": {
+   "b": 2386,
+   "m": 199,
+   "d": 100
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Литвяны Літвяны Litwiany Litviany Litvyany"
  }
 ]
