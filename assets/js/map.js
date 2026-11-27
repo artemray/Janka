@@ -147,10 +147,23 @@
       <div><h2 class="ttl"><svg class="ti" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" style="color:${!p.coverage ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>${esc(pick(p.name))}</h2><span class="church">${esc(pick(p.church))}</span></div>
       <span class="status"><span class="dot" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"></span><span class="st">${esc(status)}${p.years ? ` · <span class="yrs-c">${esc(p.years)}</span>` : ''}</span></span>
       ${stats}
-      ${f ? `<figure class="quote"><figcaption><span class="fc"><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}" title="${esc(pick(f.tag))}">${esc(pick(f.tag))}</b><span class="fd">&nbsp;· ${esc(f.date)}</span></span><button type="button" id="next-fact" title="${esc(t('anotherT'))}" aria-label="${esc(t('anotherT'))}">${esc(t('another'))}</button></figcaption><blockquote>${esc(pick(f.text))}</blockquote><span>${esc(f.source)}</span></figure>` : ''}
+      ${f ? `<figure class="quote" tabindex="0" aria-expanded="false"><figcaption><span class="fc"><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}" title="${esc(pick(f.tag))}">${esc(pick(f.tag))}</b><span class="fd">&nbsp;· ${esc(f.date)}</span></span><button type="button" class="next-fact" title="${esc(t('anotherT'))}" aria-label="${esc(t('anotherT'))}">${esc(t('another'))}</button></figcaption><blockquote>${esc(pick(f.text))}</blockquote><span>${esc(f.source)}</span>
+        <div class="qpop" role="dialog" aria-label="${esc(pick(f.tag))}"><div class="qtop"><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}">${esc(pick(f.tag))}</b><span>${esc(f.date)}</span><button type="button" class="next-fact" title="${esc(t('anotherT'))}" aria-label="${esc(t('anotherT'))}">${esc(t('another'))}</button></div><p>${esc(pick(f.long) || pick(f.text))}</p><span class="qsrc">${esc(f.source)}</span></div></figure>` : ''}
       ${p.page ? `<a class="btn-line" href="prihod.html?p=${encodeURIComponent(p.id)}">${esc(t('openParish'))}</a>` : ''}`;
-    const nb = document.getElementById('next-fact');
-    if (nb) nb.addEventListener('click', () => { factIndex++; renderCard(p, data); });
+    const q = card.querySelector('.quote');
+    if (q) {
+      /* полный текст находки — при наведении, по фокусу или касанию */
+      const set = (open) => { q.classList.toggle('open', open); q.setAttribute('aria-expanded', String(open)); };
+      q.addEventListener('mouseenter', () => set(true));
+      q.addEventListener('mouseleave', () => set(false));
+      q.addEventListener('focusin', () => set(true));
+      q.addEventListener('focusout', (e) => { if (!q.contains(e.relatedTarget)) set(false); });
+      q.addEventListener('click', (e) => { if (!e.target.closest('.next-fact')) set(!q.classList.contains('open')); });
+      q.querySelectorAll('.next-fact').forEach((b) => b.addEventListener('click', (e) => {
+        e.stopPropagation(); factIndex++; const keep = q.classList.contains('open'); renderCard(p, data);
+        const nq = card.querySelector('.quote'); if (keep && nq) { nq.classList.add('open'); nq.setAttribute('aria-expanded', 'true'); }
+      }));
+    }
   }
 
   function renderVillage(v) {
