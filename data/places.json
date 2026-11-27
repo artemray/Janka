@@ -42,7 +42,11 @@
   "lng": 27.5192,
   "coverage": 0.5,
   "years": "1788–1833",
-  "stats": null,
+  "stats": {
+   "b": 1758,
+   "m": 297,
+   "d": 719
+  },
   "icon": "img/piacieuscyna-icon.webp",
   "page": true,
   "alt": "Пятевщина Пяцеўшчына Piatewszczyzna Pyatevshchina Пяцовщизна"

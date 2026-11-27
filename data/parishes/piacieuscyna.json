@@ -11,13 +11,45 @@
   "en": "Church of the Transfiguration · Minsk district"
  },
  "rite": "east",
+ "panorama": "img/piacieuscyna-panorama.webp",
  "description": {
-  "ru": "Церковь Преображения в селе Пятевщина Минского повета. Подлинную книгу крещений 1788–1810 годов вёл по-польски ксёндз Базилий Сущинский; в 1788 году приходом также управлял самохваловичский парох Корнилий Верниковский. Индекс прихода готовится к публикации.",
-  "be": "Царква Праабражэння ў сяле Пяцеўшчына Мінскага павета. Сапраўдную кнігу хростаў 1788–1810 гадоў па-польску вёў святар Базыль Сушчынскі; у 1788 годзе парафіяй таксама кіраваў самахвалаўскі парах Карнілій Вернікоўскі. Індэкс парафіі рыхтуецца да публікацыі.",
-  "en": "The Church of the Transfiguration in Piacieŭščyna, Minsk district. The original baptismal register of 1788–1810 was kept in Polish by Father Bazyli Suszczyński; in 1788 the parish was also administered by Korneliusz Wiernikowski, priest of Samachvałavičy. The parish index is being prepared for publication."
+  "ru": "Церковь Преображения Господня в селе Пятевщина Минского повета. Подлинную книгу крещений 1788–1810 годов вёл по-польски ксёндз Базилий Сущинский; в 1788 году приходом также управлял самохваловичский парох Корнилий Верниковский. В индексе — крещения с 1788 года, браки и погребения с 1797 года, по 1833 год.",
+  "be": "Царква Праабражэння Гасподняга ў сяле Пяцеўшчына Мінскага павета. Сапраўдную кнігу хростаў 1788–1810 гадоў па-польску вёў святар Базыль Сушчынскі; у 1788 годзе парафіяй таксама кіраваў самахвалаўскі парах Карнілій Вернікоўскі. У індэксе — хросты з 1788 года, шлюбы і пахаванні з 1797 года, да 1833 года.",
+  "en": "The Church of the Transfiguration in Piacieŭščyna, Minsk district. The original baptismal register of 1788–1810 was kept in Polish by Father Bazyli Suszczyński; in 1788 the parish was also administered by Korneliusz Wiernikowski, priest of Samachvałavičy. The index covers baptisms from 1788 and marriages and burials from 1797, up to 1833."
  },
- "records": null,
- "downloads": [],
+ "records": {
+  "kreshchenija": "data/parishes/piacieuscyna/kreshchenija.csv",
+  "braki": "data/parishes/piacieuscyna/braki.csv",
+  "pogrebenija": "data/parishes/piacieuscyna/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/piacieuscyna-1788-1833-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/piacieuscyna-1788-1833.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/piacieuscyna/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/piacieuscyna/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/piacieuscyna/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "1788–1796 — только крещения; погребения 1814 года почти не сохранились; браков за 1821 год нет",
+  "be": "1788–1796 — толькі хросты; пахаванні 1814 года амаль не захаваліся; шлюбаў за 1821 год няма",
+  "en": "1788–1796: baptisms only; burials of 1814 have almost not survived; no marriages for 1821"
+ },
  "finds": [
   {
    "kind": "fact",
@@ -104,9 +136,172 @@
   {
    "code": "НИАБ, ф. 136, оп. 13, д. 1318",
    "years": "1788–1810",
-   "records": "крещения (подлинник), 755 записей прочитано",
+   "records": "крещения (516)",
    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-DSWJ-G?i=261&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "Книга 1797 г. и годовые копии 1799–1801, 1818, 1831 (шифр уточняется)",
+   "years": "1797–1831",
+   "records": "крещения (121), браки (30), погребения (102)",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1327",
+   "years": "1798–1811",
+   "records": "крещения (233), браки (76), погребения (180)",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-ZSSX-Z?i=497&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1352",
+   "years": "1811–1819",
+   "records": "крещения (312)",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMD-Q9LW-V?i=640&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1295",
+   "years": "1812–1817",
+   "records": "крещения (7), браки (17), погребения (67)",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-698?i=803&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1359",
+   "years": "1818",
+   "records": "крещения (10)",
+   "link": "https://www.familysearch.org/search/film/007766977?i=198&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1360",
+   "years": "1818",
+   "records": "погребения (6)",
+   "link": "https://www.familysearch.org/search/film/007766977?i=324&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1362",
+   "years": "1819",
+   "records": "крещения (14)",
+   "link": "https://www.familysearch.org/search/film/007766977?i=432&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки (7)",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1364",
+   "years": "1819",
+   "records": "погребения (12)",
+   "link": "https://www.familysearch.org/search/film/007766977?i=740&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1365",
+   "years": "1820",
+   "records": "крещения (17)",
+   "link": "https://www.familysearch.org/search/film/007766977?i=854&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1366",
+   "years": "1820",
+   "records": "погребения (8)",
+   "link": "https://www.familysearch.org/search/film/007766977?i=1041&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1367",
+   "years": "1820",
+   "records": "браки (1)",
+   "link": "https://www.familysearch.org/search/film/007767021?i=65&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1368",
+   "years": "1821",
+   "records": "погребения (22)",
+   "link": "https://www.familysearch.org/search/film/007767021?i=230&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1370",
+   "years": "1821",
+   "records": "крещения (44)",
+   "link": "https://www.familysearch.org/search/film/007767021?i=416&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1371",
+   "years": "1822",
+   "records": "браки (1)",
+   "link": "https://www.familysearch.org/search/film/007767021?i=643&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1377",
+   "years": "1822",
+   "records": "крещения (37)",
+   "link": "https://www.familysearch.org/search/film/007767021?i=967&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1379",
+   "years": "1822",
+   "records": "погребения (34)",
+   "link": "https://www.familysearch.org/search/film/007767020?i=85&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1380",
+   "years": "1823",
+   "records": "крещения (19), браки (16), погребения (30)",
+   "link": "https://www.familysearch.org/search/film/007767020?i=342&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1381",
+   "years": "1824",
+   "records": "крещения (56), браки (15), погребения (24)",
+   "link": "https://www.familysearch.org/search/film/007767020?i=883&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1382",
+   "years": "1825",
+   "records": "крещения (32), браки (21), погребения (23)",
+   "link": "https://www.familysearch.org/search/film/007767014?i=179&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1383",
+   "years": "1826",
+   "records": "крещения (51), браки (13), погребения (18)",
+   "link": "https://www.familysearch.org/search/film/007767014?i=592&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "years": "1827",
+   "records": "крещения (54), браки (23), погребения (51)",
+   "link": "https://www.familysearch.org/search/film/007767014?i=969&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1385",
+   "years": "1828",
+   "records": "крещения (45), браки (19), погребения (27)",
+   "link": "https://www.familysearch.org/search/film/007767015?i=210&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386",
+   "years": "1829",
+   "records": "крещения (49), браки (10), погребения (14)",
+   "link": "https://www.familysearch.org/search/film/007767015?i=579&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "крещения (54), браки (14), погребения (30)",
+   "link": "https://www.familysearch.org/search/film/007767015?i=937&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1832",
+   "records": "крещения (36), браки (16), погребения (34)",
+   "link": "https://www.familysearch.org/search/film/007767018?i=689&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1390",
+   "years": "1833",
+   "records": "крещения (51), браки (18), погребения (37)",
+   "link": "https://www.familysearch.org/search/film/007767018?i=1122&cat=784537"
   }
  ],
- "alt": "Пятевщина Пяцеўшчына Piatewszczyzna Pyatevshchina Пяцовщизна"
+ "alt": "Пятевщина Пяцеўшчына Piatewszczyzna Pyatevshchina Пяцовщизна",
+ "sheet": "1UPD-ww0A8--g_8NuBhHLy2D9ip3WSUBpsPD2RQVwGbY"
 }
