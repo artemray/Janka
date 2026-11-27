@@ -168,8 +168,8 @@
    "en": "Church of the Protection, Uniate"
   },
   "rite": "east",
-  "lat": 53.6833,
-  "lng": 27.1333,
+  "lat": 53.6847,
+  "lng": 27.1327,
   "coverage": 1,
   "years": "1797–1896",
   "stats": {
@@ -698,7 +698,7 @@
    "m": 244,
    "d": 205
   },
-  "icon": null,
+  "icon": "img/kojdanava-kasciol-icon.webp",
   "page": true,
   "alt": "Койданово Койданава Kojdanów Kojdanava Дзержинск Дзяржынск костёл касцёл kościół",
   "selective": true
