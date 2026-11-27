@@ -108,7 +108,7 @@
       <div><h2>${esc(pick(p.name))}</h2><span class="church">${esc(pick(p.church))}</span></div>
       <span class="status"><span class="dot" style="background:conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)"></span>${esc(status)}${p.years ? ' · ' + esc(p.years) : ''}</span>
       ${stats}
-      ${f ? `<figure class="quote"><figcaption>${esc(t('fromBooks'))}<button type="button" id="next-fact">${esc(t('another'))}</button></figcaption><blockquote>${esc(f.text)}</blockquote><span>${esc(f.source)}</span></figure>` : ''}
+      ${f ? `<figure class="quote"><figcaption><span><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}">${esc(f.tag)}</b> · ${esc(f.date)}</span><button type="button" id="next-fact">${esc(t('another'))}</button></figcaption><blockquote>${esc(f.text)}</blockquote><span>${esc(f.source)}</span></figure>` : ''}
       ${p.page ? `<a class="btn-line" href="prihod.html?p=${encodeURIComponent(p.id)}">${esc(t('openParish'))}</a>` : ''}`;
     const nb = document.getElementById('next-fact');
     if (nb) nb.addEventListener('click', () => { factIndex++; renderCard(p, data); });

@@ -54,7 +54,8 @@ img { max-width: 100%; }
 .stats dt { font-size: 12px; color: var(--muted); }
 .stats dd { margin: 0; font: 22px/1.1 var(--serif); white-space: nowrap; }
 .quote { margin: 0; padding: 12px 14px; background: var(--bg); border-radius: 10px; }
-.quote figcaption { display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 700; color: var(--muted); }
+.quote figcaption { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+.quote figcaption > span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .quote figcaption button { border: 0; background: none; color: var(--teal); font-size: 13px; font-weight: 400; min-height: 32px; }
 .quote blockquote { margin: 4px 0 6px; font: 15px/1.45 var(--serif); height: calc(1.45em * 4); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 .quote span { display: block; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
