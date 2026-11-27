@@ -178,3 +178,37 @@ td.nowrap { white-space: nowrap; font-variant-numeric: tabular-nums; }
 
 .bars span { cursor: pointer; }
 .ok { color: var(--teal); font-weight: 700; cursor: help; }
+
+/* переключатель режимов карты: храмы / деревни */
+.modes { display: flex; gap: 0; margin: 0 0 10px; padding: 3px; background: var(--line2); border-radius: 10px; width: max-content; max-width: 100%; }
+.modes button { display: flex; align-items: center; gap: 8px; min-height: 38px; padding: 0 14px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); font-size: 15px; }
+.modes button b { font-weight: 700; }
+.modes button span { font-size: 13px; }
+.modes button i { font-style: normal; font-size: 12px; min-width: 20px; padding: 1px 6px; border-radius: 10px; background: rgba(43,39,35,.08); }
+.modes button[aria-selected="true"] { background: var(--paper); color: var(--ink); box-shadow: 0 1px 3px rgba(43,39,35,.18); }
+@media (max-width: 600px) { .modes button span { display: none; } }
+.vdot { display: block; border-radius: 50%; position: relative; box-shadow: 0 0 0 1.5px #3E5A5F, 0 2px 6px rgba(43,39,35,.3); }
+.vdot::after { content: ''; position: absolute; inset: 22%; border-radius: 50%; background: var(--paper); }
+.vmk.sel .vdot { box-shadow: 0 0 0 2.5px var(--ink), 0 3px 8px rgba(43,39,35,.4); }
+.mk .lbl.vl { font-size: 13px; }
+.vcl { width: 30px; height: 30px; font-size: 13px; border-color: var(--teal); }
+.revs { display: flex; flex-direction: column; gap: 6px; }
+.revs-t { font-size: 12px; color: var(--muted); }
+.revs > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.rv { display: inline-flex; align-items: center; min-height: 26px; padding: 0 9px; border-radius: 13px; font: 13px var(--sans); }
+.rv.idx { background: var(--teal); color: var(--paper); }
+.rv.idx::after { content: ' ✓'; white-space: pre; }
+.rv.ex { border: 1px solid #B9AE98; color: var(--ink2); }
+.rv.lost { color: #A79C8A; text-decoration: line-through; }
+.legend .rv { min-height: 22px; font-size: 12px; padding: 0 7px; }
+.byrev { margin-top: -8px; font-size: 12px; color: var(--muted); }
+.owner { font-size: 14px; }
+.demo { font-size: 12px; color: var(--red); }
+.btn-line.off { color: var(--muted); border-color: #CFC4AC; border-style: dashed; }
+.card .church a { color: var(--teal); }
+.modes .mi { flex: none; margin-right: -2px; }
+.modes button[aria-selected="true"] .mi { color: var(--red); }
+.modes button[data-m="v"][aria-selected="true"] .mi { color: var(--teal); }
+.card h2.ttl .ti { margin-right: 4px; vertical-align: -1px; }
+.card h2.ttl .ti.house { vertical-align: -2.7px; }
+.empty-v { margin: 0; font: 15px/1.5 var(--serif); color: var(--ink2); }

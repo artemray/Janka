@@ -9,11 +9,17 @@
   document.getElementById('why1').textContent = t('why1');
   document.getElementById('why2').textContent = t('why2');
   document.getElementById('recent-title').textContent = t('recentTitle');
-  document.getElementById('legend').innerHTML = `
+  function drawLegend() {
+    document.getElementById('legend').innerHTML = mode === 'v' ? `
+    <span><span class="vdot" style="width:16px;height:16px;background:conic-gradient(var(--teal) 0 60%, #CFC4AC 0)"></span>${esc(t('vShare'))}</span>
+    <span><span class="rv idx">1834</span>${esc(t('vIdx'))}</span>
+    <span><span class="rv ex">1850</span>${esc(t('vEx'))}</span>
+    <span><span class="rv lost">1858</span>${esc(t('vLost'))}</span>` : `
     <span>${riteBadge('east', 18)}${esc(t('eastern'))}</span>
     <span>${riteBadge('latin', 18)}${esc(t('latin'))}</span>
     <span><span class="badge" style="background:conic-gradient(var(--gold) 0 60%, #CFC4AC 0)"></span>${esc(t('share'))}</span>
     <span><span class="badge" style="background:var(--grey)"></span>${esc(t('lost'))}</span>`;
+  }
 
   /* лента эпох: пока доступна только «Сейчас» */
   const ERA_READY = [false, false, false, false, false, true];
@@ -34,7 +40,25 @@
   }).addTo(map);
   map.on('click', () => map.scrollWheelZoom.enable());
 
-  const [places, recent] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/recent.json')]);
+  const [places, recent, villages] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/recent.json'), loadJSON('data/villages.json').catch(() => [])]);
+
+  /* режим карты: храмы (метрики) или деревни (ревизские сказки и переписи) */
+  let mode = location.hash === '#villages' ? 'v' : 'c';
+  const modesEl = document.getElementById('modes');
+  const MODE_ICON = {
+    c: `<svg class="mi" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg>`,
+    v: '<svg class="mi" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5L12 4l8.5 7.5M6 10v10h12V10M10 20v-5.5h4V20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>'
+  };
+  const drawModes = () => {
+    modesEl.innerHTML = [['c', 'modeC', 'modeCsub', places.length], ['v', 'modeV', 'modeVsub', villages.length]].map(([m, k, sub, n]) =>
+      `<button type="button" role="tab" data-m="${m}" aria-selected="${mode === m}">${MODE_ICON[m]}<b>${esc(t(k))}</b><span>${esc(t(sub))}</span><i>${n}</i></button>`).join('');
+  };
+  modesEl.addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b || b.dataset.m === mode) return;
+    mode = b.dataset.m;
+    history.replaceState(null, '', mode === 'v' ? '#villages' : location.pathname + location.search);
+    selected = null; drawModes(); drawLegend(); fitAll(); start();
+  });
   document.getElementById('recent').innerHTML = recent.map((r) => `<li>${esc(r.title)}<span>${esc(r.code)}</span></li>`).join('');
 
   const parishCache = {};
@@ -59,12 +83,22 @@
       </span>
       ${label ? `<span class="lbl">${esc(pick(p.name))}</span>` : ''}</button>`;
   }
+  /* деревня: простой кружок, кольцо — доля проиндексированных ревизий */
+  const revShare = (v) => { const r = v.revisions || []; return r.length ? r.filter((x) => x.state === 'indexed').length / r.length : 0; };
+  function villageHtml(v, sel, z) {
+    const size = z >= 11 ? (sel ? 30 : 22) : z >= 9 ? (sel ? 20 : 14) : 10;
+    const pct = Math.round(revShare(v) * 100);
+    return `<button type="button" class="mk vmk${sel ? ' sel' : ''}" style="transform:translate(-50%, -${size / 2}px)" aria-label="${esc(pick(v.name))}" title="${esc(pick(v.name))}">
+      <span class="vdot" style="width:${size}px;height:${size}px;background:conic-gradient(var(--teal) 0 ${pct}%, #CFC4AC ${pct}% 100%)"></span>
+      ${z >= 11 ? `<span class="lbl vl">${esc(pick(v.name))}</span>` : ''}</button>`;
+  }
   const layer = L.layerGroup().addTo(map);
   function drawMarkers() {
     layer.clearLayers();
     const z = map.getZoom();
-    const gap = z >= 12 ? 70 : z >= 10 ? 44 : 30;
-    const pts = places.map((p) => ({ p, pt: map.latLngToLayerPoint([p.lat, p.lng]) }));
+    const list = mode === 'v' ? villages : places;
+    const gap = mode === 'v' ? (z >= 11 ? 30 : z >= 9 ? 20 : 14) : (z >= 12 ? 70 : z >= 10 ? 44 : 30);
+    const pts = list.map((p) => ({ p, pt: map.latLngToLayerPoint([p.lat, p.lng]) }));
     const groups = [];
     pts.forEach((o) => {
       const g = groups.find((gr) => gr.pt.distanceTo(o.pt) < gap);
@@ -73,13 +107,13 @@
     groups.forEach((g) => {
       if (g.items.length === 1) {
         const p = g.items[0].p;
-        const icon = L.divIcon({ className: '', html: markerHtml(p, selected === p.id, z), iconSize: [0, 0] });
+        const icon = L.divIcon({ className: '', html: mode === 'v' ? villageHtml(p, selected === p.id, z) : markerHtml(p, selected === p.id, z), iconSize: [0, 0] });
         L.marker([p.lat, p.lng], { icon, zIndexOffset: selected === p.id ? 1000 : 0 }).addTo(layer).on('click', () => select(p.id));
       } else {
         const lat = g.items.reduce((s2, o) => s2 + o.p.lat, 0) / g.items.length;
         const lng = g.items.reduce((s2, o) => s2 + o.p.lng, 0) / g.items.length;
         const names = g.items.map((o) => pick(o.p.name)).join(', ');
-        const icon = L.divIcon({ className: '', iconSize: [0, 0], html: `<button type="button" class="cl" aria-label="${esc(names)}" title="${esc(names)}">${g.items.length}</button>` });
+        const icon = L.divIcon({ className: '', iconSize: [0, 0], html: `<button type="button" class="cl${mode === 'v' ? ' vcl' : ''}" aria-label="${esc(names)}" title="${esc(names)}">${g.items.length}</button>` });
         L.marker([lat, lng], { icon, zIndexOffset: 500 }).addTo(layer).on('click', () => {
           map.fitBounds(L.latLngBounds(g.items.map((o) => [o.p.lat, o.p.lng])).pad(0.8), { maxZoom: 14 });
         });
@@ -90,6 +124,7 @@
 
   async function select(id) {
     selected = id; factIndex = 0; drawMarkers();
+    if (mode === 'v') { renderVillage(villages.find((x) => x.id === id)); return; }
     const p = places.find((x) => x.id === id);
     if (!parishCache[id]) { try { parishCache[id] = await loadParish(id); } catch (e) { parishCache[id] = { finds: [] }; } }
     renderCard(p, parishCache[id]);
@@ -103,7 +138,7 @@
     const f = finds.length ? finds[factIndex % finds.length] : null;
     const stats = p.stats ? `<dl class="stats">${['b', 'm', 'd'].map((k) => `<div><dt>${esc(t(k))}</dt><dd>${p.stats[k].toLocaleString('ru-RU')}</dd></div>`).join('')}</dl>` : '';
     card.innerHTML = `
-      <div><h2>${esc(pick(p.name))}</h2><span class="church">${esc(pick(p.church))}</span></div>
+      <div><h2 class="ttl"><svg class="ti" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" style="color:${!p.coverage ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>${esc(pick(p.name))}</h2><span class="church">${esc(pick(p.church))}</span></div>
       <span class="status"><span class="dot" style="background:conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)"></span>${esc(status)}${p.years ? ' · ' + esc(p.years) : ''}</span>
       ${stats}
       ${f ? `<figure class="quote"><figcaption><span><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}">${esc(pick(f.tag))}</b> · ${esc(f.date)}</span><button type="button" id="next-fact">${esc(t('another'))}</button></figcaption><blockquote>${esc(pick(f.text))}</blockquote><span>${esc(f.source)}</span></figure>` : ''}
@@ -112,14 +147,44 @@
     if (nb) nb.addEventListener('click', () => { factIndex++; renderCard(p, data); });
   }
 
-  drawMarkers();
-  if (places.length) {
-    const bounds = L.latLngBounds(places.map((p) => [p.lat, p.lng]));
-    map.fitBounds(bounds.pad(1.2), { maxZoom: 13 });
-    const start = places[0];
-    select(start.id).then(() => {
-      const data = parishCache[start.id];
-      if (data && data.finds && data.finds.length) { factIndex = Math.floor(Math.random() * data.finds.length); renderCard(start, data); }
+  function renderVillage(v) {
+    const card = document.getElementById('card');
+    const revs = v.revisions || [];
+    const done = revs.filter((r) => r.state === 'indexed');
+    const last = done[done.length - 1];
+    const pct = Math.round(revShare(v) * 100);
+    const parish = places.find((p) => p.id === v.parish);
+    const stats = last ? `<dl class="stats">${[['hh', last.households], ['men', last.m], ['women', last.f]].map(([k, n]) => `<div><dt>${esc(t(k))}</dt><dd>${n == null ? '—' : Number(n).toLocaleString('ru-RU')}</dd></div>`).join('')}</dl>
+      <span class="byrev">${esc(t('byRev').replace('%', last.year))}</span>` : '';
+    card.innerHTML = `
+      <div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="18" height="18"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(pick(v.name))}</h2><span class="church">${esc(pick(v.kind))}${parish ? ` · ${esc(t('parishWord'))}: <a href="#" data-goto="${esc(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</span></div>
+      <span class="status"><span class="dot" style="background:conic-gradient(var(--teal) 0 ${pct}%, #CFC4AC 0)"></span>${esc(t('revOf').replace('%', done.length).replace('#', revs.length))}</span>
+      <div class="revs"><span class="revs-t">${esc(t('revTitle'))}</span><div>${revs.map((r) => `<span class="rv ${r.state === 'indexed' ? 'idx' : r.state === 'lost' ? 'lost' : 'ex'}" title="${esc(t(r.state === 'indexed' ? 'vIdx' : r.state === 'lost' ? 'vLost' : 'vEx'))}">${esc(r.label || r.year)}</span>`).join('')}</div></div>
+      ${stats}
+      ${v.owner ? `<span class="owner">${esc(t('owner').replace('%', v.owner.year))}: ${esc(pick(v.owner))}</span>` : ''}
+      ${v.demo ? `<span class="demo">${esc(t('demo'))}</span>` : ''}
+      ${v.page ? `<a class="btn-line" href="derevnja.html?v=${encodeURIComponent(v.id)}">${esc(t('openVillage'))}</a>` : `<span class="btn-line off">${esc(t('pageSoon'))}</span>`}`;
+    const g = card.querySelector('[data-goto]');
+    if (g) g.addEventListener('click', (e) => { e.preventDefault(); mode = 'c'; history.replaceState(null, '', location.pathname); drawModes(); drawLegend(); select(g.dataset.goto); });
+  }
+
+  function fitAll() {
+    const list = mode === 'v' ? villages : places;
+    if (list.length) map.fitBounds(L.latLngBounds(list.map((p) => [p.lat, p.lng])).pad(mode === 'v' ? 0.3 : 1.2), { maxZoom: 13 });
+    drawMarkers();
+  }
+  function start() {
+    if (mode === 'v') {
+      if (villages.length) { select(villages[0].id); return; }
+      document.getElementById('card').innerHTML = `<div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="18" height="18"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(t('modeV'))}</h2><span class="church">${esc(t('modeVsub'))}</span></div><p class="empty-v">${esc(t('vSoon'))}</p>`;
+      return;
+    }
+    if (!places.length) return;
+    const first = places[0];
+    select(first.id).then(() => {
+      const data = parishCache[first.id];
+      if (data && data.finds && data.finds.length) { factIndex = Math.floor(Math.random() * data.finds.length); renderCard(first, data); }
     });
   }
+  drawModes(); drawLegend(); fitAll(); start();
 })();
