@@ -137,8 +137,8 @@ function parseCSV(text) {
   const head = rows.shift() || [];
   return rows.filter((r) => r.length > 1).map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] || ''])));
 }
-async function loadJSON(url) { const r = await fetch(url); if (!r.ok) throw new Error(url); return r.json(); }
-async function loadCSV(url) { const r = await fetch(url); if (!r.ok) throw new Error(url); return parseCSV(await r.text()); }
+async function loadJSON(url) { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error(url); return r.json(); }
+async function loadCSV(url) { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error(url); return parseCSV(await r.text()); }
 
 /* записи в единый вид: дата, главное, детали, деревня, источник */
 const TYPES = ['kreshchenija', 'braki', 'pogrebenija'];
