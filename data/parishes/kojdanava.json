@@ -1,0 +1,815 @@
+{
+ "id": "kojdanava",
+ "name": {
+  "ru": "Койданово",
+  "be": "Койданава",
+  "en": "Kojdanava"
+ },
+ "church": {
+  "ru": "Покровская церковь, униатская · Минский повет",
+  "be": "Царква Пакрова Багародзіцы, уніяцкая · Мінскі павет",
+  "en": "Church of the Protection, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "panorama": "img/kojdanava-panorama.webp",
+ "description": {
+  "ru": "Покровская церковь в местечке Койданово (ныне Дзержинск) Минского повета, до 1839 года униатская, затем православная. Здесь собраны книги двух эпох: униатские 1797–1834 годов (русская тетрадь 1797 года, затем польские копии) и православные 1882–1896 годов. В униатское время приходом почти 40 лет управляли священники Заусцинские. В приход входили Маковчицы, Дягильна, Карачуны, Черниковщина, Ледники и другие деревни.",
+  "be": "Царква Пакрова Багародзіцы ў мястэчку Койданава (цяпер Дзяржынск) Мінскага павета, да 1839 года ўніяцкая, потым праваслаўная. Тут сабраныя кнігі дзвюх эпох: уніяцкія 1797–1834 гадоў (рускі сшытак 1797 года, потым польскія копіі) і праваслаўныя 1882–1896 гадоў. Ва ўніяцкі час парафіяй амаль 40 гадоў кіравалі святары Заўсцінскія. У парафію ўваходзілі Макаўчыцы, Дзягільна, Карачуны, Чарнікаўшчына, Леднікі і іншыя вёскі.",
+  "en": "The Church of the Protection of the Theotokos in the town of Kojdanava (now Dziaržynsk), Minsk district, Uniate until 1839 and Orthodox afterwards. The index brings together registers from two periods: the Uniate books of 1797–1834 (a Russian-language book of 1797, then Polish copies) and the Orthodox books of 1882–1896. In the Uniate period the parish was run for almost forty years by the Zausciński priests. It included Makaŭčycy, Dziahilna, Karačuny, Čarnikaŭščyna, Liedniki and other villages."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/kojdanava/kreshchenija.csv",
+  "braki": "data/parishes/kojdanava/braki.csv",
+  "pogrebenija": "data/parishes/kojdanava/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/kojdanava-1797-1896-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/kojdanava-1797-1896.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/kojdanava/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/kojdanava/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/kojdanava/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "1835–1881 — в индексе нет; браков нет за 1821, 1823 и 1882–1885 годы; погребений после 1834 года нет",
+  "be": "1835–1881 — у індэксе няма; шлюбаў няма за 1821, 1823 і 1882–1885 гады; пахаванняў пасля 1834 года няма",
+  "en": "nothing indexed for 1835–1881; no marriages for 1821, 1823 or 1882–1885; no burials after 1834"
+ },
+ "finds": [
+  {
+   "id": "KOJ-F-01",
+   "kind": "fact",
+   "date": "1813",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, лл. 488–495",
+   "tag": {
+    "ru": "Чёрный 1813 год",
+    "be": "Чорны 1813 год",
+    "en": "The black year of 1813"
+   },
+   "text": {
+    "ru": "После войны 1812 года в приходе похоронили 175 человек — втрое больше обычного; 108 смертей пришлись на январь–апрель, умирали в основном взрослые.",
+    "be": "Пасля вайны 1812 года ў парафіі пахавалі 175 чалавек — утрая больш, чым звычайна; 108 смерцяў прыпалі на студзень–красавік, паміралі пераважна дарослыя.",
+    "en": "After the war of 1812 the parish buried 175 people — three times the usual number; 108 deaths fell in January–April, mostly of adults."
+   },
+   "long": {
+    "ru": "Обычно в Койдановском приходе хоронили 40–60 человек в год. В 1813-м — 175. Пик пришёлся на зиму и весну: 19 погребений в январе, 32 в феврале, 35 в марте, 22 в апреле. Умирали в основном взрослые — почти половина умерших была в возрасте от 20 до 60 лет, больше всего в самом Койданове и Маковчицах. Причин копия не называет, но по времени это совпадает с эпидемиями, которые шли по краю следом за отступавшей армией зимой 1812/13 года. В феврале записан мужчина, найденный мёртвым в пустой хате, и подросток, умерший без исповеди, возможно, «из-за помехи от казаков» (чтение неуверенное). А в 1813 и 1814 годах в приходе сыграли по 36–37 свадеб — вдвое больше обычного: вдовы и вдовцы снова создавали семьи.",
+    "be": "Звычайна ў Койданаўскай парафіі хавалі 40–60 чалавек за год. У 1813-м — 175. Пік прыпаў на зіму і вясну: 19 пахаванняў у студзені, 32 у лютым, 35 у сакавіку, 22 у красавіку. Паміралі пераважна дарослыя — амаль палова памерлых была ва ўзросце ад 20 да 60 гадоў, найбольш у самім Койданаве і Макаўчыцах. Прычын копія не называе, але па часе гэта супадае з эпідэміямі, якія ішлі па краі следам за адыходзячай арміяй зімой 1812/13 года. У лютым запісаны мужчына, знойдзены мёртвым у пустой хаце, і падлетак, які памёр без споведзі, магчыма, «праз перашкоду ад казакаў» (чытанне няпэўнае). А ў 1813 і 1814 гадах у парафіі згулялі па 36–37 вяселляў — удвая больш, чым звычайна: удовы і ўдаўцы зноў стваралі сем'і.",
+    "en": "In an ordinary year the Kojdanava parish buried 40–60 people. In 1813 it buried 175. The peak came in winter and spring: 19 burials in January, 32 in February, 35 in March and 22 in April. Most of the dead were adults — almost half were aged 20 to 60 — above all in Kojdanava itself and Makaŭčycy. The copy gives no causes, but the timing matches the epidemics that followed the retreating army across the region in the winter of 1812/13. In February a man was found dead in an empty house, and a youth died unconfessed, possibly “because of the Cossacks” (uncertain reading). In 1813 and 1814 the parish celebrated 36–37 weddings a year, twice the usual number, as widows and widowers remarried."
+   }
+  },
+  {
+   "id": "KOJ-F-02",
+   "kind": "fact",
+   "date": "1798–1825",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1329, л. 111; д. 1382, л. 200об",
+   "tag": {
+    "ru": "Глиняные ямы",
+    "be": "Гліняныя ямы",
+    "en": "The clay pits"
+   },
+   "text": {
+    "ru": "24 сентября 1798 года сёстры Фрузина и Теодора Будай из Маковчиц погибли, «когда глину брали, земля их привалила»; в 1825 году так же засыпало землёй Терезу Чурылову из Койданова.",
+    "be": "24 верасня 1798 года сёстры Фрузіна і Тэадора Будай з Макаўчыц загінулі, «калі гліну бралі, зямля іх прываліла»; у 1825 годзе гэтак жа засыпала зямлёй Тэрэзу Чурылаву з Койданава.",
+    "en": "On 24 September 1798 the sisters Fruzyna and Teodora Budaj of Makaŭčycy were killed “when taking clay, the earth fell on them”; in 1825 Teresa Czuryłowa of Kojdanava was buried by earth in the same way."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-03",
+   "kind": "record",
+   "date": "29.09.1799",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1333, л. 158",
+   "tag": {
+    "ru": "Визит будущего митрополита",
+    "be": "Візіт будучага мітрапаліта",
+    "en": "A visit by the future metropolitan"
+   },
+   "text": {
+    "ru": "Книги 1799 года проверил брестский епископ Иосафат Булгак — позже последний униатский митрополит Киевский.",
+    "be": "Кнігі 1799 года праверыў брэсцкі біскуп Язафат Булгак — пазней апошні ўніяцкі мітрапаліт Кіеўскі.",
+    "en": "The 1799 registers were inspected by Józafat Bułhak, Bishop of Brest — later the last Uniate Metropolitan of Kyiv."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-04",
+   "kind": "record",
+   "date": "20.04.1798",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1329, л. 98об",
+   "tag": {
+    "ru": "Крёстный — ксёндз",
+    "be": "Хросны — ксёндз",
+    "en": "A Catholic priest as godfather"
+   },
+   "text": {
+    "ru": "Дочь пароха Яна Заусцинского Анну Иосафату крестили с крёстным — ксёндзом Стефаном Позняком, пробощем Койдановского костёла; девочка умерла в 16 недель.",
+    "be": "Дачку пароха Яна Заўсцінскага Ганну Язафату хрысцілі з хросным — ксяндзом Стэфанам Пазняком, пробашчам Койданаўскага касцёла; дзяўчынка памерла ў 16 тыдняў.",
+    "en": "Anna Józefata, daughter of parish priest Jan Zausciński, had as godfather Fr Stefan Poźniak, provost of the Kojdanava Catholic church; the girl died at sixteen weeks."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-05",
+   "kind": "fact",
+   "date": "1797–1834",
+   "source": "НИАБ, ф. 136, оп. 13, дд. 358б–1387",
+   "tag": {
+    "ru": "Священники Заусцинские",
+    "be": "Святары Заўсцінскія",
+    "en": "The Zausciński priests"
+   },
+   "text": {
+    "ru": "Почти 40 лет приход вели Заусцинские: Ян (до 1805), затем администратор Михаил; в книгах встречаются ещё Антоний, Ежи и Иероним Заусцинские, а крёстными детей пароха были асессор земского суда и местная шляхта.",
+    "be": "Амаль 40 гадоў парафію вялі Заўсцінскія: Ян (да 1805), потым адміністратар Міхал; у кнігах сустракаюцца яшчэ Антоні, Юрый і Геранім Заўсцінскія, а хроснымі дзяцей пароха былі асэсар земскага суда і мясцовая шляхта.",
+    "en": "For almost forty years the parish was run by the Zausciński family: Jan (until 1805), then administrator Michał; Antoni, Jerzy and Hieronim Zausciński also appear, and the priest's children had a land-court assessor and local gentry as godparents."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-06",
+   "kind": "record",
+   "date": "23.07.1800",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1339, л. 100",
+   "tag": {
+    "ru": "Комендарий костёла с семьёй",
+    "be": "Камендар касцёла з сям'ёй",
+    "en": "A married church administrator"
+   },
+   "text": {
+    "ru": "Крещена Елена Анеля, дочь Александра Фалевича — он записан комендарием Койдановского костёла — и Доминики из Барановских; крёстные — шляхта, в том числе майор Ян Сметанка.",
+    "be": "Ахрышчана Алена Анеля, дачка Аляксандра Фалевіча — ён запісаны камендарам Койданаўскага касцёла — і Дамінікі з Бараноўскіх; хросныя — шляхта, у тым ліку маёр Ян Смятанка.",
+    "en": "Helena Aniela was baptised, daughter of Aleksander Falewicz — recorded as administrator (komendarz) of the Kojdanava Catholic church — and Dominika née Baranowska; her godparents were gentry, including Major Jan Smetanka."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-07",
+   "kind": "record",
+   "date": "26.12.1805",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1344, лл. 313об, 396",
+   "tag": {
+    "ru": "Год комендаря Наревича",
+    "be": "Год камендара Наревіча",
+    "en": "Father Narewicz's year"
+   },
+   "text": {
+    "ru": "Комендарий Леон Наревич, служивший в Койданове в 1805–1806 годах, крестил здесь сына Якуба Яна и похоронил трёхлетнюю дочь Юстину.",
+    "be": "Камендар Леон Наревіч, які служыў у Койданаве ў 1805–1806 гадах, хрысціў тут сына Якуба Яна і пахаваў трохгадовую дачку Юстыну.",
+    "en": "Komendarz Leon Narewicz, who served at Kojdanava in 1805–1806, baptised his son Jakub Jan here and buried his three-year-old daughter Justyna."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-08",
+   "kind": "record",
+   "date": "21.10.1812",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 481об",
+   "tag": {
+    "ru": "Убит неизвестно кем",
+    "be": "Забіты невядома кім",
+    "en": "Killed by an unknown hand"
+   },
+   "text": {
+    "ru": "Адама Лагуновича из Койданова, 36 лет, нашли у дороги — «убит неизвестно кем»; похоронен без таинств.",
+    "be": "Адама Лагуновіча з Койданава, 36 гадоў, знайшлі каля дарогі — «забіты невядома кім»; пахаваны без сакрамэнтаў.",
+    "en": "Adam Łahunowicz, 36, was found by the road — “killed by an unknown person”; he was buried without the sacraments."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-09",
+   "kind": "record",
+   "date": "15.07.1811",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1344, л. 333об",
+   "tag": {
+    "ru": "Самоубийство",
+    "be": "Самагубства",
+    "en": "A suicide"
+   },
+   "text": {
+    "ru": "Записано, что мужчина «повесился без всякой причины» и умер без исповеди; имя читается неуверенно, место погребения не указано.",
+    "be": "Запісана, што мужчына «павесіўся без усякай прычыны» і памёр без споведзі; імя чытаецца няпэўна, месца пахавання не пазначана.",
+    "en": "The register says a man “hanged himself for no reason at all” and died unconfessed; his name is hard to read and no burial place is given."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-10",
+   "kind": "record",
+   "date": "21.02.1808",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1344, л. 323",
+   "tag": {
+    "ru": "Ночью в корчме",
+    "be": "Ноччу ў карчме",
+    "en": "At night in the tavern"
+   },
+   "text": {
+    "ru": "Дарку Дзерушкову (?), 42 лет, нашли ночью мёртвой в корчме; похоронена на черниковских могилках после следствия.",
+    "be": "Дарку Дзярушкову (?), 42 гадоў, знайшлі ноччу мёртвай у карчме; пахавана на чарнікаўскіх могілках пасля следства.",
+    "en": "Darka Dzieruszkowa (?), 42, was found dead at night in a tavern; she was buried in the Čarnikaŭščyna graveyard after an inquiry."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-11",
+   "kind": "record",
+   "date": "15.07.1814",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 504об",
+   "tag": {
+    "ru": "Утонул в Усе",
+    "be": "Утапіўся ў Усе",
+    "en": "Drowned in the Usa"
+   },
+   "text": {
+    "ru": "Демьян Хитез (?) из Койданова, 45 лет, случайно утонул в реке Усе и умер без таинств.",
+    "be": "Дзям'ян Хітэз (?) з Койданава, 45 гадоў, выпадкова ўтапіўся ў рацэ Усе і памёр без сакрамэнтаў.",
+    "en": "Dziemian Chitez (?) of Kojdanava, 45, accidentally drowned in the river Usa without the sacraments."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-12",
+   "kind": "record",
+   "date": "17.11.1814",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 505",
+   "tag": {
+    "ru": "Перевернулся воз",
+    "be": "Перакуліўся воз",
+    "en": "An overturned cart"
+   },
+   "text": {
+    "ru": "Михал Саразач (?) из Ледников, 35 лет, погиб, «едучи из лесу», придавленный перевернувшимся возом.",
+    "be": "Міхал Саразач (?) з Леднікаў, 35 гадоў, загінуў, «едучы з лесу», прыціснуты перакуленым возам.",
+    "en": "Michał Sarazacz (?) of Liedniki, 35, was killed “driving back from the forest”, crushed by his overturned cart."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-13",
+   "kind": "fact",
+   "date": "1817–1829",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 531; д. 1385, л. 162; д. 1386, л. 163",
+   "tag": {
+    "ru": "Асессор и уездный врач",
+    "be": "Асэсар і павятовы лекар",
+    "en": "The assessor and the district doctor"
+   },
+   "text": {
+    "ru": "С 1817 года при внезапных смертях тело осматривают власти: асессоры Людвик Козловский и Добровольский, а в 1829 году — уездный врач Нововейский; только после этого разрешали хоронить.",
+    "be": "З 1817 года пры раптоўных смерцях цела аглядаюць улады: асэсары Людвік Казлоўскі і Дабравольскі, а ў 1829 годзе — павятовы лекар Нававейскі; толькі пасля гэтага дазвалялі хаваць.",
+    "en": "From 1817, after sudden deaths the body was examined by officials — assessors Ludwik Kozłowski and Dobrowolski and, in 1829, the district doctor Nowowiejski — and only then could the burial take place."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-14",
+   "kind": "fact",
+   "date": "1830–1831",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386а, л. 163; д. 1387, л. 195",
+   "tag": {
+    "ru": "Койдановский госпиталь",
+    "be": "Койданаўскі шпіталь",
+    "en": "The Kojdanava hospital"
+   },
+   "text": {
+    "ru": "В записях 1830–1831 годов умершие поступают «из Койдановского госпиталя» и «из госпиталя Койдановской церкви» — при церкви был приют для бедных и больных.",
+    "be": "У запісах 1830–1831 гадоў памерлыя паступаюць «з Койданаўскага шпіталя» і «са шпіталя Койданаўскай царквы» — пры царкве быў прытулак для бедных і хворых.",
+    "en": "Entries of 1830–1831 record people dying “from the Kojdanava hospital” and “from the hospital of the Kojdanava church” — the church kept a shelter for the poor and sick."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-15",
+   "kind": "fact",
+   "date": "04–09.1831",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1387, лл. 194об–195об",
+   "tag": {
+    "ru": "Холера 1831 года",
+    "be": "Халера 1831 года",
+    "en": "Cholera of 1831"
+   },
+   "text": {
+    "ru": "С апреля по ноябрь 1831 года от холеры умерли 28 прихожан; в Дягильне за месяц не стало четверых Шабык — двух взрослых и двух малышей.",
+    "be": "З красавіка па лістапад 1831 года ад халеры памерлі 28 парафіян; у Дзягільне за месяц не стала чатырох Шабыкаў — двух дарослых і двух малых.",
+    "en": "Between April and November 1831 twenty-eight parishioners died of cholera; in Dziahilna four of the Szabyka family — two adults and two small children — died within a month."
+   },
+   "long": {
+    "ru": "Первые холерные смерти в Койданове записаны 10 апреля 1831 года — среди мещан самого местечка. Летом болезнь ушла по деревням: Маковчицы, Карачуны, Черниковщина, Дягильна. В Дягильне 14 и 15 июля умерли Евдокия Шабыкова, 39 лет, и Степан Шабыка, 31 год, а 18 и 19 августа — Янка, 5 лет, и Винцент, 4 года. Многие умерли без исповеди: священник не успевал. Всего за год похоронили 102 человека — второй по смертности год после 1813-го.",
+    "be": "Першыя халерныя смерці ў Койданаве запісаныя 10 красавіка 1831 года — сярод мяшчан самога мястэчка. Летам хвароба пайшла па вёсках: Макаўчыцы, Карачуны, Чарнікаўшчына, Дзягільна. У Дзягільне 14 і 15 ліпеня памерлі Еўдакія Шабыкова, 39 гадоў, і Сцяпан Шабыка, 31 год, а 18 і 19 жніўня — Янка, 5 гадоў, і Вінцэнт, 4 гады. Многія памерлі без споведзі: святар не паспяваў. Усяго за год пахавалі 102 чалавекі — другі па смяротнасці год пасля 1813-га.",
+    "en": "The first cholera deaths in Kojdanava were recorded on 10 April 1831, among the townspeople. In summer the disease moved into the villages: Makaŭčycy, Karačuny, Čarnikaŭščyna, Dziahilna. In Dziahilna Eudokija Szabykowa, 39, and Ściepan Szabyka, 31, died on 14 and 15 July, and Janka, 5, and Wincenty, 4, on 18 and 19 August. Many died unconfessed, as the priest could not keep up. The year saw 102 burials in all — the deadliest after 1813."
+   }
+  },
+  {
+   "id": "KOJ-F-16",
+   "kind": "record",
+   "date": "17.05.1821",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1368, л. 7об",
+   "tag": {
+    "ru": "«120 лет»",
+    "be": "«120 гадоў»",
+    "en": "“Aged 120”"
+   },
+   "text": {
+    "ru": "Похоронен Ян Мышка из Маковчиц — в книге «лет 120»; возраст, конечно, преувеличен, но это рекорд книг прихода.",
+    "be": "Пахаваны Ян Мышка з Макаўчыц — у кнізе «гадоў 120»; узрост, вядома, перабольшаны, але гэта рэкорд кніг парафіі.",
+    "en": "Jan Myszka of Makaŭčycy was buried “aged 120” — surely an exaggeration, but a record for the parish registers."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-17",
+   "kind": "record",
+   "date": "30.08.1806",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1344, л. 315",
+   "tag": {
+    "ru": "108 лет и без имени",
+    "be": "108 гадоў і без імя",
+    "en": "108 years and no name"
+   },
+   "text": {
+    "ru": "В Черниковщине похоронен мужчина 108 лет — писарь так и не вписал его имя.",
+    "be": "У Чарнікаўшчыне пахаваны мужчына 108 гадоў — пісар так і не ўпісаў яго імя.",
+    "en": "A man of 108 was buried at Čarnikaŭščyna — the scribe never wrote in his name."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-18",
+   "kind": "record",
+   "date": "06.01.1828",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1385, л. 161",
+   "tag": {
+    "ru": "Сгорела",
+    "be": "Згарэла",
+    "en": "Burned to death"
+   },
+   "text": {
+    "ru": "Марута Зарубова из Маковчиц, 35 лет, умерла «от случайного сожжения».",
+    "be": "Марута Зарубава з Макаўчыц, 35 гадоў, памерла «ад выпадковага спалення».",
+    "en": "Maruta Zarubowa of Makaŭčycy, 35, died “from accidental burning”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-19",
+   "kind": "fact",
+   "date": "1890–1896",
+   "source": "НИАБ, ф. 136, оп. 21, д. 83",
+   "tag": {
+    "ru": "Переход в православие",
+    "be": "Пераход у праваслаўе",
+    "en": "Converts to Orthodoxy"
+   },
+   "text": {
+    "ru": "В 1890–1896 годах в книгу крещений вписаны 13 взрослых, присоединённых к православию, — в основном католички перед свадьбой с православными, а также двое бывших старообрядцев.",
+    "be": "У 1890–1896 гадах у кнігу хрышчэнняў упісаны 13 дарослых, далучаных да праваслаўя, — пераважна каталічкі перад вяселлем з праваслаўнымі, а таксама двое былых старавераў.",
+    "en": "Between 1890 and 1896 thirteen adults received into Orthodoxy were entered in the baptism register — mostly Catholic women before marrying Orthodox men, and two former Old Believers."
+   },
+   "long": {
+    "ru": "После 1839 года Койдановская церковь стала православной, и в книгах 1880–1890-х годов видна повседневная граница двух исповеданий. Обычно присоединяли девушек-католичек за несколько дней до свадьбы: Юлию Хоменко 1 ноября 1890 года (венчание 4 ноября), Эмилию Шацило в январе 1891-го (венчание 3 февраля). В 1894 году присоединили сестёр Анну и Елену Катковских (?), 19 и 16 лет. В 1895 и 1896 годах к православию присоединили крестьянина Косьму Смирнова и девушку Екатерину Карташеву из старообрядцев-беспоповцев. Присоединения совершал протоиерей Зенон Завитневич.",
+    "be": "Пасля 1839 года Койданаўская царква стала праваслаўнай, і ў кнігах 1880–1890-х гадоў бачная паўсядзённая мяжа двух веравызнанняў. Звычайна далучалі дзяўчат-каталічак за некалькі дзён да вяселля: Юлію Хоменка 1 лістапада 1890 года (вянчанне 4 лістапада), Эмілію Шацілу ў студзені 1891-га (вянчанне 3 лютага). У 1894 годзе далучылі сясцёр Ганну і Алену Каткоўскіх (?), 19 і 16 гадоў. У 1895 і 1896 гадах да праваслаўя далучылі селяніна Касьму Смірнова і дзяўчыну Кацярыну Карташову са старавераў-беспапоўцаў. Далучэнні здзяйсняў протаіерэй Зянон Завітневіч.",
+    "en": "After 1839 the Kojdanava church became Orthodox, and the registers of the 1880s–1890s show the everyday boundary between two confessions. Most often Catholic girls were received a few days before their weddings: Julia Chomienko on 1 November 1890 (married 4 November), Emilia Szaciło in January 1891 (married 3 February). In 1894 the sisters Anna and Elena Katkowska (?), aged 19 and 16, were received. In 1895 and 1896 the peasant Kuźma Smirnow and a girl, Jekaterina Kartaszowa, were received from the priestless Old Believers. The receptions were performed by Archpriest Zenon Zawitniewicz."
+   }
+  },
+  {
+   "id": "KOJ-F-20",
+   "kind": "record",
+   "date": "05.11.1889",
+   "source": "НИАБ, ф. 136, оп. 21, д. 83",
+   "tag": {
+    "ru": "Жених 65, невеста 19",
+    "be": "Жаніх 65, нявеста 19",
+    "en": "Groom 65, bride 19"
+   },
+   "text": {
+    "ru": "Дворянин Платон Сакович, 65 лет, вторым браком венчался с 19-летней католичкой Элеонорой Валицкой (?); в 1891 году она, уже вдова (?), перешла в православие.",
+    "be": "Дваранін Платон Саковіч, 65 гадоў, другім шлюбам вянчаўся з 19-гадовай каталічкай Элеанорай Валіцкай (?); у 1891 годзе яна, ужо ўдава (?), перайшла ў праваслаўе.",
+    "en": "The nobleman Platon Sakowicz, 65, married the 19-year-old Catholic Eleonora Walicka (?) as his second wife; in 1891, apparently already a widow, she converted to Orthodoxy."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-21",
+   "kind": "fact",
+   "date": "1886–1896",
+   "source": "подсчёт, НИАБ, ф. 136, оп. 21, д. 83",
+   "tag": {
+    "ru": "Смешанные браки",
+    "be": "Змешаныя шлюбы",
+    "en": "Mixed marriages"
+   },
+   "text": {
+    "ru": "Из 305 браков 1886–1896 годов в 43 один из супругов был католиком — такие пары венчались в православной церкви.",
+    "be": "З 305 шлюбаў 1886–1896 гадоў у 43 адзін з мужа і жонкі быў католікам — такія пары вянчаліся ў праваслаўнай царкве.",
+    "en": "Of 305 marriages in 1886–1896, 43 involved a Catholic partner — such couples were married in the Orthodox church."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-22",
+   "kind": "fact",
+   "date": "1886–1896",
+   "source": "подсчёт, НИАБ, ф. 136, оп. 21, д. 83",
+   "tag": {
+    "ru": "Женихи из запаса",
+    "be": "Жаніхі з запасу",
+    "en": "Grooms from the reserve"
+   },
+   "text": {
+    "ru": "Женихами часто бывают «запасные рядовые» и унтер-офицеры — после введения всеобщей воинской повинности почти каждый мужчина проходил службу.",
+    "be": "Жаніхамі часта бываюць «запасныя радавыя» і унтэр-афіцэры — пасля ўвядзення ўсеагульнай воінскай павіннасці амаль кожны мужчына праходзіў службу.",
+    "en": "Grooms are often “reserve privates” and NCOs — after universal conscription was introduced almost every man did military service."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-23",
+   "kind": "fact",
+   "date": "1883",
+   "source": "НИАБ, ф. 136, оп. 21, д. 78",
+   "tag": {
+    "ru": "Койданов 1880-х в крестинах",
+    "be": "Койданаў 1880-х на хрысцінах",
+    "en": "1880s Kojdanava at the font"
+   },
+   "text": {
+    "ru": "В крёстных и родителях 1883 года — урядник, смотритель Койдановской почтовой станции, сын обер-офицера и дочь мирового судьи, фельдшер, псаломщики: город растёт рядом с железной дорогой.",
+    "be": "Сярод хросных і бацькоў 1883 года — ураднік, наглядчык Койданаўскай паштовай станцыі, сын обер-афіцэра і дачка міравога суддзі, фельчар, псаломшчыкі: горад расце побач з чыгункай.",
+    "en": "Godparents and parents in 1883 include a police constable, the superintendent of the Kojdanava post station, an officer's son and a justice of the peace's daughter, a medical assistant and psalm-readers — a town growing beside the railway."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-24",
+   "kind": "fact",
+   "date": "1797–1896",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Двойни",
+    "be": "Двайняты",
+    "en": "Twins"
+   },
+   "text": {
+    "ru": "В 1797–1834 годах крещено около 28 пар близнецов, в 1882–1896 — около 20.",
+    "be": "У 1797–1834 гадах ахрышчана каля 28 пар блізнят, у 1882–1896 — каля 20.",
+    "en": "About 28 pairs of twins were baptised in 1797–1834 and about 20 in 1882–1896."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-25",
+   "kind": "fact",
+   "date": "1797–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях 1797–1834 годов встречаются Гармазы (158), Калечицы (82), Будаи (59) и Лагуновичи (45).",
+    "be": "Найчасцей у хрышчэннях 1797–1834 гадоў сустракаюцца Гармазы (158), Калечыцы (82), Будаі (59) і Лагуновічы (45).",
+    "en": "The most frequent surnames in the baptisms of 1797–1834 are Harmaza (158), Kaleczyc (82), Budaj (59) and Łahunowicz (45)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOJ-F-26",
+   "kind": "fact",
+   "date": "1797–1896",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 4673 крещения, 1030 браков и 2046 погребений: униатские книги 1797–1834 и православные 1882–1896 годов (погребений за них нет).",
+    "be": "У індэксе 4673 хрышчэнні, 1030 шлюбаў і 2046 пахаванняў: уніяцкія кнігі 1797–1834 і праваслаўныя 1882–1896 гадоў (пахаванняў за іх няма).",
+    "en": "The index holds 4,673 baptisms, 1,030 marriages and 2,046 burials: Uniate registers of 1797–1834 and Orthodox ones of 1882–1896 (no burials for the latter)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 358б",
+   "years": "1797",
+   "records": "крещения 88, браки 30, погребения 32",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1329",
+   "years": "1798",
+   "records": "крещения 88, браки 22, погребения 61",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-65YJ?i=64"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1333",
+   "years": "1799",
+   "records": "крещения 111, браки 15, погребения 57",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XJC7?i=992"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1339",
+   "years": "1800",
+   "records": "крещения 58, браки 16, погребения 69",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Z9C5-6?i=604"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1344",
+   "years": "1801–1811",
+   "records": "крещения 651, браки 194, погребения 510",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QS2N-2?i=737&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 494",
+   "years": "1801",
+   "records": "крещения 29, браки 4, погребения 32",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1295",
+   "years": "1812–1817",
+   "records": "крещения 332, браки 137, погребения 379",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-DW8K-7?i=651&cc=4158550&cat=784537&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1358",
+   "years": "1818",
+   "records": "браки 19",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQLP?i=20&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1359",
+   "years": "1818",
+   "records": "крещения 65",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQF6?i=189&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1360",
+   "years": "1818",
+   "records": "погребения 40",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q7ST?i=317&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1362",
+   "years": "1819",
+   "records": "крещения 63",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQZ7?i=456&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 32",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQYQ?i=633&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1364",
+   "years": "1819",
+   "records": "погребения 47",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQPT?i=754&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1365",
+   "years": "1820",
+   "records": "крещения 63",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q3YD?i=849&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1366",
+   "years": "1820",
+   "records": "погребения 45",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q73N?i=1038&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1367",
+   "years": "1820",
+   "records": "браки 22",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-7SBL-N?i=70"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1368",
+   "years": "1821",
+   "records": "погребения 31",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-7SBN-W?i=172"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1370",
+   "years": "1821",
+   "records": "крещения 75",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-7S1B-3?i=359"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1371",
+   "years": "1822",
+   "records": "браки 12",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-7S1T-6?i=629"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1377",
+   "years": "1822",
+   "records": "крещения 32",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-7SBH-2?i=990"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1379",
+   "years": "1822",
+   "records": "погребения 50",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q3LK-3"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1380",
+   "years": "1823",
+   "records": "крещения 39, погребения 51",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q3G1-K?i=330"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1381",
+   "years": "1824",
+   "records": "крещения 65, браки 33, погребения 51",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q3GJ-9?i=851"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1382",
+   "years": "1825",
+   "records": "крещения 62, браки 23, погребения 41",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-89FP-3?i=133"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1383",
+   "years": "1826",
+   "records": "крещения 64, браки 11, погребения 46",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-89F8-G?i=551"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "years": "1827",
+   "records": "крещения 87, браки 34, погребения 52",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-89N6-1?i=933"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1385",
+   "years": "1828",
+   "records": "крещения 74, браки 18, погребения 59",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-6381-3?i=176"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386",
+   "years": "1829",
+   "records": "крещения 67, браки 20, погребения 61",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-636T-5?i=544"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "крещения 72, браки 22, погребения 60",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-63NQ-L?i=904"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "years": "1831",
+   "records": "крещения 72, браки 9, погребения 102",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-QSFD-W?i=165"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1832",
+   "records": "крещения 78, браки 27, погребения 69",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-QS6N-9?i=642"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1390",
+   "years": "1833",
+   "records": "крещения 76, браки 8, погребения 59",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-QSD7-R?i=1078"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391",
+   "years": "1834",
+   "records": "крещения 81, браки 17, погребения 42",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSN2-P?i=426"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 21, д. 78",
+   "years": "1882–1886",
+   "records": "крещения 459",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 21, д. 83",
+   "years": "1886–1896",
+   "records": "крещения 1722, браки 305",
+   "link": ""
+  }
+ ],
+ "alt": "Койданово Койданов Койданава Дзержинск Дзяржынск Kojdanów Kojdanava Koidanovo Dzerzhinsk",
+ "sheet": "1_hyV9MLSx9ir_x_9qAa6Bmeu8FMi0EzTN5J5OLBH1fs"
+}

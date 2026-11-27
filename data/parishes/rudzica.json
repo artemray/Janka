@@ -1,0 +1,680 @@
+{
+ "id": "rudzica",
+ "name": {
+  "ru": "Рудица",
+  "be": "Рудзіца",
+  "en": "Rudzica"
+ },
+ "church": {
+  "ru": "Преображенская церковь, униатская · Минский повет",
+  "be": "Царква Праабражэння Гасподняга, уніяцкая · Мінскі павет",
+  "en": "Church of the Transfiguration, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "panorama": "img/rudzica-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь Преображения Господня в Рудице Минского повета. Книги начинаются с 1756 года, браки — с 1763-го; подлинные книги дополнены копиями для консистории. Почти полвека, до 1811 года, приход вели священники Верниковские, затем Григорий Пархимович. В приход входили Боровая, Старинки, Рудица и Старая Рудица, Лучицы, Волка, Петрашевичи, Великое Село и Микуличи.",
+  "be": "Уніяцкая царква Праабражэння Гасподняга ў Рудзіцы Мінскага павета. Кнігі пачынаюцца з 1756 года, шлюбы — з 1763-га; сапраўдныя кнігі дапоўненыя копіямі для кансісторыі. Амаль паўстагоддзя, да 1811 года, парафію вялі святары Вернікоўскія, потым Рыгор Пархімовіч. У парафію ўваходзілі Баравая, Старынкі, Рудзіца і Старая Рудзіца, Лучыцы, Волька, Петрашэвічы, Вялікае Сяло і Мікулічы.",
+  "en": "The Uniate Church of the Transfiguration at Rudzica, Minsk district. The registers begin in 1756, marriages in 1763; the original books are supplemented by copies made for the consistory. For almost half a century, until 1811, the parish was run by the Wiernikowski priests, then by Grzegorz Parchimowicz. It included Baravaja, Starynki, Rudzica and Old Rudzica, Lučycy, Volka, Pietrašavičy, Vialikaje Sialo and Mikuličy."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/rudzica/kreshchenija.csv",
+  "braki": "data/parishes/rudzica/braki.csv",
+  "pogrebenija": "data/parishes/rudzica/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/rudzica-1756-1839-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/rudzica-1756-1839.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/rudzica/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/rudzica/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/rudzica/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "крещений нет за 1757–1761 и 1764–1767, браков — за 1791–1796; погребения — с 1797 года; после 1834 года — только крещения",
+  "be": "хрышчэнняў няма за 1757–1761 і 1764–1767, шлюбаў — за 1791–1796; пахаванні — з 1797 года; пасля 1834 года — толькі хрышчэнні",
+  "en": "no baptisms for 1757–1761 or 1764–1767 and no marriages for 1791–1796; burials from 1797; only baptisms after 1834"
+ },
+ "finds": [
+  {
+   "id": "RUD-F-01",
+   "kind": "fact",
+   "date": "1756–1811",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1307",
+   "tag": {
+    "ru": "Старейшая книга с перепутанными листами",
+    "be": "Найстарэйшая кніга з пераблытанымі лістамі",
+    "en": "The oldest register, with jumbled leaves"
+   },
+   "text": {
+    "ru": "Подлинная книга Рудицы начинается с 1756 года; в ней вклеенные и перепутанные листы, а браки идут с 1763 года — 615 венчаний до 1790-го.",
+    "be": "Сапраўдная кніга Рудзіцы пачынаецца з 1756 года; у ёй уклееныя і пераблытаныя лісты, а шлюбы ідуць з 1763 года — 615 вянчанняў да 1790-га.",
+    "en": "The original Rudzica register begins in 1756; it has pasted-in and jumbled leaves, and its marriages run from 1763 — 615 weddings up to 1790."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-02",
+   "kind": "fact",
+   "date": "1756–1811",
+   "source": "НИАБ, ф. 136, оп. 13, дд. 1307, 1322, 1327",
+   "tag": {
+    "ru": "Династия Верниковских",
+    "be": "Дынастыя Вернікоўскіх",
+    "en": "The Wiernikowski dynasty"
+   },
+   "text": {
+    "ru": "Полвека приход вели Верниковские: Леонард «из Олешна», декан минский (1756–1780), Иосафат, Флориан (1783–1804), Клеменс и Игнатий (до 1811).",
+    "be": "Паўстагоддзя парафію вялі Вернікоўскія: Леанард «з Алешна», дэкан мінскі (1756–1780), Язафат, Фларыян (1783–1804), Клеменс і Ігнацій (да 1811).",
+    "en": "For half a century the parish was run by the Wiernikowskis: Leonard “of Oleszno”, Dean of Minsk (1756–1780), Józafat, Floryan (1783–1804), Klemens and Ignacy (until 1811)."
+   },
+   "long": {
+    "ru": "Униатское духовенство было наследственным, и Рудица — яркий пример. С 1750-х годов записи подписывает «X. Leonard z Oleszna Wiernikowski, dziekan miński, paroch rudzicki» — позже он подписывается «экс-деканом». В 1770-х рядом с ним крестит Иосафат Верниковский, с 1783 по 1804 год приход ведёт Флориан Верниковский, затем Клеменс (1805–1807) и Игнатий (1810–1811). Лишь с 1811 года в книгах появляется администратор Григорий Пархимович из другой семьи. Шляхетское прозвание «z Oleszna» показывает, что Верниковские считали себя шляхтой.",
+    "be": "Уніяцкае духавенства было спадчынным, і Рудзіца — яскравы прыклад. З 1750-х гадоў запісы падпісвае «X. Leonard z Oleszna Wiernikowski, dziekan miński, paroch rudzicki» — пазней ён падпісваецца «экс-дэканам». У 1770-х побач з ім хрысціць Язафат Вернікоўскі, з 1783 па 1804 год парафію вядзе Фларыян Вернікоўскі, потым Клеменс (1805–1807) і Ігнацій (1810–1811). Толькі з 1811 года ў кнігах з'яўляецца адміністратар Рыгор Пархімовіч з іншай сям'і. Шляхецкая мянушка «z Oleszna» паказвае, што Вернікоўскія лічылі сябе шляхтай.",
+    "en": "The Uniate clergy were hereditary, and Rudzica is a striking example. From the 1750s entries are signed “X. Leonard z Oleszna Wiernikowski, Dean of Minsk, parish priest of Rudzica” — later he signs as “ex-dean”. In the 1770s Józafat Wiernikowski also baptises, from 1783 to 1804 Floryan Wiernikowski runs the parish, followed by Klemens (1805–1807) and Ignacy (1810–1811). Only in 1811 does administrator Grzegorz Parchimowicz, from another family, appear. The gentry style “z Oleszna” shows the Wiernikowskis regarded themselves as nobility."
+   }
+  },
+  {
+   "id": "RUD-F-03",
+   "kind": "fact",
+   "date": "1813",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, лл. 242–246",
+   "tag": {
+    "ru": "1813 год",
+    "be": "1813 год",
+    "en": "The year 1813"
+   },
+   "text": {
+    "ru": "В 1813 году похоронено 72 человека — в два с половиной раза больше обычного; пик пришёлся на март и май, как и в соседнем Койданове после войны 1812 года.",
+    "be": "У 1813 годзе пахавана 72 чалавекі — у два з паловай разы больш, чым звычайна; пік прыпаў на сакавік і май, як і ў суседнім Койданаве пасля вайны 1812 года.",
+    "en": "In 1813, 72 people were buried — two and a half times the usual number; the peak came in March and May, as in neighbouring Kojdanava after the war of 1812."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-04",
+   "kind": "fact",
+   "date": "1827",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "tag": {
+    "ru": "Оспа 1827 года",
+    "be": "Воспа 1827 года",
+    "en": "Smallpox in 1827"
+   },
+   "text": {
+    "ru": "В 1827 году от оспы умерли 21 человек — почти все дети.",
+    "be": "У 1827 годзе ад воспы памёр 21 чалавек — амаль усе дзеці.",
+    "en": "In 1827 smallpox killed twenty-one people, almost all children."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-05",
+   "kind": "record",
+   "date": "27.07.1833",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1390, л. 186об",
+   "tag": {
+    "ru": "Убит молнией",
+    "be": "Забіты маланкай",
+    "en": "Killed by lightning"
+   },
+   "text": {
+    "ru": "Михал Волохонович, 70 лет, был «убит громом».",
+    "be": "Міхал Валахановіч, 70 гадоў, быў «забіты громам».",
+    "en": "Michał Wołochonowicz, 70, was “killed by a thunderbolt”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-06",
+   "kind": "record",
+   "date": "20.07.1829",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386, л. 147",
+   "tag": {
+    "ru": "Утонули сёстры",
+    "be": "Утапіліся сёстры",
+    "en": "Two sisters drowned"
+   },
+   "text": {
+    "ru": "В Куликах в один день утонули сёстры Розала и Марыся Куликувны, шести и пяти лет.",
+    "be": "У Куліках у адзін дзень утапіліся сёстры Розала і Марыся Кулікоўны, шасці і пяці гадоў.",
+    "en": "At Kuliki the sisters Rozala and Marysia Kulikówna, aged six and five, drowned on the same day."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-07",
+   "kind": "record",
+   "date": "21.03.1807",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1327, л. 424об",
+   "tag": {
+    "ru": "Убит деревом в пуще",
+    "be": "Забіты дрэвам у пушчы",
+    "en": "Killed by a tree in the forest"
+   },
+   "text": {
+    "ru": "Улас Волохнович (?) из Рудицы, 60 лет, «случайно в пуще убит деревом»; в 1829 году так же погиб Микита Колесник из Рудни.",
+    "be": "Улас Валахновіч (?) з Рудзіцы, 60 гадоў, «выпадкова ў пушчы забіты дрэвам»; у 1829 годзе гэтак жа загінуў Мікіта Калеснік з Рудні.",
+    "en": "Ułas Wałachnowicz (?) of Rudzica, 60, was “accidentally killed by a tree in the forest”; Mikita Kalaśnik of Rudnia died the same way in 1829."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-08",
+   "kind": "record",
+   "date": "23.06.1811",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1327, л. 435",
+   "tag": {
+    "ru": "Внезапная смерть в воде",
+    "be": "Раптоўная смерць у вадзе",
+    "en": "A sudden death in the water"
+   },
+   "text": {
+    "ru": "Настуся Волохонович из Старой Рудицы, 30 лет, утонула — «неожиданной смертью».",
+    "be": "Настуся Валахановіч са Старой Рудзіцы, 30 гадоў, утапілася — «нечаканай смерцю».",
+    "en": "Nastusia Wałachanowiczowa of Old Rudzica, 30, drowned — “by an unexpected death”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-09",
+   "kind": "record",
+   "date": "18.08.1806",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1327, л. 421об",
+   "tag": {
+    "ru": "105 лет",
+    "be": "105 гадоў",
+    "en": "Aged 105"
+   },
+   "text": {
+    "ru": "Похоронен Микита Баран из Великого Села, 105 лет; в книгах Рудицы ещё не меньше шести столетних.",
+    "be": "Пахаваны Мікіта Баран з Вялікага Сяла, 105 гадоў; у кнігах Рудзіцы яшчэ не менш за шэсць стогадовых.",
+    "en": "Mikita Baran of Vialikaje Sialo was buried aged 105; the Rudzica registers record at least six more centenarians."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-10",
+   "kind": "record",
+   "date": "21.02.1813",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 242об",
+   "tag": {
+    "ru": "110 лет?",
+    "be": "110 гадоў?",
+    "en": "Aged 110?"
+   },
+   "text": {
+    "ru": "Похоронен Василь Пугач из Боровой — в книге, по-видимому, 110 лет.",
+    "be": "Пахаваны Васіль Пугач з Баравой — у кнізе, па ўсім відаць, 110 гадоў.",
+    "en": "Wasil Puhacz of Baravaja was buried, apparently aged 110."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-11",
+   "kind": "record",
+   "date": "17.01.1774",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1307, л. 559об",
+   "tag": {
+    "ru": "«Отца нет, ибо не знаем»",
+    "be": "«Бацькі няма, бо не ведаем»",
+    "en": "“No father, for we know none”"
+   },
+   "text": {
+    "ru": "Крещены близнецы Пётр и Антоний, сыновья Настасии Декевич (?); в графе отца — «без отца, ибо нет о нём сведений».",
+    "be": "Ахрышчаны блізняты Пётр і Антоні, сыны Настассі Дзекевіч (?); у графе бацькі — «без бацькі, бо няма звестак пра яго».",
+    "en": "The twins Piotr and Antoni, sons of Nastazja Dziekiewicz (?), were baptised; the father's entry reads “without a father, for there is no knowledge of him”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-12",
+   "kind": "record",
+   "date": "07.07.1776",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1307, л. 575",
+   "tag": {
+    "ru": "Кума — экономова",
+    "be": "Кума — эканомава",
+    "en": "The steward's wife as godmother"
+   },
+   "text": {
+    "ru": "Шляхетского сына Яна Кунцевича крестили «с воды»; крёстная — экономова рудицкая.",
+    "be": "Шляхецкага сына Яна Кунцэвіча хрысцілі «з вады»; хросная — эканомава рудзіцкая.",
+    "en": "Jan Kuncewicz, a gentry son, was baptised “with water”; his godmother was the wife of the Rudzica estate steward."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-13",
+   "kind": "fact",
+   "date": "13–15.12.1798",
+   "source": "Копия метрик Рудицкой церкви за 1798 г., лл. 94об–96",
+   "tag": {
+    "ru": "Деканская визитация",
+    "be": "Дэканская візітацыя",
+    "en": "The dean's visitation"
+   },
+   "text": {
+    "ru": "В декабре 1798 года копии проверил декан минский, каноник киевский Франциск Будай.",
+    "be": "У снежні 1798 года копіі праверыў дэкан мінскі, канонік кіеўскі Францішак Будай.",
+    "en": "In December 1798 the copies were checked by Franciszek Buday, Dean of Minsk and Canon of Kyiv."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-14",
+   "kind": "fact",
+   "date": "1773–1784",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1307, лл. 418, 436об",
+   "tag": {
+    "ru": "Восемь свадеб в день",
+    "be": "Восем вяселляў у дзень",
+    "en": "Eight weddings in a day"
+   },
+   "text": {
+    "ru": "14 мая 1773 и 30 июля 1784 года в Рудице венчали по восемь пар в один день.",
+    "be": "14 мая 1773 і 30 ліпеня 1784 года ў Рудзіцы вянчалі па восем пар у адзін дзень.",
+    "en": "On 14 May 1773 and 30 July 1784 eight couples were married at Rudzica in a single day."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-15",
+   "kind": "fact",
+   "date": "1763–1834",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Осенние свадьбы",
+    "be": "Восеньскія вяселлі",
+    "en": "Autumn weddings"
+   },
+   "text": {
+    "ru": "Из 1244 браков больше всего пришлось на октябрь (256) и ноябрь (209); в марте и декабре не венчали.",
+    "be": "З 1244 шлюбаў найбольш прыпала на кастрычнік (256) і лістапад (209); у сакавіку і снежні не вянчалі.",
+    "en": "Of 1,244 marriages the most fell in October (256) and November (209); none were held in March or December."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-16",
+   "kind": "fact",
+   "date": "1756–1839",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Двойни и внебрачные",
+    "be": "Двайняты і пазашлюбныя",
+    "en": "Twins and children born out of wedlock"
+   },
+   "text": {
+    "ru": "В книгах около 39 пар близнецов и 44 внебрачных ребёнка.",
+    "be": "У кнігах каля 39 пар блізнят і 44 пазашлюбныя дзіцяці.",
+    "en": "The registers contain about 39 pairs of twins and 44 children born out of wedlock."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-17",
+   "kind": "fact",
+   "date": "1797",
+   "source": "Метрическая тетрадь Рудицкой церкви 1797 г., л. 203",
+   "tag": {
+    "ru": "Экстракт сходится",
+    "be": "Экстракт сыходзіцца",
+    "en": "The summary tallies"
+   },
+   "text": {
+    "ru": "В русской тетради 1797 года (№ 31) экстракт сходится с текстом: родилось 85, браков 17, умерло 16.",
+    "be": "У рускім сшытку 1797 года (№ 31) экстракт сыходзіцца з тэкстам: нарадзілася 85, шлюбаў 17, памерла 16.",
+    "en": "In the Russian-language register of 1797 (No. 31) the summary matches the entries: 85 births, 17 marriages, 16 deaths."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-18",
+   "kind": "fact",
+   "date": "1756–1839",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Волохановичи (более 200 в разных написаниях), Чурылы (134), Шишковцы (114) и Быстримовичи (109).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Валахановічы (больш за 200 у розных напісаннях), Чурылы (134), Шышкоўцы (114) і Быстрымовічы (109).",
+    "en": "The most frequent surnames in the baptisms are Wołachanowicz (over 200 in various spellings), Czuryło (134), Szyszkowiec (114) and Bystrymowicz (109)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RUD-F-19",
+   "kind": "fact",
+   "date": "1756–1839",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 5409 крещений, 1244 брака и 1122 погребения; больше всего крещений — из Боровой, Старинок, Рудицы и Лучиц.",
+    "be": "У індэксе 5409 хрышчэнняў, 1244 шлюбы і 1122 пахаванні; найбольш хрышчэнняў — з Баравой, Старынак, Рудзіцы і Лучыц.",
+    "en": "The index holds 5,409 baptisms, 1,244 marriages and 1,122 burials; most baptisms come from Baravaja, Starynki, Rudzica and Lučycy."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1307",
+   "years": "1756–1811",
+   "records": "крещения 2252, браки 615",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1322",
+   "years": "1791–1816",
+   "records": "крещения 1161",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-DSH9-Q?i=628&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "Метрическая тетрадь № 31 Рудицкой Преображенской церкви за 1797 г. (Минская протопопия), по-русски (шифр не установлен)",
+   "years": "1797",
+   "records": "крещения 85, браки 17, погребения 16",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Рудицкой церкви за 1798 г. (шифр не установлен)",
+   "years": "1798",
+   "records": "крещения 69, браки 16, погребения 34",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Рудицкой церкви за 1799 г. (шифр не установлен)",
+   "years": "1799",
+   "records": "крещения 67, браки 16, погребения 27",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Рудицкой церкви за 1800 г. (шифр не установлен)",
+   "years": "1800",
+   "records": "крещения 19, браки 22, погребения 41",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1327",
+   "years": "1801–1811",
+   "records": "крещения 428, браки 178, погребения 242",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-ZS9K-X?i=364&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 14, д. 494",
+   "years": "1801",
+   "records": "крещения 61, браки 18, погребения 28",
+   "link": ""
+  },
+  {
+   "code": "лист не указан",
+   "years": "1801–1802",
+   "records": "крещения 2",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1295",
+   "years": "1812–1817",
+   "records": "крещения 157, браки 68, погребения 161",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-DWDH-5?i=367&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1359",
+   "years": "1818",
+   "records": "крещения 32",
+   "link": "https://www.familysearch.org/search/film/007766977?i=219&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1360",
+   "years": "1818",
+   "records": "погребения 16",
+   "link": "https://www.familysearch.org/search/film/007766977?i=334&cat=784537"
+  },
+  {
+   "code": "Копия метрик браков Рудицкой церкви за 1818 г. (шифр не установлен)",
+   "years": "1818",
+   "records": "браки 12",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1362",
+   "years": "1819",
+   "records": "крещения 28",
+   "link": "https://www.familysearch.org/search/film/007766977?i=471&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 25",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1364",
+   "years": "1819",
+   "records": "погребения 13",
+   "link": "https://www.familysearch.org/search/film/007766977?i=764&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1365",
+   "years": "1820",
+   "records": "крещения 36",
+   "link": "https://www.familysearch.org/search/film/007766977?i=1013&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1366",
+   "years": "1820",
+   "records": "погребения 20",
+   "link": "https://www.familysearch.org/search/film/007767021?i=48&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1367",
+   "years": "1820",
+   "records": "браки 13",
+   "link": "https://www.familysearch.org/search/film/007767021?i=65&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1368",
+   "years": "1821",
+   "records": "погребения 20",
+   "link": "https://www.familysearch.org/search/film/007767021?i=202&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1370",
+   "years": "1821",
+   "records": "крещения 45",
+   "link": "https://www.familysearch.org/search/film/007767021?i=440&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1371",
+   "years": "1822",
+   "records": "браки 8",
+   "link": "https://www.familysearch.org/search/film/007767021?i=643&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1377",
+   "years": "1822",
+   "records": "крещения 24",
+   "link": "https://www.familysearch.org/search/film/007767021?i=1001&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1379",
+   "years": "1822",
+   "records": "погребения 37",
+   "link": "https://www.familysearch.org/search/film/007767020?i=128&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1380",
+   "years": "1823",
+   "records": "крещения 43, браки 26, погребения 29",
+   "link": "https://www.familysearch.org/search/film/007767020?i=324&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1381",
+   "years": "1824",
+   "records": "крещения 50, браки 32, погребения 37",
+   "link": "https://www.familysearch.org/search/film/007767020?i=821&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1382",
+   "years": "1825",
+   "records": "крещения 66, браки 16, погребения 21",
+   "link": "https://www.familysearch.org/search/film/007767014?i=104&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1383",
+   "years": "1826",
+   "records": "крещения 60, браки 28, погребения 39",
+   "link": "https://www.familysearch.org/search/film/007767014?i=534&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "years": "1827",
+   "records": "крещения 63, браки 18, погребения 50",
+   "link": "https://www.familysearch.org/search/film/007767014?i=914&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1385",
+   "years": "1828",
+   "records": "крещения 66, браки 15, погребения 34",
+   "link": "https://www.familysearch.org/search/film/007767015?i=155&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386",
+   "years": "1829",
+   "records": "крещения 67, браки 28, погребения 43",
+   "link": "https://www.familysearch.org/search/film/007767015?i=522&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "крещения 59, браки 13, погребения 41",
+   "link": "https://www.familysearch.org/search/film/007767015?i=880&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "years": "1830–1831",
+   "records": "крещения 83, браки 14, погребения 47",
+   "link": "https://www.familysearch.org/search/film/007767018?i=166&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1388",
+   "years": "1831–1839",
+   "records": "крещения 192",
+   "link": "https://www.familysearch.org/search/film/007767018?i=392&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1832",
+   "records": "крещения 62, браки 19, погребения 45",
+   "link": "https://www.familysearch.org/search/film/007767018?i=619&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1390",
+   "years": "1833",
+   "records": "крещения 66, браки 16, погребения 49",
+   "link": "https://www.familysearch.org/search/film/007767018?i=1047&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391",
+   "years": "1834",
+   "records": "крещения 66, браки 11, погребения 32",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSV9-7?i=188&lang=ru&groupId=4158550"
+  }
+ ],
+ "alt": "Рудица Рудзіца Старая Рудица Rudzica Rudzica Ruditsa",
+ "sheet": "1BG_mRRMXHj_12ruDZRSNvonpHewhaUBnrsS0A1kwRNU"
+}

@@ -206,5 +206,57 @@
   "icon": "img/siennica-icon.webp",
   "page": true,
   "alt": "Сенница Сенніца Siennica Sennitsa"
+ },
+ {
+  "id": "kojdanava",
+  "name": {
+   "ru": "Койданово",
+   "be": "Койданава",
+   "en": "Kojdanava"
+  },
+  "church": {
+   "ru": "Покровская церковь, униатская",
+   "be": "Царква Пакрова Багародзіцы, уніяцкая",
+   "en": "Church of the Protection, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.6833,
+  "lng": 27.1333,
+  "coverage": 1,
+  "years": "1797–1896",
+  "stats": {
+   "b": 4673,
+   "m": 1030,
+   "d": 2046
+  },
+  "icon": "img/kojdanava-icon.webp",
+  "page": true,
+  "alt": "Койданово Койданов Койданава Дзержинск Дзяржынск Kojdanów Kojdanava Koidanovo Dzerzhinsk"
+ },
+ {
+  "id": "rudzica",
+  "name": {
+   "ru": "Рудица",
+   "be": "Рудзіца",
+   "en": "Rudzica"
+  },
+  "church": {
+   "ru": "Преображенская церковь, униатская",
+   "be": "Царква Праабражэння Гасподняга, уніяцкая",
+   "en": "Church of the Transfiguration, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.66,
+  "lng": 27.06,
+  "coverage": 1,
+  "years": "1756–1839",
+  "stats": {
+   "b": 5409,
+   "m": 1244,
+   "d": 1122
+  },
+  "icon": "img/rudzica-icon.webp",
+  "page": true,
+  "alt": "Рудица Рудзіца Старая Рудица Rudzica Rudzica Ruditsa"
  }
 ]
