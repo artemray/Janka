@@ -1,0 +1,890 @@
+{
+ "id": "siennica",
+ "name": {
+  "ru": "Сенница",
+  "be": "Сенніца",
+  "en": "Siennica"
+ },
+ "church": {
+  "ru": "Свято-Покровская церковь, униатская · Минский повет",
+  "be": "Царква Пакрова Багародзіцы, уніяцкая · Мінскі павет",
+  "en": "Church of the Protection of the Theotokos, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "panorama": "img/siennica-panorama.webp",
+ "description": {
+  "ru": "Униатская Свято-Покровская церковь в Сеннице Минского повета (в 1797 году — Минская протопопия). К ней позже присоединили соседний приход в Лошице, поэтому самые ранние записи (с 1752 года) взяты из книги Лошицкой церкви. В конце XVIII века приходом управлял Якуб Сущинский, с 1797 года — Емельян (Людвик) Билинович. В приход входили Лошица, Колядичи, Скориничи, Курасовщина, Копиевичи, Щитомеричи и Бобовозовщина.",
+  "be": "Уніяцкая царква Пакрова Багародзіцы ў Сенніцы Мінскага павета (у 1797 годзе — Мінская протапопія). Да яе пазней далучылі суседнюю парафію ў Лошыцы, таму самыя раннія запісы (з 1752 года) узятыя з кнігі Лошыцкай царквы. У канцы XVIII стагоддзя парафіяй кіраваў Якуб Сушчынскі, з 1797 года — Емяльян (Людвік) Біліновіч. У парафію ўваходзілі Лошыца, Каладзічы, Скарынічы, Курасоўшчына, Капіевічы, Шчытамерычы і Бабавозаўшчына.",
+  "en": "The Uniate Church of the Protection of the Theotokos at Siennica, Minsk district (in 1797 part of the Minsk archpriesthood). The neighbouring parish of Lošyca was later joined to it, so the earliest entries (from 1752) come from the Lošyca church register. In the late 18th century the parish was run by Jakub Suszczyński, and from 1797 by Emelian (Ludwik) Bilinowicz. It included Lošyca, Kaladzičy, Skaryničy, Kurasoŭščyna, Kapijevičy, Ščytamieryčy and Babavozaŭščyna."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/siennica/kreshchenija.csv",
+  "braki": "data/parishes/siennica/braki.csv",
+  "pogrebenija": "data/parishes/siennica/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/siennica-1752-1834-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/siennica-1752-1834.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/siennica/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/siennica/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/siennica/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "до 1775 года записи редкие, браков почти нет до 1797 года; крещений нет за 1812–1814, браков и погребений — за 1812–1817",
+  "be": "да 1775 года запісы рэдкія, шлюбаў амаль няма да 1797 года; хрышчэнняў няма за 1812–1814, шлюбаў і пахаванняў — за 1812–1817",
+  "en": "few entries before 1775 and hardly any marriages before 1797; no baptisms for 1812–1814, no marriages or burials for 1812–1817"
+ },
+ "finds": [
+  {
+   "id": "SIE-F-01",
+   "kind": "fact",
+   "date": "1752–1798",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1304",
+   "tag": {
+    "ru": "Книга исчезнувшего прихода",
+    "be": "Кніга зніклай парафіі",
+    "en": "The register of a vanished parish"
+   },
+   "text": {
+    "ru": "Самые ранние записи — из книги церкви в Лошице: позже Лошицкую церковь присоединили к Сенницкой, и её книга 1752–1798 годов хранится с метриками Сенницы.",
+    "be": "Самыя раннія запісы — з кнігі царквы ў Лошыцы: пазней Лошыцкую царкву далучылі да Сенніцкай, і яе кніга 1752–1798 гадоў захоўваецца з метрыкамі Сенніцы.",
+    "en": "The earliest entries come from the register of the church at Lošyca: that church was later joined to Siennica, so its book for 1752–1798 is kept with the Siennica records."
+   },
+   "long": {
+    "ru": "На обложке консистории дело названо «Метрическая книга бывшей Лошицкой, теперь Сеницкой церкви». До конца XVIII века в Лошице был свой приход: парох Михаил Басюкевич вёл польскую книгу крещений и погребений, крестил детей окрестной шляхты из Лошицкого двора, а в 1783 году подписывался и администратором Сенницы. Записей Сенницкой церкви 1797–1798 годов в этой книге нет — приходы ещё жили раздельно. Поэтому семьи из Лошицы до 1798 года надо искать именно здесь, а позже — в книгах Сенницы.",
+    "be": "На вокладцы кансісторыі справа названа «Метрычная кніга былой Лошыцкай, цяпер Сенніцкай царквы». Да канца XVIII стагоддзя ў Лошыцы была свая парафія: парах Міхаіл Басюкевіч вёў польскую кнігу хрышчэнняў і пахаванняў, хрысціў дзяцей навакольнай шляхты з Лошыцкага двара, а ў 1783 годзе падпісваўся і адміністратарам Сенніцы. Запісаў Сенніцкай царквы 1797–1798 гадоў у гэтай кнізе няма — парафіі яшчэ жылі паасобку. Таму сем'і з Лошыцы да 1798 года трэба шукаць менавіта тут, а пазней — у кнігах Сенніцы.",
+    "en": "The consistory cover calls the file “Register of the former Łoszyca, now Siennica, church”. Until the end of the 18th century Lošyca was a parish of its own: its priest Michał Basiukiewicz kept a Polish register of baptisms and burials, baptised children of the local gentry from the Łoszyca manor, and in 1783 also signed as administrator of Siennica. The book contains no Siennica entries for 1797–1798 — the parishes were still separate. Families from Lošyca before 1798 should therefore be sought here, and later in the Siennica registers."
+   }
+  },
+  {
+   "id": "SIE-F-02",
+   "kind": "fact",
+   "date": "1782–1787",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1304, лл. 8об–19об",
+   "tag": {
+    "ru": "Дети лошицкого пароха",
+    "be": "Дзеці лошыцкага пароха",
+    "en": "The Łoszyca priest's children"
+   },
+   "text": {
+    "ru": "Михаил Басюкевич крестил своих детей: Марианну (1782), близнецов Теодора и Григория (1784), Иоахима (1786) и Марцина (1787).",
+    "be": "Міхаіл Басюкевіч хрысціў сваіх дзяцей: Мар'яну (1782), блізнят Тэадора і Рыгора (1784), Іаахіма (1786) і Марціна (1787).",
+    "en": "Michał Basiukiewicz baptised his own children: Maryanna (1782), the twins Teodor and Grzegorz (1784), Joachim (1786) and Marcin (1787)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-03",
+   "kind": "record",
+   "date": "26.01.1786",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1311",
+   "tag": {
+    "ru": "Крещение в два приёма",
+    "be": "Хрышчэнне ў два прыёмы",
+    "en": "A baptism in two stages"
+   },
+   "text": {
+    "ru": "Сына администратора Якуба Сущинского, Даниила, крестили «с воды» ещё 12 декабря 1785 года, а обряды и миропомазание совершил минский протопоп Ян Богуш Барановский; крёстный — игумен Мацей Гебановский (?).",
+    "be": "Сына адміністратара Якуба Сушчынскага, Данііла, хрысцілі «з вады» яшчэ 12 снежня 1785 года, а абрады і мірапомазанне здзейсніў мінскі протапоп Ян Богуш Бараноўскі; хросны — ігумен Мацей Гебаноўскі (?).",
+    "en": "Daniel, son of administrator Jakub Suszczyński, had been baptised “with water” on 12 December 1785; the full rites and chrismation were performed by Jan Bohusz Baranowski, archpriest of Minsk, with the abbot Maciej Hebanowski (?) as godfather."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-04",
+   "kind": "fact",
+   "date": "1779–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Крестил, но не миропомазал",
+    "be": "Хрысціў, але не мірапамазаў",
+    "en": "Baptised but not chrismated"
+   },
+   "text": {
+    "ru": "Около 55 раз униатский священник крестил детей католиков латинского обряда и отмечал: «окрестил, а не миропомазал» — миропомазание у католиков совершал епископ.",
+    "be": "Каля 55 разоў уніяцкі святар хрысціў дзяцей католікаў лацінскага абраду і адзначаў: «ахрысціў, а не мірапамазаў» — мірапомазанне ў католікаў здзяйсняў біскуп.",
+    "en": "About 55 times the Uniate priest baptised children of Latin-rite Catholics and noted “baptised but not confirmed” — among Catholics confirmation was reserved to a bishop."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-05",
+   "kind": "record",
+   "date": "10.08.1780",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1304, л. 7",
+   "tag": {
+    "ru": "Шляхта Лошицкого двора",
+    "be": "Шляхта Лошыцкага двара",
+    "en": "Gentry of the Łoszyca manor"
+   },
+   "text": {
+    "ru": "Шляхетского сына Яна Стрецкого (?) из Лошицкого двора крестили с двумя парами крёстных; всего из двора — более двадцати крещений.",
+    "be": "Шляхецкага сына Яна Стрэцкага (?) з Лошыцкага двара хрысцілі з дзвюма парамі хросных; усяго з двара — больш за дваццаць хрышчэнняў.",
+    "en": "Jan Strzecki (?), a gentry son from the Łoszyca manor, was baptised with two pairs of godparents; the manor accounts for more than twenty baptisms."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-06",
+   "kind": "record",
+   "date": "30.07.1791",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1311",
+   "tag": {
+    "ru": "Сын хорунжих",
+    "be": "Сын харунжых",
+    "en": "Son of a standard-bearer"
+   },
+   "text": {
+    "ru": "Пётр Тарасевич (?) — сын «шляхетных вельможных их милостей Тарасевичей, хорунжих войск литовских (?)».",
+    "be": "Пётр Тарасевіч (?) — сын «шляхетных вяльможных іх міласцяў Тарасевічаў, харунжых войск літоўскіх (?)».",
+    "en": "Piotr Tarasewicz (?) was the son of “the noble and illustrious Tarasewiczes, standard-bearers of the Lithuanian army (?)”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-07",
+   "kind": "record",
+   "date": "05.07.1797",
+   "source": "Метрическая тетрадь Сенницкой церкви 1797 г., л. 266об",
+   "tag": {
+    "ru": "Утонул в Сенницком ставу",
+    "be": "Утапіўся ў Сенніцкім ставе",
+    "en": "Drowned in the Siennica pond"
+   },
+   "text": {
+    "ru": "Яков, сын Григория Горнашевича из Бобовозовщины, 20 лет, «утонул в ставу, называемом Сенницким».",
+    "be": "Якаў, сын Рыгора Горнашэвіча з Бабавозаўшчыны, 20 гадоў, «утапіўся ў ставе, што завецца Сенніцкім».",
+    "en": "Jakow, son of Hryhory Harnaszewicz of Babavozaŭščyna, 20, “drowned in the pond called the Siennica pond”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-08",
+   "kind": "record",
+   "date": "13.06.1807",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1343, л. 65",
+   "tag": {
+    "ru": "Утопление в Лошице",
+    "be": "Утапленне ў Лошыцы",
+    "en": "Drowning at Lošyca"
+   },
+   "text": {
+    "ru": "Лазарь Гришкевич (?) из Лошицы, 25 лет, умер «от утопления».",
+    "be": "Лазар Грышкевіч (?) з Лошыцы, 25 гадоў, памёр «ад утаплення».",
+    "en": "Łazar Hryszkiewicz (?) of Lošyca, 25, died “by drowning”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-09",
+   "kind": "record",
+   "date": "11.11.1830",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386а, л. 234",
+   "tag": {
+    "ru": "Мельничное колесо",
+    "be": "Млынавае кола",
+    "en": "The mill wheel"
+   },
+   "text": {
+    "ru": "Каленик Петрашкевич из Лошицы, 32 лет, погиб случайно — «стёрт мельничным колесом».",
+    "be": "Каленік Петрашкевіч з Лошыцы, 32 гадоў, загінуў выпадкова — «сцёрты млынавым колам».",
+    "en": "Kalenik Pietraszkiewicz of Lošyca, 32, was killed by accident — “crushed by the mill wheel”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-10",
+   "kind": "record",
+   "date": "05.11.1804",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1343, л. 19",
+   "tag": {
+    "ru": "Безымянный",
+    "be": "Безыменны",
+    "en": "The unnamed man"
+   },
+   "text": {
+    "ru": "В Вилькевичах «случайно сошёл с этого света» мужчина 56 лет — имя в книгу так и не вписали, оставив пустое место.",
+    "be": "У Вількевічах «выпадкова сышоў з гэтага свету» мужчына 56 гадоў — імя ў кнігу так і не ўпісалі, пакінуўшы пустое месца.",
+    "en": "At Wiłkiewicze a man of 56 “left this world by accident” — his name was never filled in, and a blank was left in the register."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-11",
+   "kind": "record",
+   "date": "14.04.1822",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1379, л. 16",
+   "tag": {
+    "ru": "103 года",
+    "be": "103 гады",
+    "en": "Aged 103"
+   },
+   "text": {
+    "ru": "Похоронен Григорий Жук (?) из Жданова (?), 103 лет, — старейший в книгах прихода.",
+    "be": "Пахаваны Рыгор Жук (?) з Жданава (?), 103 гадоў, — найстарэйшы ў кнігах парафіі.",
+    "en": "Hryhor Żuk (?) of Żdanów (?) was buried aged 103 — the oldest person in the parish registers."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-12",
+   "kind": "record",
+   "date": "17.07.1823",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1380, л. 271об",
+   "tag": {
+    "ru": "Сто лет",
+    "be": "Сто гадоў",
+    "en": "A hundred years"
+   },
+   "text": {
+    "ru": "Похоронен Гришко (?) Жук из Вельжевичей (?), 100 лет.",
+    "be": "Пахаваны Грышка (?) Жук з Вельжэвічаў (?), 100 гадоў.",
+    "en": "Hryszko (?) Żuk of Wielżewicze (?) was buried aged 100."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-13",
+   "kind": "record",
+   "date": "19.08.1780",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1304, л. 4об",
+   "tag": {
+    "ru": "«Около ста лет»",
+    "be": "«Каля ста гадоў»",
+    "en": "“About a hundred”"
+   },
+   "text": {
+    "ru": "В Лошицкой книге похоронена Харадера (?) Цыборская (?) — «лет около ста».",
+    "be": "У Лошыцкай кнізе пахавана Харадэра (?) Цыборская (?) — «гадоў каля ста».",
+    "en": "The Łoszyca register records the burial of Charadera (?) Cyborska (?) — “about a hundred years old”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-14",
+   "kind": "fact",
+   "date": "06–10.1823",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1380, лл. 270об–274об",
+   "tag": {
+    "ru": "Смертное лето 1823 года",
+    "be": "Смяротнае лета 1823 года",
+    "en": "The deadly summer of 1823"
+   },
+   "text": {
+    "ru": "В 1823 году похоронено 72 человека — рекорд книг; 58 из них — с июня по октябрь, среди умерших девять человек старше 80 лет. Причин священник не записал.",
+    "be": "У 1823 годзе пахавана 72 чалавекі — рэкорд кніг; 58 з іх — з чэрвеня па кастрычнік, сярод памерлых дзевяць чалавек старэйшыя за 80 гадоў. Прычын святар не запісаў.",
+    "en": "In 1823, 72 people were buried — a record for the registers; 58 of them between June and October, including nine aged over 80. The priest recorded no causes."
+   },
+   "long": {
+    "ru": "В обычный год в Сенницком приходе хоронили 20–35 человек. В 1823-м — 72, и почти все смерти пришлись на пять месяцев: в июне 11, в июле 20, в августе 10, в сентябре 7, в октябре 10. Умирали и дети (например, трое детей Горнашевичей из Колядичей за несколько дней июля), и необычно много стариков — 97-летний Лукьян Якутович, столетний Гришко Жук, 95-летняя Зофия Слинкова (?). Причин смерти в записях этого года нет, поэтому сказать, была ли это эпидемия, по книге нельзя.",
+    "be": "У звычайны год у Сенніцкай парафіі хавалі 20–35 чалавек. У 1823-м — 72, і амаль усе смерці прыпалі на пяць месяцаў: у чэрвені 11, у ліпені 20, у жніўні 10, у верасні 7, у кастрычніку 10. Паміралі і дзеці (напрыклад, трое дзяцей Горнашэвічаў з Каладзічаў за некалькі дзён ліпеня), і незвычайна шмат старых — 97-гадовы Лук'ян Якутовіч, стогадовы Грышка Жук, 95-гадовая Зофія Слінкова (?). Прычын смерці ў запісах гэтага года няма, таму сказаць, ці была гэта эпідэмія, па кнізе нельга.",
+    "en": "In an ordinary year the Siennica parish buried 20–35 people. In 1823 it buried 72, and almost all the deaths fell within five months: 11 in June, 20 in July, 10 in August, 7 in September and 10 in October. Children died (three Harnaszewicz children of Kaladzičy within a few July days, for example), and unusually many old people — Łukjan Jakutowicz, 97, Hryszko Żuk, 100, and Zofija Slinkowa (?), 95. The entries of that year give no causes, so the register cannot tell us whether this was an epidemic."
+   }
+  },
+  {
+   "id": "SIE-F-15",
+   "kind": "fact",
+   "date": "10–12.1827",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1384, лл. 270об–272об",
+   "tag": {
+    "ru": "Детская эпидемия 1827 года",
+    "be": "Дзіцячая эпідэмія 1827 года",
+    "en": "The children's epidemic of 1827"
+   },
+   "text": {
+    "ru": "Осенью 1827 года умирали в основном дети — «от дрожей» (лихорадки с ознобом) и «от судорог»; у Карасей из Копиевичей за две недели похоронили четверых детей, троих — в один день, 12 ноября.",
+    "be": "Восенню 1827 года паміралі пераважна дзеці — «ад дрыжыкаў» (ліхаманкі з дрыжыкамі) і «ад сутаргаў»; у Карасёў з Капіевічаў за два тыдні пахавалі чацвярых дзяцей, траіх — у адзін дзень, 12 лістапада.",
+    "en": "In autumn 1827 mostly children died — “from the shakes” (fever with chills) and “from convulsions”; the Karaś families of Kapijevičy buried four children in two weeks, three of them on a single day, 12 November."
+   },
+   "long": {
+    "ru": "С конца октября по декабрь 1827 года в Сенницком приходе похоронили 45 человек, больше половины — дети до пяти лет. Священник впервые стал систематически записывать причины, и почти у всех детей стоят «z dryżotów» (вероятно, лихорадка с ознобом) или «z konwulsyi» — судороги. Сильнее всего пострадали Скориничи и Копиевичи. 30 октября у Степана Карася умер сын Симон, а 12 ноября в один день похоронили сына Василя Карася и двух дочерей Савося Карася.",
+    "be": "З канца кастрычніка па снежань 1827 года ў Сенніцкай парафіі пахавалі 45 чалавек, больш за палову — дзеці да пяці гадоў. Святар упершыню пачаў сістэматычна запісваць прычыны, і амаль у ўсіх дзяцей стаіць «z dryżotów» (верагодна, ліхаманка з дрыжыкамі) або «z konwulsyi» — сутаргі. Найбольш пацярпелі Скарынічы і Капіевічы. 30 кастрычніка ў Сцяпана Карася памёр сын Сымон, а 12 лістапада ў адзін дзень пахавалі сына Васіля Карася і дзвюх дачок Савося Карася.",
+    "en": "From late October to December 1827 the Siennica parish buried 45 people, more than half of them children under five. For the first time the priest systematically recorded causes, and nearly every child's entry reads “z dryżotów” (probably fever with chills) or “z konwulsyi” — convulsions. Skaryničy and Kapijevičy were hit hardest. On 30 October Stefan Karaś lost his son Symon, and on 12 November a son of Wasil Karaś and two daughters of Sawoś Karaś were buried on the same day."
+   }
+  },
+  {
+   "id": "SIE-F-16",
+   "kind": "fact",
+   "date": "1831–1834",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1387; д. 1391, л. 304об",
+   "tag": {
+    "ru": "Холера и Осядовские",
+    "be": "Халера і Асядоўскія",
+    "en": "Cholera and the Osiadowskis"
+   },
+   "text": {
+    "ru": "С августа по ноябрь 1831 года от холеры умерли восемь прихожан, среди них Роман и семилетний Базыль Осядовские из Лошицы; в 1834-м от холеры без исповеди умер Андрей Осядовский оттуда же.",
+    "be": "З жніўня па лістапад 1831 года ад халеры памерлі восем парафіян, сярод іх Раман і сямігадовы Базыль Асядоўскія з Лошыцы; у 1834-м ад халеры без споведзі памёр Андрэй Асядоўскі адтуль жа.",
+    "en": "Between August and November 1831 eight parishioners died of cholera, among them Roman and seven-year-old Bazyl Osiadowski of Lošyca; in 1834 Andrzej Osiadowski of the same village died of cholera without confession."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-17",
+   "kind": "fact",
+   "date": "06.11.1810",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1343, лл. 92об–94",
+   "tag": {
+    "ru": "Шесть свадеб в один день",
+    "be": "Шэсць вяселляў у адзін дзень",
+    "en": "Six weddings in one day"
+   },
+   "text": {
+    "ru": "6 ноября 1810 года в Сеннице обвенчали шесть пар — больше, чем в любой другой день по книгам прихода.",
+    "be": "6 лістапада 1810 года ў Сенніцы абвянчалі шэсць пар — больш, чым у любы іншы дзень паводле кніг парафіі.",
+    "en": "On 6 November 1810 six couples were married at Siennica — more than on any other day in the parish registers."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-18",
+   "kind": "fact",
+   "date": "1755–1834",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Октябрьские свадьбы",
+    "be": "Кастрычніцкія вяселлі",
+    "en": "October weddings"
+   },
+   "text": {
+    "ru": "Из 359 браков 101 пришёлся на октябрь — после жатвы и до Рождественского поста; в марте не венчали.",
+    "be": "З 359 шлюбаў 101 прыпаў на кастрычнік — пасля жніва і да Каляднага посту; у сакавіку не вянчалі.",
+    "en": "Of 359 marriages, 101 took place in October — after the harvest and before Advent; none were held in March."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-19",
+   "kind": "record",
+   "date": "04.08.1820",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1367, лл. 26об–27",
+   "tag": {
+    "ru": "Свадьба с архитектором в свидетелях",
+    "be": "Вяселле з архітэктарам у сведках",
+    "en": "A wedding witnessed by an architect"
+   },
+   "text": {
+    "ru": "Шляхтич Антоний Фасович (?) венчался с Франциской Освенцимской; свидетели — коллежский секретарь, коллежский регистратор и архитектор Якуб Мейхес (?).",
+    "be": "Шляхціц Антоні Фасовіч (?) вянчаўся з Францішкай Асвенцімскай; сведкі — калежскі сакратар, калежскі рэгістратар і архітэктар Якуб Мейхес (?).",
+    "en": "The nobleman Antoni Fasowicz (?) married Franciszka Oświęcimska; the witnesses were a collegiate secretary, a collegiate registrar and the architect Jakub Meyches (?)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-20",
+   "kind": "record",
+   "date": "10.06.1834",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1391, л. 295об",
+   "tag": {
+    "ru": "Жених-лютеранин",
+    "be": "Жаніх-лютэранін",
+    "en": "A Lutheran groom"
+   },
+   "text": {
+    "ru": "В униатской церкви венчались лютеранин Михаил Мариновский (?) и Изабелла Мацеевская из Вильни; свидетели — штабс-капитан и подпоручик одного полка.",
+    "be": "Ва ўніяцкай царкве вянчаліся лютэранін Міхал Марыноўскі (?) і Ізабэла Мацееўская з Вільні; сведкі — штабс-капітан і падпаручнік аднаго палка.",
+    "en": "The Lutheran Michał Marynowski (?) and Izabella Maciejewska of Vilnius were married in the Uniate church; the witnesses were a staff captain and a sub-lieutenant of the same regiment."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-21",
+   "kind": "record",
+   "date": "08.01.1825",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1382, л. 296",
+   "tag": {
+    "ru": "Невеста фон Кольбе",
+    "be": "Нявеста фон Кольбе",
+    "en": "A bride named de Kolbe"
+   },
+   "text": {
+    "ru": "Пётр Милевый (?) из Минска венчался с панной Вильгельминой де Кольбе, тоже из Минска.",
+    "be": "Пётр Мілявы (?) з Мінска вянчаўся з паннай Вільгельмінай дэ Кольбе, таксама з Мінска.",
+    "en": "Piotr Miłowy (?) of Minsk married Panna Wilhelmina de Kolbe, also of Minsk."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-22",
+   "kind": "fact",
+   "date": "1755–1787",
+   "source": "РГИА, ф. 823, оп. 2, д. 66, лл. 400об–416об",
+   "tag": {
+    "ru": "Браки из петербургского архива",
+    "be": "Шлюбы з пецярбургскага архіва",
+    "en": "Marriages from a St Petersburg archive"
+   },
+   "text": {
+    "ru": "Самые ранние браки прихода (1755, 1756, 1771, 1784, 1787) известны только по выпискам из копий в Российском государственном историческом архиве.",
+    "be": "Самыя раннія шлюбы парафіі (1755, 1756, 1771, 1784, 1787) вядомыя толькі па выпісках з копій у Расійскім дзяржаўным гістарычным архіве.",
+    "en": "The parish's earliest marriages (1755, 1756, 1771, 1784, 1787) are known only from extracts of copies held in the Russian State Historical Archive."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-23",
+   "kind": "fact",
+   "date": "1797–1830",
+   "source": "Метрическая тетрадь 1797 г.; дд. 1343, 1356, 1376, 1386а",
+   "tag": {
+    "ru": "Парох с двойным именем",
+    "be": "Парах з двайным імем",
+    "en": "A priest with two names"
+   },
+   "text": {
+    "ru": "Емельян Билинович подписал тетрадь 1797 года как администратор, а в 1810–1820-е годы подписывается «X. Emilian Ludwik Bielinowicz» — с латинским вторым именем; служил в Сеннице больше 30 лет.",
+    "be": "Емяльян Біліновіч падпісаў сшытак 1797 года як адміністратар, а ў 1810–1820-я гады падпісваецца «X. Emilian Ludwik Bielinowicz» — з лацінскім другім імем; служыў у Сенніцы больш за 30 гадоў.",
+    "en": "Emelian Bilinowicz signed the 1797 register as administrator, and in the 1810s–1820s signs as “X. Emilian Ludwik Bielinowicz”, adding a Latin second name; he served at Siennica for more than 30 years."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-24",
+   "kind": "fact",
+   "date": "1799",
+   "source": "Копия метрик Сенницкой церкви за 1799 г.; копия метрик Замостоцкой церкви за 1799 г.",
+   "tag": {
+    "ru": "Одна девочка — две книги",
+    "be": "Адна дзяўчынка — дзве кнігі",
+    "en": "One girl, two registers"
+   },
+   "text": {
+    "ru": "Юлиану Хмыз из Замостоцкого прихода крестил сенницкий священник Билинович — её крещение записано в обеих книгах, но с разными датами (2 и 6 февраля 1799 года).",
+    "be": "Юліяну Хмыз з Замастоцкай парафіі хрысціў сенніцкі святар Біліновіч — яе хрышчэнне запісана ў абедзвюх кнігах, але з рознымі датамі (2 і 6 лютага 1799 года).",
+    "en": "Juliana Chmyz of Zamastočča parish was baptised by the Siennica priest Bilinowicz — her baptism is entered in both registers, but under different dates (2 and 6 February 1799)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-25",
+   "kind": "record",
+   "date": "10.10.1798",
+   "source": "Копия метрик Сенницкой церкви за 1798 г.",
+   "tag": {
+    "ru": "Гости из Мачулищ",
+    "be": "Госці з Мачулішчаў",
+    "en": "Visitors from Mačuliščy"
+   },
+   "text": {
+    "ru": "В Сеннице крестили ребёнка семьи из Мачулищ Гатовского прихода; кумовья — Яков Мацюк и Евдокия Жировская, фамилии, хорошо знакомые по гатовским книгам.",
+    "be": "У Сенніцы хрысцілі дзіця сям'і з Мачулішчаў Гатаўскай парафіі; кумы — Якаў Мацюк і Еўдакія Жыроўская, прозвішчы, добра знаёмыя па гатаўскіх кнігах.",
+    "en": "A child from a Mačuliščy family of Hatava parish was baptised at Siennica; the godparents, Jakow Maciusz and Eudokia Żgirowska, bear names well known from the Hatava registers."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-26",
+   "kind": "fact",
+   "date": "1822–1827",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1376",
+   "tag": {
+    "ru": "Подлинник полнее копий",
+    "be": "Арыгінал паўнейшы за копіі",
+    "en": "The original is fuller than the copies"
+   },
+   "text": {
+    "ru": "В подлинной книге крещений 1822–1827 годов 62 записи, которых нет в копиях для консистории, — для поиска важно смотреть оба источника.",
+    "be": "У сапраўднай кнізе хрышчэнняў 1822–1827 гадоў 62 запісы, якіх няма ў копіях для кансісторыі, — для пошуку важна глядзець абодва крыніцы.",
+    "en": "The original baptism register for 1822–1827 has 62 entries missing from the copies sent to the consistory — researchers should check both."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-27",
+   "kind": "fact",
+   "date": "1752–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Внебрачные дети",
+    "be": "Пазашлюбныя дзеці",
+    "en": "Children born out of wedlock"
+   },
+   "text": {
+    "ru": "В крещениях отмечено 64 внебрачных ребёнка — «от неизвестного отца» или «незаконного ложа».",
+    "be": "У хрышчэннях адзначана 64 пазашлюбныя дзіцяці — «ад невядомага бацькі» або «незаконнага ложа».",
+    "en": "The baptisms note 64 children born out of wedlock — “of an unknown father” or “of an illegitimate bed”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-28",
+   "kind": "fact",
+   "date": "1752–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Валкевичи (104), Шавлюкевичи (73), Макаревичи (71), Жигатки (59) и Горнашевичи (48).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Валкевічы (104), Шаўлюкевічы (73), Макарэвічы (71), Жыгаткі (59) і Горнашэвічы (48).",
+    "en": "The most frequent surnames in the baptisms are Walkiewicz (104), Szawlukiewicz (73), Makarewicz (71), Żyhatko (59) and Harnaszewicz (48)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SIE-F-29",
+   "kind": "fact",
+   "date": "1752–1834",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 2608 крещений, 359 браков и 803 погребения; больше всего крещений — из Лошицы, Колядичей, Скориничей и Курасовщины.",
+    "be": "У індэксе 2608 хрышчэнняў, 359 шлюбаў і 803 пахаванні; найбольш хрышчэнняў — з Лошыцы, Каладзічаў, Скарынічаў і Курасоўшчыны.",
+    "en": "The index holds 2,608 baptisms, 359 marriages and 803 burials; most baptisms come from Lošyca, Kaladzičy, Skaryničy and Kurasoŭščyna."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "РГИА, ф. 823, оп. 2, д. 66",
+   "years": "1755–1787",
+   "records": "браки 5",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1304",
+   "years": "1752–1798",
+   "records": "крещения 283, браки 1, погребения 51",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-LSBC-M?i=4&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1311",
+   "years": "1775–1806",
+   "records": "крещения 600, браки 35",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-6QBR-W?i=448&lang=ru"
+  },
+  {
+   "code": "Метрическая тетрадь № 39 Сенницкой Свято-Покровской церкви за 1797 г. (Минская протопопия), по-русски (шифр не установлен)",
+   "years": "1797",
+   "records": "крещения 31, браки 8, погребения 9",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Сенницкой церкви за 1798 г. (шифр не установлен)",
+   "years": "1798",
+   "records": "крещения 36, браки 9, погребения 20",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Сенницкой церкви за 1799 г. (шифр не установлен)",
+   "years": "1799",
+   "records": "крещения 52, браки 7, погребения 25",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Сенницкой церкви за 1800 г. (шифр не установлен)",
+   "years": "1800",
+   "records": "крещения 32, браки 16, погребения 35",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Сенницкой церкви за 1801 г. (шифр не установлен)",
+   "years": "1801",
+   "records": "крещения 47, браки 9, погребения 11",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1343",
+   "years": "1803–1811",
+   "records": "крещения 352, браки 87, погребения 211",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-D929-B?i=930&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1356",
+   "years": "1815–1821",
+   "records": "крещения 142",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMD-Q9L1-Y?i=960&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1359",
+   "years": "1818",
+   "records": "крещения 37",
+   "link": "https://www.familysearch.org/search/film/007766977?i=90&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1360",
+   "years": "1818",
+   "records": "погребения 15",
+   "link": "https://www.familysearch.org/search/film/007766977?i=332&cat=784537"
+  },
+  {
+   "code": "Копия метрик браков Сенницкой церкви за 1818 г. (шифр не установлен)",
+   "years": "1818",
+   "records": "браки 8",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1362",
+   "years": "1819",
+   "records": "крещения 48",
+   "link": "https://www.familysearch.org/search/film/007766977?i=400&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 12",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1364",
+   "years": "1819",
+   "records": "погребения 29",
+   "link": "https://www.familysearch.org/search/film/007766977?i=728&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1365",
+   "years": "1820",
+   "records": "крещения 60",
+   "link": "https://www.familysearch.org/search/film/007766977?i=882&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1366",
+   "years": "1820",
+   "records": "погребения 10",
+   "link": "https://www.familysearch.org/search/film/007766977?i=1057&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1367",
+   "years": "1820",
+   "records": "браки 10",
+   "link": "https://www.familysearch.org/search/film/007767021?i=65&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1376",
+   "years": "1820–1827",
+   "records": "крещения 62",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-739L-W?i=857&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1368",
+   "years": "1821",
+   "records": "погребения 20",
+   "link": "https://www.familysearch.org/search/film/007767021?i=191&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1370",
+   "years": "1821",
+   "records": "крещения 56",
+   "link": "https://www.familysearch.org/search/film/007767021?i=433&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1371",
+   "years": "1822",
+   "records": "браки 4",
+   "link": "https://www.familysearch.org/search/film/007767021?i=643&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1377",
+   "years": "1822",
+   "records": "крещения 53",
+   "link": "https://www.familysearch.org/search/film/007767021?i=943&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1379",
+   "years": "1822",
+   "records": "погребения 31",
+   "link": "https://www.familysearch.org/search/film/007767020?i=67&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1380",
+   "years": "1823",
+   "records": "крещения 41, браки 12, погребения 72",
+   "link": "https://www.familysearch.org/search/film/007767020?i=364&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1381",
+   "years": "1823–1824",
+   "records": "крещения 74, браки 15, погребения 16",
+   "link": "https://www.familysearch.org/search/film/007767020?i=947&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1382",
+   "years": "1825",
+   "records": "крещения 94, браки 17, погребения 6",
+   "link": "https://www.familysearch.org/search/film/007767014?i=242&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1383",
+   "years": "1826",
+   "records": "крещения 46, браки 14, погребения 23",
+   "link": "https://www.familysearch.org/search/film/007767014?i=642&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "years": "1827",
+   "records": "крещения 72, браки 19, погребения 58",
+   "link": "https://www.familysearch.org/search/film/007767014?i=1026&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1385",
+   "years": "1828",
+   "records": "крещения 64, браки 9, погребения 19",
+   "link": "https://www.familysearch.org/search/film/007767015?i=256&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386",
+   "years": "1829",
+   "records": "крещения 68, браки 11, погребения 12",
+   "link": "https://www.familysearch.org/search/film/007767015?i=616&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "крещения 65, браки 10, погребения 31",
+   "link": "https://www.familysearch.org/search/film/007767015?i=974&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "years": "1831",
+   "records": "крещения 56, браки 8, погребения 34",
+   "link": "https://www.familysearch.org/search/film/007767018?i=166&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1832",
+   "records": "крещения 15, браки 4, погребения 21",
+   "link": "https://www.familysearch.org/search/film/007767018?i=742&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1390",
+   "years": "1833",
+   "records": "крещения 59, браки 8, погребения 22",
+   "link": "https://www.familysearch.org/search/film/007767018?i=1080&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391",
+   "years": "1834",
+   "records": "крещения 63, браки 21, погребения 22",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSV9-7?i=188&lang=ru&groupId=4158550"
+  }
+ ],
+ "alt": "Сенница Сенніца Siennica Sennitsa",
+ "sheet": "1kU2wVQEYxgMNFCcAuo1HYnrexCWyn9Q043wIAStQyJY"
+}

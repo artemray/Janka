@@ -1,0 +1,57 @@
+{
+ "id": "trascianiec",
+ "name": {
+  "ru": "Тростенец",
+  "be": "Трасцянец",
+  "en": "Trascianiec"
+ },
+ "church": {
+  "ru": "Свято-Николаевская церковь, униатская · Минский повет",
+  "be": "Царква Святога Мікалая, уніяцкая · Мінскі павет",
+  "en": "Church of St Nicholas, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "panorama": "img/trascianiec-panorama.webp",
+ "description": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "records": {
+  "kreshchenija": "data/parishes/trascianiec/kreshchenija.csv",
+  "braki": "data/parishes/trascianiec/braki.csv",
+  "pogrebenija": "data/parishes/trascianiec/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/trascianiec-1798-1834-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/trascianiec-1798-1834.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/trascianiec/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/trascianiec/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/trascianiec/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "finds": [],
+ "sources": [],
+ "alt": "Тростенец Малый Тростенец Трасцянец Малы Трасцянец Trościaniec Trascianiec Trostenets",
+ "sheet": "1jOojXK-vDAfQZ4uVB5n-zfYESRgpg1ifwUxCpN3SVg0"
+}

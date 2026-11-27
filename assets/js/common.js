@@ -174,7 +174,7 @@ const tri = (r, base) => ({ ru: r[base + ' RU'] || '', be: r[base + ' BE'] || ''
 async function loadParish(id) {
   const data = await loadJSON(`data/parishes/${encodeURIComponent(id)}.json`);
   if (!data.sheet) return data;
-  const [f, p] = await Promise.allSettled([loadSheet(data.sheet, 'Находки', 'Текст RU'), loadSheet(data.sheet, 'Приход', 'RU')]);
+  const [f, p, s] = await Promise.allSettled([loadSheet(data.sheet, 'Находки', 'Текст RU'), loadSheet(data.sheet, 'Приход', 'RU'), loadSheet(data.sheet, 'Источники', 'Архив, шифр')]);
   if (f.status === 'fulfilled') {
     const finds = f.value.filter((r) => r['Текст RU'] && (r['Показывать'] || '').trim().toLowerCase() !== 'нет')
       .map((r) => ({ id: r.ID, kind: /факт|fact/i.test(r['Вид']) ? 'fact' : 'record', date: r['Дата'], source: r['Источник'], tag: tri(r, 'Ярлык'), text: tri(r, 'Текст'), long: tri(r, 'Полный текст') }));
@@ -183,6 +183,15 @@ async function loadParish(id) {
   if (p.status === 'fulfilled') {
     const KEY = { 'Название': 'name', 'Церковь': 'church', 'Описание': 'description', 'Подпись к графику': 'chartNote' };
     p.value.forEach((r) => { const k = KEY[(r['Поле'] || '').trim()]; if (k && r.RU) data[k] = { ru: r.RU, be: r.BE, en: r.EN }; });
+  }
+  /* лист «Источники» (если есть): шифр (или название документа, если шифр не установлен), годы, записи, ссылка на сканы */
+  if (s.status === 'fulfilled') {
+    const src = s.value.filter((r) => r['Архив, шифр'] || r['Документ']).map((r) => {
+      const code = (r['Архив, шифр'] || '').trim();
+      const link = (r['Сканы онлайн'] || '').trim();
+      return { code: code && !/^шифр не/i.test(code) ? code : `${r['Документ'] || ''} (шифр не установлен)`, years: r['Годы'] || '', records: r['Записей в индексе'] || '', link: /^https?:/.test(link) ? link : '' };
+    });
+    if (src.length) data.sources = src;
   }
   return data;
 }

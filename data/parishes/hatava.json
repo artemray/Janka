@@ -1,0 +1,57 @@
+{
+ "id": "hatava",
+ "name": {
+  "ru": "Гатово",
+  "be": "Гатава",
+  "en": "Hatava"
+ },
+ "church": {
+  "ru": "Свято-Духовская церковь, униатская · Минский повет",
+  "be": "Царква Святога Духа, уніяцкая · Мінскі павет",
+  "en": "Church of the Holy Spirit, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "panorama": "img/hatava-panorama.webp",
+ "description": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "records": {
+  "kreshchenija": "data/parishes/hatava/kreshchenija.csv",
+  "braki": "data/parishes/hatava/braki.csv",
+  "pogrebenija": "data/parishes/hatava/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/hatava-1797-1834-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/hatava-1797-1834.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/hatava/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/hatava/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/hatava/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "finds": [],
+ "sources": [],
+ "alt": "Гатово Гатава Gatowo Hatava Gatovo",
+ "sheet": "1jLg2XoNAsi3saocL38Pc5qiX0uxEqU_QW84WRma-hjM"
+}

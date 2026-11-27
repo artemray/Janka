@@ -102,5 +102,109 @@
   "icon": "img/kijaviec-icon.webp",
   "page": true,
   "alt": "Киевец Кіявец Kijowiec Kijaviec Kievets"
+ },
+ {
+  "id": "zamastocca",
+  "name": {
+   "ru": "Замосточье",
+   "be": "Замосточча",
+   "en": "Zamastočča"
+  },
+  "church": {
+   "ru": "Свято-Николаевская церковь, униатская",
+   "be": "Царква Святога Мікалая, уніяцкая",
+   "en": "Church of St Nicholas, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.8208,
+  "lng": 27.8664,
+  "coverage": 1,
+  "years": "1726–1834",
+  "stats": {
+   "b": 1696,
+   "m": 538,
+   "d": 949
+  },
+  "icon": "img/zamastocca-icon.webp",
+  "page": true,
+  "alt": "Замосточье Замосточча Zamostocze Zamastočča Zamostochye"
+ },
+ {
+  "id": "trascianiec",
+  "name": {
+   "ru": "Тростенец",
+   "be": "Трасцянец",
+   "en": "Trascianiec"
+  },
+  "church": {
+   "ru": "Свято-Николаевская церковь, униатская",
+   "be": "Царква Святога Мікалая, уніяцкая",
+   "en": "Church of St Nicholas, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.840106,
+  "lng": 27.707985,
+  "coverage": 1,
+  "years": "1798–1834",
+  "stats": {
+   "b": 311,
+   "m": 63,
+   "d": 182
+  },
+  "icon": "img/trascianiec-icon.webp",
+  "page": true,
+  "alt": "Тростенец Малый Тростенец Трасцянец Малы Трасцянец Trościaniec Trascianiec Trostenets"
+ },
+ {
+  "id": "hatava",
+  "name": {
+   "ru": "Гатово",
+   "be": "Гатава",
+   "en": "Hatava"
+  },
+  "church": {
+   "ru": "Свято-Духовская церковь, униатская",
+   "be": "Царква Святога Духа, уніяцкая",
+   "en": "Church of the Holy Spirit, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.7886,
+  "lng": 27.6356,
+  "coverage": 1,
+  "years": "1797–1834",
+  "stats": {
+   "b": 1451,
+   "m": 306,
+   "d": 892
+  },
+  "icon": "img/hatava-icon.webp",
+  "page": true,
+  "alt": "Гатово Гатава Gatowo Hatava Gatovo"
+ },
+ {
+  "id": "siennica",
+  "name": {
+   "ru": "Сенница",
+   "be": "Сенніца",
+   "en": "Siennica"
+  },
+  "church": {
+   "ru": "Свято-Покровская церковь, униатская",
+   "be": "Царква Пакрова Багародзіцы, уніяцкая",
+   "en": "Church of the Protection of the Theotokos, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.82724,
+  "lng": 27.532849,
+  "coverage": 1,
+  "years": "1752–1834",
+  "stats": {
+   "b": 2608,
+   "m": 359,
+   "d": 803
+  },
+  "icon": "img/siennica-icon.webp",
+  "page": true,
+  "alt": "Сенница Сенніца Siennica Sennitsa"
  }
 ]
