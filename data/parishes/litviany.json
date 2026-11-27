@@ -11,10 +11,11 @@
   "en": "Litviany church, Uniate · Minsk district"
  },
  "rite": "east",
+ "panorama": "img/litviany-panorama.webp",
  "description": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "Небольшая греко-униатская церковь в Литвянах Минского повета. Почти всё известное о приходе взято из одной подлинной книги 1724–1822 годов: браки с 1724, крещения с 1748, погребения 1789–1801 годов. Парохом около 1745–1788 годов был Томаш Волошкевич, затем церковью управляли Даниил и Ян Красницкие. В приход входили Маковище, Литвяны, Ловище, Губин, Зубревичи и Плоское.",
+  "be": "Невялікая грэка-ўніяцкая царква ў Літвянах Мінскага павета. Амаль усё вядомае пра парафію ўзята з адной сапраўднай кнігі 1724–1822 гадоў: шлюбы з 1724, хрышчэнні з 1748, пахаванні 1789–1801 гадоў. Парахам каля 1745–1788 гадоў быў Тамаш Валошкевіч, потым царквой кіравалі Даніла і Ян Красніцкія. У парафію ўваходзілі Макавішча, Літвяны, Ловішча, Губін, Зубрэвічы і Плоскае.",
+  "en": "A small Greek Catholic church at Litviany, Minsk district. Nearly all that is known about the parish comes from a single original register of 1724–1822: marriages from 1724, baptisms from 1748 and burials for 1789–1801. Tomasz Wołoszkowicz was parish priest c. 1745–1788, after which the church was run by Daniel and Jan Kraśnicki. The parish included Makaviščy, Litviany, Loviščy, Hubin, Zubravičy and Ploskaje."
  },
  "records": {
   "kreshchenija": "data/parishes/litviany/kreshchenija.csv",
@@ -45,12 +46,251 @@
   }
  ],
  "chartNote": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "погребения — только 1789–1801; браки — до 1797 года",
+  "be": "пахаванні — толькі 1789–1801; шлюбы — да 1797 года",
+  "en": "burials only for 1789–1801; marriages up to 1797"
  },
- "finds": [],
- "sources": [],
+ "finds": [
+  {
+   "id": "LIT-F-01",
+   "kind": "fact",
+   "date": "1724–1822",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1296",
+   "tag": {
+    "ru": "Одна книга на сто лет",
+    "be": "Адна кніга на сто гадоў",
+    "en": "One book for a hundred years"
+   },
+   "text": {
+    "ru": "Почти всё, что известно о Литвянах, — из одной подлинной книги: браки с 1724 года, крещения с 1748-го до 1822-го.",
+    "be": "Амаль усё, што вядома пра Літвяны, — з адной сапраўднай кнігі: шлюбы з 1724 года, хрышчэнні з 1748-га да 1822-га.",
+    "en": "Almost everything known about Litviany comes from a single original register: marriages from 1724 and baptisms from 1748 to 1822."
+   },
+   "long": {
+    "ru": "Литвянская греко-униатская церковь оставила редкий для края документ: подлинную книгу, которая велась почти сто лет. Самые ранние браки в ней записаны в 1724 году, крещения идут с 1748 года, погребения — только с 1789 по 1801 год. Книга писалась разными почерками и местами трудно читается: в 1750-х годах цифра «5» похожа на «3», а многие страницы бледны. Зато в ней видна вся смена поколений прихода — от пароха Томаша Волошкевича до администраторов Краснических.",
+    "be": "Літвянская грэка-ўніяцкая царква пакінула рэдкі для краю дакумент: сапраўдную кнігу, якая вялася амаль сто гадоў. Самыя раннія шлюбы ў ёй запісаныя ў 1724 годзе, хрышчэнні ідуць з 1748 года, пахаванні — толькі з 1789 па 1801 год. Кніга пісалася рознымі почыркамі і месцамі цяжка чытаецца: у 1750-х гадах лічба «5» падобная на «3», а многія старонкі бляклыя. Затое ў ёй бачная ўся змена пакаленняў парафіі — ад пароха Тамаша Валошкевіча да адміністратараў Красніцкіх.",
+    "en": "The Greek Catholic church of Litviany left a document rare for the region: an original register kept for almost a hundred years. Its earliest marriages date from 1724, baptisms run from 1748 and burials only from 1789 to 1801. Written in many hands, it is hard to read in places: in the 1750s the figure “5” looks like “3”, and many pages are faded. Yet it shows the whole succession of the parish's generations — from parish priest Tomasz Wołoszkowicz to the Kraśnicki administrators."
+   }
+  },
+  {
+   "id": "LIT-F-02",
+   "kind": "fact",
+   "date": "1748–1788",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1296, лл. 29–30об",
+   "tag": {
+    "ru": "Дети пароха Волошкевича",
+    "be": "Дзеці пароха Валошкевіча",
+    "en": "Father Wołoszkowicz's children"
+   },
+   "text": {
+    "ru": "Парох Томаш Волошкевич (около 1745–1788) крестил в Литвянах своих сыновей Михала, Ежи, Стефана и других детей.",
+    "be": "Парах Тамаш Валошкевіч (каля 1745–1788) хрысціў у Літвянах сваіх сыноў Міхала, Юрыя, Стэфана і іншых дзяцей.",
+    "en": "Parish priest Tomasz Wołoszkowicz (c. 1745–1788) baptised his sons Michał, Jerzy, Stefan and other children at Litviany."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LIT-F-03",
+   "kind": "record",
+   "date": "17.08.1763",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1296, лл. 30–30об",
+   "tag": {
+    "ru": "Шляхетские крестины сына пароха",
+    "be": "Шляхецкія хрысціны сына пароха",
+    "en": "A gentry christening for the priest's son"
+   },
+   "text": {
+    "ru": "У Стефана, сына пароха, — несколько пар знатных крёстных: Михал Котлач, стражникова смоленская Зофия Осткова (?) и их дети.",
+    "be": "У Стэфана, сына пароха, — некалькі пар знатных хросных: Міхал Катлач, стражнікава смаленская Зофія Осткава (?) і іх дзеці.",
+    "en": "Stefan, the priest's son, had several pairs of distinguished godparents: Michał Kotłacz, Zofia Ostkowa (?), wife of the Smolensk guard-master, and their children."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LIT-F-04",
+   "kind": "fact",
+   "date": "1788–1822",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1296",
+   "tag": {
+    "ru": "Администраторы Красницкие",
+    "be": "Адміністратары Красніцкія",
+    "en": "The Kraśnicki administrators"
+   },
+   "text": {
+    "ru": "С 1788 по 1822 год церковью управлял Даниил Красницкий, с 1818 года вместе с ним — Ян Красницкий.",
+    "be": "З 1788 па 1822 год царквой кіраваў Даніла Красніцкі, з 1818 года разам з ім — Ян Красніцкі.",
+    "en": "From 1788 to 1822 the church was run by Daniel Kraśnicki, joined from 1818 by Jan Kraśnicki."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LIT-F-05",
+   "kind": "fact",
+   "date": "1790–1822",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Много внебрачных",
+    "be": "Шмат пазашлюбных",
+    "en": "Many births out of wedlock"
+   },
+   "text": {
+    "ru": "В книге отмечено 80 внебрачных детей — заметно больше, чем в соседних приходах; половина из них приходится на 1810-е годы.",
+    "be": "У кнізе адзначана 80 пазашлюбных дзяцей — прыкметна больш, чым у суседніх парафіях; палова з іх прыпадае на 1810-я гады.",
+    "en": "The register records 80 children born out of wedlock — noticeably more than neighbouring parishes; half of them fall in the 1810s."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LIT-F-06",
+   "kind": "record",
+   "date": "14.03.1793",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1296, л. 123об",
+   "tag": {
+    "ru": "Ротмистр новогрудский",
+    "be": "Ротмістр навагрудскі",
+    "en": "A Navahrudak cavalry captain"
+   },
+   "text": {
+    "ru": "У шляхетского сына Онуфрия Юстына Петрашкевича (?) крёстный — ротмистр Новогрудского воеводства.",
+    "be": "У шляхецкага сына Ануфрыя Юстына Петрашкевіча (?) хросны — ротмістр Навагрудскага ваяводства.",
+    "en": "Onufry Justyn Piotraszkiewicz (?), a gentry son, had as godfather a cavalry captain (rotmistrz) of Navahrudak voivodeship."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LIT-F-07",
+   "kind": "record",
+   "date": "07.11.1792",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1296, л. 121",
+   "tag": {
+    "ru": "Крёстная — «президентова Литвян»",
+    "be": "Хросная — «прэзыдэнтава Літвян»",
+    "en": "“The president's wife of Litviany”"
+   },
+   "text": {
+    "ru": "У Катажины Бакиновской (?) из Бакинова крёстная — пани Марианна, «президентова (?) Литвян».",
+    "be": "У Катажыны Бакіноўскай (?) з Бакінава хросная — пані Мар'яна, «прэзыдэнтава (?) Літвян».",
+    "en": "Katarzyna Bakinowska (?) of Bakinava had as godmother Pani Maryanna, “president's wife (?) of Litviany”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LIT-F-08",
+   "kind": "fact",
+   "date": "1796–1799",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1296, лл. 156об–158об",
+   "tag": {
+    "ru": "Внезапные смерти",
+    "be": "Раптоўныя смерці",
+    "en": "Sudden deaths"
+   },
+   "text": {
+    "ru": "В 1796–1799 годах несколько человек, в том числе со двора Литвянского, умерли внезапно, без исповеди.",
+    "be": "У 1796–1799 гадах некалькі чалавек, у тым ліку з двара Літвянскага, памерлі раптоўна, без споведзі.",
+    "en": "In 1796–1799 several people, including one from the Litviany manor, died suddenly without confession."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LIT-F-09",
+   "kind": "fact",
+   "date": "1724–1797",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Февральские свадьбы",
+    "be": "Лютаўскія вяселлі",
+    "en": "February weddings"
+   },
+   "text": {
+    "ru": "Больше всего браков пришлось на февраль (61 из 199) — перед Великим постом.",
+    "be": "Найбольш шлюбаў прыпала на люты (61 з 199) — перад Вялікім постам.",
+    "en": "Most marriages took place in February (61 of 199) — just before Lent."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LIT-F-10",
+   "kind": "fact",
+   "date": "1748–1822",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Даниловичи (120), Остроухи (около 90 в разных написаниях), Войцеховичи (37) и Снарские (32).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Даніловічы (120), Астравухі (каля 90 у розных напісаннях), Вайцяховічы (37) і Снарскія (32).",
+    "en": "The most frequent surnames in the baptisms are Daniłowicz (120), Ostrouch (about 90 in various spellings), Wojciechowicz (37) and Snarski (32)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LIT-F-11",
+   "kind": "fact",
+   "date": "1724–1822",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 2386 крещений, 199 браков и 100 погребений; чаще всего упоминаются Маковище, Литвяны, Ловище, Губин и Зубревичи.",
+    "be": "У індэксе 2386 хрышчэнняў, 199 шлюбаў і 100 пахаванняў; найчасцей згадваюцца Макавішча, Літвяны, Ловішча, Губін і Зубрэвічы.",
+    "en": "The index holds 2,386 baptisms, 199 marriages and 100 burials; the villages most often named are Makaviščy, Litviany, Loviščy, Hubin and Zubravičy."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1296",
+   "years": "1724–1823",
+   "records": "крещения 2386, браки 199, погребения 100",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-DWDG-2?i=838&groupId=4158550&lang=ru"
+  }
+ ],
  "alt": "Литвяны Літвяны Litwiany Litviany Litvyany",
  "sheet": "1acCT1Ym0upyTIVSHO25Fs8bnmA8Vzyp6vYWNoPM-nv8"
 }

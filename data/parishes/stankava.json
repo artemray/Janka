@@ -11,10 +11,11 @@
   "en": "Church of Saints Peter and Paul (later St Nicholas), Uniate, Orthodox from 1839 · Minsk district"
  },
  "rite": "east",
+ "panorama": "img/stankava-panorama.webp",
  "description": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "Церковь в местечке Станьково Минского повета, до 1839 года униатская, затем православная. Здесь сведены книги двух эпох: униатские 1797–1834 годов (русская тетрадь 1797 года, затем польские копии) и православные 1867–1872 и 1896–1898 годов. В униатское время приходом управляли Иосафат Попейко, позже Симон Раткевич; в 1860–1870-е — благочинный Пётр Трусковский. Приписная церковь в Косках вынесена в отдельную таблицу.",
+  "be": "Царква ў мястэчку Станькава Мінскага павета, да 1839 года ўніяцкая, потым праваслаўная. Тут зведзены кнігі дзвюх эпох: уніяцкія 1797–1834 гадоў (рускі сшытак 1797 года, потым польскія копіі) і праваслаўныя 1867–1872 і 1896–1898 гадоў. Ва ўніяцкі час парафіяй кіравалі Язафат Папейка, пазней Сымон Раткевіч; у 1860–1870-я — благачынны Пётр Трускоўскі. Прыпісная царква ў Косках вынесена ў асобную табліцу.",
+  "en": "The church in the town of Stańkava, Minsk district, Uniate until 1839 and Orthodox afterwards. The index brings together registers from two periods: the Uniate books of 1797–1834 (a Russian-language book of 1797, then Polish copies) and the Orthodox books of 1867–1872 and 1896–1898. In the Uniate period the parish was run by Józafat Popeyko and later Symon Ratkiewicz; in the 1860s–1870s by the rural dean Piotr Truskowski. The dependent church at Koski has its own table."
  },
  "records": {
   "kreshchenija": "data/parishes/stankava/kreshchenija.csv",
@@ -45,12 +46,593 @@
   }
  ],
  "chartNote": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "1835–1866 и 1873–1895 — в индексе нет; погребения — только до 1834 года",
+  "be": "1835–1866 і 1873–1895 — у індэксе няма; пахаванні — толькі да 1834 года",
+  "en": "nothing indexed for 1835–1866 or 1873–1895; burials only up to 1834"
  },
- "finds": [],
- "sources": [],
+ "finds": [
+  {
+   "id": "STA-F-01",
+   "kind": "record",
+   "date": "26.07.1831",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1387, л. 188об",
+   "tag": {
+    "ru": "Одна запись на восьмерых",
+    "be": "Адзін запіс на васьмярых",
+    "en": "One entry for eight"
+   },
+   "text": {
+    "ru": "Восьмерых умерших от холеры между 26 мая и 17 июня 1831 года священник внёс одной общей записью — от 13-летнего Томаша Пекарского до 82-летней Домны Гриневич.",
+    "be": "Васьмярых памерлых ад халеры паміж 26 мая і 17 чэрвеня 1831 года святар унёс адным агульным запісам — ад 13-гадовага Тамаша Пякарскага да 82-гадовай Домны Грыневіч.",
+    "en": "Eight people who died of cholera between 26 May and 17 June 1831 were entered by the priest in a single joint record — from 13-year-old Tomasz Piekarski to 82-year-old Domna Hryniewiczowa."
+   },
+   "long": {
+    "ru": "Холера 1831 года ударила по Станькову в конце мая — начале июня. Похоронить по отдельности и записать каждого священник, видимо, не успевал: 26 июля он внёс одной записью № 18 сразу восемь человек, умерших «между 26 мая и 17 июня». Среди них трое Пекарских из местечка и Каменки, Андрей Бондаревич, Леон Шимакович из Мигдаловичей, Онуфрий Горбатович и Василь Малашко из Ляхович и 82-летняя Домна Гриневич. Всего от холеры в 1831 году в приходе умерли 19 человек.",
+    "be": "Халера 1831 года ўдарыла па Станькаве ў канцы мая — пачатку чэрвеня. Пахаваць паасобку і запісаць кожнага святар, відаць, не паспяваў: 26 ліпеня ён унёс адным запісам № 18 адразу восем чалавек, памерлых «паміж 26 мая і 17 чэрвеня». Сярод іх трое Пякарскіх з мястэчка і Каменкі, Андрэй Бандарэвіч, Леан Шымаковіч з Мігдаловічаў, Ануфрый Гарбатовіч і Васіль Малашка з Ляхавічаў і 82-гадовая Домна Грыневіч. Усяго ад халеры ў 1831 годзе ў парафіі памерлі 19 чалавек.",
+    "en": "Cholera struck Stańkava in late May and early June 1831. The priest evidently could not keep up with separate entries: on 26 July he recorded eight people “who died between 26 May and 17 June” in a single entry, No. 18. They included three Piekarskis from the town and Kamienka, Andrzej Bondarewicz, Leon Szymakowicz of Mihdałavičy, Onufry Harbatowicz and Wasil Małaszka of Lachavičy, and 82-year-old Domna Hryniewiczowa. In all, nineteen parishioners died of cholera in 1831."
+   }
+  },
+  {
+   "id": "STA-F-02",
+   "kind": "record",
+   "date": "27.09.1831",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1387, л. 189",
+   "tag": {
+    "ru": "Убит ножом",
+    "be": "Забіты нажом",
+    "en": "Stabbed"
+   },
+   "text": {
+    "ru": "Лукаш Лучик (?) из Добринева, 29 лет, «умер внезапно, случайно пробитый ножом».",
+    "be": "Лукаш Лучык (?) з Дабрынёва, 29 гадоў, «памёр раптоўна, выпадкова прабіты нажом».",
+    "en": "Łukasz Łuczyk (?) of Dobriniewo, 29, “died suddenly, accidentally pierced by a knife”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-03",
+   "kind": "record",
+   "date": "12.05.1834",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1391, л. 215об",
+   "tag": {
+    "ru": "Чужой утопленник",
+    "be": "Чужы ўтопленік",
+    "en": "A drowned stranger"
+   },
+   "text": {
+    "ru": "Адам Дубицкий (?), 22 лет, прихожанин Койдановской церкви, утонул в Станьковском ставу.",
+    "be": "Адам Дубіцкі (?), 22 гадоў, парафіянін Койданаўскай царквы, утапіўся ў Станькаўскім ставе.",
+    "en": "Adam Dubicki (?), 22, a parishioner of the Kojdanava church, drowned in the Stańkava pond."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-04",
+   "kind": "record",
+   "date": "16.08.1817",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 225",
+   "tag": {
+    "ru": "Утонул в Усе",
+    "be": "Утапіўся ў Усе",
+    "en": "Drowned in the Usa"
+   },
+   "text": {
+    "ru": "Василь Гриневич из Ляхович, 40 лет, случайно утонул в реке Усе.",
+    "be": "Васіль Грыневіч з Ляхавічаў, 40 гадоў, выпадкова ўтапіўся ў рацэ Усе.",
+    "en": "Wasil Hryniewicz of Lachavičy, 40, accidentally drowned in the river Usa."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-05",
+   "kind": "fact",
+   "date": "1827–1828",
+   "source": "НИАБ, ф. 136, оп. 13, дд. 1384, 1385",
+   "tag": {
+    "ru": "Оспа и коклюш",
+    "be": "Воспа і коклюш",
+    "en": "Smallpox and whooping cough"
+   },
+   "text": {
+    "ru": "В 1827 и 1828 годах похоронили по 54 человека: 25 умерли от оспы, 15 — от коклюша, в основном дети.",
+    "be": "У 1827 і 1828 гадах пахавалі па 54 чалавекі: 25 памерлі ад воспы, 15 — ад коклюшу, пераважна дзеці.",
+    "en": "In 1827 and 1828, 54 people were buried each year: 25 died of smallpox and 15 of whooping cough, mostly children."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-06",
+   "kind": "fact",
+   "date": "1797–1814",
+   "source": "Метрическая тетрадь 1797 г.; дд. 1343, 1295",
+   "tag": {
+    "ru": "Отец Иосафат Попейко",
+    "be": "Айцец Язафат Папейка",
+    "en": "Father Józafat Popeyko"
+   },
+   "text": {
+    "ru": "Приход в 1797–1814 годах вёл Иосафат Попейко, «плебан станьковский»; его жена Марианна 14 раз была крёстной.",
+    "be": "Парафію ў 1797–1814 гадах вёў Язафат Папейка, «плябан станькаўскі»; яго жонка Мар'яна 14 разоў была хроснай.",
+    "en": "In 1797–1814 the parish was run by Józafat Popeyko, “provost of Stańkava”; his wife Marianna stood godmother fourteen times."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-07",
+   "kind": "fact",
+   "date": "1806–1809",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1343, лл. 428–438",
+   "tag": {
+    "ru": "Межевой коморник",
+    "be": "Межавы каморнік",
+    "en": "The boundary surveyor"
+   },
+   "text": {
+    "ru": "В 1806–1809 годах крёстным семь раз становился пан Матеуш Кшижановский, «коморник граничный» — межевой судья Лидского повета.",
+    "be": "У 1806–1809 гадах хросным сем разоў станавіўся пан Матэвуш Кшыжаноўскі, «каморнік гранічны» — межавы суддзя Лідскага павета.",
+    "en": "In 1806–1809 Mateusz Krzyżanowski, “boundary comornik” — a land-boundary official of Lida district — stood godfather seven times."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-08",
+   "kind": "fact",
+   "date": "1754–1768",
+   "source": "РГИА, ф. 823, оп. 2, д. 66, лл. 694об–718об",
+   "tag": {
+    "ru": "Браки из петербургского архива",
+    "be": "Шлюбы з пецярбургскага архіва",
+    "en": "Marriages from a St Petersburg archive"
+   },
+   "text": {
+    "ru": "Три самых ранних брака прихода (1754, 1760, 1768) известны по выпискам из копий в Российском государственном историческом архиве.",
+    "be": "Тры самыя раннія шлюбы парафіі (1754, 1760, 1768) вядомыя па выпісках з копій у Расійскім дзяржаўным гістарычным архіве.",
+    "en": "The parish's three earliest marriages (1754, 1760, 1768) are known from extracts of copies in the Russian State Historical Archive."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-09",
+   "kind": "record",
+   "date": "03.07.1867",
+   "source": "НИАБ, ф. 136, оп. 21, д. 69",
+   "tag": {
+    "ru": "Дети благочинного",
+    "be": "Дзеці благачыннага",
+    "en": "The dean's children"
+   },
+   "text": {
+    "ru": "Дочерей станьковского священника и благочинного Петра Трусковского — Екатерину (1867) и Варвару (1870) — крестил койдановский священник Зенон Завитневич.",
+    "be": "Дачок станькаўскага святара і благачыннага Пятра Трускоўскага — Кацярыну (1867) і Варвару (1870) — хрысціў койданаўскі святар Зянон Завітневіч.",
+    "en": "The daughters of Piotr Truskowski, priest and rural dean of Stańkava — Jekaterina (1867) and Varvara (1870) — were baptised by Zenon Zawitniewicz, priest of Kojdanava."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-10",
+   "kind": "record",
+   "date": "01.06.1870",
+   "source": "НИАБ, ф. 136, оп. 21, д. 69",
+   "tag": {
+    "ru": "Австрийская семья",
+    "be": "Аўстрыйская сям'я",
+    "en": "An Austrian family"
+   },
+   "text": {
+    "ru": "К православию присоединилась вся семья австрийского подданного Иосифа Литолюба (?), прежде католики: он, жена Екатерина и трое детей.",
+    "be": "Да праваслаўя далучылася ўся сям'я аўстрыйскага падданага Іосіфа Літалюба (?), раней католікі: ён, жонка Кацярына і трое дзяцей.",
+    "en": "The whole family of Josef Litolub (?), an Austrian subject and formerly Catholic, was received into Orthodoxy: he, his wife Jekaterina and three children."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-11",
+   "kind": "fact",
+   "date": "1867–1872",
+   "source": "НИАБ, ф. 136, оп. 21, д. 69",
+   "tag": {
+    "ru": "Солдаты после реформы",
+    "be": "Салдаты пасля рэформы",
+    "en": "Soldiers after the reform"
+   },
+   "text": {
+    "ru": "В книгах 1867–1872 годов полно «отставных», «побилетных» и «бессрочноотпускных» солдат и солдаток — отцов, кумовьёв и матерей.",
+    "be": "У кнігах 1867–1872 гадоў поўна «адстаўных», «пабілетных» і «бестэрмінова-адпускных» салдат і салдатак — бацькоў, кумоў і маці.",
+    "en": "The registers of 1867–1872 are full of “retired”, “ticket-leave” and “indefinite-leave” soldiers and soldiers' wives — as fathers, godparents and mothers."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-12",
+   "kind": "record",
+   "date": "09.06.1869",
+   "source": "НИАБ, ф. 136, оп. 21, д. 69",
+   "tag": {
+    "ru": "Учитель народного училища",
+    "be": "Настаўнік народнага вучылішча",
+    "en": "A village schoolteacher"
+   },
+   "text": {
+    "ru": "У дочери дворянина Леопольда Калечица-Калицкого крёстный — наставник Кукшевского народного училища Михаил Лаврусевич (?).",
+    "be": "У дачкі дваранина Леапольда Калечыца-Каліцкага хросны — настаўнік Кукшэўскага народнага вучылішча Міхаіл Лаўрусевіч (?).",
+    "en": "The daughter of the nobleman Leopold Kaleczyc-Kalicki had as godfather Michał Ławrusewicz (?), teacher at the Kukševičy village school."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-13",
+   "kind": "record",
+   "date": "07.10.1869",
+   "source": "НИАБ, ф. 136, оп. 21, д. 69",
+   "tag": {
+    "ru": "Фамилию исправили через 19 лет",
+    "be": "Прозвішча выправілі праз 19 гадоў",
+    "en": "A surname corrected 19 years later"
+   },
+   "text": {
+    "ru": "У Антона, крещённого в 1869 году, указом консистории 1888 года фамилию отца исправили с «Мойсак» на «Прохорчик».",
+    "be": "У Антона, ахрышчанага ў 1869 годзе, указам кансісторыі 1888 года прозвішча бацькі выправілі з «Мойсак» на «Прохарчык».",
+    "en": "For Anton, baptised in 1869, a consistory decree of 1888 changed his father's surname from “Mojsak” to “Prochorczyk”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-14",
+   "kind": "fact",
+   "date": "1797–1834",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Семь свадеб в день",
+    "be": "Сем вяселляў у дзень",
+    "en": "Seven weddings in a day"
+   },
+   "text": {
+    "ru": "8 февраля 1797 года в Станькове обвенчали семь пар; февраль вообще самый свадебный месяц прихода (82 брака).",
+    "be": "8 лютага 1797 года ў Станькаве абвянчалі сем пар; люты наогул самы вясельны месяц парафіі (82 шлюбы).",
+    "en": "On 8 February 1797 seven couples were married at Stańkava; February was the parish's busiest wedding month overall (82 marriages)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-15",
+   "kind": "record",
+   "date": "30.10.1816",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 189",
+   "tag": {
+    "ru": "Сто лет",
+    "be": "Сто гадоў",
+    "en": "A hundred years"
+   },
+   "text": {
+    "ru": "Похоронен Дмитрий Лебедевич из Сломища, 100 лет; в 1799 году умерла столетняя Анна Хамёнкова из Ляхович.",
+    "be": "Пахаваны Дзмітрый Лебедзевіч са Сломішча, 100 гадоў; у 1799 годзе памерла стогадовая Ганна Хамёнкава з Ляхавічаў.",
+    "en": "Dymitry Lebiedziewicz of Słomiszcze was buried aged 100; in 1799 Anna Chamionkowa of Lachavičy had died at 100."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-16",
+   "kind": "fact",
+   "date": "1797–1872",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях 1797–1834 годов встречаются Гриневичи (90), Пекарские (64), Войцеховичи (59) и Бараны (41).",
+    "be": "Найчасцей у хрышчэннях 1797–1834 гадоў сустракаюцца Грыневічы (90), Пякарскія (64), Вайцяховічы (59) і Бараны (41).",
+    "en": "The most frequent surnames in the baptisms of 1797–1834 are Hryniewicz (90), Piekarski (64), Woyciechowicz (59) and Baran (41)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "STA-F-17",
+   "kind": "fact",
+   "date": "1754–1908",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 2622 крещения, 564 брака и 920 погребений: униатские книги 1797–1834, православные 1867–1872 и 1896–1898 годов и выписка 1908 года.",
+    "be": "У індэксе 2622 хрышчэнні, 564 шлюбы і 920 пахаванняў: уніяцкія кнігі 1797–1834, праваслаўныя 1867–1872 і 1896–1898 гадоў і выпіска 1908 года.",
+    "en": "The index holds 2,622 baptisms, 564 marriages and 920 burials: Uniate registers of 1797–1834, Orthodox ones of 1867–1872 and 1896–1898, and an extract of 1908."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "РГИА, ф. 823, оп. 2, д. 66",
+   "years": "1754–1768",
+   "records": "браки 3",
+   "link": ""
+  },
+  {
+   "code": "Метрическая тетрадь № 37 Станьковской Свято-Петровской церкви за 1797 г. (Минская протопопия), по-русски (шифр не установлен)",
+   "years": "1797",
+   "records": "крещения 48, браки 24, погребения 15",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Станьковской церкви за 1798 г. (шифр не установлен)",
+   "years": "1798",
+   "records": "крещения 39, браки 15, погребения 19",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Станьковской церкви за 1799 г. (шифр не установлен)",
+   "years": "1799",
+   "records": "крещения 56, браки 9, погребения 19",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Станьковской церкви за 1800 г. (шифр не установлен)",
+   "years": "1800",
+   "records": "крещения 37, браки 6, погребения 30",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Станьковской церкви за 1801 г. (шифр не установлен)",
+   "years": "1801",
+   "records": "крещения 30, браки 14, погребения 40",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1343",
+   "years": "1802–1811",
+   "records": "крещения 339, браки 118, погребения 144",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QSVJ-N?i=203&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1295",
+   "years": "1812–1817",
+   "records": "крещения 158, браки 71, погребения 105",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-6TM?i=319&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1358",
+   "years": "1818",
+   "records": "браки 4",
+   "link": "https://www.familysearch.org/search/film/007766977?i=7&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1359",
+   "years": "1818",
+   "records": "крещения 35",
+   "link": "https://www.familysearch.org/search/film/007766977?i=166&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1360",
+   "years": "1818",
+   "records": "погребения 28",
+   "link": "https://www.familysearch.org/search/film/007766977?i=300&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1362",
+   "years": "1819",
+   "records": "крещения 56",
+   "link": "https://www.familysearch.org/search/film/007766977?i=449&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 18",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1364",
+   "years": "1819",
+   "records": "погребения 21",
+   "link": "https://www.familysearch.org/search/film/007766977?i=751&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1365",
+   "years": "1820",
+   "records": "крещения 64",
+   "link": "https://www.familysearch.org/search/film/007766977?i=840&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1366",
+   "years": "1820",
+   "records": "погребения 25",
+   "link": "https://www.familysearch.org/search/film/007766977?i=1034&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1367",
+   "years": "1820",
+   "records": "браки 12",
+   "link": "https://www.familysearch.org/search/film/007767021?i=65&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1368",
+   "years": "1821",
+   "records": "погребения 27",
+   "link": "https://www.familysearch.org/search/film/007767021?i=233&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1370",
+   "years": "1821",
+   "records": "крещения 55",
+   "link": "https://www.familysearch.org/search/film/007767021?i=492&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1371",
+   "years": "1822",
+   "records": "браки 6",
+   "link": "https://www.familysearch.org/search/film/007767021?i=643&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1377",
+   "years": "1822",
+   "records": "крещения 43",
+   "link": "https://www.familysearch.org/search/film/007767021?i=984&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1379",
+   "years": "1822",
+   "records": "погребения 20",
+   "link": "https://www.familysearch.org/search/film/007767020?i=105&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1380",
+   "years": "1823",
+   "records": "крещения 33, погребения 28",
+   "link": "https://www.familysearch.org/search/film/007767020?i=329&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1381",
+   "years": "1824",
+   "records": "крещения 32, браки 15, погребения 25",
+   "link": "https://www.familysearch.org/search/film/007767020?i=843&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1382",
+   "years": "1825",
+   "records": "крещения 47, браки 28, погребения 26",
+   "link": "https://www.familysearch.org/search/film/007767014?i=123&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1383",
+   "years": "1826",
+   "records": "крещения 55, браки 15, погребения 33",
+   "link": "https://www.familysearch.org/search/film/007767014?i=543&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "years": "1827",
+   "records": "крещения 44, браки 22, погребения 54",
+   "link": "https://www.familysearch.org/search/film/007767014?i=927&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1385",
+   "years": "1828",
+   "records": "крещения 49, браки 20, погребения 54",
+   "link": "https://www.familysearch.org/search/film/007767015?i=168&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386",
+   "years": "1829",
+   "records": "крещения 44, браки 4, погребения 29",
+   "link": "https://www.familysearch.org/search/film/007767015?i=537&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "крещения 33, браки 16, погребения 17",
+   "link": "https://www.familysearch.org/search/film/007767015?i=899&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "years": "1831",
+   "records": "крещения 49, браки 16, погребения 44",
+   "link": "https://www.familysearch.org/search/film/007767018?i=166&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1832",
+   "records": "крещения 40, браки 18, погребения 43",
+   "link": "https://www.familysearch.org/search/film/007767018?i=638&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1390",
+   "years": "1833",
+   "records": "крещения 70, браки 14, погребения 36",
+   "link": "https://www.familysearch.org/search/film/007767018?i=1069&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391",
+   "years": "1834",
+   "records": "крещения 57, браки 18, погребения 37",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSV9-7?i=188&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 21, д. 69",
+   "years": "1867–1872",
+   "records": "крещения 961",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 21, д. 85",
+   "years": "1896–1898",
+   "records": "крещения 143, браки 78",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 34, д. 305",
+   "years": "1908",
+   "records": "крещения 5, погребения 1",
+   "link": ""
+  }
+ ],
  "alt": "Станьково Станькава Stańków Stańkava Stankovo",
  "sheet": "1KszOsjovNjX48EvGUv-SW8uIA9hcGH-eXdY3zVIuX4I"
 }

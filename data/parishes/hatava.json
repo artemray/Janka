@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/hatava-panorama.webp",
  "description": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "Униатская церковь Святого Духа в Гатове Минского повета, на реке Свислочи (в 1797 году — Минская протопопия). Книги начинаются с русской тетради 1797 года, далее идут польские копии для консистории. Приходом управляли Антоний Окулич, затем с конца 1800-х — администратор Базыль Варсаба. В приход входили Гатово, Михановичи, Мачулищи, Плебанцы, Острова и Пашковичи.",
+  "be": "Уніяцкая царква Святога Духа ў Гатаве Мінскага павета, на рацэ Свіслачы (у 1797 годзе — Мінская протапопія). Кнігі пачынаюцца з рускага сшытка 1797 года, далей ідуць польскія копіі для кансісторыі. Парафіяй кіравалі Антоній Окуліч, потым з канца 1800-х — адміністратар Базыль Варсаба. У парафію ўваходзілі Гатава, Міханавічы, Мачулішчы, Плябанцы, Астравы і Пашковічы.",
+  "en": "The Uniate Church of the Holy Spirit at Hatava, Minsk district, on the river Svislač (in 1797 part of the Minsk archpriesthood). The registers begin with a Russian-language book of 1797, followed by Polish copies made for the consistory. The parish was served by Antoni Okulicz and, from the late 1800s, by administrator Bazyli Warsaba. It included Hatava, Michanavičy, Mačuliščy, Plabancy, Astravy and Paszkowicze."
  },
  "records": {
   "kreshchenija": "data/parishes/hatava/kreshchenija.csv",
@@ -46,12 +46,809 @@
   }
  ],
  "chartNote": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "нет книг за 1806 и 1817 годы, за 1802 — только крещения",
+  "be": "няма кніг за 1806 і 1817 гады, за 1802 — толькі хрышчэнні",
+  "en": "no registers for 1806 or 1817; baptisms only for 1802"
  },
- "finds": [],
- "sources": [],
+ "finds": [
+  {
+   "id": "HAT-F-01",
+   "kind": "record",
+   "date": "14.10.1800",
+   "source": "Копия метрик Гатовской церкви за 1800 г., л. 431",
+   "tag": {
+    "ru": "Утонул в Свислочи",
+    "be": "Утапіўся ў Свіслачы",
+    "en": "Drowned in the Svislač"
+   },
+   "text": {
+    "ru": "Адам Песляк из Гатова, 30 лет, утонул в реке Свислочи и погребён без таинств.",
+    "be": "Адам Пясляк з Гатава, 30 гадоў, утапіўся ў рацэ Свіслачы і пахаваны без сакрамэнтаў.",
+    "en": "Adam Pieślak of Hatava, 30, drowned in the river Svislač and was buried without the sacraments."
+   },
+   "long": {
+    "ru": "14 октября 1800 года священник Антоний Окулич записал смерть Адама Песляка из Гатова: тридцатилетний мужчина утонул в Свислочи, и таинств он принять не успел. Копии следующего года продолжают историю его вдовы Агафьи. 19 мая 1801 года она вышла замуж за Илью Мацюка, но в конце октября того же года умерла сама, а за неделю до неё — её сын Иван. За один год семья, начавшаяся заново, почти исчезла из книг.",
+    "be": "14 кастрычніка 1800 года святар Антоній Окуліч запісаў смерць Адама Пясляка з Гатава: трыццацігадовы мужчына ўтапіўся ў Свіслачы і сакрамэнтаў прыняць не паспеў. Копіі наступнага года працягваюць гісторыю яго ўдавы Агаф'і. 19 мая 1801 года яна выйшла замуж за Іллю Мацюка, але ў канцы кастрычніка таго ж года памерла сама, а за тыдзень да яе — яе сын Іван. За адзін год сям'я, што пачалася нанова, амаль знікла з кніг.",
+    "en": "On 14 October 1800 Father Antoni Okulicz recorded the death of Adam Pieślak of Hatava: the thirty-year-old drowned in the Svislač and did not receive the sacraments. The next year's copies continue the story of his widow Agafia. On 19 May 1801 she married Ilja Maciusz, but at the end of October that year she died herself, a week after her son Iwan. Within a single year the new family had almost vanished from the registers."
+   }
+  },
+  {
+   "id": "HAT-F-02",
+   "kind": "record",
+   "date": "03.11.1801",
+   "source": "Копия метрик Гатовской церкви за 1801 г., лл. 174–174об",
+   "tag": {
+    "ru": "Ещё одна жертва реки",
+    "be": "Яшчэ адна ахвяра ракі",
+    "en": "Another victim of the river"
+   },
+   "text": {
+    "ru": "Иван Камлюк из Михановичей, 68 лет, утонул в Свислочи, без таинств.",
+    "be": "Іван Камлюк з Міханавічаў, 68 гадоў, утапіўся ў Свіслачы, без сакрамэнтаў.",
+    "en": "Iwan Kamluk of Michanavičy, 68, drowned in the Svislač without the sacraments."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-03",
+   "kind": "record",
+   "date": "10.01.1801",
+   "source": "Копия метрик Гатовской церкви за 1801 г., л. 163",
+   "tag": {
+    "ru": "Раздавлен бревном",
+    "be": "Раздушаны бервяном",
+    "en": "Crushed by a log"
+   },
+   "text": {
+    "ru": "Григорий Кабакович, 28 (?) лет, погиб «от раздавления деревом» — по-видимому, на лесной работе.",
+    "be": "Рыгор Кабаковіч, 28 (?) гадоў, загінуў «ад раздушэння дрэвам» — відаць, на лясной рабоце.",
+    "en": "Hryhory Kabakowicz, 28 (?), was killed “by being crushed by timber” — evidently at work in the woods."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-04",
+   "kind": "record",
+   "date": "01.10.1816",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 180об",
+   "tag": {
+    "ru": "Случайный выстрел",
+    "be": "Выпадковы стрэл",
+    "en": "An accidental shot"
+   },
+   "text": {
+    "ru": "Наста Камлюк из Островов, 25 лет, «случайно убита выстрелом» матросского солдата Лютка (?), отданного под военный суд; похоронена после следствия.",
+    "be": "Наста Камлюк з Астравоў, 25 гадоў, «выпадкова забітая стрэлам» матроскага салдата Лютка (?), аддадзенага пад ваенны суд; пахавана пасля следства.",
+    "en": "Nasta Kamluk of Astravy, 25, was “accidentally killed by a shot” from a sailor-soldier named Lutek (?), who was put before a court martial; she was buried after the inquiry."
+   },
+   "long": {
+    "ru": "Запись 1 октября 1816 года необычна для сельской книги. Двадцатипятилетняя Наста, дочь Теодора и Марыси Камлюков из Островов, умерла без таинств: её случайно застрелил «матросский солдат» по имени Лютек (?), которого отдали под военный уголовный суд. Хоронить её разрешили только после следствия — на кладбище при часовне в Островах. Кто был этот солдат и как он оказался в деревне, книга не сообщает.",
+    "be": "Запіс 1 кастрычніка 1816 года незвычайны для вясковай кнігі. Дваццаціпяцігадовая Наста, дачка Тэадора і Марысі Камлюкоў з Астравоў, памерла без сакрамэнтаў: яе выпадкова застрэліў «матроскі салдат» на імя Лютак (?), якога аддалі пад ваенны крымінальны суд. Хаваць яе дазволілі толькі пасля следства — на могілках пры капліцы ў Астравах. Хто быў гэты салдат і як ён апынуўся ў вёсцы, кніга не паведамляе.",
+    "en": "The entry of 1 October 1816 is unusual for a village register. Twenty-five-year-old Nasta, daughter of Teodor and Marysia Kamluk of Astravy, died without the sacraments: she was accidentally shot by a “sailor-soldier” named Lutek (?), who was put before a military criminal court. She could be buried only after the inquiry, in the graveyard by the chapel at Astravy. The register does not say who the soldier was or why he was in the village."
+   }
+  },
+  {
+   "id": "HAT-F-05",
+   "kind": "record",
+   "date": "08.05.1833",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1390, л. 284",
+   "tag": {
+    "ru": "Ночью из дома — в реку",
+    "be": "Ноччу з хаты — у раку",
+    "en": "Taken from the house at night"
+   },
+   "text": {
+    "ru": "Параска Жировская, 53 лет, по записи, ночью была выведена из дома Якова Позняка и «каким-то образом утоплена» в реке, вероятно Свислочи; найдена на третий день. Чтение записи местами неуверенное.",
+    "be": "Параска Жыроўская, 53 гадоў, паводле запісу, ноччу была выведзена з хаты Якава Пазняка і «нейкім чынам утоплена» ў рацэ, верагодна Свіслачы; знойдзена на трэці дзень. Чытанне запісу месцамі няпэўнае.",
+    "en": "According to the entry, Paraska Żgirowska, 53, was led out of Jakow Poźniak's house at night and “somehow drowned” in the river, probably the Svislač; she was found on the third day. Parts of the entry are hard to read."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-06",
+   "kind": "fact",
+   "date": "1828–1832",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1385, л. 209об; д. 1387, л. 261; д. 1389, л. 259об",
+   "tag": {
+    "ru": "Гатовская мельница",
+    "be": "Гатаўскі млын",
+    "en": "The Hatava mill"
+   },
+   "text": {
+    "ru": "Мельничное колесо убило троих: Теодора Гарусевича из Островов (1828), помощника на Гатовской мельнице Василя Жировского (1831) и молодого мельника Юзефа Осиповича (1832).",
+    "be": "Млынавае кола забіла траіх: Тэадора Гарусевіча з Астравоў (1828), памочніка на Гатаўскім млыне Васіля Жыроўскага (1831) і маладога млынара Юзэфа Асіповіча (1832).",
+    "en": "The mill wheel killed three men: Teodor Harusewicz of Astravy (1828), Wasil Żgirowski, helper at the Hatava mill (1831), and the young miller Józef Osipowicz (1832)."
+   },
+   "long": {
+    "ru": "Мельница на Свислочи кормила Гатово и была опасна. 31 мая 1828 года двадцатитрёхлетний Теодор Гарусевич «случайной смертью у колеса на здешней мельнице стёрт» и умер без исповеди. 3 января 1831 года так же погиб пятидесятишестилетний Василь Жировский, «помощник при мельнице Гатовской». 6 августа 1832-го — мельник Юзеф Осипович, 22 (?) лет, «стёрт мельничным колесом». В книгах есть и семья Войцехов, которых записывают «мельниками Гатовскими».",
+    "be": "Млын на Свіслачы карміў Гатава і быў небяспечны. 31 мая 1828 года дваццацітрохгадовы Тэадор Гарусевіч «выпадковай смерцю каля кола на тутэйшым млыне сцёрты» і памёр без споведзі. 3 студзеня 1831 года гэтак жа загінуў пяцідзесяцішасцігадовы Васіль Жыроўскі, «памочнік пры млыне Гатаўскім». 6 жніўня 1832-га — млынар Юзэф Асіповіч, 22 (?) гадоў, «сцёрты млынавым колам». У кнігах ёсць і сям'я Войцехаў, якіх запісваюць «млынарамі Гатаўскімі».",
+    "en": "The mill on the Svislač fed Hatava and was dangerous. On 31 May 1828 twenty-three-year-old Teodor Harusewicz was “crushed by accident at the wheel of the local mill” and died without confession. On 3 January 1831 Wasil Żgirowski, 56, “helper at the Hatava mill”, died the same way. On 6 August 1832 the miller Józef Osipowicz, 22 (?), was “crushed by the mill wheel”. The registers also show the Wojciech family, recorded as “the Hatava millers”."
+   }
+  },
+  {
+   "id": "HAT-F-07",
+   "kind": "record",
+   "date": "08.10.1829",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386, л. 211",
+   "tag": {
+    "ru": "Угорела в овине",
+    "be": "Угарэла ў асеці",
+    "en": "Overcome by fumes in the drying barn"
+   },
+   "text": {
+    "ru": "Ульяна Позняк, 18 лет, из Гатова умерла внезапно, «угорев в овине» — сушильне для снопов.",
+    "be": "Ульяна Пазняк, 18 гадоў, з Гатава памерла раптоўна, «угарэўшы ў асеці» — сушні для снапоў.",
+    "en": "Ulana Poźniak of Hatava, 18, died suddenly “from fumes in the osieć”, the barn where sheaves were dried over a fire."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-08",
+   "kind": "record",
+   "date": "23.11.1821",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1368, л. 32",
+   "tag": {
+    "ru": "Похоронили сами",
+    "be": "Пахавалі самі",
+    "en": "Buried by the villagers"
+   },
+   "text": {
+    "ru": "Ясько Барщевский, 75 лет, умер внезапно, не успев позвать священника, и потому «самим простонародьем на неосвящённом месте похоронен».",
+    "be": "Ясько Баршчэўскі, 75 гадоў, памёр раптоўна, не паспеўшы паклікаць святара, і таму «самім простым людам на неасвечаным месцы пахаваны».",
+    "en": "Jaśko Barszczewski, 75, died suddenly before a priest could be called, and so “was buried by the common folk themselves in unconsecrated ground”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-09",
+   "kind": "record",
+   "date": "06.01.1808",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 85",
+   "tag": {
+    "ru": "109 лет?",
+    "be": "109 гадоў?",
+    "en": "Aged 109?"
+   },
+   "text": {
+    "ru": "Похоронен Прокоп Бурый из Михановичей; по книге ему 109 (или 104) лет — старейший мужчина в книгах прихода.",
+    "be": "Пахаваны Пракоп Буры з Міханавічаў; паводле кнігі яму 109 (ці 104) гадоў — найстарэйшы мужчына ў кнігах парафіі.",
+    "en": "Prokop Bury of Michanavičy was buried; the register gives his age as 109 (or 104) — the oldest man in the parish registers."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-10",
+   "kind": "record",
+   "date": "25.03.1811",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 117",
+   "tag": {
+    "ru": "110 лет",
+    "be": "110 гадоў",
+    "en": "Aged 110"
+   },
+   "text": {
+    "ru": "Похоронена Кастуся Чикилевская — по книге ей 110 лет; а в 1808 году в Мачулищах умерла столетняя Кася Буртысова.",
+    "be": "Пахавана Кастуся Чыкілеўская — паводле кнігі ёй 110 гадоў; а ў 1808 годзе ў Мачулішчах памерла стогадовая Кася Буртысава.",
+    "en": "Kastusia Czykilewska was buried at a recorded age of 110; in 1808 Kasia Burtysowa of Mačuliščy had died at 100."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-11",
+   "kind": "fact",
+   "date": "12.1830–02.1831",
+   "source": "НИАБ, ф. 136, оп. 13, дд. 1386а, 1387",
+   "tag": {
+    "ru": "Корь зимой 1830/31",
+    "be": "Адзёр зімой 1830/31",
+    "en": "Measles in the winter of 1830/31"
+   },
+   "text": {
+    "ru": "С декабря 1830 по февраль 1831 года «от кори» умерли 15 человек, почти все — маленькие дети; у Кабаковичей из Пашковичей за три дня умерли двое сыновей.",
+    "be": "Са снежня 1830 па люты 1831 года «ад адзёру» памерлі 15 чалавек, амаль усе — малыя дзеці; у Кабаковічаў з Пашковічаў за тры дні памерлі двое сыноў.",
+    "en": "Between December 1830 and February 1831 fifteen people died “of measles”, nearly all of them small children; the Kabakowiczes of Paszkowicze lost two sons in three days."
+   },
+   "long": {
+    "ru": "Зимой 1830/31 года, ещё до холеры, Гатово пережило эпидемию кори («z odry»). Первые смерти записаны 4 декабря 1830-го, к концу февраля их было пятнадцать. Почти все умершие — дети от нескольких месяцев до десяти лет, больше всего — до трёх из Гатова, Пашковичей и Мачулищ; лишь двое взрослых. Лукьян и Параска Кабаковичи потеряли двухлетнего Онуфрия 2 января и годовалого Якуба 5 января. Весной в приход пришла ещё и холера, и 1831 год стал самым смертным в книгах Гатова — 59 погребений.",
+    "be": "Зімой 1830/31 года, яшчэ да халеры, Гатава перажыло эпідэмію адзёру («z odry»). Першыя смерці запісаныя 4 снежня 1830-га, да канца лютага іх было пятнаццаць. Амаль усе памерлыя — дзеці ад некалькіх месяцаў да дзесяці гадоў, найбольш — да трох з Гатава, Пашковічаў і Мачулішчаў; толькі двое дарослых. Лук'ян і Параска Кабаковічы страцілі двухгадовага Анупрыя 2 студзеня і гадавалага Якуба 5 студзеня. Вясной у парафію прыйшла яшчэ і халера, і 1831 год стаў самым смяротным у кнігах Гатава — 59 пахаванняў.",
+    "en": "In the winter of 1830/31, before the cholera, Hatava went through a measles epidemic (“z odry”). The first deaths were recorded on 4 December 1830, and by the end of February there were fifteen. Almost all were children from a few months to ten years old, most of them under three from Hatava, Paszkowicze and Mačuliščy; only two were adults. Łukjan and Paraska Kabakowicz lost two-year-old Onufry on 2 January and one-year-old Jakób on 5 January. Cholera followed in the spring, and 1831 became the deadliest year in the Hatava registers, with 59 burials."
+   }
+  },
+  {
+   "id": "HAT-F-12",
+   "kind": "fact",
+   "date": "1831–1832",
+   "source": "подсчёт, дд. 1387, 1389",
+   "tag": {
+    "ru": "Холера",
+    "be": "Халера",
+    "en": "Cholera"
+   },
+   "text": {
+    "ru": "В 1831 году от холеры умерли 14 прихожан, в 1832-м — ещё трое.",
+    "be": "У 1831 годзе ад халеры памерлі 14 парафіян, у 1832-м — яшчэ трое.",
+    "en": "Fourteen parishioners died of cholera in 1831 and three more in 1832."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-13",
+   "kind": "fact",
+   "date": "1809–1827",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, лл. 60–146об; дд. 1359–1384",
+   "tag": {
+    "ru": "Семь детей священника",
+    "be": "Сямёра дзяцей святара",
+    "en": "The priest's seven children"
+   },
+   "text": {
+    "ru": "Администратор Базыль Варсаба крестил в Гатове семерых своих детей; крёстным первого, Платона (1809), стал замостоцкий священник Мартиниан Мацкевич.",
+    "be": "Адміністратар Базыль Варсаба хрысціў у Гатаве сямёра сваіх дзяцей; хросным першага, Платона (1809), стаў замастоцкі святар Марцініян Мацкевіч.",
+    "en": "Administrator Bazyli Warsaba baptised seven of his own children at Hatava; the godfather of the first, Platon (1809), was Martynian Mackiewicz, priest of Zamastočča."
+   },
+   "long": {
+    "ru": "Базыль Варсаба служил в Гатове с конца 1800-х до 1830-х и подписал больше всего записей прихода. С женой Франциской из Станкевичей он крестил здесь Платона (1809), Александра (1812), Каролину (1814), Фелициана (1818), Михалину (1821), Винцента (1823) и Станислава (1827). Крёстными детей священника были соседние священники, экономы окрестных имений, писарь Нового Двора, а у Станислава — секретарь Минской казённой палаты Станислав Стрецкий. По этим записям хорошо видны связи духовенства с местной шляхтой и администрацией имений.",
+    "be": "Базыль Варсаба служыў у Гатаве з канца 1800-х да 1830-х і падпісаў найбольш запісаў парафіі. З жонкай Францішкай са Станкевічаў ён хрысціў тут Платона (1809), Аляксандра (1812), Караліну (1814), Феліцыяна (1818), Міхаліну (1821), Вінцэнта (1823) і Станіслава (1827). Хроснымі дзяцей святара былі суседнія святары, эканомы навакольных маёнткаў, пісар Новага Двара, а ў Станіслава — сакратар Мінскай казённай палаты Станіслаў Стрэцкі. Па гэтых запісах добра відаць сувязі духавенства з мясцовай шляхтай і адміністрацыяй маёнткаў.",
+    "en": "Bazyli Warsaba served at Hatava from the late 1800s into the 1830s and signed more entries than anyone else. With his wife Franciszka née Stankiewicz he baptised Platon (1809), Aleksander (1812), Karolina (1814), Felicjan (1818), Michalina (1821), Wincenty (1823) and Stanisław (1827). The priest's children had neighbouring priests, stewards of nearby estates and the Novy Dvor clerk as godparents; Stanisław's godfather was Stanisław Strzecki, secretary of the Minsk Treasury Chamber. These entries show how closely the clergy were tied to the local gentry and estate administration."
+   }
+  },
+  {
+   "id": "HAT-F-14",
+   "kind": "record",
+   "date": "16.01.1815",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 156об",
+   "tag": {
+    "ru": "Кирасиры в Михановичах",
+    "be": "Кірасіры ў Міханавічах",
+    "en": "Cuirassiers at Michanavičy"
+   },
+   "text": {
+    "ru": "На крестинах Антония Хоревского ассистировал Иван Воронин, «солдат того же эскадрона кирасирского полка» — в начале 1815 года в деревне, видимо, стояли кирасиры.",
+    "be": "На хрысцінах Антонія Харэўскага асіставаў Іван Воранін, «салдат таго ж эскадрона кірасірскага палка» — у пачатку 1815 года ў вёсцы, відаць, стаялі кірасіры.",
+    "en": "At the baptism of Antoni Chorewski, Iwan Woronin, “a soldier of the same squadron of the cuirassier regiment”, assisted — cuirassiers were apparently quartered in the village in early 1815."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-15",
+   "kind": "record",
+   "date": "26.12.1833",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1390, л. 282",
+   "tag": {
+    "ru": "Кум из полка Кутузова",
+    "be": "Кум з палка Кутузава",
+    "en": "A godfather from Kutuzov's regiment"
+   },
+   "text": {
+    "ru": "У близнецов Людвики и Катажины Клочко крёстный — Иероним Путрамент, прапорщик егерского полка «фельдмаршала князя Кутузова-Смоленского».",
+    "be": "У блізнят Людвікі і Катажыны Клачко хросны — Геранім Путрамант, прапаршчык егерскага палка «фельдмаршала князя Кутузава-Смаленскага».",
+    "en": "The twins Ludwika and Katarzyna Kłaczko had as godfather Hieronim Putrament, ensign of the Jäger regiment of “Field Marshal Prince Kutuzov-Smolensky”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-16",
+   "kind": "fact",
+   "date": "1833–1834",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1390, л. 280об; д. 1391, л. 270об",
+   "tag": {
+    "ru": "Егеря на постое",
+    "be": "Егеры на пастоі",
+    "en": "Jägers billeted in the parish"
+   },
+   "text": {
+    "ru": "В 1833–1834 годах крёстными гатовских детей не раз становятся солдаты и унтер-офицеры егерских полков — видимо, войска стояли в приходе на постое.",
+    "be": "У 1833–1834 гадах хроснымі гатаўскіх дзяцей не раз становяцца салдаты і унтэр-афіцэры егерскіх палкоў — відаць, войскі стаялі ў парафіі на пастоі.",
+    "en": "In 1833–1834 soldiers and NCOs of Jäger regiments repeatedly stand as godparents to Hatava children — troops were evidently billeted in the parish."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-17",
+   "kind": "record",
+   "date": "15.08.1801",
+   "source": "Копия метрик Гатовской церкви за 1801 г., л. 166",
+   "tag": {
+    "ru": "Солдат-кум",
+    "be": "Салдат-кум",
+    "en": "A soldier godfather"
+   },
+   "text": {
+    "ru": "У Адама (Ивана) Камлюка из Михановичей крёстный — Нестор (?) Павлов, солдат 1-й роты.",
+    "be": "У Адама (Івана) Камлюка з Міханавічаў хросны — Нестар (?) Паўлаў, салдат 1-й роты.",
+    "en": "Adam (Iwan) Kamluk of Michanavičy had as godfather Nestor (?) Pawłow, a soldier of the 1st company."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-18",
+   "kind": "record",
+   "date": "30.07.1807",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 52об",
+   "tag": {
+    "ru": "«Из неофитов»",
+    "be": "«З неафітаў»",
+    "en": "“Of the neophytes”"
+   },
+   "text": {
+    "ru": "Шляхетская девочка Аполония Пшибылковская; мать записана «Катажина из Неофитов» — то ли фамилия, то ли знак происхождения из крещёных евреев.",
+    "be": "Шляхецкая дзяўчынка Апалонія Пшыбылкоўская; маці запісана «Катажына з Неафітаў» — то прозвішча, то знак паходжання з хрышчоных габрэяў.",
+    "en": "A gentry girl, Apolonia Przybyłkowska; her mother is written “Katarzyna z Neofitów” — either a surname or a sign of descent from baptised Jews."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-19",
+   "kind": "fact",
+   "date": "1815–1832",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Дети рекруток",
+    "be": "Дзеці рэкрутак",
+    "en": "Children of recruits' wives"
+   },
+   "text": {
+    "ru": "Десять внебрачных детей записаны от «рекруток» — жён, оставшихся без мужей, забранных в рекруты.",
+    "be": "Дзесяць пазашлюбных дзяцей запісаны ад «рэкрутак» — жонак, што засталіся без мужоў, забраных у рэкруты.",
+    "en": "Ten children born out of wedlock are recorded to “rekrutki” — wives left behind when their husbands were taken as recruits."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-20",
+   "kind": "fact",
+   "date": "1813–1833",
+   "source": "подсчёт по погребениям",
+   "tag": {
+    "ru": "«Не дали знать»",
+    "be": "«Не далі знаць»",
+    "en": "“No one sent word”"
+   },
+   "text": {
+    "ru": "Четырнадцать человек умерли без исповеди с пометкой «за неданием знать» — священника не позвали вовремя.",
+    "be": "Чатырнаццаць чалавек памерлі без споведзі з паметкай «за недаваннем знаць» — святара не паклікалі своечасова.",
+    "en": "Fourteen people died without confession, noted “since no one sent word” — the priest was not called in time."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-21",
+   "kind": "record",
+   "date": "12.01.1808",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 55",
+   "tag": {
+    "ru": "Две двойни за четыре дня",
+    "be": "Дзве двайні за чатыры дні",
+    "en": "Two sets of twins in four days"
+   },
+   "text": {
+    "ru": "В Клебанове 12 января крестили близнецов Марцыков, а 16 января — близнецов Абрамовичей.",
+    "be": "У Клебанаве 12 студзеня хрысцілі блізнят Марцыкаў, а 16 студзеня — блізнят Абрамовічаў.",
+    "en": "At Klebanaŭ twins of the Marcyk family were baptised on 12 January and twins of the Abramowicz family on 16 January."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-22",
+   "kind": "fact",
+   "date": "1816–1826",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 174; д. 1359, л. 27об; д. 1383, л. 236",
+   "tag": {
+    "ru": "Католики в униатской купели",
+    "be": "Католікі ва ўніяцкай купелі",
+    "en": "Catholics at a Uniate font"
+   },
+   "text": {
+    "ru": "Гатовский священник крестил и детей латинского обряда — шляхтичей Томашевичей, Беслаков (?), Якубовских.",
+    "be": "Гатаўскі святар хрысціў і дзяцей лацінскага абраду — шляхціцаў Тамашэвічаў, Беслакоў (?), Якубоўскіх.",
+    "en": "The Hatava priest also baptised children of the Latin rite — the gentry Tomaszewicz, Biesłak (?) and Jakubowski families."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-23",
+   "kind": "fact",
+   "date": "1797–1799",
+   "source": "Метрическая тетрадь Гатовской церкви 1797 г.; копии 1799 г.",
+   "tag": {
+    "ru": "Крестил чужих",
+    "be": "Хрысціў чужых",
+    "en": "Baptisms for a neighbouring parish"
+   },
+   "text": {
+    "ru": "Священник Антоний Окулич крестил и детей Замостоцкого прихода (1797, 1799), но в гатовские копии эти крещения не попали — искать их нужно в книгах Замосточья.",
+    "be": "Святар Антоній Окуліч хрысціў і дзяцей Замастоцкай парафіі (1797, 1799), але ў гатаўскія копіі гэтыя хрышчэнні не трапілі — шукаць іх трэба ў кнігах Замосточча.",
+    "en": "Father Antoni Okulicz also baptised children of Zamastočča parish (1797, 1799), but these baptisms are missing from the Hatava copies — they are found in the Zamastočča registers."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-24",
+   "kind": "record",
+   "date": "20.07.1830",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386а, л. 211",
+   "tag": {
+    "ru": "Смертельный удар",
+    "be": "Смяротны ўдар",
+    "en": "A fatal blow"
+   },
+   "text": {
+    "ru": "Антон Коршак из Михановичей, 75 лет, умер «от случайного удара», без таинств.",
+    "be": "Антон Коршак з Міханавічаў, 75 гадоў, памёр «ад выпадковага ўдару», без сакрамэнтаў.",
+    "en": "Anton Korszak of Michanavičy, 75, died “from an accidental blow” without the sacraments."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-25",
+   "kind": "record",
+   "date": "02.11.1831",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1387, л. 264об",
+   "tag": {
+    "ru": "Похоронена в стороне",
+    "be": "Пахавана ўбаку",
+    "en": "Buried apart"
+   },
+   "text": {
+    "ru": "Параска Жировская из Гатова, 86 лет, умерла случайной смертью без таинств и похоронена «в стороне» от церкви.",
+    "be": "Параска Жыроўская з Гатава, 86 гадоў, памерла выпадковай смерцю без сакрамэнтаў і пахавана «ўбаку» ад царквы.",
+    "en": "Paraska Żgirowska of Hatava, 86, died an accidental death without the sacraments and was buried “apart” from the church."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-26",
+   "kind": "fact",
+   "date": "1797–1834",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Свадебный календарь",
+    "be": "Вясельны каляндар",
+    "en": "The wedding calendar"
+   },
+   "text": {
+    "ru": "Из 306 браков больше всего пришлось на октябрь (55) и май (51); в марте не венчали ни разу, в декабре — однажды. Не раз в один день венчали по четыре пары.",
+    "be": "З 306 шлюбаў найбольш прыпала на кастрычнік (55) і май (51); у сакавіку не вянчалі ні разу, у снежні — аднойчы. Не раз у адзін дзень вянчалі па чатыры пары.",
+    "en": "Of 306 marriages the most fell in October (55) and May (51); none took place in March and one in December. Several times four couples were married on the same day."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-27",
+   "kind": "fact",
+   "date": "1797–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Камлюки (более 120 записей), Хмелевские, Позняки, Жировские, Бояровичи и Мацюки.",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Камлюкі (больш за 120 запісаў), Хмялеўскія, Пазнякі, Жыроўскія, Бояравічы і Мацюкі.",
+    "en": "The most frequent surnames in the baptisms are Kamluk (over 120 entries), Chmielewski, Poźniak, Żgirowski, Bojarowicz and Maciusz."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-28",
+   "kind": "fact",
+   "date": "1797–1834",
+   "source": "подсчёт по погребениям",
+   "tag": {
+    "ru": "Детская смертность",
+    "be": "Дзіцячая смяротнасць",
+    "en": "Child mortality"
+   },
+   "text": {
+    "ru": "Из погребений с указанным возрастом почти 37 % — дети младше пяти лет.",
+    "be": "З пахаванняў з пазначаным узростам амаль 37 % — дзеці да пяці гадоў.",
+    "en": "Almost 37% of burials with a recorded age are of children under five."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAT-F-29",
+   "kind": "fact",
+   "date": "1797–1834",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 1451 крещение, 306 браков и 892 погребения; больше всего записей — из Гатова, Михановичей, Мачулищ и Плебанцев.",
+    "be": "У індэксе 1451 хрышчэнне, 306 шлюбаў і 892 пахаванні; найбольш запісаў — з Гатава, Міханавічаў, Мачулішчаў і Плябанцаў.",
+    "en": "The index holds 1,451 baptisms, 306 marriages and 892 burials; most entries come from Hatava, Michanavičy, Mačuliščy and Plabancy."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "Метрическая тетрадь № 5 Гатовской Святодуховской церкви за 1797 г. (Минская протопопия), по-русски (шифр не установлен)",
+   "years": "1797",
+   "records": "крещения 15, браки 5, погребения 8",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Гатовской церкви за 1798 г. (шифр не установлен)",
+   "years": "1798",
+   "records": "крещения 51, браки 11, погребения 13",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Гатовской церкви за 1799 г. (шифр не установлен)",
+   "years": "1799",
+   "records": "крещения 33, браки 11, погребения 26",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Гатовской церкви за 1800 г. (шифр не установлен)",
+   "years": "1800",
+   "records": "крещения 42, браки 8, погребения 50",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Гатовской церкви за 1801 г. (шифр не установлен)",
+   "years": "1801",
+   "records": "крещения 42, браки 6, погребения 24",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1295",
+   "years": "1802–1816",
+   "records": "крещения 561, браки 133, погребения 375",
+   "link": "https://www.familysearch.org/ru/search/film/007767203?i=125&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1359",
+   "years": "1818",
+   "records": "крещения 40",
+   "link": "https://www.familysearch.org/search/film/007766977?i=80&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1360",
+   "years": "1818",
+   "records": "погребения 15",
+   "link": "https://www.familysearch.org/search/film/007766977?i=256&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1362",
+   "years": "1819",
+   "records": "крещения 46",
+   "link": "https://www.familysearch.org/search/film/007766977?i=415&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 20",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1364",
+   "years": "1819",
+   "records": "погребения 17",
+   "link": "https://www.familysearch.org/search/film/007766977?i=734&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1365",
+   "years": "1820",
+   "records": "крещения 44",
+   "link": "https://www.familysearch.org/search/film/007766977?i=877&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1366",
+   "years": "1820",
+   "records": "погребения 44",
+   "link": "https://www.familysearch.org/search/film/007766977?i=1053&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1367",
+   "years": "1820",
+   "records": "браки 6",
+   "link": "https://www.familysearch.org/search/film/007767021?i=65&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1368",
+   "years": "1821",
+   "records": "погребения 14",
+   "link": "https://www.familysearch.org/search/film/007767021?i=197&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1370",
+   "years": "1821",
+   "records": "крещения 46",
+   "link": "https://www.familysearch.org/search/film/007767021?i=451&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1371",
+   "years": "1822",
+   "records": "браки 2",
+   "link": "https://www.familysearch.org/search/film/007767021?i=643&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1377",
+   "years": "1822",
+   "records": "крещения 47",
+   "link": "https://www.familysearch.org/search/film/007767021?i=953&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1379",
+   "years": "1822",
+   "records": "погребения 18",
+   "link": "https://www.familysearch.org/search/film/007767020?i=75&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1380",
+   "years": "1823",
+   "records": "крещения 26, браки 5, погребения 21",
+   "link": "https://www.familysearch.org/search/film/007767020?i=354&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1381",
+   "years": "1824",
+   "records": "крещения 47, браки 10, погребения 19",
+   "link": "https://www.familysearch.org/search/film/007767020?i=923&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1382",
+   "years": "1825",
+   "records": "крещения 61, браки 15, погребения 13",
+   "link": "https://www.familysearch.org/search/film/007767014?i=204&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1383",
+   "years": "1826",
+   "records": "крещения 44, браки 9, погребения 19",
+   "link": "https://www.familysearch.org/search/film/007767014?i=613&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "years": "1827",
+   "records": "крещения 41, браки 11, погребения 22",
+   "link": "https://www.familysearch.org/search/film/007767014?i=1000&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1385",
+   "years": "1828",
+   "records": "крещения 46, браки 10, погребения 21",
+   "link": "https://www.familysearch.org/search/film/007767015?i=233&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386",
+   "years": "1829",
+   "records": "крещения 33, браки 4, погребения 19",
+   "link": "https://www.familysearch.org/search/film/007767015?i=598&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "крещения 25, браки 8, погребения 24",
+   "link": "https://www.familysearch.org/search/film/007767015?i=957&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "years": "1831",
+   "records": "крещения 46, браки 6, погребения 59",
+   "link": "https://www.familysearch.org/search/film/007767018?i=166&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1832",
+   "records": "крещения 33, браки 12, погребения 37",
+   "link": "https://www.familysearch.org/search/film/007767018?i=713&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1390",
+   "years": "1833",
+   "records": "крещения 50, браки 5, погребения 17",
+   "link": "https://www.familysearch.org/search/film/007767018?i=1151&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391",
+   "years": "1834",
+   "records": "крещения 32, браки 9, погребения 17",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSV9-7?i=188&lang=ru&groupId=4158550"
+  }
+ ],
  "alt": "Гатово Гатава Gatowo Hatava Gatovo",
  "sheet": "1jLg2XoNAsi3saocL38Pc5qiX0uxEqU_QW84WRma-hjM"
 }

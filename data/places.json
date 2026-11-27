@@ -130,58 +130,6 @@
   "alt": "Замосточье Замосточча Zamostocze Zamastočča Zamostochye"
  },
  {
-  "id": "trascianiec",
-  "name": {
-   "ru": "Тростенец",
-   "be": "Трасцянец",
-   "en": "Trascianiec"
-  },
-  "church": {
-   "ru": "Свято-Николаевская церковь, униатская",
-   "be": "Царква Святога Мікалая, уніяцкая",
-   "en": "Church of St Nicholas, Uniate"
-  },
-  "rite": "east",
-  "lat": 53.840106,
-  "lng": 27.707985,
-  "coverage": 1,
-  "years": "1798–1834",
-  "stats": {
-   "b": 311,
-   "m": 63,
-   "d": 182
-  },
-  "icon": "img/trascianiec-icon.webp",
-  "page": true,
-  "alt": "Тростенец Малый Тростенец Трасцянец Малы Трасцянец Trościaniec Trascianiec Trostenets"
- },
- {
-  "id": "hatava",
-  "name": {
-   "ru": "Гатово",
-   "be": "Гатава",
-   "en": "Hatava"
-  },
-  "church": {
-   "ru": "Свято-Духовская церковь, униатская",
-   "be": "Царква Святога Духа, уніяцкая",
-   "en": "Church of the Holy Spirit, Uniate"
-  },
-  "rite": "east",
-  "lat": 53.7886,
-  "lng": 27.6356,
-  "coverage": 1,
-  "years": "1797–1834",
-  "stats": {
-   "b": 1451,
-   "m": 306,
-   "d": 892
-  },
-  "icon": "img/hatava-icon.webp",
-  "page": true,
-  "alt": "Гатово Гатава Gatowo Hatava Gatovo"
- },
- {
   "id": "siennica",
   "name": {
    "ru": "Сенница",
@@ -260,84 +208,6 @@
   "alt": "Рудица Рудзіца Старая Рудица Rudzica Rudzica Ruditsa"
  },
  {
-  "id": "stankava",
-  "name": {
-   "ru": "Станьково",
-   "be": "Станькава",
-   "en": "Stańkava"
-  },
-  "church": {
-   "ru": "Петропавловская церковь, униатская",
-   "be": "Царква Святых Пятра і Паўла, уніяцкая",
-   "en": "Church of Saints Peter and Paul, Uniate"
-  },
-  "rite": "east",
-  "lat": 53.6292,
-  "lng": 27.229,
-  "coverage": 1,
-  "years": "1754–1908",
-  "stats": {
-   "b": 2622,
-   "m": 564,
-   "d": 920
-  },
-  "icon": null,
-  "page": true,
-  "alt": "Станьково Станькава Stańków Stańkava Stankovo"
- },
- {
-  "id": "vickauscyna",
-  "name": {
-   "ru": "Вицковщина",
-   "be": "Віцкаўшчына",
-   "en": "Vickaŭščyna"
-  },
-  "church": {
-   "ru": "Рождество-Богородичная церковь, униатская",
-   "be": "Царква Нараджэння Багародзіцы, уніяцкая",
-   "en": "Church of the Nativity of the Theotokos, Uniate"
-  },
-  "rite": "east",
-  "lat": null,
-  "lng": null,
-  "coverage": 1,
-  "years": "1749–1834",
-  "stats": {
-   "b": 2973,
-   "m": 266,
-   "d": 804
-  },
-  "icon": null,
-  "page": true,
-  "alt": "Вицковщина Віцкаўшчына Wickowszczyzna Vickaŭščyna Vitskovshchina"
- },
- {
-  "id": "koski",
-  "name": {
-   "ru": "Коски",
-   "be": "Коскі",
-   "en": "Koski"
-  },
-  "church": {
-   "ru": "Аннинская церковь, православная",
-   "be": "Ганнінская царква, праваслаўная",
-   "en": "St Anne's church, Orthodox"
-  },
-  "rite": "east",
-  "lat": null,
-  "lng": null,
-  "coverage": 1,
-  "years": "1895–1899",
-  "stats": {
-   "b": 615,
-   "m": 61,
-   "d": 0
-  },
-  "icon": null,
-  "page": true,
-  "alt": "Коски Коскі Koski"
- },
- {
   "id": "haruciski",
   "name": {
    "ru": "Горутишки",
@@ -388,6 +258,240 @@
   "icon": "img/navasady-icon.webp",
   "page": true,
   "alt": "Новосады Навасады Nowosady Navasady Novosady"
+ },
+ {
+  "id": "litviany",
+  "name": {
+   "ru": "Литвяны",
+   "be": "Літвяны",
+   "en": "Litviany"
+  },
+  "church": {
+   "ru": "Литвянская церковь, униатская",
+   "be": "Літвянская царква, уніяцкая",
+   "en": "Litviany church, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.51,
+  "lng": 27.14,
+  "coverage": 1,
+  "years": "1724–1823",
+  "stats": {
+   "b": 2386,
+   "m": 199,
+   "d": 100
+  },
+  "icon": "img/litviany-icon.webp",
+  "page": true,
+  "alt": "Литвяны Літвяны Litwiany Litviany Litvyany"
+ },
+ {
+  "id": "stankava",
+  "name": {
+   "ru": "Станьково",
+   "be": "Станькава",
+   "en": "Stańkava"
+  },
+  "church": {
+   "ru": "Петропавловская церковь, униатская",
+   "be": "Царква Святых Пятра і Паўла, уніяцкая",
+   "en": "Church of Saints Peter and Paul, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.6292,
+  "lng": 27.229,
+  "coverage": 1,
+  "years": "1754–1908",
+  "stats": {
+   "b": 2622,
+   "m": 564,
+   "d": 920
+  },
+  "icon": "img/stankava-icon.webp",
+  "page": true,
+  "alt": "Станьково Станькава Stańków Stańkava Stankovo"
+ },
+ {
+  "id": "cyki",
+  "name": {
+   "ru": "Чики",
+   "be": "Чыкі",
+   "en": "Čyki"
+  },
+  "church": {
+   "ru": "Иоанно-Предтеченская, униатская",
+   "be": "Царква Яна Прадцечы, уніяцкая",
+   "en": "St John the Baptist, Uniate"
+  },
+  "rite": "east",
+  "lat": null,
+  "lng": null,
+  "coverage": 1,
+  "years": "1766–1835",
+  "stats": {
+   "b": 1223,
+   "m": 163,
+   "d": 415
+  },
+  "icon": "img/cyki-icon.webp",
+  "page": true,
+  "alt": "Чики Чыкі Czyki Čyki Chiki"
+ },
+ {
+  "id": "staraje-sialo",
+  "name": {
+   "ru": "Старое Село",
+   "be": "Старое Сяло",
+   "en": "Staraje Sialo"
+  },
+  "church": {
+   "ru": "Рождество-Богородичная, униатская",
+   "be": "Нараджэння Багародзіцы, уніяцкая",
+   "en": "Nativity of the Theotokos, Uniate"
+  },
+  "rite": "east",
+  "lat": null,
+  "lng": null,
+  "coverage": 1,
+  "years": "1797–1834",
+  "stats": {
+   "b": 2148,
+   "m": 452,
+   "d": 1280
+  },
+  "icon": "img/staraje-sialo-icon.webp",
+  "page": true,
+  "alt": "Старое Село Старое Сяло Stare Sioło Staraje Sialo Staroye Selo"
+ },
+ {
+  "id": "vickauscyna",
+  "name": {
+   "ru": "Вицковщина",
+   "be": "Віцкаўшчына",
+   "en": "Vickaŭščyna"
+  },
+  "church": {
+   "ru": "Рождество-Богородичная церковь, униатская",
+   "be": "Царква Нараджэння Багародзіцы, уніяцкая",
+   "en": "Church of the Nativity of the Theotokos, Uniate"
+  },
+  "rite": "east",
+  "lat": null,
+  "lng": null,
+  "coverage": 1,
+  "years": "1749–1834",
+  "stats": {
+   "b": 2973,
+   "m": 266,
+   "d": 804
+  },
+  "icon": "img/vickauscyna-icon.webp",
+  "page": true,
+  "alt": "Вицковщина Віцкаўшчына Wickowszczyzna Vickaŭščyna Vitskovshchina"
+ },
+ {
+  "id": "trascianiec",
+  "name": {
+   "ru": "Тростенец",
+   "be": "Трасцянец",
+   "en": "Trascianiec"
+  },
+  "church": {
+   "ru": "Свято-Николаевская церковь, униатская",
+   "be": "Царква Святога Мікалая, уніяцкая",
+   "en": "Church of St Nicholas, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.840106,
+  "lng": 27.707985,
+  "coverage": 1,
+  "years": "1798–1834",
+  "stats": {
+   "b": 311,
+   "m": 63,
+   "d": 182
+  },
+  "icon": "img/trascianiec-icon.webp",
+  "page": true,
+  "alt": "Тростенец Малый Тростенец Трасцянец Малы Трасцянец Trościaniec Trascianiec Trostenets"
+ },
+ {
+  "id": "krysava",
+  "name": {
+   "ru": "Крысово",
+   "be": "Крысава",
+   "en": "Krysava"
+  },
+  "church": {
+   "ru": "Вознесенская церковь, униатская",
+   "be": "Царква Ушэсця Гасподняга, уніяцкая",
+   "en": "Church of the Ascension, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.68,
+  "lng": 27.248,
+  "coverage": 1,
+  "years": "1797–1834",
+  "stats": {
+   "b": 977,
+   "m": 288,
+   "d": 758
+  },
+  "icon": "img/krysava-icon.webp",
+  "page": true,
+  "alt": "Крысово Крысава Krysów Krysava Krysovo"
+ },
+ {
+  "id": "koski",
+  "name": {
+   "ru": "Коски",
+   "be": "Коскі",
+   "en": "Koski"
+  },
+  "church": {
+   "ru": "Аннинская церковь, православная",
+   "be": "Ганнінская царква, праваслаўная",
+   "en": "St Anne's church, Orthodox"
+  },
+  "rite": "east",
+  "lat": null,
+  "lng": null,
+  "coverage": 1,
+  "years": "1895–1899",
+  "stats": {
+   "b": 615,
+   "m": 61,
+   "d": 0
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Коски Коскі Koski"
+ },
+ {
+  "id": "hatava",
+  "name": {
+   "ru": "Гатово",
+   "be": "Гатава",
+   "en": "Hatava"
+  },
+  "church": {
+   "ru": "Свято-Духовская церковь, униатская",
+   "be": "Царква Святога Духа, уніяцкая",
+   "en": "Church of the Holy Spirit, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.7886,
+  "lng": 27.6356,
+  "coverage": 1,
+  "years": "1797–1834",
+  "stats": {
+   "b": 1451,
+   "m": 306,
+   "d": 892
+  },
+  "icon": "img/hatava-icon.webp",
+  "page": true,
+  "alt": "Гатово Гатава Gatowo Hatava Gatovo"
  },
  {
   "id": "danilavicy",
@@ -442,84 +546,6 @@
   "alt": "Езерская Озеро Возера Jezioro Jezierska Ozero"
  },
  {
-  "id": "krysava",
-  "name": {
-   "ru": "Крысово",
-   "be": "Крысава",
-   "en": "Krysava"
-  },
-  "church": {
-   "ru": "Вознесенская церковь, униатская",
-   "be": "Царква Ушэсця Гасподняга, уніяцкая",
-   "en": "Church of the Ascension, Uniate"
-  },
-  "rite": "east",
-  "lat": 53.68,
-  "lng": 27.248,
-  "coverage": 1,
-  "years": "1797–1834",
-  "stats": {
-   "b": 977,
-   "m": 288,
-   "d": 758
-  },
-  "icon": "img/krysava-icon.webp",
-  "page": true,
-  "alt": "Крысово Крысава Krysów Krysava Krysovo"
- },
- {
-  "id": "cyki",
-  "name": {
-   "ru": "Чики",
-   "be": "Чыкі",
-   "en": "Čyki"
-  },
-  "church": {
-   "ru": "Иоанно-Предтеченская, униатская",
-   "be": "Царква Яна Прадцечы, уніяцкая",
-   "en": "St John the Baptist, Uniate"
-  },
-  "rite": "east",
-  "lat": null,
-  "lng": null,
-  "coverage": 1,
-  "years": "1766–1835",
-  "stats": {
-   "b": 1223,
-   "m": 163,
-   "d": 415
-  },
-  "icon": null,
-  "page": true,
-  "alt": "Чики Чыкі Czyki Čyki Chiki"
- },
- {
-  "id": "staraje-sialo",
-  "name": {
-   "ru": "Старое Село",
-   "be": "Старое Сяло",
-   "en": "Staraje Sialo"
-  },
-  "church": {
-   "ru": "Рождество-Богородичная, униатская",
-   "be": "Нараджэння Багародзіцы, уніяцкая",
-   "en": "Nativity of the Theotokos, Uniate"
-  },
-  "rite": "east",
-  "lat": null,
-  "lng": null,
-  "coverage": 1,
-  "years": "1797–1834",
-  "stats": {
-   "b": 2148,
-   "m": 452,
-   "d": 1280
-  },
-  "icon": null,
-  "page": true,
-  "alt": "Старое Село Старое Сяло Stare Sioło Staraje Sialo Staroye Selo"
- },
- {
   "id": "haradzisca",
   "name": {
    "ru": "Городище",
@@ -541,34 +567,8 @@
    "m": 658,
    "d": 708
   },
-  "icon": null,
+  "icon": "img/haradzisca-icon.webp",
   "page": true,
   "alt": "Городище Гарадзішча Horodyszcze Haradzišča Gorodishche"
- },
- {
-  "id": "litviany",
-  "name": {
-   "ru": "Литвяны",
-   "be": "Літвяны",
-   "en": "Litviany"
-  },
-  "church": {
-   "ru": "Литвянская церковь, униатская",
-   "be": "Літвянская царква, уніяцкая",
-   "en": "Litviany church, Uniate"
-  },
-  "rite": "east",
-  "lat": 53.51,
-  "lng": 27.14,
-  "coverage": 1,
-  "years": "1724–1823",
-  "stats": {
-   "b": 2386,
-   "m": 199,
-   "d": 100
-  },
-  "icon": null,
-  "page": true,
-  "alt": "Литвяны Літвяны Litwiany Litviany Litvyany"
  }
 ]

@@ -11,10 +11,11 @@
   "en": "Church of the Nativity of the Theotokos, Uniate · Minsk district"
  },
  "rite": "east",
+ "panorama": "img/vickauscyna-panorama.webp",
  "description": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "Униатская церковь Рождества Богородицы в Вицковщине Минского повета. Подлинная книга начинается с 1751 года, позже её дополняют копии для консистории и подлинная книга крещений 1822–1834 годов. Приходом управляли Окуличи, Ян Константинович, Флориан Заусцинский и Верыги. Главная деревня прихода — Грычин, вокруг — шляхетские застенки Шпильки, Мазуры, Кубитки, Суходолы.",
+  "be": "Уніяцкая царква Нараджэння Багародзіцы ў Віцкаўшчыне Мінскага павета. Сапраўдная кніга пачынаецца з 1751 года, пазней яе дапаўняюць копіі для кансісторыі і сапраўдная кніга хрышчэнняў 1822–1834 гадоў. Парафіяй кіравалі Окулічы, Ян Канстанцінавіч, Фларыян Заўсцінскі і Вярыгі. Галоўная вёска парафіі — Грычын, вакол — шляхецкія засценкі Шпількі, Мазуры, Кубіткі, Суходалы.",
+  "en": "The Uniate Church of the Nativity of the Theotokos at Vickaŭščyna, Minsk district. The original register begins in 1751 and is later supplemented by copies for the consistory and an original baptism book for 1822–1834. The parish was run by the Okulicz family, Jan Konstantynowicz, Floryan Zausciński and the Weryhas. Its main village was Hryčyn, surrounded by the gentry hamlets of Špilki, Mazury, Kubitki and Suchadoły."
  },
  "records": {
   "kreshchenija": "data/parishes/vickauscyna/kreshchenija.csv",
@@ -45,12 +46,518 @@
   }
  ],
  "chartNote": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "книги с пропусками; погребения — в основном с 1797 года",
+  "be": "кнігі з прапускамі; пахаванні — пераважна з 1797 года",
+  "en": "registers have gaps; burials mostly from 1797"
  },
- "finds": [],
- "sources": [],
+ "finds": [
+  {
+   "id": "VIC-F-01",
+   "kind": "fact",
+   "date": "1751–1798",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1299",
+   "tag": {
+    "ru": "Книга с двух концов",
+    "be": "Кніга з двух канцоў",
+    "en": "A book written from both ends"
+   },
+   "text": {
+    "ru": "Подлинная книга Вицковщины начинается с 1751 года: крещения записаны с начала, браки — с другого конца книги, вверх ногами.",
+    "be": "Сапраўдная кніга Віцкаўшчыны пачынаецца з 1751 года: хрышчэнні запісаныя з пачатку, шлюбы — з другога канца кнігі, дагары нагамі.",
+    "en": "The original Vickaŭščyna register begins in 1751: baptisms are written from the front and marriages from the other end, upside down."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VIC-F-02",
+   "kind": "record",
+   "date": "16.07.1801",
+   "source": "Копия метрик Вицковской церкви за 1801 г., л. 87",
+   "tag": {
+    "ru": "Убит молнией",
+    "be": "Забіты маланкай",
+    "en": "Killed by lightning"
+   },
+   "text": {
+    "ru": "Теодор Мазуркевич из застенка Мазуры, 40 лет, убит молнией.",
+    "be": "Тэадор Мазуркевіч з засценка Мазуры, 40 гадоў, забіты маланкай.",
+    "en": "Teodor Mazurkiewicz of the Mazury hamlet, 40, was killed by lightning."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VIC-F-03",
+   "kind": "record",
+   "date": "16.05.1828",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1385, л. 175об",
+   "tag": {
+    "ru": "Ещё одна молния",
+    "be": "Яшчэ адна маланка",
+    "en": "Another lightning strike"
+   },
+   "text": {
+    "ru": "Десятилетний Игнаций, сын Франциска Ясиновича (?), погиб от молнии; священник отметил, что мальчик был у пасхальной исповеди.",
+    "be": "Дзесяцігадовы Ігнацы, сын Францішка Ясіновіча (?), загінуў ад маланкі; святар адзначыў, што хлопчык быў на велікоднай споведзі.",
+    "en": "Ten-year-old Ignacy, son of Franciszek Jasynowicz (?), was killed by lightning; the priest noted that the boy had made his Easter confession."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VIC-F-04",
+   "kind": "record",
+   "date": "04.06.1830",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386а, л. 174об",
+   "tag": {
+    "ru": "Утонул, купая коня",
+    "be": "Утапіўся, купаючы каня",
+    "en": "Drowned while bathing a horse"
+   },
+   "text": {
+    "ru": "Янко Гарачко из Грычина, 26 лет, «купая коня в Вицковском ставу, случайно утонул».",
+    "be": "Янка Гарачка з Грычына, 26 гадоў, «купаючы каня ў Віцкаўскім ставе, выпадкова ўтапіўся».",
+    "en": "Janko Haraczko of Hryčyn, 26, “bathing a horse in the Vickaŭščyna pond, drowned by accident”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VIC-F-05",
+   "kind": "record",
+   "date": "06.02.1804",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1330, л. 84",
+   "tag": {
+    "ru": "Заблудился в мороз",
+    "be": "Заблудзіўся ў мароз",
+    "en": "Lost in the frost"
+   },
+   "text": {
+    "ru": "Стефан Дыбинский (?) из Суходолов, 76 лет, погиб, заблудившись с дороги в мороз у реки.",
+    "be": "Стэфан Дыбінскі (?) з Суходалаў, 76 гадоў, загінуў, заблудзіўшыся з дарогі ў мароз каля ракі.",
+    "en": "Stefan Dybiński (?) of Suchadoły, 76, died after losing his way in the frost near the river."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VIC-F-06",
+   "kind": "fact",
+   "date": "1831–1832",
+   "source": "НИАБ, ф. 136, оп. 13, дд. 1387, 1389",
+   "tag": {
+    "ru": "Два тяжёлых года",
+    "be": "Два цяжкія гады",
+    "en": "Two hard years"
+   },
+   "text": {
+    "ru": "В 1831 году похоронено 40 человек, в 1832-м — 51, рекорд книг; в 1832 году умирали от горячки, оспы и «катара».",
+    "be": "У 1831 годзе пахавана 40 чалавек, у 1832-м — 51, рэкорд кніг; у 1832 годзе паміралі ад гарачкі, воспы і «катару».",
+    "en": "Forty people were buried in 1831 and 51 in 1832, a record for the registers; in 1832 people died of fever, smallpox and “catarrh”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VIC-F-07",
+   "kind": "fact",
+   "date": "1751–1834",
+   "source": "НИАБ, ф. 136, оп. 13, дд. 1299, 1330, 1370а",
+   "tag": {
+    "ru": "Священники Вицковщины",
+    "be": "Святары Віцкаўшчыны",
+    "en": "The Vickaŭščyna priests"
+   },
+   "text": {
+    "ru": "Приходом последовательно управляли Юзеф и Андрей Окуличи, Ян Константинович (1797), Флориан Заусцинский, затем Игнатий и Фелициан Верыги.",
+    "be": "Парафіяй паслядоўна кіравалі Юзаф і Андрэй Окулічы, Ян Канстанцінавіч (1797), Фларыян Заўсцінскі, потым Ігнацій і Феліцыян Вярыгі.",
+    "en": "The parish was run in turn by Józef and Andrzej Okulicz, Jan Konstantynowicz (1797), Floryan Zausciński, then Ignacy and Felicjan Weryha."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VIC-F-08",
+   "kind": "fact",
+   "date": "1751–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Шляхетские застенки",
+    "be": "Шляхецкія засценкі",
+    "en": "Gentry hamlets"
+   },
+   "text": {
+    "ru": "Кроме деревни Грычин (883 крещения), много записей из застенков Шпильки, Мазуры, Кубитки, Суходолы, Довнары и Плеваки — мелкой шляхты.",
+    "be": "Акрамя вёскі Грычын (883 хрышчэнні), шмат запісаў з засценкаў Шпількі, Мазуры, Кубіткі, Суходалы, Доўнары і Плевакі — дробнай шляхты.",
+    "en": "Besides the village of Hryčyn (883 baptisms), many entries come from the gentry hamlets of Špilki, Mazury, Kubitki, Suchadoły, Doŭnary and Plevaki."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VIC-F-09",
+   "kind": "record",
+   "date": "21.02.1781",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1299, л. 34об",
+   "tag": {
+    "ru": "Хорунжий в крёстных",
+    "be": "Харунжы ў хросных",
+    "en": "A standard-bearer as godfather"
+   },
+   "text": {
+    "ru": "У Франциска Мазуркевича крёстный — пан Юзеф Пшездзецкий (?), хорунжий.",
+    "be": "У Францішка Мазуркевіча хросны — пан Юзаф Пшаздзецкі (?), харунжы.",
+    "en": "Franciszek Mazurkiewicz's godfather was Józef Przeździecki (?), a standard-bearer (chorąży)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VIC-F-10",
+   "kind": "fact",
+   "date": "1800",
+   "source": "Копия метрик Вицковской церкви за 1800 г., л. 67",
+   "tag": {
+    "ru": "Кубитковская часовня",
+    "be": "Кубіткаўская капліца",
+    "en": "The Kubitki chapel"
+   },
+   "text": {
+    "ru": "Умерших из застенков хоронили и у часовен — например, при Кубитковской часовне (1800).",
+    "be": "Памерлых з засценкаў хавалі і каля капліц — напрыклад, пры Кубіткаўскай капліцы (1800).",
+    "en": "The dead from the hamlets were sometimes buried by chapels — for example at the Kubitki chapel (1800)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VIC-F-11",
+   "kind": "fact",
+   "date": "1751–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Двойни",
+    "be": "Двайняты",
+    "en": "Twins"
+   },
+   "text": {
+    "ru": "В книгах около 27 пар близнецов и 42 внебрачных ребёнка.",
+    "be": "У кнігах каля 27 пар блізнят і 42 пазашлюбныя дзіцяці.",
+    "en": "The registers contain about 27 pairs of twins and 42 children born out of wedlock."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VIC-F-12",
+   "kind": "fact",
+   "date": "1751–1834",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Свадьбы в июле",
+    "be": "Вяселлі ў ліпені",
+    "en": "July weddings"
+   },
+   "text": {
+    "ru": "Больше всего браков пришлось на июль (46 из 266) и февраль (39).",
+    "be": "Найбольш шлюбаў прыпала на ліпень (46 з 266) і люты (39).",
+    "en": "Most marriages took place in July (46 of 266) and February (39)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VIC-F-13",
+   "kind": "fact",
+   "date": "1751–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Гарачки (104), Личко (92), Липницкие (67), Лойки (64) и Мазуркевичи (61).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Гарачкі (104), Лічкі (92), Ліпніцкія (67), Лойкі (64) і Мазуркевічы (61).",
+    "en": "The most frequent surnames in the baptisms are Haraczko (104), Liczko (92), Lipnicki (67), Łoyko (64) and Mazurkiewicz (61)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VIC-F-14",
+   "kind": "fact",
+   "date": "1751–1834",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 2973 крещения, 266 браков и 804 погребения.",
+    "be": "У індэксе 2973 хрышчэнні, 266 шлюбаў і 804 пахаванні.",
+    "en": "The index holds 2,973 baptisms, 266 marriages and 804 burials."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1299",
+   "years": "1749–1798",
+   "records": "крещения 1554, браки 64, погребения 17",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-379T-W?i=479&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "Метрическая тетрадь № 4 Вицковщизненской Рождество-Богородичной церкви за 1797 г. (Минская протопопия), по-русски (шифр не установлен)",
+   "years": "1797",
+   "records": "крещения 26, браки 1, погребения 12",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Вицковской церкви за 1798 г. (шифр не установлен)",
+   "years": "1798",
+   "records": "крещения 24, браки 9, погребения 13",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Вицковской церкви за 1799 г. (шифр не установлен)",
+   "years": "1799",
+   "records": "крещения 33, браки 9, погребения 22",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Вицковской церкви за 1800 г. (шифр не установлен)",
+   "years": "1800",
+   "records": "крещения 31, браки 9, погребения 41",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Вицковской церкви за 1801 г. (шифр не установлен)",
+   "years": "1801",
+   "records": "крещения 21, браки 5, погребения 18",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1330",
+   "years": "1802–1811",
+   "records": "крещения 371, браки 54, погребения 189",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-6GRZ?i=525&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1295",
+   "years": "1812–1817",
+   "records": "крещения 208, браки 39, погребения 107",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-DW8V-8?i=712&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1358",
+   "years": "1818",
+   "records": "браки 1",
+   "link": "https://www.familysearch.org/search/film/007766977?i=7&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1359",
+   "years": "1818",
+   "records": "крещения 23",
+   "link": "https://www.familysearch.org/search/film/007766977?i=170&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1360",
+   "years": "1818",
+   "records": "погребения 22",
+   "link": "https://www.familysearch.org/search/film/007766977?i=303&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1362",
+   "years": "1819",
+   "records": "крещения 33",
+   "link": "https://www.familysearch.org/search/film/007766977?i=442&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 6",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1364",
+   "years": "1819",
+   "records": "погребения 18",
+   "link": "https://www.familysearch.org/search/film/007766977?i=746&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1365",
+   "years": "1820",
+   "records": "крещения 25",
+   "link": "https://www.familysearch.org/search/film/007766977?i=950&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1366",
+   "years": "1820",
+   "records": "погребения 12",
+   "link": "https://www.familysearch.org/search/film/007767021?i=13&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1367",
+   "years": "1820",
+   "records": "браки 7",
+   "link": "https://www.familysearch.org/search/film/007767021?i=65&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1368",
+   "years": "1821",
+   "records": "погребения 24",
+   "link": "https://www.familysearch.org/search/film/007767021?i=166&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1370",
+   "years": "1821",
+   "records": "крещения 41",
+   "link": "https://www.familysearch.org/search/film/007767021?i=390&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1370а",
+   "years": "1822–1834",
+   "records": "крещения 120",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1371",
+   "years": "1822",
+   "records": "браки 2",
+   "link": "https://www.familysearch.org/search/film/007767021?i=643&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1377",
+   "years": "1822",
+   "records": "крещения 16",
+   "link": "https://www.familysearch.org/search/film/007767021?i=979&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1379",
+   "years": "1822",
+   "records": "погребения 25",
+   "link": "https://www.familysearch.org/search/film/007767020?i=98&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1380",
+   "years": "1823",
+   "records": "крещения 33, браки 5, погребения 17",
+   "link": "https://www.familysearch.org/search/film/007767020?i=338&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1381",
+   "years": "1824",
+   "records": "крещения 36, браки 6, погребения 9",
+   "link": "https://www.familysearch.org/search/film/007767020?i=871&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1382",
+   "years": "1825",
+   "records": "крещения 30, браки 3, погребения 15",
+   "link": "https://www.familysearch.org/search/film/007767014?i=156&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1383",
+   "years": "1826",
+   "records": "крещения 46, браки 6, погребения 21",
+   "link": "https://www.familysearch.org/search/film/007767014?i=560&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "years": "1827",
+   "records": "крещения 41, браки 8, погребения 15",
+   "link": "https://www.familysearch.org/search/film/007767014?i=952&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1385",
+   "years": "1828",
+   "records": "крещения 27, браки 6, погребения 28",
+   "link": "https://www.familysearch.org/search/film/007767015?i=190&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386",
+   "years": "1829",
+   "records": "крещения 34, браки 2, погребения 21",
+   "link": "https://www.familysearch.org/search/film/007767015?i=556&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "крещения 38, браки 3, погребения 16",
+   "link": "https://www.familysearch.org/search/film/007767015?i=917&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "years": "1831",
+   "records": "крещения 27, браки 4, погребения 40",
+   "link": "https://www.familysearch.org/search/film/007767018?i=166&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1832",
+   "records": "крещения 37, браки 10, погребения 51",
+   "link": "https://www.familysearch.org/search/film/007767018?i=660&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1390",
+   "years": "1833",
+   "records": "крещения 47, браки 5, погребения 31",
+   "link": "https://www.familysearch.org/search/film/007767018?i=1095&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391",
+   "years": "1834",
+   "records": "крещения 51, браки 2, погребения 20",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSV9-7?i=188&lang=ru&groupId=4158550"
+  }
+ ],
  "alt": "Вицковщина Віцкаўшчына Wickowszczyzna Vickaŭščyna Vitskovshchina",
  "sheet": "1x8J2UNsHJBWQ4t2sQ7fMBpbJ36s4RZ5XZ0SRjyYpGOA"
 }

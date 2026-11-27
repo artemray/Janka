@@ -11,10 +11,11 @@
   "en": "Church of the Nativity of the Theotokos, Uniate · Minsk district"
  },
  "rite": "east",
+ "panorama": "img/staraje-sialo-panorama.webp",
  "description": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "Униатская церковь Рождества Богородицы в Старом Селе Минского повета. Книги начинаются с русской тетради 1797 года, далее идут польские копии для консистории и сборные дела 1818–1834 годов. Приходом управляли Павел Клаевский, Трацевские и с 1814 года Игнатий Верниковский. В приход входили Старое Село, Чачково, Дуличи, Ляховщина, Птичь, Красное, Перхурово и другие деревни.",
+  "be": "Уніяцкая царква Нараджэння Багародзіцы ў Старым Сяле Мінскага павета. Кнігі пачынаюцца з рускага сшытка 1797 года, далей ідуць польскія копіі для кансісторыі і зборныя справы 1818–1834 гадоў. Парафіяй кіравалі Павел Клаеўскі, Трацэўскія і з 1814 года Ігнацій Вернікоўскі. У парафію ўваходзілі Старое Сяло, Чачкава, Дулічы, Ляхаўшчына, Пціч, Краснае, Перхурава і іншыя вёскі.",
+  "en": "The Uniate Church of the Nativity of the Theotokos at Staraje Sialo, Minsk district. The registers begin with a Russian-language book of 1797, followed by Polish copies for the consistory and the collective files of 1818–1834. The parish was run by Paweł Kłajewski, the Tracewskis and, from 1814, Ignacy Wiernikowski. It included Staraje Sialo, Čačkava, Duličy, Lachaŭščyna, Pcič, Krasnaje, Pierchurava and other villages."
  },
  "records": {
   "kreshchenija": "data/parishes/staraje-sialo/kreshchenija.csv",
@@ -45,12 +46,476 @@
   }
  ],
  "chartNote": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "книги 1797–1834 годов, с пропусками",
+  "be": "кнігі 1797–1834 гадоў, з прапускамі",
+  "en": "registers for 1797–1834, with gaps"
  },
- "finds": [],
- "sources": [],
+ "finds": [
+  {
+   "id": "SSL-F-01",
+   "kind": "record",
+   "date": "11.07.1812",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1354, л. 101об",
+   "tag": {
+    "ru": "Застрелен французами",
+    "be": "Застрэлены французамі",
+    "en": "Shot by the French"
+   },
+   "text": {
+    "ru": "Юзеф Попко, 25 лет, был «застрелен при проходящем французском войске».",
+    "be": "Юзаф Папко, 25 гадоў, быў «застрэлены пры праходзячым французскім войску».",
+    "en": "Józef Popko, 25, was “shot by the French army passing through”."
+   },
+   "long": {
+    "ru": "11 июля 1812 года, через две недели после того как армия Наполеона перешла Неман, в книге Старого Села появилась запись о гибели двадцатипятилетнего Юзефа Попко: он «при проходящем французском войске был застрелен». Обстоятельства священник не описывает. Для прихода это первая из многих смертей войны: в 1813 году здесь похоронили 103 человека — больше всего за все годы книг, причём больше половины умерли в январе–феврале.",
+    "be": "11 ліпеня 1812 года, праз два тыдні пасля таго як армія Напалеона перайшла Нёман, у кнізе Старога Сяла з'явіўся запіс пра гібель дваццаціпяцігадовага Юзафа Папко: ён «пры праходзячым французскім войску быў застрэлены». Абставін святар не апісвае. Для парафіі гэта першая з многіх смерцяў вайны: у 1813 годзе тут пахавалі 103 чалавекі — найбольш за ўсе гады кніг, прычым больш за палову памерлі ў студзені–лютым.",
+    "en": "On 11 July 1812, two weeks after Napoleon's army crossed the Niemen, the Staraje Sialo register records the death of 25-year-old Józef Popko: he “was shot by the French army passing through”. The priest gives no details. For the parish it was the first of many deaths caused by the war: in 1813, 103 people were buried here — the most of any year in the registers, more than half of them in January and February."
+   }
+  },
+  {
+   "id": "SSL-F-02",
+   "kind": "fact",
+   "date": "1813",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1354",
+   "tag": {
+    "ru": "1813 год",
+    "be": "1813 год",
+    "en": "The year 1813"
+   },
+   "text": {
+    "ru": "В 1813 году похоронено 103 человека, из них 52 — за январь и февраль.",
+    "be": "У 1813 годзе пахавана 103 чалавекі, з іх 52 — за студзень і люты.",
+    "en": "In 1813, 103 people were buried, 52 of them in January and February."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SSL-F-03",
+   "kind": "record",
+   "date": "24.08.1815",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1354, л. 88об",
+   "tag": {
+    "ru": "Польский солдат в пути",
+    "be": "Польскі салдат у дарозе",
+    "en": "A Polish soldier on the march"
+   },
+   "text": {
+    "ru": "Михал Кучинский (?), 30 лет, «солдат польский … полка, идущий маршрутом с партией», умер в приходе.",
+    "be": "Міхал Кучынскі (?), 30 гадоў, «салдат польскі … палка, які ішоў маршрутам з партыяй», памёр у парафіі.",
+    "en": "Michał Kuczyński (?), 30, “a Polish soldier of the … regiment, marching with a party”, died in the parish."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SSL-F-04",
+   "kind": "record",
+   "date": "24.08.1830",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386а, л. 80",
+   "tag": {
+    "ru": "Мать и дочь убиты молнией",
+    "be": "Маці і дачка забітыя маланкай",
+    "en": "Mother and daughter killed by lightning"
+   },
+   "text": {
+    "ru": "Анна Синякова, 40 лет, и её дочь Розалия, 17 лет, из Плашева «убиты от молнии» и записаны одной записью.",
+    "be": "Ганна Сінякова, 40 гадоў, і яе дачка Разалія, 17 гадоў, з Плашава «забітыя ад маланкі» і запісаныя адным запісам.",
+    "en": "Anna Siniakowa, 40, and her daughter Rozalia, 17, of Plašava were “killed by lightning” and entered in a single record."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SSL-F-05",
+   "kind": "record",
+   "date": "01.12.1834",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1391, л. 105",
+   "tag": {
+    "ru": "Жернов",
+    "be": "Жорнаў",
+    "en": "The millstone"
+   },
+   "text": {
+    "ru": "Антоний Бартошевич (?), 50 лет, погиб случайно, «стёртый мельничным камнем»; похоронен после следствия.",
+    "be": "Антоні Бартошэвіч (?), 50 гадоў, загінуў выпадкова, «сцёрты млынавым каменем»; пахаваны пасля следства.",
+    "en": "Antoni Bartoszewicz (?), 50, died by accident, “crushed by a millstone”; he was buried after an inquiry."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SSL-F-06",
+   "kind": "record",
+   "date": "06.07.1830",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386а, л. 80",
+   "tag": {
+    "ru": "Убит деревом",
+    "be": "Забіты дрэвам",
+    "en": "Killed by a tree"
+   },
+   "text": {
+    "ru": "Лаврин Талыко (?) из Осинников, 20 лет, убит деревом; в том же году Григория Романовского из Дулич убило ударом о дерево.",
+    "be": "Лаўрын Талыка (?) з Асіннікаў, 20 гадоў, забіты дрэвам; у тым жа годзе Рыгора Раманоўскага з Дулічаў забіла ўдарам аб дрэва.",
+    "en": "Ławrzyn Tałyko (?) of Asinniki, 20, was killed by a tree; the same year Hryhory Romanowski of Duličy died after striking a tree."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SSL-F-07",
+   "kind": "fact",
+   "date": "06.11.1827",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1384, л. 87об",
+   "tag": {
+    "ru": "Восемь свадеб в день",
+    "be": "Восем вяселляў у дзень",
+    "en": "Eight weddings in a day"
+   },
+   "text": {
+    "ru": "6 ноября 1827 года в Старом Селе обвенчали восемь пар.",
+    "be": "6 лістапада 1827 года ў Старым Сяле абвянчалі восем пар.",
+    "en": "On 6 November 1827 eight couples were married at Staraje Sialo."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SSL-F-08",
+   "kind": "record",
+   "date": "22.10.1799",
+   "source": "Копия метрик Старосельской церкви за 1799 г., л. 233об",
+   "tag": {
+    "ru": "Сто лет",
+    "be": "Сто гадоў",
+    "en": "A hundred years"
+   },
+   "text": {
+    "ru": "Похоронен Теодор Кузьмицкий (?) из Дулич, 100 лет; в 1808 году умерла столетняя Анна Жидова (?).",
+    "be": "Пахаваны Тэадор Кузьміцкі (?) з Дулічаў, 100 гадоў; у 1808 годзе памерла стогадовая Ганна Жыдава (?).",
+    "en": "Teodor Kuźmicki (?) of Duličy was buried aged 100; in 1808 Anna Żydowa (?) died at 100."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SSL-F-09",
+   "kind": "fact",
+   "date": "1797–1835",
+   "source": "НИАБ, ф. 136, оп. 13, дд. 358б–1391",
+   "tag": {
+    "ru": "Священники",
+    "be": "Святары",
+    "en": "The priests"
+   },
+   "text": {
+    "ru": "Приход вели Павел Клаевский (1797–1800-е), Леон и Винцент Трацевские, а с 1814 года до 1830-х — администратор Игнатий Верниковский.",
+    "be": "Парафію вялі Павел Клаеўскі (1797–1800-я), Леан і Вінцэнт Трацэўскія, а з 1814 года да 1830-х — адміністратар Ігнацій Вернікоўскі.",
+    "en": "The parish was run by Paweł Kłajewski (1797–1800s), Leon and Wincenty Tracewski, and from 1814 into the 1830s by administrator Ignacy Wiernikowski."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SSL-F-10",
+   "kind": "fact",
+   "date": "1797–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Много внебрачных",
+    "be": "Шмат пазашлюбных",
+    "en": "Many births out of wedlock"
+   },
+   "text": {
+    "ru": "В книгах отмечено 110 внебрачных детей и около 17 пар близнецов.",
+    "be": "У кнігах адзначана 110 пазашлюбных дзяцей і каля 17 пар блізнят.",
+    "en": "The registers note 110 children born out of wedlock and about 17 pairs of twins."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SSL-F-11",
+   "kind": "fact",
+   "date": "1797–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Глебики (58), Попко (53), Бадылевичи (53) и Буткевичи (46).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Глебікі (58), Папкі (53), Бадылевічы (53) і Буткевічы (46).",
+    "en": "The most frequent surnames in the baptisms are Hlebik (58), Popko (53), Badylewicz (53) and Butkiewicz (46)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SSL-F-12",
+   "kind": "fact",
+   "date": "1797–1834",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 2148 крещений, 452 брака и 1280 погребений; больше всего крещений — из Старого Села, Чачкова, Дулич, Ляховщины и Птичи.",
+    "be": "У індэксе 2148 хрышчэнняў, 452 шлюбы і 1280 пахаванняў; найбольш хрышчэнняў — са Старога Сяла, Чачкава, Дулічаў, Ляхаўшчыны і Пцічы.",
+    "en": "The index holds 2,148 baptisms, 452 marriages and 1,280 burials; most baptisms come from Staraje Sialo, Čačkava, Duličy, Lachaŭščyna and Pcič."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 358б",
+   "years": "1797",
+   "records": "крещения 19, браки 6, погребения 18",
+   "link": ""
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 13, д. 1329",
+   "years": "1798",
+   "records": "крещения 74, браки 11, погребения 25",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1334",
+   "years": "1799–1809",
+   "records": "крещения 15",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Z9HR-4?i=108&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 13, д. 1333",
+   "years": "1799",
+   "records": "крещения 59, браки 11, погребения 78",
+   "link": ""
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 13, д. 1339",
+   "years": "1800",
+   "records": "крещения 67, браки 9, погребения 74",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 494",
+   "years": "1801",
+   "records": "крещения 55, браки 15, погребения 40",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1343",
+   "years": "1802–1811",
+   "records": "крещения 551, браки 122, погребения 295",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-D9GN-G?i=1046&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1354",
+   "years": "1812–1832",
+   "records": "крещения 434, браки 92, погребения 269",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMD-Q9LS-S?i=719&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1340",
+   "years": "1814–1815",
+   "records": "крещения 18",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-D95C-K?i=35&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1358",
+   "years": "1818",
+   "records": "браки 10",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMD-Q9LS-C?i=745&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1359",
+   "years": "1818",
+   "records": "крещения 55",
+   "link": "https://www.familysearch.org/search/film/007766977?i=200&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1360",
+   "years": "1818",
+   "records": "погребения 19",
+   "link": "https://www.familysearch.org/search/film/007766977?i=325&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1362",
+   "years": "1819",
+   "records": "крещения 59",
+   "link": "https://www.familysearch.org/search/film/007766977?i=565&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 7",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1364",
+   "years": "1819",
+   "records": "погребения 22",
+   "link": "https://www.familysearch.org/search/film/007766977?i=816&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1365",
+   "years": "1820",
+   "records": "крещения 51",
+   "link": "https://www.familysearch.org/search/film/007766977?i=924&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1366",
+   "years": "1820",
+   "records": "погребения 23",
+   "link": "https://www.familysearch.org/search/film/007766977?i=1072&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1367",
+   "years": "1820",
+   "records": "браки 12",
+   "link": "https://www.familysearch.org/search/film/007767021?i=65&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1368",
+   "years": "1821",
+   "records": "погребения 20",
+   "link": "https://www.familysearch.org/search/film/007767021?i=237&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1370",
+   "years": "1821",
+   "records": "крещения 46",
+   "link": "https://www.familysearch.org/search/film/007767021?i=458&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1371",
+   "years": "1822",
+   "records": "браки 6",
+   "link": "https://www.familysearch.org/search/film/007767021?i=643&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1377",
+   "years": "1822",
+   "records": "крещения 28",
+   "link": "https://www.familysearch.org/search/film/007767021?i=1170&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1379",
+   "years": "1822",
+   "records": "погребения 61",
+   "link": "https://www.familysearch.org/search/film/007767020?i=238&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1380",
+   "years": "1823",
+   "records": "крещения 29, браки 12, погребения 34",
+   "link": "https://www.familysearch.org/search/film/007767020?i=293&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1381",
+   "years": "1824",
+   "records": "крещения 44, браки 10, погребения 13",
+   "link": "https://www.familysearch.org/search/film/007767020?i=738&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1382",
+   "years": "1825",
+   "records": "крещения 37, браки 9, погребения 20",
+   "link": "https://www.familysearch.org/search/film/007767014?i=19&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1383",
+   "years": "1826",
+   "records": "крещения 45, браки 19, погребения 26",
+   "link": "https://www.familysearch.org/search/film/007767014?i=455&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "years": "1827",
+   "records": "крещения 53, браки 31, погребения 43",
+   "link": "https://www.familysearch.org/search/film/007767014?i=829&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1385",
+   "years": "1828",
+   "records": "крещения 63, браки 11, погребения 27",
+   "link": "https://www.familysearch.org/search/film/007767015?i=176&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386",
+   "years": "1829",
+   "records": "крещения 55, браки 6, погребения 17",
+   "link": "https://www.familysearch.org/search/film/007767015?i=455&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "крещения 42, браки 15, погребения 29",
+   "link": "https://www.familysearch.org/search/film/007767015?i=811&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "years": "1831",
+   "records": "крещения 57, браки 7, погребения 45",
+   "link": "https://www.familysearch.org/search/film/007767018?i=166&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1832",
+   "records": "крещения 62, браки 16, погребения 23",
+   "link": "https://www.familysearch.org/search/film/007767018?i=536&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1390",
+   "years": "1833",
+   "records": "крещения 72, браки 5, погребения 43",
+   "link": "https://www.familysearch.org/search/film/007767018?i=969&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391",
+   "years": "1834",
+   "records": "крещения 58, браки 10, погребения 16",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSV9-7?i=188&lang=ru&groupId=4158550"
+  }
+ ],
  "alt": "Старое Село Старое Сяло Stare Sioło Staraje Sialo Staroye Selo",
  "sheet": "1lR9TPDPr0qKzdu-xHFhC10atqpjSqeHbgOcbLAbovdY"
 }

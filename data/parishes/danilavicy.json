@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/danilavicy-panorama.webp",
  "description": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "Небольшая греко-униатская каплица (филия) в имении Даниловичи. Сохранилась одна подлинная книга: браки 1742–1787 и крещения 1783–1787 годов. В 1780-е годы здесь служил священник Флориан Завишинский. Позже деревни каплицы относились к Езерской церкви.",
+  "be": "Невялікая грэка-ўніяцкая капліца (філія) у маёнтку Данілавічы. Захавалася адна сапраўдная кніга: шлюбы 1742–1787 і хрышчэнні 1783–1787 гадоў. У 1780-я гады тут служыў святар Фларыян Завішынскі. Пазней вёскі капліцы адносіліся да Езерскай царквы.",
+  "en": "A small Greek Catholic chapel (filial church) on the Daniłavičy estate. A single original register survives: marriages for 1742–1787 and baptisms for 1783–1787. In the 1780s Fr Floryan Zawiściński served here. The chapel's villages later belonged to the Jezioro church."
  },
  "records": {
   "kreshchenija": "data/parishes/danilavicy/kreshchenija.csv",
@@ -46,12 +46,146 @@
   }
  ],
  "chartNote": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "крещения — только 1783–1787; погребений нет",
+  "be": "хрышчэнні — толькі 1783–1787; пахаванняў няма",
+  "en": "baptisms only for 1783–1787; no burials"
  },
- "finds": [],
- "sources": [],
+ "finds": [
+  {
+   "id": "DAN-F-01",
+   "kind": "fact",
+   "date": "1742–1787",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1316",
+   "tag": {
+    "ru": "Маленькая каплица",
+    "be": "Маленькая капліца",
+    "en": "A small chapel"
+   },
+   "text": {
+    "ru": "Даниловичская каплица была филией: от неё сохранилась одна книга — браки с 1742 и крещения 1783–1787 годов; позже деревни отошли к Езерской церкви.",
+    "be": "Данілавіцкая капліца была філіяй: ад яе захавалася адна кніга — шлюбы з 1742 і хрышчэнні 1783–1787 гадоў; пазней вёскі адышлі да Езерскай царквы.",
+    "en": "The Daniłavičy chapel was a filial church: a single register survives — marriages from 1742 and baptisms for 1783–1787; its villages later passed to the Jezioro church."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DAN-F-02",
+   "kind": "record",
+   "date": "16.11.1785",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1316, лл. 14об–15",
+   "tag": {
+    "ru": "Сын священника",
+    "be": "Сын святара",
+    "en": "The priest's son"
+   },
+   "text": {
+    "ru": "На плебании крещён Михал, сын священника Флориана Завишинского и Антонины из Билиновичей (?); крёстный — пан Антоний Кублицкий, мечник (?).",
+    "be": "На плябаніі ахрышчаны Міхал, сын святара Фларыяна Завішынскага і Антаніны з Біліновічаў (?); хросны — пан Антоні Кублицкі, мечнік (?).",
+    "en": "Michał, son of Fr Floryan Zawiściński and Antonina née Bilinowicz (?), was baptised at the presbytery; his godfather was Antoni Kublicki, sword-bearer (?)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DAN-F-03",
+   "kind": "record",
+   "date": "26.01.1785",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1316, лл. 10об–11",
+   "tag": {
+    "ru": "Близнецы и эконом",
+    "be": "Блізняты і эканом",
+    "en": "Twins and the steward"
+   },
+   "text": {
+    "ru": "У близнецов Ксении и Настасии Дзиборы (?) крёстный — эконом даниловичский Ян Буйницкий.",
+    "be": "У блізнят Ксеніі і Настассі Дзіборы (?) хросны — эканом данілавіцкі Ян Буйніцкі.",
+    "en": "The twins Ksenia and Nastazya Dzibora (?) had as godfather Jan Bujnicki, steward of the Daniłavičy estate."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DAN-F-04",
+   "kind": "record",
+   "date": "07.01.1787",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1316, л. 21об",
+   "tag": {
+    "ru": "Без имени",
+    "be": "Без імя",
+    "en": "No name written"
+   },
+   "text": {
+    "ru": "В один день записаны два крещения, где имя ребёнка так и не вписано, а у второго нет и кумовьёв.",
+    "be": "У адзін дзень запісаныя два хрышчэнні, дзе імя дзіцяці так і не ўпісана, а ў другога няма і кумоў.",
+    "en": "Two baptisms entered on the same day lack the child's name, and the second lacks godparents too."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DAN-F-05",
+   "kind": "fact",
+   "date": "20.01.1760",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1316",
+   "tag": {
+    "ru": "Три свадьбы в день",
+    "be": "Тры вяселлі ў дзень",
+    "en": "Three weddings in a day"
+   },
+   "text": {
+    "ru": "20 января 1760 года в каплице обвенчали три пары; больше половины браков книги заключены в январе и феврале.",
+    "be": "20 студзеня 1760 года ў капліцы абвянчалі тры пары; больш за палову шлюбаў кнігі заключаныя ў студзені і лютым.",
+    "en": "On 20 January 1760 three couples were married at the chapel; more than half the marriages in the book took place in January and February."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DAN-F-06",
+   "kind": "fact",
+   "date": "1742–1787",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 172 крещения и 60 браков; погребений нет. Больше всего записей — из Даниловичей и Мацункова (?).",
+    "be": "У індэксе 172 хрышчэнні і 60 шлюбаў; пахаванняў няма. Найбольш запісаў — з Данілавічаў і Мацункова (?).",
+    "en": "The index holds 172 baptisms and 60 marriages, with no burials. Most entries come from Daniłavičy and Matsunkow (?)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1316",
+   "years": "1742–1789",
+   "records": "крещения 172, браки 60",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-DSHD-Y?i=26&groupId=4158550&lang=ru"
+  }
+ ],
  "alt": "Даниловичи Данілавічы Daniłowicze Danilovichi",
  "sheet": "1Pjmhaah_ZkPSrnJ_Sg6cYH_iEtIFFiYWEhYI7xWCQAk"
 }

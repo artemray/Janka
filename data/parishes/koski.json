@@ -12,9 +12,9 @@
  },
  "rite": "east",
  "description": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "Православная Аннинская церковь в Косках, приписная к Станьковскому приходу. В индексе метрические книги крещений 1895–1899 годов и браков 1898–1899 годов. Крестил священник Феодор Чернявский, псаломщик — Антоний Горбацевич. Прихожане — из Кукшевичей, Заболотья, Павелкова, Лаптевичей, Шатилов и Петковичей.",
+  "be": "Праваслаўная Ганнінская царква ў Косках, прыпісная да Станькаўскай парафіі. У індэксе метрычныя кнігі хрышчэнняў 1895–1899 гадоў і шлюбаў 1898–1899 гадоў. Хрысціў святар Фёдар Чарняўскі, псаломшчык — Антоні Гарбацэвіч. Парафіяне — з Кукшэвічаў, Заболацця, Павелкава, Лаптэвічаў, Шатілаў і Пяткавічаў.",
+  "en": "The Orthodox church of St Anne at Koski, a dependent church of the Stańkava parish. The index covers baptism registers for 1895–1899 and marriage registers for 1898–1899. Baptisms were performed by Fr Fiodor Czernjawski, with Antoni Horbacewicz as psalm-reader. Parishioners came from Kukševičy, Zabalaccie, Paviełkava, Laptevičy, Šatily and Pietkavičy."
  },
  "records": {
   "kreshchenija": "data/parishes/koski/kreshchenija.csv",
@@ -45,12 +45,242 @@
   }
  ],
  "chartNote": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "крещения 1895–1899, браки 1898–1899; погребений нет",
+  "be": "хрышчэнні 1895–1899, шлюбы 1898–1899; пахаванняў няма",
+  "en": "baptisms 1895–1899, marriages 1898–1899; no burials"
  },
- "finds": [],
- "sources": [],
+ "finds": [
+  {
+   "id": "KOS-F-01",
+   "kind": "fact",
+   "date": "1895–1899",
+   "source": "НИАБ, ф. 136, оп. 21, дд. 84, 86, 87",
+   "tag": {
+    "ru": "Приписная церковь в Косках",
+    "be": "Прыпісная царква ў Косках",
+    "en": "The dependent church at Koski"
+   },
+   "text": {
+    "ru": "Станьково-Косковская Аннинская церковь была приписной к Станькову; в ней крестили жителей Кукшевичей, Заболотья и Павелкова — тех же деревень, что в начале века ходили в униатскую церковь в Крысове.",
+    "be": "Станькава-Коскаўская Ганнінская царква была прыпісной да Станькава; у ёй хрысцілі жыхароў Кукшэвічаў, Заболацця і Павелкава — тых жа вёсак, што ў пачатку стагоддзя хадзілі ва ўніяцкую царкву ў Крысаве.",
+    "en": "The St Anne's church at Stańkava-Koski was a dependent church of Stańkava; it baptised people from Kukševičy, Zabalaccie and Paviełkava — the same villages that went to the Uniate church at Krysava early in the century."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOS-F-02",
+   "kind": "record",
+   "date": "26.03.1896",
+   "source": "НИАБ, ф. 136, оп. 21, д. 84",
+   "tag": {
+    "ru": "Дочь священника",
+    "be": "Дачка святара",
+    "en": "The priest's daughter"
+   },
+   "text": {
+    "ru": "Марию, дочь священника Феодора Чернявского, крестил соседний священник; крёстный — минский казённый лесничий, коллежский асессор.",
+    "be": "Марыю, дачку святара Фёдара Чарняўскага, хрысціў суседні святар; хросны — мінскі казённы ляснічы, калежскі асэсар.",
+    "en": "Maria, daughter of Fr Fiodor Czernjawski, was baptised by a neighbouring priest; her godfather was the Minsk state forester, a collegiate assessor."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOS-F-03",
+   "kind": "fact",
+   "date": "1896–1899",
+   "source": "НИАБ, ф. 136, оп. 21, д. 84",
+   "tag": {
+    "ru": "Семья псаломщика",
+    "be": "Сям'я псаломшчыка",
+    "en": "The psalm-reader's family"
+   },
+   "text": {
+    "ru": "Псаломщик Антоний Горбацевич крестил здесь трёх дочерей — Анну (1896), Надежду (1898) и Елизавету (1899).",
+    "be": "Псаломшчык Антоні Гарбацэвіч хрысціў тут трох дачок — Ганну (1896), Надзею (1898) і Лізавету (1899).",
+    "en": "The psalm-reader Antoni Horbacewicz had three daughters baptised here — Anna (1896), Nadzieja (1898) and Jelizaveta (1899)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOS-F-04",
+   "kind": "record",
+   "date": "28.02.1899",
+   "source": "НИАБ, ф. 136, оп. 21, д. 84",
+   "tag": {
+    "ru": "Родился после смерти отца",
+    "be": "Нарадзіўся пасля смерці бацькі",
+    "en": "Born after his father's death"
+   },
+   "text": {
+    "ru": "Александр, сын Ивана Ивашины, родился через три месяца после смерти отца (27 ноября 1898 года).",
+    "be": "Аляксандр, сын Івана Івашыны, нарадзіўся праз тры месяцы пасля смерці бацькі (27 лістапада 1898 года).",
+    "en": "Aleksandr, son of Ivan Ivašyna, was born three months after his father died (27 November 1898)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOS-F-05",
+   "kind": "record",
+   "date": "27.07.1897",
+   "source": "НИАБ, ф. 136, оп. 21, д. 84",
+   "tag": {
+    "ru": "Узаконена через 16 лет",
+    "be": "Узаконена праз 16 гадоў",
+    "en": "Legitimised sixteen years later"
+   },
+   "text": {
+    "ru": "Внебрачную Агриппину определением Минского окружного суда в 1913 году признали узаконенной дочерью — пометка вписана в метрику.",
+    "be": "Пазашлюбную Агрыпіну азначэннем Мінскага акруговага суда ў 1913 годзе прызналі ўзаконенай дачкой — паметка ўпісана ў метрыку.",
+    "en": "Agrippina, born out of wedlock, was declared a legitimised daughter by the Minsk District Court in 1913 — the note was added to her baptism entry."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOS-F-06",
+   "kind": "fact",
+   "date": "1896–1897",
+   "source": "НИАБ, ф. 136, оп. 21, д. 84",
+   "tag": {
+    "ru": "Указы консистории в книге",
+    "be": "Указы кансісторыі ў кнізе",
+    "en": "Consistory decrees in the register"
+   },
+   "text": {
+    "ru": "В книгу вклеены указы Минской консистории 1912 и 1915 годов, исправлявшие фамилии отцов — например, «Свинтаржицкий» на «Свентожецкий».",
+    "be": "У кнігу ўклеены ўказы Мінскай кансісторыі 1912 і 1915 гадоў, якія выпраўлялі прозвішчы бацькоў — напрыклад, «Свінтаржыцкі» на «Свентажэцкі».",
+    "en": "Decrees of the Minsk Consistory from 1912 and 1915 correcting fathers' surnames — for example “Swintarżycki” to “Świętorzecki” — are pasted into the register."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOS-F-07",
+   "kind": "fact",
+   "date": "1895–1899",
+   "source": "НИАБ, ф. 136, оп. 21, д. 84",
+   "tag": {
+    "ru": "Унтер-офицеры запаса",
+    "be": "Унтэр-афіцэры запасу",
+    "en": "Reserve NCOs"
+   },
+   "text": {
+    "ru": "Отцы и крёстные — часто «запасные унтер-офицеры»; Антоний Лойко из Заболотья был крёстным не меньше семи раз.",
+    "be": "Бацькі і хросныя — часта «запасныя унтэр-афіцэры»; Антоні Лойка з Заболацця быў хросным не менш за сем разоў.",
+    "en": "Fathers and godparents are often “reserve NCOs”; Antoni Łojko of Zabalaccie stood godfather at least seven times."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOS-F-08",
+   "kind": "fact",
+   "date": "1896–1899",
+   "source": "НИАБ, ф. 136, оп. 21, д. 84",
+   "tag": {
+    "ru": "Учительница из Кукшевичей",
+    "be": "Настаўніца з Кукшэвічаў",
+    "en": "The Kukševičy schoolteacher"
+   },
+   "text": {
+    "ru": "Учительница Кукшевичского училища дважды была крёстной (1896, 1899).",
+    "be": "Настаўніца Кукшэвіцкага вучылішча двойчы была хроснай (1896, 1899).",
+    "en": "The teacher at the Kukševičy school stood godmother twice (1896, 1899)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOS-F-09",
+   "kind": "fact",
+   "date": "1895–1899",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Внебрачные и двойни",
+    "be": "Пазашлюбныя і двайняты",
+    "en": "Births out of wedlock and twins"
+   },
+   "text": {
+    "ru": "За пять лет — 35 внебрачных детей и 8 пар близнецов.",
+    "be": "За пяць гадоў — 35 пазашлюбных дзяцей і 8 пар блізнят.",
+    "en": "In five years there were 35 children born out of wedlock and 8 pairs of twins."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KOS-F-10",
+   "kind": "fact",
+   "date": "1895–1899",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 615 крещений и 61 брак; больше всего крещений — из Кукшевичей (131), Заболотья (119) и Павелкова (80).",
+    "be": "У індэксе 615 хрышчэнняў і 61 шлюб; найбольш хрышчэнняў — з Кукшэвічаў (131), Заболацця (119) і Павелкава (80).",
+    "en": "The index holds 615 baptisms and 61 marriages; most baptisms come from Kukševičy (131), Zabalaccie (119) and Paviełkava (80)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 21, д. 84",
+   "years": "1895–1899",
+   "records": "крещения 488",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 21, д. 86",
+   "years": "1898",
+   "records": "браки 29",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 21, д. 87",
+   "years": "1899",
+   "records": "крещения 127, браки 32",
+   "link": ""
+  }
+ ],
  "alt": "Коски Коскі Koski",
  "sheet": "1pjLXVUSxc4jrRm5afOEj89INx-xpq8LQIG0x6we2_0U"
 }

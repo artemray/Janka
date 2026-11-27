@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/jezierska-panorama.webp",
  "description": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "Греко-униатская приходская церковь в Езере (Jezioro) Минского повета и деканата. В индексе подлинная книга крещений и браков 1787–1799 годов и копии для консистории 1812–1817 годов. Книги чаще всего подписывали Юзеф Верыга, Томаш Клаевский и Михаил Пекарский. Позже к приходу относилась и Даниловичская каплица.",
+  "be": "Грэка-ўніяцкая парафіяльная царква ў Езеры (Jezioro) Мінскага павета і дэканата. У індэксе сапраўдная кніга хрышчэнняў і шлюбаў 1787–1799 гадоў і копіі для кансісторыі 1812–1817 гадоў. Кнігі найчасцей падпісвалі Юзаф Вярыга, Тамаш Клаеўскі і Міхаіл Пякарскі. Пазней да парафіі адносілася і Данілавіцкая капліца.",
+  "en": "The Greek Catholic parish church at Jezioro, Minsk district and deanery. The index covers the original baptism and marriage register for 1787–1799 and consistory copies for 1812–1817. The registers were most often signed by Józef Weryha, Tomasz Klajewski and Michał Piekarski. The Daniłavičy chapel later belonged to this parish."
  },
  "records": {
   "kreshchenija": "data/parishes/jezierska/kreshchenija.csv",
@@ -46,12 +46,215 @@
   }
  ],
  "chartNote": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "1800–1811 — книг нет; погребения — только 1812–1817; копии за 1814 год нет",
+  "be": "1800–1811 — кніг няма; пахаванні — толькі 1812–1817; копіі за 1814 год няма",
+  "en": "no registers for 1800–1811; burials only for 1812–1817; no copy for 1814"
  },
- "finds": [],
- "sources": [],
+ "finds": [
+  {
+   "id": "JEZ-F-01",
+   "kind": "fact",
+   "date": "1812",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, лл. 285–290",
+   "tag": {
+    "ru": "1812 год",
+    "be": "1812 год",
+    "en": "The year 1812"
+   },
+   "text": {
+    "ru": "В 1812 году похоронено 50 человек — больше, чем в любой другой год книг; несколько человек умерли внезапно, «без приготовления».",
+    "be": "У 1812 годзе пахавана 50 чалавек — больш, чым у любы іншы год кніг; некалькі чалавек памерлі раптоўна, «без падрыхтоўкі».",
+    "en": "Fifty people were buried in 1812 — more than in any other year of the registers; several died suddenly, “without preparation”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JEZ-F-02",
+   "kind": "record",
+   "date": "09.01.1812",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 285",
+   "tag": {
+    "ru": "«Но жизнь его была безупречна»",
+    "be": "«Але жыццё яго было беззаганнае»",
+    "en": "“But his life was blameless”"
+   },
+   "text": {
+    "ru": "Станислав Бобко, 45 лет, умер внезапно без исповеди, но священник приписал: «однако жизнь его была безупречной».",
+    "be": "Станіслаў Бобка, 45 гадоў, памёр раптоўна без споведзі, але святар дапісаў: «аднак жыццё яго было беззаганным».",
+    "en": "Stanisław Bobko, 45, died suddenly without confession, but the priest added: “yet his life was blameless”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JEZ-F-03",
+   "kind": "record",
+   "date": "27.07.1816",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 312об",
+   "tag": {
+    "ru": "Сто лет",
+    "be": "Сто гадоў",
+    "en": "A hundred years"
+   },
+   "text": {
+    "ru": "Похоронена Елена Зайцова, 100 лет, — «на могилках езерских при часовне в плебании».",
+    "be": "Пахавана Алена Зайцава, 100 гадоў, — «на могілках езерскіх пры капліцы ў плябаніі».",
+    "en": "Helena Zajcowa was buried aged 100 — “in the Jezioro graveyard by the chapel at the presbytery”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JEZ-F-04",
+   "kind": "fact",
+   "date": "08.11.1797",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1317",
+   "tag": {
+    "ru": "Восемь свадеб в день",
+    "be": "Восем вяселляў у дзень",
+    "en": "Eight weddings in a day"
+   },
+   "text": {
+    "ru": "8 ноября 1797 года в Езерской церкви обвенчали восемь пар.",
+    "be": "8 лістапада 1797 года ў Езерскай царкве абвянчалі восем пар.",
+    "en": "On 8 November 1797 eight couples were married at the Jezioro church."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JEZ-F-05",
+   "kind": "fact",
+   "date": "1787–1799",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1317",
+   "tag": {
+    "ru": "Шляхетские застенки",
+    "be": "Шляхецкія засценкі",
+    "en": "Gentry hamlets"
+   },
+   "text": {
+    "ru": "Много записей из застенков Мудрых, Дзежки, Клачковка, Беличковщина и Жмаки; Жидовичи из Мякот и Козлова — частые крёстные.",
+    "be": "Шмат запісаў з засценкаў Мудрых, Дзежкі, Клачкоўка, Белічкоўшчына і Жмакі; Жыдовічы з Мякотаў і Казлова — частыя хросныя.",
+    "en": "Many entries come from the gentry hamlets of Mudrych, Dzieżki, Kłaczkówka, Bielickowszczyzna and Żmaki; the Żydowicz family of Miakoty and Kozłów are frequent godparents."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JEZ-F-06",
+   "kind": "fact",
+   "date": "1787–1817",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Свадебный календарь",
+    "be": "Вясельны каляндар",
+    "en": "The wedding calendar"
+   },
+   "text": {
+    "ru": "Свадьбы распределены почти поровну между ноябрём (43), январём (42), июлем (41) и октябрём (40); в марте и декабре не венчали.",
+    "be": "Вяселлі размеркаваныя амаль пароўну паміж лістападам (43), студзенем (42), ліпенем (41) і кастрычнікам (40); у сакавіку і снежні не вянчалі.",
+    "en": "Weddings are spread almost evenly across November (43), January (42), July (41) and October (40); none were held in March or December."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JEZ-F-07",
+   "kind": "fact",
+   "date": "1787–1817",
+   "source": "НИАБ, ф. 136, оп. 13, дд. 1317, 1295",
+   "tag": {
+    "ru": "Священники",
+    "be": "Святары",
+    "en": "The priests"
+   },
+   "text": {
+    "ru": "Чаще всего книги подписывают Юзеф Верыга, Томаш Клаевский и Михаил Пекарский.",
+    "be": "Найчасцей кнігі падпісваюць Юзаф Вярыга, Тамаш Клаеўскі і Міхаіл Пякарскі.",
+    "en": "The registers are most often signed by Józef Weryha, Tomasz Klajewski and Michał Piekarski."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JEZ-F-08",
+   "kind": "fact",
+   "date": "1787–1817",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Журы, Тумасы и Климовичи (по 34), Шпилевские (32) и Боровики (31).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Журы, Тумасы і Клімовічы (па 34), Шпілеўскія (32) і Баравікі (31).",
+    "en": "The most frequent surnames in the baptisms are Żur, Tumas and Klimowicz (34 each), Szpilewski (32) and Borowik (31)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JEZ-F-09",
+   "kind": "fact",
+   "date": "1787–1817",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 1076 крещений, 249 браков и 122 погребения; больше всего крещений — из Езера, Даниловичей и застенков Мудрых и Дзежки.",
+    "be": "У індэксе 1076 хрышчэнняў, 249 шлюбаў і 122 пахаванні; найбольш хрышчэнняў — з Езера, Данілавічаў і засценкаў Мудрых і Дзежкі.",
+    "en": "The index holds 1,076 baptisms, 249 marriages and 122 burials; most baptisms come from Jezioro, Daniłavičy and the Mudrych and Dzieżki hamlets."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1317",
+   "years": "1787–1799",
+   "records": "крещения 932, браки 208",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-DS4J-1?i=72&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1295",
+   "years": "1812–1817",
+   "records": "крещения 144, браки 41, погребения 122",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-DWDQ-2?i=429&groupId=4158550&lang=ru"
+  }
+ ],
  "alt": "Езерская Озеро Возера Jezioro Jezierska Ozero",
  "sheet": "1GEcwghQnqGfCwtWVc_umAKCl7lG4RGos4slsw1jrAwg"
 }

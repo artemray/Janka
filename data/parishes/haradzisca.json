@@ -11,10 +11,11 @@
   "en": "Church of St Nicholas, Uniate, Orthodox from 1839 · Minsk district"
  },
  "rite": "east",
+ "panorama": "img/haradzisca-panorama.webp",
  "description": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "Церковь святого Николая в Городище под Минском, до 1839 года униатская, затем православная. Здесь сведены подлинные униатские книги 1776–1835 годов, отдельная книга крещений католиков Минского кафедрального прихода (1811–1830) и православная книга 1922–1925 годов. Дольше всех приходом управлял Порфирий Яцевич. В приход входили Новый Двор, Озерцо, Строчицы, Вязынка, Слободка, Богушово и Перхурово.",
+  "be": "Царква святога Мікалая ў Гарадзішчы пад Мінскам, да 1839 года ўніяцкая, потым праваслаўная. Тут зведзены сапраўдныя ўніяцкія кнігі 1776–1835 гадоў, асобная кніга хрышчэнняў католікаў Мінскай кафедральнай парафіі (1811–1830) і праваслаўная кніга 1922–1925 гадоў. Даўжэй за ўсіх парафіяй кіраваў Парфірый Яцэвіч. У парафію ўваходзілі Новы Двор, Азярцо, Строчыцы, Вязынка, Слабодка, Багушова і Перхурава.",
+  "en": "The Church of St Nicholas at Haradzišča near Minsk, Uniate until 1839 and Orthodox afterwards. The index brings together the original Uniate registers of 1776–1835, a separate book of baptisms of Catholics from the Minsk cathedral parish (1811–1830) and an Orthodox register of 1922–1925. The longest-serving priest was Porfiry Jacewicz. The parish included Novy Dvor, Aziarco, Stročycy, Viazynka, Slabodka, Bahušova and Pierchurava."
  },
  "records": {
   "kreshchenija": "data/parishes/haradzisca/kreshchenija.csv",
@@ -45,12 +46,485 @@
   }
  ],
  "chartNote": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "1836–1921 — в индексе нет",
+  "be": "1836–1921 — у індэксе няма",
+  "en": "nothing indexed for 1836–1921"
  },
- "finds": [],
- "sources": [],
+ "finds": [
+  {
+   "id": "HRD-F-01",
+   "kind": "record",
+   "date": "20.06.1831",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1387, л. 305; LVIA, ф. 634, оп. 3, д. 457, л. 20об",
+   "tag": {
+    "ru": "Попадья, умершая от холеры",
+    "be": "Святарыха, якая памерла ад халеры",
+    "en": "The priest's wife who died of cholera"
+   },
+   "text": {
+    "ru": "Анна из Мацкевичей Яцевич, жена пароха Порфирия Яцевича, 41 год, умерла «от эпидемической болезни, называемой холерой»; хоронили её шесть священников. По возрасту и фамилии это, вероятно, дочь замостоцкого пароха Мартиниана Мацкевича, крещённая в 1790 году.",
+    "be": "Ганна з Мацкевічаў Яцэвіч, жонка пароха Парфірыя Яцэвіча, 41 год, памерла «ад эпідэмічнай хваробы, званай халерай»; хавалі яе шэсць святароў. Па ўзросце і прозвішчы гэта, верагодна, дачка замастоцкага пароха Марцініяна Мацкевіча, ахрышчаная ў 1790 годзе.",
+    "en": "Anna née Mackiewicz, wife of parish priest Porfiry Jacewicz, 41, died “of the epidemic disease called cholera”; six priests attended her burial. Her age and maiden name suggest she was probably the daughter of Martynian Mackiewicz, priest of Zamastočča, baptised in 1790."
+   },
+   "long": {
+    "ru": "Запись 20 июня 1831 года выделяется среди холерных смертей Городища. Умерла Анна из Мацкевичей, жена пароха Порфирия Яцевича, сорока одного года, с плебании. Священник записал, что смерть пришла «от эпидемической болезни, называемой холерой», а похоронили её у Городищенской церкви в присутствии шести священников; обряд совершил старосельский парох Игнатий Верниковский. В книге Замосточья 15 августа 1790 года крещена Анна, дочь пароха Мартиниана Мацкевича, а сам Мартиниан в 1809–1823 годах не раз упоминается в городищенских записях. Возраст, фамилия и связи сходятся, поэтому очень вероятно, что это одна и та же Анна — дочь одного униатского священника, вышедшая замуж за другого. Прямо в книгах родство не названо.",
+    "be": "Запіс 20 чэрвеня 1831 года вылучаецца сярод халерных смерцяў Гарадзішча. Памерла Ганна з Мацкевічаў, жонка пароха Парфірыя Яцэвіча, сарака аднаго года, з плябаніі. Святар запісаў, што смерць прыйшла «ад эпідэмічнай хваробы, званай халерай», а пахавалі яе каля Гарадзішчанскай царквы ў прысутнасці шасці святароў; абрад здзейсніў старасельскі парах Ігнацій Вернікоўскі. У кнізе Замосточча 15 жніўня 1790 года ахрышчана Ганна, дачка пароха Марцініяна Мацкевіча, а сам Марцініян у 1809–1823 гадах не раз згадваецца ў гарадзішчанскіх запісах. Узрост, прозвішча і сувязі сыходзяцца, таму вельмі верагодна, што гэта адна і тая ж Ганна — дачка аднаго ўніяцкага святара, якая выйшла замуж за другога. Наўпрост у кнігах сваяцтва не названа.",
+    "en": "The entry of 20 June 1831 stands out among Haradzišča's cholera deaths. Anna née Mackiewicz, wife of parish priest Porfiry Jacewicz, aged 41, died at the presbytery. The priest recorded that death came “from the epidemic disease called cholera”, and she was buried at the Haradzišča church in the presence of six priests, the rite being performed by Ignacy Wiernikowski, priest of Staraje Sialo. The Zamastočča register records the baptism on 15 August 1790 of Anna, daughter of parish priest Martynian Mackiewicz, and Martynian himself appears repeatedly in Haradzišča entries of 1809–1823. Age, surname and connections fit, so it is very likely the same Anna — one Uniate priest's daughter married to another. The registers never state the relationship outright."
+   }
+  },
+  {
+   "id": "HRD-F-02",
+   "kind": "fact",
+   "date": "1811–1830",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1351",
+   "tag": {
+    "ru": "Католики у униатской купели",
+    "be": "Католікі ва ўніяцкай купелі",
+    "en": "Catholics at the Uniate font"
+   },
+   "text": {
+    "ru": "Отдельная книга фиксирует 185 крещений прихожан Минского кафедрального костёла, совершённых в Городищенской униатской церкви, — в основном мелкой шляхты окрестных околиц.",
+    "be": "Асобная кніга фіксуе 185 хрышчэнняў парафіян Мінскага кафедральнага касцёла, здзейсненых у Гарадзішчанскай уніяцкай царкве, — пераважна дробнай шляхты навакольных ваколіц.",
+    "en": "A separate register records 185 baptisms of parishioners of Minsk Catholic cathedral performed in the Haradzišča Uniate church — mostly petty gentry from nearby settlements."
+   },
+   "long": {
+    "ru": "В деле с книгой браков Городища 1810–1824 годов с другого конца, вверх ногами, записаны крещения под заголовком «Книга метрик крещёных прихода кафедрального Минского, окрещённых в церкви Городищенской». Это дети католиков — в основном мелкой шляхты из околиц Клюев, Толкачевщизна, Антоново, Садзавки, — которых крестил униатский священник, потому что до кафедрального костёла в Минске было далеко. Почти все родители и крёстные титулуются «JP/WJP», у многих детей — «крещение с воды» с позднейшим дополнением обрядов. Основная часть записей — 1824–1830 годы, есть и пропущенные записи 1811–1815, внесённые в 1832 году. В индексе они стоят вместе с униатскими крещениями с пометкой «(католики)» в графе «Лист».",
+    "be": "У справе з кнігай шлюбаў Гарадзішча 1810–1824 гадоў з другога канца, дагары нагамі, запісаныя хрышчэнні пад загалоўкам «Кніга метрык ахрышчаных парафіі кафедральнай Мінскай, ахрышчаных у царкве Гарадзішчанскай». Гэта дзеці католікаў — пераважна дробнай шляхты з ваколіц Клюеў, Талкачоўшчызна, Антонава, Садзаўкі, — якіх хрысціў уніяцкі святар, бо да кафедральнага касцёла ў Мінску было далёка. Амаль усе бацькі і хросныя тытулуюцца «JP/WJP», у многіх дзяцей — «хрышчэнне з вады» з пазнейшым дапаўненнем абрадаў. Асноўная частка запісаў — 1824–1830 гады, ёсць і прапушчаныя запісы 1811–1815, унесеныя ў 1832 годзе. У індэксе яны стаяць разам з уніяцкімі хрышчэннямі з паметкай «(католики)» у графе «Ліст».",
+    "en": "In the file holding the Haradzišča marriage register for 1810–1824, baptisms are written from the other end, upside down, under the heading “Register of those baptised of the Minsk cathedral parish, baptised in the Haradzišča church”. These are the children of Catholics — mostly petty gentry from the settlements of Kłujów, Tołkaczewszczyzna, Antonowo and Sadzawki — baptised by the Uniate priest because the cathedral in Minsk was far away. Almost all parents and godparents are styled “JP/WJP”, and many children were baptised “with water”, with the full rites added later. Most entries date from 1824–1830, with some omitted entries of 1811–1815 added in 1832. In the index they stand alongside the Uniate baptisms, marked “(католики)” in the leaf column."
+   }
+  },
+  {
+   "id": "HRD-F-03",
+   "kind": "fact",
+   "date": "1922",
+   "source": "НИАБ, ф. 136, оп. 14, д. 345",
+   "tag": {
+    "ru": "Тиф 1922 года",
+    "be": "Тыф 1922 года",
+    "en": "Typhus in 1922"
+   },
+   "text": {
+    "ru": "В 1922 году похоронено 60 человек; девять умерли от тифа — сыпного, возвратного и «просто тифа».",
+    "be": "У 1922 годзе пахавана 60 чалавек; дзевяць памерлі ад тыфу — сыпнога, зваротнага і «проста тыфу».",
+    "en": "Sixty people were buried in 1922; nine died of typhus — epidemic, relapsing and “simple” typhus."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRD-F-04",
+   "kind": "fact",
+   "date": "1922–1925",
+   "source": "НИАБ, ф. 136, оп. 14, д. 345",
+   "tag": {
+    "ru": "Церковная книга при советской власти",
+    "be": "Царкоўная кніга пры савецкай уладзе",
+    "en": "A church register under Soviet rule"
+   },
+   "text": {
+    "ru": "Книга 1922–1925 годов велась уже при советской власти: прихожане записаны «гражданами» и «гражданками», а с марта 1923 года псаломщиком была женщина — Н. Соболевская.",
+    "be": "Кніга 1922–1925 гадоў вялася ўжо пры савецкай уладзе: парафіяне запісаныя «грамадзянамі» і «грамадзянкамі», а з сакавіка 1923 года псаломшчыкам была жанчына — Н. Сабалеўская.",
+    "en": "The 1922–1925 register was kept under Soviet rule: parishioners are recorded as “citizens”, and from March 1923 the psalm-reader was a woman, N. Sobolewska."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRD-F-05",
+   "kind": "record",
+   "date": "25.08.1924",
+   "source": "НИАБ, ф. 136, оп. 14, д. 345",
+   "tag": {
+    "ru": "Убит в драке",
+    "be": "Забіты ў бойцы",
+    "en": "Killed in a fight"
+   },
+   "text": {
+    "ru": "Константин Мороз из Нового Двора, 28 лет, «убит в драке»; годом раньше Марка Бодылевича из Новосёлок убила лошадь.",
+    "be": "Канстанцін Мароз з Новага Двара, 28 гадоў, «забіты ў бойцы»; годам раней Марка Бадылевіча з Навасёлак забіў конь.",
+    "en": "Konstantin Moroz of Novy Dvor, 28, was “killed in a fight”; a year earlier Mark Bodylevich of Navasiołki had been killed by a horse."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRD-F-06",
+   "kind": "record",
+   "date": "24.01.1829",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386, л. 245",
+   "tag": {
+    "ru": "Утонула в колодце",
+    "be": "Утапілася ў калодзежы",
+    "en": "Drowned in a well"
+   },
+   "text": {
+    "ru": "Анна Козакова из Городища, 26 лет, утонула в колодце.",
+    "be": "Ганна Казакова з Гарадзішча, 26 гадоў, утапілася ў калодзежы.",
+    "en": "Anna Kozakowa of Haradzišča, 26, drowned in a well."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRD-F-07",
+   "kind": "record",
+   "date": "01.12.1820",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1366, лл. 56–56об",
+   "tag": {
+    "ru": "Неизвестный",
+    "be": "Невядомы",
+    "en": "An unknown man"
+   },
+   "text": {
+    "ru": "Мужчина лет пятидесяти, по имени Андрей, «фамилии неизвестной», умер внезапно и был похоронен после следствия Нижнего земского суда.",
+    "be": "Мужчына гадоў пяцідзесяці, на імя Андрэй, «прозвішча невядомага», памёр раптоўна і быў пахаваны пасля следства Ніжняга земскага суда.",
+    "en": "A man of about fifty named Andrzej, “of unknown surname”, died suddenly and was buried after an inquiry by the Lower Land Court."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRD-F-08",
+   "kind": "record",
+   "date": "08.02.1828",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1385, л. 253",
+   "tag": {
+    "ru": "Городищенский госпиталь",
+    "be": "Гарадзішчанскі шпіталь",
+    "en": "The Haradzišča hospital"
+   },
+   "text": {
+    "ru": "Борис Шабан, 41 (?) год, умер «в госпитале Городищенском» без исповеди, от горячки.",
+    "be": "Барыс Шабан, 41 (?) год, памёр «у шпіталі Гарадзішчанскім» без споведзі, ад гарачкі.",
+    "en": "Borys Szaban, 41 (?), died “in the Haradzišča hospital” without confession, of fever."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRD-F-09",
+   "kind": "fact",
+   "date": "1776–1835",
+   "source": "НИАБ, ф. 136, оп. 13, дд. 1314, 1336, 1350, 1369",
+   "tag": {
+    "ru": "Подлинные книги",
+    "be": "Сапраўдныя кнігі",
+    "en": "Original registers"
+   },
+   "text": {
+    "ru": "Почти за всё время сохранились подлинные книги Городища: 1776–1799, 1799–1809, 1810–1824 и 1821–1835 годов, а погребения 1822–1834 — ещё и в Литовском историческом архиве.",
+    "be": "Амаль за ўвесь час захаваліся сапраўдныя кнігі Гарадзішча: 1776–1799, 1799–1809, 1810–1824 і 1821–1835 гадоў, а пахаванні 1822–1834 — яшчэ і ў Літоўскім гістарычным архіве.",
+    "en": "Original Haradzišča registers survive for almost the whole period: 1776–1799, 1799–1809, 1810–1824 and 1821–1835, and the burials of 1822–1834 are also held in the Lithuanian State Historical Archives."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRD-F-10",
+   "kind": "fact",
+   "date": "1776–1835",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Февральские свадьбы",
+    "be": "Лютаўскія вяселлі",
+    "en": "February weddings"
+   },
+   "text": {
+    "ru": "Больше всего браков пришлось на февраль (115 из 571) — перед Великим постом.",
+    "be": "Найбольш шлюбаў прыпала на люты (115 з 571) — перад Вялікім постам.",
+    "en": "Most marriages took place in February (115 of 571) — just before Lent."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRD-F-11",
+   "kind": "fact",
+   "date": "1776–1835",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Внебрачные и двойни",
+    "be": "Пазашлюбныя і двайняты",
+    "en": "Births out of wedlock and twins"
+   },
+   "text": {
+    "ru": "В униатских книгах отмечено 109 внебрачных детей и около 23 пар близнецов.",
+    "be": "Ва ўніяцкіх кнігах адзначана 109 пазашлюбных дзяцей і каля 23 пар блізнят.",
+    "en": "The Uniate registers note 109 children born out of wedlock and about 23 pairs of twins."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRD-F-12",
+   "kind": "fact",
+   "date": "1776–1835",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Будаи (96), Рыбицкие (66), Василевские (43) и Кунашкевичи (41).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Будаі (96), Рыбіцкія (66), Васілеўскія (43) і Кунашкевічы (41).",
+    "en": "The most frequent surnames in the baptisms are Budaj (96), Rybicki (66), Wasilewski (43) and Kunaszkiewicz (41)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRD-F-13",
+   "kind": "fact",
+   "date": "1776–1925",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 2891 крещение, 658 браков и 708 погребений: униатские книги 1776–1835, крещения католиков 1811–1830 и православная книга 1922–1925 годов.",
+    "be": "У індэксе 2891 хрышчэнне, 658 шлюбаў і 708 пахаванняў: уніяцкія кнігі 1776–1835, хрышчэнні католікаў 1811–1830 і праваслаўная кніга 1922–1925 гадоў.",
+    "en": "The index holds 2,891 baptisms, 658 marriages and 708 burials: Uniate registers of 1776–1835, Catholic baptisms of 1811–1830 and an Orthodox register of 1922–1925."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1314",
+   "years": "1776–1799",
+   "records": "крещения 729, браки 172",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-6Q5D-Z?i=1034&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 358б",
+   "years": "1797",
+   "records": "крещения 15, браки 8, погребения 12",
+   "link": ""
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 13, д. 1329",
+   "years": "1798",
+   "records": "крещения 31, браки 8, погребения 18",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1336",
+   "years": "1799–1809",
+   "records": "крещения 399",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Z9Z2-K?i=224&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 13, д. 1333",
+   "years": "1799",
+   "records": "крещения 26, браки 6, погребения 15",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1335",
+   "years": "1800–1809",
+   "records": "браки 86",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Z98Y-K?i=199&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 13, д. 1339",
+   "years": "1800",
+   "records": "крещения 10, браки 6, погребения 12",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 494",
+   "years": "1801",
+   "records": "крещения 13, браки 3, погребения 5",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1350",
+   "years": "1810–1824",
+   "records": "крещения 802",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMD-Q929-F?i=581&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1351",
+   "years": "1810–1830",
+   "records": "крещения 185, браки 153",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMD-Q929-F?i=581&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1358",
+   "years": "1818",
+   "records": "браки 8",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQMK?i=15&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1359",
+   "years": "1818",
+   "records": "крещения 19",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q77V?i=183&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1360",
+   "years": "1818",
+   "records": "погребения 9",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q7S6?i=313&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1364",
+   "years": "1819",
+   "records": "погребения 17",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQR2?i=721&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1366",
+   "years": "1820",
+   "records": "погребения 20",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-7SBB-D?i=14&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1368",
+   "years": "1821",
+   "records": "погребения 20",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-7SYR-L?i=248&lang=ru"
+  },
+  {
+   "code": "LVIA, ф. 634, оп. 3, д. 457",
+   "years": "1822–1834",
+   "records": "погребения 11",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1379",
+   "years": "1822",
+   "records": "погребения 50",
+   "link": "https://www.familysearch.org/ru/search/film/007767020?i=59"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1369",
+   "years": "1823–1835",
+   "records": "крещения 382",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-7SYY-M?i=264&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1380",
+   "years": "1823",
+   "records": "погребения 40",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q3G1-6?i=370&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1381",
+   "years": "1824",
+   "records": "браки 11, погребения 18",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q3LN-8?i=967&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1382",
+   "years": "1825",
+   "records": "крещения 1, браки 8, погребения 13",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-89NH-W?i=270&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1383",
+   "years": "1826",
+   "records": "браки 11, погребения 30",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-89FZ-F?i=658&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "years": "1827",
+   "records": "браки 17, погребения 29",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-89NW-R?i=1046&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1385",
+   "years": "1828",
+   "records": "браки 9, погребения 20",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-63XK-C?i=274&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386",
+   "years": "1829",
+   "records": "крещения 1, браки 12, погребения 24",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-636Z-J?i=632&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "браки 8, погребения 38",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-63FH-T?i=989&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "years": "1831",
+   "records": "крещения 1, браки 10, погребения 53",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-QSX2-1?i=278&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1832",
+   "records": "крещения 1, браки 15, погребения 59",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-QS63-M?i=757&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1390",
+   "years": "1833",
+   "records": "крещения 1, браки 16, погребения 40",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSKW-1?i=41&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391",
+   "years": "1834",
+   "records": "браки 4, погребения 24",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSND-Q?i=535&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391-а",
+   "years": "1835",
+   "records": "погребения 3",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 345",
+   "years": "1922–1925",
+   "records": "крещения 275, браки 87, погребения 128",
+   "link": ""
+  }
+ ],
  "alt": "Городище Гарадзішча Horodyszcze Haradzišča Gorodishche",
  "sheet": "1GJ1yLswGjD6idjF_m5nPYjuyK0PWK8nExVJILGuawN0"
 }

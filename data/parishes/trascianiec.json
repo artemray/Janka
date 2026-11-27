@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/trascianiec-panorama.webp",
  "description": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "Небольшой униатский приход церкви Святого Николая в Тростенце под Минском. Книги известны по польским копиям для консистории с 1798 года. Парохом в 1799–1810 годах был Адам Шишковский, с 1820 года — администратор Ян Шабловский. Кроме самого Тростенца в приход входили Стиклево, Слобода, Корзюки и фольварк Иоахимов.",
+  "be": "Невялікая ўніяцкая парафія царквы Святога Мікалая ў Трасцянцы пад Мінскам. Кнігі вядомыя па польскіх копіях для кансісторыі з 1798 года. Парахам у 1799–1810 гадах быў Адам Шышкоўскі, з 1820 года — адміністратар Ян Шаблоўскі. Акрамя самога Трасцянца ў парафію ўваходзілі Стыклева, Слабада, Карзюкі і фальварак Іаахімаў.",
+  "en": "A small Uniate parish of St Nicholas at Trascianiec near Minsk. Its registers are known from Polish copies made for the consistory from 1798. The parish priest in 1799–1810 was Adam Szyszkowski, and from 1820 administrator Jan Szabłowski. Besides Trascianiec itself the parish included Stykleva, Slabada, Karziuki and the Joachimów farm."
  },
  "records": {
   "kreshchenija": "data/parishes/trascianiec/kreshchenija.csv",
@@ -46,12 +46,623 @@
   }
  ],
  "chartNote": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "нет книг за 1800, 1802, 1808 и 1811–1817; браков нет также за 1809–1810, 1818 и 1821",
+  "be": "няма кніг за 1800, 1802, 1808 і 1811–1817; шлюбаў няма таксама за 1809–1810, 1818 і 1821",
+  "en": "no registers for 1800, 1802, 1808 or 1811–1817; no marriages also for 1809–1810, 1818 and 1821"
  },
- "finds": [],
- "sources": [],
+ "finds": [
+  {
+   "id": "TRA-F-01",
+   "kind": "record",
+   "date": "09.07.1801",
+   "source": "Копия метрик Тростенецкой церкви за 1801 г., л. 119",
+   "tag": {
+    "ru": "Три Григория из Опчака",
+    "be": "Тры Рыгоры з Опчака",
+    "en": "Three boys named Hryhory"
+   },
+   "text": {
+    "ru": "В один день похоронены трое утонувших мальчиков из Опчака, и всех троих звали Григорий: сыновья Коржука (?), Лукаша Леончика (?) и Василя Колядки (?).",
+    "be": "У адзін дзень пахаваныя трое ўтоплых хлопчыкаў з Опчака, і ўсіх траіх звалі Рыгор: сыны Каржука (?), Лукаша Леанчыка (?) і Васіля Калядкі (?).",
+    "en": "Three drowned boys from Opčak were buried on the same day, all three named Hryhory: sons of Korżuk (?), Łukasz Leończyk (?) and Wasil Koładka (?)."
+   },
+   "long": {
+    "ru": "9 июля 1801 года священник Адам Шишковский записал подряд три погребения: Григорий, сын Коржука (?), Григорий, сын Лукаша Леончика (?), и Григорий, сын Василя Колядки (?), — все из Опчака, все утонули. В копии сказано «po lat 10/20» (?), так что мальчикам было около десяти лет, а может быть, и больше. Через две недели, 22 июля, в книгах соседнего Замосточья записан ещё один утонувший из Опчака — семнадцатилетний Тарас Мачальский. Для небольшой деревни это было тяжёлое лето.",
+    "be": "9 ліпеня 1801 года святар Адам Шышкоўскі запісаў запар тры пахаванні: Рыгор, сын Каржука (?), Рыгор, сын Лукаша Леанчыка (?), і Рыгор, сын Васіля Калядкі (?), — усе з Опчака, усе ўтапіліся. У копіі сказана «po lat 10/20» (?), так што хлопчыкам было каля дзесяці гадоў, а можа, і больш. Праз два тыдні, 22 ліпеня, у кнігах суседняга Замосточча запісаны яшчэ адзін утоплы з Опчака — сямнаццацігадовы Тарас Мачальскі. Для невялікай вёскі гэта было цяжкае лета.",
+    "en": "On 9 July 1801 Father Adam Szyszkowski recorded three burials in a row: Hryhory, son of Korżuk (?), Hryhory, son of Łukasz Leończyk (?), and Hryhory, son of Wasil Koładka (?) — all from Opčak, all drowned. The copy says “po lat 10/20” (?), so the boys were about ten, perhaps older. Two weeks later, on 22 July, the registers of neighbouring Zamastočča record another drowning from Opčak — seventeen-year-old Taras Maczalski. It was a hard summer for a small village."
+   }
+  },
+  {
+   "id": "TRA-F-02",
+   "kind": "record",
+   "date": "19.09.1829",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386, л. 215",
+   "tag": {
+    "ru": "Вскрытие по решению суда",
+    "be": "Ускрыццё па рашэнні суда",
+    "en": "An autopsy ordered by the court"
+   },
+   "text": {
+    "ru": "Юзеф Лашкевич из Тростенца «умер случайно»; тело вскрыл Минский нижний земский суд, и хоронить разрешили только с его дозволения.",
+    "be": "Юзаф Лашкевіч з Трасцянца «памёр выпадкова»; цела ўскрыў Мінскі ніжні земскі суд, і хаваць дазволілі толькі з яго дазволу.",
+    "en": "Józef Laszkiewicz of Trascianiec “died by accident”; the body was examined (opened) by order of the Minsk Lower Land Court, and burial was allowed only with its permission."
+   },
+   "long": {
+    "ru": "Запись 19 сентября 1829 года — редкий случай, когда в сельскую метрику попадает работа полиции и суда. Юзеф Лашкевич «умер случайно», после чего его тело «через Нижний земский суд Минский экзентеровано», то есть вскрыто для установления причины смерти. Похоронить его на тростенецких могилах разрешили «за дозволением того же суда». Возраст в записи не указан. Что именно произошло, книга не сообщает — подробности могли бы сохраниться в делах Минского нижнего земского суда.",
+    "be": "Запіс 19 верасня 1829 года — рэдкі выпадак, калі ў вясковую метрыку трапляе праца паліцыі і суда. Юзаф Лашкевіч «памёр выпадкова», пасля чаго яго цела «праз Ніжні земскі суд Мінскі экзэнтэравана», гэта значыць ускрыта, каб высветліць прычыну смерці. Пахаваць яго на трасцянецкіх могілках дазволілі «з дазволу таго ж суда». Узрост у запісе не названы. Што менавіта здарылася, кніга не паведамляе — падрабязнасці маглі захавацца ў справах Мінскага ніжняга земскага суда.",
+    "en": "The entry of 19 September 1829 is a rare case of police and court work reaching a village register. Józef Laszkiewicz “died by accident”, after which his body was “exenterated through the Minsk Lower Land Court” — opened to establish the cause of death. He was buried in the Trascianiec graves “with the permission of the same court”. His age is not given. The register does not say what happened; details may survive in the files of the Minsk Lower Land Court."
+   }
+  },
+  {
+   "id": "TRA-F-03",
+   "kind": "record",
+   "date": "15.08.1834",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1391, л. 278б об",
+   "tag": {
+    "ru": "Похоронен в Минске",
+    "be": "Пахаваны ў Мінску",
+    "en": "Buried in Minsk"
+   },
+   "text": {
+    "ru": "Яков Блецко из Корзюков, 35 лет, «умер случайно» и был похоронен «с ведома минской полиции» на минском кладбище на Золотой Горке.",
+    "be": "Якаў Блецка з Карзюкоў, 35 гадоў, «памёр выпадкова» і быў пахаваны «з ведама мінскай паліцыі» на мінскіх могілках на Залатой Горцы.",
+    "en": "Jakow Blecko of Karziuki, 35, “died by accident” and was buried “with the knowledge of the Minsk police” in the Minsk cemetery at Złota Górka."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-04",
+   "kind": "record",
+   "date": "19.12.1825",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1382, л. 279об",
+   "tag": {
+    "ru": "103 года",
+    "be": "103 гады",
+    "en": "Aged 103"
+   },
+   "text": {
+    "ru": "Похоронен шляхтич Ян Кондратович из Запянки (?) Слободки, 103 лет, — старейший в книгах прихода.",
+    "be": "Пахаваны шляхціц Ян Кандратовіч з Запянкі (?) Слабодкі, 103 гадоў, — найстарэйшы ў кнігах парафіі.",
+    "en": "The nobleman Jan Kondratowicz of Zapianka (?) Słobódka was buried aged 103 — the oldest person in the parish registers."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-05",
+   "kind": "record",
+   "date": "01.01.1830",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386а, л. 216",
+   "tag": {
+    "ru": "102 года, от дизентерии",
+    "be": "102 гады, ад дызентэрыі",
+    "en": "Aged 102, of dysentery"
+   },
+   "text": {
+    "ru": "Первым погребением 1830 года стал Ян Полонский, он же Хвасько (?), из Тростенца — 102 лет, умер от дизентерии.",
+    "be": "Першым пахаваннем 1830 года стаў Ян Палонскі, ён жа Хвасько (?), з Трасцянца — 102 гадоў, памёр ад дызентэрыі.",
+    "en": "The first burial of 1830 was Jan Połoński, alias Chwaśka (?), of Trascianiec — aged 102, he died of dysentery."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-06",
+   "kind": "record",
+   "date": "22.09.1807",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1328, л. 212",
+   "tag": {
+    "ru": "110 лет?",
+    "be": "110 гадоў?",
+    "en": "Aged 110?"
+   },
+   "text": {
+    "ru": "Из Тростенца похоронена Анна Лесьневичова (?) — в книге «лет 110» (первая цифра неясна); в том же году там умерла 96-летняя Юстина Хвасько (?).",
+    "be": "З Трасцянца пахавана Ганна Лесьневічава (?) — у кнізе «гадоў 110» (першая лічба няясная); у тым жа годзе там памерла 96-гадовая Юстына Хваська (?).",
+    "en": "Anna Leśniewiczowa (?) of Trascianiec was buried “aged 110” (the first digit is unclear); in the same year Justyna Chwaskowa (?) of the village died at 96."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-07",
+   "kind": "fact",
+   "date": "1820–1827",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1365, л. 47; д. 1380, л. 84; д. 1382, л. 277; д. 1384, л. 248",
+   "tag": {
+    "ru": "Семья администратора",
+    "be": "Сям'я адміністратара",
+    "en": "The administrator's family"
+   },
+   "text": {
+    "ru": "Администратор Ян Шабловский крестил четверых своих детей: Анну (1820), Мартиниана (1823, родился на плебании), Яна (1825) и Фелициана Винцента (1827).",
+    "be": "Адміністратар Ян Шаблоўскі хрысціў чацвярых сваіх дзяцей: Ганну (1820), Марцініяна (1823, нарадзіўся на плябаніі), Яна (1825) і Феліцыяна Вінцэнта (1827).",
+    "en": "Administrator Jan Szabłowski baptised four of his own children: Anna (1820), Martynian (1823, born at the presbytery), Jan (1825) and Felicjan Wincenty (1827)."
+   },
+   "long": {
+    "ru": "Ян Шабловский служил в Тростенце с 1820 года и подписал почти все записи 1820–1834 годов. С женой Антониной из Полоневичей (?) он крестил здесь четверых детей. Крёстными были местная шляхта и офицеры: у Анны — Михаил Плоцинский (?), «поручик бывших Войск Польских», у Мартиниана — хорунжий (?) тех же бывших польских войск, у Яна — губернский секретарь Ян Чекаловский. Фелициан Винцент в 1827 году был «двуимённым» и родился, судя по записи, на фольварке Иоахимов или в Минске. В 1833 году в книге появляется и Томаш Шабловский — возможно, родственник священника.",
+    "be": "Ян Шаблоўскі служыў у Трасцянцы з 1820 года і падпісаў амаль усе запісы 1820–1834 гадоў. З жонкай Антанінай з Палонявічаў (?) ён хрысціў тут чацвярых дзяцей. Хроснымі былі мясцовая шляхта і афіцэры: у Ганны — Міхал Плоцінскі (?), «паручнік былых Войск Польскіх», у Марцініяна — харунжы (?) тых жа былых польскіх войск, у Яна — губернскі сакратар Ян Чакалоўскі. Феліцыян Вінцэнт у 1827 годзе быў «двухімянны» і нарадзіўся, мяркуючы па запісе, на фальварку Іаахімаў або ў Мінску. У 1833 годзе ў кнізе з'яўляецца і Тамаш Шаблоўскі — магчыма, сваяк святара.",
+    "en": "Jan Szabłowski served at Trascianiec from 1820 and signed almost every entry from 1820 to 1834. With his wife Antonina née Połoniewicz (?) he baptised four children here. Their godparents were local gentry and officers: Anna's was Michał Płociński (?), “lieutenant of the former Polish Army”; Martynian's a standard-bearer (?) of the same former Polish army; Jan's the provincial secretary Jan Czekałowski. Felicjan Wincenty (1827) had two names and, judging by the entry, was born at the Joachimów farm or in Minsk. In 1833 a Tomasz Szabłowski also appears — possibly a relative of the priest."
+   }
+  },
+  {
+   "id": "TRA-F-08",
+   "kind": "fact",
+   "date": "1820–1825",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1365, л. 47; д. 1380, л. 84об; д. 1382, л. 277",
+   "tag": {
+    "ru": "Офицеры бывшего Войска Польского",
+    "be": "Афіцэры былога Войска Польскага",
+    "en": "Officers of the former Polish Army"
+   },
+   "text": {
+    "ru": "В 1820-е годы крёстными часто становятся отставные офицеры «бывших Войск Польских» — поручик Михаил Терехович (?) с фольварка Тереховщина, позже названный подкоморием новогрудским (?).",
+    "be": "У 1820-я гады хроснымі часта становяцца адстаўныя афіцэры «былых Войск Польскіх» — паручнік Міхал Тэрэхавіч (?) з фальварка Тэрэхаўшчына, пазней названы падкаморым навагрудскім (?).",
+    "en": "In the 1820s retired officers of “the former Polish Army” often stand as godparents — Lieutenant Michał Terechowicz (?) of the Terechowszczyzna farm, later styled chamberlain of Navahrudak (?)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-09",
+   "kind": "record",
+   "date": "10.10.1824",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1381, лл. 272, 274",
+   "tag": {
+    "ru": "Солдатские близнецы",
+    "be": "Салдацкія блізняты",
+    "en": "A soldier's twins"
+   },
+   "text": {
+    "ru": "Близнецов Дмитрия и Демьяна, сыновей Мацея Лозовского, «солдата славного Войска Российского», крестили 10 октября, а 5 ноября обоих похоронили в один день.",
+    "be": "Блізнят Дзмітрыя і Дзям'яна, сыноў Мацея Лазоўскага, «салдата слаўнага Войска Расійскага», хрысцілі 10 кастрычніка, а 5 лістапада абодвух пахавалі ў адзін дзень.",
+    "en": "The twins Dymitry and Dziemian, sons of Maciej Łozowski, “a soldier of the glorious Russian Army”, were baptised on 10 October and both buried on the same day, 5 November."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-10",
+   "kind": "fact",
+   "date": "1821–1834",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1370, л. 83; д. 1387, л. 266об; д. 1391, л. 278",
+   "tag": {
+    "ru": "Близнецы",
+    "be": "Блізняты",
+    "en": "Twins"
+   },
+   "text": {
+    "ru": "Близнецы рождались у шляхтичей Минкевичей (1821), у Германовичей с фольварка Иоахимов (1831) и у католиков Маковских (1834) — у Винценты Маковской крёстным был поручик русской армии.",
+    "be": "Блізняты нараджаліся ў шляхціцаў Мінкевічаў (1821), у Германовічаў з фальварка Іаахімаў (1831) і ў католікаў Макоўскіх (1834) — у Вінцэнты Макоўскай хросным быў паручнік расійскай арміі.",
+    "en": "Twins were born to the gentry Minkiewicz family (1821), to the Hermanowiczes of the Joachimów farm (1831) and to the Catholic Makowskis (1834) — Wincenta Makowska's godfather was a lieutenant of the Russian army."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-11",
+   "kind": "record",
+   "date": "15.09.1827",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1384, л. 247",
+   "tag": {
+    "ru": "Православный солдат и униатка",
+    "be": "Праваслаўны салдат і ўніятка",
+    "en": "An Orthodox soldier marries"
+   },
+   "text": {
+    "ru": "Вдовец Иван Иванов, «солдат отставной обряда греко-российского», обвенчался после трёх оглашений с вдовой Агатой Домбровской.",
+    "be": "Удавец Іван Іваноў, «салдат адстаўны абраду грэка-расійскага», абвянчаўся пасля трох агалошванняў з удавой Агатай Дамброўскай.",
+    "en": "The widower Iwan Iwanow, “a retired soldier of the Greek-Russian rite”, married the widow Agata Dąbrowska after three banns."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-12",
+   "kind": "record",
+   "date": "15.11.1830",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386а, л. 214об",
+   "tag": {
+    "ru": "Дочь рекрутки",
+    "be": "Дачка рэкруткі",
+    "en": "A recruit's wife's daughter"
+   },
+   "text": {
+    "ru": "Крещена внебрачная Агата; мать её записана «рекруткой» — женой забранного в рекруты.",
+    "be": "Ахрышчана пазашлюбная Агата; маці яе запісана «рэкруткай» — жонкай забранага ў рэкруты.",
+    "en": "Agata, born out of wedlock, was baptised; her mother is recorded as a “rekrutka”, the wife of a man taken as a recruit."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-13",
+   "kind": "record",
+   "date": "25.03.1831",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1387, л. 266об",
+   "tag": {
+    "ru": "Ребёнок из чужого прихода",
+    "be": "Дзіця з чужой парафіі",
+    "en": "A child from another parish"
+   },
+   "text": {
+    "ru": "Крещена Марианна «от матери Анны неизвестной фамилии», из Слободы прихода Минского кафедрального собора.",
+    "be": "Ахрышчана Мар'яна «ад маці Ганны невядомага прозвішча», са Слабады парафіі Мінскага кафедральнага сабора.",
+    "en": "Marjanna was baptised, “of the mother Anna, of unknown family”, from Slabada in the parish of Minsk Cathedral."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-14",
+   "kind": "fact",
+   "date": "1821–1833",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1370, л. 83; д. 1380, л. 85; д. 1390, л. 289",
+   "tag": {
+    "ru": "Солдатская семья Колядок",
+    "be": "Салдацкая сям'я Калядкаў",
+    "en": "The Koładko soldier family"
+   },
+   "text": {
+    "ru": "В Стиклеве жили Колядки — семья «солдата бывших войск российских»; в 1833 году солдатка Паладзя Колядкова, 56 лет, умерла внезапно «от конвульсий».",
+    "be": "У Стыклеве жылі Калядкі — сям'я «салдата былых войск расійскіх»; у 1833 годзе салдатка Паладзя Калядкова, 56 гадоў, памерла раптоўна «ад канвульсій».",
+    "en": "The Koładko family of Stykleva was “a soldier's family of the former Russian army”; in 1833 the soldier's wife Paładzia Koładkowa, 56, died suddenly “of convulsions”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-15",
+   "kind": "record",
+   "date": "19.10.1833",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1390, л. 289об",
+   "tag": {
+    "ru": "Умер без исповеди",
+    "be": "Памёр без споведзі",
+    "en": "Died unconfessed"
+   },
+   "text": {
+    "ru": "Ян Швец (?) из имения Рудня, 30 лет, «умер без исповеди» и похоронен у тростенецких могил; Швец — фамилия или ремесло.",
+    "be": "Ян Швец (?) з маёнтка Рудня, 30 гадоў, «памёр без споведзі» і пахаваны каля трасцянецкіх могілак; Швец — прозвішча або рамяство.",
+    "en": "Jan Szewc (?) of the Rudnia estate, 30, “died without confession” and was buried by the Trascianiec graves; Szewc may be a surname or his trade (shoemaker)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-16",
+   "kind": "record",
+   "date": "20.10.1833",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1390, л. 288",
+   "tag": {
+    "ru": "Кум-прапорщик",
+    "be": "Кум-прапаршчык",
+    "en": "An ensign as godfather"
+   },
+   "text": {
+    "ru": "У Анастасии Рашковской крёстный — Эмилиан Ветрук (?), прапорщик Смоленского егерского полка.",
+    "be": "У Анастасіі Рашкоўскай хросны — Эміліян Вятрук (?), прапаршчык Смаленскага егерскага палка.",
+    "en": "Anastazya Raszkowska's godfather was Emilian Wietruk (?), an ensign of the Smolensk Jäger regiment."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-17",
+   "kind": "fact",
+   "date": "1801–1834",
+   "source": "Копия метрик Тростенецкой церкви за 1801 г., л. 113; дд. 1381, 1382, 1389, 1390",
+   "tag": {
+    "ru": "Случайные смерти",
+    "be": "Выпадковыя смерці",
+    "en": "Accidental deaths"
+   },
+   "text": {
+    "ru": "Кроме трёх утонувших мальчиков, в книгах ещё семь «случайных смертей» — среди них шляхтич Стефан Кондратович, похороненный в 1825 году на могилах у Шабанов.",
+    "be": "Акрамя трох утоплых хлопчыкаў, у кнігах яшчэ сем «выпадковых смерцяў» — сярод іх шляхціц Стэфан Кандратовіч, пахаваны ў 1825 годзе на могілках каля Шабаноў.",
+    "en": "Besides the three drowned boys, the registers record seven more “accidental deaths” — among them the nobleman Stefan Kondratowicz, buried in 1825 in the graves at Šabany."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-18",
+   "kind": "fact",
+   "date": "1831",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "tag": {
+    "ru": "Холера",
+    "be": "Халера",
+    "en": "Cholera"
+   },
+   "text": {
+    "ru": "В 1831 году похоронено 12 человек — больше, чем в любой другой год; трое умерли от холеры.",
+    "be": "У 1831 годзе пахавана 12 чалавек — больш, чым у любы іншы год; трое памерлі ад халеры.",
+    "en": "Twelve people were buried in 1831 — more than in any other year; three died of cholera."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-19",
+   "kind": "record",
+   "date": "08.09.1826",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1383, л. 243об",
+   "tag": {
+    "ru": "Жених из Тростенецкого двора",
+    "be": "Жаніх з Трасцянецкага двара",
+    "en": "A groom from the Trascianiec manor"
+   },
+   "text": {
+    "ru": "Жених Томаш Усимович (?) записан «из двора Тростенецкого, прихода Королищевичского» — сам двор относился к другому приходу.",
+    "be": "Жаніх Тамаш Усімовіч (?) запісаны «з двара Трасцянецкага, парафіі Каралішчавіцкай» — сам двор адносіўся да іншай парафіі.",
+    "en": "The groom Tomasz Usimowicz (?) is described as “of the Trascianiec manor, Karališčavičy parish” — the manor itself belonged to another parish."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-20",
+   "kind": "fact",
+   "date": "1798–1834",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Маленький приход",
+    "be": "Маленькая парафія",
+    "en": "A small parish"
+   },
+   "text": {
+    "ru": "В индексе всего 311 крещений, 63 брака и 182 погребения: обычно 10–18 крещений в год. Больше половины детей — из самого Тростенца, остальные в основном из Стиклева.",
+    "be": "У індэксе ўсяго 311 хрышчэнняў, 63 шлюбы і 182 пахаванні: звычайна 10–18 хрышчэнняў за год. Больш за палову дзяцей — з самога Трасцянца, астатнія пераважна са Стыклева.",
+    "en": "The index holds only 311 baptisms, 63 marriages and 182 burials — usually 10–18 baptisms a year. More than half of the children came from Trascianiec itself, most of the rest from Stykleva."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TRA-F-21",
+   "kind": "fact",
+   "date": "1798–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Захаревичи (28), Лашкевичи (19), Хмызы (17) и Гринкевичи (11).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Захарэвічы (28), Лашкевічы (19), Хмызы (17) і Грынкевічы (11).",
+    "en": "The most frequent surnames in the baptisms are Zacharewicz (28), Laszkiewicz (19), Chmyz (17) and Hrynkiewicz (11)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1328",
+   "years": "1798–1810",
+   "records": "крещения 78, браки 15, погребения 42",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-ZSSH-X?i=838&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "Польская копия метрик Тростенецкой церкви за 1799 г. (шифр не установлен)",
+   "years": "1799",
+   "records": "крещения 15, браки 3, погребения 7",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Тростенецкой церкви за 1801 г. (шифр не установлен)",
+   "years": "1801",
+   "records": "крещения 8, браки 3, погребения 11",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1359",
+   "years": "1818",
+   "records": "крещения 8",
+   "link": "https://www.familysearch.org/search/film/007766977?i=104&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1360",
+   "years": "1818",
+   "records": "погребения 3",
+   "link": "https://www.familysearch.org/search/film/007766977?i=264&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1362",
+   "years": "1819",
+   "records": "крещения 13",
+   "link": "https://www.familysearch.org/search/film/007766977?i=409&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 3",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1364",
+   "years": "1819",
+   "records": "погребения 7",
+   "link": "https://www.familysearch.org/search/film/007766977?i=731&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1365",
+   "years": "1820",
+   "records": "крещения 9",
+   "link": "https://www.familysearch.org/search/film/007766977?i=875&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1366",
+   "years": "1820",
+   "records": "погребения 7",
+   "link": "https://www.familysearch.org/search/film/007766977?i=1052&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1367",
+   "years": "1820",
+   "records": "браки 2",
+   "link": "https://www.familysearch.org/search/film/007767021?i=65&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1368",
+   "years": "1821",
+   "records": "погребения 6",
+   "link": "https://www.familysearch.org/search/film/007767021?i=175&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1370",
+   "years": "1821",
+   "records": "крещения 12",
+   "link": "https://www.familysearch.org/search/film/007767021?i=421&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1371",
+   "years": "1822",
+   "records": "браки 1",
+   "link": "https://www.familysearch.org/search/film/007767021?i=643&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1377",
+   "years": "1822",
+   "records": "крещения 9",
+   "link": "https://www.familysearch.org/search/film/007767021?i=949&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1379",
+   "years": "1822",
+   "records": "погребения 10",
+   "link": "https://www.familysearch.org/search/film/007767020?i=71&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1380",
+   "years": "1823",
+   "records": "крещения 12, браки 4, погребения 8",
+   "link": "https://www.familysearch.org/search/film/007767020?i=358&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1381",
+   "years": "1824",
+   "records": "крещения 17, браки 2, погребения 8",
+   "link": "https://www.familysearch.org/search/film/007767020?i=932&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1382",
+   "years": "1825",
+   "records": "крещения 13, браки 3, погребения 8",
+   "link": "https://www.familysearch.org/search/film/007767014?i=221&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1383",
+   "years": "1826",
+   "records": "крещения 14, браки 2, погребения 6",
+   "link": "https://www.familysearch.org/search/film/007767014?i=623&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "years": "1827",
+   "records": "крещения 12, браки 2, погребения 7",
+   "link": "https://www.familysearch.org/search/film/007767014?i=1009&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1385",
+   "years": "1828",
+   "records": "крещения 12, браки 3, погребения 6",
+   "link": "https://www.familysearch.org/search/film/007767015?i=241&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386",
+   "years": "1829",
+   "records": "крещения 12, браки 3, погребения 8",
+   "link": "https://www.familysearch.org/search/film/007767015?i=604&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "крещения 14, браки 4, погребения 3",
+   "link": "https://www.familysearch.org/search/film/007767015?i=962&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "years": "1831",
+   "records": "крещения 10, браки 4, погребения 12",
+   "link": "https://www.familysearch.org/search/film/007767018?i=166&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1832",
+   "records": "крещения 8, браки 4, погребения 9",
+   "link": "https://www.familysearch.org/search/film/007767018?i=724&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1390",
+   "years": "1833",
+   "records": "крещения 17, браки 4, погребения 7",
+   "link": "https://www.familysearch.org/search/film/007767018?i=1080&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391",
+   "years": "1834",
+   "records": "крещения 18, браки 1, погребения 7",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSV9-7?i=188&lang=ru&groupId=4158550"
+  }
+ ],
  "alt": "Тростенец Малый Тростенец Трасцянец Малы Трасцянец Trościaniec Trascianiec Trostenets",
  "sheet": "1jOojXK-vDAfQZ4uVB5n-zfYESRgpg1ifwUxCpN3SVg0"
 }

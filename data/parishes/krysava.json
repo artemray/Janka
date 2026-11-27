@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/krysava-panorama.webp",
  "description": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "Униатская Вознесенская церковь в Крысове Минского повета. Книги начинаются с русской тетради 1797 года (свящ. Иероним Заустинский), далее идут польские копии для консистории. Дольше всех приходом управлял Валентий Бельдзишевский. В приход входили Кукшевичи, Заболотье, Бережа, Павелково и шляхетские застенки.",
+  "be": "Уніяцкая царква Ушэсця Гасподняга ў Крысаве Мінскага павета. Кнігі пачынаюцца з рускага сшытка 1797 года (свяшч. Геранім Заўсцінскі), далей ідуць польскія копіі для кансісторыі. Даўжэй за ўсіх парафіяй кіраваў Валянцін Бельдзішэўскі. У парафію ўваходзілі Кукшэвічы, Заболацце, Бярэжа, Павелкава і шляхецкія засценкі.",
+  "en": "The Uniate Church of the Ascension at Krysava, Minsk district. The registers begin with a Russian-language book of 1797 (Fr Hieronim Zausciński), followed by Polish copies for the consistory. The longest-serving priest was Walenty Bieldziszewski. The parish included Kukševičy, Zabalaccie, Bieraža, Paviełkava and gentry hamlets."
  },
  "records": {
   "kreshchenija": "data/parishes/krysava/kreshchenija.csv",
@@ -46,12 +46,458 @@
   }
  ],
  "chartNote": {
-  "ru": "",
-  "be": "",
-  "en": ""
+  "ru": "книги 1797–1834 годов с пропусками",
+  "be": "кнігі 1797–1834 гадоў з прапускамі",
+  "en": "registers for 1797–1834, with gaps"
  },
- "finds": [],
- "sources": [],
+ "finds": [
+  {
+   "id": "KRY-F-01",
+   "kind": "fact",
+   "date": "1805–1834",
+   "source": "НИАБ, ф. 136, оп. 13, дд. 1344, 1295, 1359–1391",
+   "tag": {
+    "ru": "Тридцать лет Бельдзишевского",
+    "be": "Трыццаць гадоў Бельдзішэўскага",
+    "en": "Thirty years of Father Bieldziszewski"
+   },
+   "text": {
+    "ru": "Парох Валентий Бельдзишевский подписывает книги с 1805 по 1834 год, а его жена Анна не раз — 19 раз — становится крёстной у детей прихожан.",
+    "be": "Парах Валянцін Бельдзішэўскі падпісвае кнігі з 1805 па 1834 год, а яго жонка Ганна не раз — 19 разоў — становіцца хроснай у дзяцей парафіян.",
+    "en": "Parish priest Walenty Bieldziszewski signs the registers from 1805 to 1834, and his wife Anna stood godmother nineteen times to parishioners' children."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KRY-F-02",
+   "kind": "fact",
+   "date": "1831",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "tag": {
+    "ru": "Холера",
+    "be": "Халера",
+    "en": "Cholera"
+   },
+   "text": {
+    "ru": "От холеры 1831 года в приходе умерли 28 человек.",
+    "be": "Ад халеры 1831 года ў парафіі памерлі 28 чалавек.",
+    "en": "Twenty-eight parishioners died in the cholera of 1831."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KRY-F-03",
+   "kind": "record",
+   "date": "02.09.1822",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1377, л. 51об",
+   "tag": {
+    "ru": "Крёстный — профессор",
+    "be": "Хросны — прафесар",
+    "en": "A professor as godfather"
+   },
+   "text": {
+    "ru": "У Александра Алешко из Кукшевичей крёстный — «пан Игнатий Легатович, профессор»; возможно, это филолог Игнатий Пётр Легатович (1796–1867), но тождество не доказано.",
+    "be": "У Аляксандра Алешкі з Кукшэвічаў хросны — «пан Ігнацій Легатовіч, прафесар»; магчыма, гэта філолаг Ігнацій Пётр Легатовіч (1796–1867), але тоеснасць не даказаная.",
+    "en": "Aleksander Aleszko of Kukševičy had as godfather “Mr Ignacy Legatowicz, Professor” — possibly the philologist Ignacy Piotr Legatowicz (1796–1867), though this is unproven."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KRY-F-04",
+   "kind": "record",
+   "date": "02.01.1829",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1386, л. 167",
+   "tag": {
+    "ru": "Мельничное колесо",
+    "be": "Млынавае кола",
+    "en": "The mill wheel"
+   },
+   "text": {
+    "ru": "Томаш Лабач из Кукшевичей, 42 лет, погиб случайно — «стёрт мельничным колесом».",
+    "be": "Тамаш Лабач з Кукшэвічаў, 42 гадоў, загінуў выпадкова — «сцёрты млынавым колам».",
+    "en": "Tomasz Łabacz of Kukševičy, 42, was killed by accident — “crushed by the mill wheel”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KRY-F-05",
+   "kind": "record",
+   "date": "02.08.1809",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1344, л. 576об",
+   "tag": {
+    "ru": "Мельничиха крысовская",
+    "be": "Млынарыха крысаўская",
+    "en": "The Krysava miller's wife"
+   },
+   "text": {
+    "ru": "Похоронена Марыся Крашковская (?), «мельничиха крысовская», 40 лет.",
+    "be": "Пахавана Марыся Крашкоўская (?), «млынарыха крысаўская», 40 гадоў.",
+    "en": "Marysia Kraśkowska (?), “the Krysava miller's wife”, was buried aged 40."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KRY-F-06",
+   "kind": "record",
+   "date": "01.07.1824",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1381, л. 207об",
+   "tag": {
+    "ru": "Убит землёй",
+    "be": "Забіты зямлёй",
+    "en": "Killed by a fall of earth"
+   },
+   "text": {
+    "ru": "Алексей (?) Кудлач из Павелкова, 20 лет, «сошёл случайно через убитие землёй».",
+    "be": "Аляксей (?) Кудлач з Павелкава, 20 гадоў, «сышоў выпадкова праз забіццё зямлёй».",
+    "en": "Aleksy (?) Kudłacz of Paviełkava, 20, “died by accident, killed by earth”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KRY-F-07",
+   "kind": "record",
+   "date": "02.06.1811",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1344, л. 580об",
+   "tag": {
+    "ru": "Утонул",
+    "be": "Утапіўся",
+    "en": "Drowned"
+   },
+   "text": {
+    "ru": "Михал Богуш из Заболотья, 22 лет, утонул.",
+    "be": "Міхал Богуш з Заболацця, 22 гадоў, утапіўся.",
+    "en": "Michał Bahusz of Zabalaccie, 22, drowned."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KRY-F-08",
+   "kind": "fact",
+   "date": "1813",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295",
+   "tag": {
+    "ru": "1813 год",
+    "be": "1813 год",
+    "en": "The year 1813"
+   },
+   "text": {
+    "ru": "В 1813 году похоронено 53 человека — больше, чем в любой другой год книг.",
+    "be": "У 1813 годзе пахавана 53 чалавекі — больш, чым у любы іншы год кніг.",
+    "en": "Fifty-three people were buried in 1813 — more than in any other year of the registers."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KRY-F-09",
+   "kind": "fact",
+   "date": "01.02.1814",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295",
+   "tag": {
+    "ru": "Шесть свадеб",
+    "be": "Шэсць вяселляў",
+    "en": "Six weddings"
+   },
+   "text": {
+    "ru": "1 февраля 1814 года в Крысове обвенчали шесть пар.",
+    "be": "1 лютага 1814 года ў Крысаве абвянчалі шэсць пар.",
+    "en": "On 1 February 1814 six couples were married at Krysava."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KRY-F-10",
+   "kind": "record",
+   "date": "26.04.1832",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1389, л. 196об",
+   "tag": {
+    "ru": "95 лет",
+    "be": "95 гадоў",
+    "en": "Aged 95"
+   },
+   "text": {
+    "ru": "Похоронена Елена Абрамович из застенка Абрамовичи, 95 лет, умершая «от старости»; в 1826 году умерла 97-летняя Настасья Щекевичувна (?).",
+    "be": "Пахавана Алена Абрамовіч з засценка Абрамовічы, 95 гадоў, якая памерла «ад старасці»; у 1826 годзе памерла 97-гадовая Настасся Шчакевічоўна (?).",
+    "en": "Helena Abramowiczowa of the Abramavičy hamlet was buried aged 95, dying “of old age”; in 1826 Nastazya Szczekiewiczówna (?) died at 97."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KRY-F-11",
+   "kind": "fact",
+   "date": "1797–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Лабачи (63), Климовичи (41), Юраны (39) и Майсаки (35).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Лабачы (63), Клімовічы (41), Юраны (39) і Майсакі (35).",
+    "en": "The most frequent surnames in the baptisms are Łabacz (63), Klimowicz (41), Juran (39) and Maysak (35)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KRY-F-12",
+   "kind": "fact",
+   "date": "1797–1834",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 977 крещений, 288 браков и 758 погребений; больше всего крещений — из Кукшевичей, Заболотья, Бережи и Павелкова.",
+    "be": "У індэксе 977 хрышчэнняў, 288 шлюбаў і 758 пахаванняў; найбольш хрышчэнняў — з Кукшэвічаў, Заболацця, Бярэжы і Павелкава.",
+    "en": "The index holds 977 baptisms, 288 marriages and 758 burials; most baptisms come from Kukševičy, Zabalaccie, Bieraža and Paviełkava."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "Метрическая тетрадь № 19 Крысовской Вознесенской церкви за 1797 г. (Минская протопопия), по-русски (шифр не установлен)",
+   "years": "1797",
+   "records": "крещения 22, браки 11, погребения 18",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Крысовской церкви за 1798 г. (шифр не установлен)",
+   "years": "1798",
+   "records": "крещения 39, браки 1, погребения 9",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Крысовской церкви за 1799 г. (шифр не установлен)",
+   "years": "1799",
+   "records": "крещения 14, браки 5, погребения 12",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Крысовской церкви за 1800 г. (шифр не установлен)",
+   "years": "1800",
+   "records": "крещения 30, браки 7, погребения 17",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Крысовской церкви за 1801 г. (шифр не установлен)",
+   "years": "1801",
+   "records": "крещения 20, браки 7, погребения 15",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1344",
+   "years": "1802–1811",
+   "records": "крещения 201, браки 83, погребения 169",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QSV4-P?i=368&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1295",
+   "years": "1812–1817",
+   "records": "крещения 160, браки 36, погребения 130",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-DW8V-T?i=760&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1359",
+   "years": "1818",
+   "records": "крещения 29",
+   "link": "https://www.familysearch.org/search/film/007766977?i=161&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1360",
+   "years": "1818",
+   "records": "погребения 22",
+   "link": "https://www.familysearch.org/search/film/007766977?i=297&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1362",
+   "years": "1819",
+   "records": "крещения 28",
+   "link": "https://www.familysearch.org/search/film/007766977?i=445&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 4",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1364",
+   "years": "1819",
+   "records": "погребения 24",
+   "link": "https://www.familysearch.org/search/film/007766977?i=748&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1365",
+   "years": "1820",
+   "records": "крещения 25",
+   "link": "https://www.familysearch.org/search/film/007766977?i=846&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1366",
+   "years": "1820",
+   "records": "погребения 17",
+   "link": "https://www.familysearch.org/search/film/007766977?i=1037&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1367",
+   "years": "1820",
+   "records": "браки 10",
+   "link": "https://www.familysearch.org/search/film/007767021?i=65&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1368",
+   "years": "1821",
+   "records": "погребения 19",
+   "link": "https://www.familysearch.org/search/film/007767021?i=187&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1370",
+   "years": "1821",
+   "records": "крещения 17",
+   "link": "https://www.familysearch.org/search/film/007767021?i=352&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1371",
+   "years": "1822",
+   "records": "браки 6",
+   "link": "https://www.familysearch.org/search/film/007767021?i=643&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1377",
+   "years": "1822",
+   "records": "крещения 19",
+   "link": "https://www.familysearch.org/search/film/007767021?i=982&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1379",
+   "years": "1822",
+   "records": "погребения 28",
+   "link": "https://www.familysearch.org/search/film/007767020?i=102&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1380",
+   "years": "1823",
+   "records": "крещения 21, браки 3, погребения 28",
+   "link": "https://www.familysearch.org/search/film/007767020?i=335&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1381",
+   "years": "1824",
+   "records": "крещения 28, браки 10, погребения 25",
+   "link": "https://www.familysearch.org/search/film/007767020?i=862&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1382",
+   "years": "1825",
+   "records": "крещения 33, браки 13, погребения 18",
+   "link": "https://www.familysearch.org/search/film/007767014?i=145&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1383",
+   "years": "1826",
+   "records": "крещения 28, браки 12, погребения 23",
+   "link": "https://www.familysearch.org/search/film/007767014?i=571&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "years": "1827",
+   "records": "крещения 30, браки 11, погребения 14",
+   "link": "https://www.familysearch.org/search/film/007767014?i=945&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1385",
+   "years": "1828",
+   "records": "крещения 34, браки 7, погребения 21",
+   "link": "https://www.familysearch.org/search/film/007767015?i=186&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386",
+   "years": "1829",
+   "records": "крещения 31, браки 5, погребения 18",
+   "link": "https://www.familysearch.org/search/film/007767015?i=552&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "крещения 34, браки 7, погребения 11",
+   "link": "https://www.familysearch.org/search/film/007767015?i=913&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "years": "1831",
+   "records": "крещения 37, браки 8, погребения 47",
+   "link": "https://www.familysearch.org/search/film/007767018?i=166&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1832",
+   "records": "крещения 35, браки 14, погребения 32",
+   "link": "https://www.familysearch.org/search/film/007767018?i=652&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1390",
+   "years": "1833",
+   "records": "крещения 26, браки 13, погребения 24",
+   "link": "https://www.familysearch.org/search/film/007767018?i=1089&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391",
+   "years": "1834",
+   "records": "крещения 36, браки 15, погребения 17",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSV9-7?i=188&lang=ru&groupId=4158550"
+  }
+ ],
  "alt": "Крысово Крысава Krysów Krysava Krysovo",
  "sheet": "1rJjQl_QdjHbX20AKoFrE678fphlT_5TdutiSgSB1ubA"
 }
