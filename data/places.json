@@ -648,5 +648,140 @@
   "icon": "img/minsk-vaskrasienskaja-icon.webp",
   "page": true,
   "alt": "Минск Мінск Mińsk Minsk Воскресенская Уваскрасенская Woskresenska Воскресение"
+ },
+ {
+  "id": "haradzisca-kasciol",
+  "name": {
+   "ru": "Городище (костёл)",
+   "be": "Гарадзішча (касцёл)",
+   "en": "Haradzišča (Catholic)"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.8316,
+  "lng": 27.3385,
+  "coverage": 1,
+  "years": "1809–1844",
+  "stats": {
+   "b": 7,
+   "m": 5,
+   "d": 8
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Городище Гарадзішча Horodyszcze Haradzišča костёл касцёл kościół",
+  "selective": true
+ },
+ {
+  "id": "kojdanava-kasciol",
+  "name": {
+   "ru": "Койданово (костёл)",
+   "be": "Койданава (касцёл)",
+   "en": "Kojdanava (Catholic)"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.6845,
+  "lng": 27.137,
+  "coverage": 1,
+  "years": "1851–1915",
+  "stats": {
+   "b": 67,
+   "m": 244,
+   "d": 205
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Койданово Койданава Kojdanów Kojdanava Дзержинск Дзяржынск костёл касцёл kościół",
+  "selective": true
+ },
+ {
+  "id": "minsk-katedra",
+  "name": {
+   "ru": "Минск, Кафедральный",
+   "be": "Мінск, Кафедральны",
+   "en": "Minsk, Cathedral"
+  },
+  "church": {
+   "ru": "Кафедральный, римско-католический",
+   "be": "Кафедральны, рыма-каталіцкі",
+   "en": "Cathedral, Roman Catholic"
+  },
+  "rite": "latin",
+  "lat": 53.9035,
+  "lng": 27.5554,
+  "coverage": 1,
+  "years": "1793–1893",
+  "stats": {
+   "b": 206,
+   "m": 29,
+   "d": 45
+  },
+  "icon": "img/minsk-katedra-icon.webp",
+  "page": true,
+  "alt": "Минск Мінск Mińsk Minsk кафедральный кафедральны katedra Мариинский костёл касцёл kościół",
+  "selective": true
+ },
+ {
+  "id": "minsk-kalvaryja",
+  "name": {
+   "ru": "Минск, Кальвария",
+   "be": "Мінск, Кальварыя",
+   "en": "Minsk, Kalvaryja"
+  },
+  "church": {
+   "ru": "Кальварийский, римско-католический",
+   "be": "Кальварыйскі, рыма-каталіцкі",
+   "en": "Kalvaryja Church, Roman Catholic"
+  },
+  "rite": "latin",
+  "lat": 53.9077,
+  "lng": 27.5085,
+  "coverage": 1,
+  "years": "1893",
+  "stats": {
+   "b": 8,
+   "m": 8,
+   "d": 5
+  },
+  "icon": "img/minsk-kalvaryja-icon.webp",
+  "page": true,
+  "alt": "Минск Мінск Mińsk Minsk Кальвария Кальварыя Kalwaria костёл касцёл kościół",
+  "selective": true
+ },
+ {
+  "id": "minsk-trojca",
+  "name": {
+   "ru": "Минск, костёл Троицы",
+   "be": "Мінск, касцёл Тройцы",
+   "en": "Minsk, Trinity Church"
+  },
+  "church": {
+   "ru": "Костёл Св. Троицы, римско-католический",
+   "be": "Касцёл Св. Тройцы, рыма-каталіцкі",
+   "en": "Holy Trinity, Roman Catholic"
+  },
+  "rite": "latin",
+  "lat": 53.911003,
+  "lng": 27.580067,
+  "coverage": 1,
+  "years": "1893",
+  "stats": {
+   "b": 11,
+   "m": 4,
+   "d": 4
+  },
+  "icon": "img/minsk-trojca-icon.webp",
+  "page": true,
+  "alt": "Минск Мінск Mińsk Minsk Троица Тройца Trójca костёл касцёл kościół Золотая Горка Рох Святого Роха Roch",
+  "selective": true
  }
 ]

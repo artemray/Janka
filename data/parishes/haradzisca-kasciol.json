@@ -1,0 +1,190 @@
+{
+ "id": "haradzisca-kasciol",
+ "name": {
+  "ru": "Городище (костёл)",
+  "be": "Гарадзішча (касцёл)",
+  "en": "Haradzišča (Catholic church)"
+ },
+ "church": {
+  "ru": "Римско-католический костёл · Минский уездный деканат",
+  "be": "Рыма-каталіцкі касцёл · Мінскі павятовы дэканат",
+  "en": "Roman Catholic church · Minsk district deanery"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход в Городище (Horodyszcze) Минского уездного деканата — не путать с Николаевской церковью того же села. Индекс — небольшие выборочные выписки из копий метрических книг 1809–1844 годов. В них крещения, браки 1838–1844 и погребения 1831–1840 годов.",
+  "be": "Рыма-каталіцкая парафія ў Гарадзішчы (Horodyszcze) Мінскага павятовага дэканата — не блытаць з Мікольскай царквой таго ж сяла. Індэкс — невялікія выбарачныя выпіскі з копій метрычных кніг 1809–1844 гадоў. У іх хрышчэнні, шлюбы 1838–1844 і пахаванні 1831–1840 гадоў.",
+  "en": "The Roman Catholic parish at Haradzišča (Horodyszcze), Minsk district deanery — not to be confused with the village's Church of St Nicholas. The index consists of a small set of extracts from copies of the registers for 1809–1844: baptisms, marriages of 1838–1844 and burials of 1831–1840."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/haradzisca-kasciol/kreshchenija.csv",
+  "braki": "data/parishes/haradzisca-kasciol/braki.csv",
+  "pogrebenija": "data/parishes/haradzisca-kasciol/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/haradzisca-kasciol-1809-1844-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/haradzisca-kasciol-1809-1844.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/haradzisca-kasciol/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/haradzisca-kasciol/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/haradzisca-kasciol/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "индекс выборочный: 20 выписок",
+  "be": "індэкс выбарачны: 20 выпісак",
+  "en": "selective index: 20 extracts"
+ },
+ "finds": [
+  {
+   "id": "HRK-F-01",
+   "kind": "fact",
+   "date": "1809–1844",
+   "source": "НИАБ, ф. 937, оп. 4, д. 80",
+   "tag": {
+    "ru": "Выборочные выписки",
+    "be": "Выбарачныя выпіскі",
+    "en": "Selected extracts"
+   },
+   "text": {
+    "ru": "Индекс костёла — 20 выписок из копий метрических книг Городецкого прихода: крещения, браки 1838–1844 и погребения 1831–1840.",
+    "be": "Індэкс касцёла — 20 выпісак з копій метрычных кніг Гарадзецкай парафіі: хрышчэнні, шлюбы 1838–1844 і пахаванні 1831–1840.",
+    "en": "The church index consists of 20 extracts from copies of the Haradzišča parish registers: baptisms, marriages of 1838–1844 and burials of 1831–1840."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRK-F-02",
+   "kind": "record",
+   "date": "17.05.1838",
+   "source": "НИАБ, ф. 937, оп. 4, д. 80, лл. 100–101",
+   "tag": {
+    "ru": "Шляхетская свадьба",
+    "be": "Шляхецкае вяселле",
+    "en": "A gentry wedding"
+   },
+   "text": {
+    "ru": "Героним Свенторжецкий из Чиков, 30 лет, обвенчался с 29-летней Винцентой Наборовской из Минска.",
+    "be": "Геранім Свентаржэцкі з Чыкаў, 30 гадоў, абвянчаўся з 29-гадовай Вінцэнтай Набароўскай з Мінска.",
+    "en": "Hieronim Świętorzecki of Čyki, 30, married Wincenta Naborowska of Minsk, 29."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRK-F-03",
+   "kind": "record",
+   "date": "23.10.1832",
+   "source": "НИАБ, ф. 937, оп. 4, д. 80, л. 128",
+   "tag": {
+    "ru": "Похоронен на новодворском кладбище",
+    "be": "Пахаваны на навадворскіх могілках",
+    "en": "Buried at Novy Dvor"
+   },
+   "text": {
+    "ru": "Александр Дроздовский из Нового Двора умер от горячки и похоронен на новодворском кладбище.",
+    "be": "Аляксандр Драздоўскі з Новага Двара памёр ад гарачкі і пахаваны на навадворскіх могілках.",
+    "en": "Aleksander Drozdowski of Novy Dvor died of fever and was buried in the Novy Dvor graveyard."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRK-F-04",
+   "kind": "record",
+   "date": "05.04.1835",
+   "source": "НИАБ, ф. 937, оп. 4, д. 80, л. 131",
+   "tag": {
+    "ru": "Земский судья",
+    "be": "Земскі суддзя",
+    "en": "The land judge"
+   },
+   "text": {
+    "ru": "Умер пан Фабиан Свенторжецкий из Чиков, 75 лет, земский судья Минского повета; остались вдова Вероника из Костровицких и сын Героним, женившийся в 1838 году.",
+    "be": "Памёр пан Фабіян Свентаржэцкі з Чыкаў, 75 гадоў, земскі суддзя Мінскага павета; засталіся ўдава Вераніка з Кастравіцкіх і сын Геранім, які ажаніўся ў 1838 годзе.",
+    "en": "Pan Fabian Świętorzecki of Čyki, 75, land judge of Minsk district, died, leaving his widow Weronika née Kostrowicka and his son Hieronim, who married in 1838."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRK-F-05",
+   "kind": "fact",
+   "date": "1831–1844",
+   "source": "НИАБ, ф. 937, оп. 4, д. 80",
+   "tag": {
+    "ru": "Малиновские",
+    "be": "Маліноўскія",
+    "en": "The Malinowskis"
+   },
+   "text": {
+    "ru": "Половина выписок касается одной семьи Малиновских из Зезюлевки, Витовки и Цимошек — видимо, их и искали.",
+    "be": "Палова выпісак датычыць адной сям'і Маліноўскіх з Зязюлеўкі, Вітаўкі і Цімошак — відаць, іх і шукалі.",
+    "en": "Half of the extracts concern one family, the Malinowskis of Zieziulówka, Vitaŭka and Cimoški — apparently the family that was being traced."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HRK-F-06",
+   "kind": "record",
+   "date": "1809",
+   "source": "НИАБ, ф. 937, оп. 4, д. 80, л. 5",
+   "tag": {
+    "ru": "Шляхетская семья Жидовичей",
+    "be": "Шляхецкая сям'я Жыдовічаў",
+    "en": "The gentry Żydowicz family"
+   },
+   "text": {
+    "ru": "Самая ранняя выписка — крещение Порфирия, сына пана Яна и Виктории Жидовичей, в 1809 году.",
+    "be": "Самая ранняя выпіска — хрышчэнне Парфірыя, сына пана Яна і Вікторыі Жыдовічаў, у 1809 годзе.",
+    "en": "The earliest extract is the 1809 baptism of Porfiry, son of Jan and Wiktoria Żydowicz."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 937, оп. 4, д. 80",
+   "years": "1809–1844",
+   "records": "крещения 7, браки 5, погребения 8",
+   "link": ""
+  }
+ ],
+ "alt": "Городище Гарадзішча Horodyszcze Haradzišča костёл касцёл kościół",
+ "sheet": "1fiW1AB0As5XswTiwBb-39r1q7TFRjLCbTyDZEMwnRIM"
+}

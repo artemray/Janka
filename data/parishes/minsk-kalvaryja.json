@@ -1,0 +1,191 @@
+{
+ "id": "minsk-kalvaryja",
+ "name": {
+  "ru": "Минск, Кальварийский костёл",
+  "be": "Мінск, Кальварыйскі касцёл",
+  "en": "Minsk, Kalvaryja Church"
+ },
+ "church": {
+  "ru": "Кальварийский костёл, римско-католический · Минск",
+  "be": "Кальварыйскі касцёл, рыма-каталіцкі · Мінск",
+  "en": "Kalvaryja Church, Roman Catholic · Minsk"
+ },
+ "rite": "latin",
+ "panorama": "img/minsk-kalvaryja-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход костёла на Кальварии — предместье и кладбище Минска. В индексе — выборочные выписки из русской метрической книги 1893 года. Приход объединял шляхетские застенки и деревни к западу от города: Толкачевщизну, Станишевщизну, Перхурово, Сажелки, Озерцы.",
+  "be": "Рыма-каталіцкая парафія касцёла на Кальварыі — прадмесці і могілках Мінска. У індэксе — выбарачныя выпіскі з рускай метрычнай кнігі 1893 года. Парафія аб'ядноўвала шляхецкія засценкі і вёскі на захад ад горада: Талкачоўшчызну, Станішэўшчызну, Перхурава, Сажалкі, Азярцы.",
+  "en": "The Roman Catholic parish of the church at Kalvaryja, a suburb and cemetery of Minsk. The index holds selected extracts from the Russian-language register of 1893. The parish brought together gentry hamlets and villages west of the city: Talkačoŭščyzna, Stanišeŭščyzna, Pierchurava, Sažalki and Aziarcy."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/minsk-kalvaryja/kreshchenija.csv",
+  "braki": "data/parishes/minsk-kalvaryja/braki.csv",
+  "pogrebenija": "data/parishes/minsk-kalvaryja/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/minsk-kalvaryja-1893-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/minsk-kalvaryja-1893.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/minsk-kalvaryja/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/minsk-kalvaryja/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/minsk-kalvaryja/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "только 1893 год, выборочно",
+  "be": "толькі 1893 год, выбарачна",
+  "en": "1893 only, selective"
+ },
+ "finds": [
+  {
+   "id": "MKL-F-01",
+   "kind": "fact",
+   "date": "1893",
+   "source": "ф. 957, оп. 1, д. 11, лл. 282, 328об, 334, 341",
+   "tag": {
+    "ru": "Год Иозефы Брилевской",
+    "be": "Год Юзэфы Брылеўскай",
+    "en": "Józefa Brylewska's year"
+   },
+   "text": {
+    "ru": "За один 1893 год Иозефа из Пиотровских Брилевская из Станишевщизны похоронила пятилетнюю дочь и мужа, родила сына и снова вышла замуж.",
+    "be": "За адзін 1893 год Юзэфа з Пятроўскіх Брылеўская са Станішэўшчызны пахавала пяцігадовую дачку і мужа, нарадзіла сына і зноў выйшла замуж.",
+    "en": "In the single year 1893 Józefa née Piotrowska Brylewska of Stanišeŭščyzna buried her five-year-old daughter and her husband, gave birth to a son and remarried."
+   },
+   "long": {
+    "ru": "4 января 1893 года умерла пятилетняя Антонина, дочь дворян Станислава и Иозефы из Пиотровских Брилевских. 17 апреля умер Иосиф Брылевский, 40 лет, оставив жену Иозефу из Пиотровских, сына Петра и дочь Марию; обоих похоронили на Волчкевичском кладбище. 1 мая крещён сын Казимир — в его записи отец назван Станиславом. 10 октября вдова, 29 лет, вышла за 27-летнего мещанина Матвея Дутковского; свидетелями были Пётр Брилевский и Иосиф Пиотровский. В записях отец детей назван то Станиславом, то Иосифом — по выпискам неясно, ошибка это или речь о двух людях.",
+    "be": "4 студзеня 1893 года памерла пяцігадовая Антаніна, дачка дваран Станіслава і Юзэфы з Пятроўскіх Брылеўскіх. 17 красавіка памёр Юзаф Брылеўскі, 40 гадоў, пакінуўшы жонку Юзэфу з Пятроўскіх, сына Пятра і дачку Марыю; абодвух пахавалі на Воўчкавіцкіх могілках. 1 мая ахрышчаны сын Казімір — у яго запісе бацька названы Станіславам. 10 кастрычніка ўдава, 29 гадоў, выйшла за 27-гадовага мешчаніна Мацвея Дуткоўскага; сведкамі былі Пётр Брылеўскі і Юзаф Пятроўскі. У запісах бацька дзяцей названы то Станіславам, то Юзафам — па выпісках незразумела, памылка гэта ці гаворка пра двух людзей.",
+    "en": "On 4 January 1893 five-year-old Antonina, daughter of the nobles Stanisław and Józefa née Piotrowska Brylewski, died. On 17 April Józef Brylewski died aged 40, leaving his wife Józefa née Piotrowska, a son Piotr and a daughter Maria; both were buried in the Voŭčkavičy cemetery. On 1 May a son, Kazimierz, was baptised — his record names the father as Stanisław. On 10 October the widow, aged 29, married Mateusz Dutkowski, a 27-year-old townsman; the witnesses were Piotr Brylewski and Józef Piotrowski. The records name the children's father sometimes as Stanisław and sometimes as Józef — the extracts do not show whether this is an error or two different men."
+   }
+  },
+  {
+   "id": "MKL-F-02",
+   "kind": "record",
+   "date": "31.01.1893",
+   "source": "ф. 957, оп. 1, д. 11, лл. 315об–316",
+   "tag": {
+    "ru": "Двойная свадьба",
+    "be": "Двайное вяселле",
+    "en": "A double wedding"
+   },
+   "text": {
+    "ru": "В один день обвенчались две пары: дворянин Иван Миттер с Антониной Бабицкой и её брат Франц Бабицкий с сестрой жениха Адольфиной Миттер.",
+    "be": "У адзін дзень абвянчаліся дзве пары: дваранін Іван Мітэр з Антанінай Бабіцкай і яе брат Франц Бабіцкі з сястрой жаніха Адольфінай Мітэр.",
+    "en": "Two couples were married on the same day: the nobleman Jan Mitter and Antonina Babicka, and her brother Franciszek Babicki and the groom's sister Adolfina Mitter."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKL-F-03",
+   "kind": "record",
+   "date": "25.07.1893",
+   "source": "ф. 957, оп. 1, д. 11, л. 325об",
+   "tag": {
+    "ru": "Крестьянин и дворянка",
+    "be": "Селянін і дваранка",
+    "en": "A peasant and a noblewoman"
+   },
+   "text": {
+    "ru": "Крестьянин-вдовец Сымон Бельский, 45 лет, из Погулянки Игуменского прихода, женился на дворянке Анеле Нициевской, 38 лет.",
+    "be": "Селянін-удавец Сымон Бельскі, 45 гадоў, з Пагулянкі Ігуменскай парафіі, ажаніўся з дваранкай Анэляй Ніцыеўскай, 38 гадоў.",
+    "en": "Szymon Bielski, a 45-year-old widowed peasant from Pahulanka in Ihumien parish, married Aniela Niciejewska, a 38-year-old noblewoman."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKL-F-04",
+   "kind": "fact",
+   "date": "1893",
+   "source": "ф. 957, оп. 1, д. 11, лл. 317, 324об",
+   "tag": {
+    "ru": "Поздние браки",
+    "be": "Познія шлюбы",
+    "en": "Late marriages"
+   },
+   "text": {
+    "ru": "Пятидесятилетние вдовцы женились снова: дворянин Михаил Черепович — на 35-летней Эмилии Дутковской, мещанин Викентий Трусевич — на 45-летней вдове Елисавете Бычковской из Нициевских.",
+    "be": "Пяцідзесяцігадовыя ўдаўцы ажаніліся зноў: дваранін Міхаіл Чарэповіч — з 35-гадовай Эміліяй Дуткоўскай, мешчанін Вінцэнт Трусевіч — з 45-гадовай удавой Альжбетай Бычкоўскай з Ніцыеўскіх.",
+    "en": "Two widowers of fifty married again: the nobleman Michał Czerepowicz took Emilia Dutkowska, 35, and the townsman Wincenty Trusiewicz the widow Elżbieta Byczkowska née Niciejewska, 45."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKL-F-05",
+   "kind": "fact",
+   "date": "1893",
+   "source": "ф. 957, оп. 1, д. 11, лл. 331–350об",
+   "tag": {
+    "ru": "Волчкевичское кладбище",
+    "be": "Воўчкавіцкія могілкі",
+    "en": "The Voŭčkavičy cemetery"
+   },
+   "text": {
+    "ru": "Трое из пяти умерших 1893 года похоронены не на Кальварии, а на Волчкевичском кладбище.",
+    "be": "Трое з пяці памерлых 1893 года пахаваныя не на Кальварыі, а на Воўчкавіцкіх могілках.",
+    "en": "Three of the five people who died in 1893 were buried not at Kalvaryja but in the Voŭčkavičy cemetery."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKL-F-06",
+   "kind": "fact",
+   "date": "1893",
+   "source": "ф. 957, оп. 1, д. 11, лл. 260–350об",
+   "tag": {
+    "ru": "Что в индексе",
+    "be": "Што ў індэксе",
+    "en": "What the index holds"
+   },
+   "text": {
+    "ru": "Индекс — выборочные выписки из книги 1893 года: 8 крещений, 8 браков и 5 погребений; прихожане — из Толкачевщизны, Станишевщизны, Перхурова, Сажелок, Озерцов и других деревень под Минском.",
+    "be": "Індэкс — выбарачныя выпіскі з кнігі 1893 года: 8 хрышчэнняў, 8 шлюбаў і 5 пахаванняў; парафіяне — з Талкачоўшчызны, Станішэўшчызны, Перхурава, Сажалак, Азярцоў і іншых вёсак пад Мінскам.",
+    "en": "The index consists of selected extracts from the 1893 register: 8 baptisms, 8 marriages and 5 burials; parishioners came from Talkačoŭščyzna, Stanišeŭščyzna, Pierchurava, Sažalki, Aziarcy and other villages near Minsk."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "ф. 957, оп. 1, д. 11 (архив в выписке не указан)",
+   "years": "1893",
+   "records": "крещения 8, браки 8, погребения 5",
+   "link": ""
+  }
+ ],
+ "alt": "Минск Мінск Mińsk Minsk Кальвария Кальварыя Kalwaria костёл касцёл kościół",
+ "sheet": "1hn2YatSLW-QpfuX8ET8iU8Ps9Sh6CfXIFcZXUXHRMVI"
+}

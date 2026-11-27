@@ -1,0 +1,352 @@
+{
+ "id": "kojdanava-kasciol",
+ "name": {
+  "ru": "Койданово (костёл)",
+  "be": "Койданава (касцёл)",
+  "en": "Kojdanava (Catholic church)"
+ },
+ "church": {
+  "ru": "Римско-католический костёл · Минский уезд",
+  "be": "Рыма-каталіцкі касцёл · Мінскі павет",
+  "en": "Roman Catholic church · Minsk district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход в местечке Койданово (ныне Дзержинск) — не путать с Покровской церковью того же местечка. Записи ведутся по-русски. Индекс выборочный: браки 1851–1890 годов, часть крещений 1884–1901 годов и погребения 1891–1915 годов из выписок по отдельным семьям. В приход входили местечко, окрестные застенки и фольварки; часть детей крестили в филиальном костёле в Вязыни.",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Койданава (цяпер Дзяржынск) — не блытаць з Пакроўскай царквой таго ж мястэчка. Запісы вядуцца па-руску. Індэкс выбарачны: шлюбы 1851–1890 гадоў, частка хрышчэнняў 1884–1901 гадоў і пахаванні 1891–1915 гадоў з выпісак па асобных сем'ях. У парафію ўваходзілі мястэчка, навакольныя засценкі і фальваркі; частку дзяцей хрысцілі ў філіяльным касцёле ў Вязыні.",
+  "en": "The Roman Catholic parish in the town of Kojdanava (now Dziaržynsk) — not to be confused with the town's Church of the Protection of the Theotokos. The records are in Russian. The index is selective: marriages of 1851–1890, some baptisms of 1884–1901 and burials of 1891–1915, taken from extracts for particular families. The parish covered the town and the surrounding hamlets and farms; some children were baptised at the filial church in Viazyń."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/kojdanava-kasciol/kreshchenija.csv",
+  "braki": "data/parishes/kojdanava-kasciol/braki.csv",
+  "pogrebenija": "data/parishes/kojdanava-kasciol/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/kojdanava-kasciol-1851-1915-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/kojdanava-kasciol-1851-1915.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/kojdanava-kasciol/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/kojdanava-kasciol/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/kojdanava-kasciol/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "индекс выборочный, не сплошной: браки 1851–1890, крещения 1884–1901, погребения 1891–1915",
+  "be": "індэкс выбарачны, не суцэльны: шлюбы 1851–1890, хрышчэнні 1884–1901, пахаванні 1891–1915",
+  "en": "selective, not complete: marriages 1851–1890, baptisms 1884–1901, burials 1891–1915"
+ },
+ "finds": [
+  {
+   "id": "KJK-F-01",
+   "kind": "fact",
+   "date": "1915",
+   "source": "НИАБ, ф. 937, оп. 8, д. 21",
+   "tag": {
+    "ru": "Беженцы 1915 года",
+    "be": "Бежанцы 1915 года",
+    "en": "The refugees of 1915"
+   },
+   "text": {
+    "ru": "В книге 1915 года появился отдельный раздел «не местные»: 47 погребений людей, проходивших через Койданово в беженстве, — от младенцев до 94-летней Агнешки Фильтер.",
+    "be": "У кнізе 1915 года з'явіўся асобны раздзел «не мясцовыя»: 47 пахаванняў людзей, што праходзілі праз Койданава ў бежанстве, — ад немаўлят да 94-гадовай Агнешкі Фільтэр.",
+    "en": "The 1915 register has a separate section of “non-locals”: 47 burials of people passing through Kojdanava as refugees — from infants to 94-year-old Agnieszka Filter."
+   },
+   "long": {
+    "ru": "Летом и осенью 1915 года, когда фронт Первой мировой войны подошёл к западным губерниям, через Койданово по дорогам на восток шли тысячи беженцев. Ксёндз записывал их смерти отдельно, под заголовком «не местные». Умирали от тифа и брюшного тифа, холеры, воспаления лёгких, коклюша; несколько человек скончались «в пути, близ Койданова» и «в лесу около Койданова». Семья Пореда из Адасевщины потеряла троих детей от коклюша, братья Соболевские умерли от тифа. Одна из записей отмечает девочку «Люблинской волости». За 1915 год костёл похоронил 56 человек — в несколько раз больше обычного.",
+    "be": "Летам і восенню 1915 года, калі фронт Першай сусветнай вайны падышоў да заходніх губерняў, праз Койданава па дарогах на ўсход ішлі тысячы бежанцаў. Ксёндз запісваў іх смерці асобна, пад загалоўкам «не мясцовыя». Паміралі ад тыфу і брушнога тыфу, халеры, запалення лёгкіх, коклюшу; некалькі чалавек памерлі «ў дарозе, каля Койданава» і «ў лесе каля Койданава». Сям'я Пярэда з Адасеўшчыны страціла траіх дзяцей ад коклюшу, браты Сабалеўскія памерлі ад тыфу. Адзін з запісаў адзначае дзяўчынку «Люблінскай воласці». За 1915 год касцёл пахаваў 56 чалавек — у некалькі разоў больш, чым звычайна.",
+    "en": "In the summer and autumn of 1915, as the First World War front approached the western provinces, thousands of refugees passed through Kojdanava on their way east. The priest recorded their deaths separately, under the heading “non-locals”. They died of typhus and typhoid, cholera, pneumonia and whooping cough; several died “on the road near Kojdanava” and “in the forest near Kojdanava”. The Poreda family of Adasieŭščyna lost three children to whooping cough, and the Sobolewski brothers died of typhus. One entry notes a girl “of Lublin volost”. In 1915 the church buried 56 people — several times the usual number."
+   }
+  },
+  {
+   "id": "KJK-F-02",
+   "kind": "record",
+   "date": "1915",
+   "source": "НИАБ, ф. 937, оп. 8, д. 21, №№ 208–213",
+   "tag": {
+    "ru": "Шестеро Шабловских",
+    "be": "Шасцёра Шаблоўскіх",
+    "en": "Six of the Szabłowski family"
+   },
+   "text": {
+    "ru": "Одной записью внесены шестеро Шабловских — мать Камиля, 57 лет, и пятеро детей от 23 до 10 лет: все умерли «от ран, нанесённых убийцами в Холме».",
+    "be": "Адным запісам унесены шасцёра Шаблоўскіх — маці Каміля, 57 гадоў, і пяцёра дзяцей ад 23 да 10 гадоў: усе памерлі «ад ран, нанесеных забойцамі ў Холме».",
+    "en": "Six members of the Szabłowski family are entered together — the mother Kamila, 57, and five children aged 23 to 10: all died “of wounds inflicted by murderers in Chołm”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KJK-F-03",
+   "kind": "record",
+   "date": "1915",
+   "source": "НИАБ, ф. 937, оп. 8, д. 21",
+   "tag": {
+    "ru": "Умер в санитарном поезде",
+    "be": "Памёр у санітарным цягніку",
+    "en": "Died on a hospital train"
+   },
+   "text": {
+    "ru": "Станислав Хомко, 28 лет, умер «в вагоне санитарного поезда» от ран, полученных на войне.",
+    "be": "Станіслаў Хомка, 28 гадоў, памёр «у вагоне санітарнага цягніка» ад ран, атрыманых на вайне.",
+    "en": "Stanisław Chomko, 28, died “in a carriage of a hospital train” of wounds received in the war."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KJK-F-04",
+   "kind": "record",
+   "date": "1915",
+   "source": "НИАБ, ф. 937, оп. 8, д. 21",
+   "tag": {
+    "ru": "Убита землёй",
+    "be": "Забітая зямлёй",
+    "en": "Killed by a fall of earth"
+   },
+   "text": {
+    "ru": "Виктория Кун из имения Новосады, 17 лет, погибла от несчастного случая — «убита землёй».",
+    "be": "Вікторыя Кун з маёнтка Навасады, 17 гадоў, загінула ад няшчаснага выпадку — «забітая зямлёй».",
+    "en": "Wiktoria Kun of the Navasady estate, 17, died in an accident — “killed by earth”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KJK-F-05",
+   "kind": "record",
+   "date": "1915",
+   "source": "НИАБ, ф. 937, оп. 8, д. 21",
+   "tag": {
+    "ru": "Ушиб лошадью",
+    "be": "Удар канём",
+    "en": "Kicked by a horse"
+   },
+   "text": {
+    "ru": "Теофиль Чарторийский из Карук, 63 лет, умер «от ушиба лошадью в ребро».",
+    "be": "Тэафіль Чартарыйскі з Карук, 63 гадоў, памёр «ад удару канём у рабро».",
+    "en": "Teofil Czartoryski of Karuki, 63, died “from a horse's kick in the ribs”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KJK-F-06",
+   "kind": "record",
+   "date": "01.07.1851",
+   "source": "НИАБ, ф. 1781, оп. 44, д. 1, л. 4",
+   "tag": {
+    "ru": "Жених 65 лет",
+    "be": "Жаніх 65 гадоў",
+    "en": "A groom of 65"
+   },
+   "text": {
+    "ru": "Вдовец Франц Шатило, 65 лет, хлебопашец из застенка Плоская, обвенчался с 30-летней вдовой-дворянкой Антониной Карпович.",
+    "be": "Удавец Франц Шатыла, 65 гадоў, хлебароб з засценка Плоская, абвянчаўся з 30-гадовай удавой-дваранкай Антанінай Карповіч.",
+    "en": "The widower Franciszek Szatiło, 65, a farmer from the Płoskaja hamlet, married the 30-year-old noble widow Antonina Karpowicz."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KJK-F-07",
+   "kind": "fact",
+   "date": "1851–1890",
+   "source": "НИАБ, ф. 1781, оп. 44, д. 1–2",
+   "tag": {
+    "ru": "Шляхта и мещане",
+    "be": "Шляхта і мяшчане",
+    "en": "Gentry and townspeople"
+   },
+   "text": {
+    "ru": "Среди женихов, у которых записано сословие, больше всего мещан (59), дворян (47) и крестьян (42); есть хлебопашцы и однодворцы — католическая мелкая шляхта Койдановщины.",
+    "be": "Сярод жаніхоў, у якіх запісана саслоўе, найбольш мяшчан (59), дваран (47) і сялян (42); ёсць хлебаробы і аднадворцы — каталіцкая дробная шляхта Койданаўшчыны.",
+    "en": "Among grooms whose estate is recorded, townspeople (59), nobles (47) and peasants (42) predominate, with farmers and “odnodvortsy” — the Catholic petty gentry of the Kojdanava area."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KJK-F-08",
+   "kind": "record",
+   "date": "1884",
+   "source": "НИАБ, ф. 1781, оп. 44, д. 3",
+   "tag": {
+    "ru": "Вязынский филиальный костёл",
+    "be": "Вязынскі філіяльны касцёл",
+    "en": "The Viazyń filial church"
+   },
+   "text": {
+    "ru": "Часть детей прихода крестили в Вязынском филиальном костёле — например, Ивана Кашинского и Иосифа Чарногурского в 1884 году.",
+    "be": "Частку дзяцей парафіі хрысцілі ў Вязынскім філіяльным касцёле — напрыклад, Івана Кашынскага і Іосіфа Чарнагурскага ў 1884 годзе.",
+    "en": "Some of the parish's children were baptised in the filial church at Viazyń — for example Ivan Kaszynski and Józef Czarnogurski in 1884."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KJK-F-09",
+   "kind": "record",
+   "date": "1884",
+   "source": "НИАБ, ф. 1781, оп. 44, д. 3",
+   "tag": {
+    "ru": "Пометка через 28 лет",
+    "be": "Паметка праз 28 гадоў",
+    "en": "A note 28 years later"
+   },
+   "text": {
+    "ru": "В записи о крещении Казимира Лукашевича (1884) позже приписано, что 13 мая 1912 года он венчался в Минском кафедральном костёле со Станиславой Урбутис.",
+    "be": "У запісе пра хрышчэнне Казіміра Лукашэвіча (1884) пазней дапісана, што 13 мая 1912 года ён вянчаўся ў Мінскім кафедральным касцёле са Станіславай Урбуціс.",
+    "en": "The baptism entry of Kazimierz Łukaszewicz (1884) carries a later note that on 13 May 1912 he married Stanisława Urbutis in Minsk Cathedral."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KJK-F-10",
+   "kind": "record",
+   "date": "1887",
+   "source": "НИАБ, ф. 183, оп. 2, д. 23824, л. 77",
+   "tag": {
+    "ru": "Метрика в судебном деле",
+    "be": "Метрыка ў судовай справе",
+    "en": "A baptism record in a court file"
+   },
+   "text": {
+    "ru": "Запись о крещении Сабины Милашевской (1887) сохранилась как выписка в судебном деле Минского окружного суда 1912 года.",
+    "be": "Запіс пра хрышчэнне Сабіны Мілашэўскай (1887) захаваўся як выпіска ў судовай справе Мінскага акруговага суда 1912 года.",
+    "en": "The baptism record of Sabina Miłaszewska (1887) survives as an extract in a 1912 file of the Minsk District Court."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KJK-F-11",
+   "kind": "fact",
+   "date": "1891–1915",
+   "source": "НИАБ, ф. 937, оп. 8, д. 21",
+   "tag": {
+    "ru": "Долгожители",
+    "be": "Даўгажыхары",
+    "en": "Long lives"
+   },
+   "text": {
+    "ru": "Среди погребённых — Анна Милашевская (90), Серафина Бируля (90), Фелициан Пиотровский (90) и Иосиф Карпович из Шатановщины (95).",
+    "be": "Сярод пахаваных — Ганна Мілашэўская (90), Серафіна Біруля (90), Феліцыян Піатроўскі (90) і Іосіф Карповіч з Шатанаўшчыны (95).",
+    "en": "Those buried include Anna Miłaszewska (90), Serafina Birula (90), Felicjan Piotrowski (90) and Józef Karpowicz of Šatanaŭščyna (95)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KJK-F-12",
+   "kind": "fact",
+   "date": "1851–1915",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Что в индексе",
+    "be": "Што ў індэксе",
+    "en": "What the index contains"
+   },
+   "text": {
+    "ru": "Индекс выборочный: 67 крещений (1884–1889 и 1901), 244 брака (1851–1890) и 205 погребений (1891–1915) из выписок по нужным семьям.",
+    "be": "Індэкс выбарачны: 67 хрышчэнняў (1884–1889 і 1901), 244 шлюбы (1851–1890) і 205 пахаванняў (1891–1915) з выпісак па патрэбных сем'ях.",
+    "en": "The index is selective: 67 baptisms (1884–1889 and 1901), 244 marriages (1851–1890) and 205 burials (1891–1915), taken from extracts for particular families."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 1781, оп. 44, д. 1",
+   "years": "1851–1890",
+   "records": "браки 207",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 1781, оп. 44, д. 2",
+   "years": "1870–1876",
+   "records": "браки 37",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 1781, оп. 44, д. 3",
+   "years": "1884–1886",
+   "records": "крещения 14",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 1781, оп. 44, д. 4",
+   "years": "1886–1889",
+   "records": "крещения 35",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 183, оп. 2, д. 23824",
+   "years": "1887",
+   "records": "крещения 1",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 937, оп. 8, д. 21",
+   "years": "1891–1915",
+   "records": "погребения 195",
+   "link": ""
+  },
+  {
+   "code": "ЦГИА СПб, ф. 2292, оп. 1, д. 38",
+   "years": "1901",
+   "records": "крещения 17, погребения 10",
+   "link": ""
+  }
+ ],
+ "alt": "Койданово Койданава Kojdanów Kojdanava Дзержинск Дзяржынск костёл касцёл kościół",
+ "sheet": "1K1KFgEOWWCjouSlvnLjcxA2UEaGUXzYQ2-aEqUARDOk"
+}

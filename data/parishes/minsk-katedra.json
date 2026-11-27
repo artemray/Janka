@@ -1,0 +1,425 @@
+{
+ "id": "minsk-katedra",
+ "name": {
+  "ru": "Минский кафедральный костёл",
+  "be": "Мінскі кафедральны касцёл",
+  "en": "Minsk Catholic Cathedral"
+ },
+ "church": {
+  "ru": "Кафедральный костёл Девы Марии, римско-католический · Минск",
+  "be": "Кафедральны касцёл Дзевы Марыі, рыма-каталіцкі · Мінск",
+  "en": "Cathedral of the Virgin Mary, Roman Catholic · Minsk"
+ },
+ "rite": "latin",
+ "panorama": "img/minsk-katedra-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход кафедрального костёла в Минске; в книге 1893 года он назван Мариинским. В индексе — выборочные выписки из книг 1793–1801, 1810–1814, 1838–1844 и 1893 годов. Кроме самого города с его улицами, в приход входили предместья и околицы: Недвежин, Ляховка, Переспа, Подгрушево, Кальвария и Голубовка.",
+  "be": "Рыма-каталіцкая парафія кафедральнага касцёла ў Мінску; у кнізе 1893 года ён названы Марыінскім. У індэксе — выбарачныя выпіскі з кніг 1793–1801, 1810–1814, 1838–1844 і 1893 гадоў. Акрамя самога горада з яго вуліцамі, у парафію ўваходзілі прадмесці і ваколіцы: Нядзвежын, Ляхаўка, Пераспа, Падгрушава, Кальварыя і Галубоўка.",
+  "en": "The Roman Catholic parish of the cathedral in Minsk, called the Mariinsky church in the 1893 register. The index consists of selected extracts from the registers of 1793–1801, 1810–1814, 1838–1844 and 1893. Besides the town itself and its streets, the parish covered suburbs and nearby settlements: Niadzviežyn, Lachaŭka, Pieraspa, Padgrušava, Kalvaryja and Haluboŭka."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/minsk-katedra/kreshchenija.csv",
+  "braki": "data/parishes/minsk-katedra/braki.csv",
+  "pogrebenija": "data/parishes/minsk-katedra/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/minsk-katedra-1793-1893-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/minsk-katedra-1793-1893.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/minsk-katedra/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/minsk-katedra/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/minsk-katedra/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "индекс выборочный, годы с пропусками",
+  "be": "індэкс выбарачны, гады з прапускамі",
+  "en": "selective index, years with gaps"
+ },
+ "finds": [
+  {
+   "id": "MKF-F-01",
+   "kind": "record",
+   "date": "11.11.1793",
+   "source": "ф. 74, оп. 1, д. 6, л. 89",
+   "tag": {
+    "ru": "Невеста из иудеев",
+    "be": "Нявеста з іудзеяў",
+    "en": "A bride of Jewish birth"
+   },
+   "text": {
+    "ru": "Юзеф Адамович обвенчался с Терезой Новицкой, которая, как отмечено в книге, была «ex Judaismo» — крещёной еврейкой.",
+    "be": "Юзаф Адамовіч абвянчаўся з Тэрэзай Навіцкай, якая, як адзначана ў кнізе, была «ex Judaismo» — хрышчонай яўрэйкай.",
+    "en": "Józef Adamowicz married Teresa Nowicka, who is noted in the register as “ex Judaismo” — a baptised Jew."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKF-F-02",
+   "kind": "record",
+   "date": "11.09.1810",
+   "source": "ф. 74, оп. 1, д. 16, л. 12",
+   "tag": {
+    "ru": "Мальчик по имени Наполеон",
+    "be": "Хлопчык на імя Напалеон",
+    "en": "A boy named Napoleon"
+   },
+   "text": {
+    "ru": "Сын Фелициана и Марианны из Шимоновских Дановских из Ольшева крещён тремя именами — Урбан Антоний Наполеон, за два года до прихода французов в Минск.",
+    "be": "Сын Феліцыяна і Марыяны з Шымоноўскіх Даноўскіх з Ольшава ахрышчаны трыма імёнамі — Урбан Антоні Напалеон, за два гады да прыходу французаў у Мінск.",
+    "en": "The son of Felicjan and Marianna née Szymonowska Danowski of Olšava was baptised with three names — Urban Antoni Napoleon — two years before the French reached Minsk."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKF-F-03",
+   "kind": "fact",
+   "date": "1811–1814",
+   "source": "ф. 74, оп. 1, д. 16",
+   "tag": {
+    "ru": "Фелицианы",
+    "be": "Феліцыяны",
+    "en": "The Felicjans"
+   },
+   "text": {
+    "ru": "С сентября 1811 по апрель 1814 года 14 детей из 104 выписанных крещений получили имя Фелициан или Фелицианна; в книге 1793–1801 годов таких только трое. Причину книга не объясняет.",
+    "be": "З верасня 1811 па красавік 1814 года 14 дзяцей са 104 выпісаных хрышчэнняў атрымалі імя Феліцыян або Феліцыяна; у кнізе 1793–1801 гадоў такіх толькі трое. Прычыны кніга не тлумачыць.",
+    "en": "From September 1811 to April 1814, 14 of the 104 extracted baptisms gave the child the name Felicjan or Felicjanna; the 1793–1801 register has only three. The register gives no reason."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKF-F-04",
+   "kind": "fact",
+   "date": "1794–1801",
+   "source": "ф. 74, оп. 1, д. 6, лл. 25об–87об, 90об",
+   "tag": {
+    "ru": "Гржибовские с Переспы",
+    "be": "Гржыбоўскія з Пераспы",
+    "en": "The Grzybowskis of Perespa"
+   },
+   "text": {
+    "ru": "Константин Гржибовский женился на Агате Верыге в феврале 1794 года; в книге видно, как у них рождаются Анджей, двойня Урсула и Агата (1797), Матеуш (1799) и последний ребёнок в декабре 1801 года.",
+    "be": "Канстанцін Гржыбоўскі ажаніўся з Агатай Верыгай у лютым 1794 года; у кнізе відаць, як у іх нараджаюцца Анджэй, двайняты Уршуля і Агата (1797), Матэвуш (1799) і апошняе дзіця ў снежні 1801 года.",
+    "en": "Konstanty Grzybowski married Agata Weryha in February 1794; the register follows the births of Andrzej, the twins Urszula and Agata (1797), Mateusz (1799) and a last child in December 1801."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKF-F-05",
+   "kind": "fact",
+   "date": "1798–1838",
+   "source": "ф. 74, оп. 1, д. 6, л. 65об; ф. 74, оп. 1, д. 16, л. 5об; ф. 74, оп. 1, д. 35, лл. 5–7",
+   "tag": {
+    "ru": "Сорок лет одной семьи",
+    "be": "Сорак гадоў адной сям'і",
+    "en": "Forty years of one family"
+   },
+   "text": {
+    "ru": "Антоний Бобрович и Катажина из Петрашкевичей крестили дочь Анну в 1798 году и сына Францишка в 1810-м, а в 1838 году умерли почти одновременно — он в 80 лет, она в 70; оба похоронены на Кальварии.",
+    "be": "Антоні Бобровіч і Кацярына з Пятрашкевічаў хрысцілі дачку Ганну ў 1798 годзе і сына Францішка ў 1810-м, а ў 1838 годзе памерлі амаль адначасова — ён у 80 гадоў, яна ў 70; абодва пахаваныя на Кальварыі.",
+    "en": "Antoni Bobrowicz and Katarzyna née Pietraszkiewicz baptised their daughter Anna in 1798 and their son Franciszek in 1810; in 1838 they died within a short time of each other, he at 80 and she at 70, and both were buried at Kalvaryja."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKF-F-06",
+   "kind": "fact",
+   "date": "1796–1893",
+   "source": "ф. 74, оп. 1, д. 6, л. 29; ф. 74, оп. 1, д. 38, с. 1; ф. 957, оп. 1, д. 11, лл. 174об, 196об",
+   "tag": {
+    "ru": "Волкановские из Подгрушева",
+    "be": "Валкаўскія з Падгрушава",
+    "en": "The Wołkanowskis of Padgrušava"
+   },
+   "text": {
+    "ru": "Шляхта Волкановские из Подгрушева проходят через все книги прихода — от крещения 1796 года до свадьбы и крестин 1893-го.",
+    "be": "Шляхта Валкаўскія з Падгрушава праходзяць праз усе кнігі парафіі — ад хрышчэння 1796 года да вяселля і хрэсьбінаў 1893-га.",
+    "en": "The gentry family Wołkanowski of Padgrušava runs through every register of the parish, from a baptism in 1796 to a wedding and christening in 1893."
+   },
+   "long": {
+    "ru": "В 1796 году у Симона Волкановского из Подгрушовки крещена дочь Марцелла. В 1841 году Эдвард, сын Томаша Волкановского, из той же Подгрушовки, женится на Анне Пилецкой. В феврале 1893 года в Мариинском (кафедральном) костёле венчается дворянин Иван, сын Эдуарда Волкановского, из Подгрушева, а в ноябре у него крестят сына Адольфа. Эдвард 1841 года и Эдуард 1893-го — вероятно, один человек: по возрасту Иван (30 лет в 1893 году) вполне мог быть его сыном. Так в выборочных выписках видна одна семья на протяжении почти ста лет.",
+    "be": "У 1796 годзе ў Сымона Валкаўскага з Падгрушоўкі ахрышчана дачка Марцэла. У 1841 годзе Эдвард, сын Тамаша Валкаўскага, з той жа Падгрушоўкі, жэніцца з Ганнай Пілецкай. У лютым 1893 года ў Марыінскім (кафедральным) касцёле вянчаецца дваранін Іван, сын Эдуарда Валкаўскага, з Падгрушава, а ў лістападзе ў яго хрысцяць сына Адольфа. Эдвард 1841 года і Эдуард 1893-га — верагодна, адзін чалавек: па ўзросце Іван (30 гадоў у 1893 годзе) цалкам мог быць яго сынам. Так у выбарачных выпісках бачная адна сям'я на працягу амаль ста гадоў.",
+    "en": "In 1796 Szymon Wołkanowski of Padgrušaŭka had his daughter Marcella baptised. In 1841 Edward, son of Tomasz Wołkanowski, of the same Padgrušaŭka, married Anna Pilecka. In February 1893 the nobleman Ivan, son of Eduard Wołkanowski, of Padgrušava, was married in the Mariinsky (cathedral) church, and in November his son Adolf was baptised. The Edward of 1841 and the Eduard of 1893 are probably the same man: by age, Ivan (30 in 1893) could well have been his son. The selected extracts thus show one family across almost a hundred years."
+   }
+  },
+  {
+   "id": "MKF-F-07",
+   "kind": "fact",
+   "date": "1838–1840",
+   "source": "ф. 74, оп. 1, д. 35, лл. 7, 22об, 27об",
+   "tag": {
+    "ru": "Грековичи",
+    "be": "Грэковічы",
+    "en": "The Grekowiczs"
+   },
+   "text": {
+    "ru": "В июле 1838 года умерла Анеля из Милашевских Грекович, 52 лет; в 1840 году один за другим умерли её сыновья — пятнадцатилетний Шимон в феврале и семнадцатилетний Антоний в июне.",
+    "be": "У ліпені 1838 года памерла Анэля з Мілашэўскіх Грэковіч, 52 гадоў; у 1840 годзе адзін за адным памерлі яе сыны — пятнаццацігадовы Шымон у лютым і семнаццацігадовы Антоні ў чэрвені.",
+    "en": "In July 1838 Aniela née Miłaszewska Grekowicz died aged 52; in 1840 her sons died one after the other — Szymon, 15, in February and Antoni, 17, in June."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKF-F-08",
+   "kind": "record",
+   "date": "18.05.1840",
+   "source": "ф. 74, оп. 1, д. 35, л. 26",
+   "tag": {
+    "ru": "Арестант",
+    "be": "Арыштант",
+    "en": "The prisoner"
+   },
+   "text": {
+    "ru": "Матеуш Маевский, арестант, 30 лет, умер в минских казармах и похоронен на Золотогорском кладбище.",
+    "be": "Матэвуш Маеўскі, арыштант, 30 гадоў, памёр у мінскіх казармах і пахаваны на Залатагорскіх могілках.",
+    "en": "Mateusz Majewski, a prisoner, aged 30, died in the Minsk barracks and was buried in the Zalataja Horka cemetery."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKF-F-09",
+   "kind": "fact",
+   "date": "1838–1841",
+   "source": "ф. 74, оп. 1, д. 35",
+   "tag": {
+    "ru": "Два кладбища",
+    "be": "Двое могілак",
+    "en": "Two cemeteries"
+   },
+   "text": {
+    "ru": "В книге умерших 1838–1841 годов прихожан хоронят на двух кладбищах: 21 человека — на Кальварии, 7 — на Золотогорском.",
+    "be": "У кнізе памерлых 1838–1841 гадоў парафіян хаваюць на двух могілках: 21 чалавека — на Кальварыі, 7 — на Залатагорскіх.",
+    "en": "In the 1838–1841 register of deaths, parishioners are buried in two cemeteries: 21 at Kalvaryja and 7 at Zalataja Horka."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKF-F-10",
+   "kind": "fact",
+   "date": "1810–1814",
+   "source": "ф. 74, оп. 1, д. 16",
+   "tag": {
+    "ru": "Улицы Минска",
+    "be": "Вуліцы Мінска",
+    "en": "The streets of Minsk"
+   },
+   "text": {
+    "ru": "В книге 1810–1814 годов вместо деревни часто записана улица: Юрьевская, Доминиканская, Плебанская, Раковская, Койдановская, Боровая, Виленская, Татарский Конец, Новое Место, Высокий Рынок.",
+    "be": "У кнізе 1810–1814 гадоў замест вёскі часта запісана вуліца: Юр'еўская, Дамініканская, Плябанская, Ракаўская, Койданаўская, Баравая, Віленская, Татарскі Канец, Новае Места, Высокі Рынак.",
+    "en": "In the 1810–1814 register a street is often given instead of a village: Jurjeŭskaja, Daminikanskaja, Plabanskaja, Rakaŭskaja, Kojdanaŭskaja, Baravaja, Vilenskaja, Tatarski Kaniec, Novaje Miesta, Vysoki Rynak."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKF-F-11",
+   "kind": "fact",
+   "date": "1810–1814",
+   "source": "ф. 74, оп. 1, д. 16",
+   "tag": {
+    "ru": "Дети без отцов",
+    "be": "Дзеці без бацькоў",
+    "en": "Children without fathers"
+   },
+   "text": {
+    "ru": "Среди 104 выписанных крещений 1810–1814 годов у 13 детей отец не назван — в городском приходе таких записей заметно больше, чем в сельских.",
+    "be": "Сярод 104 выпісаных хрышчэнняў 1810–1814 гадоў у 13 дзяцей бацька не названы — у гарадской парафіі такіх запісаў прыкметна больш, чым у сельскіх.",
+    "en": "Among the 104 extracted baptisms of 1810–1814, 13 children have no father named — noticeably more than in rural parishes."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKF-F-12",
+   "kind": "fact",
+   "date": "1797–1893",
+   "source": "ф. 74, оп. 1, д. 6, л. 51об; ф. 74, оп. 1, д. 16, лл. 65об, 71; ф. 957, оп. 1, д. 11, л. 111об",
+   "tag": {
+    "ru": "Двойни",
+    "be": "Двайняты",
+    "en": "Twins"
+   },
+   "text": {
+    "ru": "Двойни в выписках: Урсула и Агата Гржибовские (1797), Симон и Антоний Маевские и Камила и Мария Петрашкевич (1812), Елена и Альбина Петрашкевич из Кросова (1893).",
+    "be": "Двайняты ў выпісках: Уршуля і Агата Гржыбоўскія (1797), Сымон і Антоні Маеўскія і Каміла і Марыя Пятрашкевіч (1812), Алена і Альбіна Пятрашкевіч з Красава (1893).",
+    "en": "Twins in the extracts: Urszula and Agata Grzybowska (1797), Szymon and Antoni Majewski and Kamila and Maria Pietraszkiewicz (1812), Helena and Albina Pietraszkiewicz of Krasava (1893)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKF-F-13",
+   "kind": "record",
+   "date": "19.06.1839",
+   "source": "ф. 74, оп. 1, д. 35, л. 16об",
+   "tag": {
+    "ru": "Канцелярист магистрата",
+    "be": "Канцылярыст магістрата",
+    "en": "A clerk of the town council"
+   },
+   "text": {
+    "ru": "Стефан Карпович, сын Яна, канцелярист минского магистрата, умер тридцати лет, бездетным; осталась жена Мария из Каминских.",
+    "be": "Стэфан Карповіч, сын Яна, канцылярыст мінскага магістрата, памёр трыццаці гадоў, бяздзетным; засталася жонка Марыя з Камінскіх.",
+    "en": "Stefan Karpowicz, son of Jan, a clerk of the Minsk town council, died aged thirty and childless, leaving his wife Maria née Kamińska."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKF-F-14",
+   "kind": "record",
+   "date": "09.02.1893",
+   "source": "ф. 957, оп. 1, д. 11, лл. 231–231об",
+   "tag": {
+    "ru": "Два брата за три дня",
+    "be": "Два браты за тры дні",
+    "en": "Two brothers in three days"
+   },
+   "text": {
+    "ru": "У мещан Альбина и Катерины из Петрашкевичей Тур из Недвежина умерли сыновья: 9 февраля тринадцатилетний Адам от воспаления лёгких, 12 февраля восьмилетний Павел от тифозной горячки.",
+    "be": "У мяшчан Альбіна і Кацярыны з Пятрашкевічаў Тур з Нядзвежына памерлі сыны: 9 лютага трынаццацігадовы Адам ад запалення лёгкіх, 12 лютага васьмігадовы Павел ад тыфознай гарачкі.",
+    "en": "Albin and Katarzyna née Pietraszkiewicz Tur, townspeople of Niadzviežyn, lost two sons: Adam, 13, died of pneumonia on 9 February and Paweł, 8, of typhoid fever on 12 February."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKF-F-15",
+   "kind": "record",
+   "date": "04.05.1893",
+   "source": "ф. 957, оп. 1, д. 11, л. 238",
+   "tag": {
+    "ru": "Одна смерть в двух костёлах",
+    "be": "Адна смерць у двух касцёлах",
+    "en": "One death in two churches"
+   },
+   "text": {
+    "ru": "Смерть дворянина Михаила Нициевского записана и здесь (85 лет, дети от двух браков), и в костёле Святой Троицы (76 лет, вдова Розалия из Позняков); похоронен на Золотой Горке.",
+    "be": "Смерць двараніна Міхаіла Ніцыеўскага запісана і тут (85 гадоў, дзеці ад двух шлюбаў), і ў касцёле Святой Тройцы (76 гадоў, удава Разалія з Пазнякоў); пахаваны на Залатой Горцы.",
+    "en": "The death of the nobleman Michał Niciejewski is recorded both here (aged 85, children from two marriages) and in the Holy Trinity church (aged 76, widow Rozalia née Poźniak); he was buried at Zalataja Horka."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MKF-F-16",
+   "kind": "fact",
+   "date": "1793–1893",
+   "source": "подсчёт по выпискам",
+   "tag": {
+    "ru": "Что в индексе",
+    "be": "Што ў індэксе",
+    "en": "What the index holds"
+   },
+   "text": {
+    "ru": "Индекс — выборочные выписки, а не сплошная индексация: 206 крещений, 29 браков и 45 погребений из книг 1793–1801, 1810–1814, 1838–1844 и 1893 годов.",
+    "be": "Індэкс — выбарачныя выпіскі, а не суцэльная індэксацыя: 206 хрышчэнняў, 29 шлюбаў і 45 пахаванняў з кніг 1793–1801, 1810–1814, 1838–1844 і 1893 гадоў.",
+    "en": "The index consists of selected extracts, not a full transcription: 206 baptisms, 29 marriages and 45 burials from the registers of 1793–1801, 1810–1814, 1838–1844 and 1893."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "ф. 74, оп. 1, д. 6 (архив в выписке не указан)",
+   "years": "1793–1801",
+   "records": "крещения 77, браки 10",
+   "link": ""
+  },
+  {
+   "code": "ф. 74, оп. 1, д. 16 (архив в выписке не указан)",
+   "years": "1810–1814",
+   "records": "крещения 104",
+   "link": ""
+  },
+  {
+   "code": "ф. 74, оп. 1, д. 35 (архив в выписке не указан)",
+   "years": "1838–1841",
+   "records": "погребения 31",
+   "link": ""
+  },
+  {
+   "code": "ф. 74, оп. 1, д. 38 (архив в выписке не указан)",
+   "years": "1841–1843",
+   "records": "браки 5",
+   "link": ""
+  },
+  {
+   "code": "ф. 957, оп. 1, д. 11 (архив в выписке не указан)",
+   "years": "1893",
+   "records": "крещения 25, браки 14, погребения 14",
+   "link": ""
+  }
+ ],
+ "alt": "Минск Мінск Mińsk Minsk кафедральный кафедральны katedra Мариинский костёл касцёл kościół",
+ "sheet": "1_zj7-KWHeaNRAkkf0-iw-7-2BTUCRrbRpuoBDmQzX0g"
+}

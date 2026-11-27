@@ -1,0 +1,149 @@
+{
+ "id": "minsk-trojca",
+ "name": {
+  "ru": "Минск, костёл Святой Троицы",
+  "be": "Мінск, касцёл Святой Тройцы",
+  "en": "Minsk, Holy Trinity Church"
+ },
+ "church": {
+  "ru": "Костёл Святой Троицы, римско-католический · Минск",
+  "be": "Касцёл Святой Тройцы, рыма-каталіцкі · Мінск",
+  "en": "Holy Trinity Church, Roman Catholic · Minsk"
+ },
+ "rite": "latin",
+ "panorama": "img/minsk-trojca-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход костёла Святой Троицы в Минске. В индексе — небольшие выборочные выписки из русской метрической книги 1893 года. Прихожане жили в самом Минске и в окрестных деревнях и застенках.",
+  "be": "Рыма-каталіцкая парафія касцёла Святой Тройцы ў Мінску. У індэксе — невялікія выбарачныя выпіскі з рускай метрычнай кнігі 1893 года. Парафіяне жылі ў самім Мінску і ў навакольных вёсках і засценках.",
+  "en": "The Roman Catholic parish of the Holy Trinity church in Minsk. The index holds a small set of extracts from the Russian-language register of 1893. Parishioners lived in Minsk itself and in nearby villages and hamlets."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/minsk-trojca/kreshchenija.csv",
+  "braki": "data/parishes/minsk-trojca/braki.csv",
+  "pogrebenija": "data/parishes/minsk-trojca/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/minsk-trojca-1893-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/minsk-trojca-1893.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/minsk-trojca/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/minsk-trojca/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/minsk-trojca/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "только 1893 год, выборочно",
+  "be": "толькі 1893 год, выбарачна",
+  "en": "1893 only, selective"
+ },
+ "finds": [
+  {
+   "id": "MTR-F-01",
+   "kind": "record",
+   "date": "04.05.1893",
+   "source": "ф. 957, оп. 1, д. 11, л. 82",
+   "tag": {
+    "ru": "Одна смерть в двух костёлах",
+    "be": "Адна смерць у двух касцёлах",
+    "en": "One death in two churches"
+   },
+   "text": {
+    "ru": "Михаил Антонов Нициевский умер «от старости» в 76 лет, оставив жену Розалию из Позняков, сына Ростислава и дочь Анну; в Мариинском костёле та же смерть записана с возрастом 85 лет и детьми от первого брака.",
+    "be": "Міхаіл Антонаў Ніцыеўскі памёр «ад старасці» ў 76 гадоў, пакінуўшы жонку Разалію з Пазнякоў, сына Расціслава і дачку Ганну; у Марыінскім касцёле тая ж смерць запісана з узростам 85 гадоў і дзецьмі ад першага шлюбу.",
+    "en": "Michał, son of Antoni, Niciejewski died “of old age” at 76, leaving his wife Rozalia née Poźniak, a son Rościsław and a daughter Anna; the Mariinsky church records the same death with an age of 85 and children from his first marriage."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MTR-F-02",
+   "kind": "record",
+   "date": "15.08.1893",
+   "source": "ф. 957, оп. 1, д. 11, л. 63об",
+   "tag": {
+    "ru": "Жених из Логойского прихода",
+    "be": "Жаніх з Лагойскай парафіі",
+    "en": "A groom from Lahojsk parish"
+   },
+   "text": {
+    "ru": "Мартин Петрович, 27 лет, из Заельняка Логойского прихода, обвенчался с девятнадцатилетней Мальвиной Петрашкевич из застенка Паперня.",
+    "be": "Марцін Пятровіч, 27 гадоў, з Заельняка Лагойскай парафіі, абвянчаўся з дзевятнаццацігадовай Мальвінай Пятрашкевіч з засценка Паперня.",
+    "en": "Marcin Petrowicz, 27, of Zajelniak in Lahojsk parish, married Malwina Pietraszkiewicz, 19, of the hamlet of Papiernia."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MTR-F-03",
+   "kind": "fact",
+   "date": "1893",
+   "source": "ф. 957, оп. 1, д. 11, лл. 72об–91",
+   "tag": {
+    "ru": "Где хоронили",
+    "be": "Дзе хавалі",
+    "en": "Where people were buried"
+   },
+   "text": {
+    "ru": "Из четырёх умерших 1893 года троих похоронили на Кальварии и одного — на Золотой Горке; шестимесячный Адам Карпович умер «от хронического поноса».",
+    "be": "З чатырох памерлых 1893 года трох пахавалі на Кальварыі і аднаго — на Залатой Горцы; шасцімесячны Адам Карповіч памёр «ад хранічнага паносу».",
+    "en": "Of the four people who died in 1893, three were buried at Kalvaryja and one at Zalataja Horka; six-month-old Adam Karpowicz died “of chronic diarrhoea”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "MTR-F-04",
+   "kind": "fact",
+   "date": "1893",
+   "source": "ф. 957, оп. 1, д. 11, лл. 15–91",
+   "tag": {
+    "ru": "Что в индексе",
+    "be": "Што ў індэксе",
+    "en": "What the index holds"
+   },
+   "text": {
+    "ru": "Индекс — выборочные выписки из книги 1893 года: 11 крещений, 4 брака и 4 погребения; прихожане — из Минска и окрестных деревень и застенков (Лесины, Курганы, Молявки, Хроловщизна).",
+    "be": "Індэкс — выбарачныя выпіскі з кнігі 1893 года: 11 хрышчэнняў, 4 шлюбы і 4 пахаванні; парафіяне — з Мінска і навакольных вёсак і засценкаў (Лесіны, Курганы, Мялявкі, Хралоўшчызна).",
+    "en": "The index consists of selected extracts from the 1893 register: 11 baptisms, 4 marriages and 4 burials; parishioners came from Minsk and nearby villages and hamlets (Lesiny, Kurhany, Maliaŭki, Chraloŭščyzna)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "ф. 957, оп. 1, д. 11 (архив в выписке не указан)",
+   "years": "1893",
+   "records": "крещения 11, браки 4, погребения 4",
+   "link": ""
+  }
+ ],
+ "alt": "Минск Мінск Mińsk Minsk Троица Тройца Trójca костёл касцёл kościół Золотая Горка Рох Святого Роха Roch",
+ "sheet": "1TKclaM8CbM7qncMZofCVPZFcsZBylC5F32ci1LUYhk4"
+}

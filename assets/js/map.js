@@ -18,6 +18,7 @@
     <span>${riteBadge('east', 18)}${esc(t('eastern'))}</span>
     <span>${riteBadge('latin', 18)}${esc(t('latin'))}</span>
     <span><span class="badge" style="background:conic-gradient(var(--gold) 0 60%, #CFC4AC 0)"></span>${esc(t('share'))}</span>
+    ${places.some((p) => p.selective) ? `<span><span class="badge" style="background:${SEL_RING}"></span>${esc(t('selective').toLowerCase())}</span>` : ''}
     <span><span class="badge" style="background:var(--grey)"></span>${esc(t('lost'))}</span>`;
   }
 
@@ -67,6 +68,8 @@
   const markers = {};
 
   /* размер значков зависит от масштаба; близкие храмы при отдалении сливаются в кружок с числом */
+  /* выборочный индекс: кольцо пунктиром, доля неизвестна */
+  const SEL_RING = 'repeating-conic-gradient(var(--gold) 0 20deg, #CFC4AC 20deg 40deg)';
   function sizeFor(z, p, sel) {
     if (z >= 12) return { size: sel ? 66 : p.coverage ? 52 : 40, label: true, badge: true };
     if (z >= 10) return { size: sel ? 40 : 32, label: false, badge: true };
@@ -78,7 +81,7 @@
     const grey = !p.coverage;
     const pad = size < 30 ? 2 : 3;
     return `<button type="button" class="mk" style="transform:translate(-50%, -${size / 2 + pad}px)" aria-label="${esc(pick(p.name))}" title="${esc(pick(p.name))}">
-      <span class="ring" style="width:${size}px;height:${size}px;padding:${pad}px;background:conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC ${pct}% 100%)">
+      <span class="ring" style="width:${size}px;height:${size}px;padding:${pad}px;background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC ${pct}% 100%)`}">
         ${p.icon ? `<img src="${esc(p.icon)}" alt=""${grey ? ' style="filter:grayscale(1)"' : ''}>` : `<span class="noimg"><svg width="${Math.round(size * 0.42)}" height="${Math.round(size * 0.42)}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg></span>`}
         ${badge ? `<span class="rite" style="${size < 45 ? 'width:15px;height:15px;right:-4px;bottom:-4px;' : ''}background:${grey ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><svg width="${size < 45 ? 8 : 11}" height="${size < 45 ? 8 : 11}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linecap="square"/></svg></span>` : ''}
       </span>
@@ -118,7 +121,7 @@
         const names = g.items.map((o) => pick(o.p.name)).join(', ');
         const icon = L.divIcon({ className: '', iconSize: [0, 0], html: `<button type="button" class="cl${mode === 'v' ? ' vcl' : ''}" aria-label="${esc(names)}" title="${esc(names)}">${g.items.length}</button>` });
         L.marker([lat, lng], { icon, zIndexOffset: 500 }).addTo(layer).on('click', () => {
-          map.fitBounds(L.latLngBounds(g.items.map((o) => [o.p.lat, o.p.lng])).pad(0.8), { maxZoom: 14 });
+          map.fitBounds(L.latLngBounds(g.items.map((o) => [o.p.lat, o.p.lng])).pad(0.8), { maxZoom: 18 });
         });
       }
     });
@@ -136,13 +139,13 @@
   function renderCard(p, data) {
     const card = document.getElementById('card');
     const pct = Math.round((p.coverage || 0) * 100);
-    const status = p.coverage === 1 ? t('indexed') : p.coverage ? `${t('partly')}${pct}%` : t('notPreserved');
+    const status = p.selective ? t('selective') : p.coverage === 1 ? t('indexed') : p.coverage ? `${t('partly')}${pct}%` : t('notPreserved');
     const finds = (data.finds || []);
     const f = finds.length ? finds[factIndex % finds.length] : null;
     const stats = `<dl class="stats">${['b', 'm', 'd'].map((k) => `<div><dt>${esc(t(k))}</dt><dd${p.stats ? '' : ' class="nil"'}>${p.stats && p.stats[k] != null ? p.stats[k].toLocaleString('ru-RU') : '—'}</dd></div>`).join('')}</dl>`;
     card.innerHTML = `
       <div><h2 class="ttl"><svg class="ti" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" style="color:${!p.coverage ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>${esc(pick(p.name))}</h2><span class="church">${esc(pick(p.church))}</span></div>
-      <span class="status"><span class="dot" style="background:conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)"></span><span class="st">${esc(status)}${p.years ? ` · <span class="yrs-c">${esc(p.years)}</span>` : ''}</span></span>
+      <span class="status"><span class="dot" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"></span><span class="st">${esc(status)}${p.years ? ` · <span class="yrs-c">${esc(p.years)}</span>` : ''}</span></span>
       ${stats}
       ${f ? `<figure class="quote"><figcaption><span class="fc"><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}" title="${esc(pick(f.tag))}">${esc(pick(f.tag))}</b><span class="fd">&nbsp;· ${esc(f.date)}</span></span><button type="button" id="next-fact" title="${esc(t('anotherT'))}" aria-label="${esc(t('anotherT'))}">${esc(t('another'))}</button></figcaption><blockquote>${esc(pick(f.text))}</blockquote><span>${esc(f.source)}</span></figure>` : ''}
       ${p.page ? `<a class="btn-line" href="prihod.html?p=${encodeURIComponent(p.id)}">${esc(t('openParish'))}</a>` : ''}`;
