@@ -1,0 +1,48 @@
+[
+ {
+  "id": "samochwalowicze",
+  "name": {
+   "ru": "Самохваловичи",
+   "be": "Самахвалавічы",
+   "en": "Samakhvalavichy"
+  },
+  "church": {
+   "ru": "Свято-Духовская церковь, униатская",
+   "be": "Царква Святога Духа, уніяцкая",
+   "en": "Church of the Holy Spirit, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.7398,
+  "lng": 27.5011,
+  "coverage": 1,
+  "years": "1767–1834",
+  "stats": {
+   "b": 3724,
+   "m": 1204,
+   "d": 2222
+  },
+  "icon": "img/samochwalowicze-icon.webp",
+  "page": true
+ },
+ {
+  "id": "piatewszczyzna",
+  "name": {
+   "ru": "Пятевщина",
+   "be": "Пяцеўшчына",
+   "en": "Piacieŭščyna"
+  },
+  "church": {
+   "ru": "Спасо-Преображенская церковь",
+   "be": "Спаса-Праабражэнская царква",
+   "en": "Church of the Transfiguration"
+  },
+  "rite": "east",
+  "lat": 53.7,
+  "lng": 27.5192,
+  "coverage": 0.5,
+  "years": "1788–1833",
+  "stats": null,
+  "icon": "img/piatewszczyzna-icon.webp",
+  "page": true
+ }
+]

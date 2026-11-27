@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Поиск по записям — Янка | Janka</title>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header id="site-head" class="site-head wrap"></header>
+<main class="wrap" style="padding-bottom:48px">
+  <hr class="rule">
+  <h1 id="title" style="margin:20px 0 6px; font: 700 32px/1.15 var(--serif)"></h1>
+  <p id="hint" style="margin:0 0 14px; font-size:15px; color:var(--muted)"></p>
+  <form class="search" id="form" role="search" style="max-width:720px">
+    <label for="q" class="sr" id="q-label"></label>
+    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#8C8273" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="#8C8273" stroke-width="2" stroke-linecap="round"/></svg>
+    <input id="q" name="q" type="search" autocomplete="off">
+  </form>
+  <p class="count" id="count"></p>
+  <div class="tablebox"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table><div class="more" id="more"></div></div>
+</main>
+<footer id="site-foot" class="wrap"></footer>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/poisk.js"></script>
+</body>
+</html>

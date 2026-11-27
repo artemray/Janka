@@ -1,0 +1,159 @@
+/* Янка | Janka — общие функции: языки, шапка, поиск с опечатками, CSV */
+const I18N = {
+  ru: {
+    slogan: 'История, открытая каждому', map: 'Карта', search: 'Поиск по записям', parishes: 'Приходы', about: 'Об исследовании',
+    intro: 'Метрические книги, инвентари, ревизские сказки и другие документы Минского уезда XVIII–XX веков. Таблицы открыты и обновляются.',
+    searchPh: 'Фамилия, деревня или приход — можно с ошибкой',
+    eastern: 'униатские и православные', latin: 'католические', share: 'доля проиндексированных записей', lost: 'записи не сохранились',
+    indexed: 'Проиндексировано', partly: 'Проиндексировано около', notPreserved: 'Записи не сохранились',
+    b: 'крещения', m: 'браки', d: 'погребения', fromBooks: 'Из книг', another: 'другая запись ↻', openParish: 'Приход и записи →',
+    eras: ['План межевания', 'Карта Шуберта', 'Русские карты', 'Польские WIG', 'РККА 1:50 000', 'Сейчас'],
+    erasSub: ['ПГМ', '1860-е', 'начало XX в.', '1920–30-е', '1924–1939', 'OpenStreetMap'],
+    soon: 'Слой «%» готовится — скоро появится.', whyTitle: 'Почему «Янка»', recentTitle: 'Недавно проиндексировано', allParishes: 'Все приходы',
+    why1: 'Это было первое имя предка из XIX века, которое встретилось мне в начале поисков. Когда я увидел его в потёртой записи, мне показалось, что я стал ближе — и к нему, и к своей истории, и к культуре.',
+    why2: 'О своих предках мы часто не знаем почти ничего. Их жизнь спрятана в метрических книгах, ревизских сказках и инвентарях, написанных старым почерком на разных языках. Иногда одно имя становится ниточкой к этому прошлому. Этот проект — чтобы таких ниточек было больше.',
+    footer1: 'Данные открыты: таблицы можно скачать в CSV и Excel', footer2: 'Ссылаясь на индекс, указывайте архивный шифр дела',
+    back: '← Карта', finds: 'Интересные находки', moreFinds: 'другие находки ↻', byYear: 'Записи по годам', hover: 'Наведите на столбец',
+    year: 'год', dlTitle: 'Скачать весь индекс прихода', dlText: 'Файл «для ИИ» — один текстовый файл с описанием колонок: загрузите его в Claude или ChatGPT и задавайте вопросы по записям.',
+    sourcesTitle: 'Источники', code: 'Архив, шифр', years: 'Годы', what: 'Что проиндексировано', scans: 'Сканы',
+    showMore: 'Показать ещё', shown: 'Показано % из #', notFound: 'Ничего не нашлось.', noIndex: 'Индекс этого прихода готовится к публикации.',
+    searchTitle: 'Поиск по записям', searchHint: 'Ищет во всех опубликованных приходах. Понимает разные написания: «Пиотрович», «piotrovich» и «Piotrowicz» найдут одно и то же.',
+    parish: 'Приход', type: 'Тип', date: 'Дата', person: 'Запись', loading: 'Загрузка…'
+  },
+  be: {
+    slogan: 'Гісторыя, адкрытая кожнаму', map: 'Мапа', search: 'Пошук па запісах', parishes: 'Парафіі', about: 'Пра даследаванне',
+    intro: 'Метрычныя кнігі, інвентары, рэвізскія казкі і іншыя дакументы Мінскага павета XVIII–XX стагоддзяў. Табліцы адкрытыя і абнаўляюцца.',
+    searchPh: 'Прозвішча, вёска або парафія — можна з памылкай',
+    eastern: 'уніяцкія і праваслаўныя', latin: 'каталіцкія', share: 'доля праіндэксаваных запісаў', lost: 'запісы не захаваліся',
+    indexed: 'Праіндэксавана', partly: 'Праіндэксавана каля', notPreserved: 'Запісы не захаваліся',
+    b: 'хросты', m: 'шлюбы', d: 'пахаванні', fromBooks: 'З кніг', another: 'іншы запіс ↻', openParish: 'Парафія і запісы →',
+    eras: ['План межавання', 'Мапа Шуберта', 'Расійскія мапы', 'Польскія WIG', 'РСЧА 1:50 000', 'Цяпер'],
+    erasSub: ['ПГМ', '1860-я', 'пачатак XX ст.', '1920–30-я', '1924–1939', 'OpenStreetMap'],
+    soon: 'Пласт «%» рыхтуецца — хутка з’явіцца.', whyTitle: 'Чаму «Янка»', recentTitle: 'Нядаўна праіндэксавана', allParishes: 'Усе парафіі',
+    why1: 'Гэта было першае імя продка з XIX стагоддзя, якое сустрэлася мне на пачатку пошукаў. Калі я ўбачыў яго ў пацёртым запісе, мне здалося, што я стаў бліжэй — і да яго, і да сваёй гісторыі, і да культуры.',
+    why2: 'Пра сваіх продкаў мы часта не ведаем амаль нічога. Іх жыццё схаванае ў метрычных кнігах, рэвізскіх казках і інвентарах, напісаных старым почыркам на розных мовах. Часам адно імя становіцца нітачкай да гэтага мінулага. Гэты праект — каб такіх нітачак было больш.',
+    footer1: 'Даныя адкрытыя: табліцы можна спампаваць у CSV і Excel', footer2: 'Спасылаючыся на індэкс, указвайце архіўны шыфр справы',
+    back: '← Мапа', finds: 'Цікавыя знаходкі', moreFinds: 'іншыя знаходкі ↻', byYear: 'Запісы па гадах', hover: 'Навядзіце на слупок',
+    year: 'год', dlTitle: 'Спампаваць увесь індэкс парафіі', dlText: 'Файл «для ШІ» — адзін тэкставы файл з апісаннем калонак: загрузіце яго ў Claude або ChatGPT і задавайце пытанні па запісах.',
+    sourcesTitle: 'Крыніцы', code: 'Архіў, шыфр', years: 'Гады', what: 'Што праіндэксавана', scans: 'Сканы',
+    showMore: 'Паказаць яшчэ', shown: 'Паказана % з #', notFound: 'Нічога не знайшлося.', noIndex: 'Індэкс гэтай парафіі рыхтуецца да публікацыі.',
+    searchTitle: 'Пошук па запісах', searchHint: 'Шукае ва ўсіх апублікаваных парафіях. Разумее розныя напісанні: «Піётровіч», «piotrovich» і «Piotrowicz» знойдуць адно і тое ж.',
+    parish: 'Парафія', type: 'Тып', date: 'Дата', person: 'Запіс', loading: 'Загрузка…'
+  },
+  en: {
+    slogan: 'History open to everyone', map: 'Map', search: 'Search records', parishes: 'Parishes', about: 'About',
+    intro: 'Parish registers, estate inventories, revision lists and other records of Minsk district, 18th–20th centuries. Open tables, regularly updated.',
+    searchPh: 'Surname, village or parish — typos are fine',
+    eastern: 'Uniate and Orthodox', latin: 'Catholic', share: 'share of records indexed', lost: 'records not preserved',
+    indexed: 'Indexed', partly: 'Indexed about', notPreserved: 'Records not preserved',
+    b: 'baptisms', m: 'marriages', d: 'burials', fromBooks: 'From the registers', another: 'another record ↻', openParish: 'Parish and records →',
+    eras: ['Land survey plan', 'Schubert map', 'Russian maps', 'Polish WIG', 'Red Army 1:50,000', 'Today'],
+    erasSub: ['PGM', '1860s', 'early 20th c.', '1920s–30s', '1924–1939', 'OpenStreetMap'],
+    soon: 'The “%” layer is being prepared.', whyTitle: 'Why “Janka”', recentTitle: 'Recently indexed', allParishes: 'All parishes',
+    why1: 'It was the first name of a 19th-century ancestor I came across when I began my research. Seeing it in a worn entry, I felt closer — to him, to my own history and to the culture.',
+    why2: 'We often know almost nothing about our ancestors. Their lives are hidden in parish registers, revision lists and inventories written in old handwriting and in many languages. Sometimes a single name becomes a thread to that past. This project is here to make more such threads.',
+    footer1: 'Open data: tables can be downloaded as CSV and Excel', footer2: 'When citing the index, give the archival reference',
+    back: '← Map', finds: 'Interesting finds', moreFinds: 'more finds ↻', byYear: 'Records by year', hover: 'Hover over a bar',
+    year: '', dlTitle: 'Download the full parish index', dlText: 'The “for AI” file is a single text file with column descriptions: upload it to Claude or ChatGPT and ask questions about the records.',
+    sourcesTitle: 'Sources', code: 'Archive reference', years: 'Years', what: 'Indexed', scans: 'Scans',
+    showMore: 'Show more', shown: 'Showing % of #', notFound: 'Nothing found.', noIndex: 'The index of this parish is being prepared.',
+    searchTitle: 'Search records', searchHint: 'Searches all published parishes. Understands spelling variants: “Пиотрович”, “piotrovich” and “Piotrowicz” find the same people.',
+    parish: 'Parish', type: 'Type', date: 'Date', person: 'Record', loading: 'Loading…'
+  }
+};
+
+function detectLang() {
+  try { const saved = localStorage.getItem('janka-lang'); if (saved && I18N[saved]) return saved; } catch (e) {}
+  const nav = (navigator.languages || [navigator.language || 'en']).map((l) => l.toLowerCase().slice(0, 2));
+  for (const l of nav) { if (l === 'be') return 'be'; if (l === 'ru' || l === 'uk' || l === 'kk') return 'ru'; if (l === 'en') return 'en'; }
+  return 'en';
+}
+let LANG = detectLang();
+const t = (k) => (I18N[LANG] && I18N[LANG][k] !== undefined ? I18N[LANG][k] : I18N.ru[k]);
+const pick = (obj) => (obj ? obj[LANG] || obj.ru : '');
+
+function esc(v) {
+  return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+function renderHeader(active) {
+  const el = document.getElementById('site-head');
+  const nav = [['index.html', 'map', 'map'], ['poisk.html', 'search', 'search'], ['index.html#prihody', 'parishes', 'parishes'], ['index.html#about', 'about', 'about']];
+  el.innerHTML = `
+    <a class="brand" href="index.html"><b>Янка <span>|</span> Janka</b><small>${esc(t('slogan'))}</small></a>
+    <div class="head-right">
+      <nav class="nav">${nav.map(([h, k, id]) => `<a href="${h}"${active === id ? ' aria-current="page"' : ''}>${esc(t(k))}</a>`).join('')}</nav>
+      <div class="langs" role="group" aria-label="Язык / Мова / Language">
+        ${[['be', 'Бел'], ['ru', 'Рус'], ['en', 'Eng']].map(([c, l]) => `<button type="button" lang="${c}" data-lang="${c}" aria-pressed="${c === LANG}">${l}</button>`).join('')}
+      </div>
+    </div>`;
+  el.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
+    try { localStorage.setItem('janka-lang', b.dataset.lang); } catch (e) {}
+    location.reload();
+  }));
+  document.documentElement.lang = LANG;
+}
+
+function renderFooter() {
+  const el = document.getElementById('site-foot');
+  if (el) el.innerHTML = `<span>${esc(t('footer1'))}</span><span>${esc(t('footer2'))}</span>`;
+}
+
+/* ---------- поиск с опечатками и транслитерацией ---------- */
+const CYR = { а: 'a', б: 'b', в: 'v', г: 'h', ґ: 'g', д: 'd', е: 'e', ё: 'e', ж: 'zh', з: 'z', и: 'i', й: 'i', і: 'i', к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r', с: 's', т: 't', у: 'u', ў: 'u', ф: 'f', х: 'ch', ц: 'c', ч: 'ch', ш: 'sh', щ: 'shch', ъ: '', ы: 'i', ь: '', э: 'e', ю: 'iu', я: 'ia', ѣ: 'e' };
+function norm(str) {
+  let s = String(str).toLowerCase().replace(/[а-яёіўґѣ]/g, (c) => (CYR[c] !== undefined ? CYR[c] : c));
+  s = s.replace(/ł/g, 'l').replace(/rz|ż|ź/g, 'zh').replace(/sz/g, 'sh').replace(/cz/g, 'ch').normalize('NFD').replace(/[̀-ͯ]/g, '');
+  return s.replace(/w/g, 'v').replace(/g/g, 'h').replace(/[jy]/g, 'i').replace(/x/g, 'ks');
+}
+const words = (str) => norm(str).split(/[^a-z0-9]+/).filter((w) => w.length > 1);
+function lev(a, b) {
+  if (Math.abs(a.length - b.length) > 2) return 9;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
+}
+function makeMatcher(query) {
+  const qt = words(query);
+  return (wordList) => qt.length > 0 && qt.every((q) => wordList.some((w) => w.includes(q) || (q.length > 3 && lev(w, q) <= (q.length > 6 ? 2 : 1))));
+}
+
+/* ---------- CSV ---------- */
+function parseCSV(text) {
+  const rows = []; let row = []; let cell = ''; let q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
+    else if (c === '"') q = true;
+    else if (c === ',') { row.push(cell); cell = ''; }
+    else if (c === '\n') { row.push(cell); rows.push(row); row = []; cell = ''; }
+    else if (c !== '\r') cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  const head = rows.shift() || [];
+  return rows.filter((r) => r.length > 1).map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] || ''])));
+}
+async function loadJSON(url) { const r = await fetch(url); if (!r.ok) throw new Error(url); return r.json(); }
+async function loadCSV(url) { const r = await fetch(url); if (!r.ok) throw new Error(url); return parseCSV(await r.text()); }
+
+/* записи в единый вид: дата, главное, детали, деревня, источник */
+const TYPES = ['kreshchenija', 'braki', 'pogrebenija'];
+const TYPE_KEY = { kreshchenija: 'b', braki: 'm', pogrebenija: 'd' };
+function shape(type, r) {
+  const dt = r['Дата'] || r['Год'];
+  if (type === 'kreshchenija') return { date: dt, year: r['Год'], a: [r['Имя ребёнка'], r['Имя при миропомазании'] && r['Имя при миропомазании'] !== '—' ? 'мир. ' + r['Имя при миропомазании'] : ''].filter(Boolean).join(', '), b: [[r['Отец'], r['Мать']].filter((x) => x && x !== '—').join(' и '), r['Фамилия (как в книге)']].filter(Boolean).join(' · '), c: r['Деревня / откуда кумовья'], e: [r['Восприемник'], r['Восприемница']].filter((x) => x && x !== '—').join(', '), s: r['Лист'] };
+  if (type === 'braki') return { date: dt, year: r['Год'], a: r['Жених'] + (r['Жених: М/В'] === 'В' ? ', вдовец' : ''), b: r['Невеста'] + (r['Невеста: Д/В'] === 'В' ? ', вдова' : ''), c: [r['Жених откуда'], r['Невеста откуда']].filter((x, i, arr) => x && x !== '—' && arr.indexOf(x) === i).join(' / '), e: r['Свидетели'], s: r['Лист'] };
+  return { date: dt, year: r['Год'], a: r['Умерший'], b: r['Возраст'], c: r['Деревня'], e: '', s: r['Лист'] };
+}
+const COLS = {
+  kreshchenija: { ru: ['Дата', 'Ребёнок', 'Родители и фамилия', 'Деревня', 'Восприемники', 'Источник'], be: ['Дата', 'Дзіця', 'Бацькі і прозвішча', 'Вёска', 'Хросныя', 'Крыніца'], en: ['Date', 'Child', 'Parents, surname', 'Village', 'Godparents', 'Source'] },
+  braki: { ru: ['Дата', 'Жених', 'Невеста', 'Откуда', 'Свидетели', 'Источник'], be: ['Дата', 'Жаніх', 'Нявеста', 'Адкуль', 'Сведкі', 'Крыніца'], en: ['Date', 'Groom', 'Bride', 'From', 'Witnesses', 'Source'] },
+  pogrebenija: { ru: ['Дата', 'Умерший', 'Возраст', 'Деревня', '', 'Источник'], be: ['Дата', 'Памерлы', 'Узрост', 'Вёска', '', 'Крыніца'], en: ['Date', 'Deceased', 'Age', 'Village', '', 'Source'] }
+};
+function fmtDate(d) { const m = /^(\d{4})-(\d{2})-(\d{2}|…|\?\?)/.exec(d || ''); return m ? `${m[3]}.${m[2]}.${m[1]}` : (d || ''); }
+const RITE_SVG = { east: 'M12 2.5V21.5 M8.6 6.5H15.4 M6 11.5H18', latin: 'M12 3V21 M7 8.5H17' };
+const riteBadge = (rite, size) => `<span class="badge" style="width:${size}px;height:${size}px;background:${rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><svg width="${Math.round(size * 0.6)}" height="${Math.round(size * 0.6)}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[rite] || RITE_SVG.east}" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="square"/></svg></span>`;

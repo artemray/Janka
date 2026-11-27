@@ -1,0 +1,124 @@
+/* Страница прихода: prihod.html?p=<id> */
+(async function () {
+  renderHeader('parishes');
+  renderFooter();
+  const id = new URLSearchParams(location.search).get('p') || 'samochwalowicze';
+  const $ = (s) => document.getElementById(s);
+  $('back').textContent = t('back');
+  let data;
+  try { data = await loadJSON(`data/parishes/${encodeURIComponent(id)}.json`); }
+  catch (e) { $('desc').textContent = t('notFound'); return; }
+
+  document.title = `${pick(data.name)} — Янка | Janka`;
+  $('hero').innerHTML = `${data.panorama ? `<img src="${esc(data.panorama)}" alt="">` : ''}
+    <div><h1>${esc(pick(data.name))}</h1><p>${riteBadge(data.rite, 16)}${esc(pick(data.church))}</p></div>`;
+  $('desc').textContent = data.description || '';
+
+  /* интересные находки: 3 случайные, «другие» листает дальше, наведение — полный текст */
+  const finds = data.finds || [];
+  if (finds.length) {
+    $('finds-sec').hidden = false;
+    $('finds-title').textContent = t('finds');
+    $('more-finds').textContent = t('moreFinds');
+    const order = finds.map((_, i) => i).sort(() => Math.random() - 0.5);
+    let off = 0;
+    const draw = () => {
+      $('finds').innerHTML = [0, 1, 2].slice(0, Math.min(3, finds.length)).map((k) => {
+        const f = finds[order[(off + k) % finds.length]];
+        const cls = f.kind === 'fact' ? 'tag-fact' : 'tag-record';
+        const top = `<span class="top"><b class="${cls}">${esc(f.tag)}</b><span>${esc(f.date)}</span></span>`;
+        return `<div class="find">
+          <button type="button" aria-expanded="false">${top}<span class="txt">${esc(f.text)}</span><span class="src">${esc(f.source)}</span></button>
+          <div class="pop" role="dialog" aria-label="${esc(f.tag)}">${top}<p>${esc(f.long || f.text)}</p><span class="src">${esc(f.source)}</span></div></div>`;
+      }).join('');
+      $('finds').querySelectorAll('.find').forEach((el) => {
+        const btn = el.querySelector('button');
+        const set = (open) => { el.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); };
+        el.addEventListener('mouseenter', () => set(true));
+        el.addEventListener('mouseleave', () => set(false));
+        btn.addEventListener('click', () => set(!el.classList.contains('open')));
+      });
+    };
+    $('more-finds').addEventListener('click', () => { off += 3; draw(); });
+    draw();
+  }
+
+  /* источники */
+  if (data.sources && data.sources.length) {
+    $('src-sec').hidden = false;
+    $('src-title').textContent = t('sourcesTitle');
+    $('src-head').innerHTML = `<tr><th>${esc(t('code'))}</th><th>${esc(t('years'))}</th><th>${esc(t('what'))}</th><th>${esc(t('scans'))}</th></tr>`;
+    $('src-body').innerHTML = data.sources.map((s) => `<tr><td>${esc(s.code)}</td><td class="nowrap">${esc(s.years)}</td><td>${esc(s.records)}</td><td>${s.link ? `<a href="${esc(s.link)}" target="_blank" rel="noopener" style="color:var(--teal)">FamilySearch</a>` : '—'}</td></tr>`).join('');
+  }
+
+  /* скачивание */
+  if (data.downloads && data.downloads.length) {
+    $('dl-sec').hidden = false;
+    $('dl-title').textContent = t('dlTitle');
+    $('dl-text').textContent = t('dlText');
+    $('dl-links').innerHTML = data.downloads.map((d) => `<a href="${esc(d.href)}" download${d.primary ? ' class="primary"' : ''}>${esc(d.label)}</a>`).join('');
+  }
+
+  if (!data.records) { $('no-index').hidden = false; $('no-index').textContent = t('noIndex'); return; }
+
+  /* записи */
+  const recs = {};
+  await Promise.all(TYPES.map(async (tp) => {
+    const rows = await loadCSV(data.records[tp]);
+    recs[tp] = rows.map((r) => { const s = shape(tp, r); s.words = words([s.a, s.b, s.c, s.e].join(' ')); return s; });
+  }));
+
+  /* график по годам */
+  const allYears = TYPES.flatMap((tp) => recs[tp].map((r) => parseInt(r.year, 10)).filter((y) => y > 1500));
+  const y0 = Math.min(...allYears), y1 = Math.max(...allYears);
+  const COLORS = { kreshchenija: '#2C6E7C', braki: '#C9A45C', pogrebenija: '#8C7F6E' };
+  const PL = { kreshchenija: ['крещение', 'крещения', 'крещений'], braki: ['брак', 'брака', 'браков'], pogrebenija: ['погребение', 'погребения', 'погребений'] };
+  const plural = (n, f) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? f[0] : a >= 2 && a <= 4 && (b < 12 || b > 14) ? f[1] : f[2]; };
+  $('chart-sec').hidden = false;
+  $('chart-title').textContent = t('byYear');
+  const defaultRead = `${t('hover')}${data.chartNote ? ' · ' + data.chartNote : ''}`;
+  $('readout').textContent = defaultRead;
+  $('series').innerHTML = TYPES.map((tp) => {
+    const counts = Array(y1 - y0 + 1).fill(0);
+    recs[tp].forEach((r) => { const y = parseInt(r.year, 10); if (y >= y0) counts[y - y0]++; });
+    const max = Math.max(1, ...counts);
+    return `<div class="series"><span class="lab"><span>${esc(t(TYPE_KEY[tp]))}</span><b>${recs[tp].length.toLocaleString('ru-RU')}</b></span>
+      <div class="bars" data-tp="${tp}">${counts.map((v, i) => `<span data-y="${y0 + i}" data-v="${v}"><i style="height:${v ? Math.max(4, Math.round(v / max * 100)) : 0}%;background:${COLORS[tp]}"></i></span>`).join('')}</div></div>`;
+  }).join('');
+  $('series').addEventListener('mouseover', (e) => {
+    const s = e.target.closest('.bars span'); if (!s) return;
+    const tp = s.parentElement.dataset.tp, v = +s.dataset.v;
+    const word = LANG === 'ru' ? plural(v, PL[tp]) : t(TYPE_KEY[tp]);
+    $('readout').textContent = `${s.dataset.y}${LANG === 'en' ? '' : ' ' + t('year')}: ${v} ${word}`;
+    $('readout').classList.add('on');
+  });
+  $('series').addEventListener('mouseleave', () => { $('readout').textContent = defaultRead; $('readout').classList.remove('on'); });
+  const step = (y1 - y0) > 40 ? 10 : 5;
+  const ticks = []; for (let y = Math.ceil(y0 / step) * step; y <= y1; y += step) ticks.push(y);
+  $('axis').innerHTML = ticks.map((y) => `<span style="left:${((y - y0 + 0.5) / (y1 - y0 + 1) * 100).toFixed(1)}%">${y}</span>`).join('');
+
+  /* таблица записей */
+  $('records-sec').hidden = false;
+  $('rq').placeholder = t('searchPh'); $('rq-label').textContent = t('searchPh');
+  let tab = 'kreshchenija'; let limit = 50;
+  $('tabs').innerHTML = TYPES.map((tp) => `<button type="button" role="tab" data-tp="${tp}" aria-selected="${tp === tab}">${esc(t(TYPE_KEY[tp]))}</button>`).join('');
+  $('tabs').addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    tab = b.dataset.tp; limit = 50;
+    $('tabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+    drawTable();
+  });
+  let timer; $('rq').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { limit = 50; drawTable(); }, 200); });
+  function drawTable() {
+    const q = $('rq').value.trim();
+    const match = q ? makeMatcher(q) : null;
+    const list = match ? recs[tab].filter((r) => match(r.words)) : recs[tab];
+    const cols = COLS[tab][LANG] || COLS[tab].ru;
+    $('thead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
+    $('tbody').innerHTML = list.slice(0, limit).map((r) => `<tr><td class="nowrap">${esc(fmtDate(r.date))}</td><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${esc(r.c)}</td><td>${esc(r.e)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
+    $('more').innerHTML = list.length > limit ? `<button type="button">${esc(t('showMore'))}</button>` : '';
+    const mb = $('more').querySelector('button'); if (mb) mb.addEventListener('click', () => { limit += 100; drawTable(); });
+    $('count').textContent = t('shown').replace('%', Math.min(limit, list.length).toLocaleString('ru-RU')).replace('#', list.length.toLocaleString('ru-RU'));
+  }
+  drawTable();
+})();
