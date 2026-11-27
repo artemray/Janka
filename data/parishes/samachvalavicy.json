@@ -510,6 +510,146 @@
     "en": ""
    },
    "source": "выписки РГИА; книга 1797"
+  },
+  {
+   "kind": "record",
+   "tag": {
+    "ru": "Радзивилл в кумовьях",
+    "be": "Радзівіл у кумах",
+    "en": "A Radziwiłł as godfather"
+   },
+   "date": "10.01.1782",
+   "text": {
+    "ru": "В Анопольском костёле крещена Анна Катажина; кум — князь Доминик Радзивилл, поручик войск ВКЛ.",
+    "be": "У Анопальскім касцёле ахрышчана Ганна Кацярына; кум — князь Дамінік Радзівіл, паручнік войска ВКЛ.",
+    "en": "Anna Katarzyna is baptised in the Annopal Catholic church; her godfather is Prince Dominik Radziwiłł, a lieutenant of the Lithuanian army."
+   },
+   "long": {
+    "ru": "10 января 1782 года униатский парох Корнилий Верниковский крестил в Анопольском костёле Анну Катажину, дочь пана Казимира и Марианны Жарноловичей(?) из Анополя. Кум — ясновельможный князь Доминик Радзивилл, поручик войск Великого Княжества Литовского, кума — Франциска Чарноцкая(?), стольникова минская.",
+    "be": "10 студзеня 1782 года ўніяцкі парах Карнілій Вернікоўскі хрысціў у Анопальскім касцёле Ганну Кацярыну, дачку пана Казіміра і Мар’яны Жарналовічаў(?) з Анопаля. Кум — яснавяльможны князь Дамінік Радзівіл, паручнік войска Вялікага Княства Літоўскага, кума — Францішка Чарноцкая(?), стольнікава мінская.",
+    "en": "On 10 January 1782 the Uniate priest Korneliusz Wiernikowski baptised Anna Katarzyna, daughter of Kazimierz and Marianna Żarnołowicz(?) of Annopal, in the Annopal Catholic church. The godfather was His Highness Prince Dominik Radziwiłł, lieutenant of the army of the Grand Duchy of Lithuania; the godmother Franciszka Czarnocka(?), wife of the Steward of Minsk."
+   },
+   "source": "НИАБ, ф. 136, оп. 13, д. 1315"
+  },
+  {
+   "kind": "record",
+   "tag": {
+    "ru": "Неизвестные родители",
+    "be": "Невядомыя бацькі",
+    "en": "Parents unknown"
+   },
+   "date": "19.03.1786",
+   "text": {
+    "ru": "Крещён Антоний «от родителей неизвестно каких»; в кумовьях — волковыский регент и жена трокского ротмистра.",
+    "be": "Ахрышчаны Антоній «ад бацькоў невядома якіх»; у кумах — ваўкавыскі рэгент і жонка троцкага ротмістра.",
+    "en": "Antoni is baptised, born “of parents unknown”; his godparents are the Regent of Vaŭkavysk and the wife of a Trakai cavalry captain."
+   },
+   "long": {
+    "ru": "19 марта 1786 года крещён мальчик Антоний — в книге записано, что он «от родителей неизвестно каких, с незаконного ложа», и что он ещё не был крещён. Кумовья при этом самые знатные: вельможный пан Феликс Завиша, регент волковыский, и пани Марианна Винрыхова, ротмистрова трокская; вторая пара — Фелициан Кодзь(?), ротмистр минский, и панна Елена Винрыхувна.",
+    "be": "19 сакавіка 1786 года ахрышчаны хлопчык Антоній — у кнізе запісана, што ён «ад бацькоў невядома якіх, з незаконнага ложа» і што яшчэ не быў ахрышчаны. Кумы пры гэтым самыя знакамітыя: вяльможны пан Фелікс Завіша, рэгент ваўкавыскі, і пані Мар’яна Вінрыхава, ротмістрава троцкая; другая пара — Фэліцыян Кодзь(?), ротмістр мінскі, і панна Алена Вінрыхаўна.",
+    "en": "On 19 March 1786 a boy named Antoni was baptised; the register says he was born “of parents unknown, out of wedlock” and had not yet been baptised. His godparents were nonetheless of high standing: Feliks Zawisza, Regent of Vaŭkavysk, and Marianna Winrych, wife of a Trakai cavalry captain; the second pair were Felicjan Kodź(?), cavalry captain of Minsk, and Helena Winrych."
+   },
+   "source": "НИАБ, ф. 136, оп. 13, д. 1315"
+  },
+  {
+   "kind": "record",
+   "tag": {
+    "ru": "Цыгане",
+    "be": "Цыганы",
+    "en": "Roma parents"
+   },
+   "date": "01.05.1789",
+   "text": {
+    "ru": "В Кайкове крещён Станислав, сын Юзефа и Розалии Константиновичей; в книге родители записаны цыганами.",
+    "be": "У Кайкаве ахрышчаны Станіслаў, сын Юзафа і Разаліі Канстанцінавічаў; у кнізе бацькі запісаны цыганамі.",
+    "en": "Stanisław, son of Józef and Rozalia Konstantynowicz, is baptised in Kajkava; the register describes the parents as Roma (“Cyganów”)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   },
+   "source": "НИАБ, ф. 136, оп. 13, д. 1315"
+  },
+  {
+   "kind": "record",
+   "tag": {
+    "ru": "Нищий в кумовьях",
+    "be": "Жабрак у кумах",
+    "en": "A beggar as godfather"
+   },
+   "date": "20.08.1792",
+   "text": {
+    "ru": "Кумом Розы Барбары со двора Самохваловичи записан Александр Павловский(?) — нищий.",
+    "be": "Кумам Розы Барбары з двара Самахвалавічы запісаны Аляксандр Паўлоўскі(?) — жабрак.",
+    "en": "The godfather of Róża Barbara from the Samachvałavičy manor is recorded as Aleksander Pawłowski(?), a beggar."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   },
+   "source": "НИАБ, ф. 136, оп. 13, д. 1315"
+  },
+  {
+   "kind": "record",
+   "tag": {
+    "ru": "Рекрутский переход",
+    "be": "Рэкруцкі пераход",
+    "en": "On the recruits’ march"
+   },
+   "date": "26.01.1809",
+   "text": {
+    "ru": "Похоронена четырёхлетняя Тереса(?), дочь Григория Корсака(?) из местечка Глубокое, — умерла «при рекрутском переходе».",
+    "be": "Пахавана чатырохгадовая Тэрэса(?), дачка Рыгора Корсака(?) з мястэчка Глыбокае, — памерла «пры рэкруцкім пераходзе».",
+    "en": "Four-year-old Teresa(?), daughter of Grzegorz Korsak(?) of the town of Hłybokaje, is buried; she died “on the recruits’ march”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   },
+   "source": "НИАБ, ф. 136, оп. 13, д. 1343, л. 384"
+  },
+  {
+   "kind": "record",
+   "tag": {
+    "ru": "Суконная фабрика",
+    "be": "Суконная фабрыка",
+    "en": "The cloth factory"
+   },
+   "date": "02.03.1825",
+   "text": {
+    "ru": "Шляхтянка Елена Добжанская, охмистрыня суконной фабрики князей Пузын, найдена мёртвой под корчмой в местечке.",
+    "be": "Шляхцянка Алена Дабжанская, ахмістрыня суконнай фабрыкі князёў Пузынаў, знойдзена мёртвай пад карчмой у мястэчку.",
+    "en": "The noblewoman Helena Dobrzańska, housekeeper at the Princes Puzyna’s cloth factory, is found dead outside the inn in the town."
+   },
+   "long": {
+    "ru": "2 марта 1825 года похоронили шляхтянку вдову Елену Добжанскую, около 50 лет, со двора Самохваловичи. Она была охмистрыней (управительницей) при суконной фабрике ясновельможных князей Пузын. Умерла внезапно — её нашли мёртвой «под корчмой в местечке Самохваловичи»; тело осматривала земская полиция. Похоронена на Самохваловичских могилках. Запись — одно из свидетельств того, что при дворе Пузын работала суконная фабрика.",
+    "be": "2 сакавіка 1825 года пахавалі шляхцянку ўдаву Алену Дабжанскую, каля 50 гадоў, з двара Самахвалавічы. Яна была ахмістрыняй (кіраўніцай) пры суконнай фабрыцы яснавяльможных князёў Пузынаў. Памерла раптоўна — яе знайшлі мёртвай «пад карчмой у мястэчку Самахвалавічы»; цела аглядала земская паліцыя. Пахавана на Самахвалаўскіх могілках. Запіс — адно са сведчанняў таго, што пры двары Пузынаў працавала суконная фабрыка.",
+    "en": "On 2 March 1825 the widowed noblewoman Helena Dobrzańska, about 50, of the Samachvałavičy manor was buried. She was housekeeper (ochmistrzyni) at the cloth factory of the Princes Puzyna. She died suddenly and was found dead “outside the inn in the town of Samachvałavičy”; the body was examined by the district police. She was buried in the Samachvałavičy cemetery. The entry is evidence that a cloth factory operated at the Puzyna manor."
+   },
+   "source": "НИАБ, ф. 136, оп. 13, д. 1382, л. 256"
+  },
+  {
+   "kind": "fact",
+   "tag": {
+    "ru": "Холера 1831 года",
+    "be": "Халера 1831 года",
+    "en": "Cholera, 1831"
+   },
+   "date": "1831",
+   "text": {
+    "ru": "Девять смертей «на холеру, называемую Morbus Cholera»: весной — в местечке, в сентябре — в Котягах, где умерли целые семьи.",
+    "be": "Дзевяць смерцяў «на халеру, званую Morbus Cholera»: увесну — у мястэчку, у верасні — у Кацягах, дзе памерлі цэлыя сем’і.",
+    "en": "Nine deaths “from the cholera called Morbus Cholera”: in spring in the town, in September in Kaciahi, where whole families died."
+   },
+   "long": {
+    "ru": "В погребениях 1831 года девять записей о холере. Весной она прошла по местечку: 14 апреля умер кузнец Винцентий(?) Мойсевич(?), 50 лет, «четыре дня болев холерой», 16-го — столяр Якуб Василевский, затем ещё двое. В сентябре холера пришла в Котяги: за шесть дней умерли Иллюк Кузик(?) и двое его сыновей, Михалко Горошко(?) и на следующий день его мать — у некоторых болезнь длилась сутки.",
+    "be": "У пахаваннях 1831 года дзевяць запісаў пра халеру. Увесну яна прайшла па мястэчку: 14 красавіка памёр каваль Вінцэнт(?) Майсевіч(?), 50 гадоў, «чатыры дні хварэўшы на халеру», 16-га — сталяр Якуб Васілеўскі, потым яшчэ двое. У верасні халера прыйшла ў Кацягі: за шэсць дзён памерлі Ілюк Кузік(?) і двое яго сыноў, Міхалка Гарошка(?) і на наступны дзень яго маці — у некаторых хвароба цягнулася суткі.",
+    "en": "The 1831 burials include nine cholera deaths. In spring it passed through the town: on 14 April the blacksmith Wincenty(?) Mojsiewicz(?), 50, died “after four days of cholera”, on the 16th the carpenter Jakub Wasilewski, then two more. In September cholera reached Kaciahi: within six days Iłłuk Kuzik(?) and two of his sons died, as did Michałko Horoszko(?) and, the next day, his mother; for some the illness lasted only a day."
+   },
+   "source": "НИАБ, ф. 136, оп. 13, д. 1387, лл. 252–253об"
   }
  ],
  "sources": [
@@ -736,5 +876,6 @@
    "link": "—"
   }
  ],
- "alt": "Самохваловичи Самахвалавічы Samochwałowicze Samokhvalovichi"
+ "alt": "Самохваловичи Самахвалавічы Samochwałowicze Samokhvalovichi",
+ "sheet": "1fo-9ltw0W9Jdn2Lafn1IDashNyk1BHtOYOGlUQQnwfI"
 }

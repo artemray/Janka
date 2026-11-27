@@ -16,7 +16,7 @@ const I18N = {
     back: '← Карта', finds: 'Интересные находки', moreFinds: 'другие находки ↻', byYear: 'Записи по годам', hover: 'Наведите на столбец',
     year: 'год', dlTitle: 'Скачать весь индекс прихода', dlText: 'Файл «для ИИ» — один текстовый файл с описанием колонок: загрузите его в Claude или ChatGPT и задавайте вопросы по записям.',
     sourcesTitle: 'Источники', code: 'Архив, шифр', years: 'Годы', what: 'Что проиндексировано', scans: 'Сканы',
-    showMore: 'Показать ещё', shown: 'Показано % из #', perPage: 'Показывать по', yearsF: 'Годы', reset: 'Сбросить', all: 'все', prev: '← Назад', next: 'Вперёд →', pageOf: 'стр. % из #', notFound: 'Ничего не нашлось.', noIndex: 'Индекс этого прихода готовится к публикации.',
+    showMore: 'Показать ещё', shown: 'Показано % из #', perPage: 'Показывать по', checked: 'сверено со сканом', checkedN: 'сверено вручную: %', yearsF: 'Годы', reset: 'Сбросить', all: 'все', prev: '← Назад', next: 'Вперёд →', pageOf: 'стр. % из #', notFound: 'Ничего не нашлось.', noIndex: 'Индекс этого прихода готовится к публикации.',
     searchTitle: 'Поиск по записям', searchHint: 'Ищет во всех опубликованных приходах. Понимает разные написания: «Пиотрович», «piotrovich» и «Piotrowicz» найдут одно и то же.',
     parish: 'Приход', type: 'Тип', date: 'Дата', person: 'Запись', loading: 'Загрузка…'
   },
@@ -36,7 +36,7 @@ const I18N = {
     back: '← Мапа', finds: 'Цікавыя знаходкі', moreFinds: 'іншыя знаходкі ↻', byYear: 'Запісы па гадах', hover: 'Навядзіце на слупок',
     year: 'год', dlTitle: 'Спампаваць увесь індэкс парафіі', dlText: 'Файл «для ШІ» — адзін тэкставы файл з апісаннем калонак: загрузіце яго ў Claude або ChatGPT і задавайце пытанні па запісах.',
     sourcesTitle: 'Крыніцы', code: 'Архіў, шыфр', years: 'Гады', what: 'Што праіндэксавана', scans: 'Сканы',
-    showMore: 'Паказаць яшчэ', shown: 'Паказана % з #', perPage: 'Паказваць па', yearsF: 'Гады', reset: 'Скінуць', all: 'усе', prev: '← Назад', next: 'Наперад →', pageOf: 'стар. % з #', notFound: 'Нічога не знайшлося.', noIndex: 'Індэкс гэтай парафіі рыхтуецца да публікацыі.',
+    showMore: 'Паказаць яшчэ', shown: 'Паказана % з #', perPage: 'Паказваць па', checked: 'зверана са сканам', checkedN: 'зверана ўручную: %', yearsF: 'Гады', reset: 'Скінуць', all: 'усе', prev: '← Назад', next: 'Наперад →', pageOf: 'стар. % з #', notFound: 'Нічога не знайшлося.', noIndex: 'Індэкс гэтай парафіі рыхтуецца да публікацыі.',
     searchTitle: 'Пошук па запісах', searchHint: 'Шукае ва ўсіх апублікаваных парафіях. Разумее розныя напісанні: «Піётровіч», «piotrovich» і «Piotrowicz» знойдуць адно і тое ж.',
     parish: 'Парафія', type: 'Тып', date: 'Дата', person: 'Запіс', loading: 'Загрузка…'
   },
@@ -56,7 +56,7 @@ const I18N = {
     back: '← Map', finds: 'Interesting finds', moreFinds: 'more finds ↻', byYear: 'Records by year', hover: 'Hover over a bar',
     year: '', dlTitle: 'Download the full parish index', dlText: 'The “for AI” file is a single text file with column descriptions: upload it to Claude or ChatGPT and ask questions about the records.',
     sourcesTitle: 'Sources', code: 'Archive reference', years: 'Years', what: 'Indexed', scans: 'Scans',
-    showMore: 'Show more', shown: 'Showing % of #', perPage: 'Per page', yearsF: 'Years', reset: 'Reset', all: 'all', prev: '← Previous', next: 'Next →', pageOf: 'page % of #', notFound: 'Nothing found.', noIndex: 'The index of this parish is being prepared.',
+    showMore: 'Show more', shown: 'Showing % of #', perPage: 'Per page', checked: 'checked against the scan', checkedN: 'checked by hand: %', yearsF: 'Years', reset: 'Reset', all: 'all', prev: '← Previous', next: 'Next →', pageOf: 'page % of #', notFound: 'Nothing found.', noIndex: 'The index of this parish is being prepared.',
     searchTitle: 'Search records', searchHint: 'Searches all published parishes. Understands spelling variants: “Пиотрович”, “piotrovich” and “Piotrowicz” find the same people.',
     parish: 'Parish', type: 'Type', date: 'Date', person: 'Record', loading: 'Loading…'
   }
@@ -140,6 +140,42 @@ function parseCSV(text) {
 async function loadJSON(url) { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error(url); return r.json(); }
 async function loadCSV(url) { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error(url); return parseCSV(await r.text()); }
 
+/* Google-таблица прихода — главная копия; если она недоступна, берём запасную копию с сайта */
+const SHEET_TABS = { kreshchenija: 'Крещения', braki: 'Браки', pogrebenija: 'Погребения' };
+const sheetCSV = (id, name) => `https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(name)}`;
+const sheetXLSX = (id) => `https://docs.google.com/spreadsheets/d/${id}/export?format=xlsx`;
+async function loadSheet(id, name, needCol) {
+  const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 10000);
+  try {
+    const r = await fetch(sheetCSV(id, name), { signal: ctl.signal, cache: 'no-store' });
+    if (!r.ok) throw new Error(name);
+    const rows = parseCSV(await r.text());
+    if (!rows.length || !(needCol in rows[0])) throw new Error(name);
+    return rows;
+  } finally { clearTimeout(tm); }
+}
+async function loadRecords(data, tp) {
+  if (data.sheet) { try { return await loadSheet(data.sheet, SHEET_TABS[tp], 'ID'); } catch (e) { /* запасная копия */ } }
+  return loadCSV(data.records[tp]);
+}
+const tri = (r, base) => ({ ru: r[base + ' RU'] || '', be: r[base + ' BE'] || '', en: r[base + ' EN'] || '' });
+async function loadParish(id) {
+  const data = await loadJSON(`data/parishes/${encodeURIComponent(id)}.json`);
+  if (!data.sheet) return data;
+  const [f, p] = await Promise.allSettled([loadSheet(data.sheet, 'Находки', 'Текст RU'), loadSheet(data.sheet, 'Приход', 'RU')]);
+  if (f.status === 'fulfilled') {
+    const finds = f.value.filter((r) => r['Текст RU'] && (r['Показывать'] || '').trim().toLowerCase() !== 'нет')
+      .map((r) => ({ id: r.ID, kind: /факт|fact/i.test(r['Вид']) ? 'fact' : 'record', date: r['Дата'], source: r['Источник'], tag: tri(r, 'Ярлык'), text: tri(r, 'Текст'), long: tri(r, 'Полный текст') }));
+    if (finds.length) data.finds = finds;
+  }
+  if (p.status === 'fulfilled') {
+    const KEY = { 'Название': 'name', 'Церковь': 'church', 'Описание': 'description', 'Подпись к графику': 'chartNote' };
+    p.value.forEach((r) => { const k = KEY[(r['Поле'] || '').trim()]; if (k && r.RU) data[k] = { ru: r.RU, be: r.BE, en: r.EN }; });
+  }
+  return data;
+}
+const isChecked = (r) => /^(да|так|yes|✓|\+)$/i.test((r['Проверено'] || '').trim());
+
 /* записи в единый вид: дата, главное, детали, деревня, источник */
 const TYPES = ['kreshchenija', 'braki', 'pogrebenija'];
 const TYPE_KEY = { kreshchenija: 'b', braki: 'm', pogrebenija: 'd' };
@@ -148,6 +184,8 @@ function shape(type, r) {
   if (type === 'kreshchenija') return { date: dt, year: r['Год'], a: [r['Имя ребёнка'], r['Имя при миропомазании'] && r['Имя при миропомазании'] !== '—' ? 'мир. ' + r['Имя при миропомазании'] : ''].filter(Boolean).join(', '), b: [[r['Отец'], r['Мать']].filter((x) => x && x !== '—').join(' и '), r['Фамилия (как в книге)']].filter(Boolean).join(' · '), c: r['Деревня / откуда кумовья'], e: [r['Восприемник'], r['Восприемница']].filter((x) => x && x !== '—').join(', '), s: r['Лист'] };
   if (type === 'braki') return { date: dt, year: r['Год'], a: r['Жених'] + (r['Жених: М/В'] === 'В' ? ', вдовец' : ''), b: r['Невеста'] + (r['Невеста: Д/В'] === 'В' ? ', вдова' : ''), c: [r['Жених откуда'], r['Невеста откуда']].filter((x, i, arr) => x && x !== '—' && arr.indexOf(x) === i).join(' / '), e: r['Свидетели'], s: r['Лист'] };
   return { date: dt, year: r['Год'], a: r['Умерший'], b: r['Возраст'], c: r['Деревня'], e: '', s: r['Лист'] };
+}
+function shapeRow(type, r) { const s = shape(type, r); s.id = r.ID || ''; s.ok = isChecked(r); return s;
 }
 const COLS = {
   kreshchenija: { ru: ['Дата', 'Ребёнок', 'Родители и фамилия', 'Деревня', 'Восприемники', 'Источник'], be: ['Дата', 'Дзіця', 'Бацькі і прозвішча', 'Вёска', 'Хросныя', 'Крыніца'], en: ['Date', 'Child', 'Parents, surname', 'Village', 'Godparents', 'Source'] },

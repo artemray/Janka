@@ -91,7 +91,7 @@
   async function select(id) {
     selected = id; factIndex = 0; drawMarkers();
     const p = places.find((x) => x.id === id);
-    if (!parishCache[id]) { try { parishCache[id] = await loadJSON(`data/parishes/${id}.json`); } catch (e) { parishCache[id] = { finds: [] }; } }
+    if (!parishCache[id]) { try { parishCache[id] = await loadParish(id); } catch (e) { parishCache[id] = { finds: [] }; } }
     renderCard(p, parishCache[id]);
   }
 

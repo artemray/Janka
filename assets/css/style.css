@@ -177,3 +177,4 @@ td.nowrap { white-space: nowrap; font-variant-numeric: tabular-nums; }
 @media (max-width: 600px) { .series .lab { width: 76px; } .axis { margin-left: 88px; } .card { border-left: 0; border-top: 1px solid var(--line2); } }
 
 .bars span { cursor: pointer; }
+.ok { color: var(--teal); font-weight: 700; cursor: help; }

@@ -6,9 +6,10 @@
   const $ = (s) => document.getElementById(s);
   $('back').textContent = t('back');
   let data;
-  try { data = await loadJSON(`data/parishes/${encodeURIComponent(id)}.json`); }
+  try { data = await loadParish(id); }
   catch (e) { $('desc').textContent = t('notFound'); return; }
 
+  const raw = {};
   document.title = `${pick(data.name)} — Янка | Janka`;
   $('hero').innerHTML = `${data.panorama ? `<img src="${esc(data.panorama)}" alt="">` : ''}
     <div><h1>${esc(pick(data.name))}</h1><p>${riteBadge(data.rite, 16)}${esc(pick(data.church))}</p></div>`;
@@ -56,7 +57,30 @@
     $('dl-sec').hidden = false;
     $('dl-title').textContent = t('dlTitle');
     $('dl-text').textContent = t('dlText');
-    $('dl-links').innerHTML = data.downloads.map((d) => `<a href="${esc(d.href)}" download${d.primary ? ' class="primary"' : ''}>${esc(d.label)}</a>`).join('');
+    /* с Google-таблицей: Excel и CSV — свежие из таблицы, файл «для ИИ» собирается из загруженных записей */
+    const fresh = (d) => {
+      if (!data.sheet) return d.href;
+      if (/\.xlsx$/.test(d.href)) return sheetXLSX(data.sheet);
+      const tp = TYPES.find((x) => d.href.includes(x + '.csv'));
+      return tp ? sheetCSV(data.sheet, SHEET_TABS[tp]) : d.href;
+    };
+    $('dl-links').innerHTML = data.downloads.map((d, i) => `<a href="${esc(fresh(d))}" data-i="${i}" download${d.primary ? ' class="primary"' : ''}>${esc(d.label)}</a>`).join('');
+    const ai = data.downloads.findIndex((d) => /\.txt$/.test(d.href));
+    const aiLink = ai >= 0 && $('dl-links').querySelector(`[data-i="${ai}"]`);
+    if (aiLink && data.sheet) aiLink.addEventListener('click', async (e) => {
+      if (!Object.keys(raw).length) return;
+      e.preventDefault();
+      let head = '';
+      try { const txt = await (await fetch(data.downloads[ai].href, { cache: 'no-cache' })).text(); head = txt.split('\n## ')[0].trimEnd() + '\n'; } catch (er) {}
+      const q = (v) => (/[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v);
+      const body = TYPES.filter((tp) => raw[tp]).map((tp) => {
+        const cols = Object.keys(raw[tp][0] || {});
+        return `\n## ${SHEET_TABS[tp]}\n` + [cols.map(q).join(','), ...raw[tp].map((r) => cols.map((c) => q(r[c] || '')).join(','))].join('\n');
+      }).join('\n');
+      const url = URL.createObjectURL(new Blob([head + body + '\n'], { type: 'text/plain;charset=utf-8' }));
+      const tmp = document.createElement('a'); tmp.href = url; tmp.download = data.downloads[ai].href.split('/').pop(); document.body.appendChild(tmp); tmp.click(); tmp.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 2000);
+    });
   }
 
   if (!data.records) { $('no-index').hidden = false; $('no-index').textContent = t('noIndex'); return; }
@@ -64,8 +88,9 @@
   /* записи */
   const recs = {};
   await Promise.all(TYPES.map(async (tp) => {
-    const rows = await loadCSV(data.records[tp]);
-    recs[tp] = rows.map((r) => { const s = shape(tp, r); s.words = words([s.a, s.b, s.c, s.e].join(' ')); return s; });
+    const rows = await loadRecords(data, tp);
+    raw[tp] = rows;
+    recs[tp] = rows.map((r) => { const s = shapeRow(tp, r); s.words = words([s.a, s.b, s.c, s.e].join(' ')); return s; });
   }));
 
   /* график по годам */
@@ -141,7 +166,7 @@
     const pages = Math.max(1, Math.ceil(list.length / size));
     if (page >= pages) page = pages - 1;
     const from = page * size;
-    $('tbody').innerHTML = list.slice(from, from + size).map((r) => `<tr><td class="nowrap">${esc(fmtDate(r.date))}</td><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${esc(r.c)}</td><td>${esc(r.e)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
+    $('tbody').innerHTML = list.slice(from, from + size).map((r) => `<tr><td class="nowrap">${esc(fmtDate(r.date))}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${esc(r.c)}</td><td>${esc(r.e)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
     $('more').innerHTML = `<div class="pager">
       <label>${esc(t('perPage'))} <select id="per">${[25, 50, 100, 200, 0].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n || esc(t('all'))}</option>`).join('')}</select></label>
       ${pages > 1 ? `<span class="pages"><button type="button" id="pg-prev"${page === 0 ? ' disabled' : ''}>${esc(t('prev'))}</button><span>${esc(t('pageOf').replace('%', page + 1).replace('#', pages))}</span><button type="button" id="pg-next"${page >= pages - 1 ? ' disabled' : ''}>${esc(t('next'))}</button></span>` : ''}</div>`;
@@ -150,6 +175,8 @@
     if (pv) pv.addEventListener('click', () => { page--; drawTable(); });
     if (nx) nx.addEventListener('click', () => { page++; drawTable(); });
     $('count').textContent = list.length ? t('shown').replace('%', `${(from + 1).toLocaleString('ru-RU')}–${Math.min(from + size, list.length).toLocaleString('ru-RU')}`).replace('#', list.length.toLocaleString('ru-RU')) : '';
+    const okN = recs[tab].filter((r) => r.ok).length;
+    if (okN) $('count').textContent += ' · ' + t('checkedN').replace('%', `${okN.toLocaleString('ru-RU')} из ${recs[tab].length.toLocaleString('ru-RU')}`.replace(' из ', LANG === 'en' ? ' of ' : LANG === 'be' ? ' з ' : ' из '));
   }
   drawTable();
 })();

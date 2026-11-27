@@ -13,11 +13,11 @@
   const places = await loadJSON('data/places.json');
   const all = [];
   for (const p of places.filter((x) => x.page)) {
-    let data; try { data = await loadJSON(`data/parishes/${p.id}.json`); } catch (e) { continue; }
+    let data; try { data = await loadJSON(`data/parishes/${encodeURIComponent(p.id)}.json`); } catch (e) { continue; }
     if (!data.records) continue;
     await Promise.all(TYPES.map(async (tp) => {
-      const rows = await loadCSV(data.records[tp]);
-      rows.forEach((r) => { const s = shape(tp, r); s.tp = tp; s.pid = p.id; s.pname = pick(p.name); s.words = words([s.a, s.b, s.c, s.e].join(' ')); all.push(s); });
+      const rows = await loadRecords(data, tp);
+      rows.forEach((r) => { const s = shapeRow(tp, r); s.tp = tp; s.pid = p.id; s.pname = pick(p.name); s.words = words([s.a, s.b, s.c, s.e].join(' ')); all.push(s); });
     }));
   }
   let limit = 100;
@@ -28,7 +28,7 @@
     const match = makeMatcher(q);
     const hits = all.filter((r) => match(r.words));
     $('thead').innerHTML = `<tr><th>${esc(t('parish'))}</th><th>${esc(t('type'))}</th><th>${esc(t('date'))}</th><th>${esc(t('person'))}</th><th></th><th></th></tr>`;
-    $('tbody').innerHTML = hits.slice(0, limit).map((r) => `<tr><td><a href="prihod.html?p=${encodeURIComponent(r.pid)}">${esc(r.pname)}</a></td><td>${esc(t(TYPE_KEY[r.tp]))}</td><td class="nowrap">${esc(fmtDate(r.date))}</td><td>${esc(r.a)}</td><td>${esc([r.b, r.c].filter(Boolean).join(' · '))}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
+    $('tbody').innerHTML = hits.slice(0, limit).map((r) => `<tr><td><a href="prihod.html?p=${encodeURIComponent(r.pid)}">${esc(r.pname)}</a></td><td>${esc(t(TYPE_KEY[r.tp]))}</td><td class="nowrap">${esc(fmtDate(r.date))}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.a)}</td><td>${esc([r.b, r.c].filter(Boolean).join(' · '))}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
     $('more').innerHTML = hits.length > limit ? `<button type="button">${esc(t('showMore'))}</button>` : '';
     const mb = $('more').querySelector('button'); if (mb) mb.addEventListener('click', () => { limit += 200; run(); });
     $('count').textContent = t('shown').replace('%', Math.min(limit, hits.length).toLocaleString('ru-RU')).replace('#', hits.length.toLocaleString('ru-RU'));
