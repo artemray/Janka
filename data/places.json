@@ -76,5 +76,31 @@
   "icon": "img/pryluki-icon.webp",
   "page": true,
   "alt": "Прилуки Прылукі Przyłuki Pryłuki Priluki"
+ },
+ {
+  "id": "kijaviec",
+  "name": {
+   "ru": "Киевец",
+   "be": "Кіявец",
+   "en": "Kijaviec"
+  },
+  "church": {
+   "ru": "Киевецкая приходская церковь, униатская",
+   "be": "Кіявецкая парафіяльная царква, уніяцкая",
+   "en": "Kijaviec parish church, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.9836,
+  "lng": 26.8881,
+  "coverage": 1,
+  "years": "1801–1811",
+  "stats": {
+   "b": 217,
+   "m": 46,
+   "d": 134
+  },
+  "icon": "img/kijaviec-icon.webp",
+  "page": true,
+  "alt": "Киевец Кіявец Kijowiec Kijaviec Kievets"
  }
 ]

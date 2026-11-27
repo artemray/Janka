@@ -1,0 +1,527 @@
+{
+ "id": "kijaviec",
+ "name": {
+  "ru": "Киевец",
+  "be": "Кіявец",
+  "en": "Kijaviec"
+ },
+ "church": {
+  "ru": "Киевецкая приходская церковь, униатская · Минский повет",
+  "be": "Кіявецкая парафіяльная царква, уніяцкая · Мінскі павет",
+  "en": "Kijaviec parish church, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "panorama": "img/kijaviec-panorama.webp",
+ "description": {
+  "ru": "Униатская приходская церковь в Киевце Минского повета и деканата; в начале XIX века Киевец в книгах назван местечком. Приходом управляли администраторы Климент Мошкевич (1801–1806) и Мацей Сасиновский (1808–1811). В приход входили Галимцы, Подневичи, Гуды, Дружичи, Хоружи и другие деревни. Позже церковь стала православной Свято-Троицкой; сейчас Киевец — деревня Воложинского района.",
+  "be": "Уніяцкая парафіяльная царква ў Кіяўцы Мінскага павета і дэканата; у пачатку XIX стагоддзя Кіявец у кнігах названы мястэчкам. Парафіяй кіравалі адміністратары Клімент Машкевіч (1801–1806) і Мацей Сасіноўскі (1808–1811). У парафію ўваходзілі Галімцы, Падневічы, Гуды, Дружычы, Харужы і іншыя вёскі. Пазней царква стала праваслаўнай Свята-Троіцкай; цяпер Кіявец — вёска Валожынскага раёна.",
+  "en": "The Uniate parish church in Kijaviec, Minsk district and deanery; in the early 19th century the registers call Kijaviec a small town. The parish was run by the administrators Klemens Moszkiewicz (1801–1806) and Maciej Sasinowski (1808–1811). It included Halimcy, Padnievičy, Hudy, Družyčy, Charužy and other villages. The church later became the Orthodox Church of the Holy Trinity; today Kijaviec is a village in Valožyn district."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/kijaviec/kreshchenija.csv",
+  "braki": "data/parishes/kijaviec/braki.csv",
+  "pogrebenija": "data/parishes/kijaviec/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/kijaviec-1801-1811-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/kijaviec-1801-1811.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/kijaviec/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/kijaviec/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/kijaviec/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "1801 — с мая; 1802 — только крещения; 1807 — копий нет",
+  "be": "1801 — з мая; 1802 — толькі хросты; 1807 — копій няма",
+  "en": "1801 from May only; 1802 baptisms only; no copies for 1807"
+ },
+ "finds": [
+  {
+   "id": "KIJ-F-01",
+   "kind": "record",
+   "date": "10.05.1801",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 448",
+   "tag": {
+    "ru": "Убит молнией",
+    "be": "Забіты маланкай",
+    "en": "Killed by lightning"
+   },
+   "text": {
+    "ru": "В Дружичах пятидесятилетний Франциск Шулевич(?) погиб «случайной смертью от молнии».",
+    "be": "У Дружычах пяцідзесяцігадовы Францішак Шулевіч(?) загінуў «выпадковай смерцю ад маланкі».",
+    "en": "In Družyčy fifty-year-old Franciszek Szulewicz(?) died “an accidental death by lightning”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-02",
+   "kind": "record",
+   "date": "20.07.1806",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 459об",
+   "tag": {
+    "ru": "На сенокосе",
+    "be": "На сенакосе",
+    "en": "At the haymaking"
+   },
+   "text": {
+    "ru": "Янка Хоружий(?) из Хоружей, 50 лет, погиб «случайной смертью» на сенокосе; парох отметил, что на Пасху он исповедовался.",
+    "be": "Янка Харужы(?) з Харужаў, 50 гадоў, загінуў «выпадковай смерцю» на сенакосе; парах адзначыў, што на Вялікдзень ён спавядаўся.",
+    "en": "Janka Choruży(?) of Charužy, 50, died “an accidental death” at the haymaking; the priest noted that he had confessed at Easter."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-03",
+   "kind": "record",
+   "date": "23.09.1801",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 450",
+   "tag": {
+    "ru": "Внезапно в 25 лет",
+    "be": "Раптоўна ў 25 гадоў",
+    "en": "Suddenly at 25"
+   },
+   "text": {
+    "ru": "В Галимцах двадцатипятилетняя Агата(?) Хвилько(?) «внезапно рассталась со светом», не успев принять последних таинств.",
+    "be": "У Галімцах дваццаціпяцігадовая Агата(?) Хвілька(?) «раптоўна рассталася са светам», не паспеўшы прыняць апошніх сакрамэнтаў.",
+    "en": "In Halimcy twenty-five-year-old Agata(?) Chwiłko(?) “suddenly parted from the world” before receiving the last sacraments."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-04",
+   "kind": "record",
+   "date": "27.10.1805",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 457",
+   "tag": {
+    "ru": "Сто лет",
+    "be": "Сто гадоў",
+    "en": "A hundred years"
+   },
+   "text": {
+    "ru": "Похоронена Кастуся, жена Янки Трацяка, — по книге ей было сто лет.",
+    "be": "Пахавана Кастуся, жонка Янкі Трацяка, — паводле кнігі, ёй было сто гадоў.",
+    "en": "Kastusia, wife of Janka Traciak, is buried — according to the register she was a hundred years old."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-05",
+   "kind": "record",
+   "date": "05.03.1808",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, лл. 460, 460об",
+   "tag": {
+    "ru": "Два по 96",
+    "be": "Два па 96",
+    "en": "Two aged 96"
+   },
+   "text": {
+    "ru": "В 1808 году похоронили двух девяностошестилетних(?): Леона Харевича из Петрович и Марианну Маргелевич из Новосёлок.",
+    "be": "У 1808 годзе пахавалі двух дзевяносташасцігадовых(?): Лявона Харэвіча з Пятровічаў і Марыяну Маргелевіч з Навасёлак.",
+    "en": "In 1808 two people aged 96(?) were buried: Leon Charewicz of Piatrovičy and Marianna Margielewicz of Navasiołki."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-06",
+   "kind": "record",
+   "date": "28.03.1805",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 456",
+   "tag": {
+    "ru": "Вместе до конца",
+    "be": "Разам да канца",
+    "en": "Together to the end"
+   },
+   "text": {
+    "ru": "В Дружичах умер 85-летний Щепан Трацяк, а через шесть дней — его жена Ганнуся(?), 69 лет.",
+    "be": "У Дружычах памёр 85-гадовы Шчэпан Трацяк, а праз шэсць дзён — яго жонка Ганнуся(?), 69 гадоў.",
+    "en": "In Družyčy 85-year-old Szczepan Traciak died, and six days later his wife Hanusia(?), aged 69."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-07",
+   "kind": "fact",
+   "date": "1805",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, лл. 448–457",
+   "tag": {
+    "ru": "Копиист повторился",
+    "be": "Перапісчык паўтарыўся",
+    "en": "The copyist repeated himself"
+   },
+   "text": {
+    "ru": "Копия погребений 1805 года повторяет около десятка записей 1801 и 1804 годов — те же имена и почти те же дни; хотя в заголовке писарь клялся, что переписал «вернейше».",
+    "be": "Копія пахаванняў 1805 года паўтарае каля дзесятка запісаў 1801 і 1804 гадоў — тыя ж імёны і амаль тыя ж дні; хоць у загалоўку пісар клаўся, што перапісаў «найдакладней».",
+    "en": "The 1805 copy of burials repeats about ten entries from 1801 and 1804 — the same names and almost the same days — although the heading swears it was copied “most faithfully”."
+   },
+   "long": {
+    "ru": "В копиях для консистории каждый год переписывали заново, и в заголовке администратор уверял, что копия сделана «вернейше». Но в погребениях 1805 года стоят те же дети, что в 1801-м: Кристина Гуд, 1 год, 14 июля; Теодора Гуд, 3 года, 9 июня; шестинедельная дочь Теодора Харевича — и ещё полдюжины записей из 1804 года со сдвигом на несколько дней. Похоже, писарь заполнил недостающий год старыми записями — для исследователя это повод перепроверять такие строки.",
+    "be": "У копіях для кансісторыі кожны год перапісвалі нанова, і ў загалоўку адміністратар запэўніваў, што копія зроблена «найдакладней». Але ў пахаваннях 1805 года стаяць тыя ж дзеці, што ў 1801-м: Крысціна Гуд, 1 год, 14 ліпеня; Тэадора Гуд, 3 гады, 9 чэрвеня; шасцітыднёвая дачка Тодара Харэвіча — і яшчэ паўтузіна запісаў з 1804 года са зрухам на некалькі дзён. Падобна, пісар запоўніў год, якога не хапала, старымі запісамі — для даследчыка гэта нагода пераправяраць такія радкі.",
+    "en": "Each year’s copy for the consistory was written out afresh, and the administrator assured in the heading that it was copied “most faithfully”. Yet the 1805 burials contain the same children as 1801: Krystyna Hud, 1, on 14 July; Teodora Hud, 3, on 9 June; Teodor Charewicz’s six-week-old daughter — plus half a dozen entries from 1804 shifted by a few days. The clerk apparently filled a missing year with old entries — a reason for researchers to double-check such lines."
+   }
+  },
+  {
+   "id": "KIJ-F-08",
+   "kind": "record",
+   "date": "03.08.1802",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 424",
+   "tag": {
+    "ru": "Подчаший в кумовьях",
+    "be": "Падчашы ў кумах",
+    "en": "A cupbearer as godfather"
+   },
+   "text": {
+    "ru": "Крестьянскую дочь из Подневич крестит пан Тадеуш Жебровский, подчаший венденский(?).",
+    "be": "Сялянскую дачку з Падневічаў хрысціць пан Тадэвуш Жэброўскі, падчашы вендэнскі(?).",
+    "en": "A peasant girl from Padnievičy is baptised with Tadeusz Żebrowski, cupbearer of Wenden(?), as godfather."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-09",
+   "kind": "record",
+   "date": "27.08.1811",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 446об",
+   "tag": {
+    "ru": "Жена судьи",
+    "be": "Жонка суддзі",
+    "en": "The judge’s wife"
+   },
+   "text": {
+    "ru": "У крестьянского сына из Дружич кумовья из Киевецкого двора — ротмистр и Елена Домейко, жена виленского судьи(?).",
+    "be": "У сялянскага сына з Дружычаў кумы з Кіявецкага двара — ротмістр і Алена Дамейка, жонка віленскага суддзі(?).",
+    "en": "A peasant boy from Družyčy has godparents from the Kijaviec manor — a cavalry captain and Helena Domeyko, wife of a Vilnius judge(?)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-10",
+   "kind": "record",
+   "date": "04.12.1810",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 445",
+   "tag": {
+    "ru": "Поручик и скарбникова",
+    "be": "Паручнік і скарбнікава",
+    "en": "A lieutenant and a treasurer’s wife"
+   },
+   "text": {
+    "ru": "Сына Якуба Шишляка(?) из Вроблевщины крестят поручик бывших польских войск и жена минского скарбника(?).",
+    "be": "Сына Якуба Шышляка(?) з Врублеўшчыны хрысцяць паручнік былых польскіх войскаў і жонка мінскага скарбніка(?).",
+    "en": "Jakub Szyszlak’s(?) son from Vrublieŭščyna is baptised by a lieutenant of the former Polish army and the wife of the Minsk treasurer(?)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-11",
+   "kind": "record",
+   "date": "10.01.1809",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 442",
+   "tag": {
+    "ru": "Шляхта у мещан",
+    "be": "Шляхта ў мяшчан",
+    "en": "Gentry for townsfolk"
+   },
+   "text": {
+    "ru": "Дочь Яна Трацяка крестят хорунжий(?) и жена витебского ротмистра(?) — знатные кумовья для простой семьи.",
+    "be": "Дачку Яна Трацяка хрысцяць харужы(?) і жонка віцебскага ротмістра(?) — знатныя кумы для простай сям’і.",
+    "en": "Jan Trzeciak’s daughter is baptised by a standard-bearer(?) and the wife of a Vitebsk cavalry captain(?) — grand godparents for a simple family."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-12",
+   "kind": "record",
+   "date": "24.07.1810",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 444об",
+   "tag": {
+    "ru": "Адам и Ева",
+    "be": "Адам і Ева",
+    "en": "Adam and Eve"
+   },
+   "text": {
+    "ru": "В Галимцах у Александра и Цецилии Супрон родились близнецы — их назвали Адамом и Евой.",
+    "be": "У Галімцах у Аляксандра і Цэцыліі Супрон нарадзіліся блізняты — іх назвалі Адамам і Евай.",
+    "en": "In Halimcy twins were born to Aleksander and Cecylia Supron — they were named Adam and Ewa."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-13",
+   "kind": "record",
+   "date": "24.12.1801",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, лл. 420об–421",
+   "tag": {
+    "ru": "Кума ниоткуда",
+    "be": "Кума ніадкуль",
+    "en": "A godmother from nowhere"
+   },
+   "text": {
+    "ru": "В сочельник крещён Адам, сын Маруси Сапловны(?) и неизвестного отца; про куму записано: «неведомо откуда».",
+    "be": "На Куццю ахрышчаны Адам, сын Марусі Сапловны(?) і невядомага бацькі; пра куму запісана: «невядома адкуль».",
+    "en": "On Christmas Eve Adam was baptised, son of Marysia Saplówna(?) and an unknown father; of the godmother the register says “from who knows where”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-14",
+   "kind": "record",
+   "date": "04.09.1810",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 444об",
+   "tag": {
+    "ru": "Дитя из усадьбы",
+    "be": "Дзіця з сядзібы",
+    "en": "A child of the manor"
+   },
+   "text": {
+    "ru": "Во дворе Тупальщина крещён внебрачный Виктор; кумовья — шляхтичи, хорунжий Винцент Жебровский(?) и панна Габович(?).",
+    "be": "У двары Тупальшчына ахрышчаны пазашлюбны Віктар; кумы — шляхта, харужы Вінцэнт Жэброўскі(?) і панна Габовіч(?).",
+    "en": "At the Tupalščyna manor the illegitimate Wiktor is baptised; the godparents are gentry — the standard-bearer Wincenty Żebrowski(?) and Miss Habowicz(?)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-15",
+   "kind": "record",
+   "date": "04.10.1801",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, л. 420",
+   "tag": {
+    "ru": "Эконом в кумовьях",
+    "be": "Эканом у кумах",
+    "en": "A steward as godfather"
+   },
+   "text": {
+    "ru": "Кумом дочери Иосифа Мавельского(?) стал Пётр Дроздовский, эконом соседнего двора.",
+    "be": "Кумам дачкі Юзафа Маўельскага(?) стаў Пётр Драздоўскі, эканом суседняга двара.",
+    "en": "The godfather of Józef Mawelski’s(?) daughter was Piotr Drozdowski, steward of a neighbouring manor."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-16",
+   "kind": "fact",
+   "date": "1802–1811",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, лл. 423об–446об",
+   "tag": {
+    "ru": "Местечко Киевец",
+    "be": "Мястэчка Кіявец",
+    "en": "The town of Kijaviec"
+   },
+   "text": {
+    "ru": "В книгах начала XIX века Киевец назван не деревней, а «местечком»: здесь жили Харевичи, Трацяки, Хоружие, Чуревичи.",
+    "be": "У кнігах пачатку XIX стагоддзя Кіявец названы не вёскай, а «мястэчкам»: тут жылі Харэвічы, Трацякі, Харужыя, Чурэвічы.",
+    "en": "In the early 19th-century registers Kijaviec is called not a village but a “miasteczko”, a small town: the Charewicz, Traciak, Choruży and Churewicz families lived here."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-17",
+   "kind": "fact",
+   "date": "1801–1811",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Октябрьские свадьбы",
+    "be": "Кастрычніцкія вяселлі",
+    "en": "October weddings"
+   },
+   "text": {
+    "ru": "Половину всех свадеб (23 из 46) сыграли в октябре, после окончания полевых работ.",
+    "be": "Палову ўсіх вяселляў (23 з 46) згулялі ў кастрычніку, пасля заканчэння палявых работ.",
+    "en": "Half of all weddings (23 of 46) took place in October, once the field work was over."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-18",
+   "kind": "fact",
+   "date": "1805",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, лл. 469–470",
+   "tag": {
+    "ru": "Год свадеб",
+    "be": "Год вяселляў",
+    "en": "The year of weddings"
+   },
+   "text": {
+    "ru": "1805 год — 11 свадеб, больше всех; четыре из них сыграли 21–22 октября.",
+    "be": "1805 год — 11 вяселляў, больш за ўсіх; чатыры з іх згулялі 21–22 кастрычніка.",
+    "en": "1805 had 11 weddings, the most of any year; four of them took place on 21–22 October."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-19",
+   "kind": "fact",
+   "date": "1801–1811",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Детская смертность",
+    "be": "Дзіцячая смяротнасць",
+    "en": "Child mortality"
+   },
+   "text": {
+    "ru": "Почти каждый второй похороненный (60 из 132) — ребёнок младше пяти лет.",
+    "be": "Амаль кожны другі пахаваны (60 з 132) — дзіця маладзейшае за пяць гадоў.",
+    "en": "Almost every second person buried (60 of 132) was a child under five."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-20",
+   "kind": "fact",
+   "date": "1801–1811",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Фамилии деревень",
+    "be": "Прозвішчы вёсак",
+    "en": "Village surnames"
+   },
+   "text": {
+    "ru": "Во многих деревнях жили одноимённые семьи: Гуды — в Гудах, Хоружие — в Хоружах, Сушы — в Суше(?), Трацяки — рядом с Трацяковщиной.",
+    "be": "У многіх вёсках жылі аднайменныя сем’і: Гуды — у Гудах, Харужыя — у Харужах, Сушы — у Сушы(?), Трацякі — побач з Трацякоўшчынай.",
+    "en": "Many villages were home to families of the same name: the Huds in Hudy, the Chorużys in Charužy, the Suszas in Susza(?), the Traciaks near Traciakoŭščyna."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-21",
+   "kind": "fact",
+   "date": "1801–1811",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1295, лл. 418–446об",
+   "tag": {
+    "ru": "Родня священника",
+    "be": "Сваякі святара",
+    "en": "The priest’s family"
+   },
+   "text": {
+    "ru": "Администратор Климент Мошкевич крестил, а его родня — Юстин и Марианна Мошкевичи — постоянно стояли в кумовьях; позже так же кумой бывала Марианна Сасиновская.",
+    "be": "Адміністратар Клімент Машкевіч хрысціў, а яго сваякі — Юстын і Марыяна Машкевічы — пастаянна былі кумамі; пазней гэтак жа кумой бывала Марыяна Сасіноўская.",
+    "en": "The administrator Klemens Moszkiewicz baptised, while his relatives Justyn and Marianna Moszkiewicz were constant godparents; later Marianna Sasinowska did the same."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KIJ-F-22",
+   "kind": "fact",
+   "date": "1801–1811",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Главные деревни",
+    "be": "Галоўныя вёскі",
+    "en": "The main villages"
+   },
+   "text": {
+    "ru": "Больше всего записей — из Галимцов, затем из Подневич, местечка Киевец, Люцинки(?) и Гудов; хоронили всех «на Киевецких могилках».",
+    "be": "Найбольш запісаў — з Галімцаў, потым з Падневічаў, мястэчка Кіявец, Люцынкі(?) і Гудоў; хавалі ўсіх «на Кіявецкіх могілках».",
+    "en": "Most entries come from Halimcy, then Padnievičy, the town of Kijaviec, Lucynka(?) and Hudy; everyone was buried “in the Kijaviec graveyard”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1295",
+   "years": "1801–1811",
+   "records": "крещения (217), браки (46), погребения (134)",
+   "link": ""
+  }
+ ],
+ "alt": "Киевец Кіявец Kijowiec Kijaviec Kievets",
+ "sheet": "1tZJS3NwrU_htus_OGHCrPKOJxtaHJxJBzzEX4LvKCQ8"
+}
