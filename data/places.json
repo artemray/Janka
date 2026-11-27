@@ -662,8 +662,8 @@
    "en": "Roman Catholic church"
   },
   "rite": "latin",
-  "lat": 53.8316,
-  "lng": 27.3385,
+  "lat": 53.810189,
+  "lng": 27.395573,
   "coverage": 1,
   "years": "1809–1844",
   "stats": {
@@ -671,9 +671,9 @@
    "m": 5,
    "d": 8
   },
-  "icon": null,
+  "icon": "img/haradzisca-kasciol-icon.webp",
   "page": true,
-  "alt": "Городище Гарадзішча Horodyszcze Haradzišča костёл касцёл kościół",
+  "alt": "Городище Гарадзішча Horodyszcze Haradzišča костёл касцёл kościół Волчковичи Ваўчковічы Wołczkowicze",
   "selective": true
  },
  {

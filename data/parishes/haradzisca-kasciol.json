@@ -11,10 +11,11 @@
   "en": "Roman Catholic church · Minsk district deanery"
  },
  "rite": "latin",
+ "panorama": "img/haradzisca-kasciol-panorama.webp",
  "description": {
-  "ru": "Римско-католический приход в Городище (Horodyszcze) Минского уездного деканата — не путать с Николаевской церковью того же села. Индекс — небольшие выборочные выписки из копий метрических книг 1809–1844 годов. В них крещения, браки 1838–1844 и погребения 1831–1840 годов.",
-  "be": "Рыма-каталіцкая парафія ў Гарадзішчы (Horodyszcze) Мінскага павятовага дэканата — не блытаць з Мікольскай царквой таго ж сяла. Індэкс — невялікія выбарачныя выпіскі з копій метрычных кніг 1809–1844 гадоў. У іх хрышчэнні, шлюбы 1838–1844 і пахаванні 1831–1840 гадоў.",
-  "en": "The Roman Catholic parish at Haradzišča (Horodyszcze), Minsk district deanery — not to be confused with the village's Church of St Nicholas. The index consists of a small set of extracts from copies of the registers for 1809–1844: baptisms, marriages of 1838–1844 and burials of 1831–1840."
+  "ru": "Римско-католический приход в Городище (Horodyszcze) Минского уездного деканата — не путать с Николаевской церковью того же села. Индекс — небольшие выборочные выписки из копий метрических книг 1809–1844 годов. В них крещения, браки 1838–1844 и погребения 1831–1840 годов. На картинке — Волчковичский деревянный костёл (освящён в 1810 г., с 1839 г. — центр прихода вместо городищенской каплицы). Художественная реконструкция по описанию около 1830 г. (Я. Ходько-Борейко): деревянный, на каменном подмурке, 7 × 4 сажени, три алтаря. Подлинных изображений не сохранилось; в 1904 г. на его месте построен каменный костёл.",
+  "be": "Рыма-каталіцкая парафія ў Гарадзішчы (Horodyszcze) Мінскага павятовага дэканата — не блытаць з Мікольскай царквой таго ж сяла. Індэкс — невялікія выбарачныя выпіскі з копій метрычных кніг 1809–1844 гадоў. У іх хрышчэнні, шлюбы 1838–1844 і пахаванні 1831–1840 гадоў. На малюнку — Ваўчковіцкі драўляны касцёл (асвечаны ў 1810 г., з 1839 г. — цэнтр парафіі замест гарадзішчанскай капліцы). Мастацкая рэканструкцыя паводле апісання каля 1830 г. (Я. Ходзька-Барэйка): драўляны, на каменным падмурку, 7 × 4 сажні, тры алтары. Сапраўдных выяў не захавалася; у 1904 г. на яго месцы пабудаваны мураваны касцёл.",
+  "en": "The Roman Catholic parish at Haradzišča (Horodyszcze), Minsk district deanery — not to be confused with the village's Church of St Nicholas. The index consists of a small set of extracts from copies of the registers for 1809–1844: baptisms, marriages of 1838–1844 and burials of 1831–1840. The picture shows the wooden church at Vaŭčkovičy (consecrated in 1810; from 1839 the parish centre in place of the Haradzišča chapel). It is an artistic reconstruction based on a description of about 1830 (J. Chodźko-Borejko): wooden, on a stone foundation, 7 × 4 sazhens, with three altars. No authentic images survive; a stone church was built on its site in 1904."
  },
  "records": {
   "kreshchenija": "data/parishes/haradzisca-kasciol/kreshchenija.csv",
@@ -185,6 +186,6 @@
    "link": ""
   }
  ],
- "alt": "Городище Гарадзішча Horodyszcze Haradzišča костёл касцёл kościół",
+ "alt": "Городище Гарадзішча Horodyszcze Haradzišča костёл касцёл kościół Волчковичи Ваўчковічы Wołczkowicze",
  "sheet": "1fiW1AB0As5XswTiwBb-39r1q7TFRjLCbTyDZEMwnRIM"
 }
