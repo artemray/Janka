@@ -109,11 +109,32 @@
     $('tabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
     drawTable();
   });
+  $('yrs-label').textContent = t('yearsF');
+  $('yfrom').placeholder = y0; $('yto').placeholder = y1;
+  [$('yfrom'), $('yto')].forEach((el) => { el.min = y0; el.max = y1; });
+  $('yclear').title = t('reset'); $('yclear').setAttribute('aria-label', t('reset'));
+  const yearVal = (el) => { const v = parseInt(el.value, 10); return v >= 1000 && v <= 2100 ? v : null; };
+  let ytimer;
+  ['yfrom', 'yto'].forEach((id) => $(id).addEventListener('input', () => { clearTimeout(ytimer); ytimer = setTimeout(() => { page = 0; drawTable(); }, 300); }));
+  $('yclear').addEventListener('click', () => { $('yfrom').value = ''; $('yto').value = ''; page = 0; drawTable(); });
+  $('series').addEventListener('click', (e) => {
+    const sp = e.target.closest('.bars span'); if (!sp) return;
+    const y = +sp.dataset.y, tp = sp.parentElement.dataset.tp;
+    const f = yearVal($('yfrom')), to = yearVal($('yto'));
+    if (e.shiftKey && (f || to)) { $('yfrom').value = Math.min(f || y, to || y, y); $('yto').value = Math.max(f || y, to || y, y); }
+    else { $('yfrom').value = y; $('yto').value = y; }
+    tab = tp; $('tabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.tp === tp)));
+    page = 0; drawTable();
+  });
   let timer; $('rq').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { page = 0; drawTable(); }, 200); });
   function drawTable() {
     const q = $('rq').value.trim();
     const match = q ? makeMatcher(q) : null;
-    const list = match ? recs[tab].filter((r) => match(r.words)) : recs[tab];
+    let a = yearVal($('yfrom')), b = yearVal($('yto'));
+    if (a && b && a > b) [a, b] = [b, a];
+    $('yclear').hidden = !a && !b;
+    const inYears = (r) => { if (!a && !b) return true; const y = parseInt(r.year, 10); return y && (!a || y >= a) && (!b || y <= b); };
+    const list = recs[tab].filter((r) => inYears(r) && (!match || match(r.words)));
     const cols = COLS[tab][LANG] || COLS[tab].ru;
     $('thead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
     const size = per > 0 ? per : list.length || 1;
@@ -126,8 +147,8 @@
       ${pages > 1 ? `<span class="pages"><button type="button" id="pg-prev"${page === 0 ? ' disabled' : ''}>${esc(t('prev'))}</button><span>${esc(t('pageOf').replace('%', page + 1).replace('#', pages))}</span><button type="button" id="pg-next"${page >= pages - 1 ? ' disabled' : ''}>${esc(t('next'))}</button></span>` : ''}</div>`;
     $('per').addEventListener('change', (e) => { per = +e.target.value; page = 0; try { localStorage.setItem('janka-per', per); } catch (er) {} drawTable(); });
     const pv = $('pg-prev'), nx = $('pg-next');
-    if (pv) pv.addEventListener('click', () => { page--; drawTable(); $('records-sec').scrollIntoView({ block: 'start' }); });
-    if (nx) nx.addEventListener('click', () => { page++; drawTable(); $('records-sec').scrollIntoView({ block: 'start' }); });
+    if (pv) pv.addEventListener('click', () => { page--; drawTable(); });
+    if (nx) nx.addEventListener('click', () => { page++; drawTable(); });
     $('count').textContent = list.length ? t('shown').replace('%', `${(from + 1).toLocaleString('ru-RU')}–${Math.min(from + size, list.length).toLocaleString('ru-RU')}`).replace('#', list.length.toLocaleString('ru-RU')) : '';
   }
   drawTable();
