@@ -134,15 +134,15 @@
   function renderCard(p, data) {
     const card = document.getElementById('card');
     const pct = Math.round((p.coverage || 0) * 100);
-    const status = p.coverage === 1 ? t('indexed') : p.coverage ? `${t('partly')} ${pct}%` : t('notPreserved');
+    const status = p.coverage === 1 ? t('indexed') : p.coverage ? `${t('partly')}${pct}%` : t('notPreserved');
     const finds = (data.finds || []);
     const f = finds.length ? finds[factIndex % finds.length] : null;
-    const stats = p.stats ? `<dl class="stats">${['b', 'm', 'd'].map((k) => `<div><dt>${esc(t(k))}</dt><dd>${p.stats[k].toLocaleString('ru-RU')}</dd></div>`).join('')}</dl>` : '';
+    const stats = `<dl class="stats">${['b', 'm', 'd'].map((k) => `<div><dt>${esc(t(k))}</dt><dd${p.stats ? '' : ' class="nil"'}>${p.stats && p.stats[k] != null ? p.stats[k].toLocaleString('ru-RU') : '—'}</dd></div>`).join('')}</dl>`;
     card.innerHTML = `
       <div><h2 class="ttl"><svg class="ti" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" style="color:${!p.coverage ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>${esc(pick(p.name))}</h2><span class="church">${esc(pick(p.church))}</span></div>
-      <span class="status"><span class="dot" style="background:conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)"></span>${esc(status)}${p.years ? ' · ' + esc(p.years) : ''}</span>
+      <span class="status"><span class="dot" style="background:conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)"></span><span class="st">${esc(status)}${p.years ? ` · <span class="yrs-c">${esc(p.years)}</span>` : ''}</span></span>
       ${stats}
-      ${f ? `<figure class="quote"><figcaption><span><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}">${esc(pick(f.tag))}</b> · ${esc(f.date)}</span><button type="button" id="next-fact">${esc(t('another'))}</button></figcaption><blockquote>${esc(pick(f.text))}</blockquote><span>${esc(f.source)}</span></figure>` : ''}
+      ${f ? `<figure class="quote"><figcaption><span class="fc"><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}" title="${esc(pick(f.tag))}">${esc(pick(f.tag))}</b><span class="fd">&nbsp;· ${esc(f.date)}</span></span><button type="button" id="next-fact" title="${esc(t('anotherT'))}" aria-label="${esc(t('anotherT'))}">${esc(t('another'))}</button></figcaption><blockquote>${esc(pick(f.text))}</blockquote><span>${esc(f.source)}</span></figure>` : ''}
       ${p.page ? `<a class="btn-line" href="prihod.html?p=${encodeURIComponent(p.id)}">${esc(t('openParish'))}</a>` : ''}`;
     const nb = document.getElementById('next-fact');
     if (nb) nb.addEventListener('click', () => { factIndex++; renderCard(p, data); });

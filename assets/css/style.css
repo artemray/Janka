@@ -43,7 +43,7 @@ img { max-width: 100%; }
 /* map block */
 .mapbox { display: flex; flex-wrap: wrap; border-radius: 12px; overflow: hidden; background: var(--paper); box-shadow: 0 1px 0 var(--line), 0 12px 32px rgba(43,39,35,.10); }
 #map { flex: 999 1 560px; height: 454px; background: #EDF0E6; }
-.card { flex: 1 1 320px; height: 454px; overflow: hidden; display: flex; flex-direction: column; gap: 12px; padding: 18px 20px; border-left: 1px solid var(--line2); }
+.card { flex: 1 1 340px; height: 454px; overflow: hidden; display: flex; flex-direction: column; gap: 12px; padding: 18px 20px; border-left: 1px solid var(--line2); }
 @media (max-width: 900px) { .card { height: auto; } }
 .card h2 { margin: 0; font: 700 26px/1.15 var(--serif); hyphens: auto; }
 .card .church { display: block; margin-top: 2px; font-size: 14px; color: var(--muted); }
@@ -211,3 +211,13 @@ td.nowrap { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .card h2.ttl .ti { margin-right: 4px; vertical-align: -1px; }
 .card h2.ttl .ti.house { vertical-align: -2.7px; }
 .empty-v { margin: 0; font: 15px/1.5 var(--serif); color: var(--ink2); }
+
+/* карточка храма держит одну раскладку: статус в одну строку, числа всегда на месте, дата записи не обрезается */
+.status { white-space: nowrap; min-width: 0; }
+.status .dot { flex: none; }
+.status .st { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.status .yrs-c { white-space: nowrap; }
+.stats dd.nil { color: #B9AE98; }
+.quote figcaption > span.fc { display: flex; min-width: 0; overflow: hidden; text-overflow: clip; }
+.quote figcaption .fc b { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.quote figcaption .fc .fd { flex: none; white-space: nowrap; }
