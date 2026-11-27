@@ -260,58 +260,6 @@
   "alt": "Рудица Рудзіца Старая Рудица Rudzica Rudzica Ruditsa"
  },
  {
-  "id": "jezierska",
-  "name": {
-   "ru": "Езерская церковь",
-   "be": "Езерская царква",
-   "en": "Jezioro church"
-  },
-  "church": {
-   "ru": "униатская",
-   "be": "уніяцкая",
-   "en": "Uniate"
-  },
-  "rite": "east",
-  "lat": 53.632175,
-  "lng": 27.454303,
-  "coverage": 1,
-  "years": "1787–1817",
-  "stats": {
-   "b": 1076,
-   "m": 249,
-   "d": 122
-  },
-  "icon": null,
-  "page": true,
-  "alt": "Езерская Озеро Возера Jezioro Jezierska Ozero"
- },
- {
-  "id": "krysava",
-  "name": {
-   "ru": "Крысово",
-   "be": "Крысава",
-   "en": "Krysava"
-  },
-  "church": {
-   "ru": "Вознесенская церковь, униатская",
-   "be": "Царква Ушэсця Гасподняга, уніяцкая",
-   "en": "Church of the Ascension, Uniate"
-  },
-  "rite": "east",
-  "lat": 53.68,
-  "lng": 27.248,
-  "coverage": 1,
-  "years": "1797–1834",
-  "stats": {
-   "b": 977,
-   "m": 288,
-   "d": 758
-  },
-  "icon": null,
-  "page": true,
-  "alt": "Крысово Крысава Krysów Krysava Krysovo"
- },
- {
   "id": "stankava",
   "name": {
    "ru": "Станьково",
@@ -362,32 +310,6 @@
   "icon": null,
   "page": true,
   "alt": "Вицковщина Віцкаўшчына Wickowszczyzna Vickaŭščyna Vitskovshchina"
- },
- {
-  "id": "danilavicy",
-  "name": {
-   "ru": "Даниловичи",
-   "be": "Данілавічы",
-   "en": "Daniłavičy"
-  },
-  "church": {
-   "ru": "Даниловичская каплица, униатская (филия)",
-   "be": "Данілавіцкая капліца, уніяцкая (філія)",
-   "en": "Daniłavičy chapel, Uniate (filial)"
-  },
-  "rite": "east",
-  "lat": null,
-  "lng": null,
-  "coverage": 1,
-  "years": "1742–1789",
-  "stats": {
-   "b": 172,
-   "m": 60,
-   "d": 0
-  },
-  "icon": null,
-  "page": true,
-  "alt": "Даниловичи Данілавічы Daniłowicze Danilovichi"
  },
  {
   "id": "koski",
@@ -492,5 +414,83 @@
   "icon": "img/navasady-icon.webp",
   "page": true,
   "alt": "Новосады Навасады Nowosady Navasady Novosady"
+ },
+ {
+  "id": "danilavicy",
+  "name": {
+   "ru": "Даниловичи",
+   "be": "Данілавічы",
+   "en": "Daniłavičy"
+  },
+  "church": {
+   "ru": "Даниловичская каплица, униатская (филия)",
+   "be": "Данілавіцкая капліца, уніяцкая (філія)",
+   "en": "Daniłavičy chapel, Uniate (filial)"
+  },
+  "rite": "east",
+  "lat": null,
+  "lng": null,
+  "coverage": 1,
+  "years": "1742–1789",
+  "stats": {
+   "b": 172,
+   "m": 60,
+   "d": 0
+  },
+  "icon": "img/danilavicy-icon.webp",
+  "page": true,
+  "alt": "Даниловичи Данілавічы Daniłowicze Danilovichi"
+ },
+ {
+  "id": "jezierska",
+  "name": {
+   "ru": "Езерская церковь",
+   "be": "Езерская царква",
+   "en": "Jezioro church"
+  },
+  "church": {
+   "ru": "униатская",
+   "be": "уніяцкая",
+   "en": "Uniate"
+  },
+  "rite": "east",
+  "lat": 53.632175,
+  "lng": 27.454303,
+  "coverage": 1,
+  "years": "1787–1817",
+  "stats": {
+   "b": 1076,
+   "m": 249,
+   "d": 122
+  },
+  "icon": "img/jezierska-icon.webp",
+  "page": true,
+  "alt": "Езерская Озеро Возера Jezioro Jezierska Ozero"
+ },
+ {
+  "id": "krysava",
+  "name": {
+   "ru": "Крысово",
+   "be": "Крысава",
+   "en": "Krysava"
+  },
+  "church": {
+   "ru": "Вознесенская церковь, униатская",
+   "be": "Царква Ушэсця Гасподняга, уніяцкая",
+   "en": "Church of the Ascension, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.68,
+  "lng": 27.248,
+  "coverage": 1,
+  "years": "1797–1834",
+  "stats": {
+   "b": 977,
+   "m": 288,
+   "d": 758
+  },
+  "icon": "img/krysava-icon.webp",
+  "page": true,
+  "alt": "Крысово Крысава Krysów Krysava Krysovo"
  }
 ]
