@@ -43,25 +43,52 @@
   let selected = null; let factIndex = 0;
   const markers = {};
 
-  function markerHtml(p, sel) {
-    const size = sel ? 66 : p.coverage ? 52 : 40;
+  /* размер значков зависит от масштаба; близкие храмы при отдалении сливаются в кружок с числом */
+  function sizeFor(z, p, sel) {
+    if (z >= 12) return { size: sel ? 66 : p.coverage ? 52 : 40, label: true, badge: true };
+    if (z >= 10) return { size: sel ? 40 : 32, label: false, badge: true };
+    return { size: 22, label: false, badge: false };
+  }
+  function markerHtml(p, sel, z) {
+    const { size, label, badge } = sizeFor(z, p, sel);
     const pct = Math.round((p.coverage || 0) * 100);
     const grey = !p.coverage;
-    return `<button type="button" class="mk" aria-label="${esc(pick(p.name))}">
-      <span class="ring" style="width:${size}px;height:${size}px;background:conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC ${pct}% 100%)">
+    const pad = size < 30 ? 2 : 3;
+    return `<button type="button" class="mk" style="transform:translate(-50%, -${size / 2 + pad}px)" aria-label="${esc(pick(p.name))}" title="${esc(pick(p.name))}">
+      <span class="ring" style="width:${size}px;height:${size}px;padding:${pad}px;background:conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC ${pct}% 100%)">
         <img src="${esc(p.icon)}" alt=""${grey ? ' style="filter:grayscale(1)"' : ''}>
-        <span class="rite" style="background:${grey ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linecap="square"/></svg></span>
+        ${badge ? `<span class="rite" style="${size < 45 ? 'width:15px;height:15px;right:-4px;bottom:-4px;' : ''}background:${grey ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><svg width="${size < 45 ? 8 : 11}" height="${size < 45 ? 8 : 11}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linecap="square"/></svg></span>` : ''}
       </span>
-      <span class="lbl">${esc(pick(p.name))}</span></button>`;
+      ${label ? `<span class="lbl">${esc(pick(p.name))}</span>` : ''}</button>`;
   }
+  const layer = L.layerGroup().addTo(map);
   function drawMarkers() {
-    places.forEach((p) => {
-      const icon = L.divIcon({ className: '', html: markerHtml(p, selected === p.id), iconSize: [0, 0] });
-      if (markers[p.id]) markers[p.id].setIcon(icon);
-      else markers[p.id] = L.marker([p.lat, p.lng], { icon, riseOnHover: true }).addTo(map).on('click', () => select(p.id));
-      markers[p.id].setZIndexOffset(selected === p.id ? 1000 : 0);
+    layer.clearLayers();
+    const z = map.getZoom();
+    const gap = z >= 12 ? 70 : z >= 10 ? 44 : 30;
+    const pts = places.map((p) => ({ p, pt: map.latLngToLayerPoint([p.lat, p.lng]) }));
+    const groups = [];
+    pts.forEach((o) => {
+      const g = groups.find((gr) => gr.pt.distanceTo(o.pt) < gap);
+      if (g) g.items.push(o); else groups.push({ pt: o.pt, items: [o] });
+    });
+    groups.forEach((g) => {
+      if (g.items.length === 1) {
+        const p = g.items[0].p;
+        const icon = L.divIcon({ className: '', html: markerHtml(p, selected === p.id, z), iconSize: [0, 0] });
+        L.marker([p.lat, p.lng], { icon, zIndexOffset: selected === p.id ? 1000 : 0 }).addTo(layer).on('click', () => select(p.id));
+      } else {
+        const lat = g.items.reduce((s2, o) => s2 + o.p.lat, 0) / g.items.length;
+        const lng = g.items.reduce((s2, o) => s2 + o.p.lng, 0) / g.items.length;
+        const names = g.items.map((o) => pick(o.p.name)).join(', ');
+        const icon = L.divIcon({ className: '', iconSize: [0, 0], html: `<button type="button" class="cl" aria-label="${esc(names)}" title="${esc(names)}">${g.items.length}</button>` });
+        L.marker([lat, lng], { icon, zIndexOffset: 500 }).addTo(layer).on('click', () => {
+          map.fitBounds(L.latLngBounds(g.items.map((o) => [o.p.lat, o.p.lng])).pad(0.8), { maxZoom: 14 });
+        });
+      }
     });
   }
+  map.on('zoomend', drawMarkers);
 
   async function select(id) {
     selected = id; factIndex = 0; drawMarkers();
