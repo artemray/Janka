@@ -34,7 +34,8 @@
     erasEl.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
   });
 
-  const map = L.map('map', { scrollWheelZoom: false, zoomControl: true }).setView([53.72, 27.51], 12);
+  const map = L.map('map', { scrollWheelZoom: false, zoomControl: false }).setView([53.72, 27.51], 12);
+  L.control.zoom({ position: 'bottomright' }).addTo(map);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
   }).addTo(map);
@@ -46,12 +47,12 @@
   let mode = location.hash === '#villages' ? 'v' : 'c';
   const modesEl = document.getElementById('modes');
   const MODE_ICON = {
-    c: `<svg class="mi" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg>`,
-    v: '<svg class="mi" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5L12 4l8.5 7.5M6 10v10h12V10M10 20v-5.5h4V20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>'
+    c: `<svg class="mi" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg>`,
+    v: '<svg class="mi" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5L12 4l8.5 7.5M6 10v10h12V10M10 20v-5.5h4V20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>'
   };
   const drawModes = () => {
     modesEl.innerHTML = [['c', 'modeC', 'modeCsub', places.length], ['v', 'modeV', 'modeVsub', villages.length]].map(([m, k, sub, n]) =>
-      `<button type="button" role="tab" data-m="${m}" aria-selected="${mode === m}">${MODE_ICON[m]}<b>${esc(t(k))}</b><span>${esc(t(sub))}</span><i>${n}</i></button>`).join('');
+      `<button type="button" role="tab" data-m="${m}" aria-selected="${mode === m}" title="${esc(t(sub))}">${MODE_ICON[m]}<b>${esc(t(k))}</b><i>${n}</i></button>`).join('');
   };
   modesEl.addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b || b.dataset.m === mode) return;
@@ -157,7 +158,7 @@
     const stats = last ? `<dl class="stats">${[['hh', last.households], ['men', last.m], ['women', last.f]].map(([k, n]) => `<div><dt>${esc(t(k))}</dt><dd>${n == null ? '—' : Number(n).toLocaleString('ru-RU')}</dd></div>`).join('')}</dl>
       <span class="byrev">${esc(t('byRev').replace('%', last.year))}</span>` : '';
     card.innerHTML = `
-      <div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="18" height="18"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(pick(v.name))}</h2><span class="church">${esc(pick(v.kind))}${parish ? ` · ${esc(t('parishWord'))}: <a href="#" data-goto="${esc(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</span></div>
+      <div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="15" height="15"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(pick(v.name))}</h2><span class="church">${esc(pick(v.kind))}${parish ? ` · ${esc(t('parishWord'))}: <a href="#" data-goto="${esc(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</span></div>
       <span class="status"><span class="dot" style="background:conic-gradient(var(--teal) 0 ${pct}%, #CFC4AC 0)"></span>${esc(t('revOf').replace('%', done.length).replace('#', revs.length))}</span>
       <div class="revs"><span class="revs-t">${esc(t('revTitle'))}</span><div>${revs.map((r) => `<span class="rv ${r.state === 'indexed' ? 'idx' : r.state === 'lost' ? 'lost' : 'ex'}" title="${esc(t(r.state === 'indexed' ? 'vIdx' : r.state === 'lost' ? 'vLost' : 'vEx'))}">${esc(r.label || r.year)}</span>`).join('')}</div></div>
       ${stats}
@@ -176,7 +177,7 @@
   function start() {
     if (mode === 'v') {
       if (villages.length) { select(villages[0].id); return; }
-      document.getElementById('card').innerHTML = `<div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="18" height="18"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(t('modeV'))}</h2><span class="church">${esc(t('modeVsub'))}</span></div><p class="empty-v">${esc(t('vSoon'))}</p>`;
+      document.getElementById('card').innerHTML = `<div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="15" height="15"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(t('modeV'))}</h2><span class="church">${esc(t('modeVsub'))}</span></div><p class="empty-v">${esc(t('vSoon'))}</p>`;
       return;
     }
     if (!places.length) return;
