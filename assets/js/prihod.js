@@ -12,7 +12,7 @@
   document.title = `${pick(data.name)} — Янка | Janka`;
   $('hero').innerHTML = `${data.panorama ? `<img src="${esc(data.panorama)}" alt="">` : ''}
     <div><h1>${esc(pick(data.name))}</h1><p>${riteBadge(data.rite, 16)}${esc(pick(data.church))}</p></div>`;
-  $('desc').textContent = data.description || '';
+  $('desc').textContent = pick(data.description);
 
   /* интересные находки: 3 случайные, «другие» листает дальше, наведение — полный текст */
   const finds = data.finds || [];
@@ -26,10 +26,10 @@
       $('finds').innerHTML = [0, 1, 2].slice(0, Math.min(3, finds.length)).map((k) => {
         const f = finds[order[(off + k) % finds.length]];
         const cls = f.kind === 'fact' ? 'tag-fact' : 'tag-record';
-        const top = `<span class="top"><b class="${cls}">${esc(f.tag)}</b><span>${esc(f.date)}</span></span>`;
+        const top = `<span class="top"><b class="${cls}">${esc(pick(f.tag))}</b><span>${esc(f.date)}</span></span>`;
         return `<div class="find">
-          <button type="button" aria-expanded="false">${top}<span class="txt">${esc(f.text)}</span><span class="src">${esc(f.source)}</span></button>
-          <div class="pop" role="dialog" aria-label="${esc(f.tag)}">${top}<p>${esc(f.long || f.text)}</p><span class="src">${esc(f.source)}</span></div></div>`;
+          <button type="button" aria-expanded="false">${top}<span class="txt">${esc(pick(f.text))}</span><span class="src">${esc(f.source)}</span></button>
+          <div class="pop" role="dialog" aria-label="${esc(pick(f.tag))}">${top}<p>${esc(pick(f.long) || pick(f.text))}</p><span class="src">${esc(f.source)}</span></div></div>`;
       }).join('');
       $('finds').querySelectorAll('.find').forEach((el) => {
         const btn = el.querySelector('button');
@@ -76,7 +76,7 @@
   const plural = (n, f) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? f[0] : a >= 2 && a <= 4 && (b < 12 || b > 14) ? f[1] : f[2]; };
   $('chart-sec').hidden = false;
   $('chart-title').textContent = t('byYear');
-  const defaultRead = `${t('hover')}${data.chartNote ? ' · ' + data.chartNote : ''}`;
+  const defaultRead = `${t('hover')}${data.chartNote ? ' · ' + pick(data.chartNote) : ''}`;
   $('readout').textContent = defaultRead;
   $('series').innerHTML = TYPES.map((tp) => {
     const counts = Array(y1 - y0 + 1).fill(0);
@@ -100,25 +100,35 @@
   /* таблица записей */
   $('records-sec').hidden = false;
   $('rq').placeholder = t('searchPh'); $('rq-label').textContent = t('searchPh');
-  let tab = 'kreshchenija'; let limit = 50;
+  let tab = 'kreshchenija'; let per = 50; let page = 0;
+  try { per = +(localStorage.getItem('janka-per') || 50); } catch (e) {}
   $('tabs').innerHTML = TYPES.map((tp) => `<button type="button" role="tab" data-tp="${tp}" aria-selected="${tp === tab}">${esc(t(TYPE_KEY[tp]))}</button>`).join('');
   $('tabs').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
-    tab = b.dataset.tp; limit = 50;
+    tab = b.dataset.tp; page = 0;
     $('tabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
     drawTable();
   });
-  let timer; $('rq').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { limit = 50; drawTable(); }, 200); });
+  let timer; $('rq').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { page = 0; drawTable(); }, 200); });
   function drawTable() {
     const q = $('rq').value.trim();
     const match = q ? makeMatcher(q) : null;
     const list = match ? recs[tab].filter((r) => match(r.words)) : recs[tab];
     const cols = COLS[tab][LANG] || COLS[tab].ru;
     $('thead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
-    $('tbody').innerHTML = list.slice(0, limit).map((r) => `<tr><td class="nowrap">${esc(fmtDate(r.date))}</td><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${esc(r.c)}</td><td>${esc(r.e)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
-    $('more').innerHTML = list.length > limit ? `<button type="button">${esc(t('showMore'))}</button>` : '';
-    const mb = $('more').querySelector('button'); if (mb) mb.addEventListener('click', () => { limit += 100; drawTable(); });
-    $('count').textContent = t('shown').replace('%', Math.min(limit, list.length).toLocaleString('ru-RU')).replace('#', list.length.toLocaleString('ru-RU'));
+    const size = per > 0 ? per : list.length || 1;
+    const pages = Math.max(1, Math.ceil(list.length / size));
+    if (page >= pages) page = pages - 1;
+    const from = page * size;
+    $('tbody').innerHTML = list.slice(from, from + size).map((r) => `<tr><td class="nowrap">${esc(fmtDate(r.date))}</td><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${esc(r.c)}</td><td>${esc(r.e)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
+    $('more').innerHTML = `<div class="pager">
+      <label>${esc(t('perPage'))} <select id="per">${[25, 50, 100, 200, 0].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n || esc(t('all'))}</option>`).join('')}</select></label>
+      ${pages > 1 ? `<span class="pages"><button type="button" id="pg-prev"${page === 0 ? ' disabled' : ''}>${esc(t('prev'))}</button><span>${esc(t('pageOf').replace('%', page + 1).replace('#', pages))}</span><button type="button" id="pg-next"${page >= pages - 1 ? ' disabled' : ''}>${esc(t('next'))}</button></span>` : ''}</div>`;
+    $('per').addEventListener('change', (e) => { per = +e.target.value; page = 0; try { localStorage.setItem('janka-per', per); } catch (er) {} drawTable(); });
+    const pv = $('pg-prev'), nx = $('pg-next');
+    if (pv) pv.addEventListener('click', () => { page--; drawTable(); $('records-sec').scrollIntoView({ block: 'start' }); });
+    if (nx) nx.addEventListener('click', () => { page++; drawTable(); $('records-sec').scrollIntoView({ block: 'start' }); });
+    $('count').textContent = list.length ? t('shown').replace('%', `${(from + 1).toLocaleString('ru-RU')}–${Math.min(from + size, list.length).toLocaleString('ru-RU')}`).replace('#', list.length.toLocaleString('ru-RU')) : '';
   }
   drawTable();
 })();

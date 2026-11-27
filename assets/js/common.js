@@ -16,7 +16,7 @@ const I18N = {
     back: '← Карта', finds: 'Интересные находки', moreFinds: 'другие находки ↻', byYear: 'Записи по годам', hover: 'Наведите на столбец',
     year: 'год', dlTitle: 'Скачать весь индекс прихода', dlText: 'Файл «для ИИ» — один текстовый файл с описанием колонок: загрузите его в Claude или ChatGPT и задавайте вопросы по записям.',
     sourcesTitle: 'Источники', code: 'Архив, шифр', years: 'Годы', what: 'Что проиндексировано', scans: 'Сканы',
-    showMore: 'Показать ещё', shown: 'Показано % из #', notFound: 'Ничего не нашлось.', noIndex: 'Индекс этого прихода готовится к публикации.',
+    showMore: 'Показать ещё', shown: 'Показано % из #', perPage: 'Показывать по', all: 'все', prev: '← Назад', next: 'Вперёд →', pageOf: 'стр. % из #', notFound: 'Ничего не нашлось.', noIndex: 'Индекс этого прихода готовится к публикации.',
     searchTitle: 'Поиск по записям', searchHint: 'Ищет во всех опубликованных приходах. Понимает разные написания: «Пиотрович», «piotrovich» и «Piotrowicz» найдут одно и то же.',
     parish: 'Приход', type: 'Тип', date: 'Дата', person: 'Запись', loading: 'Загрузка…'
   },
@@ -36,7 +36,7 @@ const I18N = {
     back: '← Мапа', finds: 'Цікавыя знаходкі', moreFinds: 'іншыя знаходкі ↻', byYear: 'Запісы па гадах', hover: 'Навядзіце на слупок',
     year: 'год', dlTitle: 'Спампаваць увесь індэкс парафіі', dlText: 'Файл «для ШІ» — адзін тэкставы файл з апісаннем калонак: загрузіце яго ў Claude або ChatGPT і задавайце пытанні па запісах.',
     sourcesTitle: 'Крыніцы', code: 'Архіў, шыфр', years: 'Гады', what: 'Што праіндэксавана', scans: 'Сканы',
-    showMore: 'Паказаць яшчэ', shown: 'Паказана % з #', notFound: 'Нічога не знайшлося.', noIndex: 'Індэкс гэтай парафіі рыхтуецца да публікацыі.',
+    showMore: 'Паказаць яшчэ', shown: 'Паказана % з #', perPage: 'Паказваць па', all: 'усе', prev: '← Назад', next: 'Наперад →', pageOf: 'стар. % з #', notFound: 'Нічога не знайшлося.', noIndex: 'Індэкс гэтай парафіі рыхтуецца да публікацыі.',
     searchTitle: 'Пошук па запісах', searchHint: 'Шукае ва ўсіх апублікаваных парафіях. Разумее розныя напісанні: «Піётровіч», «piotrovich» і «Piotrowicz» знойдуць адно і тое ж.',
     parish: 'Парафія', type: 'Тып', date: 'Дата', person: 'Запіс', loading: 'Загрузка…'
   },
@@ -56,7 +56,7 @@ const I18N = {
     back: '← Map', finds: 'Interesting finds', moreFinds: 'more finds ↻', byYear: 'Records by year', hover: 'Hover over a bar',
     year: '', dlTitle: 'Download the full parish index', dlText: 'The “for AI” file is a single text file with column descriptions: upload it to Claude or ChatGPT and ask questions about the records.',
     sourcesTitle: 'Sources', code: 'Archive reference', years: 'Years', what: 'Indexed', scans: 'Scans',
-    showMore: 'Show more', shown: 'Showing % of #', notFound: 'Nothing found.', noIndex: 'The index of this parish is being prepared.',
+    showMore: 'Show more', shown: 'Showing % of #', perPage: 'Per page', all: 'all', prev: '← Previous', next: 'Next →', pageOf: 'page % of #', notFound: 'Nothing found.', noIndex: 'The index of this parish is being prepared.',
     searchTitle: 'Search records', searchHint: 'Searches all published parishes. Understands spelling variants: “Пиотрович”, “piotrovich” and “Piotrowicz” find the same people.',
     parish: 'Parish', type: 'Type', date: 'Date', person: 'Record', loading: 'Loading…'
   }
@@ -70,7 +70,7 @@ function detectLang() {
 }
 let LANG = detectLang();
 const t = (k) => (I18N[LANG] && I18N[LANG][k] !== undefined ? I18N[LANG][k] : I18N.ru[k]);
-const pick = (obj) => (obj ? obj[LANG] || obj.ru : '');
+const pick = (obj) => (obj == null ? '' : typeof obj === 'string' ? obj : obj[LANG] || obj.ru || '');
 
 function esc(v) {
   return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
