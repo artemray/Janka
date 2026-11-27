@@ -1,0 +1,56 @@
+{
+ "id": "krysava",
+ "name": {
+  "ru": "Крысово",
+  "be": "Крысава",
+  "en": "Krysava"
+ },
+ "church": {
+  "ru": "Вознесенская церковь, униатская · Минский повет",
+  "be": "Царква Ушэсця Гасподняга, уніяцкая · Мінскі павет",
+  "en": "Church of the Ascension, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "records": {
+  "kreshchenija": "data/parishes/krysava/kreshchenija.csv",
+  "braki": "data/parishes/krysava/braki.csv",
+  "pogrebenija": "data/parishes/krysava/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/krysava-1797-1834-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/krysava-1797-1834.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/krysava/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/krysava/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/krysava/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "finds": [],
+ "sources": [],
+ "alt": "Крысово Крысава Krysów Krysava Krysovo",
+ "sheet": "1rJjQl_QdjHbX20AKoFrE678fphlT_5TdutiSgSB1ubA"
+}

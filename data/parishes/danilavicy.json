@@ -1,0 +1,56 @@
+{
+ "id": "danilavicy",
+ "name": {
+  "ru": "Даниловичи",
+  "be": "Данілавічы",
+  "en": "Daniłavičy"
+ },
+ "church": {
+  "ru": "Даниловичская каплица, униатская (филия) · Минский повет",
+  "be": "Данілавіцкая капліца, уніяцкая (філія) · Мінскі павет",
+  "en": "Daniłavičy chapel, Uniate (filial) · Minsk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "records": {
+  "kreshchenija": "data/parishes/danilavicy/kreshchenija.csv",
+  "braki": "data/parishes/danilavicy/braki.csv",
+  "pogrebenija": "data/parishes/danilavicy/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/danilavicy-1742-1789-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/danilavicy-1742-1789.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/danilavicy/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/danilavicy/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/danilavicy/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "finds": [],
+ "sources": [],
+ "alt": "Даниловичи Данілавічы Daniłowicze Danilovichi",
+ "sheet": "1Pjmhaah_ZkPSrnJ_Sg6cYH_iEtIFFiYWEhYI7xWCQAk"
+}

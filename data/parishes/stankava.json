@@ -1,0 +1,56 @@
+{
+ "id": "stankava",
+ "name": {
+  "ru": "Станьково",
+  "be": "Станькава",
+  "en": "Stańkava"
+ },
+ "church": {
+  "ru": "Петропавловская (позже Николаевская) церковь, униатская, с 1839 года православная · Минский повет",
+  "be": "Царква Святых Пятра і Паўла (пазней Мікольская), уніяцкая, з 1839 года праваслаўная · Мінскі павет",
+  "en": "Church of Saints Peter and Paul (later St Nicholas), Uniate, Orthodox from 1839 · Minsk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "records": {
+  "kreshchenija": "data/parishes/stankava/kreshchenija.csv",
+  "braki": "data/parishes/stankava/braki.csv",
+  "pogrebenija": "data/parishes/stankava/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/stankava-1754-1908-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/stankava-1754-1908.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/stankava/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/stankava/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/stankava/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "finds": [],
+ "sources": [],
+ "alt": "Станьково Станькава Stańków Stańkava Stankovo",
+ "sheet": "1KszOsjovNjX48EvGUv-SW8uIA9hcGH-eXdY3zVIuX4I"
+}

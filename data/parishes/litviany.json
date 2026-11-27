@@ -1,0 +1,56 @@
+{
+ "id": "litviany",
+ "name": {
+  "ru": "Литвяны",
+  "be": "Літвяны",
+  "en": "Litviany"
+ },
+ "church": {
+  "ru": "Литвянская церковь, униатская · Минский повет",
+  "be": "Літвянская царква, уніяцкая · Мінскі павет",
+  "en": "Litviany church, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "records": {
+  "kreshchenija": "data/parishes/litviany/kreshchenija.csv",
+  "braki": "data/parishes/litviany/braki.csv",
+  "pogrebenija": "data/parishes/litviany/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/litviany-1724-1823-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/litviany-1724-1823.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/litviany/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/litviany/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/litviany/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "finds": [],
+ "sources": [],
+ "alt": "Литвяны Літвяны Litwiany Litviany Litvyany",
+ "sheet": "1acCT1Ym0upyTIVSHO25Fs8bnmA8Vzyp6vYWNoPM-nv8"
+}

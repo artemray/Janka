@@ -15,8 +15,9 @@
   for (const p of places.filter((x) => x.page)) {
     let data; try { data = await loadJSON(`data/parishes/${encodeURIComponent(p.id)}.json`); } catch (e) { continue; }
     if (!data.records) continue;
+    /* один недоступный приход не должен ломать поиск по остальным */
     await Promise.all(TYPES.map(async (tp) => {
-      const rows = await loadRecords(data, tp);
+      let rows; try { rows = await loadRecords(data, tp); } catch (e) { return; }
       rows.forEach((r) => { const s = shapeRow(tp, r); s.tp = tp; s.pid = p.id; s.pname = pick(p.name); s.words = words([s.a, s.b, s.c, s.e].join(' ')); all.push(s); });
     }));
   }

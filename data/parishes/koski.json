@@ -1,0 +1,56 @@
+{
+ "id": "koski",
+ "name": {
+  "ru": "Коски",
+  "be": "Коскі",
+  "en": "Koski"
+ },
+ "church": {
+  "ru": "Станьково-Косковская Аннинская церковь, православная, приписная к Станькову · Минский уезд",
+  "be": "Станькава-Коскаўская Ганнінская царква, праваслаўная, прыпісная да Станькава · Мінскі павет",
+  "en": "St Anne's church of Stańkava-Koski, Orthodox, dependent on Stańkava · Minsk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "records": {
+  "kreshchenija": "data/parishes/koski/kreshchenija.csv",
+  "braki": "data/parishes/koski/braki.csv",
+  "pogrebenija": "data/parishes/koski/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/koski-1895-1899-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/koski-1895-1899.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/koski/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/koski/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/koski/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "finds": [],
+ "sources": [],
+ "alt": "Коски Коскі Koski",
+ "sheet": "1pjLXVUSxc4jrRm5afOEj89INx-xpq8LQIG0x6we2_0U"
+}

@@ -258,5 +258,239 @@
   "icon": "img/rudzica-icon.webp",
   "page": true,
   "alt": "Рудица Рудзіца Старая Рудица Rudzica Rudzica Ruditsa"
+ },
+ {
+  "id": "jezierska",
+  "name": {
+   "ru": "Езерская церковь",
+   "be": "Езерская царква",
+   "en": "Jezioro church"
+  },
+  "church": {
+   "ru": "униатская",
+   "be": "уніяцкая",
+   "en": "Uniate"
+  },
+  "rite": "east",
+  "lat": 53.632175,
+  "lng": 27.454303,
+  "coverage": 1,
+  "years": "1787–1817",
+  "stats": {
+   "b": 1076,
+   "m": 249,
+   "d": 122
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Езерская Озеро Возера Jezioro Jezierska Ozero"
+ },
+ {
+  "id": "krysava",
+  "name": {
+   "ru": "Крысово",
+   "be": "Крысава",
+   "en": "Krysava"
+  },
+  "church": {
+   "ru": "Вознесенская церковь, униатская",
+   "be": "Царква Ушэсця Гасподняга, уніяцкая",
+   "en": "Church of the Ascension, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.68,
+  "lng": 27.248,
+  "coverage": 1,
+  "years": "1797–1834",
+  "stats": {
+   "b": 977,
+   "m": 288,
+   "d": 758
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Крысово Крысава Krysów Krysava Krysovo"
+ },
+ {
+  "id": "stankava",
+  "name": {
+   "ru": "Станьково",
+   "be": "Станькава",
+   "en": "Stańkava"
+  },
+  "church": {
+   "ru": "Петропавловская церковь, униатская",
+   "be": "Царква Святых Пятра і Паўла, уніяцкая",
+   "en": "Church of Saints Peter and Paul, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.6292,
+  "lng": 27.229,
+  "coverage": 1,
+  "years": "1754–1908",
+  "stats": {
+   "b": 2622,
+   "m": 564,
+   "d": 920
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Станьково Станькава Stańków Stańkava Stankovo"
+ },
+ {
+  "id": "vickauscyna",
+  "name": {
+   "ru": "Вицковщина",
+   "be": "Віцкаўшчына",
+   "en": "Vickaŭščyna"
+  },
+  "church": {
+   "ru": "Рождество-Богородичная церковь, униатская",
+   "be": "Царква Нараджэння Багародзіцы, уніяцкая",
+   "en": "Church of the Nativity of the Theotokos, Uniate"
+  },
+  "rite": "east",
+  "lat": null,
+  "lng": null,
+  "coverage": 1,
+  "years": "1749–1834",
+  "stats": {
+   "b": 2973,
+   "m": 266,
+   "d": 804
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Вицковщина Віцкаўшчына Wickowszczyzna Vickaŭščyna Vitskovshchina"
+ },
+ {
+  "id": "danilavicy",
+  "name": {
+   "ru": "Даниловичи",
+   "be": "Данілавічы",
+   "en": "Daniłavičy"
+  },
+  "church": {
+   "ru": "Даниловичская каплица, униатская (филия)",
+   "be": "Данілавіцкая капліца, уніяцкая (філія)",
+   "en": "Daniłavičy chapel, Uniate (filial)"
+  },
+  "rite": "east",
+  "lat": null,
+  "lng": null,
+  "coverage": 1,
+  "years": "1742–1789",
+  "stats": {
+   "b": 172,
+   "m": 60,
+   "d": 0
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Даниловичи Данілавічы Daniłowicze Danilovichi"
+ },
+ {
+  "id": "koski",
+  "name": {
+   "ru": "Коски",
+   "be": "Коскі",
+   "en": "Koski"
+  },
+  "church": {
+   "ru": "Аннинская церковь, православная",
+   "be": "Ганнінская царква, праваслаўная",
+   "en": "St Anne's church, Orthodox"
+  },
+  "rite": "east",
+  "lat": null,
+  "lng": null,
+  "coverage": 1,
+  "years": "1895–1899",
+  "stats": {
+   "b": 615,
+   "m": 61,
+   "d": 0
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Коски Коскі Koski"
+ },
+ {
+  "id": "litviany",
+  "name": {
+   "ru": "Литвяны",
+   "be": "Літвяны",
+   "en": "Litviany"
+  },
+  "church": {
+   "ru": "Литвянская церковь, униатская",
+   "be": "Літвянская царква, уніяцкая",
+   "en": "Litviany church, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.51,
+  "lng": 27.14,
+  "coverage": 1,
+  "years": "1724–1823",
+  "stats": {
+   "b": 2386,
+   "m": 199,
+   "d": 100
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Литвяны Літвяны Litwiany Litviany Litvyany"
+ },
+ {
+  "id": "haruciski",
+  "name": {
+   "ru": "Горутишки",
+   "be": "Гаруцішкі",
+   "en": "Haruciški"
+  },
+  "church": {
+   "ru": "Петропавловская церковь, униатская",
+   "be": "Царква Святых Пятра і Паўла, уніяцкая",
+   "en": "Church of Saints Peter and Paul, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.76506,
+  "lng": 27.08358,
+  "coverage": 1,
+  "years": "1749–1834",
+  "stats": {
+   "b": 3304,
+   "m": 181,
+   "d": 354
+  },
+  "icon": "img/haruciski-icon.webp",
+  "page": true,
+  "alt": "Горутишки Гаруцішкі Haruciški Garuciszki Garutishki"
+ },
+ {
+  "id": "navasady",
+  "name": {
+   "ru": "Новосады",
+   "be": "Навасады",
+   "en": "Navasady"
+  },
+  "church": {
+   "ru": "Покровская церковь, униатская",
+   "be": "Царква Пакрова Багародзіцы, уніяцкая",
+   "en": "Church of the Protection of the Theotokos, Uniate"
+  },
+  "rite": "east",
+  "lat": null,
+  "lng": null,
+  "coverage": 1,
+  "years": "1773–1834",
+  "stats": {
+   "b": 3279,
+   "m": 162,
+   "d": 570
+  },
+  "icon": "img/navasady-icon.webp",
+  "page": true,
+  "alt": "Новосады Навасады Nowosady Navasady Novosady"
  }
 ]

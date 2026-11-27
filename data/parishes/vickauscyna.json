@@ -1,0 +1,56 @@
+{
+ "id": "vickauscyna",
+ "name": {
+  "ru": "Вицковщина",
+  "be": "Віцкаўшчына",
+  "en": "Vickaŭščyna"
+ },
+ "church": {
+  "ru": "Рождество-Богородичная церковь, униатская · Минский повет",
+  "be": "Царква Нараджэння Багародзіцы, уніяцкая · Мінскі павет",
+  "en": "Church of the Nativity of the Theotokos, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "records": {
+  "kreshchenija": "data/parishes/vickauscyna/kreshchenija.csv",
+  "braki": "data/parishes/vickauscyna/braki.csv",
+  "pogrebenija": "data/parishes/vickauscyna/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/vickauscyna-1749-1834-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/vickauscyna-1749-1834.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/vickauscyna/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/vickauscyna/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/vickauscyna/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "finds": [],
+ "sources": [],
+ "alt": "Вицковщина Віцкаўшчына Wickowszczyzna Vickaŭščyna Vitskovshchina",
+ "sheet": "1x8J2UNsHJBWQ4t2sQ7fMBpbJ36s4RZ5XZ0SRjyYpGOA"
+}

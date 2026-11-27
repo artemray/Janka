@@ -79,7 +79,7 @@
     const pad = size < 30 ? 2 : 3;
     return `<button type="button" class="mk" style="transform:translate(-50%, -${size / 2 + pad}px)" aria-label="${esc(pick(p.name))}" title="${esc(pick(p.name))}">
       <span class="ring" style="width:${size}px;height:${size}px;padding:${pad}px;background:conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC ${pct}% 100%)">
-        <img src="${esc(p.icon)}" alt=""${grey ? ' style="filter:grayscale(1)"' : ''}>
+        ${p.icon ? `<img src="${esc(p.icon)}" alt=""${grey ? ' style="filter:grayscale(1)"' : ''}>` : `<span class="noimg"><svg width="${Math.round(size * 0.42)}" height="${Math.round(size * 0.42)}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg></span>`}
         ${badge ? `<span class="rite" style="${size < 45 ? 'width:15px;height:15px;right:-4px;bottom:-4px;' : ''}background:${grey ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><svg width="${size < 45 ? 8 : 11}" height="${size < 45 ? 8 : 11}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linecap="square"/></svg></span>` : ''}
       </span>
       ${label ? `<span class="lbl">${esc(pick(p.name))}</span>` : ''}</button>`;
@@ -94,10 +94,12 @@
       ${z >= 11 ? `<span class="lbl vl">${esc(pick(v.name))}</span>` : ''}</button>`;
   }
   const layer = L.layerGroup().addTo(map);
+  /* на карту — только места с координатами; без них приход есть в поиске и на своей странице */
+  const onMap = (list) => list.filter((p) => p.lat != null && p.lng != null);
   function drawMarkers() {
     layer.clearLayers();
     const z = map.getZoom();
-    const list = mode === 'v' ? villages : places;
+    const list = onMap(mode === 'v' ? villages : places);
     const gap = mode === 'v' ? (z >= 11 ? 30 : z >= 9 ? 20 : 14) : (z >= 12 ? 70 : z >= 10 ? 44 : 30);
     const pts = list.map((p) => ({ p, pt: map.latLngToLayerPoint([p.lat, p.lng]) }));
     const groups = [];
@@ -170,7 +172,7 @@
   }
 
   function fitAll() {
-    const list = mode === 'v' ? villages : places;
+    const list = onMap(mode === 'v' ? villages : places);
     if (list.length) map.fitBounds(L.latLngBounds(list.map((p) => [p.lat, p.lng])).pad(mode === 'v' ? 0.3 : 1.2), { maxZoom: 13 });
     drawMarkers();
   }

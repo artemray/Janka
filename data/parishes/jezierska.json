@@ -1,0 +1,56 @@
+{
+ "id": "jezierska",
+ "name": {
+  "ru": "Езерская церковь",
+  "be": "Езерская царква",
+  "en": "Jezioro church"
+ },
+ "church": {
+  "ru": "Езерская церковь, униатская · Минский повет",
+  "be": "Езерская царква, уніяцкая · Мінскі павет",
+  "en": "Jezioro church, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "records": {
+  "kreshchenija": "data/parishes/jezierska/kreshchenija.csv",
+  "braki": "data/parishes/jezierska/braki.csv",
+  "pogrebenija": "data/parishes/jezierska/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/jezierska-1787-1817-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/jezierska-1787-1817.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/jezierska/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/jezierska/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/jezierska/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "",
+  "be": "",
+  "en": ""
+ },
+ "finds": [],
+ "sources": [],
+ "alt": "Езерская Озеро Возера Jezioro Jezierska Ozero",
+ "sheet": "1GEcwghQnqGfCwtWVc_umAKCl7lG4RGos4slsw1jrAwg"
+}

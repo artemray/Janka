@@ -1,0 +1,632 @@
+{
+ "id": "navasady",
+ "name": {
+  "ru": "Новосады",
+  "be": "Навасады",
+  "en": "Navasady"
+ },
+ "church": {
+  "ru": "Покровская церковь, униатская · Минский повет",
+  "be": "Царква Пакрова Багародзіцы, уніяцкая · Мінскі павет",
+  "en": "Church of the Protection of the Theotokos, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "panorama": "img/navasady-panorama.webp",
+ "description": {
+  "ru": "Униатская Покровская церковь в Новосадах Минского повета. Сохранились подлинные книги крещений почти без перерыва с 1773 по 1834 год, браки и погребения — частями. Приходом управляли Николай Мрайский (с 1773), Казимир Хилкевич (с 1797), позже администратор Адам Пекарский. Среди прихожан много мелкой шляхты из застенков Марциновичи, Беляково и Плашово.",
+  "be": "Уніяцкая царква Пакрова Багародзіцы ў Навасадах Мінскага павета. Захаваліся сапраўдныя кнігі хрышчэнняў амаль без перапынку з 1773 па 1834 год, шлюбы і пахаванні — часткамі. Парафіяй кіравалі Мікалай Мрайскі (з 1773), Казімір Хількевіч (з 1797), пазней адміністратар Адам Пякарскі. Сярод парафіян шмат дробнай шляхты з засценкаў Марціновічы, Белякова і Плашова.",
+  "en": "The Uniate Church of the Protection of the Theotokos at Navasady, Minsk district. Original baptism registers survive almost without a break from 1773 to 1834; marriages and burials survive only in part. The parish was run by Mikołaj Mrayski (from 1773), Kazimierz Chiłkiewicz (from 1797) and later administrator Adam Piekarski. Many parishioners were petty gentry from the hamlets of Marcinavičy, Bialakova and Plašova."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/navasady/kreshchenija.csv",
+  "braki": "data/parishes/navasady/braki.csv",
+  "pogrebenija": "data/parishes/navasady/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/navasady-1773-1834-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/navasady-1773-1834.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/navasady/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/navasady/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/navasady/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "браков нет за 1777–1796, погребений — за 1776–1790; за 1804–1805 и 1812–1817 есть только крещения",
+  "be": "шлюбаў няма за 1777–1796, пахаванняў — за 1776–1790; за 1804–1805 і 1812–1817 ёсць толькі хрышчэнні",
+  "en": "no marriages for 1777–1796 and no burials for 1776–1790; only baptisms for 1804–1805 and 1812–1817"
+ },
+ "finds": [
+  {
+   "id": "NAV-F-01",
+   "kind": "fact",
+   "date": "1773–1778",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1308",
+   "tag": {
+    "ru": "Книга с двух концов",
+    "be": "Кніга з двух канцоў",
+    "en": "A book written from both ends"
+   },
+   "text": {
+    "ru": "Самая ранняя книга Новосад (1773–1778): крещения записаны с начала, а браки — с другого конца книги, вверх ногами.",
+    "be": "Самая ранняя кніга Навасадаў (1773–1778): хрышчэнні запісаныя з пачатку, а шлюбы — з другога канца кнігі, дагары нагамі.",
+    "en": "The earliest Navasady register (1773–1778) has baptisms written from the front and marriages from the other end, upside down."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-02",
+   "kind": "fact",
+   "date": "1770",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1303, л. 96",
+   "tag": {
+    "ru": "До своей книги",
+    "be": "Да сваёй кнігі",
+    "en": "Before the parish had its own book"
+   },
+   "text": {
+    "ru": "В 1770 году близнецов Мацея и Максима Гареликов «из деревни Новосад» крестили в соседних Горутишках — собственные книги Новосад начинаются только с 1773 года.",
+    "be": "У 1770 годзе блізнят Мацея і Максіма Гарэлікаў «з вёскі Навасад» хрысцілі ў суседніх Гаруцішках — уласныя кнігі Навасадаў пачынаюцца толькі з 1773 года.",
+    "en": "In 1770 the twins Maciej and Maksim Harelik “of the village of Navasady” were baptised in neighbouring Haruciški — Navasady's own registers begin only in 1773."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-03",
+   "kind": "fact",
+   "date": "1775–1789",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1309, лл. 7, 40, 45",
+   "tag": {
+    "ru": "Семья настоятеля Мрайского",
+    "be": "Сям'я настаяцеля Мрайскага",
+    "en": "The family of Father Mrayski"
+   },
+   "text": {
+    "ru": "Настоятель Николай Мрайский управлял приходом с 1773 года; в книге крещены его сыновья Ян Юзеф (1786) и Стефан (1789, «на плебании»), а Кристина Мрайская бывала крёстной.",
+    "be": "Настаяцель Мікалай Мрайскі кіраваў парафіяй з 1773 года; у кнізе ахрышчаны яго сыны Ян Юзаф (1786) і Стэфан (1789, «на плябаніі»), а Крысціна Мрайская бывала хроснай.",
+    "en": "Father Mikołaj Mrayski ran the parish from 1773; the register records the baptisms of his sons Jan Józef (1786) and Stefan (1789, “at the presbytery”), and Krystyna Mrayska appears as a godmother."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-04",
+   "kind": "fact",
+   "date": "1773–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Шляхетские застенки",
+    "be": "Шляхецкія засценкі",
+    "en": "Gentry hamlets"
+   },
+   "text": {
+    "ru": "Заметная часть прихожан — мелкая шляхта застенков Марциновичи, Беляково и Плашово; только в Марциновичах записано 121 крещение.",
+    "be": "Прыкметная частка парафіян — дробная шляхта засценкаў Марціновічы, Белякова і Плашова; толькі ў Марціновічах запісана 121 хрышчэнне.",
+    "en": "A notable share of parishioners were petty gentry from the hamlets of Marcinavičy, Bialakova and Plašova; Marcinavičy alone accounts for 121 baptisms."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-05",
+   "kind": "record",
+   "date": "30.05.1777",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1309, л. 9об",
+   "tag": {
+    "ru": "Обозный лидский",
+    "be": "Абозны лідскі",
+    "en": "The quartermaster of Lida"
+   },
+   "text": {
+    "ru": "Шляхетского сына Яна Сервация Свенцицкого (?) из чужого прихода крестили в Новосадах; крёстный — обозный Лидского повета (?) Доминик Воеводзкий (?).",
+    "be": "Шляхецкага сына Яна Сервацыя Свенціцкага (?) з чужой парафіі хрысцілі ў Навасадах; хросны — абозны Лідскага павета (?) Дамінік Ваяводзкі (?).",
+    "en": "Jan Serwacy Święcicki (?), a gentry son from another parish, was baptised at Navasady; his godfather was Dominik Wojewódzki (?), quartermaster (oboźny) of Lida district (?)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-06",
+   "kind": "record",
+   "date": "28.02.1802",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1325, л. 34об",
+   "tag": {
+    "ru": "Сын солдата бывшего Войска Польского",
+    "be": "Сын салдата былога Войска Польскага",
+    "en": "A son of a former Polish soldier"
+   },
+   "text": {
+    "ru": "Похоронен Казимир, сын Яна Лотыха (?) — отец записан солдатом «бывших Войск Польских».",
+    "be": "Пахаваны Казімір, сын Яна Лотыха (?) — бацька запісаны салдатам «былых Войск Польскіх».",
+    "en": "Kazimierz, son of Jan Łotych (?), was buried; his father is recorded as a soldier “of the former Polish Army”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-07",
+   "kind": "record",
+   "date": "08.11.1804",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1346, л. 14",
+   "tag": {
+    "ru": "Хорунжий русских войск",
+    "be": "Харунжы рускіх войск",
+    "en": "A Russian ensign"
+   },
+   "text": {
+    "ru": "У Франциска Воеводки крёстный — пан, «хорунжий войск российских».",
+    "be": "У Францішка Ваяводкі хросны — пан, «харунжы войск расійскіх».",
+    "en": "Franciszek Wojewódka's godfather was a gentleman described as “ensign of the Russian army”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-08",
+   "kind": "record",
+   "date": "02.12.1801",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1325, л. 32",
+   "tag": {
+    "ru": "Ребёнок из двора",
+    "be": "Дзіця з двара",
+    "en": "A child from the manor"
+   },
+   "text": {
+    "ru": "На дворе Копцевщина крещён внебрачный Стефан, сын Кристины Гайдукевич (?).",
+    "be": "На двары Копцеўшчына ахрышчаны пазашлюбны Стэфан, сын Крысціны Гайдукевіч (?).",
+    "en": "Stefan, born out of wedlock to Krystyna Hajdukiewicz (?), was baptised at the Kopcieŭščyna manor."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-09",
+   "kind": "fact",
+   "date": "05–08.1831",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1387, лл. 145–147",
+   "tag": {
+    "ru": "Оспа 1831 года",
+    "be": "Воспа 1831 года",
+    "en": "Smallpox in 1831"
+   },
+   "text": {
+    "ru": "В 1831 году Новосады пострадали не столько от холеры, сколько от оспы: с мая по декабрь от неё умерли 14 человек, больше всего летом, в основном дети.",
+    "be": "У 1831 годзе Навасады пацярпелі не столькі ад халеры, колькі ад воспы: з мая па снежань ад яе памерлі 14 чалавек, найбольш летам, пераважна дзеці.",
+    "en": "In 1831 Navasady suffered less from cholera than from smallpox: between May and December it killed fourteen people, mostly children and mostly in summer."
+   },
+   "long": {
+    "ru": "Копия 1831 года заверена администратором Адамом Пекарским и, в отличие от соседних приходов, почти не знает холеры. Зато с 13 мая по 18 декабря священник записал 14 смертей «от оспы»: Ханула Гвозд, двух лет, Марьяна Жуковская, трёх, Паулина Бадарык, трёх, Тэкля Санцевич, полугода, и другие — почти все из самих Новосад и Пенина. Взрослых среди умерших трое. Всего в 1831 году похоронено 47 человек.",
+    "be": "Копія 1831 года завераная адміністратарам Адамам Пякарскім і, у адрозненне ад суседніх парафій, амаль не ведае халеры. Затое з 13 мая па 18 снежня святар запісаў 14 смерцяў «ад воспы»: Ханула Гвозд, двух гадоў, Мар'яна Жукоўская, трох, Пауліна Бадарык, трох, Тэкля Санцэвіч, паўгода, і іншыя — амаль усе з саміх Навасадаў і Пеніна. Дарослых сярод памерлых трое. Усяго ў 1831 годзе пахавана 47 чалавек.",
+    "en": "The 1831 copy, certified by administrator Adam Piekarski, hardly mentions cholera, unlike neighbouring parishes. Instead, between 13 May and 18 December the priest recorded fourteen deaths “from smallpox”: Hanula Hwozd, 2, Maryanna Żukowska, 3, Paulina Badarykówna, 3, Tekla Sancewiczówna, six months, and others — nearly all from Navasady itself and Pienina. Only three of the dead were adults. In all, 47 people were buried in 1831."
+   }
+  },
+  {
+   "id": "NAV-F-10",
+   "kind": "record",
+   "date": "13.03.1821",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1368, л. 17",
+   "tag": {
+    "ru": "Сто лет",
+    "be": "Сто гадоў",
+    "en": "A hundred years"
+   },
+   "text": {
+    "ru": "Похоронена Евдокия Веркович из Новосад, 100 лет, — старейшая в книгах прихода.",
+    "be": "Пахавана Еўдакія Вяркевіч з Навасадаў, 100 гадоў, — найстарэйшая ў кнігах парафіі.",
+    "en": "Jewdokia Wierkowiczowa of Navasady was buried aged 100 — the oldest person in the parish registers."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-11",
+   "kind": "fact",
+   "date": "1827–1831",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1384, л. 151; д. 1387, л. 147",
+   "tag": {
+    "ru": "Адам Мицкевич из Новосад",
+    "be": "Адам Міцкевіч з Навасадаў",
+    "en": "An Adam Mickiewicz of Navasady"
+   },
+   "text": {
+    "ru": "В 1827 году похоронен Адам, сын Яна Мицкевича, а в 1831-м — Ганна, дочь Адама Мицкевича: крестьяне-тёзки поэта, к нему отношения не имеющие.",
+    "be": "У 1827 годзе пахаваны Адам, сын Яна Міцкевіча, а ў 1831-м — Ганна, дачка Адама Міцкевіча: сяляне-цёзкі паэта, да яго дачынення не маюць.",
+    "en": "In 1827 Adam, son of Jan Mickiewicz, was buried, and in 1831 Hanna, daughter of Adam Mickiewicz — peasant namesakes of the poet, with no connection to him."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-12",
+   "kind": "fact",
+   "date": "1777–1796",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1309, лл. 9, 19об, 23, 53, 57об",
+   "tag": {
+    "ru": "Визитации",
+    "be": "Візітацыі",
+    "en": "Visitations"
+   },
+   "text": {
+    "ru": "Деканы и визитаторы подписывали книгу в 1777, 1781, 1783, 1793 (генеральная визитация) и 1796 годах.",
+    "be": "Дзеканы і візітатары падпісвалі кнігу ў 1777, 1781, 1783, 1793 (генеральная візітацыя) і 1796 гадах.",
+    "en": "Deans and visitors signed the register in 1777, 1781, 1783, 1793 (a general visitation) and 1796."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-13",
+   "kind": "fact",
+   "date": "1798",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1325; копия 1798 г.",
+   "tag": {
+    "ru": "Тяжёлый 1798 год",
+    "be": "Цяжкі 1798 год",
+    "en": "The hard year of 1798"
+   },
+   "text": {
+    "ru": "В 1798 году похоронено 64 человека — больше, чем в любой другой год книг; причины не записаны.",
+    "be": "У 1798 годзе пахавана 64 чалавекі — больш, чым у любы іншы год кніг; прычыны не запісаныя.",
+    "en": "Sixty-four people were buried in 1798 — more than in any other year of the registers; no causes are recorded."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-14",
+   "kind": "fact",
+   "date": "1773–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Много двоен",
+    "be": "Шмат двайнят",
+    "en": "Many twins"
+   },
+   "text": {
+    "ru": "В книгах Новосад около 30 пар близнецов — заметно больше, чем в соседних приходах того же размера.",
+    "be": "У кнігах Навасадаў каля 30 пар блізнят — прыкметна больш, чым у суседніх парафіях таго ж памеру.",
+    "en": "The Navasady registers record about 30 pairs of twins — noticeably more than neighbouring parishes of similar size."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-15",
+   "kind": "fact",
+   "date": "1773–1834",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Летние свадьбы",
+    "be": "Летнія вяселлі",
+    "en": "Summer weddings"
+   },
+   "text": {
+    "ru": "Больше всего браков в Новосадах пришлось на июль (29 из 162), а не на осень, как в соседних приходах.",
+    "be": "Найбольш шлюбаў у Навасадах прыпала на ліпень (29 з 162), а не на восень, як у суседніх парафіях.",
+    "en": "Most Navasady marriages took place in July (29 of 162), not in autumn as in neighbouring parishes."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-16",
+   "kind": "fact",
+   "date": "1773–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Ярмоловичи (180), Сантаровичи (около 130 в разных написаниях), Гарелики (115), Микицичи (103) и Верковичи (89).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Ярмаловічы (180), Сантаровічы (каля 130 у розных напісаннях), Гарэлікі (115), Мікіцічы (103) і Вяркевічы (89).",
+    "en": "The most frequent surnames in the baptisms are Jarmołowicz (180), Santarowicz (about 130 in various spellings), Harelik (115), Mikicicz (103) and Wierkowicz (89)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAV-F-17",
+   "kind": "fact",
+   "date": "1773–1834",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 3279 крещений, 162 брака и 570 погребений; больше всего крещений — из самих Новосад, Вертников, Пенина и Розан.",
+    "be": "У індэксе 3279 хрышчэнняў, 162 шлюбы і 570 пахаванняў; найбольш хрышчэнняў — з саміх Навасадаў, Вертнікаў, Пеніна і Ружан.",
+    "en": "The index holds 3,279 baptisms, 162 marriages and 570 burials; most baptisms come from Navasady itself, Viertniki, Pienina and Rozany."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1308",
+   "years": "1773–1778",
+   "records": "крещения 154, браки 15, погребения 1",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-6QBW-F?i=152&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1309",
+   "years": "1773–1797",
+   "records": "крещения 1212",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-6QBL-G?i=207&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1325",
+   "years": "1791–1802",
+   "records": "крещения 379, погребения 213",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-DSWG-8?i=986&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 358б",
+   "years": "1797",
+   "records": "крещения 40, браки 9, погребения 14",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-HSSK-D?i=339&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 13, д. 1329",
+   "years": "1798",
+   "records": "крещения 34, браки 16, погребения 31",
+   "link": ""
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 13, д. 1333",
+   "years": "1799",
+   "records": "крещения 35, браки 6",
+   "link": ""
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 13, д. 1339",
+   "years": "1800",
+   "records": "крещения 32, браки 6, погребения 20",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1344",
+   "years": "1801–1811",
+   "records": "крещения 156, браки 56, погребения 108",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QSV4-P?i=368&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 494",
+   "years": "1801",
+   "records": "крещения 8, браки 3, погребения 19",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1346",
+   "years": "1802–1819",
+   "records": "крещения 567",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMD-Q92Y-N?i=43&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1358",
+   "years": "1818",
+   "records": "браки 2",
+   "link": "https://www.familysearch.org/search/film/007766977?i=7&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1359",
+   "years": "1818",
+   "records": "крещения 3",
+   "link": "https://www.familysearch.org/search/film/007766977?i=173&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1360",
+   "years": "1818",
+   "records": "погребения 6",
+   "link": "https://www.familysearch.org/search/film/007766977?i=312&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1361",
+   "years": "1819–1822",
+   "records": "крещения 167",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q79H?i=340&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1362",
+   "years": "1819",
+   "records": "крещения 1",
+   "link": "https://www.familysearch.org/search/film/007766977?i=466&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 8",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1364",
+   "years": "1819",
+   "records": "погребения 12",
+   "link": "https://www.familysearch.org/search/film/007766977?i=760&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1365",
+   "years": "1820",
+   "records": "крещения 5",
+   "link": "https://www.familysearch.org/search/film/007766977?i=930&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1366",
+   "years": "1820",
+   "records": "погребения 4",
+   "link": "https://www.familysearch.org/search/film/007766977?i=1075&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1367",
+   "years": "1820",
+   "records": "браки 4",
+   "link": "https://www.familysearch.org/search/film/007767021?i=65&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1368",
+   "years": "1821",
+   "records": "погребения 8",
+   "link": "https://www.familysearch.org/search/film/007767021?i=182&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1370",
+   "years": "1821",
+   "records": "крещения 1",
+   "link": "https://www.familysearch.org/search/film/007767021?i=423&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1371",
+   "years": "1822",
+   "records": "браки 1",
+   "link": "https://www.familysearch.org/search/film/007767021?i=643&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1375",
+   "years": "1822–1834",
+   "records": "крещения 463",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-73SM-V?i=803&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1379",
+   "years": "1822",
+   "records": "погребения 9",
+   "link": "https://www.familysearch.org/search/film/007767020?i=121&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1381",
+   "years": "1824",
+   "records": "крещения 1, браки 2, погребения 2",
+   "link": "https://www.familysearch.org/search/film/007767020?i=800&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1382",
+   "years": "1825",
+   "records": "браки 8, погребения 5",
+   "link": "https://www.familysearch.org/search/film/007767014?i=85&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1383",
+   "years": "1826",
+   "records": "крещения 3, браки 5, погребения 3",
+   "link": "https://www.familysearch.org/search/film/007767014?i=516&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "years": "1827",
+   "records": "браки 1, погребения 8",
+   "link": "https://www.familysearch.org/search/film/007767014?i=895&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1385",
+   "years": "1828",
+   "records": "браки 3, погребения 13",
+   "link": "https://www.familysearch.org/search/film/007767015?i=138&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386",
+   "years": "1829",
+   "records": "крещения 2, браки 3, погребения 4",
+   "link": "https://www.familysearch.org/search/film/007767015?i=502&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "крещения 1, браки 3, погребения 12",
+   "link": "https://www.familysearch.org/search/film/007767015?i=859&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "years": "1831",
+   "records": "браки 2, погребения 47",
+   "link": "https://www.familysearch.org/search/film/007767018?i=166&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1832",
+   "records": "крещения 10, браки 5, погребения 14",
+   "link": "https://www.familysearch.org/search/film/007767018?i=593&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1390",
+   "years": "1833",
+   "records": "крещения 2, браки 3, погребения 8",
+   "link": "https://www.familysearch.org/search/film/007767018?i=1025&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391",
+   "years": "1834",
+   "records": "крещения 3, браки 1, погребения 9",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSV9-7?i=188&lang=ru&groupId=4158550"
+  }
+ ],
+ "alt": "Новосады Навасады Nowosady Navasady Novosady",
+ "sheet": "17yStHkFG9jgPxfuGxX8j5aT_ycn7EPCULiXGckAei-4"
+}

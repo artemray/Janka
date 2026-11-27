@@ -1,0 +1,533 @@
+{
+ "id": "haruciski",
+ "name": {
+  "ru": "Горутишки",
+  "be": "Гаруцішкі",
+  "en": "Haruciški"
+ },
+ "church": {
+  "ru": "Петропавловская церковь, униатская · Минский повет",
+  "be": "Царква Святых Пятра і Паўла, уніяцкая · Мінскі павет",
+  "en": "Church of Saints Peter and Paul, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "panorama": "img/haruciski-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь святых апостолов Петра и Павла в Горутишках Минского повета. Подлинные книги крещений сохранились с 1758 года, браки и погребения — частями. Шестьдесят лет, с 1758 по 1818 год, приход вели священники Дашкевичи, затем Теодор Трушковский. В приход входили Путчин, Саковичи, Перецятки, Приступовщина, Новосёлки и окрестные шляхетские застенки.",
+  "be": "Уніяцкая царква святых апосталаў Пятра і Паўла ў Гаруцішках Мінскага павета. Сапраўдныя кнігі хрышчэнняў захаваліся з 1758 года, шлюбы і пахаванні — часткамі. Шэсцьдзясят гадоў, з 1758 па 1818 год, парафію вялі святары Дашкевічы, потым Тэадор Трушкоўскі. У парафію ўваходзілі Путчын, Саковічы, Перацяткі, Прыступаўшчына, Навасёлкі і навакольныя шляхецкія засценкі.",
+  "en": "The Uniate Church of the Holy Apostles Peter and Paul at Haruciški, Minsk district. Original baptism registers survive from 1758; marriages and burials survive only in part. For sixty years, from 1758 to 1818, the parish was run by the Daszkiewicz priests, then by Teodor Truszkowski. It included Putčyn, Sakavičy, Pieraciatki, Prystupaŭščyna, Navasiołki and nearby gentry hamlets."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/haruciski/kreshchenija.csv",
+  "braki": "data/parishes/haruciski/braki.csv",
+  "pogrebenija": "data/parishes/haruciski/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/haruciski-1749-1834-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/haruciski-1749-1834.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/haruciski/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/haruciski/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/haruciski/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "крещений нет за 1772–1774 и 1786–1796; браков нет за 1785–1796 и 1802–1818; погребений — за 1802–1818",
+  "be": "хрышчэнняў няма за 1772–1774 і 1786–1796; шлюбаў няма за 1785–1796 і 1802–1818; пахаванняў — за 1802–1818",
+  "en": "no baptisms for 1772–1774 or 1786–1796; no marriages for 1785–1796 or 1802–1818; no burials for 1802–1818"
+ },
+ "finds": [
+  {
+   "id": "HAR-F-01",
+   "kind": "fact",
+   "date": "07.1831",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1387, лл. 152–154об",
+   "tag": {
+    "ru": "Холерный июль",
+    "be": "Халерны ліпень",
+    "en": "The cholera July"
+   },
+   "text": {
+    "ru": "В 1831 году от холеры умерли 38 прихожан, из них 29 — за один июль; всего за год похоронили 49 человек, рекорд книг Горутишек.",
+    "be": "У 1831 годзе ад халеры памерлі 38 парафіян, з іх 29 — за адзін ліпень; усяго за год пахавалі 49 чалавек, рэкорд кніг Гаруцішак.",
+    "en": "In 1831 cholera killed 38 parishioners, 29 of them in July alone; 49 people were buried that year, a record for the Haruciški registers."
+   },
+   "long": {
+    "ru": "В обычные годы в Горутишках хоронили 10–20 человек. Холера пришла в мае 1831 года, но настоящая вспышка случилась в июле: за месяц священник записал 29 смертей «z Cholery». Болезнь не разбирала возраста — умирали и старики, и дети, часто в одних и тех же деревнях. К октябрю эпидемия затихла; единичные холерные смерти записаны ещё в 1832–1834 годах.",
+    "be": "У звычайныя гады ў Гаруцішках хавалі 10–20 чалавек. Халера прыйшла ў маі 1831 года, але сапраўдная ўспышка здарылася ў ліпені: за месяц святар запісаў 29 смерцяў «z Cholery». Хвароба не разбірала ўзросту — паміралі і старыя, і дзеці, у адных і тых жа вёсках. Да кастрычніка эпідэмія сціхла; адзінкавыя халерныя смерці запісаныя яшчэ ў 1832–1834 гадах.",
+    "en": "In ordinary years Haruciški buried 10–20 people. Cholera arrived in May 1831, but the real outbreak came in July: in one month the priest recorded 29 deaths “z Cholery”. The disease spared no age — old people and children died, often in the same villages. By October the epidemic had subsided; isolated cholera deaths were still recorded in 1832–1834."
+   }
+  },
+  {
+   "id": "HAR-F-02",
+   "kind": "fact",
+   "date": "1758–1818",
+   "source": "НИАБ, ф. 136, оп. 13, дд. 1303, 1312, 1347",
+   "tag": {
+    "ru": "Шестьдесят лет Дашкевичей",
+    "be": "Шэсцьдзясят гадоў Дашкевічаў",
+    "en": "Sixty years of the Daszkiewicz family"
+   },
+   "text": {
+    "ru": "С 1758 по 1818 год приход вели Дашкевичи: пресвитер Игнатий, парох Леон Корибут-Дашкевич, затем Флориан Дашкевич, инстигатор Минского деканата.",
+    "be": "З 1758 па 1818 год парафію вялі Дашкевічы: прэзбітэр Ігнацій, парах Леон Карыбут-Дашкевіч, потым Фларыян Дашкевіч, інстыгатар Мінскага дэканата.",
+    "en": "From 1758 to 1818 the parish was run by the Daszkiewicz family: presbyter Ignacy, parish priest Leon Korybutt Daszkiewicz, then Florian Daszkiewicz, instigator of the Minsk deanery."
+   },
+   "long": {
+    "ru": "Первую сохранившуюся книгу (1758–1771) вёл «пресвитер церкви Горутицкой» Игнатий Дашкевич. Вторую, начатую в 1776 году, открывает подпись «метрика, составленная мною, Леоном Дашкевичем, парохом актуальным»; позже он пишется Корибут-Дашкевичем и крестит здесь своих дочерей Констанцию Аполлонию (1781) и Катажину (1783) с шляхетскими крёстными. С 1797 года до 1818-го приход ведёт Флориан Дашкевич, инстигатор Минского деканата. После него книги подписывает администратор, затем парох Теодор Трушковский.",
+    "be": "Першую кнігу, што захавалася (1758–1771), вёў «прэзбітэр царквы Гаруціцкай» Ігнацій Дашкевіч. Другую, пачатую ў 1776 годзе, адкрывае подпіс «метрыка, складзеная мною, Леонам Дашкевічам, парахам актуальным»; пазней ён пішацца Карыбут-Дашкевічам і хрысціць тут сваіх дачок Канстанцыю Апалонію (1781) і Катажыну (1783) з шляхецкімі хроснымі. З 1797 года да 1818-га парафію вядзе Фларыян Дашкевіч, інстыгатар Мінскага дэканата. Пасля яго кнігі падпісвае адміністратар, потым парах Тэадор Трушкоўскі.",
+    "en": "The first surviving register (1758–1771) was kept by Ignacy Daszkiewicz, “presbyter of the Haruciški church”. The second, begun in 1776, opens with the words “register compiled by me, Leon Daszkiewicz, the present parish priest”; he later signs as Korybutt Daszkiewicz and baptises his daughters Konstancja Apolonia (1781) and Katarzyna (1783) with gentry godparents. From 1797 to 1818 the parish is run by Florian Daszkiewicz, instigator of the Minsk deanery. After him the books are signed by administrator, later parish priest, Teodor Truszkowski."
+   }
+  },
+  {
+   "id": "HAR-F-03",
+   "kind": "record",
+   "date": "26.12.1784",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1312, л. 55",
+   "tag": {
+    "ru": "Без родителей, с придворным в крёстных",
+    "be": "Без бацькоў, з прыдворным у хросных",
+    "en": "No parents, a royal courtier as godfather"
+   },
+   "text": {
+    "ru": "Крещена Виктория из Пересвятовщины; родители не названы, а крёстным стал вельможный пан Яцек Освенцимский (?), придворный его королевской милости.",
+    "be": "Ахрышчана Вікторыя з Перасвятаўшчыны; бацькі не названыя, а хросным стаў вяльможны пан Яцак Асвенцімскі (?), прыдворны яго каралеўскай міласці.",
+    "en": "Wiktoria of Pieraśviataŭščyna was baptised; no parents are named, and her godfather was the noble Jacek Oświęcimski (?), courtier of His Royal Majesty."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAR-F-04",
+   "kind": "record",
+   "date": "19.01.1785",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1312, л. 55об",
+   "tag": {
+    "ru": "Крёстный — подчаший минский",
+    "be": "Хросны — падчашы мінскі",
+    "en": "A Minsk cupbearer as godfather"
+   },
+   "text": {
+    "ru": "У Марианны Констанции Сидорович из Новосёлок крёстный — Гаспар Костровицкий, подчаший минский.",
+    "be": "У Мар'яны Канстанцыі Сідаровіч з Навасёлак хросны — Гаспар Кастравіцкі, падчашы мінскі.",
+    "en": "Marjanna Konstancja Siderowicz of Navasiołki had as godfather Gaspar Kostrowicki, cupbearer (podczaszy) of Minsk."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAR-F-05",
+   "kind": "record",
+   "date": "09.04.1765",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1303, л. 57",
+   "tag": {
+    "ru": "Мостовничий в крёстных",
+    "be": "Мастаўнічы ў хросных",
+    "en": "A bridge-warden as godfather"
+   },
+   "text": {
+    "ru": "Шляхетскую девочку Зузанну крестили с мостовничим Кунцевичем и его дочерью Катажиной в кумовьях.",
+    "be": "Шляхецкую дзяўчынку Зузану хрысцілі з мастаўнічым Кунцэвічам і яго дачкой Катажынай у кумах.",
+    "en": "A gentry girl, Zuzanna, was baptised with the bridge-warden (mostowniczy) Kuncewicz and his daughter Katarzyna as godparents."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAR-F-06",
+   "kind": "record",
+   "date": "14.01.1770",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1303, л. 96",
+   "tag": {
+    "ru": "Близнецы из Новосад",
+    "be": "Блізняты з Навасадаў",
+    "en": "Twins from Navasady"
+   },
+   "text": {
+    "ru": "Крещены близнецы Мацей и Максим Гарелики «из деревни Новосад» — своих книг в Новосадах тогда ещё не было.",
+    "be": "Ахрышчаны блізняты Мацей і Максім Гарэлікі «з вёскі Навасад» — сваіх кніг у Навасадах тады яшчэ не было.",
+    "en": "The twins Maciej and Maksim Harelik “of the village of Navasady” were baptised here — Navasady had no registers of its own yet."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAR-F-07",
+   "kind": "fact",
+   "date": "1760–1784",
+   "source": "НИАБ, ф. 136, оп. 13, дд. 1303, 1312",
+   "tag": {
+    "ru": "Визитаторы",
+    "be": "Візітатары",
+    "en": "The visitors"
+   },
+   "text": {
+    "ru": "Деканы отмечали проверку книги в 1760, 1762, 1767, 1770, 1777, 1781, 1783 и 1784 годах.",
+    "be": "Дзеканы адзначалі праверку кнігі ў 1760, 1762, 1767, 1770, 1777, 1781, 1783 і 1784 гадах.",
+    "en": "Deans recorded their inspection of the register in 1760, 1762, 1767, 1770, 1777, 1781, 1783 and 1784."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAR-F-08",
+   "kind": "record",
+   "date": "26.09.1821",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1368, л. 93",
+   "tag": {
+    "ru": "104 года",
+    "be": "104 гады",
+    "en": "Aged 104"
+   },
+   "text": {
+    "ru": "Похоронен Пётр Крытович из Чапли, 104 лет, — исповедан, причащён и помазан.",
+    "be": "Пахаваны Пётр Крытовіч з Чаплі, 104 гадоў, — спаведаны, прычашчаны і памазаны.",
+    "en": "Piotr Krytowicz of Čaplia was buried aged 104, having received confession, communion and the last anointing."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAR-F-09",
+   "kind": "record",
+   "date": "06.07.1827",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1384, л. 156об",
+   "tag": {
+    "ru": "Утонул малыш",
+    "be": "Утапіўся малы",
+    "en": "A small boy drowned"
+   },
+   "text": {
+    "ru": "Базыль Хведорович, трёх лет, «утонул в воде».",
+    "be": "Базыль Хведаровіч, трох гадоў, «утапіўся ў вадзе».",
+    "en": "Bazyl Chwiedorowicz, aged three, “drowned in the water”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAR-F-10",
+   "kind": "record",
+   "date": "27.02.1801",
+   "source": "Копия метрик консистории за 1801 г., л. 433",
+   "tag": {
+    "ru": "Случайная смерть",
+    "be": "Выпадковая смерць",
+    "en": "An accidental death"
+   },
+   "text": {
+    "ru": "Ян Борковский, сын Адама, 58 лет, «случайно жизнь свою закончил»; похоронен на перецятских могилках.",
+    "be": "Ян Баркоўскі, сын Адама, 58 гадоў, «выпадкова жыццё сваё скончыў»; пахаваны на перацяцкіх могілках.",
+    "en": "Jan Borkowski, son of Adam, 58, “ended his life by accident”; he was buried in the Pieraciatki graveyard."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAR-F-11",
+   "kind": "fact",
+   "date": "1758–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Двойни",
+    "be": "Двайняты",
+    "en": "Twins"
+   },
+   "text": {
+    "ru": "В книгах около 28 пар близнецов и 38 внебрачных детей.",
+    "be": "У кнігах каля 28 пар блізнят і 38 пазашлюбных дзяцей.",
+    "en": "The registers contain about 28 pairs of twins and 38 children born out of wedlock."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAR-F-12",
+   "kind": "fact",
+   "date": "1777–1834",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Свадебный календарь",
+    "be": "Вясельны каляндар",
+    "en": "The wedding calendar"
+   },
+   "text": {
+    "ru": "Из 181 брака больше всего пришлось на ноябрь (38) и октябрь (32); в марте и декабре не венчали.",
+    "be": "З 181 шлюбу найбольш прыпала на лістапад (38) і кастрычнік (32); у сакавіку і снежні не вянчалі.",
+    "en": "Of 181 marriages the most fell in November (38) and October (32); none were held in March or December."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAR-F-13",
+   "kind": "fact",
+   "date": "1758–1834",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Крытовичи (около 170 в разных написаниях), Анисовичи (143), Басаревские (53) и Харитоны (51).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Крытовічы (каля 170 у розных напісаннях), Анісовічы (143), Басарэўскія (53) і Харытоны (51).",
+    "en": "The most frequent surnames in the baptisms are Krytowicz (about 170 in various spellings), Anisowicz (143), Basarewski (53) and Charyton (51)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "HAR-F-14",
+   "kind": "fact",
+   "date": "1758–1834",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 3304 крещения, 181 брак и 354 погребения; больше всего крещений — из Путчина, Саковичей, Перецяток и Приступовщины.",
+    "be": "У індэксе 3304 хрышчэнні, 181 шлюб і 354 пахаванні; найбольш хрышчэнняў — з Путчына, Саковічаў, Перацятак і Прыступаўшчыны.",
+    "en": "The index holds 3,304 baptisms, 181 marriages and 354 burials; most baptisms come from Putčyn, Sakavičy, Pieraciatki and Prystupaŭščyna."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1303",
+   "years": "1749–1771",
+   "records": "крещения 925",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-3Q1T-Y?i=985&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1312",
+   "years": "1775–1785",
+   "records": "крещения 596, браки 54",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-6QBM-7?i=608&lang=ru"
+  },
+  {
+   "code": "Метрическая тетрадь № 9 Горутишской Петропавловской церкви за 1797 г. (Минская протопопия), по-русски (шифр не установлен)",
+   "years": "1797",
+   "records": "крещения 33, браки 8, погребения 15",
+   "link": ""
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 13, д. 1329",
+   "years": "1798",
+   "records": "крещения 32, браки 12, погребения 13",
+   "link": ""
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 13, д. 1333",
+   "years": "1799",
+   "records": "крещения 35, браки 11, погребения 11",
+   "link": ""
+  },
+  {
+   "code": "Польская копия метрик Горутишской церкви за 1800 г. (шифр не установлен)",
+   "years": "1800",
+   "records": "крещения 28, браки 7, погребения 13",
+   "link": ""
+  },
+  {
+   "code": "вероятно НИАБ, ф. 136, оп. 14, д. 494",
+   "years": "1801",
+   "records": "крещения 20, браки 8, погребения 11",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1347",
+   "years": "1802–1818",
+   "records": "крещения 1049",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMD-Q92R-9?i=119&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1357",
+   "years": "1818–1822",
+   "records": "крещения 197",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMD-Q92V-F?lang=ru&i=1014&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 6",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1364",
+   "years": "1819",
+   "records": "погребения 11",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ9Y?i=756&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1366",
+   "years": "1820",
+   "records": "погребения 12",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q7SC?i=1065&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1367",
+   "years": "1820",
+   "records": "браки 6",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1368",
+   "years": "1821",
+   "records": "погребения 15",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-73MR-W?i=258"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1371",
+   "years": "1822",
+   "records": "браки 2",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1377",
+   "years": "1822",
+   "records": "крещения 17",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-7SYT-W?i=992"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1379",
+   "years": "1822",
+   "records": "погребения 31",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q3GF-P?i=116"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1380",
+   "years": "1823",
+   "records": "погребения 17",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q3LB-3?i=524&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "Экстракт крещений Горутишской церкви за 1823 г. (копия консистории) (шифр не установлен)",
+   "years": "1823",
+   "records": "крещения 21",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1381",
+   "years": "1824",
+   "records": "крещения 26, браки 7, погребения 13",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q3GV-2?i=804"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1382",
+   "years": "1825",
+   "records": "крещения 24, браки 3, погребения 13",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-89FG-F?i=91"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1383",
+   "years": "1826",
+   "records": "крещения 19, браки 6, погребения 14",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-89N9-L?i=523"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1384",
+   "years": "1827",
+   "records": "крещения 27, браки 7, погребения 15",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-89NX-Z?i=900"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1385",
+   "years": "1828",
+   "records": "крещения 36, браки 7, погребения 19",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-63DV-H?i=142"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386",
+   "years": "1829",
+   "records": "крещения 29, браки 3, погребения 17",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-636G-Z?i=507"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "крещения 33, браки 10, погребения 17",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-63DB-T?i=866"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1387",
+   "years": "1831",
+   "records": "крещения 28, браки 8, погребения 49",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-QSFV-B?i=124"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1832",
+   "records": "крещения 41, браки 7, погребения 14",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-QS6J-L?i=600"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1390",
+   "years": "1833",
+   "records": "крещения 42, браки 4, погребения 9",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-QSFQ-9?i=1029"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1391",
+   "years": "1834",
+   "records": "крещения 46, браки 5, погребения 25",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSXW-9?i=378"
+  }
+ ],
+ "alt": "Горутишки Гаруцішкі Haruciški Garuciszki Garutishki",
+ "sheet": "1r_DOkMn3Xzn4P7lXLyGFLoLzLayaU3YIv8TRFT-9mto"
+}
