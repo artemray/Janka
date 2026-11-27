@@ -78,7 +78,7 @@ function esc(v) {
 
 function renderHeader(active) {
   const el = document.getElementById('site-head');
-  const nav = [['index.html', 'map', 'map'], ['poisk.html', 'search', 'search'], ['index.html#prihody', 'parishes', 'parishes'], ['index.html#about', 'about', 'about']];
+  const nav = [['index.html', 'map', 'map'], ['poisk.html', 'search', 'search'], ['index.html#about', 'about', 'about']];
   el.innerHTML = `
     <a class="brand" href="index.html"><b>Янка <span>|</span> Janka</b><small>${esc(t('slogan'))}</small></a>
     <div class="head-right">

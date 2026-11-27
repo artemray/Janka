@@ -1,10 +1,10 @@
 [
  {
-  "id": "samochwalowicze",
+  "id": "samachvalavicy",
   "name": {
    "ru": "Самохваловичи",
    "be": "Самахвалавічы",
-   "en": "Samakhvalavichy"
+   "en": "Samachvałavičy"
   },
   "church": {
    "ru": "Свято-Духовская церковь, униатская",
@@ -21,11 +21,12 @@
    "m": 1204,
    "d": 2222
   },
-  "icon": "img/samochwalowicze-icon.webp",
-  "page": true
+  "icon": "img/samachvalavicy-icon.webp",
+  "page": true,
+  "alt": "Самохваловичи Самахвалавічы Samochwałowicze Samokhvalovichi"
  },
  {
-  "id": "piatewszczyzna",
+  "id": "piacieuscyna",
   "name": {
    "ru": "Пятевщина",
    "be": "Пяцеўшчына",
@@ -42,7 +43,8 @@
   "coverage": 0.5,
   "years": "1788–1833",
   "stats": null,
-  "icon": "img/piatewszczyzna-icon.webp",
-  "page": true
+  "icon": "img/piacieuscyna-icon.webp",
+  "page": true,
+  "alt": "Пятевщина Пяцеўшчына Piatewszczyzna Pyatevshchina Пяцовщизна"
  }
 ]

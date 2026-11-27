@@ -9,7 +9,6 @@
   document.getElementById('why1').textContent = t('why1');
   document.getElementById('why2').textContent = t('why2');
   document.getElementById('recent-title').textContent = t('recentTitle');
-  document.getElementById('parishes-title').textContent = t('allParishes');
   document.getElementById('legend').innerHTML = `
     <span>${riteBadge('east', 18)}${esc(t('eastern'))}</span>
     <span>${riteBadge('latin', 18)}${esc(t('latin'))}</span>
@@ -37,7 +36,6 @@
 
   const [places, recent] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/recent.json')]);
   document.getElementById('recent').innerHTML = recent.map((r) => `<li>${esc(r.title)}<span>${esc(r.code)}</span></li>`).join('');
-  document.getElementById('parish-list').innerHTML = places.map((p) => `<li><a href="${p.page ? 'prihod.html?p=' + encodeURIComponent(p.id) : '#'}"><img src="${esc(p.icon)}" alt="">${esc(pick(p.name))}</a></li>`).join('');
 
   const parishCache = {};
   let selected = null; let factIndex = 0;

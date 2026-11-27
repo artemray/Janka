@@ -2,7 +2,7 @@
 (async function () {
   renderHeader('parishes');
   renderFooter();
-  const id = new URLSearchParams(location.search).get('p') || 'samochwalowicze';
+  const id = new URLSearchParams(location.search).get('p') || 'samachvalavicy';
   const $ = (s) => document.getElementById(s);
   $('back').textContent = t('back');
   let data;

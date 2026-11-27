@@ -1,9 +1,9 @@
 {
- "id": "samochwalowicze",
+ "id": "samachvalavicy",
  "name": {
   "ru": "Самохваловичи",
   "be": "Самахвалавічы",
-  "en": "Samakhvalavichy"
+  "en": "Samachvałavičy"
  },
  "church": {
   "ru": "Свято-Духовская церковь, униатская · Минский повет",
@@ -11,34 +11,34 @@
   "en": "Church of the Holy Spirit, Uniate · Minsk district"
  },
  "rite": "east",
- "panorama": "img/samochwalowicze-panorama.webp",
+ "panorama": "img/samachvalavicy-panorama.webp",
  "description": "Униатская церковь Святого Духа в местечке Самохваловичи Минского повета; в описи приходов 1797 года её настоятель — Корнилий Верниковский, а в местечке 477 жителей. В 1812 году, во время похода Наполеона, храм был разрушен, позже отремонтирован: в 1837 году он упоминается среди униатских церквей повета. В 1840 году деревянную церковь с колокольней описывают как ветхую. Перестройку по плану 1852 года поручали помещику Униховскому, затем, в 1854 году, Адаму Гриневскому, но ни один за неё не взялся; в 1863 году казна выделила 5 900 рублей на новый храм, а в 1893 году его капитально отремонтировали. После революции церковь превратили в клуб, а в 1933 году сняли с неё кресты и купола.",
  "records": {
-  "kreshchenija": "data/parishes/samochwalowicze/kreshchenija.csv",
-  "braki": "data/parishes/samochwalowicze/braki.csv",
-  "pogrebenija": "data/parishes/samochwalowicze/pogrebenija.csv"
+  "kreshchenija": "data/parishes/samachvalavicy/kreshchenija.csv",
+  "braki": "data/parishes/samachvalavicy/braki.csv",
+  "pogrebenija": "data/parishes/samachvalavicy/pogrebenija.csv"
  },
  "downloads": [
   {
    "label": "Для ИИ (.txt)",
-   "href": "downloads/samochwalowicze-1767-1834-dlya-ii.txt",
+   "href": "downloads/samachvalavicy-1767-1834-dlya-ii.txt",
    "primary": true
   },
   {
    "label": "Excel",
-   "href": "downloads/samochwalowicze-1767-1834.xlsx"
+   "href": "downloads/samachvalavicy-1767-1834.xlsx"
   },
   {
    "label": "CSV: крещения",
-   "href": "data/parishes/samochwalowicze/kreshchenija.csv"
+   "href": "data/parishes/samachvalavicy/kreshchenija.csv"
   },
   {
    "label": "CSV: браки",
-   "href": "data/parishes/samochwalowicze/braki.csv"
+   "href": "data/parishes/samachvalavicy/braki.csv"
   },
   {
    "label": "CSV: погребения",
-   "href": "data/parishes/samochwalowicze/pogrebenija.csv"
+   "href": "data/parishes/samachvalavicy/pogrebenija.csv"
   }
  ],
  "chartNote": "1796 — книги нет; до 1774 — только выписки по нескольким фамилиям",
@@ -451,5 +451,6 @@
    "records": "крещения 258 (5.X.1774 – 29.IX.1779), браки 79 (X.1774 – VII.1779); погребений в книге нет (1 перечёркнутая запись 16.VIII.1779 на обороте в",
    "link": "—"
   }
- ]
+ ],
+ "alt": "Самохваловичи Самахвалавічы Samochwałowicze Samokhvalovichi"
 }
