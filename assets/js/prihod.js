@@ -18,7 +18,7 @@
   const finds = data.finds || [];
   if (finds.length) {
     $('finds-sec').hidden = false;
-    $('finds-title').textContent = t('finds');
+    $('finds-title').textContent = t('finds') + ':';
     $('more-finds').textContent = t('moreFinds');
     const order = finds.map((_, i) => i).sort(() => Math.random() - 0.5);
     let off = 0;
