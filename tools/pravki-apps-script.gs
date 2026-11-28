@@ -1,8 +1,12 @@
-/* Приём правок с сайта «Янка | Janka» в таблицу «Янка — правки посетителей».
-   Скрипт привязан к этой таблице (Расширения → Apps Script). Публикация: Начать развёртывание →
-   Новое развёртывание → Веб-приложение; «Выполнять как: я», «Доступ: все». Адрес …/exec — в assets/js/firebase-config.js (JANKA_EDITS).
-   Основные таблицы приходов скрипт не трогает: он только дописывает строки на лист «Правки».
-   Принимаются правки только от вошедших на сайт с подтверждённой почтой (проверка через Firebase). */
+/* Сервер сайта «Янка | Janka» при таблице «Янка — правки посетителей»: правки, кошельки, доступ.
+   Скрипт привязан к этой таблице (Extensions → Apps Script). Обновление кода: вставить, Save, затем
+   Deploy → Manage deployments → ✎ (Edit) → Version: New version → Deploy (адрес …/exec не меняется).
+   Основные таблицы приходов скрипт не трогает. Всё — только для вошедших на сайт с подтверждённой почтой.
+
+   Листы: «Правки» (приём правок), «Операции» (ручные начисления/списания в грошах: деньги, материалы, работа),
+   «Доступ» (покупки: «всё» до даты или «p:<храм>» / «v:<место>» навсегда), «Цены», «Люди» (кто заходил).
+   Деньги сайта: 1 злотый = 30 грошей, 1 таллер = 8 злотых = 240 грошей.
+   Баланс = внесённые правки × «за правку» + сумма «Операций» − сумма «Доступа». */
 const API_KEY = 'AIzaSyCVMWVxnbK3tp2t93Sx1rJW3I_VGOvt8Po';   // ключ Firebase сайта (не секретный)
 const PER_HOUR = 40;                                          // не больше 40 правок в час от одного человека
 
@@ -11,31 +15,102 @@ function doPost(e) {
     const d = JSON.parse(e.postData.contents);
     const u = checkUser(d.token);
     if (!u) return out({ ok: false, err: 'auth' });
-    const cache = CacheService.getScriptCache(), k = 'n_' + u.localId, n = +(cache.get(k) || 0);
-    if (n >= PER_HOUR) return out({ ok: false, err: 'limit' });
-    cache.put(k, String(n + 1), 3600);
-    const s = (v, m) => String(v == null ? '' : v).slice(0, m);
-    const ch = (Array.isArray(d.changes) ? d.changes : []).slice(0, 30);
-    const comment = s(d.comment, 2000);
-    if (comment.length < 5 || !s(d.recId, 60)) return out({ ok: false, err: 'data' });
-    const base = [new Date(), 'новая', s(d.page, 300), s(d.recId, 60), s(d.sheet, 100), s(d.sheetId, 100)];
-    const tail = [comment, d.anon ? '' : s(u.displayName || d.name, 80), u.localId, s(d.lang, 5), ''];
-    const rows = (ch.length ? ch : [{}]).map((c) => base.concat([s(c.col, 100), s(c.old, 1000), s(c.new, 1000)], tail));
-    const lock = LockService.getScriptLock(); lock.waitLock(10000);
-    const sh = SpreadsheetApp.getActive().getSheetByName('Правки');
-    sh.getRange(sh.getLastRow() + 1, 1, rows.length, rows[0].length).setValues(rows.map((r) => r.map((v) => (typeof v === 'string' && /^[=+\-@]/.test(v) ? "'" + v : v))));
-    lock.releaseLock();
-    return out({ ok: true });
+    const act = d.action || 'edit';
+    if (act === 'edit') return out(addEdit(d, u));
+    if (act === 'me') { seen(u); return out(me(u)); }
+    if (act === 'buy') return out(buy(d, u));
+    return out({ ok: false, err: 'action' });
   } catch (err) { return out({ ok: false, err: 'server' }); }
+}
+
+const ss = () => SpreadsheetApp.getActive();
+const rows = (name) => { const sh = ss().getSheetByName(name); const v = sh.getDataRange().getValues(); return v.slice(1); };
+const s = (v, m) => String(v == null ? '' : v).slice(0, m);
+const safe = (r) => r.map((v) => (typeof v === 'string' && /^[=+\-@]/.test(v) ? "'" + v : v));
+function append(name, list) { const sh = ss().getSheetByName(name); sh.getRange(sh.getLastRow() + 1, 1, list.length, list[0].length).setValues(list.map(safe)); }
+const who = (u) => [u.displayName || '', u.email || ''].filter(Boolean).join(' · ');
+
+function addEdit(d, u) {
+  const cache = CacheService.getScriptCache(), k = 'n_' + u.localId, n = +(cache.get(k) || 0);
+  if (n >= PER_HOUR) return { ok: false, err: 'limit' };
+  cache.put(k, String(n + 1), 3600);
+  const ch = (Array.isArray(d.changes) ? d.changes : []).slice(0, 30);
+  const comment = s(d.comment, 2000);
+  if (comment.length < 5 || !s(d.recId, 60)) return { ok: false, err: 'data' };
+  const base = [new Date(), 'новая', s(d.page, 300), s(d.recId, 60), s(d.sheet, 100), s(d.sheetId, 100)];
+  const tail = [comment, d.anon ? '' : s(u.displayName || d.name, 80), u.localId, s(d.lang, 5), ''];
+  const list = (ch.length ? ch : [{}]).map((c) => base.concat([s(c.col, 100), s(c.old, 1000), s(c.new, 1000)], tail));
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  append('Правки', list);
+  lock.releaseLock();
+  return { ok: true };
+}
+
+function prices() {
+  const p = { month: 30, item: 60, edit: 1 };
+  rows('Цены').forEach((r) => { const k = String(r[0]).trim(), v = Math.max(0, parseInt(r[1], 10) || 0);
+    if (k === 'месяц') p.month = v; else if (k === 'храм или место') p.item = v; else if (k === 'за правку') p.edit = v; });
+  return p;
+}
+
+function wallet(uid) {
+  const p = prices();
+  const ed = { new: 0, accepted: 0, doubt: 0, rejected: 0 };
+  rows('Правки').forEach((r) => { if (String(r[11]) !== uid) return; const st = String(r[1]).trim();
+    if (st === 'внесено') ed.accepted++; else if (st === 'отклонено') ed.rejected++; else if (st === 'сомнительно') ed.doubt++; else ed.new++; });
+  const ops = rows('Операции').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], coins: parseInt(r[3], 10) || 0, why: String(r[4]) }));
+  const acc = rows('Доступ').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], what: String(r[3]), until: r[4] || null, coins: parseInt(r[5], 10) || 0 }));
+  const earned = ed.accepted * p.edit, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);
+  const now = new Date();
+  let allUntil = null; const items = [];
+  acc.forEach((a) => { if (a.what === 'всё') { const t = a.until ? new Date(a.until) : null; if (t && t > now && (!allUntil || t > allUntil)) allUntil = t; }
+    else if (!a.until || new Date(a.until) > now) items.push(a.what); });
+  return { p, ed, ops, acc, earned, balance: earned + opsSum - spent, allUntil, items };
+}
+
+function me(u) {
+  const w = wallet(u.localId);
+  const hist = w.ops.map((o) => ({ date: o.date, coins: o.coins, why: o.why }))
+    .concat(w.acc.map((a) => ({ date: a.date, coins: -a.coins, why: a.what === 'всё' ? 'buy:month' : 'buy:' + a.what })))
+    .sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 30)
+    .map((h) => ({ date: Utilities.formatDate(new Date(h.date), 'GMT', 'yyyy-MM-dd'), coins: h.coins, why: h.why }));
+  return { ok: true, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
+}
+
+function buy(d, u) {
+  const what = s(d.what, 120);
+  if (!(what === 'month' || /^[pv]:[a-z0-9-]+$/.test(what))) return { ok: false, err: 'data' };
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    const w = wallet(u.localId), price = what === 'month' ? w.p.month : w.p.item;
+    if (what !== 'month' && (w.items.indexOf(what) >= 0)) return { ok: false, err: 'have' };
+    if (w.balance < price) return { ok: false, err: 'money' };
+    let until = '';
+    if (what === 'month') { const from = w.allUntil && w.allUntil > new Date() ? w.allUntil : new Date(); until = new Date(from.getTime() + 30 * 864e5); }
+    append('Доступ', [[new Date(), u.localId, who(u), what === 'month' ? 'всё' : what, until, price]]);
+  } finally { lock.releaseLock(); }
+  return me(u);
+}
+
+function seen(u) {
+  const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 1).getValues();
+  const i = v.findIndex((r) => String(r[0]) === u.localId);
+  if (i > 0) sh.getRange(i + 1, 2, 1, 4).setValues([[u.displayName || '', u.email || '', sh.getRange(i + 1, 4).getValue(), new Date()]]);
+  else append('Люди', [[u.localId, u.displayName || '', u.email || '', new Date(), new Date()]]);
 }
 
 function checkUser(token) {
   if (!token) return null;
+  const cache = CacheService.getScriptCache(), key = 'u_' + Utilities.base64Encode(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, token));
+  const hit = cache.get(key); if (hit) return JSON.parse(hit);
   const r = UrlFetchApp.fetch('https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=' + API_KEY, {
     method: 'post', contentType: 'application/json', payload: JSON.stringify({ idToken: token }),
     headers: { Referer: 'https://artemray.github.io/' }, muteHttpExceptions: true });
   if (r.getResponseCode() !== 200) return null;
   const u = (JSON.parse(r.getContentText()).users || [])[0];
-  return u && u.emailVerified ? u : null;
+  if (!(u && u.emailVerified)) return null;
+  const small = { localId: u.localId, displayName: u.displayName || '', email: u.email || '', emailVerified: true };
+  cache.put(key, JSON.stringify(small), 1800);
+  return small;
 }
 function out(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }

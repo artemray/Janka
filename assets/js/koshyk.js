@@ -1,0 +1,130 @@
+/* Кошелёк в аккаунте: монеты сайта и доступ (решение автора 28.11.2026).
+   1 злотый = 30 грошей, 1 талер = 8 злотых = 240 грошей. Внесённая правка — 1 грош; монеты за материалы,
+   работу и оплату начисляет составитель (лист «Операции» таблицы правок). Покупки — лист «Доступ».
+   Всё считает сервер (Apps Script, window.JANKA_EDITS): браузер только показывает и просит купить. */
+const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
+const plural = (n, one, few, many) => { const a = Math.abs(n) % 100, b = a % 10; return a > 10 && a < 20 ? many : b === 1 ? one : b > 1 && b < 5 ? few : many; };
+const UNITS = [
+  { v: 240, cls: 'tal', w: (n) => L3(plural(n, 'талер', 'талера', 'талеров'), plural(n, 'талер', 'талеры', 'талераў'), n === 1 ? 'thaler' : 'thalers') },
+  { v: 30, cls: 'zl', w: (n) => L3(plural(n, 'злотый', 'злотых', 'злотых'), plural(n, 'злоты', 'злотыя', 'злотых'), n === 1 ? 'złoty' : 'złote') },
+  { v: 1, cls: 'gr', w: (n) => L3(plural(n, 'грош', 'гроша', 'грошей'), plural(n, 'грош', 'грошы', 'грошаў'), n === 1 ? 'grosz' : 'grosze') },
+];
+/* сумма в грошах → «1 талер 2 злотых 5 грошей» с монетками */
+function money(gr, plain) {
+  let left = Math.max(0, gr | 0); const parts = [];
+  UNITS.forEach((u) => { const n = Math.floor(left / u.v); left -= n * u.v; if (n) parts.push([n, u]); });
+  if (!parts.length) parts.push([0, UNITS[2]]);
+  return parts.map(([n, u]) => (plain ? `${n} ${u.w(n)}` : `<span class="coin-amt"><i class="coin ${u.cls}" aria-hidden="true"></i>${n} ${esc(u.w(n))}</span>`)).join(plain ? ' ' : ' ');
+}
+window.JankaMoney = money;
+
+const S = {
+  title: L3('Кошелёк', 'Кашалёк', 'Wallet'),
+  bal: L3('На счету', 'На рахунку', 'Balance'),
+  rate: L3('1 злотый = 30 грошей · 1 талер = 8 злотых', '1 злоты = 30 грошаў · 1 талер = 8 злотых', '1 złoty = 30 grosze · 1 thaler = 8 złote'),
+  earn: L3('Как получить монеты', 'Як атрымаць манеты', 'How to earn coins'),
+  earn1: (p) => L3(`за каждую внесённую правку — ${money(p.edit, 1)} (кнопка ✎ в строке любой записи);`, `за кожную ўнесеную праўку — ${money(p.edit, 1)} (кнопка ✎ у радку любога запісу);`, `${money(p.edit, 1)} for every accepted correction (the ✎ button in any record row);`),
+  earn2: L3('за присланные материалы (сканы, индексы), за работу над индексом или за денежную поддержку — монеты начисляет составитель.', 'за дасланыя матэрыялы (сканы, індэксы), за працу над індэксам або за грашовую падтрымку — манеты налічвае складальнік.', 'for materials sent in (scans, indexes), for work on the index or for financial support — coins are credited by the compiler.'),
+  edits: (e) => L3(`Правки: внесено ${e.accepted}, ждут разбора ${e.new + e.doubt}, отклонено ${e.rejected}.`, `Праўкі: унесена ${e.accepted}, чакаюць разбору ${e.new + e.doubt}, адхілена ${e.rejected}.`, `Corrections: ${e.accepted} accepted, ${e.new + e.doubt} awaiting review, ${e.rejected} declined.`),
+  access: L3('Доступ к записям', 'Доступ да запісаў', 'Access to records'),
+  allTill: (d) => L3(`ко всем записям — до ${d}`, `да ўсіх запісаў — да ${d}`, `to all records — until ${d}`),
+  allNo: L3('ко всем записям — нет', 'да ўсіх запісаў — няма', 'to all records — none'),
+  items: L3('Открыты навсегда:', 'Адкрыты назаўсёды:', 'Unlocked for good:'),
+  buyMonth: (p) => L3(`Месяц ко всем записям — ${money(p.month, 1)}`, `Месяц да ўсіх запісаў — ${money(p.month, 1)}`, `A month of access to all records — ${money(p.month, 1)}`),
+  extend: L3('продлить на месяц', 'падоўжыць на месяц', 'extend by a month'),
+  buy: L3('Купить', 'Купіць', 'Buy'),
+  short: (n) => L3(`не хватает ${n}`, `не хапае ${n}`, `${n} short`),
+  itemHint: (p) => L3(`Отдельный храм или место можно открыть навсегда за ${money(p.item, 1)} — на его странице.`, `Асобны храм або месца можна адкрыць назаўсёды за ${money(p.item, 1)} — на яго старонцы.`, `A single church or place can be unlocked for good for ${money(p.item, 1)} — on its page.`),
+  hist: L3('История', 'Гісторыя', 'History'),
+  bought: L3('куплено', 'набыта', 'bought'), month: L3('месяц ко всем записям', 'месяц да ўсіх запісаў', 'a month of all records'),
+  load: L3('Загрузка…', 'Загрузка…', 'Loading…'),
+  err: L3('Кошелёк сейчас не загрузился. Попробуйте обновить страницу.', 'Кашалёк зараз не загрузіўся. Паспрабуйце абнавіць старонку.', 'The wallet could not be loaded. Please reload the page.'),
+  verify: L3('Кошелёк появится, когда вы подтвердите почту.', 'Кашалёк з’явіцца, калі вы пацвердзіце пошту.', 'The wallet will appear once you confirm your email.'),
+  errBuy: { money: L3('Не хватает монет.', 'Не хапае манет.', 'Not enough coins.'), have: L3('Уже открыто.', 'Ужо адкрыта.', 'Already unlocked.') },
+};
+const fmtD = (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
+
+let ctx;
+async function api(action, extra) {
+  const u = ctx.auth.currentUser;
+  const r = await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(Object.assign({ action, token: await u.getIdToken() }, extra || {})) });
+  return r.json();
+}
+window.JankaApi = (a, x) => api(a, x);
+
+/* баланс: запрос к серверу не чаще раза в 10 минут на вкладку (сервер небыстрый, у Google есть квоты) */
+async function getMe(uid, fresh) {
+  const k = 'janka-me-' + uid;
+  if (!fresh) { try { const c = JSON.parse(sessionStorage.getItem(k) || 'null'); if (c && Date.now() - c.t < 600000) return c.m; } catch (e) {} }
+  const m = await api('me'); if (!m.ok) throw new Error(m.err);
+  try { sessionStorage.setItem(k, JSON.stringify({ t: Date.now(), m })); } catch (e) {}
+  return m;
+}
+/* монеты в шапке справа от имени — как баланс в старых онлайн-играх */
+function headCoins(m) {
+  const box = document.getElementById('acct'); if (!box) return;
+  let a = box.querySelector('.acct-coins');
+  if (!m) { if (a) a.remove(); return; }
+  if (!a) { a = document.createElement('a'); a.className = 'acct-coins'; a.href = 'akkaunt.html#wallet'; box.appendChild(a); }
+  let left = Math.max(0, m.balance | 0); const parts = [];
+  UNITS.forEach((u) => { const n = Math.floor(left / u.v); left -= n * u.v; if (n || (u.v === 1 && !parts.length)) parts.push(`<span><i class="coin ${u.cls}" aria-hidden="true"></i>${n}</span>`); });
+  a.innerHTML = parts.join('');
+  a.title = `${S.bal}: ${money(m.balance, 1)}`;
+}
+
+(async function () {
+  if (!window.JANKA_EDITS) return;
+  ctx = await window.JankaReady;
+  if (!ctx) return;
+  const box = document.getElementById('acct-wallet');
+  ctx.A.onAuthStateChanged(ctx.auth, async (u) => {
+    if (box) box.innerHTML = '';
+    if (!u || !u.emailVerified) { headCoins(null); if (u && box) box.innerHTML = `<section class="acct-card wal" id="wallet"><h2>${esc(S.title)}</h2><p class="mem-none">${esc(S.verify)}</p></section>`; return; }
+    if (box) box.innerHTML = `<section class="acct-card wal" id="wallet"><h2>${esc(S.title)}</h2><p class="mem-none">${esc(S.load)}</p></section>`;
+    try {
+      const [m] = await Promise.all([getMe(u.uid, !!box), box ? loadNames() : null]);
+      headCoins(m); if (box) draw(box, m);
+    } catch (e) { if (box) box.querySelector('.mem-none').textContent = S.err; }
+  });
+})();
+
+/* названия храмов и мест для списка открытых */
+const NAMES = {};
+async function loadNames() {
+  try {
+    const [p, v] = await Promise.all(['data/places.json', 'data/villages.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => r.json())));
+    p.forEach((x) => { NAMES['p:' + x.id] = x.name; }); v.forEach((x) => { NAMES['v:' + x.id] = x.name; });
+  } catch (e) {}
+}
+const nameOf = (w) => { const n = NAMES[w]; return n ? n[LANG] || n.ru : w.slice(2); };
+function itemLink(w) {
+  return `<a href="${w[0] === 'p' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(w.slice(2))}">${esc(nameOf(w))}</a>`;
+}
+function draw(box, m) {
+  const p = m.prices, need = p.month - m.balance;
+  headCoins(m);
+  try { sessionStorage.setItem('janka-me-' + ctx.auth.currentUser.uid, JSON.stringify({ t: Date.now(), m })); } catch (e) {}
+  box.innerHTML = `<section class="acct-card wal" id="wallet">
+    <h2><img class="wal-bag" src="img/coins/kashalok.webp" alt="">${esc(S.title)}</h2>
+    <p class="wal-bal"><span class="wal-l">${esc(S.bal)}</span> ${money(m.balance)}</p>
+    <p class="wal-rate">${esc(S.rate)}</p>
+    <h3>${esc(S.access)}</h3>
+    <p>${esc(m.all ? S.allTill(fmtD(m.all)) : S.allNo)}</p>
+    ${m.items.length ? `<p>${esc(S.items)} ${m.items.map(itemLink).join(', ')}</p>` : ''}
+    <div class="wal-buy"><span>${esc(S.buyMonth(p))}${m.all ? ` <small>(${esc(S.extend)})</small>` : ''}</span>
+      <button type="button" class="btn-line" data-buy="month"${need > 0 ? ' disabled' : ''}>${esc(S.buy)}</button>${need > 0 ? `<small class="wal-short">${esc(S.short(money(need, 1)))}</small>` : ''}</div>
+    <p class="wal-msg" role="status"></p>
+    <p class="wal-hint">${esc(S.itemHint(p))}</p>
+    <h3>${esc(S.earn)}</h3>
+    <ul class="wal-earn"><li>${esc(S.earn1(p))}</li><li>${esc(S.earn2)}</li></ul>
+    <p class="wal-hint">${esc(S.edits(m.edits))}</p>
+    ${m.hist.length ? `<details class="mem-pub"><summary>${esc(S.hist)} (${m.hist.length})</summary>${m.hist.map((h) => `<div class="mem-row"><div>${esc(h.why === 'buy:month' ? `${S.bought}: ${S.month}` : /^buy:/.test(h.why) ? `${S.bought}: ${nameOf(h.why.slice(4))}` : h.why)}<span class="mem-date">${esc(fmtD(h.date))}</span></div><span class="wal-op ${h.coins < 0 ? 'minus' : 'plus'}">${h.coins < 0 ? '−' : '+'}${money(Math.abs(h.coins), 1)}</span></div>`).join('')}</details>` : ''}
+  </section>`;
+  const b = box.querySelector('[data-buy]');
+  b.addEventListener('click', async () => {
+    b.disabled = true;
+    const msg = box.querySelector('.wal-msg');
+    try { const r = await api('buy', { what: 'month' }); if (!r.ok) { msg.textContent = S.errBuy[r.err] || S.err; b.disabled = false; return; } draw(box, r); }
+    catch (e) { msg.textContent = S.err; b.disabled = false; }
+  });
+}
