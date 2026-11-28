@@ -1,0 +1,269 @@
+{
+ "id": "jaconka",
+ "name": {
+  "ru": "Яченка",
+  "be": "Яценка",
+  "en": "Jačonka"
+ },
+ "church": {
+  "ru": "Яченская церковь, униатская · Игуменский уезд",
+  "be": "Яценская царква, уніяцкая · Ігуменскі павет",
+  "en": "Jačonka church, Uniate · Ihumien district"
+ },
+ "rite": "east",
+ "panorama": "img/jaconka-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь в деревне Яченка Самуэлевского имения Радзивиллов (Дудичская волость Игуменского уезда). В индексе подлинные книги погребений с 1756 года, браков с 1783-го и крещений 1790–1836 годов, копии консистории и несколько выписок из РГИА. С 1790-х приход вёл Стефан Климонтович. Кроме деревни, к приходу относились застенки земян — Жаки, Томашевичи, Корма, Рабиновка и другие.",
+  "be": "Уніяцкая царква ў вёсцы Яценка Самуэлеўскага маёнтка Радзівілаў (Дудзіцкая воласць Ігуменскага павета). У індэксе сапраўдныя кнігі пахаванняў з 1756 года, шлюбаў з 1783-га і хрышчэнняў 1790–1836 гадоў, копіі кансісторыі і некалькі выпісак з РДГА. З 1790-х парафію вёў Стэфан Клімантовіч. Акрамя вёскі, да парафіі належалі засценкі зямян — Жакі, Тамашэвічы, Корма, Рабінаўка і іншыя.",
+  "en": "The Uniate church in the village of Jačonka on the Radziwiłłs' Samuelewo estate (Dudzičy volost, Ihumien district). The index covers original registers of burials from 1756, marriages from 1783 and baptisms for 1790–1836, consistory copies and a few extracts from the Russian State Historical Archive. From the 1790s the parish was run by Stefan Klimontowicz. Besides the village, it included gentry hamlets — Żaki, Tomaszowicze, Korma, Rabinówka and others."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/jaconka/kreshchenija.csv",
+  "braki": "data/parishes/jaconka/braki.csv",
+  "pogrebenija": "data/parishes/jaconka/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/jaconka-1756-1836-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/jaconka-1756-1836.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/jaconka/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/jaconka/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/jaconka/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "крещения — с 1790 года",
+  "be": "хрышчэнні — з 1790 года",
+  "en": "baptisms from 1790"
+ },
+ "finds": [
+  {
+   "id": "JAC-F-01",
+   "kind": "fact",
+   "date": "1813",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1163",
+   "tag": {
+    "ru": "1813 год",
+    "be": "1813 год",
+    "en": "The year 1813"
+   },
+   "text": {
+    "ru": "В 1813 году похоронено 136 человек — в несколько раз больше обычного (в соседние годы обычно 20–30, в 1811-м — 60); смерти шли весь год, особенно в марте и июне.",
+    "be": "У 1813 годзе пахавана 136 чалавек — у некалькі разоў больш, чым звычайна (у суседнія гады звычайна 20–30, у 1811-м — 60); смерці ішлі ўвесь год, асабліва ў сакавіку і чэрвені.",
+    "en": "136 people were buried in 1813 — several times the usual number (usually 20–30 in neighbouring years, 60 in 1811); deaths continued all year, especially in March and June."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JAC-F-02",
+   "kind": "record",
+   "date": "08.11.1816",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1163, л. 37",
+   "tag": {
+    "ru": "Солдат мушкетёрского полка",
+    "be": "Салдат мушкецёрскага палка",
+    "en": "A musketeer soldier"
+   },
+   "text": {
+    "ru": "На яченском кладбище по письменной просьбе капитана Вильде похоронен солдат мушкетёрской роты Афанасий Абрамов.",
+    "be": "На яценскіх могілках па пісьмовай просьбе капітана Вільдэ пахаваны салдат мушкецёрскай роты Афанасій Абрамаў.",
+    "en": "At the request in writing of Captain Wilde, Afanasij Abramow, a soldier of a musketeer company, was buried in the Jačonka cemetery."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JAC-F-03",
+   "kind": "fact",
+   "date": "1765–1791",
+   "source": "О файле",
+   "tag": {
+    "ru": "Деревня Радзивиллов",
+    "be": "Вёска Радзівілаў",
+    "en": "A Radziwiłł village"
+   },
+   "text": {
+    "ru": "Яченка входила в Самуэлевское имение Радзивиллов при Койдановском замке; к приходу тянули и застенки земян — Жаки (Хрысты), Томашевичи, Корма.",
+    "be": "Яценка ўваходзіла ў Самуэлеўскі маёнтак Радзівілаў пры Койданаўскім замку; да парафіі цягнуліся і засценкі зямян — Жакі (Хрысты), Тамашэвічы, Корма.",
+    "en": "Jačonka belonged to the Radziwiłłs' Samuelewo estate attached to Kojdanava castle; the parish also drew in hamlets of the landholding gentry — Żaki (Chrysty), Tomaszowicze and Korma."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JAC-F-04",
+   "kind": "record",
+   "date": "07.05.1802",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1152, л. 37",
+   "tag": {
+    "ru": "Офицеры в кумовьях",
+    "be": "Афіцэры ў кумах",
+    "en": "Officers as godparents"
+   },
+   "text": {
+    "ru": "У Юлиана, сына пана Ежи Залвовича (?), кумовьями записаны офицер национальной кавалерии Радзивилл, генерал литовских войск Моравский и поручики польских и российских войск.",
+    "be": "У Юльяна, сына пана Юрыя Залвовіча (?), кумамі запісаныя афіцэр нацыянальнай кавалерыі Радзівіл, генерал літоўскіх войскаў Маравскі і паручнікі польскіх і расійскіх войскаў.",
+    "en": "The godparents of Julian, son of Pan Jerzy Załwowicz (?), are recorded as a Radziwiłł, an officer of the National Cavalry, General Morawski of the Lithuanian army, and lieutenants of the Polish and Russian armies."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JAC-F-05",
+   "kind": "record",
+   "date": "1790",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1152, л. 1об",
+   "tag": {
+    "ru": "Сын священника",
+    "be": "Сын святара",
+    "en": "The priest's son"
+   },
+   "text": {
+    "ru": "Первая запись книги крещений — сын пароха Стефана Климонтовича и Бенедикты из Манцевичей (?); кумой была жена эконома Аннопольского.",
+    "be": "Першы запіс кнігі хрышчэнняў — сын пароха Стэфана Клімантовіча і Бенядыкты з Манцэвічаў (?); кумой была жонка эканома Анопальскага.",
+    "en": "The first entry in the baptism register is the son of parish priest Stefan Klimontowicz and Benedykta née Mancewicz (?); the godmother was the wife of the Annopol estate steward."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JAC-F-06",
+   "kind": "fact",
+   "date": "1829–1833",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1285, лл. 52, 70",
+   "tag": {
+    "ru": "Дети рекруток",
+    "be": "Дзеці рэкрутак",
+    "en": "Children of recruits' wives"
+   },
+   "text": {
+    "ru": "В 1820–1830-х годах среди внебрачных детей есть сыновья «рекруток» — жён, чьих мужей забрали в армию; в индексе всего 31 ребёнок без названного отца.",
+    "be": "У 1820–1830-х гадах сярод пазашлюбных дзяцей ёсць сыны «рэкрутак» — жонак, чыіх мужоў забралі ў войска; у індэксе ўсяго 31 дзіця без названага бацькі.",
+    "en": "In the 1820s–1830s the illegitimate children include sons of “recruits' wives”, women whose husbands had been taken into the army; the index has 31 children with no father named."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JAC-F-07",
+   "kind": "fact",
+   "date": "1756–1836",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Кашканы (137), Багрыцевичи (74), Креча, Кашковские и Шкурдюки; есть и деревня Кашканы.",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Кашканы (137), Багрыцэвічы (74), Крэча, Кашкоўскія і Шкурдзюкі; ёсць і вёска Кашканы.",
+    "en": "The most frequent surnames in the baptisms are Kaszkan (137), Bahrycewicz (74), Krecza, Kaszkowski and Szkurdziuk; there is also a village called Kaszkany."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "JAC-F-08",
+   "kind": "fact",
+   "date": "1756–1836",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 1699 крещений, 416 браков и 1008 погребений; больше всего крещений из Яченки, Рабиновки, Баламутовичей, Кормы и Томашевичей.",
+    "be": "У індэксе 1699 хрышчэнняў, 416 шлюбаў і 1008 пахаванняў; найбольш хрышчэнняў з Яценкі, Рабінаўкі, Баламутавічаў, Кормы і Тамашэвічаў.",
+    "en": "The index holds 1,699 baptisms, 416 marriages and 1,008 burials; most baptisms come from Jačonka, Rabinaŭka, Bałamutavičy, Korma and Tamašavičy."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1080",
+   "years": "1799–1811",
+   "records": "крещения 313, браки 9, погребения 19",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-48YF?i=452&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1135",
+   "years": "1729–1792",
+   "records": "браки 64, погребения 220",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-WQF2-B?i=656&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1152",
+   "years": "1790–1806",
+   "records": "крещения 678",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-8SC1-8?i=759&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1163",
+   "years": "1792–1821",
+   "records": "погребения 769",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XQW2-2?i=425&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1164",
+   "years": "1792–1821",
+   "records": "браки 341",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XQ7Q-7?i=492&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1285",
+   "years": "1820–1836",
+   "records": "крещения 704",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-8S82?i=351&lang=ru"
+  },
+  {
+   "code": "РГИА, ф. 823, оп. 2, д. 52",
+   "years": "1770–1782",
+   "records": "крещения 4, браки 2",
+   "link": ""
+  }
+ ],
+ "alt": "Яченка Яценка Jaczonka Jačonka Yachenka Самуэлево Баламутовичи",
+ "sheet": "1-V6icSy_ZyV0oFhHaVFE-nexVA2Uq_UrnfdIYOYLKLg"
+}

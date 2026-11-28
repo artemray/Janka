@@ -1,0 +1,311 @@
+{
+ "id": "lesnica",
+ "name": {
+  "ru": "Лешница",
+  "be": "Лешніца",
+  "en": "Lešnica"
+ },
+ "church": {
+  "ru": "Лешницкая церковь, униатская · Игуменский уезд",
+  "be": "Лешніцкая царква, уніяцкая · Ігуменскі павет",
+  "en": "Lešnica church, Uniate · Ihumien district"
+ },
+ "rite": "east",
+ "panorama": "img/lesnica-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь в деревне Лешница Игуменского уезда, в конце XVIII века объединённая с Березинской. В индексе копия ранних записей 1747–1786 годов из РГИА, подлинные книги 1773–1822 годов и копии консистории 1822–1825 годов. В начале XIX века приход вёл Ян Комар, каноник брестский и декан игуменский. Кроме Лешницы, в приход входили Токарня, Иваньковщина, Пережир, Моторово, Пески и Узляны; при них стояли каплицы с кладбищами.",
+  "be": "Уніяцкая царква ў вёсцы Лешніца Ігуменскага павета, у канцы XVIII стагоддзя аб'яднаная з Беразінскай. У індэксе копія ранніх запісаў 1747–1786 гадоў з РДГА, сапраўдныя кнігі 1773–1822 гадоў і копіі кансісторыі 1822–1825 гадоў. На пачатку XIX стагоддзя парафію вёў Ян Комар, каноннік брэсцкі і дэкан ігуменскі. Акрамя Лешніцы, у парафію ўваходзілі Токарня, Іванькаўшчына, Пярэжыр, Матарова, Пяскі і Узляны; пры іх стаялі капліцы з могілкамі.",
+  "en": "The Uniate church in the village of Lešnica, Ihumien district, united with the Biarezina church at the end of the 18th century. The index covers a copy of early entries for 1747–1786 from the Russian State Historical Archive, original registers for 1773–1822 and consistory copies for 1822–1825. In the early 19th century the parish was run by Jan Komar, canon of Brest and dean of Ihumien. Besides Lešnica, it included Tokarnia, Ivańkaŭščyna, Pieražyr, Matarova, Piaski and Uzlany, each with a chapel and graveyard."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/lesnica/kreshchenija.csv",
+  "braki": "data/parishes/lesnica/braki.csv",
+  "pogrebenija": "data/parishes/lesnica/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/lesnica-1747-1834-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/lesnica-1747-1834.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/lesnica/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/lesnica/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/lesnica/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "1765–1772 — записей почти нет",
+  "be": "1765–1772 — запісаў амаль няма",
+  "en": "almost no entries for 1765–1772"
+ },
+ "finds": [
+  {
+   "id": "LES-F-01",
+   "kind": "fact",
+   "date": "1747–1798",
+   "source": "РГИА, ф. 823, оп. 2, д. 49",
+   "tag": {
+    "ru": "Книги сгорели в Березине",
+    "be": "Кнігі згарэлі ў Беразіне",
+    "en": "Registers burned at Biarezina"
+   },
+   "text": {
+    "ru": "Самые ранние записи (с 1747 года) известны только по копии около 1798 года: подлинные книги сгорели вместе с Березинской церковью, с которой Лешницу незадолго до того объединили.",
+    "be": "Самыя раннія запісы (з 1747 года) вядомыя толькі па копіі каля 1798 года: сапраўдныя кнігі згарэлі разам з Беразінскай царквой, з якой Лешніцу незадоўга да таго аб'ядналі.",
+    "en": "The earliest entries (from 1747) survive only in a copy made around 1798: the original registers burned together with the Biarezina church, with which Lešnica had recently been united."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LES-F-02",
+   "kind": "fact",
+   "date": "1747–1825",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Майские свадьбы",
+    "be": "Майскія вяселлі",
+    "en": "May weddings"
+   },
+   "text": {
+    "ru": "Больше трети свадеб — 294 из 819 — играли в мае; в июле и июне — вдвое-втрое меньше, в январе всего 80.",
+    "be": "Больш за трэць вяселляў — 294 з 819 — гулялі ў маі; у ліпені і чэрвені — удвая-ўтрая менш, у студзені ўсяго 80.",
+    "en": "More than a third of all weddings — 294 of 819 — took place in May; July and June had two to three times fewer, and January only 80."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LES-F-03",
+   "kind": "record",
+   "date": "16.07.1801",
+   "source": "НИАБ, ф. 136, оп. 13, д. 931а, л. 10",
+   "tag": {
+    "ru": "Один удар молнии",
+    "be": "Адзін удар маланкі",
+    "en": "A single lightning strike"
+   },
+   "text": {
+    "ru": "«Одним ударом молнии» в Лешнице убиты тридцатилетний Стефан Бачило и шестнадцатилетний Петрычка Буркун (?) — они записаны одной записью.",
+    "be": "«Адным ударам маланкі» ў Лешніцы забітыя трыццацігадовы Стэфан Бачыла і шаснаццацігадовы Пятрычка Буркун (?) — яны запісаныя адным запісам.",
+    "en": "“By a single stroke of lightning” thirty-year-old Stefan Baczyło and sixteen-year-old Petryczka Burkun (?) were killed at Lešnica; they are entered in one record."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LES-F-04",
+   "kind": "record",
+   "date": "02.11.1801",
+   "source": "НИАБ, ф. 136, оп. 13, д. 931а, л. 10об",
+   "tag": {
+    "ru": "Солдат из Мозыря",
+    "be": "Салдат з Мазыра",
+    "en": "A soldier from Mazyr"
+   },
+   "text": {
+    "ru": "У Иваньковщины в Свислочи утонул Нестор Павлов (?), 24 лет, солдат Костромского (?) мушкетёрского полка, родом из Мозырского повета.",
+    "be": "Каля Іванькаўшчыны ў Свіслачы ўтапіўся Нестар Паўлаў (?), 24 гадоў, салдат Кастрамскога (?) мушкецёрскага палка, родам з Мазырскага павета.",
+    "en": "Niescior Pawłow (?), 24, a soldier of the Kostroma (?) musketeer regiment and a native of Mazyr district, drowned in the Svisłač near Ivańkaŭščyna."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LES-F-05",
+   "kind": "record",
+   "date": "12.11.1806",
+   "source": "НИАБ, ф. 136, оп. 13, д. 925а, л. 56об",
+   "tag": {
+    "ru": "Жена рекрута",
+    "be": "Жонка рэкрута",
+    "en": "A recruit's wife"
+   },
+   "text": {
+    "ru": "Крещена Катажина, дочь Марьянны, «жены Янки Крука, в прошлом году взятого в рекруты»; позже в книге не раз встречаются дети «рекруток».",
+    "be": "Ахрышчана Кацярына, дачка Мар'яны, «жонкі Янкі Крука, у мінулым годзе ўзятага ў рэкруты»; пазней у кнізе не раз сустракаюцца дзеці «рэкрутак».",
+    "en": "Katarzyna was baptised, daughter of Marianna, “wife of Janka Kruk, taken as a recruit last year”; later the register repeatedly records children of “recruits' wives”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LES-F-06",
+   "kind": "record",
+   "date": "02.12.1797",
+   "source": "НИАБ, ф. 136, оп. 13, д. 931а, л. 1",
+   "tag": {
+    "ru": "Слепая утонула",
+    "be": "Сляпая ўтапілася",
+    "en": "A blind woman drowned"
+   },
+   "text": {
+    "ru": "Первая запись новой книги умерших: Аксинья Зубчонкова из Иваньковщины, 36 лет, «будучи слепой, случайно утонула».",
+    "be": "Першы запіс новай кнігі памерлых: Аксіння Зубчонкава з Іванькаўшчыны, 36 гадоў, «будучы сляпой, выпадкова ўтапілася».",
+    "en": "The first entry of the new register of deaths: Aksinia Zubczonkowa of Ivańkaŭščyna, 36, “being blind, drowned by accident”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LES-F-07",
+   "kind": "fact",
+   "date": "1796–1808",
+   "source": "НИАБ, ф. 136, оп. 13, д. 832б; 931а",
+   "tag": {
+    "ru": "Долгожительницы",
+    "be": "Даўгажыхаркі",
+    "en": "Long-lived women"
+   },
+   "text": {
+    "ru": "Ханна Савичова (?) из Пережира умерла в 100 лет (1796), Елена Буркунова из Лешницы — в 97 (1808).",
+    "be": "Ханна Савічава (?) з Пярэжыра памерла ў 100 гадоў (1796), Алена Буркунова з Лешніцы — у 97 (1808).",
+    "en": "Hanna Sawiczowa (?) of Pieražyr died aged 100 (1796), and Helena Burkunowa of Lešnica at 97 (1808)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LES-F-08",
+   "kind": "fact",
+   "date": "1794",
+   "source": "НИАБ, ф. 136, оп. 13, д. 832б",
+   "tag": {
+    "ru": "1794 год",
+    "be": "1794 год",
+    "en": "The year 1794"
+   },
+   "text": {
+    "ru": "В 1794 году похоронено 122 человека — больше всего за все годы; только в июле — 25.",
+    "be": "У 1794 годзе пахавана 122 чалавекі — найбольш за ўсе гады; толькі ў ліпені — 25.",
+    "en": "122 people were buried in 1794 — the most of any year; 25 in July alone."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LES-F-09",
+   "kind": "fact",
+   "date": "1747–1825",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Бачилы (322), Круки (279), Зубчонки (266), Буркуны (187) и Бурлуны (160).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Бачылы (322), Крукі (279), Зубчонкі (266), Буркуны (187) і Бурлуны (160).",
+    "en": "The most frequent surnames in the baptisms are Baczyło (322), Kruk (279), Zubczonok (266), Burkun (187) and Burłun (160)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LES-F-10",
+   "kind": "fact",
+   "date": "1747–1825",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 3066 крещений, 819 браков и 1555 погребений; больше всего записей из Лешницы, Токарни, Иваньковщины, Пережира и Моторова.",
+    "be": "У індэксе 3066 хрышчэнняў, 819 шлюбаў і 1555 пахаванняў; найбольш запісаў з Лешніцы, Токарні, Іванькаўшчыны, Пярэжыра і Матарова.",
+    "en": "The index holds 3,066 baptisms, 819 marriages and 1,555 burials; most entries come from Lešnica, Tokarnia, Ivańkaŭščyna, Pieražyr and Matarova."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 832а",
+   "years": "1774–1795",
+   "records": "крещения 1360",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-GYBT?i=597&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 832б",
+   "years": "1773–1797",
+   "records": "браки 397, погребения 671",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-G151?i=700&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 925а",
+   "years": "1795–1834",
+   "records": "крещения 1346, браки 1",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-Q9MV-S?i=259&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 931а",
+   "years": "1797–1821",
+   "records": "погребения 825",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-73HT-C?i=458&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 933б",
+   "years": "1798–1821",
+   "records": "браки 286",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-73HV-C?i=659&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1201а",
+   "years": "1822–1825",
+   "records": "крещения 73, браки 23, погребения 50",
+   "link": "https://www.familysearch.org/search/film/007767194?i=344&cat=784537"
+  },
+  {
+   "code": "РГИА, ф. 823, оп. 2, д. 49",
+   "years": "1747–1786",
+   "records": "крещения 287, браки 112, погребения 9",
+   "link": ""
+  }
+ ],
+ "alt": "Лешница Лешніца Leśnica Leszczyca Lešnica Lesnica Пережир",
+ "sheet": "1bNoO5rmCR6U12fBGeCrPmWYStB_RZQFSdLCkSFAckzg"
+}

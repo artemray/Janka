@@ -1,0 +1,233 @@
+{
+ "id": "volma",
+ "name": {
+  "ru": "Волма",
+  "be": "Волма",
+  "en": "Volma"
+ },
+ "church": {
+  "ru": "Покровская церковь, униатская · Игуменский уезд",
+  "be": "Пакроўская царква, уніяцкая · Ігуменскі павет",
+  "en": "Church of the Intercession, Uniate · Ihumien district"
+ },
+ "rite": "east",
+ "panorama": "img/volma-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь Покрова Богородицы в селе Волма Игуменского уезда. В индексе сплошная копия метрик 1726–1797 годов, русская тетрадь 1798 года и годовые копии 1799–1811 годов из сборного дела консистории. В приход входили Волма, Петровичи, Старина, Луково, Мошна, Остров, Хлебковичи и Королёв Стан.",
+  "be": "Уніяцкая царква Пакрова Багародзіцы ў сяле Волма Ігуменскага павета. У індэксе суцэльная копія метрык 1726–1797 гадоў, рускі сшытак 1798 года і гадавыя копіі 1799–1811 гадоў са зборнай справы кансісторыі. У парафію ўваходзілі Волма, Пятровічы, Старына, Лукава, Мошна, Востраў, Хлебкавічы і Каралёў Стан.",
+  "en": "The Uniate Church of the Intercession of the Theotokos in the village of Volma, Ihumien district. The index covers a continuous copy of the registers for 1726–1797, a Russian-language register of 1798 and annual copies for 1799–1811 from the consistory's collective file. The parish included Volma, Piatrovičy, Staryna, Łukava, Mošna, Vostraŭ, Chlebkavičy and Karaloŭ Stan."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/volma/kreshchenija.csv",
+  "braki": "data/parishes/volma/braki.csv",
+  "pogrebenija": "data/parishes/volma/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/volma-1726-1811-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/volma-1726-1811.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/volma/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/volma/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/volma/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "1800 и часть 1801 года — копий нет",
+  "be": "1800 і частка 1801 года — копій няма",
+  "en": "no copies for 1800 and part of 1801"
+ },
+ "finds": [
+  {
+   "id": "VOL-F-01",
+   "kind": "fact",
+   "date": "1726",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1067, л. 1",
+   "tag": {
+    "ru": "С 1726 года",
+    "be": "З 1726 года",
+    "en": "From 1726"
+   },
+   "text": {
+    "ru": "Копия метрик Волмы начинается 1 марта 1726 года; более ранние книги, как записал копиист, «за давностью времени пропали».",
+    "be": "Копія метрык Волмы пачынаецца 1 сакавіка 1726 года; больш раннія кнігі, як запісаў капіст, «праз даўнасць часу прапалі».",
+    "en": "The copy of the Volma registers begins on 1 March 1726; earlier books, the copyist noted, “were lost through the passage of time”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VOL-F-02",
+   "kind": "fact",
+   "date": "1798",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1067, лл. 110–118об",
+   "tag": {
+    "ru": "Русская тетрадь 1798 года",
+    "be": "Рускі сшытак 1798 года",
+    "en": "The Russian register of 1798"
+   },
+   "text": {
+    "ru": "За 1798 год записи ведутся по-русски — «Тетрадь метричная … села Волмы Покровской церкви»; итог в конце совпадает с индексом: 80 родившихся, 15 браков, 16 умерших.",
+    "be": "За 1798 год запісы вядуцца па-руску — «Тетрадь метричная … села Волмы Покровской церкви»; вынік у канцы супадае з індэксам: 80 народжаных, 15 шлюбаў, 16 памерлых.",
+    "en": "For 1798 the entries are in Russian — a “metrical register … of the Intercession church of the village of Volma”; the totals at the end match the index: 80 births, 15 marriages, 16 deaths."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VOL-F-03",
+   "kind": "record",
+   "date": "07.02.1809",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1067, л. 237об",
+   "tag": {
+    "ru": "Офицер с партией рекрутов",
+    "be": "Афіцэр з партыяй рэкрутаў",
+    "en": "An officer escorting recruits"
+   },
+   "text": {
+    "ru": "На королёвском кладбище похоронен Иван Черипака (?), поручик российских войск, который вёл партию рекрутов; в запись вписано письмо асессора с просьбой приехать на похороны.",
+    "be": "На каралёўскіх могілках пахаваны Іван Чарыпака (?), паручнік расійскіх войскаў, які вёў партыю рэкрутаў; у запіс уключаны ліст асэсара з просьбай прыехаць на пахаванне.",
+    "en": "Iwan Czeripaka (?), a lieutenant of the Russian army escorting a party of recruits, was buried in the Karaloŭ Stan cemetery; the entry includes the assessor's letter asking the priest to come and bury him."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VOL-F-04",
+   "kind": "record",
+   "date": "1793",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1067, лл. 202об–203",
+   "tag": {
+    "ru": "Дерево и глина",
+    "be": "Дрэва і гліна",
+    "en": "A tree and clay"
+   },
+   "text": {
+    "ru": "В 1793 году Якуба Кучмеля (?) из Королёва Стана «убило деревом», а юношу Миколая Овеха (?) «задавило глиной».",
+    "be": "У 1793 годзе Якуба Кучмеля (?) з Каралёва Стана «забіла дрэвам», а юнака Мікалая Авеха (?) «задушыла глінай».",
+    "en": "In 1793 Jakub Kuczmiel (?) of Karaloŭ Stan was “killed by a tree”, and young Mikołaj Owech (?) was “crushed by clay”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VOL-F-05",
+   "kind": "fact",
+   "date": "1726–1811",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Близнецы",
+    "be": "Блізняты",
+    "en": "Twins"
+   },
+   "text": {
+    "ru": "В книгах крещений около 45 пар близнецов; двойни записаны одной записью на двоих или двумя подряд.",
+    "be": "У кнігах хрышчэнняў каля 45 пар блізнят; двайняты запісаныя адным запісам на дваіх або двума запар.",
+    "en": "The baptism registers record about 45 pairs of twins; twins are entered either in one record or in two consecutive ones."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VOL-F-06",
+   "kind": "fact",
+   "date": "1726–1811",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Осенние свадьбы",
+    "be": "Восеньскія вяселлі",
+    "en": "Autumn weddings"
+   },
+   "text": {
+    "ru": "Больше всего свадеб играли в ноябре (190 из 707) и октябре (140); в декабре — ни одной.",
+    "be": "Найбольш вяселляў гулялі ў лістападзе (190 з 707) і кастрычніку (140); у снежні — ніводнага.",
+    "en": "Most weddings took place in November (190 of 707) and October (140); there were none in December."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VOL-F-07",
+   "kind": "fact",
+   "date": "1726–1811",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Ераховцы (125), Лучонки, Гарасимчики, Липневичи и Тимоновичи.",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Ераховцы (125), Лучонкі, Гарасімчыкі, Ліпневічы і Цімановічы.",
+    "en": "The most frequent surnames in the baptisms are Jerachowiec (125), Łuczonek, Harasimczyk, Lipniewicz and Tymonowicz."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "VOL-F-08",
+   "kind": "fact",
+   "date": "1726–1811",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 2726 крещений, 707 браков и 801 погребение; больше всего крещений из Петровичей (572), Волмы (509), Старины и Хлебковичей.",
+    "be": "У індэксе 2726 хрышчэнняў, 707 шлюбаў і 801 пахаванне; найбольш хрышчэнняў з Пятровічаў (572), Волмы (509), Старыны і Хлебкавічаў.",
+    "en": "The index holds 2,726 baptisms, 707 marriages and 801 burials; most baptisms come from Piatrovičy (572), Volma (509), Staryna and Chlebkavičy."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1067",
+   "years": "1726–1811",
+   "records": "крещения 2726, браки 707, погребения 801",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-K957-F?i=427&groupId=4158550&lang=ru"
+  }
+ ],
+ "alt": "Волма Wołma Volma Смолевичский",
+ "sheet": "1qiymxQ_FNV3FQ-h6Q4yB4GzQz-1GeeyKCb2Hcb5BLV4"
+}

@@ -1,0 +1,344 @@
+{
+ "id": "dukora-pietrapaulauskaja",
+ "name": {
+  "ru": "Дукора (Петропавловская церковь)",
+  "be": "Дукора (Петрапаўлаўская царква)",
+  "en": "Dukora (Church of SS Peter and Paul)"
+ },
+ "church": {
+  "ru": "Церковь свв. апостолов Петра и Павла, униатская · Игуменский уезд",
+  "be": "Царква святых апосталаў Пятра і Паўла, уніяцкая · Ігуменскі павет",
+  "en": "Church of SS Peter and Paul, Uniate · Ihumien district"
+ },
+ "rite": "east",
+ "panorama": "img/dukora-pietrapaulauskaja-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь святых апостолов Петра и Павла в местечке Дукора Игуменского уезда — одна из двух церквей местечка (вторая — Ильинская). В индексе подлинные книги погребений с 1756 года, браков с 1778-го и крещений 1798–1835 годов. Приход вели Сущинские — Теодор, Матеуш и другие. Хоронили при церкви и у каплиц в Дукоре, Моторове, Короваеве и Турце.",
+  "be": "Уніяцкая царква святых апосталаў Пятра і Паўла ў мястэчку Дукора Ігуменскага павета — адна з дзвюх цэркваў мястэчка (другая — Ільінская). У індэксе сапраўдныя кнігі пахаванняў з 1756 года, шлюбаў з 1778-га і хрышчэнняў 1798–1835 гадоў. Парафію вялі Сушчынскія — Тэадор, Матэвуш і іншыя. Хавалі пры царкве і каля капліц у Дукоры, Матарове, Караваеве і Турцы.",
+  "en": "The Uniate Church of SS Peter and Paul in the small town of Dukora, Ihumien district — one of the town's two churches (the other being St Elijah's). The index covers original registers of burials from 1756, marriages from 1778 and baptisms for 1798–1835. The parish was run by the Suszczyński family — Teodor, Mateusz and others. Burials took place at the church and by the chapels in Dukora, Matarova, Karavajeva and Turec."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/dukora-pietrapaulauskaja/kreshchenija.csv",
+  "braki": "data/parishes/dukora-pietrapaulauskaja/braki.csv",
+  "pogrebenija": "data/parishes/dukora-pietrapaulauskaja/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/dukora-pietrapaulauskaja-1756-1835-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/dukora-pietrapaulauskaja-1756-1835.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/dukora-pietrapaulauskaja/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/dukora-pietrapaulauskaja/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/dukora-pietrapaulauskaja/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "крещения — с 1798 года, браки — с 1778-го",
+  "be": "хрышчэнні — з 1798 года, шлюбы — з 1778-га",
+  "en": "baptisms from 1798, marriages from 1778"
+ },
+ "finds": [
+  {
+   "id": "DPP-F-01",
+   "kind": "record",
+   "date": "09.07.1812",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1277, л. 38",
+   "tag": {
+    "ru": "Солдат Наполеона из Марбурга",
+    "be": "Салдат Напалеона з Марбурга",
+    "en": "A Napoleonic soldier from Marburg"
+   },
+   "text": {
+    "ru": "На дукорском кладбище у каплицы Успения похоронен солдат французской армии Эберхард Виттельсбургер из города Амёнебург, округ Марбург.",
+    "be": "На дукорскіх могілках каля капліцы Узнясення пахаваны салдат французскай арміі Эберхард Вітэльсбургер з горада Амёнебург, акруга Марбург.",
+    "en": "A soldier of the French army, Eberhard Wittelsburger from the town of Amöneburg, Marburg district, was buried in the Dukora cemetery by the chapel of the Assumption."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DPP-F-02",
+   "kind": "record",
+   "date": "16.02.1787",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1090, л. 36",
+   "tag": {
+    "ru": "Ранен волком",
+    "be": "Паранены ваўком",
+    "en": "Wounded by a wolf"
+   },
+   "text": {
+    "ru": "Иосип Бытус «был смертельно ранен волком»; его похоронили у каплицы в Короваеве.",
+    "be": "Іосіп Бытус «быў смяротна паранены ваўком»; яго пахавалі каля капліцы ў Караваеве.",
+    "en": "Josip Bytus “was mortally wounded by a wolf”; he was buried by the chapel at Karavajeva."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DPP-F-03",
+   "kind": "record",
+   "date": "1783",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1090, лл. 31–31об",
+   "tag": {
+    "ru": "Мельницы на Свислочи",
+    "be": "Млыны на Свіслачы",
+    "en": "The mills on the Svisłač"
+   },
+   "text": {
+    "ru": "В 1783 году Хведор Ерашевский (?) утонул в Свислочи у дукорских мельниц, и тело так и не нашли, а Тараса Ерашевского убила молния.",
+    "be": "У 1783 годзе Хвёдар Ерашэўскі (?) утапіўся ў Свіслачы каля дукорскіх млыноў, і цела так і не знайшлі, а Тараса Ерашэўскага забіла маланка.",
+    "en": "In 1783 Chwiedar Jeraszewski (?) drowned in the Svisłač by the Dukora mills and his body was never found, and Taras Jeraszewski was killed by lightning."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DPP-F-04",
+   "kind": "record",
+   "date": "15.10.1796",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1090, л. 50",
+   "tag": {
+    "ru": "Похоронен без священника",
+    "be": "Пахаваны без святара",
+    "en": "Buried without a priest"
+   },
+   "text": {
+    "ru": "Якова Агеечика (?) из Дукорки «в пуще деревом убило»; так как он два года не был на пасхальной исповеди, его похоронили без священника.",
+    "be": "Якава Агеечыка (?) з Дукоркі «ў пушчы дрэвам забіла»; бо ён два гады не быў на велікоднай споведзі, яго пахавалі без святара.",
+    "en": "Jakow Ahiejczyk (?) of Dukorka was “killed by a tree in the forest”; because he had not been to Easter confession for two years, he was buried without a priest."
+   },
+   "long": {
+    "ru": "Записи Дукоры показывают, как исповедь влияла на похороны. Когда в 1796 году Якова Агеечика убило деревом в пуще, священник записал, что тот два года не был у пасхальной исповеди, — и похоронили его «без священника». Наоборот, в 1816 году Микиту Лопатку, тоже убитого деревом, и в 1820 году Филарета Куницкого, упавшего в колодец, похоронили на освящённом кладбище именно потому, что они «всегда ежегодно бывали у пасхальной исповеди». Внезапная смерть без таинств не лишала права на кладбище, если человек исправно исповедовался.",
+    "be": "Запісы Дукоры паказваюць, як споведзь уплывала на пахаванне. Калі ў 1796 годзе Якава Агеечыка забіла дрэвам у пушчы, святар запісаў, што той два гады не быў на велікоднай споведзі, — і пахавалі яго «без святара». Наадварот, у 1816 годзе Мікіту Лапатку, таксама забітага дрэвам, і ў 1820 годзе Філарэта Куніцкага, які ўпаў у калодзеж, пахавалі на асвячоных могілках менавіта таму, што яны «заўсёды штогод бывалі на велікоднай споведзі». Раптоўная смерць без сакрамэнтаў не пазбаўляла права на могілкі, калі чалавек спраўна спавядаўся.",
+    "en": "The Dukora registers show how confession affected burial. When Jakow Ahiejczyk was killed by a tree in the forest in 1796, the priest noted that he had not been to Easter confession for two years, and he was buried “without a priest”. By contrast, Mikita Łopatka, also killed by a tree in 1816, and Filaret Kunicki, who fell into a well in 1820, were buried in consecrated ground precisely because they had “always gone to Easter confession every year”. A sudden death without the sacraments did not cost a person their place in the cemetery if they had confessed regularly."
+   }
+  },
+  {
+   "id": "DPP-F-05",
+   "kind": "fact",
+   "date": "1832",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1286в, лл. 17об–18",
+   "tag": {
+    "ru": "Оспа 1832 года",
+    "be": "Воспа 1832 года",
+    "en": "Smallpox in 1832"
+   },
+   "text": {
+    "ru": "С мая по октябрь 1832 года от оспы умерли 15 детей из Дукоры, Дукорки, Моторова, Турца, Короваева и Ровного Поля.",
+    "be": "З мая па кастрычнік 1832 года ад воспы памерлі 15 дзяцей з Дукоры, Дукоркі, Матарова, Турца, Караваева і Роўнага Поля.",
+    "en": "Between May and October 1832, 15 children from Dukora, Dukorka, Matarova, Turec, Karavajeva and Roŭnaje Pole died of smallpox."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DPP-F-06",
+   "kind": "fact",
+   "date": "1828",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1286в, л. 12об; 1291, л. 66",
+   "tag": {
+    "ru": "Книга и копия спорят",
+    "be": "Кніга і копія спрачаюцца",
+    "en": "The register and the copy disagree"
+   },
+   "text": {
+    "ru": "В 1828 году подлинная книга называет причинами смерти детей корь и горячку, а копия для консистории везде пишет «оспа».",
+    "be": "У 1828 годзе сапраўдная кніга называе прычынамі смерці дзяцей адзёр і гарачку, а копія для кансісторыі ўсюды піша «воспа».",
+    "en": "In 1828 the original register gives measles and fever as the causes of children's deaths, while the copy made for the consistory writes “smallpox” every time."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DPP-F-07",
+   "kind": "record",
+   "date": "10.10.1800",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1277, л. 12об",
+   "tag": {
+    "ru": "Дочь пароха",
+    "be": "Дачка пароха",
+    "en": "The priest's daughter"
+   },
+   "text": {
+    "ru": "От оспы умерла годовалая панна Марьянна, дочь дукорского пароха Теодора Сущинского.",
+    "be": "Ад воспы памерла гадавалая панна Мар'яна, дачка дукорскага пароха Тэадора Сушчынскага.",
+    "en": "One-year-old Marianna, daughter of the Dukora parish priest Teodor Suszczyński, died of smallpox."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DPP-F-08",
+   "kind": "record",
+   "date": "14.11.1810",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1256а, л. 7",
+   "tag": {
+    "ru": "Француз в кумовьях",
+    "be": "Француз у кумах",
+    "en": "A Frenchman as godfather"
+   },
+   "text": {
+    "ru": "У сына церковного причетника Микиты Писарчука одним из кумовьёв был Стефан Жерман — «француз».",
+    "be": "У сына царкоўнага прычэтніка Мікіты Пісарчука адным з кумоў быў Стэфан Жэрман — «француз».",
+    "en": "One of the godfathers of the son of church clerk Mikita Pisarczuk was Stefan Żerman, “a Frenchman”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DPP-F-09",
+   "kind": "fact",
+   "date": "1756–1835",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Майские свадьбы",
+    "be": "Майскія вяселлі",
+    "en": "May weddings"
+   },
+   "text": {
+    "ru": "Больше всего свадеб играли в мае — 252 из 972, больше, чем в январе (172) и феврале (135).",
+    "be": "Найбольш вяселляў гулялі ў маі — 252 з 972, больш, чым у студзені (172) і лютым (135).",
+    "en": "Most weddings took place in May — 252 of 972, more than in January (172) and February (135)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DPP-F-10",
+   "kind": "fact",
+   "date": "1813",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1277",
+   "tag": {
+    "ru": "1813 год",
+    "be": "1813 год",
+    "en": "The year 1813"
+   },
+   "text": {
+    "ru": "В 1813 году похоронено 105 человек — больше, чем в любой другой год книг.",
+    "be": "У 1813 годзе пахавана 105 чалавек — больш, чым у любы іншы год кніг.",
+    "en": "105 people were buried in 1813 — more than in any other year of the registers."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DPP-F-11",
+   "kind": "fact",
+   "date": "1756–1835",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 2253 крещения, 972 брака и 2110 погребений; больше всего записей из Дукоры, Дукорки, Турца, Короваева, Моторова и Харевичей.",
+    "be": "У індэксе 2253 хрышчэнні, 972 шлюбы і 2110 пахаванняў; найбольш запісаў з Дукоры, Дукоркі, Турца, Караваева, Матарова і Харэвічаў.",
+    "en": "The index holds 2,253 baptisms, 972 marriages and 2,110 burials; most entries come from Dukora, Dukorka, Turec, Karavajeva, Matarova and Charevičy."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1090",
+   "years": "1756–1798",
+   "records": "погребения 742",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-D9LC-6?i=244&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1132",
+   "years": "1778–1818",
+   "records": "браки 731",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-WQF3-Y?i=3&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1199",
+   "years": "1798–1814",
+   "records": "крещения 86, погребения 7",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-X7MT-3?i=772&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1218а",
+   "years": "1799–1808",
+   "records": "крещения 767",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-7STD-L?lang=ru&i=801&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1256а",
+   "years": "1809–1821",
+   "records": "крещения 677",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1277",
+   "years": "1799–1821",
+   "records": "браки 52, погребения 967",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-W374-9?i=263&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1286а",
+   "years": "1822–1835",
+   "records": "крещения 723",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-894P?i=404&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1286б",
+   "years": "1822–1835",
+   "records": "браки 189",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-8SCV?i=463&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1286в",
+   "years": "1822–1835",
+   "records": "погребения 394",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-89QQ?i=493&lang=ru"
+  }
+ ],
+ "alt": "Дукора Dukora Петропавловская Петрапаўлаўская",
+ "sheet": "1mepUusKqMhYWNO6dtKn-7C9gJtFn6QVj6ojNfzdVagk"
+}

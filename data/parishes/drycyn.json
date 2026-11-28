@@ -1,0 +1,224 @@
+{
+ "id": "drycyn",
+ "name": {
+  "ru": "Дричин",
+  "be": "Дрычын",
+  "en": "Dryčyn"
+ },
+ "church": {
+  "ru": "Дричинская церковь (позже св. Иоанна Крестителя), униатская · Игуменский уезд",
+  "be": "Дрычынская царква (пазней Святога Яна Хрысціцеля), уніяцкая · Ігуменскі павет",
+  "en": "Dryčyn church (later St John the Baptist), Uniate · Ihumien district"
+ },
+ "rite": "east",
+ "panorama": "img/drycyn-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь в селе Дричин Игуменского уезда (ныне Пуховичский район); в XIX веке — церковь святого Иоанна Крестителя. В индексе три подлинные книги: крещения 1753–1771, браки 1753–1791 и погребения 1753–1802 годов. В 1745 году деревня входила в имение Дукора. Кроме Дричина, в книгах встречаются Остров, Слобода Островская, Новосёлки, Моторово и Короваево.",
+  "be": "Уніяцкая царква ў сяле Дрычын Ігуменскага павета (цяпер Пухавіцкі раён); у XIX стагоддзі — царква святога Яна Хрысціцеля. У індэксе тры сапраўдныя кнігі: хрышчэнні 1753–1771, шлюбы 1753–1791 і пахаванні 1753–1802 гадоў. У 1745 годзе вёска ўваходзіла ў маёнтак Дукора. Акрамя Дрычына, у кнігах сустракаюцца Востраў, Слабада Астроўская, Навасёлкі, Матарова і Караваева.",
+  "en": "The Uniate church in the village of Dryčyn, Ihumien district (now Puchavičy district); in the 19th century it was the Church of St John the Baptist. The index covers three original registers: baptisms 1753–1771, marriages 1753–1791 and burials 1753–1802. In 1745 the village belonged to the Dukora estate. Besides Dryčyn, the registers mention Vostraŭ, Słabada Astroŭskaja, Navasiołki, Matarova and Karavajeva."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/drycyn/kreshchenija.csv",
+  "braki": "data/parishes/drycyn/braki.csv",
+  "pogrebenija": "data/parishes/drycyn/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/drycyn-1753-1802-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/drycyn-1753-1802.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/drycyn/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/drycyn/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/drycyn/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "крещения до 1771, браки до 1791 года",
+  "be": "хрышчэнні да 1771, шлюбы да 1791 года",
+  "en": "baptisms to 1771, marriages to 1791"
+ },
+ "finds": [
+  {
+   "id": "DRY-F-01",
+   "kind": "fact",
+   "date": "1745",
+   "source": "Инвентарь прихода Дукорской Ильинской церкви 1745 г. (НИАБ, ф. 136, оп. 13, д. 1123)",
+   "tag": {
+    "ru": "Самая большая деревня",
+    "be": "Самая вялікая вёска",
+    "en": "The largest village"
+   },
+   "text": {
+    "ru": "В инвентаре 1745 года Дричин — самая большая деревня Дукорского прихода: 56 дворов и около 290 душ; среди хозяев — Мазаники, Лабанки, Важники, Немагаи.",
+    "be": "У інвентары 1745 года Дрычын — самая вялікая вёска Дукорскай парафіі: 56 двароў і каля 290 душ; сярод гаспадароў — Мазанікі, Лабанкі, Важнікі, Немагаі.",
+    "en": "In the 1745 inventory Dryčyn is the largest village of the Dukora parish: 56 households and about 290 souls; among the heads of household are the Mazanik, Łabanok, Waźnik and Niemahaj families."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DRY-F-02",
+   "kind": "fact",
+   "date": "1753–1802",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1085–1087",
+   "tag": {
+    "ru": "Священники",
+    "be": "Святары",
+    "en": "The priests"
+   },
+   "text": {
+    "ru": "Первым книги вёл Филимон Сущинский (с 1753 года), позже Якуб Трыдыдеский, Чайковский (?) и с конца 1770-х — Базыль Ленкевич.",
+    "be": "Першым кнігі вёў Філімон Сушчынскі (з 1753 года), пазней Якуб Трыдыдэскі, Чайкоўскі (?) і з канца 1770-х — Базыль Ленкевіч.",
+    "en": "The registers were first kept by Filimon Suszczyński (from 1753), later by Jakub Trydydeski, Czajkowski (?) and, from the late 1770s, Bazyli Łękiewicz."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DRY-F-03",
+   "kind": "record",
+   "date": "16.04.1760",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1086, л. 14об",
+   "tag": {
+    "ru": "Шляхетская свадьба",
+    "be": "Шляхецкае вяселле",
+    "en": "A gentry wedding"
+   },
+   "text": {
+    "ru": "Парох Филимон Сущинский обвенчал в дричинской церкви Григория Сущицкого (?) из Гоморовки (?) с панной Ядвигой Сущинской.",
+    "be": "Парах Філімон Сушчынскі абвянчаў у дрычынскай царкве Рыгора Сушыцкага (?) з Гамароўкі (?) з паннай Ядвігай Сушчынскай.",
+    "en": "Parish priest Filimon Suszczyński married Grzegorz Suszycki (?) of Homorówka (?) and Panna Jadwiga Suszczyńska in the Dryčyn church."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DRY-F-04",
+   "kind": "fact",
+   "date": "1798",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1087",
+   "tag": {
+    "ru": "Зима 1798 года",
+    "be": "Зіма 1798 года",
+    "en": "The winter of 1798"
+   },
+   "text": {
+    "ru": "В 1798 году похоронено 68 человек, 48 из них — с января по март; почти все умершие — дети до десяти лет. Причину священник не указывает.",
+    "be": "У 1798 годзе пахавана 68 чалавек, 48 з іх — са студзеня па сакавік; амаль усе памерлыя — дзеці да дзесяці гадоў. Прычыны святар не ўказвае.",
+    "en": "68 people were buried in 1798, 48 of them between January and March; almost all were children under ten. The priest gives no cause."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DRY-F-05",
+   "kind": "fact",
+   "date": "1769",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1087, л. 11",
+   "tag": {
+    "ru": "Старые могилки",
+    "be": "Старыя могілкі",
+    "en": "The old graveyard"
+   },
+   "text": {
+    "ru": "С 1769 года умерших хоронят «на старинных могилках в деревне Дричин», а не только при церкви.",
+    "be": "З 1769 года памерлых хаваюць «на старадаўніх могілках у вёсцы Дрычын», а не толькі пры царкве.",
+    "en": "From 1769 the dead were buried “in the ancient graveyard in the village of Dryčyn”, not only by the church."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DRY-F-06",
+   "kind": "fact",
+   "date": "1753–1791",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Свадьбы",
+    "be": "Вяселлі",
+    "en": "Weddings"
+   },
+   "text": {
+    "ru": "Больше всего свадеб в ноябре и январе (по 72 из 304); в августе и декабре — ни одной.",
+    "be": "Найбольш вяселляў у лістападзе і студзені (па 72 з 304); у жніўні і снежні — ніводнага.",
+    "en": "Most weddings took place in November and January (72 each of 304); there were none in August or December."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DRY-F-07",
+   "kind": "fact",
+   "date": "1753–1802",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 357 крещений (1753–1771), 304 брака (1753–1791) и 691 погребение (1753–1802); около 15 пар близнецов.",
+    "be": "У індэксе 357 хрышчэнняў (1753–1771), 304 шлюбы (1753–1791) і 691 пахаванне (1753–1802); каля 15 пар блізнят.",
+    "en": "The index holds 357 baptisms (1753–1771), 304 marriages (1753–1791) and 691 burials (1753–1802); about 15 pairs of twins."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1085",
+   "years": "1753–1771",
+   "records": "крещения 357",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-48D2?i=1005&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1086",
+   "years": "1753–1791",
+   "records": "браки 304",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-48QK?i=1108&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1087",
+   "years": "1753–1802",
+   "records": "погребения 691",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-D9GQ-S?i=4&groupId=4158550&lang=ru"
+  }
+ ],
+ "alt": "Дричин Дрычын Dryczyn Dryčyn Drichin",
+ "sheet": "17gA22L06-OYPEhoOiJovGH0LJBgPfvVKMdNAsxKnCJ8"
+}

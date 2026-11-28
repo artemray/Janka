@@ -1,0 +1,176 @@
+{
+ "id": "smilavicy-jurauskaja",
+ "name": {
+  "ru": "Смиловичи (Юрьевская церковь)",
+  "be": "Смілавічы (Юр'еўская царква)",
+  "en": "Smilavičy (Church of St George)"
+ },
+ "church": {
+  "ru": "Свято-Юрьевская церковь, униатская · Минское воеводство, с 1793 г. Игуменский уезд",
+  "be": "Свята-Юр'еўская царква, уніяцкая · Мінскае ваяводства, з 1793 г. Ігуменскі павет",
+  "en": "Church of St George, Uniate · Minsk voivodeship, Ihumien district from 1793"
+ },
+ "rite": "east",
+ "panorama": "img/smilavicy-jurauskaja-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь святого Георгия (Юрия) в местечке Смиловичи — вторая церковь местечка, рядом с Успенской. Индекс — ручная работа другого исследователя, перенесённая без сверки со сканами: крещения 1746–1794 и браки 1746–1757 и 1777–1794 годов; погребений в нём нет. Почти всё это время приход вели Шафаловичи. В приход входили Журавковичи, Смиловичи, Ляды, Кулики, Шестиснопы, Старина и Заполье.",
+  "be": "Уніяцкая царква святога Георгія (Юр'я) у мястэчку Смілавічы — другая царква мястэчка, побач з Успенскай. Індэкс — ручная праца іншага даследчыка, перанесеная без звярэння са сканамі: хрышчэнні 1746–1794 і шлюбы 1746–1757 і 1777–1794 гадоў; пахаванняў у ім няма. Амаль увесь гэты час парафію вялі Шафаловічы. У парафію ўваходзілі Жураўковічы, Смілавічы, Ляды, Кулікі, Шасцісноп, Старын і Заполле.",
+  "en": "The Uniate Church of St George (Jury) in the small town of Smilavičy — the town's second church, alongside the Assumption. The index is the manual work of another researcher, transferred without checking against the scans: baptisms for 1746–1794 and marriages for 1746–1757 and 1777–1794; it has no burials. For almost the whole period the parish was run by the Szafałowicz family. It included Žuraŭkovičy, Smilavičy, Lady, Kuliki, Šascisnopy, Staryn and Zapolle."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/smilavicy-jurauskaja/kreshchenija.csv",
+  "braki": "data/parishes/smilavicy-jurauskaja/braki.csv",
+  "pogrebenija": "data/parishes/smilavicy-jurauskaja/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/smilavicy-jurauskaja-1746-1794-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/smilavicy-jurauskaja-1746-1794.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/smilavicy-jurauskaja/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/smilavicy-jurauskaja/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/smilavicy-jurauskaja/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "браков 1758–1776 нет",
+  "be": "шлюбаў 1758–1776 няма",
+  "en": "no marriages for 1758–1776"
+ },
+ "finds": [
+  {
+   "id": "SMJ-F-01",
+   "kind": "fact",
+   "date": "1746–1794",
+   "source": "О файле",
+   "tag": {
+    "ru": "Сорок лет одного священника",
+    "be": "Сорак гадоў аднаго святара",
+    "en": "Forty years of one priest"
+   },
+   "text": {
+    "ru": "Большинство из 3043 крещений совершил Юзафат Шафалович, служивший в Юрьевской церкви с 1754 по 1794 год; до него — Ян Шафалович (1746–1757).",
+    "be": "Большасць з 3043 хрышчэнняў здзейсніў Юзафат Шафаловіч, які служыў у Юр'еўскай царкве з 1754 па 1794 год; да яго — Ян Шафаловіч (1746–1757).",
+    "en": "Most of the 3,043 baptisms were performed by Józafat Szafałowicz, who served at St George's from 1754 to 1794; before him Jan Szafałowicz (1746–1757)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SMJ-F-02",
+   "kind": "fact",
+   "date": "1746–1794",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Дети без отцов",
+    "be": "Дзеці без бацькоў",
+    "en": "Children without fathers"
+   },
+   "text": {
+    "ru": "Детей «от отца неизвестного» в индексе всего четверо, все — 1781–1789 годов: из Журавковичей, Святой Горки, Смиловичей.",
+    "be": "Дзяцей «ад бацькі невядомага» ў індэксе ўсяго чацвёра, усе — 1781–1789 гадоў: з Жураўковічаў, Святой Горкі, Смілавічаў.",
+    "en": "Only four children “of an unknown father” appear in the index, all from 1781–1789: from Žuraŭkovičy, Sviataja Horka and Smilavičy."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SMJ-F-03",
+   "kind": "fact",
+   "date": "1758–1776",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1096",
+   "tag": {
+    "ru": "Пробел в браках",
+    "be": "Прабел у шлюбах",
+    "en": "A gap in the marriages"
+   },
+   "text": {
+    "ru": "Браков 1758–1776 годов в индексе нет, а погребения в нём не индексировались вовсе.",
+    "be": "Шлюбаў 1758–1776 гадоў у індэксе няма, а пахаванні ў ім не індэксаваліся зусім.",
+    "en": "The index has no marriages for 1758–1776, and burials were not indexed at all."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SMJ-F-04",
+   "kind": "fact",
+   "date": "1746–1794",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Мовчаны (105), Рашки, Табалы (по 92), Калейники (81) и Вовчки (72).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Моўчаны (105), Рашкі, Табалы (па 92), Калейнікі (81) і Воўчкі (72).",
+    "en": "The most frequent surnames in the baptisms are Mowczan (105), Raszok and Tabała (92 each), Kaleynik (81) and Wawczok (72)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SMJ-F-05",
+   "kind": "fact",
+   "date": "1746–1794",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 3043 крещения и 339 браков; больше всего крещений из Журавковичей (374), Смиловичей (361), Ляд (322), Куликов и Шестиснопов.",
+    "be": "У індэксе 3043 хрышчэнні і 339 шлюбаў; найбольш хрышчэнняў з Жураўковічаў (374), Смілавічаў (361), Ляд (322), Кулікоў і Шасцісноп.",
+    "en": "The index holds 3,043 baptisms and 339 marriages; most baptisms come from Žuraŭkovičy (374), Smilavičy (361), Lady (322), Kuliki and Šascisnopy."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1079",
+   "years": "1745–1759",
+   "records": "крещения 616, браки 126",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1096",
+   "years": "1748–1800",
+   "records": "крещения 2427, браки 213",
+   "link": ""
+  }
+ ],
+ "alt": "Смиловичи Смілавічы Smiłowicze Smilavičy Smilovichi Юрьевская Георгиевская",
+ "sheet": "1MY33fUYhsaOOh7N2WRH9-Rx8xe63WyRPLaXTy8wfgkI"
+}

@@ -1,0 +1,383 @@
+{
+ "id": "dukora-ilinskaja",
+ "name": {
+  "ru": "Дукора (Ильинская церковь)",
+  "be": "Дукора (Ільінская царква)",
+  "en": "Dukora (Church of St Elijah)"
+ },
+ "church": {
+  "ru": "Церковь св. Илии Пророка, униатская · Игуменский уезд",
+  "be": "Царква Святога Іллі Прарока, уніяцкая · Ігуменскі павет",
+  "en": "Church of St Elijah the Prophet, Uniate · Ihumien district"
+ },
+ "rite": "east",
+ "panorama": "img/dukora-ilinskaja-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь святого Илии в местечке Дукора Игуменского уезда — вторая церковь местечка, рядом с Петропавловской. В индексе подлинные книги 1727–1816 годов и копии консистории до 1828 года, а также инвентарь прихода 1745 года. Приход вели Стефан Клеевский, Стефан Верига, Стефан Климонтович и другие. Кроме местечка, в приход входили Журавка, Харевичи, Турец, Короваево, Пудицк, Пески и Логовская Слобода.",
+  "be": "Уніяцкая царква святога Іллі ў мястэчку Дукора Ігуменскага павета — другая царква мястэчка, побач з Петрапаўлаўскай. У індэксе сапраўдныя кнігі 1727–1816 гадоў і копіі кансісторыі да 1828 года, а таксама інвентар парафіі 1745 года. Парафію вялі Стэфан Клееўскі, Стэфан Верыга, Стэфан Клімантовіч і іншыя. Акрамя мястэчка, у парафію ўваходзілі Жураўка, Харэвічы, Турэц, Караваева, Пудзіцк, Пяскі і Логаўская Слабада.",
+  "en": "The Uniate Church of St Elijah in the small town of Dukora, Ihumien district — the town's second church, alongside SS Peter and Paul. The index covers original registers of 1727–1816 and consistory copies up to 1828, as well as the parish inventory of 1745. The parish was run by Stefan Klejewski, Stefan Weryha, Stefan Klimontowicz and others. Besides the town, it included Žuraŭka, Charevičy, Turec, Karavajeva, Pudzick, Piaski and Łohaŭskaja Słabada."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/dukora-ilinskaja/kreshchenija.csv",
+  "braki": "data/parishes/dukora-ilinskaja/braki.csv",
+  "pogrebenija": "data/parishes/dukora-ilinskaja/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/dukora-ilinskaja-1727-1828-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/dukora-ilinskaja-1727-1828.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/dukora-ilinskaja/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/dukora-ilinskaja/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/dukora-ilinskaja/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "книги 1727–1828, первые годы — только браки",
+  "be": "кнігі 1727–1828, першыя гады — толькі шлюбы",
+  "en": "registers for 1727–1828, early years marriages only"
+ },
+ "finds": [
+  {
+   "id": "DIL-F-01",
+   "kind": "fact",
+   "date": "1745",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1123, лл. 3–12",
+   "tag": {
+    "ru": "Инвентарь прихода 1745 года",
+    "be": "Інвентар парафіі 1745 года",
+    "en": "The 1745 parish inventory"
+   },
+   "text": {
+    "ru": "В книгу браков переплетён «Регистр, или Инвентарь прихода Дукорской церкви св. Илии» 1745 года: 304 двора и около 1600 душ в местечке и десяти деревнях.",
+    "be": "У кнігу шлюбаў пераплецены «Рэгістр, або Інвентар парафіі Дукорскай царквы св. Іллі» 1745 года: 304 двары і каля 1600 душ у мястэчку і дзесяці вёсках.",
+    "en": "Bound into the marriage register is the “Register or Inventory of the parish of the Dukora Church of St Elijah” of 1745: 304 households and about 1,600 souls in the town and ten villages."
+   },
+   "long": {
+    "ru": "Инвентарь составлен при парохе Яне Лисицком и перечисляет каждый двор прихода: хозяина, членов семьи, число взрослых, сыновей и дочерей. Больше всего дворов было в Дричине (56), Короваеве (46), Журавке (42) и Пудицке (40); в самом местечке Дукора — 32. Деревня Марцибелишки — это нынешняя Логовская Слобода. По инвентарю видно, какие семьи жили в деревнях задолго до первых ревизий, и многие фамилии затем проходят через метрики второй половины XVIII века. В индекс крещений, браков и погребений инвентарь не входит.",
+    "be": "Інвентар складзены пры параху Яне Лісіцкім і пералічвае кожны двор парафіі: гаспадара, членаў сям'і, колькасць дарослых, сыноў і дачок. Найбольш двароў было ў Дрычыне (56), Караваеве (46), Жураўцы (42) і Пудзіцку (40); у самім мястэчку Дукора — 32. Вёска Марцыбялішкі — гэта цяперашняя Логаўская Слабада. Па інвентары відаць, якія сем'і жылі ў вёсках задоўга да першых рэвізій, і многія прозвішчы потым праходзяць праз метрыкі другой паловы XVIII стагоддзя. У індэкс хрышчэнняў, шлюбаў і пахаванняў інвентар не ўваходзіць.",
+    "en": "The inventory was drawn up under parish priest Jan Lisicki and lists every household in the parish: the head, family members and the number of adults, sons and daughters. The largest villages were Dryčyn (56 households), Karavajeva (46), Žuraŭka (42) and Pudzick (40); the town of Dukora itself had 32. The village of Marcybieliszki is today's Łohaŭskaja Słabada. The inventory shows which families lived in the villages long before the first revisions, and many of the surnames then run through the registers of the later 18th century. It is not part of the index of baptisms, marriages and burials."
+   }
+  },
+  {
+   "id": "DIL-F-02",
+   "kind": "fact",
+   "date": "1727",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1071",
+   "tag": {
+    "ru": "Браки с 1727 года",
+    "be": "Шлюбы з 1727 года",
+    "en": "Marriages from 1727"
+   },
+   "text": {
+    "ru": "Книга браков начинается в 1727 году — это самые ранние записи Дукоры; книга сильно пострадала от воды, и даты в начале страниц часто утрачены.",
+    "be": "Кніга шлюбаў пачынаецца ў 1727 годзе — гэта самыя раннія запісы Дукоры; кніга моцна пацярпела ад вады, і даты ў пачатку старонак часта страчаныя.",
+    "en": "The marriage register begins in 1727 — the earliest Dukora records; the book was badly damaged by water and dates at the top of pages are often lost."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DIL-F-03",
+   "kind": "record",
+   "date": "04.09.1791",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1110, л. 25",
+   "tag": {
+    "ru": "Пожар в Журавке",
+    "be": "Пажар у Жураўцы",
+    "en": "A fire at Žuraŭka"
+   },
+   "text": {
+    "ru": "При пожаре в Журавке погибли трое — Дорофей, 35 лет, Евсей, 15 лет, и девятилетний Томаш; через три недели в Короваеве землёй засыпало Тимоха и Стефана Войцешковых (?).",
+    "be": "Пры пажары ў Жураўцы загінулі трое — Дарафей, 35 гадоў, Еўсей, 15 гадоў, і дзевяцігадовы Тамаш; праз тры тыдні ў Караваеве зямлёй засыпала Цімоха і Стэфана Вайцешкавых (?).",
+    "en": "Three people died in a fire at Žuraŭka — Darachwiej, 35, Jawsiej, 15, and nine-year-old Tomasz; three weeks later at Karavajeva Cimoch and Stefan Woycieszkow (?) were buried alive by falling earth."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DIL-F-04",
+   "kind": "record",
+   "date": "12.06.1794",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1110, л. 30",
+   "tag": {
+    "ru": "Молния в Песках",
+    "be": "Маланка ў Пясках",
+    "en": "Lightning at Piaski"
+   },
+   "text": {
+    "ru": "В Песках одной грозой убило молнией юношу Цита Шрубака (?) и маленького Леона Хадыку (?).",
+    "be": "У Пясках адной навальніцай забіла маланкай юнака Ціта Шрубака (?) і маленькага Лявона Хадыку (?).",
+    "en": "At Piaski a single storm killed young Cit Szrubak (?) and little Leon Chadyka (?) with lightning."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DIL-F-05",
+   "kind": "record",
+   "date": "06.01.1796",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1110, л. 34",
+   "tag": {
+    "ru": "Похоронен на распутье",
+    "be": "Пахаваны на раздарожжы",
+    "en": "Buried at the crossroads"
+   },
+   "text": {
+    "ru": "Конан Ахремчик из Короваева умер «позорной смертью» — видимо, самоубийство — и был похоронен «на распутье за могилками».",
+    "be": "Конан Ахрэмчык з Караваева памёр «ганебнай смерцю» — відаць, самагубства — і быў пахаваны «на раздарожжы за могілкамі».",
+    "en": "Konan Achremczyk of Karavajeva died “a shameful death” — apparently suicide — and was buried “at the crossroads beyond the graveyard”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DIL-F-06",
+   "kind": "record",
+   "date": "1769",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1089, л. 37об",
+   "tag": {
+    "ru": "Русский солдат в кумовьях",
+    "be": "Рускі салдат у кумах",
+    "en": "A Russian soldier as godfather"
+   },
+   "text": {
+    "ru": "Кумом у Катажины, дочери Янки Шкуцика (?), был Омельян Василевич — «солдат российского войска».",
+    "be": "Кумам у Кацярыны, дачкі Янкі Шкуціка (?), быў Амяльян Васілевіч — «салдат расійскага войска».",
+    "en": "The godfather of Katarzyna, daughter of Janko Szkucik (?), was Omelan Wasilewicz, “a soldier of the Russian army”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DIL-F-07",
+   "kind": "record",
+   "date": "29.01.1828",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1291, л. 3",
+   "tag": {
+    "ru": "Две столетние",
+    "be": "Дзве стогадовыя",
+    "en": "Two centenarians"
+   },
+   "text": {
+    "ru": "За три дня в Пудицке умерли две столетние женщины — Катерина Ананич и Ева Смолак, обе «от немощи».",
+    "be": "За тры дні ў Пудзіцку памерлі дзве стогадовыя жанчыны — Кацярына Ананіч і Ева Смолак, абедзве «ад немачы».",
+    "en": "Within three days two hundred-year-old women died at Pudzick — Katarzyna Ananicz and Ewa Smolak, both “of infirmity”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DIL-F-08",
+   "kind": "fact",
+   "date": "1813",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1226",
+   "tag": {
+    "ru": "1813 год",
+    "be": "1813 год",
+    "en": "The year 1813"
+   },
+   "text": {
+    "ru": "В 1813 году похоронено 117 человек — больше, чем в любой другой год; в январе того же года умерла Марьяна «рекрутка» — жена рекрута.",
+    "be": "У 1813 годзе пахавана 117 чалавек — больш, чым у любы іншы год; у студзені таго ж года памерла Мар'яна «рэкрутка» — жонка рэкрута.",
+    "en": "117 people were buried in 1813 — more than in any other year; in January that year Marianna, a “recruit's wife”, died."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DIL-F-09",
+   "kind": "fact",
+   "date": "1727–1828",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Свадьбы зимой",
+    "be": "Вяселлі зімой",
+    "en": "Winter weddings"
+   },
+   "text": {
+    "ru": "Больше всего свадеб играли в январе (366 из 1571), затем в мае и феврале; в Великий пост, в марте, — ни одной.",
+    "be": "Найбольш вяселляў гулялі ў студзені (366 з 1571), потым у маі і лютым; у Вялікі пост, у сакавіку, — ніводнага.",
+    "en": "Most weddings were held in January (366 of 1,571), then in May and February; there were none in Lent, in March."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DIL-F-10",
+   "kind": "fact",
+   "date": "1727–1828",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 4884 крещения, 1571 брак и 2143 погребения; больше всего крещений из Журавки (1356), Дукоры, Харевичей, Турца и Короваева.",
+    "be": "У індэксе 4884 хрышчэнні, 1571 шлюб і 2143 пахаванні; найбольш хрышчэнняў з Жураўкі (1356), Дукоры, Харэвічаў, Турца і Караваева.",
+    "en": "The index holds 4,884 baptisms, 1,571 marriages and 2,143 burials; most baptisms come from Žuraŭka (1,356), Dukora, Charevičy, Turec and Karavajeva."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1071",
+   "years": "1727–1748",
+   "records": "крещения 137, браки 80",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-ZQW4-8?i=656&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1089",
+   "years": "1755–1771",
+   "records": "крещения 962, браки 280",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-D9KK-W?i=163&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1110",
+   "years": "1768–1799",
+   "records": "погребения 769",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-29HJ-S?i=403&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1123",
+   "years": "1772–1795",
+   "records": "браки 459",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-4KXM?i=1034&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1125",
+   "years": "1772–1780",
+   "records": "крещения 436",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-X3MW-G?i=250&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1130а",
+   "years": "1781–1798",
+   "records": "крещения 1179, браки 1",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-WQN4-S?lang=ru&i=337&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1173а",
+   "years": "1792–1821",
+   "records": "крещения 327",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-D3LR-2?lang=ru&i=368&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1183",
+   "years": "1796–1821",
+   "records": "браки 642",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XY7C?i=75&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1199",
+   "years": "1798–1825",
+   "records": "крещения 1528, браки 53, погребения 158",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XQBR-G?i=478&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1226",
+   "years": "1800–1816",
+   "records": "погребения 864",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-PJN3?i=219&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1271",
+   "years": "1818",
+   "records": "крещения 23",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-23CT-K?i=603&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1272",
+   "years": "1818",
+   "records": "погребения 88",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-23Z8-B?i=766&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1274",
+   "years": "1819",
+   "records": "погребения 34",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-23ZQ-2?i=981&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1278",
+   "years": "1820",
+   "records": "погребения 50",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-W3SC-J?i=470&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1279",
+   "years": "1821",
+   "records": "браки 1, погребения 19",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-W33N-1?i=858&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1287",
+   "years": "1823",
+   "records": "крещения 74, браки 17, погребения 56",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-8T7?i=745&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1289",
+   "years": "1827",
+   "records": "крещения 117, браки 38, погребения 58",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-49NR-J?i=418&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1290",
+   "years": "1828",
+   "records": "крещения 101",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-49JW-Z?i=583&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1291",
+   "years": "1828",
+   "records": "погребения 47",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-49NF-3?i=808&groupId=4158550&lang=ru"
+  }
+ ],
+ "alt": "Дукора Dukora Ильинская Ільінская Ilja",
+ "sheet": "1PtFp-3Gmot5FlQEIbM8NAUdVpN8Hvm9ZZHNde_NrumM"
+}

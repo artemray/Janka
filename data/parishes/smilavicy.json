@@ -1,0 +1,203 @@
+{
+ "id": "smilavicy",
+ "name": {
+  "ru": "Смиловичи (Успенская церковь)",
+  "be": "Смілавічы (Успенская царква)",
+  "en": "Smilavičy (Church of the Assumption)"
+ },
+ "church": {
+  "ru": "Успенская церковь, униатская · Минское воеводство, с 1793 г. Игуменский уезд",
+  "be": "Успенская царква, уніяцкая · Мінскае ваяводства, з 1793 г. Ігуменскі павет",
+  "en": "Church of the Assumption, Uniate · Minsk voivodeship, Ihumien district from 1793"
+ },
+ "rite": "east",
+ "panorama": "img/smilavicy-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь Успения Богородицы в местечке Смиловичи — одна из двух церквей местечка (вторая — Юрьевская). Индекс — ручная работа другого исследователя, перенесённая без сверки со сканами: крещения 1725–1797 годов, браки и погребения за отдельные годы. Приход вели Василий Царикович, Шафаловичи и Билиновичи. В приход входили местечко с предместьями Бережок и Соколовщина, Корзуны, Валевачи, Драчково, Грива и Журавковичи.",
+  "be": "Уніяцкая царква Успення Багародзіцы ў мястэчку Смілавічы — адна з дзвюх цэркваў мястэчка (другая — Юр'еўская). Індэкс — ручная праца іншага даследчыка, перанесеная без звярэння са сканамі: хрышчэнні 1725–1797 гадоў, шлюбы і пахаванні за асобныя гады. Парафію вялі Васіль Царыковіч, Шафаловічы і Біліновічы. У парафію ўваходзілі мястэчка з прадмесцямі Беражок і Сакалоўшчына, Карзуны, Валевачы, Драчкава, Грыва і Жураўковічы.",
+  "en": "The Uniate Church of the Assumption of the Theotokos in the small town of Smilavičy — one of the town's two churches (the other being St George's). The index is the manual work of another researcher, transferred without checking against the scans: baptisms for 1725–1797, with marriages and burials for some years only. The parish was run by Bazyli Carykowicz, the Szafałowicz family and the Bilinowicz family. It covered the town with its suburbs of Bieražok and Sakałoŭščyna, Karzuny, Valevačy, Dračkava, Hryva and Žuraŭkovičy."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/smilavicy/kreshchenija.csv",
+  "braki": "data/parishes/smilavicy/braki.csv",
+  "pogrebenija": "data/parishes/smilavicy/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/smilavicy-1725-1797-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/smilavicy-1725-1797.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/smilavicy/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/smilavicy/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/smilavicy/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "браки и погребения — только за отдельные годы",
+  "be": "шлюбы і пахаванні — толькі за асобныя гады",
+  "en": "marriages and burials for some years only"
+ },
+ "finds": [
+  {
+   "id": "SMI-F-01",
+   "kind": "fact",
+   "date": "1725",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1065",
+   "tag": {
+    "ru": "Книга с 1725 года",
+    "be": "Кніга з 1725 года",
+    "en": "A register from 1725"
+   },
+   "text": {
+    "ru": "Записи Успенской церкви начинаются в 1725 году — это одни из самых ранних метрик Игуменского края.",
+    "be": "Запісы Успенскай царквы пачынаюцца ў 1725 годзе — гэта адны з самых ранніх метрык Ігуменшчыны.",
+    "en": "The Assumption church entries begin in 1725 — among the earliest registers of the Ihumien area."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SMI-F-02",
+   "kind": "fact",
+   "date": "1725–1797",
+   "source": "О файле",
+   "tag": {
+    "ru": "Династия Шафаловичей",
+    "be": "Дынастыя Шафаловічаў",
+    "en": "The Szafałowicz dynasty"
+   },
+   "text": {
+    "ru": "В обеих церквях Смиловичей десятилетиями служили Шафаловичи: Ян (1736–1757), Юзафат (1754–1794) и парох Якуб Антоний (1777–1797), женатый на Доминике из Билиновичей.",
+    "be": "У абедзвюх цэрквах Смілавічаў дзесяцігоддзямі служылі Шафаловічы: Ян (1736–1757), Юзафат (1754–1794) і парах Якуб Антоні (1777–1797), жанаты з Дамінікай з Біліновічаў.",
+    "en": "For decades the Szafałowicz family served in both Smilavičy churches: Jan (1736–1757), Józafat (1754–1794) and parish priest Jakub Antoni (1777–1797), married to Dominika née Bilinowicz."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SMI-F-03",
+   "kind": "record",
+   "date": "13.04.1744",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1065, л. 65",
+   "tag": {
+    "ru": "Найдёныш",
+    "be": "Знайдзёныш",
+    "en": "A foundling"
+   },
+   "text": {
+    "ru": "Крещена Марианна Тереза — «найдёнок»: ни отец, ни мать не известны.",
+    "be": "Ахрышчана Марыяна Тэрэза — «знайдзёнак»: ні бацька, ні маці невядомыя.",
+    "en": "Marianna Teresa was baptised as a “foundling”: neither father nor mother was known."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SMI-F-04",
+   "kind": "record",
+   "date": "11.06.1737",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1065, л. 35",
+   "tag": {
+    "ru": "Пришлый Москаль",
+    "be": "Прыхадны Маскаль",
+    "en": "Moskal the newcomer"
+   },
+   "text": {
+    "ru": "У Якова Москаля и Маруси крещён Онуфрий Пётр; отец записан «пришлым».",
+    "be": "У Якава Маскаля і Марусі ахрышчаны Анупрэй Пётр; бацька запісаны «прыхадным».",
+    "en": "Onufry Piotr was baptised, son of Jakow Moskal and Marusia; the father is recorded as “a newcomer”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SMI-F-05",
+   "kind": "fact",
+   "date": "1790–1795",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1147",
+   "tag": {
+    "ru": "Погребения 1790-х",
+    "be": "Пахаванні 1790-х",
+    "en": "Burials of the 1790s"
+   },
+   "text": {
+    "ru": "Погребения сохранились только за 1790–1795 годы; больше всего умерших в 1790 (47) и 1794 (41) годах.",
+    "be": "Пахаванні захаваліся толькі за 1790–1795 гады; найбольш памерлых у 1790 (47) і 1794 (41) гадах.",
+    "en": "Burials survive only for 1790–1795; the most deaths were in 1790 (47) and 1794 (41)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "SMI-F-06",
+   "kind": "fact",
+   "date": "1725–1797",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 1373 крещения, 86 браков и 191 погребение; больше всего крещений из Смиловичей, Корзунов, Валевачей, Драчкова и Гривы; частые фамилии — Круки, Процковы, Корзуны.",
+    "be": "У індэксе 1373 хрышчэнні, 86 шлюбаў і 191 пахаванне; найбольш хрышчэнняў са Смілавічаў, Карзуноў, Валевачаў, Драчкава і Грывы; частыя прозвішчы — Крукі, Працковы, Карзуны.",
+    "en": "The index holds 1,373 baptisms, 86 marriages and 191 burials; most baptisms come from Smilavičy, Karzuny, Valevačy, Dračkava and Hryva; frequent surnames are Kruk, Prockow and Korzun."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1065",
+   "years": "1725–1745",
+   "records": "крещения 334, браки 71",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1126а",
+   "years": "1777–1789",
+   "records": "крещения 681",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1147",
+   "years": "1789–1797",
+   "records": "крещения 358, браки 15, погребения 191",
+   "link": ""
+  }
+ ],
+ "alt": "Смиловичи Смілавічы Smiłowicze Smilavičy Smilovichi Успенская",
+ "sheet": "1dAvWQHV_bKmqffMvY5rKBVAoYNLv6SN2bYGyng3_uok"
+}

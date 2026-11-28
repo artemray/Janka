@@ -783,5 +783,239 @@
   "page": true,
   "alt": "Минск Мінск Mińsk Minsk Троица Тройца Trójca костёл касцёл kościół Золотая Горка Рох Святого Роха Roch",
   "selective": true
+ },
+ {
+  "id": "drycyn",
+  "name": {
+   "ru": "Дричин",
+   "be": "Дрычын",
+   "en": "Dryčyn"
+  },
+  "church": {
+   "ru": "Дричинская церковь, униатская",
+   "be": "Дрычынская царква, уніяцкая",
+   "en": "Dryčyn church, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.572081,
+  "lng": 27.967268,
+  "coverage": 1,
+  "years": "1753–1802",
+  "stats": {
+   "b": 357,
+   "m": 304,
+   "d": 691
+  },
+  "icon": "img/drycyn-icon.webp",
+  "page": true,
+  "alt": "Дричин Дрычын Dryczyn Dryčyn Drichin"
+ },
+ {
+  "id": "dukora-ilinskaja",
+  "name": {
+   "ru": "Дукора, Ильинская",
+   "be": "Дукора, Ільінская",
+   "en": "Dukora, St Elijah"
+  },
+  "church": {
+   "ru": "Ильинская церковь, униатская",
+   "be": "Ільінская царква, уніяцкая",
+   "en": "St Elijah, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.669338,
+  "lng": 27.953497,
+  "coverage": 1,
+  "years": "1727–1828",
+  "stats": {
+   "b": 4884,
+   "m": 1571,
+   "d": 2143
+  },
+  "icon": "img/dukora-ilinskaja-icon.webp",
+  "page": true,
+  "alt": "Дукора Dukora Ильинская Ільінская Ilja"
+ },
+ {
+  "id": "jaconka",
+  "name": {
+   "ru": "Яченка",
+   "be": "Яценка",
+   "en": "Jačonka"
+  },
+  "church": {
+   "ru": "Яченская церковь, униатская",
+   "be": "Яценская царква, уніяцкая",
+   "en": "Jačonka church, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.572027,
+  "lng": 27.498599,
+  "coverage": 1,
+  "years": "1756–1836",
+  "stats": {
+   "b": 1699,
+   "m": 416,
+   "d": 1008
+  },
+  "icon": "img/jaconka-icon.webp",
+  "page": true,
+  "alt": "Яченка Яценка Jaczonka Jačonka Yachenka Самуэлево Баламутовичи"
+ },
+ {
+  "id": "dukora-pietrapaulauskaja",
+  "name": {
+   "ru": "Дукора, Петра и Павла",
+   "be": "Дукора, Пятра і Паўла",
+   "en": "Dukora, Peter & Paul"
+  },
+  "church": {
+   "ru": "Петропавловская церковь, униатская",
+   "be": "Петрапаўлаўская царква, уніяцкая",
+   "en": "SS Peter and Paul, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.6782,
+  "lng": 27.9415,
+  "coverage": 1,
+  "years": "1756–1835",
+  "stats": {
+   "b": 2253,
+   "m": 972,
+   "d": 2110
+  },
+  "icon": "img/dukora-pietrapaulauskaja-icon.webp",
+  "page": true,
+  "alt": "Дукора Dukora Петропавловская Петрапаўлаўская"
+ },
+ {
+  "id": "smilavicy",
+  "name": {
+   "ru": "Смиловичи, Успенская",
+   "be": "Смілавічы, Успенская",
+   "en": "Smilavičy, Assumption"
+  },
+  "church": {
+   "ru": "Успенская церковь, униатская",
+   "be": "Успенская царква, уніяцкая",
+   "en": "Church of the Assumption, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.7496,
+  "lng": 28.0115,
+  "coverage": 1,
+  "years": "1725–1797",
+  "stats": {
+   "b": 1373,
+   "m": 86,
+   "d": 191
+  },
+  "icon": "img/smilavicy-icon.webp",
+  "page": true,
+  "alt": "Смиловичи Смілавічы Smiłowicze Smilavičy Smilovichi Успенская"
+ },
+ {
+  "id": "smilavicy-jurauskaja",
+  "name": {
+   "ru": "Смиловичи, св. Юрия",
+   "be": "Смілавічы, Юр'еўская",
+   "en": "Smilavičy, St George"
+  },
+  "church": {
+   "ru": "Юрьевская церковь, униатская",
+   "be": "Юр'еўская царква, уніяцкая",
+   "en": "Church of St George, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.749,
+  "lng": 28.0135,
+  "coverage": 1,
+  "years": "1746–1794",
+  "stats": {
+   "b": 3043,
+   "m": 339,
+   "d": 0
+  },
+  "icon": "img/smilavicy-jurauskaja-icon.webp",
+  "page": true,
+  "alt": "Смиловичи Смілавічы Smiłowicze Smilavičy Smilovichi Юрьевская Георгиевская"
+ },
+ {
+  "id": "volma",
+  "name": {
+   "ru": "Волма",
+   "be": "Волма",
+   "en": "Volma"
+  },
+  "church": {
+   "ru": "Покровская церковь, униатская",
+   "be": "Пакроўская царква, уніяцкая",
+   "en": "Church of the Intercession, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.888478,
+  "lng": 27.906564,
+  "coverage": 1,
+  "years": "1726–1811",
+  "stats": {
+   "b": 2726,
+   "m": 707,
+   "d": 801
+  },
+  "icon": "img/volma-icon.webp",
+  "page": true,
+  "alt": "Волма Wołma Volma Смолевичский"
+ },
+ {
+  "id": "zazierje",
+  "name": {
+   "ru": "Зазерье",
+   "be": "Зазер'е",
+   "en": "Zazierje"
+  },
+  "church": {
+   "ru": "Покровская церковь, униатская",
+   "be": "Пакроўская царква, уніяцкая",
+   "en": "Church of the Intercession, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.659,
+  "lng": 27.803,
+  "coverage": 1,
+  "years": "1763–1825",
+  "stats": {
+   "b": 1246,
+   "m": 320,
+   "d": 653
+  },
+  "icon": "img/zazierje-icon.webp",
+  "page": true,
+  "alt": "Зазерье Зазер'е Zazierze Zazierje Пережир"
+ },
+ {
+  "id": "lesnica",
+  "name": {
+   "ru": "Лешница",
+   "be": "Лешніца",
+   "en": "Lešnica"
+  },
+  "church": {
+   "ru": "Лешницкая церковь, униатская",
+   "be": "Лешніцкая царква, уніяцкая",
+   "en": "Lešnica church, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.725797,
+  "lng": 27.766809,
+  "coverage": 1,
+  "years": "1747–1834",
+  "stats": {
+   "b": 3066,
+   "m": 819,
+   "d": 1555
+  },
+  "icon": "img/lesnica-icon.webp",
+  "page": true,
+  "alt": "Лешница Лешніца Leśnica Leszczyca Lešnica Lesnica Пережир"
  }
 ]

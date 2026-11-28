@@ -1,0 +1,1375 @@
+# Дричин — Дричинская церковь (позже св. Иоанна Крестителя), униатская · Игуменский уезд
+# Индекс метрических записей 1753–1802. Проект «Янка | Janka».
+
+Как пользоваться: загрузите этот файл в Claude, ChatGPT или другой ИИ и задавайте вопросы,
+например: «Найди все записи об одной семье и построй её родословную».
+
+Что внутри: три таблицы в формате CSV (разделитель — запятая).
+- Крещения: дата (ГГГГ-ММ-ДД), пол (С — сын, Д — дочь), имя ребёнка, родители, фамилия как в книге,
+  деревня, восприемники (кумовья).
+- Браки: жених и невеста (М — молодой/ая, В — вдовец/вдова, Д — девица), откуда, свидетели.
+- Погребения: умерший, возраст, деревня.
+- «Лист»: номер дела и лист или кадр.
+- «(?)» — неуверенное чтение. Имена даны так, как в книге: по-польски, по-русски или в обеих формах.
+
+## Крещения
+№,Лист,Дата,Год,Пол,Имя ребёнка,Имя при миропомазании,Отец,Мать,Фамилия (как в книге),Деревня / откуда кумовья,Восприемник,Восприемница
+1,1085: 1,1753-08-15(?),1753,М,Nikita,,Taras Kanasz,Axinia(?),Kanasz,,Hryhory Kireiow[…](?),Paraska Michałowa Kireiowa
+2,1085: 1,1753-09-[…],1753,Д,Anna,,Kondrat Kozakow(?),Maria,Kozakow(?),,Hara[…] Makarwiec(?),Jewdokia Krejczykowa(?)
+3,1085: 1,1753-09-17,1753,М,Ste[…],,Agap(?) Makarwiec,Anna,Makarwiec,,Ancip Kanasz[…],Axinnia Kanaszowa
+4,1085: 1–1об,1753-09-[…],1753,М,Charyton,,Pa[…],,Jasiukow(?),,Paweł Radzkow(?),Nastazyja Nasciucha(?) Batuszyna(?)
+5,1085: 1об,1753-10-08,1753,Д,Natalia,,Nikifar Łapienica(?),,Łapienica(?),,Rama[n] Komlik,Jewdokia Komlikowa
+6,1085: 1об,1753-10-17,1753,М,Łukian(?),,Wasil Gierszonczyk(?),Matruna,Gierszonczyk(?),,Niestor(?) Mazanik,Aryna Mazanikowa
+7,1085: 1об,1753-10-18,1753,М,A[…],,[…]ła(?) Simonczyk(?),[…],Simonczyk(?),,Leon Łabanok,[…]
+8,1085: 2,1753-1[0/1]-[…],1753,,,,[…],[…]ryna(?),,,Ja[…] […]czyk,Paraska Zu[…]czykowa(?)
+9,1085: 2,1753-11-06,1753,Д,Nastazyja,,Bazyli Waźnik,Maryna,Waźnik,,Andrzey Watom[…](?),Matania(?)
+10,1085: 2,1753-11-06,1753,Д,Zienowia,,Bazyli Waźnik,Maryna,Waźnik,,Ihnat Waźnik,Matru[…]na(?)
+11,1085: 2,1753-11-09,1753,М,Michał,,Jan Kawalczuk,Wiera,Kawalczuk,,Leon [Ko]walczuk(?),Maria Batuszyna(?)
+12,1085: 2,1753-11-[…],1753,,[…]nowia(?),,Pr[…],Kateryna,[…],,[…]rion(?) Batu[…](?),[…]
+13,1085: 2об,1753-11/12-[…],1753,Д,Katarzyna,,[…],[…],,,Paweł Łukian[…],Paraska Łukian[…]kowa(?)
+14,1085: 2об,1753-12-26,1753,М,,,Jan Hreczyn(?),Tatiana,Hreczyn(?),,Andrzey Batomka(?),Hanna Sieżkowa(?)
+15,1085: 2об,1753-12-26(?),1754(?),М,Iosif,,Teodor Bluźniuk(?),Jewdokia(?),Bluźniuk(?),,Aniska(?) Niemahay,Jawchimia Niemahaiowa
+16,1085: 2об(–3?),1754-01-[…],1754,,[…]ła(?),,Siła(?) Niemahaj(?),Maryna(?),Niemahaj(?),,[…],[…]
+17,1085: 3,1754-01-[…],1754,,,,,,,,[…]czy[k?] / […]kiecik(?),Ale[…]na(?)
+18,1085: 3,1754-01-21,1754,М,Maxim,,Te[…] Bankietow,Ary[…](?),Bankietow,,Kandrat Bankietow,Maria Batuszyna(?)
+19,1085: 3,1754-01-21,1754,Д,Tatiana,,Andrzej Samusiow(?),Jewdokia,Samusiow(?),,Maxim Łabanok,Nastazyja Byczkowa(?)
+20,1085: 3,1754-02-23,1754,,,,,,,,,
+21,1085: 3об,1754-0[2/3]-[…],1754,Д,Jewdokia,,Jasiuk Zienowczyk,Ahafia,Zienowczyk,,Sawastiey(?) Miachiedczyk(?),Ahafia Mazanik[owa](?)
+22,1085: 3об,1754-03-2[…],1754,М,Hawryło(?),,Semion Łabankow,Marya,Łabankow,,Jan Waźnik,Jewhenia Waźnik[owa](?)
+23,1085: 3об,1754-04-2[8?],1754,М,[…],,[…],Tatiana,Komlików(?),,Andrey Maza[nik](?),[…]ilaria(?)
+24,1085: 3об–4(?),1754-0[4/5]-[…],1754,Д,,,[…],[…]ryna(?),,Kudrzy[…](?) / O[…](?),[…] z wsi Kudrzy[…](?),Maria z wsi O[…](?)
+25,1085: 4(?),1754-07-2[…],1754,Д,,,,,[…]yszewna(?),,,
+26,1085: 4(?),1754-05-20,1754,М,Andron,,Maxim,Paraska,,,Stefan Niemahay,Prasia(?) […]
+27,1085: 4(?),1754-05-29,1754,М,Jaśko(?),,Ihnat Waźnik,Maria,Waźnik,,Demian Waźnik,Adocia(?) Barysowiczowa(?)
+28,1085: 4(?),1754-06-20,1754,Д,Akulina,,Jan,Nasiuta(?),,Drycyna,Sawka Łukianczyk(?),Ahapa(?) Makarwcowa(?)
+29,1085: 4об(?),1754-07-10,1754,Д,Marfa,,Miallan(?) Pryczepczkow(?),Nasiućka(?),Pryczepczkow(?),Ostrów,Dawyd Skawysz(?),Teodosia Skawyszewa(?)
+30,1085: 4об(?),1754-07-17,1754,М,Kiryk,,Demid Pryiomczyk(?),,Pryiomczyk(?),Drycyna,Jan Sienkow(?),Ulana Pryiomczyna
+31,1085: 4об(?),1754-07-21(?),1754(?),Д,Luba(?),,Ste[…] […],Jewdokia,Łokiewnow(?),,Ihnat Pryiom[czyk](?),[…]
+32,1085: 5(?),1754-07-29,1754,Д,Paraska,,Łokian(?) Łowczyk,Usinia(?),Łowczyk,,Jan Waźnik,Jewhenia Waźnikowna
+33,1085: 5(?),1754-07-29,1754,М,Prachor,,Astafij(?) Łabankow,Jewhenia,Łabankow,,Jan Łukianczyk,Prosia Łukianczykowa
+34,1085: 5(?),1754-07-31,1754,М,Prochor(?),,Naum Mazanik,Hanna,Mazanik,,[…] Mazanik,[…]
+35,1085: 5об,1754-08-06,1754,М,Spas(?),,Stefan Czastawczyk(?),,Czastawczyk(?),,Aniska Bankiecik(?),Natalla Bankiecikowna(?)
+36,1085: 5об,1754-09-01(?),1754,Д,Natalla,,Afanasij Komlik,Hanusia Komlikowa,Komlik,,Kandrat Parchimczyk(?),Maria Komlikowa
+37,1085: 5об,1754-09-15,1754,М,Mikita,,Stefan Pryiomkow,Nasciucha(?),Pryiomkow,,Iwan Waźnik,Ahapa Majsiejcha(?) Waźnikowa
+38,1085: 6,1754-09-18(?),1754,Д,Wiera,,Ławrka(?) Łabankow,An[…]sia(?),Łabankow,,Siemion Mazanik,Kandracicha Ja[…]kowa(?) Mazanika(?)
+39,1085: 6,1754-09-25,1754,М,Jan,,Mikita Narysin(?),Ulana,Narysin(?),Drycyna,Zaharia Skawysz,Ahapa Kaliejnikowna(?)
+40,1085: 6,1754-09-26(?),1754,М,Jan,,Andrei Pryiomkow,Paraska,Pryiomkow,,Raman Komlik,Hanusia Komlikowa
+41,1085: 6об,1754-10-28,1754,Д,Jefrozymia,,Stefan,Jewdokia,,,"Mikita, zięć Hawryły Białusz(?)",Maria Łab[…]owa(?)
+42,1085: 6об,1754-10-30,1754,Д,Jewfrosimia,,Semion,Chrystyna,,,Antyp Kanaszk[…](?),Chimia Kurycha(?) Kanaszowa
+43,1085: 6об,1754-10-30(?),1754,М,Iohann,,Wasil Chwalie[…](?),Jewdokia,Chwalie[…](?),,Jan Szlubin(?),Matrunia […]anaszowa(?)
+44,1085: 7,1754-11-02(?),1754,Д,Anastazja(?),,Zachary […]wyjra(?),Prosia,,Ostrów,Jarmoł Skawysz,Ano[…](?) Skawyszowa
+45,1085: 7,1754-11-07(?),1754,М,Zian[…](?),,Jacimen(?) Niemahaj,Jewdokia,Niemahaj,Drycyna,Jan Kubszaczka(?),Jewdocyja(?) Mazanikowa
+46,1085: 7,1754-11-11(?),1754,М,Michał,,Anton Sianczuk(?),Matrunia,Sianczuk(?),Drycyna,Pa[…]oluk(?) Ludzianczyk(?),Jewfrosimia Prachorycha Ludzianczykowa(?)
+47,1085: 7об,1754-11-[…],1754,Д,Nastazja,,Fedor Cimonczyk,Tatiana,Cimonczyk,,Stefan(?) Cimonczyk,Domna(?) Cimonczykowa
+48,1085: 7об,1754-11-14,1754,М,Filipp,,Kuźma,Marja(?),,Drycyna,Jesi[…](?) Cimonczyk,Zosia Daniłczykowa(?)
+49,1085: 7об,1754-11-21(?),1754,М,Hryhory,,Andrej Twaraszczak(?),Akapija(?),Twaraszczak(?),Drycyna,Siamion Danilin(?),"Maria Twaraszczaczyna(?), synowa Siamionowa"
+50,1085: 8,1754-12-16(?),1754,М,[…]ławka(?),,Daniła Łabanok,Krystyna Łabankowa,Łabanok,,Maxim Łabanok,Matrunia Sianczucha
+51,1085: 8,1754-12-24,1754,М,Josif,,Kapon,Wiera,,Drycyna,Andrey Kreyczyk(?),Jewdokia Niemahajowa
+52,1085: 8–8об,1754-12-26,1754,М,Josif,,Hnisko(?),Matrena,Bank[…]tały(?),,Sa[…] Waźnik,Ahapa Maysieycha Waźnikowa
+53,1085: 8об,1755-[…],1755,М,Bazyli,,Kadrat Bandiecek(?),Hanna,Bandiecek(?),Drycyna,Hryhory Waźnik,Chimia Kurycha Kanaszycha
+54,1085: 8об,1755-01-09,1755,М,Jan,,JMść X. Filimon Suszczyński,JMść Fruzyna z Kam[…](?) Suszczyńska,Suszczyński,Drycyna,"1) JMć Pan Adam Gniewczyński(?); 2) JMć X. Stefan Suszczyński, Paroch Duko[rski](?); 3) X. Gabryal S[…], Paroch […]","1) JMć Praxeda […] Suszczyńska, Prezbiterowa Dukorska(?); 2) JMć Pani Anna […]szczyńska, Prezbiterowa […]towska(?)"
+55,1085: 9,1755-02-06(?),1755,Д,Ahafija,,Hryhory Waźnik,Natalia,Waźnik,,Kandrat Kruczak,Hanna Kannaszowna
+56,1085: 9,1755-02-14,1755,М,Axion,,Jasiuk(?) Ru[…],Ahafia,Ru[…],Drycyna,Stefan Łabanok,Katerzyna Cimonczykowa
+57,1085: 9,1755-03-08,1755,Д,Jewdokia,,Jarmoł Skawysz,Axinia,Skawysz,Ostrów,Stefan Skawysz,Chimia Skawyszowa
+58,1085: 9об,1755-05-22,1755,М,Wasil,,Andrej Sieczuk(?),Jewdokia,Sieczuk(?),,Maxim Łabanok,Nasciucha Byczkowa(?)
+59,1085: 9об,1755-07-26,1755,М,Jarmoł,,Siamion Cimonczyk,Hanna Cimonczykowa,Cimonczyk,,Jan Ludzianczyk(?),"Jewfrosinia Ludzianczykowa(?), matka kuma"
+60,1085: 9об,1755-08-13,1755,Д,Maria,,Taras Kanasz,Kateryna,Kanasz,Drycyna,Andrey Łatowka(?),Axinia Łatowczyna(?)
+61,1085: 10,1755-08-14,1755,М,Michaił(?),,Mikita Niemahaj,Matruna,Niemahaj,,Ahapon Niemahaj,Jewhenija Bliźniczycha
+62,1085: 10,1755-08-18,1755,Д,Natalia,,Demian(?) Łowczyk,Natalia,Łowczyk,,Daniła Łabanok,Jewdokia Łabanowa
+63,1085: 10,1755-08-20,1755,Д,Natalia,,Kirył(?) Bluźniuk,Mariana(?),Bluźniuk,,Hryhory Bluźniuk,Jewhenija Bluźniczycha
+64,1085: 10–10об,1755-08-20,1755,М,Samuś,,Stefan Mazanik,Hanna,Mazanik,,Siamion Mazanik,Ahafia Mazanikowa
+65,1085: 10об,1755-09-12,1755,Д,Anna,,Raman Hadun/Badun(?),Maryna,Hadun/Badun(?),,Siamion Twaraszczak,Jewdakija Sianczucha
+66,1085: 10об,1755-09-17(?),1755,Д,Teodora,,[…]ada(?) Pryjomka(?),Ale[…](?) z domu Mikulina(?),Pryjomka(?),Ostrów,Jarmoł Skawysz,Ahafija Skawyszowa
+67,1085: 10об–11,1755-09-[…]6,1755,Д,Jewfrosimia,,[Stef?]an Łabanok,Marya z domu Bankietawa(?),Łabanok,,Siamion Mazanik,Hapa Jaczycha(?) Mazanikowa
+68,1085: 11,1755-10-02,1755,Д,Ustynna,,Lieon Łabanok,Hanna Łabankowa,Łabanok,Drycyna,Dymitry Hulin(?),[An]na Hulinowa(?)
+69,1085: 11,1755-10-20,1755,Д,Paraska,,Andrej Makarow(?),Daria,Makarow(?),Drycyna,Daniła Łabanok,Jewdokija Łabanowa
+70,1085: 11,1755-10-22,1755,М,Artemij,,Semion Ło[…]czyk(?),Tosia,Ło[…]czyk(?),Drycyna,Afryzka(?) Waźnik,[Chi]mia Kanaszycha(?)
+71,1085: 11об,1755-10-2[…](?),1755,М,Laryon,,Jan Waźnik,Jewdokia,Waźnik,Drycyna,Raman Komlik,Hanna Komliczycha
+72,1085: 11об,1755-11-12,1755,М,Jan,,Nikifor Łapienik(?),Ahafia,Łapienik(?),Drycyna,Raman Komlik,Hanna
+73,1085: 11об,1755-11-12,1755,М,Mina,,Jan Kuryczyn(?)/Dryczyn(?),Nasciucha,Kuryczyn(?)/Dryczyn(?),Drycyna,Ahapon,Ustinna Niemahajowa
+74,1085: 12,1755-11-20,1755,М,Jewdokim,,Paweł Darasz[…](?),Alena,Darasz[…](?),,Michiej(?) Mazanik,Maria Jurczycha(?) Mazanikowa
+75,1085: 12,1756-01-30,1756,Д,Axinnia,,Demid Pryjomka(?),Daria,Pryjomka(?),Drycyna,Jan Sięka(?),Paraska Pryjomczycha
+76,1085: 12–12об,1756-02-06,1756,М,Nikita(?),,Anton Łapienicow(?),Matannia(?),Łapienicow(?),Drycyna,Stefan Łabanok,Ahafiia(?) Łabanicha
+77,1085: 12об(?),1756-02-13,1756,М,Jan,,Urodzony Stefan Iskrzycki,Julia Iskrzycka,Iskrzycki,Drycyna,JMść Pan Andrzey Potowski(?); Pan Teodor Raczkowski,Zofiia Gurska(?); Natalia Radziminowiczowa(?)
+78,1085: 12об–13,1756-02-2[…](?),1756,Д,Jewdokija(?),,Wasilij Cimoniczyk(?),Tatiana,Cimoniczyk(?),Drycyna,Iwan Łu[…]enik(?),Ahafija W[…]nikowa (Waźnikowa?)
+79,1085: 13,1756-03-03(?),1756,М,Tit(?),,Teodor Skrobow(?),Nastazyja(?),Skrobow(?),Drycyna,Maciey Kawalczuk(?),Matania(?) Skawyszowa
+80,1085: 13,1756-06-15(?),1756,М,Jeronim(?),,Anton Gurski,Jewdokija,Gurski,Drycyna,Andrey Patowka(?),Axinnia Patowczyna(?)
+81,1085: 13,1756-06-05(?),1756,Д,Marfa(?),,Demian […],Kasia(?) […],Waźnik(?),Drycyna,Kandrat Kazaczok,Domna Cimonczykowa(?)
+82,1085: 13об,1756-07-[…],1756,Д,Marfa,,Stefan Łabanok,Jewdokija,Łabankow,Drycyna,Sawa Bortniczak,Jewfrosinia Bortniczycha(?)
+83,1085: 13об,1756-07-22(?),1756,М,Michał,,Teodor Bankiet(?),Chrystyna(?),Bankietow(?),Drycyna,Kandrat Bankiecik(?),Maria Batuszycha(?)
+84,1085: 13об,1756-07-23(?),1756,М,Hawryło,,Sak(?) Waźnik,Hanna,Waźnik,Drycyna,Makar Mazanik,Maria Rawiczkowa(?)
+85,1085: 13об–14,1756-07-24,1756,М,Ilja(?),,Łap(?) Łabanok,Jaw[…],Łabanok,Drycyna,Iwan Bortniczak,Jewfrosinia Bortniczycha
+86,1085: 14,1756-07-28(?),1756,Д,Hanna,,Hryszka Waźnik,Nas[…](?),Waźnikow,Drycyna,Jan Waźnik,Ahafiia Moysieycha Waźniczycha
+87,1085: 14,1756-08-16,1756,М,Demid,,Prokop Kocy[…](?),Ahafija,Kocy[…](?),Drycyna,Pawluk Bortniczak,Natalia Bortniczkowa
+88,1085: 14–14об,1756-08-18,1756,Д,[…]ria,,Jan Niemahaj,Mara(?),Niemahajow,Drycyna,Andrey Patowka(?),Axinnia Patowtowczyna(?)
+89,1085: 14об,1756-09-26,1756,Д,Jewfrosinia,,Jasiuk(?) Daniłin(?),Ahafija,Daniłin(?),Drycyna,Stefan Łabanok,Katerzina Cimonczykowa
+90,1085: 14об,1756-10-06,1756,Д,Ustynna(?),,Roman Komluk,Tatiana,Komluk,Drycyna,Miachwied(?) Mazanik,Maria Iurczycha(?) Mazaniczycha
+91,1085: 14об–15,1756-10-27,1756,М,Dimitry(?),,Sidor,Aryna(?),,Drycyna,Demian Makawiec(?),Krystina Szwyczycha(?)
+92,1085: 15,1756-11-05,1756,М,Paweł(?),,Łukian Żorawin(?),Jewfrosinia,Żorawin(?),Drycyna; кум — Słoboda Ostrowska,Sak(?) Pryjomka,Aryna Mikulina
+93,1085: 15–15об,1756-11-21,1756,Д,Katerzyna,,Wielebny JMść X. Filimon Suszczyński,JMść Oycowa Aryna(?) z Radziminowiczow Suszczyńska,Suszczyński,Drycyna (?),JMść Pan Daniel Su[sz]czyński(?); JMść Pan Benedykt Piekarski,"JMść Pani Ku[…]cewiczowa(?) Suszczyńska, Prezbiterowa Łu[…]wicka(?); Pani Jewdokija Gurska"
+94,1085: 15об,1756-11-22(?),1756,Д,Katerzina,,Teodor Cimonczyk,Tatiana,Cimonczyk,Drycyna,Daniła Łabanok,Hanna Łabanowa
+95,1085: 15об,1756-12-04(?),1756,Д,Warka(?),,Amielko(?) Garszonow(?),Jewdokija,Garszonow(?),Drycyna,Ławren Żorawin,Hanna Żorawina
+96,1085: 16,1756-12-19(?),1756,М,Paweł(?),,Aleś Strelcow,Jewfrosinia,Strelcow,Drycyna,Siamion Mazanik,Ahafiia Mazaniczycha
+97,1085: 16,1757-01-03,1757,Д,Matania(?),,Ahiej(?) Madziewiec(?),Chrystyna Mikasinowa(?),Madziewiec(?),Drycyna,Jan Łukianczyk(?),Nastazyja Siekawa(?)
+98,1085: 16–16об,1757-01-03(?),1757,М,Jan,,Ignat […],[…],,Drycyna,Kondrat Bankiecik(?),Aleśia Kure[…](?)
+99,1085: 16об,1757-01-19(?),1757,М,Jan,,Jawchim Kawleczkow(?),Kisielina(?),Kawleczkow(?),Drycyna,Ihnat Mazanik,Jawkinia(?) Waźniczycha
+100,1085: 16об,1757-02-26(?),1757,Д,Jewdokija,,Anton Sianczuk(?),Matania,Sianczuk(?),Drycyna,Paweł Łukianczyk,Jewfrosinia Prachorycha Łukianczykowa
+101,1085: 17(?),1757-[…]-15(?),1757,М,,,Michał Kaszka(?),Nastasia(?),Kaszka(?),Drycyna,Antoniy G[…]ski(?),[…] Choiyna(?)
+102,1085: 17,1757-04-23(?),1757,Д,Ahafija,,Hryszka Pryjomczyk(?),Uliana,Pryjomczyk(?),Ostrów,Hryszka Skawysz(?),Natalia Skawyszowna(?)
+103,1085: 17–17об,1757-06-11(?),1757,Д,Akulina(?),,Maxim Łabanok,[…],Łabankow,Drycyna,Kiryk Am[…],Hanna(?) Bankieciowa(?)
+104,1085: 17об,1757-07-05(?),1757,М,Sysoj(?),,Kuźma Waźnik,Ma[ryja](?),Waźnik,Drycyna,Paweł Łabanok,Domna Cimonczycha
+105,1085: 17об,1757-07-[…],1757,Д,Maryna,,Ławren Niemahaj,Jewdokija,Niemahajow,Drycyna,Sakaw(?) Mazanik,Jewhenija Mazanikowna
+106,1085: 17об–18,1757-07-23,1757,Д,Maria,,[…]kory(?) Waźnik,Natalia z domu Kana[…](?),Waźnik,Drycyna,Kandrat Parchimow(?),Ulana Parchimawa
+107,1085: 18,1757-08-1[…],1757,Д,Mariana,,Paweł Bortniczak(?),Ahafija Bortnikowa,Bortniczak(?),Drycyna,Hryhory Suszczyński,Nastazyja Radziminowiczowa
+108,1085: 18–18об,1757-08-2[…],1757,Д,Natalia,,Atron(?),Matania,Łabankow(?),Drycyna,Ja[…]siuk(?) Danilin,Katerzina Danilicha
+109,1085: 18об,1757-09-12(?),1757(?),М,Kornili(?),,Hryhory Skawysz(?),Teodosia,Skawysz,Ostrów,Samus Skawysz,Ulliana Pryszczepczykowa(?)
+110,1085: 18об,1757-10-19(?),1757(?),М,Dionisi,,Teomion(?) Danilin,Chrystyna(?),Danilin,Drycyna,Hryhory Waźnik,Ochimia(?) Kanaszycha(?)
+111,1085: 18об–19,1757-10-24,1757,Д,Pałahija(?),,Amielian Pryszczepczyk,Nastaszka(?),Pryszczepczyk,Ostrów,Jarmoła(?) Skawysz,Ahafia(?) Skawyszycha
+112,1085: 19,1757-10-24,1757,Д,Paraska,,Onisko(?)/Anisko(?),Matruna,Bankietow(?),Drycyna,Jan Waźnik,Anastazja(?) Waźniczycha
+113,1085: 19,1757-11-24(?),1757,М,Filip,,Maxim Michałow(?),Paraska,Michałow(?),Drycyna,Ihnat Mazanik(?),Jewhenija(?) Mazanikowa(?)
+114,1085: 19об,1757-11-24(?),1757,Д,Katerzyna,,Ihnat Batucha(?),Daria,Batucha(?),Drycyna,Maciwiey Choyna(?),Daria Choyna(?)
+115,1085: 19об,1758-01-06,1758,Д,Matannia(?),,Sako(?) Priiomko(?),Alesia(?) Priiomczyna(?),Priiomko(?),Ostrów,Jarmoł Skawysz,Ahafia Skawyszycha
+116,1085: 19об–20,1758-01-09,1758,М,Amielian,,Andrej Iwaraszczak(?),Ahapa Iwaraszczaczyna(?),Iwaraszczak(?)/Twaraszczak(?),Drycyna,"Mikita, Mazanikow zięć(?)",Prusia Mazanikowa
+117,1085: 20,1758-01-13,1758,М,Hryhory,,Semion Łowczyk,Josia(?),Łowczyk,Drycyna,Hryszka Daniczyk(?),Ochimia Kanaszycha(?)
+118,1085: 20,1758-01-27,1758,М,Jan,,Naum Mazanik,Hanna,Mazanikow,Drycyna,Jewchim Mazanik,Wiera Mazanikowa
+119,1085: 20–20об,1758-02-18,1758,Д,Jewdokia,,Semion(?) Łabanok,Maria,Łabankow,Drycyna,Pan Teodor Raczkowski(?),Ahafija Waźniczycha
+120,1085: 20об,1758-02-26,1758,Д,Jewdokia,,Leon Kowalczuk,Kulina(?),Kawalczuk,Drycyna,Makar Mazanik,Nasciucha Kawalczukowa
+121,1085: 20об,1758-03-03,1758,М,Wasil,,Mikita,Ulliana,,Drycyna,Zacharia Skawysz,Nasciucha Skrabczukowa(?)
+122,1085: 20об–21,1758-04-22,1758,М,Teodor,,Daniła,Chrystyna,,Drycyna,Maxim(?) Łabanok,Matannia(?) Sianczuczycha(?)
+123,1085: 21,1758-05-26,1758,М,Karp,,Maysiej Mazanik,Ahapa,Mazanik,Drycyna,Maciwiey Zialaniawczyk(?),Maria Zialaniewskaja(?)
+124,1085: 21,1758-06-05,1758,М,Łukilian(?),,Stefan Zdolnik(?),Maryna,Zdolnik(?),Drycyna,Mikita Batuczyn(?),Nascicha(?) Skrobczycha(?)
+125,1085: 21,1758-07-[…],1758,Д,Fewronia,,Łukwin(?),Ładzia,Łowczykow,Drycyna,Iwan Waźnik,Jewhenija Waźnikowna
+126,1085: 21об,1758-07-25,1758,М,Roman,,Iwan Waźnik,Jewdokia,Waźnik,Drycyna,Raman Komlikow(?),Hanna Komlikowa
+127,1085: 21об,1758-07-26,1758,М,Jarmoła,,Leon Łabanok,Hanna,Łabankow,Żorawki(?) (кумовья),Hryszka Kalecznik(?),Ahapa Kaleczniczkowa(?)
+128,1085: 21об,1758-08-02,1758,М,Stefan,,W. JMść X. Filimon Suszczyński,Fruzyna(?) z domu Radziminowiczówna(?) Suszczyńska,Suszczyński,,JMść Pan Daniel Suszczyński,Mariana Suszczyńska
+129,1085: 22,1758-08-[…],1758,М,Stefan,,Stefan Łabanok,Jewdokia(?),Łabanok,Drycyna,Sawka Bortniczak(?),Prosia Bortniczycha(?)
+130,1085: 22,1758-08-06,1758,М,Amielian,,Sawka Daraszow(?),[…],Daraszow(?),Drycyna,Mikita Waźnik,Prosia Mazanikowa
+131,1085: 22,1758-08-26,1758,Д,Natallia,,Mikita Niemahaj,Matruna,Niemahaj,Drycyna,Ahapon(?) Niemahaj,Ustinnia(?) Niemahaicha
+132,1085: 22–22об,1758-09-08,1758,Д,Hanna,,Ucin(?) Cimonczyk(?),Katarzyna Miakiszówna(?),Cimonczyk(?),,Pan Felician Makiewicz(?),Prosia Bortniczycha(?)
+133,1085: 22об,1758-09-22,1758,Д,Wiera,,Mina Strelcow(?),Jewdokia Roszczyninka(?),Stralcow(?),Drycyna,Raman Komlik,Hanna Komliczycha
+134,1085: 22об,1758-10-05,1758,Д,Ustinnia(?),,Hryhory Skawysz,Teodosia Skibinka(?),Skawysz,Ostrów; кума из Płonnia(?),Samus Skawysz,Ulliania Maximczycha
+135,1085: 22об,1758-10-09(?),1758,Д,Ustina/Justyna(?),,Hryszka,Natalla,Mazanikow,Drycyna,Michał Suszczyński,Jowha(?) Mazaniczycha
+136,1085: 23,1758-11-08,1758,М,Michaił(?),,Andrej Patowka(?),Jewdokia Patowczyna(?),Patowka(?),Drycyna,Andrey Mazanik,Maria Mazaniczycha
+137,1085: 23,1758-11-[…],1758,Д,Zianowia,,Jasiuk Danilin,Ahapa Daniłowa(?),Danilin,Drycyna,Stepan Łabanok,Katarzyna Cimczykowa(?)
+138,1085: 23,1758-11-29,1758,М,Andrej(?),,Pawluk Daraszowicz(?),Alena Daraszowa(?),Daraszowicz(?),Drycyna,Michiej(?) Mazanik,Maria Mazaniczycha
+139,1085: 23–23об,1758-12-13,1758,М,Jewstratij,,Stefan Hucin(?),Hanna Hucinowa(?),Hucin(?),Drycyna,Teodar Łabanok,Matannia(?) Sianczuczycha(?)
+140,1085: 23об,1758-12-18,1758,М,Daniła,,Iwan Choyna(?),Nasciucha Choynowa(?),Choyna(?),Drycyna,Iwan Niemahaj,Ustinnia(?) Niemahaicha
+141,1085: 23об,1758-12-26(?),1758(?),М,Josif,,Iwan,Nasciucha,Siekow(?),Drycyna,Sawa Bortniczak,Prosia Bortniczycha
+142,1085: 23об–24,1758-12-27(?),1758(?),М,Stefan,,Iwan Niemahaj,Ulliana,Niemahaiow,Drycyna,Pawluk Chatlienyn(?),Matruna Chatlienicha(?)
+143,1085: 24,1759-01-03,1759,М,Wasil,,Maxim Łabanok,Luba(?),Łabanok,Drycyna,Kiryk Bliźniuk,Hanna Roszczynka(?)
+144,1085: 24,1759-01-03,1759,Д,Matannia(?),,Hryszka Kanasz[…](?),Natalla Kanaszowna(?),Kanasz[…](?),Drycyna,Chwiedar Łabanok,Chrystyna Łabankowa
+145,1085: 24,1759-01-25,1759,М,Hryszka,,Michaił(?),Zosia,Mazanikow,Drycyna,Daniła Łabanok,Jewdokija Łabankowa
+146,1085: 24об,1759-02-04,1759,Д,Akafia,,Stefan Żorawny(?),Hocia(?) Żorawny(?),Żorawny(?),Drycyna,Iwan Łabanok,Jewdokia Łabankowa
+147,1085: 24об,1759-02-12,1759,Д,Akafia,,Ławren Żorawny(?),Paładzia(?) Żorawny(?),Żorawny(?),Drycyna,Maruk(?) Łowczyk,Hanna Hucinowa(?)
+148,1085: 24об–25,1759-02-25,1759,Д,Jewdokia,,Siamion Daniłin(?) Kudok(?)/Rudok(?),Chryścina(?),Kudok(?)/Rudok(?),Drycyna,Astap Makawiec,Maria Mironawna
+149,1085: 25,1759-03-03,1759,М,Harasim,,Andrej Makawiec,Daria,Makawiec,Drycyna,Daniła Łabanok,Hanna Łabankowa
+150,1085: 25,1759-03-12,1759,М,Hryśko(?),,Chwiedar Mazanik,Chwiesia(?) z domu Łabankowna,Mazanik,Drycyna,Siamion Mazanik,Akapa(?) Mazaniczycha
+151,1085: 25об,1759-05-28,1759,Д,Aryna,,Pawluk Bortniczok(?),Ahapa,Bortniczok(?),Drycyna,Michał Suszczyński,Jewdokia Suszczyńska
+152,1085: 25об,1759-07-26(?),1759,Д,Marfa,,Wasil Mazanik,Nasciucha(?) z domu Łabankowna,Mazanik,Drycyna,Stepan Łabanok,Ahapa Łabankowa
+153,1085: 25об–26,1759-07-28,1759,Д,Marfa(?),,Janko Pryszczepczyk(?) (zięć),Prosia z domu Pryszczepczykowna,Pryszczepczyk(?),Ostrów,Jarmoł Skawysz,Aryna Skawyszycha z domu Łowczykowna
+154,1085: 26,1759-08-15,1759,Д,Anna,Marianna,"W Bogu Wielebny X. Filimon Suszczyński, Paroch Dryczyński",Fr…zyna(?) Suszczyńska z domu Radziminowiczówna(?),Suszczyński,,JMść Pan Daniel Suszczyński Popowicz Citowski(?),JMść Panna Jadwiga Suszczyńska
+155,1085: 26–26об,1759-09-13,1759,М,Ro[…](?),,Zacharia Skawysz,Prosia,Skawysz,Drycyna,Andrej Skawysz,Matrunnia(?) Skawyszycha
+156,1085: 26об,1759-11-27,1759,Д,Katerzyna,,Sawka Daraszow(?),Jewdokia Daraszycha,Daraszow(?)/Daraszko(?),Drycyna,Nikita Mazanik,Ahapa Mazaniczycha
+157,1085: 26об–27,1759-12-04,1759,М,Jan,,Astap Dzmitrow(?),Sawkinia(?),Dzmitrow(?),Drycyna,Iwan Łukianczyk,Prosia Łukianczykowa
+158,1085: 27,1759-12-27,1759,М,Stefan,,Michał(?) Mazanik,Zosia,Mazanik,Drycyna,Daniła Łabanok,Hanna Łabankowa
+159,1085: 27,1760-02-23,1760,Д,Jewdokija,,Andres(?),Tacianna,,Drycyna,Daniła(?)/Dawid(?) Łabanok,Anna Łabankowa
+160,1085: 27–27об,1760-06-07(?),1760,Д,Teosija(?),,Andrej(?),Daria Makaw[czycha](?),Makawiec(?),Drycyna,Daniła […],Nadzieja(?) Łabanicha(?)
+161,1085: 27об,1760-09-06(?),1760,М,Michał,,Daniła Łabanok,Ahafia,Łabanok,Drycyna,Iwan Bortniczok(?),Zienowia(?) Bortniczkowa(?)
+162,1085: 27об,1760-09-13,1760,Д,Hanna,,Hryszko(?) Bliźniuk,Hanna,Bliźniuk,Drycyna,Iwan Łabanok,Ahapa Łabankowa
+163,1085: 28,1760-10-10(?),1760,Д,Ustinia(?),,Kuźma Daniłczyk(?),Mara(?) Daniłczycha(?),Daniłczyk(?),Drycyna,Pawluk Dzmitrow(?),Maria […] z domu Daniłkowych(?)
+164,1085: 28,1760-10-20,1760,М,Sałauiej(?),,Iwan Łabanok,Mara(?) z domu Bankietówna(?),Łabanok,Drycyna,Siamion Jacułow(?),Chimienia(?) Małaniłowaja(?) z domu Łabankowych
+165,1085: 28–28об,1760-11-26,1760,Д,Kateryna(?),,[…] Mironczyk(?),Hanna,Mironczyk(?),,Filip Łabanok,Zianowia(?) […]nowska(?)
+166,1085: 28об,1760-12-19(?),1760,М,Sawastyjan,,Jakaw Zianowczyk(?),Paładzia,Zianowczyk(?),Drycyna,Prakop Łabanok,Maria Łabanicha z domu Bankietówna
+167,1085: 28об–29,1760-12-21(?),1760,Д,Ułana,,Chwiedar Bankiecik(?),Ch…(?),Bankiecik(?),Drycyna,Kandrat(?) Bankiecik(?),[…] z domu Krywcowych(?)
+168,1085: 29,1761-01-04,1761,Д,Małannia,,Janko(?) Kudok(?)/Rudok(?),Akapa,Kudok(?)/Rudok(?),Drycyna,Iwan Łabanok,Akapa Łabankowa
+169,1085: 29,1761-01-07,1761,Д,Małannia,,Łukian B…(?),,,Drycyna,Andrej Łohwinow(?),Aryna(?) Chalimonicha
+170,1085: 29–29об,1761-01-11,1761,М,Jarmoł,,Stepan Łabanok,Jewdokia,Łabanok,Drycyna,Ławren Niemahaj,Akapa Bortniczkowa
+171,1085: 29об,1761-01-24,1761,Д,Axinnia,,Miaćkuda(?),Chacina(?) Mazanikow(?),Mazanik(?),Drycyna,Iwan Waźnik,Akapa Waźniczycha
+172,1085: 29об–30,1761-03-13,1761,Д,Daria,,Stepan Matuzow(?),Maryna(?) z domu Łohwinowna,Matuzow(?),Drycyna,Demian Makawiec,Akapa Prymaka(?) Silczyna(?)
+173,1085: 30,1761-05-06,1761,М,Jakub,,JMść X. Felicjan(?) Suszczyński,Franciszka(?) z Radziminowiczów(?) Suszczyńska,Suszczyński,,[…] Kostka(?); JMść Daniel Suszczyński,Anna Suszczyńska Ojcowa(?) Citowska(?); Panna Marianna Suszczyńska
+174,1085: 30,1761-06-15,1761,М,Alisiej,,Anton Mat[…],Mara(?) Wiaraszczakowa(?),Mat[…],Drycyna,Demian Makawiec,Maryna z domu Wiaraszczakowna Krywcowa
+175,1085: 30об,1761-07-24,1761,М,Andrei,,Nikifor,Ahafija Łapienicowa(?),Łapienic(?),Drycyna,Ławon Minin Łabanok,Matruna z domu Łabankówna Niemahajcha
+176,1085: 30об,1761-07-24,1761,М,Roman,,Demian Łowczyk,Natalia Łowczykowa,Łowczyk,Drycyna,Wasil Łabanok,Hanna Łabanicha
+177,1085: 30об,1761-08-16,1761,М,Diomid,,Sawka Daraszow(?),[…],Daraszow(?),Drycyna,Siamion Mazanik,Nasciucha Kawalczukowa
+178,1085: 31,1761-08-20,1761,Д,Natalka(?),,Dziemian Jasiukow(?),Chadora(?),Jasiukow(?),Drycyna,Stefan Kawalczuk,Nastazja Kawalczukowa
+179,1085: 31,1761-09-20,1761,М,Karniej,,Astap Łabankow(?),Ju[…](?),Łabankow,Drycyna,Pawluk Bortniczak,Prosia Bortniczycha
+180,1085: 31–31об,1761-09-23,1761,М,Jan,,Astap Cimonczyk,Matanna(?) z domu Dzmitrawych Łabankówna Cimonczykowa,Cimonczyk,Drycyna,Piatro Dzmitrawych Łabanok,Paładzia Kul[i]życha(?) z domu Cimonczykówna
+181,1085: 31об,1761-09-23,1761,М,Jan,,Sita Makawiec,Aksiucha Makawczycha,Makawiec,Drycyna,Pawluk Bortniczak,Paraska Bortniczycha
+182,1085: 31об,1761-09-27,1761,Д,Jefrosinnia,,Demian Makawiec,Jewhenia Makawczycha,Makawiec,Drycyna,Hryszka Waźnik,Maria Waźniczycha
+183,1085: 31об,1761-09-28,1761,М,Jan,,Dawyd Hatmanow(?) Skawysz,Paraska Skawyszycha,Skawysz,Ostrów,Hryszka Skawysz,Jewdokia Skawyszycha
+184,1085: 32,1761-11-04,1761,М,Jonikij(?),,Amielian Pryszczepen[…](?),Nasciuka(?),Pryszczepen[…](?),Ostrów,Jarmoł Skawysz,Maria Pryjomczykowa(?)
+185,1085: 32,1761-11-28,1761,Д,Katerzyna,,Teodor Cimonczyk,Tatianna Cimonczykowa,Cimonczyk,,Daniła Łabanok,Hanna Łabankowa
+186,1085: 32,1761-12-26,1761,М,Jesof (Józef?),,Janka,Jeufrosinia Pryszczepczykowa,Pryszczepczyk,Ostrów,Karniej Dakucka(?),Nasciucha Pryszczepczykowa
+187,1085: 32об,1762-01-18,1762,М,Afanas,,Pawluk Bortniczak(?),Ahafija,Bortniczkow(?),Drycyna,Pan Michał Suszczyński,Pani Jadwiga z domu Suszczyńskich Suszycka(?)
+188,1085: 32об,1762-02-15,1762,М,Anisko,,Siamion Łowczyk,Hanna z domu Siekawna(?) Łowczykowa,Łowczyk,,Raman Waźnik,Fruzyna Suszczyńska Prezbiterowa Dryczyńska
+189,1085: 32об–33,1762-04-11(?),1762,Д,Teodora,,Andrei Patowski/Łatowski(?),Jewdokija,Patowski/Łatowski(?),Drycyna,Andr[ei] Mazanik,Maria Mazaniczycha
+190,1085: 33,1762-08-25,1762,Д,Natalia(?),,Hawryła Hutnik(?),Paraska,,Drycyna,Pawluk Chatłanin,Matruna pryjmiczka Chatłaninowa
+191,1085: 33,1762-09-13,1762,М,Kornilij,,Iwan Supronianka(?),Tatiana,Supronianka(?),Drycyna,Hryszka Stryhekałow(?),Daria Kucicha(?)
+192,1085: 33,1762-10-01,1762,М,Roman,,Ławren,Jewdo[kija] Niemahajowa,Niemahaj,,Raman Waźnik,Ma[r]ina(?) Waźnikówna
+193,1085: 33об,1762-11-06,1762,Д,Nastazja,,Dawyd,Paraska Skawyszowa,Skawysz,,Hryhory Skawysz,Mariana Suszczyńska
+194,1085: 33об,1762-11-26,1762,М,Matfiej,,Samuś,Ahafija Skawyszowa,Skawysz,Ostrów,Amielian Pryszczepczyk,Prosia Pryszczepczykowa pryjmiczka
+195,1085: 33об,1763-01-18,1763,Д,Tacianna,,Piotr Sta[…]szczkow(?),Domna,Sta[…]szczkow(?),Drycyna,Pawluk Stańczykow(?),Pałaja(?) Łohwinowa(?)
+196,1085: 33об,1763-01-17,1763,М,Anton,,Kondra[t](?) Huimow(?),Matruna,Huimow(?),Drycyna,Kir[…] Cimonczyk,Par[a]ska(?) Roszczynowa(?)
+197,1085: 34,1763-05-10(?),1763,М,Maciej,,JmP. Jan Ułasko/Hłasko(?),Pulcheria z Ratomskich(?),Ułaskow/Hłaskow(?),,JW. Jan Oskierko Strażnik; W. Grzegorz Jastrzemski(?),Anna Chlewińska(?) Podkomorzyna; Anna Sianożęcka(?)
+198,1085: 35(?),1764-01-05,1764,М,Hieronim,,JmP. Jan Ułasko/Hłasko(?),Pulcheria z Ratomskich(?),Ułaskow/Hłaskow(?),Dukora(?),JW. Józef Jastrzemski Starosta Łaborski(?); JmP. Szymon Baczkowski(?) Rot[mistrz] Oszmiański,Zofia Rajecka(?) Chorążyna; Teofila Krakowska(?)
+199,1085: 36,1764-01-08(?),1764(?),Д,Tatiana,,St[…]an(?) Batucha(?),Paraska,Batucha(?),Drycyna,Matfiej Kawaleczuk,Chwiesia(?) Batuszyna
+200,1085: 36,1764-01-25,1764(?),Д,Aksienia,,Anton,Matania(?) Kucinowa(?),Kucin(?),,Pawluk Prochorow,Pałahija Waźnikowa(?)
+201,1085: 36,,1764(?),Д,Akxinia,,Kondrat Parchom(?),Teodora,Parchom(?),Drycyna,Pawluk Staraszczyk(?),Nastazija Waźnikowa
+202,1085: 36,1764-02-04,1764(?),М,Siamion,,Ignacy(?) Mazanok(?),Chadora,Mazanok(?),Drycyna(?),Karniej Pyżenkiewicz(?),Marianna Suszczynka(?) Prezbiterówna(?)
+203,1085: 36,1764-02-04,1764(?),М,Anisko,,Siemion Łabanok,Ewdokija,Łabanok,Drycyna,Ławryn(?) Niemahaj,Ahapa Prochorowa
+204,1085: 36об,1763-10-06,1763,М,Maciej,,Atrosz Łabanok,Metania(?),Łabanok,Drycyna,Wasilk(?) Rudy,Zienowia Kazaczkowa
+205,1085: 36об,1763-10-06,1763,М,Kipryan,,Fiedor Waźnik,Jewdokija,Waźnik,Drycyna,Demian Waźnik,Chocimia(?) Mazanikowa
+206,1085: 36об,1763-10-06,1763,Д,Justyna,,Pawluk Mazanik,Alena,Mazanik,Drycyna,Miechied(?) Mazanik,Marya Mazanikowa
+207,1085: 36об,1763-10-06(?),1763,М,Thomasz,,Kirik Łabaty/Tabaty(?),Marya,Łabaty/Tabaty(?),Drycyna,Hryszka Bliźniuk,Jowna(?) Waźnikowa
+208,1085: 36об,1763-11-23,1763,Д,Zinowia,,Łukian Gierszonczyk(?),Prosia,Gierszonczyk(?),Drycyna,Andrei Łohwinow,Alesia(?) Miszkawa(?)
+209,1085: 37,1764-01-21,1764,Д,[…],,Anisko Rzentow(?),Matrona,Rzentow(?),Drycyna,Iwan Waźnik,Fruzyna Oycowa Suszczyńska Prezbiterowa Dryczyńska
+210,1085: 37,1764-02-08,1764,М,Teodor,,Iwan Niemahaj,Ulijana Waźnikówna,Niemahaj,Drycyna,Pawluk Chatłanin,Pałaedzia(?) Ch[…]dowa(?)
+211,1085: 37,1764-02-08(?),1764,Д,Ahafia,,Andrei Mazanik,Justyna,Mazanik,Drycyna,Chwiedar Mazanik,Ahafia Waźnikowa
+212,1085: 37,1764-06-01,1764,М,Jarmoła(?),,Zacharyja Babuk(?),Chadora,Babuk(?),,B. S.(?),Awdocia Waźnikowa
+213,1085: 37,1764-06-07(?),1764,Д,Chwedora(?),,Hawryła Skawysz(?),Paraska,Skawysz(?),,Trypelka(?) Skawysz,Mariana Pielaszka(?)
+214,1085: 37,1764-07-23,1764,М,Hawryła(?),,Sita(?) Niemahaj,Marya,Niemahaj,,Malesia(?) Niemahaj,Taciana Ihnatowa
+215,1085: 37об,1764-07-25(?),1764,Д,Maria,,Mina Hrałcow(?),Jowdokija,Hrałcow(?),,Raman Waźnik,Matruna Waźnikowa
+216,1085: 37об,1764-07-27(?),1764,Д,Prosia,,Wasil Cimonczyk,Taciana,Cimonczyk,,Iwan Waźnik,Ahapa Waźnikowa
+217,1085: 37об,1764-07-27(?),1764,М,Dziemian,,Andrei Mazanik,Prosia,Mazanik,,Pietrok Mazanik,Ahapa Waźnikowa
+218,1085: 37об,1764-07-29,1764,Д,Uścina,,Stafan Pryjomka(?),Ulijana,Pryjomka(?),,Pawluk Stańczyk(?),Nastazja Pryjomczycha
+219,1085: 37об,1764-07-30,1764,М,Amielian,,Iwan Łaban(?),Zinowia,Łaban(?),,Leon Łabanok,Hanna Łaba[n]kowa(?)
+220,1085: 37об,1764-07-30,1764,Д,Uścina,,Dziemian Mazanik,Jowka,Mazanik,,Hryszka Waźnik,Jo[a]nna(?) Sałkowa(?)
+221,1085: 37об,1764-08-04,1764,Д,Maryna,,Anton Mazanik,Maryna(?),Mazanik,,Iwan Makawiec,Chima Mazanikowa
+222,1085: 37об–38,1764-08-08,1764,М,Afanasij(?),,Wasil […],Matruna,,,Wasil Niemahaj,Natala(?) Makarowa(?)
+223,1085: 38,1764-08-08,1764,Д,Chryscina,,Amielian Pryszczep(?),Nast[…](?),Pryszczep(?),,Jarmoł Skawysz,Marya Pryjomkowa(?)
+224,1085: 38,1764-08-26,1764,М,Antoni,,Stefan Łohwin,Maryna,Łohwin,,Dziemian Makowiec(?),Taciana Łohwinowa
+225,1085: 38,1764-09-29,1764,М,Jan,,Hryszka Mazanik,Jowka,Mazanik,,Harasim Kołomiak(?),Tulijera(?) Stawczukowa(?)
+226,1085: 38,1764-10-31(?),1764,Д,Pełahija,,Jan Bonkiest(?),Tulijera(?),Bonkiest(?),,Pawluk Chatenin,Chryscina Niemahajowa
+227,1085: 38,1764-11-11,1764,М,Niczyfor,,Hryszka Waźnik,Uścina,Waźnik,,Hawryła(?) Waźnik,Nastazija Waźnikowa
+228,1085: 38,1764-12-05(?),1764,Д,Basia(?),,Pietr Łabanok,Chima,Łabanok,,Prakop(?) Łabanok,Katerzyna(?) Łabankowa
+229,1085: 38,1764-12-10(?),1764,Д,Matryna(?),,Hryszka Pryjomka(?),Ulana,Pryjomka(?),Ostrów,Hryszka Skawysz,Ulana Skawyszówna
+230,1085: 38,1764-12-13(?),1764,М,Philimon,,Leon Pryjomka(?),Marya,Pryjomka(?),Ostrów,Hryszka Skawysz,Ulana Skawyszówna
+231,1085: 38об,1765-03-11,1765,М(?),Jowchim(?),,Wasyl Niemahaj,Matruna,Niemahaj,,Iwan Łabanok,Hanna Łabankowa(?)
+232,1085: 38об,1765-05-22,1765,Д,Uliana,,Prakop Kryjscow(?),Ahapa,Kryjscow(?),,Huzyt(?) Miśko(?),Ahapa(?) Kryicowa(?)
+233,1085: 38об,1765-09-30,1765,М,Kiryk,,Ławren Niemahaj,Awdziucha(?),Niemahaj,,Josip Mandzielow(?),Matruna Waźnikowa
+234,1085: 38об,1765-09-30,1765,Д,Chryścina,,Łuk[…](?) Zinowczyk,Patucha(?),Zinowczyk,,Stefan Łabanok,Hanna Łyżnowa(?)
+235,1085: 38об–39,1765-10-03,1765,Д,Nastazya(?),,Andrzej Supron[…](?),Awdziucha,Supron[…](?),,Dziemian(?) […]aławiec(?),Nasciucha Pryimczykowa(?)
+236,1085: 39,1765-11-18,1765,Д(?),Teodora,,Stefan Batuszyn,Paraska,Batuszyn,,Maciwiey Kawaturek(?),Chwiesia(?) Amielianycha
+237,1085: 39,1765-11-18,1765,М,Raman,,Prochor Rułok(?),Hanna,Rułok(?),,Iwan Utusewicz(?),Awdziucha Strelcowa
+238,1085: 39,1766-01-15(?),1766,М(?),Janko(?),,Pawłuk(?) Daraszow(?),Olena(?),Daraszow(?),,Michaił(?) Mazanik(?),Marysia Mazanikowa(?)
+239,1085: 39,1766-01-20(?),1766,М,Achrem,,Chwiedor Łabanok,Matruna,Łabanok,,Iwan Łabanok,Chwiedzia(?) Chwiedorowa
+240,1085: 39,1766-05-06,1766,Д(?),Natucha(?),,Iwan(?) Kawalczuk(?),Wiera,Kawalczuk(?),,Prokop Kryiwców(?),Sowka(?) Kotkowa(?)
+241,1085: 39,1766-08-25(?),1766,М,Andrzej,,Andrzej Łowczyk,Maryia,Łowczykow,,Siemion […]ocyn(?),Aryna Mikałajowa(?)
+242,1085: 39–39об,1766-08-25(?),1766,Д,Natalia,,Łukian Gierszkowczyk(?),Zoja(?),Gierszkowczyk(?),,Ilia Mikulinczyk(?),Maryana Szydłowska
+243,1085: 39об,1766-08-29,1766,Д,Natalia,,Karniej Zieleniewski(?),Akona(?),Zieleniewski(?),,Iwan Pryjomczyk,Uścinia Mazanikowa
+244,1085: 39об,1766-09-08(?),1766,Д,Hanna,,Siemion Iwanow(?),Nasciucha,Iwanow(?),,Raman Waźnik,Matruna Waźnikowa
+245,1085: 39об,1766-09-24,1766,М,Kondrat,,Zachary Babuk,Chadora,Babuk,,Michał(?) Pryszczepczyk,Ahafia Łabankowa
+246,1085: 39об,1766-09-24,1766,Д,Zofia,,Andrzej Mazanik,Nasciucha,Mazanik,,Piotr Mazanik,Ahafia Waźnikowa
+247,1085: 39об,1766-09-29,1766,Д,Prosia,,Prokop(?) Chocin,Ahafia,Chocin,,Aron Kazielka(?),Ahafia Chocina
+248,1085: 39об,1766-[…]-10,1766,М,Jakow,,Jewmin(?),Hanna,Mazanik,,Roman Waźnik,Taciana Cimonczykowa(?)
+249,1085: 39об,1766-11-16(?),1766,М,Kuzma(?),,Ahan(?) Skobczykow(?),Matania(?),Skobczykow(?),,Ihnat Sokotow(?),Krasziucha(?) Chalechowa(?)
+250,1085: 40,1766-11-[…],1766,М,Jakow,,Dziemian Hryszankow(?),Aksiucha(?),Hryszankow(?),Ostrów,Amielian Pryszczepczyk,Maryia Pryjomczykowa
+251,1085: 40,1766-12-03,1766,Д,Ho[…](?),,Niczypor Bataszyn,Oziucha(?),Bataszyn,,Afanasy(?) Skowińskow(?),Łukieria(?) Barbietowa(?)
+252,1085: 40,1766(?)-12-06,1766(?),Д,Matario(?),,Iwan Kona[…](?),Natalia,Małkowcow(?),,Konstanty Szydłowski,Helena Szydłowska
+253,1085: 40,1767-01-06,1767,М,Jan,,Roman Waźnik,Aryna,Waźnik,Drycyna,Hryszka Daniłczyk(?),Matrunia Łapienicowa(?)
+254,1085: 40,1767-01-08(?),1767,М,Afanas,,Łatwosz(?) Parchimczyk(?),Kateryna,Parchimczykow(?),,Iwan Łabanok,Maryia(?) Sawina
+255,1085: 40,1767-01-27,1767,М,Jan,,Anisko(?) Mazanik,Prosia,Mazanik,,Josip Mazanik,Hanna Bliźniukowa
+256,1085: 40,1767-01-27,1767,М,Hryhory,,Jan Pryszczepczyk,Prosia,Pryszczepczyk,,Jermoła(?) Skawysz(?),Łosia(?) Pryjomkowa(?)
+257,1085: 40об,1767-01-27,1767,Д,Aksinia,,Chwiedor Waźnik,Awdziucha,Waźnik,,Raman Waźnik,Taciana Cymonczykowa
+258,1085: 40об,1767-01-27,1767,Д,Domna,,Chwiedor Waźnik,Awdziucha,Waźnik,,Iwan Waźnik,Awdziucha Waźnikowa
+259,1085: 40об,1767-02-03,1767,Д,Aksinia,,Andrzej Mazanik,Uścinia,Mazanik,,Chwiedor Mazanik,Ahapa Waźnikowa
+260,1085: 40об,1767-02-04,1767,Д,Ahafia,,Siemion Łowczyk,Hanna,Łowczyk,,Iwan Waźnik,Matruna Waźnikowa
+261,1085: 40об,1767-02-21,1767,М,Maciwiej,,Iwan Repietunik(?),Zosia,Repietunik(?),,Chwiedor Szuyka,Ahapa Łabankowa
+262,1085: 40об,1767-02-21,1767,Д,Ahafia,,Stepan Mazanik,Jowta(?),Mazanik,,Atrachim Łabanok,Hanna Łabankowa
+263,1085: 40об,1767-05-21,1767,М,Konstanty,,Andrzej Skawysz,Nasciucha,Skawysz,,Ilia Mykulin,Ahapa Chocinowa
+264,1085: 41,1767-05-22,1767,Д,Alesia,,Pawłuk Utasowicz,Ahafia,Utasowicz,,Aleś Kisielik,Zinowia Cimonczykowa
+265,1085: 41,1767-05-29,1767,Д,Prosia,,Kiryk Jabalin(?),Maryia,Jabalin(?),,Hryszka Bliźniuk,Chryścina Mazanikowa
+266,1085: 41,1767-05-30,1767,Д,Taciana,,Michied(?) Mazanik,Hacinia(?),Mazanik,,Dziemian Mohowiec,Nasciucha Utasowiczowa
+267,1085: 41,1767-06-15,1767,М,Heronim,,Zmitro Kucyn(?),Matruna,Kucyn(?),,Iłła Mikulin,Maryia Kucynowa
+268,1085: 41,1767-06-17(?),1767,Д,Kulina,,Samuś Chorąży(?),Ahafia,Chorąży(?),,Stepan Mazanik,Ulana Kisielikowa
+269,1085: 41,1767-07-19,1767,Д,Hrypina,,Wasil Łabanok,Matruna,Łabanok,,Ławren Niemahaj,Natalia(?) Utasowicz
+270,1085: 41,1767-07-26,1767,М,Dawyd,,Aleś Strelcow,Prosia,Strelcow,,Jewchim Mazanik,Krysia(?) Szuykowa
+271,1085: 41об,1767-07-[…],1767,М,Kyryła,,Stepan Dub[…](?),Matania(?),Dub[…](?),,Chwiedor Mahowiec,Zinowia Łabankowa
+272,1085: 41об,1767-08-03,1767,М,Sawa(?),,Niczypor Łapienic(?),Ahafia,Łapienic(?),,Liewon Łabanok,Matruna Niemahajowa
+273,1085: 41об,1767-08-06,1767,Д,Hanna,,Hryszka Pryjomkow(?),Chima(?),Pryjomkow(?),Ostrów,Hryszka Skawysz,Uliana Skawyszowa
+274,1085: 41об,1767-08-18,1767,Д,Natalia,,Sawka Pawłow(?),Paraska,Pawłow(?),,Dziemian Mahowiec,Hanna Łowczykowa
+275,1085: 41об,1767-09-08,1767,М,Jakim,,Zachar Chocin,Hanna,Chocin,,Jewchim Mazanik,Jewdokia Batuszyna
+276,1085: 42,1768-03-03,1768,М,Wasil,,Amielian Strumkow(?),Chwiesia,Strumkow(?),,Zacharia Skawysz,Jewdokia Batuszyna
+277,1085: 42,1768-03-05,1768,Д,Jewdokia,,Syła Niemahaj,Hanna,Niemahaj,,Maksim Niemahaj,Taciana Mazanikowa
+278,1085: 42,1768-03-16,1768,Д,Daryia,,Uścin Cimonczyk,Kacieryna,Cimonczyk,,Iwan Utasewicz,Paraska Utasewiczowa
+279,1085: 42,1768-05-21,1768,М,Konstanty,,Aleś Kisielik,Ulana(?),Kisielik,,Jewchim Mazanik,Helena Szydłowska
+280,1085: 42,1768-06-13,1768,Д,Kulina,,Stepan Daraszow,Maryia,Daraszow,,Andrey Mazanik,Jowcha(?) Sokotowa
+281,1085: 42об,1768-06-16,1768,М,Jewsiej,,Stepan Łabanok,Paładzia,Łabanok,,Hryszka Kalenik,Kacierina Łabankowa
+282,1085: 42об,1768-07-22,1768,Д,Maryia,,Zachar Skawysz,Prosia,Skawysz,,Andrey Skawysz,Nasciucha Kaw[…]łzowa(?)
+283,1085: 42об,1768-07-22,1768,Д,Chryścina,,Jasko Barbiet(?),Łukieria,Barbiet(?),,Pawłuk Chatkanin(?),Chryścina Chatkaninowa(?)
+284,1085: 42об,1768-08-01,1768,Д,Paraska,,Dziemian Mahowiec,Jowcha(?),Mahowiec,,Hryszka Waźnik,Taciana Sokotowa
+285,1085: 42об,1768-08-01,1768,Д,Anna,,Anton Wieraszczak(?),Maryia,Wieraszczak(?),,Dziemian Mahowiec,Taciana Wieraszczakowa(?)
+286,1085: 42об–43,1768-08-08,1768,Д,Maryia,,Iwan Koszczyn(?),Taciana,Koszczyn(?),,Aleś Kisielik,Chadora(?) Sienkowa(?)
+287,1085: 43,1768-08-10,1768,М,Amielian,,Maysiej Jachkow(?),Ahafia,Jachkow(?),,Karniey Zieleniewski,Maryia Zieleniewska
+288,1085: 43,1768-08-13,1768,Д,Maryia,,Paweł Chorąży(?),Ulana,Chorąży(?),,Andrey Wieraszczak,Pałahia Rożkowa(?)
+289,1085: 43,1768-08-15,1768,Д,Natalia,,Wasil Cymonczyk,Taciana,Cymonczyk,,Atrachim Łabanok,Ahafia Waźnikowa
+290,1085: 43,1768-08-26,1768,Д,Natalia,,Iwan(?) Sienkow(?),Maryia,Sienkow(?),,Kandrat Kruhow/Krukow(?),Hanna Łowczykowa
+291,1085: 43,1768-09-03,1768,М,Maysiej,,Stepan Łabanok,Jewdokia,Łabanok,,Ławren Niemahaj,Ahafia Utasewicha
+292,1085: 43–43об,1768-09-17,1768,Д,Wiera,,Dziemian Łowczyk,Taciana,Łowczyk,,[…]uk Utasewicz,Hacimia(?) Mazanikowa
+293,1085: 43об,1768-09-16(?),1768,М,Jan,,Zachary Babuk,Chadora,Babuk,Drycyna,Danila Łabanok,Ahafia Łabankowa
+294,1085: 43об,1768-09-24,1768,М,Jan,,Piotr Mazanik,Matruna,Mazanik,,Konstanty Szydłowski,Chadosia Ziglowa(?)
+295,1085: 43об,1768-10-06,1768,М,Mama(?),,Chwiedor Hłowka(?),Kateryna,Hłowka(?),,Dziemian Mahowiec,Chryścina Łabankowa
+296,1085: 43об,1768-10-11,1768,Д,Pałahia,,Hryszka Kalenik(?),Hanna,Kalenik(?),Drycyna,Liewon Łabanok,Paraska Łabankowa
+297,1085: 43об–44,1768-10-13,1768,Д,Paładzia,,S[…](?) Samusiow(?),Nasciucha,Samusiow(?),,Aleś Kisielik,Jowcha(?) Mazanikowa
+298,1085: 44,1768-10-18,1768,Д,Paraska,,Ławren Chocin,Awdziucha,Chocin,Drycyna,Zacharia Chocin,Zienowia Bystrowa
+299,1085: 44,1768-10-30,1768,М,Zinow(?),,Maciwiej Mazanik,Chadora,Mazanik,Drycyna,Karniey Zieleniewski,Uliana Pryjomkowa
+300,1085: 44,1768-11-07,1768,М,Paweł,,Jan Pryszczep(?),Prosia,Pryszczep(?),Ostrów,Samuś Skawysz,Chadora Pryjomkowa
+301,1085: 44,1768-11-16,1768,Д,Kateryna,,Jermoła Skawysz,Ahafia,Skawysz,Ostrów,Hryszka Skawysz,Ahafia Skawyszowa
+302,1085: 44об,1769-01-30,1769,М,Hryhory,,Atrofiej(?) Cymonczyk(?),Paraska,Cymonczyk(?),,Jewchim Mazanik,Zienowia Cymonczykowa(?)
+303,1085: 44об,1769-04-03,1769,М,Mikita(?),,Kurnic(?) Ziekiemiewski(?),Akafia(?),Ziekiemiewski(?),,Paweł Nałowicz(?),Akafia(?) Mazanikowa
+304,1085: 44об,1769-05-23,1769,М,Michał,,Iwan(?) Strelec,Nastasia(?),Strelec,,JMść Pan Jan Kiernożycki,Natalia K[…]cka(?)
+305,1085: 44об,1769-06-30,1769,Д,Hrypina (Agrypina?),,Hawryła Stryhul(?),Ewdokia(?),Stryhul(?),,Jewchim Mazanik,Darya Strelcowa
+306,1085: 45,1769-06-11,1769,Д,Jewchimija(?),,Andrzej Wieraszczak(?),Marya,Wieraszczak(?),,Dziemian Małowicz(?),Zienowia Kazaczkowa
+307,1085: 45,1769-07-30,1769,Д,Paraska,,Szczepan Pryjomko(?),Uliana,Pryjomko(?),Drycyna,Iwan Sienka(?),Nastecka(?) Byłowa(?)
+308,1085: 45,1769-08-01,1769,М,Stefan,,Pietr Gierszonczyk(?),Domna(?),Gierszonczyk(?),Drycyna,Ilia(?) Mikulin,Chrystyna Łabankowa
+309,1085: 45,1769-08-02,1769,М,Stefan,,Anisko(?) Wasylkow(?),Prosia,Wasylkow(?),,Kuźma Mazanik,Zienowia Kazaczkowa
+310,1085: 45,1769-08-19,1769,М,Andrzej,,Atrofiej(?) Łabanok,Natalia(?),Łabanok,,Hryszka Mazanik(?),Zienowia Kazaczkowa
+311,1085: 45об,1769-09-20,1769,Д,Zo[fia](?),,Maciej(?) Kawalczuk(?),Marya,Kawalczuk(?),Drycyna,Dawyd Kawalczuk(?),Agapa Łapienicowa
+312,1085: 45об,1769-10-04,1769,М,Anisko(?),,Szczepan Wieraszczak(?),Zienowia,Wieraszczak(?),,Siemion Łabanok,Chadora(?) Łabankowa
+313,1085: 45об,1769-10-04,1769,Д,Ahafija(?),,Dziemian Hryszanow(?),Akulina(?),Hryszanow(?),,Amielian Pryszczepa(?),Marya Pryjomkowa
+314,1085: 45об,1769-10-20,1769,М,Artemij,,Malicy(?) Skawysz,Pałahija,Skawysz,Drycyna,Łukian Gierszonczyk,Jewdokia Mikulina
+315,1085: 46,1769-12-19,1769,Д,Łukieria(?),,Leon Łabanok,Hanna,Łabanok,,Arciom Cymonczyk,Hannia Kucynowa(?)
+316,1085: 46,1769-12-20,1769,М,Ihnat,,Roman Waźnik,Aryna,Waźnik,Drycyna,Hryszka Stryhałow(?),Awdocia Cymonczykowa
+317,1085: 46,1769-12-24,1769,Д,Jewhienija(?),,Jewchim(?) Pryjomko(?),Awdocia,Pryjomko(?),Ostrów(?),"Jewchim Iwanow(?), sołdat rosyjski(?)",Hafia(?) Ma[…]ryszowa(?)
+318,1085: 46,1770-01-13,1770,М,Jeremija,,Iwaś(?) Wanaszow(?),Paraska,Wanaszow(?),,Leon Łabanok,Paraska Łabankowa
+319,1085: 46об,1770-01-28,1770,М,Jefrem,,Niecypor […]liow(?),Naty[…] (Natalia?),[…]liow(?),Drycyna,Aniska Ło[…](?),Zofia Mazanikowa
+320,1085: 46об,1770-02-20(?),1770,Д,Jewdokia,,Andrzej Krywcow,Uliana,Krywcow,Drycyna,Iwan Krywcow,Zienowia Kozaczkowa
+321,1085: 46об,1770-02-20(?),1770,Д,Jewdokia,,Kaził(?) Starczyk(?),Pałahija,Starczyk(?),Drycyna,Aleś Wisielik (Kisielik?),Jowchania(?) Mazanikowa
+322,1085: 46об,1770-03-15,1770,М,Benedykt,,Iwan Secinkow(?),Marjana,Secinkow(?),,Pietr(?) Murzyński(?),Hana Seczelyna(?)
+323,1085: 46об,1770-03-26,1770,М,Sawa,,Mechied(?) Mazanik,Chyma(?),Mazanik,Drycyna,Dziemian Małewicz,Al[…]cha(?) Małowcowa(?)
+324,1085: 47,1770-0[3/5](?)-[…],1770,М,Jakow,,Apanas Kaminy(?),A[…]sia(?),Kaminy(?),Drycyna,Siemion Krywcow,Nastaśka(?) Łok[…]inowa(?)
+325,1085: 47,1770-05-02(?),1770,М,Afstanaj(?),,Pietr,Chodora,[…],Ostrów,Hawryła Skawyszow,Ahafia(?) Skawyszowa
+326,1085: 47,1770-06-18,1770,М,Leon,,Iwan Jewtusewicz(?),Natalia,Jewtusewicz(?),Drycyna,Roman Mazanik,Tacjana Mazanikowa
+327,1085: 47,1770-06-18,1770,М,Leontij,,Hryszka Sienkow(?),Chodosia(?),Sienkow(?),Drycyna,Roman Waźnik,Ahafia Komlikowa(?)
+328,1085: 47,1770-07-08(?),1770,М,Prokop,,Ławren[…] Łabanok(?),Tacjana,Łabanok(?),Drycyna,Mikita Łabanok,Tacjana Mazanikowa
+329,1085: 47об,1770-07-11,1770,М,Pankratij,,Aleś Kisielik,Uliana,Kisielik,,Jewchim Mazanik,Zienowia Koszczinina(?)
+330,1085: 47об,1770-08-08,1770,М,Amielian,,Mina Strelec,Chadosia,Strelec,Drycyna,Jewchim Mazanik,Ahafia Kadych(?)
+331,1085: 47об,1770-09-20,1770,М,Kondrat,,Szczepan Skawysz,Awdocia,Skawysz,Ostrów,Mikita Skawysz,Marya Pryjomkowa
+332,1085: 47об,1770-09-27(?),1770,М,Charyton,,Hryszka Kohenka(?),Hanna,Kohenka(?),,Leon Łab[anok],Paraska Łabankowa
+333,1085: 48,1770-10-02,1770,М,Kiprian(?),,Jakow Stryhal(?),Zienowia,Stryhal(?),Drycyna,Atrochim Łabanok,Katerzyna Łabankowa
+334,1085: 48,1770-10-09(?),1770,М,Jakow,,Mikołaj Łowczyk,Uliana,Łowczyk,Drycyna,Leon Łabanok,Matruna Łabankowa
+335,1085: 48,1770-10-14,1770,Д,Pałahija,,Prokop Łabanok,Ahafia,Łabanok,Drycyna,Andrzej Mazanik,Aryna Waźnikowa
+336,1085: 48,1770-10-14,1770,Д,Paraskowia,,Szczepan Zastawski(?),Kaciucha(?),Zastawski(?),Drycyna,Andrzej Wieraszczak,Katerzyna Łabankowa
+337,1085: 48,1770-10-14,1770,М,Nazary,,Parchim(?) Gierszonczyk,Hrypina,Gierszonczyk,Drycyna,Siemion Krywców,[…]
+338,1085: 48об,1770-10-25,1770,Д,Paraskowia,,Dawyd Skawysz,Paraskowia,Skawysz,Ostrów,Taras Mazanik,Paraska Mazanikowa
+339,1085: 48об,1770-10-30,1770,М,Marcin(?),,"W. X. Konstanty Trydydeski(?), prezbiter dryczyński",Maryanna Tupczyńska(?),Trydydeski(?),,"JMść Pan Jan Klimborowicz(?), dworzanin dworu JW. JMci Pana Vice-Instygatora W. X. Lit.",JMść Panna Theresa Kiernożycka
+340,1085: 48об,1770-11-08,1770,Д,Zienowia,,Szczepan Daraszow(?),Marya,Daraszow(?),,Iwan Waźnik,Hanna […]bierzycha(?)
+341,1085: 49,1770-11-09,1770,М,Ignacy,,W. JP. Felicjan Tur[…]owicz(?),Antonina z […]ońskich(?),Tur[…]owicz(?),,"JMść Pan Jan Klimborowicz(?), dworzanin dworu JW. Instygatora W. X. Lit.; JMść Pan Andryan W[…]ski(?), towarzysz woysk polnych(?)","JMść Panna Teresa Kiernożycka; JP. Panna […]ewska(?), porucznikówna(?)"
+342,1085: 49,1770-11-16,1770,М,Matwiej(?),,Pietr Łupatko(?),Jewcha(?),Łupatko(?),Jachowka(?),Josyp Charumielcow(?),Paraska(?) […]
+343,1085: 49,1770-11-[…],1770,М,Jakow,,Amielian Hramkow(?),Marysia(?),Hramkow(?),Drycyna,Zacharia Skawysz,Jewdokija Bałuszyna(?)
+344,1085: 49об(?),1770-11-20,1770,Д,Kateryna,,Mojsiej(?) Jacukow(?),Ahafia,Jacukow(?),Drycyna,Kazimierz(?) Zieleniewski(?),Maria Zieleniewska
+345,1085: 49об(?),1770-12-19,1770,Д,Łukierya,,,,,Drycyna,Brałosz(?) Łabunok,Nascinka(?) Kowalonkowa(?)
+346,1085: 49об(?),1771-01-09,1771,Д,Dominika(?),,Michał Straków(?),Daria(?),Straków(?),Z[…](?),Stepan Sienkow(?),Chadosia Sienkowa
+347,1085: 50,1771-[…]-18,1771,М,Al[…],,Stepan(?) Łabankow,Pelahija,Łabankow,Drycyna,Hryszka(?) Kalenik(?),Katerzyna Łabankowa
+348,1085: 50,1771-03-22,1771,М,Jakow,,Apanas Komlik,Hana,Komlik,Drycyna,Roman Waźnikow,Ahafia Rudych(?)
+349,1085: 50,1771-03-29,1771,Д,Matrona,,Andrej Mazonik,Nascinka(?),Mazonik,Drycyna,Atrachim(?) Łabanok,Paraska Kanapowa(?)
+350,1085: 50,1771-03-30(?),1771,М,Jan,,Siemien(?) Rudych(?),Pelahija,Rudych(?),Drycyna,Janka Strakow,Zienowija Kozaczkowa
+351,1085: 50об,1771-05-29,1771,Д,Elena,,Samuś Skawysz,Ulana,Skawysz,Ostrów,Hryszko Skawysz,Katerzyna Guzowa(?)
+352,1085: 50об,1771-05-30,1771,М,Saka(?),,Iwan Waźnik,Ahafia,Waźnik,Drycyna,Roman Waźnik,Darya Strakowna
+353,1085: 50об,1771-06-13,1771,Д,Akwilina,,Ahapon Niemahaj,Aryna,Niemahaj,Drycyna,Jewchim Ma[za]nik(?),Kacieryna Niemahajowa
+354,1085: 50об–51,1771-06-23,1771,М,[…]sewij(?),,[Da]wyd(?) Guz(?),Zos[ia](?),Guz(?),Drycyna,Sypor/Sydor(?) Łabanok,Chrystyna(?) Mazanikowa
+355,1085: 51,1771-06-24,1771,Д,Hrypina,,Paweł Doraszow(?),Alona,Doraszow(?),Drycyna,Stepan Doraszow(?),Marya Zieleniewska
+356,1085: 51,1771-06-25,1771,Д,Jehrypina(?),,Iwan Androsow(?),Aksinia(?),Androsow(?),Słoboda Dubowa(?),Aleksiej Bożkow(?),Jewdokia Mazanikowa
+357,1085: 51,1771-07-01,1771,М,Piotr,,Paweł Jewtasow(?),Ahafija(?),Jewtasow(?),,Aleś Kisielik(?),[A]kulina Maskalonkowa(?)
+
+## Браки
+№,Лист,Дата,Год,Жених,Отец жениха,Жених: М/В,Невеста,Отец невесты,Невеста: Д/В,Жених откуда,Невеста откуда,Свидетели
+1,1086: 1,1753-10-03,1753,Sawka Łuksianczyk(?),,,Paraska Sienczukowna(?),,,,,Prochor […]; Jakow Makawiec(?)
+2,1086: 1,1753-10-25,1753,Anisko Bankiecik/Bandzielik(?),,,Matruna Łowczukowna,,Д,,,Jakaw Bankiecik(?); Anisko Giarszronczyk(?)
+3,1086: 1–1об,1753-11-10(?),1753,Afanazy(?) Ch[…],,,Alena(?) Kawalowna(?),Miśko(?) Kawal(?),,,,Miska Kiereiow(?); Jan Kiereiow(?)
+4,1086: 1об,1753-11-01(?),1753,Jan Łabanok,,,Gunna(?) Bandzietowna(?),,Д,,,Sawastiej(?) Łabanok; Andrzey Waraszczak(?)
+5,1086: 1об,1753-11-13,1753,Hryhory Waźnik,,,Natalla(?) Kanaszowna,,Д,,,Kuźma Waźnik; Taras Kanaszow; Jurey Kanaszow
+6,1086: 1об,1754-01-06(?),1754,Jan Niemahaj,,,Ullana Waźnikowna,,Д,,,Prakop […]; Sa[…] Waźnik(?); Wasil Niemahaj
+7,1086: 2,1754-01-16,1754,Demian Makawiec,,,Jewhinia(?) Hawryszowna(?),,Д,,,[…] Kawłuk(?); Syska(?) Chandziel(?); Jakaw Makawiec
+8,1086: 2,1754-01-25(?),1754,Wasil Waźnik(?),,,Nastazya Łabanowna,,Д,Drycyna,Drycyna,Teodar Łabanok; Naum Mazanik; Amiellan(?) Siamięczyk(?)
+9,1086: 2,1754-01-23,1754,Teodor Łabanok,,,Matruna Niemahajowna,,Д,Drycyna,,Maxim Łabanok; Wasil [Niema]haj(?); Teodar(?) Bluźniuk
+10,1086: 2об,1754-02-10,1754,Apanas Kiesielewicz,,,Malannia Pryjomczyna(?),,Д,Korowajewo,Drycyna,Usein/Ustin(?) Cymonczyk(?); Andrzey Pryjomka
+11,1086: 2об,1754-07-31(?),1754,Hryhory Waraszczak(?),,,Daciucha(?) Kieteszyna(?),,Д,Drycyna,Drycyna,Siamion Waraszczak; Andrey Waraszczak; Prakop Jarmotczyk(?)
+12,1086: 2об–3,1754-10-[…],1754,Semion Łowczyk,,,Anna Dzikowna(?),,Д,,Drycyna,Teodar Łowczyk; Illa Łowczyk; Jan Sięka(?)
+13,1086: 3,1754-10-23(?),1754,Pawtiuch(?) Chanin(?),,,Jewkienia(?) Bluźniukowna,,Д,Drycyna,Drycyna,Hawryła Chałanin(?); Klim Chocyn
+14,1086: 3–3об,1754-10-23,1754,Mac[…] Chocyn,,,Axinnia Pryjomczyna,,Д,Drycyna,Drycyna,Prakop Chocyn; Hryhory Skawysz(?); Hryhory Chocyn
+15,1086: 3об,1754-10-23,1754,Klim Cimonczyk(?),,,Hanna Chocanowna(?),,Д,,Drycyna,Teodor Cimonczyk; Wasil Cimonczyk; Klim Chocyn
+16,1086: 3об–4,1754-11-06,1754,Jakim(?) Czartek(?),,,Ania(?) Zienowczykowna,,Д,Żorawki,Drycyna,Jakim(?) Alecawicz/Alexowicz(?); Jaśka Niemahaj; Jasiuk(?) Zienowczyk
+17,1086: 4,1755-01-15,1755,Ahiej(?) Makawiec,,,Krystyna Mazanikowna,,Д,,,Jakaw Makawiec; Naum Mazanik
+18,1086: 4,1755-01-21,1755,Sidor Abakunczyk,,,Paraska Kisła(?),,Д,"Słoboda Yhnatowska, parafia Nowosielska",Drycyna,Miachied(?) Abakunczyk; Siamion Sięka(?); Jakaw Makawiec
+19,1086: 4об,1755-02-07,1755,Semion Ławszuk/Ławrzuk(?),,,Tatianna Waraszczakowna,,Д,"Yhnatowka, parafia Nowosielska",Drycyna,Michałka(?) Ławszuk(?); Maxim Waraszczak; Siamion Waraszczak
+20,1086: 4об–5,1755-02-26,1755,Anton Mazanik,,,Maria(?) Skawyszowna(?),,Д,"Dubawo(?), parafia Nowosielska",Drycyna,Wasil Mazanik; Stefan Żorawin(?); Iwan Waraszczak
+21,1086: 5,1755-02-26,1755,Zian(?) Pisrawych/Pisarewicz(?),,,Hanna Kanaszowna,,Д,,Drycyna,Taras Kanasz; Piotr […]; Usein/Ustin(?) Cimonczyk
+22,1086: 5–5об,1755-06-01(?),1755,Astap Cimonczyk,,,[Ta]tianna/Matanna(?) Łabankowa,,Д,,,Siamion Cimonczyk; Astap Łabanok; Illia Łowczyk
+23,1086: 5об,1755-09-26,1755,Jakow Waźnik,,,Zianowia(?) Kazaczkowna,,Д,,,Jaśka Waźnik; Kandrat Kazaczok; Wasil Waźnik
+24,1086: 5об,1755-10-08,1755,Jauchim Mazanik,,,Ahafija Chocanowna,,Д,,,Michał Mazanik; Hryhory Chocyn; Anton Łapienica(?)
+25,1086: 6,1755-10-08,1755,Atraszko(?) Zinnik(?),,,Ullana Łabanowna,,Д,"Żorawki, parafia Dukorska",Drycyna,Jauchim Zinnik(?); Sawastiej Łabanok; Maciwiey Mazanik
+26,1086: 6,1755-10-15,1755,Andrej Chocyn,,,Ahafija Pryjomczyna,,Д,Drycyna,Ostrów (słoboda),Stefan Chocyn; Aniska Mikulin; Sak Pryjomka
+27,1086: 6–6об,1755-11-05,1755,Nikifor Łabankow,,,Natalla Bankietówna(?)/Iwankietówna(?),,,Drycyna,Drycyna,Pasiuk(?) Łabanok; Stefan Łabanok; Jakaw Ban[…]iecik(?)
+28,1086: 6об,1756-01-14,1756,Jesip(?) Jarmak(?),,,Irena z domu Łowczukówna,,В,Korowajewo,Drycyna,Iwan Szwiedaw(?) (Korowajewo); Teodor Łowczyk (Drycyna)
+29,1086: 6об–7,1756-01-21,1756,Anisko(?) Ananicz,,,Ahafia Bliźniukówna(?),,Д,Żorawki,Drycyna,Łukian Ananicz (Żorawki); Wasil Niemahay (Drycyna)
+30,1086: 7–7об,1756-05-06,1756,Ihnat Ma[…]k(?),,,Ma[…] Radzkówna,,Д,,Drycyna(?),Maciej(?) Mazanik; Pawluk Radzkaw(?); Leon Kawalczuk(?) — wszyscy ze wsi Dryczyna
+31,1086: 8,1756-09-13,1756,Alaxiej Brazkaw(?),,,Mara(?) Anickówna(?),,Д,Błonnia(?),Drycyna,Jakim Kruczok(?); Majsiey Kruczek
+32,1086: 8,1757-01-19,1757,Apanas Horodecki,,,Jewkienia Wiarzszczakówna(?),,Д,Oziericzyna(?),Drycyna,
+33,1086: 8–8об,1757-02-28(?),1757,Mina Stratcow,,,Roszczyna(?),,Д,Drycyna,Drycyna,Michał Mazanik; Iwan Stratcow; Anton Łapienica(?)
+34,1086: 8об,1757-10-19(?),1757,Semion Skawysz,,,Aryna Łowczykówna,,Д,Ostrów,Drycyna,Teodor Cimonczyk; Wasil Cimonczyk; Ilia Łowczyk
+35,1086: 8об–9,1757-11-02,1757,Jesif Morkawka(?),,М,Ahafia,Iwan Kawiaczka(?),Д,Korowajewo,Drycyna,Janka Syhnatowski(?); Wasil Chwateiaw(?) (Ostrów)
+36,1086: 9–9об,1757-11-02,1757,Andrey Kuryczykaw,,М,Jewdokia Komlikówna,,Д,Turzec,Drycyna,Jakaw Kuryczykaw (Turzec); Jesif Komlikaw; Wasil Niemahaj
+37,1086: 9об,1757-11-02,1757,Amielian Waraniecki,,М,Paraska Pryjomczyna(?),,В(?),Matorówa,,Zacharia Skawysz; Stiepan Pryjomczyk
+38,1086: 9об–10,1757-11-04,1757,Karniey Dakucka,,М,Juliana Pryszczepczykówna(?),,Д,Błonnia(?),Ostrów,Harasim Dakucka (z Błon[ni]); Iwan Pryszczepczyk (Ostrów); Andrey Bakłowicz(?) (Błonnia)
+39,1086: 10,1757-11-09,1757,Kataj(?) Żorawin,,М,Aryna z domu Kryszankówna(?),,Д,Korowajewo,Drycyna,Cimoch Żorawin (Korowajewo); Jakaw Makawiec(?)
+40,1086: 10об,1757-11-09(?),1757,Pawel(?) Ałychiewczyk(?),,,Maria Waraszczakówna,,Д,Starzyna(?),Drycyna,Iwan Ałychiewczyk(?) (Starzyna(?)); Andrey Waraszczak (Drycyna)
+41,1086: 10об,1758-02-01(?),1758,Apanas Seńkistun(?),,,Jewdokia,,Д,Turzec,Drycyna,Hryszka Seńkistunow(?) (Turzec); Prakop Niemahaj; Prakop Jarmotkaw(?)
+42,1086: 10об–11,1758-02-26,1758,Hryszka Łowczyk,,,N[…]ahanna(?) Dzieczczanka(?),,Д,,парафия Porzecka(?),Demian Wacz[…](?); Kandrat Jacukow(?); Wasil Cimonczyk
+43,1086: 11,1758-05-10,1758,Jakaw Kawalczuk,,,Axinia Rysiówna(?),,Д,Korowajewo,парафия Citowska(?),Parchim Wasiotka(?); Iwan Apanasaw — wszyscy ze wsi Karawaiowa
+44,1086: 11,1758-[…]-10,1758,Apanas Wajcieszkaw,,,Natalla,,Д,Korowajewo,Ostrów,Jakaw Wajcieszkaw; Iwan Piskun (oba ze wsi Karawaiowa); Stiepan Skawysz
+45,1086: 11об,1759-01-19,1759,Prokop Dubicki(?),,,Jewdokia Stratcówna,,Д,,Drycyna(?),Michał(?) Dubik(?) (Borówa Słobóda); Iwan Stratcow (Drycyna)
+46,1086: 11об,1759-01-24,1759,Mina Ananicz,,,Hanna Mazanikówna,,Д,Pudzick,Drycyna,Sitka(?) Ananicz (Pudzick); Stiepan Kryszancow (Drycyna)
+47,1086: 11об–12,1759-01-[…],1759,Alisiej(?) Jakuszow,,,Chwiesia(?) Rudoha(?),Naum Rudoha(?),Д,Pudzick,Drycyna,Chwiedar Jakuszow; Achrem(?) (Pudzick); Naum Rudzy(?) (Drycyna)
+48,1086: 12,1759-02-02(?),1759,Iwan Ananicz,,,Maria Kierejówna(?),,Д,Pudzick,Drycyna,Łuka(?) Ananicz; Astap Chocyn(?) (Pudzick); Michał Kierejew
+49,1086: 12об,1759-02-28,1759,Demian Dmitrowicz(?),,,Paładzia(?) Karkowa(?),,В,Dukora,Drycyna,Marcin Szczerba; Gabriel Dmitrewicz
+50,1086: 12об,1759-05-02(?),1759,Mikita Kazło(?)/Kart(?),,,Kaciaryna Siwiczyna(?),,В(?),Żorawki,,Mikita Babuszyn(?); Klim Chocyn(?)
+51,1086: 12об–13,1759-05-29,1759,Jawsiej Jurkow,,,Maria Parchimczykówna,,Д,Dubawka(?),Drycyna,Danila Jurkow; Jakim Parchimow; Maysiej Parchimow
+52,1086: 13,1759-06-06,1759,Anan(?) Skrobczyk,,,Malannia Mazanikówna,,В(?),Drycyna,Drycyna,Leon Kawalczuk; Macwiey Mazanik; Mikita Mazanikow
+53,1086: 13–13об,1759-07-25,1759,Iwan Chocyn(?),,,Maryna Wiaraszczakówna,,Д,,Drycyna,Sciepan Chocyn; Andrey Wiaraszczaczka(?); Siamion Wiaraszczaczka(?)
+54,1086: 13об,1759-10-28,1759,Ławren Cimaszow(?),,,Chadosia Waźnikówna,,Д,Korowajewo,Drycyna,Pawluk Daraszow; Raman Waźnik
+55,1086: 14,1759-11-24,1759,Wasil(?) Juszkow(?),,,Chwiesia(?) Zianowczykówna,,Д,Turzec,Drycyna,Piotr Juszko; Anan Łapatka; Jasiuk Zianowczyk
+56,1086: 14,1760-02-04,1760,Dawyd Skawysz,,,Paraska Zielaniewszczanka(?),,Д,Ostrów,Drycyna,Teod[or] Cimonczyk(?); Wa[…](?); Samuś Skawysz
+57,1086: 14об,1760-04-16,1760,Hryhory Suszycki(?),,,JeyMość Panna Jadwiga Suszczyńska,,Д,Homorówka(?),,Bazyli Prokopowicz; Jakub Suszczyński
+58,1086: 14об–15,1760-04-30,1760,Wasil Mazanik,,,Ahapa Makawcówna(?),,Д,,Drycyna,Harasim Makawiec; Jakow Makawiec
+59,1086: 15,1760-05-08,1760,Chwiedar Karnacki(?),,,Matruna Sturyna(?),,Д,Turzec,,Michał Mazanik; Jakaw Mazanik
+60,1086: 15–15об,1760-06(?)-09,1760,Stefan Mazanik,,,Jewhenija,,Д,Drycyna,,Prakop Mazanik; Teoder Cimonczyk(?)
+61,1086: 15об,1760-11-05,1760,Iwan Waźnik,,,Ahapa Bankietówna(?),,Д,,,Maysiey Waźnik; Iwan Strelcow(?)
+62,1086: 15об,1760-11-05(?),1760,Prachor Iwanmieczyk(?),,,Hanna Niemahajówna,,Д,Nowosiołki,,Pra[…] Iwanmieczyk(?); Sciepan Niemahaj
+63,1086: 16,1760-11-22,1760,Wasil Niemahaj,,,Matruna Łabankówna,,Д,Drycyna,Drycyna,Jaśka Niemahay; Astap Łabanok
+64,1086: 16,1760-11-22,1760,Macwiej Szakocki(?),,,Marya Pryjomczyk(?),,Д,Dukorka,,Hryszka Szakocka; Isak Pryjomka
+65,1086: 16–16об,1761-01-21,1761,Parchim Szwiekaw(?),,,Hanna Citkówna,,Д,Korowajewo,Drycyna,Iwan Szwiekaw(?); Piatrok Jawsiewczyk
+66,1086: 16об,1761-01-30,1761,Hryszka Skawysz,,,Uronnia(?),,Д,Ostrów,Drycyna,Sciepan Skawysz; Prakop Mazanik; Wasil Cimonczyk
+67,1086: 16об–17,1761-02-04(?),1761,Janka Muraszka,,,Jewhenija Waźnikówna,,Д,Ozieryczyna(?),Drycyna,Leon Muraszka; Pawluk Łabanok
+68,1086: 17,1761-02-19(?),1761,Jenka(?) Argireyczyk(?),,,Aryna Łowczykówna,,В,Błoń(?),Drycyna,Karniej(?) Dańucka(?); Mar[…] Łowczyk
+69,1086: 17об,1761-04-29(?),1761,Karp Azarok,,,Nastazyja Cimonczykówna,,Д,Drycyna,,Siamion Cimonczyk; Uscin Cimonczyk
+70,1086: 17об,1761-05-08,1761,Danila Waśkabowicz(?),,В,Anna Łowczykowa,,В,Błoń(?),Drycyna,Klim
+71,1086: 17об–18,1761-05-27,1761,Karniej Prymaka(?),,,Ahapa Rudych(?),,Д,Ozieryczyna(?),Drycyna,Siman Dubicki(?); Prachor Manujlik(?); Pawluk Rudy(?)
+72,1086: 18,1762-01-07,1762,Atrasz(?) Karniejczyk,,,Maryna Raczunicha(?),,В,Turzec,Drycyna,
+73,1086: 18–18об,1762-01-28,1762,Janka Hieremczyk(?),,,Ahapa Mazanikówna,,Д,Korowajewo,,Dzianis Achremczyk (Korowajewo); Naum Mazanik (Drycyna)
+74,1086: 18об,1762-05-29,1762,Jakow Dzianisewicz,,М,Jewdokia Łabanowna,,Д,Ozierzyczyn(?),Drycyna,Chwiedar Dzianisewicz; Astap Łabanok; Pawluk Łabanok
+75,1086: 18об–19,1762-05-29,1762,Siepan Rudy,,М,Matanna(?) Makawcówna(?),,Д,Drycyna,Drycyna,Siamion Rudy(?); Andrey Makawiec(?); Stepan Łabanok
+76,1086: 19,1762-07-24(?),1762,Sawmien(?) Rudy,,М,Paładzia Waźnikówna,,Д,Drycyna,Drycyna,Pawluk Rudy; Iwan Waźnik; Jasiuk Rudy
+77,1086: 19–19об,1762-10-02(?),1762,Kandrat(?) Guzaw(?),,М,Katerzina Skawyszówna(?),,Д,Korowajewo,Ostrów,Filip Guzaw(?) ze wsi Karawajowa; Jartmot(?) Skawysz(?) z wioski Ostrowa
+78,1086: 19об,1762-10-27,1762,Jakow Cimanowicz,,М,Fiana(?) Mazanikówna,,Д,Skobrówka,,[…]walej(?) Cimanowicz Skobrowski; Siamion Mazanik
+79,1086: 19об,1762-11-03,1762,Anton Wałczanka(?),,М,Jewdokia Demkówna(?),,Д,Korowajewo,,Jaśka Wałczanka; Pawluk Rudy(?); Makiej(?) Wałczanka
+80,1086: 20,1763-05-[…],1763,Jan Bankiek(?),,М,Łukieria(?) Choyna(?),,Д,Drycyna,Drycyna,Aniska Bank[…]cik(?); Pawluk Chetlianin(?)
+81,1086: 20,1763-10-26(?),1763,Konrat Babak,,М,Natalia Choyna(?),,Д,Dubowe(?),Drycyna,Matwiej Hryszanow; Michał Hanczak(?)
+82,1086: 20,176[3/4]-[…]-24,1763/1764,Siemion Choyna(?),,М,Nastazya Hanczarykówna,,Д,Drycyna,Drycyna,Stefan Hanczaryk(?); Siemion Kartowski(?)
+83,1086: 20,1764(?)-02-09,1764(?),Jesip Waciszkow(?),,М,Matania(?) Daniłkówna,,Д,Korowajewo,Drycyna,Afanasi Waciszke(?); Paweł Ciłuk(?)
+84,1086: 20–20об,1764(?)-02-09,1764(?),Jan Łabanok,,М,Paraska Kutakówna(?),,Д,Drycyna,Drycyna,Astap Łabanok; […] Makarewicz(?)
+85,1086: 20об,1764-05-[…],1764,Prakop Łumanok(?),,М,Akasia(?) Jawchimówna(?),,Д,,,Prakop Mazanik; Iwan Łabanok
+86,1086: 20об,1764-05-[…],1764,Leon Kowalczuk(?),,М,Ewsia(?) Jasłówna(?),,Д,,Drycyna,Chwiedor Kowalczuk(?); Sewon(?) Kowalczuk(?)
+87,1086: 20об,1764-06(?)-[…],1764,Isidor(?) Mazanik,,М,Łukieria Łokwinówna(?),,Д,Drycyna,Drycyna,Prachor Ma[…](?); Pawłuk Rudy(?)
+88,1086: 21,1765-05-22,1765,Mikołay Lewczyk,,М,Ulania(?) Pryjomczykówna(?),,Д,,,Syman(?) Lewczyk; Mikołay Lewczyk
+89,1086: 21,1765-05-22,1765,Taras(?) Chocon(?),,М,Awdotia(?) Kryszankówna,,Д,,,Kuźma(?) Chocon(?); Chryszko(?) Chocon(?)
+90,1086: 21,1765-10-30,1765,Amielian Kanaszyk(?),,М,Achapa(?) Sawina,,Д,,,Hryszka(?) Kanaszow; Mikita Sokołow(?)
+91,1086: 21,1765-11-03,1765,Awsiej(?) Jarzemakowiec(?),,М,Darya Lewczykówna,,Д,,,[…]kow(?) Makowiec; Pawsta(?) Makowiec
+92,1086: 21,1766-01-22,1766,Jarek(?) Ananicz,,М,Alesiucha(?) Lewczykówna,,Д,Pudzick,,Filip Ananicz; Iwan(?) Ananicz
+93,1086: 21,1766-05-09(?),1766,Dzemian Łabanok,,М,Zosia Barankówna(?),,Д,,Drycyna,Wasil Cimanczyk(?); Astap(?) Łabanok
+94,1086: 21–21об,1766-03(?)-07(?),1766,Iwan Choyna(?),,,Łaryna(?),,,,Słobódka Pudkowska(?),Jakow Mazanik(?); Chryszko(?) Kalenik(?)
+95,1086: 21об,1767-11-04,1767,Jesyp […]szczik(?),,М,Jewdokija Cymoczikówna(?),,Д,Drycyna,Drycyna,Michał Mazanik; Anton Łapienica
+96,1086: 21об,1768-01-19,1768,Ławren Ananicz,,,,,,Pudzick,,Chwiedor Łabanok; Daniła Minin(?)
+97,1086: 21об,1768-01-19,1768,Atrachim(?) Łabanok,,М,Paraska Ciwunówna(?),,Д,,,Jakow Strachat(?); Pawluk Łabanok
+98,1086: 21об–22,1768-01-27,1768,Sawastiej(?) Kanasz(?),,М,Paraska Mazanikówna,,Д,Drycyna,Drycyna,Taras Kanaszow; Daniła Łabanok
+99,1086: 22,1768-10-05,1768,Hawryła Łabanok,,М,Chadora Waźnikówna,,Д,Drycyna,Drycyna,Paweł Łabanok; Sała(?) Waźnik; Iwan Łabanok
+100,1086: 22,1768-11-13,1768,Jerosz(?) Szkun(?),,М,Nasiutka Makowcówna(?),,Д,,,Chwiedor Ławrenowicz(?); Astap Makowiec(?)
+101,1086: 22,1769-01-11(?),1769,Karpiec(?) Rudy,,М,Paraska Kozaczkówna,,Д,Drycyna,Drycyna,Astap Łabanok; Daniła Łabanok
+102,1086: 22–22об,1769-01-11(?),1769,Michał(?) Choyna(?),,М,Zinowija Cymonczykówna,,Д,Pudzick(?),Drycyna,Wasil Cymonczyk; Awsim(?) Cymonczyk; S[…] Waźnik
+103,1086: 22об,1769-02-01,1769,Hryszka Kiedysz(?),,М,Pałahija Kawalczukówna(?),,Д,Pudzick,,Chwiedor Kawalczuk(?); Prakop Kryucow(?)
+104,1086: 22об,1769-02-08,1769,Ławren Łabanok,,М,Taciana Kanaszówna(?),,Д,,Drycyna,Stepan Łabanok; Daniła Łabanok
+105,1086: 22об,1769-05-08,1769,Daniła Wazłok(?),,М,Matruna(?) Waźnikówna,,Д,Charewicze,Drycyna,
+106,1086: 22об,1769-11-01,1769,Maciej(?) Kisielek(?),,М,Chadora Chandziłówna(?),,Д,Pudzick,Drycyna,Jesyp Chandziłow(?); Andrey Charonży(?)
+107,1086: 23,1769-11-08,1769,Wasyl Kaślinek(?),,М,Pałahia Strakówna(?),,Д,Ihnatówka(?),Drycyna,Mina Strakow; Lesin(?) Cymonczyk
+108,1086: 23,1770-01-10,1770,Alisiej(?) Darasz[…](?),,М,Paraska Wieraszczakówna(?),,Д,Drycyna,Drycyna,Wasyl Cymonczyk; Stepan Daraszow(?)
+109,1086: 23,1770-01-20,1770,Hawryła Atraszonok(?),,М,Nasiutka Jewtasówna,,Д,Żorawki,Drycyna,Astap Łabanok; Pawluk Jewtasow
+110,1086: 23,1770-01-20,1770,Konan Kołos(?),,М,Maryna Miełaszczykówna(?),,Д,Pudzick,Drycyna,Aniska Wasylkow; Pawłuk Katok(?)
+111,1086: 23об,1770-02-02,1770,Sała(?) Raczonok(?),,В,Matanna(?) Makowcówna,,В,Pudzick,Drycyna,Pawał Chatlanin; Ławren Chochlewicz(?); Chwiedar Makowiec
+112,1086: 23об,1770-07(?)-25(?),1770,Mojsiej(?) Wieramiejczyk,,М,Chadora Waźnikówna,,Д,Nowosiołki,Drycyna,Kuźma Wieramiejczyk; Iwan Waźnik
+113,1086: 23об,1770-11-08,1770,Siemion Łabanok,,М,Chadora Cymonczykówna,,Д,Drycyna,Drycyna,Maksim(?) Łabanok; Chwiedor Łabanok(?)
+114,1086: 24,1770-11-10,1770,Hryhor Kremień(?),,М,Łukieria Makowcówna,,Д,Pudzick,Drycyna,Anton Łapienica; Wasil Cymonczyk
+115,1086: 24,1771-01-09,1771,Ilja(?) Łabanok,,М,Taciana Żorawinówna,,Д,Drycyna,Drycyna,Paweł Łabanok; Sała(?) Ananow(?)
+116,1086: 24–24об,1771-01-23,1771,Alhiej(?) Mazanik,,М,Hanna Strakówna,,Д,Borówa Słobóda,Drycyna,Hryszka Strakow; Mina Strakow; Daniła Mazanik
+117,1086: 24–24об,1771-01-23,1771,Dzienis Łabanok,,В,Kacieryna Cymonczykówna(?),,,,,Ila(?) Mikulin(?); Andrej Samusiow
+118,1086: 24об,1771-01-30,1771,Iwan Pryjomka,,,Nascieńka(?) Cymonczykówna(?),,Д,Ostrów,Drycyna,Sała(?) Pryjomka; Hipat(?) Sławysz; Diemid Pryjomka
+119,1086: 24об,1771-11-08(?),1771,Josip Niemahaj(?),,,Akulina(?) Niepowna(?),,Д,Drycyna,Drycyna,Astap Łabanok; Atapon(?) Niemahaj
+120,1086: 25,1771-11-08(?),1771,Jermoła(?) Cimonczyk,,,Chryscina(?) Kucinówna(?),,Д,Drycyna,Drycyna,Siemion Wieraszczak(?); Danila Łabanok
+121,1086: 25,1771-11-08(?),1771,Isaj(?) Surkawa(?),,,Maria Kułeszówna(?),,Д,Słoboda Dubowa,Drycyna,Atrofi(?) Kruk; Sysoj Mazanik(?)
+122,1086: 25,1771-11-08(?),1771,Ilija(?) Mazanik(?),,,Ulijana Skawyszówna,,Д,Borówa Słobóda,Ostrów,Kiryła(?) Mazanik; Janka(?)/Sankat(?) Stralcow
+123,1086: 25,1772-01-29(?),1772,Filip Kacparyk(?),,,Kateryna Katuszczykówna(?),,Д,Słoboda Dubowa,Drycyna,Wasil Pierdun(?) (z Słobody Dubowey); Chwiedar Kowalczuk(?) (ze wsi Dryczyna)
+124,1086: 25,1772-01-30(?),1772,Mikita Mazanik,,,Jewdokija Łabankówna,,Д,Drycyna,Drycyna,Iwan Jewtasow(?); Michał(?) Mazanik
+125,1086: 25об,1772-02-02,1772,Mikita(?) Łabanok,,,Hanna Hulakówna(?),,Д,Drycyna,Drycyna,Wasil Cimonczyk; Hryszka Kalenikow
+126,1086: 25об,1772-02-02,1772,Arciom Korotki(?),,,Paraska Mazanikówna,,Д,Korowajewo,Drycyna,Chwiedar Korotki (ze wsi Korowaiowa); Danila Łabanok; Sila Niemahaj (ze wsi Dryczyna)
+127,1086: 25об,1772-02-23(?),1772,Sciepan Sieńko(?),,,Anna Kazaczkówna(?),,Д,Drycyna,Drycyna,Wasil Cimonczyk; Hryszka Sieńka(?)
+128,1086: 25об–26,1772-04-23,1772,Pawieł Darnkow(?),,В,Ulana Charnych(?),,,Drycyna(?),,Chwiedor […]kow(?); Andrej Wieraszczak(?)
+129,1086: 26,1772-09-26,1772,Chwiedar Mazanik,,,Chadora Łabankowa,,В,Drycyna(?),Drycyna(?),Parchim Gierfonczyk(?); Sak(?) Łabanok
+130,1086: 26,1772-11-24,1772,Anisko(?) Łapatko,,,Alesia(?) Kulpeczkówna(?),,Д,Dukorka,Drycyna,Kondrat Łapatko; Nazar Kazioł(?); Ławren Niemahaj
+131,1086: 26,1772-11-11,1772,Roman Achremczyk(?),,,Maryja Pry[…]czykówna(?),,Д,Korowajewo,Ostrów,Zacharyja Babuk; Amielian Prysiep(?)
+132,1086: 26об,1773-01-27,1773,Sciepan Smołak(?),,,Paraska Skawyszówna,,Д,Pudzick,Drycyna,Iwan Smołak; Sciepan Charonżych(?)
+133,1086: 26об,1773-01-30,1773,Anisko(?) Łapatko,,,Alesia Kulpeczkówna(?),,Д,Dukorka,,Kondrat Łapatko; Ławren Niemahaj
+134,1086: 26об,1773-05-21,1773,Kuprej Rakucz(?),,,Maryna Łowczykówna(?),,Д,Charewicze(?),,Dziemian Rakucz(?); Maksim Skrypczonok(?) (ze wsi Charowicz)
+135,1086: 26об–27,1773-10-03(?),1773,Hawryła(?) Korotki(?),,,Julija/Ulijana(?) Jacuniewa(?),,Д,Korowajewo,Drycyna,Damian Łabanok; Ławr(?) Łabanok
+136,1086: 27,1773-10-03(?),1773,Astap Kuszczyn(?),,,Katarzyna Łabankówna,,Д,,Drycyna,Hipar(?) Łabankow; Anisko(?) Łowczyk
+137,1086: 27,1773-10-03(?),1773,Hawryła(?) Mazanik,,,Tatiana Worniczykówna(?),,Д,,Drycyna,Astap Łabanok; Anton(?) Mazanik
+138,1086: 27,1774-01-10,1774,Makar(?) Powarotny(?),,В,Maryja Parchimówna(?),,Д,Żorawki,,Mikita Mazanik; Sak(?) Mazanik
+139,1086: 27–27об,1774-01-12(?),1774,Sciepan Kalin[…](?),,В,Pałahia(?) Żurawin[…](?),,,Korowajewo,,Siemion Wieraszczak(?); Łukjan Gierfonczyk(?)
+140,1086: 27об,1774-02-16,1774,Leon Łabak(?),,,Maryja Waźnikówna,,Д,Drycyna,Drycyna,Niczypor Łapienica(?); Danila Łabanok
+141,1086: 27об,1774-02-16,1774,Awdziej Daraszkow,,,Maryja Jewtasowa(?),,Д,,,Michied(?) Mazanik; Sciepan Daraszkow
+142,1086: 27об,1774-02-16,1774,Pilip Waźnik,,,Tatiana(?) Małowcówna(?),,Д,Drycyna,Drycyna,Taras Kanaszow(?); Ahicyp(?) […]kowiec(?)
+143,1086: 28,1774-02-22(?),1774,Janka Jewtaszewicz,,,Ahafija Stralcówna,,Д,Drycyna,Drycyna,Siemion Wieraszczak; Iwan Jewtaszow
+144,1086: 28,1774-02-22(?),1774,Wasil Stralcow,,,Natalia Rudych(?),,Д,Hruda(?),Drycyna,Mina Stralcow; Michał Stralcow
+145,1086: 28,1774-05-25,1774,Arciom(?) Łowczyk,,,Ahafija Suzówna(?),,Д,,,Siemion Łowczyk; Mikołaj Łowczyk
+146,1086: 28,1774-06-15,1774,Paweł Chocynych(?),,,Kulina(?) Sieńkówna,,Д,,,Siemion Krywcow(?); Prokop Chocynych(?)
+147,1086: 28–28об,1774-07-21(?),1774,Tomasz Zubaryk(?),,,Taciana Tuzówna(?),,Д,Nowosiołki,Drycyna,Hryszka Kalenik(?); Janka Stralcow
+148,1086: 28об,1774-07-21(?),1774,Niesier(?) Kombik(?),,,Nastasia Burdasówna,,Д,,,Mikuła(?) Stralcow; Afanas Kombik
+149,1086: 28об,1774-09-06(?),1774,Marko(?) Niemahaj,,М,Paraska Mahamcowa(?),,Д,Ihnatowski(?),Drycyna,Josip Kulszczyn(?); Hawryła Niemahaj
+150,1086: 28об,1774-10-05(?),1774,Foma(?) Zdanow,,,Natalia Pryjomkówna,,Д,,Ostrów,Parchim Gierfonczyk(?); Sciepan Zdanow
+151,1086: 28об,1774-10-05(?),1774,Aleksiej Kożoryn(?),,,Maryja Łabankówna,,Д,Drycyna,Drycyna,Maksim […]kańko(?); Iwan Kożoryn(?)
+152,1086: 29,1774-11-01,1774,Samuś Mazanik,,,Taciana Staruszczykówna/Paruszczykówna(?),,Д,Drycyna,Drycyna,Jaska(?) Bankietow/Łabankow(?); Stefan(?) Mazanik
+153,1086: 29,1774-11-02,1774,Cimoch(?) Ławanok/Łabanok(?),,,Pałahia Pryszczepczykówna(?),,Д,,Ostrów,Siemian Cimonczyk; Matim(?) Łabanok
+154,1086: 29,1774-11-02,1774,Marcin Kombikow(?),,,Darja Kawalczukówna,,Д,Borówa Słobóda,Drycyna,Jan(?) Rożyczyn/Kożyczyn(?); Danila(?) Kombik
+155,1086: 29,1774-11-09,1774,Michał Łowczyk,,,Aryna Żorawinych(?),,Д,,,Chwiedor Makowiec(?); Andrzej Łowczyk
+156,1086: 29–29об,1774-11-09,1774,Jewsiej Mazanik,,,Anna Poradybajłówna(?),,Д,Borówa Słobóda,Korowajewo,Wasil Cimonczyk; Siemion Mazanik (z Słobody Borowey)
+157,1086: 29об,1775-02-02,1775,Sciepan Mazanik,,,Marija Pryszczepczykówna,,Д,,Ostrów,Aleś(?) Stralcow; Jewchim Mazanik
+158,1086: 29об,1775-02-02,1775,Jewtychij Hrypanow(?),,,Kateryna Skrobówna(?),,Д,Korowajewo,,Dziemian Byl(?); Chwiedor Skrob(?)
+159,1086: 29об,1775-10-25,1775,Mikita Makowiec,,,Natalija Łabankówna,,Д,,,Sila Makowiec(?); Iwan Jewtasewicz
+160,1086: 30,1775-10-25,1775,Maisiej Boskow(?),,,Pałahija Wieraszczakówna,,Д,Słoboda Dubowa,,Aleksiej Boskow(?); Wasil Szylinow (Słobody Dubowey)
+161,1086: 30,1775-11-08,1775,Roman Harbaczyk(?),,,Ahafija Skawyszówna,,Д,Nowosiołki,,Aleksiej Skawysz; Sciepan Skawysz
+162,1086: 30,1775-11-08,1775,Charyton Żorawskich(?),,,Jewdokija Kowalczukówna,,Д,,,Michał Łowczyk; Jan Bankiecik(?)
+163,1086: 30,1775-11-08,1775,Stefan Łabanok,,М,Anna Stralcówna,,Д,Słoboda Wieleni(?),Drycyna,Nikifor Łapienica(?); Danila Łabanok
+164,1086: 30,1776-01-1[…](?),1776,Sysoj Waźnik,,,Chimija(?) Łowczykówna,,Д,,,Jan Stralcow; Hryhory Waźnik
+165,1086: 30–30об,1776-01-24,1776,Leon Kamlik(?)/Kamluk(?),,,Anna Bliźniukowa(?),,,,,Kryszko Bliźniuk; Daniła Łabanok
+166,1086: 30об,1776-01-24,1776,Łohwin Kupeczyn(?),,,Ustinia Pryjomkowa(?),,Д,,Ostrów,Hryszka Skawysz; Leon Pryjomko(?)
+167,1086: 30об,1776-01-24,1776,Michał Łabanok,,,Kateryna Cymonczykowa(?),,Д,,,Achiej(?) Makowicz(?); Atrosz(?) Łabanok; Jaszka Bankietow(?)
+168,1086: 30об,1776-04-10,1776,Hryhory Mazanik,,,Ahafija Z[…]arnowa(?),,Д,Słoboda Hruda,Drycyna,Miechied(?) Mazanik(?); Sciepan Łabanok
+169,1086: 30об–31,1776-05-[…],1776,Nikifor Kowalonek(?),,М,Chadora Choinowna(?),,Д,Drycyna,Drycyna,Hryhory Kaleynik; Paweł Kowal[…](?)
+170,1086: 31,1776-05-[…],1776,Jan Skrobow(?)/Chrobow(?),,М,Maryja Werapaczachowna(?),,Д,Słoboda Hruda,Drycyna,Hryszko Choin(?); Anan Skrobow
+171,1086: 31,1776-05-09,1776,Chwiedor Jurkawy(?),,М,Hryszyna(?) Skawyszowa,,Д,Słoboda Dubowa,,Jewsiej Jurkawy(?); Kuźma(?) Boskow(?); Isaj Jurkow
+172,1086: 31,1776-11-08(?),1776,Amielian Kuncow(?),,,Paraska Kufrzaczyna(?),,Д,Borówa Słobóda,Drycyna,Sak(?) Samusiow(?); Andrey Samusiow
+173,1086: 31об,1776-11-06,1776,Jakow Strelcow(?),,,Paraska Machowcowa(?),,В,Borówa Słobóda,Drycyna,Michał Strelcow(?); Leon Łukaszonok(?)
+174,1086: 31об,1776-11-06,1776,Awerko(?) Pawarotny(?),,,Ahafia Niemahajówna,,Д,Żorawki,Drycyna,Maxim Niemahay; Hryszka Kalenikow(?)
+175,1086: 31об,1776-10-23,1776,Mojsiej(?) Roszczynin,,М,Taciana Tuzowna(?),,В,Drycyna,,Kondrat Roszczynin; Jaśko Bankietow
+176,1086: 32,1777-01-22,1777,[…] Karotkiewow(?),,,Matania(?) Gierszczykowa(?),,Д,Korowajewo,Drycyna,Parchim(?) Gierszczyk(?); Andrey Matuzola(?)
+177,1086: 32,1777-01-30(?),1777,Hawryło Waźnik,,,Łukieria(?) Awtasowna(?),,Д,Drycyna,Drycyna,Andrey Daraszczuk(?); Marcin Waźnik
+178,1086: 32,1777-02-03,1777,Teodor Nawicki(?),,,Kaciana(?) Cimonczykowa,,Д,Nowosiołki,Drycyna,Pawlik(?) Nawicki(?); Josip Łoszko(?)
+179,1086: 32,1777-09-23,1777,Mikita(?) Potołok(?),,,Chrystyna(?) Biel[…](?),,Д,Drycyna,Korot[…]ka(?),Andrey Samusiow; Andrzey Kalinowski(?)
+180,1086: 32–32об,1777-10-10(?),1777,Pan Bazyli Łenkiewicz(?),,,JmPani Marianna z Suszczyńskich,,В,,,"JmX. Stefan Kniziewski(?), Par. Dukorski; JmX. Daniel Suszczyński, Par. Cieszyński(?); JmX. Teodor Ko[…]kiewicz(?), Par. Nowosiołkowski"
+181,1086: 32об,1777-10-22,1777,Konstanty Kościukow(?),,В(?),Awdziecha(?) Chod[…]ałkowna(?),,Д,Ihnatówka(?),Drycyna,Jesip Kułakszycyn(?); Aleksander(?) Kalinowski(?)
+182,1086: 32об,1777-11-01,1777,Dzienis Pryjomko,,М,Kulina(?) Makasiowna(?)/Makowcowna(?),,Д,Drycyna,Drycyna,
+183,1086: 32об,1777-11-01,1777,Siemion(?) Łanak(?),,М,Anna Chwalejowna(?),,Д,,,Atrosz Łabanok; Hryszka [Sk]awyszow(?)
+184,1086: 33,1777-11-03(?),1777,Iwan Pryjomko,,М,Kulina Makowcowna(?),,Д,Drycyna,Drycyna,Andrey Klecanin(?); Aniska Bankietow
+185,1086: 33,1777-11-03(?),1777,Maksim Hucin(?),,,Hanna Cimonczykowa(?),,Д,,Drycyna,Nieczypar(?) Łapienica; Sciepan Hucin
+186,1086: 33,1777-11-03(?),1777,Leon Mazanik,,,Akilina(?) Makowcowna,,Д,,Drycyna,Ahey Makowiec; Harasim Makowiec
+187,1086: 33,1777-11-03(?),1777,Afanas Makowiec,,,Kateryna Cimonczykowa(?),,Д,,Drycyna,Pawlik(?) Makowiec; Andrey Mazanik
+188,1086: 33об,1778-01-30,1778,Raman Niemahay,,,Ahapa Skawyszowa,,,,Drycyna,Mikita Sokał; Ihnat Niemahay
+189,1086: 33об,1778-01-30,1778,Pawluk Arcimczyk(?),,,Awdocia Samusiowa,,,,,Astap Siamionczyk; Prachor Rudy
+190,1086: 33об,1778-02-02,1778,Kirył(?) Cimonczyk,,,Chima(?) Desiłowna(?),,,,,Iulian Gierasonczyk(?); Jaśka Bankiecik(?)
+191,1086: 33об,1778-11-04(?),1778,Alisiej Wierapszczak(?),,М,Awdocia Waźnikówna,,Д,,,Andrey Wierapszczak; Siemion Wierapszczak
+192,1086: 34,1778-11-05(?),1778,Isaj Cimonowicz,,М,Aksinia Mazanikówna,,Д,,,Raman Cimanowicz; Andrey Jacuków(?)
+193,1086: 34,1778-11-05(?),1778,Teofil Smytko(?),,М,Aryna Skrabowna,,Д,,,Chwiedar Smyk(?); Astap Łabanok
+194,1086: 34,1779-01-20,1779,Andrej Łapienica,,М,Aryna Awtasewiczówna,,Д,,,Nikifar Łapienica; Daniła Łabanok
+195,1086: 34,1779-01-20,1779,Janko Waźnik,,М,Anna Pryszczepczykowa(?),,Д,,,Hryszka Waźnik; Ihnat Waźnik
+196,1086: 34,1779-04-21,1779,Daniła Łeuś(?),,,Pola(?) Mazanikówna,,Д,,,Harasim Łeuś(?); Prachor Tres[…](?)
+197,1086: 34об,1779-04-28,1779,Maciwiej Mazanik,,М,Awdocia Rudych(?),,Д,,,Nikifar Łapienica; Prachor Rudy
+198,1086: 34об,1779-04-28,1779,Piotr Niedziałkiewicz(?),,В,Hanna Babukówna,,Д,,,Zacharyja Babuk; Janka Awtasewicz
+199,1086: 34об,1779-11-08,1779,Cimoch Pryjomkow,,,Hociana(?) Awtasewiczówna,,Д,,,Iwan Awtasewicz; Michał Mazanik
+200,1086: 34об,1779-11-08,1779,Hryszka Chotłan(?),,,Hanna Świrykówna(?),,Д,,,Zacharyja Chotłan(?); Siemion Wierapszczak
+201,1086: 34об,1779-11-10,1779,Hryszka Kawalczuk(?),,,Uscinia(?) Łabankówna,,Д,,,Maciwiej Kawaczuk(?); Maksim Bankietow
+202,1086: 34об,1779-11-10,1779,Michał(?) Potomek(?),,,Natalia(?) Makowcówna,,Д,,,Andrey Patoranka(?); Andrey Niemahay
+203,1086: 35,1780-01-20(?),1780,Fiodor Wierapszczak(?),,,Kaciaryna Makowcówna,,Д,,,Paweł Ramanowski(?); Anton Wierapszczak
+204,1086: 35,1780-01-20(?),1780,Astap Skawysz,,,Ahapa Niemahajówna,,Д,,,Zacharyja Charazy(?); Piotr Gierszczyk(?)
+205,1086: 35,1780-01-20(?),1780,Teodor Łabanok,,,Daria Wierapszczakówna,,Д,,,Atrachim(?) Łabanok; Piotr Gierszczyk(?)
+206,1086: 35,1780-01-20(?),1780,Amielian Łabanok,,,Kaciaryna Cymonczykówna,,Д,,,Atrosz Łabanok; Piotr Łabanok
+207,1086: 35,1780-02-08,1780,Zmitro Łapatka(?),,,Maria Pryjomkowa,,Д,,,Wasil Łapatka; Michied(?) Mazanik
+208,1086: 35об,1780-05-10,1780,Wasil Dziurawy,,М,Anna Łowczykówna,,Д,,,
+209,1086: 35об,1780-10-18,1780,Nikifor Kirywicki(?),,М,A[…]siucha(?) Samusiowna(?),,Д,,,
+210,1086: 35об,1781-09-25,1781,Choma Żdanow,,,Zienowija Niemahajówna,,Д,,,Sciepan Żdanow; Pietruk Gierszonczyk(?); Andrey Skawysz
+211,1086: 35об,1782-01-10(?),1782,Kiryk Niemahay,,М,Maria Radowna(?),,,,,
+212,1086: 36,1782-07-17,1782,Harasim Workow(?),,М,Maria Mazanikowa,,В,,,Zacharyja Chorin(?); Andrey Patomka(?)
+213,1086: 36,1782-10-20(?),1782,Karniej Żorawin,,М,Paraska Klicewiczówna(?),,Д,,,Sciepan Żorawin; Michał Łowczyk
+214,1086: 36,1782-10-20(?),1782,Kastanty Skawysz,,М,Chryscina Łowczykówna,,Д,,,Andrey Skawysz; Michał Łowczyk
+215,1086: 36,1782-10-23,1782,Anisko Niemahay,,М,Hlikieria Sta[…]szczykówna(?),,Д,,,Iwan Niemahay; Josip Niemahay
+216,1086: 36,1782-11-30(?),1782,Wasil Wierapszczak,,М,Chadora Awtasewiczówna,,Д,,,Sawka Awtasewicz; Iwan Awtasewicz
+217,1086: 36об,1782-10-30,1782,For(?)/Jor(?) Jurczyk(?),,М,Taciana(?) Wieraszczak(?),,Д,,,Jewsiey Jurkiewicz; Aleksiey Bodko(?)
+218,1086: 36об,1782-11-08,1782,Naum Strelcow,,М,Taciana Skawysz(?),,Д,,,Michał Stralcow; Raman Waźnik
+219,1086: 36об,1783-01-15,1783,Hryszka Szpak(?),,,Uronia(?) Cimonczyk(?),,Д,,,Wasil Raszczyn(?); Matrim(?) Bankiecik(?)
+220,1086: 36об,1783-01-15,1783,Roman Rudy,,,Maria Łapienica(?),,Д,,,Prakop(?) Rudy(?); Ławon Charazy(?)
+221,1086: 36об,1783-01-15,1783,Harasim Skawysz,,,Aksinia Mazanik,,,,,Miechied(?) Mazanik; Hryszka Mazanik
+222,1086: 36об,1783-01-15,1783,Hryszka Mazanik,,,Aksinia(?) Niemahaj,,Д,,,Chwiedor Mazanik; Michał Łowczyk(?)
+223,1086: 37,1783-01-15,1783,Mikałaj Pryjomka(?),,М(?),Chrysina Żdanow(?),,Д,,,Ściepan Żdanow; Ławon Kowalczuk
+224,1086: 37,1783-01-15,1783,Aleksiey Chaminczyk,,М(?),Akapa(?) Łowczyk,,Д,,,Andrey Skawysz; Michał Łowczyk
+225,1086: 37,1783-01-29,1783,Mikałaj Cimańczyk(?),,,Zienowia Waźnik,,Д,,,Awram Cimanowicz(?); Miechied(?) Mazanik
+226,1086: 37,1783-01-29,1783,Kandrat Ananicz,,,Jowka(?) Łabanok,,Д,,,Aniska(?) Ananicz; Awierka(?) Pawarotny(?)
+227,1086: 37,1783-01-29,1783,Nikifor Krywicki,,,Alesia(?) Staruszczyk(?),,Д,,,Iwus(?) Krywicki; Aniska Chaminczyk
+228,1086: 37,1783-02-02,1783,Klim Chaminczyk,,,Anna Krywicka,,Д,,,Andrey Krywicki; Hryszka Chaminczyk
+229,1086: 37,1783-02-02,1783,[…]stasi(?) Achremczyk(?),,,[…]talla(?) Babuk(?),,Д,,Drycyna,
+230,1086: 37об,1783-05-19,1783,Łukian Niemahaj,,М,Zienowia Potomka(?),,Д,,,Isay Niemahay; Wasil Niemahay
+231,1086: 37об,1783-11-08,1783,Kirył Chwalejczyk(?),,М,Maria Skawysz,,Д,Ostrów,Ostrów,Hryszka Pryjomka(?); Łohwin Chwalejow(?)
+232,1086: 38,1784-01-06,1784,Prokop Łabanok,,М,Daria Jaczno(?)/Jarno(?),,Д,,,Anton Makawiec; Jakiey(?) Makawiec
+233,1086: 38,1784-01-14,1784,Sidor Jezubczyk(?),,М,Ulana(?) Ruda,,Д,Nowosiołki,Drycyna,Mikałay Jezub[czyk](?); Prakop Rudy
+234,1086: 38,1784-01-14,1784,Aniska Wieraszczak,,М,Chadora(?) Niemahaj,,Д,,,Ściepan Wieraszczak; Andrey Wieraszczak
+235,1086: 38,1784-01-21,1784,Maysiej(?) Chocin(?),,М,Chodosia(?) Makawiec,,Д,,,Ławren Chocin(?); Maksim Bankiecik(?)
+236,1086: 38,1784-01-21,1784,Chwiedar Bankiecik(?),,М,Chadora(?) Łank(?),,Д,,,Maksim Bankiecik(?); Jaruszka(?) Łonk(?)
+237,1086: 38об,1784-02-02,1784,Siamion Mazanik,,М,Maria Hlibierczyk(?),,Д,,,Anton Mazanik; Miechied(?) Mazanik
+238,1086: 38об,1784-02-02,1784,Amielian Stralcow,,М,Kaciaryna Bliźniuk,,Д,Hruda(?),Drycyna,Mina(?) Stralcow; Raman Waźnik
+239,1086: 38об,1784-11-03,1784,Jeryszka(?) Pyżyk(?),,М,Maria Niemahaj,,Д,Izbiszcze,Drycyna,Samuś(?) Pyżyk; Siamion Krywicki
+240,1086: 38об,1784-11-03,1784,Atroś(?) Hłebochin(?),,М,Hanna Pryjomka(?),,Д,Woronicz(?),Ostrów,
+241,1086: 38об,1785-01-26,1785,Klim Wadryn(?),,М,Akapa(?) Łowczyk,,Д,Korowajewo,Drycyna,Siamion Łowczyk; Miechied(?) Mazanik
+242,1086: 38об,1785-02-04,1785,Jermoł(?) Pryjomka,,М,Aksinia(?) Waźnik(?),,Д,Drycyna,Drycyna,Ławon Pryjomka; Anton Makawiec
+243,1086: 39,1785-02-09,1785,Arciom(?) Staruszka(?),,М,Maria Łabanok,,Д,Drycyna,Drycyna,Pawluk Staszczyk(?); Jaruszka(?) Łosik(?)
+244,1086: 39,1785-02-09,1785,Hryhory(?) Mazanik,,М,Natalka(?) Samuś(?),,Д,Dubowa(?),Drycyna,Kandrat Mazanik; Ściepan Żdanow
+245,1086: 39,1785-02-09,1785,Sak(?) Babuk,,,Natania(?) Awtasawicz(?),,Д,Dubowa(?),Drycyna,Andrey Krywicki; Kandrat Babuk
+246,1086: 39,1785-05-02,1785,Jewsiey Łabanok,,М,Taciana Gierszynczyk(?),,Д,Drycyna,Drycyna,Mikita Łabanok(?); Nikifor Łapienica
+247,1086: 39об,1785-07-2[…],1785,Dzienis Androsik(?),,В,Aksinia Batuszyna(?),,В,Dubowa(?),Drycyna,Aleksiey Raszczyn(?); Anton Makawiec
+248,1086: 39об,1785-10-03,1785,Sachon(?) Strelski,,В,Taciana Kulsz…(?),,Д,Bor(?),Drycyna,Pilip Saycyk(?); Hryszka Strelski
+249,1086: 39об,1785-10-26,1785,Cimoch Komlik(?),,М,Jowka(?) Chocin(?),,Д,,,Apanas Komlik; Prakop Rudy
+250,1086: 39об,1785-10-26,1785,Mikita Raszczyn(?),,М,Natalla Gierszczyk(?),,Д,,,Wasil Raszczyn(?); Ławon Kawalczuk(?)
+251,1086: 39об,1785-11-02,1785,Nieczypar(?) Zieleniewski,,М,Maria Skawysz,,Д,,,Karniey Zielaniewski; Sysoy Mazanik
+252,1086: 39об,1785-11-02,1785,Andrey Hłyhun(?),,М,Akapa Pliecierczyk(?),,Д,Satery(?),Drycyna,Prachor(?) Hłyhun(?); Prakop(?) Rudy
+253,1086: 40,1786-02-07,1786,Benedyk(?) Sieńko(?),,М,Paddzia(?) Bankiet(?),,Д,Drycyna,Drycyna,Iwan Sieńka(?); Jakow(?) Sieńka(?)
+254,1086: 40,1786-04-26,1786,Ławrenty Boraźniuk(?),,М,Zosia Mazanik,,Д,Sietery(?),Drycyna,Jakow(?) Baraźniuk; Andrey Mazanik
+255,1086: 40,1786-05-03,1786,Prachor Kawalczuk,,М,Hliria(?) Łabanok,,Д,Drycyna,Drycyna,Achim(?) Łabanok; Ławon Łabanok(?)
+256,1086: 40,1786-05-03,1786,Anik(?) Kulsza(?),,М,Zienowia Łowczyk,,Д,Drycyna,Drycyna,Jesip(?) Kulsza; Wasil Niemahaj(?)
+257,1086: 40об,1786-05-10,1786,Anton Zubarewicz(?),,М,Hanna Łabanok,,Д,Łorez(?),Drycyna,Wasil Raszczyn(?); Jamoch(?) Łabanok
+258,1086: 40об,1786-05-20,1786,Wasil Pryjomka,,М,Paraska Skawysz,,Д,Ostrów,Ostrów,Jakim Pryjomka; Mikita(?) Skawysz
+259,1086: 40об,1786-11-08,1786,Piotr Żoraw(?),,М,Hanna Wieraszczak,,Д,Drycyna,Drycyna,Charyton Żorawin(?); Choma(?) Żdan(?)
+260,1086: 40об,1786-11-08,1786,Dziemian Chaminczyk,,М,Nasciuka(?) Wieraszczak,,Д,Hruda(?),Drycyna,Hryszka Chaminczyk; Wasil Batusza(?)
+261,1086: 41(?),1787-05-03,1787,Karp Łapienica,,М,Paraska Mazanik,,Д,Drycyna,Drycyna,Miechied(?) Mazanik; Piatrok Gierszynczyk(?)
+262,1086: 41(?),1787-05-03,1787,Wasil Mazanik,,М,Chadora(?) Gierszon(?),,Д,Drycyna,Drycyna,Piatrok Gierszynczyk(?); Chwiedar Korotki(?)
+263,1086: 41(?),1787-05-09,1787,Janka(?) Rudy,,,Hanna Jacuk(?),,Д,Drycyna,Drycyna,Jawmien(?) Rudy; Prokop Rudy
+264,1086: 41(?),1787-09-08,1787,Cit(?) Kozioł(?),,В,Daria Cimonczyk,,Д,Nowosiołki,Drycyna,Piatrok Gierszynczyk(?); Wasil Cimonczyk(?)
+265,1086: 41об,1787-11-11,1787,JMć Pan Steffan Wołodźkowicz(?),,,JeyMć Panna Nastazya Piekarska,W. X. Benedykt Piekarski Par. Zazierski(?),Д,,,JX Jakub Szaffatowicz(?) Par. Smiłowicki(?); JX Michał Traiewski(?) Par. Woroniecki(?); JX Leon Machewicz(?) Par. Zazierski(?)
+266,1086: 41об,1787-10-17,1787,Dawyd Łabanok,,М,Alesia Awtusawicz(?),,Д,Drycyna,Drycyna,Pilip Łabanok; Aleksiey Raszczyn(?)
+267,1086: 41об,1787-10-17,1787,Ihnat Waźnik,,М,Awdocia Komlik,,Д,Drycyna,Drycyna,Siamion Łowczyk; Janka(?) Waźnik
+268,1086: 42,1787-10-31,1787,Iłła(?) Rudy,,М,Paraska Chaćkiewicz(?),,Д,Drycyna,Drycyna,Prachor Rudy; Ławren Chaćkiewicz(?)
+269,1086: 42,1787-10-31,1787,Jakim Chocin(?),,М,Chadora Chaminczyk,,Д,Drycyna,Hruda(?),Zacharyia Chocin(?); Maksim Bankiecik(?)
+270,1086: 42,1787-10-31,1787,Janka(?) Piotrowin(?),,М,Padzia(?) Łabanok,,Д,Rudzieska(?),Drycyna,Piatrok Łabanok; Anton Makawiec
+271,1086: 42,1787-10-31,1787,Barys Kawiełko(?),,М,Hrypina Skawysz,,Д,Ostrów,Ostrów,Iwan Pryjomka; Chwiedar Skawysz
+272,1086: 42об,1788-01-23,1788,Wasil Mazanik,,М,Uścinia(?) Maławcówna(?),,Д,Domina(?),Drycyna,Anton Maławiec(?); […] Maławiec(?)
+273,1086: 42об,1788-01-23,1788,Kuprian Waźnik(?),,М,Paśka(?) Waźnikówna(?),,Д,Drycyna,Drycyna,Janka(?) Waźnik(?); Stepan Pietkow(?)
+274,1086: 42об,1788-02-02,1788,Awdziej Rożko(?),,М,Pa[…] Bliźniukówna,,Д,Staryna(?),Drycyna,Iwan Rożko(?)/Rajko(?); Mikita Łabanok
+275,1086: 42об,1788-02-06,1788,Samuś(?) Pryszczepczyk(?),,М,Taciana(?) Waźnikówna(?),,Д,Ostrów,Ostrów,Matu[…](?) Pryszczep(?); Tohwin(?) Chwa[…]
+276,1086: 43,1788-09-08(?),1788,Kastuś Kiedosz(?),,М,Paraska Maławcówna,,Д,Drycyna,Drycyna,Aleś Kiedasz(?); Dziemian Maławiec(?)
+277,1086: 43,1788-10-15,1788,Ahapon Skawysz,,М,Chadora Łowczykówna,,Д,Drycyna(?),Drycyna(?),Zacharia Skawysz; Ławren Chwein(?)
+278,1086: 43,1788-10-15,1788,Kiprian Waźnik(?),,М,Natalla Łabankówna,,Д,Drycyna,Drycyna,Atrachim Łabanok; Jan[…](?) Waźnik(?)
+279,1086: 43,1788-11-05,1788,Arciom Skawysz,,М,Awdocia Firywicha(?),,Д,Drycyna,Drycyna,Stepan Skawysz; Leon Kawalczuk
+280,1086: 43,1788-11-05,1788,Dziemian Mazanik,,М,Olesia(?) Łabankowa,,В,,,Andrey Mazanik; Siemion(?) Łowczyk
+281,1086: 43об,1788-11-08,1788,Talian(?) Waźnik,,М,Usania(?) Pryjomkówna,,Д,Ostrów,Ostrów,Marcin Waźnik; Tohwin(?) Chwaleyczyk
+282,1086: 43об,1789-01-2[6/8](?),1789,Jaśko(?) Niemahaj,,М,Kaciaryna Szyłkówna(?),,Д,Ihnatówka(?),Drycyna,[…] Mazanik(?); […]
+283,1086: 43об,1789-01-2[6/8](?),1789,Anton Zielaniewski,,М,Paraska Szłykówna(?),,Д,Drycyna,Hruda,Andrey Jacuk(?); Harniej(?) Zielaniewski
+284,1086: 43об,1789-05-23,1789,Kup[…](?) Niemahaj,,М,Łukieria Strałcówna(?),,Д,Drycyna,Hruda,Hniciej(?) Niemahaj; Piotr Łabanok
+285,1086: 44,1789-10-21(?),1789,Mojsiej Łabanok,,М,Taciana Mazanikówna,,Д,Wielenie(?),Drycyna,Stepan Łabanok; Janka(?) Mazanik
+286,1086: 44,1789-11-06,1789,Nazar Gierpaczyk(?),,М,Ahapa Bliźniukówna,,Д,Drycyna,Drycyna,Chwiedar Karotki(?); Leon Kawalczuk
+287,1086: 44,1790-01-06,1790,Konon Chamienczyk(?),,М,Domna Łabankówna,,Д,Drycyna,Drycyna,Atrachim Łabanok; Wasil Batusza(?)
+288,1086: 44,1790-01-20,1790,Jaśko(?) Siniedźko(?),,М,Matruna Kawalczukówna,,Д,Pudzick,Drycyna,Pawet(?); Waśka(?) Kiry[…]chiłka(?); Karwyt(?) Niemahaj(?)
+289,1086: 44об,1790-[…]-27,1790,Stepan Skawysz,,В,Ahapa Choinówna(?),,Д,Drycyna,Drycyna,Leon Skawysz; Raman Niemahaj
+290,1086: 44об,1790-[…]-27,1790,Iwan Bajko(?),,М,Anna Mazanikówna,,Д,Sinicy(?),Drycyna,Iwan Bajkow(?); Mikita Łowczyk(?); Taras(?) Mazanik
+291,1086: 44об,1790-05-08,1790,Stepan Szłyrob(?),,М,Ulana Karapsówna(?),,Д,Hruda,Drycyna,Janka(?) Szłyro[…]; Ałaksiej Mazanik
+292,1086: 44об,1790-05-12(?),1790,Woyciech Kukarac(?),,М,Hanna(?) Waźnikówna(?),,Д,Zawieria(?),Drycyna,Jakuw Ku[…]karczk(?); Leon Kuczyk(?)
+293,1086: 45(?),17[…]-11-13,17[…],Pan Bazyli Piekarski,,,JPanna Marcianna Suszczyńska,,Д,,,JMść Pan Da[…] Suszczyński; Pan St[…] Kruniewski(?)
+294,1086: 45(?),1790-11-10,1790,Jaśko(?) Iwaszko(?),,М,Ulana Niemahajówna,,Д,Izbiszcze,Drycyna,
+295,1086: 45(?),1790-11-10,1790,Łaryon Żołnierczyk,,М,Daria Cimonczykówna(?),,Д,Nowosiołki,Drycyna,Dawyd Żołnierczyk; Dzienis Łabanok
+296,1086: 45(?),1790-11-10,1790,Kryszko(?) Abałunczyk(?),,М,Chrysina(?) Mazanikówna,,Д,Borówa Słobóda(?),Drycyna,Zienon(?) Abałunczyk(?); Aleksiej(?) Rosseryn(?)
+297,1086: 45(?),1790-11-10,1790,Trochim(?) Waźnik(?),,В,Aw[…](?) Staniszczykówna,,Д,Borówa Słobóda(?),Drycyna,Prakop Waźnik(?); Kiryła(?) Batusza
+298,1086: 45об,1791-01-06,1791,Daniło Karotki,,М,Paraska Prachorówna(?),,Д,Skobrówka,Drycyna,Andrey Karotki; Stepan Wieraszczak(?)
+299,1086: 45об,1791-02-02,1791,Siemion Razmysłowicz,,М,Prosia Łowczykówna,,Д,Nowosiołki,Drycyna,Aleksiej Razmysłowicz; Iwan Fiedorczyk(?)
+300,1086: 45об,1791-02-02,1791,Janka(?) Sik(?),,М,Akulina(?) Waźnikówna(?),,Д,Drycyna,Drycyna,Stepan Sika(?); Janka Waźnik(?)
+301,1086: 45об,1791-02-02,1791,Jakim(?) Pryjomiec(?),,М,Mar[…](?) Waźnikówna(?),,Д,Ostrów,Drycyna,Kryszka Pryjomka(?); Marcin Waźnik(?)
+302,1086: 45об,1791-02-02,1791,Marko(?) Leus,,М,Zienowia Kiedaszówna,,Д,Kryski(?),Drycyna,Harasim Leus; Atrachim Łabanok
+303,1086: 45об,1791-02-02,1791,Amielian Pyż(?),,М,Awdziucha(?) Wieraszczakówna,,Д,Pudzick,Drycyna,Josip Pyż(?); Dzienis Łabanok
+304,1086: 45об,1791-02-02,1791,Sachko(?) Androsik,,М,Chwilina(?) Mazanikówna,,Д,Dubowa(?),Drycyna,Dzienis Androsik; Wasil Hrynok(?)
+
+## Погребения
+№,Лист,Дата,Год,Пол,Умерший,Возраст,Деревня
+1,1087: 1,1753-10-30,1753,Ж,Ustinnia Cimonczykowa(?),,
+2,1087: 1,1754-05-20,1754,Ж,Axinnia Kanaszycha(?),,
+3,1087: 1об,1754-03-01,1754,Ж,Matruna(?) Stralcowa(?),,
+4,1087: 1об,1754-11-24,1754,М,Jakaw(?) Mazanik,,
+5,1087: 1об,1755-03-02,1755,М,Michałka Patorska(?),,
+6,1087: 1об–2,1755-05-01,1755,М,Jan Kierejaw,,
+7,1087: 2,1756-02-05,1756,Ж,Paraska Stratcowa(?),,
+8,1087: 2,1756-03-07,1756,М,Jan Ławraczka/Kawraczka(?),,Drycyna
+9,1087: 2об,1756-03-01,1756,Ж,Aryna Mazaniczycha,,Drycyna
+10,1087: 2об,1756-04-20,1756,М,Michał Zgalaniewski(?),,Drycyna
+11,1087: 2об–3,1756-05-22,1756,Ж,Lukieria Bankiecicha(?),,Drycyna
+12,1087: 3,1756-06-03,1756,М,Hawryła Batuszyn(?),,
+13,1087: 3,1756-06-05,1756,М,Kandrat Azarok,,
+14,1087: 3,1756-06-30,1756,М,Apanas Wiaraszczaczka(?),,
+15,1087: 3–3об,1756-09-15,1756,М,Anan Łabata(?),,
+16,1087: 3об,1756-12-24,1756,М,Semion Waźnik,,
+17,1087: 3об,1757-03-03,1757,М,Jan Suszczyński,,
+18,1087: 3об–4,1757-[…]-01,1757,Ж,Hanna Zorawicha,,
+19,1087: 4,1757-[…]-03,1757,Ж,Chrystyna Łowczykawaia,,
+20,1087: 4,1757-11-15,1757,М,Aniska Ciarszonczyk(?),,
+21,1087: 4–4об,1757-11-27,1757,Ж,Fieodora Swirydzicha(?),,
+22,1087: 4об,1758-01-13,1758,Ж,Iewdokiia Łabanicha,,
+23,1087: 4об,1758-04-18,1758,Ж,Peładzia(?) Skawryszycha,,
+24,1087: 4об,1758-04-21,1758,Ж,Awdziucha Kieczkawaia(?),,
+25,1087: 4об–5,1758-12-09,1758,М,Illia Łowczyk,,
+26,1087: 5,1758-12-15,1758,Ж,Hanna Kryńcowa(?),,
+27,1087: 5,1758-12-23,1758,М,Sawaściey Łabanok,,
+28,1087: 5–5об,1759-02-14,1759,М,Achrem Huinaw(?),,
+29,1087: 5об,1759-02-18,1759,Ж,Marja Rawiarzkawaja(?),,
+30,1087: 5об,1759-03-25(?),1759,М,Leon Liowczyk,,
+31,1087: 5об,1759-03-25,1759,Ж,Matruna Giarszonicha,,
+32,1087: 6,1759-04-06,1759,М,Awaka(?) Giarszon,,
+33,1087: 6,1759-04-23,1759,М,Kierej Kowal,,
+34,1087: 6,1759-04-26,1759,М,Majsiej(?) Łapienica,,
+35,1087: 6–6об,1759-07-18,1759,М,Pawluk Roszczyn(?),,
+36,1087: 6об,1759-07-26,1759,М,Maćwiej Mazanik,,
+37,1087: 6об,1759-09-16,1759,М,Prakop Mazanik,,
+38,1087: 6об–7,1759-09-26,1759,Ж,Maria Mazaniczycha,,
+39,1087: 7,1759-[…]-[…],1759,Ж,Paraska Mazaniczycha,,
+40,1087: 7,1759-11-21(?),1759,Ж,Katerzyna Danilicha Rudoha(?),,
+41,1087: 7–7об,1759-12-13,1759,М,Iwan Mazanik,,
+42,1087: 7об,1759-12-14,1759,М,Kandrat Mazanikaw,,
+43,1087: 7об,1760-01-10,1760,М,Wasil Waźnik,,
+44,1087: 7об,1760-01-23,1760,Ж,Jałkinnia(?) Mazaniczycha,,
+45,1087: 8,1760-05-22,1760,М,Michał Mazanik(?),,
+46,1087: 8,1760-05-24(?),1760,М,Naum Rudzi(?),,
+47,1087: 8,1760-05-26,1760,Ж,Uścinia Niemahaicha,,
+48,1087: 8–8об,1760-09-02(?),1760,Ж,Hanna Kierejcha,,
+49,1087: 8об,1761-01-19,1761,М,Siamion Skawysz,,Ostrów
+50,1087: 8об,1761-01-21,1761,Ж,Prosia Mazanikawa,,Drycyna
+51,1087: 8об,1761-02-17,1761,М,Hryszka Liowczyk,,
+52,1087: 9,1761-08-09,1761,М,Atrosz(?) Kruczok,,
+53,1087: 9,1761-08-23,1761,М,Iwan Stratcow,,
+54,1087: 9,1761-08-29,1761,Ж,Hapa Waźniczycha,,
+55,1087: 9,1762-12-08,1762,М,Chwiedor Cimonczyk(?),,
+56,1087: 9об,1765-03-30,1765,М,Maciej Chocon,,
+57,1087: 9об,1765-06-28,1765,М,Niescier Chocon,,
+58,1087: 9об,1765-08-15,1765,М,Andrzej Makawiec,,
+59,1087: 9об–10,1765-[…]-18,1765,М,Chwieśko Łysy,,
+60,1087: 10,1766-03-08,1766,М,Kłym Chocon,,
+61,1087: 10,1766-04-21,1766,Ж,Nastazyja Chwiedurowa(?),,
+62,1087: 10,1767-02-[…],1767,М,Chwiedor Banhietow(?),,
+63,1087: 10,1767-02-15,1767,Ж,Domna Cimonczikowa,,
+64,1087: 10,1767-02-16,1767,М,Klim Cimonczik,,
+65,1087: 10,1767-02-18,1767,М,Siemion Batucha(?),,
+66,1087: 10–10об,1767-04-11(?),1767,М,Wasil Sieha(?),,
+67,1087: 10об,1767-12-01,1767,Ж,Iewdokija Łabankowa,,
+68,1087: 10об,1768-01-04,1768,М,Makar Sokołow(?),,
+69,1087: 10об,1768-01-08,1768,Ж,Ahapa Wieraszczakowa,,
+70,1087: 10об,1768-02-06,1768,Ж,Matannia(?) Łapienicowa,,
+71,1087: 10об,1768-12-10,1768,М,Ywan(?) Rudy,,
+72,1087: 11,1769-02-22,1769,М,Siemion Jakubow,,
+73,1087: 11,1769-03-16,1769,М,Pawełko(?) Rudy,,
+74,1087: 11,1770-01-04,1770,М,Sieńko(?) Rudy,,
+75,1087: 11,1770-01-08,1770,М,Hawryła Stryhał(?),,
+76,1087: 11,1770-08-05,1770,М,Michał Mazonik,,
+77,1087: 11об,1770-08-10,1770,Ж,Matruna Chatlaninowa,,
+78,1087: 11об,1770-09-03,1770,Ж,Yowka(?) Łabankowa,,
+79,1087: 11об,1770-10-13,1770,М,Hryszko Chocyn(?),,
+80,1087: 11об,1770-10-15,1770,М,Paweł Chatłanin,,
+81,1087: 12,1771-03-13,1771,М,Pawluk Kozioł(?),,
+82,1087: 12,1771-06-10,1771,Ж,Darija Makowcowa,,Drycyna
+83,1087: 12,1771-08-20,1771,Ж,Paraskowija Prachowych(?),,
+84,1087: 12,1771-11-15,1771,М,Iwan Kudus(?),,
+85,1087: 12,1771-11-21,1771,М,Naum Mazonik,,
+86,1087: 12,1771-11-23,1771,Ж,Chimija Sławypowa/Sławyszowa(?),,
+87,1087: 12об,1772-01-08,1772,Ж,Paraskowija Żarawa[…](?),,Drycyna
+88,1087: 12об,1773-02-26,1773,М,Łuk(?) Waźnik,,Drycyna
+89,1087: 12об,1773-03-06,1773,Ж,Iewdokija Łabankowa,,
+90,1087: 12об,1773-05-22,1773,Ж,Hanna Sienkowa(?),,
+91,1087: 13,1773-07-[…],1773,М,Stiepan Byczkow(?),,
+92,1087: 13,1773-07-11,1773,М,Anisko(?) Wasilkow,,
+93,1087: 13,1773-07-15,1773,М,Roman Komlikow,,
+94,1087: 13,1773-07-20,1773,Ж,Hanna Niemahajowa,,
+95,1087: 13,1773-11-2[…],1773,М,Iesip Komlikow(?),,
+96,1087: 13,1773-11-07,1773,Ж,Ahafija(?) Sławyszowa(?),,
+97,1087: 13об,1773-11-17,1773,Ж,Hanna Mazonikowa,,
+98,1087: 13об,1774-07-23,1774,Ж,Anna Cymonczykowa(?),,
+99,1087: 13об,1774-07-31,1774,М,X. Jakub Trydydeski(?),,
+100,1087: 14,1774-11-21,1774,М,Chwiedor Łowczyk,,
+101,1087: 14,1774-11-29,1774,М,Stiepan Niemahay,,
+102,1087: 14,1774-12-05,1774,М,Nikifor Łabanok,,
+103,1087: 14,1775-01-01,1775,Ж,Zienowija Roszczyninych(?),,
+104,1087: 14об,1775-01-06,1775,Ж,Ahafija(?) Kapietunowa,,
+105,1087: 14об,1775-01-09,1775,М,Chwiedor Kowalczuk,,
+106,1087: 14об,1775-05-15,1775,М,Dziedus(?) Pryjomka,,Ostrów
+107,1087: 14об,1775-05-23,1775,М,Paweł Jewłasow(?),,
+108,1087: 14об,1775-12-05,1775,М,Jaśka Waźnik,,
+109,1087: 14об–15,1775-12-26,1775,Ж,Maryja Batuszynych(?),,
+110,1087: 15,1775-12-30,1775,М,Nikifor Batuszyc(?),,
+111,1087: 15,1776-02-13,1776,Ж,Nadosia(?) Makawcowa,,
+112,1087: 15,1776-03-17,1776,М,Maysiey Mazanik(?),,
+113,1087: 15об,1777-[…]-23,1777,М,Pawluk(?) Łabanok,,
+114,1087: 15об,1777-[…]-29,1777,Ж,Jewchenia Kalenikowa,,
+115,1087: 15об,1778-01-03,1778,Ж,Jewhenia Sokałowa(?),,
+116,1087: 15об,1778-[…]-23,1778,Ж,N[…] Tocia(?) Cimonczikowa(?),,
+117,1087: 16,1778-[…]-29,1778,Ж,Ulijana(?) Mazanikowa,,
+118,1087: 16,1778-04-05,1778,М,Nikita(?) Rudy,,
+119,1087: 16,1778-11-18,1778,Ж,Hanna Mazanikowa,,
+120,1087: 16,1779-03-[…],1779,Ж,Katarzyna Wieraszczakowa(?),,
+121,1087: 16,1779-04-21,1779,Ж,Prasia Skawrykowa(?),,
+122,1087: 16,1779-08-23,1779,М,Olimpi(?) Pryjomka(?),,
+123,1087: 16,1779-08-28,1779,Ж,Zienowia Łabankowa,,
+124,1087: 16об,1779-[…]-29,1779,М,Jowchim Mazanik,,
+125,1087: 16об,1779-11-09,1779,Ж,Hanna Kucina(?),,
+126,1087: 16об,1780-03-28,1780,Ж,Ahapa Mazanikowa,,
+127,1087: 16об,1780-04-18,1780,М,Janko Krywicki,,
+128,1087: 16об,1780-04-18,1780,Ж,Chodorka(?) Pryjomkowa(?),,
+129,1087: 16об,1780-06-03,1780,М,Iwan Krywicki,,
+130,1087: 16об,1780-06-10,1780,М,Taras Kanaszow(?),,
+131,1087: 17,1781-04-03,1781,М,Jakim(?) Gierszonczyk(?),,
+132,1087: 17,1781-04-05,1781,Ж,Alesia(?) Skawykowa(?),,
+133,1087: 17,1782-[…]-22,1782,М,Siemion Rudy,,
+134,1087: 17,1782-05-05,1782,М,Sciepan Mazanik,,
+135,1087: 17,1782-06-13,1782,М,Kryszka Sitkow(?),,
+136,1087: 17,1782-[…]-07,1782,Ж,Awdzinia(?) Makawcowa,,
+137,1087: 17об,1782-[…]-13,1782,М,Siemion Wieraszczak(?),,
+138,1087: 17об,1782-[…]-15,1782,М,Jerzy Mazanik,,
+139,1087: 17об,1783-01-05,1783,Ж,Maryna Kawałczukowa(?),,
+140,1087: 17об,1783-04-04,1783,Ж,Fawiera(?) Skawyszowa(?),,
+141,1087: 17об,1783-04-15,1783,М,Dziemian Warnik(?),,
+142,1087: 17об,1783-05-09,1783,Ж,Ulana(?) Skawyszowa,,
+143,1087: 18,1783-08-23,1783,М,Maksim Łabanok,,
+144,1087: 18,1783-10-13,1783,М,Prakop Mazanik,,
+145,1087: 18,1783-11-23,1783,Ж,Aryna Łowczykowa,,
+146,1087: 18,1784-03-15,1784,М,Ihnat Makawiec,40,
+147,1087: 18,1784-04-07,1784,Ж,Ahapa Łowczykowa,30,
+148,1087: 18,1784-[…]-25,1784,Ж,Ewdokia Skawyszowa,19,
+149,1087: 18об,1784-07-09,1784,М,Maksim Niemahaj,,
+150,1087: 18об,1784-09-27,1784,М,Michał Strelcow,40,
+151,1087: 18об,1784-11-07,1784,Ж,Ahapa Łabankowa,,
+152,1087: 18об,1784-12-03,1784,Ж,Maria Woszankowa(?),,
+153,1087: 18об,1785-01-05,1785,М,Michał Łowczyk,,
+154,1087: 18об,1785-01-30,1785,М,Prakop Łabanok,,
+155,1087: 19,1785-05-05,1785,М,Kiryl Bliźniuk,50,
+156,1087: 19,1785-05-07,1785,М,Jawmien(?) Skawysz,18,
+157,1087: 19,1785-05-13,1785,Ж,Ahapa Chwalejowa(?),50,
+158,1087: 19,1785-05-17,1785,М,Nichiton(?) Niemahaj,6 мес.,
+159,1087: 19,1785-05-18,1785,М,Achrem Łowczyk,3 мес.,
+160,1087: 19,1785-06-03,1785,М,Iwan Niemahaj,30,
+161,1087: 19,1785-06-26,1785,М,Jura(?) Łabanok,40,
+162,1087: 19,1785-12-08,1785,М,Parfir(?) Bliźniuk,30,
+163,1087: 19об,1785-12-19,1785,М,Kryszka Kanaszow(?),,
+164,1087: 19об,1785-12-25,1785,Ж,Matruna Łabakowa(?),40,
+165,1087: 19об,1786-01-05,1786,М,Daniła Łabanok,60,
+166,1087: 19об,1786-01-05,1786,Ж,Ahapa Ruda,30,
+167,1087: 19об,1786-01-09,1786,М,Sciepan Zdanow(?),50,
+168,1087: 19об,1786-01-15,1786,Ж,Aryna Niemahajowa(?),40,
+169,1087: 20,1786-02-09,1786,Ж,Uścinia Łowczykowa,50,
+170,1087: 20,1786-02-13,1786,М,Jarmoł(?) Babuk,,
+171,1087: 20,1786-02-26,1786,Ж,Chadara Babukowa,,
+172,1087: 20,1786-05-09,1786,М,Josip Cimonczyk,,
+173,1087: 20,1786-07-08,1786,М,Siemion Skawysz,,
+174,1087: 20,1786-09-04,1786,М,Raman Waźnik(?),,
+175,1087: 20,1786-[…]-09,1786,Ж,Anna Sielowa(?),,
+176,1087: 20об,1787-04-09,1787,Ж,Maria Łabankowa,,
+177,1087: 20об,1787-05-14,1787,М,Niczypar Łapienica,,
+178,1087: 20об,1787-06-14,1787,Ж,Maria Pryiomkowa(?),,Ostrów
+179,1087: 20об,1787-07-25,1787,М,Jakim Pryiamka(?),,Ostrów
+180,1087: 20об,1787-12-07,1787,М,Karpiey Rudy(?),,
+181,1087: 21,1787-12-08,1787,М,Maciey Kawalczuk(?),,
+182,1087: 21,1787-12-15,1787,Ж,Chadora Mazanikowa,,
+183,1087: 21,1787-12-20,1787,Ж,Agapa Krywicka(?),,
+184,1087: 21,1787-12-20,1787,Ж,Kaciaryna Niemahaiowa,,
+185,1087: 21,1787-12-23,1787,М,Julian Sławysz(?),,
+186,1087: 21,1788-01-06,1788,Ж,Awdolia(?) Potomkowa(?),,
+187,1087: 21об,1788-01-28,1788,Ж,Natalla Zaricowa(?),,Drycyna
+188,1087: 21об,1788-01-29,1788,М,Mikołay Łowczyk,,Drycyna
+189,1087: 21об,1788-02-25,1788,М,Andrey Sławysz(?),,Drycyna
+190,1087: 21об,1788-03-04,1788,Ж,Aksinia Nawikowa(?),,Drycyna
+191,1087: 21об,1788-03-13,1788,М,Kiryk(?) Nawik(?),,Drycyna
+192,1087: 21об,1788-03-15,1788,М,Al…strey(?) Nawik(?),,Drycyna
+193,1087: 22,1788-04-03,1788,М,Ostap Sławysz,,Drycyna
+194,1087: 22,1788-04-09,1788,Ж,Awdrucha(?) Łowczykowa,,
+195,1087: 22,1788-04-15,1788,М,Cimoch Łabanok,,Drycyna
+196,1087: 22,1788-04-19,1788,М,Wasil Łabanok,,Drycyna
+197,1087: 22,1788-04-22,1788,Ж,Paddzia(?) Łabankowa,,Drycyna
+198,1087: 22,1788-06-09,1788,Ж,Chima(?) Łabankowa,,Drycyna
+199,1087: 22,1788-06-13,1788,Ж,Nasiłucha(?) Pryszczepczykowa(?),,Ostrów
+200,1087: 22,1788-09-12,1788,М,Syzym(?) Mazanik,,Drycyna
+201,1087: 22об,1788-10-15,1788,М,Amielian Pryszczepczyk,,Ostrów
+202,1087: 22об,1788-11-05,1788,Ж,Awdocia Mazanikowa,,Drycyna
+203,1087: 22об,1789-01-28,1789,Ж,Paraska Strałcowa,,Drycyna
+204,1087: 22об,1789-02-04,1789,М,Zacharyja Sławysz,,Drycyna
+205,1087: 22об,1789-02-15,1789,Ж,Chryscina Łabankowa,,
+206,1087: 22об,1789-02-28,1789,Ж,Frosia Strałcowa,,
+207,1087: 23,1789-03-03,1789,Ж,Pałahyja Roszczyna(?),,
+208,1087: 23,1789-03-04,1789,М,Alesiey Strałcow,,
+209,1087: 23,1789-03-15,1789,М,Sidar Łapienica,,
+210,1087: 23,1789-04-17,1789,М,Alisiey Waźnik,,
+211,1087: 23,1789-04-23,1789,М,Janka Pryiomka(?),,
+212,1087: 23,1789-06-25,1789,Ж,Aksiucha(?) Pryiomkowa,,
+213,1087: 23,1789-08-04,1789,Ж,Edakia(?) Waźnikowa,,
+214,1087: 23об,1789-10-05,1789,Ж,Maria Sławyszowa,,Drycyna
+215,1087: 23об,1789-12-06,1789,Ж,Alesia(?) Krywcowa(?),,Drycyna
+216,1087: 23об,1790-02-06,1790,М,Awtas(?) Niemahay(?),1(?),Drycyna
+217,1087: 23об,1790-02-08,1790,М,Anan Bałudra(?),6 мес.,Drycyna
+218,1087: 23об,1790-02-12,1790,М,Chwiedar Bankiecik(?),40,Drycyna
+219,1087: 23об,1790-02-13,1790,Ж,Ksienia Mazikowna(?),1,
+220,1087: 23об,1790-02-16,1790,М,Siemion Żurawin(?),3 нед.,Drycyna
+221,1087: 24,1790-02-27,1790,Ж,Fekla Szkrobowna(?),6 мес.,Hruda(?)
+222,1087: 24,1790-02-27,1790,Ж,Anna Komlikowa,60,Drycyna
+223,1087: 24,1790-03-06,1790,М,Anan Mazanik,1,Drycyna
+224,1087: 24,1790-03-15,1790,М,Kuźma Cimonczyk,"1,5",Drycyna
+225,1087: 24,1790-03-27,1790,Ж,Paraska Pryszczepczykowna(?),6,Ostrów
+226,1087: 24,1790-05-17,1790,М,Jowkim(?) Roszczyn(?),"1,5",Drycyna
+227,1087: 24об,1790-06-08,1790,Ж,Natalla Afanasawiczowa(?),50,Drycyna
+228,1087: 24об,1790-06-09,1790,М,Siemion Saładuszka(?),40(?),Drycyna
+229,1087: 24об,1790-06-23,1790,М,Atiliey(?) Bliźniuk,7,Drycyna
+230,1087: 24об,1790-07-12,1790,Ж,Elena Niemahaiowna,6,Drycyna
+231,1087: 24об,1790-08-03,1790,Ж,Taciana Chwalczyczykowna(?),5,Ostrów
+232,1087: 24об,1790-08-05,1790,Ж,Kateryna Bałuszowna(?),2,Drycyna
+233,1087: 24об,1790-08-19,1790,М,Sarkiey(?) Staruszczyk(?),3,Drycyna
+234,1087: 25,1790-08-23,1790,Ж,Zienowia Mazanikowna,1,Drycyna
+235,1087: 25,1790-09-03,1790,М,Zacharyja Babuk,60,Drycyna
+236,1087: 25,1790-09-07,1790,М,Maciey Wieraszczak(?),2,Drycyna
+237,1087: 25,1790-09-08,1790,М,Anan Łabanok,2,Drycyna
+238,1087: 25,1790-10-01,1790,Ж,Maria Bliźniukowa,50,Drycyna
+239,1087: 25,1790-10-03,1790,Ж,Awdziucha Mazanikowa,40,Drycyna
+240,1087: 25,1790-11-05,1790,М,Sciepan Mazanik,2,Drycyna(?)
+241,1087: 25,1790-11-06,1790,Ж,Awdziucha Mazanikowna,2,Drycyna(?)
+242,1087: 25,1790-11-12,1790,Ж,Zienowia Komlikowna,3,Drycyna(?)
+243,1087: 25,1790-11-13,1790,М,Janka Łabanok,2,Drycyna(?)
+244,1087: 25,1790-11-17,1790,М,Karniey Sławysz,30,Drycyna(?)
+245,1087: 25об,1791-01-02,1791,Ж,Chwilina(?) Pryjomkowna,7,Ostrów
+246,1087: 25об,1791-01-19,1791,Ж,Chadosia Skawyszowa(?),2,Ostrów
+247,1087: 25об,1791-01-29,1791,М,Janka Skawysz(?),1,Drycyna
+248,1087: 25об,1791-02-06,1791,М,Andros Stralcow,60,Drycyna
+249,1087: 25об,1791-02-09,1791,М,Ihnat Waźnik,1,Drycyna
+250,1087: 25об,1791-02-09,1791,Ж,Marina(?) Babukowna,1,Drycyna
+251,1087: 25об,1791-02-11,1791,М,Samion Wasankow(?),6,Drycyna
+252,1087: 25об,1791-02-20,1791,Ж,Nascinka(?) Chaminiczkowa,30,Drycyna
+253,1087: 25об,1791-02-25,1791,Ж,Paładzia Łabankowa,60,Drycyna
+254,1087: 26,1791-05-05,1791,М,Kryszka Chaminiczyk,30(?),Ostrów(?)
+255,1087: 26,1791-05-07,1791,Ж,Nascinka(?) Satuszczyna(?),40,Drycyna
+256,1087: 26,1791-05-17,1791,М,Piotr Łabanok,3,Drycyna
+257,1087: 26,1791-07-09,1791,М,Alesiey Kiedasz,40,Drycyna
+258,1087: 26,1791-[…]-26,1791,Ж,Teodora Makowcowna,4,Drycyna
+259,1087: 26,1791-11-01,1791,Ж,Awdocia(?) Waźnikowa,23,Drycyna(?)
+260,1087: 26,1791-11-06,1791,Ж,Anna Łabankowna,1,Drycyna
+261,1087: 26,1791-12-03,1791,М,Toma(?) Łabanok,1,Drycyna
+262,1087: 26об,1792-01-17,1792,Ж,Aryna Waźnikowa,50,Drycyna
+263,1087: 26об,1792-01-21,1792,М,Adam Komlik,4,Drycyna
+264,1087: 26об,1792-01-23,1792,М,Amiellan(?) Niemahay,2,Drycyna
+265,1087: 26об,1792-02-03,1792,Ж,Anna Skawyszowa(?),20,Drycyna
+266,1087: 26об,1792-03-05,1792,М,Pilip Niemahay,1,Drycyna
+267,1087: 26об,1792-03-09,1792,Ж,Pronia Hurszonowa(?),30,Drycyna
+268,1087: 26об,1792-03-[…],1792,Ж,Paraska Komlikowa(?),1,Drycyna
+269,1087: 26об,1792-03-15,1792,Ж,Taciana Łabankowa,,Drycyna
+270,1087: 27,1792-03-23,1792,Ж,Taciana Pryszczepczykowna(?),2(?),Ostrów
+271,1087: 27,1792-04-03,1792,М,Wasil Rossz[…](?),40,Drycyna
+272,1087: 27,1792-04-07,1792,Ж,Katarzyna Skawyszowa(?),30,Ostrów
+273,1087: 27,1792-04-23,1792,М,Jermoł Pryjomka(?),30,Drycyna
+274,1087: 27,1792-05-03,1792,Ж,Paraska Łyrwielka(?),35,Drycyna
+275,1087: 27,1792-05-25,1792,Ж,Paraska Łapienicowna,2,Drycyna
+276,1087: 27,1792-07-08,1792,Ж,Paładzia Skawyszowa(?),40,Drycyna
+277,1087: 27,1792-07-08,1792,М,Wasil Waźnik,2,Ostrów
+278,1087: 27,1792-10-03,1792,Ж,Hapa Prachorowa,50(?),Drycyna
+279,1087: 27,1792-10-05,1792,Ж,Awdzicha(?) Choinowa(?),40,Drycyna
+280,1087: 27об,1792-10-16,1792,Ж,Awdzicha(?) Klewcowa(?),50,Drycyna
+281,1087: 27об,1792-10-17,1792,Ж,Fefronia Błaszkowa(?),1/2,Drycyna
+282,1087: 27об,1792-11-03,1792,М,Kuźma Mazanik,1,Drycyna
+283,1087: 27об,1792-12-05,1792,М,Sak Waźnik,20,Drycyna
+284,1087: 27об,1792-12-12,1792,М,Abrachim(?) Batusza(?),1,Drycyna
+285,1087: 27об,1792-12-16,1792,М,Siemion Łabanok,6,Drycyna
+286,1087: 27об,1792-12-24,1792,М,Mikita Makawiec,30,Drycyna
+287,1087: 27об,1792-12-29,1792,Ж,Taciana Łabankowna,3,Drycyna
+288,1087: 27об,1793-01-09,1793,М,Chwiedar Batusza(?),23(?),Drycyna
+289,1087: 27об,1793-01-29,1793,М,Iłła Łabanok,40(?),Drycyna
+290,1087: 28,1793-03-09,1793,М,Kiryło Cimonowczyk(?),30,Drycyna
+291,1087: 28,1793-04-03,1793,М,Janka Stralcow,40,Drycyna
+292,1087: 28,1793-04-17,1793,Ж,Taciana Stralcowa,,Drycyna
+293,1087: 28,1793-06-08,1793,М,Adam Łabanok,1,Drycyna
+294,1087: 28,1793-09-02,1793,М,Zmicier Hucin(?),60,Drycyna
+295,1087: 28об,1793-09-05,1793,Ж,Anna Łabankowna,6,Drycyna
+296,1087: 28об,1793-09-07,1793,Ж,Chrystyna Łabankowa,25,Drycyna
+297,1087: 28об,1793-09-07,1793,М,Stepan Batusza,1,Drycyna
+298,1087: 28об,1793-09-08,1793,М,Iwan Niemahay,60,Drycyna
+299,1087: 28об,1793-09-08,1793,М,Nieściar Wieraszczaka,19,Drycyna
+300,1087: 28об,1793-09-09,1793,М,Zenowiey(?) Pryszczepczyk,2,Ostrów
+301,1087: 28об,1793-09-12,1793,М,Kiryk Nawik(?),1,Drycyna
+302,1087: 28об,1793-09-13,1793,М,Taras Mazanik,30,Drycyna
+303,1087: 28об,1793-09-19,1793,Ж,Taciana Batuszowa(?),2,Drycyna
+304,1087: 29,1793-09-23,1793,М,Nazar Wieraszczaka,40,Drycyna
+305,1087: 29,1793-10-02,1793,М,Anton Łowczyk,2,Drycyna
+306,1087: 29,1793-10-04,1793,М,Karniey Łowczyk,1,Drycyna
+307,1087: 29,1793-10-06,1793,Ж,Taciana Komlikowna,1,Drycyna
+308,1087: 29,1793-10-07,1793,М,Janka Łabanok,2,Drycyna
+309,1087: 29,1793-10-14,1793,М,Andrey Mazanik,50,Drycyna
+310,1087: 29,1793-11-02,1793,М,Janka Cimonowczyk(?),30,Drycyna
+311,1087: 29,1793-11-05,1793,Ж,Maria Łowczykowna,16,Drycyna
+312,1087: 29,1793-12-05,1793,М,Sak Pryjomka,1,Ostrów
+313,1087: 29об,1793-12-19,1793,Ж,Jewka(?) Komlikowa,20,Drycyna
+314,1087: 29об,1793-12-27,1793,Ж,Nascinka(?) Pryjomkowa,60(?),Drycyna
+315,1087: 29об,1794-01-06,1794,Ж,Paraska Prachorychowa(?),60,Drycyna
+316,1087: 29об,1794-01-07,1794,М,Kuzim(?) Makowiec,70,Drycyna
+317,1087: 29об,1794-01-12,1794,М,Paweł Krywicki(?),1,Drycyna
+318,1087: 29об,1794-01-25,1794,М,Raman Niemahay,40,Drycyna
+319,1087: 29об,1794-02-03,1794,Ж,Paraska Chaminiczykowna,9,Drycyna
+320,1087: 29об,1794-03-09,1794,Ж,Warwara Łabankowna,3,Drycyna
+321,1087: 29об,1794-03-11,1794,М,Jakim Kuksza(?),8(?),Drycyna
+322,1087: 30,1794-03-16,1794,Ж,Anna Waźnikowa,40,Ostrów
+323,1087: 30,1794-03-19,1794,М,Iwan Bankiewicz(?),6,Drycyna
+324,1087: 30,1794-03-23,1794,Ж,Chadora Bankiewiczowa(?),40,Drycyna
+325,1087: 30,1794-03-30,1794,М,Kryszka Łabanok,2,Drycyna
+326,1087: 30,1794-04-02,1794,М,Anan(?) Niemahay,2,Drycyna
+327,1087: 30,1794-04-05,1794,Ж,Barbara Łabankowna,3,Drycyna
+328,1087: 30,1794-04-06,1794,М,Janka Łabanok,3,Drycyna
+329,1087: 30,1794-04-12,1794,М,Kryszka Czerpiuk(?),2,Drycyna
+330,1087: 30,1794-04-19,1794,Ж,Chwiedzia(?) Mazanikowna,2,Drycyna
+331,1087: 30,1794-05-05,1794,Ж,Natalia Pryjomkowna,3,Drycyna
+332,1087: 30об,1794-05-05,1794,Ж,Maria Makawcowna,2,Drycyna
+333,1087: 30об,1794-05-09,1794,Ж,Paraska Stawyszowa(?),50,Drycyna
+334,1087: 30об,1794-05-15,1794,М,Cieśko(?) Kowalczyk(?),6,Drycyna
+335,1087: 30об,1794-05-26,1794,Ж,Tekla(?) Kowszykowna(?),4(?),Drycyna
+336,1087: 30об,1794-05-27,1794,Ж,Maria Zielaniewska(?),60,Drycyna
+337,1087: 30об,1794-06-25,1794,Ж,Ksienia Makawcowna,2(?),Drycyna
+338,1087: 30об,1794-06-28,1794,М,Harasim Stawyszow,2,Ostrowna(?)
+339,1087: 30об,1794-09-03,1794,Ж,Atona(?) Zielaniewska(?),30,Drycyna
+340,1087: 30об,1794-09-09,1794,М,Andrey Wieraszczak(?),,Drycyna
+341,1087: 30об,1794-09-09,1794,М,Hawryła Waszanok(?),5,Drycyna
+342,1087: 31,1794-09-11,1794,Ж,Maria Wieraszczakowa,40,Drycyna
+343,1087: 31,1794-09-13(?),1794,Ж,Paraska Waszankowa(?),6,Drycyna
+344,1087: 31,1794-09-13,1794,М,Korniey(?) Żoraqin(?),3(?),Drycyna
+345,1087: 31,1794-09-26,1794,Ж,Aryna Wieraszczakowna,2,Drycyna
+346,1087: 31,1794-09-26,1794,Ж,Paraska Chaminiczykowna,9,Drycyna
+347,1087: 31,1794-09-29,1794,Ж,Awdziecha(?) Żorawina(?),3,Drycyna
+348,1087: 31,1794-10-02,1794,Ж,Aksinia Roszczynowna(?),3,Drycyna
+349,1087: 31,1794-10-09,1794,Ж,Maria Mazanikowa(?),30,Drycyna
+350,1087: 31,1794-10-17,1794,М,Szczepan Mazik(?),60,Drycyna
+351,1087: 31,1794-10-23,1794,Ж,Taciana Łabankowa,4(?),Drycyna
+352,1087: 31об,1794-11-09,1794,Ж,Kaciaryna Bliźniukowa,3(?),Drycyna
+353,1087: 31об,1794-11-23(?),1794,М,Chapon Cimonczyk(?),30,Drycyna
+354,1087: 31об,1794-12-08,1794,Ж,Kaciaryna Strałcowa(?),30,Ostrowna(?)
+355,1087: 31об,1794-12-19,1794,Ж,Taciana Manikowa(?),40,Drycyna
+356,1087: 31об,1794-12-23,1794,Ж,Kaciaryna Bliźniukowa,30,Drycyna
+357,1087: 31об,1795-01-03,1795,Ж,Awdziucha Daraszowa(?),30,Drycyna
+358,1087: 31об,1795-01-16,1795,Ж,Ahapa Stawyszowa,60,Drycyna
+359,1087: 31об,1795-01-23,1795,М,Aleksiey Cimonczyk(?),7,Drycyna
+360,1087: 31об,1795-02-02,1795,Ж,Ahapa Cimonczykowa(?),30,Drycyna
+361,1087: 32,1795-02-07,1795,М,Sidor(?) Kulsza(?),30,Drycyna
+362,1087: 32,1795-02-12,1795,М,Kalenik(?) Stawysz(?),30,Drycyna
+363,1087: 32,1795-02-13,1795,Ж,Zienowia Cimonczykowa(?),30,Drycyna
+364,1087: 32,1795-02-14,1795,М,Paweł Karatki(?),3,Drycyna
+365,1087: 32,1795-02-14,1795,Ж,Chowra Krywicka(?),1½(?),Drycyna
+366,1087: 32,1795-02-23,1795,М,Jamien(?) Stawysz(?),3,Drycyna
+367,1087: 32,1795-02-27,1795,М,Janka Kulsza,2,Drycyna
+368,1087: 32,1795-03-02,1795,М,Jaśko(?) Stawysz(?),,Drycyna
+369,1087: 32,1795-04-10,1795,Ж,Taciana Stawyszowa,40,Ostrowna(?)
+370,1087: 32об,1795-05-17,1795,М,Pilip Stawysz,28(?),Drycyna
+371,1087: 32об,1795-05-19,1795,М,Jakow(?) Mazanik,40(?),Drycyna
+372,1087: 32об,1795-05-21,1795,М,Josip Niemahay,40,Drycyna
+373,1087: 32об,1795-05-23,1795,М,Janka Niemahay,2(?),Drycyna
+374,1087: 32об,1795-05-25,1795,М,Hryhor Niemahay,3,Drycyna
+375,1087: 32об,1795-05-29,1795,Ж,Taciana Mazanikowna,6,Drycyna
+376,1087: 32об,1795-05-30,1795,М,Jak(?) Mazanik,17,Drycyna
+377,1087: 32об,1795-06-02,1795,Ж,Pałaża(?) Mazanikowa,40,Drycyna
+378,1087: 33,1795-06-05,1795,М,Łohwin(?) Komlik,30,Drycyna
+379,1087: 33,1795-06-09,1795,Ж,Kateryna Mazanikowna,3,Drycyna
+380,1087: 33,1795-06-12,1795,М,Janka Łabanok,9,Drycyna
+381,1087: 33,1795-06-15,1795,Ж,Kaciaryna Stawyszowa,3(?),Ostrowna(?)
+382,1087: 33,1795-06-16,1795,М,Wasil Makawiec,4(?),Drycyna
+383,1087: 33,1795-06-21,1795,Ж,Prosia Łowczykowa,50,
+384,1087: 33,1795-06-26,1795,Ж,Taciana Bliźniukowna,7,
+385,1087: 33,1795-06-29,1795,Ж,Ahapa […]szykowa,50,
+386,1087: 33,1795-07-03(?),1795,М,Antonek(?) Waleyczyk(?),20,
+387,1087: 33,1795-07-05,1795,Ж,Kaciaryna Komlikowna,3,
+388,1087: 33об,1795-07-19,1795,Ж,Chadora(?) Gierszanowa,25,Drycyna
+389,1087: 33об,1795-07-21,1795,М,Hryszka Gierszonczyk(?),26,Drycyna
+390,1087: 33об,1795-08-02,1795,Ж,Paraska Łowczykowna,17,Drycyna
+391,1087: 33об,1795-08-15,1795,Ж,Taciana Roszczynowna(?),6,Drycyna
+392,1087: 33об,1795-09-02,1795,Ж,Paraska Kawalczukowa(?),16,Drycyna
+393,1087: 33об,1795-09-07,1795,М,Janka Chaminczyk,2,Chruda(?)
+394,1087: 33об,1795-09-23,1795,Ж,Taciana Pryszczepczykowa(?),3,Ostrowna(?)
+395,1087: 33об,1795-10-02,1795,Ж,Awdziucha Bliźniukowna,5,Drycyna
+396,1087: 33об,1795-11-02,1795,М,Michał(?) Manik(?),70,Drycyna
+397,1087: 34,1795-11-07,1795,Ж,Anna Chaminczykowa,30,Drycyna
+398,1087: 34,1795-11-16,1795,М,Anton Wieraszczak,60,Drycyna
+399,1087: 34,1795-11-19,1795,М,Pantalemon Batusza(?),1,Drycyna
+400,1087: 34,1795-11-26,1795,Ж,Anna Bliźniukowa,40,Drycyna
+401,1087: 34,1795-11-26,1795,Ж,Ulana Pryszczepowa,60,Drycyna
+402,1087: 34,1795-12-29,1795,М,Lewon(?) Waza(?),40,Drycyna
+403,1087: 34,1796-01-05,1796,М,Pilip Stawysz,7,Drycyna
+404,1087: 34,1796-01-05,1796,Ж,Pałahia(?) Kowalczukowna(?),1,Drycyna
+405,1087: 34,1796-01-11,1796,М,Wasil Cimonczyk(?),3,Drycyna
+406,1087: 34,1796-01-22,1796,М,Siemion(?) Łowczyk,60,Drycyna
+407,1087: 34об,1796-02-12,1796,Ж,Uścinia(?) Stawyszowa,40,Drycyna
+408,1087: 34об,1796-02-23,1796,М,Michiej(?) Zienowczyk,50,Drycyna
+409,1087: 34об,1796-02-25,1796,Ж,Natalla Stawyszowna,9,Drycyna
+410,1087: 34об,1796-03-05,1796,М,Łukian(?) Krywicki(?),1,Drycyna
+411,1087: 34об,1796-03-09,1796,Ж,Natalla Łowczykowna,9(?),Drycyna
+412,1087: 34об,1796-03-17,1796,Ж,Nasciucha(?) Pryjomkowa(?),40,Ostrowna(?)
+413,1087: 34об,1796-03-20,1796,Ж,Maria Pryszczepowa,40,Ostrowna(?)
+414,1087: 34об,1796-03-25,1796,Ж,Paraska Łowczykowna,1,Drycyna
+415,1087: 35,1796-03-29,1796,М,Małaiey(?) Chaminczyk,20,Chruda(?)
+416,1087: 35,1796-04-05,1796,М,Michał Łowczyk,50,Drycyna
+417,1087: 35,1796-04-06,1796,М,Hapon(?) Łowczyk,7,Drycyna
+418,1087: 35,1796-04-07,1796,Ж,Chowra Łowczykowa,40,Drycyna
+419,1087: 35,1796-04-20,1796,Ж,Jowka(?) Chatlaninowa(?),60,
+420,1087: 35,1796-04-23,1796,М,Janka Łowczykowczyk(?),2,Drycyna
+421,1087: 35,1796-04-25,1796,М,Aleksiey Stawysz,2,Drycyna
+422,1087: 35,1796-04-26,1796,Ж,Tekla Waźnikowna,5,Drycyna
+423,1087: 35,1796-04-29,1796,Ж,Anna Waźnikowna,,Drycyna
+424,1087: 35об,1796-05-03,1796,М,Raman Batusza(?),2,Drycyna
+425,1087: 35об,1796-05-06,1796,М,Hryszka Sławysz,,Ostrów
+426,1087: 35об,1796-05-19,1796,М,Kasim(?) Cimonczyk(?),2,Drycyna
+427,1087: 35об,1796-07-02,1796,М,Ihnat Warnik,30,Drycyna
+428,1087: 35об,1796-07-12,1796,М,Janka Sławysz,2,Ostrów
+429,1087: 35об,1796-07-25,1796,Ж,Ullana Łabankowa,30,Drycyna
+430,1087: 35об,1796-07-28,1796,Ж,Daria Jarmusiowna(?),17,Drycyna
+431,1087: 35об,1796-08-07,1796,Ж,Maria Sławyszowna,8,Ostrów
+432,1087: 35об,1796-08-19,1796,М,Janka Niemahay,3,Drycyna
+433,1087: 35об,1796-11-15,1796,М,Maksim(?) Niemahay,1,Drycyna
+434,1087: 36,1796-11-18,1796,Ж,Justyna Warnikowa,25,Ostrów(?)
+435,1087: 36,1796-12-02,1796,М,Maksim(?) Bankiewiczow(?),2,Drycyna
+436,1087: 36,1796-12-05,1796,Ж,Nastazja Jarmusiowa(?),60,Drycyna
+437,1087: 36,1796-12-12,1796,Ж,Fekla Bankiewiczowna(?),1,Drycyna
+438,1087: 36,1796-12-12,1796,М,Stefan Starzyszczyk(?),2,Drycyna
+439,1087: 36,1796-12-15,1796,Ж,Palazia(?) Szparagowna(?),3,Drycyna
+440,1087: 36,1796-12-20,1796,Ж,Katarzyna Zdanowa,70,Drycyna
+441,1087: 36,1797-01-01,1797,Ж,Ahapa Łapinicowa(?),60,Drycyna
+442,1087: 36,1797-02-25,1797,Ж,Paraska Roszczynowna(?),3,Drycyna
+443,1087: 36,1797-02-27,1797,Ж,Anna Łabankowa,40,Drycyna
+444,1087: 36об,1797-03-15,1797,Ж,Jowka(?) Makawcowa,60,Drycyna
+445,1087: 36об,1797-03-22,1797,Ж,Alsdrucha(?) Komlikowa,50,Drycyna
+446,1087: 36об,1797-03-24,1797,Ж,Luba Komlikowa,12,Drycyna
+447,1087: 36об,1797-03-30,1797,М,Jakaw(?) Jukaw(?),1,Drycyna
+448,1087: 36об,1797-04-02,1797,М,Nikodym Komlik,1,Drycyna
+449,1087: 36об,1797-04-13,1797,Ж,Chowra Dziehowa(?),40,Drycyna
+450,1087: 36об,1797-04-19,1797,М,Maysiey Choin(?),40,Drycyna
+451,1087: 36об,1797-04-23,1797,Ж,Prosia Sławyszowa,,Drycyna
+452,1087: 36об,1797-04-29,1797,М,Karyta(?) Łabanok,3,Drycyna
+453,1087: 37,1797-04-30,1797,М,Hawryła Warnik,30,Drycyna
+454,1087: 37,1797-05-03,1797,Ж,Tekla Makawcowna,15,Ostrów(?)
+455,1087: 37,1797-07-15,1797,М,Zacharyja Sławysz,30,Hruda(?)
+456,1087: 37,1797-07-21,1797,М,Jewsiey Strałcow(?),2,Hruda(?)
+457,1087: 37,1797-08-05,1797,М,Ostap Kawalczuk(?),2,Drycyna
+458,1087: 37,1797-08-09,1797,М,Janka Strałcow(?),7,Hruda(?)
+459,1087: 37,1797-09-08,1797,М,Piotr Kawalczuk(?),2,Drycyna
+460,1087: 37,1797-10-03,1797,М,Tihim(?) Batusza,3,Drycyna
+461,1087: 37,1797-10-09,1797,М,Iłła Kazak(?),40,Ostrów(?)
+462,1087: 37об,1797-10-12,1797,М,Janka Chaminiczyk,6,Hruda(?)
+463,1087: 37об,1797-10-15,1797,М,Pawluk Łabanok,7,Drycyna
+464,1087: 37об,1797-10-16,1797,Ж,Ahafija Batuszowna,6,Drycyna
+465,1087: 37об,1797-10-23,1797,М,Adam Aftasawicz(?),2,Drycyna
+466,1087: 37об,1797-11-26,1797,Ж,Pałażia Sławyszow[…](?),1,Ostrów
+467,1087: 37об,1797-11-27,1797,М,Kiryk(?) Sławysz(?),50,Ostrów
+468,1087: 37об,1797-11-30,1797,Ж,Tekla Choinowna(?),1,Drycyna
+469,1087: 37об,1797-12-05,1797,Ж,Ahafija Mazanikowna,4(?),Drycyna
+470,1087: 37об,1797-12-08,1797,М,Józef Chaminiczyk,2,Drycyna
+471,1087: 38,1797-12-09,1797,М,Dzienis Mazanik,7,Drycyna
+472,1087: 38,1797-12-20,1797,Ж,Zienowia(?) Mazanikowna,4,Drycyna
+473,1087: 38,1797-12-22,1797,М,Jow Niemahay,2,Drycyna
+474,1087: 38,1797-12-23,1797,М,Steś(?) Cimonczyk,1,Drycyna
+475,1087: 38,1797-12-25,1797,Ж,Efrosinia Mazanikowna,8,Drycyna
+476,1087: 38,1797-12-25,1797,Ж,Anna Strałcowna(?),9,Drycyna
+477,1087: 38,1797-12-27,1797,М,Aleksiey Chaminiczyk,30,Drycyna
+478,1087: 38,1798-01-01,1798,М,Chwiedar Łabanok,5,
+479,1087: 38,1798-01-03,1798,М,Pachom Karotki(?),4,
+480,1087: 38,1798-01-03,1798,М,Ściepan Sławysz(?),4,
+481,1087: 38об,1798-01-05,1798,М,Marcin Daraszow(?),27,Drycyna
+482,1087: 38об,1798-01-05,1798,Ж,Ksienia Mazanikowna,2,Drycyna
+483,1087: 38об,1798-01-06,1798,М,Naum Szparagin(?),12,Drycyna
+484,1087: 38об,1798-01-08,1798,М,Astap Komlik,3,Drycyna
+485,1087: 38об,1798-01-09,1798,М,Nazar Bliźniuk,2,Drycyna
+486,1087: 38об,1798-01-09,1798,М,Maksim Zienowczyk,2,Drycyna
+487,1087: 38об,1798-01-10,1798,Ж,Hrypina Chatlin[…](?),2,Drycyna
+488,1087: 38об,1798-01-11,1798,М,Janka Roszczyn(?),1,Drycyna
+489,1087: 38об,1798-01-15,1798,Ж,Awdocia Wieraszczakowna(?),1,
+490,1087: 39,1798-01-17,1798,М,Dzienis Niemahay,1,Drycyna
+491,1087: 39,1798-01-23,1798,М,Aniska Niemahay,2,Drycyna
+492,1087: 39,1798-01-23,1798,М,Sipron(?) Niemahay,3,Drycyna
+493,1087: 39,1798-01-30,1798,Ж,Chrystina Wieraszczakowna(?),3,Drycyna
+494,1087: 39,1798-01-30,1798,Ж,Ahafia Mazanikowna,2,Drycyna
+495,1087: 39,1798-02-01,1798,Ж,Pałahia(?) Rudowna(?),2,
+496,1087: 39,1798-02-01,1798,М,Dzienis Sławysz,4,
+497,1087: 39,1798-02-03,1798,Ж,Taciana Łabankowna,1,
+498,1087: 39,1798-02-03,1798,Ж,Ullana Sławyszowna,7,
+499,1087: 39об,1798-02-08,1798,М,Siemion Chwiatuk(?),2,
+500,1087: 39об,1798-02-08,1798,М,Janka Sichaw(?),8,
+501,1087: 39об,1798-02-09,1798,Ж,Anna Żorawina(?),2,
+502,1087: 39об,1798-02-11,1798,М,Siemion Kiedasz,3,
+503,1087: 39об,1798-02-15,1798,М,Jermoł Warnik,3,
+504,1087: 39об,1798-02-17,1798,Ж,Elena Strałcowna,7,
+505,1087: 39об,1798-02-19,1798,Ж,Ksienia Strałcowna,6,
+506,1087: 39об,1798-02-19,1798,М,Jermoł Batusza,5,
+507,1087: 39об,1798-02-19,1798,М,Janka Rudy,4,
+508,1087: 39об,1798-02-21,1798,Ж,Pałahia Łowczykowna(?),4,
+509,1087: 40,1798-02-23,1798,Ж,Aryna Łowczykowna(?),3,
+510,1087: 40,1798-02-23,1798,Ж,Natalla Szparagowna,2,Drycyna
+511,1087: 40,1798-02-26,1798,Ж,Katarzyna Warnikowna,4,Drycyna
+512,1087: 40,1798-02-26,1798,М,Jow Wasianok(?),6,Drycyna
+513,1087: 40,1798-03-04,1798,М,Adam Zieleniewski,7,Drycyna
+514,1087: 40,1798-03-05,1798,М,Ilarjon(?) Strałcow,17,
+515,1087: 40,1798-03-05,1798,М,Selwestr Wieraszczak(?),7,
+516,1087: 40,1798-03-06,1798,М,Maysiey Rudy,6,
+517,1087: 40об,1798-03-07,1798,Ж,Nastasia Maranikówna(?),2,Drycyna
+518,1087: 40об,1798-03-09,1798,М,Julian Cimonczyk(?),,Drycyna
+519,1087: 40об,1798-03-10,1798,М,Wasil Skawysz(?),3,Drycyna
+520,1087: 40об,1798-03-12,1798,М,Leon Awtasewicz(?),4,Drycyna
+521,1087: 40об,1798-03-12,1798,Ж,Awdzinicha(?) Łowczykowa,50,Drycyna
+522,1087: 40об,1798-03-16,1798,Ж,Chadosia Łapienicówna,3,Drycyna
+523,1087: 40об,1798-03-19,1798,Ж,Awdocia Słubówna(?),2,Słoboda(?)
+524,1087: 40об,1798-03-21,1798,Ж,Zienowia Komlikówna,7,Drycyna
+525,1087: 41,1798-03-25,1798,М,Hawryło Chaminiczyk,3,Drycyna
+526,1087: 41,1798-04-09,1798,М,Siamion Mazanik,9,Drycyna
+527,1087: 41,1798-04-17,1798,Ж,Paraska Krywicha,21,Drycyna
+528,1087: 41,1798-04-19,1798,Ж,Chryscina Mazanikowa,25,Ostrów(?)
+529,1087: 41,1798-05-12,1798,М,Kiryła Bliźniuk,2,Drycyna
+530,1087: 41,1798-05-23,1798,М,Antoś Makawiec,5,Drycyna
+531,1087: 41,1798-06-04,1798,Ж,Kaciaryna Komlikówna,2,Drycyna
+532,1087: 41,1798-06-13,1798,Ж,Anna Łabankówna,1,Drycyna(?)
+533,1087: 41об,1798-06-15,1798,М,Andrzey Krywicki,60,Drycyna
+534,1087: 41об,1798-06-16,1798,М,Zacharyja Choin(?),30,Drycyna
+535,1087: 41об,1798-07-18,1798,Ж,Paraska Zielaniewska(?),2,Drycyna
+536,1087: 41об,1798-10-02,1798,М,Andrzey Klecewicz(?),60,Drycyna
+537,1087: 41об,1798-10-27,1798,М,Hieronim Derasz(?),1,Drycyna
+538,1087: 41об,1798-10-27,1798,Ж,Akefia Skawyszowa,50,Ostrów
+539,1087: 41об,1798-11-03,1798,Ж,Maria Wieraszewa(?),60,Drycyna
+540,1087: 42,1798-11-10,1798,Ж,Zienowia Cwotnikowa(?),56,Drycyna
+541,1087: 42,1798-12-19,1798,М,Konstanty Kiedasz,35,Drycyna
+542,1087: 42,1798-12-21,1798,М,Mikołay Rudy(?),1,Drycyna
+543,1087: 42,1798-12-23,1798,М,Niestar Jeruszczyk(?),23,Ostrów
+544,1087: 42,1798-12-24,1798,Ж,Taciana Skawyszówna,6,Ostrów
+545,1087: 42,1798-12-29,1798,Ж,Akufia Strelcowa,26,Ostrów(?)
+546,1087: 42,1799-01-10,1799,Ж,Ksienia Skawyszowa,21,Ostrów(?)
+547,1087: 42,1799-01-11,1799,М,Harasim Pryszczepczyk,1,Ostrów(?)
+548,1087: 42об,1799-01-17,1799,М,Sciepan Żorawin(?),60,Drycyna
+549,1087: 42об,1799-01-17,1799,М,Sawciey(?) Pryjomka,2,Ostrów(?)
+550,1087: 42об,1799-01-29,1799,М,Janka Mazanik,1,Ostrów
+551,1087: 42об,1799-01-29,1799,Ж,Anna Kanaszowa,36(?),Drycyna
+552,1087: 42об,1799-01-30,1799,М,Pawluk Staruszczyk(?),70,Drycyna
+553,1087: 42об,1799-03-04(?),1799,М,Andrzey […]nik,9,Drycyna(?)
+554,1087: 42об,1799-03-20,1799,М,Janka Waźnik,34,Drycyna
+555,1087: 43,1799-03-29,1799,Ж,Zofia Mazanikowa,21,
+556,1087: 43,1799-04-18(?),1799,Ж,Paraska Bliźniukowa,43,
+557,1087: 43,1799-04-19,1799,Ж,Anna Mazanikowa,40,
+558,1087: 43,1799-05-15,1799,Ж,Natalia Szkrobowa(?),56,
+559,1087: 43,1799-06-[…],1799,Ж,Fiokła Skawyszowa(?),23,Ostrów
+560,1087: 43,1799-06-12,1799,М,Raman Bliźniuk,2,Drycyna
+561,1087: 43,1799-09-02,1799,Ж,Ulana Pryjomkowa,60,
+562,1087: 43,1799-11-07,1799,М,Jawmien Zienowczyk(?),1,
+563,1087: 43об,1799-11-12,1799,М,Janka Cimonczyk(?),1,Drycyna
+564,1087: 43об,1799-11-23,1799,М,Mina Strelcow,70,Ostrów(?)
+565,1087: 43об,1799-12-22,1799,Ж,Anna Strelcówna,1,Drycyna
+566,1087: 43об,1800-01-02,1800,Ж,Justyna Kowalczukowa(?),57,Drycyna
+567,1087: 43об,1800-01-05,1800,Ж,Natalla Cimonczykowa,32,Drycyna
+568,1087: 43об,1800-01-10,1800,М,Aftanazi Komlik,70,Drycyna
+569,1087: 43об,1800-01-13,1800,М,Patap Pryjomka(?),1,Ostrów
+570,1087: 44,1800-01-28,1800,М,Andrey(?) Makowiec,70,Drycyna(?)
+571,1087: 44,1800-01-30,1800,Ж,Maria Daraszowa,40,Drycyna(?)
+572,1087: 44об,1800-02-03,1800,М,Raman Pryszczep(?),40,Ostrów
+573,1087: 44об,1800-02-03,1800,М,Matasz Niemahay,1,Drycyna
+574,1087: 44об,1800-02-05,1800,Ж,Ahafia Łowczykowa,30,Drycyna
+575,1087: 44об,1800-02-05,1800,Ж,Kaciaryna Łowczykówna,5,Drycyna
+576,1087: 44об,1800-02-09,1800,Ж,Ullana Łowczykowa,40,Drycyna
+577,1087: 44об,1800-02-12,1800,М,Skurat Mazanik,1,Kwida(?)
+578,1087: 44об,1800-02-12,1800,М,Ławren Niemahay,70,Drycyna
+579,1087: 45,1800-02-14,1800,Ж,Małania Gierszonowa(?),45,Drycyna
+580,1087: 45,1800-02-14,1800,М,Teodor Pryszczepczyk,3,Ostrów
+581,1087: 45,1800-02-15,1800,М,Teodor Waźnik,1,Drycyna
+582,1087: 45,1800-02-19,1800,М,"Awtawi(?), сын Janka Sparanik(?)",1,Drycyna
+583,1087: 45,1800-02-21,1800,Ж,Natalia Łowczykowa,60,Drycyna
+584,1087: 45,1800-02-26,1800,Ж,Małania Cimomonczykowa,1,Drycyna
+585,1087: 45,1800-02-29,1800,Ж,Pałahia Łowczykówna,1,Drycyna(?)
+586,1087: 45,1800-03-09,1800,М,Wterapont Strelcow,5(?),
+587,1087: 45об,1800-04-09,1800,Ж,Taciana Komlikowa,60,Drycyna
+588,1087: 45об,1800-05-02,1800,Ж,Kaciaryna Komlikówna,2,Drycyna
+589,1087: 45об,1800-05-05,1800,Ж,Taciana Waźnikówna(?),1,Drycyna
+590,1087: 45об,1800-05-13,1800,Ж,Zinowia Chocinowa(?),28,Ostrów
+591,1087: 45об,1800-05-23,1800,Ж,Adocia Mazanikówna,2,Drycyna
+592,1087: 45об,1800-06-21,1800,М,Dziemian Łowczyk,70,Drycyna
+593,1087: 45об,1800-07-14,1800,М,Leon Łabanok,60,Drycyna
+594,1087: 46,1800-08-11,1800,Ж,Daria Sławyszówna(?),6,Ostrów
+595,1087: 46,1800-09-05,1800,Ж,Taciana Mazanikówna,5,Hruda(?)
+596,1087: 46,1800-09-09,1800,М,Wasil Mazanik,3,Hruda(?)
+597,1087: 46,1800-09-26,1800,М,Iwan Strelcow,3,Hruda(?)
+598,1087: 46,1800-11-03,1800,М,Kondrat Bliźniuk,1,Drycyna
+599,1087: 46,1801-01-02,1801,Ж,Paładzia Żorawina(?),65,Drycyna
+600,1087: 46,1801-01-02,1801,Ж,Paraska Wieraszczukowa,45,Drycyna
+601,1087: 46об,1801-01-22,1801,Ж,Kaciaryna Roszczynówna(?),1,Drycyna
+602,1087: 46об,1801-01-29,1801,Ж,Zinowia Bajkówna(?),13,Drycyna
+603,1087: 46об,1801-02-15,1801,М,Ławren Niemahaj,50,Drycyna
+604,1087: 46об,1801-02-23,1801,Ж,Ksienia(?) Przyjomkówna(?),1,Ostrów
+605,1087: 46об,1801-02-27,1801,М,Selewestr Łapienica,7,Drycyna
+606,1087: 46об,1801-03-02,1801,М,Onisim Sikow(?),1,Drycyna
+607,1087: 46об,1801-03-05,1801,Ж,Ahafia(?) Chaminiczykówna,1,Hruda(?)
+608,1087: 46об,1801-03-13,1801,Ж,Taciana Makawcowa,50,Drycyna
+609,1087: 47,1801-03-14,1801,Ж,Awdolia Batuszówna(?),1,Drycyna
+610,1087: 47,1801-03-17,1801,М,Sak(?) Sławysz(?),1,Drycyna
+611,1087: 47,1801-03-19,1801,Ж,Kaciaryna Mazanikówna,2,Drycyna
+612,1087: 47,1801-03-21,1801,Ж,Chowra Batuszyna(?),40,Drycyna
+613,1087: 47,1801-03-26,1801,Ж,Pakila(?) Kryścowówna(?),18,Drycyna
+614,1087: 47,1801-04-02,1801,Ж,Maryna Kazakowa,50,Ostrów
+615,1087: 47,1801-04-19,1801,Ж,Nastazia Chaminiczykowa,15(?),Drycyna
+616,1087: 47об,1801-04-20,1801,Ж,Taciana Przyjomkowa(?),40,Drycyna
+617,1087: 47об,1801-04-21,1801,Ж,Nascia Waźnikowa(?),60,Drycyna
+618,1087: 47об,1801-05-02,1801,Ж,Paraska Przyjomkowa(?),20,Ostrów
+619,1087: 47об,1801-05-05,1801,М,Semion Waźnik(?),4,Drycyna
+620,1087: 47об,1801-05-06,1801,Ж,Jawdocia(?) Rudówna(?),3,Drycyna
+621,1087: 47об,1801-05-08,1801,Ж,Achima(?) Łowczykówna,3,Drycyna
+622,1087: 47об,1801-05-10,1801,Ж,Marcela Batuszówna,7,Drycyna
+623,1087: 47об,1801-05-12,1801,Ж,Anna Łabankówna,9,Drycyna
+624,1087: 47об,1801-05-13,1801,Ж,Teodora(?) Mazanikówna,5,Drycyna
+625,1087: 48,1801-05-13,1801,М,Janko Waźnik,40,Drycyna
+626,1087: 48,1801-05-14,1801,М,Anisim Wieraszczuk(?),1,Drycyna
+627,1087: 48,1801-05-29,1801,М,Sciepan Sławysz(?),23,Drycyna
+628,1087: 48,1801-06-02,1801,М,Sawka Prachorow(?),60,Drycyna
+629,1087: 48,1801-06-05,1801,Ж,Jowta(?) Zenowczykówna,1,Drycyna
+630,1087: 48,1801-06-13,1801,Ж,Jewkanija(?) Kanaszówna,3,Drycyna
+631,1087: 48,1801-06-16,1801,Ж,Marcela Niemahajówna,2,Drycyna
+632,1087: 48,1801-06-17,1801,М,Dziemis(?) Starupczyk(?),1,Drycyna
+633,1087: 48,1801-06-19,1801,Ж,Daria Waźnikówna(?),4,Drycyna
+634,1087: 48,1801-06-22,1801,М,Sidor Makawiec,2,Drycyna
+635,1087: 48об,1801-06-22,1801,М,Hryhory Roszczyn(?),2,Drycyna
+636,1087: 48об,1801-06-25,1801,М,Michał Bonkiewicz(?),1,Drycyna
+637,1087: 48об,1801-06-29,1801,Ж,Ewa Staruszczykówna(?),3,Drycyna
+638,1087: 48об,1801-07-09,1801,Ж,Taciana Łowczykówna,1,Drycyna
+639,1087: 48об,1801-07-12,1801,Ж,Jochenia(?) Chatlanówna(?),2,Drycyna
+640,1087: 48об,1801-07-15,1801,М,Niesciar Makowicz/Makowiec(?),7(?),Drycyna
+641,1087: 48об,1801-07-26,1801,М,Jhnat Pryjomka(?),3,Drycyna
+642,1087: 48об,1801-07-26,1801,Ж,Daria Łabankówna,4,Drycyna
+643,1087: 48об,1801-07-28,1801,М,Ściepan Kuzin/Huzin(?),2,Drycyna
+644,1087: 48об,1801-08-02,1801,Ж,Paraska Kuzinówna/Huzinówna(?),7(?),Drycyna
+645,1087: 48об,1801-08-09,1801,Ж,Anna Mazanikówna,3,Drycyna
+646,1087: 49,1801-08-13,1801,М,Chwiedor […]skawycz/Stawycz(?),50,
+647,1087: 49,1801-08-29,1801,М,Jakow Batusza,3,Drycyna
+648,1087: 49,1801-08-29,1801,Ж,Anna Mazanikówna,2,Drycyna
+649,1087: 49,1801-09-02,1801,М,Jahko(?) Łabanok,2(?),Drycyna
+650,1087: 49,1801-09-05,1801,М,Paweł Pryjomka,1,Łozkowa(?)
+651,1087: 49,1801-09-12,1801,М,Janko Mazanik,1,Uruda(?)
+652,1087: 49,1801-09-16,1801,М,Jak.(?) Mazanik,1,Drycyna
+653,1087: 49,1801-09-21,1801,Ж,Fiadora Rudowa,60,Drycyna
+654,1087: 49,1801-10-03,1801,М,Michał Bonkiewicz(?),1,Drycyna
+655,1087: 49,1801-10-19,1801,Ж,Paraska Mazanikówna,3,Drycyna
+656,1087: 49об,1801-10-30,1801,Ж,Daria Kowalczukówna,9,Drycyna
+657,1087: 49об,1801-11-06,1801,М,Kiryk Skawycz/Stawycz(?),8,Drycyna
+658,1087: 49об,1801-11-06,1801,Ж,Maria Skawyczówna/Stawyczówna(?),6,Drycyna
+659,1087: 49об,1801-11-08,1801,М,Awerka Łabanok,1,Drycyna
+660,1087: 49об,1801-11-12,1801,М,Ściepan Szyka(?),60,Drycyna
+661,1087: 49об,1801-11-14,1801,М,Artemi Kowalczuk,1,Drycyna
+662,1087: 49об,1801-11-14,1801,Ж,Akafia Batuszówna,3,Drycyna
+663,1087: 49об,1801-11-16,1801,Ж,Paraska Chaminczykowa,50,Drycyna
+664,1087: 49об,1801-11-20,1801,Ж,Paraska Skawyczówna/Stawyczówna(?),7,Drycyna
+665,1087: 50,1801-11-21,1801,М,Jewdakim Skawycz/Stawycz(?),3(?),Drycyna
+666,1087: 50,1801-12-03,1801,Ж,Anna Łabankowa,60,Drycyna
+667,1087: 50,1801-12-16,1801,Ж,Katarzyna Łabankowa,40,Drycyna
+668,1087: 50,1801-12-23,1801,Ж,Natalla Kuzinowa/Huzinowa(?),30,Drycyna
+669,1087: 50,1801-12-25,1801,М,Aleksander Pryjomka,1,Łozkowa(?)
+670,1087: 50,1802-01-07,1802,М,Hryszka Waźnik,60,Drycyna
+671,1087: 50,1802-01-10,1802,Ж,Zienowia Komlikówna,1,Drycyna
+672,1087: 50,1802-01-15,1802,М,Leon Skawycz/Stawycz(?),40,Drycyna
+673,1087: 50об,1802-02-17,1802,М,X. Teodor Wasilewski,72,
+674,1087: 50об,1802-02-21,1802,Ж,Prosia Łabankówna,3,Drycyna
+675,1087: 50об,1802-03-02,1802,М,Fabian Waźnik,30,Ostrów
+676,1087: 51,1802-03-13,1802,Ж,Zinowia Waźnikówna,7(?),Drycyna
+677,1087: 51,1802-03-29,1802,Ж,Ewdokija Makawcówna,1,Drycyna
+678,1087: 51,1802-04-03,1802,М,Cimoch Pryjomka,35,Drycyna
+679,1087: 51,1802-04-05,1802,М,Hryhory Cimończyk(?),1,
+680,1087: 51,1802-04-15,1802,Ж,Taciana Niemahajówna,2,
+681,1087: 51,1802-06-09,1802,Ж,Ulyjana(?) Niemahajowa,40,Drycyna(?)
+682,1087: 51,1802-09-03,1802,Ж,Marcela Wieraszczakówna(?),1,Drycyna
+683,1087: 51,1802-09-26,1802,Ж,Marya Wieraszczakówna(?),1,Drycyna(?)
+684,1087: 51,1802-09-28,1802,Ж,Anna Wieraszczakowa(?),27,Drycyna(?)
+685,1087: 51об,1802-09-30,1802,Ж,Edokija Niemahajówna,2,
+686,1087: 51об,1802-10-02,1802,М,Jakow Sielkowicz/Siekowicz(?),60,
+687,1087: 51об,1802-10-09,1802,М,Pankrat Makawiec,1,Drycyna
+688,1087: 51об,1802-10-25,1802,М,Chwiedar Bonkiewicz(?),40,Drycyna
+689,1087: 51об,1802-11-04,1802,М,Paweł Skawycz/Stawycz(?),2,Drycyna
+690,1087: 51об,1802-11-15,1802,Ж,Paraska Niemahajówna,3,Drycyna
+691,1087: 51об,1802-12-07,1802,М,Jhnat Niemahaj,6,Drycyna(?)
+

@@ -1,0 +1,1673 @@
+# Смиловичи (Успенская церковь) — Успенская церковь, униатская · Минское воеводство, с 1793 г. Игуменский уезд
+# Индекс метрических записей 1725–1797. Проект «Янка | Janka».
+
+Как пользоваться: загрузите этот файл в Claude, ChatGPT или другой ИИ и задавайте вопросы,
+например: «Найди все записи об одной семье и построй её родословную».
+
+Что внутри: три таблицы в формате CSV (разделитель — запятая).
+- Крещения: дата (ГГГГ-ММ-ДД), пол (С — сын, Д — дочь), имя ребёнка, родители, фамилия как в книге,
+  деревня, восприемники (кумовья).
+- Браки: жених и невеста (М — молодой/ая, В — вдовец/вдова, Д — девица), откуда, свидетели.
+- Погребения: умерший, возраст, деревня.
+- «Лист»: номер дела и лист или кадр.
+- «(?)» — неуверенное чтение. Имена даны так, как в книге: по-польски, по-русски или в обеих формах.
+
+## Крещения
+№,Лист,Дата,Год,Пол,Имя ребёнка,Имя при миропомазании,Отец,Мать,Фамилия (как в книге),Деревня / откуда кумовья,Восприемник,Восприемница
+1,1065: 1,1725-??-??,1725,Д,Katerzyna,,Łazarz,Matrona,Krukow,Griwa,Dawyd z Zalesia,Theodora woytowa z Zalesia
+2,1065: 1,1726-01-09,1726,С,Jan,,Jhnat,Chadora,Łapka,Smiłowicze,Paweł Rudkouski,Tosia Młynarzowna Smiłowicka
+3,1065: 1–1об,1726-01-16,1726,Д,Tatiana,,Simeon,Warusza,Sosnowski,Snieżki,Fiedor Haponowicz,Krystyna Oleynikowa
+4,1065: 1–1об,1726-02-14,1726,Д,Agata,,Jan,Theodora,Ałyfierczyk,Dubrowka,Bazyli Ałychierczyk,Xienia Bozskowa
+5,1065: 1–1об,1726-03-03,1726,С,Kazimierz,,Alexandr,Matrona,Niecieiewski,,P: Samuel Bohdanowski,P: Helena Carykowiczowa
+6,1065: 1об–2,1726-04-12,1726,С,Terenti,,Jan,Pelagia,Winnik,Dubrowka,Miechied Ałychierczyk,Ahapa Patapowa z Dubrowki
+7,1065: 2,1726-04-14,1726,С,Bazyli,,Stefan,Awdoty,Krukow,Griwa,Dziemid brat iego młodszy Krukow,Zinowia Jwanowa z Hrywy
+8,1065: 2,1726-06-19,1726,Д,Akilina,,Audi,Łukieria,Sawin,Zalesie,Asip Karzun,Kacieryna Krukowa niewiestka
+9,1065: 2об,1726-06-30,1726,С,Leon,,Siemion,Theodora,Haczkow,,Marko z Pakalina,Anna Czernikowa z Smiłowicz
+10,1065: 2об,1726-07-10,1726,Д,Marianna,,Jan,Eudoxia,Pytczyk,,Samuel Bohdanowski,Pelagia Pietuszkowa
+11,1065: 2об–3,1726-07-20,1726,С,Emeljan,,Anton,Paraska,Klimow Samsonow,Draczkowo,Jwan Turłakowic,Kasia Małuczyna
+12,1065: 3,1726-08-07,1726,С,Eusebiusz,,Konrad,Jryna Biziukowna,Kruk,Wierzlas,Josif Mołczan,Anna Huszczanka
+13,1065: 3об,1726-09-08,1726,Д,Mariia,,Prokop,Theodora,Sudak,Żurawkowicze,Maysiey Andrejow z Bierażka,Marianna Boiarka
+14,1065: 3об,1726-09-25,1726,Д,Tatiana,,Nikita,Theodora,Haczok,,Theodor Suchinicz,Krystyna Zielenkiewiczowa
+15,1065: 3об–4,1726-09-25,1726,С,Jan,,Andrzej,Aksinia,Pinczuk,,Jan Czajkowski z Szpitala,Marianna Łapianka z Szpitala
+16,1065: 4,1726-10-16,1726,Д,Paraskiewia,,Andrzej,Agata,Korzun,,Emeljan Wowczok,Posia Pietuszkowa
+17,1065: 4,1726-10-26,1726,Д,Paraskiewia,,Jwan,Kacieryna,Kamieyka,Suki(?),Nikasor Krukow z Zalesia,Łukieria Sawina niewiestka z Zalesia
+18,1065: 4об,1726-11-??,1726,Д,Paraskiewia,,Theodor,Paraskiewia,Suchinczyk,Smiłowicze,Jan Mironowicz chromy,Marianna Kozłowa
+19,1065: 4об,1726-11-06,1726,С,Josef,,Isizor,Apollonia,Jaskow,Żurawkowicze,Konrad Ahaponow,Eudoxia Ameljanowa
+20,1065: 4об–5,1726-11-06,1726,С,Joaniki,,Estachi,Jeuhenia,Sosnowski,Snieżki,Prokop Lisica z Zamostocza,Xienia Wowczkowa
+21,1065: 5,1726-11-20,1726,С,Hryhori,,Piotr,Agata Lisowska Garcarzowa,Garcarz,,Paweł Rudkowskiuca,Anna Jaroszewiczowna
+22,1065: 5,1726-11-25,1726,С,Hregory,,Trofim,Wiera,Samsonow,Draczkowo,Jasko Maximow z Lada,Helena Arechowa z Draczkowa
+23,1065: 5–5об,1726-11-27,1726,С,Jakub,,Aftianazy,Fruzyna,Karzun,,Emellian Wowczok,Prosia Alexieicha z Słobody
+24,1065: 5об,1726-11-29,1726,Д,Katharzyna,,Kondrat,Mariia,Starcow,Bereżek,Miechied Ałychierczyk,Eudoxia Buraczkowa
+25,1065: 5об,1727-01-08,1727,Д,Mełania,,Wasili,Mariia,Meleszkow,,Theodor Krysin,Ahapa Szydłowska
+26,1065: 6,1727-01-22,1727,С,Makary,,Jzyhnat,Maryia,Kamieyka,,Josif Mouczan,Krystyna Pietrusiowych
+27,1065: 6,1727-02-02,1727,Д,Xienia,,Nazar,Helena,Jaskowy,Żurawkowicze,Eufimi Niezewiec,Łukieria Ahaponowych z Żorawkowicz
+28,1065: 6,1727-02-12,1727,С,Parfien,,Apanas,Uscinnia,Rudy,,Jeuchim Niezawiec,Łukieria Ahaponowych
+29,1065: 6об,1727-02-19,1727,Д,Maryanina,,Piotr,Mariia,Pastuch,Draczkowo,Paweł Małuczyn,Łuca Hryszkowa
+30,1065: 6об,1727-03-14,1727,С,Jan Konrad,,Stefan,Polia (Posia),Pietuszok,,Samuel Bohdanowski,Jeudokia Soczywicowna
+31,1065: 7–7об,1727-03-21,1727,Д,Daryia,,Supron,…,Maszewicz,Dworzec,Michał ..nowicz; x. Barku.. Malewicz,Ziecza Chw..rowa; panna Johanna Maliewska
+32,1065: 6об,1727-04-16,1727,С,Marcin,,Kondrat,Tatiana (?),Jaskowy,Żurawkowicze,… ..czok,Pełahia Hryhorowa
+33,1065: 7,1727-06-03,1727,Д,Theodosia,,S..n,Eudokiia,Krukow,Griwa,Jarmak Arechow z Draczkowa,Sałomiea Achremowa z Hrywy
+34,1065: 7,1727-06-18,1727,С,Piotr,,Mefthodi,Praxeda,Ałychierczyk,,Audziey Ałychierczyk,Eufrosinia Siwczykowa
+35,1065: 7об,1727-07-16,1727,С,Gabryel,,Mark,Xienia,Ciwun,Dubrowka,Jan Hu..kiez (kicz) z Dubrowki,Daryia Zawrenicha z Dubrowki
+36,1065: 7об–8,1727-08-06,1727,С,Stefan,,Łukian,Wasiliia,Kamieyka,,Fiedor Sciepanow,Łukierija Audziejowa
+37,1065: 8,1727-08-06,1727,С,Stefan,,Patap,Ahapa Zankowa,,Żurawkowicze,Pauluk Cyhanok z Żurawkowicz,Natalia Niezawcowa z Żurawkowicz
+38,1065: 8,1727-08-06,1727,С,Stefan,,Jan,Eudxiia,Pourak,,Simeon Młynarz ..wicki,Anna Kobiernikowa
+39,1065: 8об,1727-08-13,1727,Д,Eudokia,,Kurey,Eudokiia,Lewonowicz,Snieżki,Fiedor Wowczok,Ahapa Kaleniczycha
+40,1065: 8об,1727-11-12,1727,С,Stefan,,Sydor,Xenia,Kazyrka,,Nikifor Małażewski,Ahafiia Korzunowa Andrzeiowa
+41,1065: 9,1727-11-12,1727,С,Paweł,,Theodor,Jeuhenia,,,Dawyd Kuzku,Theodora Alchowikowa
+42,1065: 9,1728-01-14,1728,С,Jermiła,,Jewstafi,Jeuhenia,Sasnowski,,Prokop Lisica,Xienia Wowczkowa
+43,1065: 9об,1728-02-03,1728,С,Bazyli,,Ameljan,Agata,,,Jan Arcimowicz,Tosia Rucka
+44,1065: 9об,1728-02-??,1728,С,Symeon,,Onisim,Julianna,Saranczuk,,Dimitry Grudzinski,Ahafia Szczerbakowa
+45,1065: 9об–10,1728-02-11,1728,Д,Ahafia,,Stefan,Maryna,Dowhopoł,,Ławrenty Stłowy Kobiernik,Praxeda Turłajowa
+46,1065: 10,1728-02-11,1728,Д,Ahafia,,Stefan,Ahafiia,Kruk,,Timoftey Huszczyn,Salomea Achremowa
+47,1065: 10,1728-02-18,1728,Д,Ahafia,,Jakow,Mariia,Karzun,,Siemion Karzun,Ahafia Korzunowa Andreiowa
+48,1065: 10об,1728-02-24,1728,Д,Ahafia,,Jewsewi,Domnikiia,Zankow,Żurawkowicze,Nikifor Hanczarow z Żurawkowicz,Maria Antoncowa z Żurawkowicz
+49,1065: 10об,1728-03-24,1728,С,Nikita,,Asip,Małaniia,Krukow,,Jwan Samsonow,Ahafia Krukowa z Hrywy
+50,1065: 10об,1728-04-07,1728,С,Josif,,Audi,Fotiniia,Ałychierczyk,,Wasil Zankow,Anna Mowczanowa
+51,1065: 11,1728-04-14,1728,С,Terenti,,Semion,Chrystinia,Kudzinawec,,Pan Antoni Rolewa,Katharzyna Małucka
+52,1065: 11,1728-04-14,1728,Д,Marya,,Karp,Łukieria,Zankow,,Eufimij Niezawiec,Matrona Sidorowa z Żorawkowicz
+53,1065: 11,1728-04-14,1728,С,Maxim,,Siemeni,,Sasnowski,,Fiedor Wowczok,Chrystina Oleynikowa
+54,1065: 11об,1728-04-25,1728,Д,Darya,,Jwan,Zinowiia,Samsonow,,Huryn Kanczewski,Ahapa Sawascieiowa Nowikowa
+55,1065: 11об,1728-05-09,1728,С,Timoftej,,Paweł,Chrystyna,Hawrylczyk,,Samius Szczerbak,Tasiu Kuzmina
+56,1065: 12,1728-05-19,1728,Д,Jryna,,Damian,Jewdokiia,Pietuszok,,Jan Doroszkiewicz mieszczanin z Smiłowicz,Jauhenia Bohdanowska
+57,1065: 12,1728-06-04,1728,Д,Filina,,Timoftei,Justyna,Lewkowicz,Smiłowicze,Stefan Czernik,Jewdokia Teodorowa
+58,1065: 12об,1728-06-12,1728,С,Piotr,,Jan,Anastasiia Wasilewskaia,Pietuszok,Smiłowicze,Stefan Czernik mieszczanin z Smiłowicz,Jewdokija Soczewicowna
+59,1065: 12об,1728-06-24,1728,Д,Akilina,,Jarosz,Jeudokiia,Sieliwonow,Klinok(?),Jakim Miechiedow z Klinka,Małania Samusiowa z Klinka
+60,1065: 12об,1728-06-30,1728,Д,Febronia,,Ftoma,Marucha,Haczok,,Nikifor Szyła,Fteodora Niezowcowna
+61,1065: 13,1728-07-06,1728,Д,Marfta,,Jhnat,Theodora,Łapka,,Theodor Suchinczyk,Theodora Haczkowa
+62,1065: 13,1728-07-07,1728,С,Ftoma,,Łazarz,Matrona,Krukow,,Dawyd Tabała,Theodora Krukowa
+63,1065: 13,1728-07-14,1728,С,Gabryel,,Nikita,Theodora,Haczok,,Jozef Slenczewski,Marya Lewkowicz
+64,1065: 13–13об,1728-07-28,1728,С,Roman,,Wasili,Maryia,Meleszkow,,Teodor Kirykow,Teodora Szydłowska
+65,1065: 13об,1728-08-04,1728,Д,Teresza,,Jozef,Fruzyna,Nieciewski,,Leon Kiszkiewicz,Katarzyna Tutarowiczowa
+66,1065: 13об–14,1728-08-04,1728,Д,Anna,,Taras,Anna,Arcimow,,Maxim Czernik; Jwan Zacharczenka,Annastazya Lewoszkiewiczowa; Anna Jewtuchowa slosarzowa
+67,1065: 14,1728-08-25,1728,Д,Wassa,,Maysei,Chima,Andreiow,,Nikifor Apanasowicz,Teodora Szydłowska
+68,1065: 14,1728-08-25,1728,Д,Ahafia,,Maysei,Chima,Andreiow,,Jewstafij Sasnowski,Jewhenia Mowczanowa
+69,1065: 14–14об,1728-08-25,1728,С,Audi / Andrzei,,Jwan,Tatiana,Miechiedow,,Paweł Soroka,Julianna Antonowa
+70,1065: 14об,1728-08-25,1728,Д,Wassa,,Simeon,Xenia,Karzun,,Macwiey Kalenik,Xenia Karzonowa
+71,1065: 14об,1728-09-08,1728,С,Moysei,,Wasil,Teodora,Zankow,Żurawkowicze,Jewchim Niezowiec,Ekataryna Kamieykowa
+72,1065: 15,1728-10-13,1728,Д,Eufrosinia,,Jan,Teodora,Ałychierczyk,,Wasilij Ałychierczyk,Marya Meleszkowa
+73,1065: 15,1728-10-20,1728,С,Marcin,,Franciszak,Anna z Nieciewskich Uszakowskiey,Uszakowski,,Pan Tomasz Boniewicz,Pana Zofia Walkonowska
+74,1065: 15об,1728-11-17,1728,С,Jan,,,Xenia,,,Marko Wasilewski,Pani Maryanna Bohdanowska
+75,1065: 15об,1728-11-24,1728,Д,Katarzyna,,Wasili,Jewdokiia,Ałychierczyk,,Miechied Ałychierczyk,Maryia Karzunowa
+76,1065: 15об–16,1728-12-01,1728,С,Jakow,,Nazari,Helena,,,Jewfimi Niezawiec,Łukieryia Ciszkowa
+77,1065: 16,1728-12-15,1728,Д,Anna,,Ihnati,Maryia,Kamieykow,,Josif Mowczanow,Chrystyna Pietrusiowych
+78,1065: 16,1729-01-15,1729,Д,Tatiana,,Lewon,Teodora,Hawrylczyk,,Meftodi Ałychierczyk,Tatiana (H/Js)eycz(ka)
+79,1065: 16об,1729-01-17,1729,Д,Tatiana,,Syła,Anastasiia Burakowna,Samusiow,,Wasili Meleszkow,Paraskiewia Turłajowa
+80,1065: 16об,1729-01-25,1729,С,Hrehory,,Teodora,Praxeda,Łaman Suchina,,Marcin Dunay,Pana Maryanna Mironowiczowna
+81,1065: 17,1729-02-02,1729,С,Jan,,Alexandr,,Nieciewski,,Samuel Bohdanowski,Panna Maryanna Carykowiczowna
+82,1065: 17,1729-02-02,1729,С,Efrem,,Prokopi,Teodora,Sudak,,Paweł Ahaponow z Żorawkowicz,Anna Jaroszowa z Żorawkowicz
+83,1065: 17об,1729-02-13,1729,С,Nikifor,,Jakow,Xenia Woronianka,Karzun,,Jwan Karzun,Eufrosinia Karzunowa
+84,1065: 17об,1729-02-19,1729,С,Onisim,,Konrad,Mariia,Starcow,,Meftodij Ałychierczyk,Maryna Meleszkowa
+85,1065: 17об,1729-02-22,1729,С,Leon,,Stefan,Poloniia,Pietuch,Smiłowicze,Hryhory Kratok,Jewhenia Jaroszewiczowa
+86,1065: 18,1729-03-23,1729,С,Kiryłła,,Siemion,Pałahiia,Hirynski,,Jwan Kamieyka,Ekataryna Sawy synowa z Zalesia
+87,1065: 18,1729-03-25,1729,Д,Matrona,,Jhnat,Maryna,Krukow,,Fedor Jewchimow,Justyna Kamieykowa
+88,1065: 18,1729-04-13,1729,Д,Teodora,,Paweł,Mariia,Nowik,Walewacze,Siemion Hirynski,Chadora Krukowa
+89,1065: 18об,1729-05-31,1729,Д,Elena,,Jozef,Anna,,,Wasili Budzinski,Anna Sankiewiczowa
+90,1065: 18об,1729-06-??,1729,С,Karp,,Simoni,Teodora,Ałychierczyk,,Meftodij Ałychierczyk,Anna Mołczanowa
+91,1065: 18об–19,1729-06-06,1729,С,Nikifor,,Symon,Nataliia,Andrzejow,,Aftanasij Dawidowicz,Ekateryna Apanowa
+92,1065: 19,1729-07-15,1729,С,Hawryił,,Jan,Jewdokiia,Pytczyk,,Damian Pietuszok,Maria Kopszakowa
+93,1065: 19,1729-07-20,1729,Д,Maryna,,Andrzej,Ahafiia,Karzun,,Ameljan Wowczok,Xenia Karzunowa
+94,1065: 19,1729-08-16,1729,С,Maciej,,Filimon,Jewhienia,Gieruina,,Jan Burak,Eufrosinia Siuczykowa
+95,1065: 19об,1729-08-31,1729,С,Paweł,,Petr,Chrystyna,Nowik,,Stefan Pietuszok,Justyna Dembska
+96,1065: 80,1729-09-16,1729,С,Jozefat Michał,,W.O. Jan,[неразборчиво] z Zubowiczow,Szafałłowicz,,"JP Jan Swientorzecki, mieczny woiewodstwa Minskogo",[неразборчиво]; Weryha
+97,1065: 19об–20,1729-10-07,1729,Д,Brygita,,Władysław,Maryana z Wiernikowskich Rudanskiej,Rudanski,,JP Roman Mentycki; JP Krzysztof Zubkowski; JP Leon Michniewicz,"JP Konstancya Kostrowicka, podczaszyna Witebska; JP Marianna Bohdanowska; JP Maryanna Mironowiczowa"
+98,1065: 20,1729-10-09,1729,Д,Charitina,,Mark,Regina,Wasilewski,,Pan Antoni Lisicki; Damian Pietuszok,Pani Helena Carykowiczowa; Maryia Alexandrowiczowa
+99,1065: 20,1729-10-12,1729,С,Filipp,,Mina,Hrypina,Kazyrka,,Nikifar Małażewski,Ahafia Karzunowa
+100,1065: 20об,1729-11-30,1729,Д,Katarzyna,,Lukian,Wasa,Kamieyka,,Fiedor Sciepanow,Łukierya Audiowa z Zalesia
+101,1065: 20об,1729-12-07,1729,С,Aftanasi,,Jsidor,Xeniia,Kazyrka,,Nikifor Małażewski,Ahafia Korzunowa
+102,1065: 20об,1729-12-21,1729,Д,Łukia,,Meftodi,Paraskowiia,Ałychierczyk,,Audij Ałychierczyk,Eufrosinia Siwczykowa
+103,1065: 21,1730-01-01,1730,Д,Anna,,Leon,Ludowika z Buchowieckich,Michniewicz,,JP Jgnacy Balehowicki; JP Franciszek Przeradowski,JP Katarzyna Rudanska; JP Anna Rudanska
+104,1065: 21,1730-01-27,1730,С,Aftanasi,,Wasili,Mariia,Mieleszkow,,Fteodor Kirykow,Fteodora z Szydłowskieyo Szczotczyna
+105,1065: 21,1730-01-27,1730,С,Pilip,,Emeljian,Fteodora,Ałychierczyk,,Marcin Rewic/eka,JP Katarzyna Rudanska
+106,1065: 21об,1730-02-15,1730,Д,Ahafia,,Karnei,Łukieriia,Kruk,,Eustafij Auczynnik,Fteodora Hauryłowa pasierbica
+107,1065: 21об,1730-07-06,1730,С,Andrzei,,Bazyli,Xienia Kaczynska Karewina,Karewa,,Marko Wasilewski,Akilina Alexandrowiczowna
+108,1065: 21об–22,1730-07-16,1730,Д,Mariia,,Barys,Alena,Buhaj,,Pawieł Małucha,Łuca kulhawa
+109,1065: 22,1730-08-16,1730,Д,Julianna,,Simon,Fteodora,Ałychierczykow,,Meftodij Ałychierczyk,Anna Mowczanowa
+110,1065: 22,1730-09-24,1730,Д,Wiara,,Jwan,Ahafiia,Kamejka,,Wasil Pietrusiow,Kacieryna Mowczanowa
+111,1065: 22–22об,1730-12-27,1730,С,Josif,,Karp,Łukieryia,Zankow,Żurawkowicze,Audij Ałychierczyk,Matrona Krzysztofowna
+112,1065: 22об,1731-01-03,1731,Д,Melania,,Paweł,Justyna,Łatuszka,,Jewmien Ciereszkow,Prosia Chaminaja z Słobody
+113,1065: 22об,1731-01-07,1731,С,Jan,,Jewsewi,Anastasiia,Strach,,Daniel Karatkanozka,Fteodora Szydłowskowna
+114,1065: 23,1731-06-06,1731,С,Nikifor,,Kondrat,Mariia,Andreiewicz,,Meftodij Ałychierczyk,Ewdokia Ruiakowa
+115,1065: 23,1731-06-??,1731,Д,Fteodosia,,Symon,Agata,Pastuch,,Jan Arcimowicz,Tosia Korbutowa
+116,1065: 23,1731-06-27,1731,С,Jan,,Audi,Fotiniia,Ałychierczyk,,Jwan Karzun,Katarzyna Krolikowska
+117,1065: 23–23об,1731-06-28,1731,С,Jewsewi,,Fillip,Tatiana,Ciereszkow,,Patap Ciereszkow,Xenia Samusiowa z Sł. Łohowskiey
+118,1065: 23об,1731-07-01,1731,С,Jan,,Moysej,Chima,Andreiewicz,,Siemion Sosnowski,Chwiesia Szczotczyna
+119,1065: 23об,1731-07-11,1731,Д,Marta,,Jakow,Xeniia,Karzun,,Jwan Karzun,Prosia Karzunowa
+120,1065: 23об–24,1731-08-15,1731,С,Michej,,Amielan,Katarzyna,Hadunczyn,,Michałko Barodyko,Jeuhenia Jewsiejewa
+121,1065: 24,1731-10-07,1731,Д,Charytyna,,Manuył,Matrona,Bażok,Żurawkowicze,Mikita Kłaczok,Anna Niezawcowa
+122,1065: 24,1731-11-24,1731,С,Andrzej,,Maksim,Tatiana,Kasacz,,Semion Bozko,Theodyra Kasaczowa
+123,1065: 24об,1732-02-22,1732,Д,Jehenia,,Stefan,Pełahiia,Pietuszok,,Samuel Bohdanowski,Maryianna Bohdanowska
+124,1065: 24об,1732-02-29,1732,С,Prokopi,,Jwan,Jewdokiia,Hniedczycz,Griwa,Wasil Hniedczycz,Małania Tietiuchowa
+125,1065: 25,1732-03-01,1732,Д,Jewhenia,,Łukian,Pełahiia,Waszczeczeczka,,Ciszko Kapszak,Justyna Kudzinowa
+126,1065: 25,1732-03-03,1732,С,Wasilisk,,Jan,Anastasiia,Pietuszok,,Stefan Czernik,Anna Hertmanowa
+127,1065: 25–25об,1732-03-03,1732,С,Herasim,,Piotr,Alesia,Pszonka,,Maciey Kondratow,Xenia Karzunowa
+128,1065: 25об,1732-03-05,1732,С,Bohdan,,Dziemid,Xenia,Kruk,,Cimoch Huszcza,Łukieria Awdziejowa z Zalesia
+129,1065: 25об,1732-03-15,1732,Д,Maryia,,Wasili,Tatiana,Zanka,,Ewfimij Nieżewiec,Ekateryna Kamieykowa
+130,1065: 26,1732-03-23,1732,С,Sebestian,,Ciszka,Maryia Pietuszkowna,Kapszak,,Sebestian Soczewic,Anna Pietuszkowna Hertmanowa
+131,1065: 26,1732-03-25,1732,Д,Teodora,,Jwan,Ewfrosiniia,Kanczewski,,Jwan Samsonow z Hrywy,Xenia Szczotczyna
+132,1065: 26–26об,1732-04-18,1732,С,[не указано],,Alexi,Helena,Soczewic,Smiłowicze,Maxim Czernik,Jewdokia Pietuszkowa
+133,1065: 26об,1732-05-01,1732,С,Jan,,Paweł,Anna,Marcinkiewicz,,JP Herman Miller; Aftanasij Dawidowicz,Jewdokia Czernikowa; Panna Tatiana Kudzinowna
+134,1065: 27,1733-02-14,1733,Д,Nastazya,,Stefan,,Aleynik,Smiłowicze,Maxim Czernik mieszczanin z Smiłowicz,Anna Hoyszypkowa
+135,1065: 27,1733-04-04,1733,Д,Pałahia,,Maxim,Chwiesia,Niescierczyk,Żurawkowicze,Jawchim,Taciana
+136,1065: 27,1733-11-17,1733,С,Jan,,Jwan,,Mironow,Słoboda Ladzieńska,Hryszka Supronow,Alżucha z Sł. Liadzienskiey
+137,1065: 27об,1733-12-13,1733,С,Stefan,,Patap,Kulina,,Dubrowka,Jwan Kuzminczyk,Paraska z Dubrowki
+138,1065: 27об,1733-12-17,1733,Д,Nastazya,,Jan,,Hatman,Smiłowicze,Johan,Panna Wiktorya Bohdanowska
+139,1065: 27об,1733-12-19,1733,С,Sawasciey,,Ciszka,Mariia,,Smiłowicze,Sawasciey Saczynica,Anna Hertmanowa z Smiłowicz
+140,1065: 28,1734-01-10,1734,Д,Hanna,,Wasil,Uliana,Mieleszczyk,Smiłowicze,Maxim Czernik,Chwiesia Szydłowska
+141,1065: 28,1734-02-14,1734,С,Siamion,,Kurlia,Axinia,,Snieżki,Jwan Sosnowski,Maria Kaleynikowa z Kaleynikow
+142,1065: 28,1734-02-21,1734,С,Jwan,,Paweł,Ahapa,Kurej,Snieżki,Jwan Karnauch,Mariia corka Kureia z Snieżek
+143,1065: 28об,1734-04-28,1734,С,Stefan,,Jwan,Euhinia,Saroka,Smiłowicze,Maxim Chamiera z Wierchlesow,Ahapa Korżunicha z Korżunow
+144,1065: 28об–29,1734-11-07,1734,Д,Teofila,,P: Jakub,Pani Wiktoriia Pastrnackaia,Pastrnacki,,"W JP Stanisław Swięcicki, starosta Daniłowski; JP Roman Mętycki, skarbnik Minski; JP Jozafat Tomaszewicz, administrator Smiłowicki","JW JP Pietronella Zawiszanka; JP Brigida z Zawiszow Swięcicka, starostina Daniłowska; JP Krystyna Fielkierzanowna"
+145,1065: 29,1735-03-23,1735,С,Alexej,,Paweł,Chrystyna,Hawrylczyk,Dubrowka,Fiedor Rabczonek z Dubrowki,Tatiana Kasaczowa z Dubrowki
+146,1065: 29об,1735-06-17,1735,С,Manuił,,Jakow,Xeniia,Karzun,,Antoni Jaroszewicz,Prosia Karzunowa
+147,1065: 29об,1735-10-17,1735,Д,Ewdokiia,,Ywan,Zosia,,,Siamion,Ewdokia z Hrywy
+148,1065: 30,1736-06-17,1736,С,Teodor,,Leon,Ludwika Michniewiczowa,,,Paweł Bohdanowski,Mariana Bohdanowska
+149,1065: 30,1736-06-28,1736,Д,Ahrypina,,Ciszka,Mariia Kapszakowa,Kapszak,Smiłowicze,Sawastyian Saczewica z Smiłowicz,Anna Hertmanowa z Smiłowicz
+150,1065: 30об,1736-07-24,1736,С,Heliasz,,Maisiej,Ahapa,Hnieczyc,Griwa,Jan Hnieczycz z Hrywy,Salomia Rawockowa z Hrywy
+151,1065: 30об,1736-07-29,1736,Д,Krystyna,,Jakub,Mariana,Kasowski,Walewacze,Hryhory Hyrynski z Waliowaczow,Ewa Krukowa z Waliowaczow
+152,1065: 30об–31,1736-08-08,1736,Д,Paraska,,Kiryk,Paładza,Katok,Dubrowka,Patapi Mowczan z Dubrowki (?),Natalia Baszkowa z Dubrowki
+153,1065: 31,1736-08-08,1736,Д,Ewdokio,,Kodrat,Aryna,Kruk,Wierzlas,Asip Mowczan z Wierchliasa,Anna Ruczewiczowa z Wierchliasa
+154,1065: 31,1736-09-05,1736,С,Moisej,,Aliexandr,Polionia,Kaczan,Lady,Pan Jan Downarowicz z Liady,Krystyna Duabowa z Liady
+155,1065: 31об,1736-10-07,1736,Д,Anastasia,,W.O. Konstantyn,Marianna z Bohdanowskich,Mironowicz,,JP Michał Łyskowski; JP Gabriel Michniewicz,JP Anna Zaw..ka; Pana Anna Sankiewiczowa
+156,1065: 31об,1736-11-21,1736,Д,Stefanida,,Paweł,Justyna,Łatuszka,,Piotr Kołaskiewicz,Eufrosinija Alexiowa Chaminoho z Sł. Łohowskiey
+157,1065: 31об–32,1736-11-21,1736,С,Matftei,,Pawluk,Jewhenia,Lewonowicz,Snieżki,Stefan Lewonowicz z Snieżek,Maryia Alenska
+158,1065: 32,1736-11-21,1736,С,Filimon,,Anton,Paraska,Samsonow,Słobódka (Jezupol),Michał Szczotka,Prosia Kanczenska z Lada
+159,1065: 32,1736-11-21,1736,С,Hryhoryj,,Klim,Anastasyia,Kremien,Pudzick(?),Hryszko Szandorczyk z Pudzicka,Prosia Ananiczowa z Pudzicka
+160,1065: 32,1736-11-28,1736,С,Piotr,,Jsaj,Ahapa,Woronczyk,Motorowo,Łukasz Mytczonek z Motorowa,Ahapa Pracharczukowa z Motorowa
+161,1065: 32об,1737-01-08,1737,Д,Tatiana Dominikia,,Alexi,Helena,Soczewica,,Stefan Czernik,Ahafia Soczewiczyna
+162,1065: 32об,1737-01-08,1737,,[не указано],,Antoni,Ahafiia,Koraniewicz,,Tomasz Oparowicz,Anna Sankiewiczowa
+163,1065: 32об,1737-02-27,1737,Д,Ahafija,,Nikifor,Maryia,Karatkanożka,Sześcisnopy,Jwan Jaskow z Szescisłopow,Marja Jaroszycha z Szescisłopow
+164,1065: 33,1737-02-27,1737,С,Polikarp,,Apanas,Kacieryna,Szaciernikow,,"Pan Leon Łazarewicz architect., JW JP marszałka nadwornego W.X.L.",Nasciucha Łyszykowa
+165,1065: 33,1737-02-27,1737,Д,Ahafija,,Astap,Jewheniia,Sosnowski,,Hryszko Kalenik,Axinia Wowczkowa
+166,1065: 33,1737-02-27,1737,Д,Ahafia,,Sawka,Kacieryna,Kalenik,,Mikita Wowczok,Anna Kulikowa
+167,1065: 33–33об,1737-03-09,1737,С,Wasili,,Karniej,Łukieriia,Kruk,Griwa,Jwan Hnedczycz z Hrywy,Ahapa Nowikowa z Hrywy
+168,1065: 33об,1737-03-??,1737,С,[неразборчиво],,Marcin,Matrona,Czerwiak,,Jermoł Czerwiak,Pana Mola Oparewiczowna
+169,1065: 33об,1737-03-20,1737,Д,Maryna,,Jeusij,Anastasiia,Strach,Bereżek,Jan Hołubowicz,Teodora Czernikowa
+170,1065: 33об–34,1737-03-22,1737,С,Jan,,Siła,Anastasiia,,,Anania Ż/Zamadzieyczyk,Tosia Turłajowna
+171,1065: 34,1737-03-25,1737,С,Jan,,Niczypar,Chadora,Kruk,,Jhnat Kamieyka,Łukierja Sawina niewiestka z Zalesia
+172,1065: 34,1737-03-25,1737,С,Wasilij,,Stefan,Juliannia,Czernik,Smiłowicze,Hryhory Pietuszok z Smiłowicz,Anna Sankiewiczowna z Smiłowicz
+173,1065: 34об,1737-04-17,1737,С,Symeon,,Piotr,Ahafiia,Rusaniewicz,Zapole,Pan Roman Pawłowski,Jewdokia Pinczukowna
+174,1065: 34об,1737-05-01,1737,С,Jakow,,Piotr,Nataliia,Czerwiak,,Siemion Bożko,Ahapa Czerwiakowa
+175,1065: 34об–35,1737-06-??,1737,Д,Theodozyia,,Josif,Paraskowiia,Jaskow,Żurawkowicze,Wasil Zankow z Żorawkowicz,Chadossia Nieżowcowa z Żorawkowicz
+176,1065: 35,1737-06-11,1737,С,Onufriusz Piotr,,Jakow,Marusia,Moskal,,Bazyli Michalewicz mieszczanin z Smiłowicz,Anastazyia Pietuszkowa z Smiłowicz
+177,1065: 35,1737-06-11,1737,С,Theodor,,Hryhor,Maryia,Kalenik,,Jhnat Kamieyka,Kacieryna Sawina synowa z Zalesia
+178,1065: 35об,1737-06-24,1737,С,Thadeusz,,Franciszak,Anna z Nieciewskich,Uszakowski,,JP Stanisław Jakowicki; Pan Paweł Bohdanowski,Pana Helena Carykowiczowa; Panna Polonia Oparowiczowa
+179,1065: 35об,1737-07-10,1737,Д,Marta,,Stefan,Ahafiia,Jaroma,,Teodor Jaroma; Onufry Paley,Reina Wasilewska; Pana Teressa Mamaiowna
+180,1065: 36,1737-07-18,1737,С,[не указано],,Siemion,Anna,Antoncow,Żurawkowicze,Jwan Rudy z Lada,Hanna Nieżowcowa
+181,1065: 36,1737-09-08,1737,С,Zacharyiasz,,Fiedor,Mariia,,,Ciszko Kapszak mieszczanin z Smiłowicz,Pałahia Stołowa Kobiernikowa z Smiłowicz
+182,1065: 36–36об,1738-02-18,1738,С,Alexi,,Łukian,Wasiuta,,,Fiedor z Lada,Anna Samusia Wolawaczowego synowa
+183,1065: 36об,1738-03-09,1738,С,Herasim,,Hryszka,Anna,Stesik,Słobódka (Jezupol),Michal Szczetka,Maryanna Kasowska
+184,1065: 37,1738-09-08,1738,Д,Zofiia Ewka,,Jam,Eudokia,Masłowicz,,Bazyli Michalewicz,Ewdokiia Aparowiczowa; Evhinia Czernikouna
+185,1065: 37,1739-01-18,1739,,[не указано],,,,,,,
+186,1065: 37об,1739-04-12,1739,С,Maxim,,Stefan,Pełahiia,Pietuszok,,JP Jan Łonski,JP Maryanna Bohdanowska
+187,1065: 37об–38,1739-08-??,1739,Д,Paraskowio,,Jan,Teodora,Kuzminczyk,Smiłowicze,Stefan Siderczyk z Smiłowicz,Aksinia Basczyna z Smiłowicz
+188,1065: 38,1739-09-09,1739,С,Michał,,Tomasz,Ewdokiia,Aparowicz,Smiłowicze,Paweł Sucakiewicz z Smiłowicz,Anna Miliarowa Hertmanowa z Smiłowicz
+189,1065: 38,1739-09-09,1739,С,Jakim,,Aliexandr,Eliena,Szacowica,Smiłowicze,Stefan Czernik z Smiłowicz,Agata Szacowicowa z Smiłowicz
+190,1065: 38–38об,1739-10-09,1739,Д,Krystyna,,Jan,Agata,Kamieyka,Suki(?),Wasil Tabała z Lady,Chima Sawina z Zalesia
+191,1065: 38об–39,1739-10-27,1739,Д,Paraskowia,,Jan,Ewdokia,Kołas,Smiłowicze,Bazyli Michaliewicz z Smiłowicz,Nastazya Kołasowska z Smiłowicz
+192,1065: 39,1739-11-15,1739,Д,Matrona,,Stefan,Marya,Pietuszok,Smiłowicze,Tomasz Aporowicz z Smiłowicz,Anna Miliarowna z Smiłowicz
+193,1065: 39об,1739-11-18,1739,С,Fillip,,Chwieska,Teofilia,Karzun,wójtostwo Zapolskie,Nikita Wawczok,Aksinia Karzunicha
+194,1065: 39об–40,1739-12-02,1739,Д,Aryna,,Asip,Paraska,Barysowieca,Żurawkowicze,Hryhory Nieżowiec z Żurawkowicz,Małana Raszkowna z Żurawkowicz
+195,1065: 40,1739-12-09,1739,Д,Warwara,,Stefan,Ksenia,Andreyczyk,Smiłowicze,Stefan Bulski z Smiłowicz,Teodora Burakowa z Smiłowicz
+196,1065: 40об,1739-12-09,1739,С,Sawa,,Siła,Nastasija,Buraciz,Smiłowicze,Anania Hubicz z Smiłowicz,Teofilia Kudzinowna z Smiłowicz
+197,1065: 87,1740-01-06,1740,Д,Małanio,,Michał,Ewdokia,,wójtostwo Ladzieńskie,Nikifor Kruk,Katerzyna Krawcowa
+198,1065: 87,1740-01-06,1740,Д,Małania,,Hryhor,Anna,..wik,Słobódka (Jezupol),[неразборчиво] Sczotka,Małania Kaczanicha
+199,1065: 40об,1740-02-01,1740,С,Jhnaty,,Demid,Aksinia,Kruk,wójtostwo Ladzieńskie,Cimoch Wałocka,Chwilina Krawcowna
+200,1065: 41,1740-02-27,1740,С,Fteodor,,Jan,Jawhinia,Jaroszewicz,Smiłowicze,Jan Czernik z Smiłowicz,Anna Jaroszewiczowna z Smiłowicz
+201,1065: 87об,1740-03-15,1740,Д,Jewdokia,,Michał,Mariana,Dowhapoły,,Antonu Gurski; Lieon Łazarewicz,Jawhinia Jaroszewiczowa; Katerzyna Hubiczowna
+202,1065: 41,1740-08-15,1740,С,Wasili Maksim,,Jakow,,Karzun,Korzuny,Asip Mawczan z Wiarchliasa,Aksinia Karzunicha z Karzunow
+203,1065: 41об,1740-10-19,1740,С,Andrei,,Achrem,Ewdokia,Kukta,Lady,Jwan Kamieyka z Liady,Pałucha Jakuszycha z Liady
+204,1065: 41об,1740-11-02,1740,Д,Paraskowio,,Jakow,Aksinia,Karzun,,Anton Jaroszewicz,Prosia Karzunicha
+205,1065: 42,1741-02-21,1741,Д,Ahapio,,Teodor,Ewdokiia,Aparowicz,Marcybyliszki,Tomasz Aparowicz z Smiłowicz,Justyna Łatusczyna z Słobody
+206,1065: 42,1741-02-21,1741,Д,Ahafia,,Paweł,Natalia,Parapieczka,Dubrowka,Maksim Kasacz z Dubrowki,Magdaliena Hubowiczowna z Dubrowki
+207,1065: 42об,1741-02-26,1741,С,Prokopi,,Siamion,Natalia,Baszok,Dubrowka,Paweł Ałuchierczyk z Dubrowki,Jowha Tatuchowna z Dubrowki
+208,1065: 42об,1741-03-08,1741,С,Harasim,,Manuił,Aksinia,Karzun,Korzuny,Jakow Karzun z Karzunow,Chwiesia Kalieniczaha z Karzunow
+209,1065: 42об–43,1741-03-25,1741,Д,Daria,,Jan,Nastazyia,Pietuch,Smiłowicze,Lieon Łazarewicz z Smiłowicz; Stefan Czernik z Smiłowicz,Ewdokia Aparowiczowa z Smiłowicz; Mariana Kapszaczycha z Smiłowicz
+210,1065: 43,1741-05-06,1741,С,Jakow,,Karpi,Łukieryia,Zanka,Żurawkowicze,Makiey Biziuk z Żurawkowicz,Choca Maryczykowa z Żurawkowicz
+211,1065: 43об,1741-06-28,1741,Д,Fewronio,,Maksim,Ahapa,Krawcow,wójtostwo Ladzieńskie,Jhnat Kamieyka,Chadora Krukowa
+212,1065: 43об,1741-07-20,1741,Д,Mariana,,Łukian,Regina,Moskal,Bereżek,Siemion Bażko z Dubrowki,Chocia Ałychwierczykowa z Dubrowki
+213,1065: 44,1741-08-06,1741,Д,Paraska,,Martini,Aksinia,Biziuk,Żurawkowicze,Pauluk Niżewiec,Katarina Jakowin
+214,1065: 44,1741-08-23,1741,Д,Mariana,,Mina,Anastazyia,Znak,Nieżówka,Ewsiey Znak,Pałahia Znakowa
+215,1065: 44,1741-09-09,1741,С,Jakim,,Axion,Mariia,,Starzyna,Fiedor Ł…ka z Dukorki,Maria Sankiewiczowa z Shescisnopow
+216,1065: 45,1741-09-16,1741,Д,Mariana,,Stefan,Posia,Pietuch,,JP Jan Łonski …,[неразборчиво]
+217,1065: 44об,1741-09-20,1741,Д,Zofia,,Kondrat,Kulina,Znak,Nieżówka,Jakow Sawascianow z Hrywy,Łucya Znakowa z Nieżowki
+218,1065: 44об,1741-09-27,1741,С,Jan,,Kondrat,Ewheniia,Moskalew,Motorowo,Asip Waronin z Motorowa,Fiedora Niescierowa z Motorowa
+219,1065: 44об,1741-09-27,1741,Д,Tekla,,Jwan,Łukiria,Rudy,Lady,Asip Mowczan z Wierlesia,Fiedora Krukowa z Zalesia
+220,1065: 44об–45,1741-10-04,1741,С,Kiryk,,Hauryła,Axinia,Ałychwierczyk,Dubrowka,Daniła Kasaczow z Dubrowki,Mocia Mysczykowa z Dubrowki
+221,1065: 45,1741-10-11,1741,С,Thomasz,,Prochor,Paraska,,Dubrowka,Siemion Bażok z Dubrowki,Panna Posia Turlajowna z Smiłowicz
+222,1065: 46об,1741-10-18,1741,С,Łukian,,Alexiej,Mariia,Rudy,Żurawkowicze,Pawluk Nieżowiec,Marja Mołczanowna z Wierchlesia
+223,1065: 46об,1741-10-??,1741,С,Jakow,,Jwan,Ahapa,Kamieyka,,Wasil Tabała,Chadosia Ałychwierczyk z Walawaczow
+224,1065: 47,1741-10-??,1741,С,Jakow,,Jakub,Mariana,Zaranko Korzun,Korzuny,Apanas Korzun,Jewdokia Karzunowa z Korzunow
+225,1065: 47–47об,1741-11-08,1741,С,Michał,,Jan,[неразборчиво],Mowczan,Wierzlas,Jakow Korzun z Korzunow,Marja Mowczanowa z Wierchlesia
+226,1065: 47об,1741-11-14,1741,Д,Matrona,,Nikifor,Paraskowiia,Antoncow,Żurawkowicze,Jakow Charytonow z Lady,Adarja z Smiłowicz
+227,1065: 45об,1741-11-22,1741,Д,Maria,,Cimoch,Fiedora,Zajonka,Motorowo,Karniey Ziemko z Motorowa,Anna Apanasowa Atraszowa z Motorowa
+228,1065: 45об,1741-11-26,1741,Д,Katarzyna,,Sysoj,Anna,Prochorow,Nieżówka,Maysiey Cilwik z Szypian,Paładzia Kaladkowa z Szypian
+229,1065: 46,1741-12-03,1741,С,Jan,,Michał,Teodora,Peleijka,,Thomasz Aparowicz młynarz; Jan Dobrowolski,JP Petronella Laskowska; JP Anna Patkowna Slepowron
+230,1065: 47об,1742-03-27,1742,Д,Matrona,,Ciszka,Mariana,Kapszak,Smiłowicze,Jerzy Wiszniewski z Smiłowicz,Anna Miliarowa z Smiłowicz
+231,1065: 54,1742-05-09,1742,С,Jan,,Wasil,Aksinia,Sasnowski,wójtostwo Zapolskie,Stefan Wawczok,Ahapa Pawarotnaho
+232,1065: 48,1742-06-27,1742,С,Piotr,,Jan,Mola,Aparawicz,Smiłowicze,Kazjmierz Pawka,Tosia Michało Prazdzekowa
+233,1065: 48об,1742-07-25,1742,С,Trofim,,Marcin,Aksinia,Rożok,Starzyna,Prachor Rożok,Maria Kaladzina
+234,1065: 48об–49,1742-07-25,1742,С,Siamion,,Amielian,Choca,Saroka,Smiłowicze,Jaska Znak,Natala Klimczykowa
+235,1065: 49,1742-08-15,1742,С,Maksim,,Kondrat,Małania,Kruk,Griwa,Tomasz Wałodzka,Zosia Samsonow
+236,1065: 49–49об,1742-08-??,1742,Д,Hanna,,Syła,Nasta,Byrak,Korzuny,Michał Padenko,Aksina Karzunowa
+237,1065: 49об,1742-08-29,1742,С,Moysey,,Pawluk,Jewhinnia Znakowna,Lawanowicz,Snieżki,Prakop Znak,Hanna Sysojcha
+238,1065: 49об–50,1742-09-19,1742,С,Jawmien,,Siamion,Jowha,Warona,Mytarowo(?),Fedor Meszka,Matruna Ziamkowa
+239,1065: 50,1742-09-19,1742,С,Jawmien,,Chama,Maryia,Elenski,Korzuny,Manuył Karzun,Tosia Karzunowa
+240,1065: 50об,1742-09-30,1742,Д,Prosia,,Maxim,Tosia,Kosacz,Dubrowka,Siamon Baszko,Nastasiia Kuzmina
+241,1065: 50об–51,1742-09-30,1742,С,Kalistrat,,Jwan,Jewhinnia,Saroka,,Marcin Żytnikowski,Natalla Klimczycha
+242,1065: 51,1742-10-02,1742,Д,Mariana,,Tomasz,Jewdokia Zkarnieyczyka,Aparowicz,Smiłowicze,Paweł Sacukiewicz,Hanna Hertmanowa
+243,1065: 51–51об,1742-10-03,1742,С,Hryhory,,Jwan,Uscinniia,Czerwiak,Czerwiaki(?),Jarmoła Kieda,Ahapa Łahawikowa Waronina
+244,1065: 51об,1742-10-03,1742,С,Anani,,Dziamid,Aksinia,Kruk,Starzyna,Cimoch Ciakun,Matruna Kamieyczyna
+245,1065: 51об–52,1742-10-10,1742,С,Jakow,,Ławryn,Marya,Badar,Lady,Ciszka Szczotka,Prosia Tabalina
+246,1065: 52,1742-10-10,1742,С,Doroftey,,Fedar,Paładzia,Skobla,Lady,Jwan Kamieyka,Matruna
+247,1065: 52,1742-10-10,1742,Д,Uscinnia,,Wiramiej,Matruna,Skobla,Lady,Jan Krawcow,Prossia
+248,1065: 52об,1742-10-21,1742,Д,Praskowiia,,Jewsiej,Nastasiia,Sznachowicz,Bereżek,Ananyj Milkiewicz,Darota Bul..unka
+249,1065: 52об,1742-10-24,1742,С,Andrei,,Maksim,Ahapa,Krawczonok,Zalesie,Yhnat Kamieyka,Kateryna Kamieykowa
+250,1065: 52об–53,1742-11-07,1742,С,Osief,,Hryszka,Katerzyna,Hirynski,Walewacze,Jan Jakubowski,Anna Raskowna
+251,1065: 53,1742-11-07,1742,С,Yosif,,Achrem,Ewdokiia,Kuksin,Lady,Ywan Kamieyka,Choc… Nieżewka (?)
+252,1065: 53–53об,1742-11-21,1742,Д,Nasta,,Niczypor,Hanna,Czerniawski,Walewacze,Dziamid Kruk,Maria Kamieykowa
+253,1065: 53об,1742-11-25,1742,Д,Katerzyna,,Michał,Maryia,Dawhopoł,Smiłowicze,Sawasciey Szacewicz z Smiłowicz,Nastazija Daraszkiewiczowa z Smiłowicz
+254,1065: 53об,1742-12-07,1742,С,Mikołay,,Jan,Jewhyniia,Jereszewicz,Smiłowicze,Jan Czernik,Hanna Jereszewiczowna
+255,1065: 54,1743-01-21,1743,Д,Taciana,,,Hanna,,Bereżek,Paweł Nawrocki,Ksienia Andreyczykowa
+256,1065: 54,1743-01-23,1743,Д,Taciana,,Jakow,Xienia,Karzun,,Anton Jereszewicz,Awdzucha Karzunowna
+257,1065: 54об,1743-01-25,1743,Д,Aksinia,,Siamion,Anna,Antoncaw,Żurawkowicze,Jwan Rudy z Lada,Chadosia Niezawicowa z Żurawkowicz
+258,1065: 54об,1743-01-25,1743,Д,Xienia,,Jakow,Jewdokija,Karzun,Korzuny,Osip Mowczan z Wierchliesia,Aksinia Karzunicha
+259,1065: 54об–55,1743-01-27,1743,Д,Aksinia,,Wasili,Chima Ciareszkowa,Ciarzeszka,Słoboda Ladzieńska,Siamion Sawascieiow z Hrywy,Kaciaryna Hnieczowna z Hrywy
+260,1065: 55,1743-01-30,1743,Д,Xienia,,Hryszka,Awdziucha Rudaia,Rudy,Walewacze,Achrym Kudzin,Rayna Jakubowska
+261,1065: 55об,1743-02-06,1743,С,Siemion,,Lawon,Parasia Maskalonkowa,Maskalonok,Motorowo,Chwieska Karzun z Karzunow,Maryna Krapaczkowa z Mytarowa
+262,1065: 55об,1743-02-06,1743,Д,Ahafiia,,Apanas,Mariia,Hiaban,Mytarowo(?),Lawon Maskalonok z Mytarowa,Alona Waronicha z Mytarowa
+263,1065: 55об–56,1743-02-09,1743,С,Fiodor,,Łazar,Chwiezia,Rawocka,Griwa,Asip Kasaczonek z Hrywy,Awdziucha Hnieczczycowa z Hrywy
+264,1065: 56,1743-02-10,1743,С,Parfteni,,Sawka,Chima,Krawczonok,Zalesie,Wasil Piatrusiow z Lada,Małania Tiatiuczycha z Żyrawkowicz
+265,1065: 56об,1743-02-10,1743,Д,Ahafiia,,Cit,Hanna,Kulik,Smiłowicze,Hryhor Kalenik z Zapola,Maria Kapsaczycha z Smiłowicz
+266,1065: 56об–57,1743-03-13,1743,С,Sofroni,,Wasili,Mariia,Szczarbak,Gudowicze,Hryhor Kalennik,Ahafia Mazalicha
+267,1065: 57,1743-03-??,1743,Д,Jewdokiia,,Maysiej,Palucha,Łyszczykowa,Nieżówka,Jakow Chalimonow,Jewdokiia Hnieszczykowa
+268,1065: 57–57об,1743-03-27,1743,Д,Daria,,Pietr,Nasciucha,Aliximow,Hrabionka,Kiryła z Ostrewity,Sczecha Makiezhycha
+269,1065: 58об,1743-03-27,1743,С,Prokopi,,Fillip,Uliana,Kisial,,Piotr Kałaskow,Maria Kapszakowa
+270,1065: 57об,1743-04-10,1743,С,Hryhory,,Marcin,Jewhinnia,Kozka,,Paweł Klimskij,Moca corka Pietuszkowa z Smiłowicz
+271,1065: 58,1743-04-10,1743,С,Nikita,,Matwej,Mariia,Ciszkow,Mytarowo(?),Naum Daylidowicz z Mytarowa,Awdziucha H/Treciaczycha z Mytarowa
+272,1065: 58–58об,1743-04-30,1743,Д,Jryna,,Jan,Nastazia,Pietuszok,Smiłowicze,Antoni ?tach z Smiłowicz,D/Maria Kapszaczycha z Smiłowicz
+273,1065: 58об–59,1743-07-31,1743,Д,Anna,,Michał,Tosia Turłaiwna,Praijdonok,Smiłowicze,Andrey Szydlinski z Smiłowicz; Tomasz Aparowicz z Smiłowicz,Mariana Chirencowna z Smiłowicz; Patrunela Bulskowa z Smiłowicz
+274,1065: 59–59об,1743-08-30,1743,С,Jan,,Dziamian,Marja,Karzun,Korzuny,Niczyper Małazewski z Smiłowicz,Marusia Kaleniczycha z Zapola
+275,1065: 59об,1743-09-04,1743,С,Mamon,,Jwan,Chadora,Krysztopczyk,Żurawkowicze,Chwiedor Bażok z Żyrawkowicz,Awdziucha Nieżewczycha z Żyrawkowicz
+276,1065: 60об–61,1743-09-04,1743,Д,Jiustyna,,Niczyper,,Malazewski,Smiłowicze,Stefan Walodzka z Wierchlesia,"Agata Kapuscina, prezbiterowa Smiłowicka"
+277,1065: 61–61об,1743-09-04,1743,Д,Poloniia,,Archip,Ahafiia,Rasulkiewicz,Łogowska Słobóda,Chama Łatuszka z Sł. Łahowskiey,Mariana Rasulkiawiczycha z Kulikow
+278,1065: 60,1743-09-11,1743,Д,Anna,,Wasil,Tiaciana,Zawka,Żurawkowicze,Jakow Rybaczok z Lad,Chadosia z Kamieiek
+279,1065: 60–60об,1743-09-24,1743,Д,Zofiia,,Prakop,,Czernewski,Walewacze,Patap Mawczan z Wierchlesia,Pałahia Piatuszycha z Smiłowicz
+280,1065: 90об–91,1743-10-24,1743,С,Aresza,,,Maria,,,Sawasciey Saczywic sławetny z Smiłowicz,Maria Kapszaczycha z Smiłowicz
+281,1065: 61об–62,1743-12-15,1743,С,Daniil,,Teodor,Jewdokiia,Aparowicz,Marcybyliszki,Tomasz Aparowicz młynarz; Zmicer Ahejczyk,Rypina Dawydowa; Jewdokia Łatuszczycha
+282,1065: 62,1743-12-17,1743,Д,Łukieryia,,Jwan,Jewdokia,Hnieczyc,Griwa,Roman Mowczan z Wierchlesia,Małania Tiatiuczycha z Hrywy
+283,1065: 62об,1743-12-17,1743,С,Daniła,,Nikita,Fiedora Kłoczycha,Kłok,Żurawkowicze,Siamion Bażok z Dubrowki,Maryna Rudzicha
+284,1065: 62об–63,1743-12-20,1743,Д,Nastazyia,,Anton,Tosia,Jereszewicz,Smiłowicze,Fillip Bieganski kowal sławetny z Smiłowicz,"Ahafiia Kapuscina, prezbiterowa Smiłowicka z Smiłowicz"
+285,1065: 63–63об,1744-01-12,1744,С,Hryhory,,Paweł,Natialia,Ałuchiercz,Dubrowka,Maxym Kasaczonek z Dubrowki,Natialia Liabiadziowna z Szascisłopow
+286,1065: 63об,1744-02-12,1744,С,Alexiey,,Jhnat,Mariia,Kamieyka,Zalesie,Asip Mowczan z Wierchlesa,Paraska Antonowa z Lad
+287,1065: 63об–64,1744-02-26,1744,С,Jan,,Manuył,Aksinia,Karzun,Korzuny,Jakow Karzun z Karzunow,Chwiesia Kaleniczycha z Zapolia
+288,1065: 64,1744-02-26,1744,Д,Ahafiia,,Michał,Mariia,Sasnowski,Snieżki,Sciepan Wawczok z Wawczkow,Awdzucha Karzunicha z Karzunow
+289,1065: 64,1744-03-02,1744,С,Wasil,,Siamion,Natalia,Bozok,Dubrowka,Pawluk Ałucherczyk z Dubrowki,Jewdokiia Aparowiczowa młynarzowa z Smiłowicz
+290,1065: 64об,1744-03-18,1744,Д,Jewdokiia,,Zmitr,Paraska,Grudzinski,Smiłowicze,Marcin Kirykow z Smiłowicz,Krystyna Szafołowiczowna corka z Smiłowicz
+291,1065: 64об,1744-04-08,1744,С,Jewstychij,,Jawmien,Mariia,Aluchierczyk,Dubrowka,Samion Bażok z Dubrowki,Małania Ciareszkowa z Dukorki
+292,1065: 65,1744-04-13,1744,С,Hryhory,,Maksim,Tosia,,Dubrowka,Ławren Baranowski z Dw. Smiłow.,Nastasyia Bazkowa z Dubrowki
+293,1065: 65–65об,1744-04-13,1744,Д,Marianna Teresa,,,,,,"Piotr Kołosko kowal z Smiłowicz; JP Jan Klimowicz, sekretarowi pry gubeirnatorowu z Smiłowicz; Bazyli Aporowicz Ka..czyk z Smiłowicz","Anna z Smiłowicz; JP Katerzynia Kurniewiczowa, gubiernatorowa Dwora Smiłowieckiego z Smiłowicz; Ahafiia Kapuscina, prezbiterowa Smiłowicka z Smiłowicz"
+294,1065: 65об–66,1744-04-15,1744,Д,Agata,,Jesip,Jewdokiia,,"Smiłowicze, majątek",Heliiasz Haniuk mularz z Dw. Smiłow.; Symon Odolskiey,Panna Magdalena Swięcicka; Marjana Tyruowna
+295,1065: 66,1744-05-06,1744,Д,Palahia,,Andrzei,Jewdokiia,Kurasz,,Sawa Prockow,Ftedora Maluczyna z Draczkowa
+296,1065: 66–66об,1744-05-06,1744,С,Jaska,,,Ahapa,,,Chwiedor Kuczynski z Lad,Awdzucha Maczulicha z Lad
+297,1065: 66об–67,1744-05-07,1744,Д,Paładzia,,Pilip,[неразборчиво],Nierczynski,Nierczaj,Hryszka Rudy z Walawaczow,Maria Zanczycha z Walawaczow
+298,1065: 67–67об,1744-05-24,1744,Д,Elena,,Jwan,Prosia,Barodowka,Lady,Kiryk Żyłka z Lad,Aksinnia Szczotczycha z Lad
+299,1065: 67–67об,1744-05-24,1744,С,Michał,,Jwan,Prosia,Barodowka,Lady,Cyt Łatuszka z Lad,Uscinnia Tabalicha z Lad
+300,1065: 67об,1744-05-29,1744,Д,Fteodusiia,,Andrej,Ulita,,Zalesie,Piotr Kołaskowicz slosarz z Smiłowicz,Paraskowiia Czabocczycha wdowa z Smiłowicz
+301,1065: 68,1744-06-10,1744,Д,Fteodosiia,,Stefan,Jewdokiia,Kruk,Griwa,Kandrat Tiatiuch z Hrywy,Maria Maczulicha z Lad
+302,1065: 68–68об,1744-06-12,1744,С,Anufrij,,Jan,,Lewicki,Smiłowicze,Kazimier Pawko malerz z Smiłowicz,Jewdokiia Aporowiczowa młynarzowa z Smiłowicz
+303,1065: 68–68об,1744-06-12,1744,Д,Akwilina,,Jan,,Lewicki,Smiłowicze,Andrzej Jhnatowicz z Smiłowicz,"Jewhinia Jereszewiczowa, dziakowa cerkwi Uspienskiey z Smiłowicz"
+304,1065: 68об,1744-06-17,1744,Д,Chwilina,,Maksim,Ahapa,Krawczonok,Zalesie,Cimoch Kazłowski z Kamieiek,Uscinia Jawchimowa niawiestka z Lad
+305,1065: 69,1744-06-27,1744,Д,Chwilina,,Fedor,Aksinia,Bażok,Żurawkowicze,Karniey Zanka z Żyrawkowicz,Ullana Niezewcowna z Żyrawkowicz
+306,1065: 69,1744-07-09,1744,Д,Maria,,Bazyli,Wiera,Hirynski,Walewacze,Prakop Czarnawski z Walawaczow,Maria Zanczycha z Walawaczow
+307,1065: 69об,1744-07-09,1744,С,Symon,,Dzianis,Kasiia,Karabanowicz,Lady,Chwiedor Kuczynski z Lad,Teodora Kosinska prezbitorowa z Lad
+308,1065: 69об,1744-08-01,1744,С,Roman,,Prokop,Helena,Hnieszczykow,,Ciszka Szczotka z Lad,Zofia Jwanowa Samsonowa z Hrywy
+309,1065: 70,1744-08-05,1744,Д,Hanna,,Aksion,Mariia,Wałyniec,Starzyna,Chwiedor Łopatka z Dukorki,Maria Sankowiczowa z Szascisłapow
+310,1065: 70–70об,1744-08-09,1744,Д,Anna,,Jwan,Fiedora,Kamiejka,Kamiejki,Maxim Sawin; Pan O..wicz dyrzectorz Dukorskij,Xienia Wasilowa; Agato Kapuscina prezbitorowa
+311,1065: 70об–71,1744-08-21,1744,Д,Anna,,Naum,Natalia,,Mytarowo(?),Jwan Hładysz z Mytarowa,Awdziucha Tropanowa z Mytarowa
+312,1065: 71–71об,1744-08-21,1744,С,Matftey,,Daniła,Palucha,Kasakiewicz,Dubrowka,Tomasz Aparowicz młynarz sławetny z Smiłowicz,Hanna Czarnawska z Wolawaczow
+313,1065: 71об–72,1744-08-21,1744,Д,Hanna,,Maysiey,,,Dubrowka(?),Dominik Hudyna kucharz z Dw. Smiłow.; Antoni Gurskij z Dw. Smiłow.,Mariana Hirancowna z Dw. Smiłow.; Natala Aluchierczycha z Dubrowki
+314,1065: 72,1744-08-28,1744,С,Bawtromiey,,Siamon,Jewdokiia,Zanka,Żurawkowicze,Hryszka Rozum Hanczar z Żyrawkowicz,Choca Hanczarycha z Żyrawkowicz
+315,1065: 72–72об,1744-09-04,1744,Д,Marianna,,Chwiesia,Tosia,Karzun,Korzuny,Mikita Wawczok z Wawczkow,Aksinia Karzunicha z Karzunow
+316,1065: 72об,1744-09-25,1744,С,Jan,,Kondrat,Kulina,Znak,,Jurko Hryn,Łuca Znakowa
+317,1065: 73,1744-10-07,1744,Д,Charytyna,,Prachor,Paraskowia,Patapczyk,Dubrowka,Siamon Bażok z Dubrowki,Nastazyia Baszczycha z Dubrowki
+318,1065: 73–73об,1744-10-07,1744,С,Dyonoszij,,Niczyper,Paraskowia,Antoncow,Żurawkowicze,Jakow Hanczar z Lad,Tosia Haczkowna z Smiłowicz
+319,1065: 73об–74,1744-10-08,1744,С,Łohwin,,Jwan,,,Griwa,Pan Michał Piekarski z kliasztora Lad.,
+320,1065: 74,1744-10-19,1744,С,Łukian,,Jwan,,Kamieyka,Kamiejki,Jwan Krawczonek z Zalesia,Audziucha z Walawaczow
+321,1065: 74об,1744-10-27,1744,Д,Paraskowia,,Hawryła,Aksinnia,Patapczyk,Dubrowka,Daniła Kuzminczyk Kasacz z Dubrowki,Matruna Kruszczynkia z Dubrowki
+322,1065: 75,1744-11-02,1744,Д,Zenowia,,Sciepan,Paładyia,Ałuchierczyk Pirapieczka,Dubrowka,Prakop Czarnawski z Walawaczow,Natalla Bozczycha z Dubrowki
+323,1065: 75–75об,1744-11-19,1744,С,Hryhor,,Karpiey,Łukira,Zanka,Żurawkowicze,Cimoch Nazarow z Żyrawkowicz,Choca Honczarycha z Żyrawkowicz
+324,1065: 104,????-??-??,1744(?),,[не указано],,,,,Smiłowicze,,
+325,1065: 104,1745-07-28,1745,С,Jermoła,,Hryszka,Kaciaryna,,Walewacze,Siamion ..wicz z Smiłowicz,Rudkowna
+326,1065: 102об,1745-07-28,1745,Д,Paraska,,Jakow,Awdziucha,Karzun,Korzuny,Asip Mowczan z Wierchliasia,Ak… Karzunicha z Karzunow
+327,1065: 103,1745-07-??,1745,Д,Paraska,,Jakow,Mariia,Hanczaryk,Lady,Aniska Jakuszowa z Lad,Aksina ..czycha z Lad
+328,1065: 101об,1745-08-06,1745,Д,Mariana,,Marcin,Jauhinnia,Kirykow,Smiłowicze,Hapon Mieleszczyk z Bierezka,Matryna Kołoskowa slosarzycha z Smiłowicz
+329,1065: 102,1745-08-10,1745,Д,Mariana,,Pilip,Ullana,Kisialenok,Smiłowicze,Piotr Kałasko slosarz z Smiłowicz,Maria Kapszaczycha z Smiłowicz
+330,1065: 100,1745-08-25,1745,С,Samuył,,Achrem,Awdziucha,Kukcin,,Ławren Kamieyka,Paładzia Skoblicha
+331,1065: 100–100об,1745-08-25,1745,Д,Natalia,,Asip,Paraska,Karnauch,Żurawkowicze,Mitrepan Rażok,Daria Niezawczycha
+332,1065: 101,1745-09-08,1745,Д,Mariana,,Ahapon,Jewdokiia,Ałycherczyk,Dubrowka,Daniła Trypuza z Żyrawkowicz,Nastazyia Basczycha z Dubrowki
+333,1065: 99об,1745-09-16,1745,Д,Jewhiniia,,Sydor,Mariia,Kazyrka,Korzuny,Ftoma Alenski z Karzunow,Aksinia Karzunicha z Karzunow
+334,1065: 99об–100,1745-09-22,1745,С,Jozef,,Piotr,Ahapa,Poworotny,Zapole,Michał Sasnowski z Snieżek,Daria Zhunicha z Dukorki
+335,1126а: 4,1777-08-15,1777,С,Mateusz Thadeusz,,x. Jakub Antoni,Dominikija z Bilinowiczow,Szaffałłowicz,,JP Jhnacy Wasilewskj ekonom Wołmianski; WJP Thadeusz Żegota; JP Thomasz Klejewskj; JP Jozef Żołdkowski,WJP Rozalija Antoszewsko; JP Teresa Wasilewska; JP Wiktoryjo Żołdkowska; JP Dorota Bilinowiczowa
+336,1126а: 2,1778-05-27,1778,С,Karp,,Asip,Maryia,Sasnowski,Snieżki,Jwan Korzun z Korzunow,Fteodora Sulimowa z Starzyna
+337,1126а: 2,1778-06-05,1778,С,Łukjan,,Jwan,Ewdokjia,Kamieyka,Kamiejki,Siłka Sawin z Zalesja,Paraskowija Bitusowa z Zalesja
+338,1126а: 2,1778-06-07,1778,С,Fteodor,,Łohwin,Maryia,Ałuchierczyk,Walewacze,Jozef Makiewicz z Smiłowicz,Anna Kanapakowa z Smiłowicz
+339,1126а: 2,1778-06-30,1778,Д,Fewronjia,,Jan,Natalia,Korzun,Korzuny,Jan Korzun z Korzunow,Katerzyna Korzunicha z Korzunow
+340,1126а: 2,1778-07-05,1778,С,Andrey,,Apanas,Helena,Kasacz,Lasunki,Samus Piliecki z Smiłowicz,Ewdokija Biegarska z Lady
+341,1126а: 2,1778-07-08,1778,Д,Maryia,,Chwiedor,Helena,Łuchwicz,Sześcisnopy,Jan Sankawicz z Szascisłopow,Fewronija Ałuchierczykowa z Szascisłopow
+342,1126а: 2,1778-07-08,1778,С,Andrey,,Axjon,Maryia,Korzun,Walewacze,Fteodor Laszok z Wołowaczow,Efrosinija Hołubcowa z Wołowaczow
+343,1126а: 2,1778-07-15,1778,С,Hawryił,,Piotr,Fewronija,Hołubcewicz,Walewacze,Marcin Zanka z Wolewaczow,Anna Lizurycha z Zalesja
+344,1126а: 2об,1778-07-15,1778,Д,Jewfimija,,Karniej,Paraskowiia,Borodowka,Walewacze,Karniey z Wolewaczow,Zofija Sasnowska z Wolewaczow
+345,1126а: 2об,1778-07-19,1778,Д,Marynija,,Paweł,Maryia,Hnietczyk,Griwa,Procka Żygmontowicz z Hrywy,Matrona Rawockowa z Lady
+346,1126а: 2об,1778-07-19,1778,С,Amellan,,Silka,Paraskowiia,Krawczonok,Zalesie,Harasim Kruk z Zalesja,Chadora Bażkowa z Kamiejek
+347,1126а: 2об,1778-07-22,1778,Д,Maryjo,,Sjamion,Chadora,Kruk,Żurawkowicze,Kuzma Rażok z Żurawkowicz,Maryja Rudzinowna z Żurawkowicz
+348,1126а: 2об,1778-07-25,1778,Д,Krystyna,,Wasylij,Paładyia,Kamieyka,Zalesie,Astap Tabała z Zalesja,Matruna Krawczonkowa z Zalesja
+349,1126а: 2об,1778-08-10,1778,Д,Nataljia,,Fteodor,Marynia,Łukjanczyk,Griwa,Antoni Rawocka z Hrywy,Anna Prockowa z Draczkowa
+350,1126а: 2об,1778-08-12,1778,С,Ławrenty,,Kaleynik,Warwara,Korzun,Korzuny,Kuzma Worcik z Korzunow,Anna Rusakowa z Korzunow
+351,1126а: 3,1778-08-12,1778,Д,Paraskowija,,Wasil,Ullana,Bażok,Podgórze,Jan Łuchwicz z Szascisłopow,Helena Bażkowa z Szascisłopow
+352,1126а: 3,1778-08-15,1778,С,Maxim,,Makar,Maryna,Sajczyk,Nierczaj,Jaska Sasnowskj z Wolawaczow,Zofija Grakowiczowa z Nierczaj
+353,1126а: 3,1778-08-19,1778,С,Dyomid,,Fteodor,Maryia,Laszok,Walewacze,Kaleynik Sasnowskj z Wolewaczow,Paładyia Czarniwska z Wolewaczow
+354,1126а: 3,1778-08-19,1778,С,Adam,,Hawryił,Paraskowija,Banbiza,Draczkowo,Kondrat Prockow z Draczkowa,Agata Mojgisowa z Smiłowicz
+355,1126а: 3,1778-08-24,1778,С,Andrey,,Daniła,Ewdokija,Jakubowski,Griwa,Prokopi Hnietczyk z Hrywy,Anna Rawockowa z Hrywy
+356,1126а: 3,1778-08-26,1778,Д,Natalija,,Aniska,Katerynia,Prockow,Draczkowo,Maysiey Prockow z Draczkowa,Ewdokija Prockowa z Draczkowa
+357,1126а: 3,1778-09-04,1778,Д,Maryja,,Asip,Fewronija,Jaskow,Żurawkowicze,Fiedor Mikuła z Żurawkowicz,Ewdokija Żabczycha z Żurawkowicz
+358,1126а: 3об,1778-09-08,1778,Д,Maryja,,Hawryła,Chwilina,Blecko,Korzuny,Niczypar Korzun z Korzunow,Natalija Szydłowska z Korzunow
+359,1126а: 1об,1778-09-16,1778,Д,Anna,,Elijasz,Ahafiia,Buhłak,Draczkowo,Klim Kudzin z Draczkowa,Ewdokija Prockowa z Draczkowa
+360,1126а: 3об,1778-09-22,1778,Д,Wiera,,Sawastyan,Krystyna,Korzun,Korzuny,Parchim Korzun z Korzunow,Tekla Korzunicha z Korzunow
+361,1126а: 3об,1778-09-25,1778,Д,Tekla,,Jesip,Paładyia,Sitnik,Żurawkowicze,Hawryił Nieżewiec z Żurawkowicz,Maryna Jaskowa z Żurawkowicz
+362,1126а: 3об,1778-10-21,1778,С,Jakaw,,Makar,Paraskowija,Rudy,Lady,Prakop Tabała z Lady,Zofija Tabalanka z Lady
+363,1126а: 3об,1778-10-24,1778,С,Jakow,,Naum,Łukieryia,Rudakow,Kamiejki,Huryn Kruk z Zalesja,Aryna Krawczonkowa z Zalesja
+364,1126а: 3об,1778-10-27,1778,С,Dymitry,,Antipij,Axenia,Burdak,Korzuny,Sawa Szydłowskj z Korzunow,Anna Pracharczykowa z Korzunow
+365,1126а: 3об,1778-10-28,1778,С,Nestor Jakub,,Michał,Łucyia,Rohaczewski,"Lady, folwark XX Bazylianów",JP Thadeusz Sobolewskj z folwarku XX; Bazyli Zazubowicz z folwarku XX,Anna Tarlecka z folwarku XX; Ewdokjia Bieganska z folwarku XX
+366,1126а: 4,1778-11-04,1778,С,Paweł,,Jan,Tekla,Astapowicz,Smiłowicze,Alisjey Piotuszek z Smiłowicz,Mola Arcimowiczowna z Smiłowicz
+367,1126а: 4,1778-11-06,1778,Д,Paraskowija,,Ławren,Maryna,Klim,Draczkowo,Wasil Prockow z Draczkowa,Nastazyia Prockowa z Draczkowa
+368,1126а: 4,1778-11-14,1778,С,Jan,,Jakow,Paraskowija,Zanko,Walewacze,Zjanuk Hołubiec z Wolewaczow,Zofija Sasnowska z Wolewaczow
+369,1126а: 4об,1778-11-21,1778,Д,Katerzyna,,Maciey,Maryanna,Daszkiewicz,Smiłowicze,Bazyli Leoszkiewicz z Smiłowicz,Marcella Aporowiczowa z Smiłowicz
+370,1126а: 4об,1778-11-24,1778,Д,Maryja,,Konstanty,Katerzyna,Korzun,Korzuny,Wasil Andreyczyk z Bereżka Smił.,Katerzyna Korzunicha z Korzunow
+371,1126а: 4об,1778-11-30,1778,Д,Ekaterynijo,,Alisjej,Małania,Piotuszok,Smiłowicze,Sebestijan Kapczak z Smiłowicz,Xenia Piotuszkowa z Smiłowicz
+372,1126а: 4об,1778-12-04,1778,Д,Barbaro,,Tomasz,Maryia,Orzech,Draczkowo,Maysiey Procka z Draczkowa,Anna Małukowa z Draczkowa
+373,1126а: 4об,1778-12-16,1778,Д,Anna,,Roman,Anastazyia,Jaroszewicz,Smiłowicze,Antoni Kapczak z Smiłowicz,Paraskowija Lewkowna z Smiłowicz
+374,1126а: 4об–5,1779-01-10,1779,Д,Dominikja,,Mamon,Filinia,Sasnowski,Walewacze,Marcin Zanka z Wolewaczow,Paraskowija Barodowkowa z Wolewaczow
+375,1126а: 5,1779-01-13,1779,Д,Dominikija,,Jermak,Arynija,Procka,Draczkowo,Hawryła Hryhorowicz z Draczkowa,Wiera Prockowa z Draczkowa
+376,1126а: 5,1779-01-13,1779,Д,Tatiana,,Wasil,Paraskowija,Procka,Draczkowo,Atrosz Orzech z Draczkowa,Anna Prockowa z Draczkowa
+377,1126а: 5,1779-01-16,1779,Д,Tatiana,,Fteodor,Wiera,Rawocka,Griwa,Jwan Hnietczyk z Hrywy,Chadora Żygmontowiczowa z Hrywy
+378,1126а: 5,1779-01-21,1779,Д,Tatiana,,Jurka,Maryia,Kudzin,Lady,Awdziey Łatuszka z Lady,Matruna Samsonczykowna z Lady
+379,1126а: 5,1779-01-24,1779,Д,Xjenia,,Jwan,Tekla,Kałaszonok,Starzyna,Jwan Kruk z Zalesja,Anna Lizurczycha z Zalesja
+380,1126а: 5,1779-02-11,1779,Д,Ahafija,,Hryszko,Ewdokija,Manuszka,Korzuny,Parchim Wowk z Wojska,Tekla Korzunicha z Korzunow
+381,1126а: 5об,1779-02-13,1779,С,Alexej,,Wasil,Paraskowija,Bitus,Zalesie,Janka Tabała z Lady,Małanjja Tabalowna z Lady
+382,1126а: 5об,1779-02-24,1779,Д,Ahafijo,,Anton,Marynia,Korzun,Korzuny,Anton Rusak z Korzunow,Katerzyna Korzunicha z Korzunow
+383,1126а: 5об,1779-02-24,1779,С,Jan,,Wincęty,Jedwigiia,Makarski,Draczkowo,Sjamion Prockow z Draczkowa,Wjera Prockowa z Draczkowa
+384,1126а: 5об,1779-03-06,1779,Д,Ewdokjja,,Harasim,Teresa,Szaramet,Smiłowicze,Niczypar Lewok z Smiłowicz,Mocia Pietuszkowna z Smiłowicz
+385,1126а: 5об,1779-03-07,1779,С,Wasilij,,Pilip,Fewronija,Ałuchierczyk,Sześcisnopy,Michał Aporowicz młynarz Smiłowickj z Smiłowicz,Daryja Nieżowcowa z Zalesja
+386,1126а: 6,1779-03-10,1779,Д,Ewdokija,,Samus,Ewdokija,,"Smiłowicze, szpital",J Paweł Szaffałłowicz z Smiłowicz,JP Anna Kaminskaja z Smiłowicz
+387,1126а: 6,1779-03-10,1779,Д,Anna,,Samus,Ewdokija,,"Smiłowicze, szpital",Kuzma Onuszkiewicz z Smiłowicz,Eudokija Sokołowska z Smiłowicz
+388,1126а: 6,1779-03-10,1779,С,Kondrat,,Jan,Axinija,Szydłowski,Korzuny,Jan Korzun z Korzunow,Katerzyna Korzunicha z Korzunow
+389,1126а: 6,1779-03-25,1779,С,Wasilij,,Mikita,Maryia,Hnietczyk,Griwa,Paweł Hnietczyk z Hrywy,Anna Waronczykowa z Motorowa
+390,1126а: 6,1779-03-30,1779,С,Stefan,,Hryhor,Anastazyia,Kasacz,Lasunki,Wasil Bażok z Podhoryja,Ahafija Bażkowa z Podhoryja
+391,1126а: 6,1779-04-16,1779,Д,Agata,,Roman,Anna,Konopak,Smiłowicze,Alexander Kołoskiewicz slosarz z Smiłowicz,Małanija Piatuszycha z Smiłowicz
+392,1126а: 6об,1779-04-29,1779,С,Symeon,,Daniel,Chadosia,Korzun,Wierzlas,Pilip Ałuchierczyk z Szascisłopow,Katerzyna Karzunicha z Korzunow
+393,1126а: 6об,1779-05-14,1779,С,Sider,,Kiryk,Palucha,Zaprucki,Nieżówka,Sjamion Breczka z Nieżowki,Ewdokija Znakowa z Nieżowki
+394,1126а: 6об,1779-05-14,1779,С,Makiej,,Jesip,Tatiana,Znak,Nieżówka,Jwan Łyszcyk z Nieżowki,Maryia Znakowa z Nieżowki
+395,1126а: 6об,1779-05-14,1779,С,Sidor,,Jerzy,Maryia,Burak,Sokołowszczyzna,Cimoch Burak z Sokołowsszyny,Anna Andreyczykowa z Sokołowsszyny
+396,1126а: 6об,1779-05-23,1779,С,Konstanty,,Huryn,Tatiana,Kruk,Zalesie,Makar Kałaszonak z Zalesja,Paraskowija Bitusuwa z Zalesja
+397,1126а: 6об,1779-05-26,1779,С,Symon,,Pankrat,Makryda,Krysztopczyk,Żurawkowicze,Hryhor Trypuz z Żurawkowicz,Anna Rażkowa z Żurawkowicz
+398,1126а: 6об,1779-05-30,1779,С,Karp,,Jakow,Maryia,Hołubcewicz,Walewacze,Alexy Rudy z Wolewaczow,Sofija Sasnowski z Wolewaczow
+399,1126а: 6об,1779-06-07,1779,Д,Filinija,,Jwan,Paładyia,Czarniawski,Walewacze,Jozef Makieiewicz z Wolewaczow,Zofiia Sasnowska z Wolewaczow
+400,1126а: 7,1779-06-09,1779,С,Kiryk,,Mamon,Maryia,Jaskowicz,Walewacze,Jwan Kruk z Żurawkowicz,Maryia Korzunicha z Wolewaczow
+401,1126а: 7,1779-06-09,1779,Д,Filinija,,Mamon,Maryia,Jaskowicz,Walewacze,Jawmien Biziuk z Żurawkowicz,Helena Sasnowska z Woyska
+402,1126а: 7,1779-06-09,1779,С,Kiryl,,Tamasij,Tosia,Rudy,Walewacze,Jakow Hołubiec z Wolewaczow,Ewdokija Hirynska z Wolewaczow
+403,1126а: 7,1779-06-23,1779,Д,Ahryfinijo,,Zjanuk,Efrosinija,Hołubiec,Walewacze,WJP Antoni Antoszewski,Chadosia Zankowa z Wolewaczow
+404,1126а: 7,1779-06-23,1779,С,Jewsej,,Hryhor,Hryfinija,Hnietczyk,Griwa,Kiryk Hnietczyk z Hrywy,Wiera Rawockowa z Hrywy
+405,1126а: 7,1779-06-26,1779,С,Leon,,Jawchim,Marynija,Burak,Smiłowicze,Paweł Łakubas z Smiłowicz,Katerzyna Korzunicha z Korzunow
+406,1126а: 7,1779-06-30,1779,С,Paweł,,Andrej,Ewdokija,Rudy,Lady,Alisiey Mowczan z Lady,Maryja Arachwiejowa z Lady
+407,1126а: 7,1779-07-11,1779,С,Antoni,,Michał,Marcella,Aporowicz,Smiłowicze,JP Alexander Kołoskiewicz slosarz z Smiłowicz,Krystyna Kapczakowa z Smiłowicz
+408,1126а: 7об,1779-07-12,1779,Д,Ewfimija,,Karniey,Anna,Pracharczuk,Korzuny,Jwan Korzun z Korzunow,Helena Sasnowska z Snieżek
+409,1126а: 7об,1779-07-20,1779,С,Wasili,,Sawka,Natalija,Szydłowski,Korzuny,Tomasz Czernik z Smiłowicz,Jewhiniia Karzunicha z Korzunow
+410,1126а: 7об,1779-07-20,1779,Д,Marynija,,Michał,Matrunija,Rawocka,Griwa,Anton Rawocka z Hrywy,Maryja Hnietczykowna z Hrywy
+411,1126а: 7об,1779-07-20,1779,С,Kiryk,,Manujł,Chima,Sasnowski,Snieżki,Andrey Szczerbak z Hudowicz,Paładyja Wowczkowa z Wowczkowa
+412,1126а: 7об,1779-07-28,1779,С,Prochor,,Harasim,Katerynija,Korzun,Korzuny,Hryhory Manuszka z Korzunow,Anisieja Buraczkowna z Korzunow
+413,1126а: 7об,1779-08-04,1779,С,Stefan,,Taras,Ahafija,Kruk,Słobódka (Jezupol),Kuzma Tabała z Lady,Axinia Hnietczykowa z Hrywy
+414,1126а: 7об,1779-08-04,1779,Д,Ullana,,Kuzma,Anna,Worcik,Korzuny,Filip Ałuchierczyk z Szascisłopow,Ewdokjja Manuszkowa z Korzunow
+415,1126а: 8,1779-08-09,1779,С,Amellan,,Niczypar,Efrozynia,Korzun,Korzuny,Chama Manuszka z Korzunow,Katerzyna Karzunicha z Korzunow
+416,1126а: 8,1779-08-09,1779,С,Mattftej,,Niczypar,Efrozynia,Korzun,Korzuny,Parchim Szydłowski z Korzunow,Wiera Korzunowna z Korzunow
+417,1126а: 8,1779-08-11,1779,Д,Ekaterynija,,Maxim,Tosia,Hrakowicz,Starzyna,Jwan Kałaszonak z Staryny,Chadora Wowczkowa z Woyska
+418,1126а: 8,1779-08-11,1779,Д,Marynija,,Parchim,Makryda,Juda,Nierczaj,Pachom Juda z Nierczay,Zofija Grakowiczowa z Nierczay
+419,1126а: 8,1779-08-13,1779,Д,Maryja,,Kiryk,Paraskowija,,Słobódka (Jezupol),Franciszek Dobrowolskj z Plitnicy Cegelni,Axinia Tabalicha z Lady
+420,1126а: 8,1779-08-18,1779,Д,Maryja,,Anton,Łucyia,Rawocka,Griwa,Chwiedor Rawocka z Hrywy,Maryja Hołubcowa z Wolewaczow
+421,1126а: 8,1779-08-20,1779,С,Andrey,,...n,Maryia,Dzikarowicz,Snieżki,Asip Sasnowskj z Snieżek,Ewdokjja Manuszczycha z Snieżek
+422,1126а: 8,1779-08-22,1779,С,Andrey,,Chwiedor,Nastazyja,Kawalewskj,Nierczaj,Apanas Łysy z Nierczaj,Polonija Makiejewiczowna z Wolowaczow
+423,1126а: 8,1779-08-22,1779,С,Andrey,,Ławren,Chadora,Bażkow,Kamiejki,Apanas Kamieyka z Kamiejek,Anna Kruczycha z Zalesja
+424,1126а: 8об,1779-08-25,1779,Д,Natalija,,Stefan,Ahafija,Moszerczyk,Żurawkowicze,Antoni Pacentkowskj z dworu,Makryda Żabczycha z Żurawkowicz
+425,1126а: 9,1779-08-25,1779,Д,Maryja,,Jakub,Ewdokjja,Jhnatowicz,Smiłowicze,Andrzey Sankiewicz z Smiłowicz,Nastazyja Stołowiczowa z Smiłowicz
+426,1126а: 8об,1779-09-01,1779,Д,Maryja,,Jwan,Ewhinija,Kamieyka,Kamiejki,Wasil Bitus z Zalesja,Paraska Bezrukowa z Zalesja
+427,1126а: 8об,1779-08-26,1779,Д,Marianna Anna,,x. Jakub,Dominika,Szaffałłowicz,,WJP Tadeusz Żegota czesznikowicz; JP Jgnacy Wasilewskj akonom Wołmianskj,WJP Franciszka Turska fundraka xx misienorzow; JP Mariana Szymburkowa komornikowa
+428,1126а: 8об,1779-09-26,1779,Д,Tekla,,Hryhor,Anna,Rusak,Korzuny,Sawastyan Korzun z Korzunow,Maryja Karzunicha z Korzunow
+429,1126а: 8об,1779-09-28,1779,С,Charyton,,Ahrem,Chwilina,Czerniawskj,Walewacze,Alexy Rudy z Wolewaczow,Maryja Hirynska z Wolewaczow
+430,1126а: 8об,1779-09-28,1779,Д,Tekla,,Ahrem,Chwilina,Czerniawskj,Walewacze,Łohwin Patapczyk z Wolewaczow,Chawra Hołubcowa z Wolewaczow
+431,1126а: 8об,1779-09-28,1779,Д,Efrosinija,,Ahrem,Chwilina,Czerniawskj,Walewacze,Marcin Zanka z Wolewaczow,Ullana Patapczykowa z Wolewaczow
+432,1126а: 8об,1779-10-01,1779,Д,Maryja,,Apanas,Anna,Kozłowskj,Nierczaj,Siamion Juda z Nierczaj,Wiera Kawalewska z Nierczaj
+433,1126а: 8об–9,1779-10-06,1779,С,Jaroftey,,Kaleynik,Krystyna,Sasnowskj,Walewacze,Marcin Zanka z Wolewaczow,Zafiia Sasnowska z Wolewaczow
+434,1126а: 9,1779-10-10,1779,Д,Pałahija,,Stefan,Tosia,Hrybowskj,Smiłowicze,Jakub Jhnatowicz z Smiłowicz,Ewdokjja Kamarowska uboga slepa z Smiłowicz
+435,1126а: 9,1779-10-12,1779,С,Kozma,,Karniey,Maryja,Moszerczyk,Sokołowszczyzna,Teodor Szydłowskj z Sokołowsczyzny,Agata Hołubowiczowna z Sokołowsczyzny
+436,1126а: 9,1779-10-20,1779,Д,Paraskowija,,Janka,Ahafija,Maskalik,Zabłocie,Stefan Warona z Zabłocia,Efrozinija Chmyzicha z Zabłocia
+437,1126а: 9,1779-10-20,1779,С,Łukian,,Atrasz,Ahafija,Hirynskj,Walewacze,Karniey Barodowka z Wolewaczow,Ewdokija Hirinska z Wolewaczow
+438,1126а: 9,1779-10-22,1779,С,Artemiy,,Daniła,Matruna,Mieleszczyk,Smiłowicze,Cimoch Burak z Smiłowicz,Anastazyja Jaroszewiczowa z Smiłowicz
+439,1126а: 9,1779-10-22,1779,Д,Katerynjja,,Mikita,Anna,Lizura,Zalesie,Mikita Żyłka z Lady,Par... Tabalanka z Lady
+440,1126а: 9об,1779-10-23,1779,Д,Paraskowija,,Hryhor,Chwilinia,Rawocka,Griwa,Michal Rawocka z Hrywy,Maryna Łukjanczykowa z Hrywy
+441,1126а: 9об,1779-10-26,1779,С,Jakub,,Kuzma,Maryja,Onuszkiewicz,Smiłowicze,Niczypar Lewok z Smiłowicz,Maryna Buraczycha z Smiłowicz
+442,1126а: 9об,1779-10-27,1779,Д,Paraskowija,,Łohwin,Maryja,Patapczyk,Walewacze,Wasil Hrakowicz z Starzyny,Anna Kanapakowa z Smiłowicz
+443,1126а: 9об,1779-10-28,1779,С,Nestor,,Marcin,Nastazyja,Rusak Białaumny,Korzuny,Jakow Karzun z Korzunow,Helena Karzunowna z Korzunow
+444,1126а: 9об,1779-11-03,1779,Д,Anastazyja,,Siamion,Chadora,Kruk,Żurawkowicze,Kuzma Razok z Żurawkowicz,Paraskowija Hanczarowa z Żurawkowicz
+445,1126а: 9об,1779-11-17,1779,Д,Anna,,Majsiey,Paraskowija,Prockow,Draczkowo,Hawryła Heorowicz z Darczkowa,Maryja Prockowa z Darczkowa
+446,1126а: 9об,1779-11-20,1779,С,Piotr,,Wasil,Anna,Andreyczyk,Bereżek,Hryhor Maskalewskj z Bereżka,Anisija Burakowna z Bereżka
+447,1126а: 9об,1779-11-21,1779,Д,Katerynija,,Maxim,Anna,Rawocka,Griwa,Chwiedor Rawocka z Hrywy,Taciana Znakowa z Hrywy
+448,1126а: 10,1779-12-09,1779,С,Patapiy,,Wasil,Paładyja,Kamieyka,Kamiejki,Kandrat Kruk z Zalesja,Paraskowija Krawczonkowa z Zalesja
+449,1126а: 10,1779-12-14,1779,Д,Anna,,Stefan,Ewdokija,Chmyz,Zabłocie,Kiryk Chmyz z Zabołocia,Nataljia Szyszkunowa z Zabołocia
+450,1126а: 10,1780-01-07,1780,С,Jan,,Łazar,Anna,Sasnowskj,Snieżki,Maxim Tiatiuch,Maryja z Snieżek
+451,1126а: 10,1780-01-26,1780,С,Hryhory,,Jan,Filinija,Jawarowskj,Bereżek,Ahapon Mieleszczyk z Bereżka,Maryja Łakubasowa z Bereżka
+452,1126а: 10,1780-02-02,1780,С,Jan,,Andrey,Anna,Procka,Draczkowo,Hawryła Hryhorowicz z Darczkowa,Maryja Prockowa z Darczkowa
+453,1126а: 10,1780-02-02,1780,Д,Anna,,Chwiedor,Wiera,Rawocka,Griwa,Jan Hnietczyk z Hrywy,Chrystyna Rawockowna z Hrywy
+454,1126а: 10,1780-02-04,1780,С,Symeon,,Apanas,Alona,Kasacz,Lasunki,Samus Pileckj z Lasunkj,Ewdokjja Bieganskj z Lasunkj
+455,1126а: 10об,1780-02-04,1780,Д,Ahafija,,Maxim,Chadora,Burak,Bereżek,Jan Korzun z Bereżka,Alena Andreyczykowna z Bereżka
+456,1126а: 10об,1780-02-14,1780,Д,Ahafija,,Jan,Ewhenija,Korzun,Korzuny,Jwan Karzun z Korzunow,Tekla Karzunicha z Korzunow
+457,1126а: 10об,1780-02-14,1780,С,Alexey,,Axion,Maryja,Korzun,Walewacze,Chwiedor Rudy z Wolewaczow,Chowra Hołubcowa z Wolewaczow
+458,1126а: 10об,1780-02-15,1780,Д,Ahafija,,Diomid,Ullana,Leonowicz,Smiłowicze,Franciszek Dobrowolskj z Smiłowicz,Anastazyja Kapszakowna z Smiłowicz
+459,1126а: 10об,1780-02-16,1780,Д,Ahafija,,Parchim,Alona,Rudy,Lady,Siamion Arachwieyow z Lady,Matruna Tabalicha z Lady
+460,1126а: 10об,1780-02-19,1780,Д,Ahafija,,Prakop,Maryja,Kalita,Griwa,Stefan Kruk z Hrywy,Maryja Hnietczykowna z Hrywy
+461,1126а: 10об,1780-02-29,1780,Д,Ahafija,,Chama,Chwilinia,Unuszka,Łogowska Słobóda,Chwiedor Karotkj z Słobody Łohowskiey,Kaciaryna Ahieyczykowa z Słobody Łohowskiey
+462,1126а: 10об,1780-03-02,1780,С,Wasili,,Jwan,Makreda,Kruk,Żurawkowicze,Hawryła Nieżewiec z Żurawkowicz,Anna Jesmantowa z Żurawkowicz
+463,1126а: 11,1780-03-06,1780,С,Bazyli Efrem,,Antoni,Ewdokjja,Kapczak,Smiłowicze,Andrzey Sankiewicz z Smiłowicz,JP Dominika Szaffałłowiczowa przezbiterowa z Smiłowicz
+464,1126а: 11,1780-03-09,1780,Д,Paraskowija,,Aniska,Ewdokjja,Kasacz,Bereżek,Paweł Łakubas z Bereżka,Nastazyja Hołubowiczowa z Bereżka
+465,1126а: 11,1780-03-22,1780,Д,Daryja,,Karp,Ewdokija,Prockow,Draczkowo,Hryhor Kudzinowicz z Draczkowa,Ewdokjia Prockowa z Draczkowa
+466,1126а: 11,1780-04-05,1780,С,Hryhory,,Symon,Paraskowija,Prockow,Draczkowo,Hryhor Kudzinow z Draczkowa,Paraskowija Prockowa z Draczkowa
+467,1126а: 11,1780-04-17,1780,Д,Ahafija,,Maciey,Maryja,Daszkiewicz,Smiłowicze,Bazyli Leoszkiewicz z Smiłowicz,Maryanna Kołoskiewiczowa z Smiłowicz
+468,1126а: 11,1780-04-23,1780,С,Fteodor,,Wasil,Maryja,Hrakowicz,Starzyna,Piotr Hołubcewicz,
+469,1126а: 11,1780-04-23,1780,Д,Ahafija,,Makar,Ewdokija,Ałuchwierczyk,Sześcisnopy,Jan Juszczyn,Nastazyja Hałubowiczowa
+470,1126а: 11,1780-05-16,1780,С,Symon,,Nikiti,Maryja,Hnietczyk,Griwa,Paweł Hnietczyk z Hrywy,Łucyja Rawockowa z Hrywy
+471,1126а: 11об,1780-05-20,1780,Д,Helena,,Tamasi,Daryja,Prockow,Draczkowo,Alisiey Mowczan,Anna Małuczycha z Draczkowa
+472,1126а: 11об,1780-05-21,1780,С,Konstantyj,,Supron,Tosia,Żygmontowicz,Griwa,Hryhor Rawocka z Hrywy,Anna Rawockowa z Hrywy
+473,1126а: 11об,1780-05-21,1780,С,Kąstanty,,Michał,Marcella,Aparowicz,Smiłowicze,Alexander Kołoskiewicz slosarz z Smiłowicz,Maryja Daszkiewiczowa z Smiłowicz
+474,1126а: 11об,1780-05-24,1780,С,Symeon,,Wincęty,Frozinija,Butwiłowskj,Smiłowicze,Pan Stefan Herbaczewskj z Smiłowicz,Jewhenija Jaroszewiczowna z Smiłowicz
+475,1126а: 11об,1780-06-09,1780,Д,Agata,,Roman,Anastazyja,Jaroszewicz,Smiłowicze,Piotr Arcimowicz z Smiłowicz,Mola Arcimowiczowna z Smiłowicz
+476,1126а: 11об,1780-06-14,1780,С,Onufry,,Aniska,Katerynija,Procko,Draczkowo,Majsiej Prockow z Draczkowa,Ewdokija Prockowa z Draczkowa
+477,1126а: 11об,1780-06-21,1780,С,Leon,,Mark,Xenija,Ałuchierczyk,Lasunki,Daniła Mukawozczyk z Lasunkj,Zynowija Zaranczukowa
+478,1126а: 11об,1780-07-12,1780,С,Michał,,Niczypar,Tosia,Oleynik,Zapole,Pilip Mazol ze brani (?),Nastazyia Mowczanicha ze brani (?)
+479,1126а: 11об,1780-07-19,1780,Д,Marynija,,Hryhor,Ewdokija,Kudzin,Draczkowo,Atrosz Arachow z Draczkowa,Anna Małukowa z Draczkowa
+480,1126а: 11об,1780-07-26,1780,Д,Paraskowija,,Atrachim,Palucha,Zaliwako,Zapole,Łazar Rożok z Zapola,Marja Kaleynikowa z Zapola
+481,1126а: 11об,1780-07-26,1780,Д,Anna,,Jan,Natalia,Parchimczyk,Korzuny,Jan Korzun z Korzunow,Maryja Karzunicha z Korzunow
+482,1126а: 12,1780-08-04,1780,С,Stefan,,Anton,Maryja,Białoumny,Korzuny,Janka Szydłowskj z Korzunow,Katerzyna Korzunicha z Korzunow
+483,1126а: 12,1780-08-09,1780,Д,Paraskowija,,Janka,Elena,Jakusz,Korzuny,Jwan Karzun z Korzunow,Natalija Manuszkowa z Korzunow
+484,1126а: 12,1780-08-12,1780,С,Nikita,,Tamasi,Ahafija,Szaciernik,Bereżek,Mark Ałuchierczyk,Agata Hołubowiczowna z Bereżka
+485,1126а: 12,1780-08-15,1780,С,Maxim,,Jesip,Wiera,Kawalewicz,Nierczaj,Axion Karzun z Wolewaczow,Hryfinija Makiejewiczowa z Wolewaczow
+486,1126а: 12,1780-08-24,1780,С,Tyt,,Kurej,Maryja,Korzun,Wierzlas,Paweł Mawczan z Wierchlesia,Helena Szczerbakowa z Wierchlesia (?)
+487,1126а: 12,1780-08-26,1780,Д,Natalija,,Daniła,Chadosija,Korzun,Wierzlas,Filip Ałucherczyk,Kateryna Karzunicha
+488,1126а: 12,1780-08-30,1780,С,Paweł,,Stefan,Helena,Burak,Sokołowszczyzna,Alisiey Piotuszek,Chadora Gurszczynska z Sokołowszczyny
+489,1126а: 12,1780-08-31,1780,С,Jozeff,,Mikołay,Maryanna Sucharzewskj,Kazimierzowicz,Zapole,urodz. Stefan Łukaszewicz,urodz. Małgorzata Korzunową
+490,1126а: 12,1780-09-19,1780,Д,Hanula,,Hryhor,Taciana,Oleynik,Korzuny,Pilip Mazol z Wierchlesia,Kaciaryna Manuszkowa z Wierchlesia
+491,1126а: 12об,1780-10-19,1780,Д,Paraskowija,,Jan,Xinia,Szydłowskj,Korzuny,Fiodor Michajłowicz wahmistrz połku Smoliesko z Korzunow,Jewhinija Korzunicha z Korzunow
+492,1126а: 12об,1780-10-19,1780,С,Łukasz,,Pilip,Axinija,Krawczonok,Zalesie,Wasil Bitus z Zalesia,Paraskowija Krawczonkowa z Zalesia
+493,1126а: 12об,1780-10-19,1780,С,Łukasz,,Kuzma,Anna,Worcik,Korzuny,Hryszka Manuszka z Korzunow,Maryja Karzunicha z Korzunow
+494,1126а: 12об,1780-10-25,1780,Д,Paraskowija,,Mikołay,Ullana,Kruk,Zalesie,Siłka Krawczonok z Zalesja,Paraskowija Wowczkowa z Lady
+495,1126а: 12об,1780-11-17,1780,С,Mattftey,,Piotr,Chowra,Hołubiec,Walewacze,Marcin Zanka z Wolowaczow,Anna Lizurczykowa z Zalesja
+496,1126а: 12об,1780-11-19,1780,С,Awdziey,,Jesip,Paładjia,Sitnik,Żurawkowicze,Hawryła Nieżewiec z Żurawkowicz,Maryna Bażkowa z Żurawkowicz
+497,1126а: 12об,1780-11-29,1780,С,Stefan,,Jozef,Mocia,Paczuk,Smiłowicze,Antoni Pacintkowskj z Smiłowicz,Ewdokjja Kapczakowa z Smiłowicz
+498,1126а: 12об,1780-11-29,1780,С,Andrzey,,Jozef,Mocia,Paczuk,Smiłowicze,JP Stanisław Baranowicz organista z Smiłowicz,Anastazyja Stałowiczowa z Smiłowicz
+499,1126а: 13,1780-12-08,1780,С,Patapiy,,Wasil,Paraskowija,Bitus,Zalesie,Janka Tabała z Zalesia,Anna Krukowa z Zalesia
+500,1126а: 13,1780-12-20,1780,Д,Ullana,,Bahdan,Zofija,Kruk,Starzyna,Jwan Kruk z Zalesja,Matruna Krawczonko z Zalesja
+501,1126а: 13,1780-12-20,1780,С,Jhnatiy,,Chwiedor,Ahafija,Burdak,Korzuny,Parchim Szydłowskj z Korzunow,Chwilina Kaleynikowa
+502,1126а: 13,1780-12-20,1780,С,Jhnatyj,,Filip,Ahafija,Kozłowskj,Bereżek,Mikita Burak z Bereżka,Mocia Hołubowiczowa z Bereżka
+503,1126а: 13,1780-12-22,1780,Д,Nastazyja,,Ułas,Maryja,N.,Łogowska Słobóda,Marcin Aparowicz,Palucha Alexiejowa z Słobody Łohowskiey
+504,1126а: 13,1781-01-03,1781,С,Stefan,,Marcin,Chadosia,Zanka,Walewacze,Nikita Sierhiejczyk,Maryja Hołubcowa z Wolewaczow
+505,1126а: 13,1781-01-21,1781,Д,Chwilinija,,Jarmak,Paraskowija,Bawtucha,Wierzlas,Macwiey Mowczan z Wierchlesia,Helena Szczerbaczycha z Wierchlesia
+506,1126а: 13,1781-01-24,1781,Д,Chwilinija,,Paweł,Maryja,Hnietczyk,Griwa,Procka Żygimontowicz z Hrywy,Domna Antoncowa
+507,1126а: 13об,1781-01-24,1781,Д,Xenijo,,Sidor,Chadoryja,Miatlickj,Starzyna,Karniey Czorny,Tosia Hrakowiczowa
+508,1126а: 13об,1781-01-24,1781,С,Maxim,,Taras,Ahafija,Kruk,Słobódka (Jezupol),Aniska Kruk,Łuca Rawockowa
+509,1126а: 13об,1781-01-24,1781,С,Klim,,Bakum,Maryja,Mazowka,Bereżek,Marcin Mielieszczyk,Tekla Karzunicha
+510,1126а: 13об,1781-02-05,1781,С,Sidor,,Michal,Hrystjna,Chmyz,Zabłocie,Leon Chmyz z Zabałocia,Ewdokija Chmyzowa z Zabałocia
+511,1126а: 13об,1781-02-11,1781,С,Nikifor,,Chwiedor,Maryja,Rudy,Walewacze,Jaska Sasnowskj z Wolewaczow,Paładyia Czerniawska z Wolewaczow
+512,1126а: 13об,1781-02-14,1781,Д,Ahafija,,Aniska,Raina,Karsiuk,Zabłocie,Chwiedor Chmyz z Zabołocia,Natalija Szeszkowa z Zabołocia
+513,1126а: 13об,1781-02-21,1781,Д,Ahafija,,Hryszka,Anna,Czerniawskj,Walewacze,Mamon Sasnowskj z Wolowaczow,Chowra Hołubcowa z Wolowaczow
+514,1126а: 13об,1781-02-28,1781,Д,Ewdokjjo,,Kurey,Matrunija,Blecko,Korzuny,Jakow Korzun z Korzunow,Ewdokija Olęska z Korzunow
+515,1126а: 13об,1781-03-02,1781,Д,Ewdokjjo,,Parchim,Chadora,Juszkow,Turzec(?),Ales Kapani z Turca,Paładyja Jeskowa z Turca
+516,1126а: 13об,1781-03-07,1781,С,Harasim,,Chwiedar,Helena,Błażko,Sześcisnopy,Teador Szydłowski z Smiłowicz,Audokija Dubowikowa z Szascisłopow
+517,1126а: 13об–14,1781-03-07,1781,Д,Eudokija,,Jwan,...na,Korzun,Korzuny,Ka... Karzun z Korzunow,Natalla Karzunicha z Korzunow
+518,1126а: 14,1781-03-10,1781,С,Kadrat,,Alisiey,Małania,Piotuszok,Smiłowicze,Antoni Kapczak z Smiłowicz,Xienja Mieleszczykowa z Smiłowicz
+519,1126а: 14,1781-03-11,1781,Д,Ewdokija,,Maxim,Paraskowija,Kruk,Nierczaj,Apanas Kazłowskj,Ewdokija Rudajja
+520,1126а: 14,1781-03-20,1781,С,Alexey,,Macwiey,Ahafija,Kamieyka,Kamiejki,Supron Wawczok z Lady,Chadora Bażkowa z Kamiejek
+521,1126а: 14,1781-03-23,1781,Д,Daryja,,Wasil,Ewdokija,Kruk,Słobódka (Jezupol),Siamion Antonow z Lady,JP Anna Jasmontowa
+522,1126а: 14,1781-03-23,1781,С,Bazyli,,Jacka,Zienowija,Zaranczuk,Podgórze,Jlla Karzun z Korzunow,Anna Zaranczukowa z Korzunow
+523,1126а: 14,1781-03-24,1781,Д,Ewdokija,,Dziemijan,Paraskowija,,Griwa,Kądrat Rawocka z Hrywy,Wiera Rawockowa z Hrywy
+524,1126а: 14,1781-04-03,1781,Д,Ahafijo,,Jakow,Domna,Podbierozny,Lady,Sciepan Szczotka z Lady,Chwiesia Karzunicha
+525,1126а: 14,1781-04-25,1781,Д,Ahafija,,Stefan,Maryja,Prockow,Draczkowo,Andrey Prockow z Draczkowa,Ewdokija Kudzinowa z Draczkowa
+526,1126а: 14об,1781-04-27,1781,Д,Ahafija,,Asip,Maryja,Sasnowski,Snieżki,Jwan Korzun z Korzunow,Katerzyna Wowczkowa z Wowczkow
+527,1126а: 14об,1781-05-13,1781,Д,Łukieryia,,Michiey,Maryja,Prockow,Draczkowo,Jakow Arech z Draczkowa,Anna Małuczycha z Draczkowa
+528,1126а: 14об,1781-05-13,1781,С,Pachomiy,,Łazar,Anna,Sasnowski,Snieżki,Dimitry Sosnowskj z Snieżek,Maryja Dzikarowicz z Snieżek
+529,1126а: 14об,1781-05-30,1781,Д,Chadosija,,Andrey,Ewdokija,Rudy,Lady,Siamion Arachwieyczyk z Lady,Maryja Parchimczykowa z Lady
+530,1126а: 14об,1781-06-03,1781,Д,Chadosyja,,Jakow,Ullana,Arech,Draczkowo,Majsiey Prockow z Draczkowa,Anna Prockowa z Draczkowa
+531,1126а: 14об,1781-06-08,1781,Д,Toso,,Roman,Anna,Konopak,Smiłowicze,Bazyli Leoszkiewicz z Smiłowicz,Mola Piotuszkowa z Smiłowicz
+532,1126а: 14об,1781-06-15,1781,С,Elisiey,,Makar,Maryna,Sejczyk,Nierczaj,Jaska Sasnowskj z Wolowaczow,Zofija Hrakowiczowa z Nierczaj
+533,1126а: 14об,1781-07-17,1781,С,Emellan,,Manujł,Chima,Sasnowskj,Snieżki,Kąstanty Leoszkiewicz z Smiłowicz,Paładyja Wowczkowa z Wowczkow
+534,1126а: 14об,1781-07-18,1781,С,Kiryk,,Paweł,Nastazyja,Pieniazok,Draczkowo,Atrosz Arech z Draczkowa,Nastazyja Prockowa z Draczkowa
+535,1126а: 14об,1781-07-29,1781,С,Kaleynik,,Mamon,Maryja,Kudzinowicz,Walewacze,Łohwin Ałuchwierczyk z Wolowaczow,Maryja Hirynska z Wolowaczow
+536,1126а: 15,1781-07-31,1781,С,Jermoł,,Parchim,Tosia,Rudy,Żurawkowicze,Chwiedor Mikulin z Żurawkowicz,Paraskowija Kamieyczycha
+537,1126а: 15,1781-08-06,1781,Д,Ullana,,Mamon,Chwilinija,Sasnowskj,Walewacze,Marcin Zanka z Wolowaczow,Paraskowija Barodowkowa z Wolowaczow
+538,1126а: 15,1781-08-08,1781,С,Emellan,,Jwan,Paładyja,Czerniawskj,Walewacze,Syła Krawczonak,Axinia Hirynska z Wolowaczow
+539,1126а: 15,1781-08-08,1781,С,Amellan,,Andrey,Maryiana,Rawocka,Griwa,Wasil Kruk z Hrywy,Maryja Hnietczycha z Hrywy
+540,1126а: 15,1781-08-15,1781,С,Maftey,,Jwan,Edokija,Kamieyka,Kamiejki(?),Siłka Krawczonek z Kamieykow,Paraska Bitusowa z Kamieykow
+541,1126а: 15,1781-09-02,1781,С,Alexander Bartłomiey,,Jakub,Dominika Bilinowicz,Szaffałłowicz,,JP Bartłomiey Domanowskj straznik hrabstwa Smiłowickiego; JP Tomasz Romanowski architektor,JP Maryanna Schacimburgową komornikowa w. Minskiego; JP Franciszka Marciniewska
+542,1126а: 15,1781-09-12,1781,Д,Fteodora,,Chwiedor,Nastazyja,Kawalewicz,Nierczaj,Pachom Juda z Nierczaj,Pola Pyżowa z Nierczaj
+543,1126а: 15,1781-10-03,1781,Д,Justyna,,Maxim,Tosia,Hrakowicz,Starzyna,Makar Kałaszonak z Staryny,Chadora Wawczkowa
+544,1126а: 15–15об,1781-10-10,1781,Д,Paładyja,,Onufry,Ahafija,Siwczyk,Walewacze,Alexy Rudy z Wolowaczow,Maryja Kudzinowa
+545,1126а: 15об,1781-10-11,1781,Д,Paładyja,,Michał,Matrunija,Rawocka,Griwa,Anton Rawocka z Hrywy,Maryja Kaszycowa z Hrywy
+546,1126а: 15об,1781-10-17,1781,С,Andrey,,Atrasz,Ahafija,Hirynski,Walewacze,Karniey Baradawka,Jewdakia Hirynskaia
+547,1126а: 15об,1781-10-17,1781,С,Andrey,,Hawryła,Chwilinija,Blecko,Korzuny,JP Franciszek Halickj namiesnik dworu Smiłowickiego,Natalija Szydłowska z Korzunow
+548,1126а: 15об,1781-11-07,1781,Д,Tatiana,,Wasil,Paraskowija,Prockow,Draczkowo,Atrosz Arech z Draczkowa,Anna Prockowa z Draczkowa
+549,1126а: 15об,1781-11-14,1781,Д,Filinija,,Axion,Maryja,Korzun,Walewacze,Andrey Rudy z Wolowaczow,Chowra Hołubcowa z Wolowaczow
+550,1126а: 15об,1781-11-15,1781,С,Symon,,Klim,Reina,Kozłowski,Lady,Wasil Zazubowicz,Anna Jęsmantowa
+551,1126а: 15об,1781-12-05,1781,С,Sofonij,,Patapiy,Paładyja,Hołubec,Walewacze,Marka Zanka z Wolowaczow,Chadora Rudaja z Wolowaczow
+552,1126а: 15об–16,1781-12-31,1781,Д,Anna,,Maciey,Maryja,Daszkiewicz,Smiłowicze,Symon Hankiewicz z Smiłowicz,Marysia Kołoskiewiczowa z Smiłowicz
+553,1126а: 16,1782-01-06,1782,Д,Małanija,,Asip,Chawra,Kudzinowicz,Żurawkowicze,Jakow Mikulin z Żurawkowicz,Ewdokija Żabkowa z Żurawkowicz
+554,1126а: 16,1782-01-09,1782,С,Jan,,Łohwin,Marysia,Ałuchierczyk,Walewacze,Kądrat Łatuszka z Wolowaczow,Maryja Korzunicha z Wolowaczow
+555,1126а: 16,1782-01-19,1782,Д,Tatiana,,Hryhor,Ewdokija,Żytnik,Smiłowicze,Kuzma Unuszkiewicz z Smiłowicz,Teresa Szarametowa z Smiłowicz
+556,1126а: 16,1782-01-30,1782,С,Jhnatyj,,Wasil,Ewdokija,Prockow,Draczkowo,Jermak Prockow z Draczkowa,Nastazyia Prockowa z Draczkowa
+557,1126а: 16,1782-02-13,1782,С,Nikifor,,Wasil,Tatiana,Szczotka,Lady,Chama Arachwiejow z Lady,T... Żyłkowa z Lady
+558,1126а: 16,1782-02-27,1782,С,Prokopiy,,Chwiedor,Wiera,Rawocka,Griwa,Marcin Kaszycz z Hrywy,Chryscina Rawockowna z Hrywy
+559,1126а: 16,1782-03-17,1782,С,Benedykt,,Teodor,Hryfinija,Jaroszewicz,Smiłowicze,Antoni Kapczak z Smiłowicz,Anna Hermanowa z Smiłowicz
+560,1126а: 16об,1782-04-18,1782,С,Symeon,,Chwiedor,Axinija,Ałuchwierczyk,Sześcisnopy,Daniła Korzun,Chowra Ałuchwierczykowa z Szascisłopow
+561,1126а: 16об,1782-04-23,1782,Д,Ahafija,,Jakow,Maryja,Zanka,Walewacze,Zianuk Hołubiec,Zosia Sasnowska
+562,1126а: 16об,1782-05-03,1782,Д,Pałahjia,,Anton,Łuca,Rawocka,Griwa,Chwiedor Rawocka,Maryia Hołubcowa
+563,1126а: 16об,1782-05-05,1782,С,Cimoch,,Sjdor,Chadora,Mietlickj,Starzyna,Jawmien Biziuk,Matruna Lizurowa z Staryny
+564,1126а: 16об,1782-05-15,1782,С,Teodor,,Janka,Tekla,Astapowicz,Smiłowicze,Teodor Jaraszkowskj z Smiłowicz,Małanija Piotuszkowa z Smiłowicz
+565,1126а: 16об,1782-05-18,1782,Д,Helena,,Maxim,Anna,Rawocka,Griwa,Łohwin Cimachowicz,Ewdokjja Kapczakowa
+566,1126а: 16об,1782-05-18,1782,С,Fteodot,,Maxim,Anna,Rawocka,Griwa,Chwiedor Rawocka,Maryja Żygmątowiczowa
+567,1126а: 16об,1782-06-07,1782,Д,Justyna,,Mieljan,Ahafija,Kapczak,Smiłowicze,Wincęty Paczuk z Smiłowicz,Małanija Pietuszkowa z Smiłowicz
+568,1126а: 16об,1782-06-15,1782,С,Eljsey,,Chwiedor,Maryja,Rudy,Walewacze,Jaska Sasnowskj z Wolowaczow,Barbara Hołubcowa z Wolowaczow
+569,1126а: 16об,1782-06-15,1782,Д,Akwilinija,,Ławren,Chadora,Bażko,Kamiejki,Apanas Kamieyka z Kamiejek,Anna Krukowa z Kamiejek
+570,1126а: 17,1782-06-17,1782,С,Manuył,,Niczypor,Efrosinija,Korzun,Korzuny,Chama Manuszka z Korzunow,Katerynija Korzunowa z Korzunow
+571,1126а: 17,1782-06-26,1782,Д,Fewronija,,Mikjta,Maryja,Hnietczyk,Griwa,Paweł Hnietczyk z Hrywy,Łuca Rawockowa z Hrywy
+572,1126а: 17,1782-06-30,1782,Д,Fewronija,,Hryhor,Nastazyja,Kasacz,Lasunki,Wasili Bażok z Lasunkj,Xienia Ałuchierczycha z Lasunkj
+573,1126а: 17,1782-06-30,1782,Д,Fewronija,,Hryhor,Ewdokjja,Manuszka,Korzuny,Parchim Wawczok z Korzunow,Tekla Korzunicha z Korzunow
+574,1126а: 17,1782-07-03,1782,Д,Marfta,,Marcin,Chadosia,Zanka,Walewacze,Jakaw Hołubiec,Zosia Sasnowska
+575,1126а: 17,1782-07-08,1782,Д,Chima,,Kasciuk,Katerzyna,Korzun,Korzuny,Wasili Andreyczyk z Korzunow,Katerzyna Korzunicha z Korzunow
+576,1126а: 17,1782-07-10,1782,Д,Chima,,Chwieder,Uljana,Laszkiewicz,Lady,Stefan Rakowski z Lady,Anna Terlecka z Lady
+577,1126а: 17об,1782-07-13,1782,С,Hawryił,,Wasil,Ullana,Kasacz,Zapole,Symon Haniuk; Sijamion Kaleynikow z Zapola,JP Rozalija Romanowska; Maryja Kaleynikowa z Zapola
+578,1126а: 17,1782-07-30,1782,Д,Paraskowija,,Kallejnik,Krysia,Sasnowski,Walewacze,Marcin Zanka z Wolowaczow,Zosia Sasnowska z Wolowaczow
+579,1126а: 17,1782-07-30,1782,С,Ewdokjm,,Ławren,Zienowija,Korsik,Zabłocie,Kjryk Chmyz z Zabłocia,Agata Makarewiczowna z Zabłocia
+580,1126а: 17,1782-07-30,1782,Д,Paraskowija,,Wasil,Ewdokjia,Kruk,Słobódka (Jezupol),Chalimon Rawocka,JP Anna Jesmątowa
+581,1126а: 17об,1782-08-04,1782,С,Stefan,,Prokop,Maryja,Kalita,Griwa,Stefan Kruk z Hrywy,Maryja Kaszycowa z Hrywy
+582,1126а: 17об,1782-08-07,1782,С,Emellan,,Harasim,Katerynija,Korzun,Korzuny,Jhnat Korzun,Natalija Manuszkowa
+583,1126а: 17об,1782-08-14,1782,С,Michiey,,Kuriey,Marija,Karzun,Wierzlas,Pauluk Mauczan z Wierchlesia,Marusia Karzunowna z Wierchlesia
+584,1126а: 17об,1782-08-14,1782,Д,Nastazija,,Jarmak,Paraskowija,Rusak,Wierzlas,Marcin Rusak z Wierchlesia,Audokija Arcimowiczowa z Wierchlesia
+585,1126а: 17об,1782-08-15,1782,С,Maxim,,Ahey,Kateryna,Chwieskow,Łogowska Słobóda,Jakow Łatuszka z Słobody Łohowskiey,Natalla Rasolkowa z Słobody Łohowskiey
+586,1126а: 17об,1782-08-15,1782,Д,Paraskowija,,Anton,Zosia,Białoumny,Korzuny,Janka Szydłowskj z Korzunow,Katerzyna Korzunicha z Korzunow
+587,1126а: 17об,1782-08-19,1782,Д,Maryja,,Stefan,Kateryna,Kruk,Griwa,Tamas Kruk z Hrywy,Chadora Bażkowa z Hrywy
+588,1126а: 17об,1782-08-28,1782,Д,Natalija,,Ahrem,Łukieryja,Hnietczyk,Słobódka (Jezupol),Prakop Hnietczyk z Jezupola,Maryja Kaszyczowa z Jezupola
+589,1126а: 18,1782-09-04,1782,Д,Natalija,,Parchim,Nasta,Szydłowskj,Korzuny,Jakow Karzun z Korzunow,Ullana Korzunowa z Korzunow
+590,1126а: 18,1782-09-08,1782,С,Michał,,Aniska,Matrunija,Kruk,Słobódka (Jezupol),Asip Sasnowskj,Ahafija Tiatuszycha z Jezupola
+591,1126а: 18,1782-09-08,1782,С,Michał,,Andrey,Chadora,Leszok,Walewacze,Karniey Barodowka z Wolewaczow,Chadosia Zankowa z Wolewaczow
+592,1126а: 18,1782-09-08,1782,Д,Anna,,Janka,Anastazyja,,Smiłowicze,Symon Sankiewicz z Smiłowicz,Marija Burakowa z Smiłowicz
+593,1126а: 18,1782-09-14,1782,С,Karniey,,Sawasciey,Chrystyna,Korzun,Korzuny,Parchim Szydłowski z Korzunow,Tekla Korzunicha z Korzunow
+594,1126а: 18,1782-09-14,1782,С,Karniey,,Sawa,Anatalija,Szydłowski,Korzuny,Janka Korzun z Korzunow,Paraskowija Białoumnaja z Korzunow
+595,1126а: 18,1782-09-14,1782,Д,Chima,,Anton,Maryja,Dzikarowicz,Snieżki,Asip Sanowskj,Paładyja Korzunicha
+596,1126а: 18,1782-09-15,1782,С,Karniey,,Apanas,Tosia,Kamieyka,Kamiejki,Wasil Kruk z Kamiejek,Axinija Kamieykowna z Kamiejek
+597,1126а: 18,1782-09-20,1782,С,Jawmen,,Jwan,Ewhinija,Kamieyka,Kamiejki,Wasil Bitus,Paraskowija Krawcząkowa
+598,1126а: 18,1782-09-20,1782,Д,Zofija,,Jermak,Arynija,Prockow,Draczkowo,Jwan Prockow z Draczkowa,Anna Prockowa z Draczkowa
+599,1126а: 18,1782-09-25,1782,С,Astafiy,,Supron,Maryja,Parchimow,Gudowicze,Hryszka Szczerbak z Hudowicz,Katerzyna Soroczycha
+600,1126а: 18,1782-09-25,1782,С,Kądrat,,Manuił,Chima,Sasnowski,Snieżki,Kąstanty Leoszkiewicz,Ahafija Wawczkowna z Snieżek
+601,1126а: 18об,1782-09-27,1782,С,Michał,,Janka,Nastazija,Siwczyk,Bereżek,Kuprey Siwczyk z Bereszka,Marusia Łakubasiwa z Bereszka
+602,1126а: 18об,1782-10-01,1782,Д,Efrosinija,,Janka,Maryja,Maruhin,Turzec(?),Barys Jwkowicz z Turca,Łukieryja Swistunowa z Turca
+603,1126а: 18об,1782-10-02,1782,Д,Justyna,,Karniey,Paraskowija,Bardowka,Walewacze,Karniey Żyłka z Wolewaczow,Zofiia Sasnowskaia z Wolewaczow
+604,1126а: 18об,1782-10-23,1782,Д,Paraskowija,,Dziamid,Anna,Juda,Nierczaj,Alexy Rudy,Anna Kazłowska z Nierczaj
+605,1126а: 18об,1782-11-05,1782,С,Jozef,,Mark,Xenija,Ałuchwierczyk,Lasunki,Michał Pileckj; Jacka Karzun,Ahafija Bażkowa; Łucyja Mieleszczykowna
+606,1126а: 18об,1782-11-07,1782,С,Paweł,,Chwiedor,Maryja,Kasacz,Smiłowicze,Wasilj Szaramet z Smiłowicz,Hrypina Pilecka z Smiłowicz
+607,1126а: 18об,1782-11-20,1782,Д,Maryja,,Majsjej,Paraska,Prockow,Draczkowo,Jwan Prockow z Draczkowa,Maryja Kudzinowa z Draczkowa
+608,1126а: 18об,1782-11-26,1782,Д,Katerynija,,Wasil,Ullana,Bażok,Podgórze,Jaska Bażok,Maryja Bażkowa
+609,1126а: 18об,1782-11-26,1782,Д,Ahafija,,Wasil,Ullana,Bażok,Podgórze,Janka Łuchwicz,Zinowija Korzunicha
+610,1126а: 19,1782-11-27,1782,Д,Katerynijo,,Marcin,Nasta,Białoumny,Korzuny,Jakow Korzun z Korzunow,Kateryna Karzunicha z Korzunow
+611,1126а: 19,1782-11-27,1782,С,Jakow,,Jawsej,Anna,Rozynow,Walewacze,Jsaj Pyż z Wolowaczow,Maryja Karzunowa z Wolowaczow
+612,1126а: 19,1782-11-29,1782,С,Stefan,,Antoni,Ewdokija,Kapczak,Smiłowicze,Alexander Kołoskowicz z Smiłowicz,JP Dominika Szaffałłowiczowa prezbiterowa Smiłowicka z Smiłowicz
+613,1126а: 19,1782-12-04,1782,Д,Anna,,Lawon,Axinija,Stowbunowicz,Zabłocie,Wasil Szeszka z Zabołocia,Chadora Chmyzowa z Zabołocia
+614,1126а: 19,1782-12-09,1782,Д,Anna,,Amiellan,Zosia,Millanowicz,Draczkowo,Andrey Procka z Draczkowa,Anna Małukowa z Draczkowa
+615,1126а: 19,1782-12-26,1782,Д,Jewhenija,,Stefan,Helena,Burak,Sokołowszczyzna,Alisiey Piotuszek,Mocia Hołubowiczowa
+616,1126а: 19,1782-12-28,1782,С,Stefan,,Roman,Anastazyja,Jaroszewicz,Smiłowicze,Piotr Arcimowicz z Smiłowicz,Mola Arcimowiczowna z Smiłowicz
+617,1126а: 19,1782-12-30,1782,Д,Anna,,Harasim,Teresa,Szaramet,Smiłowicze,Niczypar Lewok z Smiłowicz,Chrystyna Kuliczowa z Smiłowicz
+618,1126а: 19,1782-12-30,1782,Д,Małanija,,Harasim,Teresa,Szaramet,Smiłowicze,Piotr Arcimowicz z Smiłowicz,Barbara Aporowiczowna z Smiłowicz
+619,1126а: 19об,1782-12-31,1782,Д,Małanija,,Piotr,Chowra,Hołubiec,Walewacze,Marcin Zanka z Wolewaczow,Zosia Sasnowska z Wolewaczow
+620,1126а: 19об,1783-01-01,1783,С,Wasilij,,Kandrat,Ullana,Łatuszka,Walewacze,Chalimon Hirynskj z Wolewaczow,Chadora Rudaja z Wolewaczow
+621,1126а: 19об,1783-01-01,1783,Д,Małanija,,Zmitr,Ewdokija,Sasnowskaja,Wojsk(?),Jakow Korzun,Maryja Kaleynikowa
+622,1126а: 19об,1783-01-05,1783,С,Jan,,,Dominikija,Kozaczkowa,Ubiel,Antoni Runkiewicz z Ubiela,Ewdokija Androsikowa z Ubiela
+623,1126а: 19об,1783-01-06,1783,Д,Małanija,,Mamon,Chwilina,Sasnowskaja,Walewacze,Marcin Zanka z Wolewaczow,Paraskowija Barodowkowa z Wolewaczow
+624,1126а: 19об,1783-01-12,1783,Д,Tatiana,,Jwan,Makryda,Kruk,Żurawkowicze,Hawryła Nieżewiec z Żurawkowicz,Maryna Buraczycha
+625,1126а: 19об,1783-01-14,1783,С,Hryhoryj,,Kuzma,Maryja,Onuszka,Smiłowicze,Niczypar Lewok z Smiłowicz,Maryna Buraczycha z Smiłowicz
+626,1126а: 19об,1783-01-15,1783,Д,Tatiana,,Jakow,Maryja,Hołubiec,Walewacze,Alexy Rudy z Wolewaczow,Zosia Sasnowska z Wolewaczow
+627,1126а: 20,1783-01-15,1783,Д,Tatiana,,Wasil,Ewdokija,Prockow,Draczkowo,Jermak Prockow z Draczkowa,Nastazyja Prockowa z Draczkowa
+628,1126а: 20,1783-01-22,1783,Д,Xenia,,Kądrat,Paładyja,Prockow,Draczkowo,Lawon Kurasz z Draczkowa,Anna Prockowa z Draczkowa
+629,1126а: 20,1783-01-28,1783,Д,Xenia,,Parchim,Axinia,Krawczonok,Zalesie,Wasil Bitus z Zalesia,Paraska Krawczonkowa z Zalesia
+630,1126а: 20,1783-02-02,1783,С,Jhnatyj,,Jwan,Tekla,Kałaszonok,Starzyna,Kandrat Kruk z Zalesia,Paraskowija Bitusowa z Zalesia
+631,1126а: 20,1783-02-16,1783,Д,Ullana,,Taras,Ahafija,Kruk,Słobódka (Jezupol),Aniska Kruk z Jezupola,Łuca Rawockowa
+632,1126а: 20,1783-02-16,1783,Д,Katerynija,,Mikita,Anna,Lizura,Zalesie,Kaleynik Ałuchierczyk z Wierchliesia,Paraskowija Tabalina Wowczkowa z Lady
+633,1126а: 20,1783-03-17,1783,С,Sawin,,Hryhory,Katerzyna,Baran,Lady,Mikita Żyłka z Lady,Natalija Arachwiejowa z Lady
+634,1126а: 20,1783-03-21,1783,Д,Daryja,,Łohwin,Zinowija,Cimachowicz,Smiłowicze,Wasil Hrybowskj z Smiłowicz,Matrunija Sakałowszczanka z Smiłowicz
+635,1126а: 20,1783-03-22,1783,Д,Daryja,,Janka,Ewhinija,Korzun,Korzuny,Jwan Korzun z Korzunow,Katerzyna Korzunicha z Korzunow
+636,1126а: 20об,1783-03-26,1783,Д,Matrunija,,Wasil,Maryja,Hrakow,Starzyna,Kądrat Łatuszka z Wolowaczow,Chowra Hołubcowa z Wolowaczow
+637,1126а: 20об,1783-03-26,1783,С,Hawryjł,,Tamasi,Paraskowija,Kruk,Griwa,Wasil Żygimontowicz z Hrywy,Maryja Hnietczykowa z Hrywy
+638,1126а: 20об,1783-04-09,1783,С,Jozef,,Michał,Marcella,Aparowicz,Smiłowicze,Alexander Kołoskiewicz z Smiłowicz,Marysia Daszkiewiczowa z Smiłowicz
+639,1126а: 20об,1783-04-12,1783,Д,Chadora,,Daniła,Prosia,Sawicki,Draczkowo,Kądrat Prockow z Draczkowa,Wiera Prockowa z Draczkowa
+640,1126а: 20об,1783-04-13,1783,Д,Chadora,,Mikołaj,Alesia,Bażok,Sześcisnopy,Leon Hołubowicz z Berezka Smiłowicz,Marusia Łakubasowa z Berezka Smiłowicz
+641,1126а: 20об,1783-04-15,1783,Д,Ahafija,,Zacharyj,Zosia,Orzech,Smiłowicze,Łohwin Cimachowicz zachoży ubogi z Smiłowicz,Zosja Rakieckaja zachoży ubogi z Smiłowicz
+642,1126а: 20об,1783-05-14,1783,Д,Łukieryja,,Hryszka,Aryna,Kasaczow,Starzyna,Maxim Hrakow z Staryny,Maryja Hrakowa z Staryny
+643,1126а: 20об,1783-05-14,1783,С,Sidor,,Supron,Tosia,Żygimontowicz,Griwa,Hryhor Rawocka z Hrywy,Anna Rawockowa z Hrywy
+644,1126а: 20об,1783-06-11,1783,С,Cimoch,,Alexej,Alesia,Pawłowski,Smiłowicze,Kiryk Haczkowskj z Smiłowicz,Nastazyja Prockowa Lewkowa z Smiłowicz
+645,1126а: 20об,1783-06-11,1783,Д,Filinija,,Sidor,Chadora,Miatlickj,Starzyna,Wasil Jwanow,Tekla Kałaszonkowa z Staryny
+646,1126а: 21,1783-06-18,1783,С,Manujł,,Jan,Axinia,Szydłowskj,Korzuny,Kasciuk Korzun z Korzunow,Jawhinija Korzunicha z Korzunow
+647,1126а: 21,1783-06-18,1783,Д,Akwilinija,,Jan,Axinia,Szydłowskj,Korzuny,Janka Karzun z Korzunow,Katerynija Korzunowa z Korzunow
+648,1126а: 21,1783-07-09,1783,Д,Chima,,Hryszka,Pałucha,Skobielko,Lady,Andrey Rudy z Lady,Chadora Żyłkawa z Lady
+649,1126а: 21,1783-07-06,1783,С,Kiryk,,Cimoch,Paraska,Burak,Bereżek,Mikita Burak z Bereszka,Anna Andrejczykowa z Bereszka
+650,1126а: 21,1783-07-20,1783,Д,Makrena,,Kądrat,Ahapa,Rawocka,Griwa,Wasil Żygimątowicz z Hrywy,Kocia Krukowa z Hrywy
+651,1126а: 21,1783-07-20,1783,С,Jlla,,Daniła,Maryna,Procka,Draczkowo,Wasil Prockow z Draczkowa,Nasta Prockowa z Draczkowa
+652,1126а: 21,1783-07-20,1783,Д,Makrena,,Tamasi,Ahafija,Rażok,Bereżek,Harasim Kusznierczyk z Berezka,Nastazyja Hołubowiczowa z Berezka
+653,1126а: 21,1783-07-23,1783,С,Symon,,Kuzma,Anna,Worcik,Korzuny,Hryhor Alęskj z Korzunow,Nasta Korzunowna z Korzunow
+654,1126а: 21,1783-07-30,1783,Д,Paraskowija,,Chwiedor,Wiera,Rawocka,Griwa,Andrey Hnietczyk z Hrywy,Marusia Hnietczycha z Hrywy
+655,1126а: 21,1783-08-04,1783,С,Stefan,,Hryhor,Matruna,Szusza,Nierczaj,Alexander Grakowicz z Nierczaj,Anna Judkowa z Nierczaj
+656,1126а: 21об,1783-08-06,1783,С,Stefan,,Jwan,Paładyja,Sasnowski,Snieżki,Taras Kruk,Nasta Pawarotnaja
+657,1126а: 21об,1783-08-06,1783,Д,Jewhenija,,Bakum,Maryja,Mazowko,Bereżek,Marcin Mieleszczyk,Prosia Korzunowa
+658,1126а: 21об,1783-08-10,1783,С,Ławręty,,Daniła,Matruna,Mieleszczyk,Bereżek,Cimoch Burak z Bereżka,Nasta Hołubowiczowa z Bereżka
+659,1126а: 21об,1783-08-13,1783,Д,Anna,,Antoni,Elżbieta,Pacintkowskj,Smiłowicze,JP Karol Rotkiewicz z Smiłowicz; JP Wincenty Bryna z Smiłowicz,Anna Tarlecka z Smiłowicz; Pania Marcisia Kizansko z Smiłowicz
+660,1126а: 21об,1783-08-27,1783,Д,Natalija,,Cit,Maryja,Krasowskj,"Lady, folwark XX Bazylianów",Chwiedor Rawocka,Maryia Kaszycowa
+661,1126а: 21об,1783-08-27,1783,Д,Natalija,,Atrosz,Ahafija,Hirynski,Walewacze,Maxim Hrakowicz,Chowra Hołubcowa z Wolowaczow
+662,1126а: 21об,1783-09-15,1783,С,Mikita,,Jawchim,Maryna,Burak,Smiłowicze,Paweł Łakubas,Katerzyna Karzunicha
+663,1126а: 22,1783-09-16,1783,С,Nikita,,Jan,Tosia,Andreyczyk,Bereżek,Hryszka Kasacz,Marusia Maskalewska
+664,1126а: 22,1783-09-17,1783,С,Nikita,,Hryhor,Ewdokija,Kudzina,Draczkowo,Atrosz Arech z Draczkowa,Nasta Alchowikowa z Draczkowa
+665,1126а: 22,1783-09-18,1783,С,Jawmien,,Jakow,Ullana,Prockow,Draczkowo,Majsiej Prockow z Draczkowa,Ewa Makarska z Draczkowa
+666,1126а: 22,1783-09-23,1783,С,Kądrat,,Siamion,Chadora,Kruk,Żurawkowicze,Kuzma Rażok z Żurawkowicz,Paraska Rozumowa z Żurawkowicz
+667,1126а: 22,1783-09-23,1783,Д,Zofija,,Macwiej,Aryna,Zanka,Żurawkowicze,Jazep Żuba z Żurawkowicz,Chrystyna Hramadzicha z Żurawkowicz
+668,1126а: 22,1783-09-24,1783,Д,Tekla,,Jwan,Matruna,Czerniawskj,Walewacze,Marka Zankow z Wolowaczow,Połonija Pyżowa z Wolowaczow
+669,1126а: 22,1783-09-24,1783,Д,Zofija,,Alisiej,Małanija,Pietuszok,Smiłowicze,Piotr Arcimowicz z Smiłowicz,Nastazyja Czernikowa z Smiłowicz
+670,1126а: 22,1783-09-29,1783,Д,Efrosinija,,Alaxej,Ullana,Czabarski,Korzuny,Marcin Białoumny z Korzunow,Katerzyna Karzunicha z Korzunow
+671,1126а: 22,1783-10-07,1783,С,Aniska,,Andrey,Anna,Antochimowicz,Draczkowo,Piatrok Prockow z Draczkowa,Aryna Arechowa z Draczkowa
+672,1126а: 22об,1783-10-08,1783,С,Serhij,,Mikołaj,Ullana,Kruk,Zalesie,Silka Krawczonak z Zalesia,Anna Lizurowa z Zalesia
+673,1126а: 22об,1783-10-11,1783,С,Filip,,,Anisija,Burakowna,Bereżek,Leon Hołubowicz,Anna Andreyczykowa
+674,1126а: 22об,1783-10-16,1783,С,Andrej,,Paweł,Maryja,Łakubas,Bereżek,Mikita Burak z Bereżka,Jewhenija Korzunicha
+675,1126а: 22об,1783-10-19,1783,С,Łukasz,,Andrej,Ewdokija,Rudy,Lady,Alisiey Mowczan z Lady,Maryja Arachwiejowa z Lady
+676,1126а: 22об,1783-10-21,1783,Д,Paraskowija,,Marcin,Xenija,Mieleszczyk,Bereżek,Jan Burak z Bereżka,Nasta Hołubowiczowa z Bereżka
+677,1126а: 22об,1783-10-22,1783,С,Artemij,,Sciepan,Anna,Prockow,Draczkowo,Piatrok Prockow z Draczkowa,Ewdokija Prockowna z Draczkowa
+678,1126а: 22об,1783-10-26,1783,С,Zmiter,,Siamion,Paraskowija,Judow,Nierczaj,Makar Staszonak z Nierczaj,Chadora Rudoho
+679,1126а: 22об,1783-10-29,1783,Д,Paraskowija,,Chwiedor,Nastazyja,Kawalewicz,Nierczaj,Apanas Łysy z Nierczaj,Polonija Pyżowa
+680,1126а: 23,1783-11-01,1783,С,Kozma,,Astap,Barbara,Chiłonczyk,Draczkowo,Sciepan Prockow z Draczkowa,Aryna Prockowa z Draczkowa
+681,1126а: 23,1783-11-07,1783,Д,Katarzyna,,x. Jakub,Dominika,Szaffałłowicz,,JP Tomasz Romanowski; x. Andrzey Klementowicz paroch Kliniecki,JP Franciszka Marciniewska; Anna Rajska
+682,1126а: 23,1783-11-11,1783,Д,Dorota,,Klim,Rajna,Kozłowski,szpital Ladzieński,Teodor Jałowskj,Maryjanna Przybytkowska
+683,1126а: 23,1783-11-12,1783,Д,Katerynija,,Makar,Ahafija,Dzikarowicz,Zabłocie,Jakow Sasnowskj z Zabołocia,Maryja Rabcząkowa z Zabołocia
+684,1126а: 23,1783-11-13,1783,С,Jan,,Patap,Paładyja,Hołubec,Walewacze,Mark Zanka z Wolowaczow,Chadora Rudaja z Wolowaczow
+685,1126а: 23об,1783-11-16,1783,С,Matftej,,Anton,Zofija,Białoumny,Korzuny,Janka Szydłowskj z Korzunow,Katerzyna Korzunicha z Korzunow
+686,1126а: 23,1783-11-23,1783,С,Kozma,,,Maryja,Moszarczykowa,Sokołowszczyzna,Kiryk Lewok; Kiryk Gruszczynskj,Ewhenija Kusznierczykowa; Ahafija Bażkowa
+687,1126а: 23об,1783-11-29,1783,Д,Katerynija,,Makar,Paraskowija,Rudy,Lady,Prakop Tabała z Lady,Maryja Tabalincowna z Lady
+688,1126а: 23об,1783-12-06,1783,С,Sawka,,Dawyd,Paraskowija,Białoumny,Korzuny,Daniła Ałuchierczyk,Nastazyja Szydłowska z Korzunow
+689,1126а: 23об,1783-12-13,1783,С,Danijel,,Paweł,Nastazyja,Pilipczyk,Draczkowo,Atrosz Arech,Nastazyja Prockowa
+690,1126а: 23об,1783-12-17,1783,С,Paweł,,Majsiej,Paraskowija,Prockow,Draczkowo,Jwan Prockow,Maryja Kudzinowa
+691,1126а: 23об,1783-12-21,1783,Д,Ullana,,Jaska,Natalija,Hnietczyk,Słobódka (Jezupol),Kiryk Hnietczyk,Maryja Kaszycowa
+692,1126а: 24,1783-12-22,1783,Д,Ullana,,Chwiedor,Ahafija,Burdakow,Korzuny,Janka Kalejnik,Nastazyja Szydłowska
+693,1126а: 24,1783-12-26,1783,С,Jozef,,Jakow,Warusza,Pawarotny,Zapole,Sawascciey Pawarotny,Natalija Pawarotna
+694,1126а: 24,1783-12-27,1783,Д,Jewhenija,,Jakow,Ullana,Orzech,Draczkowo,Majsiey Prockow,Nastazyja Arechowa
+695,1126а: 24,1783-12-29,1783,Д,Małanija,,Jwan,Ewhenija,Kamiejkow,Kamiejki,Stefan Krawczonak,Matruna Krawcząkowa
+696,1126а: 24,1784-01-03,1784,С(?),Małachij,,Marcin,Nastazyja,Białoumny,Korzuny,Jwan Karzun,Paładyja Karzunicha
+697,1126а: 24,1784-01-12,1784,С,Jermołaj,,Tamasi,Teodora,Rudy,Walewacze,Macwiej Kasacz,Paraska Barodowkowa
+698,1126а: 24,1784-01-14,1784,С,Paweł,,Karniej,Anna,Pracharczuk,Korzuny,Jwan Korzun,Maryia Sasnowska
+699,1126а: 24,1784-01-15,1784,С,Paweł,,Asip,Ewdokija,Hirynskj,Walewacze,Marcin Zanka,Efrosinija Hołubcowa
+700,1126а: 24,1784-01-21,1784,С,Antoni,,Janka,Paraskowija,,Święta Górka,Paweł Wasilewskj,Natalija Czerwiakowa
+701,1126а: 24,1784-01-28,1784,Д,Xenia,,Jwan,Ewdokija,Kamieyka,Kamiejki,Supron Wawczok,Paraskowija Bitusowa
+702,1126а: 24,1784-02-02,1784,Д,Ahafija,,Jwan,Katerynija,Korzun,Korzuny,Kalejnik Karzun,Natalija Szydłowska
+703,1126а: 24об,1784-02-06,1784,Д,Ahafija,,Kalejnik,Barbara,Korzun,Korzuny,Kuzma Worcik z Korzunow,Paraska Białoumna z Korzunow
+704,1126а: 24об,1784-02-11,1784,Д,Ahafija,,Jwan,Paładyja,Czerniawskj,Walewacze,Siłka Krawczonak,Axinija Żyłczycha z Wołowaczow
+705,1126а: 24об,1784-02-18,1784,Д,Ahafija,,Siman,Chadora,Zubkow,Łogowska Słobóda,Raman Slepcow,Pałucha Karotkaja
+706,1126а: 24об,1784-02-20,1784,Д,Ahafija,,Hawryła,Ewdokija,,Smiłowicze,Kiryk Haczkowskj z Smiłowicz,Taciana Hrybowska z Smiłowicz
+707,1126а: 24об,1784-03-10,1784,С,Kondrat,,Siamion,Maryja,,Smiłowicze,Kuzma Unuszka z Smiłowicz,Marusia Chęcinska z Smiłowicz
+708,1126а: 24об,1784-03-03,1784,С,Prokopij,,Nikifor,Efrosinija,Korzun,Korzuny,Hryhor Manuszka z Korzunow,Nasta Korzunowna z Korzunow
+709,1126а: 24об,1784-03-30,1784,Д,Matrunija,,Asip,Maryja,Sasnowskj,Snieżki,Janka Korzun Jakowin,Katerzyna Wowczkowa
+710,1126а: 24об,1784-04-07,1784,Д,Fteodora,,Chwieska,Chadosia,Burdakow,Korzuny,Dawyd Białoumny z Korzunow,Paładyja Korzunicha z Korzunow
+711,1126а: 24об,1784-04-09,1784,С,Adam,,Axion,Maryja,Karzun,Walewacze,Andrey Rudy,Chowra Hołubcowa
+712,1126а: 24об–25,1784-04-11,1784,Д,Fteodora,,Macwiej,Ahafija,Kamiejka,Kamiejki,Supron Wawczok,Chadora Bażkowa
+713,1126а: 25,1784-04-28,1784,Д,Ahafija,,Wasil,Maryja,Hrakow,Starzyna,Kandrat Łatuszka,Ewdakija Androsikowa
+714,1126а: 25,1784-04-28,1784,Д,[не указано],,Atrasz,Natalla,Krukow,Słobódka (Jezupol),Jaska Hnietczyk z Jezupola,Matruna Tabalinowa
+715,1126а: 25,1784-05-19,1784,Д,Hlikieryja,,Makar,Marynija,Sejczyk,Nierczaj,Jaska Sasnowskj,Zofija Grakowiczowa z Nierczaj
+716,1126а: 25,1784-06-18,1784,Д,Anna,,Bazyli,Paraskowija,Jchnatowicz,Smiłowicze,Alexander Kołoskiewicz z Smiłowicz,Xienia Maskalewska z Smiłowicz
+717,1126а: 25,1784-06-21,1784,С,Leonty,,Michał,Matruna,Rawocka,Griwa,Anton Rawocka z Hrywy,Paraskowija Hnietczykowa z Hrywy
+718,1126а: 25,1784-06-23,1784,Д,Hryfinija,,Hryhor,Matrunija,Szusza,Nierczaj,Alexander Grakowicz z Nierczaj,Anna Judowa z Nierczaj
+719,1126а: 25,1784-06-23,1784,,[не указано],,Marcin,Maryja,,Griwa,Kiryk Żygimontowicz,Maryja Hnietczykowa
+720,1126а: 25об,1784-07-07,1784,Д,Jewfimija,,Majsiej,Daryja,Raczankow,Pudzick(?),JP Alexander Kołoskiewicz,Maryja Lecowiczowa z Pudzicka
+721,1126а: 25об,1784-07-08,1784,С,Prokopij,,Andrej,Anna,Prockow,Draczkowo,Jwan Prockow z Draczkowa,Jedwiga Makarska z Draczkowa
+722,1126а: 25об,1784-07-21,1784,Д,Makryna,,Mamon,Maryja,Kudzin,Walewacze,Łohwin Patapczyk z Wolowaczow,Maryja Karzunicha z Wolowaczow
+723,1126а: 25об,1784-07-28,1784,С,Prochor,,Leon,Axinija,Scienko,Zabłocie,Sciepan Hanyszowczyk z Zabałocia,Natalija Szuszkowa z Zabałocia
+724,1126а: 25об,1784-08-04,1784,Д,Paraskowija,,Mark,Maryja,Ałuchierczykow,Lasunki,Chwiedor Rudy,Makrena Krukowa
+725,1126а: 25об,1784-08-04,1784,Д,Paraskowija,,Paweł,Nasta,Korzun,Wierzlas,Wasil Mowczan,Marusia Niezowcowa
+726,1126а: 25об,1784-08-06,1784,Д,Paraskowija,,Wasil,Tatiana,Szczotkow,Smiłowicze,Piotr Arcimowicz z Smiłowicz,Mola Kohockowa z Smiłowicz
+727,1126а: 25об,1784-08-06,1784,С,Jewsej,,Jakow,Domna,Podbierozny,Lady,Sciepan Szczotka,Chwiesia Korzunicha
+728,1126а: 25об,1784-08-06,1784,Д,Paraskowija,,Janka,Ewhenija,Korzun,Korzuny,Jwan Korzun Jakowin z Korzunow,Tekla Karzunicha z Korzunow
+729,1126а: 26,1784-08-07,1784,Д,Paraskowija,,Pilip,Ahafija,Kozłowskj,Bereżek,Mikjta Burak z Bereżka,Mocia Andrejczykowa z Bereżka
+730,1126а: 26,1784-08-08,1784,С,Emellan,,Jakow,Maryja,Zańko,Walewacze,Zianuk Hołubiec z Wolowaczow,Zosia Sasnowska z Wolowaczow
+731,1126а: 26,1784-08-11,1784,С,Matftej,,Janka,Matrunija,Korzun,Korzuny,Parchim Szydłowskj z Korzunow,Natalija Manuszczycha z Korzunow
+732,1126а: 26,1784-08-15,1784,Д,[не указано],,Daniła,Chadosia,Karzun,Wierzlas,Pilip Ałuchwierczyk,Katerzyna Korzunicha
+733,1126а: 26,1784-08-25,1784,С,Samujł,,Hawryła,Chwiliny,Bledzko,Korzuny,JP Franciszek Halickj namiesnik Dworu Smiłowickiego,Natalija Szydłowska z Korzunow
+734,1126а: 26,1784-09-08,1784,Д,Fteodora,,Parchim,Hryfinija,Sasnowskj,Snieżki,Kalejnik Karzun,Ewdokija Olęska Manuszczycha
+735,1126а: 26,1784-09-22,1784,Д,Wiera,,Maxim,Tosia,Hrakowicz,Starzyna,Jwan Kałaszonak,Maryja Hałubcowa
+736,1126а: 26,1784-09-22,1784,С,Kądrat,,Janka,Axinija,Szydłowskj,Korzuny,Kasciuk Korzun z Korzunow,Ewhinija Karzunicha z Korzunow
+737,1126а: 26,1784-10-01,1784,С,Hryhoryj,,Jas,Maryja,Burak,Sokołowszczyzna,Symon Kusznierczyk z Sokołowszczyzny,Marusia Łakubasowa z Sokołowszczyzny
+738,1126а: 26об,1784-10-06,1784,С,Dyonozyj,,Łohwin,Marysia,Ałuchierczyk Patapczyk,Walewacze,Kądrat Łatuszka z Wolowaczow?,Maryja Karzunicha z Wolowaczow?
+739,1126а: 26об,1784-10-08,1784,Д,Charytyna,,Anton,Łucyja,Rawocka,Griwa,Chwiedar Rawocka z Hrywy,Maryja Hnietczykowa z Hrywy
+740,1126а: 26об,1784-10-20,1784,С,Artemij,,Jwan,Paładyja,Sasnowskj,Snieżki,Taras Kruk,Matruna Karzunowa
+741,1126а: 26об,1784-10-20,1784,С,Łohwin,,Atrasz,Ahafija,Hirynskj,Walewacze,Maxim Hrakowicz,Ewdokija Hirynska
+742,1126а: 26об,1784-10-20,1784,Д,Paraskowija,,Wasil,Chima,Pyż,Pudzick(?),JP Franciszek Halickj namiesnik Dworu Smiłowickiego,Tekla Piżowa
+743,1126а: 26об,1784-10-27,1784,Д,Paraskowija,,Janka,Chwiesia,Ciniawskj,Smiłowicze,Alexander Chęcinskj z Smiłowicz,Jewhinija Pilecka z Smiłowicz
+744,1126а: 26об,1784-11-24,1784,С,Filimon,,Aniska,Matruna,Kruk,Słobódka (Jezupol),Asip Sasnowskj,Ahafija Tiatiuszycha
+745,1126а: 26об,1784-11-24,1784,С,Hryhoryj,,Paweł,Anastazyja,Prockow,Draczkowo,Andrej Prockow z Draczkowa,Nastazyja Prockowa z Draczkowa
+746,1126а: 26об,1784-11-28,1784,Д,Pałładyja,,Siamion,Anna,Kamiejka,Kamiejki,Małach Kamiejka,Paraska Rudoha
+747,1126а: 27,1784-12-01,1784,С,Andrzej,,Hryhory,Nastazyja,Kasacz,Lasunki,Michal Pileckj z Lasunki,Łuceja Łuchwiczowa z Szascisłopow
+748,1126а: 27,1784-12-03,1784,Д,Barbara,,Jakow,Paładyja,Korzun,Korzuny,Alaxej Korzun z Korzunow,Barbara Korzunicha z Korzunow
+749,1126а: 27,1784-12-13,1784,Д,Łucyja,,Łazar,Anna,Sasnowskj,Snieżki,Michal Szczerbak,Marusia Dzikarowiczowa z Snieżek
+750,1126а: 27,1784-12-22,1784,Д,Ullana,,Harasim,Teresa,Szaramet,Smiłowicze,Niczypar Lewok z Smiłowicz,Krysia Okuliczowa z Smiłowicz
+751,1126а: 27,1784-12-23,1784,С,Jhnatyj,,Dawyd,Paraskowija,Białoumny,Korzuny,Daniła Ałuchwierczyk,Nastazyja Szydłowska z Korzunow
+752,1126а: 27,1785-01-01,1785,С,Wasilij,,Pietryk,Chowra,Hołubiec,Walewacze,Marcin Zanka z Wolowaczow,Zosia Sasnowska z Wolowaczow
+753,1126а: 27,1785-01-04,1785,Д,Małanija,,Mark,Xienja,Ałuchierczyk,Lasunki,Michal Pileckj z Lasunkj,Nasta Mowczanowa
+754,1126а: 27,1785-01-18,1785,С,Jan Antoni,,Stefan,Zofija,Rakowskj,Lady,JP Thadeusz Sobolewskj z Lady; JP Jhnacy Greżynskj z Lady,Anno Tarlecko z Lady; Regino Kozłowsko z Lady
+755,1126а: 27об,1785-01-19,1785,С,Anton,,Asip,Chowra,Kozeł,Żurawkowicze,Andrej Orłowicz z Żurawkowicz,Ewdokija Żabczycha z Żurawkowicz
+756,1126а: 27об,1785-01-25,1785,Д,[не указано],,Hryhor,Chwilina,Rawocka,Griwa,Michal Rawocka z Hrywy,Hryfinija Sasnowska z Hrywy
+757,1126а: 27об,1785-01-27,1785,С,Jan,,Siamion,Paraskowija,Antonow,Lady,Piatrus Mowczan z Lady,Dominika Hnietczykowa
+758,1126а: 27об,1785-01-30,1785,С,Wasilij,,Hryhor,Ewdokija,Żytnik,Smiłowicze,Kuzma Unuszka z Smiłowicz,Teresa Szarametowa z Smiłowicz
+759,1126а: 27об,1785-02-03,1785,С,Symeon,,Apanas,Tosia,Kamiejka,Kamiejki,Wasil Kruk,Matruna Krawczonkowa
+760,1126а: 27об,1785-02-03,1785,Д,Ahafija,,Siłka,Paraskowija,Krawcząkow,Zalesie,Chwiedar Kamiejka,Anna Krukowa
+761,1126а: 28,1785-02-14,1785,С,Kiryk,,Wasil,Ullana,Bazkow,Podgórze,Janka Łuchwicz,Ahafija Bazczycha z Podhoryja
+762,1126а: 28,1785-02-16,1785,С,Teodor,,Jwan,Kateryna,Kawalewskj,Smiłowicze,Symon Sankiewicz z Smiłowicz,Ewdokija Kamarowska z Smiłowicz
+763,1126а: 28,1785-02-20,1785,С,Leon,,Hryszka,Anna,Czarniawskj,Walewacze,Łohwin Patapczyk z Wolowaczow,Chowra Hałubcowna z Wolowaczow
+764,1126а: 28,1785-02-22,1785,С,Astafij,,Maxim,Anna,Rawocko,Griwa,Chwiedar Rawocka z Hrywy,Maryja Sieczkowa z Hrywy
+765,1126а: 28,1785-03-12,1785,С,Hryhoryj,,Jakow,Natalija,Manuszka,Korzuny,Anton Białoumny z Korzunow,Barbara Karzunicha z Korzunow
+766,1126а: 28,1785-03-18,1785,С,Alexyj,,Patap,Paładyja,Hałubcow,Walewacze,Jwan Czerniawskj z Wolowaczow,Barbara Hołubcowa z Wolowaczow
+767,1126а: 28,1785-03-20,1785,С,Alexyj,,Maxim,Paraskowija,Kruk,Nierczaj,Apanas Kazłowskj z Nierczaj,Ewdokija Rudoha
+768,1126а: 28,1785-03-30,1785,С,[не указано],,Wasylij,Paraska,Prockow,Draczkowo,Sciepan Procka z Draczkowa,Alesia Prockowna z Draczkowa
+769,1126а: 28об,1785-04-07,1785,С,Josif,,Hryszka,Ewdokija,Manuszko,Korzuny,Jakim Wowczok,Tekla Karzunicha
+770,1126а: 28об,1785-04-20,1785,Д,Jryna,,Zmiter,Ewdokija,Sasnowskj,Wojsk(?),Jakow Korzun,Maryja Kalejnikowa
+771,1126а: 28об,1785-04-29,1785,С,Symon,,Kasciuk,Katerzyna,Karzun,Korzuny,Jwan Korzun z Korzunow,Anna Worcikowa z Korzunow
+772,1126а: 28об,1785-05-06,1785,Д,Jryna,,Naum,Łukieryja,Aładko,Smiłowicze,Franciszek Kołoskiewicz z Smiłowicz?,Hryfinija Pilecka z Smiłowicz
+773,1126а: 28об,1785-05-15,1785,С,Sydor,,Marcin,Chadosia,Zanko,Walewacze,Jakow Hołubiec z Wolowaczow,Zosia Sasnowskaja z Wolowaczow
+774,1126а: 28об,1785-06-01,1785,С,Njkjta,,Tamasi,Tosia,Rudy,Walewacze,Mamon Sasnowskj z Wolowaczow,Paraska Barodowkowa z Wolowaczow
+775,1126а: 28об,1785-06-12,1785,С,Onufry,,Jermak,Paraska,Rusak,,Marcin Rusak,Nasta Mawczanicha
+776,1126а: 28об,1785-06-18,1785,С,Leontyj,,Łohwin,Zinowija,Cimachowicz,Smiłowicze,Samus Kamarowskj,Matruna Sokołowsczanka
+777,1126а: 29,1785-06-27,1785,Д,Fewronija,,Supron,Maryja,Krawczonak,Gudowicze,Mielijan Szczerbak z Hudowicz,Paraskowija Szczerbaczycha z Hudowicz
+778,1126а: 29,1785-06-29,1785,С,Piotr,,Ławren,Chadora,Bazkow,Kamiejki,Aftanazij Kamiejka z Kamiejek,Anna Krukowa z Kamiejek
+779,1126а: 29,1785-07-27,1785,С,Jermołaj,,Hryszka,Pałucha,Skobiel,Lady,Awdziej Łatuszka z Lady,Tosia Żyłkowa z Lady
+780,1126а: 29,1785-06-31,1785,С,Kalejnik,,Wasil,Ewdokija,Kruk,Słobódka (Jezupol),Chalimon Rawocka,Ullana Lachowiczowa
+781,1126а: 29,1785-08-02,1785,С,Stefan,,Janka,Anastazyja,Ałuchwierczyk,Bereżek,Leon Hołubowicz z przedm. Bereżka; Paweł Łakubas z przedm. Bereżka,Anastazyja Hołubowiczowa z przedm. Bereżka; Łuca Mieleszczykowna z przedm. Bereżka
+782,1126а: 29,1785-08-03,1785,Д,Paraskowija,,Wasjl,Ewdokija,Prockow,Draczkowo,Jermak Prockow,Nasta Prockowa
+783,1126а: 29,1785-08-06,1785,С,Jewsej,,Stefan,Anna,Prockow,Draczkowo,Piatrok Prockow z Draczkowa,Ewdokija Prockowa z Draczkowa
+784,1126а: 29об,1785-08-06,1785,С(?),Dominik,,Wincenty,Małanija,Bielewicz,Draczkowo,Hryhor Kudzin z Draczkowa,Jedwisia Makarska z Draczkowa
+785,1126а: 29об,1785-08-10,1785,С,Amellan,,Manujł,Chima,Sasnowskj,Snieżki,Maxim Mazanik,Natalija Leoszkiewiczowna
+786,1126а: 29об,1785-08-10,1785,Д,Paraskowija,,Janka,Mocia,Andrejczyk,Smiłowicze,Michas Maskalewskj z Smiłowicz,Marysia Maskalewska z Smiłowicz
+787,1126а: 29об,1785-08-16,1785,Д,Maryjanna,,Roman,Anastazyja,Jaroszewicz,Smiłowicze,Piotr Arcimowicz z Smiłowicz,Mola Kohockowa z Smiłowicz
+788,1126а: 29об,1785-08-19,1785,С,Andrzej,,Janka,Chima,Burcow,Jełcza(?),Lawon Ażar z Ełczy,Anna Dajnieczykowna z Ełczy
+789,1126а: 29об,1785-08-24,1785,Д,Natalija,,Jwan,Makryda,Kruk,Żurawkowicze,Hawryła Nieżewiec z Żurawkowicz,Maryna Burakowa
+790,1126а: 29об,1785-08-24,1785,С,Ahaftonik,,Łukijan,Ewhenija,Hnietczyk,Griwa,Wasil Żygimontowicz z Hrywy,Maryja Rawockowna
+791,1126а: 29об–30,1785-09-04,1785,Д,Anna,,Chwiedor,Ahafija,Burdak,Korzuny,Parchim Szydłowskj z Korzunow,Chrystyna Karzunicha z Korzunow
+792,1126а: 30,1785-09-11,1785,Д,Anna,,Bazyli,Paraskowija,Jhnatowicz,Smiłowicze,Alexander Kołoskiewicz z Smiłowicz,Polonija Sankiewiczowa z Smiłowicz
+793,1126а: 30,1785-09-13,1785,Д,Fteodora,,Piotr,Anastazyja,Arcimowicz,Smiłowicze,Alexander Kołoskiewicz z Smiłowicz,JP Anastazyja Szaffałłowiczowa z Smiłowicz
+794,1126а: 30,1785-09-21,1785,С,Astafij,,Parchim,Nastazyja,Szydłowskj,Korzuny,,Ullana Korzunowa z Korzunow
+795,1126а: 30,1785-09-23,1785,С,Kondrat,,Sciepan,Katerzyna,Kruk,Griwa,Tamasi Kruk z Hrywy,Teodora Naszczjcka z Hrywy
+796,1126а: 30,1785-09-28,1785,Д,Efrozyna,,Mamon,Chwilina,Sasnowskj,Walewacze,Marcin Zańka z Wolowaczow,Paraskowija Rudoha z Wolowaczow
+797,1126а: 30,1785-09-28,1785,Д,Efrozyna,,Andrej,Chadora,Rudy,Walewacze,Karniej Barodowka z Wolowaczow,Chadosia Zankowa z Wolowaczow
+798,1126а: 30,1785-10-04,1785,Д,Justina,,Janka,Matruna,Korzun,Korzuny,Parchim Szydłowskj z Korzunow,Natalija Manuszczycha z Korzunow
+799,1126а: 30об,1785-10-05,1785,С,Ananij,,Dziemid,Anna,Judow,Nierczaj,Alaxej Rudy,Tosia Siniawska
+800,1126а: 30об,1785-10-12,1785,Д,Paładyja,,Jausej,Anna,Rozynow,Walewacze,Atrosz Hirynskj z Wolowaczow,Anna Czerniawska z Wolowaczow
+801,1126а: 30об,1785-10-12,1785,С,Kuzma,,Amiellan,Matruna,Krawczonok,Zalesie,Jwan Kamiejka,Taciana Zawacka
+802,1126а: 30об,1785-10-20,1785,С,Artemij,,Mikita,Uljana,Burak,Bereżek,Harasim Burak z Bereszka,Nastazyja Czernikowa z Bereszka
+803,1126а: 30об,1785-10-26,1785,Д,Paraskowija,,Chwiedor,Nastazyja,Kawalewicz,Nierczaj,Aftanasi Kazłowskj z Nierczaj,Nastazyja Nowikowna z Nierczaj
+804,1126а: 30об,1785-10-26,1785,С,Dymitryj,,Anton,Maryja,Dzikarowicz,Snieżki,Asip Sasnowskj z Snieżek,Ewdokija Manuszkowa
+805,1126а: 30об,1785-10-28,1785,С,Niescier,,Mikita,Maryjana,Hnietczyk,Griwa,Pawluk Hnietczyk z Hrywy,Łuca Rawockowa z Hrywy
+806,1126а: 31,1785-11-02,1785,Д,Zinowija,,Łohwin,Maryja,Ałuchwierczyk,Walewacze,Kądrat Łatuszka,Maryja Korzunicha
+807,1126а: 31,1785-11-02,1785,Д,Nastazyja,,Paweł,Maryja,Łakubas,Bereżek,Mikita Burak z Bereżka,Chadosia Lewkowa z Bereżka
+808,1126а: 31,1785-11-10,1785,С,Teodor,,Janka,Natalija,Ałuchwierczyk,Podgórze,Mark Ałuchwierczyk,Tekla Karzunicha
+809,1126а: 31,1785-11-16,1785,Д,Katerynija,,Jakow,Maryja,Hołubcow,Walewacze,Alexej Rudy z Wolowaczow,Tosia Sasnowska z Wolowaczow
+810,1126а: 31,1785-11-23,1785,С,Hryhoryj,,Alaxiej,Maryja,Karzun,Walewacze,Jsai Pyż z Wolowaczow,Paraska Rudaja z Wolowaczow
+811,1126а: 31,1785-11-23,1785,Д,Ekaterynija,,Siamion,Paraskowija,Judow,Nierczaj,Makar Astaszonak z Nierczaj,Chadora Rudoha
+812,1126а: 31–31об,1785-11-26,1785,Д,Anna,,x. Antoni Jakub,Dominika z Bilinowiczow,Szaffałłowicz,,x. Piotr Stremecki; JP Michał Pohoski rotmistrz woiewostwa Połockiego,p. Wiktoryiia Pochoska rotmistrzowa; p. Franciszka Marcinowska komornikowa
+813,1126а: 31об,1785-11-29,1785,Д,Paładyja,,Prokop,Maryja,Kalita,Griwa,Sciepan Kruk z Hrywy,Maryja Kaszycowa z Hrywy
+814,1126а: 31об,1785-11-30,1785,Д,Barbara,,Aniska,Katarzyna,Prockow,Draczkowo,Majsiej Prockow z Draczkowa,Ewdokjja Prockowa z Draczkowa
+815,1126а: 31об,1785-12-02,1785,С,Naum,,Tamasi,Ahafija,Rażok,Bereżek,Harasim Kusznierczyk z przedm. Bereżka,Nastazyja Hołubowiczowa z przedm. Bereżka
+816,1126а: 31об,1785-12-09,1785,Д,Anna,,Kondrat,Ullana,Łatuszka,Walewacze,Chalimon Czarnia Hirynskj z Wolowaczow,Chadora Rudoha z Wolowaczow
+817,1126а: 32,1785-12-10,1785,Д,Anna,,Kiryk,Maryja,Hnietczyk,Griwa,Wasil Hnietczyk z Hrywy,Chwilina Rawodzkowa z Hrywy
+818,1126а: 32,1785-12-14,1785,Д,Łucyja,,Asip,Barbara,Hołubec,Walewacze,Naum Kananowicz z Wolowaczow,Paraskowija Rudoha z Wolowaczow
+819,1126а: 32,1785-12-14,1785,С,Kalejnik,,Wasil,Ullana,Kasacz,Zapole,Siamion Kalejnikow z Zapola,Maryja Kalejnikowa z Zapola
+820,1126а: 32,1785-12-24,1785,Д,Anastazyja,,Wasil,Axinija,Kruk,Zalesie,Małach Kamiejka,Paraska Krawczonkowa z Zalesia
+821,1126а: 32,1785-12-25,1785,С,Jozef,,Maciej,Aryna,Bieliecki,Smiłowicze,WJP Karol Mengoli pisarz hrabstwa Smiłowickiego z Smiłowicz,Paraska Pilecka z Smiłowicz
+822,1126а: 32,1785-12-25,1785,Д,Auhenia,,Harasim,Kaciaryna,Korzun,Korzuny,Jwan Karzun z Korzunow,Audziucha Manuszkowa z Korzunow
+823,1126а: 32,1786-01-25,1786,Д,Xienio,,Jsaj,Połonija,,Walewacze,Chalimon Hirynskj,Zofija Grakowiczowa
+824,1126а: 32об,1786-01-26,1786,Д,Małanija,,Jwan,Teodora,Burdakow,Korzuny,Dawyd Białoumny z Korzunow,Małanija Karzunicha z Korzunow
+825,1126а: 32об,1786-01-27,1786,С,Tymoftej,,Jhnat,Makryda,Bażok,Podgórze,Aftanazy Samsonczyk z Lady,Matrunija Łuchwiczowa z Szascisłopow
+826,1126а: 32об,1786-01-31,1786,Д,Xienio,,Sawa,Natalija,Szydłowskj,Korzuny,Janka Korzun z Korzunow,Paraskowija Białoumnaja z Korzunow
+827,1126а: 32об,1786-02-08,1786,Д,Ahafija,,Hryszka,Katarzyna,Baranow,Lady,Wasil Szczotka z Lady,Natalija Tunikowa z Lady
+828,1126а: 32об,1786-02-21,1786,Д,Ewdokija,,Samus,Ahafija,Unuszkow,Łogowska Słobóda,Kiryk Rasolka z Słobody Łohowskoi,Maryna Kiedowa z Słobody Łohowskoi
+829,1126а: 33,1786-02-25,1786,С,[не указано],,Bakum,Maryja,Mazowka,Bereżek,Marcin Mieleszczyk z Bereżka,Efrosinija Karzunicha
+830,1126а: 33,1786-02-25,1786,Д,Ahafija,,Michał,Marcella,Aparowicz,Smiłowicze,Alexander Kołoskiewicz z Smiłowicz,Maryja Daszkiewiczowa z Smiłowicz
+831,1126а: 33,1786-03-06,1786,Д,Eudokia,,Makar,Paraska,Rudy,Lady,Parchim Achremow z Lady,Ahapa Tabalicha z Lady
+832,1126а: 33,1786-03-06,1786,С,Harasim,,Helijasz,Paraska,Szendzik,Podgórze,Niczyper Pikulik z Padhoria,Paraska Pilecka z Padhoria
+833,1126а: 33,1786-03-08,1786,Д,Ewdokija,,Taras,Ahafija,Krukow,Słobódka (Jezupol),Aniska Kruk z Jezupola xx Bazyl.,Łucyja Rawockowa
+834,1126а: 33,1786-03-10,1786,С,Kądrat,,Jakow,Warusza,Korzun,Korzuny,Sawasciej Pawarotny z Zapola,Natalija Kalejniczycha z Zapola
+835,1126а: 33,1786-03-20,1786,Д,Daryja,,Karniej,Paraska,Barodawka,Walewacze,Karniey Żyłka,Maryna Hałubcowa
+836,1126а: 33–33об,1786-03-27,1786,Д,Matruna,,Jakow,Paładyja,Korzun,Korzuny,Kalejnuk z Korzunow,Ullana Karzunicha z Korzunow
+837,1126а: 33об,1786-04-27,1786,С,Symeon,,Amiellan,Zofija,Miellanowicz,Draczkowo,Andej Prockow z Draczkowa,Anna Małuczyna z Draczkowa
+838,1126а: 33об,1786-05-02,1786,С,Roman,,Naum,Łukieryja,Aładko,Smiłowicze,Franciszek Kołoskiewicz z Smiłowicz,Hryfinjia Pilecka z Smiłowicz
+839,1126а: 33об,1786-05-02,1786,Д,Ahafija,,Wasil,Paraskowija,Bitus,Zalesie,Janka Tabaliniec z Zalesia,Anna Krukowa z Zalesia
+840,1126а: 33об,1786-05-03,1786,С,Roman,,Antoni,Ewdokjia,Kapszak,Smiłowicze,Alexander Kołoskiewicz z Smiłowicz,Xienia Sobolewska z Smiłowicz
+841,1126а: 33об,1786-05-18,1786,С,Teodor,,Sciepan,Ewdokjja,Surakow,Smiłowicze,Franciszek Kołoskiewicz,Maryjanna Kołoskiewiczowa
+842,1126а: 33об,1786-05-21,1786,С,Konstantyn,,Daniła,Maryna,Prockow,Draczkowo,Wasil Prockow z Draczkowa,Nastazyja Prockowa z Draczkowa
+843,1126а: 34,1786-06-13,1786,С,Onufry,,Kuzma,Anna,Worcik,Korzuny,Hryhor Manuszka z Korzunow,Katarzyna Karzunicha z Korzunow
+844,1126а: 34,1786-07-06,1786,С,Symeon,,Małach,Ullana,Kamiejka,Kamiejki,Wasil Bitus,Anna Krukowa
+845,1126а: 34,1786-07-21,1786,Д,[не указано],,Anton,Zofija,Białoumny,Korzuny,Janka Szydłowskj z Korzunow,Katarzyna Karzunicha z Korzunow
+846,1126а: 34,1786-07-22,1786,С,Jan,,Kalejnik,Barbara,Korzun,Korzuny,Kuzma Worcik z Korzunow,Parska Białoumna z Korzunow
+847,1126а: 34,1786-07-25,1786,С,Jan,,Mikołaj,Elena,Bażok,Sześcisnopy,Leon Hołubowicz z Bereżka,Maryja Łakubasowa z Bereżka
+848,1126а: 34,1786-07-26,1786,С,Jermołaj,,Chwiedor,Wiera,Rawocka,Griwa,Andrej Hnietczyk z Hrywy,Maryja Hnietczykowa z Hrywy
+849,1126а: 34,1786-07-26,1786,Д,Paraskowija,,Astap,Barbara,Chwiłonczyk,Draczkowo,Sciepan Prockow z Draczkowa,Aryna Prockowa z Draczkowa
+850,1126а: 34,1786-08-04,1786,С(?),Dominik,,Michał,Ullana,Żarnowskj,Smiłowicze,Wasil Szczotka z Smiłowicz,Maryjana Kołoskiewiczowa z Smiłowicz
+851,1126а: 34,1786-08-06,1786,С,Jewsechnij,,Sawasciej,Chrystyna,Korzun,Korzuny,Jlla Korzun z Korzunow,Nastazyja Szydłowska z Korzunow
+852,1126а: 34,1786-08-09,1786,Д,Paraskowija,,Hryhor,Ewdokija,Kudzinow,Draczkowo,Leon Churaż z Draczkowa,Aryna Arechowa z Draczkowa
+853,1126а: 34об,1786-08-15,1786,Д,Paraskowija,,Siamion,Paraskowija,Antonow,Lady,Piatrus Mowczanow z Lady,Ullana Lachowiczowa z Lady
+854,1126а: 34об,1786-08-16,1786,С,Michej,,Tamasi,Paraskowija,Krukow,Griwa,Wasil Żygimontowicz z Hrywy,Maryja Hnietczycha z Hrywy
+855,1126а: 34об,1786-08-28,1786,Д,Natalija,,Siamion,Anna,Liebiedziewicz,Kamiejki,Lawren Bażok z Kamiejek,Tosia Kamiejczycha z Kamiejek
+856,1126а: 34об,1786-08-30,1786,С,Mojsej,,Jesip,Wiera,Kawalewicz,Nierczaj,Axion Karzun z Wolowaczow,Hrytina Makieiewiczowa z Wolowaczow
+857,1126а: 34об,1786-09-20,1786,С,Kondrat,,Harasim,Teresa,Szaramet,Smiłowicze,Niczypar Lewok z Smiłowicz,Barbara Aparowiczowna z Smiłowicz
+858,1126а: 34об,1786-10-06,1786,С,Ftoma,,Janka,Anastazyja,Ałuchierczyk,Sokołowszczyzna,Leon Hołubowicz z Sokołowszczyzny,Maryja Burakowa z Sokołowszczyzny
+859,1126а: 34об,1786-10-11,1786,Д,Pełahija,,Andrej,Anna,Atrachimowicz,Draczkowo,Piatrok Prockow z Draczkowa,Aryna Arechowa z Draczkowa
+860,1126а: 34об,1786-10-12,1786,Д,Pełahija,,Kurej,Maryja,Korzun,Wierzlas,Paweł Mowczan z Wierchlesia,Elena Szczerbakowa z Wierchlesia
+861,1126а: 35,1786-10-15,1786,С,Łukian,,Andrej,Ewdokija,Orłowicz,Żurawkowicze,Kalejnik Bawtucha z Żurawkowicz,Elena Antoncowa z Żurawkowicz
+862,1126а: 35,1786-10-25,1786,С,Jakow,,Wasil,Hryfina,Szaramet,Smiłowicze,Jas Czernik z Zarzekj,Ewhenija Kusznierczykowa z Zarzekj
+863,1126а: 35,1786-11-07,1786,С,Łazar,,Jakow,Natalija,Manuszka,Korzuny,Wasil Sieńkowicz z Korzunow,Barbara Kazunicha z Korzunow
+864,1126а: 35,1786-11-08,1786,С,Łazar,,Wasil,Anna,Hnietczyk,Griwa,Tamas Kruk,Chadora Żygimontowiczowa
+865,1126а: 35,1786-11-08,1786,С,Paweł,,Jwan,Chwilina,Andrejczyk,Sokołowszczyzna,Janka Andrejczyk z Sokołowsczyzny,Jewhinia Alisiewska z Sokołowsczyzny
+866,1126а: 35,1786-11-10,1786,Д,Zynowija,,Kuzma,Elena,Blecko,Korzuny,Alaxej Karzun z Korzunow,Maryja Sięńkowiczowa z Korzunow
+867,1126а: 35,1786-11-12,1786,Д,Zinowija,,Marcin,Nasta,Białoumny,Korzuny,Jwan Korzun z Korzunow,Paładyja Karzunicha z Korzunow
+868,1126а: 35,1786-11-19,1786,Д,Cecilija,,Wasil,Taciana,Sczotka,Smiłowicze,Piotr Arcimowicz z Smiłowicz,Regina Szaffałłowiczowa z Smiłowicz
+869,1126а: 35,1786-11-22,1786,С,Hryhory,,Jwan,Maryja,Prockow,Draczkowo,Janka Szurmiel,Nastazyja Prockowa
+870,1126а: 35об,1786-11-24,1786,С,Hryhoryj,,Janka,Fteodora,Rudy,Zagórze,Dzianis Hrankiewicz z Zahoryja,Ahafija Kawryhowa z Zahoryja
+871,1126а: 35об,1786-11-25,1786,С,Piotr,,Janka,Mocia,Andrzeyczyk,Bereżek,Michał Sobolewskj z Berezka,Maryanna Sobolewska z Berezka
+872,1126а: 35об,1786-11-26,1786,Д,Katerzyna,,Sauka,Audzicha,Klimowicz,Hryczyn,Maciey Romanionek,Anna Andranowa
+873,1126а: 35об,1786-11-29,1786,Д,Ekaterynija,,Tomasz,Daryja,Zanko,Draczkowo,Piotr Prockow z Draczkowa,Nastazyja Prockowa z Draczkowa
+874,1126а: 35об,1786-12-13,1786,С,Kalejnik,,Daniła,Chadosia,Korzun,Wierzlas,Jakim Wowczok z Wojska,Ewdokija Dawhapolicha z Smiłowicz
+875,1126а: 35об,1786-12-20,1786,Д,Nastazyja,,Maciej,Mariana,Daszkiewicz,Smiłowicze,Symon Hankiewicz,Rayna Kołoskewiczowno
+876,1126а: 35об,1786-12-26,1786,Д,Nastazyja,,Paweł,Maryja,Hnietczyk,Griwa,Pilip Znak z Niezowkj,Maryja Antonowna z Lady
+877,1126а: 35об,1786-12-26,1786,Д,Ewhenija,,Paweł,Maryja,Hnietczyk,Griwa,Łohwin Cimachowicz,Paraskowija Wowczkowa
+878,1126а: 36,1786-12-26,1786,Д,Maryjanna,,Piotr,Anastazyja,Arcimowicz,,Alexander Kołoskiewicz,JP Dominika Szaffałłowiczowa przezbiterowa Smiłowicka
+879,1126а: 36,1786-12-30,1786,С,Stefan,,Alaxej,Ullana,Karzun,Korzuny,Marcin Białoumny z Korzunow,Katarzyna Karzunicha z Korzunow
+880,1126а: 36,1787-01-06,1787,Д,Dominikija,,Dominik,Elena,Burak,Sokołowszczyzna,Dawyd Mowczan z Sokołowszczyzny,Marysia Kusznierczykowna z Sokołowszczyzny
+881,1126а: 36,1787-01-16,1787,С,Paweł,,Mark,Xenija,Ałuchwierczyk,Lasunki,Alexi Rudy z Wolowaczow,Łukija Mieleszczykowna z przedm. Berezka
+882,1126а: 36,1787-01-19,1787,С,Antoni,,Simon,Chadora,Mały,Łogowska Słobóda,Roman Mały z Słobody Łohowskiey,Palucha Karotkaja z Słobody Łohowskiey
+883,1126а: 36,1787-01-19,1787,Д,Tatiana,,Wasil,Maryja,Hrakowicz,Starzyna,Kądrat Łatuszka z Starzyna,Ewdokija Androsikowa z Starzyna
+884,1126а: 36,1787-01-24,1787,С,Klim,,Astafij,Paraskowija,Nowik,Nierczaj,Jesip Kawalewicz z Nierczaj,Nastazyja Kazłowska z Nierczaj
+885,1126а: 36об,1787-01-31,1787,Д,Xenija,,Axion,Maryja,Korzun,Walewacze,Andrej Rudy z Wolowaczow,Paładyja Hołubcowa z Wolowaczow
+886,1126а: 36об,1787-01-31,1787,С,Wasilij,,Paweł,Anastazyja,Lipniewicz,Draczkowo,Andrej Prockow z Draczkowa,Anastazyja Prockowa z Draczkowa
+887,1126а: 36об,1787-01-31,1787,С,Hrihory,,Jwan,Tekla,Kałaszonak,Starzyna,Kondrat Kruk z Zalesia,Paraskowija Bitusowa z Zalesia
+888,1126а: 36об,1787-02-04,1787,С,Symeon,,Andrej,Anna,Prockow,Draczkowo,Jwan Prockow z Draczkowa,Anna Prockowa z Draczkowa
+889,1126а: 36об,1787-02-14,1787,Д,Anna,,Atrosz,Ahafija,Hirynskj,Walewacze,Karniej Barodowka z Wolowaczow,Ewdokija Hirynska z Wolowaczow
+890,1126а: 36об,1787-02-23,1787,Д,Ahafija,,Ławren,Chadora,Bażkow,Kamiejki,Apanas Kamiejka z Kamiejek,Anna Krukowa z Zalesia
+891,1126а: 36об,1787-02-26,1787,Д,Ahafija,,Siamion,Fteodora,Żyłka,Walewacze,Alaxiej Karzun z Wolowaczow,Wiera Kawalewiczowa z Nierczaj
+892,1126а: 36об,1787-02-26,1787,Д,Agata,,Kiryk,Elena,Szaramet,Smiłowicze,Antoni Lewickj z Smiłowicz,Raina Kołoskiewiczowna z Smiłowicz
+893,1126а: 36об,1787-03-09,1787,Д,Ewdokija,,Jesip,Paładyja,Sitnik,Żurawkowicze,Kalejnik Breczka z Żurawkowicz,Maryna Bażkowa z Żurawkowicz
+894,1126а: 36об,1787-03-12,1787,С,Hryhoryj,,Jchnat,Paraskowija,Makarewicz,Smiłowicze,Jsaj Łowczy z Smiłowicz,Ewdokija Zienkiewiczowa z Smiłowicz
+895,1126а: 37,1787-03-14,1787,Д,Ewdokija,,Naum,Maryja,Kananowicz,Walewacze,Chalimon Hirynski z Wolowaczow,Zinowija Rudoha z Wolowaczow
+896,1126а: 37,1787-03-15,1787,С,Benedykt,,Parchim,Taciana,Krawczonok,Zalesie,Marcin Butkiewicz z Smiłowicz,Zosia Żyłkowa z Lady
+897,1126а: 37,1787-03-23,1787,Д,Daryja,,Siamion,Chadora,Kruk,Żurawkowicze,Kuzma Rażok z Żurawkowicz,Paraskowija Hanczarowa z Żurawkowicz
+898,1126а: 37,1787-03-24,1787,Д,Daryja,,Aniska,Matruna,Krukow,Słobódka (Jezupol),Leon Sasnowskj,Ewdokija Zienkiewiczowa
+899,1126а: 37,1787-03-25,1787,Д,Daryja,,Jas,Maryja,Burakow,Bereżek,Janka Korzun z Korzunow,Maryja Łakubasowa z Berezka
+900,1126а: 37,1787-04-06,1787,Д,Fteodora,,Jakow,Warusza,Pawarotny,Korzuny,Sawasciej Pawarotny z Zapola,Małania Karzunicha z Korzunow
+901,1126а: 37,1787-04-10,1787,Д,Ahafija,,Maxim,Maryja,Burak,Bereżek,Amellan Andrejczyk z Bereżka,Magdalena Mielieszczykowa z Bereżka
+902,1126а: 37,1787-04-11,1787,Д,Fteodora,,Ahrem,Łukieryja,Hnietczyk,Słobódka (Jezupol),Prakop Hnietczyk z Hrywy,Maryja Kaszycowa z Hrywy
+903,1126а: 37,1787-04-18,1787,С,Symeon,,Asip,Maryja,Sasnowskj,Snieżki,Jwan Karzun z Korzunow,Paraskowija Wawczkowa z Wowczkow
+904,1126а: 37,1787-04-20,1787,Д,Jryna,,Jakow,Ullana,Arachow,Draczkowo,Kondrat Prockow z Draczkowa,Anna Prockowa z Draczkowa
+905,1126а: 37об,1787-04-23,1787,С,Hryhoryj,,Jwan,Katarzyna,Korzun,Korzuny,Kalejnik Korzun z Korzunow,Natalija Szydłowska z Korzunow
+906,1126а: 37об,1787-04-24,1787,Д,Ahafija,,Kazimierz,Maryjana,Unuszkiewicz,Smiłowicze,Jozef Makiewicz z Wolowaczow,Elena Szarametowa z Smiłowicz
+907,1126а: 37об,1787-05-11,1787,С,Symeon,,Niczyper,Efrosinija,Korzun,Korzuny,Jwan Karzun z Korzunow,Ewdokija Manuszczycha z Korzunow
+908,1126а: 37об,1787-05-13,1787,Д,Helena,,Pilip,Ahafija,Kozłowskj,Bereżek,Mikita Burak z Bereżka,Matruna Andreyczykowa z Bereżka
+909,1126а: 37об,1787-05-20,1787,Д,Hlikieryja,,Paweł,Anastazyja,Korzun,Wierzlas,Wasil Mowczan z Wierchlesia,Maryja Nieżewcowa z Wierchlesia
+910,1126а: 37об,1787-05-27,1787,Д,Helena,,Marcin,Xenia,Mieleszczyk,Bereżek,Jas Burak z Berezka,Anastazyja Hołubowiczowa z Berezka
+911,1126а: 37об,1787-06-06,1787,Д,Justyna,,Hryhory,Matruna,Szusza,Nierczaj,Alexander Grakowicz z Nierczaj,Anna Judowa z Nierczaj
+912,1126а: 37об,1787-06-17,1787,Д,Akwilina,,Wasili,Paraskowija,Rudy,Walewacze,Jaska Sasnoskj z Wolowaczow,Maryja Karzunicha z Wolowaczow
+913,1126а: 37об,1787-06-17,1787,С,Leon Piotr,,x. Jakub,Dominika,Szaffałłowicz,Smiłowicze,x. Daniel Klieiewski paroch Hrebianski; x. Jan Bilinowicz paroch ...wicki,p. Helena Domanowska z Smiłowicz; p. Anna Rayska z Smiłowicz
+914,1126а: 38,1787-06-20,1787,С(?),Manujł,,Michal,Matruna,Rawocka,Griwa,Kiryk Hnietczyk z Hrywy,Maryja Kaszycowa z Hrywy
+915,1126а: 38,1787-06-20,1787,Д,Akwilinija,,Jwan,Paładyja,Sasnowskj,Snieżki,Janka Karzun z Snieżek,Ahafija Krukowa
+916,1126а: 38,1787-07-11,1787,С,Prokopij,,Piotr,Fewronija,Hołubcow,Walewacze,Marcin Zanka z Wolowaczow,Sofija Sasnowska z Wolowaczow
+917,1126а: 38,1787-07-11,1787,С,Michajł,,Parchim,Anastazyja,Szydłowski,Korzuny,Jakow Karzun z Korzunow,Ullana Karzunicha z Korzunow
+918,1126а: 38,1787-07-13,1787,Д,Marynija,,Janka,Matrunija,Korzun,Korzuny,Alaxej Karzun z Korzunow,Nataljia Manuszczycha z Korzunow
+919,1126а: 38,1787-07-24,1787,Д,Makrena,,Łazar,Anna,Sasnowskj,Snieżki,Dymitry Sasnowskj z Snieżek,Maryja Dzikarowiczowa z Snieżek
+920,1126а: 38,1787-07-24,1787,Д,Maria,,Makar,Paraskowija,Rudy,Lady,Prakop Siomkow Tabaliniec,Daria Kapszakowna
+921,1126а: 38,1787-08-06,1787,Д,Paraskowija,,Hryszka,Anna,Czerniawski,Walewacze,Łohwin Patapczyk z Wolowaczow,Ahafija Hirynska z Wolowaczow
+922,1126а: 38,1787-08-08,1787,Д,Paraskowija,,Mark,Maryja,Ałuchier Patapczyk,Lasunki,Kondrat Nieżewiec z Żurawkowicz,Makryda Kruczycha z Żurawkowicz
+923,1126а: 38об,1787-08-08,1787,С,Emellan,,Asip,Warwara,Hołubcow,Walewacze,Naum Kananowicz z Wolowaczow,Paraskowija Rudoha z Wolowaczow
+924,1126а: 38об,1787-08-10,1787,Д,Maryjanna,,Bazyli,Paraskowija,Ihnatowicz,Smiłowicze,Alexander Kołoskiewicz z Smiłowicz,Polonija Sankiewiczowa z Smiłowicz
+925,1126а: 38об,1787-08-11,1787,С,Ławręty,,Anton,Łucyja,Rawocka,Griwa,Chwiedor Rawocka z Hrywy,Maryja Hnietczykowa z Hrywy
+926,1126а: 38об,1787-08-11,1787,С,Matftej,,Leon,Anna,Sasnowskj,Wojsk(?),Siamion Kalejnikow z Zapola,Maryja Sasnowska z Snieżek
+927,1126а: 38об,1787-08-15,1787,С,Maxim,,Symon,Maryja,Rakiecki,Draczkowo,Leon Kurasz z Draczkowa,Maryjanna Sawicka z Draczkowa
+928,1126а: 38об,1787-08-16,1787,Д,Ullana,,Prokopij,Maryja,Kalitow,Griwa,Sciepan Kruk z Hrywy,Maryja Kaszycowa z Hrywy
+929,1126а: 38об,1787-08-22,1787,Д,Natalla,,Mamon,Maryja,Łysy,Walewacze,Jozef Makiewicz z Wolowaczow,Maryja Karzunicha z Wolowaczow
+930,1126а: 39,1787-08-31,1787,С,Paweł,,Wasil,Paraskowija,Prockow,Draczkowo,Sciepan Małuka z Draczkowa,Elena Prockowna z Draczkowa
+931,1126а: 39,1787-09-08,1787,Д,Anna,,Hryhor,Chwilinija,Rawocka,Griwa,Michal Rawocka z Hrywy,Paraska Hnietczykowa z Hrywy
+932,1126а: 39,1787-09-14,1787,С,Jakim,,Chwiedor,Ullana,Lachowicz,Lady,Bazyli Zazubowicz z Lady xx Bazylianow,Anna Tarlecka z Lady xx Bazylianow
+933,1126а: 39,1787-09-19,1787,Д,Zofija,,Jwan,Paraskowija,Prockow,Draczkowo,Jwan Sawin Prockow z Draczkowa,Aryna Prockowa z Draczkowa
+934,1126а: 39,1787-09-23,1787,Д,Zofija,,Wasil,Ullana,Kasaczow,Zapole,Jakow Kalejnik z Zapola,Maryja Kalejnikowa z Zapola
+935,1126а: 39,1787-10-05,1787,Д,Justyna,,Antoni,Barbara,Lewicki,Smiłowicze,Alexander Kołoskiewicz z Smiłowicz,Marysia Szydłowska z Smiłowicz
+936,1126а: 39,1787-10-07,1787,Д,Justyna,,Andrej,Ewdokija,Rudy,Lady,Hryhor Tabalin z Lady,Maryja Arachwejowa z Lady
+937,1126а: 39,1787-10-07,1787,С,Tadeusz Tomaszusz,,Jan,Chwilina,Andreyczyk,Smiłowicze,Wasil Szczotkowskj z Smiłowicz,Auhenija ...isiewska(ja) z Smiłowicz
+938,1126а: 39об,1787-10-08,1787,С,Tomasz,,Naum,Łukieryja,Aładko,Wierzlas,Cypryan Kaszyc,Katerzyna Pierepieczkowa
+939,1126а: 39об,1787-10-17,1787,Д,Paraskowija,,Łukijan,Ewhenija,Hnietczyk,Griwa,Wasil Żygimontowicz z Hrywy,Maryjanna Rawockowna
+940,1126а: 39об,1787-10-25,1787,С,Zmiter,,Alexej,Alesia,Pawłowicz,Smiłowicze,Jakub Suszka z Smiłowicz,Nasta Procka z Smiłowicz
+941,1126а: 39об,1787-10-26,1787,С,Nestor,,Hryszka,Maryja,Judow,Nierczaj,JP Jozef Grekowicz z Nierczaj,Maryna A..szonkowa z Nierczaj
+942,1126а: 39об,1787-10-26,1787,Д,Paraskowija,,Jakow,Katarzyna,Krawczonkow,Zalesie,Chalimon Leonowicz z Zalesia,Tekla Kałaszonkowa
+943,1126а: 39об,1787-10-28,1787,С,Taras,,Jawchim,Maryna,Burakow,Smiłowicze,Hryszka Burak,Katarzana Karzunicha
+944,1126а: 39об,1787-11-04,1787,Д,Zinowija,,Sidor,Chadora,Mietlicki,Starzyna,Wasil Sankowicz z Korzunow,Tekla Kałaszonkowa z Srarzyny
+945,1126а: 39об,1787-11-04,1787,Д,Zinowija,,Stefan,Anna,Prockow,Draczkowo,Piotr Prockow z Draczkowa,Ewdakija Prockowa z Draczkowa
+946,1126а: 39об,1787-11-04,1787,С,Joaniki,,Siamion,Ewdokija,Krawszonow,Smiłowicze,Teodor Wieroszkowskj z Smiłowicz,Ullana Kiereieckowa z Smiłowicz
+947,1126а: 40,1787-11-07,1787,С,Paweł,,Chwiedar,Nasta,Kawalewicz,Nierczaj,Apanas Kazłowski z Nierczaj,Pałanieja Piżowa z Nierczaj
+948,1126а: 40,1787-11-07,1787,Д,Maryja,,Wasilij,Ewdokija,Prockow,Draczkowo,Jermak Prockow z Draczkowa,Nastazyja Prockowa z Draczkowa
+949,1126а: 40,1787-11-20,1787,С,Awdyj,,Jwan,Ewhenija,Kamiejka,Kamiejki,Sciepan Krawczonak z Zalesja,Matruna Krawczonkowa z Zalesja
+950,1126а: 40,1787-12-15,1787,С,Kalejnik,,Macwij,Aryna,Zankow,Żurawkowicze,Kalejnik Bawtucha z Żurawkowicz,Chrystyna Mikulina z Żurawkowicz
+951,1126а: 40,1787-12-26,1787,Д,Ewhinija,,Chwieska,Chadosia,Burdakow,Korzuny,Marcin Białoumny z Korzunow,Paładyja Karzunicha z Korzunow
+952,1126а: 40,1787-12-28,1787,Д,Ewhenija,,Jwan,Natalija,Skobelkow,Lady,Siamion Rawocka z Lady,Paraskowija Rudoha z Lady
+953,1126а: 40,1787-12-29,1787,Д,Jewhinia,,Jwan,Mariana,Kamiejka,Wierzlas,Ułas Karzun z Wierchlesia,Paraska Rusaczycha z Wierchlesia
+954,1126а: 40,1787-12-30,1787,Д,Jauhinia,,Harasim,Łukieryja,Burak,Bereżek,Hryhory Burak z przedm. Bereszka,Nastazyja Hołubowiczowa z przedm. Bereszka
+955,1126а: 40,1787-12-30,1787,Д,Jauhenia,,Hryhory,Audokija,Żytnik,Smiłowicze,Leon Lehusz z Łukowa,Aryna Tabalinowa z Zapolla
+956,1126а: 40об,1788-01-06,1788,Д,Małanija,,Marcin,Anastazyja,Białoumny,Korzuny,Chwiedor Burdak z Korzunow,Katarzyna Korzunicha z Korzunow
+957,1126а: 40об,1788-01-2?,1788,Д,Nastazyja,,Dymitryj,Ewdokija,Sasnowskj,Wojsk(?),Jakow Korzun,Chima Kaleynikowa z Zapola
+958,1126а: 40об,1788-01-23,1788,Д,Xenija,,Hawryła,Chwilina,Blecka,Korzuny,Niczyper Korzun z Korzunow,Tosia Szydłowska z Korzunow
+959,1126а: 40об,1788-01-30,1788,Д,Xenija,,Daniła,Maryna,Prockow,Draczkowo,Hryhor Kudzinow z Draczkowa,Anastazyja Prockowa z Draczkowa
+960,1126а: 40об,1788-02-02,1788,С,Jan,,Roman,Matruna,Kamiejka,Kamiejki,Jerzy Zawackj,Euhenija Kamiejkowa z Kamiejek
+961,1126а: 40об,1788-02-03,1788,С,Symeon,,Wasilij,Anna,Hnietczyk,Griwa,Tamasi Kruk z Hrywy,Chadora Żygimontowiczowa z Hrywy
+962,1126а: 41,1788-02-05,1788,Д,Ahafija,,Jesip,Paładyja,Sitnikow,Żurawkowicze,Kalejnik Breczka z Żurawkowicz,Maryna Bażkowa z Żurawkowicz
+963,1126а: 41,1788-02-06,1788,Д,Ahafija,,Andrej,Paraskowija,Supronczyk,Nierczaj,Siamion Judka z Nierczaj,Paraska Nowikowa z Nierczaj
+964,1126а: 41,1788-02-10,1788,С,Fteodor,,Michał,Magdalena,Mieleszczyk,Bereżek,Amellan Andrejczyk z Berezka,Maryjanna Maskalewska z Berezka
+965,1126а: 41,1788-02-26,1788,С,Leon,,Paweł,Maryja,Hnietczyk,Griwa,Procka Żygimontowicz z Hrywy,Paraskowija Krukowna z Hrywy
+966,1126а: 41,1788-03-03,1788,Д,Ewdokija,,Parchim,Tosia,Rudy,Żurawkowicze,Andrej Arłowicz z Żurawkowicz,Chadora Bażczycha
+967,1126а: 41,1788-03-03,1788,Д,Ewdokija,,Amiellan,Daryja,Bortnik,Draczkowo,Andrej Prockow z Draczkowa,Xienia Prockowna z Draczkowa
+968,1126а: 41,1788-03-05,1788,С,Harasim,,Hryszka,Pałucha,Skobielko,Lady,Awdziej Łatuszka z Lady,Tosia Łazarowa z Lady
+969,1126а: 41,1788-03-18,1788,С,Alexej,,Klim,Regina,Kazłowskj,Lady,x. Jan Wierzbiłowicz,Dominika Szaffałłowiczowa prezbiterowa Smiłowicka
+970,1126а: 41–41об,1788-03-19,1788,С,Alexej,,Antoni,Maryja,,Snieżki,Asip Sasnowskj z Snieżek,Makryda Paładyja Karzunicha z Snieżek
+971,1126а: 41об,1788-03-26,1788,Д,Maryjanna,,Cimoch,Paraskowija,Burak,Bereżek,Janka Korzun,Anastazyja Czernikowa z Bereżka
+972,1126а: 41об,1788-04-17,1788,Д,Aryna,,Macwiej,Ahafija,Kamiejka,Kamiejki,Supron Wowczok z Kamiejek,Chadora Bażkowa z Kamiejek
+973,1126а: 41об,1788-05-18,1788,С,Teodor,,Atrasz,Natalia,Kruk,Słobódka,Jakow Tabalin,Ewdokija Pławinska
+974,1126а: 41об,1788-05-27,1788,С,Jan,,Alisiej,Małanija,Piotuszok,Smiłowicze,Piotr Arcimowicz z Smiłowicz,Xienia Mieleszczykowa z Smiłowicz
+975,1126а: 41об,1788-05-29,1788,С,Kasper,,Roman,Anastazyja,Jaroszewicz,Smiłowicze,Paweł Kohocka z Smiłowicz,Anastazyja Arcimowiczowa z Smiłowicz
+976,1126а: 41об,1788-06-23,1788,С,Jewsej,,Mikołaj,Ullana,Krukow,Zalesie,Siłka Krawczonak z Zalesia,Anna Krukowa z Zalesia
+977,1126а: 41об,1788-07-02,1788,Д,Maryja,,Jakow,Maryja,Hołubiec,Walewacze,Alexej Rudy z Wolowaczow,Zosia Sasnowska z Wolowaczow
+978,1126а: 41об,1788-07-06,1788,Д,Fewronja,,Stefan,Katerzyna,Kruk,Griwa,Tamas Kruk z Hrywy,Chadora Bażkowa
+979,1126а: 41об–43,1788-07-06,1788,С,Tomasz,,Piotr,Ullana,Kirkowskj,Smiłowicze,Wasil Szczotka z Smiłowicz,Maryanna Pacentkowska z Smiłowicz
+980,1126а: 43,1788-07-09,1788,Д,Marfta,,Jwan,Makryda,Kruk,Żurawkowicze,Hawryła Nieżewiec z Żurawkowicz,JP Tekla Domanowska
+981,1126а: 43,1788-07-09,1788,С,Ftoma,,Samus,Natalija,Kalejnik,Zapole,Jwan Rak z Zapola,Katarzyna Kalejnikowna z Zapola
+982,1126а: 43,1788-07-16,1788,С,Stefan,,Filip,Ahafija,Kozłowski,Bereżek,Mikita Burak z Bereżka,Ewhenija Alisiewska z Bereżka
+983,1126а: 43,1788-07-16,1788,С,Stefan,,Michał,Ullana,Żarnowicz,Smiłowicze,Wasili Szczotka z Smiłowicz,Maryianna Kołoskiewiczowa z Smiłowicz
+984,1126а: 43,1788-07-23,1788,Д,Maryja,,Jermak,Aryna,Prockow,Draczkowo,Jwan Prockow z Draczkowa,Alesia Prockowna z Draczkowa
+985,1126а: 43,1788-07-23,1788,Д,Maryjanna,,Siamion,Paraska,Judow,Nierczaj,Makar Astaszonak z Nierczaj,Ewdokija Rudoha
+986,1126а: 43,1788-07-23,1788,Д,Krystyna,,Kondrat,Nastazyja,Rabcząnok,Wierzlas,Cupryjan Kaszyc z Wierchlesia,Paraskowija Rabczonkowa z Wierchlesia
+987,1126а: 43,1788-07-23,1788,Д,Maryjanna,,Mikita,Ullana,Burak,Bereżek,Hryhory Burak z Bereżka,Anastazyja Czernikowa z Bereżka
+988,1126а: 43,1788-07-26,1788,Д,Paraskowija,,Mikita,Maryja,Hnietczyk,Griwa,Pawał Hnieczyk z Hrywy,Łukieriia Rawoczycha z Hrywy
+989,1126а: 43,1788-07-30,1788,Д,Anna,,Wasil,Ullana,Bażkow,Podgórze,Janka Łuchwicz,Ahafija Bażkowa z Podhoryja
+990,1126а: 43,1788-07-30,1788,С,Siła,,Sawasciej,Chrystyna,Korzun,Korzuny,Jwan Korzun z Korzunow,Dominika Korzunowna z Korzunow
+991,1126а: 43,1788-08-20,1788,Д,Natalija,,Włas,Paraska,Korzun,Wierzlas,Daniła Pileckj,Nasta Mowczanicha z Wierchlesia
+992,1126а: 43,1788-08-27,1788,Д,Natalija,,Naum,Anastazyja,Alchowik,Draczkowo,Jermak Prockow z Draczkowa,Ullana Prockowa z Draczkowa
+993,1126а: 43об,1788-08-27,1788,С,Jakub,,Antoni,Ahafija,Cliarpowicki,Smiłowicze,Piotr Kiryicki z Smiłowicz,Magdalena Swistalewiczowa z Smiłowicz
+994,1126а: 43об,1788-08-31,1788,С,Alexander,,Karniej,Helena,Bury,Smiłowicze,Paweł Aparowicz z Smiłowicz,Anna Jaroszkowska z Smiłowicz
+995,1126а: 43об,1788-09-03,1788,С,Mamant,,Łohwin,Marysia,Ałuchwierczyk,Walewacze,Kondrat Mo Łatuszka z Wolowaczow,Maryja Karzunicha z Wolowaczow
+996,1126а: 43об,1788-09-03,1788,С,Symeon,,,Nastazyja,Stołowiczowna,Łukowo,Leon Lahusz z Łukowa,Anastazyja Paszukowa z Łukowa
+997,1126а: 43об,1788-09-12,1788,Д,Anna,,Kondrat,Ullana,Łatuszka,Walewacze,Chalimon Hirynskj z Wolowaczow,Ewdokija Rudoha z Wolowaczow
+998,1126а: 43об,1788-09-17,1788,Д,Fteodora,,Stefan,Ewdokija,Sudak,Smiłowicze,Theodor Wiaroszczkowskj z Smiłowicz,Maryianna Kołoskiewiczowa z Smiłowicz
+999,1126а: 43об,1788-10-15,1788,Д,Paraskowija,,Chwiedor,Ahafija,Burdak,Korzuny,Parchim Szydłowskj z Korzunow,Chrystyna Karzunicha z Korzunow
+1000,1126а: 43об,1788-11-09,1788,С,Paweł,,Atrosz,Ahafija,Hirynskj,Walewacze,Karniej Barodowka z Wolewaczow,Paładyja Barodowkowa z Wolewaczow
+1001,1126а: 43об,1788-11-09,1788,Д,Zianowija,,Jhnat,Makryda,Bażkow,Podgórze,Apanas Antonow,Maryja Bazkowa
+1002,1126а: 43об–44,1788-11-21,1788,Д,Majana (?),,Harasim,Łuceja,Burak,Bereżek,Lewon Hołubowicz,Kateryna Burakowa
+1003,1126а: 44,1788-11-22,1788,С,Filimon,,Manuył,Chima,Sosnowskj,Snieżki,Konstanty Lewoszkiewicz,Ahafija Kalienikow
+1004,1126а: 44,1788-12-03,1788,Д,Barbara,,Janka,Natalija,Ałuchierczyk,Podgórze,Mark Ałuchierczykow z Podhoryja,Tekla Karzunicha
+1005,1126а: 44,1788-12-17,1788,С,Danijł,,Astafij,Barbara,Chwiłonczyk,Draczkowo,Sciepan Prockow z Draczkowa,Aryna Prockowa z Draczkowa
+1006,1126а: 44,1788-12-19,1788,Д,Łucyja,,Chwieska,Chadosia,Burdakow,Korzuny,Marcin Białoumny z Korzunow,Małanija Karzunicha z Korzunow
+1007,1126а: 44,1789-01-27,1789,Д,Xenija,,Hryhory,Paraskowija,Burak,Sokołowszczyzna,Stefan Nawrockj z Sokołowszczyzny,Katarzyna Burakowa z Sokołowszczyzny
+1008,1126а: 44,1789-01-31,1789,Д,Xenia,,Alaxjej,Natalija,Linnik,Żorawki(?),Anikiej Rażok z Starzyny,Ewdokjja Krasnahirowa z Żorawok
+1009,1126а: 44об,1789-02-02,1789,Д,Ahafija,,Wasil,Axinia,Kruk,Zalesie,Jwan Kamiejka,Paska Krawcząkowa z Zalesia
+1010,1126а: 44об,1789-02-10,1789,С,Włas,,Kurej,Maryja,Karzun,Wierzlas,Wasil Mowczan z Wierchlesia,Maryja Kamiejkowa z Wierchlesia
+1011,1126а: 44об,1789-02-17,1789,Д,Ahafija,,Patap,Paładyja,Hołubiec,Walewacze,Jwan Czerniawskj z Wolowaczow,Maryja Hałubcowa z Wolowaczow
+1012,1126а: 44об,1789-02-25,1789,С,Jan,,Kallejnik,Tosia,Kamiejka,Kamiejki,Jawchim Tabaliniec z Lady,Maryja Kamiejczycha z Kamiejek
+1013,1126а: 44об,1789-02-25,1789,С,Jan,,Chama,Chwilina,Buseł (?),Łogowska Słobóda,Dawyd Karotkj z Słobody Łohowskiey,Łukieryja Aparowiczowa
+1014,1126а: 44об,1789-02-26,1789,Д,Ahafija,,Taras,Ahafija,Kruk,Słobódka (Jezupol),Aniska Kruk z Jezupola z Słobodkj,Łuca Rawockowa
+1015,1126а: 44об,1789-02-27,1789,Д,Agata,,Wasilij,Tatiana,Szczotka,Smiłowicze,Piotr Arcimowicz z Smiłowicz,Regina Szaffałłowiczowa z Smiłowicz
+1016,1147: 1,1789-03-11,1789,С,Kądrat,,Dziamid,Anatalija,Astaszonak,Nierczaj,Chwiedor Kawalewicz z Nierczaj,Anastazyja Kazłowska z Nierczaj
+1017,1147: 1,1789-03-11,1789,Д,Katerynija,,Maxim,Maryjana,Kruk,Nierczaj,Apanas Kazłowskj z Nierczaj,Paraskowija Judkowa z Nierczaj
+1018,1147: 1,1789-03-17,1789,Д,Ewdokija,,Alakxiej,Maryja,Karzun,Walewacze,Jsay Pyż z Wolowaczow,Maryja Hałubowa z Wolowaczow
+1019,1147: 1,1789-03-18,1789,Д,Daryja,,Leon,Anna,Sasnowskj,Wojsk(?),Siamion Kalejnikow z Zapola,Maryja Sasnowska z Snieżek
+1020,1147: 1,1789-03-22,1789,Д,Franciszka,,x. Jakub Antoni,Dominika z Bilinowiczow,Szaffałłowicz,,x. Jan Karbowski paroch Wołmianski; JP Jakub Rayski,JP Anna Rayska; JP Ewdokija Kieiewska (?)
+1021,1147: 1,1789-03-25,1789,Д,Maryja,,Hryhory,Katarzyna,Baran,Lady,Wasil Szczotka z Lady,Natalija Arachwiejczykowa z Lady
+1022,1147: 1,1789-03-30,1789,С,Jan,,Piotr,Chowra,Hołubiec,Walewacze,Marcin Zańka z Wolowaczow,Zosia Sasnowska z Wolowaczow
+1023,1147: 1,1789-04-19,1789,С,Symeon,,Andrej,Chadora,Rudy,Walewacze,Karniej Barodawka z Wolowaczow,Anastazyja Sasnowska z Wolowaczow
+1024,1147: 1,1789-04-28,1789,С,Symeon,,Mark,Xenia,Ałuchierczyk,Lasunki,Alexi Rudy z Wolowaczow,Łuca Burakowa
+1025,1147: 1,1789-05-02,1789,С,Dawyd,,Chwiedor,Maryja,Rudy,Walewacze,Atrosz Hirynskj z Wolowaczow,Regina Kołoskiewiczowna
+1026,1147: 1,1789-05-06,1789,С,Cimoch,,Chwedor,Wiera,Rawocka,Griwa,Andrej Hnietczyk z Hrywy,Maryja Hnietczycha z Hrywy
+1027,1147: 1,1789-05-13,1789,С,Sydor,,?wtrius,Taciana,Znak,Nieżówka,Pawał Znak z Nieżowkj,Jewhenij Brecz.. z Nieżowkj
+1028,1147: 1об,1789-05-17,1789,С,Pachomij,,Jwan,Ewdokija,Czerniawski,Walewacze,Siamion Barodawka z Wolowaczow,Ullana Łatuszkowa z Wolowaczow
+1029,1147: 1об,1789-05-27,1789,С,Michał,,Janka,Paraskowija,Michałowskj,Draczkowo,Andrej Prockow z Draczkowa,Anastazyja Arechowa z Draczkowa
+1030,1147: 1об,1789-06-04,1789,Д,Akwilina,,Jakow,Paładyja,Karzun,Korzuny,Kuzma Worcik z Karzunow,Barbara Karzunicha z Karzunow
+1031,1147: 1об,1789-06-07,1789,Д,Akwilina,,Jwan,Maryja,Prockow,Draczkowo,Janka Prockow z Draczkowa,Anastazyja Prockowa z Draczkowa
+1032,1147: 1об,1789-06-17,1789,С,Leontyj,,Chwiedor,Ullana,Lachowicz,jurydyka XX Bazylianów,Bazyli Zazubowicz z Jurzdykj,Anna Tarlecka z Jurzdykj
+1033,1147: 1об,1789-06-17,1789,С,Leontyj,,Małachij,Ullana,Kamiejka,Kamiejki,Siłka Krawczonak z Zalesia,Anna Krukowa z Zalesia
+1034,1147: 1об,1789-07-22,1789,Д,Maryja,,Jermak,Paraskowija,Huhnacz,Wierzlas,Marcin Białoumny z Wierchlesia,Anastazyja Mawczanicha z Wierchlesia
+1035,1147: 1об,1789-07-24,1789,С,Roman,,Tomasz,Daryja,Zańkow,Draczkowo,Piotr Prockow z Draczkowa,Anastazyja Prockowa z Draczkowa
+1036,1147: 1об,1789-07-26,1789,Д,Paraskowija,,Mikołaj,Elena,Bażkow,Sześcisnopy,Leon Hołubowicz z Szascisłopow,Maryjanna Łuchwiczowna z Szascisłopow
+1037,1147: 1об,1789-07-31,1789,С,Ewdokim,,Hryhor,Anastazyja,Kasacz,Smolanka,Mikołaj Bażok z Szascisłopow,Łuca Łuchwiczowa z Szascisłopow
+1038,1147: 1об,1789-08-02,1789,С,Stefan,,Jwan,Tekla,Kałaszonak,Starzyna,Kondrat Kruk z Staryny,Paraskowija Bitusowa z Staryny
+1039,1147: 1об,1789-08-09,1789,Д,Maryja,,Marcin,Nastazyja,Białoumny,Korzuny,Jwan Karzun z Korzunow,Paładyja Karzunicha z Korzunow
+1040,1147: 1об,1789-08-12,1789,С,Matftej,,Amellan,Anisija,Andrejczyk,Bereżek,Cimoch Burak z Berezka,Ullana Buraczycha z Berezka
+1041,1147: 1об,1789-08-15,1789,С,Dawyd,,Astap,Paraskowija,Nowik,Nierczaj,Jesip Kawalewicz z Nierczaj,Nasta Łasowa z Nierczaj
+1042,1147: 1об,1789-08-19,1789,Д,Maryja,,Mamon,Chwilina,Sasnowskj,Walewacze,Marcin Zańka z Wolowaczow,Paraska Barodowkowa z Wolowaczow
+1043,1147: 1об,1789-08-19,1789,С,Floryan Ławrety,,Piotr,Ullana,Kiryiecki,Smiłowicze,Wasil Szczotka z Smiłowicz; Jakub Wasilewskj Łozale żołnierz z Smiłowicz,Magdalena Swistunowiczowa z Smiłowicz; Magdalena Chropowicka z Smiłowicz
+1044,1147: 2,1789-08-26,1789,С,Tyt,,Anton,Maryja,Kazusik,Smolanka,Chwiedar Tabaliniec z Smolankj,Maryja Łuchwiczowa z Smolankj
+1045,1147: 2,1789-08-26,1789,Д,Maryjanna,,Wasil,Hryfina,Szaramet,Smiłowicze,Jas Czernik z Smiłowicz,Aryna Maskalewska z Smiłowicz
+1046,1147: 2,1789-08-29,1789,Д,Natalija,,Karniej,Anna,Kasacz,Podgórze,Jchnat Bażok z Podhoryja,Natalija Ałuchierczykowa z Podhoryja
+1047,1147: 2,1789-09-02,1789,Д,Natalija,,Andrej,Anna,Prockow,Draczkowo,Janan Prockow z Draczkowa,Judyta Danowska z Draczkowa
+1048,1147: 2,1789-09-02,1789,Д,Maryja,,Kiryk,Chadora,Chmyz,Zabłocie,Kuzma Bądaryk z Zabołocia,Chryfina Szeszkowa z Zabołocia
+1049,1147: 2,1789-09-03,1789,С,Symon,,Janka,Anastazyja,Patapczyk,Sokołowszczyzna,Hryhory Maskalewskj z Sokołowsczyzny,Maryja Burakowa z Sokołowsczyzny
+1050,1147: 2,1789-09-08,1789,С,Michał,,Wasil,Ewdokija,Prockow,Draczkowo,Jermak Prockow z Draczkowa,Nastazyja Prockowa z Draczkowa
+1051,1147: 2,1789-09-08,1789,С,Michał,,Anton,Anna,Znak,Nieżówka,Jakow Znak z Nieżowkj,Paraskowija Hryhorowiczowa z Nieżowkj
+1052,1147: 2,1789-09-08,1789,Д,Maryja,,Anton,Anna,Znak,Nieżówka,Supron Drazdowicz z Nieżowkj,Ewdokjja Kapszajowa z Nieżowkj
+1053,1147: 2,1789-09-16,1789,С,Jozefat,,Jwan,Maryja,Kamiejkow,Wierzlas,Dzianis Ałuchwierczyk z Wierchlesia,Paraskowija Bylakowa z Wierchlesia
+1054,1147: 2,1789-09-23,1789,С,Kondrat,,Alexiej,Krystyna,Burak,Sokołowszczyzna,Jas Burakak z Sokołowsczyzny,Anastazyja Hałubowiczowa z Sokołowsczyzny
+1055,1147: 2,1789-09-24,1789,Д,Tekla,,Piotr,Efrozynija,Chmyz,Zabłocie,Janka Szeszka z Zabołocia,Anastazyja Czmyzowna z Zabołocia
+1056,1147: 2,1789-09-30,1789,С,Hryhoryj,,Jakow,Ullana,Arechow,Draczkowo,Kądrat Prockow z Draczkowa,Anna Prockowa z Draczkowa
+1057,1147: 2,1789-09-30,1789,С,Charyton,,Roman,Matruna,Siwczykow,Zalesie,Jwan Kamiejka z Zalesia,Taciana Zawacka z Zalesia
+1058,1147: 2,1789-09-30,1789,Д,Efrosynija,,Jakow,Katarzyna,Krawczonok,Zalesie,Chalimon Kudzinowicz,Tekla Kałaszonkowa z Zalesia
+1059,1147: 2,1789-10-27,1789,С,Jakow,,Siamion,Paładyja,Barodawko,Walewacze,Mikita Kasacz z Wolowaczow,Maryna Nieżowcowa z Wolowaczow
+1060,1147: 2,1789-10-30,1789,Д,Anastazyja,,Mikita,Maryja,Kasaczow,Walewacze,Jsaj Pyż z Wolowaczow,Maryja Hirynska z Wolowaczow
+1061,1147: 2,1789-11-12,1789,С,Jan,,Anton,Nasta Zofija,Rusak Białoumny,Korzuny,Janka Szydłowski z Karzunow,Kaciaryna Karzunowa z Karzunow
+1062,1147: 2об,1789-11-13,1789,С,Jan,,Dominik,Helena,Burak,Sokołowszczyzna,Dawyd Mowczan z Sokołowsczyzny,Marianna Kusznierczykowna z Sokołowsczyzny
+1063,1147: 2об,1789-11-13,1789,С,Jan,,Cimoch,Marija,Rapczonok,Zabłocie,Tomasz Parodzka z Zabołocia,Nasta Chmyzowna z Zabołocia
+1064,1147: 2об,1789-11-18,1789,Д,Zynowija,,Wasil,Maryja,Hrakowicz,Starzyna,Jermak Lizura z Staryny,Ullana Żarnowiczowa
+1065,1147: 2об,1789-11-18,1789,Д,Paraskowija,,Atrosz,Aryna,Arech,Draczkowo,JP Jozef Danowskj z Draczkowa,Aryna Prockowa z Draczkowa
+1066,1147: 2об,1789-11-19,1789,Д,Maryja,,Ławren,Chadora,Bażok,Kamiejki,Apanas Kamiejka z Kamiejek,Anna Kruczkowa
+1067,1147: 2об,1789-11-28,1789,Д,Katerzyna,,Jan,Maryja,Burak,Sokołowszczyzna,Jan Karzun,Agata Alizienska z Sokołowsczyzny
+1068,1147: 2об,1789-12-04,1789,Д,Warwara,,Prokopij,Katerzyna,Szczory,Piotrowicze,Małachij Kureyczykow z Piotrowicz,Mariana Siamiażonowa z Piotrowicz
+1069,1147: 2об,1789-12-23,1789,Д,Ullana,,Kuzma,Helena,Blecko,Korzuny,Alaxej Karzun z Korzunow,Maryja Sankawiczowa z Korzunow
+1070,1147: 2об,1789-12-26,1789,Д,Ewhenija,,Wasilij,Paraskowija,Prockow,Draczkowo,Stefan Prockow z Draczkowa,Helena Prockowna z Draczkowa
+1071,1147: 2об,1789-12-30,1789,С,Stefan,,Chwiedor,Anastazyja,Kawelewicz,Nierczaj,Siamion Kazłowskj z Nierczaj,Paraskowija Judkowa z Nierczaj
+1072,1147: 2об,1789-12-30,1789,С,Dawyd,,Jakow,Natalija,Manuszko,Korzuny,Kalejnik Karzun z Korzunow,Maryja Sankawiczowa z Korzunow
+1073,1147: 2об,1789-12-31,1789,С,Jakow,,Jwan,Ewhenija,Kamejkow,Kamiejki,Siłka Krawczonak z Kamiejek,Paraska Bitusowa z Kamiejek
+1074,1147: 2об,1790-01-01,1790,С,Wasilij,,Hryszka,Maryja,Judow,Nierczaj,JP Jozef Grekowicz z Nierczaj,Paraskowija Nawikowa z Nierczaj
+1075,1147: 3,1790-01-02,1790,С,Sylwieystr,,Kalennik,Barbara,Karzun,Korzuny,Amiellan Kazyrko z Korzunow,Anastazya Rusakowa z Korzunow
+1076,1147: 3,1790-01-10,1790,Д,Dominika,,Karniej,Aryna,Krawcząnkow,Zalesie,Jwan Kałaszonak,Anna Krukowa z Zalesia
+1077,1147: 3,1790-01-13,1790,Д,Tatjana,,Kiryk,Alena,Szaramet,Smiłowicze,Stefan Baranowski,Marjana Bileckowna
+1078,1147: 3,1790-01-13,1790,Д,Zenowija,,Siamion,Anna,Hołubok,,Kaleynik Kamieyka,Chadora Baszkowa
+1079,1147: 3,1790-01-17,1790,С,Jan,,Jwan,Chwilinija,Andreyczyk,,Nazar Karzun,Jewhinija Aliszewska
+1080,1147: 3,1790-01-22,1790,С,Maksim,,Jawsiej,Anna,Burak,,Alaksiey Karzun,JP Elżbieta Szaffałłowiczowa
+1081,1147: 3,1790-01-27,1790,С,Hryhoryj,,Ławren,Matruna,Pilinczyk,Draczkowo,Janka Prockow z Draczkowa,Xienia Prockowna z Draczkowa
+1082,1147: 3,1790-02-07,1790,С,Jzydor,,Naum,Maryja,Kananowicz,Walewacze,Chalimon Hirynskj z Wolowaczow,Zinowija Rudoha z Wolowaczow
+1083,1147: 3,1790-02-10,1790,С,Nikifor,,Alaxiej,Ullana,Karzun,Korzuny,Marcin Białoumny z Korzunow,Wiera Pawarotnaja z Korzunow
+1084,1147: 3,1790-02-13,1790,Д,Ahafija,,Daniła,Matruna,Mieleszczyk,Bereżek,Cimoch Burak z Bereżka,Anastazyja Hołubowiczowa z Bereżka
+1085,1147: 3,1790-02-14,1790,Д,Ahafija,,Pawluk,Marija,Hnietczyk,Griwa,Procka Żygamontowicz z Hrywy,Paraska Krukowa z Hrywy
+1086,1147: 3,1790-02-24,1790,С,Aftanazij,,Chwiedos,Ahafija,Chadunow,Griwa,Hryhor Rawocka z Hrywy,Paraskowija Hnietczykowa z Hrywy
+1087,1147: 3,1790-03-03,1790,С,Bazyli,,Antoni,Barbara,Lewicki,Smiłowicze,Paweł Sankiewicz z Smiłowicz,Hryfina Lewicka z Charewicz
+1088,1147: 3,1790-03-09,1790,С,Kądrat,,Jewchim,Maryna,Burak,Smiłowicze,Hryszka Burak z Smiłowicz,Katarzyna Karzunicha
+1089,1147: 3,1790-03-17,1790,Д,Ewdokija,,Wasil,Maryna,Jarasewicz,Zapasienie(?),Wasil Baczyła z Jełczy,Ullana Łatuszkowa z Wolowaczow
+1090,1147: 3,1790-03-17,1790,Д,Ewdokija,,Marcin,Maryja,Hnietczyk,Griwa,Kiryk Żygmontowicz z Hrywy,Maryja Hnietczycha z Hrywy
+1091,1147: 3,1790-03-30,1790,С,Mark,,Sciepan,Tekla,Karzun Guzykow,Korzuny,Chwieska Burdak z Korzunow,Maryja Karzunicha z Korzunow
+1092,1147: 3об,1790-03-31,1790,С,Stefan,,Jwan,Paładyja,Czerniawskj,Walewacze,Mamon Sasnowskj z Wolowaczow,Chwilina Buraczycha z Wolowaczow
+1093,1147: 3об,1790-03-31,1790,С,Jan,,Roman,Małanija,Karzun,Wierzlas,Włas Karzun z Wierchlesia,Anastazyja Karzunicha z Wierchlesia
+1094,1147: 3об,1790-04-14,1790,Д,Ahafija,,,Anna,Sojczynkona,Zabłocie,Kuzma Chmyz z Zabałocia,Paraskowija Karsiukowa z Zabałocia
+1095,1147: 3об,1790-04-16,1790,С,Symon,,Siłka,Paraskowija,Krawcząkow,Zalesie,Chwiedor Kamiejka z Kamiejek,Anna Krukowa z Zalesia
+1096,1147: 3об,1790-04-28,1790,С,Mark,,Hryszka,Matruna,Szusza,Nierczaj,JP Alexander Grekowicz z Nierczaj,Anna Judowa z Nierczaj
+1097,1147: 3об,1790-05-05,1790,Д,Pełahija,,Michal,Matruna,Rawocka,Griwa,Anton Rawocka z Hrywy,Maryja Kaszycowa z Hrywy
+1098,1147: 3об,1790-06-02,1790,С,Nikifor,,Janka,Matruna,Karzun,Korzuny,Alexiey Karzun z Korzunow,Anatalija Manuszczycha z Korzunow
+1099,1147: 3об,1790-06-02,1790,Д,Fteodosija,,Parchim,Anastazyja,Szydłowskj,Korzuny,Jakow Karzun,Ullana Karzunicha
+1100,1147: 3об,1790-06-08,1790,Д,Justyna,,Piotr,Anastazyja,Arcimowicz,Smiłowicze,Alexander Kołoskiewicz organista koscioła Smił.,JP Dominika Szaffałłowiczowa prezbiterowa Smił.
+1101,1147: 3об,1790-06-10,1790,Д,Justyna,,Harasim,Teresa,Szaramet,Smiłowicze,Amellan Piotuch,Marcela Zieliękiewiczową
+1102,1147: 3об,1790-06-16,1790,Д,Chwilina,,Makar,Paraskowija,Rudy,Lady,Prakop Tabaliniec z Lady,Daryja Kapszakowna z Lady
+1103,1147: 3об,1790-06-17,1790,С,[не указано],,Amellan,Ahafija,Kapczak,Smiłowicze,Wincenty Paczuk,Ewdokija Miskiewiczowa
+1104,1147: 3об,1790-06-22,1790,Д,Akwilina,,Janka,Mocia,Andrejczyk,Bereżek,Paweł Sobolewskj,Maryja Sobolewska
+1105,1147: 4,1790-06-23,1790,Д,Hryfina,,Włas,Paraskowija,Korzun,Wierzlas,Jwan Sawielow,Maryja Mowcznowa
+1106,1147: 4,1790-06-26,1790,Д,Fewronija,,Asip,Maryja,Sasnowskj,Snieżki,Jwan Karzun,Katarzyna Wowczkowa
+1107,1147: 4,1790-07-20,1790,С,Emellan,,Jesip,Barbara,Hołubiec,Walewacze,Wasil Hrybowicz,JP Dominika Szaffałłowiczowa prezbiterowa Smił.
+1108,1147: 4,1790-07-20,1790,С,Jakub,,Anton,Agata,Chrapowicz,Smiłowicze,Piotr Kiryjackj,Magdalena Swistunowa
+1109,1147: 4,1790-07-20,1790,Д,Maryna,,Naum,Anastazyja,Alchowik,Draczkowo,Jermak Prockow,Ullana Arechowa
+1110,1147: 4,1790-07-20,1790,Д,Maryna,,Karp,Chwilina,Rawocka,Griwa,Wasil Żygimontowicz,Axinia Zaszczukowa
+1111,1147: 4,1790-07-23,1790,Д,Krystyna,,Sawka,Małania,Karzun,Korzuny,Wasil Sankawicz,Krystyna Karzunicha
+1112,1147: 4,1790-07-29,1790,Д,Paraskowija,,Łohwin,Zinowija,Cimachowicz,Smiłowicze,Kiryła Miskiewicz,Matruna Sokołowska
+1113,1147: 4,1790-08-06,1790,С,Jewsehnij,,Jan,Ewdokija,Prockow,Draczkowo,Janka Prockow z Draczkowa,Maryna Prockowa z Draczkowa
+1114,1147: 4,1790-08-08,1790,Д,Paraskowija,,Jakim,Ullana,Radziewicz,Walewacze,Mikita Kasacz,Maryja
+1115,1147: 4,1790-08-11,1790,С,Amellan,,Jwan,Paładyja,Sasnowskj,Snieżki,Taras Kruk,Matruna Karzunicha
+1116,1147: 4,1790-08-11,1790,С,Ławręty,,Wasil,Anna,Hnietczyk,Griwa,Tamas Kruk,Chadora Żygimątowiczowa
+1117,1147: 4,1790-08-25,1790,С,Thadeusz,,Jozef,Ewdokija,Prockow,Draczkowo,Amellan Kudzinowicz,Barbara Chwilinczykowa
+1118,1147: 4,1790-08-27,1790,С,Jan,,Wasil,Taciana,Hrybowicz,Smiłowicze,Paweł Aparowicz,Maryna Buraczycha
+1119,1147: 4,1790-09-03,1790,Д,Rajna,,Hryszka,Ewdokija,Manuszka,Korzuny,Jakim Wawczok z Wojska,Chadora Wawczkowa z Wojska
+1120,1147: 4,1790-09-05,1790,С,Symeon,,Mamon,Małanija,Burdak,Korzuny,Jazep Szydłowskj,Paraskowija Karzunowna
+1121,1147: 4об,1790-09-05,1790,С,Mojsej,,Demian,Anastazyja,Mazal,Walewacze,Chalimon Hirynskj,Barbara Hołubcowa
+1122,1147: 4об,1790-09-08,1790,Д,Anna,,Klim,Regina,Kazłowskj,jurydyka XX Bazylianów,Bazyli Zazubowicz,JP Maryjanna Przybytkowska
+1123,1147: 4об,1790-09-08,1790,С,Michał,,Amellan,Daryja,Bortnik,Draczkowo,Andrej Prockow,Xenia Zaszczykowiczowa
+1124,1147: 4об,1790-09-09,1790,С,Jakim,,Prakop,Maryja,Kalita,Griwa,Stefan Kruk,Maryja Kaszuczykowa
+1125,1147: 4об,1790-09-10,1790,С,Jakim,,Anton,Łucyja,Rawocka,Griwa,Chwiedar Rawocka z Hrywy,Maryja Hnietczykowa z Hrywy
+1126,1147: 4об,1790-09-11,1790,С,Joakim,,Jwan,Katarzyna,Korzun,Korzuny,Kalejnik Karzun z Korzunow,Natalija Szydłowska z Korzunow
+1127,1147: 4об,1790-09-14,1790,Д,Fteodora,,Paweł,Anastazyja,Karzun,Wierzlas,Wasil Mowczan,Małanija Mawczanicha
+1128,1147: 4об,1790-09-15,1790,С,Nikita,,Andrej,Ewdokija,Rudy,Lady,Alisiej Mowczan,Maryja Arachwiejowa
+1129,1147: 4об,1790-09-15,1790,Д,Chima,,Chwiedor,Paraskowija,Sasnowskj,Wojsk(?),Siamion Mowczan,Anna Sasnowska
+1130,1147: 4об,1790-09-19,1790,С,Jeumeni,,Manuił,Chima,Sasnowskj,Snieżki,Maxim Kalenik z Smiłowicz,Natallia Lewaszkiewiczowna z Smiłowicz
+1131,1147: 4об,1790-09-19,1790,Д,Ewfimija,,Wasil,Ewdokija,Prockow,Draczkowo,Jermak Prockow,Nasta Prockowa
+1132,1147: 4об,1790-09-26,1790,Д,Efrosinija,,Łukijan,Ewhenija,Hnietczyk,Griwa,Wasil Żygimątowicz,Maryja Rawockowa
+1133,1147: 4об,1790-09-29,1790,С,Charyton,,Sawasciej,Chrystyna,Karzun,Korzuny,Jwan Karzun,Aryna Łabusowa z Dukorkj
+1134,1147: 4об,1790-09-29,1790,С,Charyton,,Jwan,Natalia,Podbierozny,Lady,Siamion Rawocka z Lady,Paraska Rudoha z Lady
+1135,1147: 4об,1790-10-01,1790,Д,Maryjanna,,Alisiej,Małanija,Piotuszok,Smiłowicze,Piotr Arcimowicz z Smiłowicz,Maryja Pileckowna z Smiłowicz
+1136,1147: 4об,1790-10-03,1790,С,Dyonizyj,,Aniska,Matruna,Kruk,Słobódka,Leon Sasnowskj,Natalija Hnietczykowa z Słobodkj
+1137,1147: 5,1790-10-05,1790,С,Tomasz,,Hryhory,Paraskowija,Burak,Sokołowszczyzna,Stefan Nawrockj z przedmiescia,Katarzyna Burakowa z przedmiescia
+1138,1147: 5,1790-10-13,1790,Д,Paraskowija,,Stefan,Ewdokija,Chmyz,Zabłocie,Kiryk Chmyz,Axinia Szeszkowa
+1139,1147: 5,1790-10-26,1790,С,Jakow,,Piatruk,Łukieryja,Prockow,Draczkowo,Janka Prockow,Matruna Prockowna
+1140,1147: 5,1790-10-29,1790,Д,Paraskowija,,Andrey,Katarzyna,Arech,Draczkowo,Piatrok Prockow,Anna Prockowa
+1141,1147: 5,1790-10-31,1790,С,Demjan,,Amellan,Maryja,Kozyrko,Korzuny,Kondrat Karzun z Korzunow,Chrystyna Karzunicha z Korzunow
+1142,1147: 5,1790-10-31,1790,С,Taras,,Maxim,Maryja,Burak,Bereżek,Alaxej Burak z przedmiescia,Maryja Hołubowiczowa z przedmiescia
+1143,1147: 5,1790-11-10,1790,Д,Katerzyna,,Kaleynik,Tosia,Kamiejka,Kamiejki,Jawchim Tabaliniec z Kamiejek,Marja Kamiejkowa z Kamiejek
+1144,1147: 5,1790-11-10,1790,Д,Anastazjia,,Siamion,Chadora,Kruk,Żurawkowicze,Bałtromiej ..uzmacki; Paweł Putkiewicz,Paraska Rozumowa; Chwilina Zhramazdowa
+1145,1147: 5,1790-11-10,1790,С,Teodor,,Sidor,Chadora,Mietlicki,Kamiejki,Jwan Kamieyka z Kamiejek,Marja Moszarowa z Kamiejek
+1146,1147: 5,1790-11-11,1790,С,Teodor,,Apanas,Tosia,Kamieyka,Kamiejki,Wasil Kruk,Paraska Krawczonkowa
+1147,1147: 5,1790-11-19,1790,Д,Nastazyja,,Karniej,Alena,Bury,Smiłowicze,Antoni Jarocki z Smiłowicz,Marjanna Bilackowa z Smiłowicz
+1148,1147: 5,1790-11-26,1790,Д,Kateryna,,Paweł,Nasta,Lipniewicz,Draczkowo,Andrey Procko,Nasciucho Prockową
+1149,1147: 5,1790-12-03,1790,С,Jan,,Antoni,Ewdokija,Kapszak,Smiłowicze,Jozef Sobolewski,Marysia Kołoskiewiczowa
+1150,1147: 5,1790-12-05,1790,С,Jan,,Supron,Marja,Hanczar,Gudowicze,Miellan Siarbak,Paraska Szczarbakowa
+1151,1147: 5,1790-12-08,1790,Д,Barbara,,Hryszka,Paraskowija,Bażkow,Podgórze,Janka Ałuchwierczyk,Katerzyna Białoumna
+1152,1147: 5,1790-12-20,1790,С,Jhnatyj,,Siamion,Paraskowija,Rawocka,Lady,Piatrus Mowczan z Lady,Maryja Hnietczycha
+1153,1147: 5об,1790-12-20,1790,Д,Anna,,Sjamion,Paładyja,Kozyrko,Wojsk(?),Hryhory Wowczok,Hryfinija Wowczkowna
+1154,1147: 5об,1790-12-21,1790,С,Jhnacy,,Marcin,Chadosia,Zanko,Walewacze,Jan Sasnowski,Marija Hałubcewiczowa
+1155,1147: 5об,1790-12-22,1790,С,Jhnat,,Hryszka,Edokija,Żytnik,Smiłowicze,Siamion Sankiewicz,Filina Kalinowska
+1156,1147: 5об,1790-12-23,1790,С,[не указано],,Jas,Maryja,Burak,Bereżek,Janka Karzun,Maryna Burakowa
+1157,1147: 5об,1790-12-26,1790,Д,Jewhenija,,Jwan,Maryja,Prockow,Draczkowo,Janka Prockow,Anastazyja Prockowa
+1158,1147: 5об,1790-12-28,1790,С,Stefan,,Chalimon,Chadosia,Hirynski,Walewacze,Niczypar Sasnowskj,Chima Barodowkowa
+1159,1147: 5об,1791-01-04,1791,С,Sylwestr,,Amellan,Zofija,Małukow,Draczkowo,Andrej Prockow,Anna Małukowa
+1160,1147: 5об,1791-01-04,1791,Д,Małanija,,Andrej,Paraskowija,Andrejkowicz,Nierczaj,Siamion Judkow,Paraskowija Nowikowa
+1161,1147: 5об,1791-01-05,1791,С,Wasilij,,Mikita,Ullana,Burak,Bereżek,Harasim Burak z Bereżka,Anastazyja Czernikowa z Bereżka
+1162,1147: 5об,1791-01-16,1791,С,Paweł,,Hawryła,Chwilina,Blecko,Korzuny,Niczypar Karzun z Korzunow,Natalija Szydłowska z Korzunow
+1163,1147: 5об,1791-01-19,1791,С,Antoni,,Axion,Maryja,Karzun,Walewacze,Andrej Rudy,Paładyja Hołubcowa
+1164,1147: 5об,1791-01-21,1791,С,Ewchim,,Małacha,Ullana,Kamiejka,Kamiejki,Syłko Krawczonak z Zalesia,Anna Krukowa z Zalesia
+1165,1147: 5об,1791-01-23,1791,С,Cimoch,,Jwan,Chwilina,Andrejczyk,Bereżek,Wasil Szczotka,Ewhenija Alisiewska
+1166,1147: 5об,1791-01-31,1791,С,Jan,,Bazyli,Maryja,Mojgis,Smiłowicze,Alexander Kołoskiewicz z Smiłowicz,Xienia Sobolewska z Smiłowicz
+1167,1147: 6,1791-02-02,1791,Д,Xienia,,Chwiedor,Ullana,Lachowicz,jurydyka XX Bazylianów,Bazyli Zazubowicz z Lady,Anna Tarlecka z Lady
+1168,1147: 6,1791-02-19,1791,С,Kazymierz,,Ahrem,Łukieryja,Hnietczyk,Słobódka,Prakop Hnietczyk z Hrywy,Maryja Łowszowa z Hrywy
+1169,1147: 6,1791-03-02,1791,С,Jan Jozef,,JX Jakub Antoni,JP Dominika z Bilinowiczow,Szaffałłowicz,,JP Jakub Rajskj; JX Leon Bilinowicz prowizor cer. Pohoskiej,JP Helena Domanowska strażnikowa hrabstwa Smił.; JP Anna Rajska
+1170,1147: 6,1791-03-04,1791,С,Harasim,,Jwan,Ewdokija,Czerniawski,Walewacze,Filimon Hirynski z Waliawaczow,Uliana …licha z Waliawaczow
+1171,1147: 6,1791-03-16,1791,С,Sawin,,Anton,Maryja,Dzikarowicz,Snieżki,Asip Sasnowskj,Paładyja Karzunicha
+1172,1147: 6,1791-03-31,1791,С,Jpatyj,,Mamon,Chwilina,Sasnowskj,Walewacze,Marcin Zanka,Paraskowija Barodowko
+1173,1147: 6,1791-03-31,1791,С,Jpatyj,,Parchim,Taciana,Krawczonak,Zalesie,Karniej Krawczonak,Chadora Żyłkowa z Lady
+1174,1147: 6,1791-04-05,1791,С,Patap,,Kaleynik,Barbara,Karzun,Korzuny,Melljan Kazyrka,Ewdokija Karzunicha
+1175,1147: 6,1791-04-13,1791,Д,Ahafija,,Jan,Natalija,Hnietczyk,Słobódka,Anton Rawocka,Paraskowija Hnietczykowa
+1176,1147: 6,1791-06-01,1791,Д,Helena,,Michal,Magdalena,Mieleszczyk,Bereżek,Harasim Kusznierczyk,Anisija Andrejczykowa
+1177,1147: 6,1791-06-01,1791,С,Jermak,,Sciepan,Katarzyna,Kruk,Griwa,Tamas Kruk,Chadora Bażkowa z Kamiejek
+1178,1147: 6,1791-06-24,1791,Д,Hrypina,,Tamasi,Ahapa,Mielesczyk,Bereżek,WJP Symon Poszenka koniuszy; Jan Andreyczyk,JP Praxedo Wasilewska; Pruzyna La..kowa
+1179,1147: 6,1791-06-30,1791,С,Piotr,,Dominik,Helena,Burak,Sokołowszczyzna,Dawyd Mowczan,Maryja Mojgisowa
+1180,1147: 6,1791-07-13,1791,С,Antoni,,Jan,Anna,Biełan,Motorowo,Kuzma Hładysz; Alaxiey Pawlowicz,Chima Ananiczowna; Matruna Krymanowna
+1181,1147: 6об,1791-07-20,1791,С,Jllija,,Parchim,Tosia,Rudy,Żurawkowicze,Piotr Sachonow,Chadora Bażczycha
+1182,1147: 6об,1791-07-22,1791,Д,Efrosinija,,Mark,Maryja,Kasacz,Bereżek,Jan Kruk,Ewhinia Kasaczycha
+1183,1147: 6об,1791-07-24,1791,Д,Maryja,,Włas,Paraskowija,Karzun,Wierzlas,Mikita Żyłka,Maryja Mowczanowa
+1184,1147: 6об,1791-08-03,1791,Д,Anna,,Astap,Barbara,Chwiłonczyk,Draczkowo,Jakow Arechow,Aryna Prockowa
+1185,1147: 6об,1791-08-12,1791,С,Nikita,,Jwan,Makryda,Kruk,Smiłowicze,Kalejnik Breczka,Maryna Burakowa
+1186,1147: 6об,1791-08-21,1791,С,Andrzej,,Karniej,Anna,Kasacz,Podgórze,Jhnat Bażok,Maryja Kazusicha
+1187,1147: 6об,1791-08-31,1791,С,Paweł,,Anton,Zofija,Białoumny,Korzuny,Kasciuk Karzun,Chwilina Bleckowa
+1188,1147: 6об,1791-08-31,1791,Д,Natalija,,Leon,Anna,Sasnowski,Wojsk(?),Siamion Kalejnik,Maryja Sasnowska
+1189,1147: 6об,1791-08-31,1791,С,Jan,,Wasil,Taciana,Szczotka,Smiłowicze,Piotr Arcimowicz z Smiłowicz; Amellan Piotuszek z Smiłowicz,Rajna Szaffałłowiczowa z Smiłowicz; Magdalena Swistunowa z Smiłowicz
+1190,1147: 6об,1791-09-08,1791,С,Jozef,,Wasil,Akxinia,Kruk,Zalesie,Małach Kamiejka,Paraskowija Krawczycha
+1191,1147: 6об,1791-09-08,1791,С,Michał,,Jhnat,Makryda,Bażok,Podgórze,Apanas Rawocka,Maryja Bażczycha
+1192,1147: 6об,1791-09-18,1791,С,Jan,,Marcin,Xienia,Mieleszczyk,Sokołowszczyzna,Stefan Sobolewskj,Maryja Buraczycha
+1193,1147: 6об,1791-09-21,1791,С,Astap,,Atrosz,Ahapa,Hirynskj,Walewacze,Karniej Barodowka,Paładyja Hirynska
+1194,1147: 6об,1791-09-21,1791,Д,Zofija,,Janka,Nasta,Ałuchierczyk,Sokołowszczyzna,Hryhory Sobolewskj,Marysia Burakowa
+1195,1147: 6об,1791-09-28,1791,С,Charyton,,Parchim,Efrosinia,Karzun,Korzuny,Jakow Karzun Manujlin,Makryda Szydłowska
+1196,1147: 6об,1791-09-28,1791,С,Jan,,Alaxiej,Chrystyna,Burak,Sokołowszczyzna,Leon Hołubowicz,Łuca Burakowa
+1197,1147: 6об,1791-10-02,1791,С,Roman,,Dziemian,Nasta,Mazol,Walewacze,Chalimon Hirynskj,Barbara Hołubcowa
+1198,1147: 6об,1791-10-05,1791,Д,Chrystyna,,Andrej,Chadora,Burak,Walewacze,Karniej Barodawka,Chwilina Sasnowska
+1199,1147: 6об,1791-10-07,1791,С,Jan,,Kiryk,Alena,Szaramet,Smiłowicze,Stefan Baranowskj,Nastazyja Sobolewska
+1200,1147: 7,1792-03-28,1792,Д,Matrona,,Siamion,Anastazyja,Kazłowski,Nierczaj,Chwiedar Kawalewicz,Matruna Szuszowa
+1201,1147: 7,1792-04-05,1792,Д,Maryja,,Axion,Maryja,Karzun,Walewacze,Andrej Rudy,Paładyja Hołubcowa
+1202,1147: 7,1792-04-06,1792,С,Jozef,,Tomasz,Daryja,Zankow,Draczkowo,Piatrok Prockow,Ewdokija Kudzinowa
+1203,1147: 7,1792-04-25,1792,Д,Ahafija,,Małach,Ullana,Kamiejka,Kamiejki,Janka Wowczok,Kaciaryna Ałuchierczykowa
+1204,1147: 7,1792-04-27,1792,Д,Maryja,,Łukasz,Agata,Jaroszewicz,Smiłowicze,Wincenty Paczuk,Ewdokija Lewkowa
+1205,1147: 7,1792-05-09,1792,Д,Jryna,,Mikołaj,Ullana,Krukow,Zalesie,Siłka Krawczenak,Anna Krukowa
+1206,1147: 7,1792-06-14,1792,С,Alisiey,,Michał,Ullana,Żarnowicz,Smiłowicze,Wasil Szadkowski,Maryja Kołoskiewicz
+1207,1147: 7,1792-06-19,1792,С,Leon,,Filip,Ahafija,Kozłowski,Bereżek,Mikita Burak,Paraskowija Hołubowiczowna
+1208,1147: 7,1792-06-20,1792,Д,Ullana,,Jawsiej,Paraskowia,Ałuchierczyk,Sześcisnopy,Michal Mazol,Maryja Mowczanowa
+1209,1147: 7,1792-06-25,1792,С,Jan,,Kiryk,Maryja,Hnietczyk,Griwa,Wasil Hnietczyk,Wiera Rawockowa
+1210,1147: 7,1792-07-11,1792,С,Prokopij,,Stefan,Fewronija,Worcik,Draczkowo,Maysiey Prockow,Ewdokija Prockowa
+1211,1147: 7,1792-07-11,1792,Д,Hryfinija,,Alaxej,Maryja,Karzun,Walewacze,Jsaj Pyż,Barbara Hołubcowa
+1212,1147: 7,1792-07-13,1792,С,Michał,,Janka,Chima,Bartaszewicz,Smiłowicze,Andrej Łapickj,JP Katarzyna Szaffałłowiczowna prezbiterowna
+1213,1147: 7,1792-07-24,1792,С,Symeon,,Maxim,Maryjana,Kruk,Nierczaj,Apanas Kazłowskj,Paraska Andrejkowa
+1214,1147: 7,1792-07-24,1792,С,Symeon,,Sciepan,Anna,Prockow,Draczkowo,Piatrok Prockow,Ewdokija Prockowa
+1215,1147: 7,1792-07-25,1792,Д,Anna,,Hryszka,Maryja,Judow,Nierczaj,JP Jozef Grakowicz,Paraskowija Nawikowa
+1216,1147: 7,1792-07-25,1792,С,Roman,,Ławren,Matruna,Chwiłonczyk,Draczkowo,Janka Małuczyn,Xienia Rakickj
+1217,1147: 7об,1792-07-29,1792,Д,Paraskowija,,Domka,Elena,Burak,Sokołowszczyzna,Bazyli Mojgis,Marusia Burakowa
+1218,1147: 7об,1792-08-02,1792,Д,Paraskowija,,Karniej,Aryna,Krawczonak,Zalesie,Janka Bitus,Anna Krukowa
+1219,1147: 7об,1792-08-04,1792,С,Stefan,,Wasil,Marusia,Sankawicz,Korzuny,Parchim Szydłowski,Nasta Karzunicha
+1220,1147: 7об,1792-08-10,1792,Д,Maryja,,Archip,Anna,Mawczan,Griwa,Hawryła Żygimontowicz,Anna Rawockowa
+1221,1147: 7об,1792-08-11,1792,С,Ławręty,,Chwiedos,Ahafija,Chadun,Griwa,Hryhor Rawocka z Hrywy,Paraskowija Hnietczykowa z Hrywy
+1222,1147: 7об,1792-08-15,1792,Д,Maryja,,Dziamid,Anna,Judow,Nierczaj,Alaxiej Rudy,Nasciucha Judowa
+1223,1147: 7об,1792-08-30,1792,Д,Anna Agata,,JX Jakub Antoni,JP Dominika z Bilinowiczow,Szaffałłowicz,,WJP Xawery Odyniec pisarz prowętu Smiłowickiego; JP Onufry Jozefowicz doktor Smiłowickj; JX Paweł Szaffałłowicz koadiuter Smiłowickj C.S.J.,JP Helena Domanowska strażnikowa hrabstwa Smił.; JP Anna Rajska; JP Tekla Jozefowiczowa
+1224,1147: 7об,1792-09-05,1792,С,Symon,,Bazyli,Maryja,Mojgis,Smiłowicze,Stefan Maskalewskj,Maryja Kołoskiewiczowa
+1225,1147: 7об,1792-09-08,1792,Д,Maryja,,Attrosz,Natalija,Kruk,Słobódka,Jakow Tabalin z Lady,Ewdokija Pławinska z Jurzdyki XX
+1226,1147: 7об,1792-09-12,1792,С,Jakim,,Jesip,Wiera,Kawalewicz,Nierczaj,Hryszka Szusza,Paraskowija Anrejkowa
+1227,1147: 7об,1792-09-12,1792,Д,Tekla,,Sawka,Małanija,Karzun,Korzuny,WJP Adam Moniuszko komornik,WJP Ewa Moniuszkowo sędzino WXL
+1228,1147: 7об,1792-09-12,1792,Д,Anna,,Sawka,Małanija,Karzun,Korzuny,,
+1229,1147: 7об,1792-10-03,1792,С,Roman,,Chwieska,Chadosia,Burdakow,Korzuny,Marcin Białoumny,Paładyja Karzunicha
+1230,1147: 7об,1792-10-03,1792,С,Hryhory,,Wasil,Taciana,Hrybowicz,Smiłowicze,Hryszka Aparowicz,Maryna Burakowa
+1231,1147: 8,1792-10-05,1792,Д,Chrystyna,,Dziamid,Natalija,Astaszonak,Nierczaj,Janka Andronczyk,Anastazyja Kazłowska
+1232,1147: 8,1792-10-09,1792,С,Tamasi,,Wasil,Hrypina,Szaramet,Smiłowicze,Paweł Sabalewski,Aryna Sabalewska
+1233,1147: 8,1792-10-10,1792,С,Jakow,,Jwan,Paładyja,Sasnowskj,Snieżki,Janka Karzun Wieryn,Wiera Powarotna
+1234,1147: 8,1792-10-14,1792,Д,Paraskowija,,Siamion,Paładyja,Barodowka,Walewacze,Mikita Kasacz,Axinia Szczarbakowa
+1235,1147: 8,1792-10-23,1792,Д,Łucyja,,Hryszka,Paraskowija,Burak,Sokołowszczyzna,Stefan Nawrockj,Katarzyna Burakowa
+1236,1147: 8,1792-10-24,1792,С,Jakow,,Parchim,Nasta,Szydłowskj,Korzuny,Jakow Karzun Kasciukow,Ullana Karzunowa
+1237,1147: 8,1792-10-31,1792,С,Terentyj,,Leon,Justyna,Kruk,Zalesie,Karniej,Tekla Korzunowna
+1238,1147: 8,1792-11-01,1792,Д,Zinowija,,Roman,Małanija,Karzun,Wierzlas,Mikita Żyłka,Chadora Mowczanowa
+1239,1147: 8,1792-11-07,1792,Д,Zinowija,,Jermak,Paraskowija,Rabcząkow,Wierzlas,Marcin Białoumny,Paraskowija Karzunowa
+1240,1147: 8,1792-11-26,1792,С,Ja.. Klimętyj,,Ławren,Teodora,Kamiejka,Kamiejki,Apanazij Kamieykow z Kamiejek,Xienia Kruczkowa z Kamiejek
+1241,1147: 8,1792-12-12,1792,С,Danijł,,Jesip,Axinia,Hirynskj,Walewacze,Karniej Barodawka,Paładyja Barodowkowa
+1242,1147: 8,1792-12-12,1792,Д,Anna,,Janka,Xenia,Prockow,Draczkowo,Jermak Prockow,Anna Prockowa
+1243,1147: 8,1792-12-14,1792,С,Danijł,,Janka,Ewdokija,Prockow,Draczkowo,Janka Prockow Kiryłow,Maryna Prockowa
+1244,1147: 8,1792-12-16,1792,С,Paweł,,Wasil,Paraskowija,Prockow,Draczkowo,Andrej Procka,Wiera Prockowa
+1245,1147: 8,1793-01-03,1793,Д,Dominika,,Naum,Maryja,Kanonowicz,Walewacze,Michiey Hirynski,Ullana Mozolowa
+1246,1147: 8,1793-01-03,1793,С,Jan,,Jan,Filinija,Andreyczyk,Smiłowicze,Harasim Burak,Taciana Szczotkowa
+1247,1147: 8,1793-01-03,1793,С,Sylwestr,,Karniey,Aluta,Bury,Smiłowicze,Jan Kozłowski,Maruta Dylackowna
+1248,1147: 8–8об,1793-01-09,1793,Д,Do…,,Aniska,Matruna,Kruk,Słobódka,Chwiedor Hnietczyk,Anna Sasnowska z …
+1249,1147: 8об,1793-01-23,1793,Д,Xienia,,Hryszka,Matruna,Szusza,Nierczaj,JP Jozef Grekowicz,Anna Judowa
+1250,1147: 8об,1793-01-25,1793,Д,Xenia,,Manuił,Chima,Sasnowskj,Snieżki,Bazyli Żyranowicz z Smiłowicz,Natalla Barsukiewiczowa z Smiłowicz
+1251,1147: 8об,1793-01-27,1793,Д,Xenia,,Marcin,Nasciucha,Białoumny,Korzuny,Sawka Karzun,Chrystyna Karzunicha
+1252,1147: 8об,1793-01-30,1793,Д,Xienia,,Łohwin,Maryja,Ałuchierczyk,Walewacze,Wasil Sierhiejczyk,Makryda Krukowa
+1253,1147: 8об,1793-02-10,1793,С,Nikifor,,Karp,Chwilina,Rawocka,Griwa,Wasil Żygimontowicz,Chwilina Rawockowa
+1254,1147: 8об,1793-02-13,1793,С,Alaxiej,,Sawasciej,Chrystyna,Karzun,Korzuny,Parchjm Szydłowskj,Katarzyna Karzunicha
+1255,1147: 8об,1793-02-27,1793,С,Tymoftej,,Jawsiej,Anna,Łapatka,Walewacze,Jesip Hirynski,Maryja Karzunicha
+1256,1147: 8об,1793-03-01,1793,С,Wasil,,,Paraskowija,Towkaczowa,Smiłowicze,Janka Sobolewskj podwujskj miasta,Helena Burowa
+1257,1147: 8об,1793-03-04,1793,Д,Ewdokija,,Jakow,Paładyja,Karzun,Korzuny,Kalejnik Karzun,Jewhinia Karzunicha
+1258,1147: 8об,1793-03-05,1793,Д,Ewdokija Jadwiga,,Jan,Teodora,Szmygielskj,Griwa,Hryhor Rawocka z Hrywy,Ewhinia Hnietczykowa z Hrywy
+1259,1147: 8об,1793-03-10,1793,Д,Ewdokija,,Ahej,Kateryna,Szczyracz,Łogowska Słobóda,Jakow Plaskacz,Natalija Rasolkowa
+1260,1147: 8об,1793-03-18,1793,С,Alaxiej,,Andrej,Katarzyna,Arech,Draczkowo,Astap Chwiłonczyk,Anna Prockowa
+1261,1147: 8об,1793-03-27,1793,Д,Matruna,,Siamion,Anna,Lebedziewicz,Zalesie,Kalejnik Kamiejka,Chadora Bażkowa
+1262,1147: 8об,1793-04-03,1793,С,Mikita,,Alaxej,Ullana,Karzun,Korzuny,Marcin Białoumny,Nasciucha Pawarotnaja
+1263,1147: 8об,1793-04-03,1793,Д,Matruna,,Jsaj,Maryja,Łowczy(cz),Griwa,Kiryk Żygimontowicz,Wiera Rawackowa
+1264,1147: 8об,1793-04-12,1793,С,Wasilij,,Kiryk,Chadora,Chmyz,Zabłocie,Kuzma Chmyz,Hrypina Szeszkowa
+1265,1147: 8об,1793-05-15,1793,Д,Łukieryja,,Mikita,Maryja,Kasacz,Walewacze,Asip Hołubiec,Maryja Karzunicha
+1266,1147: 8об,1793-05-19,1793,С,Fteodor,,Asip,Barbara,Hołubiec,Walewacze,Wasil Hrybowskj,JP Dominika Szaffałłowiczowa prezbiterowa Smił.
+1267,1147: 9,1793-06-05,1793,С,Łukian,,Jwan,Maryja,Prockow,Draczkowo,Janka Prockow,Ewdokija Kudzinowa
+1268,1147: 9,1793-06-07,1793,С,Fteodor,,Jas,Marusia,Buraczok,Sokołowszczyzna,Janka Karzun Manujlin,Paraskowija Buraczkowa
+1269,1147: 9,1793-06-19,1793,Д,Chwilina,,Apanas,Tosia,Kamiejka,Kamiejki,Wasil Kruk,Matruna Hanczarycha
+1270,1147: 9,1793-07-03,1793,С,Andrej,,Kuriej,Maryja,Korzun,Wierzlas,Wasil Mowczan,Chadora Karzunicha
+1271,1147: 9,1793-07-09,1793,С,Tomasz,,Mikita,Ullana,Burak,Bereżek,Harasim Burak,Paraskowija Burakowa
+1272,1147: 9,1793-07-10,1793,Д,Chima,,Jozep,Makryda,Szydłowskj,Korzuny,Jwan Sasnowskj,Ahapa Skrypkowa z Kulikow
+1273,1147: 9,1793-07-15,1793,С,Kiryk,,Jakow,Natalija,Manuszka,Korzuny,Kalejnik Karzun,Marusia Sankawiczowa
+1274,1147: 9,1793-07-16,1793,С,Kiryk,,Jawchim,Maryna,Burak,Smiłowicze,Janka Karzun Manujlin,JP Dominika Szaffałłowiczowa prezbiterowa Smił.
+1275,1147: 9,1793-07-24,1793,Д,Anna,,Piotr,Anastazyja,Arcimowicz,Smiłowicze,JP Alexander Kałoskiewicz; JP Michał Arcimowicz organista koscioła Smił.,JP Dominika Szaffałłowiczowa prezbiterowa Smił.; JP Anno Wrublewsko
+1276,1147: 9,1793-07-24,1793,Д,[не указано],,Anton,Ahafija,..nowickicz,Smiłowicze,Michał Stołowicz,..riana Szczotkowa
+1277,1147: 9,1793-07-24,1793,С,Hawryił,,Paweł,Maryja,Hnietczyk,Griwa,Procka Żygmątowicz,Paraska Krukowa
+1278,1147: 9,1793-08-06,1793,Д,Paraskowija,,Ławren,Zinowija,Korsik,Zabłocie,Kiryk Chmyz,Axinja Szeszkowa
+1279,1147: 9,1793-08-10,1793,С,Matftey,,Prokop,Marya,Kalita,Griwa,Jawchim Kruk,Maria Łowszyna
+1280,1147: 9,1793-08-11,1793,С,Ławren,,Apanaz,Daryja,Rawocka,Lady,Jawchim Tabaliniec,Ahafija Mowczanicha
+1281,1147: 9,1793-08-26,1793,Д,Natalla,,Daniła,Audokija,Karzun,,Jazep Szydłowski,Małannia Karzunowa
+1282,1147: 9,1793-08-26,1793,С,Cit,,Hryszka,Paraskowija,Bażok,Podgórze,Janka Ałuchierczyk,Helena Bażkowa
+1283,1147: 9,1793-08-26,1793,С,Samujł,,Siamion,Paraskowija,Rawocka,Lady,Piotr Mowczan,Maryja Hnietczykowa
+1284,1147: 9,1793-09-16,1793,С,Karniej,,Paweł,Nasta,Lipniewski,Draczkowo,Andrej Prockow,Xienia Prockowa
+1285,1147: 9,1793-09-18,1793,С,Jawmien,,Michal,Matruna,Rawocka,Griwa,Anton Rawocka,Maryja Łowszyna
+1286,1147: 9,1793-09-18,1793,С,Nikita,,Makar,Paraskowija,Rudy,Lady,Prakop Tabaliniec,Daryja Rawockowa
+1287,1147: 9,1793-09-21,1793,С,Kandrat,,Małach,Uliana,Kamiejka,Kamiejki,Siłka Krawczonak,Hanna Krukowa
+1288,1147: 9,1793-09-22,1793,С,Kądrat,,Leon,Anna,Sasnowskj,Wojsk(?),Jsaj Kalejnikow,Maryja Sasnowska
+1289,1147: 9об,1793-09-25,1793,С,Jan,,Antoni,Ewdokija,Kapszak,Smiłowicze,Jozef Sobolewskj,Maryjanna Kołoskiewiczowa
+1290,1147: 9об,1793-10-09,1793,Д,Paładyja,,Kalejnik,Tosia,Kamiejka,Kamiejki,Jawchim Tabaliniec,Maryja Kamiejczycha
+1291,1147: 9об,1793-10-09,1793,С,Jakub,,Herasim,Tieresa,Szaramet,Smiłowicze,Amellan Piotuszek,Ewdokija Sobolewska
+1292,1147: 9об,1793-10-11,1793,С,Jakow,,Pietryk,Ewdokija,Czerniawskj,Walewacze,Sidar Kasacz,Anastazyja Mazalowa
+1293,1147: 9об,1793-10-20,1793,Д,Paraskowija,,Heronim,Helena,Hładysz,"Smiłowicze, majątek",Jakim Kapski,Paraskowija Hołubowiczowna
+1294,1147: 9об,1793-10-23,1793,С,Jakow,,Kasciuk,Maryja,Rudy,Lady,Anton Jawchimczyk,Ahafija Parchimczykowa
+1295,1147: 9об,1793-10-23,1793,Д,Paraskowija,,Wasil,Katarzyna,Białoumny,Sześcisnopy,Janka Juszka,Anna Białoumna
+1296,1147: 9об,1793-10-29,1793,Д,Paraskowija,,Kiryła,Palucha,Prożkow,Draczkowo,Andrej Procka,Aryna Prockowa
+1297,1147: 9об,1793-10-29,1793,Д,Anastazyja,,Teodor,Paraskowija,Kruk,Griwa,Chwiedar Hnietczyk,Anna Hnietczykowa
+1298,1147: 9об,1793-11-06,1793,С,Jaonikij,,Pietryk,Łukieryja,Prockow,Draczkowo,Janka Prockow,Maryna Prockowa
+1299,1147: 9об,1793-11-18,1793,С,Hryhory,,Alisiej,Małanija,Piotuszek,Smiłowicze,Piotr Arcimowicz,Marusia Pilecka
+1300,1147: 9об,1793-11-20,1793,Д,Nastazyja,,Jesip,Paraska,Ałuchierczyk,Sześcisnopy,Michal Mazol,Maryja Mowczanowa
+1301,1147: 9об,1793-11-26,1793,Д,Katerzyna,,Jakow,Nastazyja,Słosarczyk,Łogowska Słobóda,Pawluk Hałubiec,Maryia Karotkaja
+1302,1147: 9об,1793-11-27,1793,С,Piotr,,,Matruna,,Piotrowicze,Paweł Kurejczyk,Ahafija Worcikowa
+1303,1147: 9об,1793-11-29,1793,Д,Katerzyna,,Stefan,Tekla,Karzun Guzikow,Korzuny,Amellan Kazyrka,Chadosia Burdakowa
+1304,1147: 9об,1793-12-04,1793,Д,Barbara,,Amellan,Maryja,,Nierczaj,Maxim Kruk,Matruna Szuszowa
+1305,1147: 9об,1793-12-04,1793,Д,Barbara,,Chwiedor,Anastazyja,Lachowicz,jurydyka XX Bazylianów,Wasil Laszczakowicz,Maryja Łowszowa
+1306,1147: 9об,1793-12-04,1793,С,Jan,,Naum,Chadora,Prockow,Piotrowicze,Michał Tarkunowicz,Ahafija Siemiżączykowna
+1307,1147: 9об,1793-12-09,1793,Д,Anna,,Wasil,Axinia,Krukow,Zalesie,Małach Kamiejka,Chwilina Krawcząkowa
+1308,1147: 9об,1793-12-14,1793,Д,Anna,,Jhnat,Nastazyja,Małachowski,Łukowo,Pachom Małachowskj,Xienia Małachowska
+1309,1147: 9об,1793-12-26,1793,С,Adam,,Majsiej,Paraskowija,Prockow,Draczkowo,Jwan Prockow,Ewdoxija Prockowa
+1310,1147: 9об,1793-12-27,1793,Д,Maryja,,Roman,Małanija,Karzun,Wierzlas,Mikita Żyłka,Anastazyja Karzunicha
+1311,1147: 10,1793-12-27,1793,Д,Jewhenija,,Jan,Natalija,Hnietczyk,Słobódka,Andrej Hnietczyk,Maryja Hnietczykowa
+1312,1147: 10,1794-01-23,1794,Д,Taciana,,Siamion,Paraskowija,Judow,Nierczaj,Astap Nawjk,Ewdokija Rudoha
+1313,1147: 10,1794-01-23,1794,Д,Xienia,,Siamion,Paraskowija,Judow,Nierczaj,Janka Andronczyk,Chowra Judowa
+1314,1147: 10,1794-01-23,1794,С,Tymoftej,,Kalejnik,Ahafija,Bawtucha,Żurawkowicze,Roman Karzun,Chwilina Mikulczycha
+1315,1147: 10,1794-01-09,1794,С,Hryhory,,Bazyli,Maryjanna,Mojgis Jgnatowicz,Smiłowicze,Alexander Kołoskiewicz,Xienia Sobolewska
+1316,1147: 10,1794-01-29,1794,С,Jan Wincenty,,Klim,Rajna,Kozłowskj,jurydyka XX Bazylianów,Bazyli Zazubowicz,Marjanna Przybytkowska
+1317,1147: 10,1794-02-02,1794,Д,Anna,,Franciszak,Marysia,Maiewskj,Uborki,Jawmien Małachowski,WJP Anastazyia Warsocka
+1318,1147: 10,1794-02-17,1794,Д,Ahafija,,Andrzej,Paraskowija,Androjczyk,Nierczaj,Siamion Juda,Paraskowija Nowikowa
+1319,1147: 10,1794-02-26,1794,С,Taras,,Atrosz,Aryna,Arech,Draczkowo,JP Jozef Danowskj,Aryna Prockowa
+1320,1147: 10,1794-02-28,1794,Д,Ewdokija,,Sawasciej,Chrystyna,Karzun,Korzuny,Jwan Karzun Jakowin,Paładyja Karzunicha
+1321,1147: 10об,1794-03-12,1794,Д,Ewdokija,,Siamion,Paładyja,Kozyrko,Wojsk(?),Jarmak Miellanow,Ewdokija Manuszkowa
+1322,1147: 10об,1794-03-19,1794,Д,Daryja,,Jakow,Ullana,Arech,Draczkowo,Mojsiej Prockow,Anna Prockowa
+1323,1147: 10об,1794-04-02,1794,С,Stefan,,Wasil,Taciana,Szczotka,Smiłowicze,Piotr Arcimowicz,Regina Szaffałłowiczowa
+1324,1147: 10об,1794-04-06,1794,Д,Maryja,,Chwiedor,Małanija,Szkor,Nierczaj,Hryszka Szusza,Aryna Kawalewiczowa
+1325,1147: 10об,1794-04-11,1794,Д,Chadora,,Mark,Xienia,Ałuchierczyk,Podgórze,Hryhory Sobolewskj z Smiłowicz,Łuca Burakowa z Bereżka
+1326,1147: 10об,1794-04-20,1794,Д,Agata,,Łohwin,Zinowija,Cimachowicz,Smiłowicze,Kiryła Miskiewicz,Matrona Stołowiczowa
+1327,1147: 10об,1794-04-27,1794,С,Siamion,,Marcin,Maryja,Kamiejka,Kamiejki,Apanas Kalejnik,Ullana Kamejkowa
+1328,1147: 10об,1794-05-14,1794,С,Jzydor,,Chwiedor,Anastazyja,Kawalewicz,Nierczaj,Astap Nawik,Paraskowija Judowa
+1329,1147: 10об,1794-05-17,1794,Д,Łukieryja,,Wasil,Ullana,Kasacz,Zapole,Jakow Kalejnikow,Chwilina Rakowa
+1330,1147: 10об,1794-05-28,1794,С,Mikita,,Kalejnik,Barbara,,Korzuny,Amellan Kazyrka,Ewdokija Karzunicha
+1331,1147: 10об,1794-06-04,1794,Д,Justyna,,Karniej,Ewdokija,Towscik,Krywe Pole,Chwiedor Szkor,Wiera Kawalewiczowa
+1332,1147: 10об,1794-07-18,1794,Д,Makrena,,Jan,Justyna,Szczerbowicz,Kojdanów,Hryhory Czernik,Łuca Burakowa wojtowa
+1333,1147: 10об,1794-08-09,1794,С,Emellan,,Chwiedor,Ewdokija,Rawocka,Griwa,Jsaj Łowczy,Katarzyna Żygimontowiczowa
+1334,1147: 10об,1794-08-15,1794,С,Ludwik,,Daniel,Daryja,Wrublewskj,Smiłowicze,Stanisław Wrublewskj; Teodor Mankowskj,Ullana Żyranowiczowo; Matruno Stołowiczowo
+1335,1147: 10об,1794-08-17,1794,Д,Maryja,,Tamasi,Paraska,Kruk,Griwa,Wasil Żygimątowicz,Maryja Tawstunicho
+1336,1147: 10об,1794-08-17,1794,С,Maxim,,Siłka,Chwilina,Krawcząkow,Zalesie,Macwiej Kamiejka,Anna Krukowa
+1337,1147: 10об,1794-08-20,1794,Д,Maryja,,Sciepan,Anna,Prockow,Draczkowo,Jermak Prockow,Ewdokija Prockowa
+1338,1147: 10об,1794-08-27,1794,С,Cit,,Marcin,Chadosia,Zanka,Walewacze,Jaska Sasnowski,Maryja Hołubcowa
+1339,1147: 10об,1794-08-27,1794,С,Nikita,,Macwiej,Ewhenija,Prockow,Draczkowo,Jermak Prockow,Regina Kazłowska
+1340,1147: 11,1794-08-31,1794,С,Paweł,,Roman,Matruna,Hanczaryk,Kamiejki,Chalimon Kudzinowicz,Anno Krukowa
+1341,1147: 11,1794-09-03,1794,Д,Maryja,,Siamion,Anna,Lebedziewicz,Zalesie,Kalejnik Kamiejka,Chadora Kamiejczycha
+1342,1147: 11,1794-09-26,1794,Д,Joanna Justyna,,JX Jakub Antoni,Dominika z Bilinowiczow,Szaffałłowicz,"Smiłowicze, plebania",W. Adam Moniuszko komornik w. minskiego; W. Heronim Komockj koniuszy i pisar prowęntu Smił.,W. Franciszko Pierkowsko ekonomowa dworu Smiłow.; W. Anna Rajska
+1343,1147: 11,1794-09-27,1794,Д,Tekla,,Patap,Paładyja,Hołubiec,Walewacze,Wasil Sierhejczyk,Barbara Hołubcowo
+1344,1147: 11,1794-09-28,1794,Д,Tekla,,Sciepan,Katarzyna,Kruk,Griwa,Tamas Kruk,Ewdokija Kamiejczycha
+1345,1147: 11,1794-10-02,1794,С,Roman,,Parchim,Efrozyna,Karzun,Korzuny,Jwan Sasnowskj,Ewhenija Karzunicha
+1346,1147: 11,1794-10-03,1794,С,Roman,,Mark,Marusia,Kasacz,Bereżek,Harasim Burak wojt,Franciszko Andrejczykowo
+1347,1147: 11,1794-10-19,1794,С,Łukasz,,Dzemjan,Nasta,Mazal,Walewacze,Michal Hirynskj,Barbaro Hołubcowo
+1348,1147: 11,1794-10-22,1794,С,Artemij,,Jakow,Wiera,Pawarotny,Zapole,Sawasciej Pawarotny,Chadoro Mazanikowo
+1349,1147: 11,1794-10-23,1794,Д,Paraskowija,,Łukjan,Ewhenija,Hnietczyk,Griwa,Wasil Żygimątowicz,Chwilino Rawockowo
+1350,1147: 11,1794-10-26,1794,Д,Paraskowija,,Jas,Maryja,Burak,Sokołowszczyzna,Hryszka Burak,Ewhinia Karzunicha
+1351,1147: 11,1794-11-01,1794,Д,Zinowija,,Włas,Paraskowija,Karzun,Wierzlas,Mikita Żyłka,Maryja Mowczanicha
+1352,1147: 11,1794-11-04,1794,С,Kazimier,,Jwan,Makryda,Kruk,Smiłowicze,Kalejnik Breczka,Maryno Burakowo
+1353,1147: 11,1794-11-05,1794,Д,Nastazyja,,Heronim,Helena,Łapatko,"Smiłowicze, majątek",Jakim Kapskj,Paraskowija Hołubowiczowno
+1354,1147: 11,1794-11-06,1794,Д,Zinowija,,Wasil,Hrypina,Hnietczyk,Griwa,Andrej Hnietczyk,Anna Hnietczykowa
+1355,1147: 11,1794-11-11,1794,С,Jwan,,Marcin,Anastazyja,Białoumny,Korzuny,Jwan Karzun Jakowin,Paładyio Karzunowo
+1356,1147: 11об,1794-11-26,1794,С,Hryhory,,Jwan,Małanija,Kurejczyk,Piotrowicze,Jwan Kurejczyk,Chadora Kurejczykowa
+1357,1147: 11об,1794-12-10,1794,Д,Anna,,Paweł,Nasta,Sawicki,Draczkowo,Jawchim Prockow,Aryno Arechowo
+1358,1147: 11об,1794-12-27,1794,Д,Jawhinia,,Andrej,Chadora,Rudy,Walewacze,Karniej Barodawka,Chwilini Sasnowska
+1359,1147: 11об,1795-01-06,1795,С,Jan,,Sciepan,Chrystyna,Karzun Guzjk,Korzuny,Jwan Nikiforow sołdat połku Rostockaho,Paładyja Karzunicha
+1360,1147: 11об,1795-01-06,1795,Д,Zinowija,,Jlla,Paraskowija,Szędzik,Podgórze,Janka Pikulik,Parasko Pilecko
+1361,1147: 11об,1795-01-07,1795,С,Matftej,,Alaxiej,Chrystyna,Burak,Sokołowszczyzna,Jas Burak,Parasko Hołubowiczowa
+1362,1147: 11об,1795-01-28,1795,Д,Xienia,,Jermak,Aryna,Prockow,Draczkowo,Jwan Prockow,Xienia Rakiecka
+1363,1147: 11об,1795-01-30,1795,С,Jhnat,,Siamion,Nasta,Bledzka,Korzuny,Sciepan Karzun,Paładyja Karzunicha
+1364,1147: 11об,1795-02-12,1795,С,Teodor,,Domka,Helena,Burak,Sokołowszczyzna,Bazyli Mojgis,Ahafija Burakowno
+1365,1147: 11об,1795-02-12,1795,Д,Anna,,Łukasz,Agata,Jaroszewicz,Smiłowicze,Paweł Sankiewicz dziak i sotnik,Ewhenija Lewkowo
+1366,1147: 11об,1795-02-13,1795,С,Nikifor,,Michał,Elena,Mieleszczyk,Bereżek,Amellan Andrejczyk,Łuco Burakowo
+1367,1147: 11об,1795-03-04,1795,Д,Darija,,Janka,Chadora,Karzun Wieryn,Korzuny,Daniła Karzun,Małania Karzunowa
+1368,1147: 11об,1795-03-11,1795,Д,Ewdokija,,Chwiedos,Ahafija,Chadun,Griwa,Sciepan Pyłujanczyk,Paraska Hnietczykowa
+1369,1147: 11об,1795-03-25,1795,Д,Darija,,Jawsiej,Paraska,Ałuchierczyk,Sześcisnopy,Michal Mazol,Maryja Mowczanicha
+1370,1147: 11об,1795-04-08,1795,Д,Fteodora,,Sawka,Maryja,Tawsty,Griwa,Andrej Kączewskj,Wiero Rawockowa
+1371,1147: 11об,1795-04-24,1795,С,Sawwa,,Anton,Łuca,Rawocko,Griwa,Chwiedar Rawocka,Maryja Hnietczykowo
+1372,1147: 11об,1795-05-06,1795,С,Tymoftej,,Hryszka,Maryja,Judow,Nierczaj,JP Jozef Grakowicz,Palucha
+1373,1147: 12,1797-11-03,1797,Д,Nastazyja Anna,,JX Jakub Antoni,Dominika z Bilinowiczow,Szaffałłowicz,,JX D... ... cerkwi Hrebiąskiej; JP Grzegor Karwowskj,WJP ...; ???
+
+## Браки
+№,Лист,Дата,Год,Жених,Отец жениха,Жених: М/В,Невеста,Отец невесты,Невеста: Д/В,Жених откуда,Невеста откуда,Свидетели
+1,1065: 76,????-??-??,,[не указано],—,,[не указано],—,,,,Sciepan Siwczyk; Sawka Antonow; Klim Mowczan z Wierchlesu
+2,1065: 76,1725-10-28,1725,Wasil Ałychwierczyk,—,,Awdotia Szczucka,—,,Dubrowka,Korzuny,Miedhied Ałychierczyk; Wasko Ałychierczyk stryi rodzony; Miron Mowczan
+3,1065: 76,1725-11-04,1725,Jwan Andrzejow,—,,Julianna,—,,Lady,Lady,Jewchim bywszy starce z Lada; Sawa z Zalesia
+4,1065: 76–76об,1725-11-20,1725,Piotr Szczuczyk,—,,Ahafia Slepowronowna,—,,,,Pan Jozef Slenczewski; Paweł Rudkowski; Fiedor Lowkowicz
+5,1065: 76об,1726-02-17,1726,Amelian Wowczok,—,,Eufrosinia Harkuszanka,—,Д,,Korzuny,Alexiey Korzun; Siemion Korzun
+6,1065: 76об–77,1726-02-17,1726,Łukjan,—,,Polonia Tkaczowna,—,Д,Słoboda Piasek(?),Smiłowicze,Alexander Nieciewski; Nikifor Oparowicz
+7,1065: 77,1726-07-03,1726,Andrzej Bytus,—,,Xienia Hniedczyczowna,—,,Dukorka,Griwa,Huryn z Lada; Pawluk z Hrywy
+8,1065: 77об,1726-11-30,1726,Maxym Kasaczow,—,,Tosia Macwiejowna,—,,Dubrowka,Snieżki,Jaska Kasaczow; Mieched Ałychierczyk; Kuzma Kasaczow
+9,1065: 77об,1727-01-18,1727,Andros Sawkow,—,,Alesa,Jwan Jakuszow,,Pudzick(?),Lady,Apanas Żaunier z Pudzicka; Andrey Żaunier z Pudzicka; Pauluk Cyhanok z Lada; Kiryk Kudzinow z Lada
+10,1065: 78,1727-01-25,1727,Karniej Krukow,—,,Łukieria,Jwan Mironow,,,,Łazar Krukow; Sciepan Krukow; Chwiedor Sciepanow; Jwan Mironow
+11,1065: 78,1727-01-31,1727,Fiedor Bożkow,—,,Xienia Zankowa,—,,,,Niescier Zanko; Manuyła Bożkow; Kondrat Cyhanok
+12,1065: 78–78об,1727-04-16,1727,Josif Krukow,—,,Mełania Karnauchego,—,,Griwa,Snieżki,Nikifor Krukow; Marko Bożkow; Maciey Karnauchi
+13,1065: 78об,1727-05-09,1727,Fiedor Rożkow,—,,Marya Szczucka,—,,,,Wasil Szydłowski; Wasil Mieleszkow; Theodor Szczucka; Anikiey Kozyra
+14,1065: 78об–79,1727-11-12,1727,Masiej Pawlukow,—,,Natalia,—,,Żurawkowicze,Zalesie,Dimitry Grudzinski; Patap Ałychierow; Ahapon Kijew
+15,1065: 79,1727-11-12,1727,Marcin Czerwiak,—,,Matrona Alenska,—,,,,Łohwin Czerwiak; Siemion Sosnowski; Astap Sosnowski
+16,1065: 79–79об,1728-01-14,1728,Jwan Kamieyka,—,,Ahafia Sawina,Sawa,,,Zalesie,Nikifor Krukow; Jwan Kamieykow; Jwan Sawin
+17,1065: 79об,1728-02-18,1728,Jwan Rudy,—,,Łuca Kanczewska,—,,,,Huryn Kanczewski; Jewchim Pietrusiow
+18,1065: 79об,1728-03-02,1728,Stefan Szczetka,—,,Teodora Szydłowska,—,,,,Wasil Meleszkow; Samus Kusznierczyk
+19,1065: 80,1728-05-12,1728,Filimon Mowczan,—,,Jewhenia Ałychierczykowna,—,,Klinok(?),Dubrowka,Miechied Ałychierczyk
+20,1065: 80об,1728-11-09,1728,Siemion Bożkow,—,,Natalia Kasaczowna,—,,,,Marko Bożkow; Patap z Dubrowki
+21,1065: 80об,1729-01-30,1729,Jeusiej Strachow,—,,Anastasia Jaworowska,—,,,,Wasil; Stefan Szczotka
+22,1065: 81,1729-01-30,1729,Patap Mowczan,—,,Jewdokia Ałychierczykowna,—,,,,Cit Mowczam; Wasilij Ałychierczyk; Miron Mowczan; Miechied Ałychierczyk
+23,1065: 81–81об,1729-02-12,1729,Jakim Kudzinowicz,—,,Eudokija Jakubowiczowna,—,Д,Draczkowo,,Paweł Soroka; Jarmak Arechow
+24,1065: 81об,1729-02-13,1729,Michał Zielenkiewicz,—,,Tatiana Hryczanki,—,,,,Antoni Zielenkiewicz; Jan Alexandrowicz
+25,1065: 81об,1729-09-21,1729,Sawa Bielanki(?),—,,Jewdokia Pinczukowna,—,,,,Wasil Szydłowski; Wasilij Mieleszkow
+26,1065: 82,1729-11-11,1729,Cit Brecza(?),—,,Maryna Hanczarowna,—,,,,Jakow Biziuk; Pawluk Ahaponow z Żorawkowicz
+27,1065: 82,1730-11-11,1730,Ftoma Alenski,—,,Maryia Kureiowna,—,,,,Anikiey Kazyrka; Stefan Karnauchaho z Snieżek
+28,1065: 82об,1731-10-05,1731,Kiryk Szykowczyn(?),—,,Piełahia Ałychierczykowna,—,,,,Cimoch Szykowczyk; Miechied Ałychierczyk
+29,1065: 83,1733-10-17,1733,Sebestyan Saczywica,—,,Ahapa Jaroszewiczowna,—,,,,Samuel Łysy; Dziemian Pietuszek
+30,1065: 83,1733-11-07,1733,Tomasz Hrynkiewicz,—,,Paraska Szczucka,—,,,Korzuny,Sidor Kozyrko
+31,1065: 83об,1734-07-25,1734,Klim,—,,Justyna,—,В,,Wierzlas,Pawluk Kurasz
+32,1065: 83об,1734-07-25,1734,Klim Judow(?),—,,Fiewhin..,—,,,Griwa,Łazar Kruk; Jhnat Kruk
+33,1065: 84,1736-09-22,1736,Wasili Tabała,—,,Justyna Kuktowno,—,Д,Lady,Lady,Jawchim Tabała; Awdzey Sawicz
+34,1065: 84–84об,1736-09-28,1736,[не указано],—,,[не указано],—,,Lady,Lady,Не указано
+35,1065: 84,1736-10-03,1736,Paweł Mowczan,—,,Ewdokio Parapieczkowna,—,Д,Wierzlas,Starzyna,Asip Mowczan; Stefan Piatuszok
+36,1065: 84об,1736-10-11,1736,Stefan Szuszyn,—,,Pełahia Konczewska,—,,Rudnia,Lady,Pawluk Łapiego z Rudni; Jewsiey Szuszyn z Rudni
+37,1065: 84об–85,1736-10-16,1736,Jan Lewicki,—,В,Jewdokija Jhnatowiczowna,—,,,,Nikifor Oparowicz; Piotr Kołaskiewicz
+38,1065: 85,1736-10-18,1736,Jan Hołubowicz,—,,Helena Saczycowna,—,Д,,,Nikifor Oparowicz; Stefan Pietuch; Alexiey Soczywica
+39,1065: 85,1737-10-03,1737,Stefan Aluchwierczyk,—,,Paladza Bożkowno,—,,,,Symon Bażkow; Kiryk Szykawka
+40,1065: 86,1739-07-02,1739,Jan Anisczyk,—,,Daryo Haczkowno,—,Д,Puchowicze,,Jacko Procko; Ławren Kabiernik
+41,1065: 86об,1739-11-08,1739,Jan Kałaskiewicz,—,,Małania Aparowiczowa,—,Д,Kojdanów,,Nikifor Aporowicz; Piotr Kałaskiewicz
+42,1065: 87об,1741-11-14,1741,Chalimon Cziereszkow,—,,[неразборчиво] Ałuchwerczykowa,—,,,Dubrowka,Klim Bitus; Jawmeni Ałychwierczyk
+43,1065: 88,1742-11-08,1742,Siarhei Wasilonek,—,,Katerzyna Starcowna,—,,Sześcisnopy,Bereżek,Prakop Wasilonek
+44,1065: 88,1742-11-08,1742,Jwan Karzun,—,,Wiera [неразборчиво],—,,Korzuny,,Jwan Karzun
+45,1065: 88об,1742-11-08,1742,Jakow Aładek,—,,Mocia Łazarewno,—,,dobra biskupie,,Paweł Kuraczow z Nierczaj
+46,1065: 88об–89,1742-11-14,1742,Hrysko Hanczar,—,,Hanna Ałcherczowna,—,,Żurawkowicze,Dubrowka,Manuył Bażko z Zyrawkowicz; Hawryła Siwczyk z Zyrawkowicz
+47,1065: 89,1743-02-03,1743,Cimoch Kazłowski,—,В,Chwilina Kameyka,Jhnat Kameyka,Д,Suki(?),Suki(?),Asip Mowczan z Wierchlesa; Awdziey Krawcow Sawin syn z Zalesia
+48,1065: 89об,1743-02-08,1743,Kiryk Trypuza,—,,Hanna Kłaczkowna,—,,Żurawkowicze,Żurawkowicze,Manuył Bażok z Zyrawkowicz
+49,1065: 89об–90,1743-04-30,1743,Macwiej Zanko,—,,Chryscina Apieluszowna,—,,,,Wasil Zanka z Zyrawkowicz; Siamion Szakun z Matarowa
+50,1065: 90–90об,1743-04-30,1743,Michałko Hirynski,—,,Kaciaryna Hawrylczykowna,—,,,,Hryszka Hirynski z Walawaczow; Daniła Kasowski z Dubrowki
+51,1065: 90об,1743-05-29,1743,Dzianis Kruk,—,,Taciana,Michałko,,Zalesie,Starzyna,Awdziey Krawcow z Zalesia; Jhnat Kameyka z Kamieiek
+52,1065: 91–91об,1743-10-25,1743,Ławren Mowczan,—,,Alona Samionowiczowko,Prakop,,,,Anton Tabała; Fiedor Kuczynski
+53,1065: 91об–92,1743-10-30,1743,Jakim Krawczonek,—,,Hanna Kazyrczanko,—,,Lady,Korzuny,Chwieder Maczuła z Lad; Dziemian Karzun z Karzunow
+54,1065: 92,1743-11-06,1743,Kastis Pawarotny,—,,Wasiuta Karzunowno,—,,Zapole,Korzuny,Jakow Karzun; Hryszka Skubiada z Zapolia
+55,1065: 92об,1743-11-08,1743,Samus Krawczonek,—,,Kacieryna Hniedczykowna,—,,Zalesie,Griwa,Jwan Krawcow; Niczyper Kruk starzec włosci
+56,1065: 92об–93,1743-11-10,1743,Teodor Hołubowicz,—,,Apolonio Turłaiowno,—,Д,Bereżek,Smiłowicze,Paweł Sacukiewicz młynarz z Smiłowicz; Samaiel Lewaszkiewicz na usługach Dwornych z Smiłowicz
+57,1065: 93–93об,1743-11-13,1743,Supron Kałoszęk(?),—,,Aksinia Kudzinowna,—,,Starzyna,Lady,Dziamid Kruk z Staryny; Andrey ?tuchij z Lad
+58,1065: 93об–94,1743-11-13,1743,Sciepan Wawczok,—,В,Chwiesia Kureyszanko,—,,Zapole,Snieżki,Mikita Wawczok z Zapolia; Wasil Sasnowski z Snieżek
+59,1065: 94об,1744-01-29,1744,Jakow Kazyrka,—,,Paraska Karzunowno,—,,Korzuny,Korzuny,Jakow Karzun Krywieki z Karzunow; Anikiey Kazyrka z Karzunow; Apanas Karzun z Karzunow; Ciszka Szczotka z Lad
+60,1065: 94об–95,1744-04-29,1744,Stefan Hanczar,—,В,Choco Alucherczykowie,—,В,Żurawkowicze,Dubrowka,Karpiey Zanko; Kandrat Zanko; Ewsiey Zanko
+61,1065: 95,1744-05-14,1744,Piotr Kałaskowicz,—,В,Matruna Pietuszkowna,—,Д,Smiłowicze,Smiłowicze,Nikifor Aparowicz młynarz z Smiłowicz; Pilip Bieganski kowal z Smiłowicz
+62,1065: 95–95об,1744-05-20,1744,Asip Sawascieiew(?),—,,Awdzucha,—,,Griwa,Griwa,Anton Hawryłowicz Aleynik z Zapolla; Daniła Kasacz krawiec z Wierchlesia
+63,1065: 95об–96,1744-10-22,1744,Alisiej Pyzow(?),—,,Kulina Kowskowna,—,Д,Pudzick(?),Dubrowka,Tomasz Aporowicz młynarz z Smiłowicz; Siamion Bazok z Dubrowki
+64,1065: 96–96об,1744-11-08,1744,Jozep Nazarow,—,,Paładzia,Chama,Д,Dukora,Starzyna,Dziemian …rowicz woyt Dukorsky
+65,1065: 96об–97,1744-11-08,1744,Kondrat Pancik(?),—,,Wiera Kazyrczanko,—,Д,Łogowska Słobóda,Korzuny,Sider Kazyrka z Korzunow
+66,1065: 97–97об,1744-11-08,1744,Alaksiej Moszer,—,,Chwilina Krawczonkowa,Awdziej,Д,Żurawkowicze,Zalesie,Hryhor Niezewcow z Zyrawkowicz; Sawko Krawczonek syn Awdzieia z Zalesia
+67,1065: 97об,1744-11-11,1744,Chama Manuszko,—,,Kacieryna Alenskowno,—,Д,Klinok(?),Korzuny,Anikiey Kazyrka z Karzunow
+68,1065: 97об–98,1744-11-11,1744,Apanas Karzun,—,,Maria Kamieyczycha,—,В,Korzuny,,Jakow Karzun z Karzunow
+69,1065: 98–98 об,1745-02-10,1745,Hryszka Wiara…,—,,Awducha Kamieyczanko,—,,Turzec(?),,Jwan Rudy z Lad; Chwieska Rudy z Zyrawkowicz
+70,1065: 98 об,1745-07-07,1745,Anikiej Mawczan,—,,Wasiuta,—,В,Wierzlas,Kamiejki,Nieczyper Huszcza; Asip Mawczan
+71,1065: 99,1745-09-26,1745,Chwieder Zanko,—,,Kacieryna Krukowna,—,,Nieżówka,Griwa,Stefan Czernik z Smiłowicz; Hryhory Rucewicz z Wierchlesia
+72,1147: 13,1789-10-21,1789,Mamon Burdakow,—,,Małanija Krawczonkowna,—,Д,Korzuny,Zalesie,Sawka Szydłowskj z Korzunow; Jawchim Kruk z Zalesia
+73,1147: 13,1789-10-28,1789,Ławren Wieraszczak,—,,Krystyna Bank…owno,—,Д,Dryczyn,"Ubiel, majątek",Ławren Chocianicz z Dryczyna; Andrej Kipiec z Dw. Ubielskiego
+74,1147: 13,1789-11-04,1789,Piotr Czerniawskj,—,,Ewdokija Kasaczowno,—,Д,Walewacze,Smiłowicze,Macwiej Kasacz z Wolowaczow; Hryszka Kasacz z Smiłowicz
+75,1147: 13,1789-11-08,1789,Kalejnikow Bawtus,—,,Ludwo Skorobohacianka,—,Д,Żurawkowicze,Smiłowicze,Cit Nieżewiec z Żurawkowicz; Siamion Soroka z Smiłowicz
+76,1147: 13,1790-01-06,1790,Kalejnikow Breczka,—,,Chadora Bielecko,—,Д,Żurawkowicze,Żurawkowicze,Hawryła Nieżewiec z Żurawkowicz; Jhnat Nieżewiec z Żurawkowicz
+77,1147: 13,1790-01-13,1790,Cit Tabalincow,—,,Katarzyna Bażkowna,—,Д,Lady,Podgórze,Kiryk Tabaliniec z Lady; Wasil Bażok z Podhoryja
+78,1147: 13,1790-01-27,1790,Andrej Maczuła,—,В,Chadosia Andrejczykowno,—,Д,Lady,Bereżek,Andrej Tiatiuch z Lady; Hryhory Maskalewskj z Sokołowszczyzny
+79,1147: 13,1790-10-20,1790,Mitrofan Rakowec,—,,Taciana Karzunowno,—,Д,Kuliki,Korzuny,Dziemian Kawryha z Kulikow; Sawasciej Karzun z Korzunow
+80,1147: 13об,1790-11-03,1790,Janka Kreier,—,,Zofija Burdakowna,—,Д,Zagórze,Korzuny,Janka Szydłowski; Kasciuk Karzun z Korzunow
+81,1147: 13об,1790-11-08,1790,Jan Sobolewski,—,,Paraskewia Korzunowna,—,Д,,Korzuny,Stefan Sobolewski; Kasciuk Karzun z Korzunow
+82,1147: 13об,1790-11-10,1790,Kasciuk,—,В,Maria Rawackowna,—,Д,Lady,Lady,Alexiej Mowczan z Lady; Piotr Mowczan z Lady
+83,1147: 13об,1790-11-12,1790,Antoni Jaroski,—,,Barbara Lewicka,—,В,Smiłowicze,Smiłowicze,Alexander Kołoskiewicz z Smiłowicz; Hryhory Sobolewski z Smiłowicz
+84,1147: 13об,1791-01-19,1791,Theodor Krukow,—,,Paraskowija Ałuchierczykowno,—,Д,Griwa,Sześcisnopy,Prokop Kaljta z Hrywy; Chwiedor Kamiejka z Kamiejek
+85,1147: 13об,1791-01-26,1791,Apanas Rawocka,—,,Daryja Kapszakowno,—,Д,Lady,Lady,Hryhory Pietrusiow z Lady; Andrej Rudy z Lady
+86,1147: 13об,1791-02-02,1791,Jakow Karzun,—,,Nastazyja Skobielkowna,—,Д,Korzuny,Lady,Sawka Szydłowski z Korzunow; Jwan Tabała z Lady
+
+## Погребения
+№,Лист,Дата,Год,Пол,Умерший,Возраст,Деревня
+1,1147: 14,1790-03-15,1790,М,Pilip Ałuchierczyk,60,Sześcisnopy
+2,1147: 14,1790-03-15,1790,М,Harasim Korzun,5,Podgórze
+3,1147: 14,1790-03-18,1790,М,Janko Andrejczyk,4,Bereżek
+4,1147: 14,1790-03-20,1790,М,Tamas Andrejczyk,2,Bereżek
+5,1147: 14,1790-03-25,1790,Ж,Taciana Szarametowa,1,Smiłowicze
+6,1147: 14,1790-03-28,1790,Ж,Ewdokija Hrybowna,3,"Smiłowicze, szpital"
+7,1147: 14,1790-04-23,1790,Ж,Natalija Kasaczowna,0,Podgórze
+8,1147: 14,1790-04-24,1790,Ж,Chima Sasnowska,8,Snieżki
+9,1147: 14,1790-04-26,1790,Ж,Chwilina Bachdanowna,7,Starzyna
+10,1147: 14,1790-04-27,1790,Ж,Maryja Krukowa,60,Żurawkowicze
+11,1147: 14,1790-04-27,1790,Ж,Maryjanna Sasnowska,1,Walewacze
+12,1147: 14,1790-05-02,1790,М,Maxim Burak,60,Bereżek
+13,1147: 14,1790-05-04,1790,Ж,Tekla Karzunicha,50,Korzuny
+14,1147: 14,1790-05-24,1790,М,Macwiey Andreyczyk,0,Bereżek
+15,1147: 14,1790-05-27,1790,М,Kondrat Burak,0,przedmieście
+16,1147: 14,1790-05-28,1790,Ж,Marianna Jaroszewiczowna,5,Smiłowicze
+17,1147: 14,1790-05-28,1790,Ж,Ewdokiia Karzunicha Zaręczykowa,25,Korzuny
+18,1147: 14об,1790-05-29,1790,М,Kuzma Rudy,4,Żurawkowicze
+19,1147: 14об,1790-05-31,1790,М,Ławren Rudy,3,Walewacze
+20,1147: 14об,1790-06-01,1790,М,Jan Burak,0,przedmieście
+21,1147: 14об,1790-06-02,1790,М,Kalejnik Rudoha,2,Żurawkowicze
+22,1147: 14об,1790-06-16,1790,М,Makar Mieleszczyk,0,Bereżek
+23,1147: 14об,1790-06-25,1790,М,Wasil Piotuszek,60,Smiłowicze
+24,1147: 14об,1790-07-04,1790,М,Chwiedor Barodawka,17,Walewacze
+25,1147: 14об,1790-08-10,1790,М,Fłoryan Kiryiackj,0,Smiłowicze
+26,1147: 14об,1790-09-01,1790,М,Jakow Kamiejka,0,Kamiejki
+27,1147: 14об,1790-09-10,1790,Ж,Paraskowija Radziewiczowna,0,Walewacze
+28,1147: 14об,1790-09-24,1790,Ж,Ahafija Krukowa,34,Słobódka (Jezupol)
+29,1147: 14об,1790-09-30,1790,М,Nestor Hnietczyk,20,Słobódka
+30,1147: 14об,1790-11-13,1790,Ж,Marjana Pietuszkowa,50,Smiłowicze
+31,1147: 14об,1790-11-26,1790,М,Paweł Hirynski,2,Walewacze
+32,1147: 14об,1790-11-27,1790,М,Siamion Rudy,0,Walewacze
+33,1147: 14об,1790-11-28,1790,Ж,Matruna Zankowna,6,Walewacze
+34,1147: 14об,1790-12-06,1790,М,Moysiey Mazol,0,Walewacze
+35,1147: 14об,1790-12-09,1790,Ж,Paraskowija Ałuchierczykowa,10,Walewacze
+36,1147: 14об,1790-12-10,1790,М,Astap Hnietczyk,10,Słobódka
+37,1147: 14об,1790-12-10,1790,Ж,Anna Hnietczykowna,3,Griwa
+38,1147: 15,1790-12-11,1790,Ж,Ullana Hnietczykowna,7,Griwa
+39,1147: 15,1790-12-13,1790,М,Jan Hnietczyk,4,Griwa
+40,1147: 15,1790-12-15,1790,Ж,Zofija Sasnowska,40,Walewacze
+41,1147: 15,1790-12-15,1790,М,Kądrat Karzun,18,Korzuny
+42,1147: 15,1790-12-15,1790,М,Jlla Karzun,40,Korzuny
+43,1147: 15,1790-12-21,1790,М,Siamion Burdak,0,Korzuny
+44,1147: 15,1790-12-22,1790,М,Mamon Burdak,30,Korzuny
+45,1147: 15,1790-12-23,1790,Ж,Ahafija Kałasząkowa,40,Starzyna
+46,1147: 15,1790-12-23,1790,М,Marcin Kaszyniec,30,Griwa
+47,1147: 15,1790-12-26,1790,М,Kuzma Worcik,50,Korzuny
+48,1147: 15,1791-01-25,1791,М,Karniej Kasacz,30,Podgórze
+49,1147: 15,1791-01-25,1791,Ж,Jewhenija Korzunowna,5,Zapole
+50,1147: 15,1791-01-26,1791,Ж,Chadora Pawarotna,4,Zapole
+51,1147: 15,1791-01-27,1791,М,Stefan Kalita,8,Griwa
+52,1147: 15,1791-02-03,1791,М,Antoni Karzun,1,Walewacze
+53,1147: 15,1791-02-17,1791,М,Jwan Kruk,60,Zalesie
+54,1147: 15,1791-02-24,1791,М,Gabryel Kasacz,9,Zapole
+55,1147: 15об,1791-03-30,1791,М,Piotr Andrejczyk,13,Bereżek
+56,1147: 15об,1791-04-11,1791,М,Daniła Kasacz,80,Walewacze
+57,1147: 15об,1791-04-13,1791,Ж,Zafija Kasaczowna,4,Zapole
+58,1147: 15об,1791-04-15,1791,М,Jwan Hanczar,1,Gudowicze
+59,1147: 15об,1791-05-02,1791,М,Jawchim Kamiejka,1,Kamiejki
+60,1147: 15об,1791-05-31,1791,Ж,Zosia Ałuchierczykowna,17,Walewacze
+61,1147: 15об,1791-06-01,1791,М,Jwan Czerniawskj,45,Walewacze
+62,1147: 15об,1791-06-20,1791,М,Kuzma Chadun zachoży,50,Griwa
+63,1147: 15об,1791-06-22,1791,Ж,Anna Sankawiczowna,0,Korzuny
+64,1147: 15об,1791-06-25,1791,М,Andrej Orłowicz,30,Żurawkowicze
+65,1147: 15об,1791-06-29,1791,Ж,Domna Krawcząkowa,1,Zalesie
+66,1147: 15об,1791-07-11,1791,М,Piotr Burak,0,Sokołowszczyzna
+67,1147: 15об,1791-08-31,1791,М,Dyonizy Kruk,1,Słobódka
+68,1147: 15об,1791-09-07,1791,М,Siamion Krawczonak,2,Zalesie
+69,1147: 15об,1791-10-10,1791,М,Hryszka Żytnik slepy,48,Smiłowicze
+70,1147: 15об,1791-11-02,1791,М,Teodor Szaramet,0,Smiłowicze
+71,1147: 15об,1791-11-20,1791,М,Makar Kałaszonak,60,Starzyna
+72,1147: 15об,1791-11-25,1791,Ж,Xienia Lachowiczowna,1,jurydyka XX Bazylianów
+73,1147: 16,1792-01-06,1792,Ж,Katarzyna Arcimowiczowa,50,Smiłowicze
+74,1147: 16,1792-01-09,1792,М,Kalejnik Kruk,6,Słobódka
+75,1147: 16,1792-01-11,1792,Ж,Ahafija Bażkowa,40,Podgórze
+76,1147: 16,1792-01-21,1792,Ж,Katarzyna Karzunowna,0,Korzuny
+77,1147: 16,1792-01-26,1792,М,Heronim Tarleckj,60,jurydyka XX Bazylianów
+78,1147: 16,1792-01-31,1792,Ж,Jawhinia Zankowa,45,Żurawkowicze
+79,1147: 16,1792-01-27,1792,М,Cimoch Andrejczyk,1,Bereżek
+80,1147: 16,1792-02-29,1792,Ж,Ludwa Bawtuchowa,20,Żurawkowicze
+81,1147: 16,1792-02-29,1792,Ж,Małanija Ałuchierczykowna,0,Walewacze
+82,1147: 16,1792-03-26,1792,М,Sciepa Bażok,60,Podgórze
+83,1147: 16,1792-03-29,1792,М,Jan Kapczak,1,Smiłowicze
+84,1147: 16,1792-04-25,1792,Ж,Daryja Karzunowna,1,Korzuny
+85,1147: 16,1792-05-06,1792,Ж,Ewdokija Orłowiczowna uboga,19,"Smiłowicze, szpital"
+86,1147: 16,1792-05-07,1792,Ж,Zofija Krukowa,51,Starzyna
+87,1147: 16,1792-05-11,1792,Ж,Anna Pracharczukowa,36,Korzuny
+88,1147: 16,1792-05-12,1792,Ж,Ewdokija Rawockowna,1,Lady
+89,1147: 16,1792-05-23,1792,Ж,Aryna Krukowna,0,Zalesie
+90,1147: 16,1792-06-05,1792,М,Harasim Kasacz,1,Zapole
+91,1147: 16об,1792-06-16,1792,Ж,Maryja Hrakowiczowa,31,Starzyna
+92,1147: 16об,1792-07-04,1792,М,Ahapon Kamiejka,55,Kamiejki
+93,1147: 16об,1792-08-28,1792,Ж,Xienia Kaszyncowna,1,Lady
+94,1147: 16об,1792-09-13,1792,М,Sawka Kaszyniec,9,Lady
+95,1147: 16об,1792-10-05,1792,Ж,Franciszka Kasaczowna,"1,5",Bereżek
+96,1147: 16об,1792-11-18,1792,Ж,Paraskowija Cimachowiczowna,"2,5","Smiłowicze, szpital"
+97,1147: 16об,1792-11-18,1792,Ж,Aryna Krawcząkowa,46,Zalesie
+98,1147: 16об,1792-11-19,1792,Ж,Ahafija Kamiejkowna,1,Kamiejki
+99,1147: 16об,1792-11-23,1792,М,Kurej Blecka,65,Korzuny
+100,1147: 16об,1792-12-03,1792,Ж,Ullana Lachowiczowa,33,jurydyka XX Bazylianów
+101,1147: 16об,1792-12-05,1792,М,Karniej Krawczonak,32,Zalesie
+102,1147: 16об,1792-12-09,1792,М,Chama Manuszka,80,Korzuny
+103,1147: 16об,1792-12-10,1792,Ж,Matruna Karzunicha Wierynycz,22,Korzuny
+104,1147: 16об,1792-12-19,1792,М,Siamion Kruk,35,Żurawkowicze
+105,1147: 16об,1793-01-02,1793,М,Hawryła Blecka,43,Korzuny
+106,1147: 16об,1793-01-09,1793,Ж,Anna Worcikowa,43,Korzuny
+107,1147: 16об,1793-01-11,1793,Ж,Axinia Burdakowa,42,Korzuny
+108,1147: 16об,1793-01-25,1793,М,Michałka Hirynskj,70,Walewacze
+109,1147: 17,1793-01-11,1793,Ж,Xienia Krawcząkowna,15,Zalesie
+110,1147: 17,1793-01-13,1793,М,Gabryel Arcimowicz,60,Smiłowicze
+111,1147: 17,1793-01-27,1793,Ж,Ewdokija Krukowa,60,Słobódka
+112,1147: 17,1793-02-06,1793,М,Hryszka Pietrusiow,35,Lady
+113,1147: 17,1793-02-20,1793,Ж,Zinowija Korzunowna,0,Wierzlas
+114,1147: 17,1793-02-22,1793,Ж,Ullana Bażkowa,43,Podgórze
+115,1147: 17,1793-02-22,1793,М,Alaxiej Karzun,0,Korzuny
+116,1147: 17,1793-02-28,1793,М,Sidar Metlickj,33,Starzyna
+117,1147: 17,1793-02-28,1793,М,Jakim Lebedziewicz,30,Zalesie
+118,1147: 17,1793-03-02,1793,Ж,Paraskowija Krawcząkowa,23,Zalesie
+119,1147: 17,1793-03-20,1793,М,Ławren Rawocka,6,Griwa
+120,1147: 17,1793-03-24,1793,Ж,Katerzyna Chrapowicka,10,Smiłowicze
+121,1147: 17,1793-03-28,1793,М,Symon Bieleckj,3,Żurawkowicze
+122,1147: 17,1793-04-08,1793,М,Alisiej Żyranowicz,0,Smiłowicze
+123,1147: 17,1793-04-09,1793,М,Janka Hrybowicz,3,Smiłowicze
+124,1147: 17,1793-03-04,1793,Ж,Maryja Szarametowa,4,Smiłowicze
+125,1147: 17,1793-05-13,1793,М,Jakub Chrapowickj pokątnego,4,Smiłowicze
+126,1147: 17,1793-05-18,1793,Ж,Xienia Białoumna,0,Korzuny
+127,1147: 17,1793-05-28,1793,Ж,Alesia Karzunicha Orłowa,33,Korzuny
+128,1147: 17,1793-05-28,1793,Ж,Dominika Burakowna,8,Sokołowszczyzna
+129,1147: 17,1793-06-09,1793,М,Fteodor Burak,0,Sokołowszczyzna
+130,1147: 17,1793-07-25,1793,Ж,Chima Szydłowska,0,Korzuny
+131,1147: 17,1793-07-26,1793,Ж,Daryja Krawcząkowa,1,Zalesie
+132,1147: 17об,1793-06-21,1793,М,Terenty Kruk,1,Zalesie
+133,1147: 17об,1793-08-18,1793,Ж,Ewdokija Sokołowska,50,Smiłowicze
+134,1147: 17об,1793-08-22,1793,М,Bahdan Kruk,65,Starzyna
+135,1147: 17об,1793-08-29,1793,Ж,Matruna Lebedziewiczowna,0,Zalesie
+136,1147: 17об,1793-09-01,1793,М,Ławren Kamiejka,70,Kamiejki
+137,1147: 17об,1793-09-14,1793,Ж,Wiera Hirynska,70,Walewacze
+138,1147: 17об,1793-10-01,1793,Ж,Agata Krukowna,4,Słobódka
+139,1147: 17об,1793-12-01,1793,Ж,Zafija Patapczykowna,3,Sokołowszczyzna
+140,1147: 17об,1794-01-03,1794,Ж,Anna Januszkiewiczowa,60,Bereżek
+141,1147: 17об,1794-01-06,1794,М,Jhnacy Burak,3,Bereżek
+142,1147: 17об,1794-01-07,1794,Ж,Chwiesia Karzunicha,53,Wierzlas
+143,1147: 17об,1794-01-11,1794,Ж,Anna Szędzikowa,55,Podgórze
+144,1147: 17об,1794-01-12,1794,Ж,Daryja Burakowna,8,Bereżek
+145,1147: 17об,1794-01-12,1794,М,Kiryk Hnietczyk,25,Griwa
+146,1147: 17об,1794-01-19,1794,Ж,Paraskowija Baranowska,75,Smiłowicze
+147,1147: 17об,1794-01-19,1794,М,Siemion Soroka,60,Smiłowicze
+148,1147: 17об,1794-02-02,1794,Ж,Jawhinia Kamiejkowa,50,Zalesie
+149,1147: 17об,1794-02-03,1794,Ж,Ahafija Karzunowna dziewka,17,Wierzlas
+150,1147: 17об,1794-02-09,1794,Ж,Chima Sasnowska,35,Snieżki
+151,1147: 17об,1794-03-10,1794,М,Amellan Kapczak,40,Smiłowicze
+152,1147: 18,1794-04-05,1794,М,Chalimon Rawocka,50,Lady
+153,1147: 18,1794-04-16,1794,М,Cimoch Łapatka,2,Walewacze
+154,1147: 18,1794-04-19,1794,Ж,Elena Mieleszczykowna,4,Bereżek
+155,1147: 18,1794-04-28,1794,М,Anton Dzikarowicz,34,Snieżki
+156,1147: 18,1794-05-01,1794,Ж,Nastazyja Ałuchierczykowna,1,Sześcisnopy
+157,1147: 18,1794-05-05,1794,М,Wasil Soroka,60,Smiłowicze
+158,1147: 18,1794-05-27,1794,М,Leon Taraszczyk,60,Lady
+159,1147: 18,1794-06-10,1794,М,Bazyli Hirynskj,80,Walewacze
+160,1147: 18,1794-06-28,1794,М,Syn Bawtucha,0,Żurawkowicze
+161,1147: 18,1794-06-30,1794,М,Hryhory Piotuszek,0,Smiłowicze
+162,1147: 18,1794-07-05,1794,Ж,Maryja Korzunowna,1,Wierzlas
+163,1147: 18,1794-07-09,1794,Ж,Paraskowija Bażkowa,25,Podgórze
+164,1147: 18,1794-07-23,1794,Ж,Ahafija Cimachowna,0,"Smiłowicze, szpital"
+165,1147: 18,1794-07-25,1794,М,Cit Bażok,1,Podgórze
+166,1147: 18,1794-08-02,1794,Ж,Katarzyna Krawcząkowa,20,Zalesie
+167,1147: 18,1794-08-03,1794,Ж,Chadosia Hirynska,24,Walewacze
+168,1147: 18,1794-08-20,1794,Ж,Anna Chrapowicka pokątny,1,Smiłowicze
+169,1147: 18,1794-08-31,1794,Ж,Tosia Paczukowna,20,Smiłowicze
+170,1147: 18,1794-09-13,1794,Ж,Taciana Krawcząkowa,35,Zalesie
+171,1147: 18,1794-10-05,1794,Ж,Helena Bazkowa,30,Sześcisnopy
+172,1147: 18,1794-11-08,1794,Ж,Anna Rawockowa,50,Griwa
+173,1147: 18об,1794-11-19,1794,Ж,Katerzyna Karzunicha,60,Zapole
+174,1147: 18об,1794-11-28,1794,Ж,Anna Rawockowna,12,Griwa
+175,1147: 18об,1794-12-08,1794,Ж,Emellan Rawocka,1,Griwa
+176,1147: 18об,1794-12-14,1794,Ж,Anna Karzunicha Zaranczukowa,25,Korzuny
+177,1147: 18об,1794-12-16,1794,М,Antoni Chrapowicki pokątny,50,Smiłowicze
+178,1147: 18об,1794-12-18,1794,Ж,Hrypina Jaroszewiczowa dziakowa,60,Smiłowicze
+179,1147: 18об,1794-12-21,1794,Ж,Matruna Rawockowa,30,Griwa
+180,1147: 18об,1794-12-21,1794,М,Chwiedor Kamiejka,60,Kamiejki
+181,1147: 18об,1795-01-10,1795,Ж,Ahafija Hnietczykowna,3,Słobódka
+182,1147: 18об,1795-01-11,1795,Ж,Paraskowija Korzunowna,11,Wierzlas
+183,1147: 18об,1795-01-19,1795,М,Jan Kruk,3,Słobódka
+184,1147: 18об,1795-01-20,1795,Ж,Ewdokija Rawockowa,20,Griwa
+185,1147: 18об,1795-02-12,1795,Ж,Maryja Krukowna corka Atrosza,"1,5",Słobódka
+186,1147: 18об,1795-02-12,1795,М,Kazimierz Kruk syn Jwana,1,Smiłowicze
+187,1147: 18об,1795-02-20,1795,М,Leon Kozłowski syn Filipa,3,Bereżek
+188,1147: 18об,1795-03-02,1795,Ж,Ewdokija Pawarotna,6,Zapole
+189,1147: 18об,1795-03-10,1795,Ж,Justyna Jaroszewiczowna (corka),20,Smiłowicze
+190,1147: 18об,1795-03-13,1795,Ж,Ullana Burdaczycha,55,Korzuny
+191,1147: 18об,1795-03-14,1795,Ж,Ahafija Kozłowska,40,Bereżek
+

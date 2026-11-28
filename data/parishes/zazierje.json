@@ -1,0 +1,251 @@
+{
+ "id": "zazierje",
+ "name": {
+  "ru": "Зазерье",
+  "be": "Зазер'е",
+  "en": "Zazierje"
+ },
+ "church": {
+  "ru": "Покровская церковь, униатская · Игуменский уезд",
+  "be": "Пакроўская царква, уніяцкая · Ігуменскі павет",
+  "en": "Church of the Intercession, Uniate · Ihumien district"
+ },
+ "rite": "east",
+ "panorama": "img/zazierje-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь Покрова Богородицы в деревне Зазерье Игуменского уезда (Пережирская волость). В индексе подлинная книга крещений и браков 1763–1786 годов и копия консистории 1763–1825 годов. Приход вели Бенедикт Пекарский, позже Леон Мацкевич и Юзеф Ральцевич (?). Соседние приходы — Лешница и Пережир.",
+  "be": "Уніяцкая царква Пакрова Багародзіцы ў вёсцы Зазер'е Ігуменскага павета (Пярэжырская воласць). У індэксе сапраўдная кніга хрышчэнняў і шлюбаў 1763–1786 гадоў і копія кансісторыі 1763–1825 гадоў. Парафію вялі Бенядыкт Пякарскі, пазней Леан Мацкевіч і Юзаф Ральцэвіч (?). Суседнія парафіі — Лешніца і Пярэжыр.",
+  "en": "The Uniate Church of the Intercession of the Theotokos in the village of Zazierje, Ihumien district (Pieražyr volost). The index covers the original register of baptisms and marriages for 1763–1786 and the consistory copy for 1763–1825. The parish was run by Benedykt Piekarski, later by Leon Mackiewicz and Józef Ralcewicz (?). Neighbouring parishes were Lešnica and Pieražyr."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/zazierje/kreshchenija.csv",
+  "braki": "data/parishes/zazierje/braki.csv",
+  "pogrebenija": "data/parishes/zazierje/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/zazierje-1763-1825-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/zazierje-1763-1825.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/zazierje/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/zazierje/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/zazierje/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "книги 1763–1825 годов",
+  "be": "кнігі 1763–1825 гадоў",
+  "en": "registers for 1763–1825"
+ },
+ "finds": [
+  {
+   "id": "ZAZ-F-01",
+   "kind": "fact",
+   "date": "1763",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1107, л. 78",
+   "tag": {
+    "ru": "Сто лет книг сгорели",
+    "be": "Сто гадоў кніг згарэлі",
+    "en": "A century of registers burned"
+   },
+   "text": {
+    "ru": "Копия для консистории начинается 26 октября 1763 года: более ранние книги «за сто лет» сгорели.",
+    "be": "Копія для кансісторыі пачынаецца 26 кастрычніка 1763 года: больш раннія кнігі «за сто гадоў» згарэлі.",
+    "en": "The consistory copy begins on 26 October 1763: the earlier registers, “covering a hundred years”, had burned."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "ZAZ-F-02",
+   "kind": "fact",
+   "date": "1763–1825",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1104, 1107",
+   "tag": {
+    "ru": "Подлинник и копия",
+    "be": "Сапраўдная кніга і копія",
+    "en": "Original and copy"
+   },
+   "text": {
+    "ru": "До 1786 года сохранилась подлинная книга, а копия консистории продолжает записи до 1825 года; расхождения между ними отмечены в примечаниях.",
+    "be": "Да 1786 года захавалася сапраўдная кніга, а копія кансісторыі працягвае запісы да 1825 года; разыходжанні паміж імі адзначаны ў заўвагах.",
+    "en": "The original register survives up to 1786, and the consistory copy continues the entries to 1825; differences between them are noted."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "ZAZ-F-03",
+   "kind": "record",
+   "date": "19.06.1808",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1107, л. 141",
+   "tag": {
+    "ru": "Убит молнией в поле",
+    "be": "Забіты маланкай у полі",
+    "en": "Killed by lightning in a field"
+   },
+   "text": {
+    "ru": "Одиннадцатилетний (?) Степан Валькович из Зазерья «в поле убит молнией».",
+    "be": "Адзінаццацігадовы (?) Сцяпан Валькавіч з Зазер'я «у полі забіты маланкай».",
+    "en": "Sciepan Walkowicz of Zazierje, aged about eleven, was “killed by lightning in the field”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "ZAZ-F-04",
+   "kind": "record",
+   "date": "20.05.1795",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1107, л. 98",
+   "tag": {
+    "ru": "Жених из Полянского прихода",
+    "be": "Жаніх з Палянскай парафіі",
+    "en": "A groom from Palany parish"
+   },
+   "text": {
+    "ru": "Ян Жичек (?) из Полянского прихода обвенчался с Марией Кукарковной; свидетели тоже были из Полян.",
+    "be": "Ян Жычак (?) з Палянскай парафіі абвянчаўся з Марыяй Кукаркоўнай; сведкі таксама былі з Палян.",
+    "en": "Jan Życzek (?) of Palany parish married Maria Kukarkówna; the witnesses also came from Palany."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "ZAZ-F-05",
+   "kind": "fact",
+   "date": "1812",
+   "source": "НИАБ, ф. 136, оп. 13, д. 1107",
+   "tag": {
+    "ru": "1812 год",
+    "be": "1812 год",
+    "en": "The year 1812"
+   },
+   "text": {
+    "ru": "В 1812 году похоронено 44 человека — больше, чем в любой другой год; 41 человек умер в первой половине года, ещё до прихода французов.",
+    "be": "У 1812 годзе пахавана 44 чалавекі — больш, чым у любы іншы год; 41 чалавек памёр у першай палове года, яшчэ да прыходу французаў.",
+    "en": "44 people were buried in 1812 — more than in any other year; 41 of them died in the first half of the year, before the French arrived."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "ZAZ-F-06",
+   "kind": "fact",
+   "date": "1763–1825",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Кукареки (128), Дрозды (81), Вальковичи (75) и Клуйки (50); книга пишет одни и те же семьи по-разному — Kukarek, Kuharek, Kukareka.",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Кукарэкі (128), Дразды (81), Валькавічы (75) і Клуйкі (50); кніга піша адны і тыя ж сем'і па-рознаму — Kukarek, Kuharek, Kukareka.",
+    "en": "The most frequent surnames in the baptisms are Kukarek (128), Drozd (81), Walkowicz (75) and Kluyka (50); the register spells the same families in different ways — Kukarek, Kuharek, Kukareka."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "ZAZ-F-07",
+   "kind": "fact",
+   "date": "1763–1825",
+   "source": "подсчёт по бракам",
+   "tag": {
+    "ru": "Майские свадьбы",
+    "be": "Майскія вяселлі",
+    "en": "May weddings"
+   },
+   "text": {
+    "ru": "Больше всего свадеб играли в мае (63 из 320); в марте и декабре — ни одной.",
+    "be": "Найбольш вяселляў гулялі ў маі (63 з 320); у сакавіку і снежні — ніводнага.",
+    "en": "Most weddings took place in May (63 of 320); there were none in March or December."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "ZAZ-F-08",
+   "kind": "fact",
+   "date": "1763–1825",
+   "source": "подсчёт по книгам",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 1246 крещений, 320 браков и 653 погребения; кроме Зазерья, в книгах часто встречается Короваево.",
+    "be": "У індэксе 1246 хрышчэнняў, 320 шлюбаў і 653 пахаванні; акрамя Зазер'я, у кнігах часта сустракаецца Караваева.",
+    "en": "The index holds 1,246 baptisms, 320 marriages and 653 burials; besides Zazierje, Karavajeva often appears in the registers."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1104",
+   "years": "1763–1786",
+   "records": "крещения 475, браки 104",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-2ZHM?i=964&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1107",
+   "years": "1763–1825",
+   "records": "крещения 701, браки 191, погребения 623",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-L3Q7-K?i=8&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1140",
+   "years": "1783–1821",
+   "records": "крещения 70, браки 25",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-WQJ4-X?i=991&groupId=4158550&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1165",
+   "years": "1793–1805",
+   "records": "погребения 30",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XQ7M-Q?i=554&groupId=4158550&lang=ru"
+  }
+ ],
+ "alt": "Зазерье Зазер'е Zazierze Zazierje Пережир",
+ "sheet": "1FbjWrgndXzxTE2wxFuzrLPDeJoxyfyPoET0XbGna87k"
+}
