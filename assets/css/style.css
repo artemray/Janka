@@ -292,3 +292,9 @@ th { font-size: 11px; }
 .myrs-rng input::-moz-range-thumb { pointer-events: auto; width: 9px; height: 9px; border-radius: 50%; background: var(--paper); border: 1.5px solid var(--teal); cursor: pointer; }
 .myrs-rng input::-webkit-slider-runnable-track { background: none; }
 .myrs-rng input::-moz-range-track { background: none; }
+
+/* легенда как фильтр */
+.legend .lf { display: flex; align-items: center; gap: 8px; padding: 2px 8px 2px 2px; margin: -2px 0; border: 0; border-radius: 14px; background: none; font: inherit; color: inherit; cursor: pointer; }
+.legend .lf:hover { background: rgba(255,253,248,.7); }
+.legend .lf[aria-pressed="true"] { background: var(--paper); box-shadow: 0 1px 3px rgba(43,39,35,.16); }
+.legend.filtering .lf[aria-pressed="false"] { opacity: .5; }

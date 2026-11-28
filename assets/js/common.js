@@ -2,7 +2,7 @@
 const I18N = {
   ru: {
     slogan: 'История, открытая каждому', map: 'Карта', search: 'Поиск по записям', parishes: 'Приходы', about: 'Об исследовании',
-    period: 'Годы', periodAll: 'Все годы', periodFrom: 'С года', periodTo: 'По год', introN: 'На данный момент всего % #.', recForms: ['запись', 'записи', 'записей'], intro: 'Метрические книги, инвентари, ревизские сказки и другие документы Беларуси XVIII–XX веков.',
+    period: 'Годы', legendOnly: 'Показать только эти', legendAll: 'Показать все', periodAll: 'Все годы', periodFrom: 'С года', periodTo: 'По год', introN: 'На данный момент всего % #.', recForms: ['запись', 'записи', 'записей'], intro: 'Метрические книги, инвентари, ревизские сказки и другие документы Беларуси XVIII–XX веков.',
     searchPh: 'Фамилия, деревня или приход — можно с ошибкой',
     modeC: 'Храмы', modeCsub: 'метрические книги', modeV: 'Места', modeVsub: 'ревизии, инвентари и переписи',
     vShare: 'доля проиндексированных ревизий', vIdx: 'проиндексирована', vEx: 'сохранилась, ещё не проиндексирована', vLost: 'не сохранилась',
@@ -26,7 +26,7 @@ const I18N = {
   },
   be: {
     slogan: 'Гісторыя, адкрытая кожнаму', map: 'Мапа', search: 'Пошук па запісах', parishes: 'Парафіі', about: 'Пра даследаванне',
-    period: 'Гады', periodAll: 'Усе гады', periodFrom: 'З года', periodTo: 'Па год', introN: 'На дадзены момант усяго % #.', recForms: ['запіс', 'запісы', 'запісаў'], intro: 'Метрычныя кнігі, інвентары, рэвізскія казкі і іншыя дакументы Беларусі XVIII–XX стагоддзяў.',
+    period: 'Гады', legendOnly: 'Паказаць толькі гэтыя', legendAll: 'Паказаць усе', periodAll: 'Усе гады', periodFrom: 'З года', periodTo: 'Па год', introN: 'На дадзены момант усяго % #.', recForms: ['запіс', 'запісы', 'запісаў'], intro: 'Метрычныя кнігі, інвентары, рэвізскія казкі і іншыя дакументы Беларусі XVIII–XX стагоддзяў.',
     searchPh: 'Прозвішча, вёска або парафія — можна з памылкай',
     modeC: 'Храмы', modeCsub: 'метрычныя кнігі', modeV: 'Месцы', modeVsub: 'рэвізіі, інвентары і перапісы',
     vShare: 'доля праіндэксаваных рэвізій', vIdx: 'праіндэксавана', vEx: 'захавалася, яшчэ не праіндэксавана', vLost: 'не захавалася',
@@ -50,7 +50,7 @@ const I18N = {
   },
   en: {
     slogan: 'History open to everyone', map: 'Map', search: 'Search records', parishes: 'Parishes', about: 'About',
-    period: 'Years', periodAll: 'All years', periodFrom: 'From year', periodTo: 'To year', introN: 'So far, % # in total.', recForms: ['record', 'records', 'records'], intro: 'Parish registers, estate inventories, revision lists and other records from Belarus, 18th–20th centuries.',
+    period: 'Years', legendOnly: 'Show only these', legendAll: 'Show all', periodAll: 'All years', periodFrom: 'From year', periodTo: 'To year', introN: 'So far, % # in total.', recForms: ['record', 'records', 'records'], intro: 'Parish registers, estate inventories, revision lists and other records from Belarus, 18th–20th centuries.',
     searchPh: 'Surname, village or parish — typos are fine',
     modeC: 'Churches', modeCsub: 'parish registers', modeV: 'Places', modeVsub: 'revisions, inventories and censuses',
     vShare: 'share of revisions indexed', vIdx: 'indexed', vEx: 'survives, not yet indexed', vLost: 'not preserved',

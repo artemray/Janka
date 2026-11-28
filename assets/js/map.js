@@ -15,12 +15,20 @@
     <span><span class="rv idx">1834</span>${esc(t('vIdx'))}</span>
     <span><span class="rv ex">1850</span>${esc(t('vEx'))}</span>
     <span><span class="rv lost">1858</span>${esc(t('vLost'))}</span>` : `
-    <span>${riteBadge('east', 18)}${esc(t('eastern'))}</span>
-    <span>${riteBadge('latin', 18)}${esc(t('latin'))}</span>
+    ${lf('east', `${riteBadge('east', 18)}${esc(t('eastern'))}`)}
+    ${lf('latin', `${riteBadge('latin', 18)}${esc(t('latin'))}`)}
     <span><span class="badge" style="background:conic-gradient(var(--gold) 0 60%, #CFC4AC 0)"></span>${esc(t('share'))}</span>
-    ${places.some((p) => p.selective) ? `<span><span class="badge" style="background:${SEL_RING}"></span>${esc(t('selective').toLowerCase())}</span>` : ''}
-    <span><span class="badge" style="background:var(--grey)"></span>${esc(t('lost'))}</span>`;
+    ${places.some((p) => p.selective) ? lf('sel', `<span class="badge" style="background:${SEL_RING}"></span>${esc(t('selective').toLowerCase())}`) : ''}
+    ${places.some((p) => !p.coverage) ? lf('lost', `<span class="badge" style="background:var(--grey)"></span>${esc(t('lost'))}`) : `<span><span class="badge" style="background:var(--grey)"></span>${esc(t('lost'))}</span>`}`;
+    document.getElementById('legend').classList.toggle('filtering', mode === 'c' && !!kind);
   }
+  /* фильтр по легенде: щелчок по пункту — на карте только такие храмы, повторный щелчок — все */
+  function lf(k, html) { return `<button type="button" class="lf" data-k="${k}" aria-pressed="${kind === k}" title="${esc(t(kind === k ? 'legendAll' : 'legendOnly'))}">${html}</button>`; }
+  document.getElementById('legend').addEventListener('click', (e) => {
+    const b = e.target.closest('.lf'); if (!b) return;
+    kind = kind === b.dataset.k ? '' : b.dataset.k;
+    drawLegend(); drawModes(); drawMarkers();
+  });
 
   /* лента эпох: пока доступна только «Сейчас» */
   const ERA_READY = [false, false, false, false, false, true];
@@ -54,6 +62,9 @@
   const allY = places.map(span).filter(Boolean).flat().concat(villages.flatMap(vYears));
   const Y0 = Math.min(...allY), Y1 = Math.max(...allY);
   let ya = Y0, yb = Y1;
+  let kind = '';
+  const KIND = { east: (p) => p.rite !== 'latin', latin: (p) => p.rite === 'latin', sel: (p) => !!p.selective, lost: (p) => !p.coverage };
+  const inKind = (p) => !kind || !!p.revisions || KIND[kind](p);
   const inYears = (p) => {
     if (ya === Y0 && yb === Y1) return true;
     if (p.revisions) return vYears(p).some((y) => y >= ya && y <= yb);
@@ -67,7 +78,7 @@
     v: '<svg class="mi" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5L12 4l8.5 7.5M6 10v10h12V10M10 20v-5.5h4V20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>'
   };
   const drawModes = () => {
-    modesEl.innerHTML = [['c', 'modeC', 'modeCsub', places.filter(inYears).length], ['v', 'modeV', 'modeVsub', villages.filter(inYears).length]].map(([m, k, sub, n]) =>
+    modesEl.innerHTML = [['c', 'modeC', 'modeCsub', places.filter((p) => inYears(p) && inKind(p)).length], ['v', 'modeV', 'modeVsub', villages.filter(inYears).length]].map(([m, k, sub, n]) =>
       `<button type="button" role="tab" data-m="${m}" aria-selected="${mode === m}" title="${esc(t(sub))}">${MODE_ICON[m]}<b>${esc(t(k))}</b><i>${n}</i></button>`).join('');
   };
   modesEl.addEventListener('click', (e) => {
@@ -115,7 +126,7 @@
   }
   const layer = L.layerGroup().addTo(map);
   /* на карту — только места с координатами; без них приход есть в поиске и на своей странице */
-  const onMap = (list) => list.filter((p) => p.lat != null && p.lng != null && inYears(p));
+  const onMap = (list) => list.filter((p) => p.lat != null && p.lng != null && inYears(p) && inKind(p));
   function drawMarkers() {
     layer.clearLayers();
     const z = map.getZoom();
