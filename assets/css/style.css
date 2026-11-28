@@ -37,7 +37,7 @@ img { max-width: 100%; }
 
 /* intro row */
 .intro { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; padding: 18px 0 16px; }
-.intro p { flex: 1 1 380px; margin: 0; font-size: 15px; color: var(--muted); }
+.intro p { flex: 1.5 1 380px; margin: 0; font-size: 15px; color: var(--muted); }
 .intro .search { flex: 1 1 420px; }
 
 /* map block */
@@ -269,7 +269,7 @@ th { font-size: 11px; }
 @media (max-width: 640px) { .sform { grid-template-columns: 1fr; } }
 
 /* документ на странице деревни */
-.ddesc{margin:4px 0 14px;max-width:820px}
+.ddesc{margin:4px 0 14px}
 .ddesc p{margin:0 0 6px;font-size:15px;line-height:1.5}
 .ddesc .dplace{font-size:13.5px;color:var(--muted)}
 .ddesc .dplace a{color:var(--teal)}
@@ -277,4 +277,3 @@ th { font-size: 11px; }
 .vhero + .desc[hidden] + #finds-sec{margin-top:22px}
 
 .intro .cnt{font-weight:700;color:var(--ink)}
-.intro .cnt-line{display:block;font-family:var(--serif);font-size:19px;color:var(--ink);margin-bottom:2px}
