@@ -1,0 +1,76 @@
+{
+ "id": "naulica",
+ "name": {
+  "ru": "Навлица",
+  "be": "Наўліца",
+  "en": "Naŭlica"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": null,
+ "alt": "Навлица Наўліца Naŭlica",
+ "docs": [
+  {
+   "key": "ani-ANI-0210-naulica",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1790",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Навлица"
+    ]
+   },
+   "description": {
+    "ru": "«Загатье инвентарь 1790 г. в Полоцком воеводстве владение иезуитов». НИАБ, ф. 1778, оп. 1, д. 37. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Загатье инвентарь 1790 г. в Полоцком воеводстве владение иезуитов». НИАБ, ф. 1778, оп. 1, д. 37. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Загатье инвентарь 1790 г. в Полоцком воеводстве владение иезуитов». НИАБ, ф. 1778, оп. 1, д. 37. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Навлица 25 дв.",
+    "leaves": "257-264"
+   },
+   "households": 25,
+   "siblings": [
+    "naulica"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0210.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1778, оп. 1, д. 37",
+     "doc": "Загатье инвентарь 1790 г. в Полоцком воеводстве владение иезуитов — публикация Е. К. Анищенко, 12.02.2017",
+     "years": "1790",
+     "leaves": "лл. 257-264",
+     "records": "записей 60",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/navlitsa.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/navlitsa.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/navlitsa.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Лепельский уезд, Витебская губерния",
+  "be": "Лепельский павет, Витебская губерня",
+  "en": "Лепельский uezd, Витебская governorate"
+ }
+}

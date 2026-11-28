@@ -1,0 +1,78 @@
+{
+ "id": "osoka",
+ "name": {
+  "ru": "Осока",
+  "be": "Осока",
+  "en": "Osoka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Осока Osoka",
+ "docs": [
+  {
+   "key": "ani-ANI-0532-osoka",
+   "type": "list",
+   "sheet": "",
+   "kind": "list",
+   "tab": {
+    "ru": "Список",
+    "be": "Спіс",
+    "en": "List"
+   },
+   "title": {
+    "ru": "Список (публикация Е. К. Анищенко)",
+    "be": "Спіс (публікацыя Я. К. Анішчанкі)",
+    "en": "List (published by Y. Anishchenko)"
+   },
+   "year": "1732",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Осока"
+    ]
+   },
+   "description": {
+    "ru": "«Русиновичи 1732 г. поборовый список имения в Минском воеводстве владение не указано». НИАБ, ф. 1769, оп. 1, д. 8. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Русиновичи 1732 г. поборовый список имения в Минском воеводстве владение не указано». НИАБ, ф. 1769, оп. 1, д. 8. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Русиновичи 1732 г. поборовый список имения в Минском воеводстве владение не указано». НИАБ, ф. 1769, оп. 1, д. 8. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Осока 40 дв.",
+    "leaves": "1091-1096"
+   },
+   "households": 40,
+   "siblings": [
+    "leoncevicy",
+    "osoka",
+    "zdany"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0532.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1769, оп. 1, д. 8",
+     "doc": "Русиновичи 1732 г. поборовый список имения в Минском воеводстве владение не указано — публикация Е. К. Анищенко, 07.01.2019",
+     "years": "1732",
+     "leaves": "лл. 1091-1096",
+     "records": "записей 110",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/osoka.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/osoka.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/osoka.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Игуменский павет, Минская губерня",
+  "en": "Игуменский uezd, Минская governorate"
+ }
+}

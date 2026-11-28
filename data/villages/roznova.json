@@ -1,0 +1,133 @@
+{
+ "id": "roznova",
+ "name": {
+  "ru": "Рожнова",
+  "be": "Рожнова",
+  "en": "Rožnova"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": null,
+ "alt": "Рожнова Rožnova",
+ "docs": [
+  {
+   "key": "ani-ANI-0391-roznova",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1759",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Рожнова"
+    ]
+   },
+   "description": {
+    "ru": "«Михальцова инвентарь имения в Невельском тракте Полоцкого воеводства, 1759 г., владение Яна Зброшка.». НИАБ, ф. 1734, оп. 1, д. 48. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Михальцова инвентарь имения в Невельском тракте Полоцкого воеводства, 1759 г., владение Яна Зброшка.». НИАБ, ф. 1734, оп. 1, д. 48. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Михальцова инвентарь имения в Невельском тракте Полоцкого воеводства, 1759 г., владение Яна Зброшка.». НИАБ, ф. 1734, оп. 1, д. 48. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Рожнова 5 дв.",
+    "leaves": "913-914"
+   },
+   "households": 5,
+   "siblings": [
+    "antonova",
+    "koziaki",
+    "roznova"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0391.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1734, оп. 1, д. 48",
+     "doc": "Михальцова инвентарь имения в Невельском тракте Полоцкого воеводства, 1759 г., владение Яна Зброшка. — публикация Е. К. Анищенко, 07.07.2017",
+     "years": "1759",
+     "leaves": "лл. 913-914",
+     "records": "записей 70",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/rozhnovo_1487.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/rozhnovo_1487.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/rozhnovo_1487.html"
+   }
+  },
+  {
+   "key": "ani-ANI-0426-roznova",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1759",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Рожнова"
+    ]
+   },
+   "description": {
+    "ru": "«Овчино инвентарь 1759 г. Полоцкое воеводство владение Иосифа Крупович». НИАБ, ф. 1734, оп. 1, д. 51. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Овчино инвентарь 1759 г. Полоцкое воеводство владение Иосифа Крупович». НИАБ, ф. 1734, оп. 1, д. 51. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Овчино инвентарь 1759 г. Полоцкое воеводство владение Иосифа Крупович». НИАБ, ф. 1734, оп. 1, д. 51. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Рожнова 6 дв.",
+    "leaves": "155-156"
+   },
+   "households": 6,
+   "siblings": [
+    "antonova",
+    "roznova"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0426.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1734, оп. 1, д. 51",
+     "doc": "Овчино инвентарь 1759 г. Полоцкое воеводство владение Иосифа Крупович — публикация Е. К. Анищенко, 21.06.2017",
+     "years": "1759",
+     "leaves": "лл. 155-156",
+     "records": "записей 47",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/rozhnovo_1487.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/rozhnovo_1487.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/rozhnovo_1487.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Невельский уезд, Витебская губерния",
+  "be": "Невельский павет, Витебская губерня",
+  "en": "Невельский uezd, Витебская governorate"
+ }
+}

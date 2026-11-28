@@ -1,0 +1,76 @@
+{
+ "id": "kubielniki",
+ "name": {
+  "ru": "Кубельники",
+  "be": "Кубельнікі",
+  "en": "Kubielniki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Кубельники Кубельнікі Kubielniki",
+ "docs": [
+  {
+   "key": "ani-ANI-0337-kubielniki",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1784",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Кубельники"
+    ]
+   },
+   "description": {
+    "ru": "«Кубельники инвентарь 1784 г. в Гродненском повете владение Казимира Сапоцка». НИАБ, ф. 1755, оп. 1, д. 69. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Кубельники инвентарь 1784 г. в Гродненском повете владение Казимира Сапоцка». НИАБ, ф. 1755, оп. 1, д. 69. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Кубельники инвентарь 1784 г. в Гродненском повете владение Казимира Сапоцка». НИАБ, ф. 1755, оп. 1, д. 69. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Кубельники 22 дв.",
+    "leaves": "626-629"
+   },
+   "households": 22,
+   "siblings": [
+    "kubielniki"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0337.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1755, оп. 1, д. 69",
+     "doc": "Кубельники инвентарь 1784 г. в Гродненском повете владение Казимира Сапоцка — публикация Е. К. Анищенко, 12.06.2016",
+     "years": "1784",
+     "leaves": "лл. 626-629",
+     "records": "записей 22",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/kubielniki.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/kubielniki.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/kubielniki.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Гродненский уезд, Гродненская губерния",
+  "be": "Гродненский павет, Гродненская губерня",
+  "en": "Гродненский uezd, Гродненская governorate"
+ }
+}

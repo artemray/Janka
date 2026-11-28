@@ -1,0 +1,77 @@
+{
+ "id": "novaja",
+ "name": {
+  "ru": "Новая",
+  "be": "Новая",
+  "en": "Novaja"
+ },
+ "kind": {
+  "ru": "хутор",
+  "be": "хутар",
+  "en": "farmstead"
+ },
+ "parish": null,
+ "alt": "Новая Novaja",
+ "docs": [
+  {
+   "key": "ani-ANI-0056-novaja",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1719",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Новая"
+    ]
+   },
+   "description": {
+    "ru": "«Верхень инвентарь 1719 г. в Ошмянском повете владение Людвика Хоминского». НИАБ, ф. 1776, оп. 1, д. 3. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Верхень инвентарь 1719 г. в Ошмянском повете владение Людвика Хоминского». НИАБ, ф. 1776, оп. 1, д. 3. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Верхень инвентарь 1719 г. в Ошмянском повете владение Людвика Хоминского». НИАБ, ф. 1776, оп. 1, д. 3. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Новая 7 волок 14 дв.",
+    "leaves": "622-629"
+   },
+   "households": 14,
+   "siblings": [
+    "novaja",
+    "rakoucy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0056.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1776, оп. 1, д. 3",
+     "doc": "Верхень инвентарь 1719 г. в Ошмянском повете владение Людвика Хоминского — публикация Е. К. Анищенко, 08.04.2019",
+     "years": "1719",
+     "leaves": "лл. 622-629",
+     "records": "записей 57",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/novaja-khutor-4278.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/novaja-khutor-4278.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/novaja-khutor-4278.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Мозырский уезд, Минская губерния",
+  "be": "Мозырский павет, Минская губерня",
+  "en": "Мозырский uezd, Минская governorate"
+ }
+}

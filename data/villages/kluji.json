@@ -1,0 +1,77 @@
+{
+ "id": "kluji",
+ "name": {
+  "ru": "Клюи",
+  "be": "Клюі",
+  "en": "Kluji"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Клюи Клюі Kluji",
+ "docs": [
+  {
+   "key": "ani-ANI-0116-kluji",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1778",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Клюи"
+    ]
+   },
+   "description": {
+    "ru": "«Городище инвентарь 1778 г. в Минском воеводстве владение Феликса Голынского». НИАБ, ф. 1769, оп. 1, д. 9. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Городище инвентарь 1778 г. в Минском воеводстве владение Феликса Голынского». НИАБ, ф. 1769, оп. 1, д. 9. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Городище инвентарь 1778 г. в Минском воеводстве владение Феликса Голынского». НИАБ, ф. 1769, оп. 1, д. 9. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Клюи 7 дв. 43 чел 22 волов 13 лош",
+    "leaves": "968-974"
+   },
+   "households": 7,
+   "siblings": [
+    "kluji",
+    "nieumyvaki"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0116.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1769, оп. 1, д. 9",
+     "doc": "Городище инвентарь 1778 г. в Минском воеводстве владение Феликса Голынского — публикация Е. К. Анищенко, 06.01.2019",
+     "years": "1778",
+     "leaves": "лл. 968-974",
+     "records": "записей 32",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/klyup.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/klyup.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/klyup.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Минский павет, Минская губерня",
+  "en": "Минский uezd, Минская governorate"
+ }
+}

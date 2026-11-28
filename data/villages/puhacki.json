@@ -1,0 +1,76 @@
+{
+ "id": "puhacki",
+ "name": {
+  "ru": "Пугачки",
+  "be": "Пугачкі",
+  "en": "Puhački"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Пугачки Пугачкі Puhački",
+ "docs": [
+  {
+   "key": "ani-ANI-0302-puhacki",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1790",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Пугачки"
+    ]
+   },
+   "description": {
+    "ru": "«Комки инвентарь 1790 г. в Полоцком воеводстве владение Антона Герцык». НИАБ, ф. 1778, д. 37. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Комки инвентарь 1790 г. в Полоцком воеводстве владение Антона Герцык». НИАБ, ф. 1778, д. 37. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Комки инвентарь 1790 г. в Полоцком воеводстве владение Антона Герцык». НИАБ, ф. 1778, д. 37. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Пугачки 18 дв.",
+    "leaves": "159-160"
+   },
+   "households": 18,
+   "siblings": [
+    "puhacki"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0302.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1778, д. 37",
+     "doc": "Комки инвентарь 1790 г. в Полоцком воеводстве владение Антона Герцык — публикация Е. К. Анищенко, 12.02.2017",
+     "years": "1790",
+     "leaves": "лл. 159-160",
+     "records": "записей 16",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/pugachki.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/pugachki.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/pugachki.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Лепельский уезд, Витебская губерния",
+  "be": "Лепельский павет, Витебская губерня",
+  "en": "Лепельский uezd, Витебская governorate"
+ }
+}

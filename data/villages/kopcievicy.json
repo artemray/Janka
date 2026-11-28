@@ -1,0 +1,77 @@
+{
+ "id": "kopcievicy",
+ "name": {
+  "ru": "Коптевичи",
+  "be": "Копцевічы",
+  "en": "Kopcievičy"
+ },
+ "kind": {
+  "ru": "селение",
+  "be": "паселішча",
+  "en": "settlement"
+ },
+ "parish": null,
+ "alt": "Коптевичи Копцевічы Kopcievičy",
+ "docs": [
+  {
+   "key": "ani-ANI-0244-kopcievicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1754",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Коптевичи"
+    ]
+   },
+   "description": {
+    "ru": "«Иванск инвентарь 1754 г. в Полоцком воеводстве владение езуитов». НИАБ, ф. 1769, оп. 1, д. 9. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Иванск инвентарь 1754 г. в Полоцком воеводстве владение езуитов». НИАБ, ф. 1769, оп. 1, д. 9. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Иванск инвентарь 1754 г. в Полоцком воеводстве владение езуитов». НИАБ, ф. 1769, оп. 1, д. 9. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Коптевичи местечко 94дворов",
+    "leaves": "1077-1092"
+   },
+   "households": 94,
+   "siblings": [
+    "fiedzki",
+    "kopcievicy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0244.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1769, оп. 1, д. 9",
+     "doc": "Иванск инвентарь 1754 г. в Полоцком воеводстве владение езуитов — публикация Е. К. Анищенко, 11.01.2019",
+     "years": "1754",
+     "leaves": "лл. 1077-1092",
+     "records": "записей 167",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/koptevichi.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/koptevichi.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/koptevichi.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Лепельский уезд, Витебская губерния",
+  "be": "Лепельский павет, Витебская губерня",
+  "en": "Лепельский uezd, Витебская governorate"
+ }
+}

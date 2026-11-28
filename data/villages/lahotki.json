@@ -1,0 +1,78 @@
+{
+ "id": "lahotki",
+ "name": {
+  "ru": "Лаготки",
+  "be": "Лаготкі",
+  "en": "Łahotki"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": null,
+ "alt": "Лаготки Лаготкі Łahotki",
+ "docs": [
+  {
+   "key": "ani-ANI-0001-lahotki",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1726",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Лаготки"
+    ]
+   },
+   "description": {
+    "ru": "«Сенежицы 1726 г. в Новогрудском воеводстве инвентарь владение Иосиф Прошинский». НИАБ, ф. 1774, оп. 1, д. 6. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Сенежицы 1726 г. в Новогрудском воеводстве инвентарь владение Иосиф Прошинский». НИАБ, ф. 1774, оп. 1, д. 6. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Сенежицы 1726 г. в Новогрудском воеводстве инвентарь владение Иосиф Прошинский». НИАБ, ф. 1774, оп. 1, д. 6. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Лаготки 4 дв.",
+    "leaves": "1628-1629"
+   },
+   "households": 4,
+   "siblings": [
+    "krajevicy",
+    "lahotki",
+    "sapotnica"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0001.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1774, оп. 1, д. 6",
+     "doc": "Сенежицы 1726 г. в Новогрудском воеводстве инвентарь владение Иосиф Прошинский — публикация Е. К. Анищенко, 20.02.2016",
+     "years": "1726",
+     "leaves": "лл. 1628-1629",
+     "records": "записей 53",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/lahodki_1.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/lahodki_1.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/lahodki_1.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Новогрудский уезд, Минская губерния",
+  "be": "Новогрудский павет, Минская губерня",
+  "en": "Новогрудский uezd, Минская governorate"
+ }
+}

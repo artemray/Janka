@@ -1,0 +1,77 @@
+{
+ "id": "leukouscina",
+ "name": {
+  "ru": "Левковщина",
+  "be": "Леўкоўшчіна",
+  "en": "Leŭkoŭščina"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Левковщина Леўкоўшчіна Leŭkoŭščina",
+ "docs": [
+  {
+   "key": "ani-ANI-0208-leukouscina",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1776",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Левковщина"
+    ]
+   },
+   "description": {
+    "ru": "«Завой инвентарь 1776 г. в Минском воеводстве владение Михаила Слизень». НИАБ, ф. 1727, оп. 1, д. 17. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Завой инвентарь 1776 г. в Минском воеводстве владение Михаила Слизень». НИАБ, ф. 1727, оп. 1, д. 17. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Завой инвентарь 1776 г. в Минском воеводстве владение Михаила Слизень». НИАБ, ф. 1727, оп. 1, д. 17. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Левковщина заст. 7 дв.",
+    "leaves": "543-552"
+   },
+   "households": 7,
+   "siblings": [
+    "drozdouscina",
+    "leukouscina"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0208.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1727, оп. 1, д. 17",
+     "doc": "Завой инвентарь 1776 г. в Минском воеводстве владение Михаила Слизень — публикация Е. К. Анищенко, 02.03.2018",
+     "years": "1776",
+     "leaves": "лл. 543-552",
+     "records": "записей 91",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/lewkowszczyzna.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/lewkowszczyzna.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/lewkowszczyzna.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Минский павет, Минская губерня",
+  "en": "Минский uezd, Минская governorate"
+ }
+}

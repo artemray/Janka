@@ -1,0 +1,77 @@
+{
+ "id": "drechca",
+ "name": {
+  "ru": "Дрехча",
+  "be": "Дрэхча",
+  "en": "Drechča"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": null,
+ "alt": "Дрехча Дрэхча Drechča",
+ "docs": [
+  {
+   "key": "ani-ANI-0522-drechca",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1789",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Дрехча"
+    ]
+   },
+   "description": {
+    "ru": "«Рованичи инвентарь 1789 г. в Минском воеводстве владение Игнатия Масальского». НИАБ, ф. 1769, оп. 1, д. 20. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Рованичи инвентарь 1789 г. в Минском воеводстве владение Игнатия Масальского». НИАБ, ф. 1769, оп. 1, д. 20. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Рованичи инвентарь 1789 г. в Минском воеводстве владение Игнатия Масальского». НИАБ, ф. 1769, оп. 1, д. 20. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Дрехча л. 218-222, 31 дв. 136 муж 123 жен 30 волок 58 лош 70 волов 36 коров 36 ульев пчел",
+    "leaves": "206"
+   },
+   "households": 31,
+   "siblings": [
+    "drechca",
+    "voloduta"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0522.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1769, оп. 1, д. 20",
+     "doc": "Рованичи инвентарь 1789 г. в Минском воеводстве владение Игнатия Масальского — публикация Е. К. Анищенко, 15.09.2018",
+     "years": "1789",
+     "leaves": "лл. 206",
+     "records": "записей 114",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/drehcha-imenie-2109.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/drehcha-imenie-2109.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/drehcha-imenie-2109.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Игуменский павет, Минская губерня",
+  "en": "Игуменский uezd, Минская governorate"
+ }
+}

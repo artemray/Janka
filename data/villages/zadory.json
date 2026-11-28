@@ -1,0 +1,76 @@
+{
+ "id": "zadory",
+ "name": {
+  "ru": "Задоры",
+  "be": "Задоры",
+  "en": "Zadory"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": null,
+ "alt": "Задоры Zadory",
+ "docs": [
+  {
+   "key": "ani-ANI-0667-zadory",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1693",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Задоры"
+    ]
+   },
+   "description": {
+    "ru": "«Черсвяты и Судиловичи инвентарь 1693 г. владение базилиан в Полоцком воеводстве». НИАБ, ф. 1734, оп. 1, д. 72. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Черсвяты и Судиловичи инвентарь 1693 г. владение базилиан в Полоцком воеводстве». НИАБ, ф. 1734, оп. 1, д. 72. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Черсвяты и Судиловичи инвентарь 1693 г. владение базилиан в Полоцком воеводстве». НИАБ, ф. 1734, оп. 1, д. 72. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Задоры 9 увол 10 дв",
+    "leaves": "31-38"
+   },
+   "households": 10,
+   "siblings": [
+    "zadory"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0667.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1734, оп. 1, д. 72",
+     "doc": "Черсвяты и Судиловичи инвентарь 1693 г. владение базилиан в Полоцком воеводстве — публикация Е. К. Анищенко, 27.01.2017",
+     "years": "1693",
+     "leaves": "лл. 31-38",
+     "records": "записей 135",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/zadory.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/zadory.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/zadory.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Полоцкий уезд, Витебская губерния",
+  "be": "Полоцкий павет, Витебская губерня",
+  "en": "Полоцкий uezd, Витебская governorate"
+ }
+}

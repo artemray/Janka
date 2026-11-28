@@ -1,0 +1,134 @@
+{
+ "id": "kurovicy",
+ "name": {
+  "ru": "Куровичи",
+  "be": "Куровічы",
+  "en": "Kurovičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Куровичи Куровічы Kurovičy",
+ "docs": [
+  {
+   "key": "ani-ANI-0607-kurovicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1583",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Куровичи"
+    ]
+   },
+   "description": {
+    "ru": "«СУЛЯТИЧИ инвентарь 1583 г. под Новогрудок владение Яна Глебович». НИАБ, ф. 616, оп. 1, д. 27. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«СУЛЯТИЧИ инвентарь 1583 г. под Новогрудок владение Яна Глебович». НИАБ, ф. 616, оп. 1, д. 27. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«СУЛЯТИЧИ инвентарь 1583 г. под Новогрудок владение Яна Глебович». НИАБ, ф. 616, оп. 1, д. 27. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Куровичи село 11 волок",
+    "leaves": "511-515"
+   },
+   "households": null,
+   "siblings": [
+    "kurovicy",
+    "sulacicy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0607.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 616, оп. 1, д. 27",
+     "doc": "СУЛЯТИЧИ инвентарь 1583 г. под Новогрудок владение Яна Глебович — публикация Е. К. Анищенко, 23.07.2019",
+     "years": "1583",
+     "leaves": "лл. 511-515",
+     "records": "записей 72",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/kurewicze.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/kurewicze.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/kurewicze.html"
+   }
+  },
+  {
+   "key": "ani-ANI-0420-kurovicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1781",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Куровичи"
+    ]
+   },
+   "description": {
+    "ru": "«НЕСУТИЧИ инвентарь имения 1781 г. в Новогрудском воеводстве владение Иосифа Вазгирда». НИАБ, ф. 1774, д. 25. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«НЕСУТИЧИ инвентарь имения 1781 г. в Новогрудском воеводстве владение Иосифа Вазгирда». НИАБ, ф. 1774, д. 25. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«НЕСУТИЧИ инвентарь имения 1781 г. в Новогрудском воеводстве владение Иосифа Вазгирда». НИАБ, ф. 1774, д. 25. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Куровичи 17 дв.",
+    "leaves": "198-218"
+   },
+   "households": 17,
+   "siblings": [
+    "kurovicy",
+    "rutka",
+    "sienievicy",
+    "sulacicy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0420.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1774, д. 25",
+     "doc": "НЕСУТИЧИ инвентарь имения 1781 г. в Новогрудском воеводстве владение Иосифа Вазгирда — публикация Е. К. Анищенко, 27.09.2015",
+     "years": "1781",
+     "leaves": "лл. 198-218",
+     "records": "записей 98",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/kurewicze.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/kurewicze.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/kurewicze.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Новогрудский уезд, Минская губерния",
+  "be": "Новогрудский павет, Минская губерня",
+  "en": "Новогрудский uezd, Минская governorate"
+ }
+}

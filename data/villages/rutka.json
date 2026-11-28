@@ -1,0 +1,241 @@
+{
+ "id": "rutka",
+ "name": {
+  "ru": "Рутка",
+  "be": "Рутка",
+  "en": "Rutka"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": null,
+ "alt": "Рутка Rutka",
+ "docs": [
+  {
+   "key": "ani-ANI-0420-rutka",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1781",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Рутка"
+    ]
+   },
+   "description": {
+    "ru": "«НЕСУТИЧИ инвентарь имения 1781 г. в Новогрудском воеводстве владение Иосифа Вазгирда». НИАБ, ф. 1774, д. 25. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«НЕСУТИЧИ инвентарь имения 1781 г. в Новогрудском воеводстве владение Иосифа Вазгирда». НИАБ, ф. 1774, д. 25. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«НЕСУТИЧИ инвентарь имения 1781 г. в Новогрудском воеводстве владение Иосифа Вазгирда». НИАБ, ф. 1774, д. 25. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Рутка 3 дв",
+    "leaves": "198-218"
+   },
+   "households": 3,
+   "siblings": [
+    "kurovicy",
+    "rutka",
+    "sienievicy",
+    "sulacicy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0420.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1774, д. 25",
+     "doc": "НЕСУТИЧИ инвентарь имения 1781 г. в Новогрудском воеводстве владение Иосифа Вазгирда — публикация Е. К. Анищенко, 27.09.2015",
+     "years": "1781",
+     "leaves": "лл. 198-218",
+     "records": "записей 98",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html"
+   }
+  },
+  {
+   "key": "ani-ANI-0066-rutka",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1783",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Рутка"
+    ]
+   },
+   "description": {
+    "ru": "«Инвентарь имения Волковичи 1783 г. в Новогрудском воеводстве владение Ияхима Корсак». НИАБ, ф. 1774, оп. 1, д. 14 (архив у автора не указан; фонд НИАБ). Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Инвентарь имения Волковичи 1783 г. в Новогрудском воеводстве владение Ияхима Корсак». НИАБ, ф. 1774, оп. 1, д. 14 (архив у автора не указан; фонд НИАБ). Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Инвентарь имения Волковичи 1783 г. в Новогрудском воеводстве владение Ияхима Корсак». НИАБ, ф. 1774, оп. 1, д. 14 (архив у автора не указан; фонд НИАБ). The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Дер. Рутка 5 дв.",
+    "leaves": "680-685"
+   },
+   "households": 5,
+   "siblings": [
+    "rutka"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0066.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1774, оп. 1, д. 14 (архив у автора не указан; фонд НИАБ)",
+     "doc": "Инвентарь имения Волковичи 1783 г. в Новогрудском воеводстве владение Ияхима Корсак — публикация Е. К. Анищенко, 16.01.2016",
+     "years": "1783",
+     "leaves": "лл. 680-685",
+     "records": "записей 35",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html"
+   }
+  },
+  {
+   "key": "ani-ANI-0065-rutka",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1785",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Рутка"
+    ]
+   },
+   "description": {
+    "ru": "«Инвентарь имения Волковичи 1785 г. в Новогрудском воеводстве владение Михаила Берновича». НИАБ, ф. 1774, оп. 1, д. 16. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Инвентарь имения Волковичи 1785 г. в Новогрудском воеводстве владение Михаила Берновича». НИАБ, ф. 1774, оп. 1, д. 16. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Инвентарь имения Волковичи 1785 г. в Новогрудском воеводстве владение Михаила Берновича». НИАБ, ф. 1774, оп. 1, д. 16. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Дер. Рутка лл. 602 4 двора",
+    "leaves": "598-603"
+   },
+   "households": 4,
+   "siblings": [
+    "rutka"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0065.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1774, оп. 1, д. 16",
+     "doc": "Инвентарь имения Волковичи 1785 г. в Новогрудском воеводстве владение Михаила Берновича — публикация Е. К. Анищенко, 05.01.2016",
+     "years": "1785",
+     "leaves": "лл. 598-603",
+     "records": "записей 35",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html"
+   }
+  },
+  {
+   "key": "ani-ANI-0534-rutka",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1802",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Рутка"
+    ]
+   },
+   "description": {
+    "ru": "«РУТКА инвентарь 1802 г. в Новогрудском уезде Людвика Плутинского». НИАБ, ф. 616, оп. 1, д. 18. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«РУТКА инвентарь 1802 г. в Новогрудском уезде Людвика Плутинского». НИАБ, ф. 616, оп. 1, д. 18. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«РУТКА инвентарь 1802 г. в Новогрудском уезде Людвика Плутинского». НИАБ, ф. 616, оп. 1, д. 18. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "9 дворов 25 муж 25 женщ 3 лош 14 волов 6 коров 13 овец 10 свиней",
+    "leaves": "161-164"
+   },
+   "households": 9,
+   "siblings": [
+    "rutka"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0534.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 616, оп. 1, д. 18",
+     "doc": "РУТКА инвентарь 1802 г. в Новогрудском уезде Людвика Плутинского — публикация Е. К. Анищенко, 08.07.2019",
+     "years": "1802",
+     "leaves": "лл. 161-164",
+     "records": "записей 9",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Новогрудский уезд, Минская губерния",
+  "be": "Новогрудский павет, Минская губерня",
+  "en": "Новогрудский uezd, Минская governorate"
+ }
+}

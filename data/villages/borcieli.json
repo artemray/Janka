@@ -1,0 +1,77 @@
+{
+ "id": "borcieli",
+ "name": {
+  "ru": "Бортели",
+  "be": "Борцелі",
+  "en": "Borcieli"
+ },
+ "kind": {
+  "ru": "хутор",
+  "be": "хутар",
+  "en": "farmstead"
+ },
+ "parish": null,
+ "alt": "Бортели Борцелі Borcieli",
+ "docs": [
+  {
+   "key": "ani-ANI-0274-borcieli",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1775",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Бортели"
+    ]
+   },
+   "description": {
+    "ru": "«Инвентарь Эйшишского староства 1775 г.». НИАБ, ф. 1722, оп. 1, д. 11. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Инвентарь Эйшишского староства 1775 г.». НИАБ, ф. 1722, оп. 1, д. 11. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Инвентарь Эйшишского староства 1775 г.». НИАБ, ф. 1722, оп. 1, д. 11. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Д. Бортели 4 дв",
+    "leaves": "678 об-679"
+   },
+   "households": 4,
+   "siblings": [
+    "borcieli",
+    "koledancy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0274.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1722, оп. 1, д. 11",
+     "doc": "Инвентарь Эйшишского староства 1775 г. — публикация Е. К. Анищенко, 05.12.2015",
+     "years": "1775",
+     "leaves": "лл. 678 об-679",
+     "records": "записей 50",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/bortele_1.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/bortele_1.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/bortele_1.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Ошмянский уезд, Виленская губерния",
+  "be": "Ошмянский павет, Виленская губерня",
+  "en": "Ошмянский uezd, Виленская governorate"
+ }
+}

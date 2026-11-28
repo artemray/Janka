@@ -1,0 +1,78 @@
+{
+ "id": "podrezy",
+ "name": {
+  "ru": "Подрезы",
+  "be": "Подрэзы",
+  "en": "Podrezy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Подрезы Подрэзы Podrezy",
+ "docs": [
+  {
+   "key": "ani-ANI-0570-podrezy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1780",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Подрезы"
+    ]
+   },
+   "description": {
+    "ru": "«Смольвы инвентарь 1780 г. в Браславском повете владение Михаила Тур». ЛГИА, ф. 46, оп. 1, д. 9. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Смольвы инвентарь 1780 г. в Браславском повете владение Михаила Тур». ЛГИА, ф. 46, оп. 1, д. 9. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Смольвы инвентарь 1780 г. в Браславском повете владение Михаила Тур». ЛГИА, ф. 46, оп. 1, д. 9. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Подрезы 5 дв.",
+    "leaves": "453-473"
+   },
+   "households": 5,
+   "siblings": [
+    "bujvidziski",
+    "cepuki",
+    "podrezy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0570.csv"
+   },
+   "sources": [
+    {
+     "code": "ЛГИА, ф. 46, оп. 1, д. 9",
+     "doc": "Смольвы инвентарь 1780 г. в Браславском повете владение Михаила Тур — публикация Е. К. Анищенко, 01.03.2018",
+     "years": "1780",
+     "leaves": "лл. 453-473",
+     "records": "записей 62",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/podrezy_2.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/podrezy_2.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/podrezy_2.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вилейский павет, Виленская губерня",
+  "en": "Вилейский uezd, Виленская governorate"
+ }
+}

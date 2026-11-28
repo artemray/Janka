@@ -1,0 +1,133 @@
+{
+ "id": "marki",
+ "name": {
+  "ru": "Марки",
+  "be": "Маркі",
+  "en": "Marki"
+ },
+ "kind": {
+  "ru": "колония",
+  "be": "калонія",
+  "en": "colony"
+ },
+ "parish": null,
+ "alt": "Марки Маркі Marki",
+ "docs": [
+  {
+   "key": "ani-ANI-0674-marki",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1775",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Марки"
+    ]
+   },
+   "description": {
+    "ru": "«Шарковщина инвентарь 1775 г. в Ошмянском повете владение Яна Лопатинского». ЛГИА, ф. 11, оп. 1, д. 7. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Шарковщина инвентарь 1775 г. в Ошмянском повете владение Яна Лопатинского». ЛГИА, ф. 11, оп. 1, д. 7. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Шарковщина инвентарь 1775 г. в Ошмянском повете владение Яна Лопатинского». ЛГИА, ф. 11, оп. 1, д. 7. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Марки 7.5 волок",
+    "leaves": "950-952"
+   },
+   "households": null,
+   "siblings": [
+    "audziejcyki",
+    "marki"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0674.csv"
+   },
+   "sources": [
+    {
+     "code": "ЛГИА, ф. 11, оп. 1, д. 7",
+     "doc": "Шарковщина инвентарь 1775 г. в Ошмянском повете владение Яна Лопатинского — публикация Е. К. Анищенко, 18.10.2018",
+     "years": "1775",
+     "leaves": "лл. 950-952",
+     "records": "записей 8",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/marki.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/marki.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/marki.html"
+   }
+  },
+  {
+   "key": "ani-ANI-0651-marki",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1781",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Марки"
+    ]
+   },
+   "description": {
+    "ru": "«Хвастова инвентарь 1781 г. в Ошмянском повете владение Роберта Бростовского». ЛГИА, ф. 46, оп. 1, д. 9. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Хвастова инвентарь 1781 г. в Ошмянском повете владение Роберта Бростовского». ЛГИА, ф. 46, оп. 1, д. 9. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Хвастова инвентарь 1781 г. в Ошмянском повете владение Роберта Бростовского». ЛГИА, ф. 46, оп. 1, д. 9. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Марки 9 дв.",
+    "leaves": "892-896"
+   },
+   "households": 9,
+   "siblings": [
+    "audziejcyki",
+    "bryciki",
+    "marki"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0651.csv"
+   },
+   "sources": [
+    {
+     "code": "ЛГИА, ф. 46, оп. 1, д. 9",
+     "doc": "Хвастова инвентарь 1781 г. в Ошмянском повете владение Роберта Бростовского — публикация Е. К. Анищенко, 25.02.2018",
+     "years": "1781",
+     "leaves": "лл. 892-896",
+     "records": "записей 15",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/marki.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/marki.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/marki.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Дисненский уезд, Виленская губерния",
+  "be": "Дисненский павет, Виленская губерня",
+  "en": "Дисненский uezd, Виленская governorate"
+ }
+}

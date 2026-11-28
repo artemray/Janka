@@ -1,0 +1,77 @@
+{
+ "id": "novikouscina",
+ "name": {
+  "ru": "Новиковщина",
+  "be": "Новікоўшчіна",
+  "en": "Novikoŭščina"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Новиковщина Новікоўшчіна Novikoŭščina",
+ "docs": [
+  {
+   "key": "ani-ANI-0180-novikouscina",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1776",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Новиковщина"
+    ]
+   },
+   "description": {
+    "ru": "«Дяковщина инвентарь 1776 г. Минского воеводства из Ивенецкого графства владение Ежи Сологуб». НИАБ, ф. 1769, оп. 1, д. 9. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Дяковщина инвентарь 1776 г. Минского воеводства из Ивенецкого графства владение Ежи Сологуб». НИАБ, ф. 1769, оп. 1, д. 9. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Дяковщина инвентарь 1776 г. Минского воеводства из Ивенецкого графства владение Ежи Сологуб». НИАБ, ф. 1769, оп. 1, д. 9. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Новиковщина 4.5 волок 5 дв.",
+    "leaves": "291-296"
+   },
+   "households": 5,
+   "siblings": [
+    "cesnoki",
+    "novikouscina"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0180.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1769, оп. 1, д. 9",
+     "doc": "Дяковщина инвентарь 1776 г. Минского воеводства из Ивенецкого графства владение Ежи Сологуб — публикация Е. К. Анищенко, 07.12.2018",
+     "years": "1776",
+     "leaves": "лл. 291-296",
+     "records": "записей 27",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/nowikowszczyzna.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/nowikowszczyzna.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/nowikowszczyzna.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Минский павет, Минская губерня",
+  "en": "Минский uezd, Минская governorate"
+ }
+}

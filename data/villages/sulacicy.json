@@ -1,0 +1,134 @@
+{
+ "id": "sulacicy",
+ "name": {
+  "ru": "Сулятичи",
+  "be": "Суляцічы",
+  "en": "Sulacičy"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": null,
+ "alt": "Сулятичи Суляцічы Sulacičy",
+ "docs": [
+  {
+   "key": "ani-ANI-0607-sulacicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1583",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Сулятичи"
+    ]
+   },
+   "description": {
+    "ru": "«СУЛЯТИЧИ инвентарь 1583 г. под Новогрудок владение Яна Глебович». НИАБ, ф. 616, оп. 1, д. 27. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«СУЛЯТИЧИ инвентарь 1583 г. под Новогрудок владение Яна Глебович». НИАБ, ф. 616, оп. 1, д. 27. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«СУЛЯТИЧИ инвентарь 1583 г. под Новогрудок владение Яна Глебович». НИАБ, ф. 616, оп. 1, д. 27. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Сулятичи село 29 волок",
+    "leaves": "511-515"
+   },
+   "households": null,
+   "siblings": [
+    "kurovicy",
+    "sulacicy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0607.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 616, оп. 1, д. 27",
+     "doc": "СУЛЯТИЧИ инвентарь 1583 г. под Новогрудок владение Яна Глебович — публикация Е. К. Анищенко, 23.07.2019",
+     "years": "1583",
+     "leaves": "лл. 511-515",
+     "records": "записей 72",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/sulatycze.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/sulatycze.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/sulatycze.html"
+   }
+  },
+  {
+   "key": "ani-ANI-0420-sulacicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1781",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Сулятичи"
+    ]
+   },
+   "description": {
+    "ru": "«НЕСУТИЧИ инвентарь имения 1781 г. в Новогрудском воеводстве владение Иосифа Вазгирда». НИАБ, ф. 1774, д. 25. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«НЕСУТИЧИ инвентарь имения 1781 г. в Новогрудском воеводстве владение Иосифа Вазгирда». НИАБ, ф. 1774, д. 25. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«НЕСУТИЧИ инвентарь имения 1781 г. в Новогрудском воеводстве владение Иосифа Вазгирда». НИАБ, ф. 1774, д. 25. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Сулятичи 14 дв",
+    "leaves": "198-218"
+   },
+   "households": 14,
+   "siblings": [
+    "kurovicy",
+    "rutka",
+    "sienievicy",
+    "sulacicy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0420.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1774, д. 25",
+     "doc": "НЕСУТИЧИ инвентарь имения 1781 г. в Новогрудском воеводстве владение Иосифа Вазгирда — публикация Е. К. Анищенко, 27.09.2015",
+     "years": "1781",
+     "leaves": "лл. 198-218",
+     "records": "записей 98",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/sulatycze.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/sulatycze.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/sulatycze.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Новогрудский уезд, Минская губерния",
+  "be": "Новогрудский павет, Минская губерня",
+  "en": "Новогрудский uezd, Минская governorate"
+ }
+}

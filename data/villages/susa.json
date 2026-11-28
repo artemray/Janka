@@ -1,0 +1,76 @@
+{
+ "id": "susa",
+ "name": {
+  "ru": "Суша",
+  "be": "Суша",
+  "en": "Suša"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Суша Suša",
+ "docs": [
+  {
+   "key": "ani-ANI-0586-susa",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1722",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Суша"
+    ]
+   },
+   "description": {
+    "ru": "«Старинки инвентарь 1722 г. в Минском воеводстве владение Франца Гзовского». НИАБ, ф. 1727, оп. 1, д. 11. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Старинки инвентарь 1722 г. в Минском воеводстве владение Франца Гзовского». НИАБ, ф. 1727, оп. 1, д. 11. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Старинки инвентарь 1722 г. в Минском воеводстве владение Франца Гзовского». НИАБ, ф. 1727, оп. 1, д. 11. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Суша 4 дв.",
+    "leaves": "321-321 об"
+   },
+   "households": 4,
+   "siblings": [
+    "susa"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0586.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1727, оп. 1, д. 11",
+     "doc": "Старинки инвентарь 1722 г. в Минском воеводстве владение Франца Гзовского — публикация Е. К. Анищенко, 31.05.2018",
+     "years": "1722",
+     "leaves": "лл. 321-321 об",
+     "records": "записей 7",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/susha_2.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/susha_2.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/susha_2.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Игуменский павет, Минская губерня",
+  "en": "Игуменский uezd, Минская governorate"
+ }
+}

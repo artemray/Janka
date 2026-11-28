@@ -1,0 +1,76 @@
+{
+ "id": "lokary",
+ "name": {
+  "ru": "Локары",
+  "be": "Локары",
+  "en": "Łokary"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Локары Łokary",
+ "docs": [
+  {
+   "key": "ani-ANI-0405-lokary",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1793",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Локары"
+    ]
+   },
+   "description": {
+    "ru": "«Нача Галковщина инвентарь 1793 г. в Полоцком воеводстве, владение Флора Рыпинского». НИАБ, ф. 1778, оп. 1, д. 40. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Нача Галковщина инвентарь 1793 г. в Полоцком воеводстве, владение Флора Рыпинского». НИАБ, ф. 1778, оп. 1, д. 40. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Нача Галковщина инвентарь 1793 г. в Полоцком воеводстве, владение Флора Рыпинского». НИАБ, ф. 1778, оп. 1, д. 40. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Локары 5 дв.",
+    "leaves": "355"
+   },
+   "households": 5,
+   "siblings": [
+    "lokary"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0405.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1778, оп. 1, д. 40",
+     "doc": "Нача Галковщина инвентарь 1793 г. в Полоцком воеводстве, владение Флора Рыпинского — публикация Е. К. Анищенко, 28.01.2017",
+     "years": "1793",
+     "leaves": "лл. 355",
+     "records": "записей 17",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/lokary.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/lokary.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/lokary.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Лепельский уезд, Витебская губерния",
+  "be": "Лепельский павет, Витебская губерня",
+  "en": "Лепельский uezd, Витебская governorate"
+ }
+}

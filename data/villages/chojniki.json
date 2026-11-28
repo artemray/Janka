@@ -1,0 +1,77 @@
+{
+ "id": "chojniki",
+ "name": {
+  "ru": "Хойники",
+  "be": "Хойнікі",
+  "en": "Chojniki"
+ },
+ "kind": {
+  "ru": "местечко",
+  "be": "мястэчка",
+  "en": "small town"
+ },
+ "parish": null,
+ "alt": "Хойники Хойнікі Chojniki",
+ "docs": [
+  {
+   "key": "ani-ANI-0247-chojniki",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1701",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Хойники"
+    ]
+   },
+   "description": {
+    "ru": "«Игумен инвентарь 1701 г. в Минском воеводстве владение виленского епископа Масальского Игнатия». НИАБ, ф. 1727, оп. 1, д. 14. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Игумен инвентарь 1701 г. в Минском воеводстве владение виленского епископа Масальского Игнатия». НИАБ, ф. 1727, оп. 1, д. 14. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Игумен инвентарь 1701 г. в Минском воеводстве владение виленского епископа Масальского Игнатия». НИАБ, ф. 1727, оп. 1, д. 14. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Хойники 37 волок 5 дв.",
+    "leaves": "851-873"
+   },
+   "households": 5,
+   "siblings": [
+    "chojniki",
+    "novaja-niva"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0247.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1727, оп. 1, д. 14",
+     "doc": "Игумен инвентарь 1701 г. в Минском воеводстве владение виленского епископа Масальского Игнатия — публикация Е. К. Анищенко, 17.03.2018",
+     "years": "1701",
+     "leaves": "лл. 851-873",
+     "records": "записей 244",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/khoyniki.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/khoyniki.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/khoyniki.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Речицкий уезд, Минская губерния",
+  "be": "Речицкий павет, Минская губерня",
+  "en": "Речицкий uezd, Минская governorate"
+ }
+}

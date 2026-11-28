@@ -1,0 +1,79 @@
+{
+ "id": "hlinki",
+ "name": {
+  "ru": "Глинки",
+  "be": "Глінкі",
+  "en": "Hlinki"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "gentry hamlet"
+ },
+ "parish": null,
+ "alt": "Глинки Глінкі Hlinki",
+ "docs": [
+  {
+   "key": "ani-ANI-0174-hlinki",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1779",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Глинки"
+    ]
+   },
+   "description": {
+    "ru": "«Дуниловичи инвентарь 1779 г. в Ошмянском повете владение Долмат Исайковский». НИАБ, ф. 1732, оп. 1, д. 10. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Дуниловичи инвентарь 1779 г. в Ошмянском повете владение Долмат Исайковский». НИАБ, ф. 1732, оп. 1, д. 10. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Дуниловичи инвентарь 1779 г. в Ошмянском повете владение Долмат Исайковский». НИАБ, ф. 1732, оп. 1, д. 10. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Глинки 3 волоки 3 дв.",
+    "leaves": "406-417"
+   },
+   "households": 3,
+   "siblings": [
+    "cernoje",
+    "hlinki",
+    "kryvoje",
+    "lapiski"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0174.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1732, оп. 1, д. 10",
+     "doc": "Дуниловичи инвентарь 1779 г. в Ошмянском повете владение Долмат Исайковский — публикация Е. К. Анищенко, 18.04.2019",
+     "years": "1779",
+     "leaves": "лл. 406-417",
+     "records": "записей 302",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/glinki-3.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/glinki-3.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/glinki-3.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Игуменский павет, Минская губерня",
+  "en": "Игуменский uezd, Минская governorate"
+ }
+}

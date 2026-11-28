@@ -1,0 +1,134 @@
+{
+ "id": "jatra",
+ "name": {
+  "ru": "Ятра",
+  "be": "Ятра",
+  "en": "Jatra"
+ },
+ "kind": {
+  "ru": "село",
+  "be": "сяло",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Ятра Jatra",
+ "docs": [
+  {
+   "key": "ani-ANI-0708-jatra",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1769",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Ятра"
+    ]
+   },
+   "description": {
+    "ru": "«Ятры инвентарь 1769 в Новогрудском воеводстве владение Станислав Незабытовский». НИАБ, ф. 1774, д. 4 (архив у автора не указан; фонд НИАБ). Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Ятры инвентарь 1769 в Новогрудском воеводстве владение Станислав Незабытовский». НИАБ, ф. 1774, д. 4 (архив у автора не указан; фонд НИАБ). Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Ятры инвентарь 1769 в Новогрудском воеводстве владение Станислав Незабытовский». НИАБ, ф. 1774, д. 4 (архив у автора не указан; фонд НИАБ). The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Ятра 24 дв",
+    "leaves": "167-172"
+   },
+   "households": 24,
+   "siblings": [
+    "daniejki",
+    "jatra",
+    "koncevicy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0708.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1774, д. 4 (архив у автора не указан; фонд НИАБ)",
+     "doc": "Ятры инвентарь 1769 в Новогрудском воеводстве владение Станислав Незабытовский — публикация Е. К. Анищенко, 25.02.2016",
+     "years": "1769",
+     "leaves": "лл. 167-172",
+     "records": "записей 185",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/jatra_1.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/jatra_1.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/jatra_1.html"
+   }
+  },
+  {
+   "key": "ani-ANI-0707-jatra",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1816",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Ятра"
+    ]
+   },
+   "description": {
+    "ru": "«ЯТРА инвентарь в Новогрудке 1816 г. владение Иосиф Кашиц». НИАБ, ф. 616, оп. 1, д. 120. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«ЯТРА инвентарь в Новогрудке 1816 г. владение Иосиф Кашиц». НИАБ, ф. 616, оп. 1, д. 120. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«ЯТРА инвентарь в Новогрудке 1816 г. владение Иосиф Кашиц». НИАБ, ф. 616, оп. 1, д. 120. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Ятра 26 дв.",
+    "leaves": "81-107"
+   },
+   "households": 26,
+   "siblings": [
+    "daniejki",
+    "jatra",
+    "kolmackouscina"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0707.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 616, оп. 1, д. 120",
+     "doc": "ЯТРА инвентарь в Новогрудке 1816 г. владение Иосиф Кашиц — публикация Е. К. Анищенко, 27.07.2019",
+     "years": "1816",
+     "leaves": "лл. 81-107",
+     "records": "записей 281",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/jatra_1.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/jatra_1.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/jatra_1.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Новогрудский уезд, Минская губерния",
+  "be": "Новогрудский павет, Минская губерня",
+  "en": "Новогрудский uezd, Минская governorate"
+ }
+}

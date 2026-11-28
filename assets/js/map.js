@@ -240,8 +240,9 @@
     const last = done[done.length - 1];
     const pct = Math.round(revShare(v) * 100);
     const parish = places.find((p) => p.id === v.parish);
-    const stats = last ? `<dl class="stats">${[['hh', last.households], ['men', last.m], ['women', last.f]].map(([k, n]) => `<div><dt>${esc(t(k))}</dt><dd>${n == null ? '—' : Number(n).toLocaleString('ru-RU')}</dd></div>`).join('')}</dl>
-      <span class="byrev">${esc((last.kind === 'inv' ? t('byInv') : t('byRev')).replace('%', last.year))}</span>` : '';
+    const lstStat = last && last.m == null && last.f == null;
+    const stats = last ? `<dl class="stats">${(lstStat ? [['hh', last.households], ['recsW', last.n]] : [['hh', last.households], ['men', last.m], ['women', last.f]]).map(([k, n]) => `<div><dt>${esc(t(k))}</dt><dd>${n == null ? '—' : Number(n).toLocaleString('ru-RU')}</dd></div>`).join('')}</dl>
+      <span class="byrev">${esc((last.kind === 'inv' ? t('byInv') : last.kind === 'list' ? t('byList') : t('byRev')).replace('%', last.year))}</span>` : '';
     card.innerHTML = `
       <div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="15" height="15"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(pick(v.name))}</h2><span class="church">${esc(pick(v.kind))}${parish ? ` · ${esc(t('parishWord'))}: <a href="#" data-goto="${esc(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</span></div>
       <span class="status"><span class="dot" style="background:conic-gradient(var(--teal) 0 ${pct}%, #CFC4AC 0)"></span>${esc(t('revOf').replace('%', done.length).replace('#', revs.length))}</span>

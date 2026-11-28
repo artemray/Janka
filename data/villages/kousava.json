@@ -13,6 +13,60 @@
  "alt": "Ковшово Коўшава Koŭšava Kowszowo Ковшово",
  "docs": [
   {
+   "key": "ani-ANI-0288-kousava",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1590",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Ковшово"
+    ]
+   },
+   "description": {
+    "ru": "«Касин инвентарь 1590 г. в Минском воеводстве владение Эльжбеты Завиша». НИАБ, ф. 1727, оп. 1, д. 14. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Касин инвентарь 1590 г. в Минском воеводстве владение Эльжбеты Завиша». НИАБ, ф. 1727, оп. 1, д. 14. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Касин инвентарь 1590 г. в Минском воеводстве владение Эльжбеты Завиша». НИАБ, ф. 1727, оп. 1, д. 14. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Ковшово 8 дв.",
+    "leaves": "79-80"
+   },
+   "households": 8,
+   "siblings": [
+    "kousava"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0288.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1727, оп. 1, д. 14",
+     "doc": "Касин инвентарь 1590 г. в Минском воеводстве владение Эльжбеты Завиша — публикация Е. К. Анищенко, 25.02.2018",
+     "years": "1590",
+     "leaves": "лл. 79-80",
+     "records": "записей 10",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/kovshovo-imenie-3599.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/kovshovo-imenie-3599.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/kovshovo-imenie-3599.html"
+   }
+  },
+  {
    "key": "koj-inv-1792",
    "type": "inventory",
    "sheet": "1dmQqUNE52uDZQSY-OmKSzJ9yoyz6Po1QOMXpBQu-9Qk",

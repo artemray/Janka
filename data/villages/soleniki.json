@@ -1,0 +1,77 @@
+{
+ "id": "soleniki",
+ "name": {
+  "ru": "Соленики",
+  "be": "Соленікі",
+  "en": "Soleniki"
+ },
+ "kind": {
+  "ru": "усадьба",
+  "be": "сядзіба",
+  "en": "manor"
+ },
+ "parish": null,
+ "alt": "Соленики Соленікі Soleniki Л",
+ "docs": [
+  {
+   "key": "ani-ANI-0055-soleniki",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1757",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Л"
+    ]
+   },
+   "description": {
+    "ru": "«Вердомичи инвентарь 1757 в Гродненском повете владение Яна Млоцкого». НИАБ, ф. 1755, оп. 1, д. 61. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Вердомичи инвентарь 1757 в Гродненском повете владение Яна Млоцкого». НИАБ, ф. 1755, оп. 1, д. 61. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Вердомичи инвентарь 1757 в Гродненском повете владение Яна Млоцкого». НИАБ, ф. 1755, оп. 1, д. 61. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Л. 687) Соленики дер. 4 дв",
+    "leaves": "680-689"
+   },
+   "households": 4,
+   "siblings": [
+    "horoski",
+    "soleniki"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0055.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1755, оп. 1, д. 61",
+     "doc": "Вердомичи инвентарь 1757 в Гродненском повете владение Яна Млоцкого — публикация Е. К. Анищенко, 04.07.2016",
+     "years": "1757",
+     "leaves": "лл. 680-689",
+     "records": "записей 35",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/soleniki_1.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/soleniki_1.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/soleniki_1.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Слонимский уезд, Гродненская губерния",
+  "be": "Слонимский павет, Гродненская губерня",
+  "en": "Слонимский uezd, Гродненская governorate"
+ }
+}

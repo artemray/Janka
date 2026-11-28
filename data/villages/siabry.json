@@ -1,0 +1,78 @@
+{
+ "id": "siabry",
+ "name": {
+  "ru": "Сябры",
+  "be": "Сябры",
+  "en": "Siabry"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "gentry hamlet"
+ },
+ "parish": null,
+ "alt": "Сябры Siabry",
+ "docs": [
+  {
+   "key": "ani-ANI-0663-siabry",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1632",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Сябры"
+    ]
+   },
+   "description": {
+    "ru": "«Чашники инвентарь 1632 г.». НИАБ, ф. 1727, оп. 1, д. 13. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Чашники инвентарь 1632 г.». НИАБ, ф. 1727, оп. 1, д. 13. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Чашники инвентарь 1632 г.». НИАБ, ф. 1727, оп. 1, д. 13. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Сябры 6 волок 6 дв.",
+    "leaves": ""
+   },
+   "households": 6,
+   "siblings": [
+    "lucik",
+    "rohanovicy",
+    "siabry"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0663.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1727, оп. 1, д. 13",
+     "doc": "Чашники инвентарь 1632 г. — публикация Е. К. Анищенко, 08.12.2018",
+     "years": "1632",
+     "leaves": "",
+     "records": "записей 448",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/syabry.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/syabry.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/syabry.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Сенненский уезд, Могилёвская губерния",
+  "be": "Сенненский павет, Могилёвская губерня",
+  "en": "Сенненский uezd, Могилёвская governorate"
+ }
+}

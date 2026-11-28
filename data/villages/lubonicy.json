@@ -1,0 +1,130 @@
+{
+ "id": "lubonicy",
+ "name": {
+  "ru": "Любоничи",
+  "be": "Любонічы",
+  "en": "Luboničy"
+ },
+ "kind": {
+  "ru": "село",
+  "be": "сяло",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Любоничи Любонічы Luboničy",
+ "docs": [
+  {
+   "key": "ani-ANI-0262-lubonicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1746",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Любоничи"
+    ]
+   },
+   "description": {
+    "ru": "«Инвентарь имения Сервеч в Новогрудском воеводстве, владение Игнатия Быковского.1746 год». НИАБ, ф. 1730, оп. 1, д. 23. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Инвентарь имения Сервеч в Новогрудском воеводстве, владение Игнатия Быковского.1746 год». НИАБ, ф. 1730, оп. 1, д. 23. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Инвентарь имения Сервеч в Новогрудском воеводстве, владение Игнатия Быковского.1746 год». НИАБ, ф. 1730, оп. 1, д. 23. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Дер. Любоничи",
+    "leaves": "579-584"
+   },
+   "households": null,
+   "siblings": [
+    "lubonicy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0262.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1730, оп. 1, д. 23",
+     "doc": "Инвентарь имения Сервеч в Новогрудском воеводстве, владение Игнатия Быковского.1746 год — публикация Е. К. Анищенко, 08.06.2015",
+     "years": "1746",
+     "leaves": "лл. 579-584",
+     "records": "записей 23",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/lyubonichi.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/lyubonichi.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/lyubonichi.html"
+   }
+  },
+  {
+   "key": "ani-ANI-0077-lubonicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1750",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Любоничи"
+    ]
+   },
+   "description": {
+    "ru": "«Воронцевичи инвентарь имение 1750 в Оршанском повете владение Иосиф Пац». НИАБ, ф. 1722, оп. 1, д. 106. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Воронцевичи инвентарь имение 1750 в Оршанском повете владение Иосиф Пац». НИАБ, ф. 1722, оп. 1, д. 106. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Воронцевичи инвентарь имение 1750 в Оршанском повете владение Иосиф Пац». НИАБ, ф. 1722, оп. 1, д. 106. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Любоничи 16 дв.",
+    "leaves": "174-180"
+   },
+   "households": 16,
+   "siblings": [
+    "lubonicy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0077.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1722, оп. 1, д. 106",
+     "doc": "Воронцевичи инвентарь имение 1750 в Оршанском повете владение Иосиф Пац — публикация Е. К. Анищенко, 15.08.2016",
+     "years": "1750",
+     "leaves": "лл. 174-180",
+     "records": "записей 36",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/lyubonichi.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/lyubonichi.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/lyubonichi.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бобруйский павет, Минская губерня",
+  "en": "Бобруйский uezd, Минская governorate"
+ }
+}

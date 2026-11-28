@@ -1,0 +1,76 @@
+{
+ "id": "hlinnaja",
+ "name": {
+  "ru": "Глинная",
+  "be": "Глінная",
+  "en": "Hlinnaja"
+ },
+ "kind": {
+  "ru": "село",
+  "be": "сяло",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Глинная Глінная Hlinnaja",
+ "docs": [
+  {
+   "key": "ani-ANI-0381-hlinnaja",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1772",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Глинная"
+    ]
+   },
+   "description": {
+    "ru": "«Межова инвентарь 1772 г. в Полоцком воеводстве владение Михаила Козакевича». НИАБ, ф. 1734, оп. 1, д. 63. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Межова инвентарь 1772 г. в Полоцком воеводстве владение Михаила Козакевича». НИАБ, ф. 1734, оп. 1, д. 63. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Межова инвентарь 1772 г. в Полоцком воеводстве владение Михаила Козакевича». НИАБ, ф. 1734, оп. 1, д. 63. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Глинная 2 дв.",
+    "leaves": "43-44"
+   },
+   "households": 2,
+   "siblings": [
+    "hlinnaja"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0381.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1734, оп. 1, д. 63",
+     "doc": "Межова инвентарь 1772 г. в Полоцком воеводстве владение Михаила Козакевича — публикация Е. К. Анищенко, 09.05.2017",
+     "years": "1772",
+     "leaves": "лл. 43-44",
+     "records": "записей 4",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/glinna_2.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/glinna_2.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/glinna_2.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Пинский уезд, Минская губерния",
+  "be": "Пинский павет, Минская губерня",
+  "en": "Пинский uezd, Минская governorate"
+ }
+}

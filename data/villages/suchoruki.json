@@ -1,0 +1,77 @@
+{
+ "id": "suchoruki",
+ "name": {
+  "ru": "Сухоруки",
+  "be": "Сухорукі",
+  "en": "Suchoruki"
+ },
+ "kind": {
+  "ru": "сельцо",
+  "be": "сяльцо",
+  "en": "small village"
+ },
+ "parish": null,
+ "alt": "Сухоруки Сухорукі Suchoruki",
+ "docs": [
+  {
+   "key": "ani-ANI-0627-suchoruki",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1758",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Сухоруки"
+    ]
+   },
+   "description": {
+    "ru": "«Тродевичи инвентарь 1758г. в Полоцком воеводстве, владение Антона Абрамовича». НИАБ, ф. 1734, д. 46. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Тродевичи инвентарь 1758г. в Полоцком воеводстве, владение Антона Абрамовича». НИАБ, ф. 1734, д. 46. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Тродевичи инвентарь 1758г. в Полоцком воеводстве, владение Антона Абрамовича». НИАБ, ф. 1734, д. 46. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Сухоруки 5 дв.",
+    "leaves": "918-919"
+   },
+   "households": 5,
+   "siblings": [
+    "savina",
+    "suchoruki"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0627.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1734, д. 46",
+     "doc": "Тродевичи инвентарь 1758г. в Полоцком воеводстве, владение Антона Абрамовича — публикация Е. К. Анищенко, 05.07.2017",
+     "years": "1758",
+     "leaves": "лл. 918-919",
+     "records": "записей 33",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/suhoruki-1.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/suhoruki-1.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/suhoruki-1.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Себежский уезд, Витебская губерния",
+  "be": "Себежский павет, Витебская губерня",
+  "en": "Себежский uezd, Витебская governorate"
+ }
+}

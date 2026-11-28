@@ -1,0 +1,76 @@
+{
+ "id": "jabloniec",
+ "name": {
+  "ru": "Яблонец",
+  "be": "Яблонец",
+  "en": "Jabłoniec"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": null,
+ "alt": "Яблонец Jabłoniec",
+ "docs": [
+  {
+   "key": "ani-ANI-0694-jabloniec",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1731",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Яблонец"
+    ]
+   },
+   "description": {
+    "ru": "«Яблонец инвентарь 1731 г. Полоцкое воеводство Себежский тракт владение Яна Медунецкого». НИАБ, ф. 1778, оп. 1, д. 23. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Яблонец инвентарь 1731 г. Полоцкое воеводство Себежский тракт владение Яна Медунецкого». НИАБ, ф. 1778, оп. 1, д. 23. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Яблонец инвентарь 1731 г. Полоцкое воеводство Себежский тракт владение Яна Медунецкого». НИАБ, ф. 1778, оп. 1, д. 23. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Яблонец 1 сл. 5 дв",
+    "leaves": "281-284"
+   },
+   "households": 5,
+   "siblings": [
+    "jabloniec"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0694.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1778, оп. 1, д. 23",
+     "doc": "Яблонец инвентарь 1731 г. Полоцкое воеводство Себежский тракт владение Яна Медунецкого — публикация Е. К. Анищенко, 18.03.2017",
+     "years": "1731",
+     "leaves": "лл. 281-284",
+     "records": "записей 25",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/yablonets-1.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/yablonets-1.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/yablonets-1.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Себежский уезд, Витебская губерния",
+  "be": "Себежский павет, Витебская губерня",
+  "en": "Себежский uezd, Витебская governorate"
+ }
+}

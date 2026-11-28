@@ -1,0 +1,76 @@
+{
+ "id": "cmieli",
+ "name": {
+  "ru": "Чмели",
+  "be": "Чмелі",
+  "en": "Čmieli"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Чмели Чмелі Čmieli",
+ "docs": [
+  {
+   "key": "ani-ANI-0240-cmieli",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1781",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Чмели"
+    ]
+   },
+   "description": {
+    "ru": "«Зембин инвентарь 1781 г. в Минском воеводстве владение Ияхима Хрептович». НИАБ, ф. 1769, оп. 1, д. 13. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Зембин инвентарь 1781 г. в Минском воеводстве владение Ияхима Хрептович». НИАБ, ф. 1769, оп. 1, д. 13. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Зембин инвентарь 1781 г. в Минском воеводстве владение Ияхима Хрептович». НИАБ, ф. 1769, оп. 1, д. 13. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Чмели 14 дв.",
+    "leaves": "750-759"
+   },
+   "households": 14,
+   "siblings": [
+    "cmieli"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0240.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1769, оп. 1, д. 13",
+     "doc": "Зембин инвентарь 1781 г. в Минском воеводстве владение Ияхима Хрептович — публикация Е. К. Анищенко, 03.12.2018",
+     "years": "1781",
+     "leaves": "лл. 750-759",
+     "records": "записей 101",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/chmeli.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/chmeli.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/chmeli.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Борисовский уезд, Минская губерния",
+  "be": "Борисовский павет, Минская губерня",
+  "en": "Борисовский uezd, Минская governorate"
+ }
+}

@@ -4024,6 +4024,21 @@
   "parish": null,
   "revisions": [
    {
+    "key": "ani-ANI-0288-kousava",
+    "year": 1590,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1590",
+     "be": "інв. 1590",
+     "en": "inv. 1590"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 8,
+    "m": null,
+    "f": null
+   },
+   {
     "key": "koj-inv-1792",
     "year": 1792,
     "kind": "inv",
@@ -4055,7 +4070,7 @@
    }
   ],
   "page": true,
-  "alt": "Ковшово Коўшава Koŭšava Kowszowo Ковшово",
+  "alt": "Ковшово Коўшава Koŭšava Kowszowo Ковшово Ковшово Ковшово Ковшово Ковшово",
   "owner": {
    "year": 1721,
    "ru": "Радзивиллы",
@@ -8153,5 +8168,10346 @@
    "be": "Радзівілы",
    "en": "the Radziwiłł family"
   }
+ },
+ {
+  "id": "sapotnica",
+  "name": {
+   "ru": "Сапотница",
+   "be": "Сапотніца",
+   "en": "Sapotnica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.53328,
+  "lng": 26.00412,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0001-sapotnica",
+    "year": 1726,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1726",
+     "be": "інв. 1726",
+     "en": "inv. 1726"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 10,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0399-sapotnica",
+    "year": 1783,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1783",
+     "be": "інв. 1783",
+     "en": "inv. 1783"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Сапотница Сапотніца Sapotnica",
+  "src": "ani"
+ },
+ {
+  "id": "krajevicy",
+  "name": {
+   "ru": "Краевичи",
+   "be": "Краевічы",
+   "en": "Krajevičy"
+  },
+  "kind": {
+   "ru": "урочище",
+   "be": "урочышча",
+   "en": "tract"
+  },
+  "lat": 53.56039,
+  "lng": 25.90703,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0001-krajevicy",
+    "year": 1726,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1726",
+     "be": "інв. 1726",
+     "en": "inv. 1726"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Краевичи Краевічы Krajevičy",
+  "src": "ani"
+ },
+ {
+  "id": "lahotki",
+  "name": {
+   "ru": "Лаготки",
+   "be": "Лаготкі",
+   "en": "Łahotki"
+  },
+  "kind": {
+   "ru": "урочище",
+   "be": "урочышча",
+   "en": "tract"
+  },
+  "lat": 53.55221,
+  "lng": 25.88275,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0001-lahotki",
+    "year": 1726,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1726",
+     "be": "інв. 1726",
+     "en": "inv. 1726"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Лаготки Лаготкі Łahotki",
+  "src": "ani"
+ },
+ {
+  "id": "vojtoucy",
+  "name": {
+   "ru": "Войтовцы",
+   "be": "Войтоўцы",
+   "en": "Vojtoŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.38979,
+  "lng": 22.94128,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0014-vojtoucy",
+    "year": 1718,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1718",
+     "be": "інв. 1718",
+     "en": "inv. 1718"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 19,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Войтовцы Войтоўцы Vojtoŭcy",
+  "src": "ani"
+ },
+ {
+  "id": "samovolcy",
+  "name": {
+   "ru": "Самовольцы",
+   "be": "Самовольцы",
+   "en": "Samovolcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.57611,
+  "lng": 27.16333,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0017-samovolcy",
+    "year": 1798,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1798",
+     "be": "інв. 1798",
+     "en": "inv. 1798"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 14,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Самовольцы Samovolcy",
+  "src": "ani"
+ },
+ {
+  "id": "zabielje",
+  "name": {
+   "ru": "Забелье",
+   "be": "Забелье",
+   "en": "Zabielje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.18333,
+  "lng": 27.65806,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0020-zabielje",
+    "year": 1652,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1652",
+     "be": "інв. 1652",
+     "en": "inv. 1652"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 14,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Забелье Zabielje",
+  "src": "ani"
+ },
+ {
+  "id": "bierkouscina",
+  "name": {
+   "ru": "Берковщина",
+   "be": "Беркоўшчіна",
+   "en": "Bierkoŭščina"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 54.67291,
+  "lng": 27.21621,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0022-bierkouscina",
+    "year": 1718,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1718",
+     "be": "інв. 1718",
+     "en": "inv. 1718"
+    },
+    "state": "indexed",
+    "n": 25,
+    "households": 24,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Берковщина Беркоўшчіна Bierkoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "turcyny",
+  "name": {
+   "ru": "Турчины",
+   "be": "Турчыны",
+   "en": "Turčyny"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.04043,
+  "lng": 27.43905,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0022-turcyny",
+    "year": 1718,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1718",
+     "be": "інв. 1718",
+     "en": "inv. 1718"
+    },
+    "state": "indexed",
+    "n": 11,
+    "households": 10,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0105-turcyny",
+    "year": 1773,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1773",
+     "be": "інв. 1773",
+     "en": "inv. 1773"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 6,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0151-turcyny",
+    "year": 1780,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1780",
+     "be": "інв. 1780",
+     "en": "inv. 1780"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0152-turcyny",
+    "year": 1780,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1780",
+     "be": "інв. 1780",
+     "en": "inv. 1780"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Турчины Турчыны Turčyny",
+  "src": "ani"
+ },
+ {
+  "id": "daski",
+  "name": {
+   "ru": "Дашки",
+   "be": "Дашкі",
+   "en": "Daški"
+  },
+  "kind": {
+   "ru": "хутор",
+   "be": "хутар",
+   "en": "farmstead"
+  },
+  "lat": 53.40543,
+  "lng": 26.04813,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0043-daski",
+    "year": 1789,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1789",
+     "be": "інв. 1789",
+     "en": "inv. 1789"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 6,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0023-daski",
+    "year": 1790,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1790",
+     "be": "інв. 1790",
+     "en": "inv. 1790"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 633,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дашки Дашкі Daški",
+  "src": "ani"
+ },
+ {
+  "id": "koniuski",
+  "name": {
+   "ru": "Конюшки",
+   "be": "Конюшкі",
+   "en": "Koniuški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.69154,
+  "lng": 23.49137,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0027-koniuski",
+    "year": 1747,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1747",
+     "be": "інв. 1747",
+     "en": "inv. 1747"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Конюшки Конюшкі Koniuški",
+  "src": "ani"
+ },
+ {
+  "id": "zercenicy",
+  "name": {
+   "ru": "Жерченичи",
+   "be": "Жэрчэнічы",
+   "en": "Žerčeničy"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 55.22028,
+  "lng": 28.37389,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0028-zercenicy",
+    "year": 1627,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1627",
+     "be": "інв. 1627",
+     "en": "inv. 1627"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0685-zercenicy",
+    "year": 1761,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1761",
+     "be": "інв. 1761",
+     "en": "inv. 1761"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 9,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Жерченичи Жэрчэнічы Žerčeničy",
+  "src": "ani"
+ },
+ {
+  "id": "brolniki",
+  "name": {
+   "ru": "Брольники",
+   "be": "Брольнікі",
+   "en": "Brolniki"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 53.60535,
+  "lng": 25.9784,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0032-brolniki",
+    "year": 1793,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1793",
+     "be": "інв. 1793",
+     "en": "inv. 1793"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 31,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Брольники Брольнікі Brolniki",
+  "src": "ani"
+ },
+ {
+  "id": "polonna",
+  "name": {
+   "ru": "Полонна",
+   "be": "Полонна",
+   "en": "Połonna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.53051,
+  "lng": 24.5419,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0032-polonna",
+    "year": 1793,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1793",
+     "be": "інв. 1793",
+     "en": "inv. 1793"
+    },
+    "state": "indexed",
+    "n": 17,
+    "households": 28,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Полонна Połonna",
+  "src": "ani"
+ },
+ {
+  "id": "kuzmouscina",
+  "name": {
+   "ru": "Кузьмовщина",
+   "be": "Кузьмоўшчіна",
+   "en": "Kuźmoŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.53642,
+  "lng": 27.19647,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0036-kuzmouscina",
+    "year": 1789,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1789",
+     "be": "інв. 1789",
+     "en": "inv. 1789"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Кузьмовщина Кузьмоўшчіна Kuźmoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "podhajcy",
+  "name": {
+   "ru": "Подгайцы",
+   "be": "Подгайцы",
+   "en": "Podhajcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.5198,
+  "lng": 27.20797,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0036-podhajcy",
+    "year": 1789,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1789",
+     "be": "інв. 1789",
+     "en": "inv. 1789"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 10,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Подгайцы Podhajcy",
+  "src": "ani"
+ },
+ {
+  "id": "ruksy",
+  "name": {
+   "ru": "Рукши",
+   "be": "Рукшы",
+   "en": "Rukšy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.52194,
+  "lng": 27.17444,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0036-ruksy",
+    "year": 1789,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1789",
+     "be": "інв. 1789",
+     "en": "inv. 1789"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 9,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Рукши Рукшы Rukšy",
+  "src": "ani"
+ },
+ {
+  "id": "zubki",
+  "name": {
+   "ru": "Зубки",
+   "be": "Зубкі",
+   "en": "Zubki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.28918,
+  "lng": 27.71713,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0093-zubki",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1776",
+     "be": "інв. 1776",
+     "en": "inv. 1776"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 6,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0036-zubki",
+    "year": 1789,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1789",
+     "be": "інв. 1789",
+     "en": "inv. 1789"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 13,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Зубки Зубкі Zubki Зубки и Урбаны",
+  "src": "ani"
+ },
+ {
+  "id": "budzki",
+  "name": {
+   "ru": "Будьки",
+   "be": "Будзькі",
+   "en": "Budźki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.02538,
+  "lng": 26.98801,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0043-budzki",
+    "year": 1789,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1789",
+     "be": "інв. 1789",
+     "en": "inv. 1789"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Будьки Будзькі Budźki",
+  "src": "ani"
+ },
+ {
+  "id": "horoski",
+  "name": {
+   "ru": "Горошки",
+   "be": "Горошкі",
+   "en": "Horoški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.553,
+  "lng": 24.30596,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0055-horoski",
+    "year": 1757,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1757",
+     "be": "інв. 1757",
+     "en": "inv. 1757"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 8,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Горошки Горошкі Horoški Л",
+  "src": "ani"
+ },
+ {
+  "id": "soleniki",
+  "name": {
+   "ru": "Соленики",
+   "be": "Соленікі",
+   "en": "Soleniki"
+  },
+  "kind": {
+   "ru": "усадьба",
+   "be": "сядзіба",
+   "en": "manor"
+  },
+  "lat": 53.03679,
+  "lng": 25.16813,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0055-soleniki",
+    "year": 1757,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1757",
+     "be": "інв. 1757",
+     "en": "inv. 1757"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Соленики Соленікі Soleniki Л",
+  "src": "ani"
+ },
+ {
+  "id": "novaja",
+  "name": {
+   "ru": "Новая",
+   "be": "Новая",
+   "en": "Novaja"
+  },
+  "kind": {
+   "ru": "хутор",
+   "be": "хутар",
+   "en": "farmstead"
+  },
+  "lat": 52.30799,
+  "lng": 27.7669,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0056-novaja",
+    "year": 1719,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1719",
+     "be": "інв. 1719",
+     "en": "inv. 1719"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 14,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Новая Novaja",
+  "src": "ani"
+ },
+ {
+  "id": "rakoucy",
+  "name": {
+   "ru": "Раковцы",
+   "be": "Ракоўцы",
+   "en": "Rakoŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.40115,
+  "lng": 28.5436,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0056-rakoucy",
+    "year": 1719,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1719",
+     "be": "інв. 1719",
+     "en": "inv. 1719"
+    },
+    "state": "indexed",
+    "n": 17,
+    "households": 22,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Раковцы Ракоўцы Rakoŭcy",
+  "src": "ani"
+ },
+ {
+  "id": "scuki",
+  "name": {
+   "ru": "Щуки",
+   "be": "Шчукі",
+   "en": "Ščuki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.93498,
+  "lng": 29.42898,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0057-scuki",
+    "year": 1794,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1794",
+     "be": "інв. 1794",
+     "en": "inv. 1794"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Щуки Шчукі Ščuki",
+  "src": "ani"
+ },
+ {
+  "id": "sviejhini",
+  "name": {
+   "ru": "Свейгини",
+   "be": "Свейгіні",
+   "en": "Sviejhini"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.74623,
+  "lng": 26.47319,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0061-sviejhini",
+    "year": 1722,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1722",
+     "be": "інв. 1722",
+     "en": "inv. 1722"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Свейгини Свейгіні Sviejhini",
+  "src": "ani"
+ },
+ {
+  "id": "holodnicy",
+  "name": {
+   "ru": "Голодничи",
+   "be": "Голоднічы",
+   "en": "Hołodničy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.73978,
+  "lng": 26.54572,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0061-holodnicy",
+    "year": 1722,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1722",
+     "be": "інв. 1722",
+     "en": "inv. 1722"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 10,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Голодничи Голоднічы Hołodničy",
+  "src": "ani"
+ },
+ {
+  "id": "rutka",
+  "name": {
+   "ru": "Рутка",
+   "be": "Рутка",
+   "en": "Rutka"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.57738,
+  "lng": 25.91673,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0420-rutka",
+    "year": 1781,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1781",
+     "be": "інв. 1781",
+     "en": "inv. 1781"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0066-rutka",
+    "year": 1783,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1783",
+     "be": "інв. 1783",
+     "en": "inv. 1783"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0065-rutka",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0534-rutka",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Рутка Rutka",
+  "src": "ani"
+ },
+ {
+  "id": "chimorody",
+  "name": {
+   "ru": "Химороды",
+   "be": "Хімороды",
+   "en": "Chimorody"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.90937,
+  "lng": 27.01236,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0069-chimorody",
+    "year": 1750,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1750",
+     "be": "інв. 1750",
+     "en": "inv. 1750"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Химороды Хімороды Chimorody",
+  "src": "ani"
+ },
+ {
+  "id": "skorobohatouscina",
+  "name": {
+   "ru": "Скоробогатовщина",
+   "be": "Скоробогатоўшчіна",
+   "en": "Skorobohatoŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.84593,
+  "lng": 27.00638,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0069-skorobohatouscina",
+    "year": 1750,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1750",
+     "be": "інв. 1750",
+     "en": "inv. 1750"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Скоробогатовщина Скоробогатоўшчіна Skorobohatoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "hryboucy",
+  "name": {
+   "ru": "Грибовцы",
+   "be": "Грыбоўцы",
+   "en": "Hryboŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.11505,
+  "lng": 23.72274,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0073-hryboucy",
+    "year": 1775,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1775",
+     "be": "інв. 1775",
+     "en": "inv. 1775"
+    },
+    "state": "indexed",
+    "n": 11,
+    "households": 15,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Грибовцы Грыбоўцы Hryboŭcy",
+  "src": "ani"
+ },
+ {
+  "id": "svislocany",
+  "name": {
+   "ru": "Свислочаны",
+   "be": "Свіслочаны",
+   "en": "Svisłočany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.08294,
+  "lng": 23.86857,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0300-svislocany",
+    "year": 1728,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1728",
+     "be": "інв. 1728",
+     "en": "inv. 1728"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 25,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0073-svislocany",
+    "year": 1775,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1775",
+     "be": "інв. 1775",
+     "en": "inv. 1775"
+    },
+    "state": "indexed",
+    "n": 14,
+    "households": 29,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Свислочаны Свіслочаны Svisłočany",
+  "src": "ani"
+ },
+ {
+  "id": "lubonicy",
+  "name": {
+   "ru": "Любоничи",
+   "be": "Любонічы",
+   "en": "Luboničy"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 53.27222,
+  "lng": 29.2414,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0262-lubonicy",
+    "year": 1746,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1746",
+     "be": "інв. 1746",
+     "en": "inv. 1746"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0077-lubonicy",
+    "year": 1750,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1750",
+     "be": "інв. 1750",
+     "en": "inv. 1750"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 16,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Любоничи Любонічы Luboničy",
+  "src": "ani"
+ },
+ {
+  "id": "hajno",
+  "name": {
+   "ru": "Гайно",
+   "be": "Гайно",
+   "en": "Hajno"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.24499,
+  "lng": 27.70962,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0083-hajno",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 36,
+    "households": 79,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Гайно Hajno",
+  "src": "ani"
+ },
+ {
+  "id": "michanovicy",
+  "name": {
+   "ru": "Михановичи",
+   "be": "Міхановічы",
+   "en": "Michanovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.75422,
+  "lng": 27.73213,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0086-michanovicy",
+    "year": 1642,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1642",
+     "be": "інв. 1642",
+     "en": "inv. 1642"
+    },
+    "state": "indexed",
+    "n": 21,
+    "households": 22,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0085-michanovicy",
+    "year": 1752,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1752",
+     "be": "інв. 1752",
+     "en": "inv. 1752"
+    },
+    "state": "indexed",
+    "n": 21,
+    "households": 22,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Михановичи Міхановічы Michanovičy",
+  "src": "ani"
+ },
+ {
+  "id": "kaminscina",
+  "name": {
+   "ru": "Каминщина",
+   "be": "Каміншчіна",
+   "en": "Kaminščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.20385,
+  "lng": 27.77146,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0087-kaminscina",
+    "year": 1769,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1769",
+     "be": "інв. 1769",
+     "en": "inv. 1769"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Каминщина Каміншчіна Kaminščina",
+  "src": "ani"
+ },
+ {
+  "id": "kuski",
+  "name": {
+   "ru": "Куски",
+   "be": "Кускі",
+   "en": "Kuski"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 54.2787,
+  "lng": 28.13961,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0088-kuski",
+    "year": 1774,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1774",
+     "be": "інв. 1774",
+     "en": "inv. 1774"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Куски Кускі Kuski",
+  "src": "ani"
+ },
+ {
+  "id": "bukovicy",
+  "name": {
+   "ru": "Буковичи",
+   "be": "Буковічы",
+   "en": "Bukovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.42192,
+  "lng": 27.1314,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0088-bukovicy",
+    "year": 1774,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1774",
+     "be": "інв. 1774",
+     "en": "inv. 1774"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Буковичи Буковічы Bukovičy",
+  "src": "ani"
+ },
+ {
+  "id": "stolica",
+  "name": {
+   "ru": "Столица",
+   "be": "Століца",
+   "en": "Stolica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.43884,
+  "lng": 27.79147,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0092-stolica",
+    "year": 1783,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1783",
+     "be": "інв. 1783",
+     "en": "inv. 1783"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 20,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Столица Століца Stolica",
+  "src": "ani"
+ },
+ {
+  "id": "proski",
+  "name": {
+   "ru": "Прошки",
+   "be": "Прошкі",
+   "en": "Proški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.32201,
+  "lng": 27.31693,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0093-proski",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1776",
+     "be": "інв. 1776",
+     "en": "inv. 1776"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 8,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Прошки Прошкі Proški",
+  "src": "ani"
+ },
+ {
+  "id": "kusnierouka",
+  "name": {
+   "ru": "Кушнеровка",
+   "be": "Кушнероўка",
+   "en": "Kušnieroŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.79001,
+  "lng": 29.08459,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0095-kusnierouka",
+    "year": 1723,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1723",
+     "be": "інв. 1723",
+     "en": "inv. 1723"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 12,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Кушнеровка Кушнероўка Kušnieroŭka",
+  "src": "ani"
+ },
+ {
+  "id": "nizyn",
+  "name": {
+   "ru": "Нижин",
+   "be": "Ніжын",
+   "en": "Nižyn"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.63749,
+  "lng": 28.16646,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0100-nizyn",
+    "year": 1585,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1585",
+     "be": "інв. 1585",
+     "en": "inv. 1585"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 20,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Нижин Ніжын Nižyn",
+  "src": "ani"
+ },
+ {
+  "id": "trasnoje",
+  "name": {
+   "ru": "Трасное",
+   "be": "Трасное",
+   "en": "Trasnoje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.49947,
+  "lng": 28.10239,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0104-trasnoje",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Трасное Trasnoje",
+  "src": "ani"
+ },
+ {
+  "id": "kazany",
+  "name": {
+   "ru": "Казаны",
+   "be": "Казаны",
+   "en": "Kazany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.6075,
+  "lng": 26.95778,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0105-kazany",
+    "year": 1773,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1773",
+     "be": "інв. 1773",
+     "en": "inv. 1773"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Казаны Kazany",
+  "src": "ani"
+ },
+ {
+  "id": "smolniki",
+  "name": {
+   "ru": "Смольники",
+   "be": "Смольнікі",
+   "en": "Smolniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.39106,
+  "lng": 24.03978,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0105-smolniki",
+    "year": 1773,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1773",
+     "be": "інв. 1773",
+     "en": "inv. 1773"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Смольники Смольнікі Smolniki",
+  "src": "ani"
+ },
+ {
+  "id": "kukli",
+  "name": {
+   "ru": "Кукли",
+   "be": "Куклі",
+   "en": "Kukli"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.90793,
+  "lng": 24.87661,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0105-kukli",
+    "year": 1773,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1773",
+     "be": "інв. 1773",
+     "en": "inv. 1773"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 13,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Кукли Куклі Kukli",
+  "src": "ani"
+ },
+ {
+  "id": "horiany-ziemianskije",
+  "name": {
+   "ru": "Горяны Земянские",
+   "be": "Горяны Земянскіе",
+   "en": "Horiany Ziemianskije"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.4548,
+  "lng": 30.68642,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0106-horiany-ziemianskije",
+    "year": 1926,
+    "kind": "list",
+    "label": {
+     "ru": "список 1926",
+     "be": "спіс 1926",
+     "en": "list 1926"
+    },
+    "state": "indexed",
+    "n": 88,
+    "households": 89,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Горяны Земянские Горяны Земянскіе Horiany Ziemianskije",
+  "src": "ani"
+ },
+ {
+  "id": "zapotasnia",
+  "name": {
+   "ru": "Запоташня",
+   "be": "Запоташня",
+   "en": "Zapotašnia"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 55.31966,
+  "lng": 28.0112,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0109-zapotasnia",
+    "year": 1783,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1783",
+     "be": "інв. 1783",
+     "en": "inv. 1783"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Запоташня Zapotašnia",
+  "src": "ani"
+ },
+ {
+  "id": "kluji",
+  "name": {
+   "ru": "Клюи",
+   "be": "Клюі",
+   "en": "Kluji"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.85354,
+  "lng": 27.31098,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0116-kluji",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Клюи Клюі Kluji",
+  "src": "ani"
+ },
+ {
+  "id": "nieumyvaki",
+  "name": {
+   "ru": "Неумываки",
+   "be": "Неумывакі",
+   "en": "Nieumyvaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.82072,
+  "lng": 27.27974,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0116-nieumyvaki",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Неумываки Неумывакі Nieumyvaki",
+  "src": "ani"
+ },
+ {
+  "id": "miejluny",
+  "name": {
+   "ru": "Мейлуны",
+   "be": "Мейлуны",
+   "en": "Miejłuny"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.025,
+  "lng": 25.43614,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0125-miejluny",
+    "year": 1759,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1759",
+     "be": "інв. 1759",
+     "en": "inv. 1759"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Мейлуны Miejłuny",
+  "src": "ani"
+ },
+ {
+  "id": "fiedziuki",
+  "name": {
+   "ru": "Федюки",
+   "be": "Федзюкі",
+   "en": "Fiedziuki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.06621,
+  "lng": 26.16935,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0130-fiedziuki",
+    "year": 1782,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1782",
+     "be": "інв. 1782",
+     "en": "inv. 1782"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 12,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Федюки Федзюкі Fiedziuki",
+  "src": "ani"
+ },
+ {
+  "id": "rudaki",
+  "name": {
+   "ru": "Рудаки",
+   "be": "Рудакі",
+   "en": "Rudaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.92365,
+  "lng": 27.09392,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0134-rudaki",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 10,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Рудаки Рудакі Rudaki",
+  "src": "ani"
+ },
+ {
+  "id": "brylevicy",
+  "name": {
+   "ru": "Брилевичи",
+   "be": "Брылевічы",
+   "en": "Brylevičy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.85234,
+  "lng": 27.48801,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0136-brylevicy",
+    "year": 1766,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1766",
+     "be": "інв. 1766",
+     "en": "inv. 1766"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Брилевичи Брылевічы Brylevičy",
+  "src": "ani"
+ },
+ {
+  "id": "kozielscina",
+  "name": {
+   "ru": "Козельщина",
+   "be": "Козельшчіна",
+   "en": "Kozielščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.12919,
+  "lng": 26.5901,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0141-kozielscina",
+    "year": 1766,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1766",
+     "be": "інв. 1766",
+     "en": "inv. 1766"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Козельщина Козельшчіна Kozielščina Козельщина хутор",
+  "src": "ani"
+ },
+ {
+  "id": "sturouscina",
+  "name": {
+   "ru": "Штуровщина",
+   "be": "Штуроўшчіна",
+   "en": "Šturoŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.062213,
+  "lng": 27.507991,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0151-sturouscina",
+    "year": 1780,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1780",
+     "be": "інв. 1780",
+     "en": "inv. 1780"
+    },
+    "state": "indexed",
+    "n": 19,
+    "households": 18,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Штуровщина Штуроўшчіна Šturoŭščina Штуровщина Орселевщина",
+  "src": "ani"
+ },
+ {
+  "id": "povarki",
+  "name": {
+   "ru": "Поварки",
+   "be": "Поваркі",
+   "en": "Povarki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.91831,
+  "lng": 27.68186,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0155-povarki",
+    "year": 1756,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1756",
+     "be": "інв. 1756",
+     "en": "inv. 1756"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0154-povarki",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Поварки Поваркі Povarki",
+  "src": "ani"
+ },
+ {
+  "id": "dombrouka",
+  "name": {
+   "ru": "Домбровка",
+   "be": "Домброўка",
+   "en": "Dombroŭka"
+  },
+  "kind": {
+   "ru": "урочище",
+   "be": "урочышча",
+   "en": "tract"
+  },
+  "lat": 52.93811,
+  "lng": 27.51397,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0158-dombrouka",
+    "year": 1717,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1717",
+     "be": "інв. 1717",
+     "en": "inv. 1717"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Домбровка Домброўка Dombroŭka",
+  "src": "ani"
+ },
+ {
+  "id": "lysaja",
+  "name": {
+   "ru": "Лысая",
+   "be": "Лысая",
+   "en": "Łysaja"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.48877,
+  "lng": 29.24139,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0159-lysaja",
+    "year": 1769,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1769",
+     "be": "інв. 1769",
+     "en": "inv. 1769"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Лысая Łysaja",
+  "src": "ani"
+ },
+ {
+  "id": "sokolovicy",
+  "name": {
+   "ru": "Соколовичи",
+   "be": "Соколовічы",
+   "en": "Sokołovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.2566,
+  "lng": 25.92401,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0163-sokolovicy",
+    "year": 1655,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1655",
+     "be": "інв. 1655",
+     "en": "inv. 1655"
+    },
+    "state": "indexed",
+    "n": 27,
+    "households": 30,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0188-sokolovicy",
+    "year": 1808,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1808",
+     "be": "інв. 1808",
+     "en": "inv. 1808"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": 30,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Соколовичи Соколовічы Sokołovičy",
+  "src": "ani"
+ },
+ {
+  "id": "vierdy",
+  "name": {
+   "ru": "Верды",
+   "be": "Верды",
+   "en": "Vierdy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.73528,
+  "lng": 27.37333,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0166-vierdy",
+    "year": 1781,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1781",
+     "be": "інв. 1781",
+     "en": "inv. 1781"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Верды Vierdy",
+  "src": "ani"
+ },
+ {
+  "id": "ceronka",
+  "name": {
+   "ru": "Черонка",
+   "be": "Чэронка",
+   "en": "Čeronka"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 55.48502,
+  "lng": 28.01537,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0167-ceronka",
+    "year": 1724,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1724",
+     "be": "інв. 1724",
+     "en": "inv. 1724"
+    },
+    "state": "indexed",
+    "n": 71,
+    "households": 88,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Черонка Чэронка Čeronka",
+  "src": "ani"
+ },
+ {
+  "id": "puhacy",
+  "name": {
+   "ru": "Пугачи",
+   "be": "Пугачы",
+   "en": "Puhačy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.09193,
+  "lng": 27.00043,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0169-puhacy",
+    "year": 1789,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1789",
+     "be": "інв. 1789",
+     "en": "inv. 1789"
+    },
+    "state": "indexed",
+    "n": 31,
+    "households": 25,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Пугачи Пугачы Puhačy",
+  "src": "ani"
+ },
+ {
+  "id": "turkouscina",
+  "name": {
+   "ru": "Турковщина",
+   "be": "Туркоўшчіна",
+   "en": "Turkoŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.06361,
+  "lng": 27.16318,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0169-turkouscina",
+    "year": 1789,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1789",
+     "be": "інв. 1789",
+     "en": "inv. 1789"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": 13,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Турковщина Туркоўшчіна Turkoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "cernoje",
+  "name": {
+   "ru": "Черное",
+   "be": "Чэрное",
+   "en": "Černoje"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.60997,
+  "lng": 27.20665,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0174-cernoje",
+    "year": 1779,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    },
+    "state": "indexed",
+    "n": 49,
+    "households": 46,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Черное Чэрное Černoje",
+  "src": "ani"
+ },
+ {
+  "id": "kryvoje",
+  "name": {
+   "ru": "Кривое",
+   "be": "Крывое",
+   "en": "Kryvoje"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 55.12401,
+  "lng": 27.38652,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0174-kryvoje",
+    "year": 1779,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    },
+    "state": "indexed",
+    "n": 36,
+    "households": 36,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Кривое Крывое Kryvoje",
+  "src": "ani"
+ },
+ {
+  "id": "hlinki",
+  "name": {
+   "ru": "Глинки",
+   "be": "Глінкі",
+   "en": "Hlinki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.34476,
+  "lng": 27.25725,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0174-hlinki",
+    "year": 1779,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Глинки Глінкі Hlinki",
+  "src": "ani"
+ },
+ {
+  "id": "lapiski",
+  "name": {
+   "ru": "Лапишки",
+   "be": "Лапішкі",
+   "en": "Łapiški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.11778,
+  "lng": 27.42528,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0174-lapiski",
+    "year": 1779,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 14,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Лапишки Лапішкі Łapiški",
+  "src": "ani"
+ },
+ {
+  "id": "novikouscina",
+  "name": {
+   "ru": "Новиковщина",
+   "be": "Новікоўшчіна",
+   "en": "Novikoŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.92251,
+  "lng": 26.83313,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0180-novikouscina",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1776",
+     "be": "інв. 1776",
+     "en": "inv. 1776"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Новиковщина Новікоўшчіна Novikoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "cesnoki",
+  "name": {
+   "ru": "Чесноки",
+   "be": "Чэснокі",
+   "en": "Česnoki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.93054,
+  "lng": 26.84083,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0180-cesnoki",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1776",
+     "be": "інв. 1776",
+     "en": "inv. 1776"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Чесноки Чэснокі Česnoki",
+  "src": "ani"
+ },
+ {
+  "id": "taboly",
+  "name": {
+   "ru": "Таболы",
+   "be": "Таболы",
+   "en": "Taboły"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.3811,
+  "lng": 27.594,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0183-taboly",
+    "year": 1668,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1668",
+     "be": "інв. 1668",
+     "en": "inv. 1668"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 12,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Таболы Taboły",
+  "src": "ani"
+ },
+ {
+  "id": "mitkouscina",
+  "name": {
+   "ru": "Митковщина",
+   "be": "Міткоўшчіна",
+   "en": "Mitkoŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.47993,
+  "lng": 27.30753,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0183-mitkouscina",
+    "year": 1668,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1668",
+     "be": "інв. 1668",
+     "en": "inv. 1668"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Митковщина Міткоўшчіна Mitkoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "lokno",
+  "name": {
+   "ru": "Локно",
+   "be": "Локно",
+   "en": "Łokno"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.71238,
+  "lng": 24.24056,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0183-lokno",
+    "year": 1668,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1668",
+     "be": "інв. 1668",
+     "en": "inv. 1668"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 11,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Локно Łokno",
+  "src": "ani"
+ },
+ {
+  "id": "suchoulany",
+  "name": {
+   "ru": "Суховляны",
+   "be": "Сухоўляны",
+   "en": "Suchoŭlany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.56928,
+  "lng": 24.27114,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0183-suchoulany",
+    "year": 1668,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1668",
+     "be": "інв. 1668",
+     "en": "inv. 1668"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Суховляны Сухоўляны Suchoŭlany",
+  "src": "ani"
+ },
+ {
+  "id": "boudziloucy",
+  "name": {
+   "ru": "Бовдиловцы",
+   "be": "Боўдзілоўцы",
+   "en": "Boŭdziłoŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.32418,
+  "lng": 25.9094,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0188-boudziloucy",
+    "year": 1808,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1808",
+     "be": "інв. 1808",
+     "en": "inv. 1808"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 20,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Бовдиловцы Боўдзілоўцы Boŭdziłoŭcy",
+  "src": "ani"
+ },
+ {
+  "id": "krutoucy",
+  "name": {
+   "ru": "Крутовцы",
+   "be": "Крутоўцы",
+   "en": "Krutoŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.29659,
+  "lng": 25.86157,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0188-krutoucy",
+    "year": 1808,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1808",
+     "be": "інв. 1808",
+     "en": "inv. 1808"
+    },
+    "state": "indexed",
+    "n": 19,
+    "households": 31,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Крутовцы Крутоўцы Krutoŭcy",
+  "src": "ani"
+ },
+ {
+  "id": "krepacy",
+  "name": {
+   "ru": "Крепачи",
+   "be": "Крэпачы",
+   "en": "Krepačy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.28639,
+  "lng": 25.95725,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0188-krepacy",
+    "year": 1808,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1808",
+     "be": "інв. 1808",
+     "en": "inv. 1808"
+    },
+    "state": "indexed",
+    "n": 11,
+    "households": 17,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Крепачи Крэпачы Krepačy",
+  "src": "ani"
+ },
+ {
+  "id": "mordzicy",
+  "name": {
+   "ru": "Мордичи",
+   "be": "Мордзічы",
+   "en": "Mordzičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.25587,
+  "lng": 25.85284,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0188-mordzicy",
+    "year": 1808,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1808",
+     "be": "інв. 1808",
+     "en": "inv. 1808"
+    },
+    "state": "indexed",
+    "n": 14,
+    "households": 25,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Мордичи Мордзічы Mordzičy",
+  "src": "ani"
+ },
+ {
+  "id": "durnievicy",
+  "name": {
+   "ru": "Дурневичи",
+   "be": "Дурневічы",
+   "en": "Durnievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.23105,
+  "lng": 25.88325,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0188-durnievicy",
+    "year": 1808,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1808",
+     "be": "інв. 1808",
+     "en": "inv. 1808"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 16,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дурневичи Дурневічы Durnievičy",
+  "src": "ani"
+ },
+ {
+  "id": "aleksandrouscina",
+  "name": {
+   "ru": "Александровщина",
+   "be": "Александроўшчіна",
+   "en": "Aleksandroŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.08542,
+  "lng": 24.83913,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0189-aleksandrouscina",
+    "year": 1767,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1767",
+     "be": "інв. 1767",
+     "en": "inv. 1767"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Александровщина Александроўшчіна Aleksandroŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "sieremovicy",
+  "name": {
+   "ru": "Серемовичи",
+   "be": "Серэмовічы",
+   "en": "Sieremovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.35826,
+  "lng": 26.26808,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0192-sieremovicy",
+    "year": 1594,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1594",
+     "be": "інв. 1594",
+     "en": "inv. 1594"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0270-sieremovicy",
+    "year": 1756,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1756",
+     "be": "інв. 1756",
+     "en": "inv. 1756"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 37,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Серемовичи Серэмовічы Sieremovičy Серемовичи ?",
+  "src": "ani"
+ },
+ {
+  "id": "moncaki",
+  "name": {
+   "ru": "Мончаки",
+   "be": "Мончакі",
+   "en": "Mončaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.11107,
+  "lng": 27.78631,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0198-moncaki",
+    "year": 1782,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1782",
+     "be": "інв. 1782",
+     "en": "inv. 1782"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Мончаки Мончакі Mončaki",
+  "src": "ani"
+ },
+ {
+  "id": "oskiery",
+  "name": {
+   "ru": "Оскеры",
+   "be": "Оскеры",
+   "en": "Oskiery"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.96631,
+  "lng": 29.39465,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0204-oskiery",
+    "year": 1782,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1782",
+     "be": "інв. 1782",
+     "en": "inv. 1782"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 13,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Оскеры Oskiery",
+  "src": "ani"
+ },
+ {
+  "id": "zavidzicy",
+  "name": {
+   "ru": "Завидичи",
+   "be": "Завідзічы",
+   "en": "Zavidzičy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 54.94085,
+  "lng": 28.70474,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0206-zavidzicy",
+    "year": 1706,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1706",
+     "be": "інв. 1706",
+     "en": "inv. 1706"
+    },
+    "state": "indexed",
+    "n": 17,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Завидичи Завідзічы Zavidzičy",
+  "src": "ani"
+ },
+ {
+  "id": "leukouscina",
+  "name": {
+   "ru": "Левковщина",
+   "be": "Леўкоўшчіна",
+   "en": "Leŭkoŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.73271,
+  "lng": 26.70069,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0208-leukouscina",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1776",
+     "be": "інв. 1776",
+     "en": "inv. 1776"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Левковщина Леўкоўшчіна Leŭkoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "drozdouscina",
+  "name": {
+   "ru": "Дроздовщина",
+   "be": "Дроздоўшчіна",
+   "en": "Drozdoŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.78689,
+  "lng": 26.756,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0208-drozdouscina",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1776",
+     "be": "інв. 1776",
+     "en": "inv. 1776"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": 16,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дроздовщина Дроздоўшчіна Drozdoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "naulica",
+  "name": {
+   "ru": "Навлица",
+   "be": "Наўліца",
+   "en": "Naŭlica"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 55.33589,
+  "lng": 28.51407,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0210-naulica",
+    "year": 1790,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1790",
+     "be": "інв. 1790",
+     "en": "inv. 1790"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 25,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Навлица Наўліца Naŭlica",
+  "src": "ani"
+ },
+ {
+  "id": "zahlinniki",
+  "name": {
+   "ru": "Заглинники",
+   "be": "Загліннікі",
+   "en": "Zahlinniki"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 55.21349,
+  "lng": 28.35867,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0211-zahlinniki",
+    "year": 1644,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1644",
+     "be": "інв. 1644",
+     "en": "inv. 1644"
+    },
+    "state": "indexed",
+    "n": 22,
+    "households": 26,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0612-zahlinniki",
+    "year": 1763,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1763",
+     "be": "інв. 1763",
+     "en": "inv. 1763"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 13,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0613-zahlinniki",
+    "year": 1772,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1772",
+     "be": "інв. 1772",
+     "en": "inv. 1772"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Заглинники Загліннікі Zahlinniki",
+  "src": "ani"
+ },
+ {
+  "id": "duboucy",
+  "name": {
+   "ru": "Дубовцы",
+   "be": "Дубоўцы",
+   "en": "Duboŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.04175,
+  "lng": 26.77215,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0218-duboucy",
+    "year": 1777,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1777",
+     "be": "інв. 1777",
+     "en": "inv. 1777"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 8,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дубовцы Дубоўцы Duboŭcy",
+  "src": "ani"
+ },
+ {
+  "id": "podhrodzje",
+  "name": {
+   "ru": "Подгродье",
+   "be": "Подгродзье",
+   "en": "Podhrodźje"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 54.04755,
+  "lng": 26.78819,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0218-podhrodzje",
+    "year": 1777,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1777",
+     "be": "інв. 1777",
+     "en": "inv. 1777"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Подгродье Подгродзье Podhrodźje",
+  "src": "ani"
+ },
+ {
+  "id": "morozova",
+  "name": {
+   "ru": "Морозова",
+   "be": "Морозова",
+   "en": "Morozova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 56.05441,
+  "lng": 29.30424,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0480-morozova",
+    "year": 1680,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1680",
+     "be": "інв. 1680",
+     "en": "inv. 1680"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 3,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0223-morozova",
+    "year": 1747,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1747",
+     "be": "інв. 1747",
+     "en": "inv. 1747"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Морозова Morozova",
+  "src": "ani"
+ },
+ {
+  "id": "luzycy",
+  "name": {
+   "ru": "Лужицы",
+   "be": "Лужыцы",
+   "en": "Łužycy"
+  },
+  "kind": {
+   "ru": "урочище",
+   "be": "урочышча",
+   "en": "tract"
+  },
+  "lat": 53.624,
+  "lng": 28.22059,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0225-luzycy",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1776",
+     "be": "інв. 1776",
+     "en": "inv. 1776"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 9,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Лужицы Лужыцы Łužycy",
+  "src": "ani"
+ },
+ {
+  "id": "zaskorki",
+  "name": {
+   "ru": "Заскорки",
+   "be": "Заскоркі",
+   "en": "Zaskorki"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 55.38511,
+  "lng": 28.6473,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0233-zaskorki",
+    "year": 1741,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1741",
+     "be": "інв. 1741",
+     "en": "inv. 1741"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Заскорки Заскоркі Zaskorki",
+  "src": "ani"
+ },
+ {
+  "id": "lazoviki",
+  "name": {
+   "ru": "Лазовики",
+   "be": "Лазовікі",
+   "en": "Łazoviki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.14209,
+  "lng": 27.37788,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0239-lazoviki",
+    "year": 1766,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1766",
+     "be": "інв. 1766",
+     "en": "inv. 1766"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Лазовики Лазовікі Łazoviki",
+  "src": "ani"
+ },
+ {
+  "id": "cmieli",
+  "name": {
+   "ru": "Чмели",
+   "be": "Чмелі",
+   "en": "Čmieli"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.37286,
+  "lng": 28.21246,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0240-cmieli",
+    "year": 1781,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1781",
+     "be": "інв. 1781",
+     "en": "inv. 1781"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 14,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Чмели Чмелі Čmieli",
+  "src": "ani"
+ },
+ {
+  "id": "voroski",
+  "name": {
+   "ru": "Ворошки",
+   "be": "Ворошкі",
+   "en": "Voroški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.04917,
+  "lng": 29.00694,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0241-voroski",
+    "year": 1782,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1782",
+     "be": "інв. 1782",
+     "en": "inv. 1782"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Ворошки Ворошкі Voroški",
+  "src": "ani"
+ },
+ {
+  "id": "ikonki",
+  "name": {
+   "ru": "Иконки",
+   "be": "Іконкі",
+   "en": "Ikonki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.89117,
+  "lng": 28.97395,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0243-ikonki",
+    "year": 1691,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1691",
+     "be": "інв. 1691",
+     "en": "inv. 1691"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 17,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Иконки Іконкі Ikonki",
+  "src": "ani"
+ },
+ {
+  "id": "taraski",
+  "name": {
+   "ru": "Тараски",
+   "be": "Тараскі",
+   "en": "Taraski"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.86638,
+  "lng": 28.98537,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0243-taraski",
+    "year": 1691,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1691",
+     "be": "інв. 1691",
+     "en": "inv. 1691"
+    },
+    "state": "indexed",
+    "n": 20,
+    "households": 24,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Тараски Тараскі Taraski",
+  "src": "ani"
+ },
+ {
+  "id": "kopcievicy",
+  "name": {
+   "ru": "Коптевичи",
+   "be": "Копцевічы",
+   "en": "Kopcievičy"
+  },
+  "kind": {
+   "ru": "селение",
+   "be": "паселішча",
+   "en": "settlement"
+  },
+  "lat": 54.88145,
+  "lng": 29.16209,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0244-kopcievicy",
+    "year": 1754,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1754",
+     "be": "інв. 1754",
+     "en": "inv. 1754"
+    },
+    "state": "indexed",
+    "n": 82,
+    "households": 94,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Коптевичи Копцевічы Kopcievičy",
+  "src": "ani"
+ },
+ {
+  "id": "fiedzki",
+  "name": {
+   "ru": "Федьки",
+   "be": "Федзькі",
+   "en": "Fiedźki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.92803,
+  "lng": 29.09738,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0480-fiedzki",
+    "year": 1680,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1680",
+     "be": "інв. 1680",
+     "en": "inv. 1680"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0244-fiedzki",
+    "year": 1754,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1754",
+     "be": "інв. 1754",
+     "en": "inv. 1754"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Федьки Федзькі Fiedźki",
+  "src": "ani"
+ },
+ {
+  "id": "ivieniec",
+  "name": {
+   "ru": "Ивенец",
+   "be": "Івенец",
+   "en": "Ivieniec"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 53.88488,
+  "lng": 26.73404,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0246-ivieniec",
+    "year": 1690,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1690",
+     "be": "інв. 1690",
+     "en": "inv. 1690"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0489-ivieniec",
+    "year": 1765,
+    "kind": "list",
+    "label": {
+     "ru": "список 1765",
+     "be": "спіс 1765",
+     "en": "list 1765"
+    },
+    "state": "indexed",
+    "n": 24,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Ивенец Івенец Ivieniec Парафия Ивенецкая",
+  "src": "ani"
+ },
+ {
+  "id": "chojniki",
+  "name": {
+   "ru": "Хойники",
+   "be": "Хойнікі",
+   "en": "Chojniki"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 51.88666,
+  "lng": 29.96679,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0247-chojniki",
+    "year": 1701,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1701",
+     "be": "інв. 1701",
+     "en": "inv. 1701"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Хойники Хойнікі Chojniki",
+  "src": "ani"
+ },
+ {
+  "id": "novaja-niva",
+  "name": {
+   "ru": "Новая Нива",
+   "be": "Новая Ніва",
+   "en": "Novaja Niva"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.73653,
+  "lng": 28.66776,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0247-novaja-niva",
+    "year": 1701,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1701",
+     "be": "інв. 1701",
+     "en": "inv. 1701"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Новая Нива Новая Ніва Novaja Niva",
+  "src": "ani"
+ },
+ {
+  "id": "kusliki",
+  "name": {
+   "ru": "Кушлики",
+   "be": "Кушлікі",
+   "en": "Kušliki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.556,
+  "lng": 28.40323,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0253-kusliki",
+    "year": 1618,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1618",
+     "be": "інв. 1618",
+     "en": "inv. 1618"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 4,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0349-kusliki",
+    "year": 1732,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1732",
+     "be": "інв. 1732",
+     "en": "inv. 1732"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Кушлики Кушлікі Kušliki",
+  "src": "ani"
+ },
+ {
+  "id": "babinovicy",
+  "name": {
+   "ru": "Бабиновичи",
+   "be": "Бабіновічы",
+   "en": "Babinovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.56163,
+  "lng": 30.18305,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0254-babinovicy",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 11,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Бабиновичи Бабіновічы Babinovičy",
+  "src": "ani"
+ },
+ {
+  "id": "komsicy",
+  "name": {
+   "ru": "Комсичи",
+   "be": "Комсічы",
+   "en": "Komsičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.03497,
+  "lng": 26.94019,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0256-komsicy",
+    "year": 1726,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1726",
+     "be": "інв. 1726",
+     "en": "inv. 1726"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Комсичи Комсічы Komsičy",
+  "src": "ani"
+ },
+ {
+  "id": "mierviny",
+  "name": {
+   "ru": "Мервины",
+   "be": "Мервіны",
+   "en": "Mierviny"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 52.94991,
+  "lng": 26.71533,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0259-mierviny",
+    "year": 1780,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1780",
+     "be": "інв. 1780",
+     "en": "inv. 1780"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 9,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Мервины Мервіны Mierviny",
+  "src": "ani"
+ },
+ {
+  "id": "repicy",
+  "name": {
+   "ru": "Репичи",
+   "be": "Рэпічы",
+   "en": "Repičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.35163,
+  "lng": 26.28342,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0270-repicy",
+    "year": 1756,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1756",
+     "be": "інв. 1756",
+     "en": "inv. 1756"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 48,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Репичи Рэпічы Repičy",
+  "src": "ani"
+ },
+ {
+  "id": "borcieli",
+  "name": {
+   "ru": "Бортели",
+   "be": "Борцелі",
+   "en": "Borcieli"
+  },
+  "kind": {
+   "ru": "хутор",
+   "be": "хутар",
+   "en": "farmstead"
+  },
+  "lat": 54.45585,
+  "lng": 25.95805,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0274-borcieli",
+    "year": 1775,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1775",
+     "be": "інв. 1775",
+     "en": "inv. 1775"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Бортели Борцелі Borcieli",
+  "src": "ani"
+ },
+ {
+  "id": "koledancy",
+  "name": {
+   "ru": "Коледанцы",
+   "be": "Коледанцы",
+   "en": "Koledancy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.17032,
+  "lng": 24.77355,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0274-koledancy",
+    "year": 1775,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1775",
+     "be": "інв. 1775",
+     "en": "inv. 1775"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Коледанцы Koledancy",
+  "src": "ani"
+ },
+ {
+  "id": "niznieje-zaborovje",
+  "name": {
+   "ru": "Нижнее Заборовье",
+   "be": "Ніжнее Заборовье",
+   "en": "Nižnieje Zaborovje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.771555,
+  "lng": 30.117548,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0275-niznieje-zaborovje",
+    "year": 1773,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1773",
+     "be": "інв. 1773",
+     "en": "inv. 1773"
+    },
+    "state": "indexed",
+    "n": 165,
+    "households": 23,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Нижнее Заборовье Ніжнее Заборовье Nižnieje Zaborovje Заборовье Нижнее",
+  "src": "ani"
+ },
+ {
+  "id": "lajhobol",
+  "name": {
+   "ru": "Лайгоболь",
+   "be": "Лайгоболь",
+   "en": "Łajhobol"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.56045,
+  "lng": 23.80696,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0282-lajhobol",
+    "year": 1762,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1762",
+     "be": "інв. 1762",
+     "en": "inv. 1762"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Лайгоболь Łajhobol",
+  "src": "ani"
+ },
+ {
+  "id": "zadvorniki",
+  "name": {
+   "ru": "Задворники",
+   "be": "Задворнікі",
+   "en": "Zadvorniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.37516,
+  "lng": 27.956,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0293-zadvorniki",
+    "year": 1777,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1777",
+     "be": "інв. 1777",
+     "en": "inv. 1777"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Задворники Задворнікі Zadvorniki",
+  "src": "ani"
+ },
+ {
+  "id": "drebsk",
+  "name": {
+   "ru": "Дребск",
+   "be": "Дрэбск",
+   "en": "Drebsk"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.22504,
+  "lng": 27.02237,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0297-drebsk",
+    "year": 1696,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1696",
+     "be": "інв. 1696",
+     "en": "inv. 1696"
+    },
+    "state": "indexed",
+    "n": 24,
+    "households": 29,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дребск Дрэбск Drebsk",
+  "src": "ani"
+ },
+ {
+  "id": "vicyn",
+  "name": {
+   "ru": "Вичин",
+   "be": "Вічын",
+   "en": "Vičyn"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 52.26015,
+  "lng": 26.95641,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0297-vicyn",
+    "year": 1696,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1696",
+     "be": "інв. 1696",
+     "en": "inv. 1696"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 21,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Вичин Вічын Vičyn",
+  "src": "ani"
+ },
+ {
+  "id": "vieluta",
+  "name": {
+   "ru": "Велута",
+   "be": "Велута",
+   "en": "Viełuta"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.459533,
+  "lng": 26.788349,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0297-vieluta",
+    "year": 1696,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1696",
+     "be": "інв. 1696",
+     "en": "inv. 1696"
+    },
+    "state": "indexed",
+    "n": 19,
+    "households": 24,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Велута Viełuta Дер.Велута",
+  "src": "ani"
+ },
+ {
+  "id": "zubry",
+  "name": {
+   "ru": "Зубры",
+   "be": "Зубры",
+   "en": "Zubry"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.06845,
+  "lng": 23.81802,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0300-zubry",
+    "year": 1728,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1728",
+     "be": "інв. 1728",
+     "en": "inv. 1728"
+    },
+    "state": "indexed",
+    "n": 21,
+    "households": 34,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Зубры Zubry",
+  "src": "ani"
+ },
+ {
+  "id": "koladzicy",
+  "name": {
+   "ru": "Колядичи",
+   "be": "Колядзічы",
+   "en": "Koladzičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.82923,
+  "lng": 27.558,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0301-koladzicy",
+    "year": 1708,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1708",
+     "be": "інв. 1708",
+     "en": "inv. 1708"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": 19,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0360-koladzicy",
+    "year": 1764,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1764",
+     "be": "інв. 1764",
+     "en": "inv. 1764"
+    },
+    "state": "indexed",
+    "n": 30,
+    "households": 436,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Колядичи Колядзічы Koladzičy",
+  "src": "ani"
+ },
+ {
+  "id": "klimovicy",
+  "name": {
+   "ru": "Климовичи",
+   "be": "Клімовічы",
+   "en": "Klimovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.8109,
+  "lng": 27.6003,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0301-klimovicy",
+    "year": 1708,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1708",
+     "be": "інв. 1708",
+     "en": "inv. 1708"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 8,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0423-klimovicy",
+    "year": 1720,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1720",
+     "be": "інв. 1720",
+     "en": "inv. 1720"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 10,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Климовичи Клімовічы Klimovičy",
+  "src": "ani"
+ },
+ {
+  "id": "puhacki",
+  "name": {
+   "ru": "Пугачки",
+   "be": "Пугачкі",
+   "en": "Puhački"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.96778,
+  "lng": 29.34778,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0302-puhacki",
+    "year": 1790,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1790",
+     "be": "інв. 1790",
+     "en": "inv. 1790"
+    },
+    "state": "indexed",
+    "n": 11,
+    "households": 18,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Пугачки Пугачкі Puhački",
+  "src": "ani"
+ },
+ {
+  "id": "korsakovicy",
+  "name": {
+   "ru": "Корсаковичи",
+   "be": "Корсаковічы",
+   "en": "Korsakovičy"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 54.45891,
+  "lng": 28.28721,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0314-korsakovicy",
+    "year": 1722,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1722",
+     "be": "інв. 1722",
+     "en": "inv. 1722"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 18,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Корсаковичи Корсаковічы Korsakovičy",
+  "src": "ani"
+ },
+ {
+  "id": "macuzycy",
+  "name": {
+   "ru": "Мачужичи",
+   "be": "Мачужычы",
+   "en": "Mačužyčy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.12025,
+  "lng": 27.92707,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0315-macuzycy",
+    "year": 1706,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1706",
+     "be": "інв. 1706",
+     "en": "inv. 1706"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 16,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Мачужичи Мачужычы Mačužyčy",
+  "src": "ani"
+ },
+ {
+  "id": "krapiuna",
+  "name": {
+   "ru": "Крапивна",
+   "be": "Крапіўна",
+   "en": "Krapiŭna"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 54.52493,
+  "lng": 30.58443,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0317-krapiuna",
+    "year": 1766,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1766",
+     "be": "інв. 1766",
+     "en": "inv. 1766"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Крапивна Крапіўна Krapiŭna",
+  "src": "ani"
+ },
+ {
+  "id": "trojanouka",
+  "name": {
+   "ru": "Трояновка",
+   "be": "Трояноўка",
+   "en": "Trojanoŭka"
+  },
+  "kind": {
+   "ru": "хутор",
+   "be": "хутар",
+   "en": "farmstead"
+  },
+  "lat": 53.09667,
+  "lng": 32.06944,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0317-trojanouka",
+    "year": 1766,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1766",
+     "be": "інв. 1766",
+     "en": "inv. 1766"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Трояновка Трояноўка Trojanoŭka",
+  "src": "ani"
+ },
+ {
+  "id": "vasileuka",
+  "name": {
+   "ru": "Василевка",
+   "be": "Васілеўка",
+   "en": "Vasileŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.43,
+  "lng": 32.51694,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0317-vasileuka",
+    "year": 1766,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1766",
+     "be": "інв. 1766",
+     "en": "inv. 1766"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 16,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Василевка Васілеўка Vasileŭka",
+  "src": "ani"
+ },
+ {
+  "id": "kotly",
+  "name": {
+   "ru": "Котлы",
+   "be": "Котлы",
+   "en": "Kotły"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.80039,
+  "lng": 23.25254,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0669-kotly",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 9,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0319-kotly",
+    "year": 1770,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1770",
+     "be": "інв. 1770",
+     "en": "inv. 1770"
+    },
+    "state": "indexed",
+    "n": 11,
+    "households": 11,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Котлы Kotły",
+  "src": "ani"
+ },
+ {
+  "id": "kociahi",
+  "name": {
+   "ru": "Котяги",
+   "be": "Коцягі",
+   "en": "Kociahi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.7556,
+  "lng": 27.56163,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0540-kociahi",
+    "year": 1710,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1710",
+     "be": "інв. 1710",
+     "en": "inv. 1710"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 15,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0557-kociahi",
+    "year": 1762,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1762",
+     "be": "інв. 1762",
+     "en": "inv. 1762"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0320-kociahi",
+    "year": 1777,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1777",
+     "be": "інв. 1777",
+     "en": "inv. 1777"
+    },
+    "state": "indexed",
+    "n": 11,
+    "households": 17,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Котяги Коцягі Kociahi",
+  "src": "ani"
+ },
+ {
+  "id": "sadouniki",
+  "name": {
+   "ru": "Садовники",
+   "be": "Садоўнікі",
+   "en": "Sadoŭniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.53947,
+  "lng": 25.69925,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0321-sadouniki",
+    "year": 1725,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1725",
+     "be": "інв. 1725",
+     "en": "inv. 1725"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Садовники Садоўнікі Sadoŭniki",
+  "src": "ani"
+ },
+ {
+  "id": "reksci",
+  "name": {
+   "ru": "Рексти",
+   "be": "Рэксці",
+   "en": "Reksci"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.22433,
+  "lng": 24.55908,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0329-reksci",
+    "year": 1712,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1712",
+     "be": "інв. 1712",
+     "en": "inv. 1712"
+    },
+    "state": "indexed",
+    "n": 14,
+    "households": 19,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Рексти Рэксці Reksci",
+  "src": "ani"
+ },
+ {
+  "id": "kubielniki",
+  "name": {
+   "ru": "Кубельники",
+   "be": "Кубельнікі",
+   "en": "Kubielniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.3425,
+  "lng": 24.0025,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0337-kubielniki",
+    "year": 1784,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1784",
+     "be": "інв. 1784",
+     "en": "inv. 1784"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 22,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Кубельники Кубельнікі Kubielniki",
+  "src": "ani"
+ },
+ {
+  "id": "kozanova",
+  "name": {
+   "ru": "Кожанова",
+   "be": "Кожанова",
+   "en": "Kožanova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 56.24399,
+  "lng": 29.88039,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0340-kozanova",
+    "year": 1791,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1791",
+     "be": "інв. 1791",
+     "en": "inv. 1791"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Кожанова Kožanova",
+  "src": "ani"
+ },
+ {
+  "id": "andrejcyki",
+  "name": {
+   "ru": "Андрейчики",
+   "be": "Андрэйчыкі",
+   "en": "Andrejčyki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.15078,
+  "lng": 28.32989,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0340-andrejcyki",
+    "year": 1791,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1791",
+     "be": "інв. 1791",
+     "en": "inv. 1791"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Андрейчики Андрэйчыкі Andrejčyki",
+  "src": "ani"
+ },
+ {
+  "id": "dolhosielcy",
+  "name": {
+   "ru": "Долгосельцы",
+   "be": "Долгосельцы",
+   "en": "Dołhosielcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.54545,
+  "lng": 23.58174,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0347-dolhosielcy",
+    "year": 1737,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1737",
+     "be": "інв. 1737",
+     "en": "inv. 1737"
+    },
+    "state": "indexed",
+    "n": 24,
+    "households": 14,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Долгосельцы Dołhosielcy",
+  "src": "ani"
+ },
+ {
+  "id": "pietroucy",
+  "name": {
+   "ru": "Петровцы",
+   "be": "Петроўцы",
+   "en": "Pietroŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.26719,
+  "lng": 23.96427,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0347-pietroucy",
+    "year": 1737,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1737",
+     "be": "інв. 1737",
+     "en": "inv. 1737"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 11,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Петровцы Петроўцы Pietroŭcy",
+  "src": "ani"
+ },
+ {
+  "id": "leoncevicy",
+  "name": {
+   "ru": "Леонцевичи",
+   "be": "Леонцэвічы",
+   "en": "Leoncevičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.7781,
+  "lng": 27.49576,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0532-leoncevicy",
+    "year": 1732,
+    "kind": "list",
+    "label": {
+     "ru": "список 1732",
+     "be": "спіс 1732",
+     "en": "list 1732"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 15,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0352-leoncevicy",
+    "year": 1751,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1751",
+     "be": "інв. 1751",
+     "en": "inv. 1751"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": 29,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0359-leoncevicy",
+    "year": 1777,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1777",
+     "be": "інв. 1777",
+     "en": "inv. 1777"
+    },
+    "state": "indexed",
+    "n": 26,
+    "households": 27,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0361-leoncevicy",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 31,
+    "households": 29,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Леонцевичи Леонцэвічы Leoncevičy",
+  "src": "ani"
+ },
+ {
+  "id": "zdany",
+  "name": {
+   "ru": "Жданы",
+   "be": "Жданы",
+   "en": "Ždany"
+  },
+  "kind": {
+   "ru": "урочище",
+   "be": "урочышча",
+   "en": "tract"
+  },
+  "lat": 53.7527,
+  "lng": 27.49869,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0532-zdany",
+    "year": 1732,
+    "kind": "list",
+    "label": {
+     "ru": "список 1732",
+     "be": "спіс 1732",
+     "en": "list 1732"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 12,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0352-zdany",
+    "year": 1751,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1751",
+     "be": "інв. 1751",
+     "en": "inv. 1751"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 9,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0359-zdany",
+    "year": 1777,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1777",
+     "be": "інв. 1777",
+     "en": "inv. 1777"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 10,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0361-zdany",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 11,
+    "households": 10,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Жданы Ždany",
+  "src": "ani"
+ },
+ {
+  "id": "ostrouki",
+  "name": {
+   "ru": "Островки",
+   "be": "Остроўкі",
+   "en": "Ostroŭki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.45232,
+  "lng": 27.52951,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0354-ostrouki",
+    "year": 1680,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1680",
+     "be": "інв. 1680",
+     "en": "inv. 1680"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Островки Остроўкі Ostroŭki",
+  "src": "ani"
+ },
+ {
+  "id": "cybory",
+  "name": {
+   "ru": "Цыборы",
+   "be": "Цыборы",
+   "en": "Cybory"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.84608,
+  "lng": 25.20122,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0354-cybory",
+    "year": 1680,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1680",
+     "be": "інв. 1680",
+     "en": "inv. 1680"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Цыборы Cybory",
+  "src": "ani"
+ },
+ {
+  "id": "losyca",
+  "name": {
+   "ru": "Лошица",
+   "be": "Лошыца",
+   "en": "Łošyca"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.8524,
+  "lng": 27.57766,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0360-losyca",
+    "year": 1764,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1764",
+     "be": "інв. 1764",
+     "en": "inv. 1764"
+    },
+    "state": "indexed",
+    "n": 26,
+    "households": 434,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0359-losyca",
+    "year": 1777,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1777",
+     "be": "інв. 1777",
+     "en": "inv. 1777"
+    },
+    "state": "indexed",
+    "n": 17,
+    "households": 17,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0361-losyca",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 19,
+    "households": 19,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Лошица Лошыца Łošyca",
+  "src": "ani"
+ },
+ {
+  "id": "ludcycy",
+  "name": {
+   "ru": "Людчицы",
+   "be": "Людчыцы",
+   "en": "Ludčycy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.82576,
+  "lng": 28.90057,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0367-ludcycy",
+    "year": 1793,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1793",
+     "be": "інв. 1793",
+     "en": "inv. 1793"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 27,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Людчицы Людчыцы Ludčycy Людчицы корчма",
+  "src": "ani"
+ },
+ {
+  "id": "cercy",
+  "name": {
+   "ru": "Черцы",
+   "be": "Чэрцы",
+   "en": "Čercy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 54.84489,
+  "lng": 28.85551,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0367-cercy",
+    "year": 1793,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1793",
+     "be": "інв. 1793",
+     "en": "inv. 1793"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Черцы Чэрцы Čercy",
+  "src": "ani"
+ },
+ {
+  "id": "sierhiejeuscina",
+  "name": {
+   "ru": "Сергеевщина",
+   "be": "Сергееўшчіна",
+   "en": "Sierhiejeŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.8036,
+  "lng": 28.80735,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0367-sierhiejeuscina",
+    "year": 1793,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1793",
+     "be": "інв. 1793",
+     "en": "inv. 1793"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 16,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Сергеевщина Сергееўшчіна Sierhiejeŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "dziechciarouka",
+  "name": {
+   "ru": "Дехтяровка",
+   "be": "Дзехцяроўка",
+   "en": "Dziechciaroŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.87819,
+  "lng": 27.40144,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0369-dziechciarouka",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 21,
+    "households": 18,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дехтяровка Дзехцяроўка Dziechciaroŭka",
+  "src": "ani"
+ },
+ {
+  "id": "sirotki",
+  "name": {
+   "ru": "Сиротки",
+   "be": "Сіроткі",
+   "en": "Sirotki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.86669,
+  "lng": 30.15066,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0375-sirotki",
+    "year": 1770,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1770",
+     "be": "інв. 1770",
+     "en": "inv. 1770"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Сиротки Сіроткі Sirotki",
+  "src": "ani"
+ },
+ {
+  "id": "miedviedouka",
+  "name": {
+   "ru": "Медведовка",
+   "be": "Медведоўка",
+   "en": "Miedviedoŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.48276,
+  "lng": 28.1038,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0380-miedviedouka",
+    "year": 1800,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1800",
+     "be": "інв. 1800",
+     "en": "inv. 1800"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": 34,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Медведовка Медведоўка Miedviedoŭka",
+  "src": "ani"
+ },
+ {
+  "id": "hlinnaja",
+  "name": {
+   "ru": "Глинная",
+   "be": "Глінная",
+   "en": "Hlinnaja"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 52.4745,
+  "lng": 25.72673,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0381-hlinnaja",
+    "year": 1772,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1772",
+     "be": "інв. 1772",
+     "en": "inv. 1772"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Глинная Глінная Hlinnaja",
+  "src": "ani"
+ },
+ {
+  "id": "mincaki",
+  "name": {
+   "ru": "Минчаки",
+   "be": "Мінчакі",
+   "en": "Minčaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.88895,
+  "lng": 26.89136,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0386-mincaki",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Минчаки Мінчакі Minčaki",
+  "src": "ani"
+ },
+ {
+  "id": "hiryny",
+  "name": {
+   "ru": "Гирины",
+   "be": "Гірыны",
+   "en": "Hiryny"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 54.88361,
+  "lng": 26.8875,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0386-hiryny",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Гирины Гірыны Hiryny",
+  "src": "ani"
+ },
+ {
+  "id": "miory",
+  "name": {
+   "ru": "Миоры",
+   "be": "Міоры",
+   "en": "Miory"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 55.61721,
+  "lng": 27.62805,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0387-miory",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Миоры Міоры Miory Миоры (Рыловщина)",
+  "src": "ani"
+ },
+ {
+  "id": "krevo",
+  "name": {
+   "ru": "Крево",
+   "be": "Крэво",
+   "en": "Krevo"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.31156,
+  "lng": 26.28668,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0390-krevo",
+    "year": 1629,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1629",
+     "be": "інв. 1629",
+     "en": "inv. 1629"
+    },
+    "state": "indexed",
+    "n": 31,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Крево Крэво Krevo",
+  "src": "ani"
+ },
+ {
+  "id": "antonova",
+  "name": {
+   "ru": "Антонова",
+   "be": "Антонова",
+   "en": "Antonova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 56.31144,
+  "lng": 29.79678,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0391-antonova",
+    "year": 1759,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1759",
+     "be": "інв. 1759",
+     "en": "inv. 1759"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 6,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0426-antonova",
+    "year": 1759,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1759",
+     "be": "інв. 1759",
+     "en": "inv. 1759"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Антонова Antonova",
+  "src": "ani"
+ },
+ {
+  "id": "roznova",
+  "name": {
+   "ru": "Рожнова",
+   "be": "Рожнова",
+   "en": "Rožnova"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 56.31573,
+  "lng": 29.78855,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0391-roznova",
+    "year": 1759,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1759",
+     "be": "інв. 1759",
+     "en": "inv. 1759"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 5,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0426-roznova",
+    "year": 1759,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1759",
+     "be": "інв. 1759",
+     "en": "inv. 1759"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Рожнова Rožnova",
+  "src": "ani"
+ },
+ {
+  "id": "koziaki",
+  "name": {
+   "ru": "Козяки",
+   "be": "Козякі",
+   "en": "Koziaki"
+  },
+  "kind": {
+   "ru": "колония",
+   "be": "калонія",
+   "en": "colony"
+  },
+  "lat": 55.31752,
+  "lng": 27.45911,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0391-koziaki",
+    "year": 1759,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1759",
+     "be": "інв. 1759",
+     "en": "inv. 1759"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Козяки Козякі Koziaki",
+  "src": "ani"
+ },
+ {
+  "id": "zanovinje",
+  "name": {
+   "ru": "Зановинье",
+   "be": "Зановінье",
+   "en": "Zanovińje"
+  },
+  "kind": {
+   "ru": "селение",
+   "be": "паселішча",
+   "en": "settlement"
+  },
+  "lat": 55.08645,
+  "lng": 28.77533,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0395-zanovinje",
+    "year": 1735,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1735",
+     "be": "інв. 1735",
+     "en": "inv. 1735"
+    },
+    "state": "indexed",
+    "n": 20,
+    "households": 32,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0396-zanovinje",
+    "year": 1773,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1773",
+     "be": "інв. 1773",
+     "en": "inv. 1773"
+    },
+    "state": "indexed",
+    "n": 17,
+    "households": 29,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Зановинье Зановінье Zanovińje",
+  "src": "ani"
+ },
+ {
+  "id": "mosevicy",
+  "name": {
+   "ru": "Мошевичи",
+   "be": "Мошэвічы",
+   "en": "Moševičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.52148,
+  "lng": 25.9835,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0399-mosevicy",
+    "year": 1783,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1783",
+     "be": "інв. 1783",
+     "en": "inv. 1783"
+    },
+    "state": "indexed",
+    "n": 24,
+    "households": 27,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Мошевичи Мошэвічы Moševičy",
+  "src": "ani"
+ },
+ {
+  "id": "jaruha",
+  "name": {
+   "ru": "Яруга",
+   "be": "Яруга",
+   "en": "Jaruha"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.53434,
+  "lng": 25.97613,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0399-jaruha",
+    "year": 1783,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1783",
+     "be": "інв. 1783",
+     "en": "inv. 1783"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 11,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Яруга Jaruha",
+  "src": "ani"
+ },
+ {
+  "id": "lokary",
+  "name": {
+   "ru": "Локары",
+   "be": "Локары",
+   "en": "Łokary"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.41781,
+  "lng": 28.29457,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0405-lokary",
+    "year": 1793,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1793",
+     "be": "інв. 1793",
+     "en": "inv. 1793"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Локары Łokary",
+  "src": "ani"
+ },
+ {
+  "id": "raskouka",
+  "name": {
+   "ru": "Рашковка",
+   "be": "Рашкоўка",
+   "en": "Raškoŭka"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 54.8579,
+  "lng": 27.85841,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0407-raskouka",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 20,
+    "households": 19,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Рашковка Рашкоўка Raškoŭka",
+  "src": "ani"
+ },
+ {
+  "id": "sunieuka",
+  "name": {
+   "ru": "Шуневка",
+   "be": "Шунеўка",
+   "en": "Šunieŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.83579,
+  "lng": 27.88184,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0407-sunieuka",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Шуневка Шунеўка Šunieŭka",
+  "src": "ani"
+ },
+ {
+  "id": "losany",
+  "name": {
+   "ru": "Лошаны",
+   "be": "Лошаны",
+   "en": "Łošany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.04677,
+  "lng": 27.28758,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0413-losany",
+    "year": 1679,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1679",
+     "be": "інв. 1679",
+     "en": "inv. 1679"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Лошаны Łošany",
+  "src": "ani"
+ },
+ {
+  "id": "cerepouscina",
+  "name": {
+   "ru": "Череповщина",
+   "be": "Чэрэпоўшчіна",
+   "en": "Čerepoŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.57327,
+  "lng": 27.72813,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0419-cerepouscina",
+    "year": 1646,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1646",
+     "be": "інв. 1646",
+     "en": "inv. 1646"
+    },
+    "state": "indexed",
+    "n": 11,
+    "households": 14,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Череповщина Чэрэпоўшчіна Čerepoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "kurovicy",
+  "name": {
+   "ru": "Куровичи",
+   "be": "Куровічы",
+   "en": "Kurovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.65216,
+  "lng": 25.92846,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0607-kurovicy",
+    "year": 1583,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1583",
+     "be": "інв. 1583",
+     "en": "inv. 1583"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0420-kurovicy",
+    "year": 1781,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1781",
+     "be": "інв. 1781",
+     "en": "inv. 1781"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 17,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Куровичи Куровічы Kurovičy",
+  "src": "ani"
+ },
+ {
+  "id": "sulacicy",
+  "name": {
+   "ru": "Сулятичи",
+   "be": "Суляцічы",
+   "en": "Sulacičy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.61482,
+  "lng": 25.92683,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0607-sulacicy",
+    "year": 1583,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1583",
+     "be": "інв. 1583",
+     "en": "inv. 1583"
+    },
+    "state": "indexed",
+    "n": 36,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0420-sulacicy",
+    "year": 1781,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1781",
+     "be": "інв. 1781",
+     "en": "inv. 1781"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 14,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Сулятичи Суляцічы Sulacičy",
+  "src": "ani"
+ },
+ {
+  "id": "sienievicy",
+  "name": {
+   "ru": "Сеневичи",
+   "be": "Сеневічы",
+   "en": "Sienievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.54328,
+  "lng": 25.5969,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0420-sienievicy",
+    "year": 1781,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1781",
+     "be": "інв. 1781",
+     "en": "inv. 1781"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Сеневичи Сеневічы Sienievičy",
+  "src": "ani"
+ },
+ {
+  "id": "olkievicy",
+  "name": {
+   "ru": "Олькевичи",
+   "be": "Олькевічы",
+   "en": "Olkievičy"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 54.40469,
+  "lng": 26.01666,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0422-olkievicy",
+    "year": 1811,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1811",
+     "be": "інв. 1811",
+     "en": "inv. 1811"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Олькевичи Олькевічы Olkievičy",
+  "src": "ani"
+ },
+ {
+  "id": "litvicy",
+  "name": {
+   "ru": "Литвичи",
+   "be": "Літвічы",
+   "en": "Litvičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.59851,
+  "lng": 27.88722,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0423-litvicy",
+    "year": 1720,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1720",
+     "be": "інв. 1720",
+     "en": "inv. 1720"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Литвичи Літвічы Litvičy Шабаны или Литвичи",
+  "src": "ani"
+ },
+ {
+  "id": "korziuki",
+  "name": {
+   "ru": "Корзюки",
+   "be": "Корзюкі",
+   "en": "Korziuki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.83904,
+  "lng": 27.60866,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0423-korziuki",
+    "year": 1720,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1720",
+     "be": "інв. 1720",
+     "en": "inv. 1720"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 9,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Корзюки Корзюкі Korziuki",
+  "src": "ani"
+ },
+ {
+  "id": "volkoucy",
+  "name": {
+   "ru": "Волковцы",
+   "be": "Волкоўцы",
+   "en": "Vołkoŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.46936,
+  "lng": 27.83257,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0429-volkoucy",
+    "year": 1707,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1707",
+     "be": "інв. 1707",
+     "en": "inv. 1707"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Волковцы Волкоўцы Vołkoŭcy",
+  "src": "ani"
+ },
+ {
+  "id": "klukouscina",
+  "name": {
+   "ru": "Клюковщина",
+   "be": "Клюкоўшчіна",
+   "en": "Klukoŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.34374,
+  "lng": 28.36192,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0436-klukouscina",
+    "year": 1782,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1782",
+     "be": "інв. 1782",
+     "en": "inv. 1782"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Клюковщина Клюкоўшчіна Klukoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "osaniski",
+  "name": {
+   "ru": "Осанишки",
+   "be": "Осанішкі",
+   "en": "Osaniški"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 54.64111,
+  "lng": 26.38222,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0437-osaniski",
+    "year": 1795,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Осанишки Осанішкі Osaniški",
+  "src": "ani"
+ },
+ {
+  "id": "fiedorki",
+  "name": {
+   "ru": "Федорки",
+   "be": "Федоркі",
+   "en": "Fiedorki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.83004,
+  "lng": 28.33194,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0439-fiedorki",
+    "year": 1790,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1790",
+     "be": "інв. 1790",
+     "en": "inv. 1790"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 10,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Федорки Федоркі Fiedorki",
+  "src": "ani"
+ },
+ {
+  "id": "zaolchovje",
+  "name": {
+   "ru": "Заольховье",
+   "be": "Заольховье",
+   "en": "Zaolchovje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.89455,
+  "lng": 28.357,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0439-zaolchovje",
+    "year": 1790,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1790",
+     "be": "інв. 1790",
+     "en": "inv. 1790"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Заольховье Zaolchovje",
+  "src": "ani"
+ },
+ {
+  "id": "rudnica",
+  "name": {
+   "ru": "Рудница",
+   "be": "Рудніца",
+   "en": "Rudnica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.25528,
+  "lng": 27.5325,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0466-rudnica",
+    "year": 1764,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1764",
+     "be": "інв. 1764",
+     "en": "inv. 1764"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0468-rudnica",
+    "year": 1781,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1781",
+     "be": "інв. 1781",
+     "en": "inv. 1781"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Рудница Рудніца Rudnica",
+  "src": "ani"
+ },
+ {
+  "id": "hrycova",
+  "name": {
+   "ru": "Грицова",
+   "be": "Грыцова",
+   "en": "Hrycova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.98966,
+  "lng": 29.74218,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0466-hrycova",
+    "year": 1764,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1764",
+     "be": "інв. 1764",
+     "en": "inv. 1764"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Грицова Грыцова Hrycova",
+  "src": "ani"
+ },
+ {
+  "id": "byckouscina",
+  "name": {
+   "ru": "Бычковщина",
+   "be": "Бычкоўшчіна",
+   "en": "Byčkoŭščina"
+  },
+  "kind": {
+   "ru": "селение",
+   "be": "паселішча",
+   "en": "settlement"
+  },
+  "lat": 55.10861,
+  "lng": 28.39475,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0468-byckouscina",
+    "year": 1781,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1781",
+     "be": "інв. 1781",
+     "en": "inv. 1781"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Бычковщина Бычкоўшчіна Byčkoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "moskalenki",
+  "name": {
+   "ru": "Москаленки",
+   "be": "Москаленкі",
+   "en": "Moskalenki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.90111,
+  "lng": 28.25,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0470-moskalenki",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 9,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Москаленки Москаленкі Moskalenki",
+  "src": "ani"
+ },
+ {
+  "id": "olnica",
+  "name": {
+   "ru": "Ольница",
+   "be": "Ольніца",
+   "en": "Olnica"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 52.93136,
+  "lng": 28.50995,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0478-olnica",
+    "year": 1784,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1784",
+     "be": "інв. 1784",
+     "en": "inv. 1784"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 17,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0477-olnica",
+    "year": 1787,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1787",
+     "be": "інв. 1787",
+     "en": "inv. 1787"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Ольница Ольніца Olnica",
+  "src": "ani"
+ },
+ {
+  "id": "miezylesje",
+  "name": {
+   "ru": "Межилесье",
+   "be": "Межылесье",
+   "en": "Miežyleśje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.91097,
+  "lng": 28.44094,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0478-miezylesje",
+    "year": 1784,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1784",
+     "be": "інв. 1784",
+     "en": "inv. 1784"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 14,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0477-miezylesje",
+    "year": 1787,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1787",
+     "be": "інв. 1787",
+     "en": "inv. 1787"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Межилесье Межылесье Miežyleśje",
+  "src": "ani"
+ },
+ {
+  "id": "zornouka",
+  "name": {
+   "ru": "Жорновка",
+   "be": "Жорноўка",
+   "en": "Žornoŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.88688,
+  "lng": 28.98122,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0479-zornouka",
+    "year": 1767,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1767",
+     "be": "інв. 1767",
+     "en": "inv. 1767"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Жорновка Жорноўка Žornoŭka",
+  "src": "ani"
+ },
+ {
+  "id": "salatki",
+  "name": {
+   "ru": "Салатки",
+   "be": "Салаткі",
+   "en": "Sałatki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.45471,
+  "lng": 28.55324,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0480-salatki",
+    "year": 1680,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1680",
+     "be": "інв. 1680",
+     "en": "inv. 1680"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Салатки Салаткі Sałatki",
+  "src": "ani"
+ },
+ {
+  "id": "chominka",
+  "name": {
+   "ru": "Хоминка",
+   "be": "Хомінка",
+   "en": "Chominka"
+  },
+  "kind": {
+   "ru": "хутор",
+   "be": "хутар",
+   "en": "farmstead"
+  },
+  "lat": 52.87219,
+  "lng": 26.78599,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0480-chominka",
+    "year": 1680,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1680",
+     "be": "інв. 1680",
+     "en": "inv. 1680"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Хоминка Хомінка Chominka",
+  "src": "ani"
+ },
+ {
+  "id": "uzda",
+  "name": {
+   "ru": "Узда",
+   "be": "Узда",
+   "en": "Uzda"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 53.457802,
+  "lng": 27.216911,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0489-uzda",
+    "year": 1765,
+    "kind": "list",
+    "label": {
+     "ru": "список 1765",
+     "be": "спіс 1765",
+     "en": "list 1765"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Узда Uzda Парафия Узденская",
+  "src": "ani"
+ },
+ {
+  "id": "kuksino",
+  "name": {
+   "ru": "Куксино",
+   "be": "Куксіно",
+   "en": "Kuksino"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 55.0945,
+  "lng": 27.99025,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0496-kuksino",
+    "year": 1769,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1769",
+     "be": "інв. 1769",
+     "en": "inv. 1769"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Куксино Куксіно Kuksino",
+  "src": "ani"
+ },
+ {
+  "id": "litvinki",
+  "name": {
+   "ru": "Литвинки",
+   "be": "Літвінкі",
+   "en": "Litvinki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.5675,
+  "lng": 26.95056,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0506-litvinki",
+    "year": 1763,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1763",
+     "be": "інв. 1763",
+     "en": "inv. 1763"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Литвинки Літвінкі Litvinki",
+  "src": "ani"
+ },
+ {
+  "id": "ozierniki",
+  "name": {
+   "ru": "Озерники",
+   "be": "Озернікі",
+   "en": "Ozierniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.80889,
+  "lng": 28.03611,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0510-ozierniki",
+    "year": 1756,
+    "kind": "list",
+    "label": {
+     "ru": "список 1756",
+     "be": "спіс 1756",
+     "en": "list 1756"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Озерники Озернікі Ozierniki",
+  "src": "ani"
+ },
+ {
+  "id": "kurkovicy",
+  "name": {
+   "ru": "Курковичи",
+   "be": "Курковічы",
+   "en": "Kurkovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.72278,
+  "lng": 27.46944,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0513-kurkovicy",
+    "year": 1786,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1786",
+     "be": "інв. 1786",
+     "en": "inv. 1786"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Курковичи Курковічы Kurkovičy",
+  "src": "ani"
+ },
+ {
+  "id": "aksakouscina",
+  "name": {
+   "ru": "Аксаковщина",
+   "be": "Аксакоўшчіна",
+   "en": "Aksakoŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.93866,
+  "lng": 27.09126,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0517-aksakouscina",
+    "year": 1794,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1794",
+     "be": "інв. 1794",
+     "en": "inv. 1794"
+    },
+    "state": "indexed",
+    "n": 24,
+    "households": 23,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Аксаковщина Аксакоўшчіна Aksakoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "malauki",
+  "name": {
+   "ru": "Малявки",
+   "be": "Маляўкі",
+   "en": "Malaŭki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.91283,
+  "lng": 27.0486,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0517-malauki",
+    "year": 1794,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1794",
+     "be": "інв. 1794",
+     "en": "inv. 1794"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": 15,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Малявки Маляўкі Malaŭki",
+  "src": "ani"
+ },
+ {
+  "id": "hiervieli",
+  "name": {
+   "ru": "Гервели",
+   "be": "Гервелі",
+   "en": "Hiervieli"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.02352,
+  "lng": 27.0731,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0517-hiervieli",
+    "year": 1794,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1794",
+     "be": "інв. 1794",
+     "en": "inv. 1794"
+    },
+    "state": "indexed",
+    "n": 25,
+    "households": 25,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Гервели Гервелі Hiervieli Гервели л",
+  "src": "ani"
+ },
+ {
+  "id": "hirevicy",
+  "name": {
+   "ru": "Гиревичи",
+   "be": "Гірэвічы",
+   "en": "Hirevičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.04757,
+  "lng": 27.10696,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0517-hirevicy",
+    "year": 1794,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1794",
+     "be": "інв. 1794",
+     "en": "inv. 1794"
+    },
+    "state": "indexed",
+    "n": 30,
+    "households": 28,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Гиревичи Гірэвічы Hirevičy",
+  "src": "ani"
+ },
+ {
+  "id": "rudzieuscina",
+  "name": {
+   "ru": "Рудевщина",
+   "be": "Рудзеўшчіна",
+   "en": "Rudzieŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.83451,
+  "lng": 26.935,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0517-rudzieuscina",
+    "year": 1794,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1794",
+     "be": "інв. 1794",
+     "en": "inv. 1794"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Рудевщина Рудзеўшчіна Rudzieŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "hryniuki",
+  "name": {
+   "ru": "Гринюки",
+   "be": "Грынюкі",
+   "en": "Hryniuki"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 53.94267,
+  "lng": 27.02493,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0517-hryniuki",
+    "year": 1794,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1794",
+     "be": "інв. 1794",
+     "en": "inv. 1794"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Гринюки Грынюкі Hryniuki",
+  "src": "ani"
+ },
+ {
+  "id": "orlouscina",
+  "name": {
+   "ru": "Орловщина",
+   "be": "Орлоўшчіна",
+   "en": "Orłoŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.00186,
+  "lng": 27.03095,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0517-orlouscina",
+    "year": 1794,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1794",
+     "be": "інв. 1794",
+     "en": "inv. 1794"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Орловщина Орлоўшчіна Orłoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "drechca",
+  "name": {
+   "ru": "Дрехча",
+   "be": "Дрэхча",
+   "en": "Drechča"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.84027,
+  "lng": 28.43794,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0522-drechca",
+    "year": 1789,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1789",
+     "be": "інв. 1789",
+     "en": "inv. 1789"
+    },
+    "state": "indexed",
+    "n": 31,
+    "households": 31,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дрехча Дрэхча Drechča",
+  "src": "ani"
+ },
+ {
+  "id": "voloduta",
+  "name": {
+   "ru": "Володута",
+   "be": "Володута",
+   "en": "Vołoduta"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.86569,
+  "lng": 28.49562,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0522-voloduta",
+    "year": 1789,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1789",
+     "be": "інв. 1789",
+     "en": "inv. 1789"
+    },
+    "state": "indexed",
+    "n": 11,
+    "households": 11,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Володута Vołoduta",
+  "src": "ani"
+ },
+ {
+  "id": "rubiezevicy",
+  "name": {
+   "ru": "Рубежевичи",
+   "be": "Рубежэвічы",
+   "en": "Rubieževičy"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 53.69056,
+  "lng": 26.8644,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0528-rubiezevicy",
+    "year": 1734,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1734",
+     "be": "інв. 1734",
+     "en": "inv. 1734"
+    },
+    "state": "indexed",
+    "n": 32,
+    "households": 53,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Рубежевичи Рубежэвічы Rubieževičy",
+  "src": "ani"
+ },
+ {
+  "id": "simkovicy",
+  "name": {
+   "ru": "Симковичи",
+   "be": "Сімковічы",
+   "en": "Simkovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.67629,
+  "lng": 26.85808,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0528-simkovicy",
+    "year": 1734,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1734",
+     "be": "інв. 1734",
+     "en": "inv. 1734"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 8,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Симковичи Сімковічы Simkovičy",
+  "src": "ani"
+ },
+ {
+  "id": "zyvicy",
+  "name": {
+   "ru": "Живицы",
+   "be": "Жывіцы",
+   "en": "Žyvicy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.64062,
+  "lng": 26.9135,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0528-zyvicy",
+    "year": 1734,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1734",
+     "be": "інв. 1734",
+     "en": "inv. 1734"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Живицы Жывіцы Žyvicy",
+  "src": "ani"
+ },
+ {
+  "id": "vojciechovicy",
+  "name": {
+   "ru": "Войтеховичи",
+   "be": "Войцеховічы",
+   "en": "Vojciechovičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.7272,
+  "lng": 26.81195,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0528-vojciechovicy",
+    "year": 1734,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1734",
+     "be": "інв. 1734",
+     "en": "inv. 1734"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Войтеховичи Войцеховічы Vojciechovičy",
+  "src": "ani"
+ },
+ {
+  "id": "polbiereh",
+  "name": {
+   "ru": "Полберег",
+   "be": "Полберэг",
+   "en": "Połbiereh"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 53.71811,
+  "lng": 25.92981,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0528-polbiereh",
+    "year": 1734,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1734",
+     "be": "інв. 1734",
+     "en": "inv. 1734"
+    },
+    "state": "indexed",
+    "n": 22,
+    "households": 29,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Полберег Полберэг Połbiereh",
+  "src": "ani"
+ },
+ {
+  "id": "halkovicy",
+  "name": {
+   "ru": "Галковичи",
+   "be": "Галковічы",
+   "en": "Hałkovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.74084,
+  "lng": 25.91039,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0528-halkovicy",
+    "year": 1734,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1734",
+     "be": "інв. 1734",
+     "en": "inv. 1734"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 14,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Галковичи Галковічы Hałkovičy",
+  "src": "ani"
+ },
+ {
+  "id": "duncy",
+  "name": {
+   "ru": "Дунцы",
+   "be": "Дунцы",
+   "en": "Duncy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 52.73925,
+  "lng": 27.74048,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0528-duncy",
+    "year": 1734,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1734",
+     "be": "інв. 1734",
+     "en": "inv. 1734"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дунцы Duncy",
+  "src": "ani"
+ },
+ {
+  "id": "osoka",
+  "name": {
+   "ru": "Осока",
+   "be": "Осока",
+   "en": "Osoka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.58145,
+  "lng": 27.61105,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0532-osoka",
+    "year": 1732,
+    "kind": "list",
+    "label": {
+     "ru": "список 1732",
+     "be": "спіс 1732",
+     "en": "list 1732"
+    },
+    "state": "indexed",
+    "n": 31,
+    "households": 40,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Осока Osoka",
+  "src": "ani"
+ },
+ {
+  "id": "cernaja",
+  "name": {
+   "ru": "Черная",
+   "be": "Чэрная",
+   "en": "Černaja"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.13895,
+  "lng": 27.27506,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0536-cernaja",
+    "year": 1782,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1782",
+     "be": "інв. 1782",
+     "en": "inv. 1782"
+    },
+    "state": "indexed",
+    "n": 33,
+    "households": 34,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Черная Чэрная Černaja",
+  "src": "ani"
+ },
+ {
+  "id": "siemienouka",
+  "name": {
+   "ru": "Семеновка",
+   "be": "Семеноўка",
+   "en": "Siemienoŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.13222,
+  "lng": 30.39222,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0547-siemienouka",
+    "year": 1777,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1777",
+     "be": "інв. 1777",
+     "en": "inv. 1777"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Семеновка Семеноўка Siemienoŭka Свиное или Семеновка корчма",
+  "src": "ani"
+ },
+ {
+  "id": "dubnicki",
+  "name": {
+   "ru": "Дубнички",
+   "be": "Дубнічкі",
+   "en": "Dubnički"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 55.411,
+  "lng": 27.23038,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0548-dubnicki",
+    "year": 1769,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1769",
+     "be": "інв. 1769",
+     "en": "inv. 1769"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дубнички Дубнічкі Dubnički",
+  "src": "ani"
+ },
+ {
+  "id": "svitajlouka",
+  "name": {
+   "ru": "Свитайловка",
+   "be": "Світайлоўка",
+   "en": "Svitajłoŭka"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.42703,
+  "lng": 27.30317,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0550-svitajlouka",
+    "year": 1748,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1748",
+     "be": "інв. 1748",
+     "en": "inv. 1748"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Свитайловка Світайлоўка Svitajłoŭka",
+  "src": "ani"
+ },
+ {
+  "id": "ostasy",
+  "name": {
+   "ru": "Осташи",
+   "be": "Осташы",
+   "en": "Ostašy"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 52.67618,
+  "lng": 23.09975,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0554-ostasy",
+    "year": 1770,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1770",
+     "be": "інв. 1770",
+     "en": "inv. 1770"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Осташи Осташы Ostašy",
+  "src": "ani"
+ },
+ {
+  "id": "hryhorovicy",
+  "name": {
+   "ru": "Григоровичи",
+   "be": "Грыгоровічы",
+   "en": "Hryhorovičy"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 55.64466,
+  "lng": 28.01143,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0559-hryhorovicy",
+    "year": 1762,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1762",
+     "be": "інв. 1762",
+     "en": "inv. 1762"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 7,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0613-hryhorovicy",
+    "year": 1772,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1772",
+     "be": "інв. 1772",
+     "en": "inv. 1772"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 12,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Григоровичи Грыгоровічы Hryhorovičy",
+  "src": "ani"
+ },
+ {
+  "id": "ponizy",
+  "name": {
+   "ru": "Понизы",
+   "be": "Понізы",
+   "en": "Ponizy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.07826,
+  "lng": 26.52445,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0567-ponizy",
+    "year": 1731,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1731",
+     "be": "інв. 1731",
+     "en": "inv. 1731"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Понизы Понізы Ponizy",
+  "src": "ani"
+ },
+ {
+  "id": "podrezy",
+  "name": {
+   "ru": "Подрезы",
+   "be": "Подрэзы",
+   "en": "Podrezy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.89084,
+  "lng": 26.77483,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0570-podrezy",
+    "year": 1780,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1780",
+     "be": "інв. 1780",
+     "en": "inv. 1780"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Подрезы Подрэзы Podrezy",
+  "src": "ani"
+ },
+ {
+  "id": "cepuki",
+  "name": {
+   "ru": "Чепуки",
+   "be": "Чэпукі",
+   "en": "Čepuki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 55.67463,
+  "lng": 27.48702,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0570-cepuki",
+    "year": 1780,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1780",
+     "be": "інв. 1780",
+     "en": "inv. 1780"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Чепуки Чэпукі Čepuki",
+  "src": "ani"
+ },
+ {
+  "id": "bujvidziski",
+  "name": {
+   "ru": "Буйвидишки",
+   "be": "Буйвідзішкі",
+   "en": "Bujvidziški"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 54.71974,
+  "lng": 25.19932,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0570-bujvidziski",
+    "year": 1780,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1780",
+     "be": "інв. 1780",
+     "en": "inv. 1780"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Буйвидишки Буйвідзішкі Bujvidziški",
+  "src": "ani"
+ },
+ {
+  "id": "sekino",
+  "name": {
+   "ru": "Шекино",
+   "be": "Шэкіно",
+   "en": "Šekino"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.89913,
+  "lng": 29.50261,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0584-sekino",
+    "year": 1731,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1731",
+     "be": "інв. 1731",
+     "en": "inv. 1731"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Шекино Шэкіно Šekino Шекино ¾ сл",
+  "src": "ani"
+ },
+ {
+  "id": "zaborouki",
+  "name": {
+   "ru": "Заборовки",
+   "be": "Забороўкі",
+   "en": "Zaboroŭki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.73113,
+  "lng": 29.90387,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0584-zaborouki",
+    "year": 1731,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1731",
+     "be": "інв. 1731",
+     "en": "inv. 1731"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Заборовки Забороўкі Zaboroŭki",
+  "src": "ani"
+ },
+ {
+  "id": "susa",
+  "name": {
+   "ru": "Суша",
+   "be": "Суша",
+   "en": "Suša"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.57783,
+  "lng": 29.41658,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0586-susa",
+    "year": 1722,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1722",
+     "be": "інв. 1722",
+     "en": "inv. 1722"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Суша Suša",
+  "src": "ani"
+ },
+ {
+  "id": "jacnaja",
+  "name": {
+   "ru": "Ячная",
+   "be": "Ячная",
+   "en": "Jačnaja"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.55464,
+  "lng": 26.74929,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0596-jacnaja",
+    "year": 1728,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1728",
+     "be": "інв. 1728",
+     "en": "inv. 1728"
+    },
+    "state": "indexed",
+    "n": 40,
+    "households": 40,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Ячная Jačnaja",
+  "src": "ani"
+ },
+ {
+  "id": "opiecki",
+  "name": {
+   "ru": "Опечки",
+   "be": "Опечкі",
+   "en": "Opiečki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.5425,
+  "lng": 26.65993,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0596-opiecki",
+    "year": 1728,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1728",
+     "be": "інв. 1728",
+     "en": "inv. 1728"
+    },
+    "state": "indexed",
+    "n": 35,
+    "households": 37,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Опечки Опечкі Opiečki",
+  "src": "ani"
+ },
+ {
+  "id": "borovaja",
+  "name": {
+   "ru": "Боровая",
+   "be": "Боровая",
+   "en": "Borovaja"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 54.32596,
+  "lng": 27.40016,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0599-borovaja",
+    "year": 1775,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1775",
+     "be": "інв. 1775",
+     "en": "inv. 1775"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 12,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Боровая Borovaja",
+  "src": "ani"
+ },
+ {
+  "id": "kosciuki",
+  "name": {
+   "ru": "Костюки",
+   "be": "Косцюкі",
+   "en": "Kosciuki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.40177,
+  "lng": 27.32622,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0599-kosciuki",
+    "year": 1775,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1775",
+     "be": "інв. 1775",
+     "en": "inv. 1775"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 10,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Костюки Косцюкі Kosciuki",
+  "src": "ani"
+ },
+ {
+  "id": "nosiki",
+  "name": {
+   "ru": "Носики",
+   "be": "Носікі",
+   "en": "Nosiki"
+  },
+  "kind": {
+   "ru": "селение",
+   "be": "паселішча",
+   "en": "settlement"
+  },
+  "lat": 55.11676,
+  "lng": 28.47964,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0604-nosiki",
+    "year": 1780,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1780",
+     "be": "інв. 1780",
+     "en": "inv. 1780"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Носики Носікі Nosiki",
+  "src": "ani"
+ },
+ {
+  "id": "spaki",
+  "name": {
+   "ru": "Шпаки",
+   "be": "Шпакі",
+   "en": "Špaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.75657,
+  "lng": 26.84874,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0605-spaki",
+    "year": 1756,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1756",
+     "be": "інв. 1756",
+     "en": "inv. 1756"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Шпаки Шпакі Špaki",
+  "src": "ani"
+ },
+ {
+  "id": "mudrouka",
+  "name": {
+   "ru": "Мудровка",
+   "be": "Мудроўка",
+   "en": "Mudroŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.91582,
+  "lng": 27.36574,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0616-mudrouka",
+    "year": 1793,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1793",
+     "be": "інв. 1793",
+     "en": "inv. 1793"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Мудровка Мудроўка Mudroŭka",
+  "src": "ani"
+ },
+ {
+  "id": "zacyscje",
+  "name": {
+   "ru": "Зачистье",
+   "be": "Зачысцье",
+   "en": "Začysćje"
+  },
+  "kind": {
+   "ru": "селение",
+   "be": "паселішча",
+   "en": "settlement"
+  },
+  "lat": 55.08011,
+  "lng": 28.90076,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0617-zacyscje",
+    "year": 1765,
+    "kind": "list",
+    "label": {
+     "ru": "люстр. 1765",
+     "be": "люстр. 1765",
+     "en": "survey 1765"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Зачистье Зачысцье Začysćje",
+  "src": "ani"
+ },
+ {
+  "id": "ihryscie",
+  "name": {
+   "ru": "Игрище",
+   "be": "Ігрышче",
+   "en": "Ihryščie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.66307,
+  "lng": 28.762,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0617-ihryscie",
+    "year": 1765,
+    "kind": "list",
+    "label": {
+     "ru": "люстр. 1765",
+     "be": "люстр. 1765",
+     "en": "survey 1765"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Игрище Ігрышче Ihryščie",
+  "src": "ani"
+ },
+ {
+  "id": "pustosielje",
+  "name": {
+   "ru": "Пустоселье",
+   "be": "Пустоселье",
+   "en": "Pustosielje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.87157,
+  "lng": 28.05891,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0620-pustosielje",
+    "year": 1783,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1783",
+     "be": "інв. 1783",
+     "en": "inv. 1783"
+    },
+    "state": "indexed",
+    "n": 14,
+    "households": 13,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Пустоселье Pustosielje",
+  "src": "ani"
+ },
+ {
+  "id": "savina",
+  "name": {
+   "ru": "Савина",
+   "be": "Савіна",
+   "en": "Savina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.15278,
+  "lng": 30.5061,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0626-savina",
+    "year": 1749,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1749",
+     "be": "інв. 1749",
+     "en": "inv. 1749"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 7,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0627-savina",
+    "year": 1758,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1758",
+     "be": "інв. 1758",
+     "en": "inv. 1758"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Савина Савіна Savina",
+  "src": "ani"
+ },
+ {
+  "id": "sielniki",
+  "name": {
+   "ru": "Сельники",
+   "be": "Сельнікі",
+   "en": "Sielniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.80963,
+  "lng": 29.31187,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0626-sielniki",
+    "year": 1749,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1749",
+     "be": "інв. 1749",
+     "en": "inv. 1749"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Сельники Сельнікі Sielniki",
+  "src": "ani"
+ },
+ {
+  "id": "dretun",
+  "name": {
+   "ru": "Дретунь",
+   "be": "Дрэтунь",
+   "en": "Dretuń"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.68554,
+  "lng": 29.21118,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0626-dretun",
+    "year": 1749,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1749",
+     "be": "інв. 1749",
+     "en": "inv. 1749"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дретунь Дрэтунь Dretuń",
+  "src": "ani"
+ },
+ {
+  "id": "suchoruki",
+  "name": {
+   "ru": "Сухоруки",
+   "be": "Сухорукі",
+   "en": "Suchoruki"
+  },
+  "kind": {
+   "ru": "сельцо",
+   "be": "сяльцо",
+   "en": "small village"
+  },
+  "lat": 56.34874,
+  "lng": 29.2744,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0627-suchoruki",
+    "year": 1758,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1758",
+     "be": "інв. 1758",
+     "en": "inv. 1758"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Сухоруки Сухорукі Suchoruki",
+  "src": "ani"
+ },
+ {
+  "id": "sucharyski",
+  "name": {
+   "ru": "Сухаришки",
+   "be": "Сухарышкі",
+   "en": "Sucharyški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.93417,
+  "lng": 26.18806,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0629-sucharyski",
+    "year": 1775,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1775",
+     "be": "інв. 1775",
+     "en": "inv. 1775"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Сухаришки Сухарышкі Sucharyški",
+  "src": "ani"
+ },
+ {
+  "id": "olsanica",
+  "name": {
+   "ru": "Ольшаница",
+   "be": "Ольшаніца",
+   "en": "Olšanica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.33681,
+  "lng": 28.9594,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0630-olsanica",
+    "year": 1773,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1773",
+     "be": "інв. 1773",
+     "en": "inv. 1773"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 10,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Ольшаница Ольшаніца Olšanica",
+  "src": "ani"
+ },
+ {
+  "id": "bohorodzickoje",
+  "name": {
+   "ru": "Богородицкое",
+   "be": "Богородзіцкое",
+   "en": "Bohorodzickoje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.29568,
+  "lng": 28.88221,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0630-bohorodzickoje",
+    "year": 1773,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1773",
+     "be": "інв. 1773",
+     "en": "inv. 1773"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Богородицкое Богородзіцкое Bohorodzickoje",
+  "src": "ani"
+ },
+ {
+  "id": "bieloboki",
+  "name": {
+   "ru": "Белобоки",
+   "be": "Белобокі",
+   "en": "Biełoboki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.54851,
+  "lng": 27.28583,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0634-bieloboki",
+    "year": 1697,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1697",
+     "be": "інв. 1697",
+     "en": "inv. 1697"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 12,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Белобоки Белобокі Biełoboki",
+  "src": "ani"
+ },
+ {
+  "id": "dobrejka",
+  "name": {
+   "ru": "Добрейка",
+   "be": "Добрэйка",
+   "en": "Dobrejka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.22931,
+  "lng": 29.15949,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0638-dobrejka",
+    "year": 1783,
+    "kind": "list",
+    "label": {
+     "ru": "список 1783",
+     "be": "спіс 1783",
+     "en": "list 1783"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Добрейка Добрэйка Dobrejka",
+  "src": "ani"
+ },
+ {
+  "id": "lazarouscina",
+  "name": {
+   "ru": "Лазаровщина",
+   "be": "Лазароўшчіна",
+   "en": "Łazaroŭščina"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.435,
+  "lng": 27.03048,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0639-lazarouscina",
+    "year": 1788,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1788",
+     "be": "інв. 1788",
+     "en": "inv. 1788"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 4,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Лазаровщина Лазароўшчіна Łazaroŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "kurceucy",
+  "name": {
+   "ru": "Курчевцы",
+   "be": "Курчэўцы",
+   "en": "Kurčeŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.34568,
+  "lng": 23.81811,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0640-kurceucy",
+    "year": 1770,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1770",
+     "be": "інв. 1770",
+     "en": "inv. 1770"
+    },
+    "state": "indexed",
+    "n": 22,
+    "households": 31,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Курчевцы Курчэўцы Kurčeŭcy",
+  "src": "ani"
+ },
+ {
+  "id": "kurcoucy",
+  "name": {
+   "ru": "Курчовцы",
+   "be": "Курчоўцы",
+   "en": "Kurčoŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.920833,
+  "lng": 24.866389,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0641-kurcoucy",
+    "year": 1673,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1673",
+     "be": "інв. 1673",
+     "en": "inv. 1673"
+    },
+    "state": "indexed",
+    "n": 20,
+    "households": 24,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Курчовцы Курчоўцы Kurčoŭcy Курчовцы Мартиловцы",
+  "src": "ani"
+ },
+ {
+  "id": "volca",
+  "name": {
+   "ru": "Волча",
+   "be": "Волча",
+   "en": "Vołča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.69169,
+  "lng": 28.09839,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0648-volca",
+    "year": 1771,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1771",
+     "be": "інв. 1771",
+     "en": "inv. 1771"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 8,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Волча Vołča",
+  "src": "ani"
+ },
+ {
+  "id": "butouscina",
+  "name": {
+   "ru": "Бутовщина",
+   "be": "Бутоўшчіна",
+   "en": "Butoŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.17215,
+  "lng": 28.59728,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0648-butouscina",
+    "year": 1771,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1771",
+     "be": "інв. 1771",
+     "en": "inv. 1771"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Бутовщина Бутоўшчіна Butoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "audziejcyki",
+  "name": {
+   "ru": "Авдейчики",
+   "be": "Аўдзейчыкі",
+   "en": "Aŭdziejčyki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.35725,
+  "lng": 27.51417,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0674-audziejcyki",
+    "year": 1775,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1775",
+     "be": "інв. 1775",
+     "en": "inv. 1775"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0651-audziejcyki",
+    "year": 1781,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1781",
+     "be": "інв. 1781",
+     "en": "inv. 1781"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Авдейчики Аўдзейчыкі Aŭdziejčyki",
+  "src": "ani"
+ },
+ {
+  "id": "marki",
+  "name": {
+   "ru": "Марки",
+   "be": "Маркі",
+   "en": "Marki"
+  },
+  "kind": {
+   "ru": "колония",
+   "be": "калонія",
+   "en": "colony"
+  },
+  "lat": 55.36755,
+  "lng": 27.50672,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0674-marki",
+    "year": 1775,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1775",
+     "be": "інв. 1775",
+     "en": "inv. 1775"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0651-marki",
+    "year": 1781,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1781",
+     "be": "інв. 1781",
+     "en": "inv. 1781"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 9,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Марки Маркі Marki",
+  "src": "ani"
+ },
+ {
+  "id": "bryciki",
+  "name": {
+   "ru": "Бритики",
+   "be": "Брыцікі",
+   "en": "Bryciki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.33422,
+  "lng": 27.48325,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0651-bryciki",
+    "year": 1781,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1781",
+     "be": "інв. 1781",
+     "en": "inv. 1781"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Бритики Брыцікі Bryciki",
+  "src": "ani"
+ },
+ {
+  "id": "ponizje",
+  "name": {
+   "ru": "Понизье",
+   "be": "Понізье",
+   "en": "Poniźje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.37444,
+  "lng": 26.48389,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0656-ponizje",
+    "year": 1780,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1780",
+     "be": "інв. 1780",
+     "en": "inv. 1780"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Понизье Понізье Poniźje",
+  "src": "ani"
+ },
+ {
+  "id": "cel",
+  "name": {
+   "ru": "Цель",
+   "be": "Цэль",
+   "en": "Cel"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.39643,
+  "lng": 28.45588,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0657-cel",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 10,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Цель Цэль Cel Цель корчма мельница",
+  "src": "ani"
+ },
+ {
+  "id": "dukouka",
+  "name": {
+   "ru": "Дуковка",
+   "be": "Дукоўка",
+   "en": "Dukoŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.49764,
+  "lng": 28.38627,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0657-dukouka",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дуковка Дукоўка Dukoŭka",
+  "src": "ani"
+ },
+ {
+  "id": "casniki",
+  "name": {
+   "ru": "Чашники",
+   "be": "Чашнікі",
+   "en": "Čašniki"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.86228,
+  "lng": 29.16192,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0662-casniki",
+    "year": 1633,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1633",
+     "be": "інв. 1633",
+     "en": "inv. 1633"
+    },
+    "state": "indexed",
+    "n": 71,
+    "households": 117,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Чашники Чашнікі Čašniki Чашники слобода",
+  "src": "ani"
+ },
+ {
+  "id": "rohanovicy",
+  "name": {
+   "ru": "Рогановичи",
+   "be": "Рогановічы",
+   "en": "Rohanovičy"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 54.85502,
+  "lng": 29.19355,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0663-rohanovicy",
+    "year": 1632,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1632",
+     "be": "інв. 1632",
+     "en": "inv. 1632"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 13,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0662-rohanovicy",
+    "year": 1633,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1633",
+     "be": "інв. 1633",
+     "en": "inv. 1633"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 15,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Рогановичи Рогановічы Rohanovičy",
+  "src": "ani"
+ },
+ {
+  "id": "lucik",
+  "name": {
+   "ru": "Лутик",
+   "be": "Луцік",
+   "en": "Łucik"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.88332,
+  "lng": 29.23724,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0663-lucik",
+    "year": 1632,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1632",
+     "be": "інв. 1632",
+     "en": "inv. 1632"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Лутик Луцік Łucik",
+  "src": "ani"
+ },
+ {
+  "id": "siabry",
+  "name": {
+   "ru": "Сябры",
+   "be": "Сябры",
+   "en": "Siabry"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 54.78818,
+  "lng": 28.9697,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0663-siabry",
+    "year": 1632,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1632",
+     "be": "інв. 1632",
+     "en": "inv. 1632"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Сябры Siabry",
+  "src": "ani"
+ },
+ {
+  "id": "zadory",
+  "name": {
+   "ru": "Задоры",
+   "be": "Задоры",
+   "en": "Zadory"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 55.36194,
+  "lng": 29.19306,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0667-zadory",
+    "year": 1693,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1693",
+     "be": "інв. 1693",
+     "en": "inv. 1693"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 10,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Задоры Zadory",
+  "src": "ani"
+ },
+ {
+  "id": "mikitki",
+  "name": {
+   "ru": "Микитки",
+   "be": "Мікіткі",
+   "en": "Mikitki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.99111,
+  "lng": 26.83889,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0668-mikitki",
+    "year": 1777,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1777",
+     "be": "інв. 1777",
+     "en": "inv. 1777"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 10,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Микитки Мікіткі Mikitki",
+  "src": "ani"
+ },
+ {
+  "id": "dohieli",
+  "name": {
+   "ru": "Догели",
+   "be": "Догелі",
+   "en": "Dohieli"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.7351,
+  "lng": 24.68137,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0668-dohieli",
+    "year": 1777,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1777",
+     "be": "інв. 1777",
+     "en": "inv. 1777"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Догели Догелі Dohieli",
+  "src": "ani"
+ },
+ {
+  "id": "michalevicy",
+  "name": {
+   "ru": "Михалевичи",
+   "be": "Міхалевічы",
+   "en": "Michalevičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.4327,
+  "lng": 27.6834,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0675-michalevicy",
+    "year": 1749,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1749",
+     "be": "інв. 1749",
+     "en": "inv. 1749"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 15,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0676-michalevicy",
+    "year": 1755,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1755",
+     "be": "інв. 1755",
+     "en": "inv. 1755"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 15,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Михалевичи Міхалевічы Michalevičy",
+  "src": "ani"
+ },
+ {
+  "id": "zadoscienje",
+  "name": {
+   "ru": "Задощенье",
+   "be": "Задошченье",
+   "en": "Zadoščieńje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.40027,
+  "lng": 27.69954,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0676-zadoscienje",
+    "year": 1755,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1755",
+     "be": "інв. 1755",
+     "en": "inv. 1755"
+    },
+    "state": "indexed",
+    "n": 40,
+    "households": 54,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Задощенье Задошченье Zadoščieńje",
+  "src": "ani"
+ },
+ {
+  "id": "zaulok",
+  "name": {
+   "ru": "Заулок",
+   "be": "Заулок",
+   "en": "Zaułok"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.19944,
+  "lng": 28.27667,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0685-zaulok",
+    "year": 1761,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1761",
+     "be": "інв. 1761",
+     "en": "inv. 1761"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 10,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Заулок Zaułok",
+  "src": "ani"
+ },
+ {
+  "id": "ejnarovicy",
+  "name": {
+   "ru": "Эйнаровичи",
+   "be": "Эйнаровічы",
+   "en": "Ejnarovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.28898,
+  "lng": 27.67705,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0689-ejnarovicy",
+    "year": 1774,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1774",
+     "be": "інв. 1774",
+     "en": "inv. 1774"
+    },
+    "state": "indexed",
+    "n": 30,
+    "households": 28,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Эйнаровичи Эйнаровічы Ejnarovičy",
+  "src": "ani"
+ },
+ {
+  "id": "zvierynicy",
+  "name": {
+   "ru": "Звериничи",
+   "be": "Зверынічы",
+   "en": "Zvieryničy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.26557,
+  "lng": 27.72142,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0689-zvierynicy",
+    "year": 1774,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1774",
+     "be": "інв. 1774",
+     "en": "inv. 1774"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 10,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Звериничи Зверынічы Zvieryničy",
+  "src": "ani"
+ },
+ {
+  "id": "barcieli",
+  "name": {
+   "ru": "Бартели",
+   "be": "Барцелі",
+   "en": "Barcieli"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.18615,
+  "lng": 24.66491,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0691-barcieli",
+    "year": 1755,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1755",
+     "be": "інв. 1755",
+     "en": "inv. 1755"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Бартели Барцелі Barcieli",
+  "src": "ani"
+ },
+ {
+  "id": "jabloniec",
+  "name": {
+   "ru": "Яблонец",
+   "be": "Яблонец",
+   "en": "Jabłoniec"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 56.33454,
+  "lng": 28.44964,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0694-jabloniec",
+    "year": 1731,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1731",
+     "be": "інв. 1731",
+     "en": "inv. 1731"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Яблонец Jabłoniec",
+  "src": "ani"
+ },
+ {
+  "id": "jerastouka",
+  "name": {
+   "ru": "Ерастовка",
+   "be": "Ерастоўка",
+   "en": "Jerastoŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 56.00971,
+  "lng": 29.28192,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0696-jerastouka",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 7,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Ерастовка Ерастоўка Jerastoŭka",
+  "src": "ani"
+ },
+ {
+  "id": "juchnouscina",
+  "name": {
+   "ru": "Юхновщина",
+   "be": "Юхноўшчіна",
+   "en": "Juchnoŭščina"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 55.04887,
+  "lng": 27.92849,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0696-juchnouscina",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Юхновщина Юхноўшчіна Juchnoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "kryviec",
+  "name": {
+   "ru": "Кривец",
+   "be": "Крывец",
+   "en": "Kryviec"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 54.26563,
+  "lng": 27.58547,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0696-kryviec",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Кривец Крывец Kryviec",
+  "src": "ani"
+ },
+ {
+  "id": "mozujki",
+  "name": {
+   "ru": "Можуйки",
+   "be": "Можуйкі",
+   "en": "Možujki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.23,
+  "lng": 28.39083,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0700-mozujki",
+    "year": 1745,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1745",
+     "be": "інв. 1745",
+     "en": "inv. 1745"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 5,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Можуйки Можуйкі Možujki",
+  "src": "ani"
+ },
+ {
+  "id": "jatra",
+  "name": {
+   "ru": "Ятра",
+   "be": "Ятра",
+   "en": "Jatra"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 53.42079,
+  "lng": 25.79136,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0708-jatra",
+    "year": 1769,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1769",
+     "be": "інв. 1769",
+     "en": "inv. 1769"
+    },
+    "state": "indexed",
+    "n": 25,
+    "households": 24,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0707-jatra",
+    "year": 1816,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1816",
+     "be": "інв. 1816",
+     "en": "inv. 1816"
+    },
+    "state": "indexed",
+    "n": 39,
+    "households": 26,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Ятра Jatra",
+  "src": "ani"
+ },
+ {
+  "id": "kolmackouscina",
+  "name": {
+   "ru": "Колмацковщина",
+   "be": "Колмацкоўшчіна",
+   "en": "Kołmackoŭščina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.42817,
+  "lng": 25.80662,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0707-kolmackouscina",
+    "year": 1816,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1816",
+     "be": "інв. 1816",
+     "en": "inv. 1816"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 6,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Колмацковщина Колмацкоўшчіна Kołmackoŭščina",
+  "src": "ani"
+ },
+ {
+  "id": "daniejki",
+  "name": {
+   "ru": "Данейки",
+   "be": "Данейкі",
+   "en": "Daniejki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.38568,
+  "lng": 25.74153,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0708-daniejki",
+    "year": 1769,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1769",
+     "be": "інв. 1769",
+     "en": "inv. 1769"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 16,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "ani-ANI-0707-daniejki",
+    "year": 1816,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1816",
+     "be": "інв. 1816",
+     "en": "inv. 1816"
+    },
+    "state": "indexed",
+    "n": 33,
+    "households": 23,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Данейки Данейкі Daniejki",
+  "src": "ani"
+ },
+ {
+  "id": "koncevicy",
+  "name": {
+   "ru": "Концевичи",
+   "be": "Концэвічы",
+   "en": "Koncevičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.40261,
+  "lng": 25.81432,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0708-koncevicy",
+    "year": 1769,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1769",
+     "be": "інв. 1769",
+     "en": "inv. 1769"
+    },
+    "state": "indexed",
+    "n": 24,
+    "households": 21,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Концевичи Концэвічы Koncevičy",
+  "src": "ani"
  }
 ]

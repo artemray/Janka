@@ -1,0 +1,76 @@
+{
+ "id": "horiany-ziemianskije",
+ "name": {
+  "ru": "Горяны Земянские",
+  "be": "Горяны Земянскіе",
+  "en": "Horiany Ziemianskije"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Горяны Земянские Горяны Земянскіе Horiany Ziemianskije",
+ "docs": [
+  {
+   "key": "ani-ANI-0106-horiany-ziemianskije",
+   "type": "list",
+   "sheet": "",
+   "kind": "list",
+   "tab": {
+    "ru": "Список",
+    "be": "Спіс",
+    "en": "List"
+   },
+   "title": {
+    "ru": "Список (публикация Е. К. Анищенко)",
+    "be": "Спіс (публікацыя Я. К. Анішчанкі)",
+    "en": "List (published by Y. Anishchenko)"
+   },
+   "year": "1926",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Горяны Земянские"
+    ]
+   },
+   "description": {
+    "ru": "«ГОРАНЫ В ОРШАНСКОМ РАЙОНЕ 1926 г.». НАРБ, ф. 30, оп. 2, д. 6340. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«ГОРАНЫ В ОРШАНСКОМ РАЙОНЕ 1926 г.». НАРБ, ф. 30, оп. 2, д. 6340. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«ГОРАНЫ В ОРШАНСКОМ РАЙОНЕ 1926 г.». НАРБ, ф. 30, оп. 2, д. 6340. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Горяны Земянские 1926 г. 89 дв. 231 м. 254 ж. НАРБ, ф. 30, оп. 2, д. 6340, л. 163-164",
+    "leaves": "161-162"
+   },
+   "households": 89,
+   "siblings": [
+    "horiany-ziemianskije"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0106.csv"
+   },
+   "sources": [
+    {
+     "code": "НАРБ, ф. 30, оп. 2, д. 6340",
+     "doc": "ГОРАНЫ В ОРШАНСКОМ РАЙОНЕ 1926 г. — публикация Е. К. Анищенко, 10.02.2018",
+     "years": "1926",
+     "leaves": "лл. 161-162",
+     "records": "записей 171",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/goryany_zemyanskie.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/goryany_zemyanskie.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/goryany_zemyanskie.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Горецкий уезд, Могилёвская губерния",
+  "be": "Горецкий павет, Могилёвская губерня",
+  "en": "Горецкий uezd, Могилёвская governorate"
+ }
+}

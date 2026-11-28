@@ -45,12 +45,18 @@
   });
   /* документы деревень: один документ (инвентарь, сказка) может делиться на несколько деревень — грузим его один раз */
   const vdocs = {};
-  await pool(vills.filter((x) => x.page), 6, async (vv) => {
+  /* места только из публикаций Анищенко — не грузим их JSON по одному, записи берём одним файлом ниже */
+  await pool(vills.filter((x) => x.page && !(x.revisions || []).every((r) => String(r.key).startsWith('ani-'))), 6, async (vv) => {
     const vd = await loadJSON(`data/villages/${encodeURIComponent(vv.id)}.json`);
-    (vd.docs || []).forEach((d) => { const k = d.csv.zhiteli; (vdocs[k] = vdocs[k] || { d, vs: [] }).vs.push({ vv, d }); });
+    (vd.docs || []).filter((d) => d.type !== 'list').forEach((d) => { const k = d.csv.zhiteli; (vdocs[k] = vdocs[k] || { d, vs: [] }).vs.push({ vv, d }); });
   });
   Object.entries(vdocs).forEach(([k, { d, vs }]) => jobs.push({ key: `v:${k}`, local: () => loadCSV(k), sheet: d.sheet && (() => loadSheet(d.sheet, 'Жители', 'ID')),
     make: (rows) => vs.flatMap(({ vv, d: dd }) => { const rr = rows.filter((r) => dd.filter.vals.includes(r[dd.filter.col] || '') && (!dd.filter.year || r['Год'] === dd.filter.year)); return dd.type === 'inventory' ? invRows(vv, dd, rr) : revRows(vv, rr); }) }));
+  /* публикации Е. К. Анищенко: один файл на все вошедшие места */
+  const vById = Object.fromEntries(vills.map((x) => [x.id, x]));
+  jobs.push({ key: 'ani', local: () => loadCSV('data/docs/ani/poisk.csv'), make: (rows) => rows.filter((r) => vById[r['Место (id)']]).map((r) => { const vv = vById[r['Место (id)']];
+    return { tp: 'inv', href: `derevnja.html?v=${encodeURIComponent(vv.id)}`, pname: pick(vv.name), date: r['Год'], ok: isChecked(r), a: [r['Фамилия'], r['Имя']].filter(Boolean).join(' '), b: r['Семья и прочее'], c: r['Населённый пункт'], s: r['Лист'] || '',
+      words: words([r['Как у автора'], r['Фамилия'], r['Имя']].join(' ')), lw: words(r['Населённый пункт'] || '').concat(pw(vv)) }; }) });
   let done = 0;
   await pool(jobs, 10, async (j) => { parts[j.key] = j.make(await j.local()); done++; if (done % 10 === 0) $('count').textContent = `${t('loading')} ${Math.round(done / jobs.length * 100)}%`; });
   all = flat();

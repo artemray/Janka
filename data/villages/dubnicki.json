@@ -1,0 +1,76 @@
+{
+ "id": "dubnicki",
+ "name": {
+  "ru": "Дубнички",
+  "be": "Дубнічкі",
+  "en": "Dubnički"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "gentry hamlet"
+ },
+ "parish": null,
+ "alt": "Дубнички Дубнічкі Dubnički",
+ "docs": [
+  {
+   "key": "ani-ANI-0548-dubnicki",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1769",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Дубнички"
+    ]
+   },
+   "description": {
+    "ru": "«Свирь Островинский инвентарь 1769 в Ошмянском повете владение Алоиз Сулистровский». НИАБ, ф. 1776, оп. 1, д. 4. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Свирь Островинский инвентарь 1769 в Ошмянском повете владение Алоиз Сулистровский». НИАБ, ф. 1776, оп. 1, д. 4. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Свирь Островинский инвентарь 1769 в Ошмянском повете владение Алоиз Сулистровский». НИАБ, ф. 1776, оп. 1, д. 4. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Дубнички 3 дв.",
+    "leaves": "417-420"
+   },
+   "households": 3,
+   "siblings": [
+    "dubnicki"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0548.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1776, оп. 1, д. 4",
+     "doc": "Свирь Островинский инвентарь 1769 в Ошмянском повете владение Алоиз Сулистровский — публикация Е. К. Анищенко, 08.02.2019",
+     "years": "1769",
+     "leaves": "лл. 417-420",
+     "records": "записей 28",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/dubniczki.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/dubniczki.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/dubniczki.html"
+   }
+  }
+ ],
+ "region": {
+  "ru": "Дисненский уезд, Виленская губерния",
+  "be": "Дисненский павет, Виленская губерня",
+  "en": "Дисненский uezd, Виленская governorate"
+ }
+}
