@@ -434,3 +434,15 @@ th { font-size: 11px; }
 .mem-dlg h2 { margin: 0 0 4px; }
 .recent li a { color: var(--ink); text-decoration-color: var(--line); text-underline-offset: 3px; }
 .recent li a:hover { text-decoration-color: var(--ink); }
+
+/* шаги от места к храму прихода */
+.step { position: absolute; display: block; color: var(--ink2); opacity: 0; animation: stepIn .25s ease-out forwards; pointer-events: none; }
+.step.still, .step-dest.still { animation: none; opacity: .55; }
+.step-dest.still { opacity: 1; }
+@keyframes stepIn { 0% { opacity: 0; } 60% { opacity: .9; } 100% { opacity: .55; } }
+.step-dest { position: absolute; transform: translate(-50%, -50%); display: flex; align-items: center; gap: 5px; opacity: 0; animation: destIn .4s ease-out forwards; cursor: pointer; white-space: nowrap; }
+.step-dest .badge { box-shadow: 0 0 0 2px var(--paper), 0 3px 8px rgba(43,39,35,.35); }
+.step-dest .lbl { font: italic 13px/1.3 var(--serif); color: var(--ink); background: rgba(255,253,248,.92); border-radius: 6px; padding: 0 6px; }
+@keyframes destIn { from { opacity: 0; transform: translate(-50%, -50%) scale(.6); } to { opacity: 1; transform: translate(-50%, -50%) scale(1); } }
+.card .walk { display: block; margin-top: 4px; font-size: 13px; color: var(--teal); }
+@media (prefers-reduced-motion: reduce) { .step, .step-dest { animation: none; opacity: .55; } .step-dest { opacity: 1; } }

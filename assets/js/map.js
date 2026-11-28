@@ -126,6 +126,32 @@
       ${z >= 11 ? `<span class="lbl vl">${esc(pick(v.name))}</span>` : ''}</button>`;
   }
   const layer = L.layerGroup().addTo(map);
+  /* шаги от места к храму его прихода (только если приход отмечен) — решение автора 28.11 */
+  const trail = L.layerGroup().addTo(map);
+  let trailFor = null;
+  const kmBetween = (a, b) => { const R = 6371, r = Math.PI / 180, dl = (b.lat - a.lat) * r, dn = (b.lng - a.lng) * r;
+    const h = Math.sin(dl / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dn / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(h)); };
+  const parishOf = (v) => { const c = v && v.parish && places.find((p) => p.id === v.parish); return c && c.lat != null && c.lng != null ? c : null; };
+  const FOOT = '<svg width="7" height="11" viewBox="0 0 7 11" aria-hidden="true"><ellipse cx="3.5" cy="4" rx="3" ry="3.8" fill="currentColor"/><ellipse cx="3.5" cy="9.3" rx="2.1" ry="1.6" fill="currentColor"/></svg>';
+  function drawTrail() {
+    trail.clearLayers && trail.clearLayers();
+    const v = mode === 'v' && selected && villages.find((x) => x.id === selected);
+    const c = parishOf(v);
+    if (!v || !c || v.lat == null) { trailFor = null; return; }
+    const animate = trailFor !== v.id; trailFor = v.id;
+    const a = map.latLngToLayerPoint([v.lat, v.lng]), b = map.latLngToLayerPoint([c.lat, c.lng]);
+    const px = Math.hypot(b.x - a.x, b.y - a.y);
+    const ang = Math.atan2(b.x - a.x, -(b.y - a.y)) * 180 / Math.PI;
+    const n = Math.min(160, Math.floor((px - 24) / 13));
+    for (let i = 1; i <= n; i++) {
+      const k = (12 + i * (px - 24) / (n + 1)) / px;
+      const ll = [v.lat + (c.lat - v.lat) * k, v.lng + (c.lng - v.lng) * k];
+      const icon = L.divIcon({ className: '', iconSize: [0, 0], html: `<span class="step${animate ? '' : ' still'}" style="transform:translate(-50%,-50%) rotate(${ang.toFixed(1)}deg) translateX(${i % 2 ? 2.6 : -2.6}px);animation-delay:${Math.round(i * 2400 / (n + 1))}ms">${FOOT}</span>` });
+      L.marker(ll, { icon, interactive: false, zIndexOffset: -100 }).addTo(trail);
+    }
+    const dest = L.divIcon({ className: '', iconSize: [0, 0], html: `<span class="step-dest${animate ? '' : ' still'}" style="animation-delay:${animate ? 2400 : 0}ms" title="${esc(pick(c.name))}">${riteBadge(c.rite, 20)}</span>` });
+    L.marker([c.lat, c.lng], { icon: dest, zIndexOffset: 900 }).addTo(trail).on('click', () => { mode = 'c'; history.replaceState(null, '', location.pathname); drawModes(); drawLegend(); select(c.id); });
+  }
   /* на карту — только места с координатами; без них приход есть в поиске и на своей странице */
   const onMap = (list) => list.filter((p) => p.lat != null && p.lng != null && inYears(p) && inKind(p));
   function drawMarkers() {
@@ -153,7 +179,7 @@
           map.fitBounds(L.latLngBounds(g.items.map((o) => [o.p.lat, o.p.lng])).pad(0.8), { maxZoom: 18 });
         });
       }
-    });    requestAnimationFrame(declutter);
+    });    drawTrail(); requestAnimationFrame(declutter);
   }
   /* подписи не налезают друг на друга и на кружки: сначала выбранное место, потом — где больше записей; лишние подписи скрываются до приближения */
   function declutter() {
@@ -178,7 +204,12 @@
 
   async function select(id) {
     selected = id; factIndex = 0; drawMarkers();
-    if (mode === 'v') { renderVillage(villages.find((x) => x.id === id)); return; }
+    if (mode === 'v') {
+      const v = villages.find((x) => x.id === id), c = parishOf(v);
+      renderVillage(v);
+      if (c && v.lat != null && map.getBounds && !map.getBounds().contains([c.lat, c.lng])) map.fitBounds(L.latLngBounds([[v.lat, v.lng], [c.lat, c.lng]]).pad(0.35), { maxZoom: map.getZoom() });
+      return;
+    }
     const p = places.find((x) => x.id === id);
     if (!parishCache[id]) { try { parishCache[id] = await loadParish(id); } catch (e) { parishCache[id] = { finds: [] }; } }
     renderCard(p, parishCache[id]);
@@ -241,11 +272,19 @@
     const last = done[done.length - 1];
     const pct = Math.round(revShare(v) * 100);
     const parish = places.find((p) => p.id === v.parish);
+    const pc = parishOf(v);
+    let walk = '';
+    if (pc && v.lat != null) {
+      const km = kmBetween(v, pc), min = Math.max(5, Math.round(km / 4.5 * 60 / 5) * 5), h = Math.floor(min / 60), m = min % 60;
+      const tm = LANG === 'en' ? (h ? `${h} h ${m ? m + ' min' : ''}` : `${m} min`) : LANG === 'be' ? (h ? `${h} гадз ${m ? m + ' хв' : ''}` : `${m} хв`) : (h ? `${h} ч ${m ? m + ' мин' : ''}` : `${m} мин`);
+      const d = km < 10 ? km.toFixed(1).replace('.', LANG === 'en' ? '.' : ',') : Math.round(km);
+      walk = `<span class="walk">${esc((LANG === 'en' ? `to the church ≈ ${d} km in a straight line · about ${tm.trim()} on foot` : LANG === 'be' ? `да храма ≈ ${d} км па прамой · каля ${tm.trim()} пешшу` : `до храма ≈ ${d} км по прямой · около ${tm.trim()} пешком`))}</span>`;
+    }
     const lstStat = last && last.m == null && last.f == null;
     const stats = last ? `<dl class="stats">${(lstStat ? [['hh', last.households], ['recsW', last.n]] : [['hh', last.households], ['men', last.m], ['women', last.f]]).map(([k, n]) => `<div><dt>${esc(t(k))}</dt><dd>${n == null ? '—' : Number(n).toLocaleString('ru-RU')}</dd></div>`).join('')}</dl>
       <span class="byrev">${esc((last.kind === 'inv' ? t('byInv') : last.kind === 'list' ? t('byList') : t('byRev')).replace('%', last.year))}</span>` : '';
     card.innerHTML = `
-      <div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="15" height="15"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(pick(v.name))}</h2><span class="church">${esc(pick(v.kind))}${parish ? ` · ${esc(t('parishWord'))}: <a href="#" data-goto="${esc(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</span></div>
+      <div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="15" height="15"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(pick(v.name))}</h2><span class="church">${esc(pick(v.kind))}${parish ? ` · ${esc(t('parishWord'))}: <a href="#" data-goto="${esc(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</span>${walk}</div>
       <span class="status"><span class="dot" style="background:conic-gradient(var(--teal) 0 ${pct}%, #CFC4AC 0)"></span>${esc(t('revOf').replace('%', done.length).replace('#', revs.length))}</span>
       <div class="revs"><span class="revs-t">${esc(t('revTitle'))}</span><div>${revs.map((r) => `<span class="rv ${r.state === 'indexed' ? 'idx' : r.state === 'lost' ? 'lost' : 'ex'}" title="${esc(t(r.state === 'indexed' ? 'vIdx' : r.state === 'lost' ? 'vLost' : 'vEx'))}">${esc(r.label ? (typeof r.label === 'object' ? pick(r.label) : r.label) : r.year)}</span>`).join('')}</div></div>
       ${stats}
