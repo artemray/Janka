@@ -199,11 +199,11 @@ td.nowrap { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .modes .mi { flex: none; }
 .modes button[aria-selected="true"] .mi { color: var(--red); }
 .modes button[data-m="v"][aria-selected="true"] .mi { color: var(--teal); }
-.vdot { display: block; border-radius: 50%; position: relative; box-shadow: 0 0 0 1.5px #3E5A5F, 0 2px 6px rgba(43,39,35,.3); }
+.vdot { display: block; border-radius: 50%; position: relative; box-shadow: 0 0 0 1.2px #3E5A5F, 0 2px 5px rgba(43,39,35,.3); }
 .vdot::after { content: ''; position: absolute; inset: 22%; border-radius: 50%; background: var(--paper); }
 .vmk.sel .vdot { box-shadow: 0 0 0 2.5px var(--ink), 0 3px 8px rgba(43,39,35,.4); }
 .mk .lbl.vl { font-size: 13px; }
-.vcl { width: 30px; height: 30px; font-size: 13px; border-color: var(--teal); }
+.vcl { width: 21px; height: 21px; font-size: 10.5px; border-width: 2px; border-color: var(--teal); }
 .revs { display: flex; flex-direction: column; gap: 6px; }
 .revs-t { font-size: 12px; color: var(--muted); }
 .revs > div { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -432,3 +432,5 @@ th { font-size: 11px; }
 .mem-dlg { width: min(640px, calc(100vw - 32px)); }
 .mem-dlg .mem-form { box-shadow: none; padding: 0; margin: 0; max-width: none; }
 .mem-dlg h2 { margin: 0 0 4px; }
+.recent li a { color: var(--ink); text-decoration-color: var(--line); text-underline-offset: 3px; }
+.recent li a:hover { text-decoration-color: var(--ink); }

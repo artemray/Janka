@@ -87,7 +87,8 @@
     history.replaceState(null, '', mode === 'v' ? '#villages' : location.pathname + location.search);
     selected = null; drawModes(); drawLegend(); fitAll(); start();
   });
-  document.getElementById('recent').innerHTML = recent.map((r) => `<li>${esc(r.title)}<span>${esc(r.code)}</span></li>`).join('');
+  window.addEventListener('hashchange', () => { if ((location.hash === '#villages') !== (mode === 'v')) location.reload(); });
+  document.getElementById('recent').innerHTML = recent.map((r) => `<li>${r.href ? `<a href="${esc(r.href)}">${esc(pick(r.title))}</a>` : esc(pick(r.title))}<span>${esc(pick(r.code))}</span></li>`).join('');
 
   const parishCache = {};
   let selected = null; let factIndex = 0;
@@ -117,7 +118,7 @@
   /* деревня: простой кружок, кольцо — доля проиндексированных ревизий */
   const revShare = (v) => { const r = v.revisions || []; return r.length ? r.filter((x) => x.state === 'indexed').length / r.length : 0; };
   function villageHtml(v, sel, z) {
-    const size = z >= 11 ? (sel ? 30 : 22) : z >= 9 ? (sel ? 20 : 14) : 10;
+    const size = z >= 11 ? (sel ? 21 : 15) : z >= 9 ? (sel ? 14 : 10) : 7; /* на 30% меньше (решение автора 28.11) */
     const pct = Math.round(revShare(v) * 100);
     const n = (v.revisions || []).reduce((a, r) => a + (r.state === 'indexed' ? r.n || (r.m || 0) + (r.f || 0) : 0), 0);
     return `<button type="button" class="mk vmk${sel ? ' sel' : ''}" data-pr="${sel ? 1e9 : n}" style="transform:translate(-50%, -${size / 2}px)" aria-label="${esc(pick(v.name))}" title="${esc(pick(v.name))}">
