@@ -1,4 +1,4 @@
-/* Воспоминания посетителей: вкладка у храмов и мест, «Мои воспоминания» и проверка в аккаунте.
+/* Воспоминания посетителей: у мест (деревень) — среди находок (у храмов не показываются, решение автора 28.11), «Мои воспоминания» и проверка в аккаунте.
    Firestore, коллекция stories: { target 'p:<приход>' | 'v:<место>', targetName {lang: название}, title, text,
    authorUid, authorName ('' — без имени), status pending|published|rejected, createdAt, lang, reviewedAt }.
    Публикуются только после проверки (решение автора 28.11.2026). Правила доступа — firestore.rules. */
@@ -57,6 +57,7 @@ let F, db, ctx;
   F = await import(ctx.base + 'firebase-firestore.js');
   db = F.getFirestore(ctx.app);
   if (sec) placeSection();
+  else if (document.getElementById('finds') && targetId().startsWith('v:')) villageMode();
   if (acc) ctx.A.onAuthStateChanged(ctx.auth, (u) => accountSections(u));
 })();
 
@@ -79,6 +80,36 @@ async function placeSection() {
   } catch (e) { list.innerHTML = `<p class="mem-none">${esc(S.none)}</p>`; }
   sec.querySelector('.mem-add').addEventListener('click', () => openForm(target));
 }
+/* страница места: воспоминания — карточками среди находок, кнопка «Добавить» у названия, форма в окне */
+async function villageMode() {
+  const target = targetId();
+  const JF = window.JankaFinds = window.JankaFinds || { mem: [] };
+  try {
+    const snap = await F.getDocs(F.query(F.collection(db, 'stories'), F.where('target', '==', target), F.where('status', '==', 'published')));
+    JF.mem = snap.docs.map((d) => ({ ...d.data(), mem: true })).sort(byDate);
+    if (JF.redraw) JF.redraw();
+  } catch (e) {}
+  const hero = document.getElementById('hero');
+  const put = () => {
+    if (!hero.querySelector('h1') || hero.querySelector('.mem-add-top')) return !!hero.querySelector('.mem-add-top');
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'btn-line mem-add-top'; b.textContent = '+ ' + S.add;
+    b.addEventListener('click', () => openDialog(target)); hero.appendChild(b); return true;
+  };
+  if (!put()) new MutationObserver((_, o) => { if (put()) o.disconnect(); }).observe(hero, { childList: true, subtree: true });
+}
+function openDialog(target) {
+  if (!ctx.auth.currentUser) return window.JankaLogin();
+  let d = document.getElementById('mem-dlg');
+  if (!d) {
+    d = document.createElement('dialog'); d.id = 'mem-dlg'; d.className = 'acct-dlg mem-dlg';
+    d.innerHTML = `<button type="button" class="al-x" aria-label="${esc(S.cancel)}">×</button><h2>${esc(S.add)}</h2><p class="mem-lead">${esc(S.lead)}</p><div class="mem-form"></div>`;
+    document.body.appendChild(d);
+    d.querySelector('.al-x').addEventListener('click', () => d.close());
+  }
+  const box = d.querySelector('.mem-form');
+  d.showModal();
+  formInto(box, target, () => d.close());
+}
 function card(s) {
   const long = (s.text || '').length > 700;
   return `<article class="mem-card${long ? '' : ' open'}"><h3>${esc(s.title || '')}</h3><div class="mem-text">${paras(s.text)}</div>
@@ -86,10 +117,13 @@ function card(s) {
     <p class="mem-by">${esc(s.authorName || S.anonName)} · ${esc(fmt(s.createdAt))}</p></article>`;
 }
 function openForm(target) {
-  const u = ctx.auth.currentUser;
-  if (!u) return window.JankaLogin();
+  if (!ctx.auth.currentUser) return window.JankaLogin();
   const box = sec.querySelector('.mem-form');
   box.hidden = false;
+  formInto(box, target, () => { box.hidden = true; box.innerHTML = ''; });
+}
+function formInto(box, target, onCancel) {
+  const u = ctx.auth.currentUser;
   if (!u.emailVerified) { box.innerHTML = `<p class="al-msg">${esc(S.verify)}</p>`; return; }
   box.innerHTML = `<form>
       <label>${esc(S.fTitle)}<input name="title" maxlength="150" placeholder="${esc(S.fTitlePh)}"></label>
@@ -100,7 +134,7 @@ function openForm(target) {
       <div class="mem-btns"><button type="submit" class="al-main">${esc(S.send)}</button><button type="button" class="linkbtn" data-c>${esc(S.cancel)}</button></div>
     </form>`;
   const f = box.querySelector('form'), msg = box.querySelector('.al-msg');
-  box.querySelector('[data-c]').addEventListener('click', () => { box.hidden = true; box.innerHTML = ''; });
+  box.querySelector('[data-c]').addEventListener('click', onCancel);
   f.title.focus();
   f.addEventListener('submit', async (ev) => {
     ev.preventDefault();

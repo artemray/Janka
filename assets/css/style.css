@@ -122,7 +122,7 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; padding-bottom: 2
 .finds-head .linkbtn { font-size: 13px; }
 .finds-head h2 { margin: 0; font: 700 17px var(--serif); }
 .linkbtn { border: 0; background: none; color: var(--teal); font-size: 14px; min-height: 36px; padding: 0 4px; }
-.finds { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 10px; margin-bottom: 18px; }
+.finds { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 10px; margin-bottom: 18px; }
 .find { position: relative; }
 .find > button { width: 100%; height: 104px; overflow: hidden; display: flex; flex-direction: column; gap: 2px; padding: 8px 12px; text-align: left; background: var(--paper); border: 0; border-radius: 12px; box-shadow: 0 1px 0 var(--line); }
 .find .top { display: flex; justify-content: space-between; gap: 8px; width: 100%; font-size: 11px; color: var(--muted); }
@@ -418,3 +418,17 @@ th { font-size: 11px; }
 .ava-pick button[aria-pressed="true"] { border-color: var(--teal); }
 .ava-pick img { display: block; width: 48px; height: 48px; border-radius: 50%; }
 .ava-pick[hidden] { display: none; }
+
+/* страница места: описание документа мельче, воспоминания среди находок, кнопка у названия */
+.ddesc p { font-size: 13.5px !important; line-height: 1.5 !important; color: var(--ink2); }
+.vhero { justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.vhero .mem-add-top { flex: none; margin: 0; padding: 0 18px; min-height: 40px; background: var(--paper); font: inherit; font-size: 14.5px; cursor: pointer; }
+.tag-mem { color: var(--teal); }
+.mem-find .txt b { font-weight: 700; }
+.find .pop h3 { margin: 0; font: 700 15px/1.3 var(--serif); }
+.find .pop .mtxt { max-height: 320px; overflow: auto; font: 13px/1.5 var(--serif); }
+.find .pop .mtxt p { margin: 0 0 .5em; }
+#rev-sec > details.byplace:first-of-type { margin-top: 18px; }
+.mem-dlg { width: min(640px, calc(100vw - 32px)); }
+.mem-dlg .mem-form { box-shadow: none; padding: 0; margin: 0; max-width: none; }
+.mem-dlg h2 { margin: 0 0 4px; }

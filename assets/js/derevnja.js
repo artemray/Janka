@@ -60,24 +60,44 @@
   const seen = new Set();
   const finds = docs.flatMap((d) => (d.finds || []).filter((x) => findFits(d, x)).map((x) => [mine(d, x) ? 0 : 1, x])).sort((a, b) => a[0] - b[0]).map((p) => p[1])
     .filter((x) => { const k = x.text.ru; if (seen.has(k)) return false; seen.add(k); return true; });
-  if (finds.length) {
-    $('finds-sec').hidden = false; $('finds-title').textContent = t('finds') + ':'; $('more-finds').textContent = t('moreFinds');
-    $('more-finds').hidden = finds.length <= 3;
-    let off = 0;
-    const draw = () => {
-      $('finds').innerHTML = [0, 1, 2].slice(0, Math.min(3, finds.length)).map((k) => {
-        const x = finds[(off + k) % finds.length];
-        const top = `<span class="top"><b class="${x.kind === 'fact' ? 'tag-fact' : 'tag-record'}">${esc(pick(x.tag))}</b><span>${esc(x.date)}</span></span>`;
-        return `<div class="find"><button type="button">${top}<span class="txt">${esc(pick(x.text))}</span><span class="src">${esc(x.source)}</span></button>
-          <div class="pop" role="dialog">${top}<p>${esc(pick(x.long) || pick(x.text))}</p><span class="src">${esc(x.source)}</span></div></div>`;
-      }).join('');
-      $('finds').querySelectorAll('.find').forEach((el) => {
-        el.addEventListener('mouseenter', () => el.classList.add('open')); el.addEventListener('mouseleave', () => el.classList.remove('open'));
-        el.querySelector('button').addEventListener('click', () => el.classList.toggle('open'));
-      });
-    };
-    $('more-finds').addEventListener('click', () => { off += 3; draw(); }); draw();
-  }
+  /* находки + воспоминания посетителей вперемешку (воспоминания подкладывает vosp.js через window.JankaFinds) */
+  const JF = window.JankaFinds = window.JankaFinds || { mem: [] };
+  let off = 0;
+  const mixed = () => {
+    const m = JF.mem || [], out = []; let i = 0, j = 0;
+    /* воспоминание — в середине каждой тройки карточек, пока они есть */
+    while (i < finds.length || j < m.length) {
+      if ((out.length % 3 === 1 && j < m.length) || i >= finds.length) out.push(m[j++]); else out.push(finds[i++]);
+    }
+    return out;
+  };
+  const memDate = (x) => (x.createdAt && x.createdAt.toDate ? x.createdAt.toDate().toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU') : '');
+  const paras = (txt) => String(txt || '').trim().split(/\n\s*\n/).map((p) => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('');
+  const draw = () => {
+    const all = mixed();
+    $('finds-sec').hidden = !all.length; if (!all.length) return;
+    $('finds-title').textContent = (JF.mem && JF.mem.length ? L3('Находки и воспоминания', 'Знаходкі і ўспаміны', 'Findings and memories') : t('finds')) + ':';
+    $('more-finds').textContent = t('moreFinds'); $('more-finds').hidden = all.length <= 3;
+    $('finds').innerHTML = [0, 1, 2].slice(0, Math.min(3, all.length)).map((k) => {
+      const x = all[(off + k) % all.length];
+      if (x.mem) {
+        const top = `<span class="top"><b class="tag-mem">${esc(L3('Воспоминание', 'Успамін', 'Memory'))}</b><span>${esc(memDate(x))}</span></span>`;
+        const by = x.authorName || L3('имя не указано', 'імя не пазначана', 'name not shown');
+        return `<div class="find mem-find"><button type="button">${top}<span class="txt"><b>${esc(x.title || '')}</b>${x.title ? ' — ' : ''}${esc(x.text)}</span><span class="src">${esc(by)}</span></button>
+          <div class="pop" role="dialog">${top}<h3>${esc(x.title || '')}</h3><div class="mtxt">${paras(x.text)}</div><span class="src">${esc(by)}</span></div></div>`;
+      }
+      const top = `<span class="top"><b class="${x.kind === 'fact' ? 'tag-fact' : 'tag-record'}">${esc(pick(x.tag))}</b><span>${esc(x.date)}</span></span>`;
+      return `<div class="find"><button type="button">${top}<span class="txt">${esc(pick(x.text))}</span><span class="src">${esc(x.source)}</span></button>
+        <div class="pop" role="dialog">${top}<p>${esc(pick(x.long) || pick(x.text))}</p><span class="src">${esc(x.source)}</span></div></div>`;
+    }).join('');
+    $('finds').querySelectorAll('.find').forEach((el) => {
+      el.addEventListener('mouseenter', () => el.classList.add('open')); el.addEventListener('mouseleave', () => el.classList.remove('open'));
+      el.querySelector('button').addEventListener('click', () => el.classList.toggle('open'));
+    });
+  };
+  $('more-finds').addEventListener('click', () => { off += 3; draw(); });
+  JF.redraw = () => { off = 0; draw(); };
+  draw();
   if (!docs.length) return;
 
   /* вкладки документов */
