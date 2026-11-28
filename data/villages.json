@@ -14,22 +14,599 @@
   "lat": 53.782692,
   "lng": 27.837265,
   "parish": "dukora-ilinskaja",
-  "owner": {
-   "year": 1795,
-   "ru": "полковник Сафрон (Францишек) Ошторп",
-   "be": "палкоўнік Сафрон (Францішак) Аштарп",
-   "en": "Colonel Safron (Franciszek) Ostorp"
-  },
   "revisions": [
    {
+    "key": "lsl-rev-1795",
     "year": 1795,
+    "kind": "rev",
     "state": "indexed",
+    "n": 227,
     "households": 29,
     "m": 124,
     "f": 103
    }
   ],
   "page": true,
-  "alt": "Логовская Слобода Логаўская Слабада Łohowska Łohaŭskaja Słabada Луговая Слобода Лугавая Слабада Luhavaja Slabada"
+  "alt": "Логовская Слобода Логаўская Слабада Łohowska Łohaŭskaja Słabada Луговая Слобода Лугавая Слабада Luhavaja Slabada",
+  "owner": {
+   "year": 1795,
+   "ru": "полковник Сафрон (Францишек) Ошторп",
+   "be": "палкоўнік Сафрон (Францішак) Аштарп",
+   "en": "Colonel Safron (Franciszek) Ostorp"
+  }
+ },
+ {
+  "id": "cerkasy",
+  "name": {
+   "ru": "Черкасы",
+   "be": "Чэркасы",
+   "en": "Čerkasy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.763889,
+  "lng": 27.335278,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "crk-1778",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 84,
+    "households": 13,
+    "m": 34,
+    "f": 38
+   }
+  ],
+  "page": true,
+  "alt": "Черкасы Чэркасы Чаркасы Czerkasy Čerkasy",
+  "owner": {
+   "year": 1778,
+   "ru": "Ивановские",
+   "be": "Іваноўскія",
+   "en": "the Iwanowski family"
+  }
+ },
+ {
+  "id": "vauckavicy",
+  "name": {
+   "ru": "Волчковичи",
+   "be": "Воўчкавічы",
+   "en": "Vaŭčkavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.810189,
+  "lng": 27.395573,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "crk-1778",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 82,
+    "households": 13,
+    "m": 41,
+    "f": 41
+   }
+  ],
+  "page": true,
+  "alt": "Волчковичи Волчкевичи Воўчкавічы Ваўчковічы Wołczkiewicze Wołczkowicze Vaŭčkavičy",
+  "owner": {
+   "year": 1778,
+   "ru": "Ивановские",
+   "be": "Іваноўскія",
+   "en": "the Iwanowski family"
+  }
+ },
+ {
+  "id": "labody",
+  "name": {
+   "ru": "Лободы",
+   "be": "Лабоды",
+   "en": "Łabody"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.7839,
+  "lng": 27.3129,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "crk-1778",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 72,
+    "households": 12,
+    "m": 38,
+    "f": 34
+   }
+  ],
+  "page": true,
+  "alt": "Лободы Лабоды Лабода Łobody Łabody",
+  "owner": {
+   "year": 1778,
+   "ru": "Ивановские",
+   "be": "Іваноўскія",
+   "en": "the Iwanowski family"
+  }
+ },
+ {
+  "id": "packi",
+  "name": {
+   "ru": "Пацки",
+   "be": "Пацкі",
+   "en": "Packi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.791093,
+  "lng": 27.291133,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "crk-1778",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 39,
+    "households": 6,
+    "m": 13,
+    "f": 26
+   }
+  ],
+  "page": true,
+  "alt": "Пацки Пацкі Packi Patski",
+  "owner": {
+   "year": 1778,
+   "ru": "Ивановские",
+   "be": "Іваноўскія",
+   "en": "the Iwanowski family"
+  }
+ },
+ {
+  "id": "abrotki",
+  "name": {
+   "ru": "Обротки",
+   "be": "Аброткі",
+   "en": "Abrotki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.785991,
+  "lng": 27.231871,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "crk-1778",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 46,
+    "households": 9,
+    "m": 30,
+    "f": 16
+   }
+  ],
+  "page": true,
+  "alt": "Обротки Обротка Аброткі Abrotki Obrotki",
+  "owner": {
+   "year": 1778,
+   "ru": "Ивановские",
+   "be": "Іваноўскія",
+   "en": "the Iwanowski family"
+  }
+ },
+ {
+  "id": "zabaloccie",
+  "name": {
+   "ru": "Заболотье",
+   "be": "Забалоцце",
+   "en": "Zabałoccie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.786347,
+  "lng": 27.401861,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "crk-1778",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 39,
+    "households": 10,
+    "m": 30,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Заболотье Забалоцце Zabołocie Zabałoccie",
+  "owner": {
+   "year": 1778,
+   "ru": "Ивановские",
+   "be": "Іваноўскія",
+   "en": "the Iwanowski family"
+  }
+ },
+ {
+  "id": "ziaziulouka",
+  "name": {
+   "ru": "Зезюлёвка",
+   "be": "Зязюлёўка",
+   "en": "Ziaziuloŭka"
+  },
+  "kind": {
+   "ru": "бывшая деревня",
+   "be": "былая вёска",
+   "en": "former village"
+  },
+  "lat": 53.825866,
+  "lng": 27.25512,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "crk-1778",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 27,
+    "households": 6,
+    "m": 17,
+    "f": 10
+   }
+  ],
+  "page": true,
+  "alt": "Зезюлёвка Зязюлёўка Zieziulówka Ziaziuloŭka",
+  "owner": {
+   "year": 1778,
+   "ru": "Ивановские",
+   "be": "Іваноўскія",
+   "en": "the Iwanowski family"
+  }
+ },
+ {
+  "id": "slabada",
+  "name": {
+   "ru": "Слобода (Слободка)",
+   "be": "Слабада (Слабодка)",
+   "en": "Słabada (Słabodka)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.792735,
+  "lng": 27.353189,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "crk-1778",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 50,
+    "households": 7,
+    "m": 26,
+    "f": 24
+   }
+  ],
+  "page": true,
+  "alt": "Слобода Слободка Слабада Слабодка Słoboda Słobódka Słabada",
+  "owner": {
+   "year": 1778,
+   "ru": "Ивановские",
+   "be": "Іваноўскія",
+   "en": "the Iwanowski family"
+  }
+ },
+ {
+  "id": "strocycy",
+  "name": {
+   "ru": "Строчицы",
+   "be": "Строчыцы",
+   "en": "Stročycy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.819692,
+  "lng": 27.365033,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "crk-1778",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 60,
+    "households": 8,
+    "m": 29,
+    "f": 31
+   }
+  ],
+  "page": true,
+  "alt": "Строчицы Строчица Строчыца Строчыцы Stroczyce Stročycy",
+  "owner": {
+   "year": 1778,
+   "ru": "Ивановские",
+   "be": "Іваноўскія",
+   "en": "the Iwanowski family"
+  }
+ },
+ {
+  "id": "papovicy",
+  "name": {
+   "ru": "Поповичи (Дегтярёвка)",
+   "be": "Паповічы (Дзегцяроўка)",
+   "en": "Papovičy (Dziehciaroŭka)"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.809704,
+  "lng": 27.348846,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "crk-1778",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 4,
+    "m": 6,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Поповичи Дегтярёвка Паповічы Дзегцяроўка Popowicze Dziechciórówka",
+  "owner": {
+   "year": 1778,
+   "ru": "Ивановские",
+   "be": "Іваноўскія",
+   "en": "the Iwanowski family"
+  }
+ },
+ {
+  "id": "burbiszki",
+  "name": {
+   "ru": "Бурбишки",
+   "be": "Бурбішкі",
+   "en": "Burbiškis"
+  },
+  "kind": {
+   "ru": "двор и деревня",
+   "be": "двор і вёска",
+   "en": "manor and village"
+  },
+  "lat": 55.50308,
+  "lng": 25.228325,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "crk-1778",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 24,
+    "households": 4,
+    "m": 13,
+    "f": 11
+   }
+  ],
+  "page": true,
+  "alt": "Бурбишки Бурбішкі Burbiszki Burbiškis",
+  "owner": {
+   "year": 1778,
+   "ru": "Ивановские",
+   "be": "Іваноўскія",
+   "en": "the Iwanowski family"
+  }
+ },
+ {
+  "id": "wildziszki",
+  "name": {
+   "ru": "Вильдзишки",
+   "be": "Вільдзішкі",
+   "en": "Wildziszki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.413363,
+  "lng": 25.231471,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "crk-1778",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 22,
+    "households": 4,
+    "m": 12,
+    "f": 10
+   }
+  ],
+  "page": true,
+  "alt": "Вильдзишки Вільдзішкі Wildziszki",
+  "owner": {
+   "year": 1778,
+   "ru": "Ивановские",
+   "be": "Іваноўскія",
+   "en": "the Iwanowski family"
+  }
+ },
+ {
+  "id": "kurkle",
+  "name": {
+   "ru": "Куркле",
+   "be": "Куркле",
+   "en": "Kurkliai"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.414328,
+  "lng": 25.062544,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "crk-1778",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": 3,
+    "m": 7,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Куркле Kurkle Kurkliai",
+  "owner": {
+   "year": 1778,
+   "ru": "Ивановские",
+   "be": "Іваноўскія",
+   "en": "the Iwanowski family"
+  }
+ },
+ {
+  "id": "miszkiniszki",
+  "name": {
+   "ru": "Мишкинишки",
+   "be": "Мішкінішкі",
+   "en": "Miszkiniszki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 55.422911,
+  "lng": 25.217995,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "crk-1778",
+    "year": 1778,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1778",
+     "be": "інв. 1778",
+     "en": "inv. 1778"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Мишкинишки Мішкінішкі Miszkiniszki",
+  "owner": {
+   "year": 1778,
+   "ru": "Ивановские",
+   "be": "Іваноўскія",
+   "en": "the Iwanowski family"
+  }
  }
 ]

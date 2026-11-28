@@ -1,0 +1,281 @@
+{
+ "id": "burbiszki",
+ "name": {
+  "ru": "Бурбишки",
+  "be": "Бурбішкі",
+  "en": "Burbiškis"
+ },
+ "kind": {
+  "ru": "двор и деревня",
+  "be": "двор і вёска",
+  "en": "manor and village"
+ },
+ "alt": "Бурбишки Бурбішкі Burbiszki Burbiškis",
+ "docs": [
+  {
+   "key": "crk-1778",
+   "type": "inventory",
+   "sheet": "1_-wtE81e--XME9TWWR3KQE0MYQNFApBF7XeF4CrZrfs",
+   "title": {
+    "ru": "Инвентарь имения Черкасы",
+    "be": "Інвентар маёнтка Чэркасы",
+    "en": "Čerkasy estate inventory"
+   },
+   "subtitle": {
+    "ru": "Инвентарь имения 1778 года · Минский повет",
+    "be": "Інвентар маёнтка 1778 года · Мінскі павет",
+    "en": "Estate inventory of 1778 · Minsk district"
+   },
+   "description": {
+    "ru": "Инвентарь имений Черкасы и Волчкевичи с фольварками Василевщина и Ломово (Поморщина), составленный в 1778 году для раздела имущества Ивановских. Он описывает дворы и постройки, перечисляет крестьянские семьи по деревням с возрастами и приводит планы деревень. Кроме деревень под Минском — Черкас, Лобод, Пацков, Обротков, Заболотья, Волчкевичей, Слободы, Строчиц, — в нём описаны дворец в Минске, каменица в Вильне и имение Бурбишки в Вилькомирском повете.",
+    "be": "Інвентар маёнткаў Чэркасы і Воўчкавічы з фальваркамі Васілеўшчына і Ломава (Паморшчына), складзены ў 1778 годзе для падзелу маёмасці Іваноўскіх. Ён апісвае двары і будынкі, пералічвае сялянскія сем'і па вёсках з узростамі і прыводзіць планы вёсак. Акрамя вёсак пад Мінскам — Чэркас, Лабод, Пацкоў, Абротак, Забалоцця, Воўчкавічаў, Слабады, Строчыц, — у ім апісаны палац у Мінску, камяніца ў Вільні і маёнтак Бурбішкі ў Вількамірскім павеце.",
+    "en": "An inventory of the Čerkasy and Vaŭčkavičy estates with the farmsteads of Vasileŭščyna and Łomava (Pamorščyna), drawn up in 1778 to divide the Iwanowski property. It describes the manors and buildings, lists peasant families by village with their ages and includes village plans. Besides the villages near Minsk — Čerkasy, Łaboda, Packi, Abrotki, Zabałoccie, Vaŭčkavičy, Słabada and Stročycy — it describes a palace in Minsk, a stone house in Vilnius and the Burbiszki estate in Wiłkomierz district."
+   },
+   "csv": {
+    "zhiteli": "data/docs/crk-1778/zhiteli.csv",
+    "dvory": "data/docs/crk-1778/dvory.csv",
+    "mesta": "data/docs/crk-1778/mesta.csv"
+   },
+   "finds": [
+    {
+     "kind": "record",
+     "date": "18.09.1778",
+     "source": "НИАБ, LA 27-6-25, л. 19",
+     "tag": {
+      "ru": "Дворец в Минске",
+      "be": "Палац у Мінску",
+      "en": "A palace in Minsk"
+     },
+     "text": {
+      "ru": "К имению относился дворец в Минске на Койдановской улице, у костёла бенедиктинцев; фасад — 28 прутов.",
+      "be": "Да маёнтка належаў палац у Мінску на Койданаўскай вуліцы, каля касцёла бенедыкцінаў; фасад — 28 прутоў.",
+      "en": "The estate included a palace in Minsk on Kojdanaŭskaja street, by the Benedictine church; its façade measured 28 rods."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "18.09.1778",
+     "source": "НИАБ, LA 27-6-25, л. 19",
+     "tag": {
+      "ru": "Развалины в Вильне",
+      "be": "Руіны ў Вільні",
+      "en": "A ruin in Vilnius"
+     },
+     "text": {
+      "ru": "В Вильне за владельцами числилась «развалившаяся» каменица у Острой Брамы.",
+      "be": "У Вільні за ўладальнікамі лічылася «разваленая» камяніца каля Вострай Брамы.",
+      "en": "In Vilnius the owners held a “ruined” stone house near the Gate of Dawn (Ostra Brama)."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1778",
+     "source": "НИАБ, LA 27-6-25, лл. 11–11об",
+     "tag": {
+      "ru": "Новая церковь за Птичью",
+      "be": "Новая царква за Пціччу",
+      "en": "A new church beyond the Pcič"
+     },
+     "text": {
+      "ru": "У двора Волчкевичи стояла «новая церковь» за рекой Птичь; на самой реке — мельница, корчма и пивоварня двора.",
+      "be": "Каля двара Воўчкавічы стаяла «новая царква» за ракой Пціч; на самой рацэ — млын, карчма і бровар двара.",
+      "en": "Near the Vaŭčkavičy manor stood a “new church” beyond the river Pcič; on the river itself were the manor’s mill, tavern and brewery."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1778",
+     "source": "НИАБ, LA 27-6-25, л. 15об",
+     "tag": {
+      "ru": "Корчма за 500 злотых",
+      "be": "Карчма за 500 злотых",
+      "en": "A tavern for 500 złoty"
+     },
+     "text": {
+      "ru": "Корчма в деревне Волчкевичи была в аренде: арендатор платил 500 злотых в год.",
+      "be": "Карчма ў вёсцы Воўчкавічы была ў арэндзе: арандатар плаціў 500 злотых у год.",
+      "en": "The tavern in the village of Vaŭčkavičy was leased out for 500 złoty a year."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1777–1778",
+     "source": "НИАБ, LA 27-6-25, лл. 2, 22об",
+     "tag": {
+      "ru": "Раздел имения",
+      "be": "Падзел маёнтка",
+      "en": "Dividing the estate"
+     },
+     "text": {
+      "ru": "Инвентарь составлен по декрету эксдивизорского суда от 19 ноября 1777 года, чтобы разделить имущество Ивановских; коморник закончил его 27 августа 1778 года.",
+      "be": "Інвентар складзены па дэкрэце эксдывізарскага суда ад 19 лістапада 1777 года, каб падзяліць маёмасць Іваноўскіх; каморнік скончыў яго 27 жніўня 1778 года.",
+      "en": "The inventory was drawn up under a decree of the exdivision court of 19 November 1777 to divide the Iwanowski property; the surveyor completed it on 27 August 1778."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1778",
+     "source": "НИАБ, LA 27-6-25, л. 20",
+     "tag": {
+      "ru": "Портреты пана и пани",
+      "be": "Партрэты пана і пані",
+      "en": "Portraits of the lord and lady"
+     },
+     "text": {
+      "ru": "В описании двора Бурбишки в Вилькомирском повете среди вещей — «два портрета самого пана и пани».",
+      "be": "У апісанні двара Бурбішкі ў Вількамірскім павеце сярод рэчаў — «два партрэты самога пана і пані».",
+      "en": "The description of the Burbiszki manor in Wiłkomierz district lists among its contents “two portraits of the lord and the lady themselves”."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1778",
+     "source": "НИАБ, LA 27-6-25, л. 17",
+     "tag": {
+      "ru": "Шляхетский застенок",
+      "be": "Шляхецкі засценак",
+      "en": "A gentry hamlet"
+     },
+     "text": {
+      "ru": "В застенке Поповичи, или Дегтярёвка, жила шляхта Довнары и всего один крестьянский двор.",
+      "be": "У засценку Паповічы, або Дзегцяроўка, жыла шляхта Доўнары і ўсяго адзін сялянскі двор.",
+      "en": "The hamlet of Papovičy, also called Dziehciaroŭka, was home to the gentry Dounar family and just one peasant household."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1778",
+     "source": "НИАБ, LA 27-6-25, подсчёт по инвентарю",
+     "tag": {
+      "ru": "Лободы и Скоробогатые",
+      "be": "Лабоды і Скарабагатыя",
+      "en": "The Łobodas and the Skorobohatys"
+     },
+     "text": {
+      "ru": "Чаще всего во главе дворов стоят Лободы (11 дворов, больше всего в деревне Лободы) и Скоробогатые (9, почти все в Волчкевичах).",
+      "be": "Найчасцей на чале двароў стаяць Лабоды (11 двароў, найбольш у вёсцы Лабоды) і Скарабагатыя (9, амаль усе ў Воўчкавічах).",
+      "en": "The most frequent heads of household are the Łobodas (11 households, mostly in the village of Łaboda) and the Skorobohatys (9, nearly all in Vaŭčkavičy)."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "НИАБ, LA 27-6-25 (по именам файлов; фонд, опись и дело сверить с каталогом)",
+     "doc": "Инвентарь имений Черкасы и Волчкевичи с фольварками Василевщина и Ломово (Поморщина) и имения Бурбишки (Вилькомирский повет), составлен по декрету эксдивизорского суда 19.XI.1777; закончен 27.VIII.1778, суммариуши засвидетельствованы 18.IX.1778. На л. 1: «Nota: Nº 24. — Fasciculo 14º».",
+     "years": "1778",
+     "leaves": "лл. 1–23; нет в наборе: л. 10об, лл. 14–14об, 21–21об и с. 22–23 инвентаря (после л. 12)",
+     "records": "жители 573",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/crk-1778-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/crk-1778/zhiteli.csv"
+    }
+   ],
+   "year": "1778",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Burbiszki (pow. wiłkomierski)"
+    ]
+   },
+   "findKeys": {
+    "mine": [
+     "Бурбиш"
+    ],
+    "all": [
+     "Бурбиш",
+     "Вильдзиш",
+     "Волчкевич",
+     "Волчкович",
+     "Дегтяр",
+     "Заболот",
+     "Зезюл",
+     "Куркле",
+     "Лобод",
+     "Мишкиниш",
+     "Обротк",
+     "Пацк",
+     "Попович",
+     "Слобод",
+     "Строчиц",
+     "Черкас"
+    ]
+   },
+   "siblings": [
+    "cerkasy",
+    "vauckavicy",
+    "labody",
+    "packi",
+    "abrotki",
+    "zabaloccie",
+    "ziaziulouka",
+    "slabada",
+    "strocycy",
+    "papovicy",
+    "burbiszki",
+    "wildziszki",
+    "kurkle",
+    "miszkiniszki"
+   ],
+   "placeInfo": {
+    "as": "Burbiszki (Inwentarz Burbiszek; Dwór Burbiski; Wieś Burbiszki)",
+    "match": "Burbiškis — усадьба и деревня, Аникшчяйский р-н, Литва (у р. Аникшта)",
+    "status": "вероятно",
+    "leaves": "1, 20, 22–23",
+    "link": "https://en.wikipedia.org/wiki/Burbi%C5%A1kis_Manor_(Anyk%C5%A1%C4%8Diai)"
+   }
+  }
+ ]
+}

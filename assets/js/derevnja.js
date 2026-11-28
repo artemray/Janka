@@ -1,43 +1,65 @@
-/* Страница деревни: derevnja.html?v=<id> — ревизские сказки и переписи */
+/* Страница деревни: derevnja.html?v=<id> — ревизские сказки, инвентари и переписи.
+   Деревня ссылается на документы (data/docs/…): каждый документ — своя вкладка с фильтром по году или по населённому пункту. */
 (async function () {
   renderHeader('map');
   renderFooter();
   const id = new URLSearchParams(location.search).get('v') || '';
   const $ = (s) => document.getElementById(s);
   const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
+  const fmt = (n) => n.toLocaleString('ru-RU');
+  const num = (s) => { const n = parseInt(s, 10); return Number.isFinite(n) ? n : null; };
   $('back').textContent = L3('← Карта деревень', '← Мапа вёсак', '← Village map');
   let v;
   try { v = await loadJSON(`data/villages/${encodeURIComponent(id)}.json`); }
   catch (e) { $('desc').textContent = t('notFound'); return; }
+  const docs = v.docs || [];
+  let places = [], vills = [];
+  try { [places, vills] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json')]); } catch (e) {}
 
-  /* описание и находки — из Google-таблицы, если доступна */
-  const fromSheet = async (name, col, csv) => {
-    if (v.sheet) { try { return await loadSheet(v.sheet, name, col); } catch (e) { /* запасная копия */ } }
-    if (!csv) throw new Error(name);
-    return loadCSV(csv);
+  /* лист Google-таблицы документа, при недоступности — запасная копия */
+  const cache = {};
+  const fromSheet = (d, name, col, csv) => {
+    const k = d.sheet + '|' + name;
+    if (!cache[k]) cache[k] = (async () => {
+      if (d.sheet) { try { return await loadSheet(d.sheet, name, col); } catch (e) { /* запасная копия */ } }
+      if (!csv) throw new Error(name);
+      return loadCSV(csv);
+    })();
+    return cache[k];
   };
-  const [d, f] = await Promise.allSettled([fromSheet('Описание', 'RU'), fromSheet('Находки', 'Текст RU')]);
-  if (d.status === 'fulfilled') {
-    const KEY = { 'Название': 'name', 'Подзаголовок': 'subtitle', 'Описание': 'description', 'Подпись к графику': 'chartNote' };
-    d.value.forEach((r) => { const k = KEY[(r['Поле'] || '').trim()]; if (k && r.RU) v[k] = { ru: r.RU, be: r.BE, en: r.EN }; });
-  }
-  if (f.status === 'fulfilled') {
-    const finds = f.value.filter((r) => r['Текст RU'] && (r['Показывать'] || '').trim().toLowerCase() !== 'нет')
-      .map((r) => ({ kind: /факт|fact/i.test(r['Вид']) ? 'fact' : 'record', date: r['Дата'], source: r['Источник'], tag: tri(r, 'Ярлык'), text: tri(r, 'Текст'), long: tri(r, 'Полный текст') }));
-    if (finds.length) v.finds = finds;
-  }
+  const inDoc = (d, r) => d.filter.vals.includes(r[d.filter.col] || '');
+  /* находки инвентаря — только про эту деревню и общие для всего документа */
+  const findFits = (d, x) => {
+    if (!d.findKeys) return true;
+    const s = (x.text.ru || '') + ' ' + (x.tag.ru || '');
+    return d.findKeys.mine.some((k) => s.includes(k)) || !d.findKeys.all.some((k) => s.includes(k));
+  };
+
+  /* свежие описание и находки документов */
+  await Promise.all(docs.map(async (d) => {
+    const [ds, fs] = await Promise.allSettled([fromSheet(d, 'Описание', 'RU'), fromSheet(d, 'Находки', 'Текст RU')]);
+    if (ds.status === 'fulfilled') ds.value.forEach((r) => { const k = { 'Подзаголовок': 'subtitle', 'Описание': 'description' }[(r['Поле'] || '').trim()]; if (k && r.RU) d[k] = { ru: r.RU, be: r.BE, en: r.EN }; });
+    if (fs.status === 'fulfilled') {
+      const ff = fs.value.filter((r) => r['Текст RU'] && (r['Показывать'] || '').trim().toLowerCase() !== 'нет')
+        .map((r) => ({ kind: /факт|fact/i.test(r['Вид']) ? 'fact' : 'record', date: r['Дата'], source: r['Источник'], tag: tri(r, 'Ярлык'), text: tri(r, 'Текст'), long: tri(r, 'Полный текст') }));
+      if (ff.length) d.finds = ff;
+    }
+  }));
 
   document.title = `${pick(v.name)} — Янка | Janka`;
   const house = '<svg class="vh" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11L12 4l8.5 7M6 9.5V20h12V9.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>';
-  let places = []; try { places = await loadJSON('data/places.json'); } catch (e) {}
   const parish = v.parish && places.find((p) => p.id === v.parish);
-  $('hero').innerHTML = `<div><h1>${esc(pick(v.name))}</h1><p>${house}${esc(pick(v.subtitle))}${parish ? ` · <a href="prihod.html?p=${encodeURIComponent(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</p></div>`;
-  $('desc').textContent = pick(v.description);
+  const ve = vills.find((x) => x.id === v.id) || {};
+  const sub = [pick(v.kind), ve.owner ? `${t('owner').replace('%', ve.owner.year).toLowerCase()}: ${pick(ve.owner)}` : ''].filter(Boolean).join(' · ');
+  $('hero').innerHTML = `<div><h1>${esc(pick(v.name))}</h1><p>${house}${esc(sub)}${parish ? ` · <a href="prihod.html?p=${encodeURIComponent(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</p></div>`;
+  $('desc').hidden = true;
 
-  /* находки */
-  const finds = v.finds || [];
+  /* находки всех документов деревни */
+  const mine = (d, x) => !!d.findKeys && d.findKeys.mine.some((k) => ((x.text.ru || '') + ' ' + (x.tag.ru || '')).includes(k));
+  const finds = docs.flatMap((d) => (d.finds || []).filter((x) => findFits(d, x)).map((x) => [mine(d, x) ? 0 : 1, x])).sort((a, b) => a[0] - b[0]).map((p) => p[1]);
   if (finds.length) {
     $('finds-sec').hidden = false; $('finds-title').textContent = t('finds') + ':'; $('more-finds').textContent = t('moreFinds');
+    $('more-finds').hidden = finds.length <= 3;
     let off = 0;
     const draw = () => {
       $('finds').innerHTML = [0, 1, 2].slice(0, Math.min(3, finds.length)).map((k) => {
@@ -53,111 +75,155 @@
     };
     $('more-finds').addEventListener('click', () => { off += 3; draw(); }); draw();
   }
+  if (!docs.length) return;
 
-  /* жители, итоги, фамилии */
-  let rows = [], itogi = [], fams = [];
-  try { rows = await fromSheet('Жители', 'ID', v.data.zhiteli); } catch (e) {}
-  try { itogi = await fromSheet('Итоги', 'Ревизия', v.data.itogi); } catch (e) {}
-  try { fams = await fromSheet('Фамилии', 'Фамилия (норм.)', v.data.familii); } catch (e) {}
-  const recs = rows.map((r) => {
-    const x = { id: r.ID, ok: isChecked(r), year: r['Ревизия'] || '', n: r['№'] || '', place: r['Населённый пункт'] || '', cat: r['Категория'] || '', hh: r['Двор'] || '',
+  /* вкладки документов */
+  const tabName = (d) => (d.type === 'inventory' ? `${L3('Инвентарь', 'Інвентар', 'Inventory')} ${d.year}` : `${L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year}`);
+  let cur = docs[docs.length - 1], page = 0, recs = [], itogi = [], fams = [], dvory = [];
+  $('rev-sec').hidden = false;
+  if (docs.length > 1) {
+    $('rtabs').hidden = false;
+    $('rtabs').innerHTML = docs.map((d) => `<button type="button" role="tab" data-k="${esc(d.key)}" aria-selected="${d === cur}">${esc(tabName(d))}</button>`).join('');
+    $('rtabs').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; cur = docs.find((d) => d.key === b.dataset.k); $('rtabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x === b))); setDoc(); });
+  }
+  $('rq').placeholder = t('searchPh'); $('rq-label').textContent = t('searchPh');
+  $('rcat-label').textContent = L3('Категория', 'Катэгорыя', 'Category');
+  $('rcat').addEventListener('change', () => { page = 0; drawTable(); });
+  let tm; $('rq').addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(() => { page = 0; drawTable(); }, 200); });
+  $('fm-body').addEventListener('click', (e) => { const tr = e.target.closest('tr'); if (!tr) return; $('rq').value = tr.dataset.f.replace(/\(\?\)/g, ''); page = 0; drawTable(); $('rq').scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+
+  const shapeRev = (r) => {
+    const x = { id: r.ID, ok: isChecked(r), n: r['№'] || '', place: r['Населённый пункт'] || '', cat: r['Категория'] || '', hh: r['Двор'] || '',
       prevN: r['Прежн. №'] || '', fam: r['Фамилия (как в сказке)'] || '', famN: r['Фамилия (норм.)'] || '', name: [r['Имя'], r['Отчество']].filter(Boolean).join(' '),
       rel: r['Родство'] || '', sex: r['Пол'] || '', agePrev: r['Лет прежн.'] || '', out: r['Выбыл'] || '', age: r['Лет ныне'] || '', born: r['Год рожд. (расч.)'] || '', pl: r['Польск.'] || '' };
     const keys = Object.keys(r); x.s = r[keys[keys.length - 1] === 'Проверено' ? keys[keys.length - 2] : keys[keys.length - 1]] || r['Лист'] || '';
     x.words = words([x.fam, x.famN, x.name, x.pl, x.rel, x.place, x.cat].join(' '));
     return x;
-  });
-  const years = [...new Set(recs.map((r) => r.year).filter(Boolean))].sort();
-  if (years.length) {
-    $('rev-sec').hidden = false;
-    let yr = years[years.length - 1], page = 0;
-    const fmt = (n) => n.toLocaleString('ru-RU');
-    const num = (s) => { const n = parseInt(s, 10); return Number.isFinite(n) ? n : null; };
-    if (years.length > 1) {
-      $('rtabs').hidden = false;
-      $('rtabs').innerHTML = years.map((y) => `<button type="button" role="tab" data-y="${esc(y)}" aria-selected="${y === yr}">${esc(y)}</button>`).join('');
-      $('rtabs').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; yr = b.dataset.y; $('rtabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x === b))); setYear(); });
+  };
+  const shapeInv = (d) => (r) => {
+    const main = r['Населённый пункт'] === d.filter.vals[0];
+    const x = { id: r.ID, ok: isChecked(r), place: r['Населённый пункт'] || '', hh: main ? r['Двор'] || '' : '', cat: main ? '' : L3('упомянуты в документе', 'згаданыя ў дакуменце', 'named in the document'),
+      raw: r['Как написано'] || '', name: [r['Имя (польск.)'], r['Фамилия (в записи)']].filter(Boolean).join(' '), famR: r['Фамилия двора (рус.)'] || '',
+      rel: r['Отношение к главе'] || '', age: r['Возраст'] || '', sex: r['Пол'] || '', s: [r['Лист'] && L3('л. ', 'л. ', 'f. ') + r['Лист'], r['Стр. инв.'] && L3('с. ', 'с. ', 'p. ') + r['Стр. инв.']].filter(Boolean).join(' · '), main };
+    x.words = words([x.raw, x.name, x.famR, x.rel].join(' '));
+    return x;
+  };
+
+  async function setDoc() {
+    const d = cur, inv = d.type === 'inventory';
+    $('rev-title').textContent = `${pick(d.title)} · ${d.year}`;
+    /* о документе */
+    const pi = d.placeInfo;
+    const sibs = (d.siblings || []).filter((x) => x !== v.id).map((x) => vills.find((y) => y.id === x)).filter(Boolean);
+    $('ddesc').hidden = !d.description;
+    $('ddesc').innerHTML = `<p>${esc(pick(d.description))}</p>`
+      + (pi ? `<p class="dplace">${esc(L3('В документе', 'У дакуменце', 'In the document'))}: <i>${esc(pi.as)}</i>${pi.leaves ? `, ${esc(L3('лл.', 'лл.', 'ff.'))} ${esc(pi.leaves)}` : ''}${LANG === 'ru' && pi.match ? ` · ${esc(pi.match)}${pi.status && pi.status !== 'совпадает' ? ` (${esc(pi.status)})` : ''}` : ''}</p>` : '')
+      + (sibs.length ? `<p class="dplace">${esc(L3('Другие деревни этого документа', 'Іншыя вёскі гэтага дакумента', 'Other villages in this document'))}: ${sibs.map((x) => `<a href="derevnja.html?v=${encodeURIComponent(x.id)}">${esc(pick(x.name))}</a>`).join(', ')}</p>` : '');
+    $('rstats').innerHTML = ''; $('tbody').innerHTML = `<tr><td class="empty">${esc(t('loading'))}</td></tr>`;
+    let rows = [];
+    try { rows = await fromSheet(d, 'Жители', 'ID', d.csv.zhiteli); } catch (e) {}
+    if (d !== cur) return;
+    rows = rows.filter((r) => inDoc(d, r));
+    recs = rows.map(inv ? shapeInv(d) : shapeRev);
+    itogi = []; fams = []; dvory = [];
+    if (!inv) {
+      try { itogi = (await fromSheet(d, 'Итоги', 'Ревизия', d.csv.itogi)).filter((r) => inDoc(d, r)); } catch (e) {}
+      try { fams = await fromSheet(d, 'Фамилии', 'Фамилия (норм.)', d.csv.familii); } catch (e) {}
+    } else {
+      try { dvory = (await fromSheet(d, 'Дворы', 'Запись (дословно)', d.csv.dvory)).filter((r) => r['Населённый пункт'] === d.filter.vals[0]); } catch (e) {}
     }
-    $('rq').placeholder = t('searchPh'); $('rq-label').textContent = t('searchPh');
-    $('rcat-label').textContent = L3('Категория', 'Катэгорыя', 'Category');
-    function setYear() {
-      const rr = recs.filter((r) => r.year === yr);
-      $('rev-title').textContent = `${L3('Ревизская сказка', 'Рэвізская казка', 'Revision list')} · ${yr}`;
-      const m = rr.filter((r) => r.sex === 'М'), w = rr.filter((r) => r.sex === 'Ж');
-      const kid = (r) => { const a = num(r.age); return a !== null && a < 15; };
-      const units = new Set(rr.map((r) => r.cat + '|' + r.hh)).size;
-      const cats = [...new Set(rr.map((r) => r.cat).filter(Boolean))];
-      const ages = rr.map((r) => num(r.age)).filter((a) => a !== null);
-      const st = [[L3('жителей', 'жыхароў', 'people'), fmt(rr.length)], [t('men'), fmt(m.length)], [t('women'), fmt(w.length)],
-        [t('boys15'), fmt(m.filter(kid).length)], [t('girls15'), fmt(w.filter(kid).length)],
-        [L3('дворов и семейств', 'двароў і сямействаў', 'households and families'), fmt(units)]];
-      if (ages.length) st.push([t('avgAge'), String(Math.round(ages.reduce((a, b) => a + b, 0) / ages.length))]);
-      $('rstats').innerHTML = st.map(([k, val]) => `<div><dt>${esc(k)}</dt><dd>${val}</dd></div>`).join('');
-      /* итоги сказки и сверка с индексом */
-      const it = itogi.filter((r) => (r['Ревизия'] || '') === yr);
-      $('itogi').hidden = !it.length;
+    if (d !== cur) return;
+    /* итоги */
+    const people = recs.filter((r) => !inv || r.main);
+    const m = people.filter((r) => r.sex === 'М'), w = people.filter((r) => r.sex === 'Ж');
+    const kid = (r) => { const a = num(r.age); return a !== null && a < 15; };
+    const ages = people.map((r) => num(r.age)).filter((a) => a !== null);
+    const units = inv ? new Set(people.map((r) => r.hh).filter(Boolean)).size : new Set(people.map((r) => r.cat + '|' + r.hh)).size;
+    const st = [[L3('жителей', 'жыхароў', 'people'), fmt(people.length)], [t('men'), fmt(m.length)], [t('women'), fmt(w.length)],
+      [t('boys15'), fmt(m.filter(kid).length)], [t('girls15'), fmt(w.filter(kid).length)],
+      [inv ? t('hh') : L3('дворов и семейств', 'двароў і сямействаў', 'households and families'), fmt(units)]];
+    if (ages.length) st.push([inv ? L3('ср. возраст (где указан)', 'ср. узрост (дзе пазначаны)', 'avg. age (where given)') : t('avgAge'), String(Math.round(ages.reduce((a, b) => a + b, 0) / ages.length))]);
+    $('rstats').innerHTML = st.map(([k, val]) => `<div><dt>${esc(k)}</dt><dd>${val}</dd></div>`).join('');
+    /* итоги сказки и сверка */
+    $('itogi').hidden = !itogi.length;
+    if (itogi.length) {
       $('itogi-sum').textContent = L3('Итоги сказки и сверка', 'Вынікі казкі і зверка', 'Totals and check');
       $('it-head').innerHTML = `<tr><th>${esc(L3('Раздел', 'Раздзел', 'Section'))}</th><th class="num">${esc(t('men'))}</th><th class="num">${esc(t('women'))}</th><th>${esc(L3('Итог в сказке', 'Вынік у казцы', 'Total in the list'))}</th><th>${esc(L3('Сходится', 'Супадае', 'Matches'))}</th><th>${esc(L3('Лист', 'Ліст', 'Folio'))}</th></tr>`;
-      $('it-body').innerHTML = it.map((r) => `<tr><td>${esc([r['Населённый пункт'], r['Раздел']].filter(Boolean).join(', '))}</td><td class="num">${esc(r['М'])}</td><td class="num">${esc(r['Ж'])}</td><td>${esc(r['Итог в сказке'])}</td><td>${esc(r['Сходится с индексом'])}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r['Лист'])}</td></tr>`).join('');
-      $('rcat').innerHTML = `<option value="">${esc(L3('Все категории', 'Усе катэгорыі', 'All categories'))}</option>` + cats.map((c) => `<option>${esc(c)}</option>`).join('');
-      page = 0; drawTable();
+      $('it-body').innerHTML = itogi.map((r) => `<tr><td>${esc([r['Населённый пункт'], r['Раздел']].filter(Boolean).join(', '))}</td><td class="num">${esc(r['М'])}</td><td class="num">${esc(r['Ж'])}</td><td>${esc(r['Итог в сказке'])}</td><td>${esc(r['Сходится с индексом'])}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r['Лист'])}</td></tr>`).join('');
     }
-    /* варианты фамилий */
+    /* записи дворов дословно (инвентарь) */
+    $('dvory').hidden = !dvory.length;
+    if (dvory.length) {
+      $('dv-sum').textContent = `${L3('Записи дворов дословно', 'Запісы двароў даслоўна', 'Household entries verbatim')} (${dvory.length})`;
+      $('dv-head').innerHTML = `<tr><th>${esc(L3('Двор', 'Двор', 'Household'))}</th><th>${esc(L3('Глава', 'Гаспадар', 'Head'))}</th><th>${esc(L3('Запись в инвентаре', 'Запіс у інвентары', 'Entry in the inventory'))}</th><th>${esc(L3('Лист', 'Ліст', 'Folio'))}</th></tr>`;
+      $('dv-body').innerHTML = dvory.map((r) => `<tr><td class="num">${esc(r['Двор'])}</td><td class="nowrap">${esc(r['Глава (норм.)'])}</td><td class="raw">${esc(r['Запись (дословно)'])}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r['Лист'])}</td></tr>`).join('');
+    }
+    /* фамилии */
     $('fams').hidden = !fams.length;
-    $('fams-sum').textContent = `${L3('Фамилии и их написания', 'Прозвішчы і іх напісанні', 'Surnames and spellings')} (${fams.length})`;
-    $('fm-head').innerHTML = `<tr><th>${esc(L3('Фамилия', 'Прозвішча', 'Surname'))}</th><th>${esc(L3('Где и сколько строк', 'Дзе і колькі радкоў', 'Where, rows'))}</th><th>${esc(L3('Как в сказке (рус. / польск.)', 'Як у казцы (рус. / польск.)', 'As written (Russian / Polish)'))}</th></tr>`;
-    $('fm-body').innerHTML = fams.map((r) => `<tr data-f="${esc(r['Фамилия (норм.)'])}"><td>${esc(r['Фамилия (норм.)'])}</td><td>${esc(r['Ревизия: НП, строк'])}</td><td>${esc(r['Как в сказке (рус. / польск.)'])}</td></tr>`).join('');
-    $('fm-body').addEventListener('click', (e) => { const tr = e.target.closest('tr'); if (!tr) return; $('rq').value = tr.dataset.f.replace(/\(\?\)/g, ''); page = 0; drawTable(); $('rq').scrollIntoView({ behavior: 'smooth', block: 'center' }); });
-    $('rcat').addEventListener('change', () => { page = 0; drawTable(); });
-    let tm; $('rq').addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(() => { page = 0; drawTable(); }, 200); });
-    function drawTable() {
-      const q = $('rq').value.trim(), cat = $('rcat').value;
-      const match = q ? makeMatcher(q) : null;
-      const list = recs.filter((r) => r.year === yr && (!cat || r.cat === cat) && (!match || match(r.words)));
-      const hasPrev = list.some((r) => r.prevN || r.agePrev || r.out);
-      let per = 50; try { per = +(localStorage.getItem('janka-per') || 50); } catch (e) {}
-      const size = per > 0 ? per : list.length || 1;
-      const pages = Math.max(1, Math.ceil(list.length / size));
-      if (page >= pages) page = pages - 1;
-      const from = page * size;
-      const cols = [L3('Двор', 'Двор', 'Household'), L3('Фамилия (как в сказке)', 'Прозвішча (як у казцы)', 'Surname (as written)'), L3('Имя и отчество', 'Імя і імя па бацьку', 'Name and patronymic'), L3('Родство', 'Сваяцтва', 'Relation'), L3('Лет', 'Гадоў', 'Age'), L3('Год рожд. (расч.)', 'Год нар. (разл.)', 'Born (calc.)'), L3('Польская страница', 'Польская старонка', 'Polish page'), L3('Лист', 'Ліст', 'Folio')];
-      if (hasPrev) cols.splice(5, 0, L3('Прежн. ревизия', 'Папярэдняя рэвізія', 'Previous revision'));
-      $('thead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
-      let prev = null;
-      $('tbody').innerHTML = list.slice(from, from + size).map((r) => {
-        const key = r.cat + '|' + r.hh, first = key !== prev; prev = key;
-        const sx = r.sex === 'М' ? L3('м', 'м', 'm') : r.sex === 'Ж' ? L3('ж', 'ж', 'f') : '';
-        return `<tr${first ? ' class="head1"' : ''}><td>${first ? `${esc(r.hh)}<span class="hhn">${esc(r.cat)}</span>` : ''}</td><td class="raw">${esc(r.fam)}</td><td>${esc(r.name)}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sx ? ' ' + sx : ''}</td>${hasPrev ? `<td>${esc([r.prevN && '№ ' + r.prevN, r.agePrev && r.agePrev + ' ' + L3('лет', 'гадоў', 'y.'), r.out].filter(Boolean).join(' · '))}</td>` : ''}<td class="nowrap">${esc(r.born)}</td><td style="font-size:13px">${esc(r.pl)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
-      }).join('') || `<tr><td colspan="${cols.length}" class="empty">${esc(t('notFound'))}</td></tr>`;
-      $('more').innerHTML = `<div class="pager">
-        <label>${esc(t('perPage'))} <select id="per">${[25, 50, 100, 200, 0].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n || esc(t('all'))}</option>`).join('')}</select></label>
-        ${pages > 1 ? `<span class="pages"><button type="button" id="pg-prev"${page === 0 ? ' disabled' : ''}>${esc(t('prev'))}</button><span>${esc(t('pageOf').replace('%', page + 1).replace('#', pages))}</span><button type="button" id="pg-next"${page >= pages - 1 ? ' disabled' : ''}>${esc(t('next'))}</button></span>` : ''}</div>`;
-      $('per').addEventListener('change', (e) => { try { localStorage.setItem('janka-per', e.target.value); } catch (er) {} page = 0; drawTable(); });
-      const pv = $('pg-prev'), nx = $('pg-next');
-      if (pv) pv.addEventListener('click', () => { page--; drawTable(); });
-      if (nx) nx.addEventListener('click', () => { page++; drawTable(); });
-      $('count').textContent = list.length ? t('shown').replace('%', `${fmt(from + 1)}–${fmt(Math.min(from + size, list.length))}`).replace('#', fmt(list.length)) : '';
+    if (fams.length) {
+      $('fams-sum').textContent = `${L3('Фамилии и их написания', 'Прозвішчы і іх напісанні', 'Surnames and spellings')} (${fams.length})`;
+      $('fm-head').innerHTML = `<tr><th>${esc(L3('Фамилия', 'Прозвішча', 'Surname'))}</th><th>${esc(L3('Где и сколько строк', 'Дзе і колькі радкоў', 'Where, rows'))}</th><th>${esc(L3('Как в сказке (рус. / польск.)', 'Як у казцы (рус. / польск.)', 'As written (Russian / Polish)'))}</th></tr>`;
+      $('fm-body').innerHTML = fams.map((r) => `<tr data-f="${esc(r['Фамилия (норм.)'])}"><td>${esc(r['Фамилия (норм.)'])}</td><td>${esc(r['Ревизия: НП, строк'])}</td><td>${esc(r['Как в сказке (рус. / польск.)'])}</td></tr>`).join('');
     }
-    setYear();
+    const cats = inv ? [] : [...new Set(recs.map((r) => r.cat).filter(Boolean))];
+    $('rcat').parentElement.hidden = cats.length < 2;
+    $('rcat').innerHTML = `<option value="">${esc(L3('Все категории', 'Усе катэгорыі', 'All categories'))}</option>` + cats.map((c) => `<option>${esc(c)}</option>`).join('');
+    /* скачать и источники */
+    $('dl-sec').hidden = !(d.downloads && d.downloads.length);
+    if (d.downloads) {
+      $('dl-title').textContent = L3('Скачать документ', 'Спампаваць дакумент', 'Download the document');
+      $('dl-text').textContent = t('dlText') + (inv ? ' ' + L3('Файлы — весь инвентарь, по всем деревням.', 'Файлы — увесь інвентар, па ўсіх вёсках.', 'The files cover the whole inventory, all villages.') : '');
+      $('dl-links').innerHTML = d.downloads.map((x) => `<a href="${esc(x.href === 'xlsx' ? sheetXLSX(d.sheet) : x.href)}" download${x.primary ? ' class="primary"' : ''}>${esc(x.label)}</a>`).join('');
+    }
+    let src = d.sources || [];
+    try {
+      const s = await fromSheet(d, 'Источники', 'Архив, шифр');
+      const ss = s.filter((r) => r['Архив, шифр'] || r['Документ']).map((r) => ({ code: r['Архив, шифр'], doc: r['Документ'], years: r['Годы'], leaves: r['Листы / кадры'], records: r['Записей в индексе'], link: /^https?:/.test(r['Сканы онлайн'] || '') ? r['Сканы онлайн'] : '' }));
+      if (ss.length) src = ss;
+    } catch (e) {}
+    if (d !== cur) return;
+    $('src-sec').hidden = !src.length;
+    if (src.length) {
+      $('src-title').textContent = t('sourcesTitle');
+      $('src-head').innerHTML = `<tr><th>${esc(t('code'))}</th><th>${esc(L3('Документ', 'Дакумент', 'Document'))}</th><th>${esc(t('years'))}</th><th>${esc(t('what'))}</th><th>${esc(t('scans'))}</th></tr>`;
+      $('src-body').innerHTML = src.map((x) => `<tr><td>${esc(x.code)}</td><td style="font-size:13px">${esc(x.doc)}${x.leaves ? `<span class="hhn">${esc(x.leaves)}</span>` : ''}</td><td class="nowrap">${esc(x.years)}</td><td>${esc(x.records)}</td><td>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:var(--teal)">FamilySearch</a>` : '—'}</td></tr>`).join('');
+    }
+    page = 0; drawTable();
   }
 
-  /* скачать */
-  if (v.downloads && v.downloads.length) {
-    $('dl-sec').hidden = false;
-    $('dl-title').textContent = L3('Скачать сказки деревни', 'Спампаваць казкі вёскі', 'Download the village lists');
-    $('dl-text').textContent = t('dlText');
-    $('dl-links').innerHTML = v.downloads.map((x) => `<a href="${esc(x.href === 'xlsx' ? sheetXLSX(v.sheet) : x.href)}" download${x.primary ? ' class="primary"' : ''}>${esc(x.label)}</a>`).join('');
+  function drawTable() {
+    const inv = cur.type === 'inventory';
+    const q = $('rq').value.trim(), cat = $('rcat').value;
+    const match = q ? makeMatcher(q) : null;
+    const list = recs.filter((r) => (!cat || r.cat === cat) && (!match || match(r.words)));
+    const hasPrev = !inv && list.some((r) => r.prevN || r.agePrev || r.out);
+    let per = 50; try { per = +(localStorage.getItem('janka-per') || 50); } catch (e) {}
+    const size = per > 0 ? per : list.length || 1;
+    const pages = Math.max(1, Math.ceil(list.length / size));
+    if (page >= pages) page = pages - 1;
+    const from = page * size;
+    const cols = inv
+      ? [L3('Двор', 'Двор', 'Household'), L3('Как написано', 'Як напісана', 'As written'), L3('Имя и фамилия (польск.)', 'Імя і прозвішча (польск.)', 'Name (Polish form)'), L3('Отношение к главе', 'Адносіны да гаспадара', 'Relation to head'), L3('Лет', 'Гадоў', 'Age'), L3('Лист', 'Ліст', 'Folio')]
+      : [L3('Двор', 'Двор', 'Household'), L3('Фамилия (как в сказке)', 'Прозвішча (як у казцы)', 'Surname (as written)'), L3('Имя и отчество', 'Імя і імя па бацьку', 'Name and patronymic'), L3('Родство', 'Сваяцтва', 'Relation'), L3('Лет', 'Гадоў', 'Age'), L3('Год рожд. (расч.)', 'Год нар. (разл.)', 'Born (calc.)'), L3('Польская страница', 'Польская старонка', 'Polish page'), L3('Лист', 'Ліст', 'Folio')];
+    if (hasPrev) cols.splice(5, 0, L3('Прежн. ревизия', 'Папярэдняя рэвізія', 'Previous revision'));
+    $('thead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
+    let prev = null;
+    $('tbody').innerHTML = list.slice(from, from + size).map((r) => {
+      const key = r.cat + '|' + r.hh, first = key !== prev; prev = key;
+      const sx = r.sex === 'М' ? L3('м', 'м', 'm') : r.sex === 'Ж' ? L3('ж', 'ж', 'f') : '';
+      const ok = r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : '';
+      const hhCell = `<td>${first ? `${esc(r.hh)}<span class="hhn">${esc(inv ? r.cat || r.famR : r.cat)}</span>` : ''}</td>`;
+      if (inv) return `<tr${first ? ' class="head1"' : ''}>${hhCell}<td class="raw">${esc(r.raw)}</td><td>${esc(r.name)}${ok}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sx ? (r.age ? ' ' : '') + sx : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
+      return `<tr${first ? ' class="head1"' : ''}>${hhCell}<td class="raw">${esc(r.fam)}</td><td>${esc(r.name)}${ok}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sx ? ' ' + sx : ''}</td>${hasPrev ? `<td>${esc([r.prevN && '№ ' + r.prevN, r.agePrev && r.agePrev + ' ' + L3('лет', 'гадоў', 'y.'), r.out].filter(Boolean).join(' · '))}</td>` : ''}<td class="nowrap">${esc(r.born)}</td><td style="font-size:13px">${esc(r.pl)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
+    }).join('') || `<tr><td colspan="${cols.length}" class="empty">${esc(t('notFound'))}</td></tr>`;
+    $('more').innerHTML = `<div class="pager">
+      <label>${esc(t('perPage'))} <select id="per">${[25, 50, 100, 200, 0].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n || esc(t('all'))}</option>`).join('')}</select></label>
+      ${pages > 1 ? `<span class="pages"><button type="button" id="pg-prev"${page === 0 ? ' disabled' : ''}>${esc(t('prev'))}</button><span>${esc(t('pageOf').replace('%', page + 1).replace('#', pages))}</span><button type="button" id="pg-next"${page >= pages - 1 ? ' disabled' : ''}>${esc(t('next'))}</button></span>` : ''}</div>`;
+    $('per').addEventListener('change', (e) => { try { localStorage.setItem('janka-per', e.target.value); } catch (er) {} page = 0; drawTable(); });
+    const pv = $('pg-prev'), nx = $('pg-next');
+    if (pv) pv.addEventListener('click', () => { page--; drawTable(); });
+    if (nx) nx.addEventListener('click', () => { page++; drawTable(); });
+    $('count').textContent = list.length ? t('shown').replace('%', `${fmt(from + 1)}–${fmt(Math.min(from + size, list.length))}`).replace('#', fmt(list.length)) : '';
   }
-  /* источники */
-  let src = v.sources || [];
-  try {
-    const s = await fromSheet('Источники', 'Архив, шифр');
-    const ss = s.filter((r) => r['Архив, шифр'] || r['Документ']).map((r) => ({ code: r['Архив, шифр'], doc: r['Документ'], years: r['Годы'], leaves: r['Листы / кадры'], records: r['Записей в индексе'], link: /^https?:/.test(r['Сканы онлайн'] || '') ? r['Сканы онлайн'] : '' }));
-    if (ss.length) src = ss;
-  } catch (e) {}
-  if (src.length) {
-    $('src-sec').hidden = false; $('src-title').textContent = t('sourcesTitle');
-    $('src-head').innerHTML = `<tr><th>${esc(t('code'))}</th><th>${esc(L3('Документ', 'Дакумент', 'Document'))}</th><th>${esc(t('years'))}</th><th>${esc(t('what'))}</th><th>${esc(t('scans'))}</th></tr>`;
-    $('src-body').innerHTML = src.map((x) => `<tr><td>${esc(x.code)}</td><td style="font-size:13px">${esc(x.doc)}${x.leaves ? `<span class="hhn">${esc(x.leaves)}</span>` : ''}</td><td class="nowrap">${esc(x.years)}</td><td>${esc(x.records)}</td><td>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:var(--teal)">FamilySearch</a>` : '—'}</td></tr>`).join('');
-  }
+  setDoc();
 })();

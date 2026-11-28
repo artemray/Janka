@@ -2,11 +2,11 @@
 const I18N = {
   ru: {
     slogan: 'История, открытая каждому', map: 'Карта', search: 'Поиск по записям', parishes: 'Приходы', about: 'Об исследовании',
-    intro: 'Метрические книги, инвентари, ревизские сказки и другие документы Минского уезда XVIII–XX веков. Таблицы открыты и обновляются.',
+    introN: 'На данный момент всего % #.', recForms: ['запись', 'записи', 'записей'], intro: 'Метрические книги, инвентари, ревизские сказки и другие документы Беларуси XVIII–XX веков. Таблицы открыты и обновляются.',
     searchPh: 'Фамилия, деревня или приход — можно с ошибкой',
     modeC: 'Храмы', modeCsub: 'метрические книги', modeV: 'Деревни', modeVsub: 'ревизские сказки и переписи',
     vShare: 'доля проиндексированных ревизий', vIdx: 'проиндексирована', vEx: 'сохранилась, ещё не проиндексирована', vLost: 'не сохранилась',
-    revTitle: 'Ревизии и переписи', revOf: 'проиндексировано % из #', hh: 'дворов', men: 'мужчин', women: 'женщин', byRev: 'по ревизии %',
+    revTitle: 'Ревизии и переписи', revOf: 'проиндексировано % из #', hh: 'дворов', men: 'мужчин', women: 'женщин', byRev: 'по ревизии %', byInv: 'по инвентарю %',
     owner: 'Владелец в %', parishWord: 'приход', openVillage: 'Деревня и ревизии →', pageSoon: 'Страница деревни готовится', vSoon: 'Здесь появятся деревни с ревизскими сказками и переписями: какие ревизии сохранились, сколько дворов и людей, кому принадлежала деревня. Первые таблицы готовятся.', demo: 'пример: данные условные',
     eastern: 'униатские и православные', latin: 'католические', share: 'доля проиндексированных записей', lost: 'записи не сохранились',
     indexed: 'Проиндексировано', partly: 'Проиндексировано ≈', notPreserved: 'Записи не сохранились', selective: 'Выборочный индекс', listsOnly: 'Список прихожан', listsTitle: 'Списки прихожан', listW: 'прихожане', people: 'прихожан', placesN: 'населённых пунктов', allPlaces: 'Все места', byPlace: 'По населённым пунктам', noMetrics: 'Метрические книги этого прихода пока не проиндексированы — ниже список прихожан.', placeCol: 'Место', hhCol: 'Двор', avgAge: 'средний возраст', kids: 'детей до 15 лет', boys15: 'мальчиков до 15 лет', girls15: 'девочек до 15 лет', estates: 'Сословия',
@@ -26,11 +26,11 @@ const I18N = {
   },
   be: {
     slogan: 'Гісторыя, адкрытая кожнаму', map: 'Мапа', search: 'Пошук па запісах', parishes: 'Парафіі', about: 'Пра даследаванне',
-    intro: 'Метрычныя кнігі, інвентары, рэвізскія казкі і іншыя дакументы Мінскага павета XVIII–XX стагоддзяў. Табліцы адкрытыя і абнаўляюцца.',
+    introN: 'На дадзены момант усяго % #.', recForms: ['запіс', 'запісы', 'запісаў'], intro: 'Метрычныя кнігі, інвентары, рэвізскія казкі і іншыя дакументы Беларусі XVIII–XX стагоддзяў. Табліцы адкрытыя і абнаўляюцца.',
     searchPh: 'Прозвішча, вёска або парафія — можна з памылкай',
     modeC: 'Храмы', modeCsub: 'метрычныя кнігі', modeV: 'Вёскі', modeVsub: 'рэвізскія казкі і перапісы',
     vShare: 'доля праіндэксаваных рэвізій', vIdx: 'праіндэксавана', vEx: 'захавалася, яшчэ не праіндэксавана', vLost: 'не захавалася',
-    revTitle: 'Рэвізіі і перапісы', revOf: 'праіндэксавана % з #', hh: 'двароў', men: 'мужчын', women: 'жанчын', byRev: 'па рэвізіі %',
+    revTitle: 'Рэвізіі і перапісы', revOf: 'праіндэксавана % з #', hh: 'двароў', men: 'мужчын', women: 'жанчын', byRev: 'па рэвізіі %', byInv: 'па інвентары %',
     owner: 'Уладальнік у %', parishWord: 'парафія', openVillage: 'Вёска і рэвізіі →', pageSoon: 'Старонка вёскі рыхтуецца', vSoon: 'Тут з’явяцца вёскі з рэвізскімі казкамі і перапісамі: якія рэвізіі захаваліся, колькі двароў і людзей, каму належала вёска. Першыя табліцы рыхтуюцца.', demo: 'прыклад: даныя ўмоўныя',
     eastern: 'уніяцкія і праваслаўныя', latin: 'каталіцкія', share: 'доля праіндэксаваных запісаў', lost: 'запісы не захаваліся',
     indexed: 'Праіндэксавана', partly: 'Праіндэксавана ≈', notPreserved: 'Запісы не захаваліся', selective: 'Выбарачны індэкс', listsOnly: 'Спіс парафіян', listsTitle: 'Спісы парафіян', listW: 'парафіяне', people: 'парафіян', placesN: 'населеных пунктаў', allPlaces: 'Усе месцы', byPlace: 'Па населеных пунктах', noMetrics: 'Метрычныя кнігі гэтай парафіі яшчэ не праіндэксаваныя — ніжэй спіс парафіян.', placeCol: 'Месца', hhCol: 'Двор', avgAge: 'сярэдні ўзрост', kids: 'дзяцей да 15 гадоў', boys15: 'хлопчыкаў да 15 гадоў', girls15: 'дзяўчынак да 15 гадоў', estates: 'Саслоўі',
@@ -50,11 +50,11 @@ const I18N = {
   },
   en: {
     slogan: 'History open to everyone', map: 'Map', search: 'Search records', parishes: 'Parishes', about: 'About',
-    intro: 'Parish registers, estate inventories, revision lists and other records of Minsk district, 18th–20th centuries. Open tables, regularly updated.',
+    introN: 'So far, % # in total.', recForms: ['record', 'records', 'records'], intro: 'Parish registers, estate inventories, revision lists and other records from Belarus, 18th–20th centuries. Open tables, regularly updated.',
     searchPh: 'Surname, village or parish — typos are fine',
     modeC: 'Churches', modeCsub: 'parish registers', modeV: 'Villages', modeVsub: 'revision lists and censuses',
     vShare: 'share of revisions indexed', vIdx: 'indexed', vEx: 'survives, not yet indexed', vLost: 'not preserved',
-    revTitle: 'Revisions and censuses', revOf: '% of # indexed', hh: 'households', men: 'men', women: 'women', byRev: 'revision of %',
+    revTitle: 'Revisions and censuses', revOf: '% of # indexed', hh: 'households', men: 'men', women: 'women', byRev: 'revision of %', byInv: 'inventory of %',
     owner: 'Owner in %', parishWord: 'parish', openVillage: 'Village and revisions →', pageSoon: 'Village page in preparation', vSoon: 'Villages with revision lists and censuses will appear here: which revisions survive, how many households and people, who owned the village. The first tables are being prepared.', demo: 'example: placeholder data',
     eastern: 'Uniate and Orthodox', latin: 'Catholic', share: 'share of records indexed', lost: 'records not preserved',
     indexed: 'Indexed', partly: 'Indexed ≈', notPreserved: 'Records not preserved', selective: 'Selective index', listsOnly: 'List of parishioners', listsTitle: 'Lists of parishioners', listW: 'parishioners', people: 'parishioners', placesN: 'places', allPlaces: 'All places', byPlace: 'By place', noMetrics: 'The registers of this parish are not indexed yet — the list of parishioners is below.', placeCol: 'Place', hhCol: 'Household', avgAge: 'average age', kids: 'children under 15', boys15: 'boys under 15', girls15: 'girls under 15', estates: 'Estates',
@@ -150,6 +150,8 @@ function parseCSV(text) {
   return rows.filter((r) => r.length > 1).map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] || ''])));
 }
 /* GitHub Pages держит файлы в кэше до 10 минут: метка минуты в адресе даёт свежие данные сразу после выкладки */
+/* форма слова для числа: [1, 2–4, 5+] */
+const plural = (n, f) => { const a = n % 100, b = n % 10; return a > 10 && a < 20 ? f[2] : b === 1 ? f[0] : b > 1 && b < 5 ? f[1] : f[2]; };
 const bust = (url) => url + (url.includes('?') ? '&' : '?') + 'r=' + Math.floor(Date.now() / 60000);
 async function loadJSON(url) { const r = await fetch(bust(url), { cache: 'no-cache' }); if (!r.ok) throw new Error(url); return r.json(); }
 async function loadCSV(url) { const r = await fetch(bust(url), { cache: 'no-cache' }); if (!r.ok) throw new Error(url); return parseCSV(await r.text()); }

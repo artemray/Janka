@@ -267,3 +267,13 @@ th { font-size: 11px; }
 .lists td:nth-child(3) .hhn { display: inline; margin-left: 6px; }
 .sform { display: grid; grid-template-columns: 3fr 2fr; gap: 10px; max-width: 900px; }
 @media (max-width: 640px) { .sform { grid-template-columns: 1fr; } }
+
+/* документ на странице деревни */
+.ddesc{margin:4px 0 14px;max-width:820px}
+.ddesc p{margin:0 0 6px;font-size:15px;line-height:1.5}
+.ddesc .dplace{font-size:13.5px;color:var(--muted)}
+.ddesc .dplace a{color:var(--teal)}
+.lsel[hidden]{display:none}
+.vhero + .desc[hidden] + #finds-sec{margin-top:22px}
+
+.intro .cnt{font-weight:700;color:var(--ink)}

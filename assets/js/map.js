@@ -43,6 +43,10 @@
   map.on('click', () => map.scrollWheelZoom.enable());
 
   const [places, recent, villages] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/recent.json'), loadJSON('data/villages.json').catch(() => [])]);
+  /* счётчик записей: метрики + списки прихожан + ревизии и инвентари деревень */
+  const total = places.reduce((s, p) => s + (p.stats ? Object.values(p.stats).reduce((a, b) => a + b, 0) : 0) + [].concat(p.listStats || []).reduce((a, l) => a + (l.people || 0), 0), 0)
+    + villages.reduce((s, v) => s + (v.revisions || []).reduce((a, r) => a + (r.state === 'indexed' ? r.n || (r.m || 0) + (r.f || 0) : 0), 0), 0);
+  if (total) document.getElementById('intro').innerHTML = esc(t('introN')).replace('%', `<b class="cnt">${total.toLocaleString(LANG === 'en' ? 'en-US' : 'ru-RU').replace(/\s/g, '\u00a0')}</b>`).replace('#', esc(plural(total, t('recForms')))) + ' ' + esc(t('intro'));
 
   /* режим карты: храмы (метрики) или деревни (ревизские сказки и переписи) */
   let mode = location.hash === '#villages' ? 'v' : 'c';
@@ -175,11 +179,11 @@
     const pct = Math.round(revShare(v) * 100);
     const parish = places.find((p) => p.id === v.parish);
     const stats = last ? `<dl class="stats">${[['hh', last.households], ['men', last.m], ['women', last.f]].map(([k, n]) => `<div><dt>${esc(t(k))}</dt><dd>${n == null ? '—' : Number(n).toLocaleString('ru-RU')}</dd></div>`).join('')}</dl>
-      <span class="byrev">${esc(t('byRev').replace('%', last.year))}</span>` : '';
+      <span class="byrev">${esc((last.kind === 'inv' ? t('byInv') : t('byRev')).replace('%', last.year))}</span>` : '';
     card.innerHTML = `
       <div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="15" height="15"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(pick(v.name))}</h2><span class="church">${esc(pick(v.kind))}${parish ? ` · ${esc(t('parishWord'))}: <a href="#" data-goto="${esc(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</span></div>
       <span class="status"><span class="dot" style="background:conic-gradient(var(--teal) 0 ${pct}%, #CFC4AC 0)"></span>${esc(t('revOf').replace('%', done.length).replace('#', revs.length))}</span>
-      <div class="revs"><span class="revs-t">${esc(t('revTitle'))}</span><div>${revs.map((r) => `<span class="rv ${r.state === 'indexed' ? 'idx' : r.state === 'lost' ? 'lost' : 'ex'}" title="${esc(t(r.state === 'indexed' ? 'vIdx' : r.state === 'lost' ? 'vLost' : 'vEx'))}">${esc(r.label || r.year)}</span>`).join('')}</div></div>
+      <div class="revs"><span class="revs-t">${esc(t('revTitle'))}</span><div>${revs.map((r) => `<span class="rv ${r.state === 'indexed' ? 'idx' : r.state === 'lost' ? 'lost' : 'ex'}" title="${esc(t(r.state === 'indexed' ? 'vIdx' : r.state === 'lost' ? 'vLost' : 'vEx'))}">${esc(r.label ? (typeof r.label === 'object' ? pick(r.label) : r.label) : r.year)}</span>`).join('')}</div></div>
       ${stats}
       ${v.owner ? `<span class="owner">${esc(t('owner').replace('%', v.owner.year))}: ${esc(pick(v.owner))}</span>` : ''}
       ${v.demo ? `<span class="demo">${esc(t('demo'))}</span>` : ''}
@@ -189,7 +193,11 @@
   }
 
   function fitAll() {
-    const list = onMap(mode === 'v' ? villages : places);
+    let list = onMap(mode === 'v' ? villages : places);
+    if (mode === 'v' && list.length > 2) { /* далёкие деревни (например, литовские) не растягивают общий вид */
+      const med = (a) => a.slice().sort((x, y) => x - y)[a.length >> 1], mla = med(list.map((p) => p.lat)), mln = med(list.map((p) => p.lng));
+      const near = list.filter((p) => Math.abs(p.lat - mla) < 1 && Math.abs(p.lng - mln) < 1.5); if (near.length) list = near;
+    }
     if (list.length) map.fitBounds(L.latLngBounds(list.map((p) => [p.lat, p.lng])).pad(mode === 'v' ? 0.3 : 1.2), { maxZoom: 13 });
     drawMarkers();
   }

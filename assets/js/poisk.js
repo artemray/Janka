@@ -27,6 +27,9 @@
     return { tp: 'rev', href: `derevnja.html?v=${encodeURIComponent(vv.id)}`, pname: pick(vv.name), date: r['Ревизия'], ok: isChecked(r), a: [nm, r['Фамилия (как в сказке)']].filter(Boolean).join(' '), b: [r['Родство'], r['Лет ныне'] && r['Лет ныне'] + ' л.'].filter(Boolean).join(', '), c: r['Населённый пункт'], s: r[sheetCol] || '',
       words: words([r['Фамилия (как в сказке)'], r['Фамилия (норм.)'], nm, r['Польск.']].join(' ')), lw: words(r['Населённый пункт'] || '').concat(vw) }; }); };
 
+  const invRows = (vv, d, rows) => { const vw = pw(vv); return rows.map((r) => { const nm = [r['Имя (польск.)'], r['Фамилия (в записи)']].filter(Boolean).join(' ');
+    return { tp: 'inv', href: `derevnja.html?v=${encodeURIComponent(vv.id)}`, pname: pick(vv.name), date: d.year, ok: isChecked(r), a: r['Как написано'], b: [nm, r['Отношение к главе'], r['Возраст'] && r['Возраст'] + ' л.'].filter(Boolean).join(', '), c: '', s: r['Лист'] ? 'л. ' + r['Лист'] : '',
+      words: words([r['Как написано'], nm, r['Фамилия двора (рус.)']].join(' ')), lw: words(r['Населённый пункт'] || '').concat(vw) }; }); };
   const [places, vills] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json').catch(() => [])]);
   /* пришли с главной с названием прихода или деревни — переносим его в поле места */
   if ($('q').value.trim() && !$('pl').value.trim()) {
@@ -40,10 +43,14 @@
     if (data.records) TYPES.forEach((tp) => jobs.push({ key: `${p.id}:${tp}`, local: () => loadCSV(data.records[tp]), sheet: data.sheet && (() => loadSheet(data.sheet, SHEET_TABS[tp], 'ID')), make: (rows) => recRows(p, tp, rows) }));
     (data.lists || []).forEach((L) => jobs.push({ key: `${p.id}:list:${L.year}`, local: () => loadCSV(L.csv), sheet: data.sheet && (() => loadSheet(data.sheet, L.sheet, 'ID')), make: (rows) => listRows(p, L, rows) }));
   });
-  await pool(vills.filter((x) => x.page), 4, async (vv) => {
+  /* документы деревень: один документ (инвентарь, сказка) может делиться на несколько деревень — грузим его один раз */
+  const vdocs = {};
+  await pool(vills.filter((x) => x.page), 6, async (vv) => {
     const vd = await loadJSON(`data/villages/${encodeURIComponent(vv.id)}.json`);
-    jobs.push({ key: `v:${vv.id}`, local: () => loadCSV(vd.data.zhiteli), sheet: vd.sheet && (() => loadSheet(vd.sheet, 'Жители', 'ID')), make: (rows) => revRows(vv, rows) });
+    (vd.docs || []).forEach((d) => { const k = d.csv.zhiteli; (vdocs[k] = vdocs[k] || { d, vs: [] }).vs.push({ vv, d }); });
   });
+  Object.entries(vdocs).forEach(([k, { d, vs }]) => jobs.push({ key: `v:${k}`, local: () => loadCSV(k), sheet: d.sheet && (() => loadSheet(d.sheet, 'Жители', 'ID')),
+    make: (rows) => vs.flatMap(({ vv, d: dd }) => { const rr = rows.filter((r) => dd.filter.vals.includes(r[dd.filter.col] || '')); return dd.type === 'inventory' ? invRows(vv, dd, rr) : revRows(vv, rr); }) }));
   let done = 0;
   await pool(jobs, 10, async (j) => { parts[j.key] = j.make(await j.local()); done++; if (done % 10 === 0) $('count').textContent = `${t('loading')} ${Math.round(done / jobs.length * 100)}%`; });
   all = flat();
@@ -60,7 +67,7 @@
     const match = q ? makeMatcher(q) : null, mpl = pl ? makeMatcher(pl) : null;
     const hits = all.filter((r) => (!mpl || mpl(r.lw)) && (!match || match(r.words)));
     $('thead').innerHTML = `<tr><th>${esc(t('parish'))}</th><th>${esc(t('type'))}</th><th>${esc(t('date'))}</th><th>${esc(t('person'))}</th><th></th><th></th></tr>`;
-    $('tbody').innerHTML = hits.slice(0, limit).map((r) => `<tr><td><a href="${r.href || `prihod.html?p=${encodeURIComponent(r.pid)}`}">${esc(r.pname)}</a></td><td>${esc(r.tp === 'list' ? t('listW') : r.tp === 'rev' ? (LANG === 'en' ? 'revision' : LANG === 'be' ? 'рэвізія' : 'ревизия') : t(TYPE_KEY[r.tp]))}</td><td class="nowrap">${esc(fmtDate(r.date))}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.a)}</td><td>${esc([r.b, r.c].filter(Boolean).join(' · '))}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
+    $('tbody').innerHTML = hits.slice(0, limit).map((r) => `<tr><td><a href="${r.href || `prihod.html?p=${encodeURIComponent(r.pid)}`}">${esc(r.pname)}</a></td><td>${esc(r.tp === 'list' ? t('listW') : r.tp === 'rev' ? (LANG === 'en' ? 'revision' : LANG === 'be' ? 'рэвізія' : 'ревизия') : r.tp === 'inv' ? (LANG === 'en' ? 'inventory' : LANG === 'be' ? 'інвентар' : 'инвентарь') : t(TYPE_KEY[r.tp]))}</td><td class="nowrap">${esc(fmtDate(r.date))}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.a)}</td><td>${esc([r.b, r.c].filter(Boolean).join(' · '))}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
     $('more').innerHTML = hits.length > limit ? `<button type="button">${esc(t('showMore'))}</button>` : '';
     const mb = $('more').querySelector('button'); if (mb) mb.addEventListener('click', () => { limit += 200; run(); });
     $('count').textContent = t('shown').replace('%', Math.min(limit, hits.length).toLocaleString('ru-RU')).replace('#', hits.length.toLocaleString('ru-RU'));
