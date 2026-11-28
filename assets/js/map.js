@@ -51,6 +51,9 @@
   map.on('click', () => map.scrollWheelZoom.enable());
 
   const [places, recent, villages] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/added.json').then((a) => a.slice(0, 4)).catch(() => []), loadJSON('data/villages.json').catch(() => [])]);
+  /* факты для карточки места (data/fakty.json) — подгружаются в фоне */
+  let fakty = {};
+  loadJSON('data/fakty.json').then((x) => { fakty = x || {}; if (mode === 'v' && selected) { const v = villages.find((y) => y.id === selected); if (v) renderVillage(v); } }).catch(() => {});
   /* счётчик записей: метрики + списки прихожан + ревизии и инвентари деревень */
   const total = places.reduce((s, p) => s + (p.stats ? Object.values(p.stats).reduce((a, b) => a + b, 0) : 0) + [].concat(p.listStats || []).reduce((a, l) => a + (l.people || 0), 0), 0)
     + villages.reduce((s, v) => s + (v.revisions || []).reduce((a, r) => a + (r.state === 'indexed' && !r.dup ? r.n || (r.m || 0) + (r.f || 0) : 0), 0), 0);
@@ -228,6 +231,29 @@
     renderCard(p, parishCache[id]);
   }
 
+  /* находка / факт в карточке: коротко, полный текст — во всплывающем окне */
+  function quoteHTML(f, n) {
+    const nx = n > 1 ? `<button type="button" class="next-fact" title="${esc(t('anotherT'))}" aria-label="${esc(t('anotherT'))}">${esc(t('another'))}</button>` : '';
+    const cls = f.kind === 'fact' ? 'tag-fact' : 'tag-record', dt = f.date ? `<span class="fd">&nbsp;· ${esc(f.date)}</span>` : '';
+    return `<figure class="quote" tabindex="0" aria-expanded="false"><figcaption><span class="fc"><b class="${cls}" title="${esc(pick(f.tag))}">${esc(pick(f.tag))}</b>${dt}</span>${nx}</figcaption><blockquote>${esc(pick(f.text))}</blockquote><span>${esc(f.source)}</span>
+        <div class="qpop" role="dialog" aria-label="${esc(pick(f.tag))}"><div class="qtop"><b class="${cls}">${esc(pick(f.tag))}</b><span>${esc(f.date || '')}</span>${nx}</div><p>${esc(pick(f.long) || pick(f.text))}</p><span class="qsrc">${esc(f.source)}</span></div></figure>`;
+  }
+  function wireQuote(card, rerender) {
+    const q = card.querySelector('.quote');
+    if (!q) return;
+    /* полный текст находки — при наведении, по фокусу или касанию */
+    const set = (open) => { q.classList.toggle('open', open); q.setAttribute('aria-expanded', String(open)); };
+    q.addEventListener('mouseenter', () => set(true));
+    q.addEventListener('mouseleave', () => set(false));
+    q.addEventListener('focusin', () => set(true));
+    q.addEventListener('focusout', (e) => { if (!q.contains(e.relatedTarget)) set(false); });
+    q.addEventListener('click', (e) => { if (!e.target.closest('.next-fact')) set(!q.classList.contains('open')); });
+    q.querySelectorAll('.next-fact').forEach((b) => b.addEventListener('click', (e) => {
+      e.stopPropagation(); factIndex++; const keep = q.classList.contains('open'); rerender();
+      const nq = card.querySelector('.quote'); if (keep && nq) { nq.classList.add('open'); nq.setAttribute('aria-expanded', 'true'); }
+    }));
+  }
+
   function renderCard(p, data) {
     const card = document.getElementById('card');
     const pct = Math.round((p.coverage || 0) * 100);
@@ -241,8 +267,7 @@
       <div><h2 class="ttl"><svg class="ti" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" style="color:${!p.coverage ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>${esc(pick(p.name))}</h2><span class="church">${esc(pick(p.church))}</span></div>
       <span class="status">${status && !p.icon ? `<span class="dot" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"></span>` : ''}<span class="st">${[status && esc(status), p.years && `<span class="yrs-c">${esc(p.years)}</span>`].filter(Boolean).join(' · ')}</span></span>
       ${stats}
-      ${f ? `<figure class="quote" tabindex="0" aria-expanded="false"><figcaption><span class="fc"><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}" title="${esc(pick(f.tag))}">${esc(pick(f.tag))}</b><span class="fd">&nbsp;· ${esc(f.date)}</span></span><button type="button" class="next-fact" title="${esc(t('anotherT'))}" aria-label="${esc(t('anotherT'))}">${esc(t('another'))}</button></figcaption><blockquote>${esc(pick(f.text))}</blockquote><span>${esc(f.source)}</span>
-        <div class="qpop" role="dialog" aria-label="${esc(pick(f.tag))}"><div class="qtop"><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}">${esc(pick(f.tag))}</b><span>${esc(f.date)}</span><button type="button" class="next-fact" title="${esc(t('anotherT'))}" aria-label="${esc(t('anotherT'))}">${esc(t('another'))}</button></div><p>${esc(pick(f.long) || pick(f.text))}</p><span class="qsrc">${esc(f.source)}</span></div></figure>` : ''}
+      ${f ? quoteHTML(f, finds.length) : ''}
       ${!f && p.listStats ? `<figure class="quote"><figcaption><span class="fc"><b class="tag-fact">${esc(t('listsOnly'))}</b><span class="fd">&nbsp;· ${esc(p.listStats.year)}</span></span></figcaption><blockquote>${esc(LANG === 'en' ? `${p.listStats.people.toLocaleString('en')} parishioners in ${p.listStats.hh} households, ${p.listStats.places} places — by name, age and household.` : LANG === 'be' ? `${p.listStats.people.toLocaleString('ru-RU')} парафіян у ${p.listStats.hh} дварах, ${p.listStats.places} населеных пунктаў — з імёнамі, узростам і дварамі.` : `${p.listStats.people.toLocaleString('ru-RU')} прихожан в ${p.listStats.hh} дворах, ${p.listStats.places} населённых пунктов — с именами, возрастом и дворами.`)}</blockquote></figure>` : ''}
       ${p.page ? `<a class="btn-line" href="prihod.html?p=${encodeURIComponent(p.id)}">${esc(t('openParish'))}</a>` : ''}`;
     /* длинное название не переносится: уменьшаем шрифт, чтобы поместилось рядом со значком */
@@ -261,31 +286,29 @@
       const capTop = hr.top + (lh - fs) / 2 + fs * 0.12;
       ic.style.top = Math.max(capTop - cr.top, (capTop + st.bottom) / 2 - ic.offsetHeight / 2 - cr.top) + 'px';
     }
-    const q = card.querySelector('.quote');
-    if (q) {
-      /* полный текст находки — при наведении, по фокусу или касанию */
-      const set = (open) => { q.classList.toggle('open', open); q.setAttribute('aria-expanded', String(open)); };
-      q.addEventListener('mouseenter', () => set(true));
-      q.addEventListener('mouseleave', () => set(false));
-      q.addEventListener('focusin', () => set(true));
-      q.addEventListener('focusout', (e) => { if (!q.contains(e.relatedTarget)) set(false); });
-      q.addEventListener('click', (e) => { if (!e.target.closest('.next-fact')) set(!q.classList.contains('open')); });
-      q.querySelectorAll('.next-fact').forEach((b) => b.addEventListener('click', (e) => {
-        e.stopPropagation(); factIndex++; const keep = q.classList.contains('open'); renderCard(p, data);
-        const nq = card.querySelector('.quote'); if (keep && nq) { nq.classList.add('open'); nq.setAttribute('aria-expanded', 'true'); }
-      }));
-    }
+    wireQuote(card, () => renderCard(p, data));
   }
 
+  /* отметки документов: несколько дел о переходе — одной отметкой «перех. 1865–1905» */
+  function chips(revs) {
+    const cv = revs.filter((r) => r.kind === 'conv'), rest = revs.filter((r) => r.kind !== 'conv');
+    if (cv.length < 2) return revs;
+    const ys = cv.map((r) => +String(r.year).slice(0, 4)).sort((a, b) => a - b);
+    const lab = (w) => `${w} ${ys[0]}–${ys[ys.length - 1]}`;
+    return rest.concat([{ state: 'indexed', label: { ru: lab('перех.'), be: lab('перах.'), en: lab('conv.') } }]);
+  }
   function renderVillage(v) {
     const card = document.getElementById('card');
     card.classList.remove('has-icon');
     const revs = v.revisions || [];
     const done = revs.filter((r) => r.state === 'indexed');
     const last = done.filter((r) => r.kind !== 'conv').pop() || done[done.length - 1];
-    const pct = Math.round(revShare(v) * 100);
     const parish = places.find((p) => p.id === v.parish);
     const pc = parishOf(v);
+    /* владелец — тоже факт (вторым), если фактов несколько; иначе — строкой, как раньше */
+    const own = v.owner && { kind: 'fact', tag: { ru: 'Владелец', be: 'Уладальнік', en: 'Owner' }, date: String(v.owner.year), text: v.owner, source: '' };
+    const vfs = (fakty[v.id] || []).slice(); if (vfs.length && own) vfs.splice(1, 0, own);
+    const vf = vfs.length ? vfs[factIndex % vfs.length] : null;
     let walk = '';
     if (pc && v.lat != null) {
       const km = kmBetween(v, pc), min = Math.max(5, Math.round(km / 4.5 * 60 / 5) * 5), h = Math.floor(min / 60), m = min % 60;
@@ -299,12 +322,16 @@
       <span class="byrev">${esc((last.kind === 'inv' ? t('byInv') : last.kind === 'list' ? t('byList') : t('byRev')).replace('%', last.year))}</span>` : '';
     card.innerHTML = `
       <div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="15" height="15"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(pick(v.name))}</h2><span class="church">${esc(pick(v.kind))}${parish ? ` · ${esc(t('parishWord'))}: <a href="#" data-goto="${esc(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</span>${walk}</div>
-      <span class="status"><span class="dot" style="background:conic-gradient(var(--teal) 0 ${pct}%, #CFC4AC 0)"></span>${esc(t('revOf').replace('%', done.length).replace('#', revs.length))}</span>
-      <div class="revs"><span class="revs-t">${esc(t('revTitle'))}</span><div>${revs.map((r) => `<span class="rv ${r.state === 'indexed' ? 'idx' : r.state === 'lost' ? 'lost' : 'ex'}" title="${esc(t(r.state === 'indexed' ? 'vIdx' : r.state === 'lost' ? 'vLost' : 'vEx'))}">${esc(r.label ? (typeof r.label === 'object' ? pick(r.label) : r.label) : r.year)}</span>`).join('')}</div></div>
+      <div class="revs"><span class="revs-t">${esc(t('revTitle'))}</span><div>${chips(revs).map((r) => `<span class="rv ${r.state === 'indexed' ? 'idx' : r.state === 'lost' ? 'lost' : 'ex'}" title="${esc(t(r.state === 'indexed' ? 'vIdx' : r.state === 'lost' ? 'vLost' : 'vEx'))}">${esc(r.label ? (typeof r.label === 'object' ? pick(r.label) : r.label) : r.year)}</span>`).join('')}</div></div>
       ${stats}
-      ${v.owner ? `<span class="owner">${esc(t('owner').replace('%', v.owner.year))}: ${esc(pick(v.owner))}</span>` : ''}
+      ${v.owner && !vf ? `<span class="owner">${esc(t('owner').replace('%', v.owner.year))}: ${esc(pick(v.owner))}</span>` : ''}
+      ${vf ? quoteHTML(vf, vfs.length).replace('class="quote"', 'class="quote vq"') : ''}
       ${v.demo ? `<span class="demo">${esc(t('demo'))}</span>` : ''}
       ${v.page ? `<a class="btn-line" href="derevnja.html?v=${encodeURIComponent(v.id)}">${esc(t('openVillage'))}</a>` : `<span class="btn-line off">${esc(t('pageSoon'))}</span>`}`;
+    /* много отметок документов — факт не помещается: убираем его, кнопка «Место и документы» важнее */
+    const vq = card.querySelector('.quote.vq'), btn = card.querySelector('.btn-line'), over = () => !!btn && btn.getBoundingClientRect().bottom > card.getBoundingClientRect().bottom - 2;
+    if (vq && over()) { vq.classList.add('q2'); if (over()) { vq.classList.add('q1'); if (over()) vq.remove(); } }   /* 3 → 2 → 1 строка, иначе без факта */
+    wireQuote(card, () => renderVillage(v));
     const g = card.querySelector('[data-goto]');
     if (g) g.addEventListener('click', (e) => { e.preventDefault(); mode = 'c'; history.replaceState(null, '', location.pathname); drawModes(); drawLegend(); select(g.dataset.goto); });
   }

@@ -98,6 +98,23 @@
   $('more-finds').addEventListener('click', () => { off += 3; draw(); });
   JF.redraw = () => { off = 0; draw(); };
   draw();
+
+  /* упоминания места в метрических книгах всех храмов сайта (data/upominanija.json, собирается сборкой) */
+  (async () => {
+    let U = {}; try { U = await loadJSON('data/upominanija.json'); } catch (e) { return; }
+    const list = (U[v.id] || []).map((x) => ({ x, p: places.find((p) => p.id === x.p) })).filter((o) => o.p);
+    if (!list.length) return;
+    $('upom-sec').hidden = false;
+    const n = list.reduce((s, o) => s + o.x.b + o.x.m + o.x.d, 0);
+    $('upom-title').textContent = L3('Упоминания в метрических книгах', 'Згадкі ў метрычных кнігах', 'Mentions in parish registers');
+    $('upom-intro').textContent = L3(`Это место встречается в записях ${list.length === 1 ? 'одного храма' : list.length + ' храмов'} сайта — ${fmt(n)} раз. Совпадения найдены по названию места в записи; возможны и одноимённые деревни.`,
+      `Гэта месца сустракаецца ў запісах ${list.length === 1 ? 'аднаго храма' : list.length + ' храмаў'} сайта — ${fmt(n)} разоў. Супадзенні знойдзены па назве месца ў запісе; магчымыя аднайменныя вёскі.`,
+      `This place appears in the records of ${list.length === 1 ? 'one church' : list.length + ' churches'} on the site — ${fmt(n)} times. Matched by the place name in the record; places with the same name are possible.`);
+    $('upom-head').innerHTML = `<tr><th>${esc(L3('Храм', 'Храм', 'Church'))}</th><th class="num">${esc(t('b'))}</th><th class="num">${esc(t('m'))}</th><th class="num">${esc(t('d'))}</th><th>${esc(t('years'))}</th><th>${esc(L3('Как записано', 'Як запісана', 'As written'))}</th><th></th></tr>`;
+    const nn = (k) => (k ? fmt(k) : '—');
+    $('upom-body').innerHTML = list.map(({ x, p }) => `<tr><td><a href="prihod.html?p=${encodeURIComponent(p.id)}">${esc(pick(p.name))}</a><span class="hhn">${esc(churchLine(pick(p.church)))}</span></td><td class="num">${nn(x.b)}</td><td class="num">${nn(x.m)}</td><td class="num">${nn(x.d)}</td><td class="nowrap">${esc(x.years)}</td><td style="font-size:13px">${esc(x.as.join(', '))}</td>
+      <td class="nowrap"><a href="poisk.html?pl=${encodeURIComponent(x.as[0] + ' ' + p.name.ru)}" style="color:var(--teal);font-size:13px">${esc(L3('найти записи →', 'знайсці запісы →', 'find records →'))}</a></td></tr>`).join('');
+  })();
   if (!docs.length) return;
 
   /* вкладки документов */
