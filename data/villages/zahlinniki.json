@@ -154,7 +154,7 @@
    },
    "households": 6,
    "siblings": [
-    "hryhorovicy",
+    "hryharavicy",
     "zahlinniki"
    ],
    "csv": {
@@ -177,9 +177,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "auto",
  "region": {
   "ru": "Лепельский уезд, Витебская губерния",
-  "be": "Лепельский павет, Витебская губерня",
-  "en": "Лепельский uezd, Витебская governorate"
+  "be": "Лепельскі павет, Віцебская губерня",
+  "en": "Lepielski district, Viciebsk governorate"
  }
 }

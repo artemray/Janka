@@ -46,13 +46,13 @@
    },
    "households": 15,
    "siblings": [
-    "aksakouscina",
+    "aksakauscyna",
+    "arlouscyna",
     "hiervieli",
-    "hirevicy",
+    "hiravicy",
     "hryniuki",
     "malauki",
-    "orlouscina",
-    "rudzieuscina"
+    "rudzieuscyna"
    ],
    "csv": {
     "zhiteli": "data/docs/ani/ANI-0517.csv"
@@ -74,9 +74,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Минский уезд, Минская губерния",
-  "be": "Минский павет, Минская губерня",
-  "en": "Минский uezd, Минская governorate"
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minski district, Minsk governorate"
  }
 }

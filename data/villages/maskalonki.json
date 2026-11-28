@@ -1,0 +1,82 @@
+{
+ "id": "maskalonki",
+ "name": {
+  "ru": "Москаленки",
+  "be": "Маскалёнкі",
+  "en": "Maskalonki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Москаленки Маскалёнкі Maskalonki Москалёнки",
+ "docs": [
+  {
+   "key": "ani-ANI-0470-maskalonki",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1785",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Москаленки"
+    ]
+   },
+   "description": {
+    "ru": "«Плескунова инвентарь 1785 г. в Полоцком воеводстве владение Николая Збуржинского». НИАБ, ф. 1778, д. 34. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Плескунова инвентарь 1785 г. в Полоцком воеводстве владение Николая Збуржинского». НИАБ, ф. 1778, д. 34. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Плескунова инвентарь 1785 г. в Полоцком воеводстве владение Николая Збуржинского». НИАБ, ф. 1778, д. 34. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Москаленки 9 дв.",
+    "leaves": "256-264"
+   },
+   "households": 9,
+   "siblings": [
+    "maskalonki"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0470.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1778, д. 34",
+     "doc": "Плескунова инвентарь 1785 г. в Полоцком воеводстве владение Николая Збуржинского — публикация Е. К. Анищенко, 12.02.2017",
+     "years": "1785",
+     "leaves": "лл. 256-264",
+     "records": "записей 19",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/moskalenki.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/moskalenki.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/moskalenki.html"
+   }
+  }
+ ],
+ "nameNow": {
+  "ru": "Москалёнки",
+  "be": "Москалёнки",
+  "en": "Moskalonkи"
+ },
+ "beSrc": "osm",
+ "region": {
+  "ru": "Дриссенский уезд, Витебская губерния",
+  "be": "Дрыссенскі павет, Віцебская губерня",
+  "en": "Dryssienski district, Viciebsk governorate"
+ }
+}

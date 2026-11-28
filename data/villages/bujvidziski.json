@@ -47,8 +47,8 @@
    "households": 2,
    "siblings": [
     "bujvidziski",
-    "cepuki",
-    "podrezy"
+    "capuki",
+    "padrezy"
    ],
    "csv": {
     "zhiteli": "data/docs/ani/ANI-0570.csv"
@@ -70,9 +70,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "auto",
  "region": {
   "ru": "Виленский уезд, Виленская губерния",
-  "be": "Виленский павет, Виленская губерня",
-  "en": "Виленский uezd, Виленская governorate"
+  "be": "Віленскі павет, Віленская губерня",
+  "en": "Vilenski district, Vilnia governorate"
  }
 }

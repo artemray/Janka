@@ -1,0 +1,79 @@
+{
+ "id": "astrouki",
+ "name": {
+  "ru": "Островки",
+  "be": "Астроўкі",
+  "en": "Astroŭki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Островки Астроўкі Astroŭki",
+ "docs": [
+  {
+   "key": "ani-ANI-0354-astrouki",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1680",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Островки"
+    ]
+   },
+   "description": {
+    "ru": "«Инвентарь Лидского староства 1680 г. владение Доминика Николая Радивила». НИАБ, ф. 1767, оп. 1, д. 22. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Инвентарь Лидского староства 1680 г. владение Доминика Николая Радивила». НИАБ, ф. 1767, оп. 1, д. 22. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Инвентарь Лидского староства 1680 г. владение Доминика Николая Радивила». НИАБ, ф. 1767, оп. 1, д. 22. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Село Островки",
+    "leaves": "924—939"
+   },
+   "households": null,
+   "siblings": [
+    "astrouki",
+    "cybary"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0354.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1767, оп. 1, д. 22",
+     "doc": "Инвентарь Лидского староства 1680 г. владение Доминика Николая Радивила — публикация Е. К. Анищенко, 25.12.2015",
+     "years": "1680",
+     "leaves": "лл. 924—939",
+     "records": "записей 74",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/ostrowki_3.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/ostrowki_3.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/ostrowki_3.html"
+   }
+  }
+ ],
+ "nameNow": null,
+ "beSrc": "fix",
+ "region": {
+  "ru": "Дисненский уезд, Виленская губерния",
+  "be": "Дзісненскі павет, Віленская губерня",
+  "en": "Dzisnienski district, Vilnia governorate"
+ }
+}

@@ -46,8 +46,8 @@
    },
    "households": 9,
    "siblings": [
-    "kuzmouscina",
-    "podhajcy",
+    "kuzmouscyna",
+    "padhajcy",
     "ruksy",
     "zubki"
    ],
@@ -71,9 +71,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Дисненский уезд, Виленская губерния",
-  "be": "Дисненский павет, Виленская губерня",
-  "en": "Дисненский uezd, Виленская governorate"
+  "be": "Дзісненскі павет, Віленская губерня",
+  "en": "Dzisnienski district, Vilnia governorate"
  }
 }

@@ -1,0 +1,133 @@
+{
+ "id": "hryharavicy",
+ "name": {
+  "ru": "Григоровичи",
+  "be": "Грыгаравічы",
+  "en": "Hryharavičy"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "manor farm"
+ },
+ "parish": null,
+ "alt": "Григоровичи Грыгаравічы Hryharavičy",
+ "docs": [
+  {
+   "key": "ani-ANI-0559-hryharavicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1762",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Григоровичи"
+    ]
+   },
+   "description": {
+    "ru": "«Сечковщина инвентарь 1762 г. Полоцкое воеводство владение Игнатия Яковицкого». НИАБ, ф. 1778, оп. 1, д. 22. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Сечковщина инвентарь 1762 г. Полоцкое воеводство владение Игнатия Яковицкого». НИАБ, ф. 1778, оп. 1, д. 22. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Сечковщина инвентарь 1762 г. Полоцкое воеводство владение Игнатия Яковицкого». НИАБ, ф. 1778, оп. 1, д. 22. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Григоровичи местечко 7 дв.",
+    "leaves": "618-1619"
+   },
+   "households": 7,
+   "siblings": [
+    "hryharavicy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0559.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1778, оп. 1, д. 22",
+     "doc": "Сечковщина инвентарь 1762 г. Полоцкое воеводство владение Игнатия Яковицкого — публикация Е. К. Анищенко, 29.03.2017",
+     "years": "1762",
+     "leaves": "лл. 618-1619",
+     "records": "записей 8",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/hryhorowicze_krasnosielskie.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/hryhorowicze_krasnosielskie.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/hryhorowicze_krasnosielskie.html"
+   }
+  },
+  {
+   "key": "ani-ANI-0613-hryharavicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1772",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Григоровичи"
+    ]
+   },
+   "description": {
+    "ru": "«Таранковичи инвентарь 1772 г. в Полоцком воеводстве владение Антона Яковицкого». . Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Таранковичи инвентарь 1772 г. в Полоцком воеводстве владение Антона Яковицкого». . Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Таранковичи инвентарь 1772 г. в Полоцком воеводстве владение Антона Яковицкого». . The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Григоровичи 12 дв. Корчма",
+    "leaves": ""
+   },
+   "households": 12,
+   "siblings": [
+    "hryharavicy",
+    "zahlinniki"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0613.csv"
+   },
+   "sources": [
+    {
+     "code": "шифр у автора не указан",
+     "doc": "Таранковичи инвентарь 1772 г. в Полоцком воеводстве владение Антона Яковицкого — публикация Е. К. Анищенко, 09.05.2017",
+     "years": "1772",
+     "leaves": "",
+     "records": "записей 25",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/hryhorowicze_krasnosielskie.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/hryhorowicze_krasnosielskie.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/hryhorowicze_krasnosielskie.html"
+   }
+  }
+ ],
+ "nameNow": null,
+ "beSrc": "fix",
+ "region": {
+  "ru": "Дисненский уезд, Виленская губерния",
+  "be": "Дзісненскі павет, Віленская губерня",
+  "en": "Dzisnienski district, Vilnia governorate"
+ }
+}

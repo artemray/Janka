@@ -48,7 +48,7 @@
    "siblings": [
     "daniejki",
     "jatra",
-    "koncevicy"
+    "koncavicy"
    ],
    "csv": {
     "zhiteli": "data/docs/ani/ANI-0708.csv"
@@ -104,7 +104,7 @@
    "siblings": [
     "daniejki",
     "jatra",
-    "kolmackouscina"
+    "kalmackauscyna"
    ],
    "csv": {
     "zhiteli": "data/docs/ani/ANI-0707.csv"
@@ -126,9 +126,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Новогрудский уезд, Минская губерния",
-  "be": "Новогрудский павет, Минская губерня",
-  "en": "Новогрудский uezd, Минская governorate"
+  "be": "Новогрудскі павет, Мінская губерня",
+  "en": "Novohrudski district, Minsk governorate"
  }
 }

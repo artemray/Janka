@@ -2,15 +2,15 @@
  "id": "bochony",
  "name": {
   "ru": "Бохоны",
-  "be": "Бохоны",
-  "en": "Bochony"
+  "be": "Бахоны",
+  "en": "Bachony"
  },
  "kind": {
   "ru": "застенок",
   "be": "засценак",
   "en": "gentry hamlet"
  },
- "alt": "Бохоны Bochony",
+ "alt": "Бохоны Bochony Бахоны Bachony",
  "docs": [
   {
    "key": "smv-inv-1765",

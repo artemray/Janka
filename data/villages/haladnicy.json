@@ -1,0 +1,83 @@
+{
+ "id": "haladnicy",
+ "name": {
+  "ru": "Голодничи",
+  "be": "Галаднічы",
+  "en": "Haładničy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Голодничи Галаднічы Haładničy Красноозёрная Краснаазёрнае",
+ "docs": [
+  {
+   "key": "ani-ANI-0061-haladnicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1722",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Голодничи"
+    ]
+   },
+   "description": {
+    "ru": "«Вишнева инвентарь 1722 г. в Ошмянском повете владение Казимир Сулистровский». НИАБ, ф. 1776, оп. 1, д. 3. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Вишнева инвентарь 1722 г. в Ошмянском повете владение Казимир Сулистровский». НИАБ, ф. 1776, оп. 1, д. 3. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Вишнева инвентарь 1722 г. в Ошмянском повете владение Казимир Сулистровский». НИАБ, ф. 1776, оп. 1, д. 3. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Голодничи 10дв.",
+    "leaves": "1175-1178"
+   },
+   "households": 10,
+   "siblings": [
+    "haladnicy",
+    "svajhini"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0061.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1776, оп. 1, д. 3",
+     "doc": "Вишнева инвентарь 1722 г. в Ошмянском повете владение Казимир Сулистровский — публикация Е. К. Анищенко, 28.03.2019",
+     "years": "1722",
+     "leaves": "лл. 1175-1178",
+     "records": "записей 27",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/holodnicze_1.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/holodnicze_1.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/holodnicze_1.html"
+   }
+  }
+ ],
+ "nameNow": {
+  "ru": "Красноозёрная",
+  "be": "Краснаазёрнае",
+  "en": "Krasnaaziornaje"
+ },
+ "beSrc": "fix",
+ "region": {
+  "ru": "Свенцянский уезд, Виленская губерния",
+  "be": "Свенцянскі павет, Віленская губерня",
+  "en": "Sviencianski district, Vilnia governorate"
+ }
+}

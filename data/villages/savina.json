@@ -103,7 +103,7 @@
    "households": 7,
    "siblings": [
     "savina",
-    "suchoruki"
+    "sucharuki"
    ],
    "csv": {
     "zhiteli": "data/docs/ani/ANI-0627.csv"
@@ -125,9 +125,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "auto",
  "region": {
   "ru": "Витебский уезд, Витебская губерния",
-  "be": "Витебский павет, Витебская губерня",
-  "en": "Витебский uezd, Витебская governorate"
+  "be": "Віцебскі павет, Віцебская губерня",
+  "en": "Viciebski district, Viciebsk governorate"
  }
 }

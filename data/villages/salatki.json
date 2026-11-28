@@ -46,9 +46,9 @@
    },
    "households": 4,
    "siblings": [
-    "chominka",
+    "chaminka",
     "fiedzki",
-    "morozova",
+    "marozava",
     "salatki"
    ],
    "csv": {
@@ -71,9 +71,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "auto",
  "region": {
   "ru": "Полоцкий уезд, Витебская губерния",
-  "be": "Полоцкий павет, Витебская губерня",
-  "en": "Полоцкий uezd, Витебская governorate"
+  "be": "Полоцкі павет, Віцебская губерня",
+  "en": "Połocki district, Viciebsk governorate"
  }
 }

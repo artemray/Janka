@@ -1,0 +1,79 @@
+{
+ "id": "piatroucy",
+ "name": {
+  "ru": "Петровцы",
+  "be": "Пятроўцы",
+  "en": "Piatroŭcy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Петровцы Пятроўцы Piatroŭcy",
+ "docs": [
+  {
+   "key": "ani-ANI-0347-piatroucy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1737",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Петровцы"
+    ]
+   },
+   "description": {
+    "ru": "«Кустин инвентарь 1737 г. в Гродненском повете владение Станислава Щуки». НИАБ, ф. 1711, д. 26. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Кустин инвентарь 1737 г. в Гродненском повете владение Станислава Щуки». НИАБ, ф. 1711, д. 26. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Кустин инвентарь 1737 г. в Гродненском повете владение Станислава Щуки». НИАБ, ф. 1711, д. 26. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Петровцы 11 дв",
+    "leaves": "507-510"
+   },
+   "households": 11,
+   "siblings": [
+    "douhasielcy",
+    "piatroucy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0347.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1711, д. 26",
+     "doc": "Кустин инвентарь 1737 г. в Гродненском повете владение Станислава Щуки — публикация Е. К. Анищенко, 23.10.2016",
+     "years": "1737",
+     "leaves": "лл. 507-510",
+     "records": "записей 82",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/piotrowce_1.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/piotrowce_1.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/piotrowce_1.html"
+   }
+  }
+ ],
+ "nameNow": null,
+ "beSrc": "osm",
+ "region": {
+  "ru": "Гродненский уезд, Гродненская губерния",
+  "be": "Гродненскі павет, Гродненская губерня",
+  "en": "Hrodnienski district, Hrodna governorate"
+ }
+}

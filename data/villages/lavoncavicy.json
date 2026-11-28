@@ -1,0 +1,251 @@
+{
+ "id": "lavoncavicy",
+ "name": {
+  "ru": "Леонцевичи",
+  "be": "Лявонцавічы",
+  "en": "Lavoncavičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Леонцевичи Лявонцавічы Lavoncavičy Леонтьевичи",
+ "docs": [
+  {
+   "key": "ani-ANI-0532-lavoncavicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "list",
+   "tab": {
+    "ru": "Список",
+    "be": "Спіс",
+    "en": "List"
+   },
+   "title": {
+    "ru": "Список (публикация Е. К. Анищенко)",
+    "be": "Спіс (публікацыя Я. К. Анішчанкі)",
+    "en": "List (published by Y. Anishchenko)"
+   },
+   "year": "1732",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Леонцевичи"
+    ]
+   },
+   "description": {
+    "ru": "«Русиновичи 1732 г. поборовый список имения в Минском воеводстве владение не указано». НИАБ, ф. 1769, оп. 1, д. 8. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Русиновичи 1732 г. поборовый список имения в Минском воеводстве владение не указано». НИАБ, ф. 1769, оп. 1, д. 8. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Русиновичи 1732 г. поборовый список имения в Минском воеводстве владение не указано». НИАБ, ф. 1769, оп. 1, д. 8. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Леонцевичи 15 дв.",
+    "leaves": "1091-1096"
+   },
+   "households": 15,
+   "siblings": [
+    "asaka",
+    "lavoncavicy",
+    "zdany"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0532.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1769, оп. 1, д. 8",
+     "doc": "Русиновичи 1732 г. поборовый список имения в Минском воеводстве владение не указано — публикация Е. К. Анищенко, 07.01.2019",
+     "years": "1732",
+     "leaves": "лл. 1091-1096",
+     "records": "записей 110",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/leontsevichi.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/leontsevichi.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/leontsevichi.html"
+   }
+  },
+  {
+   "key": "ani-ANI-0352-lavoncavicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1751",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Леонцевичи"
+    ]
+   },
+   "description": {
+    "ru": "«Леонцевичи инвентарь 1751 г. в Минском воеводстве владение Стефана Костровицкого (из имения Лошицы)». НИАБ, ф. 1769, д. 11. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Леонцевичи инвентарь 1751 г. в Минском воеводстве владение Стефана Костровицкого (из имения Лошицы)». НИАБ, ф. 1769, д. 11. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Леонцевичи инвентарь 1751 г. в Минском воеводстве владение Стефана Костровицкого (из имения Лошицы)». НИАБ, ф. 1769, д. 11. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Леонцевичи 29 дв. 55 муж 24 волок 60 волов 37 лош",
+    "leaves": "589-590"
+   },
+   "households": 29,
+   "siblings": [
+    "lavoncavicy",
+    "zdany"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0352.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1769, д. 11",
+     "doc": "Леонцевичи инвентарь 1751 г. в Минском воеводстве владение Стефана Костровицкого (из имения Лошицы) — публикация Е. К. Анищенко, 01.12.2018",
+     "years": "1751",
+     "leaves": "лл. 589-590",
+     "records": "записей 20",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/leontsevichi.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/leontsevichi.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/leontsevichi.html"
+   }
+  },
+  {
+   "key": "ani-ANI-0359-lavoncavicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1777",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Леонцевичи"
+    ]
+   },
+   "description": {
+    "ru": "«Лошица инвентарь 1777 г. в Минском воеводстве владение Альбрехта Радивила». НИАБ, ф. 1769, д. 11. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Лошица инвентарь 1777 г. в Минском воеводстве владение Альбрехта Радивила». НИАБ, ф. 1769, д. 11. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Лошица инвентарь 1777 г. в Минском воеводстве владение Альбрехта Радивила». НИАБ, ф. 1769, д. 11. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Леонцевичи 27 дв. 81 муж 27 лош 45 волов 26 волок",
+    "leaves": "564-579 об"
+   },
+   "households": 27,
+   "siblings": [
+    "lavoncavicy",
+    "losyca",
+    "zdany"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0359.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1769, д. 11",
+     "doc": "Лошица инвентарь 1777 г. в Минском воеводстве владение Альбрехта Радивила — публикация Е. К. Анищенко, 02.12.2018",
+     "years": "1777",
+     "leaves": "лл. 564-579 об",
+     "records": "записей 62",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/leontsevichi.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/leontsevichi.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/leontsevichi.html"
+   }
+  },
+  {
+   "key": "ani-ANI-0361-lavoncavicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1785",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Леонцевичи"
+    ]
+   },
+   "description": {
+    "ru": "«Лошица инвентарь 1785 г. из Аннопольского графства в Минском воеводстве владения Доминика Радивил». НИАБ, ф. 1769, оп. 1, д. 16. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Лошица инвентарь 1785 г. из Аннопольского графства в Минском воеводстве владения Доминика Радивил». НИАБ, ф. 1769, оп. 1, д. 16. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Лошица инвентарь 1785 г. из Аннопольского графства в Минском воеводстве владения Доминика Радивил». НИАБ, ф. 1769, оп. 1, д. 16. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Леонцевичи 29 дв.корчма",
+    "leaves": "350-355"
+   },
+   "households": 29,
+   "siblings": [
+    "lavoncavicy",
+    "losyca",
+    "zdany"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0361.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1769, оп. 1, д. 16",
+     "doc": "Лошица инвентарь 1785 г. из Аннопольского графства в Минском воеводстве владения Доминика Радивил — публикация Е. К. Анищенко, 14.10.2018",
+     "years": "1785",
+     "leaves": "лл. 350-355",
+     "records": "записей 63",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/leontsevichi.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/leontsevichi.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/leontsevichi.html"
+   }
+  }
+ ],
+ "nameNow": {
+  "ru": "Леонтьевичи",
+  "be": "Леонтьевичи",
+  "en": "Leontjevиčи"
+ },
+ "beSrc": "fix",
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minski district, Minsk governorate"
+ }
+}

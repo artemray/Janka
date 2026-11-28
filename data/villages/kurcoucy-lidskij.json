@@ -1,0 +1,78 @@
+{
+ "id": "kurcoucy-lidskij",
+ "name": {
+  "ru": "Курчовцы",
+  "be": "Курчоўцы",
+  "en": "Kurčoŭcy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Курчовцы Курчоўцы Kurčoŭcy Курчовцы Мартиловцы",
+ "docs": [
+  {
+   "key": "ani-ANI-0641-kurcoucy-lidskij",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1673",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Курчовцы Мартиловцы"
+    ]
+   },
+   "description": {
+    "ru": "«Уснаж инвентарь 1673 г. в Гродненском повете владение Владислав Тышкевич». НИАБ, ф. 1711, д. 55. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Уснаж инвентарь 1673 г. в Гродненском повете владение Владислав Тышкевич». НИАБ, ф. 1711, д. 55. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Уснаж инвентарь 1673 г. в Гродненском повете владение Владислав Тышкевич». НИАБ, ф. 1711, д. 55. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Курчовцы Мартиловцы 24 дв.",
+    "leaves": "64-68"
+   },
+   "households": 24,
+   "siblings": [
+    "kurcoucy-lidskij"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0641.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1711, д. 55",
+     "doc": "Уснаж инвентарь 1673 г. в Гродненском повете владение Владислав Тышкевич — публикация Е. К. Анищенко, 15.08.2016",
+     "years": "1673",
+     "leaves": "лл. 64-68",
+     "records": "записей 22",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/kurchoucy.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/kurchoucy.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/kurchoucy.html"
+   }
+  }
+ ],
+ "nameNow": null,
+ "beSrc": "auto",
+ "region": {
+  "ru": "Лидский уезд, Виленская губерния",
+  "be": "Лідскі павет, Віленская губерня",
+  "en": "Lidski district, Vilnia governorate"
+ }
+}

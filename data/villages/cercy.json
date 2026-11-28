@@ -48,7 +48,7 @@
    "siblings": [
     "cercy",
     "ludcycy",
-    "sierhiejeuscina"
+    "siarhiejeuscyna"
    ],
    "csv": {
     "zhiteli": "data/docs/ani/ANI-0367.csv"
@@ -70,9 +70,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Лепельский уезд, Витебская губерния",
-  "be": "Лепельский павет, Витебская губерня",
-  "en": "Лепельский uezd, Витебская governorate"
+  "be": "Лепельскі павет, Віцебская губерня",
+  "en": "Lepielski district, Viciebsk governorate"
  }
 }

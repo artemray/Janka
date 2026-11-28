@@ -47,7 +47,7 @@
    "households": 7,
    "siblings": [
     "krapiuna",
-    "trojanouka",
+    "trajanauka",
     "vasileuka"
    ],
    "csv": {
@@ -70,9 +70,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "auto",
  "region": {
   "ru": "Горецкий уезд, Могилёвская губерния",
-  "be": "Горецкий павет, Могилёвская губерня",
-  "en": "Горецкий uezd, Могилёвская governorate"
+  "be": "Горэцкі павет, Могілёўская губерня",
+  "en": "Horecki district, Mahiloŭ governorate"
  }
 }

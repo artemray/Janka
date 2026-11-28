@@ -1,0 +1,133 @@
+{
+ "id": "siaremavicy",
+ "name": {
+  "ru": "Серемовичи",
+  "be": "Сярэмавічы",
+  "en": "Siaremavičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Серемовичи Сярэмавічы Siaremavičy Серемовичи ?",
+ "docs": [
+  {
+   "key": "ani-ANI-0192-siaremavicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1594",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Серемовичи"
+    ]
+   },
+   "description": {
+    "ru": "«Житин инвентарь 1594 г. в Минском воеводстве владение Яроша Волчека». НИАБ, ф. 1769, д. 4. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Житин инвентарь 1594 г. в Минском воеводстве владение Яроша Волчека». НИАБ, ф. 1769, д. 4. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Житин инвентарь 1594 г. в Минском воеводстве владение Яроша Волчека». НИАБ, ф. 1769, д. 4. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Серемовичи 2 службы 6 дв.",
+    "leaves": "277-279"
+   },
+   "households": 6,
+   "siblings": [
+    "siaremavicy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0192.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1769, д. 4",
+     "doc": "Житин инвентарь 1594 г. в Минском воеводстве владение Яроша Волчека — публикация Е. К. Анищенко, 09.01.2019",
+     "years": "1594",
+     "leaves": "лл. 277-279",
+     "records": "записей 45",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/szeremowicze.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/szeremowicze.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/szeremowicze.html"
+   }
+  },
+  {
+   "key": "ani-ANI-0270-siaremavicy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1756",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Серемовичи ?"
+    ]
+   },
+   "description": {
+    "ru": "«Инвентарь Полонка Новогрудское воеводство. 1756. Владелец Бенедикт Булгак». НИАБ, ф. 1730, оп. 1, д. 32 (архив у автора не указан; фонд НИАБ). Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Инвентарь Полонка Новогрудское воеводство. 1756. Владелец Бенедикт Булгак». НИАБ, ф. 1730, оп. 1, д. 32 (архив у автора не указан; фонд НИАБ). Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Инвентарь Полонка Новогрудское воеводство. 1756. Владелец Бенедикт Булгак». НИАБ, ф. 1730, оп. 1, д. 32 (архив у автора не указан; фонд НИАБ). The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Дер. Серемовичи ? 37 дворов",
+    "leaves": "94-97"
+   },
+   "households": 37,
+   "siblings": [
+    "repicy",
+    "siaremavicy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0270.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1730, оп. 1, д. 32 (архив у автора не указан; фонд НИАБ)",
+     "doc": "Инвентарь Полонка Новогрудское воеводство. 1756. Владелец Бенедикт Булгак — публикация Е. К. Анищенко, 15.08.2015",
+     "years": "1756",
+     "leaves": "лл. 94-97",
+     "records": "записей 98",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/szeremowicze.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/szeremowicze.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/szeremowicze.html"
+   }
+  }
+ ],
+ "nameNow": null,
+ "beSrc": "fix",
+ "region": {
+  "ru": "Новогрудский уезд, Минская губерния",
+  "be": "Новогрудскі павет, Мінская губерня",
+  "en": "Novohrudski district, Minsk governorate"
+ }
+}

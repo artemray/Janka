@@ -68,9 +68,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Пинский уезд, Минская губерния",
-  "be": "Пинский павет, Минская губерня",
-  "en": "Пинский uezd, Минская governorate"
+  "be": "Пінскі павет, Мінская губерня",
+  "en": "Pinski district, Minsk governorate"
  }
 }

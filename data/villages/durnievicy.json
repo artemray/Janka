@@ -11,7 +11,7 @@
   "en": "village"
  },
  "parish": null,
- "alt": "Дурневичи Дурневічы Durnievičy",
+ "alt": "Дурневичи Дурневічы Durnievičy Луговая Лугавая",
  "docs": [
   {
    "key": "ani-ANI-0188-durnievicy",
@@ -46,12 +46,12 @@
    },
    "households": 16,
    "siblings": [
-    "boudziloucy",
+    "boudzilaucy",
     "durnievicy",
-    "krepacy",
-    "krutoucy",
+    "krapacy",
+    "krutaucy",
     "mordzicy",
-    "sokolovicy"
+    "sakalovicy"
    ],
    "csv": {
     "zhiteli": "data/docs/ani/ANI-0188.csv"
@@ -73,9 +73,15 @@
    }
   }
  ],
+ "nameNow": {
+  "ru": "Луговая",
+  "be": "Лугавая",
+  "en": "Łuhavaja"
+ },
+ "beSrc": "osm",
  "region": {
   "ru": "Новогрудский уезд, Минская губерния",
-  "be": "Новогрудский павет, Минская губерня",
-  "en": "Новогрудский uezd, Минская governorate"
+  "be": "Новогрудскі павет, Мінская губерня",
+  "en": "Novohrudski district, Minsk governorate"
  }
 }

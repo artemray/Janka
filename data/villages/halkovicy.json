@@ -48,10 +48,10 @@
    "siblings": [
     "duncy",
     "halkovicy",
-    "polbiereh",
-    "rubiezevicy",
-    "simkovicy",
-    "vojciechovicy",
+    "poubierah",
+    "rubiazevicy",
+    "simkavicy",
+    "vajciachovicy-minskij",
     "zyvicy"
    ],
    "csv": {
@@ -74,9 +74,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Новогрудский уезд, Минская губерния",
-  "be": "Новогрудский павет, Минская губерня",
-  "en": "Новогрудский uezd, Минская governorate"
+  "be": "Новогрудскі павет, Мінская губерня",
+  "en": "Novohrudski district, Minsk governorate"
  }
 }

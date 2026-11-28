@@ -48,10 +48,10 @@
    "siblings": [
     "duncy",
     "halkovicy",
-    "polbiereh",
-    "rubiezevicy",
-    "simkovicy",
-    "vojciechovicy",
+    "poubierah",
+    "rubiazevicy",
+    "simkavicy",
+    "vajciachovicy-minskij",
     "zyvicy"
    ],
    "csv": {
@@ -74,9 +74,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "auto",
  "region": {
   "ru": "Минский уезд, Минская губерния",
-  "be": "Минский павет, Минская губерня",
-  "en": "Минский uezd, Минская governorate"
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minski district, Minsk governorate"
  }
 }

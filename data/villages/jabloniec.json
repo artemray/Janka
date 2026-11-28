@@ -68,9 +68,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "fix",
  "region": {
   "ru": "Себежский уезд, Витебская губерния",
-  "be": "Себежский павет, Витебская губерня",
-  "en": "Себежский uezd, Витебская governorate"
+  "be": "Себежскі павет, Віцебская губерня",
+  "en": "Siebiežski district, Viciebsk governorate"
  }
 }

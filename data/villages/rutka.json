@@ -46,9 +46,9 @@
    },
    "households": 3,
    "siblings": [
-    "kurovicy",
+    "kuravicy",
     "rutka",
-    "sienievicy",
+    "sieniavicy",
     "sulacicy"
    ],
    "csv": {
@@ -233,9 +233,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "auto",
  "region": {
   "ru": "Новогрудский уезд, Минская губерния",
-  "be": "Новогрудский павет, Минская губерня",
-  "en": "Новогрудский uezd, Минская governorate"
+  "be": "Новогрудскі павет, Мінская губерня",
+  "en": "Novohrudski district, Minsk governorate"
  }
 }

@@ -1,0 +1,78 @@
+{
+ "id": "kreva",
+ "name": {
+  "ru": "Крево",
+  "be": "Крэва",
+  "en": "Kreva"
+ },
+ "kind": {
+  "ru": "местечко",
+  "be": "мястэчка",
+  "en": "small town"
+ },
+ "parish": null,
+ "alt": "Крево Крэва Kreva",
+ "docs": [
+  {
+   "key": "ani-ANI-0390-kreva",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1629",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Крево"
+    ]
+   },
+   "description": {
+    "ru": "«Митковщина инвентарь 1629 г. в Гродненском повете владение Михаила Политальского». НИАБ, ф. 1755, д. 69. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Митковщина инвентарь 1629 г. в Гродненском повете владение Михаила Политальского». НИАБ, ф. 1755, д. 69. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Митковщина инвентарь 1629 г. в Гродненском повете владение Михаила Политальского». НИАБ, ф. 1755, д. 69. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Село Крево",
+    "leaves": "390-399"
+   },
+   "households": null,
+   "siblings": [
+    "kreva"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0390.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1755, д. 69",
+     "doc": "Митковщина инвентарь 1629 г. в Гродненском повете владение Михаила Политальского — публикация Е. К. Анищенко, 12.06.2016",
+     "years": "1629",
+     "leaves": "лл. 390-399",
+     "records": "записей 78",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/krewo.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/krewo.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/krewo.html"
+   }
+  }
+ ],
+ "nameNow": null,
+ "beSrc": "osm",
+ "region": {
+  "ru": "Ошмянский уезд, Виленская губерния",
+  "be": "Ошмянскі павет, Віленская губерня",
+  "en": "Ošmianski district, Vilnia governorate"
+ }
+}

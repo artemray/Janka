@@ -122,9 +122,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Полоцкий уезд, Витебская губерния",
-  "be": "Полоцкий павет, Витебская губерня",
-  "en": "Полоцкий uezd, Витебская governorate"
+  "be": "Полоцкі павет, Віцебская губерня",
+  "en": "Połocki district, Viciebsk governorate"
  }
 }

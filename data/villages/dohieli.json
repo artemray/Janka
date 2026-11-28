@@ -69,9 +69,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Лидский уезд, Виленская губерния",
-  "be": "Лидский павет, Виленская губерня",
-  "en": "Лидский uezd, Виленская governorate"
+  "be": "Лідскі павет, Віленская губерня",
+  "en": "Lidski district, Vilnia governorate"
  }
 }

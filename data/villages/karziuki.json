@@ -1,0 +1,80 @@
+{
+ "id": "karziuki",
+ "name": {
+  "ru": "Корзюки",
+  "be": "Карзюкі",
+  "en": "Karziuki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Корзюки Карзюкі Karziuki",
+ "docs": [
+  {
+   "key": "ani-ANI-0423-karziuki",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1720",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Корзюки"
+    ]
+   },
+   "description": {
+    "ru": "«Новый Двор инвентарь 1720 г. в Минском воеводстве владение Игнатия Завиши». НИАБ, ф. 1727, оп. 1, д. 8. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Новый Двор инвентарь 1720 г. в Минском воеводстве владение Игнатия Завиши». НИАБ, ф. 1727, оп. 1, д. 8. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Новый Двор инвентарь 1720 г. в Минском воеводстве владение Игнатия Завиши». НИАБ, ф. 1727, оп. 1, д. 8. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Корзюки 9дв.",
+    "leaves": "700-709"
+   },
+   "households": 9,
+   "siblings": [
+    "karziuki",
+    "klimavicy",
+    "litvicy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0423.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1727, оп. 1, д. 8",
+     "doc": "Новый Двор инвентарь 1720 г. в Минском воеводстве владение Игнатия Завиши — публикация Е. К. Анищенко, 31.05.2018",
+     "years": "1720",
+     "leaves": "лл. 700-709",
+     "records": "записей 72",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/korzyuki.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/korzyuki.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/korzyuki.html"
+   }
+  }
+ ],
+ "nameNow": null,
+ "beSrc": "osm",
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minski district, Minsk governorate"
+ }
+}

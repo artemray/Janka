@@ -69,9 +69,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "auto",
  "region": {
   "ru": "Борисовский уезд, Минская губерния",
-  "be": "Борисовский павет, Минская губерня",
-  "en": "Борисовский uezd, Минская governorate"
+  "be": "Борысоўскі павет, Мінская губерня",
+  "en": "Borysoŭski district, Minsk governorate"
  }
 }

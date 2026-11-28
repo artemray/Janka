@@ -1,0 +1,78 @@
+{
+ "id": "astasy",
+ "name": {
+  "ru": "Осташи",
+  "be": "Асташы",
+  "en": "Astašy"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "manor farm"
+ },
+ "parish": null,
+ "alt": "Осташи Асташы Astašy",
+ "docs": [
+  {
+   "key": "ani-ANI-0554-astasy",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1770",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Осташи"
+    ]
+   },
+   "description": {
+    "ru": "«Свяцк 2-й инвентарь 1770 Гродненский повет владение Винцент Оржеховский». НИАБ, ф. 1755, д. 82. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Свяцк 2-й инвентарь 1770 Гродненский повет владение Винцент Оржеховский». НИАБ, ф. 1755, д. 82. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Свяцк 2-й инвентарь 1770 Гродненский повет владение Винцент Оржеховский». НИАБ, ф. 1755, д. 82. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Осташи дер. 3 дв",
+    "leaves": "84-92"
+   },
+   "households": 3,
+   "siblings": [
+    "astasy"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0554.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 1755, д. 82",
+     "doc": "Свяцк 2-й инвентарь 1770 Гродненский повет владение Винцент Оржеховский — публикация Е. К. Анищенко, 03.04.2016",
+     "years": "1770",
+     "leaves": "лл. 84-92",
+     "records": "записей 94",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/ostasze-556.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/ostasze-556.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/ostasze-556.html"
+   }
+  }
+ ],
+ "nameNow": null,
+ "beSrc": "fix",
+ "region": {
+  "ru": "Бельский уезд, Гродненская губерния",
+  "be": "Бельскі павет, Гродненская губерня",
+  "en": "Bielski district, Hrodna governorate"
+ }
+}

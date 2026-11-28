@@ -68,9 +68,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Гродненский уезд, Гродненская губерния",
-  "be": "Гродненский павет, Гродненская губерня",
-  "en": "Гродненский uezd, Гродненская governorate"
+  "be": "Гродненскі павет, Гродненская губерня",
+  "en": "Hrodnienski district, Hrodna governorate"
  }
 }

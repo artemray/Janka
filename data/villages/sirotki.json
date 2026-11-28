@@ -68,9 +68,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "auto",
  "region": {
   "ru": "Городокский уезд, Витебская губерния",
-  "be": "Городокский павет, Витебская губерня",
-  "en": "Городокский uezd, Витебская governorate"
+  "be": "Городокскі павет, Віцебская губерня",
+  "en": "Horodokski district, Viciebsk governorate"
  }
 }

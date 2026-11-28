@@ -68,9 +68,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "auto",
  "region": {
   "ru": "Дисненский уезд, Виленская губерния",
-  "be": "Дисненский павет, Виленская губерня",
-  "en": "Дисненский uezd, Виленская governorate"
+  "be": "Дзісненскі павет, Віленская губерня",
+  "en": "Dzisnienski district, Vilnia governorate"
  }
 }

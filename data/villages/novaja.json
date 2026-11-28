@@ -47,7 +47,7 @@
    "households": 14,
    "siblings": [
     "novaja",
-    "rakoucy"
+    "rakaucy"
    ],
    "csv": {
     "zhiteli": "data/docs/ani/ANI-0056.csv"
@@ -69,9 +69,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "auto",
  "region": {
   "ru": "Мозырский уезд, Минская губерния",
-  "be": "Мозырский павет, Минская губерня",
-  "en": "Мозырский uezd, Минская governorate"
+  "be": "Мозырскі павет, Мінская губерня",
+  "en": "Mozyrski district, Minsk governorate"
  }
 }

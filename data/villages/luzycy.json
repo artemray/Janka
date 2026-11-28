@@ -68,9 +68,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "auto",
  "region": {
   "ru": "Игуменский уезд, Минская губерния",
-  "be": "Игуменский павет, Минская губерня",
-  "en": "Игуменский uezd, Минская governorate"
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumienski district, Minsk governorate"
  }
 }

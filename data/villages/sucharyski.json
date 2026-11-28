@@ -68,9 +68,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Свенцянский уезд, Виленская губерния",
-  "be": "Свенцянский павет, Виленская губерня",
-  "en": "Свенцянский uezd, Виленская governorate"
+  "be": "Свенцянскі павет, Віленская губерня",
+  "en": "Sviencianski district, Vilnia governorate"
  }
 }

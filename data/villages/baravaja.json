@@ -1,0 +1,79 @@
+{
+ "id": "baravaja",
+ "name": {
+  "ru": "Боровая",
+  "be": "Баравая",
+  "en": "Baravaja"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "gentry hamlet"
+ },
+ "parish": null,
+ "alt": "Боровая Баравая Baravaja",
+ "docs": [
+  {
+   "key": "ani-ANI-0599-baravaja",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь (публикация Е. К. Анищенко)",
+    "be": "Інвентар (публікацыя Я. К. Анішчанкі)",
+    "en": "Inventory (published by Y. Anishchenko)"
+   },
+   "year": "1775",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Боровая"
+    ]
+   },
+   "description": {
+    "ru": "«Струнь ключ инвентарь 1775 г. в Браславском повете владение Игнатия Масальского». ЛГИА, ф. 46, оп. 1, д. 7. Список опубликован историком Е. К. Анищенко; здесь — указатель к нему: фамилия, имя и остальное так, как у автора (в русской передаче).",
+    "be": "«Струнь ключ инвентарь 1775 г. в Браславском повете владение Игнатия Масальского». ЛГИА, ф. 46, оп. 1, д. 7. Спіс апублікаваў гісторык Я. К. Анішчанка; тут — паказальнік да яго: прозвішча, імя і астатняе так, як у аўтара (у рускай перадачы).",
+    "en": "«Струнь ключ инвентарь 1775 г. в Браславском повете владение Игнатия Масальского». ЛГИА, ф. 46, оп. 1, д. 7. The list was published by the historian Yevgeny Anishchenko; this is an index to it: surname, given name and the rest as given by the author (in Russian transcription)."
+   },
+   "placeInfo": {
+    "as": "Боровая 12 дв.",
+    "leaves": "881-914"
+   },
+   "households": 12,
+   "siblings": [
+    "baravaja",
+    "kasciuki"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/ani/ANI-0599.csv"
+   },
+   "sources": [
+    {
+     "code": "ЛГИА, ф. 46, оп. 1, д. 7",
+     "doc": "Струнь ключ инвентарь 1775 г. в Браславском повете владение Игнатия Масальского — публикация Е. К. Анищенко, 18.10.2018",
+     "years": "1775",
+     "leaves": "лл. 881-914",
+     "records": "записей 184",
+     "link": ""
+    }
+   ],
+   "srcNote": {
+    "ru": "radzima.net: https://www.radzima.net/ru/mesto/borowa_6.html",
+    "be": "radzima.net: https://www.radzima.net/ru/mesto/borowa_6.html",
+    "en": "radzima.net: https://www.radzima.net/ru/mesto/borowa_6.html"
+   }
+  }
+ ],
+ "nameNow": null,
+ "beSrc": "osm",
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilnia governorate"
+ }
+}

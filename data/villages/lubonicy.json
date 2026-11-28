@@ -122,9 +122,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Бобруйский уезд, Минская губерния",
-  "be": "Бобруйский павет, Минская губерня",
-  "en": "Бобруйский uezd, Минская governorate"
+  "be": "Бобруйскі павет, Мінская губерня",
+  "en": "Bobrujski district, Minsk governorate"
  }
 }

@@ -47,7 +47,7 @@
    "households": 16,
    "siblings": [
     "krapiuna",
-    "trojanouka",
+    "trajanauka",
     "vasileuka"
    ],
    "csv": {
@@ -70,9 +70,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "auto",
  "region": {
   "ru": "Климовичский уезд, Могилёвская губерния",
-  "be": "Климовичский павет, Могилёвская губерня",
-  "en": "Климовичский uezd, Могилёвская governorate"
+  "be": "Клімовічскі павет, Могілёўская губерня",
+  "en": "Klimovičski district, Mahiloŭ governorate"
  }
 }

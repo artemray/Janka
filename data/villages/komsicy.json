@@ -68,9 +68,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Слуцкий уезд, Минская губерния",
-  "be": "Слуцкий павет, Минская губерня",
-  "en": "Слуцкий uezd, Минская governorate"
+  "be": "Слуцкі павет, Мінская губерня",
+  "en": "Słucki district, Minsk governorate"
  }
 }

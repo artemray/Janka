@@ -47,7 +47,7 @@
    "households": 7,
    "siblings": [
     "kluji",
-    "nieumyvaki"
+    "niaumyvaki"
    ],
    "csv": {
     "zhiteli": "data/docs/ani/ANI-0116.csv"
@@ -69,9 +69,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Минский уезд, Минская губерния",
-  "be": "Минский павет, Минская губерня",
-  "en": "Минский uezd, Минская governorate"
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minski district, Minsk governorate"
  }
 }

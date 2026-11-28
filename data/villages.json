@@ -1229,8 +1229,8 @@
   "id": "bochony",
   "name": {
    "ru": "Бохоны",
-   "be": "Бохоны",
-   "en": "Bochony"
+   "be": "Бахоны",
+   "en": "Bachony"
   },
   "kind": {
    "ru": "застенок",
@@ -1259,7 +1259,7 @@
    }
   ],
   "page": true,
-  "alt": "Бохоны Bochony",
+  "alt": "Бохоны Bochony Бахоны Bachony",
   "owner": {
    "year": 1765,
    "ru": "Радзивиллы",
@@ -4070,7 +4070,7 @@
    }
   ],
   "page": true,
-  "alt": "Ковшово Коўшава Koŭšava Kowszowo Ковшово Ковшово Ковшово Ковшово Ковшово",
+  "alt": "Ковшово Коўшава Koŭšava Kowszowo Ковшово Ковшово",
   "owner": {
    "year": 1721,
    "ru": "Радзивиллы",
@@ -8170,11 +8170,11 @@
   }
  },
  {
-  "id": "sapotnica",
+  "id": "sapatnica",
   "name": {
    "ru": "Сапотница",
-   "be": "Сапотніца",
-   "en": "Sapotnica"
+   "be": "Сапатніца",
+   "en": "Sapatnica"
   },
   "kind": {
    "ru": "деревня",
@@ -8186,7 +8186,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0001-sapotnica",
+    "key": "ani-ANI-0001-sapatnica",
     "year": 1726,
     "kind": "inv",
     "label": {
@@ -8201,7 +8201,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0399-sapotnica",
+    "key": "ani-ANI-0399-sapatnica",
     "year": 1783,
     "kind": "inv",
     "label": {
@@ -8217,7 +8217,7 @@
    }
   ],
   "page": true,
-  "alt": "Сапотница Сапотніца Sapotnica",
+  "alt": "Сапотница Сапатніца Sapatnica",
   "src": "ani"
  },
  {
@@ -8293,11 +8293,11 @@
   "src": "ani"
  },
  {
-  "id": "vojtoucy",
+  "id": "vajtoucy",
   "name": {
    "ru": "Войтовцы",
-   "be": "Войтоўцы",
-   "en": "Vojtoŭcy"
+   "be": "Вайтоўцы",
+   "en": "Vajtoŭcy"
   },
   "kind": {
    "ru": "деревня",
@@ -8309,7 +8309,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0014-vojtoucy",
+    "key": "ani-ANI-0014-vajtoucy",
     "year": 1718,
     "kind": "inv",
     "label": {
@@ -8325,15 +8325,15 @@
    }
   ],
   "page": true,
-  "alt": "Войтовцы Войтоўцы Vojtoŭcy",
+  "alt": "Войтовцы Вайтоўцы Vajtoŭcy",
   "src": "ani"
  },
  {
-  "id": "samovolcy",
+  "id": "samavolcy",
   "name": {
    "ru": "Самовольцы",
-   "be": "Самовольцы",
-   "en": "Samovolcy"
+   "be": "Самавольцы",
+   "en": "Samavolcy"
   },
   "kind": {
    "ru": "деревня",
@@ -8345,7 +8345,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0017-samovolcy",
+    "key": "ani-ANI-0017-samavolcy",
     "year": 1798,
     "kind": "inv",
     "label": {
@@ -8361,15 +8361,15 @@
    }
   ],
   "page": true,
-  "alt": "Самовольцы Samovolcy",
+  "alt": "Самовольцы Самавольцы Samavolcy",
   "src": "ani"
  },
  {
-  "id": "zabielje",
+  "id": "zabielle",
   "name": {
    "ru": "Забелье",
-   "be": "Забелье",
-   "en": "Zabielje"
+   "be": "Забелле",
+   "en": "Zabiełle"
   },
   "kind": {
    "ru": "деревня",
@@ -8381,7 +8381,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0020-zabielje",
+    "key": "ani-ANI-0020-zabielle",
     "year": 1652,
     "kind": "inv",
     "label": {
@@ -8397,15 +8397,15 @@
    }
   ],
   "page": true,
-  "alt": "Забелье Zabielje",
+  "alt": "Забелье Забелле Zabiełle",
   "src": "ani"
  },
  {
-  "id": "bierkouscina",
+  "id": "bierkouscyna",
   "name": {
    "ru": "Берковщина",
-   "be": "Беркоўшчіна",
-   "en": "Bierkoŭščina"
+   "be": "Беркоўшчына",
+   "en": "Bierkoŭščyna"
   },
   "kind": {
    "ru": "имение",
@@ -8417,7 +8417,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0022-bierkouscina",
+    "key": "ani-ANI-0022-bierkouscyna",
     "year": 1718,
     "kind": "inv",
     "label": {
@@ -8433,7 +8433,7 @@
    }
   ],
   "page": true,
-  "alt": "Берковщина Беркоўшчіна Bierkoŭščina",
+  "alt": "Берковщина Беркоўшчына Bierkoŭščyna",
   "src": "ani"
  },
  {
@@ -8569,11 +8569,11 @@
   "src": "ani"
  },
  {
-  "id": "koniuski",
+  "id": "kaniuski",
   "name": {
    "ru": "Конюшки",
-   "be": "Конюшкі",
-   "en": "Koniuški"
+   "be": "Канюшкі",
+   "en": "Kaniuški"
   },
   "kind": {
    "ru": "деревня",
@@ -8585,7 +8585,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0027-koniuski",
+    "key": "ani-ANI-0027-kaniuski",
     "year": 1747,
     "kind": "inv",
     "label": {
@@ -8601,15 +8601,15 @@
    }
   ],
   "page": true,
-  "alt": "Конюшки Конюшкі Koniuški",
+  "alt": "Конюшки Канюшкі Kaniuški",
   "src": "ani"
  },
  {
-  "id": "zercenicy",
+  "id": "zarcenicy",
   "name": {
    "ru": "Жерченичи",
-   "be": "Жэрчэнічы",
-   "en": "Žerčeničy"
+   "be": "Жарчэнічы",
+   "en": "Žarčeničy"
   },
   "kind": {
    "ru": "фольварк",
@@ -8621,7 +8621,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0028-zercenicy",
+    "key": "ani-ANI-0028-zarcenicy",
     "year": 1627,
     "kind": "inv",
     "label": {
@@ -8636,7 +8636,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0685-zercenicy",
+    "key": "ani-ANI-0685-zarcenicy",
     "year": 1761,
     "kind": "inv",
     "label": {
@@ -8652,7 +8652,7 @@
    }
   ],
   "page": true,
-  "alt": "Жерченичи Жэрчэнічы Žerčeničy",
+  "alt": "Жерченичи Жарчэнічы Žarčeničy",
   "src": "ani"
  },
  {
@@ -8692,11 +8692,11 @@
   "src": "ani"
  },
  {
-  "id": "polonna",
+  "id": "palonna",
   "name": {
    "ru": "Полонна",
-   "be": "Полонна",
-   "en": "Połonna"
+   "be": "Палонна",
+   "en": "Pałonna"
   },
   "kind": {
    "ru": "деревня",
@@ -8708,7 +8708,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0032-polonna",
+    "key": "ani-ANI-0032-palonna",
     "year": 1793,
     "kind": "inv",
     "label": {
@@ -8724,15 +8724,15 @@
    }
   ],
   "page": true,
-  "alt": "Полонна Połonna",
+  "alt": "Полонна Палонна Pałonna",
   "src": "ani"
  },
  {
-  "id": "kuzmouscina",
+  "id": "kuzmouscyna",
   "name": {
    "ru": "Кузьмовщина",
-   "be": "Кузьмоўшчіна",
-   "en": "Kuźmoŭščina"
+   "be": "Кузьмоўшчына",
+   "en": "Kuźmoŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -8744,7 +8744,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0036-kuzmouscina",
+    "key": "ani-ANI-0036-kuzmouscyna",
     "year": 1789,
     "kind": "inv",
     "label": {
@@ -8760,15 +8760,15 @@
    }
   ],
   "page": true,
-  "alt": "Кузьмовщина Кузьмоўшчіна Kuźmoŭščina",
+  "alt": "Кузьмовщина Кузьмоўшчына Kuźmoŭščyna",
   "src": "ani"
  },
  {
-  "id": "podhajcy",
+  "id": "padhajcy",
   "name": {
    "ru": "Подгайцы",
-   "be": "Подгайцы",
-   "en": "Podhajcy"
+   "be": "Падгайцы",
+   "en": "Padhajcy"
   },
   "kind": {
    "ru": "деревня",
@@ -8780,7 +8780,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0036-podhajcy",
+    "key": "ani-ANI-0036-padhajcy",
     "year": 1789,
     "kind": "inv",
     "label": {
@@ -8796,7 +8796,7 @@
    }
   ],
   "page": true,
-  "alt": "Подгайцы Podhajcy",
+  "alt": "Подгайцы Падгайцы Padhajcy",
   "src": "ani"
  },
  {
@@ -8923,11 +8923,11 @@
   "src": "ani"
  },
  {
-  "id": "horoski",
+  "id": "haraski",
   "name": {
    "ru": "Горошки",
-   "be": "Горошкі",
-   "en": "Horoški"
+   "be": "Гарашкі",
+   "en": "Haraški"
   },
   "kind": {
    "ru": "деревня",
@@ -8939,7 +8939,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0055-horoski",
+    "key": "ani-ANI-0055-haraski",
     "year": 1757,
     "kind": "inv",
     "label": {
@@ -8955,15 +8955,15 @@
    }
   ],
   "page": true,
-  "alt": "Горошки Горошкі Horoški Л",
+  "alt": "Горошки Гарашкі Haraški Л",
   "src": "ani"
  },
  {
-  "id": "soleniki",
+  "id": "saleniki",
   "name": {
    "ru": "Соленики",
-   "be": "Соленікі",
-   "en": "Soleniki"
+   "be": "Саленікі",
+   "en": "Saleniki"
   },
   "kind": {
    "ru": "усадьба",
@@ -8975,7 +8975,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0055-soleniki",
+    "key": "ani-ANI-0055-saleniki",
     "year": 1757,
     "kind": "inv",
     "label": {
@@ -8991,7 +8991,7 @@
    }
   ],
   "page": true,
-  "alt": "Соленики Соленікі Soleniki Л",
+  "alt": "Соленики Саленікі Saleniki Л",
   "src": "ani"
  },
  {
@@ -9031,11 +9031,11 @@
   "src": "ani"
  },
  {
-  "id": "rakoucy",
+  "id": "rakaucy",
   "name": {
    "ru": "Раковцы",
-   "be": "Ракоўцы",
-   "en": "Rakoŭcy"
+   "be": "Ракаўцы",
+   "en": "Rakaŭcy"
   },
   "kind": {
    "ru": "деревня",
@@ -9047,7 +9047,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0056-rakoucy",
+    "key": "ani-ANI-0056-rakaucy",
     "year": 1719,
     "kind": "inv",
     "label": {
@@ -9063,7 +9063,7 @@
    }
   ],
   "page": true,
-  "alt": "Раковцы Ракоўцы Rakoŭcy",
+  "alt": "Раковцы Ракаўцы Rakaŭcy",
   "src": "ani"
  },
  {
@@ -9103,11 +9103,11 @@
   "src": "ani"
  },
  {
-  "id": "sviejhini",
+  "id": "svajhini",
   "name": {
    "ru": "Свейгини",
-   "be": "Свейгіні",
-   "en": "Sviejhini"
+   "be": "Свайгіні",
+   "en": "Svajhini"
   },
   "kind": {
    "ru": "деревня",
@@ -9119,7 +9119,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0061-sviejhini",
+    "key": "ani-ANI-0061-svajhini",
     "year": 1722,
     "kind": "inv",
     "label": {
@@ -9135,15 +9135,15 @@
    }
   ],
   "page": true,
-  "alt": "Свейгини Свейгіні Sviejhini",
+  "alt": "Свейгини Свайгіні Svajhini",
   "src": "ani"
  },
  {
-  "id": "holodnicy",
+  "id": "haladnicy",
   "name": {
    "ru": "Голодничи",
-   "be": "Голоднічы",
-   "en": "Hołodničy"
+   "be": "Галаднічы",
+   "en": "Haładničy"
   },
   "kind": {
    "ru": "деревня",
@@ -9155,7 +9155,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0061-holodnicy",
+    "key": "ani-ANI-0061-haladnicy",
     "year": 1722,
     "kind": "inv",
     "label": {
@@ -9171,7 +9171,7 @@
    }
   ],
   "page": true,
-  "alt": "Голодничи Голоднічы Hołodničy",
+  "alt": "Голодничи Галаднічы Haładničy Красноозёрная Краснаазёрнае",
   "src": "ani"
  },
  {
@@ -9256,11 +9256,11 @@
   "src": "ani"
  },
  {
-  "id": "chimorody",
+  "id": "chimarady",
   "name": {
    "ru": "Химороды",
-   "be": "Хімороды",
-   "en": "Chimorody"
+   "be": "Хімарады",
+   "en": "Chimarady"
   },
   "kind": {
    "ru": "деревня",
@@ -9272,7 +9272,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0069-chimorody",
+    "key": "ani-ANI-0069-chimarady",
     "year": 1750,
     "kind": "inv",
     "label": {
@@ -9288,15 +9288,15 @@
    }
   ],
   "page": true,
-  "alt": "Химороды Хімороды Chimorody",
+  "alt": "Химороды Хімарады Chimarady",
   "src": "ani"
  },
  {
-  "id": "skorobohatouscina",
+  "id": "skarabahatauscyna",
   "name": {
    "ru": "Скоробогатовщина",
-   "be": "Скоробогатоўшчіна",
-   "en": "Skorobohatoŭščina"
+   "be": "Скарабагатаўшчына",
+   "en": "Skarabahataŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -9308,7 +9308,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0069-skorobohatouscina",
+    "key": "ani-ANI-0069-skarabahatauscyna",
     "year": 1750,
     "kind": "inv",
     "label": {
@@ -9324,7 +9324,7 @@
    }
   ],
   "page": true,
-  "alt": "Скоробогатовщина Скоробогатоўшчіна Skorobohatoŭščina",
+  "alt": "Скоробогатовщина Скарабагатаўшчына Skarabahataŭščyna",
   "src": "ani"
  },
  {
@@ -9364,11 +9364,11 @@
   "src": "ani"
  },
  {
-  "id": "svislocany",
+  "id": "svislacany",
   "name": {
    "ru": "Свислочаны",
-   "be": "Свіслочаны",
-   "en": "Svisłočany"
+   "be": "Свіслачаны",
+   "en": "Svisłačany"
   },
   "kind": {
    "ru": "деревня",
@@ -9380,7 +9380,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0300-svislocany",
+    "key": "ani-ANI-0300-svislacany",
     "year": 1728,
     "kind": "inv",
     "label": {
@@ -9395,7 +9395,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0073-svislocany",
+    "key": "ani-ANI-0073-svislacany",
     "year": 1775,
     "kind": "inv",
     "label": {
@@ -9411,7 +9411,7 @@
    }
   ],
   "page": true,
-  "alt": "Свислочаны Свіслочаны Svisłočany",
+  "alt": "Свислочаны Свіслачаны Svisłačany",
   "src": "ani"
  },
  {
@@ -9466,11 +9466,11 @@
   "src": "ani"
  },
  {
-  "id": "hajno",
+  "id": "hajna",
   "name": {
    "ru": "Гайно",
-   "be": "Гайно",
-   "en": "Hajno"
+   "be": "Гайна",
+   "en": "Hajna"
   },
   "kind": {
    "ru": "местечко",
@@ -9482,7 +9482,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0083-hajno",
+    "key": "ani-ANI-0083-hajna",
     "year": 1765,
     "kind": "inv",
     "label": {
@@ -9498,15 +9498,15 @@
    }
   ],
   "page": true,
-  "alt": "Гайно Hajno",
+  "alt": "Гайно Гайна Hajna",
   "src": "ani"
  },
  {
-  "id": "michanovicy",
+  "id": "michanavicy",
   "name": {
    "ru": "Михановичи",
-   "be": "Міхановічы",
-   "en": "Michanovičy"
+   "be": "Міханавічы",
+   "en": "Michanavičy"
   },
   "kind": {
    "ru": "деревня",
@@ -9518,7 +9518,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0086-michanovicy",
+    "key": "ani-ANI-0086-michanavicy",
     "year": 1642,
     "kind": "inv",
     "label": {
@@ -9533,7 +9533,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0085-michanovicy",
+    "key": "ani-ANI-0085-michanavicy",
     "year": 1752,
     "kind": "inv",
     "label": {
@@ -9549,15 +9549,15 @@
    }
   ],
   "page": true,
-  "alt": "Михановичи Міхановічы Michanovičy",
+  "alt": "Михановичи Міханавічы Michanavičy",
   "src": "ani"
  },
  {
-  "id": "kaminscina",
+  "id": "kaminscyna",
   "name": {
    "ru": "Каминщина",
-   "be": "Каміншчіна",
-   "en": "Kaminščina"
+   "be": "Каміншчына",
+   "en": "Kaminščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -9569,7 +9569,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0087-kaminscina",
+    "key": "ani-ANI-0087-kaminscyna",
     "year": 1769,
     "kind": "inv",
     "label": {
@@ -9585,7 +9585,7 @@
    }
   ],
   "page": true,
-  "alt": "Каминщина Каміншчіна Kaminščina",
+  "alt": "Каминщина Каміншчына Kaminščyna",
   "src": "ani"
  },
  {
@@ -9661,11 +9661,11 @@
   "src": "ani"
  },
  {
-  "id": "stolica",
+  "id": "stalica",
   "name": {
    "ru": "Столица",
-   "be": "Століца",
-   "en": "Stolica"
+   "be": "Сталіца",
+   "en": "Stalica"
   },
   "kind": {
    "ru": "деревня",
@@ -9677,7 +9677,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0092-stolica",
+    "key": "ani-ANI-0092-stalica",
     "year": 1783,
     "kind": "inv",
     "label": {
@@ -9693,7 +9693,7 @@
    }
   ],
   "page": true,
-  "alt": "Столица Століца Stolica",
+  "alt": "Столица Сталіца Stalica",
   "src": "ani"
  },
  {
@@ -9733,11 +9733,11 @@
   "src": "ani"
  },
  {
-  "id": "kusnierouka",
+  "id": "kusniarouka",
   "name": {
    "ru": "Кушнеровка",
-   "be": "Кушнероўка",
-   "en": "Kušnieroŭka"
+   "be": "Кушняроўка",
+   "en": "Kušniaroŭka"
   },
   "kind": {
    "ru": "деревня",
@@ -9749,7 +9749,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0095-kusnierouka",
+    "key": "ani-ANI-0095-kusniarouka",
     "year": 1723,
     "kind": "inv",
     "label": {
@@ -9765,15 +9765,15 @@
    }
   ],
   "page": true,
-  "alt": "Кушнеровка Кушнероўка Kušnieroŭka",
+  "alt": "Кушнеровка Кушняроўка Kušniaroŭka",
   "src": "ani"
  },
  {
-  "id": "nizyn",
+  "id": "niezyn",
   "name": {
    "ru": "Нижин",
-   "be": "Ніжын",
-   "en": "Nižyn"
+   "be": "Нежын",
+   "en": "Niežyn"
   },
   "kind": {
    "ru": "деревня",
@@ -9785,7 +9785,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0100-nizyn",
+    "key": "ani-ANI-0100-niezyn",
     "year": 1585,
     "kind": "inv",
     "label": {
@@ -9801,15 +9801,15 @@
    }
   ],
   "page": true,
-  "alt": "Нижин Ніжын Nižyn",
+  "alt": "Нижин Нежын Niežyn Нежин",
   "src": "ani"
  },
  {
-  "id": "trasnoje",
+  "id": "trasnaje",
   "name": {
    "ru": "Трасное",
-   "be": "Трасное",
-   "en": "Trasnoje"
+   "be": "Траснае",
+   "en": "Trasnaje"
   },
   "kind": {
    "ru": "деревня",
@@ -9821,7 +9821,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0104-trasnoje",
+    "key": "ani-ANI-0104-trasnaje",
     "year": 1792,
     "kind": "inv",
     "label": {
@@ -9837,7 +9837,7 @@
    }
   ],
   "page": true,
-  "alt": "Трасное Trasnoje",
+  "alt": "Трасное Траснае Trasnaje",
   "src": "ani"
  },
  {
@@ -9949,11 +9949,11 @@
   "src": "ani"
  },
  {
-  "id": "horiany-ziemianskije",
+  "id": "horiany-ziamianskija",
   "name": {
    "ru": "Горяны Земянские",
-   "be": "Горяны Земянскіе",
-   "en": "Horiany Ziemianskije"
+   "be": "Горяны Зямянскія",
+   "en": "Horiany Ziamianskija"
   },
   "kind": {
    "ru": "деревня",
@@ -9965,7 +9965,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0106-horiany-ziemianskije",
+    "key": "ani-ANI-0106-horiany-ziamianskija",
     "year": 1926,
     "kind": "list",
     "label": {
@@ -9981,15 +9981,15 @@
    }
   ],
   "page": true,
-  "alt": "Горяны Земянские Горяны Земянскіе Horiany Ziemianskije",
+  "alt": "Горяны Земянские Горяны Зямянскія Horiany Ziamianskija",
   "src": "ani"
  },
  {
-  "id": "zapotasnia",
+  "id": "zapatasnia",
   "name": {
    "ru": "Запоташня",
-   "be": "Запоташня",
-   "en": "Zapotašnia"
+   "be": "Запаташня",
+   "en": "Zapatašnia"
   },
   "kind": {
    "ru": "имение",
@@ -10001,7 +10001,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0109-zapotasnia",
+    "key": "ani-ANI-0109-zapatasnia",
     "year": 1783,
     "kind": "inv",
     "label": {
@@ -10017,7 +10017,7 @@
    }
   ],
   "page": true,
-  "alt": "Запоташня Zapotašnia",
+  "alt": "Запоташня Запаташня Zapatašnia",
   "src": "ani"
  },
  {
@@ -10057,11 +10057,11 @@
   "src": "ani"
  },
  {
-  "id": "nieumyvaki",
+  "id": "niaumyvaki",
   "name": {
    "ru": "Неумываки",
-   "be": "Неумывакі",
-   "en": "Nieumyvaki"
+   "be": "Няўмывакі",
+   "en": "Niaŭmyvaki"
   },
   "kind": {
    "ru": "деревня",
@@ -10073,7 +10073,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0116-nieumyvaki",
+    "key": "ani-ANI-0116-niaumyvaki",
     "year": 1778,
     "kind": "inv",
     "label": {
@@ -10089,15 +10089,15 @@
    }
   ],
   "page": true,
-  "alt": "Неумываки Неумывакі Nieumyvaki",
+  "alt": "Неумываки Няўмывакі Niaŭmyvaki",
   "src": "ani"
  },
  {
-  "id": "miejluny",
+  "id": "miajluny",
   "name": {
    "ru": "Мейлуны",
-   "be": "Мейлуны",
-   "en": "Miejłuny"
+   "be": "Мяйлуны",
+   "en": "Miajłuny"
   },
   "kind": {
    "ru": "деревня",
@@ -10109,7 +10109,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0125-miejluny",
+    "key": "ani-ANI-0125-miajluny",
     "year": 1759,
     "kind": "inv",
     "label": {
@@ -10125,7 +10125,7 @@
    }
   ],
   "page": true,
-  "alt": "Мейлуны Miejłuny",
+  "alt": "Мейлуны Мяйлуны Miajłuny",
   "src": "ani"
  },
  {
@@ -10237,11 +10237,11 @@
   "src": "ani"
  },
  {
-  "id": "kozielscina",
+  "id": "kazielscyna",
   "name": {
    "ru": "Козельщина",
-   "be": "Козельшчіна",
-   "en": "Kozielščina"
+   "be": "Казельшчына",
+   "en": "Kazielščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -10253,7 +10253,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0141-kozielscina",
+    "key": "ani-ANI-0141-kazielscyna",
     "year": 1766,
     "kind": "inv",
     "label": {
@@ -10269,15 +10269,15 @@
    }
   ],
   "page": true,
-  "alt": "Козельщина Козельшчіна Kozielščina Козельщина хутор",
+  "alt": "Козельщина Казельшчына Kazielščyna Козельщина хутор",
   "src": "ani"
  },
  {
-  "id": "sturouscina",
+  "id": "sturouscyna",
   "name": {
    "ru": "Штуровщина",
-   "be": "Штуроўшчіна",
-   "en": "Šturoŭščina"
+   "be": "Штуроўшчына",
+   "en": "Šturoŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -10289,7 +10289,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0151-sturouscina",
+    "key": "ani-ANI-0151-sturouscyna",
     "year": 1780,
     "kind": "inv",
     "label": {
@@ -10305,15 +10305,15 @@
    }
   ],
   "page": true,
-  "alt": "Штуровщина Штуроўшчіна Šturoŭščina Штуровщина Орселевщина",
+  "alt": "Штуровщина Штуроўшчына Šturoŭščyna Штуровщина Орселевщина",
   "src": "ani"
  },
  {
-  "id": "povarki",
+  "id": "pavarki",
   "name": {
    "ru": "Поварки",
-   "be": "Поваркі",
-   "en": "Povarki"
+   "be": "Паваркі",
+   "en": "Pavarki"
   },
   "kind": {
    "ru": "деревня",
@@ -10325,7 +10325,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0155-povarki",
+    "key": "ani-ANI-0155-pavarki",
     "year": 1756,
     "kind": "inv",
     "label": {
@@ -10340,7 +10340,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0154-povarki",
+    "key": "ani-ANI-0154-pavarki",
     "year": 1785,
     "kind": "inv",
     "label": {
@@ -10356,15 +10356,15 @@
    }
   ],
   "page": true,
-  "alt": "Поварки Поваркі Povarki",
+  "alt": "Поварки Паваркі Pavarki",
   "src": "ani"
  },
  {
-  "id": "dombrouka",
+  "id": "dambrouka",
   "name": {
    "ru": "Домбровка",
-   "be": "Домброўка",
-   "en": "Dombroŭka"
+   "be": "Дамброўка",
+   "en": "Dambroŭka"
   },
   "kind": {
    "ru": "урочище",
@@ -10376,7 +10376,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0158-dombrouka",
+    "key": "ani-ANI-0158-dambrouka",
     "year": 1717,
     "kind": "inv",
     "label": {
@@ -10392,7 +10392,7 @@
    }
   ],
   "page": true,
-  "alt": "Домбровка Домброўка Dombroŭka",
+  "alt": "Домбровка Дамброўка Dambroŭka",
   "src": "ani"
  },
  {
@@ -10432,11 +10432,11 @@
   "src": "ani"
  },
  {
-  "id": "sokolovicy",
+  "id": "sakalovicy",
   "name": {
    "ru": "Соколовичи",
-   "be": "Соколовічы",
-   "en": "Sokołovičy"
+   "be": "Сакаловічы",
+   "en": "Sakałovičy"
   },
   "kind": {
    "ru": "деревня",
@@ -10448,7 +10448,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0163-sokolovicy",
+    "key": "ani-ANI-0163-sakalovicy",
     "year": 1655,
     "kind": "inv",
     "label": {
@@ -10463,7 +10463,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0188-sokolovicy",
+    "key": "ani-ANI-0188-sakalovicy",
     "year": 1808,
     "kind": "inv",
     "label": {
@@ -10479,15 +10479,15 @@
    }
   ],
   "page": true,
-  "alt": "Соколовичи Соколовічы Sokołovičy",
+  "alt": "Соколовичи Сакаловічы Sakałovičy",
   "src": "ani"
  },
  {
-  "id": "vierdy",
+  "id": "verdy",
   "name": {
    "ru": "Верды",
-   "be": "Верды",
-   "en": "Vierdy"
+   "be": "Вэрды",
+   "en": "Verdy"
   },
   "kind": {
    "ru": "деревня",
@@ -10499,7 +10499,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0166-vierdy",
+    "key": "ani-ANI-0166-verdy",
     "year": 1781,
     "kind": "inv",
     "label": {
@@ -10515,15 +10515,15 @@
    }
   ],
   "page": true,
-  "alt": "Верды Vierdy",
+  "alt": "Верды Вэрды Verdy",
   "src": "ani"
  },
  {
-  "id": "ceronka",
+  "id": "caronka",
   "name": {
    "ru": "Черонка",
-   "be": "Чэронка",
-   "en": "Čeronka"
+   "be": "Чаронка",
+   "en": "Čaronka"
   },
   "kind": {
    "ru": "фольварк",
@@ -10535,7 +10535,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0167-ceronka",
+    "key": "ani-ANI-0167-caronka",
     "year": 1724,
     "kind": "inv",
     "label": {
@@ -10551,7 +10551,7 @@
    }
   ],
   "page": true,
-  "alt": "Черонка Чэронка Čeronka",
+  "alt": "Черонка Чаронка Čaronka",
   "src": "ani"
  },
  {
@@ -10591,11 +10591,11 @@
   "src": "ani"
  },
  {
-  "id": "turkouscina",
+  "id": "turkauscyna",
   "name": {
    "ru": "Турковщина",
-   "be": "Туркоўшчіна",
-   "en": "Turkoŭščina"
+   "be": "Туркаўшчына",
+   "en": "Turkaŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -10607,7 +10607,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0169-turkouscina",
+    "key": "ani-ANI-0169-turkauscyna",
     "year": 1789,
     "kind": "inv",
     "label": {
@@ -10623,15 +10623,15 @@
    }
   ],
   "page": true,
-  "alt": "Турковщина Туркоўшчіна Turkoŭščina",
+  "alt": "Турковщина Туркаўшчына Turkaŭščyna",
   "src": "ani"
  },
  {
-  "id": "cernoje",
+  "id": "cornaje",
   "name": {
    "ru": "Черное",
-   "be": "Чэрное",
-   "en": "Černoje"
+   "be": "Чорнае",
+   "en": "Čornaje"
   },
   "kind": {
    "ru": "застенок",
@@ -10643,7 +10643,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0174-cernoje",
+    "key": "ani-ANI-0174-cornaje",
     "year": 1779,
     "kind": "inv",
     "label": {
@@ -10659,7 +10659,7 @@
    }
   ],
   "page": true,
-  "alt": "Черное Чэрное Černoje",
+  "alt": "Черное Чорнае Čornaje",
   "src": "ani"
  },
  {
@@ -10771,11 +10771,11 @@
   "src": "ani"
  },
  {
-  "id": "novikouscina",
+  "id": "navikouscyna",
   "name": {
    "ru": "Новиковщина",
-   "be": "Новікоўшчіна",
-   "en": "Novikoŭščina"
+   "be": "Навікоўшчына",
+   "en": "Navikoŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -10787,7 +10787,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0180-novikouscina",
+    "key": "ani-ANI-0180-navikouscyna",
     "year": 1776,
     "kind": "inv",
     "label": {
@@ -10803,15 +10803,15 @@
    }
   ],
   "page": true,
-  "alt": "Новиковщина Новікоўшчіна Novikoŭščina",
+  "alt": "Новиковщина Навікоўшчына Navikoŭščyna",
   "src": "ani"
  },
  {
-  "id": "cesnoki",
+  "id": "casnaki",
   "name": {
    "ru": "Чесноки",
-   "be": "Чэснокі",
-   "en": "Česnoki"
+   "be": "Часнакі",
+   "en": "Časnaki"
   },
   "kind": {
    "ru": "деревня",
@@ -10823,7 +10823,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0180-cesnoki",
+    "key": "ani-ANI-0180-casnaki",
     "year": 1776,
     "kind": "inv",
     "label": {
@@ -10839,7 +10839,7 @@
    }
   ],
   "page": true,
-  "alt": "Чесноки Чэснокі Česnoki",
+  "alt": "Чесноки Часнакі Časnaki",
   "src": "ani"
  },
  {
@@ -10879,11 +10879,11 @@
   "src": "ani"
  },
  {
-  "id": "mitkouscina",
+  "id": "mitkouscyna",
   "name": {
    "ru": "Митковщина",
-   "be": "Міткоўшчіна",
-   "en": "Mitkoŭščina"
+   "be": "Міткоўшчына",
+   "en": "Mitkoŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -10895,7 +10895,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0183-mitkouscina",
+    "key": "ani-ANI-0183-mitkouscyna",
     "year": 1668,
     "kind": "inv",
     "label": {
@@ -10911,15 +10911,15 @@
    }
   ],
   "page": true,
-  "alt": "Митковщина Міткоўшчіна Mitkoŭščina",
+  "alt": "Митковщина Міткоўшчына Mitkoŭščyna",
   "src": "ani"
  },
  {
-  "id": "lokno",
+  "id": "lakno",
   "name": {
    "ru": "Локно",
-   "be": "Локно",
-   "en": "Łokno"
+   "be": "Лакно",
+   "en": "Łakno"
   },
   "kind": {
    "ru": "деревня",
@@ -10931,7 +10931,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0183-lokno",
+    "key": "ani-ANI-0183-lakno",
     "year": 1668,
     "kind": "inv",
     "label": {
@@ -10947,15 +10947,15 @@
    }
   ],
   "page": true,
-  "alt": "Локно Łokno",
+  "alt": "Локно Лакно Łakno",
   "src": "ani"
  },
  {
-  "id": "suchoulany",
+  "id": "suchaulany",
   "name": {
    "ru": "Суховляны",
-   "be": "Сухоўляны",
-   "en": "Suchoŭlany"
+   "be": "Сухаўляны",
+   "en": "Suchaŭlany"
   },
   "kind": {
    "ru": "деревня",
@@ -10967,7 +10967,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0183-suchoulany",
+    "key": "ani-ANI-0183-suchaulany",
     "year": 1668,
     "kind": "inv",
     "label": {
@@ -10983,15 +10983,15 @@
    }
   ],
   "page": true,
-  "alt": "Суховляны Сухоўляны Suchoŭlany",
+  "alt": "Суховляны Сухаўляны Suchaŭlany",
   "src": "ani"
  },
  {
-  "id": "boudziloucy",
+  "id": "boudzilaucy",
   "name": {
    "ru": "Бовдиловцы",
-   "be": "Боўдзілоўцы",
-   "en": "Boŭdziłoŭcy"
+   "be": "Боўдзілаўцы",
+   "en": "Boŭdziłaŭcy"
   },
   "kind": {
    "ru": "деревня",
@@ -11003,7 +11003,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0188-boudziloucy",
+    "key": "ani-ANI-0188-boudzilaucy",
     "year": 1808,
     "kind": "inv",
     "label": {
@@ -11019,15 +11019,15 @@
    }
   ],
   "page": true,
-  "alt": "Бовдиловцы Боўдзілоўцы Boŭdziłoŭcy",
+  "alt": "Бовдиловцы Боўдзілаўцы Boŭdziłaŭcy Слабожаны Слабажаны",
   "src": "ani"
  },
  {
-  "id": "krutoucy",
+  "id": "krutaucy",
   "name": {
    "ru": "Крутовцы",
-   "be": "Крутоўцы",
-   "en": "Krutoŭcy"
+   "be": "Крутаўцы",
+   "en": "Krutaŭcy"
   },
   "kind": {
    "ru": "деревня",
@@ -11039,7 +11039,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0188-krutoucy",
+    "key": "ani-ANI-0188-krutaucy",
     "year": 1808,
     "kind": "inv",
     "label": {
@@ -11055,15 +11055,15 @@
    }
   ],
   "page": true,
-  "alt": "Крутовцы Крутоўцы Krutoŭcy",
+  "alt": "Крутовцы Крутаўцы Krutaŭcy",
   "src": "ani"
  },
  {
-  "id": "krepacy",
+  "id": "krapacy",
   "name": {
    "ru": "Крепачи",
-   "be": "Крэпачы",
-   "en": "Krepačy"
+   "be": "Крапачы",
+   "en": "Krapačy"
   },
   "kind": {
    "ru": "деревня",
@@ -11075,7 +11075,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0188-krepacy",
+    "key": "ani-ANI-0188-krapacy",
     "year": 1808,
     "kind": "inv",
     "label": {
@@ -11091,7 +11091,7 @@
    }
   ],
   "page": true,
-  "alt": "Крепачи Крэпачы Krepačy",
+  "alt": "Крепачи Крапачы Krapačy",
   "src": "ani"
  },
  {
@@ -11163,15 +11163,15 @@
    }
   ],
   "page": true,
-  "alt": "Дурневичи Дурневічы Durnievičy",
+  "alt": "Дурневичи Дурневічы Durnievičy Луговая Лугавая",
   "src": "ani"
  },
  {
-  "id": "aleksandrouscina",
+  "id": "alaksandrauscyna",
   "name": {
    "ru": "Александровщина",
-   "be": "Александроўшчіна",
-   "en": "Aleksandroŭščina"
+   "be": "Аляксандраўшчына",
+   "en": "Alaksandraŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -11183,7 +11183,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0189-aleksandrouscina",
+    "key": "ani-ANI-0189-alaksandrauscyna",
     "year": 1767,
     "kind": "inv",
     "label": {
@@ -11199,15 +11199,15 @@
    }
   ],
   "page": true,
-  "alt": "Александровщина Александроўшчіна Aleksandroŭščina",
+  "alt": "Александровщина Аляксандраўшчына Alaksandraŭščyna",
   "src": "ani"
  },
  {
-  "id": "sieremovicy",
+  "id": "siaremavicy",
   "name": {
    "ru": "Серемовичи",
-   "be": "Серэмовічы",
-   "en": "Sieremovičy"
+   "be": "Сярэмавічы",
+   "en": "Siaremavičy"
   },
   "kind": {
    "ru": "деревня",
@@ -11219,7 +11219,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0192-sieremovicy",
+    "key": "ani-ANI-0192-siaremavicy",
     "year": 1594,
     "kind": "inv",
     "label": {
@@ -11234,7 +11234,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0270-sieremovicy",
+    "key": "ani-ANI-0270-siaremavicy",
     "year": 1756,
     "kind": "inv",
     "label": {
@@ -11250,15 +11250,15 @@
    }
   ],
   "page": true,
-  "alt": "Серемовичи Серэмовічы Sieremovičy Серемовичи ?",
+  "alt": "Серемовичи Сярэмавічы Siaremavičy Серемовичи ?",
   "src": "ani"
  },
  {
-  "id": "moncaki",
+  "id": "mancaki",
   "name": {
    "ru": "Мончаки",
-   "be": "Мончакі",
-   "en": "Mončaki"
+   "be": "Манчакі",
+   "en": "Mančaki"
   },
   "kind": {
    "ru": "деревня",
@@ -11270,7 +11270,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0198-moncaki",
+    "key": "ani-ANI-0198-mancaki",
     "year": 1782,
     "kind": "inv",
     "label": {
@@ -11286,15 +11286,15 @@
    }
   ],
   "page": true,
-  "alt": "Мончаки Мончакі Mončaki",
+  "alt": "Мончаки Манчакі Mančaki",
   "src": "ani"
  },
  {
-  "id": "oskiery",
+  "id": "askiery",
   "name": {
    "ru": "Оскеры",
-   "be": "Оскеры",
-   "en": "Oskiery"
+   "be": "Аскеры",
+   "en": "Askiery"
   },
   "kind": {
    "ru": "деревня",
@@ -11306,7 +11306,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0204-oskiery",
+    "key": "ani-ANI-0204-askiery",
     "year": 1782,
     "kind": "inv",
     "label": {
@@ -11322,7 +11322,7 @@
    }
   ],
   "page": true,
-  "alt": "Оскеры Oskiery",
+  "alt": "Оскеры Аскеры Askiery",
   "src": "ani"
  },
  {
@@ -11362,11 +11362,11 @@
   "src": "ani"
  },
  {
-  "id": "leukouscina",
+  "id": "laukouscyna",
   "name": {
    "ru": "Левковщина",
-   "be": "Леўкоўшчіна",
-   "en": "Leŭkoŭščina"
+   "be": "Ляўкоўшчына",
+   "en": "Laŭkoŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -11378,7 +11378,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0208-leukouscina",
+    "key": "ani-ANI-0208-laukouscyna",
     "year": 1776,
     "kind": "inv",
     "label": {
@@ -11394,15 +11394,15 @@
    }
   ],
   "page": true,
-  "alt": "Левковщина Леўкоўшчіна Leŭkoŭščina",
+  "alt": "Левковщина Ляўкоўшчына Laŭkoŭščyna",
   "src": "ani"
  },
  {
-  "id": "drozdouscina",
+  "id": "drazdouscyna",
   "name": {
    "ru": "Дроздовщина",
-   "be": "Дроздоўшчіна",
-   "en": "Drozdoŭščina"
+   "be": "Драздоўшчына",
+   "en": "Drazdoŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -11414,7 +11414,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0208-drozdouscina",
+    "key": "ani-ANI-0208-drazdouscyna",
     "year": 1776,
     "kind": "inv",
     "label": {
@@ -11430,7 +11430,7 @@
    }
   ],
   "page": true,
-  "alt": "Дроздовщина Дроздоўшчіна Drozdoŭščina",
+  "alt": "Дроздовщина Драздоўшчына Drazdoŭščyna",
   "src": "ani"
  },
  {
@@ -11536,11 +11536,11 @@
   "src": "ani"
  },
  {
-  "id": "duboucy",
+  "id": "dubaucy",
   "name": {
    "ru": "Дубовцы",
-   "be": "Дубоўцы",
-   "en": "Duboŭcy"
+   "be": "Дубаўцы",
+   "en": "Dubaŭcy"
   },
   "kind": {
    "ru": "деревня",
@@ -11552,7 +11552,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0218-duboucy",
+    "key": "ani-ANI-0218-dubaucy",
     "year": 1777,
     "kind": "inv",
     "label": {
@@ -11568,15 +11568,15 @@
    }
   ],
   "page": true,
-  "alt": "Дубовцы Дубоўцы Duboŭcy",
+  "alt": "Дубовцы Дубаўцы Dubaŭcy",
   "src": "ani"
  },
  {
-  "id": "podhrodzje",
+  "id": "padhroddzie",
   "name": {
    "ru": "Подгродье",
-   "be": "Подгродзье",
-   "en": "Podhrodźje"
+   "be": "Падгроддзе",
+   "en": "Padhroddzie"
   },
   "kind": {
    "ru": "имение",
@@ -11588,7 +11588,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0218-podhrodzje",
+    "key": "ani-ANI-0218-padhroddzie",
     "year": 1777,
     "kind": "inv",
     "label": {
@@ -11604,15 +11604,15 @@
    }
   ],
   "page": true,
-  "alt": "Подгродье Подгродзье Podhrodźje",
+  "alt": "Подгродье Падгроддзе Padhroddzie",
   "src": "ani"
  },
  {
-  "id": "morozova",
+  "id": "marozava",
   "name": {
    "ru": "Морозова",
-   "be": "Морозова",
-   "en": "Morozova"
+   "be": "Марозава",
+   "en": "Marozava"
   },
   "kind": {
    "ru": "деревня",
@@ -11624,7 +11624,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0480-morozova",
+    "key": "ani-ANI-0480-marozava",
     "year": 1680,
     "kind": "inv",
     "label": {
@@ -11639,7 +11639,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0223-morozova",
+    "key": "ani-ANI-0223-marozava",
     "year": 1747,
     "kind": "inv",
     "label": {
@@ -11655,7 +11655,7 @@
    }
   ],
   "page": true,
-  "alt": "Морозова Morozova",
+  "alt": "Морозова Марозава Marozava",
   "src": "ani"
  },
  {
@@ -11695,11 +11695,11 @@
   "src": "ani"
  },
  {
-  "id": "zaskorki",
+  "id": "zaskarki",
   "name": {
    "ru": "Заскорки",
-   "be": "Заскоркі",
-   "en": "Zaskorki"
+   "be": "Заскаркі",
+   "en": "Zaskarki"
   },
   "kind": {
    "ru": "местечко",
@@ -11711,7 +11711,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0233-zaskorki",
+    "key": "ani-ANI-0233-zaskarki",
     "year": 1741,
     "kind": "inv",
     "label": {
@@ -11727,7 +11727,7 @@
    }
   ],
   "page": true,
-  "alt": "Заскорки Заскоркі Zaskorki",
+  "alt": "Заскорки Заскаркі Zaskarki",
   "src": "ani"
  },
  {
@@ -11767,11 +11767,11 @@
   "src": "ani"
  },
  {
-  "id": "cmieli",
+  "id": "cmiali",
   "name": {
    "ru": "Чмели",
-   "be": "Чмелі",
-   "en": "Čmieli"
+   "be": "Чмялі",
+   "en": "Čmiali"
   },
   "kind": {
    "ru": "деревня",
@@ -11783,7 +11783,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0240-cmieli",
+    "key": "ani-ANI-0240-cmiali",
     "year": 1781,
     "kind": "inv",
     "label": {
@@ -11799,15 +11799,15 @@
    }
   ],
   "page": true,
-  "alt": "Чмели Чмелі Čmieli",
+  "alt": "Чмели Чмялі Čmiali",
   "src": "ani"
  },
  {
-  "id": "voroski",
+  "id": "varaski",
   "name": {
    "ru": "Ворошки",
-   "be": "Ворошкі",
-   "en": "Voroški"
+   "be": "Варашкі",
+   "en": "Varaški"
   },
   "kind": {
    "ru": "деревня",
@@ -11819,7 +11819,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0241-voroski",
+    "key": "ani-ANI-0241-varaski",
     "year": 1782,
     "kind": "inv",
     "label": {
@@ -11835,7 +11835,7 @@
    }
   ],
   "page": true,
-  "alt": "Ворошки Ворошкі Voroški",
+  "alt": "Ворошки Варашкі Varaški",
   "src": "ani"
  },
  {
@@ -11998,11 +11998,11 @@
   "src": "ani"
  },
  {
-  "id": "ivieniec",
+  "id": "ivianiec",
   "name": {
    "ru": "Ивенец",
-   "be": "Івенец",
-   "en": "Ivieniec"
+   "be": "Івянец",
+   "en": "Ivianiec"
   },
   "kind": {
    "ru": "фольварк",
@@ -12014,7 +12014,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0246-ivieniec",
+    "key": "ani-ANI-0246-ivianiec",
     "year": 1690,
     "kind": "inv",
     "label": {
@@ -12029,7 +12029,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0489-ivieniec",
+    "key": "ani-ANI-0489-ivianiec",
     "year": 1765,
     "kind": "list",
     "label": {
@@ -12045,7 +12045,7 @@
    }
   ],
   "page": true,
-  "alt": "Ивенец Івенец Ivieniec Парафия Ивенецкая",
+  "alt": "Ивенец Івянец Ivianiec Парафия Ивенецкая",
   "src": "ani"
  },
  {
@@ -12172,11 +12172,11 @@
   "src": "ani"
  },
  {
-  "id": "babinovicy",
+  "id": "babinavicy",
   "name": {
    "ru": "Бабиновичи",
-   "be": "Бабіновічы",
-   "en": "Babinovičy"
+   "be": "Бабінавічы",
+   "en": "Babinavičy"
   },
   "kind": {
    "ru": "деревня",
@@ -12188,7 +12188,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0254-babinovicy",
+    "key": "ani-ANI-0254-babinavicy",
     "year": 1753,
     "kind": "inv",
     "label": {
@@ -12204,7 +12204,7 @@
    }
   ],
   "page": true,
-  "alt": "Бабиновичи Бабіновічы Babinovičy",
+  "alt": "Бабиновичи Бабінавічы Babinavičy",
   "src": "ani"
  },
  {
@@ -12316,11 +12316,11 @@
   "src": "ani"
  },
  {
-  "id": "borcieli",
+  "id": "barteli",
   "name": {
    "ru": "Бортели",
-   "be": "Борцелі",
-   "en": "Borcieli"
+   "be": "Бартэлі",
+   "en": "Barteli"
   },
   "kind": {
    "ru": "хутор",
@@ -12332,7 +12332,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0274-borcieli",
+    "key": "ani-ANI-0274-barteli",
     "year": 1775,
     "kind": "inv",
     "label": {
@@ -12348,15 +12348,15 @@
    }
   ],
   "page": true,
-  "alt": "Бортели Борцелі Borcieli",
+  "alt": "Бортели Бартэлі Barteli",
   "src": "ani"
  },
  {
-  "id": "koledancy",
+  "id": "kaledancy",
   "name": {
    "ru": "Коледанцы",
-   "be": "Коледанцы",
-   "en": "Koledancy"
+   "be": "Каледанцы",
+   "en": "Kaledancy"
   },
   "kind": {
    "ru": "деревня",
@@ -12368,7 +12368,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0274-koledancy",
+    "key": "ani-ANI-0274-kaledancy",
     "year": 1775,
     "kind": "inv",
     "label": {
@@ -12384,15 +12384,15 @@
    }
   ],
   "page": true,
-  "alt": "Коледанцы Koledancy",
+  "alt": "Коледанцы Каледанцы Kaledancy",
   "src": "ani"
  },
  {
-  "id": "niznieje-zaborovje",
+  "id": "nizniaje-zabarouje",
   "name": {
    "ru": "Нижнее Заборовье",
-   "be": "Ніжнее Заборовье",
-   "en": "Nižnieje Zaborovje"
+   "be": "Ніжняе Забароўе",
+   "en": "Nižniaje Zabaroŭje"
   },
   "kind": {
    "ru": "деревня",
@@ -12404,7 +12404,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0275-niznieje-zaborovje",
+    "key": "ani-ANI-0275-nizniaje-zabarouje",
     "year": 1773,
     "kind": "inv",
     "label": {
@@ -12420,15 +12420,15 @@
    }
   ],
   "page": true,
-  "alt": "Нижнее Заборовье Ніжнее Заборовье Nižnieje Zaborovje Заборовье Нижнее",
+  "alt": "Нижнее Заборовье Ніжняе Забароўе Nižniaje Zabaroŭje Заборовье Нижнее",
   "src": "ani"
  },
  {
-  "id": "lajhobol",
+  "id": "lajhabol",
   "name": {
    "ru": "Лайгоболь",
-   "be": "Лайгоболь",
-   "en": "Łajhobol"
+   "be": "Лайгаболь",
+   "en": "Łajhabol"
   },
   "kind": {
    "ru": "деревня",
@@ -12440,7 +12440,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0282-lajhobol",
+    "key": "ani-ANI-0282-lajhabol",
     "year": 1762,
     "kind": "inv",
     "label": {
@@ -12456,7 +12456,7 @@
    }
   ],
   "page": true,
-  "alt": "Лайгоболь Łajhobol",
+  "alt": "Лайгоболь Лайгаболь Łajhabol",
   "src": "ani"
  },
  {
@@ -12640,11 +12640,11 @@
   "src": "ani"
  },
  {
-  "id": "koladzicy",
+  "id": "kaladzicy",
   "name": {
    "ru": "Колядичи",
-   "be": "Колядзічы",
-   "en": "Koladzičy"
+   "be": "Калядзічы",
+   "en": "Kaladzičy"
   },
   "kind": {
    "ru": "деревня",
@@ -12656,7 +12656,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0301-koladzicy",
+    "key": "ani-ANI-0301-kaladzicy",
     "year": 1708,
     "kind": "inv",
     "label": {
@@ -12671,7 +12671,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0360-koladzicy",
+    "key": "ani-ANI-0360-kaladzicy",
     "year": 1764,
     "kind": "inv",
     "label": {
@@ -12687,15 +12687,15 @@
    }
   ],
   "page": true,
-  "alt": "Колядичи Колядзічы Koladzičy",
+  "alt": "Колядичи Калядзічы Kaladzičy",
   "src": "ani"
  },
  {
-  "id": "klimovicy",
+  "id": "klimavicy",
   "name": {
    "ru": "Климовичи",
-   "be": "Клімовічы",
-   "en": "Klimovičy"
+   "be": "Клімавічы",
+   "en": "Klimavičy"
   },
   "kind": {
    "ru": "деревня",
@@ -12707,7 +12707,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0301-klimovicy",
+    "key": "ani-ANI-0301-klimavicy",
     "year": 1708,
     "kind": "inv",
     "label": {
@@ -12722,7 +12722,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0423-klimovicy",
+    "key": "ani-ANI-0423-klimavicy",
     "year": 1720,
     "kind": "inv",
     "label": {
@@ -12738,7 +12738,7 @@
    }
   ],
   "page": true,
-  "alt": "Климовичи Клімовічы Klimovičy",
+  "alt": "Климовичи Клімавічы Klimavičy",
   "src": "ani"
  },
  {
@@ -12778,11 +12778,11 @@
   "src": "ani"
  },
  {
-  "id": "korsakovicy",
+  "id": "karsakavicy",
   "name": {
    "ru": "Корсаковичи",
-   "be": "Корсаковічы",
-   "en": "Korsakovičy"
+   "be": "Карсакавічы",
+   "en": "Karsakavičy"
   },
   "kind": {
    "ru": "село",
@@ -12794,7 +12794,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0314-korsakovicy",
+    "key": "ani-ANI-0314-karsakavicy",
     "year": 1722,
     "kind": "inv",
     "label": {
@@ -12810,7 +12810,7 @@
    }
   ],
   "page": true,
-  "alt": "Корсаковичи Корсаковічы Korsakovičy",
+  "alt": "Корсаковичи Карсакавічы Karsakavičy",
   "src": "ani"
  },
  {
@@ -12886,11 +12886,11 @@
   "src": "ani"
  },
  {
-  "id": "trojanouka",
+  "id": "trajanauka",
   "name": {
    "ru": "Трояновка",
-   "be": "Трояноўка",
-   "en": "Trojanoŭka"
+   "be": "Траянаўка",
+   "en": "Trajanaŭka"
   },
   "kind": {
    "ru": "хутор",
@@ -12902,7 +12902,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0317-trojanouka",
+    "key": "ani-ANI-0317-trajanauka",
     "year": 1766,
     "kind": "inv",
     "label": {
@@ -12918,7 +12918,7 @@
    }
   ],
   "page": true,
-  "alt": "Трояновка Трояноўка Trojanoŭka",
+  "alt": "Трояновка Траянаўка Trajanaŭka",
   "src": "ani"
  },
  {
@@ -12958,11 +12958,11 @@
   "src": "ani"
  },
  {
-  "id": "kotly",
+  "id": "katly",
   "name": {
    "ru": "Котлы",
-   "be": "Котлы",
-   "en": "Kotły"
+   "be": "Катлы",
+   "en": "Katły"
   },
   "kind": {
    "ru": "деревня",
@@ -12974,7 +12974,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0669-kotly",
+    "key": "ani-ANI-0669-katly",
     "year": 1768,
     "kind": "inv",
     "label": {
@@ -12989,7 +12989,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0319-kotly",
+    "key": "ani-ANI-0319-katly",
     "year": 1770,
     "kind": "inv",
     "label": {
@@ -13005,15 +13005,15 @@
    }
   ],
   "page": true,
-  "alt": "Котлы Kotły",
+  "alt": "Котлы Катлы Katły",
   "src": "ani"
  },
  {
-  "id": "kociahi",
+  "id": "kaciahi",
   "name": {
    "ru": "Котяги",
-   "be": "Коцягі",
-   "en": "Kociahi"
+   "be": "Кацягі",
+   "en": "Kaciahi"
   },
   "kind": {
    "ru": "деревня",
@@ -13025,7 +13025,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0540-kociahi",
+    "key": "ani-ANI-0540-kaciahi",
     "year": 1710,
     "kind": "inv",
     "label": {
@@ -13040,7 +13040,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0557-kociahi",
+    "key": "ani-ANI-0557-kaciahi",
     "year": 1762,
     "kind": "inv",
     "label": {
@@ -13055,7 +13055,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0320-kociahi",
+    "key": "ani-ANI-0320-kaciahi",
     "year": 1777,
     "kind": "inv",
     "label": {
@@ -13071,7 +13071,7 @@
    }
   ],
   "page": true,
-  "alt": "Котяги Коцягі Kociahi",
+  "alt": "Котяги Кацягі Kaciahi",
   "src": "ani"
  },
  {
@@ -13183,11 +13183,11 @@
   "src": "ani"
  },
  {
-  "id": "kozanova",
+  "id": "kazanava",
   "name": {
    "ru": "Кожанова",
-   "be": "Кожанова",
-   "en": "Kožanova"
+   "be": "Кажанава",
+   "en": "Kažanava"
   },
   "kind": {
    "ru": "деревня",
@@ -13199,7 +13199,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0340-kozanova",
+    "key": "ani-ANI-0340-kazanava",
     "year": 1791,
     "kind": "inv",
     "label": {
@@ -13215,7 +13215,7 @@
    }
   ],
   "page": true,
-  "alt": "Кожанова Kožanova",
+  "alt": "Кожанова Кажанава Kažanava",
   "src": "ani"
  },
  {
@@ -13255,11 +13255,11 @@
   "src": "ani"
  },
  {
-  "id": "dolhosielcy",
+  "id": "douhasielcy",
   "name": {
    "ru": "Долгосельцы",
-   "be": "Долгосельцы",
-   "en": "Dołhosielcy"
+   "be": "Доўгасельцы",
+   "en": "Doŭhasielcy"
   },
   "kind": {
    "ru": "деревня",
@@ -13271,7 +13271,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0347-dolhosielcy",
+    "key": "ani-ANI-0347-douhasielcy",
     "year": 1737,
     "kind": "inv",
     "label": {
@@ -13287,15 +13287,15 @@
    }
   ],
   "page": true,
-  "alt": "Долгосельцы Dołhosielcy",
+  "alt": "Долгосельцы Доўгасельцы Doŭhasielcy",
   "src": "ani"
  },
  {
-  "id": "pietroucy",
+  "id": "piatroucy",
   "name": {
    "ru": "Петровцы",
-   "be": "Петроўцы",
-   "en": "Pietroŭcy"
+   "be": "Пятроўцы",
+   "en": "Piatroŭcy"
   },
   "kind": {
    "ru": "деревня",
@@ -13307,7 +13307,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0347-pietroucy",
+    "key": "ani-ANI-0347-piatroucy",
     "year": 1737,
     "kind": "inv",
     "label": {
@@ -13323,15 +13323,15 @@
    }
   ],
   "page": true,
-  "alt": "Петровцы Петроўцы Pietroŭcy",
+  "alt": "Петровцы Пятроўцы Piatroŭcy",
   "src": "ani"
  },
  {
-  "id": "leoncevicy",
+  "id": "lavoncavicy",
   "name": {
    "ru": "Леонцевичи",
-   "be": "Леонцэвічы",
-   "en": "Leoncevičy"
+   "be": "Лявонцавічы",
+   "en": "Lavoncavičy"
   },
   "kind": {
    "ru": "деревня",
@@ -13343,7 +13343,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0532-leoncevicy",
+    "key": "ani-ANI-0532-lavoncavicy",
     "year": 1732,
     "kind": "list",
     "label": {
@@ -13358,7 +13358,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0352-leoncevicy",
+    "key": "ani-ANI-0352-lavoncavicy",
     "year": 1751,
     "kind": "inv",
     "label": {
@@ -13373,7 +13373,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0359-leoncevicy",
+    "key": "ani-ANI-0359-lavoncavicy",
     "year": 1777,
     "kind": "inv",
     "label": {
@@ -13388,7 +13388,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0361-leoncevicy",
+    "key": "ani-ANI-0361-lavoncavicy",
     "year": 1785,
     "kind": "inv",
     "label": {
@@ -13404,7 +13404,7 @@
    }
   ],
   "page": true,
-  "alt": "Леонцевичи Леонцэвічы Leoncevičy",
+  "alt": "Леонцевичи Лявонцавічы Lavoncavičy Леонтьевичи",
   "src": "ani"
  },
  {
@@ -13489,11 +13489,11 @@
   "src": "ani"
  },
  {
-  "id": "ostrouki",
+  "id": "astrouki",
   "name": {
    "ru": "Островки",
-   "be": "Остроўкі",
-   "en": "Ostroŭki"
+   "be": "Астроўкі",
+   "en": "Astroŭki"
   },
   "kind": {
    "ru": "деревня",
@@ -13505,7 +13505,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0354-ostrouki",
+    "key": "ani-ANI-0354-astrouki",
     "year": 1680,
     "kind": "inv",
     "label": {
@@ -13521,15 +13521,15 @@
    }
   ],
   "page": true,
-  "alt": "Островки Остроўкі Ostroŭki",
+  "alt": "Островки Астроўкі Astroŭki",
   "src": "ani"
  },
  {
-  "id": "cybory",
+  "id": "cybary",
   "name": {
    "ru": "Цыборы",
-   "be": "Цыборы",
-   "en": "Cybory"
+   "be": "Цыбары",
+   "en": "Cybary"
   },
   "kind": {
    "ru": "деревня",
@@ -13541,7 +13541,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0354-cybory",
+    "key": "ani-ANI-0354-cybary",
     "year": 1680,
     "kind": "inv",
     "label": {
@@ -13557,7 +13557,7 @@
    }
   ],
   "page": true,
-  "alt": "Цыборы Cybory",
+  "alt": "Цыборы Цыбары Cybary",
   "src": "ani"
  },
  {
@@ -13699,11 +13699,11 @@
   "src": "ani"
  },
  {
-  "id": "sierhiejeuscina",
+  "id": "siarhiejeuscyna",
   "name": {
    "ru": "Сергеевщина",
-   "be": "Сергееўшчіна",
-   "en": "Sierhiejeŭščina"
+   "be": "Сяргееўшчына",
+   "en": "Siarhiejeŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -13715,7 +13715,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0367-sierhiejeuscina",
+    "key": "ani-ANI-0367-siarhiejeuscyna",
     "year": 1793,
     "kind": "inv",
     "label": {
@@ -13731,15 +13731,15 @@
    }
   ],
   "page": true,
-  "alt": "Сергеевщина Сергееўшчіна Sierhiejeŭščina",
+  "alt": "Сергеевщина Сяргееўшчына Siarhiejeŭščyna",
   "src": "ani"
  },
  {
-  "id": "dziechciarouka",
+  "id": "dziehciarouka",
   "name": {
    "ru": "Дехтяровка",
-   "be": "Дзехцяроўка",
-   "en": "Dziechciaroŭka"
+   "be": "Дзегцяроўка",
+   "en": "Dziehciaroŭka"
   },
   "kind": {
    "ru": "деревня",
@@ -13751,7 +13751,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0369-dziechciarouka",
+    "key": "ani-ANI-0369-dziehciarouka",
     "year": 1778,
     "kind": "inv",
     "label": {
@@ -13767,7 +13767,7 @@
    }
   ],
   "page": true,
-  "alt": "Дехтяровка Дзехцяроўка Dziechciaroŭka",
+  "alt": "Дехтяровка Дзегцяроўка Dziehciaroŭka",
   "src": "ani"
  },
  {
@@ -13807,11 +13807,11 @@
   "src": "ani"
  },
  {
-  "id": "miedviedouka",
+  "id": "miadzviedauka",
   "name": {
    "ru": "Медведовка",
-   "be": "Медведоўка",
-   "en": "Miedviedoŭka"
+   "be": "Мядзведаўка",
+   "en": "Miadzviedaŭka"
   },
   "kind": {
    "ru": "деревня",
@@ -13823,7 +13823,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0380-miedviedouka",
+    "key": "ani-ANI-0380-miadzviedauka",
     "year": 1800,
     "kind": "inv",
     "label": {
@@ -13839,7 +13839,7 @@
    }
   ],
   "page": true,
-  "alt": "Медведовка Медведоўка Miedviedoŭka",
+  "alt": "Медведовка Мядзведаўка Miadzviedaŭka",
   "src": "ani"
  },
  {
@@ -13954,7 +13954,7 @@
   "id": "miory",
   "name": {
    "ru": "Миоры",
-   "be": "Міоры",
+   "be": "Мёры",
    "en": "Miory"
   },
   "kind": {
@@ -13983,15 +13983,15 @@
    }
   ],
   "page": true,
-  "alt": "Миоры Міоры Miory Миоры (Рыловщина)",
+  "alt": "Миоры Мёры Miory Миоры (Рыловщина)",
   "src": "ani"
  },
  {
-  "id": "krevo",
+  "id": "kreva",
   "name": {
    "ru": "Крево",
-   "be": "Крэво",
-   "en": "Krevo"
+   "be": "Крэва",
+   "en": "Kreva"
   },
   "kind": {
    "ru": "местечко",
@@ -14003,7 +14003,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0390-krevo",
+    "key": "ani-ANI-0390-kreva",
     "year": 1629,
     "kind": "inv",
     "label": {
@@ -14019,15 +14019,15 @@
    }
   ],
   "page": true,
-  "alt": "Крево Крэво Krevo",
+  "alt": "Крево Крэва Kreva",
   "src": "ani"
  },
  {
-  "id": "antonova",
+  "id": "antonava",
   "name": {
    "ru": "Антонова",
-   "be": "Антонова",
-   "en": "Antonova"
+   "be": "Антонава",
+   "en": "Antonava"
   },
   "kind": {
    "ru": "деревня",
@@ -14039,7 +14039,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0391-antonova",
+    "key": "ani-ANI-0391-antonava",
     "year": 1759,
     "kind": "inv",
     "label": {
@@ -14054,7 +14054,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0426-antonova",
+    "key": "ani-ANI-0426-antonava",
     "year": 1759,
     "kind": "inv",
     "label": {
@@ -14070,15 +14070,15 @@
    }
   ],
   "page": true,
-  "alt": "Антонова Antonova",
+  "alt": "Антонова Антонава Antonava",
   "src": "ani"
  },
  {
-  "id": "roznova",
+  "id": "roznava",
   "name": {
    "ru": "Рожнова",
-   "be": "Рожнова",
-   "en": "Rožnova"
+   "be": "Рожнава",
+   "en": "Rožnava"
   },
   "kind": {
    "ru": "имение",
@@ -14090,7 +14090,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0391-roznova",
+    "key": "ani-ANI-0391-roznava",
     "year": 1759,
     "kind": "inv",
     "label": {
@@ -14105,7 +14105,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0426-roznova",
+    "key": "ani-ANI-0426-roznava",
     "year": 1759,
     "kind": "inv",
     "label": {
@@ -14121,15 +14121,15 @@
    }
   ],
   "page": true,
-  "alt": "Рожнова Rožnova",
+  "alt": "Рожнова Рожнава Rožnava",
   "src": "ani"
  },
  {
-  "id": "koziaki",
+  "id": "kaziaki",
   "name": {
    "ru": "Козяки",
-   "be": "Козякі",
-   "en": "Koziaki"
+   "be": "Казякі",
+   "en": "Kaziaki"
   },
   "kind": {
    "ru": "колония",
@@ -14141,7 +14141,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0391-koziaki",
+    "key": "ani-ANI-0391-kaziaki",
     "year": 1759,
     "kind": "inv",
     "label": {
@@ -14157,15 +14157,15 @@
    }
   ],
   "page": true,
-  "alt": "Козяки Козякі Koziaki",
+  "alt": "Козяки Казякі Kaziaki",
   "src": "ani"
  },
  {
-  "id": "zanovinje",
+  "id": "zanavinnie",
   "name": {
    "ru": "Зановинье",
-   "be": "Зановінье",
-   "en": "Zanovińje"
+   "be": "Занавінне",
+   "en": "Zanavinnie"
   },
   "kind": {
    "ru": "селение",
@@ -14177,7 +14177,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0395-zanovinje",
+    "key": "ani-ANI-0395-zanavinnie",
     "year": 1735,
     "kind": "inv",
     "label": {
@@ -14192,7 +14192,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0396-zanovinje",
+    "key": "ani-ANI-0396-zanavinnie",
     "year": 1773,
     "kind": "inv",
     "label": {
@@ -14208,15 +14208,15 @@
    }
   ],
   "page": true,
-  "alt": "Зановинье Зановінье Zanovińje",
+  "alt": "Зановинье Занавінне Zanavinnie",
   "src": "ani"
  },
  {
-  "id": "mosevicy",
+  "id": "masevicy",
   "name": {
    "ru": "Мошевичи",
-   "be": "Мошэвічы",
-   "en": "Moševičy"
+   "be": "Машэвічы",
+   "en": "Maševičy"
   },
   "kind": {
    "ru": "деревня",
@@ -14228,7 +14228,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0399-mosevicy",
+    "key": "ani-ANI-0399-masevicy",
     "year": 1783,
     "kind": "inv",
     "label": {
@@ -14244,7 +14244,7 @@
    }
   ],
   "page": true,
-  "alt": "Мошевичи Мошэвічы Moševičy",
+  "alt": "Мошевичи Машэвічы Maševičy",
   "src": "ani"
  },
  {
@@ -14284,11 +14284,11 @@
   "src": "ani"
  },
  {
-  "id": "lokary",
+  "id": "lakary",
   "name": {
    "ru": "Локары",
-   "be": "Локары",
-   "en": "Łokary"
+   "be": "Лакары",
+   "en": "Łakary"
   },
   "kind": {
    "ru": "деревня",
@@ -14300,7 +14300,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0405-lokary",
+    "key": "ani-ANI-0405-lakary",
     "year": 1793,
     "kind": "inv",
     "label": {
@@ -14316,15 +14316,15 @@
    }
   ],
   "page": true,
-  "alt": "Локары Łokary",
+  "alt": "Локары Лакары Łakary",
   "src": "ani"
  },
  {
-  "id": "raskouka",
+  "id": "raskauka",
   "name": {
    "ru": "Рашковка",
-   "be": "Рашкоўка",
-   "en": "Raškoŭka"
+   "be": "Рашкаўка",
+   "en": "Raškaŭka"
   },
   "kind": {
    "ru": "фольварк",
@@ -14336,7 +14336,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0407-raskouka",
+    "key": "ani-ANI-0407-raskauka",
     "year": 1778,
     "kind": "inv",
     "label": {
@@ -14352,15 +14352,15 @@
    }
   ],
   "page": true,
-  "alt": "Рашковка Рашкоўка Raškoŭka",
+  "alt": "Рашковка Рашкаўка Raškaŭka",
   "src": "ani"
  },
  {
-  "id": "sunieuka",
+  "id": "suniouka",
   "name": {
    "ru": "Шуневка",
-   "be": "Шунеўка",
-   "en": "Šunieŭka"
+   "be": "Шунёўка",
+   "en": "Šunioŭka"
   },
   "kind": {
    "ru": "деревня",
@@ -14372,7 +14372,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0407-sunieuka",
+    "key": "ani-ANI-0407-suniouka",
     "year": 1778,
     "kind": "inv",
     "label": {
@@ -14388,15 +14388,15 @@
    }
   ],
   "page": true,
-  "alt": "Шуневка Шунеўка Šunieŭka",
+  "alt": "Шуневка Шунёўка Šunioŭka Шунёвка",
   "src": "ani"
  },
  {
-  "id": "losany",
+  "id": "lasany",
   "name": {
    "ru": "Лошаны",
-   "be": "Лошаны",
-   "en": "Łošany"
+   "be": "Лашаны",
+   "en": "Łašany"
   },
   "kind": {
    "ru": "деревня",
@@ -14408,7 +14408,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0413-losany",
+    "key": "ani-ANI-0413-lasany",
     "year": 1679,
     "kind": "inv",
     "label": {
@@ -14424,15 +14424,15 @@
    }
   ],
   "page": true,
-  "alt": "Лошаны Łošany",
+  "alt": "Лошаны Лашаны Łašany",
   "src": "ani"
  },
  {
-  "id": "cerepouscina",
+  "id": "cerapauscyna",
   "name": {
    "ru": "Череповщина",
-   "be": "Чэрэпоўшчіна",
-   "en": "Čerepoŭščina"
+   "be": "Чэрапаўшчына",
+   "en": "Čerapaŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -14444,7 +14444,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0419-cerepouscina",
+    "key": "ani-ANI-0419-cerapauscyna",
     "year": 1646,
     "kind": "inv",
     "label": {
@@ -14460,15 +14460,15 @@
    }
   ],
   "page": true,
-  "alt": "Череповщина Чэрэпоўшчіна Čerepoŭščina",
+  "alt": "Череповщина Чэрапаўшчына Čerapaŭščyna",
   "src": "ani"
  },
  {
-  "id": "kurovicy",
+  "id": "kuravicy",
   "name": {
    "ru": "Куровичи",
-   "be": "Куровічы",
-   "en": "Kurovičy"
+   "be": "Куравічы",
+   "en": "Kuravičy"
   },
   "kind": {
    "ru": "деревня",
@@ -14480,7 +14480,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0607-kurovicy",
+    "key": "ani-ANI-0607-kuravicy",
     "year": 1583,
     "kind": "inv",
     "label": {
@@ -14495,7 +14495,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0420-kurovicy",
+    "key": "ani-ANI-0420-kuravicy",
     "year": 1781,
     "kind": "inv",
     "label": {
@@ -14511,7 +14511,7 @@
    }
   ],
   "page": true,
-  "alt": "Куровичи Куровічы Kurovičy",
+  "alt": "Куровичи Куравічы Kuravičy",
   "src": "ani"
  },
  {
@@ -14566,11 +14566,11 @@
   "src": "ani"
  },
  {
-  "id": "sienievicy",
+  "id": "sieniavicy",
   "name": {
    "ru": "Сеневичи",
-   "be": "Сеневічы",
-   "en": "Sienievičy"
+   "be": "Сенявічы",
+   "en": "Sieniavičy"
   },
   "kind": {
    "ru": "деревня",
@@ -14582,7 +14582,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0420-sienievicy",
+    "key": "ani-ANI-0420-sieniavicy",
     "year": 1781,
     "kind": "inv",
     "label": {
@@ -14598,15 +14598,15 @@
    }
   ],
   "page": true,
-  "alt": "Сеневичи Сеневічы Sienievičy",
+  "alt": "Сеневичи Сенявічы Sieniavičy",
   "src": "ani"
  },
  {
-  "id": "olkievicy",
+  "id": "olkavicy",
   "name": {
    "ru": "Олькевичи",
-   "be": "Олькевічы",
-   "en": "Olkievičy"
+   "be": "Олькавічы",
+   "en": "Olkavičy"
   },
   "kind": {
    "ru": "фольварк",
@@ -14618,7 +14618,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0422-olkievicy",
+    "key": "ani-ANI-0422-olkavicy",
     "year": 1811,
     "kind": "inv",
     "label": {
@@ -14634,7 +14634,7 @@
    }
   ],
   "page": true,
-  "alt": "Олькевичи Олькевічы Olkievičy",
+  "alt": "Олькевичи Олькавічы Olkavičy",
   "src": "ani"
  },
  {
@@ -14674,11 +14674,11 @@
   "src": "ani"
  },
  {
-  "id": "korziuki",
+  "id": "karziuki",
   "name": {
    "ru": "Корзюки",
-   "be": "Корзюкі",
-   "en": "Korziuki"
+   "be": "Карзюкі",
+   "en": "Karziuki"
   },
   "kind": {
    "ru": "деревня",
@@ -14690,7 +14690,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0423-korziuki",
+    "key": "ani-ANI-0423-karziuki",
     "year": 1720,
     "kind": "inv",
     "label": {
@@ -14706,15 +14706,15 @@
    }
   ],
   "page": true,
-  "alt": "Корзюки Корзюкі Korziuki",
+  "alt": "Корзюки Карзюкі Karziuki",
   "src": "ani"
  },
  {
-  "id": "volkoucy",
+  "id": "vaukoucy",
   "name": {
    "ru": "Волковцы",
-   "be": "Волкоўцы",
-   "en": "Vołkoŭcy"
+   "be": "Ваўкоўцы",
+   "en": "Vaŭkoŭcy"
   },
   "kind": {
    "ru": "деревня",
@@ -14726,7 +14726,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0429-volkoucy",
+    "key": "ani-ANI-0429-vaukoucy",
     "year": 1707,
     "kind": "inv",
     "label": {
@@ -14742,15 +14742,15 @@
    }
   ],
   "page": true,
-  "alt": "Волковцы Волкоўцы Vołkoŭcy",
+  "alt": "Волковцы Ваўкоўцы Vaŭkoŭcy",
   "src": "ani"
  },
  {
-  "id": "klukouscina",
+  "id": "klukouscyna",
   "name": {
    "ru": "Клюковщина",
-   "be": "Клюкоўшчіна",
-   "en": "Klukoŭščina"
+   "be": "Клюкоўшчына",
+   "en": "Klukoŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -14762,7 +14762,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0436-klukouscina",
+    "key": "ani-ANI-0436-klukouscyna",
     "year": 1782,
     "kind": "inv",
     "label": {
@@ -14778,15 +14778,15 @@
    }
   ],
   "page": true,
-  "alt": "Клюковщина Клюкоўшчіна Klukoŭščina",
+  "alt": "Клюковщина Клюкоўшчына Klukoŭščyna",
   "src": "ani"
  },
  {
-  "id": "osaniski",
+  "id": "asaniski",
   "name": {
    "ru": "Осанишки",
-   "be": "Осанішкі",
-   "en": "Osaniški"
+   "be": "Асанішкі",
+   "en": "Asaniški"
   },
   "kind": {
    "ru": "застенок",
@@ -14798,7 +14798,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0437-osaniski",
+    "key": "ani-ANI-0437-asaniski",
     "year": 1795,
     "kind": "inv",
     "label": {
@@ -14814,15 +14814,15 @@
    }
   ],
   "page": true,
-  "alt": "Осанишки Осанішкі Osaniški",
+  "alt": "Осанишки Асанішкі Asaniški",
   "src": "ani"
  },
  {
-  "id": "fiedorki",
+  "id": "fiedarki",
   "name": {
    "ru": "Федорки",
-   "be": "Федоркі",
-   "en": "Fiedorki"
+   "be": "Федаркі",
+   "en": "Fiedarki"
   },
   "kind": {
    "ru": "деревня",
@@ -14834,7 +14834,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0439-fiedorki",
+    "key": "ani-ANI-0439-fiedarki",
     "year": 1790,
     "kind": "inv",
     "label": {
@@ -14850,15 +14850,15 @@
    }
   ],
   "page": true,
-  "alt": "Федорки Федоркі Fiedorki",
+  "alt": "Федорки Федаркі Fiedarki",
   "src": "ani"
  },
  {
-  "id": "zaolchovje",
+  "id": "zaolchauje",
   "name": {
    "ru": "Заольховье",
-   "be": "Заольховье",
-   "en": "Zaolchovje"
+   "be": "Заольхаўе",
+   "en": "Zaolchaŭje"
   },
   "kind": {
    "ru": "деревня",
@@ -14870,7 +14870,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0439-zaolchovje",
+    "key": "ani-ANI-0439-zaolchauje",
     "year": 1790,
     "kind": "inv",
     "label": {
@@ -14886,7 +14886,7 @@
    }
   ],
   "page": true,
-  "alt": "Заольховье Zaolchovje",
+  "alt": "Заольховье Заольхаўе Zaolchaŭje",
   "src": "ani"
  },
  {
@@ -14941,11 +14941,11 @@
   "src": "ani"
  },
  {
-  "id": "hrycova",
+  "id": "hrycava",
   "name": {
    "ru": "Грицова",
-   "be": "Грыцова",
-   "en": "Hrycova"
+   "be": "Грыцава",
+   "en": "Hrycava"
   },
   "kind": {
    "ru": "деревня",
@@ -14957,7 +14957,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0466-hrycova",
+    "key": "ani-ANI-0466-hrycava",
     "year": 1764,
     "kind": "inv",
     "label": {
@@ -14973,15 +14973,15 @@
    }
   ],
   "page": true,
-  "alt": "Грицова Грыцова Hrycova",
+  "alt": "Грицова Грыцава Hrycava",
   "src": "ani"
  },
  {
-  "id": "byckouscina",
+  "id": "byckouscyna",
   "name": {
    "ru": "Бычковщина",
-   "be": "Бычкоўшчіна",
-   "en": "Byčkoŭščina"
+   "be": "Бычкоўшчына",
+   "en": "Byčkoŭščyna"
   },
   "kind": {
    "ru": "селение",
@@ -14993,7 +14993,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0468-byckouscina",
+    "key": "ani-ANI-0468-byckouscyna",
     "year": 1781,
     "kind": "inv",
     "label": {
@@ -15009,15 +15009,15 @@
    }
   ],
   "page": true,
-  "alt": "Бычковщина Бычкоўшчіна Byčkoŭščina",
+  "alt": "Бычковщина Бычкоўшчына Byčkoŭščyna",
   "src": "ani"
  },
  {
-  "id": "moskalenki",
+  "id": "maskalonki",
   "name": {
    "ru": "Москаленки",
-   "be": "Москаленкі",
-   "en": "Moskalenki"
+   "be": "Маскалёнкі",
+   "en": "Maskalonki"
   },
   "kind": {
    "ru": "деревня",
@@ -15029,7 +15029,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0470-moskalenki",
+    "key": "ani-ANI-0470-maskalonki",
     "year": 1785,
     "kind": "inv",
     "label": {
@@ -15045,15 +15045,15 @@
    }
   ],
   "page": true,
-  "alt": "Москаленки Москаленкі Moskalenki",
+  "alt": "Москаленки Маскалёнкі Maskalonki Москалёнки",
   "src": "ani"
  },
  {
-  "id": "olnica",
+  "id": "volnica",
   "name": {
    "ru": "Ольница",
-   "be": "Ольніца",
-   "en": "Olnica"
+   "be": "Вольніца",
+   "en": "Volnica"
   },
   "kind": {
    "ru": "село",
@@ -15065,7 +15065,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0478-olnica",
+    "key": "ani-ANI-0478-volnica",
     "year": 1784,
     "kind": "inv",
     "label": {
@@ -15080,7 +15080,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0477-olnica",
+    "key": "ani-ANI-0477-volnica",
     "year": 1787,
     "kind": "inv",
     "label": {
@@ -15096,15 +15096,15 @@
    }
   ],
   "page": true,
-  "alt": "Ольница Ольніца Olnica",
+  "alt": "Ольница Вольніца Volnica",
   "src": "ani"
  },
  {
-  "id": "miezylesje",
+  "id": "miezylessie",
   "name": {
    "ru": "Межилесье",
-   "be": "Межылесье",
-   "en": "Miežyleśje"
+   "be": "Межылессе",
+   "en": "Miežylessie"
   },
   "kind": {
    "ru": "деревня",
@@ -15116,7 +15116,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0478-miezylesje",
+    "key": "ani-ANI-0478-miezylessie",
     "year": 1784,
     "kind": "inv",
     "label": {
@@ -15131,7 +15131,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0477-miezylesje",
+    "key": "ani-ANI-0477-miezylessie",
     "year": 1787,
     "kind": "inv",
     "label": {
@@ -15147,15 +15147,15 @@
    }
   ],
   "page": true,
-  "alt": "Межилесье Межылесье Miežyleśje",
+  "alt": "Межилесье Межылессе Miežylessie",
   "src": "ani"
  },
  {
-  "id": "zornouka",
+  "id": "zornauka",
   "name": {
    "ru": "Жорновка",
-   "be": "Жорноўка",
-   "en": "Žornoŭka"
+   "be": "Жорнаўка",
+   "en": "Žornaŭka"
   },
   "kind": {
    "ru": "деревня",
@@ -15167,7 +15167,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0479-zornouka",
+    "key": "ani-ANI-0479-zornauka",
     "year": 1767,
     "kind": "inv",
     "label": {
@@ -15183,7 +15183,7 @@
    }
   ],
   "page": true,
-  "alt": "Жорновка Жорноўка Žornoŭka",
+  "alt": "Жорновка Жорнаўка Žornaŭka",
   "src": "ani"
  },
  {
@@ -15223,11 +15223,11 @@
   "src": "ani"
  },
  {
-  "id": "chominka",
+  "id": "chaminka",
   "name": {
    "ru": "Хоминка",
-   "be": "Хомінка",
-   "en": "Chominka"
+   "be": "Хамінка",
+   "en": "Chaminka"
   },
   "kind": {
    "ru": "хутор",
@@ -15239,7 +15239,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0480-chominka",
+    "key": "ani-ANI-0480-chaminka",
     "year": 1680,
     "kind": "inv",
     "label": {
@@ -15255,7 +15255,7 @@
    }
   ],
   "page": true,
-  "alt": "Хоминка Хомінка Chominka",
+  "alt": "Хоминка Хамінка Chaminka",
   "src": "ani"
  },
  {
@@ -15295,11 +15295,11 @@
   "src": "ani"
  },
  {
-  "id": "kuksino",
+  "id": "kuksina",
   "name": {
    "ru": "Куксино",
-   "be": "Куксіно",
-   "en": "Kuksino"
+   "be": "Куксіна",
+   "en": "Kuksina"
   },
   "kind": {
    "ru": "фольварк",
@@ -15311,7 +15311,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0496-kuksino",
+    "key": "ani-ANI-0496-kuksina",
     "year": 1769,
     "kind": "inv",
     "label": {
@@ -15327,7 +15327,7 @@
    }
   ],
   "page": true,
-  "alt": "Куксино Куксіно Kuksino",
+  "alt": "Куксино Куксіна Kuksina",
   "src": "ani"
  },
  {
@@ -15367,11 +15367,11 @@
   "src": "ani"
  },
  {
-  "id": "ozierniki",
+  "id": "azierniki",
   "name": {
    "ru": "Озерники",
-   "be": "Озернікі",
-   "en": "Ozierniki"
+   "be": "Азернікі",
+   "en": "Azierniki"
   },
   "kind": {
    "ru": "деревня",
@@ -15383,7 +15383,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0510-ozierniki",
+    "key": "ani-ANI-0510-azierniki",
     "year": 1756,
     "kind": "list",
     "label": {
@@ -15399,15 +15399,15 @@
    }
   ],
   "page": true,
-  "alt": "Озерники Озернікі Ozierniki",
+  "alt": "Озерники Азернікі Azierniki",
   "src": "ani"
  },
  {
-  "id": "kurkovicy",
+  "id": "kurkavicy",
   "name": {
    "ru": "Курковичи",
-   "be": "Курковічы",
-   "en": "Kurkovičy"
+   "be": "Куркавічы",
+   "en": "Kurkavičy"
   },
   "kind": {
    "ru": "деревня",
@@ -15419,7 +15419,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0513-kurkovicy",
+    "key": "ani-ANI-0513-kurkavicy",
     "year": 1786,
     "kind": "inv",
     "label": {
@@ -15435,15 +15435,15 @@
    }
   ],
   "page": true,
-  "alt": "Курковичи Курковічы Kurkovičy",
+  "alt": "Курковичи Куркавічы Kurkavičy",
   "src": "ani"
  },
  {
-  "id": "aksakouscina",
+  "id": "aksakauscyna",
   "name": {
    "ru": "Аксаковщина",
-   "be": "Аксакоўшчіна",
-   "en": "Aksakoŭščina"
+   "be": "Аксакаўшчына",
+   "en": "Aksakaŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -15455,7 +15455,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0517-aksakouscina",
+    "key": "ani-ANI-0517-aksakauscyna",
     "year": 1794,
     "kind": "inv",
     "label": {
@@ -15471,7 +15471,7 @@
    }
   ],
   "page": true,
-  "alt": "Аксаковщина Аксакоўшчіна Aksakoŭščina",
+  "alt": "Аксаковщина Аксакаўшчына Aksakaŭščyna",
   "src": "ani"
  },
  {
@@ -15547,11 +15547,11 @@
   "src": "ani"
  },
  {
-  "id": "hirevicy",
+  "id": "hiravicy",
   "name": {
    "ru": "Гиревичи",
-   "be": "Гірэвічы",
-   "en": "Hirevičy"
+   "be": "Гіравічы",
+   "en": "Hiravičy"
   },
   "kind": {
    "ru": "деревня",
@@ -15563,7 +15563,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0517-hirevicy",
+    "key": "ani-ANI-0517-hiravicy",
     "year": 1794,
     "kind": "inv",
     "label": {
@@ -15579,15 +15579,15 @@
    }
   ],
   "page": true,
-  "alt": "Гиревичи Гірэвічы Hirevičy",
+  "alt": "Гиревичи Гіравічы Hiravičy",
   "src": "ani"
  },
  {
-  "id": "rudzieuscina",
+  "id": "rudzieuscyna",
   "name": {
    "ru": "Рудевщина",
-   "be": "Рудзеўшчіна",
-   "en": "Rudzieŭščina"
+   "be": "Рудзеўшчына",
+   "en": "Rudzieŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -15599,7 +15599,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0517-rudzieuscina",
+    "key": "ani-ANI-0517-rudzieuscyna",
     "year": 1794,
     "kind": "inv",
     "label": {
@@ -15615,7 +15615,7 @@
    }
   ],
   "page": true,
-  "alt": "Рудевщина Рудзеўшчіна Rudzieŭščina",
+  "alt": "Рудевщина Рудзеўшчына Rudzieŭščyna",
   "src": "ani"
  },
  {
@@ -15655,11 +15655,11 @@
   "src": "ani"
  },
  {
-  "id": "orlouscina",
+  "id": "arlouscyna",
   "name": {
    "ru": "Орловщина",
-   "be": "Орлоўшчіна",
-   "en": "Orłoŭščina"
+   "be": "Арлоўшчына",
+   "en": "Arłoŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -15671,7 +15671,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0517-orlouscina",
+    "key": "ani-ANI-0517-arlouscyna",
     "year": 1794,
     "kind": "inv",
     "label": {
@@ -15687,7 +15687,7 @@
    }
   ],
   "page": true,
-  "alt": "Орловщина Орлоўшчіна Orłoŭščina",
+  "alt": "Орловщина Арлоўшчына Arłoŭščyna",
   "src": "ani"
  },
  {
@@ -15727,11 +15727,11 @@
   "src": "ani"
  },
  {
-  "id": "voloduta",
+  "id": "valaduta",
   "name": {
    "ru": "Володута",
-   "be": "Володута",
-   "en": "Vołoduta"
+   "be": "Валадута",
+   "en": "Vaładuta"
   },
   "kind": {
    "ru": "имение",
@@ -15743,7 +15743,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0522-voloduta",
+    "key": "ani-ANI-0522-valaduta",
     "year": 1789,
     "kind": "inv",
     "label": {
@@ -15759,15 +15759,15 @@
    }
   ],
   "page": true,
-  "alt": "Володута Vołoduta",
+  "alt": "Володута Валадута Vaładuta",
   "src": "ani"
  },
  {
-  "id": "rubiezevicy",
+  "id": "rubiazevicy",
   "name": {
    "ru": "Рубежевичи",
-   "be": "Рубежэвічы",
-   "en": "Rubieževičy"
+   "be": "Рубяжэвічы",
+   "en": "Rubiaževičy"
   },
   "kind": {
    "ru": "местечко",
@@ -15779,7 +15779,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0528-rubiezevicy",
+    "key": "ani-ANI-0528-rubiazevicy",
     "year": 1734,
     "kind": "inv",
     "label": {
@@ -15795,15 +15795,15 @@
    }
   ],
   "page": true,
-  "alt": "Рубежевичи Рубежэвічы Rubieževičy",
+  "alt": "Рубежевичи Рубяжэвічы Rubiaževičy",
   "src": "ani"
  },
  {
-  "id": "simkovicy",
+  "id": "simkavicy",
   "name": {
    "ru": "Симковичи",
-   "be": "Сімковічы",
-   "en": "Simkovičy"
+   "be": "Сімкавічы",
+   "en": "Simkavičy"
   },
   "kind": {
    "ru": "деревня",
@@ -15815,7 +15815,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0528-simkovicy",
+    "key": "ani-ANI-0528-simkavicy",
     "year": 1734,
     "kind": "inv",
     "label": {
@@ -15831,7 +15831,7 @@
    }
   ],
   "page": true,
-  "alt": "Симковичи Сімковічы Simkovičy",
+  "alt": "Симковичи Сімкавічы Simkavičy",
   "src": "ani"
  },
  {
@@ -15871,11 +15871,11 @@
   "src": "ani"
  },
  {
-  "id": "vojciechovicy",
+  "id": "vajciachovicy-minskij",
   "name": {
    "ru": "Войтеховичи",
-   "be": "Войцеховічы",
-   "en": "Vojciechovičy"
+   "be": "Вайцяховічы",
+   "en": "Vajciachovičy"
   },
   "kind": {
    "ru": "застенок",
@@ -15887,7 +15887,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0528-vojciechovicy",
+    "key": "ani-ANI-0528-vajciachovicy-minskij",
     "year": 1734,
     "kind": "inv",
     "label": {
@@ -15903,15 +15903,15 @@
    }
   ],
   "page": true,
-  "alt": "Войтеховичи Войцеховічы Vojciechovičy",
+  "alt": "Войтеховичи Вайцяховічы Vajciachovičy",
   "src": "ani"
  },
  {
-  "id": "polbiereh",
+  "id": "poubierah",
   "name": {
    "ru": "Полберег",
-   "be": "Полберэг",
-   "en": "Połbiereh"
+   "be": "Поўбераг",
+   "en": "Poŭbierah"
   },
   "kind": {
    "ru": "село",
@@ -15923,7 +15923,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0528-polbiereh",
+    "key": "ani-ANI-0528-poubierah",
     "year": 1734,
     "kind": "inv",
     "label": {
@@ -15939,7 +15939,7 @@
    }
   ],
   "page": true,
-  "alt": "Полберег Полберэг Połbiereh",
+  "alt": "Полберег Поўбераг Poŭbierah",
   "src": "ani"
  },
  {
@@ -16015,11 +16015,11 @@
   "src": "ani"
  },
  {
-  "id": "osoka",
+  "id": "asaka",
   "name": {
    "ru": "Осока",
-   "be": "Осока",
-   "en": "Osoka"
+   "be": "Асака",
+   "en": "Asaka"
   },
   "kind": {
    "ru": "деревня",
@@ -16031,7 +16031,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0532-osoka",
+    "key": "ani-ANI-0532-asaka",
     "year": 1732,
     "kind": "list",
     "label": {
@@ -16047,15 +16047,15 @@
    }
   ],
   "page": true,
-  "alt": "Осока Osoka",
+  "alt": "Осока Асака Asaka",
   "src": "ani"
  },
  {
-  "id": "cernaja",
+  "id": "cornaja",
   "name": {
    "ru": "Черная",
-   "be": "Чэрная",
-   "en": "Černaja"
+   "be": "Чорная",
+   "en": "Čornaja"
   },
   "kind": {
    "ru": "деревня",
@@ -16067,7 +16067,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0536-cernaja",
+    "key": "ani-ANI-0536-cornaja",
     "year": 1782,
     "kind": "inv",
     "label": {
@@ -16083,15 +16083,15 @@
    }
   ],
   "page": true,
-  "alt": "Черная Чэрная Černaja",
+  "alt": "Черная Чорная Čornaja",
   "src": "ani"
  },
  {
-  "id": "siemienouka",
+  "id": "siamionauka",
   "name": {
    "ru": "Семеновка",
-   "be": "Семеноўка",
-   "en": "Siemienoŭka"
+   "be": "Сямёнаўка",
+   "en": "Siamionaŭka"
   },
   "kind": {
    "ru": "деревня",
@@ -16103,7 +16103,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0547-siemienouka",
+    "key": "ani-ANI-0547-siamionauka",
     "year": 1777,
     "kind": "inv",
     "label": {
@@ -16119,7 +16119,7 @@
    }
   ],
   "page": true,
-  "alt": "Семеновка Семеноўка Siemienoŭka Свиное или Семеновка корчма",
+  "alt": "Семеновка Сямёнаўка Siamionaŭka Семёновка Свиное или Семеновка корчма",
   "src": "ani"
  },
  {
@@ -16159,11 +16159,11 @@
   "src": "ani"
  },
  {
-  "id": "svitajlouka",
+  "id": "svitajlauka",
   "name": {
    "ru": "Свитайловка",
-   "be": "Світайлоўка",
-   "en": "Svitajłoŭka"
+   "be": "Світайлаўка",
+   "en": "Svitajłaŭka"
   },
   "kind": {
    "ru": "имение",
@@ -16175,7 +16175,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0550-svitajlouka",
+    "key": "ani-ANI-0550-svitajlauka",
     "year": 1748,
     "kind": "inv",
     "label": {
@@ -16191,15 +16191,15 @@
    }
   ],
   "page": true,
-  "alt": "Свитайловка Світайлоўка Svitajłoŭka",
+  "alt": "Свитайловка Світайлаўка Svitajłaŭka",
   "src": "ani"
  },
  {
-  "id": "ostasy",
+  "id": "astasy",
   "name": {
    "ru": "Осташи",
-   "be": "Осташы",
-   "en": "Ostašy"
+   "be": "Асташы",
+   "en": "Astašy"
   },
   "kind": {
    "ru": "фольварк",
@@ -16211,7 +16211,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0554-ostasy",
+    "key": "ani-ANI-0554-astasy",
     "year": 1770,
     "kind": "inv",
     "label": {
@@ -16227,15 +16227,15 @@
    }
   ],
   "page": true,
-  "alt": "Осташи Осташы Ostašy",
+  "alt": "Осташи Асташы Astašy",
   "src": "ani"
  },
  {
-  "id": "hryhorovicy",
+  "id": "hryharavicy",
   "name": {
    "ru": "Григоровичи",
-   "be": "Грыгоровічы",
-   "en": "Hryhorovičy"
+   "be": "Грыгаравічы",
+   "en": "Hryharavičy"
   },
   "kind": {
    "ru": "фольварк",
@@ -16247,7 +16247,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0559-hryhorovicy",
+    "key": "ani-ANI-0559-hryharavicy",
     "year": 1762,
     "kind": "inv",
     "label": {
@@ -16262,7 +16262,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0613-hryhorovicy",
+    "key": "ani-ANI-0613-hryharavicy",
     "year": 1772,
     "kind": "inv",
     "label": {
@@ -16278,15 +16278,15 @@
    }
   ],
   "page": true,
-  "alt": "Григоровичи Грыгоровічы Hryhorovičy",
+  "alt": "Григоровичи Грыгаравічы Hryharavičy",
   "src": "ani"
  },
  {
-  "id": "ponizy",
+  "id": "panizy",
   "name": {
    "ru": "Понизы",
-   "be": "Понізы",
-   "en": "Ponizy"
+   "be": "Панізы",
+   "en": "Panizy"
   },
   "kind": {
    "ru": "деревня",
@@ -16298,7 +16298,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0567-ponizy",
+    "key": "ani-ANI-0567-panizy",
     "year": 1731,
     "kind": "inv",
     "label": {
@@ -16314,15 +16314,15 @@
    }
   ],
   "page": true,
-  "alt": "Понизы Понізы Ponizy",
+  "alt": "Понизы Панізы Panizy",
   "src": "ani"
  },
  {
-  "id": "podrezy",
+  "id": "padrezy",
   "name": {
    "ru": "Подрезы",
-   "be": "Подрэзы",
-   "en": "Podrezy"
+   "be": "Падрэзы",
+   "en": "Padrezy"
   },
   "kind": {
    "ru": "деревня",
@@ -16334,7 +16334,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0570-podrezy",
+    "key": "ani-ANI-0570-padrezy",
     "year": 1780,
     "kind": "inv",
     "label": {
@@ -16350,15 +16350,15 @@
    }
   ],
   "page": true,
-  "alt": "Подрезы Подрэзы Podrezy",
+  "alt": "Подрезы Падрэзы Padrezy",
   "src": "ani"
  },
  {
-  "id": "cepuki",
+  "id": "capuki",
   "name": {
    "ru": "Чепуки",
-   "be": "Чэпукі",
-   "en": "Čepuki"
+   "be": "Чапукі",
+   "en": "Čapuki"
   },
   "kind": {
    "ru": "застенок",
@@ -16370,7 +16370,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0570-cepuki",
+    "key": "ani-ANI-0570-capuki",
     "year": 1780,
     "kind": "inv",
     "label": {
@@ -16386,7 +16386,7 @@
    }
   ],
   "page": true,
-  "alt": "Чепуки Чэпукі Čepuki",
+  "alt": "Чепуки Чапукі Čapuki",
   "src": "ani"
  },
  {
@@ -16426,11 +16426,11 @@
   "src": "ani"
  },
  {
-  "id": "sekino",
+  "id": "sekina",
   "name": {
    "ru": "Шекино",
-   "be": "Шэкіно",
-   "en": "Šekino"
+   "be": "Шэкіна",
+   "en": "Šekina"
   },
   "kind": {
    "ru": "деревня",
@@ -16442,7 +16442,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0584-sekino",
+    "key": "ani-ANI-0584-sekina",
     "year": 1731,
     "kind": "inv",
     "label": {
@@ -16458,15 +16458,15 @@
    }
   ],
   "page": true,
-  "alt": "Шекино Шэкіно Šekino Шекино ¾ сл",
+  "alt": "Шекино Шэкіна Šekina Шекино ¾ сл",
   "src": "ani"
  },
  {
-  "id": "zaborouki",
+  "id": "zabarouki",
   "name": {
    "ru": "Заборовки",
-   "be": "Забороўкі",
-   "en": "Zaboroŭki"
+   "be": "Забароўкі",
+   "en": "Zabaroŭki"
   },
   "kind": {
    "ru": "деревня",
@@ -16478,7 +16478,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0584-zaborouki",
+    "key": "ani-ANI-0584-zabarouki",
     "year": 1731,
     "kind": "inv",
     "label": {
@@ -16494,7 +16494,7 @@
    }
   ],
   "page": true,
-  "alt": "Заборовки Забороўкі Zaboroŭki",
+  "alt": "Заборовки Забароўкі Zabaroŭki",
   "src": "ani"
  },
  {
@@ -16570,11 +16570,11 @@
   "src": "ani"
  },
  {
-  "id": "opiecki",
+  "id": "apiecki",
   "name": {
    "ru": "Опечки",
-   "be": "Опечкі",
-   "en": "Opiečki"
+   "be": "Апечкі",
+   "en": "Apiečki"
   },
   "kind": {
    "ru": "деревня",
@@ -16586,7 +16586,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0596-opiecki",
+    "key": "ani-ANI-0596-apiecki",
     "year": 1728,
     "kind": "inv",
     "label": {
@@ -16602,15 +16602,15 @@
    }
   ],
   "page": true,
-  "alt": "Опечки Опечкі Opiečki",
+  "alt": "Опечки Апечкі Apiečki",
   "src": "ani"
  },
  {
-  "id": "borovaja",
+  "id": "baravaja",
   "name": {
    "ru": "Боровая",
-   "be": "Боровая",
-   "en": "Borovaja"
+   "be": "Баравая",
+   "en": "Baravaja"
   },
   "kind": {
    "ru": "застенок",
@@ -16622,7 +16622,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0599-borovaja",
+    "key": "ani-ANI-0599-baravaja",
     "year": 1775,
     "kind": "inv",
     "label": {
@@ -16638,15 +16638,15 @@
    }
   ],
   "page": true,
-  "alt": "Боровая Borovaja",
+  "alt": "Боровая Баравая Baravaja",
   "src": "ani"
  },
  {
-  "id": "kosciuki",
+  "id": "kasciuki",
   "name": {
    "ru": "Костюки",
-   "be": "Косцюкі",
-   "en": "Kosciuki"
+   "be": "Касцюкі",
+   "en": "Kasciuki"
   },
   "kind": {
    "ru": "деревня",
@@ -16658,7 +16658,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0599-kosciuki",
+    "key": "ani-ANI-0599-kasciuki",
     "year": 1775,
     "kind": "inv",
     "label": {
@@ -16674,7 +16674,7 @@
    }
   ],
   "page": true,
-  "alt": "Костюки Косцюкі Kosciuki",
+  "alt": "Костюки Касцюкі Kasciuki",
   "src": "ani"
  },
  {
@@ -16786,11 +16786,11 @@
   "src": "ani"
  },
  {
-  "id": "zacyscje",
+  "id": "zacyscie",
   "name": {
    "ru": "Зачистье",
-   "be": "Зачысцье",
-   "en": "Začysćje"
+   "be": "Зачысце",
+   "en": "Začyscie"
   },
   "kind": {
    "ru": "селение",
@@ -16802,7 +16802,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0617-zacyscje",
+    "key": "ani-ANI-0617-zacyscie",
     "year": 1765,
     "kind": "list",
     "label": {
@@ -16818,15 +16818,15 @@
    }
   ],
   "page": true,
-  "alt": "Зачистье Зачысцье Začysćje",
+  "alt": "Зачистье Зачысце Začyscie",
   "src": "ani"
  },
  {
-  "id": "ihryscie",
+  "id": "ihrysca",
   "name": {
    "ru": "Игрище",
-   "be": "Ігрышче",
-   "en": "Ihryščie"
+   "be": "Ігрышча",
+   "en": "Ihryšča"
   },
   "kind": {
    "ru": "деревня",
@@ -16838,7 +16838,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0617-ihryscie",
+    "key": "ani-ANI-0617-ihrysca",
     "year": 1765,
     "kind": "list",
     "label": {
@@ -16854,15 +16854,15 @@
    }
   ],
   "page": true,
-  "alt": "Игрище Ігрышче Ihryščie",
+  "alt": "Игрище Ігрышча Ihryšča",
   "src": "ani"
  },
  {
-  "id": "pustosielje",
+  "id": "pustasielle",
   "name": {
    "ru": "Пустоселье",
-   "be": "Пустоселье",
-   "en": "Pustosielje"
+   "be": "Пустаселле",
+   "en": "Pustasiełle"
   },
   "kind": {
    "ru": "деревня",
@@ -16874,7 +16874,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0620-pustosielje",
+    "key": "ani-ANI-0620-pustasielle",
     "year": 1783,
     "kind": "inv",
     "label": {
@@ -16890,7 +16890,7 @@
    }
   ],
   "page": true,
-  "alt": "Пустоселье Pustosielje",
+  "alt": "Пустоселье Пустаселле Pustasiełle",
   "src": "ani"
  },
  {
@@ -17017,11 +17017,11 @@
   "src": "ani"
  },
  {
-  "id": "suchoruki",
+  "id": "sucharuki",
   "name": {
    "ru": "Сухоруки",
-   "be": "Сухорукі",
-   "en": "Suchoruki"
+   "be": "Сухарукі",
+   "en": "Sucharuki"
   },
   "kind": {
    "ru": "сельцо",
@@ -17033,7 +17033,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0627-suchoruki",
+    "key": "ani-ANI-0627-sucharuki",
     "year": 1758,
     "kind": "inv",
     "label": {
@@ -17049,7 +17049,7 @@
    }
   ],
   "page": true,
-  "alt": "Сухоруки Сухорукі Suchoruki",
+  "alt": "Сухоруки Сухарукі Sucharuki",
   "src": "ani"
  },
  {
@@ -17089,11 +17089,11 @@
   "src": "ani"
  },
  {
-  "id": "olsanica",
+  "id": "volsanica",
   "name": {
    "ru": "Ольшаница",
-   "be": "Ольшаніца",
-   "en": "Olšanica"
+   "be": "Вольшаніца",
+   "en": "Volšanica"
   },
   "kind": {
    "ru": "деревня",
@@ -17105,7 +17105,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0630-olsanica",
+    "key": "ani-ANI-0630-volsanica",
     "year": 1773,
     "kind": "inv",
     "label": {
@@ -17121,15 +17121,15 @@
    }
   ],
   "page": true,
-  "alt": "Ольшаница Ольшаніца Olšanica",
+  "alt": "Ольшаница Вольшаніца Volšanica",
   "src": "ani"
  },
  {
-  "id": "bohorodzickoje",
+  "id": "baharodzickaje",
   "name": {
    "ru": "Богородицкое",
-   "be": "Богородзіцкое",
-   "en": "Bohorodzickoje"
+   "be": "Багародзіцкае",
+   "en": "Baharodzickaje"
   },
   "kind": {
    "ru": "деревня",
@@ -17141,7 +17141,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0630-bohorodzickoje",
+    "key": "ani-ANI-0630-baharodzickaje",
     "year": 1773,
     "kind": "inv",
     "label": {
@@ -17157,15 +17157,15 @@
    }
   ],
   "page": true,
-  "alt": "Богородицкое Богородзіцкое Bohorodzickoje",
+  "alt": "Богородицкое Багародзіцкае Baharodzickaje",
   "src": "ani"
  },
  {
-  "id": "bieloboki",
+  "id": "bielaboki",
   "name": {
    "ru": "Белобоки",
-   "be": "Белобокі",
-   "en": "Biełoboki"
+   "be": "Белабокі",
+   "en": "Biełaboki"
   },
   "kind": {
    "ru": "деревня",
@@ -17177,7 +17177,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0634-bieloboki",
+    "key": "ani-ANI-0634-bielaboki",
     "year": 1697,
     "kind": "inv",
     "label": {
@@ -17193,15 +17193,15 @@
    }
   ],
   "page": true,
-  "alt": "Белобоки Белобокі Biełoboki",
+  "alt": "Белобоки Белабокі Biełaboki",
   "src": "ani"
  },
  {
-  "id": "dobrejka",
+  "id": "dabrejka",
   "name": {
    "ru": "Добрейка",
-   "be": "Добрэйка",
-   "en": "Dobrejka"
+   "be": "Дабрэйка",
+   "en": "Dabrejka"
   },
   "kind": {
    "ru": "деревня",
@@ -17213,7 +17213,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0638-dobrejka",
+    "key": "ani-ANI-0638-dabrejka",
     "year": 1783,
     "kind": "list",
     "label": {
@@ -17229,15 +17229,15 @@
    }
   ],
   "page": true,
-  "alt": "Добрейка Добрэйка Dobrejka",
+  "alt": "Добрейка Дабрэйка Dabrejka",
   "src": "ani"
  },
  {
-  "id": "lazarouscina",
+  "id": "lazarauscyna",
   "name": {
    "ru": "Лазаровщина",
-   "be": "Лазароўшчіна",
-   "en": "Łazaroŭščina"
+   "be": "Лазараўшчына",
+   "en": "Łazaraŭščyna"
   },
   "kind": {
    "ru": "застенок",
@@ -17249,7 +17249,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0639-lazarouscina",
+    "key": "ani-ANI-0639-lazarauscyna",
     "year": 1788,
     "kind": "inv",
     "label": {
@@ -17265,15 +17265,15 @@
    }
   ],
   "page": true,
-  "alt": "Лазаровщина Лазароўшчіна Łazaroŭščina",
+  "alt": "Лазаровщина Лазараўшчына Łazaraŭščyna",
   "src": "ani"
  },
  {
-  "id": "kurceucy",
+  "id": "kurcoucy",
   "name": {
    "ru": "Курчевцы",
-   "be": "Курчэўцы",
-   "en": "Kurčeŭcy"
+   "be": "Курчоўцы",
+   "en": "Kurčoŭcy"
   },
   "kind": {
    "ru": "деревня",
@@ -17285,7 +17285,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0640-kurceucy",
+    "key": "ani-ANI-0640-kurcoucy",
     "year": 1770,
     "kind": "inv",
     "label": {
@@ -17301,11 +17301,11 @@
    }
   ],
   "page": true,
-  "alt": "Курчевцы Курчэўцы Kurčeŭcy",
+  "alt": "Курчевцы Курчоўцы Kurčoŭcy Курчёвцы",
   "src": "ani"
  },
  {
-  "id": "kurcoucy",
+  "id": "kurcoucy-lidskij",
   "name": {
    "ru": "Курчовцы",
    "be": "Курчоўцы",
@@ -17321,7 +17321,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0641-kurcoucy",
+    "key": "ani-ANI-0641-kurcoucy-lidskij",
     "year": 1673,
     "kind": "inv",
     "label": {
@@ -17341,11 +17341,11 @@
   "src": "ani"
  },
  {
-  "id": "volca",
+  "id": "vauca",
   "name": {
    "ru": "Волча",
-   "be": "Волча",
-   "en": "Vołča"
+   "be": "Ваўча",
+   "en": "Vaŭča"
   },
   "kind": {
    "ru": "деревня",
@@ -17357,7 +17357,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0648-volca",
+    "key": "ani-ANI-0648-vauca",
     "year": 1771,
     "kind": "inv",
     "label": {
@@ -17373,15 +17373,15 @@
    }
   ],
   "page": true,
-  "alt": "Волча Vołča",
+  "alt": "Волча Ваўча Vaŭča",
   "src": "ani"
  },
  {
-  "id": "butouscina",
+  "id": "butouscyna",
   "name": {
    "ru": "Бутовщина",
-   "be": "Бутоўшчіна",
-   "en": "Butoŭščina"
+   "be": "Бутоўшчына",
+   "en": "Butoŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -17393,7 +17393,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0648-butouscina",
+    "key": "ani-ANI-0648-butouscyna",
     "year": 1771,
     "kind": "inv",
     "label": {
@@ -17409,7 +17409,7 @@
    }
   ],
   "page": true,
-  "alt": "Бутовщина Бутоўшчіна Butoŭščina",
+  "alt": "Бутовщина Бутоўшчына Butoŭščyna",
   "src": "ani"
  },
  {
@@ -17551,11 +17551,11 @@
   "src": "ani"
  },
  {
-  "id": "ponizje",
+  "id": "panizzie",
   "name": {
    "ru": "Понизье",
-   "be": "Понізье",
-   "en": "Poniźje"
+   "be": "Паніззе",
+   "en": "Panizzie"
   },
   "kind": {
    "ru": "деревня",
@@ -17567,7 +17567,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0656-ponizje",
+    "key": "ani-ANI-0656-panizzie",
     "year": 1780,
     "kind": "inv",
     "label": {
@@ -17583,7 +17583,7 @@
    }
   ],
   "page": true,
-  "alt": "Понизье Понізье Poniźje",
+  "alt": "Понизье Паніззе Panizzie",
   "src": "ani"
  },
  {
@@ -17623,11 +17623,11 @@
   "src": "ani"
  },
  {
-  "id": "dukouka",
+  "id": "dukauka",
   "name": {
    "ru": "Дуковка",
-   "be": "Дукоўка",
-   "en": "Dukoŭka"
+   "be": "Дукаўка",
+   "en": "Dukaŭka"
   },
   "kind": {
    "ru": "деревня",
@@ -17639,7 +17639,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0657-dukouka",
+    "key": "ani-ANI-0657-dukauka",
     "year": 1765,
     "kind": "inv",
     "label": {
@@ -17655,7 +17655,7 @@
    }
   ],
   "page": true,
-  "alt": "Дуковка Дукоўка Dukoŭka",
+  "alt": "Дуковка Дукаўка Dukaŭka",
   "src": "ani"
  },
  {
@@ -17695,11 +17695,11 @@
   "src": "ani"
  },
  {
-  "id": "rohanovicy",
+  "id": "rahanavicy",
   "name": {
    "ru": "Рогановичи",
-   "be": "Рогановічы",
-   "en": "Rohanovičy"
+   "be": "Раганавічы",
+   "en": "Rahanavičy"
   },
   "kind": {
    "ru": "фольварк",
@@ -17711,7 +17711,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0663-rohanovicy",
+    "key": "ani-ANI-0663-rahanavicy",
     "year": 1632,
     "kind": "inv",
     "label": {
@@ -17726,7 +17726,7 @@
     "f": null
    },
    {
-    "key": "ani-ANI-0662-rohanovicy",
+    "key": "ani-ANI-0662-rahanavicy",
     "year": 1633,
     "kind": "inv",
     "label": {
@@ -17742,7 +17742,7 @@
    }
   ],
   "page": true,
-  "alt": "Рогановичи Рогановічы Rohanovičy",
+  "alt": "Рогановичи Раганавічы Rahanavičy",
   "src": "ani"
  },
  {
@@ -17977,11 +17977,11 @@
   "src": "ani"
  },
  {
-  "id": "zadoscienje",
+  "id": "zadascennie",
   "name": {
    "ru": "Задощенье",
-   "be": "Задошченье",
-   "en": "Zadoščieńje"
+   "be": "Задашчэнне",
+   "en": "Zadaščennie"
   },
   "kind": {
    "ru": "деревня",
@@ -17993,7 +17993,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0676-zadoscienje",
+    "key": "ani-ANI-0676-zadascennie",
     "year": 1755,
     "kind": "inv",
     "label": {
@@ -18009,15 +18009,15 @@
    }
   ],
   "page": true,
-  "alt": "Задощенье Задошченье Zadoščieńje",
+  "alt": "Задощенье Задашчэнне Zadaščennie",
   "src": "ani"
  },
  {
-  "id": "zaulok",
+  "id": "zavulak",
   "name": {
    "ru": "Заулок",
-   "be": "Заулок",
-   "en": "Zaułok"
+   "be": "Завулак",
+   "en": "Zavułak"
   },
   "kind": {
    "ru": "деревня",
@@ -18029,7 +18029,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0685-zaulok",
+    "key": "ani-ANI-0685-zavulak",
     "year": 1761,
     "kind": "inv",
     "label": {
@@ -18045,15 +18045,15 @@
    }
   ],
   "page": true,
-  "alt": "Заулок Zaułok",
+  "alt": "Заулок Завулак Zavułak",
   "src": "ani"
  },
  {
-  "id": "ejnarovicy",
+  "id": "ajnaravicy",
   "name": {
    "ru": "Эйнаровичи",
-   "be": "Эйнаровічы",
-   "en": "Ejnarovičy"
+   "be": "Айнаравічы",
+   "en": "Ajnaravičy"
   },
   "kind": {
    "ru": "деревня",
@@ -18065,7 +18065,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0689-ejnarovicy",
+    "key": "ani-ANI-0689-ajnaravicy",
     "year": 1774,
     "kind": "inv",
     "label": {
@@ -18081,15 +18081,15 @@
    }
   ],
   "page": true,
-  "alt": "Эйнаровичи Эйнаровічы Ejnarovičy",
+  "alt": "Эйнаровичи Айнаравічы Ajnaravičy Айнаровичи",
   "src": "ani"
  },
  {
-  "id": "zvierynicy",
+  "id": "zviarynicy",
   "name": {
    "ru": "Звериничи",
-   "be": "Зверынічы",
-   "en": "Zvieryničy"
+   "be": "Звярынічы",
+   "en": "Zviaryničy"
   },
   "kind": {
    "ru": "деревня",
@@ -18101,7 +18101,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0689-zvierynicy",
+    "key": "ani-ANI-0689-zviarynicy",
     "year": 1774,
     "kind": "inv",
     "label": {
@@ -18117,15 +18117,15 @@
    }
   ],
   "page": true,
-  "alt": "Звериничи Зверынічы Zvieryničy",
+  "alt": "Звериничи Звярынічы Zviaryničy",
   "src": "ani"
  },
  {
-  "id": "barcieli",
+  "id": "barteli-lidskij",
   "name": {
    "ru": "Бартели",
-   "be": "Барцелі",
-   "en": "Barcieli"
+   "be": "Бартэлі",
+   "en": "Barteli"
   },
   "kind": {
    "ru": "деревня",
@@ -18137,7 +18137,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0691-barcieli",
+    "key": "ani-ANI-0691-barteli-lidskij",
     "year": 1755,
     "kind": "inv",
     "label": {
@@ -18153,7 +18153,7 @@
    }
   ],
   "page": true,
-  "alt": "Бартели Барцелі Barcieli",
+  "alt": "Бартели Бартэлі Barteli",
   "src": "ani"
  },
  {
@@ -18229,11 +18229,11 @@
   "src": "ani"
  },
  {
-  "id": "juchnouscina",
+  "id": "juchnouscyna",
   "name": {
    "ru": "Юхновщина",
-   "be": "Юхноўшчіна",
-   "en": "Juchnoŭščina"
+   "be": "Юхноўшчына",
+   "en": "Juchnoŭščyna"
   },
   "kind": {
    "ru": "фольварк",
@@ -18245,7 +18245,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0696-juchnouscina",
+    "key": "ani-ANI-0696-juchnouscyna",
     "year": 1765,
     "kind": "inv",
     "label": {
@@ -18261,7 +18261,7 @@
    }
   ],
   "page": true,
-  "alt": "Юхновщина Юхноўшчіна Juchnoŭščina",
+  "alt": "Юхновщина Юхноўшчына Juchnoŭščyna",
   "src": "ani"
  },
  {
@@ -18301,11 +18301,11 @@
   "src": "ani"
  },
  {
-  "id": "mozujki",
+  "id": "mazujki",
   "name": {
    "ru": "Можуйки",
-   "be": "Можуйкі",
-   "en": "Možujki"
+   "be": "Мажуйкі",
+   "en": "Mažujki"
   },
   "kind": {
    "ru": "деревня",
@@ -18317,7 +18317,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0700-mozujki",
+    "key": "ani-ANI-0700-mazujki",
     "year": 1745,
     "kind": "inv",
     "label": {
@@ -18333,7 +18333,7 @@
    }
   ],
   "page": true,
-  "alt": "Можуйки Можуйкі Možujki",
+  "alt": "Можуйки Мажуйкі Mažujki",
   "src": "ani"
  },
  {
@@ -18388,11 +18388,11 @@
   "src": "ani"
  },
  {
-  "id": "kolmackouscina",
+  "id": "kalmackauscyna",
   "name": {
    "ru": "Колмацковщина",
-   "be": "Колмацкоўшчіна",
-   "en": "Kołmackoŭščina"
+   "be": "Калмацкаўшчына",
+   "en": "Kałmackaŭščyna"
   },
   "kind": {
    "ru": "деревня",
@@ -18404,7 +18404,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0707-kolmackouscina",
+    "key": "ani-ANI-0707-kalmackauscyna",
     "year": 1816,
     "kind": "inv",
     "label": {
@@ -18420,7 +18420,7 @@
    }
   ],
   "page": true,
-  "alt": "Колмацковщина Колмацкоўшчіна Kołmackoŭščina",
+  "alt": "Колмацковщина Калмацкаўшчына Kałmackaŭščyna",
   "src": "ani"
  },
  {
@@ -18475,11 +18475,11 @@
   "src": "ani"
  },
  {
-  "id": "koncevicy",
+  "id": "koncavicy",
   "name": {
    "ru": "Концевичи",
-   "be": "Концэвічы",
-   "en": "Koncevičy"
+   "be": "Концавічы",
+   "en": "Koncavičy"
   },
   "kind": {
    "ru": "деревня",
@@ -18491,7 +18491,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "ani-ANI-0708-koncevicy",
+    "key": "ani-ANI-0708-koncavicy",
     "year": 1769,
     "kind": "inv",
     "label": {
@@ -18507,7 +18507,7 @@
    }
   ],
   "page": true,
-  "alt": "Концевичи Концэвічы Koncevičy",
+  "alt": "Концевичи Концавічы Koncavičy",
   "src": "ani"
  }
 ]

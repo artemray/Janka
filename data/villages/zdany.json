@@ -46,8 +46,8 @@
    },
    "households": 12,
    "siblings": [
-    "leoncevicy",
-    "osoka",
+    "asaka",
+    "lavoncavicy",
     "zdany"
    ],
    "csv": {
@@ -102,7 +102,7 @@
    },
    "households": 9,
    "siblings": [
-    "leoncevicy",
+    "lavoncavicy",
     "zdany"
    ],
    "csv": {
@@ -157,7 +157,7 @@
    },
    "households": 10,
    "siblings": [
-    "leoncevicy",
+    "lavoncavicy",
     "losyca",
     "zdany"
    ],
@@ -213,7 +213,7 @@
    },
    "households": 10,
    "siblings": [
-    "leoncevicy",
+    "lavoncavicy",
     "losyca",
     "zdany"
    ],
@@ -237,9 +237,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Минский уезд, Минская губерния",
-  "be": "Минский павет, Минская губерня",
-  "en": "Минский uezd, Минская governorate"
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minski district, Minsk governorate"
  }
 }

@@ -47,7 +47,7 @@
    "households": 7,
    "siblings": [
     "jerastouka",
-    "juchnouscina",
+    "juchnouscyna",
     "kryviec"
    ],
    "csv": {
@@ -70,9 +70,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "fix",
  "region": {
   "ru": "Невельский уезд, Витебская губерния",
-  "be": "Невельский павет, Витебская губерня",
-  "en": "Невельский uezd, Витебская governorate"
+  "be": "Невельскі павет, Віцебская губерня",
+  "en": "Nievielski district, Viciebsk governorate"
  }
 }

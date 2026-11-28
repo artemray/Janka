@@ -48,7 +48,7 @@
    "siblings": [
     "krajevicy",
     "lahotki",
-    "sapotnica"
+    "sapatnica"
    ],
    "csv": {
     "zhiteli": "data/docs/ani/ANI-0001.csv"
@@ -70,9 +70,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Новогрудский уезд, Минская губерния",
-  "be": "Новогрудский павет, Минская губерня",
-  "en": "Новогрудский uezd, Минская governorate"
+  "be": "Новогрудскі павет, Мінская губерня",
+  "en": "Novohrudski district, Minsk governorate"
  }
 }

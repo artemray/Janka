@@ -69,9 +69,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Речицкий уезд, Минская губерния",
-  "be": "Речицкий павет, Минская губерня",
-  "en": "Речицкий uezd, Минская governorate"
+  "be": "Рэчыцкі павет, Мінская губерня",
+  "en": "Rečycki district, Minsk governorate"
  }
 }

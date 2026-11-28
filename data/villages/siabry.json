@@ -47,7 +47,7 @@
    "households": 6,
    "siblings": [
     "lucik",
-    "rohanovicy",
+    "rahanavicy",
     "siabry"
    ],
    "csv": {
@@ -70,9 +70,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "auto",
  "region": {
   "ru": "Сенненский уезд, Могилёвская губерния",
-  "be": "Сенненский павет, Могилёвская губерня",
-  "en": "Сенненский uezd, Могилёвская governorate"
+  "be": "Сенненскі павет, Могілёўская губерня",
+  "en": "Siennienski district, Mahiloŭ governorate"
  }
 }

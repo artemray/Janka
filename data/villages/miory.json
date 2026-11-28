@@ -2,7 +2,7 @@
  "id": "miory",
  "name": {
   "ru": "Миоры",
-  "be": "Міоры",
+  "be": "Мёры",
   "en": "Miory"
  },
  "kind": {
@@ -11,7 +11,7 @@
   "en": "village"
  },
  "parish": null,
- "alt": "Миоры Міоры Miory Миоры (Рыловщина)",
+ "alt": "Миоры Мёры Miory Миоры (Рыловщина)",
  "docs": [
   {
    "key": "ani-ANI-0387-miory",
@@ -68,9 +68,11 @@
    }
   }
  ],
+ "nameNow": null,
+ "beSrc": "osm",
  "region": {
   "ru": "Дисненский уезд, Виленская губерния",
-  "be": "Дисненский павет, Виленская губерня",
-  "en": "Дисненский uezd, Виленская governorate"
+  "be": "Дзісненскі павет, Віленская губерня",
+  "en": "Dzisnienski district, Vilnia governorate"
  }
 }
