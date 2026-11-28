@@ -35,11 +35,13 @@ const S = {
   buy: L3('Купить', 'Купіць', 'Buy'),
   short: (n) => L3(`не хватает: ${n}`, `не хапае: ${n}`, `${n} short`),
   itemHint: (p) => L3(`Отдельный храм или место можно открыть навсегда за ${money(p.item, 1)} — на его странице.`, `Асобны храм або месца можна адкрыць назаўсёды за ${money(p.item, 1)} — на яго старонцы.`, `A single church or place can be unlocked for good for ${money(p.item, 1)} — on its page.`),
-  role: (r) => L3(`Роль: ${r === 'составитель' ? 'составитель' : 'доверенный волонтёр'} — правки вносятся в таблицу сразу.`, `Роля: ${r === 'составитель' ? 'складальнік' : 'давераны валанцёр'} — праўкі ўносяцца ў табліцу адразу.`, `Role: ${r === 'составитель' ? 'compiler' : 'trusted volunteer'} — corrections go into the table at once.`),
   editsT: L3('Правки', 'Праўкі', 'Corrections'),
   earnText: (p) => L3(`Монеты: ${money(p.edit, 1)} — за каждую внесённую правку (кнопка ✎ в строке записи). За присланные материалы (сканы, индексы), работу над индексом или денежную поддержку монеты начисляет составитель. Отдельный храм или место можно открыть навсегда за ${money(p.item, 1)} — на его странице.`,
     `Манеты: ${money(p.edit, 1)} — за кожную ўнесеную праўку (кнопка ✎ у радку запісу). За дасланыя матэрыялы (сканы, індэксы), працу над індэксам або грашовую падтрымку манеты налічвае складальнік. Асобны храм або месца можна адкрыць назаўсёды за ${money(p.item, 1)} — на яго старонцы.`,
     `Coins: ${money(p.edit, 1)} for every accepted correction (the ✎ button in a record row). For materials sent in (scans, indexes), work on the index or financial support, coins are credited by the compiler. A single church or place can be unlocked for good for ${money(p.item, 1)} — on its page.`),
+  rankT: L3('Сословие', 'Саслоўе', 'Estate'),
+  rankNote: (m) => (m.role ? L3('правки вносятся в таблицу сразу', 'праўкі ўносяцца ў табліцу адразу', 'corrections go into the table at once')
+    : L3('правки идут на проверку', 'праўкі ідуць на праверку', 'corrections are reviewed')),
   hist: L3('История', 'Гісторыя', 'History'),
   bought: L3('куплено', 'набыта', 'bought'), month: L3('месяц ко всем записям', 'месяц да ўсіх запісаў', 'a month of all records'),
   load: L3('Загрузка…', 'Загрузка…', 'Loading…'),
@@ -90,7 +92,7 @@ function headCoins(m) {
     try {
       const [m] = await Promise.all([getMe(u.uid, !!box), box ? loadNames() : null]);
       headCoins(m); if (box) { draw(box, m); if (location.hash === '#wallet') box.scrollIntoView({ block: 'start' }); }
-    } catch (e) { if (box) box.querySelector('.mem-none').textContent = S.err; }
+    } catch (e) { console.error('wallet', e); if (box) box.querySelector('.mem-none').textContent = S.err; }
   });
 })();
 
@@ -112,8 +114,8 @@ function draw(box, m) {
   try { sessionStorage.setItem('janka-me-' + ctx.auth.currentUser.uid, JSON.stringify({ t: Date.now(), m })); } catch (e) {}
   box.innerHTML = `<section class="acct-card mem-acc wal" id="wallet">
     <h2><img class="wal-bag" src="img/coins/kashalok.webp" alt="">${esc(S.title)}</h2>
-    ${m.role ? `<p class="wal-role">${esc(S.role(m.role))}</p>` : ''}
     <dl class="acct-dl">
+      ${m.rank ? `<dt>${esc(S.rankT)}</dt><dd><span class="wal-rank">${esc(rankName(m.rank))}</span>${S.rankNote(m) ? ` <span class="mem-none">· ${esc(S.rankNote(m))}</span>` : ''}</dd>` : ''}
       <dt>${esc(S.bal)}</dt><dd>${money(m.balance)}</dd>
       <dt>${esc(S.access)}</dt><dd>${esc(m.all ? S.allTill(fmtD(m.all)) : S.allNo)}${m.items.length ? `<br>${esc(S.items)} ${m.items.map(itemLink).join(', ')}` : ''}</dd>
       <dt>${esc(S.editsT)}</dt><dd class="nowrap">${esc(S.edits(m.edits))}</dd>

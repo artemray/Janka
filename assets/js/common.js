@@ -255,3 +255,11 @@ function fixBtn(row, sheet, sheetId) {
   return `<button type="button" class="fix" data-fix="${i}" title="${esc(tt)}" aria-label="${esc(tt)}">✎</button>`;
 }
 function withFix(html, row, sheet, sheetId) { return html.replace(/<\/td><\/tr>$/, fixBtn(row, sheet, sheetId) + '</td></tr>'); }
+
+/* сословия аккаунтов (решение автора 28.11): князь — составитель; шляхтич — правит сразу; крестьянин — все остальные (правки на проверку) */
+const RANKS = {
+  'князь': { ru: 'князь', be: 'князь', en: 'prince' },
+  'шляхтич': { ru: 'шляхтич', be: 'шляхціч', en: 'nobleman (szlachcic)' },
+  'крестьянин': { ru: 'крестьянин', be: 'селянін', en: 'peasant' },
+};
+const rankName = (r) => (RANKS[r] ? RANKS[r][LANG] || RANKS[r].ru : r);

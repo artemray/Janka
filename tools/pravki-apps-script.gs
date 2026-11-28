@@ -3,9 +3,10 @@
    Deploy → Manage deployments → ✎ (Edit) → Version: New version → Deploy (адрес …/exec не меняется).
    Основные таблицы приходов скрипт не трогает. Всё — только для вошедших на сайт с подтверждённой почтой.
 
-   Роли (лист «Люди», колонка «Роль»): «составитель» и «доверенный» — их правки скрипт вносит в таблицу записи сразу
+   Сословия (лист «Люди», колонка F): «князь» (составитель) и «шляхтич» назначаются вручную — их правки скрипт вносит в таблицу записи сразу
    (лист, строка по ID, колонка по названию; только если в ячейке всё ещё «Было»), статус «внесено». Если внести
    нельзя (нет такого ID/колонки, значение уже другое) — правка остаётся «новой» с пояснением, как у всех.
+   Остальные — «крестьянин», их правки идут на разбор.
    Листы: «Правки» (приём правок), «Операции» (ручные начисления/списания в грошах: деньги, материалы, работа),
    «Доступ» (покупки: «всё» до даты или «p:<храм>» / «v:<место>» навсегда), «Цены», «Люди» (кто заходил).
    Деньги сайта: 1 злотый = 30 грошей, 1 таллер = 8 злотых = 240 грошей.
@@ -59,15 +60,17 @@ function addEdit(d, u) {
   return { ok: true, applied, queued: list.length - applied };
 }
 
-/* роль из листа «Люди» (колонка F) */
-function role(uid) {
+/* сословие: князь / шляхтич — из листа «Люди» (колонка F; старые «составитель» / «доверенный» тоже понимаются); иначе крестьянин */
+function rank(uid) {
   const c = CacheService.getScriptCache(), hit = c.get('r_' + uid); if (hit !== null) return hit;
   const r = rows('Люди').find((x) => String(x[0]) === uid);
   const v = r ? String(r[5] || '').trim() : '';
-  const out_ = v === 'составитель' || v === 'доверенный' ? v : '';
+  let out_ = v === 'князь' || v === 'составитель' ? 'князь' : v === 'шляхтич' || v === 'доверенный' ? 'шляхтич' : '';
+  if (!out_) out_ = 'крестьянин';
   c.put('r_' + uid, out_, 300);
   return out_;
 }
+const role = (uid) => { const r = rank(uid); return r === 'князь' || r === 'шляхтич' ? r : ''; };   // правит сразу
 
 /* внести одну правку в таблицу записи: лист → строка с этим ID → колонка «Поле»; только если там всё ещё «Было» */
 function applyEdit(url, sheetName, recId, col, oldV, newV) {
@@ -116,7 +119,7 @@ function me(u) {
     .concat(w.acc.map((a) => ({ date: a.date, coins: -a.coins, why: a.what === 'всё' ? 'buy:month' : 'buy:' + a.what })))
     .sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 30)
     .map((h) => ({ date: Utilities.formatDate(new Date(h.date), 'GMT', 'yyyy-MM-dd'), coins: h.coins, why: h.why }));
-  return { ok: true, role: role(u.localId), balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
+  return { ok: true, role: role(u.localId), rank: rank(u.localId), balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
 }
 
 function buy(d, u) {
