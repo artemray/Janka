@@ -59,19 +59,24 @@ const ERR = {
 const errText = (e) => ERR[e && e.code] || L3('Не получилось. Попробуйте ещё раз.', 'Не атрымалася. Паспрабуйце яшчэ раз.', 'Something went wrong. Please try again.');
 
 let A, auth;
+/* для других модулей (воспоминания): window.JankaReady → { app, auth, A, login() } или null, если вход не настроен */
+let ready; window.JankaReady = new Promise((r) => { ready = r; });
+window.JankaLogin = () => openLogin();
 const page = document.getElementById('acct-page');
 
 if (window.JANKA_FB) init();
-else if (page) page.innerHTML = `<p class="desc">${esc(L3('Вход на сайт ещё настраивается.', 'Уваход на сайт яшчэ наладжваецца.', 'Sign-in is not set up yet.'))}</p>`;
+else { ready(null); if (page) page.innerHTML = `<p class="desc">${esc(L3('Вход на сайт ещё настраивается.', 'Уваход на сайт яшчэ наладжваецца.', 'Sign-in is not set up yet.'))}</p>`; }
 
 async function init() {
   const base = `https://www.gstatic.com/firebasejs/${FB_VER}/`;
   try {
     const { initializeApp } = await import(base + 'firebase-app.js');
     A = await import(base + 'firebase-auth.js');
-    auth = A.getAuth(initializeApp(window.JANKA_FB));
+    const app = initializeApp(window.JANKA_FB);
+    auth = A.getAuth(app);
     auth.languageCode = LANG === 'en' ? 'en' : LANG;
-  } catch (e) { return; }
+    ready({ app, auth, A, base });
+  } catch (e) { ready(null); return; }
   A.getRedirectResult(auth).catch(() => {});
   A.onAuthStateChanged(auth, (u) => {
     drawHead(u);

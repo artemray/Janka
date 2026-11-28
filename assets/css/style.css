@@ -359,3 +359,46 @@ th { font-size: 11px; }
 .acct-confirm p { flex-basis: 100%; margin: 0; font-size: 14px; }
 .acct-soon { margin: 18px 0 6px; font-size: 14px; color: var(--ink2); }
 .acct-priv { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+
+/* ---------- воспоминания ---------- */
+.mem { margin: 34px 0 10px; }
+.mem-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.mem-head h2, .mem-acc h2 { margin: 0; font: 400 24px var(--serif); }
+.mem-head .btn-line { margin: 0; padding: 0 20px; background: var(--paper); font: inherit; font-size: 15px; cursor: pointer; }
+.mem-lead { margin: 6px 0 16px; max-width: 760px; font-size: 14px; color: var(--muted); }
+.mem-list { display: grid; align-items: start; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+.mem-card { background: var(--paper); border-radius: 12px; padding: 18px 20px 14px; box-shadow: 0 1px 4px rgba(43,39,35,.08); }
+.mem-card h3 { margin: 0 0 8px; font: 700 18px/1.3 var(--serif); }
+.mem-text { font: 15px/1.55 var(--serif); color: var(--ink2); max-height: 9.3em; overflow: hidden; position: relative; }
+.mem-card:not(.open) .mem-text::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2.4em; background: linear-gradient(rgba(255,253,248,0), var(--paper)); }
+.mem-card.open .mem-text { max-height: none; }
+.mem-text p { margin: 0 0 .6em; }
+.mem-more { padding: 0; min-height: 28px; font-size: 13.5px; }
+.mem-by { margin: 8px 0 0; font-size: 12.5px; color: var(--muted); }
+.mem-none { margin: 0; font-size: 14px; color: var(--muted); }
+.mem-form { background: var(--paper); border-radius: 12px; padding: 20px 22px; margin-bottom: 16px; max-width: 760px; box-shadow: 0 1px 4px rgba(43,39,35,.08); }
+.mem-form label { display: block; margin-bottom: 12px; font-size: 13px; color: var(--ink2); }
+.mem-form input:not([type=checkbox]), .mem-form textarea { display: block; width: 100%; margin-top: 4px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; font: 15px/1.5 var(--sans, inherit); color: var(--ink); resize: vertical; }
+.mem-form textarea { font-family: var(--serif); }
+.mem-form input:focus, .mem-form textarea:focus { outline: 2px solid var(--teal); border-color: var(--teal); }
+.mem-form .chk { display: flex; gap: 8px; align-items: center; font-size: 14px; color: var(--ink); }
+.mem-form .chk small { color: var(--muted); }
+.mem-rules { margin: 0 0 10px; font-size: 12.5px; color: var(--muted); }
+.mem-btns { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.mem-btns .al-main { width: auto; padding: 0 22px; }
+.mem-btns .btn-line { margin: 0; padding: 0 20px; background: none; font: inherit; cursor: pointer; }
+.mem-acc { margin-top: 16px; }
+.mem-acc h2 { font-size: 20px; margin-bottom: 10px; }
+.mem-row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 8px 0; border-top: 1px solid var(--line2); font-size: 14px; flex-wrap: wrap; }
+.mem-row .linkbtn { min-height: 0; padding: 0 0 0 12px; font-size: 13px; }
+.mem-date { margin-left: 8px; font-size: 12.5px; color: var(--muted); }
+.mem-st { font-size: 12.5px; padding: 2px 8px; border-radius: 10px; background: var(--line2); }
+.mem-st.published { background: #DCEBEA; color: var(--teal); }
+.mem-st.rejected { background: #F1DEDA; color: var(--red); }
+.mem-mod .mem-card { box-shadow: none; border: 1px solid var(--line); margin-bottom: 12px; }
+.mem-where { margin: 0 0 6px; font-size: 12.5px; color: var(--muted); }
+.mem-n { display: inline-block; min-width: 24px; padding: 0 7px; border-radius: 12px; background: var(--red); color: #fff; font: 700 13px/22px var(--sans, inherit); text-align: center; vertical-align: middle; }
+.mem-pub summary { cursor: pointer; color: var(--teal); font-size: 14px; margin-top: 6px; }
+.acct-confirm[hidden], .mem-form[hidden] { display: none; }
+.mem-row > div:last-child { flex: none; white-space: nowrap; }
+.mem-row > div:first-child { flex: 1; min-width: 0; }

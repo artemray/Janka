@@ -1,0 +1,36 @@
+rules_version = '2';
+// Правила доступа к базе Firestore сайта «Янка | Janka».
+// Вставить в консоли Firebase: Firestore Database → Rules → Publish.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function verified() { return signedIn() && request.auth.token.email_verified == true; }
+    function isAdmin() { return signedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)); }
+
+    // Администраторы: документ admins/<UID>; создаётся вручную в консоли
+    match /admins/{uid} {
+      allow read: if signedIn() && request.auth.uid == uid;
+      allow write: if false;
+    }
+
+    // Воспоминания: видны всем после публикации; автор видит свои; публикует администратор
+    match /stories/{id} {
+      allow read: if resource.data.status == 'published'
+                  || (signedIn() && resource.data.authorUid == request.auth.uid)
+                  || isAdmin();
+      allow create: if verified()
+        && request.resource.data.keys().hasOnly(['target', 'targetName', 'title', 'text', 'authorUid', 'authorName', 'status', 'createdAt', 'lang'])
+        && request.resource.data.authorUid == request.auth.uid
+        && request.resource.data.status == 'pending'
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.target is string && request.resource.data.target.size() < 100
+        && request.resource.data.title is string && request.resource.data.title.size() <= 150
+        && request.resource.data.text is string && request.resource.data.text.size() >= 20 && request.resource.data.text.size() <= 20000
+        && request.resource.data.authorName is string && request.resource.data.authorName.size() <= 80;
+      allow update: if isAdmin()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'reviewedAt'])
+        && request.resource.data.status in ['pending', 'published', 'rejected'];
+      allow delete: if isAdmin() || (signedIn() && resource.data.authorUid == request.auth.uid);
+    }
+  }
+}
