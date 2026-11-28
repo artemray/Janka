@@ -6281,6 +6281,16 @@
     "f": 0
    },
    {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 11,
+    "households": 5,
+    "m": 6,
+    "f": 5
+   },
+   {
     "key": "koj-inv-1796",
     "year": 1796,
     "kind": "inv",
@@ -6294,10 +6304,20 @@
     "households": 9,
     "m": 9,
     "f": 0
+   },
+   {
+    "key": "tls-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 11,
+    "households": 6,
+    "m": 11,
+    "f": 0
    }
   ],
   "page": true,
-  "alt": "Зуи Зуі Zuji Zuie Зуи (у Койданова)",
+  "alt": "Зуи Зуі Zuji Zuie Зуи (у Койданова) Зуи и Петрушки",
   "owner": {
    "year": 1721,
    "ru": "Радзивиллы",
@@ -9488,7 +9508,7 @@
   },
   "lat": 53.72521,
   "lng": 26.903361,
-  "parish": null,
+  "parish": "rubiazevicy",
   "revisions": [
    {
     "key": "tls-rev-1795",
@@ -9906,12 +9926,12 @@
    "en": "Niadzviedzieŭščyna"
   },
   "kind": {
-   "ru": "деревня",
-   "be": "вёска",
-   "en": "village"
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
   },
-  "lat": null,
-  "lng": null,
+  "lat": 53.793054,
+  "lng": 26.925582,
   "parish": null,
   "revisions": [
    {
@@ -9946,7 +9966,7 @@
    }
   ],
   "page": true,
-  "alt": "Недзведевщина Нядзведзеўшчына Niadzviedzieŭščyna"
+  "alt": "Недзведевщина Нядзведзеўшчына Niadzviedzieŭščyna Niedźwiedziewszczyzna"
  },
  {
   "id": "voniacy",
@@ -9986,12 +10006,12 @@
    "en": "Kimbary"
   },
   "kind": {
-   "ru": "деревня",
-   "be": "вёска",
-   "en": "village"
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
   },
-  "lat": null,
-  "lng": null,
+  "lat": 53.780871,
+  "lng": 26.942067,
   "parish": null,
   "revisions": [
    {
@@ -10017,46 +10037,6 @@
   ],
   "page": true,
   "alt": "Кимбары Кімбары Kimbary"
- },
- {
-  "id": "zuji-cialasavicy",
-  "name": {
-   "ru": "Зуи",
-   "be": "Зуі",
-   "en": "Zuji"
-  },
-  "kind": {
-   "ru": "деревня",
-   "be": "вёска",
-   "en": "village"
-  },
-  "lat": 53.657215,
-  "lng": 26.851538,
-  "parish": null,
-  "revisions": [
-   {
-    "key": "tls-rev-1795",
-    "year": 1795,
-    "kind": "rev",
-    "state": "indexed",
-    "n": 11,
-    "households": 5,
-    "m": 6,
-    "f": 5
-   },
-   {
-    "key": "tls-rev-1811",
-    "year": 1811,
-    "kind": "rev",
-    "state": "indexed",
-    "n": 11,
-    "households": 6,
-    "m": 11,
-    "f": 0
-   }
-  ],
-  "page": true,
-  "alt": "Зуи Зуі Zuji Зуи и Петрушки"
  },
  {
   "id": "bakinava",
@@ -10130,8 +10110,8 @@
    "be": "вёска",
    "en": "village"
   },
-  "lat": null,
-  "lng": null,
+  "lat": 53.782303,
+  "lng": 26.954028,
   "parish": null,
   "revisions": [
    {
