@@ -256,7 +256,7 @@
 
   function fitAll() {
     let list = onMap(mode === 'v' ? villages : places);
-    if (mode === 'v' && list.length > 2) { /* далёкие деревни (например, литовские) не растягивают общий вид */
+    if (list.length > 2) { /* далёкие места (литовские деревни, Любоничи под Бобруйском) не растягивают общий вид */
       const med = (a) => a.slice().sort((x, y) => x - y)[a.length >> 1], mla = med(list.map((p) => p.lat)), mln = med(list.map((p) => p.lng));
       const near = list.filter((p) => Math.abs(p.lat - mla) < 1 && Math.abs(p.lng - mln) < 1.5); if (near.length) list = near;
     }

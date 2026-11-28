@@ -223,7 +223,7 @@ function shape(type, r) {
   const dt = r['Дата'] || r['Год'];
   if (type === 'kreshchenija') return { date: dt, year: r['Год'], a: [r['Имя ребёнка'], r['Имя при миропомазании'] && !/^—/.test(r['Имя при миропомазании'].trim()) ? 'мир. ' + r['Имя при миропомазании'] : ''].filter(Boolean).join(', '), b: [[r['Отец'], r['Мать']].filter((x) => x && x !== '—').join(' и '), r['Фамилия (как в книге)']].filter(Boolean).join(' · '), c: r['Деревня / откуда кумовья'], e: [r['Восприемник'], r['Восприемница']].filter((x) => x && x !== '—').join(', '), s: r['Лист'] };
   if (type === 'braki') return { date: dt, year: r['Год'], a: r['Жених'] + (r['Жених: М/В'] === 'В' ? ', вдовец' : ''), b: r['Невеста'] + (r['Невеста: Д/В'] === 'В' ? ', вдова' : ''), c: [r['Жених откуда'], r['Невеста откуда']].filter((x, i, arr) => x && x !== '—' && arr.indexOf(x) === i).join(' / '), e: r['Свидетели'], s: r['Лист'] };
-  return { date: dt, year: r['Год'], a: r['Умерший'], b: r['Возраст'], c: r['Деревня'], e: '', s: r['Лист'] };
+  return { date: dt, year: r['Год'], a: r['Умерший'], b: r['Возраст'], c: r['Деревня'], e: r['Причина смерти'] || '', s: r['Лист'] };
 }
 function shapeRow(type, r) { const s = shape(type, r); s.id = r.ID || ''; s.ok = isChecked(r); return s;
 }

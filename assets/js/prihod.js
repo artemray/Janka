@@ -240,7 +240,9 @@
     $('yclear').hidden = !a && !b;
     const inYears = (r) => { if (!a && !b) return true; const y = parseInt(r.year, 10); return y && (!a || y >= a) && (!b || y <= b); };
     const list = recs[tab].filter((r) => inYears(r) && (!match || match(r.words)));
-    const cols = COLS[tab][LANG] || COLS[tab].ru;
+    const cols = (COLS[tab][LANG] || COLS[tab].ru).slice();
+    /* причина смерти — колонка есть только в некоторых книгах (Любоничи) */
+    if (tab === 'pogrebenija' && recs[tab].some((r) => r.e)) cols[4] = { ru: 'Причина смерти', be: 'Прычына смерці', en: 'Cause of death' }[LANG] || 'Причина смерти';
     $('thead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
     const size = per > 0 ? per : list.length || 1;
     const pages = Math.max(1, Math.ceil(list.length / size));

@@ -1,0 +1,1055 @@
+# Любоничи — церковь свв. Космы и Дамиана, униатская · Бобруйский уезд
+# Индекс метрических записей 1813–1816. Проект «Янка | Janka».
+
+Как пользоваться: загрузите этот файл в Claude, ChatGPT или другой ИИ и задавайте вопросы,
+например: «Найди всех умерших в марте 1813 года из одной деревни и посчитай их по возрастам».
+
+Что внутри: три таблицы в формате CSV (разделитель — запятая).
+- Крещения: дата (ГГГГ-ММ-ДД), пол (С — сын, Д — дочь), имя ребёнка, родители, фамилия как в книге,
+  деревня, восприемники (кумовья).
+- Браки: жених и невеста (М — молодой/ая, В — вдовец/вдова, Д — девица), откуда, свидетели.
+- Погребения: умерший, возраст, деревня.
+- «Лист»: номер дела и лист или кадр, напр. «710: 199» — дело 710, лист 199.
+- «(?)» — неуверенное чтение. Имена даны так, как в книге: по-польски, по-русски или в обеих формах.
+
+## Крещения
+№,Лист,Дата,Год,Пол,Имя ребёнка,Имя при миропомазании,Отец,Мать,Фамилия (как в книге),Деревня / откуда кумовья,Восприемник,Восприемница
+1,710: 199,1813-01-09,1813,Ж,Domna,,Ihnat,Nattalla,Padalak,Słoboda Pacowa,Wasil Michałap,Charpina Chramowiczowa
+2,710: 199,1813-02-04,1813,Ж,Maryia,,Paweł,Marta,Chramowicz,Słoboda Pacowa,Taras Chramowicz,Nattalla Kamarowa
+3,710: 199,1813-02-26,1813,Ж,Ahafiia,,Niczypar,Marta,Michałap,Słobódka Mała,Parchom Michałap,Aryna Michałapowa
+4,710: 199,1813-03-01,1813,М,Harasim(?),,Wasil,Ałona,Kałamowicz(?),Lubonicze,JmćPan Paweł Suszczynski,JmćPanna Petronela Suszczyńska
+5,710: 199,1813-03-09,1813,М,Kondrat,,Niczypar,Uścina,Akuszewicz,Stołpiszcze(?),Jan Łahoyka,Swarka(?) Jakuszewiczowna
+6,710: 199,1813-03-16,1813,М,Alaxiej,,Kondrat,Ziena(?),Klimowicz,Własowicze,Jeudakim Klimowicz,Axinia(?) Klimowiczowa
+7,710: 199,1813-03-17,1813,М,Alaxiej(?),,Karpiej,Matruna,Bousz(?),Siurhiejewicze,Chama Kaban(?),Maryana Ausiannowa(?)
+8,710: 199,1813-04-01,1813,Ж,Konstancyja,,Andrzej,Praxeda,Dobrowolski,Lubonicze,JmćPan Ignacy Daruszewicz(?) Konsyliarz,JmćPani Józefa Hułakinowa Sowietnikowa
+9,710: 199об,1813-04-27,1813,М,Wasil,,Andrej,Axinia,Kaziek,Stołpiszcze(?),Ciereszko Sidorczyk,Axinia Bichimowa(?)
+10,710: 199об,1813-05-02,1813,М,Jakow,,Klim,Ałona,Pietrasz(?),Podrzecze,Cimoch Akuszewicz,Aryna Pietruszowa
+11,710: 199об,1813-05-25,1813,М,Symon,,Mikołaj,Taciana(?),Sawohowicz(?),Własowicze,Nazar Klimowicz,Ziena Klimowiczowa
+12,710: 199об,1813-06-03,1813,М,Antoni,,Wasil,Anna,Szudziewicz(?),Dumianowszczyzna(?),JmćPan Mikołay Zarzecki(?),JmćPanna Wiktorya Michałowska(?)
+13,710: 199об,1813-06-11,1813,М,Jan(?),,X. Felix,Praxeda,Cierebucki,Lubonicze,JmćPan Jakób Termiński(?) Ekonom Stołpiski,JmćPani Józefa Hułakinowa Forsztmeystrowa Pow. Borysowskiego
+14,710: 199об,1813-06-30,1813,М,Piotr,,Ciereszka(?),Kaciaryna,Sidorczyk,Stołpiszcze(?),Chwiedar Biatum(?),Parasia Akuszewiczowna
+15,710: 199об,1813-07-08,1813,М,Prakop,,Cit,Warka,Waszkulewicz(?),Słoboda Pacowa,Chwiedar Kumar(?),Zosia Komarowa
+16,710: 199об,1813-07-09,1813,Ж,Chwora(?),,Anton,Kaciaryna,Kaziek,Kostrzyce(?),Chama Audziejewicz,Hanna Kaziekowa
+17,710: 199об,1813-07-11,1813,Ж,Chwora(?),,Cit,Barbara,Likaronok(?),Stołpiszcze(?),Kondrat Skrypiczka(?),Hanna Kotołkowa(?)
+18,710: 200,1813-07-26,1813,Ж,Parasia,,Janka,Adarya,Zachoży(?),Ochocicze,Chwiedar Parchomowicz,Parasia Parchomowiczowa
+19,710: 200,1813-07-28,1813,М,Prachor,,Michał,Chadosia,Jurkowiec,Słoboda Pacowa,Chwiedar Kamar,Ziena Chramowiczowa
+20,710: 200,1813-08-05,1813,М,Stepan,,Jewchim,Naściucha,Kaziek(?),Kostrzyce(?),Hryhor Kaziek(?),Chryścina Kaziekowa
+21,710: 200,1813-08-09,1813,Ж,Parasia,,Janka,Ziena,Owsianik,Siurhiejewicze,Andrej Borysz(?),Ahapa Chryczonkowa(?)
+22,710: 200,1813-08-31,1813,М,Alexiej,,Niczypar,Ziena,Michałap,Słobódka Mała,Janko Michałap,Marya Michałapowa
+23,710: 200,1813-09-07,1813,Ж,Marya,,Ułas,Maruta,Pinczuk(?) (Winańko?),Lubonicze,Wasil Łazanowicz(?),Barbara Haydukowiczowa
+24,710: 200,1813-09-08,1813,Ж,Marya,,Wasil,Nastasia,Pietrusz(?),Podrzecze,Janko Okulicz(?),Ałona Pietrusówna(?)
+25,710: 200,1813-09-09,1813,Ж,Marya,,Maysiej,Paładzia,Michałap,Słobódka Mała,Ihnat Padalak(?),Wiera Michałapowa
+26,710: 200,1813-09-14,1813,М,Józefat,,Mina,Łukija(?),Kaziek,Kostrzyce(?),Ławren Kaziek(?),Chryścina Drozdowiczówna
+27,710: 200,1813-09-28,1813,М,Charyton,,Chwiedor,Maruta,Komar,Słoboda Pacowa,Janko Kamar,Audocia(?) Jurkawcowa(?)
+28,710: 200,1813-10-19,1813,Ж,Praxeda(?),,Paulun,Ahapa,Kusicki(?),Horodec(?),Janko Michałap(?),Jewchimia Michałapowa
+29,710: 200об,1813-11-16,1813,М,Maciwiej(?),,Parchom,Ahapa,Michałap,Słobódka Mała,Ihnat Padalak,Hanna Padalakowa
+30,710: 200об,1813-11-30,1813,Ж,Filina(?),,Michał,Chryścina,Sawanowicz,Własowicze,Paulun Rymowicz(?),Paładzia Sawanowiczówna
+31,710: 200об,1813-12-14,1813,М,Kalenik,,Kondrat,Efrozyna,Michałap,Słobódka Mała,Ułas Michałap,Paładzia Sawanowiczowa
+32,710: 200об,1813-12-14,1813,Ж,Jewchemia,,Kuźma,Audocia,Jurkowiec,Słoboda Pacowa,Maciwiej(?) Jurkowiec,Chadosia(?) Komarowa
+33,710: 200об,1813-12-21,1813,М,Józef,,Marcin,Paładzia,Sawanowicz,Lubonicze,Dzienis Pinczuk,Łukieria Hanczarkowa(?)
+34,710: 200об,1813-12-21,1813,Ж,Ewa,,Dziemid,Chryścina,Sawanowicz,Lubonicze,Wasil Madużyna(?),Parasia Anepkówna(?)
+35,710: 200об,1813-12-30,1813,Ж,Malania(?),,Józef,Chowra(?),Hayduk,Lubonicze,Ihnat Binczuk(?),Hanna Dzygunicha(?)
+36,710: 189,1814-01-13,1814,М,Pauł,,Cit,Maruta,Komar,Słoboda Pacowa,Ignat Padalak,Axinia Komarowa
+37,710: 189,1814-01-13,1814,М,Pauł,,Józef,Natalla,Komar,Słoboda Pacowa,Hryhor Chramowicz,Justyna Komarowa
+38,710: 189,1814-01-21,1814,М,Maxim,,Julijan,Paraska,Borkowski,Lubonicze,Samson Astapow(?),Ahapa Drozdówna
+39,710: 189,1814-01-27,1814,Ж,Xienia,,Janka,Ewa,Komar,Słoboda Pacowa,Ignat Padalak,Ahapa Chramowiczowa
+40,710: 189,1814-01-31,1814,Ж,Axinia(?),,Filip,Hanna,Padalak,Słoboda Pacowa,Ignat Padalak,Maruta Chramowiczówna(?)
+41,710: 189,1814-02-05,1814,М,Teodor,,Zachary,Domna,Waszukiewicz(?),Lubonicze,JmPan Barys Mułakin(?) Sowietnikowicz(?),JmPani Joachima Szymkiewiczowa(?) Kom[…]zorowa(?)
+42,710: 189,1814-03-08,1814,М,Wasil,,Hryhor,Ahapa,Łagnowicz(?),Lubonicze,Onufry(?) Zadunkowicz(?),Agata Swirydowiczowa
+43,710: 189об,1814-03-09,1814,М,Wasil,,Zachary,Axinia,Komar,Słoboda Pacowa,Dawyd Chramowicz,Ewa Kubarzykowa(?)
+44,710: 189об,1814-03-10,1814,Ж,Paładzia,,Janka,Marya,Galinski,Ochocicze,Hryhor Parchomowicz,Natalia Parchomowiczowa
+45,710: 189об,1814-03-22,1814,М,Wasil,,Janka,Mariana,Ausianik,Siurhiejewicze,Matwiey(?) Borszcz(?),Zienia Ausianikowa
+46,710: 189об,1814-03-27,1814,М,Hawryło,,Pauł,Paraska,Klimowicz,Własowicze,Wasil Klimowicz,Ahapa Sawanowiczowa
+47,710: 189об,1814-03-30,1814,М,Jan,,Michał,Fedora,Supron,Siurhiejewicze,JmPan Jakub Czerniawski,Aryna Kabanowa
+48,710: 189об,1814-03-31,1814,М,Cit,,Samuyła,Chilina,Michałap,Słobódka Mała,Cit Haydukowicz,Hrypina Sałanowna(?)
+49,710: 189об,1814-04-03,1814,М,Józef,,Cit,Fiedora,Haydukowicz,Lubonicze,Iwan Siemaszko Tymofiejew[icz](?),Łukieria(?) Marcinkiewiczowa
+50,710: 189об,1814-04-05,1814,М,Hryhor,,Astap,Paraska,Swiryd(?),Kozulicze,Leon Kabruś,Natalla Swirydowa
+51,710: 189об,1814-04-12,1814,М,Wasil,,Illa,Chadosia,Czeynowicz(?),Podrzecze,Harasim Harasimowicz,Alona Pietruszowa(?)
+52,710: 190,1814-04-12,1814,Ж,Hrypina,,Hryhor,Usinia(?),Muraszko,Podrzecze,Ławren Muraszko,Uliera(?) Pietruszowa
+53,710: 190,1814-04-17,1814,М,Antoni,,Anikiej,Harpina,Adziezonek(?),Słoboda Pacowa,[…]lumien(?) Michałap,Audocia Łazakowiczowa
+54,710: 190,1814-04-19,1814,М,Jan,,Mina,Ziena,Kaziełko(?),Kostrzyce(?),Michał Drozd,Ziena Kaziełkowa(?)
+55,710: 190,1814-04-19,1814,М,Jan,,Klim,Ahapa,Kamar,Słoboda Pacowa,Sciepan Kamar,Audzieja(?) Komarowa
+56,710: 190,1814-04-20,1814,М,Jan,,Wieromiej,Hanna,Urod(?),Siurhiejewicze,Leon Kaban,Ulana Tarkanowa
+57,710: 190,1814-05-02,1814,М,Jakow,,Mauricij(?),Paładzia,Michałap,Słobódka Mała,Larko Michałap,Ahapa Michałapowa
+58,710: 190,1814-05-03,1814,М,Jakow,,Hryhor,Fedora,Sawanowicz,Lubonicze,Hryhor Małaszko(?),Paraska Anoszkowa(?)
+59,710: 190,1814-05-12,1814,М,Sidor,,Sciepan,Audocia,Klimowicz,Własowicze,Sawko Krawczonek(?),Maruta Klimowiczówna
+60,710: 190,1814-05-12,1814,М,Sidor,,Dziemid(?),Parchera(?),Pinczuk,Lubonicze,Adam Sawanowicz,Alona Łazakowiczowa
+61,710: 190,1814-05-21,1814,М,Konstantyn,,Janka,Chwiedora,Łazakowicz,Lubonicze,Ignat Padalak,Ahapa Pinczukowa
+62,710: 190об,1814-05-22,1814,М,Chwiedos,,Ławren,Ahapa,Sawanowicz,Lubonicze,Maxim Czorny,Malania Jerofiejówna(?)
+63,710: 190об,1814-05-23,1814,М,Michał,,Adam,Justyna,Sawanowicz,Lubonicze,Justyn Kaziełka(?),Aluta Waszukiewiczowa(?)
+64,710: 190об,1814-05-25,1814,Ж,Juliana,,Cimoch,Ahapa,Harasimowicz,Podrzecze,Panfiło Pietrusz,Chadosia Harasimowiczowa
+65,710: 190об,1814-05-25,1814,М,Jan,,Maxim,Paładzia,Baciun(?),Huta(?),Bahdan(?) Czayka,Usinia(?) Drozdowa
+66,710: 190об,1814-05-28,1814,Ж,Helena,,Kondrat,Ulana,Drozd,Kostrzyce(?),Mikita Bierzanin(?),Parasia Hrywałowa(?)
+67,710: 190об,1814-06-03,1814,М,Nikifor,,Panfił,Taciana,Pietrusz,Podrzecze,Chwiedor Biahun(?),Audocia Pietruszowa
+68,710: 190об,1814-06-07,1814,М,Dorofiej,,Prokop,Prosia,Czayka,Podrzecze,Klim Pietrusz,Audocia Pietruszowa
+69,710: 190об,1814-06-07,1814,Ж,Chwiedora,,Janka,Chwiedora,Michałap,Słobódka Mała,Janko Michałap,Ahapa Michałapowa
+70,710: 190об,1814-06-09,1814,Ж,Justyna,,Janka,Hanna,Michałap,Słobódka Mała,Janko Michałap,Ahapa Michałapowa
+71,710: 190об,1814-06-10,1814,М,Onufrej,,Asip,Natalla,Drozd,Słoboda Pacowa,Janka Kamar,Prosia(?) Kamarowa
+72,710: 191,1814-06-18,1814,М,Cichon,,Jakow(?),Katarzyna,Michałap,Słobódka Mała,Mikita Michałap,Maruta Michałapowa
+73,710: 191,1814-06-21,1814,Ж,Juliana,,Moysiej(?),Parasia,Babrykowicz,Kozulicze,Moysiej Kabruś,Nastasia Bułakowna(?)
+74,710: 191,1814-06-21,1814,М,Julian,,Wasil,Audocia,Kamar,Słoboda Pacowa,Harasim Komar,Hanna Padalakowna(?)
+75,710: 191,1814-06-29,1814,М,Dowyd,,Kondrat,Marya,Baj,Morchowicze,Jakow Bay,Fiedora Czyżonkowa
+76,710: 191,1814-06-29,1814,М,Paweł,,Michał,Justyna,Hryszonek(?),Siurhiejewicze,Karpiy Borszcz,Hanna Urodowa(?)
+77,710: 191,1814-07-02,1814,М,Kuźma,,Janka,Maruta,Kabłuk,Kozulicze,Marka Świrydzionek(?),Ulana Babrykowna
+78,710: 191,1814-07-26,1814,М,Jermoł,,Hawryła,Ałona,Kuźmier(?),Rudnia,Mikołay Galinski(?),Katarzyna Parchomowiczowa
+79,710: 191,1814-07-27,1814,М,Jermoł,,Jakow,Ahapa,Komar,Słoboda Pacowa,Michał Jurkowicz,Ewa Chramowiczowa
+80,710: 191,1814-07-30,1814,Ж,Paraska,,Mikita,Aryna,Zaukoży(?),Słoboda Pacowa,Fiedor Komar,Natalla Padalakowa
+81,710: 191,1814-07-30,1814,М,Prochor,,Maciwiej,Chrystyna,Łakiec(?),Rudnia,Michał Kanonowicz(?),Aryna Drozdowa
+82,710: 191об,1814-08-03,1814,Ж,Paraska,,Hryhor,Hanna,Kaziek,Kostrzyce(?),Leon Szeremkiewicz(?),Ziena Kaziekowa
+83,710: 191об,1814-08-06,1814,М,Omellian,,Anaprej(?),Prosia,Kaziek,Kostrzyce(?),Pauluk(?) Drozd,Audocia Kaziekowa
+84,710: 191об,1814-08-08,1814,Ж,Parasia,,Prakop,Axinia,Komar,Słoboda Pacowa,Andrey Jurkowicz,Usinia Komarowa
+85,710: 191об,1814-08-15,1814,М,Maxim,,Heronim(?),Prosia,Kieda(?),Kozulicze,Maxim Kieda(?),Maruta Kabłukowna
+86,710: 191об,1814-08-15,1814,Ж,Marya,,Hryhor,Adarya,Świryd(?),Kozulicze,Maxim Kabruś,Ziena Babrykowiczowna
+87,710: 191об,1814-08-15,1814,Ж,Maruta,,Jakow,Nastasia,Baj,Morchowicze,Prakop Bay,Paradzia(?) Czyżonkowa
+88,710: 191об,1814-08-16,1814,Ж,Maruta,,Hawryła,Ulana,Michałap,Słobódka Mała,Amillian(?) Mamczyc(?),Maruta Michałapowa
+89,710: 191об,1814-08-20,1814,М,Andrej,,Wasil,Chwiedora,Kaziek,Kostrzyce(?),Chalimon Kaziek,Ziena Kaziekowna
+90,710: 191об,1814-08-22,1814,М,Cit,,Wasil,Audocia,Łazanowicz(?),Lubonicze,Paweł Suszczynski,Józefa Hułakinowa(?)
+91,710: 191об,1814-08-23,1814,М,Andrej,,Konstantyn,Marya,Hawrynowicz(?),Kozulicze,Atrachim(?) Kabruś,Marya Świrydzionkowa
+92,710: 192,1814-08-23,1814,Ж,Natalla,,Filip,Ahapa,Komar,Słoboda Pacowa,Janko Łazakowicz,Axinia Komarowiczowna(?)
+93,710: 192,1814-08-23,1814,М,Jewtuch,,Daniła,Ziena,Borszcz,Siurhiejewicze,Illa Tarkan,Maruta Tarkanowna
+94,710: 192,1814-09-01,1814,Ж,Natalla,,Filip,Ahapa,Łazakowicz,Słoboda Pacowa,Michał Jurkowicz,Axinia Padalakowa
+95,710: 192,1814-09-08,1814,М,Mateusz,Joachim,Stefan,Agata z Klimontowiczów,Mieleszkiewicz(?),,"Stanisław Barancewicz(?), rządca starostwa Lubonickiego","Józefa Hułakinowa, kapitanowa woysk rossyjskich"
+96,710: 192,1814-09-13,1814,Ж,Teodora,,Alaxiej,Łukieria,Michałap,Słobódka Mała,Chama(?) Michałap,Chadosia(?) Michałapowa
+97,710: 192,1814-09-19,1814,Ж,Wiera,,Jachim,Nasciucha(?),Kaziek,Kozulicze(?),Chalimon Kaziek,Parasia Anapsowna(?)
+98,710: 192,1814-09-23,1814,Ж,Prosia,,Michał(?) (Mikuła?),Warka(?),Drozd,Kostrzyce(?),Siomka(?) Audziejewicz,Usinia Audziejowa
+99,710: 192об,1814-09-25,1814,Ж,Prosia,,Jakow,Marya,Bieniamin(?),Kostrzyce(?),Mikołay Bieniamin(?),Barbara Bieniaminowa(?)
+100,710: 192об,1814-09-29,1814,М,Kirej,,Moysiej,Marya,Sawanowicz,Słobódka Mała,Jan Michałap,Natalla Michałapowa
+101,710: 192об,1814-10-04,1814,М,Dzienis,,Karpiej,Ahapa,Sawanowicz,Lubonicze,Onufrey(?) Żołobkowicz(?),Parasia Kaziekowa
+102,710: 192об,1814-10-04,1814,М,Karpiej,,Salimon(?),Axinia,Łahoyko,Słoboda Pacowa,Mina Kamar,Hrypina(?) Chramowiczowa
+103,710: 192об,1814-10-05,1814,Ж,Chrystyna,,Doroch,Juchimia(?),Klimowicz,Własowicze,Illa Sawanowicz,Ziena Klimowiczowa
+104,710: 192об,1814-10-05,1814,Ж,Chrystyna,,Iłumien(?),Anna(?),Nowik(?),Słoboda Pacowa,Andrey Kaziek,Zosia Komarowa
+105,710: 192об,1814-10-07,1814,Ж,Pałahieja,,Karp,Zienowia(?),Czyżanok,Morchowicze,Hryszko Czyżanek,Maryana Czyżankowa
+106,710: 192об,1814-10-15,1814,Ж,Pałahieja,,Astap,Chwiedora,Kisiel(?),Kozulicze,Sielimon(?) Kabruś,Marya Świrydzionkowa
+107,710: 192об,1814-10-30,1814,М,Cieraszka(?),,Astap(?),Małania,Padalak,Kozulicze,Moysiej Kabruś,Chiwra(?) Babrykowiczowa
+108,710: 193,1814-10-31,1814,М,Kuźma,,Ułas,Ahapa,Michałap,Słobódka Mała,Adam Michałap,Adarya Michałapowna
+109,710: 193,1814-11-01,1814,М,Dziemjan,,Cik(?) (Cit?),Akulina,Komar,Słoboda Pacowa,Adam Łazakowicz,Hanna Padalakowa
+110,710: 193,1814-11-08,1814,М,Michał,,Sewestyan,Ahapa,Swiryd(?) (Swirydowicz?),Lubonicze,"JmćPan Stefan Kurzycki(?), pisarz dworu Lubonickiego",JmćPani Józefa Akulalinowa(?)
+111,710: 193,1814-11-15,1814,М,Filip,,Siemien(?) (Klemien?),Kaciaryna,Borysionok(?),Kozulicze,Łazar Babrykowicz,Warka Dragunowa
+112,710: 193,1814-11-17,1814,Ж,Nasta,,Chwiedor,Justyna,Komar,Słoboda Pacowa,Janko Chramowicz,Adinia(?) Komarowa
+113,710: 193,1814-11-19,1814,М,Roman,,Illa,Maruta,Kaziuk(?),Kostrzyce(?),Jermoł Bierzanin(?) (Bunanin?),Prosia Audziejewiczowa
+114,710: 193,1814-12-13,1814,М,Danila,,Leon,Paładzia(?),Kabruś,Kozulicze,Sierhiej Babrykowicz,Parasia Anaszkiewiczowa(?)
+115,710: 193,1814-12-20,1814,М,Ihnat,,Janko,Chryścina,Drozd,Kostrzyce(?),Kirej Bierzanin(?) (Bunanin?),Audocia Kaziukowa
+116,710: 193,1814-12-25,1814,Ж,Jouhala(?),,Alaxiej,Natalla,Szapoczek(?),Kozulicze,Pankrat Tarkan,Ulana Jewmienowa(?)
+117,710: 193об,1814-12-25,1814,Ж,Anastazia,,Zmicier,Maruta,Kabrusionok(?),Kozulicze,Zacharya Asipow,Warka Sierhiejowa
+118,710: 193об,1814-12-26,1814,М,Stefan,,Łukjan,Usinia,Czyżanok,Morchowicze,Chwieder Czyżanok,Usinia Archipowa(?)
+119,710: 193об,1814-12-29,1814,Ж,Marja,,Cit(?),Chadosia,Chramowicz,Słoboda Pacowa,Kirej Chramowicz,Audocia Komarowa
+120,710: 175,1815-01-14,1815,М,Paweł,,Hryhor,Taciana,Parchomowicz,Ochocicze,Karniey Galimski(?),Audocia Parchomowiczowa
+121,710: 175,1815-01-24,1815,М,Hryhor,,Parchom,Maruta,Tarkan,Siurhiejewicze,Janko Tarkan,Jowha(?) Borszczowa(?)
+122,710: 175,1815-01-28,1815,М,Jan,,Kirej,Łucya,Parchomowicz,Ochocicze,Pilip Parchomowicz,Audocia Nikowiczowa(?)
+123,710: 175,1815-02-02,1815,Ж,Asinia,,Iwan,Matruna,Ihnationok,,Michajła Miszatkin(?),Taciana Zawalonkowa(?)
+124,710: 175,1815-02-06,1815,Ж,Ahapa,,Larka,Natalia,Swirydionok,Kozulicze,Harasim Kamar,Maruta Butachowa(?)
+125,710: 175,1815-02-10,1815,Ж,Ahapa,,Janka,Maruta,Achramowicz,Słoboda Pacowa,Michał Horański(?),Chadosia Achramowiczowa
+126,710: 175,1815-02-16,1815,М,Teodor,,Chama(?),Aryna,Drozdowicz,Rudnia,Mikita Parchomowicz,Chwiedora Drozdówna
+127,710: 175,1815-02-19,1815,Ж,Teodora,,Janka,Ewa,Komar,Słoboda Pacowa,Ihnat Padalak,Harpina Achramowiczowa
+128,710: 175,1815-02-20,1815,М,Lewon,,Michał,Barbusa(?),Haydukowicz,Lubonicze,Jelim(?) Łazukowicz,Jewchimia Swirydowiczowa
+129,710: 175,1815-02-23,1815,М,Jan,,Amilian,Ewa,Mamczyc(?),Słobódka Mała,Maysiey Sawanowicz,Natalla Michałapowa
+130,710: 175об,1815-02-24,1815,М,Jan,,Janka,Parasia,Padalak,Słoboda Pacowa,Prakop Kamar,Natalla Kamarowa
+131,710: 175об,1815-02-28,1815,Ж,Jewdokia,,Kuźma,Natalla,Zachodzy(?),Słoboda Pacowa,Niscier(?) Padalak,Hanna Padalakowa
+132,710: 175об,1815-03-15,1815,М,Benedyś,,Iwan,Marya,Zachoży(?),Kostrzyce(?),Wasil Kasiuk(?),Maruta Bunaninowa(?)
+133,710: 175об,1815-03-15,1815,Ж,Ahapa,,Barys,Darya,Czyżanok,Podrzecze,Hawryła Pietrusz,Ałana(?) Pietruszowa
+134,710: 175об,1815-03-17,1815,М,Benedyś,,Kuprej,Chadosia,Kabruś,Kozulicze,Sierhiey Babrykowicz,Awdziucka Swirydowa
+135,710: 175об,1815-03-19,1815,М,Alexiej,,Jakow,Taciana,Czyżanok,Morchowicze,Józef Swirydionak,Maruta Czyżankowa
+136,710: 175об,1815-03-26,1815,М,Stefan,,Hryhor,Parasia,Areszko(?),Morchowicze,Chwiedar Czyżanok,Zienia Czyżankowa
+137,710: 175об,1815-03-28,1815,М,Stefan,,Andrej,Ewa,Jurkowicz,Słoboda Pacowa,Ihnat Padalak,Józefa Hulakinowa(?)
+138,710: 175об,1815-03-29,1815,М,Jan,,Karpiej,Aryna,Szapaczok(?),Kozulicze,Jewmien(?) Barysionak,Malania Kabrusiowa
+139,710: 175об,1815-03-29,1815,М,Jan,,Sawka,Ewa,Piwawar(?),Słoboda Pacowa,Dziemian Kamar,Justyna Komarówna
+140,710: 175об,1815-04-24,1815,М,Januarij,,Mina,Hanna,Magluk(?),Stołpiszcze(?),Kadrat Skrypniczka(?),Ahapa Kwiatkowa(?)
+141,710: 175об,1815-05-04,1815,М,Jakow,,Janka(?),Warka,Aszukowicz(?),Stołpiszcze(?),Panfiło(?) Pietrusz,Parasia Aszukowiczowa(?)
+142,710: 175об,1815-05-04,1815,М,Jakow,,Kirej,Wiera(?),Butach(?),Kozulicze,Janko Babrykiewicz,Parasia Pieczonkowa(?)
+143,710: 175об,1815-05-12,1815,М,Sidor,,Illa,Maruta,Klimowicz,Własowicze,Nazar Klimowicz,Chwiedora Klimowiczowa
+144,710: 176,1815-05-12,1815,Ж,Łukirya,,Paweł,Łukirya,Drazd(?),Rudnia,Leon Babinowicz,Ałona Bajarczukowa(?)
+145,710: 176,1815-05-19,1815,М,Chwiedar,,Sitka(?),Zinia,Czayka,Huta(?),Pawluk Czayka,Ulita Waszukowa(?)
+146,710: 176,1815-05-23,1815,Ж,Elena,,Jesip,Natalla,Komar,Słoboda Pacowa,Hryhor Chramowicz,Justyna Komarowa
+147,710: 176,1815-05-27,1815,Ж,Ałona,,Chama(?),Marya,Swiryd(?),Kozulicze,Maysiey Babrykowicz,Malania Kabrusiowa
+148,710: 176,1815-05-30,1815,М,Isak(?),,Amilian,Nastasia,Krawczonok(?),Morchowicze,Jesip Swirydionak,Prosia Czyżankowa
+149,710: 176,1815-06-05,1815,Ж,Łucya,,Ihnat,Natalla,Padalak,Słoboda Pacowa,Wasil Michałap,Arpina Chramowiczowa
+150,710: 176,1815-06-15,1815,М,Elisiej,,Wasil,Awdziucha,Swiryd(?),Kozulicze,Astap Kisiel,Zienia Kabrusiowa
+151,710: 176,1815-06-20,1815,Ж,Justyna,,Naum,Audocia,Hryczanok(?),Siurhiejewicze,Kuźma Awsianik(?),Juliana Tarkanowa
+152,710: 176,1815-07-04,1815,М,Andrej,,Jewhraf(?),Tekla,Rusiecki,Horodec(?),Pawluk Rusiecki,Marya Akuliczowa
+153,710: 176,1815-07-25,1815,Ж,Marya,,Kuźma,Malania,Czyżonok(?),Morchowicze,Łukian Czyżanok,Parasia Areszkowa(?)
+154,710: 176,1815-08-01,1815,М,Stefan,,Mikita,Parasia,Bunanin(?),Kostrzyce(?),Masim(?) Audziejewicz,Chrysina(?) Drozdowa
+155,710: 176,1815-08-07,1815,Ж,Ewa,,Chwiedor,Kaciaryna,Tarkan,Ochocicze,Kadrat Plichowicz(?),Adarya Parchomowiczowa
+156,710: 176,1815-08-12,1815,Ж,Ewa,,Anikiej,Wiera,Pietrusz,Podrzecze,Hawryła Pietrusz,Taciana Pietruszowa
+157,710: 176,1815-08-23,1815,Ж,Natalla,,Asion(?),Zienia,Babrykowicz,Kozulicze,Atrachim(?) Babrykowicz,Zienia Kabrusiowa
+158,710: 176об,1815-08-26,1815,М,Kalennik,,Janka,Wiera,Babrykowicz,Kozulicze,Ławrentij Barysionak,Chadosia Kabłukowa
+159,710: 176об,1815-08-29,1815,М,Jan,,Sawka,Chwiedora,Krawczonak(?),Własowicze,Iłła Samułowicz(?),Taciana Samułowiczowa(?)
+160,710: 176об,1815-08-30,1815,М,Alexander,,Janka,Wiera,Michałap,Słobódka Mała,Maysiej Sawanowicz,Ulana Michałapowa
+161,710: 176об,1815-09-03,1815,Ж,Jewchimia,,Chama(?),Uscinia(?),Komar,Siurhiejewicze,Iłła Tarakan(?),Paładzia(?) Chalimonowa
+162,710: 176об,1815-09-19,1815,Ж,Wiera,,Siemion,Asinia,Audziejowicz,Kostrzyce(?),Janko Strywał,Maruta Kazuchowa(?)
+163,710: 176об,1815-09-28,1815,Ж,Prosia,,Niczypar,Maruta,Michałap,Słobódka Mała,Janko Michałap,Maruta Michałapowa
+164,710: 176об,1815-09-28,1815,М,Jan,,Samuś(?),Asinia,Klimowicz,Własowicze,Iłła Sawanowicz,Ewa Sawanowiczowa
+165,710: 176об,1815-10-02,1815,М,Roman,,Hawryła,Asinia,Pietrusz,Podrzecze,Sidor Łahoyka,Ahapa Harasimowiczowa
+166,710: 176об,1815-10-11,1815,Ж,Marya,,Hryhor,Asinia,Arepko(?),Morchowicze,Jesip Swirydzionak,Audocia Harasimowa
+167,710: 176об,1815-10-17,1815,Ж,Paraskewija,,Karpiej,Zienia(?),Michałap,Słobódka Mała,Hawryła Michałap,Natalla Michałapowa
+168,710: 176об,1815-10-28,1815,М,Dimitry,,Hryhor,Hanna,Rymkiewicz,Kozulicze,Piotr Pawłowicz,Kaciryna Barysionkowa
+169,710: 176об,1815-11-02,1815,М,Adam,,Janka,Audocia,Michałap,Słobódka Mała,Nikita Michałap,Audocia Michałapowa
+170,710: 176об,1815-11-07,1815,М,Paweł,,Hryszka,Audziucha(?),Łazakowicz,Słoboda Pacowa,Dawyd Achramowicz,Audocia Komarówna
+171,710: 177,1815-11-10,1815,М,Michał,,Charyton,Zienia,Chramowicz,Słoboda Pacowa,Januk Michałap,Arypina Chramowiczowa
+172,710: 177,1815-11-11,1815,М,Mina,,Józef,Chowra,Hayduk,Lubonicze,Ihnat Pinczuk,Maruta Urodowa(?)
+173,710: 177,1815-11-13,1815,М,Jan,,Kuźma,Jawka(?) (Tawka?),Awsianik,Siurhiejewicze,Zmicier Borszcz,Zienia Awsianikowa
+174,710: 177,1815-11-13,1815,М,Jan,,Maciej(?),Matania,Jurkowiec(?),Słoboda Pacowa,Alesiej Kamar,Ewa Achramowiczowa
+175,710: 177,1815-11-23,1815,Ж,Kateryna,,Janka,Maruta,Galimski,Ochocicze,Franciszek Kaminski,Matania Parchomowiczowa
+176,710: 177,1815-11-28,1815,М,Jakow,,Paweł,Aryna,Zachodzki(?),Słoboda Pacowa,Sawko Akulicz,Alona Łahoykowa
+177,710: 177,1815-12-03,1815,М,Jan,,Kondrat,Paras[ka],Akuszewicz(?),Stołpiszcze(?),Chwiedar Buhan(?),Juliana Łahoykowa
+178,710: 177,1815-12-07,1815,Ж,Ewa,,Janka,Hanna,Michałap,Słobódka Mała,Janko Michałap,Ahapa Michałapowa
+179,710: 177,1815-12-11,1815,Ж,Hanna,,Jakow,Kaciryna,Michałap,Słobódka Mała,Nikita Michałap,Maruta Michałapowa
+180,710: 177,1815-12-12,1815,Ж,Hanna,,Adam,Paraska,Swiryd(?),Kozulicze,Astap Kisiel,Aryna Gabrusiowa(?)
+181,710: 177,1815-12-12,1815,Ж,Hanna,,Hawryła,Hanna,Papko(?),Kozulicze,Maysiej Babrykowicz,Marya Bułaszeycha(?)
+182,710: 177,1815-12-12,1815,М,Daniła,,Anafrej,Natalla,Kwiatek(?),Stołpiszcze(?),Niczypor Akuszewicz(?),Maruta Łahoykowa
+183,710: 177об,1815-12-19,1815,М,Ihnat,,Janka,Prosia,Komar,Słoboda Pacowa,Ihnat Padalak,Asinia Komarowa
+184,710: 177об,1815-12-19,1815,М,Ihnat,,Kondrat,Juliana,Drozd,Kostrzyce(?),Pawluk Drozd,Parasia Strywałowa
+185,710: 177об,1815-12-20,1815,М,Sawastyan,,Niescior,Kaciryna,Padalak,Słobódka Mała,Jewmien Michałap,Uliana(?) Komarowa
+186,710: 177об,1815-12-25,1815,Ж,Nastazya(?),,Charyton,Zienia,Klimowicz,Własowicze,Iłła Sawanowicz,Justyna Sawanowiczowa
+187,710: 177об,1815-12-29,1815,Ж,Matania,,Kuryła,Taciana,Zachodzki(?),Kozulicze,Piotr Pawłowicz,Tekła Gabrusiówna
+188,710: 160,1816-01-09,1816,Ж,Dominikija,,Andrzej,Maruta,Michałap,Słobódka Mała,Parchom Michałap,Aryna Michałapowa
+189,710: 160,1816-01-12,1816,Ж,Domna,,Zacharya,Nasta(?),Bułach(?) (Busach?),Kozulicze,Siurkiy(?) Babrykowicz,Łukirya Piczkowa(?)
+190,710: 160,1816-01-12,1816,М,Matajko(?),,Januta(?),Audziucha(?),Michałap,Słobódka Mała,Janko Michałap,Maria Michałapowa
+191,710: 160,1816-01-13,1816,М,Teodor,,Jakim,Zina,Łazakowicz,Lubonicze,Wasil Załobkiewicz(?),Hanna(?) Czorna(?)
+192,710: 160,1816-01-16,1816,М,Paweł,,Tit(?),Parasia,Jurkowicz(?),Słoboda Pacowa,Chama(?) Biahun(?),Malania Drozdówna
+193,710: 160,1816-01-16,1816,М,Paweł,,Andrzej,Parasia,Pietrusz,Podrzecze(?),Jakow Kwitko(?),Audaja Pietruszowa
+194,710: 160об,1816-01-20,1816,М,Maksym,,Chwiedor,Marya,Audziejewicz,Kostrzyce(?),Janko Drozdowicz,Marya Strywałowa(?)
+195,710: 160об,1816-01-23,1816,М,Klim,,Zacharya,Łukirya,Babrykowicz,Kozulicze,Janko Babrykowicz,Jowka(?) Kabrysiówna
+196,710: 160об,1816-01-23,1816,Ж,Nasta(?),,Wasil,Nastasa(?),Pietrusz,Podrzecze,Michał Harasimowicz,Wira Pietruszowa
+197,710: 160об,1816-01-24,1816,Ж,Zinia(?),,Łazar,Parasia,Babrykowicz,Kozulicze,Janko Babrykowicz,Parasia Kabrysiowa
+198,710: 160об,1816-01-29,1816,М,Ihnat,,Płaton,Ahapa,Michałap,Słobódka Mała,Janko Michałap,Ewa Michałapowa
+199,710: 160об,1816-01-29,1816,М,Klimens(?),,Mikita,Zina,Hayduk,Lubonicze,Maryn Sawanowicz,Alona Łazakowiczowa
+200,710: 160об,1816-01-30,1816,Ж,Maria,,Janka,Wiera,Łazakowicz,Lubonicze,Sierszka(?) Sawanowicz,Ulana Pieczankowa
+201,710: 160об,1816-02-02,1816,М,Jan,,Klym,Alona,Pietrusz,Podrzecze,Pankilat(?) Pietrusza,Aksinia Pietruszowa
+202,710: 161,1816-02-06,1816,Ж,Ahapa,,Małaszka,Barbara,Michałap,Słobódka Mała,Płaton Michałap,Juliana Michałapowa
+203,710: 161,1816-02-13,1816,М,Maryn,,Ihnat,Audaja,Mieraszko(?),Podrzecze,Cimoch Harasimowicz,Zina Harasimowiczowa
+204,710: 161,1816-02-15,1816,Ж,Ahafija,,Akuła(?) (Akusa?),Hanna,Mikulicz,Własowicze,Sciepan(?) Klimowicz,Zina Klimowiczowa
+205,710: 161,1816-02-18,1816,М,Teodor,,Iwan,Parasia,Kachoży(?),Rudnia,Banadyś Konanowicz(?),Łukirya Drozdowa(?)
+206,710: 161,1816-02-19,1816,Ж,Alona,,Kuźma,Audaja,Jurkawicz,Słoboda Pacowa,Matwiey(?) Jurkawicz,Chodosia(?) Komarowa
+207,710: 161,1816-02-24,1816,М,Jan,,Amilan,Prosia,Hayduk,Lubonicze,Jakow Sawanowicz(?),Ahapa Pinczukówna(?)
+208,710: 161,1816-02-29,1816,М,Fiedot,,Cichon,Kulina,Urod(?),Siurhiejewicze,Iwan Darakwicz(?),Pałahia Barszczowa
+209,710: 161,1816-02-29,1816,Ж,Ewdokia,,Apanas,Natalia,Komar,Słoboda Pacowa,Osip Chramowicz,Parasia Kamarowa
+210,710: 161об,1816-03-02,1816,М,Fiedot,,Dziemjan,Zinowija,Michałap,Słobódka Mała,Janka(?) Michałap,Maryna Michałapowa
+211,710: 161об,1816-03-07,1816,Ж,Ewchimia,,Janka,Chwiedora,Drozd(?),Rudnia,Janko Baiarczonek(?),Zosia(?) Walentowa
+212,710: 161об,1816-03-19,1816,М,Jakow,,Mikołaj,Łukirya,Sawanowicz(?),Własowicze,Nazar Klimowicz,Zina Klimowiczowa
+213,710: 161об,1816-03-19,1816,Ж,Adarya,,Hryhor,Prosia,Czyżanok,Morchowicze,Andrzey Jurkawicz,Justyna Aryszkówna
+214,710: 161об,1816-03-23,1816,Ж,Adarja(?),,Hauryła,Marya,Aksiniczok(?),Słoboda Pacowa,Tit(?) Chramowicz,Darya Chramowiczowa
+215,710: 161об,1816-03-24,1816,М,Jakób,,Paweł,Justyna,Jaśkiewicz(?),,"Marek Kymiński(?), Ekonom Lubonicki","Józefa Hułakinowa, Tytularna Sowietnikowa"
+216,710: 161об,1816-03-25,1816,М,Wasil,,Zacharya,Barbara,Dragun,Kozulicze,Mojsiey Babrykowicz,Zina Babrykowiczowa
+217,710: 161об,1816-04-06,1816,М,Jewtuch(?),,Awram,Tajana(?),Sawanowicz,Własowicze,Nazar Klimowicz,Hanna Mikuliczowa
+218,710: 162,1816-04-16,1816,Ж,Ahafia,,Adam,Aksinia,Bierzanin,Kostrzyce(?),Sitka(?) Bierzanin,Ewa Paramkowiczowa(?)
+219,710: 162,1816-04-27,1816,М,Wasil,,Ułas,Maruta,Pinczuk,Lubonicze,Miron Łazakowicz,Barbara Haydukowa
+220,710: 162,1816-05-19,1816,Ж,Aryna,,Sazon,Natalia,Kamar,Słoboda Pacowa,Amillan Chramowicz,Zina Chramowiczowa
+221,710: 162,1816-05-21,1816,Ж,Elena,,Amillan,Parasia,Krek(?),Stołpiszcze(?),Aniskiey(?) Bikun(?),Ahapa Łahoikowa(?)
+222,710: 162,1816-05-28,1816,Ж,Magdalena,,Jakub,Apolonia z Hłasków,Czarnawski(?),Siurhiejewicze,"Antoni Staniewicz(?), Porucz. Woysk Rossyiskich",Anna Kułakowska
+223,710: 162,1816-05-30,1816,М,Isak,,Karpij,Ahapa,Sawanowicz,Lubonicze,Wasil Załobkowicz,Maruta Załobkowiczówna
+224,710: 162,1816-05-30,1816,Ж,Elena,,Adam,Alona,Łazakowicz,Słoboda Pacowa,Ihnat Padalak(?),Ewa Chramowiczowa
+225,710: 162об,1816-06-29,1816,Ж,Ewa,,Prokop,Paraszka(?),Parchomowicz,Ochocicze,Arciom(?) Parchomowicz,Małania Lewiszkówna(?)
+226,710: 162об,1816-06-29,1816,Ж,Katarzyna,,Janka,Adarya,Zaskorysz(?),Ochocicze,Chwiedor Parchomowicz,Parasia Parchomowiczowa
+227,710: 162об,1816-07-03,1816,Ж,Ewdokia,,Matwij(?),Hrypina,Kasmowski(?),Ochocicze,Chwiedor Parchomowicz,Paraska Parchomowiczowa
+228,710: 162об,1816-07-16,1816,Ж,Maryna,,Pietr,Domna,Chanionek(?),Ochocicze,Chwiedor Parchomowicz,Hrypina Kosmylka(?)
+229,710: 162об,1816-07-16,1816,Ж,Maryna,,Amillan,Maryna,Czyżanok,Morchowicze,Kuźma Czyżanok,Chowra(?) Aryszkówna
+230,710: 162об,1816-07-20,1816,М,Illa,,Jakow,Chadosia,Chramowicz(?),Słoboda Pacowa,Bazyli Hułakin (JMść Pan),Hrypina Chrabowiczowa(?) (Chramowiczowa?)
+231,710: 162об,1816-07-20,1816,М,Illa,,Daniła(?) (Danisz?),Audosia(?),Kabryś(?),Kozulicze,Janka Babrykowicz,Zina Kabrysiowa
+232,710: 163,1816-07-23,1816,М,Symon,,Okuła(?),Domna,Baj,Morchowicze,Osip Osyka,Jewchimija Czyżankowa(?)
+233,710: 163,1816-07-23,1816,Ж,Magdalina,,Karnij,Maryna,Galinski,Ochocicze,Kuprej Łapaiński(?),Parasia Parchomowiczowa
+234,710: 163,1816-07-24,1816,М,Barys,,Maysij(?),Paładzia,Michałap,Słobódka Mała,Ihnat Padalak,Wiera(?) Michałapowa
+235,710: 163,1816-07-31,1816,М,Sitko(?),,Janka,Chwiedora,Łazakowicz(?),Lubonicze,Ihnat Padalak,Ahapa Pinczukowa(?)
+236,710: 163,1816-07-31,1816,Ж,Anna,,Simjon,Chadosia,Komar,Słoboda Pacowa,Zacharja Komar,Chadosia Chramowiczowa
+237,710: 163,1816-08-01,1816,Ж,Hanna,,Barys,Audocja(?),Kanomowicz(?),Rudnia,Wasil Muszarnowicz(?),Chwiedora Drazdowa
+238,710: 163,1816-08-04,1816,М,Stefan,,Mina,Łukirija(?),Kazuka(?),Kostrzyce(?),Ławren Kazuka(?),Chrystyna(?) Drazdowa
+239,710: 163,1816-08-13,1816,М,Mikita,,Adam,Ulana,Jurkowicz,Słoboda Pacowa,Mina Jurkowicz,Natalla Komarowa
+240,710: 163об,1816-08-17,1816,М,Miron,,Sak,Zosia,Komar,Słoboda Pacowa,Simjon Komar,Natala Padalakowa
+241,710: 163об,1816-08-20,1816,Ж,Marya,,Leon,Matruna,Chramowicz,Słoboda Pacowa,Ihnat Padalak,Ewa Chramowiczowa
+242,710: 163об,1816-08-21,1816,Ж,Ewa,,Janka,Maruta,Chramowicz,Słoboda Pacowa,Hryszko Jackiewicz(?),Agata Kowalewska(?)
+243,710: 163об,1816-08-27,1816,М,Cit(?),,Hryhor,Tatjana,Parchomowicz,Ochocicze,Karnij Galinski,Audocja Parchomowiczowa
+244,710: 163об,1816-09-03,1816,М,Siemjon,,Maryn(?),Paraskowija,Łotko(?),Lubonicze,Zachar Waszkiewicz,Prosia(?) Łotkowa(?)
+245,710: 163об,1816-09-14,1816,М,Karnij,,Januk,Marya,Kabłuk(?),Kozulicze,Karpij Szapoczka(?),Ulana Baryczkowa(?)
+246,710: 163об,1816-09-16,1816,М,Józefat,,Cit(?),Chadosia,Chramowicz,Słoboda Pacowa,Kiry Chramowicz,Aksinja Padalakowa
+247,710: 163об,1816-09-19,1816,Ж,Zosja,,Janka,Natalla,Michałap,Słobódka Mała,Jermoł(?) Michałap,Chityna(?) Michałapowa
+248,710: 164,1816-09-24,1816,М,Janko,,Hryhor,Adarja(?),Kabruś(?),Kozulicze,Maksim Kabruś(?),Zina Swirydziunkowa(?)
+249,710: 164,1816-10-01,1816,М,Hryhor,,Pilip,Ahapa,Komar,Słoboda Pacowa,Janko Łahojko,Aksinja Chramowiczowa
+250,710: 164,1816-10-01,1816,Ж,Prosia,,Amillan(?),Nastazja,Krawczyk(?),Morchowicze,Jerzy Swirydzionek,Prosia Czyżankowa
+251,710: 164,1816-10-02,1816,М,Roman,,Pilip,Zuna(?) (Zina?),Kabruś(?),Kozulicze,Anisko(?) Kabruś,Jawcha(?) Kabrusiowa
+252,710: 164,1816-10-05,1816,М,Franciszek,,Hryhor,Marya,Kabłuk(?),Kozulicze,Janko Babrykowicz,Zina Babrykowiczowa
+253,710: 164,1816-10-10,1816,М,Jakow,,Pilip,Ulana,Bezmiund(?),Słoboda Pacowa,Hawryła Aksiuczynok(?),Chadosia Drazdowa
+254,710: 164,1816-10-15,1816,М,Łukjan,,Adam,Ahapa,Kid(?),Kozulicze,Ihnat Kabruś(?),Zina Babrykowiczowa
+255,710: 164,1816-10-19,1816,М,Artemij,,Zmitr,Chwiedora,Klimowicz,Własowicze,Iłła Sadanowicz,Masiunka(?) Jaroszonkowa
+256,710: 164,1816-10-19,1816,М,Łukjan,,Zacharja,Parasia,Czyżanek(?),Podrzecze,Raman Pitrusza(?),Tatjana Pitruszowa(?)
+257,710: 164об,1816-10-29,1816,М,Dymitry,,Jakow,Aryna,Szczygielski,Podrzecze,Anikij Pitrusza,Chadosia Harasimowiczowa
+258,710: 164об,1816-10-30,1816,М,Zinowij,,Mawrij(?),Jawka,Komar,Słoboda Pacowa,Mina Komar,Zosia Łumanowa(?)
+259,710: 164об,1816-11-12,1816,М,Teodor,Jan,Andrzej,Ksiuna(?),Dobrowolski,,"Antoni Haluski(?), Komisarz Starostwa Lubonickiego","Józefa Hulakinowa(?), Tytul. Sowietnikowa"
+260,710: 164об,1816-11-15,1816,М,Filip,,Kandrat,Marya,Baj,Morchowicze,Jakow Baj,Chwiedora Osykowa
+261,710: 164об,1816-11-25,1816,Ж,Katerzyna,,Adam,Warka,Łahojko,Stołpiszcze(?),Janko Kwietko(?),Jewchimija Czyżankowa
+262,710: 164об,1816-11-26,1816,М,Klim,,Jatnota(?),Marya,Michałap,Słobódka Mała,Sitko(?) Michałap,Zina Mamczycowa(?)
+263,710: 164об,1816-11-27,1816,М,Jakow,,Mina,Aksinija,Komar,Słoboda Pacowa,Harasim Komar,Tatjana Komarowa
+264,710: 165,1816-12-10,1816,М,Mikołaj,,Roman,Ahapa,Akulicz(?),Horodec(?),Sak Michałap,Aryna Kubanowa(?)
+265,710: 165,1816-12-23,1816,М,Ihnat,,Prokop,Usiuna(?),Baj,Morchowicze,Hryhor Areszko(?),Jewchimija Czyżankowa
+
+## Браки
+№,Лист,Дата,Год,Жених,Отец жениха,Жених: М/В,Невеста,Отец невесты,Невеста: Д/В,Жених откуда,Невеста откуда,Свидетели
+1,710: 201,1813-01-18,1813,Chalimon Howiełek(?),,,Paładzia Tarkanowa(?),,,Siurhiejewicze,Siurhiejewicze,Chwiedor; Ku[…]cam(?); Chama(?) Kaban(?)
+2,710: 201,1813-01-18,1813,Sawastyan Czyżanok,,,Ałona Awsiej[…]kowa(?),,,Siurhiejewicze,Siurhiejewicze,Mikołaj Czyżanok; Piatro Czyżanok
+3,710: 201,1813-01-18,1813,Andrej Jurkowiec,,,Ewa Czyżankowa,,,Słoboda Pacowa,Morchowicze,Panfił Kamar; Michał Jurkowiec
+4,710: 201,1813-01-18,1813,Józef Kamar,,,Adaria Michałapówna,,,Słoboda Pacowa,Słobódka Mała,Kirej Michałap; Nikifor Michałap
+5,710: 201,1813-01-18,1813,Jakow Chramowicz,,,Chadosia Jermakowa(?),,В,Słoboda Pacowa,Słoboda Pacowa,Amielan Chramowicz; Panfił Kamar
+6,710: 201,1813-01-18,1813,Teodor Hładkowicz,,,Jewdokia Chramowiczowa,,,Słoboda Pacowa,Słoboda Pacowa,Konstantyn Jerofonok(?); Maxim Jerofonok(?)
+7,710: 201об,1813-01-18,1813,Zachary Abus(?),,В,Domna Hetmaczykówna(?),,В,Morchowicze,Kozulicze,Bazil(?) Sawanowicz; Maysiej Kabruś
+8,710: 201об,1813-01-25,1813,Jan Kabłuk,,В,Maria Swirydowa,,В,Kozulicze,Kozulicze,Kurpiej(?) Kabrasigl(?); Anikiej Chramowicz
+9,710: 201об,1813-01-25,1813,Axion(?) Babrykowicz,,,Zuna(?) Babrykowiczowa,,,Kozulicze,Kozulicze,Jan Kabłuk; Atwachim(?) Wieciałek(?)
+10,710: 201об,1813-01-25,1813,Simion Hałowicz(?),,,Ahapa(?) Kimowiczowa(?) (Klimowiczowa?),,В,Stołpiszcze(?),Własowicze,Darofiej Klimowicz; Panfil Klimowicz
+11,710: 201об,1813-01-25,1813,Jan Biały,,,Warka Peczkówna(?),,,Stołpiszcze(?),Stołpiszcze(?),Hierypon(?) Akuszewicz; Panfil Pietrusz
+12,710: 201об,1813-01-25,1813,Leon Kamar,,,Ewa(?) Biahunowa(?),,,Słoboda Pacowa,Stołpiszcze(?),Jan Biały; Jan Chramowicz
+13,710: 201об,1813-02-01,1813,Harasim Karankiewicz(?),,,Parasia Parchomowiczowa,,,Ułanicze(?),Ochocicze(?),Michał Kuankiewicz(?); Jan Parchomowicz
+14,710: 201об,1813-02-01,1813,Leon Łopacinski(?),,,Ahafia Nickówna(?),,,Ochocicze(?),Ochocicze(?),Pilip Parchomowicz; Jan Parchomowicz
+15,710: 202,1813-02-01,1813,Sałum(?) Kamar,,,Maruta(?) Akuszewiczówna,,,Słoboda Pacowa,Stołpiszcze(?),Jan Chramowicz; Prakop Kamar
+16,710: 202,1813-02-01,1813,Roman Szylanek(?),,,Ahapa Kabanczykówna(?),,,Stołpiszcze(?),Stołpiszcze(?),Jan Chulic(?); Ściepan(?) Kamar
+17,710: 202,1813-02-01,1813,Marcin Sawanowicz,,,Parasia Haydukówna,,,Lubonicze,Lubonicze,Dziemian Pinczuk; Alexiej Czorny(?)
+18,710: 202,1813-02-01,1813,Iłła Karica(?),,,Maruta(?) Klimowiczówna,,,Kostrzyce(?),Własowicze,Daroch(?) Klimowicz; Mina(?) Karica(?)
+19,710: 202,1813-02-01,1813,Amielan Padalak(?),,,Paładzia Kwitkówna(?),,,Słoboda Pacowa,Stołpiszcze(?),Ihnat Padalak(?); Wasil Michałap
+20,710: 202,1813-02-01,1813,Pilip Łazakowicz,,,Malannia(?) Michałapówna,,,Słoboda Pacowa,Słobódka Mała,Łarko(?) Michałap; Pilip Łazakowicz
+21,710: 202,1813-02-01,1813,Hierypon(?) Mamczyc(?),,,Jowka Kamarówna(?),,,Słobódka Mała,Słoboda Pacowa,Kondrat Michałap; Jan Michałap
+22,710: 202,1813-02-01,1813,Chwiedor Czyżanok,,В,Jewchimia Łahoykówna,,,Morchowicze,Stołpiszcze(?),Leon Czyżanok; Mikołaj Czyżanok
+23,710: 202об,1813-02-17,1813,Taras Kamar,,В,Chadosia Czyżankówna,,,Słoboda Pacowa,Morchowicze,Usip(?) Kabruś; Zachar Baj
+24,710: 202об,1813-02-17,1813,Jan Drozdowicz(?),,,Chwiedora(?) Parchomowiczowa,,,Rudnia,Ochocicze,Hryhor Parchomowicz; […] Drozd
+25,710: 202об,1813-02-17,1813,Leon Kabik(?) (Babik?),,,Natalla(?) Parchomowiczówna(?),,,Rudnia,Ochocicze(?),Małach(?) Drozd; Hryhor Parchomowicz
+26,710: 202об,1813-02-17,1813,Prachor Akuszewicz,,В,Maruta(?) Sidorowiczowa,,В,Stołpiszcze(?),Stołpiszcze(?),Jakow Łahoyko(?); Stefan Kwieda(?)
+27,710: 202об,1813-04-26,1813,Dziemian(?) Czayk(?),,В,Hrypina Muraszkówna(?),,Д,Huta(?),Podrzecze,Barys Czayk(?); Panfil Kamar(?)
+28,710: 202об,1813-04-26,1813,Michał Haydukowicz,,М,Barbara(?) Bulikowiczówna(?),,Д,Lubonicze,Lubonicze,Chwiedor Sawanowicz; Makar Sawanowicz
+29,710: 202об,1813-04-26,1813,Iłła Czyżanok,,В,Chadosia Czyżankówna,,,Podrzecze,Podrzecze,Amielan Pitruszak(?); Cierech(?) Pitruszak(?)
+30,710: 203,1813-05-03,1813,Sciepan Klimowicz,,В,Audocia Ma[n]czarówna(?) (Hanczarówna?),,В,Własowicze,Własowicze,Parchom Klimowicz; Michał Klimowicz
+31,710: 203,1813-05-03,1813,Maciej(?) Areszko(?),,В,Ewa Kulakówna,,В,Morchowicze,Morchowicze,Bazyl Sawanowicz; Asip(?) Harasimowicz
+32,710: 203,1813-05-10,1813,Piotr Zaryn(?),,В,Ahapa Rożkówna(?),,В,Słobódka Mała,Własowicze,Michał Klimowicz; Parchom Klimowicz
+33,710: 203,1813-05-10,1813,Chwiedar Czorny(?),,,Prosia Czechowiczówna,,,Lubonicze,Własowicze,Hryhor Salanowicz(?) (Sawanowicz?); Sawasian(?) Drozd
+34,710: 203,1813-05-10,1813,Maksim(?) Kabruś,,М,Ahapa Swirydówna,,Д,Kozulicze,Kozulicze,Atrachim(?) Wiejeńka(?); Zacharja Bulak(?)
+35,710: 203,1813-05-10,1813,Mikita Biaczeński(?),,В,Stasia(?),,В,Kostrzyce(?),Kostrzyce(?),Anton Kaziełka(?); Bazyl Sawanowicz
+36,710: 203,1813-05-24,1813,Atanasy(?) Harasimowicz,,В,Uliania(?) Ma[…]arzychowa(?),,В,Podrzecze,Kozulicze(?),Asip Harasimowicz; Kuprey(?) Kabruś
+37,710: 203об,1813-05-24,1813,Chwiedar Łazanowicz(?),,В,Lukieria Łazanowiczówna(?),,В,Lubonicze,Lubonicze,Lauren(?) Sawanowicz; Chwiedar Sawanowicz
+38,710: 203об,1813-05-24,1813,Sawka Krawczonek(?),,,Chwiedora Repkówna(?) (Kepkówna?),,,Własowicze,Podrzecze,Mikołay Sawanowicz; Sciepan Bierzanin(?)
+39,710: 203об,1813-06-08,1813,Parenik(?) Uroda(?),,В,Hanna Awsianikówna,,В,Siurhiejewicze,Siurhiejewicze,Sciepan Awsianik; Chwiedar Kuban(?)
+40,710: 203об,1813-06-08,1813,Siłka(?) Michałap,,В,Maryna Supranionkówna,,В,Słobódka Mała,Kostrzyce(?),Janka Michałap; Chwiedar Sawanowicz
+41,710: 203об,1813-08-01,1813,Janka Michałap,,В,Alona Chramowiczówna,,В,Horodec(?),Słoboda Pacowa,Wasyl(?) Chramowicz; Jan[…](?) Chramowicz
+42,710: 203об,1813-08-01,1813,Janka Kaban(?),,,Chwiedora Kaziełkówna(?),,,,,Chama(?) Kapan(?); Janka Krawczonek
+43,710: 203об,1813-08-01,1813,Ahap(?) Kisiel(?),,,Chwiedora Komarówna,,,Kozulicze,Słoboda Pacowa,Leon(?) Kabruś(?); Janka Komar(?)
+44,710: 204,1813-08-01,1813,Hryszka Kaziełka(?),,В,Natalla Bierzanówna(?),,В,Kostrzyce(?),Kostrzyce(?),Ułas(?) Michałap; Janka Krawczonek
+45,710: 204,1813-08-01,1813,Amiellan Uroda(?),,В,Maryna Czorna,,В,Lubonicze,Lubonicze,Chwiedar Sawanowicz; Sawka Bai[…]on(?)
+46,710: 204,1813-08-13,1813,Dziemjan Aluszkiewicz(?),,В,Matania(?) Kuśmówna(?),,В,Stołpiszcze(?),Stołpiszcze(?),Chama Białun(?); Amiellan Chramowicz
+47,710: 204,1813-08-13,1813,Ułas Michałap,,В,Ahapa Komarowa,,В,Słobódka Mała,Słobódka Mała,Janka Michałap; Chama Michałap
+48,710: 204,1813-08-13,1813,Kondrat Akuszewicz,,В,Parasia Chramowiczówna,,В,Stołpiszcze(?),Stołpiszcze(?),Leon Sidorenko(?); Ihnat Kreda(?)
+49,710: 204,1813-08-13,1813,Leon Harasimowicz,,,Aryna Kaba[…]ówna(?) (Kabanówna?),,,Siurhiejewicze,Siurhiejewicze,Andrzej Borszcz(?); Kuźma Awsianik
+50,710: 204,1813-08-13,1813,Andrzej Białun(?),,,Adarja Aluszkiewiczowa(?),,,Stołpiszcze(?),Stołpiszcze(?),Niczypar Aluszewicz(?); Ihnat Kazieł(?)
+51,710: 204об,1813-08-13,1813,Samuel(?) Podwysoki(?),,В,Paładzia Haławiczówna(?),,,,,Ihnat Kreda(?); Leon Sidorowicz
+52,710: 204об,1813-08-25,1813,Filip Gabruś(?),,,Zienia Skiedówna(?),,,Kozulicze,Kozulicze,Zacharyj Bosak(?); Lewon Kabruś(?)
+53,710: 204об,1813-08-25,1813,Wasil Michałap,,,Parasia Haimanówna(?),,,Horodec(?),Słoboda Pacowa,Pawluk Werapaj(?); Charyton Chramowicz
+54,710: 204об,1813-08-25,1813,Hryhor Szapojka(?),,,Zienia Skiedówna(?),,,Kozulicze,Kozulicze,Wasil Swirydzionek; Kuprijan(?) Szapojka(?)
+55,710: 204об,1813-08-25,1813,Samuel(?) Michałap,,В,Ewa Komarówna,,,Słoboda Pacowa,Słoboda Pacowa,Nieścier(?) Padalak; Konstanty Akurynowicz(?)
+56,710: 204об,1813-08-29,1813,Adam Stryżycz(?),,,Wasla(?) Łahojkówna,,,Stołpiszcze(?),Stołpiszcze(?),Jakub Łahojka(?) (Łapojka?); Janka Kazicki(?)
+57,710: 204об,1813-08-29,1813,Amilian(?) Czyżyk(?),,В,Maryna Swirydzionkowa(?),,,Morchowicze,Kostrzyce(?),Sawastian Czyżyk(?); Mojsiej Baj
+58,710: 204об,1813-08-29,1813,Hryszka(?) Jaśkiewicz(?),,,Paładzia Drozdówna,,,Słoboda Pacowa,Słoboda Pacowa,Janka Chramowicz; Ihnat Padalak
+59,710: 205,1813-08-29,1813,Anaprej Biorzanin(?),,,Paraska Kazikowa(?),,В,Kostrzyce(?),Kostrzyce(?),Jakub Biorzanin(?); Ulana(?) Kazicka(?)
+60,710: 205,1813-08-29,1813,Kuprijan Michałap,,В,Zienia Michedzkówna(?),,,Słobódka Mała,Siurhiejewicze,Jaumien Michałap; Janka Michałap
+61,710: 205,1813-08-29,1813,Zmicier(?) Baszur(?),,,Chwiedora Tarkanówna,,,Siurhiejewicze,Kostrzyce(?),Chwiedar Kaban; Kuźma Ausianik
+62,710: 205,1813-08-29,1813,Sidar Michałap,,,Aryna Sawanowiczówna,,,Słobódka Mała,Słobódka Mała,Janka Michałap; Parchom Michałap
+63,710: 205,1813-09-12,1813,Ałaxiej Kamar,,,Paładzia Michałapówna,,,Słoboda Pacowa,Słobódka Mała,Siamion Kamar; Kupryj Wapuniewicz(?)
+64,710: 205,1813-09-12,1813,Chama(?) Michałap,,В,Aryna Kazikowa(?),,,Słobódka Mała,Kostrzyce(?),Janka Michałap; Kondrat Michałap
+65,710: 194,1814-07-20,1814,Hryszko Łazakowicz,,В,Audzinka(?) Komarowa,,В,Słoboda Pacowa,Słoboda Pacowa,Charyton Akujonek(?) (Akuszonek?); Chwiedor Kamar(?)
+66,710: 194,1814-07-20,1814,Janko Kaban(?),,В,Chima Tarkanowa,,,Siurhiejewicze(?),Siurhiejewicze(?),Andrey Borsza(?); Wieromiey Urod(?)
+67,710: 194,1814-07-20,1814,Danila Sawanowicz,,,Fedora Haydukowna,,,Lubonicze,Lubonicze,Dzienis Pinczuk; Cieraszko(?) Iwanowicz
+68,710: 194,1814-07-25,1814,Andrej Parchomowicz,,,Fiedora Haydienkowna(?) (Haydukowna?),,,Ochocicze,Ochocicze,Zmicier Parchomowicz; Nieścier(?) Nikiforow
+69,710: 194,1814-07-25,1814,Amilian(?) Haydukowicz,,,Prosia Sawanowiczowna,,,Lubonicze,Lubonicze,Patap Sawanowicz; Siamion Kamar
+70,710: 194,1814-07-25,1814,Nazar Klimowicz,,,Prosia Krawczonkowa(?),,,Własowicze(?),Własowicze(?),Niczypor Samusionok(?); Darosz(?) Klimowicz
+71,710: 194,1814-07-25,1814,Sał[…](?) Kreczek(?),,В,Aryna(?) Horochowa,,В,Stołpiszcze(?),Słoboda Pacowa,Dziemjan Akuszewicz; Sylwester Hlasko
+72,710: 194,1814-07-25,1814,Sciepan Michałap,,В,Marya Węgłowska(?),,В,Słobódka Mała,Własowicze,Leon Michałap; Larko Michałap(?)
+73,710: 194об,1814-08-23,1814,Cierszko(?) Sawonowicz,,В,Axinia Czorna,,,Lubonicze,Lubonicze,Wasil Sawanowicz; Onufry Zołobnowicz(?)
+74,710: 194об,1814-08-23,1814,Janko Kamar,,В,Prosia Komarowa,,,Słoboda Pacowa,Słoboda Pacowa,Ihnat Podalak; Harasim Komar
+75,710: 194об,1814-08-23,1814,Paweł Kusicki,,,Wiera Sawanowicz[owa](?),,,Horodec(?),Słobódka Mała,Jakup Drozdowicz; Maxim P[…]ny(?)
+76,710: 194об,1814-08-23,1814,Mina(?) Jurkowiec(?),,М,Luniera(?) (Lukiera?) Czyżankowa,,Д,Słoboda Pacowa,Morchowicze,Maciey Jurkowicz; Pietro Czyżanok
+77,710: 194об,1814-09-18,1814,Dziemian Komar,,,Łaima(?) Michałapowna,,,Słoboda Pacowa,Horodec(?),Prokop Kamar; Alaxiey Kamar
+78,710: 194об,1814-09-18,1814,Jan Czyżanok,,,Taciana Areszkowna,,,Morchowicze,Morchowicze,Józef Swirydzionek; Piotr Czyżanok
+79,710: 194об,1814-09-18,1814,Chariton(?) Swirydzionek,,В,Zina(?) Rosionowa(?),,В,Kozulicze,Kozulicze,Kiryy(?) Bułak; Janko Okulicz
+80,710: 195,1814-09-20,1814,Paweł(?) Czayło(?),,,Taciana Areszkowna,,,Huta(?),Morchowicze,Hryhor Areszko; Borys Czyżanok
+81,710: 195,1814-09-20,1814,Pilip Łazakowicz,,В,Akira(?) Komarowa,,,Słoboda Pacowa,Słoboda Pacowa,Dawyd Chramowicz; Michał Komar
+82,710: 195,1814-09-20,1814,Ułas Michałap,,,Ahapa Kazielkowna,,,Horodec(?),Kostrzyce(?),Ihnat Padalak; Janko Michałap
+83,710: 195,1814-09-20,1814,Ułas Priazonek(?) (Priazonka?),,,Alona Maximowna,,,Stołpiszcze(?),Stołpiszcze(?),Tomasz Skrypicyka(?); Wasil Priazonka(?)
+84,710: 195,1814-10-01,1814,Adam Kamar,,,Taciana Krawczonkowa,,,Słoboda Pacowa,Morchowicze,Jan(?) Łahoyko; Paweł Chramowicz
+85,710: 195,1814-10-01,1814,Michał Michałap,,,Fekła Michałapowna,,,Słobódka Mała(?),Słobódka Mała(?),Janko Łahoyko; Janko Michałap
+86,710: 195,1814-10-18,1814,Janko Kaziel(?),,В,Michałapowa,,В,Kostrzyce(?),Słobódka Mała,Janko Drozdowicz; Fil(?) Chramowicz
+87,710: 195,1814-10-18,1814,Konon Michałap,,,Domna Kusicka,,,Horodec(?),Horodec(?),Kondrat Michałap; Alaxiey Michałap
+88,710: 195об,1814-11-01,1814,Pilip Magluk(?),,М,Ahapa(?) Komarowa,,Д,Stołpiszcze(?),Słoboda Pacowa,Wasil Priazonka(?); Nicz[…] Akuszewicz
+89,710: 195об,1814-11-01,1814,Atrachim Kusicki,,М,Daria Michałapowa,,Д,Horodec(?),Słobódka Mała,Amiellan(?) Michałap; Janko Michałap
+90,710: 178,1815-01-10,1815,Jawdakim Aleuticz(?),,,Julianna Bajtatówna(?),,,Horodec(?),Kozulicze,Justyn Kusic(?); Daroch(?) Klimowicz
+91,710: 178,1815-01-10,1815,Siemion Bielkiewicz(?),,,Lukierya Czaykówna,,,Lubonicze,Huta(?),Cit Haydukowicz; Mikołaj Czayka
+92,710: 178,1815-01-10,1815,Prakop Jeroszonek,,В,Chrystyna Samuytowiczowa,,В,,,Sawka Krawczonek; Cit Jeroszonek
+93,710: 178,1815-01-18,1815,Samuel Michałap,,,Maryna Komarówna,,,Słobódka Mała,Słoboda Pacowa,Janek Michałap; Maxim Michałap
+94,710: 178,1815-01-18,1815,Cit Czayka(?),,,Aryna Kostowska(?),,,Kozulicze,Kozulicze,Maysiej Bobrykowicz; Karp Szapaczka(?)
+95,710: 178об,1815-01-18,1815,Jakow Samuytowicz,,,Hanna Kabrusiówna,,,Własowicze,Własowicze,Niczypor Samuitowicz; Pawluk Klimowicz
+96,710: 178об,1815-01-18,1815,Kirej(?) Michałap,,,Matruna Komarówna,,,Słobódka Mała,Słoboda Pacowa,Hawryło Bayruczonek(?); Niczypor Michałap
+97,710: 178об,1815-01-21,1815,Mikita Ausianik,,,Zina(?) Krawczonkowa,,,Siurhiejewicze,Siurhiejewicze,Hryhor Hryczonek; Kuźma Tarkan(?)
+98,710: 178об,1815-01-21,1815,Hryhor Harasimowicz,,,Justyna Czaykówna,,,Podrzecze,Podrzecze,Harasim Harasimowicz; Pietr Harasimowicz
+99,710: 178об,1815-01-21,1815,Andrej Pinczuk,,,Ahapa Drozdówna,,,Lubonicze,Lubonicze,Patap Pinczuk; Karnij(?) Sawanowicz
+100,710: 178об,1815-01-21,1815,Marcin Razumeyko(?),,,Natalla Usawiczowa(?),,,Kostrzyce(?),Słoboda Pacowa,Pietraszek Sawanowicz; Ihnat Pinczuk
+101,710: 179,1815-01-28,1815,Hryhor Nowicki,,,Aryna Sawanowiczowa,,,Lubonicze,Lubonicze,Sawastian(?) Drozd; Janek Waszkiewicz(?)
+102,710: 179,1815-01-28,1815,Andrej Kamar,,,Marya Michałapówna,,,Słoboda Pacowa,Słobódka Mała,Karp Sawanowicz; Siemion Kamar
+103,710: 179,1815-01-28,1815,Leon Pinczuk,,,Paładzia(?) Sawanowiczowa,,,Lubonicze,Lubonicze,Karp Sawanowicz; Ihnat Pinczuk
+104,710: 179,1815-01-28,1815,Akula(?) Baj,,,Domna Areszkówna,,,Morchowicze,Morchowicze,Asip Atyka(?); Alexiej Areszko(?)
+105,710: 179,1815-01-28,1815,Hryhor Hryczonek,,,Katiryna Maglujówna(?),,,Siurhiejewicze,Słoboda Pacowa,Naum Hryczonek; Zachar Waszkiewicz(?)
+106,710: 179,1815-04-26,1815,Siemion Leytaronek(?),,,Audocia Wasilewska,,,Stołpiszcze(?),Słoboda Pacowa,Andrej Biahun; Chwiedor Sawanowicz
+107,710: 179,1815-04-26,1815,Paweł Jackiewicz(?),,,Justyna Drozdowa,,,Słoboda Pacowa,Huta(?),Janek Chramowicz; Harasim Kamar
+108,710: 179об,1815-04-??,1815,Adam Kabruś,,,Parasia Pieczonkowa(?),,,Kozulicze,Kozulicze,Alisiej(?) Szapatka(?); Zacharya Kutach(?)
+109,710: 179об,1815-04-??,1815,Samuyl(?) Michałap,,,Zilina(?) Drozdowa,,,Słobódka Mała,Słoboda Pacowa,Kondrat Michałap; Chwiedor Sawanowicz
+110,710: 179об,1815-05-03,1815,Onofry Parchomowicz,,,Ahapa Niekowa(?),,,Ochocicze,Ochocicze,Chwiedor Parchomowicz; Stefan Mieleszkiewicz(?)
+111,710: 179об,1815-05-03,1815,Isak Truchan,,,Chwiedora Biahunowa,,,Morchowicze,Morchowicze,Asip Atyk(?); Nieścier Baj
+112,710: 179об,1815-05-10,1815,Maxim Kied(?),,,Katiryna Pieczonkowa,,,Kozulicze,Kozulicze,Kirej Butak(?); Awram Sawanowicz
+113,710: 179об,1815-05-10,1815,Franciszek Kamiński,,,Darya Parchomowiczówna,,,Ochocicze,Ochocicze,Mikołaj Parchomowicz; Andrej Galiński
+114,710: 179об,1815-09-04,1815,Siemion Parchomowicz,,,Paraska(?) Bajarczonkówna,,,Ochocicze,Rudnia,Pilip Parchomowicz; Zmitro Bajarczonek
+115,710: 180,1815-09-14,1815,Janko Biahun(?),,,Darya Sawanowiczowa,,,Stołpiszcze(?),Morchowicze,Niczypor Akuszewicz; Pietr Czyżanok
+116,710: 180,1815-09-21,1815,Janko Kamar,,,Natalla Komarówna,,,Słoboda Pacowa,Słoboda Pacowa,Dawyd Chramowicz; Naum Tarkan
+117,710: 180,1815-09-26,1815,Sierhiej Michałap,,,Audocia Rusiecka,,,Horodec(?),Horodec(?),Pawluk Rusiecki; Isak Michałap
+118,710: 180,1815-10-01,1815,Karniej Klimowicz,,,Hanna Jeroszonkowa(?),,,Własowicze,Własowicze,Charyton Klimowicz; Daroch Klimowicz
+119,710: 180,1815-10-06,1815,Kirej Awsianik,,,Chwiedora Czyżankówna,,,Siurhiejewicze,Morchowicze,Sciepan Awsianik; Sawascian Awsianik
+120,710: 180,1815-10-06,1815,Hryhor Czorny,,,Nasta Haydukówna,,,Lubonicze,Lubonicze,Chwiedar Sawanowicz; Ciereszko Sawanowicz
+121,710: 180,1815-10-06,1815,Ihnat Klimowicz,,,Hanna Jeroszonkowa(?),,,Własowicze,Własowicze,Daroch Klimowicz; Niczypor Sawanowicz
+122,710: 180об,1815-10-13,1815,Pawłuk Drozdowicz,,,Prosia Łazakowa,,,Kostrzyce(?),Lubonicze,Chwiedor Kamar; Kondrat Drozd
+123,710: 180об,1815-10-13,1815,Andrzej Kamiński,,,Prosia Nichówna(?),,,Ochocicze,Ochocicze,Janko Gałinski(?); Kondrat Nichowicz(?)
+124,710: 180об,1815-10-13,1815,Teodor(?) Pyumski(?),,,Matruna Jurzonkówna(?),,,Ochocicze,Ochocicze,Piotr(?) Kamiński; Kirej Gałinski
+125,710: 180об,1815-10-20,1815,Chalimon Komar,,,Darya Haemanówna(?),,,Słoboda Pacowa,Słoboda Pacowa,Jakow Kamar; Zachary Kamar
+126,710: 180об,1815-10-20,1815,Akut(?) Akulicz(?),,,Chwiedora Bierzanówna(?),,,Horodec(?),Kostrzyce(?),Janko Stryżal(?); Zachary Baj
+127,710: 180об,1815-10-28,1815,Janko Łajło(?),,,Juliana(?) Czyżanówna(?),,,Stołpiszcze(?),Morchowicze,Jakow Łakojko(?); Janko Kurełko(?)
+128,710: 180об,1815-10-28,1815,Maxim Tarkan,,,Akapa Supronówna,,,Siurhiejewicze,Kostrzyce(?),Wasil Łazukowicz; Paltier(?) Sawanowicz
+129,710: 181,1815-10-28,1815,Karpiej Michałap,,,Taciana(?) Mamiczycówna(?),,,Słobódka Mała,Słobódka Mała,Łatko(?) Michałap; Pietr(?) Framowicz
+130,710: 181,1815-10-28,1815,Damian(?) Jurkowicz,,,Maruta Komarówna,,,Słoboda Pacowa,,Kuźma Jurkowicz; Prakop Komar
+131,710: 181,1815-11-07,1815,Janko Akulicz(?),,,Chwiecia(?) Rusiecka,,,Horodec(?),Horodec(?),Jakow Rusiecki; Wasil Rusiecki
+132,710: 181,1815-11-07,1815,Justyn Pietrusz,,,Zienia(?) Czyżankowa,,,Podrzecze,Podrzecze,Hawryło Pietruszko(?); Klim Pietrusz
+133,710: 181,1815-11-07,1815,Zachary Zyngutowicz(?),,,Parasia Pietruszowa,,,Podrzecze,Podrzecze,Ciereszko Akulicz(?); Barys Czyżanok
+134,710: 181,1815-11-14,1815,Ihnat Sawanowicz,,,Chwera(?) Anapkówna(?),,,Lubonicze,Lubonicze,Adam Sawanowicz; Dzienis Pinczuk
+135,710: 181,1815-11-14,1815,Anisko(?) Szapałko(?),,,Jewka Gabrusiówna(?),,,Kozulicze,Kozulicze,Maysiej(?) Babrykowicz; Chwiedor Sawanowicz
+136,710: 181об,1815-11-14,1815,Adam Kubowski(?),,,Praxeda Anoszkówna(?),,,Bobruysk,Lubonicze,Tomasz Prywatowicz; Jan Jerosz(?)
+137,710: 181об,1815-11-14,1815,Jakub Czerniawski,,,Apolonia Ałaszkówna(?),,Д,Siurhiejewicze,Lubonicze,Felicjan Zdanowicz; Paweł Czerniawski
+138,710: 166,1816-01-21,1816,Jakow Tarkan,,,Marya Kabanowa,,,Siurhiejewicze,Siurhiejewicze,Kuźma Tarkan; Patap Awsianik
+139,710: 166,1816-01-21,1816,Józef Supranionek,,,Parasia Jaroszonkowa,,,Własowicze,Własowicze,Janek Michałap; Jesip Supranionek
+140,710: 166,1816-01-21,1816,Adam Michałap,,,Katiryna(?) Okuliczowa,,,Horodec(?),Horodec(?),Amilan Michałap; Jasko Michałap
+141,710: 166,1816-01-28,1816,Bonedyś(?) Michałap,,,Akśinja Michałapowa,,,Słobódka Mała,Słobódka Mała,Leon Michałap; Janek Michałap
+142,710: 166об,1816-01-28,1816,Leon Szaramkiewicz(?),,,Ewa Burzaninowa(?),,,Kostrzyce(?),Kostrzyce(?),Chalimon Borkowski; Kandrat Drazd
+143,710: 166об,1816-01-30,1816,Charyton Awsianik,,,Katiryna(?) Tarkanówna,,,Siurhiejewicze,Siurhiejewicze,Illa Tarkan; Patap Awsianik
+144,710: 166об,1816-01-30,1816,Janek Bajuń(?),,,Harpina Sawanówna,,,Lubonicze,Lubonicze,Cit Haydukowicz; Hryhor Sawanowicz
+145,710: 166об,1816-09-27,1816,Małaszek Akulicz,,,Łukirja Komarówna,,,Słoboda Pacowa,Słoboda Pacowa,Roman Akulicz; Mikita Kamar
+146,710: 166об,1816-09-27,1816,Sawasjan Czyżanok,,В,Uljinja(?) Michałapowa,,В,Własowicze,Własowicze,Mikołaj Czyżanok; Łukjan Babrykowicz
+147,710: 167,1816-09-27,1816,Chwiedos Michałap,,,Maruta Tarkanowa,,,Kozulicze,Kozulicze,Alisij Szapoczek(?); Fedor Sałanowicz(?) (Sawanowicz?)
+148,710: 167,1816-10-01,1816,Juwmen Mamyc(?),,,Maruta Łazakowiczowa,,,Słoboda Pacowa,Słoboda Pacowa,Sciepan Komar; Adam Padalak(?)
+149,710: 167,1816-10-01,1816,Amilan Akulicz,,,Jawcha Komarówna,,,Słoboda Pacowa,Słoboda Pacowa,Pauluk Chramowicz; Ihnat Padalak
+150,710: 167,1816-10-01,1816,Jakim Kisilow(?),,,Ahapa Babrykówna,,,Kozulicze,Kozulicze,Astap Kisil(?); Leon Kabruś
+151,710: 167,1816-10-15,1816,Hawryła Michałap,,В,Chwora(?) Michałapówna,,,Słobódka Mała,Słobódka Mała,Majsiej Sawanowicz; Ławren Michałap
+152,710: 167об,1816-10-15,1816,Hryhor Kamar,,,Audaja(?) Kubanczykowa(?) (Rubanczykowa?),,,Horodec(?),Horodec(?),Asip Chramowicz; Chwiedor Sawanowicz
+153,710: 167об,1816-10-15,1816,Janek Michałap,,,Maruta Michałapówna,,,Słobódka Mała,Słobódka Mała,Maksim Michałap; Władyś(?) Michałap
+154,710: 167об,1816-10-23,1816,Simjon Jaroszonek,,,Katiryna(?) Swirydówna,,,Kozulicze,Kozulicze,Samuś Klimowicz; Harnij(?) Klimowicz
+155,710: 167об,1816-10-23,1816,Hryhor Michałap,,,Parasia Mikuliczówna,,,Horodec(?),Horodec(?),Małaszek Awsianik; Janek Michałap
+156,710: 167об,1816-10-23,1816,Bazyl Sawanowicz,,В,Nastazja Krawczonkowa,,В,Morchowicze(?),Morchowicze(?),Aleksij Areszek(?); Chwiedor Sawanowicz
+157,710: 168,1816-10-23,1816,Maisiej(?) Czyżanok,,,Alona Komarówna,,,Słoboda Pacowa,Słoboda Pacowa,Kaspij(?) (Karpij?) Waszukiewicz(?); Pawel Hayko(?) (Cayko?)
+158,710: 168,1816-10-29,1816,Chwiedor Kupiuk(?) (Kusiuk?),,,Maruta Padalakowa,,,Słoboda Pacowa,Słoboda Pacowa,Pawluk Kupiuk(?) (Kusiuk?); Wasil Michałap
+159,710: 168,1816-10-29,1816,Sawasijan(?) Klimowicz,,,Ulana Czyżankowa,,,Morchowicze,Morchowicze,Charyton Klimowicz; Nazar Klimowicz
+160,710: 168,1816-10-29,1816,Łahoj(?) Michnidzok(?),,,Ewa Kabanówna,,,Siurhiejewicze(?),Siurhiejewicze(?),Kuźma Awsianik; Zmitko Barszcz(?)
+161,710: 168,1816-11-01,1816,Charłan(?) Warapaj,,,Tayana Akuliczówna,,,Horodec(?),Horodec(?),Pawluk Kupiuk(?) (Kusiuk?); Jakow Warapaj
+162,710: 168об,1816-11-01,1816,Mikołaj Sałanowicz(?),,,Tayana Klimowiczówna,,,Własowicze,Własowicze,Niczyper(?) Samuyłowicz(?); Julian Borkowski
+163,710: 168об,1816-11-01,1816,Simjon Chaniak(?),,В,Nastazja Parchomowiczówna,,,Ochocicze,Ochocicze,Faryjon(?) (Laryjon?) Parchomowicz; Pilip Parchomowicz
+164,710: 168об,1816-11-08,1816,Kandrat Baj,,,Nasta Szapoczkówna,,,Kozulicze,Kozulicze,Łukjan Czyżanok; Simjon Swirydzik(?)
+165,710: 168об,1816-11-08,1816,Awsiej(?) Swirydzik(?),,,Maruta Klimowiczówna,,,Własowicze,Własowicze,Prakop Kabruś; Janko Babrykowicz
+166,710: 168об,1816-11-08,1816,Adam Kaziuk(?),,,Parasia Audziejewiczówna,,,Kostrzyce(?),Kostrzyce(?),Samuś Audziejewicz; Simjon Audziejewicz
+167,710: 169,1816-11-08,1816,Anisko Akuszewicz(?),,,Maruta Hołowiczówna(?),,,Stołpiszcze(?),Stołpiszcze(?),Andrij Bichun(?); Niczyper Akuszewicz(?)
+
+## Погребения
+№,Лист,Дата,Год,Пол,Умерший,Возраст,Деревня,Причина смерти
+1,710: 206,1813-01-01,1813,М,Chwiedar Czyżonok(?),80(?),Morchowicze (кладб.),
+2,710: 206,1813-01-01,1813,М,Leon Czyżonok(?),49(?),Morchowicze (кладб.),
+3,710: 206,1813-01-03,1813,М,Pilip(?) Sidorczyk,26,Stołpiszcze(?) (кладб.),
+4,710: 206,1813-01-04,1813,М,Banadyś(?) Sawanowicz,30,Lubonicze (кладб.),
+5,710: 206,1813-01-04,1813,М,Maysiej Sawanowicz,39(?),Lubonicze (кладб.),
+6,710: 206,1813-01-04,1813,Ж,"Parasja(?), żona Chwiedara Świrydzionka",47,Kozulicze (кладб.),
+7,710: 206,1813-01-06,1813,М,Michał Michałap(?),43,Słobódka Mała (кладб.),
+8,710: 206,1813-01-07,1813,Ж,"Maryna, żona Hauryły(?) Parchomowicza",23,Ochocicze (кладб.),
+9,710: 206,1813-01-07,1813,Ж,"Ahapa(?), wdowa(?)",70,Siurhiejewicze (кладб.),
+10,710: 206об,1813-01-08,1813,М,Michał Michałap,30,Słobódka Mała (кладб.),
+11,710: 206об,1813-01-09,1813,М,"Michał, syn Ławrena Sawanowicza",25,Lubonicze (кладб.),
+12,710: 206об,1813-01-10,1813,Ж,"Harpina, żona Ciereszki Sawanowicza",30,Lubonicze (кладб.),
+13,710: 206об,1813-01-10,1813,М,"Sazon, syn Ławrena Sawanowicza",14,Lubonicze (кладб.),
+14,710: 206об,1813-01-11,1813,Ж,Jowha(?) Łahoykowna(?),65,Stołpiszcze(?) (кладб.),
+15,710: 206об,1813-01-11,1813,Ж,Prosia Świrydzionkowa(?),80,Stołpiszcze(?) (кладб.),
+16,710: 206об,1813-01-11,1813,Ж,"Ziena, żona Pauluka Galimskiego(?)",47,Ochocicze (кладб.),
+17,710: 206об,1813-01-12,1813,Ж,Ałona Michała Sawanowicza (żona?),20,Lubonicze (кладб.),
+18,710: 206об,1813-01-13,1813,М,Paula(?) Czorny(?),20,Lubonicze (кладб.),
+19,710: 206об,1813-01-14,1813,М,Wasil Michałap,30,Słobódka Mała (кладб.),
+20,710: 206об,1813-01-14,1813,М,Hryszka(?) Klimowicz,40,Własowicze (кладб.),
+21,710: 206об,1813-01-14,1813,М,Hauryła Parchomowicz,36,Ochocicze (кладб.),
+22,710: 207,1813-01-15,1813,М,"Chwiedor, syn Atryszki(?) Parchomowicza",4 мес.,Ochocicze (кладб.),
+23,710: 207,1813-01-15,1813,Ж,Nastasja Parchomowiczowna,80,Ochocicze (кладб.),
+24,710: 207,1813-01-16,1813,Ж,"Ahapa, córka Atrapa(?) Kabana",16,Ochocicze(?) (кладб.),
+25,710: 207,1813-01-17,1813,Ж,"Pałahija(?), żona Atryszki(?) Parchomowicza",26(?),Ochocicze (кладб.),
+26,710: 207,1813-01-18,1813,М,Kit(?) Literonak(?),70,Stołpiszcze(?) (кладб.),
+27,710: 207,1813-01-18,1813,М,"Leon, syn Siemiona Atrapowicza(?)",1,Stołpiszcze(?) (кладб.),
+28,710: 207,1813-01-19,1813,М,Jarmoł Serypiuszcz(?),40,Stołpiszcze(?) (кладб.),
+29,710: 207,1813-01-20,1813,М,"Chwiedar, syn Chwiedara Świrydzyka(?)",1,Kozulicze (кладб.),
+30,710: 207,1813-01-21,1813,Ж,"Ahapa, córka Janki Parchomowicza",3,Ochocicze (кладб.),
+31,710: 207,1813-01-22,1813,Ж,"Marka(?), córka Jana(?) Parchomowicza",2,Ochocicze (кладб.),
+32,710: 207,1813-01-23,1813,М,Ihnat(?) Klimowicz,30,Własowicze (кладб.),
+33,710: 207,1813-01-24,1813,Ж,"Marta, żona Makara Sawanowicza",60,Lubonicze (кладб.),
+34,710: 207,1813-01-25,1813,М,"Ułas(?), syn Janki Kwiatki(?)",1,Stołpiszcze(?) (кладб.),
+35,710: 207,1813-01-26,1813,М,Pauluk Kwiatka,50,Stołpiszcze(?) (кладб.),
+36,710: 207об,1813-01-27,1813,М,Michey(?) Sawanowicz,23,Lubonicze (кладб.),
+37,710: 207об,1813-01-28,1813,М,Siamion(?) Hayduronicz(?),60,Lubonicze (кладб.),
+38,710: 207об,1813-01-28,1813,Ж,Nascinka(?) Kiedkowna(?),67(?),Stołpiszcze(?) (кладб.),
+39,710: 207об,1813-01-29,1813,Ж,"Lukierja, żona Harasima",30,Podrzecze (кладб.),
+40,710: 207об,1813-02-01,1813,Ж,Paraska,60(?),Słobódka Mała (кладб.),
+41,710: 207об,1813-02-02,1813,М,"Paulua(?), syn Chwiedara Parchomowicza",1,Ochocicze (кладб.),
+42,710: 207об,1813-02-03,1813,М,Jarmoł Parchomowicz,40,Ochocicze (кладб.),
+43,710: 207об,1813-02-03,1813,Ж,"Chwiesia, żona Mikity Ausianika",30,Siurhiejewicze (кладб.),
+44,710: 207об,1813-02-04,1813,Ж,"Marka, córka Anikieja(?) Biahana(?)",1,Stołpiszcze(?) (кладб.),
+45,710: 207об,1813-02-05,1813,М,Kondrat Parchomowicz,56(?),Ochocicze (кладб.),
+46,710: 207об,1813-02-06,1813,Ж,"Ziena, żona Mikołaja Jurkowca",23,Ochocicze (кладб.),
+47,710: 207об,1813-02-06,1813,Ж,"Taciana, córka Mikołaja Jurkowca",3 мес.,Ochocicze (кладб.),
+48,710: 208,1813-02-06,1813,Ж,Aufimia(?) Kwietrawna(?),70,Stołpiszcze(?) (кладб.),
+49,710: 208,1813-02-08,1813,М,"Chwiedar, syn Andreja(?) Biahuna(?)",2,Stołpiszcze(?) (кладб.),
+50,710: 208,1813-02-08,1813,Ж,"Łukierja, żona Kireja(?) Michałapa",30,Słobódka Mała (кладб.),
+51,710: 208,1813-02-09,1813,М,Dziemjan Michałap,67,Słobódka Mała (кладб.),
+52,710: 208,1813-02-10,1813,М,"Josip, syn Tomasza Padowskiego(?)",1,Stołpiszcze(?) (кладб.),
+53,710: 208,1813-02-12,1813,М,Radziwon Padalak(?),18,Stołpiszcze(?) (кладб.),
+54,710: 208,1813-02-12,1813,Ж,Anna Kwietrowa(?),85,Stołpiszcze(?) (кладб.),
+55,710: 208,1813-02-13,1813,М,Józef Bieliczowicz(?),46,Lubonicze (кладб.),
+56,710: 208,1813-02-14,1813,Ж,"Ewa(?), żona Saczki(?) Baciury(?)",50,Lubonicze (кладб.),
+57,710: 208,1813-02-15,1813,Ж,Hanna Drozdowna,80,Lubonicze (кладб.),
+58,710: 208,1813-02-15,1813,Ж,"Nattala, żona Akuszewicza(?)",33(?),Stołpiszcze(?) (кладб.),
+59,710: 208об,1813-02-16,1813,М,Kuryła Parchomowicz,30,Ochocicze (кладб.),
+60,710: 208об,1813-02-17,1813,М,"Siamion, syn Iwana Parchomowicza",4,Ochocicze (кладб.),
+61,710: 208об,1813-02-18,1813,Ж,"Chryścina, żona Karpieja Michałapa",39(?) (34?),Słobódka Mała (кладб.),
+62,710: 208об,1813-02-19,1813,Ж,"Axinia, żona Cierepija(?) Michałapa",36(?) (30?),Słobódka Mała (кладб.),
+63,710: 208об,1813-02-20,1813,Ж,"Wira, żona Ausieja Michałapa",83(?) (33?),Słobódka Mała (кладб.),
+64,710: 208об,1813-02-20,1813,М,Hryhor Łazarowicz,50,Lubonicze (кладб.),
+65,710: 208об,1813-02-21,1813,Ж,"Ałona, żona Kuryły Parchomowicza",20,Ochocicze (кладб.),
+66,710: 208об,1813-02-22,1813,М,"Alaxiej, syn Józefa Bielinowicza(?)",13,Lubonicze (кладб.),
+67,710: 208об,1813-02-23,1813,М,"Wasil, syn Józefa Sawanowicza(?)",1 мес.(?),Lubonicze (кладб.),
+68,710: 208об,1813-02-24,1813,Ж,"Nastasia, córka Kuryły Parchomowicza",1,Ochocicze (кладб.),
+69,710: 208об,1813-02-24,1813,Ж,"Kaciaryna, córka Filipa Parchomowicza(?)",1,Słobódka Mała (кладб.),
+70,710: 208об,1813-02-25,1813,М,Janka(?) Parchomowicz,40,Słobódka Mała (кладб.),
+71,710: 208об,1813-02-26,1813,Ж,"Ziena, żona Daniły Jurkowca",23,Stołpiszcze(?) (кладб.),
+72,710: 209,1813-02-27,1813,Ж,"Hanna, żona Prachora Akuszewicza",,Stołpiszcze(?) (кладб.),
+73,710: 209,1813-02-28,1813,М,Kuzma Skrypieczka(?),12,Stołpiszcze(?) (кладб.),
+74,710: 209,1813-02-28,1813,М,Michał Michałap,40,Słobódka Mała (кладб.),
+75,710: 209,1813-02-28,1813,Ж,"Łukierja(?), żona Kireja(?) Michałapa",27,Słobódka Mała (кладб.),
+76,710: 209,1813-02-28,1813,М,Chwiedar Czyżenow(?),70,Morchowicze (кладб.),
+77,710: 209,1813-02-28,1813,М,Taras Axion(?),40,Morchowicze (кладб.),
+78,710: 209,1813-02-29,1813,Ж,A[…]pina(?) (Agrypina?) Czyżenkowa(?),70,Morchowicze (кладб.),
+79,710: 209,1813-02-29,1813,Ж,"Aksinia(?), żona Asipa(?) Harasimowicza",34,Podrzecze (кладб.),
+80,710: 209,1813-02-29,1813,Ж,"Ullana, córka Antona Pietruszy(?)",5,,
+81,710: 209,1813-02-29,1813,Ж,"Matruna, żona Asipa",36,Kozulicze (кладб.),
+82,710: 209,1813-02-29,1813,Ж,Euchienja(?) Michałapowa,28,Podrzecze (кладб.),
+83,710: 209,1813-02-29,1813,Ж,"Matruna, żona Kastusia(?) Baja(?)",61(?),Horodec(?) (кладб.),
+84,710: 209об,1813-02-29,1813,Ж,"Jeuda(?), córka Piotra Harasimowicza",4,Podrzecze (кладб.),
+85,710: 209об,1813-03-01,1813,М,Janka Aufimik(?),25,Siurhiejewicze (кладб.),
+86,710: 209об,1813-03-01,1813,М,Parchom Urod(?),30,Siurhiejewicze (кладб.),
+87,710: 209об,1813-03-01,1813,М,Jakow Kazok(?),40,Własowicze (кладб.),
+88,710: 209об,1813-03-01,1813,М,Maxim Kaziek(?),30,Własowicze (кладб.),
+89,710: 209об,1813-03-01,1813,М,Maciej(?) Sarapionak(?),44,Własowicze (кладб.),
+90,710: 209об,1813-03-01,1813,М,"Michał, syn Maxima Czajki(?)",16,Horodec(?) (кладб.),
+91,710: 209об,1813-03-01,1813,М,"Citon(?), syn Pauluna Czajki(?)",9,Huta(?) (кладб.),
+92,710: 209об,1813-03-01,1813,М,Niczypar Michałap,70,Słobódka Mała(?) (кладб.),
+93,710: 209об,1813-03-02,1813,М,"Dawyd, syn Astapa Tarasionka",23,Własowicze (кладб.),
+94,710: 209об,1813-03-02,1813,М,"Prachor, syn Maxima Kozki(?)",2,Własowicze (кладб.),
+95,710: 209об,1813-03-02,1813,Ж,"Aryna, żona Janki Krawczonki(?)",60,Własowicze (кладб.),
+96,710: 210,1813-03-03,1813,Ж,"Ahapa, córka Asipa Komara",4,Słoboda Pacowa (кладб.),
+97,710: 210,1813-03-03,1813,М,Michał Jurkowiec,40(?),Słoboda Pacowa (кладб.),
+98,710: 210,1813-03-03,1813,Ж,"Ahapa, żona Pilipa Komara",30,Słoboda Pacowa (кладб.),
+99,710: 210,1813-03-03,1813,Ж,"Hanna, córka Arcioma Jurkowca",3,Słoboda Pacowa (кладб.),
+100,710: 210,1813-03-03,1813,М,"Michał, syn Andreja Kisiela",24,Kozulicze (кладб.),
+101,710: 210,1813-03-03,1813,Ж,"Chwiedora, córka Astapa Kisiela",2,Kozulicze (кладб.),
+102,710: 210,1813-03-04,1813,Ж,"Paładzia, żona Akuły(?) Mikulicza(?)",26,Własowicze (кладб.),
+103,710: 210,1813-03-04,1813,М,"Niczypar, syn Astapa Tarasionka(?)",18,Własowicze (кладб.),
+104,710: 210,1813-03-04,1813,М,Sciepan Bay,30,Morchowicze (кладб.),
+105,710: 210,1813-03-05,1813,Ж,"Barbara, żona Hryhora Areszki(?)",30,Morchowicze (кладб.),
+106,710: 210,1813-03-05,1813,М,"Janka, syn Prakopa Areszki(?)",20,Morchowicze (кладб.),
+107,710: 210об,1813-03-05,1813,М,Pietro Krawczonek,56,Morchowicze (кладб.),
+108,710: 210об,1813-03-05,1813,Ж,"Ahapa, żona Harasima Pietruszy",20,Podrzecze (кладб.),
+109,710: 210об,1813-03-05,1813,М,Mikołay Drozd,22,Horodec(?) (кладб.),
+110,710: 210об,1813-03-06,1813,Ж,"Natalla, żona Harasima Komara",72,Słoboda Pacowa (кладб.),
+111,710: 210об,1813-03-06,1813,М,"Mikita, syn Janki Haimana(?)",7,Słoboda Pacowa (кладб.),
+112,710: 210об,1813-03-06,1813,М,Iwan Owsianik,23,Siurhiejewicze (кладб.),
+113,710: 210об,1813-03-06,1813,М,Wasil Pietrusza(?),46,Podrzecze (кладб.),
+114,710: 210об,1813-03-07,1813,М,Jeumien Michałap,30,Słoboda Pacowa (кладб.),
+115,710: 210об,1813-03-07,1813,М,Sawa(?) Sawanowicz,40(?) (70?),Słoboda Pacowa(?) (кладб.),
+116,710: 210об,1813-03-07,1813,Ж,"Taciana, żona Łukasza(?) Sawanowicza",20,Własowicze (кладб.),
+117,710: 210об,1813-03-07,1813,М,"Makar, syn Praudy(?) Krawczonka",2,Własowicze (кладб.),
+118,710: 210об,1813-03-07,1813,Ж,"Łukierja, żona Kuźmy Sawanowicza",27,Własowicze (кладб.),
+119,710: 211,1813-03-07,1813,Ж,"Axinia, żona Janki Podalaka",30,Słoboda Pacowa(?) (кладб.),
+120,710: 211,1813-03-07,1813,Ж,Axinia Podalakowa,80,Słoboda Pacowa (кладб.),
+121,710: 211,1813-03-07,1813,М,Cichon(?) Mamoryje(?),41,Słoboda Pacowa(?) (кладб.),
+122,710: 211,1813-03-07,1813,Ж,"Prosia, córka Zachari Busaka(?)",6 мес.,Kozulicze (кладб.),
+123,710: 211,1813-03-07,1813,Ж,"Jewchimia, córka Kuźmy Pieczonki",1,Kozulicze (кладб.),
+124,710: 211,1813-03-08,1813,Ж,"Paładzia, córka Wasila Padalaki",17,Słoboda Pacowa (кладб.),
+125,710: 211,1813-03-08,1813,М,Andrey Drozd,40,Słoboda Pacowa (кладб.),
+126,710: 211,1813-03-08,1813,Ж,"Audocia, żona Stiepana(?) Kaprusia(?)",60,Kozulicze (кладб.),
+127,710: 211,1813-03-08,1813,М,Wasil Adziejonak(?),30,Kozulicze (кладб.),
+128,710: 211,1813-03-09,1813,М,Taras Kamar,42,Słoboda Pacowa (кладб.),
+129,710: 211,1813-03-09,1813,М,Panta Hałman(?),60,Słoboda Pacowa (кладб.),
+130,710: 211,1813-03-09,1813,М,"Hładym, [syn] Asipa Kamara",36,Słoboda Pacowa (кладб.),
+131,710: 211,1813-03-09,1813,Ж,"Nastasia, córka Antoniego Baja",7(?),Morchowicze (кладб.),
+132,710: 211об,1813-03-09,1813,М,"Chwiedar(?), syn Bazyla Sawanowicza(?)",4,Morchowicze (кладб.),
+133,710: 211об,1813-03-09,1813,М,Minuk(?) Statrafas(?),67,Podrzecze (кладб.),
+134,710: 211об,1813-03-09,1813,Ж,"Ahapa, żona Janki Michałapa",50,Słobódka Mała(?) (кладб.),
+135,710: 211об,1813-03-09,1813,Ж,Paładzia Czyrinkowa(?),90,Morchowicze (кладб.),
+136,710: 211об,1813-03-09,1813,М,"Uścin, syn Jarmała Łazyki(?)",13,Morchowicze (кладб.),
+137,710: 211об,1813-03-10,1813,М,"Sciepan, syn Kunyty(?) Ozeyki(?)",3,Morchowicze (кладб.),
+138,710: 211об,1813-03-10,1813,М,Hryszka Klimowicz,60,Własowicze (кладб.),
+139,710: 211об,1813-03-10,1813,М,"Jazep, syn Janusia(?)",5,Własowicze (кладб.),
+140,710: 211об,1813-03-10,1813,М,"Siamion, syn Michałapa",1,Własowicze (кладб.),
+141,710: 211об,1813-03-10,1813,М,"Janka, syn Asipa Harasimowicza",20,Podrzecze (кладб.),
+142,710: 211об,1813-03-10,1813,М,"Ryhor(?), syn Cimocha Harasimowicza",3,Podrzecze (кладб.),
+143,710: 211об,1813-03-10,1813,М,"Chwiedar, syn Iwana Ausianika",1,Siurhiejewicze (кладб.),
+144,710: 211об,1813-03-11,1813,М,Wasil Piwawar,35,Słoboda Pacowa (кладб.),
+145,710: 211об,1813-03-11,1813,М,"Adam, syn Panfidy(?) Kamara",40,Słoboda Pacowa(?) (кладб.),
+146,710: 211об,1813-03-11,1813,М,Sauka Piaczonka,42,Kozulicze (кладб.),
+147,710: 212,1813-03-11,1813,Ж,"Marjana, żona Sauki Rapacza",36,Siurhiejewicze (кладб.),
+148,710: 212,1813-03-11,1813,М,Wasil Supranionak,80,Siurhiejewicze (кладб.),
+149,710: 212,1813-03-11,1813,Ж,"Marja, żona Michała Klimowicza",50(?),Własowicze (кладб.),
+150,710: 212,1813-03-12,1813,Ж,"Malania, córka Astapa Kisiela(?)",6 мес.,Kozulicze (кладб.),
+151,710: 212,1813-03-12,1813,Ж,"Marta, córka Cita Kiedy(?)",20,Kozulicze (кладб.),
+152,710: 212,1813-03-12,1813,Ж,"Parasia, córka Jesipa(?) Kabhera(?)",1,Kozulicze (кладб.),
+153,710: 212,1813-03-12,1813,М,"Sidar, syn Minty(?) Pieczonki(?)",4,Kozulicze (кладб.),
+154,710: 212,1813-03-12,1813,М,Prachor Chramowicz,41,Słoboda Pacowa (кладб.),
+155,710: 212,1813-03-12,1813,М,Janka Kamar,70,Słoboda Pacowa (кладб.),
+156,710: 212,1813-03-12,1813,М,"Janka, syn Klima Pietrusza(?)",2,Podrzecze (кладб.),
+157,710: 212,1813-03-13,1813,Ж,"Audocia, żona Chwiedosa Kamara",78(?),Słoboda Pacowa (кладб.),
+158,710: 212,1813-03-13,1813,Ж,Adarja(?),70,Słoboda Pacowa (кладб.),
+159,710: 212,1813-03-13,1813,М,Chwiedar Komar,65,Słoboda Pacowa (кладб.),
+160,710: 212,1813-03-13,1813,М,"Sauka, syn Jeudakima(?) Łahoyskiego(?)",2,Stołpiszcze(?) (кладб.),
+161,710: 212об,1813-03-13,1813,М,"Kirey, syn Jzauowa(?) Łahoyskiego(?)",3,Stołpiszcze(?) (кладб.),
+162,710: 212об,1813-03-13,1813,М,Stepan Harasimowicz,48,Podrzecze (кладб.),
+163,710: 212об,1813-03-13,1813,М,Nazar Ozayba(?),30,Podrzecze (кладб.),
+164,710: 212об,1813-03-14,1813,Ж,"Zprosia(?), żona Dziemjana Anuprewicza(?)",56,Stołpiszcze(?) (кладб.),
+165,710: 212об,1813-03-14,1813,Ж,"Hanna, żona Kondrata Akuszewicza",30,Stołpiszcze(?) (кладб.),
+166,710: 212об,1813-03-14,1813,М,Jeudakim(?) Klimowicz,40,Własowicze (кладб.),
+167,710: 212об,1813-03-14,1813,Ж,"Ulena(?), córka Jakuba Drozda",2,Własowicze (кладб.),
+168,710: 212об,1813-03-14,1813,М,Mina Klimowicz,37,Własowicze (кладб.),
+169,710: 212об,1813-03-14,1813,М,Ihnat Sarkan(?),40,Morchowicze (кладб.),
+170,710: 212об,1813-03-14,1813,М,"Hawryła, syn Maciwieja Oczyżenka(?)",13,Morchowicze (кладб.),
+171,710: 212об,1813-03-14,1813,М,"Miron, syn Asipa(?) Kamara",18(?),Słoboda Pacowa (кладб.),
+172,710: 212об,1813-03-14,1813,М,"Jesip, syn Maciwieja Kamara",8,Słoboda Pacowa(?) (кладб.),
+173,710: 212об,1813-03-14,1813,М,"Kondrat, syn Jacowa(?) Bouszcza(?)",18,Siurhiejewicze (кладб.),
+174,710: 213,1813-03-15,1813,М,Karpiey Krawczonek,56(?),Własowicze (кладб.),
+175,710: 213,1813-03-15,1813,М,"Samoyła, syn Stepana Krawczonka",4,Własowicze (кладб.),
+176,710: 213,1813-03-15,1813,М,"Adam, syn Stepana Krawczonka",2,Własowicze (кладб.),
+177,710: 213,1813-03-15,1813,Ж,"Jewa, córka Siamiona Michałapa",16,Słobódka Mała (кладб.),
+178,710: 213,1813-03-15,1813,Ж,"Hanna, żona Dziemjana Tasiamka(?)",68,Słobódka Mała (кладб.),
+179,710: 213,1813-03-16,1813,М,Janka Kamar,50,Siurhiejewicze (кладб.),
+180,710: 213,1813-03-16,1813,Ж,"Matruna, córka Hryhora(?) Kazieka(?)",1,Siurhiejewicze (кладб.),
+181,710: 213,1813-03-16,1813,М,Siamion Sarkan(?),43,Siurhiejewicze (кладб.),
+182,710: 213,1813-03-16,1813,Ж,"Adarja, żona Korneja(?) Pietrusia(?)",38,Podrzecze (кладб.),
+183,710: 213,1813-03-16,1813,М,"Samuyła, syn Dziemida Pietrusia(?)",17,Podrzecze (кладб.),
+184,710: 213,1813-03-16,1813,Ж,"Natalla, żona Atrachima Kietai(?)",70,Podrzecze (кладб.),
+185,710: 213,1813-03-16,1813,Ж,"Wasia, żona Cita Likaronka",70,Stołpiszcze(?) (кладб.),
+186,710: 213,1813-03-16,1813,Ж,"Ahapa(?), córka Sz[...]ka(?) Krodzkiego(?)",18,Stołpiszcze(?) (кладб.),
+187,710: 213,1813-03-17,1813,М,"Chwiedar, syn Antona Baja(?)",5,Morchowicze (кладб.),
+188,710: 213об,1813-03-17,1813,М,"Janka, syn Nauma Ozyrenka(?)",12,Morchowicze (кладб.),
+189,710: 213об,1813-03-17,1813,М,Mina Klimowicz,37,Własowicze (кладб.),
+190,710: 213об,1813-03-17,1813,М,"Adam, syn Pauluka",3 нед.(?),Własowicze (кладб.),
+191,710: 213об,1813-03-17,1813,М,"Maysiej, syn Mikołaja Sawanowicza",3,Własowicze (кладб.),
+192,710: 213об,1813-03-17,1813,Ж,"Axinia(?), żona Wasila Biapuna(?)",32,Stołpiszcze(?) (кладб.),
+193,710: 213об,1813-03-17,1813,М,"Ofimon(?), syn Dziemjana Akuszewicza",15,Stołpiszcze(?) (кладб.),
+194,710: 213об,1813-03-17,1813,М,"Maxim, syn Leona Kamara",5,Słoboda Pacowa (кладб.),
+195,710: 213об,1813-03-17,1813,Ж,"Prosia(?), córka Banadysia Kryczanka(?)",6,Stołpiszcze(?) (кладб.),
+196,710: 213об,1813-03-17,1813,Ж,"Parasia, córka Andrzeja Drozda",4,Słoboda Pacowa (кладб.),
+197,710: 213об,1813-03-17,1813,М,"Sawa(?), syn Andrzeja Drozda",2,Słoboda Pacowa (кладб.),
+198,710: 213об,1813-03-17,1813,М,Mikita Pietnika(?),41,Kozulicze (кладб.),
+199,710: 213об,1813-03-17,1813,М,"Wasil, syn Kuźmy Babrykowicza",24,Kozulicze (кладб.),
+200,710: 213об,1813-03-18,1813,М,"Jurka, syn Janki Kamara",30,Słoboda Pacowa (кладб.),
+201,710: 213об,1813-03-18,1813,М,"Adam, syn Pamfila Kamara",10,Słoboda Pacowa (кладб.),
+202,710: 214,1813-03-18,1813,Ж,"Paładzia, córka Tomasza Kamara",15,Słoboda Pacowa (кладб.),
+203,710: 214,1813-03-18,1813,Ж,Kaciaryna Kiedowa(?),48,Kozulicze (кладб.),
+204,710: 214,1813-03-18,1813,М,"Wasil, syn Parchoma Kabrusia(?)",13,Kozulicze (кладб.),
+205,710: 214,1813-03-18,1813,М,"Chwiedos, syn Dziemiana Akuszewicza",8,Stołpiszcze(?) (кладб.),
+206,710: 214,1813-03-18,1813,М,"Łukasz, syn Dziemiana Akuszewicza",7,Stołpiszcze(?) (кладб.),
+207,710: 214,1813-03-18,1813,М,"Wasil, syn Saka(?) Kredzki(?)",3,Stołpiszcze(?) (кладб.),
+208,710: 214,1813-03-18,1813,М,Anton Bay(?),26,Morchowicze (кладб.),
+209,710: 214,1813-03-18,1813,М,Leon Swirydzionak(?),56,Morchowicze (кладб.),
+210,710: 214,1813-03-18,1813,М,Klim Czyżanok(?),33,Morchowicze (кладб.),
+211,710: 214,1813-03-18,1813,М,"Wasil, syn Hryhora Klimowicza",13,Własowicze (кладб.),
+212,710: 214,1813-03-18,1813,М,"Leon, syn Hryhora Klimowicza",9,Własowicze (кладб.),
+213,710: 214,1813-03-18,1813,Ж,"Zienia(?), żona Pawła Galimskiego(?)",40,Ochocicze (кладб.),
+214,710: 214,1813-03-18,1813,Ж,"Marya, córka Jana(?) Galimskiego(?)",2,Ochocicze (кладб.),
+215,710: 214,1813-03-19,1813,М,"Wasil, syn Kuźmy Babrykowicza",24,Kozulicze (кладб.),
+216,710: 214об,1813-03-19,1813,М,"Omiciej(?), syn Mikity Pieczonki",20,Kozulicze (кладб.),
+217,710: 214об,1813-03-19,1813,М,"Amielan(?), syn Harasima Kamara",5,Słoboda Pacowa (кладб.),
+218,710: 214об,1813-03-19,1813,М,Jakow Mezkowicz(?),30,Ochocicze (кладб.),
+219,710: 214об,1813-03-19,1813,Ж,"Pietkusza(?), żona Sawona Machnowicza",26,Ochocicze (кладб.),
+220,710: 214об,1813-03-19,1813,М,Jarmoł Akulicz(?),40,Horodec(?) (кладб.),
+221,710: 214об,1813-03-19,1813,М,Andrzey Michałap,60,Słobódka Mała (кладб.),
+222,710: 214об,1813-03-19,1813,Ж,"Chwiedora(?), córka Hawryły Michałapa",1 нед.,Słobódka Mała (кладб.),
+223,710: 214об,1813-03-19,1813,М,"Anton, syn Maciwieja Michałapa",1,Słobódka Mała (кладб.),
+224,710: 214об,1813-03-19,1813,Ж,"Marya, żona Ułasa Michałapa",60,Słobódka Mała (кладб.),
+225,710: 214об,1813-03-19,1813,М,Michał Samuyłowicz(?),39,Własowicze (кладб.),
+226,710: 214об,1813-03-20,1813,М,Dziemian Ausianik,70,Słobódka Mała (кладб.),
+227,710: 214об,1813-03-20,1813,М,"Jesip(?), syn Siamiona Michałapa",4,Słobódka Mała (кладб.),
+228,710: 215,1813-03-19,1813,Ж,Jeuchimia(?),3,Słobódka Mała (кладб.),
+229,710: 215,1813-03-19,1813,Ж,"Natalla, córka Jarmoła Michałapa",4,Słobódka Mała (кладб.),
+230,710: 215,1813-03-19,1813,Ж,"Maryja, córka Łukiana Czyżeka(?)",2,Morchowicze (кладб.),
+231,710: 215,1813-03-19,1813,Ж,"Małania, córka Ułasa Czyżeka(?)",7,Morchowicze (кладб.),
+232,710: 215,1813-03-19,1813,М,"Janko, syn Ułasa Czyżeka(?)",6,Morchowicze (кладб.),
+233,710: 215,1813-03-19,1813,М,Jazep(?) Czyżanok,36,Morchowicze (кладб.),
+234,710: 215,1813-03-19,1813,М,[…]trachim(?) Kot,70,Podrzecze (кладб.),
+235,710: 215,1813-03-19,1813,М,Cimoch Pietrusza(?),30,Podrzecze (кладб.),
+236,710: 215,1813-03-19,1813,Ж,"Arypa(?), żona Ciereszki(?) Szczygielskiego",42,Podrzecze (кладб.),
+237,710: 215,1813-03-19,1813,М,Sciepan Awsianik,80,Siurhiejewicze (кладб.),
+238,710: 215,1813-03-19,1813,Ж,"Uścinia, córka Mikity Awsianika",2,Siurhiejewicze (кладб.),
+239,710: 215,1813-03-19,1813,М,"Jakow, syn Andrzeia Barcia(?)",12,Siurhiejewicze (кладб.),
+240,710: 215,1813-03-21,1813,Ж,"Ziena, córka Janki Kamara",15,Słoboda Pacowa (кладб.),
+241,710: 215об,1813-03-21,1813,Ж,"Ahapa, żona Janki Komara",23,Słoboda Pacowa (кладб.),
+242,710: 215об,1813-03-21,1813,Ж,"Chwiedora, córka Wasila Kozakiewicza",1 нед.,Słoboda Pacowa (кладб.),
+243,710: 215об,1813-03-21,1813,Ж,"Ullana, żona Kondrata Kamara",70,Słoboda Pacowa (кладб.),
+244,710: 215об,1813-03-21,1813,М,"Janko, syn Janki Michałapa",1,Słobódka Mała (кладб.),
+245,710: 215об,1813-03-21,1813,Ж,"Arypa(?), żona Chamy(?) Michałapa",40,Słobódka Mała (кладб.),
+246,710: 215об,1813-03-21,1813,Ж,"Arypa(?), żona Akipa(?) Kazieki",80,Kostrzyce(?) (кладб.),
+247,710: 215об,1813-03-21,1813,Ж,"Maruta, córka Pauluka Kazieki",6,Kostrzyce(?) (кладб.),
+248,710: 215об,1813-03-21,1813,М,"Chwiedor, syn Siemiona Uwdziejowicza(?)",2,Kostrzyce(?) (кладб.),
+249,710: 215об,1813-03-22,1813,М,"Dawyd, syn Mikity Bierzawina(?)",2,Kostrzyce(?) (кладб.),
+250,710: 215об,1813-03-22,1813,Ж,"Warka, córka Amielłana Kazieki",4,Kostrzyce(?) (кладб.),
+251,710: 215об,1813-03-22,1813,М,Hryszko Drozd,63,Kostrzyce(?) (кладб.),
+252,710: 215об,1813-03-22,1813,М,Siemion Akuszewicz,50,Stołpiszcze(?) (кладб.),
+253,710: 215об,1813-03-22,1813,Ж,"Chwiedora, córka Prochora Akuszewicza",5,Stołpiszcze(?) (кладб.),
+254,710: 216,1813-03-22,1813,Ж,"Aryna, żona Hryszki Łozakowicza(?)",41,Słoboda Pacowa (кладб.),
+255,710: 216,1813-03-22,1813,Ж,"Marya, żona Sawki Padalaka",20,Słoboda Pacowa (кладб.),
+256,710: 216,1813-03-22,1813,Ж,"Jachimia(?), żona Ryhora Padalaka",20,Słoboda Pacowa (кладб.),
+257,710: 216,1813-03-22,1813,М,Jauchim Jurkowicz,48,Słoboda Pacowa (кладб.),
+258,710: 216,1813-03-22,1813,Ж,"Ałona, żona Asipa Atyki(?)",40,Morchowicze (кладб.),
+259,710: 216,1813-03-23,1813,М,Asip Aleszko(?),30,Morchowicze (кладб.),
+260,710: 216,1813-03-23,1813,М,"Ihnat, syn Sewaściana(?) Cayzika(?)",4,Morchowicze (кладб.),
+261,710: 216,1813-03-23,1813,Ж,"Ahapa, córka Klima Cayzika(?)",7(?),Morchowicze (кладб.),
+262,710: 216,1813-03-23,1813,М,Ihnat Kaziek(?),34,Kostrzyce(?) (кладб.),
+263,710: 216,1813-03-23,1813,М,"Hryhor, syn Charlena(?) Bierzanina(?)",4,Kostrzyce(?) (кладб.),
+264,710: 216,1813-03-23,1813,Ж,"Maruta, córka Janki Drozda(?)",2 нед.,Kostrzyce(?) (кладб.),
+265,710: 216,1813-03-23,1813,М,"Józef, syn Miny Kazieki",5,Kostrzyce(?) (кладб.),
+266,710: 216,1813-03-23,1813,М,"Siemion, syn Iwana Parchomowicza",3,Ochocicze (кладб.),
+267,710: 216,1813-03-23,1813,М,Kuryło(?) Parchomowicz,30,Ochocicze (кладб.),
+268,710: 216,1813-03-23,1813,Ж,"Pałahcia(?), żona Ławrena Parchomowicza",79,Ochocicze (кладб.),
+269,710: 216,1813-03-23,1813,Ж,"Pałahija(?), córka Maniela(?) Stachnowicza(?)",7 нед.,Ochocicze (кладб.),
+270,710: 216,1813-03-23,1813,Ж,"Chryścina, córka Niczypera Akulicza",7,Horodec(?) (кладб.),
+271,710: 216,1813-03-23,1813,М,"Astap, syn Chwiedora Michałapa",7,Horodec(?) (кладб.),
+272,710: 216,1813-03-23,1813,М,"Janko(?), syn Akuły(?) Akulicza",26,Horodec(?) (кладб.),
+273,710: 216об,1813-03-23,1813,М,"Kondrat, syn Małaszki Drozda",9,Rudnia (кладб.),
+274,710: 216об,1813-03-24,1813,Ж,"Hanna, żona Illi Tarkana(?)",40,Siurhiejewicze (кладб.),
+275,710: 216об,1813-03-24,1813,М,"Ułas, syn Janki Owsianika",3,Siurhiejewicze (кладб.),
+276,710: 216об,1813-03-24,1813,М,"Jakim, syn Andreia Borszcza",27,Siurhiejewicze (кладб.),
+277,710: 216об,1813-03-24,1813,М,"Jakow, syn Andreia Borszcza",12,Siurhiejewicze (кладб.),
+278,710: 216об,1813-03-24,1813,М,"Andrey, syn Ihnata Baia(?)",11,Morchowicze (кладб.),
+279,710: 216об,1813-03-24,1813,Ж,"Kaciaryna, żona Zachary Baia(?)",50,Morchowicze (кладб.),
+280,710: 216об,1813-03-24,1813,Ж,"Ahapa, żona Zachary Areszki(?)",16,Morchowicze (кладб.),
+281,710: 216об,1813-03-24,1813,М,Jakow Cyzinok(?),30,Morchowicze (кладб.),
+282,710: 216об,1813-03-24,1813,М,"Anton, syn Asipa Atyki(?)",3,Morchowicze (кладб.),
+283,710: 216об,1813-03-24,1813,Ж,"Prosia(?), żona Pilipa Piatraszy(?)",41,Podrzecze (кладб.),
+284,710: 216об,1813-03-24,1813,Ж,"Maryna(?), żona Pauluka Szczygielskaho(?)",30,Podrzecze (кладб.),
+285,710: 216об,1813-03-24,1813,М,Maciwiej(?) Kazieka(?),41,Kostrzyce(?) (кладб.),
+286,710: 216об,1813-03-24,1813,М,"Charyton, syn Hauryły Supranionka",24,Kostrzyce(?) (кладб.),
+287,710: 216об,1813-03-25,1813,М,Dziemid Hryczanok(?),60,Siurhiejewicze (кладб.),
+288,710: 217,1813-03-25,1813,Ж,"Taciana, córka Scipana Awsianika",6,Siurhiejewicze (кладб.),
+289,710: 217,1813-03-25,1813,Ж,"Maria, żona Sawki Kabana(?)",30,Siurhiejewicze (кладб.),
+290,710: 217,1813-03-25,1813,М,"Scipan, syn Pawlusa(?) Kazieki",3 мес.,Kostrzyce(?) (кладб.),
+291,710: 217,1813-03-25,1813,М,Mina Supranionak(?),30,Kostrzyce(?) (кладб.),
+292,710: 217,1813-03-25,1813,Ж,"Paładzia, żona Prakopa Kazieki",26,Kostrzyce(?) (кладб.),
+293,710: 217,1813-03-25,1813,М,Kondrat Parchomowicz,50,Ochocicze (кладб.),
+294,710: 217,1813-03-25,1813,Ж,"Jewchimia, córka Janki(?) Parchomowicza",2,Ochocicze (кладб.),
+295,710: 217,1813-03-25,1813,Ж,"Maryna, żona Arapreja(?) Parchomowicza",20,Ochocicze (кладб.),
+296,710: 217,1813-03-25,1813,Ж,"Taciana, córka Siemiona Michałapa",2,Horodec(?) (кладб.),
+297,710: 217,1813-03-25,1813,М,Scipan Arulicz(?),60,Horodec(?) (кладб.),
+298,710: 217об,1813-03-25,1813,Ж,"Prosia, żona Janki Michałapa",30,Horodec(?) (кладб.),
+299,710: 217об,1813-03-25,1813,М,"Wasil, syn Janki Kwietki(?)",3,Stołpiszcze(?) (кладб.),
+300,710: 217об,1813-03-25,1813,М,"Prakop, syn Maysieja Kredaki(?)",3,Stołpiszcze(?) (кладб.),
+301,710: 217об,1813-03-25,1813,Ж,"Hanna, żona Maysieja Kredaki(?)",40,Stołpiszcze(?) (кладб.),
+302,710: 217об,1813-03-25,1813,М,"Chama(?), syn Janki Kwietki(?)",20,Stołpiszcze(?) (кладб.),
+303,710: 217об,1813-03-25,1813,М,"Jewchim, syn Amiellana Chramowicza",20,Słoboda Pacowa (кладб.),
+304,710: 217об,1813-03-25,1813,М,"Mikołay, syn Chramowicza",2,Słoboda Pacowa (кладб.),
+305,710: 217об,1813-03-25,1813,М,Anton Padalan(?),50,Słoboda Pacowa (кладб.),
+306,710: 217об,1813-03-25,1813,М,"Parchom, syn Chwiedora Kamara",3,Słoboda Pacowa (кладб.),
+307,710: 217об,1813-03-25,1813,Ж,"Hanna, córka Amiellia(?) Chramowicza",4,Słoboda Pacowa (кладб.),
+308,710: 217об,1813-03-26,1813,Ж,"Maria, córka Karnija(?) Krawczonki(?)",16,Własowicze (кладб.),
+309,710: 217об,1813-03-26,1813,М,Kandrat Klimowicz,30,Własowicze (кладб.),
+310,710: 218,1813-03-26,1813,Ж,"Axinia(?), żona Charytona Klimowicza",20,Własowicze (кладб.),
+311,710: 218,1813-03-26,1813,М,"Alaxiey, syn Kandrata Klimowicza",2 мес.,Własowicze (кладб.),
+312,710: 218,1813-03-26,1813,М,Naum Kwietka(?),40,Stołpiszcze(?) (кладб.),
+313,710: 218,1813-03-26,1813,Ж,"Chadosia, córka Chamy(?) Bihuna(?)",9,Stołpiszcze(?) (кладб.),
+314,710: 218,1813-03-26,1813,М,Siemion Anuszewicz,30,Stołpiszcze(?) (кладб.),
+315,710: 218,1813-03-26,1813,Ж,"Ahapa, córka Jarmoła Magluja(?)",12,Stołpiszcze(?) (кладб.),
+316,710: 218,1813-03-26,1813,М,Jarmoł Magluy(?),50,Stołpiszcze(?) (кладб.),
+317,710: 218,1813-03-26,1813,М,Sawka Kaban,40,Siurhiejewicze (кладб.),
+318,710: 218,1813-03-26,1813,Ж,"Audocia, żona Jakowa(?) Borszcza",40,Siurhiejewicze (кладб.),
+319,710: 218,1813-03-26,1813,М,"Alisiey, syn Asypa Kazieki",16,Kostrzyce(?) (кладб.),
+320,710: 218,1813-03-26,1813,М,"Chwiedar, syn Miny Kazieki",1,Kostrzyce(?) (кладб.),
+321,710: 218,1813-03-26,1813,М,Anton Bierzanin(?),70,Kostrzyce(?) (кладб.),
+322,710: 218,1813-03-26,1813,М,"Charyton, syn Scipana Michałapa",9,Słobódka Mała (кладб.),
+323,710: 218об,1813-03-26,1813,Ж,"Maruta, żona Piotra Warywona(?)",50,Słobódka Mała (кладб.),
+324,710: 218об,1813-03-26,1813,М,"Ryhor, syn Janki Michałopa",9 мес.(?),Słobódka Mała (кладб.),
+325,710: 218об,1813-03-26,1813,М,"Janka, syn Parchoma Michałopa",6 мес.,Słobódka Mała (кладб.),
+326,710: 218об,1813-03-26,1813,М,"Chwiedar, syn Aniski(?) Michałopa",25,Słobódka Mała (кладб.),
+327,710: 218об,1813-03-26,1813,М,"Zacharia, syn Patapa Kabłuska(?)",3,Kozulicze (кладб.),
+328,710: 218об,1813-03-26,1813,Ж,"Łukierja, córka Prakopa Kabrusia",16,Kozulicze (кладб.),
+329,710: 218об,1813-03-26,1813,М,"Niczypar, syn Zmitra Kabrusia",1,Kozulicze (кладб.),
+330,710: 218об,1813-03-26,1813,М,"Cit, syn Samujły Kabrusia",1,Kozulicze (кладб.),
+331,710: 218об,1813-03-26,1813,Ж,"Natalla, żona Swiryda Pawli(?)",25,Kozulicze (кладб.),
+332,710: 218об,1813-03-26,1813,М,"Sidar, syn Alaxieja Pawkana(?)",10,Kozulicze (кладб.),
+333,710: 218об,1813-03-27,1813,М,Kandrat Bieda,78,Kozulicze (кладб.),
+334,710: 218об,1813-03-27,1813,Ж,"Malania, żona Siemiona Pawkana(?)",30,Kozulicze (кладб.),
+335,710: 218об,1813-03-27,1813,Ж,"Audocia, córka Zachari Draguna(?)",14(?),Kozulicze (кладб.),
+336,710: 218об,1813-03-27,1813,М,"Cimoh, syn Alaxieja Szapowski(?)",3,Kozulicze (кладб.),
+337,710: 219,1813-03-27,1813,Ж,"Harpina, córka Ławrena Akuszewicza",1,Stołpiszcze(?) (кладб.),
+338,710: 219,1813-03-27,1813,М,"Wasil, syn Andreja Kwietki(?)",1,Stołpiszcze(?) (кладб.),
+339,710: 219,1813-03-27,1813,М,"Filip, syn Hryszki Sidorczyka",30,Stołpiszcze(?) (кладб.),
+340,710: 219,1813-03-27,1813,М,"Kandrat, syn Kandrata Akuszewicza",1,Stołpiszcze(?) (кладб.),
+341,710: 219,1813-03-27,1813,М,"Cimoch, syn Wasila Michałapa",8,Stołpiszcze(?) (кладб.),
+342,710: 219,1813-03-27,1813,Ж,"Ahapa, córka Sciepana Michałapa",1 мес.,Słobódka Mała (кладб.),
+343,710: 219,1813-03-27,1813,Ж,"Ullana, żona Sitki Michałapa",25,Słobódka Mała (кладб.),
+344,710: 219,1813-03-27,1813,Ж,Maria Jarkanowa(?),68,Siurhiejewicze (кладб.),
+345,710: 219,1813-03-27,1813,М,"Sidar, syn Parchoma Jarkana(?)",2 мес.,Siurhiejewicze (кладб.),
+346,710: 219,1813-03-27,1813,Ж,"Chowra, żona Daniły Boyara(?)",23,Siurhiejewicze (кладб.),
+347,710: 219,1813-03-27,1813,М,Ułas Czysanok(?),40,Morchowicze (кладб.),
+348,710: 219,1813-03-27,1813,Ж,"Uścinia, żona Ułasa Czysanka(?)",42,Morchowicze (кладб.),
+349,710: 219,1813-03-27,1813,М,Janko Bay,35,Morchowicze (кладб.),
+350,710: 219,1813-03-27,1813,Ж,Ahapa Krawczonkowa(?),60,Morchowicze (кладб.),
+351,710: 219,1813-03-28,1813,Ж,Zofia Audaijowa(?),37,Kostrzyce(?) (кладб.),
+352,710: 219,1813-03-28,1813,М,Marcin Kaziek(?),7,Kostrzyce(?) (кладб.),
+353,710: 219,1813-03-28,1813,М,Andrey Bierżamina(?),3,Kostrzyce(?) (кладб.),
+354,710: 219об,1813-03-28,1813,Ж,Ahapa Kwietkowa(?),30,Stołpiszcze(?) (кладб.),
+355,710: 219об,1813-03-28,1813,Ж,Ahapa Jarzanowa(?),19(?),Siurhiejewicze (кладб.),
+356,710: 219об,1813-03-28,1813,М,Illa Frankun(?),1,Siurhiejewicze (кладб.),
+357,710: 219об,1813-03-28,1813,М,Chalimon Kredzi(?),7,Stołpiszcze(?) (кладб.),
+358,710: 219об,1813-03-28,1813,Ж,"Natalla, żona Wasila Pizomi(?)",30,Stołpiszcze(?) (кладб.),
+359,710: 219об,1813-03-28,1813,М,Maysiey Magłuy(?),40(?),Stołpiszcze(?) (кладб.),
+360,710: 219об,1813-03-28,1813,М,Jason(?) Magłuy(?),13,Stołpiszcze(?) (кладб.),
+361,710: 219об,1813-03-28,1813,М,Chwiedor Świrydow,1,Kozulicze (кладб.),
+362,710: 219об,1813-03-28,1813,Ж,Ullana Kabłutkowa(?),1,Kozulicze (кладб.),
+363,710: 219об,1813-03-28,1813,М,Asip Klimowicz,18,Kozulicze (кладб.),
+364,710: 219об,1813-03-28,1813,Ж,"Ullana, żona Janka Areszi(?)",20,Morchowicze (кладб.),
+365,710: 219об,1813-03-28,1813,Ж,Pałahia Swirydzionkowa(?),30,Morchowicze (кладб.),
+366,710: 219об,1813-03-28,1813,М,Zacharia Czyżewa(?),8,Morchowicze (кладб.),
+367,710: 219об,1813-03-29,1813,М,Ławren Akuszewicz,50,Stołpiszcze(?) (кладб.),
+368,710: 219об,1813-03-29,1813,М,Asip Sidorczyk,2,Stołpiszcze(?) (кладб.),
+369,710: 220,1813-03-29,1813,Ж,Katarzyna Akuszewiczowa,3,Stołpiszcze(?) (кладб.),
+370,710: 220,1813-03-29,1813,Ж,Matania(?) Świrydowa,60,Kozulicze (кладб.),
+371,710: 220,1813-03-29,1813,М,Ihnat Świrydow,5,Kozulicze (кладб.),
+372,710: 220,1813-03-29,1813,Ж,Audocia Jankowa,14,Kozulicze (кладб.),
+373,710: 220,1813-03-29,1813,М,Taras Dragun,7,Kozulicze (кладб.),
+374,710: 220,1813-03-29,1813,М,Klim Jarkan(?),48,Kozulicze (кладб.),
+375,710: 220,1813-03-29,1813,Ж,Matrona Baiowa,23,Morchowicze (кладб.),
+376,710: 220,1813-03-29,1813,Ж,Azima(?) Aleszowa(?),26,Morchowicze (кладб.),
+377,710: 220,1813-03-29,1813,Ж,Maruta Baiowa,45,Morchowicze (кладб.),
+378,710: 220,1813-03-30,1813,Ж,Wiera(?) Klimowiczowa,10,Własowicze (кладб.),
+379,710: 220,1813-03-30,1813,М,Siemion(?) Mikulicz(?),4,Własowicze (кладб.),
+380,710: 220,1813-03-30,1813,М,Jewtuch Audziejewicz,47,Kostrzyce(?) (кладб.),
+381,710: 220об,1813-03-30,1813,М,Jermoł(?) Parchomowicz,43,Ochocicze (кладб.),
+382,710: 220об,1813-03-30,1813,М,Janko Parchomowicz,40,Ochocicze (кладб.),
+383,710: 220об,1813-03-30,1813,М,Janko Worożey(?),70,Horodec(?) (кладб.),
+384,710: 220об,1813-03-30,1813,М,Kuźma Drozd,37,Rudnia (кладб.),
+385,710: 220об,1813-04-01,1813,М,Klim Kabrus(?),80,Kozulicze (кладб.),
+386,710: 220об,1813-04-01,1813,Ж,Audocia Kiedowa(?),70,Kozulicze (кладб.),
+387,710: 220об,1813-04-01,1813,М,Jakau(?) Padalak,8,Słoboda Pacowa (кладб.),
+388,710: 220об,1813-04-01,1813,Ж,Matania(?) Chramowiczowa,4,Słoboda Pacowa (кладб.),
+389,710: 220об,1813-04-01,1813,Ж,Katarzyna Komarowa,7,Słoboda Pacowa(?) (кладб.),
+390,710: 220об,1813-04-02,1813,Ж,Wiktorya Awsianikowa,2,Siurhiejewicze (кладб.),
+391,710: 220об,1813-04-02,1813,Ж,Anna Borszowa(?),4,Siurhiejewicze (кладб.),
+392,710: 220об,1813-04-02,1813,Ж,Parasia Michałapowa,15,Słobódka Mała (кладб.),
+393,710: 220об,1813-04-02,1813,М,"Kuźma, syn Michała",11,Słobódka Mała (кладб.),
+394,710: 220об,1813-04-02,1813,Ж,Jouka(?) Kabrusiowa,2,Słobódka Mała (кладб.),
+395,710: 221,1813-04-02,1813,М,"Ahryhor, syn Prakopa Parchomowicza",4,Ochocicze (кладб.),
+396,710: 221,1813-04-02,1813,Ж,"Hanna(?), żona Wasila Galimskiego(?)",60,Ochocicze (кладб.),
+397,710: 221,1813-04-03,1813,М,"Ahryhor, syn Mikołaja Ozygła(?)",9,Morchowicze (кладб.),
+398,710: 221,1813-04-03,1813,М,Illa(?) Kwietka(?),22,Stołpiszcze(?) (кладб.),
+399,710: 221,1813-04-03,1813,М,Maysiej Kredzka(?),50,Stołpiszcze(?) (кладб.),
+400,710: 221,1813-04-03,1813,М,"Adam, syn Karpieja Krawczonka(?)",23,Własowicze (кладб.),
+401,710: 221,1813-04-03,1813,Ж,"Ziena, żona Kondrata Klimowicza",30,Własowicze (кладб.),
+402,710: 221,1813-04-04,1813,Ж,"Ahapa, córka Karpieja(?) Michałapa",2 дн.,Słobódka Mała (кладб.),
+403,710: 221,1813-04-04,1813,Ж,"Kaciaryna, żona Piotra Warywona(?)",80,Słobódka Mała (кладб.),
+404,710: 221,1813-04-04,1813,М,Pilip Pietrusza(?),40,Podrzecze (кладб.),
+405,710: 221,1813-04-05,1813,М,"Pilip, syn Pietrusza Siepona(?)",25,Siurhiejewicze (кладб.),
+406,710: 221,1813-04-05,1813,М,"Taras, syn Pilipa Pietruszy(?)",20,Podrzecze (кладб.),
+407,710: 221,1813-04-06,1813,Ж,"[…], żona Jeudakima Kazieka(?)",18(?),Kostrzyce(?) (кладб.),
+408,710: 221,1813-04-06,1813,М,Maxim Kaziek(?),42,Kostrzyce(?) (кладб.),
+409,710: 221,1813-04-07,1813,М,"Stauryła(?), syn Karnieja Galimskiego(?)",1,Ochocicze (кладб.),
+410,710: 221,1813-04-07,1813,Ж,"Warka, córka Janki Parchomowicza",3,Ochocicze (кладб.),
+411,710: 221,1813-04-08,1813,М,"Illa, syn Janki Padalaka",8,Słoboda Pacowa (кладб.),
+412,710: 221,1813-04-08,1813,М,Kuźma Tarkan(?),42,Kozulicze (кладб.),
+413,710: 221об,1813-04-09,1813,М,Alisiej(?) Parchomowicz,30,Ochocicze (кладб.),
+414,710: 221об,1813-04-09,1813,Ж,"Ahapa, córka Pawła Galimskiego(?)",17,Ochocicze (кладб.),
+415,710: 221об,1813-04-09,1813,М,Alisiej(?) Michałap,90,Horodec(?) (кладб.),
+416,710: 221об,1813-04-11,1813,М,"Niczypar, syn Asipa Jurkowca",25,Słoboda Pacowa (кладб.),
+417,710: 221об,1813-04-11,1813,М,"Andrej, syn Barysa(?) Kredzki(?)",8,Stołpiszcze(?) (кладб.),
+418,710: 221об,1813-04-12,1813,Ж,"Aryna, żona Joachima Chramowicza",41(?),Słoboda Pacowa (кладб.),
+419,710: 221об,1813-04-14,1813,Ж,"Marya, żona Łuzjana(?) Czyżyka(?)",26,Morchowicze (кладб.),
+420,710: 221об,1813-04-16,1813,Ж,"Chryścina, córka Ahryhora Areszki(?)",3,Morchowicze (кладб.),
+421,710: 221об,1813-04-16,1813,М,Janka Archpał(?),60,Morchowicze (кладб.),
+422,710: 221об,1813-04-17,1813,М,"Jarosz(?), syn Miny Magluja(?)",3,Stołpiszcze(?) (кладб.),
+423,710: 221об,1813-04-19,1813,М,"Kandrat, syn Niczypara Akulicza(?)",9,Horodec(?) (кладб.),
+424,710: 221об,1813-04-21,1813,Ж,"Parasia, żona Pauluna Padalaka",30,Słoboda Pacowa (кладб.),
+425,710: 221об,1813-04-22,1813,М,Ahrypa(?) Sidorczyk,60,Stołpiszcze(?) (кладб.),
+426,710: 221об,1813-04-25,1813,Ж,"Axinia, żona Piotra Swiryda(?)",53,Kozulicze (кладб.),
+427,710: 222,1813-04-26,1813,Ж,"Chowra, żona Prakopa Kabrusia(?)",60,Kozulicze (кладб.),
+428,710: 222,1813-04-28,1813,М,"Chwiedar, syn Ułasa Czyżyka(?)",15,Morchowicze (кладб.),
+429,710: 222,1813-05-02,1813,Ж,"Paładzia, córka Prochora Akuszewicza",7,Stołpiszcze(?) (кладб.),
+430,710: 222,1813-05-02,1813,Ж,"Hanna, żona Tarasa Areszki(?)",42,Morchowicze (кладб.),
+431,710: 222,1813-05-08,1813,М,"Sawka(?), syn Dziemjana Akuszewicza",3,Stołpiszcze(?) (кладб.),
+432,710: 222,1813-05-11,1813,М,"Prochor, syn Janki Baja",15,Morchowicze (кладб.),
+433,710: 222,1813-05-20,1813,Ж,"Wiera, żona Areszki(?)",50,Morchowicze (кладб.),
+434,710: 222,1813-05-26,1813,Ж,"Duniersia(?), żona Adama Michałapa",20,Słobódka Mała (кладб.),
+435,710: 222,1813-05-28,1813,М,"Harasim, syn Michała Pietruszy(?)",18,Podrzecze (кладб.),
+436,710: 222,1813-05-29,1813,Ж,"Ahapa, córka Sitki(?) Michałapa",6 мес.,Słobódka Mała (кладб.),
+437,710: 222,1813-06-16,1813,Ж,"Ahapa, córka Prakopa Ausiewika(?)",2,Siurhiejewicze (кладб.),
+438,710: 222,1813-06-18,1813,Ж,"Kaciaryna, żona Kondrata Parchomowicza",50,Ochocicze (кладб.),
+439,710: 222об,1813-06-20,1813,М,"Kuźma, syn Asipa Ohrynowicza(?) (Ohrznowicza? Obrynowicza?)",18,Słoboda Pacowa (кладб.),
+440,710: 222об,1813-06-26,1813,М,"Janow(?), syn Parchoma Sarkana(?)",1,Siurhiejewicze (кладб.),
+441,710: 222об,1813-06-28,1813,М,"Ławren, syn Hawryły Pietruszy(?)",6 мес.,Podrzecze (кладб.),
+442,710: 222об,1813-07-04,1813,Ж,"Maryna(?), żona Hawryły Parchomowicza",20,Ochocicze (кладб.),
+443,710: 222об,1813-07-07,1813,Ж,"Prosia(?), żona Amielana(?) Czyżyka",16(?),Morchowicze (кладб.),
+444,710: 222об,1813-07-12,1813,М,"Wasil, syn Chomy(?) Drazdy(?)",3 нед.,Rudnia (кладб.),
+445,710: 222об,1813-07-18,1813,Ж,"Audocia, córka Parchoma(?) Kusickiego(?)",3,Horodec(?) (кладб.),
+446,710: 222об,1813-07-24,1813,М,"Chwiedar, syn Sawaściana Czyżyka",9,Morchowicze (кладб.),
+447,710: 222об,1813-07-29,1813,Ж,"Wiera, żona Ilii(?) Hołowicza(?)",26,Stołpiszcze(?) (кладб.),
+448,710: 222об,1813-07-30,1813,М,"Janka(?), syn Stepana(?)",3,Słoboda Pacowa (кладб.),
+449,710: 222об,1813-08-08,1813,М,"Samujła(?), syn Hrypy(?) Kabrusia",40,Kozulicze (кладб.),
+450,710: 222об,1813-08-20,1813,М,"Sawa(?), syn Sawy Michałapa",3 нед.,Horodec(?) (кладб.),
+451,710: 222об,1813-08-27,1813,М,Charłan Bierzanin(?),30,Kostrzyce(?) (кладб.),
+452,710: 223,1813-08-29,1813,Ж,"Matruna, żona Pawła Krewczonki(?)",32,Własowicze (кладб.),
+453,710: 223,1813-09-18,1813,Ж,"Chadosia(?), żona Janki Bierzanina",16,Kostrzyce(?) (кладб.),
+454,710: 223,1813-09-26,1813,М,"Siemion, syn Chomy(?) Drozda(?)",3 нед.,Rudnia (кладб.),
+455,710: 223,1813-10-30,1813,М,Alexiey Sawonowicz,10,Własowicze (кладб.),
+456,710: 223,1813-12-04,1813,Ж,"Jouha(?), córka Filipa Łazekowicza(?)",4,Słoboda Pacowa (кладб.),
+457,710: 223,1813-12-10,1813,Ж,"Chwiedora, córka Mikity Pieczonki(?)",3,Kozulicze (кладб.),
+458,710: 223,1813-12-12,1813,Ж,"Domna, córka Jarmoła Magluja(?)",4,Stołpiszcze(?) (кладб.),
+459,710: 223,1813-12-18,1813,М,"Sak, syn Kireja(?) Bułacha(?)",1,Kozulicze (кладб.),
+460,710: 223,1813-12-26,1813,М,"Pauluk, syn Stepana Czornego(?)",9,Lubonicze (кладб.),
+461,710: 196,1814-07-20,1814,Ж,"Chowra, żona Antona Harasimowicza",42,Podrzecze (кладб.),
+462,710: 196,1814-07-30,1814,Ж,"Ahapa(?), żona Jesipa Piwowara(?)",20,Podrzecze (кладб.),
+463,710: 196,1814-08-01,1814,Ж,"Chryścina(?), żona Siamiona Michałapa",40,Słobódka Mała (кладб.),
+464,710: 196,1814-08-02,1814,Ж,"Maruta, córka Anikieja(?) Pietrusza(?)",3(?),Podrzecze (кладб.),
+465,710: 196,1814-08-10,1814,М,Harasim Korsza(?),47,Lubonicze (кладб.),
+466,710: 196,1814-08-13,1814,М,Roman Węglowski,50,Własowicze (кладб.),
+467,710: 196,1814-08-20,1814,М,Harasim Hapalewicz(?),50,Lubonicze (кладб.),
+468,710: 196,1814-08-27,1814,Ж,"Kaciaryna, żona Cichona Uroda",18,Siurhiejewicze (кладб.),
+469,710: 196,1814-09-07,1814,Ж,"Nasta, żona Chwiedara Hryszanka(?)",66,Siurhiejewicze (кладб.),
+470,710: 196,1814-09-07,1814,Ж,"Malania, [córka] Ili Krawczonka(?)",7,Siurhiejewicze (кладб.),
+471,710: 196об,1814-10-25,1814,Ж,"Maryna, żona Chwie[dora](?) Łatoszki(?)",45,Słoboda Pacowa (кладб.),
+472,710: 196об,1814-10-27,1814,М,Platon Su[…]dowicz(?),50,Lubonicze (кладб.),
+473,710: 196об,1814-11-05,1814,М,Denis Akupowicz(?),66,Stołpiszcze(?) (кладб.),
+474,710: 196об,1814-11-10,1814,М,Andrey Kusicki(?),50,Kozulicze (кладб.),
+475,710: 196об,1814-11-20,1814,Ж,"Taciana A[…]ki(?), żona Akupowicza(?)",47,Stołpiszcze(?) (кладб.),
+476,710: 196об,1814-12-03,1814,Ж,"Paładzia, żona Jana Kazieka(?)",70,Kostrzyce(?) (кладб.),
+477,710: 182,1815-01-06,1815,Ж,"Ahapa, żona Michała Jurkowca",20,Słoboda Pacowa (кладб.),
+478,710: 182,1815-01-07,1815,М,Michał Jurkowiec (Jurkawiec?),25,Słoboda Pacowa (кладб.),
+479,710: 182,1815-01-10,1815,Ж,"Nasciucha(?), żona Pawła Suchabaczonki(?)",60,Kozulicze (кладб.),
+480,710: 182,1815-01-25,1815,Ж,"Paraska, żona Leona Pinczuka",20,Lubonicze (кладб.),
+481,710: 182,1815-01-29,1815,М,Ihnat Pinczuk,65,Lubonicze (кладб.),
+482,710: 182,1815-01-29,1815,Ж,"Jowka(?), córka Adama Padalaka",3,Słoboda Pacowa (кладб.),
+483,710: 182,1815-02-04,1815,Ж,"Hanula, córka Mikołaja Drozda",5,Huta(?) (кладб.),
+484,710: 182,1815-02-06,1815,М,Kuprej Chalimonaw(?),4,Słoboda Pacowa (кладб.),
+485,710: 182,1815-02-07,1815,М,Samujł Ihnataw(?),15,Kozulicze,
+486,710: 182об,1815-02-07,1815,Ж,Kaciaryna Tarkanowych(?),36,Siurhiejewicze,
+487,710: 182об,1815-02-09,1815,Ж,"Ahapa, córka Janki Chramowicza",1,Słoboda Pacowa (кладб.),
+488,710: 182об,1815-02-20,1815,Ж,"Mariana(?), córka Janki Sawanowicza",2,Lubonicze (кладб.),
+489,710: 182об,1815-02-26,1815,Ж,Kaciaryna Antonowa,60,Kostrzyce(?) (кладб.),
+490,710: 182об,1815-02-28,1815,Ж,"Julianna(?), córka Karpieja Sawanowicza",6,Lubonicze (кладб.),
+491,710: 182об,1815-03-03,1815,М,Alexiej Hawryłow,1,Ochocicze (кладб.),
+492,710: 182об,1815-03-04,1815,М,Alexiej Czyżanok,20,Morchowicze (кладб.),
+493,710: 182об,1815-03-08,1815,Ж,Marya Hawryłinych(?),1½,Słoboda(?) (кладб.),
+494,710: 182об,1815-03-08,1815,М,"Jermoł, syn Jakowa Kamara",2,Słoboda Pacowa (кладб.),
+495,710: 182об,1815-03-12,1815,М,Wasil Jezepaw(?),1,Lubonicze (кладб.),
+496,710: 182об,1815-03-14,1815,Ж,Chrysćina Hawryłowych,1,Ochocicze (кладб.),
+497,710: 182об,1815-03-16,1815,Ж,Kaciaryna Parchomowych,9,Horodec(?) (кладб.),
+498,710: 182об,1815-03-18,1815,Ж,"Prosia, żona Janki Kamara",17,Słoboda Pacowa (кладб.),
+499,710: 182об,1815-03-25,1815,Ж,"Chilina(?), córka Marcina Czayki",10,Huta(?) (кладб.),
+500,710: 183,1815-03-27,1815,М,Dzienis Kuprejow,1,Lubonicze (кладб.),
+501,710: 183,1815-03-28,1815,М,"Nikifor, syn Janki Achramowicza(?)",5,Słoboda Pacowa (кладб.),
+502,710: 183,1815-04-02,1815,Ж,Hanna Maximowa,40,Kozulicze (кладб.),
+503,710: 183,1815-04-02,1815,М,Andrej Hryszkow,1,Ochocicze (кладб.),
+504,710: 183,1815-04-05,1815,М,Chwiedar Janukow(?),1,Kozulicze (кладб.),
+505,710: 183,1815-04-06,1815,М,Jewstran(?) Chwiedaraw,5,Lubonicze (кладб.),
+506,710: 183,1815-04-07,1815,Ж,Paraska Hrykorawa(?),1,Kostrzyce(?) (кладб.),
+507,710: 183,1815-04-10,1815,М,Kirej Barysow,1½,Rudnia (кладб.),
+508,710: 183,1815-04-12,1815,Ж,"Ałona, córka Kondrata Drozda",1,Kostrzyce(?) (кладб.),
+509,710: 183,1815-04-16,1815,Ж,"Maruta, córka Zosi Adamowej(?)",5,Lubonicze (кладб.),
+510,710: 183,1815-04-22,1815,М,"Jewchim, syn Maciwieja(?) Jurkowca",3,Słoboda Pacowa (кладб.),
+511,710: 183,1815-04-28,1815,М,Scipan Gurysty(?),60,Kozulicze,
+512,710: 183,1815-05-02,1815,М,Scipan Tarkan,81,Siurhiejewicze (кладб.),
+513,710: 183,1815-05-02,1815,М,Marcin Jankow,1,Ochocicze (кладб.),
+514,710: 183,1815-05-03,1815,М,Kalennik Jakowa(?),2,Słoboda(?) (кладб.),
+515,710: 183об,1815-05-06,1815,Ж,"Łukirya, córka Isaka",5,Lubonicze (кладб.),
+516,710: 183об,1815-05-08,1815,М,"Isak, syn Sciepana(?) Komara",19,Słoboda Pacowa (кладб.),
+517,710: 183об,1815-05-10,1815,М,"Niczypor, syn Panfiła",1,Podrzecze (кладб.),
+518,710: 183об,1815-05-10,1815,Ж,"Hanna, córka Amiliana",5,Morchowicze (кладб.),
+519,710: 183об,1815-05-14,1815,М,"Parchom, syn Chwiedara Komara",1,Słoboda Pacowa (кладб.),
+520,710: 183об,1815-05-18,1815,Ж,"Chrystyna, córka Hryszki",5,Lubonicze (кладб.),
+521,710: 183об,1815-05-26,1815,М,Chwiedar Jankow(?),30,Siurhiejewicze (кладб.),
+522,710: 183об,1815-05-29,1815,М,"Jakow, syn Kuźmy",1,Kostrzyce(?) (кладб.),
+523,710: 183об,1815-06-03,1815,Ж,"Ulana, córka Nauma",1,Siurhiejewicze (кладб.),
+524,710: 183об,1815-06-06,1815,М,"Jakow, syn Makara",10,Lubonicze (кладб.),
+525,710: 183об,1815-06-07,1815,М,"Arciom, syn Asipa",7,Słoboda Pacowa (кладб.),
+526,710: 183об,1815-06-08,1815,М,"Janko, syn Jakuba",2,Kostrzyce(?) (кладб.),
+527,710: 183об,1815-06-10,1815,Ж,"Chwiedosia, córka Ihnata(?) Kuzonka(?)",1,Lubonicze (кладб.),
+528,710: 183об,1815-06-15,1815,М,"Łohwin, syn Parchoma",7,Horodec(?) (кладб.),
+529,710: 183об,1815-06-19,1815,М,"Dzienis, syn Apanasa",1,Ochocicze (кладб.),
+530,710: 184,1815-06-26,1815,М,Zachar Areszka(?),25,Morchowicze (кладб.),
+531,710: 184,1815-06-29,1815,М,Wasil Czyżanok(?),1,Podrzecze (кладб.),
+532,710: 184,1815-07-01,1815,М,"Hryhor, syn Janki Komara",14,Słoboda Pacowa (кладб.),
+533,710: 184,1815-07-03,1815,М,Chwiedar Jankow(?),22,Ochocicze (кладб.),
+534,710: 184,1815-07-06,1815,Ж,"Zinia, córka Abrama",1,Lubonicze (кладб.),
+535,710: 184,1815-07-09,1815,Ж,"Ewa, córka Łukiana(?) Czayki",1,Huta(?) (кладб.),
+536,710: 184,1815-07-11,1815,Ж,"Maruta, córka Ihnata(?) Kuzonka(?)",2,Lubonicze (кладб.),
+537,710: 184,1815-07-15,1815,М,Siemion Hryczanok,53,Siurhiejewicze,утонул в реке Березине
+538,710: 184,1815-07-18,1815,Ж,"Natalla, córka Filipa Komara",1½,Słoboda Pacowa (кладб.),
+539,710: 184,1815-07-20,1815,М,"Wasil, syn Chwiedara Karseka(?)",20,Kostrzyce(?) (кладб.),
+540,710: 184,1815-07-24,1815,М,"Adam, syn Ihnata(?) Kuzonka(?)",1,Lubonicze (кладб.),
+541,710: 184,1815-07-28,1815,М,Panfiła Jetrophow(?),48,Lubonicze (кладб.),
+542,710: 184об,1815-08-05,1815,Ж,Zinia Harasimowicz(?),1,Podrzecze (кладб.),
+543,710: 184об,1815-08-07,1815,М,"Alexiej, syn Jakowa",1,Morchowicze (кладб.),
+544,710: 184об,1815-08-12,1815,Ж,"Jewchimia, córka Chwiedora",1,Ochocicze (кладб.),
+545,710: 184об,1815-08-15,1815,Ж,"Paładzia, córka Kondrata",3,Słoboda Pacowa (кладб.),
+546,710: 184об,1815-08-19,1815,Ж,"Jewchimia, córka Hryhora Kaziuka(?)",1,Kostrzyce(?) (кладб.),
+547,710: 184об,1815-08-26,1815,Ж,"Chwiedosia, córka Chwiedara Łazuka(?)",2,Lubonicze (кладб.),
+548,710: 184об,1815-08-29,1815,Ж,"Asinia, córka Siemiona",1,Ochocicze (кладб.),
+549,710: 184об,1815-09-02,1815,Ж,"Kaciaryna, córka Jakowa Komara",5,Słoboda Pacowa (кладб.),
+550,710: 184об,1815-09-04,1815,М,Harasim Terkan(?) (Tarkan?),36,Siurhiejewicze (кладб.),
+551,710: 184об,1815-09-07,1815,Ж,Alona Sawanowa(?),89,Lubonicze,внезапная смерть
+552,710: 184об,1815-09-16,1815,М,Asip Kaziuk(?),58,Kostrzyce(?) (кладб.),
+553,710: 184об,1815-09-21,1815,Ж,Paraska Łamastewiczowa(?),46,Lubonicze (кладб.),
+554,710: 184об,1815-10-01,1815,М,Amilian Michałap,22,Słobódka Mała(?) (кладб.),
+555,710: 185,1815-10-24,1815,Ж,Marya Samuiłowiczowa(?),48,Lubonicze (кладб.),
+556,710: 185,1815-11-13,1815,М,Siemion Parchomowicz,72,Ochocicze (кладб.),
+557,710: 185,1815-11-17,1815,М,Panfiła Harasimowicz,72,Podrzecze,утонул в колодце
+558,710: 185,1815-12-19,1815,Ж,Ahapa Michałap(?),6,Słobódka Mała(?) (кладб.),
+559,710: 170,1816-01-31,1816,М,"Mina, syn Józefa Hayduka",1,Lubonicze (кладб.),
+560,710: 170,1816-01-31,1816,Ж,Ahapa Akuliczowa,51,Horodec(?) (кладб.),
+561,710: 170,1816-01-31,1816,М,Marcin(?) (Maryn?) Akulicz,4,Horodec(?) (кладб.),
+562,710: 170,1816-02-02,1816,М,"Kallenik, syn Janki Michałapa",6,Horodec(?) (кладб.),
+563,710: 170,1816-02-03,1816,Ж,Chadosia Akuliczowa,80,Horodec(?) (кладб.),
+564,710: 170,1816-02-03,1816,М,"Sciepan(?) (Siupan?), syn Janki Akulicza",2,Horodec(?) (кладб.),
+565,710: 170,1816-02-03,1816,М,"Łohwin, syn Parchoma Kupiuka(?)",8,Horodec(?) (кладб.),
+566,710: 170об,1816-02-04,1816,М,"Kandrat, syn Parchoma Kupiuka(?)",2 нед.,Horodec(?) (кладб.),
+567,710: 170об,1816-02-04,1816,Ж,"Marya, córka Jakowa Kupiuka(?)",3,Horodec(?) (кладб.),
+568,710: 170об,1816-02-22,1816,Ж,Tajana Michałapowa,62,Słobódka Mała (кладб.),
+569,710: 170об,1816-02-22,1816,М,"Matajko(?) (Małaszko?), syn Januty Michałapa",13 нед.,Słobódka Mała (кладб.),
+570,710: 170об,1816-02-22,1816,Ж,"Ahapa, córka Larki Michałapa",1,Słobódka Mała (кладб.),
+571,710: 170об,1816-03-04,1816,М,"Jewtuch, syn Awrama Sawanowicza",1,Własowicze,
+572,710: 170об,1816-03-07,1816,Ж,"Paraska, córka Cieryszki(?) Sawanowicza",1,Lubonicze (кладб.),
+573,710: 170об,1816-03-18,1816,Ж,Maruta Bierzaninowa,28,Kostrzyce(?) (кладб.),
+574,710: 170об,1816-03-28,1816,М,"Michał, syn Siemjona Kaziuki(?)",20,Kostrzyce(?) (кладб.),
+575,710: 171,1816-04-06,1816,Ж,Ulana Michałapowa,26,Słobódka Mała (кладб.),
+576,710: 171,1816-04-13,1816,Ж,Alona Czyżankowa,38,Morchowicze (кладб.),
+577,710: 171,1816-05-05,1816,Ж,Usynia(?) Krekowa,62,Stołpiszcze(?) (кладб.),
+578,710: 171,1816-05-06,1816,М,Jakow Baj,3,Morchowicze (кладб.),
+579,710: 171,1816-05-16,1816,М,"Klim, syn Ziny(?) Czyżankowej",1,Morchowicze (кладб.),
+580,710: 171,1816-05-16,1816,Ж,Adarya Czyżankowa,1(?),Morchowicze (кладб.),
+581,710: 171,1816-05-25,1816,М,Chwiedos Łahoyko,16,Stołpiszcze(?) (кладб.),
+582,710: 171,1816-06-04,1816,М,Amilan Krawczonek(?),27,Morchowicze (кладб.),
+583,710: 171об,1816-06-06,1816,Ж,Ahapa Czyżanok(?),2,Morchowicze,
+584,710: 171об,1816-06-09,1816,М,Jewtuch Karotki(?),20,Stołpiszcze(?) (кладб.),
+585,710: 171об,1816-06-15,1816,Ж,Petrunela(?),83,Stołpiszcze(?) (кладб.),
+586,710: 171об,1816-07-08,1816,М,Janko Krawczonek,63,Lubonicze (кладб.),
+587,710: 171об,1816-07-08,1816,Ж,Aryna Kusiuka(?) (Kupiuka?),88,Horodec(?) (кладб.),
+588,710: 171об,1816-08-03,1816,М,Onufry Łazobkowicz(?),34,Lubonicze (кладб.),утонул в реке Березине
+589,710: 171об,1816-09-07,1816,М,Jarosz Kusiuk(?) (Kupiuk?),73,Horodec(?) (кладб.),
+590,710: 172,1816-09-21,1816,Ж,Sałomija Michałapowa,63,Słobódka Mała (кладб.),
+591,710: 172,1816-10-01,1816,Ж,Anna Papkowa(?),42,Kozulicze (кладб.),
+592,710: 172,1816-11-16,1816,М,Jakub Kamiński,51,Ochocicze,убит разбойниками
+593,710: 172,1816-11-16,1816,Ж,Anna Parchomowiczowa,28(?),Ochocicze (кладб.),
+594,710: 172,1816-11-16,1816,Ж,Chrystyna Parchomowiczowa,20,Ochocicze (кладб.),
+595,710: 172,1816-11-17,1816,М,Dominik Kamiński,8,Ochocicze (кладб.),
+596,710: 172,1816-12-03,1816,М,Mikij(?) Samodziełak(?),65,Stołpiszcze(?) (кладб.),
+597,710: 172об,1816-12-06,1816,М,Pawluk Sawanowicz,17,Lubonicze (кладб.),
+598,710: 172об,1816-12-08,1816,Ж,Marya Aframowiczowa(?),43,Słoboda Pacowa (кладб.),
+599,710: 172об,1816-12-12,1816,М,Barys Sawanowicz,1,Lubonicze (кладб.),
+600,710: 172об,1816-12-16,1816,М,Kirej Drozd,25(?),Kostrzyce(?) (кладб.),
+

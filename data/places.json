@@ -1049,5 +1049,31 @@
    "hh": 266,
    "places": 42
   }
+ },
+ {
+  "id": "lubonicy",
+  "name": {
+   "ru": "Любоничи",
+   "be": "Любонічы",
+   "en": "Luboničy"
+  },
+  "church": {
+   "ru": "Церковь Космы и Дамиана",
+   "be": "Царква Козьмы і Дзям'яна",
+   "en": "Sts Cosmas and Damian"
+  },
+  "rite": "east",
+  "lat": 53.272219,
+  "lng": 29.241399,
+  "coverage": 1,
+  "years": "1813–1816",
+  "stats": {
+   "b": 265,
+   "m": 167,
+   "d": 600
+  },
+  "icon": "img/lubonicy-icon.webp",
+  "page": true,
+  "alt": "Любоничи Любонічы Luboničy Lubonicze Lubanicy Lyubonichi Любаничи"
  }
 ]

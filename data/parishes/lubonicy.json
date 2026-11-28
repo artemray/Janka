@@ -1,0 +1,362 @@
+{
+ "id": "lubonicy",
+ "name": {
+  "ru": "Любоничи",
+  "be": "Любонічы",
+  "en": "Luboničy"
+ },
+ "church": {
+  "ru": "Церковь свв. Космы и Дамиана, униатская · Бобруйский уезд Минской губернии",
+  "be": "Царква свв. Козьмы і Дзям'яна, уніяцкая · Бабруйскі павет Мінскай губерні",
+  "en": "Church of Sts Cosmas and Damian, Uniate · Babrujsk district, Minsk governorate"
+ },
+ "rite": "east",
+ "panorama": "img/lubonicy-panorama.webp",
+ "description": {
+  "ru": "Униатская приходская церковь святых Космы и Дамиана в Любоничах, к северу от Бобруйска, у Березины. Индекс составлен по заверенным копиям метрик 1813–1816 годов: крещения, браки и погребения за каждый год. Парохом все эти годы был бобруйский декан Ян Сущинский, с ним служили комендари Феликс Церебуцкий и Леон Кулаковский. В 1813 году, после войны 1812 года, приход пережил мор: в одном марте похоронили 300 человек. В приход входили Любоничи, Пацева Слобода, Слободка, Козуличи, Морховичи, Столпище, Власовичи, Сергеевичи, Костричи, Подречье, Охотичи, Городец, Рудня и Гута.",
+  "be": "Уніяцкая парафіяльная царква святых Козьмы і Дзям'яна ў Любонічах, на поўнач ад Бабруйска, каля Бярэзіны. Індэкс складзены па засведчаных копіях метрык 1813–1816 гадоў: хрышчэнні, шлюбы і пахаванні за кожны год. Пробашчам усе гэтыя гады быў бабруйскі дэкан Ян Сушчынскі, з ім служылі камендары Фелікс Цэрабуцкі і Леан Кулакоўскі. У 1813 годзе, пасля вайны 1812 года, парафія перажыла мор: за адзін сакавік пахавалі 300 чалавек. У парафію ўваходзілі Любонічы, Пацава Слабада, Слабадка, Казулічы, Мархавічы, Стоўпішча, Уласавічы, Сяргеевічы, Кастрычы, Падрэчча, Ахотычы, Гарадзец, Рудня і Гута.",
+  "en": "The Uniate parish Church of Sts Cosmas and Damian at Luboničy, north of Babrujsk, near the Biarezina. The index is built from the certified copies of the registers for 1813–1816: baptisms, marriages and burials for each year. Throughout these years the parish priest was Jan Suszczynski, dean of Babrujsk, assisted by the commendaries Felix Cierebucki and Leon Kułakowski. In 1813, after the war of 1812, the parish was struck by an epidemic: 300 people were buried in March alone. The parish included Luboničy, Pacava Słabada, Słabadka, Kazuličy, Marchavičy, Stoŭpišča, Ułasavičy, Siarhiejevičy, Kastryčy, Padrečča, Achotyčy, Haradziec, Rudnia and Huta."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/lubonicy/kreshchenija.csv",
+  "braki": "data/parishes/lubonicy/braki.csv",
+  "pogrebenija": "data/parishes/lubonicy/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/lubonicy-1813-1816-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/lubonicy-1813-1816.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/lubonicy/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/lubonicy/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/lubonicy/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "1813 — мор, 460 погребений",
+  "be": "1813 — мор, 460 пахаванняў",
+  "en": "1813: epidemic, 460 burials"
+ },
+ "finds": [
+  {
+   "id": "LUB-F-01",
+   "kind": "record",
+   "date": "1813-03",
+   "source": "НИАБ, ф. 136, оп. 13, д. 710, лл. 206–223",
+   "tag": {
+    "ru": "Мартовский мор 1813 года",
+    "be": "Сакавіцкі мор 1813 года",
+    "en": "The deaths of March 1813"
+   },
+   "text": {
+    "ru": "В марте 1813 года в приходе похоронили 300 человек — против 39 в январе, 45 в феврале и 44 в апреле; только 26 марта погребений было 25.",
+    "be": "У сакавіку 1813 года ў парафіі пахавалі 300 чалавек — супраць 39 у студзені, 45 у лютым і 44 у красавіку; толькі 26 сакавіка пахаванняў было 25.",
+    "en": "In March 1813 the parish buried 300 people, against 39 in January, 45 in February and 44 in April; on 26 March alone there were 25 burials."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LUB-F-02",
+   "kind": "fact",
+   "date": "1813–1816",
+   "source": "НИАБ, ф. 136, оп. 13, д. 710",
+   "tag": {
+    "ru": "Год после войны",
+    "be": "Год пасля вайны",
+    "en": "The year after the war"
+   },
+   "text": {
+    "ru": "За 1813 год в книге 460 погребений, а за 1814, 1815 и 1816 — 16, 82 и 42. По ведомости конца 1813 года в приходе числилось 1079 причащающихся и 283 малолетних.",
+    "be": "За 1813 год у кнізе 460 пахаванняў, а за 1814, 1815 і 1816 — 16, 82 і 42. Паводле ведамасці канца 1813 года ў парафіі лічылася 1079 прычашчальных і 283 малалетніх.",
+    "en": "The book records 460 burials for 1813, against 16, 82 and 42 for 1814, 1815 and 1816. The return at the end of 1813 counted 1,079 communicants and 283 young children in the parish."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LUB-F-03",
+   "kind": "fact",
+   "date": "1813",
+   "source": "НИАБ, ф. 136, оп. 13, д. 710, лл. 206–224",
+   "tag": {
+    "ru": "Ведомость ошиблась",
+    "be": "Ведамасць памылілася",
+    "en": "The annual return was wrong"
+   },
+   "text": {
+    "ru": "В годовой ведомости за 1813 год показано 431 умерший, а в самой книге погребений 460 записей (мужчин 265, женщин 195). Пересчёт по сканам подтвердил 460.",
+    "be": "У гадавой ведамасці за 1813 год паказана 431 памерлы, а ў самой кнізе пахаванняў 460 запісаў (мужчын 265, жанчын 195). Пералік па сканах пацвердзіў 460.",
+    "en": "The annual return for 1813 gives 431 deaths, but the burial book itself has 460 entries (265 men, 195 women). A recount against the scans confirmed 460."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LUB-F-04",
+   "kind": "fact",
+   "date": "1813-03",
+   "source": "НИАБ, ф. 136, оп. 13, д. 710, лл. 209об–220об",
+   "tag": {
+    "ru": "Дети и старики",
+    "be": "Дзеці і старыя",
+    "en": "Children and the old"
+   },
+   "text": {
+    "ru": "Из 300 умерших в марте 1813 года 105 были младше десяти лет, 34 — шестидесяти лет и старше.",
+    "be": "З 300 памерлых у сакавіку 1813 года 105 былі маладзейшыя за дзесяць гадоў, 34 — шасцідзесяці гадоў і старэйшыя.",
+    "en": "Of the 300 people who died in March 1813, 105 were under ten and 34 were sixty or older."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LUB-F-05",
+   "kind": "fact",
+   "date": "1813",
+   "source": "НИАБ, ф. 136, оп. 13, д. 710, лл. 201–205",
+   "tag": {
+    "ru": "Свадьбы вдовцов",
+    "be": "Вяселлі ўдаўцоў",
+    "en": "Widowers' weddings"
+   },
+   "text": {
+    "ru": "В 1813 году обвенчалось 64 пары — больше, чем в любой другой год книги; в 26 браках жених был вдовцом, в 20 невеста вдовой. За 1814–1816 годы на 103 брака вдовцов 14, вдов 8.",
+    "be": "У 1813 годзе павянчалася 64 пары — больш, чым у любы іншы год кнігі; у 26 шлюбах жаніх быў удаўцом, у 20 нявеста ўдавой. За 1814–1816 гады на 103 шлюбы ўдаўцоў 14, удоў 8.",
+    "en": "In 1813, 64 couples married, more than in any other year of the book; in 26 marriages the groom was a widower and in 20 the bride a widow. In 1814–1816 there were 14 widowers and 8 widows among 103 marriages."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LUB-F-06",
+   "kind": "record",
+   "date": "1813-06-11",
+   "source": "НИАБ, ф. 136, оп. 13, д. 710, л. 199об",
+   "tag": {
+    "ru": "Сын комендаря",
+    "be": "Сын камендара",
+    "en": "The commendary's son"
+   },
+   "text": {
+    "ru": "У комендаря Феликса Церебуцкого крестили сына Яна(?); кумов было четыре пары — экономы Столпища и Любоничского староства, лесничие, жена хорунжего польского войска.",
+    "be": "У камендара Фелікса Цэрабуцкага хрысцілі сына Яна(?); кумоў было чатыры пары — эканомы Стоўпішча і Любоніцкага староства, ляснічыя, жонка харунжага польскага войска.",
+    "en": "The commendary priest Felix Cierebucki had his son Jan(?) baptised with four pairs of godparents: the stewards of Stoŭpišča and of the Luboničy starostwo, foresters, and the wife of a Polish Army standard-bearer."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LUB-F-07",
+   "kind": "record",
+   "date": "1815-07-15",
+   "source": "НИАБ, ф. 136, оп. 13, д. 710, л. 184; л. 171об",
+   "tag": {
+    "ru": "Утонули в Березине",
+    "be": "Утапіліся ў Бярэзіне",
+    "en": "Drowned in the Biarezina"
+   },
+   "text": {
+    "ru": "Семён Грычанок из Сергеевичей, 53 лет, утонул в Березине; 3 августа 1816 года там же утонул Онуфрий Лазобкович(?) из Любонич, 34 лет.",
+    "be": "Сямён Грычанок з Сяргеевічаў, 53 гадоў, утапіўся ў Бярэзіне; 3 жніўня 1816 года там жа ўтапіўся Ануфрый Лазобкавіч(?) з Любоніч, 34 гадоў.",
+    "en": "Siemion Hryczanok of Siarhiejevičy, aged 53, drowned in the Biarezina; on 3 August 1816 Onufry Łazobkowicz(?) of Luboničy, aged 34, drowned there too."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LUB-F-08",
+   "kind": "record",
+   "date": "1815-11-17",
+   "source": "НИАБ, ф. 136, оп. 13, д. 710, л. 185",
+   "tag": {
+    "ru": "Утонул в колодце",
+    "be": "Утапіўся ў студні",
+    "en": "Drowned in a well"
+   },
+   "text": {
+    "ru": "Памфил Гарасимович из Подречья, 72 лет, утонул в колодце и похоронен на подречском кладбище.",
+    "be": "Памфіл Гарасімовіч з Падрэчча, 72 гадоў, утапіўся ў студні і пахаваны на падрэчскіх могілках.",
+    "en": "Panfiła Harasimowicz of Padrečča, aged 72, drowned in a well and was buried in the Padrečča cemetery."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LUB-F-09",
+   "kind": "record",
+   "date": "1816-11-16",
+   "source": "НИАБ, ф. 136, оп. 13, д. 710, л. 172",
+   "tag": {
+    "ru": "Убит разбойниками",
+    "be": "Забіты разбойнікамі",
+    "en": "Killed by robbers"
+   },
+   "text": {
+    "ru": "Якуб Каминский из Охотич, 51 года, «убит разбойниками» и похоронен без исповеди на охотичском кладбище.",
+    "be": "Якуб Камінскі з Ахотычаў, 51 года, «забіты разбойнікамі» і пахаваны без споведзі на ахотыцкіх могілках.",
+    "en": "Jakub Kamiński of Achotyčy, aged 51, was “killed by robbers” and buried without confession in the Achotyčy cemetery."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LUB-F-10",
+   "kind": "record",
+   "date": "1815-02-02",
+   "source": "НИАБ, ф. 136, оп. 13, д. 710, л. 175",
+   "tag": {
+    "ru": "Дочь сапёра",
+    "be": "Дачка сапёра",
+    "en": "A pioneer's daughter"
+   },
+   "text": {
+    "ru": "Крещена Аксинья, дочь Ивана Игнатёнка, солдата 2-го пионерного полка; деревня в записи не названа.",
+    "be": "Ахрышчана Аксіння, дачка Івана Ігнацёнка, салдата 2-га піянернага палка; вёска ў запісе не названая.",
+    "en": "Asinia was baptised, daughter of Iwan Ihnationok, a soldier of the 2nd Pioneer Regiment; no village is named in the entry."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LUB-F-11",
+   "kind": "fact",
+   "date": "1813-02",
+   "source": "НИАБ, ф. 136, оп. 13, д. 710, лл. 209–209об",
+   "tag": {
+    "ru": "Двадцать девятое февраля",
+    "be": "Дваццаць дзявятае лютага",
+    "en": "The twenty-ninth of February"
+   },
+   "text": {
+    "ru": "Семь погребений 1813 года датированы 29 февраля, хотя год был не високосный; даты оставлены как в книге.",
+    "be": "Сем пахаванняў 1813 года датаваныя 29 лютага, хоць год быў не высакосны; даты пакінутыя як у кнізе.",
+    "en": "Seven burials of 1813 are dated 29 February, although it was not a leap year; the dates are kept as written."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LUB-F-12",
+   "kind": "fact",
+   "date": "1813–1816",
+   "source": "подсчёт по крещениям",
+   "tag": {
+    "ru": "Главные фамилии",
+    "be": "Галоўныя прозвішчы",
+    "en": "Leading surnames"
+   },
+   "text": {
+    "ru": "Чаще всего в крещениях встречаются Михалапы (27), Комары (20) и Савановичи (11); больше всего детей крещено из Пацевой Слободы (55) и Козуличей (35).",
+    "be": "Найчасцей у хрышчэннях сустракаюцца Міхалапы (27), Камары (20) і Савановічы (11); найбольш дзяцей ахрышчана з Пацавай Слабады (55) і Казулічаў (35).",
+    "en": "The most frequent surnames in the baptisms are Michałap (27), Komar (20) and Sawanowicz (11); most children came from Pacava Słabada (55) and Kazuličy (35)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "LUB-F-13",
+   "kind": "fact",
+   "date": "1813–1816",
+   "source": "О файле",
+   "tag": {
+    "ru": "Приход в цифрах",
+    "be": "Парафія ў лічбах",
+    "en": "The parish in numbers"
+   },
+   "text": {
+    "ru": "В индексе 265 крещений, 167 браков и 600 погребений из копий 1813–1816 годов. Почти все деревни нашлись в списке Любоничской волости 1909 года; Охотичи тогда числились в Качеричской волости.",
+    "be": "У індэксе 265 хрышчэнняў, 167 шлюбаў і 600 пахаванняў з копій 1813–1816 гадоў. Амаль усе вёскі знайшліся ў спісе Любоніцкай воласці 1909 года; Ахотычы тады лічыліся ў Качэрыцкай воласці.",
+    "en": "The index holds 265 baptisms, 167 marriages and 600 burials from the copies of 1813–1816. Almost every village appears in the 1909 list of Luboničy volost; Achotyčy then belonged to Kačeryčy volost."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 710",
+   "years": "1813",
+   "records": "крещения 35, браки 64, погребения 460",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 710",
+   "years": "1814",
+   "records": "крещения 84, браки 25, погребения 16",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 710",
+   "years": "1815",
+   "records": "крещения 68, браки 48, погребения 82",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 710",
+   "years": "1816",
+   "records": "крещения 78, браки 30, погребения 42",
+   "link": ""
+  },
+  {
+   "code": "radzima.net",
+   "years": "1909",
+   "records": "деревень 17",
+   "link": "https://www.radzima.net/pl/volost/lyubonichskaya-1909.html"
+  }
+ ],
+ "alt": "Любоничи Любонічы Luboničy Lubonicze Lubanicy Lyubonichi Любаничи",
+ "sheet": "1jQ7QUzjga4ag2c4eHolwuSu8PsIM_JS094COHrC4TuA"
+}
