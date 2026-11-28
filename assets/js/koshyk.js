@@ -25,16 +25,21 @@ const S = {
   earn: L3('Как получить монеты', 'Як атрымаць манеты', 'How to earn coins'),
   earn1: (p) => L3(`за каждую внесённую правку — ${money(p.edit, 1)} (кнопка ✎ в строке любой записи);`, `за кожную ўнесеную праўку — ${money(p.edit, 1)} (кнопка ✎ у радку любога запісу);`, `${money(p.edit, 1)} for every accepted correction (the ✎ button in any record row);`),
   earn2: L3('за присланные материалы (сканы, индексы), за работу над индексом или за денежную поддержку — монеты начисляет составитель.', 'за дасланыя матэрыялы (сканы, індэксы), за працу над індэксам або за грашовую падтрымку — манеты налічвае складальнік.', 'for materials sent in (scans, indexes), for work on the index or for financial support — coins are credited by the compiler.'),
-  edits: (e) => L3(`Правки: внесено ${e.accepted}, ждут разбора ${e.new + e.doubt}, отклонено ${e.rejected}.`, `Праўкі: унесена ${e.accepted}, чакаюць разбору ${e.new + e.doubt}, адхілена ${e.rejected}.`, `Corrections: ${e.accepted} accepted, ${e.new + e.doubt} awaiting review, ${e.rejected} declined.`),
-  access: L3('Доступ к записям', 'Доступ да запісаў', 'Access to records'),
+  edits: (e) => L3(`внесено ${e.accepted} · ждут ${e.new + e.doubt} · отклонено ${e.rejected}`, `унесена ${e.accepted} · чакаюць ${e.new + e.doubt} · адхілена ${e.rejected}`, `${e.accepted} accepted · ${e.new + e.doubt} pending · ${e.rejected} declined`),
+  access: L3('Доступ', 'Доступ', 'Access'),
   allTill: (d) => L3(`ко всем записям — до ${d}`, `да ўсіх запісаў — да ${d}`, `to all records — until ${d}`),
   allNo: L3('ко всем записям — нет', 'да ўсіх запісаў — няма', 'to all records — none'),
   items: L3('Открыты навсегда:', 'Адкрыты назаўсёды:', 'Unlocked for good:'),
   buyMonth: (p) => L3(`Месяц ко всем записям — ${money(p.month, 1)}`, `Месяц да ўсіх запісаў — ${money(p.month, 1)}`, `A month of access to all records — ${money(p.month, 1)}`),
-  extend: L3('продлить на месяц', 'падоўжыць на месяц', 'extend by a month'),
+  extend: L3('Продлить', 'Падоўжыць', 'Extend'),
   buy: L3('Купить', 'Купіць', 'Buy'),
-  short: (n) => L3(`не хватает ${n}`, `не хапае ${n}`, `${n} short`),
+  short: (n) => L3(`не хватает: ${n}`, `не хапае: ${n}`, `${n} short`),
   itemHint: (p) => L3(`Отдельный храм или место можно открыть навсегда за ${money(p.item, 1)} — на его странице.`, `Асобны храм або месца можна адкрыць назаўсёды за ${money(p.item, 1)} — на яго старонцы.`, `A single church or place can be unlocked for good for ${money(p.item, 1)} — on its page.`),
+  role: (r) => L3(`Роль: ${r === 'составитель' ? 'составитель' : 'доверенный волонтёр'} — правки вносятся в таблицу сразу.`, `Роля: ${r === 'составитель' ? 'складальнік' : 'давераны валанцёр'} — праўкі ўносяцца ў табліцу адразу.`, `Role: ${r === 'составитель' ? 'compiler' : 'trusted volunteer'} — corrections go into the table at once.`),
+  editsT: L3('Правки', 'Праўкі', 'Corrections'),
+  earnText: (p) => L3(`Монеты: ${money(p.edit, 1)} — за каждую внесённую правку (кнопка ✎ в строке записи). За присланные материалы (сканы, индексы), работу над индексом или денежную поддержку монеты начисляет составитель. Отдельный храм или место можно открыть навсегда за ${money(p.item, 1)} — на его странице.`,
+    `Манеты: ${money(p.edit, 1)} — за кожную ўнесеную праўку (кнопка ✎ у радку запісу). За дасланыя матэрыялы (сканы, індэксы), працу над індэксам або грашовую падтрымку манеты налічвае складальнік. Асобны храм або месца можна адкрыць назаўсёды за ${money(p.item, 1)} — на яго старонцы.`,
+    `Coins: ${money(p.edit, 1)} for every accepted correction (the ✎ button in a record row). For materials sent in (scans, indexes), work on the index or financial support, coins are credited by the compiler. A single church or place can be unlocked for good for ${money(p.item, 1)} — on its page.`),
   hist: L3('История', 'Гісторыя', 'History'),
   bought: L3('куплено', 'набыта', 'bought'), month: L3('месяц ко всем записям', 'месяц да ўсіх запісаў', 'a month of all records'),
   load: L3('Загрузка…', 'Загрузка…', 'Loading…'),
@@ -105,20 +110,19 @@ function draw(box, m) {
   const p = m.prices, need = p.month - m.balance;
   headCoins(m);
   try { sessionStorage.setItem('janka-me-' + ctx.auth.currentUser.uid, JSON.stringify({ t: Date.now(), m })); } catch (e) {}
-  box.innerHTML = `<section class="acct-card wal" id="wallet">
+  box.innerHTML = `<section class="acct-card mem-acc wal" id="wallet">
     <h2><img class="wal-bag" src="img/coins/kashalok.webp" alt="">${esc(S.title)}</h2>
-    <p class="wal-bal"><span class="wal-l">${esc(S.bal)}</span> ${money(m.balance)}</p>
-    <p class="wal-rate">${esc(S.rate)}</p>
-    <h3>${esc(S.access)}</h3>
-    <p>${esc(m.all ? S.allTill(fmtD(m.all)) : S.allNo)}</p>
-    ${m.items.length ? `<p>${esc(S.items)} ${m.items.map(itemLink).join(', ')}</p>` : ''}
-    <div class="wal-buy"><span>${esc(S.buyMonth(p))}${m.all ? ` <small>(${esc(S.extend)})</small>` : ''}</span>
-      <button type="button" class="btn-line" data-buy="month"${need > 0 ? ' disabled' : ''}>${esc(S.buy)}</button>${need > 0 ? `<small class="wal-short">${esc(S.short(money(need, 1)))}</small>` : ''}</div>
+    ${m.role ? `<p class="wal-role">${esc(S.role(m.role))}</p>` : ''}
+    <dl class="acct-dl">
+      <dt>${esc(S.bal)}</dt><dd>${money(m.balance)}</dd>
+      <dt>${esc(S.access)}</dt><dd>${esc(m.all ? S.allTill(fmtD(m.all)) : S.allNo)}${m.items.length ? `<br>${esc(S.items)} ${m.items.map(itemLink).join(', ')}` : ''}</dd>
+      <dt>${esc(S.editsT)}</dt><dd class="nowrap">${esc(S.edits(m.edits))}</dd>
+    </dl>
+    <p class="wal-offer">${esc(S.buyMonth(p))}</p>
+    <div class="acct-act wal-buy"><button type="button" class="btn-line" data-buy="month"${need > 0 ? ' disabled' : ''}>${esc(m.all ? S.extend : S.buy)}</button>${need > 0 ? `<span class="mem-none">${esc(S.short(money(need, 1)))}</span>` : ''}</div>
     <p class="wal-msg" role="status"></p>
-    <p class="wal-hint">${esc(S.itemHint(p))}</p>
-    <h3>${esc(S.earn)}</h3>
-    <ul class="wal-earn"><li>${esc(S.earn1(p))}</li><li>${esc(S.earn2)}</li></ul>
-    <p class="wal-hint">${esc(S.edits(m.edits))}</p>
+    <p class="mem-none">${esc(S.earnText(p))}</p>
+    <p class="mem-none">${esc(S.rate)}</p>
     ${m.hist.length ? `<details class="mem-pub"><summary>${esc(S.hist)} (${m.hist.length})</summary>${m.hist.map((h) => `<div class="mem-row"><div>${esc(h.why === 'buy:month' ? `${S.bought}: ${S.month}` : /^buy:/.test(h.why) ? `${S.bought}: ${nameOf(h.why.slice(4))}` : h.why)}<span class="mem-date">${esc(fmtD(h.date))}</span></div><span class="wal-op ${h.coins < 0 ? 'minus' : 'plus'}">${h.coins < 0 ? '−' : '+'}${money(Math.abs(h.coins), 1)}</span></div>`).join('')}</details>` : ''}
   </section>`;
   const b = box.querySelector('[data-buy]');

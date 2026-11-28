@@ -515,21 +515,8 @@ tr.fixing td { background: #FFF4D6; }
 .acct-coins .coin { width: 20px; height: 20px; margin-right: 4px; vertical-align: 0; }
 .acct-coins:hover { color: var(--teal); }
 .acct { align-items: center; }
-.wal-bag { width: 30px; height: 30px; margin-right: 8px; vertical-align: -6px; }
 .coin-amt { white-space: nowrap; margin-right: .5em; }
-.wal { margin-top: 16px; }
-.wal h2 { font-size: 20px; margin-bottom: 8px; }
-.wal h3 { margin: 18px 0 6px; font: 700 15px/1.3 var(--sans, inherit); }
-.wal p { margin: 0 0 6px; font-size: 14.5px; }
-.wal-bal { font-size: 22px !important; font-family: var(--serif); }
-.wal-l { font: 13px var(--sans, inherit); color: var(--muted); margin-right: 8px; }
-.wal-rate, .wal-hint { font-size: 12.5px !important; color: var(--muted); }
-.wal-buy { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 8px 0 4px; font-size: 14.5px; }
-.wal-buy .btn-line { margin: 0; padding: 0 18px; min-height: 36px; background: none; font: inherit; cursor: pointer; }
-.wal-buy .btn-line[disabled] { opacity: .45; cursor: default; }
-.wal-short { color: var(--muted); }
 .wal-msg { color: var(--red); }
-.wal-earn { margin: 0 0 6px; padding-left: 18px; font-size: 14px; }
 .wal-op.plus { color: var(--teal); }
 .wal-op.minus { color: var(--ink2); }
 
@@ -541,11 +528,20 @@ tr.fixing td { background: #FFF4D6; }
 }
 @media (min-width: 900px) and (max-width: 1279px) { .site-head:has(.acct-coins) .brand small { display: none; } }
 @media (min-width: 900px) and (max-width: 1140px) { .brand small { display: none; } }
-.wal { scroll-margin-top: 16px; }
 /* аккаунт: кошелёк справа от карточки (решение автора 28.11), на узком экране — под ней */
 .acct-cols { display: grid; grid-template-columns: minmax(0, 640px) minmax(0, 420px); gap: 24px; align-items: start; }
 .acct-cols .acct-main { max-width: none; }
 #acct-wallet .wal { margin-top: 0; position: sticky; top: 16px; }
 @media (max-width: 1000px) { .acct-cols { grid-template-columns: minmax(0, 640px); } #acct-wallet .wal { margin-top: 16px; position: static; } #acct-wallet { order: 1; } }
-.wal-bal { font-size: 19px !important; }
-.wal-bal .wal-l { display: block; margin: 0 0 4px; }
+
+/* кошелёк — тем же текстом, что карточка аккаунта и «Мои воспоминания» */
+.wal-bag { width: 28px; height: 28px; margin-right: 8px; vertical-align: -5px; }
+.wal .acct-dl { margin: 12px 0 14px; }
+.wal .acct-dl dd .coin { width: 18px; height: 18px; }
+.wal .coin-amt { margin-right: .6em; }
+.wal-buy { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 12px; font-size: 14.5px; }
+.wal-buy .btn-line[disabled] { opacity: .45; cursor: default; }
+.wal .mem-none { margin-bottom: 8px; }
+.wal-role { display: inline-block; margin: 6px 0 0; padding: 2px 10px; border-radius: 10px; background: #DCEBEA; color: var(--teal); font-size: 13px; }
+.wal-offer { margin: 0 0 8px; font-size: 14.5px; }
+.wal-buy .mem-none { margin: 0; }
