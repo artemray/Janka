@@ -88,7 +88,20 @@
     selected = null; drawModes(); drawLegend(); fitAll(); start();
   });
   window.addEventListener('hashchange', () => { if ((location.hash === '#villages') !== (mode === 'v')) location.reload(); });
-  document.getElementById('recent').innerHTML = recent.map((r) => `<li>${r.href ? `<a href="${esc(r.href)}">${esc(pick(r.title))}</a>` : esc(pick(r.title))}<span>${esc(pick(r.code))}</span></li>`).join('');
+  /* «Недавно добавлено» — не длиннее блока «Почему „Янка“»: лишние строки снизу убираем (не меньше двух) */
+  const fitRecent = () => {
+    const ul = document.getElementById('recent'), box = ul.parentElement, left = box.previousElementSibling;
+    ul.style.justifyContent = 'flex-start';
+    ul.innerHTML = recent.map((r) => `<li>${r.href ? `<a href="${esc(r.href)}">${esc(pick(r.title))}</a>` : esc(pick(r.title))}<span>${esc(pick(r.code))}</span></li>`).join('');
+    if (left && getComputedStyle(box.parentElement).display === 'grid' && box.offsetTop === left.offsetTop) {
+      const bottom = (el) => el.getBoundingClientRect().bottom;
+      while (ul.children.length > 2 && bottom(ul.lastElementChild) > bottom(left.lastElementChild) + 2) ul.lastElementChild.remove();
+    }
+    ul.style.justifyContent = '';
+  };
+  fitRecent();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitRecent); /* PT Serif/Sans меняют высоту строк */
+  let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(fitRecent, 150); });
 
   const parishCache = {};
   let selected = null; let factIndex = 0;
