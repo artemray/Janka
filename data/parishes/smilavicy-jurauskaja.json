@@ -3,7 +3,7 @@
  "name": {
   "ru": "Смиловичи (Юрьевская церковь)",
   "be": "Смілавічы (Юр'еўская царква)",
-  "en": "Smilavičy (Church of St George)"
+  "en": "Smiłavičy (Church of St George)"
  },
  "church": {
   "ru": "Свято-Юрьевская церковь, униатская · Минское воеводство, с 1793 г. Игуменский уезд",
@@ -15,7 +15,7 @@
  "description": {
   "ru": "Униатская церковь святого Георгия (Юрия) в местечке Смиловичи — вторая церковь местечка, рядом с Успенской. Индекс — ручная работа другого исследователя, перенесённая без сверки со сканами: крещения 1746–1794 и браки 1746–1757 и 1777–1794 годов; погребений в нём нет. Почти всё это время приход вели Шафаловичи. В приход входили Журавковичи, Смиловичи, Ляды, Кулики, Шестиснопы, Старина и Заполье.",
   "be": "Уніяцкая царква святога Георгія (Юр'я) у мястэчку Смілавічы — другая царква мястэчка, побач з Успенскай. Індэкс — ручная праца іншага даследчыка, перанесеная без звярэння са сканамі: хрышчэнні 1746–1794 і шлюбы 1746–1757 і 1777–1794 гадоў; пахаванняў у ім няма. Амаль увесь гэты час парафію вялі Шафаловічы. У парафію ўваходзілі Жураўковічы, Смілавічы, Ляды, Кулікі, Шасцісноп, Старын і Заполле.",
-  "en": "The Uniate Church of St George (Jury) in the small town of Smilavičy — the town's second church, alongside the Assumption. The index is the manual work of another researcher, transferred without checking against the scans: baptisms for 1746–1794 and marriages for 1746–1757 and 1777–1794; it has no burials. For almost the whole period the parish was run by the Szafałowicz family. It included Žuraŭkovičy, Smilavičy, Lady, Kuliki, Šascisnopy, Staryn and Zapolle."
+  "en": "The Uniate Church of St George (Jury) in the small town of Smiłavičy — the town's second church, alongside the Assumption. The index is the manual work of another researcher, transferred without checking against the scans: baptisms for 1746–1794 and marriages for 1746–1757 and 1777–1794; it has no burials. For almost the whole period the parish was run by the Szafałowicz family. It included Žuraŭkovičy, Smiłavičy, Lady, Kuliki, Šascisnopy, Staryn and Zapolle."
  },
  "records": {
   "kreshchenija": "data/parishes/smilavicy-jurauskaja/kreshchenija.csv",
@@ -85,7 +85,7 @@
    "text": {
     "ru": "Детей «от отца неизвестного» в индексе всего четверо, все — 1781–1789 годов: из Журавковичей, Святой Горки, Смиловичей.",
     "be": "Дзяцей «ад бацькі невядомага» ў індэксе ўсяго чацвёра, усе — 1781–1789 гадоў: з Жураўковічаў, Святой Горкі, Смілавічаў.",
-    "en": "Only four children “of an unknown father” appear in the index, all from 1781–1789: from Žuraŭkovičy, Sviataja Horka and Smilavičy."
+    "en": "Only four children “of an unknown father” appear in the index, all from 1781–1789: from Žuraŭkovičy, Sviataja Horka and Smiłavičy."
    },
    "long": {
     "ru": "",
@@ -148,7 +148,7 @@
    "text": {
     "ru": "В индексе 3043 крещения и 339 браков; больше всего крещений из Журавковичей (374), Смиловичей (361), Ляд (322), Куликов и Шестиснопов.",
     "be": "У індэксе 3043 хрышчэнні і 339 шлюбаў; найбольш хрышчэнняў з Жураўковічаў (374), Смілавічаў (361), Ляд (322), Кулікоў і Шасцісноп.",
-    "en": "The index holds 3,043 baptisms and 339 marriages; most baptisms come from Žuraŭkovičy (374), Smilavičy (361), Lady (322), Kuliki and Šascisnopy."
+    "en": "The index holds 3,043 baptisms and 339 marriages; most baptisms come from Žuraŭkovičy (374), Smiłavičy (361), Lady (322), Kuliki and Šascisnopy."
    },
    "long": {
     "ru": "",
@@ -171,6 +171,6 @@
    "link": ""
   }
  ],
- "alt": "Смиловичи Смілавічы Smiłowicze Smilavičy Smilovichi Юрьевская Георгиевская",
+ "alt": "Смиловичи Смілавічы Smiłowicze Smilavičy Smilovichi Юрьевская Георгиевская Смиловичи Смілавічы Smiłowicze Smiłavičy Smilovichi Юрьевская Георгиевская",
  "sheet": "1MY33fUYhsaOOh7N2WRH9-Rx8xe63WyRPLaXTy8wfgkI"
 }

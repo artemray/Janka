@@ -15,7 +15,7 @@
  "description": {
   "ru": "Римско-католический приход кафедрального костёла в Минске; в книге 1893 года он назван Мариинским. В индексе — выборочные выписки из книг 1793–1801, 1810–1814, 1838–1844 и 1893 годов. Кроме самого города с его улицами, в приход входили предместья и околицы: Недвежин, Ляховка, Переспа, Подгрушево, Кальвария и Голубовка.",
   "be": "Рыма-каталіцкая парафія кафедральнага касцёла ў Мінску; у кнізе 1893 года ён названы Марыінскім. У індэксе — выбарачныя выпіскі з кніг 1793–1801, 1810–1814, 1838–1844 і 1893 гадоў. Акрамя самога горада з яго вуліцамі, у парафію ўваходзілі прадмесці і ваколіцы: Нядзвежын, Ляхаўка, Пераспа, Падгрушава, Кальварыя і Галубоўка.",
-  "en": "The Roman Catholic parish of the cathedral in Minsk, called the Mariinsky church in the 1893 register. The index consists of selected extracts from the registers of 1793–1801, 1810–1814, 1838–1844 and 1893. Besides the town itself and its streets, the parish covered suburbs and nearby settlements: Niadzviežyn, Lachaŭka, Pieraspa, Padgrušava, Kalvaryja and Haluboŭka."
+  "en": "The Roman Catholic parish of the cathedral in Minsk, called the Mariinsky church in the 1893 register. The index consists of selected extracts from the registers of 1793–1801, 1810–1814, 1838–1844 and 1893. Besides the town itself and its streets, the parish covered suburbs and nearby settlements: Niadzviežyn, Lachaŭka, Pieraspa, Padgrušava, Kałvaryja and Haluboŭka."
  },
  "records": {
   "kreshchenija": "data/parishes/minsk-katedra/kreshchenija.csv",
@@ -148,7 +148,7 @@
    "text": {
     "ru": "Антоний Бобрович и Катажина из Петрашкевичей крестили дочь Анну в 1798 году и сына Францишка в 1810-м, а в 1838 году умерли почти одновременно — он в 80 лет, она в 70; оба похоронены на Кальварии.",
     "be": "Антоні Бобровіч і Кацярына з Пятрашкевічаў хрысцілі дачку Ганну ў 1798 годзе і сына Францішка ў 1810-м, а ў 1838 годзе памерлі амаль адначасова — ён у 80 гадоў, яна ў 70; абодва пахаваныя на Кальварыі.",
-    "en": "Antoni Bobrowicz and Katarzyna née Pietraszkiewicz baptised their daughter Anna in 1798 and their son Franciszek in 1810; in 1838 they died within a short time of each other, he at 80 and she at 70, and both were buried at Kalvaryja."
+    "en": "Antoni Bobrowicz and Katarzyna née Pietraszkiewicz baptised their daughter Anna in 1798 and their son Franciszek in 1810; in 1838 they died within a short time of each other, he at 80 and she at 70, and both were buried at Kałvaryja."
    },
    "long": {
     "ru": "",
@@ -232,7 +232,7 @@
    "text": {
     "ru": "В книге умерших 1838–1841 годов прихожан хоронят на двух кладбищах: 21 человека — на Кальварии, 7 — на Золотогорском.",
     "be": "У кнізе памерлых 1838–1841 гадоў парафіян хаваюць на двух могілках: 21 чалавека — на Кальварыі, 7 — на Залатагорскіх.",
-    "en": "In the 1838–1841 register of deaths, parishioners are buried in two cemeteries: 21 at Kalvaryja and 7 at Zalataja Horka."
+    "en": "In the 1838–1841 register of deaths, parishioners are buried in two cemeteries: 21 at Kałvaryja and 7 at Zalataja Horka."
    },
    "long": {
     "ru": "",

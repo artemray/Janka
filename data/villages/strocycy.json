@@ -1,16 +1,16 @@
 {
  "id": "strocycy",
  "name": {
-  "ru": "Строчицы",
-  "be": "Строчыцы",
-  "en": "Stročycy"
+  "ru": "Строчица",
+  "be": "Строчыца",
+  "en": "Stročyca"
  },
  "kind": {
   "ru": "деревня",
   "be": "вёска",
   "en": "village"
  },
- "alt": "Строчицы Строчица Строчыца Строчыцы Stroczyce Stročycy",
+ "alt": "Строчицы Строчица Строчыца Строчыцы Stroczyce Stročycy Строчица Stročyca",
  "docs": [
   {
    "key": "crk-1778",
@@ -28,8 +28,8 @@
    },
    "description": {
     "ru": "Инвентарь имений Черкасы и Волчкевичи с фольварками Василевщина и Ломово (Поморщина), составленный в 1778 году для раздела имущества Ивановских. Он описывает дворы и постройки, перечисляет крестьянские семьи по деревням с возрастами и приводит планы деревень. Кроме деревень под Минском — Черкас, Лобод, Пацков, Обротков, Заболотья, Волчкевичей, Слободы, Строчиц, — в нём описаны дворец в Минске, каменица в Вильне и имение Бурбишки в Вилькомирском повете.",
-    "be": "Інвентар маёнткаў Чэркасы і Воўчкавічы з фальваркамі Васілеўшчына і Ломава (Паморшчына), складзены ў 1778 годзе для падзелу маёмасці Іваноўскіх. Ён апісвае двары і будынкі, пералічвае сялянскія сем'і па вёсках з узростамі і прыводзіць планы вёсак. Акрамя вёсак пад Мінскам — Чэркас, Лабод, Пацкоў, Абротак, Забалоцця, Воўчкавічаў, Слабады, Строчыц, — у ім апісаны палац у Мінску, камяніца ў Вільні і маёнтак Бурбішкі ў Вількамірскім павеце.",
-    "en": "An inventory of the Čerkasy and Vaŭčkavičy estates with the farmsteads of Vasileŭščyna and Łomava (Pamorščyna), drawn up in 1778 to divide the Iwanowski property. It describes the manors and buildings, lists peasant families by village with their ages and includes village plans. Besides the villages near Minsk — Čerkasy, Łaboda, Packi, Abrotki, Zabałoccie, Vaŭčkavičy, Słabada and Stročycy — it describes a palace in Minsk, a stone house in Vilnius and the Burbiszki estate in Wiłkomierz district."
+    "be": "Інвентар маёнткаў Чаркасы і Воўчкавічы з фальваркамі Васілеўшчына і Ломава (Паморшчына), складзены ў 1778 годзе для падзелу маёмасці Іваноўскіх. Ён апісвае двары і будынкі, пералічвае сялянскія сем'і па вёсках з узростамі і прыводзіць планы вёсак. Акрамя вёсак пад Мінскам — Чаркас, Лабод, Пацкоў, Абротак, Забалацця, Воўчкавічаў, Слабады, Строчыцы, — у ім апісаны палац у Мінску, камяніца ў Вільні і маёнтак Бурбішкі ў Вількамірскім павеце.",
+    "en": "An inventory of the Čarkasy and Vaŭčkavičy estates with the farmsteads of Vasileŭščyna and Łomava (Pamorščyna), drawn up in 1778 to divide the Iwanowski property. It describes the manors and buildings, lists peasant families by village with their ages and includes village plans. Besides the villages near Minsk — Čarkasy, Łabody, Packi, Abrotki, Zabałaccie, Vaŭčkavičy, Słabada and Stročyca — it describes a palace in Minsk, a stone house in Vilnius and the Burbiszki estate in Wiłkomierz district."
    },
    "csv": {
     "zhiteli": "data/docs/crk-1778/zhiteli.csv",

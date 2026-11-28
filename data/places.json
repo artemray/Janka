@@ -107,7 +107,7 @@
   "id": "zamastocca",
   "name": {
    "ru": "Замосточье",
-   "be": "Замосточча",
+   "be": "Замасточча",
    "en": "Zamastočča"
   },
   "church": {
@@ -133,8 +133,8 @@
   "id": "siennica",
   "name": {
    "ru": "Сенница",
-   "be": "Сенніца",
-   "en": "Siennica"
+   "be": "Сеніца",
+   "en": "Sienica"
   },
   "church": {
    "ru": "Свято-Покровская церковь",
@@ -153,7 +153,7 @@
   },
   "icon": "img/siennica-icon.webp",
   "page": true,
-  "alt": "Сенница Сенніца Siennica Sennitsa"
+  "alt": "Сенница Сенніца Siennica Sennitsa Сеница Сеніца Sienica"
  },
  {
   "id": "kojdanava",
@@ -342,7 +342,7 @@
   "name": {
    "ru": "Старое Село",
    "be": "Старое Сяло",
-   "en": "Staraje Sialo"
+   "en": "Staraje Siało"
   },
   "church": {
    "ru": "Рождество-Богородичная",
@@ -361,7 +361,7 @@
   },
   "icon": "img/staraje-sialo-icon.webp",
   "page": true,
-  "alt": "Старое Село Старое Сяло Stare Sioło Staraje Sialo Staroye Selo"
+  "alt": "Старое Село Старое Сяло Stare Sioło Staraje Sialo Staroye Selo Старое Село Старое Сяло Stare Sioło Staraje Siało Staroye Selo"
  },
  {
   "id": "vickauscyna",
@@ -735,12 +735,12 @@
   "name": {
    "ru": "Минск, Кальвария",
    "be": "Мінск, Кальварыя",
-   "en": "Minsk, Kalvaryja"
+   "en": "Minsk, Kałvaryja"
   },
   "church": {
    "ru": "Кальварийский, римско-католический",
    "be": "Кальварыйскі, рыма-каталіцкі",
-   "en": "Kalvaryja Church, Roman Catholic"
+   "en": "Kałvaryja Church, Roman Catholic"
   },
   "rite": "latin",
   "lat": 53.9077,
@@ -814,12 +814,12 @@
   "id": "dukora-ilinskaja",
   "name": {
    "ru": "Дукора, Ильинская",
-   "be": "Дукора, Ільінская",
+   "be": "Дукора, Іллінская",
    "en": "Dukora, St Elijah"
   },
   "church": {
    "ru": "Ильинская церковь",
-   "be": "Ільінская царква",
+   "be": "Іллінская царква",
    "en": "St Elijah"
   },
   "rite": "east",
@@ -893,7 +893,7 @@
   "name": {
    "ru": "Смиловичи, Успенская",
    "be": "Смілавічы, Успенская",
-   "en": "Smilavičy, Assumption"
+   "en": "Smiłavičy, Assumption"
   },
   "church": {
    "ru": "Успенская церковь",
@@ -912,14 +912,14 @@
   },
   "icon": "img/smilavicy-icon.webp",
   "page": true,
-  "alt": "Смиловичи Смілавічы Smiłowicze Smilavičy Smilovichi Успенская"
+  "alt": "Смиловичи Смілавічы Smiłowicze Smilavičy Smilovichi Успенская Смиловичи Смілавічы Smiłowicze Smiłavičy Smilovichi Успенская"
  },
  {
   "id": "smilavicy-jurauskaja",
   "name": {
    "ru": "Смиловичи, св. Юрия",
    "be": "Смілавічы, Юр'еўская",
-   "en": "Smilavičy, St George"
+   "en": "Smiłavičy, St George"
   },
   "church": {
    "ru": "Юрьевская церковь",
@@ -938,14 +938,14 @@
   },
   "icon": "img/smilavicy-jurauskaja-icon.webp",
   "page": true,
-  "alt": "Смиловичи Смілавічы Smiłowicze Smilavičy Smilovichi Юрьевская Георгиевская"
+  "alt": "Смиловичи Смілавічы Smiłowicze Smilavičy Smilovichi Юрьевская Георгиевская Смиловичи Смілавічы Smiłowicze Smiłavičy Smilovichi Юрьевская Георгиевская"
  },
  {
   "id": "volma",
   "name": {
    "ru": "Волма",
    "be": "Волма",
-   "en": "Volma"
+   "en": "Vołma"
   },
   "church": {
    "ru": "Покровская церковь",
@@ -964,7 +964,7 @@
   },
   "icon": "img/volma-icon.webp",
   "page": true,
-  "alt": "Волма Wołma Volma Смолевичский"
+  "alt": "Волма Wołma Volma Смолевичский Волма Wołma Vołma Смолевичский"
  },
  {
   "id": "zazierje",

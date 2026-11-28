@@ -3,19 +3,19 @@
  "name": {
   "ru": "Минск, Кальварийский костёл",
   "be": "Мінск, Кальварыйскі касцёл",
-  "en": "Minsk, Kalvaryja Church"
+  "en": "Minsk, Kałvaryja Church"
  },
  "church": {
   "ru": "Кальварийский костёл, римско-католический · Минск",
   "be": "Кальварыйскі касцёл, рыма-каталіцкі · Мінск",
-  "en": "Kalvaryja Church, Roman Catholic · Minsk"
+  "en": "Kałvaryja Church, Roman Catholic · Minsk"
  },
  "rite": "latin",
  "panorama": "img/minsk-kalvaryja-panorama.webp",
  "description": {
   "ru": "Римско-католический приход костёла на Кальварии — предместье и кладбище Минска. В индексе — выборочные выписки из русской метрической книги 1893 года. Приход объединял шляхетские застенки и деревни к западу от города: Толкачевщизну, Станишевщизну, Перхурово, Сажелки, Озерцы.",
   "be": "Рыма-каталіцкая парафія касцёла на Кальварыі — прадмесці і могілках Мінска. У індэксе — выбарачныя выпіскі з рускай метрычнай кнігі 1893 года. Парафія аб'ядноўвала шляхецкія засценкі і вёскі на захад ад горада: Талкачоўшчызну, Станішэўшчызну, Перхурава, Сажалкі, Азярцы.",
-  "en": "The Roman Catholic parish of the church at Kalvaryja, a suburb and cemetery of Minsk. The index holds selected extracts from the Russian-language register of 1893. The parish brought together gentry hamlets and villages west of the city: Talkačoŭščyzna, Stanišeŭščyzna, Pierchurava, Sažalki and Aziarcy."
+  "en": "The Roman Catholic parish of the church at Kałvaryja, a suburb and cemetery of Minsk. The index holds selected extracts from the Russian-language register of 1893. The parish brought together gentry hamlets and villages west of the city: Talkačoŭščyzna, Stanišeŭščyzna, Pierchurava, Sažalki and Aziarcy."
  },
  "records": {
   "kreshchenija": "data/parishes/minsk-kalvaryja/kreshchenija.csv",
@@ -148,7 +148,7 @@
    "text": {
     "ru": "Трое из пяти умерших 1893 года похоронены не на Кальварии, а на Волчкевичском кладбище.",
     "be": "Трое з пяці памерлых 1893 года пахаваныя не на Кальварыі, а на Воўчкавіцкіх могілках.",
-    "en": "Three of the five people who died in 1893 were buried not at Kalvaryja but in the Voŭčkavičy cemetery."
+    "en": "Three of the five people who died in 1893 were buried not at Kałvaryja but in the Voŭčkavičy cemetery."
    },
    "long": {
     "ru": "",

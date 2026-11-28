@@ -3,7 +3,7 @@
  "name": {
   "ru": "Смиловичи (Успенская церковь)",
   "be": "Смілавічы (Успенская царква)",
-  "en": "Smilavičy (Church of the Assumption)"
+  "en": "Smiłavičy (Church of the Assumption)"
  },
  "church": {
   "ru": "Успенская церковь, униатская · Минское воеводство, с 1793 г. Игуменский уезд",
@@ -15,7 +15,7 @@
  "description": {
   "ru": "Униатская церковь Успения Богородицы в местечке Смиловичи — одна из двух церквей местечка (вторая — Юрьевская). Индекс — ручная работа другого исследователя, перенесённая без сверки со сканами: крещения 1725–1797 годов, браки и погребения за отдельные годы. Приход вели Василий Царикович, Шафаловичи и Билиновичи. В приход входили местечко с предместьями Бережок и Соколовщина, Корзуны, Валевачи, Драчково, Грива и Журавковичи.",
   "be": "Уніяцкая царква Успення Багародзіцы ў мястэчку Смілавічы — адна з дзвюх цэркваў мястэчка (другая — Юр'еўская). Індэкс — ручная праца іншага даследчыка, перанесеная без звярэння са сканамі: хрышчэнні 1725–1797 гадоў, шлюбы і пахаванні за асобныя гады. Парафію вялі Васіль Царыковіч, Шафаловічы і Біліновічы. У парафію ўваходзілі мястэчка з прадмесцямі Беражок і Сакалоўшчына, Карзуны, Валевачы, Драчкава, Грыва і Жураўковічы.",
-  "en": "The Uniate Church of the Assumption of the Theotokos in the small town of Smilavičy — one of the town's two churches (the other being St George's). The index is the manual work of another researcher, transferred without checking against the scans: baptisms for 1725–1797, with marriages and burials for some years only. The parish was run by Bazyli Carykowicz, the Szafałowicz family and the Bilinowicz family. It covered the town with its suburbs of Bieražok and Sakałoŭščyna, Karzuny, Valevačy, Dračkava, Hryva and Žuraŭkovičy."
+  "en": "The Uniate Church of the Assumption of the Theotokos in the small town of Smiłavičy — one of the town's two churches (the other being St George's). The index is the manual work of another researcher, transferred without checking against the scans: baptisms for 1725–1797, with marriages and burials for some years only. The parish was run by Bazyli Carykowicz, the Szafałowicz family and the Bilinowicz family. It covered the town with its suburbs of Bieražok and Sakałoŭščyna, Karzuny, Valevačy, Dračkava, Hryva and Žuraŭkovičy."
  },
  "records": {
   "kreshchenija": "data/parishes/smilavicy/kreshchenija.csv",
@@ -85,7 +85,7 @@
    "text": {
     "ru": "В обеих церквях Смиловичей десятилетиями служили Шафаловичи: Ян (1736–1757), Юзафат (1754–1794) и парох Якуб Антоний (1777–1797), женатый на Доминике из Билиновичей.",
     "be": "У абедзвюх цэрквах Смілавічаў дзесяцігоддзямі служылі Шафаловічы: Ян (1736–1757), Юзафат (1754–1794) і парах Якуб Антоні (1777–1797), жанаты з Дамінікай з Біліновічаў.",
-    "en": "For decades the Szafałowicz family served in both Smilavičy churches: Jan (1736–1757), Józafat (1754–1794) and parish priest Jakub Antoni (1777–1797), married to Dominika née Bilinowicz."
+    "en": "For decades the Szafałowicz family served in both Smiłavičy churches: Jan (1736–1757), Józafat (1754–1794) and parish priest Jakub Antoni (1777–1797), married to Dominika née Bilinowicz."
    },
    "long": {
     "ru": "",
@@ -169,7 +169,7 @@
    "text": {
     "ru": "В индексе 1373 крещения, 86 браков и 191 погребение; больше всего крещений из Смиловичей, Корзунов, Валевачей, Драчкова и Гривы; частые фамилии — Круки, Процковы, Корзуны.",
     "be": "У індэксе 1373 хрышчэнні, 86 шлюбаў і 191 пахаванне; найбольш хрышчэнняў са Смілавічаў, Карзуноў, Валевачаў, Драчкава і Грывы; частыя прозвішчы — Крукі, Працковы, Карзуны.",
-    "en": "The index holds 1,373 baptisms, 86 marriages and 191 burials; most baptisms come from Smilavičy, Karzuny, Valevačy, Dračkava and Hryva; frequent surnames are Kruk, Prockow and Korzun."
+    "en": "The index holds 1,373 baptisms, 86 marriages and 191 burials; most baptisms come from Smiłavičy, Karzuny, Valevačy, Dračkava and Hryva; frequent surnames are Kruk, Prockow and Korzun."
    },
    "long": {
     "ru": "",
@@ -198,6 +198,6 @@
    "link": ""
   }
  ],
- "alt": "Смиловичи Смілавічы Smiłowicze Smilavičy Smilovichi Успенская",
+ "alt": "Смиловичи Смілавічы Smiłowicze Smilavičy Smilovichi Успенская Смиловичи Смілавічы Smiłowicze Smiłavičy Smilovichi Успенская",
  "sheet": "1dAvWQHV_bKmqffMvY5rKBVAoYNLv6SN2bYGyng3_uok"
 }

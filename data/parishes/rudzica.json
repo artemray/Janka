@@ -15,7 +15,7 @@
  "description": {
   "ru": "Униатская церковь Преображения Господня в Рудице Минского повета. Книги начинаются с 1756 года, браки — с 1763-го; подлинные книги дополнены копиями для консистории. Почти полвека, до 1811 года, приход вели священники Верниковские, затем Григорий Пархимович. В приход входили Боровая, Старинки, Рудица и Старая Рудица, Лучицы, Волка, Петрашевичи, Великое Село и Микуличи.",
   "be": "Уніяцкая царква Праабражэння Гасподняга ў Рудзіцы Мінскага павета. Кнігі пачынаюцца з 1756 года, шлюбы — з 1763-га; сапраўдныя кнігі дапоўненыя копіямі для кансісторыі. Амаль паўстагоддзя, да 1811 года, парафію вялі святары Вернікоўскія, потым Рыгор Пархімовіч. У парафію ўваходзілі Баравая, Старынкі, Рудзіца і Старая Рудзіца, Лучыцы, Волька, Петрашэвічы, Вялікае Сяло і Мікулічы.",
-  "en": "The Uniate Church of the Transfiguration at Rudzica, Minsk district. The registers begin in 1756, marriages in 1763; the original books are supplemented by copies made for the consistory. For almost half a century, until 1811, the parish was run by the Wiernikowski priests, then by Grzegorz Parchimowicz. It included Baravaja, Starynki, Rudzica and Old Rudzica, Lučycy, Volka, Pietrašavičy, Vialikaje Sialo and Mikuličy."
+  "en": "The Uniate Church of the Transfiguration at Rudzica, Minsk district. The registers begin in 1756, marriages in 1763; the original books are supplemented by copies made for the consistory. For almost half a century, until 1811, the parish was run by the Wiernikowski priests, then by Grzegorz Parchimowicz. It included Baravaja, Starynki, Rudzica and Old Rudzica, Lučycy, Volka, Pietrašavičy, Vialikaje Siało and Mikuličy."
  },
  "records": {
   "kreshchenija": "data/parishes/rudzica/kreshchenija.csv",
@@ -232,7 +232,7 @@
    "text": {
     "ru": "Похоронен Микита Баран из Великого Села, 105 лет; в книгах Рудицы ещё не меньше шести столетних.",
     "be": "Пахаваны Мікіта Баран з Вялікага Сяла, 105 гадоў; у кнігах Рудзіцы яшчэ не менш за шэсць стогадовых.",
-    "en": "Mikita Baran of Vialikaje Sialo was buried aged 105; the Rudzica registers record at least six more centenarians."
+    "en": "Mikita Baran of Vialikaje Siało was buried aged 105; the Rudzica registers record at least six more centenarians."
    },
    "long": {
     "ru": "",

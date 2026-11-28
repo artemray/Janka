@@ -3,7 +3,7 @@
  "name": {
   "ru": "Старое Село",
   "be": "Старое Сяло",
-  "en": "Staraje Sialo"
+  "en": "Staraje Siało"
  },
  "church": {
   "ru": "Рождество-Богородичная церковь, униатская · Минский повет",
@@ -15,7 +15,7 @@
  "description": {
   "ru": "Униатская церковь Рождества Богородицы в Старом Селе Минского повета. Книги начинаются с русской тетради 1797 года, далее идут польские копии для консистории и сборные дела 1818–1834 годов. Приходом управляли Павел Клаевский, Трацевские и с 1814 года Игнатий Верниковский. В приход входили Старое Село, Чачково, Дуличи, Ляховщина, Птичь, Красное, Перхурово и другие деревни.",
   "be": "Уніяцкая царква Нараджэння Багародзіцы ў Старым Сяле Мінскага павета. Кнігі пачынаюцца з рускага сшытка 1797 года, далей ідуць польскія копіі для кансісторыі і зборныя справы 1818–1834 гадоў. Парафіяй кіравалі Павел Клаеўскі, Трацэўскія і з 1814 года Ігнацій Вернікоўскі. У парафію ўваходзілі Старое Сяло, Чачкава, Дулічы, Ляхаўшчына, Пціч, Краснае, Перхурава і іншыя вёскі.",
-  "en": "The Uniate Church of the Nativity of the Theotokos at Staraje Sialo, Minsk district. The registers begin with a Russian-language book of 1797, followed by Polish copies for the consistory and the collective files of 1818–1834. The parish was run by Paweł Kłajewski, the Tracewskis and, from 1814, Ignacy Wiernikowski. It included Staraje Sialo, Čačkava, Duličy, Lachaŭščyna, Pcič, Krasnaje, Pierchurava and other villages."
+  "en": "The Uniate Church of the Nativity of the Theotokos at Staraje Siało, Minsk district. The registers begin with a Russian-language book of 1797, followed by Polish copies for the consistory and the collective files of 1818–1834. The parish was run by Paweł Kłajewski, the Tracewskis and, from 1814, Ignacy Wiernikowski. It included Staraje Siało, Čačkava, Duličy, Lachaŭščyna, Pcič, Krasnaje, Pierchurava and other villages."
  },
  "records": {
   "kreshchenija": "data/parishes/staraje-sialo/kreshchenija.csv",
@@ -69,7 +69,7 @@
    "long": {
     "ru": "11 июля 1812 года, через две недели после того как армия Наполеона перешла Неман, в книге Старого Села появилась запись о гибели двадцатипятилетнего Юзефа Попко: он «при проходящем французском войске был застрелен». Обстоятельства священник не описывает. Для прихода это первая из многих смертей войны: в 1813 году здесь похоронили 103 человека — больше всего за все годы книг, причём больше половины умерли в январе–феврале.",
     "be": "11 ліпеня 1812 года, праз два тыдні пасля таго як армія Напалеона перайшла Нёман, у кнізе Старога Сяла з'явіўся запіс пра гібель дваццаціпяцігадовага Юзафа Папко: ён «пры праходзячым французскім войску быў застрэлены». Абставін святар не апісвае. Для парафіі гэта першая з многіх смерцяў вайны: у 1813 годзе тут пахавалі 103 чалавекі — найбольш за ўсе гады кніг, прычым больш за палову памерлі ў студзені–лютым.",
-    "en": "On 11 July 1812, two weeks after Napoleon's army crossed the Niemen, the Staraje Sialo register records the death of 25-year-old Józef Popko: he “was shot by the French army passing through”. The priest gives no details. For the parish it was the first of many deaths caused by the war: in 1813, 103 people were buried here — the most of any year in the registers, more than half of them in January and February."
+    "en": "On 11 July 1812, two weeks after Napoleon's army crossed the Niemen, the Staraje Siało register records the death of 25-year-old Józef Popko: he “was shot by the French army passing through”. The priest gives no details. For the parish it was the first of many deaths caused by the war: in 1813, 103 people were buried here — the most of any year in the registers, more than half of them in January and February."
    }
   },
   {
@@ -190,7 +190,7 @@
    "text": {
     "ru": "6 ноября 1827 года в Старом Селе обвенчали восемь пар.",
     "be": "6 лістапада 1827 года ў Старым Сяле абвянчалі восем пар.",
-    "en": "On 6 November 1827 eight couples were married at Staraje Sialo."
+    "en": "On 6 November 1827 eight couples were married at Staraje Siało."
    },
    "long": {
     "ru": "",
@@ -295,7 +295,7 @@
    "text": {
     "ru": "В индексе 2148 крещений, 452 брака и 1280 погребений; больше всего крещений — из Старого Села, Чачкова, Дулич, Ляховщины и Птичи.",
     "be": "У індэксе 2148 хрышчэнняў, 452 шлюбы і 1280 пахаванняў; найбольш хрышчэнняў — са Старога Сяла, Чачкава, Дулічаў, Ляхаўшчыны і Пцічы.",
-    "en": "The index holds 2,148 baptisms, 452 marriages and 1,280 burials; most baptisms come from Staraje Sialo, Čačkava, Duličy, Lachaŭščyna and Pcič."
+    "en": "The index holds 2,148 baptisms, 452 marriages and 1,280 burials; most baptisms come from Staraje Siało, Čačkava, Duličy, Lachaŭščyna and Pcič."
    },
    "long": {
     "ru": "",
@@ -516,6 +516,6 @@
    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSV9-7?i=188&lang=ru&groupId=4158550"
   }
  ],
- "alt": "Старое Село Старое Сяло Stare Sioło Staraje Sialo Staroye Selo",
+ "alt": "Старое Село Старое Сяло Stare Sioło Staraje Sialo Staroye Selo Старое Село Старое Сяло Stare Sioło Staraje Siało Staroye Selo",
  "sheet": "1lR9TPDPr0qKzdu-xHFhC10atqpjSqeHbgOcbLAbovdY"
 }

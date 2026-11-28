@@ -15,7 +15,7 @@
  "description": {
   "ru": "Православная Аннинская церковь в Косках, приписная к Станьковскому приходу. В индексе метрические книги крещений 1895–1899 годов и браков 1898–1899 годов. Крестил священник Феодор Чернявский, псаломщик — Антоний Горбацевич. Прихожане — из Кукшевичей, Заболотья, Павелкова, Лаптевичей, Шатилов и Петковичей.",
   "be": "Праваслаўная Ганнінская царква ў Косках, прыпісная да Станькаўскай парафіі. У індэксе метрычныя кнігі хрышчэнняў 1895–1899 гадоў і шлюбаў 1898–1899 гадоў. Хрысціў святар Фёдар Чарняўскі, псаломшчык — Антоні Гарбацэвіч. Парафіяне — з Кукшэвічаў, Заболацця, Павелкава, Лаптэвічаў, Шатілаў і Пяткавічаў.",
-  "en": "The Orthodox church of St Anne at Koski, a dependent church of the Stańkava parish. The index covers baptism registers for 1895–1899 and marriage registers for 1898–1899. Baptisms were performed by Fr Fiodor Czernjawski, with Antoni Horbacewicz as psalm-reader. Parishioners came from Kukševičy, Zabalaccie, Paviełkava, Laptevičy, Šatily and Pietkavičy."
+  "en": "The Orthodox church of St Anne at Koski, a dependent church of the Stańkava parish. The index covers baptism registers for 1895–1899 and marriage registers for 1898–1899. Baptisms were performed by Fr Fiodor Czernjawski, with Antoni Horbacewicz as psalm-reader. Parishioners came from Kukševičy, Zabałaccie, Paviełkava, Laptevičy, Šatily and Pietkavičy."
  },
  "records": {
   "kreshchenija": "data/parishes/koski/kreshchenija.csv",
@@ -64,7 +64,7 @@
    "text": {
     "ru": "Станьково-Косковская Аннинская церковь была приписной к Станькову; в ней крестили жителей Кукшевичей, Заболотья и Павелкова — тех же деревень, что в начале века ходили в униатскую церковь в Крысове.",
     "be": "Станькава-Коскаўская Ганнінская царква была прыпісной да Станькава; у ёй хрысцілі жыхароў Кукшэвічаў, Заболацця і Павелкава — тых жа вёсак, што ў пачатку стагоддзя хадзілі ва ўніяцкую царкву ў Крысаве.",
-    "en": "The St Anne's church at Stańkava-Koski was a dependent church of Stańkava; it baptised people from Kukševičy, Zabalaccie and Paviełkava — the same villages that went to the Uniate church at Krysava early in the century."
+    "en": "The St Anne's church at Stańkava-Koski was a dependent church of Stańkava; it baptised people from Kukševičy, Zabałaccie and Paviełkava — the same villages that went to the Uniate church at Krysava early in the century."
    },
    "long": {
     "ru": "",
@@ -190,7 +190,7 @@
    "text": {
     "ru": "Отцы и крёстные — часто «запасные унтер-офицеры»; Антоний Лойко из Заболотья был крёстным не меньше семи раз.",
     "be": "Бацькі і хросныя — часта «запасныя унтэр-афіцэры»; Антоні Лойка з Заболацця быў хросным не менш за сем разоў.",
-    "en": "Fathers and godparents are often “reserve NCOs”; Antoni Łojko of Zabalaccie stood godfather at least seven times."
+    "en": "Fathers and godparents are often “reserve NCOs”; Antoni Łojko of Zabałaccie stood godfather at least seven times."
    },
    "long": {
     "ru": "",
@@ -253,7 +253,7 @@
    "text": {
     "ru": "В индексе 615 крещений и 61 брак; больше всего крещений — из Кукшевичей (131), Заболотья (119) и Павелкова (80).",
     "be": "У індэксе 615 хрышчэнняў і 61 шлюб; найбольш хрышчэнняў — з Кукшэвічаў (131), Заболацця (119) і Павелкава (80).",
-    "en": "The index holds 615 baptisms and 61 marriages; most baptisms come from Kukševičy (131), Zabalaccie (119) and Paviełkava (80)."
+    "en": "The index holds 615 baptisms and 61 marriages; most baptisms come from Kukševičy (131), Zabałaccie (119) and Paviełkava (80)."
    },
    "long": {
     "ru": "",

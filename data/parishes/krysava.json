@@ -15,7 +15,7 @@
  "description": {
   "ru": "Униатская Вознесенская церковь в Крысове Минского повета. Книги начинаются с русской тетради 1797 года (свящ. Иероним Заустинский), далее идут польские копии для консистории. Дольше всех приходом управлял Валентий Бельдзишевский. В приход входили Кукшевичи, Заболотье, Бережа, Павелково и шляхетские застенки.",
   "be": "Уніяцкая царква Ушэсця Гасподняга ў Крысаве Мінскага павета. Кнігі пачынаюцца з рускага сшытка 1797 года (свяшч. Геранім Заўсцінскі), далей ідуць польскія копіі для кансісторыі. Даўжэй за ўсіх парафіяй кіраваў Валянцін Бельдзішэўскі. У парафію ўваходзілі Кукшэвічы, Заболацце, Бярэжа, Павелкава і шляхецкія засценкі.",
-  "en": "The Uniate Church of the Ascension at Krysava, Minsk district. The registers begin with a Russian-language book of 1797 (Fr Hieronim Zausciński), followed by Polish copies for the consistory. The longest-serving priest was Walenty Bieldziszewski. The parish included Kukševičy, Zabalaccie, Bieraža, Paviełkava and gentry hamlets."
+  "en": "The Uniate Church of the Ascension at Krysava, Minsk district. The registers begin with a Russian-language book of 1797 (Fr Hieronim Zausciński), followed by Polish copies for the consistory. The longest-serving priest was Walenty Bieldziszewski. The parish included Kukševičy, Zabałaccie, Bieraža, Paviełkava and gentry hamlets."
  },
  "records": {
   "kreshchenija": "data/parishes/krysava/kreshchenija.csv",
@@ -190,7 +190,7 @@
    "text": {
     "ru": "Михал Богуш из Заболотья, 22 лет, утонул.",
     "be": "Міхал Богуш з Заболацця, 22 гадоў, утапіўся.",
-    "en": "Michał Bahusz of Zabalaccie, 22, drowned."
+    "en": "Michał Bahusz of Zabałaccie, 22, drowned."
    },
    "long": {
     "ru": "",
@@ -295,7 +295,7 @@
    "text": {
     "ru": "В индексе 977 крещений, 288 браков и 758 погребений; больше всего крещений — из Кукшевичей, Заболотья, Бережи и Павелкова.",
     "be": "У індэксе 977 хрышчэнняў, 288 шлюбаў і 758 пахаванняў; найбольш хрышчэнняў — з Кукшэвічаў, Заболацця, Бярэжы і Павелкава.",
-    "en": "The index holds 977 baptisms, 288 marriages and 758 burials; most baptisms come from Kukševičy, Zabalaccie, Bieraža and Paviełkava."
+    "en": "The index holds 977 baptisms, 288 marriages and 758 burials; most baptisms come from Kukševičy, Zabałaccie, Bieraža and Paviełkava."
    },
    "long": {
     "ru": "",

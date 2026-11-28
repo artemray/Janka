@@ -39,8 +39,8 @@
   "id": "cerkasy",
   "name": {
    "ru": "Черкасы",
-   "be": "Чэркасы",
-   "en": "Čerkasy"
+   "be": "Чаркасы",
+   "en": "Čarkasy"
   },
   "kind": {
    "ru": "деревня",
@@ -68,7 +68,7 @@
    }
   ],
   "page": true,
-  "alt": "Черкасы Чэркасы Чаркасы Czerkasy Čerkasy",
+  "alt": "Черкасы Чэркасы Чаркасы Czerkasy Čerkasy Чаркасы Čarkasy Черкассы",
   "owner": {
    "year": 1778,
    "ru": "Ивановские",
@@ -244,8 +244,8 @@
   "id": "zabaloccie",
   "name": {
    "ru": "Заболотье",
-   "be": "Забалоцце",
-   "en": "Zabałoccie"
+   "be": "Забалацце",
+   "en": "Zabałaccie"
   },
   "kind": {
    "ru": "деревня",
@@ -273,7 +273,7 @@
    }
   ],
   "page": true,
-  "alt": "Заболотье Забалоцце Zabołocie Zabałoccie",
+  "alt": "Заболотье Забалоцце Zabołocie Zabałoccie Забалацце Zabalaccie Zabałaccie",
   "owner": {
    "year": 1778,
    "ru": "Ивановские",
@@ -366,9 +366,9 @@
  {
   "id": "strocycy",
   "name": {
-   "ru": "Строчицы",
-   "be": "Строчыцы",
-   "en": "Stročycy"
+   "ru": "Строчица",
+   "be": "Строчыца",
+   "en": "Stročyca"
   },
   "kind": {
    "ru": "деревня",
@@ -396,7 +396,7 @@
    }
   ],
   "page": true,
-  "alt": "Строчицы Строчица Строчыца Строчыцы Stroczyce Stročycy",
+  "alt": "Строчицы Строчица Строчыца Строчыцы Stroczyce Stročycy Строчица Stročyca",
   "owner": {
    "year": 1778,
    "ru": "Ивановские",

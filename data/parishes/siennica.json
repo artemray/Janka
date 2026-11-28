@@ -2,8 +2,8 @@
  "id": "siennica",
  "name": {
   "ru": "Сенница",
-  "be": "Сенніца",
-  "en": "Siennica"
+  "be": "Сеніца",
+  "en": "Sienica"
  },
  "church": {
   "ru": "Свято-Покровская церковь, униатская · Минский повет",
@@ -14,8 +14,8 @@
  "panorama": "img/siennica-panorama.webp",
  "description": {
   "ru": "Униатская Свято-Покровская церковь в Сеннице Минского повета (в 1797 году — Минская протопопия). К ней позже присоединили соседний приход в Лошице, поэтому самые ранние записи (с 1752 года) взяты из книги Лошицкой церкви. В конце XVIII века приходом управлял Якуб Сущинский, с 1797 года — Емельян (Людвик) Билинович. В приход входили Лошица, Колядичи, Скориничи, Курасовщина, Копиевичи, Щитомеричи и Бобовозовщина.",
-  "be": "Уніяцкая царква Пакрова Багародзіцы ў Сенніцы Мінскага павета (у 1797 годзе — Мінская протапопія). Да яе пазней далучылі суседнюю парафію ў Лошыцы, таму самыя раннія запісы (з 1752 года) узятыя з кнігі Лошыцкай царквы. У канцы XVIII стагоддзя парафіяй кіраваў Якуб Сушчынскі, з 1797 года — Емяльян (Людвік) Біліновіч. У парафію ўваходзілі Лошыца, Каладзічы, Скарынічы, Курасоўшчына, Капіевічы, Шчытамерычы і Бабавозаўшчына.",
-  "en": "The Uniate Church of the Protection of the Theotokos at Siennica, Minsk district (in 1797 part of the Minsk archpriesthood). The neighbouring parish of Lošyca was later joined to it, so the earliest entries (from 1752) come from the Lošyca church register. In the late 18th century the parish was run by Jakub Suszczyński, and from 1797 by Emelian (Ludwik) Bilinowicz. It included Lošyca, Kaladzičy, Skaryničy, Kurasoŭščyna, Kapijevičy, Ščytamieryčy and Babavozaŭščyna."
+  "be": "Уніяцкая царква Пакрова Багародзіцы ў Сеніцы Мінскага павета (у 1797 годзе — Мінская протапопія). Да яе пазней далучылі суседнюю парафію ў Лошыцы, таму самыя раннія запісы (з 1752 года) узятыя з кнігі Лошыцкай царквы. У канцы XVIII стагоддзя парафіяй кіраваў Якуб Сушчынскі, з 1797 года — Емяльян (Людвік) Біліновіч. У парафію ўваходзілі Лошыца, Каладзічы, Скарынічы, Курасоўшчына, Капіевічы, Шчытамерычы і Бабавозаўшчына.",
+  "en": "The Uniate Church of the Protection of the Theotokos at Sienica, Minsk district (in 1797 part of the Minsk archpriesthood). The neighbouring parish of Lošyca was later joined to it, so the earliest entries (from 1752) come from the Lošyca church register. In the late 18th century the parish was run by Jakub Suszczyński, and from 1797 by Emelian (Ludwik) Bilinowicz. It included Lošyca, Kaladzičy, Skaryničy, Kurasoŭščyna, Kapijevičy, Ščytamieryčy and Babavozaŭščyna."
  },
  "records": {
   "kreshchenija": "data/parishes/siennica/kreshchenija.csv",
@@ -63,13 +63,13 @@
    },
    "text": {
     "ru": "Самые ранние записи — из книги церкви в Лошице: позже Лошицкую церковь присоединили к Сенницкой, и её книга 1752–1798 годов хранится с метриками Сенницы.",
-    "be": "Самыя раннія запісы — з кнігі царквы ў Лошыцы: пазней Лошыцкую царкву далучылі да Сенніцкай, і яе кніга 1752–1798 гадоў захоўваецца з метрыкамі Сенніцы.",
-    "en": "The earliest entries come from the register of the church at Lošyca: that church was later joined to Siennica, so its book for 1752–1798 is kept with the Siennica records."
+    "be": "Самыя раннія запісы — з кнігі царквы ў Лошыцы: пазней Лошыцкую царкву далучылі да Сеніцкай, і яе кніга 1752–1798 гадоў захоўваецца з метрыкамі Сеніцы.",
+    "en": "The earliest entries come from the register of the church at Lošyca: that church was later joined to Sienica, so its book for 1752–1798 is kept with the Sienica records."
    },
    "long": {
     "ru": "На обложке консистории дело названо «Метрическая книга бывшей Лошицкой, теперь Сеницкой церкви». До конца XVIII века в Лошице был свой приход: парох Михаил Басюкевич вёл польскую книгу крещений и погребений, крестил детей окрестной шляхты из Лошицкого двора, а в 1783 году подписывался и администратором Сенницы. Записей Сенницкой церкви 1797–1798 годов в этой книге нет — приходы ещё жили раздельно. Поэтому семьи из Лошицы до 1798 года надо искать именно здесь, а позже — в книгах Сенницы.",
-    "be": "На вокладцы кансісторыі справа названа «Метрычная кніга былой Лошыцкай, цяпер Сенніцкай царквы». Да канца XVIII стагоддзя ў Лошыцы была свая парафія: парах Міхаіл Басюкевіч вёў польскую кнігу хрышчэнняў і пахаванняў, хрысціў дзяцей навакольнай шляхты з Лошыцкага двара, а ў 1783 годзе падпісваўся і адміністратарам Сенніцы. Запісаў Сенніцкай царквы 1797–1798 гадоў у гэтай кнізе няма — парафіі яшчэ жылі паасобку. Таму сем'і з Лошыцы да 1798 года трэба шукаць менавіта тут, а пазней — у кнігах Сенніцы.",
-    "en": "The consistory cover calls the file “Register of the former Łoszyca, now Siennica, church”. Until the end of the 18th century Lošyca was a parish of its own: its priest Michał Basiukiewicz kept a Polish register of baptisms and burials, baptised children of the local gentry from the Łoszyca manor, and in 1783 also signed as administrator of Siennica. The book contains no Siennica entries for 1797–1798 — the parishes were still separate. Families from Lošyca before 1798 should therefore be sought here, and later in the Siennica registers."
+    "be": "На вокладцы кансісторыі справа названа «Метрычная кніга былой Лошыцкай, цяпер Сеніцкай царквы». Да канца XVIII стагоддзя ў Лошыцы была свая парафія: парах Міхаіл Басюкевіч вёў польскую кнігу хрышчэнняў і пахаванняў, хрысціў дзяцей навакольнай шляхты з Лошыцкага двара, а ў 1783 годзе падпісваўся і адміністратарам Сеніцы. Запісаў Сеніцкай царквы 1797–1798 гадоў у гэтай кнізе няма — парафіі яшчэ жылі паасобку. Таму сем'і з Лошыцы да 1798 года трэба шукаць менавіта тут, а пазней — у кнігах Сеніцы.",
+    "en": "The consistory cover calls the file “Register of the former Łoszyca, now Sienica, church”. Until the end of the 18th century Lošyca was a parish of its own: its priest Michał Basiukiewicz kept a Polish register of baptisms and burials, baptised children of the local gentry from the Łoszyca manor, and in 1783 also signed as administrator of Sienica. The book contains no Sienica entries for 1797–1798 — the parishes were still separate. Families from Lošyca before 1798 should therefore be sought here, and later in the Sienica registers."
    }
   },
   {
@@ -184,13 +184,13 @@
    "source": "Метрическая тетрадь Сенницкой церкви 1797 г., л. 266об",
    "tag": {
     "ru": "Утонул в Сенницком ставу",
-    "be": "Утапіўся ў Сенніцкім ставе",
-    "en": "Drowned in the Siennica pond"
+    "be": "Утапіўся ў Сеніцкім ставе",
+    "en": "Drowned in the Sienica pond"
    },
    "text": {
     "ru": "Яков, сын Григория Горнашевича из Бобовозовщины, 20 лет, «утонул в ставу, называемом Сенницким».",
-    "be": "Якаў, сын Рыгора Горнашэвіча з Бабавозаўшчыны, 20 гадоў, «утапіўся ў ставе, што завецца Сенніцкім».",
-    "en": "Jakow, son of Hryhory Harnaszewicz of Babavozaŭščyna, 20, “drowned in the pond called the Siennica pond”."
+    "be": "Якаў, сын Рыгора Горнашэвіча з Бабавозаўшчыны, 20 гадоў, «утапіўся ў ставе, што завецца Сеніцкім».",
+    "en": "Jakow, son of Hryhory Harnaszewicz of Babavozaŭščyna, 20, “drowned in the pond called the Sienica pond”."
    },
    "long": {
     "ru": "",
@@ -341,8 +341,8 @@
    },
    "long": {
     "ru": "В обычный год в Сенницком приходе хоронили 20–35 человек. В 1823-м — 72, и почти все смерти пришлись на пять месяцев: в июне 11, в июле 20, в августе 10, в сентябре 7, в октябре 10. Умирали и дети (например, трое детей Горнашевичей из Колядичей за несколько дней июля), и необычно много стариков — 97-летний Лукьян Якутович, столетний Гришко Жук, 95-летняя Зофия Слинкова (?). Причин смерти в записях этого года нет, поэтому сказать, была ли это эпидемия, по книге нельзя.",
-    "be": "У звычайны год у Сенніцкай парафіі хавалі 20–35 чалавек. У 1823-м — 72, і амаль усе смерці прыпалі на пяць месяцаў: у чэрвені 11, у ліпені 20, у жніўні 10, у верасні 7, у кастрычніку 10. Паміралі і дзеці (напрыклад, трое дзяцей Горнашэвічаў з Каладзічаў за некалькі дзён ліпеня), і незвычайна шмат старых — 97-гадовы Лук'ян Якутовіч, стогадовы Грышка Жук, 95-гадовая Зофія Слінкова (?). Прычын смерці ў запісах гэтага года няма, таму сказаць, ці была гэта эпідэмія, па кнізе нельга.",
-    "en": "In an ordinary year the Siennica parish buried 20–35 people. In 1823 it buried 72, and almost all the deaths fell within five months: 11 in June, 20 in July, 10 in August, 7 in September and 10 in October. Children died (three Harnaszewicz children of Kaladzičy within a few July days, for example), and unusually many old people — Łukjan Jakutowicz, 97, Hryszko Żuk, 100, and Zofija Slinkowa (?), 95. The entries of that year give no causes, so the register cannot tell us whether this was an epidemic."
+    "be": "У звычайны год у Сеніцкай парафіі хавалі 20–35 чалавек. У 1823-м — 72, і амаль усе смерці прыпалі на пяць месяцаў: у чэрвені 11, у ліпені 20, у жніўні 10, у верасні 7, у кастрычніку 10. Паміралі і дзеці (напрыклад, трое дзяцей Горнашэвічаў з Каладзічаў за некалькі дзён ліпеня), і незвычайна шмат старых — 97-гадовы Лук'ян Якутовіч, стогадовы Грышка Жук, 95-гадовая Зофія Слінкова (?). Прычын смерці ў запісах гэтага года няма, таму сказаць, ці была гэта эпідэмія, па кнізе нельга.",
+    "en": "In an ordinary year the Sienica parish buried 20–35 people. In 1823 it buried 72, and almost all the deaths fell within five months: 11 in June, 20 in July, 10 in August, 7 in September and 10 in October. Children died (three Harnaszewicz children of Kaladzičy within a few July days, for example), and unusually many old people — Łukjan Jakutowicz, 97, Hryszko Żuk, 100, and Zofija Slinkowa (?), 95. The entries of that year give no causes, so the register cannot tell us whether this was an epidemic."
    }
   },
   {
@@ -362,8 +362,8 @@
    },
    "long": {
     "ru": "С конца октября по декабрь 1827 года в Сенницком приходе похоронили 45 человек, больше половины — дети до пяти лет. Священник впервые стал систематически записывать причины, и почти у всех детей стоят «z dryżotów» (вероятно, лихорадка с ознобом) или «z konwulsyi» — судороги. Сильнее всего пострадали Скориничи и Копиевичи. 30 октября у Степана Карася умер сын Симон, а 12 ноября в один день похоронили сына Василя Карася и двух дочерей Савося Карася.",
-    "be": "З канца кастрычніка па снежань 1827 года ў Сенніцкай парафіі пахавалі 45 чалавек, больш за палову — дзеці да пяці гадоў. Святар упершыню пачаў сістэматычна запісваць прычыны, і амаль у ўсіх дзяцей стаіць «z dryżotów» (верагодна, ліхаманка з дрыжыкамі) або «z konwulsyi» — сутаргі. Найбольш пацярпелі Скарынічы і Капіевічы. 30 кастрычніка ў Сцяпана Карася памёр сын Сымон, а 12 лістапада ў адзін дзень пахавалі сына Васіля Карася і дзвюх дачок Савося Карася.",
-    "en": "From late October to December 1827 the Siennica parish buried 45 people, more than half of them children under five. For the first time the priest systematically recorded causes, and nearly every child's entry reads “z dryżotów” (probably fever with chills) or “z konwulsyi” — convulsions. Skaryničy and Kapijevičy were hit hardest. On 30 October Stefan Karaś lost his son Symon, and on 12 November a son of Wasil Karaś and two daughters of Sawoś Karaś were buried on the same day."
+    "be": "З канца кастрычніка па снежань 1827 года ў Сеніцкай парафіі пахавалі 45 чалавек, больш за палову — дзеці да пяці гадоў. Святар упершыню пачаў сістэматычна запісваць прычыны, і амаль у ўсіх дзяцей стаіць «z dryżotów» (верагодна, ліхаманка з дрыжыкамі) або «z konwulsyi» — сутаргі. Найбольш пацярпелі Скарынічы і Капіевічы. 30 кастрычніка ў Сцяпана Карася памёр сын Сымон, а 12 лістапада ў адзін дзень пахавалі сына Васіля Карася і дзвюх дачок Савося Карася.",
+    "en": "From late October to December 1827 the Sienica parish buried 45 people, more than half of them children under five. For the first time the priest systematically recorded causes, and nearly every child's entry reads “z dryżotów” (probably fever with chills) or “z konwulsyi” — convulsions. Skaryničy and Kapijevičy were hit hardest. On 30 October Stefan Karaś lost his son Symon, and on 12 November a son of Wasil Karaś and two daughters of Sawoś Karaś were buried on the same day."
    }
   },
   {
@@ -399,8 +399,8 @@
    },
    "text": {
     "ru": "6 ноября 1810 года в Сеннице обвенчали шесть пар — больше, чем в любой другой день по книгам прихода.",
-    "be": "6 лістапада 1810 года ў Сенніцы абвянчалі шэсць пар — больш, чым у любы іншы дзень паводле кніг парафіі.",
-    "en": "On 6 November 1810 six couples were married at Siennica — more than on any other day in the parish registers."
+    "be": "6 лістапада 1810 года ў Сеніцы абвянчалі шэсць пар — больш, чым у любы іншы дзень паводле кніг парафіі.",
+    "en": "On 6 November 1810 six couples were married at Sienica — more than on any other day in the parish registers."
    },
    "long": {
     "ru": "",
@@ -525,8 +525,8 @@
    },
    "text": {
     "ru": "Емельян Билинович подписал тетрадь 1797 года как администратор, а в 1810–1820-е годы подписывается «X. Emilian Ludwik Bielinowicz» — с латинским вторым именем; служил в Сеннице больше 30 лет.",
-    "be": "Емяльян Біліновіч падпісаў сшытак 1797 года як адміністратар, а ў 1810–1820-я гады падпісваецца «X. Emilian Ludwik Bielinowicz» — з лацінскім другім імем; служыў у Сенніцы больш за 30 гадоў.",
-    "en": "Emelian Bilinowicz signed the 1797 register as administrator, and in the 1810s–1820s signs as “X. Emilian Ludwik Bielinowicz”, adding a Latin second name; he served at Siennica for more than 30 years."
+    "be": "Емяльян Біліновіч падпісаў сшытак 1797 года як адміністратар, а ў 1810–1820-я гады падпісваецца «X. Emilian Ludwik Bielinowicz» — з лацінскім другім імем; служыў у Сеніцы больш за 30 гадоў.",
+    "en": "Emelian Bilinowicz signed the 1797 register as administrator, and in the 1810s–1820s signs as “X. Emilian Ludwik Bielinowicz”, adding a Latin second name; he served at Sienica for more than 30 years."
    },
    "long": {
     "ru": "",
@@ -546,8 +546,8 @@
    },
    "text": {
     "ru": "Юлиану Хмыз из Замостоцкого прихода крестил сенницкий священник Билинович — её крещение записано в обеих книгах, но с разными датами (2 и 6 февраля 1799 года).",
-    "be": "Юліяну Хмыз з Замастоцкай парафіі хрысціў сенніцкі святар Біліновіч — яе хрышчэнне запісана ў абедзвюх кнігах, але з рознымі датамі (2 і 6 лютага 1799 года).",
-    "en": "Juliana Chmyz of Zamastočča parish was baptised by the Siennica priest Bilinowicz — her baptism is entered in both registers, but under different dates (2 and 6 February 1799)."
+    "be": "Юліяну Хмыз з Замастоцкай парафіі хрысціў сеніцкі святар Біліновіч — яе хрышчэнне запісана ў абедзвюх кнігах, але з рознымі датамі (2 і 6 лютага 1799 года).",
+    "en": "Juliana Chmyz of Zamastočča parish was baptised by the Sienica priest Bilinowicz — her baptism is entered in both registers, but under different dates (2 and 6 February 1799)."
    },
    "long": {
     "ru": "",
@@ -567,8 +567,8 @@
    },
    "text": {
     "ru": "В Сеннице крестили ребёнка семьи из Мачулищ Гатовского прихода; кумовья — Яков Мацюк и Евдокия Жировская, фамилии, хорошо знакомые по гатовским книгам.",
-    "be": "У Сенніцы хрысцілі дзіця сям'і з Мачулішчаў Гатаўскай парафіі; кумы — Якаў Мацюк і Еўдакія Жыроўская, прозвішчы, добра знаёмыя па гатаўскіх кнігах.",
-    "en": "A child from a Mačuliščy family of Hatava parish was baptised at Siennica; the godparents, Jakow Maciusz and Eudokia Żgirowska, bear names well known from the Hatava registers."
+    "be": "У Сеніцы хрысцілі дзіця сям'і з Мачулішчаў Гатаўскай парафіі; кумы — Якаў Мацюк і Еўдакія Жыроўская, прозвішчы, добра знаёмыя па гатаўскіх кнігах.",
+    "en": "A child from a Mačuliščy family of Hatava parish was baptised at Sienica; the godparents, Jakow Maciusz and Eudokia Żgirowska, bear names well known from the Hatava registers."
    },
    "long": {
     "ru": "",
