@@ -126,7 +126,9 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; padding-bottom: 2
 .finds-head .linkbtn { font-size: 13px; }
 .finds-head h2 { margin: 0; font: 700 17px var(--serif); }
 .linkbtn { border: 0; background: none; color: var(--teal); font-size: 14px; min-height: 36px; padding: 0 4px; }
-.finds { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 10px; margin-bottom: 18px; }
+.finds { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
+@media (max-width: 900px) { .finds { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .finds { grid-template-columns: 1fr; } }
 .find { position: relative; }
 .find > button { width: 100%; height: 104px; overflow: hidden; display: flex; flex-direction: column; gap: 2px; padding: 8px 12px; text-align: left; background: var(--paper); border: 0; border-radius: 12px; box-shadow: 0 1px 0 var(--line); }
 .find .top { display: flex; justify-content: space-between; gap: 8px; width: 100%; font-size: 11px; color: var(--muted); }
@@ -545,3 +547,4 @@ tr.fixing td { background: #FFF4D6; }
 .wal-rank { display: inline-block; padding: 0 9px; border-radius: 10px; background: #DCEBEA; color: var(--teal); font-size: 13.5px; }
 .wal-offer { margin: 0 0 8px; font-size: 14.5px; }
 .wal-buy .mem-none { margin: 0; }
+.sostav td.num, .sostav th.num { text-align: right; } .sostav-note { font-size: 13px; color: var(--ink2); margin: 10px 0 4px; } #sostav-src a { color: inherit; }

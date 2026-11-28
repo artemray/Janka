@@ -85,6 +85,25 @@
 
   /* дела о переходе в православие / католичество, где упомянут этот храм */
   if (data.conv && data.conv.length) drawConv();
+  if (data.sostav && data.sostav.places && data.sostav.places.length) drawSostav();
+  /* состав прихода по справочникам (1878, 1887 …): data/spravochnik/sostav-prihodov.json → tools/sostav.py */
+  function drawSostav() {
+    const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
+    const S = data.sostav, ys = ['1878', '1887'].filter((y) => S.places.some((x) => x['y' + y]));
+    $('sostav-sec').hidden = false;
+    $('sostav-title').textContent = L3('Деревни прихода', 'Вёскі парафіі', 'Villages of the parish');
+    $('sostav-intro').textContent = L3(`По церковным справочникам ${ys.join(' и ')} годов: ${S.places.length} населённых пунктов. Названия в столбцах лет — как в книге. «(?)» — сопоставление с нынешней деревней не проверено.`,
+      `Паводле царкоўных даведнікаў ${ys.join(' і ')} гадоў: ${S.places.length} населеных пунктаў. Назвы ў слупках гадоў — як у кнізе. «(?)» — супастаўленне з цяперашняй вёскай не праверана.`,
+      `From the church directories of ${ys.join(' and ')}: ${S.places.length} places. Names in the year columns are as in the book. “(?)” — the match with today's village is unverified.`);
+    $('sthead').innerHTML = `<tr><th>${esc(L3('Деревня (ныне)', 'Вёска (цяпер)', 'Village (today)'))}</th>${ys.map((y) => `<th>${y}</th>`).join('')}<th>${esc(L3('В метриках', 'У метрыках', 'In the registers'))}</th><th class="num">${esc(L3('от храма', 'ад храма', 'from church'))}</th></tr>`;
+    $('stbody').innerHTML = S.places.map((x) => {
+      const nm = esc(pick(x)) + (x.unsure ? ' <span class="hhn" style="display:inline">(?)</span>' : '');
+      const link = x.site ? `<a href="derevnja.html?v=${encodeURIComponent(x.site)}">${nm}</a>` : x.parishLink ? `<a href="prihod.html?p=${encodeURIComponent(x.parishLink)}">${nm}</a>` : nm;
+      return `<tr><td>${link}</td>${ys.map((y) => `<td>${esc(x['y' + y] || '—')}</td>`).join('')}<td>${x.metr ? '✓' : ''}</td><td class="num nowrap">${x.km != null ? esc(String(x.km).replace('.', LANG === 'en' ? '.' : ',')) + ' ' + L3('км', 'км', 'km') : ''}</td></tr>`;
+    }).join('');
+    $('sostav-note').textContent = S.note ? pick(S.note) : '';
+    $('sostav-src').innerHTML = esc(L3('Источники: ', 'Крыніцы: ', 'Sources: ')) + S.sources.map((s) => s.link ? `<a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.ru)}</a>` : esc(s.ru)).join('; ') + '.';
+  }
   async function drawConv() {
     const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
     let idx = [], vills = [];
