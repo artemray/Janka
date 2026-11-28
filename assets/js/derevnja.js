@@ -21,13 +21,14 @@
   const fromSheet = (d, name, col, csv) => {
     const k = (d.sheet || csv || '') + '|' + name;
     if (!cache[k]) cache[k] = (async () => {
-      if (d.sheet) { try { return await loadSheet(d.sheet, name, col); } catch (e) { /* запасная копия */ } }
+      /* local: таблица автора в своём формате (ревизии Телешевичей, Великого Села) — сайт читает только запасную копию */
+      if (d.sheet && !d.local) { try { return await loadSheet(d.sheet, name, col); } catch (e) { /* запасная копия */ } }
       if (!csv) throw new Error(name);
       return loadCSV(csv);
     })();
     return cache[k];
   };
-  const inDoc = (d, r) => (d.type === 'conv' ? (r[d.filter.col] || '').split(' ').some((x) => d.filter.vals.includes(x)) : d.filter.vals.includes(r[d.filter.col] || '')) && (!d.filter.year || (r['Год'] || '') === d.filter.year);
+  const inDoc = (d, r) => (d.type === 'conv' ? (r[d.filter.col] || '').split(' ').some((x) => d.filter.vals.includes(x)) : d.filter.vals.includes(r[d.filter.col] || '')) && (!d.filter.year || (r['Год'] || r['Ревизия'] || '') === d.filter.year);
   const isMain = (d, r) => (d.filter.main || d.filter.vals.slice(0, 1)).includes(r[d.filter.col] || '');
   /* находки инвентаря — только про эту деревню и общие для всего документа */
   const findFits = (d, x) => {
@@ -120,12 +121,14 @@
   /* вкладки документов */
   /* много документов — короткие подписи вкладок («инв. 1721», «рев. 1795») */
   const SHORT = docs.length > 6;
-  const tabName = (d) => (SHORT && d.type === 'conv' ? `${L3('перех.', 'перах.', 'conv.')} ${String(d.year).slice(0, 4)}` : SHORT && !d.asName ? `${d.tab ? pick(d.tab).split(' ')[0].slice(0, 4).toLowerCase() + '.' : d.type === 'inventory' ? L3('инв.', 'інв.', 'inv.') : L3('рев.', 'рэв.', 'rev.')} ${d.year}` : d.asName ? `${d.type === 'inventory' ? L3('Инвентарь', 'Інвентар', 'Inventory') : L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year} · ${pick(d.asName)}` : d.tab ? `${pick(d.tab)} ${d.year}` : d.type === 'inventory' ? `${L3('Инвентарь', 'Інвентар', 'Inventory')} ${d.year}` : `${L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year}`);
+  const tabName = (d) => (SHORT && d.tabShort ? `${pick(d.tabShort)} ${d.year}` : SHORT && d.type === 'conv' ? `${L3('перех.', 'перах.', 'conv.')} ${String(d.year).slice(0, 4)}` : SHORT && !d.asName ? `${d.tab ? pick(d.tab).split(' ')[0].slice(0, 4).toLowerCase() + '.' : d.type === 'inventory' ? L3('инв.', 'інв.', 'inv.') : L3('рев.', 'рэв.', 'rev.')} ${d.year}` : d.asName ? `${d.type === 'inventory' ? L3('Инвентарь', 'Інвентар', 'Inventory') : L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year} · ${pick(d.asName)}` : d.tab ? `${pick(d.tab)} ${d.year}` : d.type === 'inventory' ? `${L3('Инвентарь', 'Інвентар', 'Inventory')} ${d.year}` : `${L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year}`);
+  /* одинаковые вкладки (одна ревизия из двух индексов) — с пометкой, чей индекс */
+  const tabName2 = (d) => { const n = tabName(d); return d.by && docs.some((x) => x !== d && tabName(x) === n) ? `${n} · ${pick(d.by)}` : n; };
   let cur = docs.filter((d) => d.type !== 'conv').pop() || docs[docs.length - 1], page = 0, recs = [], itogi = [], fams = [], dvory = [];
   $('rev-sec').hidden = false;
   if (docs.length > 1) {
     $('rtabs').hidden = false;
-    $('rtabs').innerHTML = docs.map((d) => `<button type="button" role="tab" data-k="${esc(d.key)}" aria-selected="${d === cur}">${esc(tabName(d))}</button>`).join('');
+    $('rtabs').innerHTML = docs.map((d) => `<button type="button" role="tab" data-k="${esc(d.key)}" aria-selected="${d === cur}">${esc(tabName2(d))}</button>`).join('');
     $('rtabs').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; cur = docs.find((d) => d.key === b.dataset.k); $('rtabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x === b))); setDoc(); });
   }
   $('rq').placeholder = t('searchPh'); $('rq-label').textContent = t('searchPh');
@@ -186,7 +189,7 @@
       + (d.srcNote ? `<p class="dplace">${esc(L3('Место на карте — по справочнику населённых мест', 'Месца на мапе — паводле даведніка населеных месцаў', 'Map location from the gazetteer'))} <a href="${esc(pick(d.srcNote).replace(/^radzima\.net: /, ''))}" target="_blank" rel="noopener">radzima.net</a></p>` : '');
     $('rstats').innerHTML = ''; $('tbody').innerHTML = `<tr><td class="empty">${esc(t('loading'))}</td></tr>`;
     let rows = [];
-    try { rows = await fromSheet(d, 'Жители', 'ID', d.csv.zhiteli); } catch (e) {}
+    try { rows = await fromSheet(d, d.sheetByYear ? String(d.filter.year || d.year) : 'Жители', 'ID', d.csv.zhiteli); } catch (e) {}   /* sheetByYear: в таблице автора лист на каждую ревизию */
     if (d !== cur) return;
     rows = rows.filter((r) => inDoc(d, r));
     recs = rows.map(lst ? shapeList : cv ? shapeConv : inv ? shapeInv(d) : shapeRev);

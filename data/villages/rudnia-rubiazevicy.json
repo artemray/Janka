@@ -1,0 +1,192 @@
+{
+ "id": "rudnia-rubiazevicy",
+ "name": {
+  "ru": "Рудня",
+  "be": "Рудня",
+  "en": "Rudnia"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Рудня Rudnia",
+ "docs": [
+  {
+   "key": "p572-1914",
+   "type": "revision",
+   "sheet": "1tnUqCGmVZfIsGLi8ZnaD4gn9-rvpr-N7jslKlWKreZk",
+   "title": {
+    "ru": "Посемейные списки (выписки)",
+    "be": "Пасямейныя спісы (выпіскі)",
+    "en": "Family lists (extracts)"
+   },
+   "local": true,
+   "tab": {
+    "ru": "Посемейный список",
+    "be": "Пасямейны спіс",
+    "en": "Family list"
+   },
+   "tabShort": {
+    "ru": "сп.",
+    "be": "сп.",
+    "en": "list"
+   },
+   "subtitle": {
+    "ru": "Рубежевичская волость · Минский уезд",
+    "be": "Рубяжэвіцкая воласць · Мінскі павет",
+    "en": "Rubiaževičy rural district · Minsk district"
+   },
+   "description": {
+    "ru": "Выписки из посемейных списков 1914 года по деревням Рубежевичской волости (НИАБ, ф. 572, оп. 1, дд. 1, 4–8). Собраны из двух независимых частных индексаций; список не сплошной — выписаны отдельные семьи. «Год рожд.» здесь — дата рождения, которую индексатор сверил по метрическим книгам; «Прежн. ревизия» — возраст по последней ревизии и отметки списка.",
+    "be": "Выпіскі з пасямейных спісаў 1914 года па вёсках Рубяжэвіцкай воласці (НГАБ, ф. 572, воп. 1, спр. 1, 4–8). Сабраны з дзвюх незалежных прыватных індэксацый; спіс не суцэльны — выпісаны асобныя сем’і. «Год нар.» тут — дата нараджэння, якую індэксатар зверыў па метрычных кнігах; «Папярэдняя рэвізія» — узрост паводле апошняй рэвізіі і адзнакі спіса.",
+    "en": "Extracts from the family lists of 1914 for the villages of Rubiaževičy rural district (NHAB, fond 572, inv. 1, files 1, 4–8), combined from two independent private indexes; not complete — particular families were extracted. “Born” here is the date of birth checked by the indexer in the parish registers; “Previous revision” is the age by the last revision and the notes of the list."
+   },
+   "csv": {
+    "zhiteli": "data/docs/p572-1914/zhiteli.csv",
+    "itogi": "data/docs/p572-1914/itogi.csv",
+    "familii": "data/docs/p572-1914/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 572, оп. 1, д. 1",
+     "doc": "Посемейный список 1914 г. (выписки): Хотова, Лубень, Мешицы, ?? (нижние чины)",
+     "years": "1914",
+     "leaves": "",
+     "records": "строк 245",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 572, оп. 1, д. 4",
+     "doc": "Посемейный список 1914 г. (выписки): Перетятки, Воловники, Поедынково, Саковичи, Пудчино",
+     "years": "1914",
+     "leaves": "",
+     "records": "строк 593",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 572, оп. 1, д. 5",
+     "doc": "Посемейный список 1914 г. (выписки): Рудня",
+     "years": "1914",
+     "leaves": "",
+     "records": "строк 22",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 572, оп. 1, д. 6",
+     "doc": "Посемейный список 1914 г. (выписки): Слободка",
+     "years": "1914",
+     "leaves": "",
+     "records": "строк 21",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 572, оп. 1, д. 7",
+     "doc": "Посемейный список 1914 г. (выписки): Старинки, Петрашевичи, Боровские, Телешевичи, ???, Ковали, Дворовые",
+     "years": "1914",
+     "leaves": "",
+     "records": "строк 1569",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 572, оп. 1, д. 8",
+     "doc": "Посемейный список 1914 г. (выписки): Великое Село, Шпаки, Жидовичи, Кондратовщина, Дранищина, Русецковщина, Рудзевичи, Бордзи, Осово, Юзефино",
+     "years": "1914",
+     "leaves": "",
+     "records": "строк 1256",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/p572-1914-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/p572-1914/zhiteli.csv"
+    }
+   ],
+   "year": "1914",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Рудня"
+    ],
+    "main": [
+     "Рудня"
+    ]
+   },
+   "findKeys": {
+    "mine": [
+     "Рудня"
+    ],
+    "all": [
+     "Бордзи",
+     "Боровс",
+     "Велико",
+     "Воловн",
+     "Дранищ",
+     "Жидови",
+     "Ковали",
+     "Кондра",
+     "Лубень",
+     "Мешицы",
+     "Осово",
+     "Перетя",
+     "Петраш",
+     "Поедын",
+     "Пудчин",
+     "Рудзев",
+     "Рудня",
+     "Русецк",
+     "Сакови",
+     "Слобод",
+     "Старин",
+     "Телеше",
+     "Хотова",
+     "Шпаки",
+     "Юзефин"
+    ]
+   },
+   "siblings": [
+    "chatava",
+    "lubien",
+    "mesycy",
+    "pieraciatki",
+    "valouniki",
+    "pajedynkava",
+    "sakovicy",
+    "putcyna",
+    "rudnia-rubiazevicy",
+    "slabodka",
+    "starynki",
+    "piatrasevicy",
+    "baroujskija",
+    "cialasavicy",
+    "kavali",
+    "vialikaje-sialo",
+    "spaki",
+    "zydavicy",
+    "kandratauscyna",
+    "draniscyna",
+    "rusieckauscyna",
+    "rudzievicy",
+    "bordzi",
+    "vosava",
+    "juzafina"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": null
+  }
+ ]
+}

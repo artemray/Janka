@@ -50,7 +50,7 @@
     const vd = await loadJSON(`data/villages/${encodeURIComponent(vv.id)}.json`);
     (vd.docs || []).filter((d) => d.type !== 'list' && d.type !== 'conv').forEach((d) => { const k = d.csv.zhiteli; (vdocs[k] = vdocs[k] || { d, vs: [] }).vs.push({ vv, d }); });
   });
-  Object.entries(vdocs).forEach(([k, { d, vs }]) => jobs.push({ key: `v:${k}`, local: () => loadCSV(k), sheet: d.sheet && (() => loadSheet(d.sheet, 'Жители', 'ID')),
+  Object.entries(vdocs).forEach(([k, { d, vs }]) => jobs.push({ key: `v:${k}`, local: () => loadCSV(k), sheet: d.sheet && !d.local && !d.sheetByYear && (() => loadSheet(d.sheet, 'Жители', 'ID')),
     make: (rows) => vs.flatMap(({ vv, d: dd }) => { const rr = rows.filter((r) => dd.filter.vals.includes(r[dd.filter.col] || '') && (!dd.filter.year || r['Год'] === dd.filter.year)); return dd.type === 'inventory' ? invRows(vv, dd, rr) : revRows(vv, rr); }) }));
   /* публикации Е. К. Анищенко: один файл на все вошедшие места */
   const vById = Object.fromEntries(vills.map((x) => [x.id, x]));

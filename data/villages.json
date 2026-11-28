@@ -1899,6 +1899,22 @@
     "households": 216,
     "m": 397,
     "f": 271
+   },
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "dir": "prav",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -1972,7 +1988,7 @@
     "f": 118
    },
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
@@ -2218,12 +2234,12 @@
     "f": 64
    },
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
     "n": 19,
-    "households": 3,
+    "households": 5,
     "m": 12,
     "f": 7
    },
@@ -2243,17 +2259,17 @@
     "f": 0
    },
    {
-    "key": "tls-rev-1811",
+    "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
     "state": "indexed",
     "n": 17,
-    "households": 3,
+    "households": 5,
     "m": 17,
     "f": 0
    },
    {
-    "key": "tls-rev-1816",
+    "key": "cvs-rev-1816",
     "year": 1816,
     "kind": "rev",
     "state": "indexed",
@@ -2263,27 +2279,27 @@
     "f": 7
    },
    {
-    "key": "tls-rev-1834",
+    "key": "cvs-rev-1834",
     "year": 1834,
     "kind": "rev",
     "state": "indexed",
-    "n": 23,
+    "n": 27,
     "households": 5,
-    "m": 14,
-    "f": 9
-   },
-   {
-    "key": "tls-rev-1850",
-    "year": 1850,
-    "kind": "rev",
-    "state": "indexed",
-    "n": 31,
-    "households": 4,
-    "m": 20,
+    "m": 16,
     "f": 11
    },
    {
-    "key": "tls-rev-1858",
+    "key": "cvs-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 51,
+    "households": 7,
+    "m": 31,
+    "f": 20
+   },
+   {
+    "key": "cvs-rev-1858",
     "year": 1858,
     "kind": "rev",
     "state": "indexed",
@@ -2355,6 +2371,16 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 418,
+    "households": 42,
+    "m": 215,
+    "f": 203
    }
   ],
   "page": true,
@@ -2529,7 +2555,7 @@
     "f": 1
    },
    {
-    "key": "tls-rev-1850",
+    "key": "cvs-rev-1850",
     "year": 1850,
     "kind": "rev",
     "state": "indexed",
@@ -2539,13 +2565,23 @@
     "f": 0
    },
    {
-    "key": "tls-rev-1858",
+    "key": "cvs-rev-1858",
     "year": 1858,
     "kind": "rev",
     "state": "indexed",
     "n": 1,
     "households": 1,
     "m": 1,
+    "f": 0
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 28,
+    "households": 22,
+    "m": 28,
     "f": 0
    }
   ],
@@ -2736,6 +2772,16 @@
     "f": 1
    },
    {
+    "key": "cvs-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 13,
+    "households": 2,
+    "m": 7,
+    "f": 6
+   },
+   {
     "key": "per-136-1-41749",
     "year": 1866,
     "kind": "conv",
@@ -2750,6 +2796,16 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 117,
+    "households": 44,
+    "m": 79,
+    "f": 38
    }
   ],
   "page": true,
@@ -2980,7 +3036,7 @@
     "f": 0
    },
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
@@ -2988,6 +3044,16 @@
     "households": 1,
     "m": 1,
     "f": 0
+   },
+   {
+    "key": "cvs-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 26,
+    "households": 3,
+    "m": 19,
+    "f": 7
    }
   ],
   "page": true,
@@ -3789,6 +3855,16 @@
     "households": 13,
     "m": 13,
     "f": 0
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 75,
+    "households": 18,
+    "m": 47,
+    "f": 28
    }
   ],
   "page": true,
@@ -5872,6 +5948,16 @@
     "households": 5,
     "m": 6,
     "f": 0
+   },
+   {
+    "key": "cvs-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 10,
+    "households": 4,
+    "m": 5,
+    "f": 5
    }
   ],
   "page": true,
@@ -6201,6 +6287,16 @@
     "households": 5,
     "m": 5,
     "f": 0
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
    }
   ],
   "page": true,
@@ -6457,7 +6553,7 @@
     "f": 0
    },
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
@@ -6482,12 +6578,12 @@
     "f": 0
    },
    {
-    "key": "tls-rev-1811",
+    "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
     "state": "indexed",
     "n": 11,
-    "households": 6,
+    "households": 7,
     "m": 11,
     "f": 0
    },
@@ -9189,7 +9285,7 @@
     "f": 1
    },
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
@@ -9269,7 +9365,7 @@
     "f": 1
    },
    {
-    "key": "tls-rev-1850",
+    "key": "cvs-rev-1850",
     "year": 1850,
     "kind": "rev",
     "state": "indexed",
@@ -9312,6 +9408,26 @@
     "households": 9,
     "m": 9,
     "f": 0
+   },
+   {
+    "key": "cvs-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 6,
+    "households": 1,
+    "m": 3,
+    "f": 3
+   },
+   {
+    "key": "cvs-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 144,
+    "households": 16,
+    "m": 90,
+    "f": 54
    }
   ],
   "page": true,
@@ -9384,6 +9500,36 @@
     "f": 4
    },
    {
+    "key": "cvs-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 267,
+    "households": 48,
+    "m": 130,
+    "f": 137
+   },
+   {
+    "key": "cvs-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 73,
+    "households": 37,
+    "m": 49,
+    "f": 24
+   },
+   {
+    "key": "cvs-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 318,
+    "households": 38,
+    "m": 195,
+    "f": 123
+   },
+   {
     "key": "per-136-1-41742",
     "year": 1865,
     "kind": "conv",
@@ -9449,6 +9595,16 @@
     "households": 21,
     "m": 20,
     "f": 1
+   },
+   {
+    "key": "cvs-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 45,
+    "households": 5,
+    "m": 26,
+    "f": 19
    }
   ],
   "page": true,
@@ -9751,17 +9907,17 @@
   "parish": "rubiazevicy",
   "revisions": [
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
-    "n": 46,
+    "n": 45,
     "households": 11,
     "m": 23,
-    "f": 23
+    "f": 22
    },
    {
-    "key": "tls-rev-1816",
+    "key": "cvs-rev-1816",
     "year": 1816,
     "kind": "rev",
     "state": "indexed",
@@ -9771,17 +9927,17 @@
     "f": 48
    },
    {
-    "key": "tls-rev-1834",
+    "key": "cvs-rev-1834",
     "year": 1834,
     "kind": "rev",
     "state": "indexed",
     "n": 160,
-    "households": 18,
+    "households": 21,
     "m": 93,
     "f": 67
    },
    {
-    "key": "tls-rev-1850",
+    "key": "cvs-rev-1850",
     "year": 1850,
     "kind": "rev",
     "state": "indexed",
@@ -9791,7 +9947,7 @@
     "f": 52
    },
    {
-    "key": "tls-rev-1858",
+    "key": "cvs-rev-1858",
     "year": 1858,
     "kind": "rev",
     "state": "indexed",
@@ -9847,6 +10003,16 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 322,
+    "households": 28,
+    "m": 172,
+    "f": 150
    }
   ],
   "page": true,
@@ -9875,7 +10041,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
@@ -9885,7 +10051,7 @@
     "f": 14
    },
    {
-    "key": "tls-rev-1811",
+    "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
     "state": "indexed",
@@ -9895,7 +10061,7 @@
     "f": 2
    },
    {
-    "key": "tls-rev-1816",
+    "key": "cvs-rev-1816",
     "year": 1816,
     "kind": "rev",
     "state": "indexed",
@@ -9905,7 +10071,7 @@
     "f": 10
    },
    {
-    "key": "tls-rev-1834",
+    "key": "cvs-rev-1834",
     "year": 1834,
     "kind": "rev",
     "state": "indexed",
@@ -9915,7 +10081,7 @@
     "f": 46
    },
    {
-    "key": "tls-rev-1850",
+    "key": "cvs-rev-1850",
     "year": 1850,
     "kind": "rev",
     "state": "indexed",
@@ -9925,7 +10091,7 @@
     "f": 35
    },
    {
-    "key": "tls-rev-1858",
+    "key": "cvs-rev-1858",
     "year": 1858,
     "kind": "rev",
     "state": "indexed",
@@ -9981,6 +10147,16 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 136,
+    "households": 40,
+    "m": 88,
+    "f": 48
    }
   ],
   "page": true,
@@ -10009,7 +10185,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
@@ -10019,7 +10195,7 @@
     "f": 27
    },
    {
-    "key": "tls-rev-1816",
+    "key": "cvs-rev-1816",
     "year": 1816,
     "kind": "rev",
     "state": "indexed",
@@ -10029,7 +10205,7 @@
     "f": 19
    },
    {
-    "key": "tls-rev-1834",
+    "key": "cvs-rev-1834",
     "year": 1834,
     "kind": "rev",
     "state": "indexed",
@@ -10039,7 +10215,7 @@
     "f": 49
    },
    {
-    "key": "tls-rev-1850",
+    "key": "cvs-rev-1850",
     "year": 1850,
     "kind": "rev",
     "state": "indexed",
@@ -10049,7 +10225,7 @@
     "f": 26
    },
    {
-    "key": "tls-rev-1858",
+    "key": "cvs-rev-1858",
     "year": 1858,
     "kind": "rev",
     "state": "indexed",
@@ -10089,6 +10265,16 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 89,
+    "households": 6,
+    "m": 40,
+    "f": 49
    }
   ],
   "page": true,
@@ -10111,44 +10297,54 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
-    "n": 12,
-    "households": 3,
-    "m": 7,
-    "f": 5
+    "n": 183,
+    "households": 51,
+    "m": 96,
+    "f": 87
    },
    {
-    "key": "tls-rev-1816",
+    "key": "cvs-rev-1816",
     "year": 1816,
     "kind": "rev",
     "state": "indexed",
-    "n": 64,
-    "households": 8,
-    "m": 31,
-    "f": 33
+    "n": 397,
+    "households": 60,
+    "m": 227,
+    "f": 170
    },
    {
-    "key": "tls-rev-1834",
+    "key": "cvs-rev-1834",
     "year": 1834,
     "kind": "rev",
     "state": "indexed",
-    "n": 36,
-    "households": 6,
-    "m": 30,
-    "f": 6
+    "n": 389,
+    "households": 50,
+    "m": 239,
+    "f": 150
    },
    {
-    "key": "tls-rev-1850",
+    "key": "cvs-rev-1850",
     "year": 1850,
     "kind": "rev",
     "state": "indexed",
-    "n": 22,
-    "households": 3,
-    "m": 16,
-    "f": 6
+    "n": 152,
+    "households": 22,
+    "m": 97,
+    "f": 55
+   },
+   {
+    "key": "cvs-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 52,
+    "households": 8,
+    "m": 30,
+    "f": 22
    },
    {
     "key": "per-136-1-41749",
@@ -10165,6 +10361,16 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 684,
+    "households": 61,
+    "m": 360,
+    "f": 324
    }
   ],
   "page": true,
@@ -10193,7 +10399,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
@@ -10203,7 +10409,7 @@
     "f": 7
    },
    {
-    "key": "tls-rev-1811",
+    "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
     "state": "indexed",
@@ -10213,7 +10419,7 @@
     "f": 1
    },
    {
-    "key": "tls-rev-1816",
+    "key": "cvs-rev-1816",
     "year": 1816,
     "kind": "rev",
     "state": "indexed",
@@ -10223,7 +10429,7 @@
     "f": 7
    },
    {
-    "key": "tls-rev-1834",
+    "key": "cvs-rev-1834",
     "year": 1834,
     "kind": "rev",
     "state": "indexed",
@@ -10233,7 +10439,7 @@
     "f": 10
    },
    {
-    "key": "tls-rev-1850",
+    "key": "cvs-rev-1850",
     "year": 1850,
     "kind": "rev",
     "state": "indexed",
@@ -10243,7 +10449,7 @@
     "f": 5
    },
    {
-    "key": "tls-rev-1858",
+    "key": "cvs-rev-1858",
     "year": 1858,
     "kind": "rev",
     "state": "indexed",
@@ -10283,6 +10489,16 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 15,
+    "households": 1,
+    "m": 6,
+    "f": 9
    }
   ],
   "page": true,
@@ -10311,17 +10527,17 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
-    "n": 24,
-    "households": 6,
-    "m": 13,
-    "f": 11
+    "n": 191,
+    "households": 52,
+    "m": 103,
+    "f": 88
    },
    {
-    "key": "tls-rev-1811",
+    "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
     "state": "indexed",
@@ -10329,6 +10545,46 @@
     "households": 1,
     "m": 1,
     "f": 0
+   },
+   {
+    "key": "cvs-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 383,
+    "households": 57,
+    "m": 196,
+    "f": 187
+   },
+   {
+    "key": "cvs-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 481,
+    "households": 57,
+    "m": 280,
+    "f": 201
+   },
+   {
+    "key": "cvs-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 465,
+    "households": 57,
+    "m": 306,
+    "f": 159
+   },
+   {
+    "key": "cvs-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 433,
+    "households": 56,
+    "m": 272,
+    "f": 161
    },
    {
     "key": "per-136-1-41742",
@@ -10361,6 +10617,26 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 957,
+    "households": 76,
+    "m": 521,
+    "f": 436
+   },
+   {
+    "key": "vs-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 349,
+    "households": 145,
+    "m": 182,
+    "f": 167
    }
   ],
   "page": true,
@@ -10383,7 +10659,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
@@ -10393,17 +10669,17 @@
     "f": 4
    },
    {
-    "key": "tls-rev-1811",
+    "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
     "state": "indexed",
     "n": 6,
-    "households": 2,
+    "households": 3,
     "m": 6,
     "f": 0
    },
    {
-    "key": "tls-rev-1816",
+    "key": "cvs-rev-1816",
     "year": 1816,
     "kind": "rev",
     "state": "indexed",
@@ -10433,7 +10709,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
@@ -10463,17 +10739,17 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1811",
+    "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
     "state": "indexed",
     "n": 11,
-    "households": 3,
+    "households": 4,
     "m": 11,
     "f": 0
    },
    {
-    "key": "tls-rev-1816",
+    "key": "cvs-rev-1816",
     "year": 1816,
     "kind": "rev",
     "state": "indexed",
@@ -10503,12 +10779,12 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
     "n": 10,
-    "households": 2,
+    "households": 3,
     "m": 3,
     "f": 7
    },
@@ -10549,14 +10825,34 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1858",
+    "key": "cvs-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 9,
+    "households": 1,
+    "m": 6,
+    "f": 3
+   },
+   {
+    "key": "cvs-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 16,
+    "households": 2,
+    "m": 10,
+    "f": 6
+   },
+   {
+    "key": "cvs-rev-1858",
     "year": 1858,
     "kind": "rev",
     "state": "indexed",
-    "n": 8,
-    "households": 1,
-    "m": 6,
-    "f": 2
+    "n": 18,
+    "households": 2,
+    "m": 11,
+    "f": 7
    },
    {
     "key": "per-136-1-41749",
@@ -10573,6 +10869,16 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 67,
+    "households": 14,
+    "m": 41,
+    "f": 26
    }
   ],
   "page": true,
@@ -10595,7 +10901,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1811",
+    "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
     "state": "indexed",
@@ -10605,7 +10911,7 @@
     "f": 0
    },
    {
-    "key": "tls-rev-1816",
+    "key": "cvs-rev-1816",
     "year": 1816,
     "kind": "rev",
     "state": "indexed",
@@ -10635,7 +10941,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
@@ -10665,7 +10971,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1811",
+    "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
     "state": "indexed",
@@ -10695,7 +11001,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
@@ -10725,7 +11031,7 @@
   "parish": null,
   "revisions": [
    {
-    "key": "tls-rev-1795",
+    "key": "cvs-rev-1795",
     "year": 1795,
     "kind": "rev",
     "state": "indexed",
@@ -10735,7 +11041,7 @@
     "f": 0
    },
    {
-    "key": "tls-rev-1811",
+    "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
     "state": "indexed",
@@ -10743,10 +11049,701 @@
     "households": 2,
     "m": 2,
     "f": 0
+   },
+   {
+    "key": "cvs-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 11,
+    "households": 2,
+    "m": 5,
+    "f": 6
+   },
+   {
+    "key": "cvs-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 6,
+    "households": 1,
+    "m": 3,
+    "f": 3
+   },
+   {
+    "key": "cvs-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 28,
+    "households": 4,
+    "m": 14,
+    "f": 14
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 233,
+    "households": 36,
+    "m": 137,
+    "f": 96
    }
   ],
   "page": true,
   "alt": "Перетятки Перацяткі Pieraciatki"
+ },
+ {
+  "id": "spaki",
+  "name": {
+   "ru": "Шпаки",
+   "be": "Шпакі",
+   "en": "Špaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.75657,
+  "lng": 26.84874,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ani-ANI-0605-spaki",
+    "year": 1756,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1756",
+     "be": "інв. 1756",
+     "en": "inv. 1756"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 4,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "cvs-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 21,
+    "households": 6,
+    "m": 11,
+    "f": 10
+   },
+   {
+    "key": "cvs-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 30,
+    "households": 5,
+    "m": 14,
+    "f": 16
+   },
+   {
+    "key": "cvs-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 17,
+    "households": 2,
+    "m": 9,
+    "f": 8
+   },
+   {
+    "key": "cvs-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 66,
+    "households": 10,
+    "m": 33,
+    "f": 33
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 78,
+    "households": 9,
+    "m": 44,
+    "f": 34
+   }
+  ],
+  "page": true,
+  "alt": "Шпаки Шпакі Špaki Шпаки Шпаки Шпаки Шпаки Шпаки Шпаки"
+ },
+ {
+  "id": "valouniki",
+  "name": {
+   "ru": "Воловники",
+   "be": "Валоўнікі",
+   "en": "Vałoŭniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.773221,
+  "lng": 27.00161,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cvs-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 5,
+    "households": 1,
+    "m": 1,
+    "f": 4
+   },
+   {
+    "key": "cvs-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 43,
+    "households": 6,
+    "m": 27,
+    "f": 16
+   },
+   {
+    "key": "cvs-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 50,
+    "households": 7,
+    "m": 28,
+    "f": 22
+   },
+   {
+    "key": "cvs-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 65,
+    "households": 8,
+    "m": 34,
+    "f": 31
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "dir": "prav",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 148,
+    "households": 20,
+    "m": 91,
+    "f": 57
+   }
+  ],
+  "page": true,
+  "alt": "Воловники Валоўнікі Vałoŭniki"
+ },
+ {
+  "id": "sula",
+  "name": {
+   "ru": "Сула",
+   "be": "Сула",
+   "en": "Suła"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.74476,
+  "lng": 26.875934,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cvs-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 5,
+    "households": 1,
+    "m": 3,
+    "f": 2
+   },
+   {
+    "key": "cvs-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 2,
+    "households": 1,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "per-1781-16-340",
+    "year": 1905,
+    "kind": "conv",
+    "dir": "kat",
+    "label": {
+     "ru": "перех. 1905",
+     "be": "перах. 1905",
+     "en": "conv. 1905"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Сула Сула Suła"
+ },
+ {
+  "id": "kavali",
+  "name": {
+   "ru": "Ковали",
+   "be": "Кавалі",
+   "en": "Kavali"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.741999,
+  "lng": 26.899497,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cvs-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 8,
+    "households": 1,
+    "m": 5,
+    "f": 3
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 41,
+    "households": 3,
+    "m": 18,
+    "f": 23
+   }
+  ],
+  "page": true,
+  "alt": "Ковали Кавалі Kavali"
+ },
+ {
+  "id": "rusieckauscyna",
+  "name": {
+   "ru": "Русецковщина",
+   "be": "Русецкаўшчына",
+   "en": "Rusieckaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.753077,
+  "lng": 26.906152,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cvs-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 10,
+    "households": 1,
+    "m": 7,
+    "f": 3
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 37,
+    "households": 15,
+    "m": 28,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Русецковщина Русецкаўшчына Rusieckaŭščyna"
+ },
+ {
+  "id": "papielniki",
+  "name": {
+   "ru": "Попельники",
+   "be": "Попельнікі",
+   "en": "Popielniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cvs-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 10,
+    "households": 1,
+    "m": 4,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Попельники Попельнікі Popielniki"
+ },
+ {
+  "id": "baroujskija",
+  "name": {
+   "ru": "Боровские",
+   "be": "Бароўскія",
+   "en": "Baroŭskija"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cvs-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 3,
+    "households": 1,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 94,
+    "households": 7,
+    "m": 54,
+    "f": 40
+   }
+  ],
+  "page": true,
+  "alt": "Боровские Бароўскія Baroŭskija"
+ },
+ {
+  "id": "rudnia-rubiazevicy",
+  "name": {
+   "ru": "Рудня",
+   "be": "Рудня",
+   "en": "Rudnia"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.663009,
+  "lng": 26.806352,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 22,
+    "households": 1,
+    "m": 13,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Рудня Rudnia"
+ },
+ {
+  "id": "slabodka",
+  "name": {
+   "ru": "Слободка",
+   "be": "Слабодка",
+   "en": "Słabodka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.773598,
+  "lng": 26.773166,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "dir": "prav",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "dir": "prav",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "dir": "prav",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 21,
+    "households": 0,
+    "m": 12,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Слободка Слабодка Słabodka"
+ },
+ {
+  "id": "zydavicy",
+  "name": {
+   "ru": "Жидовичи",
+   "be": "Жыдавічы",
+   "en": "Žydavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.768756,
+  "lng": 26.87394,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "dir": "prav",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 43,
+    "households": 24,
+    "m": 33,
+    "f": 10
+   }
+  ],
+  "page": true,
+  "alt": "Жидовичи Жыдавічы Žydavičy"
+ },
+ {
+  "id": "kandratauscyna",
+  "name": {
+   "ru": "Кондратовщина",
+   "be": "Кандратаўшчына",
+   "en": "Kandrataŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.772402,
+  "lng": 26.877975,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 12,
+    "households": 11,
+    "m": 12,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Кондратовщина Кандратаўшчына Kandrataŭščyna"
+ },
+ {
+  "id": "bordzi",
+  "name": {
+   "ru": "Бордзи",
+   "be": "Бордзі",
+   "en": "Bordzi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.790768,
+  "lng": 26.918555,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 13,
+    "households": 13,
+    "m": 13,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Бордзи Бордзі Bordzi"
+ },
+ {
+  "id": "vosava",
+  "name": {
+   "ru": "Осово",
+   "be": "Восава",
+   "en": "Vosava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.742488,
+  "lng": 26.84704,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 39,
+    "households": 18,
+    "m": 30,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Осово Восава Vosava"
+ },
+ {
+  "id": "juzafina",
+  "name": {
+   "ru": "Юзефино",
+   "be": "Юзафіна",
+   "en": "Juzafina"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 53.785224,
+  "lng": 26.88947,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "p572-1914",
+    "year": 1914,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Юзефино Юзафіна Juzafina"
  },
  {
   "id": "sapatnica",
@@ -18221,8 +19218,8 @@
    "be": "вёска",
    "en": "village"
   },
-  "lat": 53.83451,
-  "lng": 26.935,
+  "lat": 53.834305,
+  "lng": 26.92736,
   "parish": null,
   "revisions": [
    {
@@ -19370,42 +20367,6 @@
   ],
   "page": true,
   "alt": "Носики Носікі Nosiki",
-  "src": "ani"
- },
- {
-  "id": "spaki",
-  "name": {
-   "ru": "Шпаки",
-   "be": "Шпакі",
-   "en": "Špaki"
-  },
-  "kind": {
-   "ru": "деревня",
-   "be": "вёска",
-   "en": "village"
-  },
-  "lat": 53.75657,
-  "lng": 26.84874,
-  "parish": null,
-  "revisions": [
-   {
-    "key": "ani-ANI-0605-spaki",
-    "year": 1756,
-    "kind": "inv",
-    "label": {
-     "ru": "инв. 1756",
-     "be": "інв. 1756",
-     "en": "inv. 1756"
-    },
-    "state": "indexed",
-    "n": 3,
-    "households": 4,
-    "m": null,
-    "f": null
-   }
-  ],
-  "page": true,
-  "alt": "Шпаки Шпакі Špaki",
   "src": "ani"
  },
  {
@@ -21572,75 +22533,6 @@
   "src": "per"
  },
  {
-  "id": "slabodka",
-  "name": {
-   "ru": "Слободка",
-   "be": "Слабодка",
-   "en": "Słabodka"
-  },
-  "kind": {
-   "ru": "деревня",
-   "be": "вёска",
-   "en": "village"
-  },
-  "lat": 53.773598,
-  "lng": 26.773166,
-  "parish": null,
-  "revisions": [
-   {
-    "key": "per-136-1-41742",
-    "year": 1865,
-    "kind": "conv",
-    "dir": "prav",
-    "label": {
-     "ru": "перех. 1865",
-     "be": "перах. 1865",
-     "en": "conv. 1865"
-    },
-    "state": "indexed",
-    "n": 16,
-    "households": null,
-    "m": null,
-    "f": null
-   },
-   {
-    "key": "per-136-1-41749",
-    "year": 1866,
-    "kind": "conv",
-    "dir": "prav",
-    "label": {
-     "ru": "перех. 1866",
-     "be": "перах. 1866",
-     "en": "conv. 1866"
-    },
-    "state": "indexed",
-    "n": 1,
-    "households": null,
-    "m": null,
-    "f": null
-   },
-   {
-    "key": "per-136-1-41750",
-    "year": 1866,
-    "kind": "conv",
-    "dir": "prav",
-    "label": {
-     "ru": "перех. 1866",
-     "be": "перах. 1866",
-     "en": "conv. 1866"
-    },
-    "state": "indexed",
-    "n": 1,
-    "households": null,
-    "m": null,
-    "f": null
-   }
-  ],
-  "page": true,
-  "alt": "Слободка Слабодка Słabodka",
-  "src": "per"
- },
- {
   "id": "litva",
   "name": {
    "ru": "Литва",
@@ -22161,43 +23053,6 @@
   ],
   "page": true,
   "alt": "Гноцки Гнетьки Гнецькі Hniećki",
-  "src": "per"
- },
- {
-  "id": "valouniki",
-  "name": {
-   "ru": "Воловники",
-   "be": "Валоўнікі",
-   "en": "Vałoŭniki"
-  },
-  "kind": {
-   "ru": "деревня",
-   "be": "вёска",
-   "en": "village"
-  },
-  "lat": 53.773221,
-  "lng": 27.00161,
-  "parish": null,
-  "revisions": [
-   {
-    "key": "per-136-1-41749",
-    "year": 1866,
-    "kind": "conv",
-    "dir": "prav",
-    "label": {
-     "ru": "перех. 1866",
-     "be": "перах. 1866",
-     "en": "conv. 1866"
-    },
-    "state": "indexed",
-    "n": 3,
-    "households": null,
-    "m": null,
-    "f": null
-   }
-  ],
-  "page": true,
-  "alt": "Воловники Валоўнікі Vałoŭniki",
   "src": "per"
  },
  {
@@ -23274,48 +24129,6 @@
   "src": "per"
  },
  {
-  "id": "kojdanava-2",
-  "name": {
-   "ru": "Койданово",
-   "be": "Койданава",
-   "en": "Kojdanava"
-  },
-  "kind": {
-   "ru": "местечко",
-   "be": "мястэчка",
-   "en": "small town"
-  },
-  "lat": 53.685215,
-  "lng": 27.131454,
-  "parish": null,
-  "revisions": [
-   {
-    "key": "per-136-1-41750",
-    "year": 1866,
-    "kind": "conv",
-    "dir": "prav",
-    "label": {
-     "ru": "перех. 1866",
-     "be": "перах. 1866",
-     "en": "conv. 1866"
-    },
-    "state": "indexed",
-    "n": 8,
-    "households": null,
-    "m": null,
-    "f": null
-   }
-  ],
-  "page": true,
-  "alt": "Станьково / Койданов Дзержинск Дзяржынск Dziaržynsk Койданово Койданава Kojdanava",
-  "src": "per",
-  "nameNow": {
-   "ru": "Дзержинск",
-   "be": "Дзяржынск",
-   "en": "Dziaržynsk"
-  }
- },
- {
   "id": "slabada-2",
   "name": {
    "ru": "Слобода",
@@ -23987,43 +24800,6 @@
   "src": "per"
  },
  {
-  "id": "zydavicy",
-  "name": {
-   "ru": "Жидовичи",
-   "be": "Жыдавічы",
-   "en": "Žydavičy"
-  },
-  "kind": {
-   "ru": "деревня",
-   "be": "вёска",
-   "en": "village"
-  },
-  "lat": 53.768756,
-  "lng": 26.87394,
-  "parish": null,
-  "revisions": [
-   {
-    "key": "per-136-1-41750",
-    "year": 1866,
-    "kind": "conv",
-    "dir": "prav",
-    "label": {
-     "ru": "перех. 1866",
-     "be": "перах. 1866",
-     "en": "conv. 1866"
-    },
-    "state": "indexed",
-    "n": 8,
-    "households": null,
-    "m": null,
-    "f": null
-   }
-  ],
-  "page": true,
-  "alt": "Жидовичи Жыдавічы Žydavičy",
-  "src": "per"
- },
- {
   "id": "daunarscyna",
   "name": {
    "ru": "Довнарщина",
@@ -24138,43 +24914,6 @@
    "be": "Сасновая",
    "en": "Sasnovaja"
   }
- },
- {
-  "id": "sula",
-  "name": {
-   "ru": "Сула",
-   "be": "Сула",
-   "en": "Suła"
-  },
-  "kind": {
-   "ru": "имение",
-   "be": "маёнтак",
-   "en": "estate"
-  },
-  "lat": 53.74476,
-  "lng": 26.875934,
-  "parish": null,
-  "revisions": [
-   {
-    "key": "per-1781-16-340",
-    "year": 1905,
-    "kind": "conv",
-    "dir": "kat",
-    "label": {
-     "ru": "перех. 1905",
-     "be": "перах. 1905",
-     "en": "conv. 1905"
-    },
-    "state": "indexed",
-    "n": 2,
-    "households": null,
-    "m": null,
-    "f": null
-   }
-  ],
-  "page": true,
-  "alt": "Сула Suła",
-  "src": "per"
  },
  {
   "id": "hryckauscyna",

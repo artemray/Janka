@@ -14,44 +14,53 @@
  "alt": "Поедынково Паедынкава Pajedynkava",
  "docs": [
   {
-   "key": "tls-rev-1858",
+   "key": "cvs-rev-1816",
    "type": "revision",
    "sheet": "1rG5kHgCgr_rd752vN60hp7DJDvdqg1dg3rj9sNT9RkU",
    "title": {
-    "ru": "Ревизские сказки Телешевичей (выписки)",
-    "be": "Рэвізскія казкі Целяшэвічаў (выпіскі)",
-    "en": "Cialašavičy revision lists (extracts)"
+    "ru": "Ревизские сказки Телешевичей, Великого Села и окрестностей",
+    "be": "Рэвізскія казкі Целяшэвічаў, Вялікага Сяла і ваколіц",
+    "en": "Revision lists of Cielaševičy, Vialikaje Siało and surroundings"
    },
+   "sheetByYear": true,
    "subtitle": {
-    "ru": "Ревизии 1795–1858 · Минский уезд",
-    "be": "Рэвізіі 1795–1858 · Мінскі павет",
-    "en": "Revisions of 1795–1858 · Minsk district"
+    "ru": "Ревизские сказки 1795–1858 · Минский уезд",
+    "be": "Рэвізскія казкі 1795–1858 · Мінскі павет",
+    "en": "Revision lists 1795–1858 · Minsk district"
    },
    "description": {
-    "ru": "Ревизские сказки 1795, 1811, 1816, 1834, 1850 и 1858 годов по Телешевичам и соседним деревням (имения Старинки и Хотово; позже Рубежевичская волость Минского уезда). Индекс не сплошной: составитель выписывал отдельные семьи, поэтому числа дворов и душ здесь — только по выписанным строкам; в 1811 году выписаны только мужчины. Владельцы в 1834 году — Ленские (Александр Павлович, Антоний Павлович, Иосиф Иосифович) и Иосиф Лукашевич. Фонд 333 НИАБ — Минская казённая палата.",
-    "be": "Рэвізскія казкі 1795, 1811, 1816, 1834, 1850 і 1858 гадоў па Целяшэвічах і суседніх вёсках (маёнткі Старынкі і Хатава; пазней Рубяжэвіцкая воласць Мінскага павета). Індэкс не суцэльны: складальнік выпісваў асобныя сем’і, таму колькасць двароў і душ тут — толькі па выпісаных радках; у 1811 годзе выпісаныя толькі мужчыны. Уладальнікі ў 1834 годзе — Ленскія (Аляксандр Паўлавіч, Антоні Паўлавіч, Іосіф Іосіфавіч) і Іосіф Лукашэвіч. Фонд 333 НГАБ — Мінская казённая палата.",
-    "en": "Revision lists of 1795, 1811, 1816, 1834, 1850 and 1858 for Cialašavičy and neighbouring villages (the Starynki and Chatava estates; later Rubiaževičy volost, Minsk district). The index is selective: the compiler copied out individual families, so household and people counts here cover only the copied rows; in 1811 only men were copied. Owners in 1834: the Leński family (Aleksander, Antoni and Józef Leński) and Józef Łukaszewicz. NHAB fond 333 is the Minsk Treasury Chamber."
+    "ru": "Выписки из ревизских сказок 1795, 1811, 1816, 1834, 1850 и 1858 годов (НИАБ, ф. 333, оп. 9) по Телешевичам, Великому Селу, Старинкам, Хотову, Мешицам, Лубени, Петрашевичам и соседним деревням Минского уезда — нынешних окрестностей Рубежевичей. Таблица собрана из двух частных индексов; записи об одних и тех же людях объединены. Индексы не сплошные: составители выписывали отдельные семьи, поэтому полную сказку таблица не заменяет.",
+    "be": "Выпіскі з рэвізскіх казак 1795, 1811, 1816, 1834, 1850 і 1858 гадоў (НГАБ, ф. 333, воп. 9) па Цялешавічах, Вялікім Сяле, Старынках, Хатаве, Мешыцах, Лубені, Пятрашавічах і суседніх вёсках Мінскага павета — цяперашніх ваколіцах Рубяжэвічаў. Табліца сабрана з двух прыватных індэксаў; запісы пра адных і тых жа людзей аб’яднаныя. Індэксы не суцэльныя: складальнікі выпісвалі асобныя сем’і, таму поўную казку табліца не замяняе.",
+    "en": "Extracts from the revision lists of 1795, 1811, 1816, 1834, 1850 and 1858 (NHAB, fond 333, inventory 9) for Cialešavičy, Vialikaje Sioła, Starynki, Chatava, Mieshycy, Lubień, Piatrašavičy and neighbouring villages of Minsk district, around present-day Rubiaževičy. The table combines two private indexes; records of the same people are merged. The indexes are selective — individual families were copied — so the table does not replace the full lists."
    },
    "csv": {
-    "zhiteli": "data/docs/tls-rev/zhiteli.csv",
-    "itogi": "data/docs/tls-rev/itogi.csv",
-    "familii": "data/docs/tls-rev/familii.csv"
+    "zhiteli": "data/docs/cvs-rev/zhiteli.csv",
+    "itogi": "data/docs/cvs-rev/itogi.csv",
+    "familii": "data/docs/cvs-rev/familii.csv"
    },
    "finds": [],
    "sources": [
     {
-     "code": "НИАБ, ф. 333, оп. 9, д. 982",
-     "doc": "Ревизская сказка 1858 г. (Минская казённая палата) — выписки по семьям",
-     "years": "1858",
-     "leaves": "лл. 371об … 509об",
-     "records": "строк 263: Телешевичи 134, Петрашевичи 16, Хотово 41, Лубень 14, Мешицы 49, Поедынково 8, Саковичи 1",
+     "code": "НИАБ, ф. 333, оп. 9, д. 98",
+     "doc": "Ревизская сказка VII ревизии (1816): выписки по деревням Боровая",
+     "years": "1816",
+     "leaves": "кадры 1372; 1373; 1374",
+     "records": "жители 73",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 101",
+     "doc": "Ревизская сказка VII ревизии (1816): выписки по деревням Старинки, Великое Село, Телешевичи, Мешицы, Шпаки, Хотово, Перетятки, Петрашевичи, Лубень, Попельники, Поедынково, Пелики, Воловники, Сула, Недзведевщина, Кимбары. Владельцы: Старостина Петронеля Ленская",
+     "years": "1816",
+     "leaves": "лл. 293об … 713об; кадры 0285 … 0355",
+     "records": "жители 1054",
      "link": ""
     }
    ],
    "downloads": [
     {
      "label": "Для ИИ (TXT)",
-     "href": "downloads/tls-rev-dlya-ii.txt",
+     "href": "downloads/cvs-rev-dlya-ii.txt",
      "primary": true
     },
     {
@@ -60,7 +69,281 @@
     },
     {
      "label": "CSV",
-     "href": "data/docs/tls-rev/zhiteli.csv"
+     "href": "data/docs/cvs-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1816",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Поедынково"
+    ],
+    "main": [
+     "Поедынково"
+    ],
+    "year": "1816"
+   },
+   "findKeys": {
+    "mine": [
+     "Поедын"
+    ],
+    "all": [
+     "Бакино",
+     "Борово",
+     "Боровс",
+     "Велико",
+     "Волка",
+     "Воловн",
+     "Вонячи",
+     "Зуи",
+     "Карачу",
+     "Кимбар",
+     "Ковали",
+     "Лубень",
+     "Лучицы",
+     "Маковч",
+     "Мешицы",
+     "Морозо",
+     "Недзве",
+     "Пелики",
+     "Перетя",
+     "Петраш",
+     "Поедын",
+     "Полоне",
+     "Попель",
+     "Пудчин",
+     "Рудица",
+     "Русецк",
+     "Садовщ",
+     "Сакови",
+     "Слобод",
+     "Старин",
+     "Сула",
+     "Телеше",
+     "Хотово",
+     "Шпаки",
+     "Юхнови"
+    ]
+   },
+   "siblings": [
+    "cialasavicy",
+    "chatava",
+    "mesycy",
+    "starynki",
+    "piatrasevicy",
+    "lubien",
+    "vialikaje-sialo",
+    "niadzviedzeuscyna",
+    "kimbary",
+    "pajedynkava",
+    "pieliki",
+    "pieraciatki",
+    "spaki",
+    "baravaja-rudzica",
+    "valouniki",
+    "sula",
+    "papielniki"
+   ],
+   "srcYear": "1816",
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": null
+  },
+  {
+   "key": "cvs-rev-1850",
+   "type": "revision",
+   "sheet": "1rG5kHgCgr_rd752vN60hp7DJDvdqg1dg3rj9sNT9RkU",
+   "title": {
+    "ru": "Ревизские сказки Телешевичей, Великого Села и окрестностей",
+    "be": "Рэвізскія казкі Целяшэвічаў, Вялікага Сяла і ваколіц",
+    "en": "Revision lists of Cielaševičy, Vialikaje Siało and surroundings"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки 1795–1858 · Минский уезд",
+    "be": "Рэвізскія казкі 1795–1858 · Мінскі павет",
+    "en": "Revision lists 1795–1858 · Minsk district"
+   },
+   "description": {
+    "ru": "Выписки из ревизских сказок 1795, 1811, 1816, 1834, 1850 и 1858 годов (НИАБ, ф. 333, оп. 9) по Телешевичам, Великому Селу, Старинкам, Хотову, Мешицам, Лубени, Петрашевичам и соседним деревням Минского уезда — нынешних окрестностей Рубежевичей. Таблица собрана из двух частных индексов; записи об одних и тех же людях объединены. Индексы не сплошные: составители выписывали отдельные семьи, поэтому полную сказку таблица не заменяет.",
+    "be": "Выпіскі з рэвізскіх казак 1795, 1811, 1816, 1834, 1850 і 1858 гадоў (НГАБ, ф. 333, воп. 9) па Цялешавічах, Вялікім Сяле, Старынках, Хатаве, Мешыцах, Лубені, Пятрашавічах і суседніх вёсках Мінскага павета — цяперашніх ваколіцах Рубяжэвічаў. Табліца сабрана з двух прыватных індэксаў; запісы пра адных і тых жа людзей аб’яднаныя. Індэксы не суцэльныя: складальнікі выпісвалі асобныя сем’і, таму поўную казку табліца не замяняе.",
+    "en": "Extracts from the revision lists of 1795, 1811, 1816, 1834, 1850 and 1858 (NHAB, fond 333, inventory 9) for Cialešavičy, Vialikaje Sioła, Starynki, Chatava, Mieshycy, Lubień, Piatrašavičy and neighbouring villages of Minsk district, around present-day Rubiaževičy. The table combines two private indexes; records of the same people are merged. The indexes are selective — individual families were copied — so the table does not replace the full lists."
+   },
+   "csv": {
+    "zhiteli": "data/docs/cvs-rev/zhiteli.csv",
+    "itogi": "data/docs/cvs-rev/itogi.csv",
+    "familii": "data/docs/cvs-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 605",
+     "doc": "Ревизская сказка IX ревизии (1850): выписки по деревням Великое Село",
+     "years": "1850",
+     "leaves": "",
+     "records": "жители 465",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 606",
+     "doc": "Ревизская сказка IX ревизии (1850): выписки по деревням Боровое, Старинки, Телешевичи, Волка, Хотово, Мешицы, Петрашевичи, Воловники, Лучицы, Перетятки, Карачуны, Поедынково, им. Рудзица, Пудчино, Лубень, Ковали, Боровские, Саковичи",
+     "years": "1850",
+     "leaves": "лл. 1002об … 977; кадры 0287 … 1030",
+     "records": "жители 1173",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/cvs-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/cvs-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1850",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Поедынково"
+    ],
+    "main": [
+     "Поедынково"
+    ],
+    "year": "1850"
+   },
+   "findKeys": {
+    "mine": [
+     "Поедын"
+    ],
+    "all": [
+     "Бакино",
+     "Борово",
+     "Боровс",
+     "Велико",
+     "Волка",
+     "Воловн",
+     "Вонячи",
+     "Зуи",
+     "Карачу",
+     "Кимбар",
+     "Ковали",
+     "Лубень",
+     "Лучицы",
+     "Маковч",
+     "Мешицы",
+     "Морозо",
+     "Недзве",
+     "Пелики",
+     "Перетя",
+     "Петраш",
+     "Поедын",
+     "Полоне",
+     "Попель",
+     "Пудчин",
+     "Рудица",
+     "Русецк",
+     "Садовщ",
+     "Сакови",
+     "Слобод",
+     "Старин",
+     "Сула",
+     "Телеше",
+     "Хотово",
+     "Шпаки",
+     "Юхнови"
+    ]
+   },
+   "siblings": [
+    "cialasavicy",
+    "chatava",
+    "mesycy",
+    "starynki",
+    "piatrasevicy",
+    "lubien",
+    "vialikaje-sialo",
+    "rudzica-vioska",
+    "pajedynkava",
+    "pieraciatki",
+    "sakovicy",
+    "karacuny",
+    "baravaja-rudzica",
+    "vouka",
+    "valouniki",
+    "lucycy",
+    "putcyna",
+    "kavali",
+    "baroujskija"
+   ],
+   "srcYear": "1850",
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": null
+  },
+  {
+   "key": "cvs-rev-1858",
+   "type": "revision",
+   "sheet": "1rG5kHgCgr_rd752vN60hp7DJDvdqg1dg3rj9sNT9RkU",
+   "title": {
+    "ru": "Ревизские сказки Телешевичей, Великого Села и окрестностей",
+    "be": "Рэвізскія казкі Целяшэвічаў, Вялікага Сяла і ваколіц",
+    "en": "Revision lists of Cielaševičy, Vialikaje Siało and surroundings"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки 1795–1858 · Минский уезд",
+    "be": "Рэвізскія казкі 1795–1858 · Мінскі павет",
+    "en": "Revision lists 1795–1858 · Minsk district"
+   },
+   "description": {
+    "ru": "Выписки из ревизских сказок 1795, 1811, 1816, 1834, 1850 и 1858 годов (НИАБ, ф. 333, оп. 9) по Телешевичам, Великому Селу, Старинкам, Хотову, Мешицам, Лубени, Петрашевичам и соседним деревням Минского уезда — нынешних окрестностей Рубежевичей. Таблица собрана из двух частных индексов; записи об одних и тех же людях объединены. Индексы не сплошные: составители выписывали отдельные семьи, поэтому полную сказку таблица не заменяет.",
+    "be": "Выпіскі з рэвізскіх казак 1795, 1811, 1816, 1834, 1850 і 1858 гадоў (НГАБ, ф. 333, воп. 9) па Цялешавічах, Вялікім Сяле, Старынках, Хатаве, Мешыцах, Лубені, Пятрашавічах і суседніх вёсках Мінскага павета — цяперашніх ваколіцах Рубяжэвічаў. Табліца сабрана з двух прыватных індэксаў; запісы пра адных і тых жа людзей аб’яднаныя. Індэксы не суцэльныя: складальнікі выпісвалі асобныя сем’і, таму поўную казку табліца не замяняе.",
+    "en": "Extracts from the revision lists of 1795, 1811, 1816, 1834, 1850 and 1858 (NHAB, fond 333, inventory 9) for Cialešavičy, Vialikaje Sioła, Starynki, Chatava, Mieshycy, Lubień, Piatrašavičy and neighbouring villages of Minsk district, around present-day Rubiaževičy. The table combines two private indexes; records of the same people are merged. The indexes are selective — individual families were copied — so the table does not replace the full lists."
+   },
+   "csv": {
+    "zhiteli": "data/docs/cvs-rev/zhiteli.csv",
+    "itogi": "data/docs/cvs-rev/itogi.csv",
+    "familii": "data/docs/cvs-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 965",
+     "doc": "Ревизская сказка X ревизии (1858): выписки по деревням Великое Село, Шпаки, Старжинки, Русецковщина, Садовщина",
+     "years": "1858",
+     "leaves": "лл. 125об, 126 … 156об, 158; кадры 208 … 354",
+     "records": "жители 567",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 982",
+     "doc": "Ревизская сказка X ревизии (1858): выписки по деревням Телешевичи, Воловники, Мешицы, Хотово, Поедынково, Петрашевичи, Лубень, Старжинки, Саковичи",
+     "years": "1858",
+     "leaves": "лл. 499об … 509об; кадры 354",
+     "records": "жители 342",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/cvs-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/cvs-rev/zhiteli.csv"
     }
    ],
    "year": "1858",
@@ -79,39 +362,57 @@
      "Поедын"
     ],
     "all": [
+     "Бакино",
+     "Борово",
+     "Боровс",
+     "Велико",
+     "Волка",
+     "Воловн",
+     "Вонячи",
+     "Зуи",
+     "Карачу",
+     "Кимбар",
+     "Ковали",
+     "Лубень",
+     "Лучицы",
+     "Маковч",
+     "Мешицы",
+     "Морозо",
+     "Недзве",
+     "Пелики",
+     "Перетя",
+     "Петраш",
+     "Поедын",
+     "Полоне",
+     "Попель",
+     "Пудчин",
+     "Рудица",
+     "Русецк",
+     "Садовщ",
+     "Сакови",
+     "Слобод",
+     "Старин",
+     "Сула",
      "Телеше",
      "Хотово",
-     "Мешицы",
-     "Старин",
-     "Петраш",
-     "Лубень",
-     "Велико",
-     "Недзве",
-     "Маковч",
-     "Вонячи",
-     "Рудица",
-     "Кимбар",
-     "Зуи",
-     "Бакино",
-     "Поедын",
-     "Пелики",
-     "Слобод",
-     "Юхнови",
-     "Морозо",
-     "Перетя",
-     "Сакови",
-     "Полоне",
-     "Карачу"
+     "Шпаки",
+     "Юхнови"
     ]
    },
    "siblings": [
     "cialasavicy",
     "chatava",
     "mesycy",
+    "starynki",
     "piatrasevicy",
     "lubien",
+    "vialikaje-sialo",
     "pajedynkava",
-    "sakovicy"
+    "sakovicy",
+    "spaki",
+    "valouniki",
+    "sadouscyna",
+    "rusieckauscyna"
    ],
    "srcYear": "1858",
    "leavesWord": null,
@@ -163,6 +464,181 @@
      "link": ""
     }
    ]
+  },
+  {
+   "key": "p572-1914",
+   "type": "revision",
+   "sheet": "1tnUqCGmVZfIsGLi8ZnaD4gn9-rvpr-N7jslKlWKreZk",
+   "title": {
+    "ru": "Посемейные списки (выписки)",
+    "be": "Пасямейныя спісы (выпіскі)",
+    "en": "Family lists (extracts)"
+   },
+   "local": true,
+   "tab": {
+    "ru": "Посемейный список",
+    "be": "Пасямейны спіс",
+    "en": "Family list"
+   },
+   "tabShort": {
+    "ru": "сп.",
+    "be": "сп.",
+    "en": "list"
+   },
+   "subtitle": {
+    "ru": "Рубежевичская волость · Минский уезд",
+    "be": "Рубяжэвіцкая воласць · Мінскі павет",
+    "en": "Rubiaževičy rural district · Minsk district"
+   },
+   "description": {
+    "ru": "Выписки из посемейных списков 1914 года по деревням Рубежевичской волости (НИАБ, ф. 572, оп. 1, дд. 1, 4–8). Собраны из двух независимых частных индексаций; список не сплошной — выписаны отдельные семьи. «Год рожд.» здесь — дата рождения, которую индексатор сверил по метрическим книгам; «Прежн. ревизия» — возраст по последней ревизии и отметки списка.",
+    "be": "Выпіскі з пасямейных спісаў 1914 года па вёсках Рубяжэвіцкай воласці (НГАБ, ф. 572, воп. 1, спр. 1, 4–8). Сабраны з дзвюх незалежных прыватных індэксацый; спіс не суцэльны — выпісаны асобныя сем’і. «Год нар.» тут — дата нараджэння, якую індэксатар зверыў па метрычных кнігах; «Папярэдняя рэвізія» — узрост паводле апошняй рэвізіі і адзнакі спіса.",
+    "en": "Extracts from the family lists of 1914 for the villages of Rubiaževičy rural district (NHAB, fond 572, inv. 1, files 1, 4–8), combined from two independent private indexes; not complete — particular families were extracted. “Born” here is the date of birth checked by the indexer in the parish registers; “Previous revision” is the age by the last revision and the notes of the list."
+   },
+   "csv": {
+    "zhiteli": "data/docs/p572-1914/zhiteli.csv",
+    "itogi": "data/docs/p572-1914/itogi.csv",
+    "familii": "data/docs/p572-1914/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 572, оп. 1, д. 1",
+     "doc": "Посемейный список 1914 г. (выписки): Хотова, Лубень, Мешицы, ?? (нижние чины)",
+     "years": "1914",
+     "leaves": "",
+     "records": "строк 245",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 572, оп. 1, д. 4",
+     "doc": "Посемейный список 1914 г. (выписки): Перетятки, Воловники, Поедынково, Саковичи, Пудчино",
+     "years": "1914",
+     "leaves": "",
+     "records": "строк 593",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 572, оп. 1, д. 5",
+     "doc": "Посемейный список 1914 г. (выписки): Рудня",
+     "years": "1914",
+     "leaves": "",
+     "records": "строк 22",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 572, оп. 1, д. 6",
+     "doc": "Посемейный список 1914 г. (выписки): Слободка",
+     "years": "1914",
+     "leaves": "",
+     "records": "строк 21",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 572, оп. 1, д. 7",
+     "doc": "Посемейный список 1914 г. (выписки): Старинки, Петрашевичи, Боровские, Телешевичи, ???, Ковали, Дворовые",
+     "years": "1914",
+     "leaves": "",
+     "records": "строк 1569",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 572, оп. 1, д. 8",
+     "doc": "Посемейный список 1914 г. (выписки): Великое Село, Шпаки, Жидовичи, Кондратовщина, Дранищина, Русецковщина, Рудзевичи, Бордзи, Осово, Юзефино",
+     "years": "1914",
+     "leaves": "",
+     "records": "строк 1256",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/p572-1914-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/p572-1914/zhiteli.csv"
+    }
+   ],
+   "year": "1914",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Поедынково"
+    ],
+    "main": [
+     "Поедынково"
+    ]
+   },
+   "findKeys": {
+    "mine": [
+     "Поедын"
+    ],
+    "all": [
+     "Бордзи",
+     "Боровс",
+     "Велико",
+     "Воловн",
+     "Дранищ",
+     "Жидови",
+     "Ковали",
+     "Кондра",
+     "Лубень",
+     "Мешицы",
+     "Осово",
+     "Перетя",
+     "Петраш",
+     "Поедын",
+     "Пудчин",
+     "Рудзев",
+     "Рудня",
+     "Русецк",
+     "Сакови",
+     "Слобод",
+     "Старин",
+     "Телеше",
+     "Хотова",
+     "Шпаки",
+     "Юзефин"
+    ]
+   },
+   "siblings": [
+    "chatava",
+    "lubien",
+    "mesycy",
+    "pieraciatki",
+    "valouniki",
+    "pajedynkava",
+    "sakovicy",
+    "putcyna",
+    "rudnia-rubiazevicy",
+    "slabodka",
+    "starynki",
+    "piatrasevicy",
+    "baroujskija",
+    "cialasavicy",
+    "kavali",
+    "vialikaje-sialo",
+    "spaki",
+    "zydavicy",
+    "kandratauscyna",
+    "draniscyna",
+    "rusieckauscyna",
+    "rudzievicy",
+    "bordzi",
+    "vosava",
+    "juzafina"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": null
   }
  ]
 }

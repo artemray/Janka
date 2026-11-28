@@ -301,6 +301,20 @@
     });
     return out;
   }
+  /* документы места — только годами в одну строку; вид документа — в подсказке; больше 6 лет — первые три, «…», последние два; число дел — в подписи */
+  const dels = (n) => { const k = n % 10 === 1 && n % 100 !== 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && !(n % 100 >= 12 && n % 100 <= 14) ? 1 : 2;
+    return LANG === 'en' ? `${n} file${n === 1 ? '' : 's'}` : LANG === 'be' ? `${n} ${['справа', 'справы', 'спраў'][k]}` : `${n} ${['дело', 'дела', 'дел'][k]}`; };
+  function yearsLine(revs) {
+    const KIND = { rev: ['ревизия', 'рэвізія', 'revision'], inv: ['инвентарь', 'інвентар', 'inventory'], list: ['список', 'спіс', 'list'], conv: ['переход', 'пераход', 'conversion'] };
+    const by = new Map();
+    revs.forEach((r) => { const y = String(r.year).slice(0, 4); if (!by.has(y)) by.set(y, []); by.get(y).push(r); });
+    const ys = [...by.keys()].sort();
+    const one = (y) => { const rr = by.get(y), st = rr.some((r) => r.state === 'indexed') ? 'idx' : rr.every((r) => r.state === 'lost') ? 'lost' : 'ex';
+      const tip = rr.map((r) => `${pick(Object.fromEntries(['ru', 'be', 'en'].map((l, i) => [l, (KIND[r.kind] || KIND.rev)[i]])))} ${r.year}`).join(', ') + ' · ' + t(st === 'idx' ? 'vIdx' : st === 'lost' ? 'vLost' : 'vEx');
+      return `<span class="y ${st}" title="${esc(tip)}">${y}</span>`; };
+    const many = ys.length > 6, shown = many ? [...ys.slice(0, 3).map(one), '<span class="y gap">…</span>', ...ys.slice(-2).map(one)] : ys.map(one);
+    return `<span class="revs-t">${esc(t('revTitle'))}${revs.length > 1 ? ` · <span title="${esc(ys.join(', '))}">${esc(dels(revs.length))}</span>` : ''}</span><div class="ylist">${shown.join('')}</div>`;
+  }
   function renderVillage(v) {
     const card = document.getElementById('card');
     card.classList.remove('has-icon');
@@ -322,11 +336,11 @@
       walk = `<span class="walk" title="${esc(tt)}">${esc(LANG === 'en' ? `${d} km to the church · ≈ ${tm.trim()} on foot` : LANG === 'be' ? `да храма ${d} км · ≈ ${tm.trim()} пешшу` : `до храма ${d} км · ≈ ${tm.trim()} пешком`)}</span>`;
     }
     const lstStat = last && last.m == null && last.f == null;
-    const stats = last ? `<dl class="stats">${(lstStat ? [['hh', last.households], ['recsW', last.n]] : [['hh', last.households], ['men', last.m], ['women', last.f]]).map(([k, n]) => `<div><dt>${esc(t(k))}</dt><dd>${n == null ? '—' : Number(n).toLocaleString('ru-RU')}</dd></div>`).join('')}</dl>
+    const stats = last ? `<dl class="stats vst">${(lstStat ? [['hh', last.households], ['recsW', last.n]] : [['hh', last.households], ['men', last.m], ['women', last.f]]).map(([k, n]) => `<div><dt>${esc(t(k))}</dt><dd>${n == null ? '—' : Number(n).toLocaleString('ru-RU')}</dd></div>`).join('')}</dl>
       <span class="byrev">${esc((last.kind === 'inv' ? t('byInv') : last.kind === 'list' ? t('byList') : t('byRev')).replace('%', last.year))}</span>` : '';
     card.innerHTML = `
       <div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="15" height="15"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(pick(v.name))}</h2><span class="church">${esc(pick(v.kind))}${parish ? ` · ${esc(t('parishWord'))}: <a href="#" data-goto="${esc(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</span>${walk}</div>
-      <div class="revs"><span class="revs-t">${esc(t('revTitle'))}</span><div>${chips(revs).map((r) => `<span class="rv ${r.state === 'indexed' ? 'idx' : r.state === 'lost' ? 'lost' : 'ex'}" title="${esc(t(r.state === 'indexed' ? 'vIdx' : r.state === 'lost' ? 'vLost' : 'vEx'))}">${esc(r.label ? (typeof r.label === 'object' ? pick(r.label) : r.label) : r.year)}</span>`).join('')}</div></div>
+      <div class="revs">${yearsLine(revs)}</div>
       ${stats}
       ${v.owner && !vf ? `<span class="owner">${esc(t('owner').replace('%', v.owner.year))}: ${esc(pick(v.owner))}</span>` : ''}
       ${vf ? quoteHTML(vf, vfs.length).replace('class="quote"', 'class="quote vq"') : ''}

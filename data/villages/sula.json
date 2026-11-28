@@ -11,8 +11,266 @@
   "en": "estate"
  },
  "parish": null,
- "alt": "Сула Suła",
+ "alt": "Сула Сула Suła",
  "docs": [
+  {
+   "key": "cvs-rev-1816",
+   "type": "revision",
+   "sheet": "1rG5kHgCgr_rd752vN60hp7DJDvdqg1dg3rj9sNT9RkU",
+   "title": {
+    "ru": "Ревизские сказки Телешевичей, Великого Села и окрестностей",
+    "be": "Рэвізскія казкі Целяшэвічаў, Вялікага Сяла і ваколіц",
+    "en": "Revision lists of Cielaševičy, Vialikaje Siało and surroundings"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки 1795–1858 · Минский уезд",
+    "be": "Рэвізскія казкі 1795–1858 · Мінскі павет",
+    "en": "Revision lists 1795–1858 · Minsk district"
+   },
+   "description": {
+    "ru": "Выписки из ревизских сказок 1795, 1811, 1816, 1834, 1850 и 1858 годов (НИАБ, ф. 333, оп. 9) по Телешевичам, Великому Селу, Старинкам, Хотову, Мешицам, Лубени, Петрашевичам и соседним деревням Минского уезда — нынешних окрестностей Рубежевичей. Таблица собрана из двух частных индексов; записи об одних и тех же людях объединены. Индексы не сплошные: составители выписывали отдельные семьи, поэтому полную сказку таблица не заменяет.",
+    "be": "Выпіскі з рэвізскіх казак 1795, 1811, 1816, 1834, 1850 і 1858 гадоў (НГАБ, ф. 333, воп. 9) па Цялешавічах, Вялікім Сяле, Старынках, Хатаве, Мешыцах, Лубені, Пятрашавічах і суседніх вёсках Мінскага павета — цяперашніх ваколіцах Рубяжэвічаў. Табліца сабрана з двух прыватных індэксаў; запісы пра адных і тых жа людзей аб’яднаныя. Індэксы не суцэльныя: складальнікі выпісвалі асобныя сем’і, таму поўную казку табліца не замяняе.",
+    "en": "Extracts from the revision lists of 1795, 1811, 1816, 1834, 1850 and 1858 (NHAB, fond 333, inventory 9) for Cialešavičy, Vialikaje Sioła, Starynki, Chatava, Mieshycy, Lubień, Piatrašavičy and neighbouring villages of Minsk district, around present-day Rubiaževičy. The table combines two private indexes; records of the same people are merged. The indexes are selective — individual families were copied — so the table does not replace the full lists."
+   },
+   "csv": {
+    "zhiteli": "data/docs/cvs-rev/zhiteli.csv",
+    "itogi": "data/docs/cvs-rev/itogi.csv",
+    "familii": "data/docs/cvs-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 98",
+     "doc": "Ревизская сказка VII ревизии (1816): выписки по деревням Боровая",
+     "years": "1816",
+     "leaves": "кадры 1372; 1373; 1374",
+     "records": "жители 73",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 101",
+     "doc": "Ревизская сказка VII ревизии (1816): выписки по деревням Старинки, Великое Село, Телешевичи, Мешицы, Шпаки, Хотово, Перетятки, Петрашевичи, Лубень, Попельники, Поедынково, Пелики, Воловники, Сула, Недзведевщина, Кимбары. Владельцы: Старостина Петронеля Ленская",
+     "years": "1816",
+     "leaves": "лл. 293об … 713об; кадры 0285 … 0355",
+     "records": "жители 1054",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/cvs-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/cvs-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1816",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Сула"
+    ],
+    "main": [
+     "Сула"
+    ],
+    "year": "1816"
+   },
+   "findKeys": {
+    "mine": [
+     "Сула"
+    ],
+    "all": [
+     "Бакино",
+     "Борово",
+     "Боровс",
+     "Велико",
+     "Волка",
+     "Воловн",
+     "Вонячи",
+     "Зуи",
+     "Карачу",
+     "Кимбар",
+     "Ковали",
+     "Лубень",
+     "Лучицы",
+     "Маковч",
+     "Мешицы",
+     "Морозо",
+     "Недзве",
+     "Пелики",
+     "Перетя",
+     "Петраш",
+     "Поедын",
+     "Полоне",
+     "Попель",
+     "Пудчин",
+     "Рудица",
+     "Русецк",
+     "Садовщ",
+     "Сакови",
+     "Слобод",
+     "Старин",
+     "Сула",
+     "Телеше",
+     "Хотово",
+     "Шпаки",
+     "Юхнови"
+    ]
+   },
+   "siblings": [
+    "cialasavicy",
+    "chatava",
+    "mesycy",
+    "starynki",
+    "piatrasevicy",
+    "lubien",
+    "vialikaje-sialo",
+    "niadzviedzeuscyna",
+    "kimbary",
+    "pajedynkava",
+    "pieliki",
+    "pieraciatki",
+    "spaki",
+    "baravaja-rudzica",
+    "valouniki",
+    "sula",
+    "papielniki"
+   ],
+   "srcYear": "1816",
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": null
+  },
+  {
+   "key": "cvs-rev-1834",
+   "type": "revision",
+   "sheet": "1rG5kHgCgr_rd752vN60hp7DJDvdqg1dg3rj9sNT9RkU",
+   "title": {
+    "ru": "Ревизские сказки Телешевичей, Великого Села и окрестностей",
+    "be": "Рэвізскія казкі Целяшэвічаў, Вялікага Сяла і ваколіц",
+    "en": "Revision lists of Cielaševičy, Vialikaje Siało and surroundings"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки 1795–1858 · Минский уезд",
+    "be": "Рэвізскія казкі 1795–1858 · Мінскі павет",
+    "en": "Revision lists 1795–1858 · Minsk district"
+   },
+   "description": {
+    "ru": "Выписки из ревизских сказок 1795, 1811, 1816, 1834, 1850 и 1858 годов (НИАБ, ф. 333, оп. 9) по Телешевичам, Великому Селу, Старинкам, Хотову, Мешицам, Лубени, Петрашевичам и соседним деревням Минского уезда — нынешних окрестностей Рубежевичей. Таблица собрана из двух частных индексов; записи об одних и тех же людях объединены. Индексы не сплошные: составители выписывали отдельные семьи, поэтому полную сказку таблица не заменяет.",
+    "be": "Выпіскі з рэвізскіх казак 1795, 1811, 1816, 1834, 1850 і 1858 гадоў (НГАБ, ф. 333, воп. 9) па Цялешавічах, Вялікім Сяле, Старынках, Хатаве, Мешыцах, Лубені, Пятрашавічах і суседніх вёсках Мінскага павета — цяперашніх ваколіцах Рубяжэвічаў. Табліца сабрана з двух прыватных індэксаў; запісы пра адных і тых жа людзей аб’яднаныя. Індэксы не суцэльныя: складальнікі выпісвалі асобныя сем’і, таму поўную казку табліца не замяняе.",
+    "en": "Extracts from the revision lists of 1795, 1811, 1816, 1834, 1850 and 1858 (NHAB, fond 333, inventory 9) for Cialešavičy, Vialikaje Sioła, Starynki, Chatava, Mieshycy, Lubień, Piatrašavičy and neighbouring villages of Minsk district, around present-day Rubiaževičy. The table combines two private indexes; records of the same people are merged. The indexes are selective — individual families were copied — so the table does not replace the full lists."
+   },
+   "csv": {
+    "zhiteli": "data/docs/cvs-rev/zhiteli.csv",
+    "itogi": "data/docs/cvs-rev/itogi.csv",
+    "familii": "data/docs/cvs-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 113",
+     "doc": "Ревизская сказка VIII ревизии (1834): выписки по деревням Великое Село, Старинки, Телешевичи, Хотово, Мешицы, Воловники, Лубень, Петрашевичи, Шпаки, Перетятки, Сула. Владельцы: Александр Павлович Ленский (17.04.1834); Антоний Павлович Ленский (01.03.1834); Иосиф Иосифов Ленский (12.03.1834); Иосиф Петров Лукашевич (07.04.1834)",
+     "years": "1834",
+     "leaves": "лл. 183об … 6об; кадры 0086 … 0706",
+     "records": "жители 1395",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/cvs-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/cvs-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1834",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Сула"
+    ],
+    "main": [
+     "Сула"
+    ],
+    "year": "1834"
+   },
+   "findKeys": {
+    "mine": [
+     "Сула"
+    ],
+    "all": [
+     "Бакино",
+     "Борово",
+     "Боровс",
+     "Велико",
+     "Волка",
+     "Воловн",
+     "Вонячи",
+     "Зуи",
+     "Карачу",
+     "Кимбар",
+     "Ковали",
+     "Лубень",
+     "Лучицы",
+     "Маковч",
+     "Мешицы",
+     "Морозо",
+     "Недзве",
+     "Пелики",
+     "Перетя",
+     "Петраш",
+     "Поедын",
+     "Полоне",
+     "Попель",
+     "Пудчин",
+     "Рудица",
+     "Русецк",
+     "Садовщ",
+     "Сакови",
+     "Слобод",
+     "Старин",
+     "Сула",
+     "Телеше",
+     "Хотово",
+     "Шпаки",
+     "Юхнови"
+    ]
+   },
+   "siblings": [
+    "cialasavicy",
+    "chatava",
+    "mesycy",
+    "starynki",
+    "piatrasevicy",
+    "lubien",
+    "vialikaje-sialo",
+    "pieraciatki",
+    "spaki",
+    "valouniki",
+    "sula"
+   ],
+   "srcYear": "1834",
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": null
+  },
   {
    "key": "per-1781-16-340",
    "type": "conv",

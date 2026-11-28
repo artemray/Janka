@@ -1,0 +1,62 @@
+# Белоруч — униатская церковь · Минский уезд
+# Индекс метрических записей 1819–1823. Проект «Янка | Janka».
+
+Как пользоваться: загрузите этот файл в Claude, ChatGPT или другой ИИ и задавайте вопросы,
+например: «Найди все браки 1819–1823 годов и посчитай, из каких деревень были женихи и невесты».
+
+Что внутри: три таблицы в формате CSV (разделитель — запятая).
+- Крещения: дата (ГГГГ-ММ-ДД), пол (С — сын, Д — дочь), имя ребёнка, родители, фамилия как в книге,
+  деревня, восприемники (кумовья).
+- Браки: жених и невеста (М — молодой/ая, В — вдовец/вдова, Д — девица), откуда, свидетели.
+- Погребения: умерший, возраст, деревня.
+- «Лист»: номер дела и лист или кадр, напр. «НИАБ 136-13-1363, л. 81» — архив, фонд-опись-дело и лист.
+- «(?)» — неуверенное чтение. Имена даны так, как в книге: по-польски, по-русски или в обеих формах.
+
+## Крещения
+№,Лист,Дата,Год,Пол,Имя ребёнка,Имя при миропомазании,Отец,Мать,Фамилия (как в книге),Деревня / откуда кумовья,Восприемник,Восприемница,Дата рождения
+
+## Браки
+№,Лист,Дата,Год,Жених,Отец жениха,Жених: М/В,Невеста,Отец невесты,Невеста: Д/В,Жених откуда,Невеста откуда,Свидетели,Священник
+1,"НИАБ 136-13-1363, л. 81",1819-01-17,1819,"Hryszko, syn Ostapa(?) Matusewicz",,М,"Jahnieszka, c. Jana Paszkowska",,Д,?,Lisin,Jakub Wołkowicz; Bazyl Ciechanowicz,"X. Ludwik Rattkowski, парох"
+2,"НИАБ 136-13-1363, л. 81",1819-01-26,1819,"Teodor, syn Teodora Jakimczyk(?)",,М,"Jahnieszka, c. Romana Michalczyk(?)",,Д,?,Majan,Dziemian Batura; Karpiej Dziedziała(?),"X. Ludwik Rattkowski, парох"
+3,"НИАБ 136-13-1363, л. 81об",1819-02-02,1819,"Teodor, syn Bazylego Hulis",,М,"Apolonja, c. Kondrata Bielawska(?)",,Д,?,zaśc. Hłybie(?),Stefan Dzienisowicz; Gabryel Dzienisowicz,"X. Ludwik Rattkowski, парох"
+4,"НИАБ 136-13-1363, л. 81об",1819-02-09,1819,"Gabryel, syn Leona Hordziejewski(?)",,М,"Marjanna, c. Marcina Małyj(?)",,Д,?,Majan,Fabian Hulis; Daniło Hulis,"X. Ludwik Rattkowski, парох"
+5,"НИАБ 136-13-1363, л. 81об",1819-02-09,1819,"Jan, syn Atanazego Hulis",,М,"Teresa, c. Wasilego Tarasewicz(?)",,Д,Białłorucz,Białłorucz,Fabian Hulis; Felicjan Witaszko(?),"X. Ludwik Rattkowski, парох"
+6,"НИАБ 136-13-1363, л. 81об–82",1819-06-17,1819,"Filip, syn Jakima Adamowicz",,В,"Franciszka, c. Leona Małyj(?)",,В,?,Łukawka(?),Jan Matusewicz; Teodor Barszczewski(?),"X. Ludwik Rattkowski, парох"
+7,"НИАБ 136-13-1363, л. 82",1819-07-13,1819,"Roman, syn Jana Murakiewicz(?)",,В,"Krystyna, c. Leona Wierzbicka(?)",,В,?,Maćków(?),Bazyl Ciechanowicz; Łukian Andrzejczyk(?),"X. Ludwik Rattkowski, парох"
+8,"НИАБ 136-13-1363, л. 82",1819-08-10,1819,"Aleksander, syn Kondrata Bystryk",,М,"Teodora, c. Maksima Ahiejczyk(?)",,Д,?,Maćków(?),Bazyl Ciechanowicz; Mikołaj Matusewicz,"X. Ludwik Rattkowski, парох"
+9,"НИАБ 136-13-1363, л. 82",1819-09-21,1819,"Symon, syn Bazylego Ciechanowicz",,М,"Marianna, c. Romana Murakiewicz(?)",,Д,?,Maćków(?),Sebestyan Matusewicz; Mikołaj Matusewicz,"X. Ludwik Rattkowski, парох"
+10,"НИАБ 136-13-1363, л. 82–82об",1819-10-17,1819,"Michał, syn Piotra Soranowicz(?)",,М,"Anna, c. Hryszki Małyj(?)",,Д,Lisin,Łukaw…(?),Michał Aksinowicz(?); Andrzej Moralewski(?),"X. Ludwik Rattkowski, парох"
+11,"НИАБ 136-13-1363, л. 82об",1819-10-26,1819,"Adam, syn Jana Kunicki(?)",,М,"Teodora, c. Demiana Batura",,Д,?,Majan,Dziemian Batura; Stefan Dziedziula(?),"X. Ludwik Rattkowski, парох"
+12,"копии 1820 г., л. 18",1820-01-24,1820,Symon Jozanowicz(?),,В,Magdalena Malcówna(?),,Д,?,Lebowaki(?),Maciej Mazulewski(?); Józef Aksinowicz,"X. Ludwik Rattkowski, парох"
+13,"копии 1820 г., л. 18",1820-07-15(?),1820,Hryszka Abramowicz,,М,Marjanna Maciaszkowa(?),,В(?),?,Hrynkiewicze(?),Jan Simiewicz(?); Teodor Dawkowski(?),"X. Tadeusz Rattkowski, коадъютор"
+14,"копии 1820 г., л. 18",1820-08-22,1820,Jan Dziedziula,,М,Teresa Barszczewska(?),,Д,?,Łysa Góra,Symon Dziedziula; Jakub Dziedziula,"X. Tadeusz Rattkowski, коадъютор"
+15,"копии 1820 г., л. 18об",1820-09-05,1820,Adam Hryntkiewicz(?),,М,Anna Szybicka(?),,Д,м. Белоручь,м. Белоручь,Cyprian Subotka; Kazimierz Abramowicz,"X. Tadeusz Rattkowski, коадъютор"
+16,"копии 1820 г., л. 18об",1820-09-12,1820,Dominik Białawski,,М,Helena Wardomska(?),,Д,м. Белоручь,м. Белоручь,Cyprian Subotka; Klemens Białawski,"X. Tadeusz Rattkowski, коадъютор"
+17,"копии 1820 г., л. 18об",1820-10-03,1820,Jan Cyprzyński(?),,М,Uliana Mołczyk(?),,Д,Majany(?),Majany(?),Mateusz Matusewicz; Józef Sylistrowski(?),"X. Tadeusz Rattkowski, коадъютор"
+18,"копии 1820 г., л. 18об",1820-11-07,1820,Michał Kalenkowicz(?),,М,Apolonia Matusewiczowa,,В(?),Majany(?),Majany(?),Mateusz Matusewicz; Jan Subotka,"X. Tadeusz Rattkowski, коадъютор"
+19,"копии 1820 г., л. 19",1820-11-07,1820,Daniel Hulis,,М,Apolonia Szydłowska,,Д,м. Белоручь,м. Белоручь,Józef Wielicko; Kazimierz Abramowicz,"X. Tadeusz Rattkowski, коадъютор"
+20,"копии 1820 г., л. 19",1820-11-07,1820,Jan Murawski(?),,М,Apolonia Szybicka,,Д,Leśno(?),zaśc. Dubnia,Karpiej Hankiewicz; Michał Aksinowicz,"X. Tadeusz Rattkowski, коадъютор"
+21,"копии 1820 г., л. 19",1820-11-07,1820,Onufry Andrzejewicz(?),,М,Petronela Szybicka,,Д,?,Łuhawka(?),Teodor Barto(?); Konstanty Subotka,"X. Ludwik Rattkowski, парох"
+22,"копии 1822 г., л. 50",1822-01-12,1822,"Atanazy, syn Bazylego Hulis",,В,Agata Malinowska(?),,В,м. Белоручь(?),?,Tadeusz Chotkowski; Łukasz Szostakiewicz(?) (м. Белоручь),"X. Ludwik Rattkowski, парох"
+23,"копии 1822 г., л. 50",1822-08-19,1822,"Prokop, syn Jana Awruskiewicz(?)",,М,Agata Wardańska(?),,Д,пар. Минская,rodem z Lisin(?),Mateusz Matusewicz; Felicjan Witkowski,"X. Ludwik Rattkowski, парох"
+24,"копии 1822 г., л. 50–50об",1822-06-29,1822,"Jan, syn Wasila Druzkiewicz(?)",,В,"Fruzyna, c. Macieja Kunowska(?)",,В,"zaśc. Dud(?), пар. Буцевичская",Mierkowicze(?),JP Antoni Drozdowski; Jan Kuras(?),"X. Tadeusz Rattkowski, коадъютор"
+25,"копии 1822 г., л. 50об",1822-10-08,1822,"Piotr, syn Leona Gierynow(?)",,М,"Barbara, c. Jakuba Maciażyk(?)",,Д,Mojan(?),Mojan(?),Paweł Zacharewski; Mateusz Matusewicz,"X. Tadeusz Rattkowski, коадъютор"
+26,"копии 1822 г., л. 50об",1822-11-05,1822,"Konstanty, syn Symona Hulis",,М,"Dorota, c. Wasila Łobatych(?)",,Д,zaśc. Dubnia(?),Maczan(?),—,"X. Ludwik Rattkowski, парох"
+27,"копии 1822 г., л. 50об–51",1822-11-05,1822,"Michał, syn Jakuba Abramowicz",,В(?),"Paraska, c. Jana Hołatów(?)",,Д,Mojan(?),Siemkowo(?) (= Семково?),—,"X. Ludwik Rattkowski, парох"
+28,"копии 1823 г., л. 136",1823-01-11,1823,"Aleksander, syn Michała Dziedziuli",,М,"Zienia, c. Wasila Kunieckiego",,Д,Muzyn(?),Muzyn(?),Sy… Zaszkiewicz; Teodor Kurjanowicz,X. Ludwik Rattkowski
+29,"копии 1823 г., л. 136",1823-02-11,1823,"Arciom, syn Michała Rytkowicza",,М,"Łucja, c. Kondrata Sysiewicza",,Д,Łukowski(?),Łukowski(?),Jan Sobotka; Jan Klimentowicz,X. Ludwik Rattkowski
+30,"копии 1823 г., л. 136об",1823-06-02,1823,"Karp(?), syn Michała Olechnowicza",,М,"Anna, c. Jana Kozmińskiego(?)",,Д,Mastowicze (= Масловичи?),Mastowicze (= Масловичи?),Gabriel Hordziejewski; Andrzej Zacharzewski,X. Ludwik Rattkowski
+31,"копии 1823 г., л. 136об",1823-06-02,1823,"Matwiej(?), syn Antoniego Suwika",,М,Apolonia Zacharewska,,В,Białłorucz(?),Białłorucz(?),Leon Jankowski; Jan Abramowicz,X. Ludwik Rattkowski
+32,"копии 1823 г., л. 136об",1823-06-04,1823,"Anton, syn Ignacego Protasa",,В,"Franna, c. Anny Sokołów(?)",,Д,Zelarowicze(?),Zelarowicze(?),Bazyli Ciechanowicz; Teodor Matuszko,X. Ludwik Rattkowski
+33,"копии 1823 г., л. 136об",1823-07-08,1823,"Józef(?), syn Michała Zienkiewicza",,М,Teresa Cudziwiczowa(?),,В,Łukowski(?),Łukowski(?),Bazyli Toukacz; Hieronim Iwankiewicz(?),X. Ludwik Rattkowski
+34,"копии 1823 г., л. 137",1823-10-04,1823,"Matwiej, syn Stefana Hulisa",,М,"Tekla, c. Jana Matusewicza",,В,Miasłowicze(?),Miasłowicze(?),Marcin Bałanowicz; Krzysztof Hulis,X. Ludwik Rattkowski
+35,"копии 1823 г., л. 137",1823-10-04,1823,"Łukasz, syn Ławryna Bielawskiego",,М,"Magdalena, c. Benedykta Subotka",,Д,Oleksica(?),Oleksica(?),Andrzej Mackiewicz; Józef Iwański,X. Ludwik Rattkowski
+36,"копии 1823 г., л. 137",1823-10-10(?),1823,"Józef, syn Pawła Hołodajła(?)",,М,"Tekla, c. Adama Wardańskiego(?)",,Д,Brzozów(?),Brzozów(?),Cyprian Sobotka; Adam Hranko,X. Ludwik Rattkowski
+37,"копии 1823 г., л. 137",1823-10-19(?),1823,"Teofil(?), syn Macieja Wołoska",,М,"Agata, c. Wasila Białawskiego",,Д,?,Hłybie(?),Jan Mazowski(?); Tadeusz Chotkowski,X. Ludwik Rattkowski
+38,"копии 1823 г., л. 137об",1823-10-24,1823,"Klemens, syn Bazylego Hulisa",,В,"Eudokia, c. Zacharyi Zacharewskiego",,В,Brzozów(?),Brzozów(?),Antoni Anarowski; Fabian Hulis,X. Ludwik Rattkowski
+39,"копии 1823 г., л. 137об",1823-11-14,1823,"Maciej, syn Antoniego Dziedziuli",,М,"Agata, c. Michała Kunieckiego(?)",,Д,Muzyn(?),Muzyn(?),Joachim Kunicki(?); Teodor Dziedziula,X. Ludwik Rattkowski
+
+## Погребения
+№,Лист,Дата,Год,Пол,Умерший,Возраст,Деревня,Дата погребения,Причина смерти,Где погребён
+

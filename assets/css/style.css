@@ -459,3 +459,20 @@ th { font-size: 11px; }
 .welcome img { height: 230px; width: auto; max-width: 70%; object-fit: contain; }
 .welcome h2 { margin: 4px 0 0; font: 400 24px/1.25 var(--serif); }
 .welcome p { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--muted); max-width: 260px; }
+/* карточка места: цифры по последнему документу — компактнее, чем у храмов */
+.stats.vst { padding: 6px 0; gap: 6px; }
+.stats.vst dd { font-size: 17px; }
+.stats.vst dt { font-size: 11px; }
+.stats.vst + .byrev { margin-top: -9px; font-size: 11px; }
+
+/* документы места — строкой лет */
+.revs > .ylist { display: flex; flex-wrap: nowrap; white-space: nowrap; overflow: hidden; font: 14px/1.5 var(--sans); }
+.ylist .y { cursor: default; }
+.ylist .y.gap::before, .ylist .y.gap + .y::before { content: none !important; }
+.ylist .y.gap { padding: 0 6px; }
+.ylist .y.n { padding-left: 8px; font-size: 12.5px; }
+.ylist .y + .y:not(.n)::before { content: '·'; padding: 0 6px; color: #B9AE98; text-decoration: none; display: inline-block; }
+.ylist .y.idx { color: var(--teal); font-weight: 600; }
+.ylist .y.ex { color: var(--muted); }
+.ylist .y.lost { color: #B9AE98; text-decoration: line-through; }
+.ylist .y.gap, .ylist .y.n { color: var(--muted); font-weight: 400; }

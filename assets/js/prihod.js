@@ -238,14 +238,14 @@
     $('readout').classList.add('on');
   });
   $('series').addEventListener('mouseleave', () => { $('readout').textContent = defaultRead; $('readout').classList.remove('on'); });
-  const step = (y1 - y0) > 40 ? 10 : 5;
+  const step = (y1 - y0) > 40 ? 10 : (y1 - y0) > 12 ? 5 : 1;
   const ticks = []; for (let y = Math.ceil(y0 / step) * step; y <= y1; y += step) ticks.push(y);
   $('axis').innerHTML = ticks.map((y) => `<span style="left:${((y - y0 + 0.5) / (y1 - y0 + 1) * 100).toFixed(1)}%">${y}</span>`).join('');
 
   /* таблица записей */
   $('records-sec').hidden = false;
   $('rq').placeholder = t('searchPh'); $('rq-label').textContent = t('searchPh');
-  let tab = 'kreshchenija'; let per = 50; let page = 0;
+  let tab = TYPES.find((tp) => recs[tp].length) || 'kreshchenija'; let per = 50; let page = 0;   /* первая вкладка, где есть записи (у Белоруча — только браки) */
   try { per = +(localStorage.getItem('janka-per') || 50); } catch (e) {}
   $('tabs').innerHTML = TYPES.map((tp) => `<button type="button" role="tab" data-tp="${tp}" aria-selected="${tp === tab}">${esc(t(TYPE_KEY[tp]))}</button>`).join('');
   $('tabs').addEventListener('click', (e) => {

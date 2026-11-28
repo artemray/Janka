@@ -1237,5 +1237,32 @@
   "page": true,
   "alt": "Налибоки Налібакі Nalibaki Naliboki Налибокский костёл Налибоцкая волость",
   "selective": true
+ },
+ {
+  "id": "bielaruc",
+  "name": {
+   "ru": "Белоруч",
+   "be": "Беларуч",
+   "en": "Biełaruč"
+  },
+  "church": {
+   "ru": "Белоручская церковь",
+   "be": "Беларуцкая царква",
+   "en": "Church of Biełaruč"
+  },
+  "rite": "east",
+  "lat": 54.119272,
+  "lng": 27.597669,
+  "coverage": 1,
+  "years": "1819–1823",
+  "stats": {
+   "b": 0,
+   "m": 39,
+   "d": 0
+  },
+  "icon": "img/bielaruc-icon.webp",
+  "page": true,
+  "alt": "Белоруч Беларуч Biełaruč Белоручи Беларучы Białaručy Białorucze Белоручская церковь",
+  "selective": true
  }
 ]
