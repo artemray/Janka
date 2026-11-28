@@ -7,9 +7,9 @@
    "en": "Samachvałavičy"
   },
   "church": {
-   "ru": "Свято-Духовская церковь, униатская",
-   "be": "Царква Святога Духа, уніяцкая",
-   "en": "Church of the Holy Spirit, Uniate"
+   "ru": "Свято-Духовская церковь",
+   "be": "Царква Святога Духа",
+   "en": "Church of the Holy Spirit"
   },
   "rite": "east",
   "lat": 53.7398,
@@ -59,9 +59,9 @@
    "en": "Pryłuki"
   },
   "church": {
-   "ru": "Свято-Духовская церковь, униатская",
-   "be": "Царква Святога Духа, уніяцкая",
-   "en": "Church of the Holy Spirit, Uniate"
+   "ru": "Свято-Духовская церковь",
+   "be": "Царква Святога Духа",
+   "en": "Church of the Holy Spirit"
   },
   "rite": "east",
   "lat": 53.7861,
@@ -85,9 +85,9 @@
    "en": "Kijaviec"
   },
   "church": {
-   "ru": "Киевецкая приходская церковь, униатская",
-   "be": "Кіявецкая парафіяльная царква, уніяцкая",
-   "en": "Kijaviec parish church, Uniate"
+   "ru": "Киевецкая приходская церковь",
+   "be": "Кіявецкая парафіяльная царква",
+   "en": "Kijaviec parish church"
   },
   "rite": "east",
   "lat": 53.9836,
@@ -111,9 +111,9 @@
    "en": "Zamastočča"
   },
   "church": {
-   "ru": "Свято-Николаевская церковь, униатская",
-   "be": "Царква Святога Мікалая, уніяцкая",
-   "en": "Church of St Nicholas, Uniate"
+   "ru": "Свято-Николаевская церковь",
+   "be": "Царква Святога Мікалая",
+   "en": "Church of St Nicholas"
   },
   "rite": "east",
   "lat": 53.8208,
@@ -137,9 +137,9 @@
    "en": "Siennica"
   },
   "church": {
-   "ru": "Свято-Покровская церковь, униатская",
-   "be": "Царква Пакрова Багародзіцы, уніяцкая",
-   "en": "Church of the Protection of the Theotokos, Uniate"
+   "ru": "Свято-Покровская церковь",
+   "be": "Царква Пакрова Багародзіцы",
+   "en": "Church of the Protection of the Theotokos"
   },
   "rite": "east",
   "lat": 53.82724,
@@ -163,9 +163,9 @@
    "en": "Kojdanava"
   },
   "church": {
-   "ru": "Покровская церковь, униатская",
-   "be": "Царква Пакрова Багародзіцы, уніяцкая",
-   "en": "Church of the Protection, Uniate"
+   "ru": "Покровская церковь",
+   "be": "Царква Пакрова Багародзіцы",
+   "en": "Church of the Protection"
   },
   "rite": "east",
   "lat": 53.6847,
@@ -189,9 +189,9 @@
    "en": "Rudzica"
   },
   "church": {
-   "ru": "Преображенская церковь, униатская",
-   "be": "Царква Праабражэння Гасподняга, уніяцкая",
-   "en": "Church of the Transfiguration, Uniate"
+   "ru": "Преображенская церковь",
+   "be": "Царква Праабражэння Гасподняга",
+   "en": "Church of the Transfiguration"
   },
   "rite": "east",
   "lat": 53.66,
@@ -215,9 +215,9 @@
    "en": "Haruciški"
   },
   "church": {
-   "ru": "Петропавловская церковь, униатская",
-   "be": "Царква Святых Пятра і Паўла, уніяцкая",
-   "en": "Church of Saints Peter and Paul, Uniate"
+   "ru": "Петропавловская церковь",
+   "be": "Царква Святых Пятра і Паўла",
+   "en": "Church of Saints Peter and Paul"
   },
   "rite": "east",
   "lat": 53.76506,
@@ -241,9 +241,9 @@
    "en": "Navasady"
   },
   "church": {
-   "ru": "Покровская церковь, униатская",
-   "be": "Царква Пакрова Багародзіцы, уніяцкая",
-   "en": "Church of the Protection of the Theotokos, Uniate"
+   "ru": "Покровская церковь",
+   "be": "Царква Пакрова Багародзіцы",
+   "en": "Church of the Protection of the Theotokos"
   },
   "rite": "east",
   "lat": 53.802495,
@@ -267,9 +267,9 @@
    "en": "Litviany"
   },
   "church": {
-   "ru": "Литвянская церковь, униатская",
-   "be": "Літвянская царква, уніяцкая",
-   "en": "Litviany church, Uniate"
+   "ru": "Литвянская церковь",
+   "be": "Літвянская царква",
+   "en": "Litviany church"
   },
   "rite": "east",
   "lat": 53.51,
@@ -293,9 +293,9 @@
    "en": "Stańkava"
   },
   "church": {
-   "ru": "Петропавловская церковь, униатская",
-   "be": "Царква Святых Пятра і Паўла, уніяцкая",
-   "en": "Church of Saints Peter and Paul, Uniate"
+   "ru": "Петропавловская церковь",
+   "be": "Царква Святых Пятра і Паўла",
+   "en": "Church of Saints Peter and Paul"
   },
   "rite": "east",
   "lat": 53.6292,
@@ -319,9 +319,9 @@
    "en": "Čyki"
   },
   "church": {
-   "ru": "Иоанно-Предтеченская, униатская",
-   "be": "Царква Яна Прадцечы, уніяцкая",
-   "en": "St John the Baptist, Uniate"
+   "ru": "Иоанно-Предтеченская",
+   "be": "Царква Яна Прадцечы",
+   "en": "St John the Baptist"
   },
   "rite": "east",
   "lat": 53.798168,
@@ -345,9 +345,9 @@
    "en": "Staraje Sialo"
   },
   "church": {
-   "ru": "Рождество-Богородичная, униатская",
-   "be": "Нараджэння Багародзіцы, уніяцкая",
-   "en": "Nativity of the Theotokos, Uniate"
+   "ru": "Рождество-Богородичная",
+   "be": "Нараджэння Багародзіцы",
+   "en": "Nativity of the Theotokos"
   },
   "rite": "east",
   "lat": 53.889521,
@@ -371,9 +371,9 @@
    "en": "Vickaŭščyna"
   },
   "church": {
-   "ru": "Рождество-Богородичная церковь, униатская",
-   "be": "Царква Нараджэння Багародзіцы, уніяцкая",
-   "en": "Church of the Nativity of the Theotokos, Uniate"
+   "ru": "Рождество-Богородичная церковь",
+   "be": "Царква Нараджэння Багародзіцы",
+   "en": "Church of the Nativity of the Theotokos"
   },
   "rite": "east",
   "lat": 53.719826,
@@ -397,9 +397,9 @@
    "en": "Trascianiec"
   },
   "church": {
-   "ru": "Свято-Николаевская церковь, униатская",
-   "be": "Царква Святога Мікалая, уніяцкая",
-   "en": "Church of St Nicholas, Uniate"
+   "ru": "Свято-Николаевская церковь",
+   "be": "Царква Святога Мікалая",
+   "en": "Church of St Nicholas"
   },
   "rite": "east",
   "lat": 53.840106,
@@ -423,9 +423,9 @@
    "en": "Krysava"
   },
   "church": {
-   "ru": "Вознесенская церковь, униатская",
-   "be": "Царква Ушэсця Гасподняга, уніяцкая",
-   "en": "Church of the Ascension, Uniate"
+   "ru": "Вознесенская церковь",
+   "be": "Царква Ушэсця Гасподняга",
+   "en": "Church of the Ascension"
   },
   "rite": "east",
   "lat": 53.68,
@@ -449,9 +449,9 @@
    "en": "Hatava"
   },
   "church": {
-   "ru": "Свято-Духовская церковь, униатская",
-   "be": "Царква Святога Духа, уніяцкая",
-   "en": "Church of the Holy Spirit, Uniate"
+   "ru": "Свято-Духовская церковь",
+   "be": "Царква Святога Духа",
+   "en": "Church of the Holy Spirit"
   },
   "rite": "east",
   "lat": 53.7886,
@@ -475,9 +475,9 @@
    "en": "Daniłavičy"
   },
   "church": {
-   "ru": "Даниловичская каплица, униатская (филия)",
-   "be": "Данілавіцкая капліца, уніяцкая (філія)",
-   "en": "Daniłavičy chapel, Uniate (filial)"
+   "ru": "Даниловичская каплица (филия)",
+   "be": "Данілавіцкая капліца (філія)",
+   "en": "Daniłavičy chapel (filial)"
   },
   "rite": "east",
   "lat": 53.616781,
@@ -501,9 +501,9 @@
    "en": "Voziera"
   },
   "church": {
-   "ru": "униатская",
-   "be": "уніяцкая",
-   "en": "Uniate"
+   "ru": "Езерская церковь",
+   "be": "Езерская царква",
+   "en": "Voziera church"
   },
   "rite": "east",
   "lat": 53.632175,
@@ -527,9 +527,9 @@
    "en": "Haradzišča"
   },
   "church": {
-   "ru": "Николаевская церковь, униатская",
-   "be": "Царква Святога Мікалая, уніяцкая",
-   "en": "Church of St Nicholas, Uniate"
+   "ru": "Николаевская церковь",
+   "be": "Царква Святога Мікалая",
+   "en": "Church of St Nicholas"
   },
   "rite": "east",
   "lat": 53.830581,
@@ -553,9 +553,9 @@
    "en": "Minsk, Holy Spirit"
   },
   "church": {
-   "ru": "Базилианский монастырь, униатская",
-   "be": "Базыльянскі манастыр, уніяцкая",
-   "en": "Basilian monastery, Uniate"
+   "ru": "Базилианский монастырь",
+   "be": "Базыльянскі манастыр",
+   "en": "Basilian monastery"
   },
   "rite": "east",
   "lat": 53.904015,
@@ -579,9 +579,9 @@
    "en": "Koski"
   },
   "church": {
-   "ru": "Аннинская церковь, православная",
-   "be": "Ганнінская царква, праваслаўная",
-   "en": "St Anne's church, Orthodox"
+   "ru": "Аннинская церковь",
+   "be": "Ганнінская царква",
+   "en": "St Anne's church"
   },
   "rite": "east",
   "lat": 53.668176,
@@ -605,9 +605,9 @@
    "en": "Minsk, Holy Trinity"
   },
   "church": {
-   "ru": "Монастырь базилианок, униатская",
-   "be": "Манастыр базыльянак, уніяцкая",
-   "en": "Basilian convent, Uniate"
+   "ru": "Монастырь базилианок",
+   "be": "Манастыр базыльянак",
+   "en": "Basilian convent"
   },
   "rite": "east",
   "lat": 53.9079,
@@ -631,9 +631,9 @@
    "en": "Minsk, Resurrection"
   },
   "church": {
-   "ru": "Воскресенская церковь, униатская",
-   "be": "Уваскрасенская царква, уніяцкая",
-   "en": "Church of the Resurrection, Uniate"
+   "ru": "Воскресенская церковь",
+   "be": "Уваскрасенская царква",
+   "en": "Church of the Resurrection"
   },
   "rite": "east",
   "lat": 53.9068,
@@ -792,9 +792,9 @@
    "en": "Dryčyn"
   },
   "church": {
-   "ru": "Дричинская церковь, униатская",
-   "be": "Дрычынская царква, уніяцкая",
-   "en": "Dryčyn church, Uniate"
+   "ru": "Дричинская церковь",
+   "be": "Дрычынская царква",
+   "en": "Dryčyn church"
   },
   "rite": "east",
   "lat": 53.572081,
@@ -818,9 +818,9 @@
    "en": "Dukora, St Elijah"
   },
   "church": {
-   "ru": "Ильинская церковь, униатская",
-   "be": "Ільінская царква, уніяцкая",
-   "en": "St Elijah, Uniate"
+   "ru": "Ильинская церковь",
+   "be": "Ільінская царква",
+   "en": "St Elijah"
   },
   "rite": "east",
   "lat": 53.669338,
@@ -844,9 +844,9 @@
    "en": "Jačonka"
   },
   "church": {
-   "ru": "Яченская церковь, униатская",
-   "be": "Яценская царква, уніяцкая",
-   "en": "Jačonka church, Uniate"
+   "ru": "Яченская церковь",
+   "be": "Яценская царква",
+   "en": "Jačonka church"
   },
   "rite": "east",
   "lat": 53.572027,
@@ -870,9 +870,9 @@
    "en": "Dukora, Peter & Paul"
   },
   "church": {
-   "ru": "Петропавловская церковь, униатская",
-   "be": "Петрапаўлаўская царква, уніяцкая",
-   "en": "SS Peter and Paul, Uniate"
+   "ru": "Петропавловская церковь",
+   "be": "Петрапаўлаўская царква",
+   "en": "SS Peter and Paul"
   },
   "rite": "east",
   "lat": 53.67,
@@ -896,9 +896,9 @@
    "en": "Smilavičy, Assumption"
   },
   "church": {
-   "ru": "Успенская церковь, униатская",
-   "be": "Успенская царква, уніяцкая",
-   "en": "Church of the Assumption, Uniate"
+   "ru": "Успенская церковь",
+   "be": "Успенская царква",
+   "en": "Church of the Assumption"
   },
   "rite": "east",
   "lat": 53.752,
@@ -922,9 +922,9 @@
    "en": "Smilavičy, St George"
   },
   "church": {
-   "ru": "Юрьевская церковь, униатская",
-   "be": "Юр'еўская царква, уніяцкая",
-   "en": "Church of St George, Uniate"
+   "ru": "Юрьевская церковь",
+   "be": "Юр'еўская царква",
+   "en": "Church of St George"
   },
   "rite": "east",
   "lat": 53.7514,
@@ -948,9 +948,9 @@
    "en": "Volma"
   },
   "church": {
-   "ru": "Покровская церковь, униатская",
-   "be": "Пакроўская царква, уніяцкая",
-   "en": "Church of the Intercession, Uniate"
+   "ru": "Покровская церковь",
+   "be": "Пакроўская царква",
+   "en": "Church of the Intercession"
   },
   "rite": "east",
   "lat": 53.888478,
@@ -974,9 +974,9 @@
    "en": "Zazierje"
   },
   "church": {
-   "ru": "Покровская церковь, униатская",
-   "be": "Пакроўская царква, уніяцкая",
-   "en": "Church of the Intercession, Uniate"
+   "ru": "Покровская церковь",
+   "be": "Пакроўская царква",
+   "en": "Church of the Intercession"
   },
   "rite": "east",
   "lat": 53.659,
@@ -1000,9 +1000,9 @@
    "en": "Lešnica"
   },
   "church": {
-   "ru": "Лешницкая церковь, униатская",
-   "be": "Лешніцкая царква, уніяцкая",
-   "en": "Lešnica church, Uniate"
+   "ru": "Лешницкая церковь",
+   "be": "Лешніцкая царква",
+   "en": "Lešnica church"
   },
   "rite": "east",
   "lat": 53.725797,

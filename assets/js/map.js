@@ -190,7 +190,8 @@
     const finds = (data.finds || []);
     const f = finds.length ? finds[factIndex % finds.length] : null;
     const stats = `<dl class="stats">${['b', 'm', 'd'].map((k) => `<div><dt>${esc(t(k))}</dt><dd${p.stats ? '' : ' class="nil"'}>${p.stats && p.stats[k] != null ? p.stats[k].toLocaleString('ru-RU') : '—'}</dd></div>`).join('')}</dl>`;
-    card.innerHTML = `
+    card.classList.toggle('has-icon', !!p.icon);
+    card.innerHTML = `${p.icon ? `<span class="cicon" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"><img src="${esc(p.icon)}" alt=""${!p.coverage ? ' style="filter:grayscale(1)"' : ''}></span>` : ''}
       <div><h2 class="ttl"><svg class="ti" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" style="color:${!p.coverage ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>${esc(pick(p.name))}</h2><span class="church">${esc(pick(p.church))}</span></div>
       <span class="status"><span class="dot" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"></span><span class="st">${esc(status)}${p.years ? ` · <span class="yrs-c">${esc(p.years)}</span>` : ''}</span></span>
       ${stats}
@@ -198,6 +199,14 @@
         <div class="qpop" role="dialog" aria-label="${esc(pick(f.tag))}"><div class="qtop"><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}">${esc(pick(f.tag))}</b><span>${esc(f.date)}</span><button type="button" class="next-fact" title="${esc(t('anotherT'))}" aria-label="${esc(t('anotherT'))}">${esc(t('another'))}</button></div><p>${esc(pick(f.long) || pick(f.text))}</p><span class="qsrc">${esc(f.source)}</span></div></figure>` : ''}
       ${!f && p.listStats ? `<figure class="quote"><figcaption><span class="fc"><b class="tag-fact">${esc(t('listsOnly'))}</b><span class="fd">&nbsp;· ${esc(p.listStats.year)}</span></span></figcaption><blockquote>${esc(LANG === 'en' ? `${p.listStats.people.toLocaleString('en')} parishioners in ${p.listStats.hh} households, ${p.listStats.places} places — by name, age and household.` : LANG === 'be' ? `${p.listStats.people.toLocaleString('ru-RU')} парафіян у ${p.listStats.hh} дварах, ${p.listStats.places} населеных пунктаў — з імёнамі, узростам і дварамі.` : `${p.listStats.people.toLocaleString('ru-RU')} прихожан в ${p.listStats.hh} дворах, ${p.listStats.places} населённых пунктов — с именами, возрастом и дворами.`)}</blockquote></figure>` : ''}
       ${p.page ? `<a class="btn-line" href="prihod.html?p=${encodeURIComponent(p.id)}">${esc(t('openParish'))}</a>` : ''}`;
+    /* длинное название не переносится: уменьшаем шрифт, чтобы поместилось рядом со значком */
+    const h = card.querySelector('h2.ttl');
+    if (h) {
+      const cs = getComputedStyle(h), avail = h.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+      const rg = document.createRange(); rg.selectNodeContents(h);
+      let fs = parseFloat(cs.fontSize);
+      while (rg.getBoundingClientRect().width > avail && fs > 18) { fs -= 1; h.style.fontSize = fs + 'px'; }
+    }
     const q = card.querySelector('.quote');
     if (q) {
       /* полный текст находки — при наведении, по фокусу или касанию */
@@ -216,6 +225,7 @@
 
   function renderVillage(v) {
     const card = document.getElementById('card');
+    card.classList.remove('has-icon');
     const revs = v.revisions || [];
     const done = revs.filter((r) => r.state === 'indexed');
     const last = done[done.length - 1];
