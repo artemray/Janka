@@ -1172,9 +1172,9 @@
  {
   "id": "tamasevicy",
   "name": {
-   "ru": "Томашевичи и Бохоны",
-   "be": "Тамашэвічы і Бохоны",
-   "en": "Tamaševičy i Bochony"
+   "ru": "Томашевичи",
+   "be": "Тамашэвічы",
+   "en": "Tamaševičy"
   },
   "kind": {
    "ru": "застенок",
@@ -1217,7 +1217,49 @@
    }
   ],
   "page": true,
-  "alt": "Томашевичи Бохоны Тамашэвічы Tomaszewicze Bochony Tamaševičy",
+  "alt": "Томашевичи Тамашэвічы Tomaszewicze Tamaševičy",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "bochony",
+  "name": {
+   "ru": "Бохоны",
+   "be": "Бохоны",
+   "en": "Bochony"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.644017,
+  "lng": 27.521452,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "dup": true,
+    "state": "indexed",
+    "n": 16,
+    "households": 16,
+    "m": 16,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Бохоны Bochony",
   "owner": {
    "year": 1765,
    "ru": "Радзивиллы",
@@ -1394,11 +1436,11 @@
   }
  },
  {
-  "id": "rabunievicy",
+  "id": "sabunievicy",
   "name": {
-   "ru": "Рабуневичи (Шабуневичи)",
-   "be": "Рабуневічы (Шабуневічы)",
-   "en": "Rabunievičy (Šabunievičy)"
+   "ru": "Шабуневичи",
+   "be": "Шабуневічы",
+   "en": "Šabunievičy"
   },
   "kind": {
    "ru": "застенок",
@@ -1441,7 +1483,7 @@
    }
   ],
   "page": true,
-  "alt": "Рабуневичи Шабуневичи Рабуневічы Rabuniewicze Szabuniewicze Rabunievičy Шабуневичи Шабуневічы Szabuniewicze Šabunievičy",
+  "alt": "Шабуневичи Шабуневічы Szabuniewicze Szabunie Šabunievičy Rabuniewicze",
   "owner": {
    "year": 1765,
    "ru": "Радзивиллы",
@@ -1450,16 +1492,16 @@
   }
  },
  {
-  "id": "viazynskaja",
+  "id": "vaniukouscyna",
   "name": {
-   "ru": "Ванюковщина и Жмаки",
-   "be": "Ванюкоўшчына і Жмакі",
-   "en": "Vaniukoŭščyna i Žmaki"
+   "ru": "Ванюковщина",
+   "be": "Ванюкоўшчына",
+   "en": "Vaniukoŭščyna"
   },
   "kind": {
-   "ru": "застенки Вязынского ключа",
-   "be": "засценкі Вязынскага ключа",
-   "en": "hamlets of the Viazyn estate"
+   "ru": "застенок Вязынского ключа",
+   "be": "засценак Вязынскага ключа",
+   "en": "hamlet of the Viazyn estate"
   },
   "lat": 53.667072,
   "lng": 27.478129,
@@ -1475,9 +1517,9 @@
      "en": "inv. 1765"
     },
     "state": "indexed",
-    "n": 6,
+    "n": 4,
     "households": 0,
-    "m": 6,
+    "m": 4,
     "f": 0
    },
    {
@@ -1497,7 +1539,64 @@
    }
   ],
   "page": true,
-  "alt": "Вязынская волость Ванюковщина Змаки Wiazyński Wiazyńska Waniukowszczyzna Zmaki Жмаки Жмакі Żmaki Žmaki Вязынская волость",
+  "alt": "Ванюковщина Ванюкоўшчына Waniukowszczyzna Vaniukoŭščyna Вязынская волость Wiazyńska",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "zmaki",
+  "name": {
+   "ru": "Жмаки",
+   "be": "Жмакі",
+   "en": "Žmaki"
+  },
+  "kind": {
+   "ru": "застенок Вязынского ключа",
+   "be": "засценак Вязынскага ключа",
+   "en": "hamlet of the Viazyn estate"
+  },
+  "lat": 53.657637,
+  "lng": 27.481599,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "dup": true,
+    "state": "indexed",
+    "n": 8,
+    "households": 0,
+    "m": 8,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Жмаки Жмакі Zmaki Żmaki Žmaki Вязынская волость Wiazyńska",
   "owner": {
    "year": 1765,
    "ru": "Радзивиллы",

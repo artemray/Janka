@@ -8,7 +8,7 @@
   const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
   const fmt = (n) => n.toLocaleString('ru-RU');
   const num = (s) => { const n = parseInt(s, 10); return Number.isFinite(n) ? n : null; };
-  $('back').textContent = L3('← Карта деревень', '← Мапа вёсак', '← Village map');
+  $('back').textContent = L3('← Карта мест', '← Мапа месцаў', '← Map of places');
   let v;
   try { v = await loadJSON(`data/villages/${encodeURIComponent(id)}.json`); }
   catch (e) { $('desc').textContent = t('notFound'); return; }
@@ -121,7 +121,7 @@
     $('ddesc').hidden = !d.description;
     $('ddesc').innerHTML = `<p>${esc(pick(d.description))}</p>`
       + (pi ? `<p class="dplace">${esc(L3('В документе', 'У дакуменце', 'In the document'))}: <i>${esc(pi.as)}</i>${pi.leaves ? `, ${esc(d.leavesWord ? pick(d.leavesWord) : L3('лл.', 'лл.', 'ff.'))} ${esc(pi.leaves)}` : ''}${LANG === 'ru' && pi.match ? ` · ${esc(pi.match)}${pi.status && pi.status !== 'совпадает' ? ` (${esc(pi.status)})` : ''}` : ''}${LANG === 'ru' && pi.prev && pi.prev !== '—' ? ` · в инвентаре 1765: ${esc(pi.prev)}` : ''}</p>` : '')
-      + (sibs.length ? `<p class="dplace">${esc(L3('Другие деревни этого документа', 'Іншыя вёскі гэтага дакумента', 'Other villages in this document'))}: ${sibs.map((x) => `<a href="derevnja.html?v=${encodeURIComponent(x.id)}">${esc(pick(x.name))}</a>`).join(', ')}</p>` : '');
+      + (sibs.length ? `<p class="dplace">${esc(L3('Другие места этого документа', 'Іншыя месцы гэтага дакумента', 'Other places in this document'))}: ${sibs.map((x) => `<a href="derevnja.html?v=${encodeURIComponent(x.id)}">${esc(pick(x.name))}</a>`).join(', ')}</p>` : '');
     $('rstats').innerHTML = ''; $('tbody').innerHTML = `<tr><td class="empty">${esc(t('loading'))}</td></tr>`;
     let rows = [];
     try { rows = await fromSheet(d, 'Жители', 'ID', d.csv.zhiteli); } catch (e) {}
@@ -188,7 +188,7 @@
     $('dl-sec').hidden = !(d.downloads && d.downloads.length);
     if (d.downloads) {
       $('dl-title').textContent = L3('Скачать документ', 'Спампаваць дакумент', 'Download the document');
-      $('dl-text').textContent = t('dlText') + (inv ? ' ' + L3('Файлы — весь инвентарь, по всем деревням.', 'Файлы — увесь інвентар, па ўсіх вёсках.', 'The files cover the whole inventory, all villages.') : '');
+      $('dl-text').textContent = t('dlText') + (inv ? ' ' + L3('Файлы — весь инвентарь, по всем местам.', 'Файлы — увесь інвентар, па ўсіх месцах.', 'The files cover the whole inventory, all villages.') : '');
       $('dl-links').innerHTML = d.downloads.map((x) => `<a href="${esc(x.href === 'xlsx' ? sheetXLSX(d.sheet) : x.href)}" download${x.primary ? ' class="primary"' : ''}>${esc(x.label)}</a>`).join('');
     }
     let src = d.sources || [];

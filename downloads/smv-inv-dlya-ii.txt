@@ -1,13 +1,12 @@
 # Самуэлево (инвентари) — Инвентари имения 1765 и 1785 годов · Игуменский повет
 
-Имение Самуэлево Радзивиллов, приписанное к Койдановскому замку: деревни Яченка, Баламутовичи и Кашканы и около двадцати застенков земян (Корма, Томашевичи, Жаки, Рабуневичи и другие). Индекс объединяет два инвентаря из архива Радзивиллов в Варшаве — 1765/1766 и 1785 годов (по обложке дела — 1791). В них поименно перечислены хозяева и семьи, их земля, скот и повинности, а также корчмы и доходы имения.
+Имение Самуэлево Радзивиллов, приписанное к Койдановскому замку: деревни Яченка, Баламутовичи и Кашканы и около двадцати застенков земян (Корма, Томашевичи, Жаки, Шабуневичи и другие). Индекс объединяет два инвентаря из архива Радзивиллов в Варшаве — 1765/1766 и 1785 годов (по обложке дела — 1791). В них поименно перечислены хозяева и семьи, их земля, скот и повинности, а также корчмы и доходы имения.
 
 Полная выгрузка Google-таблицы документа; «(?)» и «[?]» — неуверенное чтение, записи даны как в источнике.
 
 ## Sheet name: Как пользоваться
 Инвентари имения Самуэлево 1765 и 1785 годов для сайта «Янка | Janka»
 "Эта таблица — главная копия данных сайта. Что исправлено здесь, через несколько минут появляется на сайте."
-
 Листы
 "Жители — один человек в строке, в порядке инвентаря; год инвентаря — в колонке «Год». Колонку ID не менять."
 "В инвентаре 1765 года записаны только мужчины, без возраста; в 1785 году у крестьян Яченки и Баламутовичей — семьи целиком, многие с возрастом, у земян застенков — только держатели."
@@ -16,7 +15,6 @@
 "Дворы — запись о дворе целиком и графы инвентаря (волоки, морги, скот, чинш). Итоги — итоговые строки инвентаря и сверка с построчными суммами."
 "Места — деревни и застенки; Описания — описания корчем, повинностей, доходов."
 "Находки — интересные записи и факты. Описание — название, подзаголовок и описание на трёх языках. Источники — архивные дела."
-
 Правила
 Не переименовывать листы и не менять заголовки колонок — сайт читает их по названиям.
 Новую строку добавлять в конец листа со следующим ID (например SMV-I-0679).
@@ -1097,45 +1095,45 @@ SMV-I-0678,1785,Bałamutowicze,poddani,20,Stefan Koneniowski(?),Stefan,Koneniows
 ## Sheet name: Места
 Год,Как в источнике,Тип,Дворов,Лиц,В инвентаре 1765,Сопоставление,Статус сверки,Стр. / кадры,Ссылка
 1765,"Samuelów (Maiętność Samuelowa; Włość Samuelowska, «Samuclowska»)","maiętność, włość",,,,"Самуэлево — имение, Дудичская вол. Игуменского у.",совпадает,все,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
-1765,Wieś Bałamutowicze (в заголовке «Batamutowicze»),wieś; ciągli,,,,"Баламутовичи — деревня, Дудичская вол.; сейчас Пуховичский р-н",совпадает,"8–9, 12, 16",https://radzima.net/en/miejsce/balamutovichi.html
-1765,Wieś Jaczonka / Jaczonki (Iaconki),"wieś; ciągli, kuniczni, arędownicy",,,,"Яченка — деревня, Дудичская вол. (Ильинская церковь; униатская «Яченская» церковь в списках при Баламутовичах)",совпадает,"9–11, 16",https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
-1765,Wieś Kaszkany,wieś; boiarowie,,,,"Кашканы — деревня, Дудичская вол.",совпадает,12,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
-1765,Zaścianek Woierowka w iednym Obrembie; karczma w Weyrowce,zaścianek; karczma,,,,"Войровка — деревня, Дудичская вол.",совпадает,"7, 13, 18",https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
-1765,Zaścianek Markowszczyzna,zaścianek,,,,"Марковщизна — деревня, Дудичская вол.",вероятно,13,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
-1765,Zaścianek Uskie y Zielenie,zaścianek,,,,"Зелень-Узское I–III — деревни, Дудичская вол.",вероятно,13,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
-1765,Zaścianek Ładyki(?) (в тексте «z Zascianku Ładyków(?)»),zaścianek,,,,"Ладыга — деревня, Дудичская вол.",вероятно,"13, 17",https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
-1765,Zaścianek Korma,zaścianek,,,,не найдено в списке Игуменского у.,не установлено,13
-1765,Zaścianek Horodyszcze,zaścianek,,,,"Городище есть в Гребенской, Якшицкой, Дукорской вол. (не Дудичская)",не установлено,14,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
-1765,Zaścianek Podładzie,zaścianek,,,,не найдено,не установлено,14
-1765,"Zaścianek Tomaszewicze y Bochony, Grunt w Obrembie",zaścianek,,,,не найдено,не установлено,"14, 17"
-1765,"Zaścianek Dubiszcze, Grunt w Obrembie",zaścianek,,,,не найдено,не установлено,14
-1765,"Zaścianek Chrysty, Grunt w Obrembie",zaścianek,,,,"В метриках: «z Zaścianku Chrystow Parafii Jaczewskiey» (Самохваловичи 1782), «z Chrystow» (Пятевщина 1789), «Chrustów(?)» (Сенница 1755). В списке Игуменского у. 1870-х не найден",совпадает с метриками,14
-1765,Zaścianek Stempkowszczyzna (в инвентаре 1791: Stepkowszczyzna),zaścianek,,,,не найдено в списках XIX в.,совпадает с инвентарём 1791,15
-1765,"Zaścianek Rabuniewicze, Grunt w Obrembie",zaścianek,,,,не найдено,не установлено,"15, 17"
-1765,"Klucz Wiazyński: Zaścianek Waniukowszczyzna, Zaścianek Zmaki(?)",zaścianki чужого ключа,,,,Ваньковщина — Пережирская вол.(?); Вязье — Погорельская вол.(?),гипотеза,15,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Wieś Bałamutowicze (в заголовке «Batamutowicze»),wieś; ciągli,,,,"Баламутовичи — деревня, Дудичская вол.; сейчас Пуховичский р-н, ныне называется иначе; место по автору 53.6147, 27.5777",совпадает,"8–9, 12, 16",https://radzima.net/en/miejsce/balamutovichi.html
+1765,Wieś Jaczonka / Jaczonki (Iaconki),"wieś; ciągli, kuniczni, arędownicy",,,,"Яченка — деревня, Дудичская вол. (Ильинская церковь; униатская «Яченская» церковь в списках при Баламутовичах); ныне д. Яченка Узденского р-на, 53.5716, 27.4995",совпадает,"9–11, 16",https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Wieś Kaszkany,wieś; boiarowie,,,,"Кашканы — деревня, Дудичская вол.; ныне Узденский р-н, 53.5448, 27.5357",совпадает,12,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Zaścianek Woierowka w iednym Obrembie; karczma w Weyrowce,zaścianek; karczma,,,,"Войровка — деревня, Дудичская вол.; место по автору 53.6306, 27.5593",совпадает,"7, 13, 18",https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Zaścianek Markowszczyzna,zaścianek,,,,"застенок; по автору — рядом с 53.6307, 27.4939","по автору, приблизительно",13,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Zaścianek Uskie y Zielenie,zaścianek,,,,"Зелень-Узское I–III — деревни, Дудичская вол.; ныне д. Зелень Узденского р-на, 53.5809, 27.5378",вероятно,13,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Zaścianek Ładyki(?) (в тексте «z Zascianku Ładyków(?)»),zaścianek,,,,"Ладыга — деревня, Дудичская вол.; ныне Узденский р-н, 53.5389, 27.4997",вероятно,"13, 17",https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Zaścianek Korma,zaścianek,,,,"Корма — деревня Узденского р-на (Дещенский с/с), 53.5943, 27.4880",вероятно,13,
+1765,Zaścianek Horodyszcze,zaścianek,,,,"Городище — деревня Узденского р-на (Дещенский с/с), 53.5922, 27.5056",вероятно,14,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Zaścianek Podładzie,zaścianek,,,,"Подлядье — по автору 53.6152, 27.5351",по автору,14,
+1765,"Zaścianek Tomaszewicze y Bochony, Grunt w Obrembie",zaścianek,,,,"Томашевичи — застенок, по автору 53.6380, 27.5150; Бохоны — по автору 53.6440, 27.5215",по автору,"14, 17",
+1765,"Zaścianek Dubiszcze, Grunt w Obrembie",zaścianek,,,,"Дубище — по автору 53.6546, 27.5204",по автору,14,
+1765,"Zaścianek Chrysty, Grunt w Obrembie",zaścianek,,,,"В метриках: «z Zaścianku Chrystow Parafii Jaczewskiey» (Самохваловичи 1782), «z Chrystow» (Пятевщина 1789), «Chrustów(?)» (Сенница 1755). В списке Игуменского у. 1870-х не найден. Место по автору — 53.6610, 27.5491 (в 1785 г. — застенок Жаки)",совпадает с метриками,14,
+1765,Zaścianek Stempkowszczyzna (в инвентаре 1791: Stepkowszczyzna),zaścianek,,,,"бывший застенок; по автору 53.6676, 27.5126",по автору,15,
+1765,"Zaścianek Rabuniewicze, Grunt w Obrembie",zaścianek,,,,"Шабуневичи — по автору 53.6262, 27.5501 (в метриках Яченки «Szabuniewicze»)",по автору,"15, 17",
+1765,"Klucz Wiazyński: Zaścianek Waniukowszczyzna, Zaścianek Zmaki(?)",zaścianki чужого ключа,,,,"Ванюковщина — по автору 53.6671, 27.4781; Zmaki(?) — Жмаки, по автору 53.6576, 27.4816",по автору,15,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
 1765,"karczma Uciecha (na Posincu(?), ku Bacharewiczom)",karczma,,,,"Бахаревичи — деревня и имение, Дудичская вол.",корчма не установлена,"7, 18",https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
-1765,Puszcza Samuelowska,puszcza,,,,,,17
-1785,Żaki,,13,14,"Chrysty (Zaścianek Chrysty) — те же хозяева: Roman, Eliasz, Andrzey Żakowicz; ср. Hrehory Nowakoski(?) ↔ Stanisław Nowohowski(?)","Застенок Жаки (Минский у.), nashipredki ≈53.667 N, 27.433 E",,08L
-1785,Stepkowszczyzna,,6,6,Kempkowszczyzna(?) — в 1765 чтение ошибочное: те же Tomasz Żywica и Koberda/Kobieda,не найдено,,08L
-1785,Tomaszewicze,,17,17,Tomaszewicze y Bochony,не найдено,,"08L, 08R"
-1785,Podładzie,,4,4,Podładzie,не найдено,,08R
-1785,Włość Postronna Wiazyńska,,8,8,"Klucz Wiazyński: Waniukowszczyzna, Zmaki(?) — те же Prokopowicz, Szpilczewski, Wasilewski",не установлено,,08R
-1785,Dubiszcze,,4,4,Dubiszcze,не найдено,,09L
-1785,Korma,,21,22,Korma,не найдено,,09L
-1785,Horodyszcze,,5,5,Horodyszcze,Городище есть в соседних волостях Игуменского у.,,09L
-1785,Kaszkany Boiarowie,,8,9,"Wieś Kaszkany, boiarowie","Кашканы — деревня, Дудичская вол.",,09R
-1785,Pinnoie(?),,3,3,—,не найдено (заселён Кашканами),,09R
-1785,Dzieszczonka,,1,1,—,не найдено,,09R
-1785,Rusaków,,3,3,—,"Русаково — деревня, Дудичская вол.",,09R
-1785,Rabiny Borek,,4,4,—,не найдено,,09R
-1785,Zancyc Łada(?),,4,4,—,не найдено (заселён Кашканами),,10L
-1785,Ładyki,,3,3,Ładyki(?),"Ладыга — деревня, Дудичская вол.",,10L
-1785,Rabuniewicze,,13,12,Rabuniewicze,"не найдено; в метриках Яченки 1774–1791 этот застенок назван «Szabuniewicze/Zabuniewicze» (там же Eliasz Zdanowicz, ср. дв. 10); в 1909 — zaśc. Szabunie (Дудичская вол.). Возможно, «R» здесь — прочтение «Sz»; не исправлено",,10L
-1785,Woyrowka,,5,5,Woierowka,"Войровка — деревня, Дудичская вол.",,10L
-1785,Markowszczyzna,,1,1,Markowszczyzna,"Марковщизна — деревня, Дудичская вол.",,10L
-1785,Zielenie Uskie,,10,10,Uskie y Zielenie,"Зелень-Узское I–III — деревни, Дудичская вол.",,10R
-1785,Jaczaka,,38,137,Wieś Jaczonka,"Яченка — деревня, Дудичская вол.; церковь св. Ильи",,"11L, 12L"
-1785,Bałamutowicze,,20,109,Wieś Bałamutowicze,"Баламутовичи — деревня, Дудичская вол., ныне Пуховичский р-н",,"12L, 13L"
+1765,Puszcza Samuelowska,puszcza,,,,,,17,
+1785,Żaki,,13,14,"Chrysty (Zaścianek Chrysty) — те же хозяева: Roman, Eliasz, Andrzey Żakowicz; ср. Hrehory Nowakoski(?) ↔ Stanisław Nowohowski(?)","Жаки — тот же застенок, что Хрысты 1765; место по автору 53.6610, 27.5491",по автору,08L,
+1785,Stepkowszczyzna,,6,6,Kempkowszczyzna(?) — в 1765 чтение ошибочное: те же Tomasz Żywica и Koberda/Kobieda,"бывший застенок; по автору 53.6676, 27.5126",по автору,08L,
+1785,Tomaszewicze,,17,17,Tomaszewicze y Bochony,"Томашевичи — застенок, по автору 53.6380, 27.5150",по автору,"08L, 08R",
+1785,Podładzie,,4,4,Podładzie,"Подлядье — по автору 53.6152, 27.5351",по автору,08R,
+1785,Włość Postronna Wiazyńska,,8,8,"Klucz Wiazyński: Waniukowszczyzna, Zmaki(?) — те же Prokopowicz, Szpilczewski, Wasilewski","Ванюковщина и Жмаки — по автору 53.6671, 27.4781 и 53.6576, 27.4816",по автору,08R,
+1785,Dubiszcze,,4,4,Dubiszcze,"Дубище — по автору 53.6546, 27.5204",по автору,09L,
+1785,Korma,,21,22,Korma,"Корма — деревня Узденского р-на (Дещенский с/с), 53.5943, 27.4880",вероятно,09L,
+1785,Horodyszcze,,5,5,Horodyszcze,"Городище — деревня Узденского р-на (Дещенский с/с), 53.5922, 27.5056",вероятно,09L,
+1785,Kaszkany Boiarowie,,8,9,"Wieś Kaszkany, boiarowie","Кашканы — деревня, Дудичская вол.; ныне Узденский р-н, 53.5448, 27.5357",совпадает,09R,
+1785,Pinnoie(?),,3,3,—,"по автору — Сенное (Узденский р-н), 53.5588, 27.5139; чтение «Pinnoie(?)» в источнике",по автору,09R,
+1785,Dzieszczonka,,1,1,—,"Дещенка — агрогородок Узденского р-на, 53.5798, 27.4615",вероятно,09R,
+1785,Rusaków,,3,3,—,"Русаково — деревня Узденского р-на, 53.5471, 27.5096",вероятно,09R,
+1785,Rabiny Borek,,4,4,—,"по автору — застенок у д. Рябиновка (Узденский р-н), около 53.5589, 27.4606","по автору, приблизительно",09R,
+1785,Zancyc Łada(?),,4,4,—,"по автору — Ляды, застенок около 53.5191, 27.5230","по автору, приблизительно",10L,
+1785,Ładyki,,3,3,Ładyki(?),"Ладыга — деревня, Дудичская вол.; ныне Узденский р-н, 53.5389, 27.4997",вероятно,10L,
+1785,Rabuniewicze,,13,12,Rabuniewicze,"по автору — Шабуневичи, 53.6262, 27.5501. В метриках Яченки 1774–1791 этот застенок назван «Szabuniewicze/Zabuniewicze» (там же Eliasz Zdanowicz, ср. дв. 10); в 1909 — zaśc. Szabunie (Дудичская вол.). Возможно, «R» здесь — прочтение «Sz»; не исправлено",по автору,10L,
+1785,Woyrowka,,5,5,Woierowka,"Войровка — деревня, Дудичская вол.; место по автору 53.6306, 27.5593",совпадает,10L,
+1785,Markowszczyzna,,1,1,Markowszczyzna,"застенок; по автору — рядом с 53.6307, 27.4939","по автору, приблизительно",10L,
+1785,Zielenie Uskie,,10,10,Uskie y Zielenie,"Зелень-Узское I–III — деревни, Дудичская вол.; ныне д. Зелень Узденского р-на, 53.5809, 27.5378",вероятно,10R,
+1785,Jaczaka,,38,137,Wieś Jaczonka,"Яченка — деревня, Дудичская вол.; церковь св. Ильи; 53.5716, 27.4995",совпадает,"11L, 12L",
+1785,Bałamutowicze,,20,109,Wieś Bałamutowicze,"Баламутовичи — деревня, Дудичская вол., ныне Пуховичский р-н, называется иначе; место по автору 53.6147, 27.5777",совпадает,"12L, 13L",
 
 ## Sheet name: Описания
 Год,Стр. инв.,Заголовок (дословно),Содержание (кратко),Имена
@@ -1173,8 +1171,8 @@ SMV-F-04,да,факт,1766,"AGAD 1/354/0/25/3654, стр. 18",Доход име
 SMV-F-05,да,факт,1765–1785,"AGAD 1/354/0/25/3654, стр. 16; AGAD 1/354/0/25/3655, стр. 57",Барщина выросла,Паншчына вырасла,More labour service,В 1765 году тяглый мужчина из Баламутовичей отрабатывал три дня в неделю; по инвентарю 1785–1791 годов тяглые Яченки и Баламутовичей отбывали уже четыре дня в неделю и шесть «гвалтов» до жатвы.,У 1765 годзе цяглы мужчына з Баламутавічаў адпрацоўваў тры дні на тыдзень; па інвентары 1785–1791 гадоў цяглыя Яценкі і Баламутавічаў адбывалі ўжо чатыры дні на тыдзень і шэсць «гвалтаў» да жніва.,In 1765 a draught-holding man from Bałamutavičy owed three days of labour a week; by the inventory of 1785–1791 the draught peasants of Jačonka and Bałamutavičy owed four days a week plus six “gwałty” before the harvest.
 SMV-F-06,да,факт,1785,"AGAD 1/354/0/25/3655, стр. 54",Бояре-почтальоны,Баяры-паштальёны,Boyar couriers,"Бояре из Кашкан, кроме чинша, обязаны были возить письма — до 30 (?) миль в год по распоряжению несвижского администратора.","Баяры з Кашкан, акрамя чынша, павінны былі вазіць лісты — да 30 (?) міль у год па загадзе нясвіжскага адміністратара.","Besides paying rent, the boyars of Kaškany had to carry letters — up to 30 (?) miles a year, as ordered by the Nieśwież administrator."
 SMV-F-07,да,факт,1785,"AGAD 1/354/0/25/3655, стр. 54",Чинш на святого Мартина,Чынш на святога Марціна,Rent on St Martin’s Day,"Земяне застенков платили чинш на святого Мартина (11 ноября) и сверх того по грошу с каждого злотого, а по давнему обычаю чинили дороги, мосты, гребли и упусты.","Зямяне засценкаў плацілі чынш на святога Марціна (11 лістапада) і звыш таго па грошу з кожнага злотага, а па даўнім звычаі чынілі дарогі, масты, грэблі і ўпусты.","The hamlet gentry paid their rent on St Martin’s Day (11 November) plus one grosz for every złoty, and by old custom repaired the roads, bridges, dams and sluices."
-SMV-F-08,да,факт,1765–1785,"AGAD 1/354/0/25/3654, стр. 17; AGAD 1/354/0/25/3655, стр. 54",Хорунжий Сипович,Харунжы Сіповіч,Standard-bearer Sipowicz,Хорунжий Григорий Сипович из Рабуневичей освобождён от чинша в обоих инвентарях; в 1785 году ему поручен надзор за ремонтом дорог и мостов.,Харунжы Рыгор Сіповіч з Рабуневічаў вызвалены ад чынша ў абодвух інвентарах; у 1785 годзе яму даручаны нагляд за рамонтам дарог і мастоў.,Standard-bearer Hryhory Sipowicz of Rabuniewicze is exempt from rent in both inventories; in 1785 he was put in charge of road and bridge repairs.
-SMV-F-09,да,факт,1765,"AGAD 1/354/0/25/3654, стр. 17",Стрелец и лесники,Стралец і ляснікі,An archer and foresters,"Земянин Теодор Мястовский (?) из Ладык служил стрельцом при Койдановском замке, а Самуэль Мацеевский и Матиаш Бохан из Томашевичей — при лесничестве; все они были освобождены от чинша.","Зямянін Тэадор Мястоўскі (?) з Ладык служыў стральцом пры Койданаўскім замку, а Самуэль Мацееўскі і Мацяш Бохан з Тамашэвічаў — пры лясніцтве; усе яны былі вызваленыя ад чынша.","The landholder Teodor Miastowski (?) of Ładyki served as an archer at Kojdanava castle, and Samuel Maciejowski and Matyasz Bochan of Tomaszowicze as foresters; all were exempt from rent."
+SMV-F-08,да,факт,1765–1785,"AGAD 1/354/0/25/3654, стр. 17; AGAD 1/354/0/25/3655, стр. 54",Хорунжий Сипович,Харунжы Сіповіч,Standard-bearer Sipowicz,Хорунжий Григорий Сипович из Шабуневичей освобождён от чинша в обоих инвентарях; в 1785 году ему поручен надзор за ремонтом дорог и мостов.,Харунжы Рыгор Сіповіч з Шабуневічаў вызвалены ад чынша ў абодвух інвентарах; у 1785 годзе яму даручаны нагляд за рамонтам дарог і мастоў.,Standard-bearer Hryhory Sipowicz of Šabunievičy is exempt from rent in both inventories; in 1785 he was put in charge of road and bridge repairs.
+SMV-F-09,да,факт,1765,"AGAD 1/354/0/25/3654, стр. 17",Стрелец и лесники,Стралец і ляснікі,An archer and foresters,"Земянин Теодор Мястовский (?) из Ладык служил стрельцом при Койдановском замке, а Самуэль Мацеевский и Матиаш Бохан из Томашевичей — при лесничестве; все они были освобождены от чинша.","Зямянін Тэадор Мястоўскі (?) з Ладык служыў стральцом пры Койданаўскім замку, а Самуэль Мацееўскі і Мацяш Бохан з Тамашэвічаў — пры лясніцтве; усе яны былі вызваленыя ад чынша.","The landholder Teodor Miastowski (?) of Ładyki served as an archer at Kojdanava castle, and Samuel Maciejowski and Matyasz Bochan of Tamaševičy as foresters; all were exempt from rent."
 SMV-F-10,да,факт,1785,"AGAD 1/354/0/25/3655, стр. 55–56",Хозяйство Яченки,Гаспадарка Яценкі,The Jačonka farms,"В 1785 году в Яченке 35 крестьянских дворов, у которых 52 вола, 36 коней, 37 коров и 136 овец.","У 1785 годзе ў Яценцы 35 сялянскіх двароў, у якіх 52 валы, 36 коней, 37 кароў і 136 авечак.","In 1785 Jačonka had 35 peasant households, owning 52 oxen, 36 horses, 37 cows and 136 sheep."
 SMV-F-11,да,факт,1765–1785,подсчёт по инвентарям,Что в индексе,Што ў індэксе,What the index holds,"В инвентаре 1765 года записаны только мужчины — 297 человек; в 1785 году у крестьян Яченки и Баламутовичей записаны семьи целиком, многие с возрастом, а у земян — только держатели: всего 381 человек.","У інвентары 1765 года запісаныя толькі мужчыны — 297 чалавек; у 1785 годзе ў сялян Яценкі і Баламутавічаў запісаныя сем'і цалкам, многія з узростам, а ў зямян — толькі трымальнікі: усяго 381 чалавек.","The 1765 inventory lists only men — 297 people; in 1785 the peasants of Jačonka and Bałamutavičy are listed with whole families, many with ages, while for the gentry only the holders are named: 381 people in all."
 
@@ -1182,7 +1180,7 @@ SMV-F-11,да,факт,1765–1785,подсчёт по инвентарям,Чт
 Поле,RU,BE,EN
 Название,Самуэлево (инвентари),Самуэлева (інвентары),Samuelewo (inventories)
 Подзаголовок,Инвентари имения 1765 и 1785 годов · Игуменский повет,Інвентары маёнтка 1765 і 1785 гадоў · Ігуменскі павет,Estate inventories of 1765 and 1785 · Ihumien district
-Описание,"Имение Самуэлево Радзивиллов, приписанное к Койдановскому замку: деревни Яченка, Баламутовичи и Кашканы и около двадцати застенков земян (Корма, Томашевичи, Жаки, Рабуневичи и другие). Индекс объединяет два инвентаря из архива Радзивиллов в Варшаве — 1765/1766 и 1785 годов (по обложке дела — 1791). В них поименно перечислены хозяева и семьи, их земля, скот и повинности, а также корчмы и доходы имения.","Маёнтак Самуэлева Радзівілаў, прыпісаны да Койданаўскага замка: вёскі Яценка, Баламутавічы і Кашканы і каля дваццаці засценкаў зямян (Корма, Тамашэвічы, Жакі, Рабуневічы і іншыя). Індэкс аб'ядноўвае два інвентары з архіва Радзівілаў у Варшаве — 1765/1766 і 1785 гадоў (па вокладцы справы — 1791). У іх пайменна пералічаны гаспадары і сем'і, іх зямля, жывёла і павіннасці, а таксама карчмы і даходы маёнтка.","The Radziwiłł estate of Samuelewo, attached to Kojdanava castle: the villages of Jačonka, Bałamutavičy and Kaškany and some twenty hamlets of landholding gentry (Korma, Tomaszowicze, Żaki, Rabuniewicze and others). The index combines two inventories from the Radziwiłł archive in Warsaw — of 1765/1766 and of 1785 (dated 1791 on the file cover). They list heads of household and families by name, with their land, livestock and duties, as well as the estate’s taverns and income."
+Описание,"Имение Самуэлево Радзивиллов, приписанное к Койдановскому замку: деревни Яченка, Баламутовичи и Кашканы и около двадцати застенков земян (Корма, Томашевичи, Жаки, Шабуневичи и другие). Индекс объединяет два инвентаря из архива Радзивиллов в Варшаве — 1765/1766 и 1785 годов (по обложке дела — 1791). В них поименно перечислены хозяева и семьи, их земля, скот и повинности, а также корчмы и доходы имения.","Маёнтак Самуэлева Радзівілаў, прыпісаны да Койданаўскага замка: вёскі Яценка, Баламутавічы і Кашканы і каля дваццаці засценкаў зямян (Корма, Тамашэвічы, Жакі, Шабуневічы і іншыя). Індэкс аб'ядноўвае два інвентары з архіва Радзівілаў у Варшаве — 1765/1766 і 1785 гадоў (па вокладцы справы — 1791). У іх пайменна пералічаны гаспадары і сем'і, іх зямля, жывёла і павіннасці, а таксама карчмы і даходы маёнтка.","The Radziwiłł estate of Samuelewo, attached to Kojdanava castle: the villages of Jačonka, Bałamutavičy and Kaškany and some twenty hamlets of landholding gentry (Korma, Tamaševičy, Żaki, Šabunievičy and others). The index combines two inventories from the Radziwiłł archive in Warsaw — of 1765/1766 and of 1785 (dated 1791 on the file cover). They list heads of household and families by name, with their land, livestock and duties, as well as the estate’s taverns and income."
 Подпись к графику,инвентари 1765 и 1785 годов,інвентары 1765 і 1785 гадоў,inventories of 1765 and 1785
 
 ## Sheet name: Источники

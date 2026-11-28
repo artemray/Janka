@@ -45,7 +45,7 @@
   const [places, recent, villages] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/recent.json'), loadJSON('data/villages.json').catch(() => [])]);
   /* счётчик записей: метрики + списки прихожан + ревизии и инвентари деревень */
   const total = places.reduce((s, p) => s + (p.stats ? Object.values(p.stats).reduce((a, b) => a + b, 0) : 0) + [].concat(p.listStats || []).reduce((a, l) => a + (l.people || 0), 0), 0)
-    + villages.reduce((s, v) => s + (v.revisions || []).reduce((a, r) => a + (r.state === 'indexed' ? r.n || (r.m || 0) + (r.f || 0) : 0), 0), 0);
+    + villages.reduce((s, v) => s + (v.revisions || []).reduce((a, r) => a + (r.state === 'indexed' && !r.dup ? r.n || (r.m || 0) + (r.f || 0) : 0), 0), 0);
   if (total) document.getElementById('intro').innerHTML = esc(t('introN')).replace('%', `<b class="cnt">${total.toLocaleString(LANG === 'en' ? 'en-US' : 'ru-RU').replace(/\s/g, '\u00a0')}</b>`).replace('#', esc(plural(total, t('recForms')))) + ' ' + esc(t('intro'));
 
   /* период: ползунок «годы» под переключателем — храмы, у которых годы книг пересекаются с периодом, и деревни с документом этих лет */
@@ -148,6 +148,7 @@
     const box = document.getElementById('map');
     const mks = [...box.querySelectorAll('.mk')];
     const dots = mks.map((m) => (m.querySelector('.vdot, .ring') || m).getBoundingClientRect());
+    const cls = [...box.querySelectorAll('.cl')].map((c) => c.getBoundingClientRect());
     const labs = mks.map((m) => m.querySelector('.lbl')).filter(Boolean);
     labs.forEach((l) => { l.style.visibility = ''; });
     const pr = (l) => +(l.closest('.mk').dataset.pr || 0);
@@ -157,7 +158,7 @@
     labs.forEach((l) => {
       const r = l.getBoundingClientRect();
       const own = l.closest('.mk');
-      const clash = kept.some((k) => hit(r, k)) || dots.some((d, i) => mks[i] !== own && hit(r, d));
+      const clash = kept.some((k) => hit(r, k)) || dots.some((d, i) => mks[i] !== own && hit(r, d)) || cls.some((c) => hit(r, c));
       if (clash && pr(l) < 1e9) l.style.visibility = 'hidden'; else kept.push(r);
     });
   }

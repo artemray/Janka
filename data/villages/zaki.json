@@ -27,9 +27,9 @@
     "en": "Estate inventories of 1765 and 1785 · Ihumien district"
    },
    "description": {
-    "ru": "Имение Самуэлево Радзивиллов, приписанное к Койдановскому замку: деревни Яченка, Баламутовичи и Кашканы и около двадцати застенков земян (Корма, Томашевичи, Жаки, Рабуневичи и другие). Индекс объединяет два инвентаря из архива Радзивиллов в Варшаве — 1765/1766 и 1785 годов (по обложке дела — 1791). В них поименно перечислены хозяева и семьи, их земля, скот и повинности, а также корчмы и доходы имения.",
-    "be": "Маёнтак Самуэлева Радзівілаў, прыпісаны да Койданаўскага замка: вёскі Яценка, Баламутавічы і Кашканы і каля дваццаці засценкаў зямян (Корма, Тамашэвічы, Жакі, Рабуневічы і іншыя). Індэкс аб'ядноўвае два інвентары з архіва Радзівілаў у Варшаве — 1765/1766 і 1785 гадоў (па вокладцы справы — 1791). У іх пайменна пералічаны гаспадары і сем'і, іх зямля, жывёла і павіннасці, а таксама карчмы і даходы маёнтка.",
-    "en": "The Radziwiłł estate of Samuelewo, attached to Kojdanava castle: the villages of Jačonka, Bałamutavičy and Kaškany and some twenty hamlets of landholding gentry (Korma, Tomaszowicze, Żaki, Rabuniewicze and others). The index combines two inventories from the Radziwiłł archive in Warsaw — of 1765/1766 and of 1785 (dated 1791 on the file cover). They list heads of household and families by name, with their land, livestock and duties, as well as the estate’s taverns and income."
+    "ru": "Имение Самуэлево Радзивиллов, приписанное к Койдановскому замку: деревни Яченка, Баламутовичи и Кашканы и около двадцати застенков земян (Корма, Томашевичи, Жаки, Шабуневичи и другие). Индекс объединяет два инвентаря из архива Радзивиллов в Варшаве — 1765/1766 и 1785 годов (по обложке дела — 1791). В них поименно перечислены хозяева и семьи, их земля, скот и повинности, а также корчмы и доходы имения.",
+    "be": "Маёнтак Самуэлева Радзівілаў, прыпісаны да Койданаўскага замка: вёскі Яценка, Баламутавічы і Кашканы і каля дваццаці засценкаў зямян (Корма, Тамашэвічы, Жакі, Шабуневічы і іншыя). Індэкс аб'ядноўвае два інвентары з архіва Радзівілаў у Варшаве — 1765/1766 і 1785 гадоў (па вокладцы справы — 1791). У іх пайменна пералічаны гаспадары і сем'і, іх зямля, жывёла і павіннасці, а таксама карчмы і даходы маёнтка.",
+    "en": "The Radziwiłł estate of Samuelewo, attached to Kojdanava castle: the villages of Jačonka, Bałamutavičy and Kaškany and some twenty hamlets of landholding gentry (Korma, Tamaševičy, Żaki, Šabunievičy and others). The index combines two inventories from the Radziwiłł archive in Warsaw — of 1765/1766 and of 1785 (dated 1791 on the file cover). They list heads of household and families by name, with their land, livestock and duties, as well as the estate’s taverns and income."
    },
    "csv": {
     "zhiteli": "data/docs/smv-inv/zhiteli.csv",
@@ -189,9 +189,9 @@
       "en": "Standard-bearer Sipowicz"
      },
      "text": {
-      "ru": "Хорунжий Григорий Сипович из Рабуневичей освобождён от чинша в обоих инвентарях; в 1785 году ему поручен надзор за ремонтом дорог и мостов.",
-      "be": "Харунжы Рыгор Сіповіч з Рабуневічаў вызвалены ад чынша ў абодвух інвентарах; у 1785 годзе яму даручаны нагляд за рамонтам дарог і мастоў.",
-      "en": "Standard-bearer Hryhory Sipowicz of Rabuniewicze is exempt from rent in both inventories; in 1785 he was put in charge of road and bridge repairs."
+      "ru": "Хорунжий Григорий Сипович из Шабуневичей освобождён от чинша в обоих инвентарях; в 1785 году ему поручен надзор за ремонтом дорог и мостов.",
+      "be": "Харунжы Рыгор Сіповіч з Шабуневічаў вызвалены ад чынша ў абодвух інвентарах; у 1785 годзе яму даручаны нагляд за рамонтам дарог і мастоў.",
+      "en": "Standard-bearer Hryhory Sipowicz of Šabunievičy is exempt from rent in both inventories; in 1785 he was put in charge of road and bridge repairs."
      },
      "long": {
       "ru": "",
@@ -211,7 +211,7 @@
      "text": {
       "ru": "Земянин Теодор Мястовский (?) из Ладык служил стрельцом при Койдановском замке, а Самуэль Мацеевский и Матиаш Бохан из Томашевичей — при лесничестве; все они были освобождены от чинша.",
       "be": "Зямянін Тэадор Мястоўскі (?) з Ладык служыў стральцом пры Койданаўскім замку, а Самуэль Мацееўскі і Мацяш Бохан з Тамашэвічаў — пры лясніцтве; усе яны былі вызваленыя ад чынша.",
-      "en": "The landholder Teodor Miastowski (?) of Ładyki served as an archer at Kojdanava castle, and Samuel Maciejowski and Matyasz Bochan of Tomaszowicze as foresters; all were exempt from rent."
+      "en": "The landholder Teodor Miastowski (?) of Ładyki served as an archer at Kojdanava castle, and Samuel Maciejowski and Matyasz Bochan of Tamaševičy as foresters; all were exempt from rent."
      },
      "long": {
       "ru": "",
@@ -304,6 +304,7 @@
     "all": [
      "Zancyc",
      "Баламутович",
+     "Бохон",
      "Ванюков",
      "Войровк",
      "Вязын",
@@ -323,7 +324,6 @@
      "Подлад",
      "Подляд",
      "Рабин",
-     "Рабунев",
      "Русаков",
      "Рябин",
      "Сенн",
@@ -349,11 +349,13 @@
     "haradzisca-uzda",
     "padladdzie",
     "tamasevicy",
+    "bochony",
     "dubisca",
     "zaki",
     "sciapkouscyna",
-    "rabunievicy",
-    "viazynskaja"
+    "sabunievicy",
+    "vaniukouscyna",
+    "zmaki"
    ],
    "srcYear": "1765",
    "leavesWord": {
@@ -385,9 +387,9 @@
     "en": "Estate inventories of 1765 and 1785 · Ihumien district"
    },
    "description": {
-    "ru": "Имение Самуэлево Радзивиллов, приписанное к Койдановскому замку: деревни Яченка, Баламутовичи и Кашканы и около двадцати застенков земян (Корма, Томашевичи, Жаки, Рабуневичи и другие). Индекс объединяет два инвентаря из архива Радзивиллов в Варшаве — 1765/1766 и 1785 годов (по обложке дела — 1791). В них поименно перечислены хозяева и семьи, их земля, скот и повинности, а также корчмы и доходы имения.",
-    "be": "Маёнтак Самуэлева Радзівілаў, прыпісаны да Койданаўскага замка: вёскі Яценка, Баламутавічы і Кашканы і каля дваццаці засценкаў зямян (Корма, Тамашэвічы, Жакі, Рабуневічы і іншыя). Індэкс аб'ядноўвае два інвентары з архіва Радзівілаў у Варшаве — 1765/1766 і 1785 гадоў (па вокладцы справы — 1791). У іх пайменна пералічаны гаспадары і сем'і, іх зямля, жывёла і павіннасці, а таксама карчмы і даходы маёнтка.",
-    "en": "The Radziwiłł estate of Samuelewo, attached to Kojdanava castle: the villages of Jačonka, Bałamutavičy and Kaškany and some twenty hamlets of landholding gentry (Korma, Tomaszowicze, Żaki, Rabuniewicze and others). The index combines two inventories from the Radziwiłł archive in Warsaw — of 1765/1766 and of 1785 (dated 1791 on the file cover). They list heads of household and families by name, with their land, livestock and duties, as well as the estate’s taverns and income."
+    "ru": "Имение Самуэлево Радзивиллов, приписанное к Койдановскому замку: деревни Яченка, Баламутовичи и Кашканы и около двадцати застенков земян (Корма, Томашевичи, Жаки, Шабуневичи и другие). Индекс объединяет два инвентаря из архива Радзивиллов в Варшаве — 1765/1766 и 1785 годов (по обложке дела — 1791). В них поименно перечислены хозяева и семьи, их земля, скот и повинности, а также корчмы и доходы имения.",
+    "be": "Маёнтак Самуэлева Радзівілаў, прыпісаны да Койданаўскага замка: вёскі Яценка, Баламутавічы і Кашканы і каля дваццаці засценкаў зямян (Корма, Тамашэвічы, Жакі, Шабуневічы і іншыя). Індэкс аб'ядноўвае два інвентары з архіва Радзівілаў у Варшаве — 1765/1766 і 1785 гадоў (па вокладцы справы — 1791). У іх пайменна пералічаны гаспадары і сем'і, іх зямля, жывёла і павіннасці, а таксама карчмы і даходы маёнтка.",
+    "en": "The Radziwiłł estate of Samuelewo, attached to Kojdanava castle: the villages of Jačonka, Bałamutavičy and Kaškany and some twenty hamlets of landholding gentry (Korma, Tamaševičy, Żaki, Šabunievičy and others). The index combines two inventories from the Radziwiłł archive in Warsaw — of 1765/1766 and of 1785 (dated 1791 on the file cover). They list heads of household and families by name, with their land, livestock and duties, as well as the estate’s taverns and income."
    },
    "csv": {
     "zhiteli": "data/docs/smv-inv/zhiteli.csv",
@@ -547,9 +549,9 @@
       "en": "Standard-bearer Sipowicz"
      },
      "text": {
-      "ru": "Хорунжий Григорий Сипович из Рабуневичей освобождён от чинша в обоих инвентарях; в 1785 году ему поручен надзор за ремонтом дорог и мостов.",
-      "be": "Харунжы Рыгор Сіповіч з Рабуневічаў вызвалены ад чынша ў абодвух інвентарах; у 1785 годзе яму даручаны нагляд за рамонтам дарог і мастоў.",
-      "en": "Standard-bearer Hryhory Sipowicz of Rabuniewicze is exempt from rent in both inventories; in 1785 he was put in charge of road and bridge repairs."
+      "ru": "Хорунжий Григорий Сипович из Шабуневичей освобождён от чинша в обоих инвентарях; в 1785 году ему поручен надзор за ремонтом дорог и мостов.",
+      "be": "Харунжы Рыгор Сіповіч з Шабуневічаў вызвалены ад чынша ў абодвух інвентарах; у 1785 годзе яму даручаны нагляд за рамонтам дарог і мастоў.",
+      "en": "Standard-bearer Hryhory Sipowicz of Šabunievičy is exempt from rent in both inventories; in 1785 he was put in charge of road and bridge repairs."
      },
      "long": {
       "ru": "",
@@ -569,7 +571,7 @@
      "text": {
       "ru": "Земянин Теодор Мястовский (?) из Ладык служил стрельцом при Койдановском замке, а Самуэль Мацеевский и Матиаш Бохан из Томашевичей — при лесничестве; все они были освобождены от чинша.",
       "be": "Зямянін Тэадор Мястоўскі (?) з Ладык служыў стральцом пры Койданаўскім замку, а Самуэль Мацееўскі і Мацяш Бохан з Тамашэвічаў — пры лясніцтве; усе яны былі вызваленыя ад чынша.",
-      "en": "The landholder Teodor Miastowski (?) of Ładyki served as an archer at Kojdanava castle, and Samuel Maciejowski and Matyasz Bochan of Tomaszowicze as foresters; all were exempt from rent."
+      "en": "The landholder Teodor Miastowski (?) of Ładyki served as an archer at Kojdanava castle, and Samuel Maciejowski and Matyasz Bochan of Tamaševičy as foresters; all were exempt from rent."
      },
      "long": {
       "ru": "",
@@ -662,6 +664,7 @@
     "all": [
      "Zancyc",
      "Баламутович",
+     "Бохон",
      "Ванюков",
      "Войровк",
      "Вязын",
@@ -681,7 +684,6 @@
      "Подлад",
      "Подляд",
      "Рабин",
-     "Рабунев",
      "Русаков",
      "Рябин",
      "Сенн",
@@ -710,8 +712,9 @@
     "dubisca",
     "zaki",
     "sciapkouscyna",
-    "rabunievicy",
-    "viazynskaja",
+    "sabunievicy",
+    "vaniukouscyna",
+    "zmaki",
     "pinnoje",
     "dzescanka",
     "rusakova",
