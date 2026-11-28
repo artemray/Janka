@@ -50,7 +50,7 @@
   }).addTo(map);
   map.on('click', () => map.scrollWheelZoom.enable());
 
-  const [places, recent, villages] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/recent.json'), loadJSON('data/villages.json').catch(() => [])]);
+  const [places, recent, villages] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/added.json').then((a) => a.slice(0, 4)).catch(() => []), loadJSON('data/villages.json').catch(() => [])]);
   /* счётчик записей: метрики + списки прихожан + ревизии и инвентари деревень */
   const total = places.reduce((s, p) => s + (p.stats ? Object.values(p.stats).reduce((a, b) => a + b, 0) : 0) + [].concat(p.listStats || []).reduce((a, l) => a + (l.people || 0), 0), 0)
     + villages.reduce((s, v) => s + (v.revisions || []).reduce((a, r) => a + (r.state === 'indexed' && !r.dup ? r.n || (r.m || 0) + (r.f || 0) : 0), 0), 0);

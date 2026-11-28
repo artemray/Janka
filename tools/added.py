@@ -1,0 +1,66 @@
+"""Блок «Недавно добавлено» на главной: data/added.json строится сам из данных сайта.
+Запускать перед каждой выкладкой: python3 tools/added.py
+Дата появления — из прежнего added.json, иначе дата первого коммита файлов (git), иначе сегодня."""
+import json, os, re, glob, subprocess, datetime, collections
+short = lambda s: (s or '').split(' (')[0].strip()  # без пояснений в скобках
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
+J = lambda p: json.load(open(R + p, encoding='utf-8'))
+def first_date(path):
+    try:
+        out = subprocess.run(['git', '-C', R, 'log', '--diff-filter=A', '--format=%cI', '--', path], capture_output=True, text=True).stdout.split()
+        return out[-1] if out else None
+    except Exception: return None
+old = {x['key']: x for x in (J('data/added.json') if os.path.exists(R + 'data/added.json') else [])}
+now = datetime.datetime.now().astimezone().isoformat(timespec='seconds')
+def num(n): return f'{n:,}'.replace(',', ' ')
+def forms(n, ru, be, en):
+    k = 0 if n % 10 == 1 and n % 100 != 11 else 1 if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else 2
+    return {'ru': f'{num(n)} {ru[k]}', 'be': f'{num(n)} {be[k]}', 'en': f'{num(n)} {en[0 if n == 1 else 1]}'}
+REC = (('запись', 'записи', 'записей'), ('запіс', 'запісы', 'запісаў'), ('entry', 'entries'))
+PL = (('место', 'места', 'мест'), ('месца', 'месцы', 'месцаў'), ('place', 'places'))
+items = []
+# приходы: метрические книги и списки прихожан
+for p in J('data/places.json'):
+    if not p.get('page') or not os.path.exists(R + f"data/parishes/{p['id']}.json"): continue
+    d = J(f"data/parishes/{p['id']}.json"); n = sum((p.get('stats') or {}).values()) if p.get('stats') else 0
+    nm = d.get('name') or p['name']
+    if n:
+        title = {'ru': f"{nm['ru']} — метрические книги {p['years']}", 'be': f"{nm['be']} — метрычныя кнігі {p['years']}", 'en': f"{nm['en']} — parish registers, {p['years']}"}
+    else:
+        L = (d.get('lists') or [{}])[0]; n = (p.get('listStats') or {}).get('people', 0)
+        title = {'ru': f"{nm['ru']} — список прихожан {L.get('year', '')}", 'be': f"{nm['be']} — спіс парафіян {L.get('year', '')}", 'en': f"{nm['en']} — list of parishioners, {L.get('year', '')}"}
+    code = short((d.get('sources') or [{}])[0].get('code', ''))
+    cnt = forms(n, *REC)
+    items.append({'key': 'p:' + p['id'], 'title': title, 'code': {l: ' · '.join(x for x in [code, cnt[l]] if x) for l in cnt}, 'href': f"prihod.html?p={p['id']}", 'path': f"data/parishes/{p['id']}.json"})
+# документы мест: группа = одинаковое название документа (папка data/docs/<ключ>)
+V = {v['id']: v for v in J('data/villages.json')}
+G = collections.OrderedDict()
+for f in sorted(glob.glob(R + 'data/villages/*.json')):
+    j = json.load(open(f, encoding='utf-8'))
+    for d in j.get('docs', []):
+        folder = d['csv']['zhiteli'].split('/')[2]
+        g = 'ani' if folder == 'ani' else d['title']['ru']
+        e = G.setdefault(g, {'folders': set(), 'title': d['title'], 'years': set(), 'places': {}, 'n': 0, 'code': (d.get('sources') or [{}])[0].get('code', '')})
+        e['folders'].add(folder); e['years'].add(str(d['year']))
+        rv = next((r for r in V.get(j['id'], {}).get('revisions', []) if r.get('key') == d['key'] or (r.get('key', '').startswith(d['key']) and str(r.get('year')) == str(d['year']))), None)
+        k = rv.get('n', 0) if rv and not rv.get('dup') else 0
+        e['n'] += k or 0; e['places'][j['id']] = e['places'].get(j['id'], 0) + (k or 0)
+for g, e in G.items():
+    ys = sorted(e['years']); yr = ys[0] if len(ys) == 1 else f'{ys[0]}–{ys[-1]}'
+    if g == 'ani':
+        title = {'ru': 'Публикации Е. К. Анищенко: инвентари и списки', 'be': 'Публікацыі Я. К. Анішчанкі: інвентары і спісы', 'en': 'Publications by Yevgeny Anishchenko: inventories and lists'}
+        href = 'index.html#villages'; code = {'ru': 'НИАБ, ЛГИА', 'be': 'НГАБ, ЛДГА', 'en': 'NHAB, LSHA'}
+    else:
+        t = e['title']; title = {l: f'{short(t[l])}, {yr}' for l in t}
+        href = 'derevnja.html?v=' + max(e['places'], key=e['places'].get); code = {l: short(e['code']) for l in t}
+    pl, rc = forms(len(e['places']), *PL), forms(e['n'], *REC)
+    items.append({'key': 'd:' + g, 'title': title, 'code': {l: ' · '.join(x for x in [code[l], pl[l], rc[l]] if x) for l in pl}, 'href': href,
+                  'path': ['data/docs/' + x for x in sorted(e['folders'])]})
+out = []
+for it in items:
+    paths = it.pop('path'); paths = paths if isinstance(paths, list) else [paths]
+    date = (old.get(it['key']) or {}).get('date') or min([d for d in (first_date(p) for p in paths) if d] or [now])
+    out.append(dict(it, date=date))
+out.sort(key=lambda x: x['date'], reverse=True)
+json.dump(out, open(R + 'data/added.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print(len(out)); [print(x['date'][:16], x['title']['ru'], '|', x['code']['ru']) for x in out[:6]]
