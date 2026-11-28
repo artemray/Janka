@@ -265,3 +265,5 @@ th { font-size: 11px; }
 .lists td.raw { font-size: 13.5px; }
 .more { padding: 8px 10px; }
 .lists td:nth-child(3) .hhn { display: inline; margin-left: 6px; }
+.sform { display: grid; grid-template-columns: 3fr 2fr; gap: 10px; max-width: 900px; }
+@media (max-width: 640px) { .sform { grid-template-columns: 1fr; } }

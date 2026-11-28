@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=20261128l">
+<link rel="stylesheet" href="assets/css/style.css?v=20261128m">
 </head>
 <body>
 <header id="site-head" class="site-head wrap"></header>
@@ -16,16 +16,23 @@
   <hr class="rule">
   <h1 id="title" style="margin:20px 0 6px; font: 700 32px/1.15 var(--serif)"></h1>
   <p id="hint" style="margin:0 0 14px; font-size:15px; color:var(--muted)"></p>
-  <form class="search" id="form" role="search" style="max-width:720px">
-    <label for="q" class="sr" id="q-label"></label>
-    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#8C8273" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="#8C8273" stroke-width="2" stroke-linecap="round"/></svg>
-    <input id="q" name="q" type="search" autocomplete="off">
+  <form id="form" role="search" class="sform">
+    <div class="search">
+      <label for="q" class="sr" id="q-label"></label>
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#8C8273" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="#8C8273" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="q" name="q" type="search" autocomplete="off">
+    </div>
+    <div class="search">
+      <label for="pl" class="sr" id="pl-label"></label>
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0113 0c0 4.8-6.5 11-6.5 11z" fill="none" stroke="#8C8273" stroke-width="2"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="#8C8273" stroke-width="2"/></svg>
+      <input id="pl" name="pl" type="search" autocomplete="off">
+    </div>
   </form>
   <p class="count" id="count"></p>
   <div class="tablebox"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table><div class="more" id="more"></div></div>
 </main>
 <footer id="site-foot" class="wrap"></footer>
-<script src="assets/js/common.js?v=20261128l"></script>
-<script src="assets/js/poisk.js?v=20261128l"></script>
+<script src="assets/js/common.js?v=20261128m"></script>
+<script src="assets/js/poisk.js?v=20261128m"></script>
 </body>
 </html>
