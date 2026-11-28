@@ -84,7 +84,8 @@
     const pct = Math.round((p.coverage || 0) * 100);
     const grey = !p.coverage;
     const pad = size < 30 ? 2 : 3;
-    return `<button type="button" class="mk" style="transform:translate(-50%, -${size / 2 + pad}px)" aria-label="${esc(pick(p.name))}" title="${esc(pick(p.name))}">
+    const n = p.stats ? Object.values(p.stats).reduce((a, b) => a + b, 0) : 0;
+    return `<button type="button" class="mk" data-pr="${sel ? 1e9 : n}" style="transform:translate(-50%, -${size / 2 + pad}px)" aria-label="${esc(pick(p.name))}" title="${esc(pick(p.name))}">
       <span class="ring" style="width:${size}px;height:${size}px;padding:${pad}px;background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC ${pct}% 100%)`}">
         ${p.icon ? `<img src="${esc(p.icon)}" alt=""${grey ? ' style="filter:grayscale(1)"' : ''}>` : `<span class="noimg"><svg width="${Math.round(size * 0.42)}" height="${Math.round(size * 0.42)}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg></span>`}
         ${badge ? `<span class="rite" style="${size < 45 ? 'width:15px;height:15px;right:-4px;bottom:-4px;' : ''}background:${grey ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><svg width="${size < 45 ? 8 : 11}" height="${size < 45 ? 8 : 11}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linecap="square"/></svg></span>` : ''}
@@ -96,7 +97,8 @@
   function villageHtml(v, sel, z) {
     const size = z >= 11 ? (sel ? 30 : 22) : z >= 9 ? (sel ? 20 : 14) : 10;
     const pct = Math.round(revShare(v) * 100);
-    return `<button type="button" class="mk vmk${sel ? ' sel' : ''}" style="transform:translate(-50%, -${size / 2}px)" aria-label="${esc(pick(v.name))}" title="${esc(pick(v.name))}">
+    const n = (v.revisions || []).reduce((a, r) => a + (r.state === 'indexed' ? r.n || (r.m || 0) + (r.f || 0) : 0), 0);
+    return `<button type="button" class="mk vmk${sel ? ' sel' : ''}" data-pr="${sel ? 1e9 : n}" style="transform:translate(-50%, -${size / 2}px)" aria-label="${esc(pick(v.name))}" title="${esc(pick(v.name))}">
       <span class="vdot" style="width:${size}px;height:${size}px;background:conic-gradient(var(--teal) 0 ${pct}%, #CFC4AC ${pct}% 100%)"></span>
       ${z >= 11 ? `<span class="lbl vl">${esc(pick(v.name))}</span>` : ''}</button>`;
   }
@@ -128,6 +130,24 @@
           map.fitBounds(L.latLngBounds(g.items.map((o) => [o.p.lat, o.p.lng])).pad(0.8), { maxZoom: 18 });
         });
       }
+    });    requestAnimationFrame(declutter);
+  }
+  /* подписи не налезают друг на друга и на кружки: сначала выбранное место, потом — где больше записей; лишние подписи скрываются до приближения */
+  function declutter() {
+    const box = document.getElementById('map');
+    const mks = [...box.querySelectorAll('.mk')];
+    const dots = mks.map((m) => (m.querySelector('.vdot, .ring') || m).getBoundingClientRect());
+    const labs = mks.map((m) => m.querySelector('.lbl')).filter(Boolean);
+    labs.forEach((l) => { l.style.visibility = ''; });
+    const pr = (l) => +(l.closest('.mk').dataset.pr || 0);
+    labs.sort((a, b) => pr(b) - pr(a));
+    const hit = (a, b) => a.left < b.right - 1 && b.left < a.right - 1 && a.top < b.bottom - 1 && b.top < a.bottom - 1;
+    const kept = [];
+    labs.forEach((l) => {
+      const r = l.getBoundingClientRect();
+      const own = l.closest('.mk');
+      const clash = kept.some((k) => hit(r, k)) || dots.some((d, i) => mks[i] !== own && hit(r, d));
+      if (clash && pr(l) < 1e9) l.style.visibility = 'hidden'; else kept.push(r);
     });
   }
   map.on('zoomend', drawMarkers);
