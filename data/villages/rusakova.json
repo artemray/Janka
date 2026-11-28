@@ -1,0 +1,378 @@
+{
+ "id": "rusakova",
+ "name": {
+  "ru": "Русаково",
+  "be": "Русакова",
+  "en": "Rusakova"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "gentry hamlet"
+ },
+ "alt": "Русаково Русакова Rusaków Rusakova",
+ "docs": [
+  {
+   "key": "smv-inv-1785",
+   "type": "inventory",
+   "sheet": "1ZlAiyFdqRs1HGYvSQN6oX9XqZmcbNEHIM7SkemyzV98",
+   "title": {
+    "ru": "Инвентарь имения Самуэлево",
+    "be": "Інвентар маёнтка Самуэлева",
+    "en": "Samuelewo estate inventory"
+   },
+   "subtitle": {
+    "ru": "Инвентари имения 1765 и 1785 годов · Игуменский повет",
+    "be": "Інвентары маёнтка 1765 і 1785 гадоў · Ігуменскі павет",
+    "en": "Estate inventories of 1765 and 1785 · Ihumien district"
+   },
+   "description": {
+    "ru": "Имение Самуэлево Радзивиллов, приписанное к Койдановскому замку: деревни Яченка, Баламутовичи и Кашканы и около двадцати застенков земян (Корма, Томашевичи, Жаки, Рабуневичи и другие). Индекс объединяет два инвентаря из архива Радзивиллов в Варшаве — 1765/1766 и 1785 годов (по обложке дела — 1791). В них поименно перечислены хозяева и семьи, их земля, скот и повинности, а также корчмы и доходы имения.",
+    "be": "Маёнтак Самуэлева Радзівілаў, прыпісаны да Койданаўскага замка: вёскі Яценка, Баламутавічы і Кашканы і каля дваццаці засценкаў зямян (Корма, Тамашэвічы, Жакі, Рабуневічы і іншыя). Індэкс аб'ядноўвае два інвентары з архіва Радзівілаў у Варшаве — 1765/1766 і 1785 гадоў (па вокладцы справы — 1791). У іх пайменна пералічаны гаспадары і сем'і, іх зямля, жывёла і павіннасці, а таксама карчмы і даходы маёнтка.",
+    "en": "The Radziwiłł estate of Samuelewo, attached to Kojdanava castle: the villages of Jačonka, Bałamutavičy and Kaškany and some twenty hamlets of landholding gentry (Korma, Tomaszowicze, Żaki, Rabuniewicze and others). The index combines two inventories from the Radziwiłł archive in Warsaw — of 1765/1766 and of 1785 (dated 1791 on the file cover). They list heads of household and families by name, with their land, livestock and duties, as well as the estate’s taverns and income."
+   },
+   "csv": {
+    "zhiteli": "data/docs/smv-inv/zhiteli.csv",
+    "itogi": "data/docs/smv-inv/itogi.csv",
+    "dvory": "data/docs/smv-inv/dvory.csv",
+    "mesta": "data/docs/smv-inv/mesta.csv",
+    "opisaniya": "data/docs/smv-inv/opisaniya.csv"
+   },
+   "finds": [
+    {
+     "kind": "fact",
+     "date": "1765–1785",
+     "source": "AGAD 1/354/0/25/3654, стр. 14; AGAD 1/354/0/25/3655, стр. 52",
+     "tag": {
+      "ru": "Хрысты — это Жаки",
+      "be": "Хрысты — гэта Жакі",
+      "en": "Chrysty is Żaki"
+     },
+     "text": {
+      "ru": "В 1765 году застенок называется Хрысты и в нём живут Роман, Элиаш и Анджей Жаковичи; через двадцать лет те же люди записаны в застенке Жаки как Жаки.",
+      "be": "У 1765 годзе засценак называецца Хрысты і ў ім жывуць Раман, Эліяш і Анджэй Жаковічы; праз дваццаць гадоў тыя ж людзі запісаныя ў засценку Жакі як Жакі.",
+      "en": "In 1765 the hamlet is called Chrysty and is home to Roman, Eliasz and Andrzej Żakowicz; twenty years later the same men are recorded in the hamlet of Żaki under the surname Żak."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1765",
+     "source": "AGAD 1/354/0/25/3654, стр. 17",
+     "tag": {
+      "ru": "Пуща для Койдановского замка",
+      "be": "Пушча для Койданаўскага замка",
+      "en": "A forest for Kojdanava castle"
+     },
+     "text": {
+      "ru": "Вся Самуэлевская пуща, ловы всякого зверя и бобровые гоны были «экскупированы» к Койдановскому замку Радзивиллов; на облавы обязана была выходить вся волость и земяне без исключения.",
+      "be": "Уся Самуэлеўская пушча, ловы ўсякага звера і бабровыя гоны былі «экскупаваныя» да Койданаўскага замка Радзівілаў; на аблавы павінна была выходзіць уся воласць і зямяне без выключэння.",
+      "en": "The entire Samuelewo forest, the hunting of all game and the beaver hunts were reserved for the Radziwiłłs’ Kojdanava castle; the whole district and the landholding gentry, without exception, had to turn out for battues."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1765",
+     "source": "AGAD 1/354/0/25/3654, стр. 7",
+     "tag": {
+      "ru": "Три корчмы",
+      "be": "Тры карчмы",
+      "en": "Three taverns"
+     },
+     "text": {
+      "ru": "У имения было три дворные корчмы: в Войровке с мельницей и пивоварней, в Яченке с пивоварней и мельницей на речке Зелень (?) и корчма «Утеха» по дороге на Бахаревичи.",
+      "be": "У маёнтка былі тры дворныя карчмы: у Вайроўцы з млынам і броварам, у Яценцы з броварам і млынам на рачулцы Зелень (?) і карчма «Уцеха» па дарозе на Бахарэвічы.",
+      "en": "The estate had three manorial taverns: at Vajroŭka with a mill and brewery, at Jačonka with a brewery and a mill on the stream Zieleń (?), and the “Uciecha” tavern on the road to Bacharevičy."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1766",
+     "source": "AGAD 1/354/0/25/3654, стр. 18",
+     "tag": {
+      "ru": "Доход имения",
+      "be": "Даход маёнтка",
+      "en": "The estate’s income"
+     },
+     "text": {
+      "ru": "По Суммариушу на 1766 год имение приносило 9201 злотый 26½ гроша в год; одна аренда яченской корчмы давала 1000 злотых, но шла в Койдановский замок.",
+      "be": "Па Сумарыушу на 1766 год маёнтак прыносіў 9201 злоты 26½ гроша ў год; адна арэнда яценскай карчмы давала 1000 злотых, але ішла ў Койданаўскі замак.",
+      "en": "According to the summary for 1766, the estate brought in 9,201 złoty 26½ groszy a year; the lease of the Jačonka tavern alone yielded 1,000 złoty, but it went to Kojdanava castle."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1765–1785",
+     "source": "AGAD 1/354/0/25/3654, стр. 16; AGAD 1/354/0/25/3655, стр. 57",
+     "tag": {
+      "ru": "Барщина выросла",
+      "be": "Паншчына вырасла",
+      "en": "More labour service"
+     },
+     "text": {
+      "ru": "В 1765 году тяглый мужчина из Баламутовичей отрабатывал три дня в неделю; по инвентарю 1785–1791 годов тяглые Яченки и Баламутовичей отбывали уже четыре дня в неделю и шесть «гвалтов» до жатвы.",
+      "be": "У 1765 годзе цяглы мужчына з Баламутавічаў адпрацоўваў тры дні на тыдзень; па інвентары 1785–1791 гадоў цяглыя Яценкі і Баламутавічаў адбывалі ўжо чатыры дні на тыдзень і шэсць «гвалтаў» да жніва.",
+      "en": "In 1765 a draught-holding man from Bałamutavičy owed three days of labour a week; by the inventory of 1785–1791 the draught peasants of Jačonka and Bałamutavičy owed four days a week plus six “gwałty” before the harvest."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1785",
+     "source": "AGAD 1/354/0/25/3655, стр. 54",
+     "tag": {
+      "ru": "Бояре-почтальоны",
+      "be": "Баяры-паштальёны",
+      "en": "Boyar couriers"
+     },
+     "text": {
+      "ru": "Бояре из Кашкан, кроме чинша, обязаны были возить письма — до 30 (?) миль в год по распоряжению несвижского администратора.",
+      "be": "Баяры з Кашкан, акрамя чынша, павінны былі вазіць лісты — да 30 (?) міль у год па загадзе нясвіжскага адміністратара.",
+      "en": "Besides paying rent, the boyars of Kaškany had to carry letters — up to 30 (?) miles a year, as ordered by the Nieśwież administrator."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1785",
+     "source": "AGAD 1/354/0/25/3655, стр. 54",
+     "tag": {
+      "ru": "Чинш на святого Мартина",
+      "be": "Чынш на святога Марціна",
+      "en": "Rent on St Martin’s Day"
+     },
+     "text": {
+      "ru": "Земяне застенков платили чинш на святого Мартина (11 ноября) и сверх того по грошу с каждого злотого, а по давнему обычаю чинили дороги, мосты, гребли и упусты.",
+      "be": "Зямяне засценкаў плацілі чынш на святога Марціна (11 лістапада) і звыш таго па грошу з кожнага злотага, а па даўнім звычаі чынілі дарогі, масты, грэблі і ўпусты.",
+      "en": "The hamlet gentry paid their rent on St Martin’s Day (11 November) plus one grosz for every złoty, and by old custom repaired the roads, bridges, dams and sluices."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1765–1785",
+     "source": "AGAD 1/354/0/25/3654, стр. 17; AGAD 1/354/0/25/3655, стр. 54",
+     "tag": {
+      "ru": "Хорунжий Сипович",
+      "be": "Харунжы Сіповіч",
+      "en": "Standard-bearer Sipowicz"
+     },
+     "text": {
+      "ru": "Хорунжий Григорий Сипович из Рабуневичей освобождён от чинша в обоих инвентарях; в 1785 году ему поручен надзор за ремонтом дорог и мостов.",
+      "be": "Харунжы Рыгор Сіповіч з Рабуневічаў вызвалены ад чынша ў абодвух інвентарах; у 1785 годзе яму даручаны нагляд за рамонтам дарог і мастоў.",
+      "en": "Standard-bearer Hryhory Sipowicz of Rabuniewicze is exempt from rent in both inventories; in 1785 he was put in charge of road and bridge repairs."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1765",
+     "source": "AGAD 1/354/0/25/3654, стр. 17",
+     "tag": {
+      "ru": "Стрелец и лесники",
+      "be": "Стралец і ляснікі",
+      "en": "An archer and foresters"
+     },
+     "text": {
+      "ru": "Земянин Теодор Мястовский (?) из Ладык служил стрельцом при Койдановском замке, а Самуэль Мацеевский и Матиаш Бохан из Томашевичей — при лесничестве; все они были освобождены от чинша.",
+      "be": "Зямянін Тэадор Мястоўскі (?) з Ладык служыў стральцом пры Койданаўскім замку, а Самуэль Мацееўскі і Мацяш Бохан з Тамашэвічаў — пры лясніцтве; усе яны былі вызваленыя ад чынша.",
+      "en": "The landholder Teodor Miastowski (?) of Ładyki served as an archer at Kojdanava castle, and Samuel Maciejowski and Matyasz Bochan of Tomaszowicze as foresters; all were exempt from rent."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1785",
+     "source": "AGAD 1/354/0/25/3655, стр. 55–56",
+     "tag": {
+      "ru": "Хозяйство Яченки",
+      "be": "Гаспадарка Яценкі",
+      "en": "The Jačonka farms"
+     },
+     "text": {
+      "ru": "В 1785 году в Яченке 35 крестьянских дворов, у которых 52 вола, 36 коней, 37 коров и 136 овец.",
+      "be": "У 1785 годзе ў Яценцы 35 сялянскіх двароў, у якіх 52 валы, 36 коней, 37 кароў і 136 авечак.",
+      "en": "In 1785 Jačonka had 35 peasant households, owning 52 oxen, 36 horses, 37 cows and 136 sheep."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1765–1785",
+     "source": "подсчёт по инвентарям",
+     "tag": {
+      "ru": "Что в индексе",
+      "be": "Што ў індэксе",
+      "en": "What the index holds"
+     },
+     "text": {
+      "ru": "В инвентаре 1765 года записаны только мужчины — 297 человек; в 1785 году у крестьян Яченки и Баламутовичей записаны семьи целиком, многие с возрастом, а у земян — только держатели: всего 381 человек.",
+      "be": "У інвентары 1765 года запісаныя толькі мужчыны — 297 чалавек; у 1785 годзе ў сялян Яценкі і Баламутавічаў запісаныя сем'і цалкам, многія з узростам, а ў зямян — толькі трымальнікі: усяго 381 чалавек.",
+      "en": "The 1765 inventory lists only men — 297 people; in 1785 the peasants of Jačonka and Bałamutavičy are listed with whole families, many with ages, while for the gentry only the holders are named: 381 people in all."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "AGAD, 1/354/0/25/3655 (Archiwum Radziwiłłów, dz. XXV, sygn. 3655)",
+     "doc": "Инвентарь имения Самуэлево (по обложке — 1791 г.): «Regestr Osiadłości Ziemian w Zasciankach Samuelowskich … do opłaty Czynszu na Rok 1785» и «Opisanie Poddaństwa do Samuelowa należących» (деревни Яченка и Баламутовичи), с повинностями.",
+     "years": "1785 (обл. 1791)",
+     "leaves": "стр. инв. 52–57; кадры 8–13",
+     "records": "жители 381",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/smv-inv-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/smv-inv/zhiteli.csv"
+    }
+   ],
+   "year": "1785",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Rusaków"
+    ],
+    "main": [
+     "Rusaków"
+    ],
+    "year": "1785"
+   },
+   "findKeys": {
+    "mine": [
+     "Русаков"
+    ],
+    "all": [
+     "Zancyc",
+     "Баламутович",
+     "Ванюков",
+     "Войровк",
+     "Вязын",
+     "Городищ",
+     "Дещ",
+     "Дубищ",
+     "Жак",
+     "Жмак",
+     "Занцыц",
+     "Змак",
+     "Кашкан",
+     "Корм",
+     "Ладык",
+     "Ляды",
+     "Марковщ",
+     "Пинн",
+     "Подлад",
+     "Подляд",
+     "Рабин",
+     "Рабунев",
+     "Русаков",
+     "Рябин",
+     "Сенн",
+     "Стемпков",
+     "Степков",
+     "Томашевич",
+     "Узск",
+     "Хрыст",
+     "Шабунев",
+     "Яченк",
+     "Яченск"
+    ]
+   },
+   "siblings": [
+    "jacenka",
+    "balamutavicy",
+    "kaskany",
+    "vojrauka",
+    "markauscyzna",
+    "zielien-uzkaje",
+    "ladyki",
+    "korma",
+    "haradzisca-uzda",
+    "padladdzie",
+    "tamasevicy",
+    "dubisca",
+    "zaki",
+    "sciapkouscyna",
+    "rabunievicy",
+    "viazynskaja",
+    "pinnoje",
+    "dzescanka",
+    "rusakova",
+    "rabin-barok",
+    "zancyc-lada"
+   ],
+   "srcYear": "1785",
+   "leavesWord": {
+    "ru": "стр.",
+    "be": "с.",
+    "en": "p."
+   },
+   "placeInfo": {
+    "as": "Rusaków",
+    "match": "Русаково — деревня Узденского р-на, 53.5471, 27.5096",
+    "status": "вероятно",
+    "leaves": "09R",
+    "prev": "—",
+    "link": ""
+   }
+  }
+ ]
+}

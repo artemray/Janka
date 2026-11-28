@@ -228,6 +228,9 @@
     "col": "Населённый пункт",
     "vals": [
      "Burbiszki (pow. wiłkomierski)"
+    ],
+    "main": [
+     "Burbiszki (pow. wiłkomierski)"
     ]
    },
    "findKeys": {
@@ -269,11 +272,14 @@
     "kurkle",
     "miszkiniszki"
    ],
+   "srcYear": null,
+   "leavesWord": null,
    "placeInfo": {
     "as": "Burbiszki (Inwentarz Burbiszek; Dwór Burbiski; Wieś Burbiszki)",
     "match": "Burbiškis — усадьба и деревня, Аникшчяйский р-н, Литва (у р. Аникшта)",
     "status": "вероятно",
     "leaves": "1, 20, 22–23",
+    "prev": "",
     "link": "https://en.wikipedia.org/wiki/Burbi%C5%A1kis_Manor_(Anyk%C5%A1%C4%8Diai)"
    }
   }

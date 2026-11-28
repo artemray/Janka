@@ -608,5 +608,1106 @@
    "be": "Іваноўскія",
    "en": "the Iwanowski family"
   }
+ },
+ {
+  "id": "jacenka",
+  "name": {
+   "ru": "Яченка",
+   "be": "Яценка",
+   "en": "Jačonka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.5716,
+  "lng": 27.4995,
+  "parish": "jaconka",
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 117,
+    "households": 37,
+    "m": 108,
+    "f": 1
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 137,
+    "households": 35,
+    "m": 108,
+    "f": 28
+   }
+  ],
+  "page": true,
+  "alt": "Яченка Яценка Jaczonka Jaczaka Jačonka Iaconki",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "balamutavicy",
+  "name": {
+   "ru": "Баламутовичи",
+   "be": "Баламутавічы",
+   "en": "Bałamutavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.614707,
+  "lng": 27.577664,
+  "parish": "jaconka",
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 81,
+    "households": 26,
+    "m": 81,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 109,
+    "households": 20,
+    "m": 80,
+    "f": 29
+   }
+  ],
+  "page": true,
+  "alt": "Баламутовичи Баламутавічы Bałamutowicze Bałamutavičy",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "kaskany",
+  "name": {
+   "ru": "Кашканы",
+   "be": "Кашканы",
+   "en": "Kaškany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.5448,
+  "lng": 27.5357,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 23,
+    "households": 9,
+    "m": 23,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 8,
+    "m": 9,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Кашканы Kaszkany Kaškany",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "vojrauka",
+  "name": {
+   "ru": "Войровка",
+   "be": "Войраўка",
+   "en": "Vojraŭka"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.630604,
+  "lng": 27.559272,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 3,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 4,
+    "m": 4,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Войровка Войраўка Woierowka Woyrowka Weyrowka Vojraŭka",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "markauscyzna",
+  "name": {
+   "ru": "Марковщизна",
+   "be": "Маркаўшчызна",
+   "en": "Markaŭščyzna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.63075,
+  "lng": 27.493874,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Марковщизна Маркаўшчызна Markowszczyzna Markaŭščyzna",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "zielien-uzkaje",
+  "name": {
+   "ru": "Зелень и Узское",
+   "be": "Зелень і Узкае",
+   "en": "Zielień i Uzkaje"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.5809,
+  "lng": 27.5378,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 10,
+    "m": 10,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Зелень Узское Зелень-Узское Зелень Узкае Zielenie Uskie Zielień Uzkaje",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "ladyki",
+  "name": {
+   "ru": "Ладыки",
+   "be": "Ладыкі",
+   "en": "Ładyki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.5389,
+  "lng": 27.4997,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Ладыки Ладыга Ладыкі Ładyki",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "korma",
+  "name": {
+   "ru": "Корма",
+   "be": "Корма",
+   "en": "Korma"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.5943,
+  "lng": 27.488,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 13,
+    "m": 13,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 22,
+    "households": 20,
+    "m": 21,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Корма Korma",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "haradzisca-uzda",
+  "name": {
+   "ru": "Городище",
+   "be": "Гарадзішча",
+   "en": "Haradzišča"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.5922,
+  "lng": 27.5056,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Городище Гарадзішча Horodyszcze Haradzišča",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "padladdzie",
+  "name": {
+   "ru": "Подлядье",
+   "be": "Падляддзе",
+   "en": "Padladdzie"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.615197,
+  "lng": 27.535115,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Подладье Падладдзе Podładzie Padładdzie Подлядье Падляддзе",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "tamasevicy",
+  "name": {
+   "ru": "Томашевичи и Бохоны",
+   "be": "Тамашэвічы і Бохоны",
+   "en": "Tamaševičy i Bochony"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.637959,
+  "lng": 27.514972,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": 16,
+    "m": 16,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 17,
+    "households": 17,
+    "m": 17,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Томашевичи Бохоны Тамашэвічы Tomaszewicze Bochony Tamaševičy",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "dubisca",
+  "name": {
+   "ru": "Дубище",
+   "be": "Дубішча",
+   "en": "Dubišča"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.654569,
+  "lng": 27.52037,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Дубище Дубішча Dubiszcze Dubišča",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "zaki",
+  "name": {
+   "ru": "Жаки (Хрысты)",
+   "be": "Жакі (Хрысты)",
+   "en": "Žaki (Chrysty)"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.66102,
+  "lng": 27.549131,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 14,
+    "households": 12,
+    "m": 14,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Жаки Хрысты Жакі Żaki Chrysty Chrystów Žaki",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "sciapkouscyna",
+  "name": {
+   "ru": "Степковщина",
+   "be": "Сцяпкоўшчына",
+   "en": "Sciapkoŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.667607,
+  "lng": 27.512627,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Степковщина Стемпковщина Сцяпкоўшчына Stempkowszczyzna Stepkowszczyzna Sciapkoŭščyna",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "rabunievicy",
+  "name": {
+   "ru": "Рабуневичи (Шабуневичи)",
+   "be": "Рабуневічы (Шабуневічы)",
+   "en": "Rabunievičy (Šabunievičy)"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.626216,
+  "lng": 27.550103,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": 8,
+    "f": 1
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 12,
+    "m": 10,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Рабуневичи Шабуневичи Рабуневічы Rabuniewicze Szabuniewicze Rabunievičy Шабуневичи Шабуневічы Szabuniewicze Šabunievičy",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "viazynskaja",
+  "name": {
+   "ru": "Ванюковщина и Жмаки",
+   "be": "Ванюкоўшчына і Жмакі",
+   "en": "Vaniukoŭščyna i Žmaki"
+  },
+  "kind": {
+   "ru": "застенки Вязынского ключа",
+   "be": "засценкі Вязынскага ключа",
+   "en": "hamlets of the Viazyn estate"
+  },
+  "lat": 53.667072,
+  "lng": 27.478129,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 0,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 0,
+    "m": 8,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Вязынская волость Ванюковщина Змаки Wiazyński Wiazyńska Waniukowszczyzna Zmaki Жмаки Жмакі Żmaki Žmaki Вязынская волость",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "pinnoje",
+  "name": {
+   "ru": "Сенное",
+   "be": "Сеннае",
+   "en": "Siennaje"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.558765,
+  "lng": 27.513928,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Пинное Pinnoie Pinnoje Сенное Сеннае Siennaje",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "dzescanka",
+  "name": {
+   "ru": "Дещенка",
+   "be": "Дзешчанка",
+   "en": "Dzieščanka"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.5798,
+  "lng": 27.4615,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Дещенка Дзешчанка Dzieszczonka Dzieščanka",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "rusakova",
+  "name": {
+   "ru": "Русаково",
+   "be": "Русакова",
+   "en": "Rusakova"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.5471,
+  "lng": 27.5096,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 2,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Русаково Русакова Rusaków Rusakova",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "rabin-barok",
+  "name": {
+   "ru": "Рябины Борок",
+   "be": "Рабіны Барок",
+   "en": "Rabiny Barok"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.558904,
+  "lng": 27.460633,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 2,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Рабин Борок Рабін Барок Rabiny Borek Рябины Борок Рябиновка",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "zancyc-lada",
+  "name": {
+   "ru": "Ляды",
+   "be": "Ляды",
+   "en": "Lady"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.519087,
+  "lng": 27.523011,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smv-inv-1785",
+    "year": 1785,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1785",
+     "be": "інв. 1785",
+     "en": "inv. 1785"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Zancyc Łada Занцыц Лада Ляды Lady",
+  "owner": {
+   "year": 1765,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
  }
 ]

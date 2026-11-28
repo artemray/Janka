@@ -228,6 +228,9 @@
     "col": "Населённый пункт",
     "vals": [
      "Miszkiniszki (zaścianek)"
+    ],
+    "main": [
+     "Miszkiniszki (zaścianek)"
     ]
    },
    "findKeys": {
@@ -269,11 +272,14 @@
     "kurkle",
     "miszkiniszki"
    ],
+   "srcYear": null,
+   "leavesWord": null,
    "placeInfo": {
     "as": "Miszkiniszki",
     "match": "не установлено (лит. форма предположительно Miškiniškės / Miškiniškiai)",
     "status": "не установлено",
     "leaves": "22–22 об.",
+    "prev": "",
     "link": ""
    }
   }

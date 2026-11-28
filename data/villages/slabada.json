@@ -228,6 +228,9 @@
     "col": "Населённый пункт",
     "vals": [
      "Słoboda (Słobódka)"
+    ],
+    "main": [
+     "Słoboda (Słobódka)"
     ]
    },
    "findKeys": {
@@ -269,11 +272,14 @@
     "kurkle",
     "miszkiniszki"
    ],
+   "srcYear": null,
+   "leavesWord": null,
    "placeInfo": {
     "as": "Słoboda / Słobódka (Figura Wsi Słobodki; Wie[ś] Słoboda)",
     "match": "В Самохваловичской вол. есть Слобода Прилукская, Слобода Самохваловичская, Слободка Белиновичская",
     "status": "не установлено",
     "leaves": "16–16 об.",
+    "prev": "",
     "link": "https://www.radzima.net/ru/volost/samokhvalovichskaya.html"
    }
   }

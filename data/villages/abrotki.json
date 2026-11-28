@@ -228,6 +228,9 @@
     "col": "Населённый пункт",
     "vals": [
      "Obrotki"
+    ],
+    "main": [
+     "Obrotki"
     ]
    },
    "findKeys": {
@@ -269,11 +272,14 @@
     "kurkle",
     "miszkiniszki"
    ],
+   "srcYear": null,
+   "leavesWord": null,
    "placeInfo": {
     "as": "Obrotki (Wieś Obrotki)",
     "match": "Обротка — деревня и имение, Самохваловичская вол.; в 1924 — «Обротки, хутор»",
     "status": "совпадает",
     "leaves": "8 об.–9",
+    "prev": "",
     "link": "https://www.radzima.net/ru/miejsce/obrotka.html"
    }
   }

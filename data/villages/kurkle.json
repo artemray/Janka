@@ -228,6 +228,9 @@
     "col": "Населённый пункт",
     "vals": [
      "Kurkle"
+    ],
+    "main": [
+     "Kurkle"
     ]
    },
    "findKeys": {
@@ -269,11 +272,14 @@
     "kurkle",
     "miszkiniszki"
    ],
+   "srcYear": null,
+   "leavesWord": null,
    "placeInfo": {
     "as": "Kurkle",
     "match": "Kurkliai, Аникшчяйский р-н, Литва [?]",
     "status": "вероятно",
     "leaves": "22–22 об.",
+    "prev": "",
     "link": ""
    }
   }

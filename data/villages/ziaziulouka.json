@@ -228,6 +228,9 @@
     "col": "Населённый пункт",
     "vals": [
      "Zieziulówka"
+    ],
+    "main": [
+     "Zieziulówka"
     ]
    },
    "findKeys": {
@@ -269,11 +272,14 @@
     "kurkle",
     "miszkiniszki"
    ],
+   "srcYear": null,
+   "leavesWord": null,
    "placeInfo": {
     "as": "Zieziulówka (Wieś Zieziulówka)",
     "match": "В списке волости нет",
     "status": "не установлено",
     "leaves": "10",
+    "prev": "",
     "link": ""
    }
   }

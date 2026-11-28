@@ -228,6 +228,9 @@
     "col": "Населённый пункт",
     "vals": [
      "Łobody"
+    ],
+    "main": [
+     "Łobody"
     ]
    },
    "findKeys": {
@@ -269,11 +272,14 @@
     "kurkle",
     "miszkiniszki"
    ],
+   "srcYear": null,
+   "leavesWord": null,
    "placeInfo": {
     "as": "Łobody (Wieś Łobody)",
     "match": "Лабода / Лабоды — деревня, Самохваловичская вол.; сейчас Фанипольский с/с Дзержинского р-на",
     "status": "вероятно",
     "leaves": "7–7 об.",
+    "prev": "",
     "link": "https://www.radzima.net/ru/miejsce/laboda.html"
    }
   }

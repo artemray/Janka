@@ -228,6 +228,9 @@
     "col": "Населённый пункт",
     "vals": [
      "Zabołocie"
+    ],
+    "main": [
+     "Zabołocie"
     ]
    },
    "findKeys": {
@@ -269,11 +272,14 @@
     "kurkle",
     "miszkiniszki"
    ],
+   "srcYear": null,
+   "leavesWord": null,
    "placeInfo": {
     "as": "Zabołocie (Wieś Zabołocie)",
     "match": "В списке Самохваловичской вол. (1870) такой деревни нет",
     "status": "не установлено",
     "leaves": "9 об.–10",
+    "prev": "",
     "link": ""
    }
   }

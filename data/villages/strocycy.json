@@ -228,6 +228,9 @@
     "col": "Населённый пункт",
     "vals": [
      "Stroczyce"
+    ],
+    "main": [
+     "Stroczyce"
     ]
    },
    "findKeys": {
@@ -269,11 +272,14 @@
     "kurkle",
     "miszkiniszki"
    ],
+   "srcYear": null,
+   "leavesWord": null,
    "placeInfo": {
     "as": "Wieś Stroczyce",
     "match": "Строчицы (совр. Минский р-н, у р. Птичь)",
     "status": "совпадает",
     "leaves": "17 об.",
+    "prev": "",
     "link": ""
    }
   }

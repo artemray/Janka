@@ -50,7 +50,7 @@
     (vd.docs || []).forEach((d) => { const k = d.csv.zhiteli; (vdocs[k] = vdocs[k] || { d, vs: [] }).vs.push({ vv, d }); });
   });
   Object.entries(vdocs).forEach(([k, { d, vs }]) => jobs.push({ key: `v:${k}`, local: () => loadCSV(k), sheet: d.sheet && (() => loadSheet(d.sheet, 'Жители', 'ID')),
-    make: (rows) => vs.flatMap(({ vv, d: dd }) => { const rr = rows.filter((r) => dd.filter.vals.includes(r[dd.filter.col] || '')); return dd.type === 'inventory' ? invRows(vv, dd, rr) : revRows(vv, rr); }) }));
+    make: (rows) => vs.flatMap(({ vv, d: dd }) => { const rr = rows.filter((r) => dd.filter.vals.includes(r[dd.filter.col] || '') && (!dd.filter.year || r['Год'] === dd.filter.year)); return dd.type === 'inventory' ? invRows(vv, dd, rr) : revRows(vv, rr); }) }));
   let done = 0;
   await pool(jobs, 10, async (j) => { parts[j.key] = j.make(await j.local()); done++; if (done % 10 === 0) $('count').textContent = `${t('loading')} ${Math.round(done / jobs.length * 100)}%`; });
   all = flat();

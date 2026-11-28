@@ -228,6 +228,9 @@
     "col": "Населённый пункт",
     "vals": [
      "Popowicze alias Dziechciórówka"
+    ],
+    "main": [
+     "Popowicze alias Dziechciórówka"
     ]
    },
    "findKeys": {
@@ -270,11 +273,14 @@
     "kurkle",
     "miszkiniszki"
    ],
+   "srcYear": null,
+   "leavesWord": null,
    "placeInfo": {
     "as": "Zaścianek Popowicze, alias Dziechciórówka",
     "match": "В списке волости нет (возм. Поповичи / Дегтярёвка)",
     "status": "не установлено",
     "leaves": "17",
+    "prev": "",
     "link": ""
    }
   }

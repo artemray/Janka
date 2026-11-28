@@ -228,6 +228,9 @@
     "col": "Населённый пункт",
     "vals": [
      "Wildziszki"
+    ],
+    "main": [
+     "Wildziszki"
     ]
    },
    "findKeys": {
@@ -269,11 +272,14 @@
     "kurkle",
     "miszkiniszki"
    ],
+   "srcYear": null,
+   "leavesWord": null,
    "placeInfo": {
     "as": "Wildziszki",
     "match": "не установлено",
     "status": "не установлено",
     "leaves": "22–22 об.",
+    "prev": "",
     "link": ""
    }
   }

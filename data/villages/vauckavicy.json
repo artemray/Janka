@@ -228,6 +228,9 @@
     "col": "Населённый пункт",
     "vals": [
      "Wołczkiewicze"
+    ],
+    "main": [
+     "Wołczkiewicze"
     ]
    },
    "findKeys": {
@@ -270,11 +273,14 @@
     "kurkle",
     "miszkiniszki"
    ],
+   "srcYear": null,
+   "leavesWord": null,
    "placeInfo": {
     "as": "Wieś Wołczkiewicze",
     "match": "Волчковичи — деревня, Самохваловичская вол.",
     "status": "совпадает",
     "leaves": "15–15 об.",
+    "prev": "",
     "link": "https://www.radzima.net/ru/miejsce/volchkevichi.html"
    }
   }

@@ -229,6 +229,9 @@
     "vals": [
      "Czerkasy",
      "— (упомянут в документе)"
+    ],
+    "main": [
+     "Czerkasy"
     ]
    },
    "findKeys": {
@@ -270,11 +273,14 @@
     "kurkle",
     "miszkiniszki"
    ],
+   "srcYear": null,
+   "leavesWord": null,
    "placeInfo": {
     "as": "Czerkasy (Dwór Czerkaski; Wieś Czerkasy)",
     "match": "Черкасы — деревня и имение, Самохваловичская вол.",
     "status": "совпадает",
     "leaves": "1, 3–6 об.",
+    "prev": "",
     "link": "https://www.radzima.net/ru/miejsce/cherkasy_4.html"
    }
   }

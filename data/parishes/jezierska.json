@@ -1,21 +1,21 @@
 {
  "id": "jezierska",
  "name": {
-  "ru": "Езерская церковь",
-  "be": "Езерская царква",
-  "en": "Jezioro church"
+  "ru": "Озеро",
+  "be": "Возера",
+  "en": "Voziera"
  },
  "church": {
   "ru": "Езерская церковь, униатская · Минский повет",
   "be": "Езерская царква, уніяцкая · Мінскі павет",
-  "en": "Jezioro church, Uniate · Minsk district"
+  "en": "Voziera church, Uniate · Minsk district"
  },
  "rite": "east",
  "panorama": "img/jezierska-panorama.webp",
  "description": {
-  "ru": "Греко-униатская приходская церковь в Езере (Jezioro) Минского повета и деканата. В индексе подлинная книга крещений и браков 1787–1799 годов и копии для консистории 1812–1817 годов. Книги чаще всего подписывали Юзеф Верыга, Томаш Клаевский и Михаил Пекарский. Позже к приходу относилась и Даниловичская каплица.",
-  "be": "Грэка-ўніяцкая парафіяльная царква ў Езеры (Jezioro) Мінскага павета і дэканата. У індэксе сапраўдная кніга хрышчэнняў і шлюбаў 1787–1799 гадоў і копіі для кансісторыі 1812–1817 гадоў. Кнігі найчасцей падпісвалі Юзаф Вярыга, Тамаш Клаеўскі і Міхаіл Пякарскі. Пазней да парафіі адносілася і Данілавіцкая капліца.",
-  "en": "The Greek Catholic parish church at Jezioro, Minsk district and deanery. The index covers the original baptism and marriage register for 1787–1799 and consistory copies for 1812–1817. The registers were most often signed by Józef Weryha, Tomasz Klajewski and Michał Piekarski. The Daniłavičy chapel later belonged to this parish."
+  "ru": "Греко-униатская приходская церковь в Озере (Jezioro) Минского повета и деканата. В индексе подлинная книга крещений и браков 1787–1799 годов и копии для консистории 1812–1817 годов. Книги чаще всего подписывали Юзеф Верыга, Томаш Клаевский и Михаил Пекарский. Позже к приходу относилась и Даниловичская каплица.",
+  "be": "Грэка-ўніяцкая парафіяльная царква у Возеры (Jezioro) Мінскага павета і дэканата. У індэксе сапраўдная кніга хрышчэнняў і шлюбаў 1787–1799 гадоў і копіі для кансісторыі 1812–1817 гадоў. Кнігі найчасцей падпісвалі Юзаф Вярыга, Тамаш Клаеўскі і Міхаіл Пякарскі. Пазней да парафіі адносілася і Данілавіцкая капліца.",
+  "en": "The Greek Catholic parish church at Voziera (Jezioro), Minsk district and deanery. The index covers the original baptism and marriage register for 1787–1799 and consistory copies for 1812–1817. The registers were most often signed by Józef Weryha, Tomasz Klajewski and Michał Piekarski. The Daniłavičy chapel later belonged to this parish."
  },
  "records": {
   "kreshchenija": "data/parishes/jezierska/kreshchenija.csv",
@@ -106,7 +106,7 @@
    "text": {
     "ru": "Похоронена Елена Зайцова, 100 лет, — «на могилках езерских при часовне в плебании».",
     "be": "Пахавана Алена Зайцава, 100 гадоў, — «на могілках езерскіх пры капліцы ў плябаніі».",
-    "en": "Helena Zajcowa was buried aged 100 — “in the Jezioro graveyard by the chapel at the presbytery”."
+    "en": "Helena Zajcowa was buried aged 100 — “in the Voziera graveyard by the chapel at the presbytery”."
    },
    "long": {
     "ru": "",
@@ -127,7 +127,7 @@
    "text": {
     "ru": "8 ноября 1797 года в Езерской церкви обвенчали восемь пар.",
     "be": "8 лістапада 1797 года ў Езерскай царкве абвянчалі восем пар.",
-    "en": "On 8 November 1797 eight couples were married at the Jezioro church."
+    "en": "On 8 November 1797 eight couples were married at the Voziera church."
    },
    "long": {
     "ru": "",
@@ -230,9 +230,9 @@
     "en": "The parish in numbers"
    },
    "text": {
-    "ru": "В индексе 1076 крещений, 249 браков и 122 погребения; больше всего крещений — из Езера, Даниловичей и застенков Мудрых и Дзежки.",
-    "be": "У індэксе 1076 хрышчэнняў, 249 шлюбаў і 122 пахаванні; найбольш хрышчэнняў — з Езера, Данілавічаў і засценкаў Мудрых і Дзежкі.",
-    "en": "The index holds 1,076 baptisms, 249 marriages and 122 burials; most baptisms come from Jezioro, Daniłavičy and the Mudrych and Dzieżki hamlets."
+    "ru": "В индексе 1076 крещений, 249 браков и 122 погребения; больше всего крещений — из Озера, Даниловичей и застенков Мудрых и Дзежки.",
+    "be": "У індэксе 1076 хрышчэнняў, 249 шлюбаў і 122 пахаванні; найбольш хрышчэнняў — з Возера, Данілавічаў і засценкаў Мудрых і Дзежкі.",
+    "en": "The index holds 1,076 baptisms, 249 marriages and 122 burials; most baptisms come from Voziera, Daniłavičy and the Mudrych and Dzieżki hamlets."
    },
    "long": {
     "ru": "",

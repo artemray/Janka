@@ -228,6 +228,9 @@
     "col": "Населённый пункт",
     "vals": [
      "Packi"
+    ],
+    "main": [
+     "Packi"
     ]
    },
    "findKeys": {
@@ -269,11 +272,14 @@
     "kurkle",
     "miszkiniszki"
    ],
+   "srcYear": null,
+   "leavesWord": null,
    "placeInfo": {
     "as": "Packi (Wieś Packi)",
     "match": "Пацки — деревня, Самохваловичская вол.",
     "status": "совпадает",
     "leaves": "8",
+    "prev": "",
     "link": "https://www.radzima.net/ru/miejsce/patski.html"
    }
   }

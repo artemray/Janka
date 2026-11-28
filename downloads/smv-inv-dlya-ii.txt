@@ -1,0 +1,1191 @@
+# Самуэлево (инвентари) — Инвентари имения 1765 и 1785 годов · Игуменский повет
+
+Имение Самуэлево Радзивиллов, приписанное к Койдановскому замку: деревни Яченка, Баламутовичи и Кашканы и около двадцати застенков земян (Корма, Томашевичи, Жаки, Рабуневичи и другие). Индекс объединяет два инвентаря из архива Радзивиллов в Варшаве — 1765/1766 и 1785 годов (по обложке дела — 1791). В них поименно перечислены хозяева и семьи, их земля, скот и повинности, а также корчмы и доходы имения.
+
+Полная выгрузка Google-таблицы документа; «(?)» и «[?]» — неуверенное чтение, записи даны как в источнике.
+
+## Sheet name: Как пользоваться
+Инвентари имения Самуэлево 1765 и 1785 годов для сайта «Янка | Janka»
+"Эта таблица — главная копия данных сайта. Что исправлено здесь, через несколько минут появляется на сайте."
+
+Листы
+"Жители — один человек в строке, в порядке инвентаря; год инвентаря — в колонке «Год». Колонку ID не менять."
+"В инвентаре 1765 года записаны только мужчины, без возраста; в 1785 году у крестьян Яченки и Баламутовичей — семьи целиком, многие с возрастом, у земян застенков — только держатели."
+"«Как написано» — дословно (сокращения раскрыты в [ ], (?) — неуверенное чтение). «Имя (польск.)» — нормализованная форма. «Фамилия двора (рус.)» — фамилия главы двора, для поиска."
+Проверено — после сверки строки со сканом поставьте «да».
+"Дворы — запись о дворе целиком и графы инвентаря (волоки, морги, скот, чинш). Итоги — итоговые строки инвентаря и сверка с построчными суммами."
+"Места — деревни и застенки; Описания — описания корчем, повинностей, доходов."
+"Находки — интересные записи и факты. Описание — название, подзаголовок и описание на трёх языках. Источники — архивные дела."
+
+Правила
+Не переименовывать листы и не менять заголовки колонок — сайт читает их по названиям.
+Новую строку добавлять в конец листа со следующим ID (например SMV-I-0679).
+Рабочие пометки и искомые фамилии сюда не вносить — таблица публичная.
+
+## Sheet name: Жители
+ID,Год,Населённый пункт,Категория,Двор,Как написано,Имя (польск.),Фамилия (в записи),Фамилия двора (рус.),Отношение к главе,Возраст,Пол,Сем. положение,Стр. инв.,Проверено
+SMV-I-0001,1765,Bałamutowicze,Ciągli,1,Leon Krecza,Leon,Krecza,Креча,глава,,М,,8
+SMV-I-0002,1765,Bałamutowicze,Ciągli,1,Astap,Eustachy,,Креча,сын,,М,,8
+SMV-I-0003,1765,Bałamutowicze,Ciągli,1,Kond[rat],Konrad / Kondrat,,Креча,сын,,М,,8
+SMV-I-0004,1765,Bałamutowicze,Ciągli,2,Hryszko Niedbayło,Grzegorz,Niedbayło,Недбайло,глава,,М,,8
+SMV-I-0005,1765,Bałamutowicze,Ciągli,2,Benedys,Benedykt,,Недбайло,сын,,М,,8
+SMV-I-0006,1765,Bałamutowicze,Ciągli,2,Wasil,Bazyli,,Недбайло,сын,,М,,8
+SMV-I-0007,1765,Bałamutowicze,Ciągli,2,Daniło,Daniel,,Недбайло,сын,,М,,8
+SMV-I-0008,1765,Bałamutowicze,Ciągli,3,Jaska Makasik,Jan(?),Makasik,Макасик(?),глава,,М,,8
+SMV-I-0009,1765,Bałamutowicze,Ciągli,3,Sciepan,Stefan,,Макасик(?),сын,,М,,8
+SMV-I-0010,1765,Bałamutowicze,Ciągli,4,Niczyper Strynkiewicz,Nicefor,Strynkiewicz,Стрынкевич,глава,,М,,8
+SMV-I-0011,1765,Bałamutowicze,Ciągli,4,Wasil,Bazyli,,Стрынкевич,сын,,М,,8
+SMV-I-0012,1765,Bałamutowicze,Ciągli,4,Kondrat,Konrad / Kondrat,,Стрынкевич,брат,,М,,8
+SMV-I-0013,1765,Bałamutowicze,Ciągli,4,Niesuer(?),Niesuer(?),,Стрынкевич,брат,,М,,8
+SMV-I-0014,1765,Bałamutowicze,Ciągli,4,Sciepan,Stefan,,Стрынкевич,брат,,М,,8
+SMV-I-0015,1765,Bałamutowicze,Ciągli,5,Marko Szkurduk,Marek,Szkurduk,Шкурдук,глава,,М,,8
+SMV-I-0016,1765,Bałamutowicze,Ciągli,5,Hawryło,Gabriel,,Шкурдук,сын,,М,,8
+SMV-I-0017,1765,Bałamutowicze,Ciągli,5,Janko,Jan,,Шкурдук,сын,,М,,8
+SMV-I-0018,1765,Bałamutowicze,Ciągli,5,Sciepan,Stefan,,Шкурдук,сын,,М,,8
+SMV-I-0019,1765,Bałamutowicze,Ciągli,5,Daniel,Daniel,,Шкурдук,сын,,М,,8
+SMV-I-0020,1765,Bałamutowicze,Ciągli,6,Wasil Strynkiewicz,Bazyli,Strynkiewicz,Стрынкевич,глава,,М,,8
+SMV-I-0021,1765,Bałamutowicze,Ciągli,6,Andrzey,Andrzej,,Стрынкевич,сын,,М,,8
+SMV-I-0022,1765,Bałamutowicze,Ciągli,6,Matasz(?),Matasz(?) / Mateusz(?),,Стрынкевич,пасынок,,М,,8
+SMV-I-0023,1765,Bałamutowicze,Ciągli,6,Hryszko,Grzegorz,,Стрынкевич,пасынок,,М,,8
+SMV-I-0024,1765,Bałamutowicze,Ciągli,6,Hnat,Ignacy,,Стрынкевич,пасынок,,М,,8
+SMV-I-0025,1765,Bałamutowicze,Ciągli,7,Astap Rubsztenik(?),Eustachy,Rubsztenik(?),Рубштеник(?),глава,,М,,8
+SMV-I-0026,1765,Bałamutowicze,Ciągli,7,Asip,Józef,,Рубштеник(?),сын,,М,,8
+SMV-I-0027,1765,Bałamutowicze,Ciągli,8,Maysiey Krecza,Mojżesz,Krecza,Креча,глава,,М,,8
+SMV-I-0028,1765,Bałamutowicze,Ciągli,8,Andrzey,Andrzej,,Креча,сын,,М,,8
+SMV-I-0029,1765,Bałamutowicze,Ciągli,9,Iwan Krecza,Jan,Krecza,Креча,глава,,М,,8
+SMV-I-0030,1765,Bałamutowicze,Ciągli,9,Wasil,Bazyli,,Креча,сын,,М,,8
+SMV-I-0031,1765,Bałamutowicze,Ciągli,10,Maxim Krecza,Maksym,Krecza,Креча,глава,,М,,8
+SMV-I-0032,1765,Bałamutowicze,Ciągli,10,Hryszka,Grzegorz,,Креча,сын,,М,,8
+SMV-I-0033,1765,Bałamutowicze,Ciągli,11,Iwan Bierech,Jan,Bierech,Берех(?),глава,,М,,8
+SMV-I-0034,1765,Bałamutowicze,Ciągli,11,Iwan,Jan,,Берех(?),сын,,М,,8
+SMV-I-0035,1765,Bałamutowicze,Ciągli,11,Michałko,Michał,,Берех(?),внук (сын сына Iwana),,М,,8
+SMV-I-0036,1765,Bałamutowicze,Ciągli,11,Pauluk,Paweł,,Берех(?),внук (сын сына Iwana),,М,,8
+SMV-I-0037,1765,Bałamutowicze,Ciągli,11,Benedys,Benedykt,,Берех(?),внук (сын сына Iwana),,М,,8
+SMV-I-0038,1765,Bałamutowicze,Ciągli,12,Sawasciey Makas,Sebastian,Makas,Макас,глава,,М,,8
+SMV-I-0039,1765,Bałamutowicze,Ciągli,12,Wasil,Bazyli,,Макас,брат,,М,,8
+SMV-I-0040,1765,Bałamutowicze,Ciągli,13,Wasil Makas,Bazyli,Makas,Макас,глава,,М,,8
+SMV-I-0041,1765,Bałamutowicze,Ciągli,14,Latap(?) Makas,Latap(?) / Eustachy(?),Makas,Макас,глава,,М,,8
+SMV-I-0042,1765,Bałamutowicze,Ciągli,14,Maysiey,Mojżesz,,Макас,сын,,М,,8
+SMV-I-0043,1765,Bałamutowicze,Ciągli,15,Kondrat Basałtay(?),Konrad / Kondrat,Basałay,Басалай,глава,,М,,8
+SMV-I-0044,1765,Bałamutowicze,Ciągli,15,Jakim,Joachim,,Басалтай(?),сын,,М,,8
+SMV-I-0045,1765,Bałamutowicze,Ciągli,15,Chwiedor,Teodor,,Басалтай(?),сын,,М,,8
+SMV-I-0046,1765,Bałamutowicze,Ciągli,15,Sciepan,Stefan,,Басалтай(?),сын,,М,,8
+SMV-I-0047,1765,Bałamutowicze,Ciągli,15,Ławryn,Wawrzyniec,,Басалтай(?),сын,,М,,8
+SMV-I-0048,1765,Bałamutowicze,Ciągli,15,Jan/cyp(?),Jancyp(?),,Басалтай(?),сын,,М,,8
+SMV-I-0049,1765,Bałamutowicze,Ciągli,16,Andrzey Bahrycewicz,Andrzej,Bahrycewicz,Багрицевич,глава,,М,,8
+SMV-I-0050,1765,Bałamutowicze,Ciągli,16,Maciey,Maciej,,Багрицевич,сын,,М,,8
+SMV-I-0051,1765,Bałamutowicze,Ciągli,16,Jakim,Joachim,,Багрицевич,сын,,М,,8
+SMV-I-0052,1765,Bałamutowicze,Ciągli,17,Siemion Ryś newik(?),Szymon,Ryśnewik(?),Рысневик(?),глава,,М,,8
+SMV-I-0053,1765,Bałamutowicze,Ciągli,17,Pauluk,Paweł,,Рысневик(?),сын,,М,,8
+SMV-I-0054,1765,Bałamutowicze,Ciągli,17,Achrem,Efrem,,Рысневик(?),сын,,М,,8
+SMV-I-0055,1765,Bałamutowicze,Ciągli,18,Karniey Makas,Korneliusz,Makas,Макас,глава,,М,,8
+SMV-I-0056,1765,Bałamutowicze,Ciągli,18,Sciepan,Stefan,,Макас,сын,,М,,8
+SMV-I-0057,1765,Bałamutowicze,Ciągli,18,Siemion,Szymon,,Макас,сын,,М,,8
+SMV-I-0058,1765,Bałamutowicze,Ciągli,18,Pauluk,Paweł,,Макас,сын,,М,,8
+SMV-I-0059,1765,Bałamutowicze,Ciągli,19,Iwan Makas,Jan,Makas,Макас,глава,,М,,8
+SMV-I-0060,1765,Bałamutowicze,Ciągli,19,Janko,Jan,,Макас,сын,,М,,8
+SMV-I-0061,1765,Bałamutowicze,Ciągli,19,Jasko,Jan,,Макас,сын,,М,,8
+SMV-I-0062,1765,Bałamutowicze,Ciągli,19,Dmitruk,Dymitr,,Макас,сын,,М,,8
+SMV-I-0063,1765,Bałamutowicze,Ciągli,20,Chwiedor Krecza,Teodor,Krecza,Креча,глава,,М,,8
+SMV-I-0064,1765,Bałamutowicze,Ciągli,20,Kuźma,Kosma,,Креча,пасынок,,М,,8
+SMV-I-0065,1765,Bałamutowicze,Ciągli,20,Kauruk(?),Kauruk(?),,Креча,пасынок,,М,,8
+SMV-I-0066,1765,Bałamutowicze,Ciągli,21,Iwan Makas drugi,Jan,Makas,Макас,глава,,М,,8
+SMV-I-0067,1765,Bałamutowicze,Ciągli,21,Wasil,Bazyli,,Макас,сын,,М,,8
+SMV-I-0068,1765,Bałamutowicze,Ciągli,21,Trochim,Trofim,,Макас,сын,,М,,8
+SMV-I-0069,1765,Bałamutowicze,Ciągli,21,Hryszka,Grzegorz,,Макас,сын,,М,,8
+SMV-I-0070,1765,Bałamutowicze,Ciągli,,Siemien Rusak,Szymon,Rusak,Русак,прежний держатель,,М,,8
+SMV-I-0071,1765,Bałamutowicze,Ciągli,,Arędarz Weyrowski(?) Meier(?),Meier(?),,Русак,держатель (арендарь),,М,,8
+SMV-I-0072,1765,Bałamutowicze,Ciągli,,Iwan Łosik(?),Jan,Łosik(?),Лосик(?),прежний держатель,,М,,8
+SMV-I-0073,1765,Bałamutowicze,Ciągli,,Arędarz Ucieski(?) Icko,Icko,,Лосик(?),держатель (арендарь),,М,,8
+SMV-I-0074,1765,Bałamutowicze,Ciągli,22,Janka Krecza Woyt,Jan,Krecza,Креча,глава (войт),,М,,8
+SMV-I-0075,1765,Bałamutowicze,Ciągli,22,Marcin,Marcin,,Креча,сын,,М,,8
+SMV-I-0076,1765,Bałamutowicze,Ciągli,22,Leon,Leon,,Креча,сын,,М,,8
+SMV-I-0077,1765,Bałamutowicze,Ciągli,22,Andrzey,Andrzej,,Креча,сын,,М,,8
+SMV-I-0078,1765,Jaczonka,Ciągli,1,Andrzey Rabcika(?),Andrzej,Rabcika(?),Рабчик(?),глава,,М,,9
+SMV-I-0079,1765,Jaczonka,Ciągli,1,Amel[ian](?),Emilian(?),,Рабчик(?),сын,,М,,9
+SMV-I-0080,1765,Jaczonka,Ciągli,2,Mikita Strynkiewicz,Nikita,Strynkiewicz,Стрынкевич,глава,,М,,9
+SMV-I-0081,1765,Jaczonka,Ciągli,2,Karniey,Korneliusz,,Стрынкевич,сын,,М,,9
+SMV-I-0082,1765,Jaczonka,Ciągli,3,Hryszko Bahrycewicz,Grzegorz,Bahrycewicz,Багрицевич,глава,,М,,9
+SMV-I-0083,1765,Jaczonka,Ciągli,3,Matasz,Matasz(?) / Mateusz(?),,Багрицевич,брат,,М,,9
+SMV-I-0084,1765,Jaczonka,Ciągli,4,Jasko Husało,Jan,Husało,Гусало(?),глава,,М,,9
+SMV-I-0085,1765,Jaczonka,Ciągli,4,Andrzey,Andrzej,,Гусало(?),сын,,М,,9
+SMV-I-0086,1765,Jaczonka,Ciągli,4,Michałko,Michał,,Гусало(?),сын,,М,,9
+SMV-I-0087,1765,Jaczonka,Ciągli,5,Iwan Rabcika(?),Jan,Rabcika(?),Рабчик(?),глава,,М,,9
+SMV-I-0088,1765,Jaczonka,Ciągli,5,Pietrus,Piotr,,Рабчик(?),сын,,М,,9
+SMV-I-0089,1765,Jaczonka,Ciągli,6,Chwieć(?) Husało,Teodor(?),Husało,Гусало(?),глава,,М,,9
+SMV-I-0090,1765,Jaczonka,Ciągli,7,Zachar Bahrycewicz,Zachariasz,Bahrycewicz,Багрицевич,глава,,М,,9
+SMV-I-0091,1765,Jaczonka,Ciągli,7,Andrzey,Andrzej,,Багрицевич,сын,,М,,9
+SMV-I-0092,1765,Jaczonka,Ciągli,7,Sawasciey,Sebastian,,Багрицевич,сын,,М,,9
+SMV-I-0093,1765,Jaczonka,Ciągli,7,Marcik(?),Marcin(?),,Багрицевич,сын,,М,,9
+SMV-I-0094,1765,Jaczonka,Ciągli,7,Makar,Makary,,Багрицевич,сын,,М,,9
+SMV-I-0095,1765,Jaczonka,Ciągli,8,Niesuer(?) Wierabiey,Niesuer(?),Wierabiey,Верабей(?),глава,,М,,9
+SMV-I-0096,1765,Jaczonka,Ciągli,8,Marcin,Marcin,,Верабей(?),сын,,М,,9
+SMV-I-0097,1765,Jaczonka,Ciągli,8,Apanas,Atanazy,,Верабей(?),сын,,М,,9
+SMV-I-0098,1765,Jaczonka,Ciągli,9,Procher Rabcika(?),Prochor,Rabcika(?),Рабчик(?),глава,,М,,9
+SMV-I-0099,1765,Jaczonka,Ciągli,9,Ihnat,Ignacy,,Рабчик(?),сын,,М,,9
+SMV-I-0100,1765,Jaczonka,Ciągli,9,Achrem,Efrem,,Рабчик(?),сын,,М,,9
+SMV-I-0101,1765,Jaczonka,Ciągli,9,Hryszka,Grzegorz,,Рабчик(?),сын,,М,,9
+SMV-I-0102,1765,Jaczonka,Ciągli,9,Maysiey,Mojżesz,,Рабчик(?),сын,,М,,9
+SMV-I-0103,1765,Jaczonka,Ciągli,10,Pauluk Tarasik,Paweł,Tarasik,Тарасик,глава,,М,,10
+SMV-I-0104,1765,Jaczonka,Ciągli,10,Iwan,Jan,,Тарасик,пасынок,,М,,10
+SMV-I-0105,1765,Jaczonka,Ciągli,10,Jakim,Joachim,,Тарасик,брат,,М,,10
+SMV-I-0106,1765,Jaczonka,Ciągli,11,Dziemian Maysieyczyk(?),Damian,Maysieyczyk(?),Майсейчик(?),глава,,М,,10
+SMV-I-0107,1765,Jaczonka,Ciągli,11,Wasil Szkurduk,Bazyli,Szkurduk,Майсейчик(?),швагер (свояк) главы,,М,,10
+SMV-I-0108,1765,Jaczonka,Ciągli,11,Dawid,Dawid,,Майсейчик(?),сын швагра Wasila,,М,,10
+SMV-I-0109,1765,Jaczonka,Ciągli,11,Procher,Prochor,,Майсейчик(?),сын швагра Wasila,,М,,10
+SMV-I-0110,1765,Jaczonka,Ciągli,11,Sitka(?),Sitka(?),,Майсейчик(?),сын швагра Wasila,,М,,10
+SMV-I-0111,1765,Jaczonka,Ciągli,11,Parchiem,Parchiem / Partenius(?),,Майсейчик(?),сын Dawida,,М,,10
+SMV-I-0112,1765,Jaczonka,Ciągli,,Dragun(?) Waynitowicz(?),Dragun(?),Waynitowicz(?),Вайнитович(?),прежний держатель,,М,,10
+SMV-I-0113,1765,Jaczonka,Ciągli,,Zięka(?) Draguniecha,Zięka(?),Draguniecha,Вайнитович(?),держатель (вдова?),,Ж,,10
+SMV-I-0114,1765,Jaczonka,Ciągli,,Chwiedor Rusak,Teodor,Rusak,Русак,прежний держатель,,М,,10
+SMV-I-0115,1765,Jaczonka,Ciągli,12,Mikita Dordinski(?),Nikita,Dardyński,Дардынский,глава,,М,,10
+SMV-I-0116,1765,Jaczonka,Ciągli,12,Sawka,Sawa,,Дординский(?),сын,,М,,10
+SMV-I-0117,1765,Jaczonka,Ciągli,12,Karniey,Korneliusz,,Дординский(?),брат,,М,,10
+SMV-I-0118,1765,Jaczonka,Ciągli,13,Marcin Bahrycewicz,Marcin,Bahrycewicz,Багрицевич,глава,,М,,10
+SMV-I-0119,1765,Jaczonka,Ciągli,13,Choma,Tomasz,,Багрицевич,сын,,М,,10
+SMV-I-0120,1765,Jaczonka,Ciągli,,Sciepan Kaszynski(?),Stefan,Kaszynski(?),Кашинский(?),прежний держатель,,М,,10
+SMV-I-0121,1765,Jaczonka,Ciągli,14,Darosz Dowhi(?),Doroteusz(?),Dowhi(?),Довгий(?),глава,,М,,10
+SMV-I-0122,1765,Jaczonka,Ciągli,14,Choma,Tomasz,,Довгий(?),сын,,М,,10
+SMV-I-0123,1765,Jaczonka,Ciągli,15,Pauluk Strynkiewicz,Paweł,Strynkiewicz,Стрынкевич,глава,,М,,10
+SMV-I-0124,1765,Jaczonka,Ciągli,16,Janko Klimowicz,Jan,Klimowicz,Климович,глава,,М,,10
+SMV-I-0125,1765,Jaczonka,Ciągli,16,Maysiey,Mojżesz,,Климович,сын,,М,,10
+SMV-I-0126,1765,Jaczonka,Ciągli,16,Andrey,Andrzej,,Климович,сын,,М,,10
+SMV-I-0127,1765,Jaczonka,Ciągli,17,Siemion Szkurduk,Szymon,Szkurduk,Шкурдук,глава,,М,,10
+SMV-I-0128,1765,Jaczonka,Ciągli,17,Leon,Leon,,Шкурдук,сын,,М,,10
+SMV-I-0129,1765,Jaczonka,Ciągli,17,Nazar,Nazariusz,,Шкурдук,сын,,М,,10
+SMV-I-0130,1765,Jaczonka,Ciągli,17,Łuk,Łukasz,,Шкурдук,сын,,М,,10
+SMV-I-0131,1765,Jaczonka,Ciągli,,Hryszko Amielanczyk(?),Grzegorz,Amielanczyk(?),Амелянчик(?),прежний держатель,,М,,10
+SMV-I-0132,1765,Jaczonka,Ciągli,18,Sciepan Strynkiewicz,Stefan,Strynkiewicz,Стрынкевич,глава,,М,,10
+SMV-I-0133,1765,,упомянут в тексте,,"Iwan Rabcika(?) — стар, освобождён, дегтярство",,дегтярство,,упомянут в тексте,,М,,10
+SMV-I-0134,1765,Jaczonka,Kuniczni,1,Andrzey Batrycewicz,Andrzej,Batrycewicz,Батрыцевич,глава,,М,,11
+SMV-I-0135,1765,Jaczonka,Kuniczni,1,Kapon,Kapon(?),,Батрыцевич,сын,,М,,11
+SMV-I-0136,1765,Jaczonka,Kuniczni,2,Mikita Bałatar(?),Mikita / Nikita,Bałatar(?),Балатар(?),глава,,М,,11
+SMV-I-0137,1765,Jaczonka,Kuniczni,2,Ułas,Włas(?),,Балатар(?),брат,,М,,11
+SMV-I-0138,1765,Jaczonka,Kuniczni,2,Ancyp,Antypas(?) / Ancyp,,Балатар(?),брат,,М,,11
+SMV-I-0139,1765,Jaczonka,Kuniczni,2,Michał,Michał,,Балатар(?),сын,,М,,11
+SMV-I-0140,1765,Jaczonka,Kuniczni,2,Janko,Jan,,Балатар(?),сын,,М,,11
+SMV-I-0141,1765,Jaczonka,Kuniczni,3,Maxim Kaszkan,Maksym,Kaszkan,Кашкан,глава,,М,,11
+SMV-I-0142,1765,Jaczonka,Kuniczni,3,Maciey,Maciej,,Кашкан,сын,,М,,11
+SMV-I-0143,1765,Jaczonka,Kuniczni,4,Michiey Sierko,Micheasz(?) / Michiey,Sierko,Серко,глава,,М,,11
+SMV-I-0144,1765,Jaczonka,Kuniczni,4,Marcin,Marcin,,Серко,брат,,М,,11
+SMV-I-0145,1765,Jaczonka,Kuniczni,4,Hryszko,Grzegorz,,Серко,брат,,М,,11
+SMV-I-0146,1765,Jaczonka,Kuniczni,4,Janko,Jan,,Серко,сын,,М,,11
+SMV-I-0147,1765,Jaczonka,Kuniczni,4,Jakim,Joachim,,Серко,сын,,М,,11
+SMV-I-0148,1765,Jaczonka,Kuniczni,5,Arciom Dardynski,Artemiusz(?) / Arciom,Dardynski,Дардынский,глава,,М,,11
+SMV-I-0149,1765,Jaczonka,Kuniczni,5,Cimoch,Tymoteusz,,Дардынский,сын,,М,,11
+SMV-I-0150,1765,Jaczonka,Kuniczni,5,Banady(?),Banady(?),,Дардынский,сын,,М,,11
+SMV-I-0151,1765,Jaczonka,Kuniczni,5,Mikita,Mikita / Nikita,,Дардынский,сын,,М,,11
+SMV-I-0152,1765,Jaczonka,Kuniczni,5,Ot(?),Ot(?),,Дардынский,сын,,М,,11
+SMV-I-0153,1765,Jaczonka,Kuniczni,6,Jakub Skurdek,Jakub,Skurdek,Скурдек,глава,,М,,11
+SMV-I-0154,1765,Jaczonka,Kuniczni,6,Janko,Jan,,Скурдек,сын,,М,,11
+SMV-I-0155,1765,Jaczonka,Kuniczni,6,Sidor,Izydor,,Скурдек,сын,,М,,11
+SMV-I-0156,1765,Jaczonka,Kuniczni,6,Siemion,Szymon,,Скурдек,сын,,М,,11
+SMV-I-0157,1765,Jaczonka,Kuniczni,7,Sciepan Sawicki,Stefan,Sawicki,Савицкий,глава,,М,,11
+SMV-I-0158,1765,Jaczonka,Kuniczni,7,Pawluk,Paweł,,Савицкий,сын,,М,,11
+SMV-I-0159,1765,Jaczonka,Kuniczni,8,Ułas Sierko,Włas(?) / Ułas,Sierko,Серко,глава,,М,,11
+SMV-I-0160,1765,Jaczonka,Kuniczni,8,Janko,Jan,,Серко,сын,,М,,11
+SMV-I-0161,1765,Jaczonka,Kuniczni,9,Leon Ananicz Woyt,Leon,Ananicz,Ананич,глава,,М,,11
+SMV-I-0162,1765,Jaczonka,Kuniczni,9,Benedys(?),Benedykt(?),,Ананич,сын,,М,,11
+SMV-I-0163,1765,Jaczonka,Kuniczni,9,Jan,Jan,,Ананич,сын,,М,,11
+SMV-I-0164,1765,Jaczonka,Kuniczni,10,Tenże,,,Ананич(?),"глава (тот же, что в дв. 9?)",,М,,11
+SMV-I-0165,1765,Jaczonka,Kuniczni,10,po Janku Kościele,Jan,Kościeło(?),Ананич(?),прежний держатель,,М,,11
+SMV-I-0166,1765,Jaczonka,Kuniczni,10,Apanas Warabiey,Atanazy,Warabiey,Воробей,глава,,М,,11
+SMV-I-0167,1765,Jaczonka,Kuniczni,11,Hryszko Amielanczyk,Grzegorz,Amielanczyk,Амелянчик,глава,,М,,11
+SMV-I-0168,1765,Jaczonka,Kuniczni,11,Wasil Kres(?),Bazyli,Kres(?),Амелянчик,пасынок,,М,,11
+SMV-I-0169,1765,Jaczonka,Kuniczni,12,Dawid Skurdek,Dawid,Skurdek,Скурдек,глава,,М,,11
+SMV-I-0170,1765,Jaczonka,Kuniczni,12,Mayziey,Mojżesz,,Скурдек,сын,,М,,11
+SMV-I-0171,1765,Jaczonka,Kuniczni,12,Leon,Leon,,Скурдек,сын,,М,,11
+SMV-I-0172,1765,Jaczonka,Kuniczni,12,Ancyp,Antypas(?) / Ancyp,,Скурдек,сын,,М,,11
+SMV-I-0173,1765,Jaczonka,Kuniczni,12,Wasil,Bazyli,,Скурдек,сын,,М,,11
+SMV-I-0174,1765,Jaczonka,Kuniczni,13,Naciey(?) Kościeło,Naciey(?),Kościeło,Костело(?),глава,,М,,11
+SMV-I-0175,1765,Jaczonka,Kuniczni,13,Alexiey,Aleksy,,Костело(?),сын,,М,,11
+SMV-I-0176,1765,Jaczonka,Kuniczni,14,Radzion Kaszkan,Rodion(?) / Radzion,Kaszkan,Кашкан,глава,,М,,11
+SMV-I-0177,1765,Jaczonka,Kuniczni,14,Choma,Tomasz,,Кашкан,сын,,М,,11
+SMV-I-0178,1765,Jaczonka,Kuniczni,14,Marcin,Marcin,,Кашкан,внук (сын Хомы),,М,,11
+SMV-I-0179,1765,Jaczonka,Kuniczni,14,Roman,Roman,,Кашкан,внук (сын Хомы),,М,,11
+SMV-I-0180,1765,Jaczonka,Kuniczni,15,Ihnat Kaszkan,Ignacy,Kaszkan,Кашкан,глава,,М,,11
+SMV-I-0181,1765,Jaczonka,Kuniczni,15,Ławryn,Wawrzyniec,,Кашкан,сын,,М,,11
+SMV-I-0182,1765,Jaczonka,Kuniczni,15,Marcin,Marcin,,Кашкан,сын,,М,,11
+SMV-I-0183,1765,Jaczonka,Kuniczni,15,Teodor,Teodor,,Кашкан,сын,,М,,11
+SMV-I-0184,1765,Jaczonka,Arędownicy (арендаторы),1,Jan Malinowski,Jan,Malinowski,Малиновский,глава,,М,,11
+SMV-I-0185,1765,Jaczonka,Arędownicy (арендаторы),2,Jan Husało,Jan,Husało,Гусало,глава,,М,,11
+SMV-I-0186,1765,Jaczonka,Arędownicy (арендаторы),3,Leon Bułhak,Leon,Bułhak,Булгак,глава,,М,,11
+SMV-I-0187,1765,Jaczonka,Arędownicy (арендаторы),4,Taras Wrublewski,Taras,Wrublewski,Врублевский,глава,,М,,11
+SMV-I-0188,1765,Kaszkany,Boiarowie,1,Janko Kaszkan,Jan,Kaszkan,Кашкан,глава,,М,,12
+SMV-I-0189,1765,Kaszkany,Boiarowie,1,Ahrem,Efrem,,Кашкан,сын,,М,,12
+SMV-I-0190,1765,Kaszkany,Boiarowie,2,Cimoch Aleszczyk,Tymoteusz,Aleszczyk,Алещик,глава,,М,,12
+SMV-I-0191,1765,Kaszkany,Boiarowie,2,Arciom,Artemiusz(?) / Arciom,,Алещик,сын,,М,,12
+SMV-I-0192,1765,Kaszkany,Boiarowie,2,Mina,Mina,,Алещик,сын,,М,,12
+SMV-I-0193,1765,Kaszkany,Boiarowie,3,Jakow Kaszkan,Jakub,Kaszkan,Кашкан,глава,,М,,12
+SMV-I-0194,1765,Kaszkany,Boiarowie,3,Sachon,Sachon(?),,Кашкан,сын,,М,,12
+SMV-I-0195,1765,Kaszkany,Boiarowie,3,Dawyd,Dawid,,Кашкан,сын,,М,,12
+SMV-I-0196,1765,Kaszkany,Boiarowie,4,Stanisław Kaszkan,Stanisław,Kaszkan,Кашкан,глава,,М,,12
+SMV-I-0197,1765,Kaszkany,Boiarowie,4,Alexiey,Aleksy,,Кашкан,сын,,М,,12
+SMV-I-0198,1765,Kaszkany,Boiarowie,4,Jan,Jan,,Кашкан,сын,,М,,12
+SMV-I-0199,1765,Kaszkany,Boiarowie,5,Janko Kaszkan,Jan,Kaszkan,Кашкан,глава,,М,,12
+SMV-I-0200,1765,Kaszkany,Boiarowie,5,Daniło,Daniel,,Кашкан,сын,,М,,12
+SMV-I-0201,1765,Kaszkany,Boiarowie,6,Kondrat Kaszkan,Konrad / Kondrat,Kaszkan,Кашкан,глава,,М,,12
+SMV-I-0202,1765,Kaszkany,Boiarowie,6,Asip,Józef,,Кашкан,сын,,М,,12
+SMV-I-0203,1765,Kaszkany,Boiarowie,6,Paweł,Paweł,,Кашкан,сын,,М,,12
+SMV-I-0204,1765,Kaszkany,Boiarowie,7,Sidor Kaszkan,Izydor,Kaszkan,Кашкан,глава,,М,,12
+SMV-I-0205,1765,Kaszkany,Boiarowie,7,Fedor,Teodor,,Кашкан,сын,,М,,12
+SMV-I-0206,1765,Kaszkany,Boiarowie,7,Iwan,Jan,,Кашкан,сын,,М,,12
+SMV-I-0207,1765,Kaszkany,Boiarowie,7,Siemion,Szymon,,Кашкан,сын,,М,,12
+SMV-I-0208,1765,Kaszkany,Boiarowie,8,Cimoch Kaszkan,Tymoteusz,Kaszkan,Кашкан,глава,,М,,12
+SMV-I-0209,1765,Kaszkany,Boiarowie,8,Ihnat,Ignacy,,Кашкан,сын,,М,,12
+SMV-I-0210,1765,Kaszkany,Boiarowie,9,Hryszka Tarasik,Grzegorz,Tarasik,Тарасик,глава,,М,,12
+SMV-I-0211,1765,Bałamutowicze,арендаторы грунта Dworzecki,1,Potap Makas,Potap,Makas,Макас,глава,,М,,12
+SMV-I-0212,1765,Bałamutowicze,арендаторы грунта Dworzecki,2,Iwan Krecza,Jan,Krecza,Креча,глава,,М,,12
+SMV-I-0213,1765,Bałamutowicze,арендаторы грунта Dworzecki,3,Janka Krecza,Jan,Krecza,Креча,глава,,М,,12
+SMV-I-0214,1765,Bałamutowicze,арендаторы грунта Dworzecki,4,Chwiedor Krecza,Teodor,Krecza,Креча,глава,,М,,12
+SMV-I-0215,1765,Woierowka,Ziemianie,1,Jakub Chotkiewicz Krawiec,Jakub,Chotkiewicz,Хоткевич,глава,,М,,13
+SMV-I-0216,1765,Woierowka,Ziemianie,2,Daniel Wrublewski Kowal,Daniel,Wrublewski,Врублевский,глава,,М,,13
+SMV-I-0217,1765,Woierowka,Ziemianie,2,z Bratem Michałem,Michał,,Врублевский,брат,,М,,13
+SMV-I-0218,1765,Woierowka,Ziemianie,3,Iwan Kratowicz Młynarz,Jan,Kratowicz(?),Кратович(?),глава,,М,,13
+SMV-I-0219,1765,Markowszczyzna,Ziemianie,1,Benedykt Korzeniewski,Benedykt,Korzeniewski,Коржениевский,глава,,М,,13
+SMV-I-0220,1765,Markowszczyzna,Ziemianie,2,Stefan Ko[rz]eniewski(?),Stefan,Korzeniewski(?),Коржениевский(?),глава,,М,,13
+SMV-I-0221,1765,Uskie y Zielenie,Ziemianie,1,Konstanty Korzeniewski,Konstanty,Korzeniewski,Коржениевский,глава,,М,,13
+SMV-I-0222,1765,Uskie y Zielenie,Ziemianie,2,Antoni Borysewicz,Antoni,Borysewicz,Борисевич,глава,,М,,13
+SMV-I-0223,1765,Uskie y Zielenie,Ziemianie,3,Samuel Oleszkiewicz,Samuel,Oleszkiewicz,Олешкевич,глава,,М,,13
+SMV-I-0224,1765,Uskie y Zielenie,Ziemianie,4,Hrehory Jackiewicz,Grzegorz,Jackiewicz,Яцкевич,глава,,М,,13
+SMV-I-0225,1765,Uskie y Zielenie,Ziemianie,5,Eliasz Supronowicz,Eliasz,Supronowicz,Супронович,глава,,М,,13
+SMV-I-0226,1765,Uskie y Zielenie,Ziemianie,6,Jan Szabuniewicz(?),Jan,Szabuniewicz(?),Шабуневич(?),глава,,М,,13
+SMV-I-0227,1765,Uskie y Zielenie,Ziemianie,7,Stefan Żarowski(?) Młynarz,Stefan,Żarowski(?),Жаровский(?),глава,,М,,13
+SMV-I-0228,1765,Ładyki(?),Ziemianie,1,Bazyli Kasperowicz,Bazyli,Kasperowicz,Касперович,глава,,М,,13
+SMV-I-0229,1765,Ładyki(?),Ziemianie,2,Teodor Miastowski(?) Strzelec,Teodor,Miastowski(?),Мястовский(?),глава,,М,,13
+SMV-I-0230,1765,Korma,Ziemianie,1,Bazyli Malewicz,Bazyli,Malewicz,Малевич,глава,,М,,13
+SMV-I-0231,1765,Korma,Ziemianie,2,Maciey Zapczyc,Maciej,Zapczyc,Запчиц,глава,,М,,13
+SMV-I-0232,1765,Korma,Ziemianie,3,Mateusz Szynkiewicz(?),Mateusz,Szynkiewicz(?),Шинкевич(?),глава,,М,,13
+SMV-I-0233,1765,Korma,Ziemianie,4,Jan Łukaszewicz,Jan,Łukaszewicz,Лукашевич,глава,,М,,13
+SMV-I-0234,1765,Korma,Ziemianie,5,Konstanty Wróblewski,Konstanty,Wróblewski,Врублевский,глава,,М,,13
+SMV-I-0235,1765,Korma,Ziemianie,6,Steffan Wrublewski,Stefan,Wrublewski,Врублевский,глава,,М,,13
+SMV-I-0236,1765,Korma,Ziemianie,7,Hrehory Zuzieko(?),Grzegorz,Zuzieko(?),Зузеко(?),глава,,М,,13
+SMV-I-0237,1765,Korma,Ziemianie,8,Symon Zyzieka(?),Szymon,Zyzieka(?),Зызека(?),глава,,М,,13
+SMV-I-0238,1765,Korma,Ziemianie,9,Apanas Bohuszewicz,Atanazy,Bohuszewicz,Богушевич,глава,,М,,13
+SMV-I-0239,1765,Korma,Ziemianie,10,Piotr Karpiewski(?),Piotr,Karpiewski(?),Карпевский(?),глава,,М,,13
+SMV-I-0240,1765,Korma,Ziemianie,11,Daniel Jaskiewicz,Daniel,Jaskiewicz,Яськевич,глава,,М,,13
+SMV-I-0241,1765,Korma,Ziemianie,12,Jan Sukowiec(?),Jan,Sukowiec(?),Суковец(?),глава,,М,,13
+SMV-I-0242,1765,Korma,Ziemianie,13,Thadeusz Zapczyc,Tadeusz,Zapczyc,Запчиц,глава,,М,,13
+SMV-I-0243,1765,Horodyszcze,Ziemianie,1,Alexander Horodecki,Aleksander,Horodecki,Городецкий,глава,,М,,14
+SMV-I-0244,1765,Horodyszcze,Ziemianie,2,Wasil Horodecki,Bazyli,Horodecki,Городецкий,глава,,М,,14
+SMV-I-0245,1765,Podładzie,Ziemianie,1,Jan Bakinowski,Jan,Bakinowski,Бакиновский(?),глава,,М,,14
+SMV-I-0246,1765,Podładzie,Ziemianie,2,Jan Alexandrowicz,Jan,Alexandrowicz,Александрович,глава,,М,,14
+SMV-I-0247,1765,Podładzie,Ziemianie,3,Gabryel Alexandrowicz,Gabriel,Alexandrowicz,Александрович,глава,,М,,14
+SMV-I-0248,1765,Tomaszewicze y Bochony,Ziemianie,1,Michał Bułhak,Michał,Bułhak,Булгак,глава,,М,,14
+SMV-I-0249,1765,Tomaszewicze y Bochony,Ziemianie,2,Raman Bochan,Roman,Bochan,Бохан,глава,,М,,14
+SMV-I-0250,1765,Tomaszewicze y Bochony,Ziemianie,3,Jakub Tomaszewicz,Jakub,Tomaszewicz,Томашевич,глава,,М,,14
+SMV-I-0251,1765,Tomaszewicze y Bochony,Ziemianie,4,Paweł Tomaszewicz,Paweł,Tomaszewicz,Томашевич,глава,,М,,14
+SMV-I-0252,1765,Tomaszewicze y Bochony,Ziemianie,5,Andrzey Borowski,Andrzej,Borowski,Боровский,глава,,М,,14
+SMV-I-0253,1765,Tomaszewicze y Bochony,Ziemianie,6,Jan Wrublewski,Jan,Wrublewski,Врублевский,глава,,М,,14
+SMV-I-0254,1765,Tomaszewicze y Bochony,Ziemianie,7,Jerzy Tomaszewicz,Jerzy,Tomaszewicz,Томашевич,глава,,М,,14
+SMV-I-0255,1765,Tomaszewicze y Bochony,Ziemianie,8,Mikołay Tomaszewicz,Mikołaj,Tomaszewicz,Томашевич,глава,,М,,14
+SMV-I-0256,1765,Tomaszewicze y Bochony,Ziemianie,9,Samuel Maciejewski Leśniczy,Samuel,Maciejewski,Мацеевский,глава,,М,,14
+SMV-I-0257,1765,Tomaszewicze y Bochony,Ziemianie,10,Jakub Maciejewski,Jakub,Maciejewski,Мацеевский,глава,,М,,14
+SMV-I-0258,1765,Tomaszewicze y Bochony,Ziemianie,11,Bazyli Narkiewicz,Bazyli,Narkiewicz,Наркевич,глава,,М,,14
+SMV-I-0259,1765,Tomaszewicze y Bochony,Ziemianie,12,Jakub Nacewski(?),Jakub,Nacewski(?),Нацевский(?),глава,,М,,14
+SMV-I-0260,1765,Tomaszewicze y Bochony,Ziemianie,13,Andrzey Hryncewicz,Andrzej,Hryncewicz,Гринцевич,глава,,М,,14
+SMV-I-0261,1765,Tomaszewicze y Bochony,Ziemianie,14,Daniel Kozakowski(?),Daniel,Kozakowski(?),Козаковский(?),глава,,М,,14
+SMV-I-0262,1765,Tomaszewicze y Bochony,Ziemianie,15,Matiasz Bochan Leśniczy,Maciej,Bochan,Бохан,глава,,М,,14
+SMV-I-0263,1765,Tomaszewicze y Bochony,Ziemianie,16,Stefan Paszkowski,Stefan,Paszkowski,Пашковский,глава,,М,,14
+SMV-I-0264,1765,Dubiszcze,Ziemianie,1,Dominik Szpilczewski(?),Dominik,Szpilczewski(?),Шпильчевский(?),глава,,М,,14
+SMV-I-0265,1765,Dubiszcze,Ziemianie,2,Jan Bułhak,Jan,Bułhak,Булгак,глава,,М,,14
+SMV-I-0266,1765,Dubiszcze,Ziemianie,3,Marko Bułhak,Marek,Bułhak,Булгак,глава,,М,,14
+SMV-I-0267,1765,Chrysty,Ziemianie,1,Roman Zakowicz,Roman,Zakowicz,Жакович,глава,,М,,14
+SMV-I-0268,1765,Chrysty,Ziemianie,2,Eliasz Zakowicz,Eliasz,Zakowicz,Жакович,глава,,М,,14
+SMV-I-0269,1765,Chrysty,Ziemianie,3,Andrzey Zakowicz,Andrzej,Zakowicz,Жакович,глава,,М,,14
+SMV-I-0270,1765,Chrysty,Ziemianie,4,Hrehory Nowakoski(?),Grzegorz,Nowakoski(?),Новаковский(?),глава,,М,,14
+SMV-I-0271,1765,Stempkowszczyzna,Ziemianie,1,Bazyli Borowik,Bazyli,Borowik,Боровик,глава,,М,,15
+SMV-I-0272,1765,Stempkowszczyzna,Ziemianie,2,Tomasz Żywica,Tomasz,Żywica,Живица,глава,,М,,15
+SMV-I-0273,1765,Stempkowszczyzna,Ziemianie,3,Aleksander Koberda,Aleksander,Koberda,Коберда,глава,,М,,15
+SMV-I-0274,1765,Stempkowszczyzna,Ziemianie,4,Ignacy Koberda,Ignacy,Koberda,Коберда,глава,,М,,15
+SMV-I-0275,1765,Stempkowszczyzna,Ziemianie,5,Jan Nowicki,Jan,Nowicki,Новицкий,глава,,М,,15
+SMV-I-0276,1765,Waniukowszczyzna (klucz Wiazyński),Morgi na płacie,,Jan Szpiłoczewski,Jan,Szpiłoczewski(?),Шпилочевский(?),держатель моргов,,М,,15
+SMV-I-0277,1765,Waniukowszczyzna (klucz Wiazyński),Morgi na płacie,,Marcin Szpiłoczewski,Marcin,Szpiłoczewski(?),Шпилочевский(?),держатель моргов,,М,,15
+SMV-I-0278,1765,Waniukowszczyzna (klucz Wiazyński),Morgi na płacie,,Mateusz Wasilewski,Mateusz,Wasilewski,Василевский,держатель моргов,,М,,15
+SMV-I-0279,1765,Waniukowszczyzna (klucz Wiazyński),Morgi na płacie,,Bazyli Pietruszkiewicz,Bazyli,Pietruszkiewicz,Петрушкевич,держатель моргов,,М,,15
+SMV-I-0280,1765,Zmaki(?) (klucz Wiazyński),Morgi na płacie,,Franciszek Prokopowicz,Franciszek,Prokopowicz,Прокопович,держатель моргов,,М,,15
+SMV-I-0281,1765,Zmaki(?) (klucz Wiazyński),Morgi na płacie,,Niczypor Jakubowski,Nicefor,Jakubowski,Якубовский,держатель моргов,,М,,15
+SMV-I-0282,1765,Rabuniewicze,Ziemianie,1,Samuel Rabuniewicz,Samuel,Rabuniewicz,Рабуневич,глава,,М,,15
+SMV-I-0283,1765,Rabuniewicze,Ziemianie,2,Teodorowa Rabuniewiczowa Wdowa,— (вдова Teodora),Rabuniewiczowa,Рабуневич,вдова (глава),,Ж,,15
+SMV-I-0284,1765,Rabuniewicze,Ziemianie,3,Daniel Rabuniewicz,Daniel,Rabuniewicz,Рабуневич,глава,,М,,15
+SMV-I-0285,1765,Rabuniewicze,Ziemianie,4,Bazyli Lipnicki,Bazyli,Lipnicki,Липницкий,глава,,М,,15
+SMV-I-0286,1765,Rabuniewicze,Ziemianie,5,Jan Rabuniewicz,Jan,Rabuniewicz,Рабуневич,глава,,М,,15
+SMV-I-0287,1765,Rabuniewicze,Ziemianie,6,Jan Żakowicz,Jan,Żakowicz,Жакович,глава,,М,,15
+SMV-I-0288,1765,Rabuniewicze,Ziemianie,7,Jan Bułhak,Jan,Bułhak,Булгак,глава,,М,,15
+SMV-I-0289,1765,Rabuniewicze,Ziemianie,8,Hryhory Sipowicz Chorąży,Grzegorz,Sipowicz,Сипович,глава,,М,,15
+SMV-I-0290,1765,Rabuniewicze,Ziemianie,9,Andrzey Kaniewski,Andrzej,Kaniewski,Каневский,глава,,М,,15
+SMV-I-0291,1765,,упомянут в тексте,,Sawascey(?) Makas(?),,Makas(?),,упомянут в тексте,,М,,16
+SMV-I-0292,1765,,упомянут в тексте,,Chwiesko(?) Koziel(?) / Kozieło(?),,Kozieło(?),,упомянут в тексте,,М,,16
+SMV-I-0293,1765,,упомянут в тексте,,Iwan Rabieka(?),,Rabieka(?),,упомянут в тексте,,М,,16
+SMV-I-0294,1765,,упомянут в тексте,,Teodor Miastowski(?),,Miastowski(?),,упомянут в тексте,,М,,17
+SMV-I-0295,1765,,упомянут в тексте,,Samuel Maciejowski,,Maciejowski,,упомянут в тексте,,М,,17
+SMV-I-0296,1765,,упомянут в тексте,,Matyasz Bochan,,Bochan,,упомянут в тексте,,М,,17
+SMV-I-0297,1765,,упомянут в тексте,,Hryhory Sipowicz,,Sipowicz,,упомянут в тексте,,М,,17
+SMV-I-0298,1785,Żaki,ziemianie,1,Eliasz Żak,Eliasz,Żak,Жак,глава,,М,,52 (лев.)
+SMV-I-0299,1785,Żaki,ziemianie,2,Andrzey Żak,Andrzej,Żak,Жак,глава,,М,,52 (лев.)
+SMV-I-0300,1785,Żaki,ziemianie,3,Jan Żak,Jan,Żak,Жак,глава,,М,,52 (лев.)
+SMV-I-0301,1785,Żaki,ziemianie,4,Zachar Budhak,Zachariasz,Bułhak,Булгак,глава,,М,,52 (лев.)
+SMV-I-0302,1785,Żaki,ziemianie,5,Roman Żak,Roman,Żak,Жак,глава,,М,,52 (лев.)
+SMV-I-0303,1785,Żaki,ziemianie,6,Stefan Szaryan(?),Stefan,Szaryan(?),Шарьян(?),глава,,М,,52 (лев.)
+SMV-I-0304,1785,Żaki,ziemianie,7,Stanisław Nowohowski(?),Stanisław,Nowohowski(?),Новоховский(?),глава,,М,,52 (лев.)
+SMV-I-0305,1785,Żaki,ziemianie,8,Jan Alexandrowicz,Jan,Alexandrowicz,Александрович,глава,,М,,52 (лев.)
+SMV-I-0306,1785,Żaki,ziemianie,9,Marcin Wienbołowicz(?),Marcin,Wienbołowicz(?),Венболович(?),глава,,М,,52 (лев.)
+SMV-I-0307,1785,Żaki,ziemianie,,Kazimierz Mieżeń(?),Kazimierz,Mieżeń(?),Живица,прежний держатель,,М,,52 (лев.)
+SMV-I-0308,1785,Żaki,ziemianie,,Tomasz Żywica,Tomasz,Żywica,Живица,держатель (до осадзения господаря),,М,,52 (лев.)
+SMV-I-0309,1785,Żaki,ziemianie,10,Jan Roszczyc(?),Jan,Roszczyc(?),Рощиц(?),глава,,М,,52 (лев.)
+SMV-I-0310,1785,Żaki,ziemianie,11,Łukian Czernik(?),Łukian,Czernik(?),Черник(?),глава,,М,,52 (лев.)
+SMV-I-0311,1785,Żaki,ziemianie,12,Dominik Filipowicz,Dominik,Filipowicz,Филипович,глава,,М,,52 (лев.)
+SMV-I-0312,1785,Stepkowszczyzna,ziemianie,1,Tomasz Żywica,Tomasz,Żywica,Живица,глава,,М,,52 (лев.)
+SMV-I-0313,1785,Stepkowszczyzna,ziemianie,2,Symon Wysocki,Szymon,Wysocki,Высоцкий,глава,,М,,52 (лев.)
+SMV-I-0314,1785,Stepkowszczyzna,ziemianie,3,Teodor Miakota,Teodor,Miakota,Мякота,глава,,М,,52 (лев.)
+SMV-I-0315,1785,Stepkowszczyzna,ziemianie,4,Alexander Kobieda,Aleksander,Kobieda,Кобеда,глава,,М,,52 (лев.)
+SMV-I-0316,1785,Stepkowszczyzna,ziemianie,5,Michał Popkowski(?),Michał,Popkowski(?),Попковский(?),глава,,М,,52 (лев.)
+SMV-I-0317,1785,Stepkowszczyzna,ziemianie,6,Jan Ancilewski(?),Jan,Ancilewski(?),Анцилевский(?),глава,,М,,52 (лев.)
+SMV-I-0318,1785,Tomaszewicze,ziemianie,1,Bazyli Narkiewicz Leśniczy,Bazyli,Narkiewicz,Наркевич,глава,,М,,52 (лев.)
+SMV-I-0319,1785,Tomaszewicze,ziemianie,2,Antos Niecielewski(?),Antoni,Niecielewski(?),Нецелевский(?),глава,,М,,52 (лев.)
+SMV-I-0320,1785,Tomaszewicze,ziemianie,3,Ignacy Niecielewski(?),Ignacy,Niecielewski(?),Нецелевский(?),глава,,М,,52 (лев.)
+SMV-I-0321,1785,Tomaszewicze,ziemianie,4,Mikołay Tomaszewicz,Mikołaj,Tomaszewicz,Томашевич,глава,,М,,52 (лев.)
+SMV-I-0322,1785,Tomaszewicze,ziemianie,5,Jakub Tomaszewicz,Jakub,Tomaszewicz,Томашевич,глава,,М,,52 (лев.)
+SMV-I-0323,1785,Tomaszewicze,ziemianie,6,Stefan Iwankiewicz,Stefan,Iwankiewicz,Иванкевич,глава,,М,,52 (лев.)
+SMV-I-0324,1785,Tomaszewicze,ziemianie,7,Paweł Tomaszewicz,Paweł,Tomaszewicz,Томашевич,глава,,М,,52 (лев.)
+SMV-I-0325,1785,Tomaszewicze,ziemianie,8,Jan Wróblewski,Jan,Wróblewski,Врублевский,глава,,М,,52
+SMV-I-0326,1785,Tomaszewicze,ziemianie,9,Stefan Nacewski,Stefan,Nacewski,Нацевский,глава,,М,,52
+SMV-I-0327,1785,Tomaszewicze,ziemianie,10,Piotr Żeszkiewicz(?),Piotr,Żeszkiewicz(?),Жешкевич(?),глава,,М,,52
+SMV-I-0328,1785,Tomaszewicze,ziemianie,11,Bazyl Cedrowski,Bazyli,Cedrowski,Цедровский,глава,,М,,52
+SMV-I-0329,1785,Tomaszewicze,ziemianie,12,Duemian(?) Lipay,Damian,Lipay,Липай,глава,,М,,52
+SMV-I-0330,1785,Tomaszewicze,ziemianie,13,Tomasz Lipay,Tomasz,Lipay,Липай,глава,,М,,52
+SMV-I-0331,1785,Tomaszewicze,ziemianie,14,Hieronim Minka,Hieronim,Minka,Минка,глава,,М,,52
+SMV-I-0332,1785,Tomaszewicze,ziemianie,15,Hieronim Badous(?),Hieronim,Badous(?),Бадоус(?),глава,,М,,52
+SMV-I-0333,1785,Tomaszewicze,ziemianie,16,Mikołay Bochen(?),Mikołaj,Bochen(?),Бохен(?),глава,,М,,52
+SMV-I-0334,1785,Tomaszewicze,ziemianie,17,Michał Budhak,Michał,Bułhak,Булгак,глава,,М,,52
+SMV-I-0335,1785,Podładzie,ziemianie,1,Jakub Bakinowski(?),Jakub,Bakinowski(?),Бакиновский(?),глава,,М,,52
+SMV-I-0336,1785,Podładzie,ziemianie,2,Jan Alexandrowicz,Jan,Alexandrowicz,Александрович,глава,,М,,52
+SMV-I-0337,1785,Podładzie,ziemianie,3,Jan Karpiewski(?),Jan,Karpiewski(?),Карпевский(?),глава,,М,,52
+SMV-I-0338,1785,Podładzie,ziemianie,4,Stefan Borowik(?),Stefan,Borowik(?),Боровик(?),глава,,М,,52
+SMV-I-0339,1785,Włość Postronna Wiazyńska,włość postronna,,Franciszek Prokopowicz,Franciszek,Prokopowicz,Прокопович,глава,,М,,52
+SMV-I-0340,1785,Włość Postronna Wiazyńska,włość postronna,,Bazyli Jaszkiewicz,Bazyli,Jaszkiewicz,Яшкевич,глава,,М,,52
+SMV-I-0341,1785,Włość Postronna Wiazyńska,włość postronna,,Paweł Jaszkiewicz,Paweł,Jaszkiewicz,Яшкевич,глава,,М,,52
+SMV-I-0342,1785,Włość Postronna Wiazyńska,włość postronna,,Paweł Lipnicki,Paweł,Lipnicki,Липницкий,глава,,М,,52
+SMV-I-0343,1785,Włość Postronna Wiazyńska,włość postronna,,Jan Szpilczewski(?),Jan,Szpilczewski(?),Шпильчевский(?),глава,,М,,52
+SMV-I-0344,1785,Włość Postronna Wiazyńska,włość postronna,,Marcin Szpilczewski(?),Marcin,Szpilczewski(?),Шпильчевский(?),глава,,М,,52
+SMV-I-0345,1785,Włość Postronna Wiazyńska,włość postronna,,Mateusz Wasilewski,Mateusz,Wasilewski,Василевский,глава,,М,,52
+SMV-I-0346,1785,Włość Postronna Wiazyńska,włość postronna,,Bazyl Piotrowicz,Bazyli,Piotrowicz,Петрович,глава,,М,,52
+SMV-I-0347,1785,Dubiszcze,ziemianie,1,Jan Budhak,Jan,Bułhak,Булгак,глава,,М,,53 (лев.)
+SMV-I-0348,1785,Dubiszcze,ziemianie,2,Antoni Nowiewski(?),Antoni,Nowiewski(?),Новиевский(?),глава,,М,,53 (лев.)
+SMV-I-0349,1785,Dubiszcze,ziemianie,3,Jan Kapusta,Jan,Kapusta,Капуста,глава,,М,,53 (лев.)
+SMV-I-0350,1785,Dubiszcze,ziemianie,4,Gabryel Budhak,Gabriel,Bułhak,Булгак,глава,,М,,53 (лев.)
+SMV-I-0351,1785,Korma,ziemianie,1,Jan Malewicz,Jan,Malewicz,Малевич,глава,,М,,53 (лев.)
+SMV-I-0352,1785,Korma,ziemianie,2,Madaś(?) Bahrycewicz(?),Maciej(?),Bahrycewicz(?),Багрыцевич(?),глава,,М,,53 (лев.)
+SMV-I-0353,1785,Korma,ziemianie,3,Konon Horodecki,Konon,Horodecki,Городецкий,глава,,М,,53 (лев.)
+SMV-I-0354,1785,Korma,ziemianie,4,Jan Żadecki(?),Jan,Żadecki(?),Жадецкий(?),глава,,М,,53 (лев.)
+SMV-I-0355,1785,Korma,ziemianie,5,Paweł Łukaszewicz,Paweł,Łukaszewicz,Лукашевич,глава,,М,,53 (лев.)
+SMV-I-0356,1785,Korma,ziemianie,6,Stefan Łukaszewicz,Stefan,Łukaszewicz,Лукашевич,глава,,М,,53 (лев.)
+SMV-I-0357,1785,Korma,ziemianie,7,Hryhorowa(?) Horowska(?),,Horowska(?),Горовская(?),глава,,Ж,,53 (лев.)
+SMV-I-0358,1785,Korma,arendarz,,Arendarz Jaczaski,,,,глава,,М,,53 (лев.)
+SMV-I-0359,1785,Korma,arendarz,,po Teodorze Borhonie(?),Teodor,Borhoń(?),,прежний держатель,,М,,53 (лев.)
+SMV-I-0360,1785,Korma,ziemianie,8,Michał Zieziaka,Michał,Zieziaka,Зезяка,глава,,М,,53 (лев.)
+SMV-I-0361,1785,Korma,ziemianie,9,Adam Kierzik(?),Adam,Kierzik(?),Керзик(?),глава,,М,,53 (лев.)
+SMV-I-0362,1785,Korma,ziemianie,10,Piotr Karpiewski(?),Piotr,Karpiewski(?),Карпевский(?),глава,,М,,53 (лев.)
+SMV-I-0363,1785,Korma,ziemianie,11,Symon Zieziaka,Szymon,Zieziaka,Зезяка,глава,,М,,53 (лев.)
+SMV-I-0364,1785,Korma,ziemianie,12,Floryan Zieziaka,Florian,Zieziaka,Зезяка,глава,,М,,53 (лев.)
+SMV-I-0365,1785,Korma,ziemianie,13,Symon Bohuż(?),Szymon,Bohuż(?),Богуж(?),глава,,М,,53 (лев.)
+SMV-I-0366,1785,Korma,ziemianie,14,Alexander Bohrycewicz(?),Aleksander,Bohrycewicz(?),Богрыцевич(?),глава,,М,,53 (лев.)
+SMV-I-0367,1785,Korma,ziemianie,15,Symon Jaszkiewicz,Szymon,Jaszkiewicz,Яшкевич,глава,,М,,53 (лев.)
+SMV-I-0368,1785,Korma,ziemianie,16,Daniel Jaszkiewicz,Daniel,Jaszkiewicz,Яшкевич,глава,,М,,53 (лев.)
+SMV-I-0369,1785,Korma,ziemianie,17,Teodor Żubowicz(?),Teodor,Żubowicz(?),Жубович(?),глава,,М,,53 (лев.)
+SMV-I-0370,1785,Korma,ziemianie,18,Kaźmiey Dandyński(?),Kazimierz,Dardyński(?),Дардынский(?),глава,,М,,53 (лев.)
+SMV-I-0371,1785,Korma,ziemianie,19,Dawid Szkundzik,Dawid,Szkundzik,Шкундзик,глава,,М,,53 (лев.)
+SMV-I-0372,1785,Korma,ziemianie,20,Teodor Borhon(?),Teodor,Borhoń(?),Боргонь(?),глава,,М,,53 (лев.)
+SMV-I-0373,1785,Horodyszcze,ziemianie,1,Jan Łyczkowski(?),Jan,Łyczkowski(?),Лычковский(?),глава,,М,,53 (лев.)
+SMV-I-0374,1785,Horodyszcze,ziemianie,2,Dominik Horodecki Leśniczy,Dominik,Horodecki,Городецкий,глава,,М,,53 (лев.)
+SMV-I-0375,1785,Horodyszcze,ziemianie,3,Hieronim Horodecki,Hieronim,Horodecki,Городецкий,глава,,М,,53 (лев.)
+SMV-I-0376,1785,Horodyszcze,ziemianie,4,Tadeusz Łabecz(?),Tadeusz,Łabęcz(?),Лабенч(?),глава,,М,,53 (лев.)
+SMV-I-0377,1785,Horodyszcze,ziemianie,5,Bazyl Kościukiewicz,Bazyli,Kościukiewicz,Костюкевич,глава,,М,,53 (лев.)
+SMV-I-0378,1785,Kaszkany Boiarowie,boiarowie,1,Jakow Kaszkan,Jakub,Kaszkan,Кашкан,глава,,М,,53
+SMV-I-0379,1785,Kaszkany Boiarowie,boiarowie,2,Hryszko Bołasewicz(?),Grzegorz,Bołasewicz(?),Боласевич(?),глава,,М,,53
+SMV-I-0380,1785,Kaszkany Boiarowie,boiarowie,3,Janko Kaszkan,Jan,Kaszkan,Кашкан,глава,,М,,53
+SMV-I-0381,1785,Kaszkany Boiarowie,boiarowie,4,Dziemian Kaszkan,Damian,Kaszkan,Кашкан,глава,,М,,53
+SMV-I-0382,1785,Kaszkany Boiarowie,boiarowie,5,Iwan Kaszkan,Jan,Kaszkan,Кашкан,глава,,М,,53
+SMV-I-0383,1785,Kaszkany Boiarowie,boiarowie,6,Stes(?) Kaszkan,,Kaszkan,Кашкан,глава,,М,,53
+SMV-I-0384,1785,Kaszkany Boiarowie,boiarowie,7,Janka Filipczyk,Jan,Filipczyk,Филипчик,глава,,М,,53
+SMV-I-0385,1785,Kaszkany Boiarowie,boiarowie,"8, 9",Cimoch Filipczyk,Tymoteusz,Filipczyk,Филипчик,глава,,М,,53
+SMV-I-0386,1785,Kaszkany Boiarowie,boiarowie,"8, 9",Ihnat Filipczyk,Ignacy,Filipczyk,Филипчик,совладелец (общей скобкой),,М,,53
+SMV-I-0387,1785,Pinnoie(?),ziemianie,1,Sauka Kaszkan,Sawa(?),Kaszkan,Кашкан,глава,,М,,53
+SMV-I-0388,1785,Pinnoie(?),ziemianie,2,Jaumin(?) Kaszkan,,Kaszkan,Кашкан,глава,,М,,53
+SMV-I-0389,1785,Pinnoie(?),ziemianie,3,Roman Kaszkan,Roman,Kaszkan,Кашкан,глава,,М,,53
+SMV-I-0390,1785,Dzieszczonka,ziemianie,1,Dawid Szkundzik,Dawid,Szkundzik,Шкундзик,глава,,М,,53
+SMV-I-0391,1785,Rusaków,ziemianie,1,Ihnat Filipczyk,Ignacy,Filipczyk,Филипчик,глава,,М,,53
+SMV-I-0392,1785,Rusaków,ziemianie,2,Ochremowa Kaszkanowa,,Kaszkan,Кашкан,глава,,Ж,,53
+SMV-I-0393,1785,Rusaków,ziemianie,3,Siemion Kaszkan,Szymon,Kaszkan,Кашкан,глава,,М,,53
+SMV-I-0394,1785,Rabiny Borek,ziemianie,1,Jan Orzewicz(?),Jan,Orzewicz(?),Оржевич(?),глава,,М,,53
+SMV-I-0395,1785,Rabiny Borek,ziemianie,,Paweł Raczkowski,Paweł,Raczkowski,Рачковский,глава,,М,,53
+SMV-I-0396,1785,Rabiny Borek,ziemianie,,Maysiey Kowal,Mojżesz,Kowal,Коваль,глава,,М,,53
+SMV-I-0397,1785,Rabiny Borek,ziemianie,2,Daniel Oleszkiewicz Leśniczy,Daniel,Oleszkiewicz,Олешкевич,глава,,М,,53
+SMV-I-0398,1785,Zancyc Łada(?),ziemianie,1,Pauluk Kaszkan,Paweł,Kaszkan,Кашкан,глава,,М,,54 (лев.)
+SMV-I-0399,1785,Zancyc Łada(?),ziemianie,2,Leon Kaszkan,Leon,Kaszkan,Кашкан,глава,,М,,54 (лев.)
+SMV-I-0400,1785,Zancyc Łada(?),ziemianie,3,Łukasz Kaszkan,Łukasz,Kaszkan,Кашкан,глава,,М,,54 (лев.)
+SMV-I-0401,1785,Zancyc Łada(?),ziemianie,4,Józef Kaszkan,Józef,Kaszkan,Кашкан,глава,,М,,54 (лев.)
+SMV-I-0402,1785,Ładyki,ziemianie,1,Bazyl Kasparewicz,Bazyli,Kasparewicz,Каспаревич,глава,,М,,54 (лев.)
+SMV-I-0403,1785,Ładyki,ziemianie,2,Ihnat Kaszkan,Ignacy,Kaszkan,Кашкан,глава,,М,,54 (лев.)
+SMV-I-0404,1785,Ładyki,ziemianie,3,Ławryn Kaszkan,Wawrzyniec,Kaszkan,Кашкан,глава,,М,,54 (лев.)
+SMV-I-0405,1785,Rabuniewicze,ziemianie,1,Stanisław Rabuniewicz,Stanisław,Rabuniewicz,Рабуневич,глава,,М,,54 (лев.)
+SMV-I-0406,1785,Rabuniewicze,ziemianie,2,Janowa Rabuniewiczowa,,Rabuniewicz,Рабуневич,глава,,Ж,,54 (лев.)
+SMV-I-0407,1785,Rabuniewicze,ziemianie,3,Franciszek Gober,Franciszek,Gober,Гобер,глава,,М,,54 (лев.)
+SMV-I-0408,1785,Rabuniewicze,ziemianie,4,Andrzey Piekarski,Andrzej,Piekarski,Пекарский,глава,,М,,54 (лев.)
+SMV-I-0409,1785,Rabuniewicze,ziemianie,5,Antoni Zdanowicz,Antoni,Zdanowicz,Зданович,глава,,М,,54 (лев.)
+SMV-I-0410,1785,Rabuniewicze,ziemianie,6,Ignacy Michałowski,Ignacy,Michałowski,Михаловский,глава,,М,,54 (лев.)
+SMV-I-0411,1785,Rabuniewicze,ziemianie,7,Bazyli Rabuniewicz,Bazyli,Rabuniewicz,Рабуневич,глава,,М,,54 (лев.)
+SMV-I-0412,1785,Rabuniewicze,ziemianie,8,Janowa Nowicka,,Nowicka,Новицкая,глава,,Ж,,54 (лев.)
+SMV-I-0413,1785,Rabuniewicze,ziemianie,9,Hryhory Sypowicz Chorążym(?),Grzegorz,Sypowicz,Сыпович,глава,,М,,54 (лев.)
+SMV-I-0414,1785,Rabuniewicze,ziemianie,10,Eliasz Zdanowicz,Eliasz,Zdanowicz,Зданович,глава,,М,,54 (лев.)
+SMV-I-0415,1785,Rabuniewicze,ziemianie,11,Hryhory Burak,Grzegorz,Burak,Бурак,глава,,М,,54 (лев.)
+SMV-I-0416,1785,Rabuniewicze,ziemianie,12,Andrzey Kaniewski,Andrzej,Kaniewski,Каневский,глава,,М,,54 (лев.)
+SMV-I-0417,1785,Woyrowka,ziemianie,1,Chadkiewiczowa(?) wdowa,,Chadkiewicz(?),Хадкевич(?),глава,,Ж,вдова,54 (лев.)
+SMV-I-0418,1785,Woyrowka,ziemianie,1,teraz(?) Jan Łabowicz(?),Jan,Łabowicz(?),Хадкевич(?),новый держатель (приписка),,М,,54 (лев.)
+SMV-I-0419,1785,Woyrowka,ziemianie,2,Michał Wróblewski,Michał,Wróblewski,Врублевский,глава,,М,,54 (лев.)
+SMV-I-0420,1785,Woyrowka,ziemianie,3,Józef Wróblewski,Józef,Wróblewski,Врублевский,глава,,М,,54 (лев.)
+SMV-I-0421,1785,Woyrowka,ziemianie,4,Danilo Wróblewski,Daniel,Wróblewski,Врублевский,глава,,М,,54 (лев.)
+SMV-I-0422,1785,Markowszczyzna,ziemianie,1,Benedykt Koniewski(?),Benedykt,Koniewski(?),Коневский(?),глава,,М,,54 (лев.)
+SMV-I-0423,1785,Zielenie Uskie,ziemianie,1,Jan Malinowski z Kołoczyn(?),Jan,Malinowski,Малиновский,глава,,М,,54
+SMV-I-0424,1785,Zielenie Uskie,ziemianie,2,Daniel Jaszkiewicz,Daniel,Jaszkiewicz,Яшкевич,глава,,М,,54
+SMV-I-0425,1785,Zielenie Uskie,ziemianie,3,Hryhory Jaszkiewicz,Grzegorz,Jaszkiewicz,Яшкевич,глава,,М,,54
+SMV-I-0426,1785,Zielenie Uskie,ziemianie,4,Andrzey Jaszkiewicz,Andrzej,Jaszkiewicz,Яшкевич,глава,,М,,54
+SMV-I-0427,1785,Zielenie Uskie,ziemianie,5,Piotr Raczkowski,Piotr,Raczkowski,Рачковский,глава,,М,,54
+SMV-I-0428,1785,Zielenie Uskie,ziemianie,6,Eliasz Soroka,Eliasz,Soroka,Сорока,глава,,М,,54
+SMV-I-0429,1785,Zielenie Uskie,ziemianie,7,Ignacy Koniewski(?),Ignacy,Koniewski(?),Коневский(?),глава,,М,,54
+SMV-I-0430,1785,Zielenie Uskie,ziemianie,8,Antoni Borysewicz(?),Antoni,Borysewicz(?),Борисевич(?),глава,,М,,54
+SMV-I-0431,1785,Zielenie Uskie,ziemianie,9,Maciaś(?) Woynitowicz(?),Maciej(?),Woynitowicz(?),Войнитович(?),глава,,М,,54
+SMV-I-0432,1785,Zielenie Uskie,ziemianie,10,Krzysztof Walkiewicz,Krzysztof,Walkiewicz,Валькевич,глава,,М,,54
+SMV-I-0433,1785,Jaczaka,poddani,1,Symon Miezien,Szymon,Miezien,Мезень,глава,,М,,55 (лев.)
+SMV-I-0434,1785,Jaczaka,poddani,2,Wasil Babicka,Bazyli,Babicka,Бабицка,глава,,М,женат,55 (лев.)
+SMV-I-0435,1785,Jaczaka,poddani,2,Kuzma,Kosma,,Бабицка,племянник,,М,женат,55 (лев.)
+SMV-I-0436,1785,Jaczaka,poddani,2,2gi Amelan,Emilian,,Бабицка,племянник,,М,женат,55 (лев.)
+SMV-I-0437,1785,Jaczaka,poddani,2,Kuzmy Syn Pauluk³,Paweł,,Бабицка,внучатый племянник (сын Кузьмы),3,М,,55 (лев.)
+SMV-I-0438,1785,Jaczaka,poddani,2,Corka Nastusia mała,Anastazja,,Бабицка,внучатая племянница (дочь Кузьмы),малолетн.,Ж,,55 (лев.)
+SMV-I-0439,1785,Jaczaka,poddani,2,Amelana Syn Sawaściey¹¹,Sebastian,,Бабицка,внучатый племянник (сын Амельяна),11,М,,55 (лев.)
+SMV-I-0440,1785,Jaczaka,poddani,2,drugi Wasil²,Bazyli,,Бабицка,внучатый племянник (сын Амельяна),2,М,,55 (лев.)
+SMV-I-0441,1785,Jaczaka,poddani,3,Michał Miaskowski,Michał,Miastowski(?),Мястовский(?),глава,,М,,55 (лев.)
+SMV-I-0442,1785,Jaczaka,poddani,3,Po Jakowie Bykowczyku z Żona,Jakub,Bykowczyk,Мясковский,прежний держатель,,М,женат,55 (лев.)
+SMV-I-0443,1785,Jaczaka,poddani,4,Leon Bułhak,Leon,Bułhak,Булгак,глава,,М,,55 (лев.)
+SMV-I-0444,1785,Jaczaka,poddani,5,Hryszkowa Bahrycewiczowa,,Bahrycewiczowa,Багрицевич,глава,,Ж,,55 (лев.)
+SMV-I-0445,1785,Jaczaka,poddani,5,Michałko Żonaty,Michał,,Багрицевич,сын,,М,женат,55 (лев.)
+SMV-I-0446,1785,Jaczaka,poddani,5,Sciepan²¹,Stefan,,Багрицевич,сын,21(?),М,,55 (лев.)
+SMV-I-0447,1785,Jaczaka,poddani,5,Józef¹⁷,Józef,,Багрицевич,сын,17,М,,55 (лев.)
+SMV-I-0448,1785,Jaczaka,poddani,5,Marka¹³,Marka,,Багрицевич,дочь,13,Ж,,55 (лев.)
+SMV-I-0449,1785,Jaczaka,poddani,5,Chwiedora³,Teodora,,Багрицевич,дочь,3,Ж,,55 (лев.)
+SMV-I-0450,1785,Jaczaka,poddani,5,Sciepan¹⁵,Stefan,,Багрицевич,пасынок,15,М,,55 (лев.)
+SMV-I-0451,1785,Jaczaka,poddani,5,Chwiedor¹⁰,Teodor,,Багрицевич,пасынок,10,М,,55 (лев.)
+SMV-I-0452,1785,Jaczaka,poddani,5,Wieramiey⁶(?),Jeremiasz(?),,Багрицевич,пасынок(?),6(?),М,,55 (лев.)
+SMV-I-0453,1785,Jaczaka,poddani,6,Jan Bułhak,Jan,Bułhak,Булгак,глава,,М,,55 (лев.)
+SMV-I-0454,1785,Jaczaka,poddani,6,Po Siemionie Harmazie,Szymon,Harmaza,Булгак,прежний держатель,,М,,55 (лев.)
+SMV-I-0455,1785,Jaczaka,poddani,7,Mikita Basaday,Nikita,Basałay,Басалай,глава,,М,женат,55 (лев.)
+SMV-I-0456,1785,Jaczaka,poddani,7,Pilip¹⁰,Filip,,Басадай,сын,10,М,,55 (лев.)
+SMV-I-0457,1785,Jaczaka,poddani,7,Siemion¹²,Szymon,,Басадай,сын,12,М,,55 (лев.)
+SMV-I-0458,1785,Jaczaka,poddani,7,Zienka¹⁵,Zienka,,Басадай,дочь,15,Ж,,55 (лев.)
+SMV-I-0459,1785,Jaczaka,poddani,7,Zosia⁸,Zofia,,Басадай,дочь,8,Ж,,55 (лев.)
+SMV-I-0460,1785,Jaczaka,poddani,7,Ma-nta⁵(?),Marta(?),,Басадай,дочь,5,Ж,,55 (лев.)
+SMV-I-0461,1785,Jaczaka,poddani,7,Brat Wlas Żon[aty],Błażej,,Басадай,брат,,М,женат,55 (лев.)
+SMV-I-0462,1785,Jaczaka,poddani,7,Syn Janko⁶,Jan,,Басадай,племянник (сын брата),6,М,,55 (лев.)
+SMV-I-0463,1785,Jaczaka,poddani,7,Lewon,Leon,,Басадай,племянник (сын брата),,М,,55 (лев.)
+SMV-I-0464,1785,Jaczaka,poddani,7,Corka Katarzyna⁸(?),Katarzyna,,Басадай,племянница (дочь брата),8(?),Ж,,55 (лев.)
+SMV-I-0465,1785,Jaczaka,poddani,8,Niescier Wierabiey wdowiec,Nestor,Wierabiey,Верабей,глава,,М,вдовец,55 (лев.)
+SMV-I-0466,1785,Jaczaka,poddani,8,Prymak Benedys Żonaty,Benedykt,,Верабей,приймак,,М,женат,55 (лев.)
+SMV-I-0467,1785,Jaczaka,poddani,8,Chomko¹⁵,Tomasz,,Верабей,внук,15,М,,55 (лев.)
+SMV-I-0468,1785,Jaczaka,poddani,8,Wasil,Bazyli,,Верабей,внук,,М,,55 (лев.)
+SMV-I-0469,1785,Jaczaka,poddani,8,Janko,Jan,,Верабей,внук,,М,,55 (лев.)
+SMV-I-0470,1785,Jaczaka,poddani,9,Maxim Kaszkan,Maksym,Kaszkan,Кашкан,глава,,М,,55 (лев.)
+SMV-I-0471,1785,Jaczaka,poddani,10,Michiey Sierko,Micheasz,Sierko,Серко,глава,,М,женат,55 (лев.)
+SMV-I-0472,1785,Jaczaka,poddani,10,Jakim²⁰,Joachim,,Серко,сын,20,М,,55 (лев.)
+SMV-I-0473,1785,Jaczaka,poddani,10,Teodor,Teodor,,Серко,сын,,М,,55 (лев.)
+SMV-I-0474,1785,Jaczaka,poddani,10,Michał⁵(?),Michał,,Серко,сын,5(?)/3(?),М,,55 (лев.)
+SMV-I-0475,1785,Jaczaka,poddani,10,Wasil,Bazyli,,Серко,сын,,М,,55 (лев.)
+SMV-I-0476,1785,Jaczaka,poddani,10,Ustina¹⁶,Justyna,,Серко,дочь,16,Ж,,55 (лев.)
+SMV-I-0477,1785,Jaczaka,poddani,11,Arciom Dandyński,Artemiusz,Dardyński,Дардынский,глава,,М,вдовец,55 (лев.)
+SMV-I-0478,1785,Jaczaka,poddani,11,Benedykt Żon[aty],Benedykt,,Дандынский,сын,,М,женат,55 (лев.)
+SMV-I-0479,1785,Jaczaka,poddani,11,Cit Kaleka,Tytus,,Дандынский,сын,,М,,55 (лев.)
+SMV-I-0480,1785,Jaczaka,poddani,11,wnuka Chima⁸,Eufemia,,Дандынский,внучка,8,Ж,,55 (лев.)
+SMV-I-0481,1785,Jaczaka,poddani,12,Hryszko Krupicki,Grzegorz,Krupicki,Крупицкий,глава,,М,женат,55 (лев.)
+SMV-I-0482,1785,Jaczaka,poddani,12,Syn Janko Żonaty,Jan,,Крупицкий,сын,,М,женат,55 (лев.)
+SMV-I-0483,1785,Jaczaka,poddani,13,Francis Maciejewski,Franciszek,Maciejewski,Мацеевский,глава,,М,,55 (лев.)
+SMV-I-0484,1785,Jaczaka,poddani,13,po Jakubie Malinowskim,Jakub,Malinowski,Мацеевский,прежний держатель,,М,,55 (лев.)
+SMV-I-0485,1785,Jaczaka,poddani,14,Jakubowa Piotuchowska wdowa,,Piotuchowska,Петуховская,глава,,Ж,вдова,55 (лев.)
+SMV-I-0486,1785,Jaczaka,poddani,14,Pasierb Sciepan,Stefan,,Петуховская,пасынок,,М,,55 (лев.)
+SMV-I-0487,1785,Jaczaka,poddani,15,Andrzey Kaminski,Andrzej,Kaminski,Каминский,глава,,М,,55 (лев.)
+SMV-I-0488,1785,Jaczaka,poddani,16,Daniel Leniewicz,Daniel,Leniewicz,Леневич,глава,,М,,55 (лев.)
+SMV-I-0489,1785,Jaczaka,poddani,17,Pan Terlecki,,Terlecki,Терлецкий,глава,,М,,55 (лев.)
+SMV-I-0490,1785,Jaczaka,poddani,18,Siemion Szkurdziuk,Szymon,Szkurdziuk,Шкурдюк,глава,,М,женат,55 (лев.)
+SMV-I-0491,1785,Jaczaka,poddani,18,Łukian Żonaty,Lucjan,,Шкурдюк,сын,,М,женат,55 (лев.)
+SMV-I-0492,1785,Jaczaka,poddani,18,Teodor¹⁵,Teodor,,Шкурдюк,сын,15,М,,55 (лев.)
+SMV-I-0493,1785,Jaczaka,poddani,18,Pietruś¹³,Piotr,,Шкурдюк,сын,13,М,,55 (лев.)
+SMV-I-0494,1785,Jaczaka,poddani,18,Zosia¹⁰,Zofia,,Шкурдюк,дочь,10,Ж,,55 (лев.)
+SMV-I-0495,1785,Jaczaka,poddani,19,Jakub Szkurdziuk,Jakub,Szkurdziuk,Шкурдюк,глава,,М,женат,55 (лев.)
+SMV-I-0496,1785,Jaczaka,poddani,19,Janka Żonaty,Jan,,Шкурдюк,сын,,М,женат,55 (лев.)
+SMV-I-0497,1785,Jaczaka,poddani,19,Siemion Żonaty,Szymon,,Шкурдюк,сын,,М,женат,55 (лев.)
+SMV-I-0498,1785,Jaczaka,poddani,19,Manik¹⁰,Manik,,Шкурдюк,сын,10,М,,55 (лев.)
+SMV-I-0499,1785,Jaczaka,poddani,19,Helenka,Helena,,Шкурдюк,дочь,,Ж,,55 (лев.)
+SMV-I-0500,1785,Jaczaka,poddani,19,Apraża,Eupraksja,,Шкурдюк,дочь,,Ж,,55 (лев.)
+SMV-I-0501,1785,Jaczaka,poddani,19,Taciana,Tacjana,,Шкурдюк,дочь,,Ж,,55 (лев.)
+SMV-I-0502,1785,Jaczaka,poddani,19,Siestran Janko,Jan,,Шкурдюк,племянник (сын сестры),,М,,55 (лев.)
+SMV-I-0503,1785,Jaczaka,poddani,19,Siestrzenica Paładzia⁷,Pelagia,,Шкурдюк,племянница (дочь сестры),7,Ж,,55 (лев.)
+SMV-I-0504,1785,Jaczaka,poddani,19,Chowra,Febronia,,Шкурдюк,племянница (дочь сестры),,Ж,,55 (лев.)
+SMV-I-0505,1785,Jaczaka,poddani,20,Pawluk Stryniewicz,Paweł,Stryniewicz,Стрыневич,глава,,М,женат,55 (лев.)
+SMV-I-0506,1785,Jaczaka,poddani,20,Siestran Żonaty,,,Стрыневич,племянник (сын сестры),,М,женат,55 (лев.)
+SMV-I-0507,1785,Jaczaka,poddani,20,Paraska²(?),Paraskewa,,Стрыневич,дочь,2(?)/8(?),Ж,,55 (лев.)
+SMV-I-0508,1785,Jaczaka,poddani,20,Asienia,Ksenia(?),,Стрыневич,дочь,,Ж,,55 (лев.)
+SMV-I-0509,1785,Jaczaka,poddani,21,Dawid Szkurdziuk,Dawid,Szkurdziuk,Шкурдюк,глава,,М,вдовец,55 (лев.)
+SMV-I-0510,1785,Jaczaka,poddani,21,Syn Wasil Żonaty,Bazyli,,Шкурдюк,сын,,М,женат,55 (лев.)
+SMV-I-0511,1785,Jaczaka,poddani,22,Hryszko Amielanczyk,Grzegorz,Amielanczyk,Амелянчик,глава,,М,вдовец,55 (лев.)
+SMV-I-0512,1785,Jaczaka,poddani,22,Zięć Atrachim(?) Makasik,Atrachim(?)/Abrachim(?),Makasik,Амелянчик,зять,,М,женат,55 (лев.)
+SMV-I-0513,1785,Jaczaka,poddani,22,Kondrat,Kondrat,,Амелянчик,внук,,М,,55 (лев.)
+SMV-I-0514,1785,Jaczaka,poddani,22,Supron,Sofroniusz,,Амелянчик,внук,,М,,55 (лев.)
+SMV-I-0515,1785,Jaczaka,poddani,22,Madanka,Madanka,,Амелянчик,внук/внучка,,,,55 (лев.)
+SMV-I-0516,1785,Jaczaka,poddani,23,Ihnat Dandyński,Ignacy,Dardyński,Дардынский,глава,,М,женат,55 (лев.)
+SMV-I-0517,1785,Jaczaka,poddani,23,Danilo⁷,Daniel,,Дандынский,сын,7,М,,55 (лев.)
+SMV-I-0518,1785,Jaczaka,poddani,23,Kastuś,Konstanty,,Дандынский,сын,,М,,55 (лев.)
+SMV-I-0519,1785,Jaczaka,poddani,23,Pauluk mały,Paweł,,Дандынский,сын,малолетн.,М,,55 (лев.)
+SMV-I-0520,1785,Jaczaka,poddani,24,Mikita Dandyński,Nikita,Dardyński,Дардынский,глава,,М,женат,56 (лев.)
+SMV-I-0521,1785,Jaczaka,poddani,24,Wasil Żonaty,Bazyli,,Дандынский,сын,,М,женат,56 (лев.)
+SMV-I-0522,1785,Jaczaka,poddani,24,Andrzey¹⁷,Andrzej,,Дандынский,сын,17,М,,56 (лев.)
+SMV-I-0523,1785,Jaczaka,poddani,24,Miron¹⁰,Miron,,Дандынский,сын,10,М,,56 (лев.)
+SMV-I-0524,1785,Jaczaka,arendarz,,Arendarz Jaczaski,,,,глава,,М,,56 (лев.)
+SMV-I-0525,1785,Jaczaka,poddani,25,Poti.(?) Orzewicz(?),Piotr(?),Orzewicz(?),Оржевич(?),глава,,М,,56 (лев.)
+SMV-I-0526,1785,Jaczaka,poddani,25,po Janie Hołubczyku,Jan,Hołubczyk,Оржевич(?),прежний держатель,,М,,56 (лев.)
+SMV-I-0527,1785,Jaczaka,poddani,26,Andrzey Cielakowicz,Andrzej,Cielakowicz,Целакович,глава,,М,женат,56 (лев.)
+SMV-I-0528,1785,Jaczaka,poddani,26,Chwieśko²⁰,Chwieśko,,Целакович,сын,20,М,,56 (лев.)
+SMV-I-0529,1785,Jaczaka,poddani,26,Uljana¹²,Julianna,,Целакович,дочь,12,Ж,,56 (лев.)
+SMV-I-0530,1785,Jaczaka,poddani,26,Marysia,Maria,,Целакович,дочь,,Ж,,56 (лев.)
+SMV-I-0531,1785,Jaczaka,poddani,27,Mikołay Szabtowski(?),Mikołaj,Szabtowski(?),Шабтовский(?),глава,,М,,56 (лев.)
+SMV-I-0532,1785,Jaczaka,poddani,27,po Wasilu Szkurdziuku wyszłym(?),Bazyli,Szkurdziuk,Шабтовский(?),прежний держатель,,М,,56 (лев.)
+SMV-I-0533,1785,Jaczaka,poddani,28,Sawaściey Bahrycewicz,Sebastian,Bahrycewicz,Багрицевич,глава,,М,женат,56 (лев.)
+SMV-I-0534,1785,Jaczaka,poddani,28,Pauluk⁷(?),Paweł,,Багрицевич,сын,7(?),М,,56 (лев.)
+SMV-I-0535,1785,Jaczaka,poddani,28,Dawid,Dawid,,Багрицевич,сын,,М,,56 (лев.)
+SMV-I-0536,1785,Jaczaka,poddani,28,Cichon²,Tychon,,Багрицевич,сын,2,М,,56 (лев.)
+SMV-I-0537,1785,Jaczaka,poddani,29,Anton Krupski,Antoni,Krupski,Крупский,глава,,М,женат,56 (лев.)
+SMV-I-0538,1785,Jaczaka,poddani,29,Gabruś⁸,Gabriel,,Крупский,сын,8,М,,56 (лев.)
+SMV-I-0539,1785,Jaczaka,poddani,29,Józef⁵,Józef,,Крупский,сын,5,М,,56 (лев.)
+SMV-I-0540,1785,Jaczaka,poddani,29,Corka Johalka(?),Johalka(?),,Крупский,дочь,,Ж,,56 (лев.)
+SMV-I-0541,1785,Jaczaka,poddani,30,Hryszko Sierko,Grzegorz,Sierko,Серко,глава,,М,женат,56 (лев.)
+SMV-I-0542,1785,Jaczaka,poddani,30,Janko¹²,Jan,,Серко,сын,12,М,,56 (лев.)
+SMV-I-0543,1785,Jaczaka,poddani,30,Makaś(?)⁷,Makary(?),,Серко,сын,7,М,,56 (лев.)
+SMV-I-0544,1785,Jaczaka,poddani,30,Moysiey⁵,Mojżesz,,Серко,сын,5,М,,56 (лев.)
+SMV-I-0545,1785,Jaczaka,poddani,30,Cor[ka] Maryanna,Marianna,,Серко,дочь,,Ж,,56 (лев.)
+SMV-I-0546,1785,Jaczaka,poddani,31,Achrym Babicka,Efrem,Babicka,Бабицка,глава,,М,женат,56 (лев.)
+SMV-I-0547,1785,Jaczaka,poddani,31,Wasil,Bazyli,,Бабицка,сын,,М,,56 (лев.)
+SMV-I-0548,1785,Jaczaka,poddani,31,Prokop,Prokop,,Бабицка,сын,,М,,56 (лев.)
+SMV-I-0549,1785,Jaczaka,poddani,31,Brat Moysiey²⁰,Mojżesz,,Бабицка,брат,20,М,,56 (лев.)
+SMV-I-0550,1785,Jaczaka,poddani,31,Siostra Ahapa,Agata,,Бабицка,сестра,,Ж,,56 (лев.)
+SMV-I-0551,1785,Jaczaka,poddani,32,Zachar Bahrycewicz,Zachariasz,Bahrycewicz,Багрицевич,глава,,М,вдовец,56 (лев.)
+SMV-I-0552,1785,Jaczaka,poddani,32,Andrzey Żonaty,Andrzej,,Багрицевич,сын,,М,женат,56 (лев.)
+SMV-I-0553,1785,Jaczaka,poddani,32,Manuk Żonaty,Manuk,,Багрицевич,сын,,М,женат,56 (лев.)
+SMV-I-0554,1785,Jaczaka,poddani,32,Makar²⁰,Makary,,Багрицевич,сын,20,М,,56 (лев.)
+SMV-I-0555,1785,Jaczaka,poddani,32,Ławryn,Wawrzyniec,,Багрицевич,внук,,М,,56 (лев.)
+SMV-I-0556,1785,Jaczaka,poddani,32,Wasil,Bazyli,,Багрицевич,внук,,М,,56 (лев.)
+SMV-I-0557,1785,Jaczaka,poddani,32,Kiryi,Cyryl,,Багрицевич,внук,,М,,56 (лев.)
+SMV-I-0558,1785,Jaczaka,poddani,32,2giego Syna wnuki Pietruś mały,Piotr,,Багрицевич,внук (сын 2-го сына),малолетн.,М,,56 (лев.)
+SMV-I-0559,1785,Jaczaka,poddani,32,Wnuczki Matruna¹⁵,Matrona,,Багрицевич,внучка,15,Ж,,56 (лев.)
+SMV-I-0560,1785,Jaczaka,poddani,32,Ahapa¹²,Agata,,Багрицевич,внучка,12,Ж,,56 (лев.)
+SMV-I-0561,1785,Jaczaka,poddani,32,2giego Syna Paraska²,Paraskewa,,Багрицевич,внучка (дочь 2-го сына),2,Ж,,56 (лев.)
+SMV-I-0562,1785,Jaczaka,poddani,33,Floyan(?) Harasimowicz,Florian(?),Harasimowicz,Гарасимович,глава,,М,,56 (лев.)
+SMV-I-0563,1785,Jaczaka,poddani,34,Jaśko Hasiedo(?),Jan,Hasiedo(?),Гаседо(?),глава,,М,женат,56 (лев.)
+SMV-I-0564,1785,Jaczaka,poddani,34,Andrzey Żon[aty],Andrzej,,Гаседо(?),сын,,М,женат,56 (лев.)
+SMV-I-0565,1785,Jaczaka,poddani,34,Michał¹⁷,Michał,,Гаседо(?),сын,17,М,,56 (лев.)
+SMV-I-0566,1785,Jaczaka,poddani,34,Zięć Janko Szkurdziuk Żo[naty],Jan,Szkurdziuk,Гаседо(?),зять,,М,женат,56 (лев.)
+SMV-I-0567,1785,Jaczaka,poddani,35,Mikita Stryniewicz,Nikita,Stryniewicz,Стрыневич,глава,,М,вдовец,56 (лев.)
+SMV-I-0568,1785,Jaczaka,poddani,35,Karniey Żon[aty],Korneliusz,,Стрыневич,сын,,М,женат,56 (лев.)
+SMV-I-0569,1785,Jaczaka,poddani,35,wnuka Darka mała,Daria,,Стрыневич,внучка,малолетн.,Ж,,56 (лев.)
+SMV-I-0570,1785,Bałamutowicze,poddani,1,Leon Krecza,Leon,Krecza,Креча,глава,,М,вдовец,56 (лев.)
+SMV-I-0571,1785,Bałamutowicze,poddani,1,Astap Żon[aty],Eustachy,,Креча,сын,,М,женат,56 (лев.)
+SMV-I-0572,1785,Bałamutowicze,poddani,1,Kondrat²⁰,Kondrat,,Креча,сын,20,М,,56 (лев.)
+SMV-I-0573,1785,Bałamutowicze,poddani,1,Pietruś¹⁵,Piotr,,Креча,сын,15,М,,56 (лев.)
+SMV-I-0574,1785,Bałamutowicze,poddani,1,wnuk Hryszko mały,Grzegorz,,Креча,внук,малолетн.,М,,56 (лев.)
+SMV-I-0575,1785,Bałamutowicze,poddani,2,Wasil Makas,Bazyli,Makas,Макас,глава,,М,женат,56 (лев.)
+SMV-I-0576,1785,Bałamutowicze,poddani,2,Amelan Żonaty,Emilian,,Макас,сын,,М,женат,56 (лев.)
+SMV-I-0577,1785,Bałamutowicze,poddani,2,Pawluk¹⁰,Paweł,,Макас,сын,10,М,,56 (лев.)
+SMV-I-0578,1785,Bałamutowicze,poddani,2,Janka,Jan,,Макас,сын,,М,,56 (лев.)
+SMV-I-0579,1785,Bałamutowicze,poddani,2,Alesiey²,Aleksy,,Макас,сын,2,М,,56 (лев.)
+SMV-I-0580,1785,Bałamutowicze,poddani,2,wnuk Kondrat,Kondrat,,Макас,внук,,М,,56 (лев.)
+SMV-I-0581,1785,Bałamutowicze,poddani,3,Andrzey Krecza,Andrzej,Krecza,Креча,глава,,М,женат,56 (лев.)
+SMV-I-0582,1785,Bałamutowicze,poddani,3,Hryszko¹,Grzegorz,,Креча,сын,1,М,,56 (лев.)
+SMV-I-0583,1785,Bałamutowicze,poddani,3,Corka Paładzia⁴,Pelagia,,Креча,дочь,4,Ж,,56 (лев.)
+SMV-I-0584,1785,Bałamutowicze,poddani,4,Niczyper Stryniewicz,Nikifor,Stryniewicz,Стрыневич,глава,,М,женат,56 (лев.)
+SMV-I-0585,1785,Bałamutowicze,poddani,4,Wasil Żonaty,Bazyli,,Стрыневич,сын,,М,женат,56 (лев.)
+SMV-I-0586,1785,Bałamutowicze,poddani,4,Danilo¹⁴,Daniel,,Стрыневич,сын,14,М,,56 (лев.)
+SMV-I-0587,1785,Bałamutowicze,poddani,4,Teodor,Teodor,,Стрыневич,сын,,М,,56 (лев.)
+SMV-I-0588,1785,Bałamutowicze,poddani,4,Corka Paraska¹²,Paraskewa,,Стрыневич,дочь,12,Ж,,56 (лев.)
+SMV-I-0589,1785,Bałamutowicze,poddani,5,Kondrat Stryniewicz,Kondrat,Stryniewicz,Стрыневич,глава,,М,женат,56 (лев.)
+SMV-I-0590,1785,Bałamutowicze,poddani,5,Brat Sciepan,Stefan,,Стрыневич,брат,,М,,56 (лев.)
+SMV-I-0591,1785,Bałamutowicze,poddani,5,Maciey,Maciej,,Стрыневич,сын,,М,,56 (лев.)
+SMV-I-0592,1785,Bałamutowicze,poddani,5,Dziemian⁵,Damian,,Стрыневич,сын,5,М,,56 (лев.)
+SMV-I-0593,1785,Bałamutowicze,poddani,5,Pawluk,Paweł,,Стрыневич,сын,,М,,56 (лев.)
+SMV-I-0594,1785,Bałamutowicze,poddani,5,Kondrat³,Kondrat,,Стрыневич,сын,3,М,,56 (лев.)
+SMV-I-0595,1785,Bałamutowicze,poddani,6,Janka Szkurdziuk,Jan,Szkurdziuk,Шкурдюк,глава,,М,женат,56 (лев.)
+SMV-I-0596,1785,Bałamutowicze,poddani,6,Sciepan Żonaty,Stefan,,Шкурдюк,брат,,М,женат,56 (лев.)
+SMV-I-0597,1785,Bałamutowicze,poddani,6,Danilo Żonaty,Daniel,,Шкурдюк,брат,,М,женат,56 (лев.)
+SMV-I-0598,1785,Bałamutowicze,poddani,6,Symon,Szymon,,Шкурдюк,сын,,М,,56 (лев.)
+SMV-I-0599,1785,Bałamutowicze,poddani,6,Danilo,Daniel,,Шкурдюк,сын,,М,,56 (лев.)
+SMV-I-0600,1785,Bałamutowicze,poddani,6,Corka Paraska⁷,Paraskewa,,Шкурдюк,дочь,7,Ж,,56 (лев.)
+SMV-I-0601,1785,Bałamutowicze,poddani,6,Synowiec Danito²(?),Daniel(?),,Шкурдюк,племянник,2(?),М,,56 (лев.)
+SMV-I-0602,1785,Bałamutowicze,poddani,7,Hryszko Woynitowicz,Grzegorz,Woynitowicz,Войнитович,глава,,М,женат,57 (лев.)
+SMV-I-0603,1785,Bałamutowicze,poddani,7,Ihnat,Ignacy,,Войнитович,брат,,М,женат,57 (лев.)
+SMV-I-0604,1785,Bałamutowicze,poddani,7,Andrzey²⁰,Andrzej,,Войнитович,брат,20,М,,57 (лев.)
+SMV-I-0605,1785,Bałamutowicze,poddani,7,Sciepan¹⁵ Kaleka,Stefan,,Войнитович,брат,15,М,,57 (лев.)
+SMV-I-0606,1785,Bałamutowicze,poddani,7,Andrzey⁵(?),Andrzej,,Войнитович,сын,5(?),М,,57 (лев.)
+SMV-I-0607,1785,Bałamutowicze,poddani,7,Wasil³,Bazyli,,Войнитович,сын,3,М,,57 (лев.)
+SMV-I-0608,1785,Bałamutowicze,poddani,7,Corka mała,,,Войнитович,дочь,малолетн.,Ж,,57 (лев.)
+SMV-I-0609,1785,Bałamutowicze,poddani,7,Synowica Taciana mała,Tacjana,,Войнитович,племянница,малолетн.,Ж,,57 (лев.)
+SMV-I-0610,1785,Bałamutowicze,poddani,8,Maxim Krecza,Maksym,Krecza,Креча,глава,,М,женат,57 (лев.)
+SMV-I-0611,1785,Bałamutowicze,poddani,8,Hryszko,Grzegorz,,Креча,сын,,М,женат,57 (лев.)
+SMV-I-0612,1785,Bałamutowicze,poddani,8,Ustaś¹³,Eustachy,,Креча,сын,13,М,,57 (лев.)
+SMV-I-0613,1785,Bałamutowicze,poddani,8,Trochim⁴(?),Trofim,,Креча,сын,4(?),М,,57 (лев.)
+SMV-I-0614,1785,Bałamutowicze,poddani,8,Nastusia¹³(?),Anastazja,,Креча,дочь,13(?),Ж,,57 (лев.)
+SMV-I-0615,1785,Bałamutowicze,poddani,8,Chwiedora trzecia(?) mała,Teodora,,Креча,дочь,малолетн.,Ж,,57 (лев.)
+SMV-I-0616,1785,Bałamutowicze,poddani,8,Wnuk Janko⁵,Jan,,Креча,внук,5,М,,57 (лев.)
+SMV-I-0617,1785,Bałamutowicze,poddani,8,Wnuka Audocia¹⁴(?),Eudokia,,Креча,внучка,14(?),Ж,,57 (лев.)
+SMV-I-0618,1785,Bałamutowicze,poddani,8,Zięć Harasim Cymynowicz(?),Gerazym,Cymynowicz(?),Креча,зять,,М,женат,57 (лев.)
+SMV-I-0619,1785,Bałamutowicze,poddani,8,Syn tegoż Janko mały,Jan,,Креча,внук (сын зятя),малолетн.,М,,57 (лев.)
+SMV-I-0620,1785,Bałamutowicze,poddani,9,Iwan Bielach(?),Jan,Bielach(?),Белах(?),глава,,М,женат,57 (лев.)
+SMV-I-0621,1785,Bałamutowicze,poddani,9,Michałko,Michał,,Белах(?),сын,,М,женат,57 (лев.)
+SMV-I-0622,1785,Bałamutowicze,poddani,9,Michaś¹⁶(?) we Dworze(?) za Pastuszka,Michał,,Белах(?),сын(?); пастух при дворе,16(?),М,,57 (лев.)
+SMV-I-0623,1785,Bałamutowicze,poddani,9,Uscina¹²,Justyna,,Белах(?),дочь,12,Ж,,57 (лев.)
+SMV-I-0624,1785,Bałamutowicze,poddani,9,Ahapa,Agata,,Белах(?),дочь,,Ж,,57 (лев.)
+SMV-I-0625,1785,Bałamutowicze,poddani,9,Regina mała,Regina,,Белах(?),дочь,малолетн.,Ж,,57 (лев.)
+SMV-I-0626,1785,Bałamutowicze,poddani,10,Sawastiey(?) Makas,Sebastian,Makas,Макас,глава,,М,женат,57 (лев.)
+SMV-I-0627,1785,Bałamutowicze,poddani,10,Cimoch,Tymoteusz,,Макас,сын,,М,,57 (лев.)
+SMV-I-0628,1785,Bałamutowicze,poddani,10,Katarzyna¹⁰,Katarzyna,,Макас,дочь,10,Ж,,57 (лев.)
+SMV-I-0629,1785,Bałamutowicze,poddani,10,Zięć Danilo,Daniel,,Макас,зять,,М,женат,57 (лев.)
+SMV-I-0630,1785,Bałamutowicze,poddani,10,Wnuk Charyton,Charyton,,Макас,внук,,М,,57 (лев.)
+SMV-I-0631,1785,Bałamutowicze,poddani,10,Wnuka Taciana²(?),Tacjana,,Макас,внучка,2(?),Ж,,57 (лев.)
+SMV-I-0632,1785,Bałamutowicze,poddani,11,Potap Makas,Potap,Makas,Макас,глава,,М,женат,57 (лев.)
+SMV-I-0633,1785,Bałamutowicze,poddani,11,Moysiey,Mojżesz,,Макас,сын,,М,женат,57 (лев.)
+SMV-I-0634,1785,Bałamutowicze,poddani,11,Natala¹²,Natalia,,Макас,дочь,12,Ж,,57 (лев.)
+SMV-I-0635,1785,Bałamutowicze,poddani,11,Wnuk Janka¹²(?),Jan(?),,Макас,внук,12(?),М,,57 (лев.)
+SMV-I-0636,1785,Bałamutowicze,poddani,11,Zosia¹²,Zofia,,Макас,внучка,12,Ж,,57 (лев.)
+SMV-I-0637,1785,Bałamutowicze,poddani,11,Jouha(?),,,Макас,внучка,,Ж,,57 (лев.)
+SMV-I-0638,1785,Bałamutowicze,poddani,11,Anna,Anna,,Макас,внучка,,Ж,,57 (лев.)
+SMV-I-0639,1785,Bałamutowicze,poddani,11,Audocia,Eudokia,,Макас,внучка,,Ж,,57 (лев.)
+SMV-I-0640,1785,Bałamutowicze,poddani,11,Darka,Daria,,Макас,внучка,,Ж,,57 (лев.)
+SMV-I-0641,1785,Bałamutowicze,poddani,12,Sciepan²⁴ Basaday,Stefan,Basałay,Басалай,глава,24,М,холост,57 (лев.)
+SMV-I-0642,1785,Bałamutowicze,poddani,12,Teodor²⁰,Teodor,,Басадай,брат,20,М,,57 (лев.)
+SMV-I-0643,1785,Bałamutowicze,poddani,12,Mosan(?),,,Басадай,брат,,М,,57 (лев.)
+SMV-I-0644,1785,Bałamutowicze,poddani,12,Francis¹⁰,Franciszek,,Басадай,брат,10,М,,57 (лев.)
+SMV-I-0645,1785,Bałamutowicze,poddani,12,Ławryn¹⁵,Wawrzyniec,,Басадай,брат,15,М,,57 (лев.)
+SMV-I-0646,1785,Bałamutowicze,poddani,12,Matka Stara,,,Басадай,мать,старая,Ж,,57 (лев.)
+SMV-I-0647,1785,Bałamutowicze,poddani,13,Babyncewiczowa(?) Wdowa,,Babyncewiczowa(?),Бабынцевич(?),глава,,Ж,вдова,57 (лев.)
+SMV-I-0648,1785,Bałamutowicze,poddani,13,Maciey Żo[naty],Maciej,,Бабынцевич(?),сын,,М,женат,57 (лев.)
+SMV-I-0649,1785,Bałamutowicze,poddani,13,Tadeusz,Tadeusz,,Бабынцевич(?),сын,,М,,57 (лев.)
+SMV-I-0650,1785,Bałamutowicze,poddani,13,Jouha(?),,,Бабынцевич(?),дочь,,Ж,,57 (лев.)
+SMV-I-0651,1785,Bałamutowicze,poddani,13,Taciana⁵,Tacjana,,Бабынцевич(?),дочь,5,Ж,,57 (лев.)
+SMV-I-0652,1785,Bałamutowicze,poddani,14,Iwan Łosik,Jan,Łosik,Лосик,глава,,М,женат,57 (лев.)
+SMV-I-0653,1785,Bałamutowicze,poddani,14,Teodor,Teodor,,Лосик,сын,,М,женат,57 (лев.)
+SMV-I-0654,1785,Bałamutowicze,poddani,15,Jakim Basaday,Joachim,Basałay,Басалай,глава,,М,женат,57 (лев.)
+SMV-I-0655,1785,Bałamutowicze,poddani,15,Antoni¹²,Antoni,,Басадай,сын,12,М,,57 (лев.)
+SMV-I-0656,1785,Bałamutowicze,poddani,15,Prazeda(?),Prakseda,,Басадай,дочь,,Ж,,57 (лев.)
+SMV-I-0657,1785,Bałamutowicze,poddani,15,Asienia⁵,Ksenia,,Басадай,дочь,5,Ж,,57 (лев.)
+SMV-I-0658,1785,Bałamutowicze,poddani,16,Iwan Makas Wdowiec,Jan,Makas,Макас,глава,,М,вдовец,57 (лев.)
+SMV-I-0659,1785,Bałamutowicze,poddani,16,Janko,Jan,,Макас,сын,,М,женат,57 (лев.)
+SMV-I-0660,1785,Bałamutowicze,poddani,16,Jaśko Żo[naty],Jan,,Макас,сын,,М,женат,57 (лев.)
+SMV-I-0661,1785,Bałamutowicze,poddani,16,Zmicier,Dymitr,,Макас,сын,,М,женат,57 (лев.)
+SMV-I-0662,1785,Bałamutowicze,poddani,16,Wnuki Janko,Jan,,Макас,внук,,М,,57 (лев.)
+SMV-I-0663,1785,Bałamutowicze,poddani,16,Danilo mały,Daniel,,Макас,внук,малолетн.,М,,57 (лев.)
+SMV-I-0664,1785,Bałamutowicze,poddani,16,Cor[ka] Chwiedora,Teodora,,Макас,дочь(?) / внучка(?),,Ж,,57 (лев.)
+SMV-I-0665,1785,Bałamutowicze,poddani,16,Jaśki dzieci Syn Kalenik(?),Kalenik(?),,Макас,внук (сын Яська)(?),,М,,57 (лев.)
+SMV-I-0666,1785,Bałamutowicze,poddani,17,Marcin Krecza,Marcin,Krecza,Креча,глава,,М,женат,57 (лев.)
+SMV-I-0667,1785,Bałamutowicze,poddani,17,Leon²⁰,Leon,,Креча,брат,20,М,,57 (лев.)
+SMV-I-0668,1785,Bałamutowicze,poddani,17,Andrzey¹⁵,Andrzej,,Креча,брат,15,М,,57 (лев.)
+SMV-I-0669,1785,Bałamutowicze,poddani,17,Kuźma,Kosma,,Креча,сын,,М,,57 (лев.)
+SMV-I-0670,1785,Bałamutowicze,poddani,17,Matka Stara,,,Креча,мать,старая,Ж,,57 (лев.)
+SMV-I-0671,1785,Bałamutowicze,poddani,18,Samuś Łosik,Samuel,Łosik,Лосик,глава,,М,женат,57 (лев.)
+SMV-I-0672,1785,Bałamutowicze,poddani,18,Hryszka,Grzegorz,,Лосик,сын,,М,,57 (лев.)
+SMV-I-0673,1785,Bałamutowicze,poddani,18,Małanka,Melania,,Лосик,дочь,,Ж,,57 (лев.)
+SMV-I-0674,1785,Bałamutowicze,poddani,19,Sachon(?) Kaszkan,Sachon(?),Kaszkan,Кашкан,глава,,М,женат,57 (лев.)
+SMV-I-0675,1785,Bałamutowicze,poddani,19,Małasz(?),,,Кашкан,сын(?),,М,,57 (лев.)
+SMV-I-0676,1785,Bałamutowicze,poddani,19,Andrzey¹⁴(?),Andrzej,,Кашкан,сын,14(?),М,,57 (лев.)
+SMV-I-0677,1785,Bałamutowicze,poddani,19,Domna¹²,Domna,,Кашкан,дочь,12,Ж,,57 (лев.)
+SMV-I-0678,1785,Bałamutowicze,poddani,20,Stefan Koneniowski(?),Stefan,Koneniowski(?),Конёновский(?),глава,,М,,57 (лев.)
+
+## Sheet name: Дворы
+Год,Населённый пункт,Категория,Двор,Глава (норм.),Фамилия двора (рус.),Запись (дословно),"Графы (земля, скот, повинности)",В инвентаре 1765 (та же основа фамилии),Стр. инв.
+1765,Bałamutowicze,Ciągli,1,Leon Krecza,Креча,Leon Krecza Synowie 2. Astap y Kond[rat],Włoki Osiadłe: 1/4; Syny: 2; Woły: 2; Konie: 1,,8
+1765,Bałamutowicze,Ciągli,2,Grzegorz Niedbayło,Недбайло,Hryszko Niedbayło Synow 3. Benedys Wasil y Daniło,Włoki Osiadłe: 1/4; Syny: 3; Woły: 2,,8
+1765,Bałamutowicze,Ciągli,3,Jan(?) Makasik,Макасик(?),Jaska Makasik Syn 1. Sciepan,Włoki Osiadłe: 1/2; Syny: 1; Woły: 1,,8
+1765,Bałamutowicze,Ciągli,4,Nicefor Strynkiewicz,Стрынкевич,Niczyper Strynkiewicz Syn 1. Wasil Bracia trzey Kondrat Niesuer(?) y Sciepan,Włoki Osiadłe: 1/2; Morgi: 2; Syny: 4; Woły: 2; Konie: 2; Czynsz z Morgów Złote: 1; Ule: 5,,8
+1765,Bałamutowicze,Ciągli,5,Marek Szkurduk,Шкурдук,"Marko Szkurduk Synowie 4. Hawryło Janko, Sciepan, y Daniel",Włoki Osiadłe: 1/2; Morgi: 2; Syny: 4; Woły: 2; Konie: 2; Czynsz z Morgów Złote: 1; Czynsz z Morgów Grosze: 8,,8
+1765,Bałamutowicze,Ciągli,6,Bazyli Strynkiewicz,Стрынкевич,"Wasil Strynkiewicz Syn 1. Andrzey Pasierbowie 3. Matasz(?), Hryszko y Hnat",Włoki Osiadłe: 1/2; Syny: 4; Woły: 2; Konie: 1,,8
+1765,Bałamutowicze,Ciągli,7,Eustachy Rubsztenik(?),Рубштеник(?),Astap Rubsztenik(?) Syn 1. Asip,Włoki Osiadłe: 1/2; Syny: 1; Woły: 1; Konie: 1,,8
+1765,Bałamutowicze,Ciągli,8,Mojżesz Krecza,Креча,Maysiey Krecza Syn 1. Andrzey,Włoki Osiadłe: 1/2; Syny: 1; Woły: 1; Konie: 1,,8
+1765,Bałamutowicze,Ciągli,9,Jan Krecza,Креча,Iwan Krecza Syn 1. Wasil,Włoki Osiadłe: 1/4; Syny: 1; Woły: 2; Konie: 1,,8
+1765,Bałamutowicze,Ciągli,10,Maksym Krecza,Креча,Maxim Krecza Syn 1. Hryszka,Włoki Osiadłe: 1/4; Syny: 1; Woły: 2; Konie: 1,,8
+1765,Bałamutowicze,Ciągli,11,Jan Bierech,Берех(?),Iwan Bierech Syn 1. Iwan u Iwana Syna Synowie 3. Michałko Pauluk y Benedys,Włoki Osiadłe: 1/2; Syny: 4; Woły: 2; Ule: 2,,8
+1765,Bałamutowicze,Ciągli,12,Sebastian Makas,Макас,Sawasciey Makas Brat Wasil,Włoki Osiadłe: 1/2; Morgi: 2; Syny: 1; Woły: 4; Konie: 2; Czynsz z Morgów Złote: 1; Czynsz z Morgów Grosze: 8,,8
+1765,Bałamutowicze,Ciągli,13,Bazyli Makas,Макас,Wasil Makas,Włoki Osiadłe: 1/4; Morgi: 2; Woły: 2; Konie: 1; Czynsz z Morgów Złote: 1,,8
+1765,Bałamutowicze,Ciągli,14,Latap(?) Makas,Макас,Latap(?) Makas Syn 1. Maysiey,Włoki Osiadłe: 1/4; Morgi: 2; Syny: 1; Woły: 2; Konie: 2; Czynsz z Morgów Złote: 1; Ule: 1,,8
+1765,Bałamutowicze,Ciągli,15,Konrad / Kondrat Basałay,Басалай,"Kondrat Basałtay(?) [Basałay] Synow 5. Jakim, Chwiedor, Sciepan, Ławryn, Jan/cyp(?)",Włoki Osiadłe: 1/2; Morgi: 2; Syny: 5; Woły: 4; Konie: 2; Czynsz z Morgów Złote: 1; Ule: 5,,8
+1765,Bałamutowicze,Ciągli,16,Andrzej Bahrycewicz,Багрицевич,Andrzey Bahrycewicz Synow 2. Maciey y Jakim,Włoki Osiadłe: 1/2; Morgi: 2; Syny: 2; Woły: 2; Konie: 1; Czynsz z Morgów Złote: 1,,8
+1765,Bałamutowicze,Ciągli,17,Szymon Ryśnewik(?),Рысневик(?),Siemion Ryś newik(?) Synowie 2. Pauluk y Achrem,Włoki Osiadłe: 1/2; Syny: 2; Woły: 1; Konie: 1,,8
+1765,Bałamutowicze,Ciągli,18,Korneliusz Makas,Макас,"Karniey Makas Synowie 3. Sciepan Siemion, y Pauluk",Włoki Osiadłe: 1/2; Syny: 3; Woły: 1,,8
+1765,Bałamutowicze,Ciągli,19,Jan Makas,Макас,"Iwan Makas Synowie 3. Janko, Jasko y Dmitruk",Włoki Osiadłe: 1/2; Morgi: 1; Syny: 3; Woły: 2; Konie: 2; Czynsz z Morgów Grosze: 15; Ule: 1,,8
+1765,Bałamutowicze,Ciągli,20,Teodor Krecza,Креча,Chwiedor Krecza Pasierzby 2. Kuźma y Kauruk(?),Włoki Osiadłe: 1/2; Syny: 2; Woły: 4; Konie: 2,,8
+1765,Bałamutowicze,Ciągli,21,Jan Makas (drugi),Макас,Iwan Makas drugi Synowie 3. Wasil Trochim y Hryszka,Włoki Osiadłe: 1/2; Syny: 3; Woły: 1,,8
+1765,Bałamutowicze,Ciągli,,,Русак,Pustka po Siemienu Rusaku trzyma Arędarz Weyrowski(?) Meier(?),Włoki Puste: 1/2; Czynsz z Morgów Złote: 20,,8
+1765,Bałamutowicze,Ciągli,,,Лосик(?),Pustka po Iwanu Łosiku(?) trzyma Arędarz Ucieski(?) Icko,Włoki Puste: 1/2; Czynsz z Morgów Złote: 20,,8
+1765,Bałamutowicze,Ciągli,22,Jan Krecza,Креча,"Janka Krecza Woyt Synowie 3. Marcin, Leon, y Andrzey",Włoki Osiadłe: 1/2; Syny: 3; Woły: 2; Konie: 1,,8
+1765,Jaczonka,Ciągli,1,Andrzej Rabcika(?),Рабчик(?),Andrzey Rabcika(?) Syn Amel[ian](?),Włoki Osiadłe: 1/2; Włoki Przyiemne: 1/2; Syny: 1; Woły: 4; Konie: 2; Czynsz z Włok Złote: 10,,9
+1765,Jaczonka,Ciągli,2,Nikita Strynkiewicz,Стрынкевич,Mikita Strynkiewicz Syn 1 Karniey,Włoki Osiadłe: 1/2; Syny: 1; Woły: 2; Konie: 1,,9
+1765,Jaczonka,Ciągli,3,Grzegorz Bahrycewicz,Багрицевич,Hryszko Bahrycewicz Brat Matasz,Włoki Osiadłe: 1/2; Włoki Przyiemne: 1/2; Morgi: 2; Syny: 1; Woły: 4; Konie: 2; Czynsz z Włok Złote: 10; Czynsz z Morgów Złote: 1,,9
+1765,Jaczonka,Ciągli,4,Jan Husało,Гусало(?),Jasko Husało Synowie 2. Andrzey y Michałko,Włoki Osiadłe: 1/2; Syny: 2; Woły: 2; Konie: 2,,9
+1765,Jaczonka,Ciągli,5,Jan Rabcika(?),Рабчик(?),Iwan Rabcika(?) Syn Pietrus Ex quo stary Dziegciarz(?) Wolny,Włoki Osiadłe: 1/2; Syny: 1; Konie: 1,,9
+1765,Jaczonka,Ciągli,6,Teodor(?) Husało,Гусало(?),Chwieć(?) Husało,Włoki Osiadłe: 1/2; Woły: 1; Konie: 1,,9
+1765,Jaczonka,Ciągli,7,Zachariasz Bahrycewicz,Багрицевич,"Zachar Bahrycewicz Synow 4. Andrzey, Sawasciey, Marcik(?) y Makar",Włoki Osiadłe: 1/2; Syny: 4; Woły: 2; Konie: 2,,9
+1765,Jaczonka,Ciągli,8,Niesuer(?) Wierabiey,Верабей(?),Niesuer(?) Wierabiey Synow 2. Marcin y Apanas,Włoki Osiadłe: 1/2; Włoki Przyiemne: 1/4; Morgi: 3; Syny: 2; Woły: 3; Konie: 1; Czynsz z Włok Złote: 5; Czynsz z Morgów Złote: 1; Czynsz z Morgów Grosze: 15,,9
+1765,Jaczonka,Ciągli,9,Prochor Rabcika(?),Рабчик(?),"Procher Rabcika(?) Synow 4. Ihnat, Achrem, Hryszka, y Maysiey",Włoki Osiadłe: 1/2; Włoki Przyiemne: 1/4; Morgi: 4; Syny: 4; Woły: 2; Konie: 2; Czynsz z Włok Złote: 5; Czynsz z Morgów Złote: 2,,9
+1765,Jaczonka,Ciągli,10,Paweł Tarasik,Тарасик,Pauluk Tarasik Pasierzb Iwan Brat Jakim,Włoki Osiadłe: 1/2; Włoki Przyiemne: 1/2; Morgi: 2; Syny: 2; Woły: 4; Konie: 2; Czynsz z Włok Złote: 10; Czynsz z Morgów Złote: 1,,10
+1765,Jaczonka,Ciągli,11,Damian Maysieyczyk(?),Майсейчик(?),"Dziemian Maysieyczyk(?) Szwagier Wasil Szkurduk Synowie u Wasila 3. Dawid, Procher, y Sitka(?) u Dawida Syn Parchiem",Włoki Osiadłe: 1/2; Włoki Przyiemne: 1/4; Morgi: 4; Syny: 5; Woły: 4; Konie: 2; Czynsz z Włok Złote: 5; Czynsz z Morgów Złote: 2; Ule: 12,,10
+1765,Jaczonka,Ciągli,,,Вайнитович(?),Pustka po Draguniu(?) Waynitowiczu(?) trzyma Zięka(?) Draguniecha y płaci,Włoki Puste: 1/2; Czynsz z Włok Złote: 10,,10
+1765,Jaczonka,Ciągli,,,Русак,Pustka po Chwiedorze Rusaku na Dwor,Włoki Puste: 1/2,,10
+1765,Jaczonka,Ciągli,12,Nikita Dardyński,Дардынский,Mikita Dordinski(?) [Dardyński] Syn 1. Sawka Brat Karniey,Włoki Osiadłe: 1/2; Włoki Przyiemne: 1/2; Morgi: 3; Syny: 2; Woły: 4; Konie: 2; Czynsz z Włok Złote: 10; Czynsz z Morgów Złote: 1; Czynsz z Morgów Grosze: 15,,10
+1765,Jaczonka,Ciągli,13,Marcin Bahrycewicz,Багрицевич,Marcin Bahrycewicz Syn 1. Choma,Włoki Osiadłe: 1/2; Morgi: 1; Syny: 1; Konie: 1; Czynsz z Morgów Grosze: 15,,10
+1765,Jaczonka,Ciągli,,,Кашинский(?),Pustka po Sciepanie Kaszynskim(?),Włoki Puste: 1/2,,10
+1765,Jaczonka,Ciągli,14,Doroteusz(?) Dowhi(?),Довгий(?),Darosz Dowhi(?) Syn 1. Choma,Włoki Osiadłe: 1/2; Syny: 1; Woły: 2; Konie: 1; Ule: 1,,10
+1765,Jaczonka,Ciągli,15,Paweł Strynkiewicz,Стрынкевич,Pauluk Strynkiewicz,Włoki Osiadłe: 1/2; Włoki Przyiemne: 1/4; Morgi: 4; Woły: 4; Konie: 2; Czynsz z Włok Złote: 5; Czynsz z Morgów Złote: 2,,10
+1765,Jaczonka,Ciągli,16,Jan Klimowicz,Климович,Janko Klimowicz Syny 2. Maysiey y Andrey,Włoki Osiadłe: 1/2; Morgi: 1; Syny: 2; Konie: 1; Czynsz z Morgów Grosze: 15,,10
+1765,Jaczonka,Ciągli,17,Szymon Szkurduk,Шкурдук,"Siemion Szkurduk Synow 3. Leon, Nazar, y Łuk",Włoki Osiadłe: 1/2; Morgi: 2; Syny: 3; Woły: 1; Konie: 2; Czynsz z Morgów Złote: 1,,10
+1765,Jaczonka,Ciągli,,,Амелянчик(?),Pustka po Hryszku Amielanczyku(?) na Szep(?),Włoki Puste: 1/2; Morgi: 1; Czynsz z Włok Złote: 10; Czynsz z Morgów Grosze: 15,,10
+1765,Jaczonka,Ciągli,18,Stefan Strynkiewicz,Стрынкевич,Sciepan Strynkiewicz,Włoki Osiadłe: 1/2; Morgi: 4; Woły: 2; Konie: 1; Czynsz z Morgów Złote: 2,,10
+1765,Jaczonka,Kuniczni,1,Andrzej Batrycewicz,Батрыцевич,Andrzey Batrycewicz Syn 1. Kapon,Domy Osiadłe: 1; Włoki Osiadłe: 1/2; Syny: 1; Konie: 2; Czynsz z Włók Złote: 10,,11
+1765,Jaczonka,Kuniczni,2,Mikita / Nikita Bałatar(?),Балатар(?),Mikita Bałatar(?) Bracia Ułas y Ancyp Synowie 2. Michał y Janko,Domy Osiadłe: 2; Włoki Osiadłe: 1; Morgi: 4; Syny: 4; Woły: 2; Konie: 1; Czynsz z Włók Złote: 20; Czynsz z Morgów Złote: 2; Czynsz z Morgów Grosze: 3,,11
+1765,Jaczonka,Kuniczni,3,Maksym Kaszkan,Кашкан,Maxim Kaszkan Syn 1 Maciey,Domy Osiadłe: 3; Włoki Osiadłe: 1/2; Syny: 1; Konie: 1; Czynsz z Włók Złote: 10,,11
+1765,Jaczonka,Kuniczni,4,Micheasz(?) Sierko,Серко,Michiey Sierko Bracia 2. Marcin y Hryszko Synowie u Michieia 2. Janko y Jakim,Domy Osiadłe: 4; Włoki Osiadłe: 1/2; Włoki Przyjemne: 1/2; Morgi: 4; Syny: 4; Woły: 4; Konie: 2; Czynsz z Włók Złote: 20; Czynsz z Morgów Złote: 2; Ule: 3,,11
+1765,Jaczonka,Kuniczni,5,Artemiusz(?) Dardyński,Дардынский,Arciom Dardynski Synow 4. Cimoch Banady(?) Mikita y Ot(?),Domy Osiadłe: 5; Włoki Osiadłe: 1/2; Syny: 4; Woły: 1; Konie: 1; Czynsz z Włók Złote: 10,,11
+1765,Jaczonka,Kuniczni,6,Jakub Skurdek,Скурдек,Jakub Skurdek Synow 3. Janko Sidor y Siemion,Domy Osiadłe: 6; Włoki Osiadłe: 1/2; Morgi: 2; Syny: 3; Woły: 2; Konie: 1; Czynsz z Włók Złote: 10; Czynsz z Morgów Złote: 1; Czynsz z Morgów Grosze: 6,,11
+1765,Jaczonka,Kuniczni,7,Stefan Sawicki,Савицкий,Sciepan Sawicki Syn 1. Pawluk,Domy Osiadłe: 7; Włoki Osiadłe: 1/2; Morgi: 1; Syny: 1; Woły: 1; Konie: 1; Czynsz z Włók Złote: 10; Czynsz z Morgów Grosze: 15,,11
+1765,Jaczonka,Kuniczni,8,Włas(?) Sierko,Серко,Ułas Sierko Syn 1. Janko,Domy Osiadłe: 8; Włoki Osiadłe: 1/2; Syny: 1; Woły: 1; Konie: 1; Czynsz z Włók Złote: 10; Ule: 1,,11
+1765,Jaczonka,Kuniczni,9,Leon Ananicz,Ананич,Leon Ananicz Woyt Synow 2. Benedys(?) y Jan,Domy Osiadłe: 9; Włoki Osiadłe: 1/2; Syny: 2; Woły: 2; Konie: 2; Czynsz z Włók Złote: 10; Ule: 3,,11
+1765,Jaczonka,Kuniczni,10,"Tenże (тот же — вероятно Leon Ananicz, войт)",Ананич(?),Tenże po Janku Kościele,Domy Osiadłe: 10; Włoki Osiadłe: 1/4; Czynsz z Włók Złote: 5,,11
+1765,Jaczonka,Kuniczni,10,Atanazy Warabiey,Воробей,Apanas Warabiey,Domy Osiadłe: 10; Włoki Osiadłe: 1/2; Woły: 2; Konie: 1; Czynsz z Włók Złote: 10,,11
+1765,Jaczonka,Kuniczni,11,Grzegorz Amielanczyk,Амелянчик,Hryszko Amielanczyk Pasierb Wasil Kres(?),Domy Osiadłe: 11; Włoki Osiadłe: 1/2; Morgi: 2; Syny: 1; Woły: 2; Konie: 2; Czynsz z Włók Złote: 10; Czynsz z Morgów Złote: 1,,11
+1765,Jaczonka,Kuniczni,12,Dawid Skurdek,Скурдек,Dawid Skurdek Synow 4. Mayziey Leon Ancyp y Wasil,Domy Osiadłe: 12; Włoki Osiadłe: 1/2; Włoki Przyjemne: 1/4; Morgi: 1; Syny: 4; Woły: 2; Konie: 1; Czynsz z Włók Złote: 15; Czynsz z Morgów Grosze: 15,,11
+1765,Jaczonka,Kuniczni,13,Naciey(?) Kościeło,Костело(?),Naciey(?) Kościeło Syn 1. Alexiey,Domy Osiadłe: 13; Włoki Osiadłe: 1/2; Morgi: 1; Syny: 1; Woły: 1; Konie: 2; Czynsz z Włók Złote: 10; Czynsz z Morgów Grosze: 15,,11
+1765,Jaczonka,Kuniczni,14,Rodion(?) Kaszkan,Кашкан,Radzion Kaszkan Syn 1. Choma u Chomy Synowie 2. Marcin y Roman,Domy Osiadłe: 14; Włoki Osiadłe: 1/2; Syny: 3; Woły: 2; Konie: 1; Czynsz z Włók Złote: 10; Ule: 5,,11
+1765,Jaczonka,Kuniczni,15,Ignacy Kaszkan,Кашкан,Ihnat Kaszkan Syn[ów] 3 Ławryn Marcin y Teodor,Domy Osiadłe: 15; Włoki Osiadłe: 1/2; Syny: 3; Woły: 1; Konie: 1; Czynsz z Włók Złote: 10,,11
+1765,Jaczonka,Arędownicy (арендаторы),1,Jan Malinowski,Малиновский,Jan Malinowski,Domy: 1; Włóki: 1/2; Złota: 10,,11
+1765,Jaczonka,Arędownicy (арендаторы),2,Jan Husało,Гусало,Jan Husało,Domy: 2; Włóki: 1/4 1/8; Złota: 8,,11
+1765,Jaczonka,Arędownicy (арендаторы),3,Leon Bułhak,Булгак,Leon Bułhak,Domy: 3; Włóki: 1/2; Złota: 10,,11
+1765,Jaczonka,Arędownicy (арендаторы),4,Taras Wróblewski,Врублевский,Taras Wrublewski,Domy: 4; Włóki: 1/2; Złota: 10,,11
+1765,Kaszkany,Boiarowie,1,Jan Kaszkan,Кашкан,Janko Kaszkan Syn 1. Ahrem,Domy Osiadłe: 1; Włóki Osiadłe: 1/6; Morgi: 6; Syny: 1; Konie: 2; Woły: 4; Czynsz z Włók Złote: 13; Czynsz z Włók Grosze: 13; Czynsz z Morgów Złote: 3; Podroszczyzna Złote: 16,,12
+1765,Kaszkany,Boiarowie,2,Tymoteusz Aleszczyk,Алещик,Cimoch Aleszczyk Syny 2. Arciom y Mina,Domy Osiadłe: 2; Włóki Osiadłe: 1/4; Morgi: 2; Syny: 2; Konie: 2; Woły: 4; Czynsz z Włók Złote: 20; Czynsz z Włók Grosze: 20; Czynsz z Morgów Złote: 1; Podroszczyzna Złote: 16,,12
+1765,Kaszkany,Boiarowie,3,Jakub Kaszkan,Кашкан,Jakow Kaszkan Syny 2. Sachon y Dawyd,Domy Osiadłe: 3; Włóki Osiadłe: 1/4; Syny: 2; Konie: 1; Woły: 2; Czynsz z Włók Złote: 20; Czynsz z Włók Grosze: 20; Podroszczyzna Złote: 16,,12
+1765,Kaszkany,Boiarowie,4,Stanisław Kaszkan,Кашкан,Stanisław Kaszkan Synow 2. Alexiey y Jan,Domy Osiadłe: 4; Włóki Osiadłe: 1/6; Syny: 2; Konie: 1; Woły: 2; Czynsz z Włók Złote: 13; Czynsz z Włók Grosze: 13; Podroszczyzna Złote: 16,,12
+1765,Kaszkany,Boiarowie,5,Jan Kaszkan,Кашкан,Janko Kaszkan Syn 1. Daniło,Domy Osiadłe: 5; Włóki Osiadłe: 1/6; Syny: 1; Konie: 1; Woły: 2; Czynsz z Włók Złote: 13; Czynsz z Włók Grosze: 13; Podroszczyzna Złote: 16,,12
+1765,Kaszkany,Boiarowie,6,Konrad / Kondrat Kaszkan,Кашкан,Kondrat Kaszkan Syny Asip y Paweł,Domy Osiadłe: 6; Włóki Osiadłe: 1/6; Syny: 2; Konie: 2; Woły: 2; Czynsz z Włók Złote: 13; Czynsz z Włók Grosze: 13; Podroszczyzna Złote: 16,,12
+1765,Kaszkany,Boiarowie,7,Izydor Kaszkan,Кашкан,Sidor Kaszkan Synowie 3. Fedor Iwan y Siemion,Domy Osiadłe: 7; Włóki Osiadłe: 1/6; Morgi: 8; Syny: 3; Konie: 3; Woły: 4; Czynsz z Włók Złote: 13; Czynsz z Włók Grosze: 13; Czynsz z Morgów Złote: 4; Czynsz z Morgów Grosze: 14; Podroszczyzna Złote: 16,,12
+1765,Kaszkany,Boiarowie,8,Tymoteusz Kaszkan,Кашкан,Cimoch Kaszkan Syn Ihnat,Domy Osiadłe: 8; Włóki Osiadłe: 1/6; Syny: 1; Konie: 1; Woły: 4; Czynsz z Włók Złote: 13; Czynsz z Włók Grosze: 13; Podroszczyzna Złote: 16; Ule: 3,,12
+1765,Kaszkany,Boiarowie,9,Grzegorz Tarasik,Тарасик,Hryszka Tarasik,Domy Osiadłe: 9; Włóki Osiadłe: 1/2; Konie: 1; Woły: 2; Czynsz z Włók Złote: 30; Podroszczyzna Złote: 16,,12
+1765,Bałamutowicze,арендаторы грунта Dworzecki,1,Potap / Hipacy(?) Makas,Макас,Potap Makas,Sznury: 1; Złota: 2; Grosze: 16,,12
+1765,Bałamutowicze,арендаторы грунта Dworzecki,2,Jan Krecza,Креча,Iwan Krecza,Sznury: 1; Złota: 2; Grosze: 16,,12
+1765,Bałamutowicze,арендаторы грунта Dworzecki,3,Jan Krecza,Креча,Janka Krecza,Sznury: 1; Złota: 2; Grosze: 16,,12
+1765,Bałamutowicze,арендаторы грунта Dworzecki,4,Teodor Krecza,Креча,Chwiedor Krecza,Sznury: 1; Złota: 2; Grosze: 16,,12
+1765,Woierowka,Ziemianie,1,Jakub Chotkiewicz,Хоткевич,Jakub Chotkiewicz Krawiec,Domy Osiadłe: 1; Czynsz Złote: 10,,13
+1765,Woierowka,Ziemianie,2,Daniel Wróblewski,Врублевский,Daniel Wrublewski Kowal z Bratem Michałem,Domy Osiadłe: 2; Czynsz Złote: 8; Czynsz Grosze: 8,,13
+1765,Woierowka,Ziemianie,3,Jan Kratowicz,Кратович(?),Iwan Kratowicz Młynarz Kołowego(?),Domy Osiadłe: 3; Czynsz Złote: 10,,13
+1765,Markowszczyzna,Ziemianie,1,Benedykt Korzeniewski,Коржениевский,Benedykt Korzeniewski,Domy: 1; Grunt Włóki: 1/2; Czynsz: 20; Podroszczyzna: 12,,13
+1765,Markowszczyzna,Ziemianie,2,Stefan Korzeniewski(?),Коржениевский(?),Stefan Korzeniewski(?),Domy: 2; Grunt Włóki: 1/2; Czynsz: 30,,13
+1765,Uskie y Zielenie,Ziemianie,1,Konstanty Korzeniewski,Коржениевский,Konstanty Korzeniewski,Domy: 1; Grunta Włóki: 1/2; Czynsz Złota: 20; Podroszczyzna Złota: 8,,13
+1765,Uskie y Zielenie,Ziemianie,2,Antoni Borysewicz,Борисевич,Antoni Borysewicz,Domy: 2; Grunta Włóki: 1/2; Czynsz Złota: 20; Podroszczyzna Złota: 16,,13
+1765,Uskie y Zielenie,Ziemianie,3,Samuel Oleszkiewicz,Олешкевич,Samuel Oleszkiewicz,Domy: 3; Grunta Włóki: 1/8; Czynsz Złota: 8; Podroszczyzna Złota: 4,,13
+1765,Uskie y Zielenie,Ziemianie,4,Grzegorz Jackiewicz,Яцкевич,Hrehory Jackiewicz,Domy: 4; Grunta Włóki: 1; Czynsz Złota: 40; Podroszczyzna Złota: 16,,13
+1765,Uskie y Zielenie,Ziemianie,5,Eliasz Supronowicz,Супронович,Eliasz Supronowicz,Domy: 5; Grunta Włóki: 1/4 1/8; Czynsz Złota: 12; Podroszczyzna Złota: 16,,13
+1765,Uskie y Zielenie,Ziemianie,6,Jan Szabuniewicz(?),Шабуневич(?),Jan Szabuniewicz(?),Domy: 6; Grunta Włóki: 1/8; Czynsz Złota: 7; Podroszczyzna Złota: 4,,13
+1765,Uskie y Zielenie,Ziemianie,7,Stefan Żarowski(?),Жаровский(?),Stefan Żarowski(?) Młynarz,Domy: 7; Czynsz Złota: 10,,13
+1765,Ładyki(?),Ziemianie,1,Bazyli Kasperowicz,Касперович,Bazyli Kasperowicz,Dymy: 1; Czynsz Złota: 10; Podroszczyzna Złota: 8,,13
+1765,Ładyki(?),Ziemianie,2,Teodor Miastowski(?),Мястовский(?),Teodor Miastowski(?) Strzelec Wolny od Czynszu,Dymy: 2; Podroszczyzna Złota: 10,,13
+1765,Korma,Ziemianie,1,Bazyli Malewicz,Малевич,Bazyli Malewicz,Domy Osiadłe: 1; Grunt Włóki: 1/8; Czynsz z Włók Złote: 5; Podroszczyzna Złote: 5,,13
+1765,Korma,Ziemianie,2,Maciej Zapczyc,Запчиц,Maciey Zapczyc,Domy Osiadłe: 2; Grunt Włóki: 1/8; Czynsz z Włók Złote: 5; Podroszczyzna Złote: 5,,13
+1765,Korma,Ziemianie,3,Mateusz Szynkiewicz(?),Шинкевич(?),Mateusz Szynkiewicz(?),Domy Osiadłe: 3; Grunt Włóki: 1/8; Czynsz z Włók Złote: 5; Podroszczyzna Złote: 4,,13
+1765,Korma,Ziemianie,4,Jan Łukaszewicz,Лукашевич,Jan Łukaszewicz,Domy Osiadłe: 4; Grunt Włóki: 1/2; Morgi: 2; Czynsz z Włók Złote: 20; Czynsz z Morgów: 1 zł; Podroszczyzna Złote: 16,,13
+1765,Korma,Ziemianie,5,Konstanty Wróblewski,Врублевский,Konstanty Wróblewski,Domy Osiadłe: 5; Grunt Włóki: 1/8; Czynsz z Włók Złote: 5; Podroszczyzna Złote: 8,,13
+1765,Korma,Ziemianie,6,Stefan Wróblewski,Врублевский,Steffan Wrublewski,Domy Osiadłe: 6; Grunt Włóki: 1/8; Czynsz z Włók Złote: 5; Podroszczyzna Złote: 5,,13
+1765,Korma,Ziemianie,7,Grzegorz Zuzieko(?),Зузеко(?),Hrehory Zuzieko(?),Domy Osiadłe: 7; Grunt Włóki: 1/2; Czynsz z Włók Złote: 20; Podroszczyzna Złote: 16,,13
+1765,Korma,Ziemianie,8,Szymon Zyzieka(?),Зызека(?),Symon Zyzieka(?),Domy Osiadłe: 8; Grunt Włóki: 1/2; Morgi: 1; Czynsz z Włók Złote: 20; Czynsz z Morgów: 15 gr; Podroszczyzna Złote: 16,,13
+1765,Korma,Ziemianie,9,Atanazy Bohuszewicz,Богушевич,Apanas Bohuszewicz,Domy Osiadłe: 9; Grunt Włóki: 1/2; Czynsz z Włók Złote: 20; Podroszczyzna Złote: 16,,13
+1765,Korma,Ziemianie,10,Piotr Karpiewski(?),Карпевский(?),Piotr Karpiewski(?),Domy Osiadłe: 10; Grunt Włóki: 1/2; Czynsz z Włók Złote: 20; Podroszczyzna Złote: 16,,13
+1765,Korma,Ziemianie,11,Daniel Jaśkiewicz,Яськевич,Daniel Jaskiewicz,Domy Osiadłe: 11; Grunt Włóki: 1/2; Czynsz z Włók Złote: 20; Podroszczyzna Złote: 16,,13
+1765,Korma,Ziemianie,12,Jan Sukowiec(?),Суковец(?),Jan Sukowiec(?),Domy Osiadłe: 12; Grunt Włóki: 3/4; Czynsz z Włók Złote: 30; Podroszczyzna Złote: 16,,13
+1765,Korma,Ziemianie,13,Tadeusz Zapczyc,Запчиц,Thadeusz Zapczyc,Domy Osiadłe: 13; Grunt Włóki: 1/8; Czynsz z Włók Złote: 5,,13
+1765,Horodyszcze,Ziemianie,1,Aleksander Horodecki,Городецкий,Alexander Horodecki,Domy Osiadłe: 1; Grunt Włóki: 1; Morgi: 4; Czynsz z Włók Złote: 50; Czynsz z Morgów Złote: 2; Podroszczyzna Złote: 16,,14
+1765,Horodyszcze,Ziemianie,2,Bazyli Horodecki,Городецкий,Wasil Horodecki,Domy Osiadłe: 2; Grunt Włóki: 1; Morgi: 2; Czynsz z Włók Złote: 50; Czynsz z Morgów Złote: 1; Podroszczyzna Złote: 16,,14
+1765,Podładzie,Ziemianie,1,Jan Bakinowski,Бакиновский(?),Jan Bakinowski,Domy Osiadłe: 1; Grunta Włóki: 1; Czynsz z Gruntu: 50,,14
+1765,Podładzie,Ziemianie,2,Jan Aleksandrowicz,Александрович,Jan Alexandrowicz,Domy Osiadłe: 2; Grunta Włóki: 1/2; Czynsz z Gruntu: 16; Podroszczyzna: 8,,14
+1765,Podładzie,Ziemianie,3,Gabriel Aleksandrowicz,Александрович,Gabryel Alexandrowicz,Domy Osiadłe: 3; Grunta Włóki: 1/2; Czynsz z Gruntu: 16; Podroszczyzna: 8,,14
+1765,Tomaszewicze y Bochony,Ziemianie,1,Michał Bułhak,Булгак,Michał Bułhak,Domy Osiadłe: 1; Czynsz z Gruntu Złote: 2; Czynsz z Gruntu Grosze: 15; Podroszczyzna: 4,,14
+1765,Tomaszewicze y Bochony,Ziemianie,2,Roman Bochan,Бохан,Raman Bochan,Domy Osiadłe: 2; Czynsz z Gruntu Złote: 2; Czynsz z Gruntu Grosze: 15; Podroszczyzna: 4,,14
+1765,Tomaszewicze y Bochony,Ziemianie,3,Jakub Tomaszewicz,Томашевич,Jakub Tomaszewicz,Domy Osiadłe: 3; Morgi: 12; Czynsz z Gruntu Złote: 5; Czynsz z Gruntu Grosze: 5; Czynsz z Morgów Złote: 6; Czynsz z Morgów Grosze: 7; Podroszczyzna: 8; Ule: 10,,14
+1765,Tomaszewicze y Bochony,Ziemianie,4,Paweł Tomaszewicz,Томашевич,Paweł Tomaszewicz,Domy Osiadłe: 4; Morgi: 1; Czynsz z Gruntu Złote: 12; Czynsz z Gruntu Grosze: 27; Czynsz z Morgów Grosze: 15; Podroszczyzna: 16; Ule: 5,,14
+1765,Tomaszewicze y Bochony,Ziemianie,5,Andrzej Borowski,Боровский,Andrzey Borowski,Domy Osiadłe: 5; Morgi: 2; Czynsz z Gruntu Złote: 5; Czynsz z Gruntu Grosze: 5; Czynsz z Morgów Złote: 1; Podroszczyzna: 8,,14
+1765,Tomaszewicze y Bochony,Ziemianie,6,Jan Wróblewski,Врублевский,Jan Wrublewski,Domy Osiadłe: 6; Czynsz z Gruntu Złote: 5; Czynsz z Gruntu Grosze: 5; Podroszczyzna: 8,,14
+1765,Tomaszewicze y Bochony,Ziemianie,7,Jerzy Tomaszewicz,Томашевич,Jerzy Tomaszewicz,Domy Osiadłe: 7; Morgi: 2; Czynsz z Gruntu Złote: 4; Czynsz z Morgów Złote: 1; Podroszczyzna: 6,,14
+1765,Tomaszewicze y Bochony,Ziemianie,8,Mikołaj Tomaszewicz,Томашевич,Mikołay Tomaszewicz,Domy Osiadłe: 8; Morgi: 2; Czynsz z Gruntu Złote: 4; Czynsz z Morgów Złote: 1; Podroszczyzna: 6,,14
+1765,Tomaszewicze y Bochony,Ziemianie,9,Samuel Maciejewski,Мацеевский,Samuel Maciejewski Leśniczy Wolny,Domy Osiadłe: 9; Morgi: 1,,14
+1765,Tomaszewicze y Bochony,Ziemianie,10,Jakub Maciejewski,Мацеевский,Jakub Maciejewski,Domy Osiadłe: 10; Morgi: 1; Czynsz z Gruntu Złote: 5; Czynsz z Morgów Grosze: 15; Podroszczyzna: 8,,14
+1765,Tomaszewicze y Bochony,Ziemianie,11,Bazyli Narkiewicz,Наркевич,Bazyli Narkiewicz,Domy Osiadłe: 11; Morgi: 4; Czynsz z Gruntu Złote: 5; Czynsz z Morgów Złote: 2; Podroszczyzna: 8,,14
+1765,Tomaszewicze y Bochony,Ziemianie,12,Jakub Nacewski(?),Нацевский(?),Jakub Nacewski(?),Domy Osiadłe: 12; Morgi: 2; Czynsz z Gruntu Złote: 3; Czynsz z Gruntu Grosze: 25; Czynsz z Morgów Złote: 1; Czynsz z Morgów Grosze: 5 1/2(?); Podroszczyzna: 4,,14
+1765,Tomaszewicze y Bochony,Ziemianie,13,Andrzej Hryncewicz,Гринцевич,Andrzey Hryncewicz,Domy Osiadłe: 13; Morgi: 2; Czynsz z Gruntu Złote: 3; Czynsz z Gruntu Grosze: 25; Czynsz z Morgów Złote: 1; Czynsz z Morgów Grosze: 5 1/2(?); Podroszczyzna: 4,,14
+1765,Tomaszewicze y Bochony,Ziemianie,14,Daniel Kozakowski(?),Козаковский(?),Daniel Kozakowski(?),Domy Osiadłe: 14; Morgi: 6; Czynsz z Gruntu Złote: 5; Czynsz z Gruntu Grosze: 5; Czynsz z Morgów Złote: 3; Podroszczyzna: 8,,14
+1765,Tomaszewicze y Bochony,Ziemianie,15,Maciej Bochan,Бохан,Matiasz Bochan Leśniczy wolny,Domy Osiadłe: 15,,14
+1765,Tomaszewicze y Bochony,Ziemianie,16,Stefan Paszkowski,Пашковский,Stefan Paszkowski,Domy Osiadłe: 16; Czynsz z Gruntu Złote: 8,,14
+1765,Dubiszcze,Ziemianie,1,Dominik Szpilczewski(?),Шпильчевский(?),Dominik Szpilczewski(?),Domy Osiadłe: 1; Czynsz Złota: 5; Podroszczyzna Złota: 5,,14
+1765,Dubiszcze,Ziemianie,2,Jan Bułhak,Булгак,Jan Bułhak,Domy Osiadłe: 2; Czynsz Złota: 5; Podroszczyzna Złota: 5; Ule: 6,,14
+1765,Dubiszcze,Ziemianie,3,Marek Bułhak,Булгак,Marko Bułhak,Domy Osiadłe: 3; Czynsz Złota: 5; Podroszczyzna Złota: 5,,14
+1765,Chrysty,Ziemianie,1,Roman Żakowicz(?),Жакович,Roman Zakowicz,Domy Osiadłe: 1; Czynsz Złota: 5; Podroszczyzna Złota: 5; Ule: 3,,14
+1765,Chrysty,Ziemianie,2,Eliasz Żakowicz(?),Жакович,Eliasz Zakowicz,Domy Osiadłe: 2; Czynsz Złota: 2; Podroszczyzna Złota: 5; Ule: 9,,14
+1765,Chrysty,Ziemianie,3,Andrzej Żakowicz(?),Жакович,Andrzey Zakowicz,Domy Osiadłe: 3; Czynsz Złota: 5; Podroszczyzna Złota: 8; Ule: 1,,14
+1765,Chrysty,Ziemianie,4,Grzegorz Nowakowski(?),Новаковский(?),Hrehory Nowakoski(?),Domy Osiadłe: 4; Czynsz Złota: 5; Podroszczyzna Złota: 3,,14
+1765,Stempkowszczyzna,Ziemianie,1,Bazyli Borowik,Боровик,Bazyli Borowik,Domy Osiadłe: 1; Włoki Polne: 1; Morgi Polne: 7; Czynsz z Gruntu Złote: 40; Czynsz z Morgów Złote: 8; Czynsz z Morgów Grosze: 26,,15
+1765,Stempkowszczyzna,Ziemianie,2,Tomasz Żywica,Живица,Tomasz Żywica,Domy Osiadłe: 1; Włoki Polne: 1; Morgi Polne: 8; Czynsz z Gruntu Złote: 40; Czynsz z Morgów Złote: 10; Czynsz z Morgów Grosze: 4,,15
+1765,Stempkowszczyzna,Ziemianie,3,Aleksander Koberda,Коберда,Aleksander Koberda,Domy Osiadłe: 1; Włoki Polne: 1/4; Czynsz z Gruntu Złote: 12,,15
+1765,Stempkowszczyzna,Ziemianie,4,Ignacy Koberda,Коберда,Ignacy Koberda,Domy Osiadłe: 1; Włoki Polne: 1/2; Czynsz z Gruntu Złote: 20,,15
+1765,Stempkowszczyzna,Ziemianie,5,Jan Nowicki,Новицкий,Jan Nowicki,Domy Osiadłe: 1; Włoki Polne: 1/4; Morgi Polne: 4; Czynsz z Gruntu Złote: 8; Czynsz z Morgów Złote: 5; Czynsz z Morgów Grosze: 2; Podroszczyzny Złote: 10,,15
+1765,Waniukowszczyzna (klucz Wiazyński),Morgi na płacie,,Jan Szpiłoczewski(?),Шпилочевский(?),Jan Szpiłoczewski,Morgi: 4; Złote: 5; Grosze: 2,,15
+1765,Waniukowszczyzna (klucz Wiazyński),Morgi na płacie,,Marcin Szpiłoczewski(?),Шпилочевский(?),Marcin Szpiłoczewski,Morgi: 4; Złote: 5; Grosze: 2,,15
+1765,Waniukowszczyzna (klucz Wiazyński),Morgi na płacie,,Mateusz Wasilewski,Василевский,Mateusz Wasilewski,Morgi: 4; Złote: 5; Grosze: 2,,15
+1765,Waniukowszczyzna (klucz Wiazyński),Morgi na płacie,,Bazyli Pietruszkiewicz,Петрушкевич,Bazyli Pietruszkiewicz,Morgi: 3; Złote: 3; Grosze: 24,,15
+1765,Zmaki(?) (klucz Wiazyński),Morgi na płacie,,Franciszek Prokopowicz,Прокопович,Franciszek Prokopowicz,Morgi: 10; Złote: 12; Grosze: 20,,15
+1765,Zmaki(?) (klucz Wiazyński),Morgi na płacie,,Nicefor Jakubowski,Якубовский,Niczypor Jakubowski,Morgi: 2; Złote: 2; Grosze: 16,,15
+1765,Rabuniewicze,Ziemianie,1,Samuel Rabuniewicz,Рабуневич,Samuel Rabuniewicz,Domy Osiadłe: 1; Morgi: 8; Czynsz Złote: 15; Czynsz z Morgów Złote: 4; Podroszczyzny Złote: 24,,15
+1765,Rabuniewicze,Ziemianie,2,Teodorowa Rabuniewiczowa (wdowa po Teodorze),Рабуневич,Teodorowa Rabuniewiczowa Wdowa,Domy Osiadłe: 1; Morgi: 2; Czynsz Złote: 7; Czynsz Grosze: 24; Czynsz z Morgów Złote: 1; Podroszczyzny Złote: 10,,15
+1765,Rabuniewicze,Ziemianie,3,Daniel Rabuniewicz,Рабуневич,Daniel Rabuniewicz,Domy Osiadłe: 1; Czynsz Złote: 7; Czynsz Grosze: 24; Podroszczyzny Złote: 10,,15
+1765,Rabuniewicze,Ziemianie,4,Bazyli Lipnicki,Липницкий,Bazyli Lipnicki,Domy Osiadłe: 1; Morgi: 10; Czynsz Złote: 10; Czynsz z Morgów Złote: 5; Podroszczyzny Złote: 16,,15
+1765,Rabuniewicze,Ziemianie,5,Jan Rabuniewicz,Рабуневич,Jan Rabuniewicz,Domy Osiadłe: 1; Morgi: 2; Czynsz Złote: 5; Czynsz z Morgów Złote: 1; Podroszczyzny Złote: 6,,15
+1765,Rabuniewicze,Ziemianie,6,Jan Żakowicz,Жакович,Jan Żakowicz,Domy Osiadłe: 1; Czynsz Złote: 5; Podroszczyzny Złote: 6,,15
+1765,Rabuniewicze,Ziemianie,7,Jan Bułhak,Булгак,Jan Bułhak,Domy Osiadłe: 1; Czynsz Złote: 5; Podroszczyzny Złote: 6,,15
+1765,Rabuniewicze,Ziemianie,8,Grzegorz Sipowicz,Сипович,Hryhory Sipowicz Chorąży Wolny,Domy Osiadłe: 1,,15
+1765,Rabuniewicze,Ziemianie,9,Andrzej Kaniewski,Каневский,Andrzey Kaniewski,Domy Osiadłe: 1; Czynsz Złote: 10; Podroszczyzny Złote: 5,,15
+1785,Żaki,ziemianie,1,Eliasz Żak,Жак,Eliasz Żak,Лиц: 1; Włóki osiadłe: 7/8; Czynsz zł: 38; Czynsz gr: 27 1/2; Komput zł: 38; Komput gr: 27 1/2; Morgi przyjemne: 3 7/12(?),Chrysty дв. 1: Roman Żakowicz(?); Chrysty дв. 2: Eliasz Żakowicz(?); Chrysty дв. 3: Andrzej Żakowicz(?); Rabuniewicze дв. 6: Jan Żakowicz,52 (лев.)
+1785,Żaki,ziemianie,2,Andrzej Żak,Жак,Andrzey Żak,Лиц: 1; Włóki osiadłe: 3/4; Czynsz zł: 32; Czynsz gr: 15; Komput zł: 32; Komput gr: 15; Morgi przyjemne: 2 1/2,Chrysty дв. 1: Roman Żakowicz(?); Chrysty дв. 2: Eliasz Żakowicz(?); Chrysty дв. 3: Andrzej Żakowicz(?); Rabuniewicze дв. 6: Jan Żakowicz,52 (лев.)
+1785,Żaki,ziemianie,3,Jan Żak,Жак,Jan Żak,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 26; Czynsz gr: 10; Komput zł: 26; Komput gr: 10; Morgi przyjemne: 6 1/3,Chrysty дв. 1: Roman Żakowicz(?); Chrysty дв. 2: Eliasz Żakowicz(?); Chrysty дв. 3: Andrzej Żakowicz(?); Rabuniewicze дв. 6: Jan Żakowicz,52 (лев.)
+1785,Żaki,ziemianie,4,Zachariasz Bułhak,Булгак,Zachar Budhak [Bułhak],Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 14; Czynsz gr: 15; Komput zł: 14; Komput gr: 15; Morgi przyjemne: 4 1/2,Jaczonka дв. 3: Leon Bułhak; Tomaszewicze y Bochony дв. 1: Michał Bułhak; Dubiszcze дв. 2: Jan Bułhak; Dubiszcze дв. 3: Marek Bułhak; Rabuniewicze дв. 7: Jan Bułhak,52 (лев.)
+1785,Żaki,ziemianie,5,Roman Żak,Жак,Roman Żak,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 22; Czynsz gr: 20; Komput zł: 22; Komput gr: 20; Morgi przyjemne: 2,Chrysty дв. 1: Roman Żakowicz(?); Chrysty дв. 2: Eliasz Żakowicz(?); Chrysty дв. 3: Andrzej Żakowicz(?); Rabuniewicze дв. 6: Jan Żakowicz,52 (лев.)
+1785,Żaki,ziemianie,6,Stefan Szaryan(?),Шарьян(?),Stefan Szaryan(?),Лиц: 1; Włóki osiadłe: 1/6; Czynsz zł: 7; Komput zł: 7; Morgi przyjemne: 3,,52 (лев.)
+1785,Żaki,ziemianie,7,Stanisław Nowohowski(?),Новоховский(?),Stanisław Nowohowski(?),Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 15; Czynsz gr: 15; Komput zł: 15; Komput gr: 15; Morgi przyjemne: 5 1/2,,52 (лев.)
+1785,Żaki,ziemianie,8,Jan Aleksandrowicz,Александрович,Jan Alexandrowicz,Лиц: 1; Włóki osiadłe: 1/8; Czynsz zł: 6; Komput zł: 6; Morgi przyjemne: 1,,52 (лев.)
+1785,Żaki,ziemianie,9,Marcin Wienbołowicz(?),Венболович(?),Marcin Wienbołowicz(?),Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 13; Komput zł: 13; Morgi przyjemne: 3,,52 (лев.)
+1785,Żaki,ziemianie,,Tomasz Żywica,Живица,Po Kazimierzu Mieżeniu(?) Tomasz Żywica do Osadzenia Gospodarza,Лиц: 2; Czynsz zł: 6; Komput zł: 6; Morgi osiadłe: 6,,52 (лев.)
+1785,Żaki,ziemianie,10,Jan Roszczyc(?),Рощиц(?),Jan Roszczyc(?),Лиц: 1; Czynsz zł: 7; Komput zł: 7; Morgi osiadłe: 7,,52 (лев.)
+1785,Żaki,ziemianie,11,Łukian Czernik(?),Черник(?),Łukian Czernik(?),Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 12; Czynsz gr: 7; Komput zł: 12; Komput gr: 7; Morgi przyjemne: 2; Pręty przyjemne: 7,,52 (лев.)
+1785,Żaki,ziemianie,12,Dominik Filipowicz,Филипович,Dominik Filipowicz,Лиц: 1; Czynsz zł: 4; Komput zł: 4; Morgi osiadłe: 4,,52 (лев.)
+1785,Stepkowszczyzna,ziemianie,1,Tomasz Żywica,Живица,Tomasz Żywica,Лиц: 1; Włóki osiadłe: 1; Czynsz zł: 60; Komput zł: 70; Morgi przyjemne: 20; Podroszczyzna zł: 10,Kempkowszczyzna(?) / Rempkowszczyzna(?) дв. 2: Tomasz Żywica,52 (лев.)
+1785,Stepkowszczyzna,ziemianie,2,Szymon Wysocki,Высоцкий,Symon Wysocki,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 27; Czynsz gr: 15; Komput zł: 32; Komput gr: 15; Morgi przyjemne: 7 1/2; Podroszczyzna zł: 5,,52 (лев.)
+1785,Stepkowszczyzna,ziemianie,3,Teodor Miakota,Мякота,Teodor Miakota,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 27; Czynsz gr: 15; Komput zł: 32; Komput gr: 15; Morgi przyjemne: 7 1/2; Podroszczyzna zł: 5,,52 (лев.)
+1785,Stepkowszczyzna,ziemianie,4,Aleksander Kobieda,Кобеда,Alexander Kobieda,Лиц: 1; Włóki osiadłe: 3/4; Czynsz zł: 30; Komput zł: 30,,52 (лев.)
+1785,Stepkowszczyzna,ziemianie,5,Michał Popkowski(?),Попковский(?),Michał Popkowski(?),Лиц: 1; Włóki osiadłe: 3/4; Czynsz zł: 30; Komput zł: 30,,52 (лев.)
+1785,Stepkowszczyzna,ziemianie,6,Jan Ancilewski(?),Анцилевский(?),Jan Ancilewski(?),Лиц: 1; Włóki osiadłe: 3/4; Czynsz zł: 36; Czynsz gr: 10; Komput zł: 36; Komput gr: 10; Morgi przyjemne: 6 1/3,,52 (лев.)
+1785,Tomaszewicze,ziemianie,1,Bazyli Narkiewicz,Наркевич,Bazyli Narkiewicz Leśniczy — Liber,Лиц: 1; Włóki osiadłe: 1/4,Tomaszewicze y Bochony дв. 11: Bazyli Narkiewicz,52 (лев.)
+1785,Tomaszewicze,ziemianie,2,Antoni Niecielewski(?),Нецелевский(?),Antos Niecielewski(?),Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 25; Czynsz gr: 10; Komput zł: 25; Komput gr: 10; Morgi przyjemne: 5; Pręty przyjemne: 10,,52 (лев.)
+1785,Tomaszewicze,ziemianie,3,Ignacy Niecielewski(?),Нецелевский(?),Ignacy Niecielewski(?),Лиц: 1; Włóki osiadłe: 1; Czynsz zł: 48; Czynsz gr: 5 1/2; Komput zł: 48; Komput gr: 5 1/2; Morgi przyjemne: 8; Pręty przyjemne: 5 1/2,,52 (лев.)
+1785,Tomaszewicze,ziemianie,4,Mikołaj Tomaszewicz,Томашевич,Mikołay Tomaszewicz,Лиц: 1; Włóki osiadłe: 3/8; Czynsz zł: 21; Czynsz gr: 22; Komput zł: 21; Komput gr: 22; Morgi przyjemne: 6; Pręty przyjemne: 20,Tomaszewicze y Bochony дв. 3: Jakub Tomaszewicz; Tomaszewicze y Bochony дв. 4: Paweł Tomaszewicz; Tomaszewicze y Bochony дв. 7: Jerzy Tomaszewicz; Tomaszewicze y Bochony дв. 8: Mikołaj Tomaszewicz,52 (лев.)
+1785,Tomaszewicze,ziemianie,5,Jakub Tomaszewicz,Томашевич,Jakub Tomaszewicz,Лиц: 1; Włóki osiadłe: 5/8; Czynsz zł: 42; Czynsz gr: 15; Komput zł: 42; Komput gr: 15; Morgi przyjemne: 17; Pręty przyjemne: 15,Tomaszewicze y Bochony дв. 3: Jakub Tomaszewicz; Tomaszewicze y Bochony дв. 4: Paweł Tomaszewicz; Tomaszewicze y Bochony дв. 7: Jerzy Tomaszewicz; Tomaszewicze y Bochony дв. 8: Mikołaj Tomaszewicz,52 (лев.)
+1785,Tomaszewicze,ziemianie,6,Stefan Iwankiewicz,Иванкевич,Stefan Iwankiewicz,Лиц: 1; Włóki osiadłe: 3/8; Czynsz zł: 23; Czynsz gr: 20; Komput zł: 23; Komput gr: 20; Morgi przyjemne: 8; Pręty przyjemne: 20,,52 (лев.)
+1785,Tomaszewicze,ziemianie,7,Paweł Tomaszewicz,Томашевич,Paweł Tomaszewicz,Лиц: 1; Włóki osiadłe: 1; Czynsz zł: 60; Komput zł: 70; Morgi przyjemne: 20; Podroszczyzna zł: 10,Tomaszewicze y Bochony дв. 3: Jakub Tomaszewicz; Tomaszewicze y Bochony дв. 4: Paweł Tomaszewicz; Tomaszewicze y Bochony дв. 7: Jerzy Tomaszewicz; Tomaszewicze y Bochony дв. 8: Mikołaj Tomaszewicz,52 (лев.)
+1785,Tomaszewicze,ziemianie,8,Jan Wróblewski,Врублевский,Jan Wróblewski,Лиц: 1; Włóki osiadłe: 5/8; Czynsz zł: 30; Komput zł: 30; Morgi przyjemne: 5,Jaczonka дв. 4: Taras Wróblewski; Woierowka дв. 2: Daniel Wróblewski; Korma дв. 5: Konstanty Wróblewski; Korma дв. 6: Stefan Wróblewski; Tomaszewicze y Bochony дв. 6: Jan Wróblewski,52
+1785,Tomaszewicze,ziemianie,9,Stefan Nacewski,Нацевский,Stefan Nacewski,Лиц: 1; Włóki osiadłe: 5/6(?); Czynsz zł: 37; Czynsz gr: 24 1/2; Komput zł: 37; Komput gr: 24 1/2; Morgi przyjemne: 4; Pręty przyjemne: 14 1/2,Tomaszewicze y Bochony дв. 12: Jakub Nacewski(?),52
+1785,Tomaszewicze,ziemianie,10,Piotr Żeszkiewicz(?),Жешкевич(?),Piotr Żeszkiewicz(?),Лиц: 1; Włóki osiadłe: 3/8; Czynsz zł: 18; Czynsz gr: 21; Komput zł: 18; Komput gr: 21; Morgi przyjemne: 3; Pręty przyjemne: 21,,52
+1785,Tomaszewicze,ziemianie,11,Bazyli Cedrowski,Цедровский,Bazyl Cedrowski,Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 11; Czynsz gr: 20; Komput zł: 11; Komput gr: 20; Morgi przyjemne: 1; Pręty przyjemne: 20,,52
+1785,Tomaszewicze,ziemianie,12,Damian Lipay,Липай,Duemian(?) Lipay,Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 13; Czynsz gr: 11; Komput zł: 13; Komput gr: 11; Morgi przyjemne: 3; Pręty przyjemne: 11,,52
+1785,Tomaszewicze,ziemianie,13,Tomasz Lipay,Липай,Tomasz Lipay,Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 10; Komput zł: 10,,52
+1785,Tomaszewicze,ziemianie,14,Hieronim Minka,Минка,Hieronim Minka,Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 13; Komput zł: 13; Morgi przyjemne: 3,,52
+1785,Tomaszewicze,ziemianie,15,Hieronim Badous(?),Бадоус(?),Hieronim Badous(?),Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 11; Czynsz gr: 15; Komput zł: 11; Komput gr: 15; Morgi przyjemne: 1; Pręty przyjemne: 15,,52
+1785,Tomaszewicze,ziemianie,16,Mikołaj Bochen(?),Бохен(?),Mikołay Bochen(?),Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 22; Komput zł: 22; Morgi przyjemne: 2,,52
+1785,Tomaszewicze,ziemianie,17,Michał Bułhak,Булгак,Michał Budhak [Bułhak],Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 13; Czynsz gr: 7 1/2; Komput zł: 13; Komput gr: 7 1/2; Morgi przyjemne: 3; Pręty przyjemne: 7 1/2,Jaczonka дв. 3: Leon Bułhak; Tomaszewicze y Bochony дв. 1: Michał Bułhak; Dubiszcze дв. 2: Jan Bułhak; Dubiszcze дв. 3: Marek Bułhak; Rabuniewicze дв. 7: Jan Bułhak,52
+1785,Podładzie,ziemianie,1,Jakub Bakinowski(?),Бакиновский(?),Jakub Bakinowski(?),Лиц: 1; Włóki osiadłe: 1 1/4; Czynsz zł: 50; Komput zł: 50,Podładzie дв. 1: Jan Bakinowski,52
+1785,Podładzie,ziemianie,2,Jan Aleksandrowicz,Александрович,Jan Alexandrowicz,Лиц: 1; Włóki osiadłe: 1 1/8; Czynsz zł: 47; Czynsz gr: 7 1/2; Komput zł: 47; Komput gr: 7 1/2; Morgi przyjemne: 2; Pręty przyjemne: 7 1/2,,52
+1785,Podładzie,ziemianie,3,Jan Karpiewski(?),Карпевский(?),Jan Karpiewski(?),Лиц: 1; Włóki osiadłe: 3/8; Czynsz zł: 15; Czynsz gr: 22 1/2; Komput zł: 15; Komput gr: 22 1/2; Pręty przyjemne: 22 1/2,Korma дв. 10: Piotr Karpiewski(?),52
+1785,Podładzie,ziemianie,4,Stefan Borowik(?),Боровик(?),Stefan Borowik(?),Лиц: 1; Czynsz zł: 4; Czynsz gr: 5; Komput zł: 4; Komput gr: 5; Morgi osiadłe: 4; Pręty osiadłe: 5,Tomaszewicze y Bochony дв. 5: Andrzej Borowski; Kempkowszczyzna(?) / Rempkowszczyzna(?) дв. 1: Bazyli Borowik,52
+1785,Włość Postronna Wiazyńska,włość postronna,,Franciszek Prokopowicz,Прокопович,Franciszek Prokopowicz,Лиц: 1; Czynsz zł: 10; Komput zł: 10; Morgi przyjemne: 10,Zmaki(?) (klucz Wiazyński) дв. —: Franciszek Prokopowicz,52
+1785,Włość Postronna Wiazyńska,włość postronna,,Bazyli Jaszkiewicz,Яшкевич,Bazyli Jaszkiewicz,Лиц: 1; Czynsz zł: 5; Komput zł: 5; Morgi przyjemne: 5,,52
+1785,Włość Postronna Wiazyńska,włość postronna,,Paweł Jaszkiewicz,Яшкевич,Paweł Jaszkiewicz,Лиц: 1; Czynsz zł: 4; Komput zł: 4; Morgi przyjemne: 4,,52
+1785,Włość Postronna Wiazyńska,włość postronna,,Paweł Lipnicki,Липницкий,Paweł Lipnicki,Лиц: 1; Czynsz zł: 3; Komput zł: 3; Morgi przyjemne: 3,Rabuniewicze дв. 4: Bazyli Lipnicki,52
+1785,Włość Postronna Wiazyńska,włość postronna,,Jan Szpilczewski(?),Шпильчевский(?),Jan Szpilczewski(?),Лиц: 1; Czynsz zł: 4; Komput zł: 4; Morgi przyjemne: 4,Dubiszcze дв. 1: Dominik Szpilczewski(?); Waniukowszczyzna (klucz Wiazyński) дв. —: Jan Szpiłoczewski(?); Waniukowszczyzna (klucz Wiazyński) дв. —: Marcin Szpiłoczewski(?),52
+1785,Włość Postronna Wiazyńska,włość postronna,,Marcin Szpilczewski(?),Шпильчевский(?),Marcin Szpilczewski(?),Лиц: 1; Czynsz zł: 4; Komput zł: 4; Morgi przyjemne: 4,Dubiszcze дв. 1: Dominik Szpilczewski(?); Waniukowszczyzna (klucz Wiazyński) дв. —: Jan Szpiłoczewski(?); Waniukowszczyzna (klucz Wiazyński) дв. —: Marcin Szpiłoczewski(?),52
+1785,Włość Postronna Wiazyńska,włość postronna,,Mateusz Wasilewski,Василевский,Mateusz Wasilewski,Лиц: 1; Czynsz zł: 4; Komput zł: 4; Morgi przyjemne: 4,Waniukowszczyzna (klucz Wiazyński) дв. —: Mateusz Wasilewski,52
+1785,Włość Postronna Wiazyńska,włość postronna,,Bazyli Piotrowicz,Петрович,Bazyl Piotrowicz,Лиц: 1; Czynsz zł: 3; Komput zł: 3; Morgi przyjemne: 3,,52
+1785,Dubiszcze,ziemianie,1,Jan Bułhak,Булгак,Jan Budhak,Лиц: 1; Włóki osiadłe: 3/4; Czynsz zł: 36; Czynsz gr: 10; Komput zł: 46; Komput gr: 10; Morgi przyjemne: 6; Pręty przyjemne: 10; Podroszczyzna zł: 10,Jaczonka дв. 3: Leon Bułhak; Tomaszewicze y Bochony дв. 1: Michał Bułhak; Dubiszcze дв. 2: Jan Bułhak; Dubiszcze дв. 3: Marek Bułhak; Rabuniewicze дв. 7: Jan Bułhak,53 (лев.)
+1785,Dubiszcze,ziemianie,2,Antoni Nowiewski(?),Новиевский(?),Antoni Nowiewski(?),Лиц: 1; Włóki osiadłe: 3/4; Czynsz zł: 30; Komput zł: 30,,53 (лев.)
+1785,Dubiszcze,ziemianie,3,Jan Kapusta,Капуста,Jan Kapusta,Лиц: 1; Włóki osiadłe: 3/4; Czynsz zł: 30; Komput zł: 30,,53 (лев.)
+1785,Dubiszcze,ziemianie,4,Gabriel Bułhak,Булгак,Gabryel Budhak,Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 11; Komput zł: 11; Morgi przyjemne: 1,Jaczonka дв. 3: Leon Bułhak; Tomaszewicze y Bochony дв. 1: Michał Bułhak; Dubiszcze дв. 2: Jan Bułhak; Dubiszcze дв. 3: Marek Bułhak; Rabuniewicze дв. 7: Jan Bułhak,53 (лев.)
+1785,Korma,ziemianie,1,Jan Malewicz,Малевич,Jan Malewicz,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 23; Komput zł: 23; Morgi przyjemne: 3,Korma дв. 1: Bazyli Malewicz,53 (лев.)
+1785,Korma,ziemianie,2,Maciej(?) Bahrycewicz(?),Багрыцевич(?),Madaś(?) Bahrycewicz(?),Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 27; Czynsz gr: 15; Komput zł: 27; Komput gr: 15; Morgi przyjemne: 7; Pręty przyjemne: 15,Bałamutowicze дв. 16: Andrzej Bahrycewicz; Jaczonka дв. 3: Grzegorz Bahrycewicz; Jaczonka дв. 7: Zachariasz Bahrycewicz; Jaczonka дв. 13: Marcin Bahrycewicz,53 (лев.)
+1785,Korma,ziemianie,3,Konon Horodecki,Городецкий,Konon Horodecki,Лиц: 1; Czynsz zł: 37; Czynsz gr: 20; Komput zł: 37; Komput gr: 20; Morgi osiadłe: 20,Horodyszcze дв. 1: Aleksander Horodecki; Horodyszcze дв. 2: Bazyli Horodecki,53 (лев.)
+1785,Korma,ziemianie,4,Jan Żadecki(?),Жадецкий(?),Jan Żadecki(?),Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 20; Komput zł: 20,,53 (лев.)
+1785,Korma,ziemianie,5,Paweł Łukaszewicz,Лукашевич,Paweł Łukaszewicz,Лиц: 1; Włóki osiadłe: 3/8; Czynsz zł: 17; Czynsz gr: 15; Komput zł: 17; Komput gr: 15; Morgi przyjemne: 2; Pręty przyjemne: 15,Korma дв. 4: Jan Łukaszewicz,53 (лев.)
+1785,Korma,ziemianie,6,Stefan Łukaszewicz,Лукашевич,Stefan Łukaszewicz,Лиц: 1; Włóki osiadłe: 3/8; Czynsz zł: 17; Czynsz gr: 15; Komput zł: 17; Komput gr: 15; Morgi przyjemne: 2; Pręty przyjemne: 15,Korma дв. 4: Jan Łukaszewicz,53 (лев.)
+1785,Korma,ziemianie,7,Hryhorowa(?) Horowska(?),Горовская(?),Hryhorowa(?) Horowska(?),Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 11; Komput zł: 11; Morgi przyjemne: 1,,53 (лев.)
+1785,Korma,arendarz,,Arendarz Jaczaski,,po Teodorze Borhonie(?) Arendarz Jaczaski,Лиц: 2; Włóki osiadłe: 1/4; Czynsz zł: 16; Czynsz gr: 15; Komput zł: 16; Komput gr: 15; Morgi przyjemne: 6; Pręty przyjemne: 15,,53 (лев.)
+1785,Korma,ziemianie,8,Michał Zieziaka,Зезяка,Michał Zieziaka,Лиц: 1; Włóki osiadłe: 3/8; Czynsz zł: 16; Czynsz gr: 15; Komput zł: 16; Komput gr: 15; Morgi przyjemne: 1; Pręty przyjemne: 15,,53 (лев.)
+1785,Korma,ziemianie,9,Adam Kierzik(?),Керзик(?),Adam Kierzik(?),Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 12; Komput zł: 12; Morgi przyjemne: 2,,53 (лев.)
+1785,Korma,ziemianie,10,Piotr Karpiewski(?),Карпевский(?),Piotr Karpiewski(?),Лиц: 1; Włóki osiadłe: 1; Czynsz zł: 40; Komput zł: 50; Podroszczyzna zł: 10,Korma дв. 10: Piotr Karpiewski(?),53 (лев.)
+1785,Korma,ziemianie,11,Szymon Zieziaka,Зезяка,Symon Zieziaka,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 26; Czynsz gr: 10; Komput zł: 36; Komput gr: 10; Morgi przyjemne: 6; Pręty przyjemne: 10; Podroszczyzna zł: 10,,53 (лев.)
+1785,Korma,ziemianie,12,Florian Zieziaka,Зезяка,Floryan Zieziaka,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 26; Czynsz gr: 10; Komput zł: 36; Komput gr: 10; Morgi przyjemne: 6; Pręty przyjemne: 10; Podroszczyzna zł: 10,,53 (лев.)
+1785,Korma,ziemianie,13,Szymon Bohuż(?),Богуж(?),Symon Bohuż(?),Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 26; Czynsz gr: 10; Komput zł: 36; Komput gr: 10; Morgi przyjemne: 6; Pręty przyjemne: 10; Podroszczyzna zł: 10,,53 (лев.)
+1785,Korma,ziemianie,14,Aleksander Bohrycewicz(?),Богрыцевич(?),Alexander Bohrycewicz(?),Лиц: 1; Włóki osiadłe: 1 1/4; Czynsz zł: 51; Komput zł: 51; Morgi przyjemne: 1,,53 (лев.)
+1785,Korma,ziemianie,15,Szymon Jaszkiewicz,Яшкевич,Symon Jaszkiewicz,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 21; Czynsz gr: 15; Komput zł: 21; Komput gr: 15; Morgi przyjemne: 1; Pręty przyjemne: 15,,53 (лев.)
+1785,Korma,ziemianie,16,Daniel Jaszkiewicz,Яшкевич,Daniel Jaszkiewicz,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 21; Czynsz gr: 15; Komput zł: 21; Komput gr: 15; Morgi przyjemne: 1; Pręty przyjemne: 15,,53 (лев.)
+1785,Korma,ziemianie,17,Teodor Żubowicz(?),Жубович(?),Teodor Żubowicz(?),Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 20; Komput zł: 20,,53 (лев.)
+1785,Korma,ziemianie,18,Kazimierz Dardyński(?),Дардынский(?),Kaźmiey Dandyński [Dardyński](?),Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 13; Czynsz gr: 13; Komput zł: 13; Komput gr: 13; Morgi przyjemne: 3,,53 (лев.)
+1785,Korma,ziemianie,19,Dawid Szkundzik,Шкундзик,Dawid Szkundzik,Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 15; Czynsz gr: 13; Komput zł: 15; Komput gr: 13; Morgi przyjemne: 5; Pręty przyjemne: 15,,53 (лев.)
+1785,Korma,ziemianie,20,Teodor Borhoń(?),Боргонь(?),Teodor Borhon(?),Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 10; Komput zł: 10,,53 (лев.)
+1785,Horodyszcze,ziemianie,1,Jan Łyczkowski(?),Лычковский(?),Jan Łyczkowski(?),Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 20; Komput zł: 20,,53 (лев.)
+1785,Horodyszcze,ziemianie,2,Dominik Horodecki,Городецкий,Dominik Horodecki Leśniczy,Лиц: 1; Włóki osiadłe: 1; Czynsz zł: 20; Komput zł: 20,Horodyszcze дв. 1: Aleksander Horodecki; Horodyszcze дв. 2: Bazyli Horodecki,53 (лев.)
+1785,Horodyszcze,ziemianie,3,Hieronim Horodecki,Городецкий,Hieronim Horodecki,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 21; Czynsz gr: 15; Komput zł: 29; Komput gr: 15; Morgi przyjemne: 1 1/2; Podroszczyzna zł: 8,Horodyszcze дв. 1: Aleksander Horodecki; Horodyszcze дв. 2: Bazyli Horodecki,53 (лев.)
+1785,Horodyszcze,ziemianie,4,Tadeusz Łabęcz(?),Лабенч(?),Tadeusz Łabecz(?),Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 24; Czynsz gr: 15; Komput zł: 32; Komput gr: 15; Morgi przyjemne: 4 1/2; Podroszczyzna zł: 8,,53 (лев.)
+1785,Horodyszcze,ziemianie,5,Bazyli Kościukiewicz,Костюкевич,Bazyl Kościukiewicz,Лиц: 1; Włóki osiadłe: 3/4; Czynsz zł: 35; Czynsz gr: 15; Komput zł: 51; Komput gr: 15; Morgi przyjemne: 5 1/2; Podroszczyzna zł: 16,Jaczonka дв. 13: Naciey(?) Kościeło,53 (лев.)
+1785,Kaszkany Boiarowie,boiarowie,1,Jakub Kaszkan,Кашкан,Jakow Kaszkan,Лиц: 1; Czynsz zł: 14; Czynsz gr: 6 1/3; Komput zł: 30; Komput gr: 6 1/3; Morgi osiadłe: 9 2/3; Morgi przyjemne: 10; Podroszczyzna zł: 16,Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,53
+1785,Kaszkany Boiarowie,boiarowie,2,Grzegorz Bołasewicz(?),Боласевич(?),Hryszko Bołasewicz(?),Лиц: 1; Czynsz zł: 22; Czynsz gr: 9; Komput zł: 33; Komput gr: 2; Morgi osiadłe: 10; Pręty osiadłe: 35; Morgi przyjemne: 8; Pręty przyjemne: 164; Podroszczyzna zł: 10; Podroszczyzna gr: 23,,53
+1785,Kaszkany Boiarowie,boiarowie,3,Jan Kaszkan,Кашкан,Janko Kaszkan,Лиц: 1; Czynsz zł: 16; Czynsz gr: 18 1/3 (написано как «1o 1/3»); Komput zł: 26; Komput gr: 17; Morgi osiadłe: 9 1/3; Morgi przyjemne: 4 1/2(?) / 4 1/3(?); Podroszczyzna zł: 9; Podroszczyzna gr: 28 2/3,Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,53
+1785,Kaszkany Boiarowie,boiarowie,4,Damian Kaszkan,Кашкан,Dziemian Kaszkan,Лиц: 1; Czynsz zł: 17; Czynsz gr: 20; Komput zł: 27; Komput gr: 8 (написано «o»); Morgi osiadłe: 9; Morgi przyjemne: 5 2/3; Podroszczyzna zł: 9; Podroszczyzna gr: 18 (написано «1o»),Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,53
+1785,Kaszkany Boiarowie,boiarowie,5,Jan Kaszkan,Кашкан,Iwan Kaszkan,Лиц: 1; Czynsz zł: 26; Komput zł: 35; Komput gr: 18 (написано «1o»); Morgi osiadłe: 9; Morgi przyjemne: 14; Podroszczyzna zł: 9; Podroszczyzna gr: 18 (написано «1o»),Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,53
+1785,Kaszkany Boiarowie,boiarowie,6,Stes(?) Kaszkan,Кашкан,Stes(?) Kaszkan,Лиц: 1; Czynsz zł: 20; Komput zł: 29; Komput gr: 18 (написано «1o»); Morgi osiadłe: 9; Morgi przyjemne: 8 (написано «o»); Podroszczyzna zł: 9; Podroszczyzna gr: 18 (написано «1o»),Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,53
+1785,Kaszkany Boiarowie,boiarowie,7,Jan Filipczyk,Филипчик,Janka Filipczyk,Лиц: 1; Czynsz zł: 24; Czynsz gr: 27 1/2; Komput zł: 34; Komput gr: 15 1/2; Morgi osiadłe: 9; Morgi przyjemne: 12; Pręty przyjemne: 274; Podroszczyzna zł: 9; Podroszczyzna gr: 18 (написано «1o»),,53
+1785,Kaszkany Boiarowie,boiarowie,"8, 9",Tymoteusz Filipczyk; Ignacy Filipczyk,Филипчик,{Cimoch Filipczyk / Ihnat Filipczyk} (общей скобкой),Лиц: 2; Czynsz zł: 25; Czynsz gr: 27 1/4(?); Komput zł: 38; Komput gr: 2 3/4; Morgi osiadłe: 20; Pręty osiadłe: 80 (написано «oo»/«0o»); Podroszczyzna zł: 12; Podroszczyzna gr: 5 1/2,,53
+1785,Pinnoie(?),ziemianie,1,Sawa(?) Kaszkan,Кашкан,Sauka Kaszkan,Лиц: 1; Czynsz zł: 28 (написано «2o»); Czynsz gr: 27 1/2; Komput zł: 36; Komput gr: 27 1/2; Morgi osiadłe: 15; Pręty przyjemne: 274; Podroszczyzna zł: 8 (написано «o»),Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,53
+1785,Pinnoie(?),ziemianie,2,Jaumin(?) Kaszkan,Кашкан,Jaumin(?) Kaszkan,Лиц: 1; Czynsz zł: 18 (написано «1o»); Komput zł: 24; Morgi osiadłe: 9; Pręty osiadłe: 184; Podroszczyzna zł: 6,Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,53
+1785,Pinnoie(?),ziemianie,3,Roman Kaszkan,Кашкан,Roman Kaszkan,Лиц: 1; Czynsz zł: 41; Czynsz gr: 25; Komput zł: 57; Komput gr: 25; Morgi osiadłe: 20; Pręty osiadłe: 105; Podroszczyzna zł: 16,Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,53
+1785,Dzieszczonka,ziemianie,1,Dawid Szkundzik,Шкундзик,Dzieszczonka Dawid Szkundzik,Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 15; Czynsz gr: 13; Komput zł: 15; Komput gr: 13; Morgi przyjemne: 5; Pręty przyjemne: 13,,53
+1785,Rusaków,ziemianie,1,Ignacy Filipczyk,Филипчик,Ihnat Filipczyk,Лиц: 1; Czynsz zł: 13; Czynsz gr: 10; Komput zł: 13; Komput gr: 10; Morgi osiadłe: 10,,53
+1785,Rusaków,ziemianie,2,Ochremowa Kaszkanowa,Кашкан,Ochremowa Kaszkanowa,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 25; Czynsz gr: 15; Komput zł: 25; Komput gr: 15; Morgi przyjemne: 5 1/2,Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,53
+1785,Rusaków,ziemianie,3,Szymon Kaszkan,Кашкан,Siemion Kaszkan,Лиц: 1; Czynsz zł: 23; Czynsz gr: 3 1/3; Komput zł: 23; Komput gr: 3 1/3; Morgi osiadłe: 12; Pręty osiadłe: 25; Morgi przyjemne: 6,Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,53
+1785,Rabiny Borek,ziemianie,1,Jan Orzewicz(?),Оржевич(?),Jan Orzewicz(?),Лиц: 1; Czynsz zł: 15; Komput zł: 15; Morgi przyjemne: 15,,53
+1785,Rabiny Borek,ziemianie,,Paweł Raczkowski,Рачковский,Paweł Raczkowski,Лиц: 1; Czynsz zł: 2; Komput zł: 2; Morgi przyjemne: 2,,53
+1785,Rabiny Borek,ziemianie,,Mojżesz Kowal,Коваль,Maysiey Kowal,Лиц: 1; Czynsz zł: 4; Czynsz gr: 6; Komput zł: 4; Komput gr: 6; Morgi przyjemne: 4; Pręty przyjemne: 6,,53
+1785,Rabiny Borek,ziemianie,2,Daniel Oleszkiewicz,Олешкевич,Daniel Oleszkiewicz Leśniczy,Лиц: 1; Włóki osiadłe: 1/4; Pręty przyjemne: 20,Uskie y Zielenie дв. 3: Samuel Oleszkiewicz,53
+1785,Zancyc Łada(?),ziemianie,1,Paweł Kaszkan,Кашкан,Pauluk Kaszkan,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 10; Komput zł: 10,Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,54 (лев.)
+1785,Zancyc Łada(?),ziemianie,2,Leon Kaszkan,Кашкан,Leon Kaszkan,Лиц: 1; Czynsz zł: 14; Czynsz gr: 3; Komput zł: 14; Komput gr: 3; Morgi osiadłe: 4 2/3; Morgi przyjemne: 8 (написано «o»); Pręty przyjemne: 30,Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,54 (лев.)
+1785,Zancyc Łada(?),ziemianie,3,Łukasz Kaszkan,Кашкан,Łukasz Kaszkan,Лиц: 1; Czynsz zł: 9; Czynsz gr: 11; Komput zł: 9; Komput gr: 11; Morgi osiadłe: 4; Pręty osiadłe: 80(?) (написано «o10»/«810»); Morgi przyjemne: 3; Pręty przyjemne: 209,Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,54 (лев.)
+1785,Zancyc Łada(?),ziemianie,4,Józef Kaszkan,Кашкан,Józef Kaszkan,Лиц: 1; Czynsz zł: 9; Czynsz gr: 20 1/2; Komput zł: 9; Komput gr: 20 1/2; Morgi osiadłe: 6; Pręty osiadłe: 259; Pręty przyjemne: 165,Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,54 (лев.)
+1785,Ładyki,ziemianie,1,Bazyli Kasparewicz,Каспаревич,Bazyl Kasparewicz,Лиц: 1; Włóki osiadłe: 3/4; Czynsz zł: 30; Komput zł: 30,,54 (лев.)
+1785,Ładyki,ziemianie,2,Ignacy Kaszkan,Кашкан,Ihnat Kaszkan,Лиц: 1; Włóki osiadłe: 3/4; Czynsz zł: 36; Komput zł: 36; Morgi przyjemne: 6,Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,54 (лев.)
+1785,Ładyki,ziemianie,3,Wawrzyniec Kaszkan,Кашкан,Ławryn Kaszkan,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 25; Czynsz gr: 20; Komput zł: 25; Komput gr: 20; Morgi przyjemne: 5; Pręty przyjemne: 20,Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,54 (лев.)
+1785,Rabuniewicze,ziemianie,1,Stanisław Rabuniewicz,Рабуневич,Stanisław Rabuniewicz,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 24; Komput zł: 24; Morgi przyjemne: 4,Rabuniewicze дв. 1: Samuel Rabuniewicz; Rabuniewicze дв. 3: Daniel Rabuniewicz; Rabuniewicze дв. 5: Jan Rabuniewicz,54 (лев.)
+1785,Rabuniewicze,ziemianie,2,Janowa Rabuniewiczowa,Рабуневич,Janowa Rabuniewiczowa,Лиц: 1; Włóki osiadłe: 3/4; Czynsz zł: 31; Komput zł: 31; Morgi przyjemne: 1,Rabuniewicze дв. 1: Samuel Rabuniewicz; Rabuniewicze дв. 3: Daniel Rabuniewicz; Rabuniewicze дв. 5: Jan Rabuniewicz,54 (лев.)
+1785,Rabuniewicze,ziemianie,3,Franciszek Gober,Гобер,Franciszek Gober,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 24; Komput zł: 24; Morgi przyjemne: 4,,54 (лев.)
+1785,Rabuniewicze,ziemianie,4,Andrzej Piekarski,Пекарский,Andrzey Piekarski,Лиц: 1; Włóki osiadłe: 3/4; Czynsz zł: 31; Komput zł: 31; Morgi przyjemne: 1,,54 (лев.)
+1785,Rabuniewicze,ziemianie,5,Antoni Zdanowicz,Зданович,Antoni Zdanowicz,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 20; Komput zł: 20,,54 (лев.)
+1785,Rabuniewicze,ziemianie,6,Ignacy Michałowski,Михаловский,Ignacy Michałowski,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 20; Komput zł: 20,,54 (лев.)
+1785,Rabuniewicze,ziemianie,7,Bazyli Rabuniewicz,Рабуневич,Bazyli Rabuniewicz,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 20; Komput zł: 20,Rabuniewicze дв. 1: Samuel Rabuniewicz; Rabuniewicze дв. 3: Daniel Rabuniewicz; Rabuniewicze дв. 5: Jan Rabuniewicz,54 (лев.)
+1785,Rabuniewicze,ziemianie,8,Janowa Nowicka,Новицкая,Janowa Nowicka,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 21; Komput zł: 21; Morgi przyjemne: 1,Kempkowszczyzna(?) / Rempkowszczyzna(?) дв. 5: Jan Nowicki,54 (лев.)
+1785,Rabuniewicze,ziemianie,9,Grzegorz Sypowicz,Сыпович,Hryhory Sypowicz Chorążym(?),Лиц: 1; Włóki osiadłe: 1/2,Rabuniewicze дв. 8: Grzegorz Sipowicz,54 (лев.)
+1785,Rabuniewicze,ziemianie,10,Eliasz Zdanowicz,Зданович,Eliasz Zdanowicz,Лиц: 1; Włóki osiadłe: 3/4; Czynsz zł: 30; Komput zł: 30,,54 (лев.)
+1785,Rabuniewicze,ziemianie,11,Grzegorz Burak,Бурак,Hryhory Burak,Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 10; Komput zł: 10,,54 (лев.)
+1785,Rabuniewicze,ziemianie,12,Andrzej Kaniewski,Каневский,Andrzey Kaniewski,Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 14; Czynsz gr: 15; Komput zł: 14; Komput gr: 15; Morgi przyjemne: 4 1/2,Rabuniewicze дв. 9: Andrzej Kaniewski,54 (лев.)
+1785,Rabuniewicze,ziemianie,,,,Tenże Zascianek za Błoto Dziemieniszcze(?) zwane od dworu Płaci(?) …,Лиц: 0; Czynsz zł: 10; Komput zł: 10,,54 (лев.)
+1785,Woyrowka,ziemianie,1,Chadkiewiczowa(?),Хадкевич(?),Chadkiewiczowa(?) wdowa [надстрочно: teraz(?) Jan Łabowicz(?)],Лиц: 2; Włóki osiadłe: 1/4; Czynsz zł: 10; Komput zł: 10,,54 (лев.)
+1785,Woyrowka,ziemianie,2,Michał Wróblewski,Врублевский,Michał Wróblewski,Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 11; Czynsz gr: 15; Komput zł: 11; Komput gr: 15; Morgi przyjemne: 1; Pręty przyjemne: 15,Jaczonka дв. 4: Taras Wróblewski; Woierowka дв. 2: Daniel Wróblewski; Korma дв. 5: Konstanty Wróblewski; Korma дв. 6: Stefan Wróblewski; Tomaszewicze y Bochony дв. 6: Jan Wróblewski,54 (лев.)
+1785,Woyrowka,ziemianie,3,Józef Wróblewski,Врублевский,Józef Wróblewski,Лиц: 1; Włóki osiadłe: 1/4; Czynsz zł: 10; Komput zł: 10,Jaczonka дв. 4: Taras Wróblewski; Woierowka дв. 2: Daniel Wróblewski; Korma дв. 5: Konstanty Wróblewski; Korma дв. 6: Stefan Wróblewski; Tomaszewicze y Bochony дв. 6: Jan Wróblewski,54 (лев.)
+1785,Woyrowka,ziemianie,4,Daniel Wróblewski,Врублевский,Danilo Wróblewski,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 20; Komput zł: 20,Jaczonka дв. 4: Taras Wróblewski; Woierowka дв. 2: Daniel Wróblewski; Korma дв. 5: Konstanty Wróblewski; Korma дв. 6: Stefan Wróblewski; Tomaszewicze y Bochony дв. 6: Jan Wróblewski,54 (лев.)
+1785,Woyrowka,arendarz,,,,Do Kontraktu Arendarzom,Лиц: 0; Włóki osiadłe: 1/2,,54 (лев.)
+1785,Markowszczyzna,ziemianie,1,Benedykt Koniewski(?),Коневский(?),Markowszczyzna Benedykt Koniewski(?),Лиц: 1; Włóki osiadłe: 3/4; Czynsz zł: 37; Komput zł: 37; Morgi przyjemne: 7,,54 (лев.)
+1785,Zielenie Uskie,ziemianie,1,Jan Malinowski,Малиновский,Jan Malinowski z Kołoczyn(?),Лиц: 1; Czynsz zł: 16; Czynsz gr: 20; Komput zł: 16; Komput gr: 20; Morgi osiadłe: 6 2/3,Jaczonka дв. 1: Jan Malinowski,54
+1785,Zielenie Uskie,ziemianie,2,Daniel Jaszkiewicz,Яшкевич,Daniel Jaszkiewicz,Лиц: 1; Czynsz zł: 3; Komput zł: 3 (похоже на «8»); Morgi osiadłe: 3,,54
+1785,Zielenie Uskie,ziemianie,3,Grzegorz Jaszkiewicz,Яшкевич,Hryhory Jaszkiewicz,Лиц: 1; Czynsz zł: 22; Czynsz gr: 15; Komput zł: 22; Komput gr: 15,,54
+1785,Zielenie Uskie,ziemianie,4,Andrzej Jaszkiewicz,Яшкевич,Andrzey Jaszkiewicz,Лиц: 1; Włóki osiadłe: 1 1/2 (общая на № 3–5); Czynsz zł: 22; Czynsz gr: 15; Komput zł: 22; Komput gr: 15,,54
+1785,Zielenie Uskie,ziemianie,5,Piotr Raczkowski,Рачковский,Piotr Raczkowski,Лиц: 1; Czynsz zł: 15; Komput zł: 15,,54
+1785,Zielenie Uskie,ziemianie,6,Eliasz Soroka,Сорока,Eliasz Soroka,Лиц: 1; Włóki osiadłe: 1 1/4; Czynsz zł: 56; Komput zł: 56; Morgi osiadłe: 6,,54
+1785,Zielenie Uskie,ziemianie,7,Ignacy Koniewski(?),Коневский(?),Ignacy Koniewski(?),Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 28 (написано «2o»); Komput zł: 28 (написано «2o»); Morgi przyjemne: 8 (написано «o»),,54
+1785,Zielenie Uskie,ziemianie,8,Antoni Borysewicz(?),Борисевич(?),Antoni Borysewicz(?),Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 20; Komput zł: 20,Uskie y Zielenie дв. 2: Antoni Borysewicz,54
+1785,Zielenie Uskie,ziemianie,9,Maciej(?) Woynitowicz(?),Войнитович(?),Maciaś(?) Woynitowicz(?),Лиц: 1; Czynsz zł: 3; Komput zł: 3; Morgi osiadłe: 3,,54
+1785,Zielenie Uskie,ziemianie,10,Krzysztof Walkiewicz,Валькевич,Krzysztof Walkiewicz,Лиц: 1; Włóki osiadłe: 1/2; Czynsz zł: 23; Komput zł: 23; Morgi przyjemne: 3,,54
+1785,Jaczaka,poddani,1,Szymon Miezien,Мезень,Symon Miezien,Лиц: 1; Włóki przyjemne: 1/2; Czynsz zł: 20; Komput zł: 20,,55 (лев.)
+1785,Jaczaka,poddani,2,Bazyli Babicka,Бабицка,Wasil Babicka Żonaty Synowcowie Kuzma Żonaty 2gi Amelan Żon[aty]. Dzieci {Kuzmy Syn Pauluk³ Corka Nastusia mała / Amelana Syn Sawaściey¹¹ drugi Wasil²,Лиц: 7; Włóki osiadłe: 1/2; Włóki przyjemne: 1/2; Pańszczyzna: 4; Pańszczyzna 2: 5; Woły: 4; Konie: 2; Krowy: 3; Cielęta: 4; Owce: 8; Świnie: 6; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 20; Komput zł: 20,,55 (лев.)
+1785,Jaczaka,poddani,3,Michał Miastowski(?),Мястовский(?),Po Jakowie Bykowczyku z Żona będącym teraz u Hryszkowey Bahrycewiczowey Michał Miaskowski [Miastowski(?)],Лиц: 2; Włóki przyjemne: 1/4; Morgi: 5; Pręty: 3; Czynsz zł: 10; Z morgów zł: 5; Z morgów gr: 3; Komput zł: 15; Komput gr: 3,,55 (лев.)
+1785,Jaczaka,fundusz cerkiewny,,,,Funduszowe do Cerkwi pod Tytułem S[więtego] Elliasza,Лиц: 0; Włóki puste: 1 1/2,,55 (лев.)
+1785,Jaczaka,poddani,4,Leon Bułhak,Булгак,Leon Bułhak dla niezupełności zmian(?)/ziemi(?) w Ziarstach(?)/Zarostach(?) będących płaci,Лиц: 1; Włóki przyjemne: 1; Czynsz zł: 30; Komput zł: 30,Jaczonka дв. 3: Leon Bułhak; Tomaszewicze y Bochony дв. 1: Michał Bułhak; Dubiszcze дв. 2: Jan Bułhak; Dubiszcze дв. 3: Marek Bułhak; Rabuniewicze дв. 7: Jan Bułhak,55 (лев.)
+1785,Jaczaka,poddani,5,Bahrycewiczowa (wdowa po Grzegorzu),Багрицевич,Hryszkowa Bahrycewiczowa. Syny Michałko Żonaty Sciepan²¹ Józef¹⁷ Corki Marka¹³ Chwiedora³ Pasierbowie Sciepan¹⁵ Chwiedor¹⁰ Wieramiey⁶(?),Лиц: 9; Włóki osiadłe: 1/2; Włóki przyjemne: 1/2; Pańszczyzna: 4; Pańszczyzna 2: 6; Woły: 2; Konie: 1; Krowy: 1; Cielęta: 2; Owce: 7; Świnie: 4; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 20; Komput zł: 20,Bałamutowicze дв. 16: Andrzej Bahrycewicz; Jaczonka дв. 3: Grzegorz Bahrycewicz; Jaczonka дв. 7: Zachariasz Bahrycewicz; Jaczonka дв. 13: Marcin Bahrycewicz,55 (лев.)
+1785,Jaczaka,poddani,6,Jan Bułhak,Булгак,Po Siemionie Harmazie Jan Bułhak,Лиц: 2; Włóki przyjemne: 1/2; Morgi: 3; Czynsz zł: 20; Z morgów zł: 3; Komput zł: 23,Jaczonka дв. 3: Leon Bułhak; Tomaszewicze y Bochony дв. 1: Michał Bułhak; Dubiszcze дв. 2: Jan Bułhak; Dubiszcze дв. 3: Marek Bułhak; Rabuniewicze дв. 7: Jan Bułhak,55 (лев.)
+1785,Jaczaka,poddani,7,Nikita Basałay,Басалай,"Mikita Basaday [Basałay] Żonaty, Syny Pilip¹⁰ Siemion¹² Corki Zienka¹⁵ Zosia⁸ Ma-nta⁵(?). Brat Wlas Żon[aty]. Syn Janko⁶ Lewon Corka Katarzyna⁸(?)",Лиц: 10; Włóki osiadłe: 1/2; Włóki przyjemne: 1/2; Morgi: 7; Pręty: 22; Pańszczyzna: 4; Pańszczyzna 2: 6; Woły: 2; Konie: 2; Krowy: 3; Cielęta: 5; Owce: 12; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 20; Z morgów zł: 7; Z morgów gr: 22; Komput zł: 27; Komput gr: 22,"Bałamutowicze дв. 15: Kondrat Basałtay(?) [Basałay] (сыны Jakim, Chwiedor, Sciepan, Ławryn)",55 (лев.)
+1785,Jaczaka,poddani,8,Nestor Wierabiey,Верабей,Niescier Wierabiey wdowiec Prymak Benedys Żonaty Wnuki Chomko¹⁵ Wasil Janko,Лиц: 5; Włóki osiadłe: 1/2; Włóki przyjemne: 1/4; Morgi: 4; Pańszczyzna: 4; Pańszczyzna 2: 3; Woły: 2; Konie: 2; Krowy: 2; Cielęta: 4; Owce: 7; Świnie: 4; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 10; Z morgów zł: 4; Komput zł: 14,Jaczonka дв. 8: Niesuer(?) Wierabiey,55 (лев.)
+1785,Jaczaka,poddani,9,Maksym Kaszkan,Кашкан,Maxim Kaszkan,Лиц: 1; Włóki przyjemne: 1/2; Czynsz zł: 20; Komput zł: 20,Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,55 (лев.)
+1785,Jaczaka,poddani,10,Micheasz Sierko,Серко,Michiey Sierko Żonaty Syny Jakim²⁰ Teodor Michał⁵(?) Wasil Corka Ustina¹⁶,Лиц: 6; Włóki osiadłe: 1/2; Włóki przyjemne: 5/8; Morgi: 8; Pańszczyzna: 4; Pańszczyzna 2: 3; Woły: 2; Konie: 2; Krowy: 2; Cielęta: 2; Owce: 7; Świnie: 4; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 25; Z morgów zł: 8; Komput zł: 33,Jaczonka дв. 4: Micheasz(?) Sierko; Jaczonka дв. 8: Włas(?) Sierko,55 (лев.)
+1785,Jaczaka,poddani,11,Artemiusz Dardyński,Дардынский,Arciom Dandyński [Dardyński] wdowiec Syny Benedykt Żon[aty]. Cit Kaleka wnuka Chima⁸,Лиц: 4; Włóki osiadłe: 1/2; Pańszczyzna: 4; Pańszczyzna 2: 2; Woły: 2; Konie: 2; Krowy: 1; Cielęta: 1; Owce: 4; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2,Jaczonka дв. 5 (kuniczni): Arciom Dardynski; Jaczonka дв. 12: Mikita Dordinski(?) [Dardyński],55 (лев.)
+1785,Jaczaka,poddani,12,Grzegorz Krupicki,Крупицкий,Hryszko Krupicki Żonaty Syn Janko Żonaty,Лиц: 2; Włóki osiadłe: 1/2; Morgi: 1; Pańszczyzna: 4; Pańszczyzna 2: 3; Woły: 2; Konie: 2; Krowy: 1; Owce: 4; Świnie: 2; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów zł: 1; Komput zł: 1,,55 (лев.)
+1785,Jaczaka,poddani,13,Franciszek Maciejewski,Мацеевский,Francis Maciejewski po Jakubie Malinowskim,Лиц: 2; Włóki przyjemne: 1/2; Czynsz zł: 20; Komput zł: 20,Tomaszewicze y Bochony дв. 9: Samuel Maciejewski; Tomaszewicze y Bochony дв. 10: Jakub Maciejewski,55 (лев.)
+1785,Jaczaka,poddani,14,Piotuchowska (wdowa po Jakubie),Петуховская,Jakubowa Piotuchowska wdowa Pasierb Sciepan,Лиц: 2; Włóki przyjemne: 1/4; Czynsz zł: 10; Komput zł: 10,,55 (лев.)
+1785,Jaczaka,poddani,15,Andrzej Kamiński,Каминский,Andrzey Kaminski,Лиц: 1; Włóki przyjemne: 1; Morgi: 4; Czynsz zł: 40; Z morgów zł: 4; Komput zł: 44,,55 (лев.)
+1785,Jaczaka,poddani,16,Daniel Leniewicz,Леневич,Daniel Leniewicz,Лиц: 1; Włóki przyjemne: 1; Czynsz zł: 40; Komput zł: 40,,55 (лев.)
+1785,Jaczaka,poddani,17,Terlecki,Терлецкий,Pan Terlecki,Лиц: 1; Włóki przyjemne: 1 1/2; Czynsz zł: 60; Komput zł: 60,,55 (лев.)
+1785,Jaczaka,poddani,18,Szymon Szkurdziuk,Шкурдюк,Siemion Szkurdziuk Żonaty. Syny Łukian Żonaty Teodor¹⁵ Pietruś¹³ Corka Zosia¹⁰,Лиц: 5; Włóki osiadłe: 1/2; Morgi: 5; Pręty: 15; Pańszczyzna: 4; Pańszczyzna 2: 5; Woły: 3; Konie: 2; Krowy: 1; Cielęta: 1; Owce: 6; Świnie: 6; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów zł: 5; Z morgów gr: 15; Komput zł: 5; Komput gr: 15,Bałamutowicze дв. 5: Marek Szkurduk; Jaczonka дв. 17: Szymon Szkurduk,55 (лев.)
+1785,Jaczaka,poddani,19,Jakub Szkurdziuk,Шкурдюк,Jakub Szkurdziuk Żonaty. Syny Janka Żonaty Siemion Żonaty Manik¹⁰ Corki Helenka Apraża Taciana Siestran Janko Siestrzenica Paładzia⁷ Chowra,Лиц: 10; Włóki osiadłe: 1/2; Włóki przyjemne: 1/2; Morgi: 2; Pańszczyzna: 4; Pańszczyzna 2: 5; Woły: 2; Konie: 2; Krowy: 2; Owce: 5; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 20; Z morgów zł: 2; Komput zł: 22,Bałamutowicze дв. 5: Marek Szkurduk; Jaczonka дв. 17: Szymon Szkurduk,55 (лев.)
+1785,Jaczaka,poddani,20,Paweł Stryniewicz,Стрыневич,Pawluk Stryniewicz Żon[aty] Siestran Żonaty. Corki Paraska²(?) Asienia,Лиц: 4; Włóki osiadłe: 1/2; Włóki przyjemne: 1/4; Morgi: 13; Pańszczyzna: 4; Pańszczyzna 2: 3; Woły: 4; Konie: 2; Krowy: 2; Owce: 8; Świnie: 4; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 10; Z morgów zł: 13; Komput zł: 23,Bałamutowicze дв. 4: Nicefor Strynkiewicz; Bałamutowicze дв. 6: Bazyli Strynkiewicz; Jaczonka дв. 2: Nikita Strynkiewicz; Jaczonka дв. 15: Paweł Strynkiewicz; Jaczonka дв. 18: Stefan Strynkiewicz,55 (лев.)
+1785,Jaczaka,poddani,21,Dawid Szkurdziuk,Шкурдюк,Dawid Szkurdziuk wdowiec Syn Wasil Żonaty,Лиц: 2; Włóki osiadłe: 1/2; Włóki przyjemne: 1/4; Morgi: 5; Pańszczyzna: 4; Pańszczyzna 2: 2; Woły: 2; Konie: 2; Krowy: 2; Cielęta: 2; Owce: 7; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 10; Z morgów zł: 5; Komput zł: 15,Bałamutowicze дв. 5: Marek Szkurduk; Jaczonka дв. 17: Szymon Szkurduk,55 (лев.)
+1785,Jaczaka,poddani,22,Grzegorz Amielanczyk,Амелянчик,Hryszko Amielanczyk wdowiec. Zięć Atrachim(?) Makasik Żon[aty]. Wnuki Kondrat Supron Madanka,Лиц: 5; Włóki osiadłe: 1/2; Morgi: 6; Pańszczyzna: 4; Pańszczyzna 2: 2; Woły: 2; Konie: 2; Krowy: 2; Cielęta: 2; Owce: 6; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów zł: 6; Komput zł: 6,Jaczonka дв. 11: Grzegorz Amielanczyk,55 (лев.)
+1785,Jaczaka,poddani,23,Ignacy Dardyński,Дардынский,Ihnat Dandyński [Dardyński] Żonaty Syny Danilo⁷ Kastuś Pauluk mały Woyt,Лиц: 4; Włóki osiadłe: 1/2; Pańszczyzna: Liber; Woły: 2; Konie: 1; Krowy: 1; Cielęta: 1; Owce: 3; Świnie: 2,Jaczonka дв. 5 (kuniczni): Arciom Dardynski; Jaczonka дв. 12: Mikita Dordinski(?) [Dardyński],55 (лев.)
+1785,Jaczaka,poddani,24,Nikita Dardyński,Дардынский,Mikita Dandyński [Dardyński] Żonaty Syny Wasil Żonaty. Andrzey¹⁷ Miron¹⁰,Лиц: 4; Włóki osiadłe: 1/2; Włóki przyjemne: 1/2; Pańszczyzna: 4; Pańszczyzna 2: 4; Woły: 1; Konie: 1; Krowy: 1; Cielęta: 1; Owce: 4; Świnie: 2; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 20; Komput zł: 20,Jaczonka дв. 5 (kuniczni): Arciom Dardynski; Jaczonka дв. 12: Mikita Dordinski(?) [Dardyński],56 (лев.)
+1785,Jaczaka,arendarz,,,,Arendarz Jaczaski,Лиц: 1; Włóki przyjemne: 1/2; Czynsz zł: 20; Komput zł: 20,,56 (лев.)
+1785,Jaczaka,poddani,25,Piotr(?) Orzewicz(?),Оржевич(?),Poti.(?) Orzewicz(?) po Janie Hołubczyku,Лиц: 2; Włóki przyjemne: 1/2; Czynsz zł: 20; Komput zł: 20,,56 (лев.)
+1785,Jaczaka,poddani,26,Andrzej Cielakowicz,Целакович,Andrzey Cielakowicz Żon[aty]. Syn Chwieśko²⁰ Corki Uljana¹² Marysia,Лиц: 4; Włóki osiadłe: 1/2; Pańszczyzna: 4; Pańszczyzna 2: 3; Woły: 2; Konie: 1; Krowy: 1; Cielęta: 3; Owce: 4; Świnie: 4; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2,,56 (лев.)
+1785,Jaczaka,poddani,27,Mikołaj Szabtowski(?),Шабтовский(?),Mikołay Szabtowski(?) po Wasilu Szkurdziuku wyszłym(?),Лиц: 2; Włóki przyjemne: 3/4; Czynsz zł: 30; Komput zł: 30,,56 (лев.)
+1785,Jaczaka,poddani,28,Sebastian Bahrycewicz,Багрицевич,Sawaściey Bahrycewicz Żonaty. Syny Pauluk⁷(?) Dawid Cichon²,Лиц: 4; Włóki osiadłe: 1/2; Pańszczyzna: 4; Pańszczyzna 2: 1; Woły: 2; Konie: 1; Krowy: 1; Owce: 5; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2,Bałamutowicze дв. 16: Andrzej Bahrycewicz; Jaczonka дв. 3: Grzegorz Bahrycewicz; Jaczonka дв. 7: Zachariasz Bahrycewicz; Jaczonka дв. 13: Marcin Bahrycewicz,56 (лев.)
+1785,Jaczaka,poddani,29,Antoni Krupski,Крупский,Anton Krupski Żonaty Syny Gabruś⁸ Józef⁵ Corka Johalka(?),Лиц: 4; Włóki osiadłe: 1/2; Morgi: 7; Pręty: 15; Pańszczyzna: 4; Pańszczyzna 2: 1; Woły: 2; Konie: 2; Krowy: 1; Cielęta: 1; Owce: 5; Świnie: 1; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów zł: 7; Z morgów gr: 15; Komput zł: 7; Komput gr: 15,,56 (лев.)
+1785,Jaczaka,poddani,30,Grzegorz Sierko,Серко,Hryszko Sierko Żon[aty]. Syny Janko¹² Makaś(?)⁷ Moysiey⁵ Cor[ka] Maryanna,Лиц: 5; Włóki osiadłe: 1/2; Morgi: 2; Pańszczyzna: 4; Pańszczyzna 2: 2; Woły: 2; Konie: 1; Krowy: 1; Owce: 3; Świnie: 1; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów zł: 2; Komput zł: 2,Jaczonka дв. 4: Micheasz(?) Sierko; Jaczonka дв. 8: Włas(?) Sierko,56 (лев.)
+1785,Jaczaka,poddani,31,Efrem Babicka,Бабицка,Achrym Babicka Żonaty Syny Wasil Prokop Brat Moysiey²⁰ Siostra Ahapa,Лиц: 5; Włóki osiadłe: 1/2; Włóki przyjemne: 1/4; Morgi: 4; Pręty: 5; Pańszczyzna: 4; Pańszczyzna 2: 3; Woły: 2; Konie: 1; Krowy: 1; Cielęta: 2; Owce: 4; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 10; Z morgów zł: 4; Z morgów gr: 5; Komput zł: 14; Komput gr: 5,,56 (лев.)
+1785,Jaczaka,poddani,32,Zachariasz Bahrycewicz,Багрицевич,Zachar Bahrycewicz wdowiec. Syny Andrzey Żonaty Manuk Żonaty Makar²⁰ Wnuki Ławryn Wasil Kiryi 2giego Syna wnu-ki Pietruś mały Wnuczki Matruna¹⁵ Ahapa¹² 2giego Syna Paraska²,Лиц: 11; Włóki osiadłe: 1/2; Włóki przyjemne: 1/2; Morgi: 9; Pręty: 15; Pańszczyzna: 4; Pańszczyzna 2: 6; Woły: 4; Konie: 3; Krowy: 3; Cielęta: 5; Owce: 12; Świnie: 5; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 20; Z morgów zł: 9; Z morgów gr: 15; Komput zł: 29; Komput gr: 15,Bałamutowicze дв. 16: Andrzej Bahrycewicz; Jaczonka дв. 3: Grzegorz Bahrycewicz; Jaczonka дв. 7: Zachariasz Bahrycewicz; Jaczonka дв. 13: Marcin Bahrycewicz,56 (лев.)
+1785,Jaczaka,poddani,33,Florian(?) Harasimowicz,Гарасимович,Floyan(?) Harasimowicz,Лиц: 1; Włóki przyjemne: 1/2; Czynsz zł: 20; Komput zł: 20,,56 (лев.)
+1785,Jaczaka,poddani,34,Jan Hasiedo(?),Гаседо(?),Jaśko Hasiedo(?) Żonaty Syny Andrzey Żon[aty]. Michał¹⁷ Zięć Janko Szkurdziuk Żo[naty],Лиц: 4; Włóki osiadłe: 1/2; Pańszczyzna: 4; Pańszczyzna 2: 6; Woły: 4; Konie: 2; Krowy: 4; Cielęta: 5; Owce: 12; Świnie: 6; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2,,56 (лев.)
+1785,Jaczaka,arendarz,,,,Do Kontraktu Arendarzom należy,Лиц: 0; Włóki puste: 1,,56 (лев.)
+1785,Jaczaka,poddani,35,Nikita Stryniewicz,Стрыневич,Mikita Stryniewicz wdowiec Syny Karniey Żon[aty]. wnuka Darka mała,Лиц: 3; Włóki osiadłe: 1/2; Morgi: 2; Pręty: 22; Pańszczyzna: 4; Pańszczyzna 2: 2; Woły: 2; Krowy: 1; Cielęta: 1; Owce: 3; Świnie: 1; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów zł: 2; Z morgów gr: 22; Komput zł: 2; Komput gr: 22,Bałamutowicze дв. 4: Nicefor Strynkiewicz; Bałamutowicze дв. 6: Bazyli Strynkiewicz; Jaczonka дв. 2: Nikita Strynkiewicz; Jaczonka дв. 15: Paweł Strynkiewicz; Jaczonka дв. 18: Stefan Strynkiewicz,56 (лев.)
+1785,Bałamutowicze,poddani,1,Leon Krecza,Креча,Leon Krecza wdowiec Syny Astap Żon[aty]. Kondrat²⁰ Pietruś¹⁵ wnuk Hryszko mały,Лиц: 5; Włóki osiadłe: 1/2; Pańszczyzna: 4; Pańszczyzna 2: 4; Woły: 2; Konie: 2; Krowy: 2; Cielęta: 1; Owce: 5; Świnie: 1; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2,Bałamutowicze дв. 1: Leon Krecza; Bałamutowicze дв. 8: Mojżesz Krecza; Bałamutowicze дв. 9: Jan Krecza; Bałamutowicze дв. 10: Maksym Krecza; Bałamutowicze дв. 20: Teodor Krecza; Bałamutowicze дв. 22: Jan Krecza …,56 (лев.)
+1785,Bałamutowicze,poddani,2,Bazyli Makas,Макас,Wasil Makas Żonaty Syny Amelan Żonaty Pawluk¹⁰ Janka Alesiey² wnuk Kondrat,Лиц: 6; Włóki osiadłe: 1/2; Włóki przyjemne: 1/2; Morgi: 1; Pręty: 5; Pańszczyzna: 4; Pańszczyzna 2: 3; Woły: 4; Konie: 2; Krowy: 3; Cielęta: 3; Owce: 8; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 20; Z morgów zł: 1; Z morgów gr: 5; Komput zł: 21; Komput gr: 5,Bałamutowicze дв. 3: Jan(?) Makasik; Bałamutowicze дв. 12: Sebastian Makas; Bałamutowicze дв. 13: Bazyli Makas; Bałamutowicze дв. 14: Latap(?) Makas; Bałamutowicze дв. 18: Korneliusz Makas; Bałamutowicze дв. 19: Jan Makas …,56 (лев.)
+1785,Bałamutowicze,poddani,3,Andrzej Krecza,Креча,Andrzey Krecza Żonaty Syny Hryszko¹ Corka Paładzia⁴,Лиц: 3; Włóki osiadłe: 1/2; Pręty: 10; Pańszczyzna: 4; Pańszczyzna 2: 1; Woły: 2; Konie: 1; Krowy: 1; Owce: 2; Świnie: 1; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów gr: 10; Komput gr: 10,Bałamutowicze дв. 1: Leon Krecza; Bałamutowicze дв. 8: Mojżesz Krecza; Bałamutowicze дв. 9: Jan Krecza; Bałamutowicze дв. 10: Maksym Krecza; Bałamutowicze дв. 20: Teodor Krecza; Bałamutowicze дв. 22: Jan Krecza …,56 (лев.)
+1785,Bałamutowicze,poddani,4,Nikifor Stryniewicz,Стрыневич,Niczyper Stryniewicz Żonaty Syny Wasil Żonaty Danilo¹⁴ Te-odor Corka Paraska¹²,Лиц: 5; Włóki osiadłe: 1/2; Włóki przyjemne: 1/4; Pręty: 6; Pańszczyzna: 4; Pańszczyzna 2: 4; Woły: 2; Konie: 1; Krowy: 2; Cielęta: 4; Owce: 7; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 10; Z morgów gr: 6; Komput zł: 10; Komput gr: 6,Bałamutowicze дв. 4: Nicefor Strynkiewicz; Bałamutowicze дв. 6: Bazyli Strynkiewicz; Jaczonka дв. 2: Nikita Strynkiewicz; Jaczonka дв. 15: Paweł Strynkiewicz; Jaczonka дв. 18: Stefan Strynkiewicz,56 (лев.)
+1785,Bałamutowicze,poddani,5,Kondrat Stryniewicz,Стрыневич,Kondrat Stryniewicz Żonaty Brat Sciepan. Syny Maciey Dzie-mian⁵ Pawluk Kondrat³,Лиц: 6; Włóki osiadłe: 1/2; Włóki przyjemne: 1/4; Pręty: 6; Pańszczyzna: 4; Pańszczyzna 2: 2; Woły: 2; Konie: 1; Krowy: 2; Cielęta: 1; Owce: 4; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 10; Z morgów gr: 6; Komput zł: 10; Komput gr: 6,Bałamutowicze дв. 4: Nicefor Strynkiewicz; Bałamutowicze дв. 6: Bazyli Strynkiewicz; Jaczonka дв. 2: Nikita Strynkiewicz; Jaczonka дв. 15: Paweł Strynkiewicz; Jaczonka дв. 18: Stefan Strynkiewicz,56 (лев.)
+1785,Bałamutowicze,poddani,6,Jan Szkurdziuk,Шкурдюк,Janka Szkurdziuk Żonaty. Bracia Sciepan Żonaty Danilo Żonaty Syny Symon Danilo Corka Paraska⁷ Synowiec Danito²(?),Лиц: 7; Włóki osiadłe: 1/2; Włóki przyjemne: 1/2; Morgi: 1; Pańszczyzna: 4; Pańszczyzna 2: 5; Woły: 4; Konie: 2; Krowy: 3; Cielęta: 2; Owce: 6; Świnie: 4; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 20; Z morgów zł: 1; Komput zł: 21,Bałamutowicze дв. 5: Marek Szkurduk; Jaczonka дв. 17: Szymon Szkurduk,56 (лев.)
+1785,Bałamutowicze,poddani,7,Grzegorz Woynitowicz,Войнитович,Hryszko Woynitowicz Żonaty. Bracia Ihnat Żonaty Andrzey²⁰ Sciepan¹⁵ Kaleka Syny Andrzey⁵(?) Wasil³ Corka mała. Synowica Taciana mała,Лиц: 8; Włóki osiadłe: 1/2; Pręty: 12 1/2; Pańszczyzna: 4; Pańszczyzna 2: 4; Woły: 2; Konie: 2; Krowy: 3; Cielęta: 4; Owce: 5; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów gr: 12 1/2; Komput gr: 12 1/2,,57 (лев.)
+1785,Bałamutowicze,poddani,8,Maksym Krecza,Креча,Maxim Krecza Żonaty Syny Hryszko Żonaty Ustaś¹³ Trochim⁴(?) Corka Nastusia¹³(?) Chwiedora trzecia(?) mała Wnuk Janko⁵ Wnuka Audocia¹⁴(?) Zięć Harasim Cymynowicz(?) Żonaty Syn tegoż Janko mały,Лиц: 10; Włóki osiadłe: 1/2; Pręty: 9; Pańszczyzna: 4; Pańszczyzna 2: 7; Woły: 4; Konie: 2; Krowy: 3; Cielęta: 3; Owce: 7; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów gr: 9; Komput gr: 9,Bałamutowicze дв. 1: Leon Krecza; Bałamutowicze дв. 8: Mojżesz Krecza; Bałamutowicze дв. 9: Jan Krecza; Bałamutowicze дв. 10: Maksym Krecza; Bałamutowicze дв. 20: Teodor Krecza; Bałamutowicze дв. 22: Jan Krecza …,57 (лев.)
+1785,Bałamutowicze,poddani,9,Jan Bielach(?),Белах(?),Iwan Bielach(?) Żonaty Syn Michałko Żonaty Michaś¹⁶(?) we Dworze(?) za Pastuszka Corki Uscina¹² Ahapa Regina mała,Лиц: 6; Włóki osiadłe: 1/2; Pręty: 19 1/2; Pańszczyzna: 4; Pańszczyzna 2: 4; Woły: 2; Krowy: 1; Cielęta: 1; Owce: 1; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów gr: 19 1/2; Komput gr: 19 1/2,,57 (лев.)
+1785,Bałamutowicze,poddani,10,Sebastian Makas,Макас,Sawastiey(?) Makas Żonaty Syn Cimoch Corka Katarzyna¹⁰ Zięć Danilo Żonaty Wnuk Charyton Wnuka Taciana²(?),Лиц: 6; Włóki osiadłe: 1/2; Włóki przyjemne: 1/4; Morgi: 1; Pręty: 20; Pańszczyzna: 4; Pańszczyzna 2: 3; Woły: 3; Konie: 2; Krowy: 3; Cielęta: 2; Owce: 5; Świnie: 4; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Czynsz zł: 10; Z morgów zł: 1; Z morgów gr: 20; Komput zł: 11; Komput gr: 20,Bałamutowicze дв. 3: Jan(?) Makasik; Bałamutowicze дв. 12: Sebastian Makas; Bałamutowicze дв. 13: Bazyli Makas; Bałamutowicze дв. 14: Latap(?) Makas; Bałamutowicze дв. 18: Korneliusz Makas; Bałamutowicze дв. 19: Jan Makas …,57 (лев.)
+1785,Bałamutowicze,poddani,11,Potap Makas,Макас,Potap Makas Żonaty Syn Moysiey Żonaty Corka Natala¹² Wnuk Janka¹²(?) Wnuczki Zosia¹² Jouha(?) Anna Audocia Darka,Лиц: 9; Włóki osiadłe: 1/2; Morgi: 1; Pańszczyzna: 4; Pańszczyzna 2: 6; Woły: 3; Konie: 2; Krowy: 2; Cielęta: 2; Owce: 6; Świnie: 4; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów zł: 1; Komput zł: 1,Bałamutowicze дв. 3: Jan(?) Makasik; Bałamutowicze дв. 12: Sebastian Makas; Bałamutowicze дв. 13: Bazyli Makas; Bałamutowicze дв. 14: Latap(?) Makas; Bałamutowicze дв. 18: Korneliusz Makas; Bałamutowicze дв. 19: Jan Makas …,57 (лев.)
+1785,Bałamutowicze,poddani,12,Stefan Basałay,Басалай,Sciepan²⁴ Basaday [Basałay] Bracia Teodor²⁰ Mosan(?) Francis¹⁰ Ławryn¹⁵ bez Żenne Matka Stara,Лиц: 6; Włóki osiadłe: 1/2; Pańszczyzna: 4; Pańszczyzna 2: 3; Woły: 2; Konie: 1; Krowy: 1; Cielęta: 2; Owce: 1; Świnie: 2; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2,"Bałamutowicze дв. 15: Kondrat Basałtay(?) [Basałay] (сыны Jakim, Chwiedor, Sciepan, Ławryn)",57 (лев.)
+1785,Bałamutowicze,poddani,13,Babyncewiczowa(?),Бабынцевич(?),Babyncewiczowa(?) Wdowa Syny Maciey Żo[naty] Tadeusz Corki Jouha(?) Taciana⁵,Лиц: 5; Włóki osiadłe: 1/2; Morgi: 1; Pręty: 10; Pańszczyzna: 4; Pańszczyzna 2: 3; Woły: 2; Konie: 1; Krowy: 2; Cielęta: 2; Owce: 3; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów zł: 1; Z morgów gr: 10; Komput zł: 1; Komput gr: 10,,57 (лев.)
+1785,Bałamutowicze,poddani,14,Jan Łosik,Лосик,Iwan Łosik Żonaty Syn Teodor Żonaty,Лиц: 2; Włóki osiadłe: 1/2; Morgi: 1; Pręty: 10; Pańszczyzna: 4; Pańszczyzna 2: 3; Konie: 2; Krowy: 1; Owce: 1; Świnie: 1; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów zł: 1; Z morgów gr: 10; Komput zł: 1; Komput gr: 10,,57 (лев.)
+1785,Bałamutowicze,poddani,15,Joachim Basałay,Басалай,Jakim Basaday [Basałay] Żonaty Syn Antoni¹² Corki Prazeda(?) Asienia⁵,Лиц: 4; Włóki osiadłe: 1/2; Pręty: 10; Pańszczyzna: 4; Pańszczyzna 2: 2; Woły: 2; Konie: 1; Krowy: 1; Cielęta: 1; Owce: 3; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów gr: 10; Komput gr: 10,"Bałamutowicze дв. 15: Kondrat Basałtay(?) [Basałay] (сыны Jakim, Chwiedor, Sciepan, Ławryn)",57 (лев.)
+1785,Bałamutowicze,poddani,16,Jan Makas,Макас,Iwan Makas Wdowiec Syny Janko Żonaty Jaśko Żo[naty] Zmicier Żonaty Wnuki Janko Danilo mały Cor[ka] Chwiedora. Jaśki dzieci Syn Kalenik(?),Лиц: 8; Włóki osiadłe: 1/2; Pręty: 20; Pańszczyzna: 4; Pańszczyzna 2: 6; Woły: 4; Konie: 2; Krowy: 2; Cielęta: 2; Owce: 5; Świnie: 5; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów gr: 20; Komput gr: 20,Bałamutowicze дв. 3: Jan(?) Makasik; Bałamutowicze дв. 12: Sebastian Makas; Bałamutowicze дв. 13: Bazyli Makas; Bałamutowicze дв. 14: Latap(?) Makas; Bałamutowicze дв. 18: Korneliusz Makas; Bałamutowicze дв. 19: Jan Makas …,57 (лев.)
+1785,Bałamutowicze,poddani,17,Marcin Krecza,Креча,Marcin Krecza Żonaty Bracia Leon²⁰ Andrzey¹⁵ Syn Kuźma Matka Stara,Лиц: 5; Włóki osiadłe: 1/2; Pręty: 25; Pańszczyzna: 4; Pańszczyzna 2: 3; Woły: 2; Konie: 2; Krowy: 2; Cielęta: 4; Owce: 4; Świnie: 3; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów gr: 25; Komput gr: 25,Bałamutowicze дв. 1: Leon Krecza; Bałamutowicze дв. 8: Mojżesz Krecza; Bałamutowicze дв. 9: Jan Krecza; Bałamutowicze дв. 10: Maksym Krecza; Bałamutowicze дв. 20: Teodor Krecza; Bałamutowicze дв. 22: Jan Krecza …,57 (лев.)
+1785,Bałamutowicze,poddani,18,Samuel Łosik,Лосик,Samuś Łosik Żonaty Syn Hryszka Corka Małanka,Лиц: 3; Włóki osiadłe: 1/2; Pręty: 25; Pańszczyzna: 4; Pańszczyzna 2: 1; Woły: 1; Konie: 1; Krowy: 1; Owce: 2; Świnie: 1; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2; Z morgów gr: 25; Komput gr: 25,,57 (лев.)
+1785,Bałamutowicze,poddani,19,Sachon(?) Kaszkan,Кашкан,Sachon(?) Kaszkan Żonaty Syn Małasz(?) Andrzey¹⁴(?) Cork[a] Domna¹²,Лиц: 4; Włóki osiadłe: 1/2; Pańszczyzna: 4; Pańszczyzna 2: 2; Woły: 2; Krowy: 1; Owce: 3; Świnie: 2; Żyto: 1/4; Owies: 1/4; Kapłony: 1; Jaja szt: 10; Grzyby: 1; Dranice: 1/2,Jaczonka дв. 3: Maksym Kaszkan; Jaczonka дв. 14: Rodion(?) Kaszkan; Jaczonka дв. 15: Ignacy Kaszkan; Kaszkany дв. 1: Jan Kaszkan; Kaszkany дв. 3: Jakub Kaszkan; Kaszkany дв. 4: Stanisław Kaszkan …,57 (лев.)
+1785,Bałamutowicze,poddani,20,Stefan Koneniowski(?),Конёновский(?),Stefan Koneniowski(?),Лиц: 1; Włóki przyjemne: 1/4; Czynsz zł: 10; Komput zł: 10,,57 (лев.)
+
+## Sheet name: Итоги
+Год,Раздел,Строка итога,Числа итога (рукопись),Посчитано по строкам,Статус,Расхождения,Стр. инв.
+1765,Bałamutowicze — Ciągli,Latus,Domy Ordine: 22; Włoki Osiadłe: 9 1/2; Włoki Puste: 1; Morgi: 15; Syny: 51; Woły: 44; Konie: 24; Czynsz z Morgów Złote: 48; Czynsz z Morgów Grosze: 1; Ule: 14,"строк 24 (разных номеров 22); Włóki osiadłe: 9 1/2; Włóki puste: 1; Morgi: 15; Syny: 51; Woły: 44; Konie: 24; Czynsz z morgów, zł: 47; Ule: 14",сходится,,8
+1765,Jaczonka — Ciągli,Latus,Domy Ordine: 9; Włoki Osiadłe: 4 1/2; Włoki Przyiemne: 1 1/2; Morgi: 9; Syny: 16; Woły: 20; Konie: 14; Czynsz z Włok Złote: 30; Czynsz z Morgów Złote: 4; Czynsz z Morgów Grosze: 15,"строк 9 (разных номеров 9); Włóki osiadłe: 4 1/2; Włóki przyjemne: 1 1/2; Morgi: 9; Syny: 16; Woły: 20; Konie: 14; Czynsz z włók/gruntu, zł: 30; Czynsz z morgów, zł: 4",сходится,,9
+1765,Jaczonka — Ciągli,Summa,Domy Ordine: 18; Włoki Osiadłe: 9; Włoki Przyiemne: 3; Włoki Puste: 2; Morgi: 31; Syny: 32; Woły: 41; Konie: 28; Czynsz z Włok Złote: 80; Czynsz z Morgów Złote: 15; Czynsz z Morgów Grosze: 15,"строк 22 (разных номеров 18); Włóki osiadłe: 9; Włóki przyjemne: 3; Włóki puste: 2; Morgi: 31; Syny: 32; Woły: 41; Konie: 28; Czynsz z włók/gruntu, zł: 80; Czynsz z morgów, zł: 13; Ule: 13",сходится,,10
+1765,Jaczonka — Kuniczni,Summa Facit,Domy Osiadłe: 15; Włoki Osiadłe: 8 1/4; Włoki Przyjemne: 1/2 1/4(?); Morgi: 15; Syny: 31; Woły: 23; Konie: 20; Czynsz z Włók Złote: 180; Czynsz z Morgów Złote: 7; Czynsz z Morgów Grosze: 24; Ule: 12,"строк 16 (разных номеров 15); Włóki osiadłe: 8 1/4; Włóki przyjemne: 3/4; Morgi: 15; Syny: 33; Woły: 23; Konie: 20; Czynsz z włók/gruntu, zł: 180; Czynsz z morgów, zł: 6; Ule: 12",расхождение,"Syny: рукопись 31, по строкам 33",11
+1765,Jaczonka — Arędownicy (арендаторы),Latus Złt. 38; Podymnego na Ratę z każdego Domu po Szynfowi(?) Facit Szynfów 8. Czyni Złt. 10 gr. 4,Domy: 4; Włóki: 1 3/4 1/8; Złota: 38,"строк 4 (разных номеров 4); Włóki osiadłe: 1 7/8; Czynsz z włók/gruntu, zł: 38",сходится,,11
+1765,Kaszkany — Boiarowie,Summa Facit,Domy Osiadłe: 9; Włóki Osiadłe: 2; Morgi: 16; Syny: 14; Konie: 14; Woły: 26; Czynsz z Włók Złote: 151; Czynsz z Włók Grosze: 28; Czynsz z Morgów Złote: 8; Czynsz z Morgów Grosze: 14; Podroszczyzna Złote: 144,"строк 9 (разных номеров 9); Włóki osiadłe: 2; Morgi: 16; Syny: 14; Woły: 26; Konie: 14; Czynsz z włók/gruntu, zł: 148; Czynsz z morgów, zł: 8; Podroszczyzna, zł: 144; Ule: 3",сходится,,12
+1765,Bałamutowicze — арендаторы грунта Dworzecki,Latus,Sznury: 4; Złota: 10; Grosze: 4,"строк 4 (разных номеров 4); Czynsz z włók/gruntu, zł: 8",сходится,,12
+1765,Woierowka — Ziemianie,Summa Facit; Podymnego na Rok Złt. 2 gr. 16; Arędy z Karczmy Woyrowskiey Złt. 600,Domy Osiadłe: 3; Czynsz Złote: 28; Czynsz Grosze: 8,"строк 3 (разных номеров 3); Czynsz z włók/gruntu, zł: 28",сходится,,13
+1765,Markowszczyzna — Ziemianie,(строки Summa нет) Podymnego na Rok Złt. 5 gr. 2; Arędy z Karczmy Ucieskiey(?) Złt. 160,,"строк 2 (разных номеров 2); Włóki osiadłe: 1; Czynsz z włók/gruntu, zł: 50; Podroszczyzna, zł: 12",нет строки итога,,13
+1765,Uskie y Zielenie — Ziemianie,Summa Facit; Podymnego na Rok Złt. 16 gr. 20,Domy: 7; Grunta Włóki: 2 1/2 1/8; Czynsz Złota: 117; Podroszczyzna Złota: 64,"строк 7 (разных номеров 7); Włóki osiadłe: 2 5/8; Czynsz z włók/gruntu, zł: 117; Podroszczyzna, zł: 64",сходится,,13
+1765,Ładyki(?) — Ziemianie,Summa; Podymnego na Rok z Ihnatem Kaszk[anem](?) Złt. 7 gr. 18,Dymy: 2; Czynsz Złota: 10; Podroszczyzna Złota: 18,"строк 2 (разных номеров 2); Czynsz z włók/gruntu, zł: 10; Podroszczyzna, zł: 18",сходится,,13
+1765,Korma — Ziemianie,Summa Facit; Podymnego na Rok Złt. 20 gr. 4,Domy Osiadłe: 13; Grunt Włóki: 4 1/2; Morgi: 3; Czynsz z Włók Złote: 180; Czynsz z Morgów: 1 zł 15 gr; Podroszczyzna Złote: 139,"строк 13 (разных номеров 13); Włóki osiadłe: 4 1/2; Morgi: 3; Czynsz z włók/gruntu, zł: 180; Czynsz z morgów, zł: 1; Podroszczyzna, zł: 139",сходится,,13
+1765,Horodyszcze — Ziemianie,Summa Facit; Podymnego na Rok Złt. 10 gr. 4,Domy Osiadłe: 2; Grunt Włóki: 2; Morgi: 6; Czynsz z Włók Złote: 100; Czynsz z Morgów Złote: 3; Podroszczyzna Złote: 32,"строк 2 (разных номеров 2); Włóki osiadłe: 2; Morgi: 6; Czynsz z włók/gruntu, zł: 100; Czynsz z morgów, zł: 3; Podroszczyzna, zł: 32",сходится,,14
+1765,Podładzie — Ziemianie,Summa Facit; Podymnego na Rok Złt. 9 gr. 2,Domy Osiadłe: 3; Czynsz z Gruntu: 82; Podroszczyzna: 16,"строк 3 (разных номеров 3); Włóki osiadłe: 2; Czynsz z włók/gruntu, zł: 82; Podroszczyzna, zł: 16",сходится,,14
+1765,Tomaszewicze y Bochony — Ziemianie,Summa Facit; Podymnego wespół z Dubiszczami na Rok Złotych 42 gr. 8,Domy Osiadłe: 15; Morgi: 35; Czynsz z Gruntu Złote: 72; Czynsz z Gruntu Grosze: 7; Czynsz z Morgów Złote: 17; Czynsz z Morgów Grosze: 18 (с дробью?); Podroszczyzna: 92,"строк 16 (разных номеров 16); Morgi: 35; Czynsz z włók/gruntu, zł: 68; Czynsz z morgów, zł: 16; Podroszczyzna, zł: 92; Ule: 15",расхождение,"дворов: рукопись 15, разных номеров 16 (всего строк 16); Czynsz z morgów, zł: в рукописи «17 / 18 (с дробью?)», по строкам 17 зł 18 гр — сверить глазами",14
+1765,Dubiszcze — Ziemianie,Summa Facit; Podymnego ut supra z Tomaszewiczami,Domy Osiadłe: 3; Czynsz Złota: 15; Podroszczyzna Złota: 15,"строк 3 (разных номеров 3); Czynsz z włók/gruntu, zł: 15; Podroszczyzna, zł: 15; Ule: 6",сходится,,14
+1765,Chrysty — Ziemianie,Summa; Podymnego na Rok Złt. 5 gr. 11 1/3(?),Domy Osiadłe: 4; Czynsz Złota: 17; Podroszczyzna Złota: 21; Ule: 13,"строк 4 (разных номеров 4); Czynsz z włók/gruntu, zł: 17; Podroszczyzna, zł: 21; Ule: 13",сходится,,14
+1765,Stempkowszczyzna — Ziemianie,Summa Facit. Podymnego na Rok Złł. 12,Domy Osiadłe: 5; Włoki Polne: 3; Morgi Polne: 19; Czynsz z Gruntu Złote: 120; Czynsz z Morgów Złote: 24; Czynsz z Morgów Grosze: 2; Podroszczyzny Złote: 10; Podymne Złote: 12,"строк 5 (разных номеров 5); Włóki osiadłe: 3; Morgi: 19; Czynsz z włók/gruntu, zł: 120; Czynsz z morgów, zł: 23; Podroszczyzna, zł: 10",сходится,,15
+1765,klucz Wiazyński — Morgi na płacie,Summa Morgów Płatnych,Morgi: 27; Złote: 34; Grosze: 6,"строк 6 (разных номеров 0); Morgi: 27; Czynsz z włók/gruntu, zł: 32",сходится,,15
+1765,Rabuniewicze — Ziemianie,Summa Facit. Podymnego na Rok Złł. 37 gr 2,Domy Osiadłe: 9; Morgi: 22; Czynsz Złote: 65; Czynsz Grosze: 18; Czynsz z Morgów Złote: 11; Podroszczyzny Złote: 83; Podymne: 37 zł 2 gr,"строк 9 (разных номеров 9); Morgi: 22; Czynsz z włók/gruntu, zł: 64; Czynsz z morgów, zł: 11; Podroszczyzna, zł: 83",сходится,,15
+1785,Żaki,Latg 1mum,Дворов: 12; Włóki osiadłe: 3 22/24(?); Morgi osiadłe: 17; Morgi przyjemne: 30 1/2; Pręty przyjemne: 7; Czynsz zł: 205; Czynsz gr: 19 1/2; Komput zł: 205; Komput gr: 19 1/2,Włóki osiadłe: 3 11/12; Morgi osiadłe: 17 м. 0 пр.; Morgi przyjemne: 33 м. 19 1/2 пр.; Czynsz: 205 зł 19 1/2 гр; Komput: 205 зł 19 1/2 гр,расхождение,"Morgi przyjemne: рукопись 30 1/2 м. 7 пр., по строкам 33 м. 19 1/2 пр. (1 морг = 30 прентов)",52 (лев.)
+1785,Stepkowszczyzna,Latg 2dum,Дворов: 6; Włóki osiadłe: 4 1/4; Morgi przyjemne: 41 1/3; Czynsz zł: 211; Czynsz gr: 10; Podroszczyzna zł: 20; Komput zł: 231; Komput gr: 10,Włóki osiadłe: 4 1/4; Morgi przyjemne: 41 м. 10 пр.; Czynsz: 211 зł 10 гр; Komput: 231 зł 10 гр,сходится,,52 (лев.)
+1785,Tomaszewicze,Latg 3tium,Дворов: 17; Włóki osiadłe: 7 5/8(?); Morgi przyjemne: 94; Pręty przyjemne: 17 1/2; Czynsz zł: 402; Czynsz gr: 29 1/2; Podroszczyzna zł: 10; Komput zł: 412; Komput gr: 29 1/2,Włóki osiadłe: 7 23/24; Morgi przyjemne: 94 м. 9 1/2 пр.; Czynsz: 402 зł 21 1/2 гр; Komput: 412 зł 21 1/2 гр,расхождение,"Włóki osiadłe: рукопись 7 5/8(?), по строкам 7 23/24; Morgi przyjemne: рукопись 94 м. 17 1/2 пр., по строкам 94 м. 9 1/2 пр. (1 морг = 30 прентов); Czynsz: рукопись 402 зł 29 1/2 гр, по строкам 402 зł 21 1/2 гр; Komput: рукопись 412 зł 29 1/2 гр, по строкам 412 зł 21 1/2 гр",52
+1785,Podładzie,Latg 4tum,Дворов: 4; Włóki osiadłe: 2 6/8; Morgi osiadłe: 4; Pręty osiadłe: 5; Morgi przyjemne: 3; Czynsz zł: 117; Czynsz gr: 5; Komput zł: 117; Komput gr: 5,Włóki osiadłe: 2 3/4; Morgi osiadłe: 4 м. 5 пр.; Morgi przyjemne: 3 м. 0 пр.; Czynsz: 117 зł 5 гр; Komput: 117 зł 5 гр,сходится,,52
+1785,Włość Postronna Wiazyńska,Latg 5tum,Morgi przyjemne: 37; Czynsz zł: 37; Komput zł: 37,Morgi przyjemne: 37 м. 0 пр.; Czynsz: 37 зł 0 гр; Komput: 37 зł 0 гр,сходится,,52
+1785,Dubiszcze,Latg 6tum,Дворов: 4; Włóki osiadłe: 2 1/2(?) (похоже на 2 3/4; построчно 2 1/2); Morgi przyjemne: 7; Pręty przyjemne: 10; Czynsz zł: 107; Czynsz gr: 10; Podroszczyzna zł: 10; Komput zł: 117; Komput gr: 10,Włóki osiadłe: 2 1/2; Morgi przyjemne: 7 м. 10 пр.; Czynsz: 107 зł 10 гр; Komput: 117 зł 10 гр,сходится,,53 (лев.)
+1785,Korma,Latg 7mum,Дворов: 20; Włóki osiadłe: 9 3/8; Morgi osiadłe: 20; Morgi przyjemne: 57; Pręty przyjemne: 20; Czynsz zł: 471; Czynsz gr: 1; Podroszczyzna zł: 40; Komput zł: 511; Komput gr: 1,Włóki osiadłe: 9 3/8; Morgi osiadłe: 20 м. 0 пр.; Morgi przyjemne: 58 м. 0 пр.; Czynsz: 471 зł 1 гр; Komput: 511 зł 1 гр,расхождение,"Morgi przyjemne: рукопись 57 м. 20 пр., по строкам 58 м. 0 пр. (1 морг = 30 прентов)",53 (лев.)
+1785,Horodyszcze,Latg 8vum,Дворов: 5; Włóki osiadłe: 3 1/4; Morgi przyjemne: 11 1/2; Czynsz zł: 121; Czynsz gr: 15; Podroszczyzna zł: 32; Komput zł: 153; Komput gr: 15,Włóki osiadłe: 3 1/4; Morgi przyjemne: 11 м. 15 пр.; Czynsz: 121 зł 15 гр; Komput: 153 зł 15 гр,сходится,,53 (лев.)
+1785,Kaszkany Boiarowie,Latg 9num,Дворов: 9; Włóki osiadłe: 2; Morgi osiadłe: 25; Pręty osiadłe: 115; Morgi przyjemne: 58(?) (написано «5o»); Pręty przyjemne: 88 (написано «oo»); Czynsz zł: 167; Czynsz gr: 18 5/6(?); Podroszczyzna zł: 87; Podroszczyzna gr: 9 1/6; Komput zł: 254; Komput gr: 27 2/3(?),Morgi osiadłe: 88 м. 25 пр.; Morgi przyjemne: 76 м. 23 пр.; Czynsz: 167 зł 18 5/12 гр; Komput: 254 зł 27 7/12 гр,расхождение,"дворов: рукопись 9, разных номеров 8 (строк 8); Włóki osiadłe: рукопись 2, по строкам 0; Morgi osiadłe: рукопись 25 м. 115 пр., по строкам 88 м. 25 пр. (1 морг = 30 прентов); Morgi przyjemne: рукопись 58(?) (написано «5o») м. 88 (написано «oo») пр., по строкам 76 м. 23 пр. (1 морг = 30 прентов); Czynsz: рукопись 167 зł 18 5/6(?) гр, по строкам 167 зł 18 5/12 гр; Komput: рукопись 254 зł 27 2/3(?) гр, по строкам 254 зł 27 7/12 гр",53
+1785,Pinnoie(?),Latg 10mo,Дворов: 3; Włóki osiadłe: 1; Morgi osiadłe: 22; Pręty osiadłe: 289; Pręty przyjemne: 274; Czynsz zł: 88 (написано «oo»); Czynsz gr: 22 1/2; Podroszczyzna zł: 30; Komput zł: 118 (написано «11o»); Komput gr: 22 1/2,Morgi osiadłe: 53 м. 19 пр.; Morgi przyjemne: 9 м. 4 пр.; Czynsz: 88 зł 22 1/2 гр; Komput: 118 зł 22 1/2 гр,расхождение,"Włóki osiadłe: рукопись 1, по строкам 0; Morgi osiadłe: рукопись 22 м. 289 пр., по строкам 53 м. 19 пр. (1 морг = 30 прентов)",53
+1785,Rusaków,Latg 11mo,Дворов: 3; Włóki osiadłe: 1/2; Morgi osiadłe: 22; Pręty osiadłe: 25; Morgi przyjemne: 11 1/2; Czynsz zł: 61; Czynsz gr: 28 1/3 (написано «2o 1/3»); Komput zł: 61; Komput gr: 28 1/3,Włóki osiadłe: 1/2; Morgi osiadłe: 22 м. 25 пр.; Morgi przyjemne: 11 м. 15 пр.; Czynsz: 61 зł 28 1/3 гр; Komput: 61 зł 28 1/3 гр,сходится,,53
+1785,Rabiny Borek,Latg 12mo,Дворов: 2; Włóki osiadłe: 1/4; Morgi przyjemne: 21; Pręty przyjemne: 26; Czynsz zł: 21; Czynsz gr: 6; Komput zł: 21; Komput gr: 6,Włóki osiadłe: 1/4; Morgi przyjemne: 21 м. 26 пр.; Czynsz: 21 зł 6 гр; Komput: 21 зł 6 гр,сходится,,53
+1785,Zancyc Łada(?),Latg 13mo,Дворов: 4; Włóki osiadłe: 1/2; Morgi osiadłe: 15 2/3; Pręty osiadłe: 339; Morgi przyjemne: 13; Pręty przyjemne: 74; Czynsz zł: 43; Czynsz gr: 4 1/2; Komput zł: 43; Komput gr: 4 1/2,Włóki osiadłe: 1/2; Morgi osiadłe: 25 м. 29 пр.; Morgi przyjemne: 24 м. 14 пр.; Czynsz: 43 зł 4 1/2 гр; Komput: 43 зł 4 1/2 гр,расхождение,"Morgi osiadłe: рукопись 15 2/3 м. 339 пр., по строкам 25 м. 29 пр. (1 морг = 30 прентов); Morgi przyjemne: рукопись 13 м. 74 пр., по строкам 24 м. 14 пр. (1 морг = 30 прентов)",54 (лев.)
+1785,Ładyki,Latg 14mo,Дворов: 3; Włóki osiadłe: 2; Morgi przyjemne: 11; Pręty przyjemne: 20; Czynsz zł: 91; Czynsz gr: 20; Komput zł: 91; Komput gr: 20,Włóki osiadłe: 2; Morgi przyjemne: 11 м. 20 пр.; Czynsz: 91 зł 20 гр; Komput: 91 зł 20 гр,сходится,,54 (лев.)
+1785,Rabuniewicze,Latg 15mo,Дворов: 12; Włóki osiadłe: 6 3/4(?) (построчно 6 1/4); Morgi przyjemne: 15 1/2; Czynsz zł: 255; Czynsz gr: 15; Komput zł: 255; Komput gr: 15,Włóki osiadłe: 6 1/4; Morgi przyjemne: 15 м. 15 пр.; Czynsz: 255 зł 15 гр; Komput: 255 зł 15 гр,расхождение,"Włóki osiadłe: рукопись 6 3/4(?) (построчно 6 1/4), по строкам 6 1/4",54 (лев.)
+1785,Woyrowka,Latg 16,Дворов: 4; Włóki osiadłe: 1 3/4; Morgi przyjemne: 1; Pręty przyjemne: 15; Czynsz zł: 51; Czynsz gr: 15; Komput zł: 51; Komput gr: 15,Włóki osiadłe: 1 3/4; Morgi przyjemne: 1 м. 15 пр.; Czynsz: 51 зł 15 гр; Komput: 51 зł 15 гр,сходится,,54 (лев.)
+1785,Zielenie Uskie,Latg 17mo,Дворов: 10; Włóki osiadłe: 4 1/4; Morgi osiadłe: 10 2/3; Morgi przyjemne: 11; Czynsz zł: 209; Czynsz gr: 20; Komput zł: 209; Komput gr: 20,Włóki osiadłe: 4 1/4; Morgi osiadłe: 18 м. 20 пр.; Morgi przyjemne: 11 м. 0 пр.; Czynsz: 209 зł 20 гр; Komput: 209 зł 20 гр,расхождение,"Morgi osiadłe: рукопись 10 2/3 м.  пр., по строкам 18 м. 20 пр. (1 морг = 30 прентов)",54
+1785,Jaczaka,Wsi Jaczaki Latg,Дворов: 35; Włóki osiadłe: 11; Włóki przyjemne: 13 7/8; Włóki puste: 2 1/2; Morgi: 90; Pręty: 7; Pańszczyzna: 84; Pańszczyzna 2: 73; Woły: 52; Konie: 36; Krowy: 37; Cielęta: 42; Owce: 136; Świnie: 77; Żyto: 5 1/4; Owies: 5 1/4; Kapłony: 21; Jaja kopy: 3; Jaja szt: 30; Grzyby: 21; Dranice: 10 1/2; Czynsz zł: 545; Z morgów zł: 90; Z morgów gr: 7; Komput zł: 635; Komput gr: 7,Włóki osiadłe: 11; Włóki przyjemne: 13 7/8; Morgi: 90 м. 7 пр.; Woły: 52; Konie: 36; Krowy: 37; Owce: 136; Świnie: 73; Czynsz: 545 зł 0 гр; Komput: 635 зł 7 гр,расхождение,"Świnie: рукопись 77, по строкам 73",56 (лев.)
+1785,Bałamutowicze,Latg wsi Batamutowicz,Дворов: 20; Włóki osiadłe: 9 1/2; Włóki przyjemne: 2; Morgi: 12; Pręty: 8; Pańszczyzna: 76; Pańszczyzna 2: 66; Woły: 45; Konie: 27; Krowy: 36; Cielęta: 34; Owce: 78; Świnie: 52; Żyto: 4 3/4; Owies: 4 3/4; Kapłony: 19; Jaja kopy: 3; Jaja szt: 10; Grzyby: 19; Dranice: 9 1/2; Czynsz zł: 80; Z morgów zł: 12; Z morgów gr: 8; Komput zł: 92; Komput gr: 8,Włóki osiadłe: 9 1/2; Włóki przyjemne: 2; Morgi: 12 м. 8 пр.; Woły: 45; Konie: 27; Krowy: 36; Owce: 78; Świnie: 52; Czynsz: 80 зł 0 гр; Komput: 92 зł 8 гр,сходится,,57 (лев.)
+1785,Bałamutowicze + Jaczaka,Summa Batamutowicz y Jaczaki,Дворов: 55; Włóki osiadłe: 20 1/2; Włóki przyjemne: 15 1/2; Włóki puste: 2 1/2; Morgi: 102; Pręty: 15; Pańszczyzna: 160; Pańszczyzna 2: 139; Woły: 97; Konie: 63; Krowy: 73; Cielęta: 76; Owce: 214; Świnie: 129; Żyto: 10; Owies: 10; Kapłony: 40; Jaja kopy: 6; Jaja szt: 40; Grzyby: 40; Dranice: 20; Czynsz zł: 625; Z morgów zł: 102; Z morgów gr: 15; Komput zł: 727; Komput gr: 15,Latus Jaczaki + Latus Bałamutowicz,сходится (проверил помощник),,57
+
+## Sheet name: Места
+Год,Как в источнике,Тип,Дворов,Лиц,В инвентаре 1765,Сопоставление,Статус сверки,Стр. / кадры,Ссылка
+1765,"Samuelów (Maiętność Samuelowa; Włość Samuelowska, «Samuclowska»)","maiętność, włość",,,,"Самуэлево — имение, Дудичская вол. Игуменского у.",совпадает,все,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Wieś Bałamutowicze (в заголовке «Batamutowicze»),wieś; ciągli,,,,"Баламутовичи — деревня, Дудичская вол.; сейчас Пуховичский р-н",совпадает,"8–9, 12, 16",https://radzima.net/en/miejsce/balamutovichi.html
+1765,Wieś Jaczonka / Jaczonki (Iaconki),"wieś; ciągli, kuniczni, arędownicy",,,,"Яченка — деревня, Дудичская вол. (Ильинская церковь; униатская «Яченская» церковь в списках при Баламутовичах)",совпадает,"9–11, 16",https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Wieś Kaszkany,wieś; boiarowie,,,,"Кашканы — деревня, Дудичская вол.",совпадает,12,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Zaścianek Woierowka w iednym Obrembie; karczma w Weyrowce,zaścianek; karczma,,,,"Войровка — деревня, Дудичская вол.",совпадает,"7, 13, 18",https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Zaścianek Markowszczyzna,zaścianek,,,,"Марковщизна — деревня, Дудичская вол.",вероятно,13,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Zaścianek Uskie y Zielenie,zaścianek,,,,"Зелень-Узское I–III — деревни, Дудичская вол.",вероятно,13,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Zaścianek Ładyki(?) (в тексте «z Zascianku Ładyków(?)»),zaścianek,,,,"Ладыга — деревня, Дудичская вол.",вероятно,"13, 17",https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Zaścianek Korma,zaścianek,,,,не найдено в списке Игуменского у.,не установлено,13
+1765,Zaścianek Horodyszcze,zaścianek,,,,"Городище есть в Гребенской, Якшицкой, Дукорской вол. (не Дудичская)",не установлено,14,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Zaścianek Podładzie,zaścianek,,,,не найдено,не установлено,14
+1765,"Zaścianek Tomaszewicze y Bochony, Grunt w Obrembie",zaścianek,,,,не найдено,не установлено,"14, 17"
+1765,"Zaścianek Dubiszcze, Grunt w Obrembie",zaścianek,,,,не найдено,не установлено,14
+1765,"Zaścianek Chrysty, Grunt w Obrembie",zaścianek,,,,"В метриках: «z Zaścianku Chrystow Parafii Jaczewskiey» (Самохваловичи 1782), «z Chrystow» (Пятевщина 1789), «Chrustów(?)» (Сенница 1755). В списке Игуменского у. 1870-х не найден",совпадает с метриками,14
+1765,Zaścianek Stempkowszczyzna (в инвентаре 1791: Stepkowszczyzna),zaścianek,,,,не найдено в списках XIX в.,совпадает с инвентарём 1791,15
+1765,"Zaścianek Rabuniewicze, Grunt w Obrembie",zaścianek,,,,не найдено,не установлено,"15, 17"
+1765,"Klucz Wiazyński: Zaścianek Waniukowszczyzna, Zaścianek Zmaki(?)",zaścianki чужого ключа,,,,Ваньковщина — Пережирская вол.(?); Вязье — Погорельская вол.(?),гипотеза,15,https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,"karczma Uciecha (na Posincu(?), ku Bacharewiczom)",karczma,,,,"Бахаревичи — деревня и имение, Дудичская вол.",корчма не установлена,"7, 18",https://nashipredki.com/russian-empire/minskaya-guberniya/igumenskiy-uezd
+1765,Puszcza Samuelowska,puszcza,,,,,,17
+1785,Żaki,,13,14,"Chrysty (Zaścianek Chrysty) — те же хозяева: Roman, Eliasz, Andrzey Żakowicz; ср. Hrehory Nowakoski(?) ↔ Stanisław Nowohowski(?)","Застенок Жаки (Минский у.), nashipredki ≈53.667 N, 27.433 E",,08L
+1785,Stepkowszczyzna,,6,6,Kempkowszczyzna(?) — в 1765 чтение ошибочное: те же Tomasz Żywica и Koberda/Kobieda,не найдено,,08L
+1785,Tomaszewicze,,17,17,Tomaszewicze y Bochony,не найдено,,"08L, 08R"
+1785,Podładzie,,4,4,Podładzie,не найдено,,08R
+1785,Włość Postronna Wiazyńska,,8,8,"Klucz Wiazyński: Waniukowszczyzna, Zmaki(?) — те же Prokopowicz, Szpilczewski, Wasilewski",не установлено,,08R
+1785,Dubiszcze,,4,4,Dubiszcze,не найдено,,09L
+1785,Korma,,21,22,Korma,не найдено,,09L
+1785,Horodyszcze,,5,5,Horodyszcze,Городище есть в соседних волостях Игуменского у.,,09L
+1785,Kaszkany Boiarowie,,8,9,"Wieś Kaszkany, boiarowie","Кашканы — деревня, Дудичская вол.",,09R
+1785,Pinnoie(?),,3,3,—,не найдено (заселён Кашканами),,09R
+1785,Dzieszczonka,,1,1,—,не найдено,,09R
+1785,Rusaków,,3,3,—,"Русаково — деревня, Дудичская вол.",,09R
+1785,Rabiny Borek,,4,4,—,не найдено,,09R
+1785,Zancyc Łada(?),,4,4,—,не найдено (заселён Кашканами),,10L
+1785,Ładyki,,3,3,Ładyki(?),"Ладыга — деревня, Дудичская вол.",,10L
+1785,Rabuniewicze,,13,12,Rabuniewicze,"не найдено; в метриках Яченки 1774–1791 этот застенок назван «Szabuniewicze/Zabuniewicze» (там же Eliasz Zdanowicz, ср. дв. 10); в 1909 — zaśc. Szabunie (Дудичская вол.). Возможно, «R» здесь — прочтение «Sz»; не исправлено",,10L
+1785,Woyrowka,,5,5,Woierowka,"Войровка — деревня, Дудичская вол.",,10L
+1785,Markowszczyzna,,1,1,Markowszczyzna,"Марковщизна — деревня, Дудичская вол.",,10L
+1785,Zielenie Uskie,,10,10,Uskie y Zielenie,"Зелень-Узское I–III — деревни, Дудичская вол.",,10R
+1785,Jaczaka,,38,137,Wieś Jaczonka,"Яченка — деревня, Дудичская вол.; церковь св. Ильи",,"11L, 12L"
+1785,Bałamutowicze,,20,109,Wieś Bałamutowicze,"Баламутовичи — деревня, Дудичская вол., ныне Пуховичский р-н",,"12L, 13L"
+
+## Sheet name: Описания
+Год,Стр. инв.,Заголовок (дословно),Содержание (кратко),Имена
+1765,7,Opisanie Karczem Dwornych do Maiętności Samuelowa należących,"Перечень трёх дворных корчм имения. 1mo — корчма в Weyrowce с мельницей и пивоварней, с жилыми постройками, требующими ремонта; 2do — корчма в Jaczonce с пивоварней и мельницей на речке Zieleni(?); 3tio — корчма, называемая Uciecha, на Posincu(?), по дороге на Bacharewicz(?), с пивоварней при ней."
+1765,7,Specyfikacya Zasiewow tak Żyta na Rok Teraźnieyszy 1766. Jako też różnego Zboża w tym że Roku teraźn[ieyszym] Zasianego oraz y na Zasiew Zostawionego. we Dworze Maiętności Samuelowa,"Таблица посевов двора, графы: Beczki | Ćw[ie]rtki(?) | Osmin | Szesna[stki](?). Жита в 1765 на 1766 посеяно 30 б.; ярки (Jarki) 1766 — 1(?); пшеницы 1 б., 1/4, 1/8(?); ячменя посеяно 7 б.; ячменя оставлено во дворе do odsypania in fondo 1/4; овса посеяно 21 б.; гречки оставлено на засев 5 б. 2/4(?); гороха 1(?); бобов 1/8, 1/16(?); семени льняного 1/4, 1/8(?); конопли 1/16(?). Числа смещены относительно строк — привязка дробей к нижним строкам неуверенна. Нижняя половина страницы пустая."
+1765,8,WŁOŚĆ Samuelowska,"Заголовок страницы: начало подворного списка волости (Włość Samuelowska, написано «Samuclowska»)."
+1765,9,Continuatur Wsi Bałamutowicze. Compendium,"Сводка по деревне Bałamutowicze: домов осадных с хозяевами 22; братьев, сыновей, внуков 51; волов 44; коней 24; пчёл ульев — пусто (в Latus 14); волок осадных тяглых 9 1/2, пустая 1, итого 10 1/2; моргов 15; чинш с моргов 8 зл. 1 гр.; чинш с пустой волоки 1 от евреев 40 зл.; итого 48 зл. 1 гр. Подымное с каждого осадного дома на рату по 2 тынфа, всего 44 тынфа = 55 зл. 22 гр."
+1765,9,Comput Działa tey że Wsi Bałamutowicz,"Расчёт дякла с д. Bałamutowicze (с 9 1/2 волок): жита с тяглой осадной волоки по 2/4, итого 5 бочек; овса по 2/4 — 5 бочек; каплунов по 2 — 19 шт.; грибов по 2 копы — 19; яиц по 20 шт. — 190 шт.; драниц по 1 копе — 9 1/2 коп; пряжи(?) («Pręki») по 10 фунтов — 95 фунтов."
+1765,10,Dalsza Włość Samuelowska. Taż Wieś Jaczonka Ciągli,"Продолжение подворного списка д. Jaczonka (тяглые), начинается с Transport Latus."
+1765,10,Compendium,"Сводка по д. Jaczonka: домов осадных с хозяевами 18; братьев, сыновей, внуков 32; волов 41; коней 28; пчёл ульев — пусто (построчно 13); волок осадных тяглых 9, приемных 3, пустых 2, итого 14; моргов 31; чинш с волок приемных и пустых 80 зл.; чинш с моргов 15 зл. 15 гр.; итого 95 зл. 15 гр. Вставка: чинш с 1/2 волоки осадной Iwana Rabciki(?) — ex quo stary, отданный(?) к дегтярству (Dziegciarstwa), czeypusany(?) na potrzebę Skarbową do Kieydanowa. Подымное с каждого осадного дома на рату по тынфу(?), всего 36 тынфов = 45 зл. 18 гр.","Iwan Rabcika(?) — стар, освобождён, дегтярство (Kieydanów)"
+1765,10,Komput Działa tey że Wsi Jaczonki,"Дякло с 9 волок тяглых осадных: жита с волоки по 2/4, итого 4 2/4 бочки; овса по 2/4 — 4 2/4 бочки; каплунов по 2 — 18; яиц по 20 шт. — 3 копы; грибов по 2 копы — 18 коп; драниц по 1 копе — 9 коп; пряжи(?) («Pręki») по 10 фунтов — 90 фунтов."
+1765,11,Dalsza Włość Samuelowska,"Шапка страницы (продолжение описи волости). Номер листа чернилами в левом верхнем углу читается как «11» или «14» (росчерк буквы D), карандашом сверху «15»."
+1765,11,Compendium,"Сводка по Wsi Jaczonka (куничные): домов осадных с хозяевами 15; братьев, сыновей, внуков 31; волов 23; коней 20; ульев 12; волок осадных тяглых alias куничных 8 1/4, приемных 3/4, всего 9; моргов 15. Чинш с волок осадных и приемных 180 зл., с моргов 7 зл. 24 гр.; аренда с корчмы Jaczeńskiey(?) 1000 зл.; подымное на рату по szynfowi(?) — 30 szynfów(?) = 38 зл. Działka с 8 1/4 волок осадных куничных ржи по 1/2 — 4 1/8 (меры «T. Bcz.(?)»)."
+1765,12,Dalsza Włość Samuelowska,"Шапка страницы. Номер листа чернилами «12» в правом верхнем углу, рядом карандашная цифра (16?)."
+1765,12,Compendium,"Сводка по Wsi Kaszkany (бояре): домов осадных с хозяевами 9; братьев, сыновей, внуков 14; коней 14; волов 26; пчёл ульев — число не проставлено (в R1 цифры сдвинуты вверх относительно строк); волок осадных боярских 2; моргов 16. Чинш с волок боярских 151 зл. 28 гр., с моргов 8 зл. 14 гр.; подрощизны 144 зл.; подымного на год 17 зл. 20 гр."
+1765,12,"Specyfikacya którzy Grunt nazwany Dworzecki wzięli na płatę ze Wsi Batamutowicz za Wsią Batamutowiczami po lewey stronie od tychże Batamutowicz Jadąc do Bacharewicz,","Список жителей деревни Bałamutowicze(?) (написано Batamutowicze), взявших в плату (аренду) «двор(з)ецкий» грунт за деревней по левую сторону дороги на Бахаревичи. Графы: Sznury, Złota, Grosze. 4 человека по 1 шнуру и 2 зл. 16 гр.; Latus 4 шнура, 10 зл. 4 гр.",Potap Makas; Iwan Krecza; Janka Krecza; Chwiedor Krecza
+1765,13,Ziemianie do Samuelowa Należące,"Раздел о земянах (шляхте) застенков, принадлежащих к Самуэлову. Номер листа чернилами «13» слева вверху, карандашом рядом другая цифра (14?)."
+1765,14,Dalsze Ziemianie Samuelowszczy,"Продолжение раздела о земянах застенков Самуэловщины. Номер листа чернилами «14» справа вверху, карандашом рядом другая цифра (15?)."
+1765,15,Dalsi Ziemianie Samuelowscy,"Заголовок-продолжение раздела земян (шляхты-застенковцев) Włości Samuelowskiej; над листом чернильная «16», карандашом «15»."
+1765,15,Przytym z Zascianku Dalsze Morgi które trzymaią na płacie Ziemianie z Zascianku do Klucza Wiazynskiego należących Cena morg po Tynfowi,"Морги, которые земяне из застенков, принадлежащих к Ключу Вязыньскому, держат на плате; цена — по тынфу (1 зл. 8 гр.) за морг. Ниже — 6 держателей (графы Morgi / Złote / Grosze), итог 27 моргов = 34 зл. 6 гр."
+1765,16,Opisanie Powinności Włości Samuelowskiey,"Описание повинностей помимо чиншей с грунтов, морговых и иных даней. Ciągli ze Wsi Bałamutowicze с полволоки: от Юрия весеннего до Юрия осеннего (русских) мужчина 3 дня в неделю с конями или волами и женщина 3 дня пешо; от Юрия осеннего до весеннего зимой мужчина 3, женщина 2 дня панщины. Wieś Jaczonki/Iaconki(?) Ciągła: мужчина зимой и летом 3 дня, женщина 2 дня; с начала жнива до окончания поля женщины по 3 дня в неделю с серпами. Гвалтов (толок) 6 за лето по старому обычаю для обеих деревень; подводы в дальнюю дорогу засчитываются вместо панщины; стróż tygodniowy поочерёдно и стороживка с каждой хаты, починка гребель прудов и мостов с помощью кунічных(?) и бояр. Wieś Jaczonki Kunicznii(?): кроме чинша и дякла летом до жнива сенокос и возка хмеля по 2 дня в неделю + 6 гвалтов (зачёркнута строка «Ze Wsi Pruców(?) Bojarowe»). Wieś Kaszkanów Boiarowie: чинш и подрощизну платят, подводы до Минска или равной дороги. Arędownicy во Wsi Jaczonce платят чинш, описанный при деревне. Ziemianie всех застенков платят чинш и подрощизну не по грунту (не измерен), а по оценке; ездят с листами на близкую дорогу. Срок уплаты всех чиншей и подрощизны — около св. Мартина римского (11 XI) во двор Samuelowski; podymne двумя ратами (декабрьская «Xbrowa» и мартовская), двор относит его в Канцелярию по старым квитам. Персональные льготы: Sawaszczey(?) Makas(?) из Bałamutowicz освобождена от белоголовской панщины как одинокая с малым дитём до русского Рождества за 10 зл.; Chwiesko(?) Koziel(?) из Jaczonki, рыбак, служит лишь 2 дня; Iwan Rabieka(?) из Jaczonki, ciągły, взят на дегтярство для Скарба в Zamek Koydanowski, от панщины освобождён.","Sawascey(?) Makas(?) (Wieś Bałamutowicze, odynoki y dziecię mało, płaci 10 zł); Chwiesko(?) Koziel(?) / Kozieło(?) (Wieś Jaczonki, Rybak); Iwan Rabieka(?) (Wieś Jaczonka Ciągła, do Dziachciarstwa do Zamku Koydanowskiego)"
+1765,17,Dalsze Opisanie Powinności Włości Samuelowskiey,"Продолжение повинностей. Ziemianie: z Zascianku Ładyków(?) Teodor Miastowski(?) — стрелец, экскупирован к Zamek Koydanowski, от чинша освобождён, платит только подрощизну; z Zascianków Tomaszewicze y Bochonów Samuel Maciejowski и Matyasz Bochan экскупированы к лесничеству, свободны от всякой платы и повинностей; z Zascianku Rabuniewicze Hryhory Sipowicz, Chorąży Ziemiański(?), свободен от чинша и подрощизны. Ловы всякого зверя и гоны бобровые экскупированы к Zamek Koydanowski; на облавы вся волость и земяне nemine excepto выходить обязаны. Вся Puszcza Samuelowska экскупирована к Zamek Koydanowski, кроме дров на опал и дворных нужд; звериные остепы и деревья бортные (makszowe?) — sub custodia лесничих. Нижняя половина листа пуста; подписей нет. Номер листа: карандашом «17», чернилами «18» (зачёркнуто?).","Teodor Miastowski(?) (Zascianek Ładyków(?), Strzelec do Zamku Koydanowskiego); Samuel Maciejowski (Zascianek Tomaszewicze y Bochonów, do Leśnictwa); Matyasz Bochan (Zascianek Tomaszewicze y Bochonów, do Leśnictwa); Hryhory Sipowicz (Zascianek Rabuniewicze, Chorąży Ziemiański(?))"
+1765,18,Summaryusz Roczney Intraty Maiętności Samuelowa tak Gotowych Pieniędzy Jako też y Różney Importancyi przychodzącey,"Годовой доход имения Samuelów (зл./гр.). Чинш с грунтов волочных из деревень и застенков с морговым и подрощизной — 2136 зл. 3 2/3 гр. Podymne на год 332 зл. 27 1/3 гр.: в Канцелярию Grodz[ką] Miń[ską](?) 160 зл., остаток 172 зл. 27 гр. экскупирован в Скарб на Zamek Koydanowski (в итог не внесено). Аренда корчмы Woyrowskiey(?) — 600 зл.; корчмы Jaczońska (1000 зл.) и Ucewska(?) (160 зл.) экскупированы к Zamek Koydanowski. Такса дворной крещенции (засева) на текущий 1766 г., «we dwa ziarna»: рожь 30 бочек по 32 фл. = 1920; ярка 1 б. = 64; пшеница 1 1/4 1/8 б. по 64 = 176; ячмень 7 б. по 36 = 504; овёс 21 б. по 28 = 1176; гречка 5 2/4 б. по 28 = 308; горох 1 б. = 64; бобы 1/8 1/16 = 12; семя льняное 1/4 1/8 = 24; конопля 1/16 = 4 зл. 15 гр.; «Pęki(?)» — из дворной крещенции 2 камня и даровой из волости 185 фунтов (=4 1/2 камня 5 ф.), всего 6 1/2 камня 5 ф. по 17 зл. 3 гр. = 113 зл. 7 2/3 1/6 гр.; огороды дворные (овощи, огурцы, капуста, лук-дымка, сахарный горох, хмель) = 100; сено 800 возов по 2 фл. 15 гр. = 2000. Summa in unum 9201 зл. 26 1/3 1/6 гр. (сходится). Дякло и др. дани из Bałamutowicz и Jaczonki: рожь 13 2/4 1/8 б., овёс 9 1/4(?) б., каплунов 37, яиц 6 коп 10 шт., грибов 37 коп, драниц 18 1/2 коп; за выпас 56 голов скота по 15 гр. = 28 зл.; за 4 шнура грунта, розданного подданным Bałamutowicz, по 2 тынфа = 10 зл. 4 гр. — всё это экскупировано в Скарб Zamku Koydanowskiego. Мёд половичный не указан, экскупирован к Zamek Koydanowski (подбор осенью при присутствии видзы замка); солома и плевы на корм дворного скота в таксу не включены. Подписей нет."
+1785,54,"Arendowńicy y Ziemianie Płacą Czynsz o S[więtym] Marcinie podług wyrażenia w Liniach oraz po Groszu od Każdego Złotego Kwitowego daią. Reperacya Dróg, Mostow, Grobel y Upustow przez tychże Ziemian wedle dawnego Zwyczaiu Utrzymywane bydz powinne, Czego Chorąży Sipowicz dostrzegać obowiązanym będzie o[p]roc(?) tych ktory nad Czynsz za wolność osobno opłacaią. Ocalenie Granic do Folwarku Samuelowa Należnych przez tychże Ziemian Utrzymywane bydź powinne. Wiecey do żadney Powinności nad przepis Takowy Ziemianie pociąganemi od JmPana Tenutora bydź niemaią, ostrzega się. Podymne do Zamku Koydanowskiego Excypowane Zasciankami w Czerwcu(?) przed nastepuiącą Rattą Septembrową Każdego Roku niezawodnie podług Kwitow wnosić maią, oraz Arendarze Propinacya Ratami dwiema. Boiarowie w Kaszkanach Mieszkaiące Czynsz Płacą wedle wyrażenia w Liniach z Podroszczyzną, Groszowe od samego tylko Czynszu daią, y z Listem na Rok o mil Trzydzieście(?) jeździć obowiązani podług Karty od W[ielmożne]go Ad[ministrato]ra(?) Komissarza Nieświzkiego y Approbaty Wielm[ożney] Brygitty z Zawiszów Kmarowey(?) Żyżemskiey(?) Podczaszyney y Pisarzowey Grodzkiey Minskiey, Podtencras Zastawney Possessorki Folwarku Samuelowa wydaney y służącey.","Арендаторы и земяне застенков платят чинш на св. Мартина (11 ноября) в размере, указанном в строках таблицы, и сверх того «грошовое» — по 1 грошу с каждого квитанционного злотого. Те же земяне по давнему обычаю обязаны чинить дороги, мосты, плотины (гребли) и спуски (упусты); надзирать за этим поручено хорунжему Сиповичу (в таблице Rabuniewicze № 9 «Hryhory Sypowicz», освобождён от чинша — Liber); исключение(?) — те, кто сверх чинша особо платит за «вольность». Земяне также обязаны охранять границы фольварка Самуэлево; к иным повинностям сверх этой росписи тенутор их привлекать не вправе. Подымное в Койдановский замок, выплачиваемое за застенки, вносится ежегодно в июне(?) перед сентябрьской ратой, исправно по квитанциям; арендаторы платят «пропинацию» двумя ратами. Бояре, живущие в Кашканах, платят чинш с подрощизной согласно строкам, грошовое — только с самого чинша, и обязаны ездить с письмами (почтовая гоньба) до 30(?) миль в год по карте (документу), выданной вельможным администратором(?)-комиссаром Несвижским и утверждённой Бригиттой из Завишей, по мужу(?) Кмаровой(?)/Жижемской(?), подчашиной и писаровой гродской минской, в то время залоговой посессоркой фольварка Самуэлево.","Sipowicz — Chorąży, надзор за ремонтом дорог и мостов (= Hryhory Sypowicz, Rabuniewicze № 9); JmPan Tenutor — держатель (тенутор) имения Самуэлево, без имени; W[ielmożny] Ad[ministrato]r(?) Komissarz Nieświeski — выдал «карту» о повинностях бояр Кашкан; Brygitta z Zawiszów Kmarowa(?) Żyżemska(?) — Podczaszyna y Pisarzowa Grodzka Minska, «podtencras» (в то время) залоговая посессорка фольварка Самуэлево; утвердила карту"
+1785,55 (лев.),Druga Strona,"Подзаголовок внутри списка Wieś Jaczaka между дв. 15 и 16: «другая сторона» (деревни, улицы). Нумерация дворов продолжается (16–23)."
+1785,56 (лев.),[1] morg jeden do Pustoszy należy,"Вертикальная приписка вдоль графы Morgi/Pręty в Wieś Bałamutowicze (на уровне дв. 2–5), начинается сразу после «1» морга дв. 2: один морг принадлежит к пустоши (Pustosz). Морг при этом учтён в Latus (2 морга 27 прутов) и в платеже «z Morgów».","Wasil Makas — дв. 2, 1 морг 5 прутов (вероятно, к нему относится приписка)"
+1785,57 (лев.),Powinność Ciągłych do Folwarku Samuelowa należących,"Тяглые деревень Jaczonka и Bałamutowicze с полволоки «siedzibnego» грунта чинша не платят, а отбывают барщину 4 дня в неделю и 6 «гвалтов» до жатвы (2 со сприжаем, 4 пеших), когда в семье достаточно работников, освобождая одного человека для караула от огня. Одна подводная дорога в год не далее 12 миль, а в Минск — по надобности, также в счёт барщины (засчитывая дни в пути). Сторожа поочерёдно отбывают в фольварке Samuelów недельно (сторож и сторожиха). Дякло: жито и овёс по четверти комиссарской меры в 18 цеховых гарнцев, полкопы драниц с хаты на ремонт фольварочных построек; птица (каплуны), яйца, грибы — в замок Койдановский (эксцептованы), мёд половинный — тоже в Койданов, подбирается при присланном видзе под угрозой утраты пчёл. С приёмов и моргов платят чинш как земяне, по инвентарю. Тяглые, ушедшие из Jaczonki на земянство, при уплате чинша обязаны летом по 12 дней пешего гвалта с хаты по одному человеку. Арендовники в Jaczaki на крестьянских пустошах платят только наложенное и к другим повинностям не привлекаются, но не должны бросать строения и уходить без оставления хозяина. Подымное в Койдановский замок — перед сентябрьской ратой, по квитам, вместе с арендовниками. Приписка другим почерком: хотя записана одна дорога на 12 миль, ссылаясь на «право» — одна дорога до Вильны, а прочие по указанному — до Prytam(?) и Минска в счёт барщины, пока не будет составлен (?) новый инвентарь.","Jaczonka / Jaczaki, Bałamutowicze — деревни; Folwark Samuelów — фольварк; Zamek Koydanowski — получатель птицы, яиц, грибов, мёда, подымного; Mińsk, Wilno — направления подводных дорог; Prytam(?) — место в приписке, чтение неуверенно"
+
+## Sheet name: Находки
+ID,Показывать,Вид,Дата,Источник,Ярлык RU,Ярлык BE,Ярлык EN,Текст RU,Текст BE,Текст EN,Полный текст RU,Полный текст BE,Полный текст EN
+SMV-F-01,да,факт,1765–1785,"AGAD 1/354/0/25/3654, стр. 14; AGAD 1/354/0/25/3655, стр. 52",Хрысты — это Жаки,Хрысты — гэта Жакі,Chrysty is Żaki,"В 1765 году застенок называется Хрысты и в нём живут Роман, Элиаш и Анджей Жаковичи; через двадцать лет те же люди записаны в застенке Жаки как Жаки.","У 1765 годзе засценак называецца Хрысты і ў ім жывуць Раман, Эліяш і Анджэй Жаковічы; праз дваццаць гадоў тыя ж людзі запісаныя ў засценку Жакі як Жакі.","In 1765 the hamlet is called Chrysty and is home to Roman, Eliasz and Andrzej Żakowicz; twenty years later the same men are recorded in the hamlet of Żaki under the surname Żak."
+SMV-F-02,да,факт,1765,"AGAD 1/354/0/25/3654, стр. 17",Пуща для Койдановского замка,Пушча для Койданаўскага замка,A forest for Kojdanava castle,"Вся Самуэлевская пуща, ловы всякого зверя и бобровые гоны были «экскупированы» к Койдановскому замку Радзивиллов; на облавы обязана была выходить вся волость и земяне без исключения.","Уся Самуэлеўская пушча, ловы ўсякага звера і бабровыя гоны былі «экскупаваныя» да Койданаўскага замка Радзівілаў; на аблавы павінна была выходзіць уся воласць і зямяне без выключэння.","The entire Samuelewo forest, the hunting of all game and the beaver hunts were reserved for the Radziwiłłs’ Kojdanava castle; the whole district and the landholding gentry, without exception, had to turn out for battues."
+SMV-F-03,да,факт,1765,"AGAD 1/354/0/25/3654, стр. 7",Три корчмы,Тры карчмы,Three taverns,"У имения было три дворные корчмы: в Войровке с мельницей и пивоварней, в Яченке с пивоварней и мельницей на речке Зелень (?) и корчма «Утеха» по дороге на Бахаревичи.","У маёнтка былі тры дворныя карчмы: у Вайроўцы з млынам і броварам, у Яценцы з броварам і млынам на рачулцы Зелень (?) і карчма «Уцеха» па дарозе на Бахарэвічы.","The estate had three manorial taverns: at Vajroŭka with a mill and brewery, at Jačonka with a brewery and a mill on the stream Zieleń (?), and the “Uciecha” tavern on the road to Bacharevičy."
+SMV-F-04,да,факт,1766,"AGAD 1/354/0/25/3654, стр. 18",Доход имения,Даход маёнтка,The estate’s income,"По Суммариушу на 1766 год имение приносило 9201 злотый 26½ гроша в год; одна аренда яченской корчмы давала 1000 злотых, но шла в Койдановский замок.","Па Сумарыушу на 1766 год маёнтак прыносіў 9201 злоты 26½ гроша ў год; адна арэнда яценскай карчмы давала 1000 злотых, але ішла ў Койданаўскі замак.","According to the summary for 1766, the estate brought in 9,201 złoty 26½ groszy a year; the lease of the Jačonka tavern alone yielded 1,000 złoty, but it went to Kojdanava castle."
+SMV-F-05,да,факт,1765–1785,"AGAD 1/354/0/25/3654, стр. 16; AGAD 1/354/0/25/3655, стр. 57",Барщина выросла,Паншчына вырасла,More labour service,В 1765 году тяглый мужчина из Баламутовичей отрабатывал три дня в неделю; по инвентарю 1785–1791 годов тяглые Яченки и Баламутовичей отбывали уже четыре дня в неделю и шесть «гвалтов» до жатвы.,У 1765 годзе цяглы мужчына з Баламутавічаў адпрацоўваў тры дні на тыдзень; па інвентары 1785–1791 гадоў цяглыя Яценкі і Баламутавічаў адбывалі ўжо чатыры дні на тыдзень і шэсць «гвалтаў» да жніва.,In 1765 a draught-holding man from Bałamutavičy owed three days of labour a week; by the inventory of 1785–1791 the draught peasants of Jačonka and Bałamutavičy owed four days a week plus six “gwałty” before the harvest.
+SMV-F-06,да,факт,1785,"AGAD 1/354/0/25/3655, стр. 54",Бояре-почтальоны,Баяры-паштальёны,Boyar couriers,"Бояре из Кашкан, кроме чинша, обязаны были возить письма — до 30 (?) миль в год по распоряжению несвижского администратора.","Баяры з Кашкан, акрамя чынша, павінны былі вазіць лісты — да 30 (?) міль у год па загадзе нясвіжскага адміністратара.","Besides paying rent, the boyars of Kaškany had to carry letters — up to 30 (?) miles a year, as ordered by the Nieśwież administrator."
+SMV-F-07,да,факт,1785,"AGAD 1/354/0/25/3655, стр. 54",Чинш на святого Мартина,Чынш на святога Марціна,Rent on St Martin’s Day,"Земяне застенков платили чинш на святого Мартина (11 ноября) и сверх того по грошу с каждого злотого, а по давнему обычаю чинили дороги, мосты, гребли и упусты.","Зямяне засценкаў плацілі чынш на святога Марціна (11 лістапада) і звыш таго па грошу з кожнага злотага, а па даўнім звычаі чынілі дарогі, масты, грэблі і ўпусты.","The hamlet gentry paid their rent on St Martin’s Day (11 November) plus one grosz for every złoty, and by old custom repaired the roads, bridges, dams and sluices."
+SMV-F-08,да,факт,1765–1785,"AGAD 1/354/0/25/3654, стр. 17; AGAD 1/354/0/25/3655, стр. 54",Хорунжий Сипович,Харунжы Сіповіч,Standard-bearer Sipowicz,Хорунжий Григорий Сипович из Рабуневичей освобождён от чинша в обоих инвентарях; в 1785 году ему поручен надзор за ремонтом дорог и мостов.,Харунжы Рыгор Сіповіч з Рабуневічаў вызвалены ад чынша ў абодвух інвентарах; у 1785 годзе яму даручаны нагляд за рамонтам дарог і мастоў.,Standard-bearer Hryhory Sipowicz of Rabuniewicze is exempt from rent in both inventories; in 1785 he was put in charge of road and bridge repairs.
+SMV-F-09,да,факт,1765,"AGAD 1/354/0/25/3654, стр. 17",Стрелец и лесники,Стралец і ляснікі,An archer and foresters,"Земянин Теодор Мястовский (?) из Ладык служил стрельцом при Койдановском замке, а Самуэль Мацеевский и Матиаш Бохан из Томашевичей — при лесничестве; все они были освобождены от чинша.","Зямянін Тэадор Мястоўскі (?) з Ладык служыў стральцом пры Койданаўскім замку, а Самуэль Мацееўскі і Мацяш Бохан з Тамашэвічаў — пры лясніцтве; усе яны былі вызваленыя ад чынша.","The landholder Teodor Miastowski (?) of Ładyki served as an archer at Kojdanava castle, and Samuel Maciejowski and Matyasz Bochan of Tomaszowicze as foresters; all were exempt from rent."
+SMV-F-10,да,факт,1785,"AGAD 1/354/0/25/3655, стр. 55–56",Хозяйство Яченки,Гаспадарка Яценкі,The Jačonka farms,"В 1785 году в Яченке 35 крестьянских дворов, у которых 52 вола, 36 коней, 37 коров и 136 овец.","У 1785 годзе ў Яценцы 35 сялянскіх двароў, у якіх 52 валы, 36 коней, 37 кароў і 136 авечак.","In 1785 Jačonka had 35 peasant households, owning 52 oxen, 36 horses, 37 cows and 136 sheep."
+SMV-F-11,да,факт,1765–1785,подсчёт по инвентарям,Что в индексе,Што ў індэксе,What the index holds,"В инвентаре 1765 года записаны только мужчины — 297 человек; в 1785 году у крестьян Яченки и Баламутовичей записаны семьи целиком, многие с возрастом, а у земян — только держатели: всего 381 человек.","У інвентары 1765 года запісаныя толькі мужчыны — 297 чалавек; у 1785 годзе ў сялян Яценкі і Баламутавічаў запісаныя сем'і цалкам, многія з узростам, а ў зямян — толькі трымальнікі: усяго 381 чалавек.","The 1765 inventory lists only men — 297 people; in 1785 the peasants of Jačonka and Bałamutavičy are listed with whole families, many with ages, while for the gentry only the holders are named: 381 people in all."
+
+## Sheet name: Описание
+Поле,RU,BE,EN
+Название,Самуэлево (инвентари),Самуэлева (інвентары),Samuelewo (inventories)
+Подзаголовок,Инвентари имения 1765 и 1785 годов · Игуменский повет,Інвентары маёнтка 1765 і 1785 гадоў · Ігуменскі павет,Estate inventories of 1765 and 1785 · Ihumien district
+Описание,"Имение Самуэлево Радзивиллов, приписанное к Койдановскому замку: деревни Яченка, Баламутовичи и Кашканы и около двадцати застенков земян (Корма, Томашевичи, Жаки, Рабуневичи и другие). Индекс объединяет два инвентаря из архива Радзивиллов в Варшаве — 1765/1766 и 1785 годов (по обложке дела — 1791). В них поименно перечислены хозяева и семьи, их земля, скот и повинности, а также корчмы и доходы имения.","Маёнтак Самуэлева Радзівілаў, прыпісаны да Койданаўскага замка: вёскі Яценка, Баламутавічы і Кашканы і каля дваццаці засценкаў зямян (Корма, Тамашэвічы, Жакі, Рабуневічы і іншыя). Індэкс аб'ядноўвае два інвентары з архіва Радзівілаў у Варшаве — 1765/1766 і 1785 гадоў (па вокладцы справы — 1791). У іх пайменна пералічаны гаспадары і сем'і, іх зямля, жывёла і павіннасці, а таксама карчмы і даходы маёнтка.","The Radziwiłł estate of Samuelewo, attached to Kojdanava castle: the villages of Jačonka, Bałamutavičy and Kaškany and some twenty hamlets of landholding gentry (Korma, Tomaszowicze, Żaki, Rabuniewicze and others). The index combines two inventories from the Radziwiłł archive in Warsaw — of 1765/1766 and of 1785 (dated 1791 on the file cover). They list heads of household and families by name, with their land, livestock and duties, as well as the estate’s taverns and income."
+Подпись к графику,инвентари 1765 и 1785 годов,інвентары 1765 і 1785 гадоў,inventories of 1765 and 1785
+
+## Sheet name: Источники
+"Архив, шифр",Документ,Годы,Листы / кадры,Записей в индексе,Сканы онлайн
+"AGAD, 1/354/0/25/3654 (Archiwum Warszawskie Radziwiłłów, dz. XXV, sygn. 3654)","Inwentarz Maiętności Samuelowa (Włość Samuelowska), 1765/1766: подворный список деревень Баламутовичи, Яченка, Кашканы и застенков земян; описание корчем, посевов, повинностей, Summaryusz доходов на 1766 г.",1765–1766,стр. инв. 7–18; кадры 6–11,жители 297
+"AGAD, 1/354/0/25/3655 (Archiwum Radziwiłłów, dz. XXV, sygn. 3655)","Инвентарь имения Самуэлево (по обложке — 1791 г.): «Regestr Osiadłości Ziemian w Zasciankach Samuelowskich … do opłaty Czynszu na Rok 1785» и «Opisanie Poddaństwa do Samuelowa należących» (деревни Яченка и Баламутовичи), с повинностями.",1785 (обл. 1791),стр. инв. 52–57; кадры 8–13,жители 381
