@@ -278,7 +278,8 @@
       const km = kmBetween(v, pc), min = Math.max(5, Math.round(km / 4.5 * 60 / 5) * 5), h = Math.floor(min / 60), m = min % 60;
       const tm = LANG === 'en' ? (h ? `${h} h ${m ? m + ' min' : ''}` : `${m} min`) : LANG === 'be' ? (h ? `${h} гадз ${m ? m + ' хв' : ''}` : `${m} хв`) : (h ? `${h} ч ${m ? m + ' мин' : ''}` : `${m} мин`);
       const d = km < 10 ? km.toFixed(1).replace('.', LANG === 'en' ? '.' : ',') : Math.round(km);
-      walk = `<span class="walk">${esc((LANG === 'en' ? `to the church ≈ ${d} km in a straight line · about ${tm.trim()} on foot` : LANG === 'be' ? `да храма ≈ ${d} км па прамой · каля ${tm.trim()} пешшу` : `до храма ≈ ${d} км по прямой · около ${tm.trim()} пешком`))}</span>`;
+      const tt = LANG === 'en' ? 'in a straight line, at 4.5 km/h' : LANG === 'be' ? 'па прамой, 4,5 км/гадз' : 'по прямой, 4,5 км/ч';
+      walk = `<span class="walk" title="${esc(tt)}">${esc(LANG === 'en' ? `${d} km to the church · ≈ ${tm.trim()} on foot` : LANG === 'be' ? `да храма ${d} км · ≈ ${tm.trim()} пешшу` : `до храма ${d} км · ≈ ${tm.trim()} пешком`)}</span>`;
     }
     const lstStat = last && last.m == null && last.f == null;
     const stats = last ? `<dl class="stats">${(lstStat ? [['hh', last.households], ['recsW', last.n]] : [['hh', last.households], ['men', last.m], ['women', last.f]]).map(([k, n]) => `<div><dt>${esc(t(k))}</dt><dd>${n == null ? '—' : Number(n).toLocaleString('ru-RU')}</dd></div>`).join('')}</dl>
