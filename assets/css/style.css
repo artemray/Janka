@@ -541,3 +541,11 @@ tr.fixing td { background: #FFF4D6; }
 }
 @media (min-width: 900px) and (max-width: 1279px) { .site-head:has(.acct-coins) .brand small { display: none; } }
 @media (min-width: 900px) and (max-width: 1140px) { .brand small { display: none; } }
+.wal { scroll-margin-top: 16px; }
+/* аккаунт: кошелёк справа от карточки (решение автора 28.11), на узком экране — под ней */
+.acct-cols { display: grid; grid-template-columns: minmax(0, 640px) minmax(0, 420px); gap: 24px; align-items: start; }
+.acct-cols .acct-main { max-width: none; }
+#acct-wallet .wal { margin-top: 0; position: sticky; top: 16px; }
+@media (max-width: 1000px) { .acct-cols { grid-template-columns: minmax(0, 640px); } #acct-wallet .wal { margin-top: 16px; position: static; } #acct-wallet { order: 1; } }
+.wal-bal { font-size: 19px !important; }
+.wal-bal .wal-l { display: block; margin: 0 0 4px; }

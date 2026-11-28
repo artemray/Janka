@@ -81,9 +81,10 @@ function headCoins(m) {
     if (box) box.innerHTML = '';
     if (!u || !u.emailVerified) { headCoins(null); if (u && box) box.innerHTML = `<section class="acct-card wal" id="wallet"><h2>${esc(S.title)}</h2><p class="mem-none">${esc(S.verify)}</p></section>`; return; }
     if (box) box.innerHTML = `<section class="acct-card wal" id="wallet"><h2>${esc(S.title)}</h2><p class="mem-none">${esc(S.load)}</p></section>`;
+    if (box && location.hash === '#wallet') box.scrollIntoView({ block: 'start' });
     try {
       const [m] = await Promise.all([getMe(u.uid, !!box), box ? loadNames() : null]);
-      headCoins(m); if (box) draw(box, m);
+      headCoins(m); if (box) { draw(box, m); if (location.hash === '#wallet') box.scrollIntoView({ block: 'start' }); }
     } catch (e) { if (box) box.querySelector('.mem-none').textContent = S.err; }
   });
 })();
