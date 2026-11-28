@@ -165,7 +165,7 @@
       try { itogi = (await fromSheet(d, 'Итоги', 'Ревизия', d.csv.itogi)).filter((r) => inDoc(d, r)); } catch (e) {}
       try { fams = await fromSheet(d, 'Фамилии', 'Фамилия (норм.)', d.csv.familii); } catch (e) {}
     } else {
-      try { dvory = (await fromSheet(d, 'Дворы', 'Запись (дословно)', d.csv.dvory)).filter((r) => inDoc(d, r) && isMain(d, r)); } catch (e) {}
+      try { dvory = (await fromSheet(d, 'Дворы', 'Двор', d.csv.dvory)).filter((r) => inDoc(d, r) && isMain(d, r)); } catch (e) {}
     }
     if (d !== cur) return;
     /* итоги */
@@ -197,11 +197,12 @@
     $('dvory').hidden = !dvory.length;
     if (dvory.length) {
       $('dv-sum').textContent = `${L3('Записи дворов дословно', 'Запісы двароў даслоўна', 'Household entries verbatim')} (${dvory.length})`;
-      const GR = ['Графы (земля, скот, повинности)', 'Сведения'].find((k) => dvory.some((r) => r[k])), PV = Object.keys(dvory[0]).find((k) => /^В инвентаре/.test(k) && dvory.some((r) => r[k]));
+      const CNT = dvory.some((r) => r['Всего душ (источник)'] || r['Взрослых']); /* инвентарь Дукоры: взрослые, сыновья, дочери */
+      const GR = CNT ? 'Души' : ['Графы (земля, скот, повинности)', 'Сведения'].find((k) => dvory.some((r) => r[k])), PV = Object.keys(dvory[0]).find((k) => /^В инвентаре/.test(k) && dvory.some((r) => r[k]));
       const gr = !!GR, pv = !!PV;
       const lf = (r) => [r['Лист'], r['Кадр / снимок'] && L3('кадр ', 'кадр ', 'fr. ') + r['Кадр / снимок'], r['Стр. инв.'] && L3('с. ', 'с. ', 'p. ') + r['Стр. инв.']].filter(Boolean).join(' · ');
-      $('dv-head').innerHTML = `<tr><th>${esc(L3('Двор', 'Двор', 'Household'))}</th><th>${esc(L3('Глава', 'Гаспадар', 'Head'))}</th><th>${esc(L3('Запись в инвентаре', 'Запіс у інвентары', 'Entry in the inventory'))}</th>${gr ? `<th>${esc(GR === 'Сведения' ? L3('Сведения', 'Звесткі', 'Notes') : L3('Земля, скот, повинности', 'Зямля, жывёла, павіннасці', 'Land, livestock, dues'))}</th>` : ''}${pv ? `<th>${esc(PV.replace(/ \(.*\)$/, ''))}</th>` : ''}<th>${esc(L3('Лист', 'Ліст', 'Folio'))}</th></tr>`;
-      $('dv-body').innerHTML = dvory.map((r) => `<tr><td class="num">${esc(r['Двор'])}</td><td class="nowrap">${esc(r['Глава (норм.)'] || r['Глава'])}${r['Категория'] ? `<span class="hhn">${esc(r['Категория'])}</span>` : ''}</td><td class="raw">${esc(r['Запись (дословно)'])}</td>${gr ? `<td style="font-size:12px">${esc(r[GR])}</td>` : ''}${pv ? `<td style="font-size:12px">${esc(r[PV])}</td>` : ''}<td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(lf(r))}</td></tr>`).join('');
+      $('dv-head').innerHTML = `<tr><th>${esc(L3('Двор', 'Двор', 'Household'))}</th><th>${esc(L3('Глава', 'Гаспадар', 'Head'))}</th><th>${esc(L3('Запись в инвентаре', 'Запіс у інвентары', 'Entry in the inventory'))}</th>${gr ? `<th>${esc(GR === 'Души' ? L3('Взрослых · сыновей · дочерей = всего', 'Дарослых · сыноў · дачок = усяго', 'Adults · sons · daughters = total') : GR === 'Сведения' ? L3('Сведения', 'Звесткі', 'Notes') : L3('Земля, скот, повинности', 'Зямля, жывёла, павіннасці', 'Land, livestock, dues'))}</th>` : ''}${pv ? `<th>${esc(PV.replace(/ \(.*\)$/, ''))}</th>` : ''}<th>${esc(L3('Лист', 'Ліст', 'Folio'))}</th></tr>`;
+      $('dv-body').innerHTML = dvory.map((r) => `<tr><td class="num">${esc(r['Двор'])}</td><td class="nowrap">${esc(r['Глава (норм.)'] || r['Глава'])}${r['Категория'] ? `<span class="hhn">${esc(r['Категория'])}</span>` : ''}</td><td class="raw">${esc(r['Запись (дословно)'] || r['Запись (как в источнике)'])}</td>${gr ? `<td style="font-size:12px">${esc(GR === 'Души' ? [r['Взрослых'], r['Сыновей'], r['Дочерей']].map((x) => x || '–').join(' · ') + (r['Всего душ (источник)'] ? ' = ' + r['Всего душ (источник)'] : '') : r[GR])}</td>` : ''}${pv ? `<td style="font-size:12px">${esc(r[PV])}</td>` : ''}<td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(lf(r))}</td></tr>`).join('');
     }
     /* описания из инвентаря (корчмы, повинности, доходы) — общие для всего документа */
     let op = [];
@@ -261,6 +262,7 @@
       : inv
       ? [L3('Двор', 'Двор', 'Household'), L3('Как написано', 'Як напісана', 'As written'), L3('Имя и фамилия (польск.)', 'Імя і прозвішча (польск.)', 'Name (Polish form)'), L3('Отношение к главе', 'Адносіны да гаспадара', 'Relation to head'), L3('Лет', 'Гадоў', 'Age'), L3('Лист', 'Ліст', 'Folio')]
       : [L3('Двор', 'Двор', 'Household'), L3('Фамилия (как в сказке)', 'Прозвішча (як у казцы)', 'Surname (as written)'), L3('Имя и отчество', 'Імя і імя па бацьку', 'Name and patronymic'), L3('Родство', 'Сваяцтва', 'Relation'), L3('Лет', 'Гадоў', 'Age'), L3('Год рожд. (расч.)', 'Год нар. (разл.)', 'Born (calc.)'), L3('Польская страница', 'Польская старонка', 'Polish page'), L3('Лист', 'Ліст', 'Folio')];
+    if (inv && !recs.some((r) => r.age)) cols[4] = L3('Пол', 'Пол', 'Sex');
     if (hasPrev) cols.splice(5, 0, L3('Прежн. ревизия', 'Папярэдняя рэвізія', 'Previous revision'));
     $('thead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
     let prev = null;

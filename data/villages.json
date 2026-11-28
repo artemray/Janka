@@ -8170,6 +8170,391 @@
   }
  },
  {
+  "id": "dukora",
+  "name": {
+   "ru": "Дукора",
+   "be": "Дукора",
+   "en": "Dukora"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 53.669655,
+  "lng": 27.953768,
+  "parish": "dukora-ilinskaja",
+  "revisions": [
+   {
+    "key": "duk-1745",
+    "year": 1745,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1745",
+     "be": "інв. 1745",
+     "en": "inv. 1745"
+    },
+    "state": "indexed",
+    "n": 157,
+    "households": 32,
+    "m": 81,
+    "f": 74
+   }
+  ],
+  "page": true,
+  "alt": "Дукора Дукора Dukora Dukora Dukora"
+ },
+ {
+  "id": "pudzick",
+  "name": {
+   "ru": "Пудицк",
+   "be": "Пудзіцк",
+   "en": "Pudzick"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.645148,
+  "lng": 28.099326,
+  "parish": "dukora-ilinskaja",
+  "revisions": [
+   {
+    "key": "duk-1745",
+    "year": 1745,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1745",
+     "be": "інв. 1745",
+     "en": "inv. 1745"
+    },
+    "state": "indexed",
+    "n": 211,
+    "households": 40,
+    "m": 108,
+    "f": 99
+   }
+  ],
+  "page": true,
+  "alt": "Пудицк Пудзіцк Pudzick Pudziczek Старый Двор Стары Двор Stary Dvor"
+ },
+ {
+  "id": "zurauka",
+  "name": {
+   "ru": "Журавка",
+   "be": "Жураўка",
+   "en": "Žuraŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.646065,
+  "lng": 28.005405,
+  "parish": "dukora-ilinskaja",
+  "revisions": [
+   {
+    "key": "duk-1745",
+    "year": 1745,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1745",
+     "be": "інв. 1745",
+     "en": "inv. 1745"
+    },
+    "state": "indexed",
+    "n": 209,
+    "households": 42,
+    "m": 111,
+    "f": 96
+   }
+  ],
+  "page": true,
+  "alt": "Журавка Жураўка Žuraŭka Żorawki Жоровка Жораўка Žoraŭka"
+ },
+ {
+  "id": "charevicy",
+  "name": {
+   "ru": "Харевичи",
+   "be": "Харэвічы",
+   "en": "Charevičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.683106,
+  "lng": 27.940963,
+  "parish": "dukora-ilinskaja",
+  "revisions": [
+   {
+    "key": "duk-1745",
+    "year": 1745,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1745",
+     "be": "інв. 1745",
+     "en": "inv. 1745"
+    },
+    "state": "indexed",
+    "n": 103,
+    "households": 18,
+    "m": 54,
+    "f": 48
+   }
+  ],
+  "page": true,
+  "alt": "Харевичи Харэвічы Charevičy Charewicze"
+ },
+ {
+  "id": "karavajeva",
+  "name": {
+   "ru": "Короваево",
+   "be": "Караваева",
+   "en": "Karavajeva"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.638153,
+  "lng": 27.859997,
+  "parish": "dukora-ilinskaja",
+  "revisions": [
+   {
+    "key": "duk-1745",
+    "year": 1745,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1745",
+     "be": "інв. 1745",
+     "en": "inv. 1745"
+    },
+    "state": "indexed",
+    "n": 227,
+    "households": 46,
+    "m": 118,
+    "f": 109
+   }
+  ],
+  "page": true,
+  "alt": "Короваево Караваева Karavajeva Karawajow Караваево Karawajów"
+ },
+ {
+  "id": "drycyn",
+  "name": {
+   "ru": "Дричин",
+   "be": "Дрычын",
+   "en": "Dryčyn"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.570808,
+  "lng": 27.977966,
+  "parish": "dukora-ilinskaja",
+  "revisions": [
+   {
+    "key": "duk-1745",
+    "year": 1745,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1745",
+     "be": "інв. 1745",
+     "en": "inv. 1745"
+    },
+    "state": "indexed",
+    "n": 293,
+    "households": 56,
+    "m": 162,
+    "f": 130
+   }
+  ],
+  "page": true,
+  "alt": "Дричин Дрычын Dryčyn Drycyna"
+ },
+ {
+  "id": "matarova",
+  "name": {
+   "ru": "Моторово",
+   "be": "Матарова",
+   "en": "Matarova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.739971,
+  "lng": 27.861589,
+  "parish": "dukora-ilinskaja",
+  "revisions": [
+   {
+    "key": "duk-1745",
+    "year": 1745,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1745",
+     "be": "інв. 1745",
+     "en": "inv. 1745"
+    },
+    "state": "indexed",
+    "n": 55,
+    "households": 9,
+    "m": 26,
+    "f": 28
+   }
+  ],
+  "page": true,
+  "alt": "Моторово Матарова Matarova Matarowa Матарова"
+ },
+ {
+  "id": "marcybiliski",
+  "name": {
+   "ru": "Марцибилишки",
+   "be": "Марцыбілішкі",
+   "en": "Marcybiliški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.782662,
+  "lng": 27.847562,
+  "parish": "dukora-ilinskaja",
+  "revisions": [
+   {
+    "key": "duk-1745",
+    "year": 1745,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1745",
+     "be": "інв. 1745",
+     "en": "inv. 1745"
+    },
+    "state": "indexed",
+    "n": 169,
+    "households": 28,
+    "m": 94,
+    "f": 75
+   }
+  ],
+  "page": true,
+  "alt": "Марцибилишки Марцыбілішкі Marcybiliški Marcybieliszki часть Луговой Слободы частка Лугавой Слабады part of Luhavaja Słabada"
+ },
+ {
+  "id": "turec",
+  "name": {
+   "ru": "Турец",
+   "be": "Турэц",
+   "en": "Turec"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.66152,
+  "lng": 28.08354,
+  "parish": "dukora-ilinskaja",
+  "revisions": [
+   {
+    "key": "duk-1745",
+    "year": 1745,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1745",
+     "be": "інв. 1745",
+     "en": "inv. 1745"
+    },
+    "state": "indexed",
+    "n": 130,
+    "households": 23,
+    "m": 68,
+    "f": 61
+   }
+  ],
+  "page": true,
+  "alt": "Турец Турэц Turec Turzec"
+ },
+ {
+  "id": "slabada-baravaja",
+  "name": {
+   "ru": "Слобода Боровая",
+   "be": "Слабада Баравая",
+   "en": "Słabada Baravaja"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.728493,
+  "lng": 27.792881,
+  "parish": "dukora-ilinskaja",
+  "revisions": [
+   {
+    "key": "duk-1745",
+    "year": 1745,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1745",
+     "be": "інв. 1745",
+     "en": "inv. 1745"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": 3,
+    "m": 8,
+    "f": 8
+   }
+  ],
+  "page": true,
+  "alt": "Слобода Боровая Слабада Баравая Słabada Baravaja Słoboda Borowa Сининки Сінінкі Sininki"
+ },
+ {
+  "id": "piaski-dukora",
+  "name": {
+   "ru": "Пяски",
+   "be": "Пяскі",
+   "en": "Piaski"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.717403,
+  "lng": 27.806962,
+  "parish": "dukora-ilinskaja",
+  "revisions": [
+   {
+    "key": "duk-1745",
+    "year": 1745,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1745",
+     "be": "інв. 1745",
+     "en": "inv. 1745"
+    },
+    "state": "indexed",
+    "n": 34,
+    "households": 6,
+    "m": 18,
+    "f": 16
+   }
+  ],
+  "page": true,
+  "alt": "Пяски Пяскі Piaski Piaski"
+ },
+ {
   "id": "sapatnica",
   "name": {
    "ru": "Сапотница",

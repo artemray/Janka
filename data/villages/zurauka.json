@@ -1,0 +1,287 @@
+{
+ "id": "zurauka",
+ "name": {
+  "ru": "Журавка",
+  "be": "Жураўка",
+  "en": "Žuraŭka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dukora-ilinskaja",
+ "alt": "Журавка Жураўка Žuraŭka Żorawki Жоровка Жораўка Žoraŭka",
+ "nameNow": {
+  "ru": "Жоровка",
+  "be": "Жораўка",
+  "en": "Žoraŭka"
+ },
+ "docs": [
+  {
+   "key": "duk-1745",
+   "type": "inventory",
+   "sheet": "11mnRhcL8V7AWh5-HlEa4y6o_vv9oL4o4SKHmrBjExfc",
+   "title": {
+    "ru": "Инвентарь имения Дукора",
+    "be": "Інвентар маёнтка Дукора",
+    "en": "Dukora estate inventory"
+   },
+   "subtitle": {
+    "ru": "Инвентарь имения 1745 года · Минский повет",
+    "be": "Інвентар маёнтка 1745 года · Мінскі павет",
+    "en": "Estate inventory of 1745 · Minsk district"
+   },
+   "description": {
+    "ru": "Инвентарь имения Дукора 1745 года: подворный список местечка Дукора и деревень Пудицк, Журавка, Харевичи, Короваево, Дричин, Моторово, Марцибилишки, Турец, Слобода Боровая и Пяски. При каждом дворе записаны хозяин, жена и дети по именам и число взрослых, сыновей и дочерей — всего 304 двора и около 1600 душ.",
+    "be": "Інвентар маёнтка Дукора 1745 года: падворны спіс мястэчка Дукора і вёсак Пудзіцк, Жураўка, Харэвічы, Караваева, Дрычын, Маторава, Марцыбілішкі, Турэц, Слабада Баравая і Пяскі. Пры кожным двары запісаны гаспадар, жонка і дзеці па імёнах і колькасць дарослых, сыноў і дачок — усяго 304 двары і каля 1600 душ.",
+    "en": "The 1745 inventory of the Dukora estate: a household list of the town of Dukora and the villages of Pudzick, Žuraŭka, Charevičy, Karavajeva, Dryčyn, Matorava, Marcybilishki, Turec, Słabada Baravaja and Piaski. For each household it names the head, his wife and children and gives the number of adults, sons and daughters — 304 households and about 1,600 souls in all."
+   },
+   "csv": {
+    "zhiteli": "data/docs/duk-1745/zhiteli.csv",
+    "dvory": "data/docs/duk-1745/dvory.csv",
+    "mesta": "data/docs/duk-1745/mesta.csv"
+   },
+   "finds": [
+    {
+     "kind": "record",
+     "date": "1745",
+     "source": "Инвентарь имения Дукора 1745, л. 10об",
+     "tag": {
+      "ru": "Вдова и двенадцать детей",
+      "be": "Удава і дванаццаць дзяцей",
+      "en": "A widow and twelve children"
+     },
+     "text": {
+      "ru": "Самый большой двор инвентаря — у вдовы Анны Сысойковой в Марцибилишках: при ней восемь сыновей и четыре дочери, всего 13 душ.",
+      "be": "Самы вялікі двор інвентара — у ўдавы Ганны Сысойкавай у Марцыбілішках: пры ёй восем сыноў і чатыры дачкі, усяго 13 душ.",
+      "en": "The largest household in the inventory belonged to the widow Anna Sysojkova in Marcybilishki: eight sons and four daughters, 13 souls in all."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1745",
+     "source": "Инвентарь имения Дукора 1745, лл. 3–12, подсчёт по инвентарю",
+     "tag": {
+      "ru": "Тридцать одна вдова",
+      "be": "Трыццаць адна ўдава",
+      "en": "Thirty-one widows"
+     },
+     "text": {
+      "ru": "31 двор из 304 возглавляет вдова — в нём записан один взрослый, и это женщина. Ещё в 26 дворах хозяин — вдовец.",
+      "be": "31 двор з 304 узначальвае ўдава — у ім запісаны адзін дарослы, і гэта жанчына. Яшчэ ў 26 дварах гаспадар — удавец.",
+      "en": "Of 304 households, 31 were headed by widows, with a single adult recorded, a woman. In another 26 the head was a widower."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1745",
+     "source": "Инвентарь имения Дукора 1745, лл. 8–9об",
+     "tag": {
+      "ru": "Мазаники в Дричине",
+      "be": "Мазанікі ў Дрычыне",
+      "en": "The Mazaniks of Dryčyn"
+     },
+     "text": {
+      "ru": "В Дричине 12 из 56 дворов — Мазаники (Mazanik, Mazanikow). Эта фамилия числится в Дричине и в ревизской сказке 1811 года.",
+      "be": "У Дрычыне 12 з 56 двароў — Мазанікі (Mazanik, Mazanikow). Гэтае прозвішча лічыцца ў Дрычыне і ў рэвізскай казцы 1811 года.",
+      "en": "In Dryčyn 12 of the 56 households were Mazaniks (Mazanik, Mazanikow); the surname is still recorded in Dryčyn in the revision list of 1811."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1745",
+     "source": "Инвентарь имения Дукора 1745, лл. 4–4а",
+     "tag": {
+      "ru": "Деревня Ананичей",
+      "be": "Вёска Ананічаў",
+      "en": "A village of Ananičs"
+     },
+     "text": {
+      "ru": "В Пудицке 11 из 40 дворов записаны под фамилией Ананич.",
+      "be": "У Пудзіцку 11 з 40 двароў запісаны пад прозвішчам Ананіч.",
+      "en": "In Pudzick 11 of the 40 households were recorded under the surname Ananič."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1745",
+     "source": "Инвентарь имения Дукора 1745, лл. 4а об–5об; ревизская сказка 1816",
+     "tag": {
+      "ru": "Фамилии через 70 лет",
+      "be": "Прозвішчы праз 70 гадоў",
+      "en": "Surnames seventy years on"
+     },
+     "text": {
+      "ru": "Фамилии Журавки 1745 года — Поворотный, Шмык, Немец, Тарловский, Красногира, Окулич, Боско — через семьдесят лет, в ревизской сказке 1816 года, есть в той же деревне.",
+      "be": "Прозвішчы Жураўкі 1745 года — Паваротны, Шмык, Немец, Тарлоўскі, Красногіра, Акуліч, Боска — праз семдзесят гадоў, у рэвізскай казцы 1816 года, ёсць у той жа вёсцы.",
+      "en": "The Žuraŭka surnames of 1745 — Pavarotny, Šmyk, Niemiec, Tarłoŭski, Krasnahira, Akulič, Bosko — are found in the same village seventy years later, in the revision list of 1816."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1745",
+     "source": "Инвентарь имения Дукора 1745, лл. 3–3об, 8–9об",
+     "tag": {
+      "ru": "Деревня больше местечка",
+      "be": "Вёска большая за мястэчка",
+      "en": "A village bigger than the town"
+     },
+     "text": {
+      "ru": "В местечке Дукора записано 32 двора и 158 душ, а в деревне Дричин — 56 дворов и 293 души.",
+      "be": "У мястэчку Дукора запісана 32 двары і 158 душ, а ў вёсцы Дрычын — 56 двароў і 293 душы.",
+      "en": "The town of Dukora had 32 households and 158 souls, while the village of Dryčyn had 56 households and 293."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1745",
+     "source": "Инвентарь имения Дукора 1745, л. 5об",
+     "tag": {
+      "ru": "Четверо взрослых",
+      "be": "Чацвёра дарослых",
+      "en": "Four adults"
+     },
+     "text": {
+      "ru": "Единственный двор, где записано четверо взрослых, — Пётр Чартик в Журавке: всего 8 душ. Чартики живут в Журавке и в 1816 году.",
+      "be": "Адзіны двор, дзе запісана чацвёра дарослых, — Пётр Чарцік у Жураўцы: усяго 8 душ. Чарцікі жывуць у Жураўцы і ў 1816 годзе.",
+      "en": "The only household with four adults was that of Piotr Čarcik in Žuraŭka, 8 souls in all; the Čarciks still lived in Žuraŭka in 1816."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1745",
+     "source": "Инвентарь имения Дукора 1745, лл. 3–12, подсчёт по инвентарю",
+     "tag": {
+      "ru": "Пять душ на двор",
+      "be": "Пяць душ на двор",
+      "en": "Five souls per household"
+     },
+     "text": {
+      "ru": "В среднем на двор приходилось около пяти душ (5,3); 21 двор насчитывал девять душ и больше.",
+      "be": "У сярэднім на двор прыпадала каля пяці душ (5,3); 21 двор налічваў дзевяць душ і больш.",
+      "en": "On average a household had about five souls (5.3); 21 households had nine or more."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "Шифр не установлен (микрофильм FamilySearch; кадры со штампом «Повреждения от воды»; на полях архивная пометка «52 … Innocenty(?)»)",
+     "doc": "Инвентарь имения Дукора 1745 г.: местечко Дукора и деревни Пудицк, Журавка, Харевичи, Короваево, Дричин, Моторово, Марцибилишки, Турец, Слобода Боровая, Пяски — подворный список с числом взрослых, сыновей и дочерей.",
+     "years": "1745",
+     "leaves": "лл. 3–12 (с оборотами, есть л. 4а)",
+     "records": "жители 1604",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/duk-1745-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/duk-1745/zhiteli.csv"
+    }
+   ],
+   "year": "1745",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Żorawki"
+    ],
+    "main": [
+     "Żorawki"
+    ]
+   },
+   "findKeys": {
+    "mine": [
+     "Журавк"
+    ],
+    "all": [
+     "Дукор",
+     "Пудицк",
+     "Журавк",
+     "Харевич",
+     "Короваев",
+     "Дричин",
+     "Моторов",
+     "Марцибилишк",
+     "Турец",
+     "Турц",
+     "Слобод",
+     "Пяск"
+    ]
+   },
+   "siblings": [
+    "dukora",
+    "pudzick",
+    "zurauka",
+    "charevicy",
+    "karavajeva",
+    "drycyn",
+    "matarova",
+    "marcybiliski",
+    "turec",
+    "slabada-baravaja",
+    "piaski-dukora"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": {
+    "as": "Wieś Żorawki",
+    "match": "Журавка — ныне Жоровка",
+    "status": "по автору",
+    "leaves": "4а об, 5, 5об",
+    "prev": "",
+    "link": ""
+   }
+  }
+ ]
+}

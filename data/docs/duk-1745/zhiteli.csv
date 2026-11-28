@@ -1,0 +1,1605 @@
+ID,Год,Населённый пункт,Двор,Как написано,Имя (польск.),Фамилия (в записи),Фамилия двора (рус.),Отношение к главе,Пол,Лист,Проверено
+DUK-I-0001,1745,Dukora,1,Iwan,Jan,Sienczuk,Сенчук,глава,М,3
+DUK-I-0002,1745,Dukora,1,Juliana,Julianna,,Сенчук,жена,Ж,3
+DUK-I-0003,1745,Dukora,1,Siemjon(?),Szymon (?),,Сенчук,сын,М,3
+DUK-I-0004,1745,Dukora,1,Harasim,Gerazym,,Сенчук,сын,М,3
+DUK-I-0005,1745,Dukora,1,Andrey,Andrzej,,Сенчук,сын,М,3
+DUK-I-0006,1745,Dukora,1,Tossa,Antonina,,Сенчук,дочь,Ж,3
+DUK-I-0007,1745,Dukora,2,Chrystina,Krystyna,,,глава; вдова,Ж,3
+DUK-I-0008,1745,Dukora,2,Kirik,Cyryk,,,сын,М,3
+DUK-I-0009,1745,Dukora,2,Anna,Anna,,,дочь,Ж,3
+DUK-I-0010,1745,Dukora,2,Juliana,Julianna,,,дочь,Ж,3
+DUK-I-0011,1745,Dukora,3,Matrona,Matrona,Dmitrowiczowa,Дмитрович,глава; вдова,Ж,3
+DUK-I-0012,1745,Dukora,3,Ławrenti,Wawrzyniec,,Дмитрович,сын,М,3
+DUK-I-0013,1745,Dukora,3,Demian,Damian,,Дмитрович,сын,М,3
+DUK-I-0014,1745,Dukora,3,Stefan,Stefan,,Дмитрович,сын,М,3
+DUK-I-0015,1745,Dukora,3,Kondrat,Kondrat,,Дмитрович,сын,М,3
+DUK-I-0016,1745,Dukora,3,Jewsey,Euzebiusz,,Дмитрович,сын,М,3
+DUK-I-0017,1745,Dukora,3,Anastazyja,Anastazja,,Дмитрович,дочь,Ж,3
+DUK-I-0018,1745,Dukora,3,Darja,Daria,,Дмитрович,дочь,Ж,3
+DUK-I-0019,1745,Dukora,3,Maksim(?),Maksym (?),,Дмитрович,сын,М,3
+DUK-I-0020,1745,Dukora,3,Tedor,Teodor,,Дмитрович,сын,М,3
+DUK-I-0021,1745,Dukora,3,Metania,Melania,,Дмитрович,дочь,Ж,3
+DUK-I-0022,1745,Dukora,4,Jewdokia,Eudokia,Bielawska(?),Белявский (?),глава; вдова,Ж,3
+DUK-I-0023,1745,Dukora,4,Hryszka,Grzegorz,,Белявский (?),сын,М,3
+DUK-I-0024,1745,Dukora,4,Pawieł,Paweł,,Белявский (?),сын,М,3
+DUK-I-0025,1745,Dukora,4,Darja,Daria,,Белявский (?),дочь,Ж,3
+DUK-I-0026,1745,Dukora,4,Marja,Maria,,Белявский (?),дочь,Ж,3
+DUK-I-0027,1745,Dukora,4,Józef,Józef,,Белявский (?),сын,М,3
+DUK-I-0028,1745,Dukora,4,Jewmin,,,Белявский (?),сын,М,3
+DUK-I-0029,1745,Dukora,4,Jekim,Joachim,,Белявский (?),сын,М,3
+DUK-I-0030,1745,Dukora,5,Danila,Daniel,Babowski(?),Бабовский (?),глава,М,3
+DUK-I-0031,1745,Dukora,5,Jewdokia,Eudokia,,Бабовский (?),жена,Ж,3
+DUK-I-0032,1745,Dukora,5,Markian,Marcjan,,Бабовский (?),сын,М,3
+DUK-I-0033,1745,Dukora,5,Ameljan,Emilian,,Бабовский (?),сын,М,3
+DUK-I-0034,1745,Dukora,5,Awdij,,,Бабовский (?),сын,М,3
+DUK-I-0035,1745,Dukora,5,Katrina,Katarzyna,,Бабовский (?),дочь,Ж,3
+DUK-I-0036,1745,Dukora,5,Matrona,Matrona,,Бабовский (?),дочь,Ж,3
+DUK-I-0037,1745,Dukora,6,Michałka,Michał,Kiszkow(?),Кишков (?),глава,М,3
+DUK-I-0038,1745,Dukora,6,Jewdakia,Eudokia,,Кишков (?),жена,Ж,3
+DUK-I-0039,1745,Dukora,6,Theodor,Teodor,,Кишков (?),сын,М,3
+DUK-I-0040,1745,Dukora,7,Matwij,Mateusz,Dunczyk,Дунчик,глава; вдовец,М,3
+DUK-I-0041,1745,Dukora,7,Zacharja,Zachariasz,,Дунчик,сын,М,3
+DUK-I-0042,1745,Dukora,7,Paraska,Paraskewa,,Дунчик,дочь,Ж,3
+DUK-I-0043,1745,Dukora,7,Chadosia(?),Teodozja (?),,Дунчик,дочь,Ж,3
+DUK-I-0044,1745,Dukora,7,Łukierja,Glikeria,,Дунчик,дочь,Ж,3
+DUK-I-0045,1745,Dukora,7,Astap,Eustachy,,Дунчик,сын,М,3
+DUK-I-0046,1745,Dukora,7,Harasim,Gerazym,,Дунчик,сын,М,3
+DUK-I-0047,1745,Dukora,8,Jermoł,Hermolaus,Dunczyk,Дунчик,глава,М,3
+DUK-I-0048,1745,Dukora,8,Paładja,Pelagia,,Дунчик,жена,Ж,3
+DUK-I-0049,1745,Dukora,8,Jas,Jan,,Дунчик,сын,М,3
+DUK-I-0050,1745,Dukora,8,Jewdokia,Eudokia,,Дунчик,дочь,Ж,3
+DUK-I-0051,1745,Dukora,9,Michałka,Michał,Łaszkow,Лашков,глава,М,3
+DUK-I-0052,1745,Dukora,9,Marja,Maria,,Лашков,жена,Ж,3
+DUK-I-0053,1745,Dukora,10,Jakow,Jakub,Siwczyk,Сивчик,глава; вдовец,М,3
+DUK-I-0054,1745,Dukora,10,Jermoł,Hermolaus,,Сивчик,сын,М,3
+DUK-I-0055,1745,Dukora,10,Anna,Anna,,Сивчик,дочь,Ж,3
+DUK-I-0056,1745,Dukora,10,Anna,Anna,,Сивчик,дочь,Ж,3
+DUK-I-0057,1745,Dukora,11,Samus,Samuel,Siwczyk,Сивчик,глава,М,3
+DUK-I-0058,1745,Dukora,11,Matrona,Matrona,,Сивчик,жена,Ж,3
+DUK-I-0059,1745,Dukora,11,Ihnat,Ignacy,,Сивчик,сын,М,3
+DUK-I-0060,1745,Dukora,11,Marja,Maria,,Сивчик,дочь,Ж,3
+DUK-I-0061,1745,Dukora,12,Martin,Marcin,Dunczyk,Дунчик,глава,М,3
+DUK-I-0062,1745,Dukora,12,Anastazja,Anastazja,,Дунчик,жена,Ж,3
+DUK-I-0063,1745,Dukora,12,Leonty,Leoncjusz,,Дунчик,сын,М,3
+DUK-I-0064,1745,Dukora,12,Marja,Maria,,Дунчик,дочь,Ж,3
+DUK-I-0065,1745,Dukora,13,Hryszka,Grzegorz,Dunczyk,Дунчик,глава,М,3
+DUK-I-0066,1745,Dukora,13,Fedora,Teodora,,Дунчик,жена,Ж,3
+DUK-I-0067,1745,Dukora,13,Achrim,Efrem,,Дунчик,сын,М,3
+DUK-I-0068,1745,Dukora,13,Kirik,Cyryk,,Дунчик,сын,М,3
+DUK-I-0069,1745,Dukora,13,Taras,Taras,,Дунчик,сын,М,3
+DUK-I-0070,1745,Dukora,13,Jermoł,Hermolaus,,Дунчик,сын,М,3
+DUK-I-0071,1745,Dukora,13,Samus,Samuel,,Дунчик,сын,М,3
+DUK-I-0072,1745,Dukora,13,Tatjana,Tacjana,,Дунчик,дочь,Ж,3
+DUK-I-0073,1745,Dukora,14,Jewfrosinia,Eufrozyna,Azaricha,Азар,глава; вдова,Ж,3
+DUK-I-0074,1745,Dukora,14,Iwan,Jan,,Азар,сын,М,3
+DUK-I-0075,1745,Dukora,14,Paraska,Paraskewa,,Азар,дочь,Ж,3
+DUK-I-0076,1745,Dukora,14,M…,,,Азар,ребёнок,,3
+DUK-I-0077,1745,Dukora,15,Wasil,Bazyli,Azar,Азар,глава,М,3
+DUK-I-0078,1745,Dukora,15,Katrina,Katarzyna,,Азар,жена,Ж,3
+DUK-I-0079,1745,Dukora,15,Ahafia,Agata,,Азар,дочь,Ж,3
+DUK-I-0080,1745,Dukora,15,Roman,Roman,,Азар,сын,М,3
+DUK-I-0081,1745,Dukora,15,M…(?),,,Азар,сын,М,3
+DUK-I-0082,1745,Dukora,15,Anna,Anna,,Азар,дочь,Ж,3
+DUK-I-0083,1745,Dukora,15,Tatjana,Tacjana,,Азар,дочь,Ж,3
+DUK-I-0084,1745,Dukora,16,Ławrin,Wawrzyniec,Łukaszonak,Лукашонак,глава,М,3
+DUK-I-0085,1745,Dukora,16,Anna,Anna,,Лукашонак,жена,Ж,3
+DUK-I-0086,1745,Dukora,16,Baris,Borys,,Лукашонак,сын,М,3
+DUK-I-0087,1745,Dukora,16,Marja,Maria,,Лукашонак,дочь,Ж,3
+DUK-I-0088,1745,Dukora,17,Jakow,Jakub,Łukaszenak,Лукашенак,глава,М,3об
+DUK-I-0089,1745,Dukora,17,Jewdokia,Eudokia,,Лукашенак,жена,Ж,3об
+DUK-I-0090,1745,Dukora,17,Iwan,Jan,,Лукашенак,сын,М,3об
+DUK-I-0091,1745,Dukora,17,Jewdokia,Eudokia,,Лукашенак,дочь,Ж,3об
+DUK-I-0092,1745,Dukora,18(?),Illa,Eliasz,Łukaszenak,Лукашенак,глава,М,3об
+DUK-I-0093,1745,Dukora,18(?),Marina,Marina,,Лукашенак,жена,Ж,3об
+DUK-I-0094,1745,Dukora,18(?),Lewon,Leon,,Лукашенак,сын,М,3об
+DUK-I-0095,1745,Dukora,18(?),Agata,Agata,,Лукашенак,дочь,Ж,3об
+DUK-I-0096,1745,Dukora,20,Kondrat,Kondrat,Łukaszenak,Лукашенак,глава,М,3об
+DUK-I-0097,1745,Dukora,20,Irina,Irena,,Лукашенак,жена,Ж,3об
+DUK-I-0098,1745,Dukora,20,Stecha,Stefania,,Лукашенак,дочь,Ж,3об
+DUK-I-0099,1745,Dukora,21,Sak,Izaak,Dmitrowicz,Дмитрович,глава,М,3об
+DUK-I-0100,1745,Dukora,21,Jewhenia,Eugenia,,Дмитрович,жена,Ж,3об
+DUK-I-0101,1745,Dukora,21,Gabriel,Gabriel,,Дмитрович,сын,М,3об
+DUK-I-0102,1745,Dukora,21,Jan,Jan,,Дмитрович,сын,М,3об
+DUK-I-0103,1745,Dukora,22,Samus,Samuel,Lindzyk(?),Линдзык (?),глава,М,3об
+DUK-I-0104,1745,Dukora,22,Fedora,Teodora,,Линдзык (?),жена,Ж,3об
+DUK-I-0105,1745,Dukora,22,Sałamia,Salomea,,Линдзык (?),дочь,Ж,3об
+DUK-I-0106,1745,Dukora,22,Stecha,Stefania,,Линдзык (?),дочь,Ж,3об
+DUK-I-0107,1745,Dukora,23,Pałucha,Pelagia,Kulicka(?),Кулицкий (?),глава; вдова,Ж,3об
+DUK-I-0108,1745,Dukora,23,Sidor,Izydor,,Кулицкий (?),сын,М,3об
+DUK-I-0109,1745,Dukora,23,Siemjon,Szymon,,Кулицкий (?),сын,М,3об
+DUK-I-0110,1745,Dukora,23,Hryszka,Grzegorz,,Кулицкий (?),сын,М,3об
+DUK-I-0111,1745,Dukora,23,Roman,Roman,,Кулицкий (?),сын,М,3об
+DUK-I-0112,1745,Dukora,23,Fedora,Teodora,,Кулицкий (?),дочь,Ж,3об
+DUK-I-0113,1745,Dukora,23,Paładia,Pelagia,,Кулицкий (?),дочь,Ж,3об
+DUK-I-0114,1745,Dukora,24,Akzusia(?),,Kulicka(?),Кулицкий (?),глава; вдова,Ж,3об
+DUK-I-0115,1745,Dukora,24,Matheusz,Mateusz,,Кулицкий (?),сын,М,3об
+DUK-I-0116,1745,Dukora,24,Moysey,Mojżesz,,Кулицкий (?),сын,М,3об
+DUK-I-0117,1745,Dukora,24,Thomasz,Tomasz,,Кулицкий (?),сын,М,3об
+DUK-I-0118,1745,Dukora,24,Tosia,Antonina,,Кулицкий (?),дочь,Ж,3об
+DUK-I-0119,1745,Dukora,24,Anna,Anna,,Кулицкий (?),дочь,Ж,3об
+DUK-I-0120,1745,Dukora,25,Demid,Diomedes,Srośik(?),Сросьик (?),глава; вдовец,М,3об
+DUK-I-0121,1745,Dukora,25,Wasil,Bazyli,,Сросьик (?),сын,М,3об
+DUK-I-0122,1745,Dukora,25,Zosia,Zofia,,Сросьик (?),дочь,Ж,3об
+DUK-I-0123,1745,Dukora,26,Kozma,Kosma,Masłalik(?),Маслалик (?),глава,М,3об
+DUK-I-0124,1745,Dukora,26,Paraska,Paraskewa,,Маслалик (?),жена,Ж,3об
+DUK-I-0125,1745,Dukora,26,Petr,Piotr,,Маслалик (?),сын,М,3об
+DUK-I-0126,1745,Dukora,26,Ahafia,Agata,,Маслалик (?),дочь,Ж,3об
+DUK-I-0127,1745,Dukora,27,Ławrin,Wawrzyniec,Rybak,Рыбак,глава,М,3об
+DUK-I-0128,1745,Dukora,27,Theodora,Teodora,,Рыбак,жена,Ж,3об
+DUK-I-0129,1745,Dukora,27,Iwa(?),,,Рыбак,ребёнок,,3об
+DUK-I-0130,1745,Dukora,27,Pjotr,Piotr,,Рыбак,сын,М,3об
+DUK-I-0131,1745,Dukora,27,Chadosia(?),Teodozja (?),,Рыбак,дочь,Ж,3об
+DUK-I-0132,1745,Dukora,27,Łuca(?),Łucja (?),,Рыбак,дочь,Ж,3об
+DUK-I-0133,1745,Dukora,28,Tosia,Antonina,Szastowiczka(?),Шастовичка (?),глава; вдова,Ж,3об
+DUK-I-0134,1745,Dukora,28,Pjotr,Piotr,,Шастовичка (?),сын,М,3об
+DUK-I-0135,1745,Dukora,28,Jewdokia,Eudokia,,Шастовичка (?),дочь,Ж,3об
+DUK-I-0136,1745,Dukora,29,Szef(?),,Medwiecki,Медвецкий,глава,М,3об
+DUK-I-0137,1745,Dukora,29,Fewronia,Febronia,,Медвецкий,жена,Ж,3об
+DUK-I-0138,1745,Dukora,29,Iwan,Jan,,Медвецкий,сын,М,3об
+DUK-I-0139,1745,Dukora,29,Juliana,Julianna,,Медвецкий,дочь,Ж,3об
+DUK-I-0140,1745,Dukora,30,Theodor,Teodor,Korniewicz,Корневич,глава,М,3об
+DUK-I-0141,1745,Dukora,30,Justina,Justyna,,Корневич,жена,Ж,3об
+DUK-I-0142,1745,Dukora,30,Marja,Maria,,Корневич,дочь,Ж,3об
+DUK-I-0143,1745,Dukora,30,Symon,Szymon,,Корневич,сын,М,3об
+DUK-I-0144,1745,Dukora,31,Jakow,Jakub,Starecczak(?),Старецчак (?),глава,М,3об
+DUK-I-0145,1745,Dukora,31,Ahafia,Agata,,Старецчак (?),жена,Ж,3об
+DUK-I-0146,1745,Dukora,31,Maxim,Maksym,,Старецчак (?),сын,М,3об
+DUK-I-0147,1745,Dukora,31,Anna,Anna,,Старецчак (?),дочь,Ж,3об
+DUK-I-0148,1745,Dukora,31,Marja,Maria,,Старецчак (?),дочь,Ж,3об
+DUK-I-0149,1745,Dukora,31,Anastazyja,Anastazja,,Старецчак (?),дочь,Ж,3об
+DUK-I-0150,1745,Dukora,31,Tatjana,Tacjana,,Старецчак (?),дочь,Ж,3об
+DUK-I-0151,1745,Dukora,32,Hryszka,Grzegorz,Kawal,Коваль,глава,М,3об
+DUK-I-0152,1745,Dukora,32,Katrina,Katarzyna,,Коваль,жена,Ж,3об
+DUK-I-0153,1745,Dukora,33,Alexij,Aleksy,Podhorny,Подгорный,глава,М,3об
+DUK-I-0154,1745,Dukora,33,Anna,Anna,,Подгорный,жена,Ж,3об
+DUK-I-0155,1745,Dukora,33,Pilip,Filip,,Подгорный,сын,М,3об
+DUK-I-0156,1745,Dukora,33,Jewsey,Euzebiusz,,Подгорный,сын,М,3об
+DUK-I-0157,1745,Dukora,33,Ahapa,Agata,,Подгорный,дочь,Ж,3об
+DUK-I-0158,1745,Pudziczek,1,Iwan,Jan,Ananicz,Ананич,глава; вдовец,М,4
+DUK-I-0159,1745,Pudziczek,1,Astap,Eustachy,,Ананич,сын,М,4
+DUK-I-0160,1745,Pudziczek,1,Prosia,Eufrozyna,,Ананич,дочь,Ж,4
+DUK-I-0161,1745,Pudziczek,1,Paraska,Paraskewa,,Ананич,дочь,Ж,4
+DUK-I-0162,1745,Pudziczek,1,Marja,Maria,,Ананич,дочь,Ж,4
+DUK-I-0163,1745,Pudziczek,2,Michał,Michał,Ananicz,Ананич,глава,М,4
+DUK-I-0164,1745,Pudziczek,2,Tosia,Antonina,,Ананич,жена,Ж,4
+DUK-I-0165,1745,Pudziczek,2,Jesip,Józef,,Ананич,сын,М,4
+DUK-I-0166,1745,Pudziczek,2,Jakow,Jakub,,Ананич,сын,М,4
+DUK-I-0167,1745,Pudziczek,2,Jurka,Jerzy,,Ананич,сын,М,4
+DUK-I-0168,1745,Pudziczek,2,Awdziucha,Eudokia,,Ананич,дочь,Ж,4
+DUK-I-0169,1745,Pudziczek,3,Hapon,Agaton,Ananicz,Ананич,глава; вдовец,М,4
+DUK-I-0170,1745,Pudziczek,3,Jakow,Jakub,,Ананич,сын,М,4
+DUK-I-0171,1745,Pudziczek,3,Tiszka,,,Ананич,сын,М,4
+DUK-I-0172,1745,Pudziczek,3,Jacku(?),Jan (?),,Ананич,сын,М,4
+DUK-I-0173,1745,Pudziczek,3,Natała,Natalia,,Ананич,дочь,Ж,4
+DUK-I-0174,1745,Pudziczek,3,Matrona,Matrona,,Ананич,дочь,Ж,4
+DUK-I-0175,1745,Pudziczek,3,Marja,Maria,,Ананич,дочь,Ж,4
+DUK-I-0176,1745,Pudziczek,3,Chwiedora,Teodora,,Ананич,дочь,Ж,4
+DUK-I-0177,1745,Pudziczek,4,Pilip,Filip,Ananicz,Ананич,глава,М,4
+DUK-I-0178,1745,Pudziczek,4,Łuca,Łucja,,Ананич,жена,Ж,4
+DUK-I-0179,1745,Pudziczek,4,Kondrat,Kondrat,,Ананич,сын,М,4
+DUK-I-0180,1745,Pudziczek,4,Mikita,Nikita,,Ананич,сын,М,4
+DUK-I-0181,1745,Pudziczek,4,Silka,Sylwester,,Ананич,сын,М,4
+DUK-I-0182,1745,Pudziczek,4,Kulina,Akulina,,Ананич,дочь,Ж,4
+DUK-I-0183,1745,Pudziczek,4,Ananiciłona(?),,,Ананич,ребёнок,,4
+DUK-I-0184,1745,Pudziczek,5,Danila,Daniel,Pyt,Пыт,глава,М,4
+DUK-I-0185,1745,Pudziczek,5,Tosia,Antonina,,Пыт,жена,Ж,4
+DUK-I-0186,1745,Pudziczek,5,Symon,Szymon,,Пыт,сын,М,4
+DUK-I-0187,1745,Pudziczek,6,Silka,Sylwester,Ananicz,Ананич,глава,М,4
+DUK-I-0188,1745,Pudziczek,6,Roma(?),,,Ананич,член семьи (взрослый),,4
+DUK-I-0189,1745,Pudziczek,6,Dzienis,Dionizy,,Ананич,сын,М,4
+DUK-I-0190,1745,Pudziczek,6,Marja,Maria,,Ананич,дочь,Ж,4
+DUK-I-0191,1745,Pudziczek,6,Katrina,Katarzyna,,Ананич,дочь,Ж,4
+DUK-I-0192,1745,Pudziczek,6,Tatjana,Tacjana,,Ананич,дочь,Ж,4
+DUK-I-0193,1745,Pudziczek,6,Wasjuta,,,Ананич,дочь,Ж,4
+DUK-I-0194,1745,Pudziczek,6,Jakow,Jakub,,Ананич,сын,М,4
+DUK-I-0195,1745,Pudziczek,6,Miron,Miron,,Ананич,сын,М,4
+DUK-I-0196,1745,Pudziczek,7,Kirik,Cyryk,Pyt,Пыт,глава,М,4
+DUK-I-0197,1745,Pudziczek,7,Metania,Melania,,Пыт,жена,Ж,4
+DUK-I-0198,1745,Pudziczek,7,Niczypar,Nicefor,,Пыт,сын,М,4
+DUK-I-0199,1745,Pudziczek,7,Paładia,Pelagia,,Пыт,дочь,Ж,4
+DUK-I-0200,1745,Pudziczek,8,Apanas,Atanazy,Łołocin(?),Лолоцин (?),глава,М,4
+DUK-I-0201,1745,Pudziczek,8,Matrona,Matrona,,Лолоцин (?),жена,Ж,4
+DUK-I-0202,1745,Pudziczek,8,Patap,Potap,,Лолоцин (?),сын,М,4
+DUK-I-0203,1745,Pudziczek,8,Paraska,Paraskewa,,Лолоцин (?),дочь,Ж,4
+DUK-I-0204,1745,Pudziczek,9,Iwan,Jan,Ananicz,Ананич,глава,М,4
+DUK-I-0205,1745,Pudziczek,9,Matrona,Matrona,,Ананич,жена,Ж,4
+DUK-I-0206,1745,Pudziczek,9,Demian,Damian,,Ананич,сын,М,4
+DUK-I-0207,1745,Pudziczek,9,Marja,Maria,,Ананич,дочь,Ж,4
+DUK-I-0208,1745,Pudziczek,10,Hryszka,Grzegorz,Ananicz,Ананич,глава,М,4
+DUK-I-0209,1745,Pudziczek,10,Paraska,Paraskewa,,Ананич,жена,Ж,4
+DUK-I-0210,1745,Pudziczek,10,Hryszka,Grzegorz,,Ананич,сын,М,4
+DUK-I-0211,1745,Pudziczek,10,Nastazja,Anastazja,,Ананич,дочь,Ж,4
+DUK-I-0212,1745,Pudziczek,11,Łukasz,Łukasz,Ananicz,Ананич,глава,М,4
+DUK-I-0213,1745,Pudziczek,11,Natalia,Natalia,,Ананич,жена,Ж,4
+DUK-I-0214,1745,Pudziczek,11,Iwan,Jan,,Ананич,сын,М,4
+DUK-I-0215,1745,Pudziczek,11,Paraska,Paraskewa,,Ананич,дочь,Ж,4
+DUK-I-0216,1745,Pudziczek,12,Mina,Mina,Ananicz,Ананич,глава,М,4
+DUK-I-0217,1745,Pudziczek,12,Wasjuta,,,Ананич,жена,Ж,4
+DUK-I-0218,1745,Pudziczek,12,Chima,Eufemia,,Ананич,дочь,Ж,4
+DUK-I-0219,1745,Pudziczek,13,Dzienis,Dionizy,Ananicz,Ананич,глава,М,4
+DUK-I-0220,1745,Pudziczek,13,Nastazja,Anastazja,,Ананич,жена,Ж,4
+DUK-I-0221,1745,Pudziczek,13,Iwan,Jan,,Ананич,сын,М,4
+DUK-I-0222,1745,Pudziczek,13,Siemjon,Szymon,,Ананич,сын,М,4
+DUK-I-0223,1745,Pudziczek,13,Jacuk(?),Jan (?),,Ананич,сын,М,4
+DUK-I-0224,1745,Pudziczek,13,Niczypar,Nicefor,,Ананич,сын,М,4
+DUK-I-0225,1745,Pudziczek,13,Paraska,Paraskewa,,Ананич,дочь,Ж,4
+DUK-I-0226,1745,Pudziczek,13,Wiera,Wiera,,Ананич,дочь,Ж,4
+DUK-I-0227,1745,Pudziczek,14,Jewtuch,Eutychiusz,Ananicz,Ананич,глава,М,4
+DUK-I-0228,1745,Pudziczek,14,Jewdokia,Eudokia,,Ананич,жена,Ж,4
+DUK-I-0229,1745,Pudziczek,14,Anna,Anna,,Ананич,дочь,Ж,4
+DUK-I-0230,1745,Pudziczek,14,Jakow(?),Jakub (?),,Ананич,сын,М,4
+DUK-I-0231,1745,Pudziczek,15,Jewchim,Eutymiusz,Łohośka(?),Логоська (?),глава; вдовец,М,4
+DUK-I-0232,1745,Pudziczek,15,Stefan,Stefan,,Логоська (?),сын,М,4
+DUK-I-0233,1745,Pudziczek,15,Matwiey,Mateusz,,Логоська (?),сын,М,4
+DUK-I-0234,1745,Pudziczek,16,Piotr,Piotr,Paraskiewicz,Параскевич,глава,М,4
+DUK-I-0235,1745,Pudziczek,16,Paładia,Pelagia,,Параскевич,жена,Ж,4
+DUK-I-0236,1745,Pudziczek,16,Iwan,Jan,,Параскевич,сын,М,4
+DUK-I-0237,1745,Pudziczek,16,Jewhenia,Eugenia,,Параскевич,дочь,Ж,4
+DUK-I-0238,1745,Pudziczek,16,Janka,Jan,,Параскевич,сын,М,4
+DUK-I-0239,1745,Pudziczek,16,Anna,Anna,,Параскевич,дочь,Ж,4
+DUK-I-0240,1745,Pudziczek,17,Chwiedor,Teodor,Jakustow,Якустов,глава,М,4об
+DUK-I-0241,1745,Pudziczek,17,Fedora,Teodora,,Якустов,жена,Ж,4об
+DUK-I-0242,1745,Pudziczek,17,Alisey,Elizeusz,,Якустов,сын,М,4об
+DUK-I-0243,1745,Pudziczek,17,Prosia,Eufrozyna,,Якустов,дочь,Ж,4об
+DUK-I-0244,1745,Pudziczek,18,Ahafia,Agata,Prystupicha(?),Прыступиха (?),глава; вдова,Ж,4об
+DUK-I-0245,1745,Pudziczek,18,Ameljan,Emilian,,Прыступиха (?),сын,М,4об
+DUK-I-0246,1745,Pudziczek,18,Cimoch,Tymoteusz,,Прыступиха (?),сын,М,4об
+DUK-I-0247,1745,Pudziczek,18,Sat(?),,,Прыступиха (?),ребёнок,,4об
+DUK-I-0248,1745,Pudziczek,18,Silka,Sylwester,,Прыступиха (?),сын,М,4об
+DUK-I-0249,1745,Pudziczek,18,Łukeria,Glikeria,,Прыступиха (?),дочь,Ж,4об
+DUK-I-0250,1745,Pudziczek,18,Jewhenia,Eugenia,,Прыступиха (?),дочь,Ж,4об
+DUK-I-0251,1745,Pudziczek,19,Maxim,Maksym,Hryszka,Гришка,глава; вдовец,М,4об
+DUK-I-0252,1745,Pudziczek,19,Paładia,Pelagia,,Гришка,дочь,Ж,4об
+DUK-I-0253,1745,Pudziczek,19,Anastazja,Anastazja,,Гришка,дочь,Ж,4об
+DUK-I-0254,1745,Pudziczek,20,Iwan,Jan,Melnik,Мельник,глава,М,4об
+DUK-I-0255,1745,Pudziczek,20,Darja,Daria,,Мельник,жена,Ж,4об
+DUK-I-0256,1745,Pudziczek,20,Jan,Jan,,Мельник,сын,М,4об
+DUK-I-0257,1745,Pudziczek,20,Mikita,Nikita,,Мельник,сын,М,4об
+DUK-I-0258,1745,Pudziczek,20,Katrina,Katarzyna,,Мельник,дочь,Ж,4об
+DUK-I-0259,1745,Pudziczek,21,Chwiedor,Teodor,Nikanaw(?),Никанав (?),глава,М,4об
+DUK-I-0260,1745,Pudziczek,21,Paraska,Paraskewa,,Никанав (?),жена,Ж,4об
+DUK-I-0261,1745,Pudziczek,21,Kirik,Cyryk,,Никанав (?),сын,М,4об
+DUK-I-0262,1745,Pudziczek,21,Chima,Eufemia,,Никанав (?),дочь,Ж,4об
+DUK-I-0263,1745,Pudziczek,21,Xenia,Ksenia,,Никанав (?),дочь,Ж,4об
+DUK-I-0264,1745,Pudziczek,21,Katrina,Katarzyna,,Никанав (?),дочь,Ж,4об
+DUK-I-0265,1745,Pudziczek,22,Hawryła,Gabriel,Pszonka,Пшонка,глава,М,4об
+DUK-I-0266,1745,Pudziczek,22,Alesia,Aleksandra,,Пшонка,жена,Ж,4об
+DUK-I-0267,1745,Pudziczek,22,Anna,Anna,,Пшонка,дочь,Ж,4об
+DUK-I-0268,1745,Pudziczek,22,Jewchim,Eutymiusz,,Пшонка,сын,М,4об
+DUK-I-0269,1745,Pudziczek,22,Ahafia,Agata,,Пшонка,дочь,Ж,4об
+DUK-I-0270,1745,Pudziczek,22,Marja,Maria,,Пшонка,дочь,Ж,4об
+DUK-I-0271,1745,Pudziczek,22,Anna,Anna,,Пшонка,дочь,Ж,4об
+DUK-I-0272,1745,Pudziczek,23,Hryszka,Grzegorz,Pszonka,Пшонка,глава,М,4об
+DUK-I-0273,1745,Pudziczek,23,Nastazja,Anastazja,,Пшонка,жена,Ж,4об
+DUK-I-0274,1745,Pudziczek,23,Jewchim,Eutymiusz,,Пшонка,сын,М,4об
+DUK-I-0275,1745,Pudziczek,23,Iowha,,,Пшонка,дочь,Ж,4об
+DUK-I-0276,1745,Pudziczek,23,Nastazja,Anastazja,,Пшонка,дочь,Ж,4об
+DUK-I-0277,1745,Pudziczek,23,Jewdokia,Eudokia,,Пшонка,дочь,Ж,4об
+DUK-I-0278,1745,Pudziczek,24,Samus,Samuel,Kusteża(?),Кустежа (?),глава,М,4об
+DUK-I-0279,1745,Pudziczek,24,Marja,Maria,,Кустежа (?),жена,Ж,4об
+DUK-I-0280,1745,Pudziczek,24,Kondrat,Kondrat,,Кустежа (?),сын,М,4об
+DUK-I-0281,1745,Pudziczek,24,Parchim,Partenios,,Кустежа (?),сын,М,4об
+DUK-I-0282,1745,Pudziczek,24,Anna,Anna,,Кустежа (?),дочь,Ж,4об
+DUK-I-0283,1745,Pudziczek,24,Wasil,Bazyli,,Кустежа (?),сын,М,4об
+DUK-I-0284,1745,Pudziczek,25,Iwan,Jan,Illin,Ильин,глава,М,4об
+DUK-I-0285,1745,Pudziczek,25,Marja,Maria,,Ильин,жена,Ж,4об
+DUK-I-0286,1745,Pudziczek,25,Jakow,Jakub,,Ильин,сын,М,4об
+DUK-I-0287,1745,Pudziczek,26,Mikita,Nikita,Illin,Ильин,глава,М,4об
+DUK-I-0288,1745,Pudziczek,26,Wiera,Wiera,,Ильин,жена,Ж,4об
+DUK-I-0289,1745,Pudziczek,26,Stefan,Stefan,,Ильин,сын,М,4об
+DUK-I-0290,1745,Pudziczek,26,Wasil,Bazyli,,Ильин,сын,М,4об
+DUK-I-0291,1745,Pudziczek,26,Anna,Anna,,Ильин,дочь,Ж,4об
+DUK-I-0292,1745,Pudziczek,26,Ahapa,Agata,,Ильин,дочь,Ж,4об
+DUK-I-0293,1745,Pudziczek,26,Zacharia,Zachariasz,,Ильин,сын,М,4об
+DUK-I-0294,1745,Pudziczek,26,Michał,Michał,,Ильин,сын,М,4об
+DUK-I-0295,1745,Pudziczek,26,Metania(?),Melania (?),,Ильин,дочь,Ж,4об
+DUK-I-0296,1745,Pudziczek,27,Ameljan,Emilian,Pszonka,Пшонка,глава,М,4об
+DUK-I-0297,1745,Pudziczek,27,Paraska,Paraskewa,,Пшонка,жена,Ж,4об
+DUK-I-0298,1745,Pudziczek,27,Semjon,Szymon,,Пшонка,сын,М,4об
+DUK-I-0299,1745,Pudziczek,27,Ahapa,Agata,,Пшонка,дочь,Ж,4об
+DUK-I-0300,1745,Pudziczek,27,Jelena,Helena,,Пшонка,дочь,Ж,4об
+DUK-I-0301,1745,Pudziczek,28,Andrey,Andrzej,Pszonka,Пшонка,глава,М,4об
+DUK-I-0302,1745,Pudziczek,28,Paładja,Pelagia,,Пшонка,жена,Ж,4об
+DUK-I-0303,1745,Pudziczek,28,Zacharja,Zachariasz,,Пшонка,сын,М,4об
+DUK-I-0304,1745,Pudziczek,29,Mikita,Nikita,Illin,Ильин,глава,М,4об
+DUK-I-0305,1745,Pudziczek,29,Ahapa,Agata,,Ильин,жена,Ж,4об
+DUK-I-0306,1745,Pudziczek,29,Patap,Potap,,Ильин,сын,М,4об
+DUK-I-0307,1745,Pudziczek,29,Piotr,Piotr,,Ильин,сын,М,4об
+DUK-I-0308,1745,Pudziczek,29,Mina,Mina,,Ильин,сын,М,4об
+DUK-I-0309,1745,Pudziczek,29,Parchim,Partenios,,Ильин,сын,М,4об
+DUK-I-0310,1745,Pudziczek,29,Natalia,Natalia,,Ильин,дочь,Ж,4об
+DUK-I-0311,1745,Pudziczek,29,Marja,Maria,,Ильин,дочь,Ж,4об
+DUK-I-0312,1745,Pudziczek,30,Jekim,Joachim,Illin,Ильин,глава,М,4а
+DUK-I-0313,1745,Pudziczek,30,Axinia,Ksenia,,Ильин,жена,Ж,4а
+DUK-I-0314,1745,Pudziczek,30,Chwiedor,Teodor,,Ильин,сын,М,4а
+DUK-I-0315,1745,Pudziczek,30,Kalenik,Kalinik,,Ильин,сын,М,4а
+DUK-I-0316,1745,Pudziczek,30,Karpiey,Karp,,Ильин,сын,М,4а
+DUK-I-0317,1745,Pudziczek,30,Tosia,Antonina,,Ильин,дочь,Ж,4а
+DUK-I-0318,1745,Pudziczek,30,Natalia,Natalia,,Ильин,дочь,Ж,4а
+DUK-I-0319,1745,Pudziczek,30,Zenowia,Zenobia,,Ильин,дочь,Ж,4а
+DUK-I-0320,1745,Pudziczek,30,Anna,Anna,,Ильин,дочь,Ж,4а
+DUK-I-0321,1745,Pudziczek,31,Jakow,Jakub,Hutak,Гутак,глава,М,4а
+DUK-I-0322,1745,Pudziczek,31,Matrona,Matrona,,Гутак,жена,Ж,4а
+DUK-I-0323,1745,Pudziczek,31,Chwiedor,Teodor,,Гутак,сын,М,4а
+DUK-I-0324,1745,Pudziczek,31,Hryszka,Grzegorz,,Гутак,сын,М,4а
+DUK-I-0325,1745,Pudziczek,31,Apanas,Atanazy,,Гутак,сын,М,4а
+DUK-I-0326,1745,Pudziczek,31,Roman,Roman,,Гутак,сын,М,4а
+DUK-I-0327,1745,Pudziczek,31,Juliana,Julianna,,Гутак,дочь,Ж,4а
+DUK-I-0328,1745,Pudziczek,31,Axinia,Ksenia,,Гутак,дочь,Ж,4а
+DUK-I-0329,1745,Pudziczek,32,Jesip,Józef,Rakow,Раков,глава,М,4а
+DUK-I-0330,1745,Pudziczek,32,Alesia,Aleksandra,,Раков,жена,Ж,4а
+DUK-I-0331,1745,Pudziczek,32,Jewdas(?),,,Раков,ребёнок,,4а
+DUK-I-0332,1745,Pudziczek,32,Maxim,Maksym,,Раков,сын,М,4а
+DUK-I-0333,1745,Pudziczek,32,Silka,Sylwester,,Раков,сын,М,4а
+DUK-I-0334,1745,Pudziczek,32,Prosia,Eufrozyna,,Раков,дочь,Ж,4а
+DUK-I-0335,1745,Pudziczek,32,Jewdokia,Eudokia,,Раков,дочь,Ж,4а
+DUK-I-0336,1745,Pudziczek,33,Wasil,Bazyli,Rakow,Раков,глава,М,4а
+DUK-I-0337,1745,Pudziczek,33,Ahapa,Agata,,Раков,жена,Ж,4а
+DUK-I-0338,1745,Pudziczek,33,Iwan,Jan,,Раков,сын,М,4а
+DUK-I-0339,1745,Pudziczek,33,Awram,Abraham,,Раков,сын,М,4а
+DUK-I-0340,1745,Pudziczek,33,Łukjan,Łukian,,Раков,сын,М,4а
+DUK-I-0341,1745,Pudziczek,33,Marja,Maria,,Раков,дочь,Ж,4а
+DUK-I-0342,1745,Pudziczek,34,Niczypar,Nicefor,Rakow,Раков,глава,М,4а
+DUK-I-0343,1745,Pudziczek,34,Tatjana,Tacjana,,Раков,жена,Ж,4а
+DUK-I-0344,1745,Pudziczek,34,Ławryn,Wawrzyniec,,Раков,сын,М,4а
+DUK-I-0345,1745,Pudziczek,34,Stecha,Stefania,,Раков,дочь,Ж,4а
+DUK-I-0346,1745,Pudziczek,35,Baris,Borys,Rakow,Раков,глава,М,4а
+DUK-I-0347,1745,Pudziczek,35,Iowha,,,Раков,жена,Ж,4а
+DUK-I-0348,1745,Pudziczek,35,Anna,Anna,,Раков,дочь,Ж,4а
+DUK-I-0349,1745,Pudziczek,35,Paraska,Paraskewa,,Раков,дочь,Ж,4а
+DUK-I-0350,1745,Pudziczek,36,Niczypar,Nicefor,Rakow,Раков,глава,М,4а
+DUK-I-0351,1745,Pudziczek,36,Tatjana(?),Tacjana (?),,Раков,жена,Ж,4а
+DUK-I-0352,1745,Pudziczek,36,Sałomen(?),Salomea (?),,Раков,дочь,Ж,4а
+DUK-I-0353,1745,Pudziczek,36,Iowha,,,Раков,дочь,Ж,4а
+DUK-I-0354,1745,Pudziczek,37,Moysey,Mojżesz,,,глава,М,4а
+DUK-I-0355,1745,Pudziczek,37,Jewdokia,Eudokia,,,жена,Ж,4а
+DUK-I-0356,1745,Pudziczek,37,Isay,Izajasz,,,сын,М,4а
+DUK-I-0357,1745,Pudziczek,38,Pawieł,Paweł,Lewoncow,Левонцов,глава,М,4а
+DUK-I-0358,1745,Pudziczek,38,Chwiedor,Teodor,,Левонцов,член семьи (взрослый),М,4а
+DUK-I-0359,1745,Pudziczek,38,Alexij,Aleksy,,Левонцов,сын,М,4а
+DUK-I-0360,1745,Pudziczek,38,Chwiesia(?),Teodozja (?),,Левонцов,дочь,Ж,4а
+DUK-I-0361,1745,Pudziczek,38,Marja,Maria,,Левонцов,дочь,Ж,4а
+DUK-I-0362,1745,Pudziczek,39,Pawluk,Paweł,Pyżow,Пыжов,глава,М,4а
+DUK-I-0363,1745,Pudziczek,39,Marja,Maria,,Пыжов,жена,Ж,4а
+DUK-I-0364,1745,Pudziczek,39,Niescier,Nestor,,Пыжов,сын,М,4а
+DUK-I-0365,1745,Pudziczek,40,Nikan,Nikanor,Tawkaczow(?),Тавкачов (?),глава,М,4а
+DUK-I-0366,1745,Pudziczek,40,Anna,Anna,,Тавкачов (?),жена,Ж,4а
+DUK-I-0367,1745,Pudziczek,40,Astap,Eustachy,,Тавкачов (?),сын,М,4а
+DUK-I-0368,1745,Pudziczek,40,Marja,Maria,,Тавкачов (?),дочь,Ж,4а
+DUK-I-0369,1745,Żorawki,1,Mikołay,Mikołaj,Myszkowski,Мышковский,глава,М,4а об
+DUK-I-0370,1745,Żorawki,1,Axinja,Ksenia,,Мышковский,жена,Ж,4а об
+DUK-I-0371,1745,Żorawki,1,Jakow,Jakub,,Мышковский,сын,М,4а об
+DUK-I-0372,1745,Żorawki,1,Illa,Eliasz,,Мышковский,сын,М,4а об
+DUK-I-0373,1745,Żorawki,1,Chrystina,Krystyna,,Мышковский,дочь,Ж,4а об
+DUK-I-0374,1745,Żorawki,1,Paraska,Paraskewa,,Мышковский,дочь,Ж,4а об
+DUK-I-0375,1745,Żorawki,1,Nastaza,Anastazja,,Мышковский,дочь,Ж,4а об
+DUK-I-0376,1745,Żorawki,2,Stefan,Stefan,Klecewicz,Клецевич,глава,М,4а об
+DUK-I-0377,1745,Żorawki,2,Tosia,Antonina,,Клецевич,жена,Ж,4а об
+DUK-I-0378,1745,Żorawki,2,Jekim,Joachim,,Клецевич,сын,М,4а об
+DUK-I-0379,1745,Żorawki,2,Sałam(?),Salomea (?),,Клецевич,дочь,Ж,4а об
+DUK-I-0380,1745,Żorawki,2,Prosia,Eufrozyna,,Клецевич,дочь,Ж,4а об
+DUK-I-0381,1745,Żorawki,2,Chrystina,Krystyna,,Клецевич,дочь,Ж,4а об
+DUK-I-0382,1745,Żorawki,3,Ihnat,Ignacy,Klecewicz,Клецевич,глава,М,4а об
+DUK-I-0383,1745,Żorawki,3,Anna,Anna,,Клецевич,жена,Ж,4а об
+DUK-I-0384,1745,Żorawki,3,Harasim,Gerazym,,Клецевич,сын,М,4а об
+DUK-I-0385,1745,Żorawki,3,Matrona,Matrona,,Клецевич,дочь,Ж,4а об
+DUK-I-0386,1745,Żorawki,3,Demid,Diomedes,,Клецевич,сын,М,4а об
+DUK-I-0387,1745,Żorawki,3,Kryszka,Krystyna,,Клецевич,дочь,Ж,4а об
+DUK-I-0388,1745,Żorawki,4,Astap,Eustachy,Tarłowski,Тарловский,глава; вдовец,М,4а об
+DUK-I-0389,1745,Żorawki,4,Maxim,Maksym,,Тарловский,сын,М,4а об
+DUK-I-0390,1745,Żorawki,4,Danila,Daniel,,Тарловский,сын,М,4а об
+DUK-I-0391,1745,Żorawki,4,Kadziuk,,,Тарловский,сын,М,4а об
+DUK-I-0392,1745,Żorawki,4,Ahafia,Agata,,Тарловский,дочь,Ж,4а об
+DUK-I-0393,1745,Żorawki,4,Chadossia,Teodozja,,Тарловский,дочь,Ж,4а об
+DUK-I-0394,1745,Żorawki,4,Anna,Anna,,Тарловский,дочь,Ж,4а об
+DUK-I-0395,1745,Żorawki,4,Paraska,Paraskewa,,Тарловский,дочь,Ж,4а об
+DUK-I-0396,1745,Żorawki,5,Amelian,Emilian,Niemiec,Немец,глава,М,4а об
+DUK-I-0397,1745,Żorawki,5,Paładia,Pelagia,,Немец,жена,Ж,4а об
+DUK-I-0398,1745,Żorawki,5,Aniska,Onezym,,Немец,сын,М,4а об
+DUK-I-0399,1745,Żorawki,5,Matrona,Matrona,,Немец,дочь,Ж,4а об
+DUK-I-0400,1745,Żorawki,5,Demian,Damian,,Немец,сын,М,4а об
+DUK-I-0401,1745,Żorawki,6,Martin,Marcin,Niemiec,Немец,глава,М,4а об
+DUK-I-0402,1745,Żorawki,6,Nastaza,Anastazja,,Немец,жена,Ж,4а об
+DUK-I-0403,1745,Żorawki,6,Jaśka,Jan,,Немец,сын,М,4а об
+DUK-I-0404,1745,Żorawki,6,Klim,Klemens,,Немец,сын,М,4а об
+DUK-I-0405,1745,Żorawki,6,Iwan,Jan,,Немец,сын,М,4а об
+DUK-I-0406,1745,Żorawki,6,Domna,Domna,,Немец,дочь,Ж,4а об
+DUK-I-0407,1745,Żorawki,6,Martona(?),,,Немец,дочь,Ж,4а об
+DUK-I-0408,1745,Żorawki,7,Pawluk,Paweł,Pawarotny,Поворотный,глава,М,4а об
+DUK-I-0409,1745,Żorawki,7,Anastaza,Anastazja,,Поворотный,жена,Ж,4а об
+DUK-I-0410,1745,Żorawki,7,Jesip,Józef,,Поворотный,сын,М,4а об
+DUK-I-0411,1745,Żorawki,7,Karp,Karp,,Поворотный,сын,М,4а об
+DUK-I-0412,1745,Żorawki,7,Marja,Maria,,Поворотный,дочь,Ж,4а об
+DUK-I-0413,1745,Żorawki,8,Iwan,Jan,Romanow,Романов,глава,М,4а об
+DUK-I-0414,1745,Żorawki,8,Jewdokia,Eudokia,,Романов,жена,Ж,4а об
+DUK-I-0415,1745,Żorawki,8,Marja,Maria,,Романов,дочь,Ж,4а об
+DUK-I-0416,1745,Żorawki,8,Jurka,Jerzy,,Романов,сын,М,4а об
+DUK-I-0417,1745,Żorawki,8,Amelian,Emilian,,Романов,сын,М,4а об
+DUK-I-0418,1745,Żorawki,9,Piotr,Piotr,Kazioł,Казёл,глава,М,4а об
+DUK-I-0419,1745,Żorawki,9,Daria,Daria,,Казёл,жена,Ж,4а об
+DUK-I-0420,1745,Żorawki,9,Mikita,Nikita,,Казёл,сын,М,4а об
+DUK-I-0421,1745,Żorawki,9,Ławrin,Wawrzyniec,,Казёл,сын,М,4а об
+DUK-I-0422,1745,Żorawki,9,Natalja,Natalia,,Казёл,дочь,Ж,4а об
+DUK-I-0423,1745,Żorawki,10,Alexij,Aleksy,Szyczkow(?),Шичков (?),глава,М,4а об
+DUK-I-0424,1745,Żorawki,10,Ahapa,Agata,,Шичков (?),жена,Ж,4а об
+DUK-I-0425,1745,Żorawki,10,Tosia,Antonina,,Шичков (?),дочь,Ж,4а об
+DUK-I-0426,1745,Żorawki,10,Paładia,Pelagia,,Шичков (?),дочь,Ж,4а об
+DUK-I-0427,1745,Żorawki,11,Jechim,Eutymiusz,Mazanik,Мазаник,глава,М,4а об
+DUK-I-0428,1745,Żorawki,11,Nastaza,Anastazja,,Мазаник,жена,Ж,4а об
+DUK-I-0429,1745,Żorawki,11,Kalenik,Kalinik,,Мазаник,сын,М,4а об
+DUK-I-0430,1745,Żorawki,12,Łukjan,Łukian,Ananicz,Ананич,глава,М,4а об
+DUK-I-0431,1745,Żorawki,12,Chima,Eufemia,,Ананич,жена,Ж,4а об
+DUK-I-0432,1745,Żorawki,12,Semjon,Szymon,,Ананич,сын,М,4а об
+DUK-I-0433,1745,Żorawki,12,Kondrat,Kondrat,,Ананич,сын,М,4а об
+DUK-I-0434,1745,Żorawki,13,Anna,Anna,Pawarotnaja,Поворотный,глава; вдова,Ж,4а об
+DUK-I-0435,1745,Żorawki,13,Mikita,Nikita,,Поворотный,сын,М,4а об
+DUK-I-0436,1745,Żorawki,13,Jakow,Jakub,,Поворотный,сын,М,4а об
+DUK-I-0437,1745,Żorawki,13,Marja,Maria,,Поворотный,дочь,Ж,4а об
+DUK-I-0438,1745,Żorawki,14,Chwiedor,Teodor,Kazioł,Казёл,глава,М,4а об
+DUK-I-0439,1745,Żorawki,14,Paraska,Paraskewa,,Казёл,жена,Ж,4а об
+DUK-I-0440,1745,Żorawki,14,Ławrin,Wawrzyniec,,Казёл,сын,М,4а об
+DUK-I-0441,1745,Żorawki,14,Roman,Roman,,Казёл,сын,М,4а об
+DUK-I-0442,1745,Żorawki,14,Katierina,Katarzyna,,Казёл,дочь,Ж,4а об
+DUK-I-0443,1745,Żorawki,15,Michałko,Michał,Pawarotny,Поворотный,глава,М,5
+DUK-I-0444,1745,Żorawki,15,Alesia,Aleksandra,,Поворотный,жена,Ж,5
+DUK-I-0445,1745,Żorawki,15,Alisey,Elizeusz,,Поворотный,сын,М,5
+DUK-I-0446,1745,Żorawki,15,Siemjon,Szymon,,Поворотный,сын,М,5
+DUK-I-0447,1745,Żorawki,15,Axinia,Ksenia,,Поворотный,дочь,Ж,5
+DUK-I-0448,1745,Żorawki,15,Anastaza,Anastazja,,Поворотный,дочь,Ж,5
+DUK-I-0449,1745,Żorawki,16,Iwan,Jan,Pawarotny,Поворотный,глава,М,5
+DUK-I-0450,1745,Żorawki,16,Prosia,Eufrozyna,,Поворотный,жена,Ж,5
+DUK-I-0451,1745,Żorawki,17,Matwiey,Mateusz,Szmyk,Шмык,глава,М,5
+DUK-I-0452,1745,Żorawki,17,Ahapa,Agata,,Шмык,жена,Ж,5
+DUK-I-0453,1745,Żorawki,17,Piotr,Piotr,,Шмык,сын,М,5
+DUK-I-0454,1745,Żorawki,17,Christina,Krystyna,,Шмык,дочь,Ж,5
+DUK-I-0455,1745,Żorawki,17,Moysey,Mojżesz,,Шмык,сын,М,5
+DUK-I-0456,1745,Żorawki,17,Makar,Makary,,Шмык,сын,М,5
+DUK-I-0457,1745,Żorawki,17,Jewdokia,Eudokia,,Шмык,дочь,Ж,5
+DUK-I-0458,1745,Żorawki,18,Hryszka,Grzegorz,Szyczkow,Шичков,глава,М,5
+DUK-I-0459,1745,Żorawki,18,Matrona,Matrona,,Шичков,жена,Ж,5
+DUK-I-0460,1745,Żorawki,18,Michał,Michał,,Шичков,сын,М,5
+DUK-I-0461,1745,Żorawki,19,Wasil,Bazyli,Szyczkow,Шичков,глава; вдовец,М,5
+DUK-I-0462,1745,Żorawki,19,Włas,Błażej,,Шичков,сын,М,5
+DUK-I-0463,1745,Żorawki,19,Ihnat,Ignacy,,Шичков,сын,М,5
+DUK-I-0464,1745,Żorawki,19,Marja,Maria,,Шичков,дочь,Ж,5
+DUK-I-0465,1745,Żorawki,19,Nastaza,Anastazja,,Шичков,дочь,Ж,5
+DUK-I-0466,1745,Żorawki,20,Jakow,Jakub,Szyczkow,Шичков,глава,М,5
+DUK-I-0467,1745,Żorawki,20,Anna,Anna,,Шичков,жена,Ж,5
+DUK-I-0468,1745,Żorawki,20,Pawluk,Paweł,,Шичков,сын,М,5
+DUK-I-0469,1745,Żorawki,20,Jaśka,Jan,,Шичков,сын,М,5
+DUK-I-0470,1745,Żorawki,20,Chwiesia(?),Teodozja (?),,Шичков,дочь,Ж,5
+DUK-I-0471,1745,Żorawki,21,Atrosz,,Michałow,Михалов,глава,М,5
+DUK-I-0472,1745,Żorawki,21,Fewronia,Febronia,,Михалов,жена,Ж,5
+DUK-I-0473,1745,Żorawki,21,Alexij,Aleksy,,Михалов,сын,М,5
+DUK-I-0474,1745,Żorawki,21,Charyton(?),Chariton (?),,Михалов,сын,М,5
+DUK-I-0475,1745,Żorawki,21,Demian,Damian,,Михалов,сын,М,5
+DUK-I-0476,1745,Żorawki,21,Karnij,Korneliusz,,Михалов,сын,М,5
+DUK-I-0477,1745,Żorawki,21,Marja,Maria,,Михалов,дочь,Ж,5
+DUK-I-0478,1745,Żorawki,21,Prosia,Eufrozyna,,Михалов,дочь,Ж,5
+DUK-I-0479,1745,Żorawki,21,Anna,Anna,,Михалов,дочь,Ж,5
+DUK-I-0480,1745,Żorawki,22,Marucha,Maria,Szyczkowa,Шичков,глава; вдова,Ж,5
+DUK-I-0481,1745,Żorawki,22,Demian,Damian,,Шичков,сын,М,5
+DUK-I-0482,1745,Żorawki,22,Kirik,Cyryk,,Шичков,сын,М,5
+DUK-I-0483,1745,Żorawki,23,Jewchim,Eutymiusz,Linnik(?),Линник (?),глава,М,5
+DUK-I-0484,1745,Żorawki,23,Nastaza,Anastazja,,Линник (?),жена,Ж,5
+DUK-I-0485,1745,Żorawki,23,Demjan,Damian,,Линник (?),сын,М,5
+DUK-I-0486,1745,Żorawki,23,Semjon,Szymon,,Линник (?),сын,М,5
+DUK-I-0487,1745,Żorawki,23,Atrosz,,,Линник (?),сын,М,5
+DUK-I-0488,1745,Żorawki,23,Chadora,Teodora,,Линник (?),дочь,Ж,5
+DUK-I-0489,1745,Żorawki,23,Wiera,Wiera,,Линник (?),дочь,Ж,5
+DUK-I-0490,1745,Żorawki,24,Jermoł,Hermolaus,Zgradny(?),Зградный (?),глава,М,5
+DUK-I-0491,1745,Żorawki,24,Natalia,Natalia,,Зградный (?),жена,Ж,5
+DUK-I-0492,1745,Żorawki,24,Pilip,Filip,,Зградный (?),сын,М,5
+DUK-I-0493,1745,Żorawki,24,Prokop,Prokop,,Зградный (?),сын,М,5
+DUK-I-0494,1745,Żorawki,25,Hryszka,Grzegorz,Zgradny(?),Зградный (?),глава,М,5
+DUK-I-0495,1745,Żorawki,25,Chima,Eufemia,,Зградный (?),жена,Ж,5
+DUK-I-0496,1745,Żorawki,25,Timoch,Tymoteusz,,Зградный (?),сын,М,5
+DUK-I-0497,1745,Żorawki,25,Janka,Jan,,Зградный (?),сын,М,5
+DUK-I-0498,1745,Żorawki,26,Jaśka,Jan,Ganat(?),Ганат (?),глава,М,5
+DUK-I-0499,1745,Żorawki,26,Jewdokia,Eudokia,,Ганат (?),жена,Ж,5
+DUK-I-0500,1745,Żorawki,26,Iwan,Jan,,Ганат (?),сын,М,5
+DUK-I-0501,1745,Żorawki,26,Alesia,Aleksandra,,Ганат (?),дочь,Ж,5
+DUK-I-0502,1745,Żorawki,26,Marja,Maria,,Ганат (?),дочь,Ж,5
+DUK-I-0503,1745,Żorawki,26,Paładia,Pelagia,,Ганат (?),дочь,Ж,5
+DUK-I-0504,1745,Żorawki,27,Isay,Izajasz,Klecewicz,Клецевич,глава; вдовец,М,5
+DUK-I-0505,1745,Żorawki,27,Moysey,Mojżesz,,Клецевич,сын,М,5
+DUK-I-0506,1745,Żorawki,27,Jewdokia,Eudokia,,Клецевич,дочь,Ж,5
+DUK-I-0507,1745,Żorawki,27,Anna,Anna,,Клецевич,дочь,Ж,5
+DUK-I-0508,1745,Żorawki,27,Marja,Maria,,Клецевич,дочь,Ж,5
+DUK-I-0509,1745,Żorawki,28,Francis,Franciszek,Akulicz,Окулич,глава,М,5
+DUK-I-0510,1745,Żorawki,28,Chwiedor,Teodor,,Окулич,член семьи (взрослый),М,5
+DUK-I-0511,1745,Żorawki,28,Konan,Konon,,Окулич,сын,М,5
+DUK-I-0512,1745,Żorawki,28,Tereszka,Terencjusz,,Окулич,сын,М,5
+DUK-I-0513,1745,Żorawki,28,Chima,Eufemia,,Окулич,дочь,Ж,5
+DUK-I-0514,1745,Żorawki,28,Tatjana,Tacjana,,Окулич,дочь,Ж,5
+DUK-I-0515,1745,Żorawki,28,Katrina,Katarzyna,,Окулич,дочь,Ж,5
+DUK-I-0516,1745,Żorawki,29,Patap,Potap,Klecewicz,Клецевич,глава,М,5
+DUK-I-0517,1745,Żorawki,29,Alesia,Aleksandra,,Клецевич,жена,Ж,5
+DUK-I-0518,1745,Żorawki,29,Michał,Michał,,Клецевич,сын,М,5
+DUK-I-0519,1745,Żorawki,29,Anna,Anna,,Клецевич,дочь,Ж,5
+DUK-I-0520,1745,Żorawki,29,Paładia,Pelagia,,Клецевич,дочь,Ж,5
+DUK-I-0521,1745,Żorawki,30,Jakow,Jakub,Krasnahira,Красногира,глава,М,5об
+DUK-I-0522,1745,Żorawki,30,Marina,Marina,,Красногира,жена,Ж,5об
+DUK-I-0523,1745,Żorawki,30,Jewdach(?),,,Красногира,ребёнок,,5об
+DUK-I-0524,1745,Żorawki,31,Piotr,Piotr,Czartok,Чартик,глава,М,5об
+DUK-I-0525,1745,Żorawki,31,Piotr,Piotr,,Чартик,член семьи,М,5об
+DUK-I-0526,1745,Żorawki,31,Samus,Samuel,,Чартик,член семьи,М,5об
+DUK-I-0527,1745,Żorawki,31,Ameljan,Emilian,,Чартик,член семьи,М,5об
+DUK-I-0528,1745,Żorawki,31,Jekim,Joachim,,Чартик,член семьи,М,5об
+DUK-I-0529,1745,Żorawki,31,Tatjana,Tacjana,,Чартик,член семьи,Ж,5об
+DUK-I-0530,1745,Żorawki,31,Marja,Maria,,Чартик,член семьи,Ж,5об
+DUK-I-0531,1745,Żorawki,31,Iowha,,,Чартик,член семьи,Ж,5об
+DUK-I-0532,1745,Żorawki,32,Niczypar,Nicefor,Matowka(?),Матовка (?),глава,М,5об
+DUK-I-0533,1745,Żorawki,32,Kasia,Katarzyna,,Матовка (?),жена,Ж,5об
+DUK-I-0534,1745,Żorawki,33,Miron,Miron,Maruha(?),Маруга (?),глава,М,5об
+DUK-I-0535,1745,Żorawki,33,Kria(?),,,Маруга (?),член семьи (взрослый),,5об
+DUK-I-0536,1745,Żorawki,33,Marka,Marek,,Маруга (?),сын,М,5об
+DUK-I-0537,1745,Żorawki,33,Ławrin,Wawrzyniec,,Маруга (?),сын,М,5об
+DUK-I-0538,1745,Żorawki,34,Stes,Stefan,Kreza,Креза,глава,М,5об
+DUK-I-0539,1745,Żorawki,34,Andrey,Andrzej,,Креза,член семьи (взрослый),М,5об
+DUK-I-0540,1745,Żorawki,34,Jewdokia,Eudokia,,Креза,дочь,Ж,5об
+DUK-I-0541,1745,Żorawki,34,Kondrat,Kondrat,,Креза,сын,М,5об
+DUK-I-0542,1745,Żorawki,35,Marjna,,Krezowa,Креза,глава; вдова,Ж,5об
+DUK-I-0543,1745,Żorawki,35,Atrachim(?),,,Креза,сын,М,5об
+DUK-I-0544,1745,Żorawki,35,Wasil,Bazyli,,Креза,сын,М,5об
+DUK-I-0545,1745,Żorawki,35,Natała,Natalia,,Креза,дочь,Ж,5об
+DUK-I-0546,1745,Żorawki,35,Katerina,Katarzyna,,Креза,дочь,Ж,5об
+DUK-I-0547,1745,Żorawki,36,Alexi,Aleksy,Kreza,Креза,глава,М,5об
+DUK-I-0548,1745,Żorawki,36,Pałucha,Pelagia,,Креза,жена,Ж,5об
+DUK-I-0549,1745,Żorawki,36,Marja,Maria,,Креза,дочь,Ж,5об
+DUK-I-0550,1745,Żorawki,36,Prosia,Eufrozyna,,Креза,дочь,Ж,5об
+DUK-I-0551,1745,Żorawki,37,Samus,Samuel,Adaszkow,Адашков,глава,М,5об
+DUK-I-0552,1745,Żorawki,37,Krisa,Krystyna,,Адашков,жена,Ж,5об
+DUK-I-0553,1745,Żorawki,37,Jakow,Jakub,,Адашков,сын,М,5об
+DUK-I-0554,1745,Żorawki,37,Paraska,Paraskewa,,Адашков,дочь,Ж,5об
+DUK-I-0555,1745,Żorawki,38,Michał,Michał,Szyczkow,Шичков,глава,М,5об
+DUK-I-0556,1745,Żorawki,38,Matrona,Matrona,,Шичков,жена,Ж,5об
+DUK-I-0557,1745,Żorawki,38,Chowra,Febronia,,Шичков,дочь,Ж,5об
+DUK-I-0558,1745,Żorawki,39,Chwiedor,Teodor,Boskow,Боско,глава,М,5об
+DUK-I-0559,1745,Żorawki,39,Anna,Anna,,Боско,жена,Ж,5об
+DUK-I-0560,1745,Żorawki,39,Andrey,Andrzej,,Боско,сын,М,5об
+DUK-I-0561,1745,Żorawki,39,Chadora,Teodora,,Боско,дочь,Ж,5об
+DUK-I-0562,1745,Żorawki,40,Dmiter,Dymitr,Szmyk,Шмык,глава,М,5об
+DUK-I-0563,1745,Żorawki,40,Juliana,Julianna,,Шмык,жена,Ж,5об
+DUK-I-0564,1745,Żorawki,40,Matwiey,Mateusz,,Шмык,сын,М,5об
+DUK-I-0565,1745,Żorawki,40,Arina,Irena,,Шмык,дочь,Ж,5об
+DUK-I-0566,1745,Żorawki,41,Iwan,Jan,Łotak(?),Лотак (?),глава,М,5об
+DUK-I-0567,1745,Żorawki,41,Krisia,Krystyna,,Лотак (?),жена,Ж,5об
+DUK-I-0568,1745,Żorawki,41,Martin,Marcin,,Лотак (?),сын,М,5об
+DUK-I-0569,1745,Żorawki,41,Piton(?),,,Лотак (?),сын,М,5об
+DUK-I-0570,1745,Żorawki,41,Tatjana,Tacjana,,Лотак (?),дочь,Ж,5об
+DUK-I-0571,1745,Żorawki,42,Marja,Maria,Szmykowa,Шмык,глава; вдова,Ж,5об
+DUK-I-0572,1745,Żorawki,42,Kondrat,Kondrat,,Шмык,сын,М,5об
+DUK-I-0573,1745,Żorawki,42,Semjon,Szymon,,Шмык,сын,М,5об
+DUK-I-0574,1745,Żorawki,42,Artemi,Artemiusz,,Шмык,сын,М,5об
+DUK-I-0575,1745,Żorawki,42,Anna,Anna,,Шмык,дочь,Ж,5об
+DUK-I-0576,1745,Żorawki,42,Anna,Anna,,Шмык,дочь,Ж,5об
+DUK-I-0577,1745,Żorawki,42,Chima,Eufemia,,Шмык,дочь,Ж,5об
+DUK-I-0578,1745,Charewicze,1,Mina,Mina,Rawicka(?),Равицкий (?),глава,М,6
+DUK-I-0579,1745,Charewicze,1,Nastaza,Anastazja,,Равицкий (?),жена,Ж,6
+DUK-I-0580,1745,Charewicze,1,Cimoch,Tymoteusz,,Равицкий (?),сын,М,6
+DUK-I-0581,1745,Charewicze,1,Hryszka,Grzegorz,,Равицкий (?),сын,М,6
+DUK-I-0582,1745,Charewicze,1,Apanas,Atanazy,,Равицкий (?),сын,М,6
+DUK-I-0583,1745,Charewicze,1,Jakow,Jakub,,Равицкий (?),сын,М,6
+DUK-I-0584,1745,Charewicze,1,Cit,Tytus,,Равицкий (?),сын,М,6
+DUK-I-0585,1745,Charewicze,1,Ihnat,Ignacy,,Равицкий (?),сын,М,6
+DUK-I-0586,1745,Charewicze,1,Andrey,Andrzej,,Равицкий (?),сын,М,6
+DUK-I-0587,1745,Charewicze,1,Hryszka,Grzegorz,,Равицкий (?),сын,М,6
+DUK-I-0588,1745,Charewicze,1,Juliana,Julianna,,Равицкий (?),дочь,Ж,6
+DUK-I-0589,1745,Charewicze,1,Jewdokia,Eudokia,,Равицкий (?),дочь,Ж,6
+DUK-I-0590,1745,Charewicze,1,Chwiesia,Teodozja,,Равицкий (?),дочь,Ж,6
+DUK-I-0591,1745,Charewicze,2,Iwan,Jan,Rawicka(?),Равицкий (?),глава,М,6
+DUK-I-0592,1745,Charewicze,2,Christina,Krystyna,,Равицкий (?),жена,Ж,6
+DUK-I-0593,1745,Charewicze,2,Łohwin,Longin,,Равицкий (?),сын,М,6
+DUK-I-0594,1745,Charewicze,2,Jelisiey(?),Elizeusz (?),,Равицкий (?),сын,М,6
+DUK-I-0595,1745,Charewicze,2,Irina,Irena,,Равицкий (?),дочь,Ж,6
+DUK-I-0596,1745,Charewicze,2,Paraska,Paraskewa,,Равицкий (?),дочь,Ж,6
+DUK-I-0597,1745,Charewicze,3,Dzienis,Dionizy,Waźnik,Важник,глава,М,6
+DUK-I-0598,1745,Charewicze,3,Kulina,Akulina,,Важник,жена,Ж,6
+DUK-I-0599,1745,Charewicze,3,Ahapa,Agata,,Важник,дочь,Ж,6
+DUK-I-0600,1745,Charewicze,3,Jewwa,Ewa,,Важник,дочь,Ж,6
+DUK-I-0601,1745,Charewicze,4,Andrey,Andrzej,Katubiec,Котубец,глава,М,6
+DUK-I-0602,1745,Charewicze,4,Jewdokia,Eudokia,,Котубец,жена,Ж,6
+DUK-I-0603,1745,Charewicze,4,Iwan,Jan,,Котубец,сын,М,6
+DUK-I-0604,1745,Charewicze,4,Marja,Maria,,Котубец,дочь,Ж,6
+DUK-I-0605,1745,Charewicze,5,Iwan,Jan,Łahuta,Лагута,глава,М,6
+DUK-I-0606,1745,Charewicze,5,Sicka(?),,,Лагута,жена,Ж,6
+DUK-I-0607,1745,Charewicze,5,Nastaza,Anastazja,,Лагута,дочь,Ж,6
+DUK-I-0608,1745,Charewicze,5,Siemjon,Szymon,,Лагута,сын,М,6
+DUK-I-0609,1745,Charewicze,5,Kuźma,Kosma,,Лагута,сын,М,6
+DUK-I-0610,1745,Charewicze,5,Jewdokia,Eudokia,,Лагута,дочь,Ж,6
+DUK-I-0611,1745,Charewicze,6,Łukjan,Łukian,Mechidow,Мехидов,глава,М,6
+DUK-I-0612,1745,Charewicze,6,Irina,Irena,,Мехидов,жена,Ж,6
+DUK-I-0613,1745,Charewicze,6,Alexij,Aleksy,,Мехидов,сын,М,6
+DUK-I-0614,1745,Charewicze,6,Demian,Damian,,Мехидов,сын,М,6
+DUK-I-0615,1745,Charewicze,6,Timoch,Tymoteusz,,Мехидов,сын,М,6
+DUK-I-0616,1745,Charewicze,6,Marjana,Marianna,,Мехидов,дочь,Ж,6
+DUK-I-0617,1745,Charewicze,7,Ihnat,Ignacy,Lewicki,Левицкий,глава,М,6
+DUK-I-0618,1745,Charewicze,7,Chwiedora,Teodora,,Левицкий,жена,Ж,6
+DUK-I-0619,1745,Charewicze,7,Hrihori,Grzegorz,,Левицкий,сын,М,6
+DUK-I-0620,1745,Charewicze,7,Mina,Mina,,Левицкий,сын,М,6
+DUK-I-0621,1745,Charewicze,7,Samus,Samuel,,Левицкий,сын,М,6
+DUK-I-0622,1745,Charewicze,7,Jewdokia,Eudokia,,Левицкий,дочь,Ж,6
+DUK-I-0623,1745,Charewicze,8,Harasim,Gerazym,Łahuta,Лагута,глава,М,6
+DUK-I-0624,1745,Charewicze,8,Anna,Anna,,Лагута,жена,Ж,6
+DUK-I-0625,1745,Charewicze,8,Zacharja,Zachariasz,,Лагута,сын,М,6
+DUK-I-0626,1745,Charewicze,8,Mikołay,Mikołaj,,Лагута,сын,М,6
+DUK-I-0627,1745,Charewicze,8,Martin,Marcin,,Лагута,сын,М,6
+DUK-I-0628,1745,Charewicze,8,Paładia,Pelagia,,Лагута,дочь,Ж,6
+DUK-I-0629,1745,Charewicze,8,Marja,Maria,,Лагута,дочь,Ж,6
+DUK-I-0630,1745,Charewicze,9,Taras,Taras,Padałaka,Подоляка,глава,М,6
+DUK-I-0631,1745,Charewicze,9,Anna,Anna,,Подоляка,жена,Ж,6
+DUK-I-0632,1745,Charewicze,9,Marja,Maria,,Подоляка,дочь,Ж,6
+DUK-I-0633,1745,Charewicze,9,Marcin,Marcin,,Подоляка,сын,М,6
+DUK-I-0634,1745,Charewicze,9,Chwiedor,Teodor,,Подоляка,сын,М,6
+DUK-I-0635,1745,Charewicze,9,Tosia,Antonina,,Подоляка,дочь,Ж,6
+DUK-I-0636,1745,Charewicze,9,Jewwa,Ewa,,Подоляка,дочь,Ж,6
+DUK-I-0637,1745,Charewicze,10,Hryszka,Grzegorz,Zdanok,Зданок,глава,М,6
+DUK-I-0638,1745,Charewicze,10,Paraska,Paraskewa,,Зданок,жена,Ж,6
+DUK-I-0639,1745,Charewicze,10,Baris,Borys,,Зданок,сын,М,6
+DUK-I-0640,1745,Charewicze,10,Siemjon,Szymon,,Зданок,сын,М,6
+DUK-I-0641,1745,Charewicze,10,Sawa,Sawa,,Зданок,сын,М,6
+DUK-I-0642,1745,Charewicze,11,Jewsey,Euzebiusz,Rawicka(?),Равицкий (?),глава,М,6
+DUK-I-0643,1745,Charewicze,11,Axinia,Ksenia,,Равицкий (?),жена,Ж,6
+DUK-I-0644,1745,Charewicze,11,Iwan,Jan,,Равицкий (?),сын,М,6
+DUK-I-0645,1745,Charewicze,11,Marja,Maria,,Равицкий (?),дочь,Ж,6
+DUK-I-0646,1745,Charewicze,11,Mikita,Nikita,,Равицкий (?),сын,М,6
+DUK-I-0647,1745,Charewicze,11,Juliana,Julianna,,Равицкий (?),дочь,Ж,6
+DUK-I-0648,1745,Charewicze,11,Marja,Maria,,Равицкий (?),дочь,Ж,6
+DUK-I-0649,1745,Charewicze,11,Jewdokia,Eudokia,,Равицкий (?),дочь,Ж,6
+DUK-I-0650,1745,Charewicze,12,Mikita,Nikita,Dzieniszczyk,Дзенищик,глава,М,6
+DUK-I-0651,1745,Charewicze,12,Chima,Eufemia,,Дзенищик,жена,Ж,6
+DUK-I-0652,1745,Charewicze,12,Marka,Marek,,Дзенищик,сын,М,6
+DUK-I-0653,1745,Charewicze,12,Samuś(?),Samuel (?),,Дзенищик,сын,М,6
+DUK-I-0654,1745,Charewicze,13,Danila,Daniel,Mechidow,Мехидов,глава,М,6
+DUK-I-0655,1745,Charewicze,13,Chadosia,Teodozja,,Мехидов,жена,Ж,6
+DUK-I-0656,1745,Charewicze,13,Alexij,Aleksy,,Мехидов,сын,М,6
+DUK-I-0657,1745,Charewicze,13,Tatjana,Tacjana,,Мехидов,дочь,Ж,6
+DUK-I-0658,1745,Charewicze,13,Arina,Irena,,Мехидов,дочь,Ж,6
+DUK-I-0659,1745,Charewicze,14,Timach,Tymoteusz,Maduta(?),Мадута (?),глава,М,6
+DUK-I-0660,1745,Charewicze,14,Nastaza,Anastazja,,Мадута (?),жена,Ж,6
+DUK-I-0661,1745,Charewicze,14,Prosia,Eufrozyna,,Мадута (?),дочь,Ж,6
+DUK-I-0662,1745,Charewicze,14,Paładia,Pelagia,,Мадута (?),дочь,Ж,6
+DUK-I-0663,1745,Charewicze,15,Michałka,Michał,Karienica(?),Кареница (?),глава,М,6
+DUK-I-0664,1745,Charewicze,15,Prosia,Eufrozyna,,Кареница (?),жена,Ж,6
+DUK-I-0665,1745,Charewicze,15,Janka,Jan,,Кареница (?),сын,М,6
+DUK-I-0666,1745,Charewicze,15,Marja,Maria,,Кареница (?),дочь,Ж,6
+DUK-I-0667,1745,Charewicze,16,Hapon,Agaton,Stostak(?),Стостак (?),глава,М,6об
+DUK-I-0668,1745,Charewicze,16,Sałocha,Salomea,,Стостак (?),жена,Ж,6об
+DUK-I-0669,1745,Charewicze,16,Jakow,Jakub,,Стостак (?),сын,М,6об
+DUK-I-0670,1745,Charewicze,16,Kulina,Akulina,,Стостак (?),дочь,Ж,6об
+DUK-I-0671,1745,Charewicze,17,Andrey,Andrzej,Sawczyn,Савчин,глава,М,6об
+DUK-I-0672,1745,Charewicze,17,Metania,Melania,,Савчин,жена,Ж,6об
+DUK-I-0673,1745,Charewicze,17,Zacharja,Zachariasz,,Савчин,сын,М,6об
+DUK-I-0674,1745,Charewicze,17,Jewdokia,Eudokia,,Савчин,дочь,Ж,6об
+DUK-I-0675,1745,Charewicze,17,Martin,Marcin,,Савчин,сын,М,6об
+DUK-I-0676,1745,Charewicze,17,Marja,Maria,,Савчин,дочь,Ж,6об
+DUK-I-0677,1745,Charewicze,18,Hryszka,Grzegorz,Jelepiszyn(?),Елепишин (?),глава,М,6об
+DUK-I-0678,1745,Charewicze,18,Marja,Maria,,Елепишин (?),жена,Ж,6об
+DUK-I-0679,1745,Charewicze,18,Anna,Anna,,Елепишин (?),дочь,Ж,6об
+DUK-I-0680,1745,Charewicze,18,Al…,,,Елепишин (?),ребёнок,,6об
+DUK-I-0681,1745,Karawajow,1,Michał,Michał,Zorawin,Зоравин,глава,М,6об
+DUK-I-0682,1745,Karawajow,1,Katrina,Katarzyna,,Зоравин,жена,Ж,6об
+DUK-I-0683,1745,Karawajow,1,Kryszka,Krystyna,,Зоравин,дочь,Ж,6об
+DUK-I-0684,1745,Karawajow,1,Paraska,Paraskewa,,Зоравин,дочь,Ж,6об
+DUK-I-0685,1745,Karawajow,1,Prosia,Eufrozyna,,Зоравин,дочь,Ж,6об
+DUK-I-0686,1745,Karawajow,1,Metania,Melania,,Зоравин,дочь,Ж,6об
+DUK-I-0687,1745,Karawajow,1,Juliana,Julianna,,Зоравин,дочь,Ж,6об
+DUK-I-0688,1745,Karawajow,2,Iwan,Jan,Zorawin,Зоравин,глава,М,6об
+DUK-I-0689,1745,Karawajow,2,Tatjana,Tacjana,,Зоравин,жена,Ж,6об
+DUK-I-0690,1745,Karawajow,2,Ameljan,Emilian,,Зоравин,сын,М,6об
+DUK-I-0691,1745,Karawajow,2,Prosia,Eufrozyna,,Зоравин,дочь,Ж,6об
+DUK-I-0692,1745,Karawajow,2,Patap,Potap,,Зоравин,сын,М,6об
+DUK-I-0693,1745,Karawajow,2,Semjon,Szymon,,Зоравин,сын,М,6об
+DUK-I-0694,1745,Karawajow,2,Jaśka,Jan,,Зоравин,сын,М,6об
+DUK-I-0695,1745,Karawajow,3,Timofij,Tymoteusz,Zorawin,Зоравин,глава,М,6об
+DUK-I-0696,1745,Karawajow,3,Tatjana,Tacjana,,Зоравин,жена,Ж,6об
+DUK-I-0697,1745,Karawajow,3,Iwan,Jan,,Зоравин,сын,М,6об
+DUK-I-0698,1745,Karawajow,3,Mikołay,Mikołaj,,Зоравин,сын,М,6об
+DUK-I-0699,1745,Karawajow,3,Aniska,Onezym,,Зоравин,сын,М,6об
+DUK-I-0700,1745,Karawajow,3,Fedora,Teodora,,Зоравин,дочь,Ж,6об
+DUK-I-0701,1745,Karawajow,4,Wasil,Bazyli,Zorawin,Зоравин,глава,М,6об
+DUK-I-0702,1745,Karawajow,4,Juliana,Julianna,,Зоравин,жена,Ж,6об
+DUK-I-0703,1745,Karawajow,4,Łukieria,Glikeria,,Зоравин,дочь,Ж,6об
+DUK-I-0704,1745,Karawajow,5,Dawid,Dawid,Jaśkow,Яськов,глава,М,6об
+DUK-I-0705,1745,Karawajow,5,Natalia,Natalia,,Яськов,жена,Ж,6об
+DUK-I-0706,1745,Karawajow,5,Wasil,Bazyli,,Яськов,сын,М,6об
+DUK-I-0707,1745,Karawajow,5,Timoch,Tymoteusz,,Яськов,сын,М,6об
+DUK-I-0708,1745,Karawajow,6,Jewsey,Euzebiusz,Kryczyk(?),Крычик (?),глава,М,6об
+DUK-I-0709,1745,Karawajow,6,Katrina,Katarzyna,,Крычик (?),жена,Ж,6об
+DUK-I-0710,1745,Karawajow,6,Jesip,Józef,,Крычик (?),сын,М,6об
+DUK-I-0711,1745,Karawajow,6,Jewdokia,Eudokia,,Крычик (?),дочь,Ж,6об
+DUK-I-0712,1745,Karawajow,7,Jesip,Józef,Szwecow(?),Швецов (?),глава; вдовец,М,6об
+DUK-I-0713,1745,Karawajow,7,Pawluk,Paweł,,Швецов (?),сын,М,6об
+DUK-I-0714,1745,Karawajow,7,Ahapa,Agata,,Швецов (?),дочь,Ж,6об
+DUK-I-0715,1745,Karawajow,7,Domna,Domna,,Швецов (?),дочь,Ж,6об
+DUK-I-0716,1745,Karawajow,8,Ancip,Antypas,Szwekow,Швеков,глава,М,6об
+DUK-I-0717,1745,Karawajow,8,Alesia,Aleksandra,,Швеков,жена,Ж,6об
+DUK-I-0718,1745,Karawajow,8,Pawluk,Paweł,,Швеков,сын,М,6об
+DUK-I-0719,1745,Karawajow,8,Astap,Eustachy,,Швеков,сын,М,6об
+DUK-I-0720,1745,Karawajow,8,Stefan,Stefan,,Швеков,сын,М,6об
+DUK-I-0721,1745,Karawajow,8,Iowha,,,Швеков,дочь,Ж,6об
+DUK-I-0722,1745,Karawajow,8,Maria,Maria,,Швеков,дочь,Ж,6об
+DUK-I-0723,1745,Karawajow,8,Axinia,Ksenia,,Швеков,дочь,Ж,6об
+DUK-I-0724,1745,Karawajow,9,Makar,Makary,Skibin,Скибин,глава,М,6об
+DUK-I-0725,1745,Karawajow,9,Pałucha,Pelagia,,Скибин,жена,Ж,6об
+DUK-I-0726,1745,Karawajow,9,Chima,Eufemia,,Скибин,дочь,Ж,6об
+DUK-I-0727,1745,Karawajow,10,Iwan,Jan,Szwiekow,Швеков,глава,М,6об
+DUK-I-0728,1745,Karawajow,10,Prosia,Eufrozyna,,Швеков,жена,Ж,6об
+DUK-I-0729,1745,Karawajow,10,Iwan,Jan,,Швеков,сын,М,6об
+DUK-I-0730,1745,Karawajow,10,Paraska,Paraskewa,,Швеков,дочь,Ж,6об
+DUK-I-0731,1745,Karawajow,11,Demian,Damian,Skiba,Скиба,глава,М,6об
+DUK-I-0732,1745,Karawajow,11,Nastaza,Anastazja,,Скиба,жена,Ж,6об
+DUK-I-0733,1745,Karawajow,11,Iwan,Jan,,Скиба,сын,М,6об
+DUK-I-0734,1745,Karawajow,11,Mechied,,,Скиба,сын,М,6об
+DUK-I-0735,1745,Karawajow,11,Kulina,Akulina,,Скиба,дочь,Ж,6об
+DUK-I-0736,1745,Karawajow,11,Maria,Maria,,Скиба,дочь,Ж,6об
+DUK-I-0737,1745,Karawajow,11,Chadosia,Teodozja,,Скиба,дочь,Ж,6об
+DUK-I-0738,1745,Karawajow,12,Jas,Jan,Jakowcow,Яковцов,глава; вдовец,М,7
+DUK-I-0739,1745,Karawajow,12,Demian,Damian,,Яковцов,сын,М,7
+DUK-I-0740,1745,Karawajow,12,Jewdokia,Eudokia,,Яковцов,дочь,Ж,7
+DUK-I-0741,1745,Karawajow,12,Maria,Maria,,Яковцов,дочь,Ж,7
+DUK-I-0742,1745,Karawajow,13,Chwiedor,Teodor,Zienowczyk,Зеновчик,глава,М,7
+DUK-I-0743,1745,Karawajow,13,Maria,Maria,,Зеновчик,жена,Ж,7
+DUK-I-0744,1745,Karawajow,13,Jakow,Jakub,,Зеновчик,сын,М,7
+DUK-I-0745,1745,Karawajow,14,Jaśka,Jan,Skiba,Скиба,глава,М,7
+DUK-I-0746,1745,Karawajow,14,Marina,Marina,,Скиба,жена,Ж,7
+DUK-I-0747,1745,Karawajow,14,Jurka,Jerzy,,Скиба,сын,М,7
+DUK-I-0748,1745,Karawajow,14,Baris,Borys,,Скиба,сын,М,7
+DUK-I-0749,1745,Karawajow,14,Aniska,Onezym,,Скиба,сын,М,7
+DUK-I-0750,1745,Karawajow,14,Jekim,Joachim,,Скиба,сын,М,7
+DUK-I-0751,1745,Karawajow,14,Juliana,Julianna,,Скиба,дочь,Ж,7
+DUK-I-0752,1745,Karawajow,14,Christina,Krystyna,,Скиба,дочь,Ж,7
+DUK-I-0753,1745,Karawajow,15,Sysoy,,Kryczykow,Крычиков,глава,М,7
+DUK-I-0754,1745,Karawajow,15,Siemjon,Szymon,,Крычиков,член семьи (взрослый),М,7
+DUK-I-0755,1745,Karawajow,15,Juliana,Julianna,,Крычиков,дочь,Ж,7
+DUK-I-0756,1745,Karawajow,15,Łukieria,Glikeria,,Крычиков,дочь,Ж,7
+DUK-I-0757,1745,Karawajow,15,Wasil,Bazyli,,Крычиков,сын,М,7
+DUK-I-0758,1745,Karawajow,15,Axinja,Ksenia,,Крычиков,дочь,Ж,7
+DUK-I-0759,1745,Karawajow,15,Daria,Daria,,Крычиков,дочь,Ж,7
+DUK-I-0760,1745,Karawajow,16,Sawastij,Sebastian,Oleszkiewicz(?),Олешкевич (?),глава,М,7
+DUK-I-0761,1745,Karawajow,16,Paładja,Pelagia,,Олешкевич (?),жена,Ж,7
+DUK-I-0762,1745,Karawajow,16,Iowha,,,Олешкевич (?),дочь,Ж,7
+DUK-I-0763,1745,Karawajow,16,Axinia,Ksenia,,Олешкевич (?),дочь,Ж,7
+DUK-I-0764,1745,Karawajow,17,Jakow,Jakub,Karotki,Коротки,глава,М,7
+DUK-I-0765,1745,Karawajow,17,Anna,Anna,,Коротки,жена,Ж,7
+DUK-I-0766,1745,Karawajow,17,Chadora,Teodora,,Коротки,дочь,Ж,7
+DUK-I-0767,1745,Karawajow,17,Kryszka,Krystyna,,Коротки,дочь,Ж,7
+DUK-I-0768,1745,Karawajow,18,Zienow,Zenon,Bondzik(?),Бондзик (?),глава,М,7
+DUK-I-0769,1745,Karawajow,18,Paładia,Pelagia,,Бондзик (?),жена,Ж,7
+DUK-I-0770,1745,Karawajow,18,Prochor,Prochor,,Бондзик (?),сын,М,7
+DUK-I-0771,1745,Karawajow,18,Domna,Domna,,Бондзик (?),дочь,Ж,7
+DUK-I-0772,1745,Karawajow,19,Pawluk,Paweł,Łukjanow,Лукянов,глава,М,7
+DUK-I-0773,1745,Karawajow,19,Maria,Maria,,Лукянов,жена,Ж,7
+DUK-I-0774,1745,Karawajow,19,Apanas,Atanazy,,Лукянов,сын,М,7
+DUK-I-0775,1745,Karawajow,19,Kryszka,Krystyna,,Лукянов,дочь,Ж,7
+DUK-I-0776,1745,Karawajow,20,Kupri,Cyprian,Karotki,Коротки,глава,М,7
+DUK-I-0777,1745,Karawajow,20,Natalia,Natalia,,Коротки,жена,Ж,7
+DUK-I-0778,1745,Karawajow,20,Mina,Mina,,Коротки,сын,М,7
+DUK-I-0779,1745,Karawajow,20,Jewdokia,Eudokia,,Коротки,дочь,Ж,7
+DUK-I-0780,1745,Karawajow,21,Marja,Maria,Waycieszkowa,Войтешков,глава; вдова,Ж,7
+DUK-I-0781,1745,Karawajow,21,Kardziey,,,Войтешков,сын,М,7
+DUK-I-0782,1745,Karawajow,21,Jakow,Jakub,,Войтешков,сын,М,7
+DUK-I-0783,1745,Karawajow,21,Marja,Maria,,Войтешков,дочь,Ж,7
+DUK-I-0784,1745,Karawajow,21,Apanas,Atanazy,,Войтешков,сын,М,7
+DUK-I-0785,1745,Karawajow,21,Kondrat,Kondrat,,Войтешков,сын,М,7
+DUK-I-0786,1745,Karawajow,21,Jewdokia,Eudokia,,Войтешков,дочь,Ж,7
+DUK-I-0787,1745,Karawajow,22,Baris,Borys,Łukjanow,Лукянов,глава,М,7
+DUK-I-0788,1745,Karawajow,22,Kryszka,Krystyna,,Лукянов,жена,Ж,7
+DUK-I-0789,1745,Karawajow,22,Anna,Anna,,Лукянов,дочь,Ж,7
+DUK-I-0790,1745,Karawajow,22,Paraska,Paraskewa,,Лукянов,дочь,Ж,7
+DUK-I-0791,1745,Karawajow,22,Anania,Ananiasz,,Лукянов,сын,М,7
+DUK-I-0792,1745,Karawajow,22,Zacharia,Zachariasz,,Лукянов,сын,М,7
+DUK-I-0793,1745,Karawajow,22,Kirik,Cyryk,,Лукянов,сын,М,7
+DUK-I-0794,1745,Karawajow,22,Chrystina,Krystyna,,Лукянов,дочь,Ж,7
+DUK-I-0795,1745,Karawajow,22,Kondrat,Kondrat,,Лукянов,сын,М,7
+DUK-I-0796,1745,Karawajow,23,Prochor,Prochor,Chosin(?),Хосин (?),глава,М,7
+DUK-I-0797,1745,Karawajow,23,Tatjana,Tacjana,,Хосин (?),жена,Ж,7
+DUK-I-0798,1745,Karawajow,23,Chariton,Chariton,,Хосин (?),сын,М,7
+DUK-I-0799,1745,Karawajow,23,Arina,Irena,,Хосин (?),дочь,Ж,7
+DUK-I-0800,1745,Karawajow,23,Pawieł,Paweł,,Хосин (?),сын,М,7
+DUK-I-0801,1745,Karawajow,23,Adam,Adam,,Хосин (?),сын,М,7
+DUK-I-0802,1745,Karawajow,23,Prosia,Eufrozyna,,Хосин (?),дочь,Ж,7
+DUK-I-0803,1745,Karawajow,24,Siemjon,Szymon,Chosin(?),Хосин (?),глава,М,7
+DUK-I-0804,1745,Karawajow,24,Prosia,Eufrozyna,,Хосин (?),жена,Ж,7
+DUK-I-0805,1745,Karawajow,24,Chwiedor,Teodor,,Хосин (?),сын,М,7
+DUK-I-0806,1745,Karawajow,24,Iowha,,,Хосин (?),дочь,Ж,7
+DUK-I-0807,1745,Karawajow,25,Zacharja,Zachariasz,Karotki,Коротки,глава,М,7
+DUK-I-0808,1745,Karawajow,25,Chowra,Febronia,,Коротки,жена,Ж,7
+DUK-I-0809,1745,Karawajow,25,Niczypar,Nicefor,,Коротки,сын,М,7
+DUK-I-0810,1745,Karawajow,25,Nastaza,Anastazja,,Коротки,дочь,Ж,7
+DUK-I-0811,1745,Karawajow,25,Daria,Daria,,Коротки,дочь,Ж,7
+DUK-I-0812,1745,Karawajow,26,Chwiedor,Teodor,Karotki,Коротки,глава,М,7
+DUK-I-0813,1745,Karawajow,26,Chadora,Teodora,,Коротки,жена,Ж,7
+DUK-I-0814,1745,Karawajow,27,Prokop,Prokop,Romanow,Романов,глава,М,7
+DUK-I-0815,1745,Karawajow,27,Marina,Marina,,Романов,жена,Ж,7
+DUK-I-0816,1745,Karawajow,27,Chwiedor,Teodor,,Романов,сын,М,7
+DUK-I-0817,1745,Karawajow,27,Iowha(?),,,Романов,дочь,Ж,7
+DUK-I-0818,1745,Karawajow,28,Hryszka,Grzegorz,Parcianka(?),Парцянка (?),глава,М,7
+DUK-I-0819,1745,Karawajow,28,Tatjana,Tacjana,,Парцянка (?),жена,Ж,7
+DUK-I-0820,1745,Karawajow,28,Demian,Damian,,Парцянка (?),сын,М,7
+DUK-I-0821,1745,Karawajow,28,Anna,Anna,,Парцянка (?),дочь,Ж,7
+DUK-I-0822,1745,Karawajow,28,Jan,Jan,,Парцянка (?),сын,М,7
+DUK-I-0823,1745,Karawajow,29,Sidor,Izydor,Parcianka(?),Парцянка (?),глава,М,7об
+DUK-I-0824,1745,Karawajow,29,Andrey,Andrzej,,Парцянка (?),член семьи (взрослый),М,7об
+DUK-I-0825,1745,Karawajow,29,Jesip,Józef,,Парцянка (?),сын,М,7об
+DUK-I-0826,1745,Karawajow,29,Hripina,Agrypina,,Парцянка (?),дочь,Ж,7об
+DUK-I-0827,1745,Karawajow,30,Iwan,Jan,Biełousik,Белоусик,глава,М,7об
+DUK-I-0828,1745,Karawajow,30,Maxim,Maksym,,Белоусик,член семьи (взрослый),М,7об
+DUK-I-0829,1745,Karawajow,30,Kulina,Akulina,,Белоусик,дочь,Ж,7об
+DUK-I-0830,1745,Karawajow,30,Maria,Maria,,Белоусик,дочь,Ж,7об
+DUK-I-0831,1745,Karawajow,31,Maxim,Maksym,Jawtuszok(?),Явтушок (?),глава,М,7об
+DUK-I-0832,1745,Karawajow,31,Nastaza,Anastazja,,Явтушок (?),жена,Ж,7об
+DUK-I-0833,1745,Karawajow,31,Jakow,Jakub,,Явтушок (?),сын,М,7об
+DUK-I-0834,1745,Karawajow,31,Jewdokia,Eudokia,,Явтушок (?),дочь,Ж,7об
+DUK-I-0835,1745,Karawajow,32,Maxim,Maksym,Zacharow,Захаров,глава,М,7об
+DUK-I-0836,1745,Karawajow,32,Chadora,Teodora,,Захаров,жена,Ж,7об
+DUK-I-0837,1745,Karawajow,32,Kondrat,Kondrat,,Захаров,сын,М,7об
+DUK-I-0838,1745,Karawajow,32,Apanas,Atanazy,,Захаров,сын,М,7об
+DUK-I-0839,1745,Karawajow,32,Parchim,Partenios,,Захаров,сын,М,7об
+DUK-I-0840,1745,Karawajow,32,Chadora,Teodora,,Захаров,дочь,Ж,7об
+DUK-I-0841,1745,Karawajow,32,Chadosia,Teodozja,,Захаров,дочь,Ж,7об
+DUK-I-0842,1745,Karawajow,33,Mikołay,Mikołaj,Biełousik,Белоусик,глава,М,7об
+DUK-I-0843,1745,Karawajow,33,Ahapa,Agata,,Белоусик,жена,Ж,7об
+DUK-I-0844,1745,Karawajow,33,Taras,Taras,,Белоусик,сын,М,7об
+DUK-I-0845,1745,Karawajow,33,Astap,Eustachy,,Белоусик,сын,М,7об
+DUK-I-0846,1745,Karawajow,34,Kondrat,Kondrat,Biełousik,Белоусик,глава,М,7об
+DUK-I-0847,1745,Karawajow,34,Matruna,Matrona,,Белоусик,жена,Ж,7об
+DUK-I-0848,1745,Karawajow,35,Mechied,,Pisarew,Писарев,глава,М,7об
+DUK-I-0849,1745,Karawajow,35,Maxim,Maksym,,Писарев,член семьи (взрослый),М,7об
+DUK-I-0850,1745,Karawajow,35,Chwiedor,Teodor,,Писарев,сын,М,7об
+DUK-I-0851,1745,Karawajow,35,Katrina,Katarzyna,,Писарев,дочь,Ж,7об
+DUK-I-0852,1745,Karawajow,35,Maria,Maria,,Писарев,дочь,Ж,7об
+DUK-I-0853,1745,Karawajow,35,Demian,Damian,,Писарев,сын,М,7об
+DUK-I-0854,1745,Karawajow,35,Paładja,Pelagia,,Писарев,дочь,Ж,7об
+DUK-I-0855,1745,Karawajow,35,Paraska,Paraskewa,,Писарев,дочь,Ж,7об
+DUK-I-0856,1745,Karawajow,36,Paraska,Paraskewa,Słepawronicha,Слепаврониха,глава; вдова,Ж,7об
+DUK-I-0857,1745,Karawajow,36,Chima,Eufemia,,Слепаврониха,дочь,Ж,7об
+DUK-I-0858,1745,Karawajow,36,Pałucha,Pelagia,,Слепаврониха,дочь,Ж,7об
+DUK-I-0859,1745,Karawajow,37,Taras,Taras,Pisarczyk,Писарчик,глава,М,7об
+DUK-I-0860,1745,Karawajow,37,Łukieria,Glikeria,,Писарчик,жена,Ж,7об
+DUK-I-0861,1745,Karawajow,37,Iwan,Jan,,Писарчик,сын,М,7об
+DUK-I-0862,1745,Karawajow,38,Danila,Daniel,Kiszk(?),Кишк (?),глава,М,7об
+DUK-I-0863,1745,Karawajow,38,Maria,Maria,,Кишк (?),жена,Ж,7об
+DUK-I-0864,1745,Karawajow,38,Isay,Izajasz,,Кишк (?),сын,М,7об
+DUK-I-0865,1745,Karawajow,38,Ułas,Błażej,,Кишк (?),сын,М,7об
+DUK-I-0866,1745,Karawajow,38,Prosia,Eufrozyna,,Кишк (?),дочь,Ж,7об
+DUK-I-0867,1745,Karawajow,39,Ales,Aleksy,Pisarczyk,Писарчик,глава,М,7об
+DUK-I-0868,1745,Karawajow,39,Nastaza,Anastazja,,Писарчик,жена,Ж,7об
+DUK-I-0869,1745,Karawajow,39,Miron,Miron,,Писарчик,сын,М,7об
+DUK-I-0870,1745,Karawajow,39,Pankrat,Pankracy,,Писарчик,сын,М,7об
+DUK-I-0871,1745,Karawajow,40,Chwiedor,Teodor,Pisarczyk,Писарчик,глава,М,7об
+DUK-I-0872,1745,Karawajow,40,Jewdokia,Eudokia,,Писарчик,жена,Ж,7об
+DUK-I-0873,1745,Karawajow,40,Chwiedor,Teodor,,Писарчик,сын,М,7об
+DUK-I-0874,1745,Karawajow,40,Cit,Tytus,,Писарчик,сын,М,7об
+DUK-I-0875,1745,Karawajow,40,Zienow,Zenon,,Писарчик,сын,М,7об
+DUK-I-0876,1745,Karawajow,40,Illa,Eliasz,,Писарчик,сын,М,7об
+DUK-I-0877,1745,Karawajow,40,Katrina,Katarzyna,,Писарчик,дочь,Ж,7об
+DUK-I-0878,1745,Karawajow,40,Paładia,Pelagia,,Писарчик,дочь,Ж,7об
+DUK-I-0879,1745,Karawajow,41,Aniska,Onezym,Kaga(?),Кага (?),глава,М,7об
+DUK-I-0880,1745,Karawajow,41,Asini(?),,,Кага (?),жена,Ж,7об
+DUK-I-0881,1745,Karawajow,41,Demian,Damian,,Кага (?),сын,М,7об
+DUK-I-0882,1745,Karawajow,41,Tatjana,Tacjana,,Кага (?),дочь,Ж,7об
+DUK-I-0883,1745,Karawajow,42,Martin,Marcin,Achrimczyk,Ахремчик,глава; вдовец,М,7об
+DUK-I-0884,1745,Karawajow,42,Cit,Tytus,,Ахремчик,сын,М,7об
+DUK-I-0885,1745,Karawajow,42,Dzienis,Dionizy,,Ахремчик,сын,М,7об
+DUK-I-0886,1745,Karawajow,42,Chwiedor,Teodor,,Ахремчик,сын,М,7об
+DUK-I-0887,1745,Karawajow,42,Ahapa,Agata,,Ахремчик,дочь,Ж,7об
+DUK-I-0888,1745,Karawajow,42,Awdziucha,Eudokia,,Ахремчик,дочь,Ж,7об
+DUK-I-0889,1745,Karawajow,42,Juliana,Julianna,,Ахремчик,дочь,Ж,7об
+DUK-I-0890,1745,Karawajow,42,Janka,Jan,,Ахремчик,сын,М,7об
+DUK-I-0891,1745,Karawajow,45,Juliana,Julianna,Piczuch(?),Пичух (?),глава,Ж,7об
+DUK-I-0892,1745,Karawajow,45,Astap,Eustachy,,Пичух (?),муж,М,7об
+DUK-I-0893,1745,Karawajow,45,Ahapa,Agata,,Пичух (?),дочь,Ж,7об
+DUK-I-0894,1745,Karawajow,45,Awdziucha,Eudokia,,Пичух (?),дочь,Ж,7об
+DUK-I-0895,1745,Karawajow,46,Semjon,Szymon,Piczuch(?),Пичух (?),глава,М,7об
+DUK-I-0896,1745,Karawajow,46,Natalia,Natalia,,Пичух (?),жена,Ж,7об
+DUK-I-0897,1745,Karawajow,46,Wiera,Wiera,,Пичух (?),дочь,Ж,7об
+DUK-I-0898,1745,Karawajow,46,Samus,Samuel,,Пичух (?),сын,М,7об
+DUK-I-0899,1745,Karawajow,47,Alesia,Aleksandra,Kirsztanicha(?),Кирштаниха (?),глава; вдова,Ж,7об
+DUK-I-0900,1745,Karawajow,47,Wasil,Bazyli,,Кирштаниха (?),сын,М,7об
+DUK-I-0901,1745,Karawajow,47,Baris,Borys,,Кирштаниха (?),сын,М,7об
+DUK-I-0902,1745,Karawajow,47,Martin,Marcin,,Кирштаниха (?),сын,М,7об
+DUK-I-0903,1745,Karawajow,47,Tatjana,Tacjana,,Кирштаниха (?),дочь,Ж,7об
+DUK-I-0904,1745,Karawajow,48,Wasil,Bazyli,Kirsztanow(?),Кирштанов (?),глава,М,7об
+DUK-I-0905,1745,Karawajow,48,Natalia,Natalia,,Кирштанов (?),жена,Ж,7об
+DUK-I-0906,1745,Karawajow,48,Paraska,Paraskewa,,Кирштанов (?),дочь,Ж,7об
+DUK-I-0907,1745,Karawajow,48,Jewtuch,Eutychiusz,,Кирштанов (?),сын,М,7об
+DUK-I-0908,1745,Drycyna,1,Naum,Naum,Mazanik,Мазаник,глава,М,8
+DUK-I-0909,1745,Drycyna,1,Anna,Anna,,Мазаник,жена,Ж,8
+DUK-I-0910,1745,Drycyna,1,Paraszka,Paraskewa,,Мазаник,дочь,Ж,8
+DUK-I-0911,1745,Drycyna,1,Chrystina,Krystyna,,Мазаник,дочь,Ж,8
+DUK-I-0912,1745,Drycyna,1,Ahapa,Agata,,Мазаник,дочь,Ж,8
+DUK-I-0913,1745,Drycyna,2,Prakop,Prokop,Mazanik,Мазаник,глава,М,8
+DUK-I-0914,1745,Drycyna,2,Marja,Maria,,Мазаник,жена,Ж,8
+DUK-I-0915,1745,Drycyna,2,Matwiey,Mateusz,,Мазаник,сын,М,8
+DUK-I-0916,1745,Drycyna,2,Kryszka,Krystyna,,Мазаник,дочь,Ж,8
+DUK-I-0917,1745,Drycyna,2,Chrystina,Krystyna,,Мазаник,дочь,Ж,8
+DUK-I-0918,1745,Drycyna,2,Natalia,Natalia,,Мазаник,дочь,Ж,8
+DUK-I-0919,1745,Drycyna,3,Wasil,Bazyli,Mazanikow,Мазаник,глава,М,8
+DUK-I-0920,1745,Drycyna,3,Arina,Irena,,Мазаник,жена,Ж,8
+DUK-I-0921,1745,Drycyna,3,Chwatey(?),,,Мазаник,сын,М,8
+DUK-I-0922,1745,Drycyna,3,Iwan,Jan,,Мазаник,сын,М,8
+DUK-I-0923,1745,Drycyna,3,Wiera,Wiera,,Мазаник,дочь,Ж,8
+DUK-I-0924,1745,Drycyna,3,Paraska,Paraskewa,,Мазаник,дочь,Ж,8
+DUK-I-0925,1745,Drycyna,3,Anton,Antoni,,Мазаник,сын,М,8
+DUK-I-0926,1745,Drycyna,3,Iwan,Jan,,Мазаник,сын,М,8
+DUK-I-0927,1745,Drycyna,4,Prakop,Prokop,Mazanik,Мазаник,глава,М,8
+DUK-I-0928,1745,Drycyna,4,Marjna,,,Мазаник,жена,Ж,8
+DUK-I-0929,1745,Drycyna,4,Stepan,Stefan,,Мазаник,сын,М,8
+DUK-I-0930,1745,Drycyna,4,Sysoy,,,Мазаник,сын,М,8
+DUK-I-0931,1745,Drycyna,4,Andrey,Andrzej,,Мазаник,сын,М,8
+DUK-I-0932,1745,Drycyna,4,Prosia,Eufrozyna,,Мазаник,дочь,Ж,8
+DUK-I-0933,1745,Drycyna,5,Stefan,Stefan,Mazanik,Мазаник,глава,М,8
+DUK-I-0934,1745,Drycyna,5,Łukieria,Glikeria,,Мазаник,жена,Ж,8
+DUK-I-0935,1745,Drycyna,5,Chwiedor,Teodor,,Мазаник,сын,М,8
+DUK-I-0936,1745,Drycyna,5,Paładia,Pelagia,,Мазаник,дочь,Ж,8
+DUK-I-0937,1745,Drycyna,5,Ales,Aleksy,,Мазаник,сын,М,8
+DUK-I-0938,1745,Drycyna,6,Lewon,Leon,Łowczyn,Ловчин,глава,М,8
+DUK-I-0939,1745,Drycyna,6,Luba,,,Ловчин,жена,Ж,8
+DUK-I-0940,1745,Drycyna,6,Marka,Marek,,Ловчин,сын,М,8
+DUK-I-0941,1745,Drycyna,6,Arina,Irena,,Ловчин,дочь,Ж,8
+DUK-I-0942,1745,Drycyna,7,Iwan,Jan,Kryszankow,Крышанков,глава,М,8
+DUK-I-0943,1745,Drycyna,7,Maria,Maria,,Крышанков,жена,Ж,8
+DUK-I-0944,1745,Drycyna,7,Ihnat,Ignacy,,Крышанков,сын,М,8
+DUK-I-0945,1745,Drycyna,7,Ławrin,Wawrzyniec,,Крышанков,сын,М,8
+DUK-I-0946,1745,Drycyna,7,Łukjan,Łukian,,Крышанков,сын,М,8
+DUK-I-0947,1745,Drycyna,7,Iowha,,,Крышанков,дочь,Ж,8
+DUK-I-0948,1745,Drycyna,8,Hapon,Agaton,Łabankow,Лабанок,глава,М,8
+DUK-I-0949,1745,Drycyna,8,Chrystina,Krystyna,,Лабанок,жена,Ж,8
+DUK-I-0950,1745,Drycyna,8,Maxim,Maksym,,Лабанок,сын,М,8
+DUK-I-0951,1745,Drycyna,8,Moysey,Mojżesz,,Лабанок,сын,М,8
+DUK-I-0952,1745,Drycyna,8,Chwiedor,Teodor,,Лабанок,сын,М,8
+DUK-I-0953,1745,Drycyna,8,Chwiesia,Teodozja,,Лабанок,дочь,Ж,8
+DUK-I-0954,1745,Drycyna,8,Pałucha,Pelagia,,Лабанок,дочь,Ж,8
+DUK-I-0955,1745,Drycyna,9,Pawluk,Paweł,Kazaczok,Казачик,глава,М,8
+DUK-I-0956,1745,Drycyna,9,Zosia,Zofia,,Казачик,жена,Ж,8
+DUK-I-0957,1745,Drycyna,9,Hawryła,Gabriel,,Казачик,сын,М,8
+DUK-I-0958,1745,Drycyna,10,Kondrat,Kondrat,Kazaczonka,Казачик,глава,М,8
+DUK-I-0959,1745,Drycyna,10,Maja(?),,,Казачик,жена,Ж,8
+DUK-I-0960,1745,Drycyna,10,Zinowia,Zenobia,,Казачик,дочь,Ж,8
+DUK-I-0961,1745,Drycyna,11,Sak,Izaak,Waźnikow,Важник,глава; вдовец,М,8
+DUK-I-0962,1745,Drycyna,11,Anan,Ananiasz,,Важник,сын,М,8
+DUK-I-0963,1745,Drycyna,11,Anna,Anna,,Важник,дочь,Ж,8
+DUK-I-0964,1745,Drycyna,12,Cimoch,Tymoteusz,Łabanok,Лабанок,глава; вдовец,М,8
+DUK-I-0965,1745,Drycyna,12,Atrosz,,,Лабанок,сын,М,8
+DUK-I-0966,1745,Drycyna,12,Arina,Irena,,Лабанок,дочь,Ж,8
+DUK-I-0967,1745,Drycyna,13,Iwan,Jan,Łabankow,Лабанок,глава,М,8
+DUK-I-0968,1745,Drycyna,13,Juliana,Julianna,,Лабанок,жена,Ж,8
+DUK-I-0969,1745,Drycyna,13,Astap,Eustachy,,Лабанок,сын,М,8
+DUK-I-0970,1745,Drycyna,13,Siemjon,Szymon,,Лабанок,сын,М,8
+DUK-I-0971,1745,Drycyna,13,Pawluk,Paweł,,Лабанок,сын,М,8
+DUK-I-0972,1745,Drycyna,13,Piotr,Piotr,,Лабанок,сын,М,8
+DUK-I-0973,1745,Drycyna,13,Sciepan,Stefan,,Лабанок,сын,М,8
+DUK-I-0974,1745,Drycyna,14,Chwiedor,Teodor,Łabankow,Лабанок,глава,М,8
+DUK-I-0975,1745,Drycyna,14,Ahapa,Agata,,Лабанок,жена,Ж,8
+DUK-I-0976,1745,Drycyna,14,Iwan,Jan,,Лабанок,сын,М,8
+DUK-I-0977,1745,Drycyna,15,Chwiedor,Teodor,Łabankow,Лабанок,глава,М,8
+DUK-I-0978,1745,Drycyna,15,Jewdokia,Eudokia,,Лабанок,жена,Ж,8
+DUK-I-0979,1745,Drycyna,15,Danila,Daniel,,Лабанок,сын,М,8
+DUK-I-0980,1745,Drycyna,15,Jewdokia(?),Eudokia (?),,Лабанок,дочь,Ж,8
+DUK-I-0981,1745,Drycyna,15,Wasil,Bazyli,,Лабанок,сын,М,8
+DUK-I-0982,1745,Drycyna,15,Ahapa,Agata,,Лабанок,дочь,Ж,8
+DUK-I-0983,1745,Drycyna,15,Chrystina,Krystyna,,Лабанок,дочь,Ж,8
+DUK-I-0984,1745,Drycyna,16,Demian,Damian,Klimow,Климов,глава; вдовец,М,8
+DUK-I-0985,1745,Drycyna,16,Wasil,Bazyli,,Климов,сын,М,8
+DUK-I-0986,1745,Drycyna,16,Ksenia,Ksenia,,Климов,дочь,Ж,8
+DUK-I-0987,1745,Drycyna,16,Iowha,,,Климов,дочь,Ж,8
+DUK-I-0988,1745,Drycyna,17,Iwan,Jan,Klimow,Климов,глава,М,8
+DUK-I-0989,1745,Drycyna,17,Axinja,Ksenia,,Климов,жена,Ж,8
+DUK-I-0990,1745,Drycyna,17,Ihnat,Ignacy,,Климов,сын,М,8
+DUK-I-0991,1745,Drycyna,17,Juliana,Julianna,,Климов,дочь,Ж,8
+DUK-I-0992,1745,Drycyna,17,Marja,Maria,,Климов,дочь,Ж,8
+DUK-I-0993,1745,Drycyna,18,Nastaza,Anastazja,Łapienczycha,Лапеница,глава; вдова,Ж,8об
+DUK-I-0994,1745,Drycyna,18,Kuźma,Kosma,,Лапеница,сын,М,8об
+DUK-I-0995,1745,Drycyna,18,Anton,Antoni,,Лапеница,сын,М,8об
+DUK-I-0996,1745,Drycyna,18,Moysey,Mojżesz,,Лапеница,сын,М,8об
+DUK-I-0997,1745,Drycyna,18,Alesia,Aleksandra,,Лапеница,дочь,Ж,8об
+DUK-I-0998,1745,Drycyna,18,Metania,Melania,,Лапеница,дочь,Ж,8об
+DUK-I-0999,1745,Drycyna,18,Matrona,Matrona,,Лапеница,дочь,Ж,8об
+DUK-I-1000,1745,Drycyna,19,Siemjon,Szymon,Waźnik,Важник,глава,М,8об
+DUK-I-1001,1745,Drycyna,19,Awdziucha,Eudokia,,Важник,жена,Ж,8об
+DUK-I-1002,1745,Drycyna,19,Roman,Roman,,Важник,сын,М,8об
+DUK-I-1003,1745,Drycyna,19,Chadora,Teodora,,Важник,дочь,Ж,8об
+DUK-I-1004,1745,Drycyna,20,Kondrat,Kondrat,Waźnik,Важник,глава,М,8об
+DUK-I-1005,1745,Drycyna,20,Darja,Daria,,Важник,жена,Ж,8об
+DUK-I-1006,1745,Drycyna,20,Kozma,Kosma,,Важник,сын,М,8об
+DUK-I-1007,1745,Drycyna,20,Iwan,Jan,,Важник,сын,М,8об
+DUK-I-1008,1745,Drycyna,20,Łohwin,Longin,,Важник,сын,М,8об
+DUK-I-1009,1745,Drycyna,20,Awdziucha,Eudokia,,Важник,дочь,Ж,8об
+DUK-I-1010,1745,Drycyna,20,Paraszka,Paraskewa,,Важник,дочь,Ж,8об
+DUK-I-1011,1745,Drycyna,21,Jas,Jan,Daniłkow,Данилков,глава,М,8об
+DUK-I-1012,1745,Drycyna,21,Marja,Maria,,Данилков,жена,Ж,8об
+DUK-I-1013,1745,Drycyna,21,Kryszka,Krystyna,,Данилков,дочь,Ж,8об
+DUK-I-1014,1745,Drycyna,21,Jakow,Jakub,,Данилков,сын,М,8об
+DUK-I-1015,1745,Drycyna,21,Matania,Melania,,Данилков,дочь,Ж,8об
+DUK-I-1016,1745,Drycyna,21,Mikita,Nikita,,Данилков,сын,М,8об
+DUK-I-1017,1745,Drycyna,22,Wasil,Bazyli,Strelcow,Стрельцов,глава; вдовец,М,8об
+DUK-I-1018,1745,Drycyna,22,Iwan,Jan,,Стрельцов,сын,М,8об
+DUK-I-1019,1745,Drycyna,22,Alexij,Aleksy,,Стрельцов,сын,М,8об
+DUK-I-1020,1745,Drycyna,22,Tatjana,Tacjana,,Стрельцов,дочь,Ж,8об
+DUK-I-1021,1745,Drycyna,22,Mira(?),,,Стрельцов,дочь,Ж,8об
+DUK-I-1022,1745,Drycyna,22,Janka,Jan,,Стрельцов,сын,М,8об
+DUK-I-1023,1745,Drycyna,22,Dionisi,Dionizy,,Стрельцов,сын,М,8об
+DUK-I-1024,1745,Drycyna,22,Prosia,Eufrozyna,,Стрельцов,дочь,Ж,8об
+DUK-I-1025,1745,Drycyna,22,Natalja,Natalia,,Стрельцов,дочь,Ж,8об
+DUK-I-1026,1745,Drycyna,23,Chwiesia,Teodozja,Kamlukowa,Камлюков,глава; вдова,Ж,8об
+DUK-I-1027,1745,Drycyna,23,Jesip,Józef,,Камлюков,сын,М,8об
+DUK-I-1028,1745,Drycyna,23,Anna,Anna,,Камлюков,дочь,Ж,8об
+DUK-I-1029,1745,Drycyna,23,Roman,Roman,,Камлюков,сын,М,8об
+DUK-I-1030,1745,Drycyna,23,Juliana,Julianna,,Камлюков,дочь,Ж,8об
+DUK-I-1031,1745,Drycyna,23,Iowha,,,Камлюков,дочь,Ж,8об
+DUK-I-1032,1745,Drycyna,24,Miron,Miron,Kamlukow,Камлюков,глава,М,8об
+DUK-I-1033,1745,Drycyna,24,Paraska,Paraskewa,,Камлюков,жена,Ж,8об
+DUK-I-1034,1745,Drycyna,24,Siemjon,Szymon,,Камлюков,сын,М,8об
+DUK-I-1035,1745,Drycyna,24,Apanas,Atanazy,,Камлюков,сын,М,8об
+DUK-I-1036,1745,Drycyna,25,Jurka,Jerzy,Mazanik(?),Мазаник (?),глава,М,8об
+DUK-I-1037,1745,Drycyna,25,Marja,Maria,,Мазаник (?),жена,Ж,8об
+DUK-I-1038,1745,Drycyna,25,Mechied,,,Мазаник (?),сын,М,8об
+DUK-I-1039,1745,Drycyna,25,Andrey,Andrzej,,Мазаник (?),сын,М,8об
+DUK-I-1040,1745,Drycyna,25,Darja,Daria,,Мазаник (?),дочь,Ж,8об
+DUK-I-1041,1745,Drycyna,25,Nastaza,Anastazja,,Мазаник (?),дочь,Ж,8об
+DUK-I-1042,1745,Drycyna,26,Prochor,Prochor,Mazanik,Мазаник,глава,М,8об
+DUK-I-1043,1745,Drycyna,26,Ahapa,Agata,,Мазаник,жена,Ж,8об
+DUK-I-1044,1745,Drycyna,26,Wasil,Bazyli,,Мазаник,сын,М,8об
+DUK-I-1045,1745,Drycyna,26,Ameljan,Emilian,,Мазаник,сын,М,8об
+DUK-I-1046,1745,Drycyna,27,Kondrat,Kondrat,Stassow(?),Стассов (?),глава,М,8об
+DUK-I-1047,1745,Drycyna,27,Iowha,,,Стассов (?),жена,Ж,8об
+DUK-I-1048,1745,Drycyna,27,Pawluk,Paweł,,Стассов (?),сын,М,8об
+DUK-I-1049,1745,Drycyna,27,Stefan,Stefan,,Стассов (?),сын,М,8об
+DUK-I-1050,1745,Drycyna,28,Michał,Michał,Zielenicwski(?),Зеленевский (?),глава,М,8об
+DUK-I-1051,1745,Drycyna,28,Prosia,Eufrozyna,,Зеленевский (?),жена,Ж,8об
+DUK-I-1052,1745,Drycyna,28,Chwiedor,Teodor,,Зеленевский (?),сын,М,8об
+DUK-I-1053,1745,Drycyna,28,Niczypar,Nicefor,,Зеленевский (?),сын,М,8об
+DUK-I-1054,1745,Drycyna,28,Matwiey,Mateusz,,Зеленевский (?),сын,М,8об
+DUK-I-1055,1745,Drycyna,28,Karniey,Korneliusz,,Зеленевский (?),сын,М,8об
+DUK-I-1056,1745,Drycyna,28,Łukjan,Łukian,,Зеленевский (?),сын,М,8об
+DUK-I-1057,1745,Drycyna,29,Kondrat,Kondrat,Mazanik,Мазаник,глава,М,8об
+DUK-I-1058,1745,Drycyna,29,Ahapa,Agata,,Мазаник,жена,Ж,8об
+DUK-I-1059,1745,Drycyna,29,Siemjon,Szymon,,Мазаник,сын,М,8об
+DUK-I-1060,1745,Drycyna,29,Moysey,Mojżesz,,Мазаник,сын,М,8об
+DUK-I-1061,1745,Drycyna,29,Paładia,Pelagia,,Мазаник,дочь,Ж,8об
+DUK-I-1062,1745,Drycyna,29,Anna,Anna,,Мазаник,дочь,Ж,8об
+DUK-I-1063,1745,Drycyna,30,Chwiedor,Teodor,Słapak(?),Слапак (?),глава,М,8об
+DUK-I-1064,1745,Drycyna,30,Paładia,Pelagia,,Слапак (?),жена,Ж,8об
+DUK-I-1065,1745,Drycyna,30,Dawid,Dawid,,Слапак (?),сын,М,8об
+DUK-I-1066,1745,Drycyna,31,Chwiedor,Teodor,Łowczyk,Ловчик,глава,М,8об
+DUK-I-1067,1745,Drycyna,31,Iowha,,,Ловчик,жена,Ж,8об
+DUK-I-1068,1745,Drycyna,31,Siemjon,Szymon,,Ловчик,сын,М,8об
+DUK-I-1069,1745,Drycyna,31,Łohwin,Longin,,Ловчик,сын,М,8об
+DUK-I-1070,1745,Drycyna,31,Iwan,Jan,,Ловчик,сын,М,8об
+DUK-I-1071,1745,Drycyna,31,Kryszka,Krystyna,,Ловчик,дочь,Ж,8об
+DUK-I-1072,1745,Drycyna,31,Tosia,Antonina,,Ловчик,дочь,Ж,8об
+DUK-I-1073,1745,Drycyna,31,Ahapa,Agata,,Ловчик,дочь,Ж,8об
+DUK-I-1074,1745,Drycyna,31,Wiera,Wiera,,Ловчик,дочь,Ж,8об
+DUK-I-1075,1745,Drycyna,32,Illa,Eliasz,Łowczyk,Ловчик,глава; вдовец,М,8об
+DUK-I-1076,1745,Drycyna,32,Kryszka,Krystyna,,Ловчик,дочь,Ж,8об
+DUK-I-1077,1745,Drycyna,32,Demian,Damian,,Ловчик,сын,М,8об
+DUK-I-1078,1745,Drycyna,32,Pałucha,Pelagia,,Ловчик,дочь,Ж,8об
+DUK-I-1079,1745,Drycyna,32,Natalia,Natalia,,Ловчик,дочь,Ж,8об
+DUK-I-1080,1745,Drycyna,33,Moysey,Mojżesz,Mazanikow,Мазаник,глава,М,8об
+DUK-I-1081,1745,Drycyna,33,Marja,Maria,,Мазаник,жена,Ж,8об
+DUK-I-1082,1745,Drycyna,33,Ahapa,Agata,,Мазаник,дочь,Ж,8об
+DUK-I-1083,1745,Drycyna,33,Iwan,Jan,,Мазаник,сын,М,8об
+DUK-I-1084,1745,Drycyna,33,Samus,Samuel,,Мазаник,сын,М,8об
+DUK-I-1085,1745,Drycyna,33,Iowha,,,Мазаник,дочь,Ж,8об
+DUK-I-1086,1745,Drycyna,33,Andros,Andronik,,Мазаник,сын,М,8об
+DUK-I-1087,1745,Drycyna,34,Chwiedor,Teodor,Waźnikow,Важник,глава,М,9
+DUK-I-1088,1745,Drycyna,34,Jewdokia,Eudokia,,Важник,жена,Ж,9
+DUK-I-1089,1745,Drycyna,34,Łohwin,Longin,,Важник,сын,М,9
+DUK-I-1090,1745,Drycyna,34,Tatjana,Tacjana,,Важник,дочь,Ж,9
+DUK-I-1091,1745,Drycyna,35,Danila,Daniel,Łowczyk,Ловчик,глава,М,9
+DUK-I-1092,1745,Drycyna,35,Kryszka,Krystyna,,Ловчик,жена,Ж,9
+DUK-I-1093,1745,Drycyna,35,Chrystina,Krystyna,,Ловчик,дочь,Ж,9
+DUK-I-1094,1745,Drycyna,35,Iwan,Jan,,Ловчик,сын,М,9
+DUK-I-1095,1745,Drycyna,35,Matrona,Matrona,,Ловчик,дочь,Ж,9
+DUK-I-1096,1745,Drycyna,35,Metania,Melania,,Ловчик,дочь,Ж,9
+DUK-I-1097,1745,Drycyna,36,Jewchim,Eutymiusz,Mazanik,Мазаник,глава,М,9
+DUK-I-1098,1745,Drycyna,36,Axinia,Ksenia,,Мазаник,жена,Ж,9
+DUK-I-1099,1745,Drycyna,36,Chwiedor,Teodor,,Мазаник,сын,М,9
+DUK-I-1100,1745,Drycyna,36,Matwiej,Mateusz,,Мазаник,сын,М,9
+DUK-I-1101,1745,Drycyna,37,Hryszka,Grzegorz,Łukjanow,Лукянов,глава,М,9
+DUK-I-1102,1745,Drycyna,37,Paraska,Paraskewa,,Лукянов,жена,Ж,9
+DUK-I-1103,1745,Drycyna,37,Iwan,Jan,,Лукянов,сын,М,9
+DUK-I-1104,1745,Drycyna,37,Siemjon,Szymon,,Лукянов,сын,М,9
+DUK-I-1105,1745,Drycyna,38,Pilip,Filip,Babukow,Бабуков,глава,М,9
+DUK-I-1106,1745,Drycyna,38,Matrona,Matrona,,Бабуков,жена,Ж,9
+DUK-I-1107,1745,Drycyna,38,Anna,Anna,,Бабуков,дочь,Ж,9
+DUK-I-1108,1745,Drycyna,38,Zacharia,Zachariasz,,Бабуков,сын,М,9
+DUK-I-1109,1745,Drycyna,39,Ameljan,Emilian,Babukow,Бабуков,глава,М,9
+DUK-I-1110,1745,Drycyna,39,Arina,Irena,,Бабуков,жена,Ж,9
+DUK-I-1111,1745,Drycyna,39,Anna,Anna,,Бабуков,дочь,Ж,9
+DUK-I-1112,1745,Drycyna,40,Kondrat,Kondrat,Azarok,Азарок,глава; вдовец,М,9
+DUK-I-1113,1745,Drycyna,40,Karpus,Karp,,Азарок,сын,М,9
+DUK-I-1114,1745,Drycyna,40,Siemjon,Szymon,,Азарок,сын,М,9
+DUK-I-1115,1745,Drycyna,40,Natalia,Natalia,,Азарок,дочь,Ж,9
+DUK-I-1116,1745,Drycyna,41,Jasiuk,Jan,Zienowczyk,Зеновчик,глава,М,9
+DUK-I-1117,1745,Drycyna,41,Ahapa,Agata,,Зеновчик,жена,Ж,9
+DUK-I-1118,1745,Drycyna,41,Jakow,Jakub,,Зеновчик,сын,М,9
+DUK-I-1119,1745,Drycyna,41,Niczypar,Nicefor,,Зеновчик,сын,М,9
+DUK-I-1120,1745,Drycyna,42,Awdziucha,Eudokia,Miechsiedzicha,Мехседзиха,глава; вдова,Ж,9
+DUK-I-1121,1745,Drycyna,42,Prokop,Prokop,,Мехседзиха,сын,М,9
+DUK-I-1122,1745,Drycyna,42,Sawastij,Sebastian,,Мехседзиха,сын,М,9
+DUK-I-1123,1745,Drycyna,42,Stefan,Stefan,,Мехседзиха,сын,М,9
+DUK-I-1124,1745,Drycyna,42,Iwan,Jan,,Мехседзиха,сын,М,9
+DUK-I-1125,1745,Drycyna,42,Ławrin,Wawrzyniec,,Мехседзиха,сын,М,9
+DUK-I-1126,1745,Drycyna,42,Ahapa,Agata,,Мехседзиха,дочь,Ж,9
+DUK-I-1127,1745,Drycyna,42,Awdziucha,Eudokia,,Мехседзиха,дочь,Ж,9
+DUK-I-1128,1745,Drycyna,42,Pałucha,Pelagia,,Мехседзиха,дочь,Ж,9
+DUK-I-1129,1745,Drycyna,43,Anan,Ananiasz,Bliźnikow,Близнюк,глава,М,9
+DUK-I-1130,1745,Drycyna,43,Ahapa,Agata,,Близнюк,жена,Ж,9
+DUK-I-1131,1745,Drycyna,43,Chwiedor,Teodor,,Близнюк,сын,М,9
+DUK-I-1132,1745,Drycyna,43,Kirik,Cyryk,,Близнюк,сын,М,9
+DUK-I-1133,1745,Drycyna,43,Makar,Makary,,Близнюк,сын,М,9
+DUK-I-1134,1745,Drycyna,43,Anna,Anna,,Близнюк,дочь,Ж,9
+DUK-I-1135,1745,Drycyna,43,Natalia,Natalia,,Близнюк,дочь,Ж,9
+DUK-I-1136,1745,Drycyna,44,Achrim,Efrem,Bliźniukow,Близнюк,глава,М,9
+DUK-I-1137,1745,Drycyna,44,Jewrusia(?),,,Близнюк,жена,Ж,9
+DUK-I-1138,1745,Drycyna,44,Chwiedor,Teodor,,Близнюк,сын,М,9
+DUK-I-1139,1745,Drycyna,44,Hanna,Anna,,Близнюк,дочь,Ж,9
+DUK-I-1140,1745,Drycyna,44,Iowha,,,Близнюк,дочь,Ж,9
+DUK-I-1141,1745,Drycyna,45,Kalenik,Kalinik,Bliźniukow,Близнюк,глава,М,9
+DUK-I-1142,1745,Drycyna,45,Iowha,,,Близнюк,жена,Ж,9
+DUK-I-1143,1745,Drycyna,45,Kryszka,Krystyna,,Близнюк,дочь,Ж,9
+DUK-I-1144,1745,Drycyna,45,Apanas,Atanazy,,Близнюк,сын,М,9
+DUK-I-1145,1745,Drycyna,46,Wasil,Bazyli,Niemahajow,Немогай,глава,М,9
+DUK-I-1146,1745,Drycyna,46,Warusza,Barbara,,Немогай,жена,Ж,9
+DUK-I-1147,1745,Drycyna,46,Stefan,Stefan,,Немогай,сын,М,9
+DUK-I-1148,1745,Drycyna,46,Aniska,Onezym,,Немогай,сын,М,9
+DUK-I-1149,1745,Drycyna,46,Awdziucha,Eudokia,,Немогай,дочь,Ж,9
+DUK-I-1150,1745,Drycyna,46,Matrona,Matrona,,Немогай,дочь,Ж,9
+DUK-I-1151,1745,Drycyna,47,Sawa,Sawa,Strelcow,Стрельцов,глава,М,9
+DUK-I-1152,1745,Drycyna,47,Luba,,,Стрельцов,жена,Ж,9
+DUK-I-1153,1745,Drycyna,47,Kryszka,Krystyna,,Стрельцов,дочь,Ж,9
+DUK-I-1154,1745,Drycyna,47,Janka,Jan,,Стрельцов,сын,М,9
+DUK-I-1155,1745,Drycyna,48,Michał,Michał,Mazanik,Мазаник,глава,М,9
+DUK-I-1156,1745,Drycyna,48,Iowha,,,Мазаник,жена,Ж,9
+DUK-I-1157,1745,Drycyna,48,Jakow,Jakub,,Мазаник,сын,М,9
+DUK-I-1158,1745,Drycyna,48,Ancip,Antypas,,Мазаник,сын,М,9
+DUK-I-1159,1745,Drycyna,48,Lew(?),,,Мазаник,сын,М,9
+DUK-I-1160,1745,Drycyna,49,Matwiey,Mateusz,Mazanik,Мазаник,глава; вдовец,М,9
+DUK-I-1161,1745,Drycyna,49,Maxim,Maksym,,Мазаник,сын,М,9
+DUK-I-1162,1745,Drycyna,49,Ihnat,Ignacy,,Мазаник,сын,М,9
+DUK-I-1163,1745,Drycyna,49,Prosia,Eufrozyna,,Мазаник,дочь,Ж,9
+DUK-I-1164,1745,Drycyna,49,Nastaza,Anastazja,,Мазаник,дочь,Ж,9
+DUK-I-1165,1745,Drycyna,49,Iowha,,,Мазаник,дочь,Ж,9
+DUK-I-1166,1745,Drycyna,50,Chwiedor,Teodor,Nimahajow,Немогай,глава,М,9
+DUK-I-1167,1745,Drycyna,50,Ahapa,Agata,,Немогай,жена,Ж,9
+DUK-I-1168,1745,Drycyna,50,Jesip,Józef,,Немогай,сын,М,9
+DUK-I-1169,1745,Drycyna,50,Taras,Taras,,Немогай,сын,М,9
+DUK-I-1170,1745,Drycyna,50,Nikita,Nikita,,Немогай,сын,М,9
+DUK-I-1171,1745,Drycyna,50,Maxim,Maksym,,Немогай,сын,М,9
+DUK-I-1172,1745,Drycyna,50,Nastaza,Anastazja,,Немогай,дочь,Ж,9
+DUK-I-1173,1745,Drycyna,50,Prosia,Eufrozyna,,Немогай,дочь,Ж,9
+DUK-I-1174,1745,Drycyna,51,Siemjon,Szymon,Niemahajow,Немогай,глава,М,9об
+DUK-I-1175,1745,Drycyna,51,Chadora,Teodora,,Немогай,жена,Ж,9об
+DUK-I-1176,1745,Drycyna,51,Ławryn,Wawrzyniec,,Немогай,сын,М,9об
+DUK-I-1177,1745,Drycyna,51,Awdziucha,Eudokia,,Немогай,дочь,Ж,9об
+DUK-I-1178,1745,Drycyna,52,Jas,Jan,Nimahajow,Немогай,глава,М,9об
+DUK-I-1179,1745,Drycyna,52,Sita(?),,,Немогай,член семьи (взрослый),,9об
+DUK-I-1180,1745,Drycyna,52,Wiera,Wiera,,Немогай,дочь,Ж,9об
+DUK-I-1181,1745,Drycyna,52,Tatjana,Tacjana,,Немогай,дочь,Ж,9об
+DUK-I-1182,1745,Drycyna,53,Apanas,Atanazy,Hulak,Гуляк,глава,М,9об
+DUK-I-1183,1745,Drycyna,53,Daria,Daria,,Гуляк,жена,Ж,9об
+DUK-I-1184,1745,Drycyna,53,Dzienis,Dionizy,,Гуляк,сын,М,9об
+DUK-I-1185,1745,Drycyna,53,Hawryła,Gabriel,,Гуляк,сын,М,9об
+DUK-I-1186,1745,Drycyna,53,Pilip,Filip,,Гуляк,сын,М,9об
+DUK-I-1187,1745,Drycyna,53,Nastaza,Anastazja,,Гуляк,дочь,Ж,9об
+DUK-I-1188,1745,Drycyna,53,Maria,Maria,,Гуляк,дочь,Ж,9об
+DUK-I-1189,1745,Drycyna,54,Prokop,Prokop,Niemahay,Немогай,глава,М,9об
+DUK-I-1190,1745,Drycyna,54,Justimia,,,Немогай,жена,Ж,9об
+DUK-I-1191,1745,Drycyna,54,Hapon,Agaton,,Немогай,сын,М,9об
+DUK-I-1192,1745,Drycyna,54,Iwan,Jan,,Немогай,сын,М,9об
+DUK-I-1193,1745,Drycyna,55,Mechied,,Kuryczyn,Курычин,глава,М,9об
+DUK-I-1194,1745,Drycyna,55,Awdziucha,Eudokia,,Курычин,жена,Ж,9об
+DUK-I-1195,1745,Drycyna,55,Michał,Michał,,Курычин,сын,М,9об
+DUK-I-1196,1745,Drycyna,55,Zosia,Zofia,,Курычин,дочь,Ж,9об
+DUK-I-1197,1745,Drycyna,55,Maria,Maria,,Курычин,дочь,Ж,9об
+DUK-I-1198,1745,Drycyna,56,Michałka,Michał,Pasawy(?),Пасавы (?),глава,М,9об
+DUK-I-1199,1745,Drycyna,56,Axinia,Ksenia,,Пасавы (?),жена,Ж,9об
+DUK-I-1200,1745,Drycyna,56,Andrey,Andrzej,,Пасавы (?),сын,М,9об
+DUK-I-1201,1745,Matarowa,1,Jewchim,Eutymiusz,Łahuta,Лагута,глава,М,9об
+DUK-I-1202,1745,Matarowa,1,Paładja,Pelagia,,Лагута,жена,Ж,9об
+DUK-I-1203,1745,Matarowa,1,Archip,Archip,,Лагута,сын,М,9об
+DUK-I-1204,1745,Matarowa,1,Jermoł,Hermolaus,,Лагута,сын,М,9об
+DUK-I-1205,1745,Matarowa,1,Pawieł,Paweł,,Лагута,сын,М,9об
+DUK-I-1206,1745,Matarowa,1,Jekut(?),,,Лагута,ребёнок,,9об
+DUK-I-1207,1745,Matarowa,1,Axinia,Ksenia,,Лагута,дочь,Ж,9об
+DUK-I-1208,1745,Matarowa,1,Luca,Łucja,,Лагута,дочь,Ж,9об
+DUK-I-1209,1745,Matarowa,1,Jewdokia,Eudokia,,Лагута,дочь,Ж,9об
+DUK-I-1210,1745,Matarowa,1,Marja,Maria,,Лагута,дочь,Ж,9об
+DUK-I-1211,1745,Matarowa,2,Katrina,Katarzyna,Słabanicha(?),Слабаниха (?),глава; вдова,Ж,9об
+DUK-I-1212,1745,Matarowa,2,Apanas,Atanazy,,Слабаниха (?),сын,М,9об
+DUK-I-1213,1745,Matarowa,2,Amelian,Emilian,,Слабаниха (?),сын,М,9об
+DUK-I-1214,1745,Matarowa,2,Wasil,Bazyli,,Слабаниха (?),сын,М,9об
+DUK-I-1215,1745,Matarowa,2,Jakow,Jakub,,Слабаниха (?),сын,М,9об
+DUK-I-1216,1745,Matarowa,2,Maria,Maria,,Слабаниха (?),дочь,Ж,9об
+DUK-I-1217,1745,Matarowa,2,Jewdokia,Eudokia,,Слабаниха (?),дочь,Ж,9об
+DUK-I-1218,1745,Matarowa,2,Maria,Maria,,Слабаниха (?),дочь,Ж,9об
+DUK-I-1219,1745,Matarowa,3,Jewdokia,Eudokia,Wawdzicha(?),Вавдзиха (?),глава; вдова,Ж,9об
+DUK-I-1220,1745,Matarowa,3,Staśka,Stanisław,,Вавдзиха (?),сын,М,9об
+DUK-I-1221,1745,Matarowa,3,Lewon,Leon,,Вавдзиха (?),сын,М,9об
+DUK-I-1222,1745,Matarowa,3,Zosia,Zofia,,Вавдзиха (?),дочь,Ж,9об
+DUK-I-1223,1745,Matarowa,3,Jaśka,Jan,,Вавдзиха (?),сын,М,9об
+DUK-I-1224,1745,Matarowa,3,Ahapa,Agata,,Вавдзиха (?),дочь,Ж,9об
+DUK-I-1225,1745,Matarowa,3,Axinia,Ksenia,,Вавдзиха (?),дочь,Ж,9об
+DUK-I-1226,1745,Matarowa,4,Michał,Michał,Wawczok,Вовчок,глава; вдовец,М,9об
+DUK-I-1227,1745,Matarowa,4,Paładja,Pelagia,,Вовчок,дочь,Ж,9об
+DUK-I-1228,1745,Matarowa,4,Iwan,Jan,,Вовчок,сын,М,9об
+DUK-I-1229,1745,Matarowa,4,Anna,Anna,,Вовчок,дочь,Ж,9об
+DUK-I-1230,1745,Matarowa,5,Siemjan,Szymon,Rublewski,Рублевский,глава,М,9об
+DUK-I-1231,1745,Matarowa,5,Axinia,Ksenia,,Рублевский,жена,Ж,9об
+DUK-I-1232,1745,Matarowa,5,Kryszka,Krystyna,,Рублевский,дочь,Ж,9об
+DUK-I-1233,1745,Matarowa,5,Stefan,Stefan,,Рублевский,сын,М,9об
+DUK-I-1234,1745,Matarowa,5,Metania,Melania,,Рублевский,дочь,Ж,9об
+DUK-I-1235,1745,Matarowa,5,Natalia,Natalia,,Рублевский,дочь,Ж,9об
+DUK-I-1236,1745,Matarowa,6,Axinja,Ksenia,Moskalicha,Москалиха,глава; вдова,Ж,9об
+DUK-I-1237,1745,Matarowa,6,Kondrat,Kondrat,,Москалиха,сын,М,9об
+DUK-I-1238,1745,Matarowa,6,Lewon,Leon,,Москалиха,сын,М,9об
+DUK-I-1239,1745,Matarowa,6,Matwiey,Mateusz,,Москалиха,сын,М,9об
+DUK-I-1240,1745,Matarowa,6,Jan,Jan,,Москалиха,сын,М,9об
+DUK-I-1241,1745,Matarowa,6,Iowha,,,Москалиха,дочь,Ж,9об
+DUK-I-1242,1745,Matarowa,6,Paraska,Paraskewa,,Москалиха,дочь,Ж,9об
+DUK-I-1243,1745,Matarowa,7,Jan,Jan,Kawnier(?),Кавнер (?),глава,М,10
+DUK-I-1244,1745,Matarowa,7,Prosia,Eufrozyna,,Кавнер (?),жена,Ж,10
+DUK-I-1245,1745,Matarowa,7,Apanas,Atanazy,,Кавнер (?),сын,М,10
+DUK-I-1246,1745,Matarowa,7,Anna,Anna,,Кавнер (?),дочь,Ж,10
+DUK-I-1247,1745,Matarowa,7,Siemjon,Szymon,,Кавнер (?),сын,М,10
+DUK-I-1248,1745,Matarowa,8,Łazar,Łazarz,Daraszko,Дарашко,глава,М,10
+DUK-I-1249,1745,Matarowa,8,Iowha,,,Дарашко,жена,Ж,10
+DUK-I-1250,1745,Matarowa,8,Chwiedor,Teodor,,Дарашко,сын,М,10
+DUK-I-1251,1745,Matarowa,8,Axinia,Ksenia,,Дарашко,дочь,Ж,10
+DUK-I-1252,1745,Matarowa,9,Nastaza,Anastazja,Daraszkowa,Дарашко,глава; вдова,Ж,10
+DUK-I-1253,1745,Matarowa,9,Jakow,Jakub,,Дарашко,сын,М,10
+DUK-I-1254,1745,Matarowa,9,Andrey,Andrzej,,Дарашко,сын,М,10
+DUK-I-1255,1745,Matarowa,9,Marja,Maria,,Дарашко,дочь,Ж,10
+DUK-I-1256,1745,Marcybieliszki,1,Pawieł,Paweł,Łatuszka,Латушка,глава,М,10
+DUK-I-1257,1745,Marcybieliszki,1,Justimia,,,Латушка,жена,Ж,10
+DUK-I-1258,1745,Marcybieliszki,1,Stefa(?),,,Латушка,дочь,Ж,10
+DUK-I-1259,1745,Marcybieliszki,1,Michałka,Michał,,Латушка,сын,М,10
+DUK-I-1260,1745,Marcybieliszki,1,Jewdokia,Eudokia,,Латушка,дочь,Ж,10
+DUK-I-1261,1745,Marcybieliszki,1,Metania,Melania,,Латушка,дочь,Ж,10
+DUK-I-1262,1745,Marcybieliszki,1,Prosia,Eufrozyna,,Латушка,дочь,Ж,10
+DUK-I-1263,1745,Marcybieliszki,1,Matrona,Matrona,,Латушка,дочь,Ж,10
+DUK-I-1264,1745,Marcybieliszki,2,Ahapa,Agata,Łatuszczyna,Латушка,глава; вдова,Ж,10
+DUK-I-1265,1745,Marcybieliszki,2,Anton,Antoni,,Латушка,сын,М,10
+DUK-I-1266,1745,Marcybieliszki,2,Samus,Samuel,,Латушка,сын,М,10
+DUK-I-1267,1745,Marcybieliszki,2,Łukieria,Glikeria,,Латушка,дочь,Ж,10
+DUK-I-1268,1745,Marcybieliszki,3,Chama,Tomasz,Łatuszka,Латушка,глава,М,10
+DUK-I-1269,1745,Marcybieliszki,3,Paładia,Pelagia,,Латушка,жена,Ж,10
+DUK-I-1270,1745,Marcybieliszki,3,Ławryn,Wawrzyniec,,Латушка,сын,М,10
+DUK-I-1271,1745,Marcybieliszki,3,Matwiey,Mateusz,,Латушка,сын,М,10
+DUK-I-1272,1745,Marcybieliszki,3,Chadora,Teodora,,Латушка,дочь,Ж,10
+DUK-I-1273,1745,Marcybieliszki,3,Jan,Jan,,Латушка,сын,М,10
+DUK-I-1274,1745,Marcybieliszki,4,Chwiedor,Teodor,Harbok,Гарбок,глава,М,10
+DUK-I-1275,1745,Marcybieliszki,4,Irina,Irena,,Гарбок,жена,Ж,10
+DUK-I-1276,1745,Marcybieliszki,4,Samus,Samuel,,Гарбок,сын,М,10
+DUK-I-1277,1745,Marcybieliszki,4,Marja,Maria,,Гарбок,дочь,Ж,10
+DUK-I-1278,1745,Marcybieliszki,5,Kalenik,Kalinik,Katubiec,Котубец,глава,М,10
+DUK-I-1279,1745,Marcybieliszki,5,Sałomia,Salomea,,Котубец,жена,Ж,10
+DUK-I-1280,1745,Marcybieliszki,5,Archip,Archip,,Котубец,сын,М,10
+DUK-I-1281,1745,Marcybieliszki,5,Stefan,Stefan,,Котубец,сын,М,10
+DUK-I-1282,1745,Marcybieliszki,5,Iwan,Jan,,Котубец,сын,М,10
+DUK-I-1283,1745,Marcybieliszki,5,Chwiedor,Teodor,,Котубец,сын,М,10
+DUK-I-1284,1745,Marcybieliszki,5,Prosia,Eufrozyna,,Котубец,дочь,Ж,10
+DUK-I-1285,1745,Marcybieliszki,5,Iowha,,,Котубец,дочь,Ж,10
+DUK-I-1286,1745,Marcybieliszki,6,Illa,Eliasz,Katubiec,Котубец,глава,М,10
+DUK-I-1287,1745,Marcybieliszki,6,Iowha,,,Котубец,жена,Ж,10
+DUK-I-1288,1745,Marcybieliszki,6,Semjon,Szymon,,Котубец,сын,М,10
+DUK-I-1289,1745,Marcybieliszki,6,Zenow,Zenon,,Котубец,сын,М,10
+DUK-I-1290,1745,Marcybieliszki,6,Alisey(?),Elizeusz (?),,Котубец,сын,М,10
+DUK-I-1291,1745,Marcybieliszki,7,Jakow,Jakub,Ciereszkow,Церешков,глава,М,10
+DUK-I-1292,1745,Marcybieliszki,7,Nastaza,Anastazja,,Церешков,жена,Ж,10
+DUK-I-1293,1745,Marcybieliszki,7,Chwiedor,Teodor,,Церешков,сын,М,10
+DUK-I-1294,1745,Marcybieliszki,7,Alesia,Aleksandra,,Церешков,дочь,Ж,10
+DUK-I-1295,1745,Marcybieliszki,8,Apanas,Atanazy,Katubiec,Котубец,глава,М,10
+DUK-I-1296,1745,Marcybieliszki,8,Zosia,Zofia,,Котубец,жена,Ж,10
+DUK-I-1297,1745,Marcybieliszki,8,Wasil,Bazyli,,Котубец,сын,М,10
+DUK-I-1298,1745,Marcybieliszki,8,Paładia,Pelagia,,Котубец,дочь,Ж,10
+DUK-I-1299,1745,Marcybieliszki,8,Domna,Domna,,Котубец,дочь,Ж,10
+DUK-I-1300,1745,Marcybieliszki,8,Juliana,Julianna,,Котубец,дочь,Ж,10
+DUK-I-1301,1745,Marcybieliszki,9,Pawieł,Paweł,Matako(?),Матако (?),глава,М,10
+DUK-I-1302,1745,Marcybieliszki,9,Nastaza,Anastazja,,Матако (?),жена,Ж,10
+DUK-I-1303,1745,Marcybieliszki,9,Piotr,Piotr,,Матако (?),сын,М,10
+DUK-I-1304,1745,Marcybieliszki,10,Iwan,Jan,Parchimow,Пархимов,глава,М,10
+DUK-I-1305,1745,Marcybieliszki,10,Anna,Anna,,Пархимов,жена,Ж,10
+DUK-I-1306,1745,Marcybieliszki,10,Sidor,Izydor,,Пархимов,сын,М,10
+DUK-I-1307,1745,Marcybieliszki,10,Ułas,Błażej,,Пархимов,сын,М,10
+DUK-I-1308,1745,Marcybieliszki,10,Juliana,Julianna,,Пархимов,дочь,Ж,10
+DUK-I-1309,1745,Marcybieliszki,11,Michałko,Michał,Harbkow,Гарбков,глава,М,10
+DUK-I-1310,1745,Marcybieliszki,11,Jewdokia,Eudokia,,Гарбков,жена,Ж,10
+DUK-I-1311,1745,Marcybieliszki,11,Archip,Archip,,Гарбков,сын,М,10
+DUK-I-1312,1745,Marcybieliszki,11,Danila,Daniel,,Гарбков,сын,М,10
+DUK-I-1313,1745,Marcybieliszki,11,Kondrat,Kondrat,,Гарбков,сын,М,10
+DUK-I-1314,1745,Marcybieliszki,11,Ahapa,Agata,,Гарбков,дочь,Ж,10
+DUK-I-1315,1745,Marcybieliszki,11,Sacho(?),,,Гарбков,сын,М,10
+DUK-I-1316,1745,Marcybieliszki,11,Nikita,Nikita,,Гарбков,сын,М,10
+DUK-I-1317,1745,Marcybieliszki,11,Marja,Maria,,Гарбков,дочь,Ж,10
+DUK-I-1318,1745,Marcybieliszki,12,Martin,Marcin,Kawal,Коваль,глава; вдовец,М,10
+DUK-I-1319,1745,Marcybieliszki,12,Krystka,Krystyna,,Коваль,дочь,Ж,10
+DUK-I-1320,1745,Marcybieliszki,12,Dmiter,Dymitr,,Коваль,сын,М,10
+DUK-I-1321,1745,Marcybieliszki,12,Marina,Marina,,Коваль,дочь,Ж,10
+DUK-I-1322,1745,Marcybieliszki,12,Justimia,,,Коваль,дочь,Ж,10
+DUK-I-1323,1745,Marcybieliszki,12,Dawid,Dawid,,Коваль,сын,М,10
+DUK-I-1324,1745,Marcybieliszki,12,Apanas,Atanazy,,Коваль,сын,М,10
+DUK-I-1325,1745,Marcybieliszki,12,Andrey,Andrzej,,Коваль,сын,М,10
+DUK-I-1326,1745,Marcybieliszki,12,Mata(?),,,Коваль,сын,М,10
+DUK-I-1327,1745,Marcybieliszki,13,Kondrat,Kondrat,Chwieszkow,Хвешков,глава,М,10об
+DUK-I-1328,1745,Marcybieliszki,13,Kripina,Agrypina,,Хвешков,жена,Ж,10об
+DUK-I-1329,1745,Marcybieliszki,13,Pałucha,Pelagia,,Хвешков,дочь,Ж,10об
+DUK-I-1330,1745,Marcybieliszki,13,Maxim,Maksym,,Хвешков,сын,М,10об
+DUK-I-1331,1745,Marcybieliszki,14,Tosia,Antonina,Markowa,Марков,глава; вдова,Ж,10об
+DUK-I-1332,1745,Marcybieliszki,14,Ihnat,Ignacy,,Марков,сын,М,10об
+DUK-I-1333,1745,Marcybieliszki,14,Jewdokia,Eudokia,,Марков,дочь,Ж,10об
+DUK-I-1334,1745,Marcybieliszki,14,Astap,Eustachy,,Марков,сын,М,10об
+DUK-I-1335,1745,Marcybieliszki,15,Tereszka,Terencjusz,Łatuszka,Латушка,глава,М,10об
+DUK-I-1336,1745,Marcybieliszki,15,Wiera,Wiera,,Латушка,жена,Ж,10об
+DUK-I-1337,1745,Marcybieliszki,15,Sawka,Sawa,,Латушка,сын,М,10об
+DUK-I-1338,1745,Marcybieliszki,15,Pałucha,Pelagia,,Латушка,дочь,Ж,10об
+DUK-I-1339,1745,Marcybieliszki,16,Zinowia,Zenobia,Klimowa,Климов,глава; вдова,Ж,10об
+DUK-I-1340,1745,Marcybieliszki,16,Andrey,Andrzej,,Климов,сын,М,10об
+DUK-I-1341,1745,Marcybieliszki,16,Niczypar,Nicefor,,Климов,сын,М,10об
+DUK-I-1342,1745,Marcybieliszki,16,Anna,Anna,,Климов,дочь,Ж,10об
+DUK-I-1343,1745,Marcybieliszki,16,Chwiedor,Teodor,,Климов,сын,М,10об
+DUK-I-1344,1745,Marcybieliszki,16,Wasil,Bazyli,,Климов,сын,М,10об
+DUK-I-1345,1745,Marcybieliszki,16,Naum,Naum,,Климов,сын,М,10об
+DUK-I-1346,1745,Marcybieliszki,17,Tatjana,Tacjana,Lewonicha,Левониха,глава; вдова,Ж,10об
+DUK-I-1347,1745,Marcybieliszki,17,Moysey,Mojżesz,,Левониха,сын,М,10об
+DUK-I-1348,1745,Marcybieliszki,17,Lewon,Leon,,Левониха,сын,М,10об
+DUK-I-1349,1745,Marcybieliszki,17,Ahapa,Agata,,Левониха,дочь,Ж,10об
+DUK-I-1350,1745,Marcybieliszki,18,Iwan,Jan,Citkow,Цитков,глава,М,10об
+DUK-I-1351,1745,Marcybieliszki,18,Tatjana,Tacjana,,Цитков,жена,Ж,10об
+DUK-I-1352,1745,Marcybieliszki,18,Jewsey,Euzebiusz,,Цитков,сын,М,10об
+DUK-I-1353,1745,Marcybieliszki,18,Apanas,Atanazy,,Цитков,сын,М,10об
+DUK-I-1354,1745,Marcybieliszki,18,Tosia,Antonina,,Цитков,дочь,Ж,10об
+DUK-I-1355,1745,Marcybieliszki,18,Anna,Anna,,Цитков,дочь,Ж,10об
+DUK-I-1356,1745,Marcybieliszki,18,Nastaza,Anastazja,,Цитков,дочь,Ж,10об
+DUK-I-1357,1745,Marcybieliszki,19,Marina,Marina,Maciuszowa,Матюшов,глава; вдова,Ж,10об
+DUK-I-1358,1745,Marcybieliszki,19,Moysey,Mojżesz,,Матюшов,сын,М,10об
+DUK-I-1359,1745,Marcybieliszki,19,Pawieł,Paweł,,Матюшов,сын,М,10об
+DUK-I-1360,1745,Marcybieliszki,19,Tatjana,Tacjana,,Матюшов,дочь,Ж,10об
+DUK-I-1361,1745,Marcybieliszki,19,Irina,Irena,,Матюшов,дочь,Ж,10об
+DUK-I-1362,1745,Marcybieliszki,19,Marina,Marina,,Матюшов,дочь,Ж,10об
+DUK-I-1363,1745,Marcybieliszki,20,Iwan,Jan,Unaszka,Унашка,глава; вдовец,М,10об
+DUK-I-1364,1745,Marcybieliszki,20,Jakow,Jakub,,Унашка,сын,М,10об
+DUK-I-1365,1745,Marcybieliszki,20,Niczypar,Nicefor,,Унашка,сын,М,10об
+DUK-I-1366,1745,Marcybieliszki,20,Arcim,Artemiusz,,Унашка,сын,М,10об
+DUK-I-1367,1745,Marcybieliszki,20,Kuźma,Kosma,,Унашка,сын,М,10об
+DUK-I-1368,1745,Marcybieliszki,20,Iwan,Jan,,Унашка,сын,М,10об
+DUK-I-1369,1745,Marcybieliszki,20,Lewon,Leon,,Унашка,сын,М,10об
+DUK-I-1370,1745,Marcybieliszki,20,Daria,Daria,,Унашка,дочь,Ж,10об
+DUK-I-1371,1745,Marcybieliszki,21,Jakow,Jakub,Jurkow,Юрков,глава,М,10об
+DUK-I-1372,1745,Marcybieliszki,21,Jewhinia,Eugenia,,Юрков,жена,Ж,10об
+DUK-I-1373,1745,Marcybieliszki,21,Nastaza,Anastazja,,Юрков,дочь,Ж,10об
+DUK-I-1374,1745,Marcybieliszki,22,Iwan,Jan,Mały,Малый,глава; вдовец,М,10об
+DUK-I-1375,1745,Marcybieliszki,22,Patap,Potap,,Малый,сын,М,10об
+DUK-I-1376,1745,Marcybieliszki,22,Ameljan,Emilian,,Малый,сын,М,10об
+DUK-I-1377,1745,Marcybieliszki,22,Jas,Jan,,Малый,сын,М,10об
+DUK-I-1378,1745,Marcybieliszki,22,Anna,Anna,,Малый,дочь,Ж,10об
+DUK-I-1379,1745,Marcybieliszki,22,Jewhenia,Eugenia,,Малый,дочь,Ж,10об
+DUK-I-1380,1745,Marcybieliszki,23,Jewmin,,,,глава,М,10об
+DUK-I-1381,1745,Marcybieliszki,23,Anna,Anna,,,жена,Ж,10об
+DUK-I-1382,1745,Marcybieliszki,23,Wiera,Wiera,,,дочь,Ж,10об
+DUK-I-1383,1745,Marcybieliszki,23,Anna,Anna,,,дочь,Ж,10об
+DUK-I-1384,1745,Marcybieliszki,24,Prosia,Eufrozyna,Chadyczycha,Хадычиха,глава; вдова,Ж,10об
+DUK-I-1385,1745,Marcybieliszki,24,Pilip,Filip,,Хадычиха,сын,М,10об
+DUK-I-1386,1745,Marcybieliszki,24,Iwan,Jan,,Хадычиха,сын,М,10об
+DUK-I-1387,1745,Marcybieliszki,24,Demian,Damian,,Хадычиха,сын,М,10об
+DUK-I-1388,1745,Marcybieliszki,24,Parchim,Partenios,,Хадычиха,сын,М,10об
+DUK-I-1389,1745,Marcybieliszki,24,Ihnat,Ignacy,,Хадычиха,сын,М,10об
+DUK-I-1390,1745,Marcybieliszki,24,Andrey,Andrzej,,Хадычиха,сын,М,10об
+DUK-I-1391,1745,Marcybieliszki,24,Anton,Antoni,,Хадычиха,сын,М,10об
+DUK-I-1392,1745,Marcybieliszki,24,Zacharia,Zachariasz,,Хадычиха,сын,М,10об
+DUK-I-1393,1745,Marcybieliszki,24,Axinja,Ksenia,,Хадычиха,дочь,Ж,10об
+DUK-I-1394,1745,Marcybieliszki,24,Tatjana,Tacjana,,Хадычиха,дочь,Ж,10об
+DUK-I-1395,1745,Marcybieliszki,25,Anna,Anna,Sysoykowa,Сысойков,глава; вдова,Ж,10об
+DUK-I-1396,1745,Marcybieliszki,25,Chwiedor,Teodor,,Сысойков,сын,М,10об
+DUK-I-1397,1745,Marcybieliszki,25,Lewon,Leon,,Сысойков,сын,М,10об
+DUK-I-1398,1745,Marcybieliszki,25,Ihnat,Ignacy,,Сысойков,сын,М,10об
+DUK-I-1399,1745,Marcybieliszki,25,Chama(?),Tomasz (?),,Сысойков,сын,М,10об
+DUK-I-1400,1745,Marcybieliszki,25,Jermoł,Hermolaus,,Сысойков,сын,М,10об
+DUK-I-1401,1745,Marcybieliszki,25,Ahapa,Agata,,Сысойков,дочь,Ж,10об
+DUK-I-1402,1745,Marcybieliszki,25,Alona,Helena,,Сысойков,дочь,Ж,10об
+DUK-I-1403,1745,Marcybieliszki,25,Pilip,Filip,,Сысойков,сын,М,10об
+DUK-I-1404,1745,Marcybieliszki,25,Domna,Domna,,Сысойков,дочь,Ж,10об
+DUK-I-1405,1745,Marcybieliszki,25,Mina,Mina,,Сысойков,сын,М,10об
+DUK-I-1406,1745,Marcybieliszki,25,Kuźma,Kosma,,Сысойков,сын,М,10об
+DUK-I-1407,1745,Marcybieliszki,25,Tatjana,Tacjana,,Сысойков,дочь,Ж,10об
+DUK-I-1408,1745,Marcybieliszki,26,Illa,Eliasz,Rewicka(?),Ревицкий (?),глава,М,10об
+DUK-I-1409,1745,Marcybieliszki,26,Nastaza,Anastazja,,Ревицкий (?),жена,Ж,10об
+DUK-I-1410,1745,Marcybieliszki,26,Paraska,Paraskewa,,Ревицкий (?),дочь,Ж,10об
+DUK-I-1411,1745,Marcybieliszki,26,Arciusz,Artemiusz,,Ревицкий (?),сын,М,10об
+DUK-I-1412,1745,Marcybieliszki,27,Chwiedor,Teodor,Aparowicz,Апарович,глава,М,10об
+DUK-I-1413,1745,Marcybieliszki,27,Jewdokia,Eudokia,,Апарович,жена,Ж,10об
+DUK-I-1414,1745,Marcybieliszki,27,Danila,Daniel,,Апарович,сын,М,10об
+DUK-I-1415,1745,Marcybieliszki,27,Ihnat,Ignacy,,Апарович,сын,М,10об
+DUK-I-1416,1745,Marcybieliszki,27,Nasta,Anastazja,,Апарович,дочь,Ж,10об
+DUK-I-1417,1745,Marcybieliszki,27,Marina,Marina,,Апарович,дочь,Ж,10об
+DUK-I-1418,1745,Marcybieliszki,27,Katrina,Katarzyna,,Апарович,дочь,Ж,10об
+DUK-I-1419,1745,Marcybieliszki,27,Alona,Helena,,Апарович,дочь,Ж,10об
+DUK-I-1420,1745,Marcybieliszki,27,Ahapa,Agata,,Апарович,дочь,Ж,10об
+DUK-I-1421,1745,Marcybieliszki,28,Jan,Jan,Aparowicz,Апарович,глава,М,10об
+DUK-I-1422,1745,Marcybieliszki,28,Polonia(?),Apolonia (?),,Апарович,жена,Ж,10об
+DUK-I-1423,1745,Marcybieliszki,28,Kornili,Korneliusz,,Апарович,сын,М,10об
+DUK-I-1424,1745,Marcybieliszki,28,Petrusia,,,Апарович,дочь,Ж,10об
+DUK-I-1425,1745,Turzec,1,Kondrat,Kondrat,Waraszuch(?),Варашух (?),глава,М,11
+DUK-I-1426,1745,Turzec,1,Sałucha,Salomea,,Варашух (?),жена,Ж,11
+DUK-I-1427,1745,Turzec,1,Pankrat,Pankracy,,Варашух (?),сын,М,11
+DUK-I-1428,1745,Turzec,1,Matrona,Matrona,,Варашух (?),дочь,Ж,11
+DUK-I-1429,1745,Turzec,2,Chwiedor,Teodor,Jowzyn(?),Ёвзын (?),глава,М,11
+DUK-I-1430,1745,Turzec,2,Prokop,Prokop,,Ёвзын (?),член семьи (взрослый),М,11
+DUK-I-1431,1745,Turzec,2,Iowha,,,Ёвзын (?),дочь,Ж,11
+DUK-I-1432,1745,Turzec,2,Paraska,Paraskewa,,Ёвзын (?),дочь,Ж,11
+DUK-I-1433,1745,Turzec,2,Daria,Daria,,Ёвзын (?),дочь,Ж,11
+DUK-I-1434,1745,Turzec,2,Paładja,Pelagia,,Ёвзын (?),дочь,Ж,11
+DUK-I-1435,1745,Turzec,2,Ameljan,Emilian,,Ёвзын (?),сын,М,11
+DUK-I-1436,1745,Turzec,2,Ahapa,Agata,,Ёвзын (?),дочь,Ж,11
+DUK-I-1437,1745,Turzec,2,Axinja,Ksenia,,Ёвзын (?),дочь,Ж,11
+DUK-I-1438,1745,Turzec,2,Cit,Tytus,,Ёвзын (?),сын,М,11
+DUK-I-1439,1745,Turzec,3,Pilip,Filip,Woyt,Войт,глава,М,11
+DUK-I-1440,1745,Turzec,3,Tosia,Antonina,,Войт,жена,Ж,11
+DUK-I-1441,1745,Turzec,3,Karpus,Karp,,Войт,сын,М,11
+DUK-I-1442,1745,Turzec,3,Siemjon,Szymon,,Войт,сын,М,11
+DUK-I-1443,1745,Turzec,3,Andrey,Andrzej,,Войт,сын,М,11
+DUK-I-1444,1745,Turzec,3,Matasz(?),,,Войт,сын,М,11
+DUK-I-1445,1745,Turzec,3,Uliana,Julianna,,Войт,дочь,Ж,11
+DUK-I-1446,1745,Turzec,3,Matrona,Matrona,,Войт,дочь,Ж,11
+DUK-I-1447,1745,Turzec,3,Awdziucha,Eudokia,,Войт,дочь,Ж,11
+DUK-I-1448,1745,Turzec,4,Parchim,Partenios,Skicierow,Скицерь,глава,М,11
+DUK-I-1449,1745,Turzec,4,Matrona,Matrona,,Скицерь,жена,Ж,11
+DUK-I-1450,1745,Turzec,4,Piotr,Piotr,,Скицерь,сын,М,11
+DUK-I-1451,1745,Turzec,4,Tosia,Antonina,,Скицерь,дочь,Ж,11
+DUK-I-1452,1745,Turzec,4,Marja,Maria,,Скицерь,дочь,Ж,11
+DUK-I-1453,1745,Turzec,4,Astap,Eustachy,,Скицерь,сын,М,11
+DUK-I-1454,1745,Turzec,4,Patap,Potap,,Скицерь,сын,М,11
+DUK-I-1455,1745,Turzec,4,Niescier,Nestor,,Скицерь,сын,М,11
+DUK-I-1456,1745,Turzec,5,Kuźma,Kosma,Skicierow,Скицерь,глава,М,11
+DUK-I-1457,1745,Turzec,5,Awdziucha,Eudokia,,Скицерь,жена,Ж,11
+DUK-I-1458,1745,Turzec,5,Ahapa,Agata,,Скицерь,дочь,Ж,11
+DUK-I-1459,1745,Turzec,6,Łukjan,Łukian,Warenik,Вареник,глава,М,11
+DUK-I-1460,1745,Turzec,6,Axinja,Ksenia,,Вареник,жена,Ж,11
+DUK-I-1461,1745,Turzec,6,Kryszka,Krystyna,,Вареник,дочь,Ж,11
+DUK-I-1462,1745,Turzec,6,Chariton,Chariton,,Вареник,сын,М,11
+DUK-I-1463,1745,Turzec,6,Aniska,Onezym,,Вареник,сын,М,11
+DUK-I-1464,1745,Turzec,6,Chadora,Teodora,,Вареник,дочь,Ж,11
+DUK-I-1465,1745,Turzec,6,Matrona,Matrona,,Вареник,дочь,Ж,11
+DUK-I-1466,1745,Turzec,7,Matwiey,Mateusz,Skicierow,Скицерь,глава,М,11
+DUK-I-1467,1745,Turzec,7,Naum,Naum,,Скицерь,член семьи (взрослый),М,11
+DUK-I-1468,1745,Turzec,7,Zacharia,Zachariasz,,Скицерь,сын,М,11
+DUK-I-1469,1745,Turzec,7,Ahapa,Agata,,Скицерь,дочь,Ж,11
+DUK-I-1470,1745,Turzec,8,Sidar,Izydor,Skicierow,Скицерь,глава,М,11
+DUK-I-1471,1745,Turzec,8,Awdziucha,Eudokia,,Скицерь,жена,Ж,11
+DUK-I-1472,1745,Turzec,8,Mikita,Nikita,,Скицерь,сын,М,11
+DUK-I-1473,1745,Turzec,8,Pilip,Filip,,Скицерь,сын,М,11
+DUK-I-1474,1745,Turzec,9,Chwiedor,Teodor,Skicierow,Скицерь,глава,М,11
+DUK-I-1475,1745,Turzec,9,Chwiesia,Teodozja,,Скицерь,жена,Ж,11
+DUK-I-1476,1745,Turzec,9,Ameljan,Emilian,,Скицерь,сын,М,11
+DUK-I-1477,1745,Turzec,9,Sciepan,Stefan,,Скицерь,сын,М,11
+DUK-I-1478,1745,Turzec,9,Marcin,Marcin,,Скицерь,сын,М,11
+DUK-I-1479,1745,Turzec,10,Andrey,Andrzej,Wierchejczykow(?),Верхейчиков (?),глава,М,11
+DUK-I-1480,1745,Turzec,10,Marja,Maria,,Верхейчиков (?),жена,Ж,11
+DUK-I-1481,1745,Turzec,10,Chariton,Chariton,,Верхейчиков (?),сын,М,11
+DUK-I-1482,1745,Turzec,10,Hanna,Anna,,Верхейчиков (?),дочь,Ж,11
+DUK-I-1483,1745,Turzec,11,Zmicier,Dymitr,Niepowny,Неповный,глава,М,11
+DUK-I-1484,1745,Turzec,11,Mociat(?),,,Неповный,член семьи (взрослый),,11
+DUK-I-1485,1745,Turzec,11,Ameljan,Emilian,,Неповный,сын,М,11
+DUK-I-1486,1745,Turzec,11,Ulana,Julianna,,Неповный,дочь,Ж,11
+DUK-I-1487,1745,Turzec,12,Swirid,Spirydion,Citow,Цитов,глава,М,11
+DUK-I-1488,1745,Turzec,12,Awdziucha,Eudokia,,Цитов,жена,Ж,11
+DUK-I-1489,1745,Turzec,12,Zmicier,Dymitr,,Цитов,сын,М,11
+DUK-I-1490,1745,Turzec,12,Alesia,Aleksandra,,Цитов,дочь,Ж,11
+DUK-I-1491,1745,Turzec,12,Pjotr,Piotr,,Цитов,сын,М,11
+DUK-I-1492,1745,Turzec,12,Natała,Natalia,,Цитов,дочь,Ж,11
+DUK-I-1493,1745,Turzec,12,Uliana,Julianna,,Цитов,дочь,Ж,11
+DUK-I-1494,1745,Turzec,12,Hanna,Anna,,Цитов,дочь,Ж,11
+DUK-I-1495,1745,Turzec,12,Awdziucha,Eudokia,,Цитов,дочь,Ж,11
+DUK-I-1496,1745,Turzec,13,Hryszka,Grzegorz,Szykawczyn(?),Шикавчин (?),глава,М,11
+DUK-I-1497,1745,Turzec,13,Natała,Natalia,,Шикавчин (?),жена,Ж,11
+DUK-I-1498,1745,Turzec,13,Luba(?),,,Шикавчин (?),дочь,Ж,11
+DUK-I-1499,1745,Turzec,13,Wasil,Bazyli,,Шикавчин (?),сын,М,11
+DUK-I-1500,1745,Turzec,13,Ameljan,Emilian,,Шикавчин (?),сын,М,11
+DUK-I-1501,1745,Turzec,13,Ahapa,Agata,,Шикавчин (?),дочь,Ж,11
+DUK-I-1502,1745,Turzec,14,Kasia,Katarzyna,Anikicicha,Аникициха,глава; вдова,Ж,11
+DUK-I-1503,1745,Turzec,14,Miron,Miron,,Аникициха,сын,М,11
+DUK-I-1504,1745,Turzec,14,Jewchim,Eutymiusz,,Аникициха,сын,М,11
+DUK-I-1505,1745,Turzec,14,Marja,Maria,,Аникициха,дочь,Ж,11
+DUK-I-1506,1745,Turzec,14,Ahapa,Agata,,Аникициха,дочь,Ж,11
+DUK-I-1507,1745,Turzec,14,Chadora,Teodora,,Аникициха,дочь,Ж,11
+DUK-I-1508,1745,Turzec,14,Sidor,Izydor,,Аникициха,сын,М,11
+DUK-I-1509,1745,Turzec,15,Kuźma,Kosma,Marucha,Маруха,глава,М,11
+DUK-I-1510,1745,Turzec,15,Iowha,,,Маруха,жена,Ж,11
+DUK-I-1511,1745,Turzec,15,Chwiedor,Teodor,,Маруха,сын,М,11
+DUK-I-1512,1745,Turzec,15,Baris,Borys,,Маруха,сын,М,11
+DUK-I-1513,1745,Turzec,15,Alexa(?),,,Маруха,дочь,Ж,11
+DUK-I-1514,1745,Turzec,16,Jekim,Joachim,Waraszucha(?),Варашуха (?),глава,М,11
+DUK-I-1515,1745,Turzec,16,Marucha,Maria,,Варашуха (?),жена,Ж,11
+DUK-I-1516,1745,Turzec,16,Alexi,Aleksy,,Варашуха (?),сын,М,11
+DUK-I-1517,1745,Turzec,16,Danila,Daniel,,Варашуха (?),сын,М,11
+DUK-I-1518,1745,Turzec,17,Danila,Daniel,Sidorow,Сидоров,глава; вдовец,М,11
+DUK-I-1519,1745,Turzec,17,Ławryn,Wawrzyniec,,Сидоров,сын,М,11
+DUK-I-1520,1745,Turzec,17,Siemjon,Szymon,,Сидоров,сын,М,11
+DUK-I-1521,1745,Turzec,17,Chadosia,Teodozja,,Сидоров,дочь,Ж,11
+DUK-I-1522,1745,Turzec,18,Andrey,Andrzej,Parchimow,Пархимов,глава,М,11об
+DUK-I-1523,1745,Turzec,18,Nastaza,Anastazja,,Пархимов,жена,Ж,11об
+DUK-I-1524,1745,Turzec,18,Hekta(?),,,Пархимов,дочь,Ж,11об
+DUK-I-1525,1745,Turzec,18,Niczypar,Nicefor,,Пархимов,сын,М,11об
+DUK-I-1526,1745,Turzec,18,Darafiey,Doroteusz,,Пархимов,сын,М,11об
+DUK-I-1527,1745,Turzec,18,Krypina,Agrypina,,Пархимов,дочь,Ж,11об
+DUK-I-1528,1745,Turzec,18,Axinia,Ksenia,,Пархимов,дочь,Ж,11об
+DUK-I-1529,1745,Turzec,19,Chwiedor,Teodor,Karnackaho(?),Карнацкий (?),глава,М,11об
+DUK-I-1530,1745,Turzec,19,Tosia,Antonina,,Карнацкий (?),жена,Ж,11об
+DUK-I-1531,1745,Turzec,19,Sidor,Izydor,,Карнацкий (?),сын,М,11об
+DUK-I-1532,1745,Turzec,19,Zacharia,Zachariasz,,Карнацкий (?),сын,М,11об
+DUK-I-1533,1745,Turzec,20,Andrey,Andrzej,Karnackaho,Карнацкий,глава,М,11об
+DUK-I-1534,1745,Turzec,20,Natała,Natalia,,Карнацкий,жена,Ж,11об
+DUK-I-1535,1745,Turzec,20,Jakow,Jakub,,Карнацкий,сын,М,11об
+DUK-I-1536,1745,Turzec,20,Arina,Irena,,Карнацкий,дочь,Ж,11об
+DUK-I-1537,1745,Turzec,21,Lewon,Leon,Karnacki,Карнацкий,глава,М,11об
+DUK-I-1538,1745,Turzec,21,Katieryna,Katarzyna,,Карнацкий,жена,Ж,11об
+DUK-I-1539,1745,Turzec,21,Jewtuch,Eutychiusz,,Карнацкий,сын,М,11об
+DUK-I-1540,1745,Turzec,21,Luka,Łucja,,Карнацкий,дочь,Ж,11об
+DUK-I-1541,1745,Turzec,22,Zacharya,Zachariasz,Melnik,Мельник,глава,М,11об
+DUK-I-1542,1745,Turzec,22,Łukierya,Glikeria,,Мельник,жена,Ж,11об
+DUK-I-1543,1745,Turzec,22,Roman,Roman,,Мельник,сын,М,11об
+DUK-I-1544,1745,Turzec,22,Hanna,Anna,,Мельник,дочь,Ж,11об
+DUK-I-1545,1745,Turzec,23,Chwiedor,Teodor,Niepownaho,Неповный,глава,М,11об
+DUK-I-1546,1745,Turzec,23,Tosia,Antonina,,Неповный,жена,Ж,11об
+DUK-I-1547,1745,Turzec,23,Kuźma,Kosma,,Неповный,сын,М,11об
+DUK-I-1548,1745,Turzec,23,Jakow,Jakub,,Неповный,сын,М,11об
+DUK-I-1549,1745,Turzec,23,Maria,Maria,,Неповный,дочь,Ж,11об
+DUK-I-1550,1745,Turzec,23,Jaska,Jan,,Неповный,сын,М,11об
+DUK-I-1551,1745,Turzec,23,Łukierya,Glikeria,,Неповный,дочь,Ж,11об
+DUK-I-1552,1745,Turzec,23,Matruna,Matrona,,Неповный,дочь,Ж,11об
+DUK-I-1553,1745,Turzec,23,Ahapa,Agata,,Неповный,дочь,Ж,11об
+DUK-I-1554,1745,Turzec,23,Nasta,Anastazja,,Неповный,дочь,Ж,11об
+DUK-I-1555,1745,Słoboda Borowa,1,Iwan,Jan,Rosołka,Росолько,глава; вдовец,М,11об
+DUK-I-1556,1745,Słoboda Borowa,1,Ameljan,Emilian,,Росолько,сын,М,11об
+DUK-I-1557,1745,Słoboda Borowa,1,Marja,Maria,,Росолько,дочь,Ж,11об
+DUK-I-1558,1745,Słoboda Borowa,1,Kalenik,Kalinik,,Росолько,сын,М,11об
+DUK-I-1559,1745,Słoboda Borowa,1,Marja,Maria,,Росолько,дочь,Ж,11об
+DUK-I-1560,1745,Słoboda Borowa,1,Wasil,Bazyli,,Росолько,сын,М,11об
+DUK-I-1561,1745,Słoboda Borowa,2,Pachom,Pachomiusz,Biruk,Бирук,глава,М,11об
+DUK-I-1562,1745,Słoboda Borowa,2,Ahapa,Agata,,Бирук,жена,Ж,11об
+DUK-I-1563,1745,Słoboda Borowa,2,Roman,Roman,,Бирук,сын,М,11об
+DUK-I-1564,1745,Słoboda Borowa,2,Chwiesia,Teodozja,,Бирук,дочь,Ж,11об
+DUK-I-1565,1745,Słoboda Borowa,2,Juliana,Julianna,,Бирук,дочь,Ж,11об
+DUK-I-1566,1745,Słoboda Borowa,2,Nasta,Anastazja,,Бирук,дочь,Ж,11об
+DUK-I-1567,1745,Słoboda Borowa,3,Ameljan,Emilian,Nakay(?),Накай (?),глава,М,11об
+DUK-I-1568,1745,Słoboda Borowa,3,Łukieria,Glikeria,,Накай (?),жена,Ж,11об
+DUK-I-1569,1745,Słoboda Borowa,3,Iowha,,,Накай (?),дочь,Ж,11об
+DUK-I-1570,1745,Słoboda Borowa,3,Jewchim,Eutymiusz,,Накай (?),сын,М,11об
+DUK-I-1571,1745,Piaski,1,Kuprey,Cyprian,Szruba(?),Шруба (?),глава,М,12
+DUK-I-1572,1745,Piaski,1,Axinja,Ksenia,,Шруба (?),жена,Ж,12
+DUK-I-1573,1745,Piaski,1,Józef,Józef,,Шруба (?),сын,М,12
+DUK-I-1574,1745,Piaski,1,Włas,Błażej,,Шруба (?),сын,М,12
+DUK-I-1575,1745,Piaski,1,Prosia,Eufrozyna,,Шруба (?),дочь,Ж,12
+DUK-I-1576,1745,Piaski,1,Anna,Anna,,Шруба (?),дочь,Ж,12
+DUK-I-1577,1745,Piaski,1,Nasta,Anastazja,,Шруба (?),дочь,Ж,12
+DUK-I-1578,1745,Piaski,1,Natalia,Natalia,,Шруба (?),дочь,Ж,12
+DUK-I-1579,1745,Piaski,1,Ahapa,Agata,,Шруба (?),дочь,Ж,12
+DUK-I-1580,1745,Piaski,2,Jurka,Jerzy,Słobodzki(?),Слободзки (?),глава,М,12
+DUK-I-1581,1745,Piaski,2,Axinia,Ksenia,,Слободзки (?),член семьи,Ж,12
+DUK-I-1582,1745,Piaski,2,Charyton,Chariton,,Слободзки (?),член семьи,М,12
+DUK-I-1583,1745,Piaski,2,Ancip(?),Antypas (?),,Слободзки (?),член семьи,М,12
+DUK-I-1584,1745,Piaski,3,Chwiedor,Teodor,Moszka(?),Мошка (?),глава,М,12
+DUK-I-1585,1745,Piaski,3,Ławryn,Wawrzyniec,,Мошка (?),член семьи,М,12
+DUK-I-1586,1745,Piaski,3,Iowha,,,Мошка (?),член семьи,Ж,12
+DUK-I-1587,1745,Piaski,3,Axinia,Ksenia,,Мошка (?),член семьи,Ж,12
+DUK-I-1588,1745,Piaski,3,Lewon,Leon,,Мошка (?),член семьи,М,12
+DUK-I-1589,1745,Piaski,3,Jakow,Jakub,,Мошка (?),член семьи,М,12
+DUK-I-1590,1745,Piaski,—,Iwan,Jan,Sieżon(?),Сежон (?),глава,М,12
+DUK-I-1591,1745,Piaski,—,Nastaza,Anastazja,,Сежон (?),член семьи,Ж,12
+DUK-I-1592,1745,Piaski,—,Wasil,Bazyli,,Сежон (?),член семьи,М,12
+DUK-I-1593,1745,Piaski,—,Miechied,,,Сежон (?),член семьи,М,12
+DUK-I-1594,1745,Piaski,4,Zacharya,Zachariasz,,,глава,М,12
+DUK-I-1595,1745,Piaski,4,Paładja,Pelagia,,,жена,Ж,12
+DUK-I-1596,1745,Piaski,4,Marja,Maria,,,дочь,Ж,12
+DUK-I-1597,1745,Piaski,5,Siemjon,Szymon,Hanczar,Ганчар,глава,М,12
+DUK-I-1598,1745,Piaski,5,Jewdokia,Eudokia,,Ганчар,член семьи,Ж,12
+DUK-I-1599,1745,Piaski,5,Andrey,Andrzej,,Ганчар,член семьи,М,12
+DUK-I-1600,1745,Piaski,6,Chadosia,Teodozja,Padałaczynaja,Подоляка,глава; вдова,Ж,12
+DUK-I-1601,1745,Piaski,6,Taras,Taras,,Подоляка,сын,М,12
+DUK-I-1602,1745,Piaski,6,Kryszka,Krystyna,,Подоляка,дочь,Ж,12
+DUK-I-1603,1745,Piaski,6,Amelian,Emilian,,Подоляка,сын,М,12
+DUK-I-1604,1745,Piaski,6,Nasta,Anastazja,,Подоляка,дочь,Ж,12
