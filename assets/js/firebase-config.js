@@ -8,3 +8,7 @@ window.JANKA_FB = {
   messagingSenderId: '53060991711',
   appId: '1:53060991711:web:8d254970069e9cb5d5c76a'
 };
+
+/* Куда уходят правки посетителей («Предложить правку»): веб-приложение Apps Script при таблице
+   «Янка — правки посетителей» (код — tools/pravki-apps-script.gs). Пока пусто — кнопки ✎ нет. */
+window.JANKA_EDITS = 'https://script.google.com/macros/s/AKfycbxjlZAr5gBDEcWeMQ2J6-wQykZGKn2IIVMnJ3w213ZMyX0sK89lCZlRIoLUihhwrA79/exec';

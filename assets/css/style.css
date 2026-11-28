@@ -476,3 +476,17 @@ th { font-size: 11px; }
 .ylist .y.ex { color: var(--muted); }
 .ylist .y.lost { color: #B9AE98; text-decoration: line-through; }
 .ylist .y.gap, .ylist .y.n { color: var(--muted); font-weight: 400; }
+
+/* «Предложить правку»: ✎ в конце строки записи; таблица не меняется, правка идёт составителю */
+.fix { display: none; margin-left: 8px; padding: 0 4px; min-height: 0; border: 0; background: none; color: var(--muted); font-size: 14px; line-height: 1; cursor: pointer; opacity: .35; vertical-align: baseline; }
+.can-fix .fix { display: inline-block; }
+tr:hover .fix, .fix:focus-visible { opacity: 1; color: var(--teal); }
+@media (hover: none) { .fix { opacity: .6; } }
+.fix-dlg { width: min(720px, calc(100vw - 32px)); }
+.fix-rec { margin: 0 0 12px; font-size: 13px; color: var(--muted); }
+.fix-rec b { color: var(--ink); font-weight: 600; }
+.fix-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0 14px; }
+.mem-form .fix-f { margin-bottom: 10px; font-size: 12.5px; }
+.mem-form .fix-f input, .mem-form .fix-f textarea { padding: 6px 10px; font-size: 14.5px; }
+.fix-more { margin: 2px 0 12px; }
+.fix-more summary { cursor: pointer; color: var(--teal); font-size: 13.5px; margin-bottom: 8px; }

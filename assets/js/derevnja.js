@@ -192,7 +192,7 @@
     try { rows = await fromSheet(d, d.sheetByYear ? String(d.filter.year || d.year) : 'Жители', 'ID', d.csv.zhiteli); } catch (e) {}   /* sheetByYear: в таблице автора лист на каждую ревизию */
     if (d !== cur) return;
     rows = rows.filter((r) => inDoc(d, r));
-    recs = rows.map(lst ? shapeList : cv ? shapeConv : inv ? shapeInv(d) : shapeRev);
+    { const sh = lst ? shapeList : cv ? shapeConv : inv ? shapeInv(d) : shapeRev; recs = rows.map((r) => Object.assign(sh(r), { row: r })); }
     itogi = []; fams = []; dvory = [];
     if (lst || cv) { /* у публикаций и дел о переходе — только список */ } else if (!inv) {
       try { itogi = (await fromSheet(d, 'Итоги', 'Ревизия', d.csv.itogi)).filter((r) => inDoc(d, r)); } catch (e) {}
@@ -305,7 +305,9 @@
     if (hasPrev) cols.splice(5, 0, L3('Прежн. ревизия', 'Папярэдняя рэвізія', 'Previous revision'));
     $('thead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
     let prev = null;
-    $('tbody').innerHTML = list.slice(from, from + size).map((r) => {
+    const fxSheet = cur.sheetByYear ? String(cur.filter.year || cur.year) : cv ? (cur.title || '') : 'Жители';
+    $('tbody').innerHTML = list.slice(from, from + size).map((r) => withFix(rowHTML(r), r.row, fxSheet, cur.sheet || '')).join('') || `<tr><td colspan="${cols.length}" class="empty">${esc(t('notFound'))}</td></tr>`;
+    function rowHTML(r) {
       const key = r.cat + '|' + r.hh, first = key !== prev; prev = key;
       const sx = r.sex === 'М' ? L3('м', 'м', 'm') : r.sex === 'Ж' ? L3('ж', 'ж', 'f') : '';
       const ok = r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : '';
@@ -314,7 +316,7 @@
       if (lst) return `<tr><td>${esc(r.fam)}</td><td>${esc(r.name)}${ok}</td><td style="font-size:13.5px">${esc(r.rest)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
       if (inv) return `<tr${first ? ' class="head1"' : ''}>${hhCell}<td class="raw">${esc(r.raw)}</td><td>${esc(r.name)}${ok}</td><td>${esc(r.rel)}${r.info ? `<span class="hhn">${esc(r.info)}</span>` : ''}</td><td class="nowrap">${esc(r.age)}${sx ? (r.age ? ' ' : '') + sx : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
       return `<tr${first ? ' class="head1"' : ''}>${hhCell}<td class="raw">${esc(r.fam)}</td><td>${esc(r.name)}${ok}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sx ? ' ' + sx : ''}</td>${hasPrev ? `<td>${esc([r.prevN && '№ ' + r.prevN, r.agePrev && (/^\d/.test(r.agePrev) ? r.agePrev + ' ' + L3('лет', 'гадоў', 'y.') : r.agePrev), r.out].filter(Boolean).join(' · '))}</td>` : ''}<td class="nowrap">${esc(r.born)}</td><td style="font-size:13px">${esc(r.pl)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
-    }).join('') || `<tr><td colspan="${cols.length}" class="empty">${esc(t('notFound'))}</td></tr>`;
+    }
     $('more').innerHTML = `<div class="pager">
       <label>${esc(t('perPage'))} <select id="per">${[25, 50, 100, 200, 0].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n || esc(t('all'))}</option>`).join('')}</select></label>
       ${pages > 1 ? `<span class="pages"><button type="button" id="pg-prev"${page === 0 ? ' disabled' : ''}>${esc(t('prev'))}</button><span>${esc(t('pageOf').replace('%', page + 1).replace('#', pages))}</span><button type="button" id="pg-next"${page >= pages - 1 ? ' disabled' : ''}>${esc(t('next'))}</button></span>` : ''}</div>`;

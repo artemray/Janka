@@ -1,0 +1,91 @@
+/* «Предложить правку» к записи. Таблицы приходов не меняются: правка уходит в отдельную таблицу
+   «Янка — правки посетителей» (через Apps Script, адрес — window.JANKA_EDITS в firebase-config.js).
+   Раз в месяц Claude разбирает новые правки; в основные таблицы вносится только то, что одобрил составитель.
+   Кнопка ✎ — в строках таблиц (common.js: fixBtn / withFix); здесь — окно с полями записи. */
+const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
+const S = {
+  title: L3('Предложить правку', 'Прапанаваць праўку', 'Suggest a correction'),
+  lead: L3('Исправьте поля, где видите ошибку чтения, и напишите, на чём основана правка. Сама запись сразу не меняется: правки разбираются раз в месяц.',
+    'Выпраўце палі, дзе бачыце памылку чытання, і напішыце, на чым грунтуецца праўка. Сам запіс адразу не мяняецца: праўкі разбіраюцца раз на месяц.',
+    'Correct the fields where you see a misreading and say what the correction is based on. The record does not change at once: corrections are reviewed once a month.'),
+  rec: L3('Запись', 'Запіс', 'Record'),
+  more: L3('Другие поля записи', 'Іншыя палі запісу', 'Other fields of the record'),
+  why: L3('На чём основана правка', 'На чым грунтуецца праўка', 'What the correction is based on'),
+  whyPh: L3('Например: на скане, л. 12об, написано «Шавель», а не «Шамель». Или: это тот же человек, что в записи RUD-K-0123.',
+    'Напрыклад: на скане, л. 12адв., напісана «Шавель», а не «Шамель». Або: гэта той жа чалавек, што ў запісе RUD-K-0123.',
+    'For example: the scan, f. 12v, reads “Šavel”, not “Šamel”. Or: this is the same person as in record RUD-K-0123.'),
+  anon: L3('Не указывать моё имя', 'Не пазначаць маё імя', 'Do not record my name'),
+  send: L3('Отправить на проверку', 'Адправіць на праверку', 'Submit for review'),
+  cancel: L3('Отмена', 'Адмена', 'Cancel'),
+  none: L3('Исправьте хотя бы одно поле или опишите ошибку в комментарии.', 'Выпраўце хаця б адно поле або апішыце памылку ў каментары.', 'Change at least one field or describe the error in the comment.'),
+  whyShort: L3('Напишите, на чём основана правка (хотя бы пару слов).', 'Напішыце, на чым грунтуецца праўка (хаця б пару слоў).', 'Please say what the correction is based on (a few words at least).'),
+  thanks: L3('Спасибо! Правка отправлена. Правки разбираются раз в месяц.', 'Дзякуй! Праўка адпраўлена. Праўкі разбіраюцца раз на месяц.', 'Thank you! The correction has been sent. Corrections are reviewed once a month.'),
+  verify: L3('Чтобы предлагать правки, подтвердите почту — ссылка в письме после регистрации (оно могло попасть в спам).', 'Каб прапаноўваць праўкі, пацвердзіце пошту — спасылка ў лісце пасля рэгістрацыі (ён мог трапіць у спам).', 'To suggest corrections, please confirm your email — the link is in the sign-up email (check spam).'),
+  err: L3('Не получилось отправить. Попробуйте ещё раз.', 'Не атрымалася адправіць. Паспрабуйце яшчэ раз.', 'Could not submit. Please try again.'),
+};
+const HIDE = /^(ID|Проверено|Место \(id\)|Приход из \(id\)|Приход в \(id\)|Год|Ревизия)$/;   /* служебные колонки не правятся */
+const PRIVATE = /примечан|искомые|пометк|коммент|статус сверки|сопоставлен|сходится/i;   /* рабочие колонки автора не показываются посетителю */
+let ctx;
+
+(async function () {
+  if (!window.JANKA_EDITS) return;
+  ctx = await window.JankaReady;
+  if (!ctx) return;
+  document.addEventListener('click', (e) => { const b = e.target.closest('.fix[data-fix]'); if (b) { e.preventDefault(); openDialog(+b.dataset.fix); } });
+  document.body.classList.add('can-fix');
+})();
+
+function targetId() {
+  const q = new URLSearchParams(location.search);
+  return q.get('p') ? 'p:' + q.get('p') : q.get('v') ? 'v:' + q.get('v') : '';
+}
+function openDialog(i) {
+  const rec = (window.JankaRecs || { list: [] }).list[i];
+  if (!rec) return;
+  if (!ctx.auth.currentUser) return window.JankaLogin();
+  let d = document.getElementById('fix-dlg');
+  if (!d) {
+    d = document.createElement('dialog'); d.id = 'fix-dlg'; d.className = 'acct-dlg mem-dlg fix-dlg';
+    document.body.appendChild(d);
+  }
+  const u = ctx.auth.currentUser, row = rec.row;
+  const cols = Object.keys(row).filter((c) => c && !HIDE.test(c) && !PRIVATE.test(c));
+  const filled = cols.filter((c) => String(row[c] || '').trim()), empty = cols.filter((c) => !String(row[c] || '').trim());
+  const field = (c) => { const v = String(row[c] || ''); const long = v.length > 60;
+    return `<label class="fix-f"><span>${esc(c)}</span>${long ? `<textarea rows="2" data-col="${esc(c)}">${esc(v)}</textarea>` : `<input data-col="${esc(c)}" value="${esc(v)}">`}</label>`; };
+  d.innerHTML = `<button type="button" class="al-x" aria-label="${esc(S.cancel)}">×</button><h2>${esc(S.title)}</h2>
+    <p class="mem-lead">${esc(S.lead)}</p>
+    <p class="fix-rec">${esc(S.rec)} <b>${esc(row.ID)}</b> · ${esc(rec.sheet || '')} · ${esc(document.querySelector('h1') ? document.querySelector('h1').textContent.trim() : '')}</p>
+    ${u.emailVerified ? `<form class="mem-form">
+      <div class="fix-grid">${filled.map(field).join('')}</div>
+      ${empty.length ? `<details class="fix-more"><summary>${esc(S.more)} (${empty.length})</summary><div class="fix-grid">${empty.map(field).join('')}</div></details>` : ''}
+      <label class="fix-why">${esc(S.why)}<textarea name="why" rows="3" maxlength="2000" placeholder="${esc(S.whyPh)}"></textarea></label>
+      <label class="chk"><input type="checkbox" name="anon"> ${esc(S.anon)}${u.displayName ? ` <small>(${esc(u.displayName)})</small>` : ''}</label>
+      <p class="al-msg" role="status"></p>
+      <div class="mem-btns"><button type="submit" class="al-main">${esc(S.send)}</button><button type="button" class="linkbtn" data-c>${esc(S.cancel)}</button></div>
+    </form>` : `<p class="al-msg">${esc(S.verify)}</p>`}`;
+  d.querySelector('.al-x').addEventListener('click', () => d.close());
+  d.showModal();
+  const f = d.querySelector('form'); if (!f) return;
+  d.querySelector('[data-c]').addEventListener('click', () => d.close());
+  const msg = d.querySelector('.al-msg');
+  f.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const changes = [...f.querySelectorAll('[data-col]')].map((x) => ({ col: x.dataset.col, old: String(row[x.dataset.col] || ''), new: x.value.trim() }))
+      .filter((c) => c.new !== c.old.trim()).slice(0, 30);
+    const why = f.why.value.trim();
+    if (!changes.length && why.length < 10) { msg.textContent = S.none; return; }
+    if (why.length < 5) { msg.textContent = S.whyShort; f.why.focus(); return; }
+    const btn = f.querySelector('.al-main'); btn.disabled = true;
+    try {
+      const h1 = document.querySelector('h1');
+      const res = await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({
+        token: await u.getIdToken(), page: location.href.slice(0, 300), title: h1 ? h1.textContent.trim().slice(0, 150) : '', recId: String(row.ID),
+        sheet: rec.sheet || '', sheetId: rec.sheetId || '', changes, comment: why, anon: f.anon.checked, name: u.displayName || '', lang: LANG,
+      }) });
+      const ans = await res.json();
+      if (!ans.ok) throw new Error(ans.err);
+      f.outerHTML = `<p class="al-msg ok">${esc(S.thanks)}</p>`;
+    } catch (e) { msg.textContent = S.err; btn.disabled = false; }
+  });
+}

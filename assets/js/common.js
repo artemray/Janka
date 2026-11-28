@@ -186,7 +186,7 @@ async function loadPlaces(data, L) {
 }
 function shapeListRow(r) {
   const pl = [r['Имя (польск.)'], r['Фамилия (польск.)'] || r['Фамилия двора (рус.)']].filter((x) => x && x !== '(?)').join(' · ');
-  return { id: r.ID || '', ok: isChecked(r), hh: r['Двор'] || '', place: r['Населённый пункт'] || '', raw: r['Как написано'] || '', pl, rel: r['Отношение к главе'] || '',
+  return { row: r, id: r.ID || '', ok: isChecked(r), hh: r['Двор'] || '', place: r['Населённый пункт'] || '', raw: r['Как написано'] || '', pl, rel: r['Отношение к главе'] || '',
     age: r['Возраст'] || '', sex: r['Пол'] || '', est: r['Сословие'] || '', s: r['Лист'] || '', fam: r['Фамилия двора (рус.)'] || '' };
 }
 const LIST_COLS = { ru: ['Двор · место', 'Как написано', 'Имя и фамилия (польск.)', 'Отношение', 'Возраст', 'Лист'], be: ['Двор · месца', 'Як напісана', 'Імя і прозвішча (польск.)', 'Адносіны', 'Узрост', 'Ліст'], en: ['Household · place', 'As written', 'Name (Polish form)', 'Relation', 'Age', 'Folio'] };
@@ -226,7 +226,7 @@ function shape(type, r) {
   if (type === 'braki') return { date: dt, year: r['Год'], a: r['Жених'] + (r['Жених: М/В'] === 'В' ? ', вдовец' : ''), b: r['Невеста'] + (r['Невеста: Д/В'] === 'В' ? ', вдова' : ''), c: [r['Жених откуда'], r['Невеста откуда']].filter((x, i, arr) => x && x !== '—' && arr.indexOf(x) === i).join(' / '), e: r['Свидетели'], s: r['Лист'] };
   return { date: dt, year: r['Год'], a: r['Умерший'], b: r['Возраст'], c: r['Деревня'], e: r['Причина смерти'] || '', s: r['Лист'] };
 }
-function shapeRow(type, r) { const s = shape(type, r); s.id = r.ID || ''; s.ok = isChecked(r); return s;
+function shapeRow(type, r) { const s = shape(type, r); s.id = r.ID || ''; s.ok = isChecked(r); s.row = r; return s;
 }
 const COLS = {
   kreshchenija: { ru: ['Дата', 'Ребёнок', 'Родители и фамилия', 'Деревня', 'Восприемники', 'Источник'], be: ['Дата', 'Дзіця', 'Бацькі і прозвішча', 'Вёска', 'Хросныя', 'Крыніца'], en: ['Date', 'Child', 'Parents, surname', 'Village', 'Godparents', 'Source'] },
@@ -244,3 +244,14 @@ function churchLine(s) {
 function fmtDate(d) { const m = /^(\d{4})-(\d{2})-(\d{2}|…|\?\?)/.exec(d || ''); return m ? `${m[3]}.${m[2]}.${m[1]}` : (d || ''); }
 const RITE_SVG = { east: 'M12 2.5V21.5 M8.6 6.5H15.4 M6 11.5H18', latin: 'M12 3V21 M7 8.5H17' };
 const riteBadge = (rite, size) => `<span class="badge" style="width:${size}px;height:${size}px;background:${rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><svg width="${Math.round(size * 0.6)}" height="${Math.round(size * 0.6)}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[rite] || RITE_SVG.east}" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="square"/></svg></span>`;
+
+/* «Предложить правку»: кнопка ✎ в последней ячейке строки записи (pravki.js открывает форму).
+   Запись не меняется: предложение уходит на проверку составителю, он сам вносит правку в таблицу. */
+const JankaRecs = window.JankaRecs = window.JankaRecs || { list: [] };
+function fixBtn(row, sheet, sheetId) {
+  if (!row || !row.ID) return '';
+  const i = JankaRecs.list.push({ row, sheet, sheetId }) - 1;
+  const tt = LANG === 'en' ? 'Suggest a correction' : LANG === 'be' ? 'Прапанаваць праўку' : 'Предложить правку';
+  return `<button type="button" class="fix" data-fix="${i}" title="${esc(tt)}" aria-label="${esc(tt)}">✎</button>`;
+}
+function withFix(html, row, sheet, sheetId) { return html.replace(/<\/td><\/tr>$/, fixBtn(row, sheet, sheetId) + '</td></tr>'); }
