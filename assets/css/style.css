@@ -303,6 +303,6 @@ th { font-size: 11px; }
 .card { position: relative; }
 .cicon { position: absolute; top: 16px; right: 18px; width: 68px; height: 68px; padding: 3px; border-radius: 50%; box-shadow: 0 1px 4px rgba(43,39,35,.18); }
 .cicon img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 2px solid var(--paper); }
-.card.has-icon h2.ttl, .card.has-icon .church { padding-right: 74px; }
+.card.has-icon h2.ttl, .card.has-icon .church, .card.has-icon .status { padding-right: 76px; }
 .card.has-icon .church { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .card.has-icon h2.ttl { white-space: nowrap; }

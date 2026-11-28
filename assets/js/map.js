@@ -186,14 +186,15 @@
   function renderCard(p, data) {
     const card = document.getElementById('card');
     const pct = Math.round((p.coverage || 0) * 100);
-    const status = p.lists && !p.stats ? t('listsOnly') : p.selective ? t('selective') : p.coverage === 1 ? t('indexed') : p.coverage ? `${t('partly')}${pct}%` : t('notPreserved');
+    /* долю индексации показывает кольцо значка — в строке без процента, но с годами */
+    const status = p.lists && !p.stats ? t('listsOnly') : p.selective ? t('selective') : p.coverage ? t('indexed') : t('notPreserved');
     const finds = (data.finds || []);
     const f = finds.length ? finds[factIndex % finds.length] : null;
     const stats = `<dl class="stats">${['b', 'm', 'd'].map((k) => `<div><dt>${esc(t(k))}</dt><dd${p.stats ? '' : ' class="nil"'}>${p.stats && p.stats[k] != null ? p.stats[k].toLocaleString('ru-RU') : '—'}</dd></div>`).join('')}</dl>`;
     card.classList.toggle('has-icon', !!p.icon);
     card.innerHTML = `${p.icon ? `<span class="cicon" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"><img src="${esc(p.icon)}" alt=""${!p.coverage ? ' style="filter:grayscale(1)"' : ''}></span>` : ''}
       <div><h2 class="ttl"><svg class="ti" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" style="color:${!p.coverage ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>${esc(pick(p.name))}</h2><span class="church">${esc(pick(p.church))}</span></div>
-      <span class="status"><span class="dot" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"></span><span class="st">${esc(status)}${p.years ? ` · <span class="yrs-c">${esc(p.years)}</span>` : ''}</span></span>
+      <span class="status">${status && !p.icon ? `<span class="dot" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"></span>` : ''}<span class="st">${[status && esc(status), p.years && `<span class="yrs-c">${esc(p.years)}</span>`].filter(Boolean).join(' · ')}</span></span>
       ${stats}
       ${f ? `<figure class="quote" tabindex="0" aria-expanded="false"><figcaption><span class="fc"><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}" title="${esc(pick(f.tag))}">${esc(pick(f.tag))}</b><span class="fd">&nbsp;· ${esc(f.date)}</span></span><button type="button" class="next-fact" title="${esc(t('anotherT'))}" aria-label="${esc(t('anotherT'))}">${esc(t('another'))}</button></figcaption><blockquote>${esc(pick(f.text))}</blockquote><span>${esc(f.source)}</span>
         <div class="qpop" role="dialog" aria-label="${esc(pick(f.tag))}"><div class="qtop"><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}">${esc(pick(f.tag))}</b><span>${esc(f.date)}</span><button type="button" class="next-fact" title="${esc(t('anotherT'))}" aria-label="${esc(t('anotherT'))}">${esc(t('another'))}</button></div><p>${esc(pick(f.long) || pick(f.text))}</p><span class="qsrc">${esc(f.source)}</span></div></figure>` : ''}
@@ -206,6 +207,14 @@
       const rg = document.createRange(); rg.selectNodeContents(h);
       let fs = parseFloat(cs.fontSize);
       while (rg.getBoundingClientRect().width > avail && fs > 18) { fs -= 1; h.style.fontSize = fs + 'px'; }
+    }
+    /* значок: по центру блока «название + церковь + годы», не выше верха букв названия */
+    const ic = card.querySelector('.cicon');
+    if (ic && h) {
+      const cr = card.getBoundingClientRect(), hr = h.getBoundingClientRect(), st = card.querySelector('.status').getBoundingClientRect();
+      const fs = parseFloat(getComputedStyle(h).fontSize), lh = hr.height;
+      const capTop = hr.top + (lh - fs) / 2 + fs * 0.12;
+      ic.style.top = Math.max(capTop - cr.top, (capTop + st.bottom) / 2 - ic.offsetHeight / 2 - cr.top) + 'px';
     }
     const q = card.querySelector('.quote');
     if (q) {
