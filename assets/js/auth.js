@@ -35,6 +35,7 @@ const S = {
   unverified: L3('не подтверждена', 'не пацверджана', 'not verified'),
   resend: L3('отправить письмо ещё раз', 'адправіць ліст яшчэ раз', 'send the email again'),
   verifySent: L3('Письмо для подтверждения отправлено на %.', 'Ліст для пацверджання адпраўлены на %.', 'A confirmation email has been sent to %.'),
+  pickAva: L3('Выбрать картинку', 'Выбраць малюнак', 'Choose a picture'),
   save: L3('Сохранить', 'Захаваць', 'Save'),
   saved: L3('Сохранено', 'Захавана', 'Saved'),
   soon: L3('Здесь появятся личные функции сайта.', 'Тут з’явяцца асабістыя функцыі сайта.', 'Personal features of the site will appear here.'),
@@ -85,6 +86,15 @@ async function init() {
   });
 }
 
+/* аватар — фигурка в народном костюме (img/ava/a1–a10): выбранный в аккаунте (photoURL на наш файл) или по UID */
+const AVA_N = 10;
+const avaUrl = (u) => {
+  const m = /img\/ava\/a(\d+)\.webp/.exec(u.photoURL || '');
+  if (m) return `img/ava/a${m[1]}.webp`;
+  let h = 0; for (const c of u.uid || '') h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return `img/ava/a${(h % AVA_N) + 1}.webp`;
+};
+const avaAbs = (n) => new URL(`img/ava/a${n}.webp`, location.href).href;
 const initial = (u) => (u.displayName || u.email || '?').trim().charAt(0).toUpperCase();
 const firstName = (u) => (u.displayName || u.email.split('@')[0]).split(/\s+/)[0];
 function drawHead(u) {
@@ -92,7 +102,7 @@ function drawHead(u) {
   if (!box) return;
   box.hidden = false;
   box.innerHTML = u
-    ? `<a class="acct-btn in" href="akkaunt.html" title="${esc(u.email || '')}">${u.photoURL ? `<img src="${esc(u.photoURL)}" alt="" referrerpolicy="no-referrer">` : `<span class="ava">${esc(initial(u))}</span>`}<span class="nm">${esc(firstName(u))}</span></a>`
+    ? `<a class="acct-btn in" href="akkaunt.html"${/akkaunt\.html/.test(location.pathname) ? ' aria-current="page"' : ''} title="${esc(u.email || '')}"><img src="${avaUrl(u)}" alt=""><span class="nm">${esc(firstName(u))}</span></a>`
     : `<button type="button" class="acct-btn">${esc(S.login)}</button>`;
   const b = box.querySelector('button');
   if (b) b.addEventListener('click', () => openLogin());
@@ -169,8 +179,9 @@ function drawPage(u) {
   const created = u.metadata && u.metadata.creationTime ? new Date(u.metadata.creationTime).toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU') : '';
   page.innerHTML = `
     <div class="acct-card">
-      <div class="acct-top">${u.photoURL ? `<img class="acct-ph" src="${esc(u.photoURL)}" alt="" referrerpolicy="no-referrer">` : `<span class="ava big">${esc(initial(u))}</span>`}
+      <div class="acct-top"><button type="button" class="acct-phb" data-ava title="${esc(S.pickAva)}"><img class="acct-ph" src="${avaUrl(u)}" alt=""></button>
         <form class="acct-name"><label>${esc(S.name)}<input name="name" value="${esc(u.displayName || '')}" autocomplete="name"></label><button type="submit" class="linkbtn">${esc(S.save)}</button><span class="al-msg ok" data-saved></span></form></div>
+      <div class="ava-pick" hidden><p>${esc(S.pickAva)}</p>${Array.from({ length: AVA_N }, (_, i) => `<button type="button" data-n="${i + 1}"${avaUrl(u).endsWith(`a${i + 1}.webp`) ? ' aria-pressed="true"' : ''}><img src="img/ava/a${i + 1}.webp" alt=""></button>`).join('')}</div>
       <dl class="acct-dl">
         <dt>${esc(S.email)}</dt><dd>${esc(u.email || '')}${google ? '' : ` · <span class="${u.emailVerified ? 'v-ok' : 'v-no'}">${esc(u.emailVerified ? S.verified : S.unverified)}</span>${u.emailVerified ? '' : ` <button type="button" class="linkbtn" data-resend>${esc(S.resend)}</button>`}`}</dd>
         <dt>${esc(S.via)}</dt><dd>${esc(google ? S.viaGoogle : S.viaMail)}</dd>
@@ -187,6 +198,12 @@ function drawPage(u) {
     e.preventDefault();
     try { await A.updateProfile(u, { displayName: e.target.name.value.trim() }); drawHead(u); page.querySelector('[data-saved]').textContent = S.saved; } catch (er) { say(errText(er)); }
   });
+  const pk = page.querySelector('.ava-pick');
+  page.querySelector('[data-ava]').addEventListener('click', () => { pk.hidden = !pk.hidden; });
+  pk.querySelectorAll('[data-n]').forEach((b) => b.addEventListener('click', async () => {
+    try { await A.updateProfile(u, { photoURL: avaAbs(b.dataset.n) }); } catch (e) { return say(errText(e)); }
+    page.querySelector('.acct-ph').src = avaUrl(u); pk.querySelectorAll('[data-n]').forEach((x) => x.setAttribute('aria-pressed', x === b)); pk.hidden = true; drawHead(u);
+  }));
   const rs = page.querySelector('[data-resend]');
   if (rs) rs.addEventListener('click', async () => { try { await A.sendEmailVerification(u); say(S.verifySent.replace('%', u.email), true); } catch (e) { say(errText(e)); } });
   page.querySelector('[data-out]').addEventListener('click', () => A.signOut(auth));

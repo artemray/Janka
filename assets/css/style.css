@@ -402,3 +402,19 @@ th { font-size: 11px; }
 .acct-confirm[hidden], .mem-form[hidden] { display: none; }
 .mem-row > div:last-child { flex: none; white-space: nowrap; }
 .mem-row > div:first-child { flex: 1; min-width: 0; }
+
+/* кнопка входа — как пункты меню (решение автора 28.11) */
+.acct-btn { min-height: 0; padding: 6px 0; border: 0; border-radius: 0; background: none; font: inherit; font-size: 15px; color: var(--ink); }
+.acct-btn:hover { border: 0; }
+.acct-btn.in { padding: 2px 0; gap: 7px; }
+.acct-btn[aria-current="page"] .nm { border-bottom: 1px solid var(--ink); }
+.acct-btn img { width: 30px; height: 30px; border-radius: 50%; }
+.acct-phb { border: 0; padding: 0; background: none; cursor: pointer; border-radius: 50%; flex: none; }
+.acct-phb:hover img { box-shadow: 0 0 0 2px var(--teal); }
+.acct-ph { width: 64px; height: 64px; }
+.ava-pick { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: -4px 0 16px; }
+.ava-pick p { flex-basis: 100%; margin: 0; font-size: 13px; color: var(--muted); }
+.ava-pick button { border: 2px solid transparent; border-radius: 50%; padding: 0; background: none; cursor: pointer; }
+.ava-pick button[aria-pressed="true"] { border-color: var(--teal); }
+.ava-pick img { display: block; width: 48px; height: 48px; border-radius: 50%; }
+.ava-pick[hidden] { display: none; }
