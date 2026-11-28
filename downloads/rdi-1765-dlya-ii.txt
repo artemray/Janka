@@ -1,0 +1,893 @@
+# Рудица (инвентари) — Инвентари 1765 и 1768 годов · Минский повет
+
+Инвентари деревень и застенков Рудицы ключа Старжинского, внесённые в 1782 году в книги Главного трибунала ВКЛ по делу Михала Пшистановского с князьями Воронецкими. Судья Франциск Умеховский в 1768 году переписал держателей дворов в Рудице, Волке, Ливье, Боровой, Лучицах и двух десятках застенков, описал фольварк Рудица с постройками, скотом и засевом; к ним приложен инвентарь шести тяглых дворов Мошницы 1765 года.
+
+Полная выгрузка Google-таблицы документа; «(?)» и «[?]» — неуверенное чтение, записи даны как в источнике.
+
+## Sheet name: Как пользоваться
+"Инвентари Рудицы 1765–1768 годов (акты Главного трибунала ВКЛ, 1782) для сайта «Янка | Janka»"
+"Эта таблица — главная копия данных сайта. Что исправлено здесь, через несколько минут появляется на сайте."
+Листы
+"Жители — один человек в строке, в порядке актов. Колонку ID не менять. «Акт» — A, C или D (см. «Источники»): A — деревни и застенки Рудицы, 1768; C — Мошница, 1765; D — фольварк Рудица и его деревни и застенки, 1768."
+"В инвентарях записаны только держатели дворов (осад), без семей и возрастов. «Как написано» — дословно (сокращения раскрыты в [ ], (?) — неуверенное чтение). «Имя (польск.)» — нормализованная форма. «Фамилия двора (рус.)» — для поиска."
+"Люди без населённого пункта — стороны дела, судьи и писари, упомянутые в актах."
+Проверено — после сверки строки со сканом поставьте «да».
+Дворы — запись о дворе дословно (в акте D — со скотом осады) и та же фамилия в инвентаре Койдановского ключа 1796 г. Итоги — число дворов по разделам и сверка с рукописью.
+"Места — деревни и застенки и их сопоставление; Описания — что на каждом кадре: формулы актов, описание фольварка, скот, засев."
+"Находки — интересные записи и факты. Описание — название, подзаголовок и описание на трёх языках. Источники — архивные дела."
+Правила
+Не переименовывать листы и не менять заголовки колонок — сайт читает их по названиям.
+Новую строку добавлять в конец листа со следующим ID (например RUD-I-0379).
+Рабочие пометки и искомые фамилии сюда не вносить — таблица публичная.
+
+## Sheet name: Жители
+ID,Год,Акт,Населённый пункт,Двор,Как написано,Имя (польск.),Фамилия (в записи),Фамилия двора (рус.),Отношение к главе,Пол,Лист,Кадр,Проверено
+RUD-I-0001,1768,A,Zubrewicki zaścianek,1,Jan Wielki,Jan,Wielki,Вельки(?),глава,М,108об,120421
+RUD-I-0002,1768,A,Zubrewicki zaścianek,2,Jakub Wielki,Jakub,Wielki,Вельки(?),глава,М,108об,120421
+RUD-I-0003,1768,A,Zubrewicki zaścianek,3,Rakoszyck(?) z karczmą,,Rakoszyck(?),Ракошицк(?),глава; при корчме,М,108об,120421
+RUD-I-0004,1768,A,Zubrewicki zaścianek,4,Leon Awe…ski(?),Leon,Awe…ski(?),Аве…ский(?),глава,М,108об,120421
+RUD-I-0005,1768,A,Zubrewicki zaścianek,5,Jerzy Wasilewski,Jerzy,Wasilewski,Василевский,глава,М,108об,120421
+RUD-I-0006,1768,A,Zubrewicki zaścianek,6,Jan Żywien(?),Jan,Żywien,Живень(?),глава,М,108об,120421
+RUD-I-0007,1768,A,Zubrewicki zaścianek,7,Jan Kappa=|rewicz(?),Jan,Kapparewicz(?),Каппаревич(?),глава,М,108об,120421
+RUD-I-0008,1768,A,Zubrewicki zaścianek,8,Stanisław Jankowski,Stanisław,Jankowski,Янковский,глава,М,108об,120421
+RUD-I-0009,1768,A,Zubrewicki zaścianek,9,Piotr Lipien,Piotr,Lipien,Липень,глава,М,108об,120421
+RUD-I-0010,1768,A,Zubrewicki zaścianek,10,Jan Lipien,Jan,Lipien,Липень,глава,М,108об,120421
+RUD-I-0011,1768,A,Zubrewicki zaścianek,11,Jakub Szykier,Jakub,Szykier,Шикер,глава,М,108об,120421
+RUD-I-0012,1768,A,Zubrewicki zaścianek,12,Roman Szykier,Roman,Szykier,Шикер,глава,М,108об,120421
+RUD-I-0013,1768,A,Zubrewicki zaścianek,13,Jacek Awinkowski(?),Jacek,Awinkowski(?),Авинковский(?),глава,М,108об,120421
+RUD-I-0014,1768,A,Zubrewicki zaścianek,14,Jozef Kuczysa(?) / Kurdysa(?),Józef,Kuczysa(?),Кучиса(?),глава,М,108об,120421
+RUD-I-0015,1768,A,Zubrewicki zaścianek,15,Chwedor Nasciańkiewicz(?),Chwedor,Nasciańkiewicz(?),Насцянкевич(?),глава,М,108об,120421
+RUD-I-0016,1768,A,Zubrewicki zaścianek,16,Michał Bilina,Michał,Bilina,Билина,глава,М,108об,120421
+RUD-I-0017,1768,A,Zubrewicki zaścianek,17,Piotr Lipien,Piotr,Lipien,Липень,глава,М,108об,120421
+RUD-I-0018,1768,A,Zubrewicki zaścianek,18,Woyciech Wertyna,Wojciech,Wertyna,Вертына(?),глава,М,108об,120421
+RUD-I-0019,1768,A,Zubrewicki zaścianek,19,Samuel Spilczewski,Samuel,Spilczewski,Спильчевский(?),глава,М,108об,120421
+RUD-I-0020,1768,A,Zubrewicki zaścianek,20,Alexander Matusewicz,Aleksander,Matusewicz,Матусевич,глава,М,108об,120421
+RUD-I-0021,1768,A,Zubrewicki zaścianek,21,Alexander Żywica,Aleksander,Żywica,Живица,глава,М,108об,120421
+RUD-I-0022,1768,A,Zubrewicki zaścianek,22,Tomasz Hołakiewicz,Tomasz,Hołakiewicz,Голакевич(?),глава,М,108об,120421
+RUD-I-0023,1768,A,Zubrewicki zaścianek,23,Jan Adamowicz,Jan,Adamowicz,Адамович,глава,М,108об,120421
+RUD-I-0024,1768,A,Zubrewicki zaścianek,24,Jan Subienka,Jan,Subienka,Субенка(?),глава,М,108об,120421
+RUD-I-0025,1768,A,Zubrewicki zaścianek,25,Jerzy Kawiński(?) / Karwiński(?),Jerzy,Kawiński(?),Кавинский(?),глава,М,108об,120421
+RUD-I-0026,1768,A,Zubrewicki zaścianek,26,Jan Okutowicz,Jan,Okutowicz,Окутович,глава,М,108об,120421
+RUD-I-0027,1768,A,Zubrewicki zaścianek,27,Krzysztow Daszkiewicz,Krzysztof,Daszkiewicz,Дашкевич,глава,М,108об,120421
+RUD-I-0028,1768,A,Zubrewicki zaścianek,28,Theodor Zdanowicz,Teodor,Zdanowicz,Зданович,глава,М,108об,120421
+RUD-I-0029,1768,A,Zubrewicki zaścianek,29,Jakub Matusewicz,Jakub,Matusewicz,Матусевич,глава,М,108об,120421
+RUD-I-0030,1768,A,Zubrewicki zaścianek,30,Jan Dubrowski,Jan,Dubrowski,Дубровский,глава,М,108об,120421
+RUD-I-0031,1768,A,Zubrewicki zaścianek,31,Jan Dubrowski,Jan,Dubrowski,Дубровский,глава,М,108об,120421
+RUD-I-0032,1768,A,Zubrewicki zaścianek,32,Stanisław Josman(?),Stanisław,Josman(?),Иосман(?),глава,М,108об,120421
+RUD-I-0033,1768,A,Zubrewicki zaścianek,33,Jan Buklarewicz,Jan,Buklarewicz,Букларевич(?),глава,М,108об,120421
+RUD-I-0034,1768,A,Zubrewicki zaścianek,34,Bartłomiey Matusewicz,Bartłomiej,Matusewicz,Матусевич,глава,М,108об,120421
+RUD-I-0035,1768,A,Zubrewicki zaścianek,35,Theodor Zankiewicz,Teodor,Zankiewicz,Занкевич(?),глава,М,108об,120421
+RUD-I-0036,1768,A,Zubrewicki zaścianek,36,Kazimierz Lipian,Kazimierz,Lipian,Липень,глава,М,108об,120421
+RUD-I-0037,1768,A,Zubrewicki zaścianek,37,Michał Hołakiewicz,Michał,Hołakiewicz,Голакевич(?),глава,М,108об,120421
+RUD-I-0038,1768,A,Zubrewicki zaścianek,38,Jan Hołakiewicz,Jan,Hołakiewicz,Голакевич(?),глава,М,108об,120421
+RUD-I-0039,1768,A,Zubrewicki zaścianek,39,Stanisław Zmaczyński,Stanisław,Zmaczyński,Змачинский(?),глава,М,108об,120421
+RUD-I-0040,1768,A,Zubrewicki zaścianek,40,Szymon Zmaczyński,Szymon,Zmaczyński,Змачинский(?),глава,М,108об,120421
+RUD-I-0041,1768,A,Zubrewicki zaścianek,41,Jozef Zankiewicz,Józef,Zankiewicz,Занкевич(?),глава,М,108об,120421
+RUD-I-0042,1768,A,Zubrewicki zaścianek,42,Piotr Zankiewicz,Piotr,Zankiewicz,Занкевич(?),глава,М,108об,120421
+RUD-I-0043,1768,A,Zubrewicki zaścianek,43,Kazimierz Jeszkiewicz,Kazimierz,Jeszkiewicz,Ешкевич,глава,М,108об,120421
+RUD-I-0044,1768,A,Zubrewicki zaścianek,44,Szymon Brylewski,Szymon,Brylewski,Брылевский,глава,М,108об,120421
+RUD-I-0045,1768,A,Zubrewicki zaścianek,45,Franciszek Hołakiewicz,Franciszek,Hołakiewicz,Голакевич(?),глава,М,108об,120421
+RUD-I-0046,1768,A,Zubrewicki zaścianek,46,Dominik Prokopowicz,Dominik,Prokopowicz,Прокопович,глава,М,108об,120421
+RUD-I-0047,1768,A,Zubrewicki zaścianek,47,Michałowa Borowikowa wdowa,Michałowa,Borowikowa,Боровик,глава (вдова),Ж,108об,120421
+RUD-I-0048,1768,A,Zubrewicki zaścianek,48,Jan Dawidowski,Jan,Dawidowski,Давидовский,глава,М,108об,120421
+RUD-I-0049,1768,A,Zubrewicki zaścianek,49,Jan Balinka,Jan,Balinka,Балинка,глава,М,108об,120421
+RUD-I-0050,1768,A,Zubrewicki zaścianek,50,Hryhory Balinka,Hryhory,Balinka,Балинка,глава,М,108об,120421
+RUD-I-0051,1768,A,zaścianek Borowies(?),1,Andrzey Szykier,Andrzej,Szykier,Шикер,глава,М,108об,120421
+RUD-I-0052,1768,A,zaścianek Borowies(?),2,Samuel Niekras,Samuel,Niekras,Некрас,глава,М,108об,120421
+RUD-I-0053,1768,A,Hudanowszczyzna Mała,1,Ja[…]ey(?) Lichodziejewski,Ignacy(?),Lichodziejewski,Лиходеевский,глава,М,109,120429
+RUD-I-0054,1768,A,Hudanowszczyzna Mała,2,Stepan Żylanowicz(?),Stepan,Żylanowicz(?),Жиланович(?),глава,М,109,120429
+RUD-I-0055,1768,A,Hudanowszczyzna Mała,3,Ja[…]=|[…]inski(?),,…czyński(?),…чинский(?),глава,М,109,120429
+RUD-I-0056,1768,A,Hudanowszczyzna Wielka,1,J[…](?) Bilina,,Bilina,Билина,глава,М,109,120429
+RUD-I-0057,1768,A,Hudanowszczyzna Wielka,2,Samuel Daszkiewicz,Samuel,Daszkiewicz,Дашкевич,глава,М,109,120429
+RUD-I-0058,1768,A,Hudanowszczyzna Wielka,3,Tomasz Daszkiewicz,Tomasz,Daszkiewicz,Дашкевич,глава,М,109,120429
+RUD-I-0059,1768,A,Hudanowszczyzna Wielka,4,Kazimierz Daszkiewicz,Kazimierz,Daszkiewicz,Дашкевич,глава,М,109,120429
+RUD-I-0060,1768,A,Hudanowszczyzna Wielka,5,Antoni Daszkiewicz,Antoni,Daszkiewicz,Дашкевич,глава,М,109,120429
+RUD-I-0061,1768,A,Hudanowszczyzna Wielka,6,Szymon Daszkiewicz,Szymon,Daszkiewicz,Дашкевич,глава,М,109,120429
+RUD-I-0062,1768,A,Hudanowszczyzna Wielka,7,Michał Daszkiewicz,Michał,Daszkiewicz,Дашкевич,глава,М,109,120429
+RUD-I-0063,1768,A,Hudanowszczyzna Wielka,8,Jozef Rymaszewski,Józef,Rymaszewski,Рымашевский,глава,М,109,120429
+RUD-I-0064,1768,A,Hudanowszczyzna Wielka,9,Adam Daszkiewicz,Adam,Daszkiewicz,Дашкевич,глава,М,109,120429
+RUD-I-0065,1768,A,Hudanowszczyzna Wielka,10,Samuelowa Brylewska(?),Samuelowa,Brylewska(?),Брылевский(?),глава,Ж,109,120429
+RUD-I-0066,1768,A,Buchowszczyzna,1,Jan Łukaszewicz,Jan,Łukaszewicz,Лукашевич,глава,М,109,120429
+RUD-I-0067,1768,A,Buchowszczyzna,2,Marcin Downar,Marcin,Downar,Довнар,глава,М,109,120429
+RUD-I-0068,1768,A,Buchowszczyzna,3,Dominik Bilina,Dominik,Bilina,Билина,глава,М,109,120429
+RUD-I-0069,1768,A,Buchowszczyzna,4,Piotr Bilina,Piotr,Bilina,Билина,глава,М,109,120429
+RUD-I-0070,1768,A,Buchowszczyzna,5,Maciey Bilina,Maciej,Bilina,Билина,глава,М,109,120429
+RUD-I-0071,1768,A,Buchowszczyzna,6,Jan Druszewicz,Jan,Druszewicz,Друшевич(?),глава,М,109,120429
+RUD-I-0072,1768,A,Buchowszczyzna,7,Tomasz Brzyłuski(?),Tomasz,Brzyłuski,Бжилуский(?),глава,М,109,120429
+RUD-I-0073,1768,A,Buchowszczyzna,8,Jan Niedzwiedzki(?),Jan,Niedźwiedzki(?),Недзведский(?),глава,М,109,120429
+RUD-I-0074,1768,A,Buchowszczyzna,9,Ludwik [Nie]dzwiecki(?),Ludwik,Niedźwiecki(?),Недзвецкий(?),глава,М,109,120429
+RUD-I-0075,1768,A,Buchowszczyzna,10,Franciszek Adamowicz,Franciszek,Adamowicz,Адамович,глава,М,109,120429
+RUD-I-0076,1768,A,Buchowszczyzna,11,Jerzy Bilina,Jerzy,Bilina,Билина,глава,М,109,120429
+RUD-I-0077,1768,A,Buchowszczyzna,12,Piotr Brzy[…]ski(?),Piotr,Brzy[…]ski,Бжиский(?),глава,М,109,120429
+RUD-I-0078,1768,A,Buchowszczyzna,13,Dominik Piotrowicz,Dominik,Piotrowicz,Петрович,глава,М,109,120429
+RUD-I-0079,1768,A,Buchowszczyzna,14,Tomasz Piotrowicz,Tomasz,Piotrowicz,Петрович,глава,М,109,120429
+RUD-I-0080,1768,A,Mieżanowka,1,Jan Świdowski(?) / Kwiatkowski(?),Jan,Świdowski(?),Свидовский(?),глава,М,109,120429
+RUD-I-0081,1768,A,Mieżanowka,2,Kazimierzowa(?) Zacywiczowa(?) wdowa,Kazimierzowa(?),Zacywiczowa(?),Зацевич(?),глава (вдова),Ж,109,120429
+RUD-I-0082,1768,A,Mieżanowka,3,Jan Szykier,Jan,Szykier,Шикер,глава,М,109,120429
+RUD-I-0083,1768,A,Mieżanowka,4,Piotr Wasilewski,Piotr,Wasilewski,Василевский,глава,М,109,120429
+RUD-I-0084,1768,A,Mieżanowka,5,Samuel Wasilewski,Samuel,Wasilewski,Василевский,глава,М,109,120429
+RUD-I-0085,1768,A,Mieżanowka,6,Jan Biwitka,Jan,Biwitka,Бивитка(?),глава,М,109,120429
+RUD-I-0086,1768,A,Ostrow,1,Michał Kisiel,Michał,Kisiel,Кисель,глава,М,109,120429
+RUD-I-0087,1768,A,Ostrow,2,Piotr Mierecki,Piotr,Mierecki,Мерецкий,глава,М,109,120429
+RUD-I-0088,1768,A,Ostrow,3,Bartłomiey Mierecki,Bartłomiej,Mierecki,Мерецкий,глава,М,109,120429
+RUD-I-0089,1768,A,Ostrow,4,Ste|fan Mierecki,Stefan,Mierecki,Мерецкий,глава,М,109,120429
+RUD-I-0090,1768,A,Mosciszcze,1,Kazimierz Kołodzinski,Kazimierz,Kołodziński,Колодзинский,глава,М,109,120429
+RUD-I-0091,1768,A,Mosciszcze,2,Krzysztow Szwatkiewicz(?),Krzysztof,Szwatkiewicz(?),Швяткевич(?),глава,М,109,120429
+RUD-I-0092,1768,A,Mosciszcze,3,Hryhory Basarewski,Hryhory,Basarewski,Басаревский(?),глава,М,109,120429
+RUD-I-0093,1768,A,Mosciszcze,4,Stanisław Basarewski,Stanisław,Basarewski,Басаревский(?),глава,М,109,120429
+RUD-I-0094,1768,A,Mosciszcze,5,Kondrat Dziatko,Kondrat,Dziatko,Дятко,глава,М,109,120429
+RUD-I-0095,1768,A,Mosciszcze,6,Kazimierz Szczebłowski,Kazimierz,Szczebłowski,Щебловский(?),глава,М,109,120429
+RUD-I-0096,1768,A,Mosciszcze,7,An|toni Wasilewski,Antoni,Wasilewski,Василевский,глава,М,109,120429
+RUD-I-0097,1768,A,Mosciszcze,8,Andrzey Szczebłowski,Andrzej,Szczebłowski,Щебловский(?),глава,М,109,120429
+RUD-I-0098,1768,A,Mosciszcze,9,Jozef […]zuk(?),Józef,…zuk(?),…зук(?),глава,М,109,120429
+RUD-I-0099,1768,A,Mosciszcze,10,Dominik Obatkowski,Dominik,Obatkowski,Обатковский(?),глава,М,109,120429
+RUD-I-0100,1768,A,Komarowszczyzna,1,Krzysztow Demski,Krzysztof,Demski,Демский(?),глава,М,109,120429
+RUD-I-0101,1768,A,Komarowszczyzna,2,Jan Sudnik,Jan,Sudnik,Судник,глава,М,109,120429
+RUD-I-0102,1768,A,Komarowszczyzna,3,Maciey Kloczko,Maciej,Kloczko,Клочко(?),глава,М,109,120429
+RUD-I-0103,1768,A,Komarowszczyzna,4,Jan Downar,Jan,Downar,Довнар,глава,М,109,120429
+RUD-I-0104,1768,A,Komarowszczyzna,5,Jan Struzen,Jan,Struzen,Струзень(?),глава,М,109,120429
+RUD-I-0105,1768,A,Komarowszczyzna,6,Jan Pawluk(?) Chołiwaniec(?),Jan,Chołiwaniec(?),Холиванец(?),глава,М,109,120429
+RUD-I-0106,1768,A,Komarowszczyzna,7,Theodor Czu=|cew[ski](?),Teodor,Czu[…]cewski,Чу…(?),глава,М,109,120429
+RUD-I-0107,1768,A,Komarowszczyzna,8,Theodor Napałkiewicz(?),Teodor,Napałkiewicz(?),Напалкевич(?),глава,М,109,120429
+RUD-I-0108,1768,A,Komarowszczyzna,9,Adam Szu=|[l/k]ewski(?),Adam,Szu[l/k]ewski,Шу…овский(?),глава,М,109,120429
+RUD-I-0109,1768,A,Komarowszczyzna,10,Kazimierz Buraczewski,Kazimierz,Buraczewski,Бурачевский(?),глава,М,109,120429
+RUD-I-0110,1768,A,Komarowszczyzna,11,Szymon Hryniewicz,Szymon,Hryniewicz,Гриневич,глава,М,109,120429
+RUD-I-0111,1768,A,Komarowszczyzna,12,Antoni Chmielewski,Antoni,Chmielewski,Хмелевский,глава,М,109,120429
+RUD-I-0112,1768,A,Komarowszczyzna,13,Bazyli Buraczewski,Bazyli,Buraczewski,Бурачевский(?),глава,М,109,120429
+RUD-I-0113,1768,A,Komarowszczyzna,14,Jan Buraczewski,Jan,Buraczewski,Бурачевский(?),глава,М,109,120429
+RUD-I-0114,1768,A,Komarowszczyzna,15,Jan Ciszko,Jan,Ciszko,Цишко(?),глава,М,109,120429
+RUD-I-0115,1768,A,[K]siuchol(?),1,Ignacy Raczkowski,Ignacy,Raczkowski,Рачковский(?),глава,М,109,120429
+RUD-I-0116,1768,A,[K]siuchol(?),2,Jan Kali=|czyc,Jan,Kaliczyc,Калицыц(?),глава,М,109,120429
+RUD-I-0117,1768,A,[K]siuchol(?),3,Stefan Wasilewski,Stefan,Wasilewski,Василевский,глава,М,109,120429
+RUD-I-0118,1768,A,[K]siuchol(?),4,Dawid Downar,Dawid,Downar,Довнар,глава,М,109,120429
+RUD-I-0119,1768,A,[K]siuchol(?),5,Marcin Dziowga,Marcin,Dziowga,Дзёвга(?),глава,М,109,120429
+RUD-I-0120,1768,A,Krypowszczyzna,1,Kazimierz Warada,Kazimierz,Warada,Варада,глава,М,109,120429
+RUD-I-0121,1768,A,Krypowszczyzna,2,Michał Klimowicz,Michał,Klimowicz,Климович,глава,М,109,120429
+RUD-I-0122,1768,A,Krypowszczyzna,3,Kazimierz Klimowicz,Kazimierz,Klimowicz,Климович,глава,М,109,120429
+RUD-I-0123,1768,A,Krypowszczyzna,4,Ludwik Wereteński,Ludwik,Wereteński,Веретенский,глава,М,109,120429
+RUD-I-0124,1768,A,Krypowszczyzna,5,Stanisław Rabinowski,Stanisław,Rabinowski,Рабиновский(?),глава,М,109,120429
+RUD-I-0125,1768,A,Krypowszczyzna,6,Jan Szczodrowski,Jan,Szczodrowski,Щодровский(?),глава,М,109,120429
+RUD-I-0126,1768,A,Krypowszczyzna,7,Gabryel Rabinowski,Gabriel,Rabinowski,Рабиновский(?),глава,М,109,120429
+RUD-I-0127,1768,A,Krypowszczyzna,8,Bonifacy Piotrkowski(?),Bonifacy,Piotrkowski(?),Петрковский(?),глава,М,109об,120450
+RUD-I-0128,1768,A,Krypowszczyzna,9,Jozefowa(?) Mońkowa(?),Józefowa(?),Mońkowa(?),Монько(?),глава,Ж,109об,120450
+RUD-I-0129,1768,A,Połoniewicze,1,Stanisław Czarnowski,Stanisław,Czarnowski,Чарновский(?),глава,М,109об,120450
+RUD-I-0130,1768,A,Połoniewicze,2,Jan Downar,Jan,Downar,Довнар,глава,М,109об,120450
+RUD-I-0131,1768,A,Połoniewicze,3,Ludwik Downar,Ludwik,Downar,Довнар,глава,М,109об,120450
+RUD-I-0132,1768,A,Połoniewicze,4,Ludwik Szabania(?),Ludwik,Szabania,Шабуня(?),глава,М,109об,120450
+RUD-I-0133,1768,A,Połoniewicze,5,Mikołay Szabanica(?),Mikołaj,Szabanica(?),Шабаница(?),глава,М,109об,120450
+RUD-I-0134,1768,A,Połoniewicze,6,Szymon Wertyka(?),Szymon,Wertyka,Вертыка(?),глава,М,109об,120450
+RUD-I-0135,1768,A,Połoniewicze,7,Kazimierz Downar,Kazimierz,Downar,Довнар,глава,М,109об,120450
+RUD-I-0136,1768,A,Połoniewicze,8,Franciszek Downar,Franciszek,Downar,Довнар,глава,М,109об,120450
+RUD-I-0137,1768,A,Połoniewicze,9,Marcin Romaszyński(?),Marcin,Romaszyński(?),Ромашинский(?),глава,М,109об,120450
+RUD-I-0138,1768,A,Połoniewicze,10,Michał Birula,Michał,Birula,Бируля,глава,М,109об,120450
+RUD-I-0139,1768,A,Połoniewicze,11,Mikołay Juchnowicz,Mikołaj,Juchnowicz,Юхнович,глава,М,109об,120450
+RUD-I-0140,1768,A,Połoniewicze,12,Antoni Kołodzinski,Antoni,Kołodziński,Колодзинский,глава,М,109об,120450
+RUD-I-0141,1768,A,Połoniewicze,13,Piotr Przyszewicz(?),Piotr,Przyszewicz(?),Пришевич(?),глава,М,109об,120450
+RUD-I-0142,1768,A,Połoniewicze,14,Szymon Oszukiewicz(?),Szymon,Oszukiewicz(?),Ошукевич(?),глава,М,109об,120450
+RUD-I-0143,1768,A,Połoniewicze,15,Bazyli Birula,Bazyli,Birula,Бируля,глава,М,109об,120450
+RUD-I-0144,1768,A,Połoniewicze,16,Hieronim Powstowski(?),Hieronim,Powstowski(?),Повстовский(?),глава,М,109об,120450
+RUD-I-0145,1768,A,Połoniewicze,17,Dominik Dutkowski,Dominik,Dutkowski,Дутковский(?),глава,М,109об,120450
+RUD-I-0146,1768,A,Połoniewicze,18,Maciey Downar,Maciej,Downar,Довнар,глава,М,109об,120450
+RUD-I-0147,1768,A,Połoniewicze,19,Kazimierzowa Kisiewska(?),Kazimierzowa,Kisiewska(?),Кисевский(?),глава,Ж,109об,120450
+RUD-I-0148,1768,A,Połoniewicze,20,Tomasz Kulikowski,Tomasz,Kulikowski,Куликовский,глава,М,109об,120450
+RUD-I-0149,1768,A,Połoniewicze,21,Jerzy Birula,Jerzy,Birula,Бируля,глава,М,109об,120450
+RUD-I-0150,1768,A,Połoniewicze,22,Marcin Matowski(?),Marcin,Matowski(?),Матовский(?),глава,М,109об,120450
+RUD-I-0151,1768,A,Połoniewicze,23,Michał Jakowicz,Michał,Jakowicz,Якович(?),глава,М,109об,120450
+RUD-I-0152,1768,A,Połoniewicze,24,Dawid Kalkiewicz(?),Dawid,Kalkiewicz(?),Калкевич(?),глава,М,109об,120450
+RUD-I-0153,1768,A,Połoniewicze,25,Kondrat Poźniak,Kondrat,Poźniak,Позняк,глава,М,109об,120450
+RUD-I-0154,1768,A,Połoniewicze,26,Jozef Kulikowski,Józef,Kulikowski,Куликовский,глава,М,109об,120450
+RUD-I-0155,1768,A,Połoniewicze,27,Michał Struniewski,Michał,Struniewski,Струневский,глава,М,109об,120450
+RUD-I-0156,1768,A,Połoniewicze,28,Jan Bazanowski(?),Jan,Bazanowski(?),Базановский(?),глава,М,109об,120450
+RUD-I-0157,1768,A,Połoniewicze,29,Jan Downar,Jan,Downar,Довнар,глава,М,109об,120450
+RUD-I-0158,1768,A,Wonidowszczyzna,1,Jakub Juchnowicz,Jakub,Juchnowicz,Юхнович,глава,М,109об,120450
+RUD-I-0159,1768,A,Wonidowszczyzna,2,Jan Tatarzycki,Jan,Tatarzycki,Татарицкий(?),глава,М,109об,120450
+RUD-I-0160,1768,A,Wonidowszczyzna,3,Jan Dziadko,Jan,Dziadko,Дядько(?),глава,М,109об,120450
+RUD-I-0161,1768,A,Wonidowszczyzna,4,Franciszek Dziadko,Franciszek,Dziadko,Дядько(?),глава,М,109об,120450
+RUD-I-0162,1768,A,Wonidowszczyzna,5,Jan Dziatko,Jan,Dziatko,Дятко,глава,М,109об,120450
+RUD-I-0163,1768,A,Wonidowszczyzna,6,Roman Dziadko,Roman,Dziadko,Дядько(?),глава,М,109об,120450
+RUD-I-0164,1768,A,wieś Rudzice,1,Andrzey Hwozd,Andrzej,Hwozd,Гвоздь,глава,М,109об,120450
+RUD-I-0165,1768,A,wieś Rudzice,2,Jasko(?) Haydnik(?) woyt,Jasko(?),Haydnik(?),Гайдник(?),глава,М,109об,120450
+RUD-I-0166,1768,A,wieś Rudzice,3,Hryszko Buchowicz(?),Hryszko,Buchowicz(?),Бухович(?),глава,М,109об,120450
+RUD-I-0167,1768,A,wieś Rudzice,4,Jozef Kawol(?),Józef,Kawol(?),Каволь(?),глава,М,109об,120450
+RUD-I-0168,1768,A,wieś Rudzice,5,Roman Wałachanowicz,Roman,Wałachanowicz,Валаханович,глава,М,109об,120450
+RUD-I-0169,1768,A,wieś Rudzice,6,Danilo Bondar,Danilo,Bondar,Бондарь(?)/Бондак(?),глава,М,109об,120450
+RUD-I-0170,1768,A,wieś Rudzice,7,Hryszko Wałachan[owicz],Hryszko,Wałachanowicz,Валаханович,глава,М,109об,120450
+RUD-I-0171,1768,A,wieś Rudzice,8,Jesko Dosienia,Jesko,Dosienia,Досень,глава,М,109об,120450
+RUD-I-0172,1768,A,wieś Rudzice,9,Utas(?) Bubicha,Utas(?),Bubicha,Бубиха,глава,М,109об,120450
+RUD-I-0173,1768,A,wieś Rudzice,10,Jesko Woyciech,Jesko,Woyciech,Войцех(?),глава,М,109об,120450
+RUD-I-0174,1768,A,wieś Rudzice,11,Jesko Korsan,Jesko,Korsan,Корсан(?),глава,М,109об,120450
+RUD-I-0175,1768,A,wieś Rudzice,12,Wasil Wałachanowicz,Wasil,Wałachanowicz,Валаханович,глава,М,109об,120450
+RUD-I-0176,1768,A,wieś Rudzice,13,Jewoś Sobol,Jewoś(?),Sobol,Соболь(?),глава,М,109об,120450
+RUD-I-0177,1768,A,wieś Rudzice,14,Siemion Rybak,Siemion,Rybak,Рыбак(?),глава,М,109об,120450
+RUD-I-0178,1768,A,wieś Rudzice,15,Szczepan Łowkiet,Szczepan,Łowkiet,Ловкет,глава,М,109об,120450
+RUD-I-0179,1768,A,wieś Rudzice,16,Chwedor Wałachanowicz,Chwedor,Wałachanowicz,Валаханович,глава,М,109об,120450
+RUD-I-0180,1768,A,wieś Rudzice,17,Antoni Stelmach,Antoni,Stelmach,Стельмах,глава,М,109об,120450
+RUD-I-0181,1768,A,wieś Rudzice,18,Wasil Bubicha,Wasil,Bubicha,Бубиха,глава,М,109об,120450
+RUD-I-0182,1768,A,wieś Rudzice,19,Maciey Wałachanowicz,Maciej,Wałachanowicz,Валаханович,глава,М,109об,120450
+RUD-I-0183,1768,A,wieś Rudzice,20,Leon Bandak,Leon,Bandak,Бондак(?),глава,М,109об,120450
+RUD-I-0184,1768,A,wieś Rudzice,21,Marcin Leszewicz,Marcin,Leszewicz,Лешевич,глава,М,109об,120450
+RUD-I-0185,1768,A,wieś Rudzice,22,Wałachanowiczowa wdowa,,Wałachanowiczowa,Валаханович,глава (вдова),Ж,109об,120450
+RUD-I-0186,1768,A,wieś Rudzice,23,Pawluk Wałachanowicz,Pawluk(?),Wałachanowicz,Валаханович,глава,М,109об,120450
+RUD-I-0187,1768,A,wieś Rudzice,24,Siemien Leszewicz,Siemion,Leszewicz,Лешевич,глава,М,109об,120450
+RUD-I-0188,1768,A,wieś Rudzice,25,Tomasz Wałachanowicz,Tomasz,Wałachanowicz,Валаханович,глава,М,109об,120450
+RUD-I-0189,1768,A,wieś Rudzice,26,Jurko Bilskay(?),Jurko,Bilskay(?),Бельский(?)/Белоскурка(?),глава,М,109об,120450
+RUD-I-0190,1768,A,wieś Rudzice,27,Wasil Łowkiet,Wasil,Łowkiet,Ловкет,глава,М,109об,120450
+RUD-I-0191,1768,A,wieś Rudzice,28,Siemion Drek,Siemion,Drek,Дрек(?),глава,М,109об,120450
+RUD-I-0192,1768,A,wieś Rudzice,29,Jasko Bu-|chalewicz(?),Jasko,Buchalewicz,Бухалевич(?),глава,М,109об,120450
+RUD-I-0193,1768,A,wieś Rudzice,30,Jakow Juchowicz,Jakow,Juchowicz,Юхович,глава,М,109об,120450
+RUD-I-0194,1768,A,wieś Rudzice,31,Andrzey Juchowicz,Andrzej,Juchowicz,Юхович,глава,М,109об,120450
+RUD-I-0195,1768,A,wieś Rudzice,32,Dominik Łowkiet,Dominik,Łowkiet,Ловкет,глава,М,109об,120450
+RUD-I-0196,1768,A,wieś Rudzice,33,Siemion Bystrymowicz,Siemion,Bystrymowicz,Бустрымович,глава,М,109об,120450
+RUD-I-0197,1768,A,wieś Rudzice,34,Łukasz Meleszko,Łukasz,Meleszko,Мелешко,глава,М,109об,120450
+RUD-I-0198,1768,A,wieś Rudzice,35,Michał Nosko,Michał,Nosko,Носко,глава,М,109об,120450
+RUD-I-0199,1768,A,wieś Rudzice,36,Szczepan Bystrymowicz,Szczepan,Bystrymowicz,Бустрымович,глава,М,109об,120450
+RUD-I-0200,1768,A,wieś Rudzice,37,Szczepan Wołodźko,Szczepan,Wołodźko,Володько,глава,М,109об,120450
+RUD-I-0201,1768,A,wieś Rudzice,38,Filip Hołaciońko,Filip,Hołaciońko,Галачёнок(?),глава,М,110,120459
+RUD-I-0202,1768,A,wieś Rudzice,39,Jozef Wołodźko,Józef,Wołodźko,Володько,глава,М,110,120459
+RUD-I-0203,1768,A,wieś Rudzice,40,Ści-|pan Hancias(?),Ścipan,Hancias,Ганцяс(?),глава,М,110,120459
+RUD-I-0204,1768,A,wieś Rudzice,41,Lukian Wołodźko,Łukian,Wołodźko,Володько,глава,М,110,120459
+RUD-I-0205,1768,A,wieś Rudzice,42,Michał Łew-|kiet(?),Michał,Łewkiet,Ловкет,глава,М,110,120459
+RUD-I-0206,1768,A,wieś Rudzice,43,Ściepan Hałaciońko,Szczepan,Hałaciońko,Галачёнок(?),глава,М,110,120459
+RUD-I-0207,1768,A,wieś Rudzice,44,Szczepan Wałachanowicz,Szczepan,Wałachanowicz,Валаханович,глава,М,110,120459
+RUD-I-0208,1768,A,wieś Rudzice,45,Maciey Dosienia,Maciej,Dosienia,Досень,глава,М,110,120459
+RUD-I-0209,1768,A,wieś Rudzice,46,Chwedor Noska,Chwedor,Noska,Носко,глава,М,110,120459
+RUD-I-0210,1768,A,wieś Rudzice,47,Jesko Młynarz,Jesko,Młynarz,Млынарь,глава; мельник,М,110,120459
+RUD-I-0211,1768,A,wieś Rudzice,48,Szczepan Sulesko,Szczepan,Sulesko,Сулешко,глава,М,110,120459
+RUD-I-0212,1768,A,wieś Rudzice,49,Siemion Buryszowicz(?),Siemion,Buryszowicz(?),Бурышович(?),глава,М,110,120459
+RUD-I-0213,1768,A,wieś Wołtka,1,Jan Konowiłciun(?),Jan,Konowiłciun(?),Коновильцюн(?),глава,М,110,120459
+RUD-I-0214,1768,A,wieś Wołtka,2,Jwan Puchaczewicz,Iwan,Puchaczewicz,Пухачевич(?),глава,М,110,120459
+RUD-I-0215,1768,A,wieś Wołtka,3,Hawryła Bo-|rodzic(?),Hawryła,Borodzic,Бородич,глава,М,110,120459
+RUD-I-0216,1768,A,wieś Wołtka,4,Ściepan Caryk,Szczepan,Caryk,Царик(?),глава,М,110,120459
+RUD-I-0217,1768,A,wieś Wołtka,5,Maciey Hambro-|żyk,Maciej,Hambrożyk,Амброжик,глава,М,110,120459
+RUD-I-0218,1768,A,wieś Wołtka,6,Michałko Zuchowicz,Michałko,Zuchowicz,Зухович(?),глава,М,110,120459
+RUD-I-0219,1768,A,wieś Wołtka,7,Aleksiey Poźniak,Aleksiej,Poźniak,Позняк,глава,М,110,120459
+RUD-I-0220,1768,A,wieś Wołtka,8,Sylwester Ambrożyk,Sylwester,Ambrożyk,Амброжик,глава,М,110,120459
+RUD-I-0221,1768,A,wieś Wołtka,9,Filip Dosienia,Filip,Dosienia,Досень,глава,М,110,120459
+RUD-I-0222,1768,A,wieś Liwia,1,Pietruk Mieleszko,Pietruk,Mieleszko,Мелешко,глава,М,110,120459
+RUD-I-0223,1768,A,wieś Liwia,2,Maciey Poźniak,Maciej,Poźniak,Позняк,глава,М,110,120459
+RUD-I-0224,1768,A,wieś Liwia,3,Spirydy(?),,,,глава,М,110,120459
+RUD-I-0225,1768,A,wieś Liwia,4,Zachary Hrykosowicz(?),Zachary,Hrykosowicz(?),Грикосович(?),глава,М,110,120459
+RUD-I-0226,1768,A,wieś Liwia,5,Hryszko Suchak,Hryszko,Suchak,Сухак,глава,М,110,120459
+RUD-I-0227,1768,A,wieś Liwia,6,Maciey Korsan,Maciej,Korsan,Корсан(?),глава,М,110,120459
+RUD-I-0228,1768,A,wieś Liwia,7,Apanas Suchak,Apanas,Suchak,Сухак,глава,М,110,120459
+RUD-I-0229,1768,A,wieś Liwia,8,Siemion Poźniak,Siemion,Poźniak,Позняк,глава,М,110,120459
+RUD-I-0230,1768,A,wieś Liwia,9,Michalicha wdowa,Michalicha,,,глава (вдова),Ж,110,120459
+RUD-I-0231,1768,A,wieś Liwia,10,Maximowa wdowa,Maksymowa,,,глава (вдова),Ж,110,120459
+RUD-I-0232,1768,A,wieś Liwia,11,Anton[i]-|Mazanik,Antoni(?),Mazanik,Мазаник,глава,М,110,120459
+RUD-I-0233,1768,A,wieś Liwia,12,z Borowey wsi Bendnarz(?),,Bendnarz,Беднарь (бондарь),глава,М,110,120459
+RUD-I-0234,1765,C,wieś Mosznica,1,Pawluk Kozioł,Pawluk,Kozioł,Козёл,глава; тяглый крестьянин,М,172об,120543
+RUD-I-0235,1765,C,wieś Mosznica,2,Jurko Kozioł,Jurko,Kozioł,Козёл,глава; тяглый крестьянин,М,172об,120543
+RUD-I-0236,1765,C,wieś Mosznica,3,Andrzey Baydak,Andrzej,Baydak,Байдак,глава; тяглый крестьянин,М,172об,120543
+RUD-I-0237,1765,C,wieś Mosznica,4,Sciepan Herman,Szczepan,Herman,Герман,глава; тяглый крестьянин,М,172об,120543
+RUD-I-0238,1765,C,wieś Mosznica,5,Jasko Paniukiewicz(?),Jasko,Paniukiewicz,Панюкевич(?),глава; тяглый крестьянин,М,172об,120543
+RUD-I-0239,1765,C,wieś Mosznica,6,Hryszko Derekuss,Hryszko,Derekuss,Дорогуш (Дарагуш),глава; тяглый крестьянин,М,172об,120543
+RUD-I-0240,1768,D,wieś Borowa,1,Radowińska Wdowa,,Radowińska,Радовинская,глава (вдова),Ж,179об,120735
+RUD-I-0241,1768,D,wieś Borowa,2,Jemka(?) Tausiucha(?) Bastuk(?),Jemka(?),Tausiucha(?) Bastuk(?),Таусюха(?),глава,М,179об,120735
+RUD-I-0242,1768,D,wieś Borowa,3,Alexiey Harmaza(?),Aleksiej,Harmaza(?),Гармаза(?),глава,М,179об,120735
+RUD-I-0243,1768,D,wieś Borowa,4,Janko Szyszkowiec,Janko,Szyszkowiec,Шишковец,глава,М,179об,120735
+RUD-I-0244,1768,D,wieś Borowa,5,Andrus Szyszkowiec,Andrus,Szyszkowiec,Шишковец,глава,М,179об,120735
+RUD-I-0245,1768,D,wieś Borowa,6,Jakub Tausiucha(?),Jakub,Tausiucha(?),Таусюха(?),глава,М,179об,120735
+RUD-I-0246,1768,D,wieś Borowa,7,Andrzey Haraniała(?),Andrzej,Haraniała(?),Гараняла(?),глава,М,179об,120735
+RUD-I-0247,1768,D,wieś Borowa,8,Jehmat(?) Hawik(?),Jehmat(?),Hawik(?),Гавик(?),глава,М,179об,120735
+RUD-I-0248,1768,D,wieś Borowa,9,Bazyli Haraniała(?),Bazyli,Haraniała(?),Гараняла(?),глава,М,179об,120735
+RUD-I-0249,1768,D,wieś Borowa,10,Wasil Szyszkowiec,Wasil,Szyszkowiec,Шишковец,глава,М,179об,120735
+RUD-I-0250,1768,D,wieś Borowa,11,Andrey Szyszkowiec,Andrzej,Szyszkowiec,Шишковец,глава,М,179об,120735
+RUD-I-0251,1768,D,wieś Borowa,12,Janko Misko,Janko,Misko,Миско(?),глава,М,179об,120735
+RUD-I-0252,1768,D,wieś Borowa,13,Jozefowa Doscinowa,Józefowa,Doscinowa,Досцина / Досень(?),глава (жена/вдова Józefa),Ж,179об,120735
+RUD-I-0253,1768,D,wieś Borowa,14,Kozaczycha Wdowa,,Kozaczycha,Козачиха,глава (вдова),Ж,179об,120735
+RUD-I-0254,1768,D,wieś Borowa,15,Siemon Szypurka,Siemion,Szypurka,Шипурка(?),глава,М,179об,120735
+RUD-I-0255,1768,D,wieś Borowa,16,Jozef Szypurka,Józef,Szypurka,Шипурка(?),глава,М,179об,120735
+RUD-I-0256,1768,D,wieś Borowa,17,Anton Sawasciuk,Anton,Sawasciuk,Савасюк,глава,М,179об,120735
+RUD-I-0257,1768,D,wieś Borowa,18,Gabrua(?) Hayduk,Gabruś(?),Hayduk,Гайдук,глава,М,179об,120735
+RUD-I-0258,1768,D,wieś Borowa,19,Sawasciukowa Wdowa,,Sawasciukowa,Савасюк,глава (вдова),Ж,179об,120735
+RUD-I-0259,1768,D,wieś Borowa,20,Wasil Juchowicz,Wasil,Juchowicz,Юхович,глава,М,179об,120735
+RUD-I-0260,1768,D,wieś Borowa,21,Chwiedor Puchacewicz,Chwiedor,Puchacewicz,Пугачевич,глава,М,180,120738
+RUD-I-0261,1768,D,wieś Borowa,22,Marcin Misko,Marcin,Misko,Миско(?),глава,М,180,120738
+RUD-I-0262,1768,D,wieś Borowa,23,Maxim Doscinia,Maksym,Doscinia,Досинья (Досин),глава,М,180,120738
+RUD-I-0263,1768,D,wieś Borowa,24,Michałko Doscina,Michałko,Doscina,Досцина(?),глава,М,180,120738
+RUD-I-0264,1768,D,wieś Borowa,24,Michałko Nowik,Michałko,Nowik,Новик,в той же osadzie(?) (отношение не указано),М,180,120738
+RUD-I-0265,1768,D,wieś Borowa,25,Samuś Harmaza(?),Samuś,Harmaza(?),Гармаза(?),глава,М,180,120738
+RUD-I-0266,1768,D,wieś Borowa,26,Wasil Rewiński,Wasil,Rewiński,Ревинский(?),глава,М,180,120738
+RUD-I-0267,1768,D,wieś Borowa,27,Maxiey Juchowicz,Maciej,Juchowicz,Юхович,глава,М,180,120738
+RUD-I-0268,1768,D,wieś Borowa,28,Roman Harkun Kustka(?),Roman,Harkun,Гаркун,глава,М,180,120738
+RUD-I-0269,1768,D,wieś Borowa,29,Filip Szczuplik(?),Filip,Szczuplik,Щуплик,глава,М,180,120738
+RUD-I-0270,1768,D,wieś Borowa,30,Alexiey Jabawczyk(?),Aleksiej,Jabawczyk(?),Ябавчик(?),глава,М,180,120738
+RUD-I-0271,1768,D,wieś Borowa,31,Samuś Szyszkowiec,Samuś,Szyszkowiec,Шишковец,глава,М,180,120738
+RUD-I-0272,1768,D,wieś Borowa,32,Chwiedor Juchowicz Wóyt,Chwiedor,Juchowicz,Юхович,глава; войт,М,180,120738
+RUD-I-0273,1768,D,wieś Borowa,33,Alexiey Doscinia,Aleksiej,Doscinia,Досциня / Досень(?),глава,М,180,120738
+RUD-I-0274,1768,D,wieś Borowa,34,Zukryn(?) Harbacz,Zukryn(?),Harbacz,Горбач,глава,М,180,120738
+RUD-I-0275,1768,D,wieś Borowa,35,Janko Bystramowicz,Janko,Bystramowicz,Бустрымович (Быстрамович),глава,М,180,120738
+RUD-I-0276,1768,D,wieś Borowa,36,Janka Głuchowicz(?),Janka,Głuchowicz,Глухович(?),глава,М,180,120738
+RUD-I-0277,1768,D,wieś Borowa,37,Nikita Szczuplik,Nikita,Szczuplik,Щуплик,глава,М,180,120738
+RUD-I-0278,1768,D,wieś Borowa,38,Astap Szczuplik,Astap,Szczuplik,Щуплик,глава,М,180,120738
+RUD-I-0279,1768,D,wieś Borowa,39,Daniłko Łupko,Daniłko,Łupko,Лупко,глава,М,180,120738
+RUD-I-0280,1768,D,wieś Borowa,40,Siemon Zabko,Siemion,Zabko,Забко(?),глава,М,180,120738
+RUD-I-0281,1768,D,wieś Borowa,41,Jaśko Szczyplik,Jaśko,Szczyplik,Щуплик (Щиплик),глава,М,180об,120758
+RUD-I-0282,1768,D,wieś Borowa,42,Marcin Wondar,Marcin,Wondar,Вондар (Бондар?),глава,М,180об,120758
+RUD-I-0283,1768,D,wieś Borowa,43,Jaśko Czuryłło,Jaśko,Czuryłło,Чурилло (Цурыла),глава,М,180об,120758
+RUD-I-0284,1768,D,wieś Borowa,44,Jozef Umiania(?),Józef,Umiania(?),Умяня(?),глава,М,180об,120758
+RUD-I-0285,1768,D,wieś Borowa,45,Janko Wondar,Janko,Wondar,Вондар (Бондар?),глава,М,180об,120758
+RUD-I-0286,1768,D,wieś Borowa,46,Udas(?) Butrymowicz,Udas(?),Butrymowicz,Бутримович (Бустрымович?),глава,М,180об,120758
+RUD-I-0287,1768,D,wieś Borowa,47,Antoni Sawasciuk,Antoni,Sawasciuk,Савасюк,глава,М,180об,120758
+RUD-I-0288,1768,D,wieś Borowa,48,Kondrat Harasimowicz,Kondrat,Harasimowicz,Гарасимович,глава,М,180об,120758
+RUD-I-0289,1768,D,wieś Łuczyce,1,Chwiedor Jabawczyk(?),Chwiedor,Jabawczyk(?),Ябавчик(?),глава,М,180об,120758
+RUD-I-0290,1768,D,wieś Łuczyce,2,Alexiey Anania,Aleksiej,Anania,Анания,глава,М,180об,120758
+RUD-I-0291,1768,D,wieś Łuczyce,3,Leon Juchowicz,Leon,Juchowicz,Юхович,глава,М,180об,120758
+RUD-I-0292,1768,D,wieś Łuczyce,4,Pauluk Kuśmienica,Pauluk,Kuśmienica,Кусьменица(?),глава,М,180об,120758
+RUD-I-0293,1768,D,wieś Łuczyce,5,Symon(?) Nosko,Szymon(?),Nosko,Носко,глава,М,180об,120758
+RUD-I-0294,1768,D,wieś Łuczyce,6,Marcin Wierbicki,Marcin,Wierbicki,Вербицкий,глава,М,180об,120758
+RUD-I-0295,1768,D,wieś Łuczyce,7,Iwan Mieliszko,Iwan,Mieliszko,Мелишко (Мелешко?),глава; «odumarły z żoną» — умер вместе с женой (?),М,180об,120758
+RUD-I-0296,1768,D,wieś Łuczyce,8,Wasil Anania,Wasil,Anania,Анания,глава,М,180об,120758
+RUD-I-0297,1768,D,wieś Łuczyce,9,Andrey Bundak,Andrzej,Bundak,Бундак (Бондак?),глава,М,180об,120758
+RUD-I-0298,1768,D,wieś Łuczyce,10,Jehmatt(?) Nosko,Jehmat(?),Nosko,Носко,глава,М,180об,120758
+RUD-I-0299,1768,D,wieś Łuczyce,11,Sciepan Nosko,Szczepan,Nosko,Носко,глава,М,180об,120758
+RUD-I-0300,1768,D,wieś Łuczyce,12,Haśko Juchowicz,Haśko,Juchowicz,Юхович,глава,М,180об,120758
+RUD-I-0301,1768,D,wieś Łuczyce,13,Roman Hołub,Roman,Hołub,Голуб,глава,М,180об,120758
+RUD-I-0302,1768,D,wieś Łuczyce,14,Sawasciukowa Wdowa,,Sawasciukowa,Савасюк,глава (вдова),Ж,180об,120758
+RUD-I-0303,1768,D,wieś Łuczyce,15,Michałko Misko,Michałko,Misko,Миско(?),глава,М,180об,120758
+RUD-I-0304,1768,D,wieś Łuczyce,16,Jakim Czauryłło(?),Jakim,Czauryłło(?),Чурилло (Цурыла?),глава,М,181,120802
+RUD-I-0305,1768,D,wieś Łuczyce,17,Sciepan Sawasciuk,Szczepan,Sawasciuk,Савасюк,глава,М,181,120802
+RUD-I-0306,1768,D,wieś Łuczyce,18,Leon Sawasciuk,Leon,Sawasciuk,Савасюк,глава,М,181,120802
+RUD-I-0307,1768,D,wieś Łuczyce,19,Pauluk Jabawczyk(?),Pauluk,Jabawczyk(?),Ябавчик(?),глава,М,181,120802
+RUD-I-0308,1768,D,wieś Łuczyce,20,Hryszko Czuryłło,Hryszko,Czuryłło,Чурилло (Цурыла),глава,М,181,120802
+RUD-I-0309,1768,D,wieś Łuczyce,21,Sciepan Harbac Bojarzyn,Szczepan,Harbac,Горбач(?),глава; боярин,М,181,120802
+RUD-I-0310,1768,D,wieś Liwia,1,Siemon Pozniak,Siemion,Pozniak,Позняк,глава,М,181,120802
+RUD-I-0311,1768,D,zaścianek Kostryczowszczyzna,1,Elias Dziadko,Eliasz,Dziadko,Дядько,глава,М,181,120802
+RUD-I-0312,1768,D,zaścianek Kostryczowszczyzna,1,Michał,Michał,,Дядько(?),прежний держатель («po Michale»),М,181,120802
+RUD-I-0313,1768,D,zaścianek Kostryczowszczyzna,2,Jakub Dziadko,Jakub,Dziadko,Дядько,глава,М,181,120802
+RUD-I-0314,1768,D,zaścianek Kostryczowszczyzna,3,Kazimierz Dziadko,Kazimierz,Dziadko,Дядько,глава,М,181,120802
+RUD-I-0315,1768,D,zaścianek Kostryczowszczyzna,4,Wasil Strycha,Wasil,Strycha,Стрыха(?),глава,М,181,120802
+RUD-I-0316,1768,D,zaścianek Kostryczowszczyzna,5,Samuel Cwirbut,Samuel,Cwirbut,Цвирбут,глава,М,181,120802
+RUD-I-0317,1768,D,zaścianek Kostryczowszczyzna,6,Daniel Cwirbut,Daniel,Cwirbut,Цвирбут,глава,М,181,120802
+RUD-I-0318,1768,D,zaścianek Kostryczowszczyzna,7,Stefan Prokopowicz,Stefan,Prokopowicz,Прокопович,глава,М,181,120802
+RUD-I-0319,1768,D,zaścianek Nowikowszczyzna,1,Symon Borysewicz,Szymon,Borysewicz,Борисевич(?),глава,М,181,120802
+RUD-I-0320,1768,D,zaścianek Nowikowszczyzna,2,Sciepan Dowgiałło,Szczepan,Dowgiałło,Довгялло(?),глава,М,181,120802
+RUD-I-0321,1768,D,zaścianek Nowikowszczyzna,3,Jan Nowicki,Jan,Nowicki,Новицкий,глава,М,181,120802
+RUD-I-0322,1768,D,zaścianek Nowikowszczyzna,4,Zmitr Nowicki,Zmitr,Nowicki,Новицкий,глава; лесничий,М,181,120802
+RUD-I-0323,1768,D,zaścianek Haiewszczyzna,1,Jozef Sobolewski,Józef,Sobolewski,Соболевский,глава,М,181,120802
+RUD-I-0324,1768,D,zaścianek Haiewszczyzna,2,Pauluk Strycha,Pauluk,Strycha,Стрыха(?),глава,М,181,120802
+RUD-I-0325,1768,D,zaścianek Haiewszczyzna,3,Stefan Kalenka,Stefan,Kalenka,Каленка(?),глава,М,181,120802
+RUD-I-0326,1768,D,zaścianek Haiewszczyzna,4,Janko Sołowiey młynarz,Janko,Sołowiey,Соловей,глава; мельник,М,181,120802
+RUD-I-0327,1768,D,zaścianek Dubowszczyzna,1,Łukasz Jaroszek,Łukasz,Jaroszek,Ярошек(?),глава,М,181,120802
+RUD-I-0328,1768,D,zaścianek Dubowszczyzna,2,Adam Świacki,Adam,Świacki,Сьвяцкий(?),глава,М,181,120802
+RUD-I-0329,1768,D,zaścianek Dubowszczyzna,3,Piotr Lizarowicz,Piotr,Lizarowicz,Лизарович(?),глава,М,181об(?),120819
+RUD-I-0330,1768,D,zaścianek Dubowszczyzna,4,Maciey Warada,Maciej,Warada,Варада,глава,М,181об(?),120819
+RUD-I-0331,1768,D,zaścianek Dubowszczyzna,5,Kazimierz Lichaczewski,Kazimierz,Lichaczewski,Лихачевский,глава,М,181об(?),120819
+RUD-I-0332,1768,D,zaścianek Dubowszczyzna,6,Jerez(?)gimeryk(?),Jerzy(?),Gimeryk(?),Гимерик(?),глава,М,181об(?),120819
+RUD-I-0333,1768,D,zaścianek Dubowszczyzna,7,Hrynko(?) Kruchalewicz(?),Hrynko(?),Kruchalewicz(?)/Kuchalewicz(?),Крухалевич(?),глава,М,181об(?),120819
+RUD-I-0334,1768,D,zaścianek Dubowszczyzna,8,Michał Mońkiewicz,Michał,Mońkiewicz,Монькевич,глава,М,181об(?),120819
+RUD-I-0335,1768,D,zaścianek Dubowszczyzna,9,Franciszek Weraxa Lesniczy,Franciszek,Weraxa,Веракса,глава; лесничий,М,181об(?),120819
+RUD-I-0336,1768,D,zaścianek Strzeclany(?),1,Ludwik Birula,Ludwik,Birula,Бируля,глава,М,181об(?),120819
+RUD-I-0337,1768,D,zaścianek Strzeclany(?),2,Fabian Kulikowski,Fabian,Kulikowski,Куликовский,глава,М,181об(?),120819
+RUD-I-0338,1768,D,zaścianek Strzeclany(?),3,Michał Mieresca(?),Michał,Mieresca(?)/Mieczeska(?),Мереско(?),глава,М,181об(?),120819
+RUD-I-0339,1768,D,zaścianek Strzeclany(?),4,Kazimierz Zuiewski,Kazimierz,Zuiewski,Зуевский,глава,М,181об(?),120819
+RUD-I-0340,1768,D,zaścianek Strzeclany(?),5,Franciszek Birula,Franciszek,Birula,Бируля,глава,М,181об(?),120819
+RUD-I-0341,1768,D,zaścianek Strzeclany(?),6,Kazimierzowa Birulina,Kazimierzowa,Birulina,Бируля,глава (вдова?),Ж,181об(?),120819
+RUD-I-0342,1768,D,zaścianek Strzeclany(?),7,Jozef Birula,Józef,Birula,Бируля,глава,М,181об(?),120819
+RUD-I-0343,1768,D,zaścianek Strzeclany(?),8,Jan Birula,Jan,Birula,Бируля,глава,М,181об(?),120819
+RUD-I-0344,1768,D,zaścianek Strzeclany(?),9,Stefan Kołodzinski,Stefan,Kołodzinski,Колодзинский,глава,М,181об(?),120819
+RUD-I-0345,1768,D,zaścianek Strzeclany(?),10,Mikołay Sawasciuk,Mikołaj,Sawasciuk,Савасюк,глава,М,181об(?),120819
+RUD-I-0346,1768,D,zaścianek Strzeclany(?),11,Alexander Kołodzinski,Aleksander,Kołodzinski,Колодзинский,глава,М,181об(?),120819
+RUD-I-0347,1768,D,zaścianek Tomaszewszczyzna,1,Paweł Sołowiey,Paweł,Sołowiey,Соловей(?),глава,М,181об(?),120819
+RUD-I-0348,1768,D,zaścianek Tomaszewszczyzna,2,Stefan Merunki(?),Stefan,Merunki(?)/Meruki(?),Мерунки(?),глава,М,181об(?),120819
+RUD-I-0349,1768,D,zaścianek Tomaszewszczyzna,3,Jozef Andreiewski,Józef,Andreiewski,Андреевский,глава,М,181об(?),120819
+RUD-I-0350,1768,D,zaścianek Tomaszewszczyzna,4,Jerzy Andrzeiewski,Jerzy,Andrzeiewski,Андреевский,глава,М,181об(?),120819
+RUD-I-0351,1768,D,zaścianek Tomaszewszczyzna,5,Kazimierz Andrzeiewski,Kazimierz,Andrzeiewski,Андреевский,глава,М,181об(?),120819
+RUD-I-0352,1768,D,zaścianek Tomaszewszczyzna,6,Stanisław Juchnowicz,Stanisław,Juchnowicz,Юхнович,глава,М,181об(?),120819
+RUD-I-0353,1768,D,zaścianek Tomaszewszczyzna,7,Maciey Andrzejewski,Maciej,Andrzejewski,Андреевский,глава,М,181об(?),120819
+RUD-I-0354,1768,D,zaścianek Szobuniowka,1,Michał Zuiewski,Michał,Zuiewski,Зуевский,глава,М,181об(?),120819
+RUD-I-0355,1768,D,zaścianek Szobuniowka,2,Samuel Hurynowicz,Samuel,Hurynowicz,Гуринович,глава,М,181об(?),120819
+RUD-I-0356,1768,D,zaścianek Szobuniowka,3,Władysław Dotnar,Władysław,Dotnar,Дотнар (Довнар?),глава,М,181об(?),120819
+RUD-I-0357,1768,D,zaścianek Szobuniowka,4,Jan Dotnar,Jan,Dotnar,Дотнар (Довнар?),глава,М,181об(?),120819
+RUD-I-0358,1768,D,zaścianek Szobuniowka,5,Piotr Birula,Piotr,Birula,Бируля,глава,М,181об(?),120819
+RUD-I-0359,1768,D,zaścianek Szobuniowka,6,antoni Juchnowicz,Antoni,Juchnowicz,Юхнович,глава,М,182,120828
+RUD-I-0360,1768,D,zaścianek Szobuniowka,7,Samuel Kołodzinski,Samuel,Kołodzinski,Колодзинский,глава,М,182,120828
+RUD-I-0361,1768,D,zaścianek Kołodzieiowszczyzna,1,Jerzy Werdyha,Jerzy,Werdyha,Вердыга,глава,М,182,120828
+RUD-I-0362,1768,D,zaścianek Kołodzieiowszczyzna,2,Ludwik Werdyha,Ludwik,Werdyha,Вердыга,глава,М,182,120828
+RUD-I-0363,1768,D,zaścianek Kołodzieiowszczyzna,3,Jozef Werdyha,Józef,Werdyha,Вердыга,глава,М,182,120828
+RUD-I-0364,1782,A,,,Krzysztof Lichodziejewski Hor[odniczy] W[ojewódz]twa Min[skiego],Krzysztof,Lichodziejewski,Лиходзеевский,— (упомянут в документе): городничий минский; 18.I.1782 подал все пять актов в книги Главного трибунала ВКЛ,М,,120404
+RUD-I-0365,1768,A,,,Michał Przystanowski Cześ[nik] Chełmski,Michał,Przystanowski,Пшистановский,— (упомянут в документе): чашник хелминский; по декрету Трибунала введён во владение Рудицей в 1768 г.,М,,120404
+RUD-I-0366,1768,D,,,Maxymilian … Korybut Woroniecki,Maksymilian,Woroniecki,Воронецкий,"— (упомянут в документе): князь, подкоморий надворный королевский; владелец ключа Старжинского, ответчик по делу",М,,120610
+RUD-I-0367,1768,D,,,Angela … Korybutowa Woroniecka,Angela,Woroniecka,Воронецкая,"— (упомянут в документе): княгиня, жена Максимилиана; владелица, ответчица по делу",Ж,,120610
+RUD-I-0368,1768,A,,,Franciszek Umiechowski Sędzia Ziem[ski] Min[ski],Franciszek,Umiechowski,Умеховский,"— (упомянут в документе): судья земский минский; составил инвентари актов A и D и подавчий лист (Рудица, 17.X.1768)",М,,120421
+RUD-I-0369,1768,D,,,Andrzey Ginejt(?) Koncewicz Mostowniczy(?) Oszmiański,Andrzej,Gineyt Kuncewicz,Гинейт Кунцевич,— (упомянут в документе): мостовничий ошмянский; посессор фольварка Рудица,М,,120610
+RUD-I-0370,1765,C,,,Dominik Szulc Ekonom Hrabstwa Koydanowskiego,Dominik,Szulc,Шульц,"— (упомянут в документе): эконом графства Койдановского; подписал инвентарь Мошницы (Койданов, 4.V.1765)",М,,120547
+RUD-I-0371,1767,D,,,JPan Downar(?),,Downar(?),Довнар (?),— (упомянут в документе): получил от князей Воронецких залоговое право на фольварк Zubrowicze(?) в 1767 г.,М,,120839
+RUD-I-0372,1775,D,,,Ignacy Piotrowin(?) Janiszewski Podstarości Sądowy Grodzki Województwa Mińskiego,Ignacy,Janiszewski,Янишевский,— (упомянут в документе): подстароста судовый гродский минский; коннотация 5.IX.1775,М,,120842
+RUD-I-0373,1775,D,,,Michał Świętorzecki(?) Sędzia Grodzki y Rotmistrz(?) Województwa Mińskiego,Michał,Świętorzecki(?),Свенторжецкий (?),— (упомянут в документе): судья гродский минский; коннотация 5.IX.1775,М,,120842
+RUD-I-0374,1775,D,,,Antoni Pruszyński(?) Sędzia Grodzki Województwa Mińskiego,Antoni,Pruszyński(?),Прушинский (?),— (упомянут в документе): судья гродский минский; коннотация 5.IX.1775,М,,120842
+RUD-I-0375,1775,D,,,Joachim Chmara Podstoli y Pisarz Grodzki Województwa Mińskiego,Joachim,Chmara,Хмара,— (упомянут в документе): подстолий и писарь гродский минский; коннотация 5.IX.1775,М,,120842
+RUD-I-0376,1782,D,,,Adam X[iążę] Czartoryski,Adam,Czartoryski,Чарторыйский,"— (упомянут в документе): подпись в Главном трибунале ВКЛ, 1782",М,,120854
+RUD-I-0377,1782,D,,,Robert Kazimierz de Racs(?) Sędzia Ziem[ski] Troc[ki](?),Robert Kazimierz,,,"— (упомянут в документе): судья земский трокский (?); подпись в Трибунале, 1782",М,,120854
+RUD-I-0378,1782,D,,,Rymsza Regent Trybun[alski],,Rymsza,Рымша,"— (упомянут в документе): регент Трибунала; «Concordat», 1782",М,,120854
+
+## Sheet name: Дворы
+Год,Акт,Населённый пункт,Двор,Глава (норм.),Запись (дословно),Та же фамилия в инвентаре Койдановского ключа 1796 (глава двора),Лист,Кадр
+1768,A,Zubrewicki zaścianek,1,Jan Wielki,Jan Wielki(?),,108об,120421
+1768,A,Zubrewicki zaścianek,2,Jakub Wielki,Jakub Wielki(?),,108об,120421
+1768,A,Zubrewicki zaścianek,3,Rakoszyck(?),Rakoszyck(?) z karczmą,,108об,120421
+1768,A,Zubrewicki zaścianek,4,Leon Awe…ski(?),Leon Awe…ski(?),,108об,120421
+1768,A,Zubrewicki zaścianek,5,Jerzy Wasilewski,Jerzy Wasilewski,"Konowałowicze (zaścianek), дв. 3 (Kazimierz Wasilewski); Konowałowicze (zaścianek), дв. 4 (Antoni Wasilewski)",108об,120421
+1768,A,Zubrewicki zaścianek,6,Jan Żywien,Jan Żywien(?) / Lywien(?),,108об,120421
+1768,A,Zubrewicki zaścianek,7,Jan Kapparewicz(?),Jan Kappa=|rewicz(?),,108об,120421
+1768,A,Zubrewicki zaścianek,8,Stanisław Jankowski,Stanisław Jankowski,"Makowczyce, дв. 22 (Siemion Jankowski); Makowczyce, дв. 24 (Prokop Jankowski); Makowczyce, дв. 27 (Józef Jankowski); Makowczyce, дв. 28 (Roman Jankowski)",108об,120421
+1768,A,Zubrewicki zaścianek,9,Piotr Lipien,Piotr Lipien,"Pietraszewicze (zaścianek), дв. 6 (Józef Lipień); Ledniki Małe (zaścianek), дв. 2 (Jan Lipień); Dziemidowicze (zaścianek), дв. 7 (Eliasz Lipień); Staski (zaścianek), дв. 2 (Symon Lipień); Staski (zaścianek), дв. 4 (Jan Lipień)",108об,120421
+1768,A,Zubrewicki zaścianek,10,Jan Lipien,Jan Lipien,"Pietraszewicze (zaścianek), дв. 6 (Józef Lipień); Ledniki Małe (zaścianek), дв. 2 (Jan Lipień); Dziemidowicze (zaścianek), дв. 7 (Eliasz Lipień); Staski (zaścianek), дв. 2 (Symon Lipień); Staski (zaścianek), дв. 4 (Jan Lipień)",108об,120421
+1768,A,Zubrewicki zaścianek,11,Jakub Szykier,Jakub Szykier,,108об,120421
+1768,A,Zubrewicki zaścianek,12,Roman Szykier,Roman Szykier,,108об,120421
+1768,A,Zubrewicki zaścianek,13,Jacek Awinkowski(?),Jacek Awinkowski(?),,108об,120421
+1768,A,Zubrewicki zaścianek,14,Józef Kuczysa(?),Jozef Kuczysa(?) / Kurdysa(?),,108об,120421
+1768,A,Zubrewicki zaścianek,15,Chwedor Nasciańkiewicz(?),Chwedor Nasciańkiewicz(?),,108об,120421
+1768,A,Zubrewicki zaścianek,16,Michał Bilina,Michał Bilina,,108об,120421
+1768,A,Zubrewicki zaścianek,17,Piotr Lipien,Piotr Lipien,"Pietraszewicze (zaścianek), дв. 6 (Józef Lipień); Ledniki Małe (zaścianek), дв. 2 (Jan Lipień); Dziemidowicze (zaścianek), дв. 7 (Eliasz Lipień); Staski (zaścianek), дв. 2 (Symon Lipień); Staski (zaścianek), дв. 4 (Jan Lipień)",108об,120421
+1768,A,Zubrewicki zaścianek,18,Woyciech Wertyna,Woyciech Wertyna(?) / Werbyna(?),,108об,120421
+1768,A,Zubrewicki zaścianek,19,Samuel Spilczewski,Samuel Spilczewski(?),"Draninszczyzna (zaścianek), дв. 4 (Jakub Szpilczewski); Januszki (zaścianek kozacki), дв. к2 (Michał Szpilczewski); Januszki (zaścianek kozacki), дв. к6 (Kazimierz Szpilczewski)",108об,120421
+1768,A,Zubrewicki zaścianek,20,Aleksander Matusewicz,Alexander Matusewicz,"Sarnackowszczyzna (zaścianek), дв. 1 (Adam Matusewicz); Sarnackowszczyzna (zaścianek), дв. 3 (Adam Matusewicz); Karczmiszcze (zaścianek), дв. — (Adam Matusewicz); Rudy Łoch (zaścianek), дв. 3 (Michał Matusewicz); Haiszcze (zaścianek), дв. 2 (Symonowa Matusewiczowa); Kowszowo (zaścianek), дв. 5 (Adam Matusewicz) … всего 11",108об,120421
+1768,A,Zubrewicki zaścianek,21,Alexander Żywica,Alexander Żyłka(?),"Zaberezie (zaścianek), дв. 11 (Bartłomiey Żywica); Josenka (zaścianek kozacki), дв. к1 (Stefan Żywica)",108об,120421
+1768,A,Zubrewicki zaścianek,22,Tomasz Hołakiewicz,Tomasz Hołakiewicz(?),"Sakowicze (zaścianek), дв. 1 (Paweł Holakiewicz); Sakowicze (zaścianek), дв. 2 (Józef Holakiewicz); Sakowicze (zaścianek), дв. 3 (Józef Holakiewicz); Sakowicze (zaścianek), дв. — (Felicyan Holakiewicz); Sakowicze (zaścianek), дв. — (Antoni Holakiewicz); Sakowicze (zaścianek), дв. — (Michał Holakiewicz) … всего 9",108об,120421
+1768,A,Zubrewicki zaścianek,23,Jan Adamowicz,Jan Adamowicz,"Koydanów, Kwatera Druga Rynku, дв. 1 (Antoni Adamowicz); Koydanów, Ulica Mińska, дв. 46 (Andrzey Adamowicz); Koydanów, Ulica Mińska, дв. 47 (Leon Adamowicz); Modelanowo (zaścianek), дв. 7 (Michał Adamowicz); Nowosiołki (zaścianek), дв. 7 (Kazimierz Adamowicz); Mosznica (zaścianek), дв. 4 (Felicyan Adamowicz) … всего 9",108об,120421
+1768,A,Zubrewicki zaścianek,24,Jan Subienka,Jan Subienka(?),,108об,120421
+1768,A,Zubrewicki zaścianek,25,Jerzy Kawiński(?),Jerzy Kawiński(?) / Karwiński(?),,108об,120421
+1768,A,Zubrewicki zaścianek,26,Jan Okutowicz,Jan Okutowicz,,108об,120421
+1768,A,Zubrewicki zaścianek,27,Krzysztof Daszkiewicz,Krzysztow Daszkiewicz,"Pieniaka Mniejsza (zaścianek), дв. 8 (Teofil Daszkiewicz)",108об,120421
+1768,A,Zubrewicki zaścianek,28,Teodor Zdanowicz,Theodor Zdanowicz,"Koydanów, Ulica Stankowska, дв. 111 (Teodor Żdanowicz); Sakowicze (zaścianek), дв. — (Stefan Zdanowicz); Nowosiołki (zaścianek), дв. 9 (Tomasz Zdanowicz); Butyrowszczyzna (zaścianek), дв. 2 (Franciszek Zdanowicz); Butyrowszczyzna (zaścianek), дв. 8 (Wincenty Zdanowicz); Butyrowszczyzna (zaścianek), дв. 9 (Jakub Zdanowicz)",108об,120421
+1768,A,Zubrewicki zaścianek,29,Jakub Matusewicz,Jakub Matusewicz,"Sarnackowszczyzna (zaścianek), дв. 1 (Adam Matusewicz); Sarnackowszczyzna (zaścianek), дв. 3 (Adam Matusewicz); Karczmiszcze (zaścianek), дв. — (Adam Matusewicz); Rudy Łoch (zaścianek), дв. 3 (Michał Matusewicz); Haiszcze (zaścianek), дв. 2 (Symonowa Matusewiczowa); Kowszowo (zaścianek), дв. 5 (Adam Matusewicz) … всего 11",108об,120421
+1768,A,Zubrewicki zaścianek,30,Jan Dubrowski,Jan Dubrowski,"Koydanów, Ulica Wileńska, дв. 8 (Leon Dubrowski); Koydanów, Ulica Wileńska, дв. 13 (Jakub Dubrowski)",108об,120421
+1768,A,Zubrewicki zaścianek,31,Jan Dubrowski,Jan Dubrowski,"Koydanów, Ulica Wileńska, дв. 8 (Leon Dubrowski); Koydanów, Ulica Wileńska, дв. 13 (Jakub Dubrowski)",108об,120421
+1768,A,Zubrewicki zaścianek,32,Stanisław Josman(?),Stanisław Josman(?),,108об,120421
+1768,A,Zubrewicki zaścianek,33,Jan Buklarewicz,Jan Buklarewicz(?),,108об,120421
+1768,A,Zubrewicki zaścianek,34,Bartłomiej Matusewicz,Bartłomiey Matusewicz,"Sarnackowszczyzna (zaścianek), дв. 1 (Adam Matusewicz); Sarnackowszczyzna (zaścianek), дв. 3 (Adam Matusewicz); Karczmiszcze (zaścianek), дв. — (Adam Matusewicz); Rudy Łoch (zaścianek), дв. 3 (Michał Matusewicz); Haiszcze (zaścianek), дв. 2 (Symonowa Matusewiczowa); Kowszowo (zaścianek), дв. 5 (Adam Matusewicz) … всего 11",108об,120421
+1768,A,Zubrewicki zaścianek,35,Theodor Zankiewicz,Theodor Zankiewicz(?) / Łankiewicz(?),,108об,120421
+1768,A,Zubrewicki zaścianek,36,Kazimierz Lipian,Kazimierz Lipian,,108об,120421
+1768,A,Zubrewicki zaścianek,37,Michał Hołakiewicz,Michał Hołakiewicz(?),"Sakowicze (zaścianek), дв. 1 (Paweł Holakiewicz); Sakowicze (zaścianek), дв. 2 (Józef Holakiewicz); Sakowicze (zaścianek), дв. 3 (Józef Holakiewicz); Sakowicze (zaścianek), дв. — (Felicyan Holakiewicz); Sakowicze (zaścianek), дв. — (Antoni Holakiewicz); Sakowicze (zaścianek), дв. — (Michał Holakiewicz) … всего 9",108об,120421
+1768,A,Zubrewicki zaścianek,38,Jan Hołakiewicz,Jan Hołakiewicz(?),"Sakowicze (zaścianek), дв. 1 (Paweł Holakiewicz); Sakowicze (zaścianek), дв. 2 (Józef Holakiewicz); Sakowicze (zaścianek), дв. 3 (Józef Holakiewicz); Sakowicze (zaścianek), дв. — (Felicyan Holakiewicz); Sakowicze (zaścianek), дв. — (Antoni Holakiewicz); Sakowicze (zaścianek), дв. — (Michał Holakiewicz) … всего 9",108об,120421
+1768,A,Zubrewicki zaścianek,39,Stanisław Zmaczyński,Stanisław Zmaczyński(?),"Zahayna (zaścianek), дв. 3 (Józef Zmaczyński); Mosznica (zaścianek), дв. 9 (Jakub Zmaczyński); Waraxy (zaścianek kozacki), дв. к1 (Piotr Zmaczyński)",108об,120421
+1768,A,Zubrewicki zaścianek,40,Szymon Zmaczyński,Szymon Zmaczyński(?),"Zahayna (zaścianek), дв. 3 (Józef Zmaczyński); Mosznica (zaścianek), дв. 9 (Jakub Zmaczyński); Waraxy (zaścianek kozacki), дв. к1 (Piotr Zmaczyński)",108об,120421
+1768,A,Zubrewicki zaścianek,41,Jozef Zankiewicz,Jozef Zankiewicz(?),,108об,120421
+1768,A,Zubrewicki zaścianek,42,Piotr Zankiewicz,Piotr Zankiewicz(?),,108об,120421
+1768,A,Zubrewicki zaścianek,43,Kazimierz Jeszkiewicz,Kazimierz Jeszkiewicz,,108об,120421
+1768,A,Zubrewicki zaścianek,44,Szymon Brylewski,Szymon Brylewski,,108об,120421
+1768,A,Zubrewicki zaścianek,45,Franciszek Hołakiewicz,Franciszek Hołakiewicz(?),"Sakowicze (zaścianek), дв. 1 (Paweł Holakiewicz); Sakowicze (zaścianek), дв. 2 (Józef Holakiewicz); Sakowicze (zaścianek), дв. 3 (Józef Holakiewicz); Sakowicze (zaścianek), дв. — (Felicyan Holakiewicz); Sakowicze (zaścianek), дв. — (Antoni Holakiewicz); Sakowicze (zaścianek), дв. — (Michał Holakiewicz) … всего 9",108об,120421
+1768,A,Zubrewicki zaścianek,46,Dominik Prokopowicz,Dominik Prokopowicz,"Koydanów, Ulica Wileńska, дв. 15 (Bazyli Prokopowicz)",108об,120421
+1768,A,Zubrewicki zaścianek,47,Michałowa Borowikowa,Michałowa Borowikowa wdowa,,108об,120421
+1768,A,Zubrewicki zaścianek,48,Jan Dawidowski,Jan Dawidowski,,108об,120421
+1768,A,Zubrewicki zaścianek,49,Jan Balinka,Jan Balinka,,108об,120421
+1768,A,Zubrewicki zaścianek,50,Hryhory Balinka,Hryhory Balinka,,108об,120421
+1768,A,zaścianek Borowies(?),1,Andrzej Szykier,Andrzey Szykier,,108об,120421
+1768,A,zaścianek Borowies(?),2,Samuel Niekras,Samuel Niekras,"Sakowicze (zaścianek), дв. — (Ignacy Niekrasz); Miecieże (zaścianek), дв. 4 (Ignacy Niekrasz)",108об,120421
+1768,A,Hudanowszczyzna Mała,1,Ignacy(?) Lichodziejewski,Ja[…]ey(?) Lichodziejewski,,109,120429
+1768,A,Hudanowszczyzna Mała,2,Stepan Żylanowicz(?),Stepan Żylanowicz(?),,109,120429
+1768,A,Hudanowszczyzna Mała,3,…czyński(?),Ja[…]=|[…]inski(?),,109,120429
+1768,A,Hudanowszczyzna Wielka,1,J[…] Bilina,J[…](?) Bilina,,109,120429
+1768,A,Hudanowszczyzna Wielka,2,Samuel Daszkiewicz,Samuel Daszkiewicz,"Pieniaka Mniejsza (zaścianek), дв. 8 (Teofil Daszkiewicz)",109,120429
+1768,A,Hudanowszczyzna Wielka,3,Tomasz Daszkiewicz,Tomasz Daszkiewicz,"Pieniaka Mniejsza (zaścianek), дв. 8 (Teofil Daszkiewicz)",109,120429
+1768,A,Hudanowszczyzna Wielka,4,Kazimierz Daszkiewicz,Kazimierz Daszkiewicz,"Pieniaka Mniejsza (zaścianek), дв. 8 (Teofil Daszkiewicz)",109,120429
+1768,A,Hudanowszczyzna Wielka,5,Antoni Daszkiewicz,Antoni Daszkiewicz,"Pieniaka Mniejsza (zaścianek), дв. 8 (Teofil Daszkiewicz)",109,120429
+1768,A,Hudanowszczyzna Wielka,6,Szymon Daszkiewicz,Szymon Daszkiewicz,"Pieniaka Mniejsza (zaścianek), дв. 8 (Teofil Daszkiewicz)",109,120429
+1768,A,Hudanowszczyzna Wielka,7,Michał Daszkiewicz,Michał Daszkiewicz,"Pieniaka Mniejsza (zaścianek), дв. 8 (Teofil Daszkiewicz)",109,120429
+1768,A,Hudanowszczyzna Wielka,8,Jozef Rymaszewski,Jozef Szymaszewski(?),"Mirony (zaścianek), дв. 3 (Paweł Rymaszewski); Zaberezie (zaścianek), дв. 10 (Heronim Rymaszewski)",109,120429
+1768,A,Hudanowszczyzna Wielka,9,Adam Daszkiewicz,Adam Daszkiewicz,"Pieniaka Mniejsza (zaścianek), дв. 8 (Teofil Daszkiewicz)",109,120429
+1768,A,Hudanowszczyzna Wielka,10,Samuelowa Brylewska(?),Samuelowa Brylewska(?),,109,120429
+1768,A,Buchowszczyzna,1,Jan Łukaszewicz,Jan Łukaszewicz,"Koydanów, Ulica Mińska, дв. 51 (Piotr Łukaszewicz); Zahorodzie, дв. — (Łukaszewicz); Myszakowo (zaścianek), дв. 2 (Symon Łukaszewicz)",109,120429
+1768,A,Buchowszczyzna,2,Marcin Downar,Marcin Downar,"Skrypkowszczyzna (zaścianek), дв. 1 (Jakub Downar); Siwczyn (zaścianek), дв. 1 (Wincenty Downar); Sakowicze (zaścianek), дв. — (Jakub Downar); Nowosiołki (zaścianek), дв. — (Jakub Downar); Dziemidowicze (zaścianek), дв. 27 (Franciszek Downar); Woyciechowicze (zaścianek kozacki), дв. к1 (Andrzey Downar) … всего 12",109,120429
+1768,A,Buchowszczyzna,3,Dominik Bilina,Dominik Bilina,,109,120429
+1768,A,Buchowszczyzna,4,Piotr Bilina,Piotr Bilina,,109,120429
+1768,A,Buchowszczyzna,5,Maciej Bilina,Maciey Bilina,,109,120429
+1768,A,Buchowszczyzna,6,Jan Druszewicz,Jan Druszewicz(?),,109,120429
+1768,A,Buchowszczyzna,7,Tomasz Brzyłuski,Tomasz Brzyski(?) / Brzytuski(?),,109,120429
+1768,A,Buchowszczyzna,8,Jan Niedźwiedzki(?),Jan Niedzwiedzki(?),,109,120429
+1768,A,Buchowszczyzna,9,Ludwik Niedźwiecki(?),Ludwik [Nie]dzwiecki(?),"Zuie (zaścianek), дв. 8 (Andrzey Niedźwiecki); Zaberezie (zaścianek), дв. 3 (Jan Niedźwiecki)",109,120429
+1768,A,Buchowszczyzna,10,Franciszek Adamowicz,Franciszek Adamowicz,"Koydanów, Kwatera Druga Rynku, дв. 1 (Antoni Adamowicz); Koydanów, Ulica Mińska, дв. 46 (Andrzey Adamowicz); Koydanów, Ulica Mińska, дв. 47 (Leon Adamowicz); Modelanowo (zaścianek), дв. 7 (Michał Adamowicz); Nowosiołki (zaścianek), дв. 7 (Kazimierz Adamowicz); Mosznica (zaścianek), дв. 4 (Felicyan Adamowicz) … всего 9",109,120429
+1768,A,Buchowszczyzna,11,Jerzy Bilina,Jerzy Bilina,,109,120429
+1768,A,Buchowszczyzna,12,Piotr Brzy[…]ski,Piotr Brzyski(?),,109,120429
+1768,A,Buchowszczyzna,13,Dominik Piotrowicz,Dominik Piotrowicz,"Koydanów, Ulica Mińska, Druga Strona, дв. 74 (Franciszek Piotrowicz); Koydanów, Pokontnicy Grunta Mieyskie Używaiący, дв. — (Ignacy Piotrowicz); Konowałowicze (zaścianek), дв. 6 (Paweł Piotrowicz); Matusewicze (zaścianek), дв. 3 (Alexander Piotrowicz)",109,120429
+1768,A,Buchowszczyzna,14,Tomasz Piotrowicz,Tomasz Piotrowicz,"Koydanów, Ulica Mińska, Druga Strona, дв. 74 (Franciszek Piotrowicz); Koydanów, Pokontnicy Grunta Mieyskie Używaiący, дв. — (Ignacy Piotrowicz); Konowałowicze (zaścianek), дв. 6 (Paweł Piotrowicz); Matusewicze (zaścianek), дв. 3 (Alexander Piotrowicz)",109,120429
+1768,A,Mieżanowka,1,Jan Świdowski(?),Jan Świdowski(?) / Kwiatkowski(?),,109,120429
+1768,A,Mieżanowka,2,Kazimierzowa(?) Zacywiczowa(?),Kazimierzowa(?) Zacywiczowa(?) wdowa,,109,120429
+1768,A,Mieżanowka,3,Jan Szykier,Jan Szykier(?),,109,120429
+1768,A,Mieżanowka,4,Piotr Wasilewski,Piotr Wasilewski,"Konowałowicze (zaścianek), дв. 3 (Kazimierz Wasilewski); Konowałowicze (zaścianek), дв. 4 (Antoni Wasilewski)",109,120429
+1768,A,Mieżanowka,5,Samuel Wasilewski,Samuel Wasilewski,"Konowałowicze (zaścianek), дв. 3 (Kazimierz Wasilewski); Konowałowicze (zaścianek), дв. 4 (Antoni Wasilewski)",109,120429
+1768,A,Mieżanowka,6,Jan Biwitka,Jan Biwitka(?),,109,120429
+1768,A,Ostrow,1,Michał Kisiel,Michał Kisiel,,109,120429
+1768,A,Ostrow,2,Piotr Mierecki,Piotr Mierecki,,109,120429
+1768,A,Ostrow,3,Bartłomiej Mierecki,Bartłomiey Mierecki,,109,120429
+1768,A,Ostrow,4,Ste|fan Mierecki,Ste|fan(?) Mierecki,,109,120429
+1768,A,Mosciszcze,1,Kazimierz Kołodziński,Kazimierz Kołodzinski,"Zuie (zaścianek), дв. 2 (Symon Kołodziński)",109,120429
+1768,A,Mosciszcze,2,Krzysztof Szwatkiewicz(?),Krzysztow Szwatkiewicz(?),,109,120429
+1768,A,Mosciszcze,3,Hryhory Basarewski,Hryhory Basarewski(?),"Nasledniki (zaścianek), дв. 5 (Józef Basarewski); Nasledniki (zaścianek), дв. 6 (Marcin Basarewski); Sakowicze (zaścianek), дв. 30 (Jan Basarewski); Sakowicze (zaścianek), дв. 31 (Stefan Basarewski); Sakowicze (zaścianek), дв. 32 (Michał Basarewski); Sakowicze (zaścianek), дв. 35 (Ignacy Basarewski) … всего 9",109,120429
+1768,A,Mosciszcze,4,Stanisław Basarewski,Stanisław Basarewski(?),"Nasledniki (zaścianek), дв. 5 (Józef Basarewski); Nasledniki (zaścianek), дв. 6 (Marcin Basarewski); Sakowicze (zaścianek), дв. 30 (Jan Basarewski); Sakowicze (zaścianek), дв. 31 (Stefan Basarewski); Sakowicze (zaścianek), дв. 32 (Michał Basarewski); Sakowicze (zaścianek), дв. 35 (Ignacy Basarewski) … всего 9",109,120429
+1768,A,Mosciszcze,5,Kondrat Dziatko,Kondrat Dziatko,,109,120429
+1768,A,Mosciszcze,6,Kazimierz Szczebłowski,Kazimierz Szczebłowski(?),,109,120429
+1768,A,Mosciszcze,7,An|toni Wasilewski,An|toni(?) Wasilewski,"Konowałowicze (zaścianek), дв. 3 (Kazimierz Wasilewski); Konowałowicze (zaścianek), дв. 4 (Antoni Wasilewski)",109,120429
+1768,A,Mosciszcze,8,Andrzey Szczebłowski,Andrzey Szczebłowski(?),,109,120429
+1768,A,Mosciszcze,9,Józef …zuk(?),Jozef […]zuk(?),"Koydanów, Ulica Mińska, Druga Strona, дв. 68 (Józef Żuk)",109,120429
+1768,A,Mosciszcze,10,Dominik Obatkowski,Dominik Obatkowski(?),,109,120429
+1768,A,Komarowszczyzna,1,Krzysztow Demski,Krzysztow Demski(?),"Nowosiołki (zaścianek), дв. 5 (Jan Demski)",109,120429
+1768,A,Komarowszczyzna,2,Jan Sudnik,Jan Sudnik,,109,120429
+1768,A,Komarowszczyzna,3,Maciey Kloczko,Maciey Kloczko(?),,109,120429
+1768,A,Komarowszczyzna,4,Jan Downar,Jan Downar,"Skrypkowszczyzna (zaścianek), дв. 1 (Jakub Downar); Siwczyn (zaścianek), дв. 1 (Wincenty Downar); Sakowicze (zaścianek), дв. — (Jakub Downar); Nowosiołki (zaścianek), дв. — (Jakub Downar); Dziemidowicze (zaścianek), дв. 27 (Franciszek Downar); Woyciechowicze (zaścianek kozacki), дв. к1 (Andrzey Downar) … всего 12",109,120429
+1768,A,Komarowszczyzna,5,Jan Struzen,Jan Struzen(?),,109,120429
+1768,A,Komarowszczyzna,6,Jan Chołiwaniec(?),Jan Pawluk(?) Chołiwaniec(?),,109,120429
+1768,A,Komarowszczyzna,7,Theodor Czu=|cew[ski],Theodor Czu[…]ew(?),,109,120429
+1768,A,Komarowszczyzna,8,Teodor Napałkiewicz(?),Theodor Napałkiewicz(?),,109,120429
+1768,A,Komarowszczyzna,9,Adam Szu=|[l/k]ewski,Adam Szu[…]owski(?),,109,120429
+1768,A,Komarowszczyzna,10,Kazimierz Buraczewski,Kazimierz Buraczewski(?),,109,120429
+1768,A,Komarowszczyzna,11,Szymon Hryniewicz,Szymon Hrymiewicz(?),"Bielakowo Większe (zaścianek), дв. 12 (Mateusz Hryniewicz)",109,120429
+1768,A,Komarowszczyzna,12,Antoni Chmielewski,Antoni Chmielewski,"Koydanów, Ulica Stankowska, дв. 109 (Mikita Chmielewski)",109,120429
+1768,A,Komarowszczyzna,13,Bazyli Buraczewski,Bazyli Buraczewski(?),,109,120429
+1768,A,Komarowszczyzna,14,Jan Buraczewski,Jan Buraczewski(?),,109,120429
+1768,A,Komarowszczyzna,15,Jan Ciszko,Jan Ciszko(?),,109,120429
+1768,A,[K]siuchol(?),1,Ignacy Raczkowski,Ignacy Raczkowski(?),,109,120429
+1768,A,[K]siuchol(?),2,Jan Kali=|czyc,Jan Kali=|czyc(?),,109,120429
+1768,A,[K]siuchol(?),3,Stefan Wasilewski,Stefan Wasilewski,"Konowałowicze (zaścianek), дв. 3 (Kazimierz Wasilewski); Konowałowicze (zaścianek), дв. 4 (Antoni Wasilewski)",109,120429
+1768,A,[K]siuchol(?),4,Dawid Downar,Dawid Downar,"Skrypkowszczyzna (zaścianek), дв. 1 (Jakub Downar); Siwczyn (zaścianek), дв. 1 (Wincenty Downar); Sakowicze (zaścianek), дв. — (Jakub Downar); Nowosiołki (zaścianek), дв. — (Jakub Downar); Dziemidowicze (zaścianek), дв. 27 (Franciszek Downar); Woyciechowicze (zaścianek kozacki), дв. к1 (Andrzey Downar) … всего 12",109,120429
+1768,A,[K]siuchol(?),5,Marcin Dziowga,Marcin(?) Dziowga(?),,109,120429
+1768,A,Krypowszczyzna,1,Kazimierz Warada,Kazimierz Wawała(?),,109,120429
+1768,A,Krypowszczyzna,2,Michał Klimowicz,Michał Klimowicz,"Koydanów, Ulica Wileńska, дв. 22 (Marko Klimowicz)",109,120429
+1768,A,Krypowszczyzna,3,Kazimierz Klimowicz,Kazimierz Klimowicz,"Koydanów, Ulica Wileńska, дв. 22 (Marko Klimowicz)",109,120429
+1768,A,Krypowszczyzna,4,Ludwik Wereteński,Ludwik Wereński(?),,109,120429
+1768,A,Krypowszczyzna,5,Stanisław Rabinowski,Stanisław Rabinowski(?),"Pietraszewicze (zaścianek), дв. 12 (Kazimierz Rabinowski[?])",109,120429
+1768,A,Krypowszczyzna,6,Jan Szczodrowski,Jan Szczodrowski(?),,109,120429
+1768,A,Krypowszczyzna,7,Gabryel Rabinowski,Gabryel Rabinowski(?),"Pietraszewicze (zaścianek), дв. 12 (Kazimierz Rabinowski[?])",109,120429
+1768,A,Krypowszczyzna,8,Bonifacy Piotrkowski(?),Bonifacy Piotrkowski(?),,109об,120450
+1768,A,Krypowszczyzna,9,Józefowa(?) Mońkowa(?),Jozefowa(?) Mońkowa(?),,109об,120450
+1768,A,Połoniewicze,1,Stanisław Czarnowski,Stanisław Czarnowski(?),,109об,120450
+1768,A,Połoniewicze,2,Jan Downar,Jan Downar,"Skrypkowszczyzna (zaścianek), дв. 1 (Jakub Downar); Siwczyn (zaścianek), дв. 1 (Wincenty Downar); Sakowicze (zaścianek), дв. — (Jakub Downar); Nowosiołki (zaścianek), дв. — (Jakub Downar); Dziemidowicze (zaścianek), дв. 27 (Franciszek Downar); Woyciechowicze (zaścianek kozacki), дв. к1 (Andrzey Downar) … всего 12",109об,120450
+1768,A,Połoniewicze,3,Ludwik Downar,Ludwik Downar,"Skrypkowszczyzna (zaścianek), дв. 1 (Jakub Downar); Siwczyn (zaścianek), дв. 1 (Wincenty Downar); Sakowicze (zaścianek), дв. — (Jakub Downar); Nowosiołki (zaścianek), дв. — (Jakub Downar); Dziemidowicze (zaścianek), дв. 27 (Franciszek Downar); Woyciechowicze (zaścianek kozacki), дв. к1 (Andrzey Downar) … всего 12",109об,120450
+1768,A,Połoniewicze,4,Ludwik Szabania,Ludwik Szabanica(?),,109об,120450
+1768,A,Połoniewicze,5,Mikołaj Szabanica(?),Mikołay Szabanica(?),,109об,120450
+1768,A,Połoniewicze,6,Szymon Wertyka,Szymon Wertyna(?),,109об,120450
+1768,A,Połoniewicze,7,Kazimierz Downar,Kazimierz Downar,"Skrypkowszczyzna (zaścianek), дв. 1 (Jakub Downar); Siwczyn (zaścianek), дв. 1 (Wincenty Downar); Sakowicze (zaścianek), дв. — (Jakub Downar); Nowosiołki (zaścianek), дв. — (Jakub Downar); Dziemidowicze (zaścianek), дв. 27 (Franciszek Downar); Woyciechowicze (zaścianek kozacki), дв. к1 (Andrzey Downar) … всего 12",109об,120450
+1768,A,Połoniewicze,8,Franciszek Downar,Franciszek Downar,"Skrypkowszczyzna (zaścianek), дв. 1 (Jakub Downar); Siwczyn (zaścianek), дв. 1 (Wincenty Downar); Sakowicze (zaścianek), дв. — (Jakub Downar); Nowosiołki (zaścianek), дв. — (Jakub Downar); Dziemidowicze (zaścianek), дв. 27 (Franciszek Downar); Woyciechowicze (zaścianek kozacki), дв. к1 (Andrzey Downar) … всего 12",109об,120450
+1768,A,Połoniewicze,9,Marcin Romaszyński(?),Marcin Romaszyński(?),,109об,120450
+1768,A,Połoniewicze,10,Michał Birula,Michał Biwila(?),"Pieniaka Mniejsza (zaścianek), дв. 1 (Jan Biruła); Pieniaka Mniejsza (zaścianek), дв. 2 (Maciey Biruła); Pietraszewicze (zaścianek), дв. 7 (Felicyan Biruła); Pietraszewicze (zaścianek), дв. 26 (Karol Biruła)",109об,120450
+1768,A,Połoniewicze,11,Mikołaj Juchnowicz,Mikołay Juchnowicz,"Zaberezie (zaścianek), дв. 7 (Jerzy Juchnowicz); Zaberezie (zaścianek), дв. 12 (Zacharyasz Juchnowicz)",109об,120450
+1768,A,Połoniewicze,12,Antoni Kołodziński,Antoni Kołodzinski,"Zuie (zaścianek), дв. 2 (Symon Kołodziński)",109об,120450
+1768,A,Połoniewicze,13,Piotr Przyszewicz(?),Piotr Przyszewicz(?),,109об,120450
+1768,A,Połoniewicze,14,Szymon Oszukiewicz(?),Szymon Oszukiewicz(?),,109об,120450
+1768,A,Połoniewicze,15,Bazyli Birula,Bazyli Biwila(?),"Pieniaka Mniejsza (zaścianek), дв. 1 (Jan Biruła); Pieniaka Mniejsza (zaścianek), дв. 2 (Maciey Biruła); Pietraszewicze (zaścianek), дв. 7 (Felicyan Biruła); Pietraszewicze (zaścianek), дв. 26 (Karol Biruła)",109об,120450
+1768,A,Połoniewicze,16,Hieronim Powstowski(?),Hieronim Powstowski(?),,109об,120450
+1768,A,Połoniewicze,17,Dominik Dutkowski,Dominik Dutkowski(?),"Smitkowszczyzna (zaścianek), дв. 3 (Bazyl Dutkowski); Skrobowo (zaścianek), дв. 1 (Andrzey Dutkowski); Skrobowo (zaścianek), дв. 2 (Adam Dutkowski); Skrobowo (zaścianek), дв. 4 (Michał Dutkowski); Skrobowo (zaścianek), дв. 5 (Gabryel Dutkowski); Skrobowo (zaścianek), дв. 6 (Jan Dutkowski) … всего 7",109об,120450
+1768,A,Połoniewicze,18,Maciej Downar,Maciey Downar,"Skrypkowszczyzna (zaścianek), дв. 1 (Jakub Downar); Siwczyn (zaścianek), дв. 1 (Wincenty Downar); Sakowicze (zaścianek), дв. — (Jakub Downar); Nowosiołki (zaścianek), дв. — (Jakub Downar); Dziemidowicze (zaścianek), дв. 27 (Franciszek Downar); Woyciechowicze (zaścianek kozacki), дв. к1 (Andrzey Downar) … всего 12",109об,120450
+1768,A,Połoniewicze,19,Kazimierzowa Kisiewska(?),Kazimierzowa Kisiewska(?),,109об,120450
+1768,A,Połoniewicze,20,Tomasz Kulikowski,Tomasz Kulikowski,,109об,120450
+1768,A,Połoniewicze,21,Jerzy Birula,Jerzy Biwila(?),"Pieniaka Mniejsza (zaścianek), дв. 1 (Jan Biruła); Pieniaka Mniejsza (zaścianek), дв. 2 (Maciey Biruła); Pietraszewicze (zaścianek), дв. 7 (Felicyan Biruła); Pietraszewicze (zaścianek), дв. 26 (Karol Biruła)",109об,120450
+1768,A,Połoniewicze,22,Marcin Matowski(?),Marcin Matowski(?),,109об,120450
+1768,A,Połoniewicze,23,Michał Jakowicz,Michał Jakowicz(?),,109об,120450
+1768,A,Połoniewicze,24,Dawid Kalkiewicz(?),Dawid Kalkiewicz(?),,109об,120450
+1768,A,Połoniewicze,25,Kondrat Poźniak,Kondrat Poźniak(?),"Makowczyce, дв. 10 (Bazyl Pozniak)",109об,120450
+1768,A,Połoniewicze,26,Józef Kulikowski,Jozef Kulikowski,,109об,120450
+1768,A,Połoniewicze,27,Michał Struniewski,Michał Hruniewski(?),,109об,120450
+1768,A,Połoniewicze,28,Jan Bazanowski(?),Jan Bazanowski(?),,109об,120450
+1768,A,Połoniewicze,29,Jan Downar,Jan Downar,"Skrypkowszczyzna (zaścianek), дв. 1 (Jakub Downar); Siwczyn (zaścianek), дв. 1 (Wincenty Downar); Sakowicze (zaścianek), дв. — (Jakub Downar); Nowosiołki (zaścianek), дв. — (Jakub Downar); Dziemidowicze (zaścianek), дв. 27 (Franciszek Downar); Woyciechowicze (zaścianek kozacki), дв. к1 (Andrzey Downar) … всего 12",109об,120450
+1768,A,Wonidowszczyzna,1,Jakub Juchnowicz,Jakub Juchnowicz,"Zaberezie (zaścianek), дв. 7 (Jerzy Juchnowicz); Zaberezie (zaścianek), дв. 12 (Zacharyasz Juchnowicz)",109об,120450
+1768,A,Wonidowszczyzna,2,Jan Tatarzycki,Jan Tatarzycki(?),"Pietraszewicze (zaścianek), дв. 15 (Kazimierz Tatarzycki); Pietraszewicze (zaścianek), дв. 16 (Jerzy Tatarzycki); Syrwatki (zaścianek kozacki), дв. к1 (Michał Tatarzycki); Januszki (zaścianek kozacki), дв. к1 (Heronim Tatarzycki); Januszki (zaścianek kozacki), дв. к4 (Symon Tatarzycki)",109об,120450
+1768,A,Wonidowszczyzna,3,Jan Dziadko,Jan Dziadko(?),"Borowiki (zaścianek kozacki), дв. к1 (Maciey Dzia[…]dko[?])",109об,120450
+1768,A,Wonidowszczyzna,4,Franciszek Dziadko,Franciszek Dziadko(?),"Borowiki (zaścianek kozacki), дв. к1 (Maciey Dzia[…]dko[?])",109об,120450
+1768,A,Wonidowszczyzna,5,Jan Dziatko,Jan Dziatko,,109об,120450
+1768,A,Wonidowszczyzna,6,Roman Dziadko,Roman Dziadko(?),"Borowiki (zaścianek kozacki), дв. к1 (Maciey Dzia[…]dko[?])",109об,120450
+1768,A,wieś Rudzice,1,Andrzej Hwozd,Andrzey Hwozd,,109об,120450
+1768,A,wieś Rudzice,2,Jasko(?) Haydnik(?),Jasko(?) Haydnik(?) woyt,,109об,120450
+1768,A,wieś Rudzice,3,Hryszko Buchowicz(?),Hryszko Buchowicz(?),,109об,120450
+1768,A,wieś Rudzice,4,Józef Kawol(?),Jozef Kawol(?),,109об,120450
+1768,A,wieś Rudzice,5,Roman Wałachanowicz,Roman Wałachanowicz,,109об,120450
+1768,A,wieś Rudzice,6,Danilo Bondar,Danilo Bondar(?),"Dziahilna, дв. 12 (Jakub Bondar)",109об,120450
+1768,A,wieś Rudzice,7,Hryszko Wałachan[owicz],Hryszko Wałachan[owicz](?),,109об,120450
+1768,A,wieś Rudzice,8,Jesko Dosienia,Jesko Dosienia,,109об,120450
+1768,A,wieś Rudzice,9,Utas(?) Bubicha,Utas(?) Bubicha,,109об,120450
+1768,A,wieś Rudzice,10,Jesko Woyciech,Jesko Woyciech(?),,109об,120450
+1768,A,wieś Rudzice,11,Jesko Korsan,Jesko Korsan(?),,109об,120450
+1768,A,wieś Rudzice,12,Wasil Wałachanowicz,Wasil Wałachanowicz,,109об,120450
+1768,A,wieś Rudzice,13,Jewoś Sobol,Jewoś(?) Sobol(?),"Kościewicze, дв. 4 (Jaśko Soboł)",109об,120450
+1768,A,wieś Rudzice,14,Siemion Rybak,Siemion Rybak(?),"Makowczyce, дв. 44 (Sauka Rybak)",109об,120450
+1768,A,wieś Rudzice,15,Szczepan Łowkiet,Szczepan Łowkiet,,109об,120450
+1768,A,wieś Rudzice,16,Chwedor Wałachanowicz,Chwedor Wałachanowicz,,109об,120450
+1768,A,wieś Rudzice,17,Antoni Stelmach,Antoni Stelmach,,109об,120450
+1768,A,wieś Rudzice,18,Wasil Bubicha,Wasil Bubicha,,109об,120450
+1768,A,wieś Rudzice,19,Maciej Wałachanowicz,Maciey Wałachanowicz,,109об,120450
+1768,A,wieś Rudzice,20,Leon Bandak,Leon Bandak(?),,109об,120450
+1768,A,wieś Rudzice,21,Marcin Leszewicz,Marcin Leszewicz,,109об,120450
+1768,A,wieś Rudzice,22,Wałachanowiczowa,Wałachanowiczowa wdowa,,109об,120450
+1768,A,wieś Rudzice,23,Pawluk Wałachanowicz,Pawluk(?) Wałachanowicz,,109об,120450
+1768,A,wieś Rudzice,24,Siemion Leszewicz,Siemien Leszewicz,,109об,120450
+1768,A,wieś Rudzice,25,Tomasz Wałachanowicz,Tomasz Wałachanowicz,,109об,120450
+1768,A,wieś Rudzice,26,Jurko Bilskay(?),Jurko Bilskay(?),,109об,120450
+1768,A,wieś Rudzice,27,Wasil Łowkiet,Wasil Łowkiet,,109об,120450
+1768,A,wieś Rudzice,28,Siemion Drek,Siemion Drek(?),,109об,120450
+1768,A,wieś Rudzice,29,Jasko Bu-|chalewicz,Jesko Buchalewicz(?),,109об,120450
+1768,A,wieś Rudzice,30,Jakow Juchowicz,Jakow Juchowicz,,109об,120450
+1768,A,wieś Rudzice,31,Andrzej Juchowicz,Andrzey Juchowicz,,109об,120450
+1768,A,wieś Rudzice,32,Dominik Łowkiet,Dominik Łowkiet,,109об,120450
+1768,A,wieś Rudzice,33,Siemion Bystrymowicz,Siemion Bustrymowicz,,109об,120450
+1768,A,wieś Rudzice,34,Łukasz Meleszko,Łukasz Meleszko,"Ogrodniki, дв. 3 (Michał Meleszko)",109об,120450
+1768,A,wieś Rudzice,35,Michał Nosko,Michał Nosko,,109об,120450
+1768,A,wieś Rudzice,36,Szczepan Bystrymowicz,Szczepan Bustrymowicz,,109об,120450
+1768,A,wieś Rudzice,37,Szczepan Wołodźko,Szczepan Wołodźko,,109об,120450
+1768,A,wieś Rudzice,38,Filip Hołaciońko,Filip Hołaciońko(?),,110,120459
+1768,A,wieś Rudzice,39,Józef Wołodźko,Jozef Wołodźko,,110,120459
+1768,A,wieś Rudzice,40,Ści-|pan Hancias,[…]pan(?) Hancias(?),,110,120459
+1768,A,wieś Rudzice,41,Łukian Wołodźko,Lukian Wołodźko,,110,120459
+1768,A,wieś Rudzice,42,Michał Łew-|kiet,Michał Łen[…](?),,110,120459
+1768,A,wieś Rudzice,43,Ściepan Hałaciońko,Szczepan Hałaciońko(?),,110,120459
+1768,A,wieś Rudzice,44,Szczepan Wałachanowicz,Szczepan Wałachanowicz,,110,120459
+1768,A,wieś Rudzice,45,Maciej Dosienia,Maciey Dosienia,,110,120459
+1768,A,wieś Rudzice,46,Chwedor Noska,Chwedor Noska,,110,120459
+1768,A,wieś Rudzice,47,Jesko Młynarz,Jesko Młynarz,,110,120459
+1768,A,wieś Rudzice,48,Szczepan Sulesko,Szczepan Sulepko(?),,110,120459
+1768,A,wieś Rudzice,49,Siemion Buryszowicz(?),Siemion Buryszowicz(?),,110,120459
+1768,A,wieś Wołtka,1,Jan Konowiłciun(?),Jan Konowiłciun(?),,110,120459
+1768,A,wieś Wołtka,2,Jwan Puchaczewicz,Jwan Puchaczewicz(?),,110,120459
+1768,A,wieś Wołtka,3,Hawryła Bo-|rodzic,Hawryła Bo|rodzie(?),,110,120459
+1768,A,wieś Wołtka,4,Ściepan Caryk,Szczepan Caryk(?),,110,120459
+1768,A,wieś Wołtka,5,Maciey Hambro-|żyk,Maciey Ambrożyk,,110,120459
+1768,A,wieś Wołtka,6,Michałko Zuchowicz,Michałko Zuchowicz(?),,110,120459
+1768,A,wieś Wołtka,7,Aleksiey Poźniak,Aleksiey Poźniak(?),"Makowczyce, дв. 10 (Bazyl Pozniak)",110,120459
+1768,A,wieś Wołtka,8,Sylwester Ambrożyk,Sylwester Ambrożyk,,110,120459
+1768,A,wieś Wołtka,9,Filip Dosienia,Filip Dosienia,,110,120459
+1768,A,wieś Liwia,1,Pietruk Mieleszko,Pietruk Mieleszko,"Ogrodniki, дв. 3 (Michał Meleszko)",110,120459
+1768,A,wieś Liwia,2,Maciej Poźniak,Maciey Poźniak,"Makowczyce, дв. 10 (Bazyl Pozniak)",110,120459
+1768,A,wieś Liwia,3,,Spirydy(?),,110,120459
+1768,A,wieś Liwia,4,Zachary Hrykosowicz(?),Zachary Hrykosowicz(?),,110,120459
+1768,A,wieś Liwia,5,Hryszko Suchak,Hryszko Suchak,,110,120459
+1768,A,wieś Liwia,6,Maciej Korsan,Maciey Korsan,,110,120459
+1768,A,wieś Liwia,7,Apanas Suchak,Apanas Suchak,,110,120459
+1768,A,wieś Liwia,8,Siemion Poźniak,Siemion Poźniak,"Makowczyce, дв. 10 (Bazyl Pozniak)",110,120459
+1768,A,wieś Liwia,9,Michalicha,Michalicha wdowa,,110,120459
+1768,A,wieś Liwia,10,Maksymowa,Maximowa wdowa,,110,120459
+1768,A,wieś Liwia,11,Anton[i]-|Mazanik,Antoni(?) Pomazanik(?),,110,120459
+1768,A,wieś Liwia,12,z Borowey wsi Bendnarz,z Borowey wsi Bondarz,,110,120459
+1765,C,wieś Mosznica,1,Pawluk Kozioł,Primo Pawluk Kozioł,"Koydanów, Ulica Słucka, дв. 124 (Stefan Kozioł); Mosznica, дв. 3 (Teodor Kozioł); Mosznica, дв. 4 (Teodor Kozioł); Mosznica, дв. б10 (Jan Kozioł)",172об,120543
+1765,C,wieś Mosznica,2,Jurko Kozioł,Secundo Jurko Kozioł,"Koydanów, Ulica Słucka, дв. 124 (Stefan Kozioł); Mosznica, дв. 3 (Teodor Kozioł); Mosznica, дв. 4 (Teodor Kozioł); Mosznica, дв. б10 (Jan Kozioł)",172об,120543
+1765,C,wieś Mosznica,3,Andrzej Baydak,Tertio Andrzey Baydak,"Mosznica, дв. 1 (Jerzy Baydak); Mosznica, дв. 2 (Wasil Baydak); Mosznica, дв. б1 (Ławryn Baydak); Szymkowszczyzna (zaścianek), дв. 1 (Gabryel Baydak); Szymkowszczyzna (zaścianek), дв. 2 (Ignacy Baydak); Buda (zaścianek), дв. 1 (Jerzy Baydak)",172об,120543
+1765,C,wieś Mosznica,4,Sciepan Herman,Quarto Sczepan(?)/Sciepan Herman,"Mosznica, дв. 5 (Stefan Herman); Dziemidowicze (zaścianek), дв. 26 (Dominik Herman)",172об,120543
+1765,C,wieś Mosznica,5,Jasko Paniukiewicz,Quinto Jasko Paniukiewicz(?)/Bauikiewicz(?),,172об,120543
+1765,C,wieś Mosznica,6,Hryszko Derekuss,Sexto Hryszko Derekuss,"Mosznica, дв. б3 (Oleś Darahusz); Mosznica, дв. 6 (Daniel Darahusz)",172об,120543
+1768,D,wieś Borowa,1,"Radowińska, wdowa","osada pierwsza, Radowińska Wdowa",,179об,120735
+1768,D,wieś Borowa,2,Jemka(?) Tausiucha(?),"osada druga, Jemka(?) Tausiucha(?) Bastuk(?)",,179об,120735
+1768,D,wieś Borowa,3,Aleksiej Harmaza(?),"osada trzecia, koń ieden wołow dwa, Alexiey Harmaza(?)","Makowczyce, дв. 21 (Maxim Harmaza); Makowczyce, дв. 32 (Janko Harmaza); Makowczyce, дв. — (Alexiey Harmaza); Makowczyce, дв. 38 (Alexiey Harmaza); Kościewicze, дв. б3 (Iłuk Harmaza); Hay (zaścianek), дв. 1 (Jakub Harmaza)",179об,120735
+1768,D,wieś Borowa,4,Janko Szyszkowiec,"osada czwarta, koni dwa wołow cztery Janko Szyszkowiec","Dziahilna, дв. — (Jan Szyszkowiec); Dziahilna, дв. — (Antoni Szyszkowiec); Pietraszewicze (zaścianek), дв. — (Piotr Szyszkowiec)",179об,120735
+1768,D,wieś Borowa,5,Andrus Szyszkowiec,osada piąta Andrus Szyszkowiec,"Dziahilna, дв. — (Jan Szyszkowiec); Dziahilna, дв. — (Antoni Szyszkowiec); Pietraszewicze (zaścianek), дв. — (Piotr Szyszkowiec)",179об,120735
+1768,D,wieś Borowa,6,Jakub Tausiucha(?),"osada szósta, koń ieden, wołow dwa, Jakub Tausiucha(?)",,179об,120735
+1768,D,wieś Borowa,7,Andrzej Haraniała(?),"osada siodma koń ieden, woł ieden Andrzey Haraniała(?)",,179об,120735
+1768,D,wieś Borowa,8,Jehmat(?) Hawik(?),"osada osma, koń ieden, wołow dwa, Jehmat(?) Hawik(?)",,179об,120735
+1768,D,wieś Borowa,9,Bazyli Haraniała(?),"osada dziewiąta, wołow dwa Bazyli Haraniała(?)",,179об,120735
+1768,D,wieś Borowa,10,Wasil Szyszkowiec,"osada dziesiąta, koń ieden, wołow dwa, Wasil Szyszkowiec","Dziahilna, дв. — (Jan Szyszkowiec); Dziahilna, дв. — (Antoni Szyszkowiec); Pietraszewicze (zaścianek), дв. — (Piotr Szyszkowiec)",179об,120735
+1768,D,wieś Borowa,11,Andrzej Szyszkowiec,"osada Jedynasta wołow dwa, Andrey Szyszkowiec","Dziahilna, дв. — (Jan Szyszkowiec); Dziahilna, дв. — (Antoni Szyszkowiec); Pietraszewicze (zaścianek), дв. — (Piotr Szyszkowiec)",179об,120735
+1768,D,wieś Borowa,12,Janko Misko,"osada Dwunasta, koni dwa, wołow Cztery Janko Misko(?)","Makowczyce, дв. 13 (Janko Myszko); Makowczyce, дв. 15 (Daniło Myszko); Makowczyce, дв. 16 (Astap Myszko); Makowczyce, дв. 18 (Janko Myszko); Makowczyce, дв. 19 (Anton Myszko); Makowczyce, дв. 41 (Rehor Myszko)",179об,120735
+1768,D,wieś Borowa,13,Jozefowa Doscinowa,"osada Trzynasta, woł ieden, Jozefowa Doscinowa(?)",,179об,120735
+1768,D,wieś Borowa,14,Kozaczycha Wdowa,"osada Czternasta woł ieden, Korzaczycha(?) wdowa",,179об,120735
+1768,D,wieś Borowa,15,Siemon Szypurka,"osada piętnasta, koń ieden, wołow dwa, Siemon Szypurka(?)",,179об,120735
+1768,D,wieś Borowa,16,Jozef Szypurka,"osada Szesnasta woł ieden, Jozef Szypurka(?)",,179об,120735
+1768,D,wieś Borowa,17,Anton Sawasciuk,"osada Siedmnasta, woł ieden, Anton Sawasciuk",,179об,120735
+1768,D,wieś Borowa,18,Gabruś(?) Hajduk,"osada osmnasta, Gabrua(?) Hayduk","Dziahilna, дв. 30 (Leon Hayduk)",179об,120735
+1768,D,wieś Borowa,19,"Sawasciukowa, wdowa","osada Dziewiętnasta, woł ieden Sawasciukowa wdowa",,179об,120735
+1768,D,wieś Borowa,20,Wasil Juchowicz,osada Dwudziesta Wasil Juchowicz,,179об,120735
+1768,D,wieś Borowa,21,Chwiedor Puchacewicz,"osada Dwudziesta pierwsza, koń ieden, wołow | Cztery, Chwiedor Kuchaciewicz(?)",,180,120738
+1768,D,wieś Borowa,22,Marcin Misko,"osada Dwudziesta wtora koń ieden wołow dwa, Marcin Misko(?)","Makowczyce, дв. 13 (Janko Myszko); Makowczyce, дв. 15 (Daniło Myszko); Makowczyce, дв. 16 (Astap Myszko); Makowczyce, дв. 18 (Janko Myszko); Makowczyce, дв. 19 (Anton Myszko); Makowczyce, дв. 41 (Rehor Myszko)",180,120738
+1768,D,wieś Borowa,23,Maxim Doscinia,"osada Dwudziesta trzecia, woł ieden Maxim Dosienia(?)",,180,120738
+1768,D,wieś Borowa,24,Michałko Doscina,"osada Dwudziesta Czwarta, Michałko Doscina(?), wołow dwa Michałko Nowik",,180,120738
+1768,D,wieś Borowa,25,Samuś Harmaza(?),osada Dwudzieste piąta wołow dwa Samuś Harmaza(?),"Makowczyce, дв. 21 (Maxim Harmaza); Makowczyce, дв. 32 (Janko Harmaza); Makowczyce, дв. — (Alexiey Harmaza); Makowczyce, дв. 38 (Alexiey Harmaza); Kościewicze, дв. б3 (Iłuk Harmaza); Hay (zaścianek), дв. 1 (Jakub Harmaza)",180,120738
+1768,D,wieś Borowa,26,Wasil Rewiński,"osada Dwudziesta szósta, koń ieden, woł ieden, Wasil Rewiński(?)",,180,120738
+1768,D,wieś Borowa,27,Maciej Juchowicz,"osada Dwudziesta siodma, wołow dwa, Maxiey Juchowicz",,180,120738
+1768,D,wieś Borowa,28,Roman Harkun Kustka,osada Dwudziesta osma Roman Hartun(?) Kustka(?),"Pietraszewicze (zaścianek), дв. — (Hawryło Harkun)",180,120738
+1768,D,wieś Borowa,29,Filip Szczuplik,"osada Dwudziesta dziewiąta, woł ieden, Filip Szemplik(?)",,180,120738
+1768,D,wieś Borowa,30,Aleksiej Jabawczyk(?),"osada Trzydziesta koń ieden wołow dwa, Alexiey Jabawczyk(?)",,180,120738
+1768,D,wieś Borowa,31,Samuś Szyszkowiec,osada Trzydziesta pierwsza koni trzy wołow Cztery Samuś Szyszkowiec,"Dziahilna, дв. — (Jan Szyszkowiec); Dziahilna, дв. — (Antoni Szyszkowiec); Pietraszewicze (zaścianek), дв. — (Piotr Szyszkowiec)",180,120738
+1768,D,wieś Borowa,32,Chwiedor Juchowicz,"osada Trzydziesta wtora, Chwiedor Juchowicz Wóyt",,180,120738
+1768,D,wieś Borowa,33,Alexiey Doscinia,osada Trzydziesta trzecia woł ieden Alexiey Doscinia(?),,180,120738
+1768,D,wieś Borowa,34,Zukryn Harbacz,"osada Trzydziesta Czwarta, woł ieden Zukryn(?) Horbacz",,180,120738
+1768,D,wieś Borowa,35,Janko Bystramowicz,"osada Trzydziesta piąta, woł ieden, Janko Bystramowicz",,180,120738
+1768,D,wieś Borowa,36,Janka Głuchowicz,"osada Trzydziesta szoste, woł ieden, Janka(?) Hłuchowicz(?)",,180,120738
+1768,D,wieś Borowa,37,Nikita Szczuplik,osada Trzydziesta siodma wołow dwa Nikita Szczuplik,,180,120738
+1768,D,wieś Borowa,38,Astap Szczuplik,"osada Trzydziesta osma, Astap Szczuplik",,180,120738
+1768,D,wieś Borowa,39,Daniłko Łupko,"osada Trzydziesta dziewiąta, koni dwa, wołow dwa, Daniłko Łypko(?)",,180,120738
+1768,D,wieś Borowa,40,Siemon Zabko,"osada Czterdziesta koń ieden, wołow dwa, Siemon Zabko(?)",,180,120738
+1768,D,wieś Borowa,41,Jaśko Szczyplik,"osada Czterdziesta pierwsza, koń ieden wołow Cztery | Jaśko Szczyplik",,180об,120758
+1768,D,wieś Borowa,42,Marcin Wondar,"osada Czterdziesta wtora, koń ieden, Marcin Wondar",,180об,120758
+1768,D,wieś Borowa,43,Jaśko Czuryłło,"osada Czterdziesta Trzecia, koń ieden wołow dwa, Jaśko Czuryłło","Makowczyce, дв. 6 (Jakub Czuryło)",180об,120758
+1768,D,wieś Borowa,44,Józef Umiania(?),"osada Czterdziesta Czwarta, koń ieden, wołow dwa, Jozef Umiania(?)",,180об,120758
+1768,D,wieś Borowa,45,Janko Wondar,"osada Czterdziesta piąta, wołow Cztery Janko Wondar",,180об,120758
+1768,D,wieś Borowa,46,Udas(?) Butrymowicz,"osada Czterdziesta Szosta, wołow dwa, Udas(?) Butrymowicz",,180об,120758
+1768,D,wieś Borowa,47,Antoni Sawasciuk,"osada Czterdziesta Siodma, koń ieden, wołow dwa, Antoni Sawasciuk",,180об,120758
+1768,D,wieś Borowa,48,Kondrat Harasimowicz,"osada Czterdziesta osma, koń ieden, wołow dwa, Kondrat Harasimowicz","Koydanów, Ulica Wileńska, дв. 11 (Stanisław Harasimowicz); Zahorodzie, дв. — (Stanisław Harasimowicz)",180об,120758
+1768,D,wieś Łuczyce,1,Chwiedor Jabawczyk(?),"Wieś Łuczyce(?) osada pierwsza wołow dwa, Chwiedor Jabawczyk(?)",,180об,120758
+1768,D,wieś Łuczyce,2,Aleksiej Anania,"osada druga, koń ieden, wołow dwa, Alexiey Anania",,180об,120758
+1768,D,wieś Łuczyce,3,Leon Juchowicz,"osada trzecia wołow dwa, Leon Juchowicz",,180об,120758
+1768,D,wieś Łuczyce,4,Pauluk Kuśmienica,"osada Czwarta, Pauluk Kuśmienica(?)",,180об,120758
+1768,D,wieś Łuczyce,5,Szymon(?) Nosko,"osada piąta, koń ieden wołow dwa, Symon(?) Nosko",,180об,120758
+1768,D,wieś Łuczyce,6,Marcin Wierbicki,"osada Szosta wołow dwa, Marcin Wierbicki",,180об,120758
+1768,D,wieś Łuczyce,7,Iwan Mieliszko,"osada Siodma, Iwan Mieliszko(?), odumarły(?) z Żoną",,180об,120758
+1768,D,wieś Łuczyce,8,Wasil Anania,"osada osma koń ieden, wołow dwa, Wasil Anania",,180об,120758
+1768,D,wieś Łuczyce,9,Andrzej Bundak,osada Dziewiąta woł ieden Andrey Bundak,,180об,120758
+1768,D,wieś Łuczyce,10,Jehmat(?) Nosko,"osada dziesiąta wołow dwa, Jehmatt(?) Nosko",,180об,120758
+1768,D,wieś Łuczyce,11,Szczepan Nosko,"osada Jedynasta koń ieden woł ieden, Sciepan Nosko",,180об,120758
+1768,D,wieś Łuczyce,12,Haśko Juchowicz,"osada Dwonasta, Haśko Juchowicz",,180об,120758
+1768,D,wieś Łuczyce,13,Roman Hołub,osada Trzynasta koń ieden wołow trzy Roman Hołab(?),"Dziahilna, дв. 4 (Maxim Hołub)",180об,120758
+1768,D,wieś Łuczyce,14,"Sawasciukowa, wdowa","osada Czternasta, woł ieden Sawasciukowa wdowa",,180об,120758
+1768,D,wieś Łuczyce,15,Michałko Misko,osada piętnasta koń ieden wołow Cztery Michałko Misko(?),"Makowczyce, дв. 13 (Janko Myszko); Makowczyce, дв. 15 (Daniło Myszko); Makowczyce, дв. 16 (Astap Myszko); Makowczyce, дв. 18 (Janko Myszko); Makowczyce, дв. 19 (Anton Myszko); Makowczyce, дв. 41 (Rehor Myszko)",180об,120758
+1768,D,wieś Łuczyce,16,Jakim Czauryłło(?),"osada Szesnasta, wołow dwa, Jakim Czauryłło(?)",,181,120802
+1768,D,wieś Łuczyce,17,Szczepan Sawasciuk,"osada Siedmnasta, wołow Cztery Sciepan Sawasciuk",,181,120802
+1768,D,wieś Łuczyce,18,Leon Sawasciuk,"osada osmnasta koń ieden, wołow Cztery, Leon Sawasciuk",,181,120802
+1768,D,wieś Łuczyce,19,Pauluk Jabawczyk(?),"osada Dziewiętnasta, woł ieden, Pauluk Jabawczyk(?)",,181,120802
+1768,D,wieś Łuczyce,20,Hryszko Czuryłło,osada Dwudziesta Hryszko Czuryłło,"Makowczyce, дв. 6 (Jakub Czuryło)",181,120802
+1768,D,wieś Łuczyce,21,Sciepan Harbac Bojarzyn,"osada Dwudziesta pierwsza Sciepan Harbac(?), Bojarzyn",,181,120802
+1768,D,wieś Liwia,1,Siemion Poźniak,"ze Wsi Liwia, osada pierwsza koń ieden wołow dwa, Siemon Pozniak, podle Zachary mieszkaiący","Makowczyce, дв. 10 (Bazyl Pozniak)",181,120802
+1768,D,zaścianek Kostryczowszczyzna,1,Eliasz Dziadko,"osada pierwsza, Elias Dziadko, tenże po Michale","Borowiki (zaścianek kozacki), дв. к1 (Maciey Dzia[…]dko[?])",181,120802
+1768,D,zaścianek Kostryczowszczyzna,2,Jakub Dziadko,"osada Druga Jakub Dziadko, tenże za Mdrgi(?)","Borowiki (zaścianek kozacki), дв. к1 (Maciey Dzia[…]dko[?])",181,120802
+1768,D,zaścianek Kostryczowszczyzna,3,Kazimierz Dziadko,osada trzecia Kazimierz Dziadko,"Borowiki (zaścianek kozacki), дв. к1 (Maciey Dzia[…]dko[?])",181,120802
+1768,D,zaścianek Kostryczowszczyzna,4,Wasil Strycha,"osada Czwarta, Wasil Strycha(?)",,181,120802
+1768,D,zaścianek Kostryczowszczyzna,5,Samuel Cwirbut,"osada piąta, Samuel Cwirbut",,181,120802
+1768,D,zaścianek Kostryczowszczyzna,6,Daniel Cwirbut,osada szósta Daniel Cwirbut,,181,120802
+1768,D,zaścianek Kostryczowszczyzna,7,Stefan Prokopowicz,"osada siodma, Stefan Grokopowicz(?)","Koydanów, Ulica Wileńska, дв. 15 (Bazyli Prokopowicz)",181,120802
+1768,D,zaścianek Nowikowszczyzna,1,Symon Borysewicz,"Zaścianek Nowikowszczyzna, osada pierwsza Symon Borysewicz(?)","Putczyn (zaścianek), дв. 7 (Adam Borysewicz); Konowałowicze (zaścianek), дв. 7 (Bazyl Borysewicz)",181,120802
+1768,D,zaścianek Nowikowszczyzna,2,Sciepan Dowgiałło,"osada Druga, Sciepan Dowgiałło(?)",,181,120802
+1768,D,zaścianek Nowikowszczyzna,3,Jan Nowicki,"osada trzecia, Jan Nowicki","Jurkiewicze (zaścianek), дв. 6 (Franciszek Nowicki); Marcinowicze (zaścianek), дв. 3 (Michał Nowicki); Marcinowicze (zaścianek), дв. 7 (Ludwik Nowicki); Putczyn (zaścianek), дв. 4 (Andrzey Nowicki); Churcz Błoto (zaścianek), дв. 2 (Paweł Nowicki)",181,120802
+1768,D,zaścianek Nowikowszczyzna,4,Zmitr Nowicki,osada Czwarta Zmitr Nowicki Leśniczy,"Jurkiewicze (zaścianek), дв. 6 (Franciszek Nowicki); Marcinowicze (zaścianek), дв. 3 (Michał Nowicki); Marcinowicze (zaścianek), дв. 7 (Ludwik Nowicki); Putczyn (zaścianek), дв. 4 (Andrzey Nowicki); Churcz Błoto (zaścianek), дв. 2 (Paweł Nowicki)",181,120802
+1768,D,zaścianek Haiewszczyzna,1,Józef Sobolewski,"Zaścianek Haiewszczyzna osada pierwsza, Jozef Sobolewski","Koydanów, Ulica Mińska, Druga Strona, дв. 66 (Stefan Sobolewski); Pietraszewicze (zaścianek), дв. 9 (Leon Sobolewski); Pietraszewicze (zaścianek), дв. 23 (Stefan Sobolewski); Rewkowszczyzna (zaścianek), дв. 4 (Symon Sobolewski); Rewkowszczyzna (zaścianek), дв. 5 (Jerzy Sobolewski)",181,120802
+1768,D,zaścianek Haiewszczyzna,2,Pauluk Strycha,osada Druga Pauluk Strycha(?),,181,120802
+1768,D,zaścianek Haiewszczyzna,3,Stefan Kalenka,osada trzecia Stefan Kalenka(?),,181,120802
+1768,D,zaścianek Haiewszczyzna,4,Janko Sołowiey młynarz,"osada Czwarta, Janko Sołowicz(?), Młynarz","Woyciechowicze (zaścianek kozacki), дв. к4 (Marcin Sołowiey); Woyciechowicze (zaścianek kozacki), дв. к5 (Jan Sołowiey); Woyciechowicze (zaścianek kozacki), дв. к6 (Piotr Sołowiey)",181,120802
+1768,D,zaścianek Dubowszczyzna,1,Łukasz Jaroszek,"Zaścianek Lubowszczyzna(?), osada pierwsza Łukasz Jaroszek(?)",,181,120802
+1768,D,zaścianek Dubowszczyzna,2,Adam Świacki,"osada Druga Adam Świacki(?), osada trzecia [Piotr …]","Olchówka (zaścianek), дв. 2 (Bartłomiey Świacki)",181,120802
+1768,D,zaścianek Dubowszczyzna,3,Piotr Lizarowicz,[начало на пред. кадре] Piotr Lizarowicz(?),,181об(?),120819
+1768,D,zaścianek Dubowszczyzna,4,Maciey Warada,osada Czwarta Maciey Warała(?),,181об(?),120819
+1768,D,zaścianek Dubowszczyzna,5,Kazimierz Lichaczewski,osada piąta Kazimierz Lichaczewski,"Łukasze (zaścianek), дв. 1 (Ludwik Lichaczewski); Łukasze (zaścianek), дв. 18 (Franciszek Lichaczewski)",181об(?),120819
+1768,D,zaścianek Dubowszczyzna,6,Jerzy(?) Gimeryk(?),"osada szosta, Jerez(?)gimeryk(?)",,181об(?),120819
+1768,D,zaścianek Dubowszczyzna,7,Hrynko(?) Kruchalewicz(?),osada siodma Hrynko(?) Kru=chalewicz(?),,181об(?),120819
+1768,D,zaścianek Dubowszczyzna,8,Michał Mońkiewicz,"osada osma, michał Mon=kiewicz",,181об(?),120819
+1768,D,zaścianek Dubowszczyzna,9,Franciszek Weraxa Lesniczy,osada Dziewiata Franciszek Werasa(?) Lesniczy(?),,181об(?),120819
+1768,D,zaścianek Strzeclany(?),1,Ludwik Birula,osada pierwsza Ludwik Birula,"Pieniaka Mniejsza (zaścianek), дв. 1 (Jan Biruła); Pieniaka Mniejsza (zaścianek), дв. 2 (Maciey Biruła); Pietraszewicze (zaścianek), дв. 7 (Felicyan Biruła); Pietraszewicze (zaścianek), дв. 26 (Karol Biruła)",181об(?),120819
+1768,D,zaścianek Strzeclany(?),2,Fabian Kulikowski,osada Druga Fabian Kuli=kowski,,181об(?),120819
+1768,D,zaścianek Strzeclany(?),3,Michał Mieresca(?),"osada Trzecia, michał Mie=resca(?)",,181об(?),120819
+1768,D,zaścianek Strzeclany(?),4,Kazimierz Zuiewski,"osada Czwarta, Kazimierz Zu=ciewski(?)","Dziahilna, дв. з1 (Michał Zuiewski[?]); Krzemieczna (zaścianek), дв. 2 (Franciszek Zuiewski); Zaberezie (zaścianek), дв. 9 (Stefan Zuiewski); Zuie (zaścianek kozacki), дв. к1 (Jan Zuiewski)",181об(?),120819
+1768,D,zaścianek Strzeclany(?),5,Franciszek Birula,"osada piąta, Franciszek Birula","Pieniaka Mniejsza (zaścianek), дв. 1 (Jan Biruła); Pieniaka Mniejsza (zaścianek), дв. 2 (Maciey Biruła); Pietraszewicze (zaścianek), дв. 7 (Felicyan Biruła); Pietraszewicze (zaścianek), дв. 26 (Karol Biruła)",181об(?),120819
+1768,D,zaścianek Strzeclany(?),6,Kazimierzowa Birulina,"osada szosta, Kazimierzowa Birulina",,181об(?),120819
+1768,D,zaścianek Strzeclany(?),7,Józef Birula,"osada Siodma, Jozef Biru=la","Pieniaka Mniejsza (zaścianek), дв. 1 (Jan Biruła); Pieniaka Mniejsza (zaścianek), дв. 2 (Maciey Biruła); Pietraszewicze (zaścianek), дв. 7 (Felicyan Biruła); Pietraszewicze (zaścianek), дв. 26 (Karol Biruła)",181об(?),120819
+1768,D,zaścianek Strzeclany(?),8,Jan Birula,osada osma Jan Birula,"Pieniaka Mniejsza (zaścianek), дв. 1 (Jan Biruła); Pieniaka Mniejsza (zaścianek), дв. 2 (Maciey Biruła); Pietraszewicze (zaścianek), дв. 7 (Felicyan Biruła); Pietraszewicze (zaścianek), дв. 26 (Karol Biruła)",181об(?),120819
+1768,D,zaścianek Strzeclany(?),9,Stefan Kołodziński,"osada Dziewiata, Stefan Kołodzinski","Zuie (zaścianek), дв. 2 (Symon Kołodziński)",181об(?),120819
+1768,D,zaścianek Strzeclany(?),10,Mikołaj Sawaściuk,osada Dziesiata Mikołay Sawasciuk,,181об(?),120819
+1768,D,zaścianek Strzeclany(?),11,Aleksander Kołodziński,osada Jedynast[a] alexander Kołodzinski,"Zuie (zaścianek), дв. 2 (Symon Kołodziński)",181об(?),120819
+1768,D,zaścianek Tomaszewszczyzna,1,Paweł Sołowiey,"osada pierwsza, Paweł Sołowiey(?)","Woyciechowicze (zaścianek kozacki), дв. к4 (Marcin Sołowiey); Woyciechowicze (zaścianek kozacki), дв. к5 (Jan Sołowiey); Woyciechowicze (zaścianek kozacki), дв. к6 (Piotr Sołowiey)",181об(?),120819
+1768,D,zaścianek Tomaszewszczyzna,2,Stefan Merunki(?),osada druga Stefan Merunki(?),,181об(?),120819
+1768,D,zaścianek Tomaszewszczyzna,3,Józef Andrejewski,osada trzecia Jozef Andreiewski,,181об(?),120819
+1768,D,zaścianek Tomaszewszczyzna,4,Jerzy Andrzeiewski,osada Czwarta Jerzy Andreiewski,,181об(?),120819
+1768,D,zaścianek Tomaszewszczyzna,5,Kazimierz Andrzeiewski,osada piata Kazimierz Andreiewski,,181об(?),120819
+1768,D,zaścianek Tomaszewszczyzna,6,Stanisław Juchnowicz,osada szosta Stanisław Juchnowicz,"Zaberezie (zaścianek), дв. 7 (Jerzy Juchnowicz); Zaberezie (zaścianek), дв. 12 (Zacharyasz Juchnowicz)",181об(?),120819
+1768,D,zaścianek Tomaszewszczyzna,7,Maciej Andrzejewski,"osada siodma, Maciey Andrzejewski",,181об(?),120819
+1768,D,zaścianek Szobuniowka,1,Michał Zuiewski,"osada pierwsza, Michał Zniewski(?)","Dziahilna, дв. з1 (Michał Zuiewski[?]); Krzemieczna (zaścianek), дв. 2 (Franciszek Zuiewski); Zaberezie (zaścianek), дв. 9 (Stefan Zuiewski); Zuie (zaścianek kozacki), дв. к1 (Jan Zuiewski)",181об(?),120819
+1768,D,zaścianek Szobuniowka,2,Samuel Hurynowicz,"osada druga, Samuel Hirzynowicz(?)","Butyrowszczyzna (zaścianek), дв. 5 (Jan Hurynowicz); Butyrowszczyzna (zaścianek), дв. 6 (Ludwik Hurynowicz); Szałkiewicze (zaścianek kozacki), дв. к5 (Alexander Hurynowicz)",181об(?),120819
+1768,D,zaścianek Szobuniowka,3,Władysław Dotnar,"osada trzecia, Władysław Łotnar(?)",,181об(?),120819
+1768,D,zaścianek Szobuniowka,4,Jan Dotnar,"osada Czwarta, Jan Łotnar(?)",,181об(?),120819
+1768,D,zaścianek Szobuniowka,5,Piotr Birula,"osada piąta, Piotr Birula","Pieniaka Mniejsza (zaścianek), дв. 1 (Jan Biruła); Pieniaka Mniejsza (zaścianek), дв. 2 (Maciey Biruła); Pietraszewicze (zaścianek), дв. 7 (Felicyan Biruła); Pietraszewicze (zaścianek), дв. 26 (Karol Biruła)",181об(?),120819
+1768,D,zaścianek Szobuniowka,6,Antoni Juchnowicz,osada szosta [kustosz: antoni] antoni Juchnowicz,"Zaberezie (zaścianek), дв. 7 (Jerzy Juchnowicz); Zaberezie (zaścianek), дв. 12 (Zacharyasz Juchnowicz)",182,120828
+1768,D,zaścianek Szobuniowka,7,Samuel Kołodziński,"osada siodma, Samuel Kołodzinski","Zuie (zaścianek), дв. 2 (Symon Kołodziński)",182,120828
+1768,D,zaścianek Kołodzieiowszczyzna,1,Jerzy Werdyha,osada pierwsza Jerzy Werdyha,,182,120828
+1768,D,zaścianek Kołodzieiowszczyzna,2,Ludwik Werdyha,"osada druga, Ludwik Werdyha",,182,120828
+1768,D,zaścianek Kołodzieiowszczyzna,3,Józef Werdyha,osada trzecia Jozef Werdyha,,182,120828
+
+## Sheet name: Итоги
+Акт,Раздел,Кадры,Дворов (по строкам),Людей (по строкам),Номера дворов,Номера подряд,Итог рукописи,Сходится
+A,Zubrewicki zaścianek,120421,50,50,1–50,да,итога нет,—
+A,zaścianek Borowies(?),120421,2,2,1–2,да,итога нет,—
+A,Hudanowszczyzna Mała,120429,3,3,1–3,да,итога нет,—
+A,Hudanowszczyzna Wielka,120429,10,10,1–10,да,итога нет,—
+A,Buchowszczyzna,120429,14,14,1–14,да,итога нет,—
+A,Mieżanowka,120429,6,6,1–6,да,итога нет,—
+A,Ostrow,120429,4,4,1–4,да,итога нет,—
+A,Mosciszcze,120429,10,10,1–10,да,итога нет,—
+A,Komarowszczyzna,120429,15,15,1–15,да,итога нет,—
+A,[K]siuchol(?),120429,5,5,1–5,да,итога нет,—
+A,Krypowszczyzna,"120429, 120450",9,9,1–9,да,итога нет,—
+A,Połoniewicze,120450,29,29,1–29,да,итога нет,—
+A,Wonidowszczyzna,120450,6,6,1–6,да,итога нет,—
+A,wieś Rudzice,"120450, 120459",49,49,1–49,да,итога нет,—
+A,wieś Wołtka,120459,9,9,1–9,да,итога нет,—
+A,wieś Liwia,120459,12,12,1–12,да,итога нет,—
+C,wieś Mosznica,120543,6,6,1–6,да,Sześciu Chłopow Ciągłych (6),да
+D,wieś Borowa,"120735, 120738, 120758",48,49,1–48,да,итога нет,—
+D,wieś Łuczyce,"120758, 120802",21,21,1–21,да,итога нет,—
+D,wieś Liwia,120802,1,1,1–1,да,итога нет,—
+D,zaścianek Kostryczowszczyzna,120802,7,8,1–7,да,итога нет,—
+D,zaścianek Nowikowszczyzna,120802,4,4,1–4,да,итога нет,—
+D,zaścianek Haiewszczyzna,120802,4,4,1–4,да,итога нет,—
+D,zaścianek Dubowszczyzna,"120802, 120819",9,9,1–9,да,итога нет,—
+D,zaścianek Strzeclany(?),120819,11,11,1–11,да,итога нет,—
+D,zaścianek Tomaszewszczyzna,120819,7,7,1–7,да,итога нет,—
+D,zaścianek Szobuniowka,"120819, 120828",7,7,1–7,да,итога нет,—
+D,zaścianek Kołodzieiowszczyzna,120828,3,3,1–3,да,итога нет,—
+,ИТОГО,,361,363
+
+## Sheet name: Места
+Как в источнике,Тип в источнике,Сопоставление,Дворов,Акт,Кадр
+Zubrewicki zaścianek,wieś,Зубревичи (застенок Зубревицкий); 50 держателей; «w tey wsi karczma iedna»,50,A,120421
+Zaścianek z Borowies(?),zaścianek,название читается неуверенно (Zborowie?),2,A,120421
+Hudanowszczyzna Mała,без определения (застенок?),,3,A,120429
+Hudanowszczyzna Wielka,без определения (застенок?),,10,A,120429
+Buchowszczyzna,без определения (застенок?),"Буховщина — вероятно, Буровщина (по автору): 53.692753, 27.052843",14,A,120429
+Mieżanowka,без определения (застенок?),"Межановка — ныне Старая Мезеновка (по автору): 53.532332, 26.993822",6,A,120429
+Ostrow,без определения (застенок?),"Остров — деревня Рудицкого прихода; точка по автору: 53.579679, 26.994313",4,A,120429
+Mosciszcze,без определения,"Мосищи — вероятно, ныне Мостище (по автору): 53.595736, 27.003065",10,A,120429
+Komarowszczyzna,без определения (застенок?),,15,A,120429
+[K]siuchol(?),без определения,"название неуверенно; возможно, не топоним",5,A,120429
+Krypowszczyzna,без определения (застенок?),"Криповщина (в метриках Рудицы искажённо «kitypawszczyzna»); возможно, Клыповщина (по автору): 53.646660, 27.101358",9,A,120429
+Połoniewicze,без определения,Полоневичи — шляхетская деревня Рудицкого прихода,29,A,120450
+Wonidowszczyzna,без определения (застенок?),"вероятно, Вейнидовщина (Wejnidowszczyzna) метрик Рудицы",6,A,120450
+wieś Rudzice,wieś,"Рудица (Старая Рудица): те же фамилии, что в ревизской сказке 1795 г. Старой Рудицы — Валаханович, Бустрымович, Ловкет",49,A,120450
+wieś Wołtka,wieś,Волка — деревня Рудицкого прихода,9,A,120459
+wieś Liwia,wieś,Ливья (Liwja) — деревня Рудицкого прихода,12,A,120459
+wieś Mosznica,wieś,Мошница — Койдановский приход; те же шесть тяглых семей в инвентаре 1796 г.,6,C,120543
+Wieś Borowa,wieś,"Боровая (Borówa) метрик Рудицы — ныне Боровое (по автору): 53.673237, 27.006218",48,D,120735
+wieś Łuczyce,wieś,"Лучицы; точка по автору: 53.682727, 26.936638",21,D,120758
+ze Wsi Liwia,wieś,Ливья (Liwja); одна осада — Семён Позняк «podle Zachary mieszkający»,1,D,120802
+zaścianek Kostryczowszczyzna,zaścianek,Кострычевщина (Kostryczewszczyzna) метрик Рудицы,7,D,120802
+Zaścianek Nowikowszczyzna,zaścianek,Новиковщина,4,D,120802
+Zaścianek Haiewszczyzna,zaścianek,Гаевщина (Gajewszczyzna),4,D,120802
+Zaścianek Lubowszczyzna(?) / Dubowszczyzna(?),zaścianek,"вероятно, Дубровщина (Dubrowszczyzna) метрик Рудицы",9,D,120802
+Zaścianek Strzeclany(?),zaścianek,"Строчаны (Stroczany) — застенок, точка по автору: 53.664109, 26.952141",11,D,120819
+Zaścianek Tomaszewszczyzna,zaścianek,Томашевщина,7,D,120819
+zaścianek Szobuniowka,zaścianek,"Шабуневка (Szybuniewka, Szabunówka) метрик Рудицы",7,D,120819
+zaścianek Kołodzieiowszczyzna,zaścianek,"Колодеевщина (Kołodziewszczyzna) метрик Рудицы — застенок, точка по автору: 53.592646, 26.995994",3,D,120828
+
+## Sheet name: Описания
+Год,Акт,Кадр,Тип,Содержание
+1768,A,120404,заметка,"Заголовок акта A и формула облятования: 18.I.1782 перед судьями Главного трибунала ВКЛ патрон Krzysztof Lichodziejewski, горoдничий минский, представил инвентарь деревни и застенков Рудицких Старжинского ключа, бывших в споре; ссылка на декрет по делу Michał Przystanowski, cześnik chełmski. Людей нет."
+1768,A,120421,итог,Zubrewicki zaścianek: w tey wsi karczma iedna
+1768,A,120459,итог,"wieś Liwia(?): we wsi Liwi znayduie się dwoie(?) Siemionów Poźniaków, ieden Siemion Poźniak ustąpił się do Possessyi Wielmożnego Jegomości Pana Końce[wicza](?) do Rudzic(?)"
+1768,A,120459,заметка,"После перечня: люди перечисленных деревень и застенков, по Rudzica, по давним обычаям и инвентарям обязаны нынешнему посессору Przystanowski, cześnik chełmski, — чинши, дякла, мёд, подымное; 'Obora z Rudzicy udzielona' (продолжение на 120509)."
+1768,A,120509,итог,"obora z Rudzicy: Krów Doynych Trzy, Podcielków Dziewięć, Cieląt tego Rocznych Sześć, Swin Starych Troie, Podswinków Siedmioro, Prosiąt(?) Pięcioro"
+1768,A,120509,заметка,"Окончание инвентаря: 'Do tego Inwentarza in fundo Folwarku Rudzicy przy podaniu sporządzonego' подпись Umiechowskiego 17.X.1768, печать на красном сургуче; формула записи в книгу Трибунала, подписи."
+1768,B,120513,заметка,Заголовок 'Akt Ordynansu od Xiążąt Woronieckich Ekonomowi Koydanowskiemu dany' и формула облятования 18.I.1782 (Krzysztof Lichodziejewski). Людей-крестьян нет.
+1768,B,120527,заметка,"Текст ордынанса: эконому Койдановскому поручается передать/уступить Wielm. JMć Panu Michałowi Przystanowskiemu, cześnikowi chełmskiemu, владение (Рудицкие деревни) с повинностями; дано в Койданове, май (?), год 176(8?); подписи князей, облятовано."
+1765,C,120531,заметка,"Заголовок акта C «Akt Inwentarza przez JP. Szulca podpisanego» (лист 172, поздняя фолиация 51); формула облятования: «Roku Tysiąc Siedemset Osimdziesiąt wtórego, Miesiąca Januarij Osmnastego Dnia», перед судьями Главного трибунала ВКЛ стал Krzysztof Lichodziejewski. Людей нет."
+1765,C,120543,заметка,Повинности тяглых крестьян Mosznicy: панщина 2 дня в неделю с каждого двора на двор(ный фольварк) Czernichowszczyzna(?); продолжение на след. кадре.
+1765,C,120547,заметка,"Продолжение повинностей (гвалты к оранию по числу волов, 2 дня ораний весной, копание, бороньба по 4 дня, одна особа к жнивью, сторожа ночью «dla ognia»; отработки «od wschodu do zachodu słońca»); инвентарь подписан в Койданове 4 мая 1765 г. эконом Dominik Szulc. Людей нет."
+1765,C,120556,заметка,"Окончание формулы облятования (подан Krzysztof Lichodziejewski horodniczy miński, вписан в книги Трибунала), подписи судей и «Concordat Rymsza Regent Trybunalski»; остаток страницы перечёркнут. Людей нет."
+1768,D,120600,заметка,"Заголовок акта D: «Akt Inwentarza … Folwarku Rudzica … Umiechowskiego Sędziego Ziem[skiego] … W[ielmożnemu] Koncewiczowi(?) Oszmiańskiemu(?) podanego»; облята 18.I.1782 («Roku Tysiąc Siedemset Osimdziesiąt Wtórego miesiąca Stycznia osmnastego Dnia»), явился Krzysztof Lichodziejewski horodniczy miński с инвентарём фольварка Rudzica в воеводстве (Минском). Людей нет."
+1768,D,120610,заметка,"Формула: инвентарь фольварка Rudzica в Минском воеводстве, принадлежащего к ключу Starzyński, по декрету Главного трибунала, «per instantiam» Franciszek Umiechowski sędzia ziemski miński, подан Andrzej Ginejt(?) Koncewicz(?) mostowniczy oszmiański, при участии Maksymilian и Angela Korybutow Woronieckich, podkomorzych JKM. Людей нет."
+1768,D,120614,заметка,"Инвентарь, составленный в 1768 г. (дата частично неразборчива, «…jedynnastego(?) Dnia»): описание фольварка Rudzica — двор, ворота, жилой дом из круглого дерева с сенями, комнатами, печами из кафеля, окнами. Людей нет."
+1768,D,120624,заметка,"Продолжение описания жилого дома фольварка Rudzica (комнаты, кладовые, окна, печь, полы из глины), пекарня. Людей нет."
+1768,D,120628,заметка,"Описание фольварка Rudzica: второй жилой («czeladny») дом, колодец с журавлём, строения из круглого дерева, печи, сени. Людей нет."
+1768,D,120640,заметка,"Описание хозяйственных построек фольварка Rudzica: строение для варки пива(?)/«warzywa kwasnego», молочная, свиронок, хлевы, спихлер на подрубах. Людей нет."
+1768,D,120650,заметка,"Описание строений фольварка Рудица (л. 177): кладовые/свирны с дверями на завесах, конюшня с яслями, обора, хлевы, гумно (gumienne zabudowanie), ворота. Людей нет."
+1768,D,120703,заметка,"Продолжение описания гумна фольварка (л. 177об): большое гумно с токами, ворота, засеки и пуни для сена, спихлер (spichlerz) из бревна. Людей нет."
+1768,D,120707,заметка,"Строения фольварка (л. 178): всего зданий на дворе «czterdzieści trzy»(?), броварня (browar) с котлом, бондарня/строение для бондарей, пекарня (piekarnia), солодовня (słodownia). Людей нет."
+1768,D,120720,заметка,"Огороды фольварка Рудица (пять огородов, сад с грушами и яблонями), затем «Opisanie naczynia gospodarskiego w Folwarku Rudzicy» — столы, лавки, кадки, ведра и прочая утварь (л. 178об). Людей нет."
+1768,D,120724,заметка,"Продолжение утвари (меры виленские и койдановские, бочки, жернова), затем перечень скота и птицы фольварка в Рудице (л. 179). Людей нет."
+1768,D,120724,итог,"Folwark Rudzica — obora i ptactwo: Obora Bydła w Rudzicy: krow doynych sztuk cztery, woł ieden, Buhay ieden, Podsiwłkow(?) dziewięć, Cieląt tegorocznych siedym, świn maciorek pięć, z tych(?) … trzy, kiernoz ieden, wieprzkow trzeciakow(?) ieden, dwuletnich cztery … Gęsi starych dwanaście y Gęsiorow dwa, Gęsi młodych osmnaście, kaczek starych sześć y kaczorow dwa, kaczek młodych dwadzieścia trzy, kur starych sześć, kur(?) [młodych] trzydzieści dwoie, y kapłunow dwa"
+1768,D,120735,заметка,"Конец описи фольварка: в фольварке осталось масла faska jedna pełna y drugiey połowa(?), … dwa garcy tylko(?) … Rudziecka(?); далее начинается перечень деревни Borowa (л. 179об)."
+1768,D,120828,заметка,"Далее «Rudzicka(?)» аренда: корчма с мельницей под двором в Рудице с мельником и коловым, вторая корчма с мельницей в деревне Рудица, третья корчма в деревне (Wołce?) — придана рудицкому арендатору с землями, сенокосами и ставами; затем засев и запасы зерна фольварка (рожь, ячмень, овёс, горох, лён) по регистрам администратора; людей не названо."
+1768,D,120828,итог,"фольварк Рудзица — засев: Żyta Zasiano w Roku teraźnieyszym Tysiąc Siedmset Szesdziesiąt ósmym, Beczek wileńskich Trzydzieści sześć y Garcy dwa; Żyta naydującego się w snopie podług Regestrów administratora y karbów ciwunow kop Dwieście pięćdziesiąt jedna(?)…"
+1768,D,120839,заметка,"Окончание инвентаря фольварка: возы сена (в гумне, на урочищах под Рудицей, на Бабуниовце(?), на Лучихине(?) и др.); люди в деревнях и застенках несут повинности по давним обычаям и инвентарям (чинш, пańszczyzna, stróża) нынешнему посессору Кунцевичу, мостовничему ошмянскому; ссылка на залоговое право на фольварк Zubrowicze(?) от князей Воронецких, данное 11.V(?).1767 JP Downarowi(?)."
+1768,D,120842,заметка,"Заключительная формула инвентаря in fundo dóbr Rudzic, писан в Рудице 17.X.1768, подпись Umiechowski под красной печатью; коннотация в гродском суде Минского воеводства 5.IX.1775 и принятие в книги Главного трибунала ВКЛ."
+1768,D,120854,заметка,Окончание акта D: «…przyięty y zapisany»; подписи трибунальских судей и «Concordat Rymsza Regent Trybun[alski]»; остаток листа перечёркнут.
+1768,E,121114,заметка,"Заголовок «Akt Lista Podawczego Wsi Rudzicy y Dalszych(?) od Starostwa Koydanowskiego», л. 189 (также «53»). 18.I.1782 Кшиштоф Лиходзеевский, городничий минский, подаёт в акты Главного трибунала подавчий лист судьи Умеховского: по декрету Трибунала (Виленская каденция, 29.VIII.1768) по акторату Михала Пшистановского, чашника хелминского, против князей Воронецких."
+1768,E,121126,заметка,"Текст декрета: за неявку князей Воронецких суд присудил актору сумму и обратил взыскание на имения Рудица и др. (attinencje Starzyńskie в Минском воеводстве); Умеховский, будучи истребован, объявил о вводе через вознего (генерала) и троекратное оповещение."
+1768,E,121133,заметка,"При первой попытке ввода (4-го числа) комиссары и диспозиторы князей Воронецких с вооружённой толпой заперли ворота и не допустили экзекуции; 13-го числа Умеховский с генералом и шляхтой спокойно ввёл во владение деревнями и застенками Рудицы, описанными в его инвентаре, с корчмой, чиншами и повинностями."
+1768,E,121144,заметка,"Ввод в реальное владение М. Пшистановского, nemine contradicente; лист подписан в Рудице 17.X.1768 Ф. Умеховским под гербовой печатью; подан Лиходзеевским и вписан в книги; подписи трибунала и Concordatum Rymsza."
+
+## Sheet name: Находки
+ID,Показывать,Вид,Дата,Источник,Ярлык RU,Ярлык BE,Ярлык EN,Текст RU,Текст BE,Текст EN,Полный текст RU,Полный текст BE,Полный текст EN
+RUD-F-01,да,запись,1768,"LVIA, книга Главного трибунала ВКЛ, акт E, кадр 121133",Ворота на запор,Вароты на замок,Gates locked,"При первой попытке ввести Пшистановского во владение комиссары князей Воронецких с вооружённой толпой заперли ворота и не допустили судью. Через девять дней, 13-го числа, судья Умеховский спокойно ввёл его во владение деревнями и застенками Рудицы.","Пры першай спробе ўвесці Пшыстаноўскага ва ўладанне камісары князёў Варонецкіх з узброеным натоўпам замкнулі вароты і не дапусцілі суддзю. Праз дзевяць дзён, 13-га чысла, суддзя Умяхоўскі спакойна ўвёў яго ва ўладанне вёскамі і засценкамі Рудзіцы.","At the first attempt to put Przystanowski in possession, the Woroniecki princes’ commissioners and an armed crowd locked the gates and kept the judge out. Nine days later, on the 13th, Judge Umiechowski peacefully installed him in the villages and hamlets of Rudzica."
+RUD-F-02,да,запись,1768,"LVIA, книга Главного трибунала ВКЛ, акт A, кадр 120459; акт D, кадр 120802",Два Семёна Позняка,Два Сямёны Пазнякі,Two Siemion Poźniaks,"В Ливье, говорит инвентарь, жили два Семёна Позняка, и один из них ушёл в посессию Кунцевича. В инвентаре фольварка Кунцевича в Ливье и правда одна осада — Семён Позняк.","У Ліўі, кажа інвентар, жылі два Сямёны Пазнякі, і адзін з іх пайшоў у пасэсію Кунцэвіча. У інвентары фальварка Кунцэвіча ў Ліўі і праўда адна асада — Сямён Пазняк.","The inventory says two Siemion Poźniaks lived in Liwia and one of them moved into Kuncewicz’s holding. And indeed, the inventory of Kuncewicz’s manor lists a single holding in Liwia: Siemion Poźniak."
+RUD-F-03,да,запись,1768,"LVIA, книга Главного трибунала ВКЛ, акт D, л. 180, кадр 120738",Войт Боровой,Войт Баровай,The reeve of Borowa,Хведор Юхович в деревне Боровая записан с пометкой «Wóyt» — он был войтом деревни.,Хвёдар Юховіч у вёсцы Баровая запісаны з пазнакай «Wóyt» — ён быў войтам вёскі.,Chwiedor Juchowicz of the village of Borowa is recorded with the note “Wóyt”: he was the village reeve.
+RUD-F-04,да,запись,1768,"LVIA, книга Главного трибунала ВКЛ, акт D, л. 180, кадр 120738",Три коня и четыре вола,Тры коні і чатыры валы,Three horses and four oxen,Больше всех скота в Боровой у Самуся Шишковца (осада 31): три коня и четыре вола. У многих соседей — один вол или скот не указан вовсе.,Больш за ўсіх жывёлы ў Баровай у Самуся Шышкаўца (асада 31): тры коні і чатыры валы. У многіх суседзяў — адзін вол або жывёла не пазначана зусім.,Samuś Szyszkowiec of Borowa (holding 31) had the most livestock: three horses and four oxen. Many of his neighbours had a single ox or no livestock listed at all.
+RUD-F-05,да,факт,1765,"LVIA, книга Главного трибунала ВКЛ, акт C, лл. 172об–173, кадры 120543–120547",От восхода до заката,Ад усходу да захаду,From sunrise to sunset,"Шесть тяглых дворов Мошницы отрабатывали панщину два дня в неделю с каждого двора, весной пахали ещё по два дня, бороновали по четыре, на жатву давали по человеку и ночью несли стражу «dla ognia». Работать полагалось «от восхода до заката солнца».","Шэсць цяглых двароў Мошніцы адпрацоўвалі паншчыну два дні на тыдзень з кожнага двара, вясной аралі яшчэ па два дні, баранавалі па чатыры, на жніво давалі па чалавеку і ўначы неслі варту «dla ognia». Працаваць належала «ад усходу да захаду сонца».","The six draught-labour households of Mošnica owed two days of corvée a week each, two more days of spring ploughing, four days of harrowing, one person for the harvest and a night watch “dla ognia” (against fire). Work lasted “from sunrise to sunset”."
+RUD-F-06,да,запись,1768,"LVIA, книга Главного трибунала ВКЛ, акт D, л. 178–178об, кадры 120707–120720",Броварня и сад,Бровар і сад,A brewery and an orchard,"При дворе фольварка Рудица стояли броварня с котлом, солодовня, пекарня и бондарня; рядом — пять огородов и сад с грушами и яблонями.","Пры двары фальварка Рудзіца стаялі бровар з катлом, саладоўня, пякарня і бандарня; побач — пяць агародаў і сад з грушамі і яблынямі.","The Rudzica manor had a brewery with a copper, a malt house, a bakery and a cooperage, with five kitchen gardens and an orchard of pears and apples."
+RUD-F-07,да,запись,1768,"LVIA, книга Главного трибунала ВКЛ, акт D, л. 179, кадр 120724",Два каплуна,Два капуны,Two capons,"В птичнике фольварка — 12 старых гусей и 2 гусака, 18 молодых гусей, 6 уток и 2 селезня, 23 утёнка, 6 старых кур, 32 молодых и два каплуна.","У птушніку фальварка — 12 старых гусей і 2 гусакі, 18 маладых гусей, 6 качак і 2 качары, 23 качаняты, 6 старых курэй, 32 маладыя і два капуны.","The manor poultry yard held 12 old geese and 2 ganders, 18 young geese, 6 ducks and 2 drakes, 23 ducklings, 6 old hens, 32 young ones and two capons."
+RUD-F-08,да,запись,1768,"LVIA, книга Главного трибунала ВКЛ, акт D, кадр 120828",Три корчмы,Тры карчмы,Three taverns,"К аренде Рудицы относились три корчмы: с мельницей под самим двором, с мельницей в деревне Рудица и третья в другой деревне — вместе с землями, сенокосами и ставами.","Да арэнды Рудзіцы належалі тры карчмы: з млынам пад самым дваром, з млынам у вёсцы Рудзіца і трэцяя ў іншай вёсцы — разам з землямі, сенажацямі і ставамі.","The Rudzica lease included three taverns — one with a mill by the manor itself, one with a mill in the village of Rudzica and a third in another village — together with lands, hayfields and ponds."
+RUD-F-09,да,факт,1768,"LVIA, книга Главного трибунала ВКЛ, акт A, л. 109об–110, кадры 120450–120459",Деревня Валахановичей,Вёска Валахановічаў,A village of Wałachanowiczes,В деревне Рудица 9 из 49 дворов записаны под фамилией Валаханович; она есть там и в ревизской сказке 1795 года.,У вёсцы Рудзіца 9 з 49 двароў запісаны пад прозвішчам Валахановіч; яно ёсць там і ў рэвізскай казцы 1795 года.,In the village of Rudzica 9 of the 49 households were recorded as Wałachanowicz; the name is still there in the revision list of 1795.
+
+## Sheet name: Описание
+Поле,RU,BE,EN
+Название,Рудица (инвентари),Рудзіца (інвентары),Rudzica (inventories)
+Подзаголовок,Инвентари 1765 и 1768 годов · Минский повет,Інвентары 1765 і 1768 гадоў · Мінскі павет,Inventories of 1765 and 1768 · Minsk district
+Описание,"Инвентари деревень и застенков Рудицы ключа Старжинского, внесённые в 1782 году в книги Главного трибунала ВКЛ по делу Михала Пшистановского с князьями Воронецкими. Судья Франциск Умеховский в 1768 году переписал держателей дворов в Рудице, Волке, Ливье, Боровой, Лучицах и двух десятках застенков, описал фольварк Рудица с постройками, скотом и засевом; к ним приложен инвентарь шести тяглых дворов Мошницы 1765 года.","Інвентары вёсак і засценкаў Рудзіцы Старжынскага ключа, унесеныя ў 1782 годзе ў кнігі Галоўнага трыбунала ВКЛ па справе Міхала Пшыстаноўскага з князямі Варонецкімі. Суддзя Францішак Умяхоўскі ў 1768 годзе перапісаў трымальнікаў двароў у Рудзіцы, Воўцы, Ліўі, Баровай, Лучыцах і двух дзясятках засценкаў, апісаў фальварак Рудзіца з будынкамі, жывёлай і засевам; да іх дададзены інвентар шасці цяглых двароў Мошніцы 1765 года.","Inventories of the villages and hamlets of Rudzica in the Starzyński estate, entered in 1782 into the books of the Lithuanian Main Tribunal in the case of Michał Przystanowski against the Woroniecki princes. In 1768 Judge Franciszek Umiechowski listed the householders of Rudzica, Wołka, Liwia, Borowa, Łuczyce and some twenty hamlets and described the Rudzica manor with its buildings, livestock and sowing; an inventory of six draught-labour households in Mošnica from 1765 is attached."
+Подпись к графику,инвентари 1765 и 1768 годов,інвентары 1765 і 1768 гадоў,inventories of 1765 and 1768
+
+## Sheet name: Источники
+"Архив, шифр",Документ,Годы,Листы / кадры,Записей в индексе,Сканы онлайн
+"LVIA, фонд / опись / дело не установлены (книга записей Главного трибунала ВКЛ, облята 18.I.1782)","Акт A, «Akt Inwentarza Wsi y Zaścianków Rudzickich do Klucza Starzyńskiego należących»: держатели по деревням и застенкам; составил Franciszek Umiechowski, судья земский минский, 17.X.1768; обора фольварка.",1768,лл. 108–110об; кадры 120404–120509,жители 233
+"LVIA, фонд / опись / дело не установлены (книга записей Главного трибунала ВКЛ, облята 18.I.1782)","Акт B, ордынанс князей Воронецких койдановскому эконому о передаче Рудицы Пшистановскому. Крестьян нет.",1768,лл. 171–171об; кадры 120513–120527,без поимённого списка
+"LVIA, фонд / опись / дело не установлены (книга записей Главного трибунала ВКЛ, облята 18.I.1782)","Акт C, «Inwentarz Podawczy Sześciu Chłopów Ciągłych we wsi Mosznicy»: шесть тяглых дворов и их повинности; подписал Dominik Szulc, эконом графства Койдановского, Койданов, 4.V.1765.",1765,лл. 172–173; кадры 120531–120556,жители 6
+"LVIA, фонд / опись / дело не установлены (книга записей Главного трибунала ВКЛ, облята 18.I.1782)","Акт D, инвентарь фольварка Рудица: строения, утварь, скот, засев 1768 г., деревни Боровая (48 осад), Лучицы (21), Ливья и семь застенков; составил Umiechowski 17.X.1768, подан Andrzej Gineyt Kuncewicz, мостовничий ошмянский; коннотация в минском гродском суде 5.IX.1775.",1768,лл. 174–183об; кадры 120600–120854,жители 124
+"LVIA, фонд / опись / дело не установлены (книга записей Главного трибунала ВКЛ, облята 18.I.1782)","Акт E, подавчий лист Умеховского о вводе Михала Пшистановского во владение Рудицей (Рудица, 17.X.1768).",1768,лл. 189–190об; кадры 121114–121144,без поимённого списка

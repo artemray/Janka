@@ -1,0 +1,366 @@
+{
+ "id": "kostrycauscyna",
+ "name": {
+  "ru": "Кострычевщина",
+  "be": "Кострычаўшчына",
+  "en": "Kostryčaŭščyna"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "gentry hamlet"
+ },
+ "parish": "rudzica",
+ "alt": "Кострычевщина Кострычаўшчына Kostryčaŭščyna zaścianek Kostryczowszczyzna",
+ "docs": [
+  {
+   "key": "rdi-1768",
+   "type": "inventory",
+   "sheet": "1A1jkESTYGGlfk4Z3FrA-djHJOrnqkgeGIxU2KDeYsxY",
+   "title": {
+    "ru": "Инвентари Рудицы (акты Главного трибунала ВКЛ, 1782)",
+    "be": "Інвентары Рудзіцы (акты Галоўнага трыбунала ВКЛ, 1782)",
+    "en": "Rudzica inventories (Lithuanian Main Tribunal acts, 1782)"
+   },
+   "subtitle": {
+    "ru": "Инвентари 1765 и 1768 годов · Минский повет",
+    "be": "Інвентары 1765 і 1768 гадоў · Мінскі павет",
+    "en": "Inventories of 1765 and 1768 · Minsk district"
+   },
+   "description": {
+    "ru": "Инвентари деревень и застенков Рудицы ключа Старжинского, внесённые в 1782 году в книги Главного трибунала ВКЛ по делу Михала Пшистановского с князьями Воронецкими. Судья Франциск Умеховский в 1768 году переписал держателей дворов в Рудице, Волке, Ливье, Боровой, Лучицах и двух десятках застенков, описал фольварк Рудица с постройками, скотом и засевом; к ним приложен инвентарь шести тяглых дворов Мошницы 1765 года.",
+    "be": "Інвентары вёсак і засценкаў Рудзіцы Старжынскага ключа, унесеныя ў 1782 годзе ў кнігі Галоўнага трыбунала ВКЛ па справе Міхала Пшыстаноўскага з князямі Варонецкімі. Суддзя Францішак Умяхоўскі ў 1768 годзе перапісаў трымальнікаў двароў у Рудзіцы, Воўцы, Ліўі, Баровай, Лучыцах і двух дзясятках засценкаў, апісаў фальварак Рудзіца з будынкамі, жывёлай і засевам; да іх дададзены інвентар шасці цяглых двароў Мошніцы 1765 года.",
+    "en": "Inventories of the villages and hamlets of Rudzica in the Starzyński estate, entered in 1782 into the books of the Lithuanian Main Tribunal in the case of Michał Przystanowski against the Woroniecki princes. In 1768 Judge Franciszek Umiechowski listed the householders of Rudzica, Wołka, Liwia, Borowa, Łuczyce and some twenty hamlets and described the Rudzica manor with its buildings, livestock and sowing; an inventory of six draught-labour households in Mošnica from 1765 is attached."
+   },
+   "csv": {
+    "zhiteli": "data/docs/rdi-1768/zhiteli.csv",
+    "itogi": "data/docs/rdi-1768/itogi.csv",
+    "dvory": "data/docs/rdi-1768/dvory.csv",
+    "mesta": "data/docs/rdi-1768/mesta.csv",
+    "opisaniya": "data/docs/rdi-1768/opisaniya.csv"
+   },
+   "finds": [
+    {
+     "kind": "record",
+     "date": "1768",
+     "source": "LVIA, книга Главного трибунала ВКЛ, акт E, кадр 121133",
+     "tag": {
+      "ru": "Ворота на запор",
+      "be": "Вароты на замок",
+      "en": "Gates locked"
+     },
+     "text": {
+      "ru": "При первой попытке ввести Пшистановского во владение комиссары князей Воронецких с вооружённой толпой заперли ворота и не допустили судью. Через девять дней, 13-го числа, судья Умеховский спокойно ввёл его во владение деревнями и застенками Рудицы.",
+      "be": "Пры першай спробе ўвесці Пшыстаноўскага ва ўладанне камісары князёў Варонецкіх з узброеным натоўпам замкнулі вароты і не дапусцілі суддзю. Праз дзевяць дзён, 13-га чысла, суддзя Умяхоўскі спакойна ўвёў яго ва ўладанне вёскамі і засценкамі Рудзіцы.",
+      "en": "At the first attempt to put Przystanowski in possession, the Woroniecki princes’ commissioners and an armed crowd locked the gates and kept the judge out. Nine days later, on the 13th, Judge Umiechowski peacefully installed him in the villages and hamlets of Rudzica."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1768",
+     "source": "LVIA, книга Главного трибунала ВКЛ, акт A, кадр 120459; акт D, кадр 120802",
+     "tag": {
+      "ru": "Два Семёна Позняка",
+      "be": "Два Сямёны Пазнякі",
+      "en": "Two Siemion Poźniaks"
+     },
+     "text": {
+      "ru": "В Ливье, говорит инвентарь, жили два Семёна Позняка, и один из них ушёл в посессию Кунцевича. В инвентаре фольварка Кунцевича в Ливье и правда одна осада — Семён Позняк.",
+      "be": "У Ліўі, кажа інвентар, жылі два Сямёны Пазнякі, і адзін з іх пайшоў у пасэсію Кунцэвіча. У інвентары фальварка Кунцэвіча ў Ліўі і праўда адна асада — Сямён Пазняк.",
+      "en": "The inventory says two Siemion Poźniaks lived in Liwia and one of them moved into Kuncewicz’s holding. And indeed, the inventory of Kuncewicz’s manor lists a single holding in Liwia: Siemion Poźniak."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1768",
+     "source": "LVIA, книга Главного трибунала ВКЛ, акт D, л. 180, кадр 120738",
+     "tag": {
+      "ru": "Войт Боровой",
+      "be": "Войт Баровай",
+      "en": "The reeve of Borowa"
+     },
+     "text": {
+      "ru": "Хведор Юхович в деревне Боровая записан с пометкой «Wóyt» — он был войтом деревни.",
+      "be": "Хвёдар Юховіч у вёсцы Баровая запісаны з пазнакай «Wóyt» — ён быў войтам вёскі.",
+      "en": "Chwiedor Juchowicz of the village of Borowa is recorded with the note “Wóyt”: he was the village reeve."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1768",
+     "source": "LVIA, книга Главного трибунала ВКЛ, акт D, л. 180, кадр 120738",
+     "tag": {
+      "ru": "Три коня и четыре вола",
+      "be": "Тры коні і чатыры валы",
+      "en": "Three horses and four oxen"
+     },
+     "text": {
+      "ru": "Больше всех скота в Боровой у Самуся Шишковца (осада 31): три коня и четыре вола. У многих соседей — один вол или скот не указан вовсе.",
+      "be": "Больш за ўсіх жывёлы ў Баровай у Самуся Шышкаўца (асада 31): тры коні і чатыры валы. У многіх суседзяў — адзін вол або жывёла не пазначана зусім.",
+      "en": "Samuś Szyszkowiec of Borowa (holding 31) had the most livestock: three horses and four oxen. Many of his neighbours had a single ox or no livestock listed at all."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1765",
+     "source": "LVIA, книга Главного трибунала ВКЛ, акт C, лл. 172об–173, кадры 120543–120547",
+     "tag": {
+      "ru": "От восхода до заката",
+      "be": "Ад усходу да захаду",
+      "en": "From sunrise to sunset"
+     },
+     "text": {
+      "ru": "Шесть тяглых дворов Мошницы отрабатывали панщину два дня в неделю с каждого двора, весной пахали ещё по два дня, бороновали по четыре, на жатву давали по человеку и ночью несли стражу «dla ognia». Работать полагалось «от восхода до заката солнца».",
+      "be": "Шэсць цяглых двароў Мошніцы адпрацоўвалі паншчыну два дні на тыдзень з кожнага двара, вясной аралі яшчэ па два дні, баранавалі па чатыры, на жніво давалі па чалавеку і ўначы неслі варту «dla ognia». Працаваць належала «ад усходу да захаду сонца».",
+      "en": "The six draught-labour households of Mošnica owed two days of corvée a week each, two more days of spring ploughing, four days of harrowing, one person for the harvest and a night watch “dla ognia” (against fire). Work lasted “from sunrise to sunset”."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1768",
+     "source": "LVIA, книга Главного трибунала ВКЛ, акт D, л. 178–178об, кадры 120707–120720",
+     "tag": {
+      "ru": "Броварня и сад",
+      "be": "Бровар і сад",
+      "en": "A brewery and an orchard"
+     },
+     "text": {
+      "ru": "При дворе фольварка Рудица стояли броварня с котлом, солодовня, пекарня и бондарня; рядом — пять огородов и сад с грушами и яблонями.",
+      "be": "Пры двары фальварка Рудзіца стаялі бровар з катлом, саладоўня, пякарня і бандарня; побач — пяць агародаў і сад з грушамі і яблынямі.",
+      "en": "The Rudzica manor had a brewery with a copper, a malt house, a bakery and a cooperage, with five kitchen gardens and an orchard of pears and apples."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1768",
+     "source": "LVIA, книга Главного трибунала ВКЛ, акт D, л. 179, кадр 120724",
+     "tag": {
+      "ru": "Два каплуна",
+      "be": "Два капуны",
+      "en": "Two capons"
+     },
+     "text": {
+      "ru": "В птичнике фольварка — 12 старых гусей и 2 гусака, 18 молодых гусей, 6 уток и 2 селезня, 23 утёнка, 6 старых кур, 32 молодых и два каплуна.",
+      "be": "У птушніку фальварка — 12 старых гусей і 2 гусакі, 18 маладых гусей, 6 качак і 2 качары, 23 качаняты, 6 старых курэй, 32 маладыя і два капуны.",
+      "en": "The manor poultry yard held 12 old geese and 2 ganders, 18 young geese, 6 ducks and 2 drakes, 23 ducklings, 6 old hens, 32 young ones and two capons."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1768",
+     "source": "LVIA, книга Главного трибунала ВКЛ, акт D, кадр 120828",
+     "tag": {
+      "ru": "Три корчмы",
+      "be": "Тры карчмы",
+      "en": "Three taverns"
+     },
+     "text": {
+      "ru": "К аренде Рудицы относились три корчмы: с мельницей под самим двором, с мельницей в деревне Рудица и третья в другой деревне — вместе с землями, сенокосами и ставами.",
+      "be": "Да арэнды Рудзіцы належалі тры карчмы: з млынам пад самым дваром, з млынам у вёсцы Рудзіца і трэцяя ў іншай вёсцы — разам з землямі, сенажацямі і ставамі.",
+      "en": "The Rudzica lease included three taverns — one with a mill by the manor itself, one with a mill in the village of Rudzica and a third in another village — together with lands, hayfields and ponds."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1768",
+     "source": "LVIA, книга Главного трибунала ВКЛ, акт A, л. 109об–110, кадры 120450–120459",
+     "tag": {
+      "ru": "Деревня Валахановичей",
+      "be": "Вёска Валахановічаў",
+      "en": "A village of Wałachanowiczes"
+     },
+     "text": {
+      "ru": "В деревне Рудица 9 из 49 дворов записаны под фамилией Валаханович; она есть там и в ревизской сказке 1795 года.",
+      "be": "У вёсцы Рудзіца 9 з 49 двароў запісаны пад прозвішчам Валахановіч; яно ёсць там і ў рэвізскай казцы 1795 года.",
+      "en": "In the village of Rudzica 9 of the 49 households were recorded as Wałachanowicz; the name is still there in the revision list of 1795."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "LVIA, фонд / опись / дело не установлены (книга записей Главного трибунала ВКЛ, облята 18.I.1782)",
+     "doc": "Акт A, «Akt Inwentarza Wsi y Zaścianków Rudzickich do Klucza Starzyńskiego należących»: держатели по деревням и застенкам; составил Franciszek Umiechowski, судья земский минский, 17.X.1768; обора фольварка.",
+     "years": "1768",
+     "leaves": "лл. 108–110об; кадры 120404–120509",
+     "records": "жители 233",
+     "link": ""
+    },
+    {
+     "code": "LVIA, фонд / опись / дело не установлены (книга записей Главного трибунала ВКЛ, облята 18.I.1782)",
+     "doc": "Акт B, ордынанс князей Воронецких койдановскому эконому о передаче Рудицы Пшистановскому. Крестьян нет.",
+     "years": "1768",
+     "leaves": "лл. 171–171об; кадры 120513–120527",
+     "records": "без поимённого списка",
+     "link": ""
+    },
+    {
+     "code": "LVIA, фонд / опись / дело не установлены (книга записей Главного трибунала ВКЛ, облята 18.I.1782)",
+     "doc": "Акт C, «Inwentarz Podawczy Sześciu Chłopów Ciągłych we wsi Mosznicy»: шесть тяглых дворов и их повинности; подписал Dominik Szulc, эконом графства Койдановского, Койданов, 4.V.1765.",
+     "years": "1765",
+     "leaves": "лл. 172–173; кадры 120531–120556",
+     "records": "жители 6",
+     "link": ""
+    },
+    {
+     "code": "LVIA, фонд / опись / дело не установлены (книга записей Главного трибунала ВКЛ, облята 18.I.1782)",
+     "doc": "Акт D, инвентарь фольварка Рудица: строения, утварь, скот, засев 1768 г., деревни Боровая (48 осад), Лучицы (21), Ливья и семь застенков; составил Umiechowski 17.X.1768, подан Andrzej Gineyt Kuncewicz, мостовничий ошмянский; коннотация в минском гродском суде 5.IX.1775.",
+     "years": "1768",
+     "leaves": "лл. 174–183об; кадры 120600–120854",
+     "records": "жители 124",
+     "link": ""
+    },
+    {
+     "code": "LVIA, фонд / опись / дело не установлены (книга записей Главного трибунала ВКЛ, облята 18.I.1782)",
+     "doc": "Акт E, подавчий лист Умеховского о вводе Михала Пшистановского во владение Рудицей (Рудица, 17.X.1768).",
+     "years": "1768",
+     "leaves": "лл. 189–190об; кадры 121114–121144",
+     "records": "без поимённого списка",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/rdi-1768-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/rdi-1768/zhiteli.csv"
+    }
+   ],
+   "year": "1768",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "zaścianek Kostryczowszczyzna"
+    ],
+    "main": [
+     "zaścianek Kostryczowszczyzna"
+    ]
+   },
+   "findKeys": {
+    "mine": [
+     "Кострыч"
+    ],
+    "all": [
+     "Зубрев",
+     "Гуданов",
+     "Буховщ",
+     "Межанов",
+     "Остров",
+     "Мосищ",
+     "Комаровщ",
+     "Криповщ",
+     "Полонев",
+     "Вейнидов",
+     "Wonidow",
+     "Рудиц",
+     "Волк",
+     "Ливь",
+     "Борова",
+     "Лучиц",
+     "Кострыч",
+     "Новиковщ",
+     "Гаевщ",
+     "Дубровщ",
+     "Дубовщ",
+     "Строчан",
+     "Strzeclan",
+     "Томашевщ",
+     "Шабунев",
+     "Колодеев"
+    ]
+   },
+   "siblings": [
+    "zubrevicy",
+    "hudanauscyna",
+    "buchauscyna",
+    "miazanauka",
+    "vostrau-rudzica",
+    "masiscy",
+    "kamarouscyna",
+    "krypauscyna",
+    "palanievicy",
+    "viejnidauscyna",
+    "rudzica-vioska",
+    "vouka",
+    "liuje",
+    "baravaja-rudzica",
+    "lucycy",
+    "kostrycauscyna",
+    "navikouscyna-rudzica",
+    "hajeuscyna",
+    "dubrouscyna-rudzica",
+    "stracany",
+    "tamaseuscyna",
+    "sabuneuka",
+    "kaladziejeuscyna"
+   ],
+   "srcYear": null,
+   "leavesWord": {
+    "ru": "лл.",
+    "be": "лл.",
+    "en": "ff."
+   },
+   "catCol": "Населённый пункт",
+   "placeInfo": {
+    "as": "zaścianek Kostryczowszczyzna",
+    "match": "Кострычевщина (Kostryczewszczyzna) метрик Рудицы",
+    "status": "",
+    "leaves": "",
+    "prev": "",
+    "link": ""
+   }
+  }
+ ]
+}

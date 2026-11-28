@@ -101,7 +101,7 @@
   if (!docs.length) return;
 
   /* вкладки документов */
-  const tabName = (d) => (d.tab ? `${pick(d.tab)} ${d.year}` : d.type === 'inventory' ? `${L3('Инвентарь', 'Інвентар', 'Inventory')} ${d.year}` : `${L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year}`);
+  const tabName = (d) => (d.asName ? `${d.type === 'inventory' ? L3('Инвентарь', 'Інвентар', 'Inventory') : L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year} · ${pick(d.asName)}` : d.tab ? `${pick(d.tab)} ${d.year}` : d.type === 'inventory' ? `${L3('Инвентарь', 'Інвентар', 'Inventory')} ${d.year}` : `${L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year}`);
   let cur = docs[docs.length - 1], page = 0, recs = [], itogi = [], fams = [], dvory = [];
   $('rev-sec').hidden = false;
   if (docs.length > 1) {
@@ -127,7 +127,7 @@
     const main = isMain(d, r);
     const x = { id: r.ID, ok: isChecked(r), place: r['Населённый пункт'] || '', hh: main ? r['Двор'] || '' : '', cat: main ? r['Категория'] || (d.catCol ? r[d.catCol] : '') || '' : L3('упомянуты в документе', 'згаданыя ў дакуменце', 'named in the document'),
       raw: r['Как написано'] || '', name: [r['Имя (польск.)'], r['Фамилия (в записи)']].filter(Boolean).join(' '), famR: r['Фамилия двора (рус.)'] || '',
-      rel: [r['Отношение к главе'], r['Сем. положение']].filter(Boolean).join(', '), info: r['Сведения'] || '', age: r['Возраст'] || '', sex: r['Пол'] || '', s: [r['Лист'] && L3('л. ', 'л. ', 'f. ') + r['Лист'], r['Кадр / снимок'] && L3('кадр ', 'кадр ', 'fr. ') + r['Кадр / снимок'], r['Стр. инв.'] && L3('с. ', 'с. ', 'p. ') + r['Стр. инв.']].filter(Boolean).join(' · '), main };
+      rel: [r['Отношение к главе'], r['Сем. положение']].filter(Boolean).join(', '), info: r['Сведения'] || '', age: r['Возраст'] || '', sex: r['Пол'] || '', s: [r['Лист'] && L3('л. ', 'л. ', 'f. ') + r['Лист'], (r['Кадр / снимок'] || r['Кадр']) && L3('кадр ', 'кадр ', 'fr. ') + (r['Кадр / снимок'] || r['Кадр']), r['Стр. инв.'] && L3('с. ', 'с. ', 'p. ') + r['Стр. инв.']].filter(Boolean).join(' · '), main };
     x.words = words([x.raw, x.name, x.famR, x.rel, x.info].join(' '));
     return x;
   };
@@ -140,7 +140,7 @@
 
   async function setDoc() {
     const d = cur, inv = d.type === 'inventory', lst = d.type === 'list';
-    $('rev-title').textContent = `${pick(d.title)} · ${d.year}`;
+    $('rev-title').textContent = `${pick(d.title)} · ${d.year}${d.asName ? ` · ${L3('здесь записано как', 'тут запісана як', 'recorded here as')} ${pick(d.asName)}` : ''}`;
     /* о документе */
     const pi = d.placeInfo;
     const sibs = (d.siblings || []).filter((x) => x !== v.id).map((x) => vills.find((y) => y.id === x)).filter(Boolean);
@@ -198,21 +198,21 @@
     if (dvory.length) {
       $('dv-sum').textContent = `${L3('Записи дворов дословно', 'Запісы двароў даслоўна', 'Household entries verbatim')} (${dvory.length})`;
       const CNT = dvory.some((r) => r['Всего душ (источник)'] || r['Взрослых']); /* инвентарь Дукоры: взрослые, сыновья, дочери */
-      const GR = CNT ? 'Души' : ['Графы (земля, скот, повинности)', 'Сведения'].find((k) => dvory.some((r) => r[k])), PV = Object.keys(dvory[0]).find((k) => /^В инвентаре/.test(k) && dvory.some((r) => r[k]));
+      const GR = CNT ? 'Души' : ['Графы (земля, скот, повинности)', 'Сведения'].find((k) => dvory.some((r) => r[k])), PV = Object.keys(dvory[0]).find((k) => /^(В инвентаре|Та же фамилия)/.test(k) && dvory.some((r) => r[k]));
       const gr = !!GR, pv = !!PV;
-      const lf = (r) => [r['Лист'], r['Кадр / снимок'] && L3('кадр ', 'кадр ', 'fr. ') + r['Кадр / снимок'], r['Стр. инв.'] && L3('с. ', 'с. ', 'p. ') + r['Стр. инв.']].filter(Boolean).join(' · ');
+      const lf = (r) => [r['Лист'], (r['Кадр / снимок'] || r['Кадр']) && L3('кадр ', 'кадр ', 'fr. ') + (r['Кадр / снимок'] || r['Кадр']), r['Стр. инв.'] && L3('с. ', 'с. ', 'p. ') + r['Стр. инв.']].filter(Boolean).join(' · ');
       $('dv-head').innerHTML = `<tr><th>${esc(L3('Двор', 'Двор', 'Household'))}</th><th>${esc(L3('Глава', 'Гаспадар', 'Head'))}</th><th>${esc(L3('Запись в инвентаре', 'Запіс у інвентары', 'Entry in the inventory'))}</th>${gr ? `<th>${esc(GR === 'Души' ? L3('Взрослых · сыновей · дочерей = всего', 'Дарослых · сыноў · дачок = усяго', 'Adults · sons · daughters = total') : GR === 'Сведения' ? L3('Сведения', 'Звесткі', 'Notes') : L3('Земля, скот, повинности', 'Зямля, жывёла, павіннасці', 'Land, livestock, dues'))}</th>` : ''}${pv ? `<th>${esc(PV.replace(/ \(.*\)$/, ''))}</th>` : ''}<th>${esc(L3('Лист', 'Ліст', 'Folio'))}</th></tr>`;
       $('dv-body').innerHTML = dvory.map((r) => `<tr><td class="num">${esc(r['Двор'])}</td><td class="nowrap">${esc(r['Глава (норм.)'] || r['Глава'])}${r['Категория'] ? `<span class="hhn">${esc(r['Категория'])}</span>` : ''}</td><td class="raw">${esc(r['Запись (дословно)'] || r['Запись (как в источнике)'])}</td>${gr ? `<td style="font-size:12px">${esc(GR === 'Души' ? [r['Взрослых'], r['Сыновей'], r['Дочерей']].map((x) => x || '–').join(' · ') + (r['Всего душ (источник)'] ? ' = ' + r['Всего душ (источник)'] : '') : r[GR])}</td>` : ''}${pv ? `<td style="font-size:12px">${esc(r[PV])}</td>` : ''}<td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(lf(r))}</td></tr>`).join('');
     }
     /* описания из инвентаря (корчмы, повинности, доходы) — общие для всего документа */
     let op = [];
-    if (inv && d.csv.opisaniya) { try { op = (await fromSheet(d, 'Описания', 'Заголовок (дословно)', d.csv.opisaniya)).filter((r) => !d.filter.year || r['Год'] === d.filter.year); } catch (e) {} }
+    if (inv && d.csv.opisaniya) { try { op = (await fromSheet(d, 'Описания', 'Год', d.csv.opisaniya)).filter((r) => !r['Год'] || r['Год'] === String(d.filter.year || d.year)); } catch (e) {} }
     if (d !== cur) return;
     $('opis').hidden = !op.length;
     if (op.length) {
       $('op-sum').textContent = `${L3('Описания в инвентаре: корчмы, повинности, доходы', 'Апісанні ў інвентары: карчмы, павіннасці, даходы', 'Descriptions in the inventory: taverns, dues, income')} (${op.length})`;
       $('op-head').innerHTML = `<tr><th>${esc(L3('Заголовок в инвентаре', 'Загаловак у інвентары', 'Heading in the inventory'))}</th><th>${esc(L3('Содержание', 'Змест', 'Contents'))}</th><th>${esc(L3('Стр.', 'С.', 'P.'))}</th></tr>`;
-      $('op-body').innerHTML = op.map((r) => `<tr><td class="raw">${esc(r['Заголовок (дословно)'])}</td><td style="font-size:13px">${esc(r['Содержание (кратко)'])}${r['Имена'] ? `<span class="hhn">${esc(r['Имена'])}</span>` : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r['Стр. инв.'])}</td></tr>`).join('');
+      $('op-body').innerHTML = op.map((r) => `<tr><td class="raw">${esc(r['Заголовок (дословно)'] || [r['Тип'], r['Акт'] && L3('акт ', 'акт ', 'act ') + r['Акт']].filter(Boolean).join(' · '))}</td><td style="font-size:13px">${esc(r['Содержание (кратко)'] || r['Содержание'])}${r['Имена'] ? `<span class="hhn">${esc(r['Имена'])}</span>` : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r['Стр. инв.'] || (r['Кадр'] ? L3('кадр ', 'кадр ', 'fr. ') + r['Кадр'] : ''))}</td></tr>`).join('');
     }
     /* фамилии */
     $('fams').hidden = !fams.length;

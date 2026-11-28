@@ -16,6 +16,21 @@
   "parish": "dukora-ilinskaja",
   "revisions": [
    {
+    "key": "duk-1745",
+    "year": 1745,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1745",
+     "be": "інв. 1745",
+     "en": "inv. 1745"
+    },
+    "state": "indexed",
+    "n": 169,
+    "households": 28,
+    "m": 94,
+    "f": 75
+   },
+   {
     "key": "lsl-rev-1795",
     "year": 1795,
     "kind": "rev",
@@ -27,7 +42,7 @@
    }
   ],
   "page": true,
-  "alt": "Логовская Слобода Логаўская Слабада Łohowska Łohaŭskaja Słabada Луговая Слобода Лугавая Слабада Luhavaja Slabada",
+  "alt": "Логовская Слобода Логаўская Слабада Łohowska Łohaŭskaja Słabada Луговая Слобода Лугавая Слабада Luhavaja Slabada Марцибилишки Марцыбілішкі Marcybiliški Marcybieliszki",
   "owner": {
    "year": 1795,
    "ru": "полковник Сафрон (Францишек) Ошторп",
@@ -2372,6 +2387,21 @@
     "f": 0
    },
    {
+    "key": "rdi-1765",
+    "year": 1765,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
     "key": "koj-inv-1792",
     "year": 1792,
     "kind": "inv",
@@ -2403,7 +2433,7 @@
    }
   ],
   "page": true,
-  "alt": "Мошница Мошніца Mošnica Mosznica Мошница",
+  "alt": "Мошница Мошніца Mošnica Mosznica Мошница wieś Mosznica",
   "owner": {
    "year": 1721,
    "ru": "Радзивиллы",
@@ -8415,41 +8445,6 @@
   "alt": "Моторово Матарова Matarova Matarowa Матарова"
  },
  {
-  "id": "marcybiliski",
-  "name": {
-   "ru": "Марцибилишки",
-   "be": "Марцыбілішкі",
-   "en": "Marcybiliški"
-  },
-  "kind": {
-   "ru": "деревня",
-   "be": "вёска",
-   "en": "village"
-  },
-  "lat": 53.782662,
-  "lng": 27.847562,
-  "parish": "dukora-ilinskaja",
-  "revisions": [
-   {
-    "key": "duk-1745",
-    "year": 1745,
-    "kind": "inv",
-    "label": {
-     "ru": "инв. 1745",
-     "be": "інв. 1745",
-     "en": "inv. 1745"
-    },
-    "state": "indexed",
-    "n": 169,
-    "households": 28,
-    "m": 94,
-    "f": 75
-   }
-  ],
-  "page": true,
-  "alt": "Марцибилишки Марцыбілішкі Marcybiliški Marcybieliszki часть Луговой Слободы частка Лугавой Слабады part of Luhavaja Słabada"
- },
- {
   "id": "turec",
   "name": {
    "ru": "Турец",
@@ -8553,6 +8548,811 @@
   ],
   "page": true,
   "alt": "Пяски Пяскі Piaski Piaski"
+ },
+ {
+  "id": "zubrevicy",
+  "name": {
+   "ru": "Зубревичи",
+   "be": "Зубрэвічы",
+   "en": "Zubrevičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.510259,
+  "lng": 27.061177,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 50,
+    "households": 50,
+    "m": 49,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Зубревичи Зубрэвічы Zubrevičy Zubrewicki zaścianek"
+ },
+ {
+  "id": "hudanauscyna",
+  "name": {
+   "ru": "Гудановщина (Большая и Малая)",
+   "be": "Гуданаўшчына (Вялікая і Малая)",
+   "en": "Hudanaŭščyna (Vialikaja i Małaja)"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 13,
+    "m": 12,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Гудановщина (Большая и Малая) Гуданаўшчына (Вялікая і Малая) Hudanaŭščyna (Vialikaja i Małaja) Hudanowszczyzna Wielka Hudanowszczyzna Mała"
+ },
+ {
+  "id": "buchauscyna",
+  "name": {
+   "ru": "Буховщина",
+   "be": "Бухаўшчына",
+   "en": "Buchaŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.692753,
+  "lng": 27.052843,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 14,
+    "households": 14,
+    "m": 14,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Буховщина Бухаўшчына Buchaŭščyna Buchowszczyzna Буровщина (вероятно) Бураўшчына (верагодна) Buraŭščyna (probably)"
+ },
+ {
+  "id": "miazanauka",
+  "name": {
+   "ru": "Межановка",
+   "be": "Мяжанаўка",
+   "en": "Miažanaŭka"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.532332,
+  "lng": 26.993822,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 5,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Межановка Мяжанаўка Miažanaŭka Mieżanowka Старая Мезеновка Старая Мезенаўка Staraja Miezienaŭka"
+ },
+ {
+  "id": "vostrau-rudzica",
+  "name": {
+   "ru": "Остров",
+   "be": "Востраў",
+   "en": "Vostraŭ"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.579679,
+  "lng": 26.994313,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Остров Востраў Vostraŭ Ostrow"
+ },
+ {
+  "id": "masiscy",
+  "name": {
+   "ru": "Мосищи",
+   "be": "Масішчы",
+   "en": "Masiščy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.595736,
+  "lng": 27.003065,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 10,
+    "m": 10,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Мосищи Масішчы Masiščy Mosciszcze Мостище Масцішча Mascišča"
+ },
+ {
+  "id": "kamarouscyna",
+  "name": {
+   "ru": "Комаровщина",
+   "be": "Камароўшчына",
+   "en": "Kamaroŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.601871,
+  "lng": 27.10465,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 15,
+    "m": 15,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Комаровщина Камароўшчына Kamaroŭščyna Komarowszczyzna"
+ },
+ {
+  "id": "krypauscyna",
+  "name": {
+   "ru": "Криповщина",
+   "be": "Крыпаўшчына",
+   "en": "Krypaŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.64666,
+  "lng": 27.101358,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": 8,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Криповщина Крыпаўшчына Krypaŭščyna Krypowszczyzna Клыповщина (возможно) Клыпаўшчына (магчыма) Kłypaŭščyna (possibly)"
+ },
+ {
+  "id": "palanievicy",
+  "name": {
+   "ru": "Полоневичи",
+   "be": "Паланевічы",
+   "en": "Pałanievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.631302,
+  "lng": 26.930859,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 29,
+    "households": 29,
+    "m": 28,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Полоневичи Паланевічы Pałanievičy Połoniewicze"
+ },
+ {
+  "id": "viejnidauscyna",
+  "name": {
+   "ru": "Вейнидовщина",
+   "be": "Вейнідаўшчына",
+   "en": "Viejnidaŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Вейнидовщина Вейнідаўшчына Viejnidaŭščyna Wonidowszczyzna"
+ },
+ {
+  "id": "rudzica-vioska",
+  "name": {
+   "ru": "Рудица",
+   "be": "Рудзіца",
+   "en": "Rudzica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.656569,
+  "lng": 27.062377,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 71,
+    "households": 56,
+    "m": 55,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Рудица Рудзіца Rudzica wieś Rudzice zaścianek Borowies(?) [K]siuchol(?) Старая Рудица Старая Рудзіца Staraja Rudzica"
+ },
+ {
+  "id": "vouka",
+  "name": {
+   "ru": "Волка",
+   "be": "Воўка",
+   "en": "Voŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.6604,
+  "lng": 26.97719,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": 9,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Волка Воўка Voŭka wieś Wołtka"
+ },
+ {
+  "id": "liuje",
+  "name": {
+   "ru": "Ливья",
+   "be": "Ліўе",
+   "en": "Liŭje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.588341,
+  "lng": 26.918535,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 12,
+    "m": 11,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Ливья Ліўе Liŭje wieś Liwia"
+ },
+ {
+  "id": "baravaja-rudzica",
+  "name": {
+   "ru": "Боровая",
+   "be": "Баравая",
+   "en": "Baravaja"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.673237,
+  "lng": 27.006218,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 49,
+    "households": 48,
+    "m": 45,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Боровая Баравая Baravaja wieś Borowa Боровое Баравое Baravoje"
+ },
+ {
+  "id": "lucycy",
+  "name": {
+   "ru": "Лучицы",
+   "be": "Лучыцы",
+   "en": "Łučycy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.682727,
+  "lng": 26.936638,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 21,
+    "households": 21,
+    "m": 20,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Лучицы Лучыцы Łučycy wieś Łuczyce"
+ },
+ {
+  "id": "kostrycauscyna",
+  "name": {
+   "ru": "Кострычевщина",
+   "be": "Кострычаўшчына",
+   "en": "Kostryčaŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 7,
+    "m": 8,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Кострычевщина Кострычаўшчына Kostryčaŭščyna zaścianek Kostryczowszczyzna"
+ },
+ {
+  "id": "navikouscyna-rudzica",
+  "name": {
+   "ru": "Новиковщина",
+   "be": "Навікоўшчына",
+   "en": "Navikoŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Новиковщина Навікоўшчына Navikoŭščyna zaścianek Nowikowszczyzna"
+ },
+ {
+  "id": "hajeuscyna",
+  "name": {
+   "ru": "Гаевщина",
+   "be": "Гаеўшчына",
+   "en": "Hajeŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Гаевщина Гаеўшчына Hajeŭščyna zaścianek Haiewszczyzna"
+ },
+ {
+  "id": "dubrouscyna-rudzica",
+  "name": {
+   "ru": "Дубровщина",
+   "be": "Дуброўшчына",
+   "en": "Dubroŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": 9,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Дубровщина Дуброўшчына Dubroŭščyna zaścianek Dubowszczyzna"
+ },
+ {
+  "id": "stracany",
+  "name": {
+   "ru": "Строчаны",
+   "be": "Страчаны",
+   "en": "Stračany"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.664109,
+  "lng": 26.952141,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 11,
+    "households": 11,
+    "m": 10,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Строчаны (?) Страчаны (?) Stračany (?) zaścianek Strzeclany(?)"
+ },
+ {
+  "id": "tamaseuscyna",
+  "name": {
+   "ru": "Томашевщина",
+   "be": "Тамашэўшчына",
+   "en": "Tamašeŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Томашевщина Тамашэўшчына Tamašeŭščyna zaścianek Tomaszewszczyzna"
+ },
+ {
+  "id": "sabuneuka",
+  "name": {
+   "ru": "Шабуневка",
+   "be": "Шабунеўка",
+   "en": "Šabunieŭka"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.638092,
+  "lng": 26.972548,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Шабуневка Шабунеўка Šabunieŭka zaścianek Szobuniowka"
+ },
+ {
+  "id": "kaladziejeuscyna",
+  "name": {
+   "ru": "Колодеевщина",
+   "be": "Каладзееўшчына",
+   "en": "Kaładziejeŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.592646,
+  "lng": 26.995994,
+  "parish": "rudzica",
+  "revisions": [
+   {
+    "key": "rdi-1768",
+    "year": 1768,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1768",
+     "be": "інв. 1768",
+     "en": "inv. 1768"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Колодеевщина Каладзееўшчына Kaładziejeŭščyna zaścianek Kołodzieiowszczyzna"
  },
  {
   "id": "sapatnica",
