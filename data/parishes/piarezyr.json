@@ -1,0 +1,64 @@
+{
+ "id": "piarezyr",
+ "name": {
+  "ru": "Пережир",
+  "be": "Пярэжыр",
+  "en": "Piarežyr"
+ },
+ "church": {
+  "ru": "Пережирская церковь, униатская · Игуменский уезд",
+  "be": "Пярэжырская царква, уніяцкая · Ігуменскі павет",
+  "en": "Church of Piarežyr, Uniate · Ihumien district"
+ },
+ "rite": "east",
+ "panorama": "img/piarezyr-panorama.webp",
+ "description": {
+  "ru": "Униатский приход в селе Пережир Игуменского уезда. Индекс метрической книги 1783–1792 годов (НИАБ, ф. 136, оп. 13, д. 1134): крещения, браки и погребения. Книга на польском языке, записи переданы как написаны.",
+  "be": "Уніяцкая парафія ў сяле Пярэжыр Ігуменскага павета. Індэкс метрычнай кнігі 1783–1792 гадоў (НГАБ, ф. 136, воп. 13, спр. 1134): хрышчэнні, шлюбы і пахаванні. Кніга на польскай мове, запісы перададзены як напісаны.",
+  "en": "The Uniate parish of the village of Piarežyr, Ihumien district. Index of the metrical book of 1783–1792 (NHAB, f. 136, op. 13, d. 1134): baptisms, marriages and burials. The book is in Polish; records are transcribed as written."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/piarezyr/kreshchenija.csv",
+  "braki": "data/parishes/piarezyr/braki.csv",
+  "pogrebenija": "data/parishes/piarezyr/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/piarezyr-1783-1792-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/piarezyr-1783-1792.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/piarezyr/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/piarezyr/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/piarezyr/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "метрическая книга 1783–1792",
+  "be": "метрычная кніга 1783–1792",
+  "en": "metrical book 1783–1792"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1134",
+   "years": "1783–1792",
+   "records": "крещения 175, браки 56, погребения 53",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-WQ6J-8?i=620&groupId=4158550&lang=ru"
+  }
+ ],
+ "alt": "Пережир Пярэжыр Piarežyr Pereżyr Пярэжара Пережирская церковь",
+ "sheet": "1DE2NavMGCWkw7zis3q_zgk09iYePY2IU-4zoBofjcd8"
+}

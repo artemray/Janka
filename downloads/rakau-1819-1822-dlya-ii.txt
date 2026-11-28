@@ -1,0 +1,62 @@
+# Раков — базилианская униатская церковь · Минский уезд
+# Индекс метрических записей 1819–1822. Проект «Янка | Janka».
+
+Как пользоваться: загрузите этот файл в Claude, ChatGPT или другой ИИ и задавайте вопросы,
+например: «Найди все браки 1819–1822 годов и посчитай, из каких деревень были женихи и невесты».
+
+Что внутри: три таблицы в формате CSV (разделитель — запятая).
+- Крещения: дата (ГГГГ-ММ-ДД), пол (С — сын, Д — дочь), имя ребёнка, родители, фамилия как в книге,
+  деревня, восприемники (кумовья).
+- Браки: жених и невеста (М — молодой/ая, В — вдовец/вдова, Д — девица), откуда, свидетели.
+- Погребения: умерший, возраст, деревня.
+- «Лист»: номер дела и лист или кадр, напр. «НИАБ 136-13-1363, л. 106» — архив, фонд-опись-дело и лист.
+- «(?)» — неуверенное чтение. Имена даны так, как в книге: по-польски, по-русски или в обеих формах.
+
+## Крещения
+№,Лист,Дата,Год,Пол,Имя ребёнка,Имя при миропомазании,Отец,Мать,Фамилия (как в книге),Деревня / откуда кумовья,Восприемник,Восприемница,Дата рождения
+
+## Браки
+№,Лист,Дата,Год,Жених,Отец жениха,Жених: М/В,Невеста,Отец невесты,Невеста: Д/В,Жених откуда,Невеста откуда,Свидетели,Священник
+1,"НИАБ 136-13-1363, л. 106",1819-01-26,1819,Antoni Romańczyk(?),,М,Helena Macewaliszewna(?),,Д,Gierwiel (= Гервели),Gierwiel (= Гервели),Antoni Kosinkiewicz(?) (Gierwiel); Mikołay Kuźmicki (Gierwiel),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+2,"НИАБ 136-13-1363, л. 106",1819-02-02,1819,Stanisław Szmiga(?),,М,Anna Owsienówna(?),,Д,Burdyn(?) (в тексте z Burdynia),Konieszczyzna(?),Jan Szynkiewicz (Burdyn); Miron Cieślak(?) (Żuków(?)),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+3,"НИАБ 136-13-1363, л. 106",1819-02-02,1819,Ignacy Sterban(?),,М,Prakseda Syczówna(?),,Д,Girewicze(?),Peliksze(?),Andrzej Dudarczyk (Girewicze); Grzegorz Hurban (Girewicze),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+4,"НИАБ 136-13-1363, л. 106",1819-02-09,1819,Michał Macewalik,,М,Maryanna Kuźmicka(?),,В,Buruny(?) (в тексте z Burun),Moniaki(?) (в тексте z Moniak),Łukasz Macewalik (Buruny); Stefan Macewalik (Moniaki(?)),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+5,"НИАБ 136-13-1363, л. 106об",1819-02-09,1819,Jan Hurban,,М,Anna Wiśniakówna(?),,?,zaśc. Bahdanowo(?),Peliksze(?),Cyprian Hurban (Girewicze(?)); Ignacy Adamowicz (Bahdanowo(?)),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+6,"НИАБ 136-13-1363, л. 106об",1819-02-09,1819,Karpiniej Ludzyk(?),,М,Agafia Harniczówna(?),,Д,Gierwiel (= Гервели),zaśc. Bahdanowo(?),Hieronim(?) Hurban (Gierwiel); Bazyli Żukowski (Buchwałowszczyzna(?)),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+7,"НИАБ 136-13-1363, л. 106об",1819-02-09,1819,Mikołay Łapszewicz(?),,М,Rozalia Łapszewiczówna(?),,Д,Wielka wieś,Wielka wieś,Jan Dobrowolski (Wielka wieś); Jan Klincewicz(?) (Wielka wieś),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+8,"НИАБ 136-13-1363, л. 106об",1819-04-27,1819,Stefan Bień,,В,Maryanna Kawalewska(?),,Д,Azakowszczyzna(?),Wielka wieś,Kasper Żołtek(?) (Azakowszczyzna(?)); Leon Żołtek(?) (Azakowszczyzna(?)),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+9,"НИАБ 136-13-1363, л. 106об",1819-05-13,1819,Eliasz Pakuchowicz(?),,В,Matrona Pakuchowa(?),,В,Azakowszczyzna(?),Azakowszczyzna(?),Augustyn Żołtek(?) (Azakowszczyzna(?)); Onufry Bilczuk(?) (Azakowszczyzna(?)),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+10,"НИАБ 136-13-1363, л. 107",1819-06-13,1819,Mikołay Połuchowicz(?),,М,Cecylia Dudarczykówna,,Д,Girewicze(?),Girewicze(?),Leon Pietkiewicz (Girewicze); Lucian Łapynewicz(?) (Girewicze),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+11,"НИАБ 136-13-1363, л. 107",1819-07-13,1819,Jan Borysewicz(?),,М,Anna Moysinowiczówna(?),,Д,Girewicze(?),Macewicze(?),Lucian Łapynewicz(?) (Girewicze); Cyprian Hurban (Girewicze),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+12,"НИАБ 136-13-1363, л. 107",1819-10-12,1819,Mateusz Kosinkiewicz(?),,М,Darya Klimowiczówna(?),,Д,Wielka wieś,Racowo(?) / Rakowo(?),Jan Dobrowolski (Wielka wieś); Symon Harkun(?) (Gierwiel),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+13,"НИАБ 136-13-1363, л. 107",1819-10-26,1819,Karpiniej Kawalewski(?),,М,Barbara Zdanowiczówna,,Д,Macewicze(?),Macewicze(?),Leon Kozerka(?) (Macewicze(?)); Stefan Bień (Azakowszczyzna(?)),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+14,"НИАБ 136-13-1363, л. 107",1819-11-02,1819,Łukasz Hurban,,М,Agrypina Kosinkiewiczówna(?),,Д,zaśc. Bahdanowo(?),Gierwiel (= Гервели),Hieronim(?) Hurban (Gierwiel); Cyprian Hurban (Girewicze(?)),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+15,"НИАБ 136-13-1363, л. 107об",1819-11-02,1819,Teodor Okulik(?),,В,Katarzyna Szczasnówna(?),,Д,Burdyn(?),Burdyn(?),Jan Kozłowski (Burdyn(?)); Józef Szczasny(?) (Burdyn(?)),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+16,"НИАБ 136-13-1363, л. 107об",1819-11-09,1819,Wincenty Żołtek(?),,М,Apolonia Bieniówna,,Д,Azakowszczyzna(?),Azakowszczyzna(?),Kasper Żołtek(?); Leon Żołtek(?) (оба Azakowszczyzna(?)),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+17,"НИАБ 136-13-1363, л. 107об",1819-11-09,1819,Antoni Wałczek(?),,М,Ludwika Dwerniówna(?),,Д,Zatyczyna (= Затычина),Zatyczyna (= Затычина),Eliasz Okulewicz(?) (Zatyczyna); Józef Mickiewicz(?) (Uhły(?)),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+18,"копии 1820 г., л. 16",1820-02-?,1820,Jan Szamanczyk,,М,Apolonia Kozarkówna(?),,Д,Gierwiel (= Гервели),Gierwiel (= Гервели),Jan Szamanczyk; Antoni Szamanczyk,"X. Barlaam Jakubowicz, ЧСВВ, парох"
+19,"копии 1820 г., л. 16",1820-02-?,1820,Filip Daszyniewicz,,М,Paraskiewa Żukowska(?),,Д,Azakowszczyzna(?),Kuczki(?),Augustyn Żołtek(?); Eliasz Kozerka,"X. Barlaam Jakubowicz, ЧСВВ, парох"
+20,"копии 1820 г., л. 16",1820-02-?,1820,Donat(?) Krasny(?),,М,Paraskiewa Daszyniewiczówna,,Д,Wielka wieś,Azakowszczyzna(?),Jan Kowalewski; Marcin Krasny,"X. Barlaam Jakubowicz, ЧСВВ, парох"
+21,"копии 1820 г., л. 16",1820-06-29,1820,Cimoch Mironowicz,,В,Rozalia Harbaczowa(?),,В,Gierwiel (= Гервели),Gierwiel (= Гервели),Lucian Daszyniewicz; Jan Sienkiewicz(?),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+22,"копии 1820 г., л. 16",1820-07-04,1820,Ignacy Słowiński,,М,Anastazja Łaniewska,,Д,м. Раков,м. Раков,Tadeusz Mazurkiewicz; Mateusz Kapitan,"X. Barlaam Jakubowicz, ЧСВВ, парох"
+23,"копии 1820 г., л. 16об",1820-07-04,1820,Antoni Stachiewicz,,М,Natalia Żukowska,,Д,Kuczki(?),Kuczki(?),Kondrat Żukowski; Jan Stachiewicz,"X. Barlaam Jakubowicz, ЧСВВ, парох"
+24,"копии 1820 г., л. 16об",1820-07-04,1820,Grzegorz Maysinowicz,,М,Paraskiewa Czaminkówna(?),,Д,Gierwiel (= Гервели),Gierwiel (= Гервели),Mikołaj Dudarczyk; Stefan Pastuchowicz (Maciewicze),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+25,"копии 1820 г., л. 16об",1820-07-11,1820,Eliasz Pietkiewicz,,М,Anna Kosienkiewiczówna(?),,Д,Gierwiel (= Гервели),Gierwiel (= Гервели),Andrzej Dudarczyk; Mikołaj Romanczyk,"X. Barlaam Jakubowicz, ЧСВВ, парох"
+26,"копии 1820 г., л. 16об",1820-07-25,1820,Mikołaj Dudarczyk,,М,Praxeda Harbaczówna(?),,Д,Gierwiel (= Гервели),Gierwiel (= Гервели),Leon Pietkiewicz; Michał Pastuchowicz,"X. Barlaam Jakubowicz, ЧСВВ, парох"
+27,"копии 1820 г., л. 16об",1820-07-25,1820,Jan Klimowicz,,М,Bogumiła Bryczkiewiczówna(?),,Д,м. Раков,м. Раков,Dominik Rudkowski; Tadeusz Mazurkiewicz; Onufry Kasperowicz,"X. Barlaam Jakubowicz, ЧСВВ, парох"
+28,"копии 1820 г., л. 16об",1820-10-24,1820,Stefan Busyło(?),,В,Teodora Maszkiewiczówna,,Д,Lichaczyn(?),Zatyczyna (= Затычина),Jan Lichaczewski; Józef Maszkiewicz,"X. Barlaam Jakubowicz, ЧСВВ, парох"
+29,"копии 1820 г., л. 17",1820-11-09,1820,Stefan Krasny,,М,Apolonia Jakimowiczówna,,Д,?,Zatyczyna (= Затычина),Jan Husarewicz(?); Bazyli Nawczyk(?),"X. Barlaam Jakubowicz, ЧСВВ, парох"
+30,"копии 1822 г., л. 66",1822-01-29,1822,Ostap Żukowski,,М,Agrypina Sierhejowa,,Д,Kuczki(?),Żuków(?),Bazyli Hackiewicz; Jan Hackiewicz (Kuczki),"X. Martynian Adamowicz, ЧСВВ, парох"
+31,"копии 1822 г., л. 66",1822-02-05,1822,Symon Kysowicz(?),,В,Anna Maszkiewiczowa(?),,В,?,Zatyczyno(?),Jan Żydowicz; Grzegorz Żydowicz,"X. Martynian Adamowicz, ЧСВВ, парох"
+32,"копии 1822 г., л. 66",1822-02-05,1822,Floryan Sienkiewicz,,В,Panna Katarzyna Łaniewska,,Д,м. Раков,м. Раков,Maciej Żyliński; Tomasz Bohdanowicz; Ignacy Leszko,"X. Martynian Adamowicz, ЧСВВ, парох"
+33,"копии 1822 г., л. 66об",1822-09-24,1822,Tomasz Zdanowicz,,М,Helena Paszkiewiczówna,,Д,Maciewicze(?),Maciewicze(?),Jan Chowicki(?) (Żuków); Andrzej Łanko(?) (Maciewicze),"X. Martynian Adamowicz, ЧСВВ, парох"
+34,"копии 1822 г., л. 66об",1822-10-08,1822,Wincenty Czarnowski,,М,Panna Maryanna Michałkiewiczówna,,Д,м. Раков,м. Раков,Andrzej Makucki(?); Onufry Kasperowicz,"X. Martynian Adamowicz, ЧСВВ, парох"
+35,"копии 1822 г., л. 66об",1822-10-08,1822,Wincenty Zienkiewicz,,М,Anna Żukówna(?),,Д,folw. Krasnowszczyzna(?),zaśc. Oltowszczyzna(?),Symon Pawłowicz (Maciewicze); Jerzy Kiersnowski (zaśc. Mawczynowszczyzna(?)),"X. Martynian Adamowicz, ЧСВВ, парох"
+36,"копии 1822 г., л. 66об",1822-11-01,1822,Janka Dubczyk(?),,М,Ulana Romanczykówna,,Д,Gierwiel (= Гервели),Gierwiel (= Гервели),Łukasz Makuryto(?); Jakub Maysinowicz(?),"X. Martynian Adamowicz, ЧСВВ, парох"
+37,"копии 1822 г., л. 66об–67",1822-11-12,1822,Piotr Daszyniewicz(?),,М,Leona Grybowska,,Д,Wielka wieś,Azakowszczyzna(?),Mateusz Kościukiewicz; Joachim Dobrowolski (Wielka wieś),"X. Martynian Adamowicz, ЧСВВ, парох"
+38,"копии 1822 г., л. 67",1822-11-12,1822,Daniel Dudarczyk,,М,Barbara Wołosewiczówna,,Д,Wielka wieś,Żuków(?),Józef Daszyniewicz; Stefan Domka (Wielka wieś),"X. Martynian Adamowicz, ЧСВВ, парох"
+39,"копии 1822 г., л. 67",1822-11-12,1822,Feliks Łojko,,М,Tekla Kotakówna(?),,Д,Maciewicze(?),Peliksze(?),Daniel Kozerka; Nicefor Waszkiewicz (Maciewicze),"X. Martynian Adamowicz, ЧСВВ, парох"
+
+## Погребения
+№,Лист,Дата,Год,Пол,Умерший,Возраст,Деревня,Дата погребения,Причина смерти,Где погребён
+

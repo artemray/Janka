@@ -1,0 +1,74 @@
+# Новый Свержень — униатская церковь · Минский уезд
+# Индекс метрических записей 1819–1823. Проект «Янка | Janka».
+
+Как пользоваться: загрузите этот файл в Claude, ChatGPT или другой ИИ и задавайте вопросы,
+например: «Найди все браки 1819–1823 годов и посчитай, из каких деревень были женихи и невесты».
+
+Что внутри: три таблицы в формате CSV (разделитель — запятая).
+- Крещения: дата (ГГГГ-ММ-ДД), пол (С — сын, Д — дочь), имя ребёнка, родители, фамилия как в книге,
+  деревня, восприемники (кумовья).
+- Браки: жених и невеста (М — молодой/ая, В — вдовец/вдова, Д — девица), откуда, свидетели.
+- Погребения: умерший, возраст, деревня.
+- «Лист»: номер дела и лист или кадр, напр. «НИАБ 136-13-1363, л. 73» — архив, фонд-опись-дело и лист.
+- «(?)» — неуверенное чтение. Имена даны так, как в книге: по-польски, по-русски или в обеих формах.
+
+## Крещения
+№,Лист,Дата,Год,Пол,Имя ребёнка,Имя при миропомазании,Отец,Мать,Фамилия (как в книге),Деревня / откуда кумовья,Восприемник,Восприемница,Дата рождения
+
+## Браки
+№,Лист,Дата,Год,Жених,Отец жениха,Жених: М/В,Невеста,Отец невесты,Невеста: Д/В,Жених откуда,Невеста откуда,Свидетели,Священник
+1,"НИАБ 136-13-1363, л. 73",1819-01-12,1819,Jan Atruszkiewicz(?),,В,Magdalena Mikłuszewiczowa(?),,В,Niegiertowszczyzna(?),Marchaczowszczyzna(?),Leon Suprun (Niegiertowszczyzna(?)); Andrzej Dziahil(?) (Marchaczowszczyzna(?)),"X. Atanazy Zawiejski, ЧСВВ, адм."
+2,"НИАБ 136-13-1363, л. 73",1819-01-19,1819,Sebastyan Bondziej(?),,М,Anna Klimarewska(?),,Д,м. Свержень,м. Свержень,Józef Hawrylowicz; Gabryel Bondziej(?),"X. Atanazy Zawiejski, ЧСВВ, адм."
+3,"НИАБ 136-13-1363, л. 73",1819-01-19,1819,Ławryn(?) Jurszewicz(?),,М,Anastazja Zielenowiczowa(?),,Д,Hołowieńczyce (= Головенчицы),Hołowieńczyce (= Головенчицы),Józef Wiermakowicz(?) (Kadzanowszczyzna(?)); Teodor Jurszewicz(?) (Hołowieńczyce),"X. Atanazy Zawiejski, ЧСВВ, адм."
+4,"НИАБ 136-13-1363, л. 73",1819-01-19,1819,Bazyli Kiśl(?),,М,Fiedora(?) Kruhowska(?),,В,м. Свержень,м. Свержень,Teodor Harasimowicz (м. Свержень),"X. Atanazy Zawiejski, ЧСВВ, адм."
+5,"НИАБ 136-13-1363, л. 73об",1819-01-26,1819,Maciej Kumier(?),,М,Magdalena Czyszewiczówna(?),,Д,Niegiertowszczyzna(?),Szałtnowszczyzna(?),Mikołaj Atruszkiewicz(?) (Szałtnowszczyzna(?)); Symon Bedski(?) (Wielkie Sioło(?)),"X. Atanazy Zawiejski, ЧСВВ, адм."
+6,"НИАБ 136-13-1363, л. 73об",1819-01-26,1819,Mojsiej(?) Siemienkiewicz(?),,М,Juliana Zielenowiczówna(?),,Д,Hołowieńczyce (= Головенчицы),Hołowieńczyce (= Головенчицы),Jakub Jurszewicz(?); Jan Kulczyński(?) (оба Hołowieńczyce),"X. Atanazy Zawiejski, ЧСВВ, адм."
+7,"НИАБ 136-13-1363, л. 73об",1819-02-02,1819,Jerzy Szczorc(?),,М,Katarzyna Borowska,,Д,м. Свержень,м. Свержень,Kazimierz Ihnatowicz; Józef Hawrylowicz (оба м. Свержень),"X. Atanazy Zawiejski, ЧСВВ, адм."
+8,"НИАБ 136-13-1363, л. 73об",1819-02-09,1819,Paweł(?) Naydzienowicz(?),,М,Marya Pobodzka(?),,Д,Hołowieńczyce (= Головенчицы),Hołowieńczyce (= Головенчицы),Tomasz Kuta(?); Dymitry Siemienkiewicz(?) (оба Hołowieńczyce),"X. Atanazy Zawiejski, ЧСВВ, адм."
+9,"НИАБ 136-13-1363, л. 74",1819-02-09,1819,Jan Kabiełko(?),,М,Melania Haranowiczówna(?),,Д,Hołowieńczyce(?) (= Головенчицы),Hołowieńczyce(?) (= Головенчицы),Jakub Kulszyński(?); Tomasz Kabiełko(?) (Hołowieńczyce(?)),"X. Atanazy Zawiejski, ЧСВВ, парох"
+10,"НИАБ 136-13-1363, л. 74",1819-02-09,1819,Michał Szydłowski(?),,М,Tacjana Dubrowska,,Д,Kulikówka(?),Marchaczowszczyzna(?),Jakub Żywieniewski(?) (Kulikówka),"X. Atanazy Zawiejski, ЧСВВ, парох"
+11,"НИАБ 136-13-1363, л. 74",1819-04-13,1819,Jan Juszkiewicz(?),,В,Juliana Rusakowa(?),,В,м. Свержень,м. Свержень,Symon Jaroszewicz (м. Свержень),"X. Atanazy Zawiejski, ЧСВВ, парох"
+12,"НИАБ 136-13-1363, л. 74",1819-04-27,1819,Laurjan Jermałowicz(?),,В,Agata Sufronowa(?),,В,Krotowszczyzna(?),Krotowszczyzna(?),Gabryel Biadunowicz(?) (Krotowszczyzna),"X. Atanazy Zawiejski, ЧСВВ, парох"
+13,"НИАБ 136-13-1363, л. 74",1819-05-25,1819,Jan Szenkiewicz(?),,В,Katarzyna Anyszkowiczówna(?),,Д,м. Свержень,м. Свержень,Paweł Rudzki(?); Teodor Harasimowicz(?) (м. Свержень),"X. Atanazy Zawiejski, ЧСВВ, парох"
+14,"копии 1820 г., л. 28",1820-01-18,1820,Michał Grzanowski(?),,М,Eudokia Sjenkówna(?),,Д,м. Свержень,м. Свержень,Jan Klimaszewski; Piotr Sienko,"X. Atanazy Zawiejski, ЧСВВ, адм."
+15,"копии 1820 г., л. 28",1820-01-25,1820,Mateusz Drozd,,М,Agata Kasperowiczówna,,Д,Strachowszczyzna(?),Harabud…(?),Mikołaj Abruszkiewicz; Jan Adziejewicz (Hołowieńczyce),"X. Atanazy Zawiejski, ЧСВВ, адм."
+16,"копии 1820 г., л. 28",1820-01-25,1820,Eliasz Aleksiejewicz,,В,Klara Falejanna(?),,Д,Hrebionowszczyzna(?),Bielikowszczyzna,Piotr Karaulczyk(?); Anton Kryt (Marchaczowszczyzna),"X. Atanazy Zawiejski, ЧСВВ, адм."
+17,"копии 1820 г., л. 28",1820-01-25,1820,Jan Jermałowicz,,М,Marjanna Jermałowiczówna,,Д,Kadzanowszczyzna(?),Kadzanowszczyzna(?),Józef Jermałowicz; Symon Jermałowicz,"X. Atanazy Zawiejski, ЧСВВ, адм."
+18,"копии 1820 г., л. 29об",1820-07-18,1820,Ostap(?) Szytki(?),,М,Anna Słabyhówna(?),,Д,Hołowieńczyce (= Головенчицы),Hołowieńczyce (= Головенчицы),Bazyl Wasilewicz; Antoni Adziejewicz,"X. Atanazy Zawiejski, ЧСВВ, адм."
+19,"копии 1820 г., л. 29об",1820-10-24,1820,Mikołaj Karaulczyk(?),,М,Eudokia Bjeliunowiczówna(?),,Д,Bielikowszczyzna,Kuliki(?),… Karaulczyk; Maciej Chwalej(?),"X. Atanazy Zawiejski, ЧСВВ, адм."
+20,"копии 1820 г., л. 29об",1820-10-24,1820,Łukasz Biernatowicz,,М,… Protasowiczówna(?),,Д,м. Свержень,м. Свержень,Józef Stanysławicz; Teodor Harasimowicz,"X. Atanazy Zawiejski, ЧСВВ, адм."
+21,"копии 1820 г., л. 29об",1820-11-07,1820,Stefan Wjerieyski(?),,М,Tekla Jermałowiczówna(?),,Д,?,Kniatowszczyzna(?),Hryhor Dzwazyn(?); Janko Juraszko(?) (Wyżranowo(?)),"X. Atanazy Zawiejski, ЧСВВ, адм."
+22,"копии 1822 г., л. 45",1822-01-29,1822,Piotr Jermakowicz,,М,Marcela Karenkiewiczówna(?),,Д,Bielkowszczyzna,Mahilonka(?),Teodor Bielanowicz; Józef(?) Bielanowicz,"X. Juwenalis Czaykowski, ЧСВВ, парох"
+23,"копии 1822 г., л. 45",1822-01-29,1822,Bazyl Żyżniewski,,М,Anna Tuleykówna(?),,Д,"Siemaków(?), пар. Мирская",Chatrimowszczyzna(?),Józef Rusiecki (Siemaków); Jan Sadowski (м. Свержень),"X. Juwenalis Czaykowski, ЧСВВ, парох"
+24,"копии 1822 г., л. 45",1822-02-05,1822,Daniel Wiktorowicz,,М,Barbara Kulczyńska,,Д,Hołowieńczyce (= Головенчицы),Hołowieńczyce (= Головенчицы),Bazyli Wasilewicz,"X. Juwenalis Czaykowski, ЧСВВ, парох"
+25,"копии 1822 г., л. 45",1822-02-05,1822,Jan Szymański,,М,Juliana Olszewska,,Д,м. Свержень,м. Свержень,Leon Krulkowski,"X. Juwenalis Czaykowski, ЧСВВ, парох"
+26,"копии 1822 г., л. 45об",1822-02-12,1822,Symon Arcipowicz(?),,М,Anna Pietkiewiczówna,,Д,м. Свержень,м. Свержень,Paweł Rudzki; Józef Hawryłowicz,"X. Juwenalis Czaykowski, ЧСВВ, парох"
+27,"копии 1822 г., л. 45об",1822-02-12,1822,Dawid Lis(?),,М,Magdalena Śnieżkówna,,Д,м. Свержень,м. Свержень,Józef Hawryłowicz; Sebestyan Rogaszkin,"X. Juwenalis Czaykowski, ЧСВВ, парох"
+28,"копии 1822 г., л. 45об",1822-04-16,1822,Maxim …nowicz,,В,Adziania(?) Chwalewiczowa,,В,Hołowieńczyce (= Головенчицы),Kaczanowszczyzna(?),Jan Aczyrcewicz(?) (Hołowieńczyce),"X. Juwenalis Czaykowski, ЧСВВ, парох"
+29,"копии 1822 г., л. 45об",1822-05-21,1822,Jakub Zaionkowski(?),,М,Agata Dubrowska,,Д,Chatrimowszczyzna(?),Marchaczowszczyzna(?),Grzegorz Zaiec; Ławrenty Tuleyko,"X. Juwenalis Czaykowski, ЧСВВ, парох"
+30,"копии 1822 г., л. 45об",1822-07-02,1822,Maciej Karalecki(?),,М,Aniela Tuleykówna,,Д,"Prusinowo(?), пар. Могильнянская",Bielkowszczyzna,Jan Daszkiewicz; Ignacy Ulicz(?) (Prusinowo),"X. Juwenalis Czaykowski, ЧСВВ, парох"
+31,"копии 1822 г., л. 46",1822-09-17,1822,Mateusz(?) Satawiona(?),,В,Marysia Katrzowa(?),,В,"Ledki(?), пар. Столбцовская",Ledy(?),Izak Karpionek (Ledki),"X. Juwenalis Czaykowski, ЧСВВ, парох"
+32,"копии 1822 г., л. 46",1822-10-29(?),1822,Jakub Bowdziej,,В,Ewa Siemionkiewiczówna,,Д,м. Свержень,м. Свержень,Michał Bowdziej,"X. Juwenalis Czaykowski, ЧСВВ, парох"
+33,"копии 1822 г., л. 46",1822-11-05,1822,Jakub Szpakowski,,В,Prakseda(?) Haranowiczówna,,Д,Hołowieńczyce (= Головенчицы),Kuliki(?),Heliasz Borysewicz; Bazyl Wasilewicz (Hołowieńczyce),"X. Juwenalis Czaykowski, ЧСВВ, парох"
+34,"копии 1823 г., л. 197",1823-02-04,1823,"Paweł, syn Haliasza i Agaty Dziemidowiczów",,М,"Agata, c. Jakuba i Marianny Supronów",,Д,"Brusinowo(?), пар. Могильнянская",Niegartowszczyzna(?),Józef Samochwał(?),X. Juwenalis Czaykowski
+35,"копии 1823 г., л. 197",1823-02-04,1823,"Antoni, syn Romana i Justyny Szczyrowiczów(?)",,М,"Darja, c. Onufrego i Elżbiety Kruhowskich",,Д,Hołowieńczyce (= Головенчицы),Kuliki(?),Symon Kruhowski,X. Juwenalis Czaykowski
+36,"копии 1823 г., л. 197",1823-02-04,1823,Józefat Boudziej(?),,В,Anna Kuszyńska(?),,В,м. Свержень,м. Свержень,Heliasz Boudziej,X. Juwenalis Czaykowski
+37,"копии 1823 г., л. 197",1823-02-04,1823,"Ludwik, syn Stanisława i Magdaleny Czyniewiczów(?)",,М,Katarzyna Trusiłowska(?),,В,м. Свержень,м. Свержень,Jan Szczors(?),X. Juwenalis Czaykowski
+38,"копии 1823 г., л. 197",1823-02-11,1823,"Jerzy, syn Stefana i Marianny Bielanowiczów",,М,"Tacjana, c. Jakuba i Eudocji Jermakowiczów",,Д,Krotowszczyzna(?),Krotowszczyzna(?),Teodor Bielanowicz,X. Juwenalis Czaykowski
+39,"копии 1823 г., л. 197об",1823-02-18,1823,"Mikołaj, syn Piotra i Magdaleny Pietkiewiczów",,М,"Rozalia, c. Łukasza i Eufrozyny Śnieżków",,Д,м. Свержень,м. Свержень,Jan Szczors,X. Juwenalis Czaykowski
+40,"копии 1823 г., л. 197об",1823-02-25,1823,Bazyl Jermakowicz,,В,Marianna Supronowa(?),,В,Kazanowszczyzna(?),Niegartowszczyzna(?),Leon Jermakowicz,X. Juwenalis Czaykowski
+41,"копии 1823 г., л. 197об",1823-02-25,1823,"Grzegorz, syn Jakima i Krystyny Atrachlewiczów(?)",,М,"Katarzyna, c. Symona i Franciszki Krulowskich",,Д,м. Свержень,м. Свержень,Jan Szczors,X. Juwenalis Czaykowski
+42,"копии 1823 г., л. 197об",1823-05-06,1823,Dominik Paliczewski(?),,В,"Helena, c. Bazylego i Anny Sierhiejewiczów",,Д,м. Свержень,Hołowieńczyce (= Головенчицы),Andrzej Toniskowski(?),X. Juwenalis Czaykowski
+43,"копии 1823 г., л. 197об",1823-05-06,1823,Paweł Jermakowicz,,В,"Anna, c. Jana i Teodory Sienkiewiczów",,Д,Krotowszczyzna(?),Hołowieńczyce (= Головенчицы),Antoni Jermakowicz,X. Juwenalis Czaykowski
+44,"копии 1823 г., л. 197об",1823-06-10,1823,"Benedykt, syn Antoniego i Karoliny Zalewaków(?)",,М,"Marianna, c. Andrzeja i Teodory Chwalejów(?)",,Д,пар. Могильнянская,Bielkowszczyzna(?),Ławrenty Zatkowski,X. Juwenalis Czaykowski
+45,"копии 1823 г., л. 198",1823-06-10,1823,"Jan, syn Jakuba i Maryi Kulczyńskich",,М,"Marcela, c. Romana i Felicji Borysewiczów",,Д,Hołowieńczyce (= Головенчицы),Hołowieńczyce (= Головенчицы),Teodor Chmurewicz(?),X. Juwenalis Czaykowski
+46,"копии 1823 г., л. 198",1823-07-01,1823,"Jan, syn Mikołaja i Teodory Stabieyów(?)",,М,"Paraska, c. Prokopa i Nasty Azarewiczów(?)",,Д,Hołowieńczyce (= Головенчицы),Hołowieńczyce (= Головенчицы),… Haranowicz,X. Juwenalis Czaykowski
+47,"копии 1823 г., л. 198",1823-07-01,1823,"Dymitr, syn Hryhora i Zosi Sienkiewiczów",,М,"Eudocja, c. Romana i Ewy Stabieyów(?)",,Д,Hołowieńczyce (= Головенчицы),Hołowieńczyce (= Головенчицы),Tomasz Stula(?),X. Juwenalis Czaykowski
+48,"копии 1823 г., л. 198",1823-07-16,1823,"Michał, syn Justyna i Daryi Haranowiczów",,М,"Anna, c. Piotra i Fruzyny Haranowiczów",,Д,Hołowieńczyce (= Головенчицы),Hołowieńczyce (= Головенчицы),Grzegorz Bordziłowski(?) z Zabołocia,X. Juwenalis Czaykowski
+49,"копии 1823 г., л. 198",1823-09-07,1823,"Jakub, syn Daniły i Fruzyny Śnieżków",,М,"Magdalena, c. Józefa i Anny Łozowskich",,Д,м. Свержень,м. Свержень,Leon Krulkowski,X. Juwenalis Czaykowski
+50,"копии 1823 г., л. 198об",1823-10-28,1823,"Bazyli, syn Józefa i Reginy Churów(?)",,М,"Marianna, c. Daniły i Zosi Łatanów(?)",,Д,"Miedzwiadka(?), пар. Островская",Halaburdowszczyzna(?),Roman Mazur,X. Juwenalis Czaykowski
+51,"копии 1823 г., л. 198об",1823-11-11,1823,"Ksawery, syn Dziemiana i Maryny Kałatłów(?)",,М,"Ludwika, c. Antoniego i Anny Białonowiczów",,Д,"Kosmowicze(?), пар. Клецкая",Kazanowszczyzna(?),Ignacy Łohwin(?),X. Juwenalis Czaykowski
+
+## Погребения
+№,Лист,Дата,Год,Пол,Умерший,Возраст,Деревня,Дата погребения,Причина смерти,Где погребён
+

@@ -1,0 +1,43 @@
+# Тарасово — униатская церковь · Минский уезд
+# Индекс метрических записей 1818–1823. Проект «Янка | Janka».
+
+Как пользоваться: загрузите этот файл в Claude, ChatGPT или другой ИИ и задавайте вопросы,
+например: «Найди все браки 1818–1823 годов и посчитай, из каких деревень были женихи и невесты».
+
+Что внутри: три таблицы в формате CSV (разделитель — запятая).
+- Крещения: дата (ГГГГ-ММ-ДД), пол (С — сын, Д — дочь), имя ребёнка, родители, фамилия как в книге,
+  деревня, восприемники (кумовья).
+- Браки: жених и невеста (М — молодой/ая, В — вдовец/вдова, Д — девица), откуда, свидетели.
+- Погребения: умерший, возраст, деревня.
+- «Лист»: номер дела и лист или кадр, напр. «НИАБ 136-13-1363, л. 112» — архив, фонд-опись-дело и лист.
+- «(?)» — неуверенное чтение. Имена даны так, как в книге: по-польски, по-русски или в обеих формах.
+
+## Крещения
+№,Лист,Дата,Год,Пол,Имя ребёнка,Имя при миропомазании,Отец,Мать,Фамилия (как в книге),Деревня / откуда кумовья,Восприемник,Восприемница,Дата рождения
+
+## Браки
+№,Лист,Дата,Год,Жених,Отец жениха,Жених: М/В,Невеста,Отец невесты,Невеста: Д/В,Жених откуда,Невеста откуда,Свидетели,Священник
+1,"копии 1818 г., л. 78",1818-09-29(?),1818,WJP August Drozd,,В,WJPanna Zofia de Ch…(?),,Д,пар. Тарасовская,пар. Тарасовская,WJP Ludwik Montigrand(?); Piotr Schneyder,"X. Joachim Duchowski, адм."
+2,"копии 1818 г., л. 78",1818-10-19,1818,Pawluk Jtrusz(?),,М,Justa Witkowska,,Д,пар. Тарасовская,пар. Тарасовская,Bazyli Witkowski; Pawluk Makarewicz,"X. Joachim Duchowski, адм."
+3,"копии 1818 г., л. 78",1818-10-24,1818,Janka Żuk(?),,М,Regina Truchanowiczowa(?),,Д,пар. Тарасовская,пар. Тарасовская,Jan Mackiewicz; Paweł Prumski(?),"X. Jan Balcewicz, адм."
+4,"НИАБ 136-13-1363, л. 112",1819-01-14(?),1819,? (имя и фамилия не прочитаны),,М,Katarzyna …kowiczówna(?),,Д,?,?,Daniel(?) Hajdukiewicz(?); Jan Wołkow(?); Jan Lewczyński(?),"X. Jan Balcewicz, адм."
+5,"НИАБ 136-13-1363, л. 112",1819-01-19(?),1819,Janko(?) Szymanowicz(?),,М,Wiktorya Makarewiczówna(?),,Д,?,?,Teodor Kazak(?); …zak(?); Roman Kucki(?),"X. Jan Balcewicz, адм."
+6,"НИАБ 136-13-1363, л. 112об",1819-?-18,1819,Panteley(?) Daszkiewicz(?),,М,… Naumienkówna(?),,Д,?,?,Anton Kalinowski(?); … Naumienko(?),"X. Jan Balcewicz, адм."
+7,"НИАБ 136-13-1363, л. 112об",1819-?-16(?),1819,? Makarewicz(?),,М,Nastazya(?) Hrabówna(?),,Д,?,?,… Wilkowski(?); Michał …,"X. Jan Balcewicz, адм."
+8,"НИАБ 136-13-1363, л. 112об",1819-?-16(?),1819,?,,?,Marya(?) Hawrylenkówna(?),,?,?,?,Teodor(?) Kalinowski(?),"X. Jan Balcewicz, адм."
+9,"копии 1820 г., л. 88",1820-01-15,1820,Stefan Witkowski,,В,Paraska Makarewiczowa,,В,?,?,Dziemjan Łaszycki(?); Daniła Kudzinowicz; Stefan Piotrowski,"X. Jan Balcewicz, адм."
+10,"копии 1820 г., л. 88",1820-01-20,1820,Jakub Kaczunin(?),,В,Paraska Judycka(?),,Д,Минск (помета на полях),?,Paweł Szumski(?); Bazyli Witkowski,"X. Jan Balcewicz, адм."
+11,"копии 1820 г., л. 88",1820-04-18,1820,Bazyli Hardziewicz(?),,М,Teresa(?) Witkowska,,Д,?,?,Dziemjan Łaszycki(?); Hryhory Kudzinowicz,"X. Jan Balcewicz, адм."
+12,"копии 1820 г., л. 88об",1820-04-23,1820,Teodor Jurkiewicz(?),,М,Anna Dytlewiczowa(?),,Д(?),?,?,Józef Kukiewicz; Kazimierz Narytko(?),"X. Jan Balcewicz, адм."
+13,"копии 1820 г., л. 88об",1820-10-31,1820,Hryhory Sadowski,,М,Paraska Patapowiczówna,,Д,?,?,Pawluk Kunko(?); Andrzej Makarewicz,"X. Jan Balcewicz, адм."
+14,"копии 1822 г., л. 71",1822-10-06,1822,Symon Hołubowicz,,М,Marianna Szarapówna,,Д,"Chaciżyna(?), пар. Засульская","Kaczyna(?), пар. Тарасовская",Teodor Łamaka; Teodor Szarapa; Symon Judycki,"X. Jan Balcewicz, адм."
+15,"копии 1823 г., л. 143",1823-06-03,1823,August Romanowski,,В,Regina Romanowska,,В,Dziechciarowka(?),Bucewszczyzna(?),Kazimierz Naryszko; Harasim Kluki (Dziechciarowka),X. Jan Balewicz
+16,"копии 1823 г., л. 143",1823-07-23,1823,Jan Stankiewicz(?),,М,Agata Klukówna,,Д,Jarkowo (= Ярково),Jarkowo (= Ярково),Ignacy Stasiewicz(?); Jan Bezuszko; Piotr Kluki (Jarkowo),X. Jan Balewicz
+17,"копии 1823 г., л. 143–143об",1823-10-07,1823,Maciej Milanowicz(?),,М,Anna …mantówna(?),,Д,Tarasowo (= Тарасово),Tarasowo (= Тарасово),Dziemian Łoszyński(?); Stepan Chmielnicki; Ignacy Dziadkowicz (Tarasowo),X. Jan Balewicz
+18,"копии 1823 г., л. 143об",1823-10-07,1823,Andrzej Naumowicz,,М,Marta Bezuszkówna,,Д,двор Jarkowo (= Ярково),двор Jarkowo (= Ярково),Harasim Kluki; Maxim Naumowicz; Józef Wilczyński(?),X. Jan Balewicz
+19,"копии 1823 г., л. 143об",1823-10-15,1823,Antoni Harmanowicz(?),,М,Teodora Naryszkowa,,В,Bucewszczyzna(?),Bucewszczyzna(?),Michał Łamaka(?); Kazimierz Naryszko; Piotr Kwiatkowski (Jarkowo),X. Jan Balewicz
+20,"копии 1823 г., л. 143об–144",1823-10-15,1823,Andrzej Judycki(?),,М,Anna Kozakówna(?),,Д,Łaszyno(?),Łaszyno(?),Bazyli Witkowski; Damian Cibanowicz(?); Aleksander Judycki (Łaszyno),X. Jan Balewicz
+
+## Погребения
+№,Лист,Дата,Год,Пол,Умерший,Возраст,Деревня,Дата погребения,Причина смерти,Где погребён
+

@@ -1264,5 +1264,463 @@
   "page": true,
   "alt": "Белоруч Беларуч Biełaruč Белоручи Беларучы Białaručy Białorucze Белоручская церковь",
   "selective": true
+ },
+ {
+  "id": "astrasycki-haradok",
+  "name": {
+   "ru": "Острошицкий Городок",
+   "be": "Астрашыцкі Гарадок",
+   "en": "Astrašycki Haradok"
+  },
+  "church": {
+   "ru": "Городецкая церковь",
+   "be": "Гарадоцкая царква",
+   "en": "Church of Haradok"
+  },
+  "rite": "east",
+  "lat": 54.066355,
+  "lng": 27.698741,
+  "coverage": 1,
+  "years": "1819–1823",
+  "stats": {
+   "b": 0,
+   "m": 65,
+   "d": 0
+  },
+  "icon": "img/astrasycki-haradok-icon.webp",
+  "page": true,
+  "alt": "Острошицкий Городок Астрашыцкі Гарадок Astrašycki Haradok Gródek Ostroszycki Городок Острошицкий Городецко-Острошицкая церковь Городецкая церковь",
+  "selective": true
+ },
+ {
+  "id": "rakau",
+  "name": {
+   "ru": "Раков",
+   "be": "Ракаў",
+   "en": "Rakaŭ"
+  },
+  "church": {
+   "ru": "Базилианская церковь",
+   "be": "Базыльянская царква",
+   "en": "Basilian church"
+  },
+  "rite": "east",
+  "lat": 53.967119,
+  "lng": 27.058389,
+  "coverage": 1,
+  "years": "1819–1822",
+  "stats": {
+   "b": 0,
+   "m": 39,
+   "d": 0
+  },
+  "icon": "img/rakau-icon.webp",
+  "page": true,
+  "alt": "Раков Ракаў Rakaŭ Raków Rakow Rakov Rakau Раковская церковь Базилианская церковь Спасо-Преображенская",
+  "selective": true
+ },
+ {
+  "id": "kryvicy",
+  "name": {
+   "ru": "Кривичи",
+   "be": "Крывічы",
+   "en": "Kryvičy"
+  },
+  "church": {
+   "ru": "Кривичская церковь",
+   "be": "Крывіцкая царква",
+   "en": "Church of Kryvičy"
+  },
+  "rite": "east",
+  "lat": 54.032694,
+  "lng": 27.006487,
+  "coverage": 1,
+  "years": "1819–1823",
+  "stats": {
+   "b": 0,
+   "m": 42,
+   "d": 0
+  },
+  "icon": "img/kryvicy-icon.webp",
+  "page": true,
+  "alt": "Кривичи Крывічы Kryvičy Krzywicze Великие Кривичи Вялікія Крывічы Vialikija Kryvičy Кривичская церковь Преображенская церковь",
+  "selective": true
+ },
+ {
+  "id": "papiernia",
+  "name": {
+   "ru": "Паперня",
+   "be": "Паперня",
+   "en": "Papiernia"
+  },
+  "church": {
+   "ru": "Папернянская церковь",
+   "be": "Паперненская царква",
+   "en": "Church of Papiernia"
+  },
+  "rite": "east",
+  "lat": 54.037585,
+  "lng": 27.564996,
+  "coverage": 1,
+  "years": "1819–1823",
+  "stats": {
+   "b": 0,
+   "m": 36,
+   "d": 0
+  },
+  "icon": "img/papiernia-icon.webp",
+  "page": true,
+  "alt": "Паперня Papiernia Papernia Papernya Папернянская церковь Михайловская церковь Свято-Троицкая церковь",
+  "selective": true
+ },
+ {
+  "id": "prylepy",
+  "name": {
+   "ru": "Прилепы",
+   "be": "Прылепы",
+   "en": "Prylepy"
+  },
+  "church": {
+   "ru": "Прилепская церковь",
+   "be": "Прылепская царква",
+   "en": "Church of Prylepy"
+  },
+  "rite": "east",
+  "lat": 54.073296,
+  "lng": 27.837246,
+  "coverage": 1,
+  "years": "1819–1822",
+  "stats": {
+   "b": 0,
+   "m": 28,
+   "d": 0
+  },
+  "icon": "img/prylepy-icon.webp",
+  "page": true,
+  "alt": "Прилепы Прылепы Prylepy Przylepy Прилепская церковь Георгиевская церковь",
+  "selective": true
+ },
+ {
+  "id": "zaslauje",
+  "name": {
+   "ru": "Заславль",
+   "be": "Заслаўе",
+   "en": "Zasłaŭje"
+  },
+  "church": {
+   "ru": "Заславская церковь",
+   "be": "Заслаўская царква",
+   "en": "Church of Zasłaŭje"
+  },
+  "rite": "east",
+  "lat": 54.007589,
+  "lng": 27.291394,
+  "coverage": 1,
+  "years": "1819–1822",
+  "stats": {
+   "b": 0,
+   "m": 19,
+   "d": 0
+  },
+  "icon": "img/zaslauje-icon.webp",
+  "page": true,
+  "alt": "Заславль Заслаўе Zasłaŭje Zasław Zaslavl Заславье Заславская церковь Спасо-Преображенская церковь",
+  "selective": true
+ },
+ {
+  "id": "zasullie",
+  "name": {
+   "ru": "Засулье",
+   "be": "Засулле",
+   "en": "Zasullie"
+  },
+  "church": {
+   "ru": "Засульская церковь",
+   "be": "Засульская царква",
+   "en": "Church of Zasullie"
+  },
+  "rite": "east",
+  "lat": 53.580594,
+  "lng": 26.831771,
+  "coverage": 1,
+  "years": "1818–1823",
+  "stats": {
+   "b": 0,
+   "m": 45,
+   "d": 0
+  },
+  "icon": "img/zasullie-icon.webp",
+  "page": true,
+  "alt": "Засулье Засулле Zasullie Zasulle Zasule Засульская церковь Заульская церковь Иоанно-Предтеченская церковь",
+  "selective": true
+ },
+ {
+  "id": "ajcinava",
+  "name": {
+   "ru": "Ойтиново",
+   "be": "Айцінава",
+   "en": "Ajcinava"
+  },
+  "church": {
+   "ru": "Ойтеневская церковь",
+   "be": "Айцінаўская царква",
+   "en": "Church of Ajcinava"
+  },
+  "rite": "east",
+  "lat": 53.90599,
+  "lng": 26.879189,
+  "coverage": 1,
+  "years": "1819–1822",
+  "stats": {
+   "b": 0,
+   "m": 17,
+   "d": 0
+  },
+  "icon": "img/ajcinava-icon.webp",
+  "page": true,
+  "alt": "Ойтиново Айцінава Ойцінава Ajcinava Ojcinava Ojcieniewo Ойтеневская церковь Ойценевская церковь Церковь Рождества Богородицы",
+  "selective": true
+ },
+ {
+  "id": "vyhanicy",
+  "name": {
+   "ru": "Выгоничи",
+   "be": "Выганічы",
+   "en": "Vyhaničy"
+  },
+  "church": {
+   "ru": "Выгоничская церковь",
+   "be": "Выганіцкая царква",
+   "en": "Church of Vyhaničy"
+  },
+  "rite": "east",
+  "lat": 53.95734,
+  "lng": 27.007182,
+  "coverage": 1,
+  "years": "1819–1822",
+  "stats": {
+   "b": 0,
+   "m": 14,
+   "d": 0
+  },
+  "icon": "img/vyhanicy-icon.webp",
+  "page": true,
+  "alt": "Выгоничи Выганічы Vyhaničy Vyhanicy Wyhonicze Выгоничская церковь Покровская церковь",
+  "selective": true
+ },
+ {
+  "id": "traskouscyna",
+  "name": {
+   "ru": "Трясковщина",
+   "be": "Траскоўшчына",
+   "en": "Traskoŭščyna"
+  },
+  "church": {
+   "ru": "Трясковская церковь",
+   "be": "Траскоўская царква",
+   "en": "Church of Traskoŭščyna"
+  },
+  "rite": "east",
+  "lat": 53.901932,
+  "lng": 27.07864,
+  "coverage": 1,
+  "years": "1819–1823",
+  "stats": {
+   "b": 0,
+   "m": 22,
+   "d": 0
+  },
+  "icon": "img/traskouscyna-icon.webp",
+  "page": true,
+  "alt": "Трясковщина Траскоўшчына Тресковщина Трасковщина Traskoŭščyna Traskowszczyzna Трясковская церковь",
+  "selective": true
+ },
+ {
+  "id": "novy-svierzan",
+  "name": {
+   "ru": "Новый Свержень",
+   "be": "Новы Свержань",
+   "en": "Novy Svieržań"
+  },
+  "church": {
+   "ru": "Успенская церковь",
+   "be": "Успенская царква",
+   "en": "Church of the Dormition"
+  },
+  "rite": "east",
+  "lat": 53.452206,
+  "lng": 26.736039,
+  "coverage": 1,
+  "years": "1819–1823",
+  "stats": {
+   "b": 0,
+   "m": 51,
+   "d": 0
+  },
+  "icon": "img/novy-svierzan-icon.webp",
+  "page": true,
+  "alt": "Новый Свержень Новы Свержань Novy Svieržań Nowy Świerżeń Свержень Ново-Свержень Новосвержанская церковь Успенская церковь",
+  "selective": true
+ },
+ {
+  "id": "stary-svierzan",
+  "name": {
+   "ru": "Старый Свержень",
+   "be": "Стары Свержань",
+   "en": "Stary Svieržań"
+  },
+  "church": {
+   "ru": "Старосвержанская церковь",
+   "be": "Старасвержанская царква",
+   "en": "Church of Stary Svieržań"
+  },
+  "rite": "east",
+  "lat": 53.460254,
+  "lng": 26.676381,
+  "coverage": 1,
+  "years": "1819–1823",
+  "stats": {
+   "b": 0,
+   "m": 47,
+   "d": 0
+  },
+  "icon": "img/stary-svierzan-icon.webp",
+  "page": true,
+  "alt": "Старый Свержень Стары Свержань Stary Svieržań Stary Świerżeń Свержень Старый Старосвержанская церковь Церковь Рождества Богородицы",
+  "selective": true
+ },
+ {
+  "id": "stoubcy",
+  "name": {
+   "ru": "Столбцы",
+   "be": "Стоўбцы",
+   "en": "Stoŭbcy"
+  },
+  "church": {
+   "ru": "Столбцовская церковь",
+   "be": "Стаўбцоўская царква",
+   "en": "Church of Stoŭbcy"
+  },
+  "rite": "east",
+  "lat": 53.478519,
+  "lng": 26.730611,
+  "coverage": 1,
+  "years": "1819–1823",
+  "stats": {
+   "b": 0,
+   "m": 95,
+   "d": 0
+  },
+  "icon": "img/stoubcy-icon.webp",
+  "page": true,
+  "alt": "Столбцы Стоўбцы Stoŭbcy Stołpce Stowbtsy Столбцовская церковь Свято-Аннинская церковь",
+  "selective": true
+ },
+ {
+  "id": "salamiarecca",
+  "name": {
+   "ru": "Соломоречье",
+   "be": "Саламярэчча",
+   "en": "Sałamiarečča"
+  },
+  "church": {
+   "ru": "Соломорецкая церковь",
+   "be": "Саламярэцкая царква",
+   "en": "Church of Sałamiarečča"
+  },
+  "rite": "east",
+  "lat": 54.0732,
+  "lng": 27.468704,
+  "coverage": 1,
+  "years": "1819–1823",
+  "stats": {
+   "b": 0,
+   "m": 36,
+   "d": 0
+  },
+  "icon": "img/salamiarecca-icon.webp",
+  "page": true,
+  "alt": "Соломоречье Саламярэчча Саламарэчча Sałamiarečča Sołomerecze Соломерецкая церковь Соломорецкая церковь",
+  "selective": true
+ },
+ {
+  "id": "bucevicy",
+  "name": {
+   "ru": "Буцевичи",
+   "be": "Буцэвічы",
+   "en": "Bucevičy"
+  },
+  "church": {
+   "ru": "Буцевичская церковь",
+   "be": "Буцэвіцкая царква",
+   "en": "Church of Bucevičy"
+  },
+  "rite": "east",
+  "lat": 54.127232,
+  "lng": 27.46908,
+  "coverage": 1,
+  "years": "1819–1823",
+  "stats": {
+   "b": 0,
+   "m": 31,
+   "d": 0
+  },
+  "icon": "img/bucevicy-icon.webp",
+  "page": true,
+  "alt": "Буцевичи Буцэвічы Bucevičy Bucewicze Буцевичская церковь",
+  "selective": true
+ },
+ {
+  "id": "tarasava",
+  "name": {
+   "ru": "Тарасово",
+   "be": "Тарасава",
+   "en": "Tarasava"
+  },
+  "church": {
+   "ru": "Тарасовская церковь",
+   "be": "Тарасаўская царква",
+   "en": "Church of Tarasava"
+  },
+  "rite": "east",
+  "lat": 53.924206,
+  "lng": 27.388199,
+  "coverage": 1,
+  "years": "1818–1823",
+  "stats": {
+   "b": 0,
+   "m": 20,
+   "d": 0
+  },
+  "icon": "img/tarasava-icon.webp",
+  "page": true,
+  "alt": "Тарасово Тарасава Tarasava Tarasowo Тарасовская церковь",
+  "selective": true
+ },
+ {
+  "id": "piarezyr",
+  "name": {
+   "ru": "Пережир",
+   "be": "Пярэжыр",
+   "en": "Piarežyr"
+  },
+  "church": {
+   "ru": "Пережирская церковь",
+   "be": "Пярэжырская царква",
+   "en": "Church of Piarežyr"
+  },
+  "rite": "east",
+  "lat": 53.677052,
+  "lng": 27.763399,
+  "coverage": 1,
+  "years": "1783–1792",
+  "stats": {
+   "b": 175,
+   "m": 56,
+   "d": 53
+  },
+  "icon": "img/piarezyr-icon.webp",
+  "page": true,
+  "alt": "Пережир Пярэжыр Piarežyr Pereżyr Пярэжара Пережирская церковь"
  }
 ]

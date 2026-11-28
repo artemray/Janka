@@ -1,0 +1,82 @@
+{
+ "id": "zasullie",
+ "name": {
+  "ru": "Засулье",
+  "be": "Засулле",
+  "en": "Zasullie"
+ },
+ "church": {
+  "ru": "Засульская церковь, униатская · Минский уезд",
+  "be": "Засульская царква, уніяцкая · Мінскі павет",
+  "en": "Church of Zasullie, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "panorama": "img/zasullie-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь, Засулье, Минский уезд. Индекс выборочный: пока только браки 1818, 1819, 1820 и 1823 годов (45) — из сводного дела копий метрик браков униатских церквей Минского уезда. Крещения и погребения ещё не проиндексированы.",
+  "be": "Уніяцкая царква, Засулле, Мінскі павет. Індэкс выбарачны: пакуль толькі шлюбы 1818, 1819, 1820 і 1823 гадоў (45) — са зводнай справы копій метрык шлюбаў уніяцкіх цэркваў Мінскага павета. Хрышчэнні і пахаванні яшчэ не праіндэксаваныя.",
+  "en": "Uniate church, Zasullie, Minsk district. The index is selective: so far only the marriages of 1818, 1819, 1820 and 1823 (45), from a combined file of copies of marriage registers of the Uniate churches of Minsk district. Baptisms and burials are not indexed yet."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/zasullie/kreshchenija.csv",
+  "braki": "data/parishes/zasullie/braki.csv",
+  "pogrebenija": "data/parishes/zasullie/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/zasullie-1818-1823-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/zasullie-1818-1823.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/zasullie/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/zasullie/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/zasullie/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "только браки: 1818, 1819, 1820, 1823",
+  "be": "толькі шлюбы: 1818, 1819, 1820, 1823",
+  "en": "marriages only: 1818, 1819, 1820, 1823"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "Копии метрик браков униатских церквей Минского уезда за 1818 г. (FamilySearch, плёнка 007766977, кадры 7–39) (шифр не установлен)",
+   "years": "1818",
+   "records": "браки 9",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 12",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "Копии метрик браков униатских церквей Минского уезда за 1820 г. (FamilySearch, кадры 65–160) (шифр не установлен)",
+   "years": "1820",
+   "records": "браки 15",
+   "link": ""
+  },
+  {
+   "code": "Копии метрик браков униатских церквей Минского уезда за 1823 г. (FamilySearch, лл. 130–200) (шифр не установлен)",
+   "years": "1823",
+   "records": "браки 9",
+   "link": ""
+  }
+ ],
+ "alt": "Засулье Засулле Zasullie Zasulle Zasule Засульская церковь Заульская церковь Иоанно-Предтеченская церковь",
+ "sheet": "17jremziRvqCSy0Cd9uO9V7fVf8vxMsUL1bzmdQKwyUc"
+}

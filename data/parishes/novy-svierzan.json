@@ -1,0 +1,82 @@
+{
+ "id": "novy-svierzan",
+ "name": {
+  "ru": "Новый Свержень",
+  "be": "Новы Свержань",
+  "en": "Novy Svieržań"
+ },
+ "church": {
+  "ru": "Новосвержанская церковь, униатская · Минский уезд",
+  "be": "Новасвержанская царква, уніяцкая · Мінскі павет",
+  "en": "Church of Novy Svieržań, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "panorama": "img/novy-svierzan-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь, Новый Свержень, Минский уезд. Индекс выборочный: пока только браки 1819, 1820, 1822 и 1823 годов (51) — из сводного дела копий метрик браков униатских церквей Минского уезда. Крещения и погребения ещё не проиндексированы.",
+  "be": "Уніяцкая царква, Новы Свержань, Мінскі павет. Індэкс выбарачны: пакуль толькі шлюбы 1819, 1820, 1822 і 1823 гадоў (51) — са зводнай справы копій метрык шлюбаў уніяцкіх цэркваў Мінскага павета. Хрышчэнні і пахаванні яшчэ не праіндэксаваныя.",
+  "en": "Uniate church, Novy Svieržań, Minsk district. The index is selective: so far only the marriages of 1819, 1820, 1822 and 1823 (51), from a combined file of copies of marriage registers of the Uniate churches of Minsk district. Baptisms and burials are not indexed yet."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/novy-svierzan/kreshchenija.csv",
+  "braki": "data/parishes/novy-svierzan/braki.csv",
+  "pogrebenija": "data/parishes/novy-svierzan/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/novy-svierzan-1819-1823-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/novy-svierzan-1819-1823.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/novy-svierzan/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/novy-svierzan/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/novy-svierzan/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "только браки: 1819, 1820, 1822, 1823",
+  "be": "толькі шлюбы: 1819, 1820, 1822, 1823",
+  "en": "marriages only: 1819, 1820, 1822, 1823"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 13",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "Копии метрик браков униатских церквей Минского уезда за 1820 г. (FamilySearch, кадры 65–160) (шифр не установлен)",
+   "years": "1820",
+   "records": "браки 8",
+   "link": ""
+  },
+  {
+   "code": "Копии метрик браков униатских церквей Минского уезда за 1822 г. (FamilySearch, кадры 643–720) (шифр не установлен)",
+   "years": "1822",
+   "records": "браки 12",
+   "link": ""
+  },
+  {
+   "code": "Копии метрик браков униатских церквей Минского уезда за 1823 г. (FamilySearch, лл. 130–200) (шифр не установлен)",
+   "years": "1823",
+   "records": "браки 18",
+   "link": ""
+  }
+ ],
+ "alt": "Новый Свержень Новы Свержань Novy Svieržań Nowy Świerżeń Свержень Ново-Свержень Новосвержанская церковь Успенская церковь",
+ "sheet": "1qDWhaPLQBW6VVLUvIg_XidnS2Fvcy0ITp3xaWC8HMZ0"
+}

@@ -1,0 +1,307 @@
+# Пережир — униатская церковь · Игуменский уезд
+# Индекс метрических записей 1783–1792. Проект «Янка | Janka».
+
+Как пользоваться: загрузите этот файл в Claude, ChatGPT или другой ИИ и задавайте вопросы,
+например: «Найди все крещения детей с фамилией Sawicz и их крёстных».
+
+Что внутри: три таблицы в формате CSV (разделитель — запятая).
+- Крещения: дата (ГГГГ-ММ-ДД), пол (С — сын, Д — дочь), имя ребёнка, родители, фамилия как в книге,
+  деревня, восприемники (кумовья).
+- Браки: жених и невеста (М — молодой/ая, В — вдовец/вдова, Д — девица), откуда, свидетели.
+- Погребения: умерший, возраст, деревня.
+- «Лист»: номер дела и лист или кадр, напр. «НИАБ 136-13-1134, кадр 629 лев.» — архив, фонд-опись-дело, кадр FamilySearch и страница разворота.
+- «(?)» — неуверенное чтение. Имена даны так, как в книге: по-польски, по-русски или в обеих формах.
+
+## Крещения
+№,Лист,Дата,Год,Пол,Имя ребёнка,Имя при миропомазании,Отец,Мать,Фамилия (как в книге),Деревня / откуда кумовья,Восприемник,Восприемница,Дата рождения
+1,"НИАБ 136-13-1134, кадр 625 прав.",1783-12-06,1783,М,Mikołaj,,Prochor,Pełagia(?),Kaczków / Kaczkow(?),Pereżyr,Jakim(?) Szybut(?),Natalia Barysionkowa(?),
+2,"НИАБ 136-13-1134, кадр 625 прав.",1783-12-08,1783,Ж,Anna,,Zinow,Paraska,Łazinków / Łaszinków(?),Pereżyr,[…]ow(?) Mojsko(?),Marjanna Jaśkiewiczowa(?),
+3,"НИАБ 136-13-1134, кадр 625 прав.",1784-01-22,1784,М,Cimoch,,Dawid,Pa[…](?),Zaborskich / Zabawskich(?),Pereżyr(?),Janko Chwitonowicz,Prosia Zabawska,
+4,"НИАБ 136-13-1134, кадр 625 прав.",1784-01-?,1784,М,Jan,,Paweł,Nasciuka(?),Pieniążik(?),Pereżyr(?),Amielan(?) Pieniążik(?),Chadora(?) Teli[…]owa(?),
+5,"НИАБ 136-13-1134, кадр 625 прав.",1784-04-05,1784,Ж,Maria,,Michałka,Chwedora(?),Chrystonowicz(?),Pereżyr,Achrem Burłun(?),Nasciuka Biehunowa(?),
+6,"НИАБ 136-13-1134, кадр 625 прав.",1784-04-?,1784,Ж,Marfa(?),,Pilip(?),Maria,Tarasowiczów(?),Pereżyr,Opanas Kalenik,Andrzeina / Audziejowa(?) Chwiato[…]owa(?),
+7,"НИАБ 136-13-1134, кадр 625 прав.",1784-04-?,1784,М,Andrzej,,Mien[…](?),Ksenia(?),Perhanów / Perkunów(?),,Michał Barysionek,[…]oska(?) Krywoszczokowa(?),
+8,"НИАБ 136-13-1134, кадр 625 прав.",1784-06-24,1784,М,Anton,,Wasil,Melania(?),Maciuków(?),Pereżyr(?),Kuźma Kalenik,M[…]owa,
+9,"НИАБ 136-13-1134, кадр 625 прав.",1784-08-10,1784,М,Chama / Choma(?),,Cenko(?),[…],Tanków(?),Pereżyr,Janko Hrybok(?),[…] Telichowiczowa(?),
+10,"НИАБ 136-13-1134, кадр 627 лев.",1784-08-15,1784,М,Michał,,Iewon,Chwedora,Ma[…]tych(?),Pereżyr,Achrem Burkun(?),Pełaszka(?) Zabawska / Zakowska(?),
+11,"НИАБ 136-13-1134, кадр 627 лев.",1784-09-05,1784,Ж,Anna,,Chwiedor(?),Ohasia(?),Klinków(?),,Chwiedor Iwanowicz,[…]demna(?) Iwanowiczowna(?),
+12,"НИАБ 136-13-1134, кадр 627 лев.",1784-09-15,1784,Ж,Malania(?),,Józef(?),Hanna,Miadzków / Miedeńków(?),,Jakub Krywoszczok(?),Pałaszka Zabawska(?),
+13,"НИАБ 136-13-1134, кадр 627 лев.",1784-09-17,1784,Ж,Paraska(?),,Zinow(?),Tekla(?),Hryszk[…](?),,Janko Telichowicz(?),Hanna Hryszk[…](?),
+14,"НИАБ 136-13-1134, кадр 627 лев.",1784-09-22,1784,М,Kondrat,,Kryszka,[…],Hanaczyków / Hanczaryków(?),Pereżyr(?),Opanas Telichowicz,[…]na Jewiczowa(?),
+15,"НИАБ 136-13-1134, кадр 627 лев.",1784-09-22,1784,Ж,Paraska / Pałaszka(?),,Samuil(?),Ewa(?),Burkunów(?),Pereżyr,Wasil Maciucha(?),Chwodzicha(?) Bu[…]kiewa(?),
+16,"НИАБ 136-13-1134, кадр 627 лев.",1784-09-22,1784,Ж,Pawcia / Fewcia(?),,Opanas(?),Melit[…](?),Te[…]chyków(?),Pereżyr,Iosip Achremowicz,[…] Krybkowa / Kryłkowa(?),
+17,"НИАБ 136-13-1134, кадр 627 лев.",1784-10-13,1784,М,Karp(?),,Sawa(?),Tekla(?),Skorobahatych / Skorobohatych(?),Pereżyr,Lewon(?) Telichowicz(?),Tacjana(?) Pieniążikowna(?),
+18,"НИАБ 136-13-1134, кадр 627 лев.",1784-10-24,1784,Ж,Pulcheria(?),,Jachim(?),Taciana(?),Zabawskich(?),Pereżyr,Kup[…](?) Zabawski(?),Teklicia / Felicia(?) Krywoszcz[…]owa(?),
+19,"НИАБ 136-13-1134, кадр 645 лев.",1784-10-24,1784,М(?),Aleksiej(?),,Chwiedor(?),[…],Kuczyn[…](?) / Rewczuk(?),Pereżyr,Roman Hrybok(?),Teresia(?) Bohunowa(?),
+20,"НИАБ 136-13-1134, кадр 645 лев.",1784-10-24,1784,,Hryhor(?),,,,,Pereżyr,Iwan Krywoszczok(?),Hanna Macachowa(?),
+21,"НИАБ 136-13-1134, кадр 627 прав.",1784-11-06,1784,М,Paweł,,Klim(?),Domna,Hanaczyków(?),Pereżyr,Ja[…]mes(?) Kirszyk(?),Ksenia(?) Kryłkowna(?),
+22,"НИАБ 136-13-1134, кадр 627 прав.",1784-11-28,1784,М,Arciem,,Mychajło,Ksenia,Kosników(?),Pereżyr,Kryszka Kalenik(?),Opa[…]sia(?) Ko[…]kowa(?),
+23,"НИАБ 136-13-1134, кадр 627 прав.",1784-12-15,1784,М,Kondrat / Kudryk(?),,Ściepan,Ksenia,Ma[…]ów(?),Pereżyr,Janko Ciwinko(?),Ahapa Kowaniecka(?),
+24,"НИАБ 136-13-1134, кадр 627 прав.",1784-12-20,1784,Ж,Maria,,Jakub(?),Chwedora,Krywoszczoków(?),Pereżyr,Ihnat Biehun,Ahapa Kowaniecka(?),
+25,"НИАБ 136-13-1134, кадр 627 прав.",1784-12-?,1784,М,Stefan,,Cham(?),Ha[…]styna(?),Skrypków(?),Pereżyr,Ohram[…](?) […] Barysiniok(?),Prosia Ż[…]rypowna(?),
+26,"НИАБ 136-13-1134, кадр 628 лев.",1785-01-12,1785,Ж,[…]asia(?),,Janko,Awdzieja(?),Chwitonowiczów(?),Pereżyr,Lewon(?) Tuinicz(?),Hanna […]ruchowa(?),
+27,"НИАБ 136-13-1134, кадр 627 прав.",1785-01-13,1785,Ж,Taciana,,Kuźma,Chwedora,Krywoszczoków(?),Pereżyr,Iwan Kirszyk / Kotsyk(?),Mefrania(?) Ser[…]owa(?),
+28,"НИАБ 136-13-1134, кадр 627 прав.",1785-01-16,1785,Ж,Marfa / Matra(?),,Prochor,Pełagia(?),Krywoszczanków / Krywoszczoków(?),,Zinow(?) Skrypka,Hanna Boganikowa(?),
+29,"НИАБ 136-13-1134, кадр 627 прав.",1785-01-19,1785,Ж,Taci[…](?),,Mich[…](?),Iewka(?),Sz[…]enków(?),,Antoni Bilinecki(?),Bogumiła […]ska(?),
+30,"НИАБ 136-13-1134, кадр 628 лев.",1785-01-25,1785,Ж,Dosia / Dasia(?),,Chwiedor,Chima(?),Jawiczów(?),Pereżyr,Iwan(?) Cimoszko / Cizowko(?),Nasciuka Skrypkowa,
+31,"НИАБ 136-13-1134, кадр 628 лев.",1785-01-25,1785,Ж,Dosia / Dasia(?),,Janko,Ołena,Murawców / Maciuków(?),Pereżyr,Sem[en](?) Telichowicz(?),Domna Iwanowiczowna(?),
+32,"НИАБ 136-13-1134, кадр 628 лев.",1785-01-26,1785,Ж,Taciana,,Danila(?),Ołena(?),Ce[…]chenków(?),Pereżyr,Siemien(?) Raduk(?),Ta[…] Zubczonkowna(?),
+33,"НИАБ 136-13-1134, кадр 628 лев.",1785-01-26,1785,М,Kryszka,,Opanas,Katarzyna(?),Kalenikow(?),Pereżyr(?),Janko Skrypko(?),Chwedora Achremowiczowa,
+34,"НИАБ 136-13-1134, кадр 628 лев.",1785-01-?,1785,М,Maksim(?),,[…],Nasciuka(?),Skrypków,Pereżyr(?),Julian(?) Cz[…],Maryna […]ławiczowa(?),
+35,"НИАБ 136-13-1134, кадр 628 лев.",1785-01-?,1785,М,Maksim(?),,Kuprijan(?),Katarzyna(?),Zabawskich,Pereżyr(?),Iosip Achram[owicz](?),Matruna(?) Skrypkowa(?),
+36,"НИАБ 136-13-1134, кадр 628 лев.",1785-01-?,1785,Ж,[…],,[…],[…]awdzia(?),[…],Pereżyr,Opanas Kalenik,Pelagia(?) […]zichowa,
+37,"НИАБ 136-13-1134, кадр 628 лев.",1785-04-19,1785,Ж,Dosia(?),,Iosip,Nasciuka(?),[…]ałyków(?),,Kryszka […],[…],
+38,"НИАБ 136-13-1134, кадр 628 прав.",1785-04-19,1785,М,Siemion,,Marcin(?),Akulina(?),[…]kociczyków(?),,Pawłuk(?) Dmitrenok(?),Axinia Kałasznikowa(?),
+39,"НИАБ 136-13-1134, кадр 628 лев.",1785-04-30,1785,Ж,Ewa / Akiła(?),,Pilip(?),Hrena / Irena(?),Kate[…](?),,Jakub Krywoszczok(?),Chwedora Krywoszcz[…]owa(?),
+40,"НИАБ 136-13-1134, кадр 628 прав.",1785-06-01,1785,М,Sawa(?),,Janka(?),Axinia,Czyżewków(?),Pereżyr,Julian(?) Czyżewko,Ahapa Kuncewa(?),
+41,"НИАБ 136-13-1134, кадр 645 прав.",1785-06-10,1785,Ж,Hrypina(?) / Agrypina(?),,[…],Ahapa(?),[…],,,,
+42,"НИАБ 136-13-1134, кадр 628 прав.",1785-06-15,1785,Ж,Agrypina (Hrypina),,Sawka / Sawła(?),Ahapa,Zachorych / Zacharczych(?),Pereżyr,Józef Macu[…](?),Melania(?) Maciulicha(?),
+43,"НИАБ 136-13-1134, кадр 628 прав.",1785-07-13,1785,Ж,Agrypina (Hrypina),,Achrem,Tekla(?),Burkunów,Pereżyr,Dawyd Zabawski,Tekla(?) Paciejowa / Padzyłowa(?),
+44,"НИАБ 136-13-1134, кадр 628 прав.",1785-07-30,1785,М,Piotr,,Iosip,Katarzyna,Hładyków / Wadyków(?),Motorowo,Jan Rozmysłowicz(?),Hanna Wołkowiczowa / Wertenczykowa(?),
+45,"НИАБ 136-13-1134, кадр 628 прав.",1785-07-30,1785,Ж,Anna,,Kondrat(?),Pelagia(?),Krywoszczków(?),,Iosip Daniłow(?),Hanna(?) Krywoszczokowa,
+46,"НИАБ 136-13-1134, кадр 628 прав.",1785-07-?,1785,Ж,Agrypina (Hrypina),,Jakub,Ewfla(?) Hrony(?),Skrypka,,Michał Hryczyk(?),Domna Łezyrzowcowa(?),
+47,"НИАБ 136-13-1134, кадр 628 прав.",1785-07-?,1785,Ж,Agrypina (Hrypina),,Semion(?),Axinia,Krywoszcz[…](?),,Kuźma Kisiel(?),Axiuka Tuinicowa(?),
+48,"НИАБ 136-13-1134, кадр 628 прав.",1785-08-03,1785,Ж,[…],,Ilja(?),[…],Barysiaków / Barysionków(?),,Iwanko(?) Kalenik(?),Awdziejcha(?) […],
+49,"НИАБ 136-13-1134, кадр 629 лев.",1785-08-10,1785,М,Amielan / Emilian(?),,Józef(?),Nasciuka(?),Ma[…](?),Motorowo(?),Isaj(?) Wołona(?),Axinia Zienkowa(?),
+50,"НИАБ 136-13-1134, кадр 629 лев.",1785-08-17,1785,М,Maxim,,Iewasić(?),[…],Kowal[…]ów(?),,Antoni Iewicz(?),Chima Iewiczowa(?),
+51,"НИАБ 136-13-1134, кадр 629 лев.",1785-08-29,1785,Ж,Natalia,,Juchim / Jachim(?),Aryna(?),[…]ów,Motorowo(?),Sila(?) Kozun(?),Aryna Pilułakowa(?),
+52,"НИАБ 136-13-1134, кадр 629 лев.",1785-09-01,1785,М,Symon,,Lewon(?),Axinia,Tuinów / Tainów(?),Pereżyr,Hermicz(?) Raduk(?),Nechacha / Nastasia(?) Prylicka(?),
+53,"НИАБ 136-13-1134, кадр 629 лев.",1785-09-08,1785,М,[…]ba(?),,Chwiedor,Ahapa,Nawików / Nowików(?),Pereżyr,Opanas Te[…]ionczyk(?),Natalia Krawczenowa(?),
+54,"НИАБ 136-13-1134, кадр 629 лев.",1785-09-19,1785,Ж,Zosia(?),,Mik[…](?),Pelagia(?),Pieniążików,Pereżyr,[…] Zabawski,Axinia Kirszykowa(?),
+55,"НИАБ 136-13-1134, кадр 629 лев.",1785-09-20,1785,Ж,Wira / Wiera(?),,Mikita(?),Ołena(?),Bezi[…]ów(?),Leśnica(?),Janko Burkun,Matruna(?) Berbekowa(?),
+56,"НИАБ 136-13-1134, кадр 629 лев.",1785-10-03,1785,М,Kipryjan,,Iosip,Matrona(?),Mołanin / Mitenin(?),,Pietkin(?) Sawicz,Pełaszka(?) Barysionkowa,
+57,"НИАБ 136-13-1134, кадр 629 лев.",1785-10-19,1785,М,Julian(?),,Pałkin / Pastrin(?),Prosia(?),Poło[…](?),Pereżyr,Matiej(?) Skrypka,Hanna Krywoszcz[okowa],
+58,"НИАБ 136-13-1134, кадр 629 лев.",1785-11-02,1785,М(?),Zinowij / Zienowij(?),,Sumin / Symon(?),Iewka(?),Ka[…](?),Pereżyr,Kozma(?) Hrybok(?),Nasciuka Pieniążi[kowa](?),
+59,"НИАБ 136-13-1134, кадр 629 лев.",1785-11-02,1785,М,Zian[…]a / Zinowij(?),,Micha[ł](?),Natalia,Barysionków / Borysienków(?),Pe[…]wa(?),Janko Iwanowicz / Jawicz(?),Katarzyna Burkunowa(?),
+60,"НИАБ 136-13-1134, кадр 629 лев.",1785-11-23,1785,Ж,Katarzyna,,Kuźma / Kozma(?),Axinia,Kalenik,,Opanas Kalenik,Chwedora Krukowa(?),
+61,"НИАБ 136-13-1134, кадр 627 прав.",1785-12-12,1785,М,Jan,,Iosip,Metruna(?),Achramowiczów,Pereżyr,Chwilip(?) Iwanowicz(?),Iewka Niedźwiedzowa(?),
+62,"НИАБ 136-13-1134, кадр 629 прав.",1785-12-14,1785,М,Ahiej(?),,Jakub,Ahapa,Telichowiczów(?),Pereżyr,Roman Kryłek(?),Na[…] Hryczykowa(?),
+63,"НИАБ 136-13-1134, кадр 629 прав.",1786-01-?,1786,М,Stefan,,Mikołaj / Mikita(?),Axinia,Kryłków(?),Pereżyr,Janko Telichowicz,Nastasia(?) Skrypkowa,
+64,"НИАБ 136-13-1134, кадр 629 прав.",1786-02-04,1786,М,Jan,,Sidor(?),Maryna,Jawiczów(?),Pereżyr,Jaśmien(?) Iowicz(?),Pełaszka Kalenikowa,
+65,"НИАБ 136-13-1134, кадр 629 прав.",1786-02-15,1786,Ж,Ofrozynia / Jewfrozynia(?),,Iosko(?),Ewa(?),Astapenków,,Andrej Hrywicz(?),Ahafia Hanczarykowa(?),
+66,"НИАБ 136-13-1134, кадр 629 прав.",1786-02-15,1786,Ж,Jewdokia(?),,Ostap,Ahripina(?),Szpakowskich / Szpikowskich(?),Tokarnia(?),Piotr Krik / Kruk(?),Chwedora Korszykowa / Kruhowa(?),
+67,"НИАБ 136-13-1134, кадр 629 прав.",1786-02-18,1786,Ж,Ahafia,,Zianow / Zinow(?),Jewfrosinia,[…](?),Pereżyr,Zianow(?) […],Jowha(?) Skrypka(?) […]niczowna,
+68,"НИАБ 136-13-1134, кадр 629 прав.",1786-02-?,1786,М,Trofim(?),,Lewon,Hanna,Krywoszczoków(?),,Iwan Kr[…]szczyk(?),Chwedora Krukowa,
+69,"НИАБ 136-13-1134, кадр 629 прав.",1786-03-15,1786,М,Ostap,,Janko,Awdzieja(?),Burłaków / Burkunów(?),Pereżyr,Achrem(?) Iwanowicz,[…] Nowikowa(?),
+70,"НИАБ 136-13-1134, кадр 629 прав.",1786-03-23,1786,Ж,Daria,,Michałka,Chwedora,Mo[…]wiczów(?),,[…] Pawłowicz(?),Paraska(?) […],
+71,"НИАБ 136-13-1134, кадр 629 прав.",1786-04-01,1786,М,[…],,Kiprijan(?),Chadora(?),Kunców(?),,Ja[…] […]enowicz(?),Nasciuka(?) Wołczykowa(?),
+72,"НИАБ 136-13-1134, кадр 630 лев.",1786-04-10,1786,М,Melecia(?),,Aleś(?),[…],Walewicz(?),,Josip Achremowicz,Melania(?) Chwit[…](?),
+73,"НИАБ 136-13-1134, кадр 630 лев.",1786-04-21,1786,Ж,Tekla(?),,Sidor(?),Agata(?),Zabawski(?),Pereżyr(?),Opanas Telichowicz,Alena Mie[…]cnowa(?),
+74,"НИАБ 136-13-1134, кадр 629 прав.",1786-04-23,1786,Ж,Ahafia(?),,[…],Matruna,Jawiczów,Pereżyr,Janko Czyżewko(?),Hanna Czyżewkowa(?),
+75,"НИАБ 136-13-1134, кадр 630 лев.",1786-04-??,1786,М,[…],,Pilip,Ulana,Pułaczewski(?),,Danko(?) […],[…] Kuchowa(?),
+76,"НИАБ 136-13-1134, кадр 630 лев.",1786-07-05,1786,Ж,Marja,,Filip,Nastazja,Pałaczewski(?),Pereżyr,Jan Fitonowicz,Axinia Kalinikowa,
+77,"НИАБ 136-13-1134, кадр 630 лев.",1786-07-06,1786,М,Ila(?),,Janko,Paraskiewia,Fitonowicz,Pereżyr,Hryszko Kalenik(?),Ulana Barysionkowa(?),
+78,"НИАБ 136-13-1134, кадр 630 лев.",1786-08-23,1786,М,Akapon(?),,Kallin(?),Zienia(?),S[…]inów(?),Pereżyr,Iwan Krywaszczok(?),Hanna Maczu[…](?),
+79,"НИАБ 136-13-1134, кадр 630 лев.",1786-09-01,1786,М,Symon,,Zinow(?),Praskowija,Koch(?),,Kondrat Azzowka(?),Malania(?) Danilowiczowa,
+80,"НИАБ 136-13-1134, кадр 630 лев.",1786-09-06,1786,Ж,Anna,,Prokop,Domna,[…]czek(?),Pereżyr,Raman(?) Hrybok(?),Akafia(?) Jurkowa(?),
+81,"НИАБ 136-13-1134, кадр 630 лев.",1786-09-19,1786,М,Dzianis(?),,Chwiedor,Katerzyna,Maczu[…](?),Pereżyr(?),Klim Łukjanczyk,Łukija(?) Sawiczowna(?),
+82,"НИАБ 136-13-1134, кадр 630 лев.",1786-09-23,1786,М,Ławryn,,Harasim,A[…](?),Kow[…](?),Pereżyr,Michał Hryczyk,Praskowija Łaymowna(?),
+83,"НИАБ 136-13-1134, кадр 630 лев.",1786-09-26,1786,Ж,Alinia(?),,Josip,Matruna(?),Achremowicz(?),Pereżyr,Chwiedor Fitonowicz(?),Minika(?) Łukjanowiczowa(?),
+84,"НИАБ 136-13-1134, кадр 630 лев.",1786-10-03,1786,М,Naum,,Iwan,Anna,Krywaszczok(?),Pereżyr,1o JW Pan Antoni Pohoski(?); 2do JW Pan Zacharjasz(?) Kobacewicz(?); 3tio Jan Krywaszczok(?),JPani Bobunisko(?) Wendrawska(?); JPani Małgorzata Traczewska(?); Tacija(?) Biehunowa,
+85,"НИАБ 136-13-1134, кадр 630 прав.",1786-10-22,1786,М,Stepan,,Hawryła(?),Chadora,Chwitonowicz(?),Pereżyr,Stepan Kunco(?),Zofija Maciukowa(?),
+86,"НИАБ 136-13-1134, кадр 630 прав.",1786-10-25,1786,М,Ilia,,Hryszka,Aksinia,Skrypka(?),Pereżyr,Ławryn Kalenik,Awdziucha Fitonowiczowa,
+87,"НИАБ 136-13-1134, кадр 630 прав.",1786-10-27,1786,М,Marcin(?),,Jan,Domna,Krywaszczok,Pereżyr,Leon Korszyk,Zienia(?) Krywaszczokowna,
+88,"НИАБ 136-13-1134, кадр 630 прав.",1787-02-09,1787,Ж,Ahafia,,Maxim,Hanna,Kalenik(?),Pereżyr,Kuzma(?) Kalenik,Axinia Hryczykowa,
+89,"НИАБ 136-13-1134, кадр 630 прав.",1787-03-16,1787,Ж,Jowdochia(?),,Janko,[…],Sawicz,Pereżyr,Chwiedor Korszyk,Chima(?) Sawiczowa(?),
+90,"НИАБ 136-13-1134, кадр 630 прав.",1787-04-06,1787,М,Hapon(?),,Marcin,Chwiesia(?),Pantkiewicz(?),Pereżyr,Kondrat(?) Zmitronek(?),Parasha(?) Biehunowa,
+91,"НИАБ 136-13-1134, кадр 630 прав.",1787-04-13,1787,Ж,Ahafia,,Fabian(?),Jewdosia(?),Krywaszczok(?),Pereżyr,Sien[…] Korszyk(?),Ahapa Kownacka,
+92,"НИАБ 136-13-1134, кадр 630 прав.",1787-04-21,1787,Ж,Ahafia(?),,Josip,[…],Korszyk(?),Pereżyr,Hryszko Hancerzyk(?),Taciana Pieniążikowa(?),
+93,"НИАБ 136-13-1134, кадр 630 прав.",1787-04-23,1787,Ж(?),Alona(?),,Zinow(?),Tatiana(?),Skrypka(?),Pereżyr,Jakub Skrypka(?),Ahapa(?) […]anczykowa(?),
+94,"НИАБ 136-13-1134, кадр 630 прав.",1787-04-27,1787,М,Jakow(?),,Jan(?),Mar[…](?),[…],Pereżyr,Jakub […],[…]ckowa(?),
+95,"НИАБ 136-13-1134, кадр 633 лев.",1787-06-13,1787,М,Roman(?),,Opanas,Wira(?),Telichowicz,Pereżyr(?),Josip Achremowicz,Darja Burkunowa(?),
+96,"НИАБ 136-13-1134, кадр 633 лев.",1787-06-15,1787,М,Prochor(?),,Wasil,Hry[…](?),[…]wczan (Mowczan?),Pereżyr,Kirjan(?) Kalenik,Matrona Iwanowiczowa(?),
+97,"НИАБ 136-13-1134, кадр 633 лев.",1787-06-23,1787,Ж,Ahafia,,[…],[…],Telichowicz(?),Pereżyr(?),Olexi Korszyk,D[…] […],
+98,"НИАБ 136-13-1134, кадр 633 лев.",1787-06-29,1787,М,Stepan(?),,Harasim(?),[…],Kownacki(?),,[…] Achremowicz(?),[…] Kownacka(?),
+99,"НИАБ 136-13-1134, кадр 633 лев.",1787-06-??,1787,М(?),Wasil(?),,Hryszka(?),Ahapa(?),Korszyk(?),,Opanas Telichowicz (записан дважды),Mar[…] Sieniawa(?); […] Jawdziewiczowa(?),
+100,"НИАБ 136-13-1134, кадр 633 лев.",1788-01-22,1788,Ж,Nastazja(?),,Tichon(?),[…],Łucki(?),,Cieszko(?) Telichowicz,Awdziucha(?) Cieszkowa(?),
+101,"НИАБ 136-13-1134, кадр 633 лев.",1788-01-30,1788,Ж,Zienowia(?),,Michał,Anna,Hryczyk(?),,Jakub Sawicz,Hanna Krywaszczokowa(?),
+102,"НИАБ 136-13-1134, кадр 633 лев.",1788-02-02,1788,М,Symon,,Mikołaj,Paraska(?),Pieniążik(?),Pereżyr,Josip Zabawski,Hanna Korszykowa(?),
+103,"НИАБ 136-13-1134, кадр 633 лев.",1788-02-14,1788,Ж,Ahafia,,[…],Anna,Chwitonowicz(?),,Jewchim(?) Sawicz,Marta(?) Łaymowa(?),
+104,"НИАБ 136-13-1134, кадр 633 прав.",1788-02-20,1788,М,Grzegorz,,Jan,Marianna,Jakubowski,,JP Jan Malicki; WJP Jerzy(?) Maciejewski(?),JP Elżbieta Bołtruszenkowa(?); WP Panna Dziewochówna(?),
+105,"НИАБ 136-13-1134, кадр 633 лев.",1788-03-25,1788,Ж,Chadosia(?),,Dziomid,Natalia,Mawczan(?),,Pilip Charyton(?),Alona(?) Mawczanowa(?),
+106,"НИАБ 136-13-1134, кадр 634 прав.",1788-05-25,1788,М,Wasil,,Jan(?),Awdziucha,Chwitonowicz,Pereżyr,Leon(?) Teinic[…](?),Hanna Moczukowa(?),
+107,"НИАБ 136-13-1134, кадр 634 прав.",1788-06-06,1788,Ж,Chwiedora(?),,Josip,Matrona,Sawicz,,Pawel(?) Sawicz,Maria Hryczy[…]ewna(?),
+108,"НИАБ 136-13-1134, кадр 634 прав.",1788-07-25,1788,М,Jan,,Achrem,Pel[…](?),Barkun(?),Pereżyr,Dawyd Zabawski,Ahapa Iwanowiczowa(?),
+109,"НИАБ 136-13-1134, кадр 628 прав.",1788-08-06,1788,Ж(?),Ana(?),,[…],Maryna(?),Dziubanych / Szkubnych(?),Pereżyr,Chwiedor Borysik(?),[…]ka(?),
+110,"НИАБ 136-13-1134, кадр 634 прав.",1788-08-26,1788,М,Mikita(?),,Opanas,Maria,Telichowicz,Pereżyr,Josip Achremowicz,Darja Hrybkowa(?),
+111,"НИАБ 136-13-1134, кадр 634 прав.",1788-09-20,1788,М,Mikołaj,,Hry[…](?),Natalia(?),Kart[…](?),Pereżyr,Kondrat K[…],Tatiana(?) Skrypkowa(?),
+112,"НИАБ 136-13-1134, кадр 634 прав.",1788-09-26,1788,М,Jan,,Jewchim,Tacjana,Zabawski,,Josip Achremowicz,Łukija(?) Krywaszczokowa(?),
+113,"НИАБ 136-13-1134, кадр 634 прав.",1788-09-??,1788,Ж,Fiedora,,Maciej(?),Hrypina(?),[…],Pereżyr,Fiedor Skrypko,[…]ta Skrypkowna(?),
+114,"НИАБ 136-13-1134, кадр 634 прав.",1788-10-13,1788,Ж,Paładzia(?),,Kuźma,Axinia(?),Łukjanczyk(?),Pereżyr,Opanas Kalenik,Chadosia(?) Krukowa(?),
+115,"НИАБ 136-13-1134, кадр 634 прав.",1788-11-05,1788,Ж,Zienowia(?),,Artemon(?),[…],Sawicz(?),,[…] Zabawski,Julijana(?) Sawiczowna(?),
+116,"НИАБ 136-13-1134, кадр 634 прав.",1789-01-06,1789,М,Jan,,Antoni(?),[…],[…],,[…],[…],
+117,"НИАБ 136-13-1134, кадр 635 лев.",1789-02-03,1789,М,Wasyl,,[…],Zofija(?),Skrzyniec(?),,Iwan Krywaszczok(?),Hanna Maczukowa(?),
+118,"НИАБ 136-13-1134, кадр 635 лев.",1789-02-21,1789,М,Izydor,,Josip,Nastasia(?),Korszyk(?),Pere[…](?),Hryszko Hamelka(?),Taciana Pieniążikowa(?),
+119,"НИАБ 136-13-1134, кадр 635 лев.",1789-03-09,1789,М,Supron,,Syd(?),Maria,Barysionek(?),,Hryszko Kalenik(?),Awdziucha(?) Sawiczowa,
+120,"НИАБ 136-13-1134, кадр 635 лев.",1789-06-30,1789,М,Piotr,,Jakim(?),Jewfimia(?),Sawicz(?),Pereżyr,Andrey Swiryd,Ahapa Asta[…](?),
+121,"НИАБ 136-13-1134, кадр 635 лев.",1789-06-30,1789,Ж,Hrypinija (Agrypina?),,Jakim(?),Jewfimia(?),Sawicz(?),Pereżyr,Sawasiey(?) Saczek(?),Anna Swirydowa(?),
+122,"НИАБ 136-13-1134, кадр 635 лев.",1789-07-11,1789,Ж,[…]fia(?),,Pilip,Nastazja,Krywaszczok,,Kuźma […]łupyn(?),Ewfrozynija Sawiczowa,
+123,"НИАБ 136-13-1134, кадр 635 лев.",1789-07-13,1789,М,Ha[…]a(?),,Dziamid,Maria,Barys(?),Pereżyr,Kondrat Łay[…](?),Ewdokija Czyżowiczycha(?),
+124,"НИАБ 136-13-1134, кадр 635 лев.",1789-07-29,1789,Ж,Anna,,Stepan,Chowra,Kunco(?),Pereżyr,Janka Fitonowicz(?),[…] Korszykowa,
+125,"НИАБ 136-13-1134, кадр 635 лев.",1789-08-29,1789,Ж,Natalija(?),,Cimoch(?),Matruna,Sawicz,Pereżyr,Janka […],Ulana Barysionkowa(?),
+126,"НИАБ 136-13-1134, кадр 635 лев.",1789-09-02,1789,М,Symon,,Kaleynik,Natalia,Pieniążik(?),,[…] Maksimowicz,Katerzyna Astaponkowna(?),
+127,"НИАБ 136-13-1134, кадр 635 лев.",1789-09-??,1789,Ж,[…],,Pilip,Julienia(?),Hryczyk,,[…] Ma[…],Ahapa […]owiczowa(?),
+128,"НИАБ 136-13-1134, кадр 635 лев.",1789-10-03,1789,М(?),Kuźma(?),,Harasim,Ulana(?),[…],,[…] Rodzewicz(?),Matrona Hryblówna(?),
+129,"НИАБ 136-13-1134, кадр 635 прав.",1789-11-20,1789,М,Janka,,Chwe[…](?),Akafia(?),Nowik,,Wasil Krywaszczok(?),Natalia Krywaszczokowa(?),
+130,"НИАБ 136-13-1134, кадр 635 прав.",1789-12-02,1789,Ж,Anna,,Omelko(?),Axinia,[…],Zazierze,Ostafiey(?) Sałowicz(?),Sałowa(?),
+131,"НИАБ 136-13-1134, кадр 635 прав.",1789-12-16,1789,М,Nicypor(?),,Nicypor(?),Paraska,Burtałowicz(?),,[…] Sawicz(?),Anna,
+132,"НИАБ 136-13-1134, кадр 635 прав.",1789-12-17,1789,Ж,Uliana,,Janka,[…]ka(?),Krywaszczok,,Leon Korszyk,Ahafia Krywaszczokowa,
+133,"НИАБ 136-13-1134, кадр 635 прав.",1789-12-20,1789,М,Stefan,,Marcin,Maryna,[…]stawow(?),,Pawluk Zmitronek,Anna Ma[…]szyna(?),
+134,"НИАБ 136-13-1134, кадр 635 прав.",1789-12-30,1789,М,Stefan,,Antoni,Magdalena,Nowik(?),Łaczina(?),"WJmć Pan Antoni Sawicki, Regent Mir[ski](?); Josip Achremowicz",Anna Bazmanówna(?); WJmć Pani z Sawickich […]dynelina(?),
+135,"НИАБ 136-13-1134, кадр 635 прав.",1790-01-13,1790,М,Janka,,Hryszko,Ahafia,Kuc(?),Pereżyr,Ostanasy(?) […],Awdziucha(?) Łukjanczykówna(?),
+136,"НИАБ 136-13-1134, кадр 635 прав.",1790-01-20,1790,М,Jewchim,,Jewchim,Tacjana,Zabawski,Pereżyr,Josip Achremowicz,Łukija(?) Biehunowa,
+137,"НИАБ 136-13-1134, кадр 635 прав.",1790-01-20,1790,М,Hryszko,,Harasim,Mac[…](?),[…],,Ihnat(?) […],[…],
+138,"НИАБ 136-13-1134, кадр 637 лев.",1790-01-26,1790,Ж,Zinowia(?),,Kirył(?),Julia(?),Dziemianowiczych(?),Wapior[…](?),Szczepan Szy[…](?),Akafia Sudzichowa(?),
+139,"НИАБ 136-13-1134, кадр 637 лев.",1790-01-27,1790,Ж,Akafia,,Prokop / Trofim(?),Domna,Matwar[…]ow(?),Pereżyr,Łaman Marcinowicz(?),Akafia Iwanowiczowa(?),
+140,"НИАБ 136-13-1134, кадр 637 лев.",1790-01-28,1790,М,Ignaty(?),,Kuźma,Chwadora / Hraboda(?),Bielawskich(?),Pereżyr,Leon Korszyk,Juliana Cuszczowa(?),
+141,"НИАБ 136-13-1134, кадр 637 лев.",1790-03-31,1790,М,Jan,,Prokop,Andzieja(?),Zachorzych(?),Pereżyr,Michał Barysionek; Harasim Kownacki,Panna Anastazya Komarowna; Anna Krywoperelowa(?),
+142,"НИАБ 136-13-1134, кадр 637 лев.",1790-04-12,1790,М,Marcin(?),,Andrej,Natalia,Cieżowskich / Cyżowskich(?),Pereżyr,Kondrat Ciżowski(?),Łukieria Ciżowkowa(?),
+143,"НИАБ 136-13-1134, кадр 637 лев.",1790-04-18,1790,Ж,Teodora,,Nazar,Zynowia(?),Zabawskich,Pereżyr,Mikołaj Pieniażek(?),Nastazja Hrybkowa(?),
+144,"НИАБ 136-13-1134, кадр 637 лев.",1790-06-10,1790,Ж,Kalina / Kulina(?),,Sawastian(?),Fiewronia(?),Kosianow(?),Pereżyr,Chwiedor Sawicz(?),Justyna(?) Sawicz[…],
+145,"НИАБ 136-13-1134, кадр 637 лев.",1790-06-14,1790,?,Nina(?),,Sawastyjan(?),Anna,Kaponkow / Astaponkow(?),Pereżyr,Mikołaj Pieniażik,Nasta[…](?),
+146,"НИАБ 136-13-1134, кадр 637 лев.",1790-06-15,1790,Ж,Teodozja(?),,Teodor(?),[…],Rosołkow(?),Pereżyr,Pachomiusz(?) Toporyk(?),Marjanna Czorna(?),
+147,"НИАБ 136-13-1134, кадр 637 лев.",1790-06-18,1790,Ж,Akulina(?),,Naum,Zofia,Narum[…](?),Pereżyr,[…],Teodora Krukowa(?),
+148,"НИАБ 136-13-1134, кадр 637 лев.",1790-06-20,1790,Ж,Fewronia,,Archip(?),Maryanna(?),Jakimow(?),Pereżyr,[…] Ostaf(?),Jewdokia Chersonowa(?),
+149,"НИАБ 136-13-1134, кадр 637 лев.",1790-06-27,1790,Ж,Fewronia,,Ewstafij(?),Helena,Hrab[…](?),Pereżyr,Michał(?) Ostap[…](?),Jewgienia Sawiczowa(?),
+150,"НИАБ 136-13-1134, кадр 637 прав.",1790-07-14,1790,Ж,Fewronia(?),,[…],[…],Kownackich(?),[…],Josif Korczak(?),Jewhenia Sakaukowa(?),
+151,"НИАБ 136-13-1134, кадр 637 прав.",1790-07-16,1790,Ж,Marjana(?),,[…],[…],Astaponkow(?),Pereżyr,Symon Rodzie[…](?),[…],
+152,"НИАБ 136-13-1134, кадр 637 прав.",1790-07-20,1790,Ж,Elżbieta(?),,Michał,Juliana,Borysikow(?),Pereżyr,Jan Sawicz; W[ielmożny] JP Józef Kaszmon(?),Tatiana B[…](?); JPanna Nastazya Komarówna,
+153,"НИАБ 136-13-1134, кадр 637 прав.",1790-07-22,1790,Ж,Juliana,,Józef,Anna,Maczuta(?),,Ławrenty Chwitonowicz / Charitonowicz(?),Apolonia Zabawskaja,
+154,"НИАБ 136-13-1134, кадр 637 прав.",1790-08-02,1790,М,Stefan,,Zien[…](?),Jefrozyna(?),Łokinow(?),Pereżyr,Zinowij Słożyk(?),Paraskewia Sywaszkowa(?),
+155,"НИАБ 136-13-1134, кадр 637 прав.",1790-08-02,1790,Ж,Helena,,Teodor(?),Akafia,Klindukow(?),Pereżyr,Theodor Iwańczyk(?),Dominika Jarowiczowa(?),
+156,"НИАБ 136-13-1134, кадр 637 прав.",1790-08-19,1790,Ж,Katharyna,,Jan,Feli[…](?),Janowiczow(?),Zasołowo(?),W[ielmożny] JMć Pan Antoni Sawicki,JMć Panna Honorata Sawiczówna(?),
+157,"НИАБ 136-13-1134, кадр 637 прав.",1790-09-08,1790,М,Jan,,Jakow(?),Anna,Bazalikow(?),Pereżyr,Jan Cyżowski(?),Akafia Tulijanczykowa / Łukjanczykowa(?),
+158,"НИАБ 136-13-1134, кадр 637 прав.",1790-09-24,1790,М,Jan,,Janko,Axenija,Czyżonkow(?),Pereżyr,Michał Unorowski(?),Andzruka(?) Czyżonkówna,
+159,"НИАБ 136-13-1134, кадр 637 прав.",1790-10-29,1790,Ж,Paraskiewia,,Dziemian(?),Marja,Barysionkow / Barysiłow(?),Pereżyr,Sawka Chałtanik(?),Marjanna Czorna(?),
+160,"НИАБ 136-13-1134, кадр 637 прав.",1790-10-29,1790,М,Isak,,Janko,Audocja(?),Hrybkowych(?),,Janko Łukjanczyk,Taciana Lettenka(?),
+161,"НИАБ 136-13-1134, кадр 653 прав.",1790-12-03,1790,М,Andrzej,,Bazyli(?) / Baryła(?),Zofia,Mazułków(?),Pereżyr,Jakub Sawicz(?),"Łucja(?) Zabawska, dziewica(?)",
+162,"НИАБ 136-13-1134, кадр 653 прав.",1790-12-06,1790,М,Mikołaj,,Kantan(?) / Kajetan(?),Natalia,Pinczików(?) / Pinczuk(?),Pereżyr,Klemens Łukianczyk(?),Teofila Astaszonkowa,
+163,"НИАБ 136-13-1134, кадр 637 прав.",1790-12-20,1790,М,Danyła,,Anton(?),Jewka(?),Sawiczy,,Nazar(?) Zabawski,Łukieria Maysiewicha(?),
+164,"НИАБ 136-13-1134, кадр 639 лев.",1790-12-22,1790,М,Ihnat,,Wasil,Jowha(?),Łoheńkiew / Łohinkow(?),Pereżyr,Pan Jan Kowalewski Kaprał(?); Zienow[ij] Łahiniec(?),Panna Nastazja Komarówna; Anna Krywaszczokowa,
+165,"НИАБ 136-13-1134, кадр 639 лев.",1790-12-22,1790,М,Daniła,,Zienow[ij],Łukierya,Krywoszczokow,Pereżyr,Janko Łukianczyk,Anna Skrypkowa,
+166,"НИАБ 136-13-1134, кадр 639 лев.",1790-12-22,1790,Ж,Ullana,,Siemion(?),Jowha(?),Ładzinkow / Radzinkow(?),Pereżyr,Harasim Hrybok,Taciana Janowiczowa,
+167,"НИАБ 136-13-1134, кадр 639 лев.",1790-12-22,1790,Ж,Nascinka(?),,Siemion(?),Jowha(?),Ładzinkow / Radzinkow(?),Pereżyr,Kalenik Pieniążik,Domna Mawczanowa,
+168,"НИАБ 136-13-1134, кадр 639 лев.",1791-02-09,1791,?,Jasenia(?),,Leon,Anna,Krzywoszczokow,Pereżyr,Symon Krywoszczok,Teodora Krzywoszczokowa,
+169,"НИАБ 136-13-1134, кадр 639 лев.",1791-02-16,1791,?,Jalenia(?),,Hryhory,Akafia,Hanczarykow,Pereżyr,Opanas Łukianczyk,Maryna Sawiczowa,
+170,"НИАБ 136-13-1134, кадр 639 лев.",1791-03-02,1791,М,Harasim,,Antoni,Teodora,Łukianczykow,Pereżyr,Jan Hrybok,Katarzyna Łukianczykowa,
+171,"НИАБ 136-13-1134, кадр 639 лев.",1791-03-02,1791,Ж,Jewdokia,,Jan,Paraskowia,Chwidonowiczow(?),Pereżyr,Hryszko(?) Kalenik,Juliana Karysiakowa(?),
+172,"НИАБ 136-13-1134, кадр 639 прав.",1791-05-18,1791,М,Michayło,,Dziemian(?),Natalia,Mowczanow,Pereżyr,Filip Hryczyk,Helena Mowczanowa,
+173,"НИАБ 136-13-1134, кадр 639 прав.",1791-07-12,1791,Ж,Anna,,Josif,Matrona,Achramowiczow,Pereżyr,Michał Iwanowicz,Jowkerya(?) Radzikowa,
+174,"НИАБ 136-13-1134, кадр 639 прав.",1791-07-12,1791,Ж,Marya,,Kondrat,Pa[ra]sia,Krywaszczokich(?),Pereżyr,Łatap[…] Katusza(?),Julkiana Krywaszczoka,
+175,"НИАБ 136-13-1134, кадр 639 прав.",1791-10-12,1791,М,Fylip,,Jan,Nastazja,Skrypkow,Pereżyr,Łukian Czyżowka(?),Chwedora Taresowiczowa(?),
+
+## Браки
+№,Лист,Дата,Год,Жених,Отец жениха,Жених: М/В,Невеста,Отец невесты,Невеста: Д/В,Жених откуда,Невеста откуда,Свидетели
+1,"НИАБ 136-13-1134, кадр 643 прав.",1784-01-27,1784,Iermole Swirdzenko(?),,,Parasko Jesipowna(?),,Д,,Pereżyr(?),Maxim Wierciński; Nieczypor(?) Zawerencki(?)
+2,"НИАБ 136-13-1134, кадр 643 прав.",1784-02-?,1784,Amilian(?) […],,,[…]owna(?),,Д,,,Jachim(?) Sawicz(?); […]
+3,"НИАБ 136-13-1134, кадр 643 прав.",1784-04-21,1784,Kondrat Krywoszczok(?),,,Paraska Ostapowna(?),,Д,,Pereżyr(?),Potap Kałużyn(?); Kuźma […](?); Michał Kryczyk(?)
+4,"НИАБ 136-13-1134, кадр 643 прав.",1784-05-05,1784,Parchim Iwich(?),,,Prasia(?) Atłeminówna(?),,Д,,,Gawryło Darułas(?); Janko […](?)
+5,"НИАБ 136-13-1134, кадр 643 прав.",1784-05-15,1784,Jan Krywoszczok(?),,,Domna(?) Sawiczówna(?),,Д,,,Michał Kryczyk / Hryczyk(?); Wasil Burkun
+6,"НИАБ 136-13-1134, кадр 643 прав.",1784-05-20,1784,Cimoch(?) Achremowicz(?),,,Katarzyna Łukjanczykówna,,Д,,,Kuźma Achremowicz; Kuźma […](?); Mikołay Łukjanczyk
+7,"НИАБ 136-13-1134, кадр 643 прав.",1784-05-20,1784,Andrzej Chadyko(?),,,Paraska Kochówna(?),,Д,,,Józef Biehun; Kondrat Krubko / Kruk(?); Pilip(?) brat
+8,"НИАБ 136-13-1134, кадр 643 прав.",1784-05-26,1784,Aksien(?) Rosołko(?),,,Ahapa(?) Krywoszczonkówna(?),,Д,Sininki(?),,Andrzej Toporyk; Jendo(?) Kuźmy[…](?)
+9,"НИАБ 136-13-1134, кадр 643 прав.",1784-06-07,1784,Danił(?) Dziemiszewicz(?),,,Maryna Telichowiczówna(?),,Д,,,Iwan(?) Cipryk(?); Jerzy(?) […]
+10,"НИАБ 136-13-1134, кадр 645 лев.",1784-06-24,1784,Dziemid Kowalonek(?),,,Natalia(?) Kałysnikówna(?),,Д,,Pereżyr,Salmon(?) Łukjanczyk(?); Opanas Kalenik(?)
+11,"НИАБ 136-13-1134, кадр 645 лев.",1784-07-?,1784,Maxym(?) Kruk,,,Tekla(?) Pieniażikówna,,Д,,Pereżyr,Ignat brat(?); Mikołay Pieniażik; Maxim […]
+12,"НИАБ 136-13-1134, кадр 645 лев.",1784-08-23,1784,Iwan Sawicz(?),,,Awdziejka(?) Burkunówna,,Д,,,Jakub Skrypka(?); Michał Kryczyk(?); Szymon(?) Burkun
+13,"НИАБ 136-13-1134, кадр 645 лев.",1785-01-?,1785,Janko(?) Kozimirowicz(?),,,Chwiedora(?) Ostapenkówna,,Д,,Pereżyr,Kalenik Hołymowicz(?); Hawryła(?) Kownacki; Chwiedor Kownacki
+14,"НИАБ 136-13-1134, кадр 645 лев.",1785-05-25,1785,Chwiedor Witkowicz(?),,,Tacianna Krywoszczonkówna(?),,Д,,Pereżyr,
+15,"НИАБ 136-13-1134, кадр 645 прав.",1785-06-08,1785,Prakop Murzonek(?),,,Hanna Iwanowiczówna,,Д,,,[…] Hrybok(?); Chwiedor Iwanowicz
+16,"НИАБ 136-13-1134, кадр 645 прав.",1785-06-08,1785,Iwan Krywoszczok(?),,,Hanna Sawiczówna(?),,Д,,,Józef(?) Kruk; Cimoch Sawicz
+17,"НИАБ 136-13-1134, кадр 645 прав.",1785-06-08,1785,Ławryn(?) Berezewicz(?),,,Zinowia(?) Skrypkówna,,Д,,Pereżyr(?),
+18,"НИАБ 136-13-1134, кадр 645 прав.",1785-06-09,1785,Owdziej(?) Asipczyk,,,Katarzyna Cieślówna(?),,Д,,,Dawid Zabawski(?); Jesip Chad[…](?)
+19,"НИАБ 136-13-1134, кадр 645 прав.",1785-07-29,1785,Sawa Atłanin(?) / Achłamin(?),,,Katarzyna Chwitonowiczówna,,Д,,,Pochom(?) Sawicz; Sawko(?) Chwitonowicz
+20,"НИАБ 136-13-1134, кадр 645 прав.",1785-07-29,1785,Dziemian Kaleko(?),,,Daria Hryniewiczówna(?),,Д,,,Chwiedor Sawicz; Jamus(?) Burkun
+21,"НИАБ 136-13-1134, кадр 645 прав.",1785-07-29,1785,Chwiedor(?) Chwitonowicz,,,Hrypina(?) Skrypkówna,,Д,,Pereżyr,
+22,"НИАБ 136-13-1134, кадр 645 прав.",1785-07-29,1785,Aleks(?) Smyk(?),,,Katarzyna Runcówna(?),,Д,,,Pa[…] Smicht(?); Szczepan Runco(?)
+23,"НИАБ 136-13-1134, кадр 647 лев.",1786-05-03,1786,Michał(?) Beryszek(?),,,Uljana(?) Korpykówna(?),,Д,,,Jachim Burkun(?); Chwiedor Sawicz; […](?)
+24,"НИАБ 136-13-1134, кадр 647 лев.",1786-05-09,1786,Iwan Kruk,,,Ma[…] Kalinikówna,,Д,Tokarnia,Pereżyr,Mikita […]; Janka(?) Azar; Hryszka Kalenik
+25,"НИАБ 136-13-1134, кадр 647 лев.",1786-05-21,1786,Maxym Burkun,,,[…] Skrypkówna(?),,Д,,,Łukian Telichowicz(?); Jerko(?) Bychan(?) z Michnowicz(?); […] Hrybok(?)
+26,"НИАБ 136-13-1134, кадр 647 лев.",1786-05-2?(?),1786,Chwiedor(?) […],,,Marja(?) Łukjanczykówna(?),,Д,,,[…] Kruk; Maxim Baczyło(?); […] Hryczyk(?)
+27,"НИАБ 136-13-1134, кадр 647 лев.",1786-06-07,1786,Tadoryn(?) Asipczyk,,,Nasta(?) Chwitonowiczówna,,Д,,,Kryszka Asipczyk; Hawryła Chwitonowicz; Kupryj(?) Zabawski
+28,"НИАБ 136-13-1134, кадр 647 лев.",1787-01-17,1787,Malecij(?) Krywaszczok,,,Hrypina Fitonowiczowa,,В,Pereżyr,Pereżyr,Prachor Krywaszczok; Zinow(?) Skrypka
+29,"НИАБ 136-13-1134, кадр 647 прав.",1787-11-07,1787,Jan(?) […]bowicz(?),,,Pereska Baczyłówna(?),,Д,,,Achrem […](?); Mołej(?) Achremko(?)
+30,"НИАБ 136-13-1134, кадр 647 прав.",1787-11-21,1787,Miron(?) Drozd(?),,,Barbara Pieniażikówna,,Д,,,Jarmoł Kubarczyk(?); Jerzy(?) Walicki(?)
+31,"НИАБ 136-13-1134, кадр 647 прав.",1787-11-21,1787,Iwan Kruk,,,Tacianna Zabawska(?),,Д,,,Mikita Kruk; […] Wierciński
+32,"НИАБ 136-13-1134, кадр 647 лев.",1787-1?-07(?),1787,[…] Medwied(?),,,Pere[ska](?) […],,Д,,,Maxim(?) […]; Jerzy(?) […]
+33,"НИАБ 136-13-1134, кадр 647 прав.",1788-05-09,1788,Kiryło(?) Kołek(?),,,Aryna(?) Łuchowa(?),,Д,,,Chwiedor Sawicz; Stepan Runco(?)
+34,"НИАБ 136-13-1134, кадр 647 прав.",1788-05-24,1788,Jakub Sawicz,,,Zowsia(?) Burkunówna,,Д,,,Cimoch Sawicz; Jakub(?) Burkun
+35,"НИАБ 136-13-1134, кадр 647 прав.",1788-05-?,1788,Prakop Kruk(?),,,Hanna(?) […]czytówna(?),,Д,,,Kuźma(?) […]; Piotr K[…](?); Cimoch Sawicz
+36,"НИАБ 136-13-1134, кадр 647 прав.",1788-10-15,1788,Jan(?) Hanczaryk(?),,,Ahapa Kalikówna(?),,Д,,,[…]ko Turucha(?); Leon Łukjanczyk(?)
+37,"НИАБ 136-13-1134, кадр 647 прав.",1788-11-22,1788,Ihnat(?) Burkun(?),,,Pereska(?) […],,Д,,,
+38,"НИАБ 136-13-1134, кадр 648 лев.",1789-01-28,1789,[…] Zabawski(?),,,[…] Tulisiewiczówna(?),,Д,,,Jesip Achremowicz(?); Chwiedor Sawicz; Iwan Kruk
+39,"НИАБ 136-13-1134, кадр 648 лев.",1789-02-04,1789,Cimoch Kałysnik(?),,,Pracia(?) Skrypkówna,,Д,,,Apanas Kałysnik(?); Dziemid Mowczan; Jakub Skrypka
+40,"НИАБ 136-13-1134, кадр 648 лев.",1789-02-04,1789,[…] Kruk,,,Ulanna Iwanowna(?),,Д,,,Kuźma Kałysnik(?); […] Rosołko(?); Chwiedor Iwanowicz(?); Aksien(?)
+41,"НИАБ 136-13-1134, кадр 648 лев.",1789-05-27,1789,Andrzej Kruk,,,Maryanna Mowczanówna,,Д,"Tokarnia, parafia Leśnicka",parafia Pereżyrska,Mikita Kruk; Dziamid Mowczan
+42,"НИАБ 136-13-1134, кадр 648 лев.",1789-05-28,1789,Kandrat Runc(?),,,Prasia(?) Pacierówna(?),,Д,,Jakubow(?),Hryszka(?) Hanczaryk; Jakub Skrypka; Apanas Łukjanczyk
+43,"НИАБ 136-13-1134, кадр 648 лев.",1789-05-29,1789,Siamion Swiryd(?),,,Taciana Radziukówna(?),,Д,,parafia Pereżyrska,Stepan Mowczan(?); Siamion Radziuk
+44,"НИАБ 136-13-1134, кадр 648 лев.",1789-07-28,1789,Harasim Zubczonek,,В,Paraska Burkowa(?),,В,,,Marcin Mazuta(?); Pawluk Zubczonek
+45,"НИАБ 136-13-1134, кадр 648 лев.",1789-11-04,1789,Floryan Bagamił(?),,М,Maryna Zabawska,,,,,Harasim Kownacki; Siemion Bagamił(?)
+46,"НИАБ 136-13-1134, кадр 648 лев.",1789-11-04,1789,Makar(?) Kruk,,В,Paraska(?) Nowikówna,,Д,,,Janko Zubczonek; Jesip Danilczyk(?)
+47,"НИАБ 136-13-1134, кадр 648 прав.",1789-1?-?,1789,Chwiedor Waszkol(?),,,Marja Zabawska,,Д,,,Dziamid(?) Krywaszczonek(?); Siamion Hryczyk
+48,"НИАБ 136-13-1134, кадр 648 прав.",1790-01-20,1790,Roman Bielski(?),,М,Alona Korszykówna(?),,Д,O[…]rzyna(?),,Jerzy(?) Mowczan(?); Mikołay(?) […]
+49,"НИАБ 136-13-1134, кадр 648 прав.",1790-04-21,1790,Paweł Baczyło,,,Zinowia Krywoszczokówna,,Д,Leśnica («z wsi Leszniey»),,Kondrat Kołbas(?); Ihnat Biehun; Jakub Mieczyk(?)
+50,"НИАБ 136-13-1134, кадр 648 прав.",1790-04-23,1790,Józef(?) Czorny(?),,,Matrona Łukjanczykówna,,Д,Hrebionka(?),,Jarmoł Łukjanczyk; Hawryła Chwitonowicz
+51,"НИАБ 136-13-1134, кадр 648 прав.",1790-07-20,1790,[…] (под пятном),,,[…] (под пятном),,,,,[…] Kuźmin(?); Jan Chalenowicz(?) z Pereżyra
+52,"НИАБ 136-13-1134, кадр 648 прав.",1790-07-20,1790,Wasyl(?) Krywaszczok(?),,,Julianna(?) Achremowiczówna(?),,Д,,,Józef(?) Biehun(?); Chwiedor Sawicz z Pereżyra
+53,"НИАБ 136-13-1134, кадр 648 прав.",1790-07-23,1790,Andrzej Skorobohaty,,М,Katarzyna Astaszonkówna,,Д,,,Patap Zubczonek; Kondrat(?) Astaszonek z Pereżyra
+54,"НИАБ 136-13-1134, кадр 651 лев.",1791-05-04,1791,Fiedor Krywaszczok(?) (в книге «Fiedorowi Krywaszeiowi(?)»),,,Katarzyna Chwitonowiczówna(?),,,Pereżyr,Pereżyr,Mi[…] [Za?]niarik(?); Jakow Achremowicz
+55,"НИАБ 136-13-1134, кадр 651 лев.",1791-05-04,1791,Symon Astaszonek (в книге «Symonu Astaszonku»),,,Zinowia(?) / Zuzia(?) Klindulówna(?),,,Pereżyr,Pereżyr,Danila Astaszonak; Manuił(?) Klindul(?)
+56,"НИАБ 136-13-1134, кадр 651 лев.",1791-06-08,1791,Józef Kuźmak(?) / Łyzmak(?) (в книге «Józefowi […]makowi»),,,Jewdokia Skrypkowych(?) (возможно из семьи Skrypka),,Д,Pereżyr,Pereżyr,Siłka(?) Barysionak(?); Marcin Krywaszczok
+
+## Погребения
+№,Лист,Дата,Год,Пол,Умерший,Возраст,Деревня,Дата погребения,Причина смерти,Где погребён
+1,"НИАБ 136-13-1134, кадр 651 прав.",1784-??-08,1784,Ж,Katarzyna Kentaykowa(?),,,,,przy cerkwi Pereżyrskiej
+2,"НИАБ 136-13-1134, кадр 651 прав.",1784-??-??,1784,М,Mik[…](?) Ko[…]el(?),,,,,przy cerkwi Pereżyrskiej
+3,"НИАБ 136-13-1134, кадр 651 прав.",1785-06-20,1785,М,Alexij Kiszyk(?) / Kipyk(?),,,,,przy cerkwi Pereżyrskiej
+4,"НИАБ 136-13-1134, кадр 651 прав.",1785-??-19,1785,М,Nieczypor(?) Okulk[…](?),,,,,przy cerkwi Pereżyrskiej
+5,"НИАБ 136-13-1134, кадр 651 прав.",1786-01-18,1786,Ж,Tacianna(?) Dziliek[…]owa(?),,,,,przy cerkwi Pereżyrskiej
+6,"НИАБ 136-13-1134, кадр 651 прав.",1786-02-11,1786,М,Barbon(?) […],około lat 70(?),,,,przy cerkwi Pereżyrskiej
+7,"НИАБ 136-13-1134, кадр 651 прав.",1786-02-12,1786,М,Lewon Krywoszejczyk(?),około(?) lat 60,,,,przy cerkwi Pereżyrskiej
+8,"НИАБ 136-13-1134, кадр 651 прав.",1786-02-13,1786,М,Jan Pianczyk(?) / Pionczyk(?),lat 20,,,,pochowany [Hamy…(?)] — место неясно
+9,"НИАБ 136-13-1134, кадр 651 прав.",1786-02-13,1786,М,Mikita(?) Iohienko(?),lat 76(?),,,,przy cerkwi Pereżyrskiej
+10,"НИАБ 136-13-1134, кадр 651 прав.",1786-04-??,1786,Ж,Ka[…]a(?) Barysionkowa,lat 35(?),,,,przy cerkwi Pereżyrskiej
+11,"НИАБ 136-13-1134, кадр 651 прав.",1786-04-??,1786,Ж,Awdzienia(?) Krywaszczokowa(?),około lat 50,,,,przy cerkwi Pereżyrskiej
+12,"НИАБ 136-13-1134, кадр 652 лев.",1786-04-??,1786,М,Hawryła(?) Deniba(?) / Daniła(?),,,,,przy cerkwi Pereżyrskiej
+13,"НИАБ 136-13-1134, кадр 652 лев.",1786-07-01,1786,М,Juwenaly(?) Szurch[…](?),lat około 50,,,,przy cerkwi Pereżyrskiej
+14,"НИАБ 136-13-1134, кадр 652 лев.",1787-11-06,1787,М,Kupr[…](?) […]sieniec(?),,,,,przy cerkwi Pereżyrskiej
+15,"НИАБ 136-13-1134, кадр 652 лев.",1787-11-11,1787,М,Wasyl(?) Lebiedzkin(?),,,,,przy cerkwi Pereżyrskiej
+16,"НИАБ 136-13-1134, кадр 652 лев.",1788-01-29,1788,М,Piotr(?) Pienieżik(?),,,,,przy cerkwi Pereżyrskiej
+17,"НИАБ 136-13-1134, кадр 652 лев.",1788-02-07,1788,Ж,Maria(?) Sawiczowa,,,,,przy cerkwi Pereżyrskiej
+18,"НИАБ 136-13-1134, кадр 652 лев.",1788-03-25,1788,М,[…],lat 20(?),,,,przy cerkwi Pereżyrskiej
+19,"НИАБ 136-13-1134, кадр 652 лев.",1788-06-24,1788,М,Mich[ał](?) […],,,,,przy cerkwi Pereżyrskiej
+20,"НИАБ 136-13-1134, кадр 652 лев.",1788-08-17,1788,М,Ławryn(?) Kunic[…](?),lat 70,,,,przy cerkwi Pereżyrskiej
+21,"НИАБ 136-13-1134, кадр 652 лев.",1789-01-01,1789,М,Chwiedor Korszyk(?),lat 40,,,,przy cerkwi Pereżyrskiej
+22,"НИАБ 136-13-1134, кадр 652 лев.",1789-02-10,1789,Ж,Anna Bielawska(?),,,,,przy cerkwi Pereżyrskiej
+23,"НИАБ 136-13-1134, кадр 652 прав.",1789-03-17,1789,М,Alex[…](?) Klindul(?),,,,,przy cerkwi Pereżyrskiej
+24,"НИАБ 136-13-1134, кадр 652 прав.",1789-03-??,1789,М,Patap Krywaszczok,,,,,przy cerkwi Pereżyrskiej
+25,"НИАБ 136-13-1134, кадр 652 прав.",1790-01-17,1790,Ж,Matrona(?) Marcinowiczowa,,,,,na mogiłkach Zabłockich(?)
+26,"НИАБ 136-13-1134, кадр 652 прав.",1790-02-06,1790,М,Włas Klindul(?),lat koło dwudziestu,,,,na mogiłkach Zabłockich(?)
+27,"НИАБ 136-13-1134, кадр 652 прав.",1790-02-08,1790,Ж,Jewdokia(?) Burkunowa(?) / Barkunowa(?),lat koło sześćdziesięciu(?),,,,na Cmentarzu
+28,"НИАБ 136-13-1134, кадр 652 прав.",1790-02-21,1790,М,Paweł Bachur(?),koło lat 90,,,,na Cmentarzu Cerkwi Pereżyrskiej
+29,"НИАБ 136-13-1134, кадр 652 прав.",1790-03-22,1790,М,Chwiedor Kocho[…](?),lat około dwudziestu(?),,,,przy Cerkwi Pereżyrskiej
+30,"НИАБ 136-13-1134, кадр 652 прав.",1790-03-23,1790,М,Sawka(?) Cirowka(?),około 16,,,,przy Cerkwi Pereżyrskiej(?)
+31,"НИАБ 136-13-1134, кадр 652 прав.",1790-03-25,1790,Ж,Ona[…](?) Krywaszczokowa,lat około 30(?),,,,przy Cerkwi Pereżyrskiej
+32,"НИАБ 136-13-1134, кадр 652 прав.",1790-03-30,1790,Ж,[…]fia(?) Krywaszczokówna,[…],,,,przy Cerkwi Pereżyrskiej
+33,"НИАБ 136-13-1134, кадр 652 прав.",1790-04-05,1790,Ж,[…] Burłunowa(?) / Burkunowa(?),lat około 30(?),,,,przy Cerkwi Pereżyrskiej
+34,"НИАБ 136-13-1134, кадр 653 лев.",1790-04-06,1790,М,Josyp(?) Daniław[…](?),lat około 40,,,,przy Cerkwi Pereżyrskiej
+35,"НИАБ 136-13-1134, кадр 653 лев.",1790-04-07,1790,Ж,Natala(?) Haj[…](?),lat około dwóch,,,,przy Cerkwi Pereżyrskiej
+36,"НИАБ 136-13-1134, кадр 653 лев.",1790-04-07,1790,М,Korniej(?) Zabawski(?),lat trzy(?),,,,przy Cerkwi Pereżyrskiej
+37,"НИАБ 136-13-1134, кадр 653 лев.",1790-04-09,1790,М,Danila Za[…]wski(?),lat 3(?),,,,przy Cerkwi Pereżyrskiej
+38,"НИАБ 136-13-1134, кадр 653 лев.",1790-04-10,1790,Ж,"Agafia(?) […]ewa(?), dziecię",lat 8(?),,,,przy Cerkwi Pereżyrskiej
+39,"НИАБ 136-13-1134, кадр 653 лев.",1790-05-23,1790,М,Kondrat Łukianczyk(?),lat 83(?),,,,przy Cerkwi Pereżyrskiej
+40,"НИАБ 136-13-1134, кадр 653 лев.",1790-05-24,1790,М,Ławren[…](?) Łukianczyk(?),lat 48(?),,,,przy Cerkwi Pereżyrskiej
+41,"НИАБ 136-13-1134, кадр 653 лев.",1790-05-26,1790,Ж,Ulinia(?) Mauczanowa(?) / Mowczanowa(?),lat 20,,,,przy Cerkwi Pereżyrskiej
+42,"НИАБ 136-13-1134, кадр 653 лев.",1790-05-30,1790,Ж,Wasi[lisa?](?) Krywaszczokowa,lat 80,,,,przy Cerkwi Pereżyrskiej
+43,"НИАБ 136-13-1134, кадр 653 лев.",1790-06-08,1790,М,Leon(?) […],[…],,,,przy Cerkwi Pereżyrskiej
+44,"НИАБ 136-13-1134, кадр 653 прав.",1790-06-09,1790,М,[…]man(?) Kucza(?),lat około 20,,,,przy Cerkwi Per[eżyrskiej]
+45,"НИАБ 136-13-1134, кадр 653 лев.",1790-06-??,1790,М,Andrey L[…](?),lat 40(?),,,,[…]
+46,"НИАБ 136-13-1134, кадр 653 прав.",1790-07-14,1790,М,Michał Kozan[…](?),,,,,przy Cerkwi Pereżyrskiej
+47,"НИАБ 136-13-1134, кадр 653 прав.",1790-09-03,1790,М,Marcin Nowik(?) / Nawrik(?),,,,,przy cerkwi Pereżyrskiej
+48,"НИАБ 136-13-1134, кадр 653 прав.",1791-04-02,1791,М,Symon Mowczan(?),lat 8(?),Pereżyr,,,na mogiłkach w Pereżyrze
+49,"НИАБ 136-13-1134, кадр 653 прав.",1791-04-10,1791,М,Nik[ifor](?) […],,,,,przy Cerkwi Pereżyrskiej
+50,"НИАБ 136-13-1134, кадр 653 прав.",1791-04-10,1791,М,Kondrat Cirowka(?) / Ciwowka(?),lat 60(?),,,,przy Cerkwi Pereżyrskiej
+51,"НИАБ 136-13-1134, кадр 653 прав.",1791-05-14,1791,Ж,Krystyna(?) Cirowkowska(?),lat 40(?),,,,przy Cerkwi Pereżyrskiej na Cmentarzu
+52,"НИАБ 136-13-1134, кадр 653 прав.",1792-03-14,1792,М,"Maciej(?), syn Józefa Kotoczyńskiego(?) (szlachetny)",lat 11(?),,,,przy Cerkwi Pereżyrskiej
+53,"НИАБ 136-13-1134, кадр 653 прав.",1792-03-24,1792,М,Adam Mowczan(?),lat 4(?),Pereżyr,,,na mogiłkach w Pereżyrze
+

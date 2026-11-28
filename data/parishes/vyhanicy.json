@@ -1,0 +1,76 @@
+{
+ "id": "vyhanicy",
+ "name": {
+  "ru": "Выгоничи",
+  "be": "Выганічы",
+  "en": "Vyhaničy"
+ },
+ "church": {
+  "ru": "Выгоничская церковь, униатская · Минский уезд",
+  "be": "Выганіцкая царква, уніяцкая · Мінскі павет",
+  "en": "Church of Vyhaničy, Uniate · Minsk district"
+ },
+ "rite": "east",
+ "panorama": "img/vyhanicy-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь, Выгоничи, Минский уезд. Индекс выборочный: пока только браки 1819, 1820 и 1822 годов (14) — из сводного дела копий метрик браков униатских церквей Минского уезда. Крещения и погребения ещё не проиндексированы.",
+  "be": "Уніяцкая царква, Выганічы, Мінскі павет. Індэкс выбарачны: пакуль толькі шлюбы 1819, 1820 і 1822 гадоў (14) — са зводнай справы копій метрык шлюбаў уніяцкіх цэркваў Мінскага павета. Хрышчэнні і пахаванні яшчэ не праіндэксаваныя.",
+  "en": "Uniate church, Vyhaničy, Minsk district. The index is selective: so far only the marriages of 1819, 1820 and 1822 (14), from a combined file of copies of marriage registers of the Uniate churches of Minsk district. Baptisms and burials are not indexed yet."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/vyhanicy/kreshchenija.csv",
+  "braki": "data/parishes/vyhanicy/braki.csv",
+  "pogrebenija": "data/parishes/vyhanicy/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/vyhanicy-1819-1822-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/vyhanicy-1819-1822.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/vyhanicy/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/vyhanicy/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/vyhanicy/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "только браки: 1819, 1820, 1822",
+  "be": "толькі шлюбы: 1819, 1820, 1822",
+  "en": "marriages only: 1819, 1820, 1822"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1363",
+   "years": "1819",
+   "records": "браки 5",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "Копии метрик браков униатских церквей Минского уезда за 1820 г. (FamilySearch, кадры 65–160) (шифр не установлен)",
+   "years": "1820",
+   "records": "браки 7",
+   "link": ""
+  },
+  {
+   "code": "Копии метрик браков униатских церквей Минского уезда за 1822 г. (FamilySearch, кадры 643–720) (шифр не установлен)",
+   "years": "1822",
+   "records": "браки 2",
+   "link": ""
+  }
+ ],
+ "alt": "Выгоничи Выганічы Vyhaničy Vyhanicy Wyhonicze Выгоничская церковь Покровская церковь",
+ "sheet": "1_3aJrRAfmGh6e_oZGY59Er4V5jVIDXch4SHJc8MVDTE"
+}
