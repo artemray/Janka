@@ -177,11 +177,13 @@ async function loadRecords(data, tp) {
 }
 /* списки прихожан / исповедные ведомости: лист Google-таблицы, иначе запасная копия */
 async function loadList(data, L) {
-  if (data.sheet) { try { return await loadSheet(data.sheet, L.sheet, 'ID'); } catch (e) { /* запасная копия */ } }
+  /* local: лист автора в своём формате — сайт читает переведённую копию */
+  if (data.sheet && !L.local) { try { return await loadSheet(data.sheet, L.sheet, 'ID'); } catch (e) { /* запасная копия */ } }
   return loadCSV(L.csv);
 }
 async function loadPlaces(data, L) {
-  if (data.sheet) { try { return await loadSheet(data.sheet, L.places, 'Дворов'); } catch (e) { /* запасная копия */ } }
+  if (!L.places && !L.placesCsv) return [];
+  if (data.sheet && L.places) { try { return await loadSheet(data.sheet, L.places, 'Дворов'); } catch (e) { /* запасная копия */ } }
   return loadCSV(L.placesCsv);
 }
 function shapeListRow(r) {

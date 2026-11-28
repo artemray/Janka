@@ -41,19 +41,14 @@
   await pool(places.filter((x) => x.page), 8, async (p) => {
     const data = await loadJSON(`data/parishes/${encodeURIComponent(p.id)}.json`);
     if (data.records) TYPES.forEach((tp) => jobs.push({ key: `${p.id}:${tp}`, local: () => loadCSV(data.records[tp]), sheet: data.sheet && (() => loadSheet(data.sheet, SHEET_TABS[tp], 'ID')), make: (rows) => recRows(p, tp, rows) }));
-    (data.lists || []).forEach((L) => jobs.push({ key: `${p.id}:list:${L.year}`, local: () => loadCSV(L.csv), sheet: data.sheet && (() => loadSheet(data.sheet, L.sheet, 'ID')), make: (rows) => listRows(p, L, rows) }));
+    (data.lists || []).forEach((L) => jobs.push({ key: `${p.id}:list:${L.year}`, local: () => loadCSV(L.csv), sheet: data.sheet && !L.local && (() => loadSheet(data.sheet, L.sheet, 'ID')), make: (rows) => listRows(p, L, rows) }));
   });
-  /* документы деревень: один документ (инвентарь, сказка) может делиться на несколько деревень — грузим его один раз */
-  const vdocs = {};
-  /* места только из публикаций Анищенко — не грузим их JSON по одному, записи берём одним файлом ниже */
-  await pool(vills.filter((x) => x.page && !(x.revisions || []).every((r) => /^(ani|per)-/.test(String(r.key)))), 6, async (vv) => {
-    const vd = await loadJSON(`data/villages/${encodeURIComponent(vv.id)}.json`);
-    (vd.docs || []).filter((d) => d.type !== 'list' && d.type !== 'conv').forEach((d) => { const k = d.csv.zhiteli; (vdocs[k] = vdocs[k] || { d, vs: [] }).vs.push({ vv, d }); });
-  });
-  Object.entries(vdocs).forEach(([k, { d, vs }]) => jobs.push({ key: `v:${k}`, local: () => loadCSV(k), sheet: d.sheet && !d.local && !d.sheetByYear && (() => loadSheet(d.sheet, 'Жители', 'ID')),
-    make: (rows) => vs.flatMap(({ vv, d: dd }) => { const rr = rows.filter((r) => dd.filter.vals.includes(r[dd.filter.col] || '') && (!dd.filter.year || r['Год'] === dd.filter.year)); return dd.type === 'inventory' ? invRows(vv, dd, rr) : revRows(vv, rr); }) }));
-  /* публикации Е. К. Анищенко: один файл на все вошедшие места */
+  /* документы мест: указатель data/poisk-docs.json (собирает tools/poisk_index.py) — один файл вместо JSON каждого места */
   const vById = Object.fromEntries(vills.map((x) => [x.id, x]));
+  const pdocs = await loadJSON('data/poisk-docs.json').catch(() => []);
+  pdocs.forEach((e) => jobs.push({ key: `v:${e.k}`, local: () => loadCSV(e.k), sheet: e.sheet && !e.local && !e.sheetByYear && (() => loadSheet(e.sheet, 'Жители', 'ID')),
+    make: (rows) => e.vs.flatMap((x) => { const vv = vById[x.v]; if (!vv) return []; const rr = rows.filter((r) => x.filter.vals.includes(r[x.filter.col] || '') && (!x.filter.year || r['Год'] === x.filter.year)); return x.type === 'inventory' ? invRows(vv, x, rr) : revRows(vv, rr); }) }));
+  /* публикации Е. К. Анищенко: один файл на все вошедшие места */
   jobs.push({ key: 'ani', local: () => loadCSV('data/docs/ani/poisk.csv'), make: (rows) => rows.filter((r) => vById[r['Место (id)']]).map((r) => { const vv = vById[r['Место (id)']];
     return { tp: 'inv', href: `derevnja.html?v=${encodeURIComponent(vv.id)}`, pname: pick(vv.name), date: r['Год'], ok: isChecked(r), a: [r['Фамилия'], r['Имя']].filter(Boolean).join(' '), b: r['Семья и прочее'], c: r['Населённый пункт'], s: r['Лист'] || '',
       words: words([r['Как у автора'], r['Фамилия'], r['Имя']].join(' ')), lw: words(r['Населённый пункт'] || '').concat(pw(vv)) }; }) });
@@ -72,7 +67,12 @@
   /* фон: свежие данные из Google-таблиц */
   let rt;
   const refresh = () => { clearTimeout(rt); rt = setTimeout(() => { all = flat(); if ($('q').value.trim() || $('pl').value.trim()) run(); }, 400); };
-  setTimeout(() => pool(jobs.filter((j) => j.sheet), 4, async (j) => { const rows = await j.sheet(); if (rows.length) { parts[j.key] = j.make(rows); refresh(); } }), 0);
+  /* обновляем результаты пачками (раньше — после каждой из ~200 таблиц: поиск подтормаживал при наборе) */
+  let fresh = 0;
+  setTimeout(async () => {
+    await pool(jobs.filter((j) => j.sheet), 4, async (j) => { const rows = await j.sheet(); if (rows.length) { parts[j.key] = j.make(rows); if (++fresh % 30 === 0) refresh(); } });
+    refresh();
+  }, 1500);
   let limit = 100;
   function run() {
     const q = $('q').value.trim(), pl = $('pl').value.trim();

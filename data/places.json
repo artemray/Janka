@@ -189,18 +189,18 @@
    "en": "Rudzica"
   },
   "church": {
-   "ru": "Преображенская церковь",
-   "be": "Царква Праабражэння Гасподняга",
-   "en": "Church of the Transfiguration"
+   "ru": "Преображенская церковь, униатская",
+   "be": "Царква Праабражэння Гасподняга, уніяцкая",
+   "en": "Church of the Transfiguration, Uniate"
   },
   "rite": "east",
   "lat": 53.66,
   "lng": 27.06,
   "coverage": 1,
-  "years": "1756–1839",
+  "years": "1756–1913",
   "stats": {
-   "b": 5409,
-   "m": 1244,
+   "b": 5778,
+   "m": 1420,
    "d": 1122
   },
   "icon": "img/rudzica-icon.webp",
@@ -215,19 +215,19 @@
    "en": "Haruciški"
   },
   "church": {
-   "ru": "Петропавловская церковь",
-   "be": "Царква Святых Пятра і Паўла",
-   "en": "Church of Saints Peter and Paul"
+   "ru": "Петропавловская церковь, униатская",
+   "be": "Царква Святых Пятра і Паўла, уніяцкая",
+   "en": "Church of Saints Peter and Paul, Uniate"
   },
   "rite": "east",
   "lat": 53.76506,
   "lng": 27.08358,
   "coverage": 1,
-  "years": "1749–1834",
+  "years": "1749–1920",
   "stats": {
-   "b": 3304,
-   "m": 181,
-   "d": 354
+   "b": 3572,
+   "m": 306,
+   "d": 405
   },
   "icon": "img/haruciski-icon.webp",
   "page": true,
@@ -1148,9 +1148,9 @@
   "coverage": 1,
   "years": "1894–1921",
   "stats": {
-   "b": 97,
-   "m": 31,
-   "d": 44
+   "b": 402,
+   "m": 88,
+   "d": 267
   },
   "icon": "img/rubiazevicy-icon.webp",
   "page": true,
@@ -1175,9 +1175,9 @@
   "coverage": 1,
   "years": "1830–1892",
   "stats": {
-   "b": 23,
-   "m": 13,
-   "d": 29
+   "b": 678,
+   "m": 149,
+   "d": 59
   },
   "icon": "img/tonava-slabada-icon.webp",
   "page": true,

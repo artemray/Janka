@@ -67,3 +67,6 @@ for it in items:
 out.sort(key=lambda x: x['date'], reverse=True)
 json.dump(out, open(R + 'data/added.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(out)); [print(x['date'][:16], x['title']['ru'], '|', x['code']['ru']) for x in out[:6]]
+
+# указатель документов мест для поиска (один файл вместо ~190 JSON мест)
+import subprocess, sys; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'poisk_index.py')])
