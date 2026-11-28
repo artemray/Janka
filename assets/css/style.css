@@ -249,3 +249,8 @@ td.nowrap { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .lists td.raw { font-family: var(--serif); }
 .lists tr.head1 td { border-top: 1px solid var(--line2); }
 .tabs[hidden] { display: none; }
+/* страница деревни */
+.vhero p { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.vhero .vh { color: var(--teal); flex: none; }
+.vhero a { color: var(--teal); }
+.sources .hhn { display: block; font-size: 12px; color: var(--muted); }
