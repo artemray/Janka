@@ -190,7 +190,8 @@ td.nowrap { white-space: nowrap; font-variant-numeric: tabular-nums; }
 
 /* переключатель режимов карты: храмы / деревни */
 .mapbox { position: relative; }
-.modes { position: absolute; z-index: 1000; left: 12px; top: 12px; display: inline-flex; gap: 2px; margin: 0; padding: 2px; background: #EFE7D6; border-radius: 8px; box-shadow: 0 1px 4px rgba(43,39,35,.2); }
+.mapctl { position: absolute; z-index: 1000; left: 12px; top: 12px; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.modes { display: inline-flex; gap: 2px; margin: 0; padding: 2px; background: #EFE7D6; border-radius: 8px; box-shadow: 0 1px 4px rgba(43,39,35,.2); }
 .modes button { display: flex; align-items: center; gap: 6px; min-height: 30px; padding: 0 11px; border: 0; border-radius: 6px; background: transparent; color: var(--muted); font-size: 14px; }
 .modes button b { font-weight: 600; }
 .modes button i { font-style: normal; font-size: 12px; color: var(--muted); }
@@ -277,3 +278,17 @@ th { font-size: 11px; }
 .vhero + .desc[hidden] + #finds-sec{margin-top:22px}
 
 .intro .cnt{font-weight:700;color:var(--ink)}
+
+/* ползунок лет на карте */
+.myrs { width: 236px; padding: 6px 10px 4px; background: rgba(239,231,214,.96); border-radius: 8px; box-shadow: 0 1px 4px rgba(43,39,35,.2); font-size: 12px; color: var(--muted); }
+.myrs-top { display: flex; align-items: baseline; gap: 6px; }
+.myrs-top b { color: var(--ink); font-weight: 600; font-size: 13px; }
+.myrs-top button { margin-left: auto; border: 0; background: none; color: var(--muted); font-size: 15px; line-height: 1; padding: 0 2px; cursor: pointer; }
+.myrs-rng { position: relative; height: 22px; }
+.myrs-rng::before { content: ''; position: absolute; left: 0; right: 0; top: 10px; height: 3px; border-radius: 2px; background: #CFC4AC; }
+.myrs-bar { position: absolute; top: 10px; height: 3px; border-radius: 2px; background: var(--teal); }
+.myrs-rng input { position: absolute; left: 0; top: 0; width: 100%; height: 22px; margin: 0; background: none; pointer-events: none; -webkit-appearance: none; appearance: none; }
+.myrs-rng input::-webkit-slider-thumb { pointer-events: auto; -webkit-appearance: none; width: 15px; height: 15px; border-radius: 50%; background: var(--paper); border: 2px solid var(--teal); cursor: pointer; }
+.myrs-rng input::-moz-range-thumb { pointer-events: auto; width: 12px; height: 12px; border-radius: 50%; background: var(--paper); border: 2px solid var(--teal); cursor: pointer; }
+.myrs-rng input::-webkit-slider-runnable-track { background: none; }
+.myrs-rng input::-moz-range-track { background: none; }

@@ -48,6 +48,17 @@
     + villages.reduce((s, v) => s + (v.revisions || []).reduce((a, r) => a + (r.state === 'indexed' ? r.n || (r.m || 0) + (r.f || 0) : 0), 0), 0);
   if (total) document.getElementById('intro').innerHTML = esc(t('introN')).replace('%', `<b class="cnt">${total.toLocaleString(LANG === 'en' ? 'en-US' : 'ru-RU').replace(/\s/g, '\u00a0')}</b>`).replace('#', esc(plural(total, t('recForms')))) + ' ' + esc(t('intro'));
 
+  /* период: ползунок «годы» под переключателем — храмы, у которых годы книг пересекаются с периодом, и деревни с документом этих лет */
+  const span = (p) => { const m = String(p.years || '').match(/(\d{4})(?:\D+(\d{4}))?/); return m ? [+m[1], +(m[2] || m[1])] : null; };
+  const vYears = (v) => (v.revisions || []).filter((r) => r.state === 'indexed').map((r) => +r.year);
+  const allY = places.map(span).filter(Boolean).flat().concat(villages.flatMap(vYears));
+  const Y0 = Math.min(...allY), Y1 = Math.max(...allY);
+  let ya = Y0, yb = Y1;
+  const inYears = (p) => {
+    if (ya === Y0 && yb === Y1) return true;
+    if (p.revisions) return vYears(p).some((y) => y >= ya && y <= yb);
+    const sp = span(p); return !!sp && sp[0] <= yb && sp[1] >= ya;
+  };
   /* режим карты: храмы (метрики) или деревни (ревизские сказки и переписи) */
   let mode = location.hash === '#villages' ? 'v' : 'c';
   const modesEl = document.getElementById('modes');
@@ -56,7 +67,7 @@
     v: '<svg class="mi" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5L12 4l8.5 7.5M6 10v10h12V10M10 20v-5.5h4V20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>'
   };
   const drawModes = () => {
-    modesEl.innerHTML = [['c', 'modeC', 'modeCsub', places.length], ['v', 'modeV', 'modeVsub', villages.length]].map(([m, k, sub, n]) =>
+    modesEl.innerHTML = [['c', 'modeC', 'modeCsub', places.filter(inYears).length], ['v', 'modeV', 'modeVsub', villages.filter(inYears).length]].map(([m, k, sub, n]) =>
       `<button type="button" role="tab" data-m="${m}" aria-selected="${mode === m}" title="${esc(t(sub))}">${MODE_ICON[m]}<b>${esc(t(k))}</b><i>${n}</i></button>`).join('');
   };
   modesEl.addEventListener('click', (e) => {
@@ -104,7 +115,7 @@
   }
   const layer = L.layerGroup().addTo(map);
   /* на карту — только места с координатами; без них приход есть в поиске и на своей странице */
-  const onMap = (list) => list.filter((p) => p.lat != null && p.lng != null);
+  const onMap = (list) => list.filter((p) => p.lat != null && p.lng != null && inYears(p));
   function drawMarkers() {
     layer.clearLayers();
     const z = map.getZoom();
@@ -234,5 +245,27 @@
       if (data && data.finds && data.finds.length) { factIndex = Math.floor(Math.random() * data.finds.length); renderCard(first, data); }
     });
   }
+  /* ползунок лет */
+  const yrsEl = document.getElementById('yrs');
+  yrsEl.innerHTML = `<div class="myrs-top"><span>${esc(t('period'))}</span><b id="yrs-v"></b><button type="button" id="yrs-x" hidden title="${esc(t('periodAll'))}" aria-label="${esc(t('periodAll'))}">×</button></div>
+    <div class="myrs-rng"><div class="myrs-bar" id="yrs-bar"></div><input type="range" id="yrs-a" min="${Y0}" max="${Y1}" value="${Y0}" aria-label="${esc(t('periodFrom'))}"><input type="range" id="yrs-b" min="${Y0}" max="${Y1}" value="${Y1}" aria-label="${esc(t('periodTo'))}"></div>`;
+  const ia = document.getElementById('yrs-a'), ib = document.getElementById('yrs-b');
+  const showY = () => {
+    document.getElementById('yrs-v').textContent = ya === yb ? String(ya) : `${ya}–${yb}`;
+    const w = Y1 - Y0 || 1;
+    const bar = document.getElementById('yrs-bar'); bar.style.left = `${(ya - Y0) / w * 100}%`; bar.style.right = `${(Y1 - yb) / w * 100}%`;
+    document.getElementById('yrs-x').hidden = ya === Y0 && yb === Y1;
+  };
+  let yt;
+  const onY = (e) => {
+    let a = +ia.value, b = +ib.value;
+    if (a > b) { if (e && e.target === ia) a = b; else b = a; ia.value = a; ib.value = b; }
+    ya = a; yb = b; showY();
+    clearTimeout(yt); yt = setTimeout(() => { drawModes(); drawMarkers(); }, 60);
+  };
+  ia.addEventListener('input', onY); ib.addEventListener('input', onY);
+  document.getElementById('yrs-x').addEventListener('click', () => { ia.value = Y0; ib.value = Y1; onY(); });
+  if (L.DomEvent) { L.DomEvent.disableClickPropagation(document.getElementById('mapctl')); L.DomEvent.disableScrollPropagation(document.getElementById('mapctl')); }
+  showY();
   drawModes(); drawLegend(); fitAll(); start();
 })();
