@@ -46,7 +46,7 @@
   /* счётчик записей: метрики + списки прихожан + ревизии и инвентари деревень */
   const total = places.reduce((s, p) => s + (p.stats ? Object.values(p.stats).reduce((a, b) => a + b, 0) : 0) + [].concat(p.listStats || []).reduce((a, l) => a + (l.people || 0), 0), 0)
     + villages.reduce((s, v) => s + (v.revisions || []).reduce((a, r) => a + (r.state === 'indexed' ? r.n || (r.m || 0) + (r.f || 0) : 0), 0), 0);
-  if (total) document.getElementById('intro').innerHTML = esc(t('introN')).replace('%', `<b class="cnt">${total.toLocaleString(LANG === 'en' ? 'en-US' : 'ru-RU').replace(/\s/g, '\u00a0')}</b>`).replace('#', esc(plural(total, t('recForms')))) + ' ' + esc(t('intro'));
+  if (total) document.getElementById('intro').innerHTML = '<span class="cnt-line">' + esc(t('introN')).replace('%', `<b class="cnt">${total.toLocaleString(LANG === 'en' ? 'en-US' : 'ru-RU').replace(/\s/g, '\u00a0')}</b>`).replace('#', esc(plural(total, t('recForms')))) + '</span>' + esc(t('intro'));
 
   /* режим карты: храмы (метрики) или деревни (ревизские сказки и переписи) */
   let mode = location.hash === '#villages' ? 'v' : 'c';

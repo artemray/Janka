@@ -277,3 +277,4 @@ th { font-size: 11px; }
 .vhero + .desc[hidden] + #finds-sec{margin-top:22px}
 
 .intro .cnt{font-weight:700;color:var(--ink)}
+.intro .cnt-line{display:block;font-family:var(--serif);font-size:19px;color:var(--ink);margin-bottom:2px}
