@@ -1,0 +1,201 @@
+{
+ "id": "rubiazevicy",
+ "name": {
+  "ru": "Рубежевичи",
+  "be": "Рубяжэвічы",
+  "en": "Rubiaževičy"
+ },
+ "church": {
+  "ru": "Рубежевичская церковь · Минский уезд",
+  "be": "Рубяжэвіцкая царква · Мінскі павет",
+  "en": "Church of Rubiaževičy · Minsk district"
+ },
+ "rite": "east",
+ "panorama": "img/rubiazevicy-panorama.webp",
+ "description": {
+  "ru": "Православный приход в местечке Рубежевичи Минского уезда. Индекс выборочный — выписки по семьям Телешевичей и соседних деревень: крещения, браки и погребения 1894–1901 и 1920–1921 годов и исповедные ведомости 1912 года. Почти все записи — из Телешевичей; у деревни было своё кладбище.",
+  "be": "Праваслаўная парафія ў мястэчку Рубяжэвічы Мінскага павета. Індэкс выбарачны — выпіскі па сем’ях Цялешавічаў і суседніх вёсак: хрышчэнні, шлюбы і пахаванні 1894–1901 і 1920–1921 гадоў і споведныя ведамасці 1912 года. Амаль усе запісы — з Цялешавічаў; у вёскі быў свой могільнік.",
+  "en": "The Orthodox parish of the town of Rubiaževičy, Minsk district. The index is selective — extracts for families of Ciališavičy and nearby villages: baptisms, marriages and burials of 1894–1901 and 1920–1921, and the confession lists of 1912. Almost all records come from Ciališavičy, which had its own cemetery."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/rubiazevicy/kreshchenija.csv",
+  "braki": "data/parishes/rubiazevicy/braki.csv",
+  "pogrebenija": "data/parishes/rubiazevicy/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/rubiazevicy-1894-1921-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/rubiazevicy-1894-1921.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/rubiazevicy/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/rubiazevicy/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/rubiazevicy/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "индекс выборочный: 1894–1901 и 1920–1921",
+  "be": "індэкс выбарачны: 1894–1901 і 1920–1921",
+  "en": "selective: 1894–1901 and 1920–1921"
+ },
+ "finds": [
+  {
+   "id": "RBZ-F-01",
+   "kind": "record",
+   "date": "19.05.1904",
+   "source": "НИАБ, ф. 136, оп. 34, д. 302; ф. 937, оп. 8, дд. 25, 28; ф. 183, оп. 2, д. 23824",
+   "tag": {
+    "ru": "Смешанный брак",
+    "be": "Мяшаны шлюб",
+    "en": "A mixed marriage"
+   },
+   "text": {
+    "ru": "Православный Викентий Антонов Бижако из Телешевичей венчался в Рубежевичской церкви с 17-летней католичкой Сабиной Милашевской из имения Татарщина. Их детей в 1912–1918 годах крестили уже в Рубежевичском костёле, а в 1912 году оба проходили обвиняемыми по судебному делу.",
+    "be": "Праваслаўны Вікенцій Антонаў Біжака з Цялешавічаў вянчаўся ў Рубяжэвіцкай царкве з 17-гадовай каталічкай Сабінай Мілашэўскай з маёнтка Татаршчына. Іх дзяцей у 1912–1918 гадах хрысцілі ўжо ў Рубяжэвіцкім касцёле, а ў 1912 годзе абодва праходзілі абвінавачанымі па судовай справе.",
+    "en": "The Orthodox Vikienty Antonaŭ Bižaka of Ciališavičy married the 17-year-old Catholic Sabina Miłaševska of the Tataršcyna estate in the Rubiaževičy church. Their children of 1912–1918 were baptised in the Rubiaževičy Catholic church, and in 1912 both were defendants in a court case."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RBZ-F-02",
+   "kind": "fact",
+   "date": "1894–1921",
+   "source": "НИАБ, ф. 136, оп. 34, дд. 302–303",
+   "tag": {
+    "ru": "Детские погребения",
+    "be": "Дзіцячыя пахаванні",
+    "en": "Child burials"
+   },
+   "text": {
+    "ru": "Из 44 погребений в индексе 29 — дети, и у 16 из них причина смерти записана как «от конвульсий».",
+    "be": "З 44 пахаванняў у індэксе 29 — дзеці, і ў 16 з іх прычына смерці запісана як «ад канвульсій».",
+    "en": "Of the 44 burials in the index, 29 are of children, and for 16 of them the cause of death is given as “convulsions”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RBZ-F-03",
+   "kind": "record",
+   "date": "VII.1920",
+   "source": "выписка в индексе, л. 23 (шифр не указан)",
+   "tag": {
+    "ru": "Дифтерия 1920 года",
+    "be": "Дыфтэрыя 1920 года",
+    "en": "Diphtheria in 1920"
+   },
+   "text": {
+    "ru": "В июле 1920 года в Телешевичах от дифтерии за пять дней умерли двое детей — Василий Волохонович и 13-летний Юлиан Савастюк.",
+    "be": "У ліпені 1920 года ў Цялешавічах ад дыфтэрыі за пяць дзён памерлі двое дзяцей — Васіль Валахановіч і 13-гадовы Юліян Савасцюк.",
+    "en": "In July 1920 two children of Ciališavičy died of diphtheria within five days: Vasil Valachanovič and 13-year-old Julijan Savasciuk."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RBZ-F-04",
+   "kind": "record",
+   "date": "1897; 1921",
+   "source": "НИАБ, ф. 136, оп. 34, д. 302",
+   "tag": {
+    "ru": "Метрика через 24 года",
+    "be": "Метрыка праз 24 гады",
+    "en": "A certificate 24 years later"
+   },
+   "text": {
+    "ru": "На записи о крещении Викентия, сына Михаила Семенова Бижако (1897), стоит штамп «метрика выдана 18 июля 1921 года». В январе того же года Викентий Михайлов Бижако венчался в этой же церкви.",
+    "be": "На запісе пра хрышчэнне Вікенція, сына Міхаіла Сямёнава Біжака (1897), стаіць штамп «метрыка выдадзена 18 ліпеня 1921 года». У студзені таго ж года Вікенцій Міхайлаў Біжака вянчаўся ў гэтай жа царкве.",
+    "en": "The 1897 baptism of Vikienty, son of Michail Siamionaŭ Bižaka, bears the stamp “certificate issued 18 July 1921”. In January of that year Vikienty Michajlaŭ Bižaka had married in the same church."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RBZ-F-05",
+   "kind": "record",
+   "date": "1899; 1907",
+   "source": "метрическая книга Екатерининской церкви Китайского сорока, Москва (шифр в индексе не указан)",
+   "tag": {
+    "ru": "Из Хотова — в Москву",
+    "be": "З Хотава — у Маскву",
+    "en": "From Chotava to Moscow"
+   },
+   "text": {
+    "ru": "Лукия Михайлова Ломако, девица из Хотова Рубежевичской волости, дважды рожала в Москве, в Воспитательном доме: сыновей Иоанна (1899) и Николая (1907) крестили в Екатерининской церкви Китайского сорока.",
+    "be": "Лукія Міхайлава Ломака, дзяўчына з Хотава Рубяжэвіцкай воласці, двойчы нараджала ў Маскве, у Выхаваўчым доме: сыноў Іаана (1899) і Мікалая (1907) хрысцілі ў Екацярынінскай царкве Кітайскага сарака.",
+    "en": "Lukija Michajlava Łomaka, an unmarried woman of Chotava in Rubiaževičy rural district, twice gave birth in the Moscow Foundling Home: her sons Ioann (1899) and Mikałaj (1907) were baptised in St Catherine’s church of the Kitay sorok."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 34, д. 302",
+   "years": "1894–1901",
+   "records": "крещения 87, браки 26, погребения 34",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 183, оп. 2, д. 23824",
+   "years": "1904",
+   "records": "браки 1",
+   "link": ""
+  },
+  {
+   "code": "Метрические книги Рубежевичской церкви: крещения, браки, погребения — выписки по отдельным семьям (шифр не установлен)",
+   "years": "1920",
+   "records": "крещения 7, браки 1, погребения 5",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 34, д. 303",
+   "years": "1921",
+   "records": "крещения 3, браки 3, погребения 5",
+   "link": ""
+  },
+  {
+   "code": "Исповедные ведомости Рубежевичской церкви 1912 г. (частная коллекция) (шифр не установлен)",
+   "years": "1912",
+   "records": "прихожане 282",
+   "link": ""
+  }
+ ],
+ "alt": "Рубежевичи Рубяжэвічы Rubiaževičy Rubieżewicze Рубежевичская церковь",
+ "sheet": "1qgbKNF51fLm0_MYncNMKCzQgNnodhkPmFSqbjPqvv-I",
+ "lists": [
+  {
+   "year": "1912",
+   "sheet": "Прихожане (для сайта)",
+   "csv": "data/parishes/rubiazevicy/prihozhane-1912.csv"
+  }
+ ]
+}

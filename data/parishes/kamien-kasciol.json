@@ -1,0 +1,222 @@
+{
+ "id": "kamien-kasciol",
+ "name": {
+  "ru": "Камень",
+  "be": "Камень",
+  "en": "Kamień"
+ },
+ "church": {
+  "ru": "Римско-католический костёл · Минский уезд",
+  "be": "Рыма-каталіцкі касцёл · Мінскі павет",
+  "en": "Roman Catholic church · Minsk district"
+ },
+ "rite": "latin",
+ "panorama": "img/kamien-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в местечке Камень Минского уезда. Индекс выборочный — выписки по семьям Хотова, Мешиц и Лубеня: крещения 1816–1909, браки 1835–1913 и погребения 1889–1915 годов, а также выписки из приходского списка 1869 года.",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Камень Мінскага павета. Індэкс выбарачны — выпіскі па сем’ях Хотава, Мешыц і Лубеня: хрышчэнні 1816–1909, шлюбы 1835–1913 і пахаванні 1889–1915 гадоў, а таксама выпіскі з парафіяльнага спіса 1869 года.",
+  "en": "The Roman Catholic parish of the town of Kamień, Minsk district. The index is selective — extracts for families of Chotava, Miešycy and Lubień: baptisms of 1816–1909, marriages of 1835–1913 and burials of 1889–1915, plus extracts from the 1869 parish list."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/kamien-kasciol/kreshchenija.csv",
+  "braki": "data/parishes/kamien-kasciol/braki.csv",
+  "pogrebenija": "data/parishes/kamien-kasciol/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/kamien-kasciol-1816-1915-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/kamien-kasciol-1816-1915.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/kamien-kasciol/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/kamien-kasciol/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/kamien-kasciol/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "индекс выборочный, не сплошной",
+  "be": "індэкс выбарачны, не суцэльны",
+  "en": "selective, not complete"
+ },
+ "finds": [
+  {
+   "id": "KAM-F-01",
+   "kind": "record",
+   "date": "24.08.1900",
+   "source": "НИАБ, ф. 937, оп. 8, д. 14, л. 126об",
+   "tag": {
+    "ru": "101 год",
+    "be": "101 год",
+    "en": "Aged 101"
+   },
+   "text": {
+    "ru": "Марья Хмелевская из Мамышей, крестьянка Ивенецкой волости, умерла в 101 год и похоронена на Старинском кладбище.",
+    "be": "Мар’я Хмялеўская з Мамышаў, сялянка Івянецкай воласці, памерла ў 101 год і пахавана на Старынкаўскіх могілках.",
+    "en": "Marja Chmialeŭska of Mamyšy, a peasant of Iviániec rural district, died aged 101 and was buried in the Starynki cemetery."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KAM-F-02",
+   "kind": "record",
+   "date": "19.09.1900",
+   "source": "НИАБ, ф. 937, оп. 8, д. 14, л. 128",
+   "tag": {
+    "ru": "Ушиб лошади",
+    "be": "Удар каня",
+    "en": "Kicked by a horse"
+   },
+   "text": {
+    "ru": "15-летний Иван, сын Никодима Ломако из Хотова, умер «от увечья и ушиба лошади».",
+    "be": "15-гадовы Іван, сын Нікадзіма Ломакі з Хотава, памёр «ад калецтва і ўдару каня».",
+    "en": "Fifteen-year-old Ivan, son of Nikadzim Łomaka of Chotava, died “of injury and a horse’s blow”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KAM-F-03",
+   "kind": "record",
+   "date": "1869",
+   "source": "ЛГИА, ф. 694, оп. 1, д. 2283, л. 38об",
+   "tag": {
+    "ru": "Помещик Хотова",
+    "be": "Памешчык Хотава",
+    "en": "The landowner of Chotava"
+   },
+   "text": {
+    "ru": "В приходском списке 1869 года при дворе Хотово записан вотчинный помещик Антоний Павлов Ленский, 68 лет, бывший председатель межевых судов, с женой Софьей Михайловной и сыном Михаилом.",
+    "be": "У парафіяльным спісе 1869 года пры двары Хотава запісаны вотчынны памешчык Антоні Паўлаў Ленскі, 68 гадоў, былы старшыня межавых судоў, з жонкай Соф’яй Міхайлаўнай і сынам Міхаілам.",
+    "en": "The 1869 parish list records at the Chotava manor the hereditary landowner Antoni Paŭłaŭ Lenski, 68, a former chairman of the boundary courts, with his wife Sofja Michajłaŭna and son Michaił."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "KAM-F-04",
+   "kind": "fact",
+   "date": "1816–1915",
+   "source": "НИАБ, ф. 937",
+   "tag": {
+    "ru": "Хотово, Мешицы, Лубень",
+    "be": "Хотава, Мешыцы, Лубень",
+    "en": "Chotava, Miešycy, Lubień"
+   },
+   "text": {
+    "ru": "Почти все записи индекса — из трёх деревень: Хотова, Мешиц и Лубеня. У каждой было своё кладбище; мещан и жителей имений чаще хоронили на Каменском.",
+    "be": "Амаль усе запісы індэкса — з трох вёсак: Хотава, Мешыц і Лубеня. У кожнай былі свае могілкі; мяшчан і жыхароў маёнткаў часцей хавалі на Каменскіх.",
+    "en": "Almost all records in the index come from three villages — Chotava, Miešycy and Lubień. Each had its own cemetery; townspeople and estate residents were more often buried at Kamień."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 937, оп. 4, д. 90",
+   "years": "1816–1827",
+   "records": "крещения 7",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 937, оп. 4, д. 91",
+   "years": "1830–1835",
+   "records": "крещения 6, браки 1",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 937, оп. 4, д. 92",
+   "years": "1848–1849",
+   "records": "крещения 5, браки 1",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (Гродно), ф. 919, оп. 4, д. 2",
+   "years": "1850–1883",
+   "records": "браки 21",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (Гродно), ф. 919, оп. 4, д. 3",
+   "years": "1851–1866",
+   "records": "крещения 22",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 957, оп. 1, д. 9",
+   "years": "1871–1874",
+   "records": "браки 5",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (Гродно), ф. 919, оп. 4, д. 1",
+   "years": "1876–1892",
+   "records": "крещения 15",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 937, оп. 8, д. 14",
+   "years": "1889–1907",
+   "records": "погребения 35",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 937, оп. 8, д. 17",
+   "years": "1905–1909",
+   "records": "крещения 23",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 937, оп. 8, д. 19",
+   "years": "1908–1915",
+   "records": "погребения 36",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 937, оп. 8, д. 18",
+   "years": "1913",
+   "records": "браки 1",
+   "link": ""
+  },
+  {
+   "code": "ЛГИА, ф. 694, оп. 1, д. 2283",
+   "years": "1869",
+   "records": "прихожане 24",
+   "link": ""
+  }
+ ],
+ "alt": "Камень Kamień Kamien Камень костёл Каменский костёл Ивенецкая волость Iwieniec",
+ "sheet": "1FRBYrEbHc-OKB4hbIEAQZn-sXjPGDosPrFpa_yOVstU",
+ "lists": [
+  {
+   "year": "1869",
+   "sheet": "Прихожане (для сайта)",
+   "csv": "data/parishes/kamien-kasciol/prihozhane-1869.csv"
+  }
+ ]
+}

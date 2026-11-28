@@ -1075,5 +1075,167 @@
   "icon": "img/lubonicy-icon.webp",
   "page": true,
   "alt": "Любоничи Любонічы Luboničy Lubonicze Lubanicy Lyubonichi Любаничи"
+ },
+ {
+  "id": "kamien-kasciol",
+  "name": {
+   "ru": "Камень",
+   "be": "Камень",
+   "en": "Kamień"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.864128,
+  "lng": 26.652434,
+  "coverage": 1,
+  "years": "1816–1915",
+  "stats": {
+   "b": 78,
+   "m": 29,
+   "d": 71
+  },
+  "icon": "img/kamien-kasciol-icon.webp",
+  "page": true,
+  "alt": "Камень Kamień Kamien Камень костёл Каменский костёл Ивенецкая волость Iwieniec",
+  "selective": true
+ },
+ {
+  "id": "rubiazevicy-kasciol",
+  "name": {
+   "ru": "Рубежевичи",
+   "be": "Рубяжэвічы",
+   "en": "Rubiaževičy"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.694222,
+  "lng": 26.869569,
+  "coverage": 1,
+  "years": "1910–1947",
+  "stats": {
+   "b": 36,
+   "m": 26,
+   "d": 0
+  },
+  "icon": "img/rubiazevicy-kasciol-icon.webp",
+  "page": true,
+  "alt": "Рубежевичи Рубяжэвічы Rubiaževičy Rubieżewicze Рубежевичский костёл",
+  "selective": true
+ },
+ {
+  "id": "rubiazevicy",
+  "name": {
+   "ru": "Рубежевичи",
+   "be": "Рубяжэвічы",
+   "en": "Rubiaževičy"
+  },
+  "church": {
+   "ru": "Рубежевичская церковь",
+   "be": "Рубяжэвіцкая царква",
+   "en": "Church of Rubiaževičy"
+  },
+  "rite": "east",
+  "lat": 53.689217,
+  "lng": 26.861328,
+  "coverage": 1,
+  "years": "1894–1921",
+  "stats": {
+   "b": 97,
+   "m": 31,
+   "d": 44
+  },
+  "icon": "img/rubiazevicy-icon.webp",
+  "page": true,
+  "alt": "Рубежевичи Рубяжэвічы Rubiaževičy Rubieżewicze Рубежевичская церковь",
+  "selective": true
+ },
+ {
+  "id": "tonava-slabada",
+  "name": {
+   "ru": "Тонова Слобода",
+   "be": "Тонава Слабада",
+   "en": "Tonava Słabada"
+  },
+  "church": {
+   "ru": "Тоново-Слободская церковь",
+   "be": "Тонава-Слабодская царква",
+   "en": "Church of Tonava Słabada"
+  },
+  "rite": "east",
+  "lat": 53.771642,
+  "lng": 26.770911,
+  "coverage": 1,
+  "years": "1830–1892",
+  "stats": {
+   "b": 23,
+   "m": 13,
+   "d": 29
+  },
+  "icon": "img/tonava-slabada-icon.webp",
+  "page": true,
+  "alt": "Тонова Слобода Тонава Слабада Tonava Słabada Тоново-Слободская церковь Слободка Слабодка Słabodka",
+  "selective": true
+ },
+ {
+  "id": "dzieraunaja-kasciol",
+  "name": {
+   "ru": "Деревная",
+   "be": "Дзераўная",
+   "en": "Dzieraŭnaja"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.700789,
+  "lng": 26.558886,
+  "coverage": 1,
+  "years": "1765–1883",
+  "stats": {
+   "b": 14,
+   "m": 10,
+   "d": 6
+  },
+  "icon": "img/dzieraunaja-kasciol-icon.webp",
+  "page": true,
+  "alt": "Деревная Деревное Дзераўная Dzieraŭnaja Derewna Derewno Деревнянский костёл",
+  "selective": true
+ },
+ {
+  "id": "nalibaki-kasciol",
+  "name": {
+   "ru": "Налибоки",
+   "be": "Налібакі",
+   "en": "Nalibaki"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.758342,
+  "lng": 26.470531,
+  "coverage": 1,
+  "years": "1768–1895",
+  "stats": {
+   "b": 1,
+   "m": 25,
+   "d": 0
+  },
+  "icon": "img/nalibaki-kasciol-icon.webp",
+  "page": true,
+  "alt": "Налибоки Налібакі Nalibaki Naliboki Налибокский костёл Налибоцкая волость",
+  "selective": true
  }
 ]

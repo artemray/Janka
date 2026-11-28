@@ -1,0 +1,212 @@
+{
+ "id": "nalibaki-kasciol",
+ "name": {
+  "ru": "Налибоки",
+  "be": "Налібакі",
+  "en": "Nalibaki"
+ },
+ "church": {
+  "ru": "Римско-католический костёл · Ошмянский уезд",
+  "be": "Рыма-каталіцкі касцёл · Ашмянскі павет",
+  "en": "Roman Catholic church · Ašmiany district"
+ },
+ "rite": "latin",
+ "panorama": "img/nalibaki-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в Налибоках. Индекс выборочный — выписки по отдельным семьям: браки 1768–1879 годов и одно крещение 1895 года. Женихи и невесты — из Налибок, Янковичей, Рудни, Теребейн, Несцеровичей; часть — из соседнего Каменского прихода.",
+  "be": "Рыма-каталіцкая парафія ў Налібаках. Індэкс выбарачны — выпіскі па асобных сем’ях: шлюбы 1768–1879 гадоў і адно хрышчэнне 1895 года. Жаніхі і нявесты — з Налібак, Янковічаў, Рудні, Церабейнаў, Несцяровічаў; частка — з суседняй Каменскай парафіі.",
+  "en": "The Roman Catholic parish of Nalibaki. The index is selective — extracts for particular families: marriages of 1768–1879 and one baptism of 1895. Brides and grooms came from Nalibaki, Jankovičy, Rudnia, Ciarabiejny and Niesciarovičy, some from the neighbouring Kamień parish."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/nalibaki-kasciol/kreshchenija.csv",
+  "braki": "data/parishes/nalibaki-kasciol/braki.csv",
+  "pogrebenija": "data/parishes/nalibaki-kasciol/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/nalibaki-kasciol-1768-1895-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/nalibaki-kasciol-1768-1895.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/nalibaki-kasciol/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/nalibaki-kasciol/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/nalibaki-kasciol/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "индекс выборочный: в основном браки",
+  "be": "індэкс выбарачны: у асноўным шлюбы",
+  "en": "selective: mostly marriages"
+ },
+ "finds": [
+  {
+   "id": "NAL-F-01",
+   "kind": "record",
+   "date": "06.07.1869",
+   "source": "выписка в индексе",
+   "tag": {
+    "ru": "Жених семидесяти лет",
+    "be": "Жаніх сямідзесяці гадоў",
+    "en": "A groom of seventy"
+   },
+   "text": {
+    "ru": "Отставной солдат Франц Будник, 70 лет, вдовец из Янковичей, обвенчался с 24-летней однодворкой Саломеей Вечер из Налибок.",
+    "be": "Адстаўны салдат Франц Буднік, 70 гадоў, удавец з Янковічаў, павянчаўся з 24-гадовай аднадворкай Саламеяй Вечар з Налібак.",
+    "en": "The retired soldier Franc Budnik, a 70-year-old widower of Jankovičy, married the 24-year-old odnodvorka Sałamieja Viečar of Nalibaki."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAL-F-02",
+   "kind": "fact",
+   "date": "1855–1871",
+   "source": "выписки в индексе",
+   "tag": {
+    "ru": "Семь Августинов",
+    "be": "Сем Аўгусцінаў",
+    "en": "Seven Augustins"
+   },
+   "text": {
+    "ru": "В 7 из 25 венчаний индекса жениха зовут Августин.",
+    "be": "У 7 з 25 вянчанняў індэкса жаніха завуць Аўгусцін.",
+    "en": "In 7 of the 25 weddings in the index the groom is named Augustin."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "NAL-F-03",
+   "kind": "fact",
+   "date": "1768–1798",
+   "source": "выписки в индексе",
+   "tag": {
+    "ru": "Липницкие из Янковичей",
+    "be": "Ліпніцкія з Янковічаў",
+    "en": "The Lipnickis of Jankovičy"
+   },
+   "text": {
+    "ru": "Самые ранние браки индекса — Липницкие из Янковичей: Бартоломей (1768), Шимон (1769), Йозеф (1772), Францишек (1773 и 1774).",
+    "be": "Самыя раннія шлюбы індэкса — Ліпніцкія з Янковічаў: Барталамей (1768), Шымон (1769), Юзаф (1772), Францішак (1773 і 1774).",
+    "en": "The earliest marriages in the index are of the Lipnicki family of Jankovičy: Bartałamiej (1768), Šymon (1769), Józef (1772) and Franciszek (1773 and 1774)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "ЛГИА, ф. 604, оп. 13, д. 40",
+   "years": "1768–1787",
+   "records": "браки 6",
+   "link": ""
+  },
+  {
+   "code": "ЛГИА, ф. 604, оп. 44, д. 3",
+   "years": "1798",
+   "records": "браки 1",
+   "link": ""
+  },
+  {
+   "code": "ЛГИА, ф. 604, оп. 44, д. 77",
+   "years": "1849–1850",
+   "records": "браки 2",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (Гродно), ф. 919, оп. 1, д. 13",
+   "years": "1855",
+   "records": "браки 1",
+   "link": ""
+  },
+  {
+   "code": "ЛГИА, ф. 604, оп. 44, д. 91",
+   "years": "1861",
+   "records": "браки 1",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (Гродно), ф. 919, оп. 1, д. 15",
+   "years": "1863",
+   "records": "браки 3",
+   "link": ""
+  },
+  {
+   "code": "ЛГИА, ф. 604, оп. 44, д. 104",
+   "years": "1864",
+   "records": "браки 1",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (Гродно), ф. 919, оп. 1, д. 17",
+   "years": "1865",
+   "records": "браки 2",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (Гродно), ф. 919, оп. 1, д. 20",
+   "years": "1868",
+   "records": "браки 2",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (Гродно), ф. 919, оп. 1, д. 21",
+   "years": "1869",
+   "records": "браки 1",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (Гродно), ф. 919, оп. 1, д. 22",
+   "years": "1870",
+   "records": "браки 1",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (Гродно), ф. 919, оп. 1, д. 23",
+   "years": "1871",
+   "records": "браки 2",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (Гродно), ф. 919, оп. 1, д. 16",
+   "years": "1873",
+   "records": "браки 1",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (шифр не указан)",
+   "years": "1879",
+   "records": "браки 1",
+   "link": ""
+  },
+  {
+   "code": "ЛГИА (шифр не указан)",
+   "years": "1895",
+   "records": "крещения 1",
+   "link": ""
+  }
+ ],
+ "alt": "Налибоки Налібакі Nalibaki Naliboki Налибокский костёл Налибоцкая волость",
+ "sheet": "16yVxxh7pHigngUJEsadrO5YZ3mgbubiPE6yUr3-5rgY"
+}

@@ -1,0 +1,146 @@
+{
+ "id": "dzieraunaja-kasciol",
+ "name": {
+  "ru": "Деревная",
+  "be": "Дзераўная",
+  "en": "Dzieraŭnaja"
+ },
+ "church": {
+  "ru": "Римско-католический костёл · Ошмянский уезд",
+  "be": "Рыма-каталіцкі касцёл · Ашмянскі павет",
+  "en": "Roman Catholic church · Ašmiany district"
+ },
+ "rite": "latin",
+ "panorama": "img/dzieraunaja-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в Деревной. Индекс выборочный — выписки по отдельным семьям, прежде всего из Хотова: крещения 1792–1830, браки 1765–1861 и погребения 1813–1883 годов.",
+  "be": "Рыма-каталіцкая парафія ў Дзераўной. Індэкс выбарачны — выпіскі па асобных сем’ях, найперш з Хотава: хрышчэнні 1792–1830, шлюбы 1765–1861 і пахаванні 1813–1883 гадоў.",
+  "en": "The Roman Catholic parish of Dzieraŭnaja. The index is selective — extracts for particular families, mostly from Chotava: baptisms of 1792–1830, marriages of 1765–1861 and burials of 1813–1883."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/dzieraunaja-kasciol/kreshchenija.csv",
+  "braki": "data/parishes/dzieraunaja-kasciol/braki.csv",
+  "pogrebenija": "data/parishes/dzieraunaja-kasciol/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/dzieraunaja-kasciol-1765-1883-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/dzieraunaja-kasciol-1765-1883.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/dzieraunaja-kasciol/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/dzieraunaja-kasciol/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/dzieraunaja-kasciol/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "индекс выборочный, не сплошной",
+  "be": "індэкс выбарачны, не суцэльны",
+  "en": "selective, not complete"
+ },
+ "finds": [
+  {
+   "id": "DER-F-01",
+   "kind": "record",
+   "date": "27.04.1813",
+   "source": "выписка в индексе",
+   "tag": {
+    "ru": "Частное кладбище",
+    "be": "Прыватныя могілкі",
+    "en": "A private cemetery"
+   },
+   "text": {
+    "ru": "Якуба Недзеня из Слободы, 40 лет, похоронили «na mogilkach prywatnych» — на частном кладбище, а не на приходском.",
+    "be": "Якуба Недзеня са Слабады, 40 гадоў, пахавалі «na mogilkach prywatnych» — на прыватных могілках, а не на парафіяльных.",
+    "en": "Jakub Niedzień of Słabada, 40, was buried “na mogilkach prywatnych” — in a private cemetery rather than the parish one."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DER-F-02",
+   "kind": "fact",
+   "date": "1792–1830",
+   "source": "выписки в индексе",
+   "tag": {
+    "ru": "Крещения из Хотова",
+    "be": "Хрышчэнні з Хотава",
+    "en": "Baptisms from Chotava"
+   },
+   "text": {
+    "ru": "Все 14 крещений индекса — дети из Хотова: Недзени, Ломако, Гороховики, Чуйко, Скураты, Уличи.",
+    "be": "Усе 14 хрышчэнняў індэкса — дзеці з Хотава: Недзені, Ломакі, Гарахавікі, Чуйкі, Скураты, Улічы.",
+    "en": "All 14 baptisms in the index are of children from Chotava — the Niedzień, Łomaka, Harachovik, Čujka, Skurat and Ulič families."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "DER-F-03",
+   "kind": "record",
+   "date": "28.05.1765",
+   "source": "выписка в индексе",
+   "tag": {
+    "ru": "Самая ранняя запись",
+    "be": "Самы ранні запіс",
+    "en": "The earliest record"
+   },
+   "text": {
+    "ru": "Самая ранняя запись всего индекса — венчание Антония Ключника из Деревной и Анны Янушевской в 1765 году.",
+    "be": "Самы ранні запіс усяго індэкса — вянчанне Антонія Ключніка з Дзеравянай і Ганны Янушэўскай у 1765 годзе.",
+    "en": "The earliest record of the whole index is the 1765 wedding of Antoni Kliučnik of Dzieraŭnaja and Hanna Januševska."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "ЛГИА (шифр не указан)",
+   "years": "1765–1830",
+   "records": "крещения 14, браки 8",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (шифр не указан)",
+   "years": "1813–1881",
+   "records": "браки 1, погребения 5",
+   "link": ""
+  },
+  {
+   "code": "ЛГИА, ф. 604, оп. 44, д. 91",
+   "years": "1861",
+   "records": "браки 1",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (Гродно), ф. 919, оп. 3, д. 9",
+   "years": "1883",
+   "records": "погребения 1",
+   "link": ""
+  }
+ ],
+ "alt": "Деревная Деревное Дзераўная Dzieraŭnaja Derewna Derewno Деревнянский костёл",
+ "sheet": "1tdLVVW__9OABymF9L8kbogZwSw-bbwR2tSucf5qzL3M"
+}

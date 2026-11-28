@@ -1,0 +1,248 @@
+{
+ "id": "tonava-slabada",
+ "name": {
+  "ru": "Тонова Слобода",
+  "be": "Тонава Слабада",
+  "en": "Tonava Słabada"
+ },
+ "church": {
+  "ru": "Тоново-Слободская церковь, униатская, с 1839 года православная · Минский уезд",
+  "be": "Тонава-Слабодская царква, уніяцкая, з 1839 года праваслаўная · Мінскі павет",
+  "en": "Church of Tonava Słabada, Uniate, Orthodox from 1839 · Minsk district"
+ },
+ "rite": "east",
+ "panorama": "img/tonava-slabada-panorama.webp",
+ "description": {
+  "ru": "Церковь в Тоновой Слободе Минского уезда. Индекс выборочный — выписки по отдельным семьям Телешевичей, Лубеня, Хотова, Мешиц и Великого Села: крещения 1830–1876, браки 1838–1892 и погребения 1836–1876 годов.",
+  "be": "Царква ў Тонавай Слабадзе Мінскага павета. Індэкс выбарачны — выпіскі па асобных сем’ях Цялешавічаў, Лубеня, Хотава, Мешыц і Вялікага Сяла: хрышчэнні 1830–1876, шлюбы 1838–1892 і пахаванні 1836–1876 гадоў.",
+  "en": "The church of Tonava Słabada, Minsk district. The index is selective — extracts for particular families of Ciališavičy, Lubień, Chotava, Miešycy and Vialikaje Sieło: baptisms of 1830–1876, marriages of 1838–1892 and burials of 1836–1876."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/tonava-slabada/kreshchenija.csv",
+  "braki": "data/parishes/tonava-slabada/braki.csv",
+  "pogrebenija": "data/parishes/tonava-slabada/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/tonava-slabada-1830-1892-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/tonava-slabada-1830-1892.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/tonava-slabada/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/tonava-slabada/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/tonava-slabada/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "индекс выборочный, не сплошной",
+  "be": "індэкс выбарачны, не суцэльны",
+  "en": "selective, not complete"
+ },
+ "finds": [
+  {
+   "id": "TON-F-01",
+   "kind": "record",
+   "date": "07.09.1872",
+   "source": "ф. 886, оп. 1, д. 29, лл. 87об–88 (архив в индексе не указан)",
+   "tag": {
+    "ru": "«Сгорел»",
+    "be": "«Згарэў»",
+    "en": "“Burnt to death”"
+   },
+   "text": {
+    "ru": "У 12-летнего Зенона, сына Викентия Липницкого из Лубеня, причина смерти записана одним словом — «сгорел».",
+    "be": "У 12-гадовага Зянона, сына Вікенція Ліпніцкага з Лубеня, прычына смерці запісана адным словам — «згарэў».",
+    "en": "For 12-year-old Zianon, son of Vikienty Lipnicki of Lubień, the cause of death is a single word: “burnt”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TON-F-02",
+   "kind": "fact",
+   "date": "1868–1876",
+   "source": "ф. 886, оп. 1, д. 29",
+   "tag": {
+    "ru": "Своё кладбище у каждой деревни",
+    "be": "Свой могільнік у кожнай вёскі",
+    "en": "A cemetery for every village"
+   },
+   "text": {
+    "ru": "Умерших хоронили не у церкви, а на кладбищах своих деревень — Лубенском, Хотовском, Мешицком, Великосельском.",
+    "be": "Памерлых хавалі не каля царквы, а на могілках сваіх вёсак — Лубенскіх, Хотаўскіх, Мешыцкіх, Вялікасельскіх.",
+    "en": "The dead were buried not at the church but in their own village cemeteries — at Lubień, Chotava, Miešycy and Vialikaje Sieło."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TON-F-03",
+   "kind": "record",
+   "date": "19.11.1836",
+   "source": "НИАБ, ф. 136, оп. 13, д. 364",
+   "tag": {
+    "ru": "98 лет",
+    "be": "98 гадоў",
+    "en": "Aged 98"
+   },
+   "text": {
+    "ru": "Григор Бижака из Телешевичей умер «по старости» в 98 лет и похоронен «на тамошнем кладбище».",
+    "be": "Рыгор Біжака з Цялешавічаў памёр «па старасці» ў 98 гадоў і пахаваны «на тамтэйшых могілках».",
+    "en": "Ryhor Bižaka of Ciališavičy died “of old age” at 98 and was buried “in the local cemetery”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TON-F-04",
+   "kind": "record",
+   "date": "18.05.1841",
+   "source": "НИАБ, ф. 136, оп. 13, д. 370, л. 574об",
+   "tag": {
+    "ru": "Невеста из костёла",
+    "be": "Нявеста з касцёла",
+    "en": "A bride from the Catholic parish"
+   },
+   "text": {
+    "ru": "Томаш Будай из Телешевичей венчался с Бенедиктой Заговалко — римско-католичкой, прихожанкой Рубежевичского костёла.",
+    "be": "Томаш Будай з Цялешавічаў вянчаўся з Бенедыктай Загавалка — рыма-каталічкай, парафіянкай Рубяжэвіцкага касцёла.",
+    "en": "Tomaš Budaj of Ciališavičy married Bienedykta Zahavałka, a Roman Catholic of the Rubiaževičy parish."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "TON-F-05",
+   "kind": "fact",
+   "date": "1867",
+   "source": "ф. 886, оп. 1, д. 16",
+   "tag": {
+    "ru": "Отец — католик",
+    "be": "Бацька — католік",
+    "en": "A Catholic father"
+   },
+   "text": {
+    "ru": "В Лубене в 1867 году в церкви крестили детей, у которых отец записан католиком, а мать — православной: так записаны семьи Викентия Липницкого и Антона Аболика.",
+    "be": "У Лубені ў 1867 годзе ў царкве хрысцілі дзяцей, у якіх бацька запісаны католікам, а маці — праваслаўнай: так запісаны сем’і Вікенція Ліпніцкага і Антона Аболіка.",
+    "en": "In Lubień in 1867 the church baptised children whose fathers are recorded as Catholic and mothers as Orthodox — the families of Vikienty Lipnicki and Anton Abolik."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1386а",
+   "years": "1830",
+   "records": "крещения 2",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1389",
+   "years": "1831–1832",
+   "records": "крещения 3",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 364",
+   "years": "1836",
+   "records": "крещения 1, погребения 1",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 365а",
+   "years": "1838",
+   "records": "крещения 2, браки 1",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 368",
+   "years": "1839",
+   "records": "крещения 2",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 369",
+   "years": "1840",
+   "records": "крещения 2, браки 1, погребения 3",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 370",
+   "years": "1841",
+   "records": "крещения 1, браки 2, погребения 2",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 377",
+   "years": "1845",
+   "records": "крещения 1",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 342",
+   "years": "1865",
+   "records": "погребения 1",
+   "link": ""
+  },
+  {
+   "code": "ф. 886, оп. 1, д. 16 (архив в индексе не указан)",
+   "years": "1867–1868",
+   "records": "крещения 5",
+   "link": ""
+  },
+  {
+   "code": "ф. 886, оп. 1, д. 29 (архив в индексе не указан)",
+   "years": "1868–1876",
+   "records": "погребения 22",
+   "link": ""
+  },
+  {
+   "code": "ф. 886, оп. 1, д. 23 (архив в индексе не указан)",
+   "years": "1870–1876",
+   "records": "крещения 4",
+   "link": ""
+  },
+  {
+   "code": "ф. 886, оп. 1, д. 13 (архив в индексе не указан)",
+   "years": "1886–1891",
+   "records": "браки 6",
+   "link": ""
+  },
+  {
+   "code": "ф. 886, оп. 1, д. 14 (архив в индексе не указан)",
+   "years": "1892",
+   "records": "браки 3",
+   "link": ""
+  }
+ ],
+ "alt": "Тонова Слобода Тонава Слабада Tonava Słabada Тоново-Слободская церковь Слободка Слабодка Słabodka",
+ "sheet": "1mWfF7Pa7IrmrgHKd-aFhuD_dsSAEHN08sgqHGLcWFpQ"
+}

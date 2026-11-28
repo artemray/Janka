@@ -1,0 +1,146 @@
+{
+ "id": "rubiazevicy-kasciol",
+ "name": {
+  "ru": "Рубежевичи",
+  "be": "Рубяжэвічы",
+  "en": "Rubiaževičy"
+ },
+ "church": {
+  "ru": "Римско-католический костёл · Минский уезд",
+  "be": "Рыма-каталіцкі касцёл · Мінскі павет",
+  "en": "Roman Catholic church · Minsk district"
+ },
+ "rite": "latin",
+ "panorama": "img/rubiazevicy-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в местечке Рубежевичи Минского уезда. Индекс выборочный — выписки по отдельным семьям: крещения 1910–1920 и браки 1911–1920 годов, а также одно венчание 1947 года. Прихожане — из Телешевичей, Петрашевичей, Боровских, имения Литва и окрестных застенков.",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Рубяжэвічы Мінскага павета. Індэкс выбарачны — выпіскі па асобных сем’ях: хрышчэнні 1910–1920 і шлюбы 1911–1920 гадоў, а таксама адно вянчанне 1947 года. Парафіяне — з Цялешавічаў, Пятрашэвічаў, Бароўскіх, маёнтка Літва і навакольных засценкаў.",
+  "en": "The Roman Catholic parish of the town of Rubiaževičy, Minsk district. The index is selective — extracts for particular families: baptisms of 1910–1920 and marriages of 1911–1920, plus one wedding of 1947. Parishioners came from Ciališavičy, Piatraševičy, Baroŭskija, the Litva estate and nearby hamlets."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/rubiazevicy-kasciol/kreshchenija.csv",
+  "braki": "data/parishes/rubiazevicy-kasciol/braki.csv",
+  "pogrebenija": "data/parishes/rubiazevicy-kasciol/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/rubiazevicy-kasciol-1910-1947-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/rubiazevicy-kasciol-1910-1947.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/rubiazevicy-kasciol/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/rubiazevicy-kasciol/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/rubiazevicy-kasciol/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "индекс выборочный: 1910–1920 и 1947",
+  "be": "індэкс выбарачны: 1910–1920 і 1947",
+  "en": "selective: 1910–1920 and 1947"
+ },
+ "finds": [
+  {
+   "id": "RBK-F-01",
+   "kind": "record",
+   "date": "1912; 1916; 1918",
+   "source": "НИАБ, ф. 937, оп. 8, дд. 25, 28",
+   "tag": {
+    "ru": "Дети из смешанного брака",
+    "be": "Дзеці са змяшанага шлюбу",
+    "en": "Children of a mixed marriage"
+   },
+   "text": {
+    "ru": "Викентий Бижако из Телешевичей венчался в 1904 году в православной церкви, а троих детей — Марию (1912), Юлиана (1916) и Станислава (1918) — с женой Сабиной Милашевской крестили в костёле.",
+    "be": "Вікенцій Біжака з Цялешавічаў вянчаўся ў 1904 годзе ў праваслаўнай царкве, а трох дзяцей — Марыю (1912), Юліяна (1916) і Станіслава (1918) — з жонкай Сабінай Мілашэўскай хрысцілі ў касцёле.",
+    "en": "Vikienty Bižaka of Ciališavičy married in the Orthodox church in 1904, but his three children with Sabina Miłaševska — Maryja (1912), Julijan (1916) and Stanisłaŭ (1918) — were baptised in the Catholic church."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RBK-F-02",
+   "kind": "fact",
+   "date": "1918",
+   "source": "НИАБ, ф. 937, оп. 8, д. 28",
+   "tag": {
+    "ru": "Граждане вместо крестьян",
+    "be": "Грамадзяне замест сялян",
+    "en": "Citizens instead of peasants"
+   },
+   "text": {
+    "ru": "С 1918 года в записях вместо «крестьянин Рубежевичской волости» всё чаще пишут «гражданин Рубежевичской волости».",
+    "be": "З 1918 года ў запісах замест «селянін Рубяжэвіцкай воласці» усё часцей пішуць «грамадзянін Рубяжэвіцкай воласці».",
+    "en": "From 1918 the records increasingly say “citizen of Rubiaževičy rural district” instead of “peasant”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RBK-F-03",
+   "kind": "record",
+   "date": "23.08.1947",
+   "source": "выписка в индексе (архив в Дрогичине)",
+   "tag": {
+    "ru": "Венчание 1947 года",
+    "be": "Вянчанне 1947 года",
+    "en": "A wedding in 1947"
+   },
+   "text": {
+    "ru": "Последняя запись индекса — венчание Бронислава Бижако (1929 года рождения, Телешевичи) и Станиславы Довнар (1927 года рождения, Койданово).",
+    "be": "Апошні запіс індэкса — вянчанне Браніслава Біжака (1929 года нараджэння, Цялешавічы) і Станіславы Доўнар (1927 года нараджэння, Койданава).",
+    "en": "The last record in the index is the 1947 wedding of Bronisłaŭ Bižaka (born 1929, Ciališavičy) and Stanisłava Doŭnar (born 1927, Kojdanava)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 937, оп. 8, д. 25",
+   "years": "1910–1914",
+   "records": "крещения 10",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 937, оп. 8, д. 27",
+   "years": "1911–1920",
+   "records": "браки 25",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 937, оп. 8, д. 28",
+   "years": "1914–1920",
+   "records": "крещения 26",
+   "link": ""
+  },
+  {
+   "code": "(архив в Дрогичине)",
+   "years": "1947",
+   "records": "браки 1",
+   "link": ""
+  }
+ ],
+ "alt": "Рубежевичи Рубяжэвічы Rubiaževičy Rubieżewicze Рубежевичский костёл",
+ "sheet": "195JNbLHqD-T5GtVbSZYQyfIhYoBB97qwzI9j4WkI4nA"
+}
