@@ -1241,14 +1241,14 @@
  {
   "id": "bielaruc",
   "name": {
-   "ru": "Белоруч",
-   "be": "Беларуч",
-   "en": "Biełaruč"
+   "ru": "Беларучи",
+   "be": "Бяларучы",
+   "en": "Bialaručy"
   },
   "church": {
-   "ru": "Белоручская церковь",
-   "be": "Беларуцкая царква",
-   "en": "Church of Biełaruč"
+   "ru": "Беларучская церковь",
+   "be": "Бяларуцкая царква",
+   "en": "Church of Bialaručy"
   },
   "rite": "east",
   "lat": 54.119272,
@@ -1262,7 +1262,7 @@
   },
   "icon": "img/bielaruc-icon.webp",
   "page": true,
-  "alt": "Белоруч Беларуч Biełaruč Белоручи Беларучы Białaručy Białorucze Белоручская церковь",
+  "alt": "Беларучи Бяларучы Bialaručy Białorucz Белоручи Белоруч Беларуч Biełaruč Белоручская церковь Беларучская церковь",
   "selective": true
  },
  {
@@ -1355,7 +1355,7 @@
   },
   "church": {
    "ru": "Папернянская церковь",
-   "be": "Паперненская царква",
+   "be": "Папярнянская царква",
    "en": "Church of Papiernia"
   },
   "rite": "east",
@@ -1370,7 +1370,7 @@
   },
   "icon": "img/papiernia-icon.webp",
   "page": true,
-  "alt": "Паперня Papiernia Papernia Papernya Папернянская церковь Михайловская церковь Свято-Троицкая церковь",
+  "alt": "Паперня Papiernia Papernia Papernya Папернянская церковь Папярнянская царква",
   "selective": true
  },
  {
@@ -1458,13 +1458,13 @@
   "id": "ajcinava",
   "name": {
    "ru": "Ойтиново",
-   "be": "Айцінава",
-   "en": "Ajcinava"
+   "be": "Ойцінава",
+   "en": "Ojcinava"
   },
   "church": {
    "ru": "Ойтеневская церковь",
-   "be": "Айцінаўская царква",
-   "en": "Church of Ajcinava"
+   "be": "Ойцінаўская царква",
+   "en": "Church of Ojcinava"
   },
   "rite": "east",
   "lat": 53.90599,
@@ -1478,7 +1478,7 @@
   },
   "icon": "img/ajcinava-icon.webp",
   "page": true,
-  "alt": "Ойтиново Айцінава Ойцінава Ajcinava Ojcinava Ojcieniewo Ойтеневская церковь Ойценевская церковь Церковь Рождества Богородицы",
+  "alt": "Ойтиново Айцінава Ойцінава Ajcinava Ojcinava Ojcieniewo Ойтеневская церковь Ойценевская церковь Церковь Рождества Богородицы Айцінава Ajcinava",
   "selective": true
  },
  {
@@ -1620,13 +1620,13 @@
   "id": "salamiarecca",
   "name": {
    "ru": "Соломоречье",
-   "be": "Саламярэчча",
-   "en": "Sałamiarečča"
+   "be": "Саламарэчча",
+   "en": "Sałamarečča"
   },
   "church": {
    "ru": "Соломорецкая церковь",
-   "be": "Саламярэцкая царква",
-   "en": "Church of Sałamiarečča"
+   "be": "Саламарэцкая царква",
+   "en": "Church of Sałamarečča"
   },
   "rite": "east",
   "lat": 54.0732,
@@ -1640,7 +1640,7 @@
   },
   "icon": "img/salamiarecca-icon.webp",
   "page": true,
-  "alt": "Соломоречье Саламярэчча Саламарэчча Sałamiarečča Sołomerecze Соломерецкая церковь Соломорецкая церковь",
+  "alt": "Соломоречье Саламярэчча Саламарэчча Sałamiarečča Sołomerecze Соломерецкая церковь Соломорецкая церковь Саламярэчча Sałamiarečča",
   "selective": true
  },
  {

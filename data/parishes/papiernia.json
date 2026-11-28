@@ -7,7 +7,7 @@
  },
  "church": {
   "ru": "Папернянская церковь, униатская · Минский уезд",
-  "be": "Паперненская царква, уніяцкая · Мінскі павет",
+  "be": "Папярнянская царква, уніяцкая · Мінскі павет",
   "en": "Church of Papiernia, Uniate · Minsk district"
  },
  "rite": "east",
@@ -77,6 +77,9 @@
    "link": ""
   }
  ],
- "alt": "Паперня Papiernia Papernia Papernya Папернянская церковь Михайловская церковь Свято-Троицкая церковь",
- "sheet": "1t1EWEqe-5hqA1Yu5PHZNQ_tu-jtY74XQAvYcI9SIjBM"
+ "alt": "Паперня Papiernia Papernia Papernya Папернянская церковь Папярнянская царква",
+ "sheet": "1t1EWEqe-5hqA1Yu5PHZNQ_tu-jtY74XQAvYcI9SIjBM",
+ "conv": [
+  "per-136-1-41749"
+ ]
 }
