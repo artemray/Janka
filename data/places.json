@@ -1017,5 +1017,37 @@
   "icon": "img/lesnica-icon.webp",
   "page": true,
   "alt": "Лешница Лешніца Leśnica Leszczyca Lešnica Lesnica Пережир"
+ },
+ {
+  "id": "karaliscavicy-kasciol",
+  "name": {
+   "ru": "Королищевичи",
+   "be": "Каралішчавічы",
+   "en": "Karališčavičy"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.801553,
+  "lng": 27.695472,
+  "coverage": 1,
+  "years": "1867",
+  "stats": null,
+  "icon": "img/karaliscavicy-kasciol-icon.webp",
+  "page": true,
+  "alt": "Королищевичи Каралішчавічы Karaliszczewicze Karališčavičy Korolishchevichi костёл касцёл kościół прихожане",
+  "selective": true,
+  "lists": [
+   "1867"
+  ],
+  "listStats": {
+   "year": "1867",
+   "people": 1772,
+   "hh": 266,
+   "places": 42
+  }
  }
 ]

@@ -1,0 +1,60 @@
+{
+ "id": "karaliscavicy-kasciol",
+ "name": {
+  "ru": "Королищевичи (костёл)",
+  "be": "Каралішчавічы (касцёл)",
+  "en": "Karališčavičy (Catholic church)"
+ },
+ "church": {
+  "ru": "Римско-католический приходской костёл · Игуменский деканат",
+  "be": "Рыма-каталіцкі парафіяльны касцёл · Ігуменскі дэканат",
+  "en": "Roman Catholic parish church · Ihumien deanery"
+ },
+ "rite": "latin",
+ "panorama": "img/karaliscavicy-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в Королищевичах Игуменского деканата. Индекс — список прихожан за 1867 год: 1772 человека в 266 дворах, по деревням, имениям, фольваркам и застенкам. Администратором прихода был Бартоломей Вишневский (?), викарием — Пётр Свенцкий (?). В приход входили Королищевичи, Синило, Мачулищи, Дергаи, Ельницы, Дубняки, Тростенец, Лошица и другие поселения.",
+  "be": "Рыма-каталіцкая парафія ў Каралішчавічах Ігуменскага дэканата. Індэкс — спіс парафіян за 1867 год: 1772 чалавекі ў 266 дварах, па вёсках, маёнтках, фальварках і засценках. Адміністратарам парафіі быў Бартоламей Вішнеўскі (?), вікарыем — Пётр Свенцкі (?). У парафію ўваходзілі Каралішчавічы, Сініла, Мачулішчы, Дзяргаі, Ельніцы, Дубнякі, Трасцянец, Лошыца і іншыя паселішчы.",
+  "en": "The Roman Catholic parish at Karališčavičy, Ihumien deanery. The index is the list of parishioners for 1867: 1,772 people in 266 households, arranged by villages, estates, farmsteads and gentry hamlets. The parish administrator was Bartłomiej Wiśniowski (?), the vicar Piotr Święcki (?). The parish included Karališčavičy, Synila, Mačulišča, Dziarhai, Jelnica, Dubniaki, Trascianiec, Łošyca and other settlements."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1867 год",
+  "be": "спіс парафіян за 1867 год",
+  "en": "list of parishioners for 1867"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "LVIA, ф. 694, оп. 1, д. 2260",
+   "years": "1867",
+   "records": "прихожане 1772",
+   "link": ""
+  }
+ ],
+ "lists": [
+  {
+   "year": "1867",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/karaliscavicy-kasciol/prihozhane-1867.csv",
+   "placesCsv": "data/parishes/karaliscavicy-kasciol/mesta-1867.csv"
+  }
+ ],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/karaliscavicy-kasciol-1867-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/karaliscavicy-kasciol.xlsx"
+  },
+  {
+   "label": "CSV · 1867",
+   "href": "data/parishes/karaliscavicy-kasciol/prihozhane-1867.csv"
+  }
+ ],
+ "alt": "Королищевичи Каралішчавічы Karaliszczewicze Karališčavičy Korolishchevichi костёл касцёл kościół прихожане",
+ "sheet": "1ZQEDbQAfI7-uqJni1bk_hxHFJfTIoRVoG_zcGcbEyiY"
+}

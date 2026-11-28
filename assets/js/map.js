@@ -139,7 +139,7 @@
   function renderCard(p, data) {
     const card = document.getElementById('card');
     const pct = Math.round((p.coverage || 0) * 100);
-    const status = p.selective ? t('selective') : p.coverage === 1 ? t('indexed') : p.coverage ? `${t('partly')}${pct}%` : t('notPreserved');
+    const status = p.lists && !p.stats ? t('listsOnly') : p.selective ? t('selective') : p.coverage === 1 ? t('indexed') : p.coverage ? `${t('partly')}${pct}%` : t('notPreserved');
     const finds = (data.finds || []);
     const f = finds.length ? finds[factIndex % finds.length] : null;
     const stats = `<dl class="stats">${['b', 'm', 'd'].map((k) => `<div><dt>${esc(t(k))}</dt><dd${p.stats ? '' : ' class="nil"'}>${p.stats && p.stats[k] != null ? p.stats[k].toLocaleString('ru-RU') : '—'}</dd></div>`).join('')}</dl>`;
@@ -149,6 +149,7 @@
       ${stats}
       ${f ? `<figure class="quote" tabindex="0" aria-expanded="false"><figcaption><span class="fc"><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}" title="${esc(pick(f.tag))}">${esc(pick(f.tag))}</b><span class="fd">&nbsp;· ${esc(f.date)}</span></span><button type="button" class="next-fact" title="${esc(t('anotherT'))}" aria-label="${esc(t('anotherT'))}">${esc(t('another'))}</button></figcaption><blockquote>${esc(pick(f.text))}</blockquote><span>${esc(f.source)}</span>
         <div class="qpop" role="dialog" aria-label="${esc(pick(f.tag))}"><div class="qtop"><b class="${f.kind === 'fact' ? 'tag-fact' : 'tag-record'}">${esc(pick(f.tag))}</b><span>${esc(f.date)}</span><button type="button" class="next-fact" title="${esc(t('anotherT'))}" aria-label="${esc(t('anotherT'))}">${esc(t('another'))}</button></div><p>${esc(pick(f.long) || pick(f.text))}</p><span class="qsrc">${esc(f.source)}</span></div></figure>` : ''}
+      ${!f && p.listStats ? `<figure class="quote"><figcaption><span class="fc"><b class="tag-fact">${esc(t('listsOnly'))}</b><span class="fd">&nbsp;· ${esc(p.listStats.year)}</span></span></figcaption><blockquote>${esc(LANG === 'en' ? `${p.listStats.people.toLocaleString('en')} parishioners in ${p.listStats.hh} households, ${p.listStats.places} places — by name, age and household.` : LANG === 'be' ? `${p.listStats.people.toLocaleString('ru-RU')} парафіян у ${p.listStats.hh} дварах, ${p.listStats.places} населеных пунктаў — з імёнамі, узростам і дварамі.` : `${p.listStats.people.toLocaleString('ru-RU')} прихожан в ${p.listStats.hh} дворах, ${p.listStats.places} населённых пунктов — с именами, возрастом и дворами.`)}</blockquote></figure>` : ''}
       ${p.page ? `<a class="btn-line" href="prihod.html?p=${encodeURIComponent(p.id)}">${esc(t('openParish'))}</a>` : ''}`;
     const q = card.querySelector('.quote');
     if (q) {

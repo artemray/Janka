@@ -230,3 +230,22 @@ td.nowrap { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .quote figcaption > span.fc { display: flex; min-width: 0; overflow: hidden; text-overflow: clip; }
 .quote figcaption .fc b { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .quote figcaption .fc .fd { flex: none; white-space: nowrap; }
+
+/* списки прихожан / исповедные ведомости */
+.lists-head { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.lists-head h2 { margin: 0; font: 400 24px var(--serif); }
+.lstats { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 10px 16px; margin: 0 0 14px; padding: 14px 18px; background: var(--paper); border-radius: 12px; box-shadow: 0 1px 0 var(--line); }
+.lstats div { display: flex; flex-direction: column-reverse; }
+.lstats dt { font-size: 12px; color: var(--muted); }
+.lstats dd { margin: 0; font: 24px/1.15 var(--serif); white-space: nowrap; }
+.lstats dd small { font: 13px var(--sans); color: var(--muted); }
+.byplace { margin: 0 0 16px; }
+.byplace summary { cursor: pointer; color: var(--teal); font-size: 14px; min-height: 32px; display: flex; align-items: center; }
+.byplace td.num, .byplace th.num { text-align: right; white-space: nowrap; }
+.byplace tbody tr { cursor: pointer; }
+.byplace tbody tr:hover { background: var(--bg); }
+.lsel select { height: 44px; max-width: 300px; padding: 0 10px; font: 15px var(--sans); color: var(--ink); background: var(--paper); border: 1px solid #CFC4AC; border-radius: 8px; }
+.lists .hhn { display: block; font-size: 12px; color: var(--muted); }
+.lists td.raw { font-family: var(--serif); }
+.lists tr.head1 td { border-top: 1px solid var(--line2); }
+.tabs[hidden] { display: none; }

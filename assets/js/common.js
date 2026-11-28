@@ -9,7 +9,7 @@ const I18N = {
     revTitle: 'Ревизии и переписи', revOf: 'проиндексировано % из #', hh: 'дворов', men: 'мужчин', women: 'женщин', byRev: 'по ревизии %',
     owner: 'Владелец в %', parishWord: 'приход', openVillage: 'Деревня и ревизии →', pageSoon: 'Страница деревни готовится', vSoon: 'Здесь появятся деревни с ревизскими сказками и переписями: какие ревизии сохранились, сколько дворов и людей, кому принадлежала деревня. Первые таблицы готовятся.', demo: 'пример: данные условные',
     eastern: 'униатские и православные', latin: 'католические', share: 'доля проиндексированных записей', lost: 'записи не сохранились',
-    indexed: 'Проиндексировано', partly: 'Проиндексировано ≈', notPreserved: 'Записи не сохранились', selective: 'Выборочный индекс',
+    indexed: 'Проиндексировано', partly: 'Проиндексировано ≈', notPreserved: 'Записи не сохранились', selective: 'Выборочный индекс', listsOnly: 'Список прихожан', listsTitle: 'Списки прихожан', listW: 'прихожане', people: 'прихожан', placesN: 'населённых пунктов', allPlaces: 'Все места', byPlace: 'По населённым пунктам', noMetrics: 'Метрические книги этого прихода пока не проиндексированы — ниже список прихожан.', placeCol: 'Место', hhCol: 'Двор', avgAge: 'средний возраст', kids: 'детей до 15 лет', estates: 'Сословия',
     b: 'крещения', m: 'браки', d: 'погребения', fromBooks: 'Из книг', another: 'ещё ↻', anotherT: 'другая запись', openParish: 'Приход и записи →',
     eras: ['План межевания', 'Карта Шуберта', 'Русские карты', 'Польские WIG', 'РККА 1:50 000', 'Сейчас'],
     erasSub: ['ПГМ', '1860-е', 'начало XX в.', '1920–30-е', '1924–1939', 'OpenStreetMap'],
@@ -33,7 +33,7 @@ const I18N = {
     revTitle: 'Рэвізіі і перапісы', revOf: 'праіндэксавана % з #', hh: 'двароў', men: 'мужчын', women: 'жанчын', byRev: 'па рэвізіі %',
     owner: 'Уладальнік у %', parishWord: 'парафія', openVillage: 'Вёска і рэвізіі →', pageSoon: 'Старонка вёскі рыхтуецца', vSoon: 'Тут з’явяцца вёскі з рэвізскімі казкамі і перапісамі: якія рэвізіі захаваліся, колькі двароў і людзей, каму належала вёска. Першыя табліцы рыхтуюцца.', demo: 'прыклад: даныя ўмоўныя',
     eastern: 'уніяцкія і праваслаўныя', latin: 'каталіцкія', share: 'доля праіндэксаваных запісаў', lost: 'запісы не захаваліся',
-    indexed: 'Праіндэксавана', partly: 'Праіндэксавана ≈', notPreserved: 'Запісы не захаваліся', selective: 'Выбарачны індэкс',
+    indexed: 'Праіндэксавана', partly: 'Праіндэксавана ≈', notPreserved: 'Запісы не захаваліся', selective: 'Выбарачны індэкс', listsOnly: 'Спіс парафіян', listsTitle: 'Спісы парафіян', listW: 'парафіяне', people: 'парафіян', placesN: 'населеных пунктаў', allPlaces: 'Усе месцы', byPlace: 'Па населеных пунктах', noMetrics: 'Метрычныя кнігі гэтай парафіі яшчэ не праіндэксаваныя — ніжэй спіс парафіян.', placeCol: 'Месца', hhCol: 'Двор', avgAge: 'сярэдні ўзрост', kids: 'дзяцей да 15 гадоў', estates: 'Саслоўі',
     b: 'хросты', m: 'шлюбы', d: 'пахаванні', fromBooks: 'З кніг', another: 'яшчэ ↻', anotherT: 'іншы запіс', openParish: 'Парафія і запісы →',
     eras: ['План межавання', 'Мапа Шуберта', 'Расійскія мапы', 'Польскія WIG', 'РСЧА 1:50 000', 'Цяпер'],
     erasSub: ['ПГМ', '1860-я', 'пачатак XX ст.', '1920–30-я', '1924–1939', 'OpenStreetMap'],
@@ -57,7 +57,7 @@ const I18N = {
     revTitle: 'Revisions and censuses', revOf: '% of # indexed', hh: 'households', men: 'men', women: 'women', byRev: 'revision of %',
     owner: 'Owner in %', parishWord: 'parish', openVillage: 'Village and revisions →', pageSoon: 'Village page in preparation', vSoon: 'Villages with revision lists and censuses will appear here: which revisions survive, how many households and people, who owned the village. The first tables are being prepared.', demo: 'example: placeholder data',
     eastern: 'Uniate and Orthodox', latin: 'Catholic', share: 'share of records indexed', lost: 'records not preserved',
-    indexed: 'Indexed', partly: 'Indexed ≈', notPreserved: 'Records not preserved', selective: 'Selective index',
+    indexed: 'Indexed', partly: 'Indexed ≈', notPreserved: 'Records not preserved', selective: 'Selective index', listsOnly: 'List of parishioners', listsTitle: 'Lists of parishioners', listW: 'parishioners', people: 'parishioners', placesN: 'places', allPlaces: 'All places', byPlace: 'By place', noMetrics: 'The registers of this parish are not indexed yet — the list of parishioners is below.', placeCol: 'Place', hhCol: 'Household', avgAge: 'average age', kids: 'children under 15', estates: 'Estates',
     b: 'baptisms', m: 'marriages', d: 'burials', fromBooks: 'From the registers', another: 'next ↻', anotherT: 'another record', openParish: 'Parish and records →',
     eras: ['Land survey plan', 'Schubert map', 'Russian maps', 'Polish WIG', 'Red Army 1:50,000', 'Today'],
     erasSub: ['PGM', '1860s', 'early 20th c.', '1920s–30s', '1924–1939', 'OpenStreetMap'],
@@ -170,6 +170,21 @@ async function loadRecords(data, tp) {
   if (data.sheet) { try { return await loadSheet(data.sheet, SHEET_TABS[tp], 'ID'); } catch (e) { /* запасная копия */ } }
   return loadCSV(data.records[tp]);
 }
+/* списки прихожан / исповедные ведомости: лист Google-таблицы, иначе запасная копия */
+async function loadList(data, L) {
+  if (data.sheet) { try { return await loadSheet(data.sheet, L.sheet, 'ID'); } catch (e) { /* запасная копия */ } }
+  return loadCSV(L.csv);
+}
+async function loadPlaces(data, L) {
+  if (data.sheet) { try { return await loadSheet(data.sheet, L.places, 'Дворов'); } catch (e) { /* запасная копия */ } }
+  return loadCSV(L.placesCsv);
+}
+function shapeListRow(r) {
+  const pl = [r['Имя (польск.)'], r['Фамилия (польск.)'] || r['Фамилия двора (рус.)']].filter((x) => x && x !== '(?)').join(' · ');
+  return { id: r.ID || '', ok: isChecked(r), hh: r['Двор'] || '', place: r['Населённый пункт'] || '', raw: r['Как написано'] || '', pl, rel: r['Отношение к главе'] || '',
+    age: r['Возраст'] || '', sex: r['Пол'] || '', est: r['Сословие'] || '', s: r['Лист'] || '', fam: r['Фамилия двора (рус.)'] || '' };
+}
+const LIST_COLS = { ru: ['Двор · место', 'Как написано', 'Имя и фамилия (польск.)', 'Отношение', 'Возраст', 'Лист'], be: ['Двор · месца', 'Як напісана', 'Імя і прозвішча (польск.)', 'Адносіны', 'Узрост', 'Ліст'], en: ['Household · place', 'As written', 'Name (Polish form)', 'Relation', 'Age', 'Folio'] };
 const tri = (r, base) => ({ ru: r[base + ' RU'] || '', be: r[base + ' BE'] || '', en: r[base + ' EN'] || '' });
 async function loadParish(id) {
   const data = await loadJSON(`data/parishes/${encodeURIComponent(id)}.json`);

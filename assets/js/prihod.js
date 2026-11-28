@@ -83,7 +83,87 @@
     });
   }
 
-  if (!data.records) { $('no-index').hidden = false; $('no-index').textContent = t('noIndex'); return; }
+  /* списки прихожан / исповедные ведомости (если есть) */
+  if (data.lists && data.lists.length) await drawLists();
+  if (!data.records) { $('no-index').hidden = false; $('no-index').textContent = data.lists && data.lists.length ? t('noMetrics') : t('noIndex'); return; }
+
+  async function drawLists() {
+    const sets = {};
+    await Promise.all(data.lists.map(async (L) => {
+      let rows = [], pls = [];
+      try { rows = await loadList(data, L); } catch (e) { /* нет данных */ }
+      try { pls = await loadPlaces(data, L); } catch (e) { /* нет листа мест */ }
+      sets[L.year] = { rows: rows.map((r) => { const x = shapeListRow(r); x.words = words([x.raw, x.pl, x.fam, x.place, x.est, x.rel].join(' ')); return x; }), places: pls };
+    }));
+    const years = data.lists.map((L) => L.year).filter((y) => sets[y] && sets[y].rows.length);
+    if (!years.length) return;
+    $('lists-sec').hidden = false;
+    let yr = years[years.length - 1], lpage = 0;
+    const fmt = (n) => n.toLocaleString('ru-RU');
+    const num = (v) => { const n = parseInt(v, 10); return Number.isFinite(n) ? n : null; };
+    if (years.length > 1) {
+      $('ltabs').hidden = false;
+      $('ltabs').innerHTML = years.map((y) => `<button type="button" role="tab" data-y="${esc(y)}" aria-selected="${y === yr}">${esc(y)}</button>`).join('');
+      $('ltabs').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; yr = b.dataset.y; $('ltabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x === b))); setYear(); });
+    }
+    $('lq').placeholder = t('searchPh'); $('lq-label').textContent = t('searchPh'); $('lplace-label').textContent = t('placeCol');
+    function setYear() {
+      const S = sets[yr], rows = S.rows;
+      $('lists-title').textContent = `${t(years.length > 1 ? 'listsTitle' : 'listsOnly')} · ${yr}`;
+      const m = rows.filter((r) => r.sex === 'М'), f = rows.filter((r) => r.sex === 'Ж');
+      const young = (r) => { const a = num(r.age); return a !== null && a < 15; };
+      const hh = new Set(rows.map((r) => r.hh).filter(Boolean)).size;
+      const plNames = [...new Set(rows.map((r) => r.place).filter(Boolean))];
+      const ages = rows.map((r) => num(r.age)).filter((a) => a !== null);
+      const avg = ages.length ? Math.round(ages.reduce((a, b) => a + b, 0) / ages.length) : null;
+      const st = [[t('people'), fmt(rows.length)], [t('men'), fmt(m.length)], [t('women'), fmt(f.length)],
+        [`${t('kids')}: ${LANG === 'en' ? 'boys · girls' : LANG === 'be' ? 'хлопчыкі · дзяўчынкі' : 'мальчики · девочки'}`, `${fmt(m.filter(young).length)} <small>·</small> ${fmt(f.filter(young).length)}`],
+        [t('hh'), fmt(hh)], [t('placesN'), fmt(plNames.length)]];
+      if (avg !== null) st.push([t('avgAge'), String(avg)]);
+      $('lstats').innerHTML = st.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join('');
+      /* по населённым пунктам: лист «Места» или подсчёт по списку */
+      const byPl = S.places.length ? S.places.map((p) => ({ name: p['Как в источнике'], hh: p['Дворов'], m: p['Душ м.'], f: p['Душ ж.'], s: p['Листы'] }))
+        : plNames.map((n) => { const rr = rows.filter((r) => r.place === n); return { name: n, hh: new Set(rr.map((r) => r.hh)).size, m: rr.filter((r) => r.sex === 'М').length, f: rr.filter((r) => r.sex === 'Ж').length, s: '' }; });
+      $('byplace-sum').textContent = `${t('byPlace')} (${byPl.length})`;
+      const H = LANG === 'en' ? ['Place', 'Households', 'Men', 'Women', 'Folios'] : LANG === 'be' ? ['Месца', 'Двароў', 'Мужчын', 'Жанчын', 'Лісты'] : ['Место', 'Дворов', 'Мужчин', 'Женщин', 'Листы'];
+      $('pl-head').innerHTML = `<tr><th>${esc(H[0])}</th><th class="num">${esc(H[1])}</th><th class="num">${esc(H[2])}</th><th class="num">${esc(H[3])}</th><th>${esc(H[4])}</th></tr>`;
+      $('pl-body').innerHTML = byPl.map((p) => `<tr data-pl="${esc(p.name)}"><td>${esc(p.name)}</td><td class="num">${esc(String(p.hh))}</td><td class="num">${esc(String(p.m))}</td><td class="num">${esc(String(p.f))}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(p.s || '')}</td></tr>`).join('');
+      $('lplace').innerHTML = `<option value="">${esc(t('allPlaces'))}</option>` + plNames.map((n) => `<option>${esc(n)}</option>`).join('');
+      lpage = 0; drawList();
+    }
+    $('pl-body').addEventListener('click', (e) => { const tr = e.target.closest('tr'); if (!tr) return; $('lplace').value = tr.dataset.pl; lpage = 0; drawList(); $('lplace').scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+    $('lplace').addEventListener('change', () => { lpage = 0; drawList(); });
+    let lt; $('lq').addEventListener('input', () => { clearTimeout(lt); lt = setTimeout(() => { lpage = 0; drawList(); }, 200); });
+    function drawList() {
+      const rows = sets[yr].rows, q = $('lq').value.trim(), pl = $('lplace').value;
+      const match = q ? makeMatcher(q) : null;
+      const list = rows.filter((r) => (!pl || r.place === pl) && (!match || match(r.words)));
+      let per = 50; try { per = +(localStorage.getItem('janka-per') || 50); } catch (e) {}
+      const size = per > 0 ? per : list.length || 1;
+      const pages = Math.max(1, Math.ceil(list.length / size));
+      if (lpage >= pages) lpage = pages - 1;
+      const from = lpage * size;
+      const cols = LIST_COLS[LANG] || LIST_COLS.ru;
+      $('lthead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
+      let prevHH = null;
+      $('ltbody').innerHTML = list.slice(from, from + size).map((r) => {
+        const first = r.hh !== prevHH; prevHH = r.hh;
+        const sex = r.sex === 'М' ? (LANG === 'en' ? 'm' : 'м') : r.sex === 'Ж' ? (LANG === 'en' ? 'f' : 'ж') : '';
+        return `<tr${first ? ' class="head1"' : ''}><td>${first ? `${esc(r.hh)}<span class="hhn">${esc(r.place)}</span>` : ''}</td><td class="raw">${esc(r.raw)}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.pl)}${r.est ? `<span class="hhn">${esc(r.est)}</span>` : ''}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sex ? ' ' + sex : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
+      }).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
+      $('lmore').innerHTML = `<div class="pager">
+        <label>${esc(t('perPage'))} <select id="lper">${[25, 50, 100, 200, 0].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n || esc(t('all'))}</option>`).join('')}</select></label>
+        ${pages > 1 ? `<span class="pages"><button type="button" id="lpg-prev"${lpage === 0 ? ' disabled' : ''}>${esc(t('prev'))}</button><span>${esc(t('pageOf').replace('%', lpage + 1).replace('#', pages))}</span><button type="button" id="lpg-next"${lpage >= pages - 1 ? ' disabled' : ''}>${esc(t('next'))}</button></span>` : ''}</div>`;
+      $('lper').addEventListener('change', (e) => { try { localStorage.setItem('janka-per', e.target.value); } catch (er) {} lpage = 0; drawList(); });
+      const pv = $('lpg-prev'), nx = $('lpg-next');
+      if (pv) pv.addEventListener('click', () => { lpage--; drawList(); });
+      if (nx) nx.addEventListener('click', () => { lpage++; drawList(); });
+      $('lcount').textContent = list.length ? t('shown').replace('%', `${fmt(from + 1)}–${fmt(Math.min(from + size, list.length))}`).replace('#', fmt(list.length)) : '';
+      const okN = rows.filter((r) => r.ok).length;
+      if (okN) $('lcount').textContent += ' · ' + t('checkedN').replace('%', `${fmt(okN)} ${LANG === 'en' ? 'of' : LANG === 'be' ? 'з' : 'из'} ${fmt(rows.length)}`);
+    }
+    setYear();
+  }
 
   /* записи */
   const recs = {};
