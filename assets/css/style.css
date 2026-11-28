@@ -254,3 +254,14 @@ td.nowrap { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .vhero .vh { color: var(--teal); flex: none; }
 .vhero a { color: var(--teal); }
 .sources .hhn { display: block; font-size: 12px; color: var(--muted); }
+.lstats dt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* компактные таблицы записей (28.11.2026): мельче шрифт и отступы */
+table { font-size: 13px; line-height: 1.35; }
+th, td { padding: 5px 8px; }
+th { font-size: 11px; }
+.lists .hhn, .sources .hhn { font-size: 11px; }
+.lists td:first-child .hhn { display: inline; margin-left: 6px; white-space: nowrap; }
+.lists td:first-child { white-space: nowrap; }
+.lists td.raw { font-size: 13.5px; }
+.more { padding: 8px 10px; }
+.lists td:nth-child(3) .hhn { display: inline; margin-left: 6px; }

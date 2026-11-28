@@ -89,7 +89,7 @@
       const cats = [...new Set(rr.map((r) => r.cat).filter(Boolean))];
       const ages = rr.map((r) => num(r.age)).filter((a) => a !== null);
       const st = [[L3('жителей', 'жыхароў', 'people'), fmt(rr.length)], [t('men'), fmt(m.length)], [t('women'), fmt(w.length)],
-        [`${t('kids')}: ${L3('мальчики · девочки', 'хлопчыкі · дзяўчынкі', 'boys · girls')}`, `${fmt(m.filter(kid).length)} <small>·</small> ${fmt(w.filter(kid).length)}`],
+        [t('boys15'), fmt(m.filter(kid).length)], [t('girls15'), fmt(w.filter(kid).length)],
         [L3('дворов и семейств', 'двароў і сямействаў', 'households and families'), fmt(units)]];
       if (ages.length) st.push([t('avgAge'), String(Math.round(ages.reduce((a, b) => a + b, 0) / ages.length))]);
       $('rstats').innerHTML = st.map(([k, val]) => `<div><dt>${esc(k)}</dt><dd>${val}</dd></div>`).join('');

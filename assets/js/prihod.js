@@ -117,7 +117,7 @@
       const ages = rows.map((r) => num(r.age)).filter((a) => a !== null);
       const avg = ages.length ? Math.round(ages.reduce((a, b) => a + b, 0) / ages.length) : null;
       const st = [[t('people'), fmt(rows.length)], [t('men'), fmt(m.length)], [t('women'), fmt(f.length)],
-        [`${t('kids')}: ${LANG === 'en' ? 'boys · girls' : LANG === 'be' ? 'хлопчыкі · дзяўчынкі' : 'мальчики · девочки'}`, `${fmt(m.filter(young).length)} <small>·</small> ${fmt(f.filter(young).length)}`],
+        [t('boys15'), fmt(m.filter(young).length)], [t('girls15'), fmt(f.filter(young).length)],
         [t('hh'), fmt(hh)], [t('placesN'), fmt(plNames.length)]];
       if (avg !== null) st.push([t('avgAge'), String(avg)]);
       $('lstats').innerHTML = st.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join('');
