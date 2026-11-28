@@ -1,0 +1,1313 @@
+{
+ "id": "sivuzyna",
+ "name": {
+  "ru": "Сивужино",
+  "be": "Сівужына",
+  "en": "Sivužyna"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "gentry hamlet"
+ },
+ "alt": "Сивужино Сівужына Sivužyna Siwczyn Siwużyno Сивужино",
+ "docs": [
+  {
+   "key": "koj-inv-1721",
+   "type": "inventory",
+   "sheet": "1dmQqUNE52uDZQSY-OmKSzJ9yoyz6Po1QOMXpBQu-9Qk",
+   "title": {
+    "ru": "Инвентарь Койдановского ключа",
+    "be": "Інвентар Койданаўскага ключа",
+    "en": "Kojdanava estate inventory"
+   },
+   "subtitle": {
+    "ru": "Инвентари 1721, 1753, 1792 и 1796 годов · Минский повет",
+    "be": "Інвентары 1721, 1753, 1792 і 1796 гадоў · Мінскі павет",
+    "en": "Inventories of 1721, 1753, 1792 and 1796 · Minsk district"
+   },
+   "description": {
+    "ru": "Койдановский ключ (графство) Радзивиллов: город Койданов с христианскими, еврейскими и татарскими дворами, тяглые и боярские деревни, десятки застенков земян и казаков. Индекс объединяет четыре инвентаря за 75 лет — 1721, 1753, 1792 и 1796 годов, — в основном из архива Радзивиллов в Варшаве. Ранние инвентари называют только хозяев с сыновьями и братьями, поздние — семьи целиком, с ремёслами, скотом и повинностями.",
+    "be": "Койданаўскі ключ (графства) Радзівілаў: горад Койданава з хрысціянскімі, яўрэйскімі і татарскімі дварамі, цяглыя і баярскія вёскі, дзясяткі засценкаў зямян і казакоў. Індэкс аб'ядноўвае чатыры інвентары за 75 гадоў — 1721, 1753, 1792 і 1796 гадоў, — пераважна з архіва Радзівілаў у Варшаве. Раннія інвентары называюць толькі гаспадароў з сынамі і братамі, пазнейшыя — сем'і цалкам, з рамёствамі, жывёлай і павіннасцямі.",
+    "en": "The Radziwiłł estate (county) of Kojdanava: the town of Kojdanava with its Christian, Jewish and Tatar households, draught and boyar villages, and dozens of hamlets of landholding gentry and Cossacks. The index combines four inventories spanning 75 years — 1721, 1753, 1792 and 1796 — mostly from the Radziwiłł archive in Warsaw. The early inventories name only heads of household with their sons and brothers; the later ones list whole families, with their trades, livestock and duties."
+   },
+   "csv": {
+    "zhiteli": "data/docs/koj-inv/zhiteli.csv",
+    "itogi": "data/docs/koj-inv/itogi.csv",
+    "dvory": "data/docs/koj-inv/dvory.csv",
+    "mesta": "data/docs/koj-inv/mesta.csv"
+   },
+   "finds": [
+    {
+     "kind": "fact",
+     "date": "1721–1792",
+     "source": "Фамилии по годам",
+     "tag": {
+      "ru": "Те же фамилии через 70 лет",
+      "be": "Тыя ж прозвішчы праз 70 гадоў",
+      "en": "The same surnames seventy years later"
+     },
+     "text": {
+      "ru": "87 фамилий из инвентаря 1721 года встречаются и в 1753-м, и в 1792-м — часто в тех же деревнях: Ализары в Дягильне, Харлапы в Маковчицах, Бадуны в Петрашевичах.",
+      "be": "87 прозвішчаў з інвентара 1721 года сустракаюцца і ў 1753-м, і ў 1792-м — часта ў тых жа вёсках: Алізары ў Дзягільне, Харлапы ў Макаўчыцах, Бадуны ў Пятрашэвічах.",
+      "en": "87 surnames from the 1721 inventory also appear in 1753 and in 1792 — often in the same villages: the Alizars in Dziahilna, the Charłaps in Makaŭčycy, the Baduns in Piatrašavičy."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1753–1796",
+     "source": "AGAD 1/354/0/25/1709, 1710",
+     "tag": {
+      "ru": "Еврейские дворы Койданова",
+      "be": "Яўрэйскія двары Койданава",
+      "en": "Jewish households of Kojdanava"
+     },
+     "text": {
+      "ru": "В городе велась отдельная нумерация еврейских дворов: в 1753 году их 44, в 1792-м — 80, в 1796-м — 76.",
+      "be": "У горадзе вялася асобная нумарацыя яўрэйскіх двароў: у 1753 годзе іх 44, у 1792-м — 80, у 1796-м — 76.",
+      "en": "The town kept a separate numbering for Jewish households: 44 in 1753, 80 in 1792 and 76 in 1796."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1721",
+     "source": "AGAD 1/354/0/25/1723, кадр 1",
+     "tag": {
+      "ru": "Татары в Койданове",
+      "be": "Татары ў Койданаве",
+      "en": "Tatars in Kojdanava"
+     },
+     "text": {
+      "ru": "Уже в 1721 году среди горожан записан «Рачип (?) Шапорович, татарин»; в 1792 и 1796 годах у татар своя нумерация дворов.",
+      "be": "Ужо ў 1721 годзе сярод гараджан запісаны «Рачып (?) Шапаровіч, татарын»; у 1792 і 1796 гадах у татар свая нумарацыя двароў.",
+      "en": "As early as 1721 the townspeople include “Raczyp (?) Szaporowicz, a Tatar”; in 1792 and 1796 the Tatars have their own numbering of households."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1792",
+     "source": "AGAD 1/354/0/25/1709, кадры 39–40",
+     "tag": {
+      "ru": "Ключ в цифрах",
+      "be": "Ключ у лічбах",
+      "en": "The estate in numbers"
+     },
+     "text": {
+      "ru": "По сводке 1792 года в ключе 828 хозяев: 139 мещан, около 80 евреев, 3 татарина, 125 тяглых крестьян, 22 боярина и 459 земян.",
+      "be": "Па зводцы 1792 года ў ключы 828 гаспадароў: 139 мяшчан, каля 80 яўрэяў, 3 татарыны, 125 цяглых сялян, 22 баяры і 459 зямян.",
+      "en": "According to the 1792 summary the estate had 828 heads of household: 139 townspeople, about 80 Jews, 3 Tatars, 125 draught peasants, 22 boyars and 459 landholding gentry."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1792",
+     "source": "AGAD 1/354/0/25/1709, кадр 45",
+     "tag": {
+      "ru": "Койдановские казаки",
+      "be": "Койданаўскія казакі",
+      "en": "The Kojdanava Cossacks"
+     },
+     "text": {
+      "ru": "К инвентарю 1792 года приложен отдельный «Инвентарь койдановских казаков» — 50 дворов в 14 застенках.",
+      "be": "Да інвентара 1792 года прыкладзены асобны «Інвентар койданаўскіх казакоў» — 50 двароў у 14 засценках.",
+      "en": "The 1792 inventory has a separate “Inventory of the Kojdanava Cossacks” attached — 50 households in 14 hamlets."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1792",
+     "source": "AGAD 1/354/0/25/1709, кадр 46",
+     "tag": {
+      "ru": "Наставления сборщику",
+      "be": "Настаўленні зборшчыку",
+      "en": "Instructions for the tax collector"
+     },
+     "text": {
+      "ru": "Инвентарь 1792 года заканчивается «Предостережениями сборщику податей», подписанными в Койдановском замке рахмистром Богуславом Яворынским (?); сбор поручен Томашу Матусевичу.",
+      "be": "Інвентар 1792 года заканчваецца «Перасцярогамі зборшчыку падаткаў», падпісанымі ў Койданаўскім замку рахмістрам Багуславам Яварынскім (?); збор даручаны Тамашу Матусевічу.",
+      "en": "The 1792 inventory ends with “Warnings to the Tax Collector”, signed at Kojdanava castle by the accountant Bogusław Jaworyński (?); the collection was entrusted to Tomasz Matuszewicz."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1796",
+     "source": "AGAD 1/354/0/25/1710",
+     "tag": {
+      "ru": "Ремёсла Койданова",
+      "be": "Рамёствы Койданава",
+      "en": "The crafts of Kojdanava"
+     },
+     "text": {
+      "ru": "В 1796 году при дворах записаны ремёсла: больше всего портных (около 43), сапожников (25) и ткачей (19), есть кузнецы, кожевники, скорняки, стекольщики, золотых дел мастера и цирюльник.",
+      "be": "У 1796 годзе пры дварах запісаныя рамёствы: найбольш краўцоў (каля 43), шаўцоў (25) і ткачоў (19), ёсць кавалі, гарбары, кушнеры, шкляры, залатары і цырульнік.",
+      "en": "In 1796 trades are recorded next to the households: most of all tailors (about 43), shoemakers (25) and weavers (19), as well as smiths, tanners, furriers, glaziers, goldsmiths and a barber-surgeon."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1796",
+     "source": "AGAD 1/354/0/25/1710, кадры 18–24",
+     "tag": {
+      "ru": "Город в 1796 году",
+      "be": "Горад у 1796 годзе",
+      "en": "The town in 1796"
+     },
+     "text": {
+      "ru": "В 1796 году в Койданове 216 дымов; у христиан записано 295 мужчин и 263 женщины.",
+      "be": "У 1796 годзе ў Койданаве 216 дымоў; у хрысціян запісана 295 мужчын і 263 жанчыны.",
+      "en": "In 1796 Kojdanava had 216 households; 295 men and 263 women are recorded among the Christians."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1721–1796",
+     "source": "подсчёт по инвентарям",
+     "tag": {
+      "ru": "Что в индексе",
+      "be": "Што ў індэксе",
+      "en": "What the index holds"
+     },
+     "text": {
+      "ru": "В 1721 и 1753 годах инвентари называют хозяев с сыновьями и братьями, без жён и возрастов (женщины — только вдовы во главе двора); в 1792 и 1796 годах в городе и деревнях записаны семьи целиком, с женщинами и возрастом детей.",
+      "be": "У 1721 і 1753 гадах інвентары называюць гаспадароў з сынамі і братамі, без жонак і ўзростаў (жанчыны — толькі ўдовы на чале двара); у 1792 і 1796 гадах у горадзе і вёсках запісаныя сем'і цалкам, з жанчынамі і ўзростам дзяцей.",
+      "en": "In 1721 and 1753 the inventories name heads of household with their sons and brothers, without wives or ages (the only women are widows heading a household); in 1792 and 1796 whole families are recorded in the town and villages, with women and the ages of children."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "AGAD, 1/354/0/25/1723 (Archiwum Radziwiłłów, dz. XXV, sygn. 1723)",
+     "doc": "Инвентарь Койдановского имения Радзивиллов: город Койданов (улицы, огороды, морги), 17 деревень волости, земяне; «Summariusz Generalny Maiętności Koydanowskiey sporządzony w Roku 1721 in Augusti». Начало города и описание фольварка отсутствуют.",
+     "years": "1721",
+     "leaves": "кадры 1–35",
+     "records": "жители 1226",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/koj-inv-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/koj-inv/zhiteli.csv"
+    }
+   ],
+   "year": "1721",
+   "filter": {
+    "col": "Место (норм.)",
+    "vals": [
+     "Siwczyn",
+     "Siwużyno"
+    ],
+    "main": [
+     "Siwczyn",
+     "Siwużyno"
+    ],
+    "year": "1721"
+   },
+   "findKeys": {
+    "mine": [
+     "Сивужин"
+    ],
+    "all": [
+     "§§",
+     "Łni",
+     "Беляков",
+     "Богдано",
+     "Большие Новосёлк",
+     "Боровик",
+     "Буд",
+     "Бутыровщин",
+     "Варакс",
+     "Войтехович",
+     "Войтовк",
+     "Га",
+     "Гаищ",
+     "Галынк",
+     "Голышев",
+     "Горк",
+     "Гризовщин",
+     "Демидович",
+     "Довнар",
+     "Дранищин",
+     "Дягильн",
+     "Жмойдяк",
+     "Жуковк",
+     "Забережь",
+     "Загайно",
+     "Загородь",
+     "Зданович",
+     "Зу",
+     "Карачун",
+     "Ковшов",
+     "Козловщин",
+     "Койданов",
+     "Койдановск",
+     "Коновалович",
+     "Корчмищ",
+     "Костевич",
+     "Кремечн",
+     "Кулаковк",
+     "Латушк",
+     "Ледник",
+     "Ледничик",
+     "Ловшо",
+     "Лопати",
+     "Лукаш",
+     "Маковчиц",
+     "Мартинович",
+     "Мацусевич",
+     "Метеж",
+     "Минс",
+     "Мирон",
+     "Моделанов",
+     "Мошниц",
+     "Мощон",
+     "Мышаков",
+     "Нарейк",
+     "Наследник",
+     "Огородник",
+     "Ольховк",
+     "Паусь",
+     "Пеняк",
+     "Петрашевич",
+     "Попк",
+     "Путчин",
+     "Ревковщин",
+     "Рудевич",
+     "Рудн",
+     "Рудый Ло",
+     "Садовщин",
+     "Сакович",
+     "Сарнацковщин",
+     "Сивужин",
+     "Скробов",
+     "Скрыплиц",
+     "Снитк",
+     "Стаськ",
+     "Ступковщин",
+     "Сырватк",
+     "Татарщин",
+     "Турьяков",
+     "Усс",
+     "Хмелевк",
+     "Хомич",
+     "Хурч Болот",
+     "Шалкевич",
+     "Шимковщин",
+     "Щебет",
+     "Щедровщин",
+     "Юдк",
+     "Юзефи",
+     "Юркович",
+     "Янушк"
+    ]
+   },
+   "siblings": [
+    "kojdanava",
+    "makaucycy",
+    "dziahilna",
+    "piatrasevicy",
+    "zaharoddzie",
+    "sakovicy",
+    "mosnica",
+    "putcyna",
+    "kascievicy",
+    "paussie",
+    "karacuny",
+    "ledniki",
+    "latuski",
+    "lukasy",
+    "aharodniki",
+    "kojdanauski-kluc-inshyja",
+    "dziamidavicy",
+    "bielakova",
+    "nasledniki",
+    "rudzievicy",
+    "pieniaki",
+    "vialikija-navasiolki",
+    "scodrauscyna",
+    "tatarscyna",
+    "minsk",
+    "mascony",
+    "chomicy",
+    "zabiarezza",
+    "butyrouscyna",
+    "jurkavicy",
+    "kazlouscyna",
+    "chmialouka",
+    "halysava",
+    "bahdanau",
+    "horki",
+    "marcinovicy",
+    "mysakova",
+    "lousau",
+    "kanavalavicy",
+    "zahajnaje",
+    "judki",
+    "kremiecna",
+    "madelanava",
+    "sadouscyna",
+    "snitki",
+    "lednicyki",
+    "zmojdziaki",
+    "draniscyna",
+    "stupkouscyna",
+    "skrobava",
+    "lapacin",
+    "sarnackauscyna",
+    "karcmisca",
+    "sivuzyna",
+    "churc-balota",
+    "turjakova"
+   ],
+   "srcYear": "1721",
+   "leavesWord": {
+    "ru": "кадры",
+    "be": "кадры",
+    "en": "frames"
+   },
+   "catCol": "Населённый пункт",
+   "placeInfo": {
+    "as": "Ziemianie: Końca Siwyżyńskiego[?] (5 włók)",
+    "match": "",
+    "status": "не установлено",
+    "leaves": "31",
+    "prev": "",
+    "link": ""
+   }
+  },
+  {
+   "key": "koj-inv-1792",
+   "type": "inventory",
+   "sheet": "1dmQqUNE52uDZQSY-OmKSzJ9yoyz6Po1QOMXpBQu-9Qk",
+   "title": {
+    "ru": "Инвентарь Койдановского ключа",
+    "be": "Інвентар Койданаўскага ключа",
+    "en": "Kojdanava estate inventory"
+   },
+   "subtitle": {
+    "ru": "Инвентари 1721, 1753, 1792 и 1796 годов · Минский повет",
+    "be": "Інвентары 1721, 1753, 1792 і 1796 гадоў · Мінскі павет",
+    "en": "Inventories of 1721, 1753, 1792 and 1796 · Minsk district"
+   },
+   "description": {
+    "ru": "Койдановский ключ (графство) Радзивиллов: город Койданов с христианскими, еврейскими и татарскими дворами, тяглые и боярские деревни, десятки застенков земян и казаков. Индекс объединяет четыре инвентаря за 75 лет — 1721, 1753, 1792 и 1796 годов, — в основном из архива Радзивиллов в Варшаве. Ранние инвентари называют только хозяев с сыновьями и братьями, поздние — семьи целиком, с ремёслами, скотом и повинностями.",
+    "be": "Койданаўскі ключ (графства) Радзівілаў: горад Койданава з хрысціянскімі, яўрэйскімі і татарскімі дварамі, цяглыя і баярскія вёскі, дзясяткі засценкаў зямян і казакоў. Індэкс аб'ядноўвае чатыры інвентары за 75 гадоў — 1721, 1753, 1792 і 1796 гадоў, — пераважна з архіва Радзівілаў у Варшаве. Раннія інвентары называюць толькі гаспадароў з сынамі і братамі, пазнейшыя — сем'і цалкам, з рамёствамі, жывёлай і павіннасцямі.",
+    "en": "The Radziwiłł estate (county) of Kojdanava: the town of Kojdanava with its Christian, Jewish and Tatar households, draught and boyar villages, and dozens of hamlets of landholding gentry and Cossacks. The index combines four inventories spanning 75 years — 1721, 1753, 1792 and 1796 — mostly from the Radziwiłł archive in Warsaw. The early inventories name only heads of household with their sons and brothers; the later ones list whole families, with their trades, livestock and duties."
+   },
+   "csv": {
+    "zhiteli": "data/docs/koj-inv/zhiteli.csv",
+    "itogi": "data/docs/koj-inv/itogi.csv",
+    "dvory": "data/docs/koj-inv/dvory.csv",
+    "mesta": "data/docs/koj-inv/mesta.csv"
+   },
+   "finds": [
+    {
+     "kind": "fact",
+     "date": "1721–1792",
+     "source": "Фамилии по годам",
+     "tag": {
+      "ru": "Те же фамилии через 70 лет",
+      "be": "Тыя ж прозвішчы праз 70 гадоў",
+      "en": "The same surnames seventy years later"
+     },
+     "text": {
+      "ru": "87 фамилий из инвентаря 1721 года встречаются и в 1753-м, и в 1792-м — часто в тех же деревнях: Ализары в Дягильне, Харлапы в Маковчицах, Бадуны в Петрашевичах.",
+      "be": "87 прозвішчаў з інвентара 1721 года сустракаюцца і ў 1753-м, і ў 1792-м — часта ў тых жа вёсках: Алізары ў Дзягільне, Харлапы ў Макаўчыцах, Бадуны ў Пятрашэвічах.",
+      "en": "87 surnames from the 1721 inventory also appear in 1753 and in 1792 — often in the same villages: the Alizars in Dziahilna, the Charłaps in Makaŭčycy, the Baduns in Piatrašavičy."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1753–1796",
+     "source": "AGAD 1/354/0/25/1709, 1710",
+     "tag": {
+      "ru": "Еврейские дворы Койданова",
+      "be": "Яўрэйскія двары Койданава",
+      "en": "Jewish households of Kojdanava"
+     },
+     "text": {
+      "ru": "В городе велась отдельная нумерация еврейских дворов: в 1753 году их 44, в 1792-м — 80, в 1796-м — 76.",
+      "be": "У горадзе вялася асобная нумарацыя яўрэйскіх двароў: у 1753 годзе іх 44, у 1792-м — 80, у 1796-м — 76.",
+      "en": "The town kept a separate numbering for Jewish households: 44 in 1753, 80 in 1792 and 76 in 1796."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1721",
+     "source": "AGAD 1/354/0/25/1723, кадр 1",
+     "tag": {
+      "ru": "Татары в Койданове",
+      "be": "Татары ў Койданаве",
+      "en": "Tatars in Kojdanava"
+     },
+     "text": {
+      "ru": "Уже в 1721 году среди горожан записан «Рачип (?) Шапорович, татарин»; в 1792 и 1796 годах у татар своя нумерация дворов.",
+      "be": "Ужо ў 1721 годзе сярод гараджан запісаны «Рачып (?) Шапаровіч, татарын»; у 1792 і 1796 гадах у татар свая нумарацыя двароў.",
+      "en": "As early as 1721 the townspeople include “Raczyp (?) Szaporowicz, a Tatar”; in 1792 and 1796 the Tatars have their own numbering of households."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1792",
+     "source": "AGAD 1/354/0/25/1709, кадры 39–40",
+     "tag": {
+      "ru": "Ключ в цифрах",
+      "be": "Ключ у лічбах",
+      "en": "The estate in numbers"
+     },
+     "text": {
+      "ru": "По сводке 1792 года в ключе 828 хозяев: 139 мещан, около 80 евреев, 3 татарина, 125 тяглых крестьян, 22 боярина и 459 земян.",
+      "be": "Па зводцы 1792 года ў ключы 828 гаспадароў: 139 мяшчан, каля 80 яўрэяў, 3 татарыны, 125 цяглых сялян, 22 баяры і 459 зямян.",
+      "en": "According to the 1792 summary the estate had 828 heads of household: 139 townspeople, about 80 Jews, 3 Tatars, 125 draught peasants, 22 boyars and 459 landholding gentry."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1792",
+     "source": "AGAD 1/354/0/25/1709, кадр 45",
+     "tag": {
+      "ru": "Койдановские казаки",
+      "be": "Койданаўскія казакі",
+      "en": "The Kojdanava Cossacks"
+     },
+     "text": {
+      "ru": "К инвентарю 1792 года приложен отдельный «Инвентарь койдановских казаков» — 50 дворов в 14 застенках.",
+      "be": "Да інвентара 1792 года прыкладзены асобны «Інвентар койданаўскіх казакоў» — 50 двароў у 14 засценках.",
+      "en": "The 1792 inventory has a separate “Inventory of the Kojdanava Cossacks” attached — 50 households in 14 hamlets."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1792",
+     "source": "AGAD 1/354/0/25/1709, кадр 46",
+     "tag": {
+      "ru": "Наставления сборщику",
+      "be": "Настаўленні зборшчыку",
+      "en": "Instructions for the tax collector"
+     },
+     "text": {
+      "ru": "Инвентарь 1792 года заканчивается «Предостережениями сборщику податей», подписанными в Койдановском замке рахмистром Богуславом Яворынским (?); сбор поручен Томашу Матусевичу.",
+      "be": "Інвентар 1792 года заканчваецца «Перасцярогамі зборшчыку падаткаў», падпісанымі ў Койданаўскім замку рахмістрам Багуславам Яварынскім (?); збор даручаны Тамашу Матусевічу.",
+      "en": "The 1792 inventory ends with “Warnings to the Tax Collector”, signed at Kojdanava castle by the accountant Bogusław Jaworyński (?); the collection was entrusted to Tomasz Matuszewicz."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1796",
+     "source": "AGAD 1/354/0/25/1710",
+     "tag": {
+      "ru": "Ремёсла Койданова",
+      "be": "Рамёствы Койданава",
+      "en": "The crafts of Kojdanava"
+     },
+     "text": {
+      "ru": "В 1796 году при дворах записаны ремёсла: больше всего портных (около 43), сапожников (25) и ткачей (19), есть кузнецы, кожевники, скорняки, стекольщики, золотых дел мастера и цирюльник.",
+      "be": "У 1796 годзе пры дварах запісаныя рамёствы: найбольш краўцоў (каля 43), шаўцоў (25) і ткачоў (19), ёсць кавалі, гарбары, кушнеры, шкляры, залатары і цырульнік.",
+      "en": "In 1796 trades are recorded next to the households: most of all tailors (about 43), shoemakers (25) and weavers (19), as well as smiths, tanners, furriers, glaziers, goldsmiths and a barber-surgeon."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1796",
+     "source": "AGAD 1/354/0/25/1710, кадры 18–24",
+     "tag": {
+      "ru": "Город в 1796 году",
+      "be": "Горад у 1796 годзе",
+      "en": "The town in 1796"
+     },
+     "text": {
+      "ru": "В 1796 году в Койданове 216 дымов; у христиан записано 295 мужчин и 263 женщины.",
+      "be": "У 1796 годзе ў Койданаве 216 дымоў; у хрысціян запісана 295 мужчын і 263 жанчыны.",
+      "en": "In 1796 Kojdanava had 216 households; 295 men and 263 women are recorded among the Christians."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1721–1796",
+     "source": "подсчёт по инвентарям",
+     "tag": {
+      "ru": "Что в индексе",
+      "be": "Што ў індэксе",
+      "en": "What the index holds"
+     },
+     "text": {
+      "ru": "В 1721 и 1753 годах инвентари называют хозяев с сыновьями и братьями, без жён и возрастов (женщины — только вдовы во главе двора); в 1792 и 1796 годах в городе и деревнях записаны семьи целиком, с женщинами и возрастом детей.",
+      "be": "У 1721 і 1753 гадах інвентары называюць гаспадароў з сынамі і братамі, без жонак і ўзростаў (жанчыны — толькі ўдовы на чале двара); у 1792 і 1796 гадах у горадзе і вёсках запісаныя сем'і цалкам, з жанчынамі і ўзростам дзяцей.",
+      "en": "In 1721 and 1753 the inventories name heads of household with their sons and brothers, without wives or ages (the only women are widows heading a household); in 1792 and 1796 whole families are recorded in the town and villages, with women and the ages of children."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "AGAD, 1/354/0/25/1709 (Archiwum Radziwiłłów, dz. XXV, sygn. 1709)",
+     "doc": "Inwentarz Klucza (Hrabstwa) Koydanowskiego na Rok 1792: город, 8 тяглых деревень, 63 застенка земян и бояр, Inwentarz Kozaków Koydanowskich (14 застенков), сводки, «Przestrogi Wybierającemu Podatki».",
+     "years": "1792",
+     "leaves": "кадры 3–46",
+     "records": "жители 2265",
+     "link": "https://www.szukajwarchiwach.gov.pl"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/koj-inv-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/koj-inv/zhiteli.csv"
+    }
+   ],
+   "year": "1792",
+   "filter": {
+    "col": "Место (норм.)",
+    "vals": [
+     "Siwczyn",
+     "Siwużyno"
+    ],
+    "main": [
+     "Siwczyn",
+     "Siwużyno"
+    ],
+    "year": "1792"
+   },
+   "findKeys": {
+    "mine": [
+     "Сивужин"
+    ],
+    "all": [
+     "§§",
+     "Łni",
+     "Беляков",
+     "Богдано",
+     "Большие Новосёлк",
+     "Боровик",
+     "Буд",
+     "Бутыровщин",
+     "Варакс",
+     "Войтехович",
+     "Войтовк",
+     "Га",
+     "Гаищ",
+     "Галынк",
+     "Голышев",
+     "Горк",
+     "Гризовщин",
+     "Демидович",
+     "Довнар",
+     "Дранищин",
+     "Дягильн",
+     "Жмойдяк",
+     "Жуковк",
+     "Забережь",
+     "Загайно",
+     "Загородь",
+     "Зданович",
+     "Зу",
+     "Карачун",
+     "Ковшов",
+     "Козловщин",
+     "Койданов",
+     "Койдановск",
+     "Коновалович",
+     "Корчмищ",
+     "Костевич",
+     "Кремечн",
+     "Кулаковк",
+     "Латушк",
+     "Ледник",
+     "Ледничик",
+     "Ловшо",
+     "Лопати",
+     "Лукаш",
+     "Маковчиц",
+     "Мартинович",
+     "Мацусевич",
+     "Метеж",
+     "Минс",
+     "Мирон",
+     "Моделанов",
+     "Мошниц",
+     "Мощон",
+     "Мышаков",
+     "Нарейк",
+     "Наследник",
+     "Огородник",
+     "Ольховк",
+     "Паусь",
+     "Пеняк",
+     "Петрашевич",
+     "Попк",
+     "Путчин",
+     "Ревковщин",
+     "Рудевич",
+     "Рудн",
+     "Рудый Ло",
+     "Садовщин",
+     "Сакович",
+     "Сарнацковщин",
+     "Сивужин",
+     "Скробов",
+     "Скрыплиц",
+     "Снитк",
+     "Стаськ",
+     "Ступковщин",
+     "Сырватк",
+     "Татарщин",
+     "Турьяков",
+     "Усс",
+     "Хмелевк",
+     "Хомич",
+     "Хурч Болот",
+     "Шалкевич",
+     "Шимковщин",
+     "Щебет",
+     "Щедровщин",
+     "Юдк",
+     "Юзефи",
+     "Юркович",
+     "Янушк"
+    ]
+   },
+   "siblings": [
+    "kojdanava",
+    "makaucycy",
+    "dziahilna",
+    "piatrasevicy",
+    "zaharoddzie",
+    "sakovicy",
+    "mosnica",
+    "putcyna",
+    "kascievicy",
+    "paussie",
+    "latuski",
+    "lukasy",
+    "aharodniki",
+    "kojdanauski-kluc-inshyja",
+    "dziamidavicy",
+    "bielakova",
+    "nasledniki",
+    "narejki",
+    "rudzievicy",
+    "pieniaki",
+    "vialikija-navasiolki",
+    "scodrauscyna",
+    "tatarscyna",
+    "kousava",
+    "zabiarezza",
+    "butyrouscyna",
+    "jurkavicy",
+    "kazlouscyna",
+    "chmialouka",
+    "halysava",
+    "reukauscyna",
+    "horki",
+    "marcinovicy",
+    "mysakova",
+    "kanavalavicy",
+    "zahajnaje",
+    "judki",
+    "kremiecna",
+    "rudy-loh",
+    "madelanava",
+    "sadouscyna",
+    "snitki",
+    "lednicyki",
+    "zmojdziaki",
+    "draniscyna",
+    "buda",
+    "stupkouscyna",
+    "skrobava",
+    "zuji",
+    "lapacin",
+    "staski",
+    "vajciachovicy",
+    "zdanovicy",
+    "sarnackauscyna",
+    "karcmisca",
+    "volchauka",
+    "mirony",
+    "salkievicy",
+    "januski",
+    "scebiety",
+    "halynka",
+    "dounary",
+    "miaciezy",
+    "sivuzyna",
+    "hajisca",
+    "symkauscyna",
+    "skryplica",
+    "macusievicy",
+    "popki",
+    "churc-balota",
+    "rudnia",
+    "baraviki",
+    "juzefin",
+    "vojtauka",
+    "haj",
+    "usa",
+    "syrvatki",
+    "varaksy",
+    "hryzouscyna",
+    "lnie"
+   ],
+   "srcYear": "1792",
+   "leavesWord": {
+    "ru": "кадры",
+    "be": "кадры",
+    "en": "frames"
+   },
+   "catCol": "Населённый пункт",
+   "placeInfo": {
+    "as": "8my Siwczyn",
+    "match": "",
+    "status": "",
+    "leaves": "29",
+    "prev": "",
+    "link": ""
+   }
+  },
+  {
+   "key": "koj-inv-1796",
+   "type": "inventory",
+   "sheet": "1dmQqUNE52uDZQSY-OmKSzJ9yoyz6Po1QOMXpBQu-9Qk",
+   "title": {
+    "ru": "Инвентарь Койдановского ключа",
+    "be": "Інвентар Койданаўскага ключа",
+    "en": "Kojdanava estate inventory"
+   },
+   "subtitle": {
+    "ru": "Инвентари 1721, 1753, 1792 и 1796 годов · Минский повет",
+    "be": "Інвентары 1721, 1753, 1792 і 1796 гадоў · Мінскі павет",
+    "en": "Inventories of 1721, 1753, 1792 and 1796 · Minsk district"
+   },
+   "description": {
+    "ru": "Койдановский ключ (графство) Радзивиллов: город Койданов с христианскими, еврейскими и татарскими дворами, тяглые и боярские деревни, десятки застенков земян и казаков. Индекс объединяет четыре инвентаря за 75 лет — 1721, 1753, 1792 и 1796 годов, — в основном из архива Радзивиллов в Варшаве. Ранние инвентари называют только хозяев с сыновьями и братьями, поздние — семьи целиком, с ремёслами, скотом и повинностями.",
+    "be": "Койданаўскі ключ (графства) Радзівілаў: горад Койданава з хрысціянскімі, яўрэйскімі і татарскімі дварамі, цяглыя і баярскія вёскі, дзясяткі засценкаў зямян і казакоў. Індэкс аб'ядноўвае чатыры інвентары за 75 гадоў — 1721, 1753, 1792 і 1796 гадоў, — пераважна з архіва Радзівілаў у Варшаве. Раннія інвентары называюць толькі гаспадароў з сынамі і братамі, пазнейшыя — сем'і цалкам, з рамёствамі, жывёлай і павіннасцямі.",
+    "en": "The Radziwiłł estate (county) of Kojdanava: the town of Kojdanava with its Christian, Jewish and Tatar households, draught and boyar villages, and dozens of hamlets of landholding gentry and Cossacks. The index combines four inventories spanning 75 years — 1721, 1753, 1792 and 1796 — mostly from the Radziwiłł archive in Warsaw. The early inventories name only heads of household with their sons and brothers; the later ones list whole families, with their trades, livestock and duties."
+   },
+   "csv": {
+    "zhiteli": "data/docs/koj-inv/zhiteli.csv",
+    "itogi": "data/docs/koj-inv/itogi.csv",
+    "dvory": "data/docs/koj-inv/dvory.csv",
+    "mesta": "data/docs/koj-inv/mesta.csv"
+   },
+   "finds": [
+    {
+     "kind": "fact",
+     "date": "1721–1792",
+     "source": "Фамилии по годам",
+     "tag": {
+      "ru": "Те же фамилии через 70 лет",
+      "be": "Тыя ж прозвішчы праз 70 гадоў",
+      "en": "The same surnames seventy years later"
+     },
+     "text": {
+      "ru": "87 фамилий из инвентаря 1721 года встречаются и в 1753-м, и в 1792-м — часто в тех же деревнях: Ализары в Дягильне, Харлапы в Маковчицах, Бадуны в Петрашевичах.",
+      "be": "87 прозвішчаў з інвентара 1721 года сустракаюцца і ў 1753-м, і ў 1792-м — часта ў тых жа вёсках: Алізары ў Дзягільне, Харлапы ў Макаўчыцах, Бадуны ў Пятрашэвічах.",
+      "en": "87 surnames from the 1721 inventory also appear in 1753 and in 1792 — often in the same villages: the Alizars in Dziahilna, the Charłaps in Makaŭčycy, the Baduns in Piatrašavičy."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1753–1796",
+     "source": "AGAD 1/354/0/25/1709, 1710",
+     "tag": {
+      "ru": "Еврейские дворы Койданова",
+      "be": "Яўрэйскія двары Койданава",
+      "en": "Jewish households of Kojdanava"
+     },
+     "text": {
+      "ru": "В городе велась отдельная нумерация еврейских дворов: в 1753 году их 44, в 1792-м — 80, в 1796-м — 76.",
+      "be": "У горадзе вялася асобная нумарацыя яўрэйскіх двароў: у 1753 годзе іх 44, у 1792-м — 80, у 1796-м — 76.",
+      "en": "The town kept a separate numbering for Jewish households: 44 in 1753, 80 in 1792 and 76 in 1796."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1721",
+     "source": "AGAD 1/354/0/25/1723, кадр 1",
+     "tag": {
+      "ru": "Татары в Койданове",
+      "be": "Татары ў Койданаве",
+      "en": "Tatars in Kojdanava"
+     },
+     "text": {
+      "ru": "Уже в 1721 году среди горожан записан «Рачип (?) Шапорович, татарин»; в 1792 и 1796 годах у татар своя нумерация дворов.",
+      "be": "Ужо ў 1721 годзе сярод гараджан запісаны «Рачып (?) Шапаровіч, татарын»; у 1792 і 1796 гадах у татар свая нумарацыя двароў.",
+      "en": "As early as 1721 the townspeople include “Raczyp (?) Szaporowicz, a Tatar”; in 1792 and 1796 the Tatars have their own numbering of households."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1792",
+     "source": "AGAD 1/354/0/25/1709, кадры 39–40",
+     "tag": {
+      "ru": "Ключ в цифрах",
+      "be": "Ключ у лічбах",
+      "en": "The estate in numbers"
+     },
+     "text": {
+      "ru": "По сводке 1792 года в ключе 828 хозяев: 139 мещан, около 80 евреев, 3 татарина, 125 тяглых крестьян, 22 боярина и 459 земян.",
+      "be": "Па зводцы 1792 года ў ключы 828 гаспадароў: 139 мяшчан, каля 80 яўрэяў, 3 татарыны, 125 цяглых сялян, 22 баяры і 459 зямян.",
+      "en": "According to the 1792 summary the estate had 828 heads of household: 139 townspeople, about 80 Jews, 3 Tatars, 125 draught peasants, 22 boyars and 459 landholding gentry."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1792",
+     "source": "AGAD 1/354/0/25/1709, кадр 45",
+     "tag": {
+      "ru": "Койдановские казаки",
+      "be": "Койданаўскія казакі",
+      "en": "The Kojdanava Cossacks"
+     },
+     "text": {
+      "ru": "К инвентарю 1792 года приложен отдельный «Инвентарь койдановских казаков» — 50 дворов в 14 застенках.",
+      "be": "Да інвентара 1792 года прыкладзены асобны «Інвентар койданаўскіх казакоў» — 50 двароў у 14 засценках.",
+      "en": "The 1792 inventory has a separate “Inventory of the Kojdanava Cossacks” attached — 50 households in 14 hamlets."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1792",
+     "source": "AGAD 1/354/0/25/1709, кадр 46",
+     "tag": {
+      "ru": "Наставления сборщику",
+      "be": "Настаўленні зборшчыку",
+      "en": "Instructions for the tax collector"
+     },
+     "text": {
+      "ru": "Инвентарь 1792 года заканчивается «Предостережениями сборщику податей», подписанными в Койдановском замке рахмистром Богуславом Яворынским (?); сбор поручен Томашу Матусевичу.",
+      "be": "Інвентар 1792 года заканчваецца «Перасцярогамі зборшчыку падаткаў», падпісанымі ў Койданаўскім замку рахмістрам Багуславам Яварынскім (?); збор даручаны Тамашу Матусевічу.",
+      "en": "The 1792 inventory ends with “Warnings to the Tax Collector”, signed at Kojdanava castle by the accountant Bogusław Jaworyński (?); the collection was entrusted to Tomasz Matuszewicz."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1796",
+     "source": "AGAD 1/354/0/25/1710",
+     "tag": {
+      "ru": "Ремёсла Койданова",
+      "be": "Рамёствы Койданава",
+      "en": "The crafts of Kojdanava"
+     },
+     "text": {
+      "ru": "В 1796 году при дворах записаны ремёсла: больше всего портных (около 43), сапожников (25) и ткачей (19), есть кузнецы, кожевники, скорняки, стекольщики, золотых дел мастера и цирюльник.",
+      "be": "У 1796 годзе пры дварах запісаныя рамёствы: найбольш краўцоў (каля 43), шаўцоў (25) і ткачоў (19), ёсць кавалі, гарбары, кушнеры, шкляры, залатары і цырульнік.",
+      "en": "In 1796 trades are recorded next to the households: most of all tailors (about 43), shoemakers (25) and weavers (19), as well as smiths, tanners, furriers, glaziers, goldsmiths and a barber-surgeon."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1796",
+     "source": "AGAD 1/354/0/25/1710, кадры 18–24",
+     "tag": {
+      "ru": "Город в 1796 году",
+      "be": "Горад у 1796 годзе",
+      "en": "The town in 1796"
+     },
+     "text": {
+      "ru": "В 1796 году в Койданове 216 дымов; у христиан записано 295 мужчин и 263 женщины.",
+      "be": "У 1796 годзе ў Койданаве 216 дымоў; у хрысціян запісана 295 мужчын і 263 жанчыны.",
+      "en": "In 1796 Kojdanava had 216 households; 295 men and 263 women are recorded among the Christians."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1721–1796",
+     "source": "подсчёт по инвентарям",
+     "tag": {
+      "ru": "Что в индексе",
+      "be": "Што ў індэксе",
+      "en": "What the index holds"
+     },
+     "text": {
+      "ru": "В 1721 и 1753 годах инвентари называют хозяев с сыновьями и братьями, без жён и возрастов (женщины — только вдовы во главе двора); в 1792 и 1796 годах в городе и деревнях записаны семьи целиком, с женщинами и возрастом детей.",
+      "be": "У 1721 і 1753 гадах інвентары называюць гаспадароў з сынамі і братамі, без жонак і ўзростаў (жанчыны — толькі ўдовы на чале двара); у 1792 і 1796 гадах у горадзе і вёсках запісаныя сем'і цалкам, з жанчынамі і ўзростам дзяцей.",
+      "en": "In 1721 and 1753 the inventories name heads of household with their sons and brothers, without wives or ages (the only women are widows heading a household); in 1792 and 1796 whole families are recorded in the town and villages, with women and the ages of children."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "AGAD, 1/354/0/25/1710 (Archiwum Radziwiłłów, dz. XXV, sygn. 1710)",
+     "doc": "«Opisanie Sytuacyi Włoscian Klucza Koydanowskiego z wyszczególnieniem Ich Ludności, Maiątku, Gruntu, Powinności, oraz Danin Czynszowych na Rok 1796»: фольварк, город, деревни, застенки земян и казаков.",
+     "years": "1796",
+     "leaves": "кадры 16–56",
+     "records": "жители 2084",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/koj-inv-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/koj-inv/zhiteli.csv"
+    }
+   ],
+   "year": "1796",
+   "filter": {
+    "col": "Место (норм.)",
+    "vals": [
+     "Siwczyn",
+     "Siwużyno"
+    ],
+    "main": [
+     "Siwczyn",
+     "Siwużyno"
+    ],
+    "year": "1796"
+   },
+   "findKeys": {
+    "mine": [
+     "Сивужин"
+    ],
+    "all": [
+     "§§",
+     "Łni",
+     "Беляков",
+     "Богдано",
+     "Большие Новосёлк",
+     "Боровик",
+     "Буд",
+     "Бутыровщин",
+     "Варакс",
+     "Войтехович",
+     "Войтовк",
+     "Га",
+     "Гаищ",
+     "Галынк",
+     "Голышев",
+     "Горк",
+     "Гризовщин",
+     "Демидович",
+     "Довнар",
+     "Дранищин",
+     "Дягильн",
+     "Жмойдяк",
+     "Жуковк",
+     "Забережь",
+     "Загайно",
+     "Загородь",
+     "Зданович",
+     "Зу",
+     "Карачун",
+     "Ковшов",
+     "Козловщин",
+     "Койданов",
+     "Койдановск",
+     "Коновалович",
+     "Корчмищ",
+     "Костевич",
+     "Кремечн",
+     "Кулаковк",
+     "Латушк",
+     "Ледник",
+     "Ледничик",
+     "Ловшо",
+     "Лопати",
+     "Лукаш",
+     "Маковчиц",
+     "Мартинович",
+     "Мацусевич",
+     "Метеж",
+     "Минс",
+     "Мирон",
+     "Моделанов",
+     "Мошниц",
+     "Мощон",
+     "Мышаков",
+     "Нарейк",
+     "Наследник",
+     "Огородник",
+     "Ольховк",
+     "Паусь",
+     "Пеняк",
+     "Петрашевич",
+     "Попк",
+     "Путчин",
+     "Ревковщин",
+     "Рудевич",
+     "Рудн",
+     "Рудый Ло",
+     "Садовщин",
+     "Сакович",
+     "Сарнацковщин",
+     "Сивужин",
+     "Скробов",
+     "Скрыплиц",
+     "Снитк",
+     "Стаськ",
+     "Ступковщин",
+     "Сырватк",
+     "Татарщин",
+     "Турьяков",
+     "Усс",
+     "Хмелевк",
+     "Хомич",
+     "Хурч Болот",
+     "Шалкевич",
+     "Шимковщин",
+     "Щебет",
+     "Щедровщин",
+     "Юдк",
+     "Юзефи",
+     "Юркович",
+     "Янушк"
+    ]
+   },
+   "siblings": [
+    "kojdanava",
+    "makaucycy",
+    "dziahilna",
+    "piatrasevicy",
+    "zaharoddzie",
+    "sakovicy",
+    "mosnica",
+    "putcyna",
+    "kascievicy",
+    "paussie",
+    "latuski",
+    "lukasy",
+    "aharodniki",
+    "dziamidavicy",
+    "bielakova",
+    "nasledniki",
+    "narejki",
+    "rudzievicy",
+    "pieniaki",
+    "vialikija-navasiolki",
+    "scodrauscyna",
+    "tatarscyna",
+    "kousava",
+    "zabiarezza",
+    "butyrouscyna",
+    "jurkavicy",
+    "kazlouscyna",
+    "chmialouka",
+    "halysava",
+    "reukauscyna",
+    "horki",
+    "marcinovicy",
+    "mysakova",
+    "kanavalavicy",
+    "zahajnaje",
+    "judki",
+    "kremiecna",
+    "rudy-loh",
+    "madelanava",
+    "sadouscyna",
+    "snitki",
+    "lednicyki",
+    "zmojdziaki",
+    "draniscyna",
+    "buda",
+    "stupkouscyna",
+    "skrobava",
+    "zuji",
+    "lapacin",
+    "staski",
+    "vajciachovicy",
+    "zdanovicy",
+    "sarnackauscyna",
+    "karcmisca",
+    "volchauka",
+    "mirony",
+    "salkievicy",
+    "januski",
+    "scebiety",
+    "halynka",
+    "dounary",
+    "miaciezy",
+    "sivuzyna",
+    "hajisca",
+    "symkauscyna",
+    "skryplica",
+    "macusievicy",
+    "popki",
+    "churc-balota",
+    "rudnia",
+    "baraviki",
+    "juzefin",
+    "vojtauka",
+    "haj",
+    "usa",
+    "syrvatki",
+    "varaksy",
+    "hryzouscyna"
+   ],
+   "srcYear": "1796",
+   "leavesWord": {
+    "ru": "кадры",
+    "be": "кадры",
+    "en": "frames"
+   },
+   "catCol": "Населённый пункт",
+   "placeInfo": {
+    "as": "24ty Zascianek Siwuczyn[?]",
+    "match": "1792: Siwczyn (zaścianek). Summa: 4 дыма, душ м. 9, ж. 7",
+    "status": "",
+    "leaves": "40",
+    "prev": "",
+    "link": ""
+   }
+  }
+ ]
+}

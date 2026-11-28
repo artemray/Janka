@@ -1808,5 +1808,6350 @@
    "be": "Радзівілы",
    "en": "the Radziwiłł family"
   }
+ },
+ {
+  "id": "kojdanava",
+  "name": {
+   "ru": "Койданов (Дзержинск)",
+   "be": "Койданава (Дзяржынск)",
+   "en": "Kojdanava (Dziaržynsk)"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 53.684827,
+  "lng": 27.131489,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 115,
+    "households": 92,
+    "m": 104,
+    "f": 11
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 362,
+    "households": 196,
+    "m": 353,
+    "f": 9
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 675,
+    "households": 221,
+    "m": 401,
+    "f": 274
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 668,
+    "households": 216,
+    "m": 397,
+    "f": 271
+   }
+  ],
+  "page": true,
+  "alt": "Койданов (Дзержинск) Койданава (Дзяржынск) Kojdanava (Dziaržynsk) Koydanów Дзержинск (Койданов) Койданово Койданава Дзержинск Dzieržynsk Kojdanów Kojdanava",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "makaucycy",
+  "name": {
+   "ru": "Маковчицы",
+   "be": "Макаўчыцы",
+   "en": "Makaŭčycy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.698917,
+  "lng": 27.107134,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 123,
+    "households": 35,
+    "m": 120,
+    "f": 3
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 157,
+    "households": 46,
+    "m": 157,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 275,
+    "households": 45,
+    "m": 157,
+    "f": 118
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 279,
+    "households": 48,
+    "m": 158,
+    "f": 121
+   }
+  ],
+  "page": true,
+  "alt": "Маковчицы Макаўчыцы Makaŭčycy Makowczyce Маковчицы",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "dziahilna",
+  "name": {
+   "ru": "Дягильно",
+   "be": "Дзягільна",
+   "en": "Dziahilna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.679076,
+  "lng": 27.080195,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 124,
+    "households": 35,
+    "m": 122,
+    "f": 2
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 162,
+    "households": 38,
+    "m": 162,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 215,
+    "households": 35,
+    "m": 107,
+    "f": 108
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 195,
+    "households": 35,
+    "m": 101,
+    "f": 90
+   }
+  ],
+  "page": true,
+  "alt": "Дягильно Дзягільна Dziahilna Dziahilna Дягильно",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "piatrasevicy",
+  "name": {
+   "ru": "Петрашевичи",
+   "be": "Пятрашэвічы",
+   "en": "Piatraševičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.697671,
+  "lng": 26.970234,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 63,
+    "households": 15,
+    "m": 62,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 98,
+    "households": 38,
+    "m": 96,
+    "f": 2
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 185,
+    "households": 40,
+    "m": 121,
+    "f": 64
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 31,
+    "households": 27,
+    "m": 31,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Петрашевичи Пятрашэвічы Piatraševičy Pietraszewicze Петрашевичи",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "zaharoddzie",
+  "name": {
+   "ru": "Загородье",
+   "be": "Загароддзе",
+   "en": "Zaharoddzie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.6978,
+  "lng": 27.0988,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 49,
+    "households": 20,
+    "m": 47,
+    "f": 2
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 48,
+    "households": 26,
+    "m": 48,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 88,
+    "households": 18,
+    "m": 57,
+    "f": 31
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 114,
+    "households": 20,
+    "m": 72,
+    "f": 35
+   }
+  ],
+  "page": true,
+  "alt": "Загородье Загароддзе Zaharoddzie Zahorodzie Загородье (у Койданова)",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "sakovicy",
+  "name": {
+   "ru": "Саковичи",
+   "be": "Саковічы",
+   "en": "Sakovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.796,
+  "lng": 27.060303,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 70,
+    "households": 34,
+    "m": 64,
+    "f": 6
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 73,
+    "households": 57,
+    "m": 73,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 65,
+    "households": 41,
+    "m": 64,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 60,
+    "households": 37,
+    "m": 59,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Саковичи Саковічы Sakovičy Sakowicze Саковичи",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "mosnica",
+  "name": {
+   "ru": "Мошница",
+   "be": "Мошніца",
+   "en": "Mošnica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.758404,
+  "lng": 27.156487,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 38,
+    "households": 10,
+    "m": 38,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 29,
+    "households": 11,
+    "m": 29,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 92,
+    "households": 17,
+    "m": 55,
+    "f": 37
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 90,
+    "households": 25,
+    "m": 50,
+    "f": 40
+   }
+  ],
+  "page": true,
+  "alt": "Мошница Мошніца Mošnica Mosznica Мошница",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "putcyna",
+  "name": {
+   "ru": "Путчино",
+   "be": "Путчына",
+   "en": "Putčyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.797014,
+  "lng": 27.02592,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 77,
+    "households": 30,
+    "m": 76,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 73,
+    "households": 24,
+    "m": 73,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 14,
+    "households": 11,
+    "m": 14,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 19,
+    "households": 10,
+    "m": 13,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Путчино Путчына Putčyna Putczyn Путчино",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "kascievicy",
+  "name": {
+   "ru": "Костевичи",
+   "be": "Касцевічы",
+   "en": "Kascievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.699013,
+  "lng": 27.048641,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 26,
+    "households": 5,
+    "m": 25,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 29,
+    "households": 11,
+    "m": 28,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 54,
+    "households": 10,
+    "m": 30,
+    "f": 24
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 49,
+    "households": 9,
+    "m": 28,
+    "f": 21
+   }
+  ],
+  "page": true,
+  "alt": "Костевичи Касцевічы Kascievičy Kościewicze Костевичи",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "paussie",
+  "name": {
+   "ru": "Паусье",
+   "be": "Паўссе",
+   "en": "Paŭssie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.774283,
+  "lng": 27.134171,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 65,
+    "households": 22,
+    "m": 65,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 75,
+    "households": 28,
+    "m": 75,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Паусье Паўссе Paŭssie Powsie Паусье",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "karacuny",
+  "name": {
+   "ru": "Карачуны",
+   "be": "Карачуны",
+   "en": "Karačuny"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.730829,
+  "lng": 27.040026,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 55,
+    "households": 16,
+    "m": 54,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 67,
+    "households": 18,
+    "m": 67,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Карачуны Карачуны Karačuny Karaczuny Карачуны",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "ledniki",
+  "name": {
+   "ru": "Ледники",
+   "be": "Леднікі",
+   "en": "Ledniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.748343,
+  "lng": 27.23838,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 53,
+    "households": 21,
+    "m": 53,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 67,
+    "households": 34,
+    "m": 67,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Ледники Леднікі Ledniki Ledniki Ледники",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "latuski",
+  "name": {
+   "ru": "Латушки",
+   "be": "Латушкі",
+   "en": "Łatuški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.717473,
+  "lng": 27.027988,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 5,
+    "m": 16,
+    "f": 2
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 5,
+    "m": 12,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 38,
+    "households": 4,
+    "m": 21,
+    "f": 17
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 39,
+    "households": 6,
+    "m": 21,
+    "f": 18
+   }
+  ],
+  "page": true,
+  "alt": "Латушки Латушкі Łatuški Łotuszki Латушки",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "lukasy",
+  "name": {
+   "ru": "Лукаши",
+   "be": "Лукашы",
+   "en": "Łukašy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.901203,
+  "lng": 27.050571,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 8,
+    "m": 9,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 6,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 47,
+    "households": 47,
+    "m": 47,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 41,
+    "households": 40,
+    "m": 41,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Лукаши Лукашы Łukašy Łukasze Лукаши",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "aharodniki",
+  "name": {
+   "ru": "Огородники",
+   "be": "Агароднікі",
+   "en": "Aharodniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.6878,
+  "lng": 27.1252,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 27,
+    "households": 16,
+    "m": 24,
+    "f": 3
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 24,
+    "households": 9,
+    "m": 24,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 28,
+    "households": 5,
+    "m": 18,
+    "f": 10
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 23,
+    "households": 5,
+    "m": 14,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Огородники Агароднікі Aharodniki Ogrodniki у Койданова",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "kojdanauski-kluc-inshyja",
+  "name": {
+   "ru": "Застенки без точного места",
+   "be": "Засценкі без дакладнага месца",
+   "en": "Zascienki biez dakładnaha miesca"
+  },
+  "kind": {
+   "ru": "застенки",
+   "be": "засценкі",
+   "en": "gentry hamlets"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 45,
+    "households": 39,
+    "m": 45,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 55,
+    "households": 55,
+    "m": 55,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Застенки без точного места Засценкі без дакладнага месца Zascienki biez dakładnaha miesca",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "dziamidavicy",
+  "name": {
+   "ru": "Демидовичи",
+   "be": "Дзямідавічы",
+   "en": "Dziamidavičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.774942,
+  "lng": 27.181206,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": 15,
+    "m": 16,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 22,
+    "households": 21,
+    "m": 22,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 31,
+    "households": 29,
+    "m": 30,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 29,
+    "households": 29,
+    "m": 28,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Демидовичи Дзямідавічы Dziamidavičy Dziemidowicze Демидовичи",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "bielakova",
+  "name": {
+   "ru": "Беляково",
+   "be": "Белякова",
+   "en": "Bielakova"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.840627,
+  "lng": 27.143698,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 11,
+    "households": 9,
+    "m": 10,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 15,
+    "m": 15,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 24,
+    "households": 23,
+    "m": 24,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 21,
+    "households": 21,
+    "m": 21,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Беляково Белякова Bielakova Bielakowo Беляково (Малое и Большое)",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "nasledniki",
+  "name": {
+   "ru": "Наследники",
+   "be": "Наследнікі",
+   "en": "Nasledniki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.789517,
+  "lng": 27.085999,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 11,
+    "m": 15,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 17,
+    "households": 16,
+    "m": 17,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": 16,
+    "m": 16,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": 16,
+    "m": 16,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Наследники Наследнікі Nasledniki Nasledniki Наследники",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "narejki",
+  "name": {
+   "ru": "Нарейки",
+   "be": "Нарэйкі",
+   "en": "Narejki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.615168,
+  "lng": 27.153225,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 21,
+    "households": 18,
+    "m": 21,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 40,
+    "households": 18,
+    "m": 24,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Нарейки Нарэйкі Narejki Nareyki Нарейки",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "rudzievicy",
+  "name": {
+   "ru": "Рудевичи",
+   "be": "Рудзевічы",
+   "en": "Rudzievičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.80138,
+  "lng": 26.889758,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 20,
+    "households": 12,
+    "m": 20,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 8,
+    "m": 10,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 14,
+    "households": 14,
+    "m": 13,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 13,
+    "m": 13,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Рудевичи Рудзевічы Rudzievičy Rudziewicze Рудевичи",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "pieniaki",
+  "name": {
+   "ru": "Пеняки",
+   "be": "Пенякі",
+   "en": "Pieniaki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.671389,
+  "lng": 27.052778,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 7,
+    "m": 7,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 12,
+    "m": 12,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 18,
+    "m": 17,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 18,
+    "m": 17,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Пеняки Пенякі Pieniaki Pieniaka Пеняки",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "vialikija-navasiolki",
+  "name": {
+   "ru": "Большие Новосёлки",
+   "be": "Вялікія Навасёлкі",
+   "en": "Vialikija Navasiołki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.743229,
+  "lng": 27.119837,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 7,
+    "m": 8,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": 9,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 17,
+    "m": 18,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 17,
+    "m": 18,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Большие Новосёлки Вялікія Навасёлкі Vialikija Navasiołki Nowosiołki Большие Новосёлки",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "scodrauscyna",
+  "name": {
+   "ru": "Щедровщина",
+   "be": "Шчодраўшчына",
+   "en": "Ščodraŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.877905,
+  "lng": 27.110088,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "m": 8,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 17,
+    "households": 16,
+    "m": 16,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 13,
+    "m": 13,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Щедровщина Шчодраўшчына Ščodraŭščyna Szczodrowo Щедровщина",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "tatarscyna",
+  "name": {
+   "ru": "Татарщина",
+   "be": "Татаршчына",
+   "en": "Tatarščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.615961,
+  "lng": 26.858656,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 0,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 17,
+    "m": 18,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 13,
+    "m": 15,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Татарщина Татаршчына Tatarščyna Tatarszczyzna Татарщина",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "minsk",
+  "name": {
+   "ru": "Минск",
+   "be": "Мінск",
+   "en": "Minsk"
+  },
+  "kind": {
+   "ru": "город",
+   "be": "горад",
+   "en": "city"
+  },
+  "lat": 53.9023,
+  "lng": 27.5619,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 38,
+    "households": 27,
+    "m": 35,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Минск Мінск Minsk Mińsk Минск",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "mascony",
+  "name": {
+   "ru": "Мощоны",
+   "be": "Машчоны",
+   "en": "Maščony"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.718438,
+  "lng": 27.197171,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 34,
+    "households": 32,
+    "m": 34,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Мощоны Машчоны Maščony Moszczone Мощоны",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "chomicy",
+  "name": {
+   "ru": "Хомичи",
+   "be": "Хомічы",
+   "en": "Chomičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.732111,
+  "lng": 27.237768,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 13,
+    "m": 12,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 21,
+    "households": 21,
+    "m": 21,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Хомичи Хомічы Chomičy Chomicze Хомичи",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "kousava",
+  "name": {
+   "ru": "Ковшово",
+   "be": "Коўшава",
+   "en": "Koŭšava"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.873228,
+  "lng": 27.064562,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 18,
+    "m": 18,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 15,
+    "m": 15,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Ковшово Коўшава Koŭšava Kowszowo Ковшово",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "zabiarezza",
+  "name": {
+   "ru": "Забережье",
+   "be": "Забярэжжа",
+   "en": "Zabiarežža"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 13,
+    "m": 13,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 12,
+    "m": 13,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Забережье Забярэжжа Zabiarežža Zaberezie",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "butyrouscyna",
+  "name": {
+   "ru": "Бутыровщина",
+   "be": "Бутыроўшчына",
+   "en": "Butyroŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 3,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 10,
+    "m": 10,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": 9,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Бутыровщина Бутыроўшчына Butyroŭščyna Butyrowszczyzna",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "jurkavicy",
+  "name": {
+   "ru": "Юрковичи",
+   "be": "Юркавічы",
+   "en": "Jurkavičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.79118,
+  "lng": 26.98269,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": 8,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "m": 8,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 6,
+    "m": 7,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Юрковичи Юркавічы Jurkavičy Jurkiewicze Юрковичи",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "kazlouscyna",
+  "name": {
+   "ru": "Козловщина",
+   "be": "Казлоўшчына",
+   "en": "Kazłoŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.775196,
+  "lng": 27.084732,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 10,
+    "m": 10,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Козловщина Казлоўшчына Kazłoŭščyna Kozłowszczyzna Козловщина",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "chmialouka",
+  "name": {
+   "ru": "Хмелевка",
+   "be": "Хмялёўка",
+   "en": "Chmialoŭka"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.818807,
+  "lng": 27.18231,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 6,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 5,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Хмелевка Хмялёўка Chmialoŭka Chmielówka Хмелевка",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "halysava",
+  "name": {
+   "ru": "Голышево",
+   "be": "Галышава",
+   "en": "Hałyšava"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.854463,
+  "lng": 27.125726,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": 9,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "m": 8,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Голышево Галышава Hałyšava Hołyszowo Голышево",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "bahdanau",
+  "name": {
+   "ru": "Богданов",
+   "be": "Багданаў",
+   "en": "Bahdanaŭ"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 8,
+    "m": 12,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 14,
+    "m": 15,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Богданов Багданаў Bahdanaŭ Bohdanów",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "reukauscyna",
+  "name": {
+   "ru": "Ревковщина",
+   "be": "Рэўкаўшчына",
+   "en": "Reŭkaŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 7,
+    "m": 8,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 9,
+    "m": 9,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": 8,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Ревковщина Рэўкаўшчына Reŭkaŭščyna Rewkowszczyzna",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "horki",
+  "name": {
+   "ru": "Горки",
+   "be": "Горкі",
+   "en": "Horki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 5,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 5,
+    "m": 5,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 5,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Горки Горкі Horki Horki",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "marcinovicy",
+  "name": {
+   "ru": "Мартиновичи",
+   "be": "Марціновічы",
+   "en": "Marcinovičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.816134,
+  "lng": 27.197137,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 4,
+    "m": 5,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Мартиновичи Марціновічы Marcinovičy Marcinowicze Мартиновичи",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "mysakova",
+  "name": {
+   "ru": "Мышаково",
+   "be": "Мышакова",
+   "en": "Myšakova"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 5,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 5,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Мышаково Мышакова Myšakova Myszakowo",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "lousau",
+  "name": {
+   "ru": "Ловшов",
+   "be": "Лоўшаў",
+   "en": "Łoŭšaŭ"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 11,
+    "households": 8,
+    "m": 10,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 13,
+    "m": 13,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Ловшов Лоўшаў Łoŭšaŭ Łowszów",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "kanavalavicy",
+  "name": {
+   "ru": "Коноваловичи",
+   "be": "Канавалавічы",
+   "en": "Kanavałavičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.7594,
+  "lng": 27.2534,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "m": 7,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "m": 8,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Коноваловичи Канавалавічы Kanavałavičy Konowałowicze Коноваловичи",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "zahajnaje",
+  "name": {
+   "ru": "Загайное",
+   "be": "Загайнае",
+   "en": "Zahajnaje"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.896961,
+  "lng": 27.013579,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 6,
+    "m": 6,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Загайное Загайнае Zahajnaje Zahayna Загайное",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "judki",
+  "name": {
+   "ru": "Юдки",
+   "be": "Юдкі",
+   "en": "Judki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 5,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 5,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Юдки Юдкі Judki Judzki",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "kremiecna",
+  "name": {
+   "ru": "Кремечна",
+   "be": "Крэмечна",
+   "en": "Kremiečna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 6,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Кремечна Крэмечна Kremiečna Krzemieczna",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "rudy-loh",
+  "name": {
+   "ru": "Рудый Лог",
+   "be": "Руды Лог",
+   "en": "Rudy Łoh"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 7,
+    "m": 8,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 5,
+    "m": 6,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Рудый Лог Руды Лог Rudy Łoh Rudy Łoch",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "madelanava",
+  "name": {
+   "ru": "Моделаново",
+   "be": "Мадэланава",
+   "en": "Madełanava"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 1,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Моделаново Мадэланава Madełanava Modelanowo",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "sadouscyna",
+  "name": {
+   "ru": "Садовщина",
+   "be": "Садоўшчына",
+   "en": "Sadoŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.801006,
+  "lng": 26.986456,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 5,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 5,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Садовщина Садоўшчына Sadoŭščyna Sadowszczyzna Садовщина",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "snitki",
+  "name": {
+   "ru": "Снитки",
+   "be": "Сніткі",
+   "en": "Snitki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.765111,
+  "lng": 27.057999,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 5,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Снитки Сніткі Snitki Smitkowszczyzna Снитки",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "lednicyki",
+  "name": {
+   "ru": "Ледничики",
+   "be": "Леднічыкі",
+   "en": "Ledničyki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.824051,
+  "lng": 27.138505,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Ледничики Леднічыкі Ledničyki Ledniki Małe Ледничики",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "zmojdziaki",
+  "name": {
+   "ru": "Жмойдяки",
+   "be": "Жмойдзякі",
+   "en": "Žmojdziaki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 3,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Жмойдяки Жмойдзякі Žmojdziaki Żmoydziaki",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "draniscyna",
+  "name": {
+   "ru": "Дранищина",
+   "be": "Дранішчына",
+   "en": "Draniščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.775311,
+  "lng": 26.883868,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 3,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Дранищина Дранішчына Draniščyna Draninszczyzna Дранищина",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "buda",
+  "name": {
+   "ru": "Буда",
+   "be": "Буда",
+   "en": "Buda"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.777834,
+  "lng": 27.257767,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 8,
+    "m": 9,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 6,
+    "m": 7,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Буда Буда Buda Buda Буда",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "stupkouscyna",
+  "name": {
+   "ru": "Ступковщина",
+   "be": "Ступкоўшчына",
+   "en": "Stupkoŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.753998,
+  "lng": 27.066067,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Ступковщина Ступкоўшчына Stupkoŭščyna Skrypkowszczyzna Ступковщина",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "skrobava",
+  "name": {
+   "ru": "Скробово",
+   "be": "Скробава",
+   "en": "Skrobava"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.867987,
+  "lng": 27.105796,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Скробово Скробава Skrobava Skrobowo Скробово",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "zuji",
+  "name": {
+   "ru": "Зуи",
+   "be": "Зуі",
+   "en": "Zuji"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.6835,
+  "lng": 27.0876,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": 9,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Зуи Зуі Zuji Zuie Зуи (у Койданова)",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "lapacin",
+  "name": {
+   "ru": "Лопатин",
+   "be": "Лапацін",
+   "en": "Łapacin"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.810408,
+  "lng": 27.044306,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Лопатин Лапацін Łapacin Łopacin Лопатин",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "staski",
+  "name": {
+   "ru": "Стаськи",
+   "be": "Стаські",
+   "en": "Staśki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.7379,
+  "lng": 27.2249,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Стаськи Стаські Staśki Staski з. Стаськи (у Хомичей)",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "vajciachovicy",
+  "name": {
+   "ru": "Войтеховичи",
+   "be": "Вайцяховічы",
+   "en": "Vajciachovičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.6802,
+  "lng": 27.0957,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Войтеховичи Вайцяховічы Vajciachovičy Woyciechowicze Войтеховичи (у Койданова)",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "zdanovicy",
+  "name": {
+   "ru": "Здановичи",
+   "be": "Здановічы",
+   "en": "Zdanovičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Здановичи Здановічы Zdanovičy Zdanowicze",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "sarnackauscyna",
+  "name": {
+   "ru": "Сарнацковщина",
+   "be": "Сарнацкаўшчына",
+   "en": "Sarnackaŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Сарнацковщина Сарнацкаўшчына Sarnackaŭščyna Sarnackowszczyzna",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "karcmisca",
+  "name": {
+   "ru": "Корчмище",
+   "be": "Карчмішча",
+   "en": "Karčmišča"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.6592,
+  "lng": 27.0847,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 2,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Корчмище Карчмішча Karčmišča Karczmiszcze Корчмище",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "volchauka",
+  "name": {
+   "ru": "Ольховка",
+   "be": "Вольхаўка",
+   "en": "Volchaŭka"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.702144,
+  "lng": 27.015123,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Ольховка Вольхаўка Volchaŭka Olchówka Ольховка",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "mirony",
+  "name": {
+   "ru": "Мироны",
+   "be": "Міроны",
+   "en": "Mirony"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.768056,
+  "lng": 27.087778,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 6,
+    "m": 6,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 4,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Мироны Міроны Mirony Mirony Мироны",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "salkievicy",
+  "name": {
+   "ru": "Шалкевичи",
+   "be": "Шалкевічы",
+   "en": "Šałkievičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.74435,
+  "lng": 26.82691,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Шалкевичи Шалкевічы Šałkievičy Szałkiewicze Шалкевичи",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "januski",
+  "name": {
+   "ru": "Янушки",
+   "be": "Янушкі",
+   "en": "Januški"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.652665,
+  "lng": 26.800597,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Янушки Янушкі Januški Januszki Янушки",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "scebiety",
+  "name": {
+   "ru": "Щебеты",
+   "be": "Шчэбеты",
+   "en": "Ščebiety"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.78711,
+  "lng": 27.00315,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Щебеты Шчэбеты Ščebiety Szczebioty Щебеты",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "halynka",
+  "name": {
+   "ru": "Галынка",
+   "be": "Галынка",
+   "en": "Hałynka"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.658271,
+  "lng": 27.104387,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 3,
+    "m": 5,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 3,
+    "m": 5,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Галынка Галынка Hałynka Hołynka Галынка",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "dounary",
+  "name": {
+   "ru": "Довнары",
+   "be": "Доўнары",
+   "en": "Doŭnary"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.71325,
+  "lng": 26.814367,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Довнары Доўнары Doŭnary Downarszczyzna Довнары",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "miaciezy",
+  "name": {
+   "ru": "Метежи",
+   "be": "Мяцежы",
+   "en": "Miaciežy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.839526,
+  "lng": 27.003966,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Метежи Мяцежы Miaciežy Miecieże Метежи",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "sivuzyna",
+  "name": {
+   "ru": "Сивужино",
+   "be": "Сівужына",
+   "en": "Sivužyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.756199,
+  "lng": 27.0802,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Сивужино Сівужына Sivužyna Siwczyn Siwużyno Сивужино",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "hajisca",
+  "name": {
+   "ru": "Гаище",
+   "be": "Гаішча",
+   "en": "Hajišča"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.6762,
+  "lng": 27.0471,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 3,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Гаище Гаішча Hajišča Haiszcze Гаище",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "symkauscyna",
+  "name": {
+   "ru": "Шимковщина",
+   "be": "Шымкаўшчына",
+   "en": "Šymkaŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Шимковщина Шымкаўшчына Šymkaŭščyna Szymkowszczyzna",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "skryplica",
+  "name": {
+   "ru": "Скрыплица",
+   "be": "Скрыпліца",
+   "en": "Skryplica"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Скрыплица Скрыпліца Skryplica Skryplica",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "macusievicy",
+  "name": {
+   "ru": "Мацусевичи",
+   "be": "Мацусевічы",
+   "en": "Macusievičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.7324,
+  "lng": 27.2711,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Мацусевичи Мацусевічы Macusievičy Matusewicze Мацусевичи",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "popki",
+  "name": {
+   "ru": "Попки",
+   "be": "Попкі",
+   "en": "Popki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.6767,
+  "lng": 27.1006,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Попки Попкі Popki Popki Попки (у Койданова)",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "churc-balota",
+  "name": {
+   "ru": "Хурч Болото",
+   "be": "Хурч Балота",
+   "en": "Churč Bałota"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.687,
+  "lng": 27.152,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Хурч Болото Хурч Балота Churč Bałota Churcz Błoto з. Хурч… (у Койданова)",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "rudnia",
+  "name": {
+   "ru": "Рудня",
+   "be": "Рудня",
+   "en": "Rudnia"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.6862,
+  "lng": 27.1084,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Рудня Рудня Rudnia Rudnia Рудня (у Койданова)",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "baraviki",
+  "name": {
+   "ru": "Боровики",
+   "be": "Баравікі",
+   "en": "Baraviki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.831752,
+  "lng": 26.800322,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 1,
+    "f": 1
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Боровики Баравікі Baraviki Borowiki Боровики",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "juzefin",
+  "name": {
+   "ru": "Юзефин",
+   "be": "Юзэфін",
+   "en": "Juzefin"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.78687,
+  "lng": 26.88576,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Юзефин Юзэфін Juzefin Josenka Юзефин",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "kulakouka",
+  "name": {
+   "ru": "Кулаковка",
+   "be": "Кулакоўка",
+   "en": "Kułakoŭka"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.747594,
+  "lng": 27.199917,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Кулаковка Кулакоўка Kułakoŭka Kułakówka Кулаковка",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "vojtauka",
+  "name": {
+   "ru": "Войтовка",
+   "be": "Войтаўка",
+   "en": "Vojtaŭka"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.656313,
+  "lng": 27.152281,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Войтовка Войтаўка Vojtaŭka Woytówka Войтовка",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "zukouka",
+  "name": {
+   "ru": "Жуковка",
+   "be": "Жукоўка",
+   "en": "Žukoŭka"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.731225,
+  "lng": 27.07342,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1753",
+    "year": 1753,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1753",
+     "be": "інв. 1753",
+     "en": "inv. 1753"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Жуковка Жукоўка Žukoŭka Żukowka Жуковка",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "haj",
+  "name": {
+   "ru": "Гай",
+   "be": "Гай",
+   "en": "Haj"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.71426,
+  "lng": 27.163954,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Гай Гай Haj Hay Гай",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "usa",
+  "name": {
+   "ru": "Усса",
+   "be": "Уса",
+   "en": "Usa"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.723256,
+  "lng": 27.223199,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Усса Уса Usa Ussa Усса",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "syrvatki",
+  "name": {
+   "ru": "Сырватки",
+   "be": "Сырваткі",
+   "en": "Syrvatki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.6634,
+  "lng": 26.9206,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Сырватки Сырваткі Syrvatki Syrwatki Сырватки",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "varaksy",
+  "name": {
+   "ru": "Вараксы",
+   "be": "Вараксы",
+   "en": "Varaksy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.6933,
+  "lng": 27.0944,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Вараксы Вараксы Varaksy Waraxy Вараксы (у Койданова)",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "hryzouscyna",
+  "name": {
+   "ru": "Гризовщина",
+   "be": "Грызоўшчына",
+   "en": "Hryzoŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.6889,
+  "lng": 27.1009,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   },
+   {
+    "key": "koj-inv-1796",
+    "year": 1796,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1796",
+     "be": "інв. 1796",
+     "en": "inv. 1796"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Гризовщина Грызоўшчына Hryzoŭščyna Hryzowszczyzna Гризовщизна (у Койданова)",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "turjakova",
+  "name": {
+   "ru": "Турьяково",
+   "be": "Тур'якова",
+   "en": "Turjakova"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.686667,
+  "lng": 27.050833,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1721",
+    "year": 1721,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1721",
+     "be": "інв. 1721",
+     "en": "inv. 1721"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Турьяково Тур'якова Turjakova Turjakowo Турьяково",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
+ },
+ {
+  "id": "lnie",
+  "name": {
+   "ru": "Łnie (?)",
+   "be": "Łnie (?)",
+   "en": "Łnie (?)"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "koj-inv-1792",
+    "year": 1792,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1792",
+     "be": "інв. 1792",
+     "en": "inv. 1792"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Łnie (?) Łnie (?) Łnie (?) Łnie[?]",
+  "owner": {
+   "year": 1721,
+   "ru": "Радзивиллы",
+   "be": "Радзівілы",
+   "en": "the Radziwiłł family"
+  }
  }
 ]

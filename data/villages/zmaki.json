@@ -363,6 +363,7 @@
     "be": "с.",
     "en": "p."
    },
+   "catCol": null,
    "placeInfo": {
     "as": "Klucz Wiazyński: Zaścianek Waniukowszczyzna, Zaścianek Zmaki(?)",
     "match": "Ванюковщина — по автору 53.6671, 27.4781; Zmaki(?) — Жмаки, по автору 53.6576, 27.4816",
@@ -727,6 +728,7 @@
     "be": "с.",
     "en": "p."
    },
+   "catCol": null,
    "placeInfo": {
     "as": "Włość Postronna Wiazyńska",
     "match": "Ванюковщина и Жмаки — по автору 53.6671, 27.4781 и 53.6576, 27.4816",

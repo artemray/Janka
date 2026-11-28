@@ -306,3 +306,5 @@ th { font-size: 11px; }
 .card.has-icon h2.ttl, .card.has-icon .church, .card.has-icon .status { padding-right: 76px; }
 .card.has-icon .church { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .card.has-icon h2.ttl { white-space: nowrap; }
+.ddesc details.sibs summary { cursor: pointer; color: var(--teal); }
+.ddesc details.sibs p { margin: 6px 0 0; font-size: 13.5px; line-height: 1.6; }

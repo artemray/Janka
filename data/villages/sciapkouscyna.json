@@ -363,6 +363,7 @@
     "be": "с.",
     "en": "p."
    },
+   "catCol": null,
    "placeInfo": {
     "as": "Zaścianek Stempkowszczyzna (в инвентаре 1791: Stepkowszczyzna)",
     "match": "бывший застенок; по автору 53.6676, 27.5126",
@@ -727,6 +728,7 @@
     "be": "с.",
     "en": "p."
    },
+   "catCol": null,
    "placeInfo": {
     "as": "Stepkowszczyzna",
     "match": "бывший застенок; по автору 53.6676, 27.5126",
