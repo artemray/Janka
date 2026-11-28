@@ -80,6 +80,7 @@ async function init() {
   } catch (e) { ready(null); return; }
   A.getRedirectResult(auth).catch(() => {});
   A.onAuthStateChanged(auth, (u) => {
+    window.JankaUser = u ? { ava: avaUrl(u) } : null;   /* для карты: фигурка пользователя в пустой карточке */
     drawHead(u);
     if (page) drawPage(u);
     document.dispatchEvent(new CustomEvent('janka-user', { detail: u }));

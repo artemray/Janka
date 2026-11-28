@@ -289,13 +289,17 @@
     wireQuote(card, () => renderCard(p, data));
   }
 
-  /* отметки документов: несколько дел о переходе — одной отметкой «перех. 1865–1905» */
+  /* отметки документов: дела о переходе в одну сторону — одной отметкой «перех. 1865–1868»; в православие и в католичество — разные документы */
   function chips(revs) {
-    const cv = revs.filter((r) => r.kind === 'conv'), rest = revs.filter((r) => r.kind !== 'conv');
-    if (cv.length < 2) return revs;
-    const ys = cv.map((r) => +String(r.year).slice(0, 4)).sort((a, b) => a - b);
-    const lab = (w) => `${w} ${ys[0]}–${ys[ys.length - 1]}`;
-    return rest.concat([{ state: 'indexed', label: { ru: lab('перех.'), be: lab('перах.'), en: lab('conv.') } }]);
+    const rest = revs.filter((r) => r.kind !== 'conv'), out = rest.slice();
+    ['prav', 'kat'].forEach((dir) => {
+      const cv = revs.filter((r) => r.kind === 'conv' && (r.dir || 'prav') === dir);
+      if (cv.length < 2) { out.push(...cv); return; }
+      const ys = cv.map((r) => +String(r.year).slice(0, 4)).sort((a, b) => a - b);
+      const lab = (w) => `${w} ${ys[0]}–${ys[ys.length - 1]}`;
+      out.push({ state: 'indexed', label: { ru: lab('перех.'), be: lab('перах.'), en: lab('conv.') } });
+    });
+    return out;
   }
   function renderVillage(v) {
     const card = document.getElementById('card');
@@ -345,18 +349,25 @@
     if (list.length) map.fitBounds(L.latLngBounds(list.map((p) => [p.lat, p.lng])).pad(mode === 'v' ? 0.3 : 1.2), { maxZoom: 13 });
     drawMarkers();
   }
+  /* при открытии карточка пустая: фигурка (аватар пользователя или случайная) и приглашение выбрать место */
+  const AVA_RND = 1 + Math.floor(Math.random() * 10);
+  function welcome() {
+    const u = window.JankaUser, n = (u && u.ava && (/a(\d+)\.webp/.exec(u.ava) || [])[1]) || AVA_RND, img = `img/ava/full/f${n}.webp`;   /* ростовая фигурка того же человечка, что аватар */
+    const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
+    document.getElementById('card').classList.remove('has-icon');
+    document.getElementById('card').innerHTML = `<div class="welcome"><img src="${esc(img)}" alt=""><h2>${esc(L3('Куда отправимся сейчас?', 'Куды адправімся цяпер?', 'Where shall we go now?'))}</h2>
+      <p>${esc(mode === 'v' ? L3('Выберите место на карте — откроются его ревизии, инвентари и упоминания.', 'Выберыце месца на мапе — адкрыюцца яго рэвізіі, інвентары і згадкі.', 'Pick a place on the map to see its revision lists, inventories and mentions.')
+        : L3('Выберите храм на карте — откроются его записи и находки.', 'Выберыце храм на мапе — адкрыюцца яго запісы і знаходкі.', 'Pick a church on the map to see its records and findings.'))}</p></div>`;
+  }
+  document.addEventListener('janka-user', () => { if (!selected) welcome(); });
   function start() {
     if (mode === 'v') {
-      if (villages.length) { select(villages[0].id); return; }
+      if (villages.length) { welcome(); return; }
       document.getElementById('card').innerHTML = `<div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="15" height="15"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(t('modeV'))}</h2><span class="church">${esc(t('modeVsub'))}</span></div><p class="empty-v">${esc(t('vSoon'))}</p>`;
       return;
     }
     if (!places.length) return;
-    const first = places[0];
-    select(first.id).then(() => {
-      const data = parishCache[first.id];
-      if (data && data.finds && data.finds.length) { factIndex = Math.floor(Math.random() * data.finds.length); renderCard(first, data); }
-    });
+    welcome();
   }
   /* ползунок лет */
   const yrsEl = document.getElementById('yrs');
