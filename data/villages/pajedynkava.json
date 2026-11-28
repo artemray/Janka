@@ -1,0 +1,122 @@
+{
+ "id": "pajedynkava",
+ "name": {
+  "ru": "Поедынково",
+  "be": "Паедынкава",
+  "en": "Pajedynkava"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Поедынково Паедынкава Pajedynkava",
+ "docs": [
+  {
+   "key": "tls-rev-1858",
+   "type": "revision",
+   "sheet": "1rG5kHgCgr_rd752vN60hp7DJDvdqg1dg3rj9sNT9RkU",
+   "title": {
+    "ru": "Ревизская сказка (выписки)",
+    "be": "Рэвізская казка (выпіскі)",
+    "en": "Revision list (extracts)"
+   },
+   "subtitle": {
+    "ru": "Ревизии 1795–1858 · Минский уезд",
+    "be": "Рэвізіі 1795–1858 · Мінскі павет",
+    "en": "Revisions of 1795–1858 · Minsk district"
+   },
+   "description": {
+    "ru": "Ревизские сказки 1795, 1811, 1816, 1834, 1850 и 1858 годов по Телешевичам и соседним деревням (имения Старинки и Хотово; позже Рубежевичская волость Минского уезда). Индекс не сплошной: составитель выписывал отдельные семьи, поэтому числа дворов и душ здесь — только по выписанным строкам; в 1811 году выписаны только мужчины. Владельцы в 1834 году — Ленские (Александр Павлович, Антоний Павлович, Иосиф Иосифович) и Иосиф Лукашевич. Фонд 333 НИАБ — Минская казённая палата.",
+    "be": "Рэвізскія казкі 1795, 1811, 1816, 1834, 1850 і 1858 гадоў па Целяшэвічах і суседніх вёсках (маёнткі Старынкі і Хатава; пазней Рубяжэвіцкая воласць Мінскага павета). Індэкс не суцэльны: складальнік выпісваў асобныя сем’і, таму колькасць двароў і душ тут — толькі па выпісаных радках; у 1811 годзе выпісаныя толькі мужчыны. Уладальнікі ў 1834 годзе — Ленскія (Аляксандр Паўлавіч, Антоні Паўлавіч, Іосіф Іосіфавіч) і Іосіф Лукашэвіч. Фонд 333 НГАБ — Мінская казённая палата.",
+    "en": "Revision lists of 1795, 1811, 1816, 1834, 1850 and 1858 for Cialašavičy and neighbouring villages (the Starynki and Chatava estates; later Rubiaževičy volost, Minsk district). The index is selective: the compiler copied out individual families, so household and people counts here cover only the copied rows; in 1811 only men were copied. Owners in 1834: the Leński family (Aleksander, Antoni and Józef Leński) and Józef Łukaszewicz. NHAB fond 333 is the Minsk Treasury Chamber."
+   },
+   "csv": {
+    "zhiteli": "data/docs/tls-rev/zhiteli.csv",
+    "itogi": "data/docs/tls-rev/itogi.csv",
+    "familii": "data/docs/tls-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 982",
+     "doc": "Ревизская сказка 1858 г. (Минская казённая палата) — выписки по семьям",
+     "years": "1858",
+     "leaves": "лл. 371об … 509об",
+     "records": "строк 263: Телешевичи 134, Петрашевичи 16, Хотово 41, Лубень 14, Мешицы 49, Поедынково 8, Саковичи 1",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/tls-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/tls-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1858",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Поедынково"
+    ],
+    "main": [
+     "Поедынково"
+    ],
+    "year": "1858"
+   },
+   "findKeys": {
+    "mine": [
+     "Поедын"
+    ],
+    "all": [
+     "Телеше",
+     "Хотово",
+     "Мешицы",
+     "Старин",
+     "Петраш",
+     "Лубень",
+     "Велико",
+     "Недзве",
+     "Маковч",
+     "Вонячи",
+     "Рудица",
+     "Кимбар",
+     "Зуи",
+     "Бакино",
+     "Поедын",
+     "Пелики",
+     "Слобод",
+     "Юхнови",
+     "Морозо",
+     "Перетя",
+     "Сакови",
+     "Полоне",
+     "Карачу"
+    ]
+   },
+   "siblings": [
+    "cialasavicy",
+    "chatava",
+    "mesycy",
+    "piatrasevicy",
+    "lubien",
+    "pajedynkava",
+    "sakovicy"
+   ],
+   "srcYear": "1858",
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": null
+  }
+ ]
+}

@@ -1972,6 +1972,16 @@
     "f": 118
    },
    {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 18,
+    "households": 3,
+    "m": 10,
+    "f": 8
+   },
+   {
     "key": "koj-inv-1796",
     "year": 1796,
     "kind": "inv",
@@ -1988,7 +1998,7 @@
    }
   ],
   "page": true,
-  "alt": "Маковчицы Макаўчыцы Makaŭčycy Makowczyce Маковчицы",
+  "alt": "Маковчицы Макаўчыцы Makaŭčycy Makowczyce Маковчицы Макавчицы",
   "owner": {
    "year": 1721,
    "ru": "Радзивиллы",
@@ -2144,6 +2154,16 @@
     "f": 64
    },
    {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 19,
+    "households": 3,
+    "m": 12,
+    "f": 7
+   },
+   {
     "key": "koj-inv-1796",
     "year": 1796,
     "kind": "inv",
@@ -2157,10 +2177,60 @@
     "households": 27,
     "m": 31,
     "f": 0
+   },
+   {
+    "key": "tls-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 17,
+    "households": 3,
+    "m": 17,
+    "f": 0
+   },
+   {
+    "key": "tls-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 11,
+    "households": 2,
+    "m": 4,
+    "f": 7
+   },
+   {
+    "key": "tls-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 23,
+    "households": 5,
+    "m": 14,
+    "f": 9
+   },
+   {
+    "key": "tls-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 31,
+    "households": 4,
+    "m": 20,
+    "f": 11
+   },
+   {
+    "key": "tls-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 16,
+    "households": 3,
+    "m": 9,
+    "f": 7
    }
   ],
   "page": true,
-  "alt": "Петрашевичи Пятрашэвічы Piatraševičy Pietraszewicze Петрашевичи",
+  "alt": "Петрашевичи Пятрашэвічы Piatraševičy Pietraszewicze Петрашевичи Петрашевичи",
   "owner": {
    "year": 1721,
    "ru": "Радзивиллы",
@@ -2329,10 +2399,30 @@
     "households": 37,
     "m": 59,
     "f": 1
+   },
+   {
+    "key": "tls-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 2,
+    "households": 1,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "tls-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
    }
   ],
   "page": true,
-  "alt": "Саковичи Саковічы Sakovičy Sakowicze Саковичи",
+  "alt": "Саковичи Саковічы Sakovičy Sakowicze Саковичи Саковичи",
   "owner": {
    "year": 1721,
    "ru": "Радзивиллы",
@@ -2744,10 +2834,20 @@
     "households": 18,
     "m": 67,
     "f": 0
+   },
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
    }
   ],
   "page": true,
-  "alt": "Карачуны Карачуны Karačuny Karaczuny Карачуны",
+  "alt": "Карачуны Карачуны Karačuny Karaczuny Карачуны Карачуны",
   "owner": {
    "year": 1721,
    "ru": "Радзивиллы",
@@ -8859,10 +8959,20 @@
     "households": 29,
     "m": 28,
     "f": 1
+   },
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
    }
   ],
   "page": true,
-  "alt": "Полоневичи Паланевічы Pałanievičy Połoniewicze"
+  "alt": "Полоневичи Паланевічы Pałanievičy Połoniewicze Полоневичи"
  },
  {
   "id": "viejnidauscyna",
@@ -8929,10 +9039,20 @@
     "households": 56,
     "m": 55,
     "f": 1
+   },
+   {
+    "key": "tls-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 14,
+    "households": 1,
+    "m": 6,
+    "f": 8
    }
   ],
   "page": true,
-  "alt": "Рудица Рудзіца Rudzica wieś Rudzice zaścianek Borowies(?) [K]siuchol(?) Старая Рудица Старая Рудзіца Staraja Rudzica"
+  "alt": "Рудица Рудзіца Rudzica wieś Rudzice zaścianek Borowies(?) [K]siuchol(?) Старая Рудица Старая Рудзіца Staraja Rudzica им. Рудзица"
  },
  {
   "id": "vouka",
@@ -9353,6 +9473,820 @@
   ],
   "page": true,
   "alt": "Колодеевщина Каладзееўшчына Kaładziejeŭščyna zaścianek Kołodzieiowszczyzna"
+ },
+ {
+  "id": "cialasavicy",
+  "name": {
+   "ru": "Телешевичи",
+   "be": "Целяшэвічы",
+   "en": "Cielaševičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.72521,
+  "lng": 26.903361,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 46,
+    "households": 11,
+    "m": 23,
+    "f": 23
+   },
+   {
+    "key": "tls-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 109,
+    "households": 16,
+    "m": 61,
+    "f": 48
+   },
+   {
+    "key": "tls-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 160,
+    "households": 18,
+    "m": 93,
+    "f": 67
+   },
+   {
+    "key": "tls-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 147,
+    "households": 18,
+    "m": 95,
+    "f": 52
+   },
+   {
+    "key": "tls-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 134,
+    "households": 18,
+    "m": 77,
+    "f": 57
+   }
+  ],
+  "page": true,
+  "alt": "Телешевичи Целяшэвічы Cielaševičy",
+  "owner": {
+   "ru": "Александр Павлович Ленский",
+   "be": "Аляксандр Паўлавіч Ленскі",
+   "en": "Aleksander Leński",
+   "year": 1834
+  }
+ },
+ {
+  "id": "chatava",
+  "name": {
+   "ru": "Хотово",
+   "be": "Хатава",
+   "en": "Chatava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.757134,
+  "lng": 26.630638,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 31,
+    "households": 6,
+    "m": 17,
+    "f": 14
+   },
+   {
+    "key": "tls-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 34,
+    "households": 7,
+    "m": 32,
+    "f": 2
+   },
+   {
+    "key": "tls-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 28,
+    "households": 3,
+    "m": 18,
+    "f": 10
+   },
+   {
+    "key": "tls-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 132,
+    "households": 19,
+    "m": 86,
+    "f": 46
+   },
+   {
+    "key": "tls-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 75,
+    "households": 9,
+    "m": 40,
+    "f": 35
+   },
+   {
+    "key": "tls-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 41,
+    "households": 5,
+    "m": 22,
+    "f": 19
+   }
+  ],
+  "page": true,
+  "alt": "Хотово Хатава Chatava Хотова",
+  "owner": {
+   "ru": "Антоний Павлович Ленский",
+   "be": "Антоні Паўлавіч Ленскі",
+   "en": "Antoni Leński",
+   "year": 1834
+  }
+ },
+ {
+  "id": "mesycy",
+  "name": {
+   "ru": "Мешицы",
+   "be": "Мешыцы",
+   "en": "Miešycy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.783614,
+  "lng": 26.649897,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 60,
+    "households": 15,
+    "m": 33,
+    "f": 27
+   },
+   {
+    "key": "tls-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 32,
+    "households": 4,
+    "m": 13,
+    "f": 19
+   },
+   {
+    "key": "tls-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 110,
+    "households": 7,
+    "m": 61,
+    "f": 49
+   },
+   {
+    "key": "tls-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 69,
+    "households": 9,
+    "m": 43,
+    "f": 26
+   },
+   {
+    "key": "tls-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 49,
+    "households": 6,
+    "m": 25,
+    "f": 24
+   }
+  ],
+  "page": true,
+  "alt": "Мешицы Мешыцы Miešycy Мешичи Мешычы Miešyčy"
+ },
+ {
+  "id": "starynki",
+  "name": {
+   "ru": "Старинки",
+   "be": "Старынкі",
+   "en": "Starynki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.733269,
+  "lng": 26.998989,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 12,
+    "households": 3,
+    "m": 7,
+    "f": 5
+   },
+   {
+    "key": "tls-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 64,
+    "households": 8,
+    "m": 31,
+    "f": 33
+   },
+   {
+    "key": "tls-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 36,
+    "households": 6,
+    "m": 30,
+    "f": 6
+   },
+   {
+    "key": "tls-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 22,
+    "households": 3,
+    "m": 16,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Старинки Старынкі Starynki",
+  "owner": {
+   "ru": "Александр Павлович Ленский",
+   "be": "Аляксандр Паўлавіч Ленскі",
+   "en": "Aleksander Leński",
+   "year": 1834
+  }
+ },
+ {
+  "id": "lubien",
+  "name": {
+   "ru": "Лубень",
+   "be": "Лубень",
+   "en": "Łubień"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.754547,
+  "lng": 26.672398,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 16,
+    "households": 5,
+    "m": 9,
+    "f": 7
+   },
+   {
+    "key": "tls-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 23,
+    "households": 5,
+    "m": 22,
+    "f": 1
+   },
+   {
+    "key": "tls-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 11,
+    "households": 1,
+    "m": 4,
+    "f": 7
+   },
+   {
+    "key": "tls-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 28,
+    "households": 9,
+    "m": 18,
+    "f": 10
+   },
+   {
+    "key": "tls-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 12,
+    "households": 3,
+    "m": 7,
+    "f": 5
+   },
+   {
+    "key": "tls-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 14,
+    "households": 2,
+    "m": 8,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Лубень Łubień",
+  "owner": {
+   "ru": "Антоний Павлович Ленский",
+   "be": "Антоні Паўлавіч Ленскі",
+   "en": "Antoni Leński",
+   "year": 1834
+  }
+ },
+ {
+  "id": "vialikaje-sialo",
+  "name": {
+   "ru": "Великое Село",
+   "be": "Вялікае Сяло",
+   "en": "Vialikaje Siało"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.742563,
+  "lng": 26.930348,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 24,
+    "households": 6,
+    "m": 13,
+    "f": 11
+   },
+   {
+    "key": "tls-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Великое Село Вялікае Сяло Vialikaje Siało Великое село"
+ },
+ {
+  "id": "niadzviedzeuscyna",
+  "name": {
+   "ru": "Недзведевщина",
+   "be": "Нядзведзеўшчына",
+   "en": "Niadzviedzieŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 8,
+    "households": 2,
+    "m": 4,
+    "f": 4
+   },
+   {
+    "key": "tls-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 6,
+    "households": 2,
+    "m": 6,
+    "f": 0
+   },
+   {
+    "key": "tls-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 5,
+    "households": 1,
+    "m": 3,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Недзведевщина Нядзведзеўшчына Niadzviedzieŭščyna"
+ },
+ {
+  "id": "voniacy",
+  "name": {
+   "ru": "Вонячи",
+   "be": "Вонячы",
+   "en": "Voniačy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 15,
+    "households": 2,
+    "m": 11,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Вонячи Вонячы Voniačy"
+ },
+ {
+  "id": "kimbary",
+  "name": {
+   "ru": "Кимбары",
+   "be": "Кімбары",
+   "en": "Kimbary"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 11,
+    "households": 3,
+    "m": 11,
+    "f": 0
+   },
+   {
+    "key": "tls-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 2,
+    "households": 1,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Кимбары Кімбары Kimbary"
+ },
+ {
+  "id": "zuji-cialasavicy",
+  "name": {
+   "ru": "Зуи",
+   "be": "Зуі",
+   "en": "Zuji"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.657215,
+  "lng": 26.851538,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 11,
+    "households": 5,
+    "m": 6,
+    "f": 5
+   },
+   {
+    "key": "tls-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 11,
+    "households": 6,
+    "m": 11,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Зуи Зуі Zuji Зуи и Петрушки"
+ },
+ {
+  "id": "bakinava",
+  "name": {
+   "ru": "Бакиново",
+   "be": "Бакінава",
+   "en": "Bakinava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.639542,
+  "lng": 27.027399,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 10,
+    "households": 2,
+    "m": 3,
+    "f": 7
+   }
+  ],
+  "page": true,
+  "alt": "Бакиново Бакінава Bakinava"
+ },
+ {
+  "id": "pajedynkava",
+  "name": {
+   "ru": "Поедынково",
+   "be": "Паедынкава",
+   "en": "Pajedynkava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.7734,
+  "lng": 27.010755,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 8,
+    "households": 1,
+    "m": 6,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Поедынково Паедынкава Pajedynkava"
+ },
+ {
+  "id": "pieliki",
+  "name": {
+   "ru": "Пелики",
+   "be": "Пелікі",
+   "en": "Pieliki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   },
+   {
+    "key": "tls-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 6,
+    "households": 1,
+    "m": 3,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Пелики Пелікі Pieliki"
+ },
+ {
+  "id": "slabada-cialasavicy",
+  "name": {
+   "ru": "Слобода",
+   "be": "Слабада",
+   "en": "Słabada"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 6,
+    "households": 3,
+    "m": 4,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Слобода Слабада Słabada"
+ },
+ {
+  "id": "juchnavicy",
+  "name": {
+   "ru": "Юхновичи",
+   "be": "Юхнавічы",
+   "en": "Juchnavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.77617,
+  "lng": 26.951227,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 4,
+    "households": 1,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Юхновичи Юхнавічы Juchnavičy"
+ },
+ {
+  "id": "marozavicy",
+  "name": {
+   "ru": "Морозовичи",
+   "be": "Марозавічы",
+   "en": "Marozavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.71181,
+  "lng": 26.86183,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 3,
+    "households": 1,
+    "m": 1,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Морозовичи Марозавічы Marozavičy"
+ },
+ {
+  "id": "pieraciatki",
+  "name": {
+   "ru": "Перетятки",
+   "be": "Перацяткі",
+   "en": "Pieraciatki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.76211,
+  "lng": 27.03598,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "tls-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "m": 1,
+    "f": 0
+   },
+   {
+    "key": "tls-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Перетятки Перацяткі Pieraciatki"
  },
  {
   "id": "sapatnica",

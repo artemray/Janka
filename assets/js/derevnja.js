@@ -101,7 +101,9 @@
   if (!docs.length) return;
 
   /* вкладки документов */
-  const tabName = (d) => (d.asName ? `${d.type === 'inventory' ? L3('Инвентарь', 'Інвентар', 'Inventory') : L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year} · ${pick(d.asName)}` : d.tab ? `${pick(d.tab)} ${d.year}` : d.type === 'inventory' ? `${L3('Инвентарь', 'Інвентар', 'Inventory')} ${d.year}` : `${L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year}`);
+  /* много документов — короткие подписи вкладок («инв. 1721», «рев. 1795») */
+  const SHORT = docs.length > 6;
+  const tabName = (d) => (SHORT && !d.asName ? `${d.tab ? pick(d.tab).split(' ')[0].slice(0, 4).toLowerCase() + '.' : d.type === 'inventory' ? L3('инв.', 'інв.', 'inv.') : L3('рев.', 'рэв.', 'rev.')} ${d.year}` : d.asName ? `${d.type === 'inventory' ? L3('Инвентарь', 'Інвентар', 'Inventory') : L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year} · ${pick(d.asName)}` : d.tab ? `${pick(d.tab)} ${d.year}` : d.type === 'inventory' ? `${L3('Инвентарь', 'Інвентар', 'Inventory')} ${d.year}` : `${L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year}`);
   let cur = docs[docs.length - 1], page = 0, recs = [], itogi = [], fams = [], dvory = [];
   $('rev-sec').hidden = false;
   if (docs.length > 1) {
@@ -273,7 +275,7 @@
       const hhCell = `<td>${first ? `${esc(r.hh)}<span class="hhn">${esc(inv ? [r.famR, r.cat].filter(Boolean).join(' · ') : r.cat)}</span>` : ''}</td>`;
       if (lst) return `<tr><td>${esc(r.fam)}</td><td>${esc(r.name)}${ok}</td><td style="font-size:13.5px">${esc(r.rest)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
       if (inv) return `<tr${first ? ' class="head1"' : ''}>${hhCell}<td class="raw">${esc(r.raw)}</td><td>${esc(r.name)}${ok}</td><td>${esc(r.rel)}${r.info ? `<span class="hhn">${esc(r.info)}</span>` : ''}</td><td class="nowrap">${esc(r.age)}${sx ? (r.age ? ' ' : '') + sx : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
-      return `<tr${first ? ' class="head1"' : ''}>${hhCell}<td class="raw">${esc(r.fam)}</td><td>${esc(r.name)}${ok}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sx ? ' ' + sx : ''}</td>${hasPrev ? `<td>${esc([r.prevN && '№ ' + r.prevN, r.agePrev && r.agePrev + ' ' + L3('лет', 'гадоў', 'y.'), r.out].filter(Boolean).join(' · '))}</td>` : ''}<td class="nowrap">${esc(r.born)}</td><td style="font-size:13px">${esc(r.pl)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
+      return `<tr${first ? ' class="head1"' : ''}>${hhCell}<td class="raw">${esc(r.fam)}</td><td>${esc(r.name)}${ok}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sx ? ' ' + sx : ''}</td>${hasPrev ? `<td>${esc([r.prevN && '№ ' + r.prevN, r.agePrev && (/^\d/.test(r.agePrev) ? r.agePrev + ' ' + L3('лет', 'гадоў', 'y.') : r.agePrev), r.out].filter(Boolean).join(' · '))}</td>` : ''}<td class="nowrap">${esc(r.born)}</td><td style="font-size:13px">${esc(r.pl)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
     }).join('') || `<tr><td colspan="${cols.length}" class="empty">${esc(t('notFound'))}</td></tr>`;
     $('more').innerHTML = `<div class="pager">
       <label>${esc(t('perPage'))} <select id="per">${[25, 50, 100, 200, 0].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n || esc(t('all'))}</option>`).join('')}</select></label>
