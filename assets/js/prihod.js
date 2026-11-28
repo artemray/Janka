@@ -12,7 +12,7 @@
   const raw = {};
   document.title = `${pick(data.name)} — Янка | Janka`;
   $('hero').innerHTML = `${data.panorama ? `<img src="${esc(data.panorama)}" alt="">` : ''}
-    <div><h1>${esc(pick(data.name))}</h1><p>${riteBadge(data.rite, 16)}${esc(pick(data.church))}</p></div>`;
+    <div><h1>${esc(pick(data.name))}</h1><p>${riteBadge(data.rite, 16)}${esc(churchLine(pick(data.church)))}</p></div>`;
   $('desc').textContent = pick(data.description);
 
   /* интересные находки: 3 случайные, «другие» листает дальше, наведение — полный текст */

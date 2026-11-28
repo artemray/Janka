@@ -232,6 +232,14 @@ const COLS = {
   braki: { ru: ['Дата', 'Жених', 'Невеста', 'Откуда', 'Свидетели', 'Источник'], be: ['Дата', 'Жаніх', 'Нявеста', 'Адкуль', 'Сведкі', 'Крыніца'], en: ['Date', 'Groom', 'Bride', 'From', 'Witnesses', 'Source'] },
   pogrebenija: { ru: ['Дата', 'Умерший', 'Возраст', 'Деревня', '', 'Источник'], be: ['Дата', 'Памерлы', 'Узрост', 'Вёска', '', 'Крыніца'], en: ['Date', 'Deceased', 'Age', 'Village', '', 'Source'] }
 };
+/* Строка церкви без обряда: «церковь» — и так понятно (решение автора 28.11.2026); в таблицах слова остаются */
+function churchLine(s) {
+  return String(s || '')
+    .replace(/,\s*(с|з)\s+1839\s+(года|г\.)\s+(православная|праваслаўная)/gi, '')
+    .replace(/,\s*Orthodox from 1839/gi, '')
+    .replace(/,\s*(униатская|православная|уніяцкая|праваслаўная|Uniate|Orthodox)(?=\s*[,·(]|\s*$)/gi, '')
+    .replace(/\s+\(/g, ' (');
+}
 function fmtDate(d) { const m = /^(\d{4})-(\d{2})-(\d{2}|…|\?\?)/.exec(d || ''); return m ? `${m[3]}.${m[2]}.${m[1]}` : (d || ''); }
 const RITE_SVG = { east: 'M12 2.5V21.5 M8.6 6.5H15.4 M6 11.5H18', latin: 'M12 3V21 M7 8.5H17' };
 const riteBadge = (rite, size) => `<span class="badge" style="width:${size}px;height:${size}px;background:${rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><svg width="${Math.round(size * 0.6)}" height="${Math.round(size * 0.6)}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[rite] || RITE_SVG.east}" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="square"/></svg></span>`;
