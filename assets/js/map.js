@@ -269,7 +269,7 @@
     card.classList.remove('has-icon');
     const revs = v.revisions || [];
     const done = revs.filter((r) => r.state === 'indexed');
-    const last = done[done.length - 1];
+    const last = done.filter((r) => r.kind !== 'conv').pop() || done[done.length - 1];
     const pct = Math.round(revShare(v) * 100);
     const parish = places.find((p) => p.id === v.parish);
     const pc = parishOf(v);

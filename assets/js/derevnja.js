@@ -27,7 +27,7 @@
     })();
     return cache[k];
   };
-  const inDoc = (d, r) => d.filter.vals.includes(r[d.filter.col] || '') && (!d.filter.year || (r['Год'] || '') === d.filter.year);
+  const inDoc = (d, r) => (d.type === 'conv' ? (r[d.filter.col] || '').split(' ').some((x) => d.filter.vals.includes(x)) : d.filter.vals.includes(r[d.filter.col] || '')) && (!d.filter.year || (r['Год'] || '') === d.filter.year);
   const isMain = (d, r) => (d.filter.main || d.filter.vals.slice(0, 1)).includes(r[d.filter.col] || '');
   /* находки инвентаря — только про эту деревню и общие для всего документа */
   const findFits = (d, x) => {
@@ -103,8 +103,8 @@
   /* вкладки документов */
   /* много документов — короткие подписи вкладок («инв. 1721», «рев. 1795») */
   const SHORT = docs.length > 6;
-  const tabName = (d) => (SHORT && !d.asName ? `${d.tab ? pick(d.tab).split(' ')[0].slice(0, 4).toLowerCase() + '.' : d.type === 'inventory' ? L3('инв.', 'інв.', 'inv.') : L3('рев.', 'рэв.', 'rev.')} ${d.year}` : d.asName ? `${d.type === 'inventory' ? L3('Инвентарь', 'Інвентар', 'Inventory') : L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year} · ${pick(d.asName)}` : d.tab ? `${pick(d.tab)} ${d.year}` : d.type === 'inventory' ? `${L3('Инвентарь', 'Інвентар', 'Inventory')} ${d.year}` : `${L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year}`);
-  let cur = docs[docs.length - 1], page = 0, recs = [], itogi = [], fams = [], dvory = [];
+  const tabName = (d) => (SHORT && d.type === 'conv' ? `${L3('перех.', 'перах.', 'conv.')} ${String(d.year).slice(0, 4)}` : SHORT && !d.asName ? `${d.tab ? pick(d.tab).split(' ')[0].slice(0, 4).toLowerCase() + '.' : d.type === 'inventory' ? L3('инв.', 'інв.', 'inv.') : L3('рев.', 'рэв.', 'rev.')} ${d.year}` : d.asName ? `${d.type === 'inventory' ? L3('Инвентарь', 'Інвентар', 'Inventory') : L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year} · ${pick(d.asName)}` : d.tab ? `${pick(d.tab)} ${d.year}` : d.type === 'inventory' ? `${L3('Инвентарь', 'Інвентар', 'Inventory')} ${d.year}` : `${L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year}`);
+  let cur = docs.filter((d) => d.type !== 'conv').pop() || docs[docs.length - 1], page = 0, recs = [], itogi = [], fams = [], dvory = [];
   $('rev-sec').hidden = false;
   if (docs.length > 1) {
     $('rtabs').hidden = false;
@@ -140,8 +140,19 @@
     return x;
   };
 
+  /* дела о переходе в православие / католичество */
+  const shapeConv = (r) => {
+    const x = { id: r.ID, ok: false, hh: r['Семья'] || '', cat: '', place: r['Населённый пункт'] || '', date: r['Дата'] || '',
+      name: [r['Имя'], r['Отчество'], r['Фамилия (как записано)']].filter(Boolean).join(' '), fam: r['Фамилия (норм.)'] || '', rel: r['Отношение'] === '—' ? '' : r['Отношение'] || '',
+      sex: (r['Пол'] || '').toUpperCase(), age: r['Возраст'] || (r['Год рождения'] ? L3('р. ', 'нар. ', 'b. ') + r['Год рождения'] : ''), est: r['Сословие'] || '',
+      from: r['Из (прежний приход)'] || '', to: r['В (новый приход)'] || '', role: r['Роль'] || '', par: r['Родители'] || '', born: r['Место рождения'] || '',
+      s: [r['Лист'] && L3('л. ', 'л. ', 'f. ') + r['Лист'], r['Другие листы']].filter(Boolean).join(', ') };
+    x.words = words([x.name, x.fam, x.rel, x.est, x.place, x.par].join(' '));
+    return x;
+  };
+
   async function setDoc() {
-    const d = cur, inv = d.type === 'inventory', lst = d.type === 'list';
+    const d = cur, inv = d.type === 'inventory', lst = d.type === 'list', cv = d.type === 'conv';
     $('rev-title').textContent = `${pick(d.title)} · ${d.year}${d.asName ? ` · ${L3('здесь записано как', 'тут запісана як', 'recorded here as')} ${pick(d.asName)}` : ''}`;
     /* о документе */
     const pi = d.placeInfo;
@@ -161,9 +172,9 @@
     try { rows = await fromSheet(d, 'Жители', 'ID', d.csv.zhiteli); } catch (e) {}
     if (d !== cur) return;
     rows = rows.filter((r) => inDoc(d, r));
-    recs = rows.map(lst ? shapeList : inv ? shapeInv(d) : shapeRev);
+    recs = rows.map(lst ? shapeList : cv ? shapeConv : inv ? shapeInv(d) : shapeRev);
     itogi = []; fams = []; dvory = [];
-    if (lst) { /* у публикаций — только список */ } else if (!inv) {
+    if (lst || cv) { /* у публикаций и дел о переходе — только список */ } else if (!inv) {
       try { itogi = (await fromSheet(d, 'Итоги', 'Ревизия', d.csv.itogi)).filter((r) => inDoc(d, r)); } catch (e) {}
       try { fams = await fromSheet(d, 'Фамилии', 'Фамилия (норм.)', d.csv.familii); } catch (e) {}
     } else {
@@ -177,6 +188,11 @@
       if (d.households) st.push([L3('дворов (по автору)', 'двароў (паводле аўтара)', 'households (per author)'), fmt(d.households)]);
       $('rstats').innerHTML = st.map(([k, val]) => `<div><dt>${esc(k)}</dt><dd>${val}</dd></div>`).join('');
     }
+    if (cv) {
+      const st = [[L3('человек', 'чалавек', 'people'), fmt(recs.length)], [t('men'), fmt(recs.filter((r) => r.sex === 'М').length)], [t('women'), fmt(recs.filter((r) => r.sex === 'Ж').length)],
+        [L3('семей', 'сем’яў', 'families'), fmt(new Set(recs.map((r) => r.hh).filter(Boolean)).size)]];
+      $('rstats').innerHTML = st.map(([k, val]) => `<div><dt>${esc(k)}</dt><dd>${val}</dd></div>`).join('');
+    }
     const people = recs.filter((r) => !inv || r.main);
     const m = people.filter((r) => r.sex === 'М'), w = people.filter((r) => r.sex === 'Ж');
     const kid = (r) => { const a = num(r.age); return a !== null && a < 15; };
@@ -187,7 +203,7 @@
     st.push(
       [inv ? t('hh') : L3('дворов и семейств', 'двароў і сямействаў', 'households and families'), fmt(units)]);
     if (ages.length) st.push([inv ? L3('ср. возраст (где указан)', 'ср. узрост (дзе пазначаны)', 'avg. age (where given)') : t('avgAge'), String(Math.round(ages.reduce((a, b) => a + b, 0) / ages.length))]);
-    if (!lst) $('rstats').innerHTML = st.map(([k, val]) => `<div><dt>${esc(k)}</dt><dd>${val}</dd></div>`).join('');
+    if (!lst && !cv) $('rstats').innerHTML = st.map(([k, val]) => `<div><dt>${esc(k)}</dt><dd>${val}</dd></div>`).join('');
     /* итоги сказки и сверка */
     $('itogi').hidden = !itogi.length;
     if (itogi.length) {
@@ -250,7 +266,7 @@
   }
 
   function drawTable() {
-    const inv = cur.type === 'inventory', lst = cur.type === 'list';
+    const inv = cur.type === 'inventory', lst = cur.type === 'list', cv = cur.type === 'conv';
     const q = $('rq').value.trim(), cat = $('rcat').value;
     const match = q ? makeMatcher(q) : null;
     const list = recs.filter((r) => (!cat || r.cat === cat) && (!match || match(r.words)));
@@ -260,7 +276,8 @@
     const pages = Math.max(1, Math.ceil(list.length / size));
     if (page >= pages) page = pages - 1;
     const from = page * size;
-    const cols = lst ? [L3('Фамилия', 'Прозвішча', 'Surname'), L3('Имя', 'Імя', 'Name'), L3('Семья и прочее (как у автора)', 'Сям’я і іншае (як у аўтара)', 'Family and other (as given)'), L3('Лист', 'Ліст', 'Folio')]
+    const cols = cv ? [L3('Дата', 'Дата', 'Date'), L3('Имя, отчество, фамилия', 'Імя, імя па бацьку, прозвішча', 'Name'), L3('Отношение', 'Адносіны', 'Relation'), L3('Лет', 'Гадоў', 'Age'), L3('Сословие', 'Саслоўе', 'Estate'), L3('Откуда → куда', 'Адкуль → куды', 'From → to'), L3('Лист', 'Ліст', 'Folio')]
+      : lst ? [L3('Фамилия', 'Прозвішча', 'Surname'), L3('Имя', 'Імя', 'Name'), L3('Семья и прочее (как у автора)', 'Сям’я і іншае (як у аўтара)', 'Family and other (as given)'), L3('Лист', 'Ліст', 'Folio')]
       : inv
       ? [L3('Двор', 'Двор', 'Household'), L3('Как написано', 'Як напісана', 'As written'), L3('Имя и фамилия (польск.)', 'Імя і прозвішча (польск.)', 'Name (Polish form)'), L3('Отношение к главе', 'Адносіны да гаспадара', 'Relation to head'), L3('Лет', 'Гадоў', 'Age'), L3('Лист', 'Ліст', 'Folio')]
       : [L3('Двор', 'Двор', 'Household'), L3('Фамилия (как в сказке)', 'Прозвішча (як у казцы)', 'Surname (as written)'), L3('Имя и отчество', 'Імя і імя па бацьку', 'Name and patronymic'), L3('Родство', 'Сваяцтва', 'Relation'), L3('Лет', 'Гадоў', 'Age'), L3('Год рожд. (расч.)', 'Год нар. (разл.)', 'Born (calc.)'), L3('Польская страница', 'Польская старонка', 'Polish page'), L3('Лист', 'Ліст', 'Folio')];
@@ -273,6 +290,7 @@
       const sx = r.sex === 'М' ? L3('м', 'м', 'm') : r.sex === 'Ж' ? L3('ж', 'ж', 'f') : '';
       const ok = r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : '';
       const hhCell = `<td>${first ? `${esc(r.hh)}<span class="hhn">${esc(inv ? [r.famR, r.cat].filter(Boolean).join(' · ') : r.cat)}</span>` : ''}</td>`;
+      if (cv) return `<tr${first && r.hh ? ' class="head1"' : ''}><td class="nowrap">${esc(r.date || String(cur.year))}</td><td>${esc(r.name)}${r.role && !/^присоедин|^перешедш/.test(r.role) ? `<span class="hhn">${esc(r.role)}</span>` : ''}${r.par ? `<span class="hhn">${esc(L3('родители: ', 'бацькі: ', 'parents: ') + r.par)}${r.born ? ' · ' + esc(r.born) : ''}</span>` : ''}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sx ? (r.age ? ' ' : '') + sx : ''}</td><td style="font-size:13px">${esc(r.est)}</td><td style="font-size:13px">${esc([r.from, r.to].filter(Boolean).join(' → ') || '—')}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
       if (lst) return `<tr><td>${esc(r.fam)}</td><td>${esc(r.name)}${ok}</td><td style="font-size:13.5px">${esc(r.rest)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
       if (inv) return `<tr${first ? ' class="head1"' : ''}>${hhCell}<td class="raw">${esc(r.raw)}</td><td>${esc(r.name)}${ok}</td><td>${esc(r.rel)}${r.info ? `<span class="hhn">${esc(r.info)}</span>` : ''}</td><td class="nowrap">${esc(r.age)}${sx ? (r.age ? ' ' : '') + sx : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
       return `<tr${first ? ' class="head1"' : ''}>${hhCell}<td class="raw">${esc(r.fam)}</td><td>${esc(r.name)}${ok}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sx ? ' ' + sx : ''}</td>${hasPrev ? `<td>${esc([r.prevN && '№ ' + r.prevN, r.agePrev && (/^\d/.test(r.agePrev) ? r.agePrev + ' ' + L3('лет', 'гадоў', 'y.') : r.agePrev), r.out].filter(Boolean).join(' · '))}</td>` : ''}<td class="nowrap">${esc(r.born)}</td><td style="font-size:13px">${esc(r.pl)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;

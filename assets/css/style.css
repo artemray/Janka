@@ -235,6 +235,7 @@ td.nowrap { white-space: nowrap; font-variant-numeric: tabular-nums; }
 /* списки прихожан / исповедные ведомости */
 .lists-head { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
 .lists-head h2 { margin: 0; font: 400 24px var(--serif); }
+.conv-intro { font-size: 13.5px; color: var(--muted); margin: -4px 0 12px; }
 .lstats { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 10px 16px; margin: 0 0 14px; padding: 14px 18px; background: var(--paper); border-radius: 12px; box-shadow: 0 1px 0 var(--line); }
 .lstats div { display: flex; flex-direction: column-reverse; }
 .lstats dt { font-size: 12px; color: var(--muted); }

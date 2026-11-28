@@ -46,9 +46,9 @@
   /* документы деревень: один документ (инвентарь, сказка) может делиться на несколько деревень — грузим его один раз */
   const vdocs = {};
   /* места только из публикаций Анищенко — не грузим их JSON по одному, записи берём одним файлом ниже */
-  await pool(vills.filter((x) => x.page && !(x.revisions || []).every((r) => String(r.key).startsWith('ani-'))), 6, async (vv) => {
+  await pool(vills.filter((x) => x.page && !(x.revisions || []).every((r) => /^(ani|per)-/.test(String(r.key)))), 6, async (vv) => {
     const vd = await loadJSON(`data/villages/${encodeURIComponent(vv.id)}.json`);
-    (vd.docs || []).filter((d) => d.type !== 'list').forEach((d) => { const k = d.csv.zhiteli; (vdocs[k] = vdocs[k] || { d, vs: [] }).vs.push({ vv, d }); });
+    (vd.docs || []).filter((d) => d.type !== 'list' && d.type !== 'conv').forEach((d) => { const k = d.csv.zhiteli; (vdocs[k] = vdocs[k] || { d, vs: [] }).vs.push({ vv, d }); });
   });
   Object.entries(vdocs).forEach(([k, { d, vs }]) => jobs.push({ key: `v:${k}`, local: () => loadCSV(k), sheet: d.sheet && (() => loadSheet(d.sheet, 'Жители', 'ID')),
     make: (rows) => vs.flatMap(({ vv, d: dd }) => { const rr = rows.filter((r) => dd.filter.vals.includes(r[dd.filter.col] || '') && (!dd.filter.year || r['Год'] === dd.filter.year)); return dd.type === 'inventory' ? invRows(vv, dd, rr) : revRows(vv, rr); }) }));
@@ -57,6 +57,15 @@
   jobs.push({ key: 'ani', local: () => loadCSV('data/docs/ani/poisk.csv'), make: (rows) => rows.filter((r) => vById[r['Место (id)']]).map((r) => { const vv = vById[r['Место (id)']];
     return { tp: 'inv', href: `derevnja.html?v=${encodeURIComponent(vv.id)}`, pname: pick(vv.name), date: r['Год'], ok: isChecked(r), a: [r['Фамилия'], r['Имя']].filter(Boolean).join(' '), b: r['Семья и прочее'], c: r['Населённый пункт'], s: r['Лист'] || '',
       words: words([r['Как у автора'], r['Фамилия'], r['Имя']].join(' ')), lw: words(r['Населённый пункт'] || '').concat(pw(vv)) }; }) });
+  /* дела о переходе в православие / католичество: ссылка — на место или на храм */
+  const pById = Object.fromEntries(places.map((x) => [x.id, x]));
+  const perIdx = await loadJSON('data/docs/per/index.json').catch(() => []);
+  perIdx.forEach((x) => jobs.push({ key: `per:${x.key}`, local: () => loadCSV(x.csv), make: (rows) => rows.map((r) => {
+    const vv = vById[(r['Место (id)'] || '').split(' ')[0]], pp = pById[(r['Приход в (id)'] || r['Приход из (id)']).split(' ')[0]];
+    const nm = [r['Имя'], r['Отчество'], r['Фамилия (как записано)']].filter(Boolean).join(' ');
+    return { tp: 'conv', href: vv ? `derevnja.html?v=${encodeURIComponent(vv.id)}` : pp ? `prihod.html?p=${encodeURIComponent(pp.id)}` : '', pname: vv ? pick(vv.name) : pp ? pick(pp.name) : x.shifr,
+      date: r['Дата'] || x.years, ok: false, a: nm, b: [r['Отношение'] !== '—' && r['Отношение'], [r['Из (прежний приход)'], r['В (новый приход)']].filter(Boolean).join(' → ')].filter(Boolean).join(', '), c: r['Населённый пункт'], s: r['Лист'] ? 'л. ' + r['Лист'] : '',
+      words: words([nm, r['Фамилия (норм.)']].join(' ')), lw: words([r['Населённый пункт'], r['Из (прежний приход)'], r['В (новый приход)']].join(' ')).concat(vv ? pw(vv) : []).concat(pp ? pw(pp) : []) }; }) }));
   let done = 0;
   await pool(jobs, 10, async (j) => { parts[j.key] = j.make(await j.local()); done++; if (done % 10 === 0) $('count').textContent = `${t('loading')} ${Math.round(done / jobs.length * 100)}%`; });
   all = flat();
@@ -73,7 +82,7 @@
     const match = q ? makeMatcher(q) : null, mpl = pl ? makeMatcher(pl) : null;
     const hits = all.filter((r) => (!mpl || mpl(r.lw)) && (!match || match(r.words)));
     $('thead').innerHTML = `<tr><th>${esc(t('parish'))}</th><th>${esc(t('type'))}</th><th>${esc(t('date'))}</th><th>${esc(t('person'))}</th><th></th><th></th></tr>`;
-    $('tbody').innerHTML = hits.slice(0, limit).map((r) => `<tr><td><a href="${r.href || `prihod.html?p=${encodeURIComponent(r.pid)}`}">${esc(r.pname)}</a></td><td>${esc(r.tp === 'list' ? t('listW') : r.tp === 'rev' ? (LANG === 'en' ? 'revision' : LANG === 'be' ? 'рэвізія' : 'ревизия') : r.tp === 'inv' ? (LANG === 'en' ? 'inventory' : LANG === 'be' ? 'інвентар' : 'инвентарь') : t(TYPE_KEY[r.tp]))}</td><td class="nowrap">${esc(fmtDate(r.date))}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.a)}</td><td>${esc([r.b, r.c].filter(Boolean).join(' · '))}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
+    $('tbody').innerHTML = hits.slice(0, limit).map((r) => `<tr><td>${r.href === '' ? esc(r.pname) : `<a href="${r.href || `prihod.html?p=${encodeURIComponent(r.pid)}`}">${esc(r.pname)}</a>`}</td><td>${esc(r.tp === 'conv' ? (LANG === 'en' ? 'conversion' : LANG === 'be' ? 'пераход' : 'переход') : r.tp === 'list' ? t('listW') : r.tp === 'rev' ? (LANG === 'en' ? 'revision' : LANG === 'be' ? 'рэвізія' : 'ревизия') : r.tp === 'inv' ? (LANG === 'en' ? 'inventory' : LANG === 'be' ? 'інвентар' : 'инвентарь') : t(TYPE_KEY[r.tp]))}</td><td class="nowrap">${esc(fmtDate(r.date))}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.a)}</td><td>${esc([r.b, r.c].filter(Boolean).join(' · '))}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
     $('more').innerHTML = hits.length > limit ? `<button type="button">${esc(t('showMore'))}</button>` : '';
     const mb = $('more').querySelector('button'); if (mb) mb.addEventListener('click', () => { limit += 200; run(); });
     $('count').textContent = t('shown').replace('%', Math.min(limit, hits.length).toLocaleString('ru-RU')).replace('#', hits.length.toLocaleString('ru-RU'));

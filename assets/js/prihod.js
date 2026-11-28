@@ -83,6 +83,46 @@
     });
   }
 
+  /* дела о переходе в православие / католичество, где упомянут этот храм */
+  if (data.conv && data.conv.length) drawConv();
+  async function drawConv() {
+    const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
+    let idx = [], vills = [];
+    try { [idx, vills] = await Promise.all([loadJSON('data/docs/per/index.json'), loadJSON('data/villages.json').catch(() => [])]); } catch (e) { return; }
+    const vb = Object.fromEntries(vills.map((x) => [x.id, x]));
+    const dd = idx.filter((x) => data.conv.includes(x.key));
+    const rows = (await Promise.all(dd.map(async (x) => { try { return (await loadCSV(x.csv)).map((r) => ({ r, x })); } catch (e) { return []; } }))).flat()
+      .filter(({ r }) => (r['Приход из (id)'] + ' ' + r['Приход в (id)']).split(' ').includes(id))
+      .map(({ r, x }) => {
+        const inn = r['Приход в (id)'].split(' ').includes(id);
+        const o = { x, r, inn, name: [r['Имя'], r['Отчество'], r['Фамилия (как записано)']].filter(Boolean).join(' '), rel: r['Отношение'] === '—' ? '' : r['Отношение'],
+          age: r['Возраст'] || (r['Год рождения'] ? L3('р. ', 'нар. ', 'b. ') + r['Год рождения'] : ''), sex: (r['Пол'] || '').toUpperCase(),
+          place: [r['Тип НП'], r['Населённый пункт']].filter(Boolean).join(' '), vid: (r['Место (id)'] || '').split(' ')[0], est: r['Сословие'] };
+        o.words = words([o.name, r['Фамилия (норм.)'], o.rel, o.place, o.est].join(' '));
+        return o;
+      });
+    if (!rows.length) return;
+    $('conv-sec').hidden = false;
+    $('conv-title').textContent = L3('Переход в другое вероисповедание', 'Пераход у іншае веравызнанне', 'Change of denomination');
+    const nIn = rows.filter((o) => o.inn).length, nOut = rows.length - nIn;
+    $('conv-intro').textContent = L3(`Люди из дел о переходе в православие и католичество (${dd.map((x) => x.shifr).join(', ')}), связанные с этим храмом: `, `Людзі са спраў аб пераходзе ў праваслаўе і каталіцтва (${dd.map((x) => x.shifr).join(', ')}), звязаныя з гэтым храмам: `, `People from the conversion files (${dd.map((x) => x.shifr).join(', ')}) connected with this church: `)
+      + [nIn && L3(`${nIn} — перешли сюда`, `${nIn} — перайшлі сюды`, `${nIn} joined it`), nOut && L3(`${nOut} — перешли отсюда`, `${nOut} — перайшлі адсюль`, `${nOut} left it`)].filter(Boolean).join(', ') + '.';
+    $('cq').placeholder = t('searchPh'); $('cq-label').textContent = t('searchPh');
+    const H = [L3('Дело · год', 'Справа · год', 'File · year'), L3('Имя, отчество, фамилия', 'Імя, імя па бацьку, прозвішча', 'Name'), L3('Отношение', 'Адносіны', 'Relation'), L3('Лет', 'Гадоў', 'Age'), L3('Откуда', 'Адкуль', 'From'), L3('Переход', 'Пераход', 'Change'), L3('Лист', 'Ліст', 'Folio')];
+    $('cthead').innerHTML = `<tr>${H.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
+    const draw = () => {
+      const q = $('cq').value.trim(), m = q ? makeMatcher(q) : null;
+      const list = rows.filter((o) => !m || m(o.words));
+      $('ctbody').innerHTML = list.map((o) => { const sx = o.sex === 'М' ? L3('м', 'м', 'm') : o.sex === 'Ж' ? L3('ж', 'ж', 'f') : ''; const v = o.vid && vb[o.vid];
+        return `<tr><td class="nowrap" style="font-size:12.5px">${esc(o.x.shifr)}<span class="hhn">${esc(o.r['Дата'] || o.x.years)}</span></td><td>${esc(o.name)}</td><td>${esc(o.rel)}</td><td class="nowrap">${esc(o.age)}${sx ? (o.age ? ' ' : '') + sx : ''}</td>
+          <td>${v ? `<a href="derevnja.html?v=${encodeURIComponent(v.id)}">${esc(o.place)}</a>` : esc(o.place)}${o.est ? `<span class="hhn">${esc(o.est)}</span>` : ''}</td>
+          <td style="font-size:13px">${esc([o.r['Из (прежний приход)'], o.r['В (новый приход)']].filter(Boolean).join(' → '))}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(o.r['Лист'] ? L3('л. ', 'л. ', 'f. ') + o.r['Лист'] : '')}</td></tr>`; }).join('') || `<tr><td colspan="7" class="empty">${esc(t('notFound'))}</td></tr>`;
+      $('ccount').textContent = t('shown').replace('%', list.length.toLocaleString('ru-RU')).replace('#', rows.length.toLocaleString('ru-RU'));
+    };
+    let tm; $('cq').addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(draw, 200); });
+    draw();
+  }
+
   /* списки прихожан / исповедные ведомости (если есть) */
   if (data.lists && data.lists.length) await drawLists();
   if (!data.records) { $('no-index').hidden = false; $('no-index').textContent = data.lists && data.lists.length ? t('noMetrics') : t('noIndex'); return; }

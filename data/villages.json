@@ -1995,6 +1995,51 @@
     "households": 48,
     "m": 158,
     "f": 121
+   },
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -2081,6 +2126,21 @@
     "households": 35,
     "m": 101,
     "f": 90
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -2227,6 +2287,66 @@
     "households": 3,
     "m": 9,
     "f": 7
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 42,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-32571",
+    "year": 1868,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1868",
+     "be": "перах. 1868",
+     "en": "conv. 1868"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-1781-16-340",
+    "year": 1905,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1905",
+     "be": "перах. 1905",
+     "en": "conv. 1905"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -2606,6 +2726,21 @@
     "households": 10,
     "m": 13,
     "f": 1
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -3315,6 +3450,21 @@
     "households": 29,
     "m": 28,
     "f": 1
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -4014,6 +4164,21 @@
     "households": 27,
     "m": 35,
     "f": 3
+   },
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -6314,6 +6479,21 @@
     "households": 6,
     "m": 11,
     "f": 0
+   },
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -7696,6 +7876,21 @@
     "households": 2,
     "m": 2,
     "f": 0
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -9174,6 +9369,36 @@
     "households": 48,
     "m": 45,
     "f": 4
+   },
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -9559,6 +9784,51 @@
     "households": 18,
     "m": 77,
     "f": 57
+   },
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-1781-16-340",
+    "year": 1905,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1905",
+     "be": "перах. 1905",
+     "en": "conv. 1905"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -9645,6 +9915,51 @@
     "households": 5,
     "m": 22,
     "f": 19
+   },
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 39,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-32571",
+    "year": 1868,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1868",
+     "be": "перах. 1868",
+     "en": "conv. 1868"
+    },
+    "state": "indexed",
+    "n": 17,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -9721,6 +10036,36 @@
     "households": 6,
     "m": 25,
     "f": 24
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 46,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-32571",
+    "year": 1868,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1868",
+     "be": "перах. 1868",
+     "en": "conv. 1868"
+    },
+    "state": "indexed",
+    "n": 27,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -9781,6 +10126,21 @@
     "households": 3,
     "m": 16,
     "f": 6
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -9867,6 +10227,36 @@
     "households": 2,
     "m": 8,
     "f": 6
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-32571",
+    "year": 1868,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1868",
+     "be": "перах. 1868",
+     "en": "conv. 1868"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -9913,6 +10303,36 @@
     "households": 1,
     "m": 1,
     "f": 0
+   },
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -10063,6 +10483,21 @@
     "households": 2,
     "m": 3,
     "f": 7
+   },
+   {
+    "key": "per-1781-16-340",
+    "year": 1905,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1905",
+     "be": "перах. 1905",
+     "en": "conv. 1905"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -10093,6 +10528,21 @@
     "households": 1,
     "m": 6,
     "f": 2
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -12149,6 +12599,21 @@
     "households": 7,
     "m": null,
     "f": null
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -12183,6 +12648,21 @@
     "state": "indexed",
     "n": 3,
     "households": 3,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
     "m": null,
     "f": null
    }
@@ -17675,6 +18155,21 @@
     "households": 28,
     "m": null,
     "f": null
+   },
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
    }
   ],
   "page": true,
@@ -17889,6 +18384,36 @@
     "state": "indexed",
     "n": 32,
     "households": 53,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
     "m": null,
     "f": null
    }
@@ -20608,5 +21133,2965 @@
   "page": true,
   "alt": "Концевичи Концавічы Koncavičy",
   "src": "ani"
+ },
+ {
+  "id": "nialidavicy",
+  "name": {
+   "ru": "Нелидовичи",
+   "be": "Нялідавічы",
+   "en": "Nialidavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.03306,
+  "lng": 27.502935,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Нелидовичи Нялідавічы Nialidavičy",
+  "src": "per"
+ },
+ {
+  "id": "sielisca",
+  "name": {
+   "ru": "Селище",
+   "be": "Селішча",
+   "en": "Sielišča"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 54.199162,
+  "lng": 28.785379,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Селище Селішча Sielišča",
+  "src": "per"
+ },
+ {
+  "id": "valucina",
+  "name": {
+   "ru": "Валутино",
+   "be": "Валуціна",
+   "en": "Valucina"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.786375,
+  "lng": 27.111145,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Волутила Валутино Валуціна Vałucina Valucina",
+  "src": "per"
+ },
+ {
+  "id": "suchadoly",
+  "name": {
+   "ru": "Суходолы",
+   "be": "Сухадолы",
+   "en": "Suchadoły"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.71274,
+  "lng": 27.424009,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Суходолы Сухадолы Suchadoły",
+  "src": "per"
+ },
+ {
+  "id": "malyja-harochaviscy",
+  "name": {
+   "ru": "Малые Гороховищи",
+   "be": "Малыя Гарохавішчы",
+   "en": "Małyja Harochaviščy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.623382,
+  "lng": 27.421416,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Гороховище Малые Гороховищи Малыя Гарохавішчы Małyja Harochaviščy",
+  "src": "per"
+ },
+ {
+  "id": "dabryniova",
+  "name": {
+   "ru": "Добринёво",
+   "be": "Дабрынёва",
+   "en": "Dabryniova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.629136,
+  "lng": 27.36626,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Добринево Добринёво Дабрынёва Dabryniova",
+  "src": "per"
+ },
+ {
+  "id": "klacki",
+  "name": {
+   "ru": "Клочки",
+   "be": "Клачкі",
+   "en": "Kłački"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.600708,
+  "lng": 27.075874,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Клочки Клачкі Kłački",
+  "src": "per"
+ },
+ {
+  "id": "alaksandrava",
+  "name": {
+   "ru": "Александрово",
+   "be": "Аляксандрава",
+   "en": "Aliaksandrava"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 53.698327,
+  "lng": 26.815397,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Александрово Аляксандрава Alaksandrava Aliaksandrava",
+  "src": "per"
+ },
+ {
+  "id": "tonava",
+  "name": {
+   "ru": "Тоново",
+   "be": "Тонава",
+   "en": "Tonava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.722685,
+  "lng": 26.770662,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 14,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Тоново Тонава Tonava",
+  "src": "per"
+ },
+ {
+  "id": "dziauhi",
+  "name": {
+   "ru": "Дявги",
+   "be": "Дзяўгі",
+   "en": "Dziaŭhi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.741425,
+  "lng": 26.82514,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 25,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дзявги Дявги Дзяўгі Dziaŭhi",
+  "src": "per"
+ },
+ {
+  "id": "slabodka",
+  "name": {
+   "ru": "Слободка",
+   "be": "Слабодка",
+   "en": "Słabodka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.773598,
+  "lng": 26.773166,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   },
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Слободка Слабодка Słabodka",
+  "src": "per"
+ },
+ {
+  "id": "litva",
+  "name": {
+   "ru": "Литва",
+   "be": "Літва",
+   "en": "Litva"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.77619,
+  "lng": 26.8069,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Литва Літва Litva",
+  "src": "per"
+ },
+ {
+  "id": "sapucievicy",
+  "name": {
+   "ru": "Сапутевичи",
+   "be": "Сапуцевічы",
+   "en": "Sapucievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.799635,
+  "lng": 26.786294,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Сапутевичи Сапуцевічы Sapucievičy",
+  "src": "per"
+ },
+ {
+  "id": "zapolcy",
+  "name": {
+   "ru": "Запольцы",
+   "be": "Запольцы",
+   "en": "Zapolcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.74494,
+  "lng": 26.78956,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41742",
+    "year": 1865,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1865",
+     "be": "перах. 1865",
+     "en": "conv. 1865"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Запольцы Zapolcy",
+  "src": "per"
+ },
+ {
+  "id": "starasielle",
+  "name": {
+   "ru": "Староселье",
+   "be": "Стараселле",
+   "en": "Starasiełle"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 51.874767,
+  "lng": 29.202238,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Староселье Стараселле Starasiełle",
+  "src": "per"
+ },
+ {
+  "id": "kustounica",
+  "name": {
+   "ru": "Кустовница",
+   "be": "Кустоўніца",
+   "en": "Kustoŭnica"
+  },
+  "kind": {
+   "ru": "околица",
+   "be": "ваколіца",
+   "en": "hamlet"
+  },
+  "lat": 51.99306,
+  "lng": 29.32833,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Кустовница Кустоўніца Kustoŭnica посёлок Криничный (жители переселены в 1978) пасёлак Крынічны (жыхары перасялены ў 1978) Kryničny settlement (residents moved in 1978)",
+  "src": "per",
+  "nameNow": {
+   "ru": "посёлок Криничный (жители переселены в 1978)",
+   "be": "пасёлак Крынічны (жыхары перасялены ў 1978)",
+   "en": "Kryničny settlement (residents moved in 1978)"
+  }
+ },
+ {
+  "id": "luskava",
+  "name": {
+   "ru": "Лусково",
+   "be": "Лускава",
+   "en": "Łuskava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.090347,
+  "lng": 27.550905,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Лусков Лусково Лускава Łuskava",
+  "src": "per"
+ },
+ {
+  "id": "karaliscavicy",
+  "name": {
+   "ru": "Королищевичи",
+   "be": "Каралішчавічы",
+   "en": "Karališčavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.799377,
+  "lng": 27.690208,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Королищевичи Каралішчавічы Karališčavičy",
+  "src": "per"
+ },
+ {
+  "id": "panizany",
+  "name": {
+   "ru": "Понижаны",
+   "be": "Паніжаны",
+   "en": "Panižany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.856809,
+  "lng": 27.331397,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Понижаны Паніжаны Panižany",
+  "src": "per"
+ },
+ {
+  "id": "voziera",
+  "name": {
+   "ru": "Озеро",
+   "be": "Возера",
+   "en": "Voziera"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 53.630646,
+  "lng": 27.452829,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Озеро Возера Voziera",
+  "src": "per"
+ },
+ {
+  "id": "zascienak-kala-haradzisca",
+  "name": {
+   "ru": "Застенок у Городища",
+   "be": "Засценак каля Гарадзішча",
+   "en": "Zascienak near Haradzišča"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.826757,
+  "lng": 27.319373,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Застенок Застенок у Городища Засценак каля Гарадзішча Zascienak kala Haradzišča Zascienak near Haradzišča",
+  "src": "per"
+ },
+ {
+  "id": "sopkauscyna",
+  "name": {
+   "ru": "Сопковщина",
+   "be": "Сопкаўшчына",
+   "en": "Sopkaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.78739,
+  "lng": 26.868998,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Сопковщизна Сопковщина Сопкаўшчына Sopkaŭščyna",
+  "src": "per"
+ },
+ {
+  "id": "bahusova",
+  "name": {
+   "ru": "Богушово",
+   "be": "Багушова",
+   "en": "Bahušova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.832014,
+  "lng": 27.308353,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Богушово Багушова Bahušova",
+  "src": "per"
+ },
+ {
+  "id": "mikalajeuscyna",
+  "name": {
+   "ru": "Миколаевщина",
+   "be": "Мікалаеўшчына",
+   "en": "Mikałajeŭščyna"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 53.405742,
+  "lng": 26.837928,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 68,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Николаевщина Миколаевщина Мікалаеўшчына Mikałajeŭščyna",
+  "src": "per"
+ },
+ {
+  "id": "hniecki",
+  "name": {
+   "ru": "Гнетьки",
+   "be": "Гнецькі",
+   "en": "Hniećki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.68495,
+  "lng": 26.83059,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Гноцки Гнетьки Гнецькі Hniećki",
+  "src": "per"
+ },
+ {
+  "id": "valouniki",
+  "name": {
+   "ru": "Воловники",
+   "be": "Валоўнікі",
+   "en": "Vałoŭniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.773221,
+  "lng": 27.00161,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Воловники Валоўнікі Vałoŭniki",
+  "src": "per"
+ },
+ {
+  "id": "jablonauka",
+  "name": {
+   "ru": "Яблоновка",
+   "be": "Яблонаўка",
+   "en": "Jabłonaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.52273,
+  "lng": 26.82818,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Яблоновка Яблонаўка Jabłonaŭka",
+  "src": "per"
+ },
+ {
+  "id": "spilki",
+  "name": {
+   "ru": "Шпильки",
+   "be": "Шпількі",
+   "en": "Špilki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.766793,
+  "lng": 27.20425,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Шпильки Шпількі Špilki",
+  "src": "per"
+ },
+ {
+  "id": "laparavicy",
+  "name": {
+   "ru": "Лапоровичи",
+   "be": "Лапаравічы",
+   "en": "Łaparavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.00209,
+  "lng": 27.382219,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 31,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Лапаровичи Лапоровичи Лапаравічы Łaparavičy",
+  "src": "per"
+ },
+ {
+  "id": "sialec",
+  "name": {
+   "ru": "Селец",
+   "be": "Сялец",
+   "en": "Sialec"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.02698,
+  "lng": 27.37913,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Селец Сялец Sialec",
+  "src": "per"
+ },
+ {
+  "id": "dauzany",
+  "name": {
+   "ru": "Должаны",
+   "be": "Даўжаны",
+   "en": "Daŭžany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.028717,
+  "lng": 27.204657,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Довоканы Должаны Даўжаны Daŭžany",
+  "src": "per"
+ },
+ {
+  "id": "kirsy",
+  "name": {
+   "ru": "Кирши",
+   "be": "Кіршы",
+   "en": "Kiršy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.005272,
+  "lng": 27.242591,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Кирши Кіршы Kiršy",
+  "src": "per"
+ },
+ {
+  "id": "haradzisca",
+  "name": {
+   "ru": "Городище",
+   "be": "Гарадзішча",
+   "en": "Haradzišča"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 53.831197,
+  "lng": 27.335865,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Городище Гарадзішча Haradzišča",
+  "src": "per"
+ },
+ {
+  "id": "krycniki",
+  "name": {
+   "ru": "Кричники",
+   "be": "Крычнікі",
+   "en": "Kryčniki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": 53.838734,
+  "lng": 27.290947,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Кричники Крычнікі Kryčniki",
+  "src": "per"
+ },
+ {
+  "id": "laukouscyna-2",
+  "name": {
+   "ru": "Левковщина",
+   "be": "Ляўкоўшчына",
+   "en": "Laŭkoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.733987,
+  "lng": 26.697237,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Левковцы Левковщина Ляўкоўшчына Laŭkoŭščyna",
+  "src": "per"
+ },
+ {
+  "id": "krystafova",
+  "name": {
+   "ru": "Крыштафово",
+   "be": "Крыштафова",
+   "en": "Kryštafova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.810768,
+  "lng": 27.19734,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Криштофово Крыштафово Крыштафова Kryštafova",
+  "src": "per"
+ },
+ {
+  "id": "padzierycy",
+  "name": {
+   "ru": "Падеричи",
+   "be": "Падзерычы",
+   "en": "Padzieryčy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.834805,
+  "lng": 26.932549,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Падзеричи Падеричи Падзерычы Padzieryčy",
+  "src": "per"
+ },
+ {
+  "id": "virlavicy",
+  "name": {
+   "ru": "Вирловичи",
+   "be": "Вірлавічы",
+   "en": "Virłavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.84872,
+  "lng": 26.8529,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Вирловичи Вірлавічы Virłavičy",
+  "src": "per"
+ },
+ {
+  "id": "atcedka",
+  "name": {
+   "ru": "Отцедка",
+   "be": "Атцэдка",
+   "en": "Atcedka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.525061,
+  "lng": 26.838982,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Отцедка Атцэдка Atcedka",
+  "src": "per"
+ },
+ {
+  "id": "navasady",
+  "name": {
+   "ru": "Новосады",
+   "be": "Навасады",
+   "en": "Navasady"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 53.802849,
+  "lng": 27.158022,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Новосады Навасады Navasady",
+  "src": "per"
+ },
+ {
+  "id": "kasilavicy",
+  "name": {
+   "ru": "Касиловичи",
+   "be": "Касілавічы",
+   "en": "Kasiłavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.658892,
+  "lng": 27.046891,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Касиловичи Касілавічы Kasiłavičy",
+  "src": "per"
+ },
+ {
+  "id": "kosina",
+  "name": {
+   "ru": "Косино",
+   "be": "Косіна",
+   "en": "Kosina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.126007,
+  "lng": 27.953018,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Косино Косіна Kosina",
+  "src": "per"
+ },
+ {
+  "id": "dulicy",
+  "name": {
+   "ru": "Дуличи",
+   "be": "Дулічы",
+   "en": "Duličy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.872602,
+  "lng": 27.164348,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дуличи Дулічы Duličy",
+  "src": "per"
+ },
+ {
+  "id": "lachauscyna",
+  "name": {
+   "ru": "Ляховщина",
+   "be": "Ляхаўшчына",
+   "en": "Lachaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.926525,
+  "lng": 27.25696,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Ляховщизна Ляховщина Ляхаўшчына Lachaŭščyna",
+  "src": "per"
+ },
+ {
+  "id": "pcic",
+  "name": {
+   "ru": "Птичь",
+   "be": "Пціч",
+   "en": "Pcič"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.86245,
+  "lng": 27.323509,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Птич Птичь Пціч Pcič",
+  "src": "per"
+ },
+ {
+  "id": "dudauka",
+  "name": {
+   "ru": "Дудовка",
+   "be": "Дудаўка",
+   "en": "Dudaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.853256,
+  "lng": 27.335681,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дудовка Дудаўка Dudaŭka",
+  "src": "per"
+ },
+ {
+  "id": "kacyna",
+  "name": {
+   "ru": "Качино",
+   "be": "Качына",
+   "en": "Kačyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.942959,
+  "lng": 27.376018,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Качин Качино Качына Kačyna",
+  "src": "per"
+ },
+ {
+  "id": "chaciezyna",
+  "name": {
+   "ru": "Хатежино",
+   "be": "Хацежына",
+   "en": "Chaciežyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.91068,
+  "lng": 27.30686,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Хотежин Хатежино Хацежына Chaciežyna",
+  "src": "per"
+ },
+ {
+  "id": "mikulina",
+  "name": {
+   "ru": "Микулино",
+   "be": "Мікуліна",
+   "en": "Mikulina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.887127,
+  "lng": 27.123312,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Микулино Мікуліна Mikulina",
+  "src": "per"
+ },
+ {
+  "id": "hajisca-2",
+  "name": {
+   "ru": "Гаище",
+   "be": "Гаішча",
+   "en": "Hajišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.882565,
+  "lng": 27.241167,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Гаище Гаішча Hajišča",
+  "src": "per"
+ },
+ {
+  "id": "sienica",
+  "name": {
+   "ru": "Сеница",
+   "be": "Сеніца",
+   "en": "Sienica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.823878,
+  "lng": 27.527015,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Сеница Сеніца Sienica",
+  "src": "per"
+ },
+ {
+  "id": "malinauka",
+  "name": {
+   "ru": "Малиновка",
+   "be": "Малінаўка",
+   "en": "Malinaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.841529,
+  "lng": 27.457644,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Малиновка Малінаўка Malinaŭka",
+  "src": "per"
+ },
+ {
+  "id": "bradok",
+  "name": {
+   "ru": "Бродок",
+   "be": "Брадок",
+   "en": "Bradok"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.098309,
+  "lng": 27.68375,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41749",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Бродок Брадок Bradok",
+  "src": "per"
+ },
+ {
+  "id": "palonka",
+  "name": {
+   "ru": "Полонка",
+   "be": "Палонка",
+   "en": "Pałonka"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 53.143485,
+  "lng": 25.724677,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Полонка Палонка Pałonka",
+  "src": "per"
+ },
+ {
+  "id": "stankava",
+  "name": {
+   "ru": "Станьково",
+   "be": "Станькава",
+   "en": "Stańkava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.628817,
+  "lng": 27.231537,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Станьково / Койданов Станьково Станькава Stańkava",
+  "src": "per"
+ },
+ {
+  "id": "kojdanava-2",
+  "name": {
+   "ru": "Койданово",
+   "be": "Койданава",
+   "en": "Kojdanava"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 53.685215,
+  "lng": 27.131454,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Станьково / Койданов Дзержинск Дзяржынск Dziaržynsk Койданово Койданава Kojdanava",
+  "src": "per",
+  "nameNow": {
+   "ru": "Дзержинск",
+   "be": "Дзяржынск",
+   "en": "Dziaržynsk"
+  }
+ },
+ {
+  "id": "slabada-2",
+  "name": {
+   "ru": "Слобода",
+   "be": "Слабада",
+   "en": "Słabada"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.05599,
+  "lng": 27.33218,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Слобода Слабада Słabada",
+  "src": "per"
+ },
+ {
+  "id": "zacan",
+  "name": {
+   "ru": "Зацень",
+   "be": "Зацань",
+   "en": "Zacań"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.973645,
+  "lng": 27.507088,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Зацень Зацань Zacań",
+  "src": "per"
+ },
+ {
+  "id": "svidna",
+  "name": {
+   "ru": "Свидно",
+   "be": "Свідна",
+   "en": "Svidna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.188447,
+  "lng": 27.978122,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Свидна Свидно Свідна Svidna",
+  "src": "per"
+ },
+ {
+  "id": "babrujsk",
+  "name": {
+   "ru": "Бобруйск",
+   "be": "Бабруйск",
+   "en": "Babrujsk"
+  },
+  "kind": {
+   "ru": "город",
+   "be": "горад",
+   "en": "town"
+  },
+  "lat": 53.144968,
+  "lng": 29.228121,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Бобруйск Бабруйск Babrujsk",
+  "src": "per"
+ },
+ {
+  "id": "nabarouscyna",
+  "name": {
+   "ru": "Наборовщина",
+   "be": "Набароўшчына",
+   "en": "Nabaroŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.844245,
+  "lng": 26.840562,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Наборовщина Набароўшчына Nabaroŭščyna",
+  "src": "per"
+ },
+ {
+  "id": "babrouniki",
+  "name": {
+   "ru": "Бобровники",
+   "be": "Баброўнікі",
+   "en": "Babroŭniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.92235,
+  "lng": 26.90294,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Бобровники Баброўнікі Babroŭniki",
+  "src": "per"
+ },
+ {
+  "id": "makasicy",
+  "name": {
+   "ru": "Макасичи",
+   "be": "Макасічы",
+   "en": "Makasičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.91884,
+  "lng": 26.86621,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Макасичи Макасічы Makasičy",
+  "src": "per"
+ },
+ {
+  "id": "kurhany",
+  "name": {
+   "ru": "Курганы",
+   "be": "Курганы",
+   "en": "Kurhany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.014364,
+  "lng": 27.747368,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Курган Курганы Kurhany",
+  "src": "per"
+ },
+ {
+  "id": "karalou-stan",
+  "name": {
+   "ru": "Королёв Стан",
+   "be": "Каралёў Стан",
+   "en": "Karaloŭ Stan"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.986676,
+  "lng": 27.795727,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Королев Стан Королёв Стан Каралёў Стан Karaloŭ Stan",
+  "src": "per"
+ },
+ {
+  "id": "kaplicy",
+  "name": {
+   "ru": "Капличи",
+   "be": "Каплічы",
+   "en": "Kapličy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.912086,
+  "lng": 27.241438,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Капличи Каплічы Kapličy",
+  "src": "per"
+ },
+ {
+  "id": "maslavicy",
+  "name": {
+   "ru": "Масловичи",
+   "be": "Маславічы",
+   "en": "Masłavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.097988,
+  "lng": 27.501413,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Масловичи Маславічы Masłavičy",
+  "src": "per"
+ },
+ {
+  "id": "krosyn",
+  "name": {
+   "ru": "Крошин",
+   "be": "Крошын",
+   "en": "Krošyn"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.198562,
+  "lng": 26.155819,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Крошин Крошын Krošyn",
+  "src": "per"
+ },
+ {
+  "id": "chaciaz",
+  "name": {
+   "ru": "Хотяж",
+   "be": "Хацяж",
+   "en": "Chaciaž"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.8566,
+  "lng": 26.2196,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Хотяжи Хотяж Хацяж Chaciaž",
+  "src": "per"
+ },
+ {
+  "id": "navahrudak",
+  "name": {
+   "ru": "Новогрудок",
+   "be": "Навагрудак",
+   "en": "Navahrudak"
+  },
+  "kind": {
+   "ru": "город",
+   "be": "горад",
+   "en": "town"
+  },
+  "lat": 53.594249,
+  "lng": 25.821634,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Новогрудок Навагрудак Navahrudak",
+  "src": "per"
+ },
+ {
+  "id": "padstaryny",
+  "name": {
+   "ru": "Подстарины",
+   "be": "Падстарыны",
+   "en": "Padstaryny"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.218477,
+  "lng": 25.922712,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Подстарини Подстарины Падстарыны Padstaryny",
+  "src": "per"
+ },
+ {
+  "id": "malaja-lotva",
+  "name": {
+   "ru": "Малая Лотва",
+   "be": "Малая Лотва",
+   "en": "Małaja Łotva"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.040984,
+  "lng": 26.254661,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Малая Лотва Małaja Łotva часть Ляховичей частка Ляхавіч part of Liachavičy",
+  "src": "per",
+  "nameNow": {
+   "ru": "часть Ляховичей",
+   "be": "частка Ляхавіч",
+   "en": "part of Liachavičy"
+  }
+ },
+ {
+  "id": "damasevicy",
+  "name": {
+   "ru": "Домашевичи",
+   "be": "Дамашэвічы",
+   "en": "Damaševičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.190915,
+  "lng": 25.949565,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Домашевичи Дамашэвічы Damaševičy",
+  "src": "per"
+ },
+ {
+  "id": "tartaki",
+  "name": {
+   "ru": "Тартаки",
+   "be": "Тартакі",
+   "en": "Tartaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.022835,
+  "lng": 25.72825,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Тартак Тартаки Тартакі Tartaki",
+  "src": "per"
+ },
+ {
+  "id": "zydavicy",
+  "name": {
+   "ru": "Жидовичи",
+   "be": "Жыдавічы",
+   "en": "Žydavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.768756,
+  "lng": 26.87394,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Жидовичи Жыдавічы Žydavičy",
+  "src": "per"
+ },
+ {
+  "id": "daunarscyna",
+  "name": {
+   "ru": "Довнарщина",
+   "be": "Даўнаршчына",
+   "en": "Daŭnarščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.609788,
+  "lng": 26.85047,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Довнаровщина Довнарщина Даўнаршчына Daŭnarščyna",
+  "src": "per"
+ },
+ {
+  "id": "darahabyl",
+  "name": {
+   "ru": "Дорогобыль",
+   "be": "Дарагабыль",
+   "en": "Darahabyl"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.237747,
+  "lng": 25.948355,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Дорогобыш Дорогобыль Дарагабыль Darahabyl",
+  "src": "per"
+ },
+ {
+  "id": "zarabilovicy",
+  "name": {
+   "ru": "Жеребиловичи",
+   "be": "Жарабіловічы",
+   "en": "Žarabiłavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.094048,
+  "lng": 25.746503,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-136-1-41750",
+    "year": 1866,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1866",
+     "be": "перах. 1866",
+     "en": "conv. 1866"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Жеребиловичи Сосновая Сасновая Sasnovaja Жарабіловічы Žarabiłavičy",
+  "src": "per",
+  "nameNow": {
+   "ru": "Сосновая",
+   "be": "Сасновая",
+   "en": "Sasnovaja"
+  }
+ },
+ {
+  "id": "sula",
+  "name": {
+   "ru": "Сула",
+   "be": "Сула",
+   "en": "Suła"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.74476,
+  "lng": 26.875934,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-1781-16-340",
+    "year": 1905,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1905",
+     "be": "перах. 1905",
+     "en": "conv. 1905"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Сула Suła",
+  "src": "per"
+ },
+ {
+  "id": "hryckauscyna",
+  "name": {
+   "ru": "Грицковщина",
+   "be": "Грыцкаўшчына",
+   "en": "Hryckaŭščyna"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "manor farm"
+  },
+  "lat": 53.707691,
+  "lng": 27.037609,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "per-1781-16-340",
+    "year": 1905,
+    "kind": "conv",
+    "label": {
+     "ru": "перех. 1905",
+     "be": "перах. 1905",
+     "en": "conv. 1905"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": null,
+    "m": null,
+    "f": null
+   }
+  ],
+  "page": true,
+  "alt": "Грицковщина Грыцкаўшчына Hryckaŭščyna",
+  "src": "per"
  }
 ]

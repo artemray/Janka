@@ -39,7 +39,7 @@ for f in sorted(glob.glob(R + 'data/villages/*.json')):
     j = json.load(open(f, encoding='utf-8'))
     for d in j.get('docs', []):
         folder = d['csv']['zhiteli'].split('/')[2]
-        g = 'ani' if folder == 'ani' else d['title']['ru']
+        g = folder if folder in ('ani', 'per') else d['title']['ru']
         e = G.setdefault(g, {'folders': set(), 'title': d['title'], 'years': set(), 'places': {}, 'n': 0, 'code': (d.get('sources') or [{}])[0].get('code', '')})
         e['folders'].add(folder); e['years'].add(str(d['year']))
         rv = next((r for r in V.get(j['id'], {}).get('revisions', []) if r.get('key') == d['key'] or (r.get('key', '').startswith(d['key']) and str(r.get('year')) == str(d['year']))), None)
@@ -50,6 +50,9 @@ for g, e in G.items():
     if g == 'ani':
         title = {'ru': 'Публикации Е. К. Анищенко: инвентари и списки', 'be': 'Публікацыі Я. К. Анішчанкі: інвентары і спісы', 'en': 'Publications by Yevgeny Anishchenko: inventories and lists'}
         href = 'index.html#villages'; code = {'ru': 'НИАБ, ЛГИА', 'be': 'НГАБ, ЛДГА', 'en': 'NHAB, LSHA'}
+    elif g == 'per':
+        title = {'ru': f'Дела о переходе в православие и католичество, {yr}', 'be': f'Справы аб пераходзе ў праваслаўе і каталіцтва, {yr}', 'en': f'Files on conversion to Orthodoxy and Catholicism, {yr}'}
+        href = 'derevnja.html?v=' + max(e['places'], key=e['places'].get); code = {'ru': 'НИАБ', 'be': 'НГАБ', 'en': 'NHAB'}
     else:
         t = e['title']; title = {l: f'{short(t[l])}, {yr}' for l in t}
         href = 'derevnja.html?v=' + max(e['places'], key=e['places'].get); code = {l: short(e['code']) for l in t}
