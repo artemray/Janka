@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Аккаунт — Янка | Janka</title>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=20261128zb">
+</head>
+<body>
+<header id="site-head" class="site-head wrap"></header>
+<main class="wrap">
+  <hr class="rule">
+  <div class="acct-main">
+  <h1 class="acct-h1" id="acct-h1">Аккаунт</h1>
+  <div id="acct-page"></div>
+  </div>
+</main>
+<footer id="site-foot" class="wrap"></footer>
+<script src="assets/js/common.js?v=20261128zb"></script>
+<script>renderHeader('acct'); renderFooter(); document.getElementById('acct-h1').textContent = LANG === 'be' ? 'Акаўнт' : LANG === 'en' ? 'Account' : 'Аккаунт'; document.title = document.getElementById('acct-h1').textContent + ' — Янка | Janka';</script>
+<script src="assets/js/firebase-config.js?v=20261128zb"></script>
+<script type="module" src="assets/js/auth.js?v=20261128zb"></script>
+</body>
+</html>

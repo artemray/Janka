@@ -95,6 +95,7 @@ function renderHeader(active) {
     <a class="brand" href="index.html"><b>Янка <span>|</span> Janka</b><small>${esc(t('slogan'))}</small></a>
     <div class="head-right">
       <nav class="nav">${nav.map(([h, k, id]) => `<a href="${h}"${active === id ? ' aria-current="page"' : ''}>${esc(t(k))}</a>`).join('')}</nav>
+      <div class="acct" id="acct" hidden></div>
       <div class="langs" role="group" aria-label="Язык / Мова / Language">
         ${[['be', 'Бел'], ['ru', 'Рус'], ['en', 'Eng']].map(([c, l]) => `<button type="button" lang="${c}" data-lang="${c}" aria-pressed="${c === LANG}">${l}</button>`).join('')}
       </div>
