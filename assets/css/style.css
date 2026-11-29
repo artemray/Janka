@@ -764,30 +764,34 @@ section[hidden] { display: none !important; }
 .gate-note { margin: 10px 0 0; padding: 10px 14px; border-radius: 10px; background: #F6EFDD; font-size: 13.5px; color: var(--ink2); }
 .gate-note .gate-in { font-weight: 600; }
 .rec-head[hidden] { display: none; }
-/* привилей — грамота на владение (privilej.js): пергамент, устав/полуустав (Monomakh), киноварь, вислая печать */
-dialog.priv { border: 0; padding: 0; background: transparent; max-width: min(600px, 94vw); }
-dialog.priv::backdrop { background: rgba(35, 24, 8, .55); }
-.priv-in { position: relative; padding: 28px 40px 22px; border-radius: 3px; color: #2E1E0C;
-  font-family: 'Marck Script', 'PT Serif', Georgia, serif;
-  background: radial-gradient(ellipse at 50% 40%, #F8EED6 0%, #F0E0BC 62%, #DCC290 100%);
-  box-shadow: 0 22px 70px rgba(30, 18, 5, .55), inset 0 0 60px rgba(120, 80, 25, .35), inset 0 0 6px rgba(90, 55, 15, .5); }
-.priv-in::before { content: ''; position: absolute; inset: 12px; border: 1px solid rgba(140, 38, 26, .55); outline: 3px double rgba(140, 38, 26, .35); outline-offset: 3px; pointer-events: none; }
-.priv-in p { margin: 0 0 6px; font-size: 18px; line-height: 1.3; text-align: left; text-wrap: pretty; }   /* pretty — без одиноких слов в последней строке */
-.priv-in .priv-k { text-align: center; font-family: 'Monomakh', 'PT Serif', serif; font-size: 34px; line-height: 1.05; color: #A0261A; margin: 0 0 2px; letter-spacing: .04em; }
-.priv-in .priv-k::after { content: '❦ ❦ ❦'; display: block; font-family: 'PT Serif', serif; font-size: 13px; letter-spacing: .6em; color: #A0261A; opacity: .8; margin: 2px 0 8px; }
-.priv-in .priv-1::first-letter { float: left; font-family: 'Monomakh', 'PT Serif', serif; font-size: 2.7em; line-height: .86; color: #A0261A; margin: 2px 7px 0 0; }
-/* низ грамоты: дата слева, «печать» (пока аватар великого князя) справа на одной линии с ней */
-.priv-foot { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 10px; }
-.priv-in .priv-foot .priv-d { margin: 0; text-align: left; }
-.priv-in a { color: #6B1A10; text-decoration: underline; text-decoration-style: dotted; text-decoration-color: rgba(107, 26, 16, .6); text-underline-offset: 3px; }
-.priv-in a:hover { color: #A0261A; text-decoration-style: solid; }
-.priv-in.en .priv-k { letter-spacing: .1em; }
-.priv-seal { flex: none; width: 70px; height: 70px; border-radius: 50%; object-fit: cover; margin-right: 6px;
-  border: 2px solid rgba(140, 38, 26, .55); box-shadow: 0 2px 8px rgba(60, 30, 5, .3); background: #F3E3BF; transform: rotate(-6deg); }
-.priv-ok { display: block; margin: 8px auto 0; padding: 5px 30px; border-radius: 2px; cursor: pointer; font-family: 'Monomakh', 'PT Serif', serif; font-size: 19px; letter-spacing: .05em;
+/* привилей — грамота на владение (privilej.js): рисунок автора img/privilej.webp (1280×853: лист, буквица-завиток слева,
+   сгиб на 49,6 % высоты, подогнутый край до 70 %, вислая печать ниже) — текст поверх листа выше сгиба, кнопка — на подогнутом крае */
+dialog.priv { border: 0; padding: 0; background: transparent; width: min(820px, 98vw); max-width: none; overflow: visible; }
+dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
+.priv-sheet { position: relative; color: #3A230E; font-family: 'Monomakh', 'PT Serif', Georgia, serif; }
+.priv-bg { display: block; width: 100%; height: auto; filter: drop-shadow(0 18px 30px rgba(20, 10, 2, .45)); }
+.priv-txt { position: absolute; left: 19.8%; right: 3.6%; top: 4.6%; height: 43.6%; overflow: hidden; font-size: 18px; }
+.priv-sheet p { margin: 0; font-size: 1em; line-height: 1.3; text-align: justify; hyphens: auto; }
+.priv-big { hyphens: none; font-size: 1.5em; line-height: 1; letter-spacing: .02em; color: #8E1F14; }
+.priv-sheet .priv-d { margin-top: .35em; text-align: right; }
+.priv-sheet a { color: #6B1A10; text-decoration: underline; text-decoration-style: dotted; text-decoration-color: rgba(107, 26, 16, .6); text-underline-offset: 3px; }
+.priv-sheet a:hover { color: #A0261A; text-decoration-style: solid; }
+.priv-ok { position: absolute; right: 7%; top: 56%; padding: .25em 1.2em; border-radius: 2px; cursor: pointer; font-family: 'Monomakh', 'PT Serif', serif; font-size: clamp(13px, 2.2vw, 18px); letter-spacing: .05em;
   color: #F6E7C6; background: linear-gradient(#8E2418, #6E160D); border: 1px solid #4E0E07; box-shadow: inset 0 0 0 2px rgba(224, 194, 122, .55), 0 2px 6px rgba(50, 15, 5, .35); }
 .priv-ok:hover { background: linear-gradient(#A02A1C, #7E1A10); }
 .priv-ok:focus-visible { outline: 2px solid #C9A36B; outline-offset: 3px; }
+/* телефон: вытянутый лист img/privilej-m.webp (800×1200: лист 13–86 % по ширине, завиток слева вверху, сгибы на 45 % и 70 %,
+   подогнутый край до 83 %) — текст обтекает завиток (.priv-fl), кнопка — на подогнутом крае справа от шнуров */
+.priv-fl { display: none; }
+@media (max-width: 600px) {
+  dialog.priv { width: min(430px, 96vw); }
+  .priv-txt { left: 16.2%; right: 16.2%; top: 4%; height: 65%; }
+  .priv-fl { display: block; float: left; width: 34%; height: 41%; margin-right: 4px; shape-outside: polygon(0 0, 100% 0, 100% 40%, 72% 62%, 58% 100%, 0 100%); }
+  .priv-sheet p { line-height: 1.25; }
+  .priv-sheet .priv-1 { display: inline; }
+  .priv-big { font-size: 1.3em; }
+  .priv-ok { right: 17%; top: 75.5%; font-size: 14px; padding: 3px 12px; }
+}
 .mem-ok { color: var(--teal); white-space: nowrap; }
 
 /* ---------- Почта (pochta.html, pisma.js) ---------- */

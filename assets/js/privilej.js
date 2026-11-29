@@ -37,29 +37,43 @@ function text(who, f, items, d) {
     `Писанъ лета Божего нароженья ${d.getFullYear()},<br>месеца ${MON[d.getMonth()]}, ${d.getDate()} дня.`];
 }
 
-/* шрифты (Google Fonts): текст — Marck Script (рукописный, кириллица и латиница), заголовок, буквица и кнопка — Monomakh (устав) */
+/* шрифт (Google Fonts): Monomakh — полуустав по образцу кириллических книг XVI в. (кириллица и латиница) */
 async function fonts() {
   if (!document.getElementById('priv-fonts')) {
     const l = document.createElement('link'); l.id = 'priv-fonts'; l.rel = 'stylesheet';
-    l.href = 'https://fonts.googleapis.com/css2?family=Monomakh&family=Marck+Script&display=swap';
+    l.href = 'https://fonts.googleapis.com/css2?family=Monomakh&display=swap';
     document.head.appendChild(l);
   }
-  try { await Promise.race([Promise.all([document.fonts.load('20px Monomakh', 'Привилей'), document.fonts.load('20px "Marck Script"', 'Привилей Privilege')]), new Promise((r) => setTimeout(r, 2500))]); } catch (e) {}
+  try { await Promise.race([document.fonts.load('20px Monomakh', 'Привилей Privilege'), new Promise((r) => setTimeout(r, 2500))]); } catch (e) {}
 }
 async function show(who, f, items, done) {
   await fonts();
   const d = new Date(), box = document.createElement('dialog');
   box.className = 'priv';
-  box.innerHTML = `<div class="priv-in${LANG === 'en' ? ' en' : ''}"><p class="priv-k">${esc(L3('Привилей', 'Прывілей', 'Privilege'))}</p>
-    ${(() => { const P = text(esc(who), f, items, d); return P.slice(0, 3).map((p, i) => `<p${i === 0 ? ' class="priv-1"' : ''}>${p}</p>`).join('')
-      + `<div class="priv-foot"><p class="priv-d">${P[3]}</p><img class="priv-seal" src="img/ava/gk-m1.webp" alt="" aria-hidden="true"></div>`; })()}
-    <button type="button" class="priv-ok" autofocus>${esc(L3('Принять', 'Прыняць', 'Accept'))}</button></div>`;
+  box.setAttribute('aria-label', L3('Привилей', 'Прывілей', 'Privilege'));
+  const P = text(esc(who), f, items, d);
+  /* грамота — рисунок автора (img/privilej.webp; на телефоне — вытянутый лист img/privilej-m.webp): лист с буквицей-завитком, подогнутый край, вислая печать; текст лежит поверх */
+  const first = P[0].replace(/^(\S+\s+\S+)/, '<span class="priv-big">$1</span>');
+  box.innerHTML = `<div class="priv-sheet${LANG === 'en' ? ' en' : ''}">
+      <picture><source media="(max-width: 600px)" srcset="img/privilej-m.webp"><img class="priv-bg" src="img/privilej.webp" alt=""></picture>
+      <div class="priv-txt"><span class="priv-fl" aria-hidden="true"></span><p class="priv-1">${first} ${P.slice(1, 3).join(' ')}</p><p class="priv-d">${P[3]}</p></div>
+      <button type="button" class="priv-ok" autofocus>${esc(L3('Принять', 'Прыняць', 'Accept'))}</button>
+    </div>`;
   document.body.appendChild(box);
   const close = () => { done(); box.close(); box.remove(); };
   box.querySelector('.priv-ok').addEventListener('click', close);
   box.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => done()));
   box.addEventListener('cancel', (e) => { e.preventDefault(); close(); });
   box.showModal();
+  fit(box.querySelector('.priv-txt'));
+  const img = box.querySelector('.priv-bg'); if (!img.complete) img.addEventListener('load', () => fit(box.querySelector('.priv-txt')));
+}
+/* текст должен уместиться на листе выше сгиба: уменьшаем шрифт, пока не влезет */
+function fit(el) {
+  if (!el) return;
+  let fs = Math.min(20, el.clientWidth / 16);
+  el.style.fontSize = fs + 'px';
+  while (el.scrollHeight > el.clientHeight + 1 && fs > 8) { fs -= 0.5; el.style.fontSize = fs + 'px'; }
 }
 
 async function check(m) {
