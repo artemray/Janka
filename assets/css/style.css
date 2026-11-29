@@ -745,3 +745,5 @@ tr.fixing td { background: #FFF4D6; }
 .dk-map { height: 252px; }
 .dk-places .tablebox { max-height: 252px; }
 #pl-sec, #lv-sec { margin-top: 18px; }
+/* шифр в «Источниках» — не разрывать «д. 1» на две строки */
+.sources td:first-child { min-width: 15em; }

@@ -160,6 +160,8 @@ async function loadCSV(url) { const r = await fetch(bust(url), { cache: 'no-cach
 /* Google-таблица прихода — главная копия; если она недоступна, берём запасную копию с сайта */
 const SHEET_TABS = { kreshchenija: 'Крещения', braki: 'Браки', pogrebenija: 'Погребения' };
 const sheetCSV = (id, name) => `https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(name)}`;
+/* архивный шифр: «ф. 572», «оп. 1», «д. 1» не разрываются */
+const codeNb = (c) => String(c || '').replace(/(ф|оп|д|л|лл|т|sygn|dz)\. (?=\S)/g, '$1.\u00a0');
 const sheetXLSX = (id) => `https://docs.google.com/spreadsheets/d/${id}/export?format=xlsx`;
 async function loadSheet(id, name, needCol) {
   const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 10000);

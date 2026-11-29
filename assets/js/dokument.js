@@ -121,6 +121,6 @@
     $('src-sec').hidden = false;
     $('src-title').textContent = t('sourcesTitle');
     $('src-head').innerHTML = `<tr><th>${esc(t('code'))}</th><th>${esc(L3('Документ', 'Дакумент', 'Document'))}</th><th>${esc(t('years'))}</th><th>${esc(t('what'))}</th><th>${esc(t('scans'))}</th></tr>`;
-    $('src-body').innerHTML = src.map((x) => `<tr><td>${esc(x.code)}</td><td style="font-size:13px">${esc(x.doc)}${x.leaves ? `<span class="hhn">${esc(x.leaves)}</span>` : ''}</td><td class="nowrap">${esc(x.years)}</td><td>${esc(x.records)}</td><td>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:var(--teal)">${esc(/familysearch/i.test(x.link) ? 'FamilySearch' : L3('открыть', 'адкрыць', 'open'))}</a>` : '—'}</td></tr>`).join('');
+    $('src-body').innerHTML = src.map((x) => `<tr><td>${esc(codeNb(x.code))}</td><td style="font-size:13px">${esc(x.doc)}${x.leaves ? `<span class="hhn">${esc(x.leaves)}</span>` : ''}</td><td class="nowrap">${esc(x.years)}</td><td>${esc(x.records)}</td><td>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:var(--teal)">${esc(/familysearch/i.test(x.link) ? 'FamilySearch' : L3('открыть', 'адкрыць', 'open'))}</a>` : '—'}</td></tr>`).join('');
   }
 })();

@@ -63,7 +63,10 @@
   /* находки всех документов деревни */
   const mine = (d, x) => !!d.findKeys && d.findKeys.mine.some((k) => ((x.text.ru || '') + ' ' + (x.tag.ru || '')).includes(k));
   const seen = new Set();
+  /* к находкам документов — посчитанные факты места (data/fakty.json: метрики, переходы, старейший житель, фамилии): блок есть у каждого места */
+  let fk = []; try { fk = (await loadJSON('data/fakty.json'))[v.id] || []; } catch (e) {}
   const finds = docs.flatMap((d) => (d.finds || []).filter((x) => findFits(d, x)).map((x) => [mine(d, x) ? 0 : 1, x])).sort((a, b) => a[0] - b[0]).map((p) => p[1])
+    .concat(fk)
     .filter((x) => { const k = x.text.ru; if (seen.has(k)) return false; seen.add(k); return true; });
   /* находки + воспоминания посетителей вперемешку (воспоминания подкладывает vosp.js через window.JankaFinds) */
   const JF = window.JankaFinds = window.JankaFinds || { mem: [] };
@@ -286,7 +289,7 @@
     if (src.length) {
       $('src-title').textContent = t('sourcesTitle');
       $('src-head').innerHTML = `<tr><th>${esc(t('code'))}</th><th>${esc(L3('Документ', 'Дакумент', 'Document'))}</th><th>${esc(t('years'))}</th><th>${esc(t('what'))}</th><th>${esc(t('scans'))}</th></tr>`;
-      $('src-body').innerHTML = src.map((x) => `<tr><td>${esc(x.code)}</td><td style="font-size:13px">${esc(x.doc)}${x.leaves ? `<span class="hhn">${esc(x.leaves)}</span>` : ''}</td><td class="nowrap">${esc(x.years)}</td><td>${esc(x.records)}</td><td>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:var(--teal)">${esc(/familysearch/i.test(x.link) ? 'FamilySearch' : L3('открыть', 'адкрыць', 'open'))}</a>` : '—'}</td></tr>`).join('');
+      $('src-body').innerHTML = src.map((x) => `<tr><td>${esc(codeNb(x.code))}</td><td style="font-size:13px">${esc(x.doc)}${x.leaves ? `<span class="hhn">${esc(x.leaves)}</span>` : ''}</td><td class="nowrap">${esc(x.years)}</td><td>${esc(x.records)}</td><td>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:var(--teal)">${esc(/familysearch/i.test(x.link) ? 'FamilySearch' : L3('открыть', 'адкрыць', 'open'))}</a>` : '—'}</td></tr>`).join('');
     }
     page = 0; drawTable();
   }
