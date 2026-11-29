@@ -1,0 +1,23 @@
+{
+ "id": "radaskovicy",
+ "name": {
+  "ru": "Радошковичи",
+  "be": "Радашковічы",
+  "en": "Radaškovičy"
+ },
+ "kind": {
+  "ru": "местечко",
+  "be": "мястэчка",
+  "en": "small town"
+ },
+ "parish": null,
+ "alt": "Радошковичи Радашковічы Radoszkowice Radaškovičy Radaškovičy",
+ "docs": [],
+ "lat": 54.159692,
+ "lng": 27.235522,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejka district, Vilnia governorate"
+ }
+}

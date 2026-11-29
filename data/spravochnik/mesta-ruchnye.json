@@ -124,6 +124,27 @@
    "lat": 52.156911,
    "lng": 23.529049,
    "alt": "Котельня Боярская Кацельня Баярская Kacieĺnia Bajarskaja Kotelnia Bojarska Каменица Жировецкая"
+  },
+  {
+   "id": "radaskovicy",
+   "name": {
+    "ru": "Радошковичи",
+    "be": "Радашковічы",
+    "en": "Radaškovičy"
+   },
+   "kind": {
+    "ru": "местечко",
+    "be": "мястэчка",
+    "en": "small town"
+   },
+   "region": {
+    "ru": "Вилейский уезд, Виленская губерния",
+    "be": "Вілейскі павет, Віленская губерня",
+    "en": "Vilejka district, Vilnia governorate"
+   },
+   "lat": 54.159692,
+   "lng": 27.235522,
+   "alt": "Радошковичи Радашковічы Radoszkowice Radaškovičy Radaškovičy"
   }
  ]
 }
