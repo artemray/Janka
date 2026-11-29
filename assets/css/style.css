@@ -691,3 +691,8 @@ tr.fixing td { background: #FFF4D6; }
 .mesto-dlg input { font: inherit; font-size: 15px; color: var(--ink); padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
 .mesto-dlg input[readonly] { background: var(--line2); color: var(--ink2); }
 .wal-rank.tip { border-bottom: 0; }
+.acct-phb { position: relative; }
+.acct-phe { position: absolute; right: -2px; bottom: 0; width: 22px; height: 22px; border-radius: 50%; background: var(--paper); box-shadow: 0 1px 3px rgba(43,39,35,.25); color: var(--muted); font-size: 12px; line-height: 22px; text-align: center; }
+.acct-phb:hover .acct-phe { color: var(--teal); }
+.acct-sex .ava-sex { padding: 2px; }
+.acct-sex .ava-sex button { padding: 2px 12px; font-size: 13.5px; }

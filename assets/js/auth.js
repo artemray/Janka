@@ -36,7 +36,7 @@ const S = {
   resend: L3('отправить письмо ещё раз', 'адправіць ліст яшчэ раз', 'send the email again'),
   verifySent: L3('Письмо для подтверждения отправлено на %.', 'Ліст для пацверджання адпраўлены на %.', 'A confirmation email has been sent to %.'),
   pickAva: L3('Выбрать картинку', 'Выбраць малюнак', 'Choose a picture'),
-  sexM: L3('Мужчина', 'Мужчына', 'Man'), sexF: L3('Женщина', 'Жанчына', 'Woman'),
+  sex: L3('Пол', 'Пол', 'Gender'), sexM: L3('Мужчина', 'Мужчына', 'Man'), sexF: L3('Женщина', 'Жанчына', 'Woman'),
   avaRank: L3('Костюм — по сословию; с новым сословием сменится и он.', 'Касцюм — па саслоўі; з новым саслоўем зменіцца і ён.', 'The costume follows your estate and changes with it.'),
   avaGk: L3('У великого князя одна картинка.', 'У вялікага князя адзін малюнак.', 'The grand duke has a single picture.'),
   save: L3('Сохранить', 'Захаваць', 'Save'),
@@ -121,28 +121,30 @@ const avaAbs = (id) => new URL(`img/ava/${id}.webp`, location.href).href;
 const initial = (u) => (u.displayName || u.email || '?').trim().charAt(0).toUpperCase();
 const firstName = (u) => (u.displayName || u.email.split('@')[0]).split(/\s+/)[0];
 /* выбор аватарки: пол и один из вариантов костюма своего сословия */
-function drawPick(u, sexShown) {
+/* пол — строкой «Пол» в карточке аккаунта (всегда видно), картинка — по щелчку на аватарку */
+async function saveAva(u, p, close) {
+  const rk = RK[myRank(u)] || 'k';
+  try { await A.updateProfile(u, { photoURL: avaAbs(`${rk === 'gk' ? 'k' : rk}-${p.sex}${p.n}`) }); } catch (e) { return; }
+  const ph = document.querySelector('.acct-ph'); if (ph) ph.src = avaUrl(u);
+  window.JankaUser = { ava: avaUrl(u), full: avaFull(u) };
+  drawHead(u); drawPick(u); drawSex(u);
+  document.dispatchEvent(new CustomEvent('janka-sex'));   /* имущество: титул в нужном роде (koshyk.js) */
+  const pk = document.querySelector('.ava-pick'); if (close && pk) pk.hidden = true;
+}
+function drawSex(u) {
+  const box = document.querySelector('.acct-sex'); if (!box) return;
+  const cur = avaPick(u), sex = cur.set ? cur.sex : '';
+  box.innerHTML = `<div class="ava-sex" role="group">${[['m', S.sexM], ['f', S.sexF]].map(([k, n]) => `<button type="button" data-sex="${k}" aria-pressed="${k === sex}">${esc(n)}</button>`).join('')}</div>`;
+  box.querySelectorAll('[data-sex]').forEach((b) => b.addEventListener('click', () => saveAva(u, { sex: b.dataset.sex, n: cur.n })));
+}
+function drawPick(u) {
   const pk = document.querySelector('.ava-pick'); if (!pk) return;
-  const cur = avaPick(u), sex = sexShown || cur.sex, gk = RK[myRank(u)] === 'gk';
+  const cur = avaPick(u), sex = cur.sex, gk = RK[myRank(u)] === 'gk';
   pk.innerHTML = `<p>${esc(S.pickAva)}</p>
-    <div class="ava-sex" role="group">${[['m', S.sexM], ['f', S.sexF]].map(([k, n]) => `<button type="button" data-sex="${k}" aria-pressed="${k === sex}">${esc(n)}</button>`).join('')}</div>
     <div class="ava-vars">${gk ? `<button type="button" data-n="1" aria-pressed="true"><img src="img/ava/gk-m1.webp" alt=""></button>`
       : Array.from({ length: AVA_N }, (_, i) => `<button type="button" data-n="${i + 1}" aria-pressed="${cur.set && cur.sex === sex && cur.n === i + 1}"><img src="${avaUrl(u, { sex, n: i + 1 })}" alt=""></button>`).join('')}</div>
     <p class="ava-note">${esc(gk ? S.avaGk : S.avaRank)}</p>`;
-  pk.querySelectorAll('[data-sex]').forEach((b) => b.addEventListener('click', async () => {
-    if (gk) { await save(u, { sex: b.dataset.sex, n: cur.n }); return; }
-    drawPick(u, b.dataset.sex);
-  }));
-  pk.querySelectorAll('[data-n]').forEach((b) => b.addEventListener('click', () => save(u, { sex, n: gk ? cur.n : +b.dataset.n }, true)));
-  async function save(u_, p, close) {
-    const rk = RK[myRank(u_)] || 'k';
-    try { await A.updateProfile(u_, { photoURL: avaAbs(`${rk === 'gk' ? 'k' : rk}-${p.sex}${p.n}`) }); } catch (e) { return; }
-    document.querySelector('.acct-ph').src = avaUrl(u_);
-    window.JankaUser = { ava: avaUrl(u_), full: avaFull(u_) };
-    drawHead(u_); drawPick(u_);
-    document.dispatchEvent(new CustomEvent('janka-sex'));   /* имущество: титул в нужном роде (koshyk.js) */
-    if (close) pk.hidden = true;
-  }
+  pk.querySelectorAll('[data-n]').forEach((b) => b.addEventListener('click', () => saveAva(u, { sex, n: gk ? cur.n : +b.dataset.n }, true)));
 }
 
 function drawHead(u) {
@@ -227,13 +229,14 @@ function drawPage(u) {
   const created = u.metadata && u.metadata.creationTime ? new Date(u.metadata.creationTime).toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU') : '';
   page.innerHTML = `
     <div class="acct-card">
-      <div class="acct-top"><button type="button" class="acct-phb" data-ava title="${esc(S.pickAva)}"><img class="acct-ph" src="${avaUrl(u)}" alt=""></button>
+      <div class="acct-top"><button type="button" class="acct-phb" data-ava title="${esc(S.pickAva)}"><img class="acct-ph" src="${avaUrl(u)}" alt=""><span class="acct-phe" aria-hidden="true">✎︎</span></button>
         <div class="acct-name"><span class="an-lbl">${esc(S.name)}</span>
           <div class="an-row"><span class="an-v">${esc(u.displayName || '—')}</span><button type="button" class="an-ed" title="${esc(S.editName)}" aria-label="${esc(S.editName)}">✎︎</button></div>
           <form class="an-form" hidden><input name="name" value="${esc(u.displayName || '')}" autocomplete="name" maxlength="80"><button type="submit" class="linkbtn">${esc(S.save)}</button><button type="button" class="linkbtn an-no">${esc(S.cancel)}</button></form></div></div>
       <div class="ava-pick" hidden></div>
       <dl class="acct-dl">
         <dt>${esc(S.email)}</dt><dd>${esc(u.email || '')}${google ? '' : ` · <span class="${u.emailVerified ? 'v-ok' : 'v-no'}">${esc(u.emailVerified ? S.verified : S.unverified)}</span>${u.emailVerified ? '' : ` <button type="button" class="linkbtn" data-resend>${esc(S.resend)}</button>`}`}</dd>
+        <dt>${esc(S.sex)}</dt><dd class="acct-sex"></dd>
         <dt>${esc(S.via)}</dt><dd>${esc(google ? S.viaGoogle : S.viaMail)}</dd>
         ${created ? `<dt>${esc(S.since)}</dt><dd>${esc(created)}</dd>` : ''}
       </dl>
@@ -257,7 +260,7 @@ function drawPage(u) {
   });
   const pk = page.querySelector('.ava-pick');
   page.querySelector('[data-ava]').addEventListener('click', () => { pk.hidden = !pk.hidden; });
-  drawPick(u);
+  drawPick(u); drawSex(u);
   const rs = page.querySelector('[data-resend]');
   if (rs) rs.addEventListener('click', async () => { try { await A.sendEmailVerification(u); say(S.verifySent.replace('%', u.email), true); } catch (e) { say(errText(e)); } });
   page.querySelector('[data-out]').addEventListener('click', () => A.signOut(auth));
