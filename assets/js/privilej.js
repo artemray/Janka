@@ -24,7 +24,7 @@ function text(who, f, items, d) {
     return [`We make it known by this Our letter to each and every one whom it may concern.`,
       `In recognition of the faithful and diligent service rendered to Us by ${who}, We, the Grand Duke, of Our princely grace, have granted to ${hh} in perpetual tenure ${what}, to hold the said ${one ? (items[0].k === 'v' ? 'village' : items[0].k === 'p' ? 'parish' : 'district') : 'lands'}, to manage ${one ? 'its' : 'their'} affairs and to look after ${one ? 'its' : 'their'} people.`,
       `In witness whereof We have given this Our letter under Our seal.`,
-      `Given in the year of Our Lord ${d.getFullYear()}, on the ${ord(d.getDate())} day of ${MON_EN[d.getMonth()]}.`];
+      `Given in the year of Our Lord ${d.getFullYear()},<br>on the ${ord(d.getDate())} day of ${MON_EN[d.getMonth()]}.`];
   }
   const nm = (x) => (LANG === 'be' ? x.n.be : x.n.ru);
   const what = list(items.map((x) => (x.k === 'u' ? 'поветъ ' : x.k === 'p' ? 'парафию ' : '') + link(x, nm(x))), 'и');
@@ -33,25 +33,25 @@ function text(who, f, items, d) {
   return [`Чинимъ знаменито симъ нашимъ листомъ всимъ вобецъ и кождому зособна, кому будетъ потреба того ведати.`,
     `Бачечи верные а пилные службы, которые намъ ${who} ${f ? 'оказала' : 'оказалъ'}, мы, великий князь, з ласки нашое господарское дали есмо ${f ? 'ей' : 'ему'} въ вечное держанье ${what}. Маетъ ${f ? 'она' : 'онъ'} ${that} держати, справы ${its} справовати и людей ${its} доглядати.`,
     `И на то дали есмо ${f ? 'ей' : 'ему'} сесь нашъ листъ з нашою печатью.`,
-    `Писанъ лета Божего нароженья ${d.getFullYear()}, месеца ${MON[d.getMonth()]}, ${d.getDate()} дня.`];
+    `Писанъ лета Божего нароженья ${d.getFullYear()},<br>месеца ${MON[d.getMonth()]}, ${d.getDate()} дня.`];
 }
 
-/* шрифты: Monomakh (устав/полуустав, Google Fonts) — бел./рус.; IM Fell English (английский набор XVII в.) — англ. */
+/* шрифты (Google Fonts): текст — Marck Script (рукописный, кириллица и латиница), заголовок, буквица и кнопка — Monomakh (устав) */
 async function fonts() {
   if (!document.getElementById('priv-fonts')) {
     const l = document.createElement('link'); l.id = 'priv-fonts'; l.rel = 'stylesheet';
-    l.href = 'https://fonts.googleapis.com/css2?family=Monomakh&family=IM+Fell+English:ital@0;1&display=swap';
+    l.href = 'https://fonts.googleapis.com/css2?family=Monomakh&family=Marck+Script&display=swap';
     document.head.appendChild(l);
   }
-  try { await Promise.race([Promise.all([document.fonts.load('20px Monomakh', 'Привилей'), document.fonts.load('20px "IM Fell English"', 'Privilege')]), new Promise((r) => setTimeout(r, 2500))]); } catch (e) {}
+  try { await Promise.race([Promise.all([document.fonts.load('20px Monomakh', 'Привилей'), document.fonts.load('20px "Marck Script"', 'Привилей Privilege')]), new Promise((r) => setTimeout(r, 2500))]); } catch (e) {}
 }
 async function show(who, f, items, done) {
   await fonts();
   const d = new Date(), box = document.createElement('dialog');
   box.className = 'priv';
   box.innerHTML = `<div class="priv-in${LANG === 'en' ? ' en' : ''}"><p class="priv-k">${esc(L3('Привилей', 'Прывілей', 'Privilege'))}</p>
-    ${text(esc(who), f, items, d).map((p, i) => `<p${i === 0 ? ' class="priv-1"' : i === 3 ? ' class="priv-d"' : ''}>${p}</p>`).join('')}
-    <img class="priv-seal" src="img/ava/gk-m1.webp" alt="" aria-hidden="true">
+    ${(() => { const P = text(esc(who), f, items, d); return P.slice(0, 3).map((p, i) => `<p${i === 0 ? ' class="priv-1"' : ''}>${p}</p>`).join('')
+      + `<div class="priv-foot"><p class="priv-d">${P[3]}</p><img class="priv-seal" src="img/ava/gk-m1.webp" alt="" aria-hidden="true"></div>`; })()}
     <button type="button" class="priv-ok" autofocus>${esc(L3('Принять', 'Прыняць', 'Accept'))}</button></div>`;
   document.body.appendChild(box);
   const close = () => { done(); box.close(); box.remove(); };
