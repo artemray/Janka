@@ -25,6 +25,7 @@ function doPost(e) {
     if (act === 'edit') return out(addEdit(d, u));
     if (act === 'me') { seen(u); return out(me(u)); }
     if (act === 'buy') return out(buy(d, u));
+    if (act === 'notify') return out(notify(d, u));
     if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands') {          // «Управление» — только князь
       if (rank(u.localId) !== 'князь') return out({ ok: false, err: 'forbidden' });
       if (act === 'setRank') return out(setRank(d));
@@ -87,11 +88,17 @@ function pageTarget(page) { const m = /[?&]([pv])=([a-z0-9-]+)/.exec(String(page
 /* править сразу: князь — везде; шляхтич — только там, где он дедич */
 function canApply(uid, target) { const r = rank(uid); return r === 'князь' || (r === 'шляхтич' && !!target && lands(uid).indexOf(target) >= 0); }
 function owners() {
-  const c = CacheService.getScriptCache(), hit = c.get('owners'); if (hit) return JSON.parse(hit);
-  const o = {};
-  rows('Люди').forEach((r) => { if (String(r[5]).trim() !== 'шляхтич' && String(r[5]).trim() !== 'князь') return;
-    String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean).forEach((t) => { o[t] = String(r[1] || '').slice(0, 80); }); });
-  const res = { ok: true, owners: o }; c.put('owners', JSON.stringify(res), 300); return res;
+  const c = CacheService.getScriptCache(), hit = c.get('owners2'); if (hit) return JSON.parse(hit);
+  const o = {}, people = {}, acc = {};
+  rows('Правки').forEach((r) => { if (String(r[1]).trim() === 'внесено') acc[String(r[11])] = (acc[String(r[11])] || 0) + 1; });
+  rows('Люди').forEach((r) => { const st = String(r[5]).trim(); if (st !== 'шляхтич' && st !== 'князь') return;
+    const uid = String(r[0]), ls = String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean);
+    if (!ls.length) return;
+    ls.forEach((t) => { o[t] = uid; });
+    people[uid] = { name: String(r[1] || '').slice(0, 80), rank: st === 'составитель' ? 'князь' : st, lands: ls, accepted: acc[uid] || 0,
+      since: r[3] instanceof Date ? Utilities.formatDate(r[3], 'GMT', 'yyyy-MM-dd') : '' };
+  });
+  const res = { ok: true, owners: o, people }; c.put('owners2', JSON.stringify(res), 300); return res;
 }
 function setLands(d) {
   const uid = s(d.uid, 60), want = (Array.isArray(d.lands) ? d.lands : []).map((x) => s(x, 120)).filter((x) => /^[pv]:[a-z0-9-]+$/.test(x));
@@ -104,8 +111,22 @@ function setLands(d) {
     if (busy.length) return { ok: false, err: 'taken', who: String(v[j][1] || v[j][2]), what: busy };
   }
   sh.getRange(i + 1, 7).setValue(want.join(', '));
-  CacheService.getScriptCache().remove('owners');
+  CacheService.getScriptCache().remove('owners2');
   return admin();
+}
+
+/* письмо на сайте (Firestore, коллекция letters) → уведомление получателю на почту; адреса друг другу не раскрываются */
+function notify(d, u) {
+  const cache = CacheService.getScriptCache(), k = 'm_' + u.localId, n = +(cache.get(k) || 0);
+  if (n >= 20) return { ok: false, err: 'limit' };
+  cache.put(k, String(n + 1), 3600);
+  const r = rows('Люди').find((x) => String(x[0]) === s(d.to, 60));
+  if (!r || !r[2]) return { ok: false, err: 'nouser' };
+  const from = s(u.displayName || 'участник сайта', 80);
+  MailApp.sendEmail({ to: String(r[2]), name: 'Янка | Janka',
+    subject: 'Письмо на сайте «Янка» от ' + from,
+    body: 'Здравствуйте!\n\n' + from + ' написал(а) вам на сайте «Янка | Janka»' + (d.where ? ' (' + s(d.where, 150) + ')' : '') + '.\n\nПрочитать и ответить: https://artemray.github.io/Janka/akkaunt.html#letters\n\nЭто письмо отправлено автоматически; отвечать на него не нужно.' });
+  return { ok: true };
 }
 
 /* ---------- «Управление» (admin.html), только для князя ---------- */

@@ -32,5 +32,24 @@ service cloud.firestore {
         && request.resource.data.status in ['pending', 'published', 'rejected'];
       allow delete: if isAdmin() || (signedIn() && resource.data.authorUid == request.auth.uid);
     }
+
+    // Письма между участниками (например, дедичу): видят только отправитель и получатель; почты друг друга они не видят
+    match /letters/{id} {
+      allow read: if signedIn() && (resource.data.fromUid == request.auth.uid || resource.data.toUid == request.auth.uid);
+      allow create: if verified()
+        && request.resource.data.keys().hasOnly(['fromUid', 'fromName', 'toUid', 'toName', 'text', 'target', 'createdAt', 'read'])
+        && request.resource.data.fromUid == request.auth.uid
+        && request.resource.data.toUid is string && request.resource.data.toUid.size() > 0 && request.resource.data.toUid.size() <= 60
+        && request.resource.data.toUid != request.auth.uid
+        && request.resource.data.read == false
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.text is string && request.resource.data.text.size() >= 2 && request.resource.data.text.size() <= 3000
+        && request.resource.data.fromName is string && request.resource.data.fromName.size() <= 80
+        && request.resource.data.toName is string && request.resource.data.toName.size() <= 80
+        && request.resource.data.target is string && request.resource.data.target.size() <= 120;
+      allow update: if signedIn() && resource.data.toUid == request.auth.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read']);
+      allow delete: if signedIn() && (resource.data.fromUid == request.auth.uid || resource.data.toUid == request.auth.uid);
+    }
   }
 }

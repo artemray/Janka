@@ -584,3 +584,33 @@ tr.fixing td { background: #FFF4D6; }
 .tip { position: relative; border-bottom: 1px dotted currentColor; cursor: help; outline: none; }
 .tip::after { content: attr(data-tip); position: absolute; left: 0; top: calc(100% + 6px); z-index: 30; width: 340px; max-width: 80vw; padding: 10px 12px; border-radius: 10px; background: #fffdf7; color: var(--ink); box-shadow: 0 4px 18px rgba(60,40,10,.18); font-size: 13px; line-height: 1.45; font-weight: 400; white-space: normal; opacity: 0; pointer-events: none; transition: opacity .15s; }
 .tip:hover::after, .tip:focus::after { opacity: 1; }
+.wal-sub { margin: 14px 0 4px; font-size: 13px; font-weight: 600; color: var(--ink2); }
+.wal .wal-earn { margin: 0 0 8px; padding-left: 18px; font-size: 13px; line-height: 1.45; color: var(--muted); }
+.wal .wal-earn li { margin-bottom: 3px; text-wrap: pretty; }
+.wal .mem-none { text-wrap: pretty; font-size: 13px; line-height: 1.45; margin-bottom: 6px; }
+.wal-item { margin: 2px 0 0 !important; }
+.wal-item span { display: block; color: var(--muted); font-size: 13px; }
+.wal-msg:empty { display: none; }
+/* дедич: карточка при наведении и письма */
+.ded { position: relative; cursor: pointer; outline: none; }
+.ded > b { color: var(--teal); font-weight: 600; border-bottom: 1px dotted var(--teal); }
+.ded-card { position: absolute; left: 0; top: calc(100% + 6px); z-index: 31; display: flex; flex-direction: column; gap: 6px; width: 320px; max-width: 86vw; padding: 12px 14px; border-radius: 12px; background: #fffdf7; color: var(--ink); box-shadow: 0 4px 18px rgba(60,40,10,.18); font-size: 13px; line-height: 1.45; opacity: 0; visibility: hidden; transition: opacity .15s, visibility .15s; }
+.ded:hover .ded-card, .ded:focus-within .ded-card { opacity: 1; visibility: visible; }
+.ded-card::before { content: ''; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
+.ded-h { font-size: 14px; }
+.ded-row a { color: var(--teal); }
+.ded-write { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 32px; margin-top: 2px; padding: 0 12px; background: none; font: inherit; cursor: pointer; }
+.ded-write img, .pis-ico { width: 22px; height: 22px; object-fit: contain; }
+.pis-ico { width: 28px; height: 28px; margin-right: 8px; vertical-align: -6px; }
+.pis-dlg textarea { width: 100%; }
+.pis-quote { margin: 0 0 10px; padding: 6px 12px; border-left: 3px solid var(--line2); color: var(--muted); font-size: 13px; max-height: 120px; overflow: auto; }
+.pis-quote p { margin: 0 0 4px; }
+.pis-item { padding: 10px 0; border-top: 1px solid var(--line2); }
+.pis-item.new { background: linear-gradient(90deg, rgba(220,235,234,.55), transparent 70%); }
+.pis-meta { margin: 0 0 4px; font-size: 12.5px; color: var(--muted); }
+.pis-new { color: var(--teal); font-weight: 600; }
+.pis-text p { margin: 0 0 6px; font-family: var(--serif); font-size: 14.5px; }
+.pis-item .mem-btns { margin-top: 4px; }
+.pis-item .btn-line { min-height: 30px; padding: 0 12px; background: none; font: inherit; font-size: 13px; cursor: pointer; }
+.pis-acc { margin-top: 16px; }
+.pis-i { display: inline-block; width: 22px; height: 22px; background: url(../../img/pismo.webp) center / contain no-repeat; }

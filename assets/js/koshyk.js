@@ -36,9 +36,13 @@ const S = {
   short: (n) => L3(`не хватает: ${n}`, `не хапае: ${n}`, `${n} short`),
   itemHint: (p) => L3(`Отдельный храм или место можно открыть навсегда за ${money(p.item, 1)} — на его странице.`, `Асобны храм або месца можна адкрыць назаўсёды за ${money(p.item, 1)} — на яго старонцы.`, `A single church or place can be unlocked for good for ${money(p.item, 1)} — on its page.`),
   editsT: L3('Правки', 'Праўкі', 'Corrections'),
-  earnText: (p) => L3(`Монеты: ${money(p.edit, 1)} — за каждую внесённую правку (кнопка ✎ в строке записи). За присланные материалы (сканы, индексы), работу над индексом или денежную поддержку монеты начисляет составитель. Отдельный храм или место можно открыть навсегда за ${money(p.item, 1)} — на его странице.`,
-    `Манеты: ${money(p.edit, 1)} — за кожную ўнесеную праўку (кнопка ✎ у радку запісу). За дасланыя матэрыялы (сканы, індэксы), працу над індэксам або грашовую падтрымку манеты налічвае складальнік. Асобны храм або месца можна адкрыць назаўсёды за ${money(p.item, 1)} — на яго старонцы.`,
-    `Coins: ${money(p.edit, 1)} for every accepted correction (the ✎ button in a record row). For materials sent in (scans, indexes), work on the index or financial support, coins are credited by the compiler. A single church or place can be unlocked for good for ${money(p.item, 1)} — on its page.`),
+  earnT: L3('Как получить монеты', 'Як атрымаць манеты', 'How to earn coins'),
+  earnList: (p) => [
+    L3(`${money(p.edit, 1)} — за каждую внесённую правку (кнопка ✎\uFE0E в строке записи)`, `${money(p.edit, 1)} — за кожную ўнесеную праўку (кнопка ✎\uFE0E у радку запісу)`, `${money(p.edit, 1)} for every accepted correction (the ✎\uFE0E button in a record row)`),
+    L3('за сканы, индексы, работу над индексом или поддержку — начисляет составитель', 'за сканы, індэксы, працу над індэксам або падтрымку — налічвае складальнік', 'for scans, indexes, work on the index or support — credited by the compiler'),
+  ],
+  itemOffer: (p) => L3(`Храм или место навсегда — ${money(p.item, 1)}`, `Храм або месца назаўсёды — ${money(p.item, 1)}`, `A church or place for good — ${money(p.item, 1)}`),
+  itemWhere: L3('покупается на его странице', 'купляецца на яго старонцы', 'bought on its page'),
   rankT: L3('Сословие', 'Саслоўе', 'Estate'),
   landsT: L3('Дедич в', 'Дзедзіч у', 'Dziedzic of'),
   rankNote: (m) => (m.rank === 'князь' ? L3('правки вносятся в таблицу сразу', 'праўкі ўносяцца ў табліцу адразу', 'corrections go into the table at once')
@@ -81,25 +85,36 @@ function headCoins(m) {
   a.title = `${S.bal}: ${money(m.balance, 1)}`;
 }
 
-/* дедич на странице храма или места: «Дедич: <имя аккаунта владельца>» (список — без входа, раз в 5 минут) */
+/* дедич на странице храма или места: «Дедич: <имя аккаунта>»; при наведении — карточка (его владения, правки) и «Написать» */
 (async function () {
   const q = new URLSearchParams(location.search), t = /prihod\.html/.test(location.pathname) && q.get('p') ? 'p:' + q.get('p') : /derevnja\.html/.test(location.pathname) && q.get('v') ? 'v:' + q.get('v') : '';
   if (!t || !window.JANKA_EDITS) return;
   let o = null;
-  try { const c = JSON.parse(sessionStorage.getItem('janka-owners') || 'null'); if (c && Date.now() - c.t < 300000) o = c.o; } catch (e) {}
+  try { const c = JSON.parse(sessionStorage.getItem('janka-owners2') || 'null'); if (c && Date.now() - c.t < 300000) o = c.o; } catch (e) {}
   if (!o) {
-    try { const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"owners"}' })).json(); o = (r && r.owners) || {}; } catch (e) { return; }
-    try { sessionStorage.setItem('janka-owners', JSON.stringify({ t: Date.now(), o })); } catch (e) {}
+    try { const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"owners"}' })).json(); o = r && r.ok ? { owners: r.owners || {}, people: r.people || {} } : null; } catch (e) { return; }
+    if (!o) return;
+    try { sessionStorage.setItem('janka-owners2', JSON.stringify({ t: Date.now(), o })); } catch (e) {}
   }
-  if (!o[t]) return;
+  const uid = o.owners[t], P = uid && o.people[uid];
+  if (!P) return;
   for (let i = 0; i < 50 && !document.querySelector('#hero h1'); i++) await new Promise((r) => setTimeout(r, 200));
   const h = document.querySelector('#hero h1'); if (!h || h.parentNode.querySelector('.votchina')) return;
-  const p = document.createElement('p'); p.className = 'votchina';
+  await loadNames();
   const tip = L3('Дедич (польск. dziedzic) — наследственный владелец имения или деревни в ВКЛ и Речи Посполитой, в отличие от посессора или арендатора, державших имение временно. На сайте дедич — тот, кто ведёт эту деревню или храм: его правки здесь вносятся без проверки.',
     'Дзедзіч (польск. dziedzic) — спадчынны ўласнік маёнтка ці вёскі ў ВКЛ і Рэчы Паспалітай, у адрозненне ад пасэсара ці арандатара, якія трымалі маёнтак часова. На сайце дзедзіч — той, хто вядзе гэтую вёску ці храм: яго праўкі тут уносяцца без праверкі.',
     'Dziedzic — the hereditary owner of an estate or village in the Grand Duchy of Lithuania and the Polish–Lithuanian Commonwealth, as opposed to a possessor or leaseholder who held it only for a time. On this site the dziedzic is the person who looks after this village or church: their corrections here go in without review.');
-  p.innerHTML = `<span><span class="tip" tabindex="0" data-tip="${esc(tip)}">${esc(L3('Дедич', 'Дзедзіч', 'Dziedzic'))}</span>: <b>${esc(o[t])}</b></span>`;
+  const since = P.since ? new Date(P.since + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+  const p = document.createElement('p'); p.className = 'votchina';
+  p.innerHTML = `<span><span class="tip" tabindex="0" data-tip="${esc(tip)}">${esc(L3('Дедич', 'Дзедзіч', 'Dziedzic'))}</span>: <span class="ded" tabindex="0"><b>${esc(P.name)}</b>
+    <span class="ded-card" role="tooltip">
+      <span class="ded-h"><b>${esc(P.name)}</b> · ${esc(rankName(P.rank))}</span>
+      <span class="ded-row">${esc(L3('Дедич в', 'Дзедзіч у', 'Dziedzic of'))}: ${P.lands.map(itemLink).join(', ')}</span>
+      <span class="ded-row">${esc(L3('Внесено правок', 'Унесена правак', 'Corrections accepted'))}: <b>${P.accepted}</b>${since ? ` · ${esc(L3('на сайте с', 'на сайце з', 'on the site since'))} ${esc(since)}` : ''}</span>
+      <button type="button" class="btn-line ded-write"><i class="pis-i" aria-hidden="true"></i>${esc(L3('Написать', 'Напісаць', 'Write'))}</button>
+    </span></span></span>`;
   h.parentNode.appendChild(p);
+  p.querySelector('.ded-write').addEventListener('click', (e) => { e.preventDefault(); if (window.JankaWrite) window.JankaWrite(uid, P.name); else if (window.JankaLogin) window.JankaLogin(); });
 })();
 
 (async function () {
@@ -147,7 +162,9 @@ function draw(box, m) {
     <p class="wal-offer">${esc(S.buyMonth(p))}</p>
     <div class="acct-act wal-buy"><button type="button" class="btn-line" data-buy="month"${need > 0 ? ' disabled' : ''}>${esc(m.all ? S.extend : S.buy)}</button>${need > 0 ? `<span class="mem-none">${esc(S.short(money(need, 1)))}</span>` : ''}</div>
     <p class="wal-msg" role="status"></p>
-    <p class="mem-none">${esc(S.earnText(p))}</p>
+    <p class="wal-offer wal-item">${esc(S.itemOffer(p))}<span>${esc(S.itemWhere)}</span></p>
+    <p class="wal-sub">${esc(S.earnT)}</p>
+    <ul class="wal-earn">${S.earnList(p).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
     <p class="mem-none">${esc(S.rate)}</p>
     ${m.hist.length ? `<details class="mem-pub"><summary>${esc(S.hist)} (${m.hist.length})</summary>${m.hist.map((h) => `<div class="mem-row"><div>${esc(h.why === 'buy:month' ? `${S.bought}: ${S.month}` : /^buy:/.test(h.why) ? `${S.bought}: ${nameOf(h.why.slice(4))}` : h.why)}<span class="mem-date">${esc(fmtD(h.date))}</span></div><span class="wal-op ${h.coins < 0 ? 'minus' : 'plus'}">${h.coins < 0 ? '−' : '+'}${money(Math.abs(h.coins), 1)}</span></div>`).join('')}</details>` : ''}
   </section>`;
