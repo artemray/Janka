@@ -31,10 +31,9 @@
     $('lv-sec').hidden = false;
     $('lv-title').textContent = full.length ? L3('Листы дела и пропуски', 'Аркушы справы і пропускі', 'Folios of the file and gaps') : L3('Листы в индексе', 'Аркушы ў індэксе', 'Folios in the index');
     $('lv-intro').innerHTML = full.length
-      ? esc(L3('Светлым отмечены листы, с которых в индексе нет ни одной записи. Возможно, их сканов нет у составителя или их ещё не просмотрели. Если вы можете заказать эти листы в архиве или у вас есть их сканы — напишите составителю: их добавят в индекс.',
-        'Светлым пазначаныя аркушы, з якіх у індэксе няма ніводнага запісу. Магчыма, іх сканаў няма ў складальніка або іх яшчэ не прагледзелі. Калі вы можаце замовіць гэтыя аркушы ў архіве ці ў вас ёсць іх сканы — напішыце складальніку: іх дададуць у індэкс.',
-        'Light cells are folios with no records in the index. Their scans may be missing or not yet read. If you can order these folios from the archive or already have scans, write to the compiler and they will be added to the index.'))
-        + ` <button type="button" class="btn-line dk-write" hidden><i class="pis-i" aria-hidden="true"></i>${esc(L3('Написать составителю', 'Напісаць складальніку', 'Write to the compiler'))}</button>`
+      ? esc(L3('Светлым отмечены листы, с которых в индексе нет ни одной записи: возможно, их сканов пока нет или их ещё не просмотрели.',
+        'Светлым пазначаныя аркушы, з якіх у індэксе няма ніводнага запісу: магчыма, іх сканаў пакуль няма або іх яшчэ не прагледзелі.',
+        'Light cells are folios with no records in the index: their scans may not be available yet, or they have not been read.'))
       : esc(L3('Индекс выборочный — выписаны отдельные деревни или семьи, поэтому листы между ними не обязательно пропущены.', 'Індэкс выбарачны — выпісаныя асобныя вёскі ці сем’і, таму аркушы паміж імі не абавязкова прапушчаныя.', 'The index is selective (individual villages or families), so the folios in between are not necessarily missing.'));
     $('lv-body').innerHTML = full.map((l) => {
       const have = new Set(); l.have.forEach(([a, b]) => { for (let i = a; i <= b; i++) have.add(i); });
@@ -44,8 +43,7 @@
         <details class="byplace"><summary>${esc(L3('Листы без записей', 'Аркушы без запісаў', 'Folios without records'))} (${l.gaps.length} ${esc(L3('промежутков', 'прамежкаў', 'ranges'))})</summary><p class="dk-gaps">${esc(unitW(l.unit))} ${esc(rng(l.gaps))}</p></details>
         <details class="byplace"><summary>${esc(L3('Листы с записями', 'Аркушы з запісамі', 'Folios with records'))}</summary><p class="dk-gaps">${esc(unitW(l.unit))} ${esc(rng(l.have))}</p></details></div>`;
     }).join('') + (part.length ? `<p class="dk-part">${part.map((l) => `${l.delo ? esc(L3('дело', 'справа', 'file')) + ' ' + esc(l.delo) + ': ' : ''}${esc(unitW(l.unit, 2))} ${esc(rng(l.have))}`).join('; ')}</p>` : '');
-    const w = document.querySelector('.dk-write');
-    if (w) loadOwners().then((o) => { if (!o || !o.gk) return; w.hidden = false; w.addEventListener('click', () => (window.JankaWrite ? window.JankaWrite(o.gk, L3('составитель', 'складальнік', 'compiler')) : window.JankaLogin && window.JankaLogin())); });
+    /* «Написать составителю» убрано (решение автора 29.11): форма для присылки сканов и документов — позже */
   }
 
   /* ---------- места ---------- */

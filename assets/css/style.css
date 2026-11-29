@@ -737,3 +737,11 @@ tr.fixing td { background: #FFF4D6; }
 .ach-grid { grid-template-columns: repeat(auto-fill, 67px); gap: 14px; }
 .ach-grid .ach-p { width: 67px; }
 .ach-i.tip::after { left: 0; transform: none; }
+/* страница документа компактнее (решение автора 29.11): листы — две ссылки в строку, места — на 40% ниже */
+.dk-lv { margin: 6px 0 10px; }
+.dk-lv .byplace { display: inline-block; vertical-align: top; margin: 4px 24px 0 0; }
+.dk-lv .byplace[open] { display: block; margin-right: 0; }
+.dk-lv .byplace > summary { padding: 2px 0; }
+.dk-map { height: 252px; }
+.dk-places .tablebox { max-height: 252px; }
+#pl-sec, #lv-sec { margin-top: 18px; }
