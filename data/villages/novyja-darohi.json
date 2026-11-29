@@ -1,0 +1,23 @@
+{
+ "id": "novyja-darohi",
+ "name": {
+  "ru": "Новые Дороги",
+  "be": "Новыя Дарогі",
+  "en": "Novyja Darohi"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Новые Дороги Новыя Дарогі Novyja Darohi",
+ "docs": [],
+ "lat": 53.053809,
+ "lng": 28.405897,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

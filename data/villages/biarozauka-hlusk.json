@@ -1,0 +1,23 @@
+{
+ "id": "biarozauka-hlusk",
+ "name": {
+  "ru": "Берёзовка",
+  "be": "Бярозаўка",
+  "en": "Biarozaŭka"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Берёзовка Бярозаўка Biarozaŭka Березовка",
+ "docs": [],
+ "lat": 52.814855,
+ "lng": 28.80317,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

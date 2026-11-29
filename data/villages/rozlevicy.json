@@ -1,0 +1,23 @@
+{
+ "id": "rozlevicy",
+ "name": {
+  "ru": "Розлевичи",
+  "be": "Розлевічы",
+  "en": "Rozlevičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Розлевичи Розлевічы Rozlevičy Розлевиче",
+ "docs": [],
+ "lat": 52.852506,
+ "lng": 28.801562,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

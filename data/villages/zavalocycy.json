@@ -1,0 +1,23 @@
+{
+ "id": "zavalocycy",
+ "name": {
+  "ru": "Заволочицы",
+  "be": "Завалочыцы",
+  "en": "Zavałočycy"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Заволочицы Завалочыцы Zavałočycy Заволочице Заволочицка",
+ "docs": [],
+ "lat": 53.068422,
+ "lng": 28.670254,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

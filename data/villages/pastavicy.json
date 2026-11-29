@@ -1,0 +1,23 @@
+{
+ "id": "pastavicy",
+ "name": {
+  "ru": "Пастовичи",
+  "be": "Паставічы",
+  "en": "Pastavičy"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Пастовичи Паставічы Pastavičy",
+ "docs": [],
+ "lat": 53.051042,
+ "lng": 28.482343,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "piatrovicy-hlusk",
+ "name": {
+  "ru": "Петровичи",
+  "be": "Пятровічы",
+  "en": "Piatrovičy"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Петровичи Пятровічы Piatrovičy",
+ "docs": [],
+ "lat": 52.946843,
+ "lng": 28.401144,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

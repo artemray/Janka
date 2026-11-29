@@ -1,0 +1,23 @@
+{
+ "id": "zarecca-hlusk",
+ "name": {
+  "ru": "Заречье",
+  "be": "Зарэчча",
+  "en": "Zarečča"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Заречье Зарэчча Zarečča",
+ "docs": [],
+ "lat": 52.896252,
+ "lng": 28.73448,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

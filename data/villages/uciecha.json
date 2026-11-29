@@ -1,0 +1,23 @@
+{
+ "id": "uciecha",
+ "name": {
+  "ru": "Утеха",
+  "be": "Уцеха",
+  "en": "Uciecha"
+ },
+ "kind": {
+  "ru": "хутор",
+  "be": "хутар",
+  "en": "farmstead"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Утеха Уцеха Uciecha",
+ "docs": [],
+ "lat": 52.941144,
+ "lng": 28.587649,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

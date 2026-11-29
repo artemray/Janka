@@ -1,0 +1,23 @@
+{
+ "id": "zhoda",
+ "name": {
+  "ru": "Згода",
+  "be": "Згода",
+  "en": "Zhoda"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Згода Zhoda",
+ "docs": [],
+ "lat": 52.832649,
+ "lng": 28.79911,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

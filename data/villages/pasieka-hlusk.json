@@ -1,0 +1,23 @@
+{
+ "id": "pasieka-hlusk",
+ "name": {
+  "ru": "Пасека",
+  "be": "Пасека",
+  "en": "Pasieka"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Пасека Pasieka",
+ "docs": [],
+ "lat": 53.066994,
+ "lng": 28.838616,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

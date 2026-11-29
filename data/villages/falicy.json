@@ -1,0 +1,23 @@
+{
+ "id": "falicy",
+ "name": {
+  "ru": "Фаличи",
+  "be": "Фалічы",
+  "en": "Faličy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Фаличи Фалічы Faličy",
+ "docs": [],
+ "lat": 53.120735,
+ "lng": 28.326852,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

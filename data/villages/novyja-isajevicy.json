@@ -1,0 +1,23 @@
+{
+ "id": "novyja-isajevicy",
+ "name": {
+  "ru": "Новые Исаевичи",
+  "be": "Новыя Ісаевічы",
+  "en": "Novyja Isajevičy"
+ },
+ "kind": {
+  "ru": "хутор",
+  "be": "хутар",
+  "en": "farmstead"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Новые Исаевичи Новыя Ісаевічы Novyja Isajevičy Исаевичи",
+ "docs": [],
+ "lat": 53.023903,
+ "lng": 28.404459,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

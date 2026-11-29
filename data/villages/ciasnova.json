@@ -1,0 +1,23 @@
+{
+ "id": "ciasnova",
+ "name": {
+  "ru": "Тесново",
+  "be": "Цяснова",
+  "en": "Ciasnova"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Тесново Цяснова Ciasnova Теснава",
+ "docs": [],
+ "lat": 52.833464,
+ "lng": 28.453561,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

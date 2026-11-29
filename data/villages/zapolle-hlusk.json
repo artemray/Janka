@@ -1,0 +1,23 @@
+{
+ "id": "zapolle-hlusk",
+ "name": {
+  "ru": "Заполье",
+  "be": "Заполле",
+  "en": "Zapołle"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Заполье Заполле Zapołle",
+ "docs": [],
+ "lat": 52.930241,
+ "lng": 28.729759,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

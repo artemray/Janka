@@ -1,0 +1,23 @@
+{
+ "id": "zukavicy-hlusk",
+ "name": {
+  "ru": "Жуковичи",
+  "be": "Жукавічы",
+  "en": "Žukavičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Жуковичи Жукавічы Žukavičy",
+ "docs": [],
+ "lat": 52.847366,
+ "lng": 28.789522,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

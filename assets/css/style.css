@@ -793,6 +793,7 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
   .priv-big { font-size: 1.3em; }
   .priv-ok { right: 17%; top: 75.5%; font-size: 14px; padding: 3px 12px; }
 }
+.fam-n { color: var(--muted); font-size: .92em; }   /* фамилия двора, если в записи своей нет (списки прихожан) */
 .mem-ok { color: var(--teal); white-space: nowrap; }
 
 /* ---------- Почта (pochta.html, pisma.js) ---------- */

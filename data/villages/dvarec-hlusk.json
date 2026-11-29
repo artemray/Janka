@@ -1,0 +1,23 @@
+{
+ "id": "dvarec-hlusk",
+ "name": {
+  "ru": "Дворец",
+  "be": "Дварэц",
+  "en": "Dvarec"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Дворец Дварэц Dvarec",
+ "docs": [],
+ "lat": 53.04627,
+ "lng": 28.726698,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

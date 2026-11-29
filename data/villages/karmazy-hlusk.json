@@ -1,0 +1,23 @@
+{
+ "id": "karmazy-hlusk",
+ "name": {
+  "ru": "Кармазы",
+  "be": "Кармазы",
+  "en": "Karmazy"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Кармазы Karmazy",
+ "docs": [],
+ "lat": 52.960056,
+ "lng": 28.38587,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

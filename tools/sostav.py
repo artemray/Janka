@@ -12,7 +12,7 @@ for pid, c in S.items():
     for x in c['places']:
         if x.get('lat') is not None: x['km'] = round(km(x['lat'], x['lng'], p['lat'], p['lng']), 1)
         sid = x.get('site')
-        if not sid: continue
+        if not sid or x.get('noParish'): continue   # noParish — место уже чужого прихода или сопоставление под вопросом
         for v in VL:
             if v['id'] == sid and not v.get('parish'): v['parish'] = pid
         f = R + f'data/villages/{sid}.json'

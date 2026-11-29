@@ -1,0 +1,23 @@
+{
+ "id": "lucki-hlusk",
+ "name": {
+  "ru": "Лучки",
+  "be": "Лучкі",
+  "en": "Łučki"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Лучки Лучкі Łučki",
+ "docs": [],
+ "lat": 52.873341,
+ "lng": 28.66325,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

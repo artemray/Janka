@@ -1,0 +1,23 @@
+{
+ "id": "juzafova",
+ "name": {
+  "ru": "Юзефово",
+  "be": "Юзафова",
+  "en": "Juzafova"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Юзефово Юзафова Juzafova Юзефов",
+ "docs": [],
+ "lat": 53.004742,
+ "lng": 28.67827,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

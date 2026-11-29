@@ -1,0 +1,23 @@
+{
+ "id": "harodcyna",
+ "name": {
+  "ru": "Городчина",
+  "be": "Гародчына",
+  "en": "Harodčyna"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Городчина Гародчына Harodčyna Городчин",
+ "docs": [],
+ "lat": 53.033033,
+ "lng": 28.836191,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

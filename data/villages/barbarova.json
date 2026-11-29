@@ -1,0 +1,23 @@
+{
+ "id": "barbarova",
+ "name": {
+  "ru": "Барбарово",
+  "be": "Барбарова",
+  "en": "Barbarova"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Барбарово Барбарова Barbarova Барбаровщизна",
+ "docs": [],
+ "lat": 52.780616,
+ "lng": 28.668351,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "biarezki",
+ "name": {
+  "ru": "Бережки",
+  "be": "Бярэжкі",
+  "en": "Biarežki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Бережки Бярэжкі Biarežki",
+ "docs": [],
+ "lat": 52.806252,
+ "lng": 28.687457,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

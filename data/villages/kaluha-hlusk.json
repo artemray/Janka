@@ -1,0 +1,23 @@
+{
+ "id": "kaluha-hlusk",
+ "name": {
+  "ru": "Калюга",
+  "be": "Калюга",
+  "en": "Kaluha"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Калюга Kaluha",
+ "docs": [],
+ "lat": 52.987785,
+ "lng": 28.640867,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

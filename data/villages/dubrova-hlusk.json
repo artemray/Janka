@@ -1,0 +1,23 @@
+{
+ "id": "dubrova-hlusk",
+ "name": {
+  "ru": "Дуброва",
+  "be": "Дуброва",
+  "en": "Dubrova"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Дуброва Dubrova Дуброва Масловских",
+ "docs": [],
+ "lat": 52.945224,
+ "lng": 28.550061,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

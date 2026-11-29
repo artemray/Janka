@@ -1,0 +1,23 @@
+{
+ "id": "zahlybokaje",
+ "name": {
+  "ru": "Заглубокое",
+  "be": "Заглыбокае",
+  "en": "Zahłybokaje"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Заглубокое Заглыбокае Zahłybokaje Заглубоче",
+ "docs": [],
+ "lat": 53.10636,
+ "lng": 28.9773,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

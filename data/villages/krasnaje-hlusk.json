@@ -1,0 +1,23 @@
+{
+ "id": "krasnaje-hlusk",
+ "name": {
+  "ru": "Красное",
+  "be": "Краснае",
+  "en": "Krasnaje"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Красное Краснае Krasnaje",
+ "docs": [],
+ "lat": 52.956081,
+ "lng": 28.61775,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

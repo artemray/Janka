@@ -1,0 +1,23 @@
+{
+ "id": "kalacicy",
+ "name": {
+  "ru": "Калатичи",
+  "be": "Калацічы",
+  "en": "Kałacičy"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Калатичи Калацічы Kałacičy Калатычи Колатыцкая",
+ "docs": [],
+ "lat": 52.925245,
+ "lng": 28.705211,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

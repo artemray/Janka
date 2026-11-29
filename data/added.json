@@ -1,5 +1,20 @@
 [
  {
+  "key": "p:hlusk-kasciol",
+  "title": {
+   "ru": "Глуск — список прихожан 1878",
+   "be": "Глуск — спіс парафіян 1878",
+   "en": "Hłusk — list of parishioners, 1878"
+  },
+  "code": {
+   "ru": "LVIA, ф. 694, оп. 1, д. 2412 · 1 548 записей",
+   "be": "LVIA, ф. 694, оп. 1, д. 2412 · 1 548 запісаў",
+   "en": "LVIA, ф. 694, оп. 1, д. 2412 · 1 548 entries"
+  },
+  "href": "prihod.html?p=hlusk-kasciol",
+  "date": "2026-11-29T23:29:14+01:00"
+ },
+ {
   "key": "p:porazava-kasciol",
   "title": {
    "ru": "Порозово — список прихожан 1894",

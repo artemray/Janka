@@ -1,0 +1,23 @@
+{
+ "id": "babirova",
+ "name": {
+  "ru": "Бабирово",
+  "be": "Бабірова",
+  "en": "Babirova"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Бабирово Бабірова Babirova Бабиров Бабирев",
+ "docs": [],
+ "lat": 53.034439,
+ "lng": 28.551319,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

@@ -90,12 +90,14 @@
   function drawSostav() {
     const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
     /* столбцы лет — какие есть в данных: справочники (1878, 1887) или ревизии (1795, 1811…; kind: 'rev' — число жителей в индексе) */
-    const S = data.sostav, rev = S.kind === 'rev';
+    const S = data.sostav, rev = S.kind === 'rev' || S.kind === 'list', list = S.kind === 'list';
     const ys = [...new Set(S.places.flatMap((x) => Object.keys(x).filter((k) => /^y\d{4}$/.test(k)).map((k) => k.slice(1))))].sort();
     const hasMetr = S.places.some((x) => x.metr);
     $('sostav-sec').hidden = false;
     $('sostav-title').textContent = L3('Деревни прихода', 'Вёскі парафіі', 'Villages of the parish');
-    $('sostav-intro').textContent = rev
+    $('sostav-intro').textContent = list
+      ? L3(`По списку прихожан ${ys[0]} года: ${S.places.length} мест; ${S.places.filter((x) => x.site).length} из них отмечены на карте.`, `Паводле спісу парафіян ${ys[0]} года: ${S.places.length} месцаў; ${S.places.filter((x) => x.site).length} з іх адзначаны на мапе.`, `From the ${ys[0]} list of parishioners: ${S.places.length} places, ${S.places.filter((x) => x.site).length} of them on the map.`)
+      : rev
       ? L3(`По ревизским сказкам ${ys[0]}–${ys[ys.length - 1]} годов: ${S.places.length} населённых пунктов прихода.`, `Паводле рэвізскіх казак ${ys[0]}–${ys[ys.length - 1]} гадоў: ${S.places.length} населеных пунктаў парафіі.`, `From the revision lists of ${ys[0]}–${ys[ys.length - 1]}: ${S.places.length} places of the parish.`)
       : L3(`По церковным справочникам ${ys.join(' и ')} годов: ${S.places.length} населённых пунктов. Названия в столбцах лет — как в книге. «(?)» — сопоставление с нынешней деревней не подтверждено.`,
       `Паводле царкоўных даведнікаў ${ys.join(' і ')} гадоў: ${S.places.length} населеных пунктаў. Назвы ў слупках гадоў — як у кнізе. «(?)» — супастаўленне з цяперашняй вёскай не пацверджана.`,
@@ -103,7 +105,7 @@
     $('sthead').innerHTML = `<tr><th>${esc(L3('Деревня (ныне)', 'Вёска (цяпер)', 'Village (today)'))}</th>${ys.map((y) => `<th${rev ? ' class="num"' : ''}>${y}</th>`).join('')}${hasMetr ? `<th>${esc(L3('В метриках', 'У метрыках', 'In the registers'))}</th>` : ''}<th class="num">${esc(L3('от храма', 'ад храма', 'from church'))}</th></tr>`;
     $('stbody').innerHTML = S.places.map((x) => {
       const nm = esc(pick(x)) + (x.unsure ? ' <span class="hhn" style="display:inline">(?)</span>' : '');
-      const now = x.now ? ` <span class="hhn" style="display:inline">${esc(L3('ныне', 'цяпер', 'now'))} ${esc(pick(x.now))}</span>` : '';
+      const now = x.now ? ` <span class="hhn" style="display:inline">${esc(L3('ныне', 'цяпер', 'now'))} ${esc(pick(x.now))}</span>` : x.asIs && !x.nf ? ` <span class="hhn" style="display:inline">${esc(L3('в списке:', 'у спісе:', 'in the list:'))} ${esc(x.asIs)}</span>` : '';
       const link = (x.site ? `<a href="derevnja.html?v=${encodeURIComponent(x.site)}">${nm}</a>` : x.parishLink ? `<a href="prihod.html?p=${encodeURIComponent(x.parishLink)}">${nm}</a>` : nm) + now;
       return `<tr><td>${link}</td>${ys.map((y) => `<td${rev ? ' class="num"' : ''}>${esc(x['y' + y] || '—')}</td>`).join('')}${hasMetr ? `<td>${x.metr ? '✓' : ''}</td>` : ''}<td class="num nowrap">${x.km != null && x.km >= 0.5 ? esc(String(x.km).replace('.', LANG === 'en' ? '.' : ',')) + ' ' + L3('км', 'км', 'km') : ''}</td></tr>`;
     }).join('');
@@ -178,7 +180,9 @@
       const m = rows.filter((r) => r.sex === 'М'), f = rows.filter((r) => r.sex === 'Ж');
       const young = (r) => { const a = num(r.age); return a !== null && a < 15; };
       /* двор — номер внутри места (в Порозове нумерация по каждой улице и деревне); без номера — двор считается по месту */
-      const hh = new Set(rows.map((r) => r.place + '|' + (r.hh || ''))).size;
+      /* дворы: нумерация по каждому месту (Порозово) — считаем место+двор; сквозная по всему списку (Глуск) — сам номер двора */
+      const hhP = new Set(rows.map((r) => r.place + '|' + (r.hh || ''))).size, hhG = new Set(rows.filter((r) => r.hh).map((r) => r.hh)).size;
+      const hh = hhG >= hhP * 0.9 ? hhG : hhP;
       const plNames = [...new Set(rows.map((r) => r.place).filter(Boolean))];
       const ages = rows.map((r) => num(r.age)).filter((a) => a !== null);
       const avg = ages.length ? Math.round(ages.reduce((a, b) => a + b, 0) / ages.length) : null;
@@ -210,13 +214,14 @@
       const pages = Math.max(1, Math.ceil(list.length / size));
       if (lpage >= pages) lpage = pages - 1;
       const from = lpage * size;
-      const cols = LIST_COLS[LANG] || LIST_COLS.ru;
+      const cols = (LIST_COLS[LANG] || LIST_COLS.ru).slice();
+      if (rows.length && rows[0].row['Имя (польск.)'] === undefined && rows[0].row['Фамилия (польск.)'] === undefined) cols[2] = LIST_NAME_RU[LANG] || LIST_NAME_RU.ru;
       $('lthead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
       let prevHH = null;
       $('ltbody').innerHTML = list.slice(from, from + size).map((r) => {
         const key = r.place + '|' + r.hh, first = key !== prevHH; prevHH = key;
         const sex = r.sex === 'М' ? (LANG === 'en' ? 'm' : 'м') : r.sex === 'Ж' ? (LANG === 'en' ? 'f' : 'ж') : '';
-        return `<tr${first ? ' class="head1"' : ''}><td>${first ? `${esc(r.hh)}<span class="hhn">${esc(r.place)}</span>` : ''}</td><td class="raw">${esc(r.raw)}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.pl)}${r.est ? `<span class="hhn">${esc(r.est)}</span>` : ''}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sex ? ' ' + sex : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}${fixBtn(r.row, (data.lists.find((L) => L.year === yr) || {}).sheet, data.sheet)}</td></tr>`;
+        return `<tr${first ? ' class="head1"' : ''}><td>${first ? `${esc(r.hh)}<span class="hhn">${esc(r.place)}</span>` : ''}</td><td class="raw">${esc(r.raw)}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.pl)}${r.famNote ? ` <span class="fam-n">${esc(r.famNote)}</span>` : ''}${r.est ? `<span class="hhn">${esc(r.est)}</span>` : ''}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sex ? ' ' + sex : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}${fixBtn(r.row, (data.lists.find((L) => L.year === yr) || {}).sheet, data.sheet)}</td></tr>`;
       }).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
       $('lmore').innerHTML = `<div class="pager">
         <label>${esc(t('perPage'))} <select id="lper">${[25, 50, 100, 200, 0].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n || esc(t('all'))}</option>`).join('')}</select></label>

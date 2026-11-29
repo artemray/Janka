@@ -1,0 +1,23 @@
+{
+ "id": "vaucki-hlusk",
+ "name": {
+  "ru": "Волчки",
+  "be": "Ваўчкі",
+  "en": "Vaŭčki"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Волчки Ваўчкі Vaŭčki Вольчки",
+ "docs": [],
+ "lat": 53.057317,
+ "lng": 28.7356,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

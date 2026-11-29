@@ -1,0 +1,23 @@
+{
+ "id": "hlusk",
+ "name": {
+  "ru": "Глуск",
+  "be": "Глуск",
+  "en": "Hłusk"
+ },
+ "kind": {
+  "ru": "местечко",
+  "be": "мястэчка",
+  "en": "small town"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Глуск Hłusk Глуска Глуске",
+ "docs": [],
+ "lat": 52.899028,
+ "lng": 28.68556,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

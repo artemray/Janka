@@ -1,0 +1,23 @@
+{
+ "id": "tarasavicy",
+ "name": {
+  "ru": "Тарасовичи",
+  "be": "Тарасавічы",
+  "en": "Tarasavičy"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Тарасовичи Тарасавічы Tarasavičy Терасевичи",
+ "docs": [],
+ "lat": 53.154407,
+ "lng": 28.787709,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "turyno",
+ "name": {
+  "ru": "Турино",
+  "be": "Турыно",
+  "en": "Turyno"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Турино Турыно Turyno Турин",
+ "docs": [],
+ "lat": 52.887721,
+ "lng": 28.583137,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

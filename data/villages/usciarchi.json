@@ -1,0 +1,23 @@
+{
+ "id": "usciarchi",
+ "name": {
+  "ru": "Устерхи",
+  "be": "Усцярхі",
+  "en": "Usciarchi"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Устерхи Усцярхі Usciarchi",
+ "docs": [],
+ "lat": 52.89917,
+ "lng": 28.86297,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

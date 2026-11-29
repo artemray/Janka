@@ -26162,5 +26162,1130 @@
    "be": "Лідскі павет, Віленская губерня",
    "en": "Lida district, Vilnia governorate"
   }
+ },
+ {
+  "id": "hlusk",
+  "name": {
+   "ru": "Глуск",
+   "be": "Глуск",
+   "en": "Hłusk"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 52.899028,
+  "lng": 28.68556,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Глуск Hłusk Глуска Глуске",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "padzamsa",
+  "name": {
+   "ru": "Подзамша",
+   "be": "Падзамша",
+   "en": "Padzamša"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": 52.879718,
+  "lng": 28.686299,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Подзамша Падзамша Padzamša Подзамче",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "kalacicy",
+  "name": {
+   "ru": "Калатичи",
+   "be": "Калацічы",
+   "en": "Kałacičy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.925245,
+  "lng": 28.705211,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Калатичи Калацічы Kałacičy Калатычи Колатыцкая",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "turyno",
+  "name": {
+   "ru": "Турино",
+   "be": "Турыно",
+   "en": "Turyno"
+  },
+  "kind": {
+   "ru": "околица",
+   "be": "ваколіца",
+   "en": "okolica"
+  },
+  "lat": 52.887721,
+  "lng": 28.583137,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Турино Турыно Turyno Турин",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "falicy",
+  "name": {
+   "ru": "Фаличи",
+   "be": "Фалічы",
+   "en": "Faličy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.120735,
+  "lng": 28.326852,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Фаличи Фалічы Faličy",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "lucki-hlusk",
+  "name": {
+   "ru": "Лучки",
+   "be": "Лучкі",
+   "en": "Łučki"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": 52.873341,
+  "lng": 28.66325,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лучки Лучкі Łučki",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zapolle-hlusk",
+  "name": {
+   "ru": "Заполье",
+   "be": "Заполле",
+   "en": "Zapołle"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.930241,
+  "lng": 28.729759,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Заполье Заполле Zapołle",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "juzafova",
+  "name": {
+   "ru": "Юзефово",
+   "be": "Юзафова",
+   "en": "Juzafova"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.004742,
+  "lng": 28.67827,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Юзефово Юзафова Juzafova Юзефов",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "sielcy-hlusk",
+  "name": {
+   "ru": "Сельцы",
+   "be": "Сельцы",
+   "en": "Sielcy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.98946,
+  "lng": 28.611151,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Сельцы Sielcy Сельце",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "hlusa",
+  "name": {
+   "ru": "Глуша",
+   "be": "Глуша",
+   "en": "Hłuša"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.087892,
+  "lng": 28.858139,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Глуша Hłuša",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "karytnaje",
+  "name": {
+   "ru": "Корытное",
+   "be": "Карытнае",
+   "en": "Karytnaje"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.170818,
+  "lng": 28.775681,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Корытное Карытнае Karytnaje Корытно",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "bahusouka",
+  "name": {
+   "ru": "Богушовка",
+   "be": "Багушоўка",
+   "en": "Bahušoŭka"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": 53.091729,
+  "lng": 28.940019,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Богушовка Багушоўка Bahušoŭka",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "harodcyna",
+  "name": {
+   "ru": "Городчина",
+   "be": "Гародчына",
+   "en": "Harodčyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": 53.033033,
+  "lng": 28.836191,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Городчина Гародчына Harodčyna Городчин",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zhoda",
+  "name": {
+   "ru": "Згода",
+   "be": "Згода",
+   "en": "Zhoda"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.832649,
+  "lng": 28.79911,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Згода Zhoda",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zukavicy-hlusk",
+  "name": {
+   "ru": "Жуковичи",
+   "be": "Жукавічы",
+   "en": "Žukavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.847366,
+  "lng": 28.789522,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Жуковичи Жукавічы Žukavičy",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "rozlevicy",
+  "name": {
+   "ru": "Розлевичи",
+   "be": "Розлевічы",
+   "en": "Rozlevičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.852506,
+  "lng": 28.801562,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Розлевичи Розлевічы Rozlevičy Розлевиче",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "biarozauka-hlusk",
+  "name": {
+   "ru": "Берёзовка",
+   "be": "Бярозаўка",
+   "en": "Biarozaŭka"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.814855,
+  "lng": 28.80317,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Берёзовка Бярозаўка Biarozaŭka Березовка",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "biarezki",
+  "name": {
+   "ru": "Бережки",
+   "be": "Бярэжкі",
+   "en": "Biarežki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.806252,
+  "lng": 28.687457,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Бережки Бярэжкі Biarežki",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "karmazy-hlusk",
+  "name": {
+   "ru": "Кармазы",
+   "be": "Кармазы",
+   "en": "Karmazy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.960056,
+  "lng": 28.38587,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кармазы Karmazy",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "piatrovicy-hlusk",
+  "name": {
+   "ru": "Петровичи",
+   "be": "Пятровічы",
+   "en": "Piatrovičy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.946843,
+  "lng": 28.401144,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Петровичи Пятровічы Piatrovičy",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zavalocycy",
+  "name": {
+   "ru": "Заволочицы",
+   "be": "Завалочыцы",
+   "en": "Zavałočycy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.068422,
+  "lng": 28.670254,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Заволочицы Завалочыцы Zavałočycy Заволочице Заволочицка",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "usciarchi",
+  "name": {
+   "ru": "Устерхи",
+   "be": "Усцярхі",
+   "en": "Usciarchi"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.89917,
+  "lng": 28.86297,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Устерхи Усцярхі Usciarchi",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "pastavicy",
+  "name": {
+   "ru": "Пастовичи",
+   "be": "Паставічы",
+   "en": "Pastavičy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.051042,
+  "lng": 28.482343,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Пастовичи Паставічы Pastavičy",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "raducicy",
+  "name": {
+   "ru": "Радутичи",
+   "be": "Радуцічы",
+   "en": "Raducičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.166605,
+  "lng": 28.519004,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Радутичи Радуцічы Raducičy",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zarecca-hlusk",
+  "name": {
+   "ru": "Заречье",
+   "be": "Зарэчча",
+   "en": "Zarečča"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.896252,
+  "lng": 28.73448,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Заречье Зарэчча Zarečča",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "kryvanosy",
+  "name": {
+   "ru": "Кривоносы",
+   "be": "Крываносы",
+   "en": "Kryvanosy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.890449,
+  "lng": 28.395644,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кривоносы Крываносы Kryvanosy",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "krasnaje-hlusk",
+  "name": {
+   "ru": "Красное",
+   "be": "Краснае",
+   "en": "Krasnaje"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.956081,
+  "lng": 28.61775,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Красное Краснае Krasnaje",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "dvarec-hlusk",
+  "name": {
+   "ru": "Дворец",
+   "be": "Дварэц",
+   "en": "Dvarec"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.04627,
+  "lng": 28.726698,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дворец Дварэц Dvarec",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "vilca",
+  "name": {
+   "ru": "Вильча",
+   "be": "Вільча",
+   "en": "Vilča"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.99358,
+  "lng": 28.849501,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Вильча Вільча Vilča",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "ciasnova",
+  "name": {
+   "ru": "Тесново",
+   "be": "Цяснова",
+   "en": "Ciasnova"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": 52.833464,
+  "lng": 28.453561,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Тесново Цяснова Ciasnova Теснава",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "vaucki-hlusk",
+  "name": {
+   "ru": "Волчки",
+   "be": "Ваўчкі",
+   "en": "Vaŭčki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": 53.057317,
+  "lng": 28.7356,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Волчки Ваўчкі Vaŭčki Вольчки",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "babirova",
+  "name": {
+   "ru": "Бабирово",
+   "be": "Бабірова",
+   "en": "Babirova"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.034439,
+  "lng": 28.551319,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Бабирово Бабірова Babirova Бабиров Бабирев",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "kaluha-hlusk",
+  "name": {
+   "ru": "Калюга",
+   "be": "Калюга",
+   "en": "Kaluha"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.987785,
+  "lng": 28.640867,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Калюга Kaluha",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "barysauscyna",
+  "name": {
+   "ru": "Борисовщина",
+   "be": "Барысаўшчына",
+   "en": "Barysaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.978582,
+  "lng": 28.728181,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Борисовщина Барысаўшчына Barysaŭščyna Борысовщизна Борисовщизна",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "barbarova",
+  "name": {
+   "ru": "Барбарово",
+   "be": "Барбарова",
+   "en": "Barbarova"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": 52.780616,
+  "lng": 28.668351,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Барбарово Барбарова Barbarova Барбаровщизна",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "novyja-darohi",
+  "name": {
+   "ru": "Новые Дороги",
+   "be": "Новыя Дарогі",
+   "en": "Novyja Darohi"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.053809,
+  "lng": 28.405897,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Новые Дороги Новыя Дарогі Novyja Darohi",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "staryja-darohi",
+  "name": {
+   "ru": "Старые Дороги",
+   "be": "Старыя Дарогі",
+   "en": "Staryja Darohi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.04285,
+  "lng": 28.31632,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Старые Дороги Старыя Дарогі Staryja Darohi",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "pasieka-hlusk",
+  "name": {
+   "ru": "Пасека",
+   "be": "Пасека",
+   "en": "Pasieka"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.066994,
+  "lng": 28.838616,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Пасека Pasieka",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "dubrova-hlusk",
+  "name": {
+   "ru": "Дуброва",
+   "be": "Дуброва",
+   "en": "Dubrova"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": 52.945224,
+  "lng": 28.550061,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дуброва Dubrova Дуброва Масловских",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "novyja-isajevicy",
+  "name": {
+   "ru": "Новые Исаевичи",
+   "be": "Новыя Ісаевічы",
+   "en": "Novyja Isajevičy"
+  },
+  "kind": {
+   "ru": "хутор",
+   "be": "хутар",
+   "en": "farmstead"
+  },
+  "lat": 53.023903,
+  "lng": 28.404459,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Новые Исаевичи Новыя Ісаевічы Novyja Isajevičy Исаевичи",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zahlybokaje",
+  "name": {
+   "ru": "Заглубокое",
+   "be": "Заглыбокае",
+   "en": "Zahłybokaje"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": 53.10636,
+  "lng": 28.9773,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Заглубокое Заглыбокае Zahłybokaje Заглубоче",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "mascisca",
+  "name": {
+   "ru": "Мостище",
+   "be": "Масцішча",
+   "en": "Mascišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.00556,
+  "lng": 28.563823,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Мостище Масцішча Mascišča Селение Могущце",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "uciecha",
+  "name": {
+   "ru": "Утеха",
+   "be": "Уцеха",
+   "en": "Uciecha"
+  },
+  "kind": {
+   "ru": "хутор",
+   "be": "хутар",
+   "en": "farmstead"
+  },
+  "lat": 52.941144,
+  "lng": 28.587649,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Утеха Уцеха Uciecha",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "tarasavicy",
+  "name": {
+   "ru": "Тарасовичи",
+   "be": "Тарасавічы",
+   "en": "Tarasavičy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.154407,
+  "lng": 28.787709,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Тарасовичи Тарасавічы Tarasavičy Терасевичи",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "kavalicy",
+  "name": {
+   "ru": "Каваличи",
+   "be": "Кавалічы",
+   "en": "Kavaličy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": 53.082526,
+  "lng": 28.375264,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Каваличи Кавалічы Kavaličy Коваличи",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
  }
 ]

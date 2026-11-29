@@ -1,0 +1,23 @@
+{
+ "id": "kryvanosy",
+ "name": {
+  "ru": "Кривоносы",
+  "be": "Крываносы",
+  "en": "Kryvanosy"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Кривоносы Крываносы Kryvanosy",
+ "docs": [],
+ "lat": 52.890449,
+ "lng": 28.395644,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "mascisca",
+ "name": {
+  "ru": "Мостище",
+  "be": "Масцішча",
+  "en": "Mascišča"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Мостище Масцішча Mascišča Селение Могущце",
+ "docs": [],
+ "lat": 53.00556,
+ "lng": 28.563823,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}
