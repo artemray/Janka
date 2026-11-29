@@ -40,7 +40,7 @@ function counts(m, u, ex) {
     buys: hist.filter((h) => /^buy:/.test(h.why)).length,
     lands: (m.lands || []).length, villages: (m.lands || []).filter((x) => /^v:/.test(x)).length, rank: m.rank || 'крестьянин',
     created: u && u.metadata && u.metadata.creationTime ? new Date(u.metadata.creationTime).toISOString().slice(0, 10) : '',
-    memories: ex ? ex.memories : null, letters: ex ? ex.letters : null,
+    memories: ex ? ex.memories : null, letters: ex ? ex.letters : null, correspondents: ex ? ex.people : null,
   };
 }
 /* [получено?, сколько есть, сколько нужно] */
@@ -61,7 +61,9 @@ async function firestoreCounts(u) {
     F.getDocs(F.query(F.collection(db, 'stories'), F.where('authorUid', '==', u.uid))),
     F.getDocs(F.query(F.collection(db, 'letters'), F.where('fromUid', '==', u.uid))),
   ]);
-  const x = { memories: st.docs.filter((d) => d.data().status === 'published').length, letters: lt.docs.length };
+  const x = { memories: st.docs.filter((d) => d.data().status === 'published').length, letters: lt.docs.length,
+    /* разные адресаты (решение автора 30.11: в ачивках писем считаются только письма новым людям) */
+    people: new Set(lt.docs.map((d) => d.data().toUid).filter((t) => t && t !== u.uid)).size };
   try { sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), x })); } catch (e) {}
   return x;
 }
@@ -87,10 +89,12 @@ async function run(m) {
   const key = 'janka-ach-' + u.uid; let seen = null;
   try { seen = JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) {}
   const got = res.filter((r) => r[1] === true).map((r) => r[0].id);
-  if (seen) { const fresh = res.filter((r) => r[1] === true && !seen.includes(r[0].id)); fresh.forEach((r, i) => setTimeout(() => popup(r[0]), 600 + i * 1200)); }
   try { localStorage.setItem(key, JSON.stringify([...new Set([...(seen || []), ...got])])); } catch (e) {}
-  if (!box) return;
-  const n = got.length;
+  if (box) render(box, res, got.length);
+  if (seen) { const fresh = res.filter((r) => r[1] === true && !seen.includes(r[0].id)); fresh.forEach((r, i) => setTimeout(() => popup(r[0]), 600 + i * 1200)); }
+}
+function render(box, res, n) {
+  const L = res.map((r) => r[0]);
   box.innerHTML = `<section class="acct-card mem-acc ach" id="nagrady"><h2>${esc(S.title)} <span class="ach-n">${n} ${esc(S.of)} ${L.length}</span></h2>
     <div class="ach-grid">${res.map(([a, ok, have, need]) => {
       /* полученная — название и описание; неполученная — серая, видно только, что нужно сделать (решение автора) */

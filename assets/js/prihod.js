@@ -74,7 +74,7 @@
       try { const txt = await (await fetch(data.downloads[ai].href, { cache: 'no-cache' })).text(); head = txt.split('\n## ')[0].trimEnd() + '\n'; } catch (er) {}
       const q = (v) => (/[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v);
       const body = TYPES.filter((tp) => raw[tp]).map((tp) => {
-        const cols = Object.keys(raw[tp][0] || {});
+        const cols = Object.keys(raw[tp][0] || {}).filter((c) => !['Примечание', 'Искомые фамилии'].includes(c));   /* рабочие пометки не выдаём */
         return `\n## ${SHEET_TABS[tp]}\n` + [cols.map(q).join(','), ...raw[tp].map((r) => cols.map((c) => q(r[c] || '')).join(','))].join('\n');
       }).join('\n');
       const url = URL.createObjectURL(new Blob([head + body + '\n'], { type: 'text/plain;charset=utf-8' }));

@@ -1,5 +1,5 @@
 {
- "_": "Ачивки (решение автора 29.11.2026). Начисляются сами по условию cond; список и описания даёт автор. Типы условий: edits (внесённых правок ≥ n), coins (заработано грошей за всё время ≥ n: за правки и разбор + начисления составителя; покупки не вычитаются), reviewed (разобрано правок ≥ n), memories (опубликованных воспоминаний ≥ n), letters (отправлено писем ≥ n), gifts (начислений составителя за материалы/работу/поддержку ≥ n), buys (покупок доступа ≥ n), rank (сословие из списка any), lands (владений ≥ n), villages (деревень/мест во владении — v:… в колонке G листа «Люди» ≥ n; приходы и уезд не считаются), created (аккаунт создан не позже before, ГГГГ-ММ-ДД). need — что нужно сделать (видно у неполученной вместо описания); icon — картинка автора img/nagrady/<id>.webp или значок из assets/js/nagrady.js (quill, scales, book, envelope, gift, key, tower, star, coin, seal) или путь к картинке img/nagrady/….",
+ "_": "Ачивки (решение автора 29.11.2026). Начисляются сами по условию cond; список и описания даёт автор. Типы условий: edits (внесённых правок ≥ n), coins (заработано грошей за всё время ≥ n: за правки и разбор + начисления составителя; покупки не вычитаются), reviewed (разобрано правок ≥ n), memories (опубликованных воспоминаний ≥ n), letters (отправлено писем ≥ n), correspondents (разных адресатов отправленных писем ≥ n; удалённые письма не считаются), gifts (начислений составителя за материалы/работу/поддержку ≥ n), buys (покупок доступа ≥ n), rank (сословие из списка any), lands (владений ≥ n), villages (деревень/мест во владении — v:… в колонке G листа «Люди» ≥ n; приходы и уезд не считаются), created (аккаунт создан не позже before, ГГГГ-ММ-ДД). need — что нужно сделать (видно у неполученной вместо описания); icon — картинка автора img/nagrady/<id>.webp или значок из assets/js/nagrady.js (quill, scales, book, envelope, gift, key, tower, star, coin, seal) или путь к картинке img/nagrady/….",
  "list": [
   {
    "id": "padpisak",
@@ -124,6 +124,75 @@
    "cond": {
     "type": "villages",
     "n": 50
+   }
+  },
+  {
+   "id": "hanec",
+   "icon": "img/nagrady/hanec.webp",
+   "name": {
+    "ru": "Гонец",
+    "be": "Ганец",
+    "en": "The Courier"
+   },
+   "desc": {
+    "ru": "Десять адресатов. Гонец загнал третью лошадь и просит прибавки к жалованью.",
+    "be": "Дзесяць адрасатаў. Ганец загнаў трэцяга каня і просіць дадаць да жалавання.",
+    "en": "Ten correspondents. The courier has ridden his third horse into the ground and is asking for a raise."
+   },
+   "need": {
+    "ru": "Написать 10 разным людям",
+    "be": "Напісаць 10 розным людзям",
+    "en": "Write to 10 different people"
+   },
+   "cond": {
+    "type": "correspondents",
+    "n": 10
+   }
+  },
+  {
+   "id": "karcmar",
+   "icon": "img/nagrady/karcmar.webp",
+   "name": {
+    "ru": "Как корчмарь на тракте",
+    "be": "Як карчмар на тракце",
+    "en": "Like an Innkeeper on the Highway"
+   },
+   "desc": {
+    "ru": "Пятьдесят адресатов. Вы знаете больше людей, чем корчмарь на Виленском тракте.",
+    "be": "Пяцьдзясят адрасатаў. Вы ведаеце больш людзей, чым карчмар на Віленскім тракце.",
+    "en": "Fifty correspondents. You know more people than an innkeeper on the Vilnia road."
+   },
+   "need": {
+    "ru": "Написать 50 разным людям",
+    "be": "Напісаць 50 розным людзям",
+    "en": "Write to 50 different people"
+   },
+   "cond": {
+    "type": "correspondents",
+    "n": 50
+   }
+  },
+  {
+   "id": "zyhimont-radziwilu",
+   "icon": "img/nagrady/zyhimont-radziwilu.webp",
+   "name": {
+    "ru": "Как Жигимонт Радзивиллу",
+    "be": "Як Жыгімонт Радзівілу",
+    "en": "Like Zygmunt to Radziwiłł"
+   },
+   "desc": {
+    "ru": "Сто адресатов. Сигизмунд Август писал Радзивиллам сотни листов. Вы пишете не одной семье, а сотне людей.",
+    "be": "Сто адрасатаў. Жыгімонт Аўгуст пісаў Радзівілам сотні лістоў. Вы пішаце не адной сям'і, а сотні людзей.",
+    "en": "A hundred correspondents. Zygmunt August wrote hundreds of letters to the Radziwiłłs. You write not to one family but to a hundred people."
+   },
+   "need": {
+    "ru": "Написать 100 разным людям",
+    "be": "Напісаць 100 розным людзям",
+    "en": "Write to 100 different people"
+   },
+   "cond": {
+    "type": "correspondents",
+    "n": 100
    }
   }
  ]

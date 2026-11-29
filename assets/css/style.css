@@ -861,3 +861,8 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
   .ml-msgs { max-height: none; }
   .ml-reply { grid-template-columns: 1fr; }
 }
+/* неполученные достижения — серее и размыто, со знаком вопроса (решение автора 30.11: больше интриги) */
+.ach-b.pic:not(.got) { position: relative; overflow: hidden; background: #E4DDD0; box-shadow: 0 0 0 1px #CDBF9F, inset 0 0 0 3px rgba(255,252,244,.9), inset 0 0 0 4px #D9CCAE; }
+.ach-b.pic:not(.got) img { filter: grayscale(1) blur(3px) opacity(.42) contrast(.85); transform: scale(1.04); }
+.ach-b.pic:not(.got)::after { content: '?'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font: 700 26px var(--serif); color: rgba(96,82,60,.6); text-shadow: 0 0 6px rgba(255,252,244,.9); z-index: 1; }
+.ach-b:not(.pic):not(.got) svg { filter: blur(1.2px); opacity: .55; }
