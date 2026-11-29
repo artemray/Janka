@@ -3,7 +3,7 @@
  "name": {
   "ru": "Лельчицы",
   "be": "Лельчыцы",
-  "en": "Lieĺčycy"
+  "en": "Lelčycy"
  },
  "kind": {
   "ru": "село",
@@ -11,7 +11,7 @@
   "en": "village"
  },
  "parish": "lelcycy",
- "alt": "Лельчицы Лельчыцы Lelčycy Lelczyce Лельчиці Lieĺčycy",
+ "alt": "Лельчицы Лельчыцы Lelčycy Lelczyce Лельчиці",
  "docs": [
   {
    "key": "lel-rev-1795",
@@ -20,7 +20,7 @@
    "title": {
     "ru": "Ревизские сказки Лельчиц и окрестностей",
     "be": "Рэвізскія казкі Лельчыц і ваколіц",
-    "en": "Revision lists of Lieĺčycy and surroundings"
+    "en": "Revision lists of Lelčycy and surroundings"
    },
    "sheetByYear": true,
    "subtitle": {
@@ -31,7 +31,7 @@
    "description": {
     "ru": "Ревизские сказки 1795, 1811, 1816, 1834 и 1858 годов (НИАБ, ф. 333, оп. 9) по селу Лельчицы и деревням Дуброва, Липляны, Буда Стодолицкая (ныне Буда Лельчицкая), Рудня Лельчицкая, Рудня Лохницкая и Рудня Жмурнянская Мозырского уезда. В 1795 году имение — бывшее владение Заграничной капитулы Виленской в казённом ведомстве, позже — помещиков Мезенцова и Козариных. Сказка 1795 года двуязычная (русская и польская страницы), сказка 1811 года — только мужской пол. Всего 3464 строки, по человеку в строке, в порядке сказки.",
     "be": "Рэвізскія казкі 1795, 1811, 1816, 1834 і 1858 гадоў (НГАБ, ф. 333, воп. 9) па сяле Лельчыцы і вёсках Дуброва, Ліпляны, Буда Стадоліцкая (цяпер Буда Лельчыцкая), Рудня Лельчыцкая, Рудня Лохніцкая і Рудня Жмурнянская Мазырскага павета. У 1795 годзе маёнтак — былое ўладанне Замежнай капітулы Віленскай у казённым ведамстве, пазней — памешчыкаў Мезенцава і Казарыных. Казка 1795 года двухмоўная (руская і польская старонкі), казка 1811 года — толькі мужчынскі пол. Усяго 3464 радкі, па чалавеку ў радку, у парадку казкі.",
-    "en": "Revision lists of 1795, 1811, 1816, 1834 and 1858 (NHAB, f. 333, op. 9) for the village of Lieĺčycy and the villages of Dubrova, Lipliany, Buda Stadolickaja (now Buda Lieĺčyckaja), Rudnia Lieĺčyckaja, Rudnia Lochnickaja and Rudnia Žmurnianskaja in Mozyr district. In 1795 the estate was a former possession of the Vilnius Chapter held by the state treasury; later it belonged to the landowners Mezencow and Kozarin. The 1795 list is bilingual (Russian and Polish pages); the 1811 list covers males only. 3464 rows in all, one person per row, in the order of the list."
+    "en": "Revision lists of 1795, 1811, 1816, 1834 and 1858 (NHAB, f. 333, op. 9) for the village of Lelčycy and the villages of Dubrova, Liplany, Buda Stadolickaja (now Buda Lelčyckaja), Rudnia Lelčyckaja, Rudnia Łochnickaja and Rudnia Žmurnianskaja in Mozyr district. In 1795 the estate was a former possession of the Vilnius Chapter held by the state treasury; later it belonged to the landowners Mezencow and Kozarin. The 1795 list is bilingual (Russian and Polish pages); the 1811 list covers males only. 3464 rows in all, one person per row, in the order of the list."
    },
    "csv": {
     "zhiteli": "data/docs/lel-rev/zhiteli.csv",
@@ -51,7 +51,7 @@
      "text": {
       "ru": "В 1795 году Лельчицы, Дуброва и Липляны записаны как бывшие владения Заграничной капитулы Виленской, перешедшие в казну. Имение держал в аренде генерал-майор граф Иван Антонович Соллогуб.",
       "be": "У 1795 годзе Лельчыцы, Дуброва і Ліпляны запісаныя як былыя ўладанні Замежнай капітулы Віленскай, што перайшлі ў казну. Маёнтак трымаў у арэндзе генерал-маёр граф Іван Антонавіч Салагуб.",
-      "en": "In 1795 Lieĺčycy, Dubrova and Lipliany are entered as former possessions of the Vilnius Chapter that had passed to the state treasury. The estate was leased by Major General Count Jan Sołłohub."
+      "en": "In 1795 Lelčycy, Dubrova and Liplany are entered as former possessions of the Vilnius Chapter that had passed to the state treasury. The estate was leased by Major General Count Jan Sołłohub."
      },
      "long": {
       "ru": "",
@@ -71,7 +71,7 @@
      "text": {
       "ru": "У одной из лельчицких крестьянок, Лукерьи, в сказке помечено, что она «бежала до Рудни Дубовой в прошлом 1794 году»; на польской странице — «uciekła do Rudni Dubowey».",
       "be": "У адной з лельчыцкіх сялянак, Лукер’і, у казцы адзначана, што яна «бежала до Рудни Дубовой в прошлом 1794 году»; на польскай старонцы — «uciekła do Rudni Dubowey».",
-      "en": "One of the peasant women of Lieĺčycy, Łukeria, is marked as having “fled to Rudnia Dubowa last year, 1794”; the Polish page reads “uciekła do Rudni Dubowey”."
+      "en": "One of the peasant women of Lelčycy, Łukeria, is marked as having “fled to Rudnia Dubowa last year, 1794”; the Polish page reads “uciekła do Rudni Dubowey”."
      },
      "long": {
       "ru": "",
@@ -111,7 +111,7 @@
      "text": {
       "ru": "В 1811 году у дворовых и части крестьян Лельчиц стоит пометка «куплен» с годом покупки — от 1798 до 1807. Владелец имения — надворный советник Иван Григорьевич Мезенцов.",
       "be": "У 1811 годзе ў дваровых і часткі сялян Лельчыц стаіць пазнака «куплен» з годам пакупкі — ад 1798 да 1807. Уладальнік маёнтка — надворны саветнік Іван Рыгоравіч Мезенцаў.",
-      "en": "In 1811 the household serfs and some peasants of Lieĺčycy are marked “purchased”, with the year of purchase — from 1798 to 1807. The owner of the estate was Court Councillor Iwan Mezencow."
+      "en": "In 1811 the household serfs and some peasants of Lelčycy are marked “purchased”, with the year of purchase — from 1798 to 1807. The owner of the estate was Court Councillor Iwan Mezencow."
      },
      "long": {
       "ru": "",
@@ -208,7 +208,7 @@
    "title": {
     "ru": "Ревизские сказки Лельчиц и окрестностей",
     "be": "Рэвізскія казкі Лельчыц і ваколіц",
-    "en": "Revision lists of Lieĺčycy and surroundings"
+    "en": "Revision lists of Lelčycy and surroundings"
    },
    "sheetByYear": true,
    "subtitle": {
@@ -219,7 +219,7 @@
    "description": {
     "ru": "Ревизские сказки 1795, 1811, 1816, 1834 и 1858 годов (НИАБ, ф. 333, оп. 9) по селу Лельчицы и деревням Дуброва, Липляны, Буда Стодолицкая (ныне Буда Лельчицкая), Рудня Лельчицкая, Рудня Лохницкая и Рудня Жмурнянская Мозырского уезда. В 1795 году имение — бывшее владение Заграничной капитулы Виленской в казённом ведомстве, позже — помещиков Мезенцова и Козариных. Сказка 1795 года двуязычная (русская и польская страницы), сказка 1811 года — только мужской пол. Всего 3464 строки, по человеку в строке, в порядке сказки.",
     "be": "Рэвізскія казкі 1795, 1811, 1816, 1834 і 1858 гадоў (НГАБ, ф. 333, воп. 9) па сяле Лельчыцы і вёсках Дуброва, Ліпляны, Буда Стадоліцкая (цяпер Буда Лельчыцкая), Рудня Лельчыцкая, Рудня Лохніцкая і Рудня Жмурнянская Мазырскага павета. У 1795 годзе маёнтак — былое ўладанне Замежнай капітулы Віленскай у казённым ведамстве, пазней — памешчыкаў Мезенцава і Казарыных. Казка 1795 года двухмоўная (руская і польская старонкі), казка 1811 года — толькі мужчынскі пол. Усяго 3464 радкі, па чалавеку ў радку, у парадку казкі.",
-    "en": "Revision lists of 1795, 1811, 1816, 1834 and 1858 (NHAB, f. 333, op. 9) for the village of Lieĺčycy and the villages of Dubrova, Lipliany, Buda Stadolickaja (now Buda Lieĺčyckaja), Rudnia Lieĺčyckaja, Rudnia Lochnickaja and Rudnia Žmurnianskaja in Mozyr district. In 1795 the estate was a former possession of the Vilnius Chapter held by the state treasury; later it belonged to the landowners Mezencow and Kozarin. The 1795 list is bilingual (Russian and Polish pages); the 1811 list covers males only. 3464 rows in all, one person per row, in the order of the list."
+    "en": "Revision lists of 1795, 1811, 1816, 1834 and 1858 (NHAB, f. 333, op. 9) for the village of Lelčycy and the villages of Dubrova, Liplany, Buda Stadolickaja (now Buda Lelčyckaja), Rudnia Lelčyckaja, Rudnia Łochnickaja and Rudnia Žmurnianskaja in Mozyr district. In 1795 the estate was a former possession of the Vilnius Chapter held by the state treasury; later it belonged to the landowners Mezencow and Kozarin. The 1795 list is bilingual (Russian and Polish pages); the 1811 list covers males only. 3464 rows in all, one person per row, in the order of the list."
    },
    "csv": {
     "zhiteli": "data/docs/lel-rev/zhiteli.csv",
@@ -239,7 +239,7 @@
      "text": {
       "ru": "В 1795 году Лельчицы, Дуброва и Липляны записаны как бывшие владения Заграничной капитулы Виленской, перешедшие в казну. Имение держал в аренде генерал-майор граф Иван Антонович Соллогуб.",
       "be": "У 1795 годзе Лельчыцы, Дуброва і Ліпляны запісаныя як былыя ўладанні Замежнай капітулы Віленскай, што перайшлі ў казну. Маёнтак трымаў у арэндзе генерал-маёр граф Іван Антонавіч Салагуб.",
-      "en": "In 1795 Lieĺčycy, Dubrova and Lipliany are entered as former possessions of the Vilnius Chapter that had passed to the state treasury. The estate was leased by Major General Count Jan Sołłohub."
+      "en": "In 1795 Lelčycy, Dubrova and Liplany are entered as former possessions of the Vilnius Chapter that had passed to the state treasury. The estate was leased by Major General Count Jan Sołłohub."
      },
      "long": {
       "ru": "",
@@ -259,7 +259,7 @@
      "text": {
       "ru": "У одной из лельчицких крестьянок, Лукерьи, в сказке помечено, что она «бежала до Рудни Дубовой в прошлом 1794 году»; на польской странице — «uciekła do Rudni Dubowey».",
       "be": "У адной з лельчыцкіх сялянак, Лукер’і, у казцы адзначана, што яна «бежала до Рудни Дубовой в прошлом 1794 году»; на польскай старонцы — «uciekła do Rudni Dubowey».",
-      "en": "One of the peasant women of Lieĺčycy, Łukeria, is marked as having “fled to Rudnia Dubowa last year, 1794”; the Polish page reads “uciekła do Rudni Dubowey”."
+      "en": "One of the peasant women of Lelčycy, Łukeria, is marked as having “fled to Rudnia Dubowa last year, 1794”; the Polish page reads “uciekła do Rudni Dubowey”."
      },
      "long": {
       "ru": "",
@@ -299,7 +299,7 @@
      "text": {
       "ru": "В 1811 году у дворовых и части крестьян Лельчиц стоит пометка «куплен» с годом покупки — от 1798 до 1807. Владелец имения — надворный советник Иван Григорьевич Мезенцов.",
       "be": "У 1811 годзе ў дваровых і часткі сялян Лельчыц стаіць пазнака «куплен» з годам пакупкі — ад 1798 да 1807. Уладальнік маёнтка — надворны саветнік Іван Рыгоравіч Мезенцаў.",
-      "en": "In 1811 the household serfs and some peasants of Lieĺčycy are marked “purchased”, with the year of purchase — from 1798 to 1807. The owner of the estate was Court Councillor Iwan Mezencow."
+      "en": "In 1811 the household serfs and some peasants of Lelčycy are marked “purchased”, with the year of purchase — from 1798 to 1807. The owner of the estate was Court Councillor Iwan Mezencow."
      },
      "long": {
       "ru": "",
@@ -398,7 +398,7 @@
    "title": {
     "ru": "Ревизские сказки Лельчиц и окрестностей",
     "be": "Рэвізскія казкі Лельчыц і ваколіц",
-    "en": "Revision lists of Lieĺčycy and surroundings"
+    "en": "Revision lists of Lelčycy and surroundings"
    },
    "sheetByYear": true,
    "subtitle": {
@@ -409,7 +409,7 @@
    "description": {
     "ru": "Ревизские сказки 1795, 1811, 1816, 1834 и 1858 годов (НИАБ, ф. 333, оп. 9) по селу Лельчицы и деревням Дуброва, Липляны, Буда Стодолицкая (ныне Буда Лельчицкая), Рудня Лельчицкая, Рудня Лохницкая и Рудня Жмурнянская Мозырского уезда. В 1795 году имение — бывшее владение Заграничной капитулы Виленской в казённом ведомстве, позже — помещиков Мезенцова и Козариных. Сказка 1795 года двуязычная (русская и польская страницы), сказка 1811 года — только мужской пол. Всего 3464 строки, по человеку в строке, в порядке сказки.",
     "be": "Рэвізскія казкі 1795, 1811, 1816, 1834 і 1858 гадоў (НГАБ, ф. 333, воп. 9) па сяле Лельчыцы і вёсках Дуброва, Ліпляны, Буда Стадоліцкая (цяпер Буда Лельчыцкая), Рудня Лельчыцкая, Рудня Лохніцкая і Рудня Жмурнянская Мазырскага павета. У 1795 годзе маёнтак — былое ўладанне Замежнай капітулы Віленскай у казённым ведамстве, пазней — памешчыкаў Мезенцава і Казарыных. Казка 1795 года двухмоўная (руская і польская старонкі), казка 1811 года — толькі мужчынскі пол. Усяго 3464 радкі, па чалавеку ў радку, у парадку казкі.",
-    "en": "Revision lists of 1795, 1811, 1816, 1834 and 1858 (NHAB, f. 333, op. 9) for the village of Lieĺčycy and the villages of Dubrova, Lipliany, Buda Stadolickaja (now Buda Lieĺčyckaja), Rudnia Lieĺčyckaja, Rudnia Lochnickaja and Rudnia Žmurnianskaja in Mozyr district. In 1795 the estate was a former possession of the Vilnius Chapter held by the state treasury; later it belonged to the landowners Mezencow and Kozarin. The 1795 list is bilingual (Russian and Polish pages); the 1811 list covers males only. 3464 rows in all, one person per row, in the order of the list."
+    "en": "Revision lists of 1795, 1811, 1816, 1834 and 1858 (NHAB, f. 333, op. 9) for the village of Lelčycy and the villages of Dubrova, Liplany, Buda Stadolickaja (now Buda Lelčyckaja), Rudnia Lelčyckaja, Rudnia Łochnickaja and Rudnia Žmurnianskaja in Mozyr district. In 1795 the estate was a former possession of the Vilnius Chapter held by the state treasury; later it belonged to the landowners Mezencow and Kozarin. The 1795 list is bilingual (Russian and Polish pages); the 1811 list covers males only. 3464 rows in all, one person per row, in the order of the list."
    },
    "csv": {
     "zhiteli": "data/docs/lel-rev/zhiteli.csv",
@@ -429,7 +429,7 @@
      "text": {
       "ru": "В 1795 году Лельчицы, Дуброва и Липляны записаны как бывшие владения Заграничной капитулы Виленской, перешедшие в казну. Имение держал в аренде генерал-майор граф Иван Антонович Соллогуб.",
       "be": "У 1795 годзе Лельчыцы, Дуброва і Ліпляны запісаныя як былыя ўладанні Замежнай капітулы Віленскай, што перайшлі ў казну. Маёнтак трымаў у арэндзе генерал-маёр граф Іван Антонавіч Салагуб.",
-      "en": "In 1795 Lieĺčycy, Dubrova and Lipliany are entered as former possessions of the Vilnius Chapter that had passed to the state treasury. The estate was leased by Major General Count Jan Sołłohub."
+      "en": "In 1795 Lelčycy, Dubrova and Liplany are entered as former possessions of the Vilnius Chapter that had passed to the state treasury. The estate was leased by Major General Count Jan Sołłohub."
      },
      "long": {
       "ru": "",
@@ -449,7 +449,7 @@
      "text": {
       "ru": "У одной из лельчицких крестьянок, Лукерьи, в сказке помечено, что она «бежала до Рудни Дубовой в прошлом 1794 году»; на польской странице — «uciekła do Rudni Dubowey».",
       "be": "У адной з лельчыцкіх сялянак, Лукер’і, у казцы адзначана, што яна «бежала до Рудни Дубовой в прошлом 1794 году»; на польскай старонцы — «uciekła do Rudni Dubowey».",
-      "en": "One of the peasant women of Lieĺčycy, Łukeria, is marked as having “fled to Rudnia Dubowa last year, 1794”; the Polish page reads “uciekła do Rudni Dubowey”."
+      "en": "One of the peasant women of Lelčycy, Łukeria, is marked as having “fled to Rudnia Dubowa last year, 1794”; the Polish page reads “uciekła do Rudni Dubowey”."
      },
      "long": {
       "ru": "",
@@ -489,7 +489,7 @@
      "text": {
       "ru": "В 1811 году у дворовых и части крестьян Лельчиц стоит пометка «куплен» с годом покупки — от 1798 до 1807. Владелец имения — надворный советник Иван Григорьевич Мезенцов.",
       "be": "У 1811 годзе ў дваровых і часткі сялян Лельчыц стаіць пазнака «куплен» з годам пакупкі — ад 1798 да 1807. Уладальнік маёнтка — надворны саветнік Іван Рыгоравіч Мезенцаў.",
-      "en": "In 1811 the household serfs and some peasants of Lieĺčycy are marked “purchased”, with the year of purchase — from 1798 to 1807. The owner of the estate was Court Councillor Iwan Mezencow."
+      "en": "In 1811 the household serfs and some peasants of Lelčycy are marked “purchased”, with the year of purchase — from 1798 to 1807. The owner of the estate was Court Councillor Iwan Mezencow."
      },
      "long": {
       "ru": "",
@@ -586,7 +586,7 @@
    "title": {
     "ru": "Ревизские сказки Лельчиц и окрестностей",
     "be": "Рэвізскія казкі Лельчыц і ваколіц",
-    "en": "Revision lists of Lieĺčycy and surroundings"
+    "en": "Revision lists of Lelčycy and surroundings"
    },
    "sheetByYear": true,
    "subtitle": {
@@ -597,7 +597,7 @@
    "description": {
     "ru": "Ревизские сказки 1795, 1811, 1816, 1834 и 1858 годов (НИАБ, ф. 333, оп. 9) по селу Лельчицы и деревням Дуброва, Липляны, Буда Стодолицкая (ныне Буда Лельчицкая), Рудня Лельчицкая, Рудня Лохницкая и Рудня Жмурнянская Мозырского уезда. В 1795 году имение — бывшее владение Заграничной капитулы Виленской в казённом ведомстве, позже — помещиков Мезенцова и Козариных. Сказка 1795 года двуязычная (русская и польская страницы), сказка 1811 года — только мужской пол. Всего 3464 строки, по человеку в строке, в порядке сказки.",
     "be": "Рэвізскія казкі 1795, 1811, 1816, 1834 і 1858 гадоў (НГАБ, ф. 333, воп. 9) па сяле Лельчыцы і вёсках Дуброва, Ліпляны, Буда Стадоліцкая (цяпер Буда Лельчыцкая), Рудня Лельчыцкая, Рудня Лохніцкая і Рудня Жмурнянская Мазырскага павета. У 1795 годзе маёнтак — былое ўладанне Замежнай капітулы Віленскай у казённым ведамстве, пазней — памешчыкаў Мезенцава і Казарыных. Казка 1795 года двухмоўная (руская і польская старонкі), казка 1811 года — толькі мужчынскі пол. Усяго 3464 радкі, па чалавеку ў радку, у парадку казкі.",
-    "en": "Revision lists of 1795, 1811, 1816, 1834 and 1858 (NHAB, f. 333, op. 9) for the village of Lieĺčycy and the villages of Dubrova, Lipliany, Buda Stadolickaja (now Buda Lieĺčyckaja), Rudnia Lieĺčyckaja, Rudnia Lochnickaja and Rudnia Žmurnianskaja in Mozyr district. In 1795 the estate was a former possession of the Vilnius Chapter held by the state treasury; later it belonged to the landowners Mezencow and Kozarin. The 1795 list is bilingual (Russian and Polish pages); the 1811 list covers males only. 3464 rows in all, one person per row, in the order of the list."
+    "en": "Revision lists of 1795, 1811, 1816, 1834 and 1858 (NHAB, f. 333, op. 9) for the village of Lelčycy and the villages of Dubrova, Liplany, Buda Stadolickaja (now Buda Lelčyckaja), Rudnia Lelčyckaja, Rudnia Łochnickaja and Rudnia Žmurnianskaja in Mozyr district. In 1795 the estate was a former possession of the Vilnius Chapter held by the state treasury; later it belonged to the landowners Mezencow and Kozarin. The 1795 list is bilingual (Russian and Polish pages); the 1811 list covers males only. 3464 rows in all, one person per row, in the order of the list."
    },
    "csv": {
     "zhiteli": "data/docs/lel-rev/zhiteli.csv",
@@ -617,7 +617,7 @@
      "text": {
       "ru": "В 1795 году Лельчицы, Дуброва и Липляны записаны как бывшие владения Заграничной капитулы Виленской, перешедшие в казну. Имение держал в аренде генерал-майор граф Иван Антонович Соллогуб.",
       "be": "У 1795 годзе Лельчыцы, Дуброва і Ліпляны запісаныя як былыя ўладанні Замежнай капітулы Віленскай, што перайшлі ў казну. Маёнтак трымаў у арэндзе генерал-маёр граф Іван Антонавіч Салагуб.",
-      "en": "In 1795 Lieĺčycy, Dubrova and Lipliany are entered as former possessions of the Vilnius Chapter that had passed to the state treasury. The estate was leased by Major General Count Jan Sołłohub."
+      "en": "In 1795 Lelčycy, Dubrova and Liplany are entered as former possessions of the Vilnius Chapter that had passed to the state treasury. The estate was leased by Major General Count Jan Sołłohub."
      },
      "long": {
       "ru": "",
@@ -637,7 +637,7 @@
      "text": {
       "ru": "У одной из лельчицких крестьянок, Лукерьи, в сказке помечено, что она «бежала до Рудни Дубовой в прошлом 1794 году»; на польской странице — «uciekła do Rudni Dubowey».",
       "be": "У адной з лельчыцкіх сялянак, Лукер’і, у казцы адзначана, што яна «бежала до Рудни Дубовой в прошлом 1794 году»; на польскай старонцы — «uciekła do Rudni Dubowey».",
-      "en": "One of the peasant women of Lieĺčycy, Łukeria, is marked as having “fled to Rudnia Dubowa last year, 1794”; the Polish page reads “uciekła do Rudni Dubowey”."
+      "en": "One of the peasant women of Lelčycy, Łukeria, is marked as having “fled to Rudnia Dubowa last year, 1794”; the Polish page reads “uciekła do Rudni Dubowey”."
      },
      "long": {
       "ru": "",
@@ -677,7 +677,7 @@
      "text": {
       "ru": "В 1811 году у дворовых и части крестьян Лельчиц стоит пометка «куплен» с годом покупки — от 1798 до 1807. Владелец имения — надворный советник Иван Григорьевич Мезенцов.",
       "be": "У 1811 годзе ў дваровых і часткі сялян Лельчыц стаіць пазнака «куплен» з годам пакупкі — ад 1798 да 1807. Уладальнік маёнтка — надворны саветнік Іван Рыгоравіч Мезенцаў.",
-      "en": "In 1811 the household serfs and some peasants of Lieĺčycy are marked “purchased”, with the year of purchase — from 1798 to 1807. The owner of the estate was Court Councillor Iwan Mezencow."
+      "en": "In 1811 the household serfs and some peasants of Lelčycy are marked “purchased”, with the year of purchase — from 1798 to 1807. The owner of the estate was Court Councillor Iwan Mezencow."
      },
      "long": {
       "ru": "",
@@ -774,7 +774,7 @@
    "title": {
     "ru": "Ревизские сказки Лельчиц и окрестностей",
     "be": "Рэвізскія казкі Лельчыц і ваколіц",
-    "en": "Revision lists of Lieĺčycy and surroundings"
+    "en": "Revision lists of Lelčycy and surroundings"
    },
    "sheetByYear": true,
    "subtitle": {
@@ -785,7 +785,7 @@
    "description": {
     "ru": "Ревизские сказки 1795, 1811, 1816, 1834 и 1858 годов (НИАБ, ф. 333, оп. 9) по селу Лельчицы и деревням Дуброва, Липляны, Буда Стодолицкая (ныне Буда Лельчицкая), Рудня Лельчицкая, Рудня Лохницкая и Рудня Жмурнянская Мозырского уезда. В 1795 году имение — бывшее владение Заграничной капитулы Виленской в казённом ведомстве, позже — помещиков Мезенцова и Козариных. Сказка 1795 года двуязычная (русская и польская страницы), сказка 1811 года — только мужской пол. Всего 3464 строки, по человеку в строке, в порядке сказки.",
     "be": "Рэвізскія казкі 1795, 1811, 1816, 1834 і 1858 гадоў (НГАБ, ф. 333, воп. 9) па сяле Лельчыцы і вёсках Дуброва, Ліпляны, Буда Стадоліцкая (цяпер Буда Лельчыцкая), Рудня Лельчыцкая, Рудня Лохніцкая і Рудня Жмурнянская Мазырскага павета. У 1795 годзе маёнтак — былое ўладанне Замежнай капітулы Віленскай у казённым ведамстве, пазней — памешчыкаў Мезенцава і Казарыных. Казка 1795 года двухмоўная (руская і польская старонкі), казка 1811 года — толькі мужчынскі пол. Усяго 3464 радкі, па чалавеку ў радку, у парадку казкі.",
-    "en": "Revision lists of 1795, 1811, 1816, 1834 and 1858 (NHAB, f. 333, op. 9) for the village of Lieĺčycy and the villages of Dubrova, Lipliany, Buda Stadolickaja (now Buda Lieĺčyckaja), Rudnia Lieĺčyckaja, Rudnia Lochnickaja and Rudnia Žmurnianskaja in Mozyr district. In 1795 the estate was a former possession of the Vilnius Chapter held by the state treasury; later it belonged to the landowners Mezencow and Kozarin. The 1795 list is bilingual (Russian and Polish pages); the 1811 list covers males only. 3464 rows in all, one person per row, in the order of the list."
+    "en": "Revision lists of 1795, 1811, 1816, 1834 and 1858 (NHAB, f. 333, op. 9) for the village of Lelčycy and the villages of Dubrova, Liplany, Buda Stadolickaja (now Buda Lelčyckaja), Rudnia Lelčyckaja, Rudnia Łochnickaja and Rudnia Žmurnianskaja in Mozyr district. In 1795 the estate was a former possession of the Vilnius Chapter held by the state treasury; later it belonged to the landowners Mezencow and Kozarin. The 1795 list is bilingual (Russian and Polish pages); the 1811 list covers males only. 3464 rows in all, one person per row, in the order of the list."
    },
    "csv": {
     "zhiteli": "data/docs/lel-rev/zhiteli.csv",
@@ -805,7 +805,7 @@
      "text": {
       "ru": "В 1795 году Лельчицы, Дуброва и Липляны записаны как бывшие владения Заграничной капитулы Виленской, перешедшие в казну. Имение держал в аренде генерал-майор граф Иван Антонович Соллогуб.",
       "be": "У 1795 годзе Лельчыцы, Дуброва і Ліпляны запісаныя як былыя ўладанні Замежнай капітулы Віленскай, што перайшлі ў казну. Маёнтак трымаў у арэндзе генерал-маёр граф Іван Антонавіч Салагуб.",
-      "en": "In 1795 Lieĺčycy, Dubrova and Lipliany are entered as former possessions of the Vilnius Chapter that had passed to the state treasury. The estate was leased by Major General Count Jan Sołłohub."
+      "en": "In 1795 Lelčycy, Dubrova and Liplany are entered as former possessions of the Vilnius Chapter that had passed to the state treasury. The estate was leased by Major General Count Jan Sołłohub."
      },
      "long": {
       "ru": "",
@@ -825,7 +825,7 @@
      "text": {
       "ru": "У одной из лельчицких крестьянок, Лукерьи, в сказке помечено, что она «бежала до Рудни Дубовой в прошлом 1794 году»; на польской странице — «uciekła do Rudni Dubowey».",
       "be": "У адной з лельчыцкіх сялянак, Лукер’і, у казцы адзначана, што яна «бежала до Рудни Дубовой в прошлом 1794 году»; на польскай старонцы — «uciekła do Rudni Dubowey».",
-      "en": "One of the peasant women of Lieĺčycy, Łukeria, is marked as having “fled to Rudnia Dubowa last year, 1794”; the Polish page reads “uciekła do Rudni Dubowey”."
+      "en": "One of the peasant women of Lelčycy, Łukeria, is marked as having “fled to Rudnia Dubowa last year, 1794”; the Polish page reads “uciekła do Rudni Dubowey”."
      },
      "long": {
       "ru": "",
@@ -865,7 +865,7 @@
      "text": {
       "ru": "В 1811 году у дворовых и части крестьян Лельчиц стоит пометка «куплен» с годом покупки — от 1798 до 1807. Владелец имения — надворный советник Иван Григорьевич Мезенцов.",
       "be": "У 1811 годзе ў дваровых і часткі сялян Лельчыц стаіць пазнака «куплен» з годам пакупкі — ад 1798 да 1807. Уладальнік маёнтка — надворны саветнік Іван Рыгоравіч Мезенцаў.",
-      "en": "In 1811 the household serfs and some peasants of Lieĺčycy are marked “purchased”, with the year of purchase — from 1798 to 1807. The owner of the estate was Court Councillor Iwan Mezencow."
+      "en": "In 1811 the household serfs and some peasants of Lelčycy are marked “purchased”, with the year of purchase — from 1798 to 1807. The owner of the estate was Court Councillor Iwan Mezencow."
      },
      "long": {
       "ru": "",

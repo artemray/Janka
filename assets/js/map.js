@@ -103,7 +103,7 @@
     const b = e.target.closest('button'); if (!b || b.dataset.m === mode) return;
     mode = b.dataset.m;
     history.replaceState(null, '', mode === 'v' ? '#villages' : location.pathname + location.search);
-    selected = null; drawModes(); drawLegend(); fitAll(); start();
+    selected = null; drawModes(); drawLegend(); drawMarkers(); start();   /* карта остаётся на месте (решение автора 29.11: без прыжков при смене режима) */
   });
   window.addEventListener('hashchange', () => { if ((location.hash === '#villages') !== (mode === 'v')) location.reload(); });
   /* «Недавно добавлено» — не длиннее блока «Почему „Янка“»: лишние строки снизу убираем (не меньше двух) */
