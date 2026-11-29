@@ -34,6 +34,8 @@ function counts(m, u, ex) {
   const hist = m.hist || [];
   return {
     edits: (m.edits && m.edits.accepted) || 0, reviewed: m.reviewed || 0,
+    /* заработано за всё время: правки и разбор (earned) + начисления составителя; покупки не вычитаются */
+    coins: (m.earned || 0) + hist.filter((h) => h.coins > 0 && !/^buy:/.test(h.why)).reduce((s, h) => s + h.coins, 0),
     gifts: hist.filter((h) => h.coins > 0 && !/^buy:/.test(h.why)).length,
     buys: hist.filter((h) => /^buy:/.test(h.why)).length,
     lands: (m.lands || []).length, rank: m.rank || 'крестьянин',
@@ -93,7 +95,7 @@ async function run(m) {
     <div class="ach-grid">${res.map(([a, ok, have, need]) => {
       /* полученная — название и описание; неполученная — серая, видно только, что нужно сделать (решение автора) */
       const prog = !ok && need > 1 && ok !== null, card = /^img\//.test(a.icon || '') ? ' pic' : '';
-      const tip = ok ? `${pick(a.name)} — ${pick(a.desc)}${a.about ? ' ' + pick(a.about) : ''}` : `${pick(a.need || a.desc)}${prog ? ` (${have} ${S.of} ${need})` : ''}`;
+      const tip = ok ? `${pick(a.name)} — ${pick(a.desc)}`   /* справку about пока не показываем (решение автора 29.11) */ : `${pick(a.need || a.desc)}${prog ? ` (${have} ${S.of} ${need})` : ''}`;
       return `<span class="ach-i tip${ok ? ' got' : ''}" tabindex="0" data-tip="${esc(tip)}"><span class="ach-b${ok ? ' got' : ''}${card}">${badge(a)}</span><span class="ach-t">${esc(ok ? pick(a.name) : pick(a.need || a.name))}</span>${prog ? `<span class="ach-p"><i style="width:${Math.round(have / need * 100)}%"></i></span><span class="ach-c">${have}/${need}</span>` : ''}</span>`;
     }).join('')}</div>
 </section>`;
