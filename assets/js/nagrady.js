@@ -94,7 +94,7 @@ async function run(m) {
       /* полученная — название и описание; неполученная — серая, видно только, что нужно сделать (решение автора) */
       const prog = !ok && need > 1 && ok !== null, card = /^img\//.test(a.icon || '') ? ' pic' : '';
       const tip = ok ? `${pick(a.name)} — ${pick(a.desc)}${a.about ? ' ' + pick(a.about) : ''}` : `${pick(a.need || a.desc)}${prog ? ` (${have} ${S.of} ${need})` : ''}`;
-      return `<span class="ach-i tip${ok ? ' got' : ''}" tabindex="0" data-tip="${esc(tip)}"><span class="ach-b${ok ? ' got' : ''}${card}">${badge(a)}</span><span class="ach-t">${esc(ok ? pick(a.name) : pick(a.need || a.name))}</span>${prog ? `<span class="ach-p"><i style="width:${Math.round(have / need * 100)}%"></i></span><span class="ach-c">${have} ${esc(S.of)} ${need}</span>` : ''}</span>`;
+      return `<span class="ach-i tip${ok ? ' got' : ''}" tabindex="0" data-tip="${esc(tip)}"><span class="ach-b${ok ? ' got' : ''}${card}">${badge(a)}</span><span class="ach-t">${esc(ok ? pick(a.name) : pick(a.need || a.name))}</span>${prog ? `<span class="ach-p"><i style="width:${Math.round(have / need * 100)}%"></i></span><span class="ach-c">${have}/${need}</span>` : ''}</span>`;
     }).join('')}</div>
 </section>`;
 }

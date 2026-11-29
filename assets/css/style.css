@@ -727,3 +727,13 @@ tr.fixing td { background: #FFF4D6; }
 .ach-pop .ach-b.pic, .ach-pop .ach-b.pic img { width: 110px; height: 110px; }
 .ach-p { width: 80px; }
 .ach-c { font-size: 11px; color: var(--muted); }
+/* картинки ачивок в блоке на 30% меньше (решение автора 29.11) */
+.ach-grid { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); }
+.ach-grid .ach-b.pic, .ach-grid .ach-b.pic img { width: 67px; height: 67px; border-radius: 10px; }
+.ach-grid .ach-p { width: 60px; }
+/* подписи под ачивками нет — название и что нужно сделать видно при наведении (решение автора 29.11) */
+.ach-grid .ach-t { display: none; }
+.ach-grid .ach-c { font-size: 11px; line-height: 1; color: var(--muted); margin-top: -1px; }
+.ach-grid { grid-template-columns: repeat(auto-fill, 67px); gap: 14px; }
+.ach-grid .ach-p { width: 67px; }
+.ach-i.tip::after { left: 0; transform: none; }
