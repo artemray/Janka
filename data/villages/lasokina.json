@@ -1,0 +1,257 @@
+{
+ "id": "lasokina",
+ "name": {
+  "ru": "Лосокино",
+  "be": "Ласокіна",
+  "en": "Łasokina"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "alt": "Лосокино Ласокіна Łosokin Лосокин Losokin",
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ },
+ "docs": [
+  {
+   "key": "prs-viz-1738",
+   "type": "inventory",
+   "sheet": "1YX4kp2vzhYP67IpjlcbOm7iF8EPVSJpqrzrA3Hw_B90",
+   "title": {
+    "ru": "Визитация Першайского костёла",
+    "be": "Візітацыя Першайскага касцёла",
+    "en": "Visitation of the Pieršai church"
+   },
+   "tab": {
+    "ru": "Визитация",
+    "be": "Візітацыя",
+    "en": "Visitation"
+   },
+   "tabShort": {
+    "ru": "виз.",
+    "be": "віз.",
+    "en": "vis."
+   },
+   "subtitle": {
+    "ru": "Визитация костёла 1738 года · Минский деканат",
+    "be": "Візітацыя касцёла 1738 года · Мінскі дэканат",
+    "en": "Church visitation of 1738 · Minsk deanery"
+   },
+   "description": {
+    "ru": "Визитация Першайского приходского костёла, проведённая 10 ноября 1738 года минским деканом Гаспаром Щепковским. В ней описаны деревянный костёл, алтари, серебро, облачения и книги, фундации, плебания, школа и церковные земли, фольварк Лосокин с его границами, семь дворов церковных подданных в Лосокине и биография плебана Антония Розы.",
+    "be": "Візітацыя Першайскага парафіяльнага касцёла, праведзеная 10 лістапада 1738 года мінскім дэканам Гаспарам Шчэпкоўскім. У ёй апісаны драўляны касцёл, алтары, срэбра, арнаты і кнігі, фундацыі, плябанія, школа і царкоўныя землі, фальварак Ласокін з яго межамі, сем двароў царкоўных падданых у Ласокіне і біяграфія плябана Антонія Розы.",
+    "en": "The visitation of the Pieršai parish church carried out on 10 November 1738 by the Minsk dean Gaspar Szczepkowski. It describes the wooden church, its altars, silver, vestments and books, the foundations, presbytery, school and church lands, the Łosokin farmstead and its boundaries, the seven households of church peasants in Łosokin and the biography of the parish priest Antoni Rosa."
+   },
+   "csv": {
+    "zhiteli": "data/docs/prs-viz-1738/zhiteli.csv",
+    "dvory": "data/docs/prs-viz-1738/dvory.csv",
+    "mesta": "data/docs/prs-viz-1738/mesta.csv"
+   },
+   "finds": [
+    {
+     "kind": "fact",
+     "date": "10.11.1738",
+     "source": "VUB RS, ф. F5, A56-10404, л. 2 об.",
+     "tag": {
+      "ru": "Деревянный костёл с тремя куполами",
+      "be": "Драўляны касцёл з трыма купаламі",
+      "en": "A wooden church with three domes"
+     },
+     "text": {
+      "ru": "Першайский костёл был деревянным, в форме креста, с одиннадцатью большими и двумя малыми окнами и тремя большими куполами с крестами.",
+      "be": "Першайскі касцёл быў драўляным, у форме крыжа, з адзінаццаццю вялікімі і двума малымі вокнамі і трыма вялікімі купаламі з крыжамі.",
+      "en": "The Pieršai church was built of wood in the shape of a cross, with eleven large and two small windows and three large domes topped with crosses."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1738",
+     "source": "VUB RS, ф. F5, A56-10404, лл. 2 об., 5",
+     "tag": {
+      "ru": "Органист за счёт плебана",
+      "be": "Арганіст за кошт плябана",
+      "en": "An organist trained by the priest"
+     },
+     "text": {
+      "ru": "Плебан Антоний Роза на свои деньги выучил читать и играть на органе Казимира — сына жителя церковного плаца — и починил органы.",
+      "be": "Плябан Антоній Роза за свае грошы навучыў чытаць і граць на аргане Казіміра — сына жыхара царкоўнага пляца — і адрамантаваў арганы.",
+      "en": "At his own expense the priest Antoni Rosa taught Kazimierz, the son of a man living on a church plot, to read and play the organ, and had the organ repaired."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1738",
+     "source": "VUB RS, ф. F5, A56-10404, лл. 5, 6",
+     "tag": {
+      "ru": "Всё построил плебан",
+      "be": "Усё пабудаваў плябан",
+      "en": "Built by the priest"
+     },
+     "text": {
+      "ru": "Все постройки плебании — избу с печью из зелёных кафлей, амбары, конюшню, гумно — а также школу и корчму на тракте из Минска в Вильну плебан Антоний Роза возвёл на собственные средства.",
+      "be": "Усе будынкі плябаніі — хату з печчу з зялёнай кафлі, свірны, стайню, гумно — а таксама школу і карчму на гасцінцы з Мінска ў Вільню плябан Антоній Роза ўзвёў за ўласныя сродкі.",
+      "en": "All the presbytery buildings — a cottage with a green-tiled stove, granaries, a stable and a threshing barn — as well as the school and a tavern on the Minsk–Vilnia road were built by the priest Antoni Rosa at his own expense."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1738",
+     "source": "VUB RS, ф. F5, A56-10404, л. 7",
+     "tag": {
+      "ru": "Подданные костёла в Лосокине",
+      "be": "Падданыя касцёла ў Ласокіне",
+      "en": "The church’s peasants in Łosokin"
+     },
+     "text": {
+      "ru": "Костёлу принадлежали семь дворов в деревне Лосокин — Серафиновичи, Линкевичи и вдова Кристина Менчукова. Они работали на костёл четыре дня в неделю и давали бочку ржи и бочку овса; чинш с волоки «теперь не дают».",
+      "be": "Касцёлу належалі сем двароў у вёсцы Ласокін — Серафіновічы, Лінкевічы і ўдава Крысціна Мянчукова. Яны працавалі на касцёл чатыры дні на тыдзень і давалі бочку жыта і бочку аўса; чынш з валокі «цяпер не даюць».",
+      "en": "The church owned seven households in the village of Łosokin — the Serafinowicz and Linkiewicz families and the widow Krystyna Mienczukowa. They worked for the church four days a week and gave a barrel of rye and a barrel of oats; the rent per włóka was “now not paid”."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1738",
+     "source": "VUB RS, ф. F5, A56-10404, л. 7 об.",
+     "tag": {
+      "ru": "Кто такой плебан Роза",
+      "be": "Хто такі плябан Роза",
+      "en": "Who was Father Rosa"
+     },
+     "text": {
+      "ru": "Визитация сохранила биографию плебана: Антоний Роза крещён 17 января 1705 года логойским плебаном, рукоположен в 1729 году; он изучал философию и моральное богословие.",
+      "be": "Візітацыя захавала біяграфію плябана: Антоній Роза ахрышчаны 17 студзеня 1705 года лагойскім плябанам, высвячаны ў 1729 годзе; ён вывучаў філасофію і маральную тэалогію.",
+      "en": "The visitation preserves the priest’s biography: Antoni Rosa was baptised on 17 January 1705 by the parish priest of Lahojsk and ordained in 1729; he had studied philosophy and moral theology."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1738",
+     "source": "VUB RS, ф. F5, A56-10404, л. 1 об.",
+     "tag": {
+      "ru": "Деньги у иезуитов",
+      "be": "Грошы ў езуітаў",
+      "en": "Money with the Jesuits"
+     },
+     "text": {
+      "ru": "Капитал одной из фундаций держали иезуиты и платили с него костёлу ежегодно восемь имперьялов — за еженедельную мессу.",
+      "be": "Капітал адной з фундацый трымалі езуіты і плацілі з яго касцёлу штогод восем імперыялаў — за штотыднёвую імшу.",
+      "en": "The capital of one foundation was held by the Jesuits, who paid the church eight imperials a year from it for a weekly Mass."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1738",
+     "source": "VUB RS, ф. F5, A56-10404, л. 6 об.",
+     "tag": {
+      "ru": "Чужие морги",
+      "be": "Чужыя маргі",
+      "en": "Land taken over"
+     },
+     "text": {
+      "ru": "Визитатор записал, что церковными моргами у Лужан пользуется староста Антоний Сулистровский.",
+      "be": "Візітатар запісаў, што царкоўнымі маргамі каля Лужан карыстаецца стараста Антоній Суліструўскі.",
+      "en": "The visitor noted that the church’s plots near Łużany were being used by the starosta Antoni Sulistrowski."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "VUB RS, ф. F5, A56-10404",
+     "doc": "Отдел рукописей библиотеки Вильнюсского университета (VUB RS — Vilniaus universiteto biblioteka, Rankraščių skyrius), фонд F5, единица хранения A56-10404. «Visitatio Ecclesiae Parochialis Pierszaiensis sub Titulo Inventionis Sanctae Crucis erectae expedita ab … Gaspare Szczepkowski Decano Minscensi Parocho Camenensi A° 1738 die vero decima Novembris». Языки: латынь, польский. Подписи: Gaspar Szczepkowski, X. Antoni Rosa (л. 7 об.). По описи VUB: 7 листов + 1 чистый, 34,5 × 21 см; составитель описи J. Katilienė, 1996.",
+     "years": "1738",
+     "leaves": "лл. 1–7 об. и оборот последнего листа; кадры IMG_7551 (карточка описи) – IMG_7567",
+     "records": "жители 10; упомянуты в документе 48; дворов 7",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/prs-viz-1738-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/prs-viz-1738/zhiteli.csv"
+    }
+   ],
+   "year": "1738",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Łosokin"
+    ],
+    "main": [
+     "Łosokin"
+    ]
+   },
+   "findKeys": {
+    "mine": [
+     "Лосокин"
+    ],
+    "all": [
+     "Першай",
+     "Лосокин"
+    ]
+   },
+   "siblings": [
+    "lasokina",
+    "piarsai"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": {
+    "as": "Łosokin; Łosokinensis; Łosokinski (kościół); Łosokinsza[?]; Łosokinski; Łosokinskiego; Łosokinia; Łosokiniu; Łosokinensi",
+    "match": "",
+    "status": "не сверено",
+    "leaves": "5 об., 6, 6 об., 7, 7 об.",
+    "prev": "",
+    "link": ""
+   }
+  }
+ ]
+}

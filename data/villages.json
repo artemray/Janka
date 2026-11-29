@@ -31762,5 +31762,81 @@
    "be": "Мінскі павет, Мінская губерня",
    "en": "Minsk district, Minsk governorate"
   }
+ },
+ {
+  "id": "lasokina",
+  "name": {
+   "ru": "Лосокино",
+   "be": "Ласокіна",
+   "en": "Łasokina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.10131,
+  "lng": 26.75446,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "prs-viz-1738",
+    "year": 1738,
+    "kind": "inv",
+    "label": {
+     "ru": "виз. 1738",
+     "be": "віз. 1738",
+     "en": "vis. 1738"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 7,
+    "m": 9,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Лосокино Ласокіна Łosokin Лосокин Losokin",
+  "owner": {
+   "year": 1738,
+   "ru": "Першайский костёл",
+   "be": "Першайскі касцёл",
+   "en": "the Pieršai church"
+  }
+ },
+ {
+  "id": "piarsai",
+  "name": {
+   "ru": "Першаи",
+   "be": "Пяршаі",
+   "en": "Piaršaji"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.034702,
+  "lng": 26.680064,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "prs-viz-1738",
+    "year": 1738,
+    "kind": "inv",
+    "label": {
+     "ru": "виз. 1738",
+     "be": "віз. 1738",
+     "en": "vis. 1738"
+    },
+    "state": "indexed",
+    "n": 48,
+    "households": 0,
+    "m": 44,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Першаи Пяршаі Pierszaje Pierszaje Першай Pieršai"
  }
 ]

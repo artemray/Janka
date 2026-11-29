@@ -244,9 +244,11 @@
     const kid = (r) => { const a = num(r.age); return a !== null && a < 15; };
     const ages = people.map((r) => num(r.age)).filter((a) => a !== null);
     const units = new Set(people.filter((r) => r.hh).map((r) => r.cat + '|' + r.hh)).size;
-    const st = [[L3('жителей', 'жыхароў', 'people'), fmt(people.length)], [t('men'), fmt(m.length)], [t('women'), fmt(w.length)]];
+    /* только упомянутые в документе (визитатор, плебан, фундаторы…) — не жители и без дворов */
+    const ment = people.length && people.every((r) => /^—/.test(r.row && r.row['Населённый пункт'] || ''));
+    const st = [[ment ? L3('упомянуто в документе', 'згадана ў дакуменце', 'mentioned in the document') : L3('жителей', 'жыхароў', 'people'), fmt(people.length)], [t('men'), fmt(m.length)], [t('women'), fmt(w.length)]];
     if (ages.length) st.push([t('boys15'), fmt(m.filter(kid).length)], [t('girls15'), fmt(w.filter(kid).length)]);
-    st.push(
+    if (!ment) st.push(
       [inv ? t('hh') : L3('дворов и семейств', 'двароў і сямействаў', 'households and families'), fmt(units)]);
     if (ages.length) st.push([inv ? L3('ср. возраст (где указан)', 'ср. узрост (дзе пазначаны)', 'avg. age (where given)') : t('avgAge'), String(Math.round(ages.reduce((a, b) => a + b, 0) / ages.length))]);
     if (!lst && !cv) $('rstats').innerHTML = st.map(([k, val]) => `<div><dt>${esc(k)}</dt><dd>${val}</dd></div>`).join('');
