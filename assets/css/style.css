@@ -761,3 +761,28 @@ section[hidden] { display: none !important; }
 .gate-note { margin: 10px 0 0; padding: 10px 14px; border-radius: 10px; background: #F6EFDD; font-size: 13.5px; color: var(--ink2); }
 .gate-note .gate-in { font-weight: 600; }
 .rec-head[hidden] { display: none; }
+/* привилей — грамота на владение (privilej.js): пергамент, устав/полуустав (Monomakh), киноварь, вислая печать */
+dialog.priv { border: 0; padding: 0; background: transparent; max-width: min(600px, 94vw); }
+dialog.priv::backdrop { background: rgba(35, 24, 8, .55); }
+.priv-in { position: relative; padding: 38px 44px 30px; border-radius: 3px; color: #2E1E0C;
+  font-family: 'Monomakh', 'Ponomar', 'PT Serif', Georgia, serif;
+  background: radial-gradient(ellipse at 50% 40%, #F8EED6 0%, #F0E0BC 62%, #DCC290 100%);
+  box-shadow: 0 22px 70px rgba(30, 18, 5, .55), inset 0 0 60px rgba(120, 80, 25, .35), inset 0 0 6px rgba(90, 55, 15, .5); }
+.priv-in::before { content: ''; position: absolute; inset: 12px; border: 1px solid rgba(140, 38, 26, .55); outline: 3px double rgba(140, 38, 26, .35); outline-offset: 3px; pointer-events: none; }
+.priv-in p { margin: 0 0 12px; font-size: 19px; line-height: 1.5; text-align: left; }
+.priv-in .priv-k { text-align: center; font-size: 38px; line-height: 1.1; color: #A0261A; margin: 0 0 4px; letter-spacing: .04em; }
+.priv-in .priv-k::after { content: '❦ ❦ ❦'; display: block; font-family: 'PT Serif', serif; font-size: 13px; letter-spacing: .6em; color: #A0261A; opacity: .8; margin: 6px 0 14px; }
+.priv-in .priv-1::first-letter { float: left; font-size: 3.4em; line-height: .82; color: #A0261A; margin: 4px 8px 0 0; }
+.priv-in .priv-d { margin-top: 18px; padding-right: 104px; text-align: left; }
+.priv-in a { color: #6B1A10; text-decoration: underline; text-decoration-style: dotted; text-decoration-color: rgba(107, 26, 16, .6); text-underline-offset: 3px; }
+.priv-in a:hover { color: #A0261A; text-decoration-style: solid; }
+.priv-in.en { font-family: 'IM Fell English', 'PT Serif', Georgia, serif; }
+.priv-in.en p { font-size: 18px; }
+.priv-in.en .priv-k { font-size: 34px; letter-spacing: .12em; text-transform: uppercase; }
+.priv-in.en .priv-d { font-style: italic; }
+.priv-seal { position: absolute; right: 40px; bottom: 70px; width: 84px; height: 84px; border-radius: 50%; object-fit: cover;
+  border: 2px solid rgba(140, 38, 26, .55); box-shadow: 0 3px 10px rgba(60, 30, 5, .35); background: #F3E3BF; }
+.priv-ok { display: block; margin: 14px auto 0; padding: 7px 34px; border-radius: 2px; cursor: pointer; font-family: inherit; font-size: 20px; letter-spacing: .05em;
+  color: #F6E7C6; background: linear-gradient(#8E2418, #6E160D); border: 1px solid #4E0E07; box-shadow: inset 0 0 0 2px rgba(224, 194, 122, .55), 0 2px 6px rgba(50, 15, 5, .35); }
+.priv-ok:hover { background: linear-gradient(#A02A1C, #7E1A10); }
+.priv-ok:focus-visible { outline: 2px solid #C9A36B; outline-offset: 3px; }
