@@ -1,0 +1,92 @@
+{
+ "_": "Места без документов на сайте — заведены вручную (по просьбе автора, чтобы назначать дедичей). tools/mesta_ruchnye.py добавляет их в data/villages.json и data/villages/<id>.json, если таких id ещё нет (запускается из tools/added.py). Точки и названия — OpenStreetMap.",
+ "places": [
+  {
+   "id": "aziarycyna",
+   "name": {
+    "ru": "Озеричино",
+    "be": "Азярычына",
+    "en": "Aziaryčyna"
+   },
+   "lat": 53.574934,
+   "lng": 27.755997,
+   "parish": "palany",
+   "alt": "Озеричино Азярычына Aziaryčyna Ozieryczyna Озерычына"
+  },
+  {
+   "id": "uzlany",
+   "name": {
+    "ru": "Узляны",
+    "be": "Узляны",
+    "en": "Uzlany"
+   },
+   "lat": 53.623451,
+   "lng": 27.714859,
+   "parish": "palany",
+   "alt": "Узляны Вузляны Uzlany Uzliany Vuzliany Поляны Паляны Palany Polany"
+  },
+  {
+   "id": "zuki-rakau",
+   "name": {
+    "ru": "Жуки",
+    "be": "Жукі",
+    "en": "Žuki"
+   },
+   "lat": 53.995499,
+   "lng": 27.133072,
+   "alt": "Жуки Жукі Žuki Żuki"
+  },
+  {
+   "id": "barzdyn",
+   "name": {
+    "ru": "Борздынь",
+    "be": "Барздынь",
+    "en": "Barzdyń"
+   },
+   "nameNow": {
+    "ru": "Великая и Малая Борздынь",
+    "be": "Вялікая і Малая Барздынь",
+    "en": "Vialikaja and Malaja Barzdyń"
+   },
+   "lat": 53.994663,
+   "lng": 27.147256,
+   "alt": "Борздынь Барздынь Barzdyń Borzdyń Великая Борздынь Малая Борздынь Вялікая Барздынь Малая Барздынь",
+   "notAs": [
+    "Bezodnia"
+   ]
+  },
+  {
+   "id": "palikszty",
+   "name": {
+    "ru": "Пеликшты",
+    "be": "Палікшты",
+    "en": "Palikšty"
+   },
+   "lat": 54.01764,
+   "lng": 27.155533,
+   "alt": "Пеликшты Палікшты Palikšty Peliksze Пелики"
+  },
+  {
+   "id": "buzuny-rakau",
+   "name": {
+    "ru": "Бузуны",
+    "be": "Бузуны",
+    "en": "Buzuny"
+   },
+   "lat": 54.010116,
+   "lng": 27.049091,
+   "alt": "Бузуны Buzuny"
+  },
+  {
+   "id": "hierviaty",
+   "name": {
+    "ru": "Гервяты",
+    "be": "Гервяты",
+    "en": "Hierviaty"
+   },
+   "lat": 54.690147,
+   "lng": 26.140207,
+   "alt": "Гервяты Hierviaty Gierwiaty Ґервяты"
+  }
+ ]
+}

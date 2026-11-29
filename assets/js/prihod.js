@@ -214,7 +214,7 @@
       $('ltbody').innerHTML = list.slice(from, from + size).map((r) => {
         const first = r.hh !== prevHH; prevHH = r.hh;
         const sex = r.sex === 'М' ? (LANG === 'en' ? 'm' : 'м') : r.sex === 'Ж' ? (LANG === 'en' ? 'f' : 'ж') : '';
-        return `<tr${first ? ' class="head1"' : ''}><td>${first ? `${esc(r.hh)}<span class="hhn">${esc(r.place)}</span>` : ''}</td><td class="raw">${esc(r.raw)}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.pl)}${r.est ? `<span class="hhn">${esc(r.est)}</span>` : ''}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sex ? ' ' + sex : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}${fixBtn(r.row, (data.lists.find((L) => L.year === yr) || {}).sheet, data.sheet)}</td></tr>`;
+        return `<tr${first ? ' class="head1"' : ''}><td>${first ? `${esc(r.hh)}<span class="hhn">${esc(r.place)}</span>` : ''}</td><td class="raw">${esc(r.raw)}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.pl)}${r.est ? `<span class="hhn">${esc(r.est)}</span>` : ''}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sex ? ' ' + sex : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}${fixBtn(r.row, (data.lists.find((L) => L.year === yr) || {}).sheet, data.sheet)}</td></tr>`;
       }).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
       $('lmore').innerHTML = `<div class="pager">
         <label>${esc(t('perPage'))} <select id="lper">${[25, 50, 100, 200, 0].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n || esc(t('all'))}</option>`).join('')}</select></label>
@@ -314,7 +314,7 @@
     if (page >= pages) page = pages - 1;
     const from = page * size;
     const SHEET = { kreshchenija: 'Крещения', braki: 'Браки', pogrebenija: 'Погребения' }[tab];
-    $('tbody').innerHTML = list.slice(from, from + size).map((r) => `<tr><td class="nowrap">${esc(fmtDate(r.date))}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${esc(r.c)}</td><td>${esc(r.e)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}${fixBtn(r.row, SHEET, data.sheet)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
+    $('tbody').innerHTML = list.slice(from, from + size).map((r) => `<tr><td class="nowrap">${esc(fmtDate(r.date))}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${esc(r.c)}</td><td>${esc(r.e)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}${fixBtn(r.row, SHEET, data.sheet)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
     $('more').innerHTML = `<div class="pager">
       <label>${esc(t('perPage'))} <select id="per">${[25, 50, 100, 200, 0].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n || esc(t('all'))}</option>`).join('')}</select></label>
       ${pages > 1 ? `<span class="pages"><button type="button" id="pg-prev"${page === 0 ? ' disabled' : ''}>${esc(t('prev'))}</button><span>${esc(t('pageOf').replace('%', page + 1).replace('#', pages))}</span><button type="button" id="pg-next"${page >= pages - 1 ? ' disabled' : ''}>${esc(t('next'))}</button></span>` : ''}</div>`;

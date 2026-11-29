@@ -1,0 +1,18 @@
+{
+ "id": "hierviaty",
+ "name": {
+  "ru": "Гервяты",
+  "be": "Гервяты",
+  "en": "Hierviaty"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Гервяты Hierviaty Gierwiaty Ґервяты",
+ "docs": [],
+ "lat": 54.690147,
+ "lng": 26.140207
+}

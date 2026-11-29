@@ -1,0 +1,18 @@
+{
+ "id": "aziarycyna",
+ "name": {
+  "ru": "Озеричино",
+  "be": "Азярычына",
+  "en": "Aziaryčyna"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "palany",
+ "alt": "Озеричино Азярычына Aziaryčyna Ozieryczyna Озерычына",
+ "docs": [],
+ "lat": 53.574934,
+ "lng": 27.755997
+}

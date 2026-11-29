@@ -1,0 +1,24 @@
+"""Места без документов (data/spravochnik/mesta-ruchnye.json) → data/villages.json и data/villages/<id>.json.
+Добавляет только отсутствующие id (не трогает места из документов); у уже добавленных обновляет название, точку и приход."""
+import json, os
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+S = json.load(open(os.path.join(R, 'data/spravochnik/mesta-ruchnye.json'), encoding='utf-8'))['places']
+VP = os.path.join(R, 'data/villages.json')
+V = json.load(open(VP, encoding='utf-8'))
+have = {v['id']: v for v in V}
+KIND = {'ru': 'деревня', 'be': 'вёска', 'en': 'village'}
+n = 0
+for p in S:
+    f = os.path.join(R, f"data/villages/{p['id']}.json")
+    if p['id'] in have and os.path.exists(f) and json.load(open(f, encoding='utf-8')).get('docs'):
+        continue   # место уже есть в документах — справочник не нужен
+    e = {'id': p['id'], 'name': p['name'], 'kind': p.get('kind', KIND), 'lat': p['lat'], 'lng': p['lng'], 'parish': p.get('parish'), 'revisions': [], 'page': True, 'alt': p.get('alt', ''), 'manual': True}
+    if p.get('nameNow'): e['nameNow'] = p['nameNow']
+    if p.get('notAs'): e['notAs'] = p['notAs']   # build_upom: не считать упоминанием
+    if p['id'] in have: V[V.index(have[p['id']])] = e
+    else: V.append(e); n += 1
+    j = {'id': p['id'], 'name': p['name'], 'kind': e['kind'], 'parish': p.get('parish'), 'alt': e['alt'], 'docs': [], 'lat': p['lat'], 'lng': p['lng']}
+    if p.get('nameNow'): j['nameNow'] = p['nameNow']
+    json.dump(j, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+json.dump(V, open(VP, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print(f'mesta-ruchnye: {len(S)} мест, новых {n}')

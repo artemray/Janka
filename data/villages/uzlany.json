@@ -1,0 +1,18 @@
+{
+ "id": "uzlany",
+ "name": {
+  "ru": "Узляны",
+  "be": "Узляны",
+  "en": "Uzlany"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "palany",
+ "alt": "Узляны Вузляны Uzlany Uzliany Vuzliany Поляны Паляны Palany Polany",
+ "docs": [],
+ "lat": 53.623451,
+ "lng": 27.714859
+}

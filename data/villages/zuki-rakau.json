@@ -1,0 +1,18 @@
+{
+ "id": "zuki-rakau",
+ "name": {
+  "ru": "Жуки",
+  "be": "Жукі",
+  "en": "Žuki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Жуки Жукі Žuki Żuki",
+ "docs": [],
+ "lat": 53.995499,
+ "lng": 27.133072
+}

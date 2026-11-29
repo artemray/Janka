@@ -229,6 +229,10 @@ function srcList(rows, sheetId) {
   });
 }
 const srcFix = (html, x) => (x.row && x.sheetId ? withFix(html, x.row, 'Источники', x.sheetId) : html);
+/* «Лист» со ссылкой на скан (Поляны: «арк. 444; https://familysearch…»): ссылка — коротким «скан ↗» */
+function leafHtml(s) {
+  return esc(s || '').replace(/https?:\/\/\S+?(?=;\s|\s|;?$)/g, (u) => `<a href="${u.replace(/&amp;/g, '&').replace(/"/g, '%22')}" target="_blank" rel="noopener" style="color:var(--teal)">${LANG === 'en' ? 'scan' : LANG === 'be' ? 'скан' : 'скан'} ↗</a>`);
+}
 const isChecked = (r) => /^(да|так|yes|✓|\+)$/i.test((r['Проверено'] || '').trim());
 
 /* записи в единый вид: дата, главное, детали, деревня, источник */

@@ -1,0 +1,76 @@
+{
+ "id": "palany",
+ "name": {
+  "ru": "Поляны",
+  "be": "Паляны",
+  "en": "Palany"
+ },
+ "church": {
+  "ru": "Полянская Покровская церковь, униатская · Игуменский уезд",
+  "be": "Палянская Пакроўская царква, уніяцкая · Ігуменскі павет",
+  "en": "Church of Palany (Pokrova), Uniate · Ihumien district"
+ },
+ "rite": "east",
+ "panorama": "img/palany-panorama.webp",
+ "description": {
+  "ru": "Униатский (с 1839 года православный) приход Покровской церкви в местечке Поляны Игуменского уезда; в 1930-х годах Поляны объединены с соседней деревней Узляны (ныне Пуховичский район); место церкви — в нынешних Узлянах. Индекс копий метрик, сверенный со сканами: крещения 1771–1793, погребения 1790–1795, браки 1790–1865; после 1795 года выписаны в основном браки жителей Озеричина. Имена и названия переданы как в индексе: часть по-польски, как в книге, часть белорусской кириллицей.",
+  "be": "Уніяцкая (з 1839 года праваслаўная) парафія Пакроўскай царквы у мястэчку Паляны Ігуменскага павета; у 1930-я гады Паляны аб’яднаны з суседняй вёскай Вузляны (цяпер Пухавіцкі раён); месца царквы — у цяперашніх Вузлянах. Індэкс копій метрык, звераны са сканамі: хрышчэнні 1771–1793, пахаванні 1790–1795, шлюбы 1790–1865; пасля 1795 года выпісаны пераважна шлюбы жыхароў Азярычына. Імёны і назвы перададзены як у індэксе: частка па-польску, як у кнізе, частка беларускай кірыліцай.",
+  "en": "The Uniate (Orthodox from 1839) parish of the Pokrova church in the small town of Palany, Ihumien district; in the 1930s Palany was merged with the neighbouring village of Vuzliany (now Puchavičy district); the church stood in what is now Vuzliany. Index of copies of the metrical records, checked against the scans: baptisms 1771–1793, burials 1790–1795, marriages 1790–1865; after 1795 mostly marriages of people from Aziaryčyna were extracted. Names and places are given as in the index: partly in Polish, as in the book, partly in Belarusian Cyrillic."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/palany/kreshchenija.csv",
+  "braki": "data/parishes/palany/braki.csv",
+  "pogrebenija": "data/parishes/palany/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/palany-1771-1865-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/palany-1771-1865.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/palany/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/palany/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/palany/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "копии метрик 1771–1865",
+  "be": "копіі метрык 1771–1865",
+  "en": "copies of metrical records 1771–1865"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "«Kopia Metryk Chrzonych Cerkwi Parochialney Polanskiey od 1.6.1771 do 1.1.1796» — копия метрик о крещённых Полянской церкви (более старые книги утрачены); подписал X. Antoni Nowicki, parroch peregrynski (шифр не установлен)",
+   "years": "1771–1793",
+   "records": "крещения 1242",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-45SQ?view=explore&groupId=M9MN-X4D&lang=ru"
+  },
+  {
+   "code": "Копии метрик о бракосочетавшихся Полянской церкви (с 1796 года — выборочно, браки жителей Озеричина) (шифр не установлен)",
+   "years": "1790–1865",
+   "records": "браки 577",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-4P2P?view=explore&groupId=M9MN-X4D&lang=ru"
+  },
+  {
+   "code": "Копия метрик об умерших Полянской церкви (шифр не установлен)",
+   "years": "1790–1795",
+   "records": "погребения 229",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-42X2?view=explore&groupId=M9MN-X4D&lang=ru"
+  }
+ ],
+ "alt": "Поляны Паляны Palany Polany Узляны Вузляны Uzlany Uzliany Vuzliany Узлянская церковь Полянская церковь Покровская",
+ "sheet": "12VxboTSniOrxuAe9ZcunshB7j7fviTbkqqQxhilqFjw"
+}

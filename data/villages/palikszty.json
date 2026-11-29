@@ -1,0 +1,18 @@
+{
+ "id": "palikszty",
+ "name": {
+  "ru": "Пеликшты",
+  "be": "Палікшты",
+  "en": "Palikšty"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Пеликшты Палікшты Palikšty Peliksze Пелики",
+ "docs": [],
+ "lat": 54.01764,
+ "lng": 27.155533
+}

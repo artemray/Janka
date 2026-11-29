@@ -25351,5 +25351,153 @@
    "be": "памешчык Вольскі",
    "en": "the landowner Wolski"
   }
+ },
+ {
+  "id": "aziarycyna",
+  "name": {
+   "ru": "Озеричино",
+   "be": "Азярычына",
+   "en": "Aziaryčyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.574934,
+  "lng": 27.755997,
+  "parish": "palany",
+  "revisions": [],
+  "page": true,
+  "alt": "Озеричино Азярычына Aziaryčyna Ozieryczyna Озерычына",
+  "manual": true
+ },
+ {
+  "id": "uzlany",
+  "name": {
+   "ru": "Узляны",
+   "be": "Узляны",
+   "en": "Uzlany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.623451,
+  "lng": 27.714859,
+  "parish": "palany",
+  "revisions": [],
+  "page": true,
+  "alt": "Узляны Вузляны Uzlany Uzliany Vuzliany Поляны Паляны Palany Polany",
+  "manual": true
+ },
+ {
+  "id": "zuki-rakau",
+  "name": {
+   "ru": "Жуки",
+   "be": "Жукі",
+   "en": "Žuki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.995499,
+  "lng": 27.133072,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Жуки Жукі Žuki Żuki",
+  "manual": true
+ },
+ {
+  "id": "barzdyn",
+  "name": {
+   "ru": "Борздынь",
+   "be": "Барздынь",
+   "en": "Barzdyń"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.994663,
+  "lng": 27.147256,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Борздынь Барздынь Barzdyń Borzdyń Великая Борздынь Малая Борздынь Вялікая Барздынь Малая Барздынь",
+  "manual": true,
+  "nameNow": {
+   "ru": "Великая и Малая Борздынь",
+   "be": "Вялікая і Малая Барздынь",
+   "en": "Vialikaja and Malaja Barzdyń"
+  },
+  "notAs": [
+   "Bezodnia"
+  ]
+ },
+ {
+  "id": "palikszty",
+  "name": {
+   "ru": "Пеликшты",
+   "be": "Палікшты",
+   "en": "Palikšty"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.01764,
+  "lng": 27.155533,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Пеликшты Палікшты Palikšty Peliksze Пелики",
+  "manual": true
+ },
+ {
+  "id": "buzuny-rakau",
+  "name": {
+   "ru": "Бузуны",
+   "be": "Бузуны",
+   "en": "Buzuny"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.010116,
+  "lng": 27.049091,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Бузуны Buzuny",
+  "manual": true
+ },
+ {
+  "id": "hierviaty",
+  "name": {
+   "ru": "Гервяты",
+   "be": "Гервяты",
+   "en": "Hierviaty"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.690147,
+  "lng": 26.140207,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Гервяты Hierviaty Gierwiaty Ґервяты",
+  "manual": true
  }
 ]

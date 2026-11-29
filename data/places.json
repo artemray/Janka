@@ -1750,5 +1750,32 @@
    "people": 1108,
    "places": 10
   }
+ },
+ {
+  "id": "palany",
+  "name": {
+   "ru": "Поляны (Узляны)",
+   "be": "Паляны (Узляны)",
+   "en": "Palany (Uzlany)"
+  },
+  "church": {
+   "ru": "Покровская церковь",
+   "be": "Пакроўская царква",
+   "en": "Pokrova church"
+  },
+  "rite": "east",
+  "lat": 53.616785,
+  "lng": 27.72395,
+  "coverage": 1,
+  "years": "1771–1865",
+  "stats": {
+   "b": 1242,
+   "m": 577,
+   "d": 229
+  },
+  "icon": "img/palany-icon.webp",
+  "page": true,
+  "alt": "Поляны Паляны Palany Polany Узляны Вузляны Uzlany Uzliany Vuzliany Узлянская церковь Полянская церковь Покровская",
+  "selective": true
  }
 ]
