@@ -1,7 +1,7 @@
 /* Янка | Janka — общие функции: языки, шапка, поиск с опечатками, CSV */
 const I18N = {
   ru: {
-    slogan: 'История, открытая каждому', map: 'Карта', search: 'Поиск по записям', parishes: 'Приходы', about: 'Об исследовании',
+    slogan: 'История, открытая каждому', map: 'Карта', search: 'Поиск по записям', mail: 'Почта', parishes: 'Приходы', about: 'Об исследовании',
     period: 'Годы', legendOnly: 'Показать только эти', legendAll: 'Показать все', periodAll: 'Все годы', periodFrom: 'С года', periodTo: 'По год', introN: 'На данный момент всего % #.', recForms: ['запись', 'записи', 'записей'], intro: 'Метрические книги, инвентари, ревизские сказки и другие документы Беларуси XVIII–XX веков.',
     searchPh: 'Фамилия, деревня или приход — можно с ошибкой',
     modeC: 'Храмы', modeCsub: 'метрические книги', modeV: 'Места', modeVsub: 'ревизии, инвентари и переписи',
@@ -25,7 +25,7 @@ const I18N = {
     parish: 'Приход', type: 'Тип', date: 'Дата', person: 'Запись', loading: 'Загрузка…'
   },
   be: {
-    slogan: 'Гісторыя, адкрытая кожнаму', map: 'Мапа', search: 'Пошук па запісах', parishes: 'Парафіі', about: 'Пра даследаванне',
+    slogan: 'Гісторыя, адкрытая кожнаму', map: 'Мапа', search: 'Пошук па запісах', mail: 'Пошта', parishes: 'Парафіі', about: 'Пра даследаванне',
     period: 'Гады', legendOnly: 'Паказаць толькі гэтыя', legendAll: 'Паказаць усе', periodAll: 'Усе гады', periodFrom: 'З года', periodTo: 'Па год', introN: 'На дадзены момант усяго % #.', recForms: ['запіс', 'запісы', 'запісаў'], intro: 'Метрычныя кнігі, інвентары, рэвізскія казкі і іншыя дакументы Беларусі XVIII–XX стагоддзяў.',
     searchPh: 'Прозвішча, вёска або парафія — можна з памылкай',
     modeC: 'Храмы', modeCsub: 'метрычныя кнігі', modeV: 'Месцы', modeVsub: 'рэвізіі, інвентары і перапісы',
@@ -49,7 +49,7 @@ const I18N = {
     parish: 'Парафія', type: 'Тып', date: 'Дата', person: 'Запіс', loading: 'Загрузка…'
   },
   en: {
-    slogan: 'History open to everyone', map: 'Map', search: 'Search records', parishes: 'Parishes', about: 'About',
+    slogan: 'History open to everyone', map: 'Map', search: 'Search records', mail: 'Mail', parishes: 'Parishes', about: 'About',
     period: 'Years', legendOnly: 'Show only these', legendAll: 'Show all', periodAll: 'All years', periodFrom: 'From year', periodTo: 'To year', introN: 'So far, % # in total.', recForms: ['record', 'records', 'records'], intro: 'Parish registers, estate inventories, revision lists and other records from Belarus, 18th–20th centuries.',
     searchPh: 'Surname, village or parish — typos are fine',
     modeC: 'Churches', modeCsub: 'parish registers', modeV: 'Places', modeVsub: 'revisions, inventories and censuses',
@@ -90,11 +90,13 @@ function esc(v) {
 
 function renderHeader(active) {
   const el = document.getElementById('site-head');
-  const nav = [['index.html', 'map', 'map'], ['poisk.html', 'search', 'search'], ['index.html#about', 'about', 'about']];
+  const nav = [['index.html', 'map', 'map'], ['poisk.html', 'search', 'search'], ['pochta.html', 'mail', 'mail'], ['index.html#about', 'about', 'about']];
   el.innerHTML = `
     <a class="brand" href="index.html"><b>Янка <span>|</span> Janka</b><small>${esc(t('slogan'))}</small></a>
     <div class="head-right">
-      <nav class="nav">${nav.map(([h, k, id]) => `<a href="${h}"${active === id ? ' aria-current="page"' : ''}>${esc(t(k))}</a>`).join('')}</nav>
+      <nav class="nav">${nav.map(([h, k, id]) => id === 'mail'
+        ? `<a href="${h}" id="nav-mail" class="nav-mail"${active === id ? ' aria-current="page"' : ''}>${esc(t(k))}<span class="nav-n" hidden></span></a>`
+        : `<a href="${h}"${active === id ? ' aria-current="page"' : ''}>${esc(t(k))}</a>`).join('')}</nav>
       <div class="acct" id="acct" hidden></div>
       <div class="langs" role="group" aria-label="Язык / Мова / Language">
         ${[['be', 'Бел'], ['ru', 'Рус'], ['en', 'Eng']].map(([c, l]) => `<button type="button" lang="${c}" data-lang="${c}" aria-pressed="${c === LANG}">${l}</button>`).join('')}
@@ -243,10 +245,12 @@ function leafHtml(s) {
   const WHY = {
     dl: L('Скачивать таблицы можно после входа на сайт. Это бесплатно: нужна только почта или аккаунт Google.', 'Спампоўваць табліцы можна пасля ўваходу на сайт. Гэта бясплатна: патрэбна толькі пошта або акаўнт Google.', 'Downloading the tables requires signing in. It is free: an email address or a Google account is enough.'),
     q: L('Все результаты поиска и все записи документа видны после входа на сайт. Это бесплатно: нужна только почта или аккаунт Google.', 'Усе вынікі пошуку і ўсе запісы дакумента відаць пасля ўваходу на сайт. Гэта бясплатна: патрэбна толькі пошта або акаўнт Google.', 'All search results and all records of a document are shown after signing in. It is free: an email address or a Google account is enough.'),
+    mail: L('Почта — письма от других исследователей и дедичей сайта. Она открывается после входа на сайт. Это бесплатно: нужна только почта или аккаунт Google.', 'Пошта — лісты ад іншых даследчыкаў і дзедзічаў сайта. Яна адкрываецца пасля ўваходу на сайт. Гэта бясплатна: патрэбна толькі пошта або акаўнт Google.', 'Mail — letters from other researchers and holders on the site. It opens after signing in. It is free: an email address or a Google account is enough.'),
     pg: L('Следующие страницы записей открываются после входа на сайт. Это бесплатно: нужна только почта или аккаунт Google.', 'Наступныя старонкі запісаў адкрываюцца пасля ўваходу на сайт. Гэта бясплатна: патрэбна толькі пошта або акаўнт Google.', 'Further pages of records open after signing in. It is free: an email address or a Google account is enough.'),
   };
   document.addEventListener('click', (e) => {
     if (free()) return;
+    if (e.target.closest('#nav-mail')) { e.preventDefault(); e.stopImmediatePropagation(); ask(WHY.mail); return; }
     const dl = e.target.closest('#dl-links a'), pg = e.target.closest('#pg-next, #pg-prev, #lpg-next, #lpg-prev, #more button');
     if (!dl && !pg) return;
     e.preventDefault(); e.stopImmediatePropagation(); ask(dl ? WHY.dl : WHY.pg);

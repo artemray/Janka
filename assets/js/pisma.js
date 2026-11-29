@@ -1,48 +1,114 @@
-/* Письма между участниками сайта (Firestore, коллекция letters; правила — firestore.rules).
+/* Почта: письма между участниками сайта (Firestore, коллекция letters; правила — firestore.rules).
    Адреса почты друг другу не раскрываются: получателю приходит уведомление от сервера (Apps Script, action notify).
-   window.JankaWrite(uid, name) — окно «Написать»; в аккаунте — раздел «Письма» (#acct-letters). */
+   Письмо: {fromUid, fromName, toUid, toName, subject, thread, text, target, createdAt, read}.
+   Ветка = thread (id первого письма); у старых писем без темы и ветки — вся переписка с этим человеком.
+   window.JankaWrite(uid, name) — окно «Написать» (карточка дедича); страница pochta.html (#mail) — ветки и письма;
+   в шапке у «Почты» — число непрочитанных. */
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
   write: L3('Написать', 'Напісаць', 'Write'),
   to: L3('Письмо', 'Ліст', 'Letter to'),
-  ph: L3('Текст письма. Ваш адрес почты получатель не увидит — ответ придёт сюда же, в раздел «Письма» в аккаунте.', 'Тэкст ліста. Ваш адрас пошты атрымальнік не ўбачыць — адказ прыйдзе сюды ж, у раздзел «Лісты» ў акаўнце.', 'Your message. The recipient will not see your email address — the reply will arrive here, under “Letters” in your account.'),
+  newL: L3('Новое письмо', 'Новы ліст', 'New letter'),
+  toF: L3('Кому', 'Каму', 'To'), subj: L3('Тема', 'Тэма', 'Subject'),
+  toPh: L3('Имя участника — начните вводить', 'Імя ўдзельніка — пачніце ўводзіць', 'Member name — start typing'),
+  subjPh: L3('Например: Шишковцы в ревизии 1795 года', 'Напрыклад: Шышкоўцы ў рэвізіі 1795 года', 'E.g. the Szyszkowiec family in the 1795 revision'),
+  ph: L3('Текст письма. Ваш адрес почты получатель не увидит — ответ придёт сюда же, в «Почту».', 'Тэкст ліста. Ваш адрас пошты атрымальнік не ўбачыць — адказ прыйдзе сюды ж, у «Пошту».', 'Your message. The recipient will not see your email address — the reply will arrive here, in “Mail”.'),
+  replyPh: L3('Ответ…', 'Адказ…', 'Reply…'),
   send: L3('Отправить', 'Адправіць', 'Send'), cancel: L3('Отмена', 'Адмена', 'Cancel'),
-  sent: L3('Письмо отправлено. Ответ появится в аккаунте, в разделе «Письма».', 'Ліст адпраўлены. Адказ з’явіцца ў акаўнце, у раздзеле «Лісты».', 'Sent. The reply will appear in your account, under “Letters”.'),
+  sent: L3('Письмо отправлено. Переписка — в «Почте».', 'Ліст адпраўлены. Перапіска — у «Пошце».', 'Sent. The conversation is in “Mail”.'),
+  open: L3('Открыть почту →', 'Адкрыць пошту →', 'Open mail →'),
   verify: L3('Чтобы писать, подтвердите почту — ссылка в письме после регистрации.', 'Каб пісаць, пацвердзіце пошту — спасылка ў лісце пасля рэгістрацыі.', 'To write, please confirm your email first.'),
   err: L3('Не получилось отправить. Попробуйте ещё раз.', 'Не атрымалася адправіць. Паспрабуйце яшчэ раз.', 'Could not send. Please try again.'),
+  noTo: L3('Выберите получателя из списка.', 'Выберыце атрымальніка са спісу.', 'Choose a recipient from the list.'),
   self: L3('Это вы.', 'Гэта вы.', 'That is you.'),
-  letters: L3('Письма', 'Лісты', 'Letters'), none: L3('Писем пока нет.', 'Лістоў пакуль няма.', 'No letters yet.'),
-  from: L3('от', 'ад', 'from'), toW: L3('кому:', 'каму:', 'to'), reply: L3('Ответить', 'Адказаць', 'Reply'),
-  del: L3('удалить', 'выдаліць', 'delete'), isnew: L3('новое', 'новы', 'new'),
+  mail: L3('Почта', 'Пошта', 'Mail'), none: L3('Писем пока нет.', 'Лістоў пакуль няма.', 'No letters yet.'),
+  noneHint: L3('Написать можно дедичу или старосте — кнопка «Написать» в его карточке на странице места или храма — или любому, с кем вы уже переписывались.', 'Напісаць можна дзедзічу або старасту — кнопка «Напісаць» у яго картцы на старонцы месца або храма — або любому, з кім вы ўжо перапісваліся.', 'You can write to a holder of a place — the “Write” button in their card on a place or church page — or to anyone you have corresponded with.'),
+  all: L3('Все', 'Усе', 'All'), unread: L3('Непрочитанные', 'Непрачытаныя', 'Unread'),
+  you: L3('вы', 'вы', 'you'), You: L3('Вы', 'Вы', 'You'), toYou: L3('вам', 'вам', 'you'), toW: L3('кому', 'каму', 'to'), with: L3('Переписка с', 'Перапіска з', 'Conversation with'),
+  del: L3('удалить', 'выдаліць', 'delete'), delT: L3('Удалить ветку', 'Выдаліць галіну', 'Delete thread'),
+  delQ: L3('Удалить всю ветку? Письма исчезнут и у собеседника.', 'Выдаліць усю галіну? Лісты знікнуць і ў суразмоўцы.', 'Delete the whole thread? The letters will disappear for the other person too.'),
+  back: L3('← Все письма', '← Усе лісты', '← All letters'), pick: L3('Выберите переписку слева.', 'Выберыце перапіску злева.', 'Choose a conversation on the left.'),
+  noSubj: L3('Без темы', 'Без тэмы', 'No subject'),
+  login: L3('Почта открывается после входа на сайт. Это бесплатно: нужна только почта или аккаунт Google.', 'Пошта адкрываецца пасля ўваходу на сайт. Гэта бясплатна: патрэбна толькі пошта або акаўнт Google.', 'Mail opens after signing in. It is free: an email address or a Google account is enough.'),
+  signin: L3('Войти', 'Увайсці', 'Sign in'), about: L3('о месте', 'пра месца', 'about'),
+  gk: L3('составитель сайта', 'складальнік сайта', 'site author'),
 };
 let F, db, ctx;
-const fmt = (ts) => (ts && ts.toDate ? ts.toDate().toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }) : '');
+const fmt = (ts, short) => {
+  if (!ts || !ts.toDate) return '';
+  const d = ts.toDate(), loc = LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU';
+  if (short) return new Date().toDateString() === d.toDateString() ? d.toLocaleTimeString(loc, { hour: '2-digit', minute: '2-digit' }) : d.toLocaleDateString(loc, { day: 'numeric', month: 'short' });
+  return d.toLocaleDateString(loc, { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+};
 const paras = (t) => esc(t).split(/\n{2,}/).map((p) => `<p>${p.replace(/\n/g, '<br>')}</p>`).join('');
+const sec = (l) => (l.createdAt && l.createdAt.seconds) || 1e12;   /* только что отправленное (время ещё не пришло) — последним */
+const nLet = (n) => { const a = n % 10, b = n % 100, f = a === 1 && b !== 11 ? 0 : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 1 : 2;
+  return LANG === 'en' ? (n === 1 ? 'letter' : 'letters') : (LANG === 'be' ? ['ліст', 'лісты', 'лістоў'] : ['письмо', 'письма', 'писем'])[f]; };
+const initial = (n) => esc((String(n || '?').trim()[0] || '?').toUpperCase());
 
 (async function () {
   ctx = await window.JankaReady;
-  if (!ctx) return;
+  const page = document.getElementById('mail');
+  if (!ctx) { if (page) page.innerHTML = `<p class="mem-none">${esc(S.none)}</p>`; return; }
   F = await import(ctx.base + 'firebase-firestore.js');
   db = F.getFirestore(ctx.app);
   window.JankaWrite = openWrite;
-  const box = document.getElementById('acct-letters');
-  if (box) ctx.A.onAuthStateChanged(ctx.auth, (u) => inbox(box, u));
+  ctx.A.onAuthStateChanged(ctx.auth, (u) => { if (page) mailPage(page, u); else badge(u); });
 })();
+
+/* «Почта» в шапке: число непрочитанных входящих в кружке (кэш вкладки 2 мин) */
+function setBadge(n, uid) {
+  const el = document.querySelector('#nav-mail .nav-n');
+  if (el) { el.textContent = n > 99 ? '99+' : String(n); el.hidden = !n; }
+  const a = document.getElementById('nav-mail');
+  if (a) a.title = n ? L3(`Непрочитанных писем: ${n}`, `Непрачытаных лістоў: ${n}`, `Unread letters: ${n}`) : '';
+  if (uid) try { sessionStorage.setItem('janka-mail-' + uid, JSON.stringify({ n, t: Date.now() })); } catch (e) {}
+}
+async function badge(u) {
+  if (!u) return setBadge(0);
+  try { const c = JSON.parse(sessionStorage.getItem('janka-mail-' + u.uid) || 'null'); if (c && Date.now() - c.t < 120000) return setBadge(c.n); } catch (e) {}
+  try {
+    const r = await F.getDocs(F.query(F.collection(db, 'letters'), F.where('toUid', '==', u.uid)));
+    setBadge(r.docs.filter((x) => !x.data().read).length, u.uid);
+  } catch (e) {}
+}
 
 function targetHere() {
   const q = new URLSearchParams(location.search);
   return q.get('p') ? 'p:' + q.get('p') : q.get('v') ? 'v:' + q.get('v') : '';
 }
-function openWrite(toUid, toName, replyTo) {
+async function notify(u, toUid, subject) {
+  const h1 = document.querySelector('h1');
+  try {
+    await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ action: 'notify', token: await u.getIdToken(), to: toUid, subject: String(subject || '').slice(0, 150),
+        where: document.getElementById('mail') ? '' : (h1 ? h1.textContent.trim().slice(0, 150) : ''), sex: (/img\/ava\/[a-z]+-([mf])\d/.exec(u.photoURL || '') || [])[1] || '' }) });
+  } catch (e) { /* письмо уже на сайте; уведомление не дошло — не страшно */ }
+}
+/* отправка: новое письмо (thread пустой → ветка = id этого письма) или ответ в ветку */
+async function sendLetter(u, { toUid, toName, subject, thread, text, target }) {
+  const data = { fromUid: u.uid, fromName: (u.displayName || '').slice(0, 80), toUid, toName: String(toName || '').slice(0, 80),
+    subject: String(subject || '').slice(0, 150), text, target: target || '', createdAt: F.serverTimestamp(), read: false };
+  if (thread) data.thread = thread;
+  const ref = await F.addDoc(F.collection(db, 'letters'), data);
+  notify(u, toUid, subject);
+  return ref.id;
+}
+
+/* окно «Написать» (из карточки дедича или «Новое письмо» на странице почты) */
+function openWrite(toUid, toName, opts) {
+  opts = opts || {};
   const u = ctx && ctx.auth.currentUser;
-  if (!u) return window.JankaLogin();
+  if (!u) return window.JankaLogin(S.login);
   let d = document.getElementById('pis-dlg');
   if (!d) { d = document.createElement('dialog'); d.id = 'pis-dlg'; d.className = 'acct-dlg mem-dlg pis-dlg'; document.body.appendChild(d); }
-  const h1 = document.querySelector('h1');
+  const pickTo = !toUid;
   d.innerHTML = `<button type="button" class="al-x" aria-label="${esc(S.cancel)}">×</button>
-    <h2><img class="pis-ico" src="img/pismo.webp" alt="">${esc(S.to)}: ${esc(toName)}</h2>
+    <h2><img class="pis-ico" src="img/pismo.webp" alt="">${pickTo ? esc(S.newL) : `${esc(S.to)}: ${esc(toName)}`}</h2>
     ${u.uid === toUid ? `<p class="al-msg">${esc(S.self)}</p>` : !u.emailVerified ? `<p class="al-msg">${esc(S.verify)}</p>` : `<form class="mem-form">
-      ${replyTo ? `<blockquote class="pis-quote">${paras(replyTo)}</blockquote>` : ''}
+      ${pickTo ? `<label class="pis-f">${esc(S.toF)}<input name="to" list="pis-people" required autocomplete="off" placeholder="${esc(S.toPh)}"></label>
+        <datalist id="pis-people">${(opts.people || []).map((p) => `<option value="${esc(p.label)}">`).join('')}</datalist>` : ''}
+      <label class="pis-f">${esc(S.subj)}<input name="s" maxlength="150" required placeholder="${esc(S.subjPh)}"></label>
       <textarea name="t" rows="7" maxlength="3000" required placeholder="${esc(S.ph)}"></textarea>
       <p class="al-msg" role="status"></p>
       <div class="mem-btns"><button type="submit" class="al-main">${esc(S.send)}</button><button type="button" class="linkbtn" data-c>${esc(S.cancel)}</button></div></form>`}`;
@@ -50,47 +116,157 @@ function openWrite(toUid, toName, replyTo) {
   d.showModal();
   const f = d.querySelector('form'); if (!f) return;
   d.querySelector('[data-c]').onclick = () => d.close();
-  f.t.focus();
+  (pickTo ? f.to : f.s).focus();
   f.addEventListener('submit', async (ev) => {
     ev.preventDefault();
-    const t = f.t.value.trim(), msg = f.querySelector('.al-msg'), b = f.querySelector('.al-main');
-    if (t.length < 2) return;
+    const t = f.t.value.trim(), s = f.s.value.trim(), msg = f.querySelector('.al-msg'), b = f.querySelector('.al-main');
+    let to = toUid, name = toName;
+    if (pickTo) {
+      const p = (opts.people || []).find((x) => x.label === f.to.value.trim()) || (opts.people || []).filter((x) => x.name === f.to.value.trim())[0];
+      if (!p) { msg.textContent = S.noTo; return; }
+      to = p.uid; name = p.name;
+    }
+    if (t.length < 2 || !s) return;
     b.disabled = true;
     try {
-      await F.addDoc(F.collection(db, 'letters'), { fromUid: u.uid, fromName: (u.displayName || '').slice(0, 80), toUid, toName: String(toName || '').slice(0, 80),
-        text: t, target: targetHere(), createdAt: F.serverTimestamp(), read: false });
-      try {
-        await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-          body: JSON.stringify({ action: 'notify', token: await u.getIdToken(), to: toUid, where: h1 ? h1.textContent.trim().slice(0, 150) : '', sex: (/img\/ava\/[a-z]+-([mf])\d/.exec(u.photoURL || '') || [])[1] || '' }) });
-      } catch (e) { /* письмо уже на сайте; уведомление не дошло — не страшно */ }
-      f.outerHTML = `<p class="al-msg ok">${esc(S.sent)}</p>`;
-      const box = document.getElementById('acct-letters'); if (box) inbox(box, u);
+      const id = await sendLetter(u, { toUid: to, toName: name, subject: s, text: t, target: pickTo ? '' : targetHere() });
+      if (opts.onSent) { d.close(); opts.onSent(id); return; }
+      f.outerHTML = `<p class="al-msg ok">${esc(S.sent)} <a href="pochta.html?t=${encodeURIComponent(id)}">${esc(S.open)}</a></p>`;
     } catch (e) { msg.textContent = S.err; b.disabled = false; }
   });
 }
 
-async function inbox(box, u) {
-  box.innerHTML = '';
-  if (!u) return;
-  const sec = document.createElement('section'); sec.className = 'acct-card mem-acc pis-acc'; sec.id = 'letters'; box.appendChild(sec);
-  try {
-    const [a, b] = await Promise.all([F.where('toUid', '==', u.uid), F.where('fromUid', '==', u.uid)].map((w) => F.getDocs(F.query(F.collection(db, 'letters'), w))));
-    const all = [...a.docs.map((x) => ({ id: x.id, in: true, ...x.data() })), ...b.docs.map((x) => ({ id: x.id, in: false, ...x.data() }))]
-      .sort((x, y) => ((y.createdAt && y.createdAt.seconds) || 0) - ((x.createdAt && x.createdAt.seconds) || 0)).slice(0, 60);
-    const unread = all.filter((x) => x.in && !x.read).length;
-    sec.innerHTML = `<h2><img class="pis-ico" src="img/pismo.webp" alt="">${esc(S.letters)}${unread ? ` <span class="mem-n">${unread}</span>` : ''}</h2>
-      ${all.length ? all.map((l) => `<article class="pis-item${l.in && !l.read ? ' new' : ''}" data-id="${esc(l.id)}">
-        <p class="pis-meta">${l.in ? `${esc(S.from)} <b>${esc(l.fromName || '—')}</b>` : `${esc(S.toW)} <b>${esc(l.toName || '—')}</b>`} · ${esc(fmt(l.createdAt))}${l.in && !l.read ? ` · <span class="pis-new">${esc(S.isnew)}</span>` : ''}</p>
-        <div class="pis-text">${paras(l.text)}</div>
-        <div class="mem-btns">${l.in ? `<button type="button" class="btn-line" data-reply>${esc(S.reply)}</button>` : ''}<button type="button" class="linkbtn danger" data-del>${esc(S.del)}</button></div></article>`).join('') : `<p class="mem-none">${esc(S.none)}</p>`}`;
-    const byId = Object.fromEntries(all.map((l) => [l.id, l]));
-    sec.querySelectorAll('[data-reply]').forEach((btn) => btn.addEventListener('click', () => { const l = byId[btn.closest('[data-id]').dataset.id]; openWrite(l.fromUid, l.fromName, l.text); }));
-    sec.querySelectorAll('[data-del]').forEach((btn) => btn.addEventListener('click', async () => {
-      const el = btn.closest('[data-id]');
-      try { await F.deleteDoc(F.doc(db, 'letters', el.dataset.id)); el.remove(); } catch (e) {}
-    }));
-    /* открытые входящие отмечаем прочитанными */
-    all.filter((l) => l.in && !l.read).forEach((l) => F.updateDoc(F.doc(db, 'letters', l.id), { read: true }).catch(() => {}));
-    if (location.hash === '#letters') sec.scrollIntoView({ block: 'start' });
-  } catch (e) { sec.innerHTML = `<h2>${esc(S.letters)}</h2><p class="mem-none">${esc(S.none)}</p>`; }
+/* ---------- страница «Почта» ---------- */
+let M = { all: [], threads: [], cur: '', filter: 'all', u: null, box: null };
+async function load(u) {
+  const [a, b] = await Promise.all([F.where('toUid', '==', u.uid), F.where('fromUid', '==', u.uid)].map((w) => F.getDocs(F.query(F.collection(db, 'letters'), w))));
+  const all = [...a.docs.map((x) => ({ id: x.id, in: true, ...x.data() })), ...b.docs.map((x) => ({ id: x.id, in: false, ...x.data() }))]
+    .sort((x, y) => sec(x) - sec(y));
+  const T = {};
+  all.forEach((l) => {
+    const other = l.in ? l.fromUid : l.toUid;
+    const key = l.thread || (l.subject ? l.id : 'u-' + other);    /* старые письма без темы — одна ветка на собеседника */
+    const t = T[key] || (T[key] = { key, other, otherName: '', subject: '', letters: [] });
+    t.letters.push(l);
+    if (!t.subject && l.subject) t.subject = l.subject;
+    const n = l.in ? l.fromName : l.toName; if (n) t.otherName = n;
+  });
+  const threads = Object.values(T).map((t) => {
+    const last = t.letters[t.letters.length - 1];
+    return { ...t, last, unread: t.letters.filter((l) => l.in && !l.read).length, root: t.letters[0].thread || t.letters[0].id };
+  }).sort((x, y) => sec(y.last) - sec(x.last));
+  M.all = all; M.threads = threads;
+}
+async function mailPage(box, u) {
+  M.box = box; M.u = u;
+  if (!u) {
+    box.innerHTML = `<div class="acct-card ml-guest"><p>${esc(S.login)}</p><button type="button" class="al-main" data-in>${esc(S.signin)}</button></div>`;
+    box.querySelector('[data-in]').onclick = () => window.JankaLogin(S.login);
+    return;
+  }
+  box.innerHTML = `<p class="mem-none">…</p>`;
+  try { await load(u); } catch (e) { box.innerHTML = `<p class="mem-none">${esc(S.none)}</p>`; return; }
+  M.cur = new URLSearchParams(location.search).get('t') || '';
+  if (M.cur && !M.threads.some((t) => t.key === M.cur)) {           /* ссылка на письмо → его ветка */
+    const l = M.all.find((x) => x.id === M.cur); const th = l && M.threads.find((t) => t.letters.includes(l)); M.cur = th ? th.key : '';
+  }
+  if (!M.cur && M.threads.length && matchMedia('(min-width: 800px)').matches) M.cur = M.threads[0].key;
+  render();
+}
+function people() {
+  const P = {};
+  M.threads.forEach((t) => { if (t.other && t.other !== M.u.uid) P[t.other] = t.otherName || '—'; });
+  return P;
+}
+async function newLetter() {
+  const P = people();
+  const o = await loadOwners().catch(() => null);
+  if (o) {
+    Object.entries(o.people || {}).forEach(([uid, p]) => { if (uid !== M.u.uid && p.name) P[uid] = p.name; });
+    if (o.gk && o.gk !== M.u.uid && !P[o.gk]) P[o.gk] = (o.people[o.gk] || {}).name || S.gk;
+  }
+  const cnt = {}; Object.values(P).forEach((n) => { cnt[n] = (cnt[n] || 0) + 1; });
+  const list = Object.entries(P).map(([uid, name]) => ({ uid, name, label: cnt[name] > 1 ? `${name} (${uid.slice(0, 5)})` : name }))
+    .sort((a, b) => a.label.localeCompare(b.label, 'ru'));
+  openWrite('', '', { people: list, onSent: async (id) => { await load(M.u); M.cur = (M.threads.find((t) => t.letters.some((l) => l.id === id)) || {}).key || ''; go(M.cur); } });
+}
+function go(key) {
+  M.cur = key;
+  history.replaceState(null, '', key ? 'pochta.html?t=' + encodeURIComponent(key) : 'pochta.html');
+  render();
+}
+function render() {
+  const cur = M.threads.find((t) => t.key === M.cur);
+  if (cur) {   /* открытые входящие отмечаем прочитанными */
+    const un = cur.letters.filter((l) => l.in && !l.read);
+    un.forEach((l) => { F.updateDoc(F.doc(db, 'letters', l.id), { read: true }).catch(() => {}); l.read = true; l.wasNew = true; });
+    cur.unread = 0;
+  }
+  const unreadAll = M.threads.reduce((s, t) => s + t.unread, 0);
+  const list = M.threads.filter((t) => M.filter === 'all' || t.unread);
+  const th = M.threads.find((t) => t.key === M.cur);
+  M.box.innerHTML = `<div class="ml-bar">
+      <button type="button" class="al-main ml-new"><img src="img/pismo.webp" alt="">${esc(S.newL)}</button>
+      <div class="ml-flt" role="group">${[['all', S.all], ['unread', S.unread + (unreadAll ? ` · ${unreadAll}` : '')]].map(([k, n]) => `<button type="button" data-f="${k}" aria-pressed="${M.filter === k}">${esc(n)}</button>`).join('')}</div>
+    </div>
+    <div class="ml-cols${th ? ' has-cur' : ''}">
+      <ul class="ml-list">${list.length ? list.map((t) => `<li><a href="pochta.html?t=${encodeURIComponent(t.key)}" data-k="${esc(t.key)}" class="ml-th${t.key === M.cur ? ' cur' : ''}${t.unread ? ' unr' : ''}">
+          <span class="ml-av">${initial(t.otherName)}</span>
+          <span class="ml-th-b"><span class="ml-th-top"><b>${esc(t.otherName || '—')}</b><time>${esc(fmt(t.last.createdAt, true))}</time></span>
+            <span class="ml-subj">${esc(t.subject || S.noSubj)}${t.letters.length > 1 ? ` <small>· ${t.letters.length}</small>` : ''}</span>
+            <span class="ml-snip">${t.last.in ? '' : esc(S.you) + ': '}${esc(t.last.text.replace(/\s+/g, ' ').slice(0, 90))}</span></span>
+          ${t.unread ? `<span class="ml-n">${t.unread}</span>` : ''}</a></li>`).join('') : `<li class="ml-empty"><p>${esc(S.none)}</p><p class="ml-hint">${esc(S.noneHint)}</p></li>`}</ul>
+      <section class="ml-view">${th ? thread(th) : `<p class="ml-pick">${esc(M.threads.length ? S.pick : '')}</p>`}</section>
+    </div>`;
+  M.box.querySelector('.ml-new').onclick = newLetter;
+  M.box.querySelectorAll('[data-f]').forEach((b) => b.addEventListener('click', () => { M.filter = b.dataset.f; render(); }));
+  M.box.querySelectorAll('.ml-th').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); go(a.dataset.k); }));
+  if (th) bindThread(th);
+  setBadge(M.threads.reduce((s, t) => s + t.unread, 0), M.u.uid);
+}
+function thread(t) {
+  const about = t.letters.map((l) => l.target).filter(Boolean)[0];
+  return `<a href="pochta.html" class="ml-back linkbtn">${esc(S.back)}</a>
+    <header class="ml-head"><h2>${esc(t.subject || S.noSubj)}</h2>
+      <p>${esc(S.with)} <b>${esc(t.otherName || '—')}</b> · ${t.letters.length} ${esc(nLet(t.letters.length))}${about ? ` · <span class="ml-about" data-tg="${esc(about)}"></span>` : ''}
+        <button type="button" class="linkbtn danger ml-delt">${esc(S.delT)}</button></p></header>
+    <div class="ml-msgs">${t.letters.map((l) => `<article class="ml-msg${l.in ? '' : ' mine'}${l.wasNew ? ' new' : ''}" data-id="${esc(l.id)}">
+        <p class="ml-meta"><span class="ml-av sm">${initial(l.in ? l.fromName : M.u.displayName)}</span><b>${esc(l.in ? (l.fromName || '—') : S.You)}</b> <span>→ ${esc(l.in ? S.toYou : (l.toName || '—'))}</span><time>${esc(fmt(l.createdAt))}</time>
+          <button type="button" class="linkbtn danger" data-del>${esc(S.del)}</button></p>
+        ${l.subject && l.subject !== t.subject ? `<p class="ml-s2">${esc(l.subject)}</p>` : ''}
+        <div class="pis-text">${paras(l.text)}</div></article>`).join('')}</div>
+    ${M.u.emailVerified ? `<form class="ml-reply"><textarea name="t" rows="4" maxlength="3000" required placeholder="${esc(S.replyPh)}"></textarea>
+      <p class="al-msg" role="status"></p><button type="submit" class="al-main">${esc(S.send)}</button></form>` : `<p class="al-msg">${esc(S.verify)}</p>`}`;
+}
+function bindThread(t) {
+  const v = M.box.querySelector('.ml-view');
+  const ab = v.querySelector('.ml-about');
+  if (ab) placeName(ab.dataset.tg).then((n) => { if (n) ab.innerHTML = `${esc(S.about)} <a href="${ab.dataset.tg[0] === 'p' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(ab.dataset.tg.slice(2))}">${esc(n)}</a>`; });
+  const last = v.querySelector('.ml-msg:last-child'); if (last && matchMedia('(min-width: 800px)').matches) v.querySelector('.ml-msgs').scrollTop = 1e6;
+  v.querySelectorAll('[data-del]').forEach((b) => b.addEventListener('click', async () => {
+    const id = b.closest('[data-id]').dataset.id;
+    try { await F.deleteDoc(F.doc(db, 'letters', id)); await load(M.u); if (!M.threads.some((x) => x.key === M.cur)) M.cur = ''; render(); } catch (e) {}
+  }));
+  v.querySelector('.ml-delt').addEventListener('click', async () => {
+    if (!confirm(S.delQ)) return;
+    await Promise.all(t.letters.map((l) => F.deleteDoc(F.doc(db, 'letters', l.id)).catch(() => {})));
+    await load(M.u); go('');
+  });
+  const f = v.querySelector('.ml-reply');
+  if (f) f.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const text = f.t.value.trim(), b = f.querySelector('.al-main'); if (text.length < 2) return;
+    b.disabled = true;
+    try {
+      await sendLetter(M.u, { toUid: t.other, toName: t.otherName, subject: t.subject, thread: t.root, text, target: (t.letters.map((l) => l.target).filter(Boolean)[0]) || '' });
+      await load(M.u); M.cur = (M.threads.find((x) => x.root === t.root) || {}).key || M.cur; render();
+    } catch (e) { f.querySelector('.al-msg').textContent = S.err; b.disabled = false; }
+  });
+}
+/* название места/храма письма (target p:/v:) */
+const placeCache = {};
+function placeName(tg) {
+  if (placeCache[tg]) return placeCache[tg];
+  const [k, id] = [tg[0], tg.slice(2)];
+  return (placeCache[tg] = fetch(k === 'p' ? `data/parishes/${id}.json` : `data/villages/${id}.json`).then((r) => r.json()).then((j) => pick(j.name) || '').catch(() => ''));
 }

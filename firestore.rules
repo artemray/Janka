@@ -47,7 +47,9 @@ service cloud.firestore {
     match /letters/{id} {
       allow read: if signedIn() && (resource.data.fromUid == request.auth.uid || resource.data.toUid == request.auth.uid);
       allow create: if verified()
-        && request.resource.data.keys().hasOnly(['fromUid', 'fromName', 'toUid', 'toName', 'text', 'target', 'createdAt', 'read'])
+        && request.resource.data.keys().hasOnly(['fromUid', 'fromName', 'toUid', 'toName', 'subject', 'thread', 'text', 'target', 'createdAt', 'read'])
+        && (!('subject' in request.resource.data) || (request.resource.data.subject is string && request.resource.data.subject.size() <= 150))
+        && (!('thread' in request.resource.data) || (request.resource.data.thread is string && request.resource.data.thread.size() <= 60))
         && request.resource.data.fromUid == request.auth.uid
         && request.resource.data.toUid is string && request.resource.data.toUid.size() > 0 && request.resource.data.toUid.size() <= 60
         && request.resource.data.toUid != request.auth.uid

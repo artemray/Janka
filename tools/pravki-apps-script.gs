@@ -201,7 +201,7 @@ function notify(d, u) {
   const from = s(u.displayName || 'участник сайта', 80), wrote = d.sex === 'f' ? 'написала' : d.sex === 'm' ? 'написал' : 'написал(а)';
   MailApp.sendEmail({ to: String(r[2]), name: 'Янка | Janka',
     subject: 'Письмо на сайте «Янка» от ' + from,
-    body: 'Здравствуйте!\n\n' + from + ' ' + wrote + ' вам на сайте «Янка | Janka»' + (d.where ? ' (' + s(d.where, 150) + ')' : '') + '.\n\nПрочитать и ответить: https://artemray.github.io/Janka/akkaunt.html#letters\n\nЭто письмо отправлено автоматически; отвечать на него не нужно.' });
+    body: 'Здравствуйте!\n\n' + from + ' ' + wrote + ' вам на сайте «Янка | Janka»' + (d.where ? ' (' + s(d.where, 150) + ')' : '') + '.' + (d.subject ? '\nТема: «' + s(d.subject, 150) + '»' : '') + '\n\nПрочитать и ответить: https://artemray.github.io/Janka/pochta.html\n\nЭто письмо отправлено автоматически; отвечать на него не нужно.' });
   return { ok: true };
 }
 

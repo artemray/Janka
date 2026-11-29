@@ -18,7 +18,7 @@ async function loadNames() {
     const [p, v] = await Promise.all(['data/places.json', 'data/villages.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => r.json())));
     p.forEach((x) => { NAMES['p:' + x.id] = (x.name.ru || '') + ' (храм)'; });
     v.filter((x) => x.page !== false).forEach((x) => { NAMES['v:' + x.id] = x.name.ru || x.id; });
-    UZ = await loadUezd(); Object.entries(UZ.u).forEach(([k, n]) => { NAMES['u:' + k] = n.ru; }); Object.entries(UZ.w || {}).forEach(([k, n]) => { NAMES['w:' + k] = n.ru; });
+    UZ = await loadUezd(); Object.entries(UZ.u).forEach(([k, n]) => { NAMES['u:' + k] = n.ru; }); Object.entries(UZ.w || {}).forEach(([k, n]) => { const u = UZ.u[n.uezd]; NAMES['w:' + k] = n.ru + (u ? ' (' + u.ru.replace(' уезд', '') + ')' : ''); });
   } catch (e) {}
 }
 const landName = (t) => NAMES[t] || t;
