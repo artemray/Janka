@@ -59,6 +59,8 @@ let F, db, ctx;
   if (sec) placeSection();
   else if (document.getElementById('finds') && targetId().startsWith('v:')) villageMode();
   if (acc) ctx.A.onAuthStateChanged(ctx.auth, (u) => accountSections(u));
+  const adm = document.getElementById('adm-mem');   /* управление (admin.html): проверка воспоминаний */
+  if (adm) ctx.A.onAuthStateChanged(ctx.auth, (u) => { adm.innerHTML = ''; if (u) modSection(adm, u); });
 })();
 
 /* ---------- вкладка на странице храма / места ---------- */
@@ -171,11 +173,13 @@ async function accountSections(u) {
       try { await F.deleteDoc(F.doc(db, 'stories', row.dataset.id)); row.remove(); } catch (e) {}
     }));
   } catch (e) {}
-  /* проверка — только для администраторов (документ admins/<uid> в Firestore) */
+}
+/* проверка воспоминаний — только для администраторов (документ admins/<uid> в Firestore); теперь на странице «Управление» */
+async function modSection(box, u) {
   let admin = false;
   try { admin = (await F.getDoc(F.doc(db, 'admins', u.uid))).exists(); } catch (e) {}
   if (!admin) return;
-  const mod = document.createElement('section'); mod.className = 'acct-card mem-acc mem-mod'; acc.appendChild(mod);
+  const mod = document.createElement('section'); mod.className = 'acct-card mem-acc mem-mod'; box.appendChild(mod);
   const draw = async () => {
     const [p, pub] = await Promise.all(['pending', 'published'].map((st) => F.getDocs(F.query(F.collection(db, 'stories'), F.where('status', '==', st)))));
     const pend = p.docs.map((d) => ({ id: d.id, ...d.data() })).sort(byDate).reverse();

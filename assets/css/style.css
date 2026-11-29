@@ -548,3 +548,29 @@ tr.fixing td { background: #FFF4D6; }
 .wal-offer { margin: 0 0 8px; font-size: 14.5px; }
 .wal-buy .mem-none { margin: 0; }
 .sostav td.num, .sostav th.num { text-align: right; } .sostav-note { font-size: 13px; color: var(--ink2); margin: 10px 0 4px; } #sostav-src a { color: inherit; }
+
+/* «Управление» (admin.html) */
+.wal-adm { margin: 4px 0 12px; }
+.wal-adm .btn-line { display: inline-flex; align-items: center; min-height: 34px; padding: 0 16px; font-size: 14px; text-decoration: none; }
+.adm-tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 6px 0 18px; }
+.adm-tiles a { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border-radius: 14px; background: var(--card, #fffdf7); color: var(--ink); text-decoration: none; box-shadow: 0 1px 3px rgba(60,40,10,.08); }
+.adm-tiles b { font: 400 26px/1.1 var(--serif); }
+.adm-tiles span { font-size: 12.5px; color: var(--muted); }
+.adm-tiles a:hover b { color: var(--teal); }
+.adm-sec { margin-bottom: 18px; }
+.adm-sec h2 { margin-bottom: 6px; }
+.adm-t { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.adm-t th { text-align: left; font-size: 11.5px; color: var(--muted); font-weight: 600; padding: 6px 8px; border-bottom: 1px solid var(--line2); }
+.adm-t td { padding: 6px 8px; border-bottom: 1px solid var(--line2); vertical-align: top; }
+.adm-t .num { text-align: right; }
+.adm-t small { color: var(--muted); }
+.adm-t select { font: inherit; padding: 2px 6px; border-radius: 8px; border: 1px solid var(--line2); background: #fff; }
+.adm-form { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: flex-end; }
+.adm-form label { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; color: var(--muted); }
+.adm-form input, .adm-form select { font: 14.5px var(--sans, inherit); padding: 7px 10px; border: 1px solid var(--line2); border-radius: 10px; background: #fff; color: var(--ink); }
+.adm-form .adm-why { flex: 1 1 280px; }
+.adm-sum { display: flex; gap: 6px; } .adm-sum input { width: 90px; }
+.adm-form .btn-line { min-height: 38px; padding: 0 18px; background: none; font: inherit; cursor: pointer; }
+.adm-res { font-size: 13.5px; color: var(--teal); }
+#adm-mem .mem-mod { margin-top: 0; }
+@media (max-width: 900px) { .adm-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

@@ -23,6 +23,12 @@ function doPost(e) {
     if (act === 'edit') return out(addEdit(d, u));
     if (act === 'me') { seen(u); return out(me(u)); }
     if (act === 'buy') return out(buy(d, u));
+    if (act === 'admin' || act === 'setRank' || act === 'credit') {          // «Управление» — только князь
+      if (rank(u.localId) !== 'князь') return out({ ok: false, err: 'forbidden' });
+      if (act === 'setRank') return out(setRank(d));
+      if (act === 'credit') return out(credit(d, u));
+      return out(admin());
+    }
     return out({ ok: false, err: 'action' });
   } catch (err) { return out({ ok: false, err: 'server' }); }
 }
@@ -71,6 +77,48 @@ function rank(uid) {
   return out_;
 }
 const role = (uid) => { const r = rank(uid); return r === 'князь' || r === 'шляхтич' ? r : ''; };   // правит сразу
+
+/* ---------- «Управление» (admin.html), только для князя ---------- */
+function admin() {
+  const p = prices(), now = new Date();
+  const E = rows('Правки'), O = rows('Операции'), A = rows('Доступ');
+  const per = {};
+  const get = (uid) => (per[uid] = per[uid] || { accepted: 0, pending: 0, rejected: 0, ops: 0, spent: 0 });
+  E.forEach((r) => { const st = String(r[1]).trim(), x = get(String(r[11]));
+    if (st === 'внесено') x.accepted++; else if (st === 'отклонено') x.rejected++; else x.pending++; });
+  O.forEach((r) => { get(String(r[1])).ops += parseInt(r[3], 10) || 0; });
+  A.forEach((r) => { get(String(r[1])).spent += parseInt(r[5], 10) || 0; });
+  const fd = (v) => (v instanceof Date ? Utilities.formatDate(v, 'GMT', 'yyyy-MM-dd') : String(v || ''));
+  const people = rows('Люди').filter((r) => r[0]).map((r) => { const x = get(String(r[0]));
+    const st = String(r[5] || '').trim();
+    return { uid: String(r[0]), name: String(r[1]), email: String(r[2]), first: fd(r[3]), last: fd(r[4]),
+      rank: st === 'князь' || st === 'составитель' ? 'князь' : st === 'шляхтич' || st === 'доверенный' ? 'шляхтич' : 'крестьянин',
+      accepted: x.accepted, pending: x.pending, rejected: x.rejected, balance: x.accepted * p.edit + x.ops - x.spent };
+  }).sort((a, b) => (b.last > a.last ? 1 : -1));
+  const cnt = { 'новая': 0, 'внести': 0, 'сомнительно': 0, 'внесено': 0, 'отклонено': 0 };
+  E.forEach((r) => { const st = String(r[1]).trim() || 'новая'; cnt[st] = (cnt[st] || 0) + 1; });
+  const recent = E.slice(-40).reverse().map((r) => ({ date: fd(r[0]), status: String(r[1]), page: String(r[2]), recId: String(r[3]), sheet: String(r[4]),
+    table: String(r[5]), col: String(r[6]), old: String(r[7]), now: String(r[8]), why: String(r[9]), who: String(r[10]), note: String(r[13] || '') }));
+  return { ok: true, people, edits: cnt, recent, prices: p, editsUrl: SpreadsheetApp.getActive().getUrl() };
+}
+function setRank(d) {
+  const uid = s(d.uid, 60), r = d.rank === 'шляхтич' ? 'шляхтич' : '';
+  const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 6).getValues();
+  const i = v.findIndex((x) => String(x[0]) === uid);
+  if (i < 1) return { ok: false, err: 'nouser' };
+  if (String(v[i][5]).trim() === 'князь') return { ok: false, err: 'prince' };
+  sh.getRange(i + 1, 6).setValue(r);
+  CacheService.getScriptCache().remove('r_' + uid);
+  return admin();
+}
+function credit(d, u) {
+  const uid = s(d.uid, 60), coins = parseInt(d.coins, 10), why = s(d.why, 300);
+  if (!uid || !coins || Math.abs(coins) > 100000 || why.length < 2) return { ok: false, err: 'data' };
+  const r = rows('Люди').find((x) => String(x[0]) === uid);
+  if (!r) return { ok: false, err: 'nouser' };
+  append('Операции', [[new Date(), uid, [r[1], r[2]].filter(String).join(' · '), coins, why, u.displayName || 'князь']]);
+  return admin();
+}
 
 /* внести одну правку в таблицу записи: лист → строка с этим ID → колонка «Поле»; только если там всё ещё «Было» */
 function applyEdit(url, sheetName, recId, col, oldV, newV) {
