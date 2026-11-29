@@ -1308,11 +1308,11 @@
   "lat": 53.967119,
   "lng": 27.058389,
   "coverage": 1,
-  "years": "1819–1822",
+  "years": "1797–1865",
   "stats": {
-   "b": 0,
-   "m": 39,
-   "d": 0
+   "b": 197,
+   "m": 104,
+   "d": 144
   },
   "icon": "img/rakau-icon.webp",
   "page": true,
@@ -1776,6 +1776,33 @@
   "icon": "img/palany-icon.webp",
   "page": true,
   "alt": "Поляны Паляны Palany Polany Узляны Вузляны Uzlany Uzliany Vuzliany Узлянская церковь Полянская церковь Покровская",
+  "selective": true
+ },
+ {
+  "id": "rakau-kasciol",
+  "name": {
+   "ru": "Раков",
+   "be": "Ракаў",
+   "en": "Rakaŭ"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рымска-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.9656,
+  "lng": 27.0559,
+  "coverage": 1,
+  "years": "1822–1891",
+  "stats": {
+   "b": 4,
+   "m": 14,
+   "d": 5
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Раков Ракаў Rakaŭ Raków Rakow Rakov Раковский костёл Ракаўскі касцёл костёл Девы Марии Розария",
   "selective": true
  }
 ]

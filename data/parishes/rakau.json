@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/rakau-panorama.webp",
  "description": {
-  "ru": "Униатская церковь, Раков, Минский уезд. Индекс выборочный: пока только браки 1819, 1820 и 1822 годов (39) — из сводного дела копий метрик браков униатских церквей Минского уезда. Крещения и погребения ещё не проиндексированы.",
-  "be": "Уніяцкая царква, Ракаў, Мінскі павет. Індэкс выбарачны: пакуль толькі шлюбы 1819, 1820 і 1822 гадоў (39) — са зводнай справы копій метрык шлюбаў уніяцкіх цэркваў Мінскага павета. Хрышчэнні і пахаванні яшчэ не праіндэксаваныя.",
-  "en": "Uniate church, Rakaŭ, Minsk district. The index is selective: so far only the marriages of 1819, 1820 and 1822 (39), from a combined file of copies of marriage registers of the Uniate churches of Minsk district. Baptisms and burials are not indexed yet."
+  "ru": "Раковская базилианская церковь (с 1839 г. — православная Спасо-Преображенская), Минский уезд. Индекс выборочный: браки 1819, 1820 и 1822 годов из сводного дела копий метрик браков униатских церквей Минского уезда и выписки по отдельным семьям 1797–1865 годов — крещения, браки и погребения из консисторских копий метрик (Великое Село, Аксаковщина, Жуки, Пелики, Бузуны, Гиревичи, Борздынь и др.). Всего: крещений 197, браков 104, погребений 144. Выписки прочитаны по снимкам с помощью ИИ и ещё не сверены.",
+  "be": "Ракаўская базыльянская царква (з 1839 г. — праваслаўная Спаса-Праабражэнская), Мінскі павет. Індэкс выбарачны: шлюбы 1819, 1820 і 1822 гадоў са зводнай справы копій метрык шлюбаў уніяцкіх цэркваў Мінскага павета і выпіскі па асобных сем’ях 1797–1865 гадоў — хрышчэнні, шлюбы і пахаванні з кансісторскіх копій метрык (Вялікае Сяло, Аксакоўшчына, Жукі, Пелікі, Бузуны, Гірэвічы, Барздынь і інш.). Усяго: хрышчэнняў 197, шлюбаў 104, пахаванняў 144. Выпіскі прачытаныя па здымках з дапамогай ШІ і яшчэ не звераныя.",
+  "en": "The Basilian church of Rakaŭ (Orthodox Transfiguration church from 1839), Minsk district. The index is selective: the marriages of 1819, 1820 and 1822 from a combined file of copies of marriage registers of the Uniate churches of Minsk district, and extracts for particular families from 1797–1865 — baptisms, marriages and burials from the consistory copies of the registers (Vialikaje Sialo, Aksakaŭščyna, Žuki, Pieliki, Buzuny, Hirevičy, Barzdyń and others). In total: 197 baptisms, 104 marriages, 144 burials. The extracts were read from the images with the help of AI and have not been checked yet."
  },
  "records": {
   "kreshchenija": "data/parishes/rakau/kreshchenija.csv",
@@ -25,12 +25,12 @@
  "downloads": [
   {
    "label": "Для ИИ (.txt)",
-   "href": "downloads/rakau-1819-1822-dlya-ii.txt",
+   "href": "downloads/rakau-1797-1865-dlya-ii.txt",
    "primary": true
   },
   {
    "label": "Excel",
-   "href": "downloads/rakau-1819-1822.xlsx"
+   "href": "downloads/rakau-1797-1865.xlsx"
   },
   {
    "label": "CSV: крещения",
@@ -46,11 +46,96 @@
   }
  ],
  "chartNote": {
-  "ru": "только браки: 1819, 1820, 1822",
-  "be": "толькі шлюбы: 1819, 1820, 1822",
-  "en": "marriages only: 1819, 1820, 1822"
+  "ru": "выборочно: 1797–1865",
+  "be": "выбарачна: 1797–1865",
+  "en": "selective: 1797–1865"
  },
- "finds": [],
+ "finds": [
+  {
+   "id": "RAK-F-01",
+   "kind": "record",
+   "date": "30.06.1828",
+   "source": "DGS 7767015 сн. 350, № 20",
+   "tag": {
+    "ru": "Нечаянная смерть",
+    "be": "Нечаканая смерць",
+    "en": "A sudden death"
+   },
+   "text": {
+    "ru": "Пётр Щасный, сын Марцина из застенка Михалово, двух лет, умер «śmiercią nagłą z zabicia przypadkowego(?)» — внезапно, от случайного удара. Похоронен у раковской каплицы.",
+    "be": "Пётр Шчасны, сын Марціна з засценка Міхалава, двух гадоў, памёр «śmiercią nagłą z zabicia przypadkowego(?)» — раптоўна, ад выпадковага ўдару. Пахаваны каля ракаўскай капліцы.",
+    "en": "Piotr Szczasny, son of Marcin of the Michałava hamlet, aged two, died “śmiercią nagłą z zabicia przypadkowego(?)” — suddenly, from an accidental blow. He was buried by the Rakaŭ chapel."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RAK-F-02",
+   "kind": "fact",
+   "date": "1831",
+   "source": "DGS 7767018 сн. 362–372",
+   "tag": {
+    "ru": "Холерный год",
+    "be": "Халерны год",
+    "en": "The cholera year"
+   },
+   "text": {
+    "ru": "В копии метрик Ракова за 1831 год — 90 записей о смерти; при них отмечена холера. Среди умерших 15-летний Михал Малявко из Гервель: «z cholery».",
+    "be": "У копіі метрык Ракава за 1831 год — 90 запісаў пра смерць; пры іх адзначаная халера. Сярод памерлых 15-гадовы Міхал Малявка з Гервеляў: «z cholery».",
+    "en": "The 1831 copy of the Rakaŭ registers has 90 death entries, with cholera noted. Among the dead is Michał Malawko of Hierveli, aged 15: “z cholery” (of cholera)."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RAK-F-03",
+   "kind": "record",
+   "date": "09.11.1852",
+   "source": "DGS 7767938 сн. 588, № 21",
+   "tag": {
+    "ru": "Смешанный брак",
+    "be": "Змешаны шлюб",
+    "en": "A mixed marriage"
+   },
+   "text": {
+    "ru": "Православный Адам Мартинов Щасный из Великого Села венчался в Раковской церкви с католичкой Магдалиной Фаддеевой Косцюковичовной. Их дети крещены в церкви, а мать в записях так и названа «римско-католичкой».",
+    "be": "Праваслаўны Адам Марцінаў Шчасны з Вялікага Сяла вянчаўся ў Ракаўскай царкве з каталічкай Магдалінай Фадзеевай Касцюковічаўнай. Іх дзяцей хрысцілі ў царкве, а маці ў запісах так і названая «рымска-каталічкай».",
+    "en": "Adam Szczasny, son of Marcin, an Orthodox man of Vialikaje Sialo, married Magdalena Kościukiewicz, daughter of Tadeusz, a Catholic, in the Rakaŭ church. Their children were baptised in the church, while the mother is still entered as a Roman Catholic."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "RAK-F-04",
+   "kind": "fact",
+   "date": "1863",
+   "source": "НИАБ 136-14-340 (DGS 7766838 сн. 480)",
+   "tag": {
+    "ru": "Свободные обыватели",
+    "be": "Вольныя абывацелі",
+    "en": "Free rural inhabitants"
+   },
+   "text": {
+    "ru": "С 1863 года Щасные и их соседи из Великого Села в метриках названы уже не крестьянами помещика, а «свободными сельскими обывателями».",
+    "be": "З 1863 года Шчасныя і іх суседзі з Вялікага Сяла ў метрыках названыя ўжо не сялянамі памешчыка, а «свабоднымі сельскімі абывацелямі».",
+    "en": "From 1863 the Szczasny family and their neighbours of Vialikaje Sialo are entered in the registers no longer as a landowner’s peasants but as “free rural inhabitants”."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
  "sources": [
   {
    "code": "НИАБ, ф. 136, оп. 13, д. 1363",
@@ -59,16 +144,46 @@
    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QQ4V?i=581&cat=784537&lang=ru&groupId=4158550"
   },
   {
-   "code": "Копии метрик браков униатских церквей Минского уезда за 1820 г. (FamilySearch, кадры 65–160) (шифр не установлен)",
+   "code": "НИАБ, ф. 136, оп. 13, д. 1367",
    "years": "1820",
    "records": "браки 12",
    "link": ""
   },
   {
-   "code": "Копии метрик браков униатских церквей Минского уезда за 1822 г. (FamilySearch, кадры 643–720) (шифр не установлен)",
+   "code": "НИАБ, ф. 136, оп. 13, д. 1371",
    "years": "1822",
    "records": "браки 10",
    "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, дд. 358б, 1327, 1329; оп. 14, д. 494",
+   "years": "1797–1811",
+   "records": "крещения 6, браки 2, погребения 1",
+   "link": "https://www.familysearch.org/search/catalog/784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, дд. 1358, 1370, 1379, 1441, 1445, 1449",
+   "years": "1818–1822",
+   "records": "крещения 51, браки 12, погребения 46",
+   "link": "https://www.familysearch.org/search/catalog/784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, дд. 1381–1384 и др.",
+   "years": "1823–1834",
+   "records": "крещения 42, браки 26, погребения 61",
+   "link": "https://www.familysearch.org/search/catalog/784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13 (сводные тома Минского уезда; д. 393а)",
+   "years": "1837–1859",
+   "records": "крещения 65, браки 21, погребения 17",
+   "link": "https://www.familysearch.org/search/catalog/784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, дд. 338–342",
+   "years": "1860–1865",
+   "records": "крещения 33, браки 4, погребения 19",
+   "link": "https://www.familysearch.org/search/catalog/784537"
   }
  ],
  "alt": "Раков Ракаў Rakaŭ Raków Rakow Rakov Rakau Раковская церковь Базилианская церковь Спасо-Преображенская",

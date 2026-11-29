@@ -1,0 +1,85 @@
+{
+ "id": "rakau-kasciol",
+ "name": {
+  "ru": "Раков",
+  "be": "Ракаў",
+  "en": "Rakaŭ"
+ },
+ "church": {
+  "ru": "Раковский костёл, римско-католический · Минский уезд",
+  "be": "Ракаўскі касцёл, рымска-каталіцкі · Мінскі павет",
+  "en": "Roman Catholic church of Rakaŭ · Minsk district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход в местечке Раков, Минский уезд. Индекс выборочный: отдельные записи 1822–1891 годов по семьям Борздыни, Кучкунов, Козельщизны и соседних деревень — браки и предбрачные экзамены, крещения и погребения (крещений 4, браков 14, погребений 5). Прочитаны по сканам волонтёрского проекта «Ракаў Архіў» и индексу Geneteka с помощью ИИ и ещё не сверены.",
+  "be": "Рымска-каталіцкая парафія ў мястэчку Ракаў, Мінскі павет. Індэкс выбарачны: асобныя запісы 1822–1891 гадоў па сем’ях Барздыні, Кучкуноў, Казельшчызны і суседніх вёсак — шлюбы і перадшлюбныя экзамены, хрышчэнні і пахаванні (хрышчэнняў 4, шлюбаў 14, пахаванняў 5). Прачытаныя па сканах валанцёрскага праекта «Ракаў Архіў» і індэксе Geneteka з дапамогай ШІ і яшчэ не звераныя.",
+  "en": "Roman Catholic parish in the town of Rakaŭ, Minsk district. The index is selective: individual entries of 1822–1891 for families of Barzdyń, Kučkuny, Kazieĺščyzna and nearby villages — marriages and pre-marriage examinations, baptisms and burials (4 baptisms, 14 marriages, 5 burials). Read from the scans of the volunteer project “Rakaŭ Archiŭ” and the Geneteka index with the help of AI; not checked yet."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/rakau-kasciol/kreshchenija.csv",
+  "braki": "data/parishes/rakau-kasciol/braki.csv",
+  "pogrebenija": "data/parishes/rakau-kasciol/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/rakau-kasciol-1822-1891-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/rakau-kasciol-1822-1891.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/rakau-kasciol/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/rakau-kasciol/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/rakau-kasciol/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "выборочно: 1822–1891",
+  "be": "выбарачна: 1822–1891",
+  "en": "selective: 1822–1891"
+ },
+ "finds": [
+  {
+   "id": "RKK-F-01",
+   "kind": "record",
+   "date": "23.03.1848",
+   "source": "«Ракаў Архіў», альбом a.122125633946132356, кадр 9",
+   "tag": {
+    "ru": "Похоронили сами",
+    "be": "Пахавалі самі",
+    "en": "Buried by his own"
+   },
+   "text": {
+    "ru": "Якуб Козловский из Борздыни, 40 лет, умер от чахотки. Похоронен на борздынских могилках «bez Księdza przez ich samych» — без ксёндза, самими родными.",
+    "be": "Якуб Казлоўскі з Барздыні, 40 гадоў, памёр ад сухотаў. Пахаваны на барздынскіх могілках «bez Księdza przez ich samych» — без ксяндза, самімі роднымі.",
+    "en": "Jakób Kozłowski of Barzdyń, aged 40, died of consumption. He was buried in the Barzdyń graveyard “bez Księdza przez ich samych” — without a priest, by his own people."
+   },
+   "long": {
+    "ru": "",
+    "be": "",
+    "en": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "Волонтёрский проект «Ракаў Архіў» (сканы книг Раковского костёла)",
+   "years": "1822–1891",
+   "records": "крещения 4, браки 14, погребения 5",
+   "link": "https://www.facebook.com/media/set/?set=a.122118103160132356&type=3"
+  }
+ ],
+ "alt": "Раков Ракаў Rakaŭ Raków Rakow Rakov Раковский костёл Ракаўскі касцёл костёл Девы Марии Розария",
+ "sheet": "1WZnzhO_s_sMsKKPiLfBP0rDNed8PG-z3ClouLzBlk6g"
+}
