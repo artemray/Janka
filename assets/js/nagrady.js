@@ -38,7 +38,7 @@ function counts(m, u, ex) {
     coins: (m.earned || 0) + hist.filter((h) => h.coins > 0 && !/^buy:/.test(h.why)).reduce((s, h) => s + h.coins, 0),
     gifts: hist.filter((h) => h.coins > 0 && !/^buy:/.test(h.why)).length,
     buys: hist.filter((h) => /^buy:/.test(h.why)).length,
-    lands: (m.lands || []).length, rank: m.rank || 'крестьянин',
+    lands: (m.lands || []).length, villages: (m.lands || []).filter((x) => /^v:/.test(x)).length, rank: m.rank || 'крестьянин',
     created: u && u.metadata && u.metadata.creationTime ? new Date(u.metadata.creationTime).toISOString().slice(0, 10) : '',
     memories: ex ? ex.memories : null, letters: ex ? ex.letters : null,
   };
@@ -94,7 +94,7 @@ async function run(m) {
   box.innerHTML = `<section class="acct-card mem-acc ach" id="nagrady"><h2>${esc(S.title)} <span class="ach-n">${n} ${esc(S.of)} ${L.length}</span></h2>
     <div class="ach-grid">${res.map(([a, ok, have, need]) => {
       /* полученная — название и описание; неполученная — серая, видно только, что нужно сделать (решение автора) */
-      const prog = !ok && need > 1 && ok !== null, card = /^img\//.test(a.icon || '') ? ' pic' : '';
+      const prog = !ok && need >= 1 && ok !== null, card = /^img\//.test(a.icon || '') ? ' pic' : '';
       const tip = ok ? `${pick(a.name)} — ${pick(a.desc)}`   /* справку about пока не показываем (решение автора 29.11) */ : `${pick(a.need || a.desc)}${prog ? ` (${have} ${S.of} ${need})` : ''}`;
       return `<span class="ach-i tip${ok ? ' got' : ''}" tabindex="0" data-tip="${esc(tip)}"><span class="ach-b${ok ? ' got' : ''}${card}">${badge(a)}</span><span class="ach-t">${esc(ok ? pick(a.name) : pick(a.need || a.name))}</span>${prog ? `<span class="ach-p"><i style="width:${Math.round(have / need * 100)}%"></i></span><span class="ach-c">${have}/${need}</span>` : ''}</span>`;
     }).join('')}</div>

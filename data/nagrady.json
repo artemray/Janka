@@ -1,5 +1,5 @@
 {
- "_": "Ачивки (решение автора 29.11.2026). Начисляются сами по условию cond; список и описания даёт автор. Типы условий: edits (внесённых правок ≥ n), coins (заработано грошей за всё время ≥ n: за правки и разбор + начисления составителя; покупки не вычитаются), reviewed (разобрано правок ≥ n), memories (опубликованных воспоминаний ≥ n), letters (отправлено писем ≥ n), gifts (начислений составителя за материалы/работу/поддержку ≥ n), buys (покупок доступа ≥ n), rank (сословие из списка any), lands (владений ≥ n), created (аккаунт создан не позже before, ГГГГ-ММ-ДД). need — что нужно сделать (видно у неполученной вместо описания); icon — картинка автора img/nagrady/<id>.webp или значок из assets/js/nagrady.js (quill, scales, book, envelope, gift, key, tower, star, coin, seal) или путь к картинке img/nagrady/….",
+ "_": "Ачивки (решение автора 29.11.2026). Начисляются сами по условию cond; список и описания даёт автор. Типы условий: edits (внесённых правок ≥ n), coins (заработано грошей за всё время ≥ n: за правки и разбор + начисления составителя; покупки не вычитаются), reviewed (разобрано правок ≥ n), memories (опубликованных воспоминаний ≥ n), letters (отправлено писем ≥ n), gifts (начислений составителя за материалы/работу/поддержку ≥ n), buys (покупок доступа ≥ n), rank (сословие из списка any), lands (владений ≥ n), villages (деревень/мест во владении — v:… в колонке G листа «Люди» ≥ n; приходы и уезд не считаются), created (аккаунт создан не позже before, ГГГГ-ММ-ДД). need — что нужно сделать (видно у неполученной вместо описания); icon — картинка автора img/nagrady/<id>.webp или значок из assets/js/nagrady.js (quill, scales, book, envelope, gift, key, tower, star, coin, seal) или путь к картинке img/nagrady/….",
  "list": [
   {
    "id": "padpisak",
@@ -55,6 +55,75 @@
    "cond": {
     "type": "coins",
     "n": 10
+   }
+  },
+  {
+   "id": "zascianak",
+   "icon": "img/nagrady/zascianak.webp",
+   "name": {
+    "ru": "Застенковая шляхта",
+    "be": "Засцянковая шляхта",
+    "en": "Zaścianek Gentry"
+   },
+   "desc": {
+    "ru": "Одна деревня. Сабля есть, а пахать пока самому.",
+    "be": "Адна вёска. Шабля ёсць, а араць пакуль самому.",
+    "en": "One village. You have a sabre, but you still do your own ploughing."
+   },
+   "need": {
+    "ru": "Стать дедичем деревни",
+    "be": "Стаць дзедзічам вёскі",
+    "en": "Become the dziedzic of a village"
+   },
+   "cond": {
+    "type": "villages",
+    "n": 1
+   }
+  },
+  {
+   "id": "inventar",
+   "icon": "img/nagrady/inventar.webp",
+   "name": {
+    "ru": "Свой инвентарь",
+    "be": "Свой інвентар",
+    "en": "An Inventory of One’s Own"
+   },
+   "desc": {
+    "ru": "Двадцать деревень. Пора составлять инвентарь — с дворами, волами и чиншем.",
+    "be": "Дваццаць вёсак. Час складаць інвентар — з дварамі, валамі і чыншам.",
+    "en": "Twenty villages. Time to draw up an inventory — homesteads, oxen and rent."
+   },
+   "need": {
+    "ru": "20 деревень во владении",
+    "be": "20 вёсак ва ўладанні",
+    "en": "20 villages held"
+   },
+   "cond": {
+    "type": "villages",
+    "n": 20
+   }
+  },
+  {
+   "id": "amal-radziwil",
+   "icon": "img/nagrady/amal-radziwil.webp",
+   "name": {
+    "ru": "Почти Радзивилл",
+    "be": "Амаль Радзівіл",
+    "en": "Almost a Radziwiłł"
+   },
+   "desc": {
+    "ru": "Пятьдесят деревень. В Несвиже начали нервно пересчитывать свои.",
+    "be": "Пяцьдзясят вёсак. У Нясвіжы пачалі нервова пералічваць свае.",
+    "en": "Fifty villages. In Nieśviž they have started nervously recounting theirs."
+   },
+   "need": {
+    "ru": "50 деревень во владении",
+    "be": "50 вёсак ва ўладанні",
+    "en": "50 villages held"
+   },
+   "cond": {
+    "type": "villages",
+    "n": 50
    }
   }
  ]
