@@ -24951,5 +24951,405 @@
   "page": true,
   "alt": "Грицковщина Грыцкаўшчына Hryckaŭščyna",
   "src": "per"
+ },
+ {
+  "id": "pahost",
+  "name": {
+   "ru": "Погост",
+   "be": "Пагост",
+   "en": "Pahost"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 53.84691,
+  "lng": 29.14742,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 477,
+    "households": 89,
+    "m": 233,
+    "f": 244
+   }
+  ],
+  "page": true,
+  "alt": "Погост Пагост Pahost Pogost Pohost",
+  "owner": {
+   "year": 1795,
+   "ru": "староство Любошанское (Л. Тышкевич)",
+   "be": "Любашанскае староства (Л. Тышкевіч)",
+   "en": "Lubosza starostwo (L. Tyszkiewicz)"
+  }
+ },
+ {
+  "id": "karytnica",
+  "name": {
+   "ru": "Корытница",
+   "be": "Карытніца",
+   "en": "Karytnica"
+  },
+  "kind": {
+   "ru": "сельцо",
+   "be": "сяльцо",
+   "en": "hamlet"
+  },
+  "lat": 53.917638,
+  "lng": 29.407847,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 114,
+    "households": 15,
+    "m": 58,
+    "f": 56
+   },
+   {
+    "key": "pgs-rev-1800",
+    "year": 1800,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 15,
+    "households": 8,
+    "m": 10,
+    "f": 5
+   },
+   {
+    "key": "pgs-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 5,
+    "households": 2,
+    "m": 5,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Корытница Карытніца Karytnica Korytnica",
+  "owner": {
+   "year": 1811,
+   "ru": "Иосиф Чарновский",
+   "be": "Іосіф Чарноўскі",
+   "en": "Józef Czarnowski"
+  }
+ },
+ {
+  "id": "huzyk",
+  "name": {
+   "ru": "Гужик",
+   "be": "Гужык",
+   "en": "Hužyk"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.847,
+  "lng": 29.37006,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 53,
+    "households": 9,
+    "m": 29,
+    "f": 24
+   }
+  ],
+  "page": true,
+  "alt": "Гужик Гужык Hužyk",
+  "owner": {
+   "year": 1795,
+   "ru": "князья Масальские",
+   "be": "князі Масальскія",
+   "en": "the Massalski princes"
+  }
+ },
+ {
+  "id": "chutar-huzyk",
+  "name": {
+   "ru": "Хутор",
+   "be": "Хутар",
+   "en": "Chutar"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.83335,
+  "lng": 29.34534,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 51,
+    "households": 7,
+    "m": 28,
+    "f": 23
+   }
+  ],
+  "page": true,
+  "alt": "Хутор Хутар Chutar",
+  "owner": {
+   "year": 1795,
+   "ru": "князья Масальские",
+   "be": "князі Масальскія",
+   "en": "the Massalski princes"
+  }
+ },
+ {
+  "id": "prybor",
+  "name": {
+   "ru": "Прибор",
+   "be": "Прыбор",
+   "en": "Prybor"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.868111,
+  "lng": 29.34963,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 56,
+    "households": 10,
+    "m": 34,
+    "f": 22
+   }
+  ],
+  "page": true,
+  "alt": "Прибор Прыбор Prybor Приборки Прыборкі Prybarki",
+  "owner": {
+   "year": 1795,
+   "ru": "князья Масальские",
+   "be": "князі Масальскія",
+   "en": "the Massalski princes"
+  }
+ },
+ {
+  "id": "huta-pahost",
+  "name": {
+   "ru": "Гута",
+   "be": "Гута",
+   "en": "Huta"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 12,
+    "households": 2,
+    "m": 4,
+    "f": 8
+   }
+  ],
+  "page": true,
+  "alt": "Гута Huta",
+  "owner": {
+   "year": 1795,
+   "ru": "князья Масальские",
+   "be": "князі Масальскія",
+   "en": "the Massalski princes"
+  }
+ },
+ {
+  "id": "biskupka",
+  "name": {
+   "ru": "Осова",
+   "be": "Восава",
+   "en": "Vosava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.93437,
+  "lng": 29.38748,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 25,
+    "households": 6,
+    "m": 12,
+    "f": 13
+   },
+   {
+    "key": "pgs-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 22,
+    "households": 7,
+    "m": 22,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Осова Восава Vosava Бискупка Біскупка Biskupka Осово",
+  "owner": {
+   "year": 1795,
+   "ru": "генерал-майор барон Беннигсен",
+   "be": "генерал-маёр барон Бенігсен",
+   "en": "Major General Baron Bennigsen"
+  }
+ },
+ {
+  "id": "valava",
+  "name": {
+   "ru": "Волова",
+   "be": "Валава",
+   "en": "Vałava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 117,
+    "households": 13,
+    "m": 64,
+    "f": 53
+   },
+   {
+    "key": "pgs-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 74,
+    "households": 14,
+    "m": 74,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Волова Валава Vałava Волово",
+  "owner": {
+   "year": 1795,
+   "ru": "генерал-майор барон Беннигсен",
+   "be": "генерал-маёр барон Бенігсен",
+   "en": "Major General Baron Bennigsen"
+  }
+ },
+ {
+  "id": "saroha",
+  "name": {
+   "ru": "Сорога",
+   "be": "Сарога",
+   "en": "Saroha"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 74,
+    "households": 13,
+    "m": 37,
+    "f": 37
+   }
+  ],
+  "page": true,
+  "alt": "Сорога Сарога Saroha",
+  "owner": {
+   "year": 1795,
+   "ru": "кн. Доминик Радзивилл",
+   "be": "кн. Дамінік Радзівіл",
+   "en": "Prince Dominik Radziwiłł"
+  }
+ },
+ {
+  "id": "jurkava",
+  "name": {
+   "ru": "Юрково",
+   "be": "Юркава",
+   "en": "Jurkava"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "gentry hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "pgs-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 13,
+    "households": 1,
+    "m": 9,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Юрково Юркава Jurkava",
+  "owner": {
+   "year": 1816,
+   "ru": "помещик Вольский",
+   "be": "памешчык Вольскі",
+   "en": "the landowner Wolski"
+  }
  }
 ]

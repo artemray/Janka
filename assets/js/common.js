@@ -270,6 +270,52 @@ const rankName = (r) => (RANKS[r] ? RANKS[r][LANG] || RANKS[r].ru : r);
 /* уезды храмов и мест (tools/uezdy.py → data/uezd-map.json): {u: {<id>: {ru, be, en}}, m: {'p:…'|'v:…': <id>}} */
 let uezdP = null;
 function loadUezd() { return uezdP || (uezdP = fetch('data/uezd-map.json').then((r) => r.json()).catch(() => ({ u: {}, m: {} }))); }
+/* дедичи, старосты, правки названий и точек мест, uid великого князя — один запрос к серверу на вкладку (кэш 5 мин) */
+let ownersP = null;
+function loadOwners(fresh) {
+  if (ownersP && !fresh) return ownersP;
+  return (ownersP = (async () => {
+    if (!window.JANKA_EDITS) return null;
+    if (!fresh) { try { const c = JSON.parse(sessionStorage.getItem('janka-owners3') || 'null'); if (c && Date.now() - c.t < 300000) return c.o; } catch (e) {} }
+    const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"owners"}' })).json();
+    if (!r || !r.ok) return null;
+    const o = { owners: r.owners || {}, people: r.people || {}, places: r.places || {}, gk: r.gk || '' };
+    try { sessionStorage.setItem('janka-owners3', JSON.stringify({ t: Date.now(), o })); } catch (e) {}
+    return o;
+  })().catch(() => null));
+}
+/* правки мест поверх данных сайта: {'v:<id>': {ru, be, en, lat, lng}} → список мест (villages.json) или одно место */
+function applyPlaces(list, P) {
+  if (!P) return 0; let n = 0;
+  [].concat(list || []).forEach((v) => {
+    const e = v && P['v:' + v.id]; if (!e) return;
+    const nm = {}; ['ru', 'be', 'en'].forEach((k) => { if (e[k]) nm[k] = e[k]; });
+    if (Object.keys(nm).length) v.name = Object.assign({}, v.name, nm);
+    if (e.lat != null) { v.lat = e.lat; v.lng = e.lng; }
+    n++;
+  });
+  return n;
+}
+/* белорусская латинка из кириллицы (как work/koj/names.py: lat) — для английской версии названий мест */
+function latBe(s) {
+  const SOFT = 'еёіюяь', VOW = 'аеёіоуыэюяў', IOT = { е: 'e', ё: 'o', ю: 'u', я: 'a' }, SOFTC = { н: 'ń', с: 'ś', з: 'ź', ц: 'ć' };
+  const BASE = { а: 'a', б: 'b', в: 'v', г: 'h', ґ: 'g', д: 'd', ж: 'ž', з: 'z', і: 'i', й: 'j', к: 'k', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r', с: 's', т: 't', у: 'u', ў: 'ŭ', ф: 'f', х: 'ch', ц: 'c', ч: 'č', ш: 'š', ы: 'y', э: 'e' };
+  const isL = (c) => /\p{L}/u.test(c);
+  let out = '';
+  for (let i = 0; i < s.length; i++) {
+    const ch = s[i], lo = ch.toLowerCase(), up = ch !== lo, prev = i ? s[i - 1].toLowerCase() : ' ', nxt = (s[i + 1] || ' ').toLowerCase();
+    let r;
+    if (IOT[lo]) r = VOW.includes(prev) || !isL(prev) || "ь'’ў".includes(prev) ? 'j' + IOT[lo] : prev === 'л' ? IOT[lo] : 'i' + IOT[lo];
+    else if (lo === 'і' && i && (VOW.includes(prev) || "'’".includes(prev))) r = 'ji';
+    else if (lo === 'л') r = SOFT.includes(nxt) ? 'l' : 'ł';
+    else if (lo === 'ь' || lo === "'" || lo === '’') r = '';
+    else if (SOFTC[lo] && nxt === 'ь') r = SOFTC[lo];
+    else r = BASE[lo] !== undefined ? BASE[lo] : ch;
+    if (up && r) r = r[0].toUpperCase() + r.slice(1);
+    out += r;
+  }
+  return out;
+}
 /* держит ли сословие с владениями lands это место (как на сервере): дедич — само место; староста — и весь свой уезд */
 function holds(m, target, U) {
   if (!m || !target) return false;

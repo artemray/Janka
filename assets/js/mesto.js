@@ -1,0 +1,104 @@
+/* Название и точка места (решение автора 29.11.2026): шляхтич — в своих деревнях, староста — в своём уезде,
+   великий князь — везде. Правка сразу видна на сайте; журнал — лист «Места» таблицы правок (Apps Script, action place).
+   window.JankaPlaceEdit(target, hint) — окно правки; window.JankaCanEditPlace(target) — может ли вошедший.
+   Кнопка «✎ Название и точка» сама появляется на странице места (derevnja.html) у тех, кому можно. */
+const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
+const S = {
+  btn: L3('✎ Название и точка', '✎ Назва і пункт', '✎ Name and location'),
+  title: L3('Название и точка на карте', 'Назва і пункт на мапе', 'Name and map location'),
+  ru: L3('Название по-русски', 'Назва па-руску', 'Name in Russian'), be: L3('По-белорусски', 'Па-беларуску', 'In Belarusian'), en: L3('Латинкой — сама из белорусского', 'Лацінкай — сама з беларускага', 'Latin — made from Belarusian'),
+  pt: L3('Точка: щёлкните по карте или вставьте координаты', 'Пункт: пстрыкніце па мапе або ўстаўце каардынаты', 'Location: click the map or paste coordinates'),
+  ptPh: '53.904, 27.561',
+  none: L3('Точки пока нет', 'Пункту пакуль няма', 'No location yet'),
+  save: L3('Сохранить', 'Захаваць', 'Save'), cancel: L3('Отмена', 'Адмена', 'Cancel'),
+  note: L3('Изменение сразу появится на сайте; прежнее значение сохраняется в журнале.', 'Змена адразу з’явіцца на сайце; ранейшае значэнне захоўваецца ў журнале.', 'The change appears on the site at once; the previous value is kept in the log.'),
+  bad: L3('Координаты не распознаны: нужно «широта, долгота».', 'Каардынаты не распазнаныя: трэба «шырата, даўгата».', 'Coordinates not recognised: use “latitude, longitude”.'),
+  err: L3('Не получилось сохранить. Попробуйте ещё раз.', 'Не атрымалася захаваць. Паспрабуйце яшчэ раз.', 'Could not save. Please try again.'),
+  forb: L3('У вас нет прав менять это место.', 'У вас няма правоў мяняць гэтае месца.', 'You may not change this place.'),
+};
+let ctx;
+const me = () => { try { const u = ctx && ctx.auth.currentUser, c = u && JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'); return c && c.m; } catch (e) { return null; } };
+async function canEdit(target) { const m = me(); return !!m && holds(m, target, await loadUezd()); }
+window.JankaCanEditPlace = canEdit;
+
+function leaflet() {
+  if (window.L) return Promise.resolve();
+  return new Promise((res, rej) => {
+    const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css'; document.head.appendChild(l);
+    const s = document.createElement('script'); s.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'; s.onload = res; s.onerror = rej; document.head.appendChild(s);
+  });
+}
+const parsePt = (s) => { const m = /(-?\d{1,2}[.,]\d+)\s*[,;\s]\s*(-?\d{1,3}[.,]\d+)/.exec(s || ''); return m ? [parseFloat(m[1].replace(',', '.')), parseFloat(m[2].replace(',', '.'))] : null; };
+
+/* hint: {center: [lat, lng], zoom} — где искать место без точки (соседние места документа) */
+window.JankaPlaceEdit = async function (target, hint) {
+  if (!ctx || !ctx.auth.currentUser) { if (window.JankaLogin) window.JankaLogin(); return; }
+  const id = target.slice(2);
+  let v = {};
+  try { v = (await loadJSON('data/villages.json')).find((x) => x.id === id) || {}; } catch (e) {}
+  const o = await loadOwners(); applyPlaces(v, o && o.places);
+  const old = { ru: (v.name || {}).ru || '', be: (v.name || {}).be || '', en: (v.name || {}).en || '', lat: v.lat, lng: v.lng };
+  let d = document.getElementById('mesto-dlg');
+  if (d) d.remove();
+  d = document.createElement('dialog'); d.id = 'mesto-dlg'; d.className = 'acct-dlg mesto-dlg';
+  d.innerHTML = `<button type="button" class="al-x" aria-label="${esc(S.cancel)}">×</button><h2>${esc(S.title)}</h2>
+    <form>
+      <div class="mesto-names">${['ru', 'be', 'en'].map((k) => `<label>${esc(S[k])}<input name="${k}" value="${esc(old[k])}" maxlength="120"${k === 'en' ? ' readonly tabindex="-1"' : ''}></label>`).join('')}</div>
+      <label>${esc(S.pt)}<input name="pt" value="${old.lat != null ? `${old.lat}, ${old.lng}` : ''}" placeholder="${S.ptPh}"></label>
+      <div class="mesto-map"></div>
+      <p class="mem-rules">${esc(S.note)}</p>
+      <p class="al-msg" role="status"></p>
+      <div class="mem-btns"><button type="submit" class="al-main">${esc(S.save)}</button><button type="button" class="linkbtn" data-c>${esc(S.cancel)}</button></div>
+    </form>`;
+  document.body.appendChild(d);
+  d.showModal();
+  const f = d.querySelector('form'), msg = d.querySelector('.al-msg');
+  /* латинка составляется сама из белорусского названия (решение автора: чтобы не было ошибок) */
+  f.be.addEventListener('input', () => { f.en.value = f.be.value.trim() ? latBe(f.be.value.trim()) : old.en; });
+  d.querySelector('.al-x').addEventListener('click', () => d.close());
+  d.querySelector('[data-c]').addEventListener('click', () => d.close());
+  let mk = null, map = null;
+  try {
+    await leaflet();
+    const has = old.lat != null, c = has ? [old.lat, old.lng] : (hint && hint.center) || [53.9, 27.56];
+    map = L.map(d.querySelector('.mesto-map'), { zoomControl: true }).setView(c, has ? 13 : (hint && hint.zoom) || 9);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '© OpenStreetMap' }).addTo(map);
+    const put = (ll) => { if (mk) mk.setLatLng(ll); else { mk = L.marker(ll, { draggable: true }).addTo(map); mk.on('dragend', () => { const p = mk.getLatLng(); f.pt.value = `${p.lat.toFixed(6)}, ${p.lng.toFixed(6)}`; }); } };
+    if (has) put(c);
+    map.on('click', (e) => { put(e.latlng); f.pt.value = `${e.latlng.lat.toFixed(6)}, ${e.latlng.lng.toFixed(6)}`; });
+    f.pt.addEventListener('change', () => { const p = parsePt(f.pt.value); if (p) { put(p); map.setView(p, Math.max(map.getZoom(), 12)); } });
+    setTimeout(() => map.invalidateSize(), 50);
+  } catch (e) { d.querySelector('.mesto-map').hidden = true; }
+  f.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const pt = f.pt.value.trim() ? parsePt(f.pt.value) : null;
+    if (f.pt.value.trim() && !pt) { msg.textContent = S.bad; return; }
+    const body = { action: 'place', token: await ctx.auth.currentUser.getIdToken(), target, old, name: { ru: f.ru.value.trim(), be: f.be.value.trim(), en: f.en.value.trim() } };
+    if (pt && (pt[0] !== old.lat || pt[1] !== old.lng)) { body.lat = pt[0]; body.lng = pt[1]; }
+    const b = f.querySelector('.al-main'); b.disabled = true; msg.textContent = '…';
+    try {
+      const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) })).json();
+      if (!r.ok) { msg.textContent = r.err === 'forbidden' ? S.forb : r.err === 'point' ? S.bad : S.err; b.disabled = false; return; }
+      try { const c = JSON.parse(sessionStorage.getItem('janka-owners3') || 'null'); if (c) { c.o.places = r.places || {}; sessionStorage.setItem('janka-owners3', JSON.stringify(c)); } } catch (e) {}
+      location.reload();
+    } catch (e) { msg.textContent = S.err; b.disabled = false; }
+  });
+};
+
+/* страница места: имя из правок и кнопка для тех, кому можно */
+(async function () {
+  ctx = await window.JankaReady;
+  const q = new URLSearchParams(location.search), id = /derevnja\.html/.test(location.pathname) && q.get('v');
+  if (!id) return;
+  const target = 'v:' + id;
+  for (let i = 0; i < 50 && !document.querySelector('#hero h1'); i++) await new Promise((r) => setTimeout(r, 200));
+  const h = document.querySelector('#hero h1'); if (!h) return;
+  loadOwners().then((o) => { const e = o && o.places[target]; const n = e && (e[LANG] || e.ru); if (n) { h.textContent = n; document.title = `${n} — Янка | Janka`; } });
+  const show = async () => {
+    if (h.parentNode.querySelector('.mesto-btn') || !(await canEdit(target))) return;
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'linkbtn mesto-btn'; b.textContent = S.btn;
+    b.addEventListener('click', () => window.JankaPlaceEdit(target, window.JankaPlaceHint));
+    h.parentNode.appendChild(b);
+  };
+  show(); document.addEventListener('janka-me', show);
+})();

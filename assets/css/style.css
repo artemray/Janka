@@ -648,3 +648,38 @@ tr.fixing td { background: #FFF4D6; }
 .wal-rank { white-space: nowrap; }
 .adm-t td, .adm-t th { padding-left: 6px; padding-right: 6px; }
 .adm-t td.num, .adm-t [data-pay] { white-space: nowrap; }
+
+/* страница документа (dokument.js) и окно «Название и точка» (mesto.js) */
+.dk-desc { margin: 4px 0 18px; }
+.dlink { margin: 6px 0 0; font-size: 14px; }
+.dlink a { color: var(--teal); }
+.dk-lv { margin: 10px 0 18px; }
+.dk-lvh { margin: 0 0 8px; font-size: 14px; }
+.dk-gapn { color: var(--red); }
+.dk-strip { display: flex; height: 26px; border-radius: 4px; overflow: hidden; background: var(--line2); }
+.dk-strip i { flex: 1 1 0; min-width: 0; background: #F3EDE0; border-right: 1px solid rgba(255,253,248,.35); }
+.dk-strip i.y { background: var(--teal); }
+.dk-scale { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--muted); margin: 2px 0 4px; }
+.dk-gaps { font-size: 13px; line-height: 1.6; margin: 6px 0 0; word-break: break-word; }
+.dk-part { font-size: 13.5px; color: var(--ink2); }
+.dk-write { margin-left: 6px; vertical-align: middle; min-height: 30px; padding: 2px 12px; font-size: 13px; }
+.dk-places { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 18px; align-items: start; }
+.dk-places .tablebox { margin-top: 0; max-height: 420px; overflow: auto; }
+.dk-map { height: 420px; border-radius: 10px; background: var(--line2); }
+.dk-map[hidden] { display: none; }
+.dk-places:has(.dk-map[hidden]) { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 900px) { .dk-places { grid-template-columns: minmax(0, 1fr); } .dk-map { height: 300px; } }
+.dk-ok { color: var(--teal); font-weight: 700; }
+.dk-no, .dk-nop { color: var(--red); font-size: 12.5px; font-weight: 400; }
+.dk-pt { min-height: 0; padding: 0 0 0 6px; font-size: 13px; }
+.dk-recs table { font-size: 12.5px; }
+.dk-recs td { white-space: normal; }
+.mesto-btn { min-height: 0; padding: 2px 0; font-size: 13.5px; color: var(--teal); }
+.mesto-dlg { width: min(720px, 94vw); }
+.mesto-dlg form { display: flex; flex-direction: column; gap: 10px; }
+.mesto-names { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 600px) { .mesto-names { grid-template-columns: minmax(0, 1fr); } }
+.mesto-map { height: 300px; border-radius: 8px; background: var(--line2); }
+.mesto-dlg label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
+.mesto-dlg input { font: inherit; font-size: 15px; color: var(--ink); padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.mesto-dlg input[readonly] { background: var(--line2); color: var(--ink2); }

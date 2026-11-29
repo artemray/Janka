@@ -55,6 +55,10 @@
   const sub = [pick(v.kind), v.nameNow ? `${L3('ныне', 'цяпер', 'now')} ${pick(v.nameNow)}` : '', v.region ? pick(v.region) : '', ve.owner ? `${t('owner').replace('%', ve.owner.year).toLowerCase()}: ${pick(ve.owner)}` : ''].filter(Boolean).join(' · ');
   $('hero').innerHTML = `<div><h1>${esc(pick(v.name))}</h1><p>${house}${esc(sub)}${parish ? ` · <a href="prihod.html?p=${encodeURIComponent(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</p></div>`;
   $('desc').hidden = true;
+  /* где искать место без точки — средняя точка соседних мест его документов (для окна «Название и точка», mesto.js) */
+  { const near = [...new Set(docs.flatMap((d) => d.siblings || []))].map((x) => vills.find((y) => y.id === x)).filter((x) => x && x.lat != null);
+    if (ve.lat != null) window.JankaPlaceHint = { center: [ve.lat, ve.lng], zoom: 13 };
+    else if (near.length) window.JankaPlaceHint = { center: [near.reduce((a, x) => a + x.lat, 0) / near.length, near.reduce((a, x) => a + x.lng, 0) / near.length], zoom: 11 }; }
 
   /* находки всех документов деревни */
   const mine = (d, x) => !!d.findKeys && d.findKeys.mine.some((k) => ((x.text.ru || '') + ' ' + (x.tag.ru || '')).includes(k));
@@ -177,8 +181,10 @@
     /* о документе */
     const pi = d.placeInfo;
     const sibs = (d.siblings || []).filter((x) => x !== v.id).map((x) => vills.find((y) => y.id === x)).filter(Boolean);
-    $('ddesc').hidden = !d.description;
+    $('ddesc').hidden = false;
+    const docId = d.key.startsWith('ani-') && d.key.endsWith('-' + v.id) ? d.key.slice(0, -(v.id.length + 1)) : d.key;
     $('ddesc').innerHTML = `<p>${esc(pick(d.description))}</p>`
+      + `<p class="dlink"><a href="dokument.html?d=${encodeURIComponent(docId)}">${esc(L3('Документ целиком: все места, листы и записи →', 'Дакумент цалкам: усе месцы, аркушы і запісы →', 'The whole document: all places, folios and records →'))}</a></p>`
       + (pi ? `<p class="dplace">${esc(L3('В документе', 'У дакуменце', 'In the document'))}: <i>${esc(pi.as)}</i>${pi.leaves ? `, ${esc(d.leavesWord ? pick(d.leavesWord) : L3('лл.', 'лл.', 'ff.'))} ${esc(pi.leaves)}` : ''}${LANG === 'ru' && pi.match ? ` · ${esc(pi.match)}${pi.status && pi.status !== 'совпадает' ? ` (${esc(pi.status)})` : ''}` : ''}${LANG === 'ru' && pi.prev && pi.prev !== '—' ? ` · в инвентаре 1765: ${esc(pi.prev)}` : ''}</p>` : '')
       + (sibs.length ? (() => {
         const lbl = L3('Другие места этого документа', 'Іншыя месцы гэтага дакумента', 'Other places in this document');

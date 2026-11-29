@@ -1,0 +1,594 @@
+{
+ "id": "biskupka",
+ "name": {
+  "ru": "Осова",
+  "be": "Восава",
+  "en": "Vosava"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Осова Восава Vosava Бискупка Біскупка Biskupka Осово",
+ "nameNow": {
+  "ru": "Бискупка",
+  "be": "Біскупка",
+  "en": "Biskupka"
+ },
+ "docs": [
+  {
+   "key": "pgs-rev-1795",
+   "type": "revision",
+   "sheet": "1OejzwNXywsTGZ104nH7wl3evEd_DO-jXEG-_9C1ofjY",
+   "title": {
+    "ru": "Ревизские сказки прихода Погост",
+    "be": "Рэвізскія казкі Пагосцкай парафіі",
+    "en": "Revision lists of Pahost parish"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки · Игуменский уезд, Погостский приход",
+    "be": "Рэвізскія казкі · Ігуменскі павет, Пагосцкая парафія",
+    "en": "Revision lists · Ihumien district, Pahost parish"
+   },
+   "description": {
+    "ru": "Приход Погост Игуменского уезда, ныне Березинский район. В индексе — сказки V ревизии 1795 года по местечку Погост, сельцу Корытница, деревням Гужик, Хутор, Прибор (Приборки), Гута, Осова (Бискупка), Волова и застенку Сорога; дополнительная сказка 1800 года по Корытнице; сказки 1811 года по Волове и Осове и списки шляхты в Корытнице; сказка 1816 года по шляхте Михневичам в застенке Юрково. Местечко Погост относилось к старостве Любошанскому (Л. Тышкевич), Корытница принадлежала Чарновским, Гужик, Хутор, Прибор и Гута — Масальским, Осова и Волова — барону Беннигсену; в Сороге жила чиншевая шляхта кн. Доминика Радзивилла. Сказки 1795 года двуязычные: русская и польская страницы.",
+    "be": "Парафія Пагост Ігуменскага павета, цяпер Беразінскі раён. У індэксе — казкі V рэвізіі 1795 года па мястэчку Пагост, сяле Карытніца, вёсках Гужык, Хутар, Прыбор (Прыборкі), Гута, Восава (Біскупка), Валава і засценку Сарога; дадатковая казка 1800 года па Карытніцы; казкі 1811 года па Валаве і Восаве і спісы шляхты ў Карытніцы; казка 1816 года па шляхце Міхневічах у засценку Юркава. Мястэчка Пагост адносілася да Любашанскага староства (Л. Тышкевіч), Карытніца належала Чарноўскім, Гужык, Хутар, Прыбор і Гута — Масальскім, Восава і Валава — барону Бенігсену; у Сарозе жыла чыншавая шляхта кн. Дамініка Радзівіла. Казкі 1795 года двухмоўныя: руская і польская старонкі.",
+    "en": "Pahost parish, Ihumien district, now Bierazino district. The index covers the 5th revision of 1795 for the town of Pahost, the manor village of Karytnica, the villages of Hužyk, Chutar, Prybor (Pryborki), Huta, Vosava (Biskupka), Volava and the hamlet of Saroha; a supplementary list of 1800 for Karytnica; the 1811 lists for Volava and Vosava and noble lists at Karytnica; and the 1816 list of the noble Michniewicz family at the hamlet of Jurkava. The town of Pahost belonged to the Lubaszany starosty (L. Tyszkiewicz), Karytnica to the Czarnowski family, Hužyk, Chutar, Prybor and Huta to the Massalski family, Vosava and Volava to Baron Bennigsen; Saroha was home to rent-paying nobles of Prince Dominik Radziwiłł. The 1795 lists are bilingual, with Russian and Polish pages."
+   },
+   "csv": {
+    "zhiteli": "data/docs/pgs-rev/zhiteli.csv",
+    "itogi": "data/docs/pgs-rev/itogi.csv",
+    "familii": "data/docs/pgs-rev/familii.csv"
+   },
+   "finds": [
+    {
+     "kind": "fact",
+     "date": "30.08.1795",
+     "source": "НИАБ, ф. 333, оп. 9, д. 30, кадр geno-dbase 855",
+     "tag": {
+      "ru": "Цыгане в местечке",
+      "be": "Цыганы ў мястэчку",
+      "en": "Roma in the town"
+     },
+     "text": {
+      "ru": "В конце сказки Погоста отдельно записаны «Цыгане в оном местечке» — три двора, 12 человек. О них сказано, что живут торговлей лошадьми; старшему, Василию Миронову, 80 лет.",
+      "be": "У канцы казкі Пагоста асобна запісаныя «Цыгане в оном местечке» — тры двары, 12 чалавек. Пра іх сказана, што жывуць гандлем коньмі; старэйшаму, Васілю Міронаву, 80 гадоў.",
+      "en": "At the end of the Pahost list, “the Gypsies in this town” are entered separately: three households, 12 people, said to live by horse trading. The eldest, Bazyl Mironow, is 80."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "30.08.1795",
+     "source": "НИАБ, ф. 333, оп. 9, д. 30, кадр geno-dbase 855",
+     "tag": {
+      "ru": "Нищая вдова",
+      "be": "Убогая ўдава",
+      "en": "A poor widow"
+     },
+     "text": {
+      "ru": "Последний двор местечка — вдова Маланья, 55 лет. В русской записи она «нищая», в польской — «Uboga». В том же дворе — Семен Лукьянов Шмерко, 42 лет; кем он ей приходится, не сказано.",
+      "be": "Апошні двор мястэчка — удава Малання, 55 гадоў. У рускім запісе яна «нищая», у польскім — «Uboga». У тым жа двары — Сямён Лук’янаў Шмерка, 42 гадоў; кім ён ёй даводзіцца, не сказана.",
+      "en": "The last household of the town is the widow Małania, 55, described as “nishchaya” in Russian and “Uboga” in Polish. Living with her is Syman Łukianow Szmerko, 42; his relation to her is not stated."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1795",
+     "source": "НИАБ, ф. 333, оп. 9, д. 30, кадры geno-dbase 794–855",
+     "tag": {
+      "ru": "Местечко хлебопашцев",
+      "be": "Мястэчка хлебаробаў",
+      "en": "A town of ploughmen"
+     },
+     "text": {
+      "ru": "В сказке местечка Погост 86 дворов. У 73 глав дворов занятие указано одинаково: «хлебопашец», по-польски «Rolnik».",
+      "be": "У казцы мястэчка Пагост 86 двароў. У 73 гаспадароў заняткі пазначаны аднолькава: «хлебопашец», па-польску «Rolnik».",
+      "en": "The Pahost town list has 86 households. For 73 heads of household the occupation is the same: “khlebopashets”, in Polish “Rolnik” (ploughman)."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "22.08.1795",
+     "source": "НИАБ, ф. 333, оп. 9, д. 33, кадры 560–561",
+     "tag": {
+      "ru": "Вольные по контракту",
+      "be": "Вольныя па кантракце",
+      "en": "Free men under contract"
+     },
+     "text": {
+      "ru": "После дворов Прибора записаны «живущие за контрактом во дворе Приборском вольные» — 11 человек: девять мужчин от 16 до 50 лет, девочка Еленка 7 лет и мальчик Игнатий 3 лет.",
+      "be": "Пасля двароў Прыбора запісаныя «живущие за контрактом во дворе Приборском вольные» — 11 чалавек: дзевяць мужчын ад 16 да 50 гадоў, дзяўчынка Еленка 7 гадоў і хлопчык Ігнат 3 гадоў.",
+      "en": "After the Prybor households come “the free people living under contract at the Prybor manor”: 11 people, nine men aged 16 to 50, a girl Helena aged 7 and a boy Ihnat aged 3."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "02.12.1795",
+     "source": "НИАБ, ф. 333, оп. 9, д. 33, кадр 25",
+     "tag": {
+      "ru": "Девяносто пять лет",
+      "be": "Дзевяноста пяць гадоў",
+      "en": "Ninety-five years old"
+     },
+     "text": {
+      "ru": "Старшие в индексе — Гришка Сергеев Шык из Воловы, 95 лет, и его жена Агапа, 90 лет (двор 9).",
+      "be": "Старэйшыя ў індэксе — Рышка Сяргееў Шык з Валавы, 95 гадоў, і яго жонка Агапа, 90 гадоў (двор 9).",
+      "en": "The oldest people in the index are Hryszko Szyk, son of Sierhiej, of Volava, aged 95, and his wife Ahapa, aged 90 (household 9)."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "5.07.1800",
+     "source": "FamilySearch, плёнка DGS 7766548, кадры 287–289",
+     "tag": {
+      "ru": "Пропущенные в 1795 году",
+      "be": "Прапушчаныя ў 1795 годзе",
+      "en": "Missed in 1795"
+     },
+     "text": {
+      "ru": "Через пять лет после ревизии по имению Корытница подали дополнительную сказку о 15 людях, пропущенных в 1795 году.",
+      "be": "Праз пяць гадоў пасля рэвізіі па маёнтку Карытніца падалі дадатковую казку пра 15 чалавек, прапушчаных у 1795 годзе.",
+      "en": "Five years after the revision, a supplementary list for the Karytnica estate named 15 people who had been missed in 1795."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "22.11.1811",
+     "source": "НИАБ, ф. 333, оп. 9, д. 209, кадры 735–737",
+     "tag": {
+      "ru": "Волова между ревизиями",
+      "be": "Валава паміж рэвізіямі",
+      "en": "Volava between revisions"
+     },
+     "text": {
+      "ru": "В сказке 1811 года по Волове — 74 мужчины прошлой ревизии и родившиеся после неё. Из них 29 умерли, 7 бежали, 4 отданы в рекруты; налицо 34.",
+      "be": "У казцы 1811 года па Валаве — 74 мужчыны мінулай рэвізіі і народжаныя пасля яе. З іх 29 памерлі, 7 уцяклі, 4 аддадзеныя ў рэкруты; у наяўнасці 34.",
+      "en": "The 1811 list for Volava has 74 males, from the previous revision and born since. Of them 29 had died, 7 had fled and 4 had been taken as recruits; 34 were present."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "15.11.1811",
+     "source": "НИАБ, ф. 333, оп. 9, д. 212, л. 567",
+     "tag": {
+      "ru": "Семья Чарновских",
+      "be": "Сям’я Чарноўскіх",
+      "en": "The Czarnowski family"
+     },
+     "text": {
+      "ru": "Иосиф Гаврилов Чарновский, 27 лет, заседатель Игуменского нижнего земского суда, владеет фольварком Корытница с одной деревней. Его братья: Станислав, 19 лет, — в имении, Казимир, 16 лет, — на военной службе, Адам, 11 лет, — «в Могилеве в конвикте(?) для наук».",
+      "be": "Іосіф Гаўрылаў Чарноўскі, 27 гадоў, засядацель Ігуменскага ніжняга земскага суда, валодае фальваркам Карытніца з адной вёскай. Яго браты: Станіслаў, 19 гадоў, — у маёнтку, Казімір, 16 гадоў, — на вайсковай службе, Адам, 11 гадоў, — «в Могилеве в конвикте(?) для наук».",
+      "en": "Józef Czarnowski, son of Gabriel, 27, assessor of the Ihumien lower land court, owns the Karytnica farmstead with one village. His brothers: Stanisław, 19, at the estate; Kazimierz, 16, in military service; Adam, 11, “at the boarding school(?) in Mahilioŭ for studies”."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "VIII.1816",
+     "source": "НИАБ, ф. 333, оп. 9, д. 75, лл. 558–559",
+     "tag": {
+      "ru": "Михневичи в Юркове",
+      "be": "Міхневічы ў Юркаве",
+      "en": "The Michniewiczes at Jurkava"
+     },
+     "text": {
+      "ru": "Шляхта Михневичи жили в застенке Юрково в наёмных домах у помещика Вольского — 9 мужчин и 4 женщины. Младший, Симеон, сын Рафала, родился после ревизии 1811 года. Список подписал по-польски Jerzy Michniewicz.",
+      "be": "Шляхта Міхневічы жылі ў засценку Юркава ў наёмных дамах у памешчыка Вольскага — 9 мужчын і 4 жанчыны. Малодшы, Сямён, сын Рафала, нарадзіўся пасля рэвізіі 1811 года. Спіс падпісаў па-польску Jerzy Michniewicz.",
+      "en": "The noble Michniewicz family lived at the Jurkava hamlet in rented houses of the landowner Wolski: 9 males and 4 females. The youngest, Szymon, son of Rafał, was born after the 1811 revision. The list is signed in Polish by Jerzy Michniewicz."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 30",
+     "doc": "Ревизские сказки V ревизии: местечко Погост староства Любошанского (Л. Тышкевич), 30.VIII.1795; сельцо Корытница (Чарновский), 21.VIII.1795. Двуязычные (рус. и польск. страницы).",
+     "years": "1795",
+     "leaves": "Погост: лл. ≈31об–67об, geno-dbase 1925380 кадры 794–857 (= FamilySearch DGS 7766532, к. 834–877); Корытница: лл. 734об–743об, DGS 7766552, к. 642–657",
+     "records": "жители 591",
+     "link": "https://www.familysearch.org/search/catalog/767311"
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 33",
+     "doc": "Ревизские сказки V ревизии: Гужик, Хутор, Прибор (Приборки), Гута — крестьяне Масальских, 22.VIII.1795; Осова (Бискупка) и Волова — генерал-майора барона Беннигсена (бывш. кн.-еп. Масальского), 2.XII.1795.",
+     "years": "1795",
+     "leaves": "Гужик: лл. 543об–548, DGS 7766550, к. 508–518; Хутор: лл. 577–580, к. 548–552; Прибор: лл. 584об–589, к. 556–561; Гута: лл. 594об–595, к. 565; Осова: лл. 132об–136, к. 31–35; Волова: лл. 121об–131, к. 15–29",
+     "records": "жители 314",
+     "link": "https://www.familysearch.org/search/catalog/767311"
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 168",
+     "doc": "Ревизская сказка V ревизии: застенок Сорога, чиншевая шляхта кн. Доминика Радзивилла, 23.VIII.1795.",
+     "years": "1795",
+     "leaves": "лл. 813а–818, DGS 7766593, к. 841–851",
+     "records": "жители 74",
+     "link": "https://www.familysearch.org/search/catalog/767311"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/pgs-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/pgs-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1795",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Осова"
+    ],
+    "main": [
+     "Осова"
+    ],
+    "year": "1795"
+   },
+   "findKeys": {
+    "mine": [
+     "Осов"
+    ],
+    "all": [
+     "Волов",
+     "Гужи",
+     "Гут",
+     "Корытн",
+     "Осов",
+     "Погос",
+     "Прибо",
+     "Сорог",
+     "Хуто",
+     "Юрков",
+     "местеч"
+    ]
+   },
+   "siblings": [
+    "pahost",
+    "karytnica",
+    "huzyk",
+    "chutar-huzyk",
+    "prybor",
+    "huta-pahost",
+    "biskupka",
+    "valava",
+    "saroha"
+   ],
+   "srcYear": "1795",
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": null
+  },
+  {
+   "key": "pgs-rev-1811",
+   "type": "revision",
+   "sheet": "1OejzwNXywsTGZ104nH7wl3evEd_DO-jXEG-_9C1ofjY",
+   "title": {
+    "ru": "Ревизские сказки прихода Погост",
+    "be": "Рэвізскія казкі Пагосцкай парафіі",
+    "en": "Revision lists of Pahost parish"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки · Игуменский уезд, Погостский приход",
+    "be": "Рэвізскія казкі · Ігуменскі павет, Пагосцкая парафія",
+    "en": "Revision lists · Ihumien district, Pahost parish"
+   },
+   "description": {
+    "ru": "Приход Погост Игуменского уезда, ныне Березинский район. В индексе — сказки V ревизии 1795 года по местечку Погост, сельцу Корытница, деревням Гужик, Хутор, Прибор (Приборки), Гута, Осова (Бискупка), Волова и застенку Сорога; дополнительная сказка 1800 года по Корытнице; сказки 1811 года по Волове и Осове и списки шляхты в Корытнице; сказка 1816 года по шляхте Михневичам в застенке Юрково. Местечко Погост относилось к старостве Любошанскому (Л. Тышкевич), Корытница принадлежала Чарновским, Гужик, Хутор, Прибор и Гута — Масальским, Осова и Волова — барону Беннигсену; в Сороге жила чиншевая шляхта кн. Доминика Радзивилла. Сказки 1795 года двуязычные: русская и польская страницы.",
+    "be": "Парафія Пагост Ігуменскага павета, цяпер Беразінскі раён. У індэксе — казкі V рэвізіі 1795 года па мястэчку Пагост, сяле Карытніца, вёсках Гужык, Хутар, Прыбор (Прыборкі), Гута, Восава (Біскупка), Валава і засценку Сарога; дадатковая казка 1800 года па Карытніцы; казкі 1811 года па Валаве і Восаве і спісы шляхты ў Карытніцы; казка 1816 года па шляхце Міхневічах у засценку Юркава. Мястэчка Пагост адносілася да Любашанскага староства (Л. Тышкевіч), Карытніца належала Чарноўскім, Гужык, Хутар, Прыбор і Гута — Масальскім, Восава і Валава — барону Бенігсену; у Сарозе жыла чыншавая шляхта кн. Дамініка Радзівіла. Казкі 1795 года двухмоўныя: руская і польская старонкі.",
+    "en": "Pahost parish, Ihumien district, now Bierazino district. The index covers the 5th revision of 1795 for the town of Pahost, the manor village of Karytnica, the villages of Hužyk, Chutar, Prybor (Pryborki), Huta, Vosava (Biskupka), Volava and the hamlet of Saroha; a supplementary list of 1800 for Karytnica; the 1811 lists for Volava and Vosava and noble lists at Karytnica; and the 1816 list of the noble Michniewicz family at the hamlet of Jurkava. The town of Pahost belonged to the Lubaszany starosty (L. Tyszkiewicz), Karytnica to the Czarnowski family, Hužyk, Chutar, Prybor and Huta to the Massalski family, Vosava and Volava to Baron Bennigsen; Saroha was home to rent-paying nobles of Prince Dominik Radziwiłł. The 1795 lists are bilingual, with Russian and Polish pages."
+   },
+   "csv": {
+    "zhiteli": "data/docs/pgs-rev/zhiteli.csv",
+    "itogi": "data/docs/pgs-rev/itogi.csv",
+    "familii": "data/docs/pgs-rev/familii.csv"
+   },
+   "finds": [
+    {
+     "kind": "fact",
+     "date": "30.08.1795",
+     "source": "НИАБ, ф. 333, оп. 9, д. 30, кадр geno-dbase 855",
+     "tag": {
+      "ru": "Цыгане в местечке",
+      "be": "Цыганы ў мястэчку",
+      "en": "Roma in the town"
+     },
+     "text": {
+      "ru": "В конце сказки Погоста отдельно записаны «Цыгане в оном местечке» — три двора, 12 человек. О них сказано, что живут торговлей лошадьми; старшему, Василию Миронову, 80 лет.",
+      "be": "У канцы казкі Пагоста асобна запісаныя «Цыгане в оном местечке» — тры двары, 12 чалавек. Пра іх сказана, што жывуць гандлем коньмі; старэйшаму, Васілю Міронаву, 80 гадоў.",
+      "en": "At the end of the Pahost list, “the Gypsies in this town” are entered separately: three households, 12 people, said to live by horse trading. The eldest, Bazyl Mironow, is 80."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "30.08.1795",
+     "source": "НИАБ, ф. 333, оп. 9, д. 30, кадр geno-dbase 855",
+     "tag": {
+      "ru": "Нищая вдова",
+      "be": "Убогая ўдава",
+      "en": "A poor widow"
+     },
+     "text": {
+      "ru": "Последний двор местечка — вдова Маланья, 55 лет. В русской записи она «нищая», в польской — «Uboga». В том же дворе — Семен Лукьянов Шмерко, 42 лет; кем он ей приходится, не сказано.",
+      "be": "Апошні двор мястэчка — удава Малання, 55 гадоў. У рускім запісе яна «нищая», у польскім — «Uboga». У тым жа двары — Сямён Лук’янаў Шмерка, 42 гадоў; кім ён ёй даводзіцца, не сказана.",
+      "en": "The last household of the town is the widow Małania, 55, described as “nishchaya” in Russian and “Uboga” in Polish. Living with her is Syman Łukianow Szmerko, 42; his relation to her is not stated."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1795",
+     "source": "НИАБ, ф. 333, оп. 9, д. 30, кадры geno-dbase 794–855",
+     "tag": {
+      "ru": "Местечко хлебопашцев",
+      "be": "Мястэчка хлебаробаў",
+      "en": "A town of ploughmen"
+     },
+     "text": {
+      "ru": "В сказке местечка Погост 86 дворов. У 73 глав дворов занятие указано одинаково: «хлебопашец», по-польски «Rolnik».",
+      "be": "У казцы мястэчка Пагост 86 двароў. У 73 гаспадароў заняткі пазначаны аднолькава: «хлебопашец», па-польску «Rolnik».",
+      "en": "The Pahost town list has 86 households. For 73 heads of household the occupation is the same: “khlebopashets”, in Polish “Rolnik” (ploughman)."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "22.08.1795",
+     "source": "НИАБ, ф. 333, оп. 9, д. 33, кадры 560–561",
+     "tag": {
+      "ru": "Вольные по контракту",
+      "be": "Вольныя па кантракце",
+      "en": "Free men under contract"
+     },
+     "text": {
+      "ru": "После дворов Прибора записаны «живущие за контрактом во дворе Приборском вольные» — 11 человек: девять мужчин от 16 до 50 лет, девочка Еленка 7 лет и мальчик Игнатий 3 лет.",
+      "be": "Пасля двароў Прыбора запісаныя «живущие за контрактом во дворе Приборском вольные» — 11 чалавек: дзевяць мужчын ад 16 да 50 гадоў, дзяўчынка Еленка 7 гадоў і хлопчык Ігнат 3 гадоў.",
+      "en": "After the Prybor households come “the free people living under contract at the Prybor manor”: 11 people, nine men aged 16 to 50, a girl Helena aged 7 and a boy Ihnat aged 3."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "02.12.1795",
+     "source": "НИАБ, ф. 333, оп. 9, д. 33, кадр 25",
+     "tag": {
+      "ru": "Девяносто пять лет",
+      "be": "Дзевяноста пяць гадоў",
+      "en": "Ninety-five years old"
+     },
+     "text": {
+      "ru": "Старшие в индексе — Гришка Сергеев Шык из Воловы, 95 лет, и его жена Агапа, 90 лет (двор 9).",
+      "be": "Старэйшыя ў індэксе — Рышка Сяргееў Шык з Валавы, 95 гадоў, і яго жонка Агапа, 90 гадоў (двор 9).",
+      "en": "The oldest people in the index are Hryszko Szyk, son of Sierhiej, of Volava, aged 95, and his wife Ahapa, aged 90 (household 9)."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "5.07.1800",
+     "source": "FamilySearch, плёнка DGS 7766548, кадры 287–289",
+     "tag": {
+      "ru": "Пропущенные в 1795 году",
+      "be": "Прапушчаныя ў 1795 годзе",
+      "en": "Missed in 1795"
+     },
+     "text": {
+      "ru": "Через пять лет после ревизии по имению Корытница подали дополнительную сказку о 15 людях, пропущенных в 1795 году.",
+      "be": "Праз пяць гадоў пасля рэвізіі па маёнтку Карытніца падалі дадатковую казку пра 15 чалавек, прапушчаных у 1795 годзе.",
+      "en": "Five years after the revision, a supplementary list for the Karytnica estate named 15 people who had been missed in 1795."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "22.11.1811",
+     "source": "НИАБ, ф. 333, оп. 9, д. 209, кадры 735–737",
+     "tag": {
+      "ru": "Волова между ревизиями",
+      "be": "Валава паміж рэвізіямі",
+      "en": "Volava between revisions"
+     },
+     "text": {
+      "ru": "В сказке 1811 года по Волове — 74 мужчины прошлой ревизии и родившиеся после неё. Из них 29 умерли, 7 бежали, 4 отданы в рекруты; налицо 34.",
+      "be": "У казцы 1811 года па Валаве — 74 мужчыны мінулай рэвізіі і народжаныя пасля яе. З іх 29 памерлі, 7 уцяклі, 4 аддадзеныя ў рэкруты; у наяўнасці 34.",
+      "en": "The 1811 list for Volava has 74 males, from the previous revision and born since. Of them 29 had died, 7 had fled and 4 had been taken as recruits; 34 were present."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "15.11.1811",
+     "source": "НИАБ, ф. 333, оп. 9, д. 212, л. 567",
+     "tag": {
+      "ru": "Семья Чарновских",
+      "be": "Сям’я Чарноўскіх",
+      "en": "The Czarnowski family"
+     },
+     "text": {
+      "ru": "Иосиф Гаврилов Чарновский, 27 лет, заседатель Игуменского нижнего земского суда, владеет фольварком Корытница с одной деревней. Его братья: Станислав, 19 лет, — в имении, Казимир, 16 лет, — на военной службе, Адам, 11 лет, — «в Могилеве в конвикте(?) для наук».",
+      "be": "Іосіф Гаўрылаў Чарноўскі, 27 гадоў, засядацель Ігуменскага ніжняга земскага суда, валодае фальваркам Карытніца з адной вёскай. Яго браты: Станіслаў, 19 гадоў, — у маёнтку, Казімір, 16 гадоў, — на вайсковай службе, Адам, 11 гадоў, — «в Могилеве в конвикте(?) для наук».",
+      "en": "Józef Czarnowski, son of Gabriel, 27, assessor of the Ihumien lower land court, owns the Karytnica farmstead with one village. His brothers: Stanisław, 19, at the estate; Kazimierz, 16, in military service; Adam, 11, “at the boarding school(?) in Mahilioŭ for studies”."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "VIII.1816",
+     "source": "НИАБ, ф. 333, оп. 9, д. 75, лл. 558–559",
+     "tag": {
+      "ru": "Михневичи в Юркове",
+      "be": "Міхневічы ў Юркаве",
+      "en": "The Michniewiczes at Jurkava"
+     },
+     "text": {
+      "ru": "Шляхта Михневичи жили в застенке Юрково в наёмных домах у помещика Вольского — 9 мужчин и 4 женщины. Младший, Симеон, сын Рафала, родился после ревизии 1811 года. Список подписал по-польски Jerzy Michniewicz.",
+      "be": "Шляхта Міхневічы жылі ў засценку Юркава ў наёмных дамах у памешчыка Вольскага — 9 мужчын і 4 жанчыны. Малодшы, Сямён, сын Рафала, нарадзіўся пасля рэвізіі 1811 года. Спіс падпісаў па-польску Jerzy Michniewicz.",
+      "en": "The noble Michniewicz family lived at the Jurkava hamlet in rented houses of the landowner Wolski: 9 males and 4 females. The youngest, Szymon, son of Rafał, was born after the 1811 revision. The list is signed in Polish by Jerzy Michniewicz."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 209",
+     "doc": "Ревизские сказки VI ревизии: деревни Волова и Осова (Бискупка), имение Козлов Берег, 22.XI.1811; мужской пол.",
+     "years": "1811",
+     "leaves": "Волова: лл. 392–393об, DGS 7766617, к. 735–737; Осова: л. 396, к. 739–740",
+     "records": "жители 96",
+     "link": "https://www.familysearch.org/search/catalog/767311"
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 212",
+     "doc": "Списки шляхты в Корытнице: Антоний Струмилевич(?), 21.XI.1811; семейство владельца Иосифа Чарновского, 15.XI.1811.",
+     "years": "1811",
+     "leaves": "л. 387, DGS 7766619, к. 571; л. 567, DGS 7766620, к. 85",
+     "records": "жители 5",
+     "link": "https://www.familysearch.org/search/catalog/767311"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/pgs-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/pgs-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1811",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Осова"
+    ],
+    "main": [
+     "Осова"
+    ],
+    "year": "1811"
+   },
+   "findKeys": {
+    "mine": [
+     "Осов"
+    ],
+    "all": [
+     "Волов",
+     "Гужи",
+     "Гут",
+     "Корытн",
+     "Осов",
+     "Погос",
+     "Прибо",
+     "Сорог",
+     "Хуто",
+     "Юрков",
+     "местеч"
+    ]
+   },
+   "siblings": [
+    "karytnica",
+    "biskupka",
+    "valava"
+   ],
+   "srcYear": "1811",
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": null
+  }
+ ]
+}

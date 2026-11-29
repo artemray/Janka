@@ -1,0 +1,128 @@
+/* Страница документа: dokument.html?d=<id> (решение автора 29.11.2026).
+   Документ целиком: описание, листы дела (какие есть в индексе и каких нет — чтобы дозаказать сканы), места документа
+   на карте и списком (без точки — кнопка «поставить» для дедича, старосты, великого князя; mesto.js), все записи, источники.
+   Данные — data/docs/meta/<id>.json (tools/dokumenty.py) и запасная копия записей. */
+(async function () {
+  renderHeader('map');
+  renderFooter();
+  const id = new URLSearchParams(location.search).get('d') || '';
+  const $ = (s) => document.getElementById(s);
+  const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
+  const fmt = (n) => Number(n).toLocaleString('ru-RU');
+  $('back').textContent = L3('← Карта мест', '← Мапа месцаў', '← Map of places');
+  let d;
+  try { d = await loadJSON(`data/docs/meta/${encodeURIComponent(id)}.json`); }
+  catch (e) { $('hero').innerHTML = `<div><h1>${esc(L3('Документ не найден', 'Дакумент не знойдзены', 'Document not found'))}</h1></div>`; return; }
+  let vills = [];
+  try { vills = await loadJSON('data/villages.json'); } catch (e) {}
+  const V = Object.fromEntries(vills.map((x) => [x.id, x]));
+  const kind = { revision: L3('ревизская сказка', 'рэвізская казка', 'revision list'), inventory: L3('инвентарь', 'інвентар', 'inventory'), conv: L3('дело о переходе', 'справа аб пераходзе', 'conversion file'), list: L3('список', 'спіс', 'list') }[d.type] || '';
+  const title = `${pick(d.title)}${d.year ? ' · ' + d.year : ''}`;
+  document.title = `${title} — Янка | Janka`;
+  const doc = '<svg class="vh" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z M14 3v4h4 M9 12h6 M9 16h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+  $('hero').innerHTML = `<div><h1>${esc(title)}</h1><p>${doc}${esc([kind, `${fmt(d.n)} ${plural(d.n, [L3('запись', 'запіс', 'record'), L3('записи', 'запісы', 'records'), L3('записей', 'запісаў', 'records')])}`, `${d.places.length} ${plural(d.places.length, [L3('место', 'месца', 'place'), L3('места', 'месцы', 'places'), L3('мест', 'месцаў', 'places')])}`].filter(Boolean).join(' · '))}</p></div>`;
+  if (d.description) { $('ddesc').hidden = false; $('ddesc').innerHTML = `<p>${esc(pick(d.description))}</p>`; }
+
+  /* ---------- листы ---------- */
+  const unitW = (u, n) => (u === 'кадр' ? (n === 1 ? L3('кадр', 'кадр', 'frame') : L3('кадры', 'кадры', 'frames')) : L3('лл.', 'арк.', 'ff.'));
+  const rng = (list) => list.map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`)).join(', ');
+  const full = d.leaves.filter((l) => l.total), part = d.leaves.filter((l) => !l.total);
+  if (d.leaves.length) {
+    $('lv-sec').hidden = false;
+    $('lv-title').textContent = full.length ? L3('Листы дела и пропуски', 'Аркушы справы і пропускі', 'Folios of the file and gaps') : L3('Листы в индексе', 'Аркушы ў індэксе', 'Folios in the index');
+    $('lv-intro').innerHTML = full.length
+      ? esc(L3('Светлым отмечены листы, с которых в индексе нет ни одной записи. Возможно, их сканов нет у составителя или их ещё не просмотрели. Если вы можете заказать эти листы в архиве или у вас есть их сканы — напишите составителю: их добавят в индекс.',
+        'Светлым пазначаныя аркушы, з якіх у індэксе няма ніводнага запісу. Магчыма, іх сканаў няма ў складальніка або іх яшчэ не прагледзелі. Калі вы можаце замовіць гэтыя аркушы ў архіве ці ў вас ёсць іх сканы — напішыце складальніку: іх дададуць у індэкс.',
+        'Light cells are folios with no records in the index. Their scans may be missing or not yet read. If you can order these folios from the archive or already have scans, write to the compiler and they will be added to the index.'))
+        + ` <button type="button" class="btn-line dk-write" hidden><i class="pis-i" aria-hidden="true"></i>${esc(L3('Написать составителю', 'Напісаць складальніку', 'Write to the compiler'))}</button>`
+      : esc(L3('Индекс выборочный — выписаны отдельные деревни или семьи, поэтому листы между ними не обязательно пропущены.', 'Індэкс выбарачны — выпісаныя асобныя вёскі ці сем’і, таму аркушы паміж імі не абавязкова прапушчаныя.', 'The index is selective (individual villages or families), so the folios in between are not necessarily missing.'));
+    $('lv-body').innerHTML = full.map((l) => {
+      const have = new Set(); l.have.forEach(([a, b]) => { for (let i = a; i <= b; i++) have.add(i); });
+      const cells = []; for (let i = l.from; i <= l.to; i++) cells.push(`<i${have.has(i) ? ' class="y"' : ''} title="${i}"></i>`);
+      return `<div class="dk-lv"><p class="dk-lvh"><b>${esc(L3('Дело', 'Справа', 'File'))} ${esc(l.delo)}</b> · ${esc(L3('листов в деле', 'аркушаў у справе', 'folios in the file'))}: ${fmt(l.total)} · ${esc(L3('с записями в индексе', 'з запісамі ў індэксе', 'with records in the index'))}: <b>${fmt(l.nHave)}</b> · ${esc(L3('без записей', 'без запісаў', 'without records'))}: <b class="dk-gapn">${fmt(l.nGap)}</b></p>
+        <div class="dk-strip" aria-hidden="true">${cells.join('')}</div><div class="dk-scale"><span>1</span><span>${l.to}</span></div>
+        <details class="byplace"><summary>${esc(L3('Листы без записей', 'Аркушы без запісаў', 'Folios without records'))} (${l.gaps.length} ${esc(L3('промежутков', 'прамежкаў', 'ranges'))})</summary><p class="dk-gaps">${esc(unitW(l.unit))} ${esc(rng(l.gaps))}</p></details>
+        <details class="byplace"><summary>${esc(L3('Листы с записями', 'Аркушы з запісамі', 'Folios with records'))}</summary><p class="dk-gaps">${esc(unitW(l.unit))} ${esc(rng(l.have))}</p></details></div>`;
+    }).join('') + (part.length ? `<p class="dk-part">${part.map((l) => `${l.delo ? esc(L3('дело', 'справа', 'file')) + ' ' + esc(l.delo) + ': ' : ''}${esc(unitW(l.unit, 2))} ${esc(rng(l.have))}`).join('; ')}</p>` : '');
+    const w = document.querySelector('.dk-write');
+    if (w) loadOwners().then((o) => { if (!o || !o.gk) return; w.hidden = false; w.addEventListener('click', () => (window.JankaWrite ? window.JankaWrite(o.gk, L3('составитель', 'складальнік', 'compiler')) : window.JankaLogin && window.JankaLogin())); });
+  }
+
+  /* ---------- места ---------- */
+  const O = await Promise.race([loadOwners(), new Promise((r) => setTimeout(() => r(null), 2500))]);
+  if (O) applyPlaces(vills, O.places);
+  const P = d.places.map((p) => ({ ...p, v: V[p.id] || { id: p.id, name: { ru: p.id } } }));
+  const pts = P.filter((p) => p.v.lat != null);
+  const hint = pts.length ? { center: [pts.reduce((a, p) => a + p.v.lat, 0) / pts.length, pts.reduce((a, p) => a + p.v.lng, 0) / pts.length], zoom: 10 } : null;
+  if (P.length) {
+    $('pl-sec').hidden = false;
+    $('pl-title').textContent = `${L3('Места документа', 'Месцы дакумента', 'Places in the document')} · ${P.length}`;
+    const nop = P.length - pts.length;
+    $('pl-head').innerHTML = `<tr><th>${esc(L3('Место', 'Месца', 'Place'))}</th><th>${esc(L3('В документе', 'У дакуменце', 'In the document'))}</th><th class="num">${esc(L3('Записей', 'Запісаў', 'Records'))}</th><th>${esc(L3('Точка', 'Пункт', 'Location'))}${nop ? ` <span class="dk-nop">${esc(L3('нет у', 'няма ў', 'missing for'))} ${nop}</span>` : ''}</th></tr>`;
+    $('pl-body').innerHTML = P.sort((a, b) => (a.v.lat == null) - (b.v.lat == null) || b.n - a.n).map((p) => `<tr data-id="${esc(p.id)}"><td><a href="derevnja.html?v=${encodeURIComponent(p.id)}">${esc(pick(p.v.name))}</a></td><td style="font-size:13px">${esc(p.as || (p.vals || []).join(', '))}</td><td class="num">${fmt(p.n)}</td>
+      <td class="nowrap">${p.v.lat != null ? '<span class="dk-ok">✓</span>' : `<span class="dk-no">${esc(L3('нет точки', 'няма пункта', 'no location'))}</span>`} <button type="button" class="linkbtn dk-pt" hidden>${esc(p.v.lat != null ? '✎' : L3('поставить', 'паставіць', 'set'))}</button></td></tr>`).join('');
+    const un = d.unplaced || { n: 0 };
+    $('pl-un').textContent = un.n ? `${L3('Записей без места', 'Запісаў без месца', 'Records without a place')}: ${fmt(un.n)}${un.names.some(([n]) => n !== '—') ? ' (' + un.names.filter(([n]) => n !== '—').map(([n, c]) => `${n} ${c}`).join(', ') + ')' : ''}` : '';
+    /* кнопки правки — у тех, кому можно (mesto.js) */
+    const btns = async () => {
+      if (!window.JankaCanEditPlace) return;
+      for (const tr of document.querySelectorAll('#pl-body tr')) {
+        const b = tr.querySelector('.dk-pt'); if (!b.hidden) continue;
+        if (await window.JankaCanEditPlace('v:' + tr.dataset.id)) { b.hidden = false; b.onclick = () => window.JankaPlaceEdit('v:' + tr.dataset.id, hint); }
+      }
+    };
+    document.addEventListener('janka-me', btns); setTimeout(btns, 1500);
+    /* карта */
+    if (window.L && pts.length) try {
+      const map = L.map('dk-map', { scrollWheelZoom: false }).setView(hint.center, 10);
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '© OpenStreetMap' }).addTo(map);
+      const mk = pts.map((p) => L.circleMarker([p.v.lat, p.v.lng], { radius: 6, color: '#2C6E7C', weight: 2, fillColor: '#fff', fillOpacity: 1 }).bindTooltip(pick(p.v.name)).on('click', () => { location.href = `derevnja.html?v=${encodeURIComponent(p.id)}`; }).addTo(map));
+      if (mk.length > 1) map.fitBounds(L.featureGroup(mk).getBounds().pad(0.2), { maxZoom: 12 });
+    } catch (e) { /* без карты */ } else $('dk-map').hidden = true;
+  }
+
+  /* ---------- все записи ---------- */
+  let R = [];
+  try { R = await loadCSV(d.csv.zhiteli); } catch (e) {}
+  const yr = d.filter && d.filter.year;
+  if (yr) R = R.filter((r) => (r['Год'] || r['Ревизия'] || '') === String(yr));
+  const HIDE = /^(Проверено|Место \(id\)|Приход из \(id\)|Приход в \(id\)|Дело|Год)$/;
+  const cols = R.length ? Object.keys(R[0]).filter((c) => !HIDE.test(c) && R.some((r) => (r[c] || '').trim())) : [];
+  if (R.length) {
+    $('rec-sec').hidden = false;
+    $('rec-title').textContent = `${L3('Все записи документа', 'Усе запісы дакумента', 'All records of the document')} · ${fmt(R.length)}`;
+    $('rq').placeholder = L3('Фамилия, имя, место — можно с ошибкой', 'Прозвішча, імя, месца — можна з памылкай', 'Surname, name, place — typos are fine');
+    const fc = d.filter && d.filter.col, conv = d.type === 'conv';
+    $('rpl').innerHTML = `<option value="">${esc(L3('Все места', 'Усе месцы', 'All places'))}</option>` + (fc ? P.map((p) => `<option value="${esc(p.id)}">${esc(pick(p.v.name))}</option>`).join('') : '');
+    R.forEach((r) => { r._w = words(cols.map((c) => r[c]).join(' ')); });
+    let page = 0;
+    const draw = () => {
+      const q = $('rq').value.trim(), pl = $('rpl').value, m = q ? makeMatcher(q) : null;
+      const p = pl && P.find((x) => x.id === pl);
+      const list = R.filter((r) => (!p || (conv ? (r[fc] || '').split(' ').some((x) => p.vals.includes(x)) : p.vals.includes(r[fc] || ''))) && (!m || m(r._w)));
+      const per = 100, pages = Math.max(1, Math.ceil(list.length / per)); page = Math.min(page, pages - 1);
+      $('thead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
+      $('tbody').innerHTML = list.slice(page * per, page * per + per).map((r) => `<tr>${cols.map((c) => `<td>${esc(r[c] || '')}</td>`).join('')}</tr>`).join('') || `<tr><td class="empty" colspan="${cols.length}">${esc(L3('Ничего не найдено', 'Нічога не знойдзена', 'Nothing found'))}</td></tr>`;
+      $('more').innerHTML = pages > 1 ? `<button type="button" class="linkbtn" data-p="-1"${page ? '' : ' disabled'}>← ${esc(L3('Назад', 'Назад', 'Back'))}</button><span>${esc(L3('стр.', 'с.', 'p.'))} ${page + 1} ${esc(L3('из', 'з', 'of'))} ${pages}</span><button type="button" class="linkbtn" data-p="1"${page < pages - 1 ? '' : ' disabled'}>${esc(L3('Вперёд', 'Наперад', 'Next'))} →</button>` : '';
+      $('more').querySelectorAll('[data-p]').forEach((b) => b.addEventListener('click', () => { page += +b.dataset.p; draw(); }));
+      $('count').textContent = `${fmt(list.length)} ${L3('из', 'з', 'of')} ${fmt(R.length)}`;
+    };
+    $('rq').addEventListener('input', () => { page = 0; draw(); }); $('rpl').addEventListener('change', () => { page = 0; draw(); });
+    draw();
+  }
+
+  /* ---------- скачать и источники ---------- */
+  if (d.downloads && d.downloads.length) {
+    $('dl-sec').hidden = false;
+    $('dl-title').textContent = L3('Скачать документ', 'Спампаваць дакумент', 'Download the document');
+    $('dl-text').textContent = t('dlText');
+    $('dl-links').innerHTML = d.downloads.map((x) => `<a href="${esc(x.href === 'xlsx' ? sheetXLSX(d.sheet) : x.href)}" download${x.primary ? ' class="primary"' : ''}>${esc(x.label)}</a>`).join('');
+  }
+  const src = (d.sources || []).filter((x) => !d.srcYear || (x.years || '').startsWith(d.srcYear));
+  if (src.length) {
+    $('src-sec').hidden = false;
+    $('src-title').textContent = t('sourcesTitle');
+    $('src-head').innerHTML = `<tr><th>${esc(t('code'))}</th><th>${esc(L3('Документ', 'Дакумент', 'Document'))}</th><th>${esc(t('years'))}</th><th>${esc(t('what'))}</th><th>${esc(t('scans'))}</th></tr>`;
+    $('src-body').innerHTML = src.map((x) => `<tr><td>${esc(x.code)}</td><td style="font-size:13px">${esc(x.doc)}${x.leaves ? `<span class="hhn">${esc(x.leaves)}</span>` : ''}</td><td class="nowrap">${esc(x.years)}</td><td>${esc(x.records)}</td><td>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:var(--teal)">${esc(/familysearch/i.test(x.link) ? 'FamilySearch' : L3('открыть', 'адкрыць', 'open'))}</a>` : '—'}</td></tr>`).join('');
+  }
+})();

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Документ — Янка | Janka</title>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="assets/css/style.css?v=20261129j">
+</head>
+<body>
+<header id="site-head" class="site-head wrap"></header>
+<main class="wrap" id="page">
+  <a class="back" href="index.html#villages" id="back"></a>
+  <div class="phero vhero" id="hero"></div>
+  <div class="ddesc dk-desc" id="ddesc" hidden></div>
+
+  <section class="records lists" id="lv-sec" hidden>
+    <div class="lists-head"><h2 id="lv-title"></h2></div>
+    <p class="conv-intro" id="lv-intro"></p>
+    <div id="lv-body"></div>
+  </section>
+
+  <section class="records lists" id="pl-sec" hidden>
+    <div class="lists-head"><h2 id="pl-title"></h2></div>
+    <div class="dk-places"><div class="dk-map" id="dk-map"></div><div class="tablebox"><table><thead id="pl-head"></thead><tbody id="pl-body"></tbody></table></div></div>
+    <p class="count" id="pl-un"></p>
+  </section>
+
+  <section class="records lists" id="rec-sec" hidden>
+    <div class="lists-head"><h2 id="rec-title"></h2></div>
+    <div class="rec-head">
+      <label class="lsel"><span class="sr" id="rpl-label"></span><select id="rpl"></select></label>
+      <div class="search">
+        <label for="rq" class="sr" id="rq-label"></label>
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#8C8273" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="#8C8273" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="rq" type="search" autocomplete="off">
+      </div>
+    </div>
+    <div class="tablebox dk-recs"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table><div class="more" id="more"></div></div>
+    <p class="count" id="count"></p>
+  </section>
+
+  <section class="dl" id="dl-sec" hidden>
+    <div><h2 id="dl-title"></h2><p id="dl-text"></p></div>
+    <div id="dl-links"></div>
+  </section>
+
+  <section class="sources" id="src-sec" hidden>
+    <h2 id="src-title"></h2>
+    <div class="tablebox" style="margin-top:0"><table><thead id="src-head"></thead><tbody id="src-body"></tbody></table></div>
+  </section>
+</main>
+<footer id="site-foot" class="wrap"></footer>
+<script src="assets/js/common.js?v=20261129j"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="assets/js/dokument.js?v=20261129j"></script>
+<script src="assets/js/firebase-config.js?v=20261129j"></script>
+<script type="module" src="assets/js/auth.js?v=20261129j"></script>
+<script type="module" src="assets/js/koshyk.js?v=20261129j"></script>
+<script type="module" src="assets/js/pisma.js?v=20261129j"></script>
+<script type="module" src="assets/js/mesto.js?v=20261129j"></script>
+  <!-- статистика посещений: GoatCounter (без cookies); в путь — только храм и место, поисковые запросы не передаются -->
+  <script>window.goatcounter = { path: function () { var s = new URLSearchParams(location.search), k = s.get('p') ? '?p=' + s.get('p') : s.get('v') ? '?v=' + s.get('v') : s.get('d') ? '?d=' + s.get('d') : ''; return location.pathname + k; } };</script>
+  <script data-goatcounter="https://janka.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

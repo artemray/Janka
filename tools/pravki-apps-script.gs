@@ -32,6 +32,7 @@ function doPost(e) {
     if (act === 'buy') return out(buy(d, u));
     if (act === 'notify') return out(notify(d, u));
     if (act === 'queue') return out(queue(u));
+    if (act === 'place') return out(placeEdit(d, u));
     if (act === 'review') return out(review(d, u));
     if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands') {          // «Управление» — только князь
       if (rank(u.localId) !== GK) return out({ ok: false, err: 'forbidden' });
@@ -118,7 +119,10 @@ function owners() {
     people[uid] = { name: String(r[1] || '').slice(0, 80), rank: st, lands: ls, accepted: acc[uid] || 0,
       since: r[3] instanceof Date ? Utilities.formatDate(r[3], 'GMT', 'yyyy-MM-dd') : '' };
   });
-  const res = { ok: true, owners: o, people }; c.put('owners2', JSON.stringify(res), 300); return res;
+  const gk = rows('Люди').find((r) => normRank(r[5]) === GK);
+  const res = { ok: true, owners: o, people, places: placesMap(), gk: gk ? String(gk[0]) : '' };
+  try { c.put('owners2', JSON.stringify(res), 300); } catch (e) {}
+  return res;
 }
 function setLands(d) {
   const uid = s(d.uid, 60), want = (Array.isArray(d.lands) ? d.lands : []).map((x) => s(x, 120)).filter((x) => /^[pvu]:[a-z0-9-]+$/.test(x));
@@ -135,6 +139,44 @@ function setLands(d) {
   return admin();
 }
 
+/* ---------- названия и точки мест (решение автора 29.11.2026) ----------
+   Шляхтич — в своих деревнях, староста — в своём уезде, великий князь — везде: правка сразу видна на сайте
+   (сайт получает её вместе с owners). Журнал — лист «Места»: Дата, Место, Поле, Было, Стало, Кто, UID; действует последняя строка. */
+const PF = { ru: 'название ru', be: 'название be', en: 'название en', pt: 'точка' };
+function placesSheet() {
+  let sh = ss().getSheetByName('Места');
+  if (!sh) { sh = ss().insertSheet('Места'); sh.getRange(1, 1, 1, 7).setValues([['Дата', 'Место', 'Поле', 'Было', 'Стало', 'Кто', 'UID']]); sh.setFrozenRows(1); }
+  return sh;
+}
+function placesMap() {
+  const m = {}, sh = ss().getSheetByName('Места'); if (!sh) return m;
+  sh.getDataRange().getValues().slice(1).forEach((r) => {
+    const t = String(r[1]), f = String(r[2]), v = String(r[4]); if (!t) return;
+    const e = m[t] = m[t] || {};
+    if (f === PF.pt) { const x = v.split(',').map(Number); if (x.length === 2 && x.every(isFinite)) { e.lat = x[0]; e.lng = x[1]; } else { delete e.lat; delete e.lng; } }
+    else Object.keys(PF).forEach((k) => { if (PF[k] === f) e[k] = v; });
+  });
+  return m;
+}
+function placeEdit(d, u) {
+  const t = s(d.target, 120);
+  if (!/^v:[a-z0-9-]+$/.test(t)) return { ok: false, err: 'data' };
+  if (!canApply(u.localId, t)) return { ok: false, err: 'forbidden' };
+  const who_ = s(u.displayName || u.email, 80), now = new Date(), list = [], old = d.old || {};
+  ['ru', 'be', 'en'].forEach((k) => { const v = d.name && d.name[k] != null ? s(d.name[k], 120).trim() : null;
+    if (v && v !== String(old[k] || '')) list.push([now, t, PF[k], s(old[k], 120), v, who_, u.localId]); });
+  if (d.lat != null && d.lng != null) {
+    const la = Math.round(+d.lat * 1e6) / 1e6, lo = Math.round(+d.lng * 1e6) / 1e6;
+    if (!(la > 45 && la < 60 && lo > 18 && lo < 40)) return { ok: false, err: 'point' };
+    list.push([now, t, PF.pt, old.lat != null ? old.lat + ', ' + old.lng : '', la + ', ' + lo, who_, u.localId]);
+  }
+  if (!list.length) return { ok: true, places: placesMap() };
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try { const sh = placesSheet(); sh.getRange(sh.getLastRow() + 1, 1, list.length, 7).setValues(list.map(safe)); } finally { lock.releaseLock(); }
+  CacheService.getScriptCache().remove('owners2');
+  return { ok: true, places: placesMap() };
+}
+
 /* письмо на сайте (Firestore, коллекция letters) → уведомление получателю на почту; адреса друг другу не раскрываются */
 function notify(d, u) {
   const cache = CacheService.getScriptCache(), k = 'm_' + u.localId, n = +(cache.get(k) || 0);
@@ -142,10 +184,10 @@ function notify(d, u) {
   cache.put(k, String(n + 1), 3600);
   const r = rows('Люди').find((x) => String(x[0]) === s(d.to, 60));
   if (!r || !r[2]) return { ok: false, err: 'nouser' };
-  const from = s(u.displayName || 'участник сайта', 80);
+  const from = s(u.displayName || 'участник сайта', 80), wrote = d.sex === 'f' ? 'написала' : d.sex === 'm' ? 'написал' : 'написал(а)';
   MailApp.sendEmail({ to: String(r[2]), name: 'Янка | Janka',
     subject: 'Письмо на сайте «Янка» от ' + from,
-    body: 'Здравствуйте!\n\n' + from + ' написал(а) вам на сайте «Янка | Janka»' + (d.where ? ' (' + s(d.where, 150) + ')' : '') + '.\n\nПрочитать и ответить: https://artemray.github.io/Janka/akkaunt.html#letters\n\nЭто письмо отправлено автоматически; отвечать на него не нужно.' });
+    body: 'Здравствуйте!\n\n' + from + ' ' + wrote + ' вам на сайте «Янка | Janka»' + (d.where ? ' (' + s(d.where, 150) + ')' : '') + '.\n\nПрочитать и ответить: https://artemray.github.io/Janka/akkaunt.html#letters\n\nЭто письмо отправлено автоматически; отвечать на него не нужно.' });
   return { ok: true };
 }
 

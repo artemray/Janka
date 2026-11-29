@@ -406,4 +406,6 @@
   if (L.DomEvent) { L.DomEvent.disableClickPropagation(document.getElementById('mapctl')); L.DomEvent.disableScrollPropagation(document.getElementById('mapctl')); }
   showY();
   drawModes(); drawLegend(); fitAll(); start();
+  /* названия и точки мест, поправленные дедичами и старостами (лист «Места» таблицы правок) */
+  loadOwners().then((o) => { if (o && applyPlaces(villages, o.places) && mode === 'v') drawMarkers(); }).catch(() => {});
 })();

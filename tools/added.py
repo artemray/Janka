@@ -70,4 +70,4 @@ print(len(out)); [print(x['date'][:16], x['title']['ru'], '|', x['code']['ru']) 
 
 # указатель документов мест для поиска (один файл вместо ~190 JSON мест)
 import subprocess, sys
-for t in ('poisk_index.py', 'uezdy.py'): subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), t)])
+for t in ('poisk_index.py', 'uezdy.py', 'dokumenty.py'): subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), t)])

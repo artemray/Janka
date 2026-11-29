@@ -91,13 +91,7 @@ function headCoins(m) {
 (async function () {
   const q = new URLSearchParams(location.search), t = /prihod\.html/.test(location.pathname) && q.get('p') ? 'p:' + q.get('p') : /derevnja\.html/.test(location.pathname) && q.get('v') ? 'v:' + q.get('v') : '';
   if (!t || !window.JANKA_EDITS) return;
-  let o = null;
-  try { const c = JSON.parse(sessionStorage.getItem('janka-owners2') || 'null'); if (c && Date.now() - c.t < 300000) o = c.o; } catch (e) {}
-  if (!o) {
-    try { const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"owners"}' })).json(); o = r && r.ok ? { owners: r.owners || {}, people: r.people || {} } : null; } catch (e) { return; }
-    if (!o) return;
-    try { sessionStorage.setItem('janka-owners2', JSON.stringify({ t: Date.now(), o })); } catch (e) {}
-  }
+  const o = await loadOwners(); if (!o) return;
   const U = await loadUezd(), ut = U.m[t] ? 'u:' + U.m[t] : '';
   const who = [['ded', o.owners[t]], ['star', ut && o.owners[ut]]].filter(([, uid]) => uid && o.people[uid]);
   if (!who.length) return;

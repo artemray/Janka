@@ -61,7 +61,7 @@ function openWrite(toUid, toName, replyTo) {
         text: t, target: targetHere(), createdAt: F.serverTimestamp(), read: false });
       try {
         await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-          body: JSON.stringify({ action: 'notify', token: await u.getIdToken(), to: toUid, where: h1 ? h1.textContent.trim().slice(0, 150) : '' }) });
+          body: JSON.stringify({ action: 'notify', token: await u.getIdToken(), to: toUid, where: h1 ? h1.textContent.trim().slice(0, 150) : '', sex: (/img\/ava\/[a-z]+-([mf])\d/.exec(u.photoURL || '') || [])[1] || '' }) });
       } catch (e) { /* письмо уже на сайте; уведомление не дошло — не страшно */ }
       f.outerHTML = `<p class="al-msg ok">${esc(S.sent)}</p>`;
       const box = document.getElementById('acct-letters'); if (box) inbox(box, u);
