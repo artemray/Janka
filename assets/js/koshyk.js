@@ -113,8 +113,7 @@ function draw(box, m) {
   headCoins(m);
   try { sessionStorage.setItem('janka-me-' + ctx.auth.currentUser.uid, JSON.stringify({ t: Date.now(), m })); } catch (e) {}
   box.innerHTML = `<section class="acct-card mem-acc wal" id="wallet">
-    <h2><img class="wal-bag" src="img/coins/kashalok.webp" alt="">${esc(S.title)}</h2>
-    ${m.rank === 'князь' ? `<p class="wal-adm"><a class="btn-line" href="admin.html">${esc(L3('Управление сайтом →', 'Кіраванне сайтам →', 'Site management →'))}</a></p>` : ''}
+    <div class="wal-head"><h2><img class="wal-bag" src="img/coins/kashalok.webp" alt="">${esc(S.title)}</h2>${m.rank === 'князь' ? `<a class="btn-line wal-adm" href="admin.html">${esc(L3('Управление →', 'Кіраванне →', 'Management →'))}</a>` : ''}</div>
     <dl class="acct-dl">
       ${m.rank ? `<dt>${esc(S.rankT)}</dt><dd><span class="wal-rank">${esc(rankName(m.rank))}</span>${S.rankNote(m) ? ` <span class="mem-none">· ${esc(S.rankNote(m))}</span>` : ''}</dd>` : ''}
       <dt>${esc(S.bal)}</dt><dd>${money(m.balance)}</dd>

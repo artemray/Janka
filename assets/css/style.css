@@ -550,8 +550,9 @@ tr.fixing td { background: #FFF4D6; }
 .sostav td.num, .sostav th.num { text-align: right; } .sostav-note { font-size: 13px; color: var(--ink2); margin: 10px 0 4px; } #sostav-src a { color: inherit; }
 
 /* «Управление» (admin.html) */
-.wal-adm { margin: 4px 0 12px; }
-.wal-adm .btn-line { display: inline-flex; align-items: center; min-height: 34px; padding: 0 16px; font-size: 14px; text-decoration: none; }
+.wal-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.wal-head h2 { margin: 0; }
+.wal-adm.btn-line { display: inline-flex; align-items: center; min-height: 30px; margin: 0; padding: 0 12px; font-size: 13px; text-decoration: none; white-space: nowrap; }
 .adm-tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 6px 0 18px; }
 .adm-tiles a { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border-radius: 14px; background: var(--card, #fffdf7); color: var(--ink); text-decoration: none; box-shadow: 0 1px 3px rgba(60,40,10,.08); }
 .adm-tiles b { font: 400 26px/1.1 var(--serif); }
