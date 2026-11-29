@@ -1,5 +1,20 @@
 [
  {
+  "key": "p:porazava-kasciol",
+  "title": {
+   "ru": "Порозово — список прихожан 1894",
+   "be": "Поразава — спіс парафіян 1894",
+   "en": "Porazava — list of parishioners, 1894"
+  },
+  "code": {
+   "ru": "APP · 7 512 записей",
+   "be": "APP · 7 512 запісаў",
+   "en": "APP · 7 512 entries"
+  },
+  "href": "prihod.html?p=porazava-kasciol",
+  "date": "2026-11-29T20:06:26+01:00"
+ },
+ {
   "key": "p:lelcycy",
   "title": {
    "ru": "Лельчицы — метрические книги 1836–1840",

@@ -1,0 +1,59 @@
+{
+ "id": "porazava-kasciol",
+ "name": {
+  "ru": "Порозово",
+  "be": "Поразава",
+  "en": "Porazava"
+ },
+ "church": {
+  "ru": "Римско-католический приходской костёл · Волковысский уезд",
+  "be": "Рыма-каталіцкі парафіяльны касцёл · Ваўкавыскі павет",
+  "en": "Roman Catholic parish church · Vaŭkavysk district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход в местечке Порозово Волковысского уезда. Индекс — список прихожан-католиков из книги исповедающихся и причащающихся с 1894 года: 7512 человек в 1059 дворах — по улицам Порозова (Субботка, Новодворская, Кропивницкая, Церковная, Горностаевичская) и 92 деревням, имениям, фольваркам и урочищам. Книгу вели и после 1894 года: в ней есть пометки о рождениях 1898–1899 годов и о смертях. Список переписан по польской публикации книги; православные члены семей в нём не названы.",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Поразава Ваўкавыскага павета. Індэкс — спіс парафіян-католікаў з кнігі тых, хто спавядаўся і прычашчаўся, з 1894 года: 7512 чалавек у 1059 дварах — па вуліцах Поразава (Субботка, Навадворская, Крапіўніцкая, Царкоўная, Гарнастаевіцкая) і 92 вёсках, маёнтках, фальварках і урочышчах. Кнігу вялі і пасля 1894 года: у ёй ёсць пазнакі пра нараджэнні 1898–1899 гадоў і пра смерці. Спіс перапісаны па польскай публікацыі кнігі; праваслаўныя члены сем’яў у ім не названыя.",
+  "en": "The Roman Catholic parish in the town of Porazava, Vaŭkavysk district. The index is the list of Catholic parishioners from the book of confession and communion kept from 1894: 7512 people in 1059 households — along the streets of Porazava (Subotka, Navadvorskaja, Krapiŭnickaja, Carkoŭnaja, Harnastajevickaja) and in 92 villages, estates, farmsteads and tracts. The book was kept after 1894 as well, with notes of births in 1898–1899 and of deaths. The list is copied from a Polish publication of the book; Orthodox family members are not named in it."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1894 год",
+  "be": "спіс парафіян за 1894 год",
+  "en": "list of parishioners for 1894"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "APP (так в публикации, сноска 150)",
+   "years": "1894",
+   "records": "прихожане 7512",
+   "link": ""
+  }
+ ],
+ "lists": [
+  {
+   "year": "1894",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/porazava-kasciol/prihozhane-1894.csv",
+   "placesCsv": "data/parishes/porazava-kasciol/mesta-1894.csv"
+  }
+ ],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/porazava-kasciol-1894-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/porazava-kasciol.xlsx"
+  },
+  {
+   "label": "CSV · 1894",
+   "href": "data/parishes/porazava-kasciol/prihozhane-1894.csv"
+  }
+ ],
+ "alt": "Порозово Поразава Porazava Porozów Porozowo костёл касцёл kościół прихожане Порозовский костёл",
+ "sheet": "1oHYMRLT6z_QP0Rp-em2BFkzXEysdUeMknP7cCy6Cmew"
+}

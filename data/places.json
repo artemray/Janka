@@ -1830,5 +1830,37 @@
   "icon": "img/lelcycy-icon.webp",
   "page": true,
   "alt": "Лельчицы Лельчыцы Lelčycy Lelczyce Троицкая церковь Траецкая царква"
+ },
+ {
+  "id": "porazava-kasciol",
+  "name": {
+   "ru": "Порозово",
+   "be": "Поразава",
+   "en": "Porazava"
+  },
+  "church": {
+   "ru": "Костёл св. Михаила Архангела",
+   "be": "Касцёл св. Міхаіла Арханёла",
+   "en": "St Michael the Archangel church"
+  },
+  "rite": "latin",
+  "lat": 52.936797,
+  "lng": 24.367161,
+  "coverage": 1,
+  "years": "1894",
+  "stats": null,
+  "icon": null,
+  "page": true,
+  "alt": "Порозово Поразава Porazava Porozów Porozowo костёл касцёл kościół прихожане Порозовский костёл",
+  "selective": true,
+  "lists": [
+   "1894"
+  ],
+  "listStats": {
+   "year": "1894",
+   "people": 7512,
+   "hh": 1059,
+   "places": 99
+  }
  }
 ]

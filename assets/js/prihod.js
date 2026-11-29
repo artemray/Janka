@@ -177,7 +177,8 @@
       $('lists-title').textContent = `${t(years.length > 1 ? 'listsTitle' : 'listsOnly')} · ${yr}`;
       const m = rows.filter((r) => r.sex === 'М'), f = rows.filter((r) => r.sex === 'Ж');
       const young = (r) => { const a = num(r.age); return a !== null && a < 15; };
-      const hh = new Set(rows.map((r) => r.hh).filter(Boolean)).size;
+      /* двор — номер внутри места (в Порозове нумерация по каждой улице и деревне); без номера — двор считается по месту */
+      const hh = new Set(rows.map((r) => r.place + '|' + (r.hh || ''))).size;
       const plNames = [...new Set(rows.map((r) => r.place).filter(Boolean))];
       const ages = rows.map((r) => num(r.age)).filter((a) => a !== null);
       const avg = ages.length ? Math.round(ages.reduce((a, b) => a + b, 0) / ages.length) : null;
@@ -213,7 +214,7 @@
       $('lthead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
       let prevHH = null;
       $('ltbody').innerHTML = list.slice(from, from + size).map((r) => {
-        const first = r.hh !== prevHH; prevHH = r.hh;
+        const key = r.place + '|' + r.hh, first = key !== prevHH; prevHH = key;
         const sex = r.sex === 'М' ? (LANG === 'en' ? 'm' : 'м') : r.sex === 'Ж' ? (LANG === 'en' ? 'f' : 'ж') : '';
         return `<tr${first ? ' class="head1"' : ''}><td>${first ? `${esc(r.hh)}<span class="hhn">${esc(r.place)}</span>` : ''}</td><td class="raw">${esc(r.raw)}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.pl)}${r.est ? `<span class="hhn">${esc(r.est)}</span>` : ''}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sex ? ' ' + sex : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}${fixBtn(r.row, (data.lists.find((L) => L.year === yr) || {}).sheet, data.sheet)}</td></tr>`;
       }).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
