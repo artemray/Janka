@@ -1,0 +1,207 @@
+{
+ "id": "rudnia-lochnickaja",
+ "name": {
+  "ru": "Рудня Лохницкая",
+  "be": "Рудня Лохніцкая",
+  "en": "Rudnia Lochnickaja"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Рудня Лохницкая Лохніцкая Rudnia Łochnickaja Лохница Лохніца Lochnickaja",
+ "docs": [
+  {
+   "key": "lel-rev-1811",
+   "type": "revision",
+   "sheet": "1jOa35yhKjAJtuzAPq4Er3ffKYuAydH4EgZjHL2Blbdo",
+   "title": {
+    "ru": "Ревизские сказки Лельчиц и окрестностей",
+    "be": "Рэвізскія казкі Лельчыц і ваколіц",
+    "en": "Revision lists of Lieĺčycy and surroundings"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки 1795–1858 · Мозырский уезд",
+    "be": "Рэвізскія казкі 1795–1858 · Мазырскі павет",
+    "en": "Revision lists 1795–1858 · Mozyr district"
+   },
+   "description": {
+    "ru": "Ревизские сказки 1795, 1811, 1816, 1834 и 1858 годов (НИАБ, ф. 333, оп. 9) по селу Лельчицы и деревням Дуброва, Липляны, Буда Стодолицкая (ныне Буда Лельчицкая), Рудня Лельчицкая, Рудня Лохницкая и Рудня Жмурнянская Мозырского уезда. В 1795 году имение — бывшее владение Заграничной капитулы Виленской в казённом ведомстве, позже — помещиков Мезенцова и Козариных. Сказка 1795 года двуязычная (русская и польская страницы), сказка 1811 года — только мужской пол. Всего 3464 строки, по человеку в строке, в порядке сказки.",
+    "be": "Рэвізскія казкі 1795, 1811, 1816, 1834 і 1858 гадоў (НГАБ, ф. 333, воп. 9) па сяле Лельчыцы і вёсках Дуброва, Ліпляны, Буда Стадоліцкая (цяпер Буда Лельчыцкая), Рудня Лельчыцкая, Рудня Лохніцкая і Рудня Жмурнянская Мазырскага павета. У 1795 годзе маёнтак — былое ўладанне Замежнай капітулы Віленскай у казённым ведамстве, пазней — памешчыкаў Мезенцава і Казарыных. Казка 1795 года двухмоўная (руская і польская старонкі), казка 1811 года — толькі мужчынскі пол. Усяго 3464 радкі, па чалавеку ў радку, у парадку казкі.",
+    "en": "Revision lists of 1795, 1811, 1816, 1834 and 1858 (NHAB, f. 333, op. 9) for the village of Lieĺčycy and the villages of Dubrova, Lipliany, Buda Stadolickaja (now Buda Lieĺčyckaja), Rudnia Lieĺčyckaja, Rudnia Lochnickaja and Rudnia Žmurnianskaja in Mozyr district. In 1795 the estate was a former possession of the Vilnius Chapter held by the state treasury; later it belonged to the landowners Mezencow and Kozarin. The 1795 list is bilingual (Russian and Polish pages); the 1811 list covers males only. 3464 rows in all, one person per row, in the order of the list."
+   },
+   "csv": {
+    "zhiteli": "data/docs/lel-rev/zhiteli.csv",
+    "itogi": "data/docs/lel-rev/itogi.csv",
+    "familii": "data/docs/lel-rev/familii.csv"
+   },
+   "finds": [
+    {
+     "kind": "record",
+     "date": "13.10.1795",
+     "source": "НИАБ 333-9, л. 151об",
+     "tag": {
+      "ru": "Бывшее имение капитулы",
+      "be": "Былы маёнтак капітулы",
+      "en": "A former chapter estate"
+     },
+     "text": {
+      "ru": "В 1795 году Лельчицы, Дуброва и Липляны записаны как бывшие владения Заграничной капитулы Виленской, перешедшие в казну. Имение держал в аренде генерал-майор граф Иван Антонович Соллогуб.",
+      "be": "У 1795 годзе Лельчыцы, Дуброва і Ліпляны запісаныя як былыя ўладанні Замежнай капітулы Віленскай, што перайшлі ў казну. Маёнтак трымаў у арэндзе генерал-маёр граф Іван Антонавіч Салагуб.",
+      "en": "In 1795 Lieĺčycy, Dubrova and Lipliany are entered as former possessions of the Vilnius Chapter that had passed to the state treasury. The estate was leased by Major General Count Jan Sołłohub."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1795",
+     "source": "НИАБ 333-9, Лельчицы",
+     "tag": {
+      "ru": "Ушла в Рудню Дубовую",
+      "be": "Пайшла ў Рудню Дубовую",
+      "en": "Gone to Rudnia Dubovaja"
+     },
+     "text": {
+      "ru": "У одной из лельчицких крестьянок, Лукерьи, в сказке помечено, что она «бежала до Рудни Дубовой в прошлом 1794 году»; на польской странице — «uciekła do Rudni Dubowey».",
+      "be": "У адной з лельчыцкіх сялянак, Лукер’і, у казцы адзначана, што яна «бежала до Рудни Дубовой в прошлом 1794 году»; на польскай старонцы — «uciekła do Rudni Dubowey».",
+      "en": "One of the peasant women of Lieĺčycy, Łukeria, is marked as having “fled to Rudnia Dubowa last year, 1794”; the Polish page reads “uciekła do Rudni Dubowey”."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1811",
+     "source": "НИАБ 333-9-215",
+     "tag": {
+      "ru": "Побеги",
+      "be": "Уцёкі",
+      "en": "Runaways"
+     },
+     "text": {
+      "ru": "В сказке 1811 года у 33 мужчин помечено, что они бежали, — больше всего (18) в 1799 году. Из Буды Стодолицкой бежали 21 человек.",
+      "be": "У казцы 1811 года ў 33 мужчын адзначана, што яны ўцяклі, — найбольш (18) у 1799 годзе. З Буды Стадоліцкай уцякло 21 чалавек.",
+      "en": "In the 1811 list 33 men are marked as runaways — most of them (18) in 1799. 21 of them fled from Buda Stadolickaja."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1811",
+     "source": "НИАБ 333-9-215, л. 618",
+     "tag": {
+      "ru": "Купленные дворовые",
+      "be": "Купленыя дваровыя",
+      "en": "Purchased household serfs"
+     },
+     "text": {
+      "ru": "В 1811 году у дворовых и части крестьян Лельчиц стоит пометка «куплен» с годом покупки — от 1798 до 1807. Владелец имения — надворный советник Иван Григорьевич Мезенцов.",
+      "be": "У 1811 годзе ў дваровых і часткі сялян Лельчыц стаіць пазнака «куплен» з годам пакупкі — ад 1798 да 1807. Уладальнік маёнтка — надворны саветнік Іван Рыгоравіч Мезенцаў.",
+      "en": "In 1811 the household serfs and some peasants of Lieĺčycy are marked “purchased”, with the year of purchase — from 1798 to 1807. The owner of the estate was Court Councillor Iwan Mezencow."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "25.04.1834",
+     "source": "НИАБ 333-9-583",
+     "tag": {
+      "ru": "Новый владелец",
+      "be": "Новы ўладальнік",
+      "en": "A new owner"
+     },
+     "text": {
+      "ru": "К 1834 году имение перешло к Козариным: его купил Викентий Егорьевич Козарин у Мезенцова, а сказку подписал помещик Иосиф Егорьевич Козарин.",
+      "be": "Да 1834 года маёнтак перайшоў да Казарыных: яго купіў Вікенцій Ягоравіч Казарын у Мезенцава, а казку падпісаў памешчык Іосіф Ягоравіч Казарын.",
+      "en": "By 1834 the estate had passed to the Kozarin family: Wincenty Kozarin bought it from Mezencow, and the list was signed by the landowner Józef Kozarin."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 215",
+     "doc": "Ревизская сказка VI ревизии, декабрь 1811: Лельчицы, Липляны, Буда Стодолицкая, Рудня Жмурнянская, Рудня Лохницкая, Рудня Лельчицкая. Помещик надворный советник И. Г. Мезенцов. Только мужской пол.",
+     "years": "1811",
+     "leaves": "лл. 618–637об",
+     "records": "жители 571",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/lel-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/lel-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1811",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Рудня Лохницкая"
+    ],
+    "main": [
+     "Рудня Лохницкая"
+    ],
+    "year": "1811"
+   },
+   "findKeys": {
+    "mine": [
+     "Рудня Лохн"
+    ],
+    "all": [
+     "Дубров",
+     "Лельчи",
+     "Липлян",
+     "Рудня Жмур",
+     "Рудня Лель",
+     "Рудня Лохн",
+     "Стодол"
+    ]
+   },
+   "siblings": [
+    "lelcycy",
+    "lipliany",
+    "buda-lelcyckaja",
+    "rudnia-lelcyckaja",
+    "rudnia-lochnickaja",
+    "rudnia-zmurnianskaja"
+   ],
+   "srcYear": "1811",
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": null
+  }
+ ]
+}

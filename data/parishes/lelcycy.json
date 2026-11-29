@@ -1,0 +1,82 @@
+{
+ "id": "lelcycy",
+ "name": {
+  "ru": "Лельчицы",
+  "be": "Лельчыцы",
+  "en": "Lieĺčycy"
+ },
+ "church": {
+  "ru": "Троицкая церковь, православная · Мозырский уезд",
+  "be": "Траецкая царква, праваслаўная · Мазырскі павет",
+  "en": "Holy Trinity Church, Orthodox · Mazyr district"
+ },
+ "rite": "east",
+ "panorama": "img/lelcycy-panorama.webp",
+ "description": {
+  "ru": "Православный приход в селе Лельчицы Мозырского уезда. Индекс метрических книг Троицкой церкви за 1836, 1838, 1839 и 1840 годы (плёнки FamilySearch): крещения, браки и погребения. В приход входили Лельчицы, Дуброва, Картыничи, Липляны и Буда. Книги на русском языке, записи переданы как написаны.",
+  "be": "Праваслаўная парафія ў сяле Лельчыцы Мазырскага павета. Індэкс метрычных кніг Траецкай царквы за 1836, 1838, 1839 і 1840 гады (плёнкі FamilySearch): хрышчэнні, шлюбы і пахаванні. У парафію ўваходзілі Лельчыцы, Дуброва, Картынічы, Ліпляны і Буда. Кнігі на рускай мове, запісы перададзены так, як напісаны.",
+  "en": "Orthodox parish in the village of Lelčycy, Mazyr district. Index of the metrical books of the Holy Trinity Church for 1836, 1838, 1839 and 1840 (FamilySearch films): baptisms, marriages and burials. The parish included Lelčycy, Dubrova, Kartyničy, Liplany and Buda. The books are in Russian; entries are given as written."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/lelcycy/kreshchenija.csv",
+  "braki": "data/parishes/lelcycy/braki.csv",
+  "pogrebenija": "data/parishes/lelcycy/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/lelcycy-1836-1840-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/lelcycy-1836-1840.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/lelcycy/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/lelcycy/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/lelcycy/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "метрические книги 1836, 1838–1840",
+  "be": "метрычныя кнігі 1836, 1838–1840",
+  "en": "metrical books 1836, 1838–1840"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "FamilySearch, плёнка 007767927 (шифр НИАБ уточнить)",
+   "years": "1836",
+   "records": "крещения 31, браки 15, погребения 31 (сходится с экстрактом)",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-WS38-J?i=826&lang=ru"
+  },
+  {
+   "code": "FamilySearch, плёнка 007767928 (шифр НИАБ уточнить)",
+   "years": "1838",
+   "records": "крещения 27, браки 19, погребения 28 (сходится с экстрактом)",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-W3GL-B?i=535&lang=ru"
+  },
+  {
+   "code": "FamilySearch, плёнка 007767929 (шифр НИАБ уточнить)",
+   "years": "1839",
+   "records": "крещения 39, браки 4, погребения 13",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-Q74D-R?i=543"
+  },
+  {
+   "code": "FamilySearch, плёнка 007767930 (шифр НИАБ уточнить)",
+   "years": "1840",
+   "records": "крещения 44, браки 4, погребения 21",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-Z9KG-2?i=658&lang=ru"
+  }
+ ],
+ "alt": "Лельчицы Лельчыцы Lieĺčycy Lelčycy Lelczyce Троицкая церковь Траецкая царква",
+ "sheet": "1LaaCNQ9gWs-Py7qupnG_s9Nvq-VDTtvtQyicKqG1gbg"
+}

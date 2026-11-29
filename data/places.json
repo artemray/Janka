@@ -1804,5 +1804,31 @@
   "page": true,
   "alt": "Раков Ракаў Rakaŭ Raków Rakow Rakov Раковский костёл Ракаўскі касцёл костёл Девы Марии Розария",
   "selective": true
+ },
+ {
+  "id": "lelcycy",
+  "name": {
+   "ru": "Лельчицы",
+   "be": "Лельчыцы",
+   "en": "Lieĺčycy"
+  },
+  "church": {
+   "ru": "Троицкая церковь",
+   "be": "Траецкая царква",
+   "en": "Holy Trinity Church"
+  },
+  "rite": "east",
+  "lat": 51.786178,
+  "lng": 28.328966,
+  "coverage": 1,
+  "years": "1836–1840",
+  "stats": {
+   "b": 141,
+   "m": 42,
+   "d": 93
+  },
+  "icon": "img/lelcycy-icon.webp",
+  "page": true,
+  "alt": "Лельчицы Лельчыцы Lieĺčycy Lelčycy Lelczyce Троицкая церковь Траецкая царква"
  }
 ]
