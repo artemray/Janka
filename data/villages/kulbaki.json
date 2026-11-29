@@ -1,0 +1,28 @@
+{
+ "id": "kulbaki",
+ "name": {
+  "ru": "Кульбаки",
+  "be": "Кульбакі",
+  "en": "Kulbaki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Кульбаки Кульбакі Kulbaki Kułbaki Дитва Дзітва Dzitva",
+ "docs": [],
+ "lat": 53.8521,
+ "lng": 25.1423,
+ "nameNow": {
+  "ru": "в составе д. Дитва (Лидский р-н)",
+  "be": "у складзе в. Дзітва (Лідскі р-н)",
+  "en": "part of Dzitva (Lida district)"
+ },
+ "region": {
+  "ru": "Лидский уезд, Виленская губерния",
+  "be": "Лідскі павет, Віленская губерня",
+  "en": "Lida district, Vilnia governorate"
+ }
+}
