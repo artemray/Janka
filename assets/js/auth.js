@@ -37,7 +37,8 @@ const S = {
   verifySent: L3('Письмо для подтверждения отправлено на %.', 'Ліст для пацверджання адпраўлены на %.', 'A confirmation email has been sent to %.'),
   pickAva: L3('Выбрать картинку', 'Выбраць малюнак', 'Choose a picture'),
   sex: L3('Пол', 'Пол', 'Gender'), sexM: L3('Мужчина', 'Мужчына', 'Man'), sexF: L3('Женщина', 'Жанчына', 'Woman'),
-  avaRank: L3('Костюм — по сословию; с новым сословием сменится и он.', 'Касцюм — па саслоўі; з новым саслоўем зменіцца і ён.', 'The costume follows your estate and changes with it.'),
+  avaRank: L3('Картинки — в костюмах вашего сословия. С новым сословием можно будет выбрать новую.', 'Малюнкі — у касцюмах вашага саслоўя. З новым саслоўем можна будзе выбраць новы.', 'The pictures show the costume of your estate. With a new estate you can choose a new one.'),
+  avaNew: L3('У вас новое сословие — можно выбрать новую картинку. Пока не выберете, останется прежняя.', 'У вас новае саслоўе — можна выбраць новы малюнак. Пакуль не выбераце, застанецца ранейшы.', 'You have a new estate — you can choose a new picture. Until you do, the old one stays.'),
   avaGk: L3('У великого князя одна картинка.', 'У вялікага князя адзін малюнак.', 'The grand duke has a single picture.'),
   save: L3('Сохранить', 'Захаваць', 'Save'),
   saved: L3('Сохранено', 'Захавана', 'Saved'),
@@ -102,18 +103,23 @@ async function init() {
 /* аватар — фигурка в костюме своего сословия (решение автора 29.11.2026): img/ava/<сословие>-<пол><1–6>.webp
    (k — крестьяне, s — шляхта, st — староста, gk — великий князь, один); ростовая — img/ava/full/….
    Пол и вариант выбираются в аккаунте и хранятся в профиле входа (photoURL на наш файл); пока не выбраны — по UID.
-   Сословие — из ответа сервера, который кошелёк кладёт в sessionStorage; до него — крестьянин. */
-const AVA_N = 6, RK = { 'крестьянин': 'k', 'шляхтич': 's', 'староста': 'st', 'великий князь': 'gk' };
+   Сословие — из ответа сервера, который кошелёк кладёт в sessionStorage; до него — крестьянин.
+   Выбрать можно только костюм своего сословия (решение автора 29.11: новичок — из крестьян); выбранная картинка
+   хранится вместе с сословием и остаётся после повышения, пока человек не выберет новую (в аккаунте — подсказка).
+   Сословие ниже нынешнего (после понижения) не показывается — тогда костюм нынешнего сословия с тем же номером. */
+const AVA_N = 6, RK = { 'крестьянин': 'k', 'шляхтич': 's', 'староста': 'st', 'великий князь': 'gk' }, ORD = { k: 0, s: 1, st: 2, gk: 3 };
 const myRank = (u) => { try { const c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'); return (c && c.m && c.m.rank) || 'крестьянин'; } catch (e) { return 'крестьянин'; } };
 function avaPick(u) {
-  const m = /img\/ava\/[a-z]+-([mf])(\d)\.webp/.exec(u.photoURL || '');
-  if (m) return { sex: m[1], n: Math.min(+m[2], AVA_N) || 1, set: true };
+  const m = /img\/ava\/([a-z]+)-([mf])(\d)\.webp/.exec(u.photoURL || '');
+  if (m) return { rk: m[1] in ORD ? m[1] : 'k', sex: m[2], n: Math.min(+m[3], AVA_N) || 1, set: true };
   let h = 0; for (const c of u.uid || '') h = (h * 31 + c.charCodeAt(0)) >>> 0;
   return { sex: h % 2 ? 'f' : 'm', n: (h >> 1) % AVA_N + 1, set: false };
 }
 function avaId(u, p) {
-  p = p || avaPick(u); const rk = RK[myRank(u)] || 'k';
-  return rk === 'gk' ? 'gk-m1' : `${rk}-${p.sex}${p.n}`;
+  p = p || avaPick(u); const now = RK[myRank(u)] || 'k';
+  if (now === 'gk') return 'gk-m1';
+  const rk = p.set && p.rk && ORD[p.rk] <= ORD[now] ? p.rk : now;   /* выбранный костюм — пока не выбран новый */
+  return `${rk}-${p.sex}${p.n}`;
 }
 const avaUrl = (u, p) => `img/ava/${avaId(u, p)}.webp`;
 const avaFull = (u) => `img/ava/full/${avaId(u)}.webp`;
@@ -123,7 +129,7 @@ const firstName = (u) => (u.displayName || u.email.split('@')[0]).split(/\s+/)[0
 /* выбор аватарки: пол и один из вариантов костюма своего сословия */
 /* пол — строкой «Пол» в карточке аккаунта (всегда видно), картинка — по щелчку на аватарку */
 async function saveAva(u, p, close) {
-  const rk = RK[myRank(u)] || 'k';
+  const now = RK[myRank(u)] || 'k', rk = p.rk && ORD[p.rk] <= ORD[now] ? p.rk : now;
   try { await A.updateProfile(u, { photoURL: avaAbs(`${rk === 'gk' ? 'k' : rk}-${p.sex}${p.n}`) }); } catch (e) { return; }
   const ph = document.querySelector('.acct-ph'); if (ph) ph.src = avaUrl(u);
   window.JankaUser = { ava: avaUrl(u), full: avaFull(u), uid: u.uid };
@@ -135,16 +141,18 @@ function drawSex(u) {
   const box = document.querySelector('.acct-sex'); if (!box) return;
   const cur = avaPick(u), sex = cur.set ? cur.sex : '';
   box.innerHTML = `<div class="ava-sex" role="group">${[['m', S.sexM], ['f', S.sexF]].map(([k, n]) => `<button type="button" data-sex="${k}" aria-pressed="${k === sex}">${esc(n)}</button>`).join('')}</div>`;
-  box.querySelectorAll('[data-sex]').forEach((b) => b.addEventListener('click', () => saveAva(u, { sex: b.dataset.sex, n: cur.n })));
+  box.querySelectorAll('[data-sex]').forEach((b) => b.addEventListener('click', () => saveAva(u, { sex: b.dataset.sex, n: cur.n, rk: cur.set ? cur.rk : '' })));
 }
 function drawPick(u) {
   const pk = document.querySelector('.ava-pick'); if (!pk) return;
-  const cur = avaPick(u), sex = cur.sex, gk = RK[myRank(u)] === 'gk';
+  const cur = avaPick(u), sex = cur.sex, now = RK[myRank(u)] || 'k', gk = now === 'gk';
+  const old = !gk && cur.set && ORD[cur.rk] < ORD[now];   /* сословие выросло, картинка ещё прежняя */
   pk.innerHTML = `<p>${esc(S.pickAva)}</p>
     <div class="ava-vars">${gk ? `<button type="button" data-n="1" aria-pressed="true"><img src="img/ava/gk-m1.webp" alt=""></button>`
-      : Array.from({ length: AVA_N }, (_, i) => `<button type="button" data-n="${i + 1}" aria-pressed="${cur.set && cur.sex === sex && cur.n === i + 1}"><img src="${avaUrl(u, { sex, n: i + 1 })}" alt=""></button>`).join('')}</div>
-    <p class="ava-note">${esc(gk ? S.avaGk : S.avaRank)}</p>`;
-  pk.querySelectorAll('[data-n]').forEach((b) => b.addEventListener('click', () => saveAva(u, { sex, n: gk ? cur.n : +b.dataset.n }, true)));
+      : Array.from({ length: AVA_N }, (_, i) => `<button type="button" data-n="${i + 1}" aria-pressed="${!old && cur.set && cur.n === i + 1}"><img src="img/ava/${now}-${sex}${i + 1}.webp" alt=""></button>`).join('')}</div>
+    <p class="ava-note">${esc(gk ? S.avaGk : old ? S.avaNew : S.avaRank)}</p>`;
+  if (old) pk.hidden = false;
+  pk.querySelectorAll('[data-n]').forEach((b) => b.addEventListener('click', () => saveAva(u, { sex, n: gk ? cur.n : +b.dataset.n, rk: now }, true)));
 }
 
 function drawHead(u) {
