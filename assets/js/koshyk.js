@@ -1,5 +1,5 @@
 /* Кошелёк в аккаунте: монеты сайта и доступ (решение автора 28.11.2026).
-   1 злотый = 30 грошей, 1 талер = 8 злотых = 240 грошей. Внесённая правка — 1 грош; монеты за материалы,
+   1 злотый = 30 грошей, 1 талер = 8 злотых = 240 грошей. Внесённая правка — 1 грош; дедичу — 1 грош за 10 разобранных; монеты за материалы,
    работу и оплату начисляет составитель (лист «Операции» таблицы правок). Покупки — лист «Доступ».
    Всё считает сервер (Apps Script, window.JANKA_EDITS): браузер только показывает и просит купить. */
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
@@ -19,7 +19,7 @@ function money(gr, plain) {
 window.JankaMoney = money;
 
 const S = {
-  title: L3('Кошелёк', 'Кашалёк', 'Wallet'),
+  title: L3('Имущество', 'Маёмасць', 'Property'),
   bal: L3('На счету', 'На рахунку', 'Balance'),
   rate: L3('1 злотый = 30 грошей · 1 талер = 8 злотых', '1 злоты = 30 грошаў · 1 талер = 8 злотых', '1 złoty = 30 grosze · 1 thaler = 8 złote'),
   earn: L3('Как получить монеты', 'Як атрымаць манеты', 'How to earn coins'),
@@ -39,20 +39,22 @@ const S = {
   earnT: L3('Как получить монеты', 'Як атрымаць манеты', 'How to earn coins'),
   earnList: (p) => [
     L3(`${money(p.edit, 1)} — за каждую внесённую правку (кнопка ✎\uFE0E в строке записи)`, `${money(p.edit, 1)} — за кожную ўнесеную праўку (кнопка ✎\uFE0E у радку запісу)`, `${money(p.edit, 1)} for every accepted correction (the ✎\uFE0E button in a record row)`),
+    L3(`${money(p.review || 1, 1)} — дедичу или старосте за каждые 10 разобранных правок`, `${money(p.review || 1, 1)} — дзедзічу ці старасту за кожныя 10 разабраных правак`, `${money(p.review || 1, 1)} to a dziedzic or starosta for every 10 corrections reviewed`),
     L3('за сканы, индексы, работу над индексом или поддержку — начисляет составитель', 'за сканы, індэксы, працу над індэксам або падтрымку — налічвае складальнік', 'for scans, indexes, work on the index or support — credited by the compiler'),
   ],
   itemOffer: (p) => L3(`Храм или место навсегда — ${money(p.item, 1)}`, `Храм або месца назаўсёды — ${money(p.item, 1)}`, `A church or place for good — ${money(p.item, 1)}`),
   itemWhere: L3('покупается на его странице', 'купляецца на яго старонцы', 'bought on its page'),
   rankT: L3('Сословие', 'Саслоўе', 'Estate'),
   landsT: L3('Дедич в', 'Дзедзіч у', 'Dziedzic of'),
-  rankNote: (m) => (m.rank === 'князь' ? L3('правки вносятся в таблицу сразу', 'праўкі ўносяцца ў табліцу адразу', 'corrections go into the table at once')
+  rankNote: (m) => (m.rank === 'великий князь' ? L3('правки вносятся в таблицу сразу', 'праўкі ўносяцца ў табліцу адразу', 'corrections go into the table at once')
+    : m.rank === 'староста' ? L3('в вашем уезде и там, где вы дедич, правки вносятся сразу', 'у вашым павеце і там, дзе вы дзедзіч, праўкі ўносяцца адразу', 'in your district and where you are dziedzic, corrections go in at once')
     : m.rank === 'шляхтич' ? L3('там, где вы дедич, правки вносятся сразу', 'там, дзе вы дзедзіч, праўкі ўносяцца адразу', 'where you are dziedzic, corrections go in at once')
     : L3('правки идут на проверку', 'праўкі ідуць на праверку', 'corrections are reviewed')),
   hist: L3('История', 'Гісторыя', 'History'),
   bought: L3('куплено', 'набыта', 'bought'), month: L3('месяц ко всем записям', 'месяц да ўсіх запісаў', 'a month of all records'),
   load: L3('Загрузка…', 'Загрузка…', 'Loading…'),
-  err: L3('Кошелёк сейчас не загрузился. Попробуйте обновить страницу.', 'Кашалёк зараз не загрузіўся. Паспрабуйце абнавіць старонку.', 'The wallet could not be loaded. Please reload the page.'),
-  verify: L3('Кошелёк появится, когда вы подтвердите почту.', 'Кашалёк з’явіцца, калі вы пацвердзіце пошту.', 'The wallet will appear once you confirm your email.'),
+  err: L3('Имущество сейчас не загрузилось. Попробуйте обновить страницу.', 'Маёмасць зараз не загрузілася. Паспрабуйце абнавіць старонку.', 'Your property could not be loaded. Please reload the page.'),
+  verify: L3('Имущество появится, когда вы подтвердите почту.', 'Маёмасць з’явіцца, калі вы пацвердзіце пошту.', 'Your property will appear once you confirm your email.'),
   errBuy: { money: L3('Не хватает монет.', 'Не хапае манет.', 'Not enough coins.'), have: L3('Уже открыто.', 'Ужо адкрыта.', 'Already unlocked.') },
 };
 const fmtD = (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -96,25 +98,37 @@ function headCoins(m) {
     if (!o) return;
     try { sessionStorage.setItem('janka-owners2', JSON.stringify({ t: Date.now(), o })); } catch (e) {}
   }
-  const uid = o.owners[t], P = uid && o.people[uid];
-  if (!P) return;
+  const U = await loadUezd(), ut = U.m[t] ? 'u:' + U.m[t] : '';
+  const who = [['ded', o.owners[t]], ['star', ut && o.owners[ut]]].filter(([, uid]) => uid && o.people[uid]);
+  if (!who.length) return;
   for (let i = 0; i < 50 && !document.querySelector('#hero h1'); i++) await new Promise((r) => setTimeout(r, 200));
   const h = document.querySelector('#hero h1'); if (!h || h.parentNode.querySelector('.votchina')) return;
   await loadNames();
-  const tip = L3('Дедич (польск. dziedzic) — наследственный владелец имения или деревни в ВКЛ и Речи Посполитой, в отличие от посессора или арендатора, державших имение временно. На сайте дедич — тот, кто ведёт эту деревню или храм: его правки здесь вносятся без проверки.',
-    'Дзедзіч (польск. dziedzic) — спадчынны ўласнік маёнтка ці вёскі ў ВКЛ і Рэчы Паспалітай, у адрозненне ад пасэсара ці арандатара, якія трымалі маёнтак часова. На сайце дзедзіч — той, хто вядзе гэтую вёску ці храм: яго праўкі тут уносяцца без праверкі.',
-    'Dziedzic — the hereditary owner of an estate or village in the Grand Duchy of Lithuania and the Polish–Lithuanian Commonwealth, as opposed to a possessor or leaseholder who held it only for a time. On this site the dziedzic is the person who looks after this village or church: their corrections here go in without review.');
-  const since = P.since ? new Date(P.since + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
-  const p = document.createElement('p'); p.className = 'votchina';
-  p.innerHTML = `<span><span class="tip" tabindex="0" data-tip="${esc(tip)}">${esc(L3('Дедич', 'Дзедзіч', 'Dziedzic'))}</span>: <span class="ded" tabindex="0"><b>${esc(P.name)}</b>
+  const TIP = {
+    ded: [L3('Дедич', 'Дзедзіч', 'Dziedzic'), L3('Дедич (польск. dziedzic) — наследственный владелец имения или деревни в ВКЛ и Речи Посполитой, в отличие от посессора или арендатора, державших имение временно. На сайте дедич — тот, кто ведёт эту деревню или храм: его правки здесь вносятся без проверки.',
+      'Дзедзіч (польск. dziedzic) — спадчынны ўласнік маёнтка ці вёскі ў ВКЛ і Рэчы Паспалітай, у адрозненне ад пасэсара ці арандатара, якія трымалі маёнтак часова. На сайце дзедзіч — той, хто вядзе гэтую вёску ці храм: яго праўкі тут уносяцца без праверкі.',
+      'Dziedzic — the hereditary owner of an estate or village in the Grand Duchy of Lithuania and the Polish–Lithuanian Commonwealth, as opposed to a possessor or leaseholder who held it only for a time. On this site the dziedzic is the person who looks after this village or church: their corrections here go in without review.')],
+    star: [L3('Староста', 'Стараста', 'Starosta'), L3('Староста (гродский) — наместник великого князя в повете ВКЛ: управлял поветом от его имени и возглавлял гродский суд. На сайте староста держит целый уезд: его правки во всех храмах и деревнях уезда вносятся без проверки.',
+      'Стараста (гродскі) — намеснік вялікага князя ў павеце ВКЛ: кіраваў паветам ад яго імя і ўзначальваў гродскі суд. На сайце стараста трымае цэлы павет: яго праўкі ва ўсіх храмах і вёсках павета ўносяцца без праверкі.',
+      'Starosta (grodowy) — the grand duke’s governor of a district (powiat) in the Grand Duchy of Lithuania, who ran it on the ruler’s behalf and presided over the castle court. On this site the starosta holds a whole district: their corrections in all its churches and villages go in without review.')],
+  };
+  const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
+  const part = ([kind, uid]) => {
+    const P = o.people[uid], uz = P.lands.filter((x) => x[0] === 'u'), dd = P.lands.filter((x) => x[0] !== 'u');
+    return `<span><span class="tip" tabindex="0" data-tip="${esc(TIP[kind][1])}">${esc(TIP[kind][0])}</span>: <span class="ded" tabindex="0"><b>${esc(P.name)}</b>
     <span class="ded-card" role="tooltip">
       <span class="ded-h"><b>${esc(P.name)}</b> · ${esc(rankName(P.rank))}</span>
-      <span class="ded-row">${esc(L3('Дедич в', 'Дзедзіч у', 'Dziedzic of'))}: ${P.lands.map(itemLink).join(', ')}</span>
-      <span class="ded-row">${esc(L3('Внесено правок', 'Унесена правак', 'Corrections accepted'))}: <b>${P.accepted}</b>${since ? ` · ${esc(L3('на сайте с', 'на сайце з', 'on the site since'))} ${esc(since)}` : ''}</span>
-      <button type="button" class="btn-line ded-write"><i class="pis-i" aria-hidden="true"></i>${esc(L3('Написать', 'Напісаць', 'Write'))}</button>
+      ${uz.length ? `<span class="ded-row">${esc(L3('Староста', 'Стараста', 'Starosta of'))}: ${uz.map(itemLink).join(', ')}</span>` : ''}
+      ${dd.length ? `<span class="ded-row">${esc(L3('Дедич в', 'Дзедзіч у', 'Dziedzic of'))}: ${dd.map(itemLink).join(', ')}</span>` : ''}
+      <span class="ded-row">${esc(L3('Внесено правок', 'Унесена правак', 'Corrections accepted'))}: <b>${P.accepted}</b>${P.since ? ` · ${esc(L3('на сайте с', 'на сайце з', 'on the site since'))} ${esc(fmt(P.since))}` : ''}</span>
+      <button type="button" class="btn-line ded-write" data-uid="${esc(uid)}"><i class="pis-i" aria-hidden="true"></i>${esc(L3('Написать', 'Напісаць', 'Write'))}</button>
     </span></span></span>`;
+  };
+  const p = document.createElement('p'); p.className = 'votchina';
+  p.innerHTML = who.map(part).join('<span class="votchina-sep"> · </span>');
   h.parentNode.appendChild(p);
-  p.querySelector('.ded-write').addEventListener('click', (e) => { e.preventDefault(); if (window.JankaWrite) window.JankaWrite(uid, P.name); else if (window.JankaLogin) window.JankaLogin(); });
+  p.querySelectorAll('.ded-write').forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); const uid = b.dataset.uid;
+    if (window.JankaWrite) window.JankaWrite(uid, o.people[uid].name); else if (window.JankaLogin) window.JankaLogin(); }));
 })();
 
 (async function () {
@@ -130,6 +144,7 @@ function headCoins(m) {
     try {
       const [m] = await Promise.all([getMe(u.uid, !!box), box ? loadNames() : null]);
       headCoins(m); if (box) { draw(box, m); if (location.hash === '#wallet') box.scrollIntoView({ block: 'start' }); }
+      else document.dispatchEvent(new CustomEvent('janka-me', { detail: m }));
     } catch (e) { console.error('wallet', e); if (box) box.querySelector('.mem-none').textContent = S.err; }
   });
 })();
@@ -138,26 +153,31 @@ function headCoins(m) {
 const NAMES = {};
 async function loadNames() {
   try {
+    const U = await loadUezd(); Object.entries(U.u).forEach(([k, n]) => { NAMES['u:' + k] = n; });
     const [p, v] = await Promise.all(['data/places.json', 'data/villages.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => r.json())));
     p.forEach((x) => { NAMES['p:' + x.id] = x.name; }); v.forEach((x) => { NAMES['v:' + x.id] = x.name; });
   } catch (e) {}
 }
 const nameOf = (w) => { const n = NAMES[w]; return n ? n[LANG] || n.ru : w.slice(2); };
 function itemLink(w) {
+  if (w[0] === 'u') return esc(nameOf(w));
   return `<a href="${w[0] === 'p' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(w.slice(2))}">${esc(nameOf(w))}</a>`;
 }
 function draw(box, m) {
   const p = m.prices, need = p.month - m.balance;
   headCoins(m);
   try { sessionStorage.setItem('janka-me-' + ctx.auth.currentUser.uid, JSON.stringify({ t: Date.now(), m })); } catch (e) {}
+  document.dispatchEvent(new CustomEvent('janka-me', { detail: m }));
   box.innerHTML = `<section class="acct-card mem-acc wal" id="wallet">
-    <div class="wal-head"><h2><img class="wal-bag" src="img/coins/kashalok.webp" alt="">${esc(S.title)}</h2>${m.rank === 'князь' ? `<a class="btn-line wal-adm" href="admin.html">${esc(L3('Управление →', 'Кіраванне →', 'Management →'))}</a>` : ''}</div>
+    <div class="wal-head"><h2><img class="wal-bag" src="img/coins/kashalok.webp" alt="">${esc(S.title)}</h2>${m.rank === 'великий князь' || (m.lands && m.lands.length) ? `<a class="btn-line wal-adm" href="admin.html">${esc(L3('Управление владением', 'Кіраванне ўладаннем', 'Managing your lands'))}</a>` : ''}</div>
     <dl class="acct-dl">
       ${m.rank ? `<dt>${esc(S.rankT)}</dt><dd><span class="wal-rank">${esc(rankName(m.rank))}</span>${S.rankNote(m) ? ` <span class="mem-none">· ${esc(S.rankNote(m))}</span>` : ''}</dd>` : ''}
-      ${m.lands && m.lands.length ? `<dt>${esc(S.landsT)}</dt><dd>${m.lands.map(itemLink).join(', ')}</dd>` : ''}
+      ${(m.lands || []).some((x) => x[0] === 'u') ? `<dt>${esc(L3('Уезд', 'Павет', 'District'))}</dt><dd>${m.lands.filter((x) => x[0] === 'u').map(itemLink).join(', ')}</dd>` : ''}
+      ${(m.lands || []).some((x) => x[0] !== 'u') ? `<dt>${esc(S.landsT)}</dt><dd>${m.lands.filter((x) => x[0] !== 'u').map(itemLink).join(', ')}</dd>` : ''}
       <dt>${esc(S.bal)}</dt><dd>${money(m.balance)}</dd>
       <dt>${esc(S.access)}</dt><dd>${esc(m.all ? S.allTill(fmtD(m.all)) : S.allNo)}${m.items.length ? `<br>${esc(S.items)} ${m.items.map(itemLink).join(', ')}` : ''}</dd>
       <dt>${esc(S.editsT)}</dt><dd class="nowrap">${esc(S.edits(m.edits))}</dd>
+      ${m.reviewed || (m.lands && m.lands.length) ? `<dt>${esc(L3('Разобрано', 'Разабрана', 'Reviewed'))}</dt><dd><a href="admin.html#razbor">${m.reviewed | 0}</a> <span class="mem-none">· ${esc(L3('до следующего гроша', 'да наступнага гроша', 'to the next grosz'))} — ${10 - ((m.reviewed | 0) % 10)}</span></dd>` : ''}
     </dl>
     <p class="wal-offer">${esc(S.buyMonth(p))}</p>
     <div class="acct-act wal-buy"><button type="button" class="btn-line" data-buy="month"${need > 0 ? ' disabled' : ''}>${esc(m.all ? S.extend : S.buy)}</button>${need > 0 ? `<span class="mem-none">${esc(S.short(money(need, 1)))}</span>` : ''}</div>

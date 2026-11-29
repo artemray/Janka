@@ -3,15 +3,20 @@
    Deploy → Manage deployments → ✎ (Edit) → Version: New version → Deploy (адрес …/exec не меняется).
    Основные таблицы приходов скрипт не трогает. Всё — только для вошедших на сайт с подтверждённой почтой.
 
-   Сословия (лист «Люди», колонка F): «князь» (составитель) и «шляхтич» назначаются вручную. Владения дедича — колонка G («p:<приход>, v:<место>»).
-   Правки князя (везде) и шляхтича (только там, где он дедич) скрипт вносит в таблицу записи сразу
+   Сословия (лист «Люди», колонка F): «великий князь» (составитель), «староста» (держит уезд), «шляхтич» (дедич деревень
+   и храмов); пусто — крестьянин. Назначает великий князь на странице «Управление». Владения — колонка G:
+   «p:<приход>, v:<место>» у шляхтича, «u:<уезд>» у старосты (уезд храма или места — data/uezd-map.json сайта).
+   Правки великого князя (везде), старосты (в своём уезде) и шляхтича (там, где он дедич) скрипт вносит в таблицу записи сразу
    (лист, строка по ID, колонка по названию; только если в ячейке всё ещё «Было»), статус «внесено». Если внести
    нельзя (нет такого ID/колонки, значение уже другое) — правка остаётся «новой» с пояснением, как у всех.
    Остальные — «крестьянин», их правки идут на разбор.
+   Разбор: дедич видит в аккаунте новые чужие правки своих деревень и храмов (action queue) и вносит, отклоняет или
+   передаёт их составителю (action review); староста — в своём уезде, великий князь — все. Кто разобрал — колонка O «Рассмотрел (UID)» листа «Правки».
+   За каждые 10 внесённых или отклонённых им правок дедичу — «за 10 разборов» грошей (лист «Цены», по умолчанию 1).
    Листы: «Правки» (приём правок), «Операции» (ручные начисления/списания в грошах: деньги, материалы, работа),
    «Доступ» (покупки: «всё» до даты или «p:<храм>» / «v:<место>» навсегда), «Цены», «Люди» (кто заходил).
    Деньги сайта: 1 злотый = 30 грошей, 1 таллер = 8 злотых = 240 грошей.
-   Баланс = внесённые правки × «за правку» + сумма «Операций» − сумма «Доступа». */
+   Баланс = внесённые правки × «за правку» + ⌊разобранные / 10⌋ × «за 10 разборов» + сумма «Операций» − сумма «Доступа». */
 const API_KEY = 'AIzaSyCVMWVxnbK3tp2t93Sx1rJW3I_VGOvt8Po';   // ключ Firebase сайта (не секретный)
 const PER_HOUR = 40;                                          // не больше 40 правок в час от одного человека
 
@@ -26,8 +31,10 @@ function doPost(e) {
     if (act === 'me') { seen(u); return out(me(u)); }
     if (act === 'buy') return out(buy(d, u));
     if (act === 'notify') return out(notify(d, u));
+    if (act === 'queue') return out(queue(u));
+    if (act === 'review') return out(review(d, u));
     if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands') {          // «Управление» — только князь
-      if (rank(u.localId) !== 'князь') return out({ ok: false, err: 'forbidden' });
+      if (rank(u.localId) !== GK) return out({ ok: false, err: 'forbidden' });
       if (act === 'setRank') return out(setRank(d));
       if (act === 'credit') return out(credit(d, u));
       if (act === 'setLands') return out(setLands(d));
@@ -40,6 +47,7 @@ function doPost(e) {
 const ss = () => SpreadsheetApp.getActive();
 const rows = (name) => { const sh = ss().getSheetByName(name); const v = sh.getDataRange().getValues(); return v.slice(1); };
 const s = (v, m) => String(v == null ? '' : v).slice(0, m);
+const fd = (v) => (v instanceof Date ? Utilities.formatDate(v, 'GMT', 'yyyy-MM-dd') : String(v || ''));
 const safe = (r) => r.map((v) => (typeof v === 'string' && /^[=+\-@]/.test(v) ? "'" + v : v));
 function append(name, list) { const sh = ss().getSheetByName(name); sh.getRange(sh.getLastRow() + 1, 1, list.length, list[0].length).setValues(list.map(safe)); }
 const who = (u) => [u.displayName || '', u.email || ''].filter(Boolean).join(' · ');
@@ -71,41 +79,53 @@ function addEdit(d, u) {
   return { ok: true, applied, queued: list.length - applied };
 }
 
-/* сословие: князь / шляхтич — из листа «Люди» (колонка F; старые «составитель» / «доверенный» тоже понимаются); иначе крестьянин */
+/* сословие — из листа «Люди» (колонка F); старые «князь», «составитель», «доверенный» тоже понимаются; иначе крестьянин */
+const GK = 'великий князь';
+function normRank(v) { v = String(v || '').trim(); return v === GK || v === 'князь' || v === 'составитель' ? GK : v === 'староста' ? 'староста' : v === 'шляхтич' || v === 'доверенный' ? 'шляхтич' : 'крестьянин'; }
 function rank(uid) {
   const c = CacheService.getScriptCache(), hit = c.get('r_' + uid); if (hit !== null) return hit;
   const r = rows('Люди').find((x) => String(x[0]) === uid);
-  const v = r ? String(r[5] || '').trim() : '';
-  let out_ = v === 'князь' || v === 'составитель' ? 'князь' : v === 'шляхтич' || v === 'доверенный' ? 'шляхтич' : '';
-  if (!out_) out_ = 'крестьянин';
+  const out_ = normRank(r ? r[5] : '');
   c.put('r_' + uid, out_, 300);
   return out_;
 }
-const role = (uid) => { const r = rank(uid); return r === 'князь' || r === 'шляхтич' ? r : ''; };
+const role = (uid) => { const r = rank(uid); return r === 'крестьянин' ? '' : r; };
+/* уезд каждого храма и места: {«p:<храм>»|«v:<место>»: <id уезда>} — с сайта, кэш на 6 часов */
+function uezdOf(target) {
+  const c = CacheService.getScriptCache(); let m = c.get('umap');
+  if (!m) {
+    try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/data/uezd-map.json', { muteHttpExceptions: true });
+      m = r.getResponseCode() === 200 ? JSON.stringify(JSON.parse(r.getContentText()).m) : '{}'; } catch (e) { m = '{}'; }
+    try { c.put('umap', m, 21600); } catch (e) {}
+  }
+  const u = JSON.parse(m)[target]; return u ? 'u:' + u : '';
+}
+/* держит ли человек это место: шляхтич — как дедич; староста — ещё и всё в своём уезде */
+function covers(uid, r, my, target) { return !!target && (my.indexOf(target) >= 0 || (r === 'староста' && my.indexOf(uezdOf(target)) >= 0)); }
 /* владения дедича: колонка G листа «Люди» — «p:<приход>, v:<место>» через запятую; у места один владелец */
 function lands(uid) { const r = rows('Люди').find((x) => String(x[0]) === uid); return r ? String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean) : []; }
 function pageTarget(page) { const m = /[?&]([pv])=([a-z0-9-]+)/.exec(String(page || '')); return m ? m[1] + ':' + m[2] : ''; }
-/* править сразу: князь — везде; шляхтич — только там, где он дедич */
-function canApply(uid, target) { const r = rank(uid); return r === 'князь' || (r === 'шляхтич' && !!target && lands(uid).indexOf(target) >= 0); }
+/* править сразу: великий князь — везде; староста — в своём уезде (и где он дедич); шляхтич — там, где он дедич */
+function canApply(uid, target) { const r = rank(uid); return r === GK || ((r === 'шляхтич' || r === 'староста') && covers(uid, r, lands(uid), target)); }
 function owners() {
   const c = CacheService.getScriptCache(), hit = c.get('owners2'); if (hit) return JSON.parse(hit);
   const o = {}, people = {}, acc = {};
   rows('Правки').forEach((r) => { if (String(r[1]).trim() === 'внесено') acc[String(r[11])] = (acc[String(r[11])] || 0) + 1; });
-  rows('Люди').forEach((r) => { const st = String(r[5]).trim(); if (st !== 'шляхтич' && st !== 'князь') return;
+  rows('Люди').forEach((r) => { const st = normRank(r[5]); if (st === 'крестьянин') return;
     const uid = String(r[0]), ls = String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean);
     if (!ls.length) return;
     ls.forEach((t) => { o[t] = uid; });
-    people[uid] = { name: String(r[1] || '').slice(0, 80), rank: st === 'составитель' ? 'князь' : st, lands: ls, accepted: acc[uid] || 0,
+    people[uid] = { name: String(r[1] || '').slice(0, 80), rank: st, lands: ls, accepted: acc[uid] || 0,
       since: r[3] instanceof Date ? Utilities.formatDate(r[3], 'GMT', 'yyyy-MM-dd') : '' };
   });
   const res = { ok: true, owners: o, people }; c.put('owners2', JSON.stringify(res), 300); return res;
 }
 function setLands(d) {
-  const uid = s(d.uid, 60), want = (Array.isArray(d.lands) ? d.lands : []).map((x) => s(x, 120)).filter((x) => /^[pv]:[a-z0-9-]+$/.test(x));
+  const uid = s(d.uid, 60), want = (Array.isArray(d.lands) ? d.lands : []).map((x) => s(x, 120)).filter((x) => /^[pvu]:[a-z0-9-]+$/.test(x));
   const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 7).getValues();
   const i = v.findIndex((x) => String(x[0]) === uid);
   if (i < 1) return { ok: false, err: 'nouser' };
-  for (let j = 1; j < v.length; j++) {                                    // у места один дедич
+  for (let j = 1; j < v.length; j++) {                                    // у места один дедич, у уезда один староста
     if (j === i) continue;
     const busy = String(v[j][6] || '').split(',').map((x) => x.trim()).filter((x) => want.indexOf(x) >= 0);
     if (busy.length) return { ok: false, err: 'taken', who: String(v[j][1] || v[j][2]), what: busy };
@@ -129,23 +149,23 @@ function notify(d, u) {
   return { ok: true };
 }
 
-/* ---------- «Управление» (admin.html), только для князя ---------- */
+/* ---------- «Управление» (admin.html), только для великого князя ---------- */
 function admin() {
   const p = prices(), now = new Date();
   const E = rows('Правки'), O = rows('Операции'), A = rows('Доступ');
   const per = {};
-  const get = (uid) => (per[uid] = per[uid] || { accepted: 0, pending: 0, rejected: 0, ops: 0, spent: 0 });
+  const get = (uid) => (per[uid] = per[uid] || { accepted: 0, pending: 0, rejected: 0, ops: 0, spent: 0, reviewed: 0 });
   E.forEach((r) => { const st = String(r[1]).trim(), x = get(String(r[11]));
-    if (st === 'внесено') x.accepted++; else if (st === 'отклонено') x.rejected++; else x.pending++; });
+    if (st === 'внесено') x.accepted++; else if (st === 'отклонено') x.rejected++; else x.pending++;
+    if (r[14]) get(String(r[14])).reviewed++; });
   O.forEach((r) => { get(String(r[1])).ops += parseInt(r[3], 10) || 0; });
   A.forEach((r) => { get(String(r[1])).spent += parseInt(r[5], 10) || 0; });
-  const fd = (v) => (v instanceof Date ? Utilities.formatDate(v, 'GMT', 'yyyy-MM-dd') : String(v || ''));
   const people = rows('Люди').filter((r) => r[0]).map((r) => { const x = get(String(r[0]));
-    const st = String(r[5] || '').trim();
     return { uid: String(r[0]), name: String(r[1]), email: String(r[2]), first: fd(r[3]), last: fd(r[4]),
-      rank: st === 'князь' || st === 'составитель' ? 'князь' : st === 'шляхтич' || st === 'доверенный' ? 'шляхтич' : 'крестьянин',
+      rank: normRank(r[5]),
       lands: String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean),
-      accepted: x.accepted, pending: x.pending, rejected: x.rejected, balance: x.accepted * p.edit + x.ops - x.spent };
+      accepted: x.accepted, pending: x.pending, rejected: x.rejected, reviewed: x.reviewed,
+      balance: x.accepted * p.edit + Math.floor(x.reviewed / 10) * p.review + x.ops - x.spent };
   }).sort((a, b) => (b.last > a.last ? 1 : -1));
   const cnt = { 'новая': 0, 'внести': 0, 'сомнительно': 0, 'внесено': 0, 'отклонено': 0 };
   E.forEach((r) => { const st = String(r[1]).trim() || 'новая'; cnt[st] = (cnt[st] || 0) + 1; });
@@ -154,11 +174,11 @@ function admin() {
   return { ok: true, people, edits: cnt, recent, prices: p, editsUrl: SpreadsheetApp.getActive().getUrl() };
 }
 function setRank(d) {
-  const uid = s(d.uid, 60), r = d.rank === 'шляхтич' ? 'шляхтич' : '';
+  const uid = s(d.uid, 60), r = d.rank === 'шляхтич' || d.rank === 'староста' ? d.rank : '';
   const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 6).getValues();
   const i = v.findIndex((x) => String(x[0]) === uid);
   if (i < 1) return { ok: false, err: 'nouser' };
-  if (String(v[i][5]).trim() === 'князь') return { ok: false, err: 'prince' };
+  if (normRank(v[i][5]) === GK) return { ok: false, err: 'prince' };
   sh.getRange(i + 1, 6).setValue(r);
   CacheService.getScriptCache().remove('r_' + uid);
   return admin();
@@ -168,8 +188,56 @@ function credit(d, u) {
   if (!uid || !coins || Math.abs(coins) > 100000 || why.length < 2) return { ok: false, err: 'data' };
   const r = rows('Люди').find((x) => String(x[0]) === uid);
   if (!r) return { ok: false, err: 'nouser' };
-  append('Операции', [[new Date(), uid, [r[1], r[2]].filter(String).join(' · '), coins, why, u.displayName || 'князь']]);
+  append('Операции', [[new Date(), uid, [r[1], r[2]].filter(String).join(' · '), coins, why, u.displayName || GK]]);
   return admin();
+}
+
+/* ---------- разбор правок дедичем (и князем) ---------- */
+const rowKey = (r) => [r[0] instanceof Date ? r[0].getTime() : String(r[0]), r[3], r[6], r[11]].join('|');
+function reviewer(u) { const r = rank(u.localId), my = lands(u.localId); return r === GK ? { all: true, my, r } : (r === 'шляхтич' || r === 'староста') && my.length ? { all: false, my, r } : null; }
+function queue(u) {
+  const R = reviewer(u); if (!R) return { ok: false, err: 'forbidden' };
+  const v = ss().getSheetByName('Правки').getDataRange().getValues(), list = [];
+  let reviewed = 0;
+  for (let i = 1; i < v.length; i++) if (String(v[i][14]) === u.localId) reviewed++;
+  for (let i = v.length - 1; i >= 1 && list.length < 100; i--) {
+    const r = v[i], st = String(r[1]).trim() || 'новая', t = pageTarget(r[2]);
+    if (st !== 'новая' || String(r[11]) === u.localId || !(R.all || covers(u.localId, R.r, R.my, t))) continue;
+    list.push({ row: i + 1, key: rowKey(r), date: fd(r[0]), target: t, page: String(r[2]), recId: String(r[3]), sheet: String(r[4]), table: String(r[5]),
+      col: String(r[6]), old: String(r[7]), now: String(r[8]), why: String(r[9]), who: String(r[10]), note: String(r[13] || '') });
+  }
+  return { ok: true, list, reviewed, all: R.all, lands: R.my, prices: prices() };
+}
+function review(d, u) {
+  const R = reviewer(u); if (!R) return { ok: false, err: 'forbidden' };
+  const verdict = String(d.verdict || ''); if (['accept', 'reject', 'pass'].indexOf(verdict) < 0) return { ok: false, err: 'data' };
+  const why = s(d.why, 500), nm = s(u.displayName || u.email, 80), day = Utilities.formatDate(new Date(), 'GMT', 'yyyy-MM-dd');
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    const sh = ss().getSheetByName('Правки'), v = sh.getDataRange().getValues();
+    let i = (parseInt(d.row, 10) || 0) - 1;
+    if (!(i >= 1 && v[i] && rowKey(v[i]) === String(d.key))) i = v.findIndex((r, j) => j > 0 && rowKey(r) === String(d.key));
+    if (i < 1) return { ok: false, err: 'gone' };
+    const r = v[i];
+    if ((String(r[1]).trim() || 'новая') !== 'новая') return { ok: false, err: 'done', status: String(r[1]) };
+    if (String(r[11]) === u.localId) return { ok: false, err: 'own' };
+    if (!(R.all || covers(u.localId, R.r, R.my, pageTarget(r[2])))) return { ok: false, err: 'forbidden' };
+    let st, note, by = u.localId;
+    if (verdict === 'accept') {
+      if (!String(r[6]).trim()) return { ok: false, err: 'nocol' };
+      const val = d.value != null ? s(d.value, 1000) : String(r[8]);
+      const res = applyEdit(r[5], r[4], r[3], r[6], r[7], val);
+      if (res !== true) return { ok: false, err: 'apply', msg: res };
+      st = 'внесено'; note = 'принято: ' + nm + ', ' + day + (val !== String(r[8]) ? '; внесено «' + val + '»' : '') + (why ? '; ' + why : '');
+      if (val !== String(r[8])) sh.getRange(i + 1, 9).setValue(/^[=+\-@]/.test(val) ? "'" + val : val);
+    } else if (verdict === 'reject') { st = 'отклонено'; note = 'отклонено: ' + nm + ', ' + day + (why ? '; ' + why : ''); }
+    else { st = 'сомнительно'; by = ''; note = 'передано составителю: ' + nm + ', ' + day + (why ? '; ' + why : ''); }
+    if (!String(sh.getRange(1, 15).getValue())) sh.getRange(1, 15).setValue('Рассмотрел (UID)');
+    sh.getRange(i + 1, 2).setValue(st);
+    sh.getRange(i + 1, 14, 1, 2).setValues([[note, by]]);
+    CacheService.getScriptCache().remove('owners2');
+    return { ok: true, status: st };
+  } finally { lock.releaseLock(); }
 }
 
 /* внести одну правку в таблицу записи: лист → строка с этим ID → колонка «Поле»; только если там всё ещё «Было» */
@@ -186,31 +254,34 @@ function applyEdit(url, sheetName, recId, col, oldV, newV) {
   const cell = sh.getRange(2, idCol, Math.max(sh.getLastRow() - 1, 1), 1).createTextFinder(String(recId)).matchEntireCell(true).findNext();
   if (!cell) return 'нет записи ' + recId;
   const target = sh.getRange(cell.getRow(), fCol);
-  if (String(target.getDisplayValue()).trim() !== String(oldV || '').trim()) return 'в ячейке уже другое значение';
+  const now_ = String(target.getDisplayValue()).trim();
+  if (now_ === String(newV || '').trim()) return true;                    // уже стоит предложенное
+  if (now_ !== String(oldV || '').trim()) return 'в ячейке уже другое значение';
   target.setValue(/^[=+\-@]/.test(String(newV)) ? "'" + newV : String(newV));
   return true;
 }
 
 function prices() {
-  const p = { month: 30, item: 60, edit: 1 };
+  const p = { month: 30, item: 60, edit: 1, review: 1 };
   rows('Цены').forEach((r) => { const k = String(r[0]).trim(), v = Math.max(0, parseInt(r[1], 10) || 0);
-    if (k === 'месяц') p.month = v; else if (k === 'храм или место') p.item = v; else if (k === 'за правку') p.edit = v; });
+    if (k === 'месяц') p.month = v; else if (k === 'храм или место') p.item = v; else if (k === 'за правку') p.edit = v; else if (k === 'за 10 разборов') p.review = v; });
   return p;
 }
 
 function wallet(uid) {
   const p = prices();
   const ed = { new: 0, accepted: 0, doubt: 0, rejected: 0 };
-  rows('Правки').forEach((r) => { if (String(r[11]) !== uid) return; const st = String(r[1]).trim();
+  let reviewed = 0;
+  rows('Правки').forEach((r) => { if (String(r[14]) === uid) reviewed++; if (String(r[11]) !== uid) return; const st = String(r[1]).trim();
     if (st === 'внесено') ed.accepted++; else if (st === 'отклонено') ed.rejected++; else if (st === 'сомнительно') ed.doubt++; else ed.new++; });
   const ops = rows('Операции').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], coins: parseInt(r[3], 10) || 0, why: String(r[4]) }));
   const acc = rows('Доступ').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], what: String(r[3]), until: r[4] || null, coins: parseInt(r[5], 10) || 0 }));
-  const earned = ed.accepted * p.edit, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);
+  const earned = ed.accepted * p.edit + Math.floor(reviewed / 10) * p.review, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);
   const now = new Date();
   let allUntil = null; const items = [];
   acc.forEach((a) => { if (a.what === 'всё') { const t = a.until ? new Date(a.until) : null; if (t && t > now && (!allUntil || t > allUntil)) allUntil = t; }
     else if (!a.until || new Date(a.until) > now) items.push(a.what); });
-  return { p, ed, ops, acc, earned, balance: earned + opsSum - spent, allUntil, items };
+  return { p, ed, ops, acc, reviewed, earned, balance: earned + opsSum - spent, allUntil, items };
 }
 
 function me(u) {
@@ -219,7 +290,7 @@ function me(u) {
     .concat(w.acc.map((a) => ({ date: a.date, coins: -a.coins, why: a.what === 'всё' ? 'buy:month' : 'buy:' + a.what })))
     .sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 30)
     .map((h) => ({ date: Utilities.formatDate(new Date(h.date), 'GMT', 'yyyy-MM-dd'), coins: h.coins, why: h.why }));
-  return { ok: true, role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
+  return { ok: true, role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
 }
 
 function buy(d, u) {

@@ -69,4 +69,5 @@ json.dump(out, open(R + 'data/added.json', 'w', encoding='utf-8'), ensure_ascii=
 print(len(out)); [print(x['date'][:16], x['title']['ru'], '|', x['code']['ru']) for x in out[:6]]
 
 # указатель документов мест для поиска (один файл вместо ~190 JSON мест)
-import subprocess, sys; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'poisk_index.py')])
+import subprocess, sys
+for t in ('poisk_index.py', 'uezdy.py'): subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), t)])

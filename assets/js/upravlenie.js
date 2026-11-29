@@ -1,4 +1,4 @@
-/* «Управление» (admin.html) — только для князя (сословие в листе «Люди» таблицы правок; проверяет сервер).
+/* «Управление» (admin.html) — для великого князя; дедич и староста видят здесь только разбор («Управление владением») (сословие в листе «Люди» таблицы правок; проверяет сервер).
    Люди и сословия, начисление монет, правки, воспоминания (vosp.js → #adm-mem), посещения (GoatCounter).
    Данные — Apps Script (window.JANKA_EDITS): action admin / setRank / credit. */
 let ctx;
@@ -9,19 +9,20 @@ async function api(action, extra) {
     body: JSON.stringify(Object.assign({ action, token: await ctx.auth.currentUser.getIdToken() }, extra || {})) });
   return r.json();
 }
-const fmtD = (iso) => (iso ? new Date(iso + 'T12:00:00Z').toLocaleDateString('ru-RU', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
+const fmtD = (iso) => (iso ? new Date(iso + 'T12:00:00Z').toLocaleDateString('ru-RU', { day: '2-digit', month: '2-digit', year: '2-digit' }) : '');
 /* названия храмов и мест для владений дедичей */
-let NAMES = {};
+let NAMES = {}, UZ = { u: {}, m: {} };
 async function loadNames() {
   if (Object.keys(NAMES).length) return;
   try {
     const [p, v] = await Promise.all(['data/places.json', 'data/villages.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => r.json())));
     p.forEach((x) => { NAMES['p:' + x.id] = (x.name.ru || '') + ' (храм)'; });
     v.filter((x) => x.page !== false).forEach((x) => { NAMES['v:' + x.id] = x.name.ru || x.id; });
+    UZ = await loadUezd(); Object.entries(UZ.u).forEach(([k, n]) => { NAMES['u:' + k] = n.ru; });
   } catch (e) {}
 }
 const landName = (t) => NAMES[t] || t;
-const landLink = (t) => `<a href="${t[0] === 'p' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(t.slice(2))}" target="_blank" rel="noopener">${esc(landName(t))}</a>`;
+const landLink = (t) => t[0] === 'u' ? `<b>${esc(landName(t))}</b>` : `<a href="${t[0] === 'p' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(t.slice(2))}" target="_blank" rel="noopener">${esc(landName(t))}</a>`;
 const ST = ['новая', 'внести', 'сомнительно', 'внесено', 'отклонено'];
 
 (async function () {
@@ -34,11 +35,36 @@ const ST = ['новая', 'внести', 'сомнительно', 'внесе�
     msg.textContent = 'Загрузка…';
     try {
       const [d] = await Promise.all([api('admin'), loadNames()]);
-      if (!d.ok) { msg.textContent = d.err === 'forbidden' ? 'Этот раздел доступен только составителю сайта.' : 'Не удалось загрузить данные (' + d.err + ').'; return; }
-      msg.textContent = ''; draw(d);
+      if (!d.ok && d.err === 'forbidden') {           // дедич: только разбор правок и воспоминаний своих мест (razbor.js, vosp.js)
+        const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
+        const h = L3('Управление владением', 'Кіраванне ўладаннем', 'Managing your lands');
+        document.getElementById('adm-h1').textContent = h; document.title = h + ' — Янка | Janka';
+        msg.textContent = (await window.JankaRazbor) ? '' : L3('Эта страница — для дедичей деревень и храмов.', 'Гэтая старонка — для дзедзічаў вёсак і храмаў.', 'This page is for the dziedzics of villages and churches.');
+        return;
+      }
+      if (!d.ok) { msg.textContent = 'Не удалось загрузить данные (' + d.err + ').'; return; }
+      msg.textContent = ''; draw(d); syncDedichy(d.people);
     } catch (e) { msg.textContent = 'Не удалось загрузить данные. Попробуйте обновить страницу.'; }
   });
 })();
+
+/* владения дедичей — копия в Firestore (dedichy/<uid>), по ней правила разрешают дедичу проверять воспоминания своих мест.
+   Пишет только администратор; сверяется при каждом открытии «Управления» и при смене сословия или владений. */
+async function syncDedichy(people) {
+  try {
+    const F = await import(ctx.base + 'firebase-firestore.js'), db = F.getFirestore(ctx.app);
+    const have = {}, want = {};
+    (await F.getDocs(F.collection(db, 'dedichy'))).docs.forEach((x) => { have[x.id] = (x.data().lands || []).join(','); });
+    /* у старосты уезд раскрывается во все его храмы и места: правила Firestore проверяют список мест */
+    const all = Object.entries(UZ.m);
+    people.forEach((p) => { if (p.rank === 'крестьянин' || !p.lands || !p.lands.length) return;
+      const l = new Set(p.lands.filter((x) => x[0] !== 'u'));
+      if (p.rank === 'староста') p.lands.filter((x) => x[0] === 'u').forEach((u) => all.forEach(([t, id]) => { if ('u:' + id === u) l.add(t); }));
+      if (l.size) want[p.uid] = [...l].sort(); });
+    for (const uid in want) if (have[uid] !== want[uid].join(',')) await F.setDoc(F.doc(db, 'dedichy', uid), { lands: want[uid] });
+    for (const uid in have) if (!want[uid]) await F.deleteDoc(F.doc(db, 'dedichy', uid));
+  } catch (e) { console.warn('dedichy', e); }
+}
 
 function draw(d) {
   const P = d.people, peasants = P.filter((p) => p.rank === 'крестьянин').length;
@@ -56,16 +82,17 @@ function draw(d) {
 
   <section class="acct-card mem-acc adm-sec" id="adm-people">
     <h2>Люди и сословия</h2>
-    <p class="mem-none">Шляхтич становится дедичем деревни или храма, когда вы отдаёте их ему: там он правит записи сразу, без проверки; в остальных местах и у крестьян правки идут на разбор. У каждой деревни или храма один дедич, его имя видно на их странице («Дедич: …»). Здесь только те, кто заходил на сайт с подтверждённой почтой после 28.11.2026; полный список аккаунтов — в консоли Firebase: Authentication → Users.</p>
-    <div class="tablebox"><table class="adm-t"><thead><tr><th>Человек</th><th>Сословие</th><th>Впервые</th><th>Последний раз</th><th>Дедич в</th><th class="num">Правки: внесено · ждут · откл.</th><th class="num">Баланс</th><th></th></tr></thead>
+    <p class="mem-none">Шляхтич становится дедичем деревни или храма, когда вы отдаёте их ему; староста держит целый уезд (уезд храма или места — справочник data/uezd-map.json). Там они правят записи сразу, без проверки, разбирают чужие правки и проверяют воспоминания (на этой же странице, у них она называется «Управление владением»; за каждые 10 разобранных правок — грош); в остальных местах и у крестьян правки идут на разбор. У каждой деревни или храма один дедич, у уезда один староста, его имя видно на их странице («Дедич: …»). Здесь только те, кто заходил на сайт с подтверждённой почтой после 28.11.2026; полный список аккаунтов — в консоли Firebase: Authentication → Users.</p>
+    <div class="tablebox"><table class="adm-t"><thead><tr><th>Человек</th><th>Сословие</th><th>Впервые</th><th>Последний раз</th><th>Владения</th><th class="num" title="внесено · ждут · отклонено">Правки</th><th class="num">Разобрал</th><th class="num">Баланс</th><th></th></tr></thead>
     <tbody>${P.map((p) => `<tr data-uid="${esc(p.uid)}"><td><b>${esc(p.name || '—')}</b><br><small>${esc(p.email)}</small></td>
-      <td>${p.rank === 'князь' ? '<span class="wal-rank">князь</span>' : `<select data-rank><option value=""${p.rank === 'крестьянин' ? ' selected' : ''}>крестьянин</option><option value="шляхтич"${p.rank === 'шляхтич' ? ' selected' : ''}>шляхтич</option></select>`}</td>
+      <td>${p.rank === 'великий князь' ? '<span class="wal-rank">великий князь</span>' : `<select data-rank>${[['', 'крестьянин'], ['шляхтич', 'шляхтич'], ['староста', 'староста']].map(([v, n]) => `<option value="${v}"${p.rank === n ? ' selected' : ''}>${n}</option>`).join('')}</select>`}</td>
       <td class="nowrap">${esc(fmtD(p.first))}</td><td class="nowrap">${esc(fmtD(p.last))}</td>
-      <td class="adm-lands">${p.rank === 'крестьянин' ? '<small>—</small>' : `${(p.lands || []).map((t) => `<span class="adm-land" data-t="${esc(t)}">${landLink(t)}<button type="button" title="убрать" data-rm>×</button></span>`).join('')}<input list="adm-places" placeholder="+ деревня или храм" data-add>`}</td>
-      <td class="num">${p.accepted} · ${p.pending} · ${p.rejected}</td><td class="num nowrap">${esc(money(p.balance))}</td>
+      <td class="adm-lands">${p.rank === 'крестьянин' ? '<small>—</small>' : `${(p.lands || []).map((t) => `<span class="adm-land" data-t="${esc(t)}">${landLink(t)}<button type="button" title="убрать" data-rm>×</button></span>`).join('')}<input list="${p.rank === 'староста' ? 'adm-uezdy' : 'adm-places'}" placeholder="${p.rank === 'староста' ? '+ уезд' : '+ деревня или храм'}" data-add>`}</td>
+      <td class="num">${p.accepted} · ${p.pending} · ${p.rejected}</td><td class="num">${p.reviewed || 0}</td><td class="num nowrap">${esc(money(p.balance))}</td>
       <td><button type="button" class="linkbtn" data-pay>+ монеты</button></td></tr>`).join('')}</tbody></table></div>
-    <datalist id="adm-places">${Object.entries(NAMES).sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
-    <p class="mem-none">${P.length} чел. · шляхтичей: ${P.filter((p) => p.rank === 'шляхтич').length} · крестьян: ${peasants}</p>
+    <datalist id="adm-uezdy">${Object.entries(NAMES).filter(([k]) => k[0] === 'u').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
+    <datalist id="adm-places">${Object.entries(NAMES).filter(([k]) => k[0] !== 'u').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
+    <p class="mem-none">${P.length} чел. · старост: ${P.filter((p) => p.rank === 'староста').length} · шляхтичей: ${P.filter((p) => p.rank === 'шляхтич').length} · крестьян: ${peasants}</p>
   </section>
 
   <section class="acct-card mem-acc adm-sec" id="adm-pay">
@@ -90,17 +117,17 @@ function draw(d) {
 
   box.querySelectorAll('[data-rank]').forEach((sel) => sel.addEventListener('change', async () => {
     sel.disabled = true;
-    try { const r = await api('setRank', { uid: sel.closest('tr').dataset.uid, rank: sel.value }); if (r.ok) draw(r); else { alertRow(sel, r.err); sel.disabled = false; } }
+    try { const r = await api('setRank', { uid: sel.closest('tr').dataset.uid, rank: sel.value }); if (r.ok) { draw(r); syncDedichy(r.people); } else { alertRow(sel, r.err); sel.disabled = false; } }
     catch (e) { sel.disabled = false; }
   }));
   const saveLands = async (tr, lands, el) => {
     el.disabled = true;
-    try { const r = await api('setLands', { uid: tr.dataset.uid, lands }); if (r.ok) draw(r); else { el.disabled = false; alertRow(el, r.err === 'taken' ? `уже есть дедич: ${r.who}` : r.err); } }
+    try { const r = await api('setLands', { uid: tr.dataset.uid, lands }); if (r.ok) { draw(r); syncDedichy(r.people); } else { el.disabled = false; alertRow(el, r.err === 'taken' ? `уже занято: ${r.who}` : r.err); } }
     catch (e) { el.disabled = false; }
   };
   const cur = (tr) => [...tr.querySelectorAll('.adm-land')].map((x) => x.dataset.t);
   box.querySelectorAll('[data-add]').forEach((inp) => inp.addEventListener('change', () => {
-    const m = /·\s*([pv]:[a-z0-9-]+)\s*$/.exec(inp.value); if (!m) return;
+    const m = /·\s*([pvu]:[a-z0-9-]+)\s*$/.exec(inp.value); if (!m) return;
     const tr = inp.closest('tr'), l = cur(tr); if (!l.includes(m[1])) l.push(m[1]);
     saveLands(tr, l, inp);
   }));

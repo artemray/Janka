@@ -1,7 +1,9 @@
 /* Воспоминания посетителей: у мест (деревень) — среди находок (у храмов не показываются, решение автора 28.11), «Мои воспоминания» и проверка в аккаунте.
    Firestore, коллекция stories: { target 'p:<приход>' | 'v:<место>', targetName {lang: название}, title, text,
    authorUid, authorName ('' — без имени), status pending|published|rejected, createdAt, lang, reviewedAt }.
-   Публикуются только после проверки (решение автора 28.11.2026). Правила доступа — firestore.rules. */
+   Публикуются только после проверки (решение автора 28.11.2026): проверяет администратор (на «Управлении») или дедич
+   этого места (на «Управлении владением»; его владения — документ dedichy/<uid>, решение 29.11). Воспоминание дедича о своём месте
+   публикуется сразу. Правила доступа — firestore.rules. */
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
   title: L3('Воспоминания', 'Успаміны', 'Memories'),
@@ -40,6 +42,15 @@ const S = {
   reject: L3('Отклонить', 'Адхіліць', 'Decline'),
   unpublish: L3('Снять с публикации', 'Зняць з публікацыі', 'Unpublish'),
   published: L3('Опубликованные', 'Апублікаваныя', 'Published'),
+  modDed: L3('Воспоминания на проверку', 'Успаміны на праверку', 'Memories to review'),
+  modDedLead: L3('Новые воспоминания о ваших деревнях и храмах. Опубликованное увидят все посетители.',
+    'Новыя ўспаміны пра вашы вёскі і храмы. Апублікаванае ўбачаць усе наведвальнікі.',
+    'New memories about your villages and churches. Once published, everyone will see them.'),
+  sendNow: L3('Опубликовать', 'Апублікаваць', 'Publish'),
+  rulesDed: L3('Это ваше место — воспоминание публикуется сразу. Пожалуйста, не указывайте адреса, телефоны и другие личные данные живых людей без их согласия.',
+    'Гэта ваша месца — успамін публікуецца адразу. Калі ласка, не пазначайце адрасы, тэлефоны і іншыя асабістыя дадзеныя жывых людзей без іх згоды.',
+    'This is your place, so the memory is published at once. Please do not include addresses, phone numbers or other personal data of living people without their consent.'),
+  thanksDed: L3('Опубликовано. Обновите страницу, чтобы увидеть его среди остальных.', 'Апублікавана. Абнавіце старонку, каб убачыць яго сярод астатніх.', 'Published. Reload the page to see it with the others.'),
 };
 const fmt = (ts) => (ts && ts.toDate ? ts.toDate().toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
 const nameOf = (o) => (o ? o[LANG] || o.ru || Object.values(o)[0] || '' : '');
@@ -50,6 +61,13 @@ const byDate = (a, b) => ((b.createdAt && b.createdAt.seconds) || 0) - ((a.creat
 const sec = document.getElementById('mem-sec');
 const acc = document.getElementById('acct-mem');
 let F, db, ctx;
+/* владения дедича (Firestore dedichy/<uid>); [] — не дедич */
+const LANDS = {};
+async function myLands(uid) {
+  if (LANDS[uid]) return LANDS[uid];
+  try { const d = await F.getDoc(F.doc(db, 'dedichy', uid)); LANDS[uid] = d.exists() ? (d.data().lands || []) : []; } catch (e) { LANDS[uid] = []; }
+  return LANDS[uid];
+}
 
 (async function () {
   ctx = await window.JankaReady;
@@ -60,7 +78,14 @@ let F, db, ctx;
   else if (document.getElementById('finds') && targetId().startsWith('v:')) villageMode();
   if (acc) ctx.A.onAuthStateChanged(ctx.auth, (u) => accountSections(u));
   const adm = document.getElementById('adm-mem');   /* управление (admin.html): проверка воспоминаний */
-  if (adm) ctx.A.onAuthStateChanged(ctx.auth, (u) => { adm.innerHTML = ''; if (u) modSection(adm, u); });
+  /* администратор — все воспоминания; дедич — только своих мест */
+  if (adm) ctx.A.onAuthStateChanged(ctx.auth, async (u) => {
+    adm.innerHTML = ''; if (!u) return;
+    let admin = false;
+    try { admin = (await F.getDoc(F.doc(db, 'admins', u.uid))).exists(); } catch (e) {}
+    if (admin) return modSection(adm, u);
+    const l = await myLands(u.uid); if (l.length) modSection(adm, u, l);
+  });
 })();
 
 /* ---------- вкладка на странице храма / места ---------- */
@@ -124,16 +149,17 @@ function openForm(target) {
   box.hidden = false;
   formInto(box, target, () => { box.hidden = true; box.innerHTML = ''; });
 }
-function formInto(box, target, onCancel) {
+async function formInto(box, target, onCancel) {
   const u = ctx.auth.currentUser;
   if (!u.emailVerified) { box.innerHTML = `<p class="al-msg">${esc(S.verify)}</p>`; return; }
+  const own = (await myLands(u.uid)).includes(target);
   box.innerHTML = `<form>
       <label>${esc(S.fTitle)}<input name="title" maxlength="150" placeholder="${esc(S.fTitlePh)}"></label>
       <label>${esc(S.fText)}<textarea name="text" rows="9" maxlength="20000" placeholder="${esc(S.fTextPh)}"></textarea></label>
       <label class="chk"><input type="checkbox" name="anon"> ${esc(S.anon)}${u.displayName ? ` <small>(${esc(u.displayName)})</small>` : ''}</label>
-      <p class="mem-rules">${esc(S.rules)}</p>
+      <p class="mem-rules">${esc(own ? S.rulesDed : S.rules)}</p>
       <p class="al-msg" role="status"></p>
-      <div class="mem-btns"><button type="submit" class="al-main">${esc(S.send)}</button><button type="button" class="linkbtn" data-c>${esc(S.cancel)}</button></div>
+      <div class="mem-btns"><button type="submit" class="al-main">${esc(own ? S.sendNow : S.send)}</button><button type="button" class="linkbtn" data-c>${esc(S.cancel)}</button></div>
     </form>`;
   const f = box.querySelector('form'), msg = box.querySelector('.al-msg');
   box.querySelector('[data-c]').addEventListener('click', onCancel);
@@ -148,9 +174,9 @@ function formInto(box, target, onCancel) {
       await F.addDoc(F.collection(db, 'stories'), {
         target, targetName: { [LANG]: h1 ? h1.textContent.trim() : '' }, title: f.title.value.trim(), text,
         authorUid: u.uid, authorName: f.anon.checked ? '' : (u.displayName || '').slice(0, 80),
-        status: 'pending', createdAt: F.serverTimestamp(), lang: LANG,
+        status: own ? 'published' : 'pending', createdAt: F.serverTimestamp(), lang: LANG,
       });
-      box.innerHTML = `<p class="al-msg ok">${esc(S.thanks)}</p>`;
+      box.innerHTML = `<p class="al-msg ok">${esc(own ? S.thanksDed : S.thanks)}</p>`;
     } catch (e) { msg.textContent = S.err; btn.disabled = false; }
   });
 }
@@ -174,17 +200,25 @@ async function accountSections(u) {
     }));
   } catch (e) {}
 }
-/* проверка воспоминаний — только для администраторов (документ admins/<uid> в Firestore); теперь на странице «Управление» */
-async function modSection(box, u) {
-  let admin = false;
-  try { admin = (await F.getDoc(F.doc(db, 'admins', u.uid))).exists(); } catch (e) {}
-  if (!admin) return;
+/* проверка воспоминаний: администратор (документ admins/<uid>) — все, на странице «Управление»;
+   дедич (lands) — только своих мест, там же («Управление владением») */
+async function modSection(box, u, lands) {
+  if (!lands) {
+    let admin = false;
+    try { admin = (await F.getDoc(F.doc(db, 'admins', u.uid))).exists(); } catch (e) {}
+    if (!admin) return;
+  }
   const mod = document.createElement('section'); mod.className = 'acct-card mem-acc mem-mod'; box.appendChild(mod);
+  const get = async (st) => {
+    if (!lands) return (await F.getDocs(F.query(F.collection(db, 'stories'), F.where('status', '==', st)))).docs;
+    const all = await Promise.all(lands.map((t) => F.getDocs(F.query(F.collection(db, 'stories'), F.where('target', '==', t), F.where('status', '==', st)))));
+    return all.flatMap((x) => x.docs);
+  };
   const draw = async () => {
-    const [p, pub] = await Promise.all(['pending', 'published'].map((st) => F.getDocs(F.query(F.collection(db, 'stories'), F.where('status', '==', st)))));
-    const pend = p.docs.map((d) => ({ id: d.id, ...d.data() })).sort(byDate).reverse();
-    const done = pub.docs.map((d) => ({ id: d.id, ...d.data() })).sort(byDate);
-    mod.innerHTML = `<h2>${esc(S.mod)} <span class="mem-n">${pend.length}</span></h2>
+    const [p, pub] = await Promise.all(['pending', 'published'].map(get));
+    const pend = p.map((d) => ({ id: d.id, ...d.data() })).sort(byDate).reverse();
+    const done = pub.map((d) => ({ id: d.id, ...d.data() })).sort(byDate);
+    mod.innerHTML = `<h2>${esc(lands ? S.modDed : S.mod)} <span class="mem-n">${pend.length}</span></h2>${lands ? `<p class="mem-none">${esc(S.modDedLead)}</p>` : ''}
       ${pend.length ? pend.map((s) => `<article class="mem-card open" data-id="${esc(s.id)}">
         <p class="mem-where"><a href="${targetUrl(s.target)}">${esc(nameOf(s.targetName))}</a> · ${esc(s.authorName || S.anonName)} · ${esc(fmt(s.createdAt))}</p>
         <h3>${esc(s.title || '')}</h3><div class="mem-text">${paras(s.text)}</div>
@@ -192,8 +226,8 @@ async function modSection(box, u) {
       ${done.length ? `<details class="mem-pub"><summary>${esc(S.published)} (${done.length})</summary>${done.map((s) => `<div class="mem-row" data-id="${esc(s.id)}"><div><a href="${targetUrl(s.target)}">${esc(nameOf(s.targetName))}</a> · <b>${esc(s.title || '—')}</b><span class="mem-date">${esc(fmt(s.createdAt))}</span></div><button type="button" class="linkbtn danger" data-st="rejected">${esc(S.unpublish)}</button></div>`).join('')}</details>` : ''}`;
     mod.querySelectorAll('[data-st]').forEach((b) => b.addEventListener('click', async () => {
       const id = b.closest('[data-id]').dataset.id; b.disabled = true;
-      try { await F.updateDoc(F.doc(db, 'stories', id), { status: b.dataset.st, reviewedAt: F.serverTimestamp() }); await draw(); } catch (e) { b.disabled = false; }
+      try { await F.updateDoc(F.doc(db, 'stories', id), { status: b.dataset.st, reviewedAt: F.serverTimestamp(), reviewedBy: u.uid }); await draw(); } catch (e) { b.disabled = false; }
     }));
   };
-  try { await draw(); } catch (e) { mod.remove(); }
+  try { await draw(); } catch (e) { console.warn('mem-mod', e); mod.remove(); }
 }

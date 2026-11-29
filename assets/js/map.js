@@ -364,9 +364,9 @@
     drawMarkers();
   }
   /* при открытии карточка пустая: фигурка (аватар пользователя или случайная) и приглашение выбрать место */
-  const AVA_RND = 1 + Math.floor(Math.random() * 10);
+  const AVA_RND = `img/ava/full/${['k', 's', 'st'][Math.floor(Math.random() * 3)]}-${Math.random() < 0.5 ? 'm' : 'f'}${1 + Math.floor(Math.random() * 6)}.webp`;
   function welcome() {
-    const u = window.JankaUser, n = (u && u.ava && (/a(\d+)\.webp/.exec(u.ava) || [])[1]) || AVA_RND, img = `img/ava/full/f${n}.webp`;   /* ростовая фигурка того же человечка, что аватар */
+    const u = window.JankaUser, img = (u && u.full) || AVA_RND;   /* ростовая фигурка того же человечка, что аватар */
     const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
     document.getElementById('card').classList.remove('has-icon');
     document.getElementById('card').innerHTML = `<div class="welcome"><img src="${esc(img)}" alt=""><h2>${esc(L3('Куда отправимся сейчас?', 'Куды адправімся цяпер?', 'Where shall we go now?'))}</h2>

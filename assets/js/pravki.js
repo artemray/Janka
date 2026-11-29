@@ -54,9 +54,10 @@ function targetId() {
    отправка идёт в фоне, обоснование и «не указывать имя» переносятся на следующую запись. */
 let lastWhy = '', lastAnon = false, sentN = 0;
 /* роль (составитель / доверенный) — из ответа сервера, который кошелёк кладёт в sessionStorage */
-/* правит сразу: князь — везде, шляхтич — там, где он дедич (сервер проверяет то же самое) */
+/* правит сразу: великий князь — везде, староста — в своём уезде, шляхтич — там, где он дедич (сервер проверяет то же самое) */
+let UZ = null; loadUezd().then((d) => { UZ = d; });
 function myRole() { try { const u = ctx.auth.currentUser, c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'), m = c && c.m; if (!m) return '';
-  return m.rank === 'князь' || (m.rank === 'шляхтич' && (m.lands || []).includes(targetId())) ? m.rank : ''; } catch (e) { return ''; } }
+  return holds(m, targetId(), UZ) ? m.rank : ''; } catch (e) { return ''; } }
 const btns = () => [...document.querySelectorAll('.fix[data-fix]')];
 function mark(i) {
   document.querySelectorAll('tr.fixing').forEach((x) => x.classList.remove('fixing'));

@@ -258,10 +258,22 @@ function fixBtn(row, sheet, sheetId) {
 }
 function withFix(html, row, sheet, sheetId) { return html.replace(/<\/td><\/tr>$/, fixBtn(row, sheet, sheetId) + '</td></tr>'); }
 
-/* сословия аккаунтов (решение автора 28.11): князь — составитель; шляхтич — правит сразу; крестьянин — все остальные (правки на проверку) */
+/* сословия аккаунтов (решения автора 28–29.11): великий князь — составитель; староста — держит уезд; шляхтич — дедич
+   деревень и храмов; крестьянин — все остальные (правки на проверку) */
 const RANKS = {
-  'князь': { ru: 'князь', be: 'князь', en: 'prince' },
+  'великий князь': { ru: 'великий князь', be: 'вялікі князь', en: 'grand duke' },
+  'староста': { ru: 'староста', be: 'стараста', en: 'starosta' },
   'шляхтич': { ru: 'шляхтич', be: 'шляхціч', en: 'nobleman (szlachcic)' },
   'крестьянин': { ru: 'крестьянин', be: 'селянін', en: 'peasant' },
 };
 const rankName = (r) => (RANKS[r] ? RANKS[r][LANG] || RANKS[r].ru : r);
+/* уезды храмов и мест (tools/uezdy.py → data/uezd-map.json): {u: {<id>: {ru, be, en}}, m: {'p:…'|'v:…': <id>}} */
+let uezdP = null;
+function loadUezd() { return uezdP || (uezdP = fetch('data/uezd-map.json').then((r) => r.json()).catch(() => ({ u: {}, m: {} }))); }
+/* держит ли сословие с владениями lands это место (как на сервере): дедич — само место; староста — и весь свой уезд */
+function holds(m, target, U) {
+  if (!m || !target) return false;
+  if (m.rank === 'великий князь') return true;
+  const l = m.lands || [];
+  return (m.rank === 'шляхтич' || m.rank === 'староста') && (l.includes(target) || (m.rank === 'староста' && !!U && !!U.m[target] && l.includes('u:' + U.m[target])));
+}

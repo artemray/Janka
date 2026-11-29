@@ -419,11 +419,16 @@ th { font-size: 11px; }
 .acct-phb { border: 0; padding: 0; background: none; cursor: pointer; border-radius: 50%; flex: none; }
 .acct-phb:hover img { box-shadow: 0 0 0 2px var(--teal); }
 .acct-ph { width: 64px; height: 64px; }
-.ava-pick { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: -4px 0 16px; }
+.ava-pick { display: flex; flex-direction: column; gap: 8px; margin: -4px 0 16px; }
+.ava-sex { display: inline-flex; align-self: flex-start; background: var(--line2); border-radius: 8px; padding: 3px; }
+.ava-sex button { border: 0; background: none; font: inherit; font-size: 14px; padding: 4px 14px; border-radius: 6px; cursor: pointer; color: var(--ink2); }
+.ava-sex button[aria-pressed="true"] { background: var(--paper); color: var(--ink); box-shadow: 0 1px 2px rgba(43,39,35,.12); }
+.ava-vars { display: flex; flex-wrap: wrap; gap: 8px; }
+.ava-pick .ava-note { font-size: 12.5px; }
 .ava-pick p { flex-basis: 100%; margin: 0; font-size: 13px; color: var(--muted); }
-.ava-pick button { border: 2px solid transparent; border-radius: 50%; padding: 0; background: none; cursor: pointer; }
-.ava-pick button[aria-pressed="true"] { border-color: var(--teal); }
-.ava-pick img { display: block; width: 48px; height: 48px; border-radius: 50%; }
+.ava-vars button { border: 2px solid transparent; border-radius: 50%; padding: 0; background: none; cursor: pointer; }
+.ava-vars button[aria-pressed="true"] { border-color: var(--teal); }
+.ava-vars img { display: block; width: 52px; height: 52px; border-radius: 50%; }
 .ava-pick[hidden] { display: none; }
 
 /* страница места: описание документа мельче, воспоминания среди находок, кнопка у названия */
@@ -614,3 +619,32 @@ tr.fixing td { background: #FFF4D6; }
 .pis-item .btn-line { min-height: 30px; padding: 0 12px; background: none; font: inherit; font-size: 13px; cursor: pointer; }
 .pis-acc { margin-top: 16px; }
 .pis-i { display: inline-block; width: 22px; height: 22px; background: url(../../img/pismo.webp) center / contain no-repeat; }
+
+/* разбор правок дедичем (razbor.js) */
+.rz-stat { font-size: 13.5px; color: var(--muted, #6b625a); margin: 4px 0 10px; }
+.rz-card { border-top: 1px solid var(--line2); padding: 12px 0 10px; }
+.rz-card.rz-done { opacity: .55; }
+.rz-card.rz-done .rz-btns { display: none; }
+.rz-where { margin: 0 0 6px; font-size: 14px; display: flex; flex-wrap: wrap; gap: 0 6px; align-items: baseline; }
+.rz-where .mem-date { margin-left: auto; }
+.rz-ch { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 15px; }
+.rz-col { font-weight: 700; }
+.rz-ch s { color: var(--red); text-decoration-thickness: 1px; }
+.rz-new { flex: 1 1 220px; min-width: 0; font: inherit; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+.rz-why { margin: 6px 0 0; font-size: 14px; font-style: italic; }
+.rz-btns { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+.rz-btns .btn-line { min-height: 32px; padding: 4px 14px; font-size: 14px; }
+.rz-btns .rz-no { color: var(--red); border-color: #E3C3BC; }
+.rz-why-in { flex: 1 1 160px; min-width: 0; font: inherit; font-size: 13.5px; padding: 5px 8px; border: 1px solid var(--line2); border-radius: 6px; }
+.rz-res { margin: 6px 0 0; font-size: 13.5px; min-height: 0; }
+.rz-res:empty { display: none; }
+.rz-res.ok { color: var(--teal); }
+.rz-res.bad { color: var(--red); }
+.adm-own { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; margin-top: 24px; }
+.adm-own > div:empty { display: none; }
+.adm-own:has(> div:empty) { grid-template-columns: minmax(0, 760px); }
+@media (max-width: 1000px) { .adm-own { grid-template-columns: minmax(0, 1fr); } }
+.adm-own .acct-card { margin-top: 0; }
+.wal-rank { white-space: nowrap; }
+.adm-t td, .adm-t th { padding-left: 6px; padding-right: 6px; }
+.adm-t td.num, .adm-t [data-pay] { white-space: nowrap; }

@@ -6,6 +6,9 @@ service cloud.firestore {
     function signedIn() { return request.auth != null; }
     function verified() { return signedIn() && request.auth.token.email_verified == true; }
     function isAdmin() { return signedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)); }
+    // дедич: документ dedichy/<UID> { lands: ['v:<место>', 'p:<приход>'] }; пишет «Управление» (только администратор)
+    function isDedich(t) { return signedIn() && exists(/databases/$(database)/documents/dedichy/$(request.auth.uid))
+      && t in get(/databases/$(database)/documents/dedichy/$(request.auth.uid)).data.lands; }
 
     // Администраторы: документ admins/<UID>; создаётся вручную в консоли
     match /admins/{uid} {
@@ -13,22 +16,30 @@ service cloud.firestore {
       allow write: if false;
     }
 
-    // Воспоминания: видны всем после публикации; автор видит свои; публикует администратор
+    // Дедичи и их деревни/храмы: видны всем; меняет только администратор (страница «Управление»)
+    match /dedichy/{uid} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Воспоминания: видны всем после публикации; автор видит свои; публикует администратор или дедич этого места
+    // (воспоминание самого дедича о своём месте публикуется сразу)
     match /stories/{id} {
       allow read: if resource.data.status == 'published'
                   || (signedIn() && resource.data.authorUid == request.auth.uid)
-                  || isAdmin();
+                  || isAdmin() || isDedich(resource.data.target);
       allow create: if verified()
         && request.resource.data.keys().hasOnly(['target', 'targetName', 'title', 'text', 'authorUid', 'authorName', 'status', 'createdAt', 'lang'])
         && request.resource.data.authorUid == request.auth.uid
-        && request.resource.data.status == 'pending'
+        && (request.resource.data.status == 'pending'
+            || (request.resource.data.status == 'published' && (isAdmin() || isDedich(request.resource.data.target))))
         && request.resource.data.createdAt == request.time
         && request.resource.data.target is string && request.resource.data.target.size() < 100
         && request.resource.data.title is string && request.resource.data.title.size() <= 150
         && request.resource.data.text is string && request.resource.data.text.size() >= 20 && request.resource.data.text.size() <= 20000
         && request.resource.data.authorName is string && request.resource.data.authorName.size() <= 80;
-      allow update: if isAdmin()
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'reviewedAt'])
+      allow update: if (isAdmin() || isDedich(resource.data.target))
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'reviewedAt', 'reviewedBy'])
         && request.resource.data.status in ['pending', 'published', 'rejected'];
       allow delete: if isAdmin() || (signedIn() && resource.data.authorUid == request.auth.uid);
     }

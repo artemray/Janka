@@ -1,0 +1,106 @@
+/* Разбор правок на странице «Управление владением» (admin.html; решение автора 29.11.2026): дедич видит новые правки других участников к своим деревням
+   и храмам и вносит их (значение сразу попадает в таблицу записи; его можно поправить), отклоняет или передаёт
+   составителю. Князь видит все новые правки. За каждые 10 внесённых или отклонённых — грош («за 10 разборов»).
+   Сервер — Apps Script (window.JANKA_EDITS): action queue / review; он же проверяет права. */
+const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
+const S = {
+  title: L3('Правки на разбор', 'Праўкі на разбор', 'Corrections to review'),
+  leadDed: L3('Правки других участников к вашим деревням и храмам (где вы дедич или староста уезда). «Внести» — значение сразу попадёт в таблицу; перед этим его можно поправить. Если сомневаетесь — передайте составителю.',
+    'Праўкі іншых удзельнікаў да вашых вёсак і храмаў (дзе вы дзедзіч або стараста павета). «Унесці» — значэнне адразу трапіць у табліцу; перад гэтым яго можна паправіць. Калі сумняваецеся — перадайце складальніку.',
+    'Corrections from other participants to your villages and churches (where you are dziedzic or district starosta). “Accept” puts the value into the table at once; you can adjust it first. If in doubt, pass it to the compiler.'),
+  leadAll: L3('Все новые правки участников. «Внести» — значение сразу попадёт в таблицу; перед этим его можно поправить.',
+    'Усе новыя праўкі ўдзельнікаў. «Унесці» — значэнне адразу трапіць у табліцу; перад гэтым яго можна паправіць.',
+    'All new corrections from participants. “Accept” puts the value into the table at once; you can adjust it first.'),
+  done: (n, left, p) => L3(`Разобрано: ${n} · за каждые 10 — ${p} гр. (до следующего — ${left})`, `Разабрана: ${n} · за кожныя 10 — ${p} гр. (да наступнага — ${left})`, `Reviewed: ${n} · ${p} gr. for every 10 (${left} to the next)`),
+  none: L3('Новых правок нет.', 'Новых правак няма.', 'No new corrections.'),
+  rec: L3('запись', 'запіс', 'record'),
+  noCol: L3('без поля — только комментарий', 'без поля — толькі каментарый', 'no field, comment only'),
+  accept: L3('Внести', 'Унесці', 'Accept'), reject: L3('Отклонить', 'Адхіліць', 'Decline'), pass: L3('Передать составителю', 'Перадаць складальніку', 'Pass to the compiler'),
+  why: L3('Пояснение (необязательно)', 'Тлумачэнне (неабавязкова)', 'Note (optional)'),
+  anon: L3('без имени', 'без імя', 'no name'),
+  res: { 'внесено': L3('✓ внесено в таблицу', '✓ унесена ў табліцу', '✓ put into the table'), 'отклонено': L3('отклонено', 'адхілена', 'declined'), 'сомнительно': L3('передано составителю', 'перададзена складальніку', 'passed to the compiler') },
+  err: { done: L3('Эту правку уже разобрали.', 'Гэтую праўку ўжо разабралі.', 'This correction has already been reviewed.'), gone: L3('Правка не найдена — обновите страницу.', 'Праўка не знойдзена — абнавіце старонку.', 'Correction not found — please reload.'),
+    own: L3('Свои правки разбирать нельзя.', 'Свае праўкі разбіраць нельга.', 'You cannot review your own corrections.'), forbidden: L3('Это не ваша деревня или храм.', 'Гэта не ваша вёска ці храм.', 'This is not your village or church.'),
+    apply: L3('Не получилось внести:', 'Не атрымалася ўнесці:', 'Could not put it in:'), any: L3('Не получилось. Попробуйте ещё раз.', 'Не атрымалася. Паспрабуйце яшчэ раз.', 'Something went wrong. Please try again.') },
+  more: (n) => L3(`и ещё ${n}`, `і яшчэ ${n}`, `and ${n} more`),
+};
+const fmtD = (iso) => (iso ? new Date(iso + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'short' }) : '');
+const NAMES = {};
+async function loadNames() {
+  try {
+    const [p, v] = await Promise.all(['data/places.json', 'data/villages.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => r.json())));
+    p.forEach((x) => { NAMES['p:' + x.id] = x.name; }); v.forEach((x) => { NAMES['v:' + x.id] = x.name; });
+  } catch (e) {}
+}
+const nameOf = (t) => { const n = NAMES[t]; return n ? n[LANG] || n.ru : t.slice(2); };
+const pageOf = (e) => { const m = /(prihod|derevnja)\.html\?[pv]=[a-z0-9-]+/.exec(e.page); return m ? m[0] : e.page; };
+
+let ctx;
+async function api(action, extra) {
+  const r = await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+    body: JSON.stringify(Object.assign({ action, token: await ctx.auth.currentUser.getIdToken() }, extra || {})) });
+  return r.json();
+}
+
+/* window.JankaRazbor — обещание: true, если этот человек дедич или князь (раздел показан); его ждёт upravlenie.js */
+let done_;
+window.JankaRazbor = new Promise((r) => { done_ = r; });
+(async function () {
+  const box = document.getElementById('adm-review');
+  if (!box || !window.JANKA_EDITS) return done_(false);
+  ctx = await window.JankaReady;
+  if (!ctx) return done_(false);
+  ctx.A.onAuthStateChanged(ctx.auth, async (u) => {
+    box.innerHTML = '';
+    if (!u || !u.emailVerified) return done_(false);
+    let q;
+    try { [q] = await Promise.all([api('queue'), loadNames()]); } catch (e) { return done_(false); }
+    if (!q || !q.ok || !Array.isArray(q.list)) return done_(false);   // не дедич и не князь — раздела нет
+    draw(box, q); done_(true);
+  });
+})();
+
+function draw(box, q) {
+  const per = (q.prices && q.prices.review) || 1;
+  let reviewed = q.reviewed | 0, left = q.list.length;
+  const sec = document.createElement('section'); sec.className = 'acct-card mem-acc rz'; sec.id = 'razbor';
+  const head = () => `<h2>${esc(S.title)} <span class="mem-n">${left}</span></h2>
+    <p class="mem-none">${esc(q.all ? S.leadAll : S.leadDed)}</p><p class="rz-stat">${esc(S.done(reviewed, 10 - (reviewed % 10), per))}</p>`;
+  const SHOW = 30;
+  sec.innerHTML = `<div class="rz-head">${head()}</div><div class="rz-list">${q.list.length ? q.list.slice(0, SHOW).map(card).join('') : `<p class="mem-none">${esc(S.none)}</p>`}</div>
+    ${q.list.length > SHOW ? `<p class="mem-none">${esc(S.more(q.list.length - SHOW))}</p>` : ''}`;
+  box.appendChild(sec);
+  if (location.hash === '#razbor') sec.scrollIntoView({ block: 'start' });
+  sec.querySelectorAll('.rz-card').forEach((c) => c.querySelectorAll('[data-v]').forEach((b) => b.addEventListener('click', async () => {
+    const e = q.list[+c.dataset.i], msg = c.querySelector('.rz-res'), inp = c.querySelector('.rz-new');
+    c.querySelectorAll('button').forEach((x) => { x.disabled = true; });
+    msg.textContent = '…'; msg.className = 'rz-res';
+    try {
+      const extra = { row: e.row, key: e.key, verdict: b.dataset.v, why: c.querySelector('.rz-why-in').value.trim() };
+      if (b.dataset.v === 'accept' && inp && inp.value !== e.now) extra.value = inp.value;
+      const r = await api('review', extra);
+      if (!r.ok) {
+        msg.textContent = r.err === 'apply' ? `${S.err.apply} ${r.msg}` : S.err[r.err] || S.err.any; msg.className = 'rz-res bad';
+        if (r.err === 'apply' || r.err === 'data') c.querySelectorAll('button').forEach((x) => { x.disabled = false; });
+        if (r.err === 'done' || r.err === 'gone') c.classList.add('rz-done');
+        return;
+      }
+      if (b.dataset.v !== 'pass') reviewed++;
+      left--;
+      c.classList.add('rz-done'); msg.textContent = S.res[r.status] || r.status; msg.className = 'rz-res ok';
+      sec.querySelector('.rz-head').innerHTML = head();
+      try { sessionStorage.removeItem('janka-me-' + ctx.auth.currentUser.uid); } catch (x) {}
+    } catch (x) { msg.textContent = S.err.any; msg.className = 'rz-res bad'; c.querySelectorAll('button').forEach((y) => { y.disabled = false; }); }
+  })));
+}
+
+function card(e, i) {
+  return `<article class="rz-card" data-i="${i}">
+    <p class="rz-where"><a href="${esc(pageOf(e))}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a> · ${esc(S.rec)} <b>${esc(e.recId)}</b>${e.sheet ? ` · ${esc(e.sheet)}` : ''}<span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
+    ${e.col ? `<div class="rz-ch"><span class="rz-col">${esc(e.col)}</span><s>${esc(e.old || '—')}</s><span aria-hidden="true">→</span><input class="rz-new" value="${esc(e.now)}" maxlength="1000"></div>` : `<p class="mem-none">${esc(S.noCol)}</p>`}
+    ${e.why ? `<p class="rz-why">${esc(e.why)}</p>` : ''}
+    <div class="rz-btns">${e.col ? `<button type="button" class="btn-line" data-v="accept">${esc(S.accept)}</button>` : ''}<button type="button" class="btn-line rz-no" data-v="reject">${esc(S.reject)}</button><button type="button" class="linkbtn" data-v="pass">${esc(S.pass)}</button>
+      <input class="rz-why-in" placeholder="${esc(S.why)}" maxlength="500"></div>
+    <p class="rz-res" role="status"></p>
+  </article>`;
+}

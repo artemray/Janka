@@ -36,6 +36,9 @@ const S = {
   resend: L3('отправить письмо ещё раз', 'адправіць ліст яшчэ раз', 'send the email again'),
   verifySent: L3('Письмо для подтверждения отправлено на %.', 'Ліст для пацверджання адпраўлены на %.', 'A confirmation email has been sent to %.'),
   pickAva: L3('Выбрать картинку', 'Выбраць малюнак', 'Choose a picture'),
+  sexM: L3('Мужчина', 'Мужчына', 'Man'), sexF: L3('Женщина', 'Жанчына', 'Woman'),
+  avaRank: L3('Костюм — по сословию; с новым сословием сменится и он.', 'Касцюм — па саслоўі; з новым саслоўем зменіцца і ён.', 'The costume follows your estate and changes with it.'),
+  avaGk: L3('У великого князя одна картинка.', 'У вялікага князя адзін малюнак.', 'The grand duke has a single picture.'),
   save: L3('Сохранить', 'Захаваць', 'Save'),
   saved: L3('Сохранено', 'Захавана', 'Saved'),
   soon: L3('Здесь появятся личные функции сайта.', 'Тут з’явяцца асабістыя функцыі сайта.', 'Personal features of the site will appear here.'),
@@ -80,24 +83,66 @@ async function init() {
   } catch (e) { ready(null); return; }
   A.getRedirectResult(auth).catch(() => {});
   A.onAuthStateChanged(auth, (u) => {
-    window.JankaUser = u ? { ava: avaUrl(u) } : null;   /* для карты: фигурка пользователя в пустой карточке */
+    window.JankaUser = u ? { ava: avaUrl(u), full: avaFull(u) } : null;   /* для карты: фигурка пользователя в пустой карточке */
     drawHead(u);
     if (page) drawPage(u);
     document.dispatchEvent(new CustomEvent('janka-user', { detail: u }));
   });
+  /* сословие узнали с сервера (koshyk.js) — костюм аватарки по сословию */
+  document.addEventListener('janka-me', () => {
+    const u = auth.currentUser; if (!u) return;
+    window.JankaUser = { ava: avaUrl(u), full: avaFull(u) };
+    drawHead(u);
+    const ph = document.querySelector('.acct-ph'); if (ph) { ph.src = avaUrl(u); drawPick(u); }
+    document.dispatchEvent(new CustomEvent('janka-user', { detail: u }));
+  });
 }
 
-/* аватар — фигурка в народном костюме (img/ava/a1–a10): выбранный в аккаунте (photoURL на наш файл) или по UID */
-const AVA_N = 10;
-const avaUrl = (u) => {
-  const m = /img\/ava\/a(\d+)\.webp/.exec(u.photoURL || '');
-  if (m) return `img/ava/a${m[1]}.webp`;
+/* аватар — фигурка в костюме своего сословия (решение автора 29.11.2026): img/ava/<сословие>-<пол><1–6>.webp
+   (k — крестьяне, s — шляхта, st — староста, gk — великий князь, один); ростовая — img/ava/full/….
+   Пол и вариант выбираются в аккаунте и хранятся в профиле входа (photoURL на наш файл); пока не выбраны — по UID.
+   Сословие — из ответа сервера, который кошелёк кладёт в sessionStorage; до него — крестьянин. */
+const AVA_N = 6, RK = { 'крестьянин': 'k', 'шляхтич': 's', 'староста': 'st', 'великий князь': 'gk' };
+const myRank = (u) => { try { const c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'); return (c && c.m && c.m.rank) || 'крестьянин'; } catch (e) { return 'крестьянин'; } };
+function avaPick(u) {
+  const m = /img\/ava\/[a-z]+-([mf])(\d)\.webp/.exec(u.photoURL || '');
+  if (m) return { sex: m[1], n: Math.min(+m[2], AVA_N) || 1, set: true };
   let h = 0; for (const c of u.uid || '') h = (h * 31 + c.charCodeAt(0)) >>> 0;
-  return `img/ava/a${(h % AVA_N) + 1}.webp`;
-};
-const avaAbs = (n) => new URL(`img/ava/a${n}.webp`, location.href).href;
+  return { sex: h % 2 ? 'f' : 'm', n: (h >> 1) % AVA_N + 1, set: false };
+}
+function avaId(u, p) {
+  p = p || avaPick(u); const rk = RK[myRank(u)] || 'k';
+  return rk === 'gk' ? 'gk-m1' : `${rk}-${p.sex}${p.n}`;
+}
+const avaUrl = (u, p) => `img/ava/${avaId(u, p)}.webp`;
+const avaFull = (u) => `img/ava/full/${avaId(u)}.webp`;
+const avaAbs = (id) => new URL(`img/ava/${id}.webp`, location.href).href;
 const initial = (u) => (u.displayName || u.email || '?').trim().charAt(0).toUpperCase();
 const firstName = (u) => (u.displayName || u.email.split('@')[0]).split(/\s+/)[0];
+/* выбор аватарки: пол и один из вариантов костюма своего сословия */
+function drawPick(u, sexShown) {
+  const pk = document.querySelector('.ava-pick'); if (!pk) return;
+  const cur = avaPick(u), sex = sexShown || cur.sex, gk = RK[myRank(u)] === 'gk';
+  pk.innerHTML = `<p>${esc(S.pickAva)}</p>
+    <div class="ava-sex" role="group">${[['m', S.sexM], ['f', S.sexF]].map(([k, n]) => `<button type="button" data-sex="${k}" aria-pressed="${k === sex}">${esc(n)}</button>`).join('')}</div>
+    <div class="ava-vars">${gk ? `<button type="button" data-n="1" aria-pressed="true"><img src="img/ava/gk-m1.webp" alt=""></button>`
+      : Array.from({ length: AVA_N }, (_, i) => `<button type="button" data-n="${i + 1}" aria-pressed="${cur.set && cur.sex === sex && cur.n === i + 1}"><img src="${avaUrl(u, { sex, n: i + 1 })}" alt=""></button>`).join('')}</div>
+    <p class="ava-note">${esc(gk ? S.avaGk : S.avaRank)}</p>`;
+  pk.querySelectorAll('[data-sex]').forEach((b) => b.addEventListener('click', async () => {
+    if (gk) { await save(u, { sex: b.dataset.sex, n: cur.n }); return; }
+    drawPick(u, b.dataset.sex);
+  }));
+  pk.querySelectorAll('[data-n]').forEach((b) => b.addEventListener('click', () => save(u, { sex, n: gk ? cur.n : +b.dataset.n }, true)));
+  async function save(u_, p, close) {
+    const rk = RK[myRank(u_)] || 'k';
+    try { await A.updateProfile(u_, { photoURL: avaAbs(`${rk === 'gk' ? 'k' : rk}-${p.sex}${p.n}`) }); } catch (e) { return; }
+    document.querySelector('.acct-ph').src = avaUrl(u_);
+    window.JankaUser = { ava: avaUrl(u_), full: avaFull(u_) };
+    drawHead(u_); drawPick(u_);
+    if (close) pk.hidden = true;
+  }
+}
+
 function drawHead(u) {
   const box = document.getElementById('acct');
   if (!box) return;
@@ -182,7 +227,7 @@ function drawPage(u) {
     <div class="acct-card">
       <div class="acct-top"><button type="button" class="acct-phb" data-ava title="${esc(S.pickAva)}"><img class="acct-ph" src="${avaUrl(u)}" alt=""></button>
         <form class="acct-name"><label>${esc(S.name)}<input name="name" value="${esc(u.displayName || '')}" autocomplete="name"></label><button type="submit" class="linkbtn">${esc(S.save)}</button><span class="al-msg ok" data-saved></span></form></div>
-      <div class="ava-pick" hidden><p>${esc(S.pickAva)}</p>${Array.from({ length: AVA_N }, (_, i) => `<button type="button" data-n="${i + 1}"${avaUrl(u).endsWith(`a${i + 1}.webp`) ? ' aria-pressed="true"' : ''}><img src="img/ava/a${i + 1}.webp" alt=""></button>`).join('')}</div>
+      <div class="ava-pick" hidden></div>
       <dl class="acct-dl">
         <dt>${esc(S.email)}</dt><dd>${esc(u.email || '')}${google ? '' : ` · <span class="${u.emailVerified ? 'v-ok' : 'v-no'}">${esc(u.emailVerified ? S.verified : S.unverified)}</span>${u.emailVerified ? '' : ` <button type="button" class="linkbtn" data-resend>${esc(S.resend)}</button>`}`}</dd>
         <dt>${esc(S.via)}</dt><dd>${esc(google ? S.viaGoogle : S.viaMail)}</dd>
@@ -201,10 +246,7 @@ function drawPage(u) {
   });
   const pk = page.querySelector('.ava-pick');
   page.querySelector('[data-ava]').addEventListener('click', () => { pk.hidden = !pk.hidden; });
-  pk.querySelectorAll('[data-n]').forEach((b) => b.addEventListener('click', async () => {
-    try { await A.updateProfile(u, { photoURL: avaAbs(b.dataset.n) }); } catch (e) { return say(errText(e)); }
-    page.querySelector('.acct-ph').src = avaUrl(u); pk.querySelectorAll('[data-n]').forEach((x) => x.setAttribute('aria-pressed', x === b)); pk.hidden = true; drawHead(u);
-  }));
+  drawPick(u);
   const rs = page.querySelector('[data-resend]');
   if (rs) rs.addEventListener('click', async () => { try { await A.sendEmailVerification(u); say(S.verifySent.replace('%', u.email), true); } catch (e) { say(errText(e)); } });
   page.querySelector('[data-out]').addEventListener('click', () => A.signOut(auth));
