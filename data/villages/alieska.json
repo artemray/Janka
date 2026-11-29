@@ -1,0 +1,28 @@
+{
+ "id": "alieska",
+ "name": {
+  "ru": "Олесская (Алеська)",
+  "be": "Алеська",
+  "en": "Aleśka"
+ },
+ "kind": {
+  "ru": "хутор и фольварк",
+  "be": "хутар і фальварак",
+  "en": "farmstead and folwark"
+ },
+ "parish": null,
+ "alt": "Олесская (Алеська) Алеська Aleśka Алеськая Olesska Oleska Роза Люксембург Roza Liuksiemburh",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "nameNow": {
+  "ru": "в составе д. Роза Люксембург",
+  "be": "у складзе в. Роза Люксембург",
+  "en": "part of Roza Liuksiemburh"
+ },
+ "region": {
+  "ru": "Ельский р-н, Добрынский с/с",
+  "be": "Ельскі р-н, Добрынскі с/с",
+  "en": "Jeĺsk district, Dobryń village council"
+ }
+}

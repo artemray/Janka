@@ -9,7 +9,7 @@
           уезд его прихода → уезд ближайшего храма в 12 км; вручную можно задать в prihod-uezd.json ключом «v:<место>».
 Выход: {"u": {<id уезда>: {"ru","be","en"}}, "m": {"p:<храм>" | "v:<место>": <id уезда>}}.
 Запускается из tools/added.py."""
-import json, glob, math, re, collections, os, sys
+import unicodedata, re, json, glob, math, re, collections, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda p: json.load(open(os.path.join(ROOT, p), encoding='utf-8'))
@@ -22,7 +22,7 @@ manual = {k: v for k, v in manual.items() if not k.startswith('_')}
 
 U, by_ru = {}, {}          # id → names; «Минский» → id
 def add_u(names):
-    uid = names['en'].split()[0].lower().translate(LAT)
+    uid = re.sub('[^a-z]', '', unicodedata.normalize('NFKD', names['en'].split()[0].lower().translate(LAT)).encode('ascii', 'ignore').decode())
     U.setdefault(uid, {'ru': names['ru'].split(',')[0], 'be': names['be'].split(',')[0], 'en': names['en'].split(',')[0]})
     by_ru[names['ru'].split()[0]] = uid
     return uid
@@ -30,8 +30,14 @@ def add_u(names):
 V = {}
 for f in sorted(glob.glob(os.path.join(ROOT, 'data/villages/*.json'))):
     V[os.path.basename(f)[:-5]] = json.load(open(f, encoding='utf-8'))
+def uez_part(r):
+    """из «Красно-Будская волость, Гомельский уезд, …» — только часть с уездом (в be/en — та же по счёту)"""
+    parts = {k: [x.strip() for x in str(r.get(k, '')).split(',')] for k in ('ru', 'be', 'en')}
+    i = next((j for j, x in enumerate(parts['ru']) if 'уезд' in x), 0)
+    return {k: (v[i] if i < len(v) else v[0]) for k, v in parts.items()}
 for d in V.values():
     if isinstance(d.get('region'), dict) and 'уезд' in d['region'].get('ru', ''):
+        d['region'] = uez_part(d['region'])
         add_u(d['region'])
 for k, (ru, be, en) in {'Минский': ('Минский уезд', 'Мінскі павет', 'Minski district'), 'Игуменский': ('Игуменский уезд', 'Ігуменскі павет', 'Ihumienski district'),
                         'Ошмянский': ('Ошмянский уезд', 'Ашмянскі павет', 'Ašmianski district'), 'Бобруйский': ('Бобруйский уезд', 'Бабруйскі павет', 'Babrujski district'),
@@ -84,6 +90,12 @@ for vid, d in V.items():
 
 used = set(M.values())
 out = {'u': {k: v for k, v in sorted(U.items()) if k in used}, 'm': dict(sorted(M.items()))}
+# волости (державца держит волость): справочник data/spravochnik/volosti.json → w (названия), mw (место → волость)
+vp = os.path.join(ROOT, 'data/spravochnik/volosti.json')
+if os.path.exists(vp):
+    W = {k: v for k, v in json.load(open(vp, encoding='utf-8')).items() if not k.startswith('_')}
+    out['w'] = {k: {'ru': v['ru'], 'be': v['be'], 'en': v['en'], 'uezd': v.get('uezd', '')} for k, v in sorted(W.items())}
+    out['mw'] = {t: k for k, v in sorted(W.items()) for t in v.get('places', [])}
 json.dump(out, open(os.path.join(ROOT, 'data/uezd-map.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 cnt = collections.Counter(M.values())
 print('uezd-map:', len(M), 'из', len(places) + len(V), '·', dict(src), '·', ', '.join(f"{U[k]['ru']} {n}" for k, n in cnt.most_common()))

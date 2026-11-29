@@ -1,0 +1,23 @@
+{
+ "id": "asipouka-naraula",
+ "name": {
+  "ru": "Осиповка",
+  "be": "Асіпоўка",
+  "en": "Asipoŭka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Осиповка Асіпоўка Asipoŭka Osipowka Osipovka",
+ "docs": [],
+ "lat": 51.547222,
+ "lng": 29.756389,
+ "region": {
+  "ru": "Наровлянский р-н, Вербовичский с/с · упразднена (жители переселены в 1986)",
+  "be": "Нараўлянскі р-н, Вербавіцкі с/с · скасавана (жыхары адселены ў 1986)",
+  "en": "Naraŭla district, Vierbavičy village council · abolished (residents resettled in 1986)"
+ }
+}

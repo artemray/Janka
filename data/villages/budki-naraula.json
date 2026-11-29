@@ -1,0 +1,23 @@
+{
+ "id": "budki-naraula",
+ "name": {
+  "ru": "Будки",
+  "be": "Будкі",
+  "en": "Budki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Будки Будкі Budki",
+ "docs": [],
+ "lat": 51.721127,
+ "lng": 29.260689,
+ "region": {
+  "ru": "Наровлянский р-н, Головчицкий с/с",
+  "be": "Нараўлянскі р-н, Галоўчыцкі с/с",
+  "en": "Naraŭla district, Haloŭčycy village council"
+ }
+}

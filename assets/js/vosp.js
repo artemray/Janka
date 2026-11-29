@@ -1,15 +1,16 @@
 /* Воспоминания посетителей: у мест (деревень) — среди находок (у храмов не показываются, решение автора 28.11), «Мои воспоминания» и проверка в аккаунте.
    Firestore, коллекция stories: { target 'p:<приход>' | 'v:<место>', targetName {lang: название}, title, text,
    authorUid, authorName ('' — без имени), status pending|published|rejected, createdAt, lang, reviewedAt }.
-   Публикуются только после проверки (решение автора 28.11.2026): проверяет администратор (на «Управлении») или дедич
-   этого места (на «Управлении владением»; его владения — документ dedichy/<uid>, решение 29.11). Воспоминание дедича о своём месте
-   публикуется сразу. Правила доступа — firestore.rules. */
+   С 29.11.2026 (решение автора) публикуются сразу, без проверки. Дедич, староста этого места или великий князь
+   (на «Управлении владением» / «Управлении») может воспоминание подтвердить (status verified — на странице отметка «подтверждено»)
+   или удалить как спам; за каждые 10 таких действий — грош (вместе с разбором правок; скрипт, действие mem).
+   Владения — документ dedichy/<uid>. Правила доступа — firestore.rules. */
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
   title: L3('Воспоминания', 'Успаміны', 'Memories'),
-  lead: L3('Истории, связанные с этим местом: о людях и семьях, о храме, о жизни деревни. Их пишут посетители сайта; публикуются после проверки.',
-    'Гісторыі, звязаныя з гэтым месцам: пра людзей і сем’і, пра храм, пра жыццё вёскі. Іх пішуць наведвальнікі сайта; публікуюцца пасля праверкі.',
-    'Stories connected with this place: about people and families, the church, village life. They are written by visitors and published after review.'),
+  lead: L3('Истории, связанные с этим местом: о людях и семьях, о храме, о жизни деревни. Их пишут посетители сайта.',
+    'Гісторыі, звязаныя з гэтым месцам: пра людзей і сем’і, пра храм, пра жыццё вёскі. Іх пішуць наведвальнікі сайта.',
+    'Stories connected with this place: about people and families, the church, village life. They are written by visitors.'),
   none: L3('Воспоминаний пока нет — ваше может стать первым.', 'Успамінаў пакуль няма — ваш можа стаць першым.', 'No memories yet — yours could be the first.'),
   add: L3('Добавить воспоминание', 'Дадаць успамін', 'Add a memory'),
   fTitle: L3('Заголовок', 'Загаловак', 'Title'),
@@ -19,12 +20,12 @@ const S = {
     'Што вы памятаеце або ведаеце ад родных: хто тут жыў, як выглядалі храм і вёска, што расказвалі старэйшыя…',
     'What you remember or have heard from relatives: who lived here, what the church and village looked like, what the elders told…'),
   anon: L3('Не показывать моё имя', 'Не паказваць маё імя', 'Do not show my name'),
-  rules: L3('Публикуются после проверки. Пожалуйста, не указывайте адреса, телефоны и другие личные данные живых людей без их согласия.',
-    'Публікуюцца пасля праверкі. Калі ласка, не пазначайце адрасы, тэлефоны і іншыя асабістыя дадзеныя жывых людзей без іх згоды.',
-    'Published after review. Please do not include addresses, phone numbers or other personal data of living people without their consent.'),
-  send: L3('Отправить на проверку', 'Адправіць на праверку', 'Submit for review'),
+  rules: L3('Публикуется сразу. Пожалуйста, не указывайте адреса, телефоны и другие личные данные живых людей без их согласия.',
+    'Публікуецца адразу. Калі ласка, не пазначайце адрасы, тэлефоны і іншыя асабістыя дадзеныя жывых людзей без іх згоды.',
+    'Published at once. Please do not include addresses, phone numbers or other personal data of living people without their consent.'),
+  send: L3('Опубликовать', 'Апублікаваць', 'Publish'),
   cancel: L3('Отмена', 'Адмена', 'Cancel'),
-  thanks: L3('Спасибо! Воспоминание появится здесь после проверки. Его статус — в вашем аккаунте.', 'Дзякуй! Успамін з’явіцца тут пасля праверкі. Яго статус — у вашым акаўнце.', 'Thank you! The memory will appear here after review. Its status is in your account.'),
+  thanks: L3('Спасибо! Воспоминание опубликовано — обновите страницу, чтобы увидеть его среди остальных.', 'Дзякуй! Успамін апублікаваны — абнавіце старонку, каб убачыць яго сярод астатніх.', 'Thank you! The memory is published — reload the page to see it with the others.'),
   short: L3('Напишите хотя бы пару предложений.', 'Напішыце хаця б пару сказаў.', 'Please write at least a couple of sentences.'),
   verify: L3('Чтобы публиковать, подтвердите почту — ссылка в письме после регистрации (оно могло попасть в спам).', 'Каб публікаваць, пацвердзіце пошту — спасылка ў лісце пасля рэгістрацыі (ён мог трапіць у спам).', 'To post, please confirm your email — the link is in the sign-up email (check spam).'),
   loginToAdd: L3('Войти, чтобы добавить', 'Увайсці, каб дадаць', 'Sign in to add'),
@@ -33,16 +34,25 @@ const S = {
   err: L3('Не получилось отправить. Попробуйте ещё раз.', 'Не атрымалася адправіць. Паспрабуйце яшчэ раз.', 'Could not submit. Please try again.'),
   mine: L3('Мои воспоминания', 'Мае ўспаміны', 'My memories'),
   mineNone: L3('Вы ещё не добавляли воспоминаний. Добавить можно на странице любого храма или места.', 'Вы яшчэ не дадавалі ўспамінаў. Дадаць можна на старонцы любога храма або месца.', 'You have not added any memories yet. You can add one on the page of any church or place.'),
-  st: { pending: L3('на проверке', 'на праверцы', 'under review'), published: L3('опубликовано', 'апублікавана', 'published'), rejected: L3('отклонено', 'адхілена', 'declined') },
+  st: { pending: L3('на проверке', 'на праверцы', 'under review'), published: L3('опубликовано', 'апублікавана', 'published'), verified: L3('подтверждено', 'пацверджана', 'confirmed'), rejected: L3('отклонено', 'адхілена', 'declined') },
+  ok: L3('Подтвердить', 'Пацвердзіць', 'Confirm'),
+  spam: L3('Удалить (спам)', 'Выдаліць (спам)', 'Delete (spam)'),
+  okMark: L3('подтверждено', 'пацверджана', 'confirmed'),
+  okTip: L3('Подтверждено дедичем этого места', 'Пацверджана дзедзічам гэтага месца', 'Confirmed by the dziedzic of this place'),
+  modLead2: L3('Новые воспоминания уже опубликованы. Подтвердите настоящие или удалите спам — за каждые 10 действий грош.',
+    'Новыя ўспаміны ўжо апублікаваныя. Пацвердзіце сапраўдныя або выдаліце спам — за кожныя 10 дзеянняў грош.',
+    'New memories are already published. Confirm genuine ones or delete spam — one grosz for every 10 actions.'),
+  verifiedList: L3('Подтверждённые', 'Пацверджаныя', 'Confirmed'),
   del: L3('удалить', 'выдаліць', 'delete'),
   delSure: L3('Удалить это воспоминание?', 'Выдаліць гэты ўспамін?', 'Delete this memory?'),
-  mod: L3('Проверка воспоминаний', 'Праверка ўспамінаў', 'Review of memories'),
+  mod: L3('Новые воспоминания', 'Новыя ўспаміны', 'New memories'),
   modNone: L3('Новых воспоминаний нет.', 'Новых успамінаў няма.', 'No new memories.'),
+  modDone: L3('Готово.', 'Гатова.', 'Done.'),
   publish: L3('Опубликовать', 'Апублікаваць', 'Publish'),
   reject: L3('Отклонить', 'Адхіліць', 'Decline'),
   unpublish: L3('Снять с публикации', 'Зняць з публікацыі', 'Unpublish'),
   published: L3('Опубликованные', 'Апублікаваныя', 'Published'),
-  modDed: L3('Воспоминания на проверку', 'Успаміны на праверку', 'Memories to review'),
+  modDed: L3('Новые воспоминания', 'Новыя ўспаміны', 'New memories'),
   modDedLead: L3('Новые воспоминания о ваших деревнях и храмах. Опубликованное увидят все посетители.',
     'Новыя ўспаміны пра вашы вёскі і храмы. Апублікаванае ўбачаць усе наведвальнікі.',
     'New memories about your villages and churches. Once published, everyone will see them.'),
@@ -100,7 +110,7 @@ async function placeSection() {
     <p class="mem-lead">${esc(S.lead)}</p><div class="mem-form" hidden></div><div class="mem-list"></div>`;
   const list = sec.querySelector('.mem-list');
   try {
-    const snap = await F.getDocs(F.query(F.collection(db, 'stories'), F.where('target', '==', target), F.where('status', '==', 'published')));
+    const snap = await F.getDocs(F.query(F.collection(db, 'stories'), F.where('target', '==', target), F.where('status', 'in', ['published', 'verified'])));
     const items = snap.docs.map((d) => d.data()).sort(byDate);
     list.innerHTML = items.length ? items.map(card).join('') : `<p class="mem-none">${esc(S.none)}</p>`;
     list.querySelectorAll('.mem-more').forEach((b) => b.addEventListener('click', () => { b.closest('.mem-card').classList.add('open'); b.remove(); }));
@@ -112,7 +122,7 @@ async function villageMode() {
   const target = targetId();
   const JF = window.JankaFinds = window.JankaFinds || { mem: [] };
   try {
-    const snap = await F.getDocs(F.query(F.collection(db, 'stories'), F.where('target', '==', target), F.where('status', '==', 'published')));
+    const snap = await F.getDocs(F.query(F.collection(db, 'stories'), F.where('target', '==', target), F.where('status', 'in', ['published', 'verified'])));
     JF.mem = snap.docs.map((d) => ({ ...d.data(), mem: true })).sort(byDate);
     if (JF.redraw) JF.redraw();
   } catch (e) {}
@@ -141,7 +151,7 @@ function card(s) {
   const long = (s.text || '').length > 700;
   return `<article class="mem-card${long ? '' : ' open'}"><h3>${esc(s.title || '')}</h3><div class="mem-text">${paras(s.text)}</div>
     ${long ? `<button type="button" class="linkbtn mem-more">${esc(S.more)}</button>` : ''}
-    <p class="mem-by">${esc(s.authorName || S.anonName)} · ${esc(fmt(s.createdAt))}</p></article>`;
+    <p class="mem-by">${esc(s.authorName || S.anonName)} · ${esc(fmt(s.createdAt))}${s.status === 'verified' ? ` · <span class="mem-ok" title="${esc(S.okTip)}">✓ ${esc(S.okMark)}</span>` : ''}</p></article>`;
 }
 function openForm(target) {
   if (!ctx.auth.currentUser) return window.JankaLogin();
@@ -174,7 +184,7 @@ async function formInto(box, target, onCancel) {
       await F.addDoc(F.collection(db, 'stories'), {
         target, targetName: { [LANG]: h1 ? h1.textContent.trim() : '' }, title: f.title.value.trim(), text,
         authorUid: u.uid, authorName: f.anon.checked ? '' : (u.displayName || '').slice(0, 80),
-        status: own ? 'published' : 'pending', createdAt: F.serverTimestamp(), lang: LANG,
+        status: 'published', createdAt: F.serverTimestamp(), lang: LANG,
       });
       box.innerHTML = `<p class="al-msg ok">${esc(own ? S.thanksDed : S.thanks)}</p>`;
     } catch (e) { msg.textContent = S.err; btn.disabled = false; }
@@ -200,8 +210,9 @@ async function accountSections(u) {
     }));
   } catch (e) {}
 }
-/* проверка воспоминаний: администратор (документ admins/<uid>) — все, на странице «Управление»;
-   дедич (lands) — только своих мест, там же («Управление владением») */
+/* воспоминания своих мест: администратор (документ admins/<uid>) — все, на странице «Управление»;
+   дедич/староста (lands) — только своих мест («Управление владением»). Новые уже опубликованы: «Подтвердить» (verified) или
+   «Удалить (спам)». Сначала действие отмечается на сервере (скрипт: action mem — считает к разбору, грош за 10), потом меняется Firestore. */
 async function modSection(box, u, lands) {
   if (!lands) {
     let admin = false;
@@ -209,24 +220,32 @@ async function modSection(box, u, lands) {
     if (!admin) return;
   }
   const mod = document.createElement('section'); mod.className = 'acct-card mem-acc mem-mod'; box.appendChild(mod);
-  const get = async (st) => {
-    if (!lands) return (await F.getDocs(F.query(F.collection(db, 'stories'), F.where('status', '==', st)))).docs;
-    const all = await Promise.all(lands.map((t) => F.getDocs(F.query(F.collection(db, 'stories'), F.where('target', '==', t), F.where('status', '==', st)))));
+  const get = async (sts) => {
+    if (!lands) return (await F.getDocs(F.query(F.collection(db, 'stories'), F.where('status', 'in', sts)))).docs;
+    const all = await Promise.all(lands.map((t) => F.getDocs(F.query(F.collection(db, 'stories'), F.where('target', '==', t), F.where('status', 'in', sts)))));
     return all.flatMap((x) => x.docs);
   };
+  const tell = (id, act) => (window.JankaApi ? window.JankaApi('mem', { id, act }).catch(() => null) : Promise.resolve(null));
   const draw = async () => {
-    const [p, pub] = await Promise.all(['pending', 'published'].map(get));
-    const pend = p.map((d) => ({ id: d.id, ...d.data() })).sort(byDate).reverse();
-    const done = pub.map((d) => ({ id: d.id, ...d.data() })).sort(byDate);
-    mod.innerHTML = `<h2>${esc(lands ? S.modDed : S.mod)} <span class="mem-n">${pend.length}</span></h2>${lands ? `<p class="mem-none">${esc(S.modDedLead)}</p>` : ''}
+    const [p, ver] = await Promise.all([get(['pending', 'published']), get(['verified'])]);
+    const pend = p.map((d) => ({ id: d.id, ...d.data() })).filter((s) => s.authorUid !== u.uid).sort(byDate).reverse();
+    const done = ver.map((d) => ({ id: d.id, ...d.data() })).sort(byDate);
+    mod.innerHTML = `<h2>${esc(lands ? S.modDed : S.mod)} <span class="mem-n">${pend.length}</span></h2><p class="mem-none">${esc(S.modLead2)}</p>
       ${pend.length ? pend.map((s) => `<article class="mem-card open" data-id="${esc(s.id)}">
         <p class="mem-where"><a href="${targetUrl(s.target)}">${esc(nameOf(s.targetName))}</a> · ${esc(s.authorName || S.anonName)} · ${esc(fmt(s.createdAt))}</p>
         <h3>${esc(s.title || '')}</h3><div class="mem-text">${paras(s.text)}</div>
-        <div class="mem-btns"><button type="button" class="btn-line" data-st="published">${esc(S.publish)}</button><button type="button" class="linkbtn danger" data-st="rejected">${esc(S.reject)}</button></div></article>`).join('') : `<p class="mem-none">${esc(S.modNone)}</p>`}
-      ${done.length ? `<details class="mem-pub"><summary>${esc(S.published)} (${done.length})</summary>${done.map((s) => `<div class="mem-row" data-id="${esc(s.id)}"><div><a href="${targetUrl(s.target)}">${esc(nameOf(s.targetName))}</a> · <b>${esc(s.title || '—')}</b><span class="mem-date">${esc(fmt(s.createdAt))}</span></div><button type="button" class="linkbtn danger" data-st="rejected">${esc(S.unpublish)}</button></div>`).join('')}</details>` : ''}`;
-    mod.querySelectorAll('[data-st]').forEach((b) => b.addEventListener('click', async () => {
-      const id = b.closest('[data-id]').dataset.id; b.disabled = true;
-      try { await F.updateDoc(F.doc(db, 'stories', id), { status: b.dataset.st, reviewedAt: F.serverTimestamp(), reviewedBy: u.uid }); await draw(); } catch (e) { b.disabled = false; }
+        <div class="mem-btns"><button type="button" class="btn-line" data-act="ok">${esc(S.ok)}</button><button type="button" class="linkbtn danger" data-act="del">${esc(S.spam)}</button></div></article>`).join('') : `<p class="mem-none">${esc(S.modNone)}</p>`}
+      ${done.length ? `<details class="mem-pub"><summary>${esc(S.verifiedList)} (${done.length})</summary>${done.map((s) => `<div class="mem-row" data-id="${esc(s.id)}"><div><a href="${targetUrl(s.target)}">${esc(nameOf(s.targetName))}</a> · <b>${esc(s.title || '—')}</b><span class="mem-date">${esc(fmt(s.createdAt))}</span></div><button type="button" class="linkbtn danger" data-act="del">${esc(S.spam)}</button></div>`).join('')}</details>` : ''}`;
+    mod.querySelectorAll('[data-act]').forEach((b) => b.addEventListener('click', async () => {
+      const row = b.closest('[data-id]'), id = row.dataset.id, act = b.dataset.act;
+      if (act === 'del' && !b.dataset.sure) { b.dataset.sure = 1; b.textContent = S.delSure; return; }
+      row.querySelectorAll('button').forEach((x) => { x.disabled = true; });
+      try {
+        await tell(id, act);
+        if (act === 'del') await F.deleteDoc(F.doc(db, 'stories', id));
+        else await F.updateDoc(F.doc(db, 'stories', id), { status: 'verified', reviewedAt: F.serverTimestamp(), reviewedBy: u.uid });
+        await draw();
+      } catch (e) { row.querySelectorAll('button').forEach((x) => { x.disabled = false; }); }
     }));
   };
   try { await draw(); } catch (e) { console.warn('mem-mod', e); mod.remove(); }

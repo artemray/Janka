@@ -785,3 +785,4 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .55); }
   color: #F6E7C6; background: linear-gradient(#8E2418, #6E160D); border: 1px solid #4E0E07; box-shadow: inset 0 0 0 2px rgba(224, 194, 122, .55), 0 2px 6px rgba(50, 15, 5, .35); }
 .priv-ok:hover { background: linear-gradient(#A02A1C, #7E1A10); }
 .priv-ok:focus-visible { outline: 2px solid #C9A36B; outline-offset: 3px; }
+.mem-ok { color: var(--teal); white-space: nowrap; }

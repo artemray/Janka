@@ -1,0 +1,23 @@
+{
+ "id": "buk-naraula",
+ "name": {
+  "ru": "Бук",
+  "be": "Бук",
+  "en": "Buk"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Бук Buk",
+ "docs": [],
+ "lat": 51.4,
+ "lng": 29.342222,
+ "region": {
+  "ru": "Наровлянский р-н, Кировский с/с · упразднена (жители переселены в 1986)",
+  "be": "Нараўлянскі р-н, Кіраўскі с/с · скасавана (жыхары адселены ў 1986)",
+  "en": "Naraŭla district, Kiraŭ village council · abolished (residents resettled in 1986)"
+ }
+}

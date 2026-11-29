@@ -76,13 +76,13 @@
   const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
   const tgt = (p) => (p.revisions ? 'v:' : 'p:') + p.id;
   const isMine = (p) => { const l = (MYM && MYM.lands) || []; if (!l.length) return false; const k = tgt(p);
-    return l.includes(k) || (!!UZ && !!UZ.m[k] && l.includes('u:' + UZ.m[k])); };
+    return l.includes(k) || (!!UZ && !!UZ.m[k] && l.includes('u:' + UZ.m[k])) || (!!UZ && !!(UZ.mw || {})[k] && l.includes('w:' + UZ.mw[k])); };
   const hasMine = () => !!MYM && (MYM.lands || []).length > 0 && (places.some(isMine) || villages.some(isMine));
   const myRedraw = () => { if (kind === 'mine' && !hasMine()) kind = ''; drawLegend(); drawModes(); drawMarkers(); };
-  document.addEventListener('janka-me', (e) => { MYM = e.detail || null; if (MYM && MYM.rank === 'староста' && !UZ) loadUezd().then((d) => { UZ = d; myRedraw(); }); else myRedraw(); });
+  document.addEventListener('janka-me', (e) => { MYM = e.detail || null; if (MYM && (MYM.rank === 'староста' || MYM.rank === 'державца') && !UZ) loadUezd().then((d) => { UZ = d; myRedraw(); }); else myRedraw(); });
   document.addEventListener('janka-user', (e) => { if (!e.detail) { MYM = null; myRedraw(); } });
   /* если «me» пришёл раньше, чем карта загрузилась, — из кэша вкладки */
-  try { const ju = window.JankaUser, c = ju && ju.uid && JSON.parse(sessionStorage.getItem('janka-me-' + ju.uid) || 'null'); if (c && c.m) { MYM = c.m; if (MYM.rank === 'староста') loadUezd().then((d) => { UZ = d; myRedraw(); }); } } catch (e) {}
+  try { const ju = window.JankaUser, c = ju && ju.uid && JSON.parse(sessionStorage.getItem('janka-me-' + ju.uid) || 'null'); if (c && c.m) { MYM = c.m; if (MYM.rank === 'староста' || MYM.rank === 'державца') loadUezd().then((d) => { UZ = d; myRedraw(); }); } } catch (e) {}
   const inYears = (p) => {
     if (ya === Y0 && yb === Y1) return true;
     if (p.revisions) return vYears(p).some((y) => y >= ya && y <= yb);

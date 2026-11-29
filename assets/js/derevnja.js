@@ -90,7 +90,7 @@
       const x = all[(off + k) % all.length];
       if (x.mem) {
         const top = `<span class="top"><b class="tag-mem">${esc(L3('Воспоминание', 'Успамін', 'Memory'))}</b><span>${esc(memDate(x))}</span></span>`;
-        const by = x.authorName || L3('имя не указано', 'імя не пазначана', 'name not shown');
+        const by = (x.authorName || L3('имя не указано', 'імя не пазначана', 'name not shown')) + (x.status === 'verified' ? ' · ✓ ' + L3('подтверждено дедичем', 'пацверджана дзедзічам', 'confirmed by the dziedzic') : '');
         return `<div class="find mem-find"><button type="button">${top}<span class="txt"><b>${esc(x.title || '')}</b>${x.title ? ' — ' : ''}${esc(x.text)}</span><span class="src">${esc(by)}</span></button>
           <div class="pop" role="dialog">${top}<h3>${esc(x.title || '')}</h3><div class="mtxt">${paras(x.text)}</div><span class="src">${esc(by)}</span></div></div>`;
       }

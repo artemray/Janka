@@ -22,17 +22,16 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
-    // Воспоминания: видны всем после публикации; автор видит свои; публикует администратор или дедич этого места
-    // (воспоминание самого дедича о своём месте публикуется сразу)
+    // Воспоминания (с 29.11.2026): публикуются сразу; дедич/староста этого места или администратор может подтвердить
+    // (status 'verified') или удалить (спам); автор может удалить своё
     match /stories/{id} {
-      allow read: if resource.data.status == 'published'
+      allow read: if resource.data.status in ['published', 'verified']
                   || (signedIn() && resource.data.authorUid == request.auth.uid)
                   || isAdmin() || isDedich(resource.data.target);
       allow create: if verified()
         && request.resource.data.keys().hasOnly(['target', 'targetName', 'title', 'text', 'authorUid', 'authorName', 'status', 'createdAt', 'lang'])
         && request.resource.data.authorUid == request.auth.uid
-        && (request.resource.data.status == 'pending'
-            || (request.resource.data.status == 'published' && (isAdmin() || isDedich(request.resource.data.target))))
+        && request.resource.data.status in ['published', 'pending']
         && request.resource.data.createdAt == request.time
         && request.resource.data.target is string && request.resource.data.target.size() < 100
         && request.resource.data.title is string && request.resource.data.title.size() <= 150
@@ -40,8 +39,8 @@ service cloud.firestore {
         && request.resource.data.authorName is string && request.resource.data.authorName.size() <= 80;
       allow update: if (isAdmin() || isDedich(resource.data.target))
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'reviewedAt', 'reviewedBy'])
-        && request.resource.data.status in ['pending', 'published', 'rejected'];
-      allow delete: if isAdmin() || (signedIn() && resource.data.authorUid == request.auth.uid);
+        && request.resource.data.status in ['pending', 'published', 'verified', 'rejected'];
+      allow delete: if isAdmin() || isDedich(resource.data.target) || (signedIn() && resource.data.authorUid == request.auth.uid);
     }
 
     // Письма между участниками (например, дедичу): видят только отправитель и получатель; почты друг друга они не видят

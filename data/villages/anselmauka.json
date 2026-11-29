@@ -1,0 +1,28 @@
+{
+ "id": "anselmauka",
+ "name": {
+  "ru": "Ансельмовка",
+  "be": "Ансельмаўка",
+  "en": "Ansielmaŭka"
+ },
+ "kind": {
+  "ru": "колония",
+  "be": "калонія",
+  "en": "colony"
+ },
+ "parish": null,
+ "alt": "Ансельмовка Ансельмаўка Ansielmaŭka Anselmówka Anselmowka немецкая колония Роза Люксембург Roza Liuksiemburh",
+ "docs": [],
+ "lat": 51.687408,
+ "lng": 29.151987,
+ "nameNow": {
+  "ru": "в составе д. Роза Люксембург",
+  "be": "у складзе в. Роза Люксембург",
+  "en": "part of Roza Liuksiemburh"
+ },
+ "region": {
+  "ru": "Ельский р-н, Добрынский с/с",
+  "be": "Ельскі р-н, Добрынскі с/с",
+  "en": "Jeĺsk district, Dobryń village council"
+ }
+}

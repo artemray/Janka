@@ -312,6 +312,7 @@ function withFix(html, row, sheet, sheetId) { return html.replace(/<\/td><\/tr>$
 const RANKS = {
   'великий князь': { ru: 'великий князь', be: 'вялікі князь', en: 'grand duke' },
   'староста': { ru: 'староста', be: 'стараста', en: 'starosta' },
+  'державца': { ru: 'державца', be: 'дзяржаўца', en: 'dzierżawca' },
   'шляхтич': { ru: 'шляхтич', be: 'шляхціч', en: 'nobleman (szlachcic)' },
   'крестьянин': { ru: 'крестьянин', be: 'селянін', en: 'peasant' },
 };
@@ -326,7 +327,8 @@ const dedName = (sex) => (sex === 'f' ? (LANG === 'en' ? 'Dziedziczka' : LANG ==
 const sexOf = (u) => ((/img\/ava\/[a-z]+-([mf])\d/.exec((u && u.photoURL) || '') || [])[1] || '');
 /* уезды храмов и мест (tools/uezdy.py → data/uezd-map.json): {u: {<id>: {ru, be, en}}, m: {'p:…'|'v:…': <id>}} */
 let uezdP = null;
-function loadUezd() { return uezdP || (uezdP = fetch('data/uezd-map.json').then((r) => r.json()).catch(() => ({ u: {}, m: {} }))); }
+/* и волости (data/spravochnik/volosti.json): w: {<id>: {ru, be, en, uezd}}, mw: {'p:…'|'v:…': <id>} */
+function loadUezd() { return uezdP || (uezdP = fetch('data/uezd-map.json').then((r) => r.json()).then((d) => Object.assign({ w: {}, mw: {} }, d)).catch(() => ({ u: {}, m: {}, w: {}, mw: {} }))); }
 /* дедичи, старосты, правки названий и точек мест, uid великого князя — один запрос к серверу на вкладку (кэш 5 мин) */
 let ownersP = null;
 function loadOwners(fresh) {
@@ -373,10 +375,16 @@ function latBe(s) {
   }
   return out;
 }
-/* держит ли сословие с владениями lands это место (как на сервере): дедич — само место; староста — и весь свой уезд */
+/* держит ли сословие с владениями lands это место (как на сервере): дедич — само место; державца — и всю свою волость;
+   староста — весь свой уезд */
+const HOLDERS = ['шляхтич', 'державца', 'староста'];
 function holds(m, target, U) {
   if (!m || !target) return false;
   if (m.rank === 'великий князь') return true;
   const l = m.lands || [];
-  return (m.rank === 'шляхтич' || m.rank === 'староста') && (l.includes(target) || (m.rank === 'староста' && !!U && !!U.m[target] && l.includes('u:' + U.m[target])));
+  if (!HOLDERS.includes(m.rank)) return false;
+  if (l.includes(target)) return true;
+  if (!U) return false;
+  if (m.rank === 'староста' && U.m[target] && l.includes('u:' + U.m[target])) return true;
+  return (m.rank === 'державца' || m.rank === 'староста') && !!(U.mw || {})[target] && l.includes('w:' + U.mw[target]);
 }

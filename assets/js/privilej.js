@@ -11,7 +11,7 @@ let busy = false;
 async function names(lands) {
   const [V, P, U] = await Promise.all([loadJSON('data/villages.json').catch(() => []), loadJSON('data/places.json').catch(() => []), loadUezd().catch(() => ({ u: {} }))]);
   const vm = Object.fromEntries(V.map((v) => [v.id, v.name])), pm = Object.fromEntries(P.map((p) => [p.id, p.name]));
-  return lands.map((l) => { const [k, id] = l.split(':'); return { k, id, n: k === 'v' ? vm[id] : k === 'p' ? pm[id] : (U.u || {})[id] }; }).filter((x) => x.n);
+  return lands.map((l) => { const [k, id] = l.split(':'); return { k, id, n: k === 'v' ? vm[id] : k === 'p' ? pm[id] : k === 'w' ? (U.w || {})[id] : (U.u || {})[id] }; }).filter((x) => x.n);
 }
 const href = (x) => (x.k === 'v' ? `derevnja.html?v=${encodeURIComponent(x.id)}` : x.k === 'p' ? `prihod.html?p=${encodeURIComponent(x.id)}` : '');
 const link = (x, label) => (href(x) ? `<a href="${href(x)}">${esc(label)}</a>` : esc(label));
@@ -19,17 +19,18 @@ const list = (a, and) => (a.length < 2 ? a[0] : a.slice(0, -1).join(', ') + ` ${
 
 function text(who, f, items, d) {
   if (LANG === 'en') {
-    const what = list(items.map((x) => (x.k === 'u' ? 'the district of ' : x.k === 'p' ? 'the parish of ' : '') + link(x, x.n.en)), 'and');
+    const what = list(items.map((x) => (x.k === 'u' || x.k === 'w' ? 'the ' : x.k === 'p' ? 'the parish of ' : '') + link(x, x.n.en)), 'and');
     const one = items.length === 1, hh = f ? 'her' : 'him';
     return [`We make it known by this Our letter to each and every one whom it may concern.`,
-      `In recognition of the faithful and diligent service rendered to Us by ${who}, We, the Grand Duke, of Our princely grace, have granted to ${hh} in perpetual tenure ${what}, to hold the said ${one ? (items[0].k === 'v' ? 'village' : items[0].k === 'p' ? 'parish' : 'district') : 'lands'}, to manage ${one ? 'its' : 'their'} affairs and to look after ${one ? 'its' : 'their'} people.`,
+      `In recognition of the faithful and diligent service rendered to Us by ${who}, We, the Grand Duke, of Our princely grace, have granted to ${hh} in perpetual tenure ${what}, to hold the said ${one ? (items[0].k === 'v' ? 'village' : items[0].k === 'p' ? 'parish' : items[0].k === 'w' ? 'volost' : 'district') : 'lands'}, to manage ${one ? 'its' : 'their'} affairs and to look after ${one ? 'its' : 'their'} people.`,
       `In witness whereof We have given this Our letter under Our seal.`,
       `Given in the year of Our Lord ${d.getFullYear()},<br>on the ${ord(d.getDate())} day of ${MON_EN[d.getMonth()]}.`];
   }
   const nm = (x) => (LANG === 'be' ? x.n.be : x.n.ru);
-  const what = list(items.map((x) => (x.k === 'u' ? 'поветъ ' : x.k === 'p' ? 'парафию ' : '') + link(x, nm(x))), 'и');
+  const acc = (x) => (x.k === 'w' ? nm(x).replace(/ая(\s)/, 'ую$1') : nm(x));   /* «Дудичская волость» → «Дудичскую волость» */
+  const what = list(items.map((x) => (x.k === 'p' ? 'парафию ' : '') + link(x, acc(x))), 'и');
   const one = items.length === 1, k = items[0].k;
-  const that = one ? (k === 'u' ? 'тотъ поветъ' : k === 'p' ? 'тую парафию' : 'тую деревню') : 'тые маетности', its = one ? (k === 'u' ? 'его' : 'еи') : 'ихъ';
+  const that = one ? (k === 'u' ? 'тотъ поветъ' : k === 'w' ? 'тую волость' : k === 'p' ? 'тую парафию' : 'тую деревню') : 'тые маетности', its = one ? (k === 'u' ? 'его' : 'еи') : 'ихъ';
   return [`Чинимъ знаменито симъ нашимъ листомъ всимъ вобецъ и кождому зособна, кому будетъ потреба того ведати.`,
     `Бачечи верные а пилные службы, которые намъ ${who} ${f ? 'оказала' : 'оказалъ'}, мы, великий князь, з ласки нашое господарское дали есмо ${f ? 'ей' : 'ему'} въ вечное держанье ${what}. Маетъ ${f ? 'она' : 'онъ'} ${that} держати, справы ${its} справовати и людей ${its} доглядати.`,
     `И на то дали есмо ${f ? 'ей' : 'ему'} сесь нашъ листъ з нашою печатью.`,

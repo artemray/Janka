@@ -18,11 +18,11 @@ async function loadNames() {
     const [p, v] = await Promise.all(['data/places.json', 'data/villages.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => r.json())));
     p.forEach((x) => { NAMES['p:' + x.id] = (x.name.ru || '') + ' (храм)'; });
     v.filter((x) => x.page !== false).forEach((x) => { NAMES['v:' + x.id] = x.name.ru || x.id; });
-    UZ = await loadUezd(); Object.entries(UZ.u).forEach(([k, n]) => { NAMES['u:' + k] = n.ru; });
+    UZ = await loadUezd(); Object.entries(UZ.u).forEach(([k, n]) => { NAMES['u:' + k] = n.ru; }); Object.entries(UZ.w || {}).forEach(([k, n]) => { NAMES['w:' + k] = n.ru; });
   } catch (e) {}
 }
 const landName = (t) => NAMES[t] || t;
-const landLink = (t) => t[0] === 'u' ? `<b>${esc(landName(t))}</b>` : `<a href="${t[0] === 'p' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(t.slice(2))}" target="_blank" rel="noopener">${esc(landName(t))}</a>`;
+const landLink = (t) => t[0] === 'u' || t[0] === 'w' ? `<b>${esc(landName(t))}</b>` : `<a href="${t[0] === 'p' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(t.slice(2))}" target="_blank" rel="noopener">${esc(landName(t))}</a>`;
 const ST = ['новая', 'внести', 'сомнительно', 'внесено', 'отклонено'];
 
 (async function () {
@@ -59,7 +59,8 @@ async function syncDedichy(people) {
     /* у старосты уезд раскрывается во все его храмы и места: правила Firestore проверяют список мест */
     const all = Object.entries(UZ.m);
     people.forEach((p) => { if (p.rank === 'крестьянин' || !p.lands || !p.lands.length) return;
-      const l = new Set(p.lands.filter((x) => x[0] !== 'u'));
+      const l = new Set(p.lands.filter((x) => x[0] !== 'u' && x[0] !== 'w'));
+      if (p.rank === 'державца' || p.rank === 'староста') p.lands.filter((x) => x[0] === 'w').forEach((w) => Object.entries(UZ.mw || {}).forEach(([t, id]) => { if ('w:' + id === w) l.add(t); }));
       if (p.rank === 'староста') p.lands.filter((x) => x[0] === 'u').forEach((u) => all.forEach(([t, id]) => { if ('u:' + id === u) l.add(t); }));
       if (l.size) want[p.uid] = [...l].sort(); });
     for (const uid in want) if (have[uid] !== want[uid].join(',')) await F.setDoc(F.doc(db, 'dedichy', uid), { lands: want[uid] });
@@ -83,17 +84,18 @@ function draw(d) {
 
   <section class="acct-card mem-acc adm-sec" id="adm-people">
     <h2>Люди и сословия</h2>
-    <p class="mem-none">Шляхтич становится дедичем деревни или храма, когда вы отдаёте их ему; староста держит целый уезд (уезд храма или места — справочник data/uezd-map.json). Там они правят записи сразу, без проверки, разбирают чужие правки и проверяют воспоминания (на этой же странице, у них она называется «Управление владением»; за каждые 10 разобранных правок — грош); в остальных местах и у крестьян правки идут на разбор. У каждой деревни или храма один дедич, у уезда один староста, его имя видно на их странице («Дедич: …»). Здесь только те, кто заходил на сайт с подтверждённой почтой после 28.11.2026; полный список аккаунтов — в консоли Firebase: Authentication → Users.</p>
+    <p class="mem-none">Шляхтич становится дедичем деревни или храма, когда вы отдаёте их ему; державца держит волость (состав волостей — справочник data/spravochnik/volosti.json, ведёт составитель); староста держит целый уезд (уезд храма или места — справочник data/uezd-map.json). Там они правят записи сразу, без проверки, разбирают чужие правки и проверяют воспоминания (на этой же странице, у них она называется «Управление владением»; за каждые 10 разобранных правок — грош); в остальных местах и у крестьян правки идут на разбор. У каждой деревни или храма один дедич, у уезда один староста, его имя видно на их странице («Дедич: …»). Здесь только те, кто заходил на сайт с подтверждённой почтой после 28.11.2026; полный список аккаунтов — в консоли Firebase: Authentication → Users.</p>
     <div class="tablebox"><table class="adm-t"><thead><tr><th>Человек</th><th>Сословие</th><th>Впервые</th><th>Последний раз</th><th>Владения</th><th class="num" title="внесено · ждут · отклонено">Правки</th><th class="num">Разобрал</th><th class="num">Баланс</th><th></th></tr></thead>
     <tbody>${P.map((p) => `<tr data-uid="${esc(p.uid)}"><td><b>${esc(p.name || '—')}</b><br><small>${esc(p.email)}</small></td>
-      <td>${p.rank === 'великий князь' ? `<span class="wal-rank">${esc(rankName(p.rank, p.sex))}</span>` : `<select data-rank>${[['', 'крестьянин'], ['шляхтич', 'шляхтич'], ['староста', 'староста']].map(([v, n]) => `<option value="${v}"${p.rank === n ? ' selected' : ''}>${esc(rankName(n, p.sex))}</option>`).join('')}</select>`}</td>
+      <td>${p.rank === 'великий князь' ? `<span class="wal-rank">${esc(rankName(p.rank, p.sex))}</span>` : `<select data-rank>${[['', 'крестьянин'], ['шляхтич', 'шляхтич'], ['державца', 'державца'], ['староста', 'староста']].map(([v, n]) => `<option value="${v}"${p.rank === n ? ' selected' : ''}>${esc(rankName(n, p.sex))}</option>`).join('')}</select>`}</td>
       <td class="nowrap">${esc(fmtD(p.first))}</td><td class="nowrap">${esc(fmtD(p.last))}</td>
-      <td class="adm-lands">${p.rank === 'крестьянин' ? '<small>—</small>' : `${(p.lands || []).map((t) => `<span class="adm-land" data-t="${esc(t)}">${landLink(t)}<button type="button" title="убрать" data-rm>×</button></span>`).join('')}<input list="${p.rank === 'староста' ? 'adm-uezdy' : 'adm-places'}" placeholder="${p.rank === 'староста' ? '+ уезд' : '+ деревня или храм'}" data-add>`}</td>
+      <td class="adm-lands">${p.rank === 'крестьянин' ? '<small>—</small>' : `${(p.lands || []).map((t) => `<span class="adm-land" data-t="${esc(t)}">${landLink(t)}<button type="button" title="убрать" data-rm>×</button></span>`).join('')}<input list="${p.rank === 'староста' ? 'adm-uezdy' : p.rank === 'державца' ? 'adm-volosti' : 'adm-places'}" placeholder="${p.rank === 'староста' ? '+ уезд' : p.rank === 'державца' ? '+ волость' : '+ деревня или храм'}" data-add>`}</td>
       <td class="num">${p.accepted} · ${p.pending} · ${p.rejected}</td><td class="num">${p.reviewed || 0}</td><td class="num nowrap">${esc(money(p.balance))}</td>
       <td><button type="button" class="linkbtn" data-pay>+ монеты</button></td></tr>`).join('')}</tbody></table></div>
     <datalist id="adm-uezdy">${Object.entries(NAMES).filter(([k]) => k[0] === 'u').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
-    <datalist id="adm-places">${Object.entries(NAMES).filter(([k]) => k[0] !== 'u').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
-    <p class="mem-none">${P.length} чел. · старост: ${P.filter((p) => p.rank === 'староста').length} · шляхтичей: ${P.filter((p) => p.rank === 'шляхтич').length} · крестьян: ${peasants}</p>
+    <datalist id="adm-volosti">${Object.entries(NAMES).filter(([k]) => k[0] === 'w').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
+    <datalist id="adm-places">${Object.entries(NAMES).filter(([k]) => k[0] !== 'u' && k[0] !== 'w').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
+    <p class="mem-none">${P.length} чел. · старост: ${P.filter((p) => p.rank === 'староста').length} · державцев: ${P.filter((p) => p.rank === 'державца').length} · шляхтичей: ${P.filter((p) => p.rank === 'шляхтич').length} · крестьян: ${peasants}</p>
   </section>
 
   <section class="acct-card mem-acc adm-sec" id="adm-pay">
@@ -128,7 +130,7 @@ function draw(d) {
   };
   const cur = (tr) => [...tr.querySelectorAll('.adm-land')].map((x) => x.dataset.t);
   box.querySelectorAll('[data-add]').forEach((inp) => inp.addEventListener('change', () => {
-    const m = /·\s*([pvu]:[a-z0-9-]+)\s*$/.exec(inp.value); if (!m) return;
+    const m = /·\s*([pvuw]:[a-z0-9-]+)\s*$/.exec(inp.value); if (!m) return;
     const tr = inp.closest('tr'), l = cur(tr); if (!l.includes(m[1])) l.push(m[1]);
     saveLands(tr, l, inp);
   }));

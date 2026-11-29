@@ -3,7 +3,7 @@
    Deploy → Manage deployments → ✎ (Edit) → Version: New version → Deploy (адрес …/exec не меняется).
    Основные таблицы приходов скрипт не трогает. Всё — только для вошедших на сайт с подтверждённой почтой.
 
-   Сословия (лист «Люди», колонка F): «великий князь» (составитель), «староста» (держит уезд), «шляхтич» (дедич деревень
+   Сословия (лист «Люди», колонка F): «великий князь» (составитель), «староста» (держит уезд), «державца» (держит волость, w:<id>), «шляхтич» (дедич деревень
    и храмов); пусто — крестьянин. Назначает великий князь на странице «Управление». Владения — колонка G:
    «p:<приход>, v:<место>» у шляхтича, «u:<уезд>» у старосты (уезд храма или места — data/uezd-map.json сайта).
    Правки великого князя (везде), старосты (в своём уезде) и шляхтича (там, где он дедич) скрипт вносит в таблицу записи сразу
@@ -12,7 +12,8 @@
    Остальные — «крестьянин», их правки идут на разбор.
    Разбор: дедич видит в аккаунте новые чужие правки своих деревень и храмов (action queue) и вносит, отклоняет или
    передаёт их составителю (action review); староста — в своём уезде, великий князь — все. Кто разобрал — колонка O «Рассмотрел (UID)» листа «Правки».
-   За каждые 10 внесённых или отклонённых им правок дедичу — «за 10 разборов» грошей (лист «Цены», по умолчанию 1).
+   За каждые 10 внесённых или отклонённых им правок дедичу — «за 10 разборов» грошей (лист «Цены», по умолчанию 1);
+   в этот же счёт идут подтверждённые и удалённые им воспоминания (лист «Воспоминания», действие mem).
    Листы: «Правки» (приём правок), «Операции» (ручные начисления/списания в грошах: деньги, материалы, работа),
    «Доступ» (покупки: «всё» до даты или «p:<храм>» / «v:<место>» навсегда), «Цены», «Люди» (кто заходил).
    Деньги сайта: 1 злотый = 30 грошей, 1 таллер = 8 злотых = 240 грошей.
@@ -34,6 +35,7 @@ function doPost(e) {
     if (act === 'queue') return out(queue(u));
     if (act === 'place') return out(placeEdit(d, u));
     if (act === 'review') return out(review(d, u));
+    if (act === 'mem') return out(memReview(d, u));
     if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands') {          // «Управление» — только князь
       if (rank(u.localId) !== GK) return out({ ok: false, err: 'forbidden' });
       if (act === 'setRank') return out(setRank(d));
@@ -82,7 +84,7 @@ function addEdit(d, u) {
 
 /* сословие — из листа «Люди» (колонка F); старые «князь», «составитель», «доверенный» тоже понимаются; иначе крестьянин */
 const GK = 'великий князь';
-function normRank(v) { v = String(v || '').trim(); return v === GK || v === 'князь' || v === 'составитель' ? GK : v === 'староста' ? 'староста' : v === 'шляхтич' || v === 'доверенный' ? 'шляхтич' : 'крестьянин'; }
+function normRank(v) { v = String(v || '').trim(); return v === GK || v === 'князь' || v === 'составитель' ? GK : v === 'староста' ? 'староста' : v === 'державца' ? 'державца' : v === 'шляхтич' || v === 'доверенный' ? 'шляхтич' : 'крестьянин'; }
 function rank(uid) {
   const c = CacheService.getScriptCache(), hit = c.get('r_' + uid); if (hit !== null) return hit;
   const r = rows('Люди').find((x) => String(x[0]) === uid);
@@ -101,13 +103,25 @@ function uezdOf(target) {
   }
   const u = JSON.parse(m)[target]; return u ? 'u:' + u : '';
 }
-/* держит ли человек это место: шляхтич — как дедич; староста — ещё и всё в своём уезде */
-function covers(uid, r, my, target) { return !!target && (my.indexOf(target) >= 0 || (r === 'староста' && my.indexOf(uezdOf(target)) >= 0)); }
+/* волость места (справочник волостей на сайте, mw в uezd-map.json): «w:<id>» */
+function volostOf(target) {
+  const c = CacheService.getScriptCache(); let m = c.get('wmap');
+  if (!m) {
+    try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/data/uezd-map.json', { muteHttpExceptions: true });
+      m = r.getResponseCode() === 200 ? JSON.stringify(JSON.parse(r.getContentText()).mw || {}) : '{}'; } catch (e) { m = '{}'; }
+    try { c.put('wmap', m, 21600); } catch (e) {}
+  }
+  const w = JSON.parse(m)[target]; return w ? 'w:' + w : '';
+}
+/* держит ли человек это место: шляхтич — как дедич; державца — ещё и всё в своей волости; староста — всё в своём уезде */
+const HOLDERS = ['шляхтич', 'державца', 'староста'];
+function covers(uid, r, my, target) { return !!target && (my.indexOf(target) >= 0 || (r === 'староста' && my.indexOf(uezdOf(target)) >= 0)
+  || ((r === 'державца' || r === 'староста') && my.indexOf(volostOf(target)) >= 0)); }
 /* владения дедича: колонка G листа «Люди» — «p:<приход>, v:<место>» через запятую; у места один владелец */
 function lands(uid) { const r = rows('Люди').find((x) => String(x[0]) === uid); return r ? String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean) : []; }
 function pageTarget(page) { const m = /[?&]([pv])=([a-z0-9-]+)/.exec(String(page || '')); return m ? m[1] + ':' + m[2] : ''; }
 /* править сразу: великий князь — везде; староста — в своём уезде (и где он дедич); шляхтич — там, где он дедич */
-function canApply(uid, target) { const r = rank(uid); return r === GK || ((r === 'шляхтич' || r === 'староста') && covers(uid, r, lands(uid), target)); }
+function canApply(uid, target) { const r = rank(uid); return r === GK || (HOLDERS.indexOf(r) >= 0 && covers(uid, r, lands(uid), target)); }
 function owners() {
   const c = CacheService.getScriptCache(), hit = c.get('owners2'); if (hit) return JSON.parse(hit);
   const o = {}, people = {}, acc = {};
@@ -125,11 +139,11 @@ function owners() {
   return res;
 }
 function setLands(d) {
-  const uid = s(d.uid, 60), want = (Array.isArray(d.lands) ? d.lands : []).map((x) => s(x, 120)).filter((x) => /^[pvu]:[a-z0-9-]+$/.test(x));
+  const uid = s(d.uid, 60), want = (Array.isArray(d.lands) ? d.lands : []).map((x) => s(x, 120)).filter((x) => /^[pvuw]:[a-z0-9-]+$/.test(x));
   const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 7).getValues();
   const i = v.findIndex((x) => String(x[0]) === uid);
   if (i < 1) return { ok: false, err: 'nouser' };
-  for (let j = 1; j < v.length; j++) {                                    // у места один дедич, у уезда один староста
+  for (let j = 1; j < v.length; j++) {                                    // у места один дедич, у волости один державца, у уезда один староста
     if (j === i) continue;
     const busy = String(v[j][6] || '').split(',').map((x) => x.trim()).filter((x) => want.indexOf(x) >= 0);
     if (busy.length) return { ok: false, err: 'taken', who: String(v[j][1] || v[j][2]), what: busy };
@@ -202,6 +216,7 @@ function admin() {
     if (r[14]) get(String(r[14])).reviewed++; });
   O.forEach((r) => { get(String(r[1])).ops += parseInt(r[3], 10) || 0; });
   A.forEach((r) => { get(String(r[1])).spent += parseInt(r[5], 10) || 0; });
+  if (ss().getSheetByName('Воспоминания')) rows('Воспоминания').forEach((r) => { if (r[6]) get(String(r[6])).reviewed++; });
   const people = rows('Люди').filter((r) => r[0]).map((r) => { const x = get(String(r[0]));
     return { uid: String(r[0]), name: String(r[1]), email: String(r[2]), first: fd(r[3]), last: fd(r[4]),
       rank: normRank(r[5]), sex: String(r[7] || ''),
@@ -216,7 +231,7 @@ function admin() {
   return { ok: true, people, edits: cnt, recent, prices: p, editsUrl: SpreadsheetApp.getActive().getUrl() };
 }
 function setRank(d) {
-  const uid = s(d.uid, 60), r = d.rank === 'шляхтич' || d.rank === 'староста' ? d.rank : '';
+  const uid = s(d.uid, 60), r = HOLDERS.indexOf(d.rank) >= 0 ? d.rank : '';
   const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 6).getValues();
   const i = v.findIndex((x) => String(x[0]) === uid);
   if (i < 1) return { ok: false, err: 'nouser' };
@@ -236,12 +251,13 @@ function credit(d, u) {
 
 /* ---------- разбор правок дедичем (и князем) ---------- */
 const rowKey = (r) => [r[0] instanceof Date ? r[0].getTime() : String(r[0]), r[3], r[6], r[11]].join('|');
-function reviewer(u) { const r = rank(u.localId), my = lands(u.localId); return r === GK ? { all: true, my, r } : (r === 'шляхтич' || r === 'староста') && my.length ? { all: false, my, r } : null; }
+function reviewer(u) { const r = rank(u.localId), my = lands(u.localId); return r === GK ? { all: true, my, r } : HOLDERS.indexOf(r) >= 0 && my.length ? { all: false, my, r } : null; }
 function queue(u) {
   const R = reviewer(u); if (!R) return { ok: false, err: 'forbidden' };
   const v = ss().getSheetByName('Правки').getDataRange().getValues(), list = [];
   let reviewed = 0;
   for (let i = 1; i < v.length; i++) if (String(v[i][14]) === u.localId) reviewed++;
+  reviewed += memCount(u.localId);
   for (let i = v.length - 1; i >= 1 && list.length < 100; i--) {
     const r = v[i], st = String(r[1]).trim() || 'новая', t = pageTarget(r[2]);
     if (st !== 'новая' || String(r[11]) === u.localId || !(R.all || covers(u.localId, R.r, R.my, t))) continue;
@@ -328,6 +344,7 @@ function wallet(uid) {
   const p = prices();
   const ed = { new: 0, accepted: 0, doubt: 0, rejected: 0 };
   let reviewed = 0;
+  reviewed += memCount(uid);   /* разобранные воспоминания (лист «Воспоминания») */
   rows('Правки').forEach((r) => { if (String(r[14]) === uid) reviewed++; if (String(r[11]) !== uid) return; const st = String(r[1]).trim();
     if (st === 'внесено') ed.accepted++; else if (st === 'отклонено') ed.rejected++; else if (st === 'сомнительно') ed.doubt++; else ed.new++; });
   const ops = rows('Операции').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], coins: parseInt(r[3], 10) || 0, why: String(r[4]) }));
@@ -380,6 +397,37 @@ function seen(u, sex) {
     } else append('Люди', [[u.localId, u.displayName || '', u.email || '', new Date(), new Date(), '', '', sx]]);
   } finally { lock.releaseLock(); }
 }
+
+/* воспоминания (с 29.11.2026 публикуются сразу): дедич/староста места или великий князь подтверждает или удаляет (спам).
+   Сайт сообщает о действии до изменения в Firestore; скрипт проверяет запись в Firestore (с токеном пользователя),
+   право на место и пишет строку в лист «Воспоминания». Каждая такая строка считается к «разобрано» — грош за 10 (как разбор правок).
+   Одно воспоминание засчитывается один раз; своё — не засчитывается. */
+const FB_PROJECT = 'janka-9fc86';
+function memSheet() {
+  let sh = ss().getSheetByName('Воспоминания');
+  if (!sh) { sh = ss().insertSheet('Воспоминания'); sh.getRange(1, 1, 1, 7).setValues([['Дата', 'ID воспоминания', 'Место', 'Действие', 'Заголовок', 'Кто', 'UID']]); sh.setFrozenRows(1); }
+  return sh;
+}
+const memCount = (uid) => { const sh = ss().getSheetByName('Воспоминания'); if (!sh) return 0; return rows('Воспоминания').filter((r) => String(r[6]) === uid).length; };
+function memReview(d, u) {
+  const id = s(d.id, 80), act = d.act === 'del' ? 'удалено (спам)' : 'подтверждено';
+  if (!/^[A-Za-z0-9_-]{6,80}$/.test(id)) return { ok: false, err: 'id' };
+  const r = UrlFetchApp.fetch(`https://firestore.googleapis.com/v1/projects/${FB_PROJECT}/databases/(default)/documents/stories/${id}`,
+    { headers: { Authorization: 'Bearer ' + d.token }, muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) return { ok: false, err: 'story' };
+  const f = JSON.parse(r.getContentText()).fields || {}, val = (k) => ((f[k] || {}).stringValue || '');
+  const target = val('target');
+  if (!canApply(u.localId, target)) return { ok: false, err: 'forbidden' };
+  if (val('authorUid') === u.localId) return { ok: true, counted: false };
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    const sh = memSheet();
+    if (rows('Воспоминания').some((x) => String(x[1]) === id)) return { ok: true, counted: false };
+    append('Воспоминания', [[new Date(), id, target, act, s(val('title'), 150), who(u), u.localId]]);
+  } finally { lock.releaseLock(); }
+  return { ok: true, counted: true, reviewed: reviewedOf(u.localId) };
+}
+const reviewedOf = (uid) => rows('Правки').filter((r) => String(r[14]) === uid).length + memCount(uid);
 
 function checkUser(token) {
   if (!token) return null;

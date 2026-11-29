@@ -1,0 +1,11 @@
+{
+ "_": "Волости (решение автора 29.11.2026: державца держит волость). {id: {ru, be, en, uezd — id уезда из uezd-map, places: ['p:…'|'v:…']}}. tools/uezdy.py переносит в data/uezd-map.json (w — названия, mw — место → волость). Состав волостей — вручную (по документам и сведениям автора).",
+ "dudzicy": {"ru": "Дудичская волость", "be": "Дудзіцкая воласць", "en": "Dudzicy volost", "uezd": "ihumienski",
+   "places": ["p:palany", "v:uzlany", "v:aziarycyna"]},
+ "lelcycy": {"ru": "Лельчицкая волость", "be": "Лельчыцкая воласць", "en": "Lelčycy volost", "uezd": "mozyrski",
+   "places": ["p:lelcycy", "v:lelcycy", "v:dubrova-lelcycy", "v:lipliany", "v:buda-lelcyckaja", "v:rudnia-lelcyckaja", "v:rudnia-lochnickaja", "v:rudnia-zmurnianskaja"]},
+ "porazava": {"ru": "Порозовская волость", "be": "Поразаўская воласць", "en": "Porazava volost", "uezd": "volkovysski",
+   "places": ["p:porazava-kasciol"]},
+ "krasnaja-buda": {"ru": "Красно-Будская волость", "be": "Чырвона-Будская воласць", "en": "Krasnaja Buda volost", "uezd": "homiel",
+   "places": ["v:niuki"]}
+}

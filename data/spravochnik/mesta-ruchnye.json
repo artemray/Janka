@@ -145,6 +145,136 @@
    "lat": 54.159692,
    "lng": 27.235522,
    "alt": "Радошковичи Радашковічы Radoszkowice Radaškovičy Radaškovičy"
+  },
+  {
+   "id": "buk-naraula",
+   "name": {
+    "ru": "Бук",
+    "be": "Бук",
+    "en": "Buk"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Наровлянский р-н, Кировский с/с · упразднена (жители переселены в 1986)",
+    "be": "Нараўлянскі р-н, Кіраўскі с/с · скасавана (жыхары адселены ў 1986)",
+    "en": "Naraŭla district, Kiraŭ village council · abolished (residents resettled in 1986)"
+   },
+   "lat": 51.4,
+   "lng": 29.342222,
+   "alt": "Бук Buk"
+  },
+  {
+   "id": "budki-naraula",
+   "name": {
+    "ru": "Будки",
+    "be": "Будкі",
+    "en": "Budki"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Наровлянский р-н, Головчицкий с/с",
+    "be": "Нараўлянскі р-н, Галоўчыцкі с/с",
+    "en": "Naraŭla district, Haloŭčycy village council"
+   },
+   "lat": 51.721127,
+   "lng": 29.260689,
+   "alt": "Будки Будкі Budki"
+  },
+  {
+   "id": "asipouka-naraula",
+   "name": {
+    "ru": "Осиповка",
+    "be": "Асіпоўка",
+    "en": "Asipoŭka"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Наровлянский р-н, Вербовичский с/с · упразднена (жители переселены в 1986)",
+    "be": "Нараўлянскі р-н, Вербавіцкі с/с · скасавана (жыхары адселены ў 1986)",
+    "en": "Naraŭla district, Vierbavičy village council · abolished (residents resettled in 1986)"
+   },
+   "lat": 51.547222,
+   "lng": 29.756389,
+   "alt": "Осиповка Асіпоўка Asipoŭka Osipowka Osipovka"
+  },
+  {
+   "id": "anselmauka",
+   "name": {
+    "ru": "Ансельмовка",
+    "be": "Ансельмаўка",
+    "en": "Ansielmaŭka"
+   },
+   "kind": {
+    "ru": "колония",
+    "be": "калонія",
+    "en": "colony"
+   },
+   "region": {
+    "ru": "Ельский р-н, Добрынский с/с",
+    "be": "Ельскі р-н, Добрынскі с/с",
+    "en": "Jeĺsk district, Dobryń village council"
+   },
+   "lat": 51.687408,
+   "lng": 29.151987,
+   "alt": "Ансельмовка Ансельмаўка Ansielmaŭka Anselmówka Anselmowka немецкая колония Роза Люксембург Roza Liuksiemburh",
+   "nameNow": {
+    "ru": "в составе д. Роза Люксембург",
+    "be": "у складзе в. Роза Люксембург",
+    "en": "part of Roza Liuksiemburh"
+   }
+  },
+  {
+   "id": "alieska",
+   "name": {
+    "ru": "Олесская (Алеська)",
+    "be": "Алеська",
+    "en": "Aleśka"
+   },
+   "kind": {
+    "ru": "хутор и фольварк",
+    "be": "хутар і фальварак",
+    "en": "farmstead and folwark"
+   },
+   "region": {
+    "ru": "Ельский р-н, Добрынский с/с",
+    "be": "Ельскі р-н, Добрынскі с/с",
+    "en": "Jeĺsk district, Dobryń village council"
+   },
+   "lat": null,
+   "lng": null,
+   "alt": "Олесская (Алеська) Алеська Aleśka Алеськая Olesska Oleska Роза Люксембург Roza Liuksiemburh",
+   "nameNow": {
+    "ru": "в составе д. Роза Люксембург",
+    "be": "у складзе в. Роза Люксембург",
+    "en": "part of Roza Liuksiemburh"
+   }
+  },
+  {
+   "id": "kaviarliany",
+   "name": {
+    "ru": "Каверляны",
+    "be": "Кавярляны",
+    "en": "Kaviarlany"
+   },
+   "lat": 53.778893,
+   "lng": 27.226838,
+   "alt": "Каверляны Кавярляны Kaviarlany Kawierlany Kaverlyany",
+   "notAs": [
+    "Karolina",
+    "Karolino"
+   ]
   }
  ]
 }
