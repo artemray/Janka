@@ -233,6 +233,39 @@ const srcFix = (html, x) => (x.row && x.sheetId ? withFix(html, x.row, 'Исто
 function leafHtml(s) {
   return esc(s || '').replace(/https?:\/\/\S+?(?=;\s|\s|;?$)/g, (u) => `<a href="${u.replace(/&amp;/g, '&').replace(/"/g, '%22')}" target="_blank" rel="noopener" style="color:var(--teal)">${LANG === 'en' ? 'scan' : LANG === 'be' ? 'скан' : 'скан'} ↗</a>`);
 }
+/* без аккаунта (решение автора 29.11): нельзя скачивать таблицы, листать записи дальше первой страницы,
+   менять «показывать по», показывать больше результатов поиска — вместо этого окно входа с пояснением.
+   Это мягкое ограничение интерфейса: сами таблицы пока открыты (закрытие данных — отдельный шаг). */
+(function () {
+  const L = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
+  const free = () => !window.JANKA_FB || !!window.JankaUser || !window.JankaLogin;
+  const ask = (why) => window.JankaLogin(why);
+  const WHY = {
+    dl: L('Скачивать таблицы можно после входа на сайт. Это бесплатно: нужна только почта или аккаунт Google.', 'Спампоўваць табліцы можна пасля ўваходу на сайт. Гэта бясплатна: патрэбна толькі пошта або акаўнт Google.', 'Downloading the tables requires signing in. It is free: an email address or a Google account is enough.'),
+    q: L('Все результаты поиска и все записи документа видны после входа на сайт. Это бесплатно: нужна только почта или аккаунт Google.', 'Усе вынікі пошуку і ўсе запісы дакумента відаць пасля ўваходу на сайт. Гэта бясплатна: патрэбна толькі пошта або акаўнт Google.', 'All search results and all records of a document are shown after signing in. It is free: an email address or a Google account is enough.'),
+    pg: L('Следующие страницы записей открываются после входа на сайт. Это бесплатно: нужна только почта или аккаунт Google.', 'Наступныя старонкі запісаў адкрываюцца пасля ўваходу на сайт. Гэта бясплатна: патрэбна толькі пошта або акаўнт Google.', 'Further pages of records open after signing in. It is free: an email address or a Google account is enough.'),
+  };
+  document.addEventListener('click', (e) => {
+    if (free()) return;
+    const dl = e.target.closest('#dl-links a'), pg = e.target.closest('#pg-next, #pg-prev, #lpg-next, #lpg-prev, #more button');
+    if (!dl && !pg) return;
+    e.preventDefault(); e.stopImmediatePropagation(); ask(dl ? WHY.dl : WHY.pg);
+  }, true);
+  document.addEventListener('click', (e) => { if (e.target.closest('.gate-in')) { e.preventDefault(); ask(WHY.q); } });
+  document.addEventListener('change', (e) => {
+    if (free() || !e.target.matches('#per, #lper')) return;
+    e.stopImmediatePropagation();
+    const o = e.target.querySelector('option[selected]'); if (o) e.target.value = o.value;
+    ask(WHY.pg);
+  }, true);
+})();
+/* гость (без входа): поиск показывает первые GUEST_N найденных, страница документа — без таблицы всех записей */
+const GUEST_N = 5;
+function isGuest() { return !!window.JANKA_FB && !window.JankaUser; }
+function guestNote(n, doc) {
+  const L = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
+  return `<p class="gate-note">${n != null ? esc(L(`Найдено ${n.toLocaleString('ru-RU')}, показаны первые ${GUEST_N}.`, `Знойдзена ${n.toLocaleString('ru-RU')}, паказаны першыя ${GUEST_N}.`, `${n.toLocaleString('en-US')} found, the first ${GUEST_N} are shown.`)) + ' ' : ''}${esc(doc ? L('Все записи документа видны после входа на сайт (бесплатно).', 'Усе запісы дакумента відаць пасля ўваходу на сайт (бясплатна).', 'All records of the document are shown after signing in (free).') : L('Остальное — после входа на сайт (бесплатно).', 'Астатняе — пасля ўваходу на сайт (бясплатна).', 'The rest is shown after signing in (free).'))} <button type="button" class="linkbtn gate-in">${esc(L('Войти', 'Увайсці', 'Sign in'))}</button></p>`;
+}
 const isChecked = (r) => /^(да|так|yes|✓|\+)$/i.test((r['Проверено'] || '').trim());
 
 /* записи в единый вид: дата, главное, детали, деревня, источник */

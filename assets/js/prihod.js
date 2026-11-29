@@ -202,7 +202,8 @@
     function drawList() {
       const rows = sets[yr].rows, q = $('lq').value.trim(), pl = $('lplace').value;
       const match = q ? makeMatcher(q) : null;
-      const list = rows.filter((r) => (!pl || r.place === pl) && (!match || match(r.words)));
+      const all = rows.filter((r) => (!pl || r.place === pl) && (!match || match(r.words)));
+      const cap = q && isGuest() && all.length > GUEST_N, list = cap ? all.slice(0, GUEST_N) : all;
       let per = 50; try { per = +(localStorage.getItem('janka-per') || 50); } catch (e) {}
       const size = per > 0 ? per : list.length || 1;
       const pages = Math.max(1, Math.ceil(list.length / size));
@@ -223,9 +224,10 @@
       const pv = $('lpg-prev'), nx = $('lpg-next');
       if (pv) pv.addEventListener('click', () => { lpage--; drawList(); });
       if (nx) nx.addEventListener('click', () => { lpage++; drawList(); });
-      $('lcount').textContent = list.length ? t('shown').replace('%', `${fmt(from + 1)}–${fmt(Math.min(from + size, list.length))}`).replace('#', fmt(list.length)) : '';
+      if (cap) $('lmore').innerHTML = guestNote(all.length);
+      $('lcount').textContent = cap ? '' : list.length ? t('shown').replace('%', `${fmt(from + 1)}–${fmt(Math.min(from + size, list.length))}`).replace('#', fmt(list.length)) : '';
       const okN = rows.filter((r) => r.ok).length;
-      if (okN) $('lcount').textContent += ' · ' + t('checkedN').replace('%', `${fmt(okN)} ${LANG === 'en' ? 'of' : LANG === 'be' ? 'з' : 'из'} ${fmt(rows.length)}`);
+      if (okN && !cap) $('lcount').textContent += ' · ' + t('checkedN').replace('%', `${fmt(okN)} ${LANG === 'en' ? 'of' : LANG === 'be' ? 'з' : 'из'} ${fmt(rows.length)}`);
     }
     setYear();
   }
@@ -304,7 +306,8 @@
     if (a && b && a > b) [a, b] = [b, a];
     $('yclear').hidden = !a && !b;
     const inYears = (r) => { if (!a && !b) return true; const y = parseInt(r.year, 10); return y && (!a || y >= a) && (!b || y <= b); };
-    const list = recs[tab].filter((r) => inYears(r) && (!match || match(r.words)));
+    const all = recs[tab].filter((r) => inYears(r) && (!match || match(r.words)));
+    const cap = q && isGuest() && all.length > GUEST_N, list = cap ? all.slice(0, GUEST_N) : all;
     const cols = (COLS[tab][LANG] || COLS[tab].ru).slice();
     /* причина смерти — колонка есть только в некоторых книгах (Любоничи) */
     if (tab === 'pogrebenija' && recs[tab].some((r) => r.e)) cols[4] = { ru: 'Причина смерти', be: 'Прычына смерці', en: 'Cause of death' }[LANG] || 'Причина смерти';
@@ -322,9 +325,11 @@
     const pv = $('pg-prev'), nx = $('pg-next');
     if (pv) pv.addEventListener('click', () => { page--; drawTable(); });
     if (nx) nx.addEventListener('click', () => { page++; drawTable(); });
-    $('count').textContent = list.length ? t('shown').replace('%', `${(from + 1).toLocaleString('ru-RU')}–${Math.min(from + size, list.length).toLocaleString('ru-RU')}`).replace('#', list.length.toLocaleString('ru-RU')) : '';
+    if (cap) $('more').innerHTML = guestNote(all.length);
+    $('count').textContent = cap ? '' : list.length ? t('shown').replace('%', `${(from + 1).toLocaleString('ru-RU')}–${Math.min(from + size, list.length).toLocaleString('ru-RU')}`).replace('#', list.length.toLocaleString('ru-RU')) : '';
     const okN = recs[tab].filter((r) => r.ok).length;
-    if (okN) $('count').textContent += ' · ' + t('checkedN').replace('%', `${okN.toLocaleString('ru-RU')} из ${recs[tab].length.toLocaleString('ru-RU')}`.replace(' из ', LANG === 'en' ? ' of ' : LANG === 'be' ? ' з ' : ' из '));
+    if (okN && !cap) $('count').textContent += ' · ' + t('checkedN').replace('%', `${okN.toLocaleString('ru-RU')} из ${recs[tab].length.toLocaleString('ru-RU')}`.replace(' из ', LANG === 'en' ? ' of ' : LANG === 'be' ? ' з ' : ' из '));
   }
   drawTable();
+  document.addEventListener('janka-user', () => drawTable());
 })();

@@ -298,7 +298,8 @@
     const inv = cur.type === 'inventory', lst = cur.type === 'list', cv = cur.type === 'conv';
     const q = $('rq').value.trim(), cat = $('rcat').value;
     const match = q ? makeMatcher(q) : null;
-    const list = recs.filter((r) => (!cat || r.cat === cat) && (!match || match(r.words)));
+    const all = recs.filter((r) => (!cat || r.cat === cat) && (!match || match(r.words)));
+    const cap = q && isGuest() && all.length > GUEST_N, list = cap ? all.slice(0, GUEST_N) : all;
     const hasPrev = !inv && list.some((r) => r.prevN || r.agePrev || r.out);
     let per = 50; try { per = +(localStorage.getItem('janka-per') || 50); } catch (e) {}
     const size = per > 0 ? per : list.length || 1;
@@ -336,7 +337,9 @@
     const pv = $('pg-prev'), nx = $('pg-next');
     if (pv) pv.addEventListener('click', () => { page--; drawTable(); });
     if (nx) nx.addEventListener('click', () => { page++; drawTable(); });
-    $('count').textContent = list.length ? t('shown').replace('%', `${fmt(from + 1)}–${fmt(Math.min(from + size, list.length))}`).replace('#', fmt(list.length)) : '';
+    if (cap) $('more').innerHTML = guestNote(all.length);
+    $('count').textContent = cap ? '' : list.length ? t('shown').replace('%', `${fmt(from + 1)}–${fmt(Math.min(from + size, list.length))}`).replace('#', fmt(list.length)) : '';
   }
   setDoc();
+  document.addEventListener('janka-user', () => drawTable());
 })();

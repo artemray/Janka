@@ -756,3 +756,8 @@ section[hidden] { display: none !important; }
 .ach-grid .ach-c { margin-top: 0; }
 /* «мои владения» в легенде карты */
 .legend .mine-b { display: inline-flex; align-items: center; justify-content: center; background: var(--gold); }
+/* окно входа: зачем входить (скачивание, листание) */
+.al-why { margin: 0 32px 12px 0; padding: 10px 12px; border-radius: 10px; background: #F6EFDD; color: var(--ink2); font-size: 13.5px; line-height: 1.45; }
+.gate-note { margin: 10px 0 0; padding: 10px 14px; border-radius: 10px; background: #F6EFDD; font-size: 13.5px; color: var(--ink2); }
+.gate-note .gate-in { font-weight: 600; }
+.rec-head[hidden] { display: none; }

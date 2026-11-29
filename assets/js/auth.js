@@ -66,7 +66,7 @@ const errText = (e) => ERR[e && e.code] || L3('Не получилось. Поп
 let A, auth;
 /* для других модулей (воспоминания): window.JankaReady → { app, auth, A, login() } или null, если вход не настроен */
 let ready; window.JankaReady = new Promise((r) => { ready = r; });
-window.JankaLogin = () => openLogin();
+window.JankaLogin = (why) => openLogin(why);
 const page = document.getElementById('acct-page');
 
 if (window.JANKA_FB) init();
@@ -204,7 +204,7 @@ function bindForm(root, reg, done) {
     } catch (e) { say(errText(e)); } finally { btn.disabled = false; }
   });
 }
-function openLogin() {
+function openLogin(why) {
   let d = document.getElementById('acct-dlg');
   if (!d) {
     d = document.createElement('dialog'); d.id = 'acct-dlg'; d.className = 'acct-dlg';
@@ -214,6 +214,7 @@ function openLogin() {
     d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
   }
   bindForm(d.querySelector('.al-body'), false, () => d.close());
+  if (why) { const w = document.createElement('p'); w.className = 'al-why'; w.textContent = why; d.querySelector('.al-body').prepend(w); }
   d.showModal();
   const first = d.querySelector('input[name=email]'); if (first) first.focus();
 }

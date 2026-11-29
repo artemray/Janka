@@ -95,6 +95,8 @@
     R.forEach((r) => { r._w = words(cols.map((c) => r[c]).join(' ')); });
     let page = 0;
     const draw = () => {
+      const guest = isGuest(); document.querySelector('.rec-head').hidden = guest;
+      if (guest) { $('thead').innerHTML = ''; $('tbody').innerHTML = ''; $('count').textContent = ''; $('more').innerHTML = guestNote(null, true); return; }
       const q = $('rq').value.trim(), pl = $('rpl').value, m = q ? makeMatcher(q) : null;
       const p = pl && P.find((x) => x.id === pl);
       const list = R.filter((r) => (!p || (conv ? (r[fc] || '').split(' ').some((x) => p.vals.includes(x)) : p.vals.includes(r[fc] || ''))) && (!m || m(r._w)));
@@ -107,6 +109,7 @@
     };
     $('rq').addEventListener('input', () => { page = 0; draw(); }); $('rpl').addEventListener('change', () => { page = 0; draw(); });
     draw();
+    document.addEventListener('janka-user', () => draw());
   }
 
   /* ---------- скачать и источники ---------- */
