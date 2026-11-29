@@ -34,6 +34,7 @@ function doPost(e) {
     if (act === 'notify') return out(notify(d, u));
     if (act === 'queue') return out(queue(u));
     if (act === 'place') return out(placeEdit(d, u));
+    if (act === 'placeReview') return out(placeReview(d, u));
     if (act === 'review') return out(review(d, u));
     if (act === 'mem') return out(memReview(d, u));
     if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands') {          // «Управление» — только князь
@@ -44,7 +45,7 @@ function doPost(e) {
       return out(admin());
     }
     return out({ ok: false, err: 'action' });
-  } catch (err) { return out({ ok: false, err: 'server' }); }
+  } catch (err) { console.error(err); return out({ ok: false, err: 'server', msg: String(err && err.message || err).slice(0, 300) }); }   // msg — чтобы видеть причину на сайте
 }
 
 const ss = () => SpreadsheetApp.getActive();
@@ -157,15 +158,20 @@ function setLands(d) {
    Шляхтич — в своих деревнях, староста — в своём уезде, великий князь — везде: правка сразу видна на сайте
    (сайт получает её вместе с owners). Журнал — лист «Места»: Дата, Место, Поле, Было, Стало, Кто, UID; действует последняя строка. */
 const PF = { ru: 'название ru', be: 'название be', en: 'название en', pt: 'точка' };
+/* лист «Места»: Дата, Место, Поле, Было, Стало, Кто, UID, Статус (пусто/«внесено» — действует; «новая» — ждёт одобрения; «отклонено»),
+   Рассмотрел (UID), Заявка (общий номер строк одного предложения) */
+const PH = ['Дата', 'Место', 'Поле', 'Было', 'Стало', 'Кто', 'UID', 'Статус', 'Рассмотрел (UID)', 'Заявка'];
 function placesSheet() {
   let sh = ss().getSheetByName('Места');
-  if (!sh) { sh = ss().insertSheet('Места'); sh.getRange(1, 1, 1, 7).setValues([['Дата', 'Место', 'Поле', 'Было', 'Стало', 'Кто', 'UID']]); sh.setFrozenRows(1); }
+  if (!sh) { sh = ss().insertSheet('Места'); sh.setFrozenRows(1); }
+  if (String(sh.getRange(1, 10).getValue()) !== PH[9]) sh.getRange(1, 1, 1, PH.length).setValues([PH]);
   return sh;
 }
+const placeLive = (r) => { const st = String(r[7] || '').trim(); return st !== 'новая' && st !== 'отклонено'; };
 function placesMap() {
   const m = {}, sh = ss().getSheetByName('Места'); if (!sh) return m;
   sh.getDataRange().getValues().slice(1).forEach((r) => {
-    const t = String(r[1]), f = String(r[2]), v = String(r[4]); if (!t) return;
+    const t = String(r[1]), f = String(r[2]), v = String(r[4]); if (!t || !placeLive(r)) return;
     const e = m[t] = m[t] || {};
     if (f === PF.pt) { const x = v.split(',').map(Number); if (x.length === 2 && x.every(isFinite)) { e.lat = x[0]; e.lng = x[1]; } else { delete e.lat; delete e.lng; } }
     else Object.keys(PF).forEach((k) => { if (PF[k] === f) e[k] = v; });
@@ -175,20 +181,65 @@ function placesMap() {
 function placeEdit(d, u) {
   const t = s(d.target, 120);
   if (!/^v:[a-z0-9-]+$/.test(t)) return { ok: false, err: 'data' };
-  if (!canApply(u.localId, t)) return { ok: false, err: 'forbidden' };
+  /* дедич места, державца волости, староста уезда, великий князь — сразу; остальные — предложение на одобрение (решение автора 29.11.2026) */
+  const direct = canApply(u.localId, t);
+  if (!direct) {
+    const cache = CacheService.getScriptCache(), k = 'pl_' + u.localId, n = +(cache.get(k) || 0);
+    if (n >= 20) return { ok: false, err: 'limit' };
+    cache.put(k, String(n + 1), 3600);
+  }
   const who_ = s(u.displayName || u.email, 80), now = new Date(), list = [], old = d.old || {};
+  const st = direct ? 'внесено' : 'новая', req = Utilities.getUuid().slice(0, 8);
   ['ru', 'be', 'en'].forEach((k) => { const v = d.name && d.name[k] != null ? s(d.name[k], 120).trim() : null;
-    if (v && v !== String(old[k] || '')) list.push([now, t, PF[k], s(old[k], 120), v, who_, u.localId]); });
+    if (v && v !== String(old[k] || '')) list.push([now, t, PF[k], s(old[k], 120), v, who_, u.localId, st, '', req]); });
   if (d.lat != null && d.lng != null) {
     const la = Math.round(+d.lat * 1e6) / 1e6, lo = Math.round(+d.lng * 1e6) / 1e6;
     if (!(la > 45 && la < 60 && lo > 18 && lo < 40)) return { ok: false, err: 'point' };
-    list.push([now, t, PF.pt, old.lat != null ? old.lat + ', ' + old.lng : '', la + ', ' + lo, who_, u.localId]);
+    list.push([now, t, PF.pt, old.lat != null ? old.lat + ', ' + old.lng : '', la + ', ' + lo, who_, u.localId, st, '', req]);
   }
   if (!list.length) return { ok: true, places: placesMap() };
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
-  try { const sh = placesSheet(); sh.getRange(sh.getLastRow() + 1, 1, list.length, 7).setValues(list.map(safe)); } finally { lock.releaseLock(); }
+  try { const sh = placesSheet(); sh.getRange(sh.getLastRow() + 1, 1, list.length, PH.length).setValues(list.map(safe)); } finally { lock.releaseLock(); }
+  if (direct) CacheService.getScriptCache().remove('owners2');
+  return { ok: true, pending: !direct, places: placesMap() };
+}
+/* кто одобряет предложения мест: великий князь — все; державца и староста — в своих волостях и уездах (дедичи — нет) */
+function placeReviewer(u) { const r = rank(u.localId); return r === GK || r === 'державца' || r === 'староста' ? { r, my: lands(u.localId), all: r === GK } : null; }
+function placeQueue(u) {
+  const P = placeReviewer(u), sh = ss().getSheetByName('Места'); if (!P || !sh) return [];
+  const g = {}, order = [];
+  sh.getDataRange().getValues().slice(1).forEach((r) => {
+    if (String(r[7]).trim() !== 'новая' || String(r[6]) === u.localId) return;
+    const t = String(r[1]); if (!(P.all || covers(u.localId, P.r, P.my, t))) return;
+    const k = String(r[9]) || fd(r[0]) + t + r[6];
+    if (!g[k]) { g[k] = { req: k, date: fd(r[0]), target: t, who: String(r[5]), fields: [] }; order.push(k); }
+    const f = Object.keys(PF).find((x) => PF[x] === String(r[2])) || String(r[2]);
+    g[k].fields.push({ f, old: String(r[3]), now: String(r[4]) });
+  });
+  return order.reverse().slice(0, 100).map((k) => g[k]);
+}
+function placeCount(uid) {
+  const sh = ss().getSheetByName('Места'); if (!sh) return 0;
+  const seen_ = {}; sh.getDataRange().getValues().slice(1).forEach((r) => { if (String(r[8]) === uid) seen_[String(r[9])] = 1; });
+  return Object.keys(seen_).length;
+}
+function placeReview(d, u) {
+  const P = placeReviewer(u); if (!P) return { ok: false, err: 'forbidden' };
+  const act = String(d.verdict || ''); if (['accept', 'reject'].indexOf(act) < 0 || !d.req) return { ok: false, err: 'data' };
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    const sh = placesSheet(), v = sh.getDataRange().getValues(), idx = [];
+    for (let i = 1; i < v.length; i++) if (String(v[i][9]) === String(d.req)) idx.push(i);
+    if (!idx.length) return { ok: false, err: 'gone' };
+    const r0 = v[idx[0]];
+    if (String(r0[7]).trim() !== 'новая') return { ok: false, err: 'done', status: String(r0[7]) };
+    if (String(r0[6]) === u.localId) return { ok: false, err: 'own' };
+    if (!(P.all || covers(u.localId, P.r, P.my, String(r0[1])))) return { ok: false, err: 'forbidden' };
+    const st = act === 'accept' ? 'внесено' : 'отклонено';
+    idx.forEach((i) => sh.getRange(i + 1, 8, 1, 2).setValues([[st, u.localId]]));
+  } finally { lock.releaseLock(); }
   CacheService.getScriptCache().remove('owners2');
-  return { ok: true, places: placesMap() };
+  return { ok: true, status: act === 'accept' ? 'внесено' : 'отклонено', places: placesMap() };
 }
 
 /* письмо на сайте (Firestore, коллекция letters) → уведомление получателю на почту; адреса друг другу не раскрываются */
@@ -257,14 +308,14 @@ function queue(u) {
   const v = ss().getSheetByName('Правки').getDataRange().getValues(), list = [];
   let reviewed = 0;
   for (let i = 1; i < v.length; i++) if (String(v[i][14]) === u.localId) reviewed++;
-  reviewed += memCount(u.localId);
+  reviewed += memCount(u.localId) + placeCount(u.localId);
   for (let i = v.length - 1; i >= 1 && list.length < 100; i--) {
     const r = v[i], st = String(r[1]).trim() || 'новая', t = pageTarget(r[2]);
     if (st !== 'новая' || String(r[11]) === u.localId || !(R.all || covers(u.localId, R.r, R.my, t))) continue;
     list.push({ row: i + 1, key: rowKey(r), date: fd(r[0]), target: t, page: String(r[2]), recId: String(r[3]), sheet: String(r[4]), table: String(r[5]),
       col: String(r[6]), old: String(r[7]), now: String(r[8]), why: String(r[9]), who: String(r[10]), note: String(r[13] || '') });
   }
-  return { ok: true, list, reviewed, all: R.all, lands: R.my, prices: prices() };
+  return { ok: true, list, places: placeQueue(u), reviewed, all: R.all, lands: R.my, prices: prices() };
 }
 function review(d, u) {
   const R = reviewer(u); if (!R) return { ok: false, err: 'forbidden' };
@@ -344,7 +395,7 @@ function wallet(uid) {
   const p = prices();
   const ed = { new: 0, accepted: 0, doubt: 0, rejected: 0 };
   let reviewed = 0;
-  reviewed += memCount(uid);   /* разобранные воспоминания (лист «Воспоминания») */
+  reviewed += memCount(uid) + placeCount(uid);   /* разобранные воспоминания (лист «Воспоминания») и предложения мест (лист «Места») */
   rows('Правки').forEach((r) => { if (String(r[14]) === uid) reviewed++; if (String(r[11]) !== uid) return; const st = String(r[1]).trim();
     if (st === 'внесено') ed.accepted++; else if (st === 'отклонено') ed.rejected++; else if (st === 'сомнительно') ed.doubt++; else ed.new++; });
   const ops = rows('Операции').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], coins: parseInt(r[3], 10) || 0, why: String(r[4]) }));

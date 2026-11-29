@@ -56,7 +56,7 @@ window.JankaRazbor = new Promise((r) => { done_ = r; });
     let q;
     try { [q] = await Promise.all([api('queue'), loadNames()]); } catch (e) { return done_(false); }
     if (!q || !q.ok || !Array.isArray(q.list)) return done_(false);   // не дедич и не князь — раздела нет
-    draw(box, q); done_(true);
+    draw(box, q); if (q.places && q.places.length) drawPlaces(box, q); done_(true);
   });
 })();
 
@@ -103,4 +103,39 @@ function card(e, i) {
       <input class="rz-why-in" placeholder="${esc(S.why)}" maxlength="500"></div>
     <p class="rz-res" role="status"></p>
   </article>`;
+}
+
+/* предложения названий и точек мест (mesto.js) — одобряют державца, староста, великий князь */
+const SP = {
+  title: L3('Названия и точки мест', 'Назвы і пункты месцаў', 'Place names and locations'),
+  lead: L3('Предложения участников. «Принять» — изменение сразу появится на сайте.', 'Прапановы ўдзельнікаў. «Прыняць» — змена адразу з’явіцца на сайце.', 'Suggestions from participants. “Accept” — the change appears on the site at once.'),
+  f: { ru: L3('название (рус.)', 'назва (рус.)', 'name (Russian)'), be: L3('название (бел.)', 'назва (бел.)', 'name (Belarusian)'), en: L3('латинка', 'лацінка', 'Latin'), pt: L3('точка', 'пункт', 'location') },
+  map: L3('на карте', 'на мапе', 'on the map'), none: L3('не было', 'не было', 'none'),
+  accept: L3('Принять', 'Прыняць', 'Accept'), reject: L3('Отклонить', 'Адхіліць', 'Decline'),
+  res: { 'внесено': L3('✓ принято — уже на сайте', '✓ прынята — ужо на сайце', '✓ accepted — on the site'), 'отклонено': L3('отклонено', 'адхілена', 'declined') },
+};
+const osm = (v) => { const m = /(-?\d+(?:\.\d+)?),\s*(-?\d+(?:\.\d+)?)/.exec(v || ''); return m ? `https://www.openstreetmap.org/?mlat=${m[1]}&mlon=${m[2]}#map=15/${m[1]}/${m[2]}` : ''; };
+const val = (f, v) => (!v ? `<i>${esc(SP.none)}</i>` : f === 'pt' && osm(v) ? `${esc(v)} <a href="${osm(v)}" target="_blank" rel="noopener">${esc(SP.map)} ↗</a>` : esc(v));
+function drawPlaces(box, q) {
+  let left = q.places.length;
+  const sec = document.createElement('section'); sec.className = 'acct-card mem-acc rz'; sec.id = 'razbor-mesta';
+  const head = () => `<h2>${esc(SP.title)} <span class="mem-n">${left}</span></h2><p class="mem-none">${esc(SP.lead)}</p>`;
+  sec.innerHTML = `<div class="rz-head">${head()}</div><div class="rz-list">${q.places.map((e, i) => `<article class="rz-card" data-i="${i}">
+      <p class="rz-where"><a href="derevnja.html?v=${encodeURIComponent(e.target.slice(2))}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a><span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
+      ${e.fields.map((x) => `<div class="rz-ch"><span class="rz-col">${esc(SP.f[x.f] || x.f)}</span><s>${val(x.f, x.old)}</s><span aria-hidden="true">→</span><b>${val(x.f, x.now)}</b></div>`).join('')}
+      <div class="rz-btns"><button type="button" class="btn-line" data-v="accept">${esc(SP.accept)}</button><button type="button" class="btn-line rz-no" data-v="reject">${esc(SP.reject)}</button></div>
+      <p class="rz-res" role="status"></p></article>`).join('')}</div>`;
+  box.appendChild(sec);
+  sec.querySelectorAll('.rz-card').forEach((c) => c.querySelectorAll('[data-v]').forEach((b) => b.addEventListener('click', async () => {
+    const e = q.places[+c.dataset.i], msg = c.querySelector('.rz-res');
+    c.querySelectorAll('button').forEach((x) => { x.disabled = true; });
+    msg.textContent = '…'; msg.className = 'rz-res';
+    try {
+      const r = await api('placeReview', { req: e.req, verdict: b.dataset.v });
+      if (!r.ok) { msg.textContent = S.err[r.err] || S.err.any; msg.className = 'rz-res bad'; if (r.err === 'done' || r.err === 'gone') c.classList.add('rz-done'); else c.querySelectorAll('button').forEach((x) => { x.disabled = false; }); return; }
+      left--; c.classList.add('rz-done'); msg.textContent = SP.res[r.status] || r.status; msg.className = 'rz-res ok';
+      sec.querySelector('.rz-head').innerHTML = head();
+      try { const k = JSON.parse(sessionStorage.getItem('janka-owners3') || 'null'); if (k) { k.o.places = r.places || {}; sessionStorage.setItem('janka-owners3', JSON.stringify(k)); } sessionStorage.removeItem('janka-me-' + ctx.auth.currentUser.uid); } catch (x) {}
+    } catch (x) { msg.textContent = S.err.any; msg.className = 'rz-res bad'; c.querySelectorAll('button').forEach((y) => { y.disabled = false; }); }
+  })));
 }

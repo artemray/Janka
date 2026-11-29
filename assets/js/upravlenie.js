@@ -120,12 +120,12 @@ function draw(d) {
 
   box.querySelectorAll('[data-rank]').forEach((sel) => sel.addEventListener('change', async () => {
     sel.disabled = true;
-    try { const r = await api('setRank', { uid: sel.closest('tr').dataset.uid, rank: sel.value }); if (r.ok) { draw(r); syncDedichy(r.people); } else { alertRow(sel, r.err); sel.disabled = false; } }
+    try { const r = await api('setRank', { uid: sel.closest('tr').dataset.uid, rank: sel.value }); if (r.ok) { draw(r); syncDedichy(r.people); } else { alertRow(sel, r.err, r.msg); sel.disabled = false; } }
     catch (e) { sel.disabled = false; }
   }));
   const saveLands = async (tr, lands, el) => {
     el.disabled = true;
-    try { const r = await api('setLands', { uid: tr.dataset.uid, lands }); if (r.ok) { draw(r); syncDedichy(r.people); } else { el.disabled = false; alertRow(el, r.err === 'taken' ? `уже занято: ${r.who}` : r.err); } }
+    try { const r = await api('setLands', { uid: tr.dataset.uid, lands }); if (r.ok) { draw(r); syncDedichy(r.people); } else { el.disabled = false; alertRow(el, r.err === 'taken' ? `уже занято: ${r.who}` : r.err, r.msg); } }
     catch (e) { el.disabled = false; }
   };
   const cur = (tr) => [...tr.querySelectorAll('.adm-land')].map((x) => x.dataset.t);
@@ -155,4 +155,4 @@ function draw(d) {
     } catch (e) { res.textContent = 'Не получилось. Попробуйте ещё раз.'; bt.disabled = false; }
   });
 }
-function alertRow(el, err) { const td = el.closest('td'); const s = document.createElement('small'); s.textContent = ' ошибка: ' + err; td.appendChild(s); }
+function alertRow(el, err, msg) { const td = el.closest('td'); const s = document.createElement('small'); s.textContent = ' ошибка: ' + err + (msg ? ' — ' + msg : ''); td.appendChild(s); }

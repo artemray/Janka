@@ -1,7 +1,8 @@
-/* Название и точка места (решение автора 29.11.2026): шляхтич — в своих деревнях, староста — в своём уезде,
-   великий князь — везде. Правка сразу видна на сайте; журнал — лист «Места» таблицы правок (Apps Script, action place).
-   window.JankaPlaceEdit(target, hint) — окно правки; window.JankaCanEditPlace(target) — может ли вошедший.
-   Кнопка «✎ Название и точка» сама появляется на странице места (derevnja.html) у тех, кому можно. */
+/* Название и точка места (решения автора 29.11.2026): предложить может любой вошедший; дедич места, державца волости,
+   староста уезда и великий князь меняют сразу, у остальных — предложение, которое одобряет державца, староста или великий князь
+   (страница «Управление владением», razbor.js). Журнал — лист «Места» таблицы правок (Apps Script, action place / placeReview).
+   window.JankaPlaceEdit(target, hint) — окно правки; window.JankaCanEditPlace(target) — можно ли предложить (вошёл);
+   window.JankaCanApplyPlace(target) — меняет ли сразу. Кнопка «✎ Название и точка» — на странице места (derevnja.html). */
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
   btn: L3('✎ Название и точка', '✎ Назва і пункт', '✎ Name and location'),
@@ -15,11 +16,17 @@ const S = {
   bad: L3('Координаты не распознаны: нужно «широта, долгота».', 'Каардынаты не распазнаныя: трэба «шырата, даўгата».', 'Coordinates not recognised: use “latitude, longitude”.'),
   err: L3('Не получилось сохранить. Попробуйте ещё раз.', 'Не атрымалася захаваць. Паспрабуйце яшчэ раз.', 'Could not save. Please try again.'),
   forb: L3('У вас нет прав менять это место.', 'У вас няма правоў мяняць гэтае месца.', 'You may not change this place.'),
+  noteProp: L3('Ваше предложение посмотрит державца волости, староста уезда или великий князь; после одобрения оно появится на сайте.', 'Вашу прапанову паглядзіць дзяржаўца воласці, стараста павета або вялікі князь; пасля адабрэння яна з’явіцца на сайце.', 'Your suggestion will be reviewed by the volost holder, the district starosta or the grand duke; once approved it will appear on the site.'),
+  saveProp: L3('Предложить', 'Прапанаваць', 'Suggest'),
+  sent: L3('Спасибо! Предложение отправлено на одобрение.', 'Дзякуй! Прапанова адпраўлена на адабрэнне.', 'Thank you! Your suggestion has been sent for approval.'),
+  limit: L3('Слишком много предложений за час. Попробуйте позже.', 'Занадта шмат прапаноў за гадзіну. Паспрабуйце пазней.', 'Too many suggestions in an hour. Please try later.'),
+  login: L3('Предложить новое название или точку места можно после входа на сайт.', 'Прапанаваць новую назву або пункт месца можна пасля ўваходу на сайт.', 'Sign in to suggest a new name or location for this place.'),
 };
 let ctx;
 const me = () => { try { const u = ctx && ctx.auth.currentUser, c = u && JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'); return c && c.m; } catch (e) { return null; } };
-async function canEdit(target) { const m = me(); return !!m && holds(m, target, await loadUezd()); }
-window.JankaCanEditPlace = canEdit;
+async function canApply(target) { const m = me(); return !!m && holds(m, target, await loadUezd()); }
+window.JankaCanApplyPlace = canApply;
+window.JankaCanEditPlace = async () => true;   /* предложить может каждый (гость — после входа) */
 
 function leaflet() {
   if (window.L) return Promise.resolve();
@@ -32,7 +39,8 @@ const parsePt = (s) => { const m = /(-?\d{1,2}[.,]\d+)\s*[,;\s]\s*(-?\d{1,3}[.,]
 
 /* hint: {center: [lat, lng], zoom} — где искать место без точки (соседние места документа) */
 window.JankaPlaceEdit = async function (target, hint) {
-  if (!ctx || !ctx.auth.currentUser) { if (window.JankaLogin) window.JankaLogin(); return; }
+  if (!ctx || !ctx.auth.currentUser) { if (window.JankaLogin) window.JankaLogin(S.login); return; }
+  const direct = await canApply(target);
   const id = target.slice(2);
   let v = {};
   try { v = (await loadJSON('data/villages.json')).find((x) => x.id === id) || {}; } catch (e) {}
@@ -46,9 +54,9 @@ window.JankaPlaceEdit = async function (target, hint) {
       <div class="mesto-names">${['ru', 'be', 'en'].map((k) => `<label>${esc(S[k])}<input name="${k}" value="${esc(old[k])}" maxlength="120"${k === 'en' ? ' readonly tabindex="-1"' : ''}></label>`).join('')}</div>
       <label>${esc(S.pt)}<input name="pt" value="${old.lat != null ? `${old.lat}, ${old.lng}` : ''}" placeholder="${S.ptPh}"></label>
       <div class="mesto-map"></div>
-      <p class="mem-rules">${esc(S.note)}</p>
+      <p class="mem-rules">${esc(direct ? S.note : S.noteProp)}</p>
       <p class="al-msg" role="status"></p>
-      <div class="mem-btns"><button type="submit" class="al-main">${esc(S.save)}</button><button type="button" class="linkbtn" data-c>${esc(S.cancel)}</button></div>
+      <div class="mem-btns"><button type="submit" class="al-main">${esc(direct ? S.save : S.saveProp)}</button><button type="button" class="linkbtn" data-c>${esc(S.cancel)}</button></div>
     </form>`;
   document.body.appendChild(d);
   d.showModal();
@@ -78,7 +86,8 @@ window.JankaPlaceEdit = async function (target, hint) {
     const b = f.querySelector('.al-main'); b.disabled = true; msg.textContent = '…';
     try {
       const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) })).json();
-      if (!r.ok) { msg.textContent = r.err === 'forbidden' ? S.forb : r.err === 'point' ? S.bad : S.err; b.disabled = false; return; }
+      if (!r.ok) { msg.textContent = r.err === 'forbidden' ? S.forb : r.err === 'point' ? S.bad : r.err === 'limit' ? S.limit : S.err; b.disabled = false; return; }
+      if (r.pending) { f.innerHTML = `<p class="al-msg ok">${esc(S.sent)}</p>`; setTimeout(() => d.close(), 2500); return; }
       try { const c = JSON.parse(sessionStorage.getItem('janka-owners3') || 'null'); if (c) { c.o.places = r.places || {}; sessionStorage.setItem('janka-owners3', JSON.stringify(c)); } } catch (e) {}
       location.reload();
     } catch (e) { msg.textContent = S.err; b.disabled = false; }
@@ -95,7 +104,7 @@ window.JankaPlaceEdit = async function (target, hint) {
   const h = document.querySelector('#hero h1'); if (!h) return;
   loadOwners().then((o) => { const e = o && o.places[target]; const n = e && (e[LANG] || e.ru); if (n) { h.textContent = n; document.title = `${n} — Янка | Janka`; } });
   const show = async () => {
-    if (h.parentNode.querySelector('.mesto-btn') || !(await canEdit(target))) return;
+    if (h.parentNode.querySelector('.mesto-btn')) return;
     const b = document.createElement('button'); b.type = 'button'; b.className = 'linkbtn mesto-btn'; b.textContent = S.btn;
     b.addEventListener('click', () => window.JankaPlaceEdit(target, window.JankaPlaceHint));
     h.parentNode.appendChild(b);
