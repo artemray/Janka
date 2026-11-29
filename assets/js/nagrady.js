@@ -5,7 +5,7 @@
    Блок «Ачивки» — на странице аккаунта под «Имуществом» (#acct-nagrady). */
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
-  title: L3('Ачивки', 'Ачыўкі', 'Achievements'),
+  title: L3('Достижения', 'Дасягненні', 'Achievements'),
   got: L3('Получено достижение', 'Атрымана дасягненне', 'Achievement unlocked'),
   of: L3('из', 'з', 'of'), done: L3('получено', 'атрымана', 'unlocked'),
   none: L3('Пока ни одной — первая придёт с первой правкой.', 'Пакуль ніводнай — першая прыйдзе з першай праўкай.', 'None yet — the first comes with your first correction.'),
