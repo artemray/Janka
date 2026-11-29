@@ -276,7 +276,7 @@ function loadOwners(fresh) {
   if (ownersP && !fresh) return ownersP;
   return (ownersP = (async () => {
     if (!window.JANKA_EDITS) return null;
-    if (!fresh) { try { const c = JSON.parse(sessionStorage.getItem('janka-owners3') || 'null'); if (c && Date.now() - c.t < 300000) return c.o; } catch (e) {} }
+    if (!fresh) { try { const c = JSON.parse(sessionStorage.getItem('janka-owners3') || 'null'); if (c && Date.now() - c.t < 60000) return c.o; } catch (e) {} }
     const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"owners"}' })).json();
     if (!r || !r.ok) return null;
     const o = { owners: r.owners || {}, people: r.people || {}, places: r.places || {}, gk: r.gk || '' };

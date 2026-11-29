@@ -407,5 +407,9 @@
   showY();
   drawModes(); drawLegend(); fitAll(); start();
   /* названия и точки мест, поправленные дедичами и старостами (лист «Места» таблицы правок) */
-  loadOwners().then((o) => { if (o && applyPlaces(villages, o.places) && mode === 'v') drawMarkers(); }).catch(() => {});
+  loadOwners().then((o) => {
+    if (!o || !applyPlaces(villages, o.places) || mode !== 'v') return;
+    drawMarkers();
+    if (selected) { const v = villages.find((y) => y.id === selected); if (v) renderVillage(v); }
+  }).catch(() => {});
 })();

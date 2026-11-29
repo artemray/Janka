@@ -46,10 +46,20 @@ const S = {
   itemWhere: L3('покупается на его странице', 'купляецца на яго старонцы', 'bought on its page'),
   rankT: L3('Сословие', 'Саслоўе', 'Estate'),
   landsT: L3('Дедич в', 'Дзедзіч у', 'Dziedzic of'),
-  rankNote: (m) => (m.rank === 'великий князь' ? L3('правки вносятся в таблицу сразу', 'праўкі ўносяцца ў табліцу адразу', 'corrections go into the table at once')
-    : m.rank === 'староста' ? L3('в вашем уезде и там, где вы дедич, правки вносятся сразу', 'у вашым павеце і там, дзе вы дзедзіч, праўкі ўносяцца адразу', 'in your district and where you are dziedzic, corrections go in at once')
-    : m.rank === 'шляхтич' ? L3('там, где вы дедич, правки вносятся сразу', 'там, дзе вы дзедзіч, праўкі ўносяцца адразу', 'where you are dziedzic, corrections go in at once')
-    : L3('правки идут на проверку', 'праўкі ідуць на праверку', 'corrections are reviewed')),
+  /* что может сословие — во всплывающей подсказке у титула (решение автора 29.11) */
+  rankTip: (r) => ({
+    'великий князь': L3('Великий князь — составитель сайта. Его правки вносятся в таблицы сразу; он назначает сословия, владения дедичей и уезды старост.',
+      'Вялікі князь — складальнік сайта. Яго праўкі ўносяцца ў табліцы адразу; ён прызначае саслоўі, уладанні дзедзічаў і паветы старастаў.',
+      'The grand duke is the compiler of the site. His corrections go into the tables at once; he assigns estates, dziedzics’ lands and starostas’ districts.'),
+    'староста': L3('Староста держит уезд: в храмах и деревнях своего уезда правит записи, названия и точки сразу, разбирает правки и проверяет воспоминания других. В ВКЛ староста — наместник великого князя в повете.',
+      'Стараста трымае павет: у храмах і вёсках свайго павета правіць запісы, назвы і пункты адразу, разбірае праўкі і правярае ўспаміны іншых. У ВКЛ стараста — намеснік вялікага князя ў павеце.',
+      'The starosta holds a district: in its churches and villages they correct records, names and locations at once, and review others’ corrections and memories. In the Grand Duchy the starosta was the grand duke’s governor of a district.'),
+    'шляхтич': L3('Шляхтич — дедич отдельных деревень и храмов: там его правки, названия и точки вносятся сразу, он разбирает правки и воспоминания других. В остальных местах его правки идут на проверку.',
+      'Шляхціч — дзедзіч асобных вёсак і храмаў: там яго праўкі, назвы і пункты ўносяцца адразу, ён разбірае праўкі і ўспаміны іншых. У астатніх месцах яго праўкі ідуць на праверку.',
+      'A nobleman is the dziedzic of particular villages and churches: there his corrections, names and locations go in at once and he reviews others’ corrections and memories. Elsewhere his corrections are reviewed.'),
+  }[r] || L3('Крестьянин: правки идут на проверку; за каждую внесённую — грош. Дедичем деревни или храма делает великий князь.',
+    'Селянін: праўкі ідуць на праверку; за кожную ўнесеную — грош. Дзедзічам вёскі ці храма робіць вялікі князь.',
+    'Peasant: corrections are reviewed; each accepted one earns a grosz. The grand duke can make you the dziedzic of a village or church.')),
   hist: L3('История', 'Гісторыя', 'History'),
   bought: L3('куплено', 'набыта', 'bought'), month: L3('месяц ко всем записям', 'месяц да ўсіх запісаў', 'a month of all records'),
   load: L3('Загрузка…', 'Загрузка…', 'Loading…'),
@@ -165,7 +175,7 @@ function draw(box, m) {
   box.innerHTML = `<section class="acct-card mem-acc wal" id="wallet">
     <div class="wal-head"><h2><img class="wal-bag" src="img/coins/kashalok.webp" alt="">${esc(S.title)}</h2>${m.rank === 'великий князь' || (m.lands && m.lands.length) ? `<a class="btn-line wal-adm" href="admin.html">${esc(L3('Управление владением', 'Кіраванне ўладаннем', 'Managing your lands'))}</a>` : ''}</div>
     <dl class="acct-dl">
-      ${m.rank ? `<dt>${esc(S.rankT)}</dt><dd><span class="wal-rank">${esc(rankName(m.rank))}</span>${S.rankNote(m) ? ` <span class="mem-none">· ${esc(S.rankNote(m))}</span>` : ''}</dd>` : ''}
+      ${m.rank ? `<dt>${esc(S.rankT)}</dt><dd><span class="wal-rank tip" tabindex="0" data-tip="${esc(S.rankTip(m.rank))}">${esc(rankName(m.rank))}</span></dd>` : ''}
       ${(m.lands || []).some((x) => x[0] === 'u') ? `<dt>${esc(L3('Уезд', 'Павет', 'District'))}</dt><dd>${m.lands.filter((x) => x[0] === 'u').map(itemLink).join(', ')}</dd>` : ''}
       ${(m.lands || []).some((x) => x[0] !== 'u') ? `<dt>${esc(S.landsT)}</dt><dd>${m.lands.filter((x) => x[0] !== 'u').map(itemLink).join(', ')}</dd>` : ''}
       <dt>${esc(S.bal)}</dt><dd>${money(m.balance)}</dd>

@@ -41,6 +41,7 @@ const S = {
   avaGk: L3('У великого князя одна картинка.', 'У вялікага князя адзін малюнак.', 'The grand duke has a single picture.'),
   save: L3('Сохранить', 'Захаваць', 'Save'),
   saved: L3('Сохранено', 'Захавана', 'Saved'),
+  editName: L3('Изменить имя', 'Змяніць імя', 'Change name'),
   soon: L3('Здесь появятся личные функции сайта.', 'Тут з’явяцца асабістыя функцыі сайта.', 'Personal features of the site will appear here.'),
   privacy: L3('Что хранится: почта, имя и дата регистрации — в Firebase (сервис Google), через который работает вход. Данные никому не передаются и нигде не публикуются. Аккаунт можно удалить в любой момент на этой странице.',
     'Што захоўваецца: пошта, імя і дата рэгістрацыі — у Firebase (сэрвіс Google), праз які працуе ўваход. Дадзеныя нікому не перадаюцца і нідзе не публікуюцца. Акаўнт можна выдаліць у любы момант на гэтай старонцы.',
@@ -226,7 +227,9 @@ function drawPage(u) {
   page.innerHTML = `
     <div class="acct-card">
       <div class="acct-top"><button type="button" class="acct-phb" data-ava title="${esc(S.pickAva)}"><img class="acct-ph" src="${avaUrl(u)}" alt=""></button>
-        <form class="acct-name"><label>${esc(S.name)}<input name="name" value="${esc(u.displayName || '')}" autocomplete="name"></label><button type="submit" class="linkbtn">${esc(S.save)}</button><span class="al-msg ok" data-saved></span></form></div>
+        <div class="acct-name"><span class="an-lbl">${esc(S.name)}</span>
+          <div class="an-row"><span class="an-v">${esc(u.displayName || '—')}</span><button type="button" class="an-ed" title="${esc(S.editName)}" aria-label="${esc(S.editName)}">✎︎</button></div>
+          <form class="an-form" hidden><input name="name" value="${esc(u.displayName || '')}" autocomplete="name" maxlength="80"><button type="submit" class="linkbtn">${esc(S.save)}</button><button type="button" class="linkbtn an-no">${esc(S.cancel)}</button></form></div></div>
       <div class="ava-pick" hidden></div>
       <dl class="acct-dl">
         <dt>${esc(S.email)}</dt><dd>${esc(u.email || '')}${google ? '' : ` · <span class="${u.emailVerified ? 'v-ok' : 'v-no'}">${esc(u.emailVerified ? S.verified : S.unverified)}</span>${u.emailVerified ? '' : ` <button type="button" class="linkbtn" data-resend>${esc(S.resend)}</button>`}`}</dd>
@@ -240,9 +243,16 @@ function drawPage(u) {
     <p class="acct-soon">${esc(S.soon)}</p>
     <p class="acct-priv">${esc(S.privacy)}</p>`;
   const m = page.querySelector('[data-m]'), say = (t1, ok) => { m.textContent = t1; m.classList.toggle('ok', !!ok); };
-  page.querySelector('.acct-name').addEventListener('submit', async (e) => {
+  /* имя — как всё на сайте: текст и карандаш, по щелчку поле */
+  const an = page.querySelector('.acct-name'), anf = an.querySelector('.an-form'), anr = an.querySelector('.an-row');
+  const anOpen = (o) => { anf.hidden = !o; anr.hidden = o; if (o) { anf.name.value = u.displayName || ''; anf.name.focus(); } };
+  an.querySelector('.an-ed').addEventListener('click', () => anOpen(true));
+  an.querySelector('.an-no').addEventListener('click', () => anOpen(false));
+  anf.addEventListener('keydown', (e) => { if (e.key === 'Escape') anOpen(false); });
+  anf.addEventListener('submit', async (e) => {
     e.preventDefault();
-    try { await A.updateProfile(u, { displayName: e.target.name.value.trim() }); drawHead(u); page.querySelector('[data-saved]').textContent = S.saved; } catch (er) { say(errText(er)); }
+    const v = anf.name.value.trim(); if (!v) return;
+    try { await A.updateProfile(u, { displayName: v }); an.querySelector('.an-v').textContent = v; anOpen(false); drawHead(u); } catch (er) { say(errText(er)); }
   });
   const pk = page.querySelector('.ava-pick');
   page.querySelector('[data-ava]').addEventListener('click', () => { pk.hidden = !pk.hidden; });
