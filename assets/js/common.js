@@ -266,7 +266,15 @@ const RANKS = {
   'шляхтич': { ru: 'шляхтич', be: 'шляхціч', en: 'nobleman (szlachcic)' },
   'крестьянин': { ru: 'крестьянин', be: 'селянін', en: 'peasant' },
 };
-const rankName = (r) => (RANKS[r] ? RANKS[r][LANG] || RANKS[r].ru : r);
+/* феминитивы (решение автора 29.11): пол — тот, что выбран для аватарки (photoURL); сервер помнит его в листе «Люди» */
+const RANKS_F = {
+  'великий князь': { ru: 'великая княгиня', be: 'вялікая княгіня', en: 'grand duchess' },
+  'шляхтич': { ru: 'шляхтянка', be: 'шляхцянка', en: 'noblewoman (szlachcianka)' },
+  'крестьянин': { ru: 'крестьянка', be: 'сялянка', en: 'peasant woman' },
+};
+const rankName = (r, sex) => { const T = (sex === 'f' && RANKS_F[r]) || RANKS[r]; return T ? T[LANG] || T.ru : r; };
+const dedName = (sex) => (sex === 'f' ? (LANG === 'en' ? 'Dziedziczka' : LANG === 'be' ? 'Дзедзічка' : 'Дедичка') : (LANG === 'en' ? 'Dziedzic' : LANG === 'be' ? 'Дзедзіч' : 'Дедич'));
+const sexOf = (u) => ((/img\/ava\/[a-z]+-([mf])\d/.exec((u && u.photoURL) || '') || [])[1] || '');
 /* уезды храмов и мест (tools/uezdy.py → data/uezd-map.json): {u: {<id>: {ru, be, en}}, m: {'p:…'|'v:…': <id>}} */
 let uezdP = null;
 function loadUezd() { return uezdP || (uezdP = fetch('data/uezd-map.json').then((r) => r.json()).catch(() => ({ u: {}, m: {} }))); }

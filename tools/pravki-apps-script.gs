@@ -28,7 +28,7 @@ function doPost(e) {
     if (!u) return out({ ok: false, err: 'auth' });
     const act = d.action || 'edit';
     if (act === 'edit') return out(addEdit(d, u));
-    if (act === 'me') { seen(u); return out(me(u)); }
+    if (act === 'me') { seen(u, d.sex); return out(me(u)); }
     if (act === 'buy') return out(buy(d, u));
     if (act === 'notify') return out(notify(d, u));
     if (act === 'queue') return out(queue(u));
@@ -116,7 +116,7 @@ function owners() {
     const uid = String(r[0]), ls = String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean);
     if (!ls.length) return;
     ls.forEach((t) => { o[t] = uid; });
-    people[uid] = { name: String(r[1] || '').slice(0, 80), rank: st, lands: ls, accepted: acc[uid] || 0,
+    people[uid] = { name: String(r[1] || '').slice(0, 80), rank: st, sex: String(r[7] || ''), lands: ls, accepted: acc[uid] || 0,
       since: r[3] instanceof Date ? Utilities.formatDate(r[3], 'GMT', 'yyyy-MM-dd') : '' };
   });
   const gk = rows('Люди').find((r) => normRank(r[5]) === GK);
@@ -204,7 +204,7 @@ function admin() {
   A.forEach((r) => { get(String(r[1])).spent += parseInt(r[5], 10) || 0; });
   const people = rows('Люди').filter((r) => r[0]).map((r) => { const x = get(String(r[0]));
     return { uid: String(r[0]), name: String(r[1]), email: String(r[2]), first: fd(r[3]), last: fd(r[4]),
-      rank: normRank(r[5]),
+      rank: normRank(r[5]), sex: String(r[7] || ''),
       lands: String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean),
       accepted: x.accepted, pending: x.pending, rejected: x.rejected, reviewed: x.reviewed,
       balance: x.accepted * p.edit + Math.floor(x.reviewed / 10) * p.review + x.ops - x.spent };
@@ -350,11 +350,13 @@ function buy(d, u) {
   return me(u);
 }
 
-function seen(u) {
+/* пол (m/f) — тот, что человек выбрал для аватарки; колонка H листа «Люди», для феминитивов (крестьянка, шляхтянка…) */
+function seen(u, sex) {
   const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 1).getValues();
-  const i = v.findIndex((r) => String(r[0]) === u.localId);
-  if (i > 0) sh.getRange(i + 1, 2, 1, 4).setValues([[u.displayName || '', u.email || '', sh.getRange(i + 1, 4).getValue(), new Date()]]);
-  else append('Люди', [[u.localId, u.displayName || '', u.email || '', new Date(), new Date()]]);
+  const i = v.findIndex((r) => String(r[0]) === u.localId), sx = sex === 'm' || sex === 'f' ? sex : '';
+  if (!String(sh.getRange(1, 8).getValue())) sh.getRange(1, 8).setValue('Пол (m/f, по аватарке)');
+  if (i > 0) { sh.getRange(i + 1, 2, 1, 4).setValues([[u.displayName || '', u.email || '', sh.getRange(i + 1, 4).getValue(), new Date()]]); if (sx) sh.getRange(i + 1, 8).setValue(sx); }
+  else append('Люди', [[u.localId, u.displayName || '', u.email || '', new Date(), new Date(), '', '', sx]]);
 }
 
 function checkUser(token) {

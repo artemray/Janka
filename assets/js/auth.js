@@ -140,6 +140,7 @@ function drawPick(u, sexShown) {
     document.querySelector('.acct-ph').src = avaUrl(u_);
     window.JankaUser = { ava: avaUrl(u_), full: avaFull(u_) };
     drawHead(u_); drawPick(u_);
+    document.dispatchEvent(new CustomEvent('janka-sex'));   /* имущество: титул в нужном роде (koshyk.js) */
     if (close) pk.hidden = true;
   }
 }

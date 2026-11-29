@@ -47,19 +47,19 @@ const S = {
   rankT: L3('Сословие', 'Саслоўе', 'Estate'),
   landsT: L3('Дедич в', 'Дзедзіч у', 'Dziedzic of'),
   /* что может сословие — во всплывающей подсказке у титула (решение автора 29.11) */
-  rankTip: (r) => ({
-    'великий князь': L3('Великий князь — составитель сайта. Его правки вносятся в таблицы сразу; он назначает сословия, владения дедичей и уезды старост.',
-      'Вялікі князь — складальнік сайта. Яго праўкі ўносяцца ў табліцы адразу; ён прызначае саслоўі, уладанні дзедзічаў і паветы старастаў.',
-      'The grand duke is the compiler of the site. His corrections go into the tables at once; he assigns estates, dziedzics’ lands and starostas’ districts.'),
-    'староста': L3('Староста держит уезд: в храмах и деревнях своего уезда правит записи, названия и точки сразу, разбирает правки и проверяет воспоминания других. В ВКЛ староста — наместник великого князя в повете.',
-      'Стараста трымае павет: у храмах і вёсках свайго павета правіць запісы, назвы і пункты адразу, разбірае праўкі і правярае ўспаміны іншых. У ВКЛ стараста — намеснік вялікага князя ў павеце.',
-      'The starosta holds a district: in its churches and villages they correct records, names and locations at once, and review others’ corrections and memories. In the Grand Duchy the starosta was the grand duke’s governor of a district.'),
-    'шляхтич': L3('Шляхтич — дедич отдельных деревень и храмов: там его правки, названия и точки вносятся сразу, он разбирает правки и воспоминания других. В остальных местах его правки идут на проверку.',
-      'Шляхціч — дзедзіч асобных вёсак і храмаў: там яго праўкі, назвы і пункты ўносяцца адразу, ён разбірае праўкі і ўспаміны іншых. У астатніх месцах яго праўкі ідуць на праверку.',
-      'A nobleman is the dziedzic of particular villages and churches: there his corrections, names and locations go in at once and he reviews others’ corrections and memories. Elsewhere his corrections are reviewed.'),
-  }[r] || L3('Крестьянин: правки идут на проверку; за каждую внесённую — грош. Дедичем деревни или храма делает великий князь.',
-    'Селянін: праўкі ідуць на праверку; за кожную ўнесеную — грош. Дзедзічам вёскі ці храма робіць вялікі князь.',
-    'Peasant: corrections are reviewed; each accepted one earns a grosz. The grand duke can make you the dziedzic of a village or church.')),
+  rankTip: (r, sex) => { const T = rankName(r, sex), D = dedName(sex).toLowerCase(); return T[0].toUpperCase() + T.slice(1) + ' — ' + ({
+    'великий князь': L3('составитель сайта: правки вносятся в таблицы сразу; назначает сословия, владения дедичей и уезды старост.',
+      'складальнік сайта: праўкі ўносяцца ў табліцы адразу; прызначае саслоўі, уладанні дзедзічаў і паветы старастаў.',
+      'the compiler of the site: corrections go into the tables at once; assigns estates, dziedzics’ lands and starostas’ districts.'),
+    'староста': L3('держит уезд: в храмах и деревнях уезда правки записей, названий и точек вносятся сразу, туда же приходят на разбор правки и воспоминания других. В ВКЛ староста — наместник великого князя в повете.',
+      'трымае павет: у храмах і вёсках павета праўкі запісаў, назваў і пунктаў уносяцца адразу, туды ж прыходзяць на разбор праўкі і ўспаміны іншых. У ВКЛ стараста — намеснік вялікага князя ў павеце.',
+      'holds a district: in its churches and villages corrections of records, names and locations go in at once, and others’ corrections and memories come for review. In the Grand Duchy the starosta was the grand duke’s governor of a district.'),
+    'шляхтич': L3(`${D} отдельных деревень и храмов: там правки записей, названий и точек вносятся сразу, туда же приходят на разбор правки и воспоминания других. В остальных местах правки идут на проверку.`,
+      `${D} асобных вёсак і храмаў: там праўкі запісаў, назваў і пунктаў уносяцца адразу, туды ж прыходзяць на разбор праўкі і ўспаміны іншых. У астатніх месцах праўкі ідуць на праверку.`,
+      `${D} of particular villages and churches: there corrections of records, names and locations go in at once, and others’ corrections and memories come for review. Elsewhere corrections are reviewed.`),
+  }[r] || L3('правки идут на проверку; за каждую внесённую — грош. Дедичем деревни или храма делает великий князь.',
+    'праўкі ідуць на праверку; за кожную ўнесеную — грош. Дзедзічам вёскі ці храма робіць вялікі князь.',
+    'corrections are reviewed; each accepted one earns a grosz. The grand duke can make you the dziedzic of a village or church.')); },
   hist: L3('История', 'Гісторыя', 'History'),
   bought: L3('куплено', 'набыта', 'bought'), month: L3('месяц ко всем записям', 'месяц да ўсіх запісаў', 'a month of all records'),
   load: L3('Загрузка…', 'Загрузка…', 'Loading…'),
@@ -81,7 +81,8 @@ window.JankaApi = (a, x) => api(a, x);
 async function getMe(uid, fresh) {
   const k = 'janka-me-' + uid;
   if (!fresh) { try { const c = JSON.parse(sessionStorage.getItem(k) || 'null'); if (c && Date.now() - c.t < 600000) return c.m; } catch (e) {} }
-  const m = await api('me'); if (!m.ok) throw new Error(m.err);
+  const m = await api('me', { sex: sexOf(ctx.auth.currentUser) }); if (!m.ok) throw new Error(m.err);
+  m.sex = sexOf(ctx.auth.currentUser);
   try { sessionStorage.setItem(k, JSON.stringify({ t: Date.now(), m })); } catch (e) {}
   return m;
 }
@@ -119,11 +120,11 @@ function headCoins(m) {
   const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
   const part = ([kind, uid]) => {
     const P = o.people[uid], uz = P.lands.filter((x) => x[0] === 'u'), dd = P.lands.filter((x) => x[0] !== 'u');
-    return `<span><span class="tip" tabindex="0" data-tip="${esc(TIP[kind][1])}">${esc(TIP[kind][0])}</span>: <span class="ded" tabindex="0"><b>${esc(P.name)}</b>
+    return `<span><span class="tip" tabindex="0" data-tip="${esc(TIP[kind][1])}">${esc(kind === 'ded' ? dedName(P.sex) : TIP[kind][0])}</span>: <span class="ded" tabindex="0"><b>${esc(P.name)}</b>
     <span class="ded-card" role="tooltip">
-      <span class="ded-h"><b>${esc(P.name)}</b> · ${esc(rankName(P.rank))}</span>
+      <span class="ded-h"><b>${esc(P.name)}</b> · ${esc(rankName(P.rank, P.sex))}</span>
       ${uz.length ? `<span class="ded-row">${esc(L3('Староста', 'Стараста', 'Starosta of'))}: ${uz.map(itemLink).join(', ')}</span>` : ''}
-      ${dd.length ? `<span class="ded-row">${esc(L3('Дедич в', 'Дзедзіч у', 'Dziedzic of'))}: ${dd.map(itemLink).join(', ')}</span>` : ''}
+      ${dd.length ? `<span class="ded-row">${esc(P.sex === 'f' ? L3('Дедичка в', 'Дзедзічка ў', 'Dziedziczka of') : L3('Дедич в', 'Дзедзіч у', 'Dziedzic of'))}: ${dd.map(itemLink).join(', ')}</span>` : ''}
       <span class="ded-row">${esc(L3('Внесено правок', 'Унесена правак', 'Corrections accepted'))}: <b>${P.accepted}</b>${P.since ? ` · ${esc(L3('на сайте с', 'на сайце з', 'on the site since'))} ${esc(fmt(P.since))}` : ''}</span>
       <button type="button" class="btn-line ded-write" data-uid="${esc(uid)}"><i class="pis-i" aria-hidden="true"></i>${esc(L3('Написать', 'Напісаць', 'Write'))}</button>
     </span></span></span>`;
@@ -148,6 +149,7 @@ function headCoins(m) {
     try {
       const [m] = await Promise.all([getMe(u.uid, !!box), box ? loadNames() : null]);
       headCoins(m); if (box) { draw(box, m); if (location.hash === '#wallet') box.scrollIntoView({ block: 'start' }); }
+      if (box && !box.dataset.sx) { box.dataset.sx = 1; document.addEventListener('janka-sex', async () => { try { draw(box, await getMe(ctx.auth.currentUser.uid, true)); } catch (e) {} }); }
       else document.dispatchEvent(new CustomEvent('janka-me', { detail: m }));
     } catch (e) { console.error('wallet', e); if (box) box.querySelector('.mem-none').textContent = S.err; }
   });
@@ -175,9 +177,9 @@ function draw(box, m) {
   box.innerHTML = `<section class="acct-card mem-acc wal" id="wallet">
     <div class="wal-head"><h2><img class="wal-bag" src="img/coins/kashalok.webp" alt="">${esc(S.title)}</h2>${m.rank === 'великий князь' || (m.lands && m.lands.length) ? `<a class="btn-line wal-adm" href="admin.html">${esc(L3('Управление владением', 'Кіраванне ўладаннем', 'Managing your lands'))}</a>` : ''}</div>
     <dl class="acct-dl">
-      ${m.rank ? `<dt>${esc(S.rankT)}</dt><dd><span class="wal-rank tip" tabindex="0" data-tip="${esc(S.rankTip(m.rank))}">${esc(rankName(m.rank))}</span></dd>` : ''}
+      ${m.rank ? `<dt>${esc(S.rankT)}</dt><dd><span class="wal-rank tip" tabindex="0" data-tip="${esc(S.rankTip(m.rank, sexOf(ctx.auth.currentUser)))}">${esc(rankName(m.rank, sexOf(ctx.auth.currentUser)))}</span></dd>` : ''}
       ${(m.lands || []).some((x) => x[0] === 'u') ? `<dt>${esc(L3('Уезд', 'Павет', 'District'))}</dt><dd>${m.lands.filter((x) => x[0] === 'u').map(itemLink).join(', ')}</dd>` : ''}
-      ${(m.lands || []).some((x) => x[0] !== 'u') ? `<dt>${esc(S.landsT)}</dt><dd>${m.lands.filter((x) => x[0] !== 'u').map(itemLink).join(', ')}</dd>` : ''}
+      ${(m.lands || []).some((x) => x[0] !== 'u') ? `<dt>${esc(sexOf(ctx.auth.currentUser) === 'f' ? L3('Дедичка в', 'Дзедзічка ў', 'Dziedziczka of') : S.landsT)}</dt><dd>${m.lands.filter((x) => x[0] !== 'u').map(itemLink).join(', ')}</dd>` : ''}
       <dt>${esc(S.bal)}</dt><dd>${money(m.balance)}</dd>
       <dt>${esc(S.access)}</dt><dd>${esc(m.all ? S.allTill(fmtD(m.all)) : S.allNo)}${m.items.length ? `<br>${esc(S.items)} ${m.items.map(itemLink).join(', ')}` : ''}</dd>
       <dt>${esc(S.editsT)}</dt><dd class="nowrap">${esc(S.edits(m.edits))}</dd>
