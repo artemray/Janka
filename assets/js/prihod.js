@@ -152,7 +152,18 @@
 
   /* списки прихожан / исповедные ведомости (если есть) */
   if (data.lists && data.lists.length) await drawLists();
-  if (!data.records) { $('no-index').hidden = false; $('no-index').textContent = data.lists && data.lists.length ? t('noMetrics') : data.sostav && data.sostav.kind === 'rev' ? t('noMetricsRev') : t('noIndex'); return; }
+  if (!data.records) {
+    $('no-index').hidden = false; $('no-index').textContent = data.lists && data.lists.length ? t('noMetrics') : data.sostav && data.sostav.kind === 'rev' ? t('noMetricsRev') : t('noIndex');
+    /* другие документы прихода (визитации и т. п.): ссылка на документ и его места */
+    if (data.docs && data.docs.length) {
+      let V = []; try { V = await loadJSON('data/villages.json'); } catch (e) {}
+      const nm = (id) => { const v = V.find((x) => x.id === id); return v ? pick(v.name) : id; };
+      const L = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
+      $('no-index').innerHTML = `${esc(L('Метрические книги этого прихода пока не проиндексированы. Документы прихода:', 'Метрычныя кнігі гэтай парафіі пакуль не праіндэксаваныя. Дакументы парафіі:', 'The registers of this parish are not indexed yet. Documents of the parish:'))} `
+        + data.docs.map((d) => `<a href="dokument.html?d=${encodeURIComponent(d.key)}">${esc(pick(d.title))}</a>${(d.places || []).length ? ` (${d.places.map((id) => `<a href="derevnja.html?v=${encodeURIComponent(id)}">${esc(nm(id))}</a>`).join(', ')})` : ''}`).join('; ') + '.';
+    }
+    return;
+  }
 
   async function drawLists() {
     const sets = {};

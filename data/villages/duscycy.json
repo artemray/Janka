@@ -1,0 +1,287 @@
+{
+ "id": "duscycy",
+ "name": {
+  "ru": "Дущицы",
+  "be": "Душчыцы",
+  "en": "Duščycy"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "alt": "Дущицы Душчыцы Duščycy Duszczyc Duszczyce",
+ "region": {
+  "ru": "Новогрудский уезд, Минская губерния",
+  "be": "Навагрудскі павет, Мінская губерня",
+  "en": "Navahrudak district, Minsk governorate"
+ },
+ "docs": [
+  {
+   "key": "mir-inv-1813",
+   "type": "inventory",
+   "sheet": "1j4TSm9Ny8e4NQUFGYb-n2MOIvo0VcdyExifAyKYw9PI",
+   "title": {
+    "ru": "Инвентарь застенков Мирского графства",
+    "be": "Інвентар засценкаў Мірскага графства",
+    "en": "Inventory of the Mir county gentry hamlets"
+   },
+   "subtitle": {
+    "ru": "Инвентарь шляхетских застенков 1813 года · Новогрудский повет",
+    "be": "Інвентар шляхецкіх засценкаў 1813 года · Навагрудскі павет",
+    "en": "Inventory of gentry hamlets, 1813 · Navahrudak district"
+   },
+   "description": {
+    "ru": "Инвентарь 21 шляхетского застенка Мирского графства, где ординатская шляхта жила за чинш, составленный 30 октября 1813 года после конфискации имений князя Доминика Радзивилла. По каждому дыму указаны держатель, число мужчин и женщин, пчёлы, скот, земля и платежи — чинш, жарновое и недоимка; всего 167 дымов, 277 мужчин и 257 женщин.",
+    "be": "Інвентар 21 шляхецкага засценка Мірскага графства, дзе ардынацкая шляхта жыла за чынш, складзены 30 кастрычніка 1813 года пасля канфіскацыі маёнткаў князя Дамініка Радзівіла. Па кожным дыме пададзены трымальнік, колькасць мужчын і жанчын, пчолы, жывёла, зямля і плацяжы — чынш, жарновае і недаімка; усяго 167 дымоў, 277 мужчын і 257 жанчын.",
+    "en": "An inventory of 21 gentry hamlets of the Mir county, where the entail gentry held land for rent, drawn up on 30 October 1813 after the estates of Prince Dominik Radziwiłł were confiscated. For each household it gives the holder, the number of men and women, bees, livestock, land and payments — rent, millstone fee and arrears; 167 households in all, with 277 men and 257 women."
+   },
+   "csv": {
+    "zhiteli": "data/docs/mir-inv-1813/zhiteli.csv",
+    "dvory": "data/docs/mir-inv-1813/dvory.csv",
+    "mesta": "data/docs/mir-inv-1813/mesta.csv"
+   },
+   "finds": [
+    {
+     "kind": "fact",
+     "date": "30.10.1813",
+     "source": "VUB RS, ф. F4, (A991)30710, обложка, л. 1",
+     "tag": {
+      "ru": "Конфискация Радзивилла",
+      "be": "Канфіскацыя Радзівіла",
+      "en": "Radziwiłł’s estates confiscated"
+     },
+     "text": {
+      "ru": "Инвентарь составлен после того, как имения князя Доминика Радзивилла, ушедшего за границу с Наполеоном, были конфискованы: шляхта Мирского графства теперь платила чинш казне.",
+      "be": "Інвентар складзены пасля таго, як маёнткі князя Дамініка Радзівіла, які пайшоў за мяжу з Напалеонам, былі канфіскаваныя: шляхта Мірскага графства цяпер плаціла чынш скарбу.",
+      "en": "The inventory was made after the estates of Prince Dominik Radziwiłł, who had left the country with Napoleon, were confiscated: the gentry of the Mir county now paid their rent to the treasury."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1813",
+     "source": "VUB RS, ф. F4, (A991)30710, лл. 3 об.–4",
+     "tag": {
+      "ru": "Пожар в Савонях",
+      "be": "Пажар у Саванях",
+      "en": "A fire in Savoni"
+     },
+     "text": {
+      "ru": "В застенке Савонев из шести дымов четыре сгорели, и люди разошлись.",
+      "be": "У засценку Саванёў з шасці дымоў чатыры згарэлі, і людзі разышліся.",
+      "en": "In the hamlet of Savonioŭ four of the six households burned down and the people left."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1809",
+     "source": "VUB RS, ф. F4, (A991)30710, л. 4",
+     "tag": {
+      "ru": "Брат на половине земли",
+      "be": "Брат на палове зямлі",
+      "en": "A brother on half the land"
+     },
+     "text": {
+      "ru": "Администрация в 1809 году освободила от платы половину земли Антония Сидоровича, потому что с ним живёт его брат Ян.",
+      "be": "Адміністрацыя ў 1809 годзе вызваліла ад платы палову зямлі Антонія Сідаровіча, бо з ім жыве яго брат Ян.",
+      "en": "In 1809 the administration freed half of Antoni Sidorowicz’s land from payment because his brother Jan lived with him."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1813",
+     "source": "VUB RS, ф. F4, (A991)30710, л. 5",
+     "tag": {
+      "ru": "Сторожа княжеских гаёв",
+      "be": "Вартаўнікі княжацкіх гаёў",
+      "en": "Guards of the prince’s groves"
+     },
+     "text": {
+      "ru": "Двух Борисевичей из застенка Волчицы переселили в Березно, а оставшиеся были освобождены князем от платы — за охрану гаёв.",
+      "be": "Двух Барысевічаў з засценка Воўчыцы перасялілі ў Беразна, а астатнія былі вызваленыя князем ад платы — за ахову гаёў.",
+      "en": "Two Barysevič men from the hamlet of Voŭčycy were resettled to Bierazna, and those who stayed were freed from payment by the prince in return for guarding the groves."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1813",
+     "source": "VUB RS, ф. F4, (A991)30710, лл. 7 об.–8",
+     "tag": {
+      "ru": "Пустые дымы в Вискачах",
+      "be": "Пустыя дымы ў Віскачах",
+      "en": "Empty households in Viskačy"
+     },
+     "text": {
+      "ru": "В застенке Вискачи три дыма опустели: хозяева умерли или ушли, после пожара жена с дочерью ушли, а другая вдова нищенствует.",
+      "be": "У засценку Віскачы тры дымы апусцелі: гаспадары памерлі ці пайшлі, пасля пажару жонка з дачкой пайшлі, а іншая ўдава жабруе.",
+      "en": "In the hamlet of Viskačy three households stood empty: the owners had died or left, after a fire a wife and daughter had gone away, and another widow was begging."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "date": "1813",
+     "source": "VUB RS, ф. F4, (A991)30710, лл. 11 об.–12",
+     "tag": {
+      "ru": "Долг почти за год",
+      "be": "Доўг амаль за год",
+      "en": "Almost a year in arrears"
+     },
+     "text": {
+      "ru": "По рекапитуляции в 21 застенке было 167 дымов, 277 мужчин и 257 женщин. Годовой чинш составлял 6680 злотых 27½ грошей, а недоимка — 4643 злотых 20½ грошей: большинство дымов за год не заплатили ничего.",
+      "be": "Па рэкапітуляцыі ў 21 засценку было 167 дымоў, 277 мужчын і 257 жанчын. Гадавы чынш складаў 6680 злотых 27½ грошаў, а недаімка — 4643 злотых 20½ грошаў: большасць дымоў за год не заплацілі нічога.",
+      "en": "According to the recapitulation, the 21 hamlets had 167 households, 277 men and 257 women. The annual rent came to 6,680 złoty 27½ groszy and the arrears to 4,643 złoty 20½ groszy: most households had paid nothing for the year."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "30.10.1813",
+     "source": "VUB RS, ф. F4, (A991)30710, лл. 11 об.–12",
+     "tag": {
+      "ru": "Кто составил инвентарь",
+      "be": "Хто склаў інвентар",
+      "en": "Who drew up the inventory"
+     },
+     "text": {
+      "ru": "Инвентарь составил граничный судья Новогрудского повета Война по поручению маршалка Казимира Рдултовского; после проверки его подписали маршалок и асессор Войнилович.",
+      "be": "Інвентар склаў межавы суддзя Навагрудскага павета Вайна па даручэнні маршалка Казіміра Рдултоўскага; пасля праверкі яго падпісалі маршалак і асэсар Вайніловіч.",
+      "en": "The inventory was drawn up by the Navahrudak district boundary judge Wojna on the orders of the marshal Kazimierz Rdułtowski; after checking it, the marshal and the assessor Wojniłowicz signed it."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "VUB RS, ф. F4, (A991)30710",
+     "doc": "Отдел рукописей библиотеки Вильнюсского университета (VUB RS — Vilniaus universiteto biblioteka, Rankraščių skyrius), фонд F4, единица хранения (A991)30710; старый номер A-991 (Uniwersytecka Biblioteka Publiczna w Wilnie). Обложка (рус.): «Инвентарь застенкамъ Графства Мирскаго на коихъ Ординатская Шляхта живетъ за уплатою чиншовъ по отлучившемся за границу Князе Доминике Радзивиле … конфискате подвергнутымъ … 1813 года, на листахъ 14», от 30 октября 1813. Таблица (польск.): «Inwentarz czyli Opisanie Zaścianków Szlacheckich JO. Xiążęcia Dominika Radziwiłła Ordynata Nieświeskiego i Ołyckiego w Hrabstwie Mirskim położonych». Составил судья граничный Новогрудского пов. Woyna; подписали маршалок Kazimierz Rdułtowski и асессор Woyniłowicz. Итог рекапитуляции: 21 застенок, 167 дымов, 277 м., 257 ж.; чинш 6680 зл 27½ гр, жарновое 146 зл 6 гр, недоимка 4643 зл 20½ гр.",
+     "years": "1813",
+     "leaves": "лл. 1–12 (стр. инв. 2–19); кадры IMG_7465 (карточка описи) – IMG_7486",
+     "records": "жители 179; упомянуты в документе 8; дворов 167",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/mir-inv-1813-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/mir-inv-1813/zhiteli.csv"
+    }
+   ],
+   "year": "1813",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Duszczyce"
+    ],
+    "main": [
+     "Duszczyce"
+    ]
+   },
+   "findKeys": {
+    "mine": [
+     "Дущиц"
+    ],
+    "all": [
+     "Берестянк",
+     "Бирбаш",
+     "Вискач",
+     "Волчиц",
+     "Горбач",
+     "Горячк",
+     "Грядк",
+     "Дущиц",
+     "Збычи",
+     "Иница",
+     "Костюк",
+     "Любно",
+     "Мир",
+     "Новогорк",
+     "Притук",
+     "Раёвщин",
+     "Рудищ",
+     "Савон",
+     "Самоты",
+     "Светлик",
+     "Талёвк",
+     "Хомич"
+    ]
+   },
+   "siblings": [
+    "savany",
+    "rajouscyna",
+    "prytuki",
+    "hradki",
+    "harbacy",
+    "voucycy",
+    "haracki",
+    "birbasy",
+    "lubna",
+    "zbycyn",
+    "chomicy-mir",
+    "sviatliki",
+    "kasciuki-mir",
+    "viskacy",
+    "inica",
+    "rudzisca",
+    "navahorki",
+    "samotyji",
+    "duscycy",
+    "talouka",
+    "bierascianka",
+    "mir"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": {
+    "as": "Duszczyc; Duszczyce",
+    "match": "застенок Мирского графства (Новогрудский пов.); на карте — Дущицы (по названию и расстоянию от Мира)",
+    "status": "сверено по названию (?)",
+    "leaves": "9 об.–12",
+    "prev": "",
+    "link": ""
+   }
+  }
+ ]
+}

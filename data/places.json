@@ -1894,5 +1894,36 @@
    "hh": 238,
    "places": 102
   }
+ },
+ {
+  "id": "piarsai-kasciol",
+  "name": {
+   "ru": "Першаи",
+   "be": "Пяршаі",
+   "en": "Piaršaji"
+  },
+  "church": {
+   "ru": "Костёл Обретения Святого Креста",
+   "be": "Касцёл Знаходжання Святога Крыжа",
+   "en": "Church of the Finding of the Holy Cross"
+  },
+  "rite": "latin",
+  "lat": 54.034702,
+  "lng": 26.680064,
+  "coverage": 1,
+  "years": "1738",
+  "stats": null,
+  "icon": "img/piarsai-kasciol-icon.webp",
+  "page": true,
+  "selective": true,
+  "alt": "Першаи Пяршаі Pierszaje Pieršai Першайский костёл Pierszaje kościół визитация",
+  "docStats": {
+   "label": {
+    "ru": "Визитация костёла",
+    "be": "Візітацыя касцёла",
+    "en": "Church visitation"
+   },
+   "years": "1738"
+  }
  }
 ]
