@@ -3,7 +3,8 @@
    Deploy → Manage deployments → ✎ (Edit) → Version: New version → Deploy (адрес …/exec не меняется).
    Основные таблицы приходов скрипт не трогает. Всё — только для вошедших на сайт с подтверждённой почтой.
 
-   Сословия (лист «Люди», колонка F): «князь» (составитель) и «шляхтич» назначаются вручную — их правки скрипт вносит в таблицу записи сразу
+   Сословия (лист «Люди», колонка F): «князь» (составитель) и «шляхтич» назначаются вручную. Владения дедича — колонка G («p:<приход>, v:<место>»).
+   Правки князя (везде) и шляхтича (только там, где он дедич) скрипт вносит в таблицу записи сразу
    (лист, строка по ID, колонка по названию; только если в ячейке всё ещё «Было»), статус «внесено». Если внести
    нельзя (нет такого ID/колонки, значение уже другое) — правка остаётся «новой» с пояснением, как у всех.
    Остальные — «крестьянин», их правки идут на разбор.
@@ -17,16 +18,18 @@ const PER_HOUR = 40;                                          // не больш
 function doPost(e) {
   try {
     const d = JSON.parse(e.postData.contents);
+    if (d.action === 'owners') return out(owners());                       // кто дедич какой деревни или храма — открыто, без входа
     const u = checkUser(d.token);
     if (!u) return out({ ok: false, err: 'auth' });
     const act = d.action || 'edit';
     if (act === 'edit') return out(addEdit(d, u));
     if (act === 'me') { seen(u); return out(me(u)); }
     if (act === 'buy') return out(buy(d, u));
-    if (act === 'admin' || act === 'setRank' || act === 'credit') {          // «Управление» — только князь
+    if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands') {          // «Управление» — только князь
       if (rank(u.localId) !== 'князь') return out({ ok: false, err: 'forbidden' });
       if (act === 'setRank') return out(setRank(d));
       if (act === 'credit') return out(credit(d, u));
+      if (act === 'setLands') return out(setLands(d));
       return out(admin());
     }
     return out({ ok: false, err: 'action' });
@@ -42,7 +45,8 @@ const who = (u) => [u.displayName || '', u.email || ''].filter(Boolean).join(' �
 
 function addEdit(d, u) {
   const cache = CacheService.getScriptCache(), k = 'n_' + u.localId, n = +(cache.get(k) || 0);
-  const trusted = !!role(u.localId);
+  const target = s(d.target, 120) || pageTarget(d.page);
+  const trusted = canApply(u.localId, target);
   if (!trusted && n >= PER_HOUR) return { ok: false, err: 'limit' };
   cache.put(k, String(n + 1), 3600);
   const ch = (Array.isArray(d.changes) ? d.changes : []).slice(0, 30);
@@ -55,7 +59,7 @@ function addEdit(d, u) {
     const r = base.concat([s(c.col, 100), s(c.old, 1000), s(c.new, 1000)], [comment, who_, u.localId, s(d.lang, 5), '']);
     if (trusted && c.col) {
       const res = applyEdit(d.sheetId, d.sheet, d.recId, c.col, c.old, c.new);
-      if (res === true) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + role(u.localId) + ')'; applied++; }
+      if (res === true) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + rank(u.localId) + ')'; applied++; }
       else r[13] = 'не внесено сразу: ' + res;
     }
     return r;
@@ -76,7 +80,33 @@ function rank(uid) {
   c.put('r_' + uid, out_, 300);
   return out_;
 }
-const role = (uid) => { const r = rank(uid); return r === 'князь' || r === 'шляхтич' ? r : ''; };   // правит сразу
+const role = (uid) => { const r = rank(uid); return r === 'князь' || r === 'шляхтич' ? r : ''; };
+/* владения дедича: колонка G листа «Люди» — «p:<приход>, v:<место>» через запятую; у места один владелец */
+function lands(uid) { const r = rows('Люди').find((x) => String(x[0]) === uid); return r ? String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean) : []; }
+function pageTarget(page) { const m = /[?&]([pv])=([a-z0-9-]+)/.exec(String(page || '')); return m ? m[1] + ':' + m[2] : ''; }
+/* править сразу: князь — везде; шляхтич — только там, где он дедич */
+function canApply(uid, target) { const r = rank(uid); return r === 'князь' || (r === 'шляхтич' && !!target && lands(uid).indexOf(target) >= 0); }
+function owners() {
+  const c = CacheService.getScriptCache(), hit = c.get('owners'); if (hit) return JSON.parse(hit);
+  const o = {};
+  rows('Люди').forEach((r) => { if (String(r[5]).trim() !== 'шляхтич' && String(r[5]).trim() !== 'князь') return;
+    String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean).forEach((t) => { o[t] = String(r[1] || '').slice(0, 80); }); });
+  const res = { ok: true, owners: o }; c.put('owners', JSON.stringify(res), 300); return res;
+}
+function setLands(d) {
+  const uid = s(d.uid, 60), want = (Array.isArray(d.lands) ? d.lands : []).map((x) => s(x, 120)).filter((x) => /^[pv]:[a-z0-9-]+$/.test(x));
+  const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 7).getValues();
+  const i = v.findIndex((x) => String(x[0]) === uid);
+  if (i < 1) return { ok: false, err: 'nouser' };
+  for (let j = 1; j < v.length; j++) {                                    // у места один дедич
+    if (j === i) continue;
+    const busy = String(v[j][6] || '').split(',').map((x) => x.trim()).filter((x) => want.indexOf(x) >= 0);
+    if (busy.length) return { ok: false, err: 'taken', who: String(v[j][1] || v[j][2]), what: busy };
+  }
+  sh.getRange(i + 1, 7).setValue(want.join(', '));
+  CacheService.getScriptCache().remove('owners');
+  return admin();
+}
 
 /* ---------- «Управление» (admin.html), только для князя ---------- */
 function admin() {
@@ -93,6 +123,7 @@ function admin() {
     const st = String(r[5] || '').trim();
     return { uid: String(r[0]), name: String(r[1]), email: String(r[2]), first: fd(r[3]), last: fd(r[4]),
       rank: st === 'князь' || st === 'составитель' ? 'князь' : st === 'шляхтич' || st === 'доверенный' ? 'шляхтич' : 'крестьянин',
+      lands: String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean),
       accepted: x.accepted, pending: x.pending, rejected: x.rejected, balance: x.accepted * p.edit + x.ops - x.spent };
   }).sort((a, b) => (b.last > a.last ? 1 : -1));
   const cnt = { 'новая': 0, 'внести': 0, 'сомнительно': 0, 'внесено': 0, 'отклонено': 0 };
@@ -167,7 +198,7 @@ function me(u) {
     .concat(w.acc.map((a) => ({ date: a.date, coins: -a.coins, why: a.what === 'всё' ? 'buy:month' : 'buy:' + a.what })))
     .sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 30)
     .map((h) => ({ date: Utilities.formatDate(new Date(h.date), 'GMT', 'yyyy-MM-dd'), coins: h.coins, why: h.why }));
-  return { ok: true, role: role(u.localId), rank: rank(u.localId), balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
+  return { ok: true, role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
 }
 
 function buy(d, u) {

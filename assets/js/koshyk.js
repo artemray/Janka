@@ -40,7 +40,9 @@ const S = {
     `Манеты: ${money(p.edit, 1)} — за кожную ўнесеную праўку (кнопка ✎ у радку запісу). За дасланыя матэрыялы (сканы, індэксы), працу над індэксам або грашовую падтрымку манеты налічвае складальнік. Асобны храм або месца можна адкрыць назаўсёды за ${money(p.item, 1)} — на яго старонцы.`,
     `Coins: ${money(p.edit, 1)} for every accepted correction (the ✎ button in a record row). For materials sent in (scans, indexes), work on the index or financial support, coins are credited by the compiler. A single church or place can be unlocked for good for ${money(p.item, 1)} — on its page.`),
   rankT: L3('Сословие', 'Саслоўе', 'Estate'),
-  rankNote: (m) => (m.role ? L3('правки вносятся в таблицу сразу', 'праўкі ўносяцца ў табліцу адразу', 'corrections go into the table at once')
+  landsT: L3('Дедич в', 'Дзедзіч у', 'Dziedzic of'),
+  rankNote: (m) => (m.rank === 'князь' ? L3('правки вносятся в таблицу сразу', 'праўкі ўносяцца ў табліцу адразу', 'corrections go into the table at once')
+    : m.rank === 'шляхтич' ? L3('там, где вы дедич, правки вносятся сразу', 'там, дзе вы дзедзіч, праўкі ўносяцца адразу', 'where you are dziedzic, corrections go in at once')
     : L3('правки идут на проверку', 'праўкі ідуць на праверку', 'corrections are reviewed')),
   hist: L3('История', 'Гісторыя', 'History'),
   bought: L3('куплено', 'набыта', 'bought'), month: L3('месяц ко всем записям', 'месяц да ўсіх запісаў', 'a month of all records'),
@@ -79,6 +81,27 @@ function headCoins(m) {
   a.title = `${S.bal}: ${money(m.balance, 1)}`;
 }
 
+/* дедич на странице храма или места: «Дедич: <имя аккаунта владельца>» (список — без входа, раз в 5 минут) */
+(async function () {
+  const q = new URLSearchParams(location.search), t = /prihod\.html/.test(location.pathname) && q.get('p') ? 'p:' + q.get('p') : /derevnja\.html/.test(location.pathname) && q.get('v') ? 'v:' + q.get('v') : '';
+  if (!t || !window.JANKA_EDITS) return;
+  let o = null;
+  try { const c = JSON.parse(sessionStorage.getItem('janka-owners') || 'null'); if (c && Date.now() - c.t < 300000) o = c.o; } catch (e) {}
+  if (!o) {
+    try { const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"owners"}' })).json(); o = (r && r.owners) || {}; } catch (e) { return; }
+    try { sessionStorage.setItem('janka-owners', JSON.stringify({ t: Date.now(), o })); } catch (e) {}
+  }
+  if (!o[t]) return;
+  for (let i = 0; i < 50 && !document.querySelector('#hero h1'); i++) await new Promise((r) => setTimeout(r, 200));
+  const h = document.querySelector('#hero h1'); if (!h || h.parentNode.querySelector('.votchina')) return;
+  const p = document.createElement('p'); p.className = 'votchina';
+  const tip = L3('Дедич (польск. dziedzic) — наследственный владелец имения или деревни в ВКЛ и Речи Посполитой, в отличие от посессора или арендатора, державших имение временно. На сайте дедич — тот, кто ведёт эту деревню или храм: его правки здесь вносятся без проверки.',
+    'Дзедзіч (польск. dziedzic) — спадчынны ўласнік маёнтка ці вёскі ў ВКЛ і Рэчы Паспалітай, у адрозненне ад пасэсара ці арандатара, якія трымалі маёнтак часова. На сайце дзедзіч — той, хто вядзе гэтую вёску ці храм: яго праўкі тут уносяцца без праверкі.',
+    'Dziedzic — the hereditary owner of an estate or village in the Grand Duchy of Lithuania and the Polish–Lithuanian Commonwealth, as opposed to a possessor or leaseholder who held it only for a time. On this site the dziedzic is the person who looks after this village or church: their corrections here go in without review.');
+  p.innerHTML = `<span><span class="tip" tabindex="0" data-tip="${esc(tip)}">${esc(L3('Дедич', 'Дзедзіч', 'Dziedzic'))}</span>: <b>${esc(o[t])}</b></span>`;
+  h.parentNode.appendChild(p);
+})();
+
 (async function () {
   if (!window.JANKA_EDITS) return;
   ctx = await window.JankaReady;
@@ -116,6 +139,7 @@ function draw(box, m) {
     <div class="wal-head"><h2><img class="wal-bag" src="img/coins/kashalok.webp" alt="">${esc(S.title)}</h2>${m.rank === 'князь' ? `<a class="btn-line wal-adm" href="admin.html">${esc(L3('Управление →', 'Кіраванне →', 'Management →'))}</a>` : ''}</div>
     <dl class="acct-dl">
       ${m.rank ? `<dt>${esc(S.rankT)}</dt><dd><span class="wal-rank">${esc(rankName(m.rank))}</span>${S.rankNote(m) ? ` <span class="mem-none">· ${esc(S.rankNote(m))}</span>` : ''}</dd>` : ''}
+      ${m.lands && m.lands.length ? `<dt>${esc(S.landsT)}</dt><dd>${m.lands.map(itemLink).join(', ')}</dd>` : ''}
       <dt>${esc(S.bal)}</dt><dd>${money(m.balance)}</dd>
       <dt>${esc(S.access)}</dt><dd>${esc(m.all ? S.allTill(fmtD(m.all)) : S.allNo)}${m.items.length ? `<br>${esc(S.items)} ${m.items.map(itemLink).join(', ')}` : ''}</dd>
       <dt>${esc(S.editsT)}</dt><dd class="nowrap">${esc(S.edits(m.edits))}</dd>

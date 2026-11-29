@@ -575,3 +575,12 @@ tr.fixing td { background: #FFF4D6; }
 .adm-res { font-size: 13.5px; color: var(--teal); }
 #adm-mem .mem-mod { margin-top: 0; }
 @media (max-width: 900px) { .adm-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.votchina { margin: 4px 0 0 !important; font-size: 13.5px; color: var(--muted); } .votchina b { color: var(--teal); font-weight: 600; }
+.adm-lands { min-width: 220px; }
+.adm-land { display: inline-flex; align-items: center; gap: 2px; margin: 0 4px 4px 0; padding: 1px 4px 1px 9px; border-radius: 10px; background: #DCEBEA; font-size: 12.5px; }
+.adm-land a { color: var(--teal); text-decoration: none; }
+.adm-land button { border: 0; background: none; cursor: pointer; color: var(--muted); font-size: 14px; line-height: 1; padding: 0 3px; }
+.adm-lands input { width: 100%; max-width: 230px; font: 12.5px var(--sans, inherit); padding: 4px 8px; border: 1px dashed var(--line2); border-radius: 8px; background: transparent; }
+.tip { position: relative; border-bottom: 1px dotted currentColor; cursor: help; outline: none; }
+.tip::after { content: attr(data-tip); position: absolute; left: 0; top: calc(100% + 6px); z-index: 30; width: 340px; max-width: 80vw; padding: 10px 12px; border-radius: 10px; background: #fffdf7; color: var(--ink); box-shadow: 0 4px 18px rgba(60,40,10,.18); font-size: 13px; line-height: 1.45; font-weight: 400; white-space: normal; opacity: 0; pointer-events: none; transition: opacity .15s; }
+.tip:hover::after, .tip:focus::after { opacity: 1; }

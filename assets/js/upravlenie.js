@@ -10,6 +10,18 @@ async function api(action, extra) {
   return r.json();
 }
 const fmtD = (iso) => (iso ? new Date(iso + 'T12:00:00Z').toLocaleDateString('ru-RU', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
+/* названия храмов и мест для владений дедичей */
+let NAMES = {};
+async function loadNames() {
+  if (Object.keys(NAMES).length) return;
+  try {
+    const [p, v] = await Promise.all(['data/places.json', 'data/villages.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => r.json())));
+    p.forEach((x) => { NAMES['p:' + x.id] = (x.name.ru || '') + ' (храм)'; });
+    v.filter((x) => x.page !== false).forEach((x) => { NAMES['v:' + x.id] = x.name.ru || x.id; });
+  } catch (e) {}
+}
+const landName = (t) => NAMES[t] || t;
+const landLink = (t) => `<a href="${t[0] === 'p' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(t.slice(2))}" target="_blank" rel="noopener">${esc(landName(t))}</a>`;
 const ST = ['новая', 'внести', 'сомнительно', 'внесено', 'отклонено'];
 
 (async function () {
@@ -21,7 +33,7 @@ const ST = ['новая', 'внести', 'сомнительно', 'внесе�
     if (!u) { msg.innerHTML = 'Войдите, чтобы открыть управление. <button type="button" class="linkbtn" id="adm-in">Войти</button>'; document.getElementById('adm-in').onclick = () => window.JankaLogin(); return; }
     msg.textContent = 'Загрузка…';
     try {
-      const d = await api('admin');
+      const [d] = await Promise.all([api('admin'), loadNames()]);
       if (!d.ok) { msg.textContent = d.err === 'forbidden' ? 'Этот раздел доступен только составителю сайта.' : 'Не удалось загрузить данные (' + d.err + ').'; return; }
       msg.textContent = ''; draw(d);
     } catch (e) { msg.textContent = 'Не удалось загрузить данные. Попробуйте обновить страницу.'; }
@@ -44,14 +56,16 @@ function draw(d) {
 
   <section class="acct-card mem-acc adm-sec" id="adm-people">
     <h2>Люди и сословия</h2>
-    <p class="mem-none">Шляхтич правит записи сразу, без проверки; крестьянин — через разбор правок. Здесь только те, кто заходил на сайт с подтверждённой почтой после 28.11.2026; полный список аккаунтов — в консоли Firebase: Authentication → Users.</p>
-    <div class="tablebox"><table class="adm-t"><thead><tr><th>Человек</th><th>Сословие</th><th>Впервые</th><th>Последний раз</th><th class="num">Правки: внесено · ждут · откл.</th><th class="num">Баланс</th><th></th></tr></thead>
+    <p class="mem-none">Шляхтич становится дедичем деревни или храма, когда вы отдаёте их ему: там он правит записи сразу, без проверки; в остальных местах и у крестьян правки идут на разбор. У каждой деревни или храма один дедич, его имя видно на их странице («Дедич: …»). Здесь только те, кто заходил на сайт с подтверждённой почтой после 28.11.2026; полный список аккаунтов — в консоли Firebase: Authentication → Users.</p>
+    <div class="tablebox"><table class="adm-t"><thead><tr><th>Человек</th><th>Сословие</th><th>Впервые</th><th>Последний раз</th><th>Дедич в</th><th class="num">Правки: внесено · ждут · откл.</th><th class="num">Баланс</th><th></th></tr></thead>
     <tbody>${P.map((p) => `<tr data-uid="${esc(p.uid)}"><td><b>${esc(p.name || '—')}</b><br><small>${esc(p.email)}</small></td>
       <td>${p.rank === 'князь' ? '<span class="wal-rank">князь</span>' : `<select data-rank><option value=""${p.rank === 'крестьянин' ? ' selected' : ''}>крестьянин</option><option value="шляхтич"${p.rank === 'шляхтич' ? ' selected' : ''}>шляхтич</option></select>`}</td>
       <td class="nowrap">${esc(fmtD(p.first))}</td><td class="nowrap">${esc(fmtD(p.last))}</td>
+      <td class="adm-lands">${p.rank === 'крестьянин' ? '<small>—</small>' : `${(p.lands || []).map((t) => `<span class="adm-land" data-t="${esc(t)}">${landLink(t)}<button type="button" title="убрать" data-rm>×</button></span>`).join('')}<input list="adm-places" placeholder="+ деревня или храм" data-add>`}</td>
       <td class="num">${p.accepted} · ${p.pending} · ${p.rejected}</td><td class="num nowrap">${esc(money(p.balance))}</td>
       <td><button type="button" class="linkbtn" data-pay>+ монеты</button></td></tr>`).join('')}</tbody></table></div>
-    <p class="mem-none">${P.length} чел.: ${P.length - peasants} с правом править сразу, ${peasants} крестьян.</p>
+    <datalist id="adm-places">${Object.entries(NAMES).sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
+    <p class="mem-none">${P.length} чел. · шляхтичей: ${P.filter((p) => p.rank === 'шляхтич').length} · крестьян: ${peasants}</p>
   </section>
 
   <section class="acct-card mem-acc adm-sec" id="adm-pay">
@@ -78,6 +92,20 @@ function draw(d) {
     sel.disabled = true;
     try { const r = await api('setRank', { uid: sel.closest('tr').dataset.uid, rank: sel.value }); if (r.ok) draw(r); else { alertRow(sel, r.err); sel.disabled = false; } }
     catch (e) { sel.disabled = false; }
+  }));
+  const saveLands = async (tr, lands, el) => {
+    el.disabled = true;
+    try { const r = await api('setLands', { uid: tr.dataset.uid, lands }); if (r.ok) draw(r); else { el.disabled = false; alertRow(el, r.err === 'taken' ? `уже есть дедич: ${r.who}` : r.err); } }
+    catch (e) { el.disabled = false; }
+  };
+  const cur = (tr) => [...tr.querySelectorAll('.adm-land')].map((x) => x.dataset.t);
+  box.querySelectorAll('[data-add]').forEach((inp) => inp.addEventListener('change', () => {
+    const m = /·\s*([pv]:[a-z0-9-]+)\s*$/.exec(inp.value); if (!m) return;
+    const tr = inp.closest('tr'), l = cur(tr); if (!l.includes(m[1])) l.push(m[1]);
+    saveLands(tr, l, inp);
+  }));
+  box.querySelectorAll('[data-rm]').forEach((b) => b.addEventListener('click', () => {
+    const tr = b.closest('tr'); saveLands(tr, cur(tr).filter((t) => t !== b.closest('.adm-land').dataset.t), b);
   }));
   box.querySelectorAll('[data-pay]').forEach((b) => b.addEventListener('click', () => {
     const f = box.querySelector('.adm-form'); f.uid.value = b.closest('tr').dataset.uid;

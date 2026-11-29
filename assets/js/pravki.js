@@ -54,7 +54,9 @@ function targetId() {
    отправка идёт в фоне, обоснование и «не указывать имя» переносятся на следующую запись. */
 let lastWhy = '', lastAnon = false, sentN = 0;
 /* роль (составитель / доверенный) — из ответа сервера, который кошелёк кладёт в sessionStorage */
-function myRole() { try { const u = ctx.auth.currentUser, c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'); return (c && c.m && c.m.role) || ''; } catch (e) { return ''; } }
+/* правит сразу: князь — везде, шляхтич — там, где он дедич (сервер проверяет то же самое) */
+function myRole() { try { const u = ctx.auth.currentUser, c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'), m = c && c.m; if (!m) return '';
+  return m.rank === 'князь' || (m.rank === 'шляхтич' && (m.lands || []).includes(targetId())) ? m.rank : ''; } catch (e) { return ''; } }
 const btns = () => [...document.querySelectorAll('.fix[data-fix]')];
 function mark(i) {
   document.querySelectorAll('tr.fixing').forEach((x) => x.classList.remove('fixing'));
@@ -121,7 +123,7 @@ function openDialog(i) {
     if (!changes.length && why.length < 10) { msg.textContent = S.none; return; }
     if (!role && why.length < 5) { msg.textContent = S.whyShort; f.why.focus(); return; }
     lastWhy = why; lastAnon = f.anon.checked;
-    send({ page: location.href.slice(0, 300), title: title.slice(0, 150), recId: String(row.ID), sheet: rec.sheet || '', sheetId: rec.sheetId ? `https://docs.google.com/spreadsheets/d/${rec.sheetId}/edit` : '',
+    send({ target: targetId(), page: location.href.slice(0, 300), title: title.slice(0, 150), recId: String(row.ID), sheet: rec.sheet || '', sheetId: rec.sheetId ? `https://docs.google.com/spreadsheets/d/${rec.sheetId}/edit` : '',
       changes, comment: why, anon: f.anon.checked, name: u.displayName || '', lang: LANG }, String(row.ID), log,
       () => changes.forEach((c) => { row[c.col] = c.new; }));
     sentN = sentN || 1;
