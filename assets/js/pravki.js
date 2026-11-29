@@ -97,7 +97,7 @@ function openDialog(i) {
   body.innerHTML = `<button type="button" class="al-x" aria-label="${esc(S.cancel)}">×</button><h2>${esc(role ? S.titleT : S.title)}</h2>
     ${sentN ? '' : `<p class="mem-lead">${esc(role ? S.leadT(role) : S.lead)}</p>`}
     <div class="fix-nav"><button type="button" class="linkbtn" data-go="${prev ?? ''}"${prev === null ? ' disabled' : ''}>← ${esc(S.prev)}</button>
-      <span class="fix-rec">${esc(S.rec)} <b>${esc(row.ID)}</b> · ${esc(rec.sheet || '')}${pos >= 0 ? ` · ${pos + 1} ${esc(S.of)} ${all.length}` : ''}</span>
+      <span class="fix-rec">${/^ИСТ-/.test(row.ID) ? `${esc(L3('Источник', 'Крыніца', 'Source'))} <b>${esc(row.ID.slice(4))}</b>` : `${esc(S.rec)} <b>${esc(row.ID)}</b>`} · ${esc(rec.sheet || '')}${pos >= 0 ? ` · ${pos + 1} ${esc(S.of)} ${all.length}` : ''}</span>
       <button type="button" class="linkbtn" data-go="${next ?? ''}"${next === null ? ' disabled' : ''}>${esc(S.next)} →</button></div>
     ${u.emailVerified ? `<form class="mem-form">
       <div class="fix-grid">${filled.map(field).join('')}</div>

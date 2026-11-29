@@ -197,7 +197,11 @@ const LIST_COLS = { ru: ['Двор · место', 'Как написано', '�
 const tri = (r, base) => ({ ru: r[base + ' RU'] || '', be: r[base + ' BE'] || '', en: r[base + ' EN'] || '' });
 async function loadParish(id) {
   const data = await loadJSON(`data/parishes/${encodeURIComponent(id)}.json`);
-  if (!data.sheet) return data;
+  /* srcSheet — таблица, откуда «Источники», если своей таблицы у храма нет (Погост: таблица ревизий прихода) */
+  if (!data.sheet) {
+    if (data.srcSheet) { try { const src = srcList(await loadSheet(data.srcSheet, 'Источники', 'Архив, шифр'), data.srcSheet); if (src.length) data.sources = src; } catch (e) {} }
+    return data;
+  }
   const [f, p, s] = await Promise.allSettled([loadSheet(data.sheet, 'Находки', 'Текст RU'), loadSheet(data.sheet, 'Приход', 'RU'), loadSheet(data.sheet, 'Источники', 'Архив, шифр')]);
   if (f.status === 'fulfilled') {
     const finds = f.value.filter((r) => r['Текст RU'] && (r['Показывать'] || '').trim().toLowerCase() !== 'нет')
@@ -210,15 +214,21 @@ async function loadParish(id) {
   }
   /* лист «Источники» (если есть): шифр (или название документа, если шифр не установлен), годы, записи, ссылка на сканы */
   if (s.status === 'fulfilled') {
-    const src = s.value.filter((r) => r['Архив, шифр'] || r['Документ']).map((r) => {
-      const code = (r['Архив, шифр'] || '').trim();
-      const link = (r['Сканы онлайн'] || '').trim();
-      return { code: code && !/^шифр не/i.test(code) ? code : `${r['Документ'] || ''} (шифр не установлен)`, years: r['Годы'] || '', records: r['Записей в индексе'] || '', link: /^https?:/.test(link) ? link : '' };
-    });
+    const src = srcList(s.value, data.sheet);
     if (src.length) data.sources = src;
   }
   return data;
 }
+/* строки листа «Источники» → источники страницы; row — для правки (✎): ID «ИСТ-N» = N-я строка данных листа
+   (своей колонки ID у листа нет — скрипт находит строку по номеру и сверяет прежнее значение) */
+function srcList(rows, sheetId) {
+  return rows.map((r, i) => [r, i]).filter(([r]) => r['Архив, шифр'] || r['Документ']).map(([r, i]) => {
+    const code = (r['Архив, шифр'] || '').trim(), link = (r['Сканы онлайн'] || '').trim();
+    return { code: code && !/^шифр не/i.test(code) ? code : `${r['Документ'] || ''} (шифр не установлен)`, doc: r['Документ'] || '', years: r['Годы'] || '', leaves: r['Листы / кадры'] || '',
+      records: r['Записей в индексе'] || '', link: /^https?:/.test(link) ? link : '', row: Object.assign({ ID: 'ИСТ-' + (i + 1) }, r), sheetId };
+  });
+}
+const srcFix = (html, x) => (x.row && x.sheetId ? withFix(html, x.row, 'Источники', x.sheetId) : html);
 const isChecked = (r) => /^(да|так|yes|✓|\+)$/i.test((r['Проверено'] || '').trim());
 
 /* записи в единый вид: дата, главное, детали, деревня, источник */

@@ -281,7 +281,7 @@
     let src = d.sources || [];
     try {
       const s = await fromSheet(d, 'Источники', 'Архив, шифр');
-      const ss = s.filter((r) => r['Архив, шифр'] || r['Документ']).map((r) => ({ code: r['Архив, шифр'], doc: r['Документ'], years: r['Годы'], leaves: r['Листы / кадры'], records: r['Записей в индексе'], link: /^https?:/.test(r['Сканы онлайн'] || '') ? r['Сканы онлайн'] : '' }));
+      const ss = srcList(s, d.sheet).map((x) => Object.assign(x, { code: x.row['Архив, шифр'] || '' }));
       if (ss.length) src = d.srcYear ? ss.filter((x) => (x.years || '').startsWith(d.srcYear)) : ss;
     } catch (e) {}
     if (d !== cur) return;
@@ -289,7 +289,7 @@
     if (src.length) {
       $('src-title').textContent = t('sourcesTitle');
       $('src-head').innerHTML = `<tr><th>${esc(t('code'))}</th><th>${esc(L3('Документ', 'Дакумент', 'Document'))}</th><th>${esc(t('years'))}</th><th>${esc(t('what'))}</th><th>${esc(t('scans'))}</th></tr>`;
-      $('src-body').innerHTML = src.map((x) => `<tr><td>${esc(codeNb(x.code))}</td><td style="font-size:13px">${esc(x.doc)}${x.leaves ? `<span class="hhn">${esc(x.leaves)}</span>` : ''}</td><td class="nowrap">${esc(x.years)}</td><td>${esc(x.records)}</td><td>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:var(--teal)">${esc(/familysearch/i.test(x.link) ? 'FamilySearch' : L3('открыть', 'адкрыць', 'open'))}</a>` : '—'}</td></tr>`).join('');
+      $('src-body').innerHTML = src.map((x) => srcFix(`<tr><td>${esc(codeNb(x.code))}</td><td style="font-size:13px">${esc(x.doc)}${x.leaves ? `<span class="hhn">${esc(x.leaves)}</span>` : ''}</td><td class="nowrap">${esc(x.years)}</td><td>${esc(x.records)}</td><td>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:var(--teal)">${esc(/familysearch/i.test(x.link) ? 'FamilySearch' : L3('открыть', 'адкрыць', 'open'))}</a>` : '—'}</td></tr>`, x)).join('');
     }
     page = 0; drawTable();
   }

@@ -291,11 +291,25 @@ function applyEdit(url, sheetName, recId, col, oldV, newV) {
   if (!sh) return 'нет листа «' + sheetName + '»';
   const head = sh.getRange(1, 1, 1, sh.getLastColumn()).getDisplayValues()[0].map((h) => String(h).trim());
   const idCol = head.indexOf('ID') + 1, fCol = head.indexOf(String(col).trim()) + 1;
-  if (!idCol) return 'на листе нет колонки ID';
   if (!fCol) return 'на листе нет колонки «' + col + '»';
-  const cell = sh.getRange(2, idCol, Math.max(sh.getLastRow() - 1, 1), 1).createTextFinder(String(recId)).matchEntireCell(true).findNext();
-  if (!cell) return 'нет записи ' + recId;
-  const target = sh.getRange(cell.getRow(), fCol);
+  let rowN;
+  const src = /^ИСТ-(\d+)$/.exec(String(recId));
+  if (src && !idCol) {
+    /* лист «Источники»: своей колонки ID нет, сайт шлёт «ИСТ-N» = N-я строка данных. Если строки сдвинулись —
+       ищем в колонке единственную ячейку с прежним значением */
+    rowN = +src[1] + 1;
+    if (String(sh.getRange(rowN, fCol).getDisplayValue()).trim() !== String(oldV || '').trim() && String(oldV || '').trim()) {
+      const vals = sh.getRange(2, fCol, Math.max(sh.getLastRow() - 1, 1), 1).getDisplayValues().map((r) => String(r[0]).trim());
+      const hit = vals.map((v, i) => (v === String(oldV).trim() ? i : -1)).filter((i) => i >= 0);
+      if (hit.length === 1) rowN = hit[0] + 2;
+    }
+  } else {
+    if (!idCol) return 'на листе нет колонки ID';
+    const cell = sh.getRange(2, idCol, Math.max(sh.getLastRow() - 1, 1), 1).createTextFinder(String(recId)).matchEntireCell(true).findNext();
+    if (!cell) return 'нет записи ' + recId;
+    rowN = cell.getRow();
+  }
+  const target = sh.getRange(rowN, fCol);
   const now_ = String(target.getDisplayValue()).trim();
   if (now_ === String(newV || '').trim()) return true;                    // уже стоит предложенное
   if (now_ !== String(oldV || '').trim()) return 'в ячейке уже другое значение';

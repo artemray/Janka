@@ -748,3 +748,9 @@ tr.fixing td { background: #FFF4D6; }
 /* шифр в «Источниках» — не разрывать «д. 1» на две строки */
 .sources td:first-child { min-width: 15em; }
 section[hidden] { display: none !important; }
+/* достижения — 5 в ряд, без полоски прогресса, только счётчик (решение автора 29.11) */
+.ach-grid { grid-template-columns: repeat(5, 1fr); gap: 14px 10px; }
+.ach-grid .ach-i { min-width: 0; gap: 5px; }
+.ach-grid .ach-b.pic, .ach-grid .ach-b.pic img { width: 100%; height: auto; aspect-ratio: 1; max-width: 96px; }
+.ach-grid .ach-p { display: none; }
+.ach-grid .ach-c { margin-top: 0; }
