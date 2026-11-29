@@ -25506,5 +25506,55 @@
   "page": true,
   "alt": "Гервяты Hierviaty Gierwiaty Ґервяты",
   "manual": true
+ },
+ {
+  "id": "niuki",
+  "name": {
+   "ru": "Нивки",
+   "be": "Ніўкі",
+   "en": "Niŭki"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 52.15802,
+  "lng": 31.4076,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Нивки Ніўкі Niŭki Niwki Красная Буда",
+  "manual": true,
+  "region": {
+   "ru": "Красно-Будская волость, Гомельский уезд, Могилёвская губерния",
+   "be": "Чырвона-Будская воласць, Гомельскі павет, Магілёўская губерня",
+   "en": "Krasnaja Buda volost, Homieĺ district, Mahilioŭ governorate"
+  }
+ },
+ {
+  "id": "kacielnia-bajarskaja",
+  "name": {
+   "ru": "Котельня Боярская",
+   "be": "Кацельня Баярская",
+   "en": "Kacieĺnia Bajarskaja"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.156911,
+  "lng": 23.529049,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Котельня Боярская Кацельня Баярская Kacieĺnia Bajarskaja Kotelnia Bojarska Каменица Жировецкая",
+  "manual": true,
+  "region": {
+   "ru": "гмина Каменица Жировецкая, Брестский повет",
+   "be": "гміна Камяніца Жыравецкая, Брэсцкі павет",
+   "en": "Kamianica Žyravieckaja commune, Brest district"
+  }
  }
 ]

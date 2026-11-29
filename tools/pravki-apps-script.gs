@@ -366,11 +366,19 @@ function buy(d, u) {
 
 /* пол (m/f) — тот, что человек выбрал для аватарки; колонка H листа «Люди», для феминитивов (крестьянка, шляхтянка…) */
 function seen(u, sex) {
-  const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 1).getValues();
-  const i = v.findIndex((r) => String(r[0]) === u.localId), sx = sex === 'm' || sex === 'f' ? sex : '';
-  if (!String(sh.getRange(1, 8).getValue())) sh.getRange(1, 8).setValue('Пол (m/f, по аватарке)');
-  if (i > 0) { sh.getRange(i + 1, 2, 1, 4).setValues([[u.displayName || '', u.email || '', sh.getRange(i + 1, 4).getValue(), new Date()]]); if (sx) sh.getRange(i + 1, 8).setValue(sx); }
-  else append('Люди', [[u.localId, u.displayName || '', u.email || '', new Date(), new Date(), '', '', sx]]);
+  /* под замком: два запроса «me» почти одновременно (вкладки, достижения + кошелёк) иначе оба не находили человека и дописывали две строки */
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 7).getValues();
+    const rowsOf = v.map((r, j) => (j > 0 && String(r[0]) === u.localId ? j : -1)).filter((j) => j > 0);
+    const i = rowsOf.length ? rowsOf[0] : -1, sx = sex === 'm' || sex === 'f' ? sex : '';
+    if (!String(sh.getRange(1, 8).getValue())) sh.getRange(1, 8).setValue('Пол (m/f, по аватарке)');
+    if (i > 0) {
+      sh.getRange(i + 1, 2, 1, 4).setValues([[u.displayName || '', u.email || '', sh.getRange(i + 1, 4).getValue(), new Date()]]); if (sx) sh.getRange(i + 1, 8).setValue(sx);
+      /* лишние строки того же UID (остались от прежней ошибки) — убираем, если в них не назначено сословие и владения */
+      rowsOf.slice(1).reverse().forEach((j) => { if (!String(v[j][5]).trim() && !String(v[j][6]).trim()) sh.deleteRow(j + 1); });
+    } else append('Люди', [[u.localId, u.displayName || '', u.email || '', new Date(), new Date(), '', '', sx]]);
+  } finally { lock.releaseLock(); }
 }
 
 function checkUser(token) {

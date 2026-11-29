@@ -78,10 +78,12 @@ async function api(action, extra) {
 window.JankaApi = (a, x) => api(a, x);
 
 /* баланс: запрос к серверу не чаще раза в 10 минут на вкладку (сервер небыстрый, у Google есть квоты) */
+let meFlight = null;   /* один запрос «me» за раз: два одновременных раньше давали две строки человека в листе «Люди» */
 async function getMe(uid, fresh) {
   const k = 'janka-me-' + uid;
   if (!fresh) { try { const c = JSON.parse(sessionStorage.getItem(k) || 'null'); if (c && Date.now() - c.t < 600000) return c.m; } catch (e) {} }
-  const m = await api('me', { sex: sexOf(ctx.auth.currentUser) }); if (!m.ok) throw new Error(m.err);
+  if (!meFlight) meFlight = api('me', { sex: sexOf(ctx.auth.currentUser) }).finally(() => { meFlight = null; });
+  const m = await meFlight; if (!m.ok) throw new Error(m.err);
   m.sex = sexOf(ctx.auth.currentUser);
   try { sessionStorage.setItem(k, JSON.stringify({ t: Date.now(), m })); } catch (e) {}
   return m;

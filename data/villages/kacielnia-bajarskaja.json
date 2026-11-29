@@ -1,0 +1,23 @@
+{
+ "id": "kacielnia-bajarskaja",
+ "name": {
+  "ru": "Котельня Боярская",
+  "be": "Кацельня Баярская",
+  "en": "Kacieĺnia Bajarskaja"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Котельня Боярская Кацельня Баярская Kacieĺnia Bajarskaja Kotelnia Bojarska Каменица Жировецкая",
+ "docs": [],
+ "lat": 52.156911,
+ "lng": 23.529049,
+ "region": {
+  "ru": "гмина Каменица Жировецкая, Брестский повет",
+  "be": "гміна Камяніца Жыравецкая, Брэсцкі павет",
+  "en": "Kamianica Žyravieckaja commune, Brest district"
+ }
+}
