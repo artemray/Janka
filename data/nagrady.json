@@ -1,0 +1,33 @@
+{
+ "_": "Ачивки (решение автора 29.11.2026). Начисляются сами по условию cond; список и описания даёт автор. Типы условий: edits (внесённых правок ≥ n), reviewed (разобрано правок ≥ n), memories (опубликованных воспоминаний ≥ n), letters (отправлено писем ≥ n), gifts (начислений составителя за материалы/работу/поддержку ≥ n), buys (покупок доступа ≥ n), rank (сословие из списка any), lands (владений ≥ n), created (аккаунт создан не позже before, ГГГГ-ММ-ДД). need — что нужно сделать (видно у неполученной вместо описания); icon — картинка автора img/nagrady/<id>.webp или значок из assets/js/nagrady.js (quill, scales, book, envelope, gift, key, tower, star, coin, seal) или путь к картинке img/nagrady/….",
+ "list": [
+  {
+   "id": "padpisak",
+   "icon": "img/nagrady/padpisak.webp",
+   "name": {
+    "ru": "Подписок",
+    "be": "Падпісак",
+    "en": "Padpisak — Junior Scribe"
+   },
+   "desc": {
+    "ru": "Сто правок. Канцлер Сапега ещё не знает вашего имени, но чернильницу вам уже доверили.",
+    "be": "Сто правак. Канцлер Сапега яшчэ не ведае вашага імя, але чарнільніцу вам ужо даверылі.",
+    "en": "A hundred corrections. Chancellor Sapieha does not know your name yet, but you have already been trusted with the inkwell."
+   },
+   "about": {
+    "ru": "Так называлась младшая должность писца в канцелярии ВКЛ.",
+    "be": "Так называлася малодшая пасада пісца ў канцылярыі ВКЛ.",
+    "en": "A junior clerk’s post in the chancery of the Grand Duchy of Lithuania."
+   },
+   "need": {
+    "ru": "100 внесённых правок",
+    "be": "100 унесеных правак",
+    "en": "100 accepted corrections"
+   },
+   "cond": {
+    "type": "edits",
+    "n": 100
+   }
+  }
+ ]
+}

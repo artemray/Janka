@@ -545,8 +545,8 @@ tr.fixing td { background: #FFF4D6; }
 /* аккаунт: кошелёк справа от карточки (решение автора 28.11), на узком экране — под ней */
 .acct-cols { display: grid; grid-template-columns: minmax(0, 640px) minmax(0, 420px); gap: 24px; align-items: start; }
 .acct-cols .acct-main { max-width: none; }
-#acct-wallet .wal { margin-top: 0; position: sticky; top: 16px; }
-@media (max-width: 1000px) { .acct-cols { grid-template-columns: minmax(0, 640px); } #acct-wallet .wal { margin-top: 16px; position: static; } #acct-wallet { order: 1; } }
+#acct-wallet .wal { margin-top: 0; }
+@media (max-width: 1000px) { .acct-cols { grid-template-columns: minmax(0, 640px); } #acct-wallet .wal { margin-top: 16px; } .acct-side { order: 1; } }
 
 /* кошелёк — тем же текстом, что карточка аккаунта и «Мои воспоминания» */
 .wal-bag { width: 28px; height: 28px; margin-right: 8px; vertical-align: -5px; }
@@ -696,3 +696,34 @@ tr.fixing td { background: #FFF4D6; }
 .acct-phb:hover .acct-phe { color: var(--teal); }
 .acct-sex .ava-sex { padding: 2px; }
 .acct-sex .ava-sex button { padding: 2px 12px; font-size: 13.5px; }
+
+/* ачивки (nagrady.js) */
+.ach { margin-top: 16px; }
+.ach h2 { display: flex; align-items: baseline; gap: 10px; }
+.ach-n { font: 400 13px var(--sans); color: var(--muted); }
+.ach-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 12px 8px; margin-top: 8px; }
+.ach-i { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; border-bottom: 0; cursor: default; }
+.ach-i.tip::after { left: 50%; transform: translateX(-50%); width: 220px; }
+.ach-b { width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--line2); color: #B4AA9A; }
+.ach-b img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; filter: grayscale(1) opacity(.45); }
+.ach-b.got { background: radial-gradient(circle at 35% 30%, #F3DFA6, var(--gold)); color: #5B3F12; box-shadow: 0 1px 4px rgba(120,80,20,.3); }
+.ach-b.got img { filter: none; }
+.ach-t { font-size: 12px; line-height: 1.25; color: var(--muted); }
+.ach-i.got .ach-t { color: var(--ink); }
+.ach-p { width: 44px; height: 3px; border-radius: 2px; background: var(--line2); overflow: hidden; }
+.ach-p i { display: block; height: 100%; background: var(--teal); }
+.ach-pop { position: fixed; left: 50%; top: 22%; transform: translate(-50%, -12px) scale(.96); opacity: 0; z-index: 2000; transition: opacity .3s, transform .3s; pointer-events: none; }
+.ach-pop.on { opacity: 1; transform: translate(-50%, 0) scale(1); pointer-events: auto; }
+.ach-pop-in { display: flex; gap: 16px; align-items: center; min-width: 300px; max-width: min(440px, 90vw); padding: 18px 22px; border-radius: 14px; background: var(--paper); box-shadow: 0 10px 40px rgba(60,40,10,.28); border: 1px solid #E8D6A8; position: relative; }
+.ach-pop .ach-b { width: 64px; height: 64px; flex: none; }
+.ach-pop-h { margin: 0; font-size: 12.5px; letter-spacing: .04em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+.ach-pop-n { margin: 2px 0; font: 700 20px/1.25 var(--serif); }
+.ach-pop-d { margin: 0; font-size: 13.5px; color: var(--ink2); }
+.ach-pop-x { position: absolute; right: 8px; top: 6px; border: 0; background: none; font-size: 18px; color: var(--muted); cursor: pointer; }
+.ach-grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); }
+.ach-b.pic { width: 96px; height: 96px; border-radius: 14px; background: none; box-shadow: none; }
+.ach-b.pic img { width: 96px; height: 96px; border-radius: 14px; }
+.ach-b.pic.got { box-shadow: 0 2px 8px rgba(120,80,20,.28); }
+.ach-pop .ach-b.pic, .ach-pop .ach-b.pic img { width: 110px; height: 110px; }
+.ach-p { width: 80px; }
+.ach-c { font-size: 11px; color: var(--muted); }
