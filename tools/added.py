@@ -24,6 +24,7 @@ for p in J('data/places.json'):
     if not p.get('page') or not os.path.exists(R + f"data/parishes/{p['id']}.json"): continue
     d = J(f"data/parishes/{p['id']}.json"); n = sum((p.get('stats') or {}).values()) if p.get('stats') else 0
     nm = d.get('name') or p['name']
+    if not n and not d.get('lists'): continue   # храм без метрик и списков (Погост — только ревизии мест) — строку даёт документ места
     if n:
         title = {'ru': f"{nm['ru']} — метрические книги {p['years']}", 'be': f"{nm['be']} — метрычныя кнігі {p['years']}", 'en': f"{nm['en']} — parish registers, {p['years']}"}
     else:

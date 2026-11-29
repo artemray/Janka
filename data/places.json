@@ -1722,5 +1722,33 @@
   "icon": "img/piarezyr-icon.webp",
   "page": true,
   "alt": "Пережир Пярэжыр Piarežyr Pereżyr Пярэжара Пережирская церковь"
+ },
+ {
+  "id": "pahost",
+  "name": {
+   "ru": "Погост",
+   "be": "Пагост",
+   "en": "Pahost"
+  },
+  "church": {
+   "ru": "Петропавловская церковь",
+   "be": "Петрапаўлаўская царква",
+   "en": "Church of Ss Peter and Paul"
+  },
+  "rite": "east",
+  "lat": 53.84691,
+  "lng": 29.14742,
+  "coverage": 1,
+  "years": "1795–1816",
+  "stats": null,
+  "icon": "img/pahost-icon.webp",
+  "page": true,
+  "selective": true,
+  "alt": "Погост Пагост Pahost Pogost Петропавловская Петрапаўлаўская Березинский",
+  "revStats": {
+   "years": "1795–1816",
+   "people": 1108,
+   "places": 10
+  }
  }
 ]

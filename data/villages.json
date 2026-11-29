@@ -24966,7 +24966,7 @@
   },
   "lat": 53.84691,
   "lng": 29.14742,
-  "parish": null,
+  "parish": "pahost",
   "revisions": [
    {
     "key": "pgs-rev-1795",
@@ -25002,7 +25002,7 @@
   },
   "lat": 53.917638,
   "lng": 29.407847,
-  "parish": null,
+  "parish": "pahost",
   "revisions": [
    {
     "key": "pgs-rev-1795",
@@ -25058,7 +25058,7 @@
   },
   "lat": 53.847,
   "lng": 29.37006,
-  "parish": null,
+  "parish": "pahost",
   "revisions": [
    {
     "key": "pgs-rev-1795",
@@ -25094,7 +25094,7 @@
   },
   "lat": 53.83335,
   "lng": 29.34534,
-  "parish": null,
+  "parish": "pahost",
   "revisions": [
    {
     "key": "pgs-rev-1795",
@@ -25130,7 +25130,7 @@
   },
   "lat": 53.868111,
   "lng": 29.34963,
-  "parish": null,
+  "parish": "pahost",
   "revisions": [
    {
     "key": "pgs-rev-1795",
@@ -25166,7 +25166,7 @@
   },
   "lat": null,
   "lng": null,
-  "parish": null,
+  "parish": "pahost",
   "revisions": [
    {
     "key": "pgs-rev-1795",
@@ -25202,7 +25202,7 @@
   },
   "lat": 53.93437,
   "lng": 29.38748,
-  "parish": null,
+  "parish": "pahost",
   "revisions": [
    {
     "key": "pgs-rev-1795",
@@ -25248,7 +25248,7 @@
   },
   "lat": null,
   "lng": null,
-  "parish": null,
+  "parish": "pahost",
   "revisions": [
    {
     "key": "pgs-rev-1795",
@@ -25294,7 +25294,7 @@
   },
   "lat": null,
   "lng": null,
-  "parish": null,
+  "parish": "pahost",
   "revisions": [
    {
     "key": "pgs-rev-1795",
@@ -25330,7 +25330,7 @@
   },
   "lat": null,
   "lng": null,
-  "parish": null,
+  "parish": "pahost",
   "revisions": [
    {
     "key": "pgs-rev-1816",

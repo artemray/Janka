@@ -89,20 +89,26 @@
   /* состав прихода по справочникам (1878, 1887 …): data/spravochnik/sostav-prihodov.json → tools/sostav.py */
   function drawSostav() {
     const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
-    const S = data.sostav, ys = ['1878', '1887'].filter((y) => S.places.some((x) => x['y' + y]));
+    /* столбцы лет — какие есть в данных: справочники (1878, 1887) или ревизии (1795, 1811…; kind: 'rev' — число жителей в индексе) */
+    const S = data.sostav, rev = S.kind === 'rev';
+    const ys = [...new Set(S.places.flatMap((x) => Object.keys(x).filter((k) => /^y\d{4}$/.test(k)).map((k) => k.slice(1))))].sort();
+    const hasMetr = S.places.some((x) => x.metr);
     $('sostav-sec').hidden = false;
     $('sostav-title').textContent = L3('Деревни прихода', 'Вёскі парафіі', 'Villages of the parish');
-    $('sostav-intro').textContent = L3(`По церковным справочникам ${ys.join(' и ')} годов: ${S.places.length} населённых пунктов. Названия в столбцах лет — как в книге. «(?)» — сопоставление с нынешней деревней не проверено.`,
-      `Паводле царкоўных даведнікаў ${ys.join(' і ')} гадоў: ${S.places.length} населеных пунктаў. Назвы ў слупках гадоў — як у кнізе. «(?)» — супастаўленне з цяперашняй вёскай не праверана.`,
+    $('sostav-intro').textContent = rev
+      ? L3(`По ревизским сказкам ${ys[0]}–${ys[ys.length - 1]} годов: ${S.places.length} населённых пунктов прихода.`, `Паводле рэвізскіх казак ${ys[0]}–${ys[ys.length - 1]} гадоў: ${S.places.length} населеных пунктаў парафіі.`, `From the revision lists of ${ys[0]}–${ys[ys.length - 1]}: ${S.places.length} places of the parish.`)
+      : L3(`По церковным справочникам ${ys.join(' и ')} годов: ${S.places.length} населённых пунктов. Названия в столбцах лет — как в книге. «(?)» — сопоставление с нынешней деревней не подтверждено.`,
+      `Паводле царкоўных даведнікаў ${ys.join(' і ')} гадоў: ${S.places.length} населеных пунктаў. Назвы ў слупках гадоў — як у кнізе. «(?)» — супастаўленне з цяперашняй вёскай не пацверджана.`,
       `From the church directories of ${ys.join(' and ')}: ${S.places.length} places. Names in the year columns are as in the book. “(?)” — the match with today's village is unverified.`);
-    $('sthead').innerHTML = `<tr><th>${esc(L3('Деревня (ныне)', 'Вёска (цяпер)', 'Village (today)'))}</th>${ys.map((y) => `<th>${y}</th>`).join('')}<th>${esc(L3('В метриках', 'У метрыках', 'In the registers'))}</th><th class="num">${esc(L3('от храма', 'ад храма', 'from church'))}</th></tr>`;
+    $('sthead').innerHTML = `<tr><th>${esc(L3('Деревня (ныне)', 'Вёска (цяпер)', 'Village (today)'))}</th>${ys.map((y) => `<th${rev ? ' class="num"' : ''}>${y}</th>`).join('')}${hasMetr ? `<th>${esc(L3('В метриках', 'У метрыках', 'In the registers'))}</th>` : ''}<th class="num">${esc(L3('от храма', 'ад храма', 'from church'))}</th></tr>`;
     $('stbody').innerHTML = S.places.map((x) => {
       const nm = esc(pick(x)) + (x.unsure ? ' <span class="hhn" style="display:inline">(?)</span>' : '');
-      const link = x.site ? `<a href="derevnja.html?v=${encodeURIComponent(x.site)}">${nm}</a>` : x.parishLink ? `<a href="prihod.html?p=${encodeURIComponent(x.parishLink)}">${nm}</a>` : nm;
-      return `<tr><td>${link}</td>${ys.map((y) => `<td>${esc(x['y' + y] || '—')}</td>`).join('')}<td>${x.metr ? '✓' : ''}</td><td class="num nowrap">${x.km != null ? esc(String(x.km).replace('.', LANG === 'en' ? '.' : ',')) + ' ' + L3('км', 'км', 'km') : ''}</td></tr>`;
+      const now = x.now ? ` <span class="hhn" style="display:inline">${esc(L3('ныне', 'цяпер', 'now'))} ${esc(pick(x.now))}</span>` : '';
+      const link = (x.site ? `<a href="derevnja.html?v=${encodeURIComponent(x.site)}">${nm}</a>` : x.parishLink ? `<a href="prihod.html?p=${encodeURIComponent(x.parishLink)}">${nm}</a>` : nm) + now;
+      return `<tr><td>${link}</td>${ys.map((y) => `<td${rev ? ' class="num"' : ''}>${esc(x['y' + y] || '—')}</td>`).join('')}${hasMetr ? `<td>${x.metr ? '✓' : ''}</td>` : ''}<td class="num nowrap">${x.km != null && x.km >= 0.5 ? esc(String(x.km).replace('.', LANG === 'en' ? '.' : ',')) + ' ' + L3('км', 'км', 'km') : ''}</td></tr>`;
     }).join('');
     $('sostav-note').textContent = S.note ? pick(S.note) : '';
-    $('sostav-src').innerHTML = esc(L3('Источники: ', 'Крыніцы: ', 'Sources: ')) + S.sources.map((s) => s.link ? `<a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.ru)}</a>` : esc(s.ru)).join('; ') + '.';
+    $('sostav-src').innerHTML = esc(L3('Источники: ', 'Крыніцы: ', 'Sources: ')) + S.sources.map((s) => s.link ? `<a href="${esc(s.link)}"${/^https?:/.test(s.link) ? ' target="_blank" rel="noopener"' : ''}>${esc(s.ru)}</a>` : esc(s.ru)).join('; ') + '.';
   }
   async function drawConv() {
     const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
@@ -144,7 +150,7 @@
 
   /* списки прихожан / исповедные ведомости (если есть) */
   if (data.lists && data.lists.length) await drawLists();
-  if (!data.records) { $('no-index').hidden = false; $('no-index').textContent = data.lists && data.lists.length ? t('noMetrics') : t('noIndex'); return; }
+  if (!data.records) { $('no-index').hidden = false; $('no-index').textContent = data.lists && data.lists.length ? t('noMetrics') : data.sostav && data.sostav.kind === 'rev' ? t('noMetricsRev') : t('noIndex'); return; }
 
   async function drawLists() {
     const sets = {};

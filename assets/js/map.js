@@ -258,7 +258,7 @@
     const card = document.getElementById('card');
     const pct = Math.round((p.coverage || 0) * 100);
     /* долю индексации показывает кольцо значка — в строке без процента, но с годами */
-    const status = p.lists && !p.stats ? t('listsOnly') : p.selective ? t('selective') : p.coverage ? t('indexed') : t('notPreserved');
+    const status = p.revStats && !p.stats ? t('revOnly') : p.lists && !p.stats ? t('listsOnly') : p.selective ? t('selective') : p.coverage ? t('indexed') : t('notPreserved');
     const finds = (data.finds || []);
     const f = finds.length ? finds[factIndex % finds.length] : null;
     const stats = `<dl class="stats">${['b', 'm', 'd'].map((k) => `<div><dt>${esc(t(k))}</dt><dd${p.stats ? '' : ' class="nil"'}>${p.stats && p.stats[k] != null ? p.stats[k].toLocaleString('ru-RU') : '—'}</dd></div>`).join('')}</dl>`;
@@ -268,6 +268,7 @@
       <span class="status">${status && !p.icon ? `<span class="dot" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"></span>` : ''}<span class="st">${[status && esc(status), p.years && `<span class="yrs-c">${esc(p.years)}</span>`].filter(Boolean).join(' · ')}</span></span>
       ${stats}
       ${f ? quoteHTML(f, finds.length) : ''}
+      ${!f && p.revStats ? `<figure class="quote"><figcaption><span class="fc"><b class="tag-fact">${esc(t('revOnly'))}</b><span class="fd">&nbsp;· ${esc(p.revStats.years)}</span></span></figcaption><blockquote>${esc(LANG === 'en' ? `${p.revStats.people.toLocaleString('en')} residents of ${p.revStats.places} places of the parish in the revision lists. The registers are not indexed yet.` : LANG === 'be' ? `${p.revStats.people.toLocaleString('ru-RU')} жыхароў ${p.revStats.places} месцаў парафіі ў рэвізскіх казках. Метрычныя кнігі пакуль не праіндэксаваныя.` : `${p.revStats.people.toLocaleString('ru-RU')} жителей ${p.revStats.places} мест прихода в ревизских сказках. Метрические книги пока не проиндексированы.`)}</blockquote></figure>` : ''}
       ${!f && p.listStats ? `<figure class="quote"><figcaption><span class="fc"><b class="tag-fact">${esc(t('listsOnly'))}</b><span class="fd">&nbsp;· ${esc(p.listStats.year)}</span></span></figcaption><blockquote>${esc(LANG === 'en' ? `${p.listStats.people.toLocaleString('en')} parishioners in ${p.listStats.hh} households, ${p.listStats.places} places — by name, age and household.` : LANG === 'be' ? `${p.listStats.people.toLocaleString('ru-RU')} парафіян у ${p.listStats.hh} дварах, ${p.listStats.places} населеных пунктаў — з імёнамі, узростам і дварамі.` : `${p.listStats.people.toLocaleString('ru-RU')} прихожан в ${p.listStats.hh} дворах, ${p.listStats.places} населённых пунктов — с именами, возрастом и дворами.`)}</blockquote></figure>` : ''}
       ${p.page ? `<a class="btn-line" href="prihod.html?p=${encodeURIComponent(p.id)}">${esc(t('openParish'))}</a>` : ''}`;
     /* длинное название не переносится: уменьшаем шрифт, чтобы поместилось рядом со значком */
