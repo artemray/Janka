@@ -10,24 +10,26 @@
   document.getElementById('why2').textContent = t('why2');
   document.getElementById('recent-title').textContent = t('recentTitle');
   function drawLegend() {
-    document.getElementById('legend').innerHTML = mode === 'v' ? `
+    const MINE = hasMine() ? lf('mine', `<span class="badge mine-b"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v9c0 5-3.5 8-7 9.5C8.5 20 5 17 5 12z" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linejoin="round"/></svg></span>${esc(L3('мои владения', 'мае ўладанні', 'my lands'))}`) : '';
+    document.getElementById('legend').innerHTML = mode === 'v' ? `${MINE}
     <span><span class="vdot" style="width:16px;height:16px;background:conic-gradient(var(--teal) 0 60%, #CFC4AC 0)"></span>${esc(t('vShare'))}</span>
     <span><span class="rv idx">1834</span>${esc(t('vIdx'))}</span>
     <span><span class="rv ex">1850</span>${esc(t('vEx'))}</span>
     <span><span class="rv lost">1858</span>${esc(t('vLost'))}</span>` : `
-    ${lf('east', `${riteBadge('east', 18)}${esc(t('eastern'))}`)}
+    ${MINE}${lf('east', `${riteBadge('east', 18)}${esc(t('eastern'))}`)}
     ${lf('latin', `${riteBadge('latin', 18)}${esc(t('latin'))}`)}
     <span><span class="badge" style="background:conic-gradient(var(--gold) 0 60%, #CFC4AC 0)"></span>${esc(t('share'))}</span>
     ${places.some((p) => p.selective) ? lf('sel', `<span class="badge" style="background:${SEL_RING}"></span>${esc(t('selective').toLowerCase())}`) : ''}
     ${places.some((p) => !p.coverage) ? lf('lost', `<span class="badge" style="background:var(--grey)"></span>${esc(t('lost'))}`) : `<span><span class="badge" style="background:var(--grey)"></span>${esc(t('lost'))}</span>`}`;
-    document.getElementById('legend').classList.toggle('filtering', mode === 'c' && !!kind);
+    document.getElementById('legend').classList.toggle('filtering', !!kind && (mode === 'c' || kind === 'mine'));
   }
   /* фильтр по легенде: щелчок по пункту — на карте только такие храмы, повторный щелчок — все */
   function lf(k, html) { return `<button type="button" class="lf" data-k="${k}" aria-pressed="${kind === k}" title="${esc(t(kind === k ? 'legendAll' : 'legendOnly'))}">${html}</button>`; }
   document.getElementById('legend').addEventListener('click', (e) => {
     const b = e.target.closest('.lf'); if (!b) return;
-    kind = kind === b.dataset.k ? '' : b.dataset.k;
+    const was = kind; kind = kind === b.dataset.k ? '' : b.dataset.k;
     drawLegend(); drawModes(); drawMarkers();
+    if (kind === 'mine' || was === 'mine') fitAll();   /* свои владения — показать их все */
   });
 
   /* лента эпох: пока доступна только «Сейчас» */
@@ -67,7 +69,20 @@
   let ya = Y0, yb = Y1;
   let kind = '';
   const KIND = { east: (p) => p.rite !== 'latin', latin: (p) => p.rite === 'latin', sel: (p) => !!p.selective, lost: (p) => !p.coverage };
-  const inKind = (p) => !kind || !!p.revisions || KIND[kind](p);
+  const inKind = (p) => !kind || (kind === 'mine' ? isMine(p) : !!p.revisions || KIND[kind](p));
+  /* «мои владения» (решение автора 29.11): у дедича и старосты на карте только его храмы и места (староста — весь уезд).
+     Владения — из ответа сервера «me» (koshyk.js, событие janka-me); у великого князя — только назначенные ему, если есть */
+  let MYM = null, UZ = null;
+  const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
+  const tgt = (p) => (p.revisions ? 'v:' : 'p:') + p.id;
+  const isMine = (p) => { const l = (MYM && MYM.lands) || []; if (!l.length) return false; const k = tgt(p);
+    return l.includes(k) || (!!UZ && !!UZ.m[k] && l.includes('u:' + UZ.m[k])); };
+  const hasMine = () => !!MYM && (MYM.lands || []).length > 0 && (places.some(isMine) || villages.some(isMine));
+  const myRedraw = () => { if (kind === 'mine' && !hasMine()) kind = ''; drawLegend(); drawModes(); drawMarkers(); };
+  document.addEventListener('janka-me', (e) => { MYM = e.detail || null; if (MYM && MYM.rank === 'староста' && !UZ) loadUezd().then((d) => { UZ = d; myRedraw(); }); else myRedraw(); });
+  document.addEventListener('janka-user', (e) => { if (!e.detail) { MYM = null; myRedraw(); } });
+  /* если «me» пришёл раньше, чем карта загрузилась, — из кэша вкладки */
+  try { const ju = window.JankaUser, c = ju && ju.uid && JSON.parse(sessionStorage.getItem('janka-me-' + ju.uid) || 'null'); if (c && c.m) { MYM = c.m; if (MYM.rank === 'староста') loadUezd().then((d) => { UZ = d; myRedraw(); }); } } catch (e) {}
   const inYears = (p) => {
     if (ya === Y0 && yb === Y1) return true;
     if (p.revisions) return vYears(p).some((y) => y >= ya && y <= yb);
@@ -81,7 +96,7 @@
     v: '<svg class="mi" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5L12 4l8.5 7.5M6 10v10h12V10M10 20v-5.5h4V20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>'
   };
   const drawModes = () => {
-    modesEl.innerHTML = [['c', 'modeC', 'modeCsub', places.filter((p) => inYears(p) && inKind(p)).length], ['v', 'modeV', 'modeVsub', villages.filter(inYears).length]].map(([m, k, sub, n]) =>
+    modesEl.innerHTML = [['c', 'modeC', 'modeCsub', places.filter((p) => inYears(p) && inKind(p)).length], ['v', 'modeV', 'modeVsub', villages.filter((v) => inYears(v) && inKind(v)).length]].map(([m, k, sub, n]) =>
       `<button type="button" role="tab" data-m="${m}" aria-selected="${mode === m}" title="${esc(t(sub))}">${MODE_ICON[m]}<b>${esc(t(k))}</b><i>${n}</i></button>`).join('');
   };
   modesEl.addEventListener('click', (e) => {
@@ -357,7 +372,7 @@
 
   function fitAll() {
     let list = onMap(mode === 'v' ? villages : places);
-    if (list.length > 2) { /* далёкие места (литовские деревни, Любоничи под Бобруйском) не растягивают общий вид */
+    if (list.length > 2 && kind !== 'mine') { /* далёкие места (литовские деревни, Любоничи под Бобруйском) не растягивают общий вид */
       const med = (a) => a.slice().sort((x, y) => x - y)[a.length >> 1], mla = med(list.map((p) => p.lat)), mln = med(list.map((p) => p.lng));
       const near = list.filter((p) => Math.abs(p.lat - mla) < 1 && Math.abs(p.lng - mln) < 1.5); if (near.length) list = near;
     }

@@ -52,7 +52,7 @@
   const house = '<svg class="vh" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11L12 4l8.5 7M6 9.5V20h12V9.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>';
   const parish = v.parish && places.find((p) => p.id === v.parish);
   const ve = vills.find((x) => x.id === v.id) || {};
-  const sub = [pick(v.kind), v.nameNow ? `${L3('ныне', 'цяпер', 'now')} ${pick(v.nameNow)}` : '', v.region ? pick(v.region) : '', ve.owner ? `${t('owner').replace('%', ve.owner.year).toLowerCase()}: ${pick(ve.owner)}` : ''].filter(Boolean).join(' · ');
+  const sub = [pick(v.kind), v.nameNow ? `${L3('ныне', 'цяпер', 'now')} ${pick(v.nameNow)}` : '', (v.oldNames || []).length ? `${v.oldNames.length > 1 ? L3('старые названия', 'старыя назвы', 'old names') : L3('старое название', 'старая назва', 'old name')}: ${v.oldNames.map(pick).join(', ')}` : '', v.region ? pick(v.region) : '', ve.owner ? `${t('owner').replace('%', ve.owner.year).toLowerCase()}: ${pick(ve.owner)}` : ''].filter(Boolean).join(' · ');
   $('hero').innerHTML = `<div><h1>${esc(pick(v.name))}</h1><p>${house}${esc(sub)}${parish ? ` · <a href="prihod.html?p=${encodeURIComponent(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</p></div>`;
   $('desc').hidden = true;
   /* где искать место без точки — средняя точка соседних мест его документов (для окна «Название и точка», mesto.js) */

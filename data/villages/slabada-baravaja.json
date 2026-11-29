@@ -1,9 +1,9 @@
 {
  "id": "slabada-baravaja",
  "name": {
-  "ru": "Слобода Боровая",
-  "be": "Слабада Баравая",
-  "en": "Słabada Baravaja"
+  "ru": "Сининки",
+  "be": "Сінінкі",
+  "en": "Sininki"
  },
  "kind": {
   "ru": "деревня",
@@ -11,12 +11,7 @@
   "en": "village"
  },
  "parish": "dukora-ilinskaja",
- "alt": "Слобода Боровая Слабада Баравая Słabada Baravaja Słoboda Borowa Сининки Сінінкі Sininki",
- "nameNow": {
-  "ru": "Сининки",
-  "be": "Сінінкі",
-  "en": "Sininki"
- },
+ "alt": "Сининки Сінінкі Sininki Слобода Боровая Слабада Баравая Słabada Baravaja Słoboda Borowa",
  "docs": [
   {
    "key": "duk-1745",
@@ -282,6 +277,13 @@
     "prev": "",
     "link": "https://www.radzima.net/ru/miejsce/borovaya_slobodka_1.html"
    }
+  }
+ ],
+ "oldNames": [
+  {
+   "ru": "Слобода Боровая",
+   "be": "Слабада Баравая",
+   "en": "Słabada Baravaja"
   }
  ]
 }

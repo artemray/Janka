@@ -84,7 +84,7 @@ async function init() {
   } catch (e) { ready(null); return; }
   A.getRedirectResult(auth).catch(() => {});
   A.onAuthStateChanged(auth, (u) => {
-    window.JankaUser = u ? { ava: avaUrl(u), full: avaFull(u) } : null;   /* для карты: фигурка пользователя в пустой карточке */
+    window.JankaUser = u ? { ava: avaUrl(u), full: avaFull(u), uid: u.uid } : null;   /* для карты: фигурка пользователя в пустой карточке */
     drawHead(u);
     if (page) drawPage(u);
     document.dispatchEvent(new CustomEvent('janka-user', { detail: u }));
@@ -92,7 +92,7 @@ async function init() {
   /* сословие узнали с сервера (koshyk.js) — костюм аватарки по сословию */
   document.addEventListener('janka-me', () => {
     const u = auth.currentUser; if (!u) return;
-    window.JankaUser = { ava: avaUrl(u), full: avaFull(u) };
+    window.JankaUser = { ava: avaUrl(u), full: avaFull(u), uid: u.uid };
     drawHead(u);
     const ph = document.querySelector('.acct-ph'); if (ph) { ph.src = avaUrl(u); drawPick(u); }
     document.dispatchEvent(new CustomEvent('janka-user', { detail: u }));
@@ -126,7 +126,7 @@ async function saveAva(u, p, close) {
   const rk = RK[myRank(u)] || 'k';
   try { await A.updateProfile(u, { photoURL: avaAbs(`${rk === 'gk' ? 'k' : rk}-${p.sex}${p.n}`) }); } catch (e) { return; }
   const ph = document.querySelector('.acct-ph'); if (ph) ph.src = avaUrl(u);
-  window.JankaUser = { ava: avaUrl(u), full: avaFull(u) };
+  window.JankaUser = { ava: avaUrl(u), full: avaFull(u), uid: u.uid };
   drawHead(u); drawPick(u); drawSex(u);
   document.dispatchEvent(new CustomEvent('janka-sex'));   /* имущество: титул в нужном роде (koshyk.js) */
   const pk = document.querySelector('.ava-pick'); if (close && pk) pk.hidden = true;

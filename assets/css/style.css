@@ -72,7 +72,7 @@ img { max-width: 100%; }
 .quote.vq.q1 blockquote { height: 1.45em; -webkit-line-clamp: 1; }
 .quote span { display: block; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .btn-line { display: flex; align-items: center; justify-content: center; min-height: 44px; border: 1px solid var(--ink); border-radius: 8px; text-decoration: none; margin-top: auto; }
-.legend { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 12px; font-size: 13px; color: var(--ink2); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; font-size: 13px; color: var(--ink2); }
 .legend span { display: flex; align-items: center; gap: 8px; }
 .badge { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; flex: none; }
 
@@ -754,3 +754,5 @@ section[hidden] { display: none !important; }
 .ach-grid .ach-b.pic, .ach-grid .ach-b.pic img { width: 100%; height: auto; aspect-ratio: 1; max-width: 96px; }
 .ach-grid .ach-p { display: none; }
 .ach-grid .ach-c { margin-top: 0; }
+/* «мои владения» в легенде карты */
+.legend .mine-b { display: inline-flex; align-items: center; justify-content: center; background: var(--gold); }

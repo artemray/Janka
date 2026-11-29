@@ -8906,9 +8906,9 @@
  {
   "id": "slabada-baravaja",
   "name": {
-   "ru": "Слобода Боровая",
-   "be": "Слабада Баравая",
-   "en": "Słabada Baravaja"
+   "ru": "Сининки",
+   "be": "Сінінкі",
+   "en": "Sininki"
   },
   "kind": {
    "ru": "деревня",
@@ -8936,7 +8936,14 @@
    }
   ],
   "page": true,
-  "alt": "Слобода Боровая Слабада Баравая Słabada Baravaja Słoboda Borowa Сининки Сінінкі Sininki"
+  "alt": "Сининки Сінінкі Sininki Слобода Боровая Слабада Баравая Słabada Baravaja Słoboda Borowa",
+  "oldNames": [
+   {
+    "ru": "Слобода Боровая",
+    "be": "Слабада Баравая",
+    "en": "Słabada Baravaja"
+   }
+  ]
  },
  {
   "id": "piaski-dukora",
