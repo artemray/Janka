@@ -1,0 +1,23 @@
+{
+ "id": "pracucicy",
+ "name": {
+  "ru": "Працутичи",
+  "be": "Працуцічы",
+  "en": "Pracucičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Працутичи Працуцічы Pracucičy Pracucicze Wieś Pracucicze",
+ "docs": [],
+ "lat": 52.896915,
+ "lng": 24.269741,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

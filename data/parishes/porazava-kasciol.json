@@ -56,5 +56,924 @@
  ],
  "alt": "Порозово Поразава Porazava Porozów Porozowo костёл касцёл kościół прихожане Порозовский костёл",
  "sheet": "1oHYMRLT6z_QP0Rp-em2BFkzXEysdUeMknP7cCy6Cmew",
- "panorama": "img/porazava-kasciol-panorama.webp"
+ "panorama": "img/porazava-kasciol-panorama.webp",
+ "sostav": {
+  "kind": "list",
+  "sources": [
+   {
+    "year": "1894",
+    "ru": "Список прихожан Порозовского костёла 1894 г. (по польской публикации)",
+    "link": ""
+   }
+  ],
+  "note": {
+   "ru": "В столбце 1894 — число прихожан этого места в списке. «(?)» — сопоставление с нынешним местом не проверено; места без расстояния пока не найдены на карте — на их страницах можно предложить название и точку.",
+   "be": "У слупку 1894 — колькасць парафіян гэтага месца ў спісе. «(?)» — супастаўленне з цяперашнім месцам не праверана; месцы без адлегласці пакуль не знойдзены на мапе — на іх старонках можна прапанаваць назву і пункт.",
+   "en": "The 1894 column gives the number of parishioners of the place in the list. “(?)” — the match with today’s place is unverified; places without a distance are not yet located — you can suggest a name and location on their pages."
+  },
+  "places": [
+   {
+    "ru": "Порозово",
+    "be": "Поразава",
+    "en": "Porazava",
+    "site": "porazava",
+    "y1894": "1229",
+    "asIs": "Miasto Porozowo, Plebania; Miasto Porozowo, Szpital; Miasto Porozowo, ul. Subotka; Miasto Porozowo, ul. Nowodworska; Miasto Porozowo, ul. Kropiwnicka; Miasto Porozowo, ul. Cerkiewna; Miasto Porozowo, ul. Hornostajewicka",
+    "lat": 52.936696,
+    "lng": 24.363414,
+    "km": 0.3
+   },
+   {
+    "ru": "Заполичи",
+    "be": "Заполічы",
+    "en": "Zapoličy",
+    "site": "zapolicy",
+    "y1894": "126",
+    "asIs": "Wieś Zapolicze",
+    "lat": 52.928009,
+    "lng": 24.36725,
+    "km": 1.0
+   },
+   {
+    "ru": "Черепки",
+    "be": "Чарапкі",
+    "en": "Čarapki",
+    "site": "carapki",
+    "y1894": "8",
+    "asIs": "Wieś Czerepki",
+    "lat": 52.9226,
+    "lng": 24.3748,
+    "km": 1.7
+   },
+   {
+    "ru": "Вороничи",
+    "be": "Варонічы",
+    "en": "Varoničy",
+    "site": "varonicy",
+    "y1894": "9",
+    "asIs": "Wieś Woronicze",
+    "lat": 52.90781,
+    "lng": 24.425489,
+    "km": 5.1
+   },
+   {
+    "ru": "Теляки",
+    "be": "Целякі",
+    "en": "Cielaki",
+    "site": "cielaki",
+    "y1894": "188",
+    "asIs": "Wieś Telaki",
+    "lat": 52.918652,
+    "lng": 24.37051,
+    "km": 2.0
+   },
+   {
+    "ru": "Дешковцы Старые",
+    "be": "Дзешкаўцы Старыя",
+    "en": "Dzieškaŭcy Staryja",
+    "site": "dzieskaucy-staryja",
+    "y1894": "28",
+    "asIs": "Wieś Dzieszkowce",
+    "lat": 52.9081,
+    "lng": 24.390079,
+    "km": 3.5
+   },
+   {
+    "ru": "Терасполь",
+    "be": "Цяраспаль",
+    "en": "Ciaraspal",
+    "site": "ciaraspal",
+    "y1894": "208",
+    "asIs": "Wieś Terespol",
+    "lat": 52.863575,
+    "lng": 24.319482,
+    "km": 8.7
+   },
+   {
+    "ru": "Новосёлки",
+    "be": "Новосёлькі",
+    "en": "Novosiolki",
+    "site": "novosiolki",
+    "y1894": "450",
+    "asIs": "Wieś Nowosiołki",
+    "unsure": true
+   },
+   {
+    "ru": "Михалы",
+    "be": "Міхалы",
+    "en": "Michały",
+    "site": "michaly",
+    "y1894": "1",
+    "asIs": "Wieś Michały",
+    "unsure": true
+   },
+   {
+    "ru": "Ялово",
+    "be": "Ялава",
+    "en": "Jałava",
+    "site": "jalava",
+    "y1894": "35",
+    "asIs": "Jałowo uroczysko",
+    "lat": 52.852952,
+    "lng": 24.269761,
+    "km": 11.4
+   },
+   {
+    "ru": "Людвиново",
+    "be": "Людзвінова",
+    "en": "Ludzvinova",
+    "site": "ludzvinova",
+    "y1894": "27",
+    "asIs": "Ludwinowo uroczysko",
+    "lat": 52.793767,
+    "lng": 24.321617,
+    "unsure": true,
+    "km": 16.2
+   },
+   {
+    "ru": "Бойковичи",
+    "be": "Бойкавічы",
+    "en": "Bojkavičy",
+    "site": "bojkavicy",
+    "y1894": "364",
+    "asIs": "Wieś Bojkiewicze",
+    "lat": 52.907218,
+    "lng": 24.303154,
+    "km": 5.4
+   },
+   {
+    "ru": "Студеники",
+    "be": "Студзенікі",
+    "en": "Studzieniki",
+    "site": "studzieniki",
+    "y1894": "532",
+    "asIs": "Wieś Studzieniki",
+    "lat": 52.901058,
+    "lng": 24.284941,
+    "km": 6.8
+   },
+   {
+    "ru": "Працутичи",
+    "be": "Працуцічы",
+    "en": "Pracucičy",
+    "site": "pracucicy",
+    "y1894": "312",
+    "asIs": "Wieś Pracucicze",
+    "lat": 52.896915,
+    "lng": 24.269741,
+    "unsure": true,
+    "km": 7.9
+   },
+   {
+    "ru": "Бояры",
+    "be": "Баяры",
+    "en": "Bajary",
+    "site": "bajary",
+    "y1894": "368",
+    "asIs": "Wieś Bojary",
+    "lat": 52.897881,
+    "lng": 24.262791,
+    "unsure": true,
+    "km": 8.2
+   },
+   {
+    "ru": "Цымлево",
+    "be": "Цымлево",
+    "en": "Cymlevo",
+    "site": "cymlevo",
+    "y1894": "32",
+    "asIs": "Cymlewo uroczysko",
+    "unsure": true
+   },
+   {
+    "ru": "Яновщина",
+    "be": "Янаўшчына",
+    "en": "Janaŭščyna",
+    "site": "janauscyna",
+    "y1894": "152",
+    "asIs": "Wieś Janowszczyzna",
+    "lat": 52.908688,
+    "lng": 24.268634,
+    "km": 7.3
+   },
+   {
+    "ru": "Берники",
+    "be": "Бернікі",
+    "en": "Bierniki",
+    "site": "bierniki",
+    "y1894": "148",
+    "asIs": "Wieś Bierniki",
+    "lat": 52.917358,
+    "lng": 24.24992,
+    "km": 8.1
+   },
+   {
+    "ru": "Залесна",
+    "be": "Залесна",
+    "en": "Zalesna",
+    "site": "zalesna",
+    "y1894": "26",
+    "asIs": "Zalesna",
+    "unsure": true
+   },
+   {
+    "ru": "Колоная",
+    "be": "Каланая",
+    "en": "Kałanaja",
+    "site": "kalanaja",
+    "y1894": "232",
+    "asIs": "Wieś Kołonna",
+    "lat": 52.946201,
+    "lng": 24.004009,
+    "unsure": true,
+    "km": 24.3
+   },
+   {
+    "ru": "Шуричи",
+    "be": "Шурычы",
+    "en": "Šuryčy",
+    "site": "surycy",
+    "y1894": "596",
+    "asIs": "Wieś Szurycze",
+    "lat": 52.935058,
+    "lng": 24.263698,
+    "km": 6.9
+   },
+   {
+    "ru": "Крапивница",
+    "be": "Крапіўніца",
+    "en": "Krapiŭnica",
+    "site": "krapiunica",
+    "y1894": "63",
+    "asIs": "Kropiwnica",
+    "lat": 52.94878,
+    "lng": 24.292061,
+    "km": 5.2
+   },
+   {
+    "ru": "Суботка",
+    "be": "Субатка",
+    "en": "Subatka",
+    "site": "subatka",
+    "y1894": "15",
+    "asIs": "Subotka uroczysko",
+    "lat": 52.838325,
+    "lng": 24.367992,
+    "unsure": true,
+    "km": 10.9
+   },
+   {
+    "ru": "Сокольники",
+    "be": "Сакольнікі",
+    "en": "Sakolniki",
+    "site": "sakolniki",
+    "y1894": "17",
+    "asIs": "Wieś Sokolniki",
+    "lat": 52.959372,
+    "lng": 24.249817,
+    "km": 8.2
+   },
+   {
+    "ru": "Бобровники",
+    "be": "Бобровнікі",
+    "en": "Bobrovniki",
+    "site": "bobrovniki",
+    "y1894": "401",
+    "asIs": "Wieś Bobrowniki",
+    "unsure": true
+   },
+   {
+    "ru": "Бобровнички",
+    "be": "Бобровнічкі",
+    "en": "Bobrovnički",
+    "site": "bobrovnicki",
+    "y1894": "170",
+    "asIs": "Wieś Bobrowniczki",
+    "unsure": true
+   },
+   {
+    "ru": "Воробейки",
+    "be": "Верабейкі",
+    "en": "Vierabiejki",
+    "site": "vierabiejki",
+    "y1894": "434",
+    "asIs": "Wieś Wierobiejki",
+    "lat": 52.998329,
+    "lng": 24.276994,
+    "unsure": true,
+    "km": 9.1
+   },
+   {
+    "ru": "Лашевичи",
+    "be": "Лашавічы",
+    "en": "Łašavičy",
+    "site": "lasavicy",
+    "y1894": "21",
+    "asIs": "Wieś Łaszewicze",
+    "lat": 52.992573,
+    "lng": 24.226082,
+    "km": 11.3
+   },
+   {
+    "ru": "Вилейши",
+    "be": "Вілейшы",
+    "en": "Vilejšy",
+    "site": "vilejsy",
+    "y1894": "14",
+    "asIs": "Wieś Wilejsze",
+    "lat": 52.999242,
+    "lng": 24.294391,
+    "km": 8.5
+   },
+   {
+    "ru": "Хрустово",
+    "be": "Хрустава",
+    "en": "Chrustava",
+    "site": "chrustava",
+    "y1894": "60",
+    "asIs": "Wieś Chrustowo",
+    "lat": 52.968861,
+    "lng": 24.32897,
+    "unsure": true,
+    "km": 4.4
+   },
+   {
+    "ru": "Гурчино",
+    "be": "Гурчыно",
+    "en": "Hurčyno",
+    "site": "hurcyno",
+    "y1894": "14",
+    "asIs": "Hurczyno",
+    "unsure": true
+   },
+   {
+    "ru": "Мотоши",
+    "be": "Маташы",
+    "en": "Matašy",
+    "site": "matasy",
+    "y1894": "214",
+    "asIs": "Wieś Motosze",
+    "lat": 52.959591,
+    "lng": 24.348763,
+    "km": 2.8
+   },
+   {
+    "ru": "Кусинце",
+    "be": "Кусінцэ",
+    "en": "Kusince",
+    "site": "kusince",
+    "y1894": "27",
+    "asIs": "Wieś Kusince",
+    "unsure": true
+   },
+   {
+    "ru": "Ковали",
+    "be": "Кавалі",
+    "en": "Kavali",
+    "site": "kavali-porazava",
+    "y1894": "1",
+    "asIs": "Wieś Kowale",
+    "lat": 52.972365,
+    "lng": 24.389777,
+    "unsure": true,
+    "km": 4.2
+   },
+   {
+    "ru": "Горностаевичи",
+    "be": "Гарнастаевічы",
+    "en": "Harnastajevičy",
+    "site": "harnastajevicy",
+    "y1894": "66",
+    "asIs": "Hornostajewicze",
+    "lat": 52.985354,
+    "lng": 24.390496,
+    "km": 5.6
+   },
+   {
+    "ru": "Валисковщина",
+    "be": "Валіскаўшчына",
+    "en": "Valiskaŭščyna",
+    "site": "valiskauscyna",
+    "y1894": "18",
+    "asIs": "Walickowszczyzna",
+    "lat": 53.001134,
+    "lng": 24.340431,
+    "km": 7.4
+   },
+   {
+    "ru": "Гриневичи",
+    "be": "Грынявічы",
+    "en": "Hryniavičy",
+    "site": "hryniavicy",
+    "y1894": "34",
+    "asIs": "Hryniewicze",
+    "lat": 53.001727,
+    "lng": 24.467189,
+    "km": 9.8
+   },
+   {
+    "ru": "Грущаны",
+    "be": "Грушчаны",
+    "en": "Hruščany",
+    "site": "hruscany",
+    "y1894": "11",
+    "asIs": "Wieś Hruszczany",
+    "lat": 52.994025,
+    "lng": 24.366236,
+    "km": 6.4
+   },
+   {
+    "ru": "Дзержинско",
+    "be": "Дзержынско",
+    "en": "Dzieržynsko",
+    "site": "dzierzynsko",
+    "y1894": "1",
+    "asIs": "Majątek Dzierżynsko",
+    "unsure": true
+   },
+   {
+    "ru": "Лопеница",
+    "be": "Лёпеніца",
+    "en": "Lopienica",
+    "site": "lopienica",
+    "y1894": "14",
+    "asIs": "Majątek Łopienica; Folwark Łopienica",
+    "unsure": true
+   },
+   {
+    "ru": "Борки",
+    "be": "Боркі",
+    "en": "Borki",
+    "site": "borki",
+    "y1894": "6",
+    "asIs": "Wieś Borki",
+    "lat": 52.791104,
+    "lng": 24.155121,
+    "unsure": true,
+    "km": 21.5
+   },
+   {
+    "ru": "Шамбелино",
+    "be": "Шамбэліно",
+    "en": "Šambelino",
+    "site": "sambelino",
+    "y1894": "55",
+    "asIs": "Szambelino okolica",
+    "unsure": true
+   },
+   {
+    "ru": "Каменица",
+    "be": "Камяніца",
+    "en": "Kamianica",
+    "site": "kamianica",
+    "y1894": "23",
+    "asIs": "Wieś Kamienica",
+    "lat": 53.020531,
+    "lng": 24.497881,
+    "km": 12.8
+   },
+   {
+    "ru": "Демидовичи",
+    "be": "Дзямідавічы",
+    "en": "Dziamidavičy",
+    "site": "dziamidavicy-porazava",
+    "y1894": "9",
+    "asIs": "Wieś Dziemidowicze",
+    "lat": 53.004742,
+    "lng": 24.456079,
+    "km": 9.6
+   },
+   {
+    "ru": "Геруцёво",
+    "be": "Ґеруцёво",
+    "en": "Gieruciovo",
+    "site": "gieruciovo",
+    "y1894": "63",
+    "asIs": "Majątek Gieruciowo; Wieś Gieruciowo",
+    "unsure": true
+   },
+   {
+    "ru": "Толлочманы",
+    "be": "Тольлёчманы",
+    "en": "Tolločmany",
+    "site": "tollocmany",
+    "y1894": "17",
+    "asIs": "Folwark Tołłoczmany",
+    "unsure": true
+   },
+   {
+    "ru": "Полуянка",
+    "be": "Полюянка",
+    "en": "Polujanka",
+    "site": "polujanka",
+    "y1894": "2",
+    "asIs": "Wieś Połujanka",
+    "unsure": true
+   },
+   {
+    "ru": "Масушино",
+    "be": "Масушыно",
+    "en": "Masušyno",
+    "site": "masusyno",
+    "y1894": "26",
+    "asIs": "Majątek Masuszyno; Folwarek Masuszyno",
+    "unsure": true
+   },
+   {
+    "ru": "Машушино",
+    "be": "Машушыно",
+    "en": "Mašušyno",
+    "site": "masusyno-porazava",
+    "y1894": "19",
+    "asIs": "Wieś Maszuszyno",
+    "unsure": true
+   },
+   {
+    "ru": "Подчернейки",
+    "be": "Падчарнейкі",
+    "en": "Padčarniejki",
+    "site": "padcarniejki",
+    "y1894": "14",
+    "asIs": "Wieś Poczerniejki",
+    "lat": 52.919991,
+    "lng": 24.54668,
+    "km": 12.2
+   },
+   {
+    "ru": "Краски",
+    "be": "Краскі",
+    "en": "Kraski",
+    "site": "kraski",
+    "y1894": "16",
+    "asIs": "Majątek Kraski",
+    "lat": 52.959235,
+    "lng": 24.561751,
+    "km": 13.2
+   },
+   {
+    "ru": "Дзерени",
+    "be": "Дзерэні",
+    "en": "Dziereni",
+    "site": "dziereni",
+    "y1894": "20",
+    "asIs": "Wieś Dziereni",
+    "unsure": true
+   },
+   {
+    "ru": "Савани",
+    "be": "Савані",
+    "en": "Savani",
+    "site": "savani",
+    "y1894": "9",
+    "asIs": "Wieś Sawonie",
+    "lat": 52.946453,
+    "lng": 24.506471,
+    "km": 9.4
+   },
+   {
+    "ru": "Кулевичи",
+    "be": "Кулявічы",
+    "en": "Kulavičy",
+    "site": "kulavicy",
+    "y1894": "1",
+    "asIs": "Wieś Kulewicze",
+    "lat": 52.928879,
+    "lng": 24.479601,
+    "km": 7.6
+   },
+   {
+    "ru": "Череховичи",
+    "be": "Чэрэховічэ",
+    "en": "Čerechoviče",
+    "site": "cerechovice",
+    "y1894": "9",
+    "asIs": "Wieś Czerechowicze",
+    "unsure": true
+   },
+   {
+    "ru": "Новики",
+    "be": "Новікі",
+    "en": "Noviki",
+    "site": "noviki",
+    "y1894": "20",
+    "asIs": "Wieś Nowiki",
+    "unsure": true
+   },
+   {
+    "ru": "Янополь",
+    "be": "Янаполь",
+    "en": "Janapol",
+    "site": "janapol",
+    "y1894": "24",
+    "asIs": "Folwark Janopol",
+    "lat": 52.90097,
+    "lng": 24.544571,
+    "km": 12.5
+   },
+   {
+    "ru": "Михалки",
+    "be": "Міхалькі",
+    "en": "Michalki",
+    "site": "michalki",
+    "y1894": "0",
+    "asIs": "Folwark Michałki",
+    "unsure": true
+   },
+   {
+    "ru": "Верещаки",
+    "be": "Верэшчакі",
+    "en": "Viereščaki",
+    "site": "vierescaki",
+    "y1894": "28",
+    "asIs": "Wieś Wiereszczaki",
+    "unsure": true
+   },
+   {
+    "ru": "Груск",
+    "be": "Груск",
+    "en": "Hrusk",
+    "site": "hrusk",
+    "y1894": "10",
+    "asIs": "Wieś Hrusk",
+    "lat": 52.877463,
+    "lng": 24.599413,
+    "unsure": true,
+    "km": 16.9
+   },
+   {
+    "ru": "Лысково",
+    "be": "Лыскава",
+    "en": "Łyskava",
+    "site": "lyskava",
+    "y1894": "102",
+    "asIs": "Miasteczko Łysków",
+    "lat": 52.855042,
+    "lng": 24.615004,
+    "unsure": true,
+    "km": 18.9
+   },
+   {
+    "ru": "Богуденки",
+    "be": "Багудзенкі",
+    "en": "Bahudzienki",
+    "site": "bahudzienki",
+    "y1894": "16",
+    "asIs": "Majątek Bogudzięki",
+    "lat": 52.946866,
+    "lng": 24.37649,
+    "km": 1.3
+   },
+   {
+    "ru": "Городзище",
+    "be": "Городзішчэ",
+    "en": "Horodzišče",
+    "site": "horodzisce",
+    "y1894": "1",
+    "asIs": "Horodziszcze uroczysko",
+    "unsure": true
+   },
+   {
+    "ru": "Александрово",
+    "be": "Александрово",
+    "en": "Aleksandrovo",
+    "site": "aleksandrovo",
+    "y1894": "2",
+    "asIs": "Majątek Aleksandrowo",
+    "unsure": true
+   },
+   {
+    "ru": "Калиновщизна",
+    "be": "Каліновшчызна",
+    "en": "Kalinovščyzna",
+    "site": "kalinovscyzna",
+    "y1894": "8",
+    "asIs": "Kalinowszczyzna uroczysko",
+    "unsure": true
+   },
+   {
+    "ru": "Белавщизна",
+    "be": "Белявшчызна",
+    "en": "Bielavščyzna",
+    "site": "bielavscyzna",
+    "y1894": "8",
+    "asIs": "Folwark Bielawszczyzna",
+    "unsure": true
+   },
+   {
+    "ru": "Виляново",
+    "be": "Вільйаново",
+    "en": "Viljanovo",
+    "site": "viljanovo",
+    "y1894": "1",
+    "asIs": "Wieś Wiljanowo",
+    "unsure": true
+   },
+   {
+    "ru": "Поблесе",
+    "be": "Поблесе",
+    "en": "Poblesie",
+    "site": "poblesie",
+    "y1894": "20",
+    "asIs": "Folwark Poblesie",
+    "unsure": true
+   },
+   {
+    "ru": "Головчицы",
+    "be": "Галоўчыцы",
+    "en": "Hałoŭčycy",
+    "site": "haloucycy",
+    "y1894": "5",
+    "asIs": "Wieś Hołowczyce",
+    "lat": 52.947845,
+    "lng": 24.686815,
+    "unsure": true,
+    "km": 21.4
+   },
+   {
+    "ru": "Лубянка",
+    "be": "Лубянка",
+    "en": "Łubianka",
+    "site": "lubianka",
+    "y1894": "11",
+    "asIs": "Majątek Łubianka",
+    "lat": 52.817719,
+    "lng": 24.564569,
+    "unsure": true,
+    "km": 18.7
+   },
+   {
+    "ru": "Кописко",
+    "be": "Копіско",
+    "en": "Kopisko",
+    "site": "kopisko",
+    "y1894": "44",
+    "asIs": "Wieś Kopisko",
+    "unsure": true
+   },
+   {
+    "ru": "Гайки",
+    "be": "Гайкі",
+    "en": "Hajki",
+    "site": "hajki",
+    "y1894": "9",
+    "asIs": "Folwark Hajki",
+    "unsure": true
+   },
+   {
+    "ru": "Хоровщизна",
+    "be": "Хоровшчызна",
+    "en": "Chorovščyzna",
+    "site": "chorovscyzna",
+    "y1894": "12",
+    "asIs": "Majatek Chorowszczyzna",
+    "unsure": true
+   },
+   {
+    "ru": "Хорошевичи",
+    "be": "Хорошэвічэ",
+    "en": "Choroševiče",
+    "site": "chorosevice",
+    "y1894": "21",
+    "asIs": "Majątek Choroszewicze; Choroszewicze",
+    "unsure": true
+   },
+   {
+    "ru": "Гута",
+    "be": "Гута",
+    "en": "Huta",
+    "site": "huta",
+    "y1894": "7",
+    "asIs": "Huta Uroczysko",
+    "lat": 52.778397,
+    "lng": 24.608004,
+    "unsure": true,
+    "km": 23.9
+   },
+   {
+    "ru": "Антупово",
+    "be": "Антупово",
+    "en": "Antupovo",
+    "site": "antupovo",
+    "y1894": "8",
+    "asIs": "Folwarek Antupowo",
+    "unsure": true
+   },
+   {
+    "ru": "Лески",
+    "be": "Лескі",
+    "en": "Leski",
+    "site": "leski",
+    "y1894": "11",
+    "asIs": "Folwarek Leski",
+    "unsure": true
+   },
+   {
+    "ru": "Брыгибово",
+    "be": "Брыґібово",
+    "en": "Brygibovo",
+    "site": "brygibovo",
+    "y1894": "7",
+    "asIs": "Folwarek Brygibowo",
+    "unsure": true
+   },
+   {
+    "ru": "Грыщеновичи",
+    "be": "Грышчэновічэ",
+    "en": "Hryščenoviče",
+    "site": "hryscenovice",
+    "y1894": "5",
+    "asIs": "Wieś Hryszczenowicze",
+    "unsure": true
+   },
+   {
+    "ru": "Масушин",
+    "be": "Масушын",
+    "en": "Masušyn",
+    "site": "masusyn",
+    "y1894": "2",
+    "asIs": "Majątek Masuszyn",
+    "unsure": true
+   },
+   {
+    "ru": "Адамково",
+    "be": "Адамково",
+    "en": "Adamkovo",
+    "site": "adamkovo",
+    "y1894": "8",
+    "asIs": "Folwarek Adamkowo",
+    "unsure": true
+   },
+   {
+    "ru": "Бойбородки",
+    "be": "Бойбородкі",
+    "en": "Bojborodki",
+    "site": "bojborodki",
+    "y1894": "15",
+    "asIs": "Majątek Bojborodki",
+    "unsure": true
+   },
+   {
+    "ru": "Голышки",
+    "be": "Галышкі",
+    "en": "Hałyški",
+    "site": "halyski",
+    "y1894": "7",
+    "asIs": "Wieś Hołyszki",
+    "lat": 53.00955,
+    "lng": 24.60586,
+    "unsure": true,
+    "km": 17.9
+   },
+   {
+    "ru": "Губчицы",
+    "be": "Губчыцы",
+    "en": "Hubčycy",
+    "site": "hubcycy",
+    "y1894": "41",
+    "asIs": "Wieś Hubczyce",
+    "lat": 52.974277,
+    "lng": 24.56626,
+    "km": 13.9
+   },
+   {
+    "ru": "Конюхи",
+    "be": "Канюхі",
+    "en": "Kaniuchi",
+    "site": "kaniuchi",
+    "y1894": "28",
+    "asIs": "Majątek Koniuchi",
+    "lat": 53.004475,
+    "lng": 24.651215,
+    "unsure": true,
+    "km": 20.4
+   },
+   {
+    "ru": "Побороск",
+    "be": "Побороск",
+    "en": "Poborosk",
+    "site": "poborosk",
+    "y1894": "72",
+    "asIs": "Majątek Poborosk; Wieś Poborosk",
+    "unsure": true
+   },
+   {
+    "ru": "Михалино",
+    "be": "Міхаліно",
+    "en": "Michalino",
+    "site": "michalino",
+    "y1894": "2",
+    "asIs": "Majątek Michalino",
+    "unsure": true
+   },
+   {
+    "ru": "Колодзево",
+    "be": "Колёдзево",
+    "en": "Kolodzievo",
+    "site": "kolodzievo",
+    "y1894": "2",
+    "asIs": "Kołodziewo",
+    "unsure": true
+   }
+  ]
+ }
 }

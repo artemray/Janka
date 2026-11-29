@@ -1,0 +1,23 @@
+{
+ "id": "bahrycouscyna-stankava",
+ "name": {
+  "ru": "Багрицовщина",
+  "be": "Багрыцоўшчына",
+  "en": "Bahrycoŭščyna"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "stankava",
+ "alt": "Багрицовщина Багрыцоўшчына Bahrycoŭščyna Багрицевщина",
+ "docs": [],
+ "lat": 53.636532,
+ "lng": 27.240695,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

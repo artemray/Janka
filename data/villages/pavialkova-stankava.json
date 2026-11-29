@@ -1,0 +1,23 @@
+{
+ "id": "pavialkova-stankava",
+ "name": {
+  "ru": "Павелково",
+  "be": "Павялкова",
+  "en": "Paviałkova"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "stankava",
+ "alt": "Павелково Павялкова Paviałkova Павлово (Павелково?) Палково",
+ "docs": [],
+ "lat": 53.755335,
+ "lng": 27.294964,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

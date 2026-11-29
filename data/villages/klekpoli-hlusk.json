@@ -1,0 +1,23 @@
+{
+ "id": "klekpoli-hlusk",
+ "name": {
+  "ru": "Клекполи",
+  "be": "Клекполі",
+  "en": "Klekpoli"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Клекполи Клекполі Klekpoli Фольварк Клекполи",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

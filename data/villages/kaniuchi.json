@@ -1,0 +1,23 @@
+{
+ "id": "kaniuchi",
+ "name": {
+  "ru": "Конюхи",
+  "be": "Канюхі",
+  "en": "Kaniuchi"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Конюхи Канюхі Kaniuchi Koniuchi Majątek Koniuchi",
+ "docs": [],
+ "lat": 53.004475,
+ "lng": 24.651215,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

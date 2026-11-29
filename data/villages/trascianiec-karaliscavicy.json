@@ -1,0 +1,23 @@
+{
+ "id": "trascianiec-karaliscavicy",
+ "name": {
+  "ru": "Тростенец",
+  "be": "Трасцянец",
+  "en": "Trascianiec"
+ },
+ "kind": {
+  "ru": "фольварок",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Тростенец Трасцянец Trascianiec Фольв[аркъ] Трестенецъ Застѣн[окъ] Трестенецъ Имение Тростенецъ",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

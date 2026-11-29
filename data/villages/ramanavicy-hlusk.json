@@ -1,0 +1,23 @@
+{
+ "id": "ramanavicy-hlusk",
+ "name": {
+  "ru": "Романовичи",
+  "be": "Раманавічы",
+  "en": "Ramanavičy"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Романовичи Раманавічы Ramanavičy Застенок Романовичи",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

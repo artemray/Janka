@@ -1,0 +1,23 @@
+{
+ "id": "dancev-hlusk",
+ "name": {
+  "ru": "Данчев",
+  "be": "Данчэв",
+  "en": "Dančev"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Данчев Данчэв Dančev Фольв. Данчев",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

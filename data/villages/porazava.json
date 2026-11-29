@@ -1,0 +1,23 @@
+{
+ "id": "porazava",
+ "name": {
+  "ru": "Порозово",
+  "be": "Поразава",
+  "en": "Porazava"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Порозово Поразава Porazava Porozowo Miasto Porozowo, Plebania Miasto Porozowo, Szpital Miasto Porozowo, ul. Subotka Miasto Porozowo, ul. Nowodworska Miasto Porozowo, ul. Kropiwnicka Miasto Porozowo, ul. Cerkiewna Miasto Porozowo, ul. Hornostajewicka",
+ "docs": [],
+ "lat": 52.936696,
+ "lng": 24.363414,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

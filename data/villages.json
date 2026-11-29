@@ -16268,7 +16268,7 @@
   },
   "lat": 53.82923,
   "lng": 27.558,
-  "parish": null,
+  "parish": "karaliscavicy-kasciol",
   "revisions": [
    {
     "key": "ani-ANI-0301-kaladzicy",
@@ -17189,7 +17189,7 @@
   },
   "lat": 53.8524,
   "lng": 27.57766,
-  "parish": null,
+  "parish": "karaliscavicy-kasciol",
   "revisions": [
    {
     "key": "ani-ANI-0360-losyca",
@@ -18302,7 +18302,7 @@
   },
   "lat": 53.83904,
   "lng": 27.60866,
-  "parish": null,
+  "parish": "karaliscavicy-kasciol",
   "revisions": [
    {
     "key": "ani-ANI-0423-karziuki",
@@ -22780,7 +22780,7 @@
   },
   "lat": 53.799377,
   "lng": 27.690208,
-  "parish": null,
+  "parish": "karaliscavicy-kasciol",
   "revisions": [
    {
     "key": "per-136-1-41749",
@@ -27286,6 +27286,4481 @@
    "ru": "Бобруйский уезд, Минская губерния",
    "be": "Бабруйскі павет, Мінская губерня",
    "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "falvarak-ejsmanta-hlusk",
+  "name": {
+   "ru": "Фольварк Эйсмонта",
+   "be": "Фальварак Эйсманта",
+   "en": "Falvarak Ejsmanta"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Фольварк Эйсмонта Фальварак Эйсманта Falvarak Ejsmanta",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "cehielnia-hlusk",
+  "name": {
+   "ru": "Цегельня",
+   "be": "Цэгельня",
+   "en": "Cehielnia"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Цегельня Цэгельня Cehielnia Фольварк Цегельня",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "makrany-hlusk",
+  "name": {
+   "ru": "Мокраны",
+   "be": "Макраны",
+   "en": "Makrany"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Мокраны Макраны Makrany Застенок Мокраны",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "falvarak-uminskich-hlusk",
+  "name": {
+   "ru": "Фольварк Уминских",
+   "be": "Фальварак Умінскіх",
+   "en": "Falvarak Uminskich"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Фольварк Уминских Фальварак Умінскіх Falvarak Uminskich",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "klekpoli-hlusk",
+  "name": {
+   "ru": "Клекполи",
+   "be": "Клекполі",
+   "en": "Klekpoli"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Клекполи Клекполі Klekpoli Фольварк Клекполи",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "kamaha-hlusk",
+  "name": {
+   "ru": "Камога",
+   "be": "Камага",
+   "en": "Kamaha"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Камога Камага Kamaha Имение Камога",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "scuki-hlusk",
+  "name": {
+   "ru": "Щуки",
+   "be": "Шчукі",
+   "en": "Ščuki"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Щуки Шчукі Ščuki Фоль: Щуки",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "za-dambrava-hlusk",
+  "name": {
+   "ru": "За Домброва",
+   "be": "За Дамбрава",
+   "en": "Za Dambrava"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "За Домброва За Дамбрава Za Dambrava",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "jurechuuka-hlusk",
+  "name": {
+   "ru": "Юрехувка",
+   "be": "Юрэхуўка",
+   "en": "Jurechuŭka"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Юрехувка Юрэхуўка Jurechuŭka",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "surpija-bareckich-hlusk",
+  "name": {
+   "ru": "Шурпия Борецких",
+   "be": "Шурпія Барэцкіх",
+   "en": "Šurpija Bareckich"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Шурпия Борецких Шурпія Барэцкіх Šurpija Bareckich",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "falvarak-abuchavica-hlusk",
+  "name": {
+   "ru": "Фольварк Обуховича",
+   "be": "Фальварак Абухавіча",
+   "en": "Falvarak Abuchaviča"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Фольварк Обуховича Фальварак Абухавіча Falvarak Abuchaviča Фоль: Обуховича",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zarudzje-hlusk",
+  "name": {
+   "ru": "Зарудье",
+   "be": "Зарудзье",
+   "en": "Zarudźje"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Зарудье Зарудзье Zarudźje Фоль: Зарудье",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "palanki-hlusk",
+  "name": {
+   "ru": "Полянки",
+   "be": "Палянкі",
+   "en": "Palanki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Полянки Палянкі Palanki",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zabuzki-hlusk",
+  "name": {
+   "ru": "Забузки",
+   "be": "Забузкі",
+   "en": "Zabuzki"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Забузки Забузкі Zabuzki Имение Забузки",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "buda-hrycykavoj-hlusk",
+  "name": {
+   "ru": "Буда Грициковой",
+   "be": "Буда Грыцыкавой",
+   "en": "Buda Hrycykavoj"
+  },
+  "kind": {
+   "ru": "буда",
+   "be": "буда",
+   "en": "buda"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Буда Грициковой Буда Грыцыкавой Buda Hrycykavoj Буда Грициковой на шос.",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "dancev-hlusk",
+  "name": {
+   "ru": "Данчев",
+   "be": "Данчэв",
+   "en": "Dančev"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Данчев Данчэв Dančev Фольв. Данчев",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "sieliscie-hlusk",
+  "name": {
+   "ru": "Селище",
+   "be": "Селішче",
+   "en": "Sieliščie"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Селище Селішче Sieliščie Застенок Селище",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "mlynok-hrycenko-hlusk",
+  "name": {
+   "ru": "Млынок Грыценко",
+   "be": "Млынок Грыцэнко",
+   "en": "Młynok Hrycenko"
+  },
+  "kind": {
+   "ru": "мельница",
+   "be": "млын",
+   "en": "mill"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Млынок Грыценко Млынок Грыцэнко Młynok Hrycenko",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "haradok-hlusk",
+  "name": {
+   "ru": "Городок",
+   "be": "Гарадок",
+   "en": "Haradok"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Городок Гарадок Haradok",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "dambrava-hlusk",
+  "name": {
+   "ru": "Домброва",
+   "be": "Дамбрава",
+   "en": "Dambrava"
+  },
+  "kind": {
+   "ru": "околица",
+   "be": "ваколіца",
+   "en": "okolica"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Домброва Дамбрава Dambrava Околица Домброва",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "mikavicy-hlusk",
+  "name": {
+   "ru": "Миковичи",
+   "be": "Мікавічы",
+   "en": "Mikavičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Миковичи Мікавічы Mikavičy Застенок Миковичи",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "pajitavicy-hlusk",
+  "name": {
+   "ru": "Паитовичи",
+   "be": "Паітавічы",
+   "en": "Pajitavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Паитовичи Паітавічы Pajitavičy Деревня Паитовичи",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "kauhary-hlusk",
+  "name": {
+   "ru": "Коугары",
+   "be": "Каугары",
+   "en": "Kauhary"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Коугары Каугары Kauhary Фольварок Коугары",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "huda-hlusk",
+  "name": {
+   "ru": "Гуда",
+   "be": "Гуда",
+   "en": "Huda"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Гуда Huda Фольварок Гуда",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "palahzevicy-hlusk",
+  "name": {
+   "ru": "Пологжевичи",
+   "be": "Палагжэвічы",
+   "en": "Pałahževičy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Пологжевичи Палагжэвічы Pałahževičy Имение Пологжевичи",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "mascyscie-hlusk",
+  "name": {
+   "ru": "Мощище",
+   "be": "Машчышче",
+   "en": "Maščyščie"
+  },
+  "kind": {
+   "ru": "околица",
+   "be": "ваколіца",
+   "en": "okolica"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Мощище Машчышче Maščyščie Околица Мощище",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "makaviscie-hlusk",
+  "name": {
+   "ru": "Маковище",
+   "be": "Макавішче",
+   "en": "Makaviščie"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Маковище Макавішче Makaviščie Застенок Маковище",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "nabirov-hlusk",
+  "name": {
+   "ru": "Набиров",
+   "be": "Набіров",
+   "en": "Nabirov"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Набиров Набіров Nabirov Имение Набиров",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "irvan-hlusk",
+  "name": {
+   "ru": "Ирван",
+   "be": "Ірван",
+   "en": "Irvan"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ирван Ірван Irvan Застенок Ирван",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "falvarak-daraskievic-hlusk",
+  "name": {
+   "ru": "Фольварк Дорошкевич",
+   "be": "Фальварак Дарашкевіч",
+   "en": "Falvarak Daraškievič"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Фольварк Дорошкевич Фальварак Дарашкевіч Falvarak Daraškievič Фольварок Дорошкевич",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "frastavicy-hlusk",
+  "name": {
+   "ru": "Фрастовичи",
+   "be": "Фраставічы",
+   "en": "Frastavičy"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Фрастовичи Фраставічы Frastavičy Фольварок Фрастовичи",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "vietavo-hlusk",
+  "name": {
+   "ru": "Ветово",
+   "be": "Ветаво",
+   "en": "Vietavo"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ветово Ветаво Vietavo Застенок Ветово",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "ramanavicy-hlusk",
+  "name": {
+   "ru": "Романовичи",
+   "be": "Раманавічы",
+   "en": "Ramanavičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Романовичи Раманавічы Ramanavičy Застенок Романовичи",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "ciehasna-hlusk",
+  "name": {
+   "ru": "Тегосна",
+   "be": "Цегасна",
+   "en": "Ciehasna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Тегосна Цегасна Ciehasna Застенок Тегосна",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "krapiuno-hlusk",
+  "name": {
+   "ru": "Кропивно",
+   "be": "Крапіўно",
+   "en": "Krapiŭno"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кропивно Крапіўно Krapiŭno Деревня Кропивно",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "susna-hlusk",
+  "name": {
+   "ru": "Сушна",
+   "be": "Сушна",
+   "en": "Sušna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Сушна Sušna Застенок Сушна",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "za-dabrava-hlusk",
+  "name": {
+   "ru": "За Доброва",
+   "be": "За Дабрава",
+   "en": "Za Dabrava"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "За Доброва За Дабрава Za Dabrava",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "raviena-hlusk",
+  "name": {
+   "ru": "Равена",
+   "be": "Равена",
+   "en": "Raviena"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Равена Raviena Застенок Равена",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zaulki-hlusk",
+  "name": {
+   "ru": "Жаулки",
+   "be": "Жаулкі",
+   "en": "Žaułki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Жаулки Жаулкі Žaułki Застенок Жаулки",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "dziereucy-hlusk",
+  "name": {
+   "ru": "Деревцы",
+   "be": "Дзерэўцы",
+   "en": "Dziereŭcy"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Деревцы Дзерэўцы Dziereŭcy Фольварок Деревцы",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "streki-hlusk",
+  "name": {
+   "ru": "Стреки",
+   "be": "Стрэкі",
+   "en": "Streki"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Стреки Стрэкі Streki Фольварок Стреки",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "turyki-hlusk",
+  "name": {
+   "ru": "Турики",
+   "be": "Турыкі",
+   "en": "Turyki"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "hlusk-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Турики Турыкі Turyki Имение Турики",
+  "manual": true,
+  "region": {
+   "ru": "Бобруйский уезд, Минская губерния",
+   "be": "Бабруйскі павет, Мінская губерня",
+   "en": "Babrujsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "lysouscyna",
+  "name": {
+   "ru": "Лысовщина",
+   "be": "Лысоўшчына",
+   "en": "Łysoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.743832,
+  "lng": 27.754129,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лысовщина Лысоўшчына Łysoŭščyna Деревня Лысовщина",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "maculiscy",
+  "name": {
+   "ru": "Мачулищи",
+   "be": "Мачулішчы",
+   "en": "Mačuliščy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.781079,
+  "lng": 27.593869,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Мачулищи Мачулішчы Mačuliščy Деревня Мачулищи",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "sinialo",
+  "name": {
+   "ru": "Синило",
+   "be": "Сіняло",
+   "en": "Siniało"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.782459,
+  "lng": 27.736511,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Синило Сіняло Siniało Деревня Синило",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "izabielin",
+  "name": {
+   "ru": "Изабелин",
+   "be": "Ізабелін",
+   "en": "Izabielin"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Изабелин Ізабелін Izabielin Деревня Изабелинъ Фольвар[окъ] Изабелинъ",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "las",
+  "name": {
+   "ru": "Лаш",
+   "be": "Лаш",
+   "en": "Łaš"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лаш Łaš Застѣнокъ Лаш",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "jachimau",
+  "name": {
+   "ru": "Иохимов",
+   "be": "Яхімаў",
+   "en": "Jachimaŭ"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Иохимов Яхімаў Jachimaŭ Имѣніе Іохимовъ",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "hruda",
+  "name": {
+   "ru": "Груда",
+   "be": "Груда",
+   "en": "Hruda"
+  },
+  "kind": {
+   "ru": "фольварок",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Груда Hruda Фол[ьварокъ] Груда",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "apcak",
+  "name": {
+   "ru": "Обчак",
+   "be": "Апчак",
+   "en": "Apčak"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 53.81631,
+  "lng": 27.810934,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Обчак Апчак Apčak Сѣло Обчакъ Имѣніе Обчакъ",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "dubniaki",
+  "name": {
+   "ru": "Дубняки",
+   "be": "Дубнякі",
+   "en": "Dubniaki"
+  },
+  "kind": {
+   "ru": "околица",
+   "be": "ваколіца",
+   "en": "okolica"
+  },
+  "lat": 53.863183,
+  "lng": 27.778217,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дубняки Дубнякі Dubniaki Околица Дубняки",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "slabodka-karaliscavicy",
+  "name": {
+   "ru": "Слободка",
+   "be": "Слабодка",
+   "en": "Słabodka"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 53.79524,
+  "lng": 27.35656,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Слободка Слабодка Słabodka",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "trascianiec-karaliscavicy",
+  "name": {
+   "ru": "Тростенец",
+   "be": "Трасцянец",
+   "en": "Trascianiec"
+  },
+  "kind": {
+   "ru": "фольварок",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Тростенец Трасцянец Trascianiec Фольв[аркъ] Трестенецъ Застѣн[окъ] Трестенецъ Имение Тростенецъ",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "michanau",
+  "name": {
+   "ru": "Миханов",
+   "be": "Міханаў",
+   "en": "Michanaŭ"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Миханов Міханаў Michanaŭ Застенок Миханов",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "jelnica",
+  "name": {
+   "ru": "Ельница",
+   "be": "Ельніца",
+   "en": "Jelnica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.818264,
+  "lng": 27.722308,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ельница Ельніца Jelnica Ельницы Деревня Ельницы",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "halenava",
+  "name": {
+   "ru": "Голеново",
+   "be": "Галенава",
+   "en": "Halenava"
+  },
+  "kind": {
+   "ru": "фольварок",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Голеново Галенава Halenava Фол[ьварок] Голеново",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "sabany",
+  "name": {
+   "ru": "Шабаны",
+   "be": "Шабаны",
+   "en": "Šabany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.82541,
+  "lng": 27.666631,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Шабаны Šabany Дер[евня] Шабаны",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "sadalin",
+  "name": {
+   "ru": "Содалин",
+   "be": "Садалін",
+   "en": "Sadalin"
+  },
+  "kind": {
+   "ru": "фольварок",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Содалин Садалін Sadalin Фол[ьварок] Содалинъ",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "novy-dvor",
+  "name": {
+   "ru": "Новый Двор",
+   "be": "Новы Двор",
+   "en": "Novy Dvor"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.815627,
+  "lng": 27.652052,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Новый Двор Новы Двор Novy Dvor Имение Новый Дворъ",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zacissa",
+  "name": {
+   "ru": "Затишье",
+   "be": "Зацішша",
+   "en": "Zacišša"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Затишье Зацішша Zacišša Застенокъ Затишье",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "kalinina",
+  "name": {
+   "ru": "Калинино",
+   "be": "Калініна",
+   "en": "Kalinina"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.738605,
+  "lng": 27.55351,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Калинино Калініна Kalinina Игнатичи Имение Игнатичи",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "alaksiejeuka",
+  "name": {
+   "ru": "Алексеевка",
+   "be": "Аляксееўка",
+   "en": "Alaksiejeŭka"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": 53.729544,
+  "lng": 27.665311,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Алексеевка Аляксееўка Alaksiejeŭka Застенокъ Алексеевка",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "pierukul",
+  "name": {
+   "ru": "Перукуль",
+   "be": "Перукуль",
+   "en": "Pierukul"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Перукуль Pierukul Застенокъ Перукуль(?)",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "alaksandrau",
+  "name": {
+   "ru": "Александров",
+   "be": "Аляксандраў",
+   "en": "Alaksandraŭ"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Александров Аляксандраў Alaksandraŭ Застенокъ Александровъ",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "plabancy",
+  "name": {
+   "ru": "Плебанцы",
+   "be": "Плябанцы",
+   "en": "Plabancy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.750271,
+  "lng": 27.593714,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Плебанцы Плябанцы Plabancy Дерев. Плебанцы",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "dzierhaji",
+  "name": {
+   "ru": "Дергаи",
+   "be": "Дзергаі",
+   "en": "Dzierhaji"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.764156,
+  "lng": 27.604576,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дергаи Дзергаі Dzierhaji Дерев. Дергаи",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "hatava-karaliscavicy",
+  "name": {
+   "ru": "Гатово",
+   "be": "Гатава",
+   "en": "Hatava"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 53.784599,
+  "lng": 27.641859,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Гатово Гатава Hatava Гатов Гатовъ",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "ciahielnia-ciehielnia",
+  "name": {
+   "ru": "Цыгельня",
+   "be": "Цягельня (Цегельня)",
+   "en": "Ciahielnia (Ciehielnia)"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Цыгельня Цягельня (Цегельня) Ciahielnia (Ciehielnia)",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "sierafinau",
+  "name": {
+   "ru": "Сарафинов",
+   "be": "Серафінаў",
+   "en": "Sierafinaŭ"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Сарафинов Серафінаў Sierafinaŭ Сарафиновъ",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "skula",
+  "name": {
+   "ru": "Скула",
+   "be": "Скула",
+   "en": "Skuła"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Скула Skuła",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "kalita",
+  "name": {
+   "ru": "Калита",
+   "be": "Каліта",
+   "en": "Kalita"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 53.83498,
+  "lng": 27.89506,
+  "parish": "karaliscavicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Калита Каліта Kalita",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "porazava",
+  "name": {
+   "ru": "Порозово",
+   "be": "Поразава",
+   "en": "Porazava"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 52.936696,
+  "lng": 24.363414,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Порозово Поразава Porazava Porozowo Miasto Porozowo, Plebania Miasto Porozowo, Szpital Miasto Porozowo, ul. Subotka Miasto Porozowo, ul. Nowodworska Miasto Porozowo, ul. Kropiwnicka Miasto Porozowo, ul. Cerkiewna Miasto Porozowo, ul. Hornostajewicka",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "zapolicy",
+  "name": {
+   "ru": "Заполичи",
+   "be": "Заполічы",
+   "en": "Zapoličy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.928009,
+  "lng": 24.36725,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Заполичи Заполічы Zapoličy Zapolicze Wieś Zapolicze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "carapki",
+  "name": {
+   "ru": "Черепки",
+   "be": "Чарапкі",
+   "en": "Čarapki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.9226,
+  "lng": 24.3748,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Черепки Чарапкі Čarapki Czerepki Wieś Czerepki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "varonicy",
+  "name": {
+   "ru": "Вороничи",
+   "be": "Варонічы",
+   "en": "Varoničy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.90781,
+  "lng": 24.425489,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Вороничи Варонічы Varoničy Woronicze Wieś Woronicze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "cielaki",
+  "name": {
+   "ru": "Теляки",
+   "be": "Целякі",
+   "en": "Cielaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.918652,
+  "lng": 24.37051,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Теляки Целякі Cielaki Telaki Wieś Telaki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "dzieskaucy-staryja",
+  "name": {
+   "ru": "Дешковцы Старые",
+   "be": "Дзешкаўцы Старыя",
+   "en": "Dzieškaŭcy Staryja"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.9081,
+  "lng": 24.390079,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дешковцы Старые Дзешкаўцы Старыя Dzieškaŭcy Staryja Dzieszkowce Wieś Dzieszkowce",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "ciaraspal",
+  "name": {
+   "ru": "Терасполь",
+   "be": "Цяраспаль",
+   "en": "Ciaraspal"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.863575,
+  "lng": 24.319482,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Терасполь Цяраспаль Ciaraspal Terespol Wieś Terespol",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "novosiolki",
+  "name": {
+   "ru": "Новосёлки",
+   "be": "Новосёлькі",
+   "en": "Novosiolki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Новосёлки Новосёлькі Novosiolki Nowosiołki Wieś Nowosiołki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "michaly",
+  "name": {
+   "ru": "Михалы",
+   "be": "Міхалы",
+   "en": "Michały"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Михалы Міхалы Michały Wieś Michały",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "jalava",
+  "name": {
+   "ru": "Ялово",
+   "be": "Ялава",
+   "en": "Jałava"
+  },
+  "kind": {
+   "ru": "урочище",
+   "be": "урочышча",
+   "en": "tract"
+  },
+  "lat": 52.852952,
+  "lng": 24.269761,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ялово Ялава Jałava Jałowo Jałowo uroczysko",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "ludzvinova",
+  "name": {
+   "ru": "Людвиново",
+   "be": "Людзвінова",
+   "en": "Ludzvinova"
+  },
+  "kind": {
+   "ru": "урочище",
+   "be": "урочышча",
+   "en": "tract"
+  },
+  "lat": 52.793767,
+  "lng": 24.321617,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Людвиново Людзвінова Ludzvinova Ludwinowo Ludwinowo uroczysko",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "bojkavicy",
+  "name": {
+   "ru": "Бойковичи",
+   "be": "Бойкавічы",
+   "en": "Bojkavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.907218,
+  "lng": 24.303154,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Бойковичи Бойкавічы Bojkavičy Bojkiewicze Wieś Bojkiewicze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "studzieniki",
+  "name": {
+   "ru": "Студеники",
+   "be": "Студзенікі",
+   "en": "Studzieniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.901058,
+  "lng": 24.284941,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Студеники Студзенікі Studzieniki Wieś Studzieniki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "pracucicy",
+  "name": {
+   "ru": "Працутичи",
+   "be": "Працуцічы",
+   "en": "Pracucičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.896915,
+  "lng": 24.269741,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Працутичи Працуцічы Pracucičy Pracucicze Wieś Pracucicze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "bajary",
+  "name": {
+   "ru": "Бояры",
+   "be": "Баяры",
+   "en": "Bajary"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.897881,
+  "lng": 24.262791,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Бояры Баяры Bajary Bojary Wieś Bojary",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "cymlevo",
+  "name": {
+   "ru": "Цымлево",
+   "be": "Цымлево",
+   "en": "Cymlevo"
+  },
+  "kind": {
+   "ru": "урочище",
+   "be": "урочышча",
+   "en": "tract"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Цымлево Cymlevo Cymlewo Cymlewo uroczysko",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "janauscyna",
+  "name": {
+   "ru": "Яновщина",
+   "be": "Янаўшчына",
+   "en": "Janaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.908688,
+  "lng": 24.268634,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Яновщина Янаўшчына Janaŭščyna Janowszczyzna Wieś Janowszczyzna",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "bierniki",
+  "name": {
+   "ru": "Берники",
+   "be": "Бернікі",
+   "en": "Bierniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.917358,
+  "lng": 24.24992,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Берники Бернікі Bierniki Wieś Bierniki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "zalesna",
+  "name": {
+   "ru": "Залесна",
+   "be": "Залесна",
+   "en": "Zalesna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Залесна Zalesna",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "kalanaja",
+  "name": {
+   "ru": "Колоная",
+   "be": "Каланая",
+   "en": "Kałanaja"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.946201,
+  "lng": 24.004009,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Колоная Каланая Kałanaja Kołonna Wieś Kołonna",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "surycy",
+  "name": {
+   "ru": "Шуричи",
+   "be": "Шурычы",
+   "en": "Šuryčy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.935058,
+  "lng": 24.263698,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Шуричи Шурычы Šuryčy Szurycze Wieś Szurycze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "krapiunica",
+  "name": {
+   "ru": "Крапивница",
+   "be": "Крапіўніца",
+   "en": "Krapiŭnica"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 52.94878,
+  "lng": 24.292061,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Крапивница Крапіўніца Krapiŭnica Kropiwnica",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "subatka",
+  "name": {
+   "ru": "Суботка",
+   "be": "Субатка",
+   "en": "Subatka"
+  },
+  "kind": {
+   "ru": "урочище",
+   "be": "урочышча",
+   "en": "tract"
+  },
+  "lat": 52.838325,
+  "lng": 24.367992,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Суботка Субатка Subatka Subotka Subotka uroczysko",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "sakolniki",
+  "name": {
+   "ru": "Сокольники",
+   "be": "Сакольнікі",
+   "en": "Sakolniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.959372,
+  "lng": 24.249817,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Сокольники Сакольнікі Sakolniki Sokolniki Wieś Sokolniki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "bobrovniki",
+  "name": {
+   "ru": "Бобровники",
+   "be": "Бобровнікі",
+   "en": "Bobrovniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Бобровники Бобровнікі Bobrovniki Bobrowniki Wieś Bobrowniki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "bobrovnicki",
+  "name": {
+   "ru": "Бобровнички",
+   "be": "Бобровнічкі",
+   "en": "Bobrovnički"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Бобровнички Бобровнічкі Bobrovnički Bobrowniczki Wieś Bobrowniczki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "vierabiejki",
+  "name": {
+   "ru": "Воробейки",
+   "be": "Верабейкі",
+   "en": "Vierabiejki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.998329,
+  "lng": 24.276994,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Воробейки Верабейкі Vierabiejki Wierobiejki Wieś Wierobiejki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "lasavicy",
+  "name": {
+   "ru": "Лашевичи",
+   "be": "Лашавічы",
+   "en": "Łašavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.992573,
+  "lng": 24.226082,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лашевичи Лашавічы Łašavičy Łaszewicze Wieś Łaszewicze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "vilejsy",
+  "name": {
+   "ru": "Вилейши",
+   "be": "Вілейшы",
+   "en": "Vilejšy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.999242,
+  "lng": 24.294391,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Вилейши Вілейшы Vilejšy Wilejsze Wieś Wilejsze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "chrustava",
+  "name": {
+   "ru": "Хрустово",
+   "be": "Хрустава",
+   "en": "Chrustava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.968861,
+  "lng": 24.32897,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Хрустово Хрустава Chrustava Chrustowo Wieś Chrustowo",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "hurcyno",
+  "name": {
+   "ru": "Гурчино",
+   "be": "Гурчыно",
+   "en": "Hurčyno"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Гурчино Гурчыно Hurčyno Hurczyno",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "matasy",
+  "name": {
+   "ru": "Мотоши",
+   "be": "Маташы",
+   "en": "Matašy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.959591,
+  "lng": 24.348763,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Мотоши Маташы Matašy Motosze Wieś Motosze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "kusince",
+  "name": {
+   "ru": "Кусинце",
+   "be": "Кусінцэ",
+   "en": "Kusince"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кусинце Кусінцэ Kusince Wieś Kusince",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "kavali-porazava",
+  "name": {
+   "ru": "Ковали",
+   "be": "Кавалі",
+   "en": "Kavali"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.972365,
+  "lng": 24.389777,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ковали Кавалі Kavali Kowale Wieś Kowale",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "harnastajevicy",
+  "name": {
+   "ru": "Горностаевичи",
+   "be": "Гарнастаевічы",
+   "en": "Harnastajevičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 52.985354,
+  "lng": 24.390496,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Горностаевичи Гарнастаевічы Harnastajevičy Hornostajewicze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "valiskauscyna",
+  "name": {
+   "ru": "Валисковщина",
+   "be": "Валіскаўшчына",
+   "en": "Valiskaŭščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 53.001134,
+  "lng": 24.340431,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Валисковщина Валіскаўшчына Valiskaŭščyna Walickowszczyzna",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "hryniavicy",
+  "name": {
+   "ru": "Гриневичи",
+   "be": "Грынявічы",
+   "en": "Hryniavičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 53.001727,
+  "lng": 24.467189,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Гриневичи Грынявічы Hryniavičy Hryniewicze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "hruscany",
+  "name": {
+   "ru": "Грущаны",
+   "be": "Грушчаны",
+   "en": "Hruščany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.994025,
+  "lng": 24.366236,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Грущаны Грушчаны Hruščany Hruszczany Wieś Hruszczany",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "dzierzynsko",
+  "name": {
+   "ru": "Дзержинско",
+   "be": "Дзержынско",
+   "en": "Dzieržynsko"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дзержинско Дзержынско Dzieržynsko Dzierżynsko Majątek Dzierżynsko",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "lopienica",
+  "name": {
+   "ru": "Лопеница",
+   "be": "Лёпеніца",
+   "en": "Lopienica"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лопеница Лёпеніца Lopienica Łopienica Majątek Łopienica Folwark Łopienica",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "borki",
+  "name": {
+   "ru": "Борки",
+   "be": "Боркі",
+   "en": "Borki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.791104,
+  "lng": 24.155121,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Борки Боркі Borki Wieś Borki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "sambelino",
+  "name": {
+   "ru": "Шамбелино",
+   "be": "Шамбэліно",
+   "en": "Šambelino"
+  },
+  "kind": {
+   "ru": "околица",
+   "be": "ваколіца",
+   "en": "okolica"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Шамбелино Шамбэліно Šambelino Szambelino Szambelino okolica",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "kamianica",
+  "name": {
+   "ru": "Каменица",
+   "be": "Камяніца",
+   "en": "Kamianica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.020531,
+  "lng": 24.497881,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Каменица Камяніца Kamianica Kamienica Wieś Kamienica",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "dziamidavicy-porazava",
+  "name": {
+   "ru": "Демидовичи",
+   "be": "Дзямідавічы",
+   "en": "Dziamidavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.004742,
+  "lng": 24.456079,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Демидовичи Дзямідавічы Dziamidavičy Dziemidowicze Wieś Dziemidowicze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "gieruciovo",
+  "name": {
+   "ru": "Геруцёво",
+   "be": "Ґеруцёво",
+   "en": "Gieruciovo"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Геруцёво Ґеруцёво Gieruciovo Gieruciowo Majątek Gieruciowo Wieś Gieruciowo",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "tollocmany",
+  "name": {
+   "ru": "Толлочманы",
+   "be": "Тольлёчманы",
+   "en": "Tolločmany"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Толлочманы Тольлёчманы Tolločmany Tołłoczmany Folwark Tołłoczmany",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "polujanka",
+  "name": {
+   "ru": "Полуянка",
+   "be": "Полюянка",
+   "en": "Polujanka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Полуянка Полюянка Polujanka Połujanka Wieś Połujanka",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "masusyno",
+  "name": {
+   "ru": "Масушино",
+   "be": "Масушыно",
+   "en": "Masušyno"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Масушино Масушыно Masušyno Masuszyno Majątek Masuszyno Folwarek Masuszyno",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "masusyno-porazava",
+  "name": {
+   "ru": "Машушино",
+   "be": "Машушыно",
+   "en": "Mašušyno"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Машушино Машушыно Mašušyno Maszuszyno Wieś Maszuszyno",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "padcarniejki",
+  "name": {
+   "ru": "Подчернейки",
+   "be": "Падчарнейкі",
+   "en": "Padčarniejki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.919991,
+  "lng": 24.54668,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Подчернейки Падчарнейкі Padčarniejki Poczerniejki Wieś Poczerniejki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "kraski",
+  "name": {
+   "ru": "Краски",
+   "be": "Краскі",
+   "en": "Kraski"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.959235,
+  "lng": 24.561751,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Краски Краскі Kraski Majątek Kraski",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "dziereni",
+  "name": {
+   "ru": "Дзерени",
+   "be": "Дзерэні",
+   "en": "Dziereni"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дзерени Дзерэні Dziereni Wieś Dziereni",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "savani",
+  "name": {
+   "ru": "Савани",
+   "be": "Савані",
+   "en": "Savani"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.946453,
+  "lng": 24.506471,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Савани Савані Savani Sawonie Wieś Sawonie",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "kulavicy",
+  "name": {
+   "ru": "Кулевичи",
+   "be": "Кулявічы",
+   "en": "Kulavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.928879,
+  "lng": 24.479601,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кулевичи Кулявічы Kulavičy Kulewicze Wieś Kulewicze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "cerechovice",
+  "name": {
+   "ru": "Череховичи",
+   "be": "Чэрэховічэ",
+   "en": "Čerechoviče"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Череховичи Чэрэховічэ Čerechoviče Czerechowicze Wieś Czerechowicze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "noviki",
+  "name": {
+   "ru": "Новики",
+   "be": "Новікі",
+   "en": "Noviki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Новики Новікі Noviki Nowiki Wieś Nowiki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "janapol",
+  "name": {
+   "ru": "Янополь",
+   "be": "Янаполь",
+   "en": "Janapol"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": 52.90097,
+  "lng": 24.544571,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Янополь Янаполь Janapol Janopol Folwark Janopol",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "michalki",
+  "name": {
+   "ru": "Михалки",
+   "be": "Міхалькі",
+   "en": "Michalki"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Михалки Міхалькі Michalki Michałki Folwark Michałki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "vierescaki",
+  "name": {
+   "ru": "Верещаки",
+   "be": "Верэшчакі",
+   "en": "Viereščaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Верещаки Верэшчакі Viereščaki Wiereszczaki Wieś Wiereszczaki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "hrusk",
+  "name": {
+   "ru": "Груск",
+   "be": "Груск",
+   "en": "Hrusk"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.877463,
+  "lng": 24.599413,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Груск Hrusk Wieś Hrusk",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "lyskava",
+  "name": {
+   "ru": "Лысково",
+   "be": "Лыскава",
+   "en": "Łyskava"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 52.855042,
+  "lng": 24.615004,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лысково Лыскава Łyskava Łysków Miasteczko Łysków",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "bahudzienki",
+  "name": {
+   "ru": "Богуденки",
+   "be": "Багудзенкі",
+   "en": "Bahudzienki"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.946866,
+  "lng": 24.37649,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Богуденки Багудзенкі Bahudzienki Bogudzięki Majątek Bogudzięki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "horodzisce",
+  "name": {
+   "ru": "Городзище",
+   "be": "Городзішчэ",
+   "en": "Horodzišče"
+  },
+  "kind": {
+   "ru": "урочище",
+   "be": "урочышча",
+   "en": "tract"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Городзище Городзішчэ Horodzišče Horodziszcze Horodziszcze uroczysko",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "aleksandrovo",
+  "name": {
+   "ru": "Александрово",
+   "be": "Александрово",
+   "en": "Aleksandrovo"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Александрово Aleksandrovo Aleksandrowo Majątek Aleksandrowo",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "kalinovscyzna",
+  "name": {
+   "ru": "Калиновщизна",
+   "be": "Каліновшчызна",
+   "en": "Kalinovščyzna"
+  },
+  "kind": {
+   "ru": "урочище",
+   "be": "урочышча",
+   "en": "tract"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Калиновщизна Каліновшчызна Kalinovščyzna Kalinowszczyzna Kalinowszczyzna uroczysko",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "bielavscyzna",
+  "name": {
+   "ru": "Белавщизна",
+   "be": "Белявшчызна",
+   "en": "Bielavščyzna"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Белавщизна Белявшчызна Bielavščyzna Bielawszczyzna Folwark Bielawszczyzna",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "viljanovo",
+  "name": {
+   "ru": "Виляново",
+   "be": "Вільйаново",
+   "en": "Viljanovo"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Виляново Вільйаново Viljanovo Wiljanowo Wieś Wiljanowo",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "poblesie",
+  "name": {
+   "ru": "Поблесе",
+   "be": "Поблесе",
+   "en": "Poblesie"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Поблесе Poblesie Folwark Poblesie",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "haloucycy",
+  "name": {
+   "ru": "Головчицы",
+   "be": "Галоўчыцы",
+   "en": "Hałoŭčycy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.947845,
+  "lng": 24.686815,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Головчицы Галоўчыцы Hałoŭčycy Hołowczyce Wieś Hołowczyce",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "lubianka",
+  "name": {
+   "ru": "Лубянка",
+   "be": "Лубянка",
+   "en": "Łubianka"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 52.817719,
+  "lng": 24.564569,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лубянка Łubianka Majątek Łubianka",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "kopisko",
+  "name": {
+   "ru": "Кописко",
+   "be": "Копіско",
+   "en": "Kopisko"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кописко Копіско Kopisko Wieś Kopisko",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "hajki",
+  "name": {
+   "ru": "Гайки",
+   "be": "Гайкі",
+   "en": "Hajki"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Гайки Гайкі Hajki Folwark Hajki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "chorovscyzna",
+  "name": {
+   "ru": "Хоровщизна",
+   "be": "Хоровшчызна",
+   "en": "Chorovščyzna"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Хоровщизна Хоровшчызна Chorovščyzna Chorowszczyzna Majatek Chorowszczyzna",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "chorosevice",
+  "name": {
+   "ru": "Хорошевичи",
+   "be": "Хорошэвічэ",
+   "en": "Choroševiče"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Хорошевичи Хорошэвічэ Choroševiče Choroszewicze Majątek Choroszewicze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "huta",
+  "name": {
+   "ru": "Гута",
+   "be": "Гута",
+   "en": "Huta"
+  },
+  "kind": {
+   "ru": "урочище",
+   "be": "урочышча",
+   "en": "tract"
+  },
+  "lat": 52.778397,
+  "lng": 24.608004,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Гута Huta Huta Uroczysko",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "antupovo",
+  "name": {
+   "ru": "Антупово",
+   "be": "Антупово",
+   "en": "Antupovo"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Антупово Antupovo Antupowo Folwarek Antupowo",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "leski",
+  "name": {
+   "ru": "Лески",
+   "be": "Лескі",
+   "en": "Leski"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лески Лескі Leski Folwarek Leski",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "brygibovo",
+  "name": {
+   "ru": "Брыгибово",
+   "be": "Брыґібово",
+   "en": "Brygibovo"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Брыгибово Брыґібово Brygibovo Brygibowo Folwarek Brygibowo",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "hryscenovice",
+  "name": {
+   "ru": "Грыщеновичи",
+   "be": "Грышчэновічэ",
+   "en": "Hryščenoviče"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Грыщеновичи Грышчэновічэ Hryščenoviče Hryszczenowicze Wieś Hryszczenowicze",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "masusyn",
+  "name": {
+   "ru": "Масушин",
+   "be": "Масушын",
+   "en": "Masušyn"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Масушин Масушын Masušyn Masuszyn Majątek Masuszyn",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "adamkovo",
+  "name": {
+   "ru": "Адамково",
+   "be": "Адамково",
+   "en": "Adamkovo"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Адамково Adamkovo Adamkowo Folwarek Adamkowo",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "bojborodki",
+  "name": {
+   "ru": "Бойбородки",
+   "be": "Бойбородкі",
+   "en": "Bojborodki"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Бойбородки Бойбородкі Bojborodki Majątek Bojborodki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "halyski",
+  "name": {
+   "ru": "Голышки",
+   "be": "Галышкі",
+   "en": "Hałyški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.00955,
+  "lng": 24.60586,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Голышки Галышкі Hałyški Hołyszki Wieś Hołyszki",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "hubcycy",
+  "name": {
+   "ru": "Губчицы",
+   "be": "Губчыцы",
+   "en": "Hubčycy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.974277,
+  "lng": 24.56626,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Губчицы Губчыцы Hubčycy Hubczyce Wieś Hubczyce",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "kaniuchi",
+  "name": {
+   "ru": "Конюхи",
+   "be": "Канюхі",
+   "en": "Kaniuchi"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.004475,
+  "lng": 24.651215,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Конюхи Канюхі Kaniuchi Koniuchi Majątek Koniuchi",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "poborosk",
+  "name": {
+   "ru": "Побороск",
+   "be": "Побороск",
+   "en": "Poborosk"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Побороск Poborosk Majątek Poborosk Wieś Poborosk",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "michalino",
+  "name": {
+   "ru": "Михалино",
+   "be": "Міхаліно",
+   "en": "Michalino"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Михалино Міхаліно Michalino Majątek Michalino",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "kolodzievo",
+  "name": {
+   "ru": "Колодзево",
+   "be": "Колёдзево",
+   "en": "Kolodzievo"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "porazava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Колодзево Колёдзево Kolodzievo Kołodziewo",
+  "manual": true,
+  "region": {
+   "ru": "Волковысский уезд, Гродненская губерния",
+   "be": "Ваўкавыскі павет, Гродзенская губерня",
+   "en": "Vaŭkavysk district, Hrodna governorate"
+  }
+ },
+ {
+  "id": "bahrycouscyna-stankava",
+  "name": {
+   "ru": "Багрицовщина",
+   "be": "Багрыцоўшчына",
+   "en": "Bahrycoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.636532,
+  "lng": 27.240695,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Багрицовщина Багрыцоўшчына Bahrycoŭščyna Багрицевщина",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "kamienka-stankava",
+  "name": {
+   "ru": "Каменка",
+   "be": "Каменка",
+   "en": "Kamienka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.627606,
+  "lng": 27.212529,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Каменка Kamienka",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "slomisca-stankava",
+  "name": {
+   "ru": "Сломище",
+   "be": "Сломішча",
+   "en": "Słomišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.633432,
+  "lng": 27.261734,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Сломище Сломішча Słomišča",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "mihdalavicy-stankava",
+  "name": {
+   "ru": "Мигдаловичи",
+   "be": "Мігдалавічы",
+   "en": "Mihdałavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.63328,
+  "lng": 27.2691,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Мигдаловичи Мігдалавічы Mihdałavičy",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "lachavicy-stankava",
+  "name": {
+   "ru": "Ляховичи",
+   "be": "Ляхавічы",
+   "en": "Lachavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.617959,
+  "lng": 27.19109,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Ляховичи Ляхавічы Lachavičy",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zyleuscyna-stankava",
+  "name": {
+   "ru": "Жилевщина",
+   "be": "Жылеўшчына",
+   "en": "Žyleŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.646217,
+  "lng": 27.276736,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Жилевщина Жылеўшчына Žyleŭščyna ",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "kuksavicy-stankava",
+  "name": {
+   "ru": "Кукшевичи",
+   "be": "Кукшавічы",
+   "en": "Kukšavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.663399,
+  "lng": 27.219374,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Кукшевичи Кукшавічы Kukšavičy",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "hrynkouscyna-stankava",
+  "name": {
+   "ru": "Гриньковщина",
+   "be": "Грынькоўшчына",
+   "en": "Hryńkoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.65164,
+  "lng": 27.278776,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Гриньковщина Грынькоўшчына Hryńkoŭščyna Гринковщина",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "lapcievicy-stankava",
+  "name": {
+   "ru": "Лаптевичи",
+   "be": "Лапцевічы",
+   "en": "Łapcievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.648977,
+  "lng": 27.288409,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Лаптевичи (ныне Васильково) Лаптевичи Лапцевічы Łapcievičy",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zosina-stankava",
+  "name": {
+   "ru": "Зосино",
+   "be": "Зосіна",
+   "en": "Zosina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.667599,
+  "lng": 27.273485,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Зосино Зосіна Zosina",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zabalaccie-stankava",
+  "name": {
+   "ru": "Заболотье",
+   "be": "Забалацце",
+   "en": "Zabałaccie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.675322,
+  "lng": 27.265299,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Заболотье Забалацце Zabałaccie",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "recki-stankava",
+  "name": {
+   "ru": "Речки",
+   "be": "Рэчкі",
+   "en": "Rečki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.628914,
+  "lng": 27.321869,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Речки Рэчкі Rečki ",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "sacily-stankava",
+  "name": {
+   "ru": "Шатилы",
+   "be": "Шацілы",
+   "en": "Šaciły"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.690868,
+  "lng": 27.19631,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Шатилы Шацілы Šaciły Патилы",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "pietkavicy-stankava",
+  "name": {
+   "ru": "Петковичи",
+   "be": "Петкавічы",
+   "en": "Pietkavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.696224,
+  "lng": 27.203466,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Петковичи Петкавічы Pietkavičy Пѣшковичи",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "skvarcy-stankava",
+  "name": {
+   "ru": "Скворцы",
+   "be": "Скварцы",
+   "en": "Skvarcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.638873,
+  "lng": 27.358009,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Скворцы Скварцы Skvarcy Сыворцы",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "krasnaje-stankava",
+  "name": {
+   "ru": "Красное",
+   "be": "Краснае",
+   "en": "Krasnaje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.664553,
+  "lng": 27.363612,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Красное Краснае Krasnaje Красная",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "pavialkova-stankava",
+  "name": {
+   "ru": "Павелково",
+   "be": "Павялкова",
+   "en": "Paviałkova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.755335,
+  "lng": 27.294964,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Павелково Павялкова Paviałkova Павлово (Павелково?) Палково",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "cecyna-stankava",
+  "name": {
+   "ru": "Чечино",
+   "be": "Чэчына",
+   "en": "Čečyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.75593,
+  "lng": 27.31733,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Чечино Чэчына Čečyna",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "mohlovna-stankava",
+  "name": {
+   "ru": "Могилёвщина",
+   "be": "Могилёвщина",
+   "en": "Mohиlovщиna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Могилёвщина Mohиlovщиna Маганевщина Могалевщина",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "samodurovna-stankava",
+  "name": {
+   "ru": "Самодуровщина",
+   "be": "Самодуровщина",
+   "en": "Samodurovщиna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "stankava",
+  "revisions": [],
+  "page": true,
+  "alt": "Самодуровщина, застенок Самодуровщина Samodurovщиna  застенок Самодуровщина",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
   }
  }
 ]

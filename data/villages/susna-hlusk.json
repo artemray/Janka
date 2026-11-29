@@ -1,0 +1,23 @@
+{
+ "id": "susna-hlusk",
+ "name": {
+  "ru": "Сушна",
+  "be": "Сушна",
+  "en": "Sušna"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Сушна Sušna Застенок Сушна",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

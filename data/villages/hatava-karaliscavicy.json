@@ -1,0 +1,23 @@
+{
+ "id": "hatava-karaliscavicy",
+ "name": {
+  "ru": "Гатово",
+  "be": "Гатава",
+  "en": "Hatava"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Гатово Гатава Hatava Гатов Гатовъ",
+ "docs": [],
+ "lat": 53.784599,
+ "lng": 27.641859,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

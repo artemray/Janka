@@ -1,0 +1,23 @@
+{
+ "id": "haradok-hlusk",
+ "name": {
+  "ru": "Городок",
+  "be": "Гарадок",
+  "en": "Haradok"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Городок Гарадок Haradok",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

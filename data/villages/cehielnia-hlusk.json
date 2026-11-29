@@ -1,0 +1,23 @@
+{
+ "id": "cehielnia-hlusk",
+ "name": {
+  "ru": "Цегельня",
+  "be": "Цэгельня",
+  "en": "Cehielnia"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Цегельня Цэгельня Cehielnia Фольварк Цегельня",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

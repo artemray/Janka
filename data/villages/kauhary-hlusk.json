@@ -1,0 +1,23 @@
+{
+ "id": "kauhary-hlusk",
+ "name": {
+  "ru": "Коугары",
+  "be": "Каугары",
+  "en": "Kauhary"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Коугары Каугары Kauhary Фольварок Коугары",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

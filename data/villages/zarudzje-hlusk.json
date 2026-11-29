@@ -1,0 +1,23 @@
+{
+ "id": "zarudzje-hlusk",
+ "name": {
+  "ru": "Зарудье",
+  "be": "Зарудзье",
+  "en": "Zarudźje"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Зарудье Зарудзье Zarudźje Фоль: Зарудье",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

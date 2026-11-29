@@ -1,0 +1,23 @@
+{
+ "id": "subatka",
+ "name": {
+  "ru": "Суботка",
+  "be": "Субатка",
+  "en": "Subatka"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Суботка Субатка Subatka Subotka Subotka uroczysko",
+ "docs": [],
+ "lat": 52.838325,
+ "lng": 24.367992,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

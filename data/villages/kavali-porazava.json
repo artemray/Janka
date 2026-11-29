@@ -1,0 +1,23 @@
+{
+ "id": "kavali-porazava",
+ "name": {
+  "ru": "Ковали",
+  "be": "Кавалі",
+  "en": "Kavali"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Ковали Кавалі Kavali Kowale Wieś Kowale",
+ "docs": [],
+ "lat": 52.972365,
+ "lng": 24.389777,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

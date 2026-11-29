@@ -1,0 +1,23 @@
+{
+ "id": "bajary",
+ "name": {
+  "ru": "Бояры",
+  "be": "Баяры",
+  "en": "Bajary"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Бояры Баяры Bajary Bojary Wieś Bojary",
+ "docs": [],
+ "lat": 52.897881,
+ "lng": 24.262791,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "kalita",
+ "name": {
+  "ru": "Калита",
+  "be": "Каліта",
+  "en": "Kalita"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Калита Каліта Kalita",
+ "docs": [],
+ "lat": 53.83498,
+ "lng": 27.89506,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

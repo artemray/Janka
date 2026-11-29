@@ -1,0 +1,23 @@
+{
+ "id": "kolodzievo",
+ "name": {
+  "ru": "Колодзево",
+  "be": "Колёдзево",
+  "en": "Kolodzievo"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Колодзево Колёдзево Kolodzievo Kołodziewo",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

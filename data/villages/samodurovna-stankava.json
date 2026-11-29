@@ -1,0 +1,23 @@
+{
+ "id": "samodurovna-stankava",
+ "name": {
+  "ru": "Самодуровщина",
+  "be": "Самодуровщина",
+  "en": "Samodurovщиna"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "stankava",
+ "alt": "Самодуровщина, застенок Самодуровщина Samodurovщиna  застенок Самодуровщина",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

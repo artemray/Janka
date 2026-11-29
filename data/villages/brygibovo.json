@@ -1,0 +1,23 @@
+{
+ "id": "brygibovo",
+ "name": {
+  "ru": "Брыгибово",
+  "be": "Брыґібово",
+  "en": "Brygibovo"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Брыгибово Брыґібово Brygibovo Brygibowo Folwarek Brygibowo",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "novy-dvor",
+ "name": {
+  "ru": "Новый Двор",
+  "be": "Новы Двор",
+  "en": "Novy Dvor"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Новый Двор Новы Двор Novy Dvor Имение Новый Дворъ",
+ "docs": [],
+ "lat": 53.815627,
+ "lng": 27.652052,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

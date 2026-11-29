@@ -1,0 +1,23 @@
+{
+ "id": "kalinovscyzna",
+ "name": {
+  "ru": "Калиновщизна",
+  "be": "Каліновшчызна",
+  "en": "Kalinovščyzna"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Калиновщизна Каліновшчызна Kalinovščyzna Kalinowszczyzna Kalinowszczyzna uroczysko",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

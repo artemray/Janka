@@ -1,0 +1,23 @@
+{
+ "id": "cecyna-stankava",
+ "name": {
+  "ru": "Чечино",
+  "be": "Чэчына",
+  "en": "Čečyna"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "stankava",
+ "alt": "Чечино Чэчына Čečyna",
+ "docs": [],
+ "lat": 53.75593,
+ "lng": 27.31733,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

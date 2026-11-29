@@ -157,7 +157,7 @@ function setLands(d) {
 /* ---------- названия и точки мест (решение автора 29.11.2026) ----------
    Шляхтич — в своих деревнях, староста — в своём уезде, великий князь — везде: правка сразу видна на сайте
    (сайт получает её вместе с owners). Журнал — лист «Места»: Дата, Место, Поле, Было, Стало, Кто, UID; действует последняя строка. */
-const PF = { ru: 'название ru', be: 'название be', en: 'название en', pt: 'точка' };
+const PF = { ru: 'название ru', be: 'название be', en: 'название en', pt: 'точка', merge: 'объединить' };   // merge — «то же место, что …» (v:<id>)
 /* лист «Места»: Дата, Место, Поле, Было, Стало, Кто, UID, Статус (пусто/«внесено» — действует; «новая» — ждёт одобрения; «отклонено»),
    Рассмотрел (UID), Заявка (общий номер строк одного предложения) */
 const PH = ['Дата', 'Место', 'Поле', 'Было', 'Стало', 'Кто', 'UID', 'Статус', 'Рассмотрел (UID)', 'Заявка'];
@@ -174,15 +174,18 @@ function placesMap() {
     const t = String(r[1]), f = String(r[2]), v = String(r[4]); if (!t || !placeLive(r)) return;
     const e = m[t] = m[t] || {};
     if (f === PF.pt) { const x = v.split(',').map(Number); if (x.length === 2 && x.every(isFinite)) { e.lat = x[0]; e.lng = x[1]; } else { delete e.lat; delete e.lng; } }
+    else if (f === PF.merge) { if (/^v:[a-z0-9-]+$/.test(v) && v !== t) e.merge = v; else delete e.merge; }
     else Object.keys(PF).forEach((k) => { if (PF[k] === f) e[k] = v; });
   });
   return m;
 }
 function placeEdit(d, u) {
   const t = s(d.target, 120);
-  if (!/^v:[a-z0-9-]+$/.test(t)) return { ok: false, err: 'data' };
+  if (!/^[pv]:[a-z0-9-]+$/.test(t)) return { ok: false, err: 'data' };   // места и храмы
   /* дедич места, державца волости, староста уезда, великий князь — сразу; остальные — предложение на одобрение (решение автора 29.11.2026) */
-  const direct = canApply(u.localId, t);
+  const mg = d.merge != null ? s(d.merge, 120) : null;   // объединить с другим местом (или '' — разъединить)
+  if (mg && (!/^v:[a-z0-9-]+$/.test(mg) || mg === t || t[0] !== 'v')) return { ok: false, err: 'data' };
+  const direct = canApply(u.localId, t) && (!mg || canApply(u.localId, mg));
   if (!direct) {
     const cache = CacheService.getScriptCache(), k = 'pl_' + u.localId, n = +(cache.get(k) || 0);
     if (n >= 20) return { ok: false, err: 'limit' };
@@ -192,6 +195,7 @@ function placeEdit(d, u) {
   const st = direct ? 'внесено' : 'новая', req = Utilities.getUuid().slice(0, 8);
   ['ru', 'be', 'en'].forEach((k) => { const v = d.name && d.name[k] != null ? s(d.name[k], 120).trim() : null;
     if (v && v !== String(old[k] || '')) list.push([now, t, PF[k], s(old[k], 120), v, who_, u.localId, st, '', req]); });
+  if (mg != null && mg !== String(old.merge || '')) list.push([now, t, PF.merge, s(old.merge, 120), mg, who_, u.localId, st, '', req]);
   if (d.lat != null && d.lng != null) {
     const la = Math.round(+d.lat * 1e6) / 1e6, lo = Math.round(+d.lng * 1e6) / 1e6;
     if (!(la > 45 && la < 60 && lo > 18 && lo < 40)) return { ok: false, err: 'point' };
@@ -218,10 +222,19 @@ function placeQueue(u) {
   });
   return order.reverse().slice(0, 100).map((k) => g[k]);
 }
-function placeCount(uid) {
-  const sh = ss().getSheetByName('Места'); if (!sh) return 0;
-  const seen_ = {}; sh.getDataRange().getValues().slice(1).forEach((r) => { if (String(r[8]) === uid) seen_[String(r[9])] = 1; });
-  return Object.keys(seen_).length;
+function placeCount(uid) { return (placeStats()[uid] || {}).rev || 0; }
+/* по людям: rev — разобранные предложения (заявки), acc — свои принятые заявки (считаются как внесённые правки) */
+function placeStats() {
+  const st = {}, sh = ss().getSheetByName('Места'); if (!sh) return st;
+  const rv = {}, ac = {};
+  sh.getDataRange().getValues().slice(1).forEach((r) => {
+    const req = String(r[9]); if (!req) return;
+    if (r[8]) (rv[String(r[8])] = rv[String(r[8])] || {})[req] = 1;
+    if (String(r[7]).trim() === 'внесено') (ac[String(r[6])] = ac[String(r[6])] || {})[req] = 1;
+  });
+  Object.keys(rv).forEach((u) => { (st[u] = st[u] || {}).rev = Object.keys(rv[u]).length; });
+  Object.keys(ac).forEach((u) => { (st[u] = st[u] || {}).acc = Object.keys(ac[u]).length; });
+  return st;
 }
 function placeReview(d, u) {
   const P = placeReviewer(u); if (!P) return { ok: false, err: 'forbidden' };
@@ -268,6 +281,7 @@ function admin() {
   O.forEach((r) => { get(String(r[1])).ops += parseInt(r[3], 10) || 0; });
   A.forEach((r) => { get(String(r[1])).spent += parseInt(r[5], 10) || 0; });
   if (ss().getSheetByName('Воспоминания')) rows('Воспоминания').forEach((r) => { if (r[6]) get(String(r[6])).reviewed++; });
+  const PS = placeStats(); Object.keys(PS).forEach((uid) => { get(uid).reviewed += PS[uid].rev || 0; get(uid).accepted += PS[uid].acc || 0; });
   const people = rows('Люди').filter((r) => r[0]).map((r) => { const x = get(String(r[0]));
     return { uid: String(r[0]), name: String(r[1]), email: String(r[2]), first: fd(r[3]), last: fd(r[4]),
       rank: normRank(r[5]), sex: String(r[7] || ''),
@@ -398,6 +412,7 @@ function wallet(uid) {
   reviewed += memCount(uid) + placeCount(uid);   /* разобранные воспоминания (лист «Воспоминания») и предложения мест (лист «Места») */
   rows('Правки').forEach((r) => { if (String(r[14]) === uid) reviewed++; if (String(r[11]) !== uid) return; const st = String(r[1]).trim();
     if (st === 'внесено') ed.accepted++; else if (st === 'отклонено') ed.rejected++; else if (st === 'сомнительно') ed.doubt++; else ed.new++; });
+  ed.accepted += (placeStats()[uid] || {}).acc || 0;   /* принятые названия, точки и объединения мест — тоже правки */
   const ops = rows('Операции').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], coins: parseInt(r[3], 10) || 0, why: String(r[4]) }));
   const acc = rows('Доступ').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], what: String(r[3]), until: r[4] || null, coins: parseInt(r[5], 10) || 0 }));
   const earned = ed.accepted * p.edit + Math.floor(reviewed / 10) * p.review, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);

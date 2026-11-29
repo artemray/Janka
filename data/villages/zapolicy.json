@@ -1,0 +1,23 @@
+{
+ "id": "zapolicy",
+ "name": {
+  "ru": "Заполичи",
+  "be": "Заполічы",
+  "en": "Zapoličy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Заполичи Заполічы Zapoličy Zapolicze Wieś Zapolicze",
+ "docs": [],
+ "lat": 52.928009,
+ "lng": 24.36725,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

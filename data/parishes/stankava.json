@@ -679,6 +679,7 @@
     "lat": 53.636532,
     "lng": 27.240695,
     "metr": true,
+    "site": "bahrycouscyna-stankava",
     "km": 1.1
    },
    {
@@ -689,6 +690,7 @@
     "y1887": "Каменка",
     "lat": 53.627606,
     "lng": 27.212529,
+    "site": "kamienka-stankava",
     "km": 1.1
    },
    {
@@ -700,6 +702,7 @@
     "lat": 53.633432,
     "lng": 27.261734,
     "metr": true,
+    "site": "slomisca-stankava",
     "km": 2.2
    },
    {
@@ -711,6 +714,7 @@
     "lat": 53.63328,
     "lng": 27.2691,
     "metr": true,
+    "site": "mihdalavicy-stankava",
     "km": 2.7
    },
    {
@@ -721,6 +725,7 @@
     "y1887": "Ляховичи",
     "lat": 53.617959,
     "lng": 27.19109,
+    "site": "lachavicy-stankava",
     "km": 2.8
    },
    {
@@ -731,6 +736,7 @@
     "lat": 53.646217,
     "lng": 27.276736,
     "metr": true,
+    "site": "zyleuscyna-stankava",
     "km": 3.7
    },
    {
@@ -742,6 +748,7 @@
     "lat": 53.663399,
     "lng": 27.219374,
     "metr": true,
+    "site": "kuksavicy-stankava",
     "km": 3.8
    },
    {
@@ -752,6 +759,7 @@
     "y1887": "Гриньковщина",
     "lat": 53.65164,
     "lng": 27.278776,
+    "site": "hrynkouscyna-stankava",
     "km": 4.1
    },
    {
@@ -774,6 +782,7 @@
     "lat": 53.648977,
     "lng": 27.288409,
     "metr": true,
+    "site": "lapcievicy-stankava",
     "km": 4.5
    },
    {
@@ -784,6 +793,7 @@
     "y1887": "Зосино",
     "lat": 53.667599,
     "lng": 27.273485,
+    "site": "zosina-stankava",
     "km": 5.2
    },
    {
@@ -795,6 +805,7 @@
     "lat": 53.675322,
     "lng": 27.265299,
     "metr": true,
+    "site": "zabalaccie-stankava",
     "km": 5.6
    },
    {
@@ -805,6 +816,7 @@
     "lat": 53.628914,
     "lng": 27.321869,
     "metr": true,
+    "site": "recki-stankava",
     "km": 6.1
    },
    {
@@ -815,6 +827,7 @@
     "y1887": "Патилы",
     "lat": 53.690868,
     "lng": 27.19631,
+    "site": "sacily-stankava",
     "km": 7.2
    },
    {
@@ -825,6 +838,7 @@
     "y1887": "Петковичи",
     "lat": 53.696224,
     "lng": 27.203466,
+    "site": "pietkavicy-stankava",
     "km": 7.6
    },
    {
@@ -835,6 +849,7 @@
     "y1887": "Сыворцы",
     "lat": 53.638873,
     "lng": 27.358009,
+    "site": "skvarcy-stankava",
     "km": 8.6
    },
    {
@@ -859,6 +874,7 @@
     "lat": 53.664553,
     "lng": 27.363612,
     "metr": true,
+    "site": "krasnaje-stankava",
     "km": 9.7
    },
    {
@@ -882,6 +898,7 @@
     "unsure": true,
     "lat": 53.755335,
     "lng": 27.294964,
+    "site": "pavialkova-stankava",
     "km": 14.7
    },
    {
@@ -892,17 +909,20 @@
     "y1887": "Чечино",
     "lat": 53.75593,
     "lng": 27.31733,
+    "site": "cecyna-stankava",
     "km": 15.2
    },
    {
     "ru": "Могилёвщина",
     "y1878": "Маганевщина",
     "y1887": "Могалевщина",
-    "metr": true
+    "metr": true,
+    "site": "mohlovna-stankava"
    },
    {
     "ru": "Самодуровщина, застенок",
-    "y1887": "застенок Самодуровщина"
+    "y1887": "застенок Самодуровщина",
+    "site": "samodurovna-stankava"
    },
    {
     "ru": "Шпильки, застенок",

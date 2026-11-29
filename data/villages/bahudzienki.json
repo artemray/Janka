@@ -1,0 +1,23 @@
+{
+ "id": "bahudzienki",
+ "name": {
+  "ru": "Богуденки",
+  "be": "Багудзенкі",
+  "en": "Bahudzienki"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Богуденки Багудзенкі Bahudzienki Bogudzięki Majątek Bogudzięki",
+ "docs": [],
+ "lat": 52.946866,
+ "lng": 24.37649,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "dubniaki",
+ "name": {
+  "ru": "Дубняки",
+  "be": "Дубнякі",
+  "en": "Dubniaki"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Дубняки Дубнякі Dubniaki Околица Дубняки",
+ "docs": [],
+ "lat": 53.863183,
+ "lng": 27.778217,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "sakolniki",
+ "name": {
+  "ru": "Сокольники",
+  "be": "Сакольнікі",
+  "en": "Sakolniki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Сокольники Сакольнікі Sakolniki Sokolniki Wieś Sokolniki",
+ "docs": [],
+ "lat": 52.959372,
+ "lng": 24.249817,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

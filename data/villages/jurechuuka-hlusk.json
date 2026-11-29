@@ -1,0 +1,23 @@
+{
+ "id": "jurechuuka-hlusk",
+ "name": {
+  "ru": "Юрехувка",
+  "be": "Юрэхуўка",
+  "en": "Jurechuŭka"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Юрехувка Юрэхуўка Jurechuŭka",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

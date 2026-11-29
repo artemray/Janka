@@ -1,0 +1,23 @@
+{
+ "id": "turyki-hlusk",
+ "name": {
+  "ru": "Турики",
+  "be": "Турыкі",
+  "en": "Turyki"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Турики Турыкі Turyki Имение Турики",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

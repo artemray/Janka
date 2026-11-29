@@ -9,10 +9,25 @@
   const fmt = (n) => n.toLocaleString('ru-RU');
   const num = (s) => { const n = parseInt(s, 10); return Number.isFinite(n) ? n : null; };
   $('back').textContent = L3('← Карта мест', '← Мапа месцаў', '← Map of places');
+  /* объединённые места (лист «Места» таблицы правок, поле «объединить»): это место — то же, что другое → туда;
+     к этому месту присоединены другие → их документы здесь же вкладками (решение автора 30.11.2026) */
+  let OP = {};
+  for (let i = 0; i < 30 && !window.JANKA_EDITS; i++) await new Promise((r) => setTimeout(r, 50));   /* firebase-config.js подключается после этого файла */
+  try { const O = await Promise.race([loadOwners(), new Promise((r) => setTimeout(() => r(null), 2500))]); OP = (O && O.places) || {}; } catch (e) {}
+  const into = (OP['v:' + id] || {}).merge, qs = new URLSearchParams(location.search);
+  if (into && !qs.get('stay')) { location.replace(`derevnja.html?v=${encodeURIComponent(into.slice(2))}&from=${encodeURIComponent(id)}`); return; }
   let v;
   try { v = await loadJSON(`data/villages/${encodeURIComponent(id)}.json`); }
   catch (e) { $('desc').textContent = t('notFound'); return; }
   const docs = v.docs || [];
+  const joined = [];
+  for (const x of Object.keys(OP).filter((k) => OP[k].merge === 'v:' + id).map((k) => k.slice(2))) {
+    try {
+      const w = await loadJSON(`data/villages/${encodeURIComponent(x)}.json`); applyPlaces(w, OP);
+      joined.push({ id: x, name: w.name });
+      (w.docs || []).forEach((d) => { if (!docs.some((y) => y.key === d.key && JSON.stringify(y.filter) === JSON.stringify(d.filter))) docs.push(Object.assign({}, d, { key: d.key + '@' + x, joinName: w.name })); });
+    } catch (e) {}
+  }
   let places = [], vills = [];
   try { [places, vills] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json')]); } catch (e) {}
 
@@ -53,7 +68,8 @@
   const parish = v.parish && places.find((p) => p.id === v.parish);
   const ve = vills.find((x) => x.id === v.id) || {};
   const sub = [pick(v.kind), v.nameNow ? `${L3('ныне', 'цяпер', 'now')} ${pick(v.nameNow)}` : '', (v.oldNames || []).length ? `${v.oldNames.length > 1 ? L3('старые названия', 'старыя назвы', 'old names') : L3('старое название', 'старая назва', 'old name')}: ${v.oldNames.map(pick).join(', ')}` : '', v.region ? pick(v.region) : '', ve.owner ? `${t('owner').replace('%', ve.owner.year).toLowerCase()}: ${pick(ve.owner)}` : ''].filter(Boolean).join(' · ');
-  $('hero').innerHTML = `<div><h1>${esc(pick(v.name))}</h1><p>${house}${esc(sub)}${parish ? ` · <a href="prihod.html?p=${encodeURIComponent(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</p></div>`;
+  const alsoAs = joined.length ? `<p class="v-also">${esc(L3('Объединено с: ', 'Аб’яднана з: ', 'Merged with: '))}${joined.map((j) => `<a href="derevnja.html?v=${encodeURIComponent(j.id)}&stay=1">${esc(pick(j.name))}</a>`).join(', ')}</p>` : '';
+  $('hero').innerHTML = `<div><h1>${esc(pick(v.name))}</h1><p>${house}${esc(sub)}${parish ? ` · <a href="prihod.html?p=${encodeURIComponent(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</p>${alsoAs}</div>`;
   $('desc').hidden = true;
   /* где искать место без точки — средняя точка соседних мест его документов (для окна «Название и точка», mesto.js) */
   { const near = [...new Set(docs.flatMap((d) => d.siblings || []))].map((x) => vills.find((y) => y.id === x)).filter((x) => x && x.lat != null);
@@ -130,7 +146,7 @@
   const SHORT = docs.length > 6;
   const tabName = (d) => (SHORT && d.tabShort ? `${pick(d.tabShort)} ${d.year}` : SHORT && d.type === 'conv' ? `${L3('перех.', 'перах.', 'conv.')} ${String(d.year).slice(0, 4)}` : SHORT && !d.asName ? `${d.tab ? pick(d.tab).split(' ')[0].slice(0, 4).toLowerCase() + '.' : d.type === 'inventory' ? L3('инв.', 'інв.', 'inv.') : L3('рев.', 'рэв.', 'rev.')} ${d.year}` : d.asName ? `${d.type === 'inventory' ? L3('Инвентарь', 'Інвентар', 'Inventory') : L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year} · ${pick(d.asName)}` : d.tab ? `${pick(d.tab)} ${d.year}` : d.type === 'inventory' ? `${L3('Инвентарь', 'Інвентар', 'Inventory')} ${d.year}` : `${L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year}`);
   /* одинаковые вкладки (одна ревизия из двух индексов) — с пометкой, чей индекс */
-  const tabName2 = (d) => { const n = tabName(d); return d.by && docs.some((x) => x !== d && tabName(x) === n) ? `${n} · ${pick(d.by)}` : n; };
+  const tabName2 = (d) => { const n = tabName(d) + (d.joinName ? ` · ${pick(d.joinName)}` : ''); return d.by && docs.some((x) => x !== d && tabName(x) === n) ? `${n} · ${pick(d.by)}` : n; };
   let cur = docs.filter((d) => d.type !== 'conv').pop() || docs[docs.length - 1], page = 0, recs = [], itogi = [], fams = [], dvory = [];
   $('rev-sec').hidden = false;
   if (docs.length > 1) {
@@ -185,7 +201,8 @@
     const pi = d.placeInfo;
     const sibs = (d.siblings || []).filter((x) => x !== v.id).map((x) => vills.find((y) => y.id === x)).filter(Boolean);
     $('ddesc').hidden = false;
-    const docId = d.key.startsWith('ani-') && d.key.endsWith('-' + v.id) ? d.key.slice(0, -(v.id.length + 1)) : d.key;
+    const dk = d.key.replace(/@.*$/, ''), owner = d.key.includes('@') ? d.key.split('@')[1] : v.id;   /* документ присоединённого места */
+    const docId = dk.startsWith('ani-') && dk.endsWith('-' + owner) ? dk.slice(0, -(owner.length + 1)) : dk;
     $('ddesc').innerHTML = `<p>${esc(pick(d.description))}</p>`
       + `<p class="dlink"><a href="dokument.html?d=${encodeURIComponent(docId)}">${esc(L3('Документ целиком: все места, листы и записи →', 'Дакумент цалкам: усе месцы, аркушы і запісы →', 'The whole document: all places, folios and records →'))}</a></p>`
       + (pi ? `<p class="dplace">${esc(L3('В документе', 'У дакуменце', 'In the document'))}: <i>${esc(pi.as)}</i>${pi.leaves ? `, ${esc(d.leavesWord ? pick(d.leavesWord) : L3('лл.', 'лл.', 'ff.'))} ${esc(pi.leaves)}` : ''}${LANG === 'ru' && pi.match ? ` · ${esc(pi.match)}${pi.status && pi.status !== 'совпадает' ? ` (${esc(pi.status)})` : ''}` : ''}${LANG === 'ru' && pi.prev && pi.prev !== '—' ? ` · в инвентаре 1765: ${esc(pi.prev)}` : ''}</p>` : '')
@@ -316,7 +333,7 @@
     $('thead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
     let prev = null;
     /* куда вносить правку: лист и таблица автора (дела о переходе: лист = шифр дела, таблица — по направлению) */
-    const delo = cv ? (cur.key || '').replace(/^per-/, '') : '';
+    const delo = cv ? (cur.key || '').replace(/@.*$/, '').replace(/^per-/, '') : '';
     const fxSheet = cur.sheetByYear ? String(cur.filter.year || cur.year) : cv ? delo : 'Жители';
     const fxId = cur.sheet || (cv ? (delo === '1781-16-340' ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
     $('tbody').innerHTML = list.slice(from, from + size).map((r) => withFix(rowHTML(r), r.row, fxSheet, fxId)).join('') || `<tr><td colspan="${cols.length}" class="empty">${esc(t('notFound'))}</td></tr>`;

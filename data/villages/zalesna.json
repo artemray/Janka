@@ -1,0 +1,23 @@
+{
+ "id": "zalesna",
+ "name": {
+  "ru": "Залесна",
+  "be": "Залесна",
+  "en": "Zalesna"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Залесна Zalesna",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

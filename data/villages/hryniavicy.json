@@ -1,0 +1,23 @@
+{
+ "id": "hryniavicy",
+ "name": {
+  "ru": "Гриневичи",
+  "be": "Грынявічы",
+  "en": "Hryniavičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Гриневичи Грынявічы Hryniavičy Hryniewicze",
+ "docs": [],
+ "lat": 53.001727,
+ "lng": 24.467189,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

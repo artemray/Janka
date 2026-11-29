@@ -1,0 +1,23 @@
+{
+ "id": "ciahielnia-ciehielnia",
+ "name": {
+  "ru": "Цыгельня",
+  "be": "Цягельня (Цегельня)",
+  "en": "Ciahielnia (Ciehielnia)"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Цыгельня Цягельня (Цегельня) Ciahielnia (Ciehielnia)",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

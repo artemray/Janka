@@ -109,19 +109,19 @@ function card(e, i) {
 const SP = {
   title: L3('Названия и точки мест', 'Назвы і пункты месцаў', 'Place names and locations'),
   lead: L3('Предложения участников. «Принять» — изменение сразу появится на сайте.', 'Прапановы ўдзельнікаў. «Прыняць» — змена адразу з’явіцца на сайце.', 'Suggestions from participants. “Accept” — the change appears on the site at once.'),
-  f: { ru: L3('название (рус.)', 'назва (рус.)', 'name (Russian)'), be: L3('название (бел.)', 'назва (бел.)', 'name (Belarusian)'), en: L3('латинка', 'лацінка', 'Latin'), pt: L3('точка', 'пункт', 'location') },
+  f: { ru: L3('название (рус.)', 'назва (рус.)', 'name (Russian)'), be: L3('название (бел.)', 'назва (бел.)', 'name (Belarusian)'), en: L3('латинка', 'лацінка', 'Latin'), pt: L3('точка', 'пункт', 'location'), merge: L3('то же место, что', 'тое ж месца, што', 'same place as') },
   map: L3('на карте', 'на мапе', 'on the map'), none: L3('не было', 'не было', 'none'),
   accept: L3('Принять', 'Прыняць', 'Accept'), reject: L3('Отклонить', 'Адхіліць', 'Decline'),
   res: { 'внесено': L3('✓ принято — уже на сайте', '✓ прынята — ужо на сайце', '✓ accepted — on the site'), 'отклонено': L3('отклонено', 'адхілена', 'declined') },
 };
 const osm = (v) => { const m = /(-?\d+(?:\.\d+)?),\s*(-?\d+(?:\.\d+)?)/.exec(v || ''); return m ? `https://www.openstreetmap.org/?mlat=${m[1]}&mlon=${m[2]}#map=15/${m[1]}/${m[2]}` : ''; };
-const val = (f, v) => (!v ? `<i>${esc(SP.none)}</i>` : f === 'pt' && osm(v) ? `${esc(v)} <a href="${osm(v)}" target="_blank" rel="noopener">${esc(SP.map)} ↗</a>` : esc(v));
+const val = (f, v) => (!v ? `<i>${esc(SP.none)}</i>` : f === 'merge' ? `<a href="derevnja.html?v=${encodeURIComponent(v.slice(2))}&stay=1" target="_blank" rel="noopener">${esc(nameOf(v))}</a>` : f === 'pt' && osm(v) ? `${esc(v)} <a href="${osm(v)}" target="_blank" rel="noopener">${esc(SP.map)} ↗</a>` : esc(v));
 function drawPlaces(box, q) {
   let left = q.places.length;
   const sec = document.createElement('section'); sec.className = 'acct-card mem-acc rz'; sec.id = 'razbor-mesta';
   const head = () => `<h2>${esc(SP.title)} <span class="mem-n">${left}</span></h2><p class="mem-none">${esc(SP.lead)}</p>`;
   sec.innerHTML = `<div class="rz-head">${head()}</div><div class="rz-list">${q.places.map((e, i) => `<article class="rz-card" data-i="${i}">
-      <p class="rz-where"><a href="derevnja.html?v=${encodeURIComponent(e.target.slice(2))}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a><span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
+      <p class="rz-where"><a href="${e.target[0] === 'p' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(e.target.slice(2))}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a><span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
       ${e.fields.map((x) => `<div class="rz-ch"><span class="rz-col">${esc(SP.f[x.f] || x.f)}</span><s>${val(x.f, x.old)}</s><span aria-hidden="true">→</span><b>${val(x.f, x.now)}</b></div>`).join('')}
       <div class="rz-btns"><button type="button" class="btn-line" data-v="accept">${esc(SP.accept)}</button><button type="button" class="btn-line rz-no" data-v="reject">${esc(SP.reject)}</button></div>
       <p class="rz-res" role="status"></p></article>`).join('')}</div>`;

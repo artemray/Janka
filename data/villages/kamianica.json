@@ -1,0 +1,23 @@
+{
+ "id": "kamianica",
+ "name": {
+  "ru": "Каменица",
+  "be": "Камяніца",
+  "en": "Kamianica"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Каменица Камяніца Kamianica Kamienica Wieś Kamienica",
+ "docs": [],
+ "lat": 53.020531,
+ "lng": 24.497881,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

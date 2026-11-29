@@ -1,0 +1,23 @@
+{
+ "id": "frastavicy-hlusk",
+ "name": {
+  "ru": "Фрастовичи",
+  "be": "Фраставічы",
+  "en": "Frastavičy"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Фрастовичи Фраставічы Frastavičy Фольварок Фрастовичи",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

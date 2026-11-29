@@ -1,0 +1,23 @@
+{
+ "id": "pajitavicy-hlusk",
+ "name": {
+  "ru": "Паитовичи",
+  "be": "Паітавічы",
+  "en": "Pajitavičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Паитовичи Паітавічы Pajitavičy Деревня Паитовичи",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

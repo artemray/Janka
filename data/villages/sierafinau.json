@@ -1,0 +1,23 @@
+{
+ "id": "sierafinau",
+ "name": {
+  "ru": "Сарафинов",
+  "be": "Серафінаў",
+  "en": "Sierafinaŭ"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Сарафинов Серафінаў Sierafinaŭ Сарафиновъ",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "michalino",
+ "name": {
+  "ru": "Михалино",
+  "be": "Міхаліно",
+  "en": "Michalino"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Михалино Міхаліно Michalino Majątek Michalino",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

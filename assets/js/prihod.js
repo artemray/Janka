@@ -96,7 +96,7 @@
     $('sostav-sec').hidden = false;
     $('sostav-title').textContent = L3('Деревни прихода', 'Вёскі парафіі', 'Villages of the parish');
     $('sostav-intro').textContent = list
-      ? L3(`По списку прихожан ${ys[0]} года: ${S.places.length} мест; ${S.places.filter((x) => x.site).length} из них отмечены на карте.`, `Паводле спісу парафіян ${ys[0]} года: ${S.places.length} месцаў; ${S.places.filter((x) => x.site).length} з іх адзначаны на мапе.`, `From the ${ys[0]} list of parishioners: ${S.places.length} places, ${S.places.filter((x) => x.site).length} of them on the map.`)
+      ? L3(`По списку прихожан ${ys[0]} года: ${S.places.length} мест; ${S.places.filter((x) => x.lat != null).length} из них отмечены на карте.`, `Паводле спісу парафіян ${ys[0]} года: ${S.places.length} месцаў; ${S.places.filter((x) => x.lat != null).length} з іх адзначаны на мапе.`, `From the ${ys[0]} list of parishioners: ${S.places.length} places, ${S.places.filter((x) => x.lat != null).length} of them on the map.`)
       : rev
       ? L3(`По ревизским сказкам ${ys[0]}–${ys[ys.length - 1]} годов: ${S.places.length} населённых пунктов прихода.`, `Паводле рэвізскіх казак ${ys[0]}–${ys[ys.length - 1]} гадоў: ${S.places.length} населеных пунктаў парафіі.`, `From the revision lists of ${ys[0]}–${ys[ys.length - 1]}: ${S.places.length} places of the parish.`)
       : L3(`По церковным справочникам ${ys.join(' и ')} годов: ${S.places.length} населённых пунктов. Названия в столбцах лет — как в книге. «(?)» — сопоставление с нынешней деревней не подтверждено.`,
@@ -105,7 +105,7 @@
     $('sthead').innerHTML = `<tr><th>${esc(L3('Деревня (ныне)', 'Вёска (цяпер)', 'Village (today)'))}</th>${ys.map((y) => `<th${rev ? ' class="num"' : ''}>${y}</th>`).join('')}${hasMetr ? `<th>${esc(L3('В метриках', 'У метрыках', 'In the registers'))}</th>` : ''}<th class="num">${esc(L3('от храма', 'ад храма', 'from church'))}</th></tr>`;
     $('stbody').innerHTML = S.places.map((x) => {
       const nm = esc(pick(x)) + (x.unsure ? ' <span class="hhn" style="display:inline">(?)</span>' : '');
-      const now = x.now ? ` <span class="hhn" style="display:inline">${esc(L3('ныне', 'цяпер', 'now'))} ${esc(pick(x.now))}</span>` : x.asIs && !x.nf ? ` <span class="hhn" style="display:inline">${esc(L3('в списке:', 'у спісе:', 'in the list:'))} ${esc(x.asIs)}</span>` : '';
+      const now = x.now ? ` <span class="hhn" style="display:inline">${esc(L3('ныне', 'цяпер', 'now'))} ${esc(pick(x.now))}</span>` : '';   /* как записано в книге — не показываем (решение автора 30.11.2026), оно есть в alt места для поиска */
       const link = (x.site ? `<a href="derevnja.html?v=${encodeURIComponent(x.site)}">${nm}</a>` : x.parishLink ? `<a href="prihod.html?p=${encodeURIComponent(x.parishLink)}">${nm}</a>` : nm) + now;
       return `<tr><td>${link}</td>${ys.map((y) => `<td${rev ? ' class="num"' : ''}>${esc(x['y' + y] || '—')}</td>`).join('')}${hasMetr ? `<td>${x.metr ? '✓' : ''}</td>` : ''}<td class="num nowrap">${x.km != null && x.km >= 0.5 ? esc(String(x.km).replace('.', LANG === 'en' ? '.' : ',')) + ' ' + L3('км', 'км', 'km') : ''}</td></tr>`;
     }).join('');
@@ -197,11 +197,13 @@
       $('byplace-sum').textContent = `${t('byPlace')} (${byPl.length})`;
       const H = LANG === 'en' ? ['Place', 'Households', 'Men', 'Women', 'Folios'] : LANG === 'be' ? ['Месца', 'Двароў', 'Мужчын', 'Жанчын', 'Лісты'] : ['Место', 'Дворов', 'Мужчин', 'Женщин', 'Листы'];
       $('pl-head').innerHTML = `<tr><th>${esc(H[0])}</th><th class="num">${esc(H[1])}</th><th class="num">${esc(H[2])}</th><th class="num">${esc(H[3])}</th><th>${esc(H[4])}</th></tr>`;
-      $('pl-body').innerHTML = byPl.map((p) => `<tr data-pl="${esc(p.name)}"><td>${esc(p.name)}</td><td class="num">${esc(String(p.hh))}</td><td class="num">${esc(String(p.m))}</td><td class="num">${esc(String(p.f))}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(p.s || '')}</td></tr>`).join('');
+      /* у каждого места списка — своя страница (из «Деревень прихода»), даже у ненайденного: там можно предложить название и точку */
+      const PG = {}; ((data.sostav && data.sostav.places) || []).forEach((x) => { if (x.site) (x.asIs || '').split(';').forEach((a) => { PG[a.trim()] = x.site; }); });
+      $('pl-body').innerHTML = byPl.map((p) => `<tr data-pl="${esc(p.name)}"><td>${esc(p.name)}${PG[p.name] ? ` <a class="pl-go" href="derevnja.html?v=${encodeURIComponent(PG[p.name])}" title="${esc(LANG === 'en' ? 'place page' : LANG === 'be' ? 'старонка месца' : 'страница места')}">→</a>` : ''}</td><td class="num">${esc(String(p.hh))}</td><td class="num">${esc(String(p.m))}</td><td class="num">${esc(String(p.f))}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(p.s || '')}</td></tr>`).join('');
       $('lplace').innerHTML = `<option value="">${esc(t('allPlaces'))}</option>` + plNames.map((n) => `<option>${esc(n)}</option>`).join('');
       lpage = 0; drawList();
     }
-    $('pl-body').addEventListener('click', (e) => { const tr = e.target.closest('tr'); if (!tr) return; $('lplace').value = tr.dataset.pl; lpage = 0; drawList(); $('lplace').scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+    $('pl-body').addEventListener('click', (e) => { if (e.target.closest('a')) return; const tr = e.target.closest('tr'); if (!tr) return; $('lplace').value = tr.dataset.pl; lpage = 0; drawList(); $('lplace').scrollIntoView({ behavior: 'smooth', block: 'center' }); });
     $('lplace').addEventListener('change', () => { lpage = 0; drawList(); });
     let lt; $('lq').addEventListener('input', () => { clearTimeout(lt); lt = setTimeout(() => { lpage = 0; drawList(); }, 200); });
     function drawList() {

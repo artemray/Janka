@@ -1,0 +1,23 @@
+{
+ "id": "recki-stankava",
+ "name": {
+  "ru": "Речки",
+  "be": "Рэчкі",
+  "en": "Rečki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "stankava",
+ "alt": "Речки Рэчкі Rečki ",
+ "docs": [],
+ "lat": 53.628914,
+ "lng": 27.321869,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

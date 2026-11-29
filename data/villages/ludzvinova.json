@@ -1,0 +1,23 @@
+{
+ "id": "ludzvinova",
+ "name": {
+  "ru": "Людвиново",
+  "be": "Людзвінова",
+  "en": "Ludzvinova"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Людвиново Людзвінова Ludzvinova Ludwinowo Ludwinowo uroczysko",
+ "docs": [],
+ "lat": 52.793767,
+ "lng": 24.321617,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

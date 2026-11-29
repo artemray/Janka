@@ -1,0 +1,23 @@
+{
+ "id": "noviki",
+ "name": {
+  "ru": "Новики",
+  "be": "Новікі",
+  "en": "Noviki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Новики Новікі Noviki Nowiki Wieś Nowiki",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

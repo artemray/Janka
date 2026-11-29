@@ -1,0 +1,23 @@
+{
+ "id": "hryscenovice",
+ "name": {
+  "ru": "Грыщеновичи",
+  "be": "Грышчэновічэ",
+  "en": "Hryščenoviče"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Грыщеновичи Грышчэновічэ Hryščenoviče Hryszczenowicze Wieś Hryszczenowicze",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

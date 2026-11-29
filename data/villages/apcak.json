@@ -1,0 +1,23 @@
+{
+ "id": "apcak",
+ "name": {
+  "ru": "Обчак",
+  "be": "Апчак",
+  "en": "Apčak"
+ },
+ "kind": {
+  "ru": "село",
+  "be": "сяло",
+  "en": "village"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Обчак Апчак Apčak Сѣло Обчакъ Имѣніе Обчакъ",
+ "docs": [],
+ "lat": 53.81631,
+ "lng": 27.810934,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

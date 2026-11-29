@@ -1,0 +1,23 @@
+{
+ "id": "za-dabrava-hlusk",
+ "name": {
+  "ru": "За Доброва",
+  "be": "За Дабрава",
+  "en": "Za Dabrava"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "За Доброва За Дабрава Za Dabrava",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

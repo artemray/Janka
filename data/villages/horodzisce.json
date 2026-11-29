@@ -1,0 +1,23 @@
+{
+ "id": "horodzisce",
+ "name": {
+  "ru": "Городзище",
+  "be": "Городзішчэ",
+  "en": "Horodzišče"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Городзище Городзішчэ Horodzišče Horodziszcze Horodziszcze uroczysko",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "zaulki-hlusk",
+ "name": {
+  "ru": "Жаулки",
+  "be": "Жаулкі",
+  "en": "Žaułki"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Жаулки Жаулкі Žaułki Застенок Жаулки",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

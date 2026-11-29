@@ -1,0 +1,23 @@
+{
+ "id": "surpija-bareckich-hlusk",
+ "name": {
+  "ru": "Шурпия Борецких",
+  "be": "Шурпія Барэцкіх",
+  "en": "Šurpija Bareckich"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Шурпия Борецких Шурпія Барэцкіх Šurpija Bareckich",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "sambelino",
+ "name": {
+  "ru": "Шамбелино",
+  "be": "Шамбэліно",
+  "en": "Šambelino"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Шамбелино Шамбэліно Šambelino Szambelino Szambelino okolica",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "vilejsy",
+ "name": {
+  "ru": "Вилейши",
+  "be": "Вілейшы",
+  "en": "Vilejšy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Вилейши Вілейшы Vilejšy Wilejsze Wieś Wilejsze",
+ "docs": [],
+ "lat": 52.999242,
+ "lng": 24.294391,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

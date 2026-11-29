@@ -1,0 +1,23 @@
+{
+ "id": "valiskauscyna",
+ "name": {
+  "ru": "Валисковщина",
+  "be": "Валіскаўшчына",
+  "en": "Valiskaŭščyna"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Валисковщина Валіскаўшчына Valiskaŭščyna Walickowszczyzna",
+ "docs": [],
+ "lat": 53.001134,
+ "lng": 24.340431,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

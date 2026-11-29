@@ -1,0 +1,23 @@
+{
+ "id": "bojkavicy",
+ "name": {
+  "ru": "Бойковичи",
+  "be": "Бойкавічы",
+  "en": "Bojkavičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Бойковичи Бойкавічы Bojkavičy Bojkiewicze Wieś Bojkiewicze",
+ "docs": [],
+ "lat": 52.907218,
+ "lng": 24.303154,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

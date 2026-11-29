@@ -1,0 +1,23 @@
+{
+ "id": "dziereni",
+ "name": {
+  "ru": "Дзерени",
+  "be": "Дзерэні",
+  "en": "Dziereni"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Дзерени Дзерэні Dziereni Wieś Dziereni",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

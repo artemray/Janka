@@ -1,0 +1,23 @@
+{
+ "id": "padcarniejki",
+ "name": {
+  "ru": "Подчернейки",
+  "be": "Падчарнейкі",
+  "en": "Padčarniejki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Подчернейки Падчарнейкі Padčarniejki Poczerniejki Wieś Poczerniejki",
+ "docs": [],
+ "lat": 52.919991,
+ "lng": 24.54668,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "poborosk",
+ "name": {
+  "ru": "Побороск",
+  "be": "Побороск",
+  "en": "Poborosk"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Побороск Poborosk Majątek Poborosk Wieś Poborosk",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

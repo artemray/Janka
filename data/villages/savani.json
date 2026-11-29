@@ -1,0 +1,23 @@
+{
+ "id": "savani",
+ "name": {
+  "ru": "Савани",
+  "be": "Савані",
+  "en": "Savani"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Савани Савані Savani Sawonie Wieś Sawonie",
+ "docs": [],
+ "lat": 52.946453,
+ "lng": 24.506471,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

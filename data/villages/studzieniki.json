@@ -1,0 +1,23 @@
+{
+ "id": "studzieniki",
+ "name": {
+  "ru": "Студеники",
+  "be": "Студзенікі",
+  "en": "Studzieniki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Студеники Студзенікі Studzieniki Wieś Studzieniki",
+ "docs": [],
+ "lat": 52.901058,
+ "lng": 24.284941,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

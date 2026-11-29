@@ -1,0 +1,23 @@
+{
+ "id": "janauscyna",
+ "name": {
+  "ru": "Яновщина",
+  "be": "Янаўшчына",
+  "en": "Janaŭščyna"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Яновщина Янаўшчына Janaŭščyna Janowszczyzna Wieś Janowszczyzna",
+ "docs": [],
+ "lat": 52.908688,
+ "lng": 24.268634,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

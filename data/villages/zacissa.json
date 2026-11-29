@@ -1,0 +1,23 @@
+{
+ "id": "zacissa",
+ "name": {
+  "ru": "Затишье",
+  "be": "Зацішша",
+  "en": "Zacišša"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Затишье Зацішша Zacišša Застенокъ Затишье",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "bobrovniki",
+ "name": {
+  "ru": "Бобровники",
+  "be": "Бобровнікі",
+  "en": "Bobrovniki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Бобровники Бобровнікі Bobrovniki Bobrowniki Wieś Bobrowniki",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

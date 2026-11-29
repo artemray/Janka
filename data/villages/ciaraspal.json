@@ -1,0 +1,23 @@
+{
+ "id": "ciaraspal",
+ "name": {
+  "ru": "Терасполь",
+  "be": "Цяраспаль",
+  "en": "Ciaraspal"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Терасполь Цяраспаль Ciaraspal Terespol Wieś Terespol",
+ "docs": [],
+ "lat": 52.863575,
+ "lng": 24.319482,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

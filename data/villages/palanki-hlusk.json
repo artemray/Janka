@@ -1,0 +1,23 @@
+{
+ "id": "palanki-hlusk",
+ "name": {
+  "ru": "Полянки",
+  "be": "Палянкі",
+  "en": "Palanki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Полянки Палянкі Palanki",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

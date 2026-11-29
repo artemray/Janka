@@ -1,0 +1,23 @@
+{
+ "id": "lubianka",
+ "name": {
+  "ru": "Лубянка",
+  "be": "Лубянка",
+  "en": "Łubianka"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Лубянка Łubianka Majątek Łubianka",
+ "docs": [],
+ "lat": 52.817719,
+ "lng": 24.564569,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

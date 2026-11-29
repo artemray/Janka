@@ -1,0 +1,23 @@
+{
+ "id": "polujanka",
+ "name": {
+  "ru": "Полуянка",
+  "be": "Полюянка",
+  "en": "Polujanka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Полуянка Полюянка Polujanka Połujanka Wieś Połujanka",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

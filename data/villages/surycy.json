@@ -1,0 +1,23 @@
+{
+ "id": "surycy",
+ "name": {
+  "ru": "Шуричи",
+  "be": "Шурычы",
+  "en": "Šuryčy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Шуричи Шурычы Šuryčy Szurycze Wieś Szurycze",
+ "docs": [],
+ "lat": 52.935058,
+ "lng": 24.263698,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

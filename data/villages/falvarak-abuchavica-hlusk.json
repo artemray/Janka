@@ -1,0 +1,23 @@
+{
+ "id": "falvarak-abuchavica-hlusk",
+ "name": {
+  "ru": "Фольварк Обуховича",
+  "be": "Фальварак Абухавіча",
+  "en": "Falvarak Abuchaviča"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Фольварк Обуховича Фальварак Абухавіча Falvarak Abuchaviča Фоль: Обуховича",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

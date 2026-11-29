@@ -1,0 +1,23 @@
+{
+ "id": "skula",
+ "name": {
+  "ru": "Скула",
+  "be": "Скула",
+  "en": "Skuła"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Скула Skuła",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

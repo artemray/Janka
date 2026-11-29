@@ -1,0 +1,23 @@
+{
+ "id": "jelnica",
+ "name": {
+  "ru": "Ельница",
+  "be": "Ельніца",
+  "en": "Jelnica"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Ельница Ельніца Jelnica Ельницы Деревня Ельницы",
+ "docs": [],
+ "lat": 53.818264,
+ "lng": 27.722308,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

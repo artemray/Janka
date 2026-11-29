@@ -1,0 +1,23 @@
+{
+ "id": "falvarak-daraskievic-hlusk",
+ "name": {
+  "ru": "Фольварк Дорошкевич",
+  "be": "Фальварак Дарашкевіч",
+  "en": "Falvarak Daraškievič"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Фольварк Дорошкевич Фальварак Дарашкевіч Falvarak Daraškievič Фольварок Дорошкевич",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "izabielin",
+ "name": {
+  "ru": "Изабелин",
+  "be": "Ізабелін",
+  "en": "Izabielin"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Изабелин Ізабелін Izabielin Деревня Изабелинъ Фольвар[окъ] Изабелинъ",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "gieruciovo",
+ "name": {
+  "ru": "Геруцёво",
+  "be": "Ґеруцёво",
+  "en": "Gieruciovo"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Геруцёво Ґеруцёво Gieruciovo Gieruciowo Majątek Gieruciowo Wieś Gieruciowo",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

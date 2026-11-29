@@ -1,0 +1,23 @@
+{
+ "id": "kulavicy",
+ "name": {
+  "ru": "Кулевичи",
+  "be": "Кулявічы",
+  "en": "Kulavičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Кулевичи Кулявічы Kulavičy Kulewicze Wieś Kulewicze",
+ "docs": [],
+ "lat": 52.928879,
+ "lng": 24.479601,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

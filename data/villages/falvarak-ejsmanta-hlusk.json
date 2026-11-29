@@ -1,0 +1,23 @@
+{
+ "id": "falvarak-ejsmanta-hlusk",
+ "name": {
+  "ru": "Фольварк Эйсмонта",
+  "be": "Фальварак Эйсманта",
+  "en": "Falvarak Ejsmanta"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Фольварк Эйсмонта Фальварак Эйсманта Falvarak Ejsmanta",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

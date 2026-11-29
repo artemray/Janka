@@ -1,0 +1,23 @@
+{
+ "id": "sacily-stankava",
+ "name": {
+  "ru": "Шатилы",
+  "be": "Шацілы",
+  "en": "Šaciły"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "stankava",
+ "alt": "Шатилы Шацілы Šaciły Патилы",
+ "docs": [],
+ "lat": 53.690868,
+ "lng": 27.19631,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

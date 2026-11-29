@@ -1,0 +1,23 @@
+{
+ "id": "aleksandrovo",
+ "name": {
+  "ru": "Александрово",
+  "be": "Александрово",
+  "en": "Aleksandrovo"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Александрово Aleksandrovo Aleksandrowo Majątek Aleksandrowo",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

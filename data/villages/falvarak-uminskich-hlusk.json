@@ -1,0 +1,23 @@
+{
+ "id": "falvarak-uminskich-hlusk",
+ "name": {
+  "ru": "Фольварк Уминских",
+  "be": "Фальварак Умінскіх",
+  "en": "Falvarak Uminskich"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Фольварк Уминских Фальварак Умінскіх Falvarak Uminskich",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

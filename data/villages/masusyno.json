@@ -1,0 +1,23 @@
+{
+ "id": "masusyno",
+ "name": {
+  "ru": "Масушино",
+  "be": "Масушыно",
+  "en": "Masušyno"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Масушино Масушыно Masušyno Masuszyno Majątek Masuszyno Folwarek Masuszyno",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

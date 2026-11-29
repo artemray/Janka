@@ -1,0 +1,23 @@
+{
+ "id": "lyskava",
+ "name": {
+  "ru": "Лысково",
+  "be": "Лыскава",
+  "en": "Łyskava"
+ },
+ "kind": {
+  "ru": "местечко",
+  "be": "мястэчка",
+  "en": "small town"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Лысково Лыскава Łyskava Łysków Miasteczko Łysków",
+ "docs": [],
+ "lat": 52.855042,
+ "lng": 24.615004,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

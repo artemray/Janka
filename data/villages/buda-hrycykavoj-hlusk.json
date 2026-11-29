@@ -1,0 +1,23 @@
+{
+ "id": "buda-hrycykavoj-hlusk",
+ "name": {
+  "ru": "Буда Грициковой",
+  "be": "Буда Грыцыкавой",
+  "en": "Buda Hrycykavoj"
+ },
+ "kind": {
+  "ru": "буда",
+  "be": "буда",
+  "en": "buda"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Буда Грициковой Буда Грыцыкавой Buda Hrycykavoj Буда Грициковой на шос.",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

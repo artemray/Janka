@@ -1,0 +1,23 @@
+{
+ "id": "adamkovo",
+ "name": {
+  "ru": "Адамково",
+  "be": "Адамково",
+  "en": "Adamkovo"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Адамково Adamkovo Adamkowo Folwarek Adamkowo",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

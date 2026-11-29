@@ -1,0 +1,23 @@
+{
+ "id": "huta",
+ "name": {
+  "ru": "Гута",
+  "be": "Гута",
+  "en": "Huta"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Гута Huta Huta Uroczysko",
+ "docs": [],
+ "lat": 52.778397,
+ "lng": 24.608004,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

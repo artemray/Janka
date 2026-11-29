@@ -1,0 +1,23 @@
+{
+ "id": "janapol",
+ "name": {
+  "ru": "Янополь",
+  "be": "Янаполь",
+  "en": "Janapol"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Янополь Янаполь Janapol Janopol Folwark Janopol",
+ "docs": [],
+ "lat": 52.90097,
+ "lng": 24.544571,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

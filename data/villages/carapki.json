@@ -1,0 +1,23 @@
+{
+ "id": "carapki",
+ "name": {
+  "ru": "Черепки",
+  "be": "Чарапкі",
+  "en": "Čarapki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Черепки Чарапкі Čarapki Czerepki Wieś Czerepki",
+ "docs": [],
+ "lat": 52.9226,
+ "lng": 24.3748,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

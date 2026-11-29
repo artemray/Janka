@@ -1,0 +1,23 @@
+{
+ "id": "alaksiejeuka",
+ "name": {
+  "ru": "Алексеевка",
+  "be": "Аляксееўка",
+  "en": "Alaksiejeŭka"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Алексеевка Аляксееўка Alaksiejeŭka Застенокъ Алексеевка",
+ "docs": [],
+ "lat": 53.729544,
+ "lng": 27.665311,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "kopisko",
+ "name": {
+  "ru": "Кописко",
+  "be": "Копіско",
+  "en": "Kopisko"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Кописко Копіско Kopisko Wieś Kopisko",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

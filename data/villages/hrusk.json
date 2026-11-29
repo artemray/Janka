@@ -1,0 +1,23 @@
+{
+ "id": "hrusk",
+ "name": {
+  "ru": "Груск",
+  "be": "Груск",
+  "en": "Hrusk"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Груск Hrusk Wieś Hrusk",
+ "docs": [],
+ "lat": 52.877463,
+ "lng": 24.599413,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

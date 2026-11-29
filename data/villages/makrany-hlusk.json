@@ -1,0 +1,23 @@
+{
+ "id": "makrany-hlusk",
+ "name": {
+  "ru": "Мокраны",
+  "be": "Макраны",
+  "en": "Makrany"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Мокраны Макраны Makrany Застенок Мокраны",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

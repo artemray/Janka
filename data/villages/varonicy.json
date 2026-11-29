@@ -1,0 +1,23 @@
+{
+ "id": "varonicy",
+ "name": {
+  "ru": "Вороничи",
+  "be": "Варонічы",
+  "en": "Varoničy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Вороничи Варонічы Varoničy Woronicze Wieś Woronicze",
+ "docs": [],
+ "lat": 52.90781,
+ "lng": 24.425489,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

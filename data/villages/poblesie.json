@@ -1,0 +1,23 @@
+{
+ "id": "poblesie",
+ "name": {
+  "ru": "Поблесе",
+  "be": "Поблесе",
+  "en": "Poblesie"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Поблесе Poblesie Folwark Poblesie",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

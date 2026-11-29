@@ -1,0 +1,23 @@
+{
+ "id": "sabany",
+ "name": {
+  "ru": "Шабаны",
+  "be": "Шабаны",
+  "en": "Šabany"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Шабаны Šabany Дер[евня] Шабаны",
+ "docs": [],
+ "lat": 53.82541,
+ "lng": 27.666631,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

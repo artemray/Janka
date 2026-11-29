@@ -1,0 +1,23 @@
+{
+ "id": "hruda",
+ "name": {
+  "ru": "Груда",
+  "be": "Груда",
+  "en": "Hruda"
+ },
+ "kind": {
+  "ru": "фольварок",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Груда Hruda Фол[ьварокъ] Груда",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

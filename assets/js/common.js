@@ -342,6 +342,7 @@ function loadUezd() { return uezdP || (uezdP = fetch('data/uezd-map.json').then(
 /* дедичи, старосты, правки названий и точек мест, uid великого князя — один запрос к серверу на вкладку (кэш 5 мин) */
 let ownersP = null;
 function loadOwners(fresh) {
+  if (!window.JANKA_EDITS) return Promise.resolve(null);   /* настройки ещё не загрузились — не запоминаем пустой ответ */
   if (ownersP && !fresh) return ownersP;
   return (ownersP = (async () => {
     if (!window.JANKA_EDITS) return null;
@@ -354,10 +355,10 @@ function loadOwners(fresh) {
   })().catch(() => null));
 }
 /* правки мест поверх данных сайта: {'v:<id>': {ru, be, en, lat, lng}} → список мест (villages.json) или одно место */
-function applyPlaces(list, P) {
+function applyPlaces(list, P, pre) {   /* pre: 'v:' — места (по умолчанию), 'p:' — храмы (places.json) */
   if (!P) return 0; let n = 0;
   [].concat(list || []).forEach((v) => {
-    const e = v && P['v:' + v.id]; if (!e) return;
+    const e = v && P[(pre || 'v:') + v.id]; if (!e) return;
     const nm = {}; ['ru', 'be', 'en'].forEach((k) => { if (e[k]) nm[k] = e[k]; });
     if (Object.keys(nm).length) v.name = Object.assign({}, v.name, nm);
     if (e.lat != null) { v.lat = e.lat; v.lng = e.lng; }

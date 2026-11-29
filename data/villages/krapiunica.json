@@ -1,0 +1,23 @@
+{
+ "id": "krapiunica",
+ "name": {
+  "ru": "Крапивница",
+  "be": "Крапіўніца",
+  "en": "Krapiŭnica"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Крапивница Крапіўніца Krapiŭnica Kropiwnica",
+ "docs": [],
+ "lat": 52.94878,
+ "lng": 24.292061,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

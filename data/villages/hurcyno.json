@@ -1,0 +1,23 @@
+{
+ "id": "hurcyno",
+ "name": {
+  "ru": "Гурчино",
+  "be": "Гурчыно",
+  "en": "Hurčyno"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Гурчино Гурчыно Hurčyno Hurczyno",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

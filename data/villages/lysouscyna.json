@@ -1,0 +1,23 @@
+{
+ "id": "lysouscyna",
+ "name": {
+  "ru": "Лысовщина",
+  "be": "Лысоўшчына",
+  "en": "Łysoŭščyna"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Лысовщина Лысоўшчына Łysoŭščyna Деревня Лысовщина",
+ "docs": [],
+ "lat": 53.743832,
+ "lng": 27.754129,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

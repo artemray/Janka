@@ -1,0 +1,23 @@
+{
+ "id": "kalanaja",
+ "name": {
+  "ru": "Колоная",
+  "be": "Каланая",
+  "en": "Kałanaja"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Колоная Каланая Kałanaja Kołonna Wieś Kołonna",
+ "docs": [],
+ "lat": 52.946201,
+ "lng": 24.004009,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "borki",
+ "name": {
+  "ru": "Борки",
+  "be": "Боркі",
+  "en": "Borki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Борки Боркі Borki Wieś Borki",
+ "docs": [],
+ "lat": 52.791104,
+ "lng": 24.155121,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

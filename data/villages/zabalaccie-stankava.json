@@ -1,0 +1,23 @@
+{
+ "id": "zabalaccie-stankava",
+ "name": {
+  "ru": "Заболотье",
+  "be": "Забалацце",
+  "en": "Zabałaccie"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "stankava",
+ "alt": "Заболотье Забалацце Zabałaccie",
+ "docs": [],
+ "lat": 53.675322,
+ "lng": 27.265299,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

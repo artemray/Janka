@@ -1,0 +1,23 @@
+{
+ "id": "streki-hlusk",
+ "name": {
+  "ru": "Стреки",
+  "be": "Стрэкі",
+  "en": "Streki"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Стреки Стрэкі Streki Фольварок Стреки",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "plabancy",
+ "name": {
+  "ru": "Плебанцы",
+  "be": "Плябанцы",
+  "en": "Plabancy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Плебанцы Плябанцы Plabancy Дерев. Плебанцы",
+ "docs": [],
+ "lat": 53.750271,
+ "lng": 27.593714,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

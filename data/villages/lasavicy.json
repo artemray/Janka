@@ -1,0 +1,23 @@
+{
+ "id": "lasavicy",
+ "name": {
+  "ru": "Лашевичи",
+  "be": "Лашавічы",
+  "en": "Łašavičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Лашевичи Лашавічы Łašavičy Łaszewicze Wieś Łaszewicze",
+ "docs": [],
+ "lat": 52.992573,
+ "lng": 24.226082,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

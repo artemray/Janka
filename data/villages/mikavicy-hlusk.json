@@ -1,0 +1,23 @@
+{
+ "id": "mikavicy-hlusk",
+ "name": {
+  "ru": "Миковичи",
+  "be": "Мікавічы",
+  "en": "Mikavičy"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Миковичи Мікавічы Mikavičy Застенок Миковичи",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

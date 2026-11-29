@@ -1,0 +1,23 @@
+{
+ "id": "sinialo",
+ "name": {
+  "ru": "Синило",
+  "be": "Сіняло",
+  "en": "Siniało"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Синило Сіняло Siniało Деревня Синило",
+ "docs": [],
+ "lat": 53.782459,
+ "lng": 27.736511,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "cielaki",
+ "name": {
+  "ru": "Теляки",
+  "be": "Целякі",
+  "en": "Cielaki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Теляки Целякі Cielaki Telaki Wieś Telaki",
+ "docs": [],
+ "lat": 52.918652,
+ "lng": 24.37051,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

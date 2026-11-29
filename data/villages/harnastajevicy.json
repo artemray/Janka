@@ -1,0 +1,23 @@
+{
+ "id": "harnastajevicy",
+ "name": {
+  "ru": "Горностаевичи",
+  "be": "Гарнастаевічы",
+  "en": "Harnastajevičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Горностаевичи Гарнастаевічы Harnastajevičy Hornostajewicze",
+ "docs": [],
+ "lat": 52.985354,
+ "lng": 24.390496,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

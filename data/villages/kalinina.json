@@ -1,0 +1,23 @@
+{
+ "id": "kalinina",
+ "name": {
+  "ru": "Калинино",
+  "be": "Калініна",
+  "en": "Kalinina"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Калинино Калініна Kalinina Игнатичи Имение Игнатичи",
+ "docs": [],
+ "lat": 53.738605,
+ "lng": 27.55351,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

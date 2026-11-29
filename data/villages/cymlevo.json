@@ -1,0 +1,23 @@
+{
+ "id": "cymlevo",
+ "name": {
+  "ru": "Цымлево",
+  "be": "Цымлево",
+  "en": "Cymlevo"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Цымлево Cymlevo Cymlewo Cymlewo uroczysko",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

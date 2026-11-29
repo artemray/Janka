@@ -1,0 +1,23 @@
+{
+ "id": "chrustava",
+ "name": {
+  "ru": "Хрустово",
+  "be": "Хрустава",
+  "en": "Chrustava"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Хрустово Хрустава Chrustava Chrustowo Wieś Chrustowo",
+ "docs": [],
+ "lat": 52.968861,
+ "lng": 24.32897,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

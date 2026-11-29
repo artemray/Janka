@@ -1,0 +1,23 @@
+{
+ "id": "dambrava-hlusk",
+ "name": {
+  "ru": "Домброва",
+  "be": "Дамбрава",
+  "en": "Dambrava"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Домброва Дамбрава Dambrava Околица Домброва",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

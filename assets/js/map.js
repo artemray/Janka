@@ -424,7 +424,10 @@
   drawModes(); drawLegend(); fitAll(); start();
   /* названия и точки мест, поправленные дедичами и старостами (лист «Места» таблицы правок) */
   loadOwners().then((o) => {
-    if (!o || !applyPlaces(villages, o.places) || mode !== 'v') return;
+    if (!o) return;
+    let nv = applyPlaces(villages, o.places), np = applyPlaces(places, o.places, 'p:');   /* и храмы: название и точка */
+    for (let i = villages.length - 1; i >= 0; i--) if ((o.places['v:' + villages[i].id] || {}).merge) { villages.splice(i, 1); nv++; }   /* объединённые — одной точкой */
+    if (!(mode === 'v' ? nv : np)) return;
     drawMarkers();
     if (selected) { const v = villages.find((y) => y.id === selected); if (v) renderVillage(v); }
   }).catch(() => {});

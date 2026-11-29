@@ -1,0 +1,23 @@
+{
+ "id": "lapcievicy-stankava",
+ "name": {
+  "ru": "Лаптевичи",
+  "be": "Лапцевічы",
+  "en": "Łapcievičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "stankava",
+ "alt": "Лаптевичи (ныне Васильково) Лаптевичи Лапцевічы Łapcievičy",
+ "docs": [],
+ "lat": 53.648977,
+ "lng": 27.288409,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

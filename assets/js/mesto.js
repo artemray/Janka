@@ -2,12 +2,15 @@
    староста уезда и великий князь меняют сразу, у остальных — предложение, которое одобряет державца, староста или великий князь
    (страница «Управление владением», razbor.js). Журнал — лист «Места» таблицы правок (Apps Script, action place / placeReview).
    window.JankaPlaceEdit(target, hint) — окно правки; window.JankaCanEditPlace(target) — можно ли предложить (вошёл);
-   window.JankaCanApplyPlace(target) — меняет ли сразу. Кнопка «✎ Название и точка» — на странице места (derevnja.html). */
+   window.JankaCanApplyPlace(target) — меняет ли сразу. Кнопка «✎ Название и точка» — на странице места (derevnja.html) и храма (prihod.html). */
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
   btn: L3('✎ Название и точка', '✎ Назва і пункт', '✎ Name and location'),
   title: L3('Название и точка на карте', 'Назва і пункт на мапе', 'Name and map location'),
   ru: L3('Название по-русски', 'Назва па-руску', 'Name in Russian'), be: L3('По-белорусски', 'Па-беларуску', 'In Belarusian'), en: L3('Латинкой — сама из белорусского', 'Лацінкай — сама з беларускага', 'Latin — made from Belarusian'),
+  mg: L3('Это то же место, что… (если оно записано дважды — например, в списке костёла и в списке церкви)', 'Гэта тое ж месца, што… (калі яно запісана двойчы — напрыклад, у спісе касцёла і ў спісе царквы)', 'This is the same place as… (if it is recorded twice — e.g. in the Catholic and the Orthodox lists)'),
+  mgPh: L3('начните вводить название', 'пачніце ўводзіць назву', 'start typing a name'),
+  mgBad: L3('Выберите место из списка.', 'Выберыце месца са спісу.', 'Choose a place from the list.'),
   pt: L3('Точка: щёлкните по карте или вставьте координаты', 'Пункт: пстрыкніце па мапе або ўстаўце каардынаты', 'Location: click the map or paste coordinates'),
   ptPh: '53.904, 27.561',
   none: L3('Точки пока нет', 'Пункту пакуль няма', 'No location yet'),
@@ -41,11 +44,14 @@ const parsePt = (s) => { const m = /(-?\d{1,2}[.,]\d+)\s*[,;\s]\s*(-?\d{1,3}[.,]
 window.JankaPlaceEdit = async function (target, hint) {
   if (!ctx || !ctx.auth.currentUser) { if (window.JankaLogin) window.JankaLogin(S.login); return; }
   const direct = await canApply(target);
-  const id = target.slice(2);
+  const id = target.slice(2), church = target[0] === 'p';
   let v = {};
-  try { v = (await loadJSON('data/villages.json')).find((x) => x.id === id) || {}; } catch (e) {}
-  const o = await loadOwners(); applyPlaces(v, o && o.places);
-  const old = { ru: (v.name || {}).ru || '', be: (v.name || {}).be || '', en: (v.name || {}).en || '', lat: v.lat, lng: v.lng };
+  try { v = (await loadJSON(church ? 'data/places.json' : 'data/villages.json')).find((x) => x.id === id) || {}; } catch (e) {}
+  const o = await loadOwners(); applyPlaces(v, o && o.places, target.slice(0, 2));
+  const old = { ru: (v.name || {}).ru || '', be: (v.name || {}).be || '', en: (v.name || {}).en || '', lat: v.lat, lng: v.lng, merge: ((o && o.places[target]) || {}).merge || '' };
+  let all = [];
+  if (!church) try { all = (await loadJSON('data/villages.json')).filter((x) => x.id !== id); applyPlaces(all, o && o.places); } catch (e) {}
+  const lab = (x) => `${pick(x.name)} · ${x.region ? pick(x.region).split(',')[0] : x.parish || ''} · ${x.id}`;
   let d = document.getElementById('mesto-dlg');
   if (d) d.remove();
   d = document.createElement('dialog'); d.id = 'mesto-dlg'; d.className = 'acct-dlg mesto-dlg';
@@ -54,6 +60,8 @@ window.JankaPlaceEdit = async function (target, hint) {
       <div class="mesto-names">${['ru', 'be', 'en'].map((k) => `<label>${esc(S[k])}<input name="${k}" value="${esc(old[k])}" maxlength="120"${k === 'en' ? ' readonly tabindex="-1"' : ''}></label>`).join('')}</div>
       <label>${esc(S.pt)}<input name="pt" value="${old.lat != null ? `${old.lat}, ${old.lng}` : ''}" placeholder="${S.ptPh}"></label>
       <div class="mesto-map"></div>
+      ${church ? '' : `<label>${esc(S.mg)}<input name="mg" list="mesto-all" placeholder="${esc(S.mgPh)}" value="${esc(old.merge ? (all.find((x) => 'v:' + x.id === old.merge) ? lab(all.find((x) => 'v:' + x.id === old.merge)) : old.merge.slice(2)) : '')}"></label>
+      <datalist id="mesto-all">${all.map((x) => `<option value="${esc(lab(x))}">`).join('')}</datalist>`}
       <p class="mem-rules">${esc(direct ? S.note : S.noteProp)}</p>
       <p class="al-msg" role="status"></p>
       <div class="mem-btns"><button type="submit" class="al-main">${esc(direct ? S.save : S.saveProp)}</button><button type="button" class="linkbtn" data-c>${esc(S.cancel)}</button></div>
@@ -82,6 +90,11 @@ window.JankaPlaceEdit = async function (target, hint) {
     const pt = f.pt.value.trim() ? parsePt(f.pt.value) : null;
     if (f.pt.value.trim() && !pt) { msg.textContent = S.bad; return; }
     const body = { action: 'place', token: await ctx.auth.currentUser.getIdToken(), target, old, name: { ru: f.ru.value.trim(), be: f.be.value.trim(), en: f.en.value.trim() } };
+    if (f.mg) {
+      const mv = f.mg.value.trim(), mid = mv ? (mv.split(' · ').pop() || '').trim() : '';
+      if (mv && !all.some((x) => x.id === mid)) { msg.textContent = S.mgBad; return; }
+      if ((mid ? 'v:' + mid : '') !== old.merge) body.merge = mid ? 'v:' + mid : '';
+    }
     if (pt && (pt[0] !== old.lat || pt[1] !== old.lng)) { body.lat = pt[0]; body.lng = pt[1]; }
     const b = f.querySelector('.al-main'); b.disabled = true; msg.textContent = '…';
     try {
@@ -97,9 +110,9 @@ window.JankaPlaceEdit = async function (target, hint) {
 /* страница места: имя из правок и кнопка для тех, кому можно */
 (async function () {
   ctx = await window.JankaReady;
-  const q = new URLSearchParams(location.search), id = /derevnja\.html/.test(location.pathname) && q.get('v');
-  if (!id) return;
-  const target = 'v:' + id;
+  const q = new URLSearchParams(location.search), vid = /derevnja\.html/.test(location.pathname) && q.get('v'), pid = /prihod\.html/.test(location.pathname) && q.get('p');
+  if (!vid && !pid) return;
+  const target = vid ? 'v:' + vid : 'p:' + pid;   /* место или храм */
   for (let i = 0; i < 50 && !document.querySelector('#hero h1'); i++) await new Promise((r) => setTimeout(r, 200));
   const h = document.querySelector('#hero h1'); if (!h) return;
   loadOwners().then((o) => { const e = o && o.places[target]; const n = e && (e[LANG] || e.ru); if (n) { h.textContent = n; document.title = `${n} — Янка | Janka`; } });

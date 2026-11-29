@@ -1,0 +1,23 @@
+{
+ "id": "zosina-stankava",
+ "name": {
+  "ru": "Зосино",
+  "be": "Зосіна",
+  "en": "Zosina"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "stankava",
+ "alt": "Зосино Зосіна Zosina",
+ "docs": [],
+ "lat": 53.667599,
+ "lng": 27.273485,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

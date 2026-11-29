@@ -1,0 +1,23 @@
+{
+ "id": "dzierhaji",
+ "name": {
+  "ru": "Дергаи",
+  "be": "Дзергаі",
+  "en": "Dzierhaji"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Дергаи Дзергаі Dzierhaji Дерев. Дергаи",
+ "docs": [],
+ "lat": 53.764156,
+ "lng": 27.604576,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

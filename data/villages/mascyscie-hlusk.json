@@ -1,0 +1,23 @@
+{
+ "id": "mascyscie-hlusk",
+ "name": {
+  "ru": "Мощище",
+  "be": "Машчышче",
+  "en": "Maščyščie"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Мощище Машчышче Maščyščie Околица Мощище",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

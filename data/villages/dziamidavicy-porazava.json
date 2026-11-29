@@ -1,0 +1,23 @@
+{
+ "id": "dziamidavicy-porazava",
+ "name": {
+  "ru": "Демидовичи",
+  "be": "Дзямідавічы",
+  "en": "Dziamidavičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Демидовичи Дзямідавічы Dziamidavičy Dziemidowicze Wieś Dziemidowicze",
+ "docs": [],
+ "lat": 53.004742,
+ "lng": 24.456079,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

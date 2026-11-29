@@ -1,0 +1,23 @@
+{
+ "id": "slabodka-karaliscavicy",
+ "name": {
+  "ru": "Слободка",
+  "be": "Слабодка",
+  "en": "Słabodka"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "karaliscavicy-kasciol",
+ "alt": "Слободка Слабодка Słabodka",
+ "docs": [],
+ "lat": 53.79524,
+ "lng": 27.35656,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

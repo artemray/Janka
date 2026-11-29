@@ -1,0 +1,23 @@
+{
+ "id": "leski",
+ "name": {
+  "ru": "Лески",
+  "be": "Лескі",
+  "en": "Leski"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Лески Лескі Leski Folwarek Leski",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

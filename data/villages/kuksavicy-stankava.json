@@ -1,0 +1,23 @@
+{
+ "id": "kuksavicy-stankava",
+ "name": {
+  "ru": "Кукшевичи",
+  "be": "Кукшавічы",
+  "en": "Kukšavičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "stankava",
+ "alt": "Кукшевичи Кукшавічы Kukšavičy",
+ "docs": [],
+ "lat": 53.663399,
+ "lng": 27.219374,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

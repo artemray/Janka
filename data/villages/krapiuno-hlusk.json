@@ -1,0 +1,23 @@
+{
+ "id": "krapiuno-hlusk",
+ "name": {
+  "ru": "Кропивно",
+  "be": "Крапіўно",
+  "en": "Krapiŭno"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "hlusk-kasciol",
+ "alt": "Кропивно Крапіўно Krapiŭno Деревня Кропивно",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "kraski",
+ "name": {
+  "ru": "Краски",
+  "be": "Краскі",
+  "en": "Kraski"
+ },
+ "kind": {
+  "ru": "имение",
+  "be": "маёнтак",
+  "en": "estate"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Краски Краскі Kraski Majątek Kraski",
+ "docs": [],
+ "lat": 52.959235,
+ "lng": 24.561751,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

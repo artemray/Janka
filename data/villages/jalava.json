@@ -1,0 +1,23 @@
+{
+ "id": "jalava",
+ "name": {
+  "ru": "Ялово",
+  "be": "Ялава",
+  "en": "Jałava"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Ялово Ялава Jałava Jałowo Jałowo uroczysko",
+ "docs": [],
+ "lat": 52.852952,
+ "lng": 24.269761,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}

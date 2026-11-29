@@ -1,0 +1,23 @@
+{
+ "id": "antupovo",
+ "name": {
+  "ru": "Антупово",
+  "be": "Антупово",
+  "en": "Antupovo"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "porazava-kasciol",
+ "alt": "Антупово Antupovo Antupowo Folwarek Antupowo",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Волковысский уезд, Гродненская губерния",
+  "be": "Ваўкавыскі павет, Гродзенская губерня",
+  "en": "Vaŭkavysk district, Hrodna governorate"
+ }
+}
