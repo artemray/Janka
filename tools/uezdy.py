@@ -21,7 +21,15 @@ manual = J('data/spravochnik/prihod-uezd.json') if os.path.exists(os.path.join(R
 manual = {k: v for k, v in manual.items() if not k.startswith('_')}
 
 U, by_ru = {}, {}          # id → names; «Минский» → id
+# справочник уездов (все уезды губерний нынешней Беларуси, 1905–1910) — названия и id отсюда
+SP = J('data/spravochnik/uezdy.json') if os.path.exists(os.path.join(ROOT, 'data/spravochnik/uezdy.json')) else {}
+for k, v in SP.items():
+    if k.startswith('_'): continue
+    U[k] = {'ru': v['ru'], 'be': v['be'], 'en': v['en'], 'gub': v.get('gub', {})}
+    for w in {v['ru'].split()[0], v['ru'].split()[0].replace('ё', 'е')}: by_ru[w] = k
 def add_u(names):
+    w0 = names['ru'].split()[0]
+    if w0 in by_ru: return by_ru[w0]
     uid = re.sub('[^a-z]', '', unicodedata.normalize('NFKD', names['en'].split()[0].lower().translate(LAT)).encode('ascii', 'ignore').decode())
     U.setdefault(uid, {'ru': names['ru'].split(',')[0], 'be': names['be'].split(',')[0], 'en': names['en'].split(',')[0]})
     by_ru[names['ru'].split()[0]] = uid
@@ -39,7 +47,7 @@ for d in V.values():
     if isinstance(d.get('region'), dict) and 'уезд' in d['region'].get('ru', ''):
         d['region'] = uez_part(d['region'])
         add_u(d['region'])
-for k, (ru, be, en) in {'Минский': ('Минский уезд', 'Мінскі павет', 'Minski district'), 'Игуменский': ('Игуменский уезд', 'Ігуменскі павет', 'Ihumienski district'),
+for k, (ru, be, en) in {} if SP else {'Минский': ('Минский уезд', 'Мінскі павет', 'Minski district'), 'Игуменский': ('Игуменский уезд', 'Ігуменскі павет', 'Ihumienski district'),
                         'Ошмянский': ('Ошмянский уезд', 'Ашмянскі павет', 'Ašmianski district'), 'Бобруйский': ('Бобруйский уезд', 'Бабруйскі павет', 'Babrujski district'),
                         'Мозырский': ('Мозырский уезд', 'Мазырскі павет', 'Mazyrski district')}.items():
     if k not in by_ru: add_u({'ru': ru, 'be': be, 'en': en})
@@ -89,7 +97,7 @@ for vid, d in V.items():
     print('  место без уезда:', vid, file=sys.stderr)
 
 used = set(M.values())
-out = {'u': {k: v for k, v in sorted(U.items()) if k in used}, 'm': dict(sorted(M.items()))}
+out = {'u': {k: v for k, v in sorted(U.items()) if k in used or k in SP}, 'm': dict(sorted(M.items()))}
 # волости (державца держит волость): справочник data/spravochnik/volosti.json → w (названия), mw (место → волость)
 vp = os.path.join(ROOT, 'data/spravochnik/volosti.json')
 if os.path.exists(vp):

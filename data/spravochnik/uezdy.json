@@ -1,0 +1,555 @@
+{
+ "_": "Уезды губерний на территории нынешней Беларуси (1905–1910; список автора — Google-таблица 1keyxaUATikyVKr8oKkZIeKx8bKB5UomTHPeesRZ8jtw, лист «Уезды»). id прежних уездов сохранены (на них назначены старосты). tools/uezdy.py берёт отсюда названия и выводит все уезды.",
+ "bobrujski": {
+  "ru": "Бобруйский уезд",
+  "be": "Бабруйскі павет",
+  "en": "Babrujski district",
+  "gub": {
+   "ru": "Минская губерния",
+   "be": "Мінская губерня",
+   "en": "Minskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 22
+ },
+ "borysouski": {
+  "ru": "Борисовский уезд",
+  "be": "Барысаўскі павет",
+  "en": "Barysaŭski district",
+  "gub": {
+   "ru": "Минская губерния",
+   "be": "Мінская губерня",
+   "en": "Minskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 28
+ },
+ "ihumienski": {
+  "ru": "Игуменский уезд",
+  "be": "Ігуменскі павет",
+  "en": "Ihumienski district",
+  "gub": {
+   "ru": "Минская губерния",
+   "be": "Мінская губерня",
+   "en": "Minskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 22
+ },
+ "minski": {
+  "ru": "Минский уезд",
+  "be": "Мінскі павет",
+  "en": "Minski district",
+  "gub": {
+   "ru": "Минская губерния",
+   "be": "Мінская губерня",
+   "en": "Minskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 16
+ },
+ "mozyrski": {
+  "ru": "Мозырский уезд",
+  "be": "Мазырскі павет",
+  "en": "Mazyrski district",
+  "gub": {
+   "ru": "Минская губерния",
+   "be": "Мінская губерня",
+   "en": "Minskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 22
+ },
+ "novohrudski": {
+  "ru": "Новогрудский уезд",
+  "be": "Навагрудскі павет",
+  "en": "Navahrudski district",
+  "gub": {
+   "ru": "Минская губерния",
+   "be": "Мінская губерня",
+   "en": "Minskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 23
+ },
+ "pinski": {
+  "ru": "Пинский уезд",
+  "be": "Пінскі павет",
+  "en": "Pinski district",
+  "gub": {
+   "ru": "Минская губерния",
+   "be": "Мінская губерня",
+   "en": "Minskaja governorate"
+  },
+  "now": "Беларусь; юг — Украина",
+  "volostej": 23
+ },
+ "recycki": {
+  "ru": "Речицкий уезд",
+  "be": "Рэчыцкі павет",
+  "en": "Rečycki district",
+  "gub": {
+   "ru": "Минская губерния",
+   "be": "Мінская губерня",
+   "en": "Minskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 23
+ },
+ "slucki": {
+  "ru": "Слуцкий уезд",
+  "be": "Слуцкі павет",
+  "en": "Słucki district",
+  "gub": {
+   "ru": "Минская губерния",
+   "be": "Мінская губерня",
+   "en": "Minskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 24
+ },
+ "bychauski": {
+  "ru": "Быховский уезд",
+  "be": "Быхаўскі павет",
+  "en": "Bychaŭski district",
+  "gub": {
+   "ru": "Могилёвская губерния",
+   "be": "Магілёўская губерня",
+   "en": "Mahiloŭskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 10
+ },
+ "homiel": {
+  "ru": "Гомельский уезд",
+  "be": "Гомельскі павет",
+  "en": "Homielski district",
+  "gub": {
+   "ru": "Могилёвская губерния",
+   "be": "Магілёўская губерня",
+   "en": "Mahiloŭskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 18
+ },
+ "horecki": {
+  "ru": "Горецкий уезд",
+  "be": "Горацкі павет",
+  "en": "Horacki district",
+  "gub": {
+   "ru": "Могилёвская губерния",
+   "be": "Магілёўская губерня",
+   "en": "Mahiloŭskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 12
+ },
+ "klimovicski": {
+  "ru": "Климовичский уезд",
+  "be": "Клімавіцкі павет",
+  "en": "Klimavicki district",
+  "gub": {
+   "ru": "Могилёвская губерния",
+   "be": "Магілёўская губерня",
+   "en": "Mahiloŭskaja governorate"
+  },
+  "now": "Беларусь; часть — Смоленская обл. РФ",
+  "volostej": 13
+ },
+ "mahilouski": {
+  "ru": "Могилёвский уезд",
+  "be": "Магілёўскі павет",
+  "en": "Mahiloŭski district",
+  "gub": {
+   "ru": "Могилёвская губерния",
+   "be": "Магілёўская губерня",
+   "en": "Mahiloŭskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 13
+ },
+ "mscislauski": {
+  "ru": "Мстиславский уезд",
+  "be": "Мсціслаўскі павет",
+  "en": "Mscisłaŭski district",
+  "gub": {
+   "ru": "Могилёвская губерния",
+   "be": "Магілёўская губерня",
+   "en": "Mahiloŭskaja governorate"
+  },
+  "now": "Беларусь; часть — Смоленская обл. РФ",
+  "volostej": 10
+ },
+ "arsanski": {
+  "ru": "Оршанский уезд",
+  "be": "Аршанскі павет",
+  "en": "Aršanski district",
+  "gub": {
+   "ru": "Могилёвская губерния",
+   "be": "Магілёўская губерня",
+   "en": "Mahiloŭskaja governorate"
+  },
+  "now": "Беларусь; часть — Смоленская обл. РФ",
+  "volostej": 16
+ },
+ "rahacouski": {
+  "ru": "Рогачёвский уезд",
+  "be": "Рагачоўскі павет",
+  "en": "Rahačoŭski district",
+  "gub": {
+   "ru": "Могилёвская губерния",
+   "be": "Магілёўская губерня",
+   "en": "Mahiloŭskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 14
+ },
+ "siennienski": {
+  "ru": "Сенненский уезд",
+  "be": "Сенненскі павет",
+  "en": "Siennienski district",
+  "gub": {
+   "ru": "Могилёвская губерния",
+   "be": "Магілёўская губерня",
+   "en": "Mahiloŭskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 15
+ },
+ "cavuski": {
+  "ru": "Чаусский уезд",
+  "be": "Чавускі павет",
+  "en": "Čavuski district",
+  "gub": {
+   "ru": "Могилёвская губерния",
+   "be": "Магілёўская губерня",
+   "en": "Mahiloŭskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 9
+ },
+ "cerykauski": {
+  "ru": "Чериковский уезд",
+  "be": "Чэрыкаўскі павет",
+  "en": "Čerykaŭski district",
+  "gub": {
+   "ru": "Могилёвская губерния",
+   "be": "Магілёўская губерня",
+   "en": "Mahiloŭskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 16
+ },
+ "vielizski": {
+  "ru": "Велижский уезд",
+  "be": "Веліжскі павет",
+  "en": "Vieližski district",
+  "gub": {
+   "ru": "Витебская губерния",
+   "be": "Віцебская губерня",
+   "en": "Viciebskaja governorate"
+  },
+  "now": "РФ (Смоленская и Псковская обл.)",
+  "volostej": 13
+ },
+ "viciebski": {
+  "ru": "Витебский уезд",
+  "be": "Віцебскі павет",
+  "en": "Viciebski district",
+  "gub": {
+   "ru": "Витебская губерния",
+   "be": "Віцебская губерня",
+   "en": "Viciebskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 15
+ },
+ "horodokski": {
+  "ru": "Городокский уезд",
+  "be": "Гарадоцкі павет",
+  "en": "Haradocki district",
+  "gub": {
+   "ru": "Витебская губерния",
+   "be": "Віцебская губерня",
+   "en": "Viciebskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 21
+ },
+ "dryssienski": {
+  "ru": "Дриссенский уезд",
+  "be": "Дрысенскі павет",
+  "en": "Drysienski district",
+  "gub": {
+   "ru": "Витебская губерния",
+   "be": "Віцебская губерня",
+   "en": "Viciebskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 17
+ },
+ "lepielski": {
+  "ru": "Лепельский уезд",
+  "be": "Лепельскі павет",
+  "en": "Lepielski district",
+  "gub": {
+   "ru": "Витебская губерния",
+   "be": "Віцебская губерня",
+   "en": "Viciebskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 26
+ },
+ "nievielski": {
+  "ru": "Невельский уезд",
+  "be": "Невельскі павет",
+  "en": "Nievielski district",
+  "gub": {
+   "ru": "Витебская губерния",
+   "be": "Віцебская губерня",
+   "en": "Viciebskaja governorate"
+  },
+  "now": "РФ (Псковская обл.)",
+  "volostej": 20
+ },
+ "polocki": {
+  "ru": "Полоцкий уезд",
+  "be": "Полацкі павет",
+  "en": "Połacki district",
+  "gub": {
+   "ru": "Витебская губерния",
+   "be": "Віцебская губерня",
+   "en": "Viciebskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 15
+ },
+ "siebiezski": {
+  "ru": "Себежский уезд",
+  "be": "Себежскі павет",
+  "en": "Siebiežski district",
+  "gub": {
+   "ru": "Витебская губерния",
+   "be": "Віцебская губерня",
+   "en": "Viciebskaja governorate"
+  },
+  "now": "РФ (Псковская обл.)",
+  "volostej": 17
+ },
+ "vilejski": {
+  "ru": "Вилейский уезд",
+  "be": "Вілейскі павет",
+  "en": "Vilejski district",
+  "gub": {
+   "ru": "Виленская губерния",
+   "be": "Віленская губерня",
+   "en": "Vilenskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 26
+ },
+ "vilenski": {
+  "ru": "Виленский уезд",
+  "be": "Віленскі павет",
+  "en": "Vilenski district",
+  "gub": {
+   "ru": "Виленская губерния",
+   "be": "Віленская губерня",
+   "en": "Vilenskaja governorate"
+  },
+  "now": "Литва; восток — Беларусь",
+  "volostej": 18
+ },
+ "dzisnienski": {
+  "ru": "Дисненский уезд",
+  "be": "Дзісенскі павет",
+  "en": "Dzisienski district",
+  "gub": {
+   "ru": "Виленская губерния",
+   "be": "Віленская губерня",
+   "en": "Vilenskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 21
+ },
+ "lidski": {
+  "ru": "Лидский уезд",
+  "be": "Лідскі павет",
+  "en": "Lidski district",
+  "gub": {
+   "ru": "Виленская губерния",
+   "be": "Віленская губерня",
+   "en": "Vilenskaja governorate"
+  },
+  "now": "Беларусь; окраина — Литва",
+  "volostej": 23
+ },
+ "osmianski": {
+  "ru": "Ошмянский уезд",
+  "be": "Ашмянскі павет",
+  "en": "Ašmianski district",
+  "gub": {
+   "ru": "Виленская губерния",
+   "be": "Віленская губерня",
+   "en": "Vilenskaja governorate"
+  },
+  "now": "Беларусь; окраина — Литва",
+  "volostej": 23
+ },
+ "sviencianski": {
+  "ru": "Свенцянский уезд",
+  "be": "Свянцянскі павет",
+  "en": "Sviancianski district",
+  "gub": {
+   "ru": "Виленская губерния",
+   "be": "Віленская губерня",
+   "en": "Vilenskaja governorate"
+  },
+  "now": "Восток — Беларусь, запад — Литва",
+  "volostej": 10
+ },
+ "bielostokski": {
+  "ru": "Белостокский уезд",
+  "be": "Беластоцкі павет",
+  "en": "Biełastocki district",
+  "gub": {
+   "ru": "Гродненская губерния",
+   "be": "Гродзенская губерня",
+   "en": "Hrodzienskaja governorate"
+  },
+  "now": "Польша",
+  "volostej": 11
+ },
+ "bielski": {
+  "ru": "Бельский уезд",
+  "be": "Бельскі павет",
+  "en": "Bielski district",
+  "gub": {
+   "ru": "Гродненская губерния",
+   "be": "Гродзенская губерня",
+   "en": "Hrodzienskaja governorate"
+  },
+  "now": "Польша",
+  "volostej": 15
+ },
+ "brescki": {
+  "ru": "Брестский уезд",
+  "be": "Брэсцкі павет",
+  "en": "Brescki district",
+  "gub": {
+   "ru": "Гродненская губерния",
+   "be": "Гродзенская губерня",
+   "en": "Hrodzienskaja governorate"
+  },
+  "now": "Беларусь; запад — Польша",
+  "volostej": 23
+ },
+ "volkovysski": {
+  "ru": "Волковысский уезд",
+  "be": "Ваўкавыскі павет",
+  "en": "Vaŭkavyski district",
+  "gub": {
+   "ru": "Гродненская губерния",
+   "be": "Гродзенская губерня",
+   "en": "Hrodzienskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 22
+ },
+ "hrodnienski": {
+  "ru": "Гродненский уезд",
+  "be": "Гродзенскі павет",
+  "en": "Hrodzienski district",
+  "gub": {
+   "ru": "Гродненская губерния",
+   "be": "Гродзенская губерня",
+   "en": "Hrodzienskaja governorate"
+  },
+  "now": "Беларусь; запад — Польша",
+  "volostej": 21
+ },
+ "kobrynski": {
+  "ru": "Кобринский уезд",
+  "be": "Кобрынскі павет",
+  "en": "Kobrynski district",
+  "gub": {
+   "ru": "Гродненская губерния",
+   "be": "Гродзенская губерня",
+   "en": "Hrodzienskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 30
+ },
+ "pruzanski": {
+  "ru": "Пружанский уезд",
+  "be": "Пружанскі павет",
+  "en": "Pružanski district",
+  "gub": {
+   "ru": "Гродненская губерния",
+   "be": "Гродзенская губерня",
+   "en": "Hrodzienskaja governorate"
+  },
+  "now": "Беларусь; запад — Польша",
+  "volostej": 19
+ },
+ "slonimski": {
+  "ru": "Слонимский уезд",
+  "be": "Слонімскі павет",
+  "en": "Słonimski district",
+  "gub": {
+   "ru": "Гродненская губерния",
+   "be": "Гродзенская губерня",
+   "en": "Hrodzienskaja governorate"
+  },
+  "now": "Беларусь",
+  "volostej": 23
+ },
+ "sokolski": {
+  "ru": "Сокольский уезд",
+  "be": "Сакольскі павет",
+  "en": "Sakolski district",
+  "gub": {
+   "ru": "Гродненская губерния",
+   "be": "Гродзенская губерня",
+   "en": "Hrodzienskaja governorate"
+  },
+  "now": "Польша",
+  "volostej": 13
+ },
+ "novaalaksandrauski": {
+  "ru": "Новоалександровский уезд",
+  "be": "Новааляксандраўскі павет",
+  "en": "Novaalaksandraŭski district",
+  "gub": {
+   "ru": "Ковенская губерния",
+   "be": "Ковенская губерня",
+   "en": "Kovienskaja governorate"
+  },
+  "now": "Литва; восток (Браслав) — Беларусь",
+  "volostej": 24
+ },
+ "auhustouski": {
+  "ru": "Августовский уезд",
+  "be": "Аўгустоўскі павет",
+  "en": "Aŭhustoŭski district",
+  "gub": {
+   "ru": "Сувалкская губерния",
+   "be": "Сувалкская губерня",
+   "en": "Suvałkskaja governorate"
+  },
+  "now": "Польша; восток (Сопоцкин) — Беларусь",
+  "volostej": 2
+ },
+ "surazski": {
+  "ru": "Суражский уезд",
+  "be": "Суражскі павет",
+  "en": "Suražski district",
+  "gub": {
+   "ru": "Черниговская губерния",
+   "be": "Чарнігаўская губерня",
+   "en": "Čarnihaŭskaja governorate"
+  },
+  "now": "РФ (Брянская обл.); 2 села — Беларусь",
+  "volostej": 2
+ }
+}
