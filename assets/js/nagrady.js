@@ -38,6 +38,7 @@ function counts(m, u, ex) {
     coins: (m.earned || 0) + hist.filter((h) => h.coins > 0 && !/^buy:/.test(h.why)).reduce((s, h) => s + h.coins, 0),
     gifts: hist.filter((h) => h.coins > 0 && !/^buy:/.test(h.why)).length,
     buys: hist.filter((h) => /^buy:/.test(h.why)).length,
+    buysMonth: hist.filter((h) => h.why === 'buy:month').length, rejected: (m.edits && m.edits.rejected) || 0,
     lands: (m.lands || []).length, villages: (m.lands || []).filter((x) => /^v:/.test(x)).length, rank: m.rank || 'крестьянин',
     created: u && u.metadata && u.metadata.creationTime ? new Date(u.metadata.creationTime).toISOString().slice(0, 10) : '',
     memories: ex ? ex.memories : null, letters: ex ? ex.letters : null, correspondents: ex ? ex.people : null,
