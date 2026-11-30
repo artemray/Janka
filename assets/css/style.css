@@ -921,3 +921,17 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 /* корзина почты */
 .ml-tnote { list-style: none; padding: 10px 14px; font-size: 12.5px; line-height: 1.45; color: var(--muted, #7a7266); border-bottom: 1px solid #ece4d4; }
 .ml-left { font-size: 11.5px; color: var(--muted, #7a7266); margin-left: 6px; }
+
+/* «Возный оглашает»: один вид для всех вестей, документы — крупнее (решение автора 30.11.2026) */
+.recent ul:has(.vs) { justify-content: flex-start; gap: 12px; }
+.recent li.vs time { font: italic 12px/1.3 var(--serif); color: #9a4a32; }
+.recent li.vs p { margin: 1px 0 0; font: 13.5px/1.45 var(--serif); color: var(--ink2); }
+.recent li.vs.vs-doc p { font-size: 15.5px; color: var(--ink); }
+.recent li.vs p a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.recent li.vs p a:hover { text-decoration-color: var(--ink); }
+
+.vs-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.vs-head h2 { margin: 0; }
+.vs-flt { display: flex; gap: 10px; }
+.vs-flt button { font: 12px/1 var(--sans); padding: 0; border: 0; background: none; color: var(--muted); cursor: pointer; }
+.vs-flt button[aria-pressed="true"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }

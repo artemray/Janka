@@ -108,18 +108,26 @@
   window.addEventListener('hashchange', () => { if ((location.hash === '#villages') !== (mode === 'v')) location.reload(); });
   /* «Недавно добавлено» — не длиннее блока «Почему „Янка“»: лишние строки снизу убираем (не меньше двух) */
   const fitRecent = () => {
+    if (window.JankaVestiOwn) return;
     const ul = document.getElementById('recent'), box = ul.parentElement, left = box.previousElementSibling;
     ul.style.justifyContent = 'flex-start';
-    ul.innerHTML = recent.map((r) => `<li>${r.href ? `<a href="${esc(r.href)}">${esc(pick(r.title))}</a>` : esc(pick(r.title))}<span>${esc(pick(r.code))}</span></li>`).join('');
+    /* документы крупно, вести возного о людях (vesti.js) — мельче, всё по дате (решение автора 30.11.2026) */
+    const docs = recent.map((r) => ({ date: String(r.date || '').slice(0, 10), html: `<li>${r.href ? `<a href="${esc(r.href)}">${esc(pick(r.title))}</a>` : esc(pick(r.title))}<span>${esc(pick(r.code))}</span></li>` }));
+    ul.innerHTML = docs.concat(window.JankaVesti || []).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)).map((x) => x.html).join('');
     if (left && getComputedStyle(box.parentElement).display === 'grid' && box.offsetTop === left.offsetTop) {
       const bottom = (el) => el.getBoundingClientRect().bottom;
-      while (ul.children.length > 2 && bottom(ul.lastElementChild) > bottom(left.lastElementChild) + 2) ul.lastElementChild.remove();
+      /* лишнее убираем снизу: сначала старые документы (их остаётся не меньше двух), потом вести */
+      while (ul.children.length > 2 && bottom(ul.lastElementChild) > bottom(left.lastElementChild) + 2) {
+        const d = [...ul.children].filter((li) => !li.classList.contains('vs')), v = [...ul.children].filter((li) => li.classList.contains('vs'));
+        (d.length > 2 || !v.length ? d[d.length - 1] : v[v.length - 1]).remove();
+      }
     }
     ul.style.justifyContent = '';
   };
   fitRecent();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitRecent); /* PT Serif/Sans меняют высоту строк */
   let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(fitRecent, 150); });
+  document.addEventListener('janka-vesti', fitRecent);
 
   const parishCache = {};
   let selected = null; let factIndex = 0;

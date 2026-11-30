@@ -25,7 +25,8 @@ function doPost(e) {
   try {
     const d = JSON.parse(e.postData.contents);
     if (d.action === 'owners') return out(owners());
-    if (d.action === 'person') return out(person(d));                       // карточка человека по UID (подпись «Индекс прислал») — открыто, без входа                       // кто дедич какой деревни или храма — открыто, без входа
+    if (d.action === 'person') return out(person(d));
+    if (d.action === 'vesti') return out(vesti());                          // «Возный оглашает»: кто чем пожалован — открыто, без входа                       // карточка человека по UID (подпись «Индекс прислал») — открыто, без входа                       // кто дедич какой деревни или храма — открыто, без входа
     const u = checkUser(d.token);
     if (!u) return out({ ok: false, err: 'auth' });
     const act = d.action || 'edit';
@@ -146,6 +147,47 @@ function person(d) {
   return { ok: true, people };
 }
 
+/* ---------- «Возный оглашает» (решение автора 30.11.2026) ----------
+   Лист «Вести»: Дата | Вид (land — владения, rank — сословие, text — своя весть) | UID | Что (p:/v:/o:/w:/u: через запятую или сословие) |
+   Текст RU | Текст BE | Текст EN | Показывать (пусто/«да» — да, «нет» — скрыть). Сайт пишет текст сам в духе старых объявлений;
+   своя весть — вид «text» и текст в колонках E–G (автор вписывает руками). */
+const VH = ['Дата', 'Вид', 'UID', 'Что', 'Текст RU', 'Текст BE', 'Текст EN', 'Показывать'];
+function vestiSheet() {
+  let sh = ss().getSheetByName('Вести');
+  if (!sh) {
+    sh = ss().insertSheet('Вести'); sh.setFrozenRows(1); sh.getRange(1, 1, 1, VH.length).setValues([VH]);
+    /* первый раз — уже розданные владения, с датой первого захода человека (точных дат раздачи нет) */
+    const add = [];
+    rows('Люди').forEach((r) => { const ls = String(r[6] || '').trim(), st = normRank(r[5]);
+      if (ls && st !== GK) add.push([r[3] instanceof Date ? r[3] : new Date(), 'land', String(r[0]), ls, '', '', '', '']); });
+    if (add.length) sh.getRange(2, 1, add.length, VH.length).setValues(add);
+  }
+  return sh;
+}
+function vestAdd(kind, uid, what) {
+  try { const sh = vestiSheet(); sh.appendRow([new Date(), kind, uid, what, '', '', '', '']); CacheService.getScriptCache().remove('vesti'); } catch (e) {}
+}
+function vestLands(uid, added) {
+  if (!added || !added.length) return;
+  const by = {}; added.forEach((t) => { const k = t[0] === 'o' ? 'v' : t[0]; (by[k] = by[k] || []).push(t); });   // деревни, храмы, волости, уезды — отдельными вестями
+  Object.keys(by).forEach((k) => vestAdd('land', uid, by[k].join(', ')));
+}
+function vesti() {
+  const c = CacheService.getScriptCache(), hit = c.get('vesti'); if (hit) return JSON.parse(hit);
+  const P = {}; rows('Люди').forEach((r) => { P[String(r[0])] = { name: String(r[1] || '').slice(0, 80), sex: String(r[7] || ''), rank: normRank(r[5]) }; });
+  const v = vestiSheet().getDataRange().getValues().slice(1), list = [];
+  for (let i = v.length - 1; i >= 0 && list.length < 40; i--) {
+    const r = v[i]; if (String(r[7]).trim() === 'нет') continue;
+    const kind = String(r[1]).trim(), p = P[String(r[2])] || {};
+    if (kind !== 'text' && !p.name) continue;
+    list.push({ date: r[0] instanceof Date ? Utilities.formatDate(r[0], 'Europe/Minsk', "yyyy-MM-dd'T'HH:mm:ssXXX") : String(r[0]).slice(0, 10), kind, uid: String(r[2]),
+      name: p.name || '', sex: p.sex || '', rank: p.rank || '', what: String(r[3] || ''), ru: String(r[4] || ''), be: String(r[5] || ''), en: String(r[6] || '') });
+  }
+  const res = { ok: true, vesti: list };
+  try { c.put('vesti', JSON.stringify(res), 300); } catch (e) {}
+  return res;
+}
+
 function owners() {
   const c = CacheService.getScriptCache(), hit = c.get('owners3'); if (hit) return JSON.parse(hit);
   const o = {}, kal = {}, people = {}, acc = {};
@@ -172,8 +214,10 @@ function setLands(d) {
     const busy = String(v[j][6] || '').split(',').map((x) => x.trim()).filter((x) => x[0] !== 'p' && want.indexOf(x) >= 0);   // у храма может быть несколько калятаров (30.11.2026)
     if (busy.length) return { ok: false, err: 'taken', who: String(v[j][1] || v[j][2]), what: busy };
   }
+  const was = String(v[i][6] || '').split(',').map((x) => x.trim()).filter(Boolean);
   sh.getRange(i + 1, 7).setValue(want.join(', '));
   CacheService.getScriptCache().remove('owners3');
+  vestLands(uid, want.filter((x) => was.indexOf(x) < 0));
   return admin();
 }
 
@@ -328,8 +372,10 @@ function setRank(d) {
   const i = v.findIndex((x) => String(x[0]) === uid);
   if (i < 1) return { ok: false, err: 'nouser' };
   if (normRank(v[i][5]) === GK) return { ok: false, err: 'prince' };
+  const old = normRank(v[i][5]);
   sh.getRange(i + 1, 6).setValue(r);
   CacheService.getScriptCache().remove('r_' + uid);
+  if (r && r !== old && HOLDERS.indexOf(r) > HOLDERS.indexOf(old)) vestAdd('rank', uid, r);   // только повышение
   return admin();
 }
 function credit(d, u) {
@@ -531,6 +577,7 @@ function claimReview(d, u) {
     P.getRange(i + 1, 7).setValue(ls.join(', '));
     if (normRank(v[i][5]) === 'крестьянин') P.getRange(i + 1, 6).setValue('шляхтич');
     const c = CacheService.getScriptCache(); c.remove('owners3'); c.remove('r_' + uid);
+    vestLands(uid, [t]);
   }
   sh.getRange(row, 7, 1, 3).setValues([[verdict === 'accept' ? 'принята' : 'отклонена', s(u.displayName || GK, 80), note]]);
   return admin();
