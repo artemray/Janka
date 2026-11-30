@@ -2053,5 +2053,37 @@
    "hh": 252,
    "places": 70
   }
+ },
+ {
+  "id": "cerni",
+  "name": {
+   "ru": "Черни",
+   "be": "Чэрні",
+   "en": "Černi"
+  },
+  "church": {
+   "ru": "Церковь Иоанна Богослова",
+   "be": "Царква Іаана Багаслова",
+   "en": "Church of St John the Apostle"
+  },
+  "rite": "east",
+  "lat": 52.150391,
+  "lng": 23.755852,
+  "coverage": 1,
+  "years": "1823",
+  "stats": null,
+  "icon": "img/cerni-icon.webp",
+  "page": true,
+  "alt": "Черни Чэрні Černi Cerni Czerni церковь царква Чернинская церковь Иоанна Богослова прихожане",
+  "selective": true,
+  "lists": [
+   "1823"
+  ],
+  "listStats": {
+   "year": "1823",
+   "people": 1013,
+   "hh": 41,
+   "places": 10
+  }
  }
 ]

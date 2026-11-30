@@ -1,0 +1,23 @@
+{
+ "id": "klimovicy",
+ "name": {
+  "ru": "Климовичи",
+  "be": "Клімовічы",
+  "en": "Klimovičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cerni",
+ "alt": "Климовичи Клімовічы Klimovičy Д. Климовичи",
+ "docs": [],
+ "lat": 52.174402,
+ "lng": 23.799424,
+ "region": {
+  "ru": "Брестский уезд, Гродненская губерния",
+  "be": "Брэсцкі павет, Гродзенская губерня",
+  "en": "Brescki district, Hrodzienskaja governorate"
+ }
+}

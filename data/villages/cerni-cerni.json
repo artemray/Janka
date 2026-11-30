@@ -1,0 +1,23 @@
+{
+ "id": "cerni-cerni",
+ "name": {
+  "ru": "Черни",
+  "be": "Чэрні",
+  "en": "Černi"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cerni",
+ "alt": "Черни Чэрні Černi Д. Черни",
+ "docs": [],
+ "lat": 52.150391,
+ "lng": 23.755852,
+ "region": {
+  "ru": "Брестский уезд, Гродненская губерния",
+  "be": "Брэсцкі павет, Гродзенская губерня",
+  "en": "Brescki district, Hrodzienskaja governorate"
+ }
+}

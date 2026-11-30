@@ -1,0 +1,23 @@
+{
+ "id": "vialun",
+ "name": {
+  "ru": "Велюнь",
+  "be": "Вялюнь",
+  "en": "Vialuń"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cerni",
+ "alt": "Велюнь Вялюнь Vialuń Д. Велюнь",
+ "docs": [],
+ "lat": 52.176445,
+ "lng": 23.835311,
+ "region": {
+  "ru": "Брестский уезд, Гродненская губерния",
+  "be": "Брэсцкі павет, Гродзенская губерня",
+  "en": "Brescki district, Hrodzienskaja governorate"
+ }
+}

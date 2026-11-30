@@ -1,0 +1,23 @@
+{
+ "id": "zycin",
+ "name": {
+  "ru": "Житин",
+  "be": "Жыцін",
+  "en": "Žycin"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cerni",
+ "alt": "Житин Жыцін Žycin Д. Житин",
+ "docs": [],
+ "lat": 52.264369,
+ "lng": 23.943616,
+ "region": {
+  "ru": "Брестский уезд, Гродненская губерния",
+  "be": "Брэсцкі павет, Гродзенская губерня",
+  "en": "Brescki district, Hrodzienskaja governorate"
+ }
+}

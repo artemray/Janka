@@ -1,0 +1,60 @@
+{
+ "id": "cerni",
+ "name": {
+  "ru": "Черни",
+  "be": "Чэрні",
+  "en": "Černi"
+ },
+ "church": {
+  "ru": "Церковь св. апостола Иоанна Богослова · Брестский уезд",
+  "be": "Царква св. апостала Іаана Багаслова · Брэсцкі павет",
+  "en": "Church of St John the Apostle · Brest district"
+ },
+ "rite": "east",
+ "panorama": "img/cerni-panorama.webp",
+ "description": {
+  "ru": "Приход в деревне Черни Брестского уезда Гродненской губернии (ныне Брестский район), церковь святого апостола Иоанна Богослова. Индекс — список прихожан 1823 года по 10 деревням прихода: 1013 человек (500 мужчин, 513 женщин), 144 дворов. Индекс составлен вручную Станиславом Шпильчуком (каждая строка набрана человеком, без автоматического распознавания), с возрастом и родством внутри двора.",
+  "be": "Парафія ў вёсцы Чэрні Брэсцкага павета Гродзенскай губерні (цяпер Брэсцкі раён), царква святога апостала Іаана Багаслова. Індэкс — спіс парафіян 1823 года па 10 вёсках парафіі: 1013 чалавек (500 мужчын, 513 жанчын), 144 двароў. Індэкс складзены ўручную Станіславам Шпільчуком (кожны радок набраны чалавекам, без аўтаматычнага распазнавання), з узростам і роднасцю ўнутры двара.",
+  "en": "The parish in the village of Černi, Brest district, Hrodna province (now Brest district), church of St John the Apostle and Evangelist. The index is the 1823 list of parishioners in the 10 villages of the parish: 1013 people (500 men, 513 women), 144 households. The index was compiled by hand by Stanisłaŭ Szpilczuk (every line typed by a person, no automatic text recognition), with ages and family relations within each household."
+ },
+ "chartNote": {
+  "ru": "список прихожан 1823 года",
+  "be": "спіс парафіян 1823 года",
+  "en": "list of parishioners, 1823"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "шифр не указан",
+   "years": "1823",
+   "records": "прихожане 1013 (м. 500, ж. 513)",
+   "link": ""
+  }
+ ],
+ "lists": [
+  {
+   "year": "1823",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/cerni/prihozhane-1823.csv",
+   "placesCsv": "data/parishes/cerni/mesta-1823.csv"
+  }
+ ],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/cerni-1823-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/cerni.xlsx"
+  },
+  {
+   "label": "CSV · 1823",
+   "href": "data/parishes/cerni/prihozhane-1823.csv"
+  }
+ ],
+ "alt": "Черни Чэрні Černi Cerni Czerni церковь царква Чернинская церковь Иоанна Богослова прихожане",
+ "sheet": "1WcKSjppveqqmGOhp5ybx8-bXuTxlsbNfCSHTM4s0lkA"
+}

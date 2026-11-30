@@ -1,0 +1,23 @@
+{
+ "id": "mielasy",
+ "name": {
+  "ru": "Мелеши",
+  "be": "Меляшы",
+  "en": "Mielašy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cerni",
+ "alt": "Мелеши Меляшы Mielašy Д. Мелеши",
+ "docs": [],
+ "lat": 52.302831,
+ "lng": 23.964655,
+ "region": {
+  "ru": "Брестский уезд, Гродненская губерния",
+  "be": "Брэсцкі павет, Гродзенская губерня",
+  "en": "Brescki district, Hrodzienskaja governorate"
+ }
+}

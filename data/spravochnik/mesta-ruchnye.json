@@ -11037,6 +11037,226 @@
    "lng": 26.914523,
    "parish": "kuraniec-kasciol",
    "alt": "Вилейка Вілейка Vilejka Вилейская Инвалидная Команда Казенное содержание"
+  },
+  {
+   "id": "cerni-cerni",
+   "name": {
+    "ru": "Черни",
+    "be": "Чэрні",
+    "en": "Černi"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Брестский уезд, Гродненская губерния",
+    "be": "Брэсцкі павет, Гродзенская губерня",
+    "en": "Brescki district, Hrodzienskaja governorate"
+   },
+   "lat": 52.150391,
+   "lng": 23.755852,
+   "parish": "cerni",
+   "alt": "Черни Чэрні Černi Д. Черни"
+  },
+  {
+   "id": "masconka",
+   "name": {
+    "ru": "Мощёнка",
+    "be": "Машчонка",
+    "en": "Maščonka"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Брестский уезд, Гродненская губерния",
+    "be": "Брэсцкі павет, Гродзенская губерня",
+    "en": "Brescki district, Hrodzienskaja governorate"
+   },
+   "lat": 52.146621,
+   "lng": 23.724486,
+   "parish": "cerni",
+   "alt": "Мощёнка Машчонка Maščonka Мощенка Д. Мощенка"
+  },
+  {
+   "id": "sielachi",
+   "name": {
+    "ru": "Селяхи",
+    "be": "Селяхі",
+    "en": "Sielachi"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Брестский уезд, Гродненская губерния",
+    "be": "Брэсцкі павет, Гродзенская губерня",
+    "en": "Brescki district, Hrodzienskaja governorate"
+   },
+   "lat": 52.172699,
+   "lng": 23.77594,
+   "parish": "cerni",
+   "alt": "Селяхи Селяхі Sielachi Д. Селяхи"
+  },
+  {
+   "id": "klimovicy",
+   "name": {
+    "ru": "Климовичи",
+    "be": "Клімовічы",
+    "en": "Klimovičy"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Брестский уезд, Гродненская губерния",
+    "be": "Брэсцкі павет, Гродзенская губерня",
+    "en": "Brescki district, Hrodzienskaja governorate"
+   },
+   "lat": 52.174402,
+   "lng": 23.799424,
+   "parish": "cerni",
+   "alt": "Климовичи Клімовічы Klimovičy Д. Климовичи"
+  },
+  {
+   "id": "vialun",
+   "name": {
+    "ru": "Велюнь",
+    "be": "Вялюнь",
+    "en": "Vialuń"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Брестский уезд, Гродненская губерния",
+    "be": "Брэсцкі павет, Гродзенская губерня",
+    "en": "Brescki district, Hrodzienskaja governorate"
+   },
+   "lat": 52.176445,
+   "lng": 23.835311,
+   "parish": "cerni",
+   "alt": "Велюнь Вялюнь Vialuń Д. Велюнь"
+  },
+  {
+   "id": "aleksandryja",
+   "name": {
+    "ru": "Александрия",
+    "be": "Александрыя",
+    "en": "Aleksandryja"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Брестский уезд, Гродненская губерния",
+    "be": "Брэсцкі павет, Гродзенская губерня",
+    "en": "Brescki district, Hrodzienskaja governorate"
+   },
+   "lat": null,
+   "lng": null,
+   "parish": "cerni",
+   "alt": "Александрия Александрыя Aleksandryja Д. Александрия"
+  },
+  {
+   "id": "bratilovo",
+   "name": {
+    "ru": "Братилово",
+    "be": "Братілово",
+    "en": "Bratiłovo"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Брестский уезд, Гродненская губерния",
+    "be": "Брэсцкі павет, Гродзенская губерня",
+    "en": "Brescki district, Hrodzienskaja governorate"
+   },
+   "lat": null,
+   "lng": null,
+   "parish": "cerni",
+   "alt": "Братилово Братілово Bratiłovo Д. Братилово"
+  },
+  {
+   "id": "zycin",
+   "name": {
+    "ru": "Житин",
+    "be": "Жыцін",
+    "en": "Žycin"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Брестский уезд, Гродненская губерния",
+    "be": "Брэсцкі павет, Гродзенская губерня",
+    "en": "Brescki district, Hrodzienskaja governorate"
+   },
+   "lat": 52.264369,
+   "lng": 23.943616,
+   "parish": "cerni",
+   "alt": "Житин Жыцін Žycin Д. Житин"
+  },
+  {
+   "id": "mielasy",
+   "name": {
+    "ru": "Мелеши",
+    "be": "Меляшы",
+    "en": "Mielašy"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Брестский уезд, Гродненская губерния",
+    "be": "Брэсцкі павет, Гродзенская губерня",
+    "en": "Brescki district, Hrodzienskaja governorate"
+   },
+   "lat": 52.302831,
+   "lng": 23.964655,
+   "parish": "cerni",
+   "alt": "Мелеши Меляшы Mielašy Д. Мелеши"
+  },
+  {
+   "id": "bory",
+   "name": {
+    "ru": "Боры",
+    "be": "Боры",
+    "en": "Bory"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Брестский уезд, Гродненская губерния",
+    "be": "Брэсцкі павет, Гродзенская губерня",
+    "en": "Brescki district, Hrodzienskaja governorate"
+   },
+   "lat": null,
+   "lng": null,
+   "parish": "cerni",
+   "alt": "Боры Bory Д. Боры"
   }
  ]
 }

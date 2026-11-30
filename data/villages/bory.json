@@ -1,0 +1,23 @@
+{
+ "id": "bory",
+ "name": {
+  "ru": "Боры",
+  "be": "Боры",
+  "en": "Bory"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cerni",
+ "alt": "Боры Bory Д. Боры",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Брестский уезд, Гродненская губерния",
+  "be": "Брэсцкі павет, Гродзенская губерня",
+  "en": "Brescki district, Hrodzienskaja governorate"
+ }
+}
