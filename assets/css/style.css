@@ -866,3 +866,18 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .ach-b.pic:not(.got) img { filter: grayscale(1) blur(3px) opacity(.42) contrast(.85); transform: scale(1.04); }
 .ach-b.pic:not(.got)::after { content: '?'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font: 700 26px var(--serif); color: rgba(96,82,60,.6); text-shadow: 0 0 6px rgba(255,252,244,.9); z-index: 1; }
 .ach-b:not(.pic):not(.got) svg { filter: blur(1.2px); opacity: .55; }
+
+/* воспоминание из аккаунта: выбор места (vosp.js openPick) */
+.mem-acc .mem-head { margin-bottom: 12px; }
+.mem-acc .mem-head .btn-line { height: 38px; font-size: 14px; }
+.mp-where label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: var(--muted, #6b6457); margin-top: 12px; }
+.mp-where input { font: inherit; font-size: 16px; color: var(--ink, #2b2620); padding: 10px 12px; border: 1px solid var(--line, #d8d0bf); border-radius: 10px; background: #fff; }
+.mp-list { list-style: none; margin: 4px 0 0; padding: 0; max-height: 300px; overflow: auto; border-radius: 10px; }
+.mp-list:empty { display: none; }
+.mp-list li { padding: 7px 12px; cursor: pointer; font-size: 15px; border-radius: 8px; }
+.mp-list li.on, .mp-list li:hover { background: rgba(31, 107, 117, .09); }
+.mp-list li.mp-msg { cursor: default; color: var(--muted, #6b6457); font-size: 14px; background: none; }
+.mp-d { color: var(--muted, #8a8273); font-size: 13.5px; }
+.mp-note { font-size: 12.5px; margin: 8px 0 0; }
+.mp-chosen { margin: 12px 0 4px; font-size: 15px; }
+.mp-chosen .linkbtn { font-size: 14px; }

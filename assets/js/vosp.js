@@ -33,7 +33,13 @@ const S = {
   more: L3('читать дальше', 'чытаць далей', 'read more'),
   err: L3('Не получилось отправить. Попробуйте ещё раз.', 'Не атрымалася адправіць. Паспрабуйце яшчэ раз.', 'Could not submit. Please try again.'),
   mine: L3('Мои воспоминания', 'Мае ўспаміны', 'My memories'),
-  mineNone: L3('Вы ещё не добавляли воспоминаний. Добавить можно на странице любого храма или места.', 'Вы яшчэ не дадавалі ўспамінаў. Дадаць можна на старонцы любога храма або месца.', 'You have not added any memories yet. You can add one on the page of any church or place.'),
+  mineNone: L3('Вы ещё не добавляли воспоминаний. Добавить можно здесь или на странице любого места.', 'Вы яшчэ не дадавалі ўспамінаў. Дадаць можна тут або на старонцы любога месца.', 'You have not added any memories yet. You can add one here or on the page of any place.'),
+  place: L3('Место', 'Месца', 'Place'),
+  placePh: L3('Деревня, местечко, хутор — любой населённый пункт Беларуси', 'Вёска, мястэчка, хутар — любы населены пункт Беларусі', 'Village, town, farmstead — any place in Belarus'),
+  placeNone: L3('Не нашлось. Попробуйте иначе: по-белорусски, по-русски, старое название.', 'Не знайшлося. Паспрабуйце інакш: па-беларуску, па-руску, старую назву.', 'Nothing found. Try another spelling: Belarusian, Russian or an old name.'),
+  placeLoad: L3('Загружаю список мест…', 'Загружаю спіс месцаў…', 'Loading the list of places…'),
+  placeChange: L3('другое место', 'іншае месца', 'change'),
+  placeNote: L3('Места сайта и населённые пункты из OpenStreetMap. У частых названий подсказан район; можно сузить: «Новосёлки Дзерж».', 'Месцы сайта і населеныя пункты з OpenStreetMap. У частых назваў падказаны раён; можна звузіць: «Навасёлкі Дзярж».', 'Places on the site and settlements from OpenStreetMap. Common names show the district; you can narrow it: “Navasiołki Dziarž”.'),
   st: { pending: L3('на проверке', 'на праверцы', 'under review'), published: L3('опубликовано', 'апублікавана', 'published'), verified: L3('подтверждено', 'пацверджана', 'confirmed'), rejected: L3('отклонено', 'адхілена', 'declined') },
   ok: L3('Подтвердить', 'Пацвердзіць', 'Confirm'),
   spam: L3('Удалить (спам)', 'Выдаліць (спам)', 'Delete (spam)'),
@@ -60,12 +66,13 @@ const S = {
   rulesDed: L3('Это ваше место — воспоминание публикуется сразу. Пожалуйста, не указывайте адреса, телефоны и другие личные данные живых людей без их согласия.',
     'Гэта ваша месца — успамін публікуецца адразу. Калі ласка, не пазначайце адрасы, тэлефоны і іншыя асабістыя дадзеныя жывых людзей без іх згоды.',
     'This is your place, so the memory is published at once. Please do not include addresses, phone numbers or other personal data of living people without their consent.'),
+  thanksAcc: L3('Спасибо! Воспоминание опубликовано на странице места.', 'Дзякуй! Успамін апублікаваны на старонцы месца.', 'Thank you! The memory is published on the page of the place.'),
   thanksDed: L3('Опубликовано. Обновите страницу, чтобы увидеть его среди остальных.', 'Апублікавана. Абнавіце старонку, каб убачыць яго сярод астатніх.', 'Published. Reload the page to see it with the others.'),
 };
 const fmt = (ts) => (ts && ts.toDate ? ts.toDate().toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
 const nameOf = (o) => (o ? o[LANG] || o.ru || Object.values(o)[0] || '' : '');
 const paras = (txt) => String(txt || '').trim().split(/\n\s*\n/).map((p) => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('');
-const targetUrl = (t) => (t.startsWith('p:') ? `prihod.html?p=${encodeURIComponent(t.slice(2))}` : `derevnja.html?v=${encodeURIComponent(t.slice(2))}`);
+const targetUrl = (t) => (t.startsWith('p:') ? `prihod.html?p=${encodeURIComponent(t.slice(2))}` : t.startsWith('o:') ? `derevnja.html?o=${encodeURIComponent(t.slice(2))}` : `derevnja.html?v=${encodeURIComponent(t.slice(2))}`);
 const byDate = (a, b) => ((b.createdAt && b.createdAt.seconds) || 0) - ((a.createdAt && a.createdAt.seconds) || 0);
 
 const sec = document.getElementById('mem-sec');
@@ -85,7 +92,7 @@ async function myLands(uid) {
   F = await import(ctx.base + 'firebase-firestore.js');
   db = F.getFirestore(ctx.app);
   if (sec) placeSection();
-  else if (document.getElementById('finds') && targetId().startsWith('v:')) villageMode();
+  else if (document.getElementById('finds') && /^[vo]:/.test(targetId())) villageMode();
   if (acc) ctx.A.onAuthStateChanged(ctx.auth, (u) => accountSections(u));
   const adm = document.getElementById('adm-mem');   /* управление (admin.html): проверка воспоминаний */
   /* администратор — все воспоминания; дедич — только своих мест */
@@ -101,7 +108,7 @@ async function myLands(uid) {
 /* ---------- вкладка на странице храма / места ---------- */
 function targetId() {
   const q = new URLSearchParams(location.search);
-  return q.get('p') ? 'p:' + q.get('p') : q.get('v') ? 'v:' + q.get('v') : '';
+  return q.get('p') ? 'p:' + q.get('p') : q.get('v') ? 'v:' + q.get('v') : q.get('o') ? 'o:' + q.get('o') : '';
 }
 async function placeSection() {
   const target = targetId(); if (!target) return;
@@ -159,7 +166,7 @@ function openForm(target) {
   box.hidden = false;
   formInto(box, target, () => { box.hidden = true; box.innerHTML = ''; });
 }
-async function formInto(box, target, onCancel) {
+async function formInto(box, target, onCancel, tname) {
   const u = ctx.auth.currentUser;
   if (!u.emailVerified) { box.innerHTML = `<p class="al-msg">${esc(S.verify)}</p>`; return; }
   const own = (await myLands(u.uid)).includes(target);
@@ -182,13 +189,97 @@ async function formInto(box, target, onCancel) {
     try {
       const h1 = document.querySelector('h1');
       await F.addDoc(F.collection(db, 'stories'), {
-        target, targetName: { [LANG]: h1 ? h1.textContent.trim() : '' }, title: f.title.value.trim(), text,
+        target, targetName: tname || { [LANG]: h1 ? h1.textContent.trim() : '' }, title: f.title.value.trim(), text,
         authorUid: u.uid, authorName: f.anon.checked ? '' : (u.displayName || '').slice(0, 80),
         status: 'published', createdAt: F.serverTimestamp(), lang: LANG,
       });
-      box.innerHTML = `<p class="al-msg ok">${esc(own ? S.thanksDed : S.thanks)}</p>`;
+      box.innerHTML = `<p class="al-msg ok">${esc(tname ? S.thanksAcc : own ? S.thanksDed : S.thanks)}</p>`;
+      if (tname && acc) accountSections(u);
     } catch (e) { msg.textContent = S.err; btn.disabled = false; }
   });
+}
+
+/* ---------- аккаунт: добавить воспоминание о любом месте (решение автора 30.11.2026) ----------
+   Выбор места: места сайта + населённые пункты Беларуси из OpenStreetMap (data/mesta-vybor.json, tools/mesta_vybor.py).
+   У мест OSM, которых нет на сайте, цель o:<osm id> — страница derevnja.html?o=<id>. Нынешний район подсказывается
+   только здесь и только у частых названий (встречаются больше одного раза). */
+let PL = null;
+async function placeIndex() {
+  if (PL) return PL;
+  const X = await loadJSON('data/mesta-vybor.json');
+  const cnt = {};
+  const items = X.p.map((e) => {
+    const [key, ru, be, lat, lng, d, o, k, alt] = e;
+    const n = norm(ru || be);
+    cnt[n] = (cnt[n] || 0) + 1;
+    return { key: typeof key === 'number' ? 'o:' + key : key, ru, be, lat, lng, k, d: X.d[d], ob: X.o[o], n, nb: norm(be), na: alt ? norm(alt) : '' };
+  });
+  items.forEach((x) => { x.many = cnt[x.n] > 1; });
+  return (PL = items);
+}
+const plName = (x) => (LANG === 'be' ? x.be : LANG === 'en' ? latBe(x.be) : x.ru) || x.ru;
+const plDist = (x) => (x.d ? (LANG === 'be' ? x.d[1] : LANG === 'en' ? latBe(x.d[1]) : x.d[0]) : x.k === 's' && x.lat == null ? L3('место без точки', 'месца без кропкі', 'place without a point') : '');
+const KO = { s: 0, c: 1, '': 2, h: 3, n: 4, l: 5 };
+function plFind(items, q) {
+  q = norm(q).trim(); if (q.length < 2) return [];
+  const sc = (x) => {
+    let r = 9;
+    for (const s of [x.n, x.nb]) {
+      if (s === q) r = Math.min(r, 0); else if (s.startsWith(q)) r = Math.min(r, 1);
+      else if ((' ' + s.replace(/[^a-z0-9]+/g, ' ')).includes(' ' + q)) r = Math.min(r, 2);
+    }
+    if (r > 2 && x.na && (' ' + x.na.replace(/[^a-z0-9]+/g, ' ')).includes(' ' + q)) r = 3;
+    return r;
+  };
+  const out = [];
+  for (const x of items) { const r = sc(x); if (r < 9) out.push([r, KO[x.k] == null ? 2 : KO[x.k], x]); }
+  /* «новоселки дзерж» — последнее слово сужает по району */
+  const m = !out.length && q.match(/^(.+?)\s+(\S+)$/);
+  if (m) {
+    const [, nq, dq] = m, q0 = q; q = nq;
+    for (const x of items) { const r = sc(x); if (r < 9 && x.d && (norm(x.d[0]).startsWith(dq) || norm(x.d[1]).startsWith(dq))) out.push([r, KO[x.k] == null ? 2 : KO[x.k], x]); }
+    q = q0;
+  }
+  const dn = (x) => (x.d ? x.d[0] : '');
+  const res = out.sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2].n.localeCompare(b[2].n) || dn(a[2]).localeCompare(dn(b[2]))).slice(0, 30).map((o) => o[2]);
+  res.byDist = !!m; return res;
+}
+function openPick() {
+  if (!ctx.auth.currentUser) return window.JankaLogin();
+  let d = document.getElementById('mem-pick');
+  if (!d) {
+    d = document.createElement('dialog'); d.id = 'mem-pick'; d.className = 'acct-dlg mem-dlg';
+    document.body.appendChild(d);
+  }
+  d.innerHTML = `<button type="button" class="al-x" aria-label="${esc(S.cancel)}">×</button><h2>${esc(S.add)}</h2>
+    <div class="mp-where"><label>${esc(S.place)}<input type="search" class="mp-q" autocomplete="off" placeholder="${esc(S.placePh)}"></label>
+      <ul class="mp-list" role="listbox"></ul><p class="mem-none mp-note">${esc(S.placeNote)}</p></div>
+    <p class="mp-chosen" hidden></p><div class="mem-form"></div>`;
+  d.querySelector('.al-x').addEventListener('click', () => d.close());
+  d.showModal();
+  const q = d.querySelector('.mp-q'), ul = d.querySelector('.mp-list'), box = d.querySelector('.mem-form'), ch = d.querySelector('.mp-chosen'), wh = d.querySelector('.mp-where');
+  let items = null, found = [], cur = -1;
+  ul.innerHTML = `<li class="mp-msg">${esc(S.placeLoad)}</li>`;
+  placeIndex().then((x) => { items = x; ul.innerHTML = ''; if (q.value) show(); }).catch(() => { ul.innerHTML = `<li class="mp-msg">${esc(S.err)}</li>`; });
+  const show = () => {
+    if (!items) return;
+    found = plFind(items, q.value); cur = found.length ? 0 : -1;
+    ul.innerHTML = q.value.trim().length < 2 ? '' : found.length ? found.map((x, i) => `<li role="option" data-i="${i}"${i === cur ? ' class="on"' : ''}>${esc(plName(x))}${(x.many || found.byDist) && plDist(x) ? ` <span class="mp-d">· ${esc(plDist(x))}</span>` : ''}</li>`).join('') : `<li class="mp-msg">${esc(S.placeNone)}</li>`;
+  };
+  const choose = (x) => {
+    const name = { ru: x.ru, be: x.be, en: latBe(x.be) };
+    wh.hidden = true; ch.hidden = false;
+    ch.innerHTML = `${esc(S.place)}: <a href="${targetUrl(x.key)}" target="_blank">${esc(plName(x))}</a>${plDist(x) ? ` <span class="mp-d">· ${esc(plDist(x))}</span>` : ''} · <button type="button" class="linkbtn">${esc(S.placeChange)}</button>`;
+    ch.querySelector('button').addEventListener('click', () => { ch.hidden = true; wh.hidden = false; box.innerHTML = ''; q.focus(); });
+    formInto(box, x.key, () => d.close(), name);
+  };
+  q.addEventListener('input', show);
+  q.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (!found.length) return; cur = (cur + (e.key === 'ArrowDown' ? 1 : found.length - 1)) % found.length; ul.querySelectorAll('li').forEach((li, i) => li.classList.toggle('on', i === cur)); }
+    else if (e.key === 'Enter') { e.preventDefault(); if (cur >= 0) choose(found[cur]); }
+  });
+  ul.addEventListener('click', (e) => { const li = e.target.closest('[data-i]'); if (li) choose(found[+li.dataset.i]); });
+  q.focus();
 }
 
 /* ---------- аккаунт: мои воспоминания и проверка ---------- */
@@ -196,7 +287,8 @@ async function accountSections(u) {
   acc.innerHTML = '';
   if (!u) return;
   const mine = document.createElement('section'); mine.className = 'acct-card mem-acc'; acc.appendChild(mine);
-  mine.innerHTML = `<h2>${esc(S.mine)}</h2><div class="mem-rows"></div>`;
+  mine.innerHTML = `<div class="mem-head"><h2>${esc(S.mine)}</h2><button type="button" class="btn-line mem-add">+ ${esc(S.add)}</button></div><div class="mem-rows"></div>`;
+  mine.querySelector('.mem-add').addEventListener('click', openPick);
   try {
     const snap = await F.getDocs(F.query(F.collection(db, 'stories'), F.where('authorUid', '==', u.uid)));
     const rows = snap.docs.map((d) => ({ id: d.id, ...d.data() })).sort(byDate);
