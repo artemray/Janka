@@ -362,6 +362,8 @@ const RANKS_F = {
 };
 const rankName = (r, sex) => { const T = (sex === 'f' && RANKS_F[r]) || RANKS[r]; return T ? T[LANG] || T.ru : r; };
 const dedName = (sex) => (sex === 'f' ? (LANG === 'en' ? 'Dziedziczka' : LANG === 'be' ? 'Дзедзічка' : 'Дедичка') : (LANG === 'en' ? 'Dziedzic' : LANG === 'be' ? 'Дзедзіч' : 'Дедич'));
+/* калятар (польск. kolator) — опекун храма (решение автора 30.11.2026): у храма может быть несколько калятаров, у деревни один дедич */
+const kalName = (sex) => (sex === 'f' ? (LANG === 'en' ? 'Kolatorka' : LANG === 'be' ? 'Калятарка' : 'Калятарка') : (LANG === 'en' ? 'Kolator' : LANG === 'be' ? 'Калятар' : 'Калятар'));
 const sexOf = (u) => ((/img\/ava\/[a-z]+-([mf])\d/.exec((u && u.photoURL) || '') || [])[1] || '');
 /* уезды храмов и мест (tools/uezdy.py → data/uezd-map.json): {u: {<id>: {ru, be, en}}, m: {'p:…'|'v:…': <id>}} */
 let uezdP = null;
@@ -374,11 +376,11 @@ function loadOwners(fresh) {
   if (ownersP && !fresh) return ownersP;
   return (ownersP = (async () => {
     if (!window.JANKA_EDITS) return null;
-    if (!fresh) { try { const c = JSON.parse(sessionStorage.getItem('janka-owners3') || 'null'); if (c && Date.now() - c.t < 60000) return c.o; } catch (e) {} }
+    if (!fresh) { try { const c = JSON.parse(sessionStorage.getItem('janka-owners4') || 'null'); if (c && Date.now() - c.t < 60000) return c.o; } catch (e) {} }
     const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"owners"}' })).json();
     if (!r || !r.ok) return null;
-    const o = { owners: r.owners || {}, people: r.people || {}, places: r.places || {}, gk: r.gk || '' };
-    try { sessionStorage.setItem('janka-owners3', JSON.stringify({ t: Date.now(), o })); } catch (e) {}
+    const o = { owners: r.owners || {}, kal: r.kal || {}, people: r.people || {}, places: r.places || {}, gk: r.gk || '' };
+    try { sessionStorage.setItem('janka-owners4', JSON.stringify({ t: Date.now(), o })); } catch (e) {}
     return o;
   })().catch(() => null));
 }

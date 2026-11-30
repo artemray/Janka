@@ -42,7 +42,7 @@ const S = {
   earnT: L3('Как получить монеты', 'Як атрымаць манеты', 'How to earn coins'),
   earnList: (p) => [
     L3(`${money(p.edit, 1)} — за каждую внесённую правку (кнопка ✎\uFE0E в строке записи)`, `${money(p.edit, 1)} — за кожную ўнесеную праўку (кнопка ✎\uFE0E у радку запісу)`, `${money(p.edit, 1)} for every accepted correction (the ✎\uFE0E button in a record row)`),
-    L3(`${money(p.review || 1, 1)} — дедичу, державце или старосте за каждые 10 разобранных правок и воспоминаний`, `${money(p.review || 1, 1)} — дзедзічу, дзяржаўцу ці старасту за кожныя 10 разабраных правак і ўспамінаў`, `${money(p.review || 1, 1)} to a dziedzic, dzierżawca or starosta for every 10 corrections and memories reviewed`),
+    L3(`${money(p.review || 1, 1)} — дедичу, калятару, державце или старосте за каждые 10 разобранных правок и воспоминаний`, `${money(p.review || 1, 1)} — дзедзічу, калятару, дзяржаўцу ці старасту за кожныя 10 разабраных правак і ўспамінаў`, `${money(p.review || 1, 1)} to a dziedzic, kolator, dzierżawca or starosta for every 10 corrections and memories reviewed`),
     L3('за сканы, индексы, работу над индексом или поддержку — начисляет составитель', 'за сканы, індэксы, працу над індэксам або падтрымку — налічвае складальнік', 'for scans, indexes, work on the index or support — credited by the compiler'),
   ],
   itemOffer: (p) => L3(`Храм или место навсегда — ${money(p.item, 1)}`, `Храм або месца назаўсёды — ${money(p.item, 1)}`, `A church or place for good — ${money(p.item, 1)}`),
@@ -60,12 +60,12 @@ const S = {
     'державца': L3('держит волость: в её храмах и деревнях правки записей, названий и точек вносятся сразу, туда же приходят на разбор правки и воспоминания других. В ВКЛ державца — держатель волости от имени великого князя или владельца, ниже старосты.',
       'трымае воласць: у яе храмах і вёсках праўкі запісаў, назваў і пунктаў уносяцца адразу, туды ж прыходзяць на разбор праўкі і ўспаміны іншых. У ВКЛ дзяржаўца — трымальнік воласці ад імя вялікага князя ці ўладальніка, ніжэй за старасту.',
       'holds a volost: in its churches and villages corrections of records, names and locations go in at once, and others’ corrections and memories come for review. In the Grand Duchy the dzierżawca held a volost for the grand duke or the owner, below the starosta.'),
-    'шляхтич': L3(`${D} отдельных деревень и храмов: там правки записей, названий и точек вносятся сразу, туда же приходят на разбор правки и воспоминания других. В остальных местах правки идут на проверку.`,
-      `${D} асобных вёсак і храмаў: там праўкі запісаў, назваў і пунктаў уносяцца адразу, туды ж прыходзяць на разбор праўкі і ўспаміны іншых. У астатніх месцах праўкі ідуць на праверку.`,
-      `${D} of particular villages and churches: there corrections of records, names and locations go in at once, and others’ corrections and memories come for review. Elsewhere corrections are reviewed.`),
-  }[r] || L3('правки идут на проверку; за каждую внесённую — грош. Дедичем деревни или храма делает великий князь.',
-    'праўкі ідуць на праверку; за кожную ўнесеную — грош. Дзедзічам вёскі ці храма робіць вялікі князь.',
-    'corrections are reviewed; each accepted one earns a grosz. The grand duke can make you the dziedzic of a village or church.')); },
+    'шляхтич': L3(`${D} отдельных деревень или калятар храмов: там правки записей, названий и точек вносятся сразу, туда же приходят на разбор правки и воспоминания других. В остальных местах правки идут на проверку.`,
+      `${D} асобных вёсак ці калятар храмаў: там праўкі запісаў, назваў і пунктаў уносяцца адразу, туды ж прыходзяць на разбор праўкі і ўспаміны іншых. У астатніх месцах праўкі ідуць на праверку.`,
+      `${D} of particular villages or kolator of churches: there corrections of records, names and locations go in at once, and others’ corrections and memories come for review. Elsewhere corrections are reviewed.`),
+  }[r] || L3('правки идут на проверку; за каждую внесённую — грош. Дедичем деревни или калятаром храма делает великий князь.',
+    'праўкі ідуць на праверку; за кожную ўнесеную — грош. Дзедзічам вёскі ці калятарам храма робіць вялікі князь.',
+    'corrections are reviewed; each accepted one earns a grosz. The grand duke can make you the dziedzic of a village or kolator of a church.')); },
   hist: L3('История', 'Гісторыя', 'History'),
   /* «Скарбовая книга» — приходы и расходы (решение автора 30.11.2026: вместо «Как получить монеты»; та — подсказкой у «На счету») */
   bookT: L3('Скарбовая книга', 'Скарбовая кніга', 'Treasury book'),
@@ -123,7 +123,9 @@ function headCoins(m) {
   if (!t || !window.JANKA_EDITS) return;
   const o = await loadOwners(); if (!o) return;
   const U = await loadUezd(), ut = U.m[t] ? 'u:' + U.m[t] : '', wt = (U.mw || {})[t] ? 'w:' + U.mw[t] : '';
-  const who = [['ded', o.owners[t]], ['derz', wt && o.owners[wt]], ['star', ut && o.owners[ut]]].filter(([, uid]) => uid && o.people[uid]);
+  /* у храма — калятары (несколько; сервер отдаёт kal: {'p:…': [uid…]}), у места — один дедич */
+  const kals = t[0] === 'p' ? ((o.kal || {})[t] || (o.owners[t] ? [o.owners[t]] : [])) : [];
+  const who = (t[0] === 'p' ? kals.map((u) => ['kal', u]) : [['ded', o.owners[t]]]).concat([['derz', wt && o.owners[wt]], ['star', ut && o.owners[ut]]]).filter(([, uid]) => uid && o.people[uid]);
   if (!who.length) return;
   for (let i = 0; i < 50 && !document.querySelector('#hero h1'); i++) await new Promise((r) => setTimeout(r, 200));
   const h = document.querySelector('#hero h1'); if (!h || h.parentNode.querySelector('.votchina')) return;
@@ -132,6 +134,9 @@ function headCoins(m) {
     ded: [L3('Дедич', 'Дзедзіч', 'Dziedzic'), L3('Дедич (польск. dziedzic) — наследственный владелец имения или деревни в ВКЛ и Речи Посполитой, в отличие от посессора или арендатора, державших имение временно. На сайте дедич — тот, кто ведёт эту деревню или храм: его правки здесь вносятся без проверки.',
       'Дзедзіч (польск. dziedzic) — спадчынны ўласнік маёнтка ці вёскі ў ВКЛ і Рэчы Паспалітай, у адрозненне ад пасэсара ці арандатара, якія трымалі маёнтак часова. На сайце дзедзіч — той, хто вядзе гэтую вёску ці храм: яго праўкі тут уносяцца без праверкі.',
       'Dziedzic — the hereditary owner of an estate or village in the Grand Duchy of Lithuania and the Polish–Lithuanian Commonwealth, as opposed to a possessor or leaseholder who held it only for a time. On this site the dziedzic is the person who looks after this village or church: their corrections here go in without review.')],
+    kal: [L3('Калятар', 'Калятар', 'Kolator'), L3('Калятар — опекун храма. В Речи Посполитой так называли покровителя костёла или церкви: он содержал храм и заботился о нём. В отличие от деревни, где дедич только один, у храма может быть несколько калятаров. На сайте калятары ведут страницу храма: проверяют правки и воспоминания и следят за его записями.',
+      'Калятар — апякун храма. У Рэчы Паспалітай так называлі апекуна касцёла ці царквы: ён утрымліваў храм і клапаціўся пра яго. У адрозненне ад вёскі, дзе дзедзіч толькі адзін, у храма можа быць некалькі калятараў. На сайце калятары вядуць старонку храма: правяраюць праўкі і ўспаміны і сочаць за яго запісамі.',
+      'Kolator — the patron of a church. In the Polish–Lithuanian Commonwealth this was the protector of a Catholic or Orthodox church who maintained it and looked after it. Unlike a village, which has only one dziedzic, a church can have several kolators. On this site kolators look after the church page: they review corrections and memories and keep an eye on its records.')],
     derz: [L3('Державца', 'Дзяржаўца', 'Dzierżawca'), L3('Державца (польск. dzierżawca) — в ВКЛ XVI–XVIII вв. держатель волости: управлял ею от имени великого князя или владельца, собирал подати, судил крестьян и отвечал за их повинности; по рангу ниже старосты. На сайте державца держит волость: его правки во всех её храмах и деревнях вносятся без проверки.',
       'Дзяржаўца (польск. dzierżawca) — у ВКЛ XVI–XVIII ст. трымальнік воласці: кіраваў ёю ад імя вялікага князя ці ўладальніка, збіраў падаткі, судзіў сялян і адказваў за іх павіннасці; па рангу ніжэй за старасту. На сайце дзяржаўца трымае воласць: яго праўкі ва ўсіх яе храмах і вёсках уносяцца без праверкі.',
       'Dzierżawca — in the Grand Duchy of Lithuania (16th–18th c.) the holder of a volost: he ran it on behalf of the grand duke or the owner, collected dues, judged the peasants and answered for their obligations; he ranked below the starosta. On this site the dzierżawca holds a volost: their corrections in all its churches and villages go in without review.')],
@@ -140,20 +145,24 @@ function headCoins(m) {
       'Starosta (grodowy) — the grand duke’s governor of a district (powiat) in the Grand Duchy of Lithuania, who ran it on the ruler’s behalf and presided over the castle court. On this site the starosta holds a whole district: their corrections in all its churches and villages go in without review.')],
   };
   const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
-  const part = ([kind, uid]) => {
-    const P = o.people[uid], uz = P.lands.filter((x) => x[0] === 'u'), wz = P.lands.filter((x) => x[0] === 'w'), dd = P.lands.filter((x) => x[0] !== 'u' && x[0] !== 'w');
-    return `<span><span class="tip" tabindex="0" data-tip="${esc(TIP[kind][1])}">${esc(kind === 'ded' ? dedName(P.sex) : TIP[kind][0])}</span>: <span class="ded" tabindex="0"><b>${esc(P.name)}</b>
+  const nKal = who.filter(([k]) => k === 'kal').length;
+  const part = ([kind, uid], i) => {
+    const P = o.people[uid], uz = P.lands.filter((x) => x[0] === 'u'), wz = P.lands.filter((x) => x[0] === 'w'), kk = P.lands.filter((x) => x[0] === 'p'), dd = P.lands.filter((x) => x[0] === 'v' || x[0] === 'o');
+    /* несколько калятаров — одна подпись «Калятары:» и имена через запятую */
+    const label = kind === 'kal' && i > 0 ? '' : `<span class="tip" tabindex="0" data-tip="${esc(TIP[kind][1])}">${esc(kind === 'ded' ? dedName(P.sex) : kind === 'kal' ? (nKal > 1 ? L3('Калятары', 'Калятары', 'Kolators') : kalName(P.sex)) : TIP[kind][0])}</span>: `;
+    return `<span>${label}<span class="ded" tabindex="0"><b>${esc(P.name)}</b>
     <span class="ded-card" role="tooltip">
       <span class="ded-h"><b>${esc(P.name)}</b> · ${esc(rankName(P.rank, P.sex))}</span>
       ${uz.length ? `<span class="ded-row">${esc(L3('Староста', 'Стараста', 'Starosta of'))}: ${uz.map(itemLink).join(', ')}</span>` : ''}
       ${wz.length ? `<span class="ded-row">${esc(L3('Державца', 'Дзяржаўца', 'Dzierżawca of'))}: ${wz.map(itemLink).join(', ')}</span>` : ''}
+      ${kk.length ? `<span class="ded-row">${esc(kalName(P.sex) + L3(' храмов', ' храмаў', ' of'))}: ${kk.map(itemLink).join(', ')}</span>` : ''}
       ${dd.length ? `<span class="ded-row">${esc(P.sex === 'f' ? L3('Дедичка в', 'Дзедзічка ў', 'Dziedziczka of') : L3('Дедич в', 'Дзедзіч у', 'Dziedzic of'))}: ${dd.map(itemLink).join(', ')}</span>` : ''}
       <span class="ded-row">${esc(L3('Внесено правок', 'Унесена правак', 'Corrections accepted'))}: <b>${P.accepted}</b>${P.since ? ` · ${esc(L3('на сайте с', 'на сайце з', 'on the site since'))} ${esc(fmt(P.since))}` : ''}</span>
       <button type="button" class="btn-line ded-write" data-uid="${esc(uid)}"><i class="pis-i" aria-hidden="true"></i>${esc(L3('Написать', 'Напісаць', 'Write'))}</button>
     </span></span></span>`;
   };
   const p = document.createElement('p'); p.className = 'votchina';
-  p.innerHTML = who.map(part).join('<span class="votchina-sep"> · </span>');
+  p.innerHTML = who.map((w, i) => (i ? (w[0] === 'kal' && who[i - 1][0] === 'kal' ? '<span class="votchina-sep sep-c">, </span>' : '<span class="votchina-sep"> · </span>') : '') + part(w, i)).join('');
   h.parentNode.appendChild(p);
   p.querySelectorAll('.ded-write').forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); const uid = b.dataset.uid;
     if (window.JankaWrite) window.JankaWrite(uid, o.people[uid].name); else if (window.JankaLogin) window.JankaLogin(); }));
@@ -232,7 +241,8 @@ function draw(box, m) {
       ${m.rank ? `<dt>${esc(S.rankT)}</dt><dd><span class="wal-rank tip" tabindex="0" data-tip="${esc(S.rankTip(m.rank, sexOf(ctx.auth.currentUser)))}">${esc(rankName(m.rank, sexOf(ctx.auth.currentUser)))}</span></dd>` : ''}
       ${(m.lands || []).some((x) => x[0] === 'u') ? `<dt>${esc(L3('Уезд', 'Павет', 'District'))}</dt><dd>${m.lands.filter((x) => x[0] === 'u').map(itemLink).join(', ')}</dd>` : ''}
       ${(m.lands || []).some((x) => x[0] === 'w') ? `<dt>${esc(L3('Волость', 'Воласць', 'Volost'))}</dt><dd>${m.lands.filter((x) => x[0] === 'w').map(itemLink).join(', ')}</dd>` : ''}
-      ${(m.lands || []).some((x) => 'pvo'.includes(x[0])) ? `<dt>${esc(sexOf(ctx.auth.currentUser) === 'f' ? L3('Дедичка в', 'Дзедзічка ў', 'Dziedziczka of') : S.landsT)}</dt><dd>${m.lands.filter((x) => 'pvo'.includes(x[0])).map(itemLink).join(', ')}</dd>` : ''}
+      ${(m.lands || []).some((x) => x[0] === 'p') ? `<dt>${esc(kalName(sexOf(ctx.auth.currentUser)) + L3(' храмов', ' храмаў', ' of'))}</dt><dd>${m.lands.filter((x) => x[0] === 'p').map(itemLink).join(', ')}</dd>` : ''}
+      ${(m.lands || []).some((x) => 'vo'.includes(x[0])) ? `<dt>${esc(sexOf(ctx.auth.currentUser) === 'f' ? L3('Дедичка в', 'Дзедзічка ў', 'Dziedziczka of') : S.landsT)}</dt><dd>${m.lands.filter((x) => 'vo'.includes(x[0])).map(itemLink).join(', ')}</dd>` : ''}
       <dt>${esc(S.bal)}</dt><dd><span class="tip tip-pre wal-bal" tabindex="0" data-tip="${esc(S.earnT + ':\n' + S.earnList(p).map((x) => '• ' + x).join('\n') + '\n\n' + S.rate)}">${money(m.balance)}</span></dd>
       <dt>${esc(S.access)}</dt><dd>${esc(m.all ? S.allTill(fmtD(m.all)) : OPEN() ? S.allOpen : S.allNo)}${m.items.length ? `<br>${esc(S.items)} ${m.items.map(itemLink).join(', ')}` : ''}</dd>
       <dt>${esc(S.editsT)}</dt><dd class="nowrap">${esc(S.edits(m.edits))}</dd>

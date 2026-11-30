@@ -118,25 +118,25 @@ function volostOf(target) {
 const HOLDERS = ['шляхтич', 'державца', 'староста'];
 function covers(uid, r, my, target) { return !!target && (my.indexOf(target) >= 0 || (r === 'староста' && my.indexOf(uezdOf(target)) >= 0)
   || ((r === 'державца' || r === 'староста') && my.indexOf(volostOf(target)) >= 0)); }
-/* владения дедича: колонка G листа «Люди» — «p:<приход>, v:<место>, o:<узел OSM>» через запятую; у места один владелец */
+/* владения: колонка G листа «Люди» — «p:<приход>, v:<место>, o:<узел OSM>» через запятую; у места один дедич, у храма может быть несколько калятаров */
 function lands(uid) { const r = rows('Люди').find((x) => String(x[0]) === uid); return r ? String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean) : []; }
 function pageTarget(page) { const m = /[?&]([pv])=([a-z0-9-]+)/.exec(String(page || '')); return m ? m[1] + ':' + m[2] : ''; }
 /* править сразу: великий князь — везде; староста — в своём уезде (и где он дедич); шляхтич — там, где он дедич */
 function canApply(uid, target) { const r = rank(uid); return r === GK || (HOLDERS.indexOf(r) >= 0 && covers(uid, r, lands(uid), target)); }
 function owners() {
-  const c = CacheService.getScriptCache(), hit = c.get('owners2'); if (hit) return JSON.parse(hit);
-  const o = {}, people = {}, acc = {};
+  const c = CacheService.getScriptCache(), hit = c.get('owners3'); if (hit) return JSON.parse(hit);
+  const o = {}, kal = {}, people = {}, acc = {};
   rows('Правки').forEach((r) => { if (String(r[1]).trim() === 'внесено') acc[String(r[11])] = (acc[String(r[11])] || 0) + 1; });
   rows('Люди').forEach((r) => { const st = normRank(r[5]); if (st === 'крестьянин') return;
     const uid = String(r[0]), ls = String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean);
     if (!ls.length) return;
-    ls.forEach((t) => { o[t] = uid; });
+    ls.forEach((t) => { if (!o[t]) o[t] = uid; if (t[0] === 'p') (kal[t] = kal[t] || []).push(uid); });   // калятары храма — все (kal), owners — первый, для старых страниц
     people[uid] = { name: String(r[1] || '').slice(0, 80), rank: st, sex: String(r[7] || ''), lands: ls, accepted: acc[uid] || 0,
       since: r[3] instanceof Date ? Utilities.formatDate(r[3], 'GMT', 'yyyy-MM-dd') : '' };
   });
   const gk = rows('Люди').find((r) => normRank(r[5]) === GK);
-  const res = { ok: true, owners: o, people, places: placesMap(), gk: gk ? String(gk[0]) : '' };
-  try { c.put('owners2', JSON.stringify(res), 300); } catch (e) {}
+  const res = { ok: true, owners: o, kal, people, places: placesMap(), gk: gk ? String(gk[0]) : '' };
+  try { c.put('owners3', JSON.stringify(res), 300); } catch (e) {}
   return res;
 }
 function setLands(d) {
@@ -146,11 +146,11 @@ function setLands(d) {
   if (i < 1) return { ok: false, err: 'nouser' };
   for (let j = 1; j < v.length; j++) {                                    // у места один дедич, у волости один державца, у уезда один староста
     if (j === i) continue;
-    const busy = String(v[j][6] || '').split(',').map((x) => x.trim()).filter((x) => want.indexOf(x) >= 0);
+    const busy = String(v[j][6] || '').split(',').map((x) => x.trim()).filter((x) => x[0] !== 'p' && want.indexOf(x) >= 0);   // у храма может быть несколько калятаров (30.11.2026)
     if (busy.length) return { ok: false, err: 'taken', who: String(v[j][1] || v[j][2]), what: busy };
   }
   sh.getRange(i + 1, 7).setValue(want.join(', '));
-  CacheService.getScriptCache().remove('owners2');
+  CacheService.getScriptCache().remove('owners3');
   return admin();
 }
 
@@ -204,7 +204,7 @@ function placeEdit(d, u) {
   if (!list.length) return { ok: true, places: placesMap() };
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
   try { const sh = placesSheet(); sh.getRange(sh.getLastRow() + 1, 1, list.length, PH.length).setValues(list.map(safe)); } finally { lock.releaseLock(); }
-  if (direct) CacheService.getScriptCache().remove('owners2');
+  if (direct) CacheService.getScriptCache().remove('owners3');
   return { ok: true, pending: !direct, places: placesMap() };
 }
 /* кто одобряет предложения мест: великий князь — все; державца и староста — в своих волостях и уездах (дедичи — нет) */
@@ -251,7 +251,7 @@ function placeReview(d, u) {
     const st = act === 'accept' ? 'внесено' : 'отклонено';
     idx.forEach((i) => sh.getRange(i + 1, 8, 1, 2).setValues([[st, u.localId]]));
   } finally { lock.releaseLock(); }
-  CacheService.getScriptCache().remove('owners2');
+  CacheService.getScriptCache().remove('owners3');
   return { ok: true, status: act === 'accept' ? 'внесено' : 'отклонено', places: placesMap() };
 }
 
@@ -358,7 +358,7 @@ function review(d, u) {
     if (!String(sh.getRange(1, 15).getValue())) sh.getRange(1, 15).setValue('Рассмотрел (UID)');
     sh.getRange(i + 1, 2).setValue(st);
     sh.getRange(i + 1, 14, 1, 2).setValues([[note, by]]);
-    CacheService.getScriptCache().remove('owners2');
+    CacheService.getScriptCache().remove('owners3');
     return { ok: true, status: st };
   } finally { lock.releaseLock(); }
 }

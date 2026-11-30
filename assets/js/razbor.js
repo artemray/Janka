@@ -5,9 +5,9 @@
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
   title: L3('Правки на разбор', 'Праўкі на разбор', 'Corrections to review'),
-  leadDed: L3('Правки других участников к вашим деревням и храмам (где вы дедич или староста уезда). «Внести» — значение сразу попадёт в таблицу; перед этим его можно поправить. Если сомневаетесь — передайте составителю.',
-    'Праўкі іншых удзельнікаў да вашых вёсак і храмаў (дзе вы дзедзіч або стараста павета). «Унесці» — значэнне адразу трапіць у табліцу; перад гэтым яго можна паправіць. Калі сумняваецеся — перадайце складальніку.',
-    'Corrections from other participants to your villages and churches (where you are dziedzic or district starosta). “Accept” puts the value into the table at once; you can adjust it first. If in doubt, pass it to the compiler.'),
+  leadDed: L3('Правки других участников к вашим деревням и храмам (где вы дедич, калятар или староста уезда). «Внести» — значение сразу попадёт в таблицу; перед этим его можно поправить. Если сомневаетесь — передайте составителю.',
+    'Праўкі іншых удзельнікаў да вашых вёсак і храмаў (дзе вы дзедзіч, калятар або стараста павета). «Унесці» — значэнне адразу трапіць у табліцу; перад гэтым яго можна паправіць. Калі сумняваецеся — перадайце складальніку.',
+    'Corrections from other participants to your villages and churches (where you are dziedzic, kolator or district starosta). “Accept” puts the value into the table at once; you can adjust it first. If in doubt, pass it to the compiler.'),
   leadAll: L3('Все новые правки участников. «Внести» — значение сразу попадёт в таблицу; перед этим его можно поправить.',
     'Усе новыя праўкі ўдзельнікаў. «Унесці» — значэнне адразу трапіць у табліцу; перад гэтым яго можна паправіць.',
     'All new corrections from participants. “Accept” puts the value into the table at once; you can adjust it first.'),
@@ -135,7 +135,7 @@ function drawPlaces(box, q) {
       if (!r.ok) { msg.textContent = S.err[r.err] || S.err.any; msg.className = 'rz-res bad'; if (r.err === 'done' || r.err === 'gone') c.classList.add('rz-done'); else c.querySelectorAll('button').forEach((x) => { x.disabled = false; }); return; }
       left--; c.classList.add('rz-done'); msg.textContent = SP.res[r.status] || r.status; msg.className = 'rz-res ok';
       sec.querySelector('.rz-head').innerHTML = head();
-      try { const k = JSON.parse(sessionStorage.getItem('janka-owners3') || 'null'); if (k) { k.o.places = r.places || {}; sessionStorage.setItem('janka-owners3', JSON.stringify(k)); } sessionStorage.removeItem('janka-me-' + ctx.auth.currentUser.uid); } catch (x) {}
+      try { const k = JSON.parse(sessionStorage.getItem('janka-owners4') || 'null'); if (k) { k.o.places = r.places || {}; sessionStorage.setItem('janka-owners4', JSON.stringify(k)); } sessionStorage.removeItem('janka-me-' + ctx.auth.currentUser.uid); } catch (x) {}
     } catch (x) { msg.textContent = S.err.any; msg.className = 'rz-res bad'; c.querySelectorAll('button').forEach((y) => { y.disabled = false; }); }
   })));
 }

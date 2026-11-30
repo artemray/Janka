@@ -101,7 +101,7 @@ window.JankaPlaceEdit = async function (target, hint) {
       const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) })).json();
       if (!r.ok) { msg.textContent = r.err === 'forbidden' ? S.forb : r.err === 'point' ? S.bad : r.err === 'limit' ? S.limit : S.err; b.disabled = false; return; }
       if (r.pending) { f.innerHTML = `<p class="al-msg ok">${esc(S.sent)}</p>`; setTimeout(() => d.close(), 2500); return; }
-      try { const c = JSON.parse(sessionStorage.getItem('janka-owners3') || 'null'); if (c) { c.o.places = r.places || {}; sessionStorage.setItem('janka-owners3', JSON.stringify(c)); } } catch (e) {}
+      try { const c = JSON.parse(sessionStorage.getItem('janka-owners4') || 'null'); if (c) { c.o.places = r.places || {}; sessionStorage.setItem('janka-owners4', JSON.stringify(c)); } } catch (e) {}
       location.reload();
     } catch (e) { msg.textContent = S.err; b.disabled = false; }
   });

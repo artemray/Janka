@@ -22,7 +22,7 @@ const S = {
   noTo: L3('Выберите получателя из списка.', 'Выберыце атрымальніка са спісу.', 'Choose a recipient from the list.'),
   self: L3('Это вы.', 'Гэта вы.', 'That is you.'),
   mail: L3('Почта', 'Пошта', 'Mail'), none: L3('Писем пока нет.', 'Лістоў пакуль няма.', 'No letters yet.'),
-  noneHint: L3('Написать можно дедичу или старосте — кнопка «Написать» в его карточке на странице места или храма — или любому, с кем вы уже переписывались.', 'Напісаць можна дзедзічу або старасту — кнопка «Напісаць» у яго картцы на старонцы месца або храма — або любому, з кім вы ўжо перапісваліся.', 'You can write to a holder of a place — the “Write” button in their card on a place or church page — or to anyone you have corresponded with.'),
+  noneHint: L3('Написать можно дедичу, калятару или старосте — кнопка «Написать» в его карточке на странице места или храма — или любому, с кем вы уже переписывались.', 'Напісаць можна дзедзічу, калятару або старасту — кнопка «Напісаць» у яго картцы на старонцы месца або храма — або любому, з кім вы ўжо перапісваліся.', 'You can write to a holder of a place — the “Write” button in their card on a place or church page — or to anyone you have corresponded with.'),
   all: L3('Все', 'Усе', 'All'), unread: L3('Непрочитанные', 'Непрачытаныя', 'Unread'),
   you: L3('вы', 'вы', 'you'), You: L3('Вы', 'Вы', 'You'), toYou: L3('вам', 'вам', 'you'), toW: L3('кому', 'каму', 'to'), with: L3('Переписка с', 'Перапіска з', 'Conversation with'),
   del: L3('удалить', 'выдаліць', 'delete'), delT: L3('Удалить ветку', 'Выдаліць галіну', 'Delete thread'),
