@@ -100,9 +100,9 @@ img { max-width: 100%; }
 .note { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
 
 /* bottom */
-.bottom { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px 64px; padding-top: 32px; padding-bottom: 32px; align-items: stretch; }
+.bottom { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px 64px; padding-top: 6px; padding-bottom: 32px; align-items: stretch; }
 .bottom h2 { margin: 0 0 8px; font: 700 19px/1.25 var(--serif); }
-.bottom p { margin: 0 0 8px; font-size: 14px; line-height: 1.6; color: var(--ink2); }
+.bottom p { margin: 0 0 8px; font-size: 14px; line-height: 1.6; color: var(--ink2); text-wrap: pretty; }   /* без висящих коротких последних строк (решение автора 30.11.2026) */
 .recent { display: flex; flex-direction: column; }
 .recent ul { flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; list-style: none; margin: 0; padding: 0; }
 .recent li { display: flex; flex-direction: column; }
@@ -940,4 +940,9 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .vs-flt button[aria-pressed="true"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
 
 /* ✓ у записи с внесённой правкой */
-.okE { display: inline-block; margin: 0 4px 0 8px; font-size: 11px; line-height: 1; color: var(--teal); opacity: .8; cursor: help; }
+.okE { display: inline-block; margin: 0 4px 0 8px; font-size: 13px; line-height: 1; color: var(--teal); cursor: help; }
+/* ✓ — всегда на одном месте, слева от ✎ */
+td:has(> .okE) { position: relative; padding-right: 30px; }
+.can-fix td:has(> .okE) { padding-right: 46px; }
+td > .okE { position: absolute; right: 8px; top: 5px; margin: 0; line-height: 1.45; }
+.can-fix td > .okE { right: 26px; }

@@ -362,7 +362,7 @@
     function rowHTML(r) {
       const key = r.cat + '|' + r.hh, first = key !== prev; prev = key;
       const sx = r.sex === 'М' ? L3('м', 'м', 'm') : r.sex === 'Ж' ? L3('ж', 'ж', 'f') : '';
-      const ok = r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : '';
+      const ok = '';   /* «сверено со сканом» — одна ✓ рядом с ✎ (common.js okMark; решение автора 30.11.2026) */
       const hhCell = `<td>${first ? `${esc(r.hh)}<span class="hhn">${esc(inv ? [r.famR, r.cat].filter(Boolean).join(' · ') : r.cat)}</span>` : ''}</td>`;
       if (cv) return `<tr${first && r.hh ? ' class="head1"' : ''}><td class="nowrap">${esc(r.date || String(cur.year))}</td><td>${esc(r.name)}${r.role && !/^присоедин|^перешедш/.test(r.role) ? `<span class="hhn">${esc(r.role)}</span>` : ''}${r.par ? `<span class="hhn">${esc(L3('родители: ', 'бацькі: ', 'parents: ') + r.par)}${r.born ? ' · ' + esc(r.born) : ''}</span>` : ''}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sx ? (r.age ? ' ' : '') + sx : ''}</td><td style="font-size:13px">${esc(r.est)}</td><td style="font-size:13px">${esc([r.from, r.to].filter(Boolean).join(' → ') || '—')}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
       if (lst) return `<tr><td>${esc(r.fam)}</td><td>${esc(r.name)}${ok}</td><td style="font-size:13.5px">${esc(r.rest)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;

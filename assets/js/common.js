@@ -13,9 +13,9 @@ const I18N = {
     b: 'крещения', m: 'браки', d: 'погребения', fromBooks: 'Из книг', another: 'ещё ↻', anotherT: 'другая запись', openParish: 'Приход и записи →',
     eras: ['План межевания', 'Карта Шуберта', 'Российские карты', 'Польские WIG', 'РККА 1:50 000', 'Сейчас'],
     erasSub: ['ПГМ', '1860-е', 'начало XX в.', '1920–30-е', '1924–1939', 'OpenStreetMap'],
-    soon: 'Слой «%» готовится — скоро появится.', whyTitle: 'Почему «Янка»', recentTitle: 'Недавно добавлено', allParishes: 'Все приходы',
-    why1: 'Это было первое имя предка из XIX века, которое встретилось мне в начале поисков. Когда я увидел его в потёртой записи, мне показалось, что я стал ближе — и к нему, и к своей истории, и к культуре.',
-    why2: 'О своих предках мы часто не знаем почти ничего. Их жизнь спрятана в метрических книгах, ревизских сказках и инвентарях, написанных старым почерком на разных языках. Иногда одно имя становится ниточкой к этому прошлому. Этот проект — чтобы таких ниточек было больше.',
+    soon: 'Слой «%» готовится — скоро появится.', whyTitle: 'О чём этот проект', recentTitle: 'Недавно добавлено', allParishes: 'Все приходы',
+    why1: 'О своих предках многие из нас знают совсем немного. Их имена записаны в метрических книгах, ревизских сказках и инвентарях, но эти документы лежат в архивах, написаны старым почерком на разных языках, и добраться до них бывает непросто.',
+    why2: '«Янка» собирает их в одном месте, в увлекательном, немного игровом виде: рукописи становятся таблицами, деревни и храмы — точками на карте. Так история становится доступнее, а мы — ближе к своим предкам и своей культуре. Проект назван в честь Янки Малиновского — первого предка из XIX века, найденного автором в потёртой записи метрической книги.',
     footer1: 'Данные открыты: таблицы можно скачать в CSV и Excel', footer2: 'Ссылаясь на индекс, указывайте архивный шифр дела',
     back: '← Карта', finds: 'Интересные находки', moreFinds: 'другие находки ↻', byYear: 'Записи по годам', hover: 'Наведите на столбец',
     year: 'год', dlTitle: 'Скачать весь индекс прихода', dlText: 'Файл «для ИИ» — один текстовый файл с описанием колонок: загрузите его в Claude или ChatGPT и задавайте вопросы по записям.',
@@ -37,9 +37,9 @@ const I18N = {
     b: 'хросты', m: 'шлюбы', d: 'пахаванні', fromBooks: 'З кніг', another: 'яшчэ ↻', anotherT: 'іншы запіс', openParish: 'Парафія і запісы →',
     eras: ['План межавання', 'Мапа Шуберта', 'Расійскія мапы', 'Польскія WIG', 'РСЧА 1:50 000', 'Цяпер'],
     erasSub: ['ПГМ', '1860-я', 'пачатак XX ст.', '1920–30-я', '1924–1939', 'OpenStreetMap'],
-    soon: 'Пласт «%» рыхтуецца — хутка з’явіцца.', whyTitle: 'Чаму «Янка»', recentTitle: 'Нядаўна дададзена', allParishes: 'Усе парафіі',
-    why1: 'Гэта было першае імя продка з XIX стагоддзя, якое сустрэлася мне на пачатку пошукаў. Калі я ўбачыў яго ў пацёртым запісе, мне здалося, што я стаў бліжэй — і да яго, і да сваёй гісторыі, і да культуры.',
-    why2: 'Пра сваіх продкаў мы часта не ведаем амаль нічога. Іх жыццё схаванае ў метрычных кнігах, рэвізскіх казках і інвентарах, напісаных старым почыркам на розных мовах. Часам адно імя становіцца нітачкай да гэтага мінулага. Гэты праект — каб такіх нітачак было больш.',
+    soon: 'Пласт «%» рыхтуецца — хутка з’явіцца.', whyTitle: 'Пра што гэты праект', recentTitle: 'Нядаўна дададзена', allParishes: 'Усе парафіі',
+    why1: 'Пра сваіх продкаў многія з нас ведаюць зусім няшмат. Іх імёны запісаны ў метрычных кнігах, рэвізскіх казках і інвентарах, але гэтыя дакументы ляжаць у архівах, напісаныя старым почыркам на розных мовах, і дабрацца да іх бывае няпроста.',
+    why2: '«Янка» збірае іх у адным месцы, у захапляльным, трохі гульнявым выглядзе: рукапісы становяцца табліцамі, вёскі і храмы — пунктамі на карце. Так гісторыя робіцца даступнейшай, а мы — бліжэйшымі да сваіх продкаў і сваёй культуры. Праект названы ў гонар Янкі Маліноўскага — першага продка з XIX стагоддзя, знойдзенага аўтарам у пацёртым запісе метрычнай кнігі.',
     footer1: 'Даныя адкрытыя: табліцы можна спампаваць у CSV і Excel', footer2: 'Спасылаючыся на індэкс, указвайце архіўны шыфр справы',
     back: '← Мапа', finds: 'Цікавыя знаходкі', moreFinds: 'іншыя знаходкі ↻', byYear: 'Запісы па гадах', hover: 'Навядзіце на слупок',
     year: 'год', dlTitle: 'Спампаваць увесь індэкс парафіі', dlText: 'Файл «для ШІ» — адзін тэкставы файл з апісаннем калонак: загрузіце яго ў Claude або ChatGPT і задавайце пытанні па запісах.',
@@ -61,9 +61,9 @@ const I18N = {
     b: 'baptisms', m: 'marriages', d: 'burials', fromBooks: 'From the registers', another: 'next ↻', anotherT: 'another record', openParish: 'Parish and records →',
     eras: ['Land survey plan', 'Schubert map', 'Russian Empire maps', 'Polish WIG', 'Red Army 1:50,000', 'Today'],
     erasSub: ['PGM', '1860s', 'early 20th c.', '1920s–30s', '1924–1939', 'OpenStreetMap'],
-    soon: 'The “%” layer is being prepared.', whyTitle: 'Why “Janka”', recentTitle: 'Recently added', allParishes: 'All parishes',
-    why1: 'It was the first name of a 19th-century ancestor I came across when I began my research. Seeing it in a worn entry, I felt closer — to him, to my own history and to the culture.',
-    why2: 'We often know almost nothing about our ancestors. Their lives are hidden in parish registers, revision lists and inventories written in old handwriting and in many languages. Sometimes a single name becomes a thread to that past. This project is here to make more such threads.',
+    soon: 'The “%” layer is being prepared.', whyTitle: 'What this project is about', recentTitle: 'Recently added', allParishes: 'All parishes',
+    why1: 'Many of us know very little about our ancestors. Their names are written in parish registers, revision lists and inventories, but these documents sit in archives, in old handwriting and in many languages, and they can be hard to reach.',
+    why2: 'Janka brings them together in one place, in an engaging, slightly playful form: manuscripts become tables, villages and churches become points on the map. This makes history more accessible and brings us closer to our ancestors and our culture. The project is named after Janka Malinoŭski, the first 19th-century ancestor the author found in a worn entry of a parish register.',
     footer1: 'Open data: tables can be downloaded as CSV and Excel', footer2: 'When citing the index, give the archival reference',
     back: '← Map', finds: 'Interesting finds', moreFinds: 'more finds ↻', byYear: 'Records by year', hover: 'Hover over a bar',
     year: '', dlTitle: 'Download the full parish index', dlText: 'The “for AI” file is a single text file with column descriptions: upload it to Claude or ChatGPT and ask questions about the records.',
@@ -350,13 +350,21 @@ function fixBtn(row, sheet, sheetId) {
    не ставится, если в строке есть «?» (неуверенное чтение). Кто внёс и одобрил — во всплывающей подсказке.
    Данные — action okrecs таблицы правок (кэш вкладки 5 мин); пришли позже таблицы — галочки дорисовываются. */
 let OKREC = null;
+/* одна ✓ на строку, всегда рядом с ✎ (решение автора 30.11.2026): «сверено со сканом» (Проверено = да) и/или внесённая правка
+   (правка — только если в строке нет «?»); что именно — в подсказке */
 function okMark(row) {
-  const x = OKREC && row && OKREC[row.ID]; if (!x) return '';
-  if (Object.values(row).some((v) => String(v || '').includes('?'))) return '';
+  if (!row) return '';
   const L = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
-  const d = new Date(x[0] + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
-  const tip = L('Правка внесена', 'Праўка ўнесена', 'Correction accepted') + ` ${d}` + (x[1] ? ` · ${L('предложил(а)', 'прапанаваў(ла)', 'by')} ${x[1]}` : '')
-    + (x[2] ? ` · ${L('одобрил(а)', 'ухваліў(ла)', 'approved by')} ${x[2]}` : ` · ${L('внесена сразу', 'унесена адразу', 'applied directly')}`);
+  const tips = [];
+  if (isChecked(row)) tips.push(t('checked'));
+  const x = OKREC && OKREC[row.ID];
+  if (x && !Object.values(row).some((v) => String(v || '').includes('?'))) {
+    const d = new Date(x[0] + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
+    tips.push(L('Правка внесена', 'Праўка ўнесена', 'Correction accepted') + ` ${d}` + (x[1] ? ` · ${L('предложил(а)', 'прапанаваў(ла)', 'by')} ${x[1]}` : '')
+      + (x[2] ? ` · ${L('одобрил(а)', 'ухваліў(ла)', 'approved by')} ${x[2]}` : ` · ${L('внесена сразу', 'унесена адразу', 'applied directly')}`));
+  }
+  if (!tips.length) return '';
+  const tip = tips.join('\n');
   return `<span class="okE" title="${esc(tip)}" aria-label="${esc(tip)}">✓</span>`;
 }
 (function loadOkRecs() {
