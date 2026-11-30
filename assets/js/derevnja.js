@@ -27,6 +27,12 @@
       const di = X.d[e[5]], ob = X.o[e[6]];
       const reg = (i) => [di, ob].filter(Boolean).map((x) => (i === 2 ? latBe(x[1]).replace(/ rajon$/, ' district').replace(/ voblasć$/, ' region') : x[i])).join(', ');
       v = { id: 'o' + oid, name: { ru: e[1], be: e[2], en: latBe(e[2]) }, kind: { ru: K[0], be: K[1], en: K[2] }, region: { ru: reg(0), be: reg(1), en: reg(2) }, docs: [], osm: [e[3], e[4]] };
+      const ed = OP['o:' + oid] || {};   /* правки названия и точки (лист «Места», как у мест сайта) */
+      ['ru', 'be', 'en'].forEach((k) => { if (ed[k]) v.name[k] = ed[k]; }); if (ed.be && !ed.en) v.name.en = latBe(ed.be);
+      if (ed.lat != null) v.osm = [ed.lat, ed.lng];
+      window.JankaPlaceCur = { name: Object.assign({}, v.name), lat: v.osm[0], lng: v.osm[1] };
+      v.region = null;   /* без привязки к нынешнему району (решение автора 30.11.2026) */
+      window.JankaPlaceHint = { center: v.osm, zoom: 13 };
     } catch (err) { $('desc').textContent = t('notFound'); return; }
   } else {
     try { v = await loadJSON(`data/villages/${encodeURIComponent(id)}.json`); }
@@ -84,7 +90,7 @@
   const alsoAs = joined.length ? `<p class="v-also">${esc(L3('Объединено с: ', 'Аб’яднана з: ', 'Merged with: '))}${joined.map((j) => `<a href="derevnja.html?v=${encodeURIComponent(j.id)}&stay=1">${esc(pick(j.name))}</a>`).join(', ')}</p>` : '';
   $('hero').innerHTML = `<div><h1>${esc(pick(v.name))}</h1><p>${house}${esc(sub)}${parish ? ` · <a href="prihod.html?p=${encodeURIComponent(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</p>${alsoAs}</div>`;
   $('desc').hidden = true;
-  if (v.osm) { $('desc').hidden = false; $('desc').innerHTML = `<p class="mem-none">${esc(L3('Документов об этом месте на сайте пока нет. Название и район — по OpenStreetMap', 'Дакументаў пра гэта месца на сайце пакуль няма. Назва і раён — паводле OpenStreetMap', 'There are no documents about this place on the site yet. Name and district are from OpenStreetMap'))} (<a href="https://www.openstreetmap.org/node/${encodeURIComponent(oid)}" target="_blank" rel="noopener">${v.osm[0]}, ${v.osm[1]}</a>).</p>`; }
+  if (v.osm) { $('desc').hidden = false; $('desc').innerHTML = `<p class="mem-none">${esc(L3('Документов об этом месте на сайте пока нет. Название и точка — по OpenStreetMap; их можно поправить кнопкой «✎ Название и точка»', 'Дакументаў пра гэта месца на сайце пакуль няма. Назва і пункт — паводле OpenStreetMap; іх можна паправіць кнопкай «✎ Назва і пункт»', 'There are no documents about this place on the site yet. The name and location are from OpenStreetMap; they can be corrected with “✎ Name and location”'))} (<a href="https://www.openstreetmap.org/node/${encodeURIComponent(oid)}" target="_blank" rel="noopener">${(+v.osm[0]).toFixed(4)}, ${(+v.osm[1]).toFixed(4)}</a>).</p>`; }
   /* где искать место без точки — средняя точка соседних мест его документов (для окна «Название и точка», mesto.js) */
   { const near = [...new Set(docs.flatMap((d) => d.siblings || []))].map((x) => vills.find((y) => y.id === x)).filter((x) => x && x.lat != null);
     if (ve.lat != null) window.JankaPlaceHint = { center: [ve.lat, ve.lng], zoom: 13 };

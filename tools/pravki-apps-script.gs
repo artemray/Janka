@@ -38,6 +38,7 @@ function doPost(e) {
     if (act === 'review') return out(review(d, u));
     if (act === 'mem') return out(memReview(d, u));
     if (act === 'claim') return out(claim(d, u));
+    if (act === 'osmAdd') return out(osmAdd(d, u));
     if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands' || act === 'claimReview' || act === 'verifyEmail') {          // «Управление» — только князь
       if (rank(u.localId) !== GK) return out({ ok: false, err: 'forbidden' });
       if (act === 'verifyEmail') return out(verifyEmail(d));
@@ -142,7 +143,7 @@ function owners() {
       since: r[3] instanceof Date ? Utilities.formatDate(r[3], 'GMT', 'yyyy-MM-dd') : '' };
   });
   const gk = rows('Люди').find((r) => normRank(r[5]) === GK);
-  const res = { ok: true, owners: o, kal, people, places: placesMap(), gk: gk ? String(gk[0]) : '' };
+  const res = { ok: true, owners: o, kal, people, places: placesMap(), osm: osmList(o), gk: gk ? String(gk[0]) : '' };
   try { c.put('owners3', JSON.stringify(res), 300); } catch (e) {}
   return res;
 }
@@ -188,7 +189,7 @@ function placesMap() {
 }
 function placeEdit(d, u) {
   const t = s(d.target, 120);
-  if (!/^[pv]:[a-z0-9-]+$/.test(t)) return { ok: false, err: 'data' };   // места и храмы
+  if (!/^([pv]:[a-z0-9-]+|o:\d+)$/.test(t)) return { ok: false, err: 'data' };   // места, храмы и места OSM (o:<id> — на карте с 30.11.2026)
   /* дедич места, державца волости, староста уезда, великий князь — сразу; остальные — предложение на одобрение (решение автора 29.11.2026) */
   const mg = d.merge != null ? s(d.merge, 120) : null;   // объединить с другим местом (или '' — разъединить)
   if (mg && (!/^v:[a-z0-9-]+$/.test(mg) || mg === t || t[0] !== 'v')) return { ok: false, err: 'data' };
@@ -415,6 +416,30 @@ function prices() {
   rows('Цены').forEach((r) => { const k = String(r[0]).trim(), v = Math.max(0, parseInt(r[1], 10) || 0);
     if (k === 'месяц') p.month = v; else if (k === 'храм или место') p.item = v; else if (k === 'за правку') p.edit = v; else if (k === 'за 10 разборов') p.review = v; });
   return p;
+}
+
+/* ---------- места OSM на карте (решение автора 30.11.2026) ----------
+   Населённый пункт из справочника OSM (o:<id>), которого нет среди мест сайта, появляется на карте сам,
+   если у него есть владелец (лист «Люди», колонка G), воспоминание (сайт зовёт osmAdd после записи) или правка названия/точки.
+   Отметка «на карте» — строка листа «Места» с полем «на карте». Название и точку можно править, как у мест сайта. */
+function osmList(o) {
+  const set = {};
+  Object.keys(o || {}).forEach((t) => { if (/^o:\d+$/.test(t)) set[t] = 1; });
+  const sh = ss().getSheetByName('Места');
+  if (sh) sh.getDataRange().getValues().slice(1).forEach((r) => { const t = String(r[1]); if (/^o:\d+$/.test(t) && placeLive(r)) set[t] = 1; });
+  if (ss().getSheetByName('Воспоминания')) rows('Воспоминания').forEach((r) => { const t = String(r[2]); if (/^o:\d+$/.test(t) && String(r[3]).trim() === 'подтверждено') set[t] = 1; });
+  return Object.keys(set);
+}
+function osmAdd(d, u) {
+  const t = s(d.target, 40);
+  if (!/^o:\d+$/.test(t)) return { ok: false, err: 'data' };
+  const sh = placesSheet();
+  if (sh.getDataRange().getValues().slice(1).some((r) => String(r[1]) === t && placeLive(r))) return { ok: true, had: true };
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try { sh.getRange(sh.getLastRow() + 1, 1, 1, PH.length).setValues([safe([new Date(), t, 'на карте', '', 'да', s(u.displayName || u.email, 80), u.localId, '', '', 'osm-' + t.slice(2)])]); }
+  finally { lock.releaseLock(); }
+  CacheService.getScriptCache().remove('owners3');
+  return { ok: true };
 }
 
 /* ---------- подтвердить почту вручную (решение автора 30.11.2026) ----------

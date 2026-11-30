@@ -44,13 +44,14 @@ const parsePt = (s) => { const m = /(-?\d{1,2}[.,]\d+)\s*[,;\s]\s*(-?\d{1,3}[.,]
 window.JankaPlaceEdit = async function (target, hint) {
   if (!ctx || !ctx.auth.currentUser) { if (window.JankaLogin) window.JankaLogin(S.login); return; }
   const direct = await canApply(target);
-  const id = target.slice(2), church = target[0] === 'p';
+  const id = target.slice(2), church = target[0] === 'p', osm = target[0] === 'o';
   let v = {};
-  try { v = (await loadJSON(church ? 'data/places.json' : 'data/villages.json')).find((x) => x.id === id) || {}; } catch (e) {}
-  const o = await loadOwners(); applyPlaces(v, o && o.places, target.slice(0, 2));
+  if (osm) v = JSON.parse(JSON.stringify(window.JankaPlaceCur || {}));   /* место OSM: текущие название и точка — со страницы (derevnja.js) */
+  else try { v = (await loadJSON(church ? 'data/places.json' : 'data/villages.json')).find((x) => x.id === id) || {}; } catch (e) {}
+  const o = await loadOwners(); if (!osm) applyPlaces(v, o && o.places, target.slice(0, 2));
   const old = { ru: (v.name || {}).ru || '', be: (v.name || {}).be || '', en: (v.name || {}).en || '', lat: v.lat, lng: v.lng, merge: ((o && o.places[target]) || {}).merge || '' };
   let all = [];
-  if (!church) try { all = (await loadJSON('data/villages.json')).filter((x) => x.id !== id); applyPlaces(all, o && o.places); } catch (e) {}
+  if (!church && !osm) try { all = (await loadJSON('data/villages.json')).filter((x) => x.id !== id); applyPlaces(all, o && o.places); } catch (e) {}
   const lab = (x) => `${pick(x.name)} · ${x.region ? pick(x.region).split(',')[0] : x.parish || ''} · ${x.id}`;
   let d = document.getElementById('mesto-dlg');
   if (d) d.remove();
@@ -60,7 +61,7 @@ window.JankaPlaceEdit = async function (target, hint) {
       <div class="mesto-names">${['ru', 'be', 'en'].map((k) => `<label>${esc(S[k])}<input name="${k}" value="${esc(old[k])}" maxlength="120"${k === 'en' ? ' readonly tabindex="-1"' : ''}></label>`).join('')}</div>
       <label>${esc(S.pt)}<input name="pt" value="${old.lat != null ? `${old.lat}, ${old.lng}` : ''}" placeholder="${S.ptPh}"></label>
       <div class="mesto-map"></div>
-      ${church ? '' : `<label>${esc(S.mg)}<input name="mg" list="mesto-all" placeholder="${esc(S.mgPh)}" value="${esc(old.merge ? (all.find((x) => 'v:' + x.id === old.merge) ? lab(all.find((x) => 'v:' + x.id === old.merge)) : old.merge.slice(2)) : '')}"></label>
+      ${church || osm ? '' : `<label>${esc(S.mg)}<input name="mg" list="mesto-all" placeholder="${esc(S.mgPh)}" value="${esc(old.merge ? (all.find((x) => 'v:' + x.id === old.merge) ? lab(all.find((x) => 'v:' + x.id === old.merge)) : old.merge.slice(2)) : '')}"></label>
       <datalist id="mesto-all">${all.map((x) => `<option value="${esc(lab(x))}">`).join('')}</datalist>`}
       <p class="mem-rules">${esc(direct ? S.note : S.noteProp)}</p>
       <p class="al-msg" role="status"></p>
@@ -101,7 +102,7 @@ window.JankaPlaceEdit = async function (target, hint) {
       const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) })).json();
       if (!r.ok) { msg.textContent = r.err === 'forbidden' ? S.forb : r.err === 'point' ? S.bad : r.err === 'limit' ? S.limit : S.err; b.disabled = false; return; }
       if (r.pending) { f.innerHTML = `<p class="al-msg ok">${esc(S.sent)}</p>`; setTimeout(() => d.close(), 2500); return; }
-      try { const c = JSON.parse(sessionStorage.getItem('janka-owners4') || 'null'); if (c) { c.o.places = r.places || {}; sessionStorage.setItem('janka-owners4', JSON.stringify(c)); } } catch (e) {}
+      try { const c = JSON.parse(sessionStorage.getItem('janka-owners5') || 'null'); if (c) { c.o.places = r.places || {}; sessionStorage.setItem('janka-owners5', JSON.stringify(c)); } } catch (e) {}
       location.reload();
     } catch (e) { msg.textContent = S.err; b.disabled = false; }
   });
@@ -110,9 +111,9 @@ window.JankaPlaceEdit = async function (target, hint) {
 /* страница места: имя из правок и кнопка для тех, кому можно */
 (async function () {
   ctx = await window.JankaReady;
-  const q = new URLSearchParams(location.search), vid = /derevnja\.html/.test(location.pathname) && q.get('v'), pid = /prihod\.html/.test(location.pathname) && q.get('p');
-  if (!vid && !pid) return;
-  const target = vid ? 'v:' + vid : 'p:' + pid;   /* место или храм */
+  const q = new URLSearchParams(location.search), vid = /derevnja\.html/.test(location.pathname) && q.get('v'), pid = /prihod\.html/.test(location.pathname) && q.get('p'), oid = /derevnja\.html/.test(location.pathname) && q.get('o');
+  if (!vid && !pid && !oid) return;
+  const target = vid ? 'v:' + vid : pid ? 'p:' + pid : 'o:' + oid;   /* место, храм или место OSM */
   for (let i = 0; i < 50 && !document.querySelector('#hero h1'); i++) await new Promise((r) => setTimeout(r, 200));
   const h = document.querySelector('#hero h1'); if (!h) return;
   loadOwners().then((o) => { const e = o && o.places[target]; const n = e && (e[LANG] || e.ru); if (n) { h.textContent = n; document.title = `${n} — Янка | Janka`; } });

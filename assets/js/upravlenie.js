@@ -75,7 +75,7 @@ const ST = ['новая', 'внести', 'сомнительно', 'внесе�
 /* владения дедичей — копия в Firestore (dedichy/<uid>), по ней правила разрешают дедичу проверять воспоминания своих мест.
    Пишет только администратор; сверяется при каждом открытии «Управления» и при смене сословия или владений. */
 async function syncDedichy(people) {
-  try { sessionStorage.removeItem('janka-owners4'); } catch (e) {}   /* дедичи и старосты на страницах этой вкладки — сразу новые */
+  try { sessionStorage.removeItem('janka-owners5'); } catch (e) {}   /* дедичи и старосты на страницах этой вкладки — сразу новые */
   try {
     const F = await import(ctx.base + 'firebase-firestore.js'), db = F.getFirestore(ctx.app);
     const have = {}, want = {};

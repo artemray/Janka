@@ -361,7 +361,7 @@
       ${v.owner && !vf ? `<span class="owner">${esc(t('owner').replace('%', v.owner.year))}: ${esc(pick(v.owner))}</span>` : ''}
       ${vf ? quoteHTML(vf, vfs.length).replace('class="quote"', 'class="quote vq"') : ''}
       ${v.demo ? `<span class="demo">${esc(t('demo'))}</span>` : ''}
-      ${v.page ? `<a class="btn-line" href="derevnja.html?v=${encodeURIComponent(v.id)}">${esc(t('openVillage'))}</a>` : `<span class="btn-line off">${esc(t('pageSoon'))}</span>`}`;
+      ${v.page ? `<a class="btn-line" href="${v.oid ? `derevnja.html?o=${encodeURIComponent(v.oid)}` : `derevnja.html?v=${encodeURIComponent(v.id)}`}">${esc(t('openVillage'))}</a>` : `<span class="btn-line off">${esc(t('pageSoon'))}</span>`}`;
     /* много отметок документов — факт не помещается: убираем его, кнопка «Место и документы» важнее */
     const vq = card.querySelector('.quote.vq'), btn = card.querySelector('.btn-line'), over = () => !!btn && btn.getBoundingClientRect().bottom > card.getBoundingClientRect().bottom - 2;
     if (vq && over()) { vq.classList.add('q2'); if (over()) { vq.classList.add('q1'); if (over()) vq.remove(); } }   /* 3 → 2 → 1 строка, иначе без факта */
@@ -426,6 +426,22 @@
   loadOwners().then((o) => {
     if (!o) return;
     let nv = applyPlaces(villages, o.places), np = applyPlaces(places, o.places, 'p:');   /* и храмы: название и точка */
+    /* места OSM с владельцем, воспоминанием или правкой — на карте сами (решение автора 30.11.2026); район не показываем */
+    const want = (o.osm || []).filter((k) => !(o.places[k] || {}).merge);
+    if (want.length) loadJSON('data/mesta-vybor.json').then((X) => {
+      const by = {}; X.p.forEach((e) => { if (typeof e[0] === 'number') by['o:' + e[0]] = e; });
+      const K = { c: ['город', 'горад', 'town'], h: ['хутор', 'хутар', 'farmstead'], l: ['урочище', 'урочышча', 'locality'] };
+      let n = 0;
+      want.forEach((k) => {
+        const e = by[k], ed = o.places[k] || {}; if (!e && ed.lat == null) return;
+        if (villages.some((v) => v.oid === k.slice(2))) return;
+        const be = ed.be || (e && (e[2] || e[1])) || '', ru = ed.ru || (e && e[1]) || be, kk = K[e && e[7]] || ['деревня', 'вёска', 'village'];
+        villages.push({ id: 'o' + k.slice(2), oid: k.slice(2), name: { ru, be, en: ed.en || latBe(be) }, kind: { ru: kk[0], be: kk[1], en: kk[2] },
+          lat: ed.lat != null ? ed.lat : e[3], lng: ed.lng != null ? ed.lng : e[4], revisions: [], page: true, manual: true, osm: true, alt: [ru, be].join(' ') });
+        n++;
+      });
+      if (n) { drawModes(); if (mode === 'v') drawMarkers(); }
+    }).catch(() => {});
     for (let i = villages.length - 1; i >= 0; i--) if ((o.places['v:' + villages[i].id] || {}).merge) { villages.splice(i, 1); nv++; }   /* объединённые — одной точкой */
     if (!(mode === 'v' ? nv : np)) return;
     drawMarkers();
