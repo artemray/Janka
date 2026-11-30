@@ -39584,5 +39584,1180 @@
    "be": "Брэсцкі павет, Гродзенская губерня",
    "en": "Brescki district, Hrodzienskaja governorate"
   }
+ },
+ {
+  "id": "romanija",
+  "name": {
+   "ru": "Романия",
+   "be": "Романія",
+   "en": "Romanija"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Романия Романія Romanija",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "paluboucy",
+  "name": {
+   "ru": "Полубовцы",
+   "be": "Палубоўцы",
+   "en": "Pałuboŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.048902,
+  "lng": 26.70929,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Полубовцы Палубоўцы Pałuboŭcy",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "hierynisce",
+  "name": {
+   "ru": "Геринище",
+   "be": "Герынішчэ",
+   "en": "Hierynišče"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Геринище Герынішчэ Hierynišče",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "kladki",
+  "name": {
+   "ru": "Кладки",
+   "be": "Кладкі",
+   "en": "Kładki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кладки Кладкі Kładki",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "pierunovscyna",
+  "name": {
+   "ru": "Перуновщина",
+   "be": "Перуновшчына",
+   "en": "Pierunovščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Перуновщина Перуновшчына Pierunovščyna",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "papki",
+  "name": {
+   "ru": "Попки",
+   "be": "Папкі",
+   "en": "Papki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.03505,
+  "lng": 26.7263,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Попки Папкі Papki",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "januskavicy",
+  "name": {
+   "ru": "Янушковичи",
+   "be": "Янушкавічы",
+   "en": "Januškavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.02672,
+  "lng": 26.70536,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Янушковичи Янушкавічы Januškavičy Янушкевичи",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "rodzki",
+  "name": {
+   "ru": "Родьки",
+   "be": "Родзькі",
+   "en": "Rodźki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.00724,
+  "lng": 26.7051,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Родьки Родзькі Rodźki Родзки",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "cechanovscyzna",
+  "name": {
+   "ru": "Цехановщизна",
+   "be": "Цэхановшчызна",
+   "en": "Cechanovščyzna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Цехановщизна Цэхановшчызна Cechanovščyzna Цихоновщина",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "skrundzieuscyna",
+  "name": {
+   "ru": "Скрундевщина",
+   "be": "Скрундзеўшчына",
+   "en": "Skrundzieŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.999692,
+  "lng": 26.722986,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Скрундевщина Скрундзеўшчына Skrundzieŭščyna Скрундевщизна",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "burbauscyna",
+  "name": {
+   "ru": "Бурбовщина",
+   "be": "Бурбаўшчына",
+   "en": "Burbaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.01848,
+  "lng": 26.72364,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Бурбовщина Бурбаўшчына Burbaŭščyna Бурбовщизна",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "javidauscyna",
+  "name": {
+   "ru": "Явидовщина",
+   "be": "Явідаўшчына",
+   "en": "Javidaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.993662,
+  "lng": 26.736525,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Явидовщина Явідаўшчына Javidaŭščyna Явидовщизна",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zadorovscyzna",
+  "name": {
+   "ru": "Задоровщизна",
+   "be": "Задоровшчызна",
+   "en": "Zadorovščyzna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Задоровщизна Задоровшчызна Zadorovščyzna Задорощина",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "makrycauscyna",
+  "name": {
+   "ru": "Мокричевщина",
+   "be": "Макрычаўшчына",
+   "en": "Makryčaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.08646,
+  "lng": 26.75549,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Мокричевщина Макрычаўшчына Makryčaŭščyna Мокрицовщина Мокричовщизна",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "ramanauscyna",
+  "name": {
+   "ru": "Романовщина",
+   "be": "Раманаўшчына",
+   "en": "Ramanaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.09136,
+  "lng": 26.80141,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Романовщина Раманаўшчына Ramanaŭščyna",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "dory",
+  "name": {
+   "ru": "Дори",
+   "be": "Доры",
+   "en": "Dory"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дори Доры Dory",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "haluby",
+  "name": {
+   "ru": "Голубы",
+   "be": "Галубы",
+   "en": "Hałuby"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.02177,
+  "lng": 26.624224,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Голубы Галубы Hałuby",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "jaskievicy",
+  "name": {
+   "ru": "Яшкевичи",
+   "be": "Яшкевічы",
+   "en": "Jaškievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Яшкевичи Яшкевічы Jaškievičy",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "lescovcy",
+  "name": {
+   "ru": "Лещовцы",
+   "be": "Лешчовцы",
+   "en": "Leščovcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лещовцы Лешчовцы Leščovcy",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "siemierniki",
+  "name": {
+   "ru": "Семерники",
+   "be": "Семернікі",
+   "en": "Siemierniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.06774,
+  "lng": 26.681651,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Семерники Семернікі Siemierniki",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "vajnilauscyna",
+  "name": {
+   "ru": "Войниловщина",
+   "be": "Вайнілаўшчына",
+   "en": "Vajniłaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.074845,
+  "lng": 26.692844,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Войниловщина Вайнілаўшчына Vajniłaŭščyna Войниловщизна",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "lesniki",
+  "name": {
+   "ru": "Лесники",
+   "be": "Леснікі",
+   "en": "Lesniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.025978,
+  "lng": 26.781266,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лесники Леснікі Lesniki",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "aharodniki-piarsai",
+  "name": {
+   "ru": "Огородники",
+   "be": "Агароднікі",
+   "en": "Aharodniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.080685,
+  "lng": 26.653338,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Огородники Агароднікі Aharodniki",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "siadlisca",
+  "name": {
+   "ru": "Седлище",
+   "be": "Сядлішча",
+   "en": "Siadlišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.064087,
+  "lng": 26.644118,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Седлище Сядлішча Siadlišča",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "lescadka",
+  "name": {
+   "ru": "Лещадка",
+   "be": "Лешчадка",
+   "en": "Leščadka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лещадка Лешчадка Leščadka",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "susni",
+  "name": {
+   "ru": "Сусни",
+   "be": "Сусні",
+   "en": "Susni"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.079407,
+  "lng": 26.630607,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Сусни Сусні Susni",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "mnisany",
+  "name": {
+   "ru": "Мнишаны",
+   "be": "Мнішаны",
+   "en": "Mnišany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Мнишаны Мнішаны Mnišany",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "kaniusauscyna",
+  "name": {
+   "ru": "Конюшевщина",
+   "be": "Канюшаўшчына",
+   "en": "Kaniušaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.067357,
+  "lng": 26.708168,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Конюшевщина Канюшаўшчына Kaniušaŭščyna Конюшевщизна",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "humnisce",
+  "name": {
+   "ru": "Гумнище",
+   "be": "Гумнішчэ",
+   "en": "Humnišče"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Гумнище Гумнішчэ Humnišče",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "dumnisce",
+  "name": {
+   "ru": "Думнище",
+   "be": "Думнішчэ",
+   "en": "Dumnišče"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Думнище Думнішчэ Dumnišče",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "baravikouscyna",
+  "name": {
+   "ru": "Боровиковщина",
+   "be": "Баравікоўшчына",
+   "en": "Baravikoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.960638,
+  "lng": 26.731309,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Боровиковщина Баравікоўшчына Baravikoŭščyna",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "piarouscyna",
+  "name": {
+   "ru": "Перовщина",
+   "be": "Пяроўшчына",
+   "en": "Piaroŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": 54.016311,
+  "lng": 26.717501,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Перовщина Пяроўшчына Piaroŭščyna Перовщизна",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "siaredniaje-sialo",
+  "name": {
+   "ru": "Среднее Село",
+   "be": "Сярэдняе Сяло",
+   "en": "Siaredniaje Siało"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.063153,
+  "lng": 26.805705,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Среднее Село Сярэдняе Сяло Siaredniaje Siało",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "pietrusouscyna",
+  "name": {
+   "ru": "Петрусовщина",
+   "be": "Петрусоўшчына",
+   "en": "Pietrusoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.978648,
+  "lng": 26.769875,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Петрусовщина Петрусоўшчына Pietrusoŭščyna",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "romanija-piarsai",
+  "name": {
+   "ru": "Романия",
+   "be": "Романія",
+   "en": "Romanija"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Романия Романія Romanija",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "hierynisce-piarsai",
+  "name": {
+   "ru": "Геринище",
+   "be": "Герынішчэ",
+   "en": "Hierynišče"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Геринище Герынішчэ Hierynišče",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "kladki-piarsai",
+  "name": {
+   "ru": "Кладки",
+   "be": "Кладкі",
+   "en": "Kładki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кладки Кладкі Kładki",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "pierunovscyna-piarsai",
+  "name": {
+   "ru": "Перуновщина",
+   "be": "Перуновшчына",
+   "en": "Pierunovščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Перуновщина Перуновшчына Pierunovščyna",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "cechanovscyzna-piarsai",
+  "name": {
+   "ru": "Цехановщизна",
+   "be": "Цэхановшчызна",
+   "en": "Cechanovščyzna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Цехановщизна Цэхановшчызна Cechanovščyzna Цихоновщина",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "zadorovscyzna-piarsai",
+  "name": {
+   "ru": "Задоровщизна",
+   "be": "Задоровшчызна",
+   "en": "Zadorovščyzna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Задоровщизна Задоровшчызна Zadorovščyzna Задорощина",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "dory-piarsai",
+  "name": {
+   "ru": "Дори",
+   "be": "Доры",
+   "en": "Dory"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дори Доры Dory",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "jaskievicy-piarsai",
+  "name": {
+   "ru": "Яшкевичи",
+   "be": "Яшкевічы",
+   "en": "Jaškievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Яшкевичи Яшкевічы Jaškievičy",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "lescovcy-piarsai",
+  "name": {
+   "ru": "Лещовцы",
+   "be": "Лешчовцы",
+   "en": "Leščovcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лещовцы Лешчовцы Leščovcy",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "lescadka-piarsai",
+  "name": {
+   "ru": "Лещадка",
+   "be": "Лешчадка",
+   "en": "Leščadka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лещадка Лешчадка Leščadka",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "mnisany-piarsai",
+  "name": {
+   "ru": "Мнишаны",
+   "be": "Мнішаны",
+   "en": "Mnišany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Мнишаны Мнішаны Mnišany",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "humnisce-piarsai",
+  "name": {
+   "ru": "Гумнище",
+   "be": "Гумнішчэ",
+   "en": "Humnišče"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Гумнище Гумнішчэ Humnišče",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "dumnisce-piarsai",
+  "name": {
+   "ru": "Думнище",
+   "be": "Думнішчэ",
+   "en": "Dumnišče"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "piarsai-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Думнище Думнішчэ Dumnišče",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
  }
 ]

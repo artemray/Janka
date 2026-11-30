@@ -1,0 +1,23 @@
+{
+ "id": "makrycauscyna",
+ "name": {
+  "ru": "Мокричевщина",
+  "be": "Макрычаўшчына",
+  "en": "Makryčaŭščyna"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "piarsai-kasciol",
+ "alt": "Мокричевщина Макрычаўшчына Makryčaŭščyna Мокрицовщина Мокричовщизна",
+ "docs": [],
+ "lat": 54.08646,
+ "lng": 26.75549,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "romanija-piarsai",
+ "name": {
+  "ru": "Романия",
+  "be": "Романія",
+  "en": "Romanija"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "piarsai-kasciol",
+ "alt": "Романия Романія Romanija",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

@@ -11,17 +11,16 @@
   "en": "Church of the Finding of the Holy Cross · Minsk district"
  },
  "rite": "latin",
- "srcSheet": "1YX4kp2vzhYP67IpjlcbOm7iF8EPVSJpqrzrA3Hw_B90",
  "panorama": "img/piarsai-kasciol-panorama.webp",
  "description": {
-  "ru": "Римско-католический приходской костёл Обретения Святого Креста в Першаях (Минский повет; ныне деревня Першаи Воложинского района). Метрические книги прихода на сайте пока не проиндексированы. Есть визитация 1738 года: деревянный костёл, алтари, фундации, плебания со школой, фольварк Лосокин и семь дворов церковных подданных, биография плебана Антония Розы.",
-  "be": "Рыма-каталіцкі парафіяльны касцёл Знаходжання Святога Крыжа ў Пяршаях (Мінскі павет; цяпер вёска Пяршаі Валожынскага раёна). Метрычныя кнігі парафіі на сайце пакуль не праіндэксаваныя. Ёсць візітацыя 1738 года: драўляны касцёл, алтары, фундацыі, плябанія са школай, фальварак Ласокін і сем двароў царкоўных падданых, біяграфія плябана Антонія Розы.",
-  "en": "The Roman Catholic parish church of the Finding of the Holy Cross in Piaršai (Minsk district; today the village of Piaršai, Valožyn district). The parish registers are not yet indexed on the site. There is a visitation of 1738: the wooden church, altars, foundations, the presbytery with a school, the Łasokina folwark and seven households of church peasants, and a biography of the parish priest Antoni Rosa."
+  "ru": "Римско-католический приходской костёл Обретения Святого Креста в Першаях (Минский повет; ныне деревня Першаи Воложинского района). Метрические книги прихода на сайте пока не проиндексированы. Есть визитация 1738 года: деревянный костёл, алтари, фундации, плебания со школой, фольварк Лосокин и семь дворов церковных подданных, биография плебана Антония Розы. Есть также выписки из исповедных ведомостей костёла 1869 и 1885 годов (частный архив «Ракаў Архіў»): семьи Русовичей, Протасевичей, Тростянко, Голубов и их родни по деревням и застенкам прихода — 305 и 629 человек. Выписки выборочные, это не полный список прихожан.",
+  "be": "Рыма-каталіцкі парафіяльны касцёл Знаходжання Святога Крыжа ў Пяршаях (Мінскі павет; цяпер вёска Пяршаі Валожынскага раёна). Метрычныя кнігі парафіі на сайце пакуль не праіндэксаваныя. Ёсць візітацыя 1738 года: драўляны касцёл, алтары, фундацыі, плябанія са школай, фальварак Ласокін і сем двароў царкоўных падданых, біяграфія плябана Антонія Розы. Ёсць таксама выпіскі са спавядальных ведамасцей касцёла 1869 і 1885 гадоў (прыватны архіў «Ракаў Архіў»): сем’і Русовічаў, Пратасевічаў, Трасцянкаў, Голубаў і іх радні па вёсках і засценках парафіі — 305 і 629 чалавек. Выпіскі выбарачныя, гэта не поўны спіс парафіян.",
+  "en": "The Roman Catholic parish church of the Finding of the Holy Cross in Piaršai (Minsk district; today the village of Piaršai, Valožyn district). The parish registers are not yet indexed on the site. There is a visitation of 1738: the wooden church, altars, foundations, the presbytery with a school, the Łasokina folwark and seven households of church peasants, and a biography of the parish priest Antoni Rosa. There are also extracts from the church’s confession lists of 1869 and 1885 (private archive “Rakaŭ Archiŭ”): the Rusowicz, Protasewicz, Trościanko and Hołub families and their relatives in the villages and zaścianki of the parish — 305 and 629 people. The extracts are selective, not a full list of parishioners."
  },
  "chartNote": {
-  "ru": "визитация 1738 года",
-  "be": "візітацыя 1738 года",
-  "en": "visitation of 1738"
+  "ru": "визитация 1738 года; исповедные ведомости 1869 и 1885 годов (выписки)",
+  "be": "візітацыя 1738 года; спавядальныя ведамасці 1869 і 1885 гадоў (выпіскі)",
+  "en": "visitation of 1738; confession lists of 1869 and 1885 (extracts)"
  },
  "finds": [
   {
@@ -163,6 +162,90 @@
     "be": "",
     "en": ""
    }
+  },
+  {
+   "id": "PRS-F-08",
+   "kind": "record",
+   "date": "1869; 1885",
+   "source": "Исповедные ведомости Першайского костёла 1869 (л. 20) и 1885 (л. 36), выписки; частный архив «Ракаў Архіў»",
+   "tag": {
+    "ru": "Дети из Попок",
+    "be": "Дзеці з Папкоў",
+    "en": "The children of Papki"
+   },
+   "text": {
+    "ru": "В 1869 году в Попках записан Иосиф Русович, 36 лет, с детьми Игнатием, Иоганной, Иваном и Адамом. В 1885 году они там же уже взрослые, а отца в выписках нет.",
+    "be": "У 1869 годзе ў Папках запісаны Іосіф Русовіч, 36 гадоў, з дзецьмі Ігнаціем, Іаганай, Іванам і Адамам. У 1885 годзе яны там жа ўжо дарослыя, а бацькі ў выпісках няма.",
+    "en": "In 1869 Józef Rusowicz, 36, is listed in Papki with his children Ignacy, Joanna, Jan and Adam. In 1885 they are still there as adults; their father is not in the extracts."
+   },
+   "long": {
+    "ru": "В исповедной ведомости 1869 года в Попках записан Иосиф Русович, 36 лет, с матерью Павлиной (60), женой Марьяной (33) и детьми: Игнатий 12 лет, Иоганна 7, Иван 6, Адам 3. В книге 1885 года в Попках снова записаны дети Иосифа: Игнатий, 26 лет, с женой Евой и сыном Иосифом, Иоганна, 23, Иван, 21, и Адам, 18. Сам Иосиф в выписках 1885 года не встречается.",
+    "be": "У спавядальнай ведамасці 1869 года ў Папках запісаны Іосіф Русовіч, 36 гадоў, з маці Паўлінай (60), жонкай Мар’янай (33) і дзецьмі: Ігнацій 12 гадоў, Іагана 7, Іван 6, Адам 3. У кнізе 1885 года ў Папках зноў запісаны дзеці Іосіфа: Ігнацій, 26 гадоў, з жонкай Евай і сынам Іосіфам, Іагана, 23, Іван, 21, і Адам, 18. Сам Іосіф у выпісках 1885 года не сустракаецца.",
+    "en": "In the confession list of 1869 Józef Rusowicz, 36, is listed in Papki with his mother Paulina (60), his wife Marianna (33) and children: Ignacy, 12, Joanna, 7, Jan, 6, and Adam, 3. In the book of 1885 Józef’s children appear in Papki again: Ignacy, 26, with his wife Ewa and son Józef, Joanna, 23, Jan, 21, and Adam, 18. Józef himself does not appear in the 1885 extracts."
+   }
+  },
+  {
+   "id": "PRS-F-09",
+   "kind": "fact",
+   "date": "1869; 1885",
+   "source": "Исповедные ведомости Першайского костёла 1869 (л. 65) и 1885 (лл. 14–15), выписки",
+   "tag": {
+    "ru": "Муж православный",
+    "be": "Муж праваслаўны",
+    "en": "Orthodox husband"
+   },
+   "text": {
+    "ru": "В деревне Голубы несколько женщин из семьи Голубов записаны в исповедную ведомость с пометкой «муж православный»: в 1869 году три, в 1885 году семь.",
+    "be": "У вёсцы Галубы некалькі жанчын з сям’і Голубаў запісаны ў спавядальную ведамасць з паметкай «муж праваслаўны»: у 1869 годзе тры, у 1885 годзе сем.",
+    "en": "In the village of Hałuby several women of the Hołub family are entered in the confession list with the note “Orthodox husband”: three in 1869, seven in 1885."
+   },
+   "long": {
+    "ru": "Исповедная ведомость костёла перечисляет только католиков прихода, поэтому у женщин из смешанных семей мужья не названы, а при имени стоит пометка «муж православный» («м. пр.»). В Голубах в 1869 году так записаны Анна, Розалия и Виктория Голубовы, в 1885 году — семь Голубовых, у каждой указано имя отца. Ещё по одной такой записи в 1885 году есть в Романии и Огородниках.",
+    "be": "Спавядальная ведамасць касцёла пералічвае толькі католікаў парафіі, таму ў жанчын са змешаных сем’яў мужы не названыя, а пры імені стаіць паметка «муж праваслаўны» («м. пр.»). У Галубах у 1869 годзе так запісаны Анна, Розалія і Вікторыя Голубавы, у 1885 годзе — сем Голубавых, у кожнай пазначана імя бацькі. Яшчэ па адным такім запісе ў 1885 годзе ёсць у Раманіі і Агародніках.",
+    "en": "The church’s confession list includes only the Catholics of the parish, so the husbands of women from mixed families are not named; instead the woman’s name carries the note “Orthodox husband”. In Hałuby, Anna, Rozalia and Wiktoria Hołubowa are recorded this way in 1869, and seven Hołubowa women in 1885, each with her father’s name. One more such entry in 1885 appears in Romania and one in Aharodniki."
+   }
+  },
+  {
+   "id": "PRS-F-10",
+   "kind": "fact",
+   "date": "1885–1897",
+   "source": "Книга исповедующихся Першайского костёла 1885 г., выписки",
+   "tag": {
+    "ru": "Книга на годы вперёд",
+    "be": "Кніга на гады наперад",
+    "en": "A book kept for years"
+   },
+   "text": {
+    "ru": "Книгу исповедующихся 1885 года вели и дальше: в неё дописывали новых жён и детей. В выписках 33 ребёнка отмечены как родившиеся в 1895–1897 годах.",
+    "be": "Кнігу спавядальнікаў 1885 года вялі і далей: у яе дапісвалі новых жонак і дзяцей. У выпісках 33 дзіцяці адзначаны як народжаныя ў 1895–1897 гадах.",
+    "en": "The 1885 book of confessants was kept up for years: new wives and children were added to it. In the extracts 33 children are marked as born in 1895–1897."
+   },
+   "long": {
+    "ru": "В книге 1885 года у многих семей позже приписаны жёны молодых парней, записанных ещё подростками, и их дети, а вместо возраста ребёнка стоит год рождения: 1895, 1896, 1897. Так, у 16-летнего в 1885 году Ивана Голуба из Янушкевичей приписаны жена Марьяна, урождённая Морачевская, и дочь Адельфина, 1897 года рождения. Значит, книгу пополняли не меньше двенадцати лет.",
+    "be": "У кнізе 1885 года ў многіх сем’яў пазней дапісаны жонкі маладых хлопцаў, запісаных яшчэ падлеткамі, і іх дзеці, а замест узросту дзіцяці стаіць год нараджэння: 1895, 1896, 1897. Так, у 16-гадовага ў 1885 годзе Івана Голуба з Янушкевічаў дапісаны жонка Мар’яна, народжаная Морачэўская, і дачка Адэльфіна, 1897 года нараджэння. Значыць, кнігу папаўнялі не менш за дванаццаць гадоў.",
+    "en": "In the 1885 book many families later received additions: the wives of young men who had been listed as teenagers, and their children, with a year of birth — 1895, 1896, 1897 — in place of an age. Thus Jan Hołub of Januszkiewicze, 16 in 1885, has a wife Marianna née Moraczewska and a daughter Adelfina born in 1897 added. The book was kept up for at least twelve years."
+   }
+  },
+  {
+   "id": "PRS-F-11",
+   "kind": "record",
+   "date": "1869",
+   "source": "Исповедная ведомость Першайского костёла 1869 г., л. 88, выписки",
+   "tag": {
+    "ru": "Три поколения в Седлище",
+    "be": "Тры пакаленні ў Сядлішчы",
+    "en": "Three generations in Siadlišča"
+   },
+   "text": {
+    "ru": "В Седлище 78-летний Франц Протасевич записан с женой Петронелей, сыном Михаилом, невесткой и четырьмя внуками.",
+    "be": "У Сядлішчы 78-гадовы Францішак Пратасевіч запісаны з жонкай Петранеляй, сынам Міхаілам, нявесткай і чатырма ўнукамі.",
+    "en": "In Siadlišča Franciszek Protasewicz, 78, is listed with his wife Petronela, his son Michał, his daughter-in-law and four grandchildren."
+   },
+   "long": {
+    "ru": "Франц Протасевич, 78 лет, и его жена Петронеля, 66, — самая старшая пара в выписках 1869 года. С ними в Седлище живёт сын Михаил, 39 лет, с женой Марисей (Марией) из Голубов и сыновьями Иваном, Игнатием, Казимиром и годовалым Францем, названным в честь деда.",
+    "be": "Францішак Пратасевіч, 78 гадоў, і яго жонка Петранеля, 66, — самая старэйшая пара ў выпісках 1869 года. З імі ў Сядлішчы жыве сын Міхаіл, 39 гадоў, з жонкай Марысяй (Марыяй) з Голубаў і сынамі Іванам, Ігнаціем, Казімірам і гадавалым Францішкам, названым у гонар дзеда.",
+    "en": "Franciszek Protasewicz, 78, and his wife Petronela, 66, are the oldest couple in the 1869 extracts. With them in Siadlišča lives their son Michał, 39, with his wife Marysia (Maria) née Hołub and their sons Jan, Ignacy, Kazimierz and one-year-old Franciszek, named after his grandfather."
+   }
   }
  ],
  "sources": [
@@ -173,9 +256,21 @@
    "leaves": "лл. 1–7 об. и оборот последнего листа; кадры IMG_7551 (карточка описи) – IMG_7567",
    "records": "жители 10; упомянуты в документе 48; дворов 7",
    "link": ""
+  },
+  {
+   "code": "частный архив «Ракаў Архіў»",
+   "years": "1869",
+   "records": "прихожане 305 (выборочно)",
+   "link": "https://www.facebook.com/p/%D0%A0%D0%B0%D0%BA%D0%B0%D1%9E-%D0%90%D0%A0%D0%A5%D0%86%D0%8E-61553970699306/"
+  },
+  {
+   "code": "частный архив «Ракаў Архіў»",
+   "years": "1885 (дописки до 1897)",
+   "records": "прихожане 629 (выборочно)",
+   "link": "https://www.facebook.com/p/%D0%A0%D0%B0%D0%BA%D0%B0%D1%9E-%D0%90%D0%A0%D0%A5%D0%86%D0%8E-61553970699306/"
   }
  ],
- "alt": "Першаи Пяршаі Pierszaje Pieršai Першайский костёл Pierszaje kościół визитация",
+ "alt": "Першаи Пяршаі Pierszaje Pieršai Piaršai Першайский костёл Pierszaje kościół визитация исповедные ведомости прихожане Русович Протасевич Тростянко Голуб",
  "docs": [
   {
    "key": "prs-viz-1738",
@@ -189,5 +284,447 @@
     "piarsai"
    ]
   }
- ]
+ ],
+ "sheet": "1YX4kp2vzhYP67IpjlcbOm7iF8EPVSJpqrzrA3Hw_B90",
+ "lists": [
+  {
+   "year": "1869",
+   "sheet": "Прихожане 1869",
+   "places": "Места 1869",
+   "csv": "data/parishes/piarsai-kasciol/prihozhane-1869.csv",
+   "placesCsv": "data/parishes/piarsai-kasciol/mesta-1869.csv"
+  },
+  {
+   "year": "1885",
+   "sheet": "Прихожане 1885",
+   "places": "Места 1885",
+   "csv": "data/parishes/piarsai-kasciol/prihozhane-1885.csv",
+   "placesCsv": "data/parishes/piarsai-kasciol/mesta-1885.csv"
+  }
+ ],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/piarsai-kasciol-1869-1885-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "CSV · 1869",
+   "href": "data/parishes/piarsai-kasciol/prihozhane-1869.csv"
+  },
+  {
+   "label": "CSV · 1885",
+   "href": "data/parishes/piarsai-kasciol/prihozhane-1885.csv"
+  }
+ ],
+ "sostav": {
+  "kind": "list",
+  "sources": [
+   {
+    "year": "1869",
+    "ru": "Исповедная ведомость Першайского костёла 1869 г. (выписки; частный архив «Ракаў Архіў»)",
+    "link": ""
+   },
+   {
+    "year": "1885",
+    "ru": "Книга исповедующихся Першайского костёла 1885 г. (выписки; частный архив «Ракаў Архіў»)",
+    "link": ""
+   }
+  ],
+  "note": {
+   "ru": "В столбцах 1869 и 1885 — число прихожан этого места в списке. «(?)» — сопоставление с нынешним местом не проверено; места без расстояния пока не найдены на карте — на их страницах можно предложить название и точку.",
+   "be": "У слупках 1869 і 1885 — колькасць парафіян гэтага месца ў спісе. «(?)» — супастаўленне з цяперашнім месцам не праверана; месцы без адлегласці пакуль не знойдзены на мапе — на іх старонках можна прапанаваць назву і пункт.",
+   "en": "The 1869 and 1885 columns give the number of parishioners of the place in the list. “(?)” — the match with today’s place is unverified; places without a distance are not yet located — you can suggest a name and location on their pages."
+  },
+  "places": [
+   {
+    "ru": "Романия",
+    "be": "Романія",
+    "en": "Romanija",
+    "site": "romanija-piarsai",
+    "asIs": "Романия",
+    "y1869": "7",
+    "y1885": "7",
+    "unsure": true
+   },
+   {
+    "ru": "Першаи",
+    "be": "Пяршаі",
+    "en": "Piaršaji",
+    "site": "piarsai",
+    "lat": 54.034702,
+    "lng": 26.680064,
+    "asIs": "Першаи",
+    "y1869": "4",
+    "y1885": "6",
+    "km": 0.0
+   },
+   {
+    "ru": "Полубовцы",
+    "be": "Палубоўцы",
+    "en": "Pałuboŭcy",
+    "site": "paluboucy",
+    "lat": 54.048902,
+    "lng": 26.70929,
+    "asIs": "Полубовцы",
+    "y1869": "6",
+    "y1885": "17",
+    "km": 2.5
+   },
+   {
+    "ru": "Геринище",
+    "be": "Герынішчэ",
+    "en": "Hierynišče",
+    "site": "hierynisce-piarsai",
+    "asIs": "Геринище",
+    "y1869": "1",
+    "unsure": true
+   },
+   {
+    "ru": "Кладки",
+    "be": "Кладкі",
+    "en": "Kładki",
+    "site": "kladki-piarsai",
+    "asIs": "Кладки",
+    "y1869": "8",
+    "y1885": "13",
+    "unsure": true
+   },
+   {
+    "ru": "Перуновщина",
+    "be": "Перуновшчына",
+    "en": "Pierunovščyna",
+    "site": "pierunovscyna-piarsai",
+    "asIs": "Перуновщина",
+    "y1869": "1",
+    "unsure": true
+   },
+   {
+    "ru": "Попки",
+    "be": "Папкі",
+    "en": "Papki",
+    "site": "papki",
+    "lat": 54.03505,
+    "lng": 26.7263,
+    "asIs": "Попки",
+    "y1869": "13",
+    "y1885": "24",
+    "km": 3.0
+   },
+   {
+    "ru": "Янушковичи",
+    "be": "Янушкавічы",
+    "en": "Januškavičy",
+    "site": "januskavicy",
+    "lat": 54.02672,
+    "lng": 26.70536,
+    "asIs": "Янушкевичи",
+    "y1869": "20",
+    "y1885": "64",
+    "unsure": true,
+    "km": 1.9
+   },
+   {
+    "ru": "Родьки",
+    "be": "Родзькі",
+    "en": "Rodźki",
+    "site": "rodzki",
+    "lat": 54.00724,
+    "lng": 26.7051,
+    "asIs": "Родзки; Родьки",
+    "y1869": "2",
+    "y1885": "1",
+    "unsure": true,
+    "km": 3.5
+   },
+   {
+    "ru": "Цехановщизна",
+    "be": "Цэхановшчызна",
+    "en": "Cechanovščyzna",
+    "site": "cechanovscyzna-piarsai",
+    "asIs": "Цихоновщина; Цехановщизна",
+    "y1869": "14",
+    "y1885": "31",
+    "unsure": true
+   },
+   {
+    "ru": "Скрундевщина",
+    "be": "Скрундзеўшчына",
+    "en": "Skrundzieŭščyna",
+    "site": "skrundzieuscyna",
+    "lat": 53.999692,
+    "lng": 26.722986,
+    "asIs": "Скрундевщизна; Скрундевщина",
+    "y1869": "4",
+    "y1885": "5",
+    "unsure": true,
+    "km": 4.8
+   },
+   {
+    "ru": "Бурбовщина",
+    "be": "Бурбаўшчына",
+    "en": "Burbaŭščyna",
+    "site": "burbauscyna",
+    "lat": 54.01848,
+    "lng": 26.72364,
+    "asIs": "Бурбовщизна",
+    "y1869": "15",
+    "y1885": "2",
+    "unsure": true,
+    "km": 3.4
+   },
+   {
+    "ru": "Явидовщина",
+    "be": "Явідаўшчына",
+    "en": "Javidaŭščyna",
+    "site": "javidauscyna",
+    "lat": 53.993662,
+    "lng": 26.736525,
+    "asIs": "Явидовщизна",
+    "y1869": "3",
+    "unsure": true,
+    "km": 5.9
+   },
+   {
+    "ru": "Задоровщизна",
+    "be": "Задоровшчызна",
+    "en": "Zadorovščyzna",
+    "site": "zadorovscyzna-piarsai",
+    "asIs": "Задорощина; Задоровщизна",
+    "y1869": "12",
+    "y1885": "16",
+    "unsure": true
+   },
+   {
+    "ru": "Мокричевщина",
+    "be": "Макрычаўшчына",
+    "en": "Makryčaŭščyna",
+    "site": "makrycauscyna",
+    "lat": 54.08646,
+    "lng": 26.75549,
+    "asIs": "Мокрицовщина; Мокричовщизна",
+    "y1869": "12",
+    "y1885": "20",
+    "unsure": true,
+    "km": 7.6
+   },
+   {
+    "ru": "Романовщина",
+    "be": "Раманаўшчына",
+    "en": "Ramanaŭščyna",
+    "site": "ramanauscyna",
+    "lat": 54.09136,
+    "lng": 26.80141,
+    "asIs": "Романовщина",
+    "y1869": "9",
+    "unsure": true,
+    "km": 10.1
+   },
+   {
+    "ru": "Дори",
+    "be": "Доры",
+    "en": "Dory",
+    "site": "dory-piarsai",
+    "asIs": "Дори",
+    "y1869": "4",
+    "unsure": true
+   },
+   {
+    "ru": "Голубы",
+    "be": "Галубы",
+    "en": "Hałuby",
+    "site": "haluby",
+    "lat": 54.02177,
+    "lng": 26.624224,
+    "asIs": "Голубы",
+    "y1869": "6",
+    "y1885": "7",
+    "km": 3.9
+   },
+   {
+    "ru": "Яшкевичи",
+    "be": "Яшкевічы",
+    "en": "Jaškievičy",
+    "site": "jaskievicy-piarsai",
+    "asIs": "Яшкевичи",
+    "y1869": "8",
+    "y1885": "24",
+    "unsure": true
+   },
+   {
+    "ru": "Лещовцы",
+    "be": "Лешчовцы",
+    "en": "Leščovcy",
+    "site": "lescovcy-piarsai",
+    "asIs": "Лещовцы",
+    "y1869": "15",
+    "unsure": true
+   },
+   {
+    "ru": "Семерники",
+    "be": "Семернікі",
+    "en": "Siemierniki",
+    "site": "siemierniki",
+    "lat": 54.06774,
+    "lng": 26.681651,
+    "asIs": "Семерники",
+    "y1869": "2",
+    "y1885": "18",
+    "km": 3.7
+   },
+   {
+    "ru": "Войниловщина",
+    "be": "Вайнілаўшчына",
+    "en": "Vajniłaŭščyna",
+    "site": "vajnilauscyna",
+    "lat": 54.074845,
+    "lng": 26.692844,
+    "asIs": "Войниловщина; Войниловщизна",
+    "y1869": "9",
+    "y1885": "5",
+    "km": 4.5
+   },
+   {
+    "ru": "Лесники",
+    "be": "Леснікі",
+    "en": "Lesniki",
+    "site": "lesniki",
+    "lat": 54.025978,
+    "lng": 26.781266,
+    "asIs": "Лесники",
+    "y1869": "56",
+    "y1885": "76",
+    "unsure": true,
+    "km": 6.7
+   },
+   {
+    "ru": "Огородники",
+    "be": "Агароднікі",
+    "en": "Aharodniki",
+    "site": "aharodniki-piarsai",
+    "lat": 54.080685,
+    "lng": 26.653338,
+    "asIs": "Огородники",
+    "y1869": "32",
+    "y1885": "58",
+    "km": 5.4
+   },
+   {
+    "ru": "Седлище",
+    "be": "Сядлішча",
+    "en": "Siadlišča",
+    "site": "siadlisca",
+    "lat": 54.064087,
+    "lng": 26.644118,
+    "asIs": "Седлище",
+    "y1869": "42",
+    "y1885": "62",
+    "km": 4.0
+   },
+   {
+    "ru": "Лещадка",
+    "be": "Лешчадка",
+    "en": "Leščadka",
+    "site": "lescadka-piarsai",
+    "asIs": "Лещадка",
+    "y1885": "46",
+    "unsure": true
+   },
+   {
+    "ru": "Сусни",
+    "be": "Сусні",
+    "en": "Susni",
+    "site": "susni",
+    "lat": 54.079407,
+    "lng": 26.630607,
+    "asIs": "Сусни",
+    "y1885": "35",
+    "km": 5.9
+   },
+   {
+    "ru": "Мнишаны",
+    "be": "Мнішаны",
+    "en": "Mnišany",
+    "site": "mnisany-piarsai",
+    "asIs": "Мнишаны",
+    "y1885": "12",
+    "unsure": true
+   },
+   {
+    "ru": "Конюшевщина",
+    "be": "Канюшаўшчына",
+    "en": "Kaniušaŭščyna",
+    "site": "kaniusauscyna",
+    "lat": 54.067357,
+    "lng": 26.708168,
+    "asIs": "Конюшевщизна",
+    "y1885": "38",
+    "unsure": true,
+    "km": 4.1
+   },
+   {
+    "ru": "Гумнище",
+    "be": "Гумнішчэ",
+    "en": "Humnišče",
+    "site": "humnisce-piarsai",
+    "asIs": "Гумнище",
+    "y1885": "1",
+    "unsure": true
+   },
+   {
+    "ru": "Думнище",
+    "be": "Думнішчэ",
+    "en": "Dumnišče",
+    "site": "dumnisce-piarsai",
+    "asIs": "Думнище",
+    "y1885": "3",
+    "unsure": true
+   },
+   {
+    "ru": "Боровиковщина",
+    "be": "Баравікоўшчына",
+    "en": "Baravikoŭščyna",
+    "site": "baravikouscyna",
+    "lat": 53.960638,
+    "lng": 26.731309,
+    "asIs": "Боровиковщина",
+    "y1885": "5",
+    "km": 8.9
+   },
+   {
+    "ru": "Перовщина",
+    "be": "Пяроўшчына",
+    "en": "Piaroŭščyna",
+    "site": "piarouscyna",
+    "lat": 54.016311,
+    "lng": 26.717501,
+    "asIs": "Перовщизна",
+    "y1885": "23",
+    "unsure": true,
+    "km": 3.2
+   },
+   {
+    "ru": "Среднее Село",
+    "be": "Сярэдняе Сяло",
+    "en": "Siaredniaje Siało",
+    "site": "siaredniaje-sialo",
+    "lat": 54.063153,
+    "lng": 26.805705,
+    "asIs": "Среднее Село",
+    "y1885": "5",
+    "km": 8.8
+   },
+   {
+    "ru": "Петрусовщина",
+    "be": "Петрусоўшчына",
+    "en": "Pietrusoŭščyna",
+    "site": "pietrusouscyna",
+    "lat": 53.978648,
+    "lng": 26.769875,
+    "asIs": "Петрусовщина",
+    "y1885": "2",
+    "km": 8.5
+   }
+  ]
+ }
 }

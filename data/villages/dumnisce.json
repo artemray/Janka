@@ -1,0 +1,23 @@
+{
+ "id": "dumnisce",
+ "name": {
+  "ru": "Думнище",
+  "be": "Думнішчэ",
+  "en": "Dumnišče"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "piarsai-kasciol",
+ "alt": "Думнище Думнішчэ Dumnišče",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

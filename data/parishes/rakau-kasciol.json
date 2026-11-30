@@ -11,10 +11,11 @@
   "en": "Roman Catholic church of Rakaŭ · Minsk district"
  },
  "rite": "latin",
+ "panorama": "img/rakau-kasciol-panorama.webp",
  "description": {
-  "ru": "Римско-католический приход в местечке Раков, Минский уезд. Индекс выборочный: отдельные записи 1822–1891 годов по семьям Борздыни, Кучкунов, Козельщизны и соседних деревень — браки и предбрачные экзамены, крещения и погребения (крещений 4, браков 14, погребений 5). Прочитаны по сканам волонтёрского проекта «Ракаў Архіў» и индексу Geneteka с помощью ИИ и ещё не сверены.",
-  "be": "Рымска-каталіцкая парафія ў мястэчку Ракаў, Мінскі павет. Індэкс выбарачны: асобныя запісы 1822–1891 гадоў па сем’ях Барздыні, Кучкуноў, Казельшчызны і суседніх вёсак — шлюбы і перадшлюбныя экзамены, хрышчэнні і пахаванні (хрышчэнняў 4, шлюбаў 14, пахаванняў 5). Прачытаныя па сканах валанцёрскага праекта «Ракаў Архіў» і індэксе Geneteka з дапамогай ШІ і яшчэ не звераныя.",
-  "en": "Roman Catholic parish in the town of Rakaŭ, Minsk district. The index is selective: individual entries of 1822–1891 for families of Barzdyń, Kučkuny, Kazieĺščyzna and nearby villages — marriages and pre-marriage examinations, baptisms and burials (4 baptisms, 14 marriages, 5 burials). Read from the scans of the volunteer project “Rakaŭ Archiŭ” and the Geneteka index with the help of AI; not checked yet."
+  "ru": "Римско-католический приход в местечке Раков, Минский уезд. Отдельные записи 1822–1891 годов по семьям Борздыни, Кучкунов, Козельщизны и соседних деревень — браки и предбрачные экзамены, крещения и погребения; прочитаны по сканам волонтёрского проекта «Ракаў Архіў» и индексу Geneteka с помощью ИИ и ещё не сверены. Записи 1925–1931 годов — экстракты метрик из книги Я. Янушкевіча «Сем шчасьлівых гадоў: Ракаўская парафія 1925–1931» (оригиналы — НИАБ): 986 рождений, 249 браков, 505 смертей; текст — по-польски, как в книге.",
+  "be": "Рымска-каталіцкая парафія ў мястэчку Ракаў, Мінскі павет. Асобныя запісы 1822–1891 гадоў па сем’ях Барздыні, Кучкуноў, Казельшчызны і суседніх вёсак — шлюбы і перадшлюбныя экзамены, хрышчэнні і пахаванні; прачытаныя па сканах валанцёрскага праекта «Ракаў Архіў» і індэксе Geneteka з дапамогай ШІ і яшчэ не звераныя. Запісы 1925–1931 гадоў — экстракты метрык з кнігі Я. Янушкевіча «Сем шчасьлівых гадоў: Ракаўская парафія 1925–1931» (арыгіналы — НГАБ): 986 нараджэнняў, 249 шлюбаў, 505 смерцяў; тэкст — па-польску, як у кнізе.",
+  "en": "Roman Catholic parish in the town of Rakaŭ, Minsk district. Individual entries of 1822–1891 for families of Barzdyń, Kučkuny, Kazieĺščyzna and nearby villages — marriages and pre-marriage examinations, baptisms and burials, read from the scans of the volunteer project “Rakaŭ Archiŭ” and the Geneteka index with the help of AI; not checked yet. Entries of 1925–1931 are register extracts from J. Januszkiewicz’s book “Siem ščaslivych hadoŭ: Rakaŭskaja parafija 1925–1931” (originals in the National Historical Archives of Belarus): 986 births, 249 marriages, 505 deaths; the text is in Polish, as in the book."
  },
  "records": {
   "kreshchenija": "data/parishes/rakau-kasciol/kreshchenija.csv",
@@ -24,12 +25,12 @@
  "downloads": [
   {
    "label": "Для ИИ (.txt)",
-   "href": "downloads/rakau-kasciol-1822-1891-dlya-ii.txt",
+   "href": "downloads/rakau-kasciol-1822-1931-dlya-ii.txt",
    "primary": true
   },
   {
    "label": "Excel",
-   "href": "downloads/rakau-kasciol-1822-1891.xlsx"
+   "href": "downloads/rakau-kasciol-1822-1931.xlsx"
   },
   {
    "label": "CSV: крещения",
@@ -45,9 +46,9 @@
   }
  ],
  "chartNote": {
-  "ru": "выборочно: 1822–1891",
-  "be": "выбарачна: 1822–1891",
-  "en": "selective: 1822–1891"
+  "ru": "выборочно: 1822–1891; 1925–1931 — по книге Я. Янушкевіча",
+  "be": "выбарачна: 1822–1891; 1925–1931 — паводле кнігі Я. Янушкевіча",
+  "en": "selective: 1822–1891; 1925–1931 — from J. Januszkiewicz’s book"
  },
  "finds": [
   {
@@ -70,6 +71,90 @@
     "be": "",
     "en": ""
    }
+  },
+  {
+   "id": "RKK-F-02",
+   "kind": "record",
+   "date": "15.01.1926",
+   "source": "Я. Янушкевіч, «Сем шчасьлівых гадоў», с. PDF 62 (смерти 1926, № 5)",
+   "tag": {
+    "ru": "Погиб на границе",
+    "be": "Загінуў на мяжы",
+    "en": "Killed at the border"
+   },
+   "text": {
+    "ru": "В январе 1926 года в книге смертей записан плотник из Ракова Józef Sudnik, 29 лет. Причина смерти: «zabity na granicy przy przekroczeniu» — убит при переходе границы.",
+    "be": "У студзені 1926 года ў кнізе смерцяў запісаны цясляр з Ракава Józef Sudnik, 29 гадоў. Прычына смерці: «zabity na granicy przy przekroczeniu» — забіты пры пераходзе мяжы.",
+    "en": "In January 1926 the death register lists Józef Sudnik, a carpenter from Rakaŭ, aged 29. Cause of death: “zabity na granicy przy przekroczeniu” — killed while crossing the border."
+   },
+   "long": {
+    "ru": "Раков в 1925–1931 годах находился у самой польско-советской границы. В записи № 5 за 1926 год: 15 января умер Józef Sudnik, плотник, женатый, 29 лет, сын Józef Sudnik и Katarzyna; в графе причины смерти — «Zabity na granicy przy przekroczeniu». В той же книге за 1925 год у 24-летнего Jan Żydowicz из Лапинцев причина смерти — «zabity w mleczarni».",
+    "be": "Ракаў у 1925–1931 гадах знаходзіўся каля самай польска-савецкай мяжы. У запісе № 5 за 1926 год: 15 студзеня памёр Józef Sudnik, цясляр, жанаты, 29 гадоў, сын Józef Sudnik і Katarzyna; у графе прычыны смерці — «Zabity na granicy przy przekroczeniu». У той жа кнізе за 1925 год у 24-гадовага Jan Żydowicz з Лапінцаў прычына смерці — «zabity w mleczarni».",
+    "en": "In 1925–1931 Rakaŭ lay right by the Polish–Soviet border. Entry no. 5 of 1926: on 15 January Józef Sudnik died, a married carpenter aged 29, son of Józef Sudnik and Katarzyna; the cause of death reads “Zabity na granicy przy przekroczeniu”. In the same book for 1925, the cause of death of Jan Żydowicz, 24, of Łapińce is “zabity w mleczarni”."
+   }
+  },
+  {
+   "id": "RKK-F-03",
+   "kind": "fact",
+   "date": "1949–1980-е",
+   "source": "Я. Янушкевіч, «Сем шчасьлівых гадоў» (крещения 1925–1931)",
+   "tag": {
+    "ru": "Справки через двадцать лет",
+    "be": "Даведкі праз дваццаць гадоў",
+    "en": "Certificates twenty years later"
+   },
+   "text": {
+    "ru": "В 91 записи крещений 1925–1931 годов есть позднейшие пометки о выданных по ним справках — больше всего в 1949–1951 годах, последние в 1980-х.",
+    "be": "У 91 запісе хрышчэнняў 1925–1931 гадоў ёсць пазнейшыя паметкі пра выдадзеныя па іх даведкі — найбольш у 1949–1951 гадах, апошнія ў 1980-х.",
+    "en": "In 91 baptism entries of 1925–1931 there are later notes on certificates issued from them — most in 1949–1951, the last in the 1980s."
+   },
+   "long": {
+    "ru": "Книги Раковского костёла после войны хранились в архиве, и по ним выдавали свидетельства о рождении. На полях записей отмечали номер и дату выдачи, например «Пасьведчаньне выдадзена «ПЯ» № 467074. – 18/VI.[19]49 г.» Больше всего таких пометок за 1949–1951 годы, когда люди восстанавливали документы, есть и более поздние — вплоть до 1980-х.",
+    "be": "Кнігі Ракаўскага касцёла пасля вайны захоўваліся ў архіве, і па іх выдавалі пасведчанні аб нараджэнні. На палях запісаў адзначалі нумар і дату выдачы, напрыклад «Пасьведчаньне выдадзена «ПЯ» № 467074. – 18/VI.[19]49 г.» Найбольш такіх паметак за 1949–1951 гады, калі людзі аднаўлялі дакументы, ёсць і пазнейшыя — аж да 1980-х.",
+    "en": "After the war the books of the Rakaŭ church were kept in an archive, and birth certificates were issued from them. The number and date of issue were noted next to the entries, e.g. “Пасьведчаньне выдадзена «ПЯ» № 467074. – 18/VI.[19]49 г.” Most such notes date from 1949–1951, when people were restoring their documents; later ones go on into the 1980s."
+   }
+  },
+  {
+   "id": "RKK-F-04",
+   "kind": "fact",
+   "date": "1925–1931",
+   "source": "Я. Янушкевіч, «Сем шчасьлівых гадоў» (смерти 1925–1931)",
+   "tag": {
+    "ru": "Воспаление лёгких",
+    "be": "Запаленне лёгкіх",
+    "en": "Pneumonia"
+   },
+   "text": {
+    "ru": "Самая частая причина смерти в Раковском приходе в 1925–1931 годах — воспаление лёгких: 96 записей из 505. Дальше идут старость, судороги у младенцев, чахотка и коклюш.",
+    "be": "Самая частая прычына смерці ў Ракаўскай парафіі ў 1925–1931 гадах — запаленне лёгкіх: 96 запісаў з 505. Далей ідуць старасць, сутаргі ў немаўлят, сухоты і коклюш.",
+    "en": "The most common cause of death in the Rakaŭ parish in 1925–1931 was pneumonia: 96 of 505 entries. Next come old age, convulsions in infants, consumption and whooping cough."
+   },
+   "long": {
+    "ru": "В книге смертей причина указана почти у каждого: «zapalenie płuc» (воспаление лёгких) — 96 раз, «starość» (старость) — 50, «konwulsje» (судороги, почти всегда у младенцев) — 41, «suchoty» (чахотка) — 27, «koklusz» (коклюш) — 21. Многие умершие — дети до пяти лет. Старше всех в книге Witold Boubiel, умерший в 1928 году в 96 лет.",
+    "be": "У кнізе смерцяў прычына пазначана амаль у кожнага: «zapalenie płuc» (запаленне лёгкіх) — 96 разоў, «starość» (старасць) — 50, «konwulsje» (сутаргі, амаль заўсёды ў немаўлят) — 41, «suchoty» (сухоты) — 27, «koklusz» (коклюш) — 21. Многія памерлыя — дзеці да пяці гадоў. Старэйшы за ўсіх у кнізе Witold Boubiel, які памёр у 1928 годзе ў 96 гадоў.",
+    "en": "Almost every entry in the death register gives a cause: “zapalenie płuc” (pneumonia) 96 times, “starość” (old age) 50, “konwulsje” (convulsions, nearly always in infants) 41, “suchoty” (consumption) 27, “koklusz” (whooping cough) 21. Many of the dead were children under five. The oldest in the book is Witold Boubiel, who died in 1928 aged 96."
+   }
+  },
+  {
+   "id": "RKK-F-05",
+   "kind": "record",
+   "date": "12.02.1919",
+   "source": "Я. Янушкевіч, «Сем шчасьлівых гадоў», с. PDF 24 (браки 1925, № 1)",
+   "tag": {
+    "ru": "Брак 1919 года в книге 1925-го",
+    "be": "Шлюб 1919 года ў кнізе 1925-га",
+    "en": "A 1919 marriage in the 1925 book"
+   },
+   "text": {
+    "ru": "Первая запись в книге браков 1925 года — венчание Józef Ciechanowicz и Emilja Karpowicz 12 февраля 1919 года в Вязыньском костёле. Её внесли по распоряжению епископского суда от 25 января 1925 года.",
+    "be": "Першы запіс у кнізе шлюбаў 1925 года — вянчанне Józef Ciechanowicz і Emilja Karpowicz 12 лютага 1919 года ў Вязынскім касцёле. Яго ўнеслі па загадзе біскупскага суда ад 25 студзеня 1925 года.",
+    "en": "The first entry in the 1925 marriage register is the wedding of Józef Ciechanowicz and Emilja Karpowicz on 12 February 1919 in the Viazyń church. It was entered by order of the bishop’s court of 25 January 1925."
+   },
+   "long": {
+    "ru": "Józef Ciechanowicz, сын Norbert и Józefa из Ułasewicz, 1889 года рождения, и Emilja Karpowicz, дочь Wincenty и Fabjana из Sikorskich, 1898 года рождения, венчались 12 февраля 1919 года в Вязыньском костёле. Через шесть лет, по распоряжению епископского суда от 25 января 1925 года, акт этого брака записали в книгу Раковского костёла.",
+    "be": "Józef Ciechanowicz, сын Norbert і Józefa з Ułasewicz, 1889 года нараджэння, і Emilja Karpowicz, дачка Wincenty і Fabjana з Sikorskich, 1898 года нараджэння, павянчаліся 12 лютага 1919 года ў Вязынскім касцёле. Праз шэсць гадоў, па загадзе біскупскага суда ад 25 студзеня 1925 года, акт гэтага шлюбу запісалі ў кнігу Ракаўскага касцёла.",
+    "en": "Józef Ciechanowicz, son of Norbert and Józefa née Ułasewicz, born 1889, and Emilja Karpowicz, daughter of Wincenty and Fabjana née Sikorska, born 1898, were married on 12 February 1919 in the Viazyń church. Six years later, by order of the bishop’s court of 25 January 1925, the record of this marriage was entered in the book of the Rakaŭ church."
+   }
   }
  ],
  "sources": [
@@ -78,9 +163,14 @@
    "years": "1822–1891",
    "records": "крещения 4, браки 14, погребения 5",
    "link": "https://www.facebook.com/media/set/?set=a.122118103160132356&type=3"
+  },
+  {
+   "code": "Я. Янушкевіч, «Сем шчасьлівых гадоў: Ракаўская парафія 1925–1931»",
+   "years": "1925–1931",
+   "records": "крещения 986, браки 249, погребения 505",
+   "link": ""
   }
  ],
- "alt": "Раков Ракаў Rakaŭ Raków Rakow Rakov Раковский костёл Ракаўскі касцёл костёл Девы Марии Розария",
- "sheet": "1WZnzhO_s_sMsKKPiLfBP0rDNed8PG-z3ClouLzBlk6g",
- "panorama": "img/rakau-kasciol-panorama.webp"
+ "alt": "Раков Ракаў Rakaŭ Raków Rakow Rakov Раковский костёл Ракаўскі касцёл костёл Девы Марии Розария Янушкевіч Januszkiewicz Сем шчасьлівых гадоў",
+ "sheet": "1WZnzhO_s_sMsKKPiLfBP0rDNed8PG-z3ClouLzBlk6g"
 }

@@ -54,7 +54,9 @@ let MEMO = null;
 const rows = (name) => { if (MEMO && MEMO[name]) return MEMO[name]; const sh = ss().getSheetByName(name); const v = sh.getDataRange().getValues().slice(1); if (MEMO) MEMO[name] = v; return v; };
 const s = (v, m) => String(v == null ? '' : v).slice(0, m);
 const fd = (v) => (v instanceof Date ? Utilities.formatDate(v, 'GMT', 'yyyy-MM-dd') : String(v || ''));
-const safe = (r) => r.map((v) => (typeof v === 'string' && /^[=+\-@]/.test(v) ? "'" + v : v));
+/* строка, которую таблица иначе превратит в число, дату или время («1087:18», «1783-10-13», «18»), или формула — пишем как текст */
+const txt = (v) => (typeof v === 'string' && /^\s*[=+\-@\d]/.test(v) ? "'" + v : v);
+const safe = (r) => r.map(txt);
 function append(name, list) { const sh = ss().getSheetByName(name); sh.getRange(sh.getLastRow() + 1, 1, list.length, list[0].length).setValues(list.map(safe)); }
 const who = (u) => [u.displayName || '', u.email || ''].filter(Boolean).join(' · ');
 
@@ -356,7 +358,7 @@ function review(d, u) {
       const res = applyEdit(r[5], r[4], r[3], r[6], r[7], val);
       if (res !== true) return { ok: false, err: 'apply', msg: res };
       st = 'внесено'; note = 'принято: ' + nm + ', ' + day + (val !== String(r[8]) ? '; внесено «' + val + '»' : '') + (why ? '; ' + why : '');
-      if (val !== String(r[8])) sh.getRange(i + 1, 9).setValue(/^[=+\-@]/.test(val) ? "'" + val : val);
+      if (val !== String(r[8])) sh.getRange(i + 1, 9).setValue(txt(val));
     } else if (verdict === 'reject') { st = 'отклонено'; note = 'отклонено: ' + nm + ', ' + day + (why ? '; ' + why : ''); }
     else { st = 'сомнительно'; by = ''; note = 'передано составителю: ' + nm + ', ' + day + (why ? '; ' + why : ''); }
     if (!String(sh.getRange(1, 15).getValue())) sh.getRange(1, 15).setValue('Рассмотрел (UID)');
@@ -397,8 +399,9 @@ function applyEdit(url, sheetName, recId, col, oldV, newV) {
   const target = sh.getRange(rowN, fCol);
   const now_ = String(target.getDisplayValue()).trim();
   if (now_ === String(newV || '').trim()) return true;                    // уже стоит предложенное
-  if (now_ !== String(oldV || '').trim()) return 'в ячейке уже другое значение';
-  target.setValue(/^[=+\-@]/.test(String(newV)) ? "'" + newV : String(newV));
+  const sq = (x) => String(x || '').replace(/\s+/g, '');                 // «1087: 18» = «1087:18»
+  if (sq(now_) !== sq(oldV)) return 'в ячейке уже другое значение';
+  target.setValue(txt(String(newV)));
   return true;
 }
 

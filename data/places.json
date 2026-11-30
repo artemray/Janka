@@ -1794,15 +1794,15 @@
   "lat": 53.9656,
   "lng": 27.0559,
   "coverage": 1,
-  "years": "1822–1891",
+  "years": "1822–1931",
   "stats": {
-   "b": 4,
-   "m": 14,
-   "d": 5
+   "b": 990,
+   "m": 263,
+   "d": 510
   },
   "icon": "img/rakau-kasciol-icon.webp",
   "page": true,
-  "alt": "Раков Ракаў Rakaŭ Raków Rakow Rakov Раковский костёл Ракаўскі касцёл костёл Девы Марии Розария",
+  "alt": "Раков Ракаў Rakaŭ Raków Rakow Rakov Раковский костёл Ракаўскі касцёл костёл Девы Марии Розария Янушкевіч Januszkiewicz Сем шчасьлівых гадоў",
   "selective": true
  },
  {
@@ -1911,12 +1911,12 @@
   "lat": 54.034702,
   "lng": 26.680064,
   "coverage": 1,
-  "years": "1738",
+  "years": "1738, 1869, 1885",
   "stats": null,
   "icon": "img/piarsai-kasciol-icon.webp",
   "page": true,
   "selective": true,
-  "alt": "Першаи Пяршаі Pierszaje Pieršai Першайский костёл Pierszaje kościół визитация",
+  "alt": "Першаи Пяршаі Pierszaje Pieršai Piaršai Першайский костёл Pierszaje kościół визитация исповедные ведомости прихожане Русович Протасевич Тростянко Голуб",
   "docStats": {
    "label": {
     "ru": "Визитация костёла",
@@ -1924,6 +1924,16 @@
     "en": "Church visitation"
    },
    "years": "1738"
+  },
+  "lists": [
+   "1869",
+   "1885"
+  ],
+  "listStats": {
+   "year": "1885",
+   "people": 629,
+   "hh": 126,
+   "places": 29
   }
  },
  {

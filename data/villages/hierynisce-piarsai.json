@@ -1,0 +1,23 @@
+{
+ "id": "hierynisce-piarsai",
+ "name": {
+  "ru": "Геринище",
+  "be": "Герынішчэ",
+  "en": "Hierynišče"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "piarsai-kasciol",
+ "alt": "Геринище Герынішчэ Hierynišče",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

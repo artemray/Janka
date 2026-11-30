@@ -1,0 +1,23 @@
+{
+ "id": "kladki-piarsai",
+ "name": {
+  "ru": "Кладки",
+  "be": "Кладкі",
+  "en": "Kładki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "piarsai-kasciol",
+ "alt": "Кладки Кладкі Kładki",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

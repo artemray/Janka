@@ -1,0 +1,23 @@
+{
+ "id": "paluboucy",
+ "name": {
+  "ru": "Полубовцы",
+  "be": "Палубоўцы",
+  "en": "Pałuboŭcy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "piarsai-kasciol",
+ "alt": "Полубовцы Палубоўцы Pałuboŭcy",
+ "docs": [],
+ "lat": 54.048902,
+ "lng": 26.70929,
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ }
+}

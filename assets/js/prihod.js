@@ -97,7 +97,9 @@
     $('sostav-sec').hidden = false;
     $('sostav-title').textContent = L3('Деревни прихода', 'Вёскі парафіі', 'Villages of the parish');
     $('sostav-intro').textContent = list
-      ? L3(`По списку прихожан ${ys[0]} года: ${S.places.length} мест; ${S.places.filter((x) => x.lat != null).length} из них отмечены на карте.`, `Паводле спісу парафіян ${ys[0]} года: ${S.places.length} месцаў; ${S.places.filter((x) => x.lat != null).length} з іх адзначаны на мапе.`, `From the ${ys[0]} list of parishioners: ${S.places.length} places, ${S.places.filter((x) => x.lat != null).length} of them on the map.`)
+      ? (ys.length > 1
+        ? L3(`По спискам прихожан ${ys.join(' и ')} годов: ${S.places.length} мест; ${S.places.filter((x) => x.lat != null).length} из них отмечены на карте.`, `Паводле спісаў парафіян ${ys.join(' і ')} гадоў: ${S.places.length} месцаў; ${S.places.filter((x) => x.lat != null).length} з іх адзначаны на мапе.`, `From the ${ys.join(' and ')} lists of parishioners: ${S.places.length} places, ${S.places.filter((x) => x.lat != null).length} of them on the map.`)
+        : L3(`По списку прихожан ${ys[0]} года: ${S.places.length} мест; ${S.places.filter((x) => x.lat != null).length} из них отмечены на карте.`, `Паводле спісу парафіян ${ys[0]} года: ${S.places.length} месцаў; ${S.places.filter((x) => x.lat != null).length} з іх адзначаны на мапе.`, `From the ${ys[0]} list of parishioners: ${S.places.length} places, ${S.places.filter((x) => x.lat != null).length} of them on the map.`))
       : rev
       ? L3(`По ревизским сказкам ${ys[0]}–${ys[ys.length - 1]} годов: ${S.places.length} населённых пунктов прихода.`, `Паводле рэвізскіх казак ${ys[0]}–${ys[ys.length - 1]} гадоў: ${S.places.length} населеных пунктаў парафіі.`, `From the revision lists of ${ys[0]}–${ys[ys.length - 1]}: ${S.places.length} places of the parish.`)
       : L3(`По церковным справочникам ${ys.join(' и ')} годов: ${S.places.length} населённых пунктов. Названия в столбцах лет — как в книге. «(?)» — сопоставление с нынешней деревней не подтверждено.`,
