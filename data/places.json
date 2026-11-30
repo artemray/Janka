@@ -225,9 +225,9 @@
   "coverage": 1,
   "years": "1749–1920",
   "stats": {
-   "b": 3572,
-   "m": 306,
-   "d": 405
+   "b": 3880,
+   "m": 403,
+   "d": 599
   },
   "icon": "img/haruciski-icon.webp",
   "page": true,
@@ -241,19 +241,19 @@
    "en": "Navasady"
   },
   "church": {
-   "ru": "Покровская церковь",
-   "be": "Царква Пакрова Багародзіцы",
-   "en": "Church of the Protection of the Theotokos"
+   "ru": "Покровская церковь, униатская",
+   "be": "Царква Пакрова Багародзіцы, уніяцкая",
+   "en": "Church of the Protection of the Theotokos, Uniate"
   },
   "rite": "east",
   "lat": 53.802495,
   "lng": 27.157824,
   "coverage": 1,
-  "years": "1773–1834",
+  "years": "1773–1895",
   "stats": {
-   "b": 3279,
-   "m": 162,
-   "d": 570
+   "b": 3771,
+   "m": 293,
+   "d": 1317
   },
   "icon": "img/navasady-icon.webp",
   "page": true,
@@ -2121,5 +2121,31 @@
   "icon": "img/radaskovicy-kasciol-icon.webp",
   "page": true,
   "alt": "Радошковичи Радашковічы Radaškovičy Radoszkowicze Радошковичский костёл Радашковіцкі касцёл Святой Троицы Trójcy kościół"
+ },
+ {
+  "id": "starynki",
+  "name": {
+   "ru": "Старинки",
+   "be": "Старынкі",
+   "en": "Starynki"
+  },
+  "church": {
+   "ru": "Петропавловская церковь",
+   "be": "Царква Святых Пятра і Паўла",
+   "en": "Church of Saints Peter and Paul"
+  },
+  "rite": "east",
+  "lat": 53.733269,
+  "lng": 26.998989,
+  "coverage": 1,
+  "years": "1838–1865",
+  "stats": {
+   "b": 1323,
+   "m": 384,
+   "d": 653
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Старинки Старынкі Starynki Starinki Starinkowska"
  }
 ]

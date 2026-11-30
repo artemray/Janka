@@ -1,0 +1,76 @@
+{
+ "id": "starynki",
+ "name": {
+  "ru": "Старинки",
+  "be": "Старынкі",
+  "en": "Starynki"
+ },
+ "church": {
+  "ru": "Петропавловская церковь · Минский уезд",
+  "be": "Царква Святых Пятра і Паўла · Мінскі павет",
+  "en": "Church of Saints Peter and Paul · Minsk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Небольшая приписная церковь святых апостолов Петра и Павла в Старинках Минского уезда. Индекс копий метрических книг 1838–1865 годов, записи по-русски, как в индексе.",
+  "be": "Невялікая прыпісная царква святых апосталаў Пятра і Паўла ў Старынках Мінскага павета. Індэкс копій метрычных кніг 1838–1865 гадоў, запісы па-руску, як у індэксе.",
+  "en": "A small subsidiary church of Saints Peter and Paul in Starynki, Minsk district. Index of copies of parish registers, 1838–1865; entries are in Russian, as in the index."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/starynki/kreshchenija.csv",
+  "braki": "data/parishes/starynki/braki.csv",
+  "pogrebenija": "data/parishes/starynki/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/starynki-1838-1865-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/starynki-1838-1865.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/starynki/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/starynki/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/starynki/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "копии метрик 1838–1865",
+  "be": "копіі метрык 1838–1865",
+  "en": "register copies 1838–1865"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, дд. 369, 374, 375, 376, 377, 378, 379, 382, 383, 384, 387, 389, 393, 393А; оп. 13Д, дд. 365А, 392, 393Б, 393; оп. 14, дд. 337, 339",
+   "years": "1838–1865",
+   "records": "крещения 1323, браки 384, погребения 653",
+   "link": ""
+  }
+ ],
+ "alt": "Старинки Старынкі Starynki Starinki Starinkowska",
+ "sheet": "1aq8xN_xeP0qd_q5EiCg_r6O5MKTyu1lMb6Cop_3Gjlg",
+ "senders": [
+  {
+   "name": "Михаил",
+   "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрики 1838–1865",
+    "be": "метрыкі 1838–1865",
+    "en": "registers 1838–1865"
+   }
+  }
+ ]
+}

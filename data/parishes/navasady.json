@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/navasady-panorama.webp",
  "description": {
-  "ru": "Униатская Покровская церковь в Новосадах Минского повета. Сохранились подлинные книги крещений почти без перерыва с 1773 по 1834 год, браки и погребения — частями. Приходом управляли Николай Мрайский (с 1773), Казимир Хилкевич (с 1797), позже администратор Адам Пекарский. Среди прихожан много мелкой шляхты из застенков Марциновичи, Беляково и Плашово.",
-  "be": "Уніяцкая царква Пакрова Багародзіцы ў Навасадах Мінскага павета. Захаваліся сапраўдныя кнігі хрышчэнняў амаль без перапынку з 1773 па 1834 год, шлюбы і пахаванні — часткамі. Парафіяй кіравалі Мікалай Мрайскі (з 1773), Казімір Хількевіч (з 1797), пазней адміністратар Адам Пякарскі. Сярод парафіян шмат дробнай шляхты з засценкаў Марціновічы, Белякова і Плашова.",
-  "en": "The Uniate Church of the Protection of the Theotokos at Navasady, Minsk district. Original baptism registers survive almost without a break from 1773 to 1834; marriages and burials survive only in part. The parish was run by Mikołaj Mrayski (from 1773), Kazimierz Chiłkiewicz (from 1797) and later administrator Adam Piekarski. Many parishioners were petty gentry from the hamlets of Marcinavičy, Bialakova and Plašova."
+  "ru": "Униатская Покровская церковь в Новосадах Минского повета. Сохранились подлинные книги крещений почти без перерыва с 1773 по 1834 год, браки и погребения — частями. Приходом управляли Николай Мрайский (с 1773), Казимир Хилкевич (с 1797), позже администратор Адам Пекарский. Среди прихожан много мелкой шляхты из застенков Марциновичи, Беляково и Плашово. Копии метрик 1835–1895 годов (крещения и браки — до 1864 года) добавлены по индексу на русском языке; с ним же сверены записи 1827–1834 годов.",
+  "be": "Уніяцкая царква Пакрова Багародзіцы ў Навасадах Мінскага павета. Захаваліся сапраўдныя кнігі хрышчэнняў амаль без перапынку з 1773 па 1834 год, шлюбы і пахаванні — часткамі. Парафіяй кіравалі Мікалай Мрайскі (з 1773), Казімір Хількевіч (з 1797), пазней адміністратар Адам Пякарскі. Сярод парафіян шмат дробнай шляхты з засценкаў Марціновічы, Белякова і Плашова. Копіі метрык 1835–1895 гадоў (хрышчэнні і шлюбы — да 1864 года) дададзены паводле індэкса на рускай мове; з ім жа зверана запісы 1827–1834 гадоў.",
+  "en": "The Uniate Church of the Protection of the Theotokos at Navasady, Minsk district. Original baptism registers survive almost without a break from 1773 to 1834; marriages and burials survive only in part. The parish was run by Mikołaj Mrayski (from 1773), Kazimierz Chiłkiewicz (from 1797) and later administrator Adam Piekarski. Many parishioners were petty gentry from the hamlets of Marcinavičy, Bialakova and Plašova. Copies of the registers for 1835–1895 (baptisms and marriages up to 1864) have been added from an index in Russian, against which the entries of 1827–1834 were also checked."
  },
  "records": {
   "kreshchenija": "data/parishes/navasady/kreshchenija.csv",
@@ -25,12 +25,12 @@
  "downloads": [
   {
    "label": "Для ИИ (.txt)",
-   "href": "downloads/navasady-1773-1834-dlya-ii.txt",
+   "href": "downloads/navasady-1773-1895-dlya-ii.txt",
    "primary": true
   },
   {
    "label": "Excel",
-   "href": "downloads/navasady-1773-1834.xlsx"
+   "href": "downloads/navasady-1773-1895.xlsx"
   },
   {
    "label": "CSV: крещения",
@@ -625,11 +625,30 @@
    "years": "1834",
    "records": "крещения 3, браки 1, погребения 9",
    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-XSV9-7?i=188&lang=ru&groupId=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, дд. 366, 368, 369, 370, 374, 375, 376, 377, 379, 382, 383, 384, 387, 389, 393, 393б, 393а; оп. 13Д, дд. 392, 393; оп. 13д, дд. 363, 364, 365; оп. 14, дд. 337, 339, 344; оп. 34, дд. 267",
+   "years": "1835–1909",
+   "records": "крещения 492, браки 130, погребения 739",
+   "link": ""
   }
  ],
  "alt": "Новосады Навасады Nowosady Navasady Novosady",
  "sheet": "17yStHkFG9jgPxfuGxX8j5aT_ycn7EPCULiXGckAei-4",
  "conv": [
   "per-136-1-41742"
+ ],
+ "senders": [
+  {
+   "name": "Михаил",
+   "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрики 1835–1909",
+    "be": "метрыкі 1835–1909",
+    "en": "registers 1835–1909"
+   }
+  }
  ]
 }

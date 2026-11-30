@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/haruciski-panorama.webp",
  "description": {
-  "ru": "Униатская церковь святых апостолов Петра и Павла в Горутишках Минского повета. Подлинные книги крещений сохранились с 1758 года, браки и погребения — частями. Шестьдесят лет, с 1758 по 1818 год, приход вели священники Дашкевичи, затем Теодор Трушковский. В приход входили Путчин, Саковичи, Перецятки, Приступовщина, Новосёлки и окрестные шляхетские застенки.",
-  "be": "Уніяцкая царква святых апосталаў Пятра і Паўла ў Гаруцішках Мінскага павета. Сапраўдныя кнігі хрышчэнняў захаваліся з 1758 года, шлюбы і пахаванні — часткамі. Шэсцьдзясят гадоў, з 1758 па 1818 год, парафію вялі святары Дашкевічы, потым Тэадор Трушкоўскі. У парафію ўваходзілі Путчын, Саковічы, Перацяткі, Прыступаўшчына, Навасёлкі і навакольныя шляхецкія засценкі.",
-  "en": "The Uniate Church of the Holy Apostles Peter and Paul at Haruciški, Minsk district. Original baptism registers survive from 1758; marriages and burials survive only in part. For sixty years, from 1758 to 1818, the parish was run by the Daszkiewicz priests, then by Teodor Truszkowski. It included Putčyn, Sakavičy, Pieraciatki, Prystupaŭščyna, Navasiołki and nearby gentry hamlets."
+  "ru": "Униатская церковь святых апостолов Петра и Павла в Горутишках Минского повета. Подлинные книги крещений сохранились с 1758 года, браки и погребения — частями. Шестьдесят лет, с 1758 по 1818 год, приход вели священники Дашкевичи, затем Теодор Трушковский. В приход входили Путчин, Саковичи, Перецятки, Приступовщина, Новосёлки и окрестные шляхетские застенки. Копии метрик 1835–1913 годов добавлены по индексу на русском языке; с ним же сверены записи 1827–1834 годов.",
+  "be": "Уніяцкая царква святых апосталаў Пятра і Паўла ў Гаруцішках Мінскага павета. Сапраўдныя кнігі хрышчэнняў захаваліся з 1758 года, шлюбы і пахаванні — часткамі. Шэсцьдзясят гадоў, з 1758 па 1818 год, парафію вялі святары Дашкевічы, потым Тэадор Трушкоўскі. У парафію ўваходзілі Путчын, Саковічы, Перацяткі, Прыступаўшчына, Навасёлкі і навакольныя шляхецкія засценкі. Копіі метрык 1835–1913 гадоў дададзены паводле індэкса на рускай мове; з ім жа зверана запісы 1827–1834 гадоў.",
+  "en": "The Uniate Church of the Holy Apostles Peter and Paul at Haruciški, Minsk district. Original baptism registers survive from 1758; marriages and burials survive only in part. For sixty years, from 1758 to 1818, the parish was run by the Daszkiewicz priests, then by Teodor Truszkowski. It included Putčyn, Sakavičy, Pieraciatki, Prystupaŭščyna, Navasiołki and nearby gentry hamlets. Copies of the registers for 1835–1913 have been added from an index in Russian, against which the entries of 1827–1834 were also checked."
  },
  "records": {
   "kreshchenija": "data/parishes/haruciski/kreshchenija.csv",
@@ -622,13 +622,16 @@
    "years": "1835–1836",
    "records": "прихожане 44",
    "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, дд. 366, 368, 369, 370, 389, 1391; оп. 13Д, дд. 365А; оп. 13д, дд. 363, 364, 365; оп. 14, дд. 339; оп. 21, дд. 88; оп. 34, дд. 265, 266, 267",
+   "years": "1835–1913",
+   "records": "крещения 308, браки 98, погребения 201",
+   "link": ""
   }
  ],
  "alt": "Горутишки Гаруцішкі Haruciški Garuciszki Garutishki",
  "sheet": "1r_DOkMn3Xzn4P7lXLyGFLoLzLayaU3YIv8TRFT-9mto",
- "conv": [
-  "per-1781-16-340"
- ],
  "lists": [
   {
    "year": "1835–1836",
@@ -636,6 +639,22 @@
    "csv": "data/parishes/haruciski/prihozhane-1835-1836.csv",
    "local": true,
    "doc": "Список униатов 1835–1836 гг. (выписки)"
+  }
+ ],
+ "conv": [
+  "per-1781-16-340"
+ ],
+ "senders": [
+  {
+   "name": "Михаил",
+   "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрики 1835–1913",
+    "be": "метрыкі 1835–1913",
+    "en": "registers 1835–1913"
+   }
   }
  ]
 }
