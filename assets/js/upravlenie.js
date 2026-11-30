@@ -91,6 +91,21 @@ async function syncDedichy(people) {
   } catch (e) { console.warn('dedichy', e); }
 }
 
+/* люди: поиск и листание (решение автора 30.11.2026: 700+ человек); состояние переживает перерисовку */
+const PPL = { q: '', r: '', page: 0, per: 50 };
+function pplView() {
+  const rows = [...box.querySelectorAll('.adm-ppl tbody tr')], q = norm(PPL.q).trim();
+  const hit = rows.filter((tr) => (!q || tr.dataset.s.includes(q)) && (!PPL.r || (PPL.r === '*' ? tr.dataset.r !== 'крестьянин' : tr.dataset.r === PPL.r)));
+  const pages = Math.max(1, Math.ceil(hit.length / PPL.per)); if (PPL.page >= pages) PPL.page = pages - 1;
+  const on = new Set(hit.slice(PPL.page * PPL.per, (PPL.page + 1) * PPL.per));
+  rows.forEach((tr) => { tr.hidden = !on.has(tr); });
+  const n = document.getElementById('ppl-n'); if (n) n.textContent = hit.length === rows.length ? `${rows.length} чел.` : `найдено ${hit.length} из ${rows.length}`;
+  const pg = document.getElementById('ppl-pg');
+  if (pg) {
+    pg.innerHTML = pages > 1 ? `<span class="pages"><button type="button" data-pp="-1"${PPL.page ? '' : ' disabled'}>← Назад</button><span>стр. ${PPL.page + 1} из ${pages}</span><button type="button" data-pp="1"${PPL.page < pages - 1 ? '' : ' disabled'}>Вперёд →</button></span>` : '';
+    pg.querySelectorAll('[data-pp]').forEach((b) => b.addEventListener('click', () => { PPL.page += +b.dataset.pp; pplView(); document.getElementById('adm-people').scrollIntoView({ block: 'start' }); }));
+  }
+}
 function draw(d) {
   const P = d.people, peasants = P.filter((p) => p.rank === 'крестьянин').length;
   const week = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
@@ -107,9 +122,12 @@ function draw(d) {
 
   <section class="acct-card mem-acc adm-sec" id="adm-people">
     <h2>Люди и сословия</h2>
-    <p class="mem-none">Шляхтич становится дедичем деревни (у деревни один дедич) или калятаром храма (у храма может быть несколько калятаров), когда вы отдаёте их ему; державца держит волость (состав волостей — справочник data/spravochnik/volosti.json, ведёт составитель); староста держит целый уезд (уезд храма или места — справочник data/uezd-map.json). Там они правят записи сразу, без проверки, разбирают чужие правки и проверяют воспоминания (на этой же странице, у них она называется «Управление владением»; за каждые 10 разобранных правок — грош); в остальных местах и у крестьян правки идут на разбор. У каждой деревни или храма один дедич, у уезда один староста, его имя видно на их странице («Дедич: …»). Здесь только те, кто заходил на сайт с подтверждённой почтой после 28.11.2026; полный список аккаунтов — в консоли Firebase: Authentication → Users.</p>
-    <div class="tablebox"><table class="adm-t"><thead><tr><th>Человек</th><th>Сословие</th><th>Впервые</th><th>Последний раз</th><th>Владения</th><th class="num" title="внесено · ждут · отклонено">Правки</th><th class="num">Разобрал</th><th class="num">Баланс</th><th></th></tr></thead>
-    <tbody>${P.map((p) => `<tr data-uid="${esc(p.uid)}"><td><b>${esc(p.name || '—')}</b><br><small>${esc(p.email)}</small></td>
+    <p class="mem-none">Шляхтич становится дедичем деревни или калятаром храма, когда вы отдаёте их ему; державца держит волость (состав волостей — справочник data/spravochnik/volosti.json, ведёт составитель); староста держит целый уезд (уезд храма или места — справочник data/uezd-map.json). Там они правят записи сразу, без проверки, разбирают чужие правки и проверяют воспоминания (на этой же странице, у них она называется «Управление владением»; за каждые 10 разобранных правок — грош); в остальных местах и у крестьян правки идут на разбор. У деревни один дедич, у храма может быть несколько калятаров, у волости один державца, у уезда один староста; их имена видны на странице места или храма («Дедич: …», «Калятары: …»). Здесь только те, кто заходил на сайт с подтверждённой почтой после 28.11.2026; полный список аккаунтов — в консоли Firebase: Authentication → Users.</p>
+    <div class="adm-find"><input type="search" id="ppl-q" placeholder="Имя, почта или владение" autocomplete="off" value="${esc(PPL.q)}">
+      <select id="ppl-r"><option value="">все сословия</option>${['великий князь', 'староста', 'державца', 'шляхтич', 'крестьянин'].map((r) => `<option${PPL.r === r ? ' selected' : ''}>${r}</option>`).join('')}<option value="*"${PPL.r === '*' ? ' selected' : ''}>все, кроме крестьян</option></select>
+      <span class="mem-none" id="ppl-n"></span></div>
+    <div class="tablebox"><table class="adm-t adm-ppl"><thead><tr><th>Человек</th><th>Сословие</th><th>Впервые</th><th>Последний раз</th><th>Владения</th><th class="num" title="внесено · ждут · отклонено">Правки</th><th class="num">Разобрал</th><th class="num">Баланс</th><th></th></tr></thead>
+    <tbody>${P.map((p) => `<tr data-uid="${esc(p.uid)}" data-r="${esc(p.rank)}" data-s="${esc(norm([p.name, p.email, (p.lands || []).map(landName).join(' ')].join(' ')))}"><td><b>${esc(p.name || '—')}</b><br><small>${esc(p.email)}</small></td>
       <td>${p.rank === 'великий князь' ? `<span class="wal-rank">${esc(rankName(p.rank, p.sex))}</span>` : `<select data-rank>${[['', 'крестьянин'], ['шляхтич', 'шляхтич'], ['державца', 'державца'], ['староста', 'староста']].map(([v, n]) => `<option value="${v}"${p.rank === n ? ' selected' : ''}>${esc(rankName(n, p.sex))}</option>`).join('')}</select>`}</td>
       <td class="nowrap">${esc(fmtD(p.first))}</td><td class="nowrap">${esc(fmtD(p.last))}</td>
       <td class="adm-lands">${p.rank === 'крестьянин' ? '<small>—</small>' : `${(p.lands || []).map((t) => `<span class="adm-land" data-t="${esc(t)}">${landLink(t)}<button type="button" title="убрать" data-rm>×</button></span>`).join('')}<input list="${p.rank === 'староста' ? 'adm-uezdy' : p.rank === 'державца' ? 'adm-volosti' : 'adm-places'}" placeholder="${p.rank === 'староста' ? '+ уезд' : p.rank === 'державца' ? '+ волость' : '+ деревня или храм (и не на карте)'}" data-add>`}</td>
@@ -118,6 +136,7 @@ function draw(d) {
     <datalist id="adm-uezdy">${Object.entries(NAMES).filter(([k]) => k[0] === 'u').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
     <datalist id="adm-volosti">${Object.entries(NAMES).filter(([k]) => k[0] === 'w').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
     <datalist id="adm-places">${Object.entries(NAMES).filter(([k]) => k[0] !== 'u' && k[0] !== 'w').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
+    <div class="pager" id="ppl-pg"></div>
     <p class="mem-none">${P.length} чел. · старост: ${P.filter((p) => p.rank === 'староста').length} · державцев: ${P.filter((p) => p.rank === 'державца').length} · шляхтичей: ${P.filter((p) => p.rank === 'шляхтич').length} · крестьян: ${peasants}</p>
   </section>
 
@@ -161,6 +180,10 @@ function draw(d) {
   box.querySelectorAll('[data-rm]').forEach((b) => b.addEventListener('click', () => {
     const tr = b.closest('tr'); saveLands(tr, cur(tr).filter((t) => t !== b.closest('.adm-land').dataset.t), b);
   }));
+  const pq = document.getElementById('ppl-q'), pr = document.getElementById('ppl-r');
+  if (pq) pq.addEventListener('input', () => { PPL.q = pq.value; PPL.page = 0; pplView(); });
+  if (pr) pr.addEventListener('change', () => { PPL.r = pr.value; PPL.page = 0; pplView(); });
+  pplView();
   box.querySelectorAll('[data-pay]').forEach((b) => b.addEventListener('click', () => {
     const f = box.querySelector('.adm-form'); f.uid.value = b.closest('tr').dataset.uid;
     document.getElementById('adm-pay').scrollIntoView({ behavior: 'smooth', block: 'start' }); f.n.focus();

@@ -898,3 +898,8 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .sender .snd-write .pis-i { width: 18px; height: 18px; }
 
 .votchina .sep-c { margin-left: -0.28em; }
+
+/* «Люди и сословия»: поиск и листание (30.11.2026) */
+.adm-find { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 6px 0 10px; }
+.adm-find input { flex: 1 1 260px; min-height: 36px; padding: 0 10px; border: 1px solid var(--line); border-radius: 10px; font: inherit; background: #fff; }
+.adm-find select { min-height: 36px; border: 1px solid var(--line); border-radius: 10px; font: inherit; background: #fff; padding: 0 8px; }
