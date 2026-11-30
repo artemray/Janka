@@ -413,7 +413,7 @@ function wallet(uid) {
   rows('Правки').forEach((r) => { if (String(r[14]) === uid) reviewed++; if (String(r[11]) !== uid) return; const st = String(r[1]).trim();
     if (st === 'внесено') ed.accepted++; else if (st === 'отклонено') ed.rejected++; else if (st === 'сомнительно') ed.doubt++; else ed.new++; });
   ed.accepted += (placeStats()[uid] || {}).acc || 0;   /* принятые названия, точки и объединения мест — тоже правки */
-  const ops = rows('Операции').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], coins: parseInt(r[3], 10) || 0, why: String(r[4]) }));
+  const ops = rows('Операции').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], coins: parseInt(r[3], 10) || 0, why: String(r[4]), from: String(r[5] || '') }));
   const acc = rows('Доступ').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], what: String(r[3]), until: r[4] || null, coins: parseInt(r[5], 10) || 0 }));
   const earned = ed.accepted * p.edit + Math.floor(reviewed / 10) * p.review, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);
   const now = new Date();
@@ -425,10 +425,23 @@ function wallet(uid) {
 
 function me(u) {
   const w = wallet(u.localId);
-  const hist = w.ops.map((o) => ({ date: o.date, coins: o.coins, why: o.why }))
-    .concat(w.acc.map((a) => ({ date: a.date, coins: -a.coins, why: a.what === 'всё' ? 'buy:month' : 'buy:' + a.what })))
-    .sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 30)
-    .map((h) => ({ date: Utilities.formatDate(new Date(h.date), 'GMT', 'yyyy-MM-dd'), coins: h.coins, why: h.why }));
+  /* «Скарбовая книга» (30.11.2026): приходы и расходы — начисления составителя (лист «Операции»: за что, кто внёс),
+     внесённые правки по дням (кто разобрал — колонка O), гроши за разбор, покупки */
+  const fmt = (d) => Utilities.formatDate(new Date(d), 'GMT', 'yyyy-MM-dd'), byDay = {};
+  rows('Правки').forEach((r) => { if (String(r[11]) !== u.localId || String(r[1]).trim() !== 'внесено' || !r[0]) return;
+    const k = fmt(r[0]); byDay[k] = byDay[k] || { n: 0, from: {} }; byDay[k].n++; const by = String(r[14] || ''); if (by) byDay[k].from[by] = 1; });
+  const names = {}; rows('Люди').forEach((r) => { names[String(r[0])] = String(r[1] || ''); });
+  const edits = Object.keys(byDay).map((k) => ({ date: k, coins: byDay[k].n * w.p.edit, why: 'edits:' + byDay[k].n,
+    from: Object.keys(byDay[k].from).map((x) => names[x] || '').filter(String).join(', ') }));
+  const rev = Math.floor(w.reviewed / 10) * w.p.review;
+  const hist = w.ops.map((o) => ({ date: o.date, coins: o.coins, why: o.why, from: o.from }))
+    .concat(w.acc.map((a) => ({ date: a.date, coins: -a.coins, why: a.what === 'всё' ? 'buy:month' : 'buy:' + a.what, from: '' })))
+    .concat(edits)
+    .sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 60)
+    .map((h) => ({ date: fmt(h.date), coins: h.coins, why: h.why, from: h.from || '' }));
+  if (rev) hist.push({ date: '', coins: rev, why: 'review:' + w.reviewed, from: '' });
+  const pa = (placeStats()[u.localId] || {}).acc || 0;   /* принятые названия и точки мест — по грошу */
+  if (pa) hist.push({ date: '', coins: pa * w.p.edit, why: 'places:' + pa, from: '' });
   return { ok: true, role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
 }
 

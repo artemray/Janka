@@ -67,6 +67,17 @@ const S = {
     'праўкі ідуць на праверку; за кожную ўнесеную — грош. Дзедзічам вёскі ці храма робіць вялікі князь.',
     'corrections are reviewed; each accepted one earns a grosz. The grand duke can make you the dziedzic of a village or church.')); },
   hist: L3('История', 'Гісторыя', 'History'),
+  /* «Скарбовая книга» — приходы и расходы (решение автора 30.11.2026: вместо «Как получить монеты»; та — подсказкой у «На счету») */
+  bookT: L3('Скарбовая книга', 'Скарбовая кніга', 'Treasury book'),
+  bookTip: L3('Скарб — казна в Великом княжестве Литовском; скарбовые книги — записи её приходов и расходов. Здесь — ваши: сколько, за что и от кого.',
+    'Скарб — казна ў Вялікім Княстве Літоўскім; скарбовыя кнігі — запісы яе прыходаў і выдаткаў. Тут — вашыя: колькі, за што і ад каго.',
+    'Skarb was the treasury of the Grand Duchy of Lithuania; treasury books recorded its income and spending. Here are yours: how much, for what and from whom.'),
+  bookNone: L3('Пока пусто: здесь появятся гроши за правки, сканы и индексы.', 'Пакуль пуста: тут з’явяцца грошы за праўкі, сканы і індэксы.', 'Empty for now: coins for corrections, scans and indexes will appear here.'),
+  bookAll: (n) => L3(`все записи (${n})`, `усе запісы (${n})`, `all entries (${n})`),
+  fromT: L3('от', 'ад', 'from'),
+  whyEdits: (n) => L3(`внесённые правки: ${n}`, `унесеныя праўкі: ${n}`, `accepted corrections: ${n}`),
+  whyReview: (n) => L3(`разбор правок и воспоминаний: ${n}, за каждые 10`, `разбор правак і ўспамінаў: ${n}, за кожныя 10`, `corrections and memories reviewed: ${n}, per 10`),
+  whyPlaces: (n) => L3(`принятые названия и точки мест: ${n}`, `прынятыя назвы і пункты месцаў: ${n}`, `accepted place names and locations: ${n}`),
   bought: L3('куплено', 'набыта', 'bought'), month: L3('месяц ко всем записям', 'месяц да ўсіх запісаў', 'a month of all records'),
   load: L3('Загрузка…', 'Загрузка…', 'Loading…'),
   err: L3('Имущество сейчас не загрузилось. Попробуйте обновить страницу.', 'Маёмасць зараз не загрузілася. Паспрабуйце абнавіць старонку.', 'Your property could not be loaded. Please reload the page.'),
@@ -186,6 +197,30 @@ function itemLink(w) {
   return `<a href="${targetHref(w)}">${esc(nameOf(w))}</a>`;
 }
 const OPEN = () => window.JANKA_OPEN !== false;
+/* «Скарбовая книга»: дата · ±монеты · за что · от кого; первые 6 строк, остальные — под «все записи» */
+function whyText(w) {
+  let m;
+  if (w === 'buy:month') return `${S.bought}: ${S.month}`;
+  if (/^buy:/.test(w)) return `${S.bought}: ${nameOf(w.slice(4))}`;
+  if ((m = /^edits:(\d+)$/.exec(w))) return S.whyEdits(m[1]);
+  if ((m = /^review:(\d+)$/.exec(w))) return S.whyReview(m[1]);
+  if ((m = /^places:(\d+)$/.exec(w))) return S.whyPlaces(m[1]);
+  return w;
+}
+/* сумма в книге — монетами с числами, без слов (слова — в подсказке): столбцы не «бегают» */
+function coinsShort(gr) {
+  let left = Math.max(0, gr | 0); const parts = [];
+  UNITS.forEach((u) => { const n = Math.floor(left / u.v); left -= n * u.v; if (n) parts.push(`<span class="coin-amt"><i class="coin ${u.cls}" aria-hidden="true"></i>${n}</span>`); });
+  return parts.join(' ') || '0';
+}
+function book(hist) {
+  const row = (h) => `<div class="book-row"><span class="book-d">${esc(h.date ? new Date(h.date + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: '2-digit', month: '2-digit', year: '2-digit' }) : '')}</span><span class="wal-op book-c ${h.coins < 0 ? 'minus' : 'plus'}" title="${esc(money(Math.abs(h.coins), 1))}">${h.coins < 0 ? '−' : '+'}${coinsShort(Math.abs(h.coins))}</span><span class="book-w">${esc(whyText(h.why))}${h.from ? `<small> · ${esc(S.fromT)} ${esc(h.from)}</small>` : ''}</span></div>`;
+  const H = hist || [];
+  return `<p class="wal-sub"><span class="tip" tabindex="0" data-tip="${esc(S.bookTip)}">${esc(S.bookT)}</span></p>
+    <div class="book">${H.length ? H.slice(0, 6).map(row).join('') : `<p class="mem-none">${esc(S.bookNone)}</p>`}
+    ${H.length > 6 ? `<details class="book-more"><summary>${esc(S.bookAll(H.length))}</summary>${H.slice(6).map(row).join('')}</details>` : ''}</div>
+    <p class="mem-none">${esc(S.rate)}</p>`;
+}
 function draw(box, m) {
   const p = m.prices, need = p.month - m.balance;
   headCoins(m);
@@ -198,7 +233,7 @@ function draw(box, m) {
       ${(m.lands || []).some((x) => x[0] === 'u') ? `<dt>${esc(L3('Уезд', 'Павет', 'District'))}</dt><dd>${m.lands.filter((x) => x[0] === 'u').map(itemLink).join(', ')}</dd>` : ''}
       ${(m.lands || []).some((x) => x[0] === 'w') ? `<dt>${esc(L3('Волость', 'Воласць', 'Volost'))}</dt><dd>${m.lands.filter((x) => x[0] === 'w').map(itemLink).join(', ')}</dd>` : ''}
       ${(m.lands || []).some((x) => 'pvo'.includes(x[0])) ? `<dt>${esc(sexOf(ctx.auth.currentUser) === 'f' ? L3('Дедичка в', 'Дзедзічка ў', 'Dziedziczka of') : S.landsT)}</dt><dd>${m.lands.filter((x) => 'pvo'.includes(x[0])).map(itemLink).join(', ')}</dd>` : ''}
-      <dt>${esc(S.bal)}</dt><dd>${money(m.balance)}</dd>
+      <dt>${esc(S.bal)}</dt><dd><span class="tip tip-pre wal-bal" tabindex="0" data-tip="${esc(S.earnT + ':\n' + S.earnList(p).map((x) => '• ' + x).join('\n') + '\n\n' + S.rate)}">${money(m.balance)}</span></dd>
       <dt>${esc(S.access)}</dt><dd>${esc(m.all ? S.allTill(fmtD(m.all)) : OPEN() ? S.allOpen : S.allNo)}${m.items.length ? `<br>${esc(S.items)} ${m.items.map(itemLink).join(', ')}` : ''}</dd>
       <dt>${esc(S.editsT)}</dt><dd class="nowrap">${esc(S.edits(m.edits))}</dd>
       ${m.reviewed || (m.lands && m.lands.length) ? `<dt>${esc(L3('Разобрано', 'Разабрана', 'Reviewed'))}</dt><dd><a href="admin.html#razbor">${m.reviewed | 0}</a> <span class="mem-none">· ${esc(L3('до следующего гроша', 'да наступнага гроша', 'to the next grosz'))} — ${10 - ((m.reviewed | 0) % 10)}</span></dd>` : ''}
@@ -206,11 +241,7 @@ function draw(box, m) {
     <p class="wal-offer">${esc(S.buyMonth(p))}</p>
     <div class="acct-act wal-buy"><button type="button" class="btn-line" data-buy="month"${need > 0 || OPEN() ? ' disabled' : ''}>${esc(m.all ? S.extend : S.buy)}</button>${OPEN() ? `<span class="mem-none">${esc(S.openNote)}</span>` : need > 0 ? `<span class="mem-none">${esc(S.short(money(need, 1)))}</span>` : ''}</div>
     <p class="wal-msg" role="status"></p>
-    <p class="wal-offer wal-item">${esc(S.itemOffer(p))}<span>${esc(S.itemWhere)}</span></p>
-    <p class="wal-sub">${esc(S.earnT)}</p>
-    <ul class="wal-earn">${S.earnList(p).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
-    <p class="mem-none">${esc(S.rate)}</p>
-    ${m.hist.length ? `<details class="mem-pub"><summary>${esc(S.hist)} (${m.hist.length})</summary>${m.hist.map((h) => `<div class="mem-row"><div>${esc(h.why === 'buy:month' ? `${S.bought}: ${S.month}` : /^buy:/.test(h.why) ? `${S.bought}: ${nameOf(h.why.slice(4))}` : h.why)}<span class="mem-date">${esc(fmtD(h.date))}</span></div><span class="wal-op ${h.coins < 0 ? 'minus' : 'plus'}">${h.coins < 0 ? '−' : '+'}${money(Math.abs(h.coins), 1)}</span></div>`).join('')}</details>` : ''}
+    ${book(m.hist)}
   </section>`;
   const b = box.querySelector('[data-buy]');
   b.addEventListener('click', async () => {

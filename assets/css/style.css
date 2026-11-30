@@ -881,3 +881,14 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .mp-note { font-size: 12.5px; margin: 8px 0 0; }
 .mp-chosen { margin: 12px 0 4px; font-size: 15px; }
 .mp-chosen .linkbtn { font-size: 14px; }
+
+/* «Скарбовая книга» в «Имуществе» (30.11.2026) */
+.tip.tip-pre::after { white-space: pre-line; }
+.wal-bal.tip { border-bottom-style: dotted; }
+.book { margin: 4px 0 6px; }
+.book-row { display: grid; grid-template-columns: 4.8em 7.4em 1fr; gap: 4px 10px; align-items: baseline; padding: 5px 0; border-bottom: 1px solid var(--line); font-size: 13.5px; }
+.book-row:last-child { border-bottom: 0; }
+.book-d { color: var(--muted); font-size: 12px; }
+.book-row .wal-op { white-space: nowrap; font-weight: 600; overflow: hidden; }
+.book-w small { color: var(--muted); }
+.book-more summary { cursor: pointer; font-size: 13px; color: var(--teal); margin: 4px 0; }
