@@ -22,12 +22,13 @@ async function loadNames() {
   } catch (e) {}
 }
 const landName = (t) => NAMES[t] || t;
+let CLAIMS = [];   /* заявки на владение (решение автора 30.11.2026) */
 const landLink = (t) => t[0] === 'u' || t[0] === 'w' ? `<b>${esc(landName(t))}</b>` : `<a href="${targetHref(t)}" target="_blank" rel="noopener">${esc(landName(t))}</a>`;
 /* дедичем можно сделать и в населённом пункте, которого ещё нет на карте сайта (решение автора 30.11.2026):
    владение o:<id узла OSM>, как у воспоминаний из аккаунта; список — data/mesta-vybor.json (грузится при первом наборе) */
 const osmLabel = (n) => n.ru + (n.d ? ', ' + n.d[0] : '') + ' — нет на карте';
 async function osmFill(people) {
-  const m = await osmNames((people || []).flatMap((p) => p.lands || []));
+  const m = await osmNames((people || []).flatMap((p) => p.lands || []).concat(CLAIMS.map((c) => c.target)));
   Object.entries(m).forEach(([k, n]) => { NAMES[k] = osmLabel(n); });
 }
 let OSMI = null;
@@ -66,7 +67,7 @@ const ST = ['новая', 'внести', 'сомнительно', 'внесе�
         return;
       }
       if (!d.ok) { msg.textContent = 'Не удалось загрузить данные (' + d.err + ').'; return; }
-      await osmFill(d.people); msg.textContent = ''; draw(d); syncDedichy(d.people);
+      CLAIMS = d.claims || []; await osmFill(d.people); msg.textContent = ''; draw(d); syncDedichy(d.people);
     } catch (e) { msg.textContent = 'Не удалось загрузить данные. Попробуйте обновить страницу.'; }
   });
 })();
@@ -120,6 +121,8 @@ function draw(d) {
     <a href="https://janka.goatcounter.com" target="_blank" rel="noopener"><b>↗</b><span>посещения (GoatCounter)</span></a>
   </div>
 
+  ${claimsHtml(d.claims || [])}
+
   <section class="acct-card mem-acc adm-sec" id="adm-people">
     <h2>Люди и сословия</h2>
     <p class="mem-none">Шляхтич становится дедичем деревни или калятаром храма, когда вы отдаёте их ему; державца держит волость (состав волостей — справочник data/spravochnik/volosti.json, ведёт составитель); староста держит целый уезд (уезд храма или места — справочник data/uezd-map.json). Там они правят записи сразу, без проверки, разбирают чужие правки и проверяют воспоминания (на этой же странице, у них она называется «Управление владением»). Доход с владений — грош с чужих правок на их землях (внесённых и отклонённых, подтверждённых и удалённых воспоминаний): дедичу за каждые 10 в деревне, калятару за 25 в храме, державце за 25 в волости, старосте за 50 в уезде, великому князю за 100 по всему сайту; свои правки дают только грош автору; в остальных местах и у крестьян правки идут на разбор. У деревни один дедич, у храма может быть несколько калятаров, у волости один державца, у уезда один староста; их имена видны на странице места или храма («Дедич: …», «Калятары: …»). Здесь только те, кто заходил на сайт с подтверждённой почтой после 28.11.2026; полный список аккаунтов — в консоли Firebase: Authentication → Users.</p>
@@ -160,14 +163,23 @@ function draw(d) {
       <td>${e.col ? `<b>${esc(e.col)}</b>: <s>${esc(e.old || '—')}</s> → ${esc(e.now || '—')}` : '—'}</td><td>${esc(e.why)}${e.note ? `<br><small>${esc(e.note)}</small>` : ''}</td><td>${esc(e.who || '—')}</td></tr>`).join('') || '<tr><td colspan="6" class="empty">Правок пока нет.</td></tr>'}</tbody></table></div>
   </section>`;
 
+  box.querySelectorAll('[data-claim]').forEach((b) => b.addEventListener('click', async () => {
+    const tr = b.closest('tr'), note = tr.querySelector('.cl-note').value.trim();
+    if (b.dataset.claim === 'reject' && !note && !confirm('Отклонить без пояснения?')) return;
+    tr.querySelectorAll('button').forEach((x) => { x.disabled = true; });
+    try { const r = await api('claimReview', { row: tr.dataset.row, verdict: b.dataset.claim, note });
+      if (r.ok) { CLAIMS = r.claims || []; await osmFill(r.people); draw(r); syncDedichy(r.people); }
+      else { tr.querySelectorAll('button').forEach((x) => { x.disabled = false; }); alertRow(b, r.err === 'taken' ? 'у места уже есть дедич' : r.err, r.msg); } }
+    catch (e) { tr.querySelectorAll('button').forEach((x) => { x.disabled = false; }); }
+  }));
   box.querySelectorAll('[data-rank]').forEach((sel) => sel.addEventListener('change', async () => {
     sel.disabled = true;
-    try { const r = await api('setRank', { uid: sel.closest('tr').dataset.uid, rank: sel.value }); if (r.ok) { await osmFill(r.people); draw(r); syncDedichy(r.people); } else { alertRow(sel, r.err, r.msg); sel.disabled = false; } }
+    try { const r = await api('setRank', { uid: sel.closest('tr').dataset.uid, rank: sel.value }); if (r.ok) { CLAIMS = r.claims || []; await osmFill(r.people); draw(r); syncDedichy(r.people); } else { alertRow(sel, r.err, r.msg); sel.disabled = false; } }
     catch (e) { sel.disabled = false; }
   }));
   const saveLands = async (tr, lands, el) => {
     el.disabled = true;
-    try { const r = await api('setLands', { uid: tr.dataset.uid, lands }); if (r.ok) { await osmFill(r.people); draw(r); syncDedichy(r.people); } else { el.disabled = false; alertRow(el, r.err === 'taken' ? `уже занято: ${r.who}` : r.err, r.msg); } }
+    try { const r = await api('setLands', { uid: tr.dataset.uid, lands }); if (r.ok) { CLAIMS = r.claims || []; await osmFill(r.people); draw(r); syncDedichy(r.people); } else { el.disabled = false; alertRow(el, r.err === 'taken' ? `уже занято: ${r.who}` : r.err, r.msg); } }
     catch (e) { el.disabled = false; }
   };
   const cur = (tr) => [...tr.querySelectorAll('.adm-land')].map((x) => x.dataset.t);
@@ -203,3 +215,18 @@ function draw(d) {
   });
 }
 function alertRow(el, err, msg) { const td = el.closest('td'); const s = document.createElement('small'); s.textContent = ' ошибка: ' + err + (msg ? ' — ' + msg : ''); td.appendChild(s); }
+
+/* заявки на владение: новые — с кнопками, решённые — последние 20 */
+function claimsHtml(C) {
+  if (!C.length) return '';
+  const nw = C.filter((c) => c.status === 'новая').length;
+  return `<section class="acct-card mem-acc adm-sec" id="adm-claims">
+    <h2>Заявки на владение${nw ? ` · новых ${nw}` : ''}</h2>
+    <p class="mem-none">Человек просит деревню без дедича или калятарство храма и объясняет, почему. «Принять» — место добавляется в его владения; крестьянин становится шляхтичем. Ответ (необязательно) человек увидит в «Имуществе».</p>
+    <div class="tablebox"><table class="adm-t"><thead><tr><th>Дата</th><th>Кто</th><th>Что</th><th>Обоснование</th><th>Решение</th></tr></thead><tbody>
+    ${C.map((c) => `<tr data-row="${c.row}"><td class="nowrap">${esc(c.date)}</td><td><b>${esc(c.name || '—')}</b><br><small>${esc(c.email)}</small></td><td>${landLink(c.target)}</td>
+      <td style="max-width:420px;white-space:pre-wrap">${esc(c.why)}</td>
+      <td>${c.status === 'новая' ? `<div class="cl-act"><input type="text" class="cl-note" placeholder="ответ (необязательно)" maxlength="500"><span><button type="button" class="linkbtn cl-yes" data-claim="accept">✓ Принять</button><button type="button" class="linkbtn cl-no" data-claim="reject">✕ Отклонить</button></span></div>`
+        : `${esc(c.status)}${c.note ? `<br><small>${esc(c.note)}</small>` : ''}`}</td></tr>`).join('')}
+    </tbody></table></div></section>`;
+}

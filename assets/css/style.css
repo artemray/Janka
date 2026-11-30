@@ -685,6 +685,9 @@ tr.fixing td { background: #FFF4D6; }
 .dk-recs table { font-size: 12.5px; }
 .dk-recs td { white-space: normal; }
 .mesto-btn { min-height: 0; padding: 2px 0; font-size: 13.5px; color: var(--teal); }
+.claim-btn { min-height: 0; padding: 2px 0; font-size: 13.5px; color: var(--teal); margin-left: 16px; }
+.claim-btn::before { content: '⚑\FE0E  '; }
+.claim-form textarea { width: 100%; margin-top: 6px; }
 .mesto-dlg { width: min(720px, 94vw); }
 .mesto-dlg form { display: flex; flex-direction: column; gap: 10px; }
 .mesto-names { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
@@ -903,3 +906,10 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .adm-find { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 6px 0 10px; }
 .adm-find input { flex: 1 1 260px; min-height: 36px; padding: 0 10px; border: 1px solid var(--line); border-radius: 10px; font: inherit; background: #fff; }
 .adm-find select { min-height: 36px; border: 1px solid var(--line); border-radius: 10px; font: inherit; background: #fff; padding: 0 8px; }
+
+/* заявки на владение в «Управлении» */
+.cl-act { display: flex; flex-direction: column; gap: 6px; min-width: 220px; }
+.cl-act input { width: 100%; }
+.cl-act span { display: flex; gap: 16px; }
+.cl-yes { color: var(--teal); font-weight: 600; }
+.cl-no { color: var(--red); }

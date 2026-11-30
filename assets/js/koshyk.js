@@ -145,9 +145,12 @@ function headCoins(m) {
   /* у храма — калятары (несколько; сервер отдаёт kal: {'p:…': [uid…]}), у места — один дедич */
   const kals = t[0] === 'p' ? ((o.kal || {})[t] || (o.owners[t] ? [o.owners[t]] : [])) : [];
   const who = (t[0] === 'p' ? kals.map((u) => ['kal', u]) : [['ded', o.owners[t]]]).concat([['derz', wt && o.owners[wt]], ['star', ut && o.owners[ut]]]).filter(([, uid]) => uid && o.people[uid]);
-  if (!who.length) return;
   for (let i = 0; i < 50 && !document.querySelector('#hero h1'); i++) await new Promise((r) => setTimeout(r, 200));
   const h = document.querySelector('#hero h1'); if (!h || h.parentNode.querySelector('.votchina')) return;
+  /* «Заявить права на владение»: у деревни без дедича; у храма — всегда (калятаров может быть несколько) */
+  const free = t[0] === 'p' || !(o.owners[t] && o.people[o.owners[t]]);
+  if (free) claimButton(h, t, kals);
+  if (!who.length) return;
   await loadNames(who.flatMap(([, uid]) => o.people[uid].lands));
   const TIP = {
     ded: [L3('Дедич', 'Дзедзіч', 'Dziedzic'), L3('Дедич (польск. dziedzic) — наследственный владелец имения или деревни в ВКЛ и Речи Посполитой, в отличие от посессора или арендатора, державших имение временно. На сайте дедич — тот, кто ведёт эту деревню или храм: его правки здесь вносятся без проверки.',
@@ -202,7 +205,7 @@ function headCoins(m) {
     let shown = null;
     if (box) {
       try { const c = JSON.parse(localStorage.getItem('janka-wal-' + u.uid) || 'null'); if (c && c.m) { shown = c.m; draw(box, shown); } } catch (e) {}
-      loadNames(shown && shown.lands).then(() => { if (shown) draw(box, shown); });
+      loadNames(shown && (shown.lands || []).concat((shown.claims || []).map((c) => c.target))).then(() => { if (shown) draw(box, shown); });
     }
     try {
       const m = await getMe(u.uid, !!box);
@@ -210,7 +213,7 @@ function headCoins(m) {
       if (box) {
         shown = m; draw(box, m);
         try { localStorage.setItem('janka-wal-' + u.uid, JSON.stringify({ t: Date.now(), m })); } catch (e) {}
-        if (m.lands && m.lands.length) loadNames(m.lands).then(() => draw(box, m));
+        if ((m.lands && m.lands.length) || (m.claims && m.claims.length)) loadNames((m.lands || []).concat((m.claims || []).map((c) => c.target))).then(() => draw(box, m));
         if (location.hash === '#wallet') box.scrollIntoView({ block: 'start' });
       }
       if (box && !box.dataset.sx) { box.dataset.sx = 1; document.addEventListener('janka-sex', async () => { try { draw(box, await getMe(ctx.auth.currentUser.uid, true)); } catch (e) {} }); }
@@ -279,6 +282,7 @@ function draw(box, m) {
       <dt>${esc(S.bal)}</dt><dd><span class="tip tip-pre wal-bal" tabindex="0" data-tip="${esc(S.earnT + ':\n' + S.earnList(p, m).map((x) => '• ' + x).join('\n') + '\n\n' + S.rate)}">${money(m.balance)}</span></dd>
       <dt>${esc(S.access)}</dt><dd>${esc(m.all ? S.allTill(fmtD(m.all)) : OPEN() ? S.allOpen : S.allNo)}${m.items.length ? `<br>${esc(S.items)} ${m.items.map(itemLink).join(', ')}` : ''}</dd>
       <dt>${esc(S.editsT)}</dt><dd class="nowrap">${esc(S.edits(m.edits))}</dd>
+      ${(m.claims || []).length ? `<dt>${esc(L3('Заявки', 'Заяўкі', 'Claims'))}</dt><dd>${m.claims.map((c) => `<span class="claim-st">${itemLink(c.target)} — ${esc(c.status === 'принята' ? L3('принята', 'прынята', 'granted') : c.status === 'отклонена' ? L3('отклонена', 'адхілена', 'declined') : L3('на рассмотрении', 'на разглядзе', 'under review'))}${c.note ? ` <span class="mem-none">(${esc(c.note)})</span>` : ''}</span>`).join('<br>')}</dd>` : ''}
       ${m.reviewed || (m.lands && m.lands.length) ? `<dt>${esc(L3('Разобрано', 'Разабрана', 'Reviewed'))}</dt><dd><a href="admin.html#razbor">${m.reviewed | 0}</a></dd>` : ''}
     </dl>
     <p class="wal-offer">${esc(S.buyMonth(p))}</p>
@@ -293,4 +297,63 @@ function draw(box, m) {
     try { const r = await api('buy', { what: 'month' }); if (!r.ok) { msg.textContent = S.errBuy[r.err] || S.err; b.disabled = false; return; } draw(box, r); }
     catch (e) { msg.textContent = S.err; b.disabled = false; }
   });
+}
+
+
+/* ---------- заявка на владение (решение автора 30.11.2026) ---------- */
+const CL = {
+  btnV: L3('Заявить права на владение', 'Заявіць правы на ўладанне', 'Claim this village'),
+  btnP: L3('Стать калятаром храма', 'Стаць калятарам храма', 'Become a kolator of this church'),
+  leadV: L3('Владение деревней можно получить, если вы занимаетесь её исследованием, знаете фамилии её жителей и готовы отвечать за правки и данные по ней. Дедич проверяет правки и воспоминания других участников, его собственные правки вносятся сразу, а с правок в его деревне ему идёт доход с владения.',
+    'Уладанне вёскай можна атрымаць, калі вы займаецеся яе даследаваннем, ведаеце прозвішчы яе жыхароў і гатовыя адказваць за праўкі і даныя па ёй. Дзедзіч правярае праўкі і ўспаміны іншых удзельнікаў, яго ўласныя праўкі ўносяцца адразу, а з правак у яго вёсцы яму ідзе даход з уладання.',
+    'You can be granted a village if you research it, know the surnames of its people and are ready to answer for the corrections and data about it. A dziedzic reviews other participants’ corrections and memories, their own corrections go in at once, and corrections in their village bring them income.'),
+  leadP: L3('Калятаром храма можно стать, если вы исследуете его приход, знаете фамилии прихожан и готовы отвечать за правки и данные по его книгам. Калятар проверяет правки и воспоминания других участников, его собственные правки вносятся сразу, а с правок в храме ему идёт доход с владения. У храма может быть несколько калятаров.',
+    'Калятарам храма можна стаць, калі вы даследуеце яго парафію, ведаеце прозвішчы парафіян і гатовыя адказваць за праўкі і даныя па яго кнігах. Калятар правярае праўкі і ўспаміны іншых удзельнікаў, яго ўласныя праўкі ўносяцца адразу, а з правак у храме яму ідзе даход з уладання. У храма можа быць некалькі калятараў.',
+    'You can become a kolator of a church if you research its parish, know the parishioners’ surnames and are ready to answer for the corrections and data from its books. A kolator reviews other participants’ corrections and memories, their own corrections go in at once, and corrections in the church bring them income. A church can have several kolators.'),
+  ask: L3('Обоснуйте своё право: что вы знаете об этом месте, какие фамилии исследуете, какие у вас есть источники.', 'Абгрунтуйце сваё права: што вы ведаеце пра гэтае месца, якія прозвішчы даследуеце, якія ў вас ёсць крыніцы.', 'Explain your claim: what you know about this place, which surnames you research, what sources you have.'),
+  ph: L3('Например: с 2015 года исследую свой род из этой деревни, знаю фамилии Русович, Протасевич, Голуб; есть сканы ревизий 1795–1858 и метрик костёла.', 'Напрыклад: з 2015 года даследую свой род з гэтай вёскі, ведаю прозвішчы Русовіч, Пратасевіч, Голуб; ёсць сканы рэвізій 1795–1858 і метрык касцёла.', 'For example: since 2015 I have been researching my family from this village; I know the surnames Rusowicz, Protasewicz, Hołub; I have scans of the 1795–1858 revisions and the church registers.'),
+  send: L3('Отправить заявку', 'Адправіць заяўку', 'Send the claim'), cancel: L3('Отмена', 'Адмена', 'Cancel'),
+  ok: L3('Заявка отправлена. Её рассмотрит великий князь; ответ появится в «Имуществе» на странице аккаунта.', 'Заяўка адпраўлена. Яе разгледзіць вялікі князь; адказ з’явіцца ў «Маёмасці» на старонцы акаўнта.', 'Your claim has been sent. The grand duke will review it; the answer will appear under “Property” on your account page.'),
+  err: { short: L3('Напишите подробнее — хотя бы пару предложений.', 'Напішыце падрабязней — хоць бы пару сказаў.', 'Please write a little more — at least a couple of sentences.'),
+    taken: L3('У этой деревни уже есть дедич.', 'У гэтай вёскі ўжо ёсць дзедзіч.', 'This village already has a dziedzic.'),
+    have: L3('Это уже ваше владение.', 'Гэта ўжо ваша ўладанне.', 'This is already yours.'),
+    dup: L3('Ваша заявка на это владение уже на рассмотрении.', 'Ваша заяўка на гэтае ўладанне ўжо на разглядзе.', 'Your claim to this is already under review.'),
+    limit: L3('У вас уже пять заявок на рассмотрении — дождитесь ответа.', 'У вас ужо пяць заявак на разглядзе — дачакайцеся адказу.', 'You already have five claims under review — please wait for an answer.'),
+    x: L3('Не удалось отправить. Попробуйте ещё раз.', 'Не ўдалося адправіць. Паспрабуйце яшчэ раз.', 'Could not send. Please try again.') },
+};
+async function claimButton(h, t, kals) {
+  for (let i = 0; i < 15 && !h.parentNode.querySelector('.mesto-btn'); i++) await new Promise((r) => setTimeout(r, 200));
+  if (h.parentNode.querySelector('.claim-btn')) return;
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'linkbtn claim-btn';
+  b.textContent = t[0] === 'p' ? CL.btnP : CL.btnV;
+  b.addEventListener('click', async () => {
+    const c = await window.JankaReady; const u = c && c.auth.currentUser;
+    if (!u) { if (window.JankaLogin) window.JankaLogin(); return; }
+    if (t[0] === 'p' && (kals || []).indexOf(u.uid) >= 0) { alert(CL.err.have); return; }
+    claimDialog(t);
+  });
+  const mb = h.parentNode.querySelector('.mesto-btn'); if (mb) mb.insertAdjacentElement('afterend', b); else h.parentNode.appendChild(b);   /* после «✎ Название и точка» */
+}
+function claimDialog(t) {
+  let d = document.getElementById('claim-dlg');
+  if (!d) { d = document.createElement('dialog'); d.id = 'claim-dlg'; d.className = 'acct-dlg mem-dlg'; document.body.appendChild(d); }
+  d.innerHTML = `<button type="button" class="al-x" aria-label="${esc(CL.cancel)}">×</button><h2>${esc(t[0] === 'p' ? CL.btnP : CL.btnV)}: ${esc(((document.querySelector('#hero h1') || {}).textContent || '').trim())}</h2>
+    <p class="mem-lead">${esc(t[0] === 'p' ? CL.leadP : CL.leadV)}</p>
+    <form class="mem-form claim-form"><label>${esc(CL.ask)}<textarea name="why" rows="6" maxlength="2000" required placeholder="${esc(CL.ph)}"></textarea></label>
+      <p class="mem-none claim-msg" aria-live="polite"></p>
+      <div class="mem-btns"><button type="submit" class="al-main">${esc(CL.send)}</button><button type="button" class="linkbtn claim-no">${esc(CL.cancel)}</button></div></form>`;
+  d.querySelector('.al-x').addEventListener('click', () => d.close());
+  d.querySelector('.claim-no').addEventListener('click', () => d.close());
+  const f = d.querySelector('form'), msg = d.querySelector('.claim-msg');
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault(); const why = f.why.value.trim();
+    if (why.length < 30) { msg.textContent = CL.err.short; return; }
+    const btn = f.querySelector('[type=submit]'); btn.disabled = true; msg.textContent = '';
+    if (!ctx) ctx = await window.JankaReady;
+    try { const r = await api('claim', { target: t, why });
+      if (r.ok) { f.innerHTML = `<p class="mem-lead">${esc(CL.ok)}</p>`; try { sessionStorage.removeItem('janka-me-' + ctx.auth.currentUser.uid); } catch (er) {} }
+      else { msg.textContent = CL.err[r.err] || CL.err.x; btn.disabled = false; } }
+    catch (er) { msg.textContent = CL.err.x; btn.disabled = false; }
+  });
+  d.showModal();
 }

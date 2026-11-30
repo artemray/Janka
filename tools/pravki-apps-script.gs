@@ -37,8 +37,10 @@ function doPost(e) {
     if (act === 'placeReview') return out(placeReview(d, u));
     if (act === 'review') return out(review(d, u));
     if (act === 'mem') return out(memReview(d, u));
-    if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands') {          // «Управление» — только князь
+    if (act === 'claim') return out(claim(d, u));
+    if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands' || act === 'claimReview') {          // «Управление» — только князь
       if (rank(u.localId) !== GK) return out({ ok: false, err: 'forbidden' });
+      if (act === 'claimReview') return out(claimReview(d, u));
       if (act === 'setRank') return out(setRank(d));
       if (act === 'credit') return out(credit(d, u));
       if (act === 'setLands') return out(setLands(d));
@@ -301,7 +303,7 @@ function admin() {
   E.forEach((r) => { const st = String(r[1]).trim() || 'новая'; cnt[st] = (cnt[st] || 0) + 1; });
   const recent = E.slice(-40).reverse().map((r) => ({ date: fd(r[0]), status: String(r[1]), page: String(r[2]), recId: String(r[3]), sheet: String(r[4]),
     table: String(r[5]), col: String(r[6]), old: String(r[7]), now: String(r[8]), why: String(r[9]), who: String(r[10]), note: String(r[13] || '') }));
-  return { ok: true, people, edits: cnt, recent, prices: p, editsUrl: SpreadsheetApp.getActive().getUrl() };
+  return { ok: true, people, edits: cnt, recent, claims: claimList(), prices: p, editsUrl: SpreadsheetApp.getActive().getUrl() };
 }
 function setRank(d) {
   const uid = s(d.uid, 60), r = HOLDERS.indexOf(d.rank) >= 0 ? d.rank : '';
@@ -414,6 +416,63 @@ function prices() {
   return p;
 }
 
+/* ---------- заявки на владение (решение автора 30.11.2026) ----------
+   Человек заявляет права на деревню без дедича (или на калятарство храма — калятаров может быть несколько) и обосновывает их;
+   великий князь в «Управлении» принимает или отклоняет. Принятая заявка: место добавляется во владения, крестьянин становится шляхтичем.
+   Лист «Заявки»: Дата, Цель, Кто, UID, Почта, Обоснование, Статус (новая / принята / отклонена), Рассмотрел, Ответ. */
+const CLH = ['Дата', 'Цель', 'Кто', 'UID', 'Почта', 'Обоснование', 'Статус', 'Рассмотрел', 'Ответ'];
+function claimSheet() {
+  let sh = ss().getSheetByName('Заявки');
+  if (!sh) { sh = ss().insertSheet('Заявки'); sh.getRange(1, 1, 1, CLH.length).setValues([CLH]); sh.setFrozenRows(1); }
+  return sh;
+}
+function holderOf(t) {   // у места (v:, o:) один дедич
+  const r = rows('Люди').find((x) => String(x[6] || '').split(',').map((y) => y.trim()).indexOf(t) >= 0);
+  return r ? String(r[0]) : '';
+}
+function claim(d, u) {
+  const t = s(d.target, 120), why = s(d.why, 2000).trim();
+  if (!/^([pv]:[a-z0-9-]+|o:\d+)$/.test(t)) return { ok: false, err: 'data' };
+  if (why.length < 30) return { ok: false, err: 'short' };
+  if (lands(u.localId).indexOf(t) >= 0) return { ok: false, err: 'have' };
+  if (t[0] !== 'p' && holderOf(t)) return { ok: false, err: 'taken' };
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    const sh = claimSheet(), v = sh.getDataRange().getValues().slice(1);
+    const mine = v.filter((r) => String(r[3]) === u.localId && String(r[6]).trim() === 'новая');
+    if (mine.some((r) => String(r[1]) === t)) return { ok: false, err: 'dup' };
+    if (mine.length >= 5) return { ok: false, err: 'limit' };
+    sh.getRange(sh.getLastRow() + 1, 1, 1, CLH.length).setValues([safe([new Date(), t, s(u.displayName, 80), u.localId, s(u.email, 120), why, 'новая', '', ''])]);
+  } finally { lock.releaseLock(); }
+  return { ok: true };
+}
+function claimList(uid) {
+  const sh = ss().getSheetByName('Заявки'); if (!sh) return [];
+  const v = sh.getDataRange().getValues().slice(1).map((r, i) => ({ row: i + 2, date: fd(r[0]), target: String(r[1]), name: String(r[2]), uid: String(r[3]), email: String(r[4]),
+    why: String(r[5]), status: String(r[6]).trim(), note: String(r[8] || '') }));
+  if (uid) return v.filter((x) => x.uid === uid).reverse().slice(0, 20).map((x) => ({ date: x.date, target: x.target, status: x.status, note: x.note }));
+  return v.filter((x) => x.status === 'новая').concat(v.filter((x) => x.status !== 'новая').reverse().slice(0, 20));
+}
+function claimReview(d, u) {
+  const sh = claimSheet(), row = parseInt(d.row, 10) || 0, verdict = String(d.verdict || ''), note = s(d.note, 500);
+  if (row < 2 || ['accept', 'reject'].indexOf(verdict) < 0) return { ok: false, err: 'data' };
+  const r = sh.getRange(row, 1, 1, CLH.length).getValues()[0];
+  if (String(r[6]).trim() !== 'новая') return { ok: false, err: 'done' };
+  const t = String(r[1]), uid = String(r[3]);
+  if (verdict === 'accept') {
+    const P = ss().getSheetByName('Люди'), v = P.getRange(1, 1, Math.max(P.getLastRow(), 1), 7).getValues();
+    const i = v.findIndex((x) => String(x[0]) === uid); if (i < 1) return { ok: false, err: 'nouser' };
+    if (t[0] !== 'p') { const h = holderOf(t); if (h && h !== uid) return { ok: false, err: 'taken' }; }
+    const ls = String(v[i][6] || '').split(',').map((x) => x.trim()).filter(Boolean);
+    if (ls.indexOf(t) < 0) ls.push(t);
+    P.getRange(i + 1, 7).setValue(ls.join(', '));
+    if (normRank(v[i][5]) === 'крестьянин') P.getRange(i + 1, 6).setValue('шляхтич');
+    const c = CacheService.getScriptCache(); c.remove('owners3'); c.remove('r_' + uid);
+  }
+  sh.getRange(row, 7, 1, 3).setValues([[verdict === 'accept' ? 'принята' : 'отклонена', s(u.displayName || GK, 80), note]]);
+  return admin();
+}
+
 /* ---------- экономика (решения автора 30.11.2026) ----------
    Правка = исправление записи (внесено или отклонено), заявка места — название / точка / объединение (принята или отклонена),
    воспоминание (подтверждено или удалено). Автору — 1 грош за каждую ВНЕСЁННУЮ свою правку и подтверждённое воспоминание.
@@ -515,7 +574,7 @@ function me(u) {
   if (w.mems) hist.push({ date: '', coins: w.mems * w.p.edit, why: 'mems:' + w.mems, from: '' });
   const pa = (placeStats()[u.localId] || {}).acc || 0;   /* принятые названия и точки мест — по грошу */
   if (pa) hist.push({ date: '', coins: pa * w.p.edit, why: 'places:' + pa, from: '' });
-  return { ok: true, role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
+  return { ok: true, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
 }
 
 function buy(d, u) {
