@@ -1,0 +1,23 @@
+{
+ "id": "vaucki",
+ "name": {
+  "ru": "Волчки",
+  "be": "Ваўчкі",
+  "en": "Vaŭčki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Волчки Ваўчкі Vaŭčki",
+ "docs": [],
+ "lat": 54.617226,
+ "lng": 27.231775,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

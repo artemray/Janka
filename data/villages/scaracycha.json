@@ -1,0 +1,23 @@
+{
+ "id": "scaracycha",
+ "name": {
+  "ru": "Щарочиха",
+  "be": "Шчарачыха",
+  "en": "Ščaračycha"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Щарочиха Шчарачыха Ščaračycha",
+ "docs": [],
+ "lat": 54.37437,
+ "lng": 27.307402,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

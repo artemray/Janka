@@ -1,0 +1,23 @@
+{
+ "id": "baravyja",
+ "name": {
+  "ru": "Боровые",
+  "be": "Баравыя",
+  "en": "Baravyja"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Боровые Баравыя Baravyja д.Боровые",
+ "docs": [],
+ "lat": 54.72117,
+ "lng": 27.443782,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

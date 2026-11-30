@@ -1,0 +1,23 @@
+{
+ "id": "porsa",
+ "name": {
+  "ru": "Порса",
+  "be": "Порса",
+  "en": "Porsa"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Порса Porsa",
+ "docs": [],
+ "lat": 54.510205,
+ "lng": 26.88849,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

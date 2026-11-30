@@ -1,0 +1,23 @@
+{
+ "id": "pahost-dauhinava",
+ "name": {
+  "ru": "Погост",
+  "be": "Пагост",
+  "en": "Pahost"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Погост Пагост Pahost д.Погост",
+ "docs": [],
+ "lat": 54.624617,
+ "lng": 27.566726,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

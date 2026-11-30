@@ -1,0 +1,23 @@
+{
+ "id": "skobierzec",
+ "name": {
+  "ru": "Скобержец",
+  "be": "Скобержэц",
+  "en": "Skobieržec"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Скобержец Скобержэц Skobieržec",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

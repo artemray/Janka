@@ -1,0 +1,23 @@
+{
+ "id": "suchoj-bor",
+ "name": {
+  "ru": "Сухой бор",
+  "be": "Сухой бор",
+  "en": "Suchoj bor"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Сухой бор Suchoj bor двор Сухой бор",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

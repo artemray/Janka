@@ -1,0 +1,23 @@
+{
+ "id": "scarka",
+ "name": {
+  "ru": "Щарка",
+  "be": "Шчарка",
+  "en": "Ščarka"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Щарка Шчарка Ščarka",
+ "docs": [],
+ "lat": 54.31229,
+ "lng": 27.25339,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

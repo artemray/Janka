@@ -1,0 +1,23 @@
+{
+ "id": "putrycy",
+ "name": {
+  "ru": "Путричи",
+  "be": "Путрычы",
+  "en": "Putryčy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Путричи Путрычы Putryčy",
+ "docs": [],
+ "lat": 54.603737,
+ "lng": 27.159065,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "cernochvostovo",
+ "name": {
+  "ru": "Чернохвостово",
+  "be": "Чэрнохвостово",
+  "en": "Černochvostovo"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Чернохвостово Чэрнохвостово Černochvostovo",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

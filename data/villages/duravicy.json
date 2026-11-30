@@ -1,0 +1,23 @@
+{
+ "id": "duravicy",
+ "name": {
+  "ru": "Дуровичи",
+  "be": "Дуравічы",
+  "en": "Duravičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Дуровичи Дуравічы Duravičy",
+ "docs": [],
+ "lat": 54.346569,
+ "lng": 27.131651,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

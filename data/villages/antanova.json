@@ -1,0 +1,23 @@
+{
+ "id": "antanova",
+ "name": {
+  "ru": "Антоново",
+  "be": "Антанова",
+  "en": "Antanova"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Антоново Антанова Antanova",
+ "docs": [],
+ "lat": 54.399731,
+ "lng": 27.43329,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

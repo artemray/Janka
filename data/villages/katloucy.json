@@ -1,0 +1,23 @@
+{
+ "id": "katloucy",
+ "name": {
+  "ru": "Котловцы",
+  "be": "Катлоўцы",
+  "en": "Katłoŭcy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Котловцы Катлоўцы Katłoŭcy",
+ "docs": [],
+ "lat": 54.668911,
+ "lng": 26.99736,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

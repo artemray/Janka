@@ -1,0 +1,23 @@
+{
+ "id": "rumianskoje",
+ "name": {
+  "ru": "Румянское",
+  "be": "Румянское",
+  "en": "Rumianskoje"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Румянское Rumianskoje д.Румянское",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

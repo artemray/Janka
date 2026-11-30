@@ -1,0 +1,23 @@
+{
+ "id": "zurychi",
+ "name": {
+  "ru": "Журихи",
+  "be": "Журыхі",
+  "en": "Žurychi"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Журихи Журыхі Žurychi",
+ "docs": [],
+ "lat": 54.623737,
+ "lng": 26.9084,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

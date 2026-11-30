@@ -1,0 +1,23 @@
+{
+ "id": "hlebienki",
+ "name": {
+  "ru": "Глебенки",
+  "be": "Глебенкі",
+  "en": "Hlebienki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Глебенки Глебенкі Hlebienki",
+ "docs": [],
+ "lat": 54.593642,
+ "lng": 27.256836,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

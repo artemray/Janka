@@ -1,0 +1,23 @@
+{
+ "id": "vitovce",
+ "name": {
+  "ru": "Витовце",
+  "be": "Вітовцэ",
+  "en": "Vitovce"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Витовце Вітовцэ Vitovce д.Витовце",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

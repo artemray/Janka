@@ -1,0 +1,23 @@
+{
+ "id": "dziamidki",
+ "name": {
+  "ru": "Демидки",
+  "be": "Дзямідкі",
+  "en": "Dziamidki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Демидки Дзямідкі Dziamidki д.Демидки",
+ "docs": [],
+ "lat": 54.72694,
+ "lng": 27.51741,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

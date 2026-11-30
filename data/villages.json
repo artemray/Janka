@@ -13437,7 +13437,7 @@
   },
   "lat": 54.6075,
   "lng": 26.95778,
-  "parish": null,
+  "parish": "kuraniec-kasciol",
   "revisions": [
    {
     "key": "ani-ANI-0105-kazany",
@@ -32734,5 +32734,6605 @@
   ],
   "page": true,
   "alt": "Мир Мір Mir Мирское графство Hrabstwo Mirskie"
+ },
+ {
+  "id": "dauhinava",
+  "name": {
+   "ru": "Долгиново",
+   "be": "Даўгінава",
+   "en": "Daŭhinava"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.645678,
+  "lng": 27.476206,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Долгиново Даўгінава Daŭhinava Долгиновская РК Плебания Костельные и плебанияльные служители Церковные служители Местечко Долгиново улица Юриздыка М.Долгинов ул.Млынская ул.Минская ул. Виленская Почта Долгиновская Канцелярия Станового Пристава ул. Полоцкая Кутники Долгиновские",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zalazouje",
+  "name": {
+   "ru": "Залозовье",
+   "be": "Залазоўе",
+   "en": "Załazoŭje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.669786,
+  "lng": 27.539767,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Залозовье Залазоўе Załazoŭje д.Залозовье",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "vitovce",
+  "name": {
+   "ru": "Витовце",
+   "be": "Вітовцэ",
+   "en": "Vitovce"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Витовце Вітовцэ Vitovce д.Витовце",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "skarada",
+  "name": {
+   "ru": "Скорода",
+   "be": "Скарада",
+   "en": "Skarada"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.52223,
+  "lng": 27.42934,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Скорода Скарада Skarada д.Скорода",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "rumianskoje",
+  "name": {
+   "ru": "Румянское",
+   "be": "Румянское",
+   "en": "Rumianskoje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Румянское Rumianskoje д.Румянское",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "vasilinki",
+  "name": {
+   "ru": "Василинки",
+   "be": "Васілінкі",
+   "en": "Vasilinki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.6959,
+  "lng": 27.56335,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Василинки Васілінкі Vasilinki д.Василинки",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "jeskauka",
+  "name": {
+   "ru": "Еськовка",
+   "be": "Еськаўка",
+   "en": "Jeśkaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.646813,
+  "lng": 27.543867,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Еськовка Еськаўка Jeśkaŭka д.Еськовка",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "karolin",
+  "name": {
+   "ru": "Каролин",
+   "be": "Каролін",
+   "en": "Karolin"
+  },
+  "kind": {
+   "ru": "двор",
+   "be": "двор",
+   "en": "manor"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Каролин Каролін Karolin двор Каролин",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "anoski",
+  "name": {
+   "ru": "Аношки",
+   "be": "Аношкі",
+   "en": "Anoški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.60256,
+  "lng": 27.4714,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Аношки Аношкі Anoški Оношки д.Оношки",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "hryskievicy",
+  "name": {
+   "ru": "Гришкевичи",
+   "be": "Грышкевічы",
+   "en": "Hryškievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Гришкевичи Грышкевічы Hryškievičy д.Гришкевичи",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zyznava",
+  "name": {
+   "ru": "Жизнова",
+   "be": "Жызнава",
+   "en": "Žyznava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.61827,
+  "lng": 27.50299,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Жизнова Жызнава Žyznava д.Жизнова застенок Жизнова",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "stachi",
+  "name": {
+   "ru": "Стахи",
+   "be": "Стахі",
+   "en": "Stachi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.608253,
+  "lng": 27.54847,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Стахи Стахі Stachi д.Стахи",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "pahost-dauhinava",
+  "name": {
+   "ru": "Погост",
+   "be": "Пагост",
+   "en": "Pahost"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.624617,
+  "lng": 27.566726,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Погост Пагост Pahost д.Погост",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "izabielin-dauhinava",
+  "name": {
+   "ru": "Изабелин",
+   "be": "Ізабелін",
+   "en": "Izabielin"
+  },
+  "kind": {
+   "ru": "двор",
+   "be": "двор",
+   "en": "manor"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Изабелин Ізабелін Izabielin двор Изабелин",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kryvaznaki",
+  "name": {
+   "ru": "Кривознаки",
+   "be": "Крывазнакі",
+   "en": "Kryvaznaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.638556,
+  "lng": 27.57764,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кривознаки Крывазнакі Kryvaznaki д.Кривознаки",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "pazarnica",
+  "name": {
+   "ru": "Пожарница",
+   "be": "Пажарніца",
+   "en": "Pažarnica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.675143,
+  "lng": 27.560623,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Пожарница Пажарніца Pažarnica застенок Пожарница д.Пожарница",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "nieviniany",
+  "name": {
+   "ru": "Невиняны",
+   "be": "Невіняны",
+   "en": "Nieviniany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.68333,
+  "lng": 27.50702,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Невиняны Невіняны Nieviniany д.Невиняны",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "symkovscyzna",
+  "name": {
+   "ru": "Шимковщизна",
+   "be": "Шымковшчызна",
+   "en": "Šymkovščyzna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Шимковщизна Шымковшчызна Šymkovščyzna д.Шимковщизна",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "baravyja",
+  "name": {
+   "ru": "Боровые",
+   "be": "Баравыя",
+   "en": "Baravyja"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.72117,
+  "lng": 27.443782,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Боровые Баравыя Baravyja д.Боровые",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "vaukalatka",
+  "name": {
+   "ru": "Волколатка",
+   "be": "Ваўкалатка",
+   "en": "Vaŭkałatka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.727482,
+  "lng": 27.49161,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Волколатка Ваўкалатка Vaŭkałatka д.Волколатка корчма Волколатка",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "dziamidki",
+  "name": {
+   "ru": "Демидки",
+   "be": "Дзямідкі",
+   "en": "Dziamidki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.72694,
+  "lng": 27.51741,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Демидки Дзямідкі Dziamidki д.Демидки",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "krupniki",
+  "name": {
+   "ru": "Крупники",
+   "be": "Крупнікі",
+   "en": "Krupniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.71552,
+  "lng": 27.49938,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Крупники Крупнікі Krupniki д.Крупники",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "pierepievo",
+  "name": {
+   "ru": "Перепево",
+   "be": "Перэпево",
+   "en": "Pierepievo"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Перепево Перэпево Pierepievo застенок Перепево",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kolany",
+  "name": {
+   "ru": "Коляны",
+   "be": "Коляны",
+   "en": "Kolany"
+  },
+  "kind": {
+   "ru": "корчма",
+   "be": "карчма",
+   "en": "inn"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Коляны Kolany корчма Коляны",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "plabancy-dauhinava",
+  "name": {
+   "ru": "Плебанцы",
+   "be": "Плябанцы",
+   "en": "Plabancy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.680051,
+  "lng": 27.476757,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Плебанцы Плябанцы Plabancy фольварк Плебанцы деревня Плебанцы",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "barbaryn",
+  "name": {
+   "ru": "Барбарин",
+   "be": "Барбарын",
+   "en": "Barbaryn"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Барбарин Барбарын Barbaryn застенок Барбарин",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "musynka",
+  "name": {
+   "ru": "Мушинка",
+   "be": "Мушынка",
+   "en": "Mušynka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Мушинка Мушынка Mušynka д.Мушинка",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "siucy",
+  "name": {
+   "ru": "Сивцы",
+   "be": "Сіўцы",
+   "en": "Siŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.710152,
+  "lng": 27.384807,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Сивцы Сіўцы Siŭcy д.Сивцы корчма Сивцы",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "stanki",
+  "name": {
+   "ru": "Станьки",
+   "be": "Станькі",
+   "en": "Stańki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.701962,
+  "lng": 27.40119,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Станьки Станькі Stańki д.Станьки",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "navina",
+  "name": {
+   "ru": "Новина",
+   "be": "Навіна",
+   "en": "Navina"
+  },
+  "kind": {
+   "ru": "пустошь",
+   "be": "пустэча",
+   "en": "wasteland"
+  },
+  "lat": 54.761627,
+  "lng": 27.463262,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Новина Навіна Navina пустошь Новина",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "pankraty",
+  "name": {
+   "ru": "Панкраты",
+   "be": "Панкраты",
+   "en": "Pankraty"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.69105,
+  "lng": 27.40385,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Панкраты Pankraty д.Панкраты",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "tomkovicy",
+  "name": {
+   "ru": "Томковичи",
+   "be": "Томковічы",
+   "en": "Tomkovičy"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Томковичи Томковічы Tomkovičy застенок Томковичи",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "sosnovscyzna",
+  "name": {
+   "ru": "Сосновщизна",
+   "be": "Сосновшчызна",
+   "en": "Sosnovščyzna"
+  },
+  "kind": {
+   "ru": "двор",
+   "be": "двор",
+   "en": "manor"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Сосновщизна Сосновшчызна Sosnovščyzna двор Сосновщизна",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "mikulina-dauhinava",
+  "name": {
+   "ru": "Микулино",
+   "be": "Мікуліна",
+   "en": "Mikulina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.695433,
+  "lng": 27.432733,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Микулино Мікуліна Mikulina д.Микулино",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "mikulin-malyj",
+  "name": {
+   "ru": "Микулин Малый",
+   "be": "Мікулін Малый",
+   "en": "Mikulin Małyj"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Микулин Малый Мікулін Малый Mikulin Małyj",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kalady",
+  "name": {
+   "ru": "Коляды",
+   "be": "Каляды",
+   "en": "Kalady"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.669199,
+  "lng": 27.434006,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Коляды Каляды Kalady д.Коляды",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "apienki",
+  "name": {
+   "ru": "Опеньки",
+   "be": "Апенькі",
+   "en": "Apieńki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.664385,
+  "lng": 27.418997,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Опеньки Апенькі Apieńki д.Опеньки",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "juskauka",
+  "name": {
+   "ru": "Юшковка",
+   "be": "Юшкаўка",
+   "en": "Juškaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.668449,
+  "lng": 27.385527,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Юшковка Юшкаўка Juškaŭka д.Юшковка",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "uzlany-dauhinava",
+  "name": {
+   "ru": "Узляны",
+   "be": "Узляны",
+   "en": "Uzlany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.650417,
+  "lng": 27.420817,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Узляны Uzlany д.Узляны",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "sosnovka",
+  "name": {
+   "ru": "Сосновка",
+   "be": "Сосновка",
+   "en": "Sosnovka"
+  },
+  "kind": {
+   "ru": "корчма",
+   "be": "карчма",
+   "en": "inn"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Сосновка Sosnovka корчма Сосновка",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "suchoj-bor",
+  "name": {
+   "ru": "Сухой бор",
+   "be": "Сухой бор",
+   "en": "Suchoj bor"
+  },
+  "kind": {
+   "ru": "двор",
+   "be": "двор",
+   "en": "manor"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Сухой бор Suchoj bor двор Сухой бор",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "dobravicy",
+  "name": {
+   "ru": "Добровичи",
+   "be": "Добравічы",
+   "en": "Dobravičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.630791,
+  "lng": 27.313566,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Добровичи Добравічы Dobravičy д.Добровичи",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "mlecki",
+  "name": {
+   "ru": "Млечки",
+   "be": "Млечкі",
+   "en": "Mlečki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.666198,
+  "lng": 27.367601,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Млечки Млечкі Mlečki д.Млечки",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "miahcyly",
+  "name": {
+   "ru": "Мягчилы",
+   "be": "Мягчылы",
+   "en": "Miahčyły"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Мягчилы Мягчылы Miahčyły д.Мягчилы",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "judievcyna",
+  "name": {
+   "ru": "Юдевчина",
+   "be": "Юдевчына",
+   "en": "Judievčyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Юдевчина Юдевчына Judievčyna д.Юдевчина",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "tieraspol",
+  "name": {
+   "ru": "Терасполь",
+   "be": "Терасполь",
+   "en": "Tieraspol"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Терасполь Tieraspol фольварк Терасполь",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "starzynka",
+  "name": {
+   "ru": "Старжинка",
+   "be": "Старжынка",
+   "en": "Staržynka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Старжинка Старжынка Staržynka д.Старжинка",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zary",
+  "name": {
+   "ru": "Жары",
+   "be": "Жары",
+   "en": "Žary"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.625309,
+  "lng": 27.38102,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Жары Žary фольварк Жары д.Жары",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zamosje-zarskoje",
+  "name": {
+   "ru": "Замошье Жарское",
+   "be": "Замошье Жарское",
+   "en": "Zamošje Žarskoje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Замошье Жарское Zamošje Žarskoje д.Замошье Жарское застенок Замошье Жарское",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "hienieralcyki",
+  "name": {
+   "ru": "Генеральчики",
+   "be": "Генеральчыкі",
+   "en": "Hienieralčyki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.624104,
+  "lng": 27.419245,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Генеральчики Генеральчыкі Hienieralčyki д.Генеральчики",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zadorynka",
+  "name": {
+   "ru": "Задоринка",
+   "be": "Задорынка",
+   "en": "Zadorynka"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": 54.64266,
+  "lng": 27.373539,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Задоринка Задорынка Zadorynka застенок Задоринка",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "stanislavovo",
+  "name": {
+   "ru": "Станиславово",
+   "be": "Станіславово",
+   "en": "Stanisłavovo"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "zaścianak"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "dauhinava-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Станиславово Станіславово Stanisłavovo застенок Станиславово",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "ilja",
+  "name": {
+   "ru": "Илья",
+   "be": "Ілья",
+   "en": "Ilja"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.414034,
+  "lng": 27.291107,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Илья Ілья Ilja местечко Илья",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "viazyn",
+  "name": {
+   "ru": "Вязынь",
+   "be": "Вязынь",
+   "en": "Viazyń"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.420511,
+  "lng": 27.162876,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Вязынь Viazyń местечко Вязынь",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "lopauscyna",
+  "name": {
+   "ru": "Лёповщина",
+   "be": "Лёпаўшчына",
+   "en": "Lopaŭščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.421534,
+  "lng": 27.252998,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лёповщина Лёпаўшчына Lopaŭščyna Леповщина",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kolocyn",
+  "name": {
+   "ru": "Колочин",
+   "be": "Колочын",
+   "en": "Kołočyn"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Колочин Колочын Kołočyn",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kucki",
+  "name": {
+   "ru": "Кучки",
+   "be": "Кучкі",
+   "en": "Kučki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.431009,
+  "lng": 27.17945,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кучки Кучкі Kučki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "snipiski",
+  "name": {
+   "ru": "Снипишки",
+   "be": "Сніпішкі",
+   "en": "Snipiški"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.427397,
+  "lng": 27.180285,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Снипишки Сніпішкі Snipiški",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "jarmolic",
+  "name": {
+   "ru": "Ярмолич",
+   "be": "Ярмоліч",
+   "en": "Jarmolič"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ярмолич Ярмоліч Jarmolič",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "vasilinovo",
+  "name": {
+   "ru": "Василиново",
+   "be": "Васіліново",
+   "en": "Vasilinovo"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Василиново Васіліново Vasilinovo",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kobic",
+  "name": {
+   "ru": "Кобич",
+   "be": "Кобіч",
+   "en": "Kobič"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кобич Кобіч Kobič",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "oziercy",
+  "name": {
+   "ru": "Озерцы",
+   "be": "Озерцы",
+   "en": "Oziercy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Озерцы Oziercy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "malcycy",
+  "name": {
+   "ru": "Мальчицы",
+   "be": "Мальчыцы",
+   "en": "Malčycy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Мальчицы Мальчыцы Malčycy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "rukovic",
+  "name": {
+   "ru": "Рукович",
+   "be": "Руковіч",
+   "en": "Rukovič"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Рукович Руковіч Rukovič",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "paniacicy",
+  "name": {
+   "ru": "Понятичи",
+   "be": "Паняцічы",
+   "en": "Paniacičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.416528,
+  "lng": 27.070615,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Понятичи Паняцічы Paniacičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "ciapincy",
+  "name": {
+   "ru": "Тяпинцы",
+   "be": "Цяпінцы",
+   "en": "Ciapincy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.356394,
+  "lng": 27.14414,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Тяпинцы Цяпінцы Ciapincy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "niasciorki",
+  "name": {
+   "ru": "Нестёрки",
+   "be": "Нясцёркі",
+   "en": "Niasciorki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.361208,
+  "lng": 27.155094,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Нестёрки Нясцёркі Niasciorki Нестерки",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "latyhal",
+  "name": {
+   "ru": "Латыголь",
+   "be": "Латыгаль",
+   "en": "Łatyhal"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.369256,
+  "lng": 27.158524,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Латыголь Латыгаль Łatyhal",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kuchty",
+  "name": {
+   "ru": "Кухты",
+   "be": "Кухты",
+   "en": "Kuchty"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.37528,
+  "lng": 27.17777,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кухты Kuchty",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "scuki-ilja",
+  "name": {
+   "ru": "Щуки",
+   "be": "Шчукі",
+   "en": "Ščuki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.397747,
+  "lng": 27.197447,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Щуки Шчукі Ščuki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "cechi",
+  "name": {
+   "ru": "Чехи",
+   "be": "Чэхі",
+   "en": "Čechi"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.402215,
+  "lng": 27.199852,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Чехи Чэхі Čechi",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "falki",
+  "name": {
+   "ru": "Фальки",
+   "be": "Фалькі",
+   "en": "Falki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.399619,
+  "lng": 27.146683,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Фальки Фалькі Falki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "lonievscyna",
+  "name": {
+   "ru": "Лоневщина",
+   "be": "Лоневшчына",
+   "en": "Łonievščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лоневщина Лоневшчына Łonievščyna",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "jesmanov",
+  "name": {
+   "ru": "Есьманов",
+   "be": "Есьманов",
+   "en": "Jeśmanov"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Есьманов Jeśmanov",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "duravicy",
+  "name": {
+   "ru": "Дуровичи",
+   "be": "Дуравічы",
+   "en": "Duravičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.346569,
+  "lng": 27.131651,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дуровичи Дуравічы Duravičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "rohavicy",
+  "name": {
+   "ru": "Роговичи",
+   "be": "Рогавічы",
+   "en": "Rohavičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.343329,
+  "lng": 27.128899,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Роговичи Рогавічы Rohavičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "tryhuzi",
+  "name": {
+   "ru": "Тригузи",
+   "be": "Трыгузі",
+   "en": "Tryhuzi"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.33889,
+  "lng": 27.10276,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Тригузи Трыгузі Tryhuzi",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "viradovo",
+  "name": {
+   "ru": "Вирадово",
+   "be": "Вірадово",
+   "en": "Viradovo"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Вирадово Вірадово Viradovo",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "siadzica",
+  "name": {
+   "ru": "Седица",
+   "be": "Сядзіца",
+   "en": "Siadzica"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.34308,
+  "lng": 27.056184,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Седица Сядзіца Siadzica",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "slisce",
+  "name": {
+   "ru": "Слище",
+   "be": "Слішчэ",
+   "en": "Slišče"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Слище Слішчэ Slišče",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "obusovo",
+  "name": {
+   "ru": "Обушово",
+   "be": "Обушово",
+   "en": "Obušovo"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Обушово Obušovo",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "pohulanka",
+  "name": {
+   "ru": "Погулянка",
+   "be": "Погулянка",
+   "en": "Pohulanka"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Погулянка Pohulanka",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "bujli",
+  "name": {
+   "ru": "Буйли",
+   "be": "Буйлі",
+   "en": "Bujli"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.382209,
+  "lng": 27.092922,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Буйли Буйлі Bujli",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "pietrasova",
+  "name": {
+   "ru": "Петрашово",
+   "be": "Петрашова",
+   "en": "Pietrašova"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.37164,
+  "lng": 27.079146,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Петрашово Петрашова Pietrašova",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "ramejki",
+  "name": {
+   "ru": "Ромейки",
+   "be": "Рамэйкі",
+   "en": "Ramejki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.370112,
+  "lng": 27.100487,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ромейки Рамэйкі Ramejki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "rybcyn",
+  "name": {
+   "ru": "Рыбчин",
+   "be": "Рыбчын",
+   "en": "Rybčyn"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Рыбчин Рыбчын Rybčyn",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "pachomovo",
+  "name": {
+   "ru": "Пахомово",
+   "be": "Пахомово",
+   "en": "Pachomovo"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Пахомово Pachomovo",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "budzisca",
+  "name": {
+   "ru": "Будище",
+   "be": "Будзішча",
+   "en": "Budzišča"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.459391,
+  "lng": 27.208944,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Будище Будзішча Budzišča",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "sudniki",
+  "name": {
+   "ru": "Судники",
+   "be": "Суднікі",
+   "en": "Sudniki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.4525,
+  "lng": 27.229248,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Судники Суднікі Sudniki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "bajary-ilja",
+  "name": {
+   "ru": "Бояры",
+   "be": "Баяры",
+   "en": "Bajary"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.462886,
+  "lng": 27.244919,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Бояры Баяры Bajary",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "viazauscyna",
+  "name": {
+   "ru": "Вязовщина",
+   "be": "Вязаўшчына",
+   "en": "Viazaŭščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.445883,
+  "lng": 27.252317,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Вязовщина Вязаўшчына Viazaŭščyna",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "olechnovscyna",
+  "name": {
+   "ru": "Олехновщина",
+   "be": "Олехновшчына",
+   "en": "Olechnovščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Олехновщина Олехновшчына Olechnovščyna",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "karytnica-ilja",
+  "name": {
+   "ru": "Корытница",
+   "be": "Карытніца",
+   "en": "Karytnica"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.461271,
+  "lng": 27.324842,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Корытница Карытніца Karytnica",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "jarosy",
+  "name": {
+   "ru": "Яроши",
+   "be": "Ярошы",
+   "en": "Jarošy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Яроши Ярошы Jarošy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "prozorovo",
+  "name": {
+   "ru": "Прозорово",
+   "be": "Прозорово",
+   "en": "Prozorovo"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Прозорово Prozorovo",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "chadasy",
+  "name": {
+   "ru": "Ходосы",
+   "be": "Хадасы",
+   "en": "Chadasy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.512687,
+  "lng": 27.35541,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ходосы Хадасы Chadasy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "starynki-ilja",
+  "name": {
+   "ru": "Старинки",
+   "be": "Старынкі",
+   "en": "Starynki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.503679,
+  "lng": 27.315686,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Старинки Старынкі Starynki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "pazarysca",
+  "name": {
+   "ru": "Пожарище",
+   "be": "Пажарышча",
+   "en": "Pažaryšča"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.487633,
+  "lng": 27.288917,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Пожарище Пажарышча Pažaryšča",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "biazvodnaje",
+  "name": {
+   "ru": "Безводное",
+   "be": "Бязводнае",
+   "en": "Biazvodnaje"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.46763,
+  "lng": 27.28927,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Безводное Бязводнае Biazvodnaje",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "ankudovo",
+  "name": {
+   "ru": "Анкудово",
+   "be": "Анкудово",
+   "en": "Ankudovo"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Анкудово Ankudovo",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "cehielnia",
+  "name": {
+   "ru": "Цегельня",
+   "be": "Цэгельня",
+   "en": "Cehielnia"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Цегельня Цэгельня Cehielnia",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kavali-ilja",
+  "name": {
+   "ru": "Ковали",
+   "be": "Кавалі",
+   "en": "Kavali"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.473168,
+  "lng": 27.2646,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ковали Кавалі Kavali",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "dvarec",
+  "name": {
+   "ru": "Дворец",
+   "be": "Дварэц",
+   "en": "Dvarec"
+  },
+  "kind": {
+   "ru": "двор",
+   "be": "двор",
+   "en": "manor"
+  },
+  "lat": 54.434224,
+  "lng": 27.303927,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дворец Дварэц Dvarec",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "popovcy",
+  "name": {
+   "ru": "Поповцы",
+   "be": "Поповцы",
+   "en": "Popovcy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Поповцы Popovcy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "virycejki",
+  "name": {
+   "ru": "Вирицейки",
+   "be": "Вірыцэйкі",
+   "en": "Virycejki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Вирицейки Вірыцэйкі Virycejki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "staraja-huta",
+  "name": {
+   "ru": "Старая Гута",
+   "be": "Старая Гута",
+   "en": "Staraja Huta"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Старая Гута Staraja Huta",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zabarje",
+  "name": {
+   "ru": "Заборье",
+   "be": "Забар’е",
+   "en": "Zabarje"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.393122,
+  "lng": 27.256636,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Заборье Забар’е Zabarje",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "borovyj",
+  "name": {
+   "ru": "Боровый",
+   "be": "Боровый",
+   "en": "Borovyj"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Боровый Borovyj",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "luhovoj",
+  "name": {
+   "ru": "Луговой",
+   "be": "Луговой",
+   "en": "Łuhovoj"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Луговой Łuhovoj",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "rybcanka",
+  "name": {
+   "ru": "Рыбчанка",
+   "be": "Рыбчанка",
+   "en": "Rybčanka"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.355933,
+  "lng": 27.192901,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Рыбчанка Rybčanka",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kausevicy",
+  "name": {
+   "ru": "Ковшевичи",
+   "be": "Каўшэвічы",
+   "en": "Kaŭševičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.382903,
+  "lng": 27.273521,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ковшевичи Каўшэвічы Kaŭševičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kazly",
+  "name": {
+   "ru": "Козлы",
+   "be": "Казлы",
+   "en": "Kazły"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.366369,
+  "lng": 27.275709,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Козлы Казлы Kazły",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "sypki",
+  "name": {
+   "ru": "Шипки",
+   "be": "Шыпкі",
+   "en": "Šypki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.332741,
+  "lng": 27.26651,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Шипки Шыпкі Šypki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "scarka",
+  "name": {
+   "ru": "Щарка",
+   "be": "Шчарка",
+   "en": "Ščarka"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.31229,
+  "lng": 27.25339,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Щарка Шчарка Ščarka",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "rajouka",
+  "name": {
+   "ru": "Раёвка",
+   "be": "Раёўка",
+   "en": "Rajoŭka"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.303268,
+  "lng": 27.2188,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Раёвка Раёўка Rajoŭka",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "ladzvieni",
+  "name": {
+   "ru": "Ледвени",
+   "be": "Лядзвені",
+   "en": "Ladzvieni"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.304474,
+  "lng": 27.315098,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ледвени Лядзвені Ladzvieni",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "starynka",
+  "name": {
+   "ru": "Старинка",
+   "be": "Старынка",
+   "en": "Starynka"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.299809,
+  "lng": 27.282045,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Старинка Старынка Starynka",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "chramcova",
+  "name": {
+   "ru": "Храмцово",
+   "be": "Храмцова",
+   "en": "Chramcova"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.293544,
+  "lng": 27.295981,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Храмцово Храмцова Chramcova",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "karpavicy",
+  "name": {
+   "ru": "Карповичи",
+   "be": "Карпавічы",
+   "en": "Karpavičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.293813,
+  "lng": 27.328954,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Карповичи Карпавічы Karpavičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "rudaki-ilja",
+  "name": {
+   "ru": "Рудаки",
+   "be": "Рудакі",
+   "en": "Rudaki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Рудаки Рудакі Rudaki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "skalubisce",
+  "name": {
+   "ru": "Скалубище",
+   "be": "Скалубішчэ",
+   "en": "Skałubišče"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Скалубище Скалубішчэ Skałubišče",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "barki",
+  "name": {
+   "ru": "Барки",
+   "be": "Баркі",
+   "en": "Barki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Барки Баркі Barki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "dubavoje",
+  "name": {
+   "ru": "Дубовое",
+   "be": "Дубавое",
+   "en": "Dubavoje"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.327688,
+  "lng": 27.317611,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дубовое Дубавое Dubavoje",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "scakouscyna",
+  "name": {
+   "ru": "Щековщина",
+   "be": "Шчакоўшчына",
+   "en": "Ščakoŭščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.3482,
+  "lng": 27.35525,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Щековщина Шчакоўшчына Ščakoŭščyna",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "scaracycha",
+  "name": {
+   "ru": "Щарочиха",
+   "be": "Шчарачыха",
+   "en": "Ščaračycha"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.37437,
+  "lng": 27.307402,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Щарочиха Шчарачыха Ščaračycha",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "novaja-huta",
+  "name": {
+   "ru": "Новая Гута",
+   "be": "Новая Гута",
+   "en": "Novaja Huta"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.38618,
+  "lng": 27.395162,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Новая Гута Novaja Huta",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "borki-ilja",
+  "name": {
+   "ru": "Борки",
+   "be": "Боркі",
+   "en": "Borki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.333371,
+  "lng": 27.341323,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Борки Боркі Borki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "lubc",
+  "name": {
+   "ru": "Любч",
+   "be": "Любч",
+   "en": "Lubč"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Любч Lubč",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "malavicy",
+  "name": {
+   "ru": "Малевичи",
+   "be": "Малявічы",
+   "en": "Malavičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.416068,
+  "lng": 27.372793,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Малевичи Малявічы Malavičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "uladyki",
+  "name": {
+   "ru": "Владыки",
+   "be": "Уладыкі",
+   "en": "Uładyki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.439743,
+  "lng": 27.38472,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Владыки Уладыкі Uładyki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "piankouka",
+  "name": {
+   "ru": "Пеньковка",
+   "be": "Пянькоўка",
+   "en": "Piańkoŭka"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.446869,
+  "lng": 27.359095,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Пеньковка Пянькоўка Piańkoŭka",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zalessie",
+  "name": {
+   "ru": "Залесье",
+   "be": "Залессе",
+   "en": "Zalessie"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.3988,
+  "lng": 27.343599,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Залесье Залессе Zalessie",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "barysauscyna-ilja",
+  "name": {
+   "ru": "Борисовщина",
+   "be": "Барысаўшчына",
+   "en": "Barysaŭščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.40292,
+  "lng": 27.35828,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Борисовщина Барысаўшчына Barysaŭščyna",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "sokolij-uhol",
+  "name": {
+   "ru": "Соколий Угол",
+   "be": "Соколій Угол",
+   "en": "Sokolij Uhoł"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Соколий Угол Соколій Угол Sokolij Uhoł",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "pohrebisko-pole",
+  "name": {
+   "ru": "Погребиско Поле",
+   "be": "Погрэбіско Поле",
+   "en": "Pohrebisko Pole"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Погребиско Поле Погрэбіско Поле Pohrebisko Pole",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "vienzovscyna",
+  "name": {
+   "ru": "Вензовщина",
+   "be": "Вензовшчына",
+   "en": "Vienzovščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Вензовщина Вензовшчына Vienzovščyna",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "asciukovicy",
+  "name": {
+   "ru": "Остюковичи",
+   "be": "Асцюковічы",
+   "en": "Asciukovičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.413829,
+  "lng": 27.242759,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Остюковичи Асцюковічы Asciukovičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "poniatycy",
+  "name": {
+   "ru": "Понятычи",
+   "be": "Понятычы",
+   "en": "Poniatyčy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Понятычи Понятычы Poniatyčy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "sielisca-ilja",
+  "name": {
+   "ru": "Селище",
+   "be": "Селішча",
+   "en": "Sielišča"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.358696,
+  "lng": 27.079144,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Селище Селішча Sielišča",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "cyryljanov",
+  "name": {
+   "ru": "Цырильянов",
+   "be": "Цырыльянов",
+   "en": "Cyryljanov"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Цырильянов Цырыльянов Cyryljanov",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "levkov",
+  "name": {
+   "ru": "Левков",
+   "be": "Левков",
+   "en": "Levkov"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Левков Levkov",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "laborjanov",
+  "name": {
+   "ru": "Ляборьянов",
+   "be": "Ляборьянов",
+   "en": "Laborjanov"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ляборьянов Laborjanov",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "vincentava",
+  "name": {
+   "ru": "Винцентово",
+   "be": "Вінцэнтава",
+   "en": "Vincentava"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.368783,
+  "lng": 27.232267,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Винцентово Вінцэнтава Vincentava",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "skobierzec",
+  "name": {
+   "ru": "Скобержец",
+   "be": "Скобержэц",
+   "en": "Skobieržec"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Скобержец Скобержэц Skobieržec",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "pahrybisce",
+  "name": {
+   "ru": "Пагрибище",
+   "be": "Пагрыбішчэ",
+   "en": "Pahrybišče"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Пагрибище Пагрыбішчэ Pahrybišče",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "babrouka",
+  "name": {
+   "ru": "Бобровка",
+   "be": "Баброўка",
+   "en": "Babroŭka"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.345767,
+  "lng": 27.303883,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Бобровка Баброўка Babroŭka",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "irynovo",
+  "name": {
+   "ru": "Ириново",
+   "be": "Ірыново",
+   "en": "Irynovo"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ириново Ірыново Irynovo",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kazimierzovo",
+  "name": {
+   "ru": "Казимержово",
+   "be": "Казімержово",
+   "en": "Kazimieržovo"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Казимержово Казімержово Kazimieržovo",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "abadoucy",
+  "name": {
+   "ru": "Ободовцы",
+   "be": "Абадоўцы",
+   "en": "Abadoŭcy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.452677,
+  "lng": 27.285345,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ободовцы Абадоўцы Abadoŭcy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "starzynki",
+  "name": {
+   "ru": "Старжинки",
+   "be": "Старжынкі",
+   "en": "Staržynki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Старжинки Старжынкі Staržynki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "antanova",
+  "name": {
+   "ru": "Антоново",
+   "be": "Антанова",
+   "en": "Antanova"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.399731,
+  "lng": 27.43329,
+  "parish": "ilja-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Антоново Антанова Antanova",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kascianievicy",
+  "name": {
+   "ru": "Костеневичи",
+   "be": "Касцяневічы",
+   "en": "Kascianievičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.589836,
+  "lng": 27.20858,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Костеневичи Касцяневічы Kascianievičy Костеневичская Плебания Костеневичская почта",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "vielikij-sierviec",
+  "name": {
+   "ru": "Великий Сервеч",
+   "be": "Велікій Сервеч",
+   "en": "Vielikij Siervieč"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Великий Сервеч Велікій Сервеч Vielikij Siervieč Сервеч",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kovienlovo",
+  "name": {
+   "ru": "Ковенлово",
+   "be": "Ковенлово",
+   "en": "Kovienłovo"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ковенлово Kovienłovo",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "marianpol",
+  "name": {
+   "ru": "Марянполь",
+   "be": "Марянполь",
+   "en": "Marianpol"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Марянполь Marianpol",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kastyki",
+  "name": {
+   "ru": "Костыки",
+   "be": "Кастыкі",
+   "en": "Kastyki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.566579,
+  "lng": 27.320398,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Костыки Кастыкі Kastyki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "paskouscyna",
+  "name": {
+   "ru": "Пашковщина",
+   "be": "Пашкоўшчына",
+   "en": "Paškoŭščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.66589,
+  "lng": 27.187847,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Пашковщина Пашкоўшчына Paškoŭščyna",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "orpa",
+  "name": {
+   "ru": "Орпа",
+   "be": "Орпа",
+   "en": "Orpa"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Орпа Orpa",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "vaucki",
+  "name": {
+   "ru": "Волчки",
+   "be": "Ваўчкі",
+   "en": "Vaŭčki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.617226,
+  "lng": 27.231775,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Волчки Ваўчкі Vaŭčki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "astaskava",
+  "name": {
+   "ru": "Осташково",
+   "be": "Асташкава",
+   "en": "Astaškava"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.541406,
+  "lng": 27.171098,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Осташково Асташкава Astaškava",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "klovsie",
+  "name": {
+   "ru": "Кловсе",
+   "be": "Кловсе",
+   "en": "Kłovsie"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кловсе Kłovsie",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "slabada-kascianievicy",
+  "name": {
+   "ru": "Слобода",
+   "be": "Слабада",
+   "en": "Słabada"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.735056,
+  "lng": 27.383936,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Слобода Слабада Słabada",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "andalouscyna",
+  "name": {
+   "ru": "Андоловщина",
+   "be": "Андалоўшчына",
+   "en": "Andałoŭščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.594884,
+  "lng": 27.243883,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Андоловщина Андалоўшчына Andałoŭščyna Андаловщина",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "malyj-sierviec",
+  "name": {
+   "ru": "Малый Сервеч",
+   "be": "Малый Сервеч",
+   "en": "Małyj Siervieč"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Малый Сервеч Małyj Siervieč",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "sutoki",
+  "name": {
+   "ru": "Сутоки",
+   "be": "Сутокі",
+   "en": "Sutoki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.545498,
+  "lng": 27.281166,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Сутоки Сутокі Sutoki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "hlebienki",
+  "name": {
+   "ru": "Глебенки",
+   "be": "Глебенкі",
+   "en": "Hlebienki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.593642,
+  "lng": 27.256836,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Глебенки Глебенкі Hlebienki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "aziarodavicy",
+  "name": {
+   "ru": "Озеродовичи",
+   "be": "Азяродавічы",
+   "en": "Aziarodavičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.631961,
+  "lng": 27.239397,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Озеродовичи Азяродавічы Aziarodavičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "mielniki",
+  "name": {
+   "ru": "Мельники",
+   "be": "Мельнікі",
+   "en": "Mielniki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Мельники Мельнікі Mielniki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "dubrovicy",
+  "name": {
+   "ru": "Дубровичи",
+   "be": "Дубровічы",
+   "en": "Dubrovičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дубровичи Дубровічы Dubrovičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "malyski",
+  "name": {
+   "ru": "Малышки",
+   "be": "Малышкі",
+   "en": "Małyški"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.652797,
+  "lng": 27.310004,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Малышки Малышкі Małyški",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "dubrauka",
+  "name": {
+   "ru": "Дубровка",
+   "be": "Дубраўка",
+   "en": "Dubraŭka"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.588276,
+  "lng": 27.369493,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дубровка Дубраўка Dubraŭka",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kumielscyna",
+  "name": {
+   "ru": "Кумельщина",
+   "be": "Кумельшчына",
+   "en": "Kumielščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.571059,
+  "lng": 27.345923,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кумельщина Кумельшчына Kumielščyna",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "capielscyna",
+  "name": {
+   "ru": "Чапельщина",
+   "be": "Чапельшчына",
+   "en": "Čapielščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Чапельщина Чапельшчына Čapielščyna",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "locevicy",
+  "name": {
+   "ru": "Лоцевичи",
+   "be": "Лоцэвічы",
+   "en": "Łocevičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лоцевичи Лоцэвічы Łocevičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "sosienka",
+  "name": {
+   "ru": "Сосенка",
+   "be": "Сосенка",
+   "en": "Sosienka"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.509108,
+  "lng": 27.222003,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Сосенка Sosienka",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "padbiarezzie",
+  "name": {
+   "ru": "Подберезье",
+   "be": "Падбярэззе",
+   "en": "Padbiarezzie"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.611416,
+  "lng": 27.235704,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Подберезье Падбярэззе Padbiarezzie",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "manichi",
+  "name": {
+   "ru": "Манихи",
+   "be": "Маніхі",
+   "en": "Manichi"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.625011,
+  "lng": 27.258198,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Манихи Маніхі Manichi",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "votkup",
+  "name": {
+   "ru": "Откуп",
+   "be": "Воткуп",
+   "en": "Votkup"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.647053,
+  "lng": 27.213861,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Откуп Воткуп Votkup",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "hiedzievicy",
+  "name": {
+   "ru": "Гедевичи",
+   "be": "Гедзевічы",
+   "en": "Hiedzievičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.600135,
+  "lng": 27.28495,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Гедевичи Гедзевічы Hiedzievičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "sucki",
+  "name": {
+   "ru": "Суцки",
+   "be": "Суцкі",
+   "en": "Sucki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Суцки Суцкі Sucki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "jerechi",
+  "name": {
+   "ru": "Ерехи",
+   "be": "Ерэхі",
+   "en": "Jerechi"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ерехи Ерэхі Jerechi",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zabloscyna",
+  "name": {
+   "ru": "Заблощина",
+   "be": "Заблошчына",
+   "en": "Zabłoščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.601868,
+  "lng": 27.208399,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Заблощина Заблошчына Zabłoščyna",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "davydki",
+  "name": {
+   "ru": "Давыдки",
+   "be": "Давыдкі",
+   "en": "Davydki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.607368,
+  "lng": 27.19425,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Давыдки Давыдкі Davydki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zalotki",
+  "name": {
+   "ru": "Залотьки",
+   "be": "Залотькі",
+   "en": "Załotki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Залотьки Залотькі Załotki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "rabun",
+  "name": {
+   "ru": "Рабунь",
+   "be": "Рабунь",
+   "en": "Rabuń"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.500648,
+  "lng": 27.149472,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Рабунь Rabuń Рабуньская",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "valoski",
+  "name": {
+   "ru": "Волоськи",
+   "be": "Валоські",
+   "en": "Vałośki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.559685,
+  "lng": 27.247142,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Волоськи Валоські Vałośki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "vondrovscyna",
+  "name": {
+   "ru": "Вондровщина",
+   "be": "Вондровшчына",
+   "en": "Vondrovščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Вондровщина Вондровшчына Vondrovščyna",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "arpa",
+  "name": {
+   "ru": "Арпа",
+   "be": "Арпа",
+   "en": "Arpa"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.561267,
+  "lng": 27.17574,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Арпа Arpa",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "slipki",
+  "name": {
+   "ru": "Слипки",
+   "be": "Сліпкі",
+   "en": "Slipki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.537945,
+  "lng": 27.13415,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Слипки Сліпкі Slipki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "alseucy",
+  "name": {
+   "ru": "Ольшевцы",
+   "be": "Альшэўцы",
+   "en": "Alšeŭcy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.565248,
+  "lng": 27.162005,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ольшевцы Альшэўцы Alšeŭcy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "ivasynavicy",
+  "name": {
+   "ru": "Ивашиновичи",
+   "be": "Івашынавічы",
+   "en": "Ivašynavičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.560249,
+  "lng": 27.120274,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ивашиновичи Івашынавічы Ivašynavičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "jackievicy",
+  "name": {
+   "ru": "Яцкевичи",
+   "be": "Яцкевічы",
+   "en": "Jackievičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Яцкевичи Яцкевічы Jackievičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kusi",
+  "name": {
+   "ru": "Куси",
+   "be": "Кусі",
+   "en": "Kusi"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Куси Кусі Kusi",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "dzieraki",
+  "name": {
+   "ru": "Дзераки",
+   "be": "Дзеракі",
+   "en": "Dzieraki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дзераки Дзеракі Dzieraki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "putrycy",
+  "name": {
+   "ru": "Путричи",
+   "be": "Путрычы",
+   "en": "Putryčy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.603737,
+  "lng": 27.159065,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Путричи Путрычы Putryčy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "lavonavicy",
+  "name": {
+   "ru": "Леоновичи",
+   "be": "Лявонавічы",
+   "en": "Lavonavičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.577568,
+  "lng": 27.137754,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Леоновичи Лявонавічы Lavonavičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "asaviec",
+  "name": {
+   "ru": "Осовец",
+   "be": "Асавец",
+   "en": "Asaviec"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.609089,
+  "lng": 27.101299,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Осовец Асавец Asaviec",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "hierki",
+  "name": {
+   "ru": "Герки",
+   "be": "Геркі",
+   "en": "Hierki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.603161,
+  "lng": 27.174788,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Герки Геркі Hierki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kulasy",
+  "name": {
+   "ru": "Кулеши",
+   "be": "Куляшы",
+   "en": "Kulašy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.609829,
+  "lng": 27.163883,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кулеши Куляшы Kulašy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "symany",
+  "name": {
+   "ru": "Шиманы",
+   "be": "Шыманы",
+   "en": "Šymany"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.641865,
+  "lng": 27.146908,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Шиманы Шыманы Šymany",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "niuki-kascianievicy",
+  "name": {
+   "ru": "Нивки",
+   "be": "Ніўкі",
+   "en": "Niŭki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.643589,
+  "lng": 27.12001,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Нивки Ніўкі Niŭki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "vyhalavicy",
+  "name": {
+   "ru": "Выголовичи",
+   "be": "Выгалавічы",
+   "en": "Vyhałavičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.688934,
+  "lng": 27.118391,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Выголовичи Выгалавічы Vyhałavičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "rzecki",
+  "name": {
+   "ru": "Ржечки",
+   "be": "Ржэчкі",
+   "en": "Ržečki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kascianievicy-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ржечки Ржэчкі Ržečki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kuraniec",
+  "name": {
+   "ru": "Куренец",
+   "be": "Куранец",
+   "en": "Kuraniec"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.555455,
+  "lng": 26.964237,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Куренец Куранец Kuraniec Куренец, Приходской двор ул.Мядзельская ул.Долгиновская ул.Вилейская ул.Виленская Куренец I Куренец II",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "plikavicy",
+  "name": {
+   "ru": "Пликовичи",
+   "be": "Плікавічы",
+   "en": "Plikavičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.536446,
+  "lng": 26.995226,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Пликовичи Плікавічы Plikavičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "lucach",
+  "name": {
+   "ru": "Лучах",
+   "be": "Лучах",
+   "en": "Łučach"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лучах Łučach",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "klyni",
+  "name": {
+   "ru": "Клыни",
+   "be": "Клыні",
+   "en": "Kłyni"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.529953,
+  "lng": 27.002339,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Клыни Клыні Kłyni",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "ivoncavicy",
+  "name": {
+   "ru": "Ивонцевичи",
+   "be": "Івонцавічы",
+   "en": "Ivoncavičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.523905,
+  "lng": 26.976326,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ивонцевичи Івонцавічы Ivoncavičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "cernochvostovo",
+  "name": {
+   "ru": "Чернохвостово",
+   "be": "Чэрнохвостово",
+   "en": "Černochvostovo"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Чернохвостово Чэрнохвостово Černochvostovo",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "cholopki",
+  "name": {
+   "ru": "Холопки",
+   "be": "Холопкі",
+   "en": "Chołopki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Холопки Холопкі Chołopki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "trapalava",
+  "name": {
+   "ru": "Трепалово",
+   "be": "Трапалава",
+   "en": "Trapałava"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.534794,
+  "lng": 26.964668,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Трепалово Трапалава Trapałava",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kasuta",
+  "name": {
+   "ru": "Косута",
+   "be": "Касута",
+   "en": "Kasuta"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.511776,
+  "lng": 27.065695,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Косута Касута Kasuta",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kryvoje-sialo",
+  "name": {
+   "ru": "Кривое Село",
+   "be": "Крывое Сяло",
+   "en": "Kryvoje Siało"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.526637,
+  "lng": 27.04701,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кривое Село Крывое Сяло Kryvoje Siało",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "borovo",
+  "name": {
+   "ru": "Борово",
+   "be": "Борово",
+   "en": "Borovo"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Борово Borovo",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "lejlov",
+  "name": {
+   "ru": "Лейлов",
+   "be": "Лейлов",
+   "en": "Lejłov"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Лейлов Lejłov",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "tatarauscyna",
+  "name": {
+   "ru": "Татаровщина",
+   "be": "Татараўшчына",
+   "en": "Tataraŭščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.555664,
+  "lng": 27.069374,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Татаровщина Татараўшчына Tataraŭščyna",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "bahdanava",
+  "name": {
+   "ru": "Богданово",
+   "be": "Багданава",
+   "en": "Bahdanava"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.56909,
+  "lng": 27.029521,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Богданово Багданава Bahdanava",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "chamiancy",
+  "name": {
+   "ru": "Хоменцы",
+   "be": "Хамянцы",
+   "en": "Chamiancy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.560294,
+  "lng": 27.033998,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Хоменцы Хамянцы Chamiancy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "lipnievicy",
+  "name": {
+   "ru": "Липневичи",
+   "be": "Ліпневічы",
+   "en": "Lipnievičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.561908,
+  "lng": 27.06037,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Липневичи Ліпневічы Lipnievičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "recki",
+  "name": {
+   "ru": "Речки",
+   "be": "Рэчкі",
+   "en": "Rečki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.582949,
+  "lng": 27.093334,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Речки Рэчкі Rečki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "djakovscyna",
+  "name": {
+   "ru": "Дьяковщина",
+   "be": "Дьяковшчына",
+   "en": "Djakovščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дьяковщина Дьяковшчына Djakovščyna",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "novyj-kureniec",
+  "name": {
+   "ru": "Новый Куренец",
+   "be": "Новый Курэнец",
+   "en": "Novyj Kureniec"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Новый Куренец Новый Курэнец Novyj Kureniec",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "halinova",
+  "name": {
+   "ru": "Галиново",
+   "be": "Галінова",
+   "en": "Halinova"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.579434,
+  "lng": 26.95322,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Галиново Галінова Halinova",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "cyzevicy",
+  "name": {
+   "ru": "Чижевичи",
+   "be": "Чыжэвічы",
+   "en": "Čyževičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.509065,
+  "lng": 27.041774,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Чижевичи Чыжэвічы Čyževičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "plita",
+  "name": {
+   "ru": "Плита",
+   "be": "Пліта",
+   "en": "Plita"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.5989,
+  "lng": 27.008083,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Плита Пліта Plita",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "uscinavicy",
+  "name": {
+   "ru": "Устиновичи",
+   "be": "Усцінавічы",
+   "en": "Uscinavičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.620625,
+  "lng": 27.061834,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Устиновичи Усцінавічы Uscinavičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "bielasy",
+  "name": {
+   "ru": "Белаши",
+   "be": "Белашы",
+   "en": "Biełašy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Белаши Белашы Biełašy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "padbiarezzie-kuraniec",
+  "name": {
+   "ru": "Подберезье",
+   "be": "Падбярэззе",
+   "en": "Padbiarezzie"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.64711,
+  "lng": 27.103189,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Подберезье Падбярэззе Padbiarezzie",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "komsina",
+  "name": {
+   "ru": "Комсино",
+   "be": "Комсіна",
+   "en": "Komsina"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.665138,
+  "lng": 27.100439,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Комсино Комсіна Komsina",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "marhi",
+  "name": {
+   "ru": "Морги",
+   "be": "Маргі",
+   "en": "Marhi"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.570385,
+  "lng": 26.716158,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Морги Маргі Marhi",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kiskorenki",
+  "name": {
+   "ru": "Кишкоренки",
+   "be": "Кішкорэнкі",
+   "en": "Kiškorenki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кишкоренки Кішкорэнкі Kiškorenki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "varonicy-kuraniec",
+  "name": {
+   "ru": "Вороничи",
+   "be": "Варонічы",
+   "en": "Varoničy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.65458,
+  "lng": 26.99324,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Вороничи Варонічы Varoničy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "katloucy",
+  "name": {
+   "ru": "Котловцы",
+   "be": "Катлоўцы",
+   "en": "Katłoŭcy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.668911,
+  "lng": 26.99736,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Котловцы Катлоўцы Katłoŭcy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "strazy",
+  "name": {
+   "ru": "Стражи",
+   "be": "Стражы",
+   "en": "Stražy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.640713,
+  "lng": 27.011047,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Стражи Стражы Stražy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "hryharki",
+  "name": {
+   "ru": "Григорки",
+   "be": "Грыгаркі",
+   "en": "Hryharki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.651321,
+  "lng": 27.04027,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Григорки Грыгаркі Hryharki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "rudki",
+  "name": {
+   "ru": "Рудки",
+   "be": "Рудкі",
+   "en": "Rudki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Рудки Рудкі Rudki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "toubac",
+  "name": {
+   "ru": "Тоубач",
+   "be": "Тоубач",
+   "en": "Toubač"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Тоубач Toubač",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kulbacyny",
+  "name": {
+   "ru": "Кульбачины",
+   "be": "Кульбачыны",
+   "en": "Kulbačyny"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кульбачины Кульбачыны Kulbačyny",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "suchary",
+  "name": {
+   "ru": "Сухари",
+   "be": "Сухары",
+   "en": "Suchary"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.601101,
+  "lng": 26.92071,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Сухари Сухары Suchary",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "dziadzicy",
+  "name": {
+   "ru": "Дядичи",
+   "be": "Дзядзічы",
+   "en": "Dziadzičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.589635,
+  "lng": 26.900291,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Дядичи Дзядзічы Dziadzičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "luban",
+  "name": {
+   "ru": "Любань",
+   "be": "Любань",
+   "en": "Lubań"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.597396,
+  "lng": 26.879411,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Любань Lubań",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kuzmicy",
+  "name": {
+   "ru": "Кузмичи",
+   "be": "Кузмічы",
+   "en": "Kuzmičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кузмичи Кузмічы Kuzmičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zurychi",
+  "name": {
+   "ru": "Журихи",
+   "be": "Журыхі",
+   "en": "Žurychi"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.623737,
+  "lng": 26.9084,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Журихи Журыхі Žurychi",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "sciebieraki",
+  "name": {
+   "ru": "Стебераки",
+   "be": "Сцеберакі",
+   "en": "Sciebieraki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.685859,
+  "lng": 26.937324,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Стебераки Сцеберакі Sciebieraki Сцебераки",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "iza",
+  "name": {
+   "ru": "Ижа",
+   "be": "Іжа",
+   "en": "Iža"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.659307,
+  "lng": 26.766032,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Ижа Іжа Iža",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kubsyno",
+  "name": {
+   "ru": "Кубшино",
+   "be": "Кубшыно",
+   "en": "Kubšyno"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Кубшино Кубшыно Kubšyno",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "turauscyna",
+  "name": {
+   "ru": "Туровщина",
+   "be": "Тураўшчына",
+   "en": "Turaŭščyna"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.571178,
+  "lng": 26.891274,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Туровщина Тураўшчына Turaŭščyna",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "novyja-zimodry",
+  "name": {
+   "ru": "Новые Зимодры",
+   "be": "Новыя Зімодры",
+   "en": "Novyja Zimodry"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.608258,
+  "lng": 26.904946,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Новые Зимодры Новыя Зімодры Novyja Zimodry",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zienonov",
+  "name": {
+   "ru": "Зенонов",
+   "be": "Зенонов",
+   "en": "Zienonov"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Зенонов Zienonov",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "sviscepol",
+  "name": {
+   "ru": "Свищепол",
+   "be": "Свішчэпол",
+   "en": "Sviščepoł"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Свищепол Свішчэпол Sviščepoł",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "borodzin",
+  "name": {
+   "ru": "Бородзин",
+   "be": "Бородзін",
+   "en": "Borodzin"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Бородзин Бородзін Borodzin",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "savina-kuraniec",
+  "name": {
+   "ru": "Савино",
+   "be": "Савіна",
+   "en": "Savina"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.552897,
+  "lng": 26.921494,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Савино Савіна Savina",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "cyncavicy",
+  "name": {
+   "ru": "Цынцевичи",
+   "be": "Цынцавічы",
+   "en": "Cyncavičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.54083,
+  "lng": 26.828425,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Цынцевичи Цынцавічы Cyncavičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zautki",
+  "name": {
+   "ru": "Желтки",
+   "be": "Жаўткі",
+   "en": "Žaŭtki"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.542078,
+  "lng": 26.854258,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Желтки Жаўткі Žaŭtki",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "kalovicy",
+  "name": {
+   "ru": "Коловичи",
+   "be": "Каловічы",
+   "en": "Kałovičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.528944,
+  "lng": 26.873565,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Коловичи Каловічы Kałovičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "bilcavicy",
+  "name": {
+   "ru": "Бильцевичи",
+   "be": "Більцавічы",
+   "en": "Bilcavičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.558729,
+  "lng": 26.87241,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Бильцевичи Більцавічы Bilcavičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "zimodry",
+  "name": {
+   "ru": "Зимодры",
+   "be": "Зімодры",
+   "en": "Zimodry"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.540033,
+  "lng": 26.951695,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Зимодры Зімодры Zimodry",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "karvieli",
+  "name": {
+   "ru": "Карвели",
+   "be": "Карвелі",
+   "en": "Karvieli"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.535032,
+  "lng": 26.920022,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Карвели Карвелі Karvieli",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "butrymava",
+  "name": {
+   "ru": "Бутримово",
+   "be": "Бутрымава",
+   "en": "Butrymava"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.531307,
+  "lng": 26.922434,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Бутримово Бутрымава Butrymava",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "haradzisca-kuraniec",
+  "name": {
+   "ru": "Городище",
+   "be": "Гарадзішча",
+   "en": "Haradzišča"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.51767,
+  "lng": 26.924111,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Городище Гарадзішча Haradzišča",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "jackievicy-kuraniec",
+  "name": {
+   "ru": "Яцкевичи",
+   "be": "Яцкевічы",
+   "en": "Jackievičy"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Яцкевичи Яцкевічы Jackievičy",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "porsa",
+  "name": {
+   "ru": "Порса",
+   "be": "Порса",
+   "en": "Porsa"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.510205,
+  "lng": 26.88849,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Порса Porsa",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "tieklinolon",
+  "name": {
+   "ru": "Теклинолон",
+   "be": "Теклінолон",
+   "en": "Tieklinołon"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Теклинолон Теклінолон Tieklinołon",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
+ },
+ {
+  "id": "vilejka",
+  "name": {
+   "ru": "Вилейка",
+   "be": "Вілейка",
+   "en": "Vilejka"
+  },
+  "kind": {
+   "ru": "место",
+   "be": "месца",
+   "en": "place"
+  },
+  "lat": 54.488069,
+  "lng": 26.914523,
+  "parish": "kuraniec-kasciol",
+  "revisions": [],
+  "page": true,
+  "alt": "Вилейка Вілейка Vilejka Вилейская Инвалидная Команда Казенное содержание",
+  "manual": true,
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния",
+   "be": "Вілейскі павет, Віленская губерня",
+   "en": "Vilejski district, Vilenskaja governorate"
+  }
  }
 ]

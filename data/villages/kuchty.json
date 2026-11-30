@@ -1,0 +1,23 @@
+{
+ "id": "kuchty",
+ "name": {
+  "ru": "Кухты",
+  "be": "Кухты",
+  "en": "Kuchty"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Кухты Kuchty",
+ "docs": [],
+ "lat": 54.37528,
+ "lng": 27.17777,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "starynka",
+ "name": {
+  "ru": "Старинка",
+  "be": "Старынка",
+  "en": "Starynka"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Старинка Старынка Starynka",
+ "docs": [],
+ "lat": 54.299809,
+ "lng": 27.282045,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

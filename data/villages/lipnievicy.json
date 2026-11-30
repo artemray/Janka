@@ -1,0 +1,23 @@
+{
+ "id": "lipnievicy",
+ "name": {
+  "ru": "Липневичи",
+  "be": "Ліпневічы",
+  "en": "Lipnievičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Липневичи Ліпневічы Lipnievičy",
+ "docs": [],
+ "lat": 54.561908,
+ "lng": 27.06037,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "vyhalavicy",
+ "name": {
+  "ru": "Выголовичи",
+  "be": "Выгалавічы",
+  "en": "Vyhałavičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Выголовичи Выгалавічы Vyhałavičy",
+ "docs": [],
+ "lat": 54.688934,
+ "lng": 27.118391,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

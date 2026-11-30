@@ -1,0 +1,23 @@
+{
+ "id": "viazyn",
+ "name": {
+  "ru": "Вязынь",
+  "be": "Вязынь",
+  "en": "Viazyń"
+ },
+ "kind": {
+  "ru": "местечко",
+  "be": "мястэчка",
+  "en": "small town"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Вязынь Viazyń местечко Вязынь",
+ "docs": [],
+ "lat": 54.420511,
+ "lng": 27.162876,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

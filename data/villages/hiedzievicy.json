@@ -1,0 +1,23 @@
+{
+ "id": "hiedzievicy",
+ "name": {
+  "ru": "Гедевичи",
+  "be": "Гедзевічы",
+  "en": "Hiedzievičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Гедевичи Гедзевічы Hiedzievičy",
+ "docs": [],
+ "lat": 54.600135,
+ "lng": 27.28495,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

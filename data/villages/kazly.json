@@ -1,0 +1,23 @@
+{
+ "id": "kazly",
+ "name": {
+  "ru": "Козлы",
+  "be": "Казлы",
+  "en": "Kazły"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Козлы Казлы Kazły",
+ "docs": [],
+ "lat": 54.366369,
+ "lng": 27.275709,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

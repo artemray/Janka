@@ -1,0 +1,23 @@
+{
+ "id": "zadorynka",
+ "name": {
+  "ru": "Задоринка",
+  "be": "Задорынка",
+  "en": "Zadorynka"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Задоринка Задорынка Zadorynka застенок Задоринка",
+ "docs": [],
+ "lat": 54.64266,
+ "lng": 27.373539,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

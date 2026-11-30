@@ -1,0 +1,23 @@
+{
+ "id": "rohavicy",
+ "name": {
+  "ru": "Роговичи",
+  "be": "Рогавічы",
+  "en": "Rohavičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Роговичи Рогавічы Rohavičy",
+ "docs": [],
+ "lat": 54.343329,
+ "lng": 27.128899,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

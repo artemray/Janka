@@ -1,0 +1,23 @@
+{
+ "id": "trapalava",
+ "name": {
+  "ru": "Трепалово",
+  "be": "Трапалава",
+  "en": "Trapałava"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Трепалово Трапалава Trapałava",
+ "docs": [],
+ "lat": 54.534794,
+ "lng": 26.964668,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

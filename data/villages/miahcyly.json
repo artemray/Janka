@@ -1,0 +1,23 @@
+{
+ "id": "miahcyly",
+ "name": {
+  "ru": "Мягчилы",
+  "be": "Мягчылы",
+  "en": "Miahčyły"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Мягчилы Мягчылы Miahčyły д.Мягчилы",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

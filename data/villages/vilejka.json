@@ -1,0 +1,23 @@
+{
+ "id": "vilejka",
+ "name": {
+  "ru": "Вилейка",
+  "be": "Вілейка",
+  "en": "Vilejka"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Вилейка Вілейка Vilejka Вилейская Инвалидная Команда Казенное содержание",
+ "docs": [],
+ "lat": 54.488069,
+ "lng": 26.914523,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

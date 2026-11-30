@@ -1,0 +1,23 @@
+{
+ "id": "asaviec",
+ "name": {
+  "ru": "Осовец",
+  "be": "Асавец",
+  "en": "Asaviec"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Осовец Асавец Asaviec",
+ "docs": [],
+ "lat": 54.609089,
+ "lng": 27.101299,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

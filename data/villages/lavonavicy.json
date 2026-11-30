@@ -1,0 +1,23 @@
+{
+ "id": "lavonavicy",
+ "name": {
+  "ru": "Леоновичи",
+  "be": "Лявонавічы",
+  "en": "Lavonavičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Леоновичи Лявонавічы Lavonavičy",
+ "docs": [],
+ "lat": 54.577568,
+ "lng": 27.137754,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

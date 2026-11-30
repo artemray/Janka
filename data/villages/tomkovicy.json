@@ -1,0 +1,23 @@
+{
+ "id": "tomkovicy",
+ "name": {
+  "ru": "Томковичи",
+  "be": "Томковічы",
+  "en": "Tomkovičy"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Томковичи Томковічы Tomkovičy застенок Томковичи",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

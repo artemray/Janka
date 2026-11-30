@@ -1,0 +1,23 @@
+{
+ "id": "tieklinolon",
+ "name": {
+  "ru": "Теклинолон",
+  "be": "Теклінолон",
+  "en": "Tieklinołon"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Теклинолон Теклінолон Tieklinołon",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

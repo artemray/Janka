@@ -1,0 +1,23 @@
+{
+ "id": "ilja",
+ "name": {
+  "ru": "Илья",
+  "be": "Ілья",
+  "en": "Ilja"
+ },
+ "kind": {
+  "ru": "местечко",
+  "be": "мястэчка",
+  "en": "small town"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Илья Ілья Ilja местечко Илья",
+ "docs": [],
+ "lat": 54.414034,
+ "lng": 27.291107,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

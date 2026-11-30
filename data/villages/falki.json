@@ -1,0 +1,23 @@
+{
+ "id": "falki",
+ "name": {
+  "ru": "Фальки",
+  "be": "Фалькі",
+  "en": "Falki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Фальки Фалькі Falki",
+ "docs": [],
+ "lat": 54.399619,
+ "lng": 27.146683,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

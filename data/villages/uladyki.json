@@ -1,0 +1,23 @@
+{
+ "id": "uladyki",
+ "name": {
+  "ru": "Владыки",
+  "be": "Уладыкі",
+  "en": "Uładyki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Владыки Уладыкі Uładyki",
+ "docs": [],
+ "lat": 54.439743,
+ "lng": 27.38472,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

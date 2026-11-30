@@ -1,0 +1,23 @@
+{
+ "id": "chramcova",
+ "name": {
+  "ru": "Храмцово",
+  "be": "Храмцова",
+  "en": "Chramcova"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Храмцово Храмцова Chramcova",
+ "docs": [],
+ "lat": 54.293544,
+ "lng": 27.295981,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

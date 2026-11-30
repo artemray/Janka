@@ -1,0 +1,23 @@
+{
+ "id": "ivoncavicy",
+ "name": {
+  "ru": "Ивонцевичи",
+  "be": "Івонцавічы",
+  "en": "Ivoncavičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Ивонцевичи Івонцавічы Ivoncavičy",
+ "docs": [],
+ "lat": 54.523905,
+ "lng": 26.976326,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

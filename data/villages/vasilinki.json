@@ -1,0 +1,23 @@
+{
+ "id": "vasilinki",
+ "name": {
+  "ru": "Василинки",
+  "be": "Васілінкі",
+  "en": "Vasilinki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Василинки Васілінкі Vasilinki д.Василинки",
+ "docs": [],
+ "lat": 54.6959,
+ "lng": 27.56335,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

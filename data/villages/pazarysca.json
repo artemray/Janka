@@ -1,0 +1,23 @@
+{
+ "id": "pazarysca",
+ "name": {
+  "ru": "Пожарище",
+  "be": "Пажарышча",
+  "en": "Pažaryšča"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Пожарище Пажарышча Pažaryšča",
+ "docs": [],
+ "lat": 54.487633,
+ "lng": 27.288917,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

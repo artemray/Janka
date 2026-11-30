@@ -1,0 +1,23 @@
+{
+ "id": "izabielin-dauhinava",
+ "name": {
+  "ru": "Изабелин",
+  "be": "Ізабелін",
+  "en": "Izabielin"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Изабелин Ізабелін Izabielin двор Изабелин",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

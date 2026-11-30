@@ -1,0 +1,23 @@
+{
+ "id": "kascianievicy",
+ "name": {
+  "ru": "Костеневичи",
+  "be": "Касцяневічы",
+  "en": "Kascianievičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Костеневичи Касцяневічы Kascianievičy Костеневичская Плебания Костеневичская почта",
+ "docs": [],
+ "lat": 54.589836,
+ "lng": 27.20858,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

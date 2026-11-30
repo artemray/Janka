@@ -1,0 +1,23 @@
+{
+ "id": "siadzica",
+ "name": {
+  "ru": "Седица",
+  "be": "Сядзіца",
+  "en": "Siadzica"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Седица Сядзіца Siadzica",
+ "docs": [],
+ "lat": 54.34308,
+ "lng": 27.056184,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

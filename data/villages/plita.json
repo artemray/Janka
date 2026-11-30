@@ -1,0 +1,23 @@
+{
+ "id": "plita",
+ "name": {
+  "ru": "Плита",
+  "be": "Пліта",
+  "en": "Plita"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Плита Пліта Plita",
+ "docs": [],
+ "lat": 54.5989,
+ "lng": 27.008083,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

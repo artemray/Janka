@@ -1,0 +1,23 @@
+{
+ "id": "bilcavicy",
+ "name": {
+  "ru": "Бильцевичи",
+  "be": "Більцавічы",
+  "en": "Bilcavičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Бильцевичи Більцавічы Bilcavičy",
+ "docs": [],
+ "lat": 54.558729,
+ "lng": 26.87241,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

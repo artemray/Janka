@@ -1,0 +1,23 @@
+{
+ "id": "andalouscyna",
+ "name": {
+  "ru": "Андоловщина",
+  "be": "Андалоўшчына",
+  "en": "Andałoŭščyna"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Андоловщина Андалоўшчына Andałoŭščyna Андаловщина",
+ "docs": [],
+ "lat": 54.594884,
+ "lng": 27.243883,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

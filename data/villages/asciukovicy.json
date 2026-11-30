@@ -1,0 +1,23 @@
+{
+ "id": "asciukovicy",
+ "name": {
+  "ru": "Остюковичи",
+  "be": "Асцюковічы",
+  "en": "Asciukovičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Остюковичи Асцюковічы Asciukovičy",
+ "docs": [],
+ "lat": 54.413829,
+ "lng": 27.242759,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "musynka",
+ "name": {
+  "ru": "Мушинка",
+  "be": "Мушынка",
+  "en": "Mušynka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Мушинка Мушынка Mušynka д.Мушинка",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

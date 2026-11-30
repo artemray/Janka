@@ -1,0 +1,23 @@
+{
+ "id": "mielniki",
+ "name": {
+  "ru": "Мельники",
+  "be": "Мельнікі",
+  "en": "Mielniki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Мельники Мельнікі Mielniki",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

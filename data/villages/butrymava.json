@@ -1,0 +1,23 @@
+{
+ "id": "butrymava",
+ "name": {
+  "ru": "Бутримово",
+  "be": "Бутрымава",
+  "en": "Butrymava"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Бутримово Бутрымава Butrymava",
+ "docs": [],
+ "lat": 54.531307,
+ "lng": 26.922434,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

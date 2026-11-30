@@ -1,0 +1,23 @@
+{
+ "id": "lejlov",
+ "name": {
+  "ru": "Лейлов",
+  "be": "Лейлов",
+  "en": "Lejłov"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Лейлов Lejłov",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

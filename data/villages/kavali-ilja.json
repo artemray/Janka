@@ -1,0 +1,23 @@
+{
+ "id": "kavali-ilja",
+ "name": {
+  "ru": "Ковали",
+  "be": "Кавалі",
+  "en": "Kavali"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Ковали Кавалі Kavali",
+ "docs": [],
+ "lat": 54.473168,
+ "lng": 27.2646,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

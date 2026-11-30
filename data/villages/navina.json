@@ -1,0 +1,23 @@
+{
+ "id": "navina",
+ "name": {
+  "ru": "Новина",
+  "be": "Навіна",
+  "en": "Navina"
+ },
+ "kind": {
+  "ru": "пустошь",
+  "be": "пустэча",
+  "en": "wasteland"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Новина Навіна Navina пустошь Новина",
+ "docs": [],
+ "lat": 54.761627,
+ "lng": 27.463262,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

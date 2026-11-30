@@ -1,0 +1,23 @@
+{
+ "id": "scuki-ilja",
+ "name": {
+  "ru": "Щуки",
+  "be": "Шчукі",
+  "en": "Ščuki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Щуки Шчукі Ščuki",
+ "docs": [],
+ "lat": 54.397747,
+ "lng": 27.197447,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

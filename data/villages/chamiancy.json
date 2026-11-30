@@ -1,0 +1,23 @@
+{
+ "id": "chamiancy",
+ "name": {
+  "ru": "Хоменцы",
+  "be": "Хамянцы",
+  "en": "Chamiancy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Хоменцы Хамянцы Chamiancy",
+ "docs": [],
+ "lat": 54.560294,
+ "lng": 27.033998,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "jackievicy",
+ "name": {
+  "ru": "Яцкевичи",
+  "be": "Яцкевічы",
+  "en": "Jackievičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Яцкевичи Яцкевічы Jackievičy",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

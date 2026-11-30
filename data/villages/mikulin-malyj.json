@@ -1,0 +1,23 @@
+{
+ "id": "mikulin-malyj",
+ "name": {
+  "ru": "Микулин Малый",
+  "be": "Мікулін Малый",
+  "en": "Mikulin Małyj"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Микулин Малый Мікулін Малый Mikulin Małyj",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

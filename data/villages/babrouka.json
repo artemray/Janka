@@ -1,0 +1,23 @@
+{
+ "id": "babrouka",
+ "name": {
+  "ru": "Бобровка",
+  "be": "Баброўка",
+  "en": "Babroŭka"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Бобровка Баброўка Babroŭka",
+ "docs": [],
+ "lat": 54.345767,
+ "lng": 27.303883,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

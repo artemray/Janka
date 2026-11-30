@@ -1,0 +1,23 @@
+{
+ "id": "skarada",
+ "name": {
+  "ru": "Скорода",
+  "be": "Скарада",
+  "en": "Skarada"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Скорода Скарада Skarada д.Скорода",
+ "docs": [],
+ "lat": 54.52223,
+ "lng": 27.42934,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

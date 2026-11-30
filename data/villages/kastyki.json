@@ -1,0 +1,23 @@
+{
+ "id": "kastyki",
+ "name": {
+  "ru": "Костыки",
+  "be": "Кастыкі",
+  "en": "Kastyki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Костыки Кастыкі Kastyki",
+ "docs": [],
+ "lat": 54.566579,
+ "lng": 27.320398,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "lopauscyna",
+ "name": {
+  "ru": "Лёповщина",
+  "be": "Лёпаўшчына",
+  "en": "Lopaŭščyna"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Лёповщина Лёпаўшчына Lopaŭščyna Леповщина",
+ "docs": [],
+ "lat": 54.421534,
+ "lng": 27.252998,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

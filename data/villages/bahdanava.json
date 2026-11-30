@@ -1,0 +1,23 @@
+{
+ "id": "bahdanava",
+ "name": {
+  "ru": "Богданово",
+  "be": "Багданава",
+  "en": "Bahdanava"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Богданово Багданава Bahdanava",
+ "docs": [],
+ "lat": 54.56909,
+ "lng": 27.029521,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "djakovscyna",
+ "name": {
+  "ru": "Дьяковщина",
+  "be": "Дьяковшчына",
+  "en": "Djakovščyna"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Дьяковщина Дьяковшчына Djakovščyna",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

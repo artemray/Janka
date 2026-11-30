@@ -1,0 +1,23 @@
+{
+ "id": "klyni",
+ "name": {
+  "ru": "Клыни",
+  "be": "Клыні",
+  "en": "Kłyni"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Клыни Клыні Kłyni",
+ "docs": [],
+ "lat": 54.529953,
+ "lng": 27.002339,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

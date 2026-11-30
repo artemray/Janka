@@ -1,0 +1,23 @@
+{
+ "id": "aziarodavicy",
+ "name": {
+  "ru": "Озеродовичи",
+  "be": "Азяродавічы",
+  "en": "Aziarodavičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Озеродовичи Азяродавічы Aziarodavičy",
+ "docs": [],
+ "lat": 54.631961,
+ "lng": 27.239397,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

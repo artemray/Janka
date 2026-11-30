@@ -1,0 +1,23 @@
+{
+ "id": "vaukalatka",
+ "name": {
+  "ru": "Волколатка",
+  "be": "Ваўкалатка",
+  "en": "Vaŭkałatka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Волколатка Ваўкалатка Vaŭkałatka д.Волколатка корчма Волколатка",
+ "docs": [],
+ "lat": 54.727482,
+ "lng": 27.49161,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

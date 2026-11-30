@@ -1,0 +1,617 @@
+{
+ "id": "kascianievicy-kasciol",
+ "name": {
+  "ru": "Костеневичи",
+  "be": "Касцяневічы",
+  "en": "Kascianievičy"
+ },
+ "church": {
+  "ru": "Римско-католический костёл Непорочного зачатия Девы Марии · Вилейский уезд",
+  "be": "Рыма-каталіцкі касцёл Беззаганнага Зачацця Найсвяцейшай Дзевы Марыі · Вілейскі павет",
+  "en": "Roman Catholic church of the Immaculate Conception · Vilejski district"
+ },
+ "rite": "latin",
+ "panorama": "img/kascianievicy-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в Костеневичах Вилейского уезда Виленской губернии (ныне деревня Костеневичи Вилейского района). Каменный костёл Непорочного зачатия Девы Марии построен в 1763 году на месте деревянного и сохранился. Индекс — список исповедовавшихся и причащавшихся прихожан за 1861 год: 2800 человек (1416 мужчин, 1384 женщин), 344 дворов и семей в 56 населённых пунктах. Индекс составлен вручную по сканам книги Еленой Бекян (каждая строка набрана человеком, без автоматического распознавания), с номерами душ, дворами и родственными связями внутри семей.",
+  "be": "Рыма-каталіцкая парафія у Касцяневічах Вілейскага павета Віленскай губерні (цяпер вёска Касцяневічы Вілейскага раёна). Мураваны касцёл Беззаганнага Зачацця Найсвяцейшай Дзевы Марыі пабудаваны ў 1763 годзе на месцы драўлянага і захаваўся. Індэкс — спіс парафіян, што спавядаліся і прычашчаліся ў 1861 годзе: 2800 чалавек (1416 мужчын, 1384 жанчын), 344 двароў і сем’яў у 56 паселішчах. Індэкс складзены ўручную па сканах кнігі Аленай Бекян (кожны радок набраны чалавекам, без аўтаматычнага распазнавання), з нумарамі душ, дварамі і роднаснымі сувязямі ўнутры сем’яў.",
+  "en": "The Roman Catholic parish in Kascianievičy, Vilejski district, Vilna province (now in Vilejka district). The brick church of the Immaculate Conception was built in 1763 on the site of a wooden one and has survived. The index is the 1861 list of parishioners who went to confession and communion: 2800 people (1416 men, 1384 women), 344 households and families in 56 places. The index was compiled by hand from scans of the book by Alena Biekian (every line typed by a person, no automatic text recognition), with soul numbers, households and family relations."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1861 год",
+  "be": "спіс парафіян за 1861 год",
+  "en": "list of parishioners for 1861"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "LVIA, ф. 604, оп. 3, д. 1275",
+   "years": "1861",
+   "records": "прихожане 2800 (м. 1416, ж. 1384)",
+   "link": ""
+  }
+ ],
+ "lists": [
+  {
+   "year": "1861",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/kascianievicy-kasciol/prihozhane-1861.csv",
+   "placesCsv": "data/parishes/kascianievicy-kasciol/mesta-1861.csv"
+  }
+ ],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/kascianievicy-kasciol-1861-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/kascianievicy-kasciol.xlsx"
+  },
+  {
+   "label": "CSV · 1861",
+   "href": "data/parishes/kascianievicy-kasciol/prihozhane-1861.csv"
+  }
+ ],
+ "alt": "Костеневичи Касцяневічы Kascianievičy Kascianievicy Kościeniewicze Kostenevichi костёл касцёл kościół прихожане исповедные Костеневичский костёл",
+ "sheet": "19Da2DGi0UHpt8fcXw2WjsCq6dQgDd8ynXTqQRd_KTpg",
+ "sostav": {
+  "kind": "list",
+  "sources": [
+   {
+    "year": "1861",
+    "ru": "Список исповедовавшихся прихожан Костеневичского костёла 1861 г. (LVIA, ф. 604, оп. 3, д. 1275)",
+    "link": ""
+   }
+  ],
+  "note": {
+   "ru": "В столбце 1861 — число прихожан этого места в списке. «(?)» — сопоставление с нынешним местом не проверено; места без расстояния пока не найдены на карте — на их страницах можно предложить название и точку.",
+   "be": "У слупку 1861 — колькасць парафіян гэтага месца ў спісе. «(?)» — супастаўленне з цяперашнім месцам не праверана; месцы без адлегласці пакуль не знойдзены на мапе — на іх старонках можна прапанаваць назву і пункт.",
+   "en": "The 1861 column gives the number of parishioners of the place in the list. “(?)” — the match with today’s place is unverified; places without a distance are not yet located — you can suggest a name and location on their pages."
+  },
+  "places": [
+   {
+    "ru": "Костеневичи",
+    "be": "Касцяневічы",
+    "en": "Kascianievičy",
+    "site": "kascianievicy",
+    "y1861": "63",
+    "asIs": "Костеневичская Плебания; Костеневичи; Костеневичская почта",
+    "lat": 54.589836,
+    "lng": 27.20858,
+    "km": 0.1
+   },
+   {
+    "ru": "Великий Сервеч",
+    "be": "Велікій Сервеч",
+    "en": "Vielikij Siervieč",
+    "site": "vielikij-sierviec",
+    "y1861": "56",
+    "asIs": "Великий Сервеч; Сервеч",
+    "unsure": true
+   },
+   {
+    "ru": "Ковенлово",
+    "be": "Ковенлово",
+    "en": "Kovienłovo",
+    "site": "kovienlovo",
+    "y1861": "29",
+    "asIs": "Ковенлово",
+    "unsure": true
+   },
+   {
+    "ru": "Марянполь",
+    "be": "Марянполь",
+    "en": "Marianpol",
+    "site": "marianpol",
+    "y1861": "8",
+    "asIs": "Марянполь",
+    "unsure": true
+   },
+   {
+    "ru": "Костыки",
+    "be": "Кастыкі",
+    "en": "Kastyki",
+    "site": "kastyki",
+    "y1861": "57",
+    "asIs": "Костыки",
+    "lat": 54.566579,
+    "lng": 27.320398,
+    "km": 7.8
+   },
+   {
+    "ru": "Пашковщина",
+    "be": "Пашкоўшчына",
+    "en": "Paškoŭščyna",
+    "site": "paskouscyna",
+    "y1861": "32",
+    "asIs": "Пашковщина",
+    "lat": 54.66589,
+    "lng": 27.187847,
+    "km": 8.5
+   },
+   {
+    "ru": "Орпа",
+    "be": "Орпа",
+    "en": "Orpa",
+    "site": "orpa",
+    "y1861": "14",
+    "asIs": "Орпа",
+    "unsure": true
+   },
+   {
+    "ru": "Волчки",
+    "be": "Ваўчкі",
+    "en": "Vaŭčki",
+    "site": "vaucki",
+    "y1861": "6",
+    "asIs": "Волчки",
+    "lat": 54.617226,
+    "lng": 27.231775,
+    "km": 3.4
+   },
+   {
+    "ru": "Осташково",
+    "be": "Асташкава",
+    "en": "Astaškava",
+    "site": "astaskava",
+    "y1861": "28",
+    "asIs": "Осташково",
+    "lat": 54.541406,
+    "lng": 27.171098,
+    "km": 5.9
+   },
+   {
+    "ru": "Кловсе",
+    "be": "Кловсе",
+    "en": "Kłovsie",
+    "site": "klovsie",
+    "y1861": "31",
+    "asIs": "Кловсе",
+    "unsure": true
+   },
+   {
+    "ru": "Слобода",
+    "be": "Слабада",
+    "en": "Słabada",
+    "site": "slabada-kascianievicy",
+    "y1861": "10",
+    "asIs": "Слобода",
+    "lat": 54.735056,
+    "lng": 27.383936,
+    "unsure": true,
+    "km": 19.7
+   },
+   {
+    "ru": "Андоловщина",
+    "be": "Андалоўшчына",
+    "en": "Andałoŭščyna",
+    "site": "andalouscyna",
+    "y1861": "101",
+    "asIs": "Андаловщина",
+    "lat": 54.594884,
+    "lng": 27.243883,
+    "unsure": true,
+    "km": 2.4
+   },
+   {
+    "ru": "Малый Сервеч",
+    "be": "Малый Сервеч",
+    "en": "Małyj Siervieč",
+    "site": "malyj-sierviec",
+    "y1861": "9",
+    "asIs": "Малый Сервеч",
+    "unsure": true
+   },
+   {
+    "ru": "Сутоки",
+    "be": "Сутокі",
+    "en": "Sutoki",
+    "site": "sutoki",
+    "y1861": "101",
+    "asIs": "Сутоки",
+    "lat": 54.545498,
+    "lng": 27.281166,
+    "km": 6.9
+   },
+   {
+    "ru": "Глебенки",
+    "be": "Глебенкі",
+    "en": "Hlebienki",
+    "site": "hlebienki",
+    "y1861": "94",
+    "asIs": "Глебенки",
+    "lat": 54.593642,
+    "lng": 27.256836,
+    "km": 3.2
+   },
+   {
+    "ru": "Озеродовичи",
+    "be": "Азяродавічы",
+    "en": "Aziarodavičy",
+    "site": "aziarodavicy",
+    "y1861": "91",
+    "asIs": "Озеродовичи",
+    "lat": 54.631961,
+    "lng": 27.239397,
+    "km": 5.1
+   },
+   {
+    "ru": "Мельники",
+    "be": "Мельнікі",
+    "en": "Mielniki",
+    "site": "mielniki",
+    "y1861": "41",
+    "asIs": "Мельники",
+    "unsure": true
+   },
+   {
+    "ru": "Дубровичи",
+    "be": "Дубровічы",
+    "en": "Dubrovičy",
+    "site": "dubrovicy",
+    "y1861": "32",
+    "asIs": "Дубровичи",
+    "unsure": true
+   },
+   {
+    "ru": "Малышки",
+    "be": "Малышкі",
+    "en": "Małyški",
+    "site": "malyski",
+    "y1861": "136",
+    "asIs": "Малышки",
+    "lat": 54.652797,
+    "lng": 27.310004,
+    "km": 9.6
+   },
+   {
+    "ru": "Дубровка",
+    "be": "Дубраўка",
+    "en": "Dubraŭka",
+    "site": "dubrauka",
+    "y1861": "139",
+    "asIs": "Дубровка",
+    "lat": 54.588276,
+    "lng": 27.369493,
+    "km": 10.5
+   },
+   {
+    "ru": "Кумельщина",
+    "be": "Кумельшчына",
+    "en": "Kumielščyna",
+    "site": "kumielscyna",
+    "y1861": "94",
+    "asIs": "Кумельщина",
+    "lat": 54.571059,
+    "lng": 27.345923,
+    "km": 9.2
+   },
+   {
+    "ru": "Чапельщина",
+    "be": "Чапельшчына",
+    "en": "Čapielščyna",
+    "site": "capielscyna",
+    "y1861": "3",
+    "asIs": "Чапельщина",
+    "unsure": true
+   },
+   {
+    "ru": "Лоцевичи",
+    "be": "Лоцэвічы",
+    "en": "Łocevičy",
+    "site": "locevicy",
+    "y1861": "164",
+    "asIs": "Лоцевичи",
+    "unsure": true
+   },
+   {
+    "ru": "Сосенка",
+    "be": "Сосенка",
+    "en": "Sosienka",
+    "site": "sosienka",
+    "y1861": "169",
+    "asIs": "Сосенка",
+    "lat": 54.509108,
+    "lng": 27.222003,
+    "km": 9.0
+   },
+   {
+    "ru": "Подберезье",
+    "be": "Падбярэззе",
+    "en": "Padbiarezzie",
+    "site": "padbiarezzie",
+    "y1861": "41",
+    "asIs": "Подберезье",
+    "lat": 54.611416,
+    "lng": 27.235704,
+    "unsure": true,
+    "km": 3.0
+   },
+   {
+    "ru": "Манихи",
+    "be": "Маніхі",
+    "en": "Manichi",
+    "site": "manichi",
+    "y1861": "43",
+    "asIs": "Манихи",
+    "lat": 54.625011,
+    "lng": 27.258198,
+    "km": 5.1
+   },
+   {
+    "ru": "Откуп",
+    "be": "Воткуп",
+    "en": "Votkup",
+    "site": "votkup",
+    "y1861": "51",
+    "asIs": "Откуп",
+    "lat": 54.647053,
+    "lng": 27.213861,
+    "km": 6.4
+   },
+   {
+    "ru": "Гедевичи",
+    "be": "Гедзевічы",
+    "en": "Hiedzievičy",
+    "site": "hiedzievicy",
+    "y1861": "152",
+    "asIs": "Гедевичи",
+    "lat": 54.600135,
+    "lng": 27.28495,
+    "km": 5.1
+   },
+   {
+    "ru": "Суцки",
+    "be": "Суцкі",
+    "en": "Sucki",
+    "site": "sucki",
+    "y1861": "109",
+    "asIs": "Суцки",
+    "unsure": true
+   },
+   {
+    "ru": "Ерехи",
+    "be": "Ерэхі",
+    "en": "Jerechi",
+    "site": "jerechi",
+    "y1861": "134",
+    "asIs": "Ерехи",
+    "unsure": true
+   },
+   {
+    "ru": "Заблощина",
+    "be": "Заблошчына",
+    "en": "Zabłoščyna",
+    "site": "zabloscyna",
+    "y1861": "53",
+    "asIs": "Заблощина",
+    "lat": 54.601868,
+    "lng": 27.208399,
+    "km": 1.3
+   },
+   {
+    "ru": "Давыдки",
+    "be": "Давыдкі",
+    "en": "Davydki",
+    "site": "davydki",
+    "y1861": "171",
+    "asIs": "Давыдки",
+    "lat": 54.607368,
+    "lng": 27.19425,
+    "km": 2.1
+   },
+   {
+    "ru": "Залотьки",
+    "be": "Залотькі",
+    "en": "Załotki",
+    "site": "zalotki",
+    "y1861": "68",
+    "asIs": "Залотьки",
+    "unsure": true
+   },
+   {
+    "ru": "Рабунь",
+    "be": "Рабунь",
+    "en": "Rabuń",
+    "site": "rabun",
+    "y1861": "20",
+    "asIs": "Рабунь; Рабуньская",
+    "lat": 54.500648,
+    "lng": 27.149472,
+    "km": 10.6
+   },
+   {
+    "ru": "Волоськи",
+    "be": "Валоські",
+    "en": "Vałośki",
+    "site": "valoski",
+    "y1861": "26",
+    "asIs": "Волоськи",
+    "lat": 54.559685,
+    "lng": 27.247142,
+    "km": 4.2
+   },
+   {
+    "ru": "Вондровщина",
+    "be": "Вондровшчына",
+    "en": "Vondrovščyna",
+    "site": "vondrovscyna",
+    "y1861": "16",
+    "asIs": "Вондровщина",
+    "unsure": true
+   },
+   {
+    "ru": "Арпа",
+    "be": "Арпа",
+    "en": "Arpa",
+    "site": "arpa",
+    "y1861": "68",
+    "asIs": "Арпа",
+    "lat": 54.561267,
+    "lng": 27.17574,
+    "km": 3.8
+   },
+   {
+    "ru": "Слипки",
+    "be": "Сліпкі",
+    "en": "Slipki",
+    "site": "slipki",
+    "y1861": "33",
+    "asIs": "Слипки",
+    "lat": 54.537945,
+    "lng": 27.13415,
+    "km": 7.4
+   },
+   {
+    "ru": "Ольшевцы",
+    "be": "Альшэўцы",
+    "en": "Alšeŭcy",
+    "site": "alseucy",
+    "y1861": "48",
+    "asIs": "Ольшевцы",
+    "lat": 54.565248,
+    "lng": 27.162005,
+    "km": 4.0
+   },
+   {
+    "ru": "Ивашиновичи",
+    "be": "Івашынавічы",
+    "en": "Ivašynavičy",
+    "site": "ivasynavicy",
+    "y1861": "6",
+    "asIs": "Ивашиновичи",
+    "lat": 54.560249,
+    "lng": 27.120274,
+    "km": 6.5
+   },
+   {
+    "ru": "Яцкевичи",
+    "be": "Яцкевічы",
+    "en": "Jackievičy",
+    "site": "jackievicy",
+    "y1861": "44",
+    "asIs": "Яцкевичи",
+    "unsure": true
+   },
+   {
+    "ru": "Куси",
+    "be": "Кусі",
+    "en": "Kusi",
+    "site": "kusi",
+    "y1861": "16",
+    "asIs": "Куси",
+    "unsure": true
+   },
+   {
+    "ru": "Дзераки",
+    "be": "Дзеракі",
+    "en": "Dzieraki",
+    "site": "dzieraki",
+    "y1861": "4",
+    "asIs": "Дзераки",
+    "unsure": true
+   },
+   {
+    "ru": "Путричи",
+    "be": "Путрычы",
+    "en": "Putryčy",
+    "site": "putrycy",
+    "y1861": "4",
+    "asIs": "Путричи",
+    "lat": 54.603737,
+    "lng": 27.159065,
+    "km": 3.4
+   },
+   {
+    "ru": "Леоновичи",
+    "be": "Лявонавічы",
+    "en": "Lavonavičy",
+    "site": "lavonavicy",
+    "y1861": "5",
+    "asIs": "Леоновичи",
+    "lat": 54.577568,
+    "lng": 27.137754,
+    "km": 4.7
+   },
+   {
+    "ru": "Осовец",
+    "be": "Асавец",
+    "en": "Asaviec",
+    "site": "asaviec",
+    "y1861": "7",
+    "asIs": "Осовец",
+    "lat": 54.609089,
+    "lng": 27.101299,
+    "km": 7.1
+   },
+   {
+    "ru": "Герки",
+    "be": "Геркі",
+    "en": "Hierki",
+    "site": "hierki",
+    "y1861": "38",
+    "asIs": "Герки",
+    "lat": 54.603161,
+    "lng": 27.174788,
+    "km": 2.5
+   },
+   {
+    "ru": "Кулеши",
+    "be": "Куляшы",
+    "en": "Kulašy",
+    "site": "kulasy",
+    "y1861": "62",
+    "asIs": "Кулеши",
+    "lat": 54.609829,
+    "lng": 27.163883,
+    "km": 3.5
+   },
+   {
+    "ru": "Шиманы",
+    "be": "Шыманы",
+    "en": "Šymany",
+    "site": "symany",
+    "y1861": "9",
+    "asIs": "Шиманы",
+    "lat": 54.641865,
+    "lng": 27.146908,
+    "unsure": true,
+    "km": 6.9
+   },
+   {
+    "ru": "Нивки",
+    "be": "Ніўкі",
+    "en": "Niŭki",
+    "site": "niuki-kascianievicy",
+    "y1861": "54",
+    "asIs": "Нивки",
+    "lat": 54.643589,
+    "lng": 27.12001,
+    "km": 8.2
+   },
+   {
+    "ru": "Выголовичи",
+    "be": "Выгалавічы",
+    "en": "Vyhałavičy",
+    "site": "vyhalavicy",
+    "y1861": "4",
+    "asIs": "Выголовичи",
+    "lat": 54.688934,
+    "lng": 27.118391,
+    "km": 12.4
+   },
+   {
+    "ru": "Ржечки",
+    "be": "Ржэчкі",
+    "en": "Ržečki",
+    "site": "rzecki",
+    "y1861": "6",
+    "asIs": "Ржечки",
+    "unsure": true
+   }
+  ]
+ }
+}

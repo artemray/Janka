@@ -1,0 +1,23 @@
+{
+ "id": "ladzvieni",
+ "name": {
+  "ru": "Ледвени",
+  "be": "Лядзвені",
+  "en": "Ladzvieni"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Ледвени Лядзвені Ladzvieni",
+ "docs": [],
+ "lat": 54.304474,
+ "lng": 27.315098,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

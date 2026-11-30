@@ -1,0 +1,23 @@
+{
+ "id": "stanislavovo",
+ "name": {
+  "ru": "Станиславово",
+  "be": "Станіславово",
+  "en": "Stanisłavovo"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Станиславово Станіславово Stanisłavovo застенок Станиславово",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

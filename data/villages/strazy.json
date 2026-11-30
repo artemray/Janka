@@ -1,0 +1,23 @@
+{
+ "id": "strazy",
+ "name": {
+  "ru": "Стражи",
+  "be": "Стражы",
+  "en": "Stražy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Стражи Стражы Stražy",
+ "docs": [],
+ "lat": 54.640713,
+ "lng": 27.011047,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

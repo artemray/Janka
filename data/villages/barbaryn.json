@@ -1,0 +1,23 @@
+{
+ "id": "barbaryn",
+ "name": {
+  "ru": "Барбарин",
+  "be": "Барбарын",
+  "en": "Barbaryn"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianak"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Барбарин Барбарын Barbaryn застенок Барбарин",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

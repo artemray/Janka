@@ -1,0 +1,23 @@
+{
+ "id": "plabancy-dauhinava",
+ "name": {
+  "ru": "Плебанцы",
+  "be": "Плябанцы",
+  "en": "Plabancy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Плебанцы Плябанцы Plabancy фольварк Плебанцы деревня Плебанцы",
+ "docs": [],
+ "lat": 54.680051,
+ "lng": 27.476757,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "cehielnia",
+ "name": {
+  "ru": "Цегельня",
+  "be": "Цэгельня",
+  "en": "Cehielnia"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Цегельня Цэгельня Cehielnia",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

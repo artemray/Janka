@@ -1,0 +1,23 @@
+{
+ "id": "ivasynavicy",
+ "name": {
+  "ru": "Ивашиновичи",
+  "be": "Івашынавічы",
+  "en": "Ivašynavičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Ивашиновичи Івашынавічы Ivašynavičy",
+ "docs": [],
+ "lat": 54.560249,
+ "lng": 27.120274,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

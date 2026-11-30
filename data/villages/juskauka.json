@@ -1,0 +1,23 @@
+{
+ "id": "juskauka",
+ "name": {
+  "ru": "Юшковка",
+  "be": "Юшкаўка",
+  "en": "Juškaŭka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Юшковка Юшкаўка Juškaŭka д.Юшковка",
+ "docs": [],
+ "lat": 54.668449,
+ "lng": 27.385527,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

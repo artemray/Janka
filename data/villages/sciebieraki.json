@@ -1,0 +1,23 @@
+{
+ "id": "sciebieraki",
+ "name": {
+  "ru": "Стебераки",
+  "be": "Сцеберакі",
+  "en": "Sciebieraki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Стебераки Сцеберакі Sciebieraki Сцебераки",
+ "docs": [],
+ "lat": 54.685859,
+ "lng": 26.937324,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

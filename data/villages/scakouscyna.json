@@ -1,0 +1,23 @@
+{
+ "id": "scakouscyna",
+ "name": {
+  "ru": "Щековщина",
+  "be": "Шчакоўшчына",
+  "en": "Ščakoŭščyna"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Щековщина Шчакоўшчына Ščakoŭščyna",
+ "docs": [],
+ "lat": 54.3482,
+ "lng": 27.35525,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

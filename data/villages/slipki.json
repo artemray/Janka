@@ -1,0 +1,23 @@
+{
+ "id": "slipki",
+ "name": {
+  "ru": "Слипки",
+  "be": "Сліпкі",
+  "en": "Slipki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Слипки Сліпкі Slipki",
+ "docs": [],
+ "lat": 54.537945,
+ "lng": 27.13415,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

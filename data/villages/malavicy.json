@@ -1,0 +1,23 @@
+{
+ "id": "malavicy",
+ "name": {
+  "ru": "Малевичи",
+  "be": "Малявічы",
+  "en": "Malavičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Малевичи Малявічы Malavičy",
+ "docs": [],
+ "lat": 54.416068,
+ "lng": 27.372793,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

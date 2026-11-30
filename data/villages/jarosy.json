@@ -1,0 +1,23 @@
+{
+ "id": "jarosy",
+ "name": {
+  "ru": "Яроши",
+  "be": "Ярошы",
+  "en": "Jarošy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Яроши Ярошы Jarošy",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

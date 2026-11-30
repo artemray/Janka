@@ -1,0 +1,23 @@
+{
+ "id": "stachi",
+ "name": {
+  "ru": "Стахи",
+  "be": "Стахі",
+  "en": "Stachi"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Стахи Стахі Stachi д.Стахи",
+ "docs": [],
+ "lat": 54.608253,
+ "lng": 27.54847,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

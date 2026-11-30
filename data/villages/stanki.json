@@ -1,0 +1,23 @@
+{
+ "id": "stanki",
+ "name": {
+  "ru": "Станьки",
+  "be": "Станькі",
+  "en": "Stańki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Станьки Станькі Stańki д.Станьки",
+ "docs": [],
+ "lat": 54.701962,
+ "lng": 27.40119,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

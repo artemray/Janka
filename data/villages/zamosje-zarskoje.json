@@ -1,0 +1,23 @@
+{
+ "id": "zamosje-zarskoje",
+ "name": {
+  "ru": "Замошье Жарское",
+  "be": "Замошье Жарское",
+  "en": "Zamošje Žarskoje"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Замошье Жарское Zamošje Žarskoje д.Замошье Жарское застенок Замошье Жарское",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

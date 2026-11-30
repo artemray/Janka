@@ -1,0 +1,23 @@
+{
+ "id": "sosnovka",
+ "name": {
+  "ru": "Сосновка",
+  "be": "Сосновка",
+  "en": "Sosnovka"
+ },
+ "kind": {
+  "ru": "корчма",
+  "be": "карчма",
+  "en": "inn"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Сосновка Sosnovka корчма Сосновка",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

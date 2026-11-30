@@ -1,0 +1,23 @@
+{
+ "id": "manichi",
+ "name": {
+  "ru": "Манихи",
+  "be": "Маніхі",
+  "en": "Manichi"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Манихи Маніхі Manichi",
+ "docs": [],
+ "lat": 54.625011,
+ "lng": 27.258198,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

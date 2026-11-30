@@ -1,0 +1,23 @@
+{
+ "id": "halinova",
+ "name": {
+  "ru": "Галиново",
+  "be": "Галінова",
+  "en": "Halinova"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Галиново Галінова Halinova",
+ "docs": [],
+ "lat": 54.579434,
+ "lng": 26.95322,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "zienonov",
+ "name": {
+  "ru": "Зенонов",
+  "be": "Зенонов",
+  "en": "Zienonov"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Зенонов Zienonov",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

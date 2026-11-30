@@ -1,0 +1,23 @@
+{
+ "id": "sutoki",
+ "name": {
+  "ru": "Сутоки",
+  "be": "Сутокі",
+  "en": "Sutoki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Сутоки Сутокі Sutoki",
+ "docs": [],
+ "lat": 54.545498,
+ "lng": 27.281166,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

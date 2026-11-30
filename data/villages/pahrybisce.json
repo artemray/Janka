@@ -1,0 +1,23 @@
+{
+ "id": "pahrybisce",
+ "name": {
+  "ru": "Пагрибище",
+  "be": "Пагрыбішчэ",
+  "en": "Pahrybišče"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Пагрибище Пагрыбішчэ Pahrybišče",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

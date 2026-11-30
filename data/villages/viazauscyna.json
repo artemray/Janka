@@ -1,0 +1,23 @@
+{
+ "id": "viazauscyna",
+ "name": {
+  "ru": "Вязовщина",
+  "be": "Вязаўшчына",
+  "en": "Viazaŭščyna"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Вязовщина Вязаўшчына Viazaŭščyna",
+ "docs": [],
+ "lat": 54.445883,
+ "lng": 27.252317,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "zimodry",
+ "name": {
+  "ru": "Зимодры",
+  "be": "Зімодры",
+  "en": "Zimodry"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Зимодры Зімодры Zimodry",
+ "docs": [],
+ "lat": 54.540033,
+ "lng": 26.951695,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "anoski",
+ "name": {
+  "ru": "Аношки",
+  "be": "Аношкі",
+  "en": "Anoški"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Аношки Аношкі Anoški Оношки д.Оношки",
+ "docs": [],
+ "lat": 54.60256,
+ "lng": 27.4714,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

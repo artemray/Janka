@@ -1,0 +1,23 @@
+{
+ "id": "bujli",
+ "name": {
+  "ru": "Буйли",
+  "be": "Буйлі",
+  "en": "Bujli"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Буйли Буйлі Bujli",
+ "docs": [],
+ "lat": 54.382209,
+ "lng": 27.092922,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

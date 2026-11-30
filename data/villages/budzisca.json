@@ -1,0 +1,23 @@
+{
+ "id": "budzisca",
+ "name": {
+  "ru": "Будище",
+  "be": "Будзішча",
+  "en": "Budzišča"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Будище Будзішча Budzišča",
+ "docs": [],
+ "lat": 54.459391,
+ "lng": 27.208944,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

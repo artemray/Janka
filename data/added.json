@@ -1,5 +1,65 @@
 [
  {
+  "key": "p:kascianievicy-kasciol",
+  "title": {
+   "ru": "Костеневичи — список прихожан 1861",
+   "be": "Касцяневічы — спіс парафіян 1861",
+   "en": "Kascianievičy — list of parishioners, 1861"
+  },
+  "code": {
+   "ru": "LVIA, ф. 604, оп. 3, д. 1275 · 2 800 записей",
+   "be": "LVIA, ф. 604, оп. 3, д. 1275 · 2 800 запісаў",
+   "en": "LVIA, ф. 604, оп. 3, д. 1275 · 2 800 entries"
+  },
+  "href": "prihod.html?p=kascianievicy-kasciol",
+  "date": "2026-11-30T11:03:57+01:00"
+ },
+ {
+  "key": "p:kuraniec-kasciol",
+  "title": {
+   "ru": "Куренец — список прихожан 1861",
+   "be": "Куранец — спіс парафіян 1861",
+   "en": "Kuraniec — list of parishioners, 1861"
+  },
+  "code": {
+   "ru": "LVIA, ф. 604, оп. 3, д. 1275 · 1 163 записи",
+   "be": "LVIA, ф. 604, оп. 3, д. 1275 · 1 163 запісы",
+   "en": "LVIA, ф. 604, оп. 3, д. 1275 · 1 163 entries"
+  },
+  "href": "prihod.html?p=kuraniec-kasciol",
+  "date": "2026-11-30T11:03:57+01:00"
+ },
+ {
+  "key": "p:dauhinava-kasciol",
+  "title": {
+   "ru": "Долгиново — список прихожан 1861",
+   "be": "Даўгінава — спіс парафіян 1861",
+   "en": "Daŭhinava — list of parishioners, 1861"
+  },
+  "code": {
+   "ru": "LVIA, ф. 604, оп. 3, д. 1275 · 3 282 записи",
+   "be": "LVIA, ф. 604, оп. 3, д. 1275 · 3 282 запісы",
+   "en": "LVIA, ф. 604, оп. 3, д. 1275 · 3 282 entries"
+  },
+  "href": "prihod.html?p=dauhinava-kasciol",
+  "date": "2026-11-30T10:55:44+01:00"
+ },
+ {
+  "key": "p:ilja-kasciol",
+  "title": {
+   "ru": "Илья — список прихожан 1861",
+   "be": "Ілья — спіс парафіян 1861",
+   "en": "Ilja — list of parishioners, 1861"
+  },
+  "code": {
+   "ru": "LVIA, ф. 604, оп. 3, д. 1275 · 1 936 записей",
+   "be": "LVIA, ф. 604, оп. 3, д. 1275 · 1 936 запісаў",
+   "en": "LVIA, ф. 604, оп. 3, д. 1275 · 1 936 entries"
+  },
+  "href": "prihod.html?p=ilja-kasciol",
+  "date": "2026-11-30T10:55:44+01:00"
+ },
+ {
   "key": "d:Инвентарь застенков Мирского графства",
   "title": {
    "ru": "Инвентарь застенков Мирского графства, 1813",

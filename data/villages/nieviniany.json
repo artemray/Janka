@@ -1,0 +1,23 @@
+{
+ "id": "nieviniany",
+ "name": {
+  "ru": "Невиняны",
+  "be": "Невіняны",
+  "en": "Nieviniany"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Невиняны Невіняны Nieviniany д.Невиняны",
+ "docs": [],
+ "lat": 54.68333,
+ "lng": 27.50702,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

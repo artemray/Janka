@@ -1,0 +1,23 @@
+{
+ "id": "sokolij-uhol",
+ "name": {
+  "ru": "Соколий Угол",
+  "be": "Соколій Угол",
+  "en": "Sokolij Uhoł"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Соколий Угол Соколій Угол Sokolij Uhoł",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

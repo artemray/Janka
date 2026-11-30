@@ -1,0 +1,23 @@
+{
+ "id": "vielikij-sierviec",
+ "name": {
+  "ru": "Великий Сервеч",
+  "be": "Велікій Сервеч",
+  "en": "Vielikij Siervieč"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Великий Сервеч Велікій Сервеч Vielikij Siervieč Сервеч",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

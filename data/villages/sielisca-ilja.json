@@ -1,0 +1,23 @@
+{
+ "id": "sielisca-ilja",
+ "name": {
+  "ru": "Селище",
+  "be": "Селішча",
+  "en": "Sielišča"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Селище Селішча Sielišča",
+ "docs": [],
+ "lat": 54.358696,
+ "lng": 27.079144,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

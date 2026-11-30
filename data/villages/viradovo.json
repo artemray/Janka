@@ -1,0 +1,23 @@
+{
+ "id": "viradovo",
+ "name": {
+  "ru": "Вирадово",
+  "be": "Вірадово",
+  "en": "Viradovo"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Вирадово Вірадово Viradovo",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

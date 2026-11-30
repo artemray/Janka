@@ -1,0 +1,23 @@
+{
+ "id": "recki",
+ "name": {
+  "ru": "Речки",
+  "be": "Рэчкі",
+  "en": "Rečki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Речки Рэчкі Rečki",
+ "docs": [],
+ "lat": 54.582949,
+ "lng": 27.093334,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

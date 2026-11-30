@@ -1,0 +1,23 @@
+{
+ "id": "karolin",
+ "name": {
+  "ru": "Каролин",
+  "be": "Каролін",
+  "en": "Karolin"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Каролин Каролін Karolin двор Каролин",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

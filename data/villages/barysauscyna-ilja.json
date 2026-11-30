@@ -1,0 +1,23 @@
+{
+ "id": "barysauscyna-ilja",
+ "name": {
+  "ru": "Борисовщина",
+  "be": "Барысаўшчына",
+  "en": "Barysaŭščyna"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Борисовщина Барысаўшчына Barysaŭščyna",
+ "docs": [],
+ "lat": 54.40292,
+ "lng": 27.35828,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "sudniki",
+ "name": {
+  "ru": "Судники",
+  "be": "Суднікі",
+  "en": "Sudniki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Судники Суднікі Sudniki",
+ "docs": [],
+ "lat": 54.4525,
+ "lng": 27.229248,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

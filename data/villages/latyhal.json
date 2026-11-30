@@ -1,0 +1,23 @@
+{
+ "id": "latyhal",
+ "name": {
+  "ru": "Латыголь",
+  "be": "Латыгаль",
+  "en": "Łatyhal"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Латыголь Латыгаль Łatyhal",
+ "docs": [],
+ "lat": 54.369256,
+ "lng": 27.158524,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

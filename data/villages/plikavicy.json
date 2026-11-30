@@ -1,0 +1,23 @@
+{
+ "id": "plikavicy",
+ "name": {
+  "ru": "Пликовичи",
+  "be": "Плікавічы",
+  "en": "Plikavičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Пликовичи Плікавічы Plikavičy",
+ "docs": [],
+ "lat": 54.536446,
+ "lng": 26.995226,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

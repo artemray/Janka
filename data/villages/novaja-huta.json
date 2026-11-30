@@ -1,0 +1,23 @@
+{
+ "id": "novaja-huta",
+ "name": {
+  "ru": "Новая Гута",
+  "be": "Новая Гута",
+  "en": "Novaja Huta"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Новая Гута Novaja Huta",
+ "docs": [],
+ "lat": 54.38618,
+ "lng": 27.395162,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

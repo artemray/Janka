@@ -1,0 +1,23 @@
+{
+ "id": "astaskava",
+ "name": {
+  "ru": "Осташково",
+  "be": "Асташкава",
+  "en": "Astaškava"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Осташково Асташкава Astaškava",
+ "docs": [],
+ "lat": 54.541406,
+ "lng": 27.171098,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

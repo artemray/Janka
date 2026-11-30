@@ -1,0 +1,23 @@
+{
+ "id": "vondrovscyna",
+ "name": {
+  "ru": "Вондровщина",
+  "be": "Вондровшчына",
+  "en": "Vondrovščyna"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Вондровщина Вондровшчына Vondrovščyna",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "kasuta",
+ "name": {
+  "ru": "Косута",
+  "be": "Касута",
+  "en": "Kasuta"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Косута Касута Kasuta",
+ "docs": [],
+ "lat": 54.511776,
+ "lng": 27.065695,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

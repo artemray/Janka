@@ -1,0 +1,23 @@
+{
+ "id": "kalovicy",
+ "name": {
+  "ru": "Коловичи",
+  "be": "Каловічы",
+  "en": "Kałovičy"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Коловичи Каловічы Kałovičy",
+ "docs": [],
+ "lat": 54.528944,
+ "lng": 26.873565,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

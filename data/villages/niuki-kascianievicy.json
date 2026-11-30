@@ -1,0 +1,23 @@
+{
+ "id": "niuki-kascianievicy",
+ "name": {
+  "ru": "Нивки",
+  "be": "Ніўкі",
+  "en": "Niŭki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Нивки Ніўкі Niŭki",
+ "docs": [],
+ "lat": 54.643589,
+ "lng": 27.12001,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

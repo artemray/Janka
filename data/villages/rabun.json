@@ -1,0 +1,23 @@
+{
+ "id": "rabun",
+ "name": {
+  "ru": "Рабунь",
+  "be": "Рабунь",
+  "en": "Rabuń"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Рабунь Rabuń Рабуньская",
+ "docs": [],
+ "lat": 54.500648,
+ "lng": 27.149472,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

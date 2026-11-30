@@ -1,0 +1,23 @@
+{
+ "id": "komsina",
+ "name": {
+  "ru": "Комсино",
+  "be": "Комсіна",
+  "en": "Komsina"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Комсино Комсіна Komsina",
+ "docs": [],
+ "lat": 54.665138,
+ "lng": 27.100439,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

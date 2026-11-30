@@ -1,0 +1,23 @@
+{
+ "id": "pankraty",
+ "name": {
+  "ru": "Панкраты",
+  "be": "Панкраты",
+  "en": "Pankraty"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Панкраты Pankraty д.Панкраты",
+ "docs": [],
+ "lat": 54.69105,
+ "lng": 27.40385,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

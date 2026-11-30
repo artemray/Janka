@@ -1,0 +1,1096 @@
+{
+ "id": "ilja-kasciol",
+ "name": {
+  "ru": "Илья",
+  "be": "Ілья",
+  "en": "Ilja"
+ },
+ "church": {
+  "ru": "Римско-католический костёл Божией Матери Розария · Вилейский уезд",
+  "be": "Рыма-каталіцкі касцёл Маці Божай Ружанцовай · Вілейскі павет",
+  "en": "Roman Catholic church of Our Lady of the Rosary · Vilejski district"
+ },
+ "rite": "latin",
+ "panorama": "img/ilja-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в местечке Илья Вилейского уезда Виленской губернии (ныне агрогородок Илья Вилейского района). Деревянный костёл Божией Матери Розария (1772) не сохранился — утрачен в 1941–1944 годах; в приход входило и местечко Вязынь. Индекс — список исповедовавшихся и причащавшихся прихожан за 1861 год: 1936 человек (973 мужчин, 963 женщин), 445 дворов и семей в 100 населённых пунктах. Индекс составлен вручную по сканам книги Еленой Бекян (каждая строка набрана человеком, без автоматического распознавания), с номерами душ, дворами и родственными связями внутри семей.",
+  "be": "Рыма-каталіцкая парафія у мястэчку Ілья Вілейскага павета Віленскай губерні (цяпер аграгарадок Ілья Вілейскага раёна). Драўляны касцёл Маці Божай Ружанцовай (1772) не захаваўся — страчаны ў 1941–1944 гадах; у парафію ўваходзіла і мястэчка Вязынь. Індэкс — спіс парафіян, што спавядаліся і прычашчаліся ў 1861 годзе: 1936 чалавек (973 мужчын, 963 жанчын), 445 двароў і сем’яў у 100 паселішчах. Індэкс складзены ўручную па сканах кнігі Аленай Бекян (кожны радок набраны чалавекам, без аўтаматычнага распазнавання), з нумарамі душ, дварамі і роднаснымі сувязямі ўнутры сем’яў.",
+  "en": "The Roman Catholic parish in the town of Ilja, Vilejski district, Vilna province (now the agrotown of Ilja, Vilejka district). The wooden church of Our Lady of the Rosary (1772) has not survived — it was lost in 1941–1944; the parish also included the town of Viazyń. The index is the 1861 list of parishioners who went to confession and communion: 1936 people (973 men, 963 women), 445 households and families in 100 places. The index was compiled by hand from scans of the book by Alena Biekian (every line typed by a person, no automatic text recognition), with soul numbers, households and family relations."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1861 год",
+  "be": "спіс парафіян за 1861 год",
+  "en": "list of parishioners for 1861"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "LVIA, ф. 604, оп. 3, д. 1275",
+   "years": "1861",
+   "records": "прихожане 1936 (м. 973, ж. 963)",
+   "link": ""
+  }
+ ],
+ "lists": [
+  {
+   "year": "1861",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/ilja-kasciol/prihozhane-1861.csv",
+   "placesCsv": "data/parishes/ilja-kasciol/mesta-1861.csv"
+  }
+ ],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/ilja-kasciol-1861-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/ilja-kasciol.xlsx"
+  },
+  {
+   "label": "CSV · 1861",
+   "href": "data/parishes/ilja-kasciol/prihozhane-1861.csv"
+  }
+ ],
+ "alt": "Илья Ілья Ilja Ilia Ilya Вязынь костёл касцёл kościół прихожане исповедные Ильский костёл Розария",
+ "sheet": "1-5H4UV13cUaAkSI5guarRYAS4tYYRPoAYCrqNLgaVpI",
+ "sostav": {
+  "kind": "list",
+  "sources": [
+   {
+    "year": "1861",
+    "ru": "Список исповедовавшихся прихожан Ильского костёла 1861 г. (LVIA, ф. 604, оп. 3, д. 1275)",
+    "link": ""
+   }
+  ],
+  "note": {
+   "ru": "В столбце 1861 — число прихожан этого места в списке. «(?)» — сопоставление с нынешним местом не проверено; места без расстояния пока не найдены на карте — на их страницах можно предложить название и точку.",
+   "be": "У слупку 1861 — колькасць парафіян гэтага месца ў спісе. «(?)» — супастаўленне з цяперашнім месцам не праверана; месцы без адлегласці пакуль не знойдзены на мапе — на іх старонках можна прапанаваць назву і пункт.",
+   "en": "The 1861 column gives the number of parishioners of the place in the list. “(?)” — the match with today’s place is unverified; places without a distance are not yet located — you can suggest a name and location on their pages."
+  },
+  "places": [
+   {
+    "ru": "Илья",
+    "be": "Ілья",
+    "en": "Ilja",
+    "site": "ilja",
+    "y1861": "182",
+    "asIs": "местечко Илья",
+    "lat": 54.414034,
+    "lng": 27.291107,
+    "km": 0.4
+   },
+   {
+    "ru": "Вязынь",
+    "be": "Вязынь",
+    "en": "Viazyń",
+    "site": "viazyn",
+    "y1861": "97",
+    "asIs": "местечко Вязынь; Вязынь",
+    "lat": 54.420511,
+    "lng": 27.162876,
+    "km": 8.5
+   },
+   {
+    "ru": "Лёповщина",
+    "be": "Лёпаўшчына",
+    "en": "Lopaŭščyna",
+    "site": "lopauscyna",
+    "y1861": "10",
+    "asIs": "Леповщина",
+    "lat": 54.421534,
+    "lng": 27.252998,
+    "km": 2.7
+   },
+   {
+    "ru": "Колочин",
+    "be": "Колочын",
+    "en": "Kołočyn",
+    "site": "kolocyn",
+    "y1861": "3",
+    "asIs": "Колочин",
+    "unsure": true
+   },
+   {
+    "ru": "Кучки",
+    "be": "Кучкі",
+    "en": "Kučki",
+    "site": "kucki",
+    "y1861": "5",
+    "asIs": "Кучки",
+    "lat": 54.431009,
+    "lng": 27.17945,
+    "km": 7.6
+   },
+   {
+    "ru": "Снипишки",
+    "be": "Сніпішкі",
+    "en": "Snipiški",
+    "site": "snipiski",
+    "y1861": "12",
+    "asIs": "Снипишки",
+    "lat": 54.427397,
+    "lng": 27.180285,
+    "km": 7.4
+   },
+   {
+    "ru": "Ярмолич",
+    "be": "Ярмоліч",
+    "en": "Jarmolič",
+    "site": "jarmolic",
+    "y1861": "15",
+    "asIs": "Ярмолич",
+    "unsure": true
+   },
+   {
+    "ru": "Василиново",
+    "be": "Васіліново",
+    "en": "Vasilinovo",
+    "site": "vasilinovo",
+    "y1861": "3",
+    "asIs": "Василиново",
+    "unsure": true
+   },
+   {
+    "ru": "Кобич",
+    "be": "Кобіч",
+    "en": "Kobič",
+    "site": "kobic",
+    "y1861": "3",
+    "asIs": "Кобич",
+    "unsure": true
+   },
+   {
+    "ru": "Озерцы",
+    "be": "Озерцы",
+    "en": "Oziercy",
+    "site": "oziercy",
+    "y1861": "4",
+    "asIs": "Озерцы",
+    "unsure": true
+   },
+   {
+    "ru": "Мальчицы",
+    "be": "Мальчыцы",
+    "en": "Malčycy",
+    "site": "malcycy",
+    "y1861": "7",
+    "asIs": "Мальчицы",
+    "unsure": true
+   },
+   {
+    "ru": "Рукович",
+    "be": "Руковіч",
+    "en": "Rukovič",
+    "site": "rukovic",
+    "y1861": "27",
+    "asIs": "Рукович",
+    "unsure": true
+   },
+   {
+    "ru": "Понятичи",
+    "be": "Паняцічы",
+    "en": "Paniacičy",
+    "site": "paniacicy",
+    "y1861": "8",
+    "asIs": "Понятичи",
+    "lat": 54.416528,
+    "lng": 27.070615,
+    "km": 14.4
+   },
+   {
+    "ru": "Тяпинцы",
+    "be": "Цяпінцы",
+    "en": "Ciapincy",
+    "site": "ciapincy",
+    "y1861": "6",
+    "asIs": "Тяпинцы",
+    "lat": 54.356394,
+    "lng": 27.14414,
+    "km": 11.8
+   },
+   {
+    "ru": "Нестёрки",
+    "be": "Нясцёркі",
+    "en": "Niasciorki",
+    "site": "niasciorki",
+    "y1861": "2",
+    "asIs": "Нестерки",
+    "lat": 54.361208,
+    "lng": 27.155094,
+    "unsure": true,
+    "km": 10.9
+   },
+   {
+    "ru": "Латыголь",
+    "be": "Латыгаль",
+    "en": "Łatyhal",
+    "site": "latyhal",
+    "y1861": "4",
+    "asIs": "Латыголь",
+    "lat": 54.369256,
+    "lng": 27.158524,
+    "km": 10.3
+   },
+   {
+    "ru": "Кухты",
+    "be": "Кухты",
+    "en": "Kuchty",
+    "site": "kuchty",
+    "y1861": "7",
+    "asIs": "Кухты",
+    "lat": 54.37528,
+    "lng": 27.17777,
+    "km": 8.9
+   },
+   {
+    "ru": "Щуки",
+    "be": "Шчукі",
+    "en": "Ščuki",
+    "site": "scuki-ilja",
+    "y1861": "20",
+    "asIs": "Щуки",
+    "lat": 54.397747,
+    "lng": 27.197447,
+    "km": 6.6
+   },
+   {
+    "ru": "Чехи",
+    "be": "Чэхі",
+    "en": "Čechi",
+    "site": "cechi",
+    "y1861": "15",
+    "asIs": "Чехи",
+    "lat": 54.402215,
+    "lng": 27.199852,
+    "km": 6.3
+   },
+   {
+    "ru": "Фальки",
+    "be": "Фалькі",
+    "en": "Falki",
+    "site": "falki",
+    "y1861": "44",
+    "asIs": "Фальки",
+    "lat": 54.399619,
+    "lng": 27.146683,
+    "km": 9.7
+   },
+   {
+    "ru": "Лоневщина",
+    "be": "Лоневшчына",
+    "en": "Łonievščyna",
+    "site": "lonievscyna",
+    "y1861": "10",
+    "asIs": "Лоневщина",
+    "unsure": true
+   },
+   {
+    "ru": "Есьманов",
+    "be": "Есьманов",
+    "en": "Jeśmanov",
+    "site": "jesmanov",
+    "y1861": "7",
+    "asIs": "Есьманов",
+    "unsure": true
+   },
+   {
+    "ru": "Дуровичи",
+    "be": "Дуравічы",
+    "en": "Duravičy",
+    "site": "duravicy",
+    "y1861": "3",
+    "asIs": "Дуровичи",
+    "lat": 54.346569,
+    "lng": 27.131651,
+    "km": 13.1
+   },
+   {
+    "ru": "Роговичи",
+    "be": "Рогавічы",
+    "en": "Rohavičy",
+    "site": "rohavicy",
+    "y1861": "25",
+    "asIs": "Роговичи",
+    "lat": 54.343329,
+    "lng": 27.128899,
+    "km": 13.5
+   },
+   {
+    "ru": "Тригузи",
+    "be": "Трыгузі",
+    "en": "Tryhuzi",
+    "site": "tryhuzi",
+    "y1861": "6",
+    "asIs": "Тригузи",
+    "lat": 54.33889,
+    "lng": 27.10276,
+    "unsure": true,
+    "km": 15.1
+   },
+   {
+    "ru": "Вирадово",
+    "be": "Вірадово",
+    "en": "Viradovo",
+    "site": "viradovo",
+    "y1861": "1",
+    "asIs": "Вирадово",
+    "unsure": true
+   },
+   {
+    "ru": "Седица",
+    "be": "Сядзіца",
+    "en": "Siadzica",
+    "site": "siadzica",
+    "y1861": "5",
+    "asIs": "Седица",
+    "lat": 54.34308,
+    "lng": 27.056184,
+    "unsure": true,
+    "km": 17.5
+   },
+   {
+    "ru": "Слище",
+    "be": "Слішчэ",
+    "en": "Slišče",
+    "site": "slisce",
+    "y1861": "3",
+    "asIs": "Слище",
+    "unsure": true
+   },
+   {
+    "ru": "Обушово",
+    "be": "Обушово",
+    "en": "Obušovo",
+    "site": "obusovo",
+    "y1861": "2",
+    "asIs": "Обушово",
+    "unsure": true
+   },
+   {
+    "ru": "Погулянка",
+    "be": "Погулянка",
+    "en": "Pohulanka",
+    "site": "pohulanka",
+    "y1861": "4",
+    "asIs": "Погулянка",
+    "unsure": true
+   },
+   {
+    "ru": "Буйли",
+    "be": "Буйлі",
+    "en": "Bujli",
+    "site": "bujli",
+    "y1861": "17",
+    "asIs": "Буйли",
+    "lat": 54.382209,
+    "lng": 27.092922,
+    "km": 13.6
+   },
+   {
+    "ru": "Петрашово",
+    "be": "Петрашова",
+    "en": "Pietrašova",
+    "site": "pietrasova",
+    "y1861": "4",
+    "asIs": "Петрашово",
+    "lat": 54.37164,
+    "lng": 27.079146,
+    "km": 14.8
+   },
+   {
+    "ru": "Ромейки",
+    "be": "Рамэйкі",
+    "en": "Ramejki",
+    "site": "ramejki",
+    "y1861": "15",
+    "asIs": "Ромейки",
+    "lat": 54.370112,
+    "lng": 27.100487,
+    "km": 13.6
+   },
+   {
+    "ru": "Рыбчин",
+    "be": "Рыбчын",
+    "en": "Rybčyn",
+    "site": "rybcyn",
+    "y1861": "26",
+    "asIs": "Рыбчин",
+    "unsure": true
+   },
+   {
+    "ru": "Пахомово",
+    "be": "Пахомово",
+    "en": "Pachomovo",
+    "site": "pachomovo",
+    "y1861": "9",
+    "asIs": "Пахомово",
+    "unsure": true
+   },
+   {
+    "ru": "Будище",
+    "be": "Будзішча",
+    "en": "Budzišča",
+    "site": "budzisca",
+    "y1861": "2",
+    "asIs": "Будище",
+    "lat": 54.459391,
+    "lng": 27.208944,
+    "km": 7.2
+   },
+   {
+    "ru": "Судники",
+    "be": "Суднікі",
+    "en": "Sudniki",
+    "site": "sudniki",
+    "y1861": "7",
+    "asIs": "Судники",
+    "lat": 54.4525,
+    "lng": 27.229248,
+    "km": 5.7
+   },
+   {
+    "ru": "Бояры",
+    "be": "Баяры",
+    "en": "Bajary",
+    "site": "bajary-ilja",
+    "y1861": "89",
+    "asIs": "Бояры",
+    "lat": 54.462886,
+    "lng": 27.244919,
+    "km": 6.0
+   },
+   {
+    "ru": "Вязовщина",
+    "be": "Вязаўшчына",
+    "en": "Viazaŭščyna",
+    "site": "viazauscyna",
+    "y1861": "14",
+    "asIs": "Вязовщина",
+    "lat": 54.445883,
+    "lng": 27.252317,
+    "km": 4.2
+   },
+   {
+    "ru": "Олехновщина",
+    "be": "Олехновшчына",
+    "en": "Olechnovščyna",
+    "site": "olechnovscyna",
+    "y1861": "21",
+    "asIs": "Олехновщина",
+    "unsure": true
+   },
+   {
+    "ru": "Корытница",
+    "be": "Карытніца",
+    "en": "Karytnica",
+    "site": "karytnica-ilja",
+    "y1861": "36",
+    "asIs": "Корытница",
+    "lat": 54.461271,
+    "lng": 27.324842,
+    "km": 5.3
+   },
+   {
+    "ru": "Яроши",
+    "be": "Ярошы",
+    "en": "Jarošy",
+    "site": "jarosy",
+    "y1861": "37",
+    "asIs": "Яроши",
+    "unsure": true
+   },
+   {
+    "ru": "Прозорово",
+    "be": "Прозорово",
+    "en": "Prozorovo",
+    "site": "prozorovo",
+    "y1861": "9",
+    "asIs": "Прозорово",
+    "unsure": true
+   },
+   {
+    "ru": "Ходосы",
+    "be": "Хадасы",
+    "en": "Chadasy",
+    "site": "chadasy",
+    "y1861": "33",
+    "asIs": "Ходосы",
+    "lat": 54.512687,
+    "lng": 27.35541,
+    "km": 11.3
+   },
+   {
+    "ru": "Старинки",
+    "be": "Старынкі",
+    "en": "Starynki",
+    "site": "starynki-ilja",
+    "y1861": "92",
+    "asIs": "Старинки",
+    "lat": 54.503679,
+    "lng": 27.315686,
+    "unsure": true,
+    "km": 9.7
+   },
+   {
+    "ru": "Пожарище",
+    "be": "Пажарышча",
+    "en": "Pažaryšča",
+    "site": "pazarysca",
+    "y1861": "17",
+    "asIs": "Пожарище",
+    "lat": 54.487633,
+    "lng": 27.288917,
+    "km": 7.8
+   },
+   {
+    "ru": "Безводное",
+    "be": "Бязводнае",
+    "en": "Biazvodnaje",
+    "site": "biazvodnaje",
+    "y1861": "28",
+    "asIs": "Безводное",
+    "lat": 54.46763,
+    "lng": 27.28927,
+    "km": 5.6
+   },
+   {
+    "ru": "Анкудово",
+    "be": "Анкудово",
+    "en": "Ankudovo",
+    "site": "ankudovo",
+    "y1861": "4",
+    "asIs": "Анкудово",
+    "unsure": true
+   },
+   {
+    "ru": "Цегельня",
+    "be": "Цэгельня",
+    "en": "Cehielnia",
+    "site": "cehielnia",
+    "y1861": "10",
+    "asIs": "Цегельня",
+    "unsure": true
+   },
+   {
+    "ru": "Ковали",
+    "be": "Кавалі",
+    "en": "Kavali",
+    "site": "kavali-ilja",
+    "y1861": "28",
+    "asIs": "Ковали",
+    "lat": 54.473168,
+    "lng": 27.2646,
+    "km": 6.5
+   },
+   {
+    "ru": "Дворец",
+    "be": "Дварэц",
+    "en": "Dvarec",
+    "site": "dvarec",
+    "y1861": "70",
+    "asIs": "Дворец",
+    "lat": 54.434224,
+    "lng": 27.303927,
+    "unsure": true,
+    "km": 2.0
+   },
+   {
+    "ru": "Поповцы",
+    "be": "Поповцы",
+    "en": "Popovcy",
+    "site": "popovcy",
+    "y1861": "8",
+    "asIs": "Поповцы",
+    "unsure": true
+   },
+   {
+    "ru": "Вирицейки",
+    "be": "Вірыцэйкі",
+    "en": "Virycejki",
+    "site": "virycejki",
+    "y1861": "3",
+    "asIs": "Вирицейки",
+    "unsure": true
+   },
+   {
+    "ru": "Старая Гута",
+    "be": "Старая Гута",
+    "en": "Staraja Huta",
+    "site": "staraja-huta",
+    "y1861": "36",
+    "asIs": "Старая Гута",
+    "unsure": true
+   },
+   {
+    "ru": "Заборье",
+    "be": "Забар’е",
+    "en": "Zabarje",
+    "site": "zabarje",
+    "y1861": "54",
+    "asIs": "Заборье",
+    "lat": 54.393122,
+    "lng": 27.256636,
+    "unsure": true,
+    "km": 3.6
+   },
+   {
+    "ru": "Боровый",
+    "be": "Боровый",
+    "en": "Borovyj",
+    "site": "borovyj",
+    "y1861": "3",
+    "asIs": "Боровый",
+    "unsure": true
+   },
+   {
+    "ru": "Луговой",
+    "be": "Луговой",
+    "en": "Łuhovoj",
+    "site": "luhovoj",
+    "y1861": "16",
+    "asIs": "Луговой",
+    "unsure": true
+   },
+   {
+    "ru": "Рыбчанка",
+    "be": "Рыбчанка",
+    "en": "Rybčanka",
+    "site": "rybcanka",
+    "y1861": "17",
+    "asIs": "Рыбчанка",
+    "lat": 54.355933,
+    "lng": 27.192901,
+    "km": 9.5
+   },
+   {
+    "ru": "Ковшевичи",
+    "be": "Каўшэвічы",
+    "en": "Kaŭševičy",
+    "site": "kausevicy",
+    "y1861": "26",
+    "asIs": "Ковшевичи",
+    "lat": 54.382903,
+    "lng": 27.273521,
+    "km": 4.1
+   },
+   {
+    "ru": "Козлы",
+    "be": "Казлы",
+    "en": "Kazły",
+    "site": "kazly",
+    "y1861": "102",
+    "asIs": "Козлы",
+    "lat": 54.366369,
+    "lng": 27.275709,
+    "km": 5.8
+   },
+   {
+    "ru": "Шипки",
+    "be": "Шыпкі",
+    "en": "Šypki",
+    "site": "sypki",
+    "y1861": "40",
+    "asIs": "Шипки",
+    "lat": 54.332741,
+    "lng": 27.26651,
+    "km": 9.6
+   },
+   {
+    "ru": "Щарка",
+    "be": "Шчарка",
+    "en": "Ščarka",
+    "site": "scarka",
+    "y1861": "1",
+    "asIs": "Щарка",
+    "lat": 54.31229,
+    "lng": 27.25339,
+    "unsure": true,
+    "km": 12.0
+   },
+   {
+    "ru": "Раёвка",
+    "be": "Раёўка",
+    "en": "Rajoŭka",
+    "site": "rajouka",
+    "y1861": "2",
+    "asIs": "Раёвка",
+    "lat": 54.303268,
+    "lng": 27.2188,
+    "km": 13.6
+   },
+   {
+    "ru": "Ледвени",
+    "be": "Лядзвені",
+    "en": "Ladzvieni",
+    "site": "ladzvieni",
+    "y1861": "4",
+    "asIs": "Ледвени",
+    "lat": 54.304474,
+    "lng": 27.315098,
+    "km": 12.6
+   },
+   {
+    "ru": "Старинка",
+    "be": "Старынка",
+    "en": "Starynka",
+    "site": "starynka",
+    "y1861": "5",
+    "asIs": "Старинка",
+    "lat": 54.299809,
+    "lng": 27.282045,
+    "km": 13.1
+   },
+   {
+    "ru": "Храмцово",
+    "be": "Храмцова",
+    "en": "Chramcova",
+    "site": "chramcova",
+    "y1861": "5",
+    "asIs": "Храмцово",
+    "lat": 54.293544,
+    "lng": 27.295981,
+    "km": 13.8
+   },
+   {
+    "ru": "Карповичи",
+    "be": "Карпавічы",
+    "en": "Karpavičy",
+    "site": "karpavicy",
+    "y1861": "11",
+    "asIs": "Карповичи",
+    "lat": 54.293813,
+    "lng": 27.328954,
+    "km": 13.9
+   },
+   {
+    "ru": "Рудаки",
+    "be": "Рудакі",
+    "en": "Rudaki",
+    "site": "rudaki-ilja",
+    "y1861": "3",
+    "asIs": "Рудаки",
+    "unsure": true
+   },
+   {
+    "ru": "Скалубище",
+    "be": "Скалубішчэ",
+    "en": "Skałubišče",
+    "site": "skalubisce",
+    "y1861": "9",
+    "asIs": "Скалубище",
+    "unsure": true
+   },
+   {
+    "ru": "Барки",
+    "be": "Баркі",
+    "en": "Barki",
+    "site": "barki",
+    "y1861": "8",
+    "asIs": "Барки",
+    "unsure": true
+   },
+   {
+    "ru": "Дубовое",
+    "be": "Дубавое",
+    "en": "Dubavoje",
+    "site": "dubavoje",
+    "y1861": "29",
+    "asIs": "Дубовое",
+    "lat": 54.327688,
+    "lng": 27.317611,
+    "km": 10.1
+   },
+   {
+    "ru": "Щековщина",
+    "be": "Шчакоўшчына",
+    "en": "Ščakoŭščyna",
+    "site": "scakouscyna",
+    "y1861": "17",
+    "asIs": "Щековщина",
+    "lat": 54.3482,
+    "lng": 27.35525,
+    "unsure": true,
+    "km": 8.6
+   },
+   {
+    "ru": "Щарочиха",
+    "be": "Шчарачыха",
+    "en": "Ščaračycha",
+    "site": "scaracycha",
+    "y1861": "15",
+    "asIs": "Щарочиха",
+    "lat": 54.37437,
+    "lng": 27.307402,
+    "km": 4.9
+   },
+   {
+    "ru": "Новая Гута",
+    "be": "Новая Гута",
+    "en": "Novaja Huta",
+    "site": "novaja-huta",
+    "y1861": "77",
+    "asIs": "Новая Гута",
+    "lat": 54.38618,
+    "lng": 27.395162,
+    "km": 7.4
+   },
+   {
+    "ru": "Борки",
+    "be": "Боркі",
+    "en": "Borki",
+    "site": "borki-ilja",
+    "y1861": "16",
+    "asIs": "Борки",
+    "lat": 54.333371,
+    "lng": 27.341323,
+    "unsure": true,
+    "km": 9.8
+   },
+   {
+    "ru": "Любч",
+    "be": "Любч",
+    "en": "Lubč",
+    "site": "lubc",
+    "y1861": "23",
+    "asIs": "Любч",
+    "unsure": true
+   },
+   {
+    "ru": "Малевичи",
+    "be": "Малявічы",
+    "en": "Malavičy",
+    "site": "malavicy",
+    "y1861": "65",
+    "asIs": "Малевичи",
+    "lat": 54.416068,
+    "lng": 27.372793,
+    "km": 5.1
+   },
+   {
+    "ru": "Владыки",
+    "be": "Уладыкі",
+    "en": "Uładyki",
+    "site": "uladyki",
+    "y1861": "30",
+    "asIs": "Владыки",
+    "lat": 54.439743,
+    "lng": 27.38472,
+    "km": 6.4
+   },
+   {
+    "ru": "Пеньковка",
+    "be": "Пянькоўка",
+    "en": "Piańkoŭka",
+    "site": "piankouka",
+    "y1861": "7",
+    "asIs": "Пеньковка",
+    "lat": 54.446869,
+    "lng": 27.359095,
+    "km": 5.3
+   },
+   {
+    "ru": "Залесье",
+    "be": "Залессе",
+    "en": "Zalessie",
+    "site": "zalessie",
+    "y1861": "50",
+    "asIs": "Залесье",
+    "lat": 54.3988,
+    "lng": 27.343599,
+    "unsure": true,
+    "km": 3.8
+   },
+   {
+    "ru": "Борисовщина",
+    "be": "Барысаўшчына",
+    "en": "Barysaŭščyna",
+    "site": "barysauscyna-ilja",
+    "y1861": "11",
+    "asIs": "Борисовщина",
+    "lat": 54.40292,
+    "lng": 27.35828,
+    "km": 4.4
+   },
+   {
+    "ru": "Соколий Угол",
+    "be": "Соколій Угол",
+    "en": "Sokolij Uhoł",
+    "site": "sokolij-uhol",
+    "y1861": "18",
+    "asIs": "Соколий Угол",
+    "unsure": true
+   },
+   {
+    "ru": "Погребиско Поле",
+    "be": "Погрэбіско Поле",
+    "en": "Pohrebisko Pole",
+    "site": "pohrebisko-pole",
+    "y1861": "8",
+    "asIs": "Погребиско Поле",
+    "unsure": true
+   },
+   {
+    "ru": "Вензовщина",
+    "be": "Вензовшчына",
+    "en": "Vienzovščyna",
+    "site": "vienzovscyna",
+    "y1861": "1",
+    "asIs": "Вензовщина",
+    "unsure": true
+   },
+   {
+    "ru": "Остюковичи",
+    "be": "Асцюковічы",
+    "en": "Asciukovičy",
+    "site": "asciukovicy",
+    "y1861": "21",
+    "asIs": "Остюковичи",
+    "lat": 54.413829,
+    "lng": 27.242759,
+    "km": 3.3
+   },
+   {
+    "ru": "Понятычи",
+    "be": "Понятычы",
+    "en": "Poniatyčy",
+    "site": "poniatycy",
+    "y1861": "2",
+    "asIs": "Понятычи",
+    "unsure": true
+   },
+   {
+    "ru": "Селище",
+    "be": "Селішча",
+    "en": "Sielišča",
+    "site": "sielisca-ilja",
+    "y1861": "7",
+    "asIs": "Селище",
+    "lat": 54.358696,
+    "lng": 27.079144,
+    "unsure": true,
+    "km": 15.4
+   },
+   {
+    "ru": "Цырильянов",
+    "be": "Цырыльянов",
+    "en": "Cyryljanov",
+    "site": "cyryljanov",
+    "y1861": "1",
+    "asIs": "Цырильянов",
+    "unsure": true
+   },
+   {
+    "ru": "Левков",
+    "be": "Левков",
+    "en": "Levkov",
+    "site": "levkov",
+    "y1861": "17",
+    "asIs": "Левков",
+    "unsure": true
+   },
+   {
+    "ru": "Ляборьянов",
+    "be": "Ляборьянов",
+    "en": "Laborjanov",
+    "site": "laborjanov",
+    "y1861": "4",
+    "asIs": "Ляборьянов",
+    "unsure": true
+   },
+   {
+    "ru": "Винцентово",
+    "be": "Вінцэнтава",
+    "en": "Vincentava",
+    "site": "vincentava",
+    "y1861": "9",
+    "asIs": "Винцентово",
+    "lat": 54.368783,
+    "lng": 27.232267,
+    "unsure": true,
+    "km": 6.7
+   },
+   {
+    "ru": "Скобержец",
+    "be": "Скобержэц",
+    "en": "Skobieržec",
+    "site": "skobierzec",
+    "y1861": "4",
+    "asIs": "Скобержец",
+    "unsure": true
+   },
+   {
+    "ru": "Пагрибище",
+    "be": "Пагрыбішчэ",
+    "en": "Pahrybišče",
+    "site": "pahrybisce",
+    "y1861": "14",
+    "asIs": "Пагрибище",
+    "unsure": true
+   },
+   {
+    "ru": "Бобровка",
+    "be": "Баброўка",
+    "en": "Babroŭka",
+    "site": "babrouka",
+    "y1861": "7",
+    "asIs": "Бобровка",
+    "lat": 54.345767,
+    "lng": 27.303883,
+    "km": 8.0
+   },
+   {
+    "ru": "Ириново",
+    "be": "Ірыново",
+    "en": "Irynovo",
+    "site": "irynovo",
+    "y1861": "6",
+    "asIs": "Ириново",
+    "unsure": true
+   },
+   {
+    "ru": "Казимержово",
+    "be": "Казімержово",
+    "en": "Kazimieržovo",
+    "site": "kazimierzovo",
+    "y1861": "7",
+    "asIs": "Казимержово",
+    "unsure": true
+   },
+   {
+    "ru": "Ободовцы",
+    "be": "Абадоўцы",
+    "en": "Abadoŭcy",
+    "site": "abadoucy",
+    "y1861": "5",
+    "asIs": "Ободовцы",
+    "lat": 54.452677,
+    "lng": 27.285345,
+    "km": 4.0
+   },
+   {
+    "ru": "Старжинки",
+    "be": "Старжынкі",
+    "en": "Staržynki",
+    "site": "starzynki",
+    "y1861": "1",
+    "asIs": "Старжинки",
+    "unsure": true
+   },
+   {
+    "ru": "Антоново",
+    "be": "Антанова",
+    "en": "Antanova",
+    "site": "antanova",
+    "y1861": "3",
+    "asIs": "Антоново",
+    "lat": 54.399731,
+    "lng": 27.43329,
+    "km": 9.2
+   }
+  ]
+ }
+}

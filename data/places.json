@@ -1859,8 +1859,8 @@
   "listStats": {
    "year": "1894",
    "people": 7512,
-   "hh": 1059,
-   "places": 99
+   "hh": 185,
+   "places": 98
   }
  },
  {
@@ -1924,6 +1924,134 @@
     "en": "Church visitation"
    },
    "years": "1738"
+  }
+ },
+ {
+  "id": "dauhinava-kasciol",
+  "name": {
+   "ru": "Долгиново",
+   "be": "Даўгінава",
+   "en": "Daŭhinava"
+  },
+  "church": {
+   "ru": "Костёл Святого Станислава",
+   "be": "Касцёл Святога Станіслава",
+   "en": "Church of St Stanislaus"
+  },
+  "rite": "latin",
+  "lat": 54.646667,
+  "lng": 27.479722,
+  "coverage": 1,
+  "years": "1861",
+  "stats": null,
+  "icon": "img/dauhinava-kasciol-icon.webp",
+  "page": true,
+  "alt": "Долгиново Долгинов Даўгінава Daŭhinava Dauhinava Dołhinów Dolhinov костёл касцёл kościół прихожане исповедные Долгиновский костёл Станислава",
+  "selective": true,
+  "lists": [
+   "1861"
+  ],
+  "listStats": {
+   "year": "1861",
+   "people": 3282,
+   "hh": 408,
+   "places": 70
+  }
+ },
+ {
+  "id": "ilja-kasciol",
+  "name": {
+   "ru": "Илья",
+   "be": "Ілья",
+   "en": "Ilja"
+  },
+  "church": {
+   "ru": "Костёл Божией Матери Розария",
+   "be": "Касцёл Маці Божай Ружанцовай",
+   "en": "Church of Our Lady of the Rosary"
+  },
+  "rite": "latin",
+  "lat": 54.417428,
+  "lng": 27.294097,
+  "coverage": 1,
+  "years": "1861",
+  "stats": null,
+  "icon": "img/ilja-kasciol-icon.webp",
+  "page": true,
+  "alt": "Илья Ілья Ilja Ilia Ilya Вязынь костёл касцёл kościół прихожане исповедные Ильский костёл Розария",
+  "selective": true,
+  "lists": [
+   "1861"
+  ],
+  "listStats": {
+   "year": "1861",
+   "people": 1936,
+   "hh": 439,
+   "places": 100
+  }
+ },
+ {
+  "id": "kascianievicy-kasciol",
+  "name": {
+   "ru": "Костеневичи",
+   "be": "Касцяневічы",
+   "en": "Kascianievičy"
+  },
+  "church": {
+   "ru": "Костёл Непорочного зачатия",
+   "be": "Касцёл Беззаганнага Зачацця",
+   "en": "Church of the Immaculate Conception"
+  },
+  "rite": "latin",
+  "lat": 54.589936,
+  "lng": 27.206872,
+  "coverage": 1,
+  "years": "1861",
+  "stats": null,
+  "icon": "img/kascianievicy-kasciol-icon.webp",
+  "page": true,
+  "alt": "Костеневичи Касцяневічы Kascianievičy Kascianievicy Kościeniewicze Kostenevichi костёл касцёл kościół прихожане исповедные Костеневичский костёл",
+  "selective": true,
+  "lists": [
+   "1861"
+  ],
+  "listStats": {
+   "year": "1861",
+   "people": 2800,
+   "hh": 23,
+   "places": 56
+  }
+ },
+ {
+  "id": "kuraniec-kasciol",
+  "name": {
+   "ru": "Куренец",
+   "be": "Куранец",
+   "en": "Kuraniec"
+  },
+  "church": {
+   "ru": "Костёл Непорочного зачатия",
+   "be": "Касцёл Беззаганнага Зачацця",
+   "en": "Church of the Immaculate Conception"
+  },
+  "rite": "latin",
+  "lat": 54.555625,
+  "lng": 26.962917,
+  "coverage": 1,
+  "years": "1861",
+  "stats": null,
+  "icon": "img/kuraniec-kasciol-icon.webp",
+  "page": true,
+  "alt": "Куренец Куранец Kuraniec Kurzeniec Kurenets Вилейка костёл касцёл kościół прихожане исповедные Куренецкий костёл",
+  "selective": true,
+  "lists": [
+   "1861"
+  ],
+  "listStats": {
+   "year": "1861",
+   "people": 1163,
+   "hh": 252,
+   "places": 70
   }
  }
 ]

@@ -1,0 +1,23 @@
+{
+ "id": "tatarauscyna",
+ "name": {
+  "ru": "Татаровщина",
+  "be": "Татараўшчына",
+  "en": "Tataraŭščyna"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Татаровщина Татараўшчына Tataraŭščyna",
+ "docs": [],
+ "lat": 54.555664,
+ "lng": 27.069374,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

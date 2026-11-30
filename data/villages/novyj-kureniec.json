@@ -1,0 +1,23 @@
+{
+ "id": "novyj-kureniec",
+ "name": {
+  "ru": "Новый Куренец",
+  "be": "Новый Курэнец",
+  "en": "Novyj Kureniec"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kuraniec-kasciol",
+ "alt": "Новый Куренец Новый Курэнец Novyj Kureniec",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

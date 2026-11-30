@@ -1,0 +1,23 @@
+{
+ "id": "davydki",
+ "name": {
+  "ru": "Давыдки",
+  "be": "Давыдкі",
+  "en": "Davydki"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "kascianievicy-kasciol",
+ "alt": "Давыдки Давыдкі Davydki",
+ "docs": [],
+ "lat": 54.607368,
+ "lng": 27.19425,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

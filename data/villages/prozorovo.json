@@ -1,0 +1,23 @@
+{
+ "id": "prozorovo",
+ "name": {
+  "ru": "Прозорово",
+  "be": "Прозорово",
+  "en": "Prozorovo"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Прозорово Prozorovo",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

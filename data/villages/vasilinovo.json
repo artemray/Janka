@@ -1,0 +1,23 @@
+{
+ "id": "vasilinovo",
+ "name": {
+  "ru": "Василиново",
+  "be": "Васіліново",
+  "en": "Vasilinovo"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Василиново Васіліново Vasilinovo",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "kolany",
+ "name": {
+  "ru": "Коляны",
+  "be": "Коляны",
+  "en": "Kolany"
+ },
+ "kind": {
+  "ru": "корчма",
+  "be": "карчма",
+  "en": "inn"
+ },
+ "parish": "dauhinava-kasciol",
+ "alt": "Коляны Kolany корчма Коляны",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}

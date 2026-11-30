@@ -1,0 +1,23 @@
+{
+ "id": "biazvodnaje",
+ "name": {
+  "ru": "Безводное",
+  "be": "Бязводнае",
+  "en": "Biazvodnaje"
+ },
+ "kind": {
+  "ru": "место",
+  "be": "месца",
+  "en": "place"
+ },
+ "parish": "ilja-kasciol",
+ "alt": "Безводное Бязводнае Biazvodnaje",
+ "docs": [],
+ "lat": 54.46763,
+ "lng": 27.28927,
+ "region": {
+  "ru": "Вилейский уезд, Виленская губерния",
+  "be": "Вілейскі павет, Віленская губерня",
+  "en": "Vilejski district, Vilenskaja governorate"
+ }
+}
