@@ -399,7 +399,7 @@ function applyEdit(url, sheetName, recId, col, oldV, newV) {
 }
 
 function prices() {
-  const p = { month: 30, item: 60, edit: 1, review: 1 };
+  const p = { month: 240, item: 60, edit: 1, review: 1 };
   rows('Цены').forEach((r) => { const k = String(r[0]).trim(), v = Math.max(0, parseInt(r[1], 10) || 0);
     if (k === 'месяц') p.month = v; else if (k === 'храм или место') p.item = v; else if (k === 'за правку') p.edit = v; else if (k === 'за 10 разборов') p.review = v; });
   return p;

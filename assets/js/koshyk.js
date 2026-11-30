@@ -29,6 +29,9 @@ const S = {
   access: L3('Доступ', 'Доступ', 'Access'),
   allTill: (d) => L3(`ко всем записям — до ${d}`, `да ўсіх запісаў — да ${d}`, `to all records — until ${d}`),
   allNo: L3('ко всем записям — нет', 'да ўсіх запісаў — няма', 'to all records — none'),
+  /* пока записи не закрыты (window.JANKA_OPEN в firebase-config.js), доступ есть у всех */
+  allOpen: L3('ко всем записям — открыт всем, пока бесплатно', 'да ўсіх запісаў — адкрыты ўсім, пакуль бясплатна', 'to all records — open to everyone, free for now'),
+  openNote: L3('покупать пока не нужно', 'купляць пакуль не трэба', 'no need to buy yet'),
   items: L3('Открыты навсегда:', 'Адкрыты назаўсёды:', 'Unlocked for good:'),
   buyMonth: (p) => L3(`Месяц ко всем записям — ${money(p.month, 1)}`, `Месяц да ўсіх запісаў — ${money(p.month, 1)}`, `A month of access to all records — ${money(p.month, 1)}`),
   extend: L3('Продлить', 'Падоўжыць', 'Extend'),
@@ -178,6 +181,7 @@ function itemLink(w) {
   if (w[0] === 'u' || w[0] === 'w') return esc(nameOf(w));
   return `<a href="${w[0] === 'p' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(w.slice(2))}">${esc(nameOf(w))}</a>`;
 }
+const OPEN = () => window.JANKA_OPEN !== false;
 function draw(box, m) {
   const p = m.prices, need = p.month - m.balance;
   headCoins(m);
@@ -191,12 +195,12 @@ function draw(box, m) {
       ${(m.lands || []).some((x) => x[0] === 'w') ? `<dt>${esc(L3('Волость', 'Воласць', 'Volost'))}</dt><dd>${m.lands.filter((x) => x[0] === 'w').map(itemLink).join(', ')}</dd>` : ''}
       ${(m.lands || []).some((x) => x[0] === 'p' || x[0] === 'v') ? `<dt>${esc(sexOf(ctx.auth.currentUser) === 'f' ? L3('Дедичка в', 'Дзедзічка ў', 'Dziedziczka of') : S.landsT)}</dt><dd>${m.lands.filter((x) => x[0] === 'p' || x[0] === 'v').map(itemLink).join(', ')}</dd>` : ''}
       <dt>${esc(S.bal)}</dt><dd>${money(m.balance)}</dd>
-      <dt>${esc(S.access)}</dt><dd>${esc(m.all ? S.allTill(fmtD(m.all)) : S.allNo)}${m.items.length ? `<br>${esc(S.items)} ${m.items.map(itemLink).join(', ')}` : ''}</dd>
+      <dt>${esc(S.access)}</dt><dd>${esc(m.all ? S.allTill(fmtD(m.all)) : OPEN() ? S.allOpen : S.allNo)}${m.items.length ? `<br>${esc(S.items)} ${m.items.map(itemLink).join(', ')}` : ''}</dd>
       <dt>${esc(S.editsT)}</dt><dd class="nowrap">${esc(S.edits(m.edits))}</dd>
       ${m.reviewed || (m.lands && m.lands.length) ? `<dt>${esc(L3('Разобрано', 'Разабрана', 'Reviewed'))}</dt><dd><a href="admin.html#razbor">${m.reviewed | 0}</a> <span class="mem-none">· ${esc(L3('до следующего гроша', 'да наступнага гроша', 'to the next grosz'))} — ${10 - ((m.reviewed | 0) % 10)}</span></dd>` : ''}
     </dl>
     <p class="wal-offer">${esc(S.buyMonth(p))}</p>
-    <div class="acct-act wal-buy"><button type="button" class="btn-line" data-buy="month"${need > 0 ? ' disabled' : ''}>${esc(m.all ? S.extend : S.buy)}</button>${need > 0 ? `<span class="mem-none">${esc(S.short(money(need, 1)))}</span>` : ''}</div>
+    <div class="acct-act wal-buy"><button type="button" class="btn-line" data-buy="month"${need > 0 || OPEN() ? ' disabled' : ''}>${esc(m.all ? S.extend : S.buy)}</button>${OPEN() ? `<span class="mem-none">${esc(S.openNote)}</span>` : need > 0 ? `<span class="mem-none">${esc(S.short(money(need, 1)))}</span>` : ''}</div>
     <p class="wal-msg" role="status"></p>
     <p class="wal-offer wal-item">${esc(S.itemOffer(p))}<span>${esc(S.itemWhere)}</span></p>
     <p class="wal-sub">${esc(S.earnT)}</p>
