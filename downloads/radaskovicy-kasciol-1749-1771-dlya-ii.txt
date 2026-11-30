@@ -1,0 +1,965 @@
+# Радошковичи — римско-католический костёл Святой Троицы · Вилейский уезд
+# Индекс метрических записей 1749–1771. Проект «Янка | Janka».
+
+Как пользоваться: загрузите этот файл в Claude, ChatGPT или другой ИИ и задавайте вопросы,
+например: «Найди все браки жителей Бакшт».
+
+Что внутри: три таблицы в формате CSV (разделитель — запятая).
+- Крещения: дата (ГГГГ-ММ-ДД), пол (С — сын, Д — дочь), имя ребёнка, родители, фамилия как в книге,
+  деревня, восприемники (кумовья).
+- Браки: жених и невеста (М — молодой/ая, В — вдовец/вдова, Д — девица), откуда, свидетели.
+- Погребения: умерший, возраст, деревня.
+- «Лист»: номер дела и лист или кадр.
+- «(?)» — неуверенное чтение. Имена даны так, как в книге: по-польски, по-русски или в обеих формах.
+
+## Крещения
+№,Лист,Дата,Год,Пол,Имя ребёнка,Имя при миропомазании,Отец,Мать,Фамилия (как в книге),Деревня / откуда кумовья,Восприемник,Восприемница,Дата рождения
+1,209,1750-12-20,1750,М,Thomas,,Antoni Czartowicz,Nastasia,Czartowicz,Chocianowszczyzna,Casimirus Jurkiewicz,Rosalia Pilecka,
+2,210об,1752-08-11,1752,М,Laurentius,,Josephus Bielakowicz,Caecilia,Bielakowicz,civitas Radoszkowicze,Romanus Gilewski,Elisabetha Jumska?,
+
+## Браки
+№,Лист,Дата,Год,Жених,Отец жениха,Жених: М/В,Невеста,Отец невесты,Невеста: Д/В,Жених откуда,Невеста откуда,Свидетели
+1,207об,1749-11-09,1749,Paulus Jarsetel,,,Catharina Jarnowna,,,Derszniany,Derszniany,
+2,207об,1749-11,1749,Chwiedor Kozukowicz,,,Fruzyna Sosnowska,,,Uyczeniata?,Uyczeniata?,
+3,207об,1749-11,1749,Michael Szybaylik,,,Anna Wolska,,,Castello Radoszkowicze,Castello Radoszkowicze,
+4,207об,1749-11,1749,Antonius Taraszewski,,,Fruzyna Prószynska,,,Castello Radoszkowicze,Castello Radoszkowicze,
+5,207об,1749-11-16,1749,Gregorius Kulik,,,Helena Kulikowczowna,,,,,
+6,207об,1749-11-16,1749,Symon Maliszewski,,,Constantia Kasperowiczowna,,,Castello Radoszkowicze,Castello Radoszkowicze,
+7,207об,1749-11-16,1749,Stanislaus Jurkiewicz,,,Fruzyna Oranska,,,Castello Radoszkowicze,Castello Radoszkowicze,
+8,207об,1750,1750,Joannes Prytyka,,,Helena Kukwikowna,,,,,
+9,207об,1750-02-01,1750,Joannes Karolus Knynski?,,,Catharina Lichtapowna?,,,,,
+10,207об,1750-02-01,1750,Joannes Janka,,,Helena Mackowna,,,,,
+11,208,1750-02-01,1750,Dziemian Butkak?,,,Helena Piekarska,,,,,
+12,208,1750-02-01,1750,Martinus Zaleski,,,Zofia Daszkiewiczowna,,,Castello Radoszkowicze,Castello Radoszkowicze,
+13,208,1750-02-01,1750,Joannes Paszkiewicz,,,Marianna Wasilewna,,,,,
+14,208,1750-02-01,1750,Chwiedor Klonowski,,,Marianna Niewiadomska,,,,,
+15,208,1750-02-03,1750,Mathias Harasimowicz,,,Zuzanna Hrynkiewiczowna,,,,,
+16,208,1750-02-08,1750,Petrus Zyczyk,,,Agatha Mackiewiczowna,,,,,
+17,208,1750-02-08,1750,Stanislaus Czartoryski,,,Franciszka Pietraszkowna,,,,,
+18,208,1750-02-08,1750,Thomas Wolski,,,Catharina Dworowska,,,,,
+19,208,1750-02-08,1750,Stefanus Hatawaczonek?,,,Magdalena Mickiewiczowna,,,,,
+20,208об,1750-10,1750,MD Suszycki,,,MD Brygitta Nowodworska,,,,,
+21,208об,1750-10-22,1750,Mathias Mroz,,,Catharina Kasperowiczowna,,,Capitanowszczyzna?,Capitanowszczyzna?,
+22,208об,1750-11,1750,Casimirus Jaruk,,,Catharina Dowmecka,,,Putniki,Putniki,
+23,208об,1750-11,1750,Georgius Czurak,,,Catharina Holubowna,,,Piecziuli?,Piecziuli?,
+24,208об,1750-11-25,1750,Casimirus Zasiecienia?,,,Marianna Wasilowna,,,Manuily,Manuily,
+25,208об,1750-11-15,1750,Nicolaus Malinowski,,,Taciana Bujewska,,,Pieciul?,Pieciul?,
+26,208об,1750-11-26,1750,Thomas Kozanniewicz,,,Catharina Dworzecka,,,Putniki,Putniki,
+27,208об,1750-11,1750,Casimirus Narubnik,,,Agatha Hromowna,,,Castello Radoszkowicze,Castello Radoszkowicze,
+28,208об,1750-11,1750,Symon Harasimowicz,,,Regina Baiewszanka?,,,Bakszty,Bakszty,
+29,209,1750-11,1750,Casimirus Jaruk,,,Catharina Dworzecka,,,Putniki,Putniki,
+30,209,1750-11,1750,Antonius Ramaszkiewicz,,,Helena Rabuszczanka,,,Wołoki?,Wołoki?,
+31,209,1750-11,1750,Antonius Kraczkowski,,,Anna Rohaszuszanka?,,,Castello Rad.,Castello Rad.,
+32,209,1751-02-21,1751,Joannes Isiniewicz?,,,Audocia Horbaczowna,,,Łowczenicze?,Łowczenicze?,
+33,209,1751-02-21,1751,Adam Korowaj,,,Zofia Botundzianka?,,,Butniki/Putniki,Butniki/Putniki,
+34,209,1751-02-21,1751,Jacobus Stansiewicz,,,Catharina Kucowna,,,Kulbiczyna?,Kulbiczyna?,
+35,209,1751-02-21,1751,Michael Jaworowski,,,Marianna Pisarnkowna?,,,Castello Radoszkowicze,Castello Radoszkowicze,
+36,209,1751-01-17,1751,Jerzy Kozak,,,Fruzyna Dworzecka,,,,,
+37,209об,1751-02-19,1751,Constantinus Wierzbicki (paroch. Krasnoe Sioło),,,Anna Hrigucka?,,,,,
+38,209об,1751-02-19,1751,Mikołaj Lencewski?,,,Catharina Ruckowna?,,,,,
+39,209об,1751-02-19,1751,Symon Sienkiewicz,,,Marianna Hromowna,,,Castello Radoszkowicze,Castello Radoszkowicze,
+40,209об,1751-02-19,1751,"Daniel Szkiar (Olechnowicze, par. Krasnosielsk)",,,Magdalena Bialowsowna,,,Wołoki,Wołoki,
+41,209об,1751-02-21,1751,Stanislaus Korwadowski?,,,Catharina Maciucicha,,,,,
+42,209об,1751-02-21,1751,Basylius Walentij?,,,Anna Barnadinowka?,,,Putniki,Putniki,
+43,209об,1751-10-28(?),1751,Athanasius Butkak,,,Magdalena Hromowna,,,,,Gawryła Pucinkiewicz
+44,210,1751-10-24,1751,Dominus Carolus Hrzatkowski?,,,"Magnifica Rosalia Hordziewiczowna, virgo «ex ... Smolensk.»",,,,,
+45,210,1751-10-24,1751,Georgius Kluski?,,,Marianna Krzywonosowna,,,,,
+46,210,1751-10,1751,Georgius Kozankiewicz,,,Rosa Jaworszowna,,,,,
+47,210,1751-10-19,1751,Joannes Kui?,,,Agatha Laszkowska,,,,,
+48,210,1751-10-19,1751,Georgius Kabuszka,,,Alexandra Stankiewiczowna,,,,,
+49,210,1751-10-19,1751,Joannes Hołowacz,,,Anastasia Kunicka,,,,,
+50,210,1751-10-19,1751,Petrus Leszczynski,,,Marianna Krassowska,,,,,
+51,210,1751-10,1751,Jarmoł Zaboś?,,,Cunegunda Maciaszanka,,,,,
+52,210,1751-10-21,1751,Dominus Josephus Janowski,,,Anna Kukielowna,,,,,
+53,210,1751-10-21,1751,Mathias Kulina,,,Marianna Kucharczykowna,,,,,
+54,210,1751-10-25,1751,Dominus Petrus Dombrowski,,,Marianna Andryssowa,,В,,,Casimirus Jurkiewicz
+55,210об,1752-01,1752,Georgius Jaruk (Wołoki),,,Marianna Kapitowna (Putniki),,,Wołoki / Putniki,Wołoki / Putniki,
+56,210об,1752-01-30,1752,Adamus Zabłocki,,,Magdalena Hrynowna,,,Nowydwor,Nowydwor,
+57,210об,1752-05-01,1752,Symonus Wus?,,,Catharina Bernadynowna,,,Putniki,Putniki,
+58,210об,1752-05-01,1752,Symon Bernowicz,,,Anastasia Mikuliczowna,,,Daszki?,Daszki?,
+59,210об,1752-05-01,1752,Dominus Dominicus Pietraszko,,В,Antonina Urtowska,,В,,,
+60,210об,1752-07-22,1752,... Strachonowicz,,В,Constantia Maliszewska,,В,Castello Radoszkowicze,Castello Radoszkowicze,
+61,210об,1752-10-20,1752,Nicolaus Szurpa,,,Anastasia Wujowna?,,,Nowydwor,Nowydwor,
+62,211,1752-11-05,1752,Symon Kołokowski? Zmigowski?,,,Anna Finkowna,,,,,
+63,211,1752-11-05,1752,Maciej Kabuszko,,,Dorota Zirukowna?,,,,,
+64,211,1752-11-12,1752,Symon Stanowski z Putnikow,,,Zophia Buzowska,,,Putniki,Putniki,
+65,211,1752-11-12,1752,Michael Konarzeyczyk? z Putnikow,,,Anna Pinkowna,,,Putniki,Putniki,
+66,211,1752-11-12,1752,Michael Niedzwiecki z Udry?,,,Marianna Holisowna,,,,,
+67,211,1753-01-14,1753,Grzegorz Stupkiewicz,,,Anna Harbaczewska,,,,,
+68,211,1753-02-04,1753,Piotr Bielawka,,,Frusina Hołubowna,,,Sycewicze?,Sycewicze?,
+69,211,1753-02,1753,Josephus Pisaronek,,,Anna Sadowska,,,civitas Radoszkowicze,civitas Radoszkowicze,
+70,211,1753-02,1753,Adam Hołowecki,,,Magdalena Zebrowska,,,,,
+71,211об,1753-02-11,1753,Ludovicus Bachmatowicz,,,Clara Szatuszczanka,,,,,
+72,211об,1753-02-18,1753,Paulus Czarniawski,,,Marianna Hołubowna,,,,,
+73,211об,1753-09-21,1753,Michael Zucznowicz (Utkowszczyzna?),,,Anastasia Dworecka (Putniki),,,Putniki,Putniki,Laurentius Popko (Wiazynia); Casimirus Dworecki
+74,211об,1753-10-14,1753,Simon Dąbrowski,,,Barbara Luchowska,,,Castello Radoszkowicze,Castello Radoszkowicze,Joannes Ulski; Michael Uzance
+75,211об,1753-10-05,1753,Petrus Barawy,,,Anna Szymkowna,,,Hłowacze?,Hłowacze?,Petrus Krasonek; Petrus Barawy
+76,211об,1753-10-17,1753,Ignatius Kucz? (Szycewicze),,,Catharina Harbaczowna (Buchi?),,,Bucki?,Bucki?,Joannes Kulinsza
+77,211об,1753-10,1753,Michael Smotonski (Szycewicze),,,Anna Czopukowna (Łowczewicze),,,Bakszty,Bakszty,Gregorius Kulik ex oppido Bakszty; Anna Kulikowna (Buchi)
+78,211об,1753-10-18,1753,Ignatius Wolski (Chocinszcze?),,,Ewa Pieslakowna (Buchi),,,,,Antonius Zmieczorowski
+79,212,1753-10,1753,Josephus Dziaduk (Zuków?),,,Agatha Leszczewiczowa (Hryniow?),,,,,Nicolaus Sowa?; Adamus Kak? (Kosarzow?)
+80,212,1753-10,1753,Mathias Tkacz (Powiazyn),,,Magdalena Pierukowna,,,Powiazyn,Powiazyn,Antoni Butach; Joannes Bohdanowski
+81,212,1753-10-19,1753,Stephanus Szybaylik (Wołoki),,,Dorotha Chotkiewiczowna (Castello Rad.),,,Wołoki,Wołoki,Joannes Fiedorowicz; Antonius Wolski
+82,212,1753-10-25,1753,Jan Andrzejczyk?,,,Agatha Horawska,,,Castello Rad.,Castello Rad.,Simon Uchowski
+83,212,1753-10,1753,Bartolomey ...,,,Agata Szczesna?,,,Castello Rad.,Castello Rad.,
+84,212,1753-10,1753,Petrus Kasperowicz,,,Marianna Maliszewska,,,Radoszkowicze,Radoszkowicze,
+85,212,1753-10,1753,Lucas Sawicki?,,,Anna Kaszewska z Gesiewow?,,,,,
+86,212,1753-10,1753,Nicolaus Harasimowicz z Wołok,,,Anastazya Derbekowna? z Wołok,,,Wołoki,Wołoki,
+87,212,1753-10-29,1753,Andreas Kolesnik z Worony (par. Woronensis),,,Catharina Pieronowiczowa z Buchow,,,Bucki,Bucki,
+88,212,1754-01-06,1754,MD Antonius Woronicz,,,MD Angiela Pawlikowska,,,,,Christophorus Woronicz; Baltromowicz
+89,212,1754-01-27,1754,GD Matheus Kowalewski (par. Hajna?),,,SD Marianna Zgilewska (par. Radoszk.),,,,,Simon Girulski; Joannes Woronowicz; Anna Woronowiczowa
+90,212,1754-01-28,1754,MD Antonius Rusiecki,,,MD Marianna Kuchczinska,,,,,
+91,212об,1754-02-03,1754,Josephus Niemcewicz,,,Agatha Zawadzka,,,civitas Radoszkowicze,civitas Radoszkowicze,Martinus Zaleski; Gregorius Niemcewicz; Agapia Niemcewiczowa
+92,212об,1754-02-03,1754,Nicolaus Zielinski,,,Agatha Daszkowna,,,Daszkow,Daszkow,Joannes Jakimowicz; Josephus Daszko; Zophia Daszkiewiczowa
+93,212об,1754-02-03,1754,Jacobus Tsarutka?,,,Alexandra Rabuszkowna,,,Wołoki,Wołoki,Michael Narubin (Wołoki); Georgius Talecuta (Wazgir?); Regina Tatarnina
+94,212об,1754-02-10,1754,Michael Mackiewicz,,,Marianna Chwienkowna,,,Pieciul?,Pieciul?,Joannes Specyan; Georgius Rudz (Sycewicze)
+95,212об,1754-02-10,1754,Nicolaus Karenga,,,Sophia Gawrykowna,,,civitas Radoszkowicze,civitas Radoszkowicze,Joannes Jedsowicz; Casimirus Atrachimowicz
+96,212об,1754-02-10,1754,Josephus Zawecki?,,,Sophia Romowna,,,Bakszty,Bakszty,Franciscus Rudz; Joannes Rudz (Sycewicze)
+97,212об,1754-02-10,1754,Laurentius Kononczyk z Kryczyna?,,,Agatha z Hłuszan,,,,,Theophilus Bodanowicz; Benedictus Wołczak (Kayzenia?)
+98,212об,1754-02-17,1754,Gregorius Toronsza,,,Marianna Lotyszowna,,,Mytrocizny?,Mytrocizny?,Ignatius & Jacobus Toronsza
+99,212об,1754-02-24,1754,Martinus Harasimowicz,,,Constantia Poleszukowna,,,Nowy Dwor,Nowy Dwor,
+100,213,1754-02,1754,Gregorius Kaucula?,,,Agnes Zabłocka,,,Nowy Dwor,Nowy Dwor,Casparus Brestawiec; Adamus Zabłocki
+101,213,1754-04(?),1754,Generosus Michael Weys (Porucznik),,,Rosa Gaszkasz? (Podstolanka Brasławska),,,Łowczewicze,Łowczewicze,Weys
+102,213,1754-05-05,1754,Josephus Bytoszka?,,,Lydia? Hołakiewiczowna,,,,,
+103,213,1754-05,1754,Petrus Harwacz (Łowczewicze),,,Helena Stucha (Baturzyn),,,,,Antonius Stupak; Basilius Harbacz
+104,213,1754-07-14,1754,Thomas Kunicki,,,Marianna Jarukowna (Powiazyn),,,Powiazyn,Powiazyn,Joannes Turomsza (Podroperzyna?)
+105,213,1754-07,1754,Alexander Kakoc (Hłuszany),,,Constantia Klujowna (Jarmaków?),,,Bakszty,Bakszty,Simon Kutakowicz (Hłuszany); Andreas Kakoc ex pago Bakszty
+106,213,1754-07,1754,Georgius Stasiewicz (Wołoki),,,... Feratata? (Wazgir),,,Wołoki,Wołoki,
+107,213об,1754-08,1754,Abrahamus Hrudzinski,,,Anastasia Liewinowa,,,Lenczewicze?,Lenczewicze?,
+108,213об,1754-08,1754,Simon Potaneyko? (Sachow?),,,Catharina Czurakowa (Pieciule),,,Pieciule,Pieciule,Josephus Kotafay?; Marianna Czurakowa
+109,213об,1754-10,1754,Franciscus Kucki?,,,Anna Barkowska,,,,,Vladislaus Janowski (Bucki); Antonius Barkowski (Luczowszczyzna; par. Krasnosiel.)
+110,213об,1754-10-20,1754,Nobilis Georgius Dratowski?,,,Janowska,,,,,Michael Kaszyc; Stephanus Oleszkiewicz
+111,213об,1754-10,1754,Dmitrok Hrona?,,,Catharina Kudeszowa,,В,,,Leo Hryniewicz; Michael Juszkiewicz
+112,213об,1754-10,1754,...,,,... Derewiczowna,,,,,Marko Leszczynski; Simon Kulbinowicz
+113,213об,1754-10-24,1754,Josephus Szachno,,,Theresa ...,,,,,Georgius Nowodworski
+114,213об,1754-11-05,1754,Romanus Andryszczyk?,,,Agata Anuszkiewiczowna,,,,,Martinus Zalewski; Joannes Andrijanczyk
+115,213об,1754-11,1754,Hieronimus Kolodziej?,,,Marianna Kowerska,,,civitas Radoszkowicze,civitas Radoszkowicze,...; Joannes Kozakiewicz
+116,214,1754-11-16,1754,Mikołaj Manella?,,,Sophia Kołłowna?,,,Huja?,Huja?,Michael Kutakowicz; Antonius Macula
+117,214,1754-11,1754,Thomas Chwiszko?,,,Anna Kutakowiczowna,,,Huja?,Huja?,Josephus Wojcik; Simon Hłopowicz
+118,214,1754-11,1754,Romanus Andryanczyk,,,Agata Anuszkiewiczowna,,,civitas Rad.,civitas Rad.,Martinus Zaleski; Joannes Andryanczyk
+119,214,1754-11-17,1754,Casimirus Jurewicz,,,Agata Dulkiewiczowna,,,civitas Rad.,civitas Rad.,Laurentius Oleszkiewicz; Anna Lichodziejczyk
+120,214,1754-11,1754,Matheus Kozaniewicz,,,Ursula Stankiewiczowna,,,civitas Rad.,civitas Rad.,Petrus Kiedewicz; Josephus Bildziukiewicz
+121,214,1754-11,1754,Georgius Cynowski,,,Anna Hlachowna?,,,civitas Rad.,civitas Rad.,Joannes Chwiedorowicz; Josephus Bildziukiewicz
+122,214,1754-11,1754,Fabianus Jaruk,,,Barbara Kunicka,,,Powiazyn,Powiazyn,... Czytar; Antonius Kunicki
+123,214,1754-11,1754,Franciscus Białosz,,,Anastasia Dworzecka,,,Wołoki,Wołoki,Georgius Prakup?; Daniel Mimier
+124,214,1754-11,1754,Andreas Dalczewski,,,Magdalena Basilowna,,,Sledzieniewicze?,Sledzieniewicze?,Stephanus Basylewicz; Georgius Boryssowicz
+125,214об,1754-11,1754,Hieronimus Juskiewicz,,,Marianna Mleczkowna,,,Pieciul,Pieciul,Nicolaus Mleczko; Martianus Leszkiewicz
+126,214об,1754-11,1754,Georgius Rabuszko,,,Catharina Szłydzianka?,,,Chryczyniata?,Chryczyniata?,... Pietranowicz; Andreas Kuciewicz
+127,214об,1754-11,1754,Daniel Kosal?,,,Magdalena Romaszkiewiczowna,,,z Dubrowy,z Dubrowy,Gabriel Stefanowicz; Constantinus Romanczyk
+128,214об,1754-11-24,1754,Petrus Zienkiewicz,,,Apolonia Szeyderowa,,,Migowka?,Migowka?,Stanislaus Hołubowicz; Joannes Buczkiewicz
+129,214об,1754-11,1754,Andreas Jarmołowicz,,,Apolonia Kunicka,,,Powiazyn,Powiazyn,Joannes Tkacz; Matheus Tkacz
+130,214об,1754-11,1754,Hieronimus Sluszkiewicz,,,Marianna,,,Pieciul,Pieciul,Nicolaus Mleczko; Marcus Leszczynski
+131,214об,1755-01-19,1755,Josephus Baron,,,Marianna Harasimowiczowna,,,civitas Rad.,civitas Rad.,Matheus Jurkiewicz; Joannes Szczasny?
+132,214об,1755-01-24,1755,Jacobus Hołubowicz,,,Magdalena Szczepanczukowna,,,Migowka,Migowka,Stanislaus Hołubowicz
+133,214об,1755-02,1755,Franciscus Rabuszko,,,Regina Staszowska,,,Wołoki,Wołoki,Jacobus Rabuszko z Wołok
+134,214об,1755-02,1755,Paulus Siwicki?,,,Anna Hołubowna,,,Sycewicze,Sycewicze,Conradus z Sycewicz
+135,214об,1755-02,1755,Michael Hurman,,,Marianna Wolska,,,,,Petrus Hurman
+136,214об,1755-02,1755,Florianus Kucko?,,,Marianna Kukielowna?,,,Bucki,Bucki,Florianus Pluwaka; Antonius Borski z Buczek
+137,215,1755-05-14,1755,Leo Dziemianowicz,,,Anastasia Krzywonosowna?,,,Hołowacze,Hołowacze,Petrus Kromsza; Joannes Kromsza; Nicolaus Szymkiewicz
+138,215,1755-05-20,1755,Michael Pieciorski,,,Catharina Wilska,,В,Castello Rad.,Castello Rad.,Andreas Kayski; Stephanus Oleszkiewicz
+139,215,1755-05-25,1755,Theodorus Harasimowicz (Hałany?),,,Cecilia Jargowska (Kozikowo?),,,,,Petrus Trasewicz; Jacobus Jatkowicz (Bucki)
+140,215,1755-05,1755,Casimirus Kozłowski (Zabicze?),,,Marianna Jurkiewiczowna,,,,,Simon Rodkiewicz (Trusewicze); Bartholomeus Harbanowicz (Panysze?)
+141,215,1755-06-13,1755,Josephus Anuszkiewicz (Castello Rakow),,,Rosalia Rudkowska (Castello Rad.),,В,,,Joannes Fiedorowicz; Dominicus & ... Anuszkiewicz (Rakow)
+142,215,1755-06-22,1755,Samuel Ostrowiany? (Szerszuny),,,Catharina Butakowna (Powiazyn),,,,,Thomas Szymkiewicz (Pieckiewicze?); Mathias Tausiewicz (Szerszuny)
+143,215,1755-06-22,1755,Michael Jaluwicz? (Łowczewicze),,,Anna Isakiewiczowna? (Pieszczany?),,,,,Andreas Piotruwicz (Linowszczyzna); Michael Bałasz
+144,215об,1755-07-27,1755,Joannes Zaboronek ex Villa Bakszty,,,Alexia Dzie(n)kowa? Praszkowicze? ex Villa Buczki,,В,Bakszty,Bakszty,David Harasko ex Bakszty oppido capitulari; Matheus Smatonski ex Bakszty; Michael Smatonski
+145,215об,1755-07,1755,Vincentius Oranski,,,Constantia Narubniowa,,,Castello Rad.,Castello Rad.,Casimirus Rusak; Joannes Prymak
+146,215об,1755-07,1755,Simon Piotrowicz (Woytele?),,,Justina Bolachowa (Powiazyn),,,Woytele,Woytele,Leo Noszko; Jacobus Berak
+147,215об,1755-08,1755,Martinus Darowicz,,,Anastasia Bernardynowa,,,Putniki,Putniki,Simon Kosits?; Joannes Szapszewicz
+148,215об,1755-08,1755,Stanislaus Dworecki,,,Appolonia Osipowna,,,Putniki,Putniki,Simon Jalicki?; Casimirus Kuntz?
+149,215об,1755-11-09,1755,Gabriel Lucewicz,,,Agatha Chwienkowna (Huja),,,Huja,Huja,Petrus Kosacz; Basilius Lucewicz (Szadrowszczyzna?)
+150,215об,1755-11,1755,Petrus Specyan,,,Marta Stasielewiczowna ex Villa Bakszty,,,Bakszty,Bakszty,Marcus Specian; Mathias Specyan ex Bakszty
+151,216,1755-11,1755,Pachomius Rak,,,Justina Manczykowna?,,,Kosarzow?,Kosarzow?,Josephus Dziaduk; ... Kołontay
+152,216,1755-11-16,1755,Joannes Dziemicz,,,Marianna Dyditowna,,,Powiazyn,Powiazyn,Antonius Kozikowicz; Adamus Juncewicz z Hrynicz
+153,216,1755-11,1755,Nicolaus Kulikowicz,,,Magdalena Klujnowna,,,Huja,Huja,Joannes Kulik; Romanus Niesiarowicz z Lisicy
+154,216,1755-11,1755,Petrus Hapukiewicz?,,,Catharina Mleczkowna,,,Pieciul,Pieciul,Marcus & Nicolaus Leszczynski
+155,216,1755-11,1755,Matheus Sawicki,,,Rosalia Janowska,,,Zadorza?,Zadorza?,Carolus Kaszyc; Michael Chodasewicz z Domaszow
+156,216,1755-11-17,1755,Joannes Grecz,,,Anna Butachowna,,,Sołochnowicze,Sołochnowicze,Mathias Grecz
+157,216,1755-11-09,1755,"Ill. Mag. Stephanus Romer, vojski Trocki",,,"Barbara Wodzinska?/Wołodkowiczowna, capitanea Hajnensis (в Минске, у иезуитов)",,,,,
+158,216,1755-11-23,1755,D. Martinus Tomkowicz,,,D. Anna Plewakowna,,,Radoszk.,Radoszk.,Antonius Zmieczorowski; Thadeus Ucero z Buczek
+159,216,1755-11,1755,Michael Chomicki?,,,Agatha Leszczynska z Pieciul,,,,,Franciscus Daszkiewicz; Simon Baranowski z Daszkow
+160,216,1755-11,1755,Franciscus Karpowicz,,,Helena Narubniowa z Mira?,,,,,Georgius Nowicki?; Georgius Stanisławowicz z Wierzniewicz?
+161,216об,1755-11,1755,Martinus Kozłowski?,,,Marianna Giermałowna,,,Nowydwor,Nowydwor,Andreas Zydanowicz; Teodorus Kranczan? z Hryniow
+162,216об,1756-01-27,1756,"MD Thadeus Karp, cześnik upicki",,,MD Marianna Dulicka,,В,,,Stephanus Plewako
+163,216об,1756-02-01,1756,GD Petrus Telecki,,,Helena Górska,,,,,
+164,216об,1756-02-01,1756,Michael Hluch?,,В,Eufrosina Łaszkiewiczowna,,,,,
+165,216об,1756-02-01,1756,Leo Choroszko,,,Zofia Hołubowiczowna,,,,,Josephus Hołubowicz
+166,216об,1756-02-01,1756,Spiridon Horbacz,,,Catharina Szczesna,,В,,,Martinus Strachonowicz
+167,216об,1756-02-04,1756,Josephus Bildziukiewicz,,,Ursula Kotarowiczowna,,,,,Franciscus Bildziukiewicz; Casimirus Kotarowicz; Joannes Turewski
+168,216об,1756-02,1756,Paulus Hrybucki?,,,Zofia Daszkowna,,,,,Leo & Simon Jurkiewicz; Anna Daszkowna
+169,216об,1756-02-15,1756,Simon Koscieusz?,,,Brigida Malinowska,,,,,Stephanus Pożnowski; Philippus Zahira
+170,216об,1756-02-29,1756,Stanislaus Hubler? z Wasiutkowa,,,Christina Strakowna z Woyciechowszczyzny,,,,,Theodorus Baranczuk; Catharina Bielanowiczowna; Nicolaus Abramowicz
+171,217,1756-05,1756,Andreas Wa... (Nowydwor),,,Marianna Labecowna (Kassary?),,,Nowydwor,Nowydwor,Gasparus Mamczycz
+172,217,1756-05,1756,Joannes Jaruk (Powiazyn),,В,Catharina Wolska (Putniki),,В,Powiazyn/Putniki,Powiazyn/Putniki,Antonius Jaruk; Mathias Kobylska
+173,217,1756-05-09,1756,GD Stanislaus Oleszkiewicz,,В,Marianna Lozarska?,,,,,Dominicus Romankiewicz; Michael Janowski
+174,217,1756-05-09,1756,Thomas Kwaczonek,,В,...,,В,,,Antonius Kozłowski; Isidorus Macuta
+175,217,1756-05-17,1756,Romanus Meyer,,В,Zofia Opoczyna,,В,,,Stanislaus Uluy?; Michael Dzyndowicz?
+176,217,1756-06-11,1756,Petrus Łabysz,,,Marianna Maciejanka,,,,,Stephanus Dobecki; Theodorus Cwiko
+177,217,1756-06-29,1756,Jacobus Sasiłowski?,,,Marianna Fiedorowiczowna,,,,,Josephus Kaber; Georgius Fiedorowicz
+178,217,1756-07-23,1756,Adamus Hrudzinko (Heszczany?),,В,Theodora Harbarowna,,,,,Andreas Petkiewicz; Andreas Grudzinka
+179,217,1756-08-01,1756,Mathias Wysocki,,,Eva Dworzecka,,,,,Stanislaus Korwadowski; Leo Klementowicz
+180,217,1756-08-22,1756,Michael Niedzwiecki,,В,Catharina Atrasimowiczowna,,,,,Georgius Cynowski; Jacobus Maliszewski
+181,217,1756-08,1756,BGD Laurentius Kuziel?,,,GD Anastasia Michałowska,,,,,Antonius Suszycki
+182,217об,1756-10,1756,Nicolaus Szostak (Nowydwor),,В,Agatha Polaszukowna (Hołowacze),,,,,Gasparus Brastawiec; Josephus Polaszuk
+183,217об,1756-11-14,1756,Theodorus Kawiaka? (Nowydwor),,,Theodora Polaszukowna (Hołowacze),,,,,Gasparus Brastawiec; Laurentius Kieko
+184,217об,1756-11-14,1756,Ignatius? Krzywonos (Zbarowicze?),,,Eufrozina Prykacianka (Wołoki),,,,,Alexander Krzywonos; Michael Rabuszko
+185,217об,1756-11-14,1756,Jacobus Hołubowicz (Migowka),,В,Marianna Bujewska (Pieciul),,,,,Stanislaus Hołubowicz; Leo Szaciłowski
+186,217об,1756-11-14,1756,Sebastianus Choroszko ex pago Bakszty,,,Dorotha Daszkowna ex pago Daszki,,,Bakszty,Bakszty,Joannes Choroszko ex Bakszty; Leo Choroszko ex Bakszty
+187,217об,1756-11-14,1756,Basilius Kotkowski (Pietrysze?),,,Anna Laduszanka? (Hłuszany),,,,,Matheus Jeraszewicz (Winnyce?); Bartholomeus Wierzbicki
+188,217об,1756-11-21,1756,Josephus Kozaniewicz,,,Brigida Lisiewska,,,Castello Rad.,Castello Rad.,Joannes Harasimowicz; Laurentius Kołtda
+189,217об,1756-11-21,1756,Simon Brzozowski,,,Rosalia Sienkiewiczowna,,,Castello Rad.,Castello Rad.,Simon Dulewski; Franciscus Bildziukiewicz
+190,218,1756-11,1756,Nicolaus Zugar,,,Agatha Romowna,,,Castello Rad.,Castello Rad.,Martinus Zaleski; Michael Kozaniewicz
+191,218,1756-11,1756,Franciscus Jurkiewicz,,,Anna Szelagowska,,,Castello Rad.,Castello Rad.,Joannes Szczasny; Matheus ...
+192,218,1756-11,1756,Clemens Sokol (Zuki?),,,Marianna Paszkowska z Hryniow,,,,,Georgius Oleszkiewicz; Adalbertus Dziaduk
+193,218,1756-11,1756,Joannes Tonajewski (Szczaki?),,,Anna Szczasnowna,,,,,Joannes & Michael Tonajewski
+194,218,1757-01,1757,Joannes Zieniewicz (Buchi),,,Catharina Szczasnowna,,,Bucki,Bucki,Chrysostomus Bartkowicz; Nicolaus Cimoszkiewicz
+195,218,1757-01-30,1757,Bartholomeus Zawadzki,,,Anna Basecna?,,,Castello Rad.,Castello Rad.,Andreas Kayski; Josephus Niemcewicz
+196,218,1757-01-30,1757,Michael Bachan (par. Krasnosiel.),,,Catharina Szczasna,,В,Castello Rad.,Castello Rad.,Antonius Jozefowicz; Joannes Szczasny
+197,218,1757-02-06,1757,GD Carolus Kukiel,,,Magdalena Tomkowiczowna,,,,,Antonius Suszycki; Michael & Antonius Hrzatkowski
+198,218об,1757-02,1757,Matheus Niemcewicz,,,Catharina Kotakowiczowna,,,Castello Rad.,Castello Rad.,Martinus Zaleski; Antonius Kadkowski
+199,218об,1757-02,1757,Jacobus Kosiło,,,Marianna Dworzecka,,,,,Alexander Siwicki; Simon Kosiło
+200,218об,1757-02,1757,Stephanus Morawski,,,Catharina Burcowna,,,,,Mathias Bielski; Nicolaus Karoga
+201,218об,1757-02,1757,Michael Łozowski,,,Agatha Karczowna?,,,,,Elias Łozowski?; Samuel Casimirus Łazurewicz
+202,218об,1757-02-01,1757,"GD Thomas Ciechanowicz, krajczy smoleński,",,В,"GD Anna Pawlikowska, capitanea Ochotnicensis",,,,,Michael Dyszlewicz; Thadeus Karp; Barbara Swietorzecka
+203,218об,1757-02-12,1757,Antonius Samuszkiewicz,,В,Elisabetha Hołubowiczowna,,,Migowka,Migowka,Daniel Szkir; Stanislaus Hołubowicz
+204,218об,1757-02,1757,Athanasius Urbanowicz (Girewicze?),,,Helena Leszczynska (Pieciul),,,,,Damianus Wieremiejczyk; Marcus Leszczynski
+205,219,1757-05,1757,Antonius Harbacz (Łowczewicze),,,Magdalena Piotrowska,,,,,Mathias Laskowicz (Buczki); Petrus Harbacz
+206,219,1757-05-22,1757,Stanislaus Niesiarowicz,,В,Agatha Prytykowa (Hryczeniata?),,В,Putniki?,Putniki?,Stephanus Kosiło; Antonius Joskowicz
+207,219,1757-06-26,1757,Stanislaus Wolski,,,Anna Bildziukiewiczowna,,,Castello Rad.,Castello Rad.,Mathias Bielski; Franciscus Bildziukiewicz; Michael Wolski
+208,219,1757-08-01,1757,Joannes Macuta,,,Anastasia Filanowna,,,Aula Huja,Aula Huja,Nicolaus Ancyperowicz (Hłuszany)
+209,219,1757-08-28,1757,Alexander Pawłowski,,,Anna ...,,,Aula Huja,Aula Huja,Joannes Zwirski z Słobody; Romanus Adamowicz
+210,219,1757-10-31,1757,Levi? Mielaszuk (Hranicze?),,,Anna Kunicka (Powiazyn),,,Powiazyn,Powiazyn,Joannes Patubiszek (Pieciul); Martinus Kunicki
+211,219,1757-11-06,1757,Laurentius Konik,,,Agatha Kuźmicówna?,,,Castello Rad.,Castello Rad.,Josephus Zawadzki; Nicolaus Zugar
+212,219об,1757-11,1757,Laurentius Chwiedko? (Huja),,,Anastasya Filipowiczowna (Rogowy?),,,Huja,Huja,Antonius Kozłowski; Simon Kutanowicz
+213,219об,1757-11,1757,Martinus Rybczyk (Hranicze?),,,Marianna Dworecka (Putniki),,,Putniki,Putniki,Michael Wus; Nicolaus Filipowicz
+214,219об,1757-10-13,1757,Georgius Kacz (Sycewicze),,,Matrona Harbaczowna (Łowczewicze),,,,,Joannes Kulina; Paulus Kus?
+215,219об,1757-10-13,1757,Theodorus Oleszkiewicz (Hrynie?),,,Anna Szymkowna (Hołowacze),,,,,Petrus Paszkowski; Josephus Troszkiewicz
+216,219об,1757-10-13,1757,Josephus Laworowicz? (Pieciul),,,Anna Batasewiczowna (Daszki),,,Daszki,Daszki,Martinus Darwinczyk; Adamus Radziewicz
+217,219об,1757-10-22,1757,"Andreas Kosciuk (Gierwiele, par. Rakow)",,В,Constantia Juditowiczowa (Wangity?),,В,,,Petrus Cieszuk; Antonius Romaszkiewicz
+218,220,1758-01,1758,Simon Jabłonski,,,Eudocia Łozowska,,,Bachmatowka?,Bachmatowka?,Franciscus Hasiulewicz?; Conradus Malinowski
+219,220,1758-01-29,1758,Constantinus Jaruk,,,Anna Tkaczowna,,,Wołoki,Wołoki,Georgius Bujewski (Pieciul)
+220,220,1758-02-06,1758,Nicolaus Karega,,В,Anna Kohaczewska,,В,Radoszk.,Radoszk.,Joannes Lichodziejczyk; Joannes Jenczewski
+221,220,1758-04-16,1758,GD Dominicus Pietraszko,,В,Catharina Tomkowiczowna,,,Kaszyna?,Kaszyna?,Carolus Bachmatowicz
+222,220,1758-06-01,1758,"Simon Michałonek, ritus Graeci, (Szybki?)",,В,Magdalena Ujowska,,В,,,
+223,220,1758-07-30,1758,Simon Dusienski,,В,Anastasia Czarnaykiewiczowa,,,Wasgiety?,Wasgiety?,Antonius Romaszkiewicz
+224,220,1758-07-30,1758,Antonius Wasyta?,,,Agatha ...,,,Putniki,Putniki,Josephus Rabuszka; Mathias Dworecki
+225,220,1758-08-01,1758,Nicolaus Biebyszynski?,,,Catharina Achladowiczowa,,,Castello Rad.,Castello Rad.,Joannes Fiedorowicz
+226,220,1758-08-13,1758,Andreas Bublis,,,Anna Wasilewska,,,Manuily,Manuily,Adamus Bublis
+227,220,1758-09-12,1758,Andreas Dulewski,,В,Anna Jurkiewiczowa,,,Castello Rad.,Castello Rad.,Georgius Sienica; Michael Sadowski
+228,220,1758-11-05,1758,Joannes Lienkiewicz z Mińska,,,Fruzyna Garzidowiczowa,,,Castello Rad.,Castello Rad.,Joannes Fiedorowicz; Nicolaus Kopola
+229,220,1758-11-05,1758,Georgius Wasylewski,,,Marianna Dworecka,,,Powiazyn,Powiazyn,Antonius Butach; Simon Tarniewicz
+230,220,1758-11-12,1758,Dominicus Harbanowicz z Leszkowszczyzny,,В,Anna Ancyperowiczowna (Łuszary?),,,,,Casimirus Radowski (Castello Rakow)
+231,220об,1758-11-12,1758,Nicolaus Ancyperowicz,,,Helena Rabuszkiewiczowna,,,Putniki,Putniki,Symon Kosiło
+232,220об,1758-11-12,1758,Joannes Kononczyk,,,Marianna Pawlewiczowna?,,,Putniki,Putniki,Joannes & Sebastianus Jaruk
+233,220об,1758-11-12,1758,"Bartholomeus Dobrowolski, Spoytow?",,,Anastasia Dzienkiewiczowna z Buczkow,,,Bakszty (свидетель),Bakszty (свидетель),Nicolaus Szydłowski ex pago Daszki; Maximus Molewski ex pago Bakszty
+234,220об,1758-11-12,1758,Franciscus Karpicki (Hranicze?),,,Helena Taratucianka (Wasgiety),,,,,Simon Romaszkiewicz
+235,220об,1758-11-12,1758,Laurentius Kapelan (Hranicze),,,Catharina Taratucianka (Wasgiety),,,,,Joannes Taratut
+236,220об,1758-11-12,1758,Casimirus Szwarik?,,,Anna Jarukowna,,,Powiazyn,Powiazyn,Michael Butach
+237,220об,1758-11-12,1758,Stanislaus Atrachimowicz,,,Helena Jusznicowna?,,,,,Joannes Fedorowicz; Michael Medecki
+238,220об,1758-11-19,1758,Josephus Wierzbicki (Hranicz?),,,Marianna Dworecka,,,,,Josephus Nowosielski?
+239,220об,1759-01-22,1759,Casimirus Szelugowski,,,"Eufrosina Jurkiewiczowa, oboje wdowcy",,,Castello Rad.,Castello Rad.,Casimirus Jurkiewicz
+240,221,1759-05,1759,Simon Harbacz,,В,Helena Szymkiewiczowna,,,Łowczewicze,Łowczewicze,Jacobus Kar?
+241,221,1759-05-12,1759,Jacobus Makowski,,,Rosalia Rudkowska,,В,Castello Rad.,Castello Rad.,Georgius Pisarunek; Thomas Koziet
+242,221,1759-06-02,1759,Joannes Popko,,В,Justyna Tkaczowa,,,Powiazyn,Powiazyn,Laurentius Popko
+243,221,1759-07-03,1759,Mathias Jurkiewicz,,,Apolonia,,В,Castello Rad.,Castello Rad.,Joannes Szczasny; Michael Jurkiewicz
+244,221,1759-07-29,1759,Joannes Stephanowicz,,,Anna Swiatorzecka ex Castello Zasław,,,,,Simon Kurzeniecki
+245,221,1759-11-04,1759,Simon? Smutny,,,Anastasia Rudkowna,,,Szadrowszczyzna,Szadrowszczyzna,Nicolaus Anuszkiewicz; Petrus Borowy z Hołowacz
+246,221,1759-11,1759,Michael Szuszkowski (ritus Graeci),,,Catharina Czosnuchowna,,,Sycewicze,Sycewicze,Michael Mackiewicz; Joannes Janczelik
+247,221,1759-11,1759,Nicolaus Mackiewicz,,,Agnes Mleczkowna,,,Pieciul,Pieciul,Jacobus Buzewski; Joannes Janczelik
+248,221,1759-11,1759,Andreas Jaruk (Powiazyn),,,Zofia Rusinowna (Putniki),,,Powiazyn/Putniki,Powiazyn/Putniki,Casimirus Skarak?
+249,221,1759-11-10,1759,Simon Łabysz,,,Eufrosina Matoszkowna,,,bona Huja,bona Huja,Joannes Łabysz
+250,221об,1759-11,1759,Michael Sluszkiewicz,,,Anna Kozaniewiczowna,,,Castello Rad.,Castello Rad.,Joannes Harasimowicz; Michael ...
+251,221об,1759-11,1759,Franciscus Chwiton de Putniki,,,Agatha Zacharzowna de Pieciul,,,Putniki,Putniki,Petrus Stachowicz?; Michael Konarczyk
+252,221об,1759-11-18,1759,Mathias Dworecki,,,Anna Jasinowna?,,,Putniki,Putniki,Franciscus Dworecki; Gregorius Wasilewski
+253,221об,1759-11,1759,Franciscus Chwiton de Bakszty,,,Agatha Darkiewiczowna de Pieciule,,,Bakszty,Bakszty,Jacobus Laszuk?; Philippus Chwiton de Bakszty
+254,221об,1760-01-20,1760,Jacobus Chodkiewicz,,,Marianna Kuźmiczanka,,,Castello Rad.,Castello Rad.,Michael Cieciewicz?; Casimirus Niemcewicz
+255,221об,1760-01,1760,Casimirus Narbutowicz,,,Anna Bielska,,В,Castello Rad.,Castello Rad.,Josephus Bildziukiewicz; Casimirus Jurkiewicz
+256,221об,1760-01,1760,Nicolaus,,,Catharina Kutakowiczowie,,,Huja,Huja,Jacobus Kutakowicz; Stephanus Szeluha
+257,221об,1760-04-27,1760,Adamus Bildziuk (Hryczeniata),,,Marianna Zaykowska (Putniki),,В,Putniki,Putniki,Andreas Trusowicz; Marianna Karmelczykowa
+258,222,1760-08-17,1760,Joannes Hermanowski,,,Euphrosina Jurinska?,,,Huja,Huja,Stephanus Dobecki; Hieronimus Szlachcionek
+259,222,1760-11-02,1760,Paulus Hryp (Hranicze),,,Catharina Hołubowna (Migowka),,,Migowka,Migowka,Simon Dawidowicz; Martinus Hryp
+260,222,1760-11-09,1760,Georgius Hraczonek,,,Anna Kutakowiczowna (Czaykowszczyzna),,,Wołoki,Wołoki,Michael Szybaylik (Wołoki); Michael Witkowski
+261,222,1760-11-09,1760,Bartholomeus Kunicki,,,Clara Kunkowna?,,,Powiazyn,Powiazyn,Martinus & Josephus Leszczynski (Pieciul)
+262,222об,1760-11-09,1760,Joannes Boryszkiewicz,,,Barbara Hrelikowna?,,,Chocianowszczyzna,Chocianowszczyzna,Thomas Boryszkiewicz; Ignatius Turomsza (Zmitrowszczyzna?)
+263,222об,1760-11-09,1760,Gabriel Choroszko,,,Anna Hrynkiewiczowna,,,Bakszty (поле),Bakszty (поле),Joannes Choroszko; Adamus Laszkowicz de Villa Buczki
+264,222об,1760-11-09,1760,Josephus Leszczynski,,,Hedwiga Kunicka (Powiazyn),,,Pieciul,Pieciul,Joannes Janczel; Casimirus Jurkiewicz
+265,222об,1760-11-09,1760,Basilius Stankiewicz,,,Marianna Butachowna (Powiazyn),,,Putniki,Putniki,Franciscus Dubowski; Casimirus Dworecki
+266,222об,1760-11-09,1760,Elias Daszko,,,Eva Arimowna? de Bakszty,,,Daszki (поле); невеста из Bakszty,Daszki (поле); невеста из Bakszty,Gregorius Daszko; Michael Szydłowski (Daszki)
+267,222об,1760-11-09,1760,Stephanus Rayczonek,,,Constantia Wolska,,,Radoszkowicze,Radoszkowicze,Michael Cienciewicz?; Michael Szybaylik (Wołoki)
+268,222об,1760-11-09,1760,Simeon Wieliczko,,,Marianna Baranowna,,,,,Georgius Pisarunek; Petrus Sadowski
+269,222об,1761-02-02,1761,Georgius Wolski,,,Catharina Kazanceiwiczowna?,,,Radoszkowicze,Radoszkowicze,Joannes Szybaylik; Michael Wolski
+270,223,1761-02,1761,Andreas Takazewski?,,,Marianna Kozaniewiczowna,,,Radoszkowicze,Radoszkowicze,Josephus Bildziukiewicz; Joannes Chwiedorowicz
+271,223,1761-02,1761,Joannes Jaworowski,,,Catharina Wichrowska?,,,Radoszkowicze,Radoszkowicze,Michael Hołus?; Joannes Rauk (Wołoki)
+272,223,1761-02,1761,Antonius Paulonek,,,Marianna Draganczykowna,,,Hołowacze,Hołowacze,Josephus & Gregorius Paulonek
+273,223,1761-02,1761,Jacobus Stryhanowicz,,,Elisabeth Zyganowna?,,,Radoszkowicze,Radoszkowicze,Joannes Harasimowicz; Nicolaus Zugar
+274,223,1761-02,1761,Michael Zienkiewicz,,,Catharina Zienkiewiczowna,,,Hranicze,Hranicze,Simeon Dawidowicz; Martinus Hryp
+275,223,1761-02,1761,Adamus Hrynkiewicz,,,Eva Grudzienkowna,,,Powczewicze?/Łowczewicze,Powczewicze?/Łowczewicze,Alexander Holenda; Valerianus Dawidowicz
+276,223,1761-05-10,1761,Joannes Fiedorowicz,,,Francisca Ancyperowiczowna (Czaykowszczyzna),,,Radoszkowicze,Radoszkowicze,Josephus Anuszkiewicz; Casimirus Jurkiewicz
+277,223,1761-05-10,1761,Antonius Taratuta,,,Marianna Wolska,,,Wazgity,Wazgity,Franciscus & Laurentius Taratuta
+278,223об,1761-05,1761,Lucas Basan?,,,Cristina Harbaczowna de Łowczewicze,,,Bakszty (поле),Bakszty (поле),Simeone Bekiesz et Antonio Jurkowski de villa eadem
+279,223об,1761-05,1761,Basilius Jordacki?,,,Anna Wasilewska,,,Manuily,Manuily,Gregorius Iwaszkiewicz?; Josephus Jordacki
+280,223об,1761-05,1761,Romualdus Kuik?,,,Marianna Leszczynska (Pieciul),,,Lotyhol?,Lotyhol?,Lucas Kuik (Lotyhol?); Joannes Leszczynski
+281,223об,1761-05-24,1761,Casimirus Rudz,,,Marianna Leszczynska (Pieciul),,,Sycewicze,Sycewicze,Joannes Leszczynski; Josephus Rudz
+282,223об,1761-06-14,1761,Joannes Szymko,,,Martha Stasilewiczowna,,,Lisice?,Lisice?,Gregorius Paszkowski (Kozikow?)
+283,223об,1761-06,1761,Jacobus Rabuszko,,,Anna Terasewiczowna (Wazgity),,,Wołoki,Wołoki,Petrus Kiesier?; Ignatius Rabuszko
+284,223об,1761-06,1761,Joannes Hłuski?,,,Anna Hrynkiewiczowna,,,Radoszkowicze,Radoszkowicze,Casimirus Narbutowicz; Franciscus Hrynkiewicz
+285,223об,1761-07-19,1761,Stanislaus Dobrowolski,,,Anna Jurkiewiczowna,,,Radoszkowicze,Radoszkowicze,Josephus Bildziukiewicz; Casimirus Jurkiewicz
+286,223об,1761-07,1761,Joannes Szyszko,,,Catharina Stasielewiczowna,,,Zalesie,Zalesie,Benedictus Szyszko; Joannes Janczel
+287,224,1761-07,1761,Andreas Sawasionek,,,Eva Strzelicha?,,,Manuily,Manuily,Joannes Wasilewski; Thomas Rudkowski
+288,224,1761-07,1761,Antonius Manczyk?,,,Agatha Poleszukowa,,,Nowy Dwor,Nowy Dwor,Joannes Rusak; Joannes Janczel
+289,224,1761-08-30,1761,Stephanus Dobrowolski,,,Anna Gluchowska,,,Radoszkowicze,Radoszkowicze,Josephus Bildziukiewicz; Gregorius Cynowski
+290,224,1761-09-16,1761,Antonius Rudzinski,,,Rosalia Sachowska?,,,Migowka,Migowka,Stanislaus & Thomas Hołubowicz
+291,224,1761-09-16,1761,Daniel Jeromka de Wiazynia,,,Agatha Rybczanka de Huja,,,Huja,Huja,Romualdus Zajac; Joannes Łabysz
+292,224,1761-09-22,1761,GD Dominicus Brzezinski,,,Anna Swirszczewska?,,,Holesznikow?,Holesznikow?,Ignatius & Georgius Nowodworski (bona Dauborow?)
+293,224,1761-10-25,1761,Simon Honon,,,Marianna Butachowna (Wołoki),,,Wołoki,Wołoki,Joannes Honon; Joannes Araszkiewicz
+294,224,1761-10,1761,Joannes Kawina? (Oharki?),,,Apolonia Szaułuzanka (Huja),,,Oharki?,Oharki?,Theodorus Kawina; Stanislaus Kutakowicz
+295,224,1761-10,1761,Nicolaus Hrynkiewicz,,,Helena Harbaczowna,,,Łowczewicze,Łowczewicze,Joannes & Abrahamus Hrynkiewicz
+296,224об,1761-10,1761,Simeon Czereszko de Lewkow?,,,Catharina Leszczynska (Pieciul),,,Pieciul,Pieciul,Romanus Dołgin; Simeon Czereszko
+297,224об,1761-10,1761,Constantinus Witkowski,,,Euphrosina Ancyperowiczowna (Wierzmiejki?),,,Czaykowszczyzna,Czaykowszczyzna,Matheus Wołczek; Basilius Rabuszka
+298,224об,1761-11-15,1761,G. Paulus Pilecki,,,Catharina Ławrynowna,,,Radoszkowicze,Radoszkowicze,Georgius Siniczko; Andreas Maliszewski
+299,224об,1761-11,1761,Laurentius Zawadzki,,,Agatha Dulepska?,,,Radoszkowicze,Radoszkowicze,Andreas Dulepski; Joannes Janczel
+300,224об,1761-11,1761,Gabriel Pukaczewicz?,,,Catharina Szykowska,,,Wołoki,Wołoki,Theodorus Ancyperowicz; Antonius Wolski de Villa Wiazyn
+301,224об,1761-11,1761,Basilius Czeczukowicz?,,,Eudocia Wasilowna,,,Putniki,Putniki,Simeon Adamowicz; Joannes Janczel
+302,224об,1761-11,1761,Joannes Hrawczonek,,,Theodora Kauczulanka?,,,Nowy Dwor,Nowy Dwor,Petrus & Joannes Hrawczonek
+303,224об,1761-11,1761,Antonius Jaruk,,,Konstancia Tkaczowa,,,Putniki,Putniki,Joannes Jaruk; Simeon Kabanowicz
+304,224об,1762-01-24,1762,MD Petrus Konica?,,,MD Constantia Swiętorzecka,,,Pieciul,Pieciul,Michael Siewalwa?; Thadeus Bohdanowicz
+305,224об,1762-01-24,1762,GD Andreas Swiderski de Hubinicze?,,,GD Francisca Janowska,,,Buchi/Bucki,Buchi/Bucki,Henricus Walicki; Petrus Jankowski (bona Barszczewicze?)
+306,225,1762-01,1762,Basilius Zawadzki,,,Helena Dworecka (Putniki),,,Szerszuny,Szerszuny,Casimirus Zawadzki; Casimirus Jurkiewicz
+307,225,1762-01,1762,Paulus Heliaszonek,,,Marianna Polakiewiczowa,,,Radoszkowicze,Radoszkowicze,Antonius Heliaszonek; Franciscus Siniczko
+308,225,1762-02-07,1762,Michael Dworecki,,,Marianna Krawczonkowa (Wołoki),,,Putniki,Putniki,Joannes Janczel; Casimirus Jurkiewicz organarius
+309,225,1762-02,1762,Franciscus Rutkowski,,,Anna Pisarunkowa,,,Radoszkowicze,Radoszkowicze,Michael Cienciewicz; Andreas Maliszewski
+310,225,1762-02,1762,Leo Zdankiewicz,,,Catharina Mironczykowa,,,Radoszkowicze,Radoszkowicze,Joannes Rauk; Georgius Spodoba
+311,225,1762-02,1762,Jacobus Szykowski,,,Catharina Dankowska,,,Radoszkowicze,Radoszkowicze,Laurentius Szykowski; Georgius Fiedorowicz
+312,225,1762-05-23,1762,Joannes Hrynkiewicz,,,Helena Daszkowa,,,Łowczewicze,Łowczewicze,Joannes Lichodziewicz; Joannes Janczel
+313,225,1762-05-23,1762,Theodorus Kozłowski de Huja,,,Eudocia Klujowna de Jermaki,,,Jarmaki,Jarmaki,Thomas Chwienko; Symeon Łabuszko
+314,225,1762-06-06,1762,Antonius Sancewicz de Powiazyn,,,Agatha Kasiukowa?,,В,Putniki,Putniki,Joannes Honon; Martinus Osipowicz
+315,225об,1762-06,1762,Joannes Kuzmikowski z Hłuszan,,,Constantia Szynkowa,,В,Huja,Huja,Simeon Kuzmikowski; Joannes Janczel
+316,225об,1762-06-20,1762,Gasparus Wolski,,,Marianna Michałowska,,В,Wierzmiejki?,Wierzmiejki?,Gregorius Ancyperowicz; Antonius Taratuta
+317,225об,1762-07-11,1762,Simeon Maczutka de Villa Huja,,,Catharina Chwienkowa,,В,Hłuszany,Hłuszany,Romanus Łabusz; Joannes Maczutka
+318,225об,1762-07-25,1762,Jacobus Fiedorowicz,,,Magdalena Draganowna,,,Hołowacze,Hołowacze,Matheus Dusy?; Basilius Warhan
+319,225об,1762-07,1762,Joannes Gieryn,,,Magdalena Hrymowa,,В,Bucewicze?,Bucewicze?,Gregorius Niemcewicz; Michael Łazowski
+320,225об,1762-08-08,1762,Joannes Dworecki,,,Barbara Bielska,,,Putniki,Putniki,Stanislaus Dworecki; Martinus Hawrylik
+321,225об,1762-08-29,1762,Basilius Jurawski,,В,Anna Walenczykowa,,В,Starynki?,Starynki?,Gregorius Sieczko; Joannes Hłubowicz
+322,225об,1762-09-26,1762,Simeon Malinowski,,В,Rosalia Juniewiczowna,,,,,Jacobus Hołubowicz; Basilius Malinowski
+323,225об,1762-10-19,1762,D. Joannes Jerlecki,,,Rosalia Pilecka,,,Radoszkowicze,Radoszkowicze,Casimirus Dąbrowski; Sigismundus Jerlecki
+324,225об,1762-10-31,1762,Gregorius Sierułko?,,,Anna Abramczykowna,,,z Łowczewicz,z Łowczewicz,Petrus Sierułko; Adamus Stefanowicz
+325,226,1762-11,1762,Joannes Jakubowicz,,,Marianna Jurkiewiczowna,,,Radoszkowicze,Radoszkowicze,Antonius Wolski
+326,226,1762-11,1762,Petrus Lumiewicz?,,,Catharina Leonowna,,,Putniki,Putniki,Petrus Stryhanowicz
+327,226,1762-11-14,1762,Thadeus Borowski,,В,Constantia Wasilewska,,,Manuily,Manuily,Stephanus & Theodorus Borowski
+328,226,1762-11-14,1762,Mathias Harasimowicz,,,Teressa Dworecka,,,Putniki,Putniki,Petrus Kosiło
+329,226,1762-11-21,1762,Nicolaus Siniczko,,,Ursula Atrachimowiczowna,,,Radoszkowicze,Radoszkowicze,Georgius Siniczko; Joannes Lichodziejczyk
+330,226,1762-11-21,1762,Theodorus Wojewoda,,,Anna Kunicka,,,Oharki?,Oharki?,Joannes Zubko
+331,226,1762-11-21,1762,Gabriel Kosiło,,,Eudoxia Sancewiczowna,,,z Putnik,z Putnik,Simon Kosiło
+332,226,1762-11-25,1762,GD Laurentius Siemaszko,,,Anna Harczewska?,,,Radoszkowicze,Radoszkowicze,Sigismundus Jerlecki; Stanislaus Dąbrowski; Michael Tomkowicz
+333,226,1763-01-15,1763,Michael Paszkowski,,,Marianna Harasimowiczowna,,,Nowy Dwor,Nowy Dwor,Casimirus Paszkowski; Martinus Zimnicki
+334,226,1763-02-05,1763,MD ... stolnik? Wołkowyski,,,"Constantia Golecewska?, pincerna Smolensk.",,,,,Michael Wołodkowicz capitaneus Hajnensis; Tomaszewicz
+335,226об,1763-02-06,1763,Basilius Sinkiewicz,,,Cristina Wyrwiczowna?,,,Manuily,Manuily,Gregorius & Michael Iwaszkiewicz
+336,226об,1763-02,1763,Stanislaus Rudz,,,Constancia Akiadarczowna?,,,,,Joannes Rak; Joannes Rudz
+337,226об,1763-02-13,1763,MD Antonius Maraszko,,,Marianna Lichodziejewska,,,,,Martinus Tomkowicz; Franciscus Janowski
+338,226об,1763-05-22,1763,Hipolitus Harelik?,,,Marta Romaszkiewiczowna,,,Wazgity,Wazgity,Joannes Klementowicz; Antonius Romaszkiewicz
+339,226об,1763-07-31,1763,Michael Kawina,,,Elisabetha Klujowna de Jermaki,,,Oharki,Oharki,Stanislaus Kutakowicz (Hłuszany); Nicolaus Abramczyk (Oharki)
+340,226об,1763-07,1763,Sytko Klonowski,,,Catharina Stasielewiczowna de Bachmatowka,,,Homki?,Homki?,Joannes Sawicionek (Homki?); Gregorius Pierkowicz (Raukowicze?)
+341,226об,1763-08-14,1763,Simeon Hładki,,,Catharina Łozowska de Szczerbiny?,,,Horoszki?,Horoszki?,Franciscus Szymkiewicz (Horoszki?); Franciscus Szwedko
+342,226об,1763-08-14,1763,Sawaciej? Ciemniewski,,,Agatha Szczasna,,,Radoszkowicze,Radoszkowicze,Franciscus Sinica; Joannes Wolski
+343,226об,1763-10-30,1763,Josephus Masłowski,,,Catharina Bildziukiewiczowna,,,Radoszkowicze,Radoszkowicze,
+344,226об,1763-11,1763,Simeon Kruczkowski,,,Francisca Kuźmiczanka,,,Radoszkowicze,Radoszkowicze,
+345,227,1763-11,1763,Basilius Dreczynski?,,,Catharina Rutkowska,,,Radoszkowicze,Radoszkowicze,
+346,227,1763-11,1763,Martinus Popko,,,Marianna Kunicka,,,Powiazyn,Powiazyn,
+347,227,1763-11,1763,Joannes Harubien?,,,Marianna Rudziowna,,,Wołoki,Wołoki,
+348,227,1763-11-13,1763,Mathias? Podgelinski de aula Huja,,,Rosa Atrachimowiczowa,,,Radoszkowicze,Radoszkowicze,
+349,227,1763-11-13,1763,Joannes Goy de Villa Bobryki,,,Marianna Czeczykowna,,,Bobryki,Bobryki,Stanislaus Kluy?; Jermo Łabysz
+350,227,1763-11-13,1763,Constantinus Cetnar,,,Anna Kwaczankowna,,,Kisiele?,Kisiele?,
+351,227,1763-11-13,1763,Petrus Jaruk,,,Catharina Sosnowska,,,Hryczeniata,Hryczeniata,Andreas Jaruk; Mathias Tkaczyk
+352,227,1763-11-13,1763,Antonius Leszczynski,,,Marianna Łazarewiczowna,,,Dauborow?,Dauborow?,
+353,227,1763-11-13,1763,Demianus Butak,,,Anastasia Smotonska,,,,,Joannes Butak
+354,227об,1764-01-31,1764,Matheus Suszynski,,,Catharina Sadowska,,,Radoszkowicze,Radoszkowicze,Martinus Zaleski
+355,227об,1764-02-05,1764,Felicianus Sielicki?,,,Cecilia Stankiewiczowna,,,Radoszkowicze,Radoszkowicze,Andreas Dulebski; Antonius Wolski
+356,227об,1764-02-12,1764,Emilianus Radun?,,,Catharina Budziewiczowna,,,Jamielow?,Jamielow?,Joannes Bondar
+357,227об,1764-02-19,1764,Dominicus Komar,,,Catharina Kunicka,,,Usza,Usza,Bartholomeus Sawczyk; Philippus Komar (de Villa Usza; par. Krasnosiel.)
+358,227об,1764-02-19,1764,Casimirus Kozłowski de Villa Zabicze,,,Catharina Rothkiewiczowna,,,Zabicze,Zabicze,Nicolaus Waytus; Alexander Ankudowicz
+359,227об,1764-02-19,1764,Gasparus Dankowski,,,Dorothea Borowna,,,Nowy Dwor,Nowy Dwor,Janczel; Szykowski
+360,227об,1764-05-14,1764,Elias Tarasewicz,,,Thecla Matisowna?,,,Hamiewicze?,Hamiewicze?,Stanislaus Kutakowicz; Joannes Lichodziejowski
+361,227об,1764-05-20,1764,Joannes Stankiewicz,,,Susanna Maliszewska,,,Bachmatowka,Bachmatowka,Casimirus Raczko
+362,227об,1764-06-10,1764,Basilius Kusikiewicz,,,Agatha Wolska,,,Wazgity,Wazgity,Stanislaus Kusikiewicz; Daniel Kulikowski
+363,227об,1764-06-10,1764,Michael Paszkowski,,,Eudocia Łabeykowna,,,Huja,Huja,Hieronimus Szlachcionek; Josephus Fienko; Stephanus Dobusz
+364,227об,1764-07-15,1764,Georgius Kosiło,,,Marianna Dworecka,,,Szemietowszczyzna,Szemietowszczyzna,Petrus Bury; Stephanus Kusikiewicz
+365,228,1764-07-29,1764,Josephus Jermak,,,Marianna Wendzitowska,,,Wazgity,Wazgity,Daniel Hołubowicz
+366,228,1764-08-26,1764,Petrus Rabuszko,,,Elisabetha Stanowska,,,Wołoki,Wołoki,Georgius & Basilius Rabuszko
+367,228,1764-10-01,1764,Basilius Drak,,В,Bogumila Krawczukowa,,В,Radoszkowicze,Radoszkowicze,Josephus Bildziukiewicz
+368,228,1764-11-11,1764,Antonius Harubien,,,Agneta Stasowska,,,Wołoki,Wołoki,Josephus Szybaylik; Leo Szykowski
+369,228,1764-11-11,1764,Lucas Szykowski,,,Magdalena Siczykowska?,,,Migowka,Migowka,Gregorius Sachko; Casimirus Szykowski
+370,228,1764-11-11,1764,Daniel Kusikowicz,,,Agatha Tarasewiczowna,,,Hryczeniata,Hryczeniata,Joannes Witkowski; Andreas Rabuszko
+371,228,1764-11-11,1764,Sebastianus Danilczyk,,,Apolonia Butachowna,,,Powiazyn,Powiazyn,Stefanowicz; Jalikowski
+372,228,1765-01-13,1765,Leo Saczkowski,,,Eva Czarniawska,,В,Migowka,Migowka,Stanislaus Hołubowicz
+373,228,1765-05-15,1765,Georgius Pisarunek,,,Agatha Narubinowa,,В,Radoszkowicze,Radoszkowicze,
+374,228об,1765-07-28,1765,Ancyper? Lisek,,,Regina ...,,В,Nowy Dwor,Nowy Dwor,Thadeus Warhan
+375,228об,1765-10-06,1765,Georgius Kosiło,,,Anna Bohunicka?,,,Putniki,Putniki,
+376,228об,1765-11-10,1765,Parchimus? Sokołowski,,,Agatha Bartoszewiczowna,,,Bucki,Bucki,Michael Szydłowski; Gregorius Filipowicz
+377,228об,1765-11-17,1765,Nicita Stephanowicz,,,Rosalia Tarasewiczowna,,,Wazgity,Wazgity,Gabriel Stephanowicz; Georgius Tarasewicz
+378,228об,1765-11-17,1765,Stephanus Ławerczyk?,,,Apolonia Bielakowiczowna,,,Pieciul,Pieciul,Georgius Leszczynski
+379,228об,1765-11-17,1765,Mathias Zabiełka,,,Rosa Kuleszowna,,,Bucki,Bucki,Leo Szymkiewicz
+380,228об,1765-11-17,1765,Basilius Kulina,,,Catharina Staszkowska,,,Migowka,Migowka,Josephus Szneyder; Josephus Hołubowicz
+381,228об,1765-11-17,1765,Stanislaus Tunas?,,,Anna Jargonska,,,Kozikow,Kozikow,
+382,228об,1765-11-17,1765,Gregorius Tomaszewski,,,Justina Jurkowna?,,,Bucki,Bucki,Christophorus Kulaszewicz
+383,228об,1766-01-16,1766,Gregorius Kozłowski,,,Eva Lachowa,,,Manuily,Manuily,Joannes Paszkiewicz
+384,228об,1766-01-25,1766,Mathias Butrymowicz,,,Marianna Witkowska (Czaykowszczyzna),,,Wiazyn,Wiazyn,Paulus Butrymowicz; Martinus Walczyk de Rakow
+385,229,1766-02-08,1766,Stephanus Kraczkowski,,,Magdalena Waszkiewiczowna,,,Radoszkowicze,Radoszkowicze,Vladislaus Szczasny; Laurentius Oranski
+386,229,1766-02-08,1766,Paulus Kozłowski de Villa Kozły?,,,Justina Harasimowiczowna,,,Radoszkowicze,Radoszkowicze,Simeon Kozłowski; Joannes Mackiewicz
+387,229,1766-04-27,1766,Nob. Casimirus Godlewski,,,Anna Czechowiczowna,,,Czechi?,Czechi?,Raphael Hrzatkowski
+388,229,1766-05-18,1766,Nicolaus Bachiel?,,,Euphrosina Kuziukiewiczowna,,,Hryczeniata,Hryczeniata,Joannes Hukisz?; Joannes Jasiel
+389,229,1766-05-25,1766,Antonius Jaruk de Villa Wołoki,,,Constantia Kuziukiewiczowna,,,Hryczeniata,Hryczeniata,Andreas Pruzewicz; Joannes Janczewski
+390,229,1766-06-22,1766,Basilius Kakoza?,,,Catharina Butachowna,,,Powiazyn,Powiazyn,Josephus Witkowski; Daniel Kakoza
+391,229,1766-06-26,1766,Stephanus Kozukowicz,,,Anna Kozukowiczowna,,,Hryczeniata,Hryczeniata,Andreas Trusewicz; Antonius & Paulus Rabuszko
+392,229,1766-08-10,1766,Michael Junowski,,,Eufrosina Kozakowa,,,Putniki,Putniki,Joannes Honon; Matheus Hurwaj?; Michael Kosiło
+393,229,1766-08-31,1766,Antonius Kasperowicz,,,Marianna Wierzbicka,,,Nowy Dwor,Nowy Dwor,Onuphrius Kasperowicz
+394,229об,1766-10-05,1766,Joannes Michniewicz,,,Agatha Zienkiewiczowa,,,Konotopy?,Konotopy?,Joannes Ciemniewski; Michael Szuszkiewicz
+395,229об,1766-10-06,1766,Vincentius Biziuk,,,Anastasia Harbaczowna,,,Wiazyn,Wiazyn,Thomas Haydukowicz; Paulus Murawski
+396,229об,1766-11-16,1766,Josephus Hromyk,,,Catharina Kazanowiczowna,,,Radoszkowicze,Radoszkowicze,Thomas Lan?; Casimirus Zawadzki
+397,229об,1766-11-16,1766,Paulus Bildziukiewicz,,,Anna Wolska,,,Radoszkowicze,Radoszkowicze,Josephus Bildziukiewicz; Antonius Wolski
+398,229об,1766-11-23,1766,Leo Strzelicki,,,Anna Bublisowna,,,Manuily,Manuily,Stanislaus Strzelicki; Alexius Rutkowski
+399,229об,1766-11-23,1766,Paulus Januszewicz,,,Anna Wichowna,,,Czaykowszczyzna,Czaykowszczyzna,Stanislaus Januszewicz; Laurentius Witkowski
+400,229об,1766-11-23,1766,Georgius Stanowski,,,Anna Rabuszkowna,,,Wołoki,Wołoki,Franciscus & Petrus Rabuszko
+401,229об,1766-11-23,1766,Michael Iwaszkiewicz,,,Catharina Bublisowna,,,Manuily,Manuily,Gregorius Iwaszkiewicz
+402,229об,1767-01-24,1767,Josephus Harbacz,,,Barbara Harasimowiczowna,,,Łowczewicze,Łowczewicze,Petrus Sierutka; Laurentius Hrynkiewicz
+403,230,1767-02-01,1767,Andreas Bursuk,,,Anna Cybieniowa,,,Wazgity,Wazgity,Symeon Lachun de Putniki; Stanislaus Hołubowicz de Putniki
+404,230,1767-02-08,1767,GD Josephus Chulicz?,,,GD Barbara Romankiewiczowna,,,Kasyn?,Kasyn?,Franciscus Charewicz; Joannes Jaszynski
+405,230,1767-02-22,1767,"MD Antonius Słotwinski, pincerna Lidensis",,,"MD Brigitta Pawlikowska, filia capitanei Ochotnicensis",,,Dauborow,Dauborow,Michael Narwojsz? Dyszlewicz; Stanislaus Swiętorzecki; Felix Pawlikowski
+406,230,1767-03-01,1767,Florianus Witkowski,,,Ursula Kawizanka?,,,Czaykowszczyzna,Czaykowszczyzna,Antonius Januszewicz; Joannes Jordecki
+407,230,1767-03-01,1767,Nob. Bartholomeus Dowmar?,,,Apolonia Dobrzanska,,,Manuily,Manuily,Carolus Kukiel; Hyacinthus Janowski
+408,230,1767-03-02,1767,Joannes Łanysz,,,Eudocia Jurkiewiczowna,,,Zabicze,Zabicze,Symon & Alexander Łanysz
+409,230,1767-07-12,1767,Stephanus Adamowicz,,В,Rozalia Waszkiewiczowna,,,Radoszkowicze,Radoszkowicze,Nicolaus Zugar
+410,230,1767-08-02,1767,Casimirus Iwanczyk,,,Agneta Hołubowna,,,Migowka,Migowka,Stanislaus Hołubowicz
+411,230,1767-09-19,1767,Paulus Cienciewicz,,,Rosa Dulkiewiczowa,,,Wołoki,Wołoki,Josephus & Michael Szybaylik
+412,230об,1767-10-31,1767,Matheus Kasiewicz?,,,Eudoxia Antonowiczowna,,,Zabicze,Zabicze,Matheus Kasiewicz
+413,230об,1767-11-03,1767,Simeon Sieczko,,,Petronella Bahunowna,,,Putniki,Putniki,Joannes Krawczyk; Petrus Sieczko
+414,230об,1767-11-03,1767,Philippus Popko,,,Constantia Butachowna,,,Powiazyn,Powiazyn,Joannes Jaruk; Mathias Harasimowicz
+415,230об,1767-11-15,1767,Maximilianus Tkaczyk,,,Marianna Kotabinska?,,,Powiazyn,Powiazyn,Matheus Tkaczyk; Paulus Butach
+416,230об,1767-11-15,1767,Ignatius Kunicki,,,Lucia Dothkowna?,,,Powiazyn,Powiazyn,Bartholomeus Kunicki
+417,230об,1767-11-15,1767,Josephus Pisarunek,,,"Marianna Wolska, cives Rados.",,,Radoszkowicze,Radoszkowicze,Joannes Szczasny; Laurentius Holenda
+418,230об,1767-11-22,1767,Joannes Sadowski,,,Catharina Bildziukiewiczowna,,,Radoszkowicze,Radoszkowicze,Josephus Bildziukiewicz; Joannes Harasimowicz
+419,230об,1767-11-22,1767,Jacobus Wolski,,,Catharina Liniewska,,,Radoszkowicze,Radoszkowicze,Michael Wolski; Josephus Chodarczyk
+420,230об,1768-01-31,1768,Antonius Łabes?,,,Anastasia Paszkowska,,,Nowy Dwor,Nowy Dwor,Thadeus Warhan; Nicephorus Wydrycki
+421,230об,1768-01-31,1768,MD Josephus Jedrzewicz?,,,MD Brigitta Kietpszowna?,,,Wiazyn,Wiazyn,Carolus Hrzatkowski
+422,231,1768-06-14,1768,"MD Valentinus Turczynski, stolnik smoleński",,,MD Anna Ciechanowiczowa,,В,Dauborow,Dauborow,Felix Pawlikowski; Michael Pestowski
+423,231,1768-07-10,1768,Theodorus Handysz?,,,Catharina Kosukowna,,,Szczerbiny,Szczerbiny,Leo Sawczyk; Joannes Handysz
+424,231,1768-07-19,1768,Joannes Kunicki,,,Constantia Butachowna,,,Powiazyn,Powiazyn,Thomas & Adalbertus Kunicki
+425,231,1768-07-19,1768,Michael Łodhayski?,,,Eleonora Witkowska,,В,Czaykowszczyzna,Czaykowszczyzna,Franciscus Siniczko
+426,231,1768-07-20,1768,MD Hyacinthus Janowski,,,MD Anna Pratowna?,,,Buczki,Buczki,Joannes Zawistowski; Antonius Tomkowicz
+427,231,1768-11-06,1768,Nicephorus Szorycz?,,,Theodora Harbaczowna,,,Boryszki?,Boryszki?,Joannes Tatarzyn; Gregorius Wołowicz
+428,231,1768-11-06,1768,Marcus Szwalewski,,,Catharina Wołkowska,,,Radoszkowicze,Radoszkowicze,Joannes Bondar; Joannes Szwalewski
+429,231,1768-11-06,1768,Martinus Szarszun,,,Catharina Rozwadowska,,,Szerszuny,Szerszuny,Basilius Wysocki; Rutkowski
+430,231,1768-11-06,1768,Mathias Chwiszko,,,Marianna Lytkowna?,,,Hłuszany,Hłuszany,Stanislaus Kutakowicz; Gabriel Kuciewicz
+431,231,1768-11-13,1768,Theodorus Borysewicz,,,Catharina Rabuszkowna,,,Wołoki,Wołoki,Antonius Orłowski; Basilius Borysewicz
+432,231об,1768-11-20,1768,Lucas Symowicz,,,Eva Hryniewiczowna,,,Boryszki?,Boryszki?,Joannes Piekarski
+433,231об,1768-11-20,1768,Petrus Kołłątay,,,Rozalia Szczerbinowna,,,Deynarow?,Deynarow?,Mathias Kołłątay; Georgius Rak
+434,231об,1768-11-20,1768,Basilius Smotonski,,,Elisabetha Prykacinowna?,,,Sycewicze,Sycewicze,Franciscus Rudz; Joannes Kulik
+435,231об,1768-11-20,1768,Thadeus Siwicki,,,Helena Sinkiewiczowna,,,Putniki,Putniki,Joannes Hrynkiewicz; Joannes Kosiło
+436,231об,1768-11-20,1768,Michael Warhan,,,Elisabetha Hrymowna,,,,,Thadeus Warhan; Nicephorus Wydrycki
+437,231об,1769-01-15,1769,Joannes Dziemid,,,Apolonia Akesiewiczowna?,,,Powiazyn,Powiazyn,Gabriel Dahura
+438,231об,1769-01-19,1769,MD Antonius Tomkowicz,,,Theresia Plewakowna,,,Bakszty Dwor (поле),Bakszty Dwor (поле),Franciscus Dulicz; Stanislaus Plewako
+439,231об,1769-01-22,1769,Martinus Kraczkowski,,,Clara Kazanowiczowna,,,Radoszkowicze,Radoszkowicze,Simeon Kraczkowski; Adalbertus Szczasny
+440,231об,1769-01-22,1769,Joannes Kiesier,,,Thecla Butachowna,,,Szemietowszczyzna,Szemietowszczyzna,Joannes & Matheus Kiesier
+441,231об,1769-01-29,1769,Casimirus Kosiło,,,Helena Dworecka,,,Putniki,Putniki,Joannes Honon; Michael Dworecki
+442,231об,1769-01-29,1769,Paulus Krawczuk,,,Marianna Dragunowna,,,Hołowacze,Hołowacze,Josephus Paulonek; Nicolaus Szczerba
+443,232,1769-01-29,1769,MD Josephus Laus?,,,MD ... Masłowska,,,,,Thadeus Bohdanowicz capitaneus; Carolus Hrzatkowski
+444,232,1769-02-05,1769,Joannes Łukonowicz?,,,Barbara Kutakowiczowna,,,Słoboda,Słoboda,Thomas Pisarunek; Benedictus Iwankiewicz
+445,232,1769-02-05,1769,Hieronimus Kowalewski,,,Rosalia Witkowska,,,Wierzmiejki,Wierzmiejki,Theodorus Ancyperowicz; Martinus Łukaszewski
+446,232,1769-02-20,1769,Mathias Jaworowski,,,Anastasia Budkiewiczowna,,,Woytele,Woytele,Joachimus Pisarunek; Bartholomeus Laszczuk?
+447,232,1769-04-16,1769,Thomas Kowalewski,,,Anastasia Miedzwiedzka,,,Radoszkowicze,Radoszkowicze,Antonius Kowalewski; Felicianus Sielicki
+448,232,1769-05-07,1769,Andreas Waliszewski,,,Catharina Karykowna?,,,Radoszkowicze,Radoszkowicze,Antonius & Franciscus Rutkowski
+449,232,1769-06-18,1769,Josephus Kutakowicz,,,Rosalia Bildziukiewiczowna,,,Hłuszany,Hłuszany,Joannes Kawina; Joannes Kutakowicz
+450,232,1769-06-25,1769,Nicolaus Butach,,,Magdalena Kaciowa?,,,Powiazyn,Powiazyn,Thomas Kakoc; Gregorius Kakoc
+451,232,1769-06-25,1769,Joannes Kasperowicz,,,Justina Rakowa?,,,Migowka,Migowka,Georgius Kasperowicz
+452,232,1769-06-26,1769,Josephus Juniewicz,,,Marianna Hołubowna,,,Migowka,Migowka,Joannes Hołub
+453,232,1769-07-27,1769,Alexander Butda?,,,Lucia Stasilewiczowna,,,Hamiewicze?,Hamiewicze?,Paulus Butach; Andreas Butach
+454,232об,1769-07-30,1769,Simeon Chwiedorowicz,,,Anna Kitlanka?,,,Radoszkowicze,Radoszkowicze,Mathias Butrym
+455,232об,1769-07-30,1769,Antonius Rak,,,Anna Dryganicha?,,,Nowy Dwor,Nowy Dwor,Thadeus Warhan
+456,232об,1769-10-08,1769,Basilius Donatowicz,,,Catharina Hromykowa,,В,Radoszkowicze,Radoszkowicze,Antonius Rudkowski
+457,232об,1769-10-22,1769,Franciscus Hryhorowicz,,,Agatha Harbaczewska,,,Radoszkowicze,Radoszkowicze,Joannes Lichodziejczyk
+458,232об,1769-10-25,1769,Simeon Ciurlukowicz,,,Magdalena Kutakowiczowa,,,Jurkowlany?,Jurkowlany?,Petrus Wołynczyk; Adamus Araniczyk
+459,232об,1769-11-05,1769,Jacobus Warhan?,,,Cristina (bez nazwiska),,,Zabicze,Zabicze,
+460,232об,1769-11-12,1769,Jacobus Harasimowicz,,,Magdalena Skorykowna?,,,Powiazyn,Powiazyn,Adamus Karawaj; Philippus Zupko
+461,232об,1769-11-12,1769,Josephus Jakimowicz,,,Teclan? Szczasna,,,,,Stanislaus Szczasny
+462,232об,1769-11-12,1769,Nicolaus Komik?,,,Marianna (bez nazwiska),,,Zaburze?,Zaburze?,
+463,232об,1769-11-19,1769,Joannes Hoty?,,,Marianna Leszczynska,,,Hranicze,Hranicze,Dominicus Marcinowski
+464,233,1770-01-09,1770,Thadeus Szlachcionek,,,Marianna Łozowska,,,Kryczki?,Kryczki?,Joannes Kostanski
+465,233,1770-01-26,1770,Jacobus Jurkiewicz,,,Marta Bordaszewiczowna,,,Budzki/Bucki,Budzki/Bucki,Stanislaus Szczasnowicz; Alexander Harbacz
+466,233,1770-02-06,1770,Matheus Kawina,,,Agneta Klujowna?,,,Oharki,Oharki,Stanislaus Kluy; Simeon Stasilewicz
+467,233,1770-02-11,1770,Joannes Onkuczewicz?,,,Catharina Rzepnicka,,,Zabicze,Zabicze,Nicodemus Mikulicz; Demianus Danilewicz
+468,233,1770-02,1770,Josephus Wysowski,,,Eudoxia Szuszkiewiczowna,,,Radoszkowicze,Radoszkowicze,Michael Miler; Thomas Zawadzki
+469,233,1770-02-25,1770,Jacobus Zaliwski,,,Barbara Kazanowiczowna,,,Radoszkowicze,Radoszkowicze,Joannes Kazanowicz; Paulus Jurkiewicz
+470,233,1770-02-25,1770,Josephus Morawski,,,Marianna Harasimowiczowna,,,Radoszkowicze,Radoszkowicze,Stanislaus Oleszkiewicz; Georgius Bildziukiewicz
+471,233,1770-02-25,1770,Laurentius Hranski?,,,Dorotha Maciukowa,,,,,Joannes Sinkiewicz; Michael Łozowski
+472,233,1770-04-28,1770,Martinus Toupicka?,,,Marianna Łabyszowa,,,Słoboda,Słoboda,Jacobus Atrachimowicz; Stephanus Milunowicz
+473,233,1770-04-28,1770,Symeon Łabysz,,,Regina Kikowna?,,,Huja,Huja,Andreas Szlachcionek; Antonius Łytka
+474,233,1770-05-13,1770,Antonius ...towski,,,Anna Chwiedorowiczowna,,,Trusewicze,Trusewicze,Thadeus Brzezinski; Carolus Kaszyc
+475,233,1770-05-27,1770,Michael Sawicki,,,Agatha Łapanowiczowna,,,Szczoki?,Szczoki?,Joannes Sienkiewicz; Michael Łozowski
+476,233об,1770-06-03,1770,Andreas Wojewoda,,,Anna Chwiedorowiczowna,,,Hłuszany,Hłuszany,Michael Mackiewicz; Joannes Chwiecko
+477,233об,1770-06,1770,Martinus Kozak?,,,Anastasia Tomaszewiczowna,,,Szczerbiny,Szczerbiny,Leo Lionczyk?; Matheus Chwienko
+478,233об,1770-06-10,1770,Dominicus Hładki,,,Marianna Kozłowna,,,Szczerbiny,Szczerbiny,Joannes Pietlicki?; Stephanus Białous
+479,233об,1770-06,1770,Gasparus Niedzwiecki,,,Columba Bielska,,,Radoszkowicze,Radoszkowicze,Josephus Bildziukiewicz; Michael Stankiewicz
+480,233об,1770-07-12,1770,GD Josephus Bardzeczewski?,,,Anna Bachowna?,,,Budzki,Budzki,Georgius Nowodworski; Adamus Ordynic
+481,233об,1770-07-27,1770,Thadeus Babowicz,,,Elisabetha Bildziukiewiczowna,,,Radoszkowicze,Radoszkowicze,Josephus Bildziukiewicz; Michael Sienkiewicz
+482,233об,1770-07,1770,Constantinus Czarionek,,,Sophia Szumianka,,,Powiazyn,Powiazyn,Jacobus Leszczynski; Joannes Andryanowicz
+483,233об,1770-07,1770,Joannes Baran,,,Theodora Sorycicha?,,,Bakszty (поле),Bakszty (поле),Gasparus Baran et Martinus Baran
+484,233об,1770-07,1770,Paulus Lazarewicz,,,Marianna Stefanowiczowna,,,Dauborow,Dauborow,Felicianus & Ignatius Pawlikowski
+485,233об,1770-08-05,1770,Jacobus Dworecki,,,Agneta Rabuszkowna,,,Putniki,Putniki,Joannes Szuszkiewicz; Alexius Łytka
+486,233об,1770-08,1770,Jacobus Szuszkiewicz,,,Barbara Dworecka,,,Putniki,Putniki,Matheus & Stephanus Dworecki
+487,233об,1770-10-28,1770,Nob. Georgius Olszewski,,,Clara Cyprowiczowna?,,,,,Ignatius Stachowski; Stephanus Abramowicz
+488,234,1770-10-20,1770,Thadeus Janikiewicz,,В,Agatha Ancyperowiczowna,,,,,Josephus Daszynski; Stephanus Abramowicz
+489,234,1770-11-04,1770,Michael Gamicz?,,,Clara Holendzianka,,,Radoszkowicze,Radoszkowicze,Matheus Orłowski; Franciscus Hieronowicz?
+490,234,1770-11-04,1770,Jacobus Sancewicz,,,Helena Stanowska,,,Putniki,Putniki,Andreas Jarmowicz; Antonius Sancewicz
+491,234,1770-11-11,1770,Laurentius Bildziukiewicz,,,Theresia Sadowska,,,Radoszkowicze,Radoszkowicze,Thadeus Bildziukiewicz; Thomas Lan
+492,234,1770-11-11,1770,Hieronimus Dworecki,,,Anna Bachowna,,,Putniki,Putniki,Joannes Kononczyk; Laurentius Jasinski
+493,234,1770-11-11,1770,Basilius Dziaduk,,,Agrippina Maczykowna,,,Zuki,Zuki,Zacharias Kasperowicz; Jacobus Dziaduk
+494,234,1770-11-11,1770,Casimirus Dziedzic?,,,Elisabetha Mlechowna,,,,,Simeon Kozieniewicz?; Jacobus Piotrowski
+495,234,1770-11-14,1770,Laurentius Kazanowicz,,,Constantia Kuyska?,,,Radoszkowicze,Radoszkowicze,Franciscus Rudkowski; Jacobus Zaleski
+496,234,1770-11-14,1770,Nicolaus Bublis,,,Marianna Strzelicowna,,,Manuily,Manuily,Alexander Ankudowicz; Georgius Petrusionek
+497,234,1770-11-14,1770,Matheus Szykowski,,,Agatha Butachowna,,,Powiazyn,Powiazyn,Lucas Szykowski; Joannes Honon
+498,234об,1770-11-18,1770,Josephus Kutakowicz,,,Marianna Swiczykowna?,,,Hłuszany,Hłuszany,Joannes Kawina; Nicolaus Kutakowicz
+499,234об,1770-11-18,1770,Leo Kulikowski,,,Sophia Downarowna,,,Kaszyn?,Kaszyn?,Dominicus Romankiewicz; Thomas Chwiedorowicz
+500,234об,1770-11-25,1770,Andreas Brastawiec,,,Marianna Dragunowna,,,Hołowacze,Hołowacze,Thadeus Warhan; Basilius Kawczuka?
+501,234об,1771-01-27,1771,Basilius Kic?,,,Apolonia Harasimowiczowna,,,Nowy Dwor,Nowy Dwor,Leo Paulonek; Daniel Sawczyk
+502,234об,1771-02-03,1771,Franciscus Witkowski,,,Francisca Kasperowiczowa,,,Szczerbiny,Szczerbiny,Joannes Zerdecki; Joannes Łozowski
+503,234об,1771-02-03,1771,Casimirus Jaruk,,,Catharina Szuszkiewiczowna,,,,,Constantinus Jaruk; Antonius Oleszkiewicz
+504,234об,1771-02-10,1771,Martinus Iwaszkiewicz,,,Rosalia Jeleńska,,,Manuily,Manuily,Georgius Iwaszkiewicz; Michael Kutakowicz
+505,234об,1771-02-10,1771,Joannes Marszczonek?,,,Marianna Paszkowska,,,Hołowacze,Hołowacze,Andreas Orłowski; Joannes Kasperowicz
+506,234об,1771-05-03,1771,Matheus Sawaśok?,,,Anna Kiczanka?,,,Nowy Dwor,Nowy Dwor,Casimirus Paszkowski; Alexius Dragun
+507,234об,1771-05-12,1771,MD Simeon Okulicz,,,MD Catharina Janowska,,,Budzki,Budzki,Hyacinthus Janowski; Josephus Plewako
+508,234об,1771-05-12,1771,Martinus Harasimowicz,,,Agatha Kotabinska,,,,,Antonius Oleszkiewicz; Michael Łozowski
+
+## Погребения
+№,Лист,Дата,Год,Пол,Умерший,Возраст,Деревня,Дата погребения,Причина смерти,Где погребён
+1,263,1750-07,1750,Ж,Catharina Ciechanowska,,,,,
+2,263,1750-08-17,1750,М,Symon Genecł?,,,,,
+3,263,1750-12-30(?),1750,Ж,Helena Swiętorzecka,,,,,
+4,263,1750 (II/17.III),1750,М,"Ill. Mag. Alexandra z Maciejowskich Mirkowiczowa?, cześnikowa Mińska",,,,,
+5,263,1750 (23.I/26.III),1750,Ж,Gen. Dominica Bogumila z Zabłockich Strzałkowska?,,,,,
+6,263,1750-05-06,1750,М,Franciscus Maliszewski,,,,,
+7,263,1750-05-29,1750,М,Symon Meszkowski?,,,,,
+8,263,1751 (16),1751,Ж,Anna Kusinska,,,,,
+9,263,1751-06,1751,М,Stephanus Bildziukiewicz,,,,,
+10,263,1751-07,1751,М,... Sadowski,,,,,
+11,263,1751-07,1751,М,Casimirus Chłopicki,,,,,
+12,263,1751-08,1751,М,infans Gasper Hromik,,,,,
+13,263,1751-10,1751,М,infans Stephanus Jurkiewicz,,,,,
+14,263,1751-11,1751,М,infans Joannes Anonowicz?,,,,,
+15,263об,1751-11,1751,Ж,Teressia Pietraszkowna,,,,,
+16,263об,1761-11-21,1761,Ж,infans Marianna Plewakowna,,,,,
+17,263об,1761-11,1761,Ж,Bogumila Plewaczyna,,,,,
+18,263об,1761-11,1761,М,D. Antonius Dulicz,,,,,
+19,263об,1762-01-12,1762,Ж,Anna Kukielowna,,,,,
+20,263об,1762-01-13,1762,М,Jacobus Bachmatowicz,,,,,
+21,263об,1762-01-22,1762,М,Augustinus Docznat?,,,,,
+22,263об,1762-01,1762,М,Leo Bachmatowicz,,,,,
+23,263об,1762-01-29,1762,М,Constantinus Downar,,,,,
+24,263об,1762-02-05,1762,М,Adamus Guz?,,,,,
+25,263об,1762-02-08,1762,М,Dobysz,,,,,
+26,263об,1762-03,1762,Ж,Catharina Jarmaczycha,,,,,
+27,263об,1762-04-13,1762,М,Michael Juszkiewicz,,,,,
+28,263об,1762-04,1762,Ж,Constancia Prasecka?,,,,,
+29,263об,1762-05,1762,Ж,Anna Szykowska,,,,,
+30,264,1752-05-07,1752,М,Petrus Kic?,,,,,
+31,264,1752-05-20,1752,М,Joannes Jurkiewicz et uxor Barbara,,,,,
+32,264,1752-06-01,1752,М,Martinus Szelengowski,,,,,
+33,264,1752-06-29,1752,М,Paulus Rec?,,,,,
+34,264,1752-06-12,1752,Ж,puella Dorota Francisca Maliszewska,,,,,
+35,264,1752-06-13,1752,М,Kołtun?,,,,,
+36,264,1752-06-22,1752,М,Dominicus Radziewski?,,,,subito,
+37,264,1752-06-22,1752,Ж,Catharina Szymkiewiczowa,,,,,
+38,264,1752-07-24,1752,Ж,Eudoxia Kutakowiczowa,,,,,
+39,264,1752-08-11,1752,М,Antonius Zymkiewicz?,,,,,
+40,264,1752-08-23,1752,Ж,Anna pauper,,,,,
+41,264,1752-12-10,1752,Ж,Magdalena Niemcewiczowa,,,,,
+42,264,1752-12-24,1752,Ж,Theodora Bildziukiewiczowa,,,,,
+43,264,1752-12,1752,М,Laurentius Sinica,,,,,
+44,264,1753-01-06,1753,М,puer Thadeus Lichodziejczyk,,,,,
+45,264,1753-01-14,1753,М,Mathias Suchodolski,,,,,
+46,264,1753-01-22,1753,М,Joannes Plewako,,,,,in Ecclesia
+47,264,1753-02-05,1753,Ж,Marianna Buchowna?,,,,,
+48,264об,1753-02-11,1753,М,Żurawski,,,,,
+49,264об,1753-03-01,1753,М,Nicolaus Żurawski,,,,,
+50,264об,1753-03-05,1753,М,Mag. Catharina Ciechanowiczowa,,,,,
+51,264об,1753-03-06,1753,М,Nicolaus Kazanowicz,,,,,
+52,264об,1753-03-11,1753,Ж,puella Agnieszka Narbutowiczowna (×2?),,,,,
+53,264об,1753-03-24,1753,Ж,puella Marianna Narubowna?,,,,,
+54,264об,1753-03-28,1753,М,Nicolaus Zegilewski,,,,,
+55,264об,1753-03,1753,М,Andreas Łosi?,,,,,
+56,264об,1753-05-09,1753,М,Stephanus Cynow?,,,,,
+57,264об,1753-05-21,1753,М,parvulus Laurentius Hrzatkowski,,,,,
+58,264об,1753-05-21,1753,Ж,Regina Hołubowa,,,,,
+59,264об,1753-05-26,1753,М,Mag. Anna Bachmatowiczowa,,,,,
+60,264об,1753-06-25,1753,Ж,Cristina Arolizowa?,,,,,
+61,264об,1753-06-30,1753,М,parvulus Laurentius Bilecki?,,,,,
+62,264об,1753-10-06,1753,Ж,puella 17 lat Anna Kuszinska,,,,,
+63,265,1753-10-16,1753,Ж,"Constantia Kusinska, 4",5 г.,,,,
+64,265,1754-01-06,1754,М,Jacobus Ancyperowicz de Villa Hłuszany,,,,,
+65,265,1754-01-12,1754,Ж,Marianna Piecka?,,,,,
+66,265,1754-01-14,1754,Ж,Magdalena de Villa Zalesie,,,,,
+67,265,1754-01-31,1754,М,... de Villa Hłuszany,,,,,
+68,265,1754-02-08,1754,М,"infans Franciscus Plewak?, 3 г., de Villa Daszki",,,,,
+69,265,1754-03-10,1754,Ж,nobilis Helena Krasowska ex Villa Wierobłowka?,,,,,
+70,265,1754-03,1754,М,Nicolaus Stasiewicz,,,,,
+71,265,1754-03-23,1754,Ж,"Lucia Mazurowna?, ex Castello Rad.",,,,,
+72,265,1754-10-17,1754,М,"Joannes Wolski, ex civitate",~45 л.,,,,
+73,265,1755-01-10,1755,Ж,Marianna Jurkiewiczowna,30 л.,,,,
+74,265,1755-02-19,1755,М,Stanislaus Kozieł,~30 л.,,,,
+75,265об,1755-02-20,1755,М,Paulus Jaworowski,~30 л.,,,,
+76,265об,1755-03-08,1755,Ж,Anna Chwoszczewska?,~70 л.,,,,
+77,265об,1755-03-10,1755,М,Joannes Filipowicz,~50 л.,,,,
+78,265об,1755-03-13,1755,Ж,Anna Jurkiewiczowa,25 л.,,,,
+79,265об,1755-03-14,1755,Ж,Constantia Głuchowa?,30 л.,,,,
+80,265об,1755-05-06,1755,М,Josephus Stasiewicz ex oppido Raukowicze,,,,,
+81,265об,1755-05-11,1755,Ж,"puella Marianna, f. Joannis Nowicki",7 л.,,,,
+82,265об,1755-05-21,1755,М,"Basilius, famulus MD Wołodkowicz, capitanei Hajnensis",,,,,
+83,265об,1755-06-05,1755,М,Adamus Harasimowicz ex Villa Bucki,,,,,
+84,265об,1755-06-05,1755,М,Thomas Bujewski ex oppido Pieciule,,,,утонул,
+85,265об,1755-06-06,1755,Ж,"Catharina Sienkiewiczowa, ex Castello",,,,,
+86,265об,1755-07-26,1755,М,"Petrus Łazicz?, ex Castello",,,,,
+87,265об,1755-07,1755,Ж,infans Catharina,,,,,
+88,265об,1755-07-14,1755,Ж,"infans Agatha, f. Nicolai Karenga",,,,,
+89,265об,1755-08,1755,Ж,Marianna Kiciowa?,,,,,
+90,266,1755-10-01,1755,Ж,"infans Agatha, f. D. Stephani Plewako ex oppido Baciaczyn? (Baciaszyn?)",,Baciaczyn?,,,
+91,266,1755-11-05,1755,М,Josephus Bledowicz?,,,,,
+92,266,1755-11,1755,М,Antonius Wolski ex Castello,,,,subito,
+93,266,1755-12,1755,М,Laurentius Chwaszczewski,,,,,
+94,266,1756-03-15,1756,М,Basilius Filipowicz,,,,,
+95,266,1756-05-04,1756,Ж,puella Marianna Głuchowna,2 г.,,,,
+96,266,1756-05-15,1756,М,"puer Joannes Kraczonek, 2 г., ex Castello",,,,,
+97,266,1756-05-27,1756,Ж,"Marianna, uxor Michaelis Niedzwiecki + дочь",,,,при родах,
+98,266,1756-06-10,1756,М,Antonius Kraczonek,~40 л.,,,,
+99,266,1756-05,1756,М,Josephus Dziekiewicz?,,,,subito,
+100,266,1756-06-10,1756,М,puer 12 л. Mathias ex aula Huja,,Huja,,,
+101,266,1756-06-21,1756,М,Symon Ulski ex Castello,,,,,
+102,266,1756-06-21,1756,М,Stanislaus Jurkiewicz ex Castello,,,,,
+103,266,1756-06-27,1756,М,infans Thadeus Ulski,,,,,
+104,266,1756-07-24,1756,М,"Joannes Szury?, ~40 л., ex pago Powiazyn",,Powiazyn,,,
+105,266об,1756-10-21,1756,М,puer 2 г. Ignatius Leszczyk? ex Villa Trusewicze,,,,,
+106,266об,1756-10-22,1756,М,D. Antonius Sawkiewicz? senior Bursae,~75 л.,,,,
+107,266об,1756-10-23,1756,Ж,Constantia Głuchowa,60 л.,,,,
+108,266об,1756-10-24,1756,М,cyganus,,,,,
+109,266об,1756-11-01,1756,Ж,"Elisabetha, f. Josephi Niemcewicz",,,,,
+110,266об,1756-11-02,1756,М,"Gasparus, f. Bartholomei Głuch",,,,,
+111,266об,1756-11-02,1756,Ж,"Agatha, ~30 л., uxor Nicolai Raszy? ex pago Hłuszany",,Hłuszany,,при родах,
+112,266об,1756-11-09,1756,Ж,"Catharina, f. Catharinae Jakubowiczowa viduae",3 г.,,,,
+113,266об,1756-11-15,1756,Ж,Marianna Bildziukiewiczowa,~40 л.,,,,
+114,266об,1756-11-20,1756,М,"Mathias Dominicus Zachwalinski, senior Bursae",~40 л.,,,,
+115,266об,1756-12-10,1756,М,Joannes Szutowicz?,~90 л.,,,,
+116,266об,1757-02-24,1757,Ж,"Anna Szaułuchowa vidua, ~70 л., ex pago Hłuszany",,Hłuszany,,,
+117,266об,1757-03-12,1757,М,"Simon Daszko?, ~80 л., ex pago Baszty/Bakszty",,Bakszty,,,
+118,266об,1757-03-22,1757,М,"Bartholomeus Kotakowicz, ~25 л., ex pago Hłuszany",,Hłuszany,,,
+119,267,1757-03-29,1757,М,Clara? Kukielowa ex Villa Budzki,~70 л.,Bucki,,,
+120,267,1757-04-02,1757,Ж,Theodora Dotnarowna? virgo,50 л.,,,,
+121,267,1757-04-05,1757,М,"puer Thadeus, f. Mathei Sinka?",,,,,
+122,267,1757-04-07,1757,Ж,"Katharyna Haryniedowa?, ~50 л., ex pago Hłuszany",,Hłuszany,,,
+123,267,1757-04,1757,Ж,Sophia Karegowa,~45 л.,,,,
+124,267,1757-04-08,1757,М,"puer ~7 л., f. Mathei Sinka?, ex Castello",,,,,
+125,267,1757-04-09,1757,М,"puer Marcus, f. Symonis Gawrik",2 г.,,,,
+126,267,1757-04-14,1757,М,Franciscus Litawski,~20 л.,,,,
+127,267,1757-04-16,1757,М,"Michael Sinica, ~90 л., ex Castello",,,,,
+128,267,1757-04-19,1757,Ж,Martiana Oczkiewiczowa?,~40 л.,,,,
+129,267,1757-04-22,1757,Ж,Catharyna Karegowa,~90 л.,,,,
+130,267,1757-04-24,1757,М,"Franciscus Jaszkiewicz?, ~90 л., ex Castello",,,,,
+131,267,1757-04-29,1757,М,Joannes Kotakowicz ex pago Czaykowszczyzna,~59 л.,Czaykowszczyzna,,,
+132,267,1757-05-07,1757,Ж,Prudentiana Kosciuszkowa? vidua,~60 л.,,,,
+133,267об,1757-05-11,1757,М,"Agnes Kasperowiczowa vidua, ex Castello",,,,,
+134,267об,1757-05-18,1757,М,"Joannes Liniewski, 2 г., ex Castello",,,,,
+135,267об,1757-05-19,1757,М,"Franciscus Kozanewicz, 3 г., ex Castello",,,,,
+136,267об,1757-05,1757,Ж,Marianna Wolska,~16 л.,,,,
+137,267об,1757-08-04,1757,Ж,"Rozalia Nowodworska?, ~90 л., ex Villa Dołhorad?",,,,,
+138,267об,1757-09-03,1757,М,Nob. Michael Janowski ex Villa Budzki,~50 л.,Bucki,,,
+139,267об,1757-09-15,1757,М,parvulus Paulus Jaworowski,2 г.,,,,
+140,267об,1757-10-10,1757,Ж,"Catharina Chwiedorowa?, ~90 л., ex pago Hłuszany",,Hłuszany,,,
+141,267об,1757-10,1757,Ж,"Johanna Suszycka?, ~30 л., ex Villa Trusewicze",,,,,
+142,267об,1757-10-12,1757,М,"Mathias Bielski, faber murarius, ~40 л., ex Castello",,,,,
+143,267об,1757-10,1757,Ж,"Rozalia Zygielewska?, ~18 л., ex Villa Woraczyn?",,,,,
+144,267об,1757-10-17,1757,Ж,"Anna Masłowska vidua, ~70 л., ex Castello",,,,,
+145,267об,1757-10-18,1757,М,D. Adam Dizerlot?,~32 л.,,,,
+146,267об,1757-10-26,1757,М,"Adam Byez?, ~50 л., ex Zbarowicze?",,,,,
+147,268,1757-12-28,1757,Ж,Helena Siniczanka,~16 л.,,,,
+148,268,1758-01-10,1758,М,Matheus Sadowski,10 л.,,,,
+149,268,1758-02-03,1758,Ж,Antonina Pietraszkowa,,,,,
+150,268,1758-05-01,1758,М,Joannes Kutakowicz,,,,,
+151,268,1758-05,1758,Ж,Rozalia vidua,,,,,
+152,268,1758-06-26,1758,М,Joannes Trycz? ex pago Zbarowicze?,~50 л.,,,,
+153,268,1758-06-25,1758,М,Joannes Czyrak? ex pago Pieciul,,Pieciul,,,
+154,268,1758-07-11,1758,М,Franciscus Galinski pauper,,,,,
+155,268,1758-07-13,1758,М,Martinus Bielski,9 л.,,,pokąsany przez psy,
+156,268,1758-09-14,1758,М,Maximilianus Ławinski? ex Castello,,,,subito,
+157,268,1758-09-17,1758,Ж,Anna Gawryczowa? ex Castello,,,,,
+158,268,1758-10-01,1758,Ж,"Anna Karegowa, ~60 л., ex Castello",,,,,
+159,268,1758-10-01,1758,Ж,"Marianna Gosiewiczowna? virgo, ~30 л., ex Castello",,,,,
+160,268,1758-10-31,1758,М,"Michael Hryniewicz, ~40 л., ex Castello",,,,,
+161,268об,1758-11-15,1758,Ж,"Anna Szybaylik?, ~20 л., ex Castello",,,,,
+162,268об,1758-11-16,1758,М,"Thomas Waszkiewicz?, 13 л., ex Castello",,,,,
+163,268об,1758-11-26,1758,М,"Symon Stasielewicz, ~40 л., ex pago Kamki?",,,,,
+164,268об,1759-01-21,1759,М,"Mathias Harasimowicz, ~30 л., ex Castello",,,,,
+165,268об,1759-02-06,1759,М,"Joannes Bublis, ~80 л., ex pago Manuily",,Manuily,,,
+166,268об,1759-02-06,1759,Ж,"Theophila Karpachowa?, 30 л., ex Castello",,,,,
+167,268об,1759-02-06,1759,М,Joannes Hawrylik ex pago Danielowo?,,,,,
+168,268об,1759-02-19,1759,М,"Joannes Hłuwicz?, 3 г., ex pago Łuszany?",,,,,
+169,268об,1759-02,1759,М,"Stanislaus Jurkiewicz, 10 л., ex Castello",,,,,
+170,268об,1759-04-04,1759,М,"Thomas Waszkiewicz, 15 л., ex Castello",,,,,
+171,268об,1759-04-11,1759,Ж,"Theodora Stanisiewicz?, ~80 л., ex pago Rogowo?",,,,,
+172,268об,1759-04-28,1759,М,"Joannes Bublis, 20 л., ex pago Manuily",,Manuily,,,
+173,268об,1759-04-29,1759,М,"Stephanus Oleszkiewicz, >56 л., ex Castello",,,,,
+174,269,1759-05-08,1759,Ж,"Theresia Downarowa, ~40 л., ex pago Budzki",,Bucki,,,
+175,269,1759-05-20,1759,М,"Thadeus Szneyder, >70 л., ex pago Migowka",,Migowka,,,
+176,269,1759-05-21,1759,М,"Michael Kitłaszewicz?, ~60 л., ex Castello",,,,,
+177,269,1759-06-04,1759,М,"Franciscus, 3 г., ex pago Hłuszany",,Hłuszany,,,
+178,269,1760-06-17,1760,М,"Michael Kazanowicz, ~36 л., ex Castello",,,,,
+179,269,1760-06-22,1760,М,"Thadeus Osipowicz?, ~15 л., ex Castello",,,,,
+180,269,1760-06-24,1760,Ж,"infans Jacobus, f. Michaelis Wolski",,,,,
+181,269,1760-06-24,1760,Ж,"Rozalia, f. Mag. Antonii Hrzatkowski",2 г.,,,,
+182,269,1760-06-27,1760,М,"Petrus Kolwowski?, ~30 л., ex Castello",,,,,
+183,270,1760-10-20,1760,М,Casimirus Kutakowicz,,Czaykowszczyzna,,,
+184,270,1760-11-10,1760,М,Stephanus Fiedorowicz,,Hłuszany,,,
+185,270,1760-11-29,1760,М,Basilius Kozłowicz?,~30 л.,Kaszyn?,,,
+186,270,1760-12-26,1760,Ж,Catharina Filipowiczowna,,Radoszkowicze,,,
+187,270,1760-12-30,1760,М,Casimirus Kutakowicz,~60 л.,Czaykowszczyzna,,,
+188,270,1761-01-10,1761,Ж,Apolonia Młynarczykowa,~40 л.,Wołoki,,,
+189,270,1761-01-20,1761,М,Georgius Wasilewski,~50 л.,Manuily,,,
+190,270,1761-01-30,1761,Ж,Catharina Szykowska,~30 л.,Radoszkowicze,,,
+191,270об,1761-02-12,1761,М,Simeon Casperowicz,~50 л.,Radoszkowicze,,,
+192,270об,1761-02-20,1761,М,GD Constantia Lichodziejewska,~60 л.,Dauborow,,,
+193,270об,1761-03-16,1761,М,Joannes Kasperowicz,~40 л.,Radoszkowicze,,,
+194,270об,1761-03-20,1761,Ж,Barbara Kunicka,~30 л.,,,,
+195,270об,1761-04-29,1761,М,GD Michael Downar,~60 л.,Bucki,,,
+196,270об,1761-06-11,1761,Ж,Euphrosina Stanisławska,~40 л.,Powiazyn,,,
+197,270об,1761-06-20,1761,Ж,Catharina Leszczynska,~60 л.,Pieciul,,,
+198,270об,1761-08-10,1761,М,GD Franciscus Swirszczewski?,~70 л.,,,,
+199,270об,1761-09-01,1761,Ж,Ursula,3 г.,Radoszkowicze,,,
+200,270об,1761-09-20,1761,Ж,Constantia Gawrykowa,~60 л.,Radoszkowicze,,,
+201,270об,1761-10-12,1761,Ж,Catharina Bielska infans,2 г.,Radoszkowicze,,,
+202,270об,1761-10-24,1761,Ж,Eudocia Rakowa,~70 л.,Wołoki,,,
+203,270об,1761-10-29,1761,М,GD Franciscus Janowski,~40 л.,,,,
+204,270об,1761-11-12,1761,М,Joannes Szykowski,~40 л.,Radoszkowicze,,,
+205,270об,1761-11-19,1761,М,GD Catharina Dąbrowska,~50 л.,Jurkowlany?,,,
+206,270об,1761-11-26,1761,М,Josephus Zawadzki,~70 л.,Radoszkowicze,,,
+207,270об,1761-12-03,1761,Ж,Cristina Witkowa?,~70 л.,Hłuszany,,,
+208,270об,1761-12-17,1761,Ж,Julianna Rabuszkowna,6 л.,Wołoki,,,
+209,271,1762-02-20,1762,Ж,Catharina Liwnikowska?,~60 л.,Hłuszany,,,
+210,271,1762-03-02,1762,Ж,Marta Zawadzka,~60 л.,Radoszkowicze,,,
+211,271,1762-03-04,1762,М,Thomas Rak,~16 л.,Wołoki,,,
+212,271,1762-03-05,1762,М,GD Josepha Nowodworska,1 г.,Dauborow,,,
+213,271,1762-03-06,1762,Ж,Marianna Czyrakowa,~60 л.,Pieciul,,,
+214,271,1762-03-30,1762,М,Michael Sadowski,~50 л.,Radoszkowicze,,,
+215,271,1762-03-30,1762,М,Nicolaus Oleszkiewicz,5 л.,Radoszkowicze,,,
+216,271,1762-04-02,1762,М,GD Benedictus Kukiel,1 г.,Bucki,,,
+217,271,1762-04-16,1762,М,Casimirus Maliszewski,~80 л.,Bachmatowka,,,
+218,271,1762-04-19,1762,М,Joannes Duczewski?,34 г.,Radoszkowicze,,,
+219,271,1762-04-21,1762,Ж,Marianna Masłowska vidua,~60 л.,Radoszkowicze,,,
+220,271,1762-04-21,1762,М,GD Franciscus Kukiel,~30 л.,Bucki,,,
+221,271,1762-05-22,1762,Ж,Catharina Wolska,4 г.,Powiazyn,,,
+222,271,1762-06-09,1762,М,Simeon Rotkiewicz,~50 л.,Zabicze,,,
+223,271,1762-07-14,1762,М,Thadeus Zugar,5 л.,Radoszkowicze,,,
+224,271,1762-07-19,1762,М,Ill. Mag. Antonius Pawlikowski,~80 л.,,,,
+225,271,1762-07-26,1762,М,Adamus Ankudowicz,60 л.,Zaburze?,,,
+226,271,1762-08-14,1762,Ж,Catharina Pietraszkowa,14 л.,Kaszyn,,,
+227,271,1762-11-30,1762,Ж,MD Marianna Miaszewiczowa?,~30 л.,Zaburze?,,,
+228,271об,1762-12-17,1762,М,Franciscus Sadowski,1 г.,Łowczewicze,,,
+229,271об,1762-12-20,1762,Ж,Anna Hromykowna,3 г.,Radoszkowicze,,,
+230,271об,1762-12-23,1762,Ж,Cristina Harelikowa,~40 л.,Harelikow?,,после родов,
+231,271об,1763-01-04,1763,М,MD Ignatius Swiętorzecki,7 мес.,Usza,,,
+232,271об,1763-01-25,1763,М,MD Joannes Sadowski,10 нед.,Łowczewicze,,,
+233,271об,1763-01-31,1763,Ж,Joanna Gorska vidua,~50 л.,Sołomerz?,,,
+234,271об,1763-02-07,1763,Ж,Anastasia Sztykowa? vidua,~70 л.,Wołoki,,,
+235,271об,1763-02-07,1763,М,Ignatius Bildziukiewicz,4 мес.,Radoszkowicze,,,
+236,271об,1763-02-17,1763,Ж,Agatha Romanowa vidua,~35 л.,Radoszkowicze,,,
+237,271об,1763-02-26,1763,М,Elisabeth Ciechanczykowna,12 нед.,Radoszkowicze,,,
+238,271об,1763-02-26,1763,М,Antonius Szneyder,6 л.,Migowka,,,
+239,271об,1763-03-02,1763,Ж,Marianna Kowalewska,6 мес.,Radoszkowicze,,,
+240,271об,1763-03-02,1763,Ж,Eudoxia Szczasna vidua,70 л.,Radoszkowicze,,,
+241,271об,1763-03-12,1763,Ж,Marianna Lichodziejewska,2 г.,Radoszkowicze,,,
+242,271об,1763-03-15,1763,М,Antonius Dulepski,1 г.,Radoszkowicze,,,
+243,271об,1763-03-16,1763,М,Jacobus Ancyperowicz,30 л.,Radoszkowicze,,,
+244,271об,1763-03-17,1763,М,Stanislaus Czyżewski,108 л.,Woytele,,,
+245,271об,1763-03-24,1763,Ж,Anna Ławinska virgo,16 л.,Radoszkowicze,,,
+246,272,1763-04-12,1763,М,Nicolaus Wierzbicki,18 л.,Radoszkowicze,,,
+247,272,1763-04-17,1763,Ж,Anna Siniczkowna,2 г.,Radoszkowicze,,,
+248,272,1763-04-19,1763,Ж,Petronella Dobrowska,10 л.,Radoszkowicze,,,
+249,272,1763-04-20,1763,Ж,Nob. Joanna Puzanowska vidua (par. Rakow),67 л.,,,,
+250,272,1763-05-02,1763,М,Jacobus Masłaionek?,81 г.,Hłuszany,,,
+251,272,1763-05-13,1763,М,Michael Ancyperowicz,6 мес.,Wierzmiejki,,,
+252,272,1763-05-21,1763,М,Michael Kazanowicz,58 л.,Radoszkowicze,,,
+253,272,1763-05-25,1763,Ж,Marianna Kasperowiczowna,~4 г.,Radoszkowicze,,,
+254,272,1763-06-05,1763,Ж,Magdalena Jurkiewiczowna,3 г.,Radoszkowicze,,,
+255,272,1763-06-29,1763,М,Aloisius Brzezinski,7 дн.,Radoszkowicze,,,
+256,272,1763-07-01,1763,М,"Simeon Kic, 0",5 г.,Radoszkowicze,,,
+257,272,1763-08-18,1763,М,"Ill. MD Joannes Bukaty, subdapifer Braslav.",~19 л.,,,,
+258,272,1763-08-19,1763,Ж,"Francisca Sowkowna? Łomorska, 0",5 г.,Radoszkowicze,,,
+259,272,1763-10-01,1763,Ж,Marianna Kozłowska,16 л.,Zabicze,,,
+260,272,1763-10-01,1763,М,Benedictus Kic,~60 л.,Radoszkowicze,,,
+261,272,1763-11-23,1763,М,Elisabeth Szykowska,~40 л.,Huja Dwor,,,
+262,272,1763-11-29,1763,Ж,Sofia Rutkowska,33 г.,Radoszkowicze,,,
+263,272,1763-12-01,1763,Ж,Cristina Tarasewiczowna,50 л.,Hamiewicze?,,,
+264,272,1763-12-19,1763,Ж,"Carolina Franzowa 43, Marianna Maliszewska 25, Zophia Pisarunkowa 30",,Radoszkowicze,,,
+265,272,1763-12-25,1763,Ж,Marianna Iwaszkiewiczowa,44 г.,,,,у старой униатской церкви
+266,272об,1763-12-26,1763,Ж,Clara Franzowna,11 мес.,Radoszkowicze,,,
+267,272об,1764-01-04,1764,М,Martinus Szwedko,9 мес.,Szczerbiny,,,похоронен у дер. Szczerbiny
+268,272об,1764-01-06,1764,М,Stephanus Ancyperowicz,20 л.,Radoszkowicze,,,
+269,272об,1764-03-10,1764,Ж,Barbara Szwedkowna,3 г.,Szczerbiny,,,
+270,272об,1764-03-12,1764,Ж,Anna Kluiowa,32 г.,Lisice,,,
+271,272об,1764-03,1764,Ж,Magdalena Szykowska,2 мес.,Radoszkowicze,,,
+272,272об,1764-03,1764,М,Nicolaus Liniewski,~40 л.,Radoszkowicze,,,
+273,272об,1764-03-17,1764,М,Casimirus Rabuszko,40 л.,Wołoki,,,
+274,272об,1764-03-31,1764,М,Thomas Maliszewski,65 л.,Bachmatowka,,,
+275,272об,1764-04-14,1764,М,Georgius Kluy,21 г.,Kisiele,,,
+276,272об,1764-04-14,1764,Ж,Marta Kluiowa,42 г.,Szczoki,,,
+277,272об,1764-04-24,1764,М,Stanislaus Kluy,~67 л.,Kisiele,,,
+278,272об,1764-04-26,1764,М,Andreas Tomkiewicz,~5 л.,Bakszty,,,
+279,272об,1764-04-26,1764,Ж,Cristina Hołubowiczowa,~80 л.,Migowka,,,
+280,272об,1764-07-02,1764,М,Mathias Jurkiewicz,,Radoszkowicze,,,
+281,272об,1764-07-04,1764,Ж,"Catharina Kayska, младенец",,Radoszkowicze,,,
+282,272об,1764-07-08,1764,М,Basilius Bardzieżewski?,50 л.,Budzki,,,похор. в Buchi
+283,272об,1764-07-15,1764,М,Ill. MD Franciscus Swiętorzecki,67 л.,Berwea?,,,
+284,272об,1764-08-01,1764,Ж,Ursula Chodkiewiczowna,4 г.,Radoszkowicze,,,
+285,272об,1764-08-08,1764,Ж,Giertruda Liniewska,3 г.,Radoszkowicze,,,
+286,272об,1764-08-14,1764,Ж,Catharina Dreczynska,20 л.,Radoszkowicze,,,
+287,272об,1764-09-11,1764,Ж,Marianna Dobrowska,5 мес.,Radoszkowicze,,,
+288,273,1764-10-04,1764,Ж,Anna Sienkiewiczowna,1 г.,Radoszkowicze,,,
+289,273,1764-10-25,1764,М,Agnes Kutakowiczowna,4 г.,Hłuszany,,,
+290,273,1764-11-27,1764,М,Georgius Hawlik,~100 л.,Chocianowszczyzna,,,
+291,273,1764-11-29,1764,М,Carolus Kutakowicz,3 г.,Oharki,,,
+292,273,1764-12-02,1764,Ж,Catharina Krawczukowna,4 г.,Wołoki,,,
+293,273,1764-12-05,1764,Ж,Agatha Szykowska,33 г.,Migowka,,,
+294,273,1764-12-09,1764,Ж,Catharina Ciemniewska,4 г.,Radoszkowicze,,,
+295,273,1764-12-21,1764,М,"Michael Lenczewski, peregrinus",,,,,
+296,273,1764-12-26,1764,Ж,Francisca Atrachimowiczowna,~22 г.,Radoszkowicze,,,
+297,273,1765-01-02,1765,М,Antonius Rabuszko,~70 л.,Wołoki,,,
+298,273,1765-01-06,1765,Ж,"Apolonia Siniczkowna, младенец",,Radoszkowicze,,,
+299,273,1765-01-12,1765,Ж,Marianna Szuszkiewiczowna,~20 л.,Radoszkowicze,,,
+300,273,1765-01-12,1765,Ж,"Dorothea Janowiczowna, младенец",,Migowka,,,
+301,273,1765-01-15,1765,М,Thomas Zychar?,24 г.,Homki?,,,
+302,273,1765-02-11,1765,Ж,Regina Siniczkowa,~90 л.,Radoszkowicze,,,
+303,273,1765-02-19,1765,М,"Ignatius Oleszkiewicz, младенец",,Woyciechowszczyzna,,,
+304,273,1765-02-28,1765,М,GD Paulus Pilecki,30 л.,Radoszkowicze,,,
+305,273,1765-03-14,1765,М,Elisabeth Jasielowa,40 л.,Szczerbiny,,,
+306,273,1765-03-22,1765,Ж,Marianna Pilecka,~67 л.,Radoszkowicze,,,
+307,273,1765-03-26,1765,М,Michael Lan,~54 г.,Radoszkowicze,,,
+308,273,1765-04-06,1765,М,MD Laurentius Romankiewicz,13 л.,Kaszyn,,,
+309,273,1765-05-13,1765,М,Joannes Chodkiewicz,~37 л.,Radoszkowicze,,,
+310,273,1765-05-24,1765,Ж,Eufrozyna Marszczonkowa,46 л.,Szczerbiny,,,
+311,273об,1765-06-04,1765,М,MD Casimirus Kostrowicki,~40 л.,Woytele,,,
+312,273об,1765-06-09,1765,Ж,Rosa Kazanowiczowa,,Radoszkowicze,,,
+313,273об,1765-06-09,1765,М,Nicolaus Masłaionek,60 л.,Huja,,,
+314,273об,1765-07-04,1765,М,Casimirus Chwienko,4 г.,Lisice,,,
+315,273об,1765-07-27,1765,Ж,Constantia Wolska,~30 л.,Radoszkowicze,,,
+316,273об,1765-07-30,1765,Ж,Catharina Ancyperowiczowa,~30 л.,Wierzmiejki,,,
+317,273об,1765-09-29,1765,М,Georgius Spodoba,40 л.,Radoszkowicze,,,
+318,273об,1765-10-10,1765,Ж,Anastasia Rabuszkowa,70 л.,Wołoki,,,
+319,273об,1765-10-30,1765,М,Gregorius Janowicz,55 л.,Radoszkowicze,,,
+320,273об,1765-12-19,1765,Ж,Helena Niemcewiczowna,5 л.,Radoszkowicze,,,
+321,273об,1766-01-12,1766,М,Joannes Juniewicz,70 л.,Migowka,,,
+322,273об,1766-01-25,1766,Ж,MD Marianna Oleszkiewiczowa,30 л.,Woyciechowszczyzna,,,
+323,273об,1766-03-05,1766,М,MD Josephus Janowski,~44 г.,Chocienczyce?,,,
+324,273об,1766-03-10,1766,Ж,Cristina Rutkowska,1 г.,Radoszkowicze,,,
+325,273об,1766-03-21,1766,Ж,Catharina Jurkiewiczowna,1 г.,Radoszkowicze,,,
+326,273об,1766-04-09,1766,М,Thadeus Harasimowicz,5 мес.,Radoszkowicze,,,
+327,273об,1766-04-10,1766,Ж,Dorothea Kotabinska?,90 л.,Radoszkowicze,,,
+328,273об,1766-04-12,1766,М,Jacobus Niemcewicz,1 г.,Radoszkowicze,,,
+329,273об,1766-04-14,1766,Ж,Bogumila Bielawska?,~30 л.,Buchi,,,
+330,273об,1766-04-19,1766,М,infans Mathias Chodkiewicz,3 мес.,Radoszkowicze,,,
+331,273об,1766-05-01,1766,Ж,Catharina Cynowska,~60 л.,Radoszkowicze,,,
+332,273об,1766-05-12,1766,М,MD Joannes Oleszkiewicz,5 мес.,Cyzranow?,,,
+333,273об,1766-05-12,1766,М,Bartholomeus Ancyperowicz,~4 г.,Wiazyn,,,
+334,274,1766-07-25,1766,Ж,Catharina Jenczelowa,~34 г.,Radoszkowicze,,,
+335,274,1766-08-05,1766,М,Alexius Prykacien,72 г.,Wołoki,,,
+336,274,1766-10-25,1766,М,GD Stanislaus Żukowski,36 л.,Zaborze?,,,
+337,274,1766-10-26,1766,М,Stephanus Kutakowicz,60 л.,Hłuszany,,,
+338,274,1766-11-05,1766,Ж,Anna Jedrzycowa?,74 г.,Radoszkowicze,,,
+339,274,1766-11-13,1766,Ж,Constancia Rutkowska,~56 л.,Radoszkowicze,,,
+340,274,1766-11-27,1766,Ж,Martha Szczasna,~60 л.,Radoszkowicze,,,
+341,274,1766-12-10,1766,Ж,MD Eva Pozanska? virgo,23 г.,Radoszkowicze,,,
+342,274,1766-12-12,1766,М,Andreas Kietbasko?,~70 л.,Radoszkowicze,,,
+343,274,1767-02-02,1767,Ж,Anna Sadowska,43 г.,Radoszkowicze,,,
+344,274,1767-02-26,1767,М,Joannes Siniczko,40 л.,Radoszkowicze,,,
+345,274,1767-02-27,1767,М,Joannes Ciemniewski,~50 л.,Radoszkowicze,,,
+346,274,1767-02,1767,М,Andreas Dulkiewicz,~50 л.,Radoszkowicze,,,
+347,274,1767-03-09,1767,Ж,Sophia Maiorowa?,50 л.,Jarmaki,,,похор. у дер. Jarmaki
+348,274,1767-03-13,1767,М,GD Martinus Tomkowicz,50 л.,Bakszty,,,
+349,274,1767-03-22,1767,Ж,Theodosia Łochowicz? ex urbe Newel,,Newel,,утонула в р. Usza,
+350,274,1767-03-23,1767,Ж,Rosa Wolska,70 л.,Radoszkowicze,,,
+351,274об,1767-04-24,1767,М,"Ignatius Wolski, младенец ~9 мес.",,Bakszty,,,
+352,274об,1767-05-08,1767,Ж,Euphrosina Maliszewska,70 л.,Radoszkowicze,,,
+353,274об,1767-05-17,1767,М,Antonius Wolski,~45 л.,Dekszniany?,,,
+354,274об,1767-05-21,1767,М,Jacobus Wolski,~46 л.,Radoszkowicze,,,
+355,274об,1767-07-06,1767,М,GD Michael Janowski,~25 л.,Chocienczyce?,,,
+356,274об,1767-12-13,1767,М,parvulus Simon Rodziewicz,3 г.,Radoszkowicze,,,
+357,274об,1767-12-13,1767,Ж,Cristina Kunicka,~70 л.,Powiazyn,,,
+358,274об,1767-12-14,1767,Ж,Apolonia Kutakowiczowa,30 л.,Radoszkowicze,,,
+359,274об,1767-12-19,1767,М,Theodorus Maciuta,~49 л.,Huja,,,
+360,274об,1767-12-23,1767,Ж,Catharina Chwienkowna,18 л.,Hłuszany,,,
+361,274об,1767-12-25,1767,Ж,Marianna Mleczkowa,90 л.,Pieciul,,,
+362,274об,1767-12-29,1767,М,Michael Ancyperowicz,~70 л.,Wierzmiejki,,,
+363,274об,1768-01-01,1768,М,Simeon Rodziewicz,~40 л.,Radoszkowicze,,,
+364,274об,1768-01-02,1768,М,"Nicolaus, puer de capella",11 л.,Radoszkowicze,,subito,
+365,274об,1768-01-03,1768,Ж,Magdalena Dzierkaczowa?,~49 л.,Radoszkowicze,,,
+366,274об,1768-06-26,1768,Ж,Regina Rydkiewiczowa?,~64 г.,Szczoki,,,
+367,274об,1768-06-29,1768,М,infans Joannes Szykowski,,Putniki,,,
+368,274об,1768-07,1768,М,infans Petrus Jasielewicz,~4 г.,Szczerbiny,,,
+369,274об,1768-07-26,1768,Ж,Anna Ancyperowiczowa,63 г.,Radoszkowicze,,,
+370,274об,1768-07-29,1768,М,infans Stephanus Szczasny,3 г.,Radoszkowicze,,,
+371,275,1768-08-06,1768,Ж,Catharina Szczasnowna,~6 л.,Radoszkowicze,,,
+372,275,1768-08-13,1768,Ж,Anastasia Szwedkowna,~15 л.,Szczerbiny,,,
+373,275,1768-09-06,1768,Ж,Catharina Lachowa,~60 л.,Radoszkowicze,,,
+374,275,1768-09,1768,М,Stanislaus Jakubowicz,3 г.,Radoszkowicze,,,
+375,275,1768-11-04,1768,М,Mathias Choynicki?,~100 л.,Budzki,,,
+376,275,1768-11-04,1768,М,Casimirus Zawadzki,6 мес.,Radoszkowicze,,,
+377,275,1768-11-05,1768,М,Joannes Mackiewicz,100 л.,Pieciul,,,
+378,275,1768-12-20,1768,М,Michael Szczasny,~3 г.,Radoszkowicze,,,
+379,275,1769-01-01,1769,Ж,Magdalena Wolska,~60 л.,Radoszkowicze,,,
+380,275,1769-01-24,1769,Ж,Zuzanna Maliszewska,~30 л.,Radoszkowicze,,,
+381,275,1769-02-10,1769,М,Georgius Łabysz,50 л.,Migowka,,,
+382,275,1769-02-27,1769,Ж,Theresia Wolska,~60 л.,Radoszkowicze,,,
+383,275,1769-02-28,1769,Ж,Apolonia Rabuszkowa,~90 л.,Wołoki,,,
+384,275,1769-03-15,1769,Ж,Benedicta Rakowna,~2 г.,Wołoki,,,
+385,275,1769-04-19,1769,Ж,Marianna Krawczykowna?,~8 л.,Radoszkowicze,,,
+386,275,1769-04,1769,Ж,Theodora Kołosowska?,~35 л.,Radoszkowicze,,,
+387,275,1769-04-24,1769,М,Nob. Nicolaus Hrasowski?,~36 л.,Dubrowy,,,
+388,275,1769-04-26,1769,Ж,Marianna Burczycha?,~90 л.,Radoszkowicze,,,
+389,275,1769-04-28,1769,Ж,Anna Ancyperowiczowa,~32 г.,Wierzmiejki,,,
+390,275,1769-05-04,1769,М,Basilius Kotabinski,~30 л.,Radoszkowicze,,,
+391,275,1769-05-20,1769,Ж,Cristina Jankowska,~60 л.,Chocienczyce?,,,
+392,275,1769-05-25,1769,М,Petrus Sadowski,~39 л.,Radoszkowicze,,,
+393,275об,1769-07-12,1769,Ж,Theresia Hołubowa,56 л.,Migowka,,,
+394,275об,1769-08,1769,Ж,Anastasia Butachowa,~40 л.,Czyrewicze?,,,
+395,275об,1769-08-20,1769,М,Petrus Hołubowicz,~60 л.,Migowka,,,
+396,275об,1769-10,1769,Ж,"Catharina Maliszewska, младенец",,Radoszkowicze,,,
+397,275об,1769-10-13,1769,М,Stephanus Szczygielewicz?,50 л.,Homki?,,,
+398,275об,1769-10-13,1769,М,"Jacobus Łozowski, младенец",,Szczerbiny,,,
+399,275об,1769-10-15,1769,М,Vincentius Jaworowski,6 л.,Radoszkowicze,,,
+400,275об,1769-10-29,1769,Ж,Magdalena Anuszkiewiczowna,7 л.,Wołoki,,,
+401,275об,1769-12-28,1769,М,Antonius Zmieczorowski,~90 л.,,,,
+402,275об,1770-01-09,1770,М,Antonius Kunicki,~60 л.,Powiazyn,,,
+403,275об,1770-02-11,1770,Ж,Cristina Masłaionkowa,~50 л.,Hłuszany,,,
+404,275об,1770-02-17,1770,Ж,Anna Zawadzka,~40 л.,Radoszkowicze,,,
+405,275об,1770-03,1770,Ж,Euphrosina Łabyszowa,~40 л.,Huja,,,
+406,275об,1770-04-03,1770,Ж,Helena Chwienkowna,~9 л.,Hłuszany,,,
+407,275об,1770-04-24,1770,М,Hieronimus Chwienko,~30 л.,Huja,,,
+408,275об,1770-05-09,1770,Ж,Marianna Pilecka,~30 л.,Radoszkowicze,,,
+409,275об,1770-05-09,1770,Ж,Anastasia Chwienkowa,~20 л.,Lisice,,,
+410,275об,1770-06-23,1770,М,Petrus Rutkiewicz,70 л.,Szczoki,,,
+411,275об,1770-06-30,1770,Ж,Helena Hołubowiczowa,~70 л.,Migowka,,,
+412,276,1770-07-19,1770,Ж,Barbara Leniewiczowa?,~72 г.,Bachmatowka,,,
+413,276,1770-07-26,1770,М,Thadeus Siniczko,~14 л.,Radoszkowicze,,,
+414,276,1770-09-30,1770,Ж,Giertruda Dąbrowska,25 л.,Łowczewicze,,,
+415,276,1770-10-20,1770,Ж,Anna Szelengowska,70 л.,Radoszkowicze,,,
+416,276,1770-10-29,1770,М,Franciscus Szwedko,50 л.,Szczerbiny,,,
+417,276,1770-12-07,1770,Ж,MD Justina Hrzatkowska,110 л.,Budzki,,,
+418,276,1771-01-13,1771,Ж,Martha Iwanowiczowa,~60 л.,,,,
+419,276,1771-01-26,1771,Ж,MD Marianna Oleszkiewiczowa (в склепе),,,,,
+420,276,1771-03-23,1771,М,"R. D. Casimirus Przygodzki, commendarius Rados.",~50 л.,,,,
+421,276,1771-02-27,1771,М,... Pieśicka?,~50 л.,Oharki,,,
+422,276,1771-03-01,1771,Ж,Helena Siniczkowa,~40 л.,Radoszkowicze,,,
+423,276,1771-03-11,1771,М,Petrus Harelik?,~50 л.,Chocianowszczyzna,,,
+424,276,1771-03-15,1771,Ж,Marianna Wolska,~60 л.,Radoszkowicze,,,
+425,276,1771-04-09,1771,М,Franciscus Stasiulewicz,~50 л.,Bakszty,,,
+426,276,1771-04-09,1771,Ж,MD Anna Tomkowiczowa,~40 л.,Daszki,,,
+427,276,1771-04-27,1771,Ж,Anastasia Hołowaczowa,~40 л.,Woytele,,,
+428,276,1771-04-30,1771,Ж,Magdalena Kuzmicha,~110 л.,Radoszkowicze,,,
+429,276,1771-05-04,1771,М,Nicolaus Ancyperowicz,~40 л.,Wierzmiejki,,,
+430,276,1771-05-06,1771,М,Simeon Łuczynkowski?,75 л.,Wierzmiejki,,,
+431,276,1771-05-11,1771,Ж,Rosa Niemcewiczowna,4 г.,Radoszkowicze,,,
+432,276,1771-05-30,1771,М,Stephanus Karpowicz,106 л.,Szczoki,,,
+

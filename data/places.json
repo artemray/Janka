@@ -2095,5 +2095,31 @@
    "hh": 41,
    "places": 10
   }
+ },
+ {
+  "id": "radaskovicy-kasciol",
+  "name": {
+   "ru": "Радошковичи",
+   "be": "Радашковічы",
+   "en": "Radaškovičy"
+  },
+  "church": {
+   "ru": "Костёл Святой Троицы",
+   "be": "Касцёл Святой Тройцы",
+   "en": "Church of the Holy Trinity"
+  },
+  "rite": "latin",
+  "lat": 54.159692,
+  "lng": 27.235522,
+  "coverage": 1,
+  "years": "1749–1771",
+  "stats": {
+   "b": 2,
+   "m": 508,
+   "d": 432
+  },
+  "icon": "img/radaskovicy-kasciol-icon.webp",
+  "page": true,
+  "alt": "Радошковичи Радашковічы Radaškovičy Radoszkowicze Радошковичский костёл Радашковіцкі касцёл Святой Троицы Trójcy kościół"
  }
 ]

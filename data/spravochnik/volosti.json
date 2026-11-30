@@ -517,7 +517,7 @@
  "parafjanauskaja": {"ru": "Парафьяновская волость", "be": "Парафьянаўская воласць", "en": "Parafjanaŭskaja volost", "uezd": "vilejski", "beAuto": true, "places": []},
  "parpliscskaja": {"ru": "Порплищская волость", "be": "Парплішчская воласць", "en": "Parpliščskaja volost", "uezd": "vilejski", "beAuto": true, "places": []},
  "rabunskaja": {"ru": "Рабуньская волость", "be": "Рабуньская воласць", "en": "Rabuńskaja volost", "uezd": "vilejski", "beAuto": true, "places": []},
- "radoskauskaja": {"ru": "Радошковская волость", "be": "Радошкаўская воласць", "en": "Radoškaŭskaja volost", "uezd": "vilejski", "beAuto": true, "places": []},
+ "radoskauskaja": {"ru": "Радошковская волость", "be": "Радошкаўская воласць", "en": "Radoškaŭskaja volost", "uezd": "vilejski", "beAuto": true, "places": ["p:radaskovicy-kasciol", "v:radaskovicy"]},
  "chaciencyckaja": {"ru": "Хотенчицкая волость", "be": "Хаценчыцкая воласць", "en": "Chacienčyckaja volost", "uezd": "vilejski", "beAuto": true, "places": []},
  "bystryckaja-vilenski": {"ru": "Быстрицкая волость", "be": "Быстрыцкая воласць", "en": "Bystryckaja volost", "uezd": "vilenski", "beAuto": true, "places": []},
  "vornianskaja": {"ru": "Ворнянская волость", "be": "Ворнянская воласць", "en": "Vornianskaja volost", "uezd": "vilenski", "beAuto": true, "places": []},

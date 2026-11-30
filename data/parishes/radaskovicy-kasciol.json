@@ -1,0 +1,149 @@
+{
+ "id": "radaskovicy-kasciol",
+ "name": {
+  "ru": "Радошковичи",
+  "be": "Радашковічы",
+  "en": "Radaškovičy"
+ },
+ "church": {
+  "ru": "Костёл Святой Троицы · Вилейский уезд",
+  "be": "Касцёл Святой Тройцы · Вілейскі павет",
+  "en": "Church of the Holy Trinity · Vilejka district"
+ },
+ "rite": "latin",
+ "panorama": "img/radaskovicy-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход Святой Троицы в местечке Радошковичи (в XVIII в. — Минское воеводство, в XIX в. — Вилейский уезд Виленской губернии). Первый деревянный костёл построен в середине XV века; нынешний каменный освящён в 1860 году. Индекс — метрическая книга 1749–1771 годов (НИАБ, ф. 937, оп. 5, д. 11): 508 браков и 432 погребения, а также две записи о крещениях. Записи — по-латыни, как в книге; «?» — неуверенное чтение. Индекс составлен с помощью ИИ и ещё не сверен со сканами.",
+  "be": "Рыма-каталіцкая парафія Святой Тройцы ў мястэчку Радашковічы (у XVIII ст. — Мінскае ваяводства, у XIX ст. — Вілейскі павет Віленскай губерні). Першы драўляны касцёл пабудаваны ў сярэдзіне XV стагоддзя; цяперашні мураваны асвячоны ў 1860 годзе. Індэкс — метрычная кніга 1749–1771 гадоў (НГАБ, ф. 937, воп. 5, спр. 11): 508 шлюбаў і 432 пахаванні, а таксама два запісы пра хрышчэнні. Запісы — па-латыні, як у кнізе; «?» — няпэўнае чытанне. Індэкс складзены з дапамогай ШІ і яшчэ не звераны са сканамі.",
+  "en": "The Roman Catholic parish of the Holy Trinity in the town of Radaškovičy (in the 18th century in the Minsk voivodeship, in the 19th in Vilejka district, Vilnia governorate). The first wooden church was built in the mid-15th century; the present stone church was consecrated in 1860. The index covers the register of 1749–1771 (National Historical Archives of Belarus, f. 937, inv. 5, file 11): 508 marriages and 432 burials, plus two baptism entries. Entries are in Latin as in the book; “?” marks an uncertain reading. The index was made with the help of AI and has not yet been checked against the scans."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/radaskovicy-kasciol/kreshchenija.csv",
+  "braki": "data/parishes/radaskovicy-kasciol/braki.csv",
+  "pogrebenija": "data/parishes/radaskovicy-kasciol/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/radaskovicy-kasciol-1749-1771-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/radaskovicy-kasciol-1749-1771.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/radaskovicy-kasciol/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/radaskovicy-kasciol/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/radaskovicy-kasciol/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "1749–1771: браки и погребения",
+  "be": "1749–1771: шлюбы і пахаванні",
+  "en": "1749–1771: marriages and burials"
+ },
+ "finds": [
+  {
+   "id": "RDS-F-01",
+   "kind": "record",
+   "date": "30.05.1771",
+   "source": "НИАБ, ф. 937, оп. 5, д. 11, л. 276",
+   "tag": {
+    "ru": "106 лет",
+    "be": "106 гадоў",
+    "en": "Aged 106"
+   },
+   "text": {
+    "ru": "В 1771 году в деревне Szczoki похоронен Stephanus Karpowicz — по записи, 106 лет. В книге 1749–1771 годов ещё пятеро умерших записаны в возрасте 100 лет и старше.",
+    "be": "У 1771 годзе ў вёсцы Szczoki пахаваны Stephanus Karpowicz — паводле запісу, 106 гадоў. У кнізе 1749–1771 гадоў яшчэ пяцёра памерлых запісаныя ва ўзросце 100 гадоў і старэй.",
+    "en": "In 1771 Stephanus Karpowicz of Szczoki was buried, aged 106 according to the entry. Five more of the dead in the 1749–1771 book are recorded as 100 or older."
+   },
+   "long": {
+    "ru": "Возраст в метриках XVIII века часто записывали на глаз и с округлением, поэтому такие числа нужно понимать приблизительно. Самые старшие в книге: Magdalena Kuzmicha (1771) и MD Justina Hrzatkowska (1770) — по 110 лет, Stanislaus Czyżewski (1763) — 108, Stephanus Karpowicz (1771, Szczoki) — 106, Mathias Choynicki и Joannes Mackiewicz (1768) — по 100.",
+    "be": "Узрост у метрыках XVIII стагоддзя часта запісвалі на вока і з акругленнем, таму такія лічбы трэба разумець прыблізна. Самыя старэйшыя ў кнізе: Magdalena Kuzmicha (1771) і MD Justina Hrzatkowska (1770) — па 110 гадоў, Stanislaus Czyżewski (1763) — 108, Stephanus Karpowicz (1771, Szczoki) — 106, Mathias Choynicki і Joannes Mackiewicz (1768) — па 100.",
+    "en": "Ages in 18th-century registers were often estimated and rounded, so such numbers are approximate. The oldest in the book: Magdalena Kuzmicha (1771) and MD Justina Hrzatkowska (1770), 110 each; Stanislaus Czyżewski (1763), 108; Stephanus Karpowicz (1771, Szczoki), 106; Mathias Choynicki and Joannes Mackiewicz (1768), 100 each."
+   }
+  },
+  {
+   "id": "RDS-F-02",
+   "kind": "record",
+   "date": "22.03.1767",
+   "source": "НИАБ, ф. 937, оп. 5, д. 11, л. 274",
+   "tag": {
+    "ru": "Утонула в Уше",
+    "be": "Утапілася ў Ушы",
+    "en": "Drowned in the Usza"
+   },
+   "text": {
+    "ru": "В марте 1767 года в книге умерших записана Theodosia Łochowicz из города Невеля — она утонула в реке Уше.",
+    "be": "У сакавіку 1767 года ў кнізе памерлых запісана Theodosia Łochowicz з горада Невеля — яна ўтапілася ў рацэ Ушы.",
+    "en": "In March 1767 the burial register lists Theodosia Łochowicz from the town of Newel, who drowned in the river Usza."
+   },
+   "long": {
+    "ru": "Запись о приезжей из далёкого Невеля — редкий в этой книге случай: обычно умершие — жители местечка и окрестных деревень. Ещё одного утонувшего, Thomas Bujewski «ex oppido Pieciule», записали в июне 1755 года.",
+    "be": "Запіс пра прыезджую з далёкага Невеля — рэдкі ў гэтай кнізе выпадак: звычайна памерлыя — жыхары мястэчка і навакольных вёсак. Яшчэ аднаго ўтопленіка, Thomas Bujewski «ex oppido Pieciule», запісалі ў чэрвені 1755 года.",
+    "en": "An entry for a visitor from distant Newel is rare in this book; usually the dead are townspeople and villagers from nearby. Another drowning, Thomas Bujewski “ex oppido Pieciule”, was recorded in June 1755."
+   }
+  },
+  {
+   "id": "RDS-F-03",
+   "kind": "record",
+   "date": "13.07.1758",
+   "source": "НИАБ, ф. 937, оп. 5, д. 11, л. 268",
+   "tag": {
+    "ru": "Покусан собаками",
+    "be": "Пакусаны сабакамі",
+    "en": "Mauled by dogs"
+   },
+   "text": {
+    "ru": "Летом 1758 года похоронен девятилетний Martinus Bielski. Причина смерти в записи: «pokąsany przez psy» — покусан собаками.",
+    "be": "Улетку 1758 года пахаваны дзевяцігадовы Martinus Bielski. Прычына смерці ў запісе: «pokąsany przez psy» — пакусаны сабакамі.",
+    "en": "In summer 1758 nine-year-old Martinus Bielski was buried. The cause of death in the entry: “pokąsany przez psy”, mauled by dogs."
+   },
+   "long": {
+    "ru": "Причины смерти в книге 1749–1771 годов указаны редко — обычно только у неожиданных смертей: «subito» (внезапно), «при родах», утонул. Тем заметнее эта запись о мальчике девяти лет.",
+    "be": "Прычыны смерці ў кнізе 1749–1771 гадоў пазначаны рэдка — звычайна толькі пры нечаканых смерцях: «subito» (раптоўна), «пры родах», утапіўся. Тым больш заўважны гэты запіс пра хлопчыка дзевяці гадоў.",
+    "en": "Causes of death are rarely given in the 1749–1771 book — usually only for unexpected deaths: “subito” (suddenly), in childbirth, drowned. This entry about a nine-year-old boy stands out all the more."
+   }
+  },
+  {
+   "id": "RDS-F-04",
+   "kind": "fact",
+   "date": "1758–1759",
+   "source": "НИАБ, ф. 937, оп. 5, д. 11, лл. 220–221",
+   "tag": {
+    "ru": "Жених греческого обряда",
+    "be": "Жаніх грэцкага абраду",
+    "en": "A Greek-rite groom"
+   },
+   "text": {
+    "ru": "В 1758 и 1759 годах в костёле венчались двое женихов с пометкой «ritus Graeci» — униаты (греко-католики), взявшие в жёны католичек.",
+    "be": "У 1758 і 1759 гадах у касцёле вянчаліся двое жаніхоў з паметкай «ritus Graeci» — уніяты (грэка-каталікі), якія ўзялі за жонак каталічак.",
+    "en": "In 1758 and 1759 two grooms marked “ritus Graeci” — Uniates (Greek Catholics) — married Catholic brides in the church."
+   },
+   "long": {
+    "ru": "Это Simon Michałonek и Magdalena Ujowska (1758) и Michael Szuszkowski и Catharina Czosnuchowna из Sycewicze (1759). Ещё одна запись книги говорит о соседстве обрядов: в 1763 году Marianna Iwaszkiewiczowa похоронена «у старой униатской церкви».",
+    "be": "Гэта Simon Michałonek і Magdalena Ujowska (1758) і Michael Szuszkowski і Catharina Czosnuchowna з Sycewicze (1759). Яшчэ адзін запіс кнігі гаворыць пра суседства абрадаў: у 1763 годзе Marianna Iwaszkiewiczowa пахавана «каля старой уніяцкай царквы».",
+    "en": "They are Simon Michałonek and Magdalena Ujowska (1758) and Michael Szuszkowski and Catharina Czosnuchowna of Sycewicze (1759). Another entry shows the two rites side by side: in 1763 Marianna Iwaszkiewiczowa was buried “by the old Uniate church”."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 937, оп. 5, д. 11",
+   "years": "1749–1771",
+   "records": "крещения 2, браки 508, погребения 432",
+   "link": ""
+  }
+ ],
+ "alt": "Радошковичи Радашковічы Radaškovičy Radoszkowicze Радошковичский костёл Радашковіцкі касцёл Святой Троицы Trójcy kościół",
+ "sheet": "1_3mdncR-b8SpvtMz8g0zOy21mmLHHpFethqf3V_Ke1w"
+}
