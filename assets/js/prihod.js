@@ -12,8 +12,9 @@
   const raw = {};
   document.title = `${pick(data.name)} — Янка | Janka`;
   $('hero').innerHTML = `${data.panorama ? `<img src="${esc(data.panorama)}" alt="">` : ''}
-    <div><h1>${esc(pick(data.name))}</h1><p>${riteBadge(data.rite, 16)}${esc(churchLine(pick(data.church)))}</p>${senderLine(data.senders)}</div>`;
-  $('hero').querySelectorAll('[data-snd]').forEach((b) => b.addEventListener('click', () => { if (window.JankaWrite) window.JankaWrite(b.dataset.snd, b.dataset.name); else if (window.JankaLogin) window.JankaLogin(); }));
+    <div><h1>${esc(pick(data.name))}</h1><p>${riteBadge(data.rite, 16)}${esc(churchLine(pick(data.church)))}</p></div>`;
+  placeSenders(data);
+  document.querySelectorAll('[data-snd]').forEach((b) => b.addEventListener('click', () => { if (window.JankaWrite) window.JankaWrite(b.dataset.snd, b.dataset.name); else if (window.JankaLogin) window.JankaLogin(); }));
   $('desc').textContent = pick(data.description);
 
   /* интересные находки: 3 случайные, «другие» листает дальше, наведение — полный текст */
@@ -355,3 +356,18 @@
   drawTable();
   document.addEventListener('janka-user', () => drawTable());
 })();
+
+/* «Индекс прислал» — под заголовком того документа, который человек прислал (решение автора 30.11.2026):
+   sec: 'records' (метрики — над таблицей записей), 'lists' (под «Списки прихожан · год»), 'sostav' (ревизии — под «Деревни прихода»);
+   без sec — метрики, если они есть, иначе списки, иначе «Деревни прихода» */
+function placeSenders(data) {
+  const all = data.senders || []; if (!all.length) return;
+  const def = data.records && Object.keys(data.records).length ? 'records' : data.lists && data.lists.length ? 'lists' : 'sostav';
+  const by = {}; all.forEach((x) => { const k = x.sec || def; (by[k] = by[k] || []).push(x); });
+  const put = (k, html) => {
+    if (k === 'records') { const r = document.getElementById('records-sec'); if (r) r.insertAdjacentHTML('afterbegin', html); }
+    else { const h = document.querySelector(`#${k}-sec .lists-head`); if (h) h.insertAdjacentHTML('afterend', html); }
+  };
+  Object.keys(by).forEach((k) => put(k, senderLine(by[k]).replace('class="votchina sender"', 'class="votchina sender sender-doc"')));
+}
+

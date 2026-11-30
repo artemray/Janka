@@ -165,8 +165,11 @@ function senderLine(senders) {
   if (!senders || !senders.length) return '';
   const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
   const lab = (s) => (s.sex === 'f' ? L3('Индекс прислала', 'Індэкс даслала', 'Index sent by') : L3('Индекс прислал', 'Індэкс даслаў', 'Index sent by'));
-  return `<p class="votchina sender">${senders.map((s) => `<span>${esc(lab(s))}${s.what ? ` (${esc(pick(s.what))})` : ''}: <b>${esc(s.name)}</b>${s.uid
-    ? ` <button type="button" class="linkbtn snd-write" data-snd="${esc(s.uid)}" data-name="${esc(s.name)}" title="${esc(L3('Написать, чтобы уточнить детали индекса', 'Напісаць, каб удакладніць дэталі індэкса', 'Write to ask about the index'))}"><i class="pis-i" aria-hidden="true"></i>${esc(L3('написать', 'напісаць', 'write'))}</button>` : ''}</span>`).join('<span class="votchina-sep"> · </span>')}</p>`;
+  /* имя — с облачком при наведении, как у дедича; «Написать» — в облачке (решение автора 30.11.2026) */
+  return `<p class="votchina sender">${senders.map((s) => `<span>${esc(lab(s))}${s.what ? ` (${esc(pick(s.what))})` : ''}: ${s.uid
+    ? `<span class="ded" tabindex="0" data-person="${esc(s.uid)}"><b>${esc(s.name)}</b><span class="ded-card" role="tooltip"><span class="ded-h"><b>${esc(s.name)}</b></span>`
+      + `<button type="button" class="btn-line ded-write" data-snd="${esc(s.uid)}" data-name="${esc(s.name)}"><i class="pis-i" aria-hidden="true"></i>${esc(L3('Написать', 'Напісаць', 'Write'))}</button></span></span>`
+    : `<b>${esc(s.name)}</b>`}</span>`).join('<span class="votchina-sep"> · </span>')}</p>`;
 }
 function targetHref(t) {
   const id = encodeURIComponent(String(t || '').slice(2));

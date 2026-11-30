@@ -59,8 +59,12 @@ service cloud.firestore {
         && request.resource.data.fromName is string && request.resource.data.fromName.size() <= 80
         && request.resource.data.toName is string && request.resource.data.toName.size() <= 80
         && request.resource.data.target is string && request.resource.data.target.size() <= 120;
-      allow update: if signedIn() && resource.data.toUid == request.auth.uid
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read']);
+      // получатель: прочитано и своя корзина (trashT — время в мс, goneT — удалено насовсем); отправитель — своя корзина (trashF, goneF)
+      allow update: if signedIn() && (
+        (resource.data.toUid == request.auth.uid
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read', 'trashT', 'goneT']))
+        || (resource.data.fromUid == request.auth.uid
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['trashF', 'goneF'])));
       allow delete: if signedIn() && (resource.data.fromUid == request.auth.uid || resource.data.toUid == request.auth.uid);
     }
   }

@@ -914,3 +914,10 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .cl-yes { color: var(--teal); font-weight: 600; }
 .cl-no { color: var(--red); }
 .docs-btn.docs-ico::before { content: '＋ '; }
+
+/* «Индекс прислал» под заголовком документа */
+.sender-doc { margin: -4px 0 12px; }
+#records-sec > .sender-doc { margin: 0 0 10px; }
+/* корзина почты */
+.ml-tnote { list-style: none; padding: 10px 14px; font-size: 12.5px; line-height: 1.45; color: var(--muted, #7a7266); border-bottom: 1px solid #ece4d4; }
+.ml-left { font-size: 11.5px; color: var(--muted, #7a7266); margin-left: 6px; }

@@ -26,7 +26,17 @@ const S = {
   all: L3('Все', 'Усе', 'All'), unread: L3('Непрочитанные', 'Непрачытаныя', 'Unread'),
   you: L3('вы', 'вы', 'you'), You: L3('Вы', 'Вы', 'You'), toYou: L3('вам', 'вам', 'you'), toW: L3('кому', 'каму', 'to'), with: L3('Переписка с', 'Перапіска з', 'Conversation with'),
   del: L3('удалить', 'выдаліць', 'delete'), delT: L3('Удалить ветку', 'Выдаліць галіну', 'Delete thread'),
-  delQ: L3('Удалить всю ветку? Письма исчезнут и у собеседника.', 'Выдаліць усю галіну? Лісты знікнуць і ў суразмоўцы.', 'Delete the whole thread? The letters will disappear for the other person too.'),
+  trash: L3('Корзина', 'Сметніца', 'Trash'),
+  trashNote: L3('Удалённые письма хранятся здесь 30 дней — их можно восстановить. Потом они удаляются насовсем. У собеседника письма остаются.',
+    'Выдаленыя лісты захоўваюцца тут 30 дзён — іх можна аднавіць. Потым яны выдаляюцца назаўсёды. У суразмоўцы лісты застаюцца.',
+    'Deleted letters are kept here for 30 days and can be restored. After that they are deleted for good. The other person keeps their copy.'),
+  trashNone: L3('Корзина пуста.', 'Сметніца пустая.', 'Trash is empty.'),
+  restore: L3('восстановить', 'аднавіць', 'restore'), restoreT: L3('Восстановить ветку', 'Аднавіць галіну', 'Restore thread'),
+  forever: L3('удалить насовсем', 'выдаліць назаўсёды', 'delete forever'), foreverT: L3('Удалить насовсем', 'Выдаліць назаўсёды', 'Delete forever'),
+  foreverQ: L3('Удалить эти письма насовсем? Восстановить их будет нельзя.', 'Выдаліць гэтыя лісты назаўсёды? Аднавіць іх будзе нельга.', 'Delete these letters forever? They cannot be restored.'),
+  left: (d) => L3(`удалится через ${d} дн.`, `выдаліцца праз ${d} дн.`, `deleted in ${d} d`),
+  errTrash: L3('Не получилось. Обновите страницу и попробуйте ещё раз.', 'Не атрымалася. Абнавіце старонку і паспрабуйце яшчэ раз.', 'Something went wrong. Reload the page and try again.'),
+  delQ: L3('Переместить всю ветку в корзину? 30 дней её можно будет восстановить.', 'Перамясціць усю галіну ў сметніцу? 30 дзён яе можна будзе аднавіць.', 'Move the whole thread to the trash? It can be restored for 30 days.'),
   back: L3('← Все письма', '← Усе лісты', '← All letters'), pick: L3('Выберите переписку слева.', 'Выберыце перапіску злева.', 'Choose a conversation on the left.'),
   noSubj: L3('Без темы', 'Без тэмы', 'No subject'),
   login: L3('Почта открывается после входа на сайт. Это бесплатно: нужна только почта или аккаунт Google.', 'Пошта адкрываецца пасля ўваходу на сайт. Гэта бясплатна: патрэбна толькі пошта або акаўнт Google.', 'Mail opens after signing in. It is free: an email address or a Google account is enough.'),
@@ -69,7 +79,7 @@ async function badge(u) {
   try { const c = JSON.parse(sessionStorage.getItem('janka-mail-' + u.uid) || 'null'); if (c && Date.now() - c.t < 120000) return setBadge(c.n); } catch (e) {}
   try {
     const r = await F.getDocs(F.query(F.collection(db, 'letters'), F.where('toUid', '==', u.uid)));
-    setBadge(r.docs.filter((x) => !x.data().read).length, u.uid);
+    setBadge(r.docs.filter((x) => { const d = x.data(); return !d.read && !d.trashT && !d.goneT; }).length, u.uid);
   } catch (e) {}
 }
 
@@ -142,11 +152,29 @@ function openWrite(toUid, toName, opts) {
 }
 
 /* ---------- страница «Почта» ---------- */
-let M = { all: [], threads: [], cur: '', filter: 'all', u: null, box: null };
+let M = { all: [], threads: [], trash: [], trashN: 0, cur: '', filter: 'all', u: null, box: null };
 async function load(u) {
   const [a, b] = await Promise.all([F.where('toUid', '==', u.uid), F.where('fromUid', '==', u.uid)].map((w) => F.getDocs(F.query(F.collection(db, 'letters'), w))));
-  const all = [...a.docs.map((x) => ({ id: x.id, in: true, ...x.data() })), ...b.docs.map((x) => ({ id: x.id, in: false, ...x.data() }))]
+  let all = [...a.docs.map((x) => ({ id: x.id, in: true, ...x.data() })), ...b.docs.map((x) => ({ id: x.id, in: false, ...x.data() }))]
     .sort((x, y) => sec(x) - sec(y));
+  /* корзина (решение автора 30.11.2026): «удалить» кладёт письмо в корзину своей стороны (trashT — получатель, trashF — отправитель, время в мс);
+     через 30 дней — насовсем (goneT/goneF); когда удалено с обеих сторон — документ стирается */
+  const old = all.filter((l) => !l[mine(l, 'gone')] && l[mine(l, 'trash')] && Date.now() - l[mine(l, 'trash')] > TRASH_MS);
+  if (old.length) { await Promise.all(old.map((l) => forget(l).catch(() => {}))); all = all.filter((l) => !old.includes(l)); }
+  all = all.filter((l) => !l[mine(l, 'gone')]);
+  M.trashN = all.filter((l) => l[mine(l, 'trash')]).length;
+  M.all = all; M.threads = group(all.filter((l) => !l[mine(l, 'trash')])); M.trash = group(all.filter((l) => l[mine(l, 'trash')]));
+}
+const TRASH_MS = 30 * 864e5;
+const mine = (l, k) => k + (l.in ? 'T' : 'F');
+async function forget(l) {   /* насовсем со своей стороны; если и собеседник удалил насовсем — стираем документ */
+  const other = l[(l.in ? 'gone' : 'gone') + (l.in ? 'F' : 'T')];
+  if (other || l.toUid === l.fromUid) return F.deleteDoc(F.doc(db, 'letters', l.id));
+  return F.updateDoc(F.doc(db, 'letters', l.id), { [mine(l, 'gone')]: true });
+}
+const toTrash = (l) => F.updateDoc(F.doc(db, 'letters', l.id), { [mine(l, 'trash')]: Date.now() });
+const unTrash = (l) => F.updateDoc(F.doc(db, 'letters', l.id), { [mine(l, 'trash')]: F.deleteField() });
+function group(all) {
   const T = {};
   all.forEach((l) => {
     const other = l.in ? l.fromUid : l.toUid;
@@ -160,8 +188,9 @@ async function load(u) {
     const last = t.letters[t.letters.length - 1];
     return { ...t, last, unread: t.letters.filter((l) => l.in && !l.read).length, root: t.letters[0].thread || t.letters[0].id };
   }).sort((x, y) => sec(y.last) - sec(x.last));
-  M.all = all; M.threads = threads;
+  return threads;
 }
+const curList = () => (M.filter === 'trash' ? M.trash : M.threads);
 async function mailPage(box, u) {
   M.box = box; M.u = u;
   if (!u) {
@@ -201,30 +230,30 @@ function go(key) {
   render();
 }
 function render() {
-  const cur = M.threads.find((t) => t.key === M.cur);
+  const cur = M.filter === 'trash' ? null : M.threads.find((t) => t.key === M.cur);
   if (cur) {   /* открытые входящие отмечаем прочитанными */
     const un = cur.letters.filter((l) => l.in && !l.read);
     un.forEach((l) => { F.updateDoc(F.doc(db, 'letters', l.id), { read: true }).catch(() => {}); l.read = true; l.wasNew = true; });
     cur.unread = 0;
   }
   const unreadAll = M.threads.reduce((s, t) => s + t.unread, 0);
-  const list = M.threads.filter((t) => M.filter === 'all' || t.unread);
-  const th = M.threads.find((t) => t.key === M.cur);
+  const list = M.filter === 'trash' ? M.trash : M.threads.filter((t) => M.filter === 'all' || t.unread);
+  const th = curList().find((t) => t.key === M.cur);
   M.box.innerHTML = `<div class="ml-bar">
       <button type="button" class="al-main ml-new"><img src="img/pismo.webp" alt="">${esc(S.newL)}</button>
-      <div class="ml-flt" role="group">${[['all', S.all], ['unread', S.unread + (unreadAll ? ` · ${unreadAll}` : '')]].map(([k, n]) => `<button type="button" data-f="${k}" aria-pressed="${M.filter === k}">${esc(n)}</button>`).join('')}</div>
+      <div class="ml-flt" role="group">${[['all', S.all], ['unread', S.unread + (unreadAll ? ` · ${unreadAll}` : '')], ['trash', S.trash + (M.trashN ? ` · ${M.trashN}` : '')]].map(([k, n]) => `<button type="button" data-f="${k}" aria-pressed="${M.filter === k}">${esc(n)}</button>`).join('')}</div>
     </div>
     <div class="ml-cols${th ? ' has-cur' : ''}">
-      <ul class="ml-list">${list.length ? list.map((t) => `<li><a href="pochta.html?t=${encodeURIComponent(t.key)}" data-k="${esc(t.key)}" class="ml-th${t.key === M.cur ? ' cur' : ''}${t.unread ? ' unr' : ''}">
+      <ul class="ml-list">${M.filter === 'trash' ? `<li class="ml-tnote">${esc(S.trashNote)}</li>` : ''}${list.length ? list.map((t) => `<li><a href="pochta.html?t=${encodeURIComponent(t.key)}" data-k="${esc(t.key)}" class="ml-th${t.key === M.cur ? ' cur' : ''}${t.unread ? ' unr' : ''}">
           <span class="ml-av">${initial(t.otherName)}</span>
           <span class="ml-th-b"><span class="ml-th-top"><b>${esc(t.otherName || '—')}</b><time>${esc(fmt(t.last.createdAt, true))}</time></span>
             <span class="ml-subj">${esc(t.subject || S.noSubj)}${t.letters.length > 1 ? ` <small>· ${t.letters.length}</small>` : ''}</span>
             <span class="ml-snip">${t.last.in ? '' : esc(S.you) + ': '}${esc(t.last.text.replace(/\s+/g, ' ').slice(0, 90))}</span></span>
-          ${t.unread ? `<span class="ml-n">${t.unread}</span>` : ''}</a></li>`).join('') : `<li class="ml-empty"><p>${esc(S.none)}</p><p class="ml-hint">${esc(S.noneHint)}</p></li>`}</ul>
-      <section class="ml-view">${th ? thread(th) : `<p class="ml-pick">${esc(M.threads.length ? S.pick : '')}</p>`}</section>
+          ${t.unread ? `<span class="ml-n">${t.unread}</span>` : ''}</a></li>`).join('') : (M.filter === 'trash' ? `<li class="ml-empty"><p>${esc(S.trashNone)}</p></li>` : `<li class="ml-empty"><p>${esc(S.none)}</p><p class="ml-hint">${esc(S.noneHint)}</p></li>`)}</ul>
+      <section class="ml-view">${th ? thread(th) : `<p class="ml-pick">${esc(list.length ? S.pick : '')}</p>`}</section>
     </div>`;
   M.box.querySelector('.ml-new').onclick = newLetter;
-  M.box.querySelectorAll('[data-f]').forEach((b) => b.addEventListener('click', () => { M.filter = b.dataset.f; render(); }));
+  M.box.querySelectorAll('[data-f]').forEach((b) => b.addEventListener('click', () => { const was = M.filter === 'trash'; M.filter = b.dataset.f; if (was !== (M.filter === 'trash')) M.cur = ''; render(); }));
   M.box.querySelectorAll('.ml-th').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); go(a.dataset.k); }));
   if (th) bindThread(th);
   setBadge(M.threads.reduce((s, t) => s + t.unread, 0), M.u.uid);
@@ -234,13 +263,16 @@ function thread(t) {
   return `<a href="pochta.html" class="ml-back linkbtn">${esc(S.back)}</a>
     <header class="ml-head"><h2>${esc(t.subject || S.noSubj)}</h2>
       <p>${esc(S.with)} <b>${esc(t.otherName || '—')}</b> · ${t.letters.length} ${esc(nLet(t.letters.length))}${about ? ` · <span class="ml-about" data-tg="${esc(about)}"></span>` : ''}
-        <button type="button" class="linkbtn danger ml-delt">${esc(S.delT)}</button></p></header>
+        ${M.filter === 'trash' ? `<button type="button" class="linkbtn ml-rest">${esc(S.restoreT)}</button> <button type="button" class="linkbtn danger ml-delt">${esc(S.foreverT)}</button>`
+          : `<button type="button" class="linkbtn danger ml-delt">${esc(S.delT)}</button>`}</p></header>
     <div class="ml-msgs">${t.letters.map((l) => `<article class="ml-msg${l.in ? '' : ' mine'}${l.wasNew ? ' new' : ''}" data-id="${esc(l.id)}">
         <p class="ml-meta"><span class="ml-av sm">${initial(l.in ? l.fromName : M.u.displayName)}</span><b>${esc(l.in ? (l.fromName || '—') : S.You)}</b> <span>→ ${esc(l.in ? S.toYou : (l.toName || '—'))}</span><time>${esc(fmt(l.createdAt))}</time>
-          <button type="button" class="linkbtn danger" data-del>${esc(S.del)}</button></p>
+          ${M.filter === 'trash' ? `<small class="ml-left">${esc(S.left(Math.max(1, Math.ceil((l[mine(l, 'trash')] + TRASH_MS - Date.now()) / 864e5))))}</small>
+            <button type="button" class="linkbtn" data-rest>${esc(S.restore)}</button> <button type="button" class="linkbtn danger" data-del>${esc(S.forever)}</button>`
+            : `<button type="button" class="linkbtn danger" data-del>${esc(S.del)}</button>`}</p>
         ${l.subject && l.subject !== t.subject ? `<p class="ml-s2">${esc(l.subject)}</p>` : ''}
         <div class="pis-text">${paras(l.text)}</div></article>`).join('')}</div>
-    ${M.u.emailVerified ? `<form class="ml-reply"><textarea name="t" rows="4" maxlength="3000" required placeholder="${esc(S.replyPh)}"></textarea>
+    ${M.filter === 'trash' ? '' : M.u.emailVerified ? `<form class="ml-reply"><textarea name="t" rows="4" maxlength="3000" required placeholder="${esc(S.replyPh)}"></textarea>
       <p class="al-msg" role="status"></p><button type="submit" class="al-main">${esc(S.send)}</button></form>` : `<p class="al-msg">${esc(S.verify)}</p>`}`;
 }
 function bindThread(t) {
@@ -248,15 +280,22 @@ function bindThread(t) {
   const ab = v.querySelector('.ml-about');
   if (ab) placeName(ab.dataset.tg).then((n) => { if (n) ab.innerHTML = `${esc(S.about)} <a href="${targetHref(ab.dataset.tg)}">${esc(n)}</a>`; });
   const last = v.querySelector('.ml-msg:last-child'); if (last && matchMedia('(min-width: 800px)').matches) v.querySelector('.ml-msgs').scrollTop = 1e6;
-  v.querySelectorAll('[data-del]').forEach((b) => b.addEventListener('click', async () => {
-    const id = b.closest('[data-id]').dataset.id;
-    try { await F.deleteDoc(F.doc(db, 'letters', id)); await load(M.u); if (!M.threads.some((x) => x.key === M.cur)) M.cur = ''; render(); } catch (e) {}
+  const T = M.filter === 'trash';
+  const redo = async (fn, ls) => {
+    try { await Promise.all(ls.map(fn)); } catch (e) { alert(S.errTrash); }
+    await load(M.u); if (!curList().some((x) => x.key === M.cur)) M.cur = ''; go(M.cur);
+  };
+  const byId = (b) => t.letters.find((l) => l.id === b.closest('[data-id]').dataset.id);
+  v.querySelectorAll('[data-del]').forEach((b) => b.addEventListener('click', () => {
+    if (T && !confirm(S.foreverQ)) return;
+    redo(T ? forget : toTrash, [byId(b)]);
   }));
-  v.querySelector('.ml-delt').addEventListener('click', async () => {
-    if (!confirm(S.delQ)) return;
-    await Promise.all(t.letters.map((l) => F.deleteDoc(F.doc(db, 'letters', l.id)).catch(() => {})));
-    await load(M.u); go('');
+  v.querySelectorAll('[data-rest]').forEach((b) => b.addEventListener('click', () => redo(unTrash, [byId(b)])));
+  v.querySelector('.ml-delt').addEventListener('click', () => {
+    if (!confirm(T ? S.foreverQ : S.delQ)) return;
+    redo(T ? forget : toTrash, t.letters);
   });
+  const rt = v.querySelector('.ml-rest'); if (rt) rt.addEventListener('click', () => redo(unTrash, t.letters));
   const f = v.querySelector('.ml-reply');
   if (f) f.addEventListener('submit', async (ev) => {
     ev.preventDefault();

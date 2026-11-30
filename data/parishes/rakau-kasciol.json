@@ -172,5 +172,17 @@
   }
  ],
  "alt": "Раков Ракаў Rakaŭ Raków Rakow Rakov Раковский костёл Ракаўскі касцёл костёл Девы Марии Розария Янушкевіч Januszkiewicz Сем шчасьлівых гадоў",
- "sheet": "1WZnzhO_s_sMsKKPiLfBP0rDNed8PG-z3ClouLzBlk6g"
+ "sheet": "1WZnzhO_s_sMsKKPiLfBP0rDNed8PG-z3ClouLzBlk6g",
+ "senders": [
+  {
+   "name": "Анатоль Анисько",
+   "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+   "sex": "m",
+   "what": {
+    "ru": "метрики 1925–1931",
+    "be": "метрыкі 1925–1931",
+    "en": "registers 1925–1931"
+   }
+  }
+ ]
 }

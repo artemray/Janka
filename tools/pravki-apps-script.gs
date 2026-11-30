@@ -24,7 +24,8 @@ const PER_HOUR = 40;                                          // не больш
 function doPost(e) {
   try {
     const d = JSON.parse(e.postData.contents);
-    if (d.action === 'owners') return out(owners());                       // кто дедич какой деревни или храма — открыто, без входа
+    if (d.action === 'owners') return out(owners());
+    if (d.action === 'person') return out(person(d));                       // карточка человека по UID (подпись «Индекс прислал») — открыто, без входа                       // кто дедич какой деревни или храма — открыто, без входа
     const u = checkUser(d.token);
     if (!u) return out({ ok: false, err: 'auth' });
     const act = d.action || 'edit';
@@ -131,6 +132,20 @@ function lands(uid) { const r = rows('Люди').find((x) => String(x[0]) === ui
 function pageTarget(page) { const m = /[?&]([pv])=([a-z0-9-]+)/.exec(String(page || '')); return m ? m[1] + ':' + m[2] : ''; }
 /* править сразу: великий князь — везде; староста — в своём уезде (и где он дедич); шляхтич — там, где он дедич */
 function canApply(uid, target) { const r = rank(uid); return r === GK || (HOLDERS.indexOf(r) >= 0 && covers(uid, r, lands(uid), target)); }
+/* карточка человека для облачка на сайте (как у дедича): только для UID, которые сайт сам показывает (≤ 20 за раз) */
+function person(d) {
+  const want = (Array.isArray(d.uids) ? d.uids : []).map(String).filter((x) => /^[A-Za-z0-9]{10,40}$/.test(x)).slice(0, 20);
+  const acc = {}, people = {};
+  if (!want.length) return { ok: true, people };
+  rows('Правки').forEach((r) => { if (String(r[1]).trim() === 'внесено') acc[String(r[11])] = (acc[String(r[11])] || 0) + 1; });
+  rows('Люди').forEach((r) => { const uid = String(r[0]); if (want.indexOf(uid) < 0 || people[uid]) return;
+    people[uid] = { name: String(r[1] || '').slice(0, 80), rank: normRank(r[5]), sex: String(r[7] || ''),
+      lands: String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean), accepted: acc[uid] || 0,
+      since: r[3] instanceof Date ? Utilities.formatDate(r[3], 'GMT', 'yyyy-MM-dd') : '' };
+  });
+  return { ok: true, people };
+}
+
 function owners() {
   const c = CacheService.getScriptCache(), hit = c.get('owners3'); if (hit) return JSON.parse(hit);
   const o = {}, kal = {}, people = {}, acc = {};

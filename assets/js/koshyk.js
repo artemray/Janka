@@ -136,6 +136,43 @@ function headCoins(m) {
   a.title = `${S.bal}: ${money(m.balance, 1)}`;
 }
 
+/* облачко человека — одно на всех страницах (решение автора 30.11.2026): имя · сословие, владения, правки, «Написать» */
+function dedCard(uid, P) {
+  const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
+  const ls = P.lands || [], uz = ls.filter((x) => x[0] === 'u'), wz = ls.filter((x) => x[0] === 'w'), kk = ls.filter((x) => x[0] === 'p'), dd = ls.filter((x) => x[0] === 'v' || x[0] === 'o');
+  return `<span class="ded-card" role="tooltip">
+      <span class="ded-h"><b>${esc(P.name)}</b> · ${esc(rankName(P.rank, P.sex))}</span>
+      ${uz.length ? `<span class="ded-row">${esc(L3('Староста', 'Стараста', 'Starosta of'))}: ${uz.map(itemLink).join(', ')}</span>` : ''}
+      ${wz.length ? `<span class="ded-row">${esc(L3('Державца', 'Дзяржаўца', 'Dzierżawca of'))}: ${wz.map(itemLink).join(', ')}</span>` : ''}
+      ${kk.length ? `<span class="ded-row">${esc(kalName(P.sex) + L3(' храмов', ' храмаў', ' of'))}: ${kk.map(itemLink).join(', ')}</span>` : ''}
+      ${dd.length ? `<span class="ded-row">${esc(P.sex === 'f' ? L3('Дедичка в', 'Дзедзічка ў', 'Dziedziczka of') : L3('Дедич в', 'Дзедзіч у', 'Dziedzic of'))}: ${dd.map(itemLink).join(', ')}</span>` : ''}
+      <span class="ded-row">${esc(L3('Внесено правок', 'Унесена правак', 'Corrections accepted'))}: <b>${P.accepted}</b>${P.since ? ` · ${esc(L3('на сайте с', 'на сайце з', 'on the site since'))} ${esc(fmt(P.since))}` : ''}</span>
+      <button type="button" class="btn-line ded-write" data-uid="${esc(uid)}"><i class="pis-i" aria-hidden="true"></i>${esc(L3('Написать', 'Напісаць', 'Write'))}</button>
+    </span>`;
+}
+
+/* «Индекс прислал»: то же облачко, что у дедича (данные — из owners или действие person сервера) */
+(async function () {
+  if (!window.JANKA_EDITS) return;
+  let els = [];
+  for (let i = 0; i < 60; i++) { els = [...document.querySelectorAll('.sender .ded[data-person]')]; if (els.length) break; await new Promise((r) => setTimeout(r, 250)); }
+  if (!els.length) return;
+  const uids = [...new Set(els.map((e) => e.dataset.person))];
+  const o = await loadOwners().catch(() => null), P = Object.assign({}, (o && o.people) || {});
+  const need = uids.filter((u) => !P[u]);
+  if (need.length) try {
+    const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'person', uids: need }) })).json();
+    if (r && r.ok) Object.assign(P, r.people || {});
+  } catch (e) {}
+  const have = uids.filter((u) => P[u]); if (!have.length) return;   /* старый скрипт или человека нет в «Людях» — остаётся простое облачко */
+  await loadNames(have.flatMap((u) => P[u].lands || []));
+  els.forEach((el) => { const u = el.dataset.person, x = P[u]; if (!x) return;
+    const old = el.querySelector('.ded-card'); if (old) old.outerHTML = dedCard(u, x);
+    const b = el.querySelector('.ded-write'); if (b) b.addEventListener('click', (e) => { e.preventDefault();
+      if (window.JankaWrite) window.JankaWrite(u, x.name); else if (window.JankaLogin) window.JankaLogin(); });
+  });
+})();
+
 /* дедич на странице храма или места: «Дедич: <имя аккаунта>»; при наведении — карточка (его владения, правки) и «Написать» */
 (async function () {
   const q = new URLSearchParams(location.search), t = /prihod\.html/.test(location.pathname) && q.get('p') ? 'p:' + q.get('p') : /derevnja\.html/.test(location.pathname) && q.get('v') ? 'v:' + q.get('v') : /derevnja\.html/.test(location.pathname) && q.get('o') ? 'o:' + q.get('o') : '';
@@ -167,22 +204,13 @@ function headCoins(m) {
       'Стараста (гродскі) — намеснік вялікага князя ў павеце ВКЛ: кіраваў паветам ад яго імя і ўзначальваў гродскі суд. На сайце стараста трымае цэлы павет: яго праўкі ва ўсіх храмах і вёсках павета ўносяцца без праверкі.',
       'Starosta (grodowy) — the grand duke’s governor of a district (powiat) in the Grand Duchy of Lithuania, who ran it on the ruler’s behalf and presided over the castle court. On this site the starosta holds a whole district: their corrections in all its churches and villages go in without review.')],
   };
-  const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
   const nKal = who.filter(([k]) => k === 'kal').length;
   const part = ([kind, uid], i) => {
     const P = o.people[uid], uz = P.lands.filter((x) => x[0] === 'u'), wz = P.lands.filter((x) => x[0] === 'w'), kk = P.lands.filter((x) => x[0] === 'p'), dd = P.lands.filter((x) => x[0] === 'v' || x[0] === 'o');
     /* несколько калятаров — одна подпись «Калятары:» и имена через запятую */
     const label = kind === 'kal' && i > 0 ? '' : `<span class="tip" tabindex="0" data-tip="${esc(TIP[kind][1])}">${esc(kind === 'ded' ? dedName(P.sex) : kind === 'kal' ? (nKal > 1 ? L3('Калятары', 'Калятары', 'Kolators') : kalName(P.sex)) : TIP[kind][0])}</span>: `;
     return `<span>${label}<span class="ded" tabindex="0"><b>${esc(P.name)}</b>
-    <span class="ded-card" role="tooltip">
-      <span class="ded-h"><b>${esc(P.name)}</b> · ${esc(rankName(P.rank, P.sex))}</span>
-      ${uz.length ? `<span class="ded-row">${esc(L3('Староста', 'Стараста', 'Starosta of'))}: ${uz.map(itemLink).join(', ')}</span>` : ''}
-      ${wz.length ? `<span class="ded-row">${esc(L3('Державца', 'Дзяржаўца', 'Dzierżawca of'))}: ${wz.map(itemLink).join(', ')}</span>` : ''}
-      ${kk.length ? `<span class="ded-row">${esc(kalName(P.sex) + L3(' храмов', ' храмаў', ' of'))}: ${kk.map(itemLink).join(', ')}</span>` : ''}
-      ${dd.length ? `<span class="ded-row">${esc(P.sex === 'f' ? L3('Дедичка в', 'Дзедзічка ў', 'Dziedziczka of') : L3('Дедич в', 'Дзедзіч у', 'Dziedzic of'))}: ${dd.map(itemLink).join(', ')}</span>` : ''}
-      <span class="ded-row">${esc(L3('Внесено правок', 'Унесена правак', 'Corrections accepted'))}: <b>${P.accepted}</b>${P.since ? ` · ${esc(L3('на сайте с', 'на сайце з', 'on the site since'))} ${esc(fmt(P.since))}` : ''}</span>
-      <button type="button" class="btn-line ded-write" data-uid="${esc(uid)}"><i class="pis-i" aria-hidden="true"></i>${esc(L3('Написать', 'Напісаць', 'Write'))}</button>
-    </span></span></span>`;
+${dedCard(uid, P)}</span></span>`;
   };
   const p = document.createElement('p'); p.className = 'votchina';
   p.innerHTML = who.map((w, i) => (i ? (w[0] === 'kal' && who[i - 1][0] === 'kal' ? '<span class="votchina-sep sep-c">, </span>' : '<span class="votchina-sep"> · </span>') : '') + part(w, i)).join('');
