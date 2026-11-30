@@ -40,11 +40,25 @@ const S = {
   itemHint: (p) => L3(`Отдельный храм или место можно открыть навсегда за ${money(p.item, 1)} — на его странице.`, `Асобны храм або месца можна адкрыць назаўсёды за ${money(p.item, 1)} — на яго старонцы.`, `A single church or place can be unlocked for good for ${money(p.item, 1)} — on its page.`),
   editsT: L3('Правки', 'Праўкі', 'Corrections'),
   earnT: L3('Как получить монеты', 'Як атрымаць манеты', 'How to earn coins'),
-  earnList: (p) => [
-    L3(`${money(p.edit, 1)} — за каждую внесённую правку (кнопка ✎\uFE0E в строке записи)`, `${money(p.edit, 1)} — за кожную ўнесеную праўку (кнопка ✎\uFE0E у радку запісу)`, `${money(p.edit, 1)} for every accepted correction (the ✎\uFE0E button in a record row)`),
-    L3(`${money(p.review || 1, 1)} — дедичу, калятару, державце или старосте за каждые 10 разобранных правок и воспоминаний`, `${money(p.review || 1, 1)} — дзедзічу, калятару, дзяржаўцу ці старасту за кожныя 10 разабраных правак і ўспамінаў`, `${money(p.review || 1, 1)} to a dziedzic, kolator, dzierżawca or starosta for every 10 corrections and memories reviewed`),
-    L3('за сканы, индексы, работу над индексом или поддержку — начисляет составитель', 'за сканы, індэксы, працу над індэксам або падтрымку — налічвае складальнік', 'for scans, indexes, work on the index or support — credited by the compiler'),
-  ],
+  /* «Как получить монеты» — по сословию человека (решение автора 30.11.2026) */
+  earnList: (p, m) => {
+    const r = (m && m.rank) || '', ls = (m && m.lands) || [], has = (pre) => ls.some((x) => x.indexOf(pre) === 0);
+    const out = [L3(`${money(p.edit, 1)} — за каждую свою внесённую правку: исправление записи (кнопка ✎\uFE0E), название или точку места, подтверждённое воспоминание`,
+      `${money(p.edit, 1)} — за кожную сваю ўнесеную праўку: выпраўленне запісу (кнопка ✎\uFE0E), назву ці пункт месца, пацверджаны ўспамін`,
+      `${money(p.edit, 1)} for each of your accepted corrections: a record fix (the ✎\uFE0E button), a place name or location, a confirmed memory`)];
+    const parts = [];
+    if (r === 'великий князь') parts.push(L3('за каждые 100 правок по всему сайту', 'за кожныя 100 правак па ўсім сайце', 'per 100 corrections across the site'));
+    if (has('v:') || has('o:')) parts.push(L3('за каждые 10 — в ваших деревнях', 'за кожныя 10 — у вашых вёсках', 'per 10 in your villages'));
+    if (has('p:')) parts.push(L3('за каждые 25 — в ваших храмах', 'за кожныя 25 — у вашых храмах', 'per 25 in your churches'));
+    if (has('w:')) parts.push(L3('за каждые 25 — во всей вашей волости', 'за кожныя 25 — ва ўсёй вашай воласці', 'per 25 in your whole volost'));
+    if (has('u:')) parts.push(L3('за каждые 50 — во всём вашем уезде', 'за кожныя 50 — ва ўсім вашым павеце', 'per 50 in your whole district'));
+    if (parts.length) out.push(L3('Доход с владений — грош с чужих правок: ', 'Даход з уладанняў — грош з чужых правак: ', 'Income from your lands — a grosz from others’ corrections: ') + parts.join('; ') +
+      L3('. Правкой считается и отклонённая правка, и подтверждённое или удалённое воспоминание; свои правки дают только грош автору.', '. Праўкай лічыцца і адхіленая праўка, і пацверджаны або выдалены ўспамін; свае праўкі даюць толькі грош аўтару.', '. Declined corrections and confirmed or deleted memories count too; your own corrections earn only the author’s grosz.'));
+    else if (r && r !== 'крестьянин') out.push(L3('Доход с владений появится, когда великий князь даст вам деревню, храм, волость или уезд.', 'Даход з уладанняў з’явіцца, калі вялікі князь дасць вам вёску, храм, воласць або павет.', 'Income from lands will appear once the grand duke grants you a village, church, volost or district.'));
+    else out.push(L3('Доход с владений вы не получаете: он идёт дедичам, калятарам, державцам, старостам и великому князю.', 'Даход з уладанняў вы не атрымліваеце: ён ідзе дзедзічам, калятарам, дзяржаўцам, старастам і вялікаму князю.', 'You receive no income from lands: it goes to dziedzics, kolators, dzierżawcas, starostas and the grand duke.'));
+    out.push(L3('за сканы, индексы, работу над индексом или поддержку — начисляет составитель', 'за сканы, індэксы, працу над індэксам або падтрымку — налічвае складальнік', 'for scans, indexes, work on the index or support — credited by the compiler'));
+    return out;
+  },
   itemOffer: (p) => L3(`Храм или место навсегда — ${money(p.item, 1)}`, `Храм або месца назаўсёды — ${money(p.item, 1)}`, `A church or place for good — ${money(p.item, 1)}`),
   itemWhere: L3('покупается на его странице', 'купляецца на яго старонцы', 'bought on its page'),
   rankT: L3('Сословие', 'Саслоўе', 'Estate'),
@@ -77,6 +91,11 @@ const S = {
   fromT: L3('от', 'ад', 'from'),
   whyEdits: (n) => L3(`внесённые правки: ${n}`, `унесеныя праўкі: ${n}`, `accepted corrections: ${n}`),
   whyReview: (n) => L3(`разбор правок и воспоминаний: ${n}, за каждые 10`, `разбор правак і ўспамінаў: ${n}, за кожныя 10`, `corrections and memories reviewed: ${n}, per 10`),
+  whyLand: (spec) => { const c = {}; spec.split(',').forEach((x) => { const m2 = /^([a-z]+)(\d+)$/.exec(x); if (m2) c[m2[1]] = m2[2]; });
+    const P = { d: L3('деревни', 'вёскі', 'villages'), k: L3('храмы', 'храмы', 'churches'), w: L3('волость', 'воласць', 'volost'), u: L3('уезд', 'павет', 'district'), all: L3('весь сайт', 'увесь сайт', 'whole site') };
+    const det = Object.keys(P).filter((k) => c[k]).map((k) => `${P[k]} ${c[k]}`).join(', ');
+    return L3('доход с владений', 'даход з уладанняў', 'income from lands') + (det ? ` (${L3('чужих правок', 'чужых правак', 'others’ corrections')}: ${det})` : ''); },
+  whyMems: (n) => L3(`подтверждённые воспоминания: ${n}`, `пацверджаныя ўспаміны: ${n}`, `confirmed memories: ${n}`),
   whyPlaces: (n) => L3(`принятые названия и точки мест: ${n}`, `прынятыя назвы і пункты месцаў: ${n}`, `accepted place names and locations: ${n}`),
   bought: L3('куплено', 'набыта', 'bought'), month: L3('месяц ко всем записям', 'месяц да ўсіх запісаў', 'a month of all records'),
   load: L3('Загрузка…', 'Загрузка…', 'Loading…'),
@@ -225,6 +244,8 @@ function whyText(w) {
   if (/^buy:/.test(w)) return `${S.bought}: ${nameOf(w.slice(4))}`;
   if ((m = /^edits:(\d+)$/.exec(w))) return S.whyEdits(m[1]);
   if ((m = /^review:(\d+)$/.exec(w))) return S.whyReview(m[1]);
+  if ((m = /^land:(.*)$/.exec(w))) return S.whyLand(m[1]);
+  if ((m = /^mems:(\d+)$/.exec(w))) return S.whyMems(m[1]);
   if ((m = /^places:(\d+)$/.exec(w))) return S.whyPlaces(m[1]);
   return w;
 }
@@ -255,10 +276,10 @@ function draw(box, m) {
       ${(m.lands || []).some((x) => x[0] === 'w') ? `<dt>${esc(L3('Волость', 'Воласць', 'Volost'))}</dt><dd>${m.lands.filter((x) => x[0] === 'w').map(itemLink).join(', ')}</dd>` : ''}
       ${(m.lands || []).some((x) => x[0] === 'p') ? `<dt>${esc(kalName(sexOf(ctx.auth.currentUser)) + L3(' храмов', ' храмаў', ' of'))}</dt><dd>${m.lands.filter((x) => x[0] === 'p').map(itemLink).join(', ')}</dd>` : ''}
       ${(m.lands || []).some((x) => 'vo'.includes(x[0])) ? `<dt>${esc(sexOf(ctx.auth.currentUser) === 'f' ? L3('Дедичка в', 'Дзедзічка ў', 'Dziedziczka of') : S.landsT)}</dt><dd>${m.lands.filter((x) => 'vo'.includes(x[0])).map(itemLink).join(', ')}</dd>` : ''}
-      <dt>${esc(S.bal)}</dt><dd><span class="tip tip-pre wal-bal" tabindex="0" data-tip="${esc(S.earnT + ':\n' + S.earnList(p).map((x) => '• ' + x).join('\n') + '\n\n' + S.rate)}">${money(m.balance)}</span></dd>
+      <dt>${esc(S.bal)}</dt><dd><span class="tip tip-pre wal-bal" tabindex="0" data-tip="${esc(S.earnT + ':\n' + S.earnList(p, m).map((x) => '• ' + x).join('\n') + '\n\n' + S.rate)}">${money(m.balance)}</span></dd>
       <dt>${esc(S.access)}</dt><dd>${esc(m.all ? S.allTill(fmtD(m.all)) : OPEN() ? S.allOpen : S.allNo)}${m.items.length ? `<br>${esc(S.items)} ${m.items.map(itemLink).join(', ')}` : ''}</dd>
       <dt>${esc(S.editsT)}</dt><dd class="nowrap">${esc(S.edits(m.edits))}</dd>
-      ${m.reviewed || (m.lands && m.lands.length) ? `<dt>${esc(L3('Разобрано', 'Разабрана', 'Reviewed'))}</dt><dd><a href="admin.html#razbor">${m.reviewed | 0}</a> <span class="mem-none">· ${esc(L3('до следующего гроша', 'да наступнага гроша', 'to the next grosz'))} — ${10 - ((m.reviewed | 0) % 10)}</span></dd>` : ''}
+      ${m.reviewed || (m.lands && m.lands.length) ? `<dt>${esc(L3('Разобрано', 'Разабрана', 'Reviewed'))}</dt><dd><a href="admin.html#razbor">${m.reviewed | 0}</a></dd>` : ''}
     </dl>
     <p class="wal-offer">${esc(S.buyMonth(p))}</p>
     <div class="acct-act wal-buy"><button type="button" class="btn-line" data-buy="month"${need > 0 || OPEN() ? ' disabled' : ''}>${esc(m.all ? S.extend : S.buy)}</button>${OPEN() ? `<span class="mem-none">${esc(S.openNote)}</span>` : need > 0 ? `<span class="mem-none">${esc(S.short(money(need, 1)))}</span>` : ''}</div>

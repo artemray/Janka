@@ -277,6 +277,7 @@ function notify(d, u) {
 
 /* ---------- «Управление» (admin.html), только для великого князя ---------- */
 function admin() {
+  MEMO = {};   // листы читаются один раз (после записей setRank / credit)
   const p = prices(), now = new Date();
   const E = rows('Правки'), O = rows('Операции'), A = rows('Доступ');
   const per = {};
@@ -288,12 +289,13 @@ function admin() {
   A.forEach((r) => { get(String(r[1])).spent += parseInt(r[5], 10) || 0; });
   if (ss().getSheetByName('Воспоминания')) rows('Воспоминания').forEach((r) => { if (r[6]) get(String(r[6])).reviewed++; });
   const PS = placeStats(); Object.keys(PS).forEach((uid) => { get(uid).reviewed += PS[uid].rev || 0; get(uid).accepted += PS[uid].acc || 0; });
+  const MM = {}; events().forEach((e) => { if (e.k === 'm' && e.ok) MM[e.a] = (MM[e.a] || 0) + 1; });
   const people = rows('Люди').filter((r) => r[0]).map((r) => { const x = get(String(r[0]));
     return { uid: String(r[0]), name: String(r[1]), email: String(r[2]), first: fd(r[3]), last: fd(r[4]),
       rank: normRank(r[5]), sex: String(r[7] || ''),
       lands: String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean),
       accepted: x.accepted, pending: x.pending, rejected: x.rejected, reviewed: x.reviewed,
-      balance: x.accepted * p.edit + Math.floor(x.reviewed / 10) * p.review + x.ops - x.spent };
+      balance: (x.accepted + (MM[String(r[0])] || 0)) * p.edit + landIncome(String(r[0]), normRank(r[5]), String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean)).coins + x.ops - x.spent };
   }).sort((a, b) => (b.last > a.last ? 1 : -1));
   const cnt = { 'новая': 0, 'внести': 0, 'сомнительно': 0, 'внесено': 0, 'отклонено': 0 };
   E.forEach((r) => { const st = String(r[1]).trim() || 'новая'; cnt[st] = (cnt[st] || 0) + 1; });
@@ -412,6 +414,67 @@ function prices() {
   return p;
 }
 
+/* ---------- экономика (решения автора 30.11.2026) ----------
+   Правка = исправление записи (внесено или отклонено), заявка места — название / точка / объединение (принята или отклонена),
+   воспоминание (подтверждено или удалено). Автору — 1 грош за каждую ВНЕСЁННУЮ свою правку и подтверждённое воспоминание.
+   Владельцам — «доход с владений» с чужих правок на их землях: дедичу (деревня) — 1 за каждые 10, калятару (храм) — 1 за 25
+   (у храма калятаров несколько), державце — 1 за 25 в волости, старосте — 1 за 50 в уезде, великому князю — 1 за 100 по всему проекту.
+   Свои правки дают только грош автору. */
+const LAND = { d: 10, k: 25, w: 25, u: 50, all: 100 };
+function siteMaps() {
+  if (MEMO && MEMO.__maps) return MEMO.__maps;
+  const c = CacheService.getScriptCache(); let um = c.get('umap'), wm = c.get('wmap');
+  if (!um || !wm) {
+    let j = { m: {}, mw: {} };
+    try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/data/uezd-map.json', { muteHttpExceptions: true }); if (r.getResponseCode() === 200) j = JSON.parse(r.getContentText()); } catch (e) {}
+    um = JSON.stringify(j.m || {}); wm = JSON.stringify(j.mw || {});
+    try { c.put('umap', um, 21600); c.put('wmap', wm, 21600); } catch (e) {}
+  }
+  const out_ = { u: JSON.parse(um), w: JSON.parse(wm) }; if (MEMO) MEMO.__maps = out_; return out_;
+}
+/* у подтверждённых до 30.11 воспоминаний автор не записан — берём из Firestore (опубликованные читаются без входа) */
+function memFill() {
+  const c = CacheService.getScriptCache(); if (c.get('memfill')) return;
+  const sh = ss().getSheetByName('Воспоминания'); if (!sh || sh.getLastRow() < 2) { c.put('memfill', '1', 21600); return; }
+  memSheet();
+  const v = sh.getRange(2, 1, sh.getLastRow() - 1, 8).getValues(), need = [];
+  v.forEach((r, i) => { if (!String(r[7] || '') && String(r[1])) need.push(i); });
+  if (need.length) {
+    const res = UrlFetchApp.fetchAll(need.map((i) => ({ url: `https://firestore.googleapis.com/v1/projects/${FB_PROJECT}/databases/(default)/documents/stories/${v[i][1]}`, muteHttpExceptions: true })));
+    res.forEach((r, k) => { if (r.getResponseCode() !== 200) return; const f = JSON.parse(r.getContentText()).fields || {};
+      const a = (f.authorUid || {}).stringValue || ''; if (a) sh.getRange(need[k] + 2, 8).setValue(a); });
+    if (MEMO) delete MEMO['Воспоминания'];
+  }
+  c.put('memfill', '1', 21600);
+}
+/* все внесённые правки: { t — храм/место, a — автор } */
+function events() {
+  if (MEMO && MEMO.__ev) return MEMO.__ev;
+  const ev = [];   // t — храм/место, a — автор, k — e (запись) / p (место) / m (воспоминание), ok — внесено (грош автору)
+  rows('Правки').forEach((r) => { const st = String(r[1]).trim(); if (st === 'внесено' || st === 'отклонено') ev.push({ t: pageTarget(r[2]), a: String(r[11]), k: 'e', ok: st === 'внесено' }); });
+  const sh = ss().getSheetByName('Места');
+  if (sh) { const seen_ = {}; sh.getDataRange().getValues().slice(1).forEach((r) => { const q = String(r[9]), st = String(r[7]).trim();
+    if (!q || seen_[q] || (st !== 'внесено' && st !== 'отклонено')) return; seen_[q] = 1; ev.push({ t: String(r[1]), a: String(r[6]), k: 'p', ok: st === 'внесено' }); }); }
+  try { memFill(); } catch (e) {}
+  if (ss().getSheetByName('Воспоминания')) rows('Воспоминания').forEach((r) => { const act = String(r[3]).trim();
+    if (act === 'подтверждено' || /^удалено/.test(act)) ev.push({ t: String(r[2]), a: String(r[7] || ''), k: 'm', ok: act === 'подтверждено' }); });
+  if (MEMO) MEMO.__ev = ev; return ev;
+}
+function landIncome(uid, r, ls) {
+  r = r || rank(uid); const my = {}; (ls || lands(uid)).forEach((x) => { my[x] = 1; });
+  const c = { d: 0, k: 0, w: 0, u: 0, all: 0, coins: 0 };
+  if (r !== GK && !Object.keys(my).length) return c;
+  const M = siteMaps();
+  events().forEach((e) => {
+    if (e.a === uid || !e.t) return;
+    if (my[e.t]) { if (e.t[0] === 'p') c.k++; else c.d++; }
+    if ((r === 'державца' || r === 'староста') && M.w[e.t] && my['w:' + M.w[e.t]]) c.w++;
+    if (r === 'староста' && M.u[e.t] && my['u:' + M.u[e.t]]) c.u++;
+    if (r === GK) c.all++;
+  });
+  c.coins = ['d', 'k', 'w', 'u', 'all'].reduce((a, x) => a + Math.floor(c[x] / LAND[x]), 0);
+  return c;
+}
 function wallet(uid) {
   const p = prices();
   const ed = { new: 0, accepted: 0, doubt: 0, rejected: 0 };
@@ -422,12 +485,14 @@ function wallet(uid) {
   ed.accepted += (placeStats()[uid] || {}).acc || 0;   /* принятые названия, точки и объединения мест — тоже правки */
   const ops = rows('Операции').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], coins: parseInt(r[3], 10) || 0, why: String(r[4]), from: String(r[5] || '') }));
   const acc = rows('Доступ').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], what: String(r[3]), until: r[4] || null, coins: parseInt(r[5], 10) || 0 }));
-  const earned = ed.accepted * p.edit + Math.floor(reviewed / 10) * p.review, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);
+  const mems = events().filter((e) => e.k === 'm' && e.ok && e.a === uid).length;   /* свои подтверждённые воспоминания */
+  const land = landIncome(uid);
+  const earned = (ed.accepted + mems) * p.edit + land.coins, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);
   const now = new Date();
   let allUntil = null; const items = [];
   acc.forEach((a) => { if (a.what === 'всё') { const t = a.until ? new Date(a.until) : null; if (t && t > now && (!allUntil || t > allUntil)) allUntil = t; }
     else if (!a.until || new Date(a.until) > now) items.push(a.what); });
-  return { p, ed, ops, acc, reviewed, earned, balance: earned + opsSum - spent, allUntil, items };
+  return { p, ed, ops, acc, reviewed, mems, land, earned, balance: earned + opsSum - spent, allUntil, items };
 }
 
 function me(u) {
@@ -440,13 +505,14 @@ function me(u) {
   const names = {}; rows('Люди').forEach((r) => { names[String(r[0])] = String(r[1] || ''); });
   const edits = Object.keys(byDay).map((k) => ({ date: k, coins: byDay[k].n * w.p.edit, why: 'edits:' + byDay[k].n,
     from: Object.keys(byDay[k].from).map((x) => names[x] || '').filter(String).join(', ') }));
-  const rev = Math.floor(w.reviewed / 10) * w.p.review;
+  const L_ = w.land;
   const hist = w.ops.map((o) => ({ date: o.date, coins: o.coins, why: o.why, from: o.from }))
     .concat(w.acc.map((a) => ({ date: a.date, coins: -a.coins, why: a.what === 'всё' ? 'buy:month' : 'buy:' + a.what, from: '' })))
     .concat(edits)
     .sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 60)
     .map((h) => ({ date: fmt(h.date), coins: h.coins, why: h.why, from: h.from || '' }));
-  if (rev) hist.push({ date: '', coins: rev, why: 'review:' + w.reviewed, from: '' });
+  if (L_.coins) hist.push({ date: '', coins: L_.coins, why: 'land:' + ['d', 'k', 'w', 'u', 'all'].filter((x) => L_[x]).map((x) => x + L_[x]).join(','), from: '' });   /* доход с владений — одной строкой */
+  if (w.mems) hist.push({ date: '', coins: w.mems * w.p.edit, why: 'mems:' + w.mems, from: '' });
   const pa = (placeStats()[u.localId] || {}).acc || 0;   /* принятые названия и точки мест — по грошу */
   if (pa) hist.push({ date: '', coins: pa * w.p.edit, why: 'places:' + pa, from: '' });
   return { ok: true, role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
@@ -491,7 +557,8 @@ function seen(u, sex) {
 const FB_PROJECT = 'janka-9fc86';
 function memSheet() {
   let sh = ss().getSheetByName('Воспоминания');
-  if (!sh) { sh = ss().insertSheet('Воспоминания'); sh.getRange(1, 1, 1, 7).setValues([['Дата', 'ID воспоминания', 'Место', 'Действие', 'Заголовок', 'Кто', 'UID']]); sh.setFrozenRows(1); }
+  if (!sh) { sh = ss().insertSheet('Воспоминания'); sh.setFrozenRows(1); }
+  if (String(sh.getRange(1, 8).getValue()) !== 'Автор (UID)') sh.getRange(1, 1, 1, 8).setValues([['Дата', 'ID воспоминания', 'Место', 'Действие', 'Заголовок', 'Кто', 'UID', 'Автор (UID)']]);
   return sh;
 }
 const memCount = (uid) => { const sh = ss().getSheetByName('Воспоминания'); if (!sh) return 0; return rows('Воспоминания').filter((r) => String(r[6]) === uid).length; };
@@ -509,7 +576,7 @@ function memReview(d, u) {
   try {
     const sh = memSheet();
     if (rows('Воспоминания').some((x) => String(x[1]) === id)) return { ok: true, counted: false };
-    append('Воспоминания', [[new Date(), id, target, act, s(val('title'), 150), who(u), u.localId]]);
+    append('Воспоминания', [[new Date(), id, target, act, s(val('title'), 150), who(u), u.localId, val('authorUid')]]);
   } finally { lock.releaseLock(); }
   return { ok: true, counted: true, reviewed: reviewedOf(u.localId) };
 }

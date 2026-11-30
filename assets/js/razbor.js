@@ -11,7 +11,7 @@ const S = {
   leadAll: L3('Все новые правки участников. «Внести» — значение сразу попадёт в таблицу; перед этим его можно поправить.',
     'Усе новыя праўкі ўдзельнікаў. «Унесці» — значэнне адразу трапіць у табліцу; перад гэтым яго можна паправіць.',
     'All new corrections from participants. “Accept” puts the value into the table at once; you can adjust it first.'),
-  done: (n, left, p) => L3(`Разобрано: ${n} · за каждые 10 — ${p} гр. (до следующего — ${left})`, `Разабрана: ${n} · за кожныя 10 — ${p} гр. (да наступнага — ${left})`, `Reviewed: ${n} · ${p} gr. for every 10 (${left} to the next)`),
+  done: (n) => L3(`Разобрано: ${n}. Доход с владений идёт со всех внесённых чужих правок на ваших землях — см. «Имущество».`, `Разабрана: ${n}. Даход з уладанняў ідзе з усіх унесеных чужых правак на вашых землях — гл. «Маёмасць».`, `Reviewed: ${n}. Income from your lands comes from all others’ accepted corrections there — see “Property”.`),
   none: L3('Новых правок нет.', 'Новых правак няма.', 'No new corrections.'),
   rec: L3('запись', 'запіс', 'record'),
   noCol: L3('без поля — только комментарий', 'без поля — толькі каментарый', 'no field, comment only'),
@@ -65,7 +65,7 @@ function draw(box, q) {
   let reviewed = q.reviewed | 0, left = q.list.length;
   const sec = document.createElement('section'); sec.className = 'acct-card mem-acc rz'; sec.id = 'razbor';
   const head = () => `<h2>${esc(S.title)} <span class="mem-n">${left}</span></h2>
-    <p class="mem-none">${esc(q.all ? S.leadAll : S.leadDed)}</p><p class="rz-stat">${esc(S.done(reviewed, 10 - (reviewed % 10), per))}</p>`;
+    <p class="mem-none">${esc(q.all ? S.leadAll : S.leadDed)}</p><p class="rz-stat">${esc(S.done(reviewed))}</p>`;
   const SHOW = 30;
   sec.innerHTML = `<div class="rz-head">${head()}</div><div class="rz-list">${q.list.length ? q.list.slice(0, SHOW).map(card).join('') : `<p class="mem-none">${esc(S.none)}</p>`}</div>
     ${q.list.length > SHOW ? `<p class="mem-none">${esc(S.more(q.list.length - SHOW))}</p>` : ''}`;
