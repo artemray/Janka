@@ -302,7 +302,7 @@ function admin() {
   }).sort((a, b) => (b.last > a.last ? 1 : -1));
   const cnt = { 'новая': 0, 'внести': 0, 'сомнительно': 0, 'внесено': 0, 'отклонено': 0 };
   E.forEach((r) => { const st = String(r[1]).trim() || 'новая'; cnt[st] = (cnt[st] || 0) + 1; });
-  const recent = E.slice(-40).reverse().map((r) => ({ date: fd(r[0]), status: String(r[1]), page: String(r[2]), recId: String(r[3]), sheet: String(r[4]),
+  const recent = E.slice(-300).reverse().map((r) => ({ date: fd(r[0]), status: String(r[1]), page: String(r[2]), recId: String(r[3]), sheet: String(r[4]),
     table: String(r[5]), col: String(r[6]), old: String(r[7]), now: String(r[8]), why: String(r[9]), who: String(r[10]), note: String(r[13] || '') }));
   return { ok: true, people, edits: cnt, recent, claims: claimList(), prices: p, editsUrl: SpreadsheetApp.getActive().getUrl() };
 }

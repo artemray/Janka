@@ -93,7 +93,16 @@ async function syncDedichy(people) {
 }
 
 /* люди: поиск и листание (решение автора 30.11.2026: 700+ человек); состояние переживает перерисовку */
-const PPL = { q: '', r: '', page: 0, per: 50 };
+const PPL = { q: '', r: '', page: 0, per: 20 };   /* 20 человек на лист (решение автора 30.11.2026) */
+const EDP = { page: 0, per: 20 };   /* правки — тоже по 20 на лист */
+function edView() {
+  const rows = [...box.querySelectorAll('.ed-body tr')], pages = Math.max(1, Math.ceil(rows.length / EDP.per));
+  if (EDP.page >= pages) EDP.page = pages - 1;
+  rows.forEach((tr, i) => { tr.hidden = Math.floor(i / EDP.per) !== EDP.page; });
+  const pg = document.getElementById('ed-pg'); if (!pg) return;
+  pg.innerHTML = pages > 1 ? `<span class="pages"><button type="button" data-ep="-1"${EDP.page ? '' : ' disabled'}>← Назад</button><span>стр. ${EDP.page + 1} из ${pages}</span><button type="button" data-ep="1"${EDP.page < pages - 1 ? '' : ' disabled'}>Вперёд →</button></span>` : '';
+  pg.querySelectorAll('[data-ep]').forEach((b) => b.addEventListener('click', () => { EDP.page += +b.dataset.ep; edView(); document.getElementById('adm-edits').scrollIntoView({ block: 'start' }); }));
+}
 function pplView() {
   const rows = [...box.querySelectorAll('.adm-ppl tbody tr')], q = norm(PPL.q).trim();
   const hit = rows.filter((tr) => (!q || tr.dataset.s.includes(q)) && (!PPL.r || (PPL.r === '*' ? tr.dataset.r !== 'крестьянин' : tr.dataset.r === PPL.r)));
@@ -164,11 +173,13 @@ function draw(d) {
     <h2>Правки</h2>
     <p>${ST.map((s) => `${s}: <b>${d.edits[s] || 0}</b>`).join(' · ')} · <a href="${esc(d.editsUrl)}" target="_blank" rel="noopener">таблица правок ↗</a></p>
     <div class="tablebox"><table class="adm-t"><thead><tr><th>Дата</th><th>Статус</th><th>Запись</th><th>Поле: было → стало</th><th>Обоснование</th><th>Кто</th></tr></thead>
-    <tbody>${d.recent.map((e) => `<tr><td class="nowrap">${esc(fmtD(e.date))}</td><td>${esc(e.status)}</td>
+    <tbody class="ed-body">${d.recent.map((e) => `<tr><td class="nowrap">${esc(fmtD(e.date))}</td><td>${esc(e.status)}</td>
       <td class="nowrap"><a href="${esc(e.page)}" target="_blank" rel="noopener">${esc(e.recId)}</a>${e.table ? ` · <a href="${esc(e.table)}" target="_blank" rel="noopener">${esc(e.sheet || 'таблица')}</a>` : ` · ${esc(e.sheet)}`}</td>
       <td>${e.col ? `<b>${esc(e.col)}</b>: <s>${esc(e.old || '—')}</s> → ${esc(e.now || '—')}` : '—'}</td><td>${esc(e.why)}${e.note ? `<br><small>${esc(e.note)}</small>` : ''}</td><td>${esc(e.who || '—')}</td></tr>`).join('') || '<tr><td colspan="6" class="empty">Правок пока нет.</td></tr>'}</tbody></table></div>
+    <div class="pager" id="ed-pg"></div>
   </section>`;
 
+  edView();
   const vf = box.querySelector('#vf-form');
   if (vf) vf.addEventListener('submit', async (e) => {
     e.preventDefault(); const m = box.querySelector('#vf-msg'), btn = vf.querySelector('button'); btn.disabled = true; m.textContent = 'проверяю…';
