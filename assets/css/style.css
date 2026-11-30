@@ -892,3 +892,7 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .book-row .wal-op { white-space: nowrap; font-weight: 600; overflow: hidden; }
 .book-w small { color: var(--muted); }
 .book-more summary { cursor: pointer; font-size: 13px; color: var(--teal); margin: 4px 0; }
+
+/* «Индекс прислал: … ✉ написать» в шапке храма (30.11.2026) */
+.sender .snd-write { display: inline-flex; min-height: 0; padding: 0 2px; align-items: center; gap: 4px; margin-left: 4px; font-size: 13px; vertical-align: middle; }
+.sender .snd-write .pis-i { width: 18px; height: 18px; }

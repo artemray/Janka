@@ -56,5 +56,135 @@
   }
  ],
  "alt": "Черни Чэрні Černi Cerni Czerni церковь царква Чернинская церковь Иоанна Богослова прихожане",
- "sheet": "1WcKSjppveqqmGOhp5ybx8-bXuTxlsbNfCSHTM4s0lkA"
+ "sheet": "1WcKSjppveqqmGOhp5ybx8-bXuTxlsbNfCSHTM4s0lkA",
+ "senders": [
+  {
+   "name": "Станислав Шпильчук",
+   "uid": "OEhMGkAS3IU1IeH2iNVomxxVeYX2",
+   "sex": "m"
+  }
+ ],
+ "sostav": {
+  "kind": "list",
+  "sources": [
+   {
+    "year": "1823",
+    "ru": "Список прихожан Чернинской церкви 1823 г. (индекс С. Шпильчука)",
+    "link": ""
+   }
+  ],
+  "note": {
+   "ru": "В столбце 1823 — число прихожан этого места в списке. «(?)» — сопоставление с нынешним местом не проверено; места без расстояния пока не найдены на карте — на их страницах можно предложить название и точку.",
+   "be": "У слупку 1823 — колькасць парафіян гэтага месца ў спісе. «(?)» — супастаўленне з цяперашнім месцам не праверана; месцы без адлегласці пакуль не знойдзены на мапе — на іх старонках можна прапанаваць назву і пункт.",
+   "en": "The 1823 column gives the number of parishioners of the place in the list. “(?)” — the match with today’s place is unverified; places without a distance are not yet located — you can suggest a name and location on their pages."
+  },
+  "places": [
+   {
+    "ru": "Черни",
+    "be": "Чэрні",
+    "en": "Černi",
+    "site": "cerni-cerni",
+    "y1823": "77",
+    "asIs": "Д. Черни",
+    "lat": 52.150391,
+    "lng": 23.755852,
+    "km": 0.0
+   },
+   {
+    "ru": "Мощёнка",
+    "be": "Машчонка",
+    "en": "Maščonka",
+    "site": "masconka",
+    "y1823": "45",
+    "asIs": "Д. Мощенка",
+    "lat": 52.146621,
+    "lng": 23.724486,
+    "km": 2.2
+   },
+   {
+    "ru": "Селяхи",
+    "be": "Селяхі",
+    "en": "Sielachi",
+    "site": "sielachi",
+    "y1823": "105",
+    "asIs": "Д. Селяхи",
+    "lat": 52.172699,
+    "lng": 23.77594,
+    "km": 2.8
+   },
+   {
+    "ru": "Климовичи",
+    "be": "Клімовічы",
+    "en": "Klimovičy",
+    "site": "klimovicy",
+    "y1823": "129",
+    "asIs": "Д. Климовичи",
+    "lat": 52.174402,
+    "lng": 23.799424,
+    "km": 4.0
+   },
+   {
+    "ru": "Велюнь",
+    "be": "Вялюнь",
+    "en": "Vialuń",
+    "site": "vialun",
+    "y1823": "204",
+    "asIs": "Д. Велюнь",
+    "lat": 52.176445,
+    "lng": 23.835311,
+    "km": 6.1
+   },
+   {
+    "ru": "Александрия",
+    "be": "Александрыя",
+    "en": "Aleksandryja",
+    "site": "aleksandryja",
+    "y1823": "7",
+    "asIs": "Д. Александрия",
+    "unsure": true
+   },
+   {
+    "ru": "Братилово",
+    "be": "Братілово",
+    "en": "Bratiłovo",
+    "site": "bratilovo",
+    "y1823": "105",
+    "asIs": "Д. Братилово",
+    "unsure": true
+   },
+   {
+    "ru": "Житин",
+    "be": "Жыцін",
+    "en": "Žycin",
+    "site": "zycin",
+    "y1823": "285",
+    "asIs": "Д. Житин",
+    "lat": 52.264369,
+    "lng": 23.943616,
+    "unsure": true,
+    "km": 18.0
+   },
+   {
+    "ru": "Мелеши",
+    "be": "Меляшы",
+    "en": "Mielašy",
+    "site": "mielasy",
+    "y1823": "52",
+    "asIs": "Д. Мелеши",
+    "lat": 52.302831,
+    "lng": 23.964655,
+    "unsure": true,
+    "km": 22.1
+   },
+   {
+    "ru": "Боры",
+    "be": "Боры",
+    "en": "Bory",
+    "site": "bory",
+    "y1823": "4",
+    "asIs": "Д. Боры",
+    "unsure": true
+   }
+  ]
+ }
 }

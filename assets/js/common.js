@@ -159,6 +159,15 @@ const bust = (url) => url + (url.includes('?') ? '&' : '?') + 'r=' + Math.floor(
 async function loadJSON(url) { const r = await fetch(bust(url), { cache: 'no-cache' }); if (!r.ok) throw new Error(url); return r.json(); }
 /* адрес страницы владения или места письма: p: — храм, v: — место сайта, o: — населённый пункт OSM, которого ещё нет на карте
    (решение автора 30.11.2026: шляхтича можно сделать дедичем и такого места — как в воспоминаниях из аккаунта) */
+/* кто прислал индекс (решение автора 30.11.2026): «Индекс прислал: Имя · ✉ написать» — чтобы можно было уточнить детали.
+   senders: [{name, uid?, sex?: 'm'|'f', what?: {ru,be,en}}] в JSON прихода (конфиг сборки, поле senders); без uid — только имя */
+function senderLine(senders) {
+  if (!senders || !senders.length) return '';
+  const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
+  const lab = (s) => (s.sex === 'f' ? L3('Индекс прислала', 'Індэкс даслала', 'Index sent by') : L3('Индекс прислал', 'Індэкс даслаў', 'Index sent by'));
+  return `<p class="votchina sender">${senders.map((s) => `<span>${esc(lab(s))}${s.what ? ` (${esc(pick(s.what))})` : ''}: <b>${esc(s.name)}</b>${s.uid
+    ? ` <button type="button" class="linkbtn snd-write" data-snd="${esc(s.uid)}" data-name="${esc(s.name)}" title="${esc(L3('Написать, чтобы уточнить детали индекса', 'Напісаць, каб удакладніць дэталі індэкса', 'Write to ask about the index'))}"><i class="pis-i" aria-hidden="true"></i>${esc(L3('написать', 'напісаць', 'write'))}</button>` : ''}</span>`).join('<span class="votchina-sep"> · </span>')}</p>`;
+}
 function targetHref(t) {
   const id = encodeURIComponent(String(t || '').slice(2));
   return t[0] === 'p' ? `prihod.html?p=${id}` : t[0] === 'v' ? `derevnja.html?v=${id}` : t[0] === 'o' ? `derevnja.html?o=${id}` : '';
