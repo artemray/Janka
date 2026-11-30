@@ -118,7 +118,7 @@ function volostOf(target) {
 const HOLDERS = ['шляхтич', 'державца', 'староста'];
 function covers(uid, r, my, target) { return !!target && (my.indexOf(target) >= 0 || (r === 'староста' && my.indexOf(uezdOf(target)) >= 0)
   || ((r === 'державца' || r === 'староста') && my.indexOf(volostOf(target)) >= 0)); }
-/* владения дедича: колонка G листа «Люди» — «p:<приход>, v:<место>» через запятую; у места один владелец */
+/* владения дедича: колонка G листа «Люди» — «p:<приход>, v:<место>, o:<узел OSM>» через запятую; у места один владелец */
 function lands(uid) { const r = rows('Люди').find((x) => String(x[0]) === uid); return r ? String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean) : []; }
 function pageTarget(page) { const m = /[?&]([pv])=([a-z0-9-]+)/.exec(String(page || '')); return m ? m[1] + ':' + m[2] : ''; }
 /* править сразу: великий князь — везде; староста — в своём уезде (и где он дедич); шляхтич — там, где он дедич */
@@ -140,7 +140,7 @@ function owners() {
   return res;
 }
 function setLands(d) {
-  const uid = s(d.uid, 60), want = (Array.isArray(d.lands) ? d.lands : []).map((x) => s(x, 120)).filter((x) => /^[pvuw]:[a-z0-9-]+$/.test(x));
+  const uid = s(d.uid, 60), want = (Array.isArray(d.lands) ? d.lands : []).map((x) => s(x, 120)).filter((x) => /^([pvuw]:[a-z0-9-]+|o:\d+)$/.test(x));   // o:<id узла OSM> — место, которого ещё нет на карте (30.11.2026)
   const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 7).getValues();
   const i = v.findIndex((x) => String(x[0]) === uid);
   if (i < 1) return { ok: false, err: 'nouser' };

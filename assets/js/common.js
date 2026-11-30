@@ -157,6 +157,25 @@ function parseCSV(text) {
 const plural = (n, f) => { const a = n % 100, b = n % 10; return a > 10 && a < 20 ? f[2] : b === 1 ? f[0] : b > 1 && b < 5 ? f[1] : f[2]; };
 const bust = (url) => url + (url.includes('?') ? '&' : '?') + 'r=' + Math.floor(Date.now() / 60000);
 async function loadJSON(url) { const r = await fetch(bust(url), { cache: 'no-cache' }); if (!r.ok) throw new Error(url); return r.json(); }
+/* адрес страницы владения или места письма: p: — храм, v: — место сайта, o: — населённый пункт OSM, которого ещё нет на карте
+   (решение автора 30.11.2026: шляхтича можно сделать дедичем и такого места — как в воспоминаниях из аккаунта) */
+function targetHref(t) {
+  const id = encodeURIComponent(String(t || '').slice(2));
+  return t[0] === 'p' ? `prihod.html?p=${id}` : t[0] === 'v' ? `derevnja.html?v=${id}` : t[0] === 'o' ? `derevnja.html?o=${id}` : '';
+}
+/* названия мест OSM (o:<id>) из data/mesta-vybor.json — файл грузится, только если такие места есть: {'o:<id>': {ru, be, en, d}} */
+let OSM_NAMES = null;
+async function osmNames(keys) {
+  const need = (keys || []).filter((k) => k && k[0] === 'o');
+  if (!need.length) return {};
+  OSM_NAMES = OSM_NAMES || loadJSON('data/mesta-vybor.json').then((X) => {
+    const m = {};
+    X.p.forEach((e) => { if (typeof e[0] === 'number') { const be = e[2] || e[1]; m['o:' + e[0]] = { ru: e[1] || be, be, en: latBe(be), d: X.d[e[5]] }; } });
+    return m;
+  }).catch(() => ({}));
+  const m = await OSM_NAMES;
+  return Object.fromEntries(need.filter((k) => m[k]).map((k) => [k, m[k]]));
+}
 async function loadCSV(url) { const r = await fetch(bust(url), { cache: 'no-cache' }); if (!r.ok) throw new Error(url); return parseCSV(await r.text()); }
 
 /* Google-таблица прихода — главная копия; если она недоступна, берём запасную копию с сайта */

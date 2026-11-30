@@ -108,7 +108,7 @@ function headCoins(m) {
 
 /* дедич на странице храма или места: «Дедич: <имя аккаунта>»; при наведении — карточка (его владения, правки) и «Написать» */
 (async function () {
-  const q = new URLSearchParams(location.search), t = /prihod\.html/.test(location.pathname) && q.get('p') ? 'p:' + q.get('p') : /derevnja\.html/.test(location.pathname) && q.get('v') ? 'v:' + q.get('v') : '';
+  const q = new URLSearchParams(location.search), t = /prihod\.html/.test(location.pathname) && q.get('p') ? 'p:' + q.get('p') : /derevnja\.html/.test(location.pathname) && q.get('v') ? 'v:' + q.get('v') : /derevnja\.html/.test(location.pathname) && q.get('o') ? 'o:' + q.get('o') : '';
   if (!t || !window.JANKA_EDITS) return;
   const o = await loadOwners(); if (!o) return;
   const U = await loadUezd(), ut = U.m[t] ? 'u:' + U.m[t] : '', wt = (U.mw || {})[t] ? 'w:' + U.mw[t] : '';
@@ -116,7 +116,7 @@ function headCoins(m) {
   if (!who.length) return;
   for (let i = 0; i < 50 && !document.querySelector('#hero h1'); i++) await new Promise((r) => setTimeout(r, 200));
   const h = document.querySelector('#hero h1'); if (!h || h.parentNode.querySelector('.votchina')) return;
-  await loadNames();
+  await loadNames(who.flatMap(([, uid]) => o.people[uid].lands));
   const TIP = {
     ded: [L3('Дедич', 'Дзедзіч', 'Dziedzic'), L3('Дедич (польск. dziedzic) — наследственный владелец имения или деревни в ВКЛ и Речи Посполитой, в отличие от посессора или арендатора, державших имение временно. На сайте дедич — тот, кто ведёт эту деревню или храм: его правки здесь вносятся без проверки.',
       'Дзедзіч (польск. dziedzic) — спадчынны ўласнік маёнтка ці вёскі ў ВКЛ і Рэчы Паспалітай, у адрозненне ад пасэсара ці арандатара, якія трымалі маёнтак часова. На сайце дзедзіч — той, хто вядзе гэтую вёску ці храм: яго праўкі тут уносяцца без праверкі.',
@@ -160,6 +160,7 @@ function headCoins(m) {
     if (box && location.hash === '#wallet') box.scrollIntoView({ block: 'start' });
     try {
       const [m] = await Promise.all([getMe(u.uid, !!box), box ? loadNames() : null]);
+      if (box && m && m.lands) await loadNames(m.lands);
       headCoins(m); if (box) { draw(box, m); if (location.hash === '#wallet') box.scrollIntoView({ block: 'start' }); }
       if (box && !box.dataset.sx) { box.dataset.sx = 1; document.addEventListener('janka-sex', async () => { try { draw(box, await getMe(ctx.auth.currentUser.uid, true)); } catch (e) {} }); }
       else document.dispatchEvent(new CustomEvent('janka-me', { detail: m }));
@@ -169,17 +170,20 @@ function headCoins(m) {
 
 /* названия храмов и мест для списка открытых */
 const NAMES = {};
-async function loadNames() {
-  try {
+let NAMES_OK = false;
+async function loadNames(lands) {
+  if (!NAMES_OK) try {
     const U = await loadUezd(); Object.entries(U.u).forEach(([k, n]) => { NAMES['u:' + k] = n; }); Object.entries(U.w || {}).forEach(([k, n]) => { NAMES['w:' + k] = n; });
     const [p, v] = await Promise.all(['data/places.json', 'data/villages.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => r.json())));
     p.forEach((x) => { NAMES['p:' + x.id] = x.name; }); v.forEach((x) => { NAMES['v:' + x.id] = x.name; });
+    NAMES_OK = true;
   } catch (e) {}
+  if (lands && lands.length) Object.assign(NAMES, await osmNames(lands));   /* места OSM (o:) — только если они есть во владениях */
 }
 const nameOf = (w) => { const n = NAMES[w]; return n ? n[LANG] || n.ru : w.slice(2); };
 function itemLink(w) {
   if (w[0] === 'u' || w[0] === 'w') return esc(nameOf(w));
-  return `<a href="${w[0] === 'p' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(w.slice(2))}">${esc(nameOf(w))}</a>`;
+  return `<a href="${targetHref(w)}">${esc(nameOf(w))}</a>`;
 }
 const OPEN = () => window.JANKA_OPEN !== false;
 function draw(box, m) {
@@ -193,7 +197,7 @@ function draw(box, m) {
       ${m.rank ? `<dt>${esc(S.rankT)}</dt><dd><span class="wal-rank tip" tabindex="0" data-tip="${esc(S.rankTip(m.rank, sexOf(ctx.auth.currentUser)))}">${esc(rankName(m.rank, sexOf(ctx.auth.currentUser)))}</span></dd>` : ''}
       ${(m.lands || []).some((x) => x[0] === 'u') ? `<dt>${esc(L3('Уезд', 'Павет', 'District'))}</dt><dd>${m.lands.filter((x) => x[0] === 'u').map(itemLink).join(', ')}</dd>` : ''}
       ${(m.lands || []).some((x) => x[0] === 'w') ? `<dt>${esc(L3('Волость', 'Воласць', 'Volost'))}</dt><dd>${m.lands.filter((x) => x[0] === 'w').map(itemLink).join(', ')}</dd>` : ''}
-      ${(m.lands || []).some((x) => x[0] === 'p' || x[0] === 'v') ? `<dt>${esc(sexOf(ctx.auth.currentUser) === 'f' ? L3('Дедичка в', 'Дзедзічка ў', 'Dziedziczka of') : S.landsT)}</dt><dd>${m.lands.filter((x) => x[0] === 'p' || x[0] === 'v').map(itemLink).join(', ')}</dd>` : ''}
+      ${(m.lands || []).some((x) => 'pvo'.includes(x[0])) ? `<dt>${esc(sexOf(ctx.auth.currentUser) === 'f' ? L3('Дедичка в', 'Дзедзічка ў', 'Dziedziczka of') : S.landsT)}</dt><dd>${m.lands.filter((x) => 'pvo'.includes(x[0])).map(itemLink).join(', ')}</dd>` : ''}
       <dt>${esc(S.bal)}</dt><dd>${money(m.balance)}</dd>
       <dt>${esc(S.access)}</dt><dd>${esc(m.all ? S.allTill(fmtD(m.all)) : OPEN() ? S.allOpen : S.allNo)}${m.items.length ? `<br>${esc(S.items)} ${m.items.map(itemLink).join(', ')}` : ''}</dd>
       <dt>${esc(S.editsT)}</dt><dd class="nowrap">${esc(S.edits(m.edits))}</dd>

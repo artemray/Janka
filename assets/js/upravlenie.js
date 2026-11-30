@@ -22,7 +22,30 @@ async function loadNames() {
   } catch (e) {}
 }
 const landName = (t) => NAMES[t] || t;
-const landLink = (t) => t[0] === 'u' || t[0] === 'w' ? `<b>${esc(landName(t))}</b>` : `<a href="${t[0] === 'p' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(t.slice(2))}" target="_blank" rel="noopener">${esc(landName(t))}</a>`;
+const landLink = (t) => t[0] === 'u' || t[0] === 'w' ? `<b>${esc(landName(t))}</b>` : `<a href="${targetHref(t)}" target="_blank" rel="noopener">${esc(landName(t))}</a>`;
+/* дедичем можно сделать и в населённом пункте, которого ещё нет на карте сайта (решение автора 30.11.2026):
+   владение o:<id узла OSM>, как у воспоминаний из аккаунта; список — data/mesta-vybor.json (грузится при первом наборе) */
+const osmLabel = (n) => n.ru + (n.d ? ', ' + n.d[0] : '') + ' — нет на карте';
+async function osmFill(people) {
+  const m = await osmNames((people || []).flatMap((p) => p.lands || []));
+  Object.entries(m).forEach(([k, n]) => { NAMES[k] = osmLabel(n); });
+}
+let OSMI = null;
+async function osmIndex() {
+  if (!OSMI) OSMI = loadJSON('data/mesta-vybor.json').then((X) => X.p.filter((e) => typeof e[0] === 'number').map((e) => {
+    const n = { ru: e[1] || e[2], d: X.d[e[5]] };
+    return { key: 'o:' + e[0], label: osmLabel(n), n: norm(n.ru), nb: norm(e[2] || '') };
+  }));
+  return OSMI;
+}
+async function osmOptions(inp) {
+  const dl = document.getElementById('adm-places'), q = norm(inp.value.replace(/·.*$/, '')).trim();
+  if (!dl.dataset.base) dl.dataset.base = dl.innerHTML;
+  if (q.length < 3) { dl.innerHTML = dl.dataset.base; return; }
+  const X = await osmIndex(); if (norm(inp.value.replace(/·.*$/, '')).trim() !== q) return;
+  const hit = X.filter((x) => x.n.startsWith(q) || x.nb.startsWith(q)).sort((a, b) => a.n.length - b.n.length).slice(0, 25);
+  dl.innerHTML = dl.dataset.base + hit.map((x) => `<option value="${esc(x.label)} · ${x.key}">`).join('');
+}
 const ST = ['новая', 'внести', 'сомнительно', 'внесено', 'отклонено'];
 
 (async function () {
@@ -43,7 +66,7 @@ const ST = ['новая', 'внести', 'сомнительно', 'внесе�
         return;
       }
       if (!d.ok) { msg.textContent = 'Не удалось загрузить данные (' + d.err + ').'; return; }
-      msg.textContent = ''; draw(d); syncDedichy(d.people);
+      await osmFill(d.people); msg.textContent = ''; draw(d); syncDedichy(d.people);
     } catch (e) { msg.textContent = 'Не удалось загрузить данные. Попробуйте обновить страницу.'; }
   });
 })();
@@ -89,7 +112,7 @@ function draw(d) {
     <tbody>${P.map((p) => `<tr data-uid="${esc(p.uid)}"><td><b>${esc(p.name || '—')}</b><br><small>${esc(p.email)}</small></td>
       <td>${p.rank === 'великий князь' ? `<span class="wal-rank">${esc(rankName(p.rank, p.sex))}</span>` : `<select data-rank>${[['', 'крестьянин'], ['шляхтич', 'шляхтич'], ['державца', 'державца'], ['староста', 'староста']].map(([v, n]) => `<option value="${v}"${p.rank === n ? ' selected' : ''}>${esc(rankName(n, p.sex))}</option>`).join('')}</select>`}</td>
       <td class="nowrap">${esc(fmtD(p.first))}</td><td class="nowrap">${esc(fmtD(p.last))}</td>
-      <td class="adm-lands">${p.rank === 'крестьянин' ? '<small>—</small>' : `${(p.lands || []).map((t) => `<span class="adm-land" data-t="${esc(t)}">${landLink(t)}<button type="button" title="убрать" data-rm>×</button></span>`).join('')}<input list="${p.rank === 'староста' ? 'adm-uezdy' : p.rank === 'державца' ? 'adm-volosti' : 'adm-places'}" placeholder="${p.rank === 'староста' ? '+ уезд' : p.rank === 'державца' ? '+ волость' : '+ деревня или храм'}" data-add>`}</td>
+      <td class="adm-lands">${p.rank === 'крестьянин' ? '<small>—</small>' : `${(p.lands || []).map((t) => `<span class="adm-land" data-t="${esc(t)}">${landLink(t)}<button type="button" title="убрать" data-rm>×</button></span>`).join('')}<input list="${p.rank === 'староста' ? 'adm-uezdy' : p.rank === 'державца' ? 'adm-volosti' : 'adm-places'}" placeholder="${p.rank === 'староста' ? '+ уезд' : p.rank === 'державца' ? '+ волость' : '+ деревня или храм (и не на карте)'}" data-add>`}</td>
       <td class="num">${p.accepted} · ${p.pending} · ${p.rejected}</td><td class="num">${p.reviewed || 0}</td><td class="num nowrap">${esc(money(p.balance))}</td>
       <td><button type="button" class="linkbtn" data-pay>+ монеты</button></td></tr>`).join('')}</tbody></table></div>
     <datalist id="adm-uezdy">${Object.entries(NAMES).filter(([k]) => k[0] === 'u').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
@@ -120,17 +143,18 @@ function draw(d) {
 
   box.querySelectorAll('[data-rank]').forEach((sel) => sel.addEventListener('change', async () => {
     sel.disabled = true;
-    try { const r = await api('setRank', { uid: sel.closest('tr').dataset.uid, rank: sel.value }); if (r.ok) { draw(r); syncDedichy(r.people); } else { alertRow(sel, r.err, r.msg); sel.disabled = false; } }
+    try { const r = await api('setRank', { uid: sel.closest('tr').dataset.uid, rank: sel.value }); if (r.ok) { await osmFill(r.people); draw(r); syncDedichy(r.people); } else { alertRow(sel, r.err, r.msg); sel.disabled = false; } }
     catch (e) { sel.disabled = false; }
   }));
   const saveLands = async (tr, lands, el) => {
     el.disabled = true;
-    try { const r = await api('setLands', { uid: tr.dataset.uid, lands }); if (r.ok) { draw(r); syncDedichy(r.people); } else { el.disabled = false; alertRow(el, r.err === 'taken' ? `уже занято: ${r.who}` : r.err, r.msg); } }
+    try { const r = await api('setLands', { uid: tr.dataset.uid, lands }); if (r.ok) { await osmFill(r.people); draw(r); syncDedichy(r.people); } else { el.disabled = false; alertRow(el, r.err === 'taken' ? `уже занято: ${r.who}` : r.err, r.msg); } }
     catch (e) { el.disabled = false; }
   };
   const cur = (tr) => [...tr.querySelectorAll('.adm-land')].map((x) => x.dataset.t);
+  box.querySelectorAll('[data-add]').forEach((inp) => inp.addEventListener('input', () => { if (inp.getAttribute('list') === 'adm-places') osmOptions(inp); }));
   box.querySelectorAll('[data-add]').forEach((inp) => inp.addEventListener('change', () => {
-    const m = /·\s*([pvuw]:[a-z0-9-]+)\s*$/.exec(inp.value); if (!m) return;
+    const m = /·\s*([pvuw]:[a-z0-9-]+|o:\d+)\s*$/.exec(inp.value); if (!m) return;
     const tr = inp.closest('tr'), l = cur(tr); if (!l.includes(m[1])) l.push(m[1]);
     saveLands(tr, l, inp);
   }));

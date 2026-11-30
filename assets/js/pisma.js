@@ -241,7 +241,7 @@ function thread(t) {
 function bindThread(t) {
   const v = M.box.querySelector('.ml-view');
   const ab = v.querySelector('.ml-about');
-  if (ab) placeName(ab.dataset.tg).then((n) => { if (n) ab.innerHTML = `${esc(S.about)} <a href="${ab.dataset.tg[0] === 'p' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(ab.dataset.tg.slice(2))}">${esc(n)}</a>`; });
+  if (ab) placeName(ab.dataset.tg).then((n) => { if (n) ab.innerHTML = `${esc(S.about)} <a href="${targetHref(ab.dataset.tg)}">${esc(n)}</a>`; });
   const last = v.querySelector('.ml-msg:last-child'); if (last && matchMedia('(min-width: 800px)').matches) v.querySelector('.ml-msgs').scrollTop = 1e6;
   v.querySelectorAll('[data-del]').forEach((b) => b.addEventListener('click', async () => {
     const id = b.closest('[data-id]').dataset.id;
@@ -268,5 +268,6 @@ const placeCache = {};
 function placeName(tg) {
   if (placeCache[tg]) return placeCache[tg];
   const [k, id] = [tg[0], tg.slice(2)];
+  if (k === 'o') return (placeCache[tg] = osmNames([tg]).then((m) => (m[tg] ? pick(m[tg]) : '')));
   return (placeCache[tg] = fetch(k === 'p' ? `data/parishes/${id}.json` : `data/villages/${id}.json`).then((r) => r.json()).then((j) => pick(j.name) || '').catch(() => ''));
 }

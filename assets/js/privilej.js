@@ -11,9 +11,10 @@ let busy = false;
 async function names(lands) {
   const [V, P, U] = await Promise.all([loadJSON('data/villages.json').catch(() => []), loadJSON('data/places.json').catch(() => []), loadUezd().catch(() => ({ u: {} }))]);
   const vm = Object.fromEntries(V.map((v) => [v.id, v.name])), pm = Object.fromEntries(P.map((p) => [p.id, p.name]));
-  return lands.map((l) => { const [k, id] = l.split(':'); return { k, id, n: k === 'v' ? vm[id] : k === 'p' ? pm[id] : k === 'w' ? (U.w || {})[id] : (U.u || {})[id] }; }).filter((x) => x.n);
+  const om = await osmNames(lands);   /* места OSM, которых ещё нет на карте (o:<id>) — как деревня */
+  return lands.map((l) => { const [k, id] = l.split(':'); return { k, id, n: k === 'v' ? vm[id] : k === 'p' ? pm[id] : k === 'o' ? om[l] : k === 'w' ? (U.w || {})[id] : (U.u || {})[id] }; }).filter((x) => x.n);
 }
-const href = (x) => (x.k === 'v' ? `derevnja.html?v=${encodeURIComponent(x.id)}` : x.k === 'p' ? `prihod.html?p=${encodeURIComponent(x.id)}` : '');
+const href = (x) => (x.k === 'u' || x.k === 'w' ? '' : targetHref(x.k + ':' + x.id));
 const link = (x, label) => (href(x) ? `<a href="${href(x)}">${esc(label)}</a>` : esc(label));
 const list = (a, and) => (a.length < 2 ? a[0] : a.slice(0, -1).join(', ') + ` ${and} ` + a[a.length - 1]);
 

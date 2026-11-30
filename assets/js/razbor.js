@@ -121,7 +121,7 @@ function drawPlaces(box, q) {
   const sec = document.createElement('section'); sec.className = 'acct-card mem-acc rz'; sec.id = 'razbor-mesta';
   const head = () => `<h2>${esc(SP.title)} <span class="mem-n">${left}</span></h2><p class="mem-none">${esc(SP.lead)}</p>`;
   sec.innerHTML = `<div class="rz-head">${head()}</div><div class="rz-list">${q.places.map((e, i) => `<article class="rz-card" data-i="${i}">
-      <p class="rz-where"><a href="${e.target[0] === 'p' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(e.target.slice(2))}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a><span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
+      <p class="rz-where"><a href="${targetHref(e.target)}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a><span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
       ${e.fields.map((x) => `<div class="rz-ch"><span class="rz-col">${esc(SP.f[x.f] || x.f)}</span><s>${val(x.f, x.old)}</s><span aria-hidden="true">→</span><b>${val(x.f, x.now)}</b></div>`).join('')}
       <div class="rz-btns"><button type="button" class="btn-line" data-v="accept">${esc(SP.accept)}</button><button type="button" class="btn-line rz-no" data-v="reject">${esc(SP.reject)}</button></div>
       <p class="rz-res" role="status"></p></article>`).join('')}</div>`;
