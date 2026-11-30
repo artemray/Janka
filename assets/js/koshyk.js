@@ -150,6 +150,7 @@ function headCoins(m) {
   /* «Заявить права на владение»: у деревни без дедича; у храма — всегда (калятаров может быть несколько) */
   const free = t[0] === 'p' || !(o.owners[t] && o.people[o.owners[t]]);
   if (free) claimButton(h, t, kals);
+  docsButton(h, t);
   if (!who.length) return;
   await loadNames(who.flatMap(([, uid]) => o.people[uid].lands));
   const TIP = {
@@ -356,4 +357,26 @@ function claimDialog(t) {
     catch (er) { msg.textContent = CL.err.x; btn.disabled = false; }
   });
   d.showModal();
+}
+
+/* «Добавить документы» (решение автора 30.11.2026): загрузки на сайт нет — письмо Янке с пояснением */
+const JANKA_UID = 'M0fc9tsXfKdE1h4x5zlXLitss4X2';
+const DC = {
+  btn: L3('Добавить документы', 'Дадаць дакументы', 'Add documents'),
+  lead: L3('Сейчас загрузить документы на сайт напрямую нельзя — для этого нужно связаться с Янкой. Напишите, какие у вас есть документы по этому месту (сканы метрик, ревизий, списков прихожан, фотографии, семейные бумаги), откуда они и в каком виде, — договоримся, как их передать и добавить на сайт. За присланные материалы начисляются монеты.',
+    'Зараз загрузіць дакументы на сайт напрамую нельга — для гэтага трэба звязацца з Янкай. Напішыце, якія ў вас ёсць дакументы па гэтым месцы (сканы метрык, рэвізій, спісаў парафіян, фотаздымкі, сямейныя паперы), адкуль яны і ў якім выглядзе, — дамовімся, як іх перадаць і дадаць на сайт. За дасланыя матэрыялы налічваюцца манеты.',
+    'Documents cannot be uploaded to the site directly yet — please get in touch with Janka. Write what documents you have about this place (scans of registers, revisions, parish lists, photos, family papers), where they come from and in what form, and we will agree how to pass them on and add them to the site. Coins are credited for materials sent in.'),
+  subj: L3('Документы: ', 'Дакументы: ', 'Documents: '),
+  ph: L3('Например: есть сканы метрических книг костёла за 1880–1900 годы (НИАБ, ф. 937), около 300 кадров; есть индекс в Excel по деревне.', 'Напрыклад: ёсць сканы метрычных кніг касцёла за 1880–1900 гады (НГАБ, ф. 937), каля 300 кадраў; ёсць індэкс у Excel па вёсцы.', 'For example: I have scans of the church registers for 1880–1900 (NIAB, f. 937), about 300 frames, and an Excel index for the village.'),
+};
+async function docsButton(h, t) {
+  for (let i = 0; i < 20 && !h.parentNode.querySelector('.mesto-btn'); i++) await new Promise((r) => setTimeout(r, 200));
+  if (h.parentNode.querySelector('.docs-btn')) return;
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'linkbtn claim-btn docs-btn docs-ico'; b.textContent = DC.btn;
+  b.addEventListener('click', () => {
+    const nm = ((document.querySelector('#hero h1') || {}).textContent || '').trim();
+    if (window.JankaWrite) window.JankaWrite(JANKA_UID, 'Janka', { lead: DC.lead, subj: DC.subj + nm, ph: DC.ph }); else if (window.JankaLogin) window.JankaLogin();
+  });
+  const after = h.parentNode.querySelector('.claim-btn:not(.docs-btn)') || h.parentNode.querySelector('.mesto-btn');
+  if (after) after.insertAdjacentElement('afterend', b); else h.parentNode.appendChild(b);
 }

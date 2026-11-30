@@ -105,18 +105,19 @@ function openWrite(toUid, toName, opts) {
   const pickTo = !toUid;
   d.innerHTML = `<button type="button" class="al-x" aria-label="${esc(S.cancel)}">×</button>
     <h2><img class="pis-ico" src="img/pismo.webp" alt="">${pickTo ? esc(S.newL) : `${esc(S.to)}: ${esc(toName)}`}</h2>
+    ${opts.lead ? `<p class="mem-lead">${esc(opts.lead)}</p>` : ''}
     ${u.uid === toUid ? `<p class="al-msg">${esc(S.self)}</p>` : !u.emailVerified ? `<p class="al-msg">${esc(S.verify)}</p>` : `<form class="mem-form">
       ${pickTo ? `<label class="pis-f">${esc(S.toF)}<input name="to" list="pis-people" required autocomplete="off" placeholder="${esc(S.toPh)}"></label>
         <datalist id="pis-people">${(opts.people || []).map((p) => `<option value="${esc(p.label)}">`).join('')}</datalist>` : ''}
-      <label class="pis-f">${esc(S.subj)}<input name="s" maxlength="150" required placeholder="${esc(S.subjPh)}"></label>
-      <textarea name="t" rows="7" maxlength="3000" required placeholder="${esc(S.ph)}"></textarea>
+      <label class="pis-f">${esc(S.subj)}<input name="s" maxlength="150" required placeholder="${esc(S.subjPh)}" value="${esc(opts.subj || '')}"></label>
+      <textarea name="t" rows="7" maxlength="3000" required placeholder="${esc(opts.ph || S.ph)}"></textarea>
       <p class="al-msg" role="status"></p>
       <div class="mem-btns"><button type="submit" class="al-main">${esc(S.send)}</button><button type="button" class="linkbtn" data-c>${esc(S.cancel)}</button></div></form>`}`;
   d.querySelector('.al-x').onclick = () => d.close();
   d.showModal();
   const f = d.querySelector('form'); if (!f) return;
   d.querySelector('[data-c]').onclick = () => d.close();
-  (pickTo ? f.to : f.s).focus();
+  (pickTo ? f.to : opts.subj ? f.t : f.s).focus();
   f.addEventListener('submit', async (ev) => {
     ev.preventDefault();
     const t = f.t.value.trim(), s = f.s.value.trim(), msg = f.querySelector('.al-msg'), b = f.querySelector('.al-main');

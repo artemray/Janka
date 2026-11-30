@@ -913,3 +913,4 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .cl-act span { display: flex; gap: 16px; }
 .cl-yes { color: var(--teal); font-weight: 600; }
 .cl-no { color: var(--red); }
+.docs-btn.docs-ico::before { content: '＋ '; }
