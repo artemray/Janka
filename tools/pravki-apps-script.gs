@@ -38,8 +38,9 @@ function doPost(e) {
     if (act === 'review') return out(review(d, u));
     if (act === 'mem') return out(memReview(d, u));
     if (act === 'claim') return out(claim(d, u));
-    if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands' || act === 'claimReview') {          // «Управление» — только князь
+    if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands' || act === 'claimReview' || act === 'verifyEmail') {          // «Управление» — только князь
       if (rank(u.localId) !== GK) return out({ ok: false, err: 'forbidden' });
+      if (act === 'verifyEmail') return out(verifyEmail(d));
       if (act === 'claimReview') return out(claimReview(d, u));
       if (act === 'setRank') return out(setRank(d));
       if (act === 'credit') return out(credit(d, u));
@@ -415,6 +416,28 @@ function prices() {
     if (k === 'месяц') p.month = v; else if (k === 'храм или место') p.item = v; else if (k === 'за правку') p.edit = v; else if (k === 'за 10 разборов') p.review = v; });
   return p;
 }
+
+/* ---------- подтвердить почту вручную (решение автора 30.11.2026) ----------
+   Если письмо Firebase с подтверждением не доходит (часто mail.ru), великий князь подтверждает почту сам:
+   Identity Toolkit (Firebase Auth) от имени владельца проекта. Нужен доступ cloud-platform в манифесте скрипта (appsscript.json).
+   Первый раз — запустить в редакторе podtverditPochtu(): Google спросит разрешение. */
+function verifyEmail(d) {
+  const email = s(d.email, 200).trim().toLowerCase();
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return { ok: false, err: 'data' };
+  const H = { Authorization: 'Bearer ' + ScriptApp.getOAuthToken(), 'X-Goog-User-Project': FB_PROJECT };
+  const base = `https://identitytoolkit.googleapis.com/v1/projects/${FB_PROJECT}/accounts`;
+  const call = (m, body) => UrlFetchApp.fetch(base + ':' + m, { method: 'post', contentType: 'application/json', headers: H, payload: JSON.stringify(body), muteHttpExceptions: true });
+  const r = call('lookup', { email: [email] });
+  if (r.getResponseCode() !== 200) return { ok: false, err: 'api', msg: r.getContentText().slice(0, 300) };
+  const users = JSON.parse(r.getContentText()).users || [];
+  if (!users.length) return { ok: false, err: 'nouser' };
+  const u = users[0], via = (u.providerUserInfo || []).map((x) => x.providerId).join(', ') || 'password';
+  if (u.emailVerified) return { ok: true, already: true, uid: u.localId, via, disabled: !!u.disabled };
+  const r2 = call('update', { localId: u.localId, emailVerified: true });
+  if (r2.getResponseCode() !== 200) return { ok: false, err: 'api', msg: r2.getContentText().slice(0, 300) };
+  return { ok: true, uid: u.localId, via, disabled: !!u.disabled };
+}
+function podtverditPochtu() { Logger.log(JSON.stringify(verifyEmail({ email: 'anatol.anisko@mail.ru' }))); }
 
 /* ---------- заявки на владение (решение автора 30.11.2026) ----------
    Человек заявляет права на деревню без дедича (или на калятарство храма — калятаров может быть несколько) и обосновывает их;

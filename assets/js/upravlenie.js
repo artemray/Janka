@@ -123,6 +123,12 @@ function draw(d) {
 
   ${claimsHtml(d.claims || [])}
 
+  <section class="acct-card mem-acc adm-sec" id="adm-verify">
+    <h2>Подтвердить почту вручную</h2>
+    <p class="mem-none">Если человеку не приходит письмо с подтверждением почты (часто mail.ru), введите его почту: аккаунт станет подтверждённым, и он сможет войти, писать письма и отправлять правки. Аккаунт должен быть уже создан — человек хотя бы раз ввёл почту и пароль на сайте.</p>
+    <form class="adm-find" id="vf-form"><input type="email" id="vf-email" placeholder="почта, напр. name@mail.ru" required autocomplete="off"><button type="submit" class="btn-line">Подтвердить</button><span class="mem-none" id="vf-msg" role="status"></span></form>
+  </section>
+
   <section class="acct-card mem-acc adm-sec" id="adm-people">
     <h2>Люди и сословия</h2>
     <p class="mem-none">Шляхтич становится дедичем деревни или калятаром храма, когда вы отдаёте их ему; державца держит волость (состав волостей — справочник data/spravochnik/volosti.json, ведёт составитель); староста держит целый уезд (уезд храма или места — справочник data/uezd-map.json). Там они правят записи сразу, без проверки, разбирают чужие правки и проверяют воспоминания (на этой же странице, у них она называется «Управление владением»). Доход с владений — грош с чужих правок на их землях (внесённых и отклонённых, подтверждённых и удалённых воспоминаний): дедичу за каждые 10 в деревне, калятару за 25 в храме, державце за 25 в волости, старосте за 50 в уезде, великому князю за 100 по всему сайту; свои правки дают только грош автору; в остальных местах и у крестьян правки идут на разбор. У деревни один дедич, у храма может быть несколько калятаров, у волости один державца, у уезда один староста; их имена видны на странице места или храма («Дедич: …», «Калятары: …»). Здесь только те, кто заходил на сайт с подтверждённой почтой после 28.11.2026; полный список аккаунтов — в консоли Firebase: Authentication → Users.</p>
@@ -163,6 +169,15 @@ function draw(d) {
       <td>${e.col ? `<b>${esc(e.col)}</b>: <s>${esc(e.old || '—')}</s> → ${esc(e.now || '—')}` : '—'}</td><td>${esc(e.why)}${e.note ? `<br><small>${esc(e.note)}</small>` : ''}</td><td>${esc(e.who || '—')}</td></tr>`).join('') || '<tr><td colspan="6" class="empty">Правок пока нет.</td></tr>'}</tbody></table></div>
   </section>`;
 
+  const vf = box.querySelector('#vf-form');
+  if (vf) vf.addEventListener('submit', async (e) => {
+    e.preventDefault(); const m = box.querySelector('#vf-msg'), btn = vf.querySelector('button'); btn.disabled = true; m.textContent = 'проверяю…';
+    try { const r = await api('verifyEmail', { email: box.querySelector('#vf-email').value.trim() });
+      m.textContent = r.ok ? (r.already ? `почта уже была подтверждена (вход: ${r.via})` : `готово: почта подтверждена (вход: ${r.via}). Пусть человек выйдет и войдёт снова.`) + (r.disabled ? ' Внимание: аккаунт отключён в Firebase.' : '')
+        : r.err === 'nouser' ? 'аккаунта с такой почтой нет — человек должен сначала зарегистрироваться на сайте' : r.err === 'action' ? 'скрипт ещё старый — обновите его в Apps Script' : 'ошибка: ' + r.err + (r.msg ? ' — ' + r.msg : ''); }
+    catch (er) { m.textContent = 'не удалось связаться со скриптом'; }
+    btn.disabled = false;
+  });
   box.querySelectorAll('[data-claim]').forEach((b) => b.addEventListener('click', async () => {
     const tr = b.closest('tr'), note = tr.querySelector('.cl-note').value.trim();
     if (b.dataset.claim === 'reject' && !note && !confirm('Отклонить без пояснения?')) return;
