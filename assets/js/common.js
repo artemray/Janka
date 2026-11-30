@@ -344,8 +344,38 @@ function fixBtn(row, sheet, sheetId) {
   if (!row || !row.ID) return '';
   const i = JankaRecs.list.push({ row, sheet, sheetId }) - 1;
   const tt = LANG === 'en' ? 'Suggest a correction' : LANG === 'be' ? 'Прапанаваць праўку' : 'Предложить правку';
-  return `<button type="button" class="fix" data-fix="${i}" title="${esc(tt)}" aria-label="${esc(tt)}">✎</button>`;
+  return `${okMark(row)}<button type="button" class="fix" data-fix="${i}" title="${esc(tt)}" aria-label="${esc(tt)}">✎</button>`;
 }
+/* ✓ у записи с внесённой правкой (решение автора 30.11.2026): одобрена разбирающим или внесена сразу по сословию;
+   не ставится, если в строке есть «?» (неуверенное чтение). Кто внёс и одобрил — во всплывающей подсказке.
+   Данные — action okrecs таблицы правок (кэш вкладки 5 мин); пришли позже таблицы — галочки дорисовываются. */
+let OKREC = null;
+function okMark(row) {
+  const x = OKREC && row && OKREC[row.ID]; if (!x) return '';
+  if (Object.values(row).some((v) => String(v || '').includes('?'))) return '';
+  const L = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
+  const d = new Date(x[0] + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
+  const tip = L('Правка внесена', 'Праўка ўнесена', 'Correction accepted') + ` ${d}` + (x[1] ? ` · ${L('предложил(а)', 'прапанаваў(ла)', 'by')} ${x[1]}` : '')
+    + (x[2] ? ` · ${L('одобрил(а)', 'ухваліў(ла)', 'approved by')} ${x[2]}` : ` · ${L('внесена сразу', 'унесена адразу', 'applied directly')}`);
+  return `<span class="okE" title="${esc(tip)}" aria-label="${esc(tip)}">✓</span>`;
+}
+(function loadOkRecs() {
+  const go = async () => {
+    for (let i = 0; i < 40 && !window.JANKA_EDITS; i++) await new Promise((r) => setTimeout(r, 100));   /* адрес — из firebase-config.js */
+    if (!window.JANKA_EDITS) return;
+    try { const c = JSON.parse(sessionStorage.getItem('janka-okrecs') || 'null'); if (c && Date.now() - c.t < 300000) OKREC = c.m; } catch (e) {}
+    if (!OKREC) try {
+      const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"okrecs"}' })).json();
+      if (r && r.ok) { OKREC = r.recs || {}; try { sessionStorage.setItem('janka-okrecs', JSON.stringify({ t: Date.now(), m: OKREC })); } catch (e) {} }
+    } catch (e) {}
+    if (!OKREC) return;
+    document.querySelectorAll('.fix[data-fix]').forEach((b) => {   /* таблицы, нарисованные до ответа */
+      if (b.previousElementSibling && b.previousElementSibling.classList.contains('okE')) return;
+      const it = JankaRecs.list[+b.dataset.fix]; const h = it && okMark(it.row); if (h) b.insertAdjacentHTML('beforebegin', h);
+    });
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => setTimeout(go, 300)); else setTimeout(go, 300);
+})();
 function withFix(html, row, sheet, sheetId) { return html.replace(/<\/td><\/tr>$/, fixBtn(row, sheet, sheetId) + '</td></tr>'); }
 
 /* сословия аккаунтов (решения автора 28–29.11): великий князь — составитель; староста — держит уезд; шляхтич — дедич

@@ -26,7 +26,8 @@ function doPost(e) {
     const d = JSON.parse(e.postData.contents);
     if (d.action === 'owners') return out(owners());
     if (d.action === 'person') return out(person(d));
-    if (d.action === 'vesti') return out(vesti());                          // «Возный оглашает»: кто чем пожалован — открыто, без входа                       // карточка человека по UID (подпись «Индекс прислал») — открыто, без входа                       // кто дедич какой деревни или храма — открыто, без входа
+    if (d.action === 'vesti') return out(vesti());
+    if (d.action === 'okrecs') return out(okRecs());                        // записи с внесёнными правками — галочка на сайте, открыто                          // «Возный оглашает»: кто чем пожалован — открыто, без входа                       // карточка человека по UID (подпись «Индекс прислал») — открыто, без входа                       // кто дедич какой деревни или храма — открыто, без входа
     const u = checkUser(d.token);
     if (!u) return out({ ok: false, err: 'auth' });
     const act = d.action || 'edit';
@@ -185,6 +186,24 @@ function vesti() {
   }
   const res = { ok: true, vesti: list };
   try { c.put('vesti', JSON.stringify(res), 300); } catch (e) {}
+  return res;
+}
+
+/* записи, где правка внесена (одобрена разбирающим или внесена сразу по сословию) — на сайте маленькая ✓ в строке
+   (решение автора 30.11.2026): {ID: [дата, автор правки, кто одобрил — пусто, если внесена сразу]}; последняя правка записи */
+function okRecs() {
+  const c = CacheService.getScriptCache(), hit = c.get('okrecs'); if (hit) return JSON.parse(hit);
+  const N = {}; rows('Люди').forEach((r) => { N[String(r[0])] = String(r[1] || '').slice(0, 60); });
+  const m = {};
+  rows('Правки').forEach((r) => {
+    if (String(r[1]).trim() !== 'внесено') return;
+    const id = String(r[3] || '').trim(); if (!id || /^ИСТ-/.test(id)) return;
+    const by = String(r[14] || ''), auto = /внесено сразу/.test(String(r[13] || '')) || !by || by === String(r[11]);
+    m[id] = [r[0] instanceof Date ? Utilities.formatDate(r[0], 'Europe/Minsk', 'yyyy-MM-dd') : String(r[0]).slice(0, 10),
+      String(r[10] || N[String(r[11])] || '').slice(0, 60), auto ? '' : (N[by] || '')];
+  });
+  const res = { ok: true, recs: m }, js = JSON.stringify(res);
+  if (js.length < 95000) try { c.put('okrecs', js, 300); } catch (e) {}
   return res;
 }
 

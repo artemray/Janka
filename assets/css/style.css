@@ -935,3 +935,6 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .vs-flt { display: flex; gap: 10px; }
 .vs-flt button { font: 12px/1 var(--sans); padding: 0; border: 0; background: none; color: var(--muted); cursor: pointer; }
 .vs-flt button[aria-pressed="true"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+
+/* ✓ у записи с внесённой правкой */
+.okE { display: inline-block; margin: 0 4px 0 8px; font-size: 11px; line-height: 1; color: var(--teal); opacity: .8; cursor: help; }
