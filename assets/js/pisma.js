@@ -132,7 +132,11 @@ function openWrite(toUid, toName, opts) {
       const id = await sendLetter(u, { toUid: to, toName: name, subject: s, text: t, target: pickTo ? '' : targetHere() });
       if (opts.onSent) { d.close(); opts.onSent(id); return; }
       f.outerHTML = `<p class="al-msg ok">${esc(S.sent)} <a href="pochta.html?t=${encodeURIComponent(id)}">${esc(S.open)}</a></p>`;
-    } catch (e) { msg.textContent = S.err; b.disabled = false; }
+    } catch (e) {
+      console.error('letter', e);
+      /* permission-denied — чаще всего в Firestore не опубликованы правила из firestore.rules (поля subject, thread) */
+      msg.textContent = S.err + (e && e.code ? ` (${e.code})` : ''); b.disabled = false;
+    }
   });
 }
 

@@ -29,7 +29,7 @@ function doPost(e) {
     if (!u) return out({ ok: false, err: 'auth' });
     const act = d.action || 'edit';
     if (act === 'edit') return out(addEdit(d, u));
-    if (act === 'me') { seen(u, d.sex); return out(me(u)); }
+    if (act === 'me') { seen(u, d.sex); MEMO = {}; return out(me(u)); }
     if (act === 'buy') return out(buy(d, u));
     if (act === 'notify') return out(notify(d, u));
     if (act === 'queue') return out(queue(u));
@@ -49,7 +49,9 @@ function doPost(e) {
 }
 
 const ss = () => SpreadsheetApp.getActive();
-const rows = (name) => { const sh = ss().getSheetByName(name); const v = sh.getDataRange().getValues(); return v.slice(1); };
+/* MEMO — листы, прочитанные за один запрос «me» (только чтение после seen): раньше «Правки», «Люди» и «Места» читались по 2–3 раза */
+let MEMO = null;
+const rows = (name) => { if (MEMO && MEMO[name]) return MEMO[name]; const sh = ss().getSheetByName(name); const v = sh.getDataRange().getValues().slice(1); if (MEMO) MEMO[name] = v; return v; };
 const s = (v, m) => String(v == null ? '' : v).slice(0, m);
 const fd = (v) => (v instanceof Date ? Utilities.formatDate(v, 'GMT', 'yyyy-MM-dd') : String(v || ''));
 const safe = (r) => r.map((v) => (typeof v === 'string' && /^[=+\-@]/.test(v) ? "'" + v : v));
@@ -225,7 +227,9 @@ function placeQueue(u) {
 function placeCount(uid) { return (placeStats()[uid] || {}).rev || 0; }
 /* по людям: rev — разобранные предложения (заявки), acc — свои принятые заявки (считаются как внесённые правки) */
 function placeStats() {
+  if (MEMO && MEMO.__ps) return MEMO.__ps;
   const st = {}, sh = ss().getSheetByName('Места'); if (!sh) return st;
+  if (MEMO) MEMO.__ps = st;
   const rv = {}, ac = {};
   sh.getDataRange().getValues().slice(1).forEach((r) => {
     const req = String(r[9]); if (!req) return;

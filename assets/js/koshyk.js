@@ -178,13 +178,25 @@ function headCoins(m) {
     if (!u || !u.emailVerified) { headCoins(null); if (u && box) box.innerHTML = `<section class="acct-card wal" id="wallet"><h2>${esc(S.title)}</h2><p class="mem-none">${esc(S.verify)}</p></section>`; return; }
     if (box) box.innerHTML = `<section class="acct-card wal" id="wallet"><h2>${esc(S.title)}</h2><p class="mem-none">${esc(S.load)}</p></section>`;
     if (box && location.hash === '#wallet') box.scrollIntoView({ block: 'start' });
+    /* быстро (30.11.2026): «Имущество» рисуется сразу из прошлого ответа (localStorage этого устройства), названия мест
+       догружаются отдельно и не задерживают показ; свежий ответ сервера перерисовывает блок */
+    let shown = null;
+    if (box) {
+      try { const c = JSON.parse(localStorage.getItem('janka-wal-' + u.uid) || 'null'); if (c && c.m) { shown = c.m; draw(box, shown); } } catch (e) {}
+      loadNames(shown && shown.lands).then(() => { if (shown) draw(box, shown); });
+    }
     try {
-      const [m] = await Promise.all([getMe(u.uid, !!box), box ? loadNames() : null]);
-      if (box && m && m.lands) await loadNames(m.lands);
-      headCoins(m); if (box) { draw(box, m); if (location.hash === '#wallet') box.scrollIntoView({ block: 'start' }); }
+      const m = await getMe(u.uid, !!box);
+      headCoins(m);
+      if (box) {
+        shown = m; draw(box, m);
+        try { localStorage.setItem('janka-wal-' + u.uid, JSON.stringify({ t: Date.now(), m })); } catch (e) {}
+        if (m.lands && m.lands.length) loadNames(m.lands).then(() => draw(box, m));
+        if (location.hash === '#wallet') box.scrollIntoView({ block: 'start' });
+      }
       if (box && !box.dataset.sx) { box.dataset.sx = 1; document.addEventListener('janka-sex', async () => { try { draw(box, await getMe(ctx.auth.currentUser.uid, true)); } catch (e) {} }); }
       else document.dispatchEvent(new CustomEvent('janka-me', { detail: m }));
-    } catch (e) { console.error('wallet', e); if (box) box.querySelector('.mem-none').textContent = S.err; }
+    } catch (e) { console.error('wallet', e); if (box && !shown) box.querySelector('.mem-none').textContent = S.err; }
   });
 })();
 
