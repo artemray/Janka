@@ -923,10 +923,13 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .ml-left { font-size: 11.5px; color: var(--muted, #7a7266); margin-left: 6px; }
 
 /* «Возный оглашает»: один вид для всех вестей, документы — крупнее (решение автора 30.11.2026) */
-.recent ul:has(.vs) { justify-content: flex-start; gap: 12px; }
+.bottom:has(.vs) { grid-template-columns: 1fr 2fr; }   /* вести — на две трети ширины (решение автора 30.11.2026) */
+@media (max-width: 900px) { .bottom:has(.vs) { grid-template-columns: 1fr; } }
+.recent ul:has(.vs) { justify-content: space-between; gap: 6px; }
+.recent li.vs.vs-day:not(:first-child) { margin-top: 6px; }
 .recent li.vs time { font: italic 12px/1.3 var(--serif); color: #9a4a32; }
-.recent li.vs p { margin: 1px 0 0; font: 13.5px/1.45 var(--serif); color: var(--ink2); }
-.recent li.vs.vs-doc p { font-size: 15.5px; color: var(--ink); }
+.recent li.vs p { margin: 0; font: 13.5px/1.4 var(--serif); color: var(--ink2); }
+.recent li.vs.vs-doc p b { font-weight: 700; }
 .recent li.vs p a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
 .recent li.vs p a:hover { text-decoration-color: var(--ink); }
 
