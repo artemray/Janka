@@ -53,7 +53,7 @@
   </article>`;
 
   /* пример доли от дела: 600 грошей отправителю */
-  const EX = 600, ex = R.filter((r) => r.pct);
+  const EX = 600, ex = R.filter((r) => r.pct && r.id !== 'kal');   /* калятар получает только за дела по своему храму (уточнение автора 01.12.2026) */
   const exRows = ex.map((r) => { const g = Math.floor(EX * r.pct / 100); return `<div class="r-bar"><span class="r-bar-l">${esc(r.name)} · ${pctS(r.pct)}</span><span class="r-bar-t"><i style="width:${g / 12 * 100}%"></i></span><b>${g}</b></div>`; }).join('');
 
   const tick = '<span class="r-tick" aria-hidden="true">✓</span>';
@@ -118,6 +118,7 @@
     <div class="r-example">
       <p><b>${esc(L3('Пример', 'Прыклад', 'Example'))}:</b> ${esc(L3(`отправитель получил за дело по деревне ${EX} грошей. Держатели этой деревни получают:`, `адпраўнік атрымаў за справу па вёсцы ${EX} грошаў. Трымальнікі гэтай вёскі атрымліваюць:`, `the sender received ${EX} grosze for a document about a village. The holders of that village receive:`))}</p>
       ${exRows}
+      <p class="r-ex2">${esc(L3(`Калятар получает долю только за дела по своему храму (метрики, списки прихожан): 0,5 % — ${Math.floor(EX * 0.005)} гроша с ${EX}. За дела по деревням прихода ему доли нет.`, `Калятар атрымлівае долю толькі за справы па сваім храме (метрыкі, спісы парафіян): 0,5 % — ${Math.floor(EX * 0.005)} грошы з ${EX}. За справы па вёсках парафіі яму долі няма.`, `A kolator gets a share only for documents about their own church (registers, parish lists): 0.5 % — ${Math.floor(EX * 0.005)} grosze of ${EX}. Documents about the parish villages give them no share.`))}</p>
     </div>
   </section>
 

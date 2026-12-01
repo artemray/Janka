@@ -1075,3 +1075,4 @@ b.hit { font-weight: 700; color: var(--ink); }
 .r-top-it span { display: block; font-size: 13px; color: var(--ink2); line-height: 1.35; }
 .wal-hide { display: flex; gap: 8px; align-items: flex-start; margin: 10px 0; font-size: 14px; color: var(--muted); cursor: pointer; }
 .wal-hide input { margin-top: 3px; }
+.r-example .r-ex2 { margin: 8px 0 0; padding-top: 6px; border-top: 1px solid var(--line2); font-size: 13px; color: var(--muted); }
