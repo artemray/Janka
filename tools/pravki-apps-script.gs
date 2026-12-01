@@ -408,7 +408,7 @@ function admin() {
   const per = {};
   const get = (uid) => (per[uid] = per[uid] || { accepted: 0, pending: 0, rejected: 0, ops: 0, spent: 0, reviewed: 0 });
   E.forEach((r) => { const st = String(r[1]).trim(), x = get(String(r[11]));
-    if (st === 'внесено') x.accepted++; else if (st === 'отклонено') x.rejected++; else x.pending++;
+    if (st === 'внесено') { x.accepted++; if (!editPays(r)) x.free = (x.free || 0) + 1; } else if (st === 'отклонено') x.rejected++; else x.pending++;
     if (r[14]) get(String(r[14])).reviewed++; });
   O.forEach((r) => { get(String(r[1])).ops += parseInt(r[3], 10) || 0; });
   A.forEach((r) => { get(String(r[1])).spent += parseInt(r[5], 10) || 0; });
@@ -420,7 +420,7 @@ function admin() {
       rank: normRank(r[5]), sex: String(r[7] || ''),
       lands: String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean),
       accepted: x.accepted, pending: x.pending, rejected: x.rejected, reviewed: x.reviewed,
-      balance: (x.accepted + (MM[String(r[0])] || 0)) * p.edit + landIncome(String(r[0]), normRank(r[5]), String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean)).coins
+      balance: (x.accepted - (x.free || 0) + (MM[String(r[0])] || 0)) * p.edit + landIncome(String(r[0]), normRank(r[5]), String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean)).coins
         + docShare(String(r[0]), normRank(r[5]), String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean)).coins + x.ops - x.spent };
   }).sort((a, b) => (b.last > a.last ? 1 : -1));
   const cnt = { 'новая': 0, 'внести': 0, 'сомнительно': 0, 'внесено': 0, 'отклонено': 0 };
@@ -952,13 +952,31 @@ function docShare(uid, r, ls) {
   c.coins = Math.floor(c.frac + 1e-9);
   return c;
 }
+/* страницы с ручным индексом (не ИИ): своя прямая правка держателя там гроша не даёт (решение автора 01.12.2026).
+   Список собирает сайт: tools/ruchnye.py → data/ruchnye.json; кэш 1 час. */
+let MAN_SET = null;   /* на один запуск скрипта */
+function manualSet() {
+  if (MAN_SET) return MAN_SET;
+  const c = CacheService.getScriptCache(); let list = null;
+  try { const h = c.get('ruchnye1'); if (h) list = JSON.parse(h); } catch (e) {}
+  if (!list) {
+    list = [];
+    try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/data/ruchnye.json', { muteHttpExceptions: true }); if (r.getResponseCode() === 200) list = (JSON.parse(r.getContentText()) || {}).t || []; } catch (e) {}
+    try { c.put('ruchnye1', JSON.stringify(list), 3600); } catch (e) {}
+  }
+  const set = {}; list.forEach((t) => { set[t] = 1; });
+  MAN_SET = set;
+  return set;
+}
+/* правка даёт грош автору? Своя прямая правка держателя («внесено сразу») на странице с ручным индексом — нет */
+function editPays(r) { return !(/^внесено сразу/.test(String(r[13] || '')) && manualSet()[pageTarget(r[2])]); }
 function wallet(uid) {
   const p = prices();
   const ed = { new: 0, accepted: 0, doubt: 0, rejected: 0 };
   let reviewed = 0;
   reviewed += memCount(uid) + placeCount(uid);   /* разобранные воспоминания (лист «Воспоминания») и предложения мест (лист «Места») */
   rows('Правки').forEach((r) => { if (String(r[14]) === uid) reviewed++; if (String(r[11]) !== uid) return; const st = String(r[1]).trim();
-    if (st === 'внесено') ed.accepted++; else if (st === 'отклонено') ed.rejected++; else if (st === 'сомнительно') ed.doubt++; else ed.new++; });
+    if (st === 'внесено') { ed.accepted++; if (!editPays(r)) ed.free = (ed.free || 0) + 1; } else if (st === 'отклонено') ed.rejected++; else if (st === 'сомнительно') ed.doubt++; else ed.new++; });
   ed.accepted += (placeStats()[uid] || {}).acc || 0;   /* принятые названия, точки и объединения мест — тоже правки */
   const ops = rows('Операции').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], coins: parseInt(r[3], 10) || 0, why: String(r[4]), from: String(r[5] || '') }));
   const acc = rows('Доступ').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], what: String(r[3]), until: r[4] || null, coins: parseInt(r[5], 10) || 0 }));
@@ -966,7 +984,7 @@ function wallet(uid) {
   const land = landIncome(uid);
   const vols = volAdded(uid);   /* деревни, добавленные в волость — по грошу (01.12.2026) */
   const share = docShare(uid);   /* доля от присланных дел на своей земле (01.12.2026) */
-  const earned = (ed.accepted + mems + vols) * p.edit + land.coins + share.coins, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);
+  const earned = (ed.accepted - (ed.free || 0) + mems + vols) * p.edit + land.coins + share.coins, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);
   const now = new Date();
   let allUntil = null; const items = [];
   acc.forEach((a) => { if (a.what === 'всё') { const t = a.until ? new Date(a.until) : null; if (t && t > now && (!allUntil || t > allUntil)) allUntil = t; }
@@ -979,7 +997,7 @@ function me(u) {
   /* «Скарбовая книга» (30.11.2026): приходы и расходы — начисления составителя (лист «Операции»: за что, кто внёс),
      внесённые правки по дням (кто разобрал — колонка O), гроши за разбор, покупки */
   const fmt = (d) => Utilities.formatDate(new Date(d), 'GMT', 'yyyy-MM-dd'), byDay = {};
-  rows('Правки').forEach((r) => { if (String(r[11]) !== u.localId || String(r[1]).trim() !== 'внесено' || !r[0]) return;
+  rows('Правки').forEach((r) => { if (String(r[11]) !== u.localId || String(r[1]).trim() !== 'внесено' || !r[0] || !editPays(r)) return;
     const k = fmt(r[0]); byDay[k] = byDay[k] || { n: 0, from: {} }; byDay[k].n++; const by = String(r[14] || ''); if (by) byDay[k].from[by] = 1; });
   const names = {}; rows('Люди').forEach((r) => { names[String(r[0])] = String(r[1] || ''); });
   const edits = Object.keys(byDay).map((k) => ({ date: k, coins: byDay[k].n * w.p.edit, why: 'edits:' + byDay[k].n,
