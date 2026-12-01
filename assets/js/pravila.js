@@ -69,8 +69,8 @@
       <p>${esc(t('why2'))}</p>
       <p class="r-nums" id="r-nums"><span><b data-k="rec">…</b> ${esc(L3('записей в индексе', 'запісаў у індэксе', 'records indexed'))}</span><span><b data-k="ch">…</b> ${esc(L3('храмов', 'храмаў', 'churches'))}</span><span><b data-k="pl">…</b> ${esc(L3('мест на карте', 'месцаў на мапе', 'places on the map'))}</span><a href="index.html">${esc(L3('Открыть карту →', 'Адкрыць мапу →', 'Open the map →'))}</a></p>
     </div>
-    <aside class="r-top" id="r-top" aria-label="${esc(L3('Первые в Янке', 'Першыя ў Янцы', 'Janka’s first'))}">
-      <h3>${esc(L3('Первые в Янке', 'Першыя ў Янцы', 'Janka’s first'))}</h3>
+    <aside class="r-top" id="r-top" aria-label="${esc(L3('Первые в Державе', 'Першыя ў Дзяржаве', 'First in the Realm'))}">
+      <h3>${esc(L3('Первые в Державе', 'Першыя ў Дзяржаве', 'First in the Realm'))}</h3>
       <div class="r-top-list">${esc(t('loading'))}</div>
     </aside>
   </section>

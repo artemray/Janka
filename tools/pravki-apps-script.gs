@@ -35,6 +35,7 @@ function doPost(e) {
     if (act === 'edit') return out(addEdit(d, u));
     if (act === 'me') { seen(u, d.sex); MEMO = {}; return out(me(u)); }
     if (act === 'buy') return out(buy(d, u));
+    if (act === 'noRating') return out(noRating(d, u));   // отказ от рейтинга «Первые в Державе» (01.12.2026)
     if (act === 'notify') return out(notify(d, u));
     if (act === 'queue') return out(queue(u));
     if (act === 'place') return out(placeEdit(d, u));
@@ -229,13 +230,13 @@ function owners() {
 }
 /* ---------- рейтинг для страницы «Статут» (01.12.2026, замысел автора) ----------
    Три первых места: больше всего внесённых правок, больше всего разных строк (записей), самый богатый (баланс).
-   Наружу — только имя (первое слово), сословие, пол и владения, без чисел. Великий князь (составитель) не участвует.
+   Наружу — только имя (первое слово), сословие, пол и владения, без чисел. Великий князь (составитель) не участвует; кто отказался (лист «Люди», колонка I «Без рейтинга») — тоже.
    Кэш 10 минут. */
 function rating() {
   const c = CacheService.getScriptCache(), hit = c.get('rating1'); if (hit) return JSON.parse(hit);
   MEMO = MEMO || {};
   const people = {};
-  rows('Люди').forEach((r) => { const uid = String(r[0]); if (!uid || normRank(r[5]) === GK) return;
+  rows('Люди').forEach((r) => { const uid = String(r[0]); if (!uid || normRank(r[5]) === GK || String(r[8] || '').trim()) return;   // колонка I «Без рейтинга» — человек отказался
     people[uid] = { name: String(r[1] || '').trim().split(/\s+/)[0].slice(0, 40), rank: normRank(r[5]), sex: String(r[7] || ''),
       lands: String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean) }; });
   const ed = {}, uniq = {};
@@ -248,6 +249,16 @@ function rating() {
     rich: best((uid) => { try { return wallet(uid).balance; } catch (e) { return 0; } }) };
   try { c.put('rating1', JSON.stringify(res), 600); } catch (e) {}
   return res;
+}
+function noRating(d, u) {
+  const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 1).getValues();
+  const i = v.findIndex((x, j) => j > 0 && String(x[0]) === u.localId);
+  if (i < 1) return { ok: false, err: 'nouser' };
+  if (String(sh.getRange(1, 9).getValue()) !== 'Без рейтинга') sh.getRange(1, 9).setValue('Без рейтинга');
+  sh.getRange(i + 1, 9).setValue(d.hide ? 'да' : '');
+  CacheService.getScriptCache().remove('rating1');
+  MEMO = {};
+  return me(u);
 }
 function setLands(d) {
   const uid = s(d.uid, 60), want = (Array.isArray(d.lands) ? d.lands : []).map((x) => s(x, 120)).map(toV).filter((x, i, a) => a.indexOf(x) === i).filter((x) => /^([pvuw]:[a-z0-9-]+|o:\d+)$/.test(x));   // o:<id узла OSM> — место, которого ещё нет на карте (30.11.2026)
@@ -950,7 +961,8 @@ function me(u) {
   const pa = (placeStats()[u.localId] || {}).acc || 0;   /* принятые названия и точки мест — по грошу */
   if (pa) hist.push({ date: '', coins: pa * w.p.edit, why: 'places:' + pa, from: '' });
   if (w.vols) hist.push({ date: '', coins: w.vols * w.p.edit, why: 'vols:' + w.vols, from: '' });   /* деревни, добавленные в волости */
-  return { ok: true, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
+  const noR = !!String(((rows('Люди').find((x) => String(x[0]) === u.localId)) || [])[8] || '').trim();
+  return { ok: true, noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
 }
 
 function buy(d, u) {

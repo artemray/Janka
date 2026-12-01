@@ -328,8 +328,16 @@ function draw(box, m) {
     <p class="wal-offer">${esc(S.buyMonth(p))}</p>
     <div class="acct-act wal-buy"><button type="button" class="btn-line" data-buy="month"${need > 0 || OPEN() ? ' disabled' : ''}>${esc(m.all ? S.extend : S.buy)}</button>${OPEN() ? `<span class="mem-none">${esc(S.openNote)}</span>` : need > 0 ? `<span class="mem-none">${esc(S.short(money(need, 1)))}</span>` : ''}</div>
     <p class="wal-msg" role="status"></p>
+    <label class="wal-hide"><input type="checkbox" data-hide${m.noRating ? ' checked' : ''}> ${esc(L3('Не показывать меня в «Первых в Державе» на странице «Статут»', 'Не паказваць мяне ў «Першых у Дзяржаве» на старонцы «Статут»', 'Don’t show me in “First in the Realm” on the Statute page'))}</label>
     ${book(m.hist)}
   </section>`;
+  /* отказ от рейтинга «Первые в Державе» (решение автора 01.12.2026: показываются все, кто не отказался) */
+  const hb = box.querySelector('[data-hide]');
+  if (hb) hb.addEventListener('change', async () => {
+    hb.disabled = true; const msg = box.querySelector('.wal-msg');
+    try { const r = await api('noRating', { hide: hb.checked }); if (!r.ok) throw 0; draw(box, r); }
+    catch (e) { msg.textContent = S.err; hb.checked = !hb.checked; hb.disabled = false; }
+  });
   const b = box.querySelector('[data-buy]');
   b.addEventListener('click', async () => {
     b.disabled = true;
