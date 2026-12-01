@@ -1716,6 +1716,141 @@
    }
   },
   {
+   "key": "str-inv-1802",
+   "type": "list",
+   "sheet": "",
+   "kind": "inv",
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "title": {
+    "ru": "Инвентарь имения Старинки",
+    "be": "Інвентар маёнтка Старынкі",
+    "en": "Starynki estate inventory"
+   },
+   "year": "1802",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Рудзевичи"
+    ]
+   },
+   "cols": [
+    {
+     "ru": "Фамилия",
+     "be": "Прозвішча",
+     "en": "Surname"
+    },
+    {
+     "ru": "Имя",
+     "be": "Імя",
+     "en": "Name"
+    },
+    {
+     "ru": "Двор и семья",
+     "be": "Двор і сям'я",
+     "en": "Household and family"
+    },
+    {
+     "ru": "В документе",
+     "be": "У дакуменце",
+     "en": "In the document"
+    }
+   ],
+   "description": {
+    "ru": "Инвентарь имения Старинки (Старжинки) Минского повета 1802 года из архива Радзивиллов в Варшаве: по каждой деревне и застенку — хозяева дворов с числом мужчин и женщин в семье, итоги и земля (пашня, луга, пастбища во влоках и укосах). Указатель по дворам: имя хозяина так, как в индексе; людей поимённо инвентарь не называет. Индекс набран вручную; в индексе есть и места, которых пока нет на карте сайта.",
+    "be": "Інвентар маёнтка Старынкі (Старжынкі) Мінскага павета 1802 года з архіва Радзівілаў у Варшаве: па кожнай вёсцы і засценку — гаспадары двароў з колькасцю мужчын і жанчын у сям'і, вынікі і зямля (ворыва, лугі, пашы ў валоках і ўкосах). Паказальнік па дварах: імя гаспадара так, як у індэксе; людзей паіменна інвентар не называе. Індэкс набраны ўручную; у індэксе ёсць і месцы, якіх пакуль няма на мапе сайта.",
+    "en": "Inventory of the Starynki (Starżynki) estate in Minsk district, 1802, from the Radziwiłł archive in Warsaw: for each village and hamlet, the heads of household with the number of men and women in the family, totals and land (arable, meadows, pastures in włókas and mowings). An index by households: the head's name as given in the index; the inventory does not name other family members. The index was typed by hand; it also includes places not yet on the site's map."
+   },
+   "placeInfo": {
+    "as": "Рудзевичи",
+    "leaves": ""
+   },
+   "households": 15,
+   "siblings": [
+    "baroujskija",
+    "bordzi",
+    "cialasavicy",
+    "draniscyna",
+    "hajisca",
+    "horki",
+    "juchnavicy",
+    "jurkavicy",
+    "kandratauscyna",
+    "karcmisca",
+    "kazlouscyna",
+    "kimbary",
+    "lapacin",
+    "marcinovicy",
+    "miaciezy",
+    "mirony",
+    "nasledniki",
+    "niadzviedzeuscyna",
+    "pajedynkava",
+    "papielniki",
+    "piatrasevicy",
+    "pieliki",
+    "pieniaki",
+    "pieraciatki",
+    "putcyna",
+    "rudy-loh",
+    "rudzievicy",
+    "rusieckauscyna",
+    "sadouscyna",
+    "sakovicy",
+    "sarnackauscyna",
+    "scebiety",
+    "sivuzyna",
+    "skryplica",
+    "snitki",
+    "starynki",
+    "stupkouscyna",
+    "tatarscyna",
+    "valouniki",
+    "vialikaje-sialo",
+    "zmojdziaki"
+   ],
+   "csv": {
+    "zhiteli": "data/docs/str-inv/zhiteli.csv"
+   },
+   "sources": [
+    {
+     "code": "AGAD, Архив Радзивиллов (группа 354), ч. 4101",
+     "doc": "Инвентарь имения Старжинки (Старинки), Минский повет, 1802",
+     "years": "1802",
+     "leaves": "",
+     "records": "дворов 664",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Михаил",
+     "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2",
+     "sex": "m",
+     "what": {
+      "ru": "инвентарь 1802",
+      "be": "інвентар 1802",
+      "en": "inventory of 1802"
+     }
+    }
+   ],
+   "downloads": [
+    {
+     "label": "CSV",
+     "href": "data/docs/str-inv/zhiteli.csv",
+     "primary": true
+    }
+   ],
+   "tabShort": {
+    "ru": "инв.",
+    "be": "інв.",
+    "en": "inv."
+   }
+  },
+  {
    "key": "p572-1914",
    "type": "revision",
    "sheet": "1tnUqCGmVZfIsGLi8ZnaD4gn9-rvpr-N7jslKlWKreZk",

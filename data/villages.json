@@ -2269,6 +2269,21 @@
     "f": 0
    },
    {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 56,
+    "households": 56,
+    "m": 175,
+    "f": 149
+   },
+   {
     "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
@@ -2565,6 +2580,21 @@
     "f": 1
    },
    {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 41,
+    "households": 41,
+    "m": 94,
+    "f": 99
+   },
+   {
     "key": "cvs-rev-1850",
     "year": 1850,
     "kind": "rev",
@@ -2780,6 +2810,21 @@
     "households": 10,
     "m": 13,
     "f": 1
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 39,
+    "households": 39,
+    "m": 97,
+    "f": 84
    },
    {
     "key": "cvs-rev-1850",
@@ -3723,6 +3768,21 @@
     "households": 16,
     "m": 16,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 18,
+    "m": 44,
+    "f": 45
    }
   ],
   "page": true,
@@ -3867,6 +3927,21 @@
     "f": 0
    },
    {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 15,
+    "m": 40,
+    "f": 34
+   },
+   {
     "key": "p572-1914",
     "year": 1914,
     "kind": "list",
@@ -3961,6 +4036,21 @@
     "households": 18,
     "m": 17,
     "f": 1
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 10,
+    "f": 6
    }
   ],
   "page": true,
@@ -4219,6 +4309,21 @@
     "households": 13,
     "m": 15,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 11,
+    "f": 11
    }
   ],
   "page": true,
@@ -4702,6 +4807,21 @@
     "households": 6,
     "m": 7,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "m": 24,
+    "f": 17
    }
   ],
   "page": true,
@@ -4788,6 +4908,21 @@
     "households": 5,
     "m": 5,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 12,
+    "f": 10
    }
   ],
   "page": true,
@@ -5173,6 +5308,21 @@
     "households": 5,
     "m": 6,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 12,
+    "f": 12
    }
   ],
   "page": true,
@@ -5259,6 +5409,21 @@
     "households": 7,
     "m": 7,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "m": 25,
+    "f": 14
    }
   ],
   "page": true,
@@ -5786,6 +5951,21 @@
     "households": 5,
     "m": 6,
     "f": 1
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 11,
+    "f": 23
    }
   ],
   "page": true,
@@ -5960,6 +6140,21 @@
     "f": 0
    },
    {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 24,
+    "f": 17
+   },
+   {
     "key": "cvs-rev-1858",
     "year": 1858,
     "kind": "rev",
@@ -6054,6 +6249,21 @@
     "households": 5,
     "m": 5,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 20,
+    "f": 19
    }
   ],
   "page": true,
@@ -6211,6 +6421,21 @@
     "households": 4,
     "m": 4,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 11,
+    "f": 7
    }
   ],
   "page": true,
@@ -6297,6 +6522,21 @@
     "households": 5,
     "m": 5,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 13,
+    "f": 13
    },
    {
     "key": "p572-1914",
@@ -6449,6 +6689,21 @@
     "households": 4,
     "m": 4,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 12,
+    "f": 11
    }
   ],
   "page": true,
@@ -6683,6 +6938,21 @@
     "households": 6,
     "m": 6,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 21,
+    "f": 11
    }
   ],
   "page": true,
@@ -6937,6 +7207,21 @@
     "households": 3,
     "m": 3,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 8,
+    "f": 8
    }
   ],
   "page": true,
@@ -7023,6 +7308,21 @@
     "households": 2,
     "m": 4,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 5,
+    "f": 4
    }
   ],
   "page": true,
@@ -7150,6 +7450,21 @@
     "households": 5,
     "m": 4,
     "f": 1
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 15,
+    "f": 15
    }
   ],
   "page": true,
@@ -7318,6 +7633,21 @@
     "households": 4,
     "m": 4,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 12,
+    "f": 7
    }
   ],
   "page": true,
@@ -7486,6 +7816,21 @@
     "households": 4,
     "m": 4,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 12,
+    "f": 15
    }
   ],
   "page": true,
@@ -7557,6 +7902,21 @@
     "households": 4,
     "m": 4,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 9,
+    "f": 15
    }
   ],
   "page": true,
@@ -7613,6 +7973,21 @@
     "households": 4,
     "m": 3,
     "f": 1
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 18,
+    "f": 18
    }
   ],
   "page": true,
@@ -7755,6 +8130,21 @@
     "households": 2,
     "m": 2,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 5,
+    "f": 6
    }
   ],
   "page": true,
@@ -9934,6 +10324,21 @@
     "f": 22
    },
    {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 14,
+    "households": 14,
+    "m": 41,
+    "f": 34
+   },
+   {
     "key": "cvs-rev-1816",
     "year": 1816,
     "kind": "rev",
@@ -10324,6 +10729,21 @@
     "f": 87
    },
    {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 54,
+    "households": 54,
+    "m": 152,
+    "f": 141
+   },
+   {
     "key": "cvs-rev-1816",
     "year": 1816,
     "kind": "rev",
@@ -10554,6 +10974,21 @@
     "f": 88
    },
    {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 60,
+    "households": 60,
+    "m": 152,
+    "f": 122
+   },
+   {
     "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
@@ -10686,6 +11121,21 @@
     "f": 4
    },
    {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "m": 17,
+    "f": 15
+   },
+   {
     "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
@@ -10755,6 +11205,21 @@
   "lng": 26.942067,
   "parish": null,
   "revisions": [
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 15,
+    "f": 10
+   },
    {
     "key": "cvs-rev-1811",
     "year": 1811,
@@ -10842,6 +11307,21 @@
   "parish": null,
   "revisions": [
    {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 20,
+    "households": 20,
+    "m": 51,
+    "f": 46
+   },
+   {
     "key": "cvs-rev-1816",
     "year": 1816,
     "kind": "rev",
@@ -10918,6 +11398,21 @@
   "parish": null,
   "revisions": [
    {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 4,
+    "f": 7
+   },
+   {
     "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
@@ -10988,6 +11483,21 @@
   "parish": null,
   "revisions": [
    {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 13,
+    "f": 11
+   },
+   {
     "key": "cvs-rev-1811",
     "year": 1811,
     "kind": "rev",
@@ -11056,6 +11566,21 @@
     "households": 1,
     "m": 1,
     "f": 0
+   },
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 18,
+    "m": 44,
+    "f": 46
    },
    {
     "key": "cvs-rev-1811",
@@ -11212,6 +11737,21 @@
   "lng": 27.00161,
   "parish": null,
   "revisions": [
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 19,
+    "households": 19,
+    "m": 53,
+    "f": 41
+   },
    {
     "key": "cvs-rev-1816",
     "year": 1816,
@@ -11395,6 +11935,21 @@
   "parish": null,
   "revisions": [
    {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 17,
+    "f": 20
+   },
+   {
     "key": "cvs-rev-1858",
     "year": 1858,
     "kind": "rev",
@@ -11435,6 +11990,21 @@
   "parish": null,
   "revisions": [
    {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 36,
+    "households": 36,
+    "m": 78,
+    "f": 75
+   },
+   {
     "key": "cvs-rev-1816",
     "year": 1816,
     "kind": "rev",
@@ -11464,6 +12034,21 @@
   "lng": null,
   "parish": null,
   "revisions": [
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 24,
+    "f": 20
+   },
    {
     "key": "cvs-rev-1850",
     "year": 1850,
@@ -11659,6 +12244,21 @@
   "parish": null,
   "revisions": [
    {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 14,
+    "f": 12
+   },
+   {
     "key": "p572-1914",
     "year": 1914,
     "kind": "list",
@@ -11688,6 +12288,21 @@
   "lng": 26.918555,
   "parish": null,
   "revisions": [
+   {
+    "key": "str-inv-1802",
+    "year": 1802,
+    "kind": "inv",
+    "label": {
+     "ru": "инв. 1802",
+     "be": "інв. 1802",
+     "en": "inv. 1802"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 14,
+    "f": 11
+   },
    {
     "key": "p572-1914",
     "year": 1914,
