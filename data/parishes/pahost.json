@@ -6,25 +6,53 @@
   "en": "Pahost"
  },
  "church": {
-  "ru": "Церковь Святых апостолов Петра и Павла",
-  "be": "Царква Святых апосталаў Пятра і Паўла",
-  "en": "Church of the Holy Apostles Peter and Paul"
+  "ru": "Церковь Святых апостолов Петра и Павла · Игуменский уезд",
+  "be": "Царква Святых апосталаў Пятра і Паўла · Ігуменскі павет",
+  "en": "Church of the Holy Apostles Peter and Paul · Ihumien district"
  },
  "rite": "east",
- "srcSheet": "1OejzwNXywsTGZ104nH7wl3evEd_DO-jXEG-_9C1ofjY",
  "panorama": "img/pahost-panorama.webp",
  "description": {
-  "ru": "Церковь Святых апостолов Петра и Павла в местечке Погост Игуменского уезда, ныне Березинский район. Метрические книги прихода хранятся в НИАБ (ф. 136, оп. 13) и пока не проиндексированы. На сайте — ревизские сказки 1795–1816 годов по местечку Погост и деревням прихода: Корытница, Гужик, Хутор, Прибор, Гута, Осова, Волова, застенки Сорога и Юрково. Точное место храма не установлено — точка стоит в центре местечка.",
-  "be": "Царква Святых апосталаў Пятра і Паўла ў мястэчку Пагост Ігуменскага павета, цяпер Бярэзінскі раён. Метрычныя кнігі парафіі захоўваюцца ў НГАБ (ф. 136, воп. 13) і пакуль не праіндэксаваныя. На сайце — рэвізскія казкі 1795–1816 гадоў па мястэчку Пагост і вёсках парафіі: Карытніца, Гужык, Хутар, Прыбор, Гута, Восава, Валава, засценкі Сарога і Юркава. Дакладнае месца храма не ўстаноўлена — пункт стаіць у цэнтры мястэчка.",
-  "en": "The Church of the Holy Apostles Peter and Paul in the town of Pahost, Ihumien district, now Biarezina district. The parish registers are kept in the National Historical Archives of Belarus (f. 136, op. 13) and are not indexed yet. The site has the revision lists of 1795–1816 for Pahost and the villages of the parish: Karytnica, Hužyk, Chutar, Prybor, Huta, Vosava, Vałava and the gentry hamlets of Saroha and Jurkava. The exact site of the church is not established; the point marks the centre of the town."
+  "ru": "Церковь Святых апостолов Петра и Павла в местечке Погост Игуменского уезда, ныне Березинский район. До 1839 года церковь была униатской, затем — православной. В индексе — метрические записи 1707–1865 годов из подлинных книг и консисторских копий (НИАБ, ф. 136): крещения с 1707 года, браки с 1726-го, погребения с 1780-го. Записи XVIII — начала XIX века сделаны по-польски и кириллицей, с 1830-х годов — по-русски. Индекс сделан с помощью ИИ; часть лет прочитана дважды, расхождения сверены по сканам. Кроме метрик, на сайте — ревизские сказки 1795–1816 годов по местечку и деревням прихода. Точное место храма не установлено — точка стоит в центре местечка.",
+  "be": "Царква Святых апосталаў Пятра і Паўла ў мястэчку Пагост Ігуменскага павета, цяпер Бярэзінскі раён. Да 1839 года царква была ўніяцкай, потым — праваслаўнай. У індэксе — метрычныя запісы 1707–1865 гадоў з сапраўдных кніг і кансісторскіх копій (НГАБ, ф. 136): хросты з 1707 года, шлюбы з 1726-га, пахаванні з 1780-га. Запісы XVIII — пачатку XIX стагоддзя зроблены па-польску і кірыліцай, з 1830-х гадоў — па-руску. Індэкс зроблены з дапамогай ШІ; частка гадоў прачытана двойчы, разыходжанні звераныя па сканах. Акрамя метрык, на сайце — рэвізскія казкі 1795–1816 гадоў па мястэчку і вёсках парафіі. Дакладнае месца храма не ўстаноўлена — пункт стаіць у цэнтры мястэчка.",
+  "en": "The Church of the Holy Apostles Peter and Paul in the town of Pahost, Ihumien district, now Biarezina district. Until 1839 the church was Uniate, then Orthodox. The index covers parish register entries of 1707–1865 from the original books and consistory copies (National Historical Archives of Belarus, f. 136): baptisms from 1707, marriages from 1726 and burials from 1780. Entries of the 18th and early 19th centuries are in Polish and in Cyrillic, from the 1830s in Russian. The index was made with the help of AI; some years were read twice and the differences checked against the scans. Besides the registers, the site has the revision lists of 1795–1816 for the town and the villages of the parish. The exact site of the church is not established; the point marks the centre of the town."
  },
+ "records": {
+  "kreshchenija": "data/parishes/pahost/kreshchenija.csv",
+  "braki": "data/parishes/pahost/braki.csv",
+  "pogrebenija": "data/parishes/pahost/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/pahost-1707-1865-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/pahost-1707-1865.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/pahost/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/pahost/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/pahost/pogrebenija.csv"
+  }
+ ],
  "chartNote": {
-  "ru": "ревизии 1795–1816 годов",
-  "be": "рэвізіі 1795–1816 гадоў",
-  "en": "revisions of 1795–1816"
+  "ru": "крещения с 1707 года, браки с 1726-го, погребения с 1780-го; за 1767–1781 и 1826 годы записей почти нет",
+  "be": "хросты з 1707 года, шлюбы з 1726-га, пахаванні з 1780-га; за 1767–1781 і 1826 гады запісаў амаль няма",
+  "en": "baptisms from 1707, marriages from 1726, burials from 1780; almost no entries for 1767–1781 and 1826"
  },
  "finds": [
   {
+   "id": "PGS-F-01",
    "kind": "fact",
    "date": "30.08.1795",
    "source": "НИАБ, ф. 333, оп. 9, д. 30, кадр geno-dbase 855",
@@ -45,6 +73,7 @@
    }
   },
   {
+   "id": "PGS-F-02",
    "kind": "record",
    "date": "30.08.1795",
    "source": "НИАБ, ф. 333, оп. 9, д. 30, кадр geno-dbase 855",
@@ -65,6 +94,7 @@
    }
   },
   {
+   "id": "PGS-F-03",
    "kind": "fact",
    "date": "1795",
    "source": "НИАБ, ф. 333, оп. 9, д. 30, кадры geno-dbase 794–855",
@@ -85,6 +115,7 @@
    }
   },
   {
+   "id": "PGS-F-04",
    "kind": "fact",
    "date": "22.08.1795",
    "source": "НИАБ, ф. 333, оп. 9, д. 33, кадры 560–561",
@@ -105,6 +136,7 @@
    }
   },
   {
+   "id": "PGS-F-05",
    "kind": "record",
    "date": "02.12.1795",
    "source": "НИАБ, ф. 333, оп. 9, д. 33, кадр 25",
@@ -125,6 +157,7 @@
    }
   },
   {
+   "id": "PGS-F-06",
    "kind": "fact",
    "date": "5.07.1800",
    "source": "FamilySearch, плёнка DGS 7766548, кадры 287–289",
@@ -145,6 +178,7 @@
    }
   },
   {
+   "id": "PGS-F-07",
    "kind": "fact",
    "date": "22.11.1811",
    "source": "НИАБ, ф. 333, оп. 9, д. 209, кадры 735–737",
@@ -165,6 +199,7 @@
    }
   },
   {
+   "id": "PGS-F-08",
    "kind": "record",
    "date": "15.11.1811",
    "source": "НИАБ, ф. 333, оп. 9, д. 212, л. 567",
@@ -185,6 +220,7 @@
    }
   },
   {
+   "id": "PGS-F-09",
    "kind": "record",
    "date": "VIII.1816",
    "source": "НИАБ, ф. 333, оп. 9, д. 75, лл. 558–559",
@@ -207,63 +243,332 @@
  ],
  "sources": [
   {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1068",
+   "years": "1707–1773",
+   "records": "крещения 563, браки 162",
+   "link": "https://www.familysearch.org/search/film/007767030"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1128А",
+   "years": "1780–1803",
+   "records": "погребения 461",
+   "link": "https://www.familysearch.org/search/film/007767183"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1131А",
+   "years": "1782–1795",
+   "records": "крещения 980, браки 8",
+   "link": "https://www.familysearch.org/search/film/007767185"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1179",
+   "years": "1795–1822",
+   "records": "крещения 1509",
+   "link": "https://www.familysearch.org/search/film/007767188"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1186",
+   "years": "1796–1822",
+   "records": "браки 427, погребения 4",
+   "link": "https://www.familysearch.org/search/film/007767189"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1237",
+   "years": "1804–1822",
+   "records": "погребения 979",
+   "link": "https://www.familysearch.org/search/film/007767197"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1119",
+   "years": "1822–1825",
+   "records": "крещения 116, браки 59, погребения 37",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1287",
+   "years": "1823",
+   "records": "крещения 41, браки 31, погребения 29",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1290 (?)",
+   "years": "1827",
+   "records": "крещения 80, браки 23, погребения 66",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1291 (?)",
+   "years": "1828",
+   "records": "крещения 66, погребения 49",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1526",
+   "years": "1829",
+   "records": "крещения 60",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1527",
+   "years": "1829–1831",
+   "records": "браки 24, погребения 79",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1528",
+   "years": "1830",
+   "records": "крещения 59",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1532",
+   "years": "1831",
+   "records": "крещения 57",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1533",
+   "years": "1831–1832",
+   "records": "крещения 52",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1534",
+   "years": "1831–1833",
+   "records": "крещения 67, браки 12",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1538 (?)",
+   "years": "1832–1834",
+   "records": "браки 42, погребения 31",
+   "link": "https://www.familysearch.org/search/film/007767164"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1535",
+   "years": "1833–1834",
+   "records": "крещения 67",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, дд. 627–632 (?)",
+   "years": "1835",
+   "records": "крещения 60, браки 14, погребения 111",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, дд. 632–634 (?)",
+   "years": "1836",
+   "records": "крещения 52, браки 36, погребения 78",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, дд. 633–641 (?)",
+   "years": "1837–1839",
+   "records": "крещения 253, браки 40, погребения 102",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 245",
+   "years": "1840",
+   "records": "крещения 59, браки 11, погребения 38",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 246",
+   "years": "1841",
+   "records": "крещения 48, браки 15, погребения 28",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 255",
+   "years": "1842",
+   "records": "крещения 61, браки 18, погребения 42",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 257",
+   "years": "1843",
+   "records": "крещения 73, браки 28, погребения 39",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 259",
+   "years": "1844",
+   "records": "крещения 73, браки 11, погребения 43",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 261",
+   "years": "1845",
+   "records": "крещения 51, браки 14, погребения 60",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 263",
+   "years": "1846",
+   "records": "крещения 25, браки 17, погребения 95",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 264",
+   "years": "1847",
+   "records": "крещения 42, браки 19, погребения 57",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 265",
+   "years": "1848",
+   "records": "крещения 85, браки 21, погребения 77",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 270",
+   "years": "1849",
+   "records": "крещения 64, браки 25, погребения 40",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 275",
+   "years": "1850",
+   "records": "крещения 60, браки 10, погребения 59",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 281",
+   "years": "1851",
+   "records": "крещения 43, браки 14, погребения 43",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 284",
+   "years": "1852",
+   "records": "крещения 52, браки 11, погребения 29",
+   "link": "https://www.familysearch.org/search/film/007764997"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 286",
+   "years": "1853",
+   "records": "крещения 58, браки 14, погребения 24",
+   "link": "https://www.familysearch.org/search/film/007766680"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 289",
+   "years": "1854",
+   "records": "крещения 42, браки 5, погребения 47",
+   "link": "https://www.familysearch.org/search/film/007766678"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 293",
+   "years": "1855",
+   "records": "крещения 44, браки 15, погребения 38",
+   "link": "https://www.familysearch.org/search/film/007766676"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 297",
+   "years": "1856",
+   "records": "крещения 55, браки 19, погребения 45",
+   "link": "https://www.familysearch.org/search/film/007766674"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 298в",
+   "years": "1857",
+   "records": "крещения 54, браки 20, погребения 61",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 298",
+   "years": "1858",
+   "records": "крещения 74, браки 25, погребения 35",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 298д",
+   "years": "1859",
+   "records": "крещения 82, браки 10, погребения 36",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 298с",
+   "years": "1860",
+   "records": "крещения 71, браки 21, погребения 51",
+   "link": "https://geno-dbase.ru/storage/Russian_Empire_2/Belarus/Minsk/"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 319",
+   "years": "1861",
+   "records": "крещения 81, браки 28, погребения 56",
+   "link": "https://www.familysearch.org/search/film/007767219"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 321",
+   "years": "1862",
+   "records": "крещения 82, браки 24, погребения 42",
+   "link": "https://www.familysearch.org/search/film/007767222"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 323",
+   "years": "1863",
+   "records": "крещения 109, браки 28, погребения 57",
+   "link": "https://www.familysearch.org/search/film/007767235"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 326",
+   "years": "1864",
+   "records": "крещения 102, браки 20, погребения 54",
+   "link": "https://www.familysearch.org/search/film/007767226"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 327",
+   "years": "1865",
+   "records": "крещения 120, браки 14, погребения 41",
+   "link": "https://www.familysearch.org/search/film/007767227"
+  },
+  {
    "code": "НИАБ, ф. 333, оп. 9, д. 30",
-   "doc": "Ревизские сказки V ревизии: местечко Погост староства Любошанского (Л. Тышкевич), 30.VIII.1795; сельцо Корытница (Чарновский), 21.VIII.1795. Двуязычные (рус. и польск. страницы).",
    "years": "1795",
-   "leaves": "Погост: лл. ≈31об–67об, geno-dbase 1925380 кадры 794–857 (= FamilySearch DGS 7766532, к. 834–877); Корытница: лл. 734об–743об, DGS 7766552, к. 642–657",
    "records": "жители 591",
    "link": "https://www.familysearch.org/search/catalog/767311"
   },
   {
    "code": "НИАБ, ф. 333, оп. 9, д. 33",
-   "doc": "Ревизские сказки V ревизии: Гужик, Хутор, Прибор (Приборки), Гута — крестьяне Масальских, 22.VIII.1795; Осова (Бискупка) и Волова — генерал-майора барона Беннигсена (бывш. кн.-еп. Масальского), 2.XII.1795.",
    "years": "1795",
-   "leaves": "Гужик: лл. 543об–548, DGS 7766550, к. 508–518; Хутор: лл. 577–580, к. 548–552; Прибор: лл. 584об–589, к. 556–561; Гута: лл. 594об–595, к. 565; Осова: лл. 132об–136, к. 31–35; Волова: лл. 121об–131, к. 15–29",
    "records": "жители 314",
    "link": "https://www.familysearch.org/search/catalog/767311"
   },
   {
    "code": "НИАБ, ф. 333, оп. 9, д. 168",
-   "doc": "Ревизская сказка V ревизии: застенок Сорога, чиншевая шляхта кн. Доминика Радзивилла, 23.VIII.1795.",
    "years": "1795",
-   "leaves": "лл. 813а–818, DGS 7766593, к. 841–851",
    "records": "жители 74",
    "link": "https://www.familysearch.org/search/catalog/767311"
   },
   {
    "code": "FamilySearch, плёнка DGS 7766548 (НИАБ, ф. 333, оп. 9; по описанию плёнки — т. 35/36)",
-   "doc": "Дополнительная сказка о пропущенных в ревизии 1795 года, имение Корытница, 5.VII.1800.",
    "years": "1800",
-   "leaves": "DGS 7766548, к. 287–289",
    "records": "жители 15",
    "link": "https://www.familysearch.org/search/catalog/767311"
   },
   {
    "code": "НИАБ, ф. 333, оп. 9, д. 209",
-   "doc": "Ревизские сказки VI ревизии: деревни Волова и Осова (Бискупка), имение Козлов Берег, 22.XI.1811; мужской пол.",
    "years": "1811",
-   "leaves": "Волова: лл. 392–393об, DGS 7766617, к. 735–737; Осова: л. 396, к. 739–740",
    "records": "жители 96",
    "link": "https://www.familysearch.org/search/catalog/767311"
   },
   {
    "code": "НИАБ, ф. 333, оп. 9, д. 212",
-   "doc": "Списки шляхты в Корытнице: Антоний Струмилевич(?), 21.XI.1811; семейство владельца Иосифа Чарновского, 15.XI.1811.",
    "years": "1811",
-   "leaves": "л. 387, DGS 7766619, к. 571; л. 567, DGS 7766620, к. 85",
    "records": "жители 5",
    "link": "https://www.familysearch.org/search/catalog/767311"
   },
   {
    "code": "НИАБ, ф. 333, оп. 9, д. 75",
-   "doc": "Ревизская сказка VII ревизии: шляхта Михневичи в застенке Юрково, в наёмных домах у помещика Вольского, VIII.1816. Итоги сходятся: м. 9, ж. 4.",
    "years": "1816",
-   "leaves": "лл. 558–559, DGS 7766516, к. 534",
    "records": "жители 13",
    "link": "https://www.familysearch.org/search/catalog/767311"
   }
  ],
- "alt": "Погост Пагост Pahost Pogost Петропавловская Петрапаўлаўская Березинский",
+ "alt": "Погост Пагост Pahost Pogost Pohost Петропавловская Петрапаўлаўская Березинский Игуменский",
+ "sheet": "1nOTVlM1RMN6YbxzsFgD1qzB1NGZf7s7esOi5B3heDPQ",
  "sostav": {
   "kind": "rev",
   "sources": [

@@ -1739,12 +1739,15 @@
   "lat": 53.84691,
   "lng": 29.14742,
   "coverage": 1,
-  "years": "1795–1816",
-  "stats": null,
+  "years": "1707–1865",
+  "stats": {
+   "b": 5792,
+   "m": 1335,
+   "d": 3263
+  },
   "icon": "img/pahost-icon.webp",
   "page": true,
-  "selective": true,
-  "alt": "Погост Пагост Pahost Pogost Петропавловская Петрапаўлаўская Березинский",
+  "alt": "Погост Пагост Pahost Pogost Pohost Петропавловская Петрапаўлаўская Березинский Игуменский",
   "revStats": {
    "years": "1795–1816",
    "people": 1108,
