@@ -177,7 +177,7 @@
     return parts.join('; ');
   };
   const AV = { 'крестьянин': 'k', 'шляхтич': 's', 'державца': 's', 'староста': 'st' };
-  const CAT = [['edits', L3('Больше всего правок', 'Больш за ўсё правак', 'Most corrections')], ['rows', L3('Больше всего разных строк', 'Больш за ўсё розных радкоў', 'Most distinct records')], ['rich', L3('Самый богатый', 'Самы багаты', 'The wealthiest')]];
+  const CAT = [['edits', L3('Больше всего правок', 'Больш за ўсё правак', 'Most corrections')], ['rows', L3('Больше всего исправленных записей', 'Больш за ўсё выпраўленых запісаў', 'Most records corrected')], ['rich', L3('Самый богатый', 'Самы багаты', 'The wealthiest')]];
   async function loadRating() {
     const box = document.getElementById('r-top'); if (!box) return;
     try {
