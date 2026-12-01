@@ -55,6 +55,54 @@ async function osmOptions(inp) {
   const hit = X.filter((x) => x.n.startsWith(q) || x.nb.startsWith(q)).sort((a, b) => a.n.length - b.n.length).slice(0, 25);
   dl.innerHTML = dl.dataset.base + hit.map((x) => `<option value="${esc(x.label)} · ${x.key}">`).join('');
 }
+/* назначения старосты (решение автора 01.12.2026): в своём уезде староста сам отдаёт деревни и храмы (дедич, калятар)
+   и волости (державца); крестьянин при этом становится шляхтичем или державцей. Проверяет сервер (action appointInfo / appoint). */
+async function appointDraw(ap, L3) {
+  const lang = LANG === 'be' || LANG === 'en' ? LANG : 'ru', LN = {};
+  try { const [p, v] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json')]);
+    p.forEach((x) => { LN['p:' + x.id] = (x.name[lang] || x.name.ru || x.id) + L3(' (храм)', ' (храм)', ' (church)'); });
+    v.forEach((x) => { LN['v:' + x.id] = x.name[lang] || x.name.ru || x.id; }); } catch (e) {}
+  const nm = (k) => { if (k[0] === 'u') return (UZ.u[k.slice(2)] || {})[lang] || landName(k); if (k[0] === 'w') return (UZ.w[k.slice(2)] || {})[lang] || landName(k); return LN[k] || landName(k); };
+  const opts = [];
+  Object.entries(UZ.w || {}).forEach(([k, n]) => { if (ap.uezds.indexOf('u:' + n.uezd) >= 0) opts.push('w:' + k); });
+  Object.entries(UZ.m || {}).forEach(([k, z]) => { if (ap.uezds.indexOf('u:' + z) >= 0 && NAMES[k]) opts.push(k); });
+  const kind = (k) => (k[0] === 'w' ? L3('волость', 'воласць', 'volost') : k[0] === 'p' ? L3('храм', 'храм', 'church') : L3('деревня', 'вёска', 'village'));
+  opts.sort((a, b) => nm(a).localeCompare(nm(b), 'ru'));
+  const ERR = { taken: L3('уже занято', 'ужо занята', 'already held'), starosta: L3('старосту нельзя сделать державцей', 'старасту нельга зрабіць дзяржаўцам', 'a starosta cannot hold a volost'),
+    rank: L3('сословие этого человека не меняется здесь', 'саслоўе гэтага чалавека тут не мяняецца', 'this person’s rank is not changed here'), notmine: L3('это место не в вашем уезде', 'гэтае месца не ў вашым павеце', 'this place is not in your district'),
+    nouser: L3('человек не найден', 'чалавека не знойдзена', 'person not found'), data: L3('выберите место из списка', 'абярыце месца са спісу', 'choose a place from the list') };
+  const sec = document.createElement('section'); sec.className = 'acct-card mem-acc adm-sec'; sec.id = 'adm-appoint'; box.appendChild(sec);
+  const render = (A) => {
+    const held = A.people.filter((p) => p.lands.length).sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+    sec.innerHTML = `<h2>${L3('Назначения в уезде', 'Прызначэнні ў павеце', 'Appointments in your district')}: ${esc(A.uezds.map(nm).join(', '))}</h2>
+    <p class="mem-none">${L3('Отдайте деревню (дедич), храм (калятар) или волость (державца) человеку, который заходил на сайт. Крестьянин станет шляхтичем, за волость — державцей. У деревни и волости один держатель, у храма калятаров может быть несколько.',
+      'Аддайце вёску (дзедзіч), храм (калятар) або воласць (дзяржаўца) чалавеку, які заходзіў на сайт. Селянін стане шляхціцам, за воласць — дзяржаўцам. У вёскі і воласці адзін трымальнік, у храма калятараў можа быць некалькі.',
+      'Give a village (dziedzic), a church (kolator) or a volost (dzierżawca) to someone who has signed in to the site. A peasant becomes a nobleman, or a dzierżawca for a volost. A village or volost has one holder; a church may have several kolators.')}</p>
+    <form class="adm-find" id="ap-form"><input list="ap-people" name="who" placeholder="${L3('человек', 'чалавек', 'person')}" required autocomplete="off">
+      <input list="ap-lands" name="land" placeholder="${L3('деревня, храм или волость', 'вёска, храм або воласць', 'village, church or volost')}" required autocomplete="off">
+      <button type="submit" class="btn-line">${L3('Назначить', 'Прызначыць', 'Appoint')}</button><span class="mem-none" id="ap-msg" role="status"></span></form>
+    <datalist id="ap-people">${A.people.map((p) => `<option value="${esc(p.name)} · ${esc(p.uid)}">${esc(rankName(p.rank, p.sex))}</option>`).join('')}</datalist>
+    <datalist id="ap-lands">${opts.map((k) => `<option value="${esc(nm(k))} · ${esc(k)}">${esc(kind(k))}</option>`).join('')}</datalist>
+    ${held.length ? `<div class="tablebox"><table class="adm-t"><thead><tr><th>${L3('Человек', 'Чалавек', 'Person')}</th><th>${L3('Сословие', 'Саслоўе', 'Rank')}</th><th>${L3('Владения в уезде', 'Уладанні ў павеце', 'Holdings in the district')}</th></tr></thead><tbody>
+      ${held.map((p) => `<tr data-uid="${esc(p.uid)}"><td><b>${esc(p.name)}</b></td><td>${esc(rankName(p.rank, p.sex))}</td><td class="adm-lands">${p.lands.map((t) => `<span class="adm-land" data-t="${esc(t)}">${esc(nm(t))}<button type="button" title="${L3('снять', 'зняць', 'remove')}" data-ap-rm>×</button></span>`).join('')}</td></tr>`).join('')}
+    </tbody></table></div>` : `<p class="mem-none">${L3('В уезде пока никого не назначено.', 'У павеце пакуль нікога не прызначана.', 'No one has been appointed in the district yet.')}</p>`}`;
+    const f = sec.querySelector('#ap-form'), m = sec.querySelector('#ap-msg');
+    const code = (v) => (/·\s*(\S+)\s*$/.exec(v) || [])[1] || '';
+    const run = async (body, el) => {
+      el && (el.disabled = true); m.textContent = '…';
+      const r = await api('appoint', body).catch(() => ({ ok: false, err: 'net' }));
+      if (r && r.ok) { render(r); sec.querySelector('#ap-msg').textContent = L3('Готово.', 'Гатова.', 'Done.'); return; }
+      el && (el.disabled = false);
+      m.textContent = L3('Не вышло: ', 'Не атрымалася: ', 'Failed: ') + (ERR[r.err] || r.err) + (r.who ? ' (' + r.who + ')' : '');
+    };
+    f.onsubmit = (e) => { e.preventDefault(); const uid = code(f.who.value), land = code(f.land.value);
+      if (!uid || !A.people.some((p) => p.uid === uid)) { m.textContent = L3('Выберите человека из списка.', 'Абярыце чалавека са спісу.', 'Choose a person from the list.'); return; }
+      if (opts.indexOf(land) < 0) { m.textContent = ERR.data; return; }
+      run({ uid, land, op: 'add' }, f.querySelector('button')); };
+    sec.querySelectorAll('[data-ap-rm]').forEach((b) => b.onclick = () => run({ uid: b.closest('tr').dataset.uid, land: b.closest('[data-t]').dataset.t, op: 'remove' }, b));
+  };
+  render(ap);
+}
 const ST = ['новая', 'внести', 'сомнительно', 'внесено', 'отклонено'];
 
 (async function () {
@@ -71,7 +119,9 @@ const ST = ['новая', 'внести', 'сомнительно', 'внесе�
         const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
         const h = L3('Управление владением', 'Кіраванне ўладаннем', 'Managing your lands');
         document.getElementById('adm-h1').textContent = h; document.title = h + ' — Янка | Janka';
-        msg.textContent = (await window.JankaRazbor) ? '' : L3('Эта страница — для дедичей деревень и калятаров храмов.', 'Гэтая старонка — для дзедзічаў вёсак і калятараў храмаў.', 'This page is for the dziedzics of villages and kolators of churches.');
+        const ap = await api('appointInfo').catch(() => null);
+        if (ap && ap.ok) await appointDraw(ap, L3);
+        msg.textContent = (await window.JankaRazbor) || (ap && ap.ok) ? '' : L3('Эта страница — для дедичей деревень и калятаров храмов.', 'Гэтая старонка — для дзедзічаў вёсак і калятараў храмаў.', 'This page is for the dziedzics of villages and kolators of churches.');
         return;
       }
       if (!d.ok) { msg.textContent = 'Не удалось загрузить данные (' + d.err + ').'; return; }
@@ -190,8 +240,7 @@ function draw(d) {
       <label>Кому<select name="uid">${P.map((p) => `<option value="${esc(p.uid)}">${esc(p.name || p.email)} — ${esc(p.email)}</option>`).join('')}</select></label>
       <label>Сколько<span class="adm-sum"><input name="n" type="number" step="1" value="1" required><select name="unit"><option value="1">грошей</option><option value="30" selected>злотых</option><option value="240">талеров</option></select></span></label>
       <label class="adm-why">За что<input name="why" required maxlength="300" placeholder="Например: сканы метрик Озера 1790-х"></label>
-      <label class="adm-why">Место дела <small>(необязательно; от суммы держателям — дедичу 2 %, калятару 0,5 %, державце 1 %, старосте 0,5 %)</small><input name="place" list="adm-places" maxlength="120" placeholder="Начните вводить деревню или храм"></label>
-      <datalist id="adm-places"></datalist>
+      <label class="adm-why">Место дела <small>(необязательно; от суммы держателям — дедичу 2 %, калятару 0,5 %, державце 1 %, старосте 0,5 %)</small><input name="place" list="adm-places" maxlength="160" placeholder="Начните вводить деревню или храм"></label>
       <button type="submit" class="btn-line">Начислить</button><span class="adm-res" role="status"></span>
     </form>
   </section>
@@ -254,20 +303,14 @@ function draw(d) {
     document.getElementById('adm-pay').scrollIntoView({ behavior: 'smooth', block: 'start' }); f.n.focus();
   }));
   const f = box.querySelector('.adm-form');
-  /* место дела — подсказки из храмов и мест сайта: «Долгиново (деревня)» → v:dauhinava */
-  Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json')]).then(([pp, vv]) => {
-    const dl = document.getElementById('adm-places'); if (!dl) return;
-    const o = pp.map((x) => [`${x.name.ru} (храм)`, 'p:' + x.id]).concat(vv.map((x) => [`${x.name.ru} (место)`, 'v:' + x.id]));
-    o.forEach(([l, c]) => { PLACE_CODE[l] = c; });
-    dl.innerHTML = o.map(([l]) => `<option value="${esc(l)}"></option>`).join('');
-  }).catch(() => {});
+  f.place.addEventListener('input', () => osmOptions(f.place));   /* те же подсказки, что у владений: «Название · v:…» */
   f.addEventListener('submit', async (ev) => {
     ev.preventDefault();
     const coins = Math.round(+f.n.value * +f.unit.value), res = f.querySelector('.adm-res'), bt = f.querySelector('button');
     if (!coins) { res.textContent = 'Укажите число.'; return; }
     bt.disabled = true; res.textContent = '';
     try {
-      const pl = f.place.value.trim(), place = PLACE_CODE[pl] || pl;
+      const pl = f.place.value.trim(), place = (/·\s*([pvo]:[\w-]+)\s*$/.exec(pl) || [])[1] || pl;
       if (place && !/^([pv]:[a-z0-9-]+|o:\d+)$/.test(place)) { res.textContent = 'Место не найдено — выберите из списка.'; bt.disabled = false; return; }
       const r = await api('credit', { uid: f.uid.value, coins, why: f.why.value.trim(), place });
       if (!r.ok) { res.textContent = 'Не получилось (' + r.err + ').'; bt.disabled = false; return; }
@@ -276,7 +319,6 @@ function draw(d) {
     } catch (e) { res.textContent = 'Не получилось. Попробуйте ещё раз.'; bt.disabled = false; }
   });
 }
-const PLACE_CODE = {};
 function alertRow(el, err, msg) { const td = el.closest('td'); const s = document.createElement('small'); s.textContent = ' ошибка: ' + err + (msg ? ' — ' + msg : ''); td.appendChild(s); }
 
 /* заявки на владение: новые — с кнопками, решённые — последние 20 */

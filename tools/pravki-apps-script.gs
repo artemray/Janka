@@ -35,7 +35,9 @@ function doPost(e) {
     if (act === 'edit') return out(addEdit(d, u));
     if (act === 'me') { seen(u, d.sex); MEMO = {}; return out(me(u)); }
     if (act === 'buy') return out(buy(d, u));
-    if (act === 'noRating') return out(noRating(d, u));   // отказ от рейтинга «Первые в Державе» (01.12.2026)
+    if (act === 'noRating') return out(noRating(d, u));
+    if (act === 'appointInfo') return out(appointInfo(u));   // староста: кто держит что в его уезде (01.12.2026)
+    if (act === 'appoint') return out(appoint(d, u));          // староста назначает дедичей, калятаров и державцев в своём уезде   // отказ от рейтинга «Первые в Державе» (01.12.2026)
     if (act === 'notify') return out(notify(d, u));
     if (act === 'queue') return out(queue(u));
     if (act === 'place') return out(placeEdit(d, u));
@@ -283,6 +285,60 @@ function setLands(d) {
   vestLands(uid, want.filter((x) => was.indexOf(x) < 0));
   dedichyLater();
   return admin();
+}
+
+/* ---------- назначения старостой (решение автора 01.12.2026, план 3а) ----------
+   Староста в своём уезде даёт и снимает: деревню (v:/o:) — дедичу, храм (p:) — калятару, волость (w:) — державце.
+   Крестьянин, получив деревню или храм, становится шляхтичем, получив волость — державцей; шляхтич с волостью — державцей.
+   Ниже не понижает. Старосту и великого князя не трогает (кроме самого себя: дедичем и калятаром в своём уезде быть может,
+   державцей — нет). У деревни один дедич, у волости один державца, калятаров у храма — несколько. */
+function starostaUezds(uid) { return rank(uid) === 'староста' ? lands(uid).filter((x) => /^u:/.test(x)) : []; }
+function landUezd(t) { if (/^w:/.test(t)) { const uz = siteMaps().wu[t.slice(2)]; return uz ? 'u:' + uz : ''; } return uezdOf(t); }
+function appointInfo(u) {
+  const my = starostaUezds(u.localId); if (!my.length) return { ok: false, err: 'forbidden' };
+  const people = rows('Люди').filter((r) => r[0]).map((r) => { const rk = normRank(r[5]);
+    return { uid: String(r[0]), name: String(r[1] || '').slice(0, 80) || '—', rank: rk, sex: String(r[7] || ''),
+      lands: String(r[6] || '').split(',').map((x) => toV(x.trim())).filter((x) => x && !/^u:/.test(x) && my.indexOf(landUezd(x)) >= 0) }; })
+    .filter((p) => p.rank !== GK);
+  return { ok: true, uezds: my, me: u.localId, people };
+}
+function appoint(d, u) {
+  const my = starostaUezds(u.localId); if (!my.length) return { ok: false, err: 'forbidden' };
+  const uid = s(d.uid, 60), t = toV(s(d.land, 120).trim()), add = d.op !== 'remove';
+  if (!/^([pvw]:[a-z0-9-]+|o:\d+)$/.test(t)) return { ok: false, err: 'data' };
+  if (my.indexOf(landUezd(t)) < 0) return { ok: false, err: 'notmine' };
+  const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 7).getValues();
+  const i = v.findIndex((x, j) => j > 0 && String(x[0]) === uid);
+  if (i < 1) return { ok: false, err: 'nouser' };
+  const tr = normRank(v[i][5]), self = uid === u.localId;
+  if (tr === GK || (tr === 'староста' && !self)) return { ok: false, err: 'rank' };
+  if (/^w:/.test(t) && tr === 'староста') return { ok: false, err: 'starosta' };   /* староста не может быть державцей */
+  const was = String(v[i][6] || '').split(',').map((x) => toV(x.trim())).filter(Boolean);
+  let want;
+  if (add) {
+    if (was.indexOf(t) >= 0) return appointInfo(u);
+    if (t[0] !== 'p') for (let j = 1; j < v.length; j++) {   /* у деревни один дедич, у волости один державца */
+      if (j === i) continue;
+      if (String(v[j][6] || '').split(',').map((x) => toV(x.trim())).indexOf(t) >= 0) return { ok: false, err: 'taken', who: String(v[j][1] || '') };
+    }
+    want = was.concat([t]);
+  } else {
+    if (was.indexOf(t) < 0) return appointInfo(u);
+    want = was.filter((x) => x !== t);
+  }
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    sh.getRange(i + 1, 7).setValue(want.join(', '));
+    if (add) {
+      const nr = /^w:/.test(t) ? (tr === 'крестьянин' || tr === 'шляхтич' ? 'державца' : '') : (tr === 'крестьянин' ? 'шляхтич' : '');
+      if (nr) { sh.getRange(i + 1, 6).setValue(nr); CacheService.getScriptCache().remove('r_' + uid); vestAdd('rank', uid, nr); }
+    }
+  } finally { lock.releaseLock(); }
+  CacheService.getScriptCache().remove('owners3');
+  if (add) vestLands(uid, [t]);
+  MEMO = {};
+  dedichyLater();
+  return appointInfo(u);
 }
 
 /* ---------- названия и точки мест (решение автора 29.11.2026) ----------
