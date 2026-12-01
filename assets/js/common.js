@@ -206,12 +206,18 @@ async function siteTarget(t) {
 function senderLine(senders) {
   if (!senders || !senders.length) return '';
   const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
-  const lab = (s) => (s.sex === 'f' ? L3('Индекс прислала', 'Індэкс даслала', 'Index sent by') : L3('Индекс прислал', 'Індэкс даслаў', 'Index sent by'));
+  const lab = (g) => (g.length > 1 ? L3('Индекс прислали', 'Індэкс даслалі', 'Index sent by')
+    : g[0].sex === 'f' ? L3('Индекс прислала', 'Індэкс даслала', 'Index sent by') : L3('Индекс прислал', 'Індэкс даслаў', 'Index sent by'));
   /* имя — с облачком при наведении, как у дедича; «Написать» — в облачке (решение автора 30.11.2026) */
-  return `<p class="votchina sender">${senders.map((s) => `<span>${esc(lab(s))}${s.what ? ` (${esc(pick(s.what))})` : ''}: ${s.uid
+  const one = (s) => (s.uid
     ? `<span class="ded" tabindex="0" data-person="${esc(s.uid)}"><b>${esc(s.name)}</b><span class="ded-card" role="tooltip"><span class="ded-h"><b>${esc(s.name)}</b></span>`
       + `<button type="button" class="btn-line ded-write" data-snd="${esc(s.uid)}" data-name="${esc(s.name)}"><i class="pis-i" aria-hidden="true"></i>${esc(L3('Написать', 'Напісаць', 'Write'))}</button></span></span>`
-    : `<b>${esc(s.name)}</b>`}</span>`).join('<span class="votchina-sep"> · </span>')}</p>`;
+    : `<b>${esc(s.name)}</b>`);
+  /* несколько человек за одно и то же дело — одной строкой: «Индекс прислали (…): А и Б» (с 01.12.2026) */
+  const groups = [];
+  senders.forEach((s) => { const k = s.what ? pick(s.what) : ''; const g = groups.find((x) => x.k === k); g ? g.list.push(s) : groups.push({ k, list: [s] }); });
+  const and = L3(' и ', ' і ', ' and ');
+  return `<p class="votchina sender">${groups.map((g) => `<span>${esc(lab(g.list))}${g.k ? ` (${esc(g.k)})` : ''}: ${g.list.map(one).join(and)}</span>`).join('<span class="votchina-sep"> · </span>')}</p>`;
 }
 function targetHref(t) {
   const id = encodeURIComponent(String(t || '').slice(2));

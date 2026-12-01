@@ -101,7 +101,7 @@
  "kojdanauskaja": {"ru": "Койдановская волость", "be": "Койданаўская воласць", "en": "Kojdanaŭskaja volost", "uezd": "minski", "places": []},
  "astrasycka-haradockaja": {"ru": "Острошицко-Городецкая волость", "be": "Астрашыцка-Гарадоцкая воласць", "en": "Astrašycka-Haradockaja volost", "uezd": "minski", "places": []},
  "piarsajskaja": {"ru": "Першайская волость", "be": "Пяршайская воласць", "en": "Piaršajskaja volost", "uezd": "minski", "places": []},
- "rakauskaja": {"ru": "Раковская волость", "be": "Ракаўская воласць", "en": "Rakaŭskaja volost", "uezd": "minski", "places": ["v:bakacy"]},
+ "rakauskaja": {"ru": "Раковская волость", "be": "Ракаўская воласць", "en": "Rakaŭskaja volost", "uezd": "minski", "places": ["v:bakacy", "v:chaleckauscyna", "v:dubrava-rakau", "v:haj-pole", "v:hojzava", "v:hudauscyna-rakau", "v:vialikaja-jalonka", "v:malaja-jalonka", "v:krynica-rakau", "v:kalinauka-rakau", "v:krecaucy", "v:kajcieni", "v:kulakauscyna", "v:kasyna", "v:malysouka", "v:navasiolki-rakau", "v:puhacy", "v:pazniaki-rakau", "v:sciacki", "v:salamierka", "v:tatarskija", "v:zalessie-rakau", "v:adamaryn", "v:alachnovicy", "v:japimachi"]},
  "rubiazevickaja": {"ru": "Рубежевичская волость", "be": "Рубяжэвіцкая воласць", "en": "Rubiaževickaja volost", "uezd": "minski", "places": []},
  "samachvalavickaja": {"ru": "Самохваловичская волость", "be": "Самахвалавіцкая воласць", "en": "Samachvałavickaja volost", "uezd": "minski", "places": []},
  "svierzanskaja": {"ru": "Сверженская волость", "be": "Свержанская воласць", "en": "Svieržanskaja volost", "uezd": "minski", "places": []},

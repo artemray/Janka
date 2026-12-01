@@ -1,0 +1,151 @@
+{
+ "id": "krecaucy",
+ "name": {
+  "ru": "Кречевцы",
+  "be": "Крэчаўцы",
+  "en": "Krečaŭcy"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "manor"
+ },
+ "parish": null,
+ "alt": "Кречевцы Крэчаўцы Krečaŭcy",
+ "region": {
+  "ru": "Раковская гмина, Воложинский повет (1935)",
+  "be": "Ракаўская гміна, Валожынскі павет (1935)",
+  "en": "Raków commune, Wołożyn county (1935)"
+ },
+ "docs": [
+  {
+   "key": "rak-1935",
+   "type": "revision",
+   "sheet": "1lOjS9s6Ha_9VPkcwXxRsP1kaWgmGZuZ67gCtsnfoLR0",
+   "title": {
+    "ru": "Список избирателей участка № 35 (Дуброво)",
+    "be": "Спіс выбаршчыкаў участка № 35 (Дубрава)",
+    "en": "Voter list of polling district No. 35 (Dubrava)"
+   },
+   "subtitle": {
+    "ru": "Раковская гмина · Воложинский повет",
+    "be": "Ракаўская гміна · Валожынскі павет",
+    "en": "Raków commune · Wołożyn county"
+   },
+   "description": {
+    "ru": "Списки избирателей избирательного участка № 35 с помещением в школе деревни Дуброво Раковской гмины Воложинского повета, 1935 год (ЗГАМол, ф. 393, оп. 2, д. 35, 22 листа). По каждому избирателю — фамилия и имя, возраст или год рождения, занятие, деревня, фольварк, колония, осада или застенок, номер дома и с какого времени живёт там; записи по-польски. 1457 человек из 24 населённых пунктов, нынешних окрестностей Дуброво и Ракова. Индекс набран вручную; записи даны как в источнике.",
+    "be": "Спісы выбаршчыкаў выбарчага ўчастка № 35 з памяшканнем у школе вёскі Дубрава Ракаўскай гміны Валожынскага павета, 1935 год (ЗДАМал, ф. 393, воп. 2, спр. 35, 22 аркушы). Па кожным выбаршчыку — прозвішча і імя, узрост або год нараджэння, занятак, вёска, фальварак, калонія, асада ці засценак, нумар дома і з якога часу жыве там; запісы па-польску. 1457 чалавек з 24 населеных пунктаў, цяперашніх ваколіц Дубравы і Ракава. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+    "en": "Voter lists of polling district No. 35, polling station at the school in Dubrava, Raków commune, Wołożyn county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 35, 22 leaves). For each voter: surname and name, age or year of birth, occupation, village, manor, colony, settlement or hamlet, house number and since when resident there; entries in Polish. 1,457 people from 24 localities around present-day Dubrava and Rakaŭ. Indexed by hand; records are given as in the source."
+   },
+   "tab": {
+    "ru": "Список избирателей 1935",
+    "be": "Спіс выбаршчыкаў 1935",
+    "en": "Voter list 1935"
+   },
+   "tabShort": {
+    "ru": "изб.",
+    "be": "выб.",
+    "en": "voters"
+   },
+   "csv": {
+    "zhiteli": "data/docs/rak-1935/zhiteli.csv",
+    "itogi": "data/docs/rak-1935/itogi.csv",
+    "familii": "data/docs/rak-1935/familii.csv"
+   },
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/rak-1935-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/rak-1935/zhiteli.csv"
+    }
+   ],
+   "year": "1935",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Кречевцы"
+    ],
+    "main": [
+     "Кречевцы"
+    ]
+   },
+   "findKeys": {
+    "mine": [
+     "Кречевц"
+    ],
+    "all": []
+   },
+   "siblings": [
+    "chaleckauscyna",
+    "dubrava-rakau",
+    "haj-pole",
+    "hojzava",
+    "hudauscyna-rakau",
+    "vialikaja-jalonka",
+    "malaja-jalonka",
+    "krynica-rakau",
+    "kalinauka-rakau",
+    "krecaucy",
+    "kajcieni",
+    "kulakauscyna",
+    "kasyna",
+    "malysouka",
+    "navasiolki-rakau",
+    "puhacy",
+    "pazniaki-rakau",
+    "sciacki",
+    "salamierka",
+    "tatarskija",
+    "zalessie-rakau",
+    "adamaryn",
+    "alachnovicy",
+    "japimachi"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null,
+   "finds": [],
+   "sources": [
+    {
+     "code": "ЗГАМол, ф. 393, оп. 2, д. 35",
+     "doc": "Списки избирателей избирательного участка № 35, дер. Дуброво Раковской гмины (1935)",
+     "years": "1935",
+     "leaves": "лл. 1–22",
+     "records": "избиратели 1457",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1935",
+      "be": "спіс выбаршчыкаў 1935",
+      "en": "voter list of 1935"
+     }
+    },
+    {
+     "name": "Влади Слав",
+     "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1935",
+      "be": "спіс выбаршчыкаў 1935",
+      "en": "voter list of 1935"
+     }
+    }
+   ]
+  }
+ ]
+}
