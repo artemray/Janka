@@ -6,6 +6,11 @@ const box = document.getElementById('adm'), msg = document.getElementById('adm-m
 const money = (g) => (window.JankaMoney ? window.JankaMoney(g, 1) : g + ' гр.');
 async function api(action, extra) {
   if (extra && Array.isArray(extra.lands)) extra = Object.assign({}, extra, { lands: await Promise.all(extra.lands.map((x) => siteTarget(x))) });   /* o: → v: (01.12.2026) */
+  /* староста держит уезд целиком: волости этого уезда у него снимаются (решение автора 01.12.2026) */
+  if (action === 'setLands' && extra && Array.isArray(extra.lands) && extra.lands.some((x) => /^u:/.test(x))) {
+    const U = await loadUezd(), mine = extra.lands.filter((x) => /^u:/.test(x)).map((x) => x.slice(2));
+    extra = Object.assign({}, extra, { lands: extra.lands.filter((x) => !(/^w:/.test(x) && U.w[x.slice(2)] && mine.indexOf(U.w[x.slice(2)].uezd) >= 0)) });
+  }
   const r = await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
     body: JSON.stringify(Object.assign({ action, token: await ctx.auth.currentUser.getIdToken() }, extra || {})) });
   return r.json();

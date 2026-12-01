@@ -119,7 +119,16 @@ function femOf(sex, name) {
     const items = [];
     /* одна весть на человека за день (решение автора 01.12.2026): пожалование в сословие и все владения этого дня — одной строкой */
     const byDay = new Map();
-    ((srv && srv.vesti) || []).forEach((v) => {
+    /* владение, которое человек уже получал раньше, второй раз не оглашается (01.12.2026) */
+    const seenL = new Map(), tOf = (d) => Date.parse(String(d).length > 10 ? d : d + 'T12:00:00') || 0;
+    const V0 = ((srv && srv.vesti) || []).slice().sort((x, y) => tOf(x.date) - tOf(y.date)).map((v) => {
+      if (v.kind !== 'land' || !v.uid) return v;
+      const S = seenL.get(v.uid) || new Set(); seenL.set(v.uid, S);
+      const fresh = String(v.what || '').split(',').map((x) => x.trim()).filter((x) => x && !S.has(x));
+      fresh.forEach((x) => S.add(x));
+      return fresh.length ? Object.assign({}, v, { what: fresh.join(', ') }) : null;
+    }).filter(Boolean);
+    V0.forEach((v) => {
       if ((v.kind !== 'land' && v.kind !== 'rank') || !v.uid) { items.push({ date: v.date, v }); return; }
       /* вместе — только близкие по времени (≤ 3 ч от последней вести этого человека) и в один день по CET; старое не «всплывает» к новому */
       const k = v.uid + '|' + cetDay(v.date);
@@ -128,7 +137,7 @@ function femOf(sex, name) {
       if (g && Math.abs(tv - tg) > 3 * 3600 * 1000) g = null;
       if (!g) { g = { date: v.date, v: Object.assign({}, v, { kind: 'day', rankV: null, landV: null }) }; byDay.set(k, g); items.push(g); }
       if (v.kind === 'rank') g.v.rankV = g.v.rankV || v;
-      else g.v.landV = g.v.landV ? Object.assign({}, g.v.landV, { what: g.v.landV.what + ', ' + v.what }) : v;
+      else g.v.landV = g.v.landV ? Object.assign({}, g.v.landV, { what: [...new Set((g.v.landV.what + ', ' + v.what).split(',').map((s) => s.trim()).filter(Boolean))].join(', ') }) : v;   /* одно и то же владение дважды — один раз */
       if (String(v.date) > String(g.date)) g.date = v.date;
     });
     added.slice(0, N).forEach((a) => items.push({ date: String(a.date || ''), a }));
