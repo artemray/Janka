@@ -32,7 +32,7 @@
         L3('Назначает дедичей, калятаров и державцев в своём уезде.', 'Прызначае дзедзічаў, калятараў і дзяржаўцаў у сваім павеце.', 'Appoints dziedzics, kolators and dzierżawcas in their district.') + soon('appoint'),
         L3('Может быть дедичем и калятаром в своём уезде, но не державцей.', 'Можа быць дзедзічам і калятарам у сваім павеце, але не дзяржаўцам.', 'May also be a dziedzic or kolator in their district, but not a dzierżawca.')] },
     { id: 'gk', ava: 'gk-m1', name: L3('Великий князь', 'Вялікі князь', 'Grand Duke'), land: L3('весь сайт', 'увесь сайт', 'the whole site'),
-      free: L3('везде', 'усюды', 'everywhere'), n: 100, pct: 0,
+      free: L3('везде', 'усюды', 'everywhere'), n: 100, pct: 0.1,   /* 0,1 % от всех присланных дел (решение автора 01.12.2026) */
       more: [L3('Может всё: раздаёт деревни, храмы, волости и уезды.', 'Можа ўсё: раздае вёскі, храмы, воласці і паветы.', 'Can do everything: grants villages, churches, volosts and districts.')] },
   ];
   const pctS = (p) => (LANG === 'en' ? String(p) : String(p).replace('.', ',')) + ' %';
@@ -53,7 +53,7 @@
   </article>`;
 
   /* пример доли от дела: 600 грошей отправителю */
-  const EX = 600, ex = R.filter((r) => r.pct && r.id !== 'kal');   /* калятар получает только за дела по своему храму (уточнение автора 01.12.2026) */
+  const EX = 600, ex = R.filter((r) => r.pct && r.id !== 'kal' && r.id !== 'gk');   /* калятар получает только за дела по своему храму (уточнение автора 01.12.2026) */
   const exRows = ex.map((r) => { const g = Math.floor(EX * r.pct / 100); return `<div class="r-bar"><span class="r-bar-l">${esc(r.name)} · ${pctS(r.pct)}</span><span class="r-bar-t"><i style="width:${g / 12 * 100}%"></i></span><b>${g}</b></div>`; }).join('');
 
   const tick = '<span class="r-tick" aria-hidden="true">✓</span>';
@@ -114,7 +114,7 @@
 
   <section class="r-sec">
     <h2>${esc(L3('Доля от присланных дел', 'Доля ад дасланых спраў', 'Share of documents sent in'))}${soon('share')}</h2>
-    <p class="r-note">${esc(L3('Когда кто-то присылает дело (документ) по земле держателя, держатель получает долю от суммы, которую за это дело получил отправитель. Своё дело доли не даёт. Доля округляется вниз до гроша; остаток копится и выплачивается, когда наберётся целый грош.', 'Калі нехта дасылае справу (дакумент) па зямлі трымальніка, трымальнік атрымлівае долю ад сумы, якую за гэтую справу атрымаў адпраўнік. Сваёй справы доля не дае. Доля акругляецца ўніз да граша; рэшта збіраецца і выплачваецца, калі набярэцца цэлы грош.', 'When someone sends in a document about a holder’s land, the holder gets a share of the amount the sender received for it. Your own documents bring no share. The share is rounded down to a whole grosz; the remainder accumulates and is paid out once it makes a whole grosz.'))}</p>
+    <p class="r-note">${esc(L3('Когда кто-то присылает дело (документ) по земле держателя, держатель получает долю от суммы, которую за это дело получил отправитель. Своё дело доли не даёт. Великий князь получает 0,1 % от каждого присланного дела, где бы оно ни было. Доля округляется вниз до гроша; остаток копится и выплачивается, когда наберётся целый грош.', 'Калі нехта дасылае справу (дакумент) па зямлі трымальніка, трымальнік атрымлівае долю ад сумы, якую за гэтую справу атрымаў адпраўнік. Сваёй справы доля не дае. Вялікі князь атрымлівае 0,1 % ад кожнай дасланай справы, дзе б яна ні была. Доля акругляецца ўніз да граша; рэшта збіраецца і выплачваецца, калі набярэцца цэлы грош.', 'When someone sends in a document about a holder’s land, the holder gets a share of the amount the sender received for it. Your own documents bring no share. The Grand Duke gets 0.1% of every document sent in, wherever it is. The share is rounded down to a whole grosz; the remainder accumulates and is paid out once it makes a whole grosz.'))}</p>
     <div class="r-example">
       <p><b>${esc(L3('Пример', 'Прыклад', 'Example'))}:</b> ${esc(L3(`отправитель получил за дело по деревне ${EX} грошей. Держатели этой деревни получают:`, `адпраўнік атрымаў за справу па вёсцы ${EX} грошаў. Трымальнікі гэтай вёскі атрымліваюць:`, `the sender received ${EX} grosze for a document about a village. The holders of that village receive:`))}</p>
       ${exRows}

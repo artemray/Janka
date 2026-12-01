@@ -1058,18 +1058,19 @@ function landIncome(uid, r, ls) {
    кроме самого отправителя, получают долю от суммы: дедич места — 2 %, калятар храма — 0,5 %, державца волости места — 1 %,
    староста уезда места — 0,5 %. Доли складываются в дробях, выплачивается целая часть (остаток копится до целого гроша).
    Великий князь доли не получает. Списания (отрицательные суммы) долю не дают. */
-const SHARE = { d: 2, k: 0.5, w: 1, u: 0.5 };
+const SHARE = { d: 2, k: 0.5, w: 1, u: 0.5, all: 0.1 };   /* all — великий князь: от всех дел (решение автора 01.12.2026) */
 function docShare(uid, r, ls) {
   r = r || rank(uid); const my = {}; (ls || lands(uid)).forEach((x) => { my[toV(x)] = 1; });
   const c = { n: 0, frac: 0, coins: 0, list: [] };
-  if (r === GK || r === 'крестьянин' || !Object.keys(my).length) return c;
+  if (r !== GK && (r === 'крестьянин' || !Object.keys(my).length)) return c;
   rows('Операции').forEach((o) => {
     const t = toV(String(o[6] || '').trim()), coins = parseInt(o[3], 10) || 0;
     if (!t || coins <= 0 || String(o[1]) === uid) return;
     let pct = 0;
+    if (r === GK) pct = SHARE.all; else {
     if (my[t]) pct += t[0] === 'p' ? SHARE.k : SHARE.d;
     if ((r === 'державца' || r === 'староста') && my[volostOf(t)]) pct += SHARE.w;
-    if (r === 'староста' && my[uezdOf(t)]) pct += SHARE.u;
+    if (r === 'староста' && my[uezdOf(t)]) pct += SHARE.u; }
     if (!pct) return;
     const g = coins * pct / 100; c.n++; c.frac += g;
     c.list.push({ date: o[0], t, pct, g: Math.round(g * 100) / 100, coins });
