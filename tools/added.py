@@ -63,8 +63,13 @@ for g, e in G.items():
 out = []
 for it in items:
     paths = it.pop('path'); paths = paths if isinstance(paths, list) else [paths]
-    date = (old.get(it['key']) or {}).get('date') or min([d for d in (first_date(p) for p in paths) if d] or [now])
-    out.append(dict(it, date=date))
+    o = old.get(it['key']); n = int(re.sub(r'\D', '', it['code']['ru'].split(' · ')[-1]) or 0)
+    if o: date = o['date']
+    elif old: date = now   # новое в уже собранном списке — сегодня (а не дата первого коммита старого файла)
+    else: date = min([d for d in (first_date(p) for p in paths) if d] or [now])
+    # большое пополнение (≥ 100 записей; решение автора 01.12) — снова в «Вести» с сегодняшней датой
+    if o and o.get('n') and n - o['n'] >= 100: date = now
+    out.append(dict(it, date=date, n=n))
 out.sort(key=lambda x: x['date'], reverse=True)
 json.dump(out, open(R + 'data/added.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(out)); [print(x['date'][:16], x['title']['ru'], '|', x['code']['ru']) for x in out[:6]]
