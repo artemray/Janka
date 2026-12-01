@@ -21,7 +21,7 @@
     { id: 'kal', ava: 's-f3', name: L3('Калятар', 'Калятар', 'Kolator'), land: L3('храм (калятаров может быть несколько)', 'храм (калятараў можа быць некалькі)', 'a church (it may have several kolators)'),
       free: L3('в своём храме', 'у сваім храме', 'in their church'), n: 20, nSoon: 'kal20', pct: 0.5,
       more: [L3('Добавляет и убирает деревни прихода.', 'Дадае і прыбірае вёскі парафіі.', 'Adds and removes the villages of the parish.'),
-        L3('Правит сведения о приходе и второе название храма (посвящение), но не основное.', 'Правіць звесткі пра парафію і другую назву храма (пасвячэнне), але не асноўную.', 'Edits the parish details and the church’s second name (its dedication), but not the main name.') + soon('kalName')] },
+        L3('Ведёт страницу своего храма: меняет название и точку на карте.', 'Вядзе старонку свайго храма: мяняе назву і пункт на мапе.', 'Looks after their church’s page: changes its name and map location.')] },
     { id: 'w', ava: 's-m4', name: L3('Державца', 'Дзяржаўца', 'Dzierżawca'), land: L3('волость', 'воласць', 'a volost'),
       free: L3('во всей волости — деревни и храмы', 'ва ўсёй воласці — вёскі і храмы', 'in the whole volost, villages and churches'), freeSoon: 'derzChurch', n: 25, pct: 1,
       more: [L3('Добавляет и убирает деревни волости.', 'Дадае і прыбірае вёскі воласці.', 'Adds and removes the villages of the volost.')] },
