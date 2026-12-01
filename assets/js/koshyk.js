@@ -329,8 +329,8 @@ function draw(box, m) {
       ${(m.claims || []).length ? `<dt>${esc(L3('Заявки', 'Заяўкі', 'Claims'))}</dt><dd>${m.claims.map((c) => `<span class="claim-st">${itemLink(c.target)} — ${esc(c.status === 'принята' ? L3('принята', 'прынята', 'granted') : c.status === 'отклонена' ? L3('отклонена', 'адхілена', 'declined') : L3('на рассмотрении', 'на разглядзе', 'under review'))}${c.note ? ` <span class="mem-none">(${esc(c.note)})</span>` : ''}</span>`).join('<br>')}</dd>` : ''}
       ${m.reviewed || (m.lands && m.lands.length) ? `<dt>${esc(L3('Разобрано', 'Разабрана', 'Reviewed'))}</dt><dd><a href="admin.html#razbor">${m.reviewed | 0}</a></dd>` : ''}
     </dl>
-    <p class="wal-offer">${esc(S.buyMonth(p))}</p>
-    <div class="acct-act wal-buy"><button type="button" class="btn-line" data-buy="month"${need > 0 || OPEN() ? ' disabled' : ''}>${esc(m.all ? S.extend : S.buy)}</button>${OPEN() ? `<span class="mem-none">${esc(S.openNote)}</span>` : need > 0 ? `<span class="mem-none">${esc(S.short(money(need, 1)))}</span>` : ''}</div>
+    ${OPEN() ? '' : `<p class="wal-offer">${esc(S.buyMonth(p))}</p>   <!-- пока все записи открыты, покупку не показываем (решение автора 01.12.2026) -->
+    <div class="acct-act wal-buy"><button type="button" class="btn-line" data-buy="month"${need > 0 ? ' disabled' : ''}>${esc(m.all ? S.extend : S.buy)}</button>${need > 0 ? `<span class="mem-none">${esc(S.short(money(need, 1)))}</span>` : ''}</div>`}
     <p class="wal-msg" role="status"></p>
     <label class="wal-hide"><input type="checkbox" data-hide${m.noRating ? ' checked' : ''}> ${esc(L3('Не показывать меня в «Первых в Державе» на странице «Статут»', 'Не паказваць мяне ў «Першых у Дзяржаве» на старонцы «Статут»', 'Don’t show me in “First in the Realm” on the Statute page'))}</label>
     ${book(m.hist)}
@@ -343,7 +343,7 @@ function draw(box, m) {
     catch (e) { msg.textContent = S.err; hb.checked = !hb.checked; hb.disabled = false; }
   });
   const b = box.querySelector('[data-buy]');
-  b.addEventListener('click', async () => {
+  if (b) b.addEventListener('click', async () => {
     b.disabled = true;
     const msg = box.querySelector('.wal-msg');
     try { const r = await api('buy', { what: 'month' }); if (!r.ok) { msg.textContent = S.errBuy[r.err] || S.err; b.disabled = false; return; } draw(box, r); }
