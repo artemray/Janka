@@ -165,19 +165,58 @@
     try { Object.assign(N, await osmNames(lands)); } catch (e) {}
     return (w) => { const n = N[w]; return n ? pick(n) : ''; };
   }
+  /* полный статус (решение автора 01.12.2026): уезд и волость — прилагательным в роде человека, без слов «уезд»/«волость»
+     («староста Вилейская», «державца Обчугский»); храмы и деревни — в родительном падеже («дедичка Довгелишек, Пухишек и Зупынишек»).
+     Если по правилам не склоняется — название как есть. */
+  /* прилагательное от «Вилейский уезд» / «Обчугская волость» в роде человека: f — женский */
+  const adj = (name, lang, f) => {
+    const w = String(name || '').trim().replace(/\s+(уезд|волость|павет|воласць)$/i, '');
+    if (!w || /\s/.test(w)) return null;
+    if (lang === 'be') {
+      if (f) { if (/(с|ц)кі$/.test(w)) return w.replace(/кі$/, 'кая'); if (/ая$/.test(w)) return w; if (/ы$/.test(w)) return w.replace(/ы$/, 'ая'); return null; }
+      if (/(с|ц)кая$/.test(w)) return w.replace(/кая$/, 'кі'); if (/ая$/.test(w)) return w.replace(/ая$/, 'ы'); if (/(кі|ы)$/.test(w)) return w; return null;
+    }
+    if (f) { if (/(ий|ый|ой)$/.test(w)) return w.replace(/(ий|ый|ой)$/, 'ая'); if (/ая$/.test(w)) return w; return null; }
+    if (/([кгхжшчщ])ая$/.test(w)) return w.replace(/ая$/, 'ий'); if (/ая$/.test(w)) return w.replace(/ая$/, 'ый'); if (/(ий|ый|ой)$/.test(w)) return w; return null;
+  };
+  /* родительный падеж названия деревни или храма (ru/be): «дедич Довгелишек и Пухишек». Правила для частых окончаний;
+     если не подошло (беглая гласная, несколько слов) — название как есть */
+  const gen = (name, lang) => {
+    const n = String(name || '').trim();
+    if (!n || /[\s,()«»-]/.test(n) || /(ок|ец|ак|ёк)$/.test(n)) return null;
+    const R = lang === 'be' ? [
+      [/ічы$/, 'ічаў'], [/([шжч])кі$/, '$1ак'], [/укі$/, 'ук'], [/([аіыя])кі$/, '$1каў'], [/кі$/, 'ак'],
+      [/цы$/, 'цаў'], [/([ая])ны$/, '$1н'], [/ары$/, 'араў'],
+      [/(шчын|зн)а$/, '$1ы'], [/(ава|ева|іна|ына|ішча|ышча)$/, '$1'], [/ае$/, 'ага'], [/([гкх])а$/, '$1і'], [/а$/, 'ы'],
+      [/ўе$/, 'ўя'], [/ў$/, 'ва'], [/([бвгдзклмнпрстфхцчшж])$/, '$1а'],
+    ] : [
+      [/ичи$/, 'ичей'], [/([шжч])ки$/, '$1ек'], [/уки$/, 'ук'], [/([аия])ки$/, '$1ков'], [/ьки$/, 'ек'], [/ки$/, 'ок'],
+      [/([аеоуя])вцы$/, '$1вцев'], [/нцы$/, 'нцев'], [/ицы$/, 'иц'], [/([ая])ны$/, '$1н'], [/ары$/, 'ар'],
+      [/(ов|ев|ин|ын)о$/, '$1а'], [/ище$/, 'ища'], [/ое$/, 'ого'], [/ье$/, 'ья'],
+      [/([гкхжшчщ])а$/, '$1и'], [/ца$/, 'цы'], [/а$/, 'ы'], [/я$/, 'и'], [/([бвгдзклмнпрстфхцчшщж])$/, '$1а'],
+    ];
+    for (const [re, to] of R) if (re.test(n)) return n.replace(re, to);
+    return null;
+  };
   const status = (P, nm) => {
     const ls = P.lands || [], f = P.sex === 'f', by = (c) => ls.filter((x) => c.includes(x[0])).map(nm).filter(Boolean);
-    const parts = [];
-    const uz = by('u'), wz = by('w'), kk = by('p'), dd = by('vo');
-    if (uz.length) parts.push(`${rankName('староста', P.sex)}: ${andJoin(uz)}`);
-    if (wz.length) parts.push(`${rankName('державца', P.sex)}: ${andJoin(wz)}`);
-    if (kk.length) parts.push(`${kalName(P.sex).toLowerCase()}: ${andJoin(kk)}`);
-    if (dd.length) parts.push(`${(f ? L3('дедичка', 'дзедзічка', 'dziedziczka') : L3('дедич', 'дзедзіч', 'dziedzic'))}: ${andJoin(dd)}`);
+    const lang = LANG === 'be' ? 'be' : 'ru';
+    const role = (title, names, isAdj) => {
+      if (!names.length) return '';
+      if (LANG === 'en') return `${title} of ${andJoin(names)}`;
+      return `${title} ${andJoin(names.map((x) => (isAdj ? adj(x, lang, f) : gen(x, lang)) || x))}`;
+    };
+    const parts = [
+      role(rankName('староста', P.sex), by('u'), true),
+      role(rankName('державца', P.sex), by('w'), true),
+      role(kalName(P.sex).toLowerCase(), by('p')),
+      role(f ? L3('дедичка', 'дзедзічка', 'dziedziczka') : L3('дедич', 'дзедзіч', 'dziedzic'), by('vo')),
+    ].filter(Boolean);
     if (!parts.length) parts.push(rankName(P.rank || 'крестьянин', P.sex));
-    return parts.join('; ');
+    return parts.join(LANG === 'en' ? '; ' : ', ');
   };
   const AV = { 'крестьянин': 'k', 'шляхтич': 's', 'державца': 's', 'староста': 'st' };
-  const CAT = [['rich', L3('Самый богатый', 'Самы багаты', 'The wealthiest')], ['fresh', L3('Больше всего новых записей', 'Больш за ўсё новых запісаў', 'Most new records')], ['edits', L3('Больше всего правок', 'Больш за ўсё правак', 'Most corrections')]];   /* порядок — решение автора 01.12.2026 */
+  const CAT = [['rich', (f) => (f ? L3('Самая богатая', 'Самая багатая', 'The wealthiest') : L3('Самый богатый', 'Самы багаты', 'The wealthiest'))], ['fresh', L3('Больше всего новых записей', 'Больш за ўсё новых запісаў', 'Most new records')], ['edits', L3('Больше всего правок', 'Больш за ўсё правак', 'Most corrections')]];   /* порядок — решение автора 01.12.2026 */
   async function loadRating() {
     const box = document.getElementById('r-top'); if (!box) return;
     try {
@@ -188,7 +227,7 @@
       if (!got.length) throw 0;
       const nm = await landNames(got.flatMap(([k]) => r[k].lands || []));
       box.querySelector('.r-top-list').innerHTML = got.map(([k, title]) => { const P = r[k], sx = P.sex === 'f' ? 'f' : 'm';
-        return `<div class="r-top-it"><img src="img/ava/${AV[P.rank] || 'k'}-${sx}1.webp" alt="" width="52" height="52" loading="lazy"><div><small>${esc(title)}</small><b>${esc(P.name)}</b><span>${esc(status(P, nm))}</span></div></div>`; }).join('');
+        return `<div class="r-top-it"><img src="img/ava/${AV[P.rank] || 'k'}-${sx}1.webp" alt="" width="52" height="52" loading="lazy"><div><small>${esc(typeof title === 'function' ? title(P.sex === 'f') : title)}</small><b>${esc(P.name)}</b><span>${esc(status(P, nm))}</span></div></div>`; }).join('');
     } catch (e) { box.hidden = true; }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadRating); else setTimeout(loadRating, 0);
