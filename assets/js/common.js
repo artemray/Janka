@@ -195,7 +195,7 @@ async function siteTarget(t) {
   if (taken.has(slug) && n.d) slug += '-' + slugOf(n.d[1].replace(/ раён$/, ''));
   try {
     const r = await window.JankaApi('osmPlace', { target: t, slug, ru: n.ru, be: n.be, en: n.en, lat: n.lat, lng: n.lng });
-    if (r && r.ok && r.target) { try { sessionStorage.removeItem('janka-owners5'); } catch (e) {} ownersP = null; return r.target; }
+    if (r && r.ok && r.target) { try { sessionStorage.removeItem('janka-owners6'); } catch (e) {} ownersP = null; return r.target; }
   } catch (e) {}
   return t;
 }
@@ -470,7 +470,15 @@ const sexOf = (u) => ((/img\/ava\/[a-z]+-([mf])\d/.exec((u && u.photoURL) || '')
 /* уезды храмов и мест (tools/uezdy.py → data/uezd-map.json): {u: {<id>: {ru, be, en}}, m: {'p:…'|'v:…': <id>}} */
 let uezdP = null;
 /* и волости (data/spravochnik/volosti.json): w: {<id>: {ru, be, en, uezd}}, mw: {'p:…'|'v:…': <id>} */
-function loadUezd() { return uezdP || (uezdP = fetch('data/uezd-map.json').then((r) => r.json()).then((d) => Object.assign({ w: {}, mw: {} }, d)).catch(() => ({ u: {}, m: {}, w: {}, mw: {} }))); }
+function loadUezd() { return uezdP || (uezdP = fetch('data/uezd-map.json').then((r) => r.json()).then((d) => Object.assign({ w: {}, mw: {} }, d)).catch(() => ({ u: {}, m: {}, w: {}, mw: {} }))
+  .then(async (U) => { try { applyVolosti(U, ((await Promise.race([loadOwners(), new Promise((r) => setTimeout(() => r(null), 2500))])) || {}).volosti); } catch (e) {} return U; })); }
+/* правки состава волостей державцами и старостами (лист «Состав волостей», owners().volosti, 01.12.2026) — поверх справочника */
+function applyVolosti(U, V) {
+  if (!V || !U) return U;
+  Object.entries(V.del || {}).forEach(([t, w]) => { if (U.mw[t] === w) delete U.mw[t]; });
+  Object.entries(V.add || {}).forEach(([t, w]) => { U.mw[t] = w; if (!U.m[t] && U.w[w] && U.w[w].uezd) U.m[t] = U.w[w].uezd; });
+  return U;
+}
 /* дедичи, старосты, правки названий и точек мест, uid великого князя — один запрос к серверу на вкладку (кэш 5 мин) */
 let ownersP = null;
 function loadOwners(fresh) {
@@ -478,11 +486,11 @@ function loadOwners(fresh) {
   if (ownersP && !fresh) return ownersP;
   return (ownersP = (async () => {
     if (!window.JANKA_EDITS) return null;
-    if (!fresh) { try { const c = JSON.parse(sessionStorage.getItem('janka-owners5') || 'null'); if (c && Date.now() - c.t < 60000) return c.o; } catch (e) {} }
+    if (!fresh) { try { const c = JSON.parse(sessionStorage.getItem('janka-owners6') || 'null'); if (c && Date.now() - c.t < 60000) return c.o; } catch (e) {} }
     const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"owners"}' })).json();
     if (!r || !r.ok) return null;
-    const o = { owners: r.owners || {}, kal: r.kal || {}, people: r.people || {}, places: r.places || {}, gk: r.gk || '', osm: r.osm || [], newp: r.newp || {}, sostav: r.sostav || {} };
-    try { sessionStorage.setItem('janka-owners5', JSON.stringify({ t: Date.now(), o })); } catch (e) {}
+    const o = { owners: r.owners || {}, kal: r.kal || {}, people: r.people || {}, places: r.places || {}, gk: r.gk || '', osm: r.osm || [], newp: r.newp || {}, sostav: r.sostav || {}, volosti: r.volosti || null };
+    try { sessionStorage.setItem('janka-owners6', JSON.stringify({ t: Date.now(), o })); } catch (e) {}
     return o;
   })().catch(() => null));
 }

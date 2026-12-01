@@ -201,7 +201,7 @@ async function formInto(box, target, onCancel, tname) {
         authorUid: u.uid, authorName: f.anon.checked ? '' : (u.displayName || '').slice(0, 80),
         status: 'published', createdAt: F.serverTimestamp(), lang: LANG,
       });
-      if (/^o:\d+$/.test(target) && window.JankaApi) window.JankaApi('osmAdd', { target }).then(() => { try { sessionStorage.removeItem('janka-owners5'); } catch (e) {} }).catch(() => null);   /* место OSM — на карту */
+      if (/^o:\d+$/.test(target) && window.JankaApi) window.JankaApi('osmAdd', { target }).then(() => { try { sessionStorage.removeItem('janka-owners6'); } catch (e) {} }).catch(() => null);   /* место OSM — на карту */
       box.innerHTML = `<p class="al-msg ok">${esc(tname ? S.thanksAcc : own ? S.thanksDed : S.thanks)}</p>`;
       if (/^v:/.test(target) && new URLSearchParams(location.search).get('o')) setTimeout(() => location.replace(targetHref(target)), 1500);   /* страница OSM → страница нового места */
       if (tname && acc) accountSections(u);

@@ -135,7 +135,7 @@ function drawPlaces(box, q) {
       if (!r.ok) { msg.textContent = S.err[r.err] || S.err.any; msg.className = 'rz-res bad'; if (r.err === 'done' || r.err === 'gone') c.classList.add('rz-done'); else c.querySelectorAll('button').forEach((x) => { x.disabled = false; }); return; }
       left--; c.classList.add('rz-done'); msg.textContent = SP.res[r.status] || r.status; msg.className = 'rz-res ok';
       sec.querySelector('.rz-head').innerHTML = head();
-      try { const k = JSON.parse(sessionStorage.getItem('janka-owners5') || 'null'); if (k) { k.o.places = r.places || {}; sessionStorage.setItem('janka-owners5', JSON.stringify(k)); } sessionStorage.removeItem('janka-me-' + ctx.auth.currentUser.uid); } catch (x) {}
+      try { const k = JSON.parse(sessionStorage.getItem('janka-owners6') || 'null'); if (k) { k.o.places = r.places || {}; sessionStorage.setItem('janka-owners6', JSON.stringify(k)); } sessionStorage.removeItem('janka-me-' + ctx.auth.currentUser.uid); } catch (x) {}
     } catch (x) { msg.textContent = S.err.any; msg.className = 'rz-res bad'; c.querySelectorAll('button').forEach((y) => { y.disabled = false; }); }
   })));
 }

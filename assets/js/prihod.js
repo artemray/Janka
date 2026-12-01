@@ -165,7 +165,7 @@
         const r = await window.JankaApi('sostavEdit', { p: key, place, op, name });
         if (!r || !r.ok) { msg.textContent = r && r.err === 'forbidden' ? L3('Менять состав прихода может только калятар храма.', 'Мяняць склад парафіі можа толькі калятар храма.', 'Only the church’s kolator can change the parish.') : L3('Не удалось сохранить.', 'Не ўдалося захаваць.', 'Could not save.'); return; }
         O.sostav = r.sostav || {};
-        try { const c = JSON.parse(sessionStorage.getItem('janka-owners5') || 'null'); if (c) { c.o.sostav = O.sostav; sessionStorage.setItem('janka-owners5', JSON.stringify(c)); } } catch (e) {}
+        try { const c = JSON.parse(sessionStorage.getItem('janka-owners6') || 'null'); if (c) { c.o.sostav = O.sostav; sessionStorage.setItem('janka-owners6', JSON.stringify(c)); } } catch (e) {}
         drawSostav();
       } catch (e) { msg.textContent = L3('Не удалось сохранить.', 'Не ўдалося захаваць.', 'Could not save.'); }
     };

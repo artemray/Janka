@@ -44,6 +44,8 @@ function doPost(e) {
     if (act === 'osmAdd') return out(osmAdd(d, u));
     if (act === 'osmPlace') return out(osmPlace(d, u));
     if (act === 'sostavEdit') return out(sostavEdit(d, u));
+    if (act === 'volostEdit') return out(volostEdit(d, u));   // состав волостей — державца/староста (01.12.2026)
+    if (act === 'volostNew') return out(volostNew(d, u));
     if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands' || act === 'claimReview' || act === 'verifyEmail') {          // «Управление» — только князь
       if (rank(u.localId) !== GK) return out({ ok: false, err: 'forbidden' });
       if (act === 'verifyEmail') return out(verifyEmail(d));
@@ -125,7 +127,8 @@ function volostOf(target) {
       m = r.getResponseCode() === 200 ? JSON.stringify(JSON.parse(r.getContentText()).mw || {}) : '{}'; } catch (e) { m = '{}'; }
     try { c.put('wmap', m, 21600); } catch (e) {}
   }
-  const w = JSON.parse(m)[target]; return w ? 'w:' + w : '';
+  const ov = volostMap(); if (ov.add[target]) return 'w:' + ov.add[target];   // правки державцев и старост (лист «Состав волостей»)
+  const w = JSON.parse(m)[target]; return w && ov.del[target] !== w ? 'w:' + w : '';
 }
 /* держит ли человек это место: шляхтич — как дедич; державца — ещё и всё в своей волости; староста — всё в своём уезде */
 const HOLDERS = ['шляхтич', 'державца', 'староста'];
@@ -221,7 +224,7 @@ function owners() {
       since: r[3] instanceof Date ? Utilities.formatDate(r[3], 'GMT', 'yyyy-MM-dd') : '' };
   });
   const gk = rows('Люди').find((r) => normRank(r[5]) === GK);
-  const res = { ok: true, owners: o, kal, people, places: placesMap(), osm: osmList(o), newp: newPlaces().by, gk: gk ? String(gk[0]) : '', sostav: sostavMap() };
+  const res = { ok: true, owners: o, kal, people, places: placesMap(), osm: osmList(o), newp: newPlaces().by, gk: gk ? String(gk[0]) : '', sostav: sostavMap(), volosti: volostMap() };
   try { c.put('owners3', JSON.stringify(res), 300); } catch (e) {}
   return res;
 }
@@ -504,18 +507,19 @@ function prices() {
    Деревня OpenStreetMap (o:<id>) при первом действии — заявке, владении, воспоминании, правке названия или точки — сразу
    получает постоянный адрес сайта v:<латинка> (лист «Новые места»). Сайт показывает такую деревню по этому листу как обычную;
    при выкладке Claude переносит новые места в справочник мест (data/spravochnik/mesta-ruchnye.json). */
-const NPH = ['Дата', 'OSM', 'Место', 'RU', 'BE', 'EN', 'Широта', 'Долгота', 'Кто', 'UID'];
+const NPH = ['Дата', 'OSM', 'Место', 'RU', 'BE', 'EN', 'Широта', 'Долгота', 'Кто', 'UID', 'Обоснование'];   // OSM пусто — места нет в справочнике (старый хутор и т. п.), тогда обоснование обязательно
 function newSheet() {
   let sh = ss().getSheetByName('Новые места');
-  if (!sh) { sh = ss().insertSheet('Новые места'); sh.getRange(1, 1, 1, NPH.length).setValues([NPH]); sh.setFrozenRows(1); }
+  if (!sh) { sh = ss().insertSheet('Новые места'); sh.setFrozenRows(1); }
+  if (String(sh.getRange(1, 11).getValue()) !== NPH[10]) sh.getRange(1, 1, 1, NPH.length).setValues([NPH]);
   return sh;
 }
 function newPlaces() {
   if (MEMO && MEMO.__newp) return MEMO.__newp;
   const by = {}, osm = {}, sh = ss().getSheetByName('Новые места');
   if (sh) sh.getDataRange().getValues().slice(1).forEach((r) => {
-    const o = String(r[1]).replace(/^o:/, ''), v = String(r[2]).replace(/^v:/, ''); if (!/^\d+$/.test(o) || !/^[a-z0-9-]+$/.test(v)) return;
-    by[v] = { osm: o, ru: String(r[3] || ''), be: String(r[4] || ''), en: String(r[5] || ''), lat: +r[6] || null, lng: +r[7] || null }; osm[o] = v;
+    const o = String(r[1]).replace(/^o:/, ''), v = String(r[2]).replace(/^v:/, ''); if ((o && !/^\d+$/.test(o)) || !/^[a-z0-9-]+$/.test(v)) return;
+    by[v] = { osm: o, ru: String(r[3] || ''), be: String(r[4] || ''), en: String(r[5] || ''), lat: +r[6] || null, lng: +r[7] || null, why: String(r[10] || '') }; if (o) osm[o] = v;
   });
   const res = { by, osm }; if (MEMO) MEMO.__newp = res; return res;
 }
@@ -595,6 +599,91 @@ function sostavMap() {
   Object.keys(last).forEach((k) => { const [p, t] = k.split('|'), [op, nm] = last[k], e = m[p] = m[p] || { add: {}, del: [] };
     if (op === 'убрана') e.del.push(t); else e.add[t] = nm; });
   return m;
+}
+
+/* ---------- состав волостей (решение автора 01.12.2026) ----------
+   Державца — в своей волости, староста — в волостях своего уезда (и великий князь) добавляют деревни в волость, убирают и
+   переносят между своими волостями. Деревня — из справочника (места сайта v:, населённые пункты OSM o:) или новая, которой
+   в справочнике нет (старый хутор и т. п.): тогда короткое обоснование, откуда она известна, обязательно (volostNew).
+   Лист «Состав волостей»: Дата | Волость (w:) | Действие (добавлена / убрана) | Место | Название | Обоснование | Кто | UID;
+   в силе последнее действие по паре (волость, место). При выкладке Claude переносит состав в data/spravochnik/volosti.json. */
+const VSH = ['Дата', 'Волость', 'Действие', 'Место', 'Название', 'Обоснование', 'Кто', 'UID'];
+function volostSheet() {
+  let sh = ss().getSheetByName('Состав волостей');
+  if (!sh) { sh = ss().insertSheet('Состав волостей'); sh.setFrozenRows(1); sh.getRange(1, 1, 1, VSH.length).setValues([VSH]); }
+  return sh;
+}
+function volostMap() {
+  if (MEMO && MEMO.__vol) return MEMO.__vol;
+  const sh = ss().getSheetByName('Состав волостей'), last = {}, m = { add: {}, del: {}, names: {} };
+  if (sh) sh.getDataRange().getValues().slice(1).forEach((r, i) => { const w = String(r[1]).replace(/^w:/, ''), t = String(r[3]); if (w && t) last[w + '|' + t] = [i, String(r[2]).trim(), String(r[4] || '')]; });
+  Object.keys(last).sort((a, b) => last[a][0] - last[b][0]).forEach((k) => { const [w, t] = k.split('|'), [, op, nm] = last[k];
+    if (op === 'убрана') { if (m.add[t] === w) delete m.add[t]; m.del[t] = w; } else { m.add[t] = w; if (m.del[t] === w) delete m.del[t]; if (nm) m.names[t] = nm; } });
+  if (MEMO) MEMO.__vol = m; return m;
+}
+function canVolost(uid, w) {
+  const r = rank(uid); if (r === GK) return true;
+  const my = lands(uid);
+  if (r === 'державца' && my.indexOf('w:' + w) >= 0) return true;
+  if (r === 'староста') { const uz = siteMaps().wu[w]; return (!!uz && my.indexOf('u:' + uz) >= 0) || my.indexOf('w:' + w) >= 0; }
+  return false;
+}
+function volostRow(w, op, place, name, why, u) {
+  const sh = volostSheet();
+  sh.getRange(sh.getLastRow() + 1, 1, 1, VSH.length).setValues([safe([new Date(), 'w:' + w, op, place, s(name, 120), s(why, 500), s(u.displayName || u.email, 80), u.localId])]);
+  if (MEMO) delete MEMO.__vol;
+}
+function volostEdit(d, u) {
+  const w = s(d.w, 80).replace(/^w:/, ''), to = s(d.to, 80).replace(/^w:/, ''), place = toV(s(d.place, 80));
+  const op = d.op === 'remove' ? 'убрана' : d.op === 'add' ? 'добавлена' : d.op === 'move' ? 'move' : '';
+  if (!/^[a-z0-9-]+$/.test(w) || !/^(v:[a-z0-9-]+|o:\d+)$/.test(place) || !op || (op === 'move' && !/^[a-z0-9-]+$/.test(to))) return { ok: false, err: 'data' };
+  if (!canVolost(u.localId, w) || (op === 'move' && !canVolost(u.localId, to))) return { ok: false, err: 'forbidden' };
+  if (op === 'убрана') {   /* убрать нельзя, если у деревни есть дедич или на сайте есть её записи (решение автора 01.12.2026); перенос — можно */
+    const own = rows('Люди').some((r) => String(r[6] || '').split(',').map((x) => x.trim()).indexOf(place) >= 0);
+    if (own) return { ok: false, err: 'owned' };
+    if (/^v:/.test(place) && recordPlaces().indexOf(place.slice(2)) >= 0) return { ok: false, err: 'records' };
+  }
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    if (op === 'move') { volostRow(w, 'убрана', place, d.name, d.why, u); volostRow(to, 'добавлена', place, d.name, d.why, u); }
+    else volostRow(w, op, place, d.name, d.why, u);
+  } finally { lock.releaseLock(); }
+  CacheService.getScriptCache().remove('owners3');
+  return { ok: true, volosti: volostMap() };
+}
+/* места сайта, у которых есть записи (ревизии, списки, переписи, инвентари) — data/villages.json, кэш 6 ч */
+function recordPlaces() {
+  const c = CacheService.getScriptCache(); let v = c.get('recplaces');
+  if (v === null) {
+    try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/data/villages.json', { muteHttpExceptions: true });
+      v = r.getResponseCode() === 200 ? JSON.parse(r.getContentText()).filter((x) => (x.revisions || []).length).map((x) => x.id).join(',') : ''; } catch (e) { v = ''; }
+    try { c.put('recplaces', v, 21600); } catch (e) {}
+  }
+  return v ? v.split(',') : [];
+}
+/* новая деревня, которой нет в справочнике: адрес v:<латинка> в листе «Новые места» (без OSM) + сразу в волость */
+function volostNew(d, u) {
+  const w = s(d.w, 80).replace(/^w:/, ''), ru = s(d.ru, 120).trim(), why = s(d.why, 500).trim();
+  if (!/^[a-z0-9-]+$/.test(w) || ru.length < 2) return { ok: false, err: 'data' };
+  if (why.length < 15) return { ok: false, err: 'why' };
+  if (!canVolost(u.localId, w)) return { ok: false, err: 'forbidden' };
+  const c = CacheService.getScriptCache(), k = 'np_' + u.localId, n = +(c.get(k) || 0);
+  if (n >= 20) return { ok: false, err: 'limit' };
+  let slug = String(d.slug || '').toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 50);
+  if (slug.length < 2) slug = 'miesca';
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    if (MEMO) delete MEMO.__newp;
+    const np = newPlaces(), taken = (x) => !!np.by[x] || siteMaps().u['v:' + x] !== undefined;
+    let v = slug, i = 2; while (taken(v)) v = slug + '-' + i++;
+    const la = +d.lat, lo = +d.lng, ok = la > 45 && la < 60 && lo > 18 && lo < 40;
+    const sh = newSheet();
+    sh.getRange(sh.getLastRow() + 1, 1, 1, NPH.length).setValues([safe([new Date(), '', 'v:' + v, ru, s(d.be, 120), s(d.en, 120), ok ? la : '', ok ? lo : '', s(u.displayName || u.email, 80), u.localId, why])]);
+    if (MEMO) delete MEMO.__newp;
+    volostRow(w, 'добавлена', 'v:' + v, ru, why, u);
+    c.put(k, String(n + 1), 3600); c.remove('owners3');
+    return { ok: true, target: 'v:' + v, volosti: volostMap(), newp: newPlaces().by };
+  } finally { lock.releaseLock(); }
 }
 
 /* ---------- подтвердить почту вручную (решение автора 30.11.2026) ----------
@@ -691,9 +780,11 @@ function siteMaps() {
     let j = { m: {}, mw: {} };
     try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/data/uezd-map.json', { muteHttpExceptions: true }); if (r.getResponseCode() === 200) j = JSON.parse(r.getContentText()); } catch (e) {}
     um = JSON.stringify(j.m || {}); wm = JSON.stringify(j.mw || {});
-    try { c.put('umap', um, 21600); c.put('wmap', wm, 21600); } catch (e) {}
+    const wu = {}; Object.keys(j.w || {}).forEach((k) => { wu[k] = (j.w[k] || {}).uezd || ''; });
+    try { c.put('umap', um, 21600); c.put('wmap', wm, 21600); c.put('wuez', JSON.stringify(wu), 21600); } catch (e) {}
   }
-  const out_ = { u: JSON.parse(um), w: JSON.parse(wm) }; if (MEMO) MEMO.__maps = out_; return out_;
+  let wz = c.get('wuez'); if (!wz) { try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/data/uezd-map.json', { muteHttpExceptions: true }); const j = r.getResponseCode() === 200 ? JSON.parse(r.getContentText()) : {}; const wu = {}; Object.keys(j.w || {}).forEach((k) => { wu[k] = (j.w[k] || {}).uezd || ''; }); wz = JSON.stringify(wu); c.put('wuez', wz, 21600); } catch (e) { wz = '{}'; } }
+  const out_ = { u: JSON.parse(um), w: JSON.parse(wm), wu: JSON.parse(wz) }; if (MEMO) MEMO.__maps = out_; return out_;
 }
 /* у подтверждённых до 30.11 воспоминаний автор не записан — берём из Firestore (опубликованные читаются без входа) */
 function memFill() {

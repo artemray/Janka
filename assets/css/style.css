@@ -984,3 +984,30 @@ b.hit { font-weight: 700; color: var(--ink); }
 .st-pick input { width: 100%; box-sizing: border-box; font: inherit; padding: 8px 12px; border: 1px solid var(--line2, #e3dccb); border-radius: 10px; background: #fff; }
 .st-msg:empty { display: none; }
 .st-msg { font-size: 13px; color: var(--muted, #6b6457); margin: 6px 0 0; }
+
+/* «Деревни волости» — состав волости у державцы и старосты (01.12.2026) */
+.vol-card { border-top: 1px solid var(--line, #e6dcc6); padding: .5rem 0; }
+.vol-card > summary { cursor: pointer; padding: .2rem 0; }
+.vol-list { list-style: none; margin: .4rem 0; padding: 0; columns: 2 22rem; column-gap: 2rem; }
+.vol-list li { display: flex; align-items: baseline; gap: .4rem; padding: .15rem 0; break-inside: avoid; }
+.vol-list li > a { flex: 0 1 auto; }
+.vol-act { margin-left: auto; display: inline-flex; gap: .3rem; align-items: baseline; }
+.vol-act select { font: inherit; font-size: .85em; max-width: 11rem; }
+.vol-act [data-rm] { font-size: 1.05em; color: var(--muted, #8a7f6a); }
+.vol-add { margin: .4rem 0; }
+.vol-add input { min-width: 20rem; }
+.vol-new { margin: .3rem 0 .2rem; }
+.vol-new > summary { cursor: pointer; color: var(--link, #2b6c78); font-size: .95em; }
+.vol-nf { display: grid; gap: .45rem; max-width: 40rem; margin: .5rem 0; }
+.vol-nf label { display: grid; gap: .2rem; font-size: .92em; }
+.vol-nf input, .vol-nf textarea { font: inherit; padding: .35rem .5rem; }
+.vol-nf button { justify-self: start; }
+.adm-vol { margin-top: 24px; }
+.adm-vol:empty { display: none; }
+.adm-vol .acct-card { margin-top: 0; max-width: none; }
+.vol-list { columns: 3 18rem; }
+.vol-list { columns: 3 22rem; }
+.vol-list li > a { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.vol-add input { min-width: 0; flex: 0 1 32rem; }
+.vol-add { justify-content: flex-start; }
+.vol-lock { opacity: .55; font-size: .8em; cursor: help; }
