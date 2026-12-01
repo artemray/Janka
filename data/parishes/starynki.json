@@ -52,10 +52,130 @@
  "finds": [],
  "sources": [
   {
-   "code": "НИАБ, ф. 136, оп. 13, дд. 369, 374, 375, 376, 377, 378, 379, 382, 383, 384, 387, 389, 393, 393А; оп. 13Д, дд. 365А, 392, 393Б, 393; оп. 14, дд. 337, 339",
-   "years": "1838–1865",
-   "records": "крещения 1323, браки 384, погребения 653",
+   "code": "НИАБ, ф. 136, оп. 13, д. 369",
+   "years": "1840",
+   "records": "браки 7, погребения 13",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-C3L1-3?i=387&cat=784537&lang=ru&cc=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 374",
+   "years": "1842",
+   "records": "крещения 33, браки 16, погребения 22",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-Z7QC-K?i=508&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 375",
+   "years": "1843",
+   "records": "крещения 56, браки 25, погребения 29",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-Z9W5-T?i=854&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 376",
+   "years": "1844",
+   "records": "крещения 59, браки 16, погребения 30",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-HQRR?i=595&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 377",
+   "years": "1844–1845",
+   "records": "крещения 29, браки 6, погребения 20",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMV-TCWH?i=557&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 378",
+   "years": "1846",
+   "records": "крещения 21, браки 24, погребения 25",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMV-R1GF?i=278&lang=ru&cc=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 379",
+   "years": "1848",
+   "records": "крещения 71, браки 18, погребения 26",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMV-RBYD?i=906&lang=ru&cc=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 382",
+   "years": "1849",
+   "records": "крещения 83, браки 20, погребения 21",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-WQGZ-R?i=578&lang=ru"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 383",
+   "years": "1850–1851",
+   "records": "крещения 78, браки 21, погребения 27",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-W3PC-2?i=692&cc=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 384",
+   "years": "1851",
+   "records": "крещения 55, браки 8, погребения 20",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-4WNB-N?i=655"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 387",
+   "years": "1851–1853",
+   "records": "крещения 109, браки 34, погребения 63",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-Z337-P?i=790"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 389",
+   "years": "1855–1856",
+   "records": "крещения 84, браки 43, погребения 77",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-4QB6-Z?i=59&lang=ru&cc=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 393",
+   "years": "1847",
+   "records": "крещения 49",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-HS22-W?i=236&cc=4158550&cat=683690"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 393А",
+   "years": "1858",
+   "records": "крещения 71",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-434F-8?i=396&cc=4158550&cat=1016857"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13Д, д. 365А",
+   "years": "1838",
+   "records": "браки 1",
    "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13Д, д. 392",
+   "years": "1857",
+   "records": "крещения 33, браки 19",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-ZQBV-F?i=1022&cc=4158550"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13Д, д. 393",
+   "years": "1859–1860",
+   "records": "погребения 20",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-D9XZ-F?i=677&cc=4158550&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13Д, д. 393Б",
+   "years": "1857–1859",
+   "records": "крещения 99, браки 21",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-Z96H-1?view=index&action=view"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 337",
+   "years": "1860",
+   "records": "крещения 58, браки 11",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-D9X6-F?i=658&cc=4158550&cat=784537"
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 339",
+   "years": "1860–1863",
+   "records": "крещения 235, браки 61, погребения 146",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-4SPD-Z?cc=4158550&cat=784537"
+  },
+  {
+   "code": "Копии метрических книг Старинковской Петропавловской церкви (индекс на русском языке, прислан исследователем) (шифр не установлен)",
+   "years": "1844–1865",
+   "records": "крещения 100, браки 33, погребения 114",
+   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-D3HV-L?i=606&cc=4158550"
   }
  ],
  "alt": "Старинки Старынкі Starynki Starinki Starinkowska",
