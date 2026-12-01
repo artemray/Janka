@@ -182,7 +182,29 @@
    "srcYear": "1795",
    "leavesWord": null,
    "catCol": null,
-   "placeInfo": null
+   "placeInfo": null,
+   "senders": [
+    {
+     "name": "Мікіта Адашкевіч",
+     "uid": "82sZB2MnuzSyj7IuGIqGjh4Eigm1",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795–1858",
+      "be": "рэвізскія казкі 1795–1858",
+      "en": "revision lists of 1795–1858"
+     }
+    },
+    {
+     "name": "Illia D",
+     "uid": "FrUN5aWeCYcRa4fmPJcOj3ItW5j1",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795–1858",
+      "be": "рэвізскія казкі 1795–1858",
+      "en": "revision lists of 1795–1858"
+     }
+    }
+   ]
   },
   {
    "key": "per-1781-16-340",

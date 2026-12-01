@@ -1844,7 +1844,29 @@
    "srcYear": "1850",
    "leavesWord": null,
    "catCol": null,
-   "placeInfo": null
+   "placeInfo": null,
+   "senders": [
+    {
+     "name": "Мікіта Адашкевіч",
+     "uid": "82sZB2MnuzSyj7IuGIqGjh4Eigm1",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795–1858",
+      "be": "рэвізскія казкі 1795–1858",
+      "en": "revision lists of 1795–1858"
+     }
+    },
+    {
+     "name": "Illia D",
+     "uid": "FrUN5aWeCYcRa4fmPJcOj3ItW5j1",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795–1858",
+      "be": "рэвізскія казкі 1795–1858",
+      "en": "revision lists of 1795–1858"
+     }
+    }
+   ]
   },
   {
    "key": "cvs-rev-1858",
@@ -1976,7 +1998,29 @@
    "srcYear": "1858",
    "leavesWord": null,
    "catCol": null,
-   "placeInfo": null
+   "placeInfo": null,
+   "senders": [
+    {
+     "name": "Мікіта Адашкевіч",
+     "uid": "82sZB2MnuzSyj7IuGIqGjh4Eigm1",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795–1858",
+      "be": "рэвізскія казкі 1795–1858",
+      "en": "revision lists of 1795–1858"
+     }
+    },
+    {
+     "name": "Illia D",
+     "uid": "FrUN5aWeCYcRa4fmPJcOj3ItW5j1",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795–1858",
+      "be": "рэвізскія казкі 1795–1858",
+      "en": "revision lists of 1795–1858"
+     }
+    }
+   ]
   },
   {
    "key": "p572-1914",
@@ -2151,7 +2195,29 @@
    "srcYear": null,
    "leavesWord": null,
    "catCol": null,
-   "placeInfo": null
+   "placeInfo": null,
+   "senders": [
+    {
+     "name": "Мікіта Адашкевіч",
+     "uid": "82sZB2MnuzSyj7IuGIqGjh4Eigm1",
+     "sex": "m",
+     "what": {
+      "ru": "посемейные списки 1914",
+      "be": "пасямейныя спісы 1914",
+      "en": "family lists of 1914"
+     }
+    },
+    {
+     "name": "Illia D",
+     "uid": "FrUN5aWeCYcRa4fmPJcOj3ItW5j1",
+     "sex": "m",
+     "what": {
+      "ru": "посемейные списки 1914",
+      "be": "пасямейныя спісы 1914",
+      "en": "family lists of 1914"
+     }
+    }
+   ]
   }
  ],
  "parish": null
