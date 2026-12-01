@@ -313,7 +313,7 @@ function book(hist) {
 function draw(box, m) {
   const p = m.prices, need = p.month - m.balance;
   headCoins(m);
-  try { sessionStorage.setItem('janka-me-' + ctx.auth.currentUser.uid, JSON.stringify({ t: Date.now(), m })); } catch (e) {}
+  try { sessionStorage.setItem('janka-me-' + ctx.auth.currentUser.uid, JSON.stringify({ t: Date.now(), m })); if (m.rank) localStorage.setItem('janka-rank-' + ctx.auth.currentUser.uid, m.rank); } catch (e) {}
   document.dispatchEvent(new CustomEvent('janka-me', { detail: m }));
   box.innerHTML = `<section class="acct-card mem-acc wal" id="wallet">
     <div class="wal-head"><h2><img class="wal-bag" src="img/coins/kashalok.webp" alt="">${esc(S.title)}</h2>${m.rank === 'великий князь' || (m.lands && m.lands.length) ? `<a class="btn-line wal-adm" href="admin.html">${esc(L3('Управление владением', 'Кіраванне ўладаннем', 'Managing your lands'))}</a>` : ''}</div>

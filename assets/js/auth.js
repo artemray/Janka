@@ -108,7 +108,9 @@ async function init() {
    хранится вместе с сословием и остаётся после повышения, пока человек не выберет новую (в аккаунте — подсказка).
    Сословие ниже нынешнего (после понижения) не показывается — тогда костюм нынешнего сословия с тем же номером. */
 const AVA_N = 6, RK = { 'крестьянин': 'k', 'шляхтич': 's', 'державца': 's', 'староста': 'st', 'великий князь': 'gk' }, ORD = { k: 0, s: 1, st: 2, gk: 3 };
-const myRank = (u) => { try { const c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'); return (c && c.m && c.m.rank) || 'крестьянин'; } catch (e) { return 'крестьянин'; } };
+/* до ответа сервера — последнее известное сословие с этого устройства (localStorage), чтобы при первом открытии
+   не мелькала крестьянская картинка (01.12.2026) */
+const myRank = (u) => { try { const c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'); return (c && c.m && c.m.rank) || localStorage.getItem('janka-rank-' + u.uid) || 'крестьянин'; } catch (e) { return 'крестьянин'; } };
 function avaPick(u) {
   const m = /img\/ava\/([a-z]+)-([mf])(\d)\.webp/.exec(u.photoURL || '');
   if (m) return { rk: m[1] in ORD ? m[1] : 'k', sex: m[2], n: Math.min(+m[3], AVA_N) || 1, set: true };
