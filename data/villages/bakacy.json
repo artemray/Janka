@@ -1,0 +1,814 @@
+{
+ "id": "bakacy",
+ "name": {
+  "ru": "Бокачи",
+  "be": "Бакачы",
+  "en": "Bakačy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Бокачи Бакачы Bakačy Бакачи Багачи Bokacze",
+ "region": {
+  "ru": "Минский уезд, Минская губерния",
+  "be": "Мінскі павет, Мінская губерня",
+  "en": "Minsk district, Minsk governorate"
+ },
+ "docs": [
+  {
+   "key": "bak-rev-1795",
+   "type": "revision",
+   "sheet": "1tc09neZZpBSzEpwYh0sVY6JYhbMpq2MAY41pP45cBqk",
+   "title": {
+    "ru": "Ревизские сказки деревни Бокачи",
+    "be": "Рэвізскія казкі вёскі Бакачы",
+    "en": "Revision lists of Bakačy"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки 1795–1858 · Минский уезд",
+    "be": "Рэвізскія казкі 1795–1858 · Мінскі павет",
+    "en": "Revision lists 1795–1858 · Minsk district"
+   },
+   "description": {
+    "ru": "Ревизские сказки деревни Бокачи 1795, 1811, 1816, 1834, 1850 и 1858 годов (НИАБ, ф. 333, оп. 9): крестьяне деревни и дворовые имения Кривичи. В 1795 году деревня записана в Вилейском уезде, с 1811 года — в Минском. Дворовые в разные годы записаны при деревне Бокачи, при дворе или имении Кривичи. Ныне — деревня Бакачы Воложинского района. Индекс набран вручную; «?» и «(?)» — неуверенное чтение, записи даны как в сказках.",
+    "be": "Рэвізскія казкі вёскі Бакачы 1795, 1811, 1816, 1834, 1850 і 1858 гадоў (НГАБ, ф. 333, воп. 9): сяляне вёскі і дваровыя маёнтка Крывічы. У 1795 годзе вёска запісана ў Вілейскім павеце, з 1811 года — у Мінскім. Дваровыя ў розныя гады запісаны пры вёсцы Бакачы, пры двары або маёнтку Крывічы. Цяпер — вёска Бакачы Валожынскага раёна. Індэкс набраны ўручную; «?» і «(?)» — няўпэўненае чытанне, запісы пададзены як у казках.",
+    "en": "Revision lists of the village of Bakačy for 1795, 1811, 1816, 1834, 1850 and 1858 (NHAB, fond 333, inventory 9): peasants of the village and household servants of the Kryvičy estate. In 1795 the village is recorded in Vilejka district, from 1811 in Minsk district. The servants are listed in different years under the village of Bakačy or under the Kryvičy manor or estate. Today it is the village of Bakačy in Valožyn district. The index was typed by hand; “?” and “(?)” mark uncertain readings; records are given as in the lists."
+   },
+   "csv": {
+    "zhiteli": "data/docs/bak-rev/zhiteli.csv",
+    "itogi": "data/docs/bak-rev/itogi.csv",
+    "familii": "data/docs/bak-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 3 и 6",
+     "doc": "Ревизская сказка V ревизии (1795): деревня Бокачи, дворовые при деревне",
+     "years": "1795",
+     "leaves": "",
+     "records": "жители 47",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 195",
+     "doc": "Ревизская сказка VI ревизии (1811): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1811",
+     "leaves": "",
+     "records": "жители 39",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 102",
+     "doc": "Ревизская сказка VII ревизии (1816): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1816",
+     "leaves": "",
+     "records": "жители 57",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 280",
+     "doc": "Ревизская сказка VIII ревизии (1834): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1834",
+     "leaves": "",
+     "records": "жители 82",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 606",
+     "doc": "Ревизская сказка IX ревизии (1850): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1850",
+     "leaves": "",
+     "records": "жители 94",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 972",
+     "doc": "Ревизская сказка X ревизии (1858): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1858",
+     "leaves": "",
+     "records": "жители 82",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795–1858",
+      "be": "рэвізскія казкі 1795–1858",
+      "en": "revision lists 1795–1858"
+     }
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/bak-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/bak-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1795",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Бокачи"
+    ],
+    "main": [
+     "Бокачи"
+    ],
+    "year": "1795"
+   },
+   "findKeys": {
+    "mine": [
+     "Бокач",
+     "Бакач",
+     "Багач"
+    ],
+    "all": [
+     "Бокач"
+    ]
+   },
+   "siblings": [
+    "bakacy"
+   ],
+   "srcYear": "1795",
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null
+  },
+  {
+   "key": "bak-rev-1811",
+   "type": "revision",
+   "sheet": "1tc09neZZpBSzEpwYh0sVY6JYhbMpq2MAY41pP45cBqk",
+   "title": {
+    "ru": "Ревизские сказки деревни Бокачи",
+    "be": "Рэвізскія казкі вёскі Бакачы",
+    "en": "Revision lists of Bakačy"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки 1795–1858 · Минский уезд",
+    "be": "Рэвізскія казкі 1795–1858 · Мінскі павет",
+    "en": "Revision lists 1795–1858 · Minsk district"
+   },
+   "description": {
+    "ru": "Ревизские сказки деревни Бокачи 1795, 1811, 1816, 1834, 1850 и 1858 годов (НИАБ, ф. 333, оп. 9): крестьяне деревни и дворовые имения Кривичи. В 1795 году деревня записана в Вилейском уезде, с 1811 года — в Минском. Дворовые в разные годы записаны при деревне Бокачи, при дворе или имении Кривичи. Ныне — деревня Бакачы Воложинского района. Индекс набран вручную; «?» и «(?)» — неуверенное чтение, записи даны как в сказках.",
+    "be": "Рэвізскія казкі вёскі Бакачы 1795, 1811, 1816, 1834, 1850 і 1858 гадоў (НГАБ, ф. 333, воп. 9): сяляне вёскі і дваровыя маёнтка Крывічы. У 1795 годзе вёска запісана ў Вілейскім павеце, з 1811 года — у Мінскім. Дваровыя ў розныя гады запісаны пры вёсцы Бакачы, пры двары або маёнтку Крывічы. Цяпер — вёска Бакачы Валожынскага раёна. Індэкс набраны ўручную; «?» і «(?)» — няўпэўненае чытанне, запісы пададзены як у казках.",
+    "en": "Revision lists of the village of Bakačy for 1795, 1811, 1816, 1834, 1850 and 1858 (NHAB, fond 333, inventory 9): peasants of the village and household servants of the Kryvičy estate. In 1795 the village is recorded in Vilejka district, from 1811 in Minsk district. The servants are listed in different years under the village of Bakačy or under the Kryvičy manor or estate. Today it is the village of Bakačy in Valožyn district. The index was typed by hand; “?” and “(?)” mark uncertain readings; records are given as in the lists."
+   },
+   "csv": {
+    "zhiteli": "data/docs/bak-rev/zhiteli.csv",
+    "itogi": "data/docs/bak-rev/itogi.csv",
+    "familii": "data/docs/bak-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 3 и 6",
+     "doc": "Ревизская сказка V ревизии (1795): деревня Бокачи, дворовые при деревне",
+     "years": "1795",
+     "leaves": "",
+     "records": "жители 47",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 195",
+     "doc": "Ревизская сказка VI ревизии (1811): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1811",
+     "leaves": "",
+     "records": "жители 39",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 102",
+     "doc": "Ревизская сказка VII ревизии (1816): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1816",
+     "leaves": "",
+     "records": "жители 57",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 280",
+     "doc": "Ревизская сказка VIII ревизии (1834): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1834",
+     "leaves": "",
+     "records": "жители 82",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 606",
+     "doc": "Ревизская сказка IX ревизии (1850): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1850",
+     "leaves": "",
+     "records": "жители 94",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 972",
+     "doc": "Ревизская сказка X ревизии (1858): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1858",
+     "leaves": "",
+     "records": "жители 82",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795–1858",
+      "be": "рэвізскія казкі 1795–1858",
+      "en": "revision lists 1795–1858"
+     }
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/bak-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/bak-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1811",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Бокачи"
+    ],
+    "main": [
+     "Бокачи"
+    ],
+    "year": "1811"
+   },
+   "findKeys": {
+    "mine": [
+     "Бокач",
+     "Бакач",
+     "Багач"
+    ],
+    "all": [
+     "Бокач"
+    ]
+   },
+   "siblings": [
+    "bakacy"
+   ],
+   "srcYear": "1811",
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null
+  },
+  {
+   "key": "bak-rev-1816",
+   "type": "revision",
+   "sheet": "1tc09neZZpBSzEpwYh0sVY6JYhbMpq2MAY41pP45cBqk",
+   "title": {
+    "ru": "Ревизские сказки деревни Бокачи",
+    "be": "Рэвізскія казкі вёскі Бакачы",
+    "en": "Revision lists of Bakačy"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки 1795–1858 · Минский уезд",
+    "be": "Рэвізскія казкі 1795–1858 · Мінскі павет",
+    "en": "Revision lists 1795–1858 · Minsk district"
+   },
+   "description": {
+    "ru": "Ревизские сказки деревни Бокачи 1795, 1811, 1816, 1834, 1850 и 1858 годов (НИАБ, ф. 333, оп. 9): крестьяне деревни и дворовые имения Кривичи. В 1795 году деревня записана в Вилейском уезде, с 1811 года — в Минском. Дворовые в разные годы записаны при деревне Бокачи, при дворе или имении Кривичи. Ныне — деревня Бакачы Воложинского района. Индекс набран вручную; «?» и «(?)» — неуверенное чтение, записи даны как в сказках.",
+    "be": "Рэвізскія казкі вёскі Бакачы 1795, 1811, 1816, 1834, 1850 і 1858 гадоў (НГАБ, ф. 333, воп. 9): сяляне вёскі і дваровыя маёнтка Крывічы. У 1795 годзе вёска запісана ў Вілейскім павеце, з 1811 года — у Мінскім. Дваровыя ў розныя гады запісаны пры вёсцы Бакачы, пры двары або маёнтку Крывічы. Цяпер — вёска Бакачы Валожынскага раёна. Індэкс набраны ўручную; «?» і «(?)» — няўпэўненае чытанне, запісы пададзены як у казках.",
+    "en": "Revision lists of the village of Bakačy for 1795, 1811, 1816, 1834, 1850 and 1858 (NHAB, fond 333, inventory 9): peasants of the village and household servants of the Kryvičy estate. In 1795 the village is recorded in Vilejka district, from 1811 in Minsk district. The servants are listed in different years under the village of Bakačy or under the Kryvičy manor or estate. Today it is the village of Bakačy in Valožyn district. The index was typed by hand; “?” and “(?)” mark uncertain readings; records are given as in the lists."
+   },
+   "csv": {
+    "zhiteli": "data/docs/bak-rev/zhiteli.csv",
+    "itogi": "data/docs/bak-rev/itogi.csv",
+    "familii": "data/docs/bak-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 3 и 6",
+     "doc": "Ревизская сказка V ревизии (1795): деревня Бокачи, дворовые при деревне",
+     "years": "1795",
+     "leaves": "",
+     "records": "жители 47",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 195",
+     "doc": "Ревизская сказка VI ревизии (1811): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1811",
+     "leaves": "",
+     "records": "жители 39",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 102",
+     "doc": "Ревизская сказка VII ревизии (1816): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1816",
+     "leaves": "",
+     "records": "жители 57",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 280",
+     "doc": "Ревизская сказка VIII ревизии (1834): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1834",
+     "leaves": "",
+     "records": "жители 82",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 606",
+     "doc": "Ревизская сказка IX ревизии (1850): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1850",
+     "leaves": "",
+     "records": "жители 94",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 972",
+     "doc": "Ревизская сказка X ревизии (1858): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1858",
+     "leaves": "",
+     "records": "жители 82",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795–1858",
+      "be": "рэвізскія казкі 1795–1858",
+      "en": "revision lists 1795–1858"
+     }
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/bak-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/bak-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1816",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Бокачи"
+    ],
+    "main": [
+     "Бокачи"
+    ],
+    "year": "1816"
+   },
+   "findKeys": {
+    "mine": [
+     "Бокач",
+     "Бакач",
+     "Багач"
+    ],
+    "all": [
+     "Бокач"
+    ]
+   },
+   "siblings": [
+    "bakacy"
+   ],
+   "srcYear": "1816",
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null
+  },
+  {
+   "key": "bak-rev-1834",
+   "type": "revision",
+   "sheet": "1tc09neZZpBSzEpwYh0sVY6JYhbMpq2MAY41pP45cBqk",
+   "title": {
+    "ru": "Ревизские сказки деревни Бокачи",
+    "be": "Рэвізскія казкі вёскі Бакачы",
+    "en": "Revision lists of Bakačy"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки 1795–1858 · Минский уезд",
+    "be": "Рэвізскія казкі 1795–1858 · Мінскі павет",
+    "en": "Revision lists 1795–1858 · Minsk district"
+   },
+   "description": {
+    "ru": "Ревизские сказки деревни Бокачи 1795, 1811, 1816, 1834, 1850 и 1858 годов (НИАБ, ф. 333, оп. 9): крестьяне деревни и дворовые имения Кривичи. В 1795 году деревня записана в Вилейском уезде, с 1811 года — в Минском. Дворовые в разные годы записаны при деревне Бокачи, при дворе или имении Кривичи. Ныне — деревня Бакачы Воложинского района. Индекс набран вручную; «?» и «(?)» — неуверенное чтение, записи даны как в сказках.",
+    "be": "Рэвізскія казкі вёскі Бакачы 1795, 1811, 1816, 1834, 1850 і 1858 гадоў (НГАБ, ф. 333, воп. 9): сяляне вёскі і дваровыя маёнтка Крывічы. У 1795 годзе вёска запісана ў Вілейскім павеце, з 1811 года — у Мінскім. Дваровыя ў розныя гады запісаны пры вёсцы Бакачы, пры двары або маёнтку Крывічы. Цяпер — вёска Бакачы Валожынскага раёна. Індэкс набраны ўручную; «?» і «(?)» — няўпэўненае чытанне, запісы пададзены як у казках.",
+    "en": "Revision lists of the village of Bakačy for 1795, 1811, 1816, 1834, 1850 and 1858 (NHAB, fond 333, inventory 9): peasants of the village and household servants of the Kryvičy estate. In 1795 the village is recorded in Vilejka district, from 1811 in Minsk district. The servants are listed in different years under the village of Bakačy or under the Kryvičy manor or estate. Today it is the village of Bakačy in Valožyn district. The index was typed by hand; “?” and “(?)” mark uncertain readings; records are given as in the lists."
+   },
+   "csv": {
+    "zhiteli": "data/docs/bak-rev/zhiteli.csv",
+    "itogi": "data/docs/bak-rev/itogi.csv",
+    "familii": "data/docs/bak-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 3 и 6",
+     "doc": "Ревизская сказка V ревизии (1795): деревня Бокачи, дворовые при деревне",
+     "years": "1795",
+     "leaves": "",
+     "records": "жители 47",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 195",
+     "doc": "Ревизская сказка VI ревизии (1811): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1811",
+     "leaves": "",
+     "records": "жители 39",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 102",
+     "doc": "Ревизская сказка VII ревизии (1816): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1816",
+     "leaves": "",
+     "records": "жители 57",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 280",
+     "doc": "Ревизская сказка VIII ревизии (1834): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1834",
+     "leaves": "",
+     "records": "жители 82",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 606",
+     "doc": "Ревизская сказка IX ревизии (1850): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1850",
+     "leaves": "",
+     "records": "жители 94",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 972",
+     "doc": "Ревизская сказка X ревизии (1858): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1858",
+     "leaves": "",
+     "records": "жители 82",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795–1858",
+      "be": "рэвізскія казкі 1795–1858",
+      "en": "revision lists 1795–1858"
+     }
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/bak-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/bak-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1834",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Бокачи"
+    ],
+    "main": [
+     "Бокачи"
+    ],
+    "year": "1834"
+   },
+   "findKeys": {
+    "mine": [
+     "Бокач",
+     "Бакач",
+     "Багач"
+    ],
+    "all": [
+     "Бокач"
+    ]
+   },
+   "siblings": [
+    "bakacy"
+   ],
+   "srcYear": "1834",
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null
+  },
+  {
+   "key": "bak-rev-1850",
+   "type": "revision",
+   "sheet": "1tc09neZZpBSzEpwYh0sVY6JYhbMpq2MAY41pP45cBqk",
+   "title": {
+    "ru": "Ревизские сказки деревни Бокачи",
+    "be": "Рэвізскія казкі вёскі Бакачы",
+    "en": "Revision lists of Bakačy"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки 1795–1858 · Минский уезд",
+    "be": "Рэвізскія казкі 1795–1858 · Мінскі павет",
+    "en": "Revision lists 1795–1858 · Minsk district"
+   },
+   "description": {
+    "ru": "Ревизские сказки деревни Бокачи 1795, 1811, 1816, 1834, 1850 и 1858 годов (НИАБ, ф. 333, оп. 9): крестьяне деревни и дворовые имения Кривичи. В 1795 году деревня записана в Вилейском уезде, с 1811 года — в Минском. Дворовые в разные годы записаны при деревне Бокачи, при дворе или имении Кривичи. Ныне — деревня Бакачы Воложинского района. Индекс набран вручную; «?» и «(?)» — неуверенное чтение, записи даны как в сказках.",
+    "be": "Рэвізскія казкі вёскі Бакачы 1795, 1811, 1816, 1834, 1850 і 1858 гадоў (НГАБ, ф. 333, воп. 9): сяляне вёскі і дваровыя маёнтка Крывічы. У 1795 годзе вёска запісана ў Вілейскім павеце, з 1811 года — у Мінскім. Дваровыя ў розныя гады запісаны пры вёсцы Бакачы, пры двары або маёнтку Крывічы. Цяпер — вёска Бакачы Валожынскага раёна. Індэкс набраны ўручную; «?» і «(?)» — няўпэўненае чытанне, запісы пададзены як у казках.",
+    "en": "Revision lists of the village of Bakačy for 1795, 1811, 1816, 1834, 1850 and 1858 (NHAB, fond 333, inventory 9): peasants of the village and household servants of the Kryvičy estate. In 1795 the village is recorded in Vilejka district, from 1811 in Minsk district. The servants are listed in different years under the village of Bakačy or under the Kryvičy manor or estate. Today it is the village of Bakačy in Valožyn district. The index was typed by hand; “?” and “(?)” mark uncertain readings; records are given as in the lists."
+   },
+   "csv": {
+    "zhiteli": "data/docs/bak-rev/zhiteli.csv",
+    "itogi": "data/docs/bak-rev/itogi.csv",
+    "familii": "data/docs/bak-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 3 и 6",
+     "doc": "Ревизская сказка V ревизии (1795): деревня Бокачи, дворовые при деревне",
+     "years": "1795",
+     "leaves": "",
+     "records": "жители 47",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 195",
+     "doc": "Ревизская сказка VI ревизии (1811): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1811",
+     "leaves": "",
+     "records": "жители 39",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 102",
+     "doc": "Ревизская сказка VII ревизии (1816): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1816",
+     "leaves": "",
+     "records": "жители 57",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 280",
+     "doc": "Ревизская сказка VIII ревизии (1834): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1834",
+     "leaves": "",
+     "records": "жители 82",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 606",
+     "doc": "Ревизская сказка IX ревизии (1850): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1850",
+     "leaves": "",
+     "records": "жители 94",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 972",
+     "doc": "Ревизская сказка X ревизии (1858): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1858",
+     "leaves": "",
+     "records": "жители 82",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795–1858",
+      "be": "рэвізскія казкі 1795–1858",
+      "en": "revision lists 1795–1858"
+     }
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/bak-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/bak-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1850",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Бокачи"
+    ],
+    "main": [
+     "Бокачи"
+    ],
+    "year": "1850"
+   },
+   "findKeys": {
+    "mine": [
+     "Бокач",
+     "Бакач",
+     "Багач"
+    ],
+    "all": [
+     "Бокач"
+    ]
+   },
+   "siblings": [
+    "bakacy"
+   ],
+   "srcYear": "1850",
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null
+  },
+  {
+   "key": "bak-rev-1858",
+   "type": "revision",
+   "sheet": "1tc09neZZpBSzEpwYh0sVY6JYhbMpq2MAY41pP45cBqk",
+   "title": {
+    "ru": "Ревизские сказки деревни Бокачи",
+    "be": "Рэвізскія казкі вёскі Бакачы",
+    "en": "Revision lists of Bakačy"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки 1795–1858 · Минский уезд",
+    "be": "Рэвізскія казкі 1795–1858 · Мінскі павет",
+    "en": "Revision lists 1795–1858 · Minsk district"
+   },
+   "description": {
+    "ru": "Ревизские сказки деревни Бокачи 1795, 1811, 1816, 1834, 1850 и 1858 годов (НИАБ, ф. 333, оп. 9): крестьяне деревни и дворовые имения Кривичи. В 1795 году деревня записана в Вилейском уезде, с 1811 года — в Минском. Дворовые в разные годы записаны при деревне Бокачи, при дворе или имении Кривичи. Ныне — деревня Бакачы Воложинского района. Индекс набран вручную; «?» и «(?)» — неуверенное чтение, записи даны как в сказках.",
+    "be": "Рэвізскія казкі вёскі Бакачы 1795, 1811, 1816, 1834, 1850 і 1858 гадоў (НГАБ, ф. 333, воп. 9): сяляне вёскі і дваровыя маёнтка Крывічы. У 1795 годзе вёска запісана ў Вілейскім павеце, з 1811 года — у Мінскім. Дваровыя ў розныя гады запісаны пры вёсцы Бакачы, пры двары або маёнтку Крывічы. Цяпер — вёска Бакачы Валожынскага раёна. Індэкс набраны ўручную; «?» і «(?)» — няўпэўненае чытанне, запісы пададзены як у казках.",
+    "en": "Revision lists of the village of Bakačy for 1795, 1811, 1816, 1834, 1850 and 1858 (NHAB, fond 333, inventory 9): peasants of the village and household servants of the Kryvičy estate. In 1795 the village is recorded in Vilejka district, from 1811 in Minsk district. The servants are listed in different years under the village of Bakačy or under the Kryvičy manor or estate. Today it is the village of Bakačy in Valožyn district. The index was typed by hand; “?” and “(?)” mark uncertain readings; records are given as in the lists."
+   },
+   "csv": {
+    "zhiteli": "data/docs/bak-rev/zhiteli.csv",
+    "itogi": "data/docs/bak-rev/itogi.csv",
+    "familii": "data/docs/bak-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 3 и 6",
+     "doc": "Ревизская сказка V ревизии (1795): деревня Бокачи, дворовые при деревне",
+     "years": "1795",
+     "leaves": "",
+     "records": "жители 47",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 195",
+     "doc": "Ревизская сказка VI ревизии (1811): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1811",
+     "leaves": "",
+     "records": "жители 39",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 102",
+     "doc": "Ревизская сказка VII ревизии (1816): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1816",
+     "leaves": "",
+     "records": "жители 57",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 280",
+     "doc": "Ревизская сказка VIII ревизии (1834): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1834",
+     "leaves": "",
+     "records": "жители 82",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 606",
+     "doc": "Ревизская сказка IX ревизии (1850): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1850",
+     "leaves": "",
+     "records": "жители 94",
+     "link": ""
+    },
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 972",
+     "doc": "Ревизская сказка X ревизии (1858): деревня Бокачи, дворовые имения Кривичи",
+     "years": "1858",
+     "leaves": "",
+     "records": "жители 82",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795–1858",
+      "be": "рэвізскія казкі 1795–1858",
+      "en": "revision lists 1795–1858"
+     }
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/bak-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/bak-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1858",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Бокачи"
+    ],
+    "main": [
+     "Бокачи"
+    ],
+    "year": "1858"
+   },
+   "findKeys": {
+    "mine": [
+     "Бокач",
+     "Бакач",
+     "Багач"
+    ],
+    "all": [
+     "Бокач"
+    ]
+   },
+   "siblings": [
+    "bakacy"
+   ],
+   "srcYear": "1858",
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ]
+}

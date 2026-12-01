@@ -108,6 +108,12 @@ const fmtD = (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString(LANG === '
 let ctx;
 async function api(action, extra) {
   const u = ctx.auth.currentUser;
+  /* деревня OSM (o:<id>) при первом действии получает адрес сайта v:<латинка> (решение автора 01.12.2026) */
+  if (extra && action !== 'osmPlace' && action !== 'osmAdd' && typeof siteTarget === 'function') {
+    extra = Object.assign({}, extra);
+    if (/^o:\d+$/.test(extra.target || '')) extra.target = await siteTarget(extra.target);
+    if (Array.isArray(extra.lands)) extra.lands = await Promise.all(extra.lands.map((x) => siteTarget(x)));
+  }
   const r = await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(Object.assign({ action, token: await u.getIdToken() }, extra || {})) });
   return r.json();
 }
@@ -257,7 +263,7 @@ let NAMES_OK = false;
 async function loadNames(lands) {
   if (!NAMES_OK) try {
     const U = await loadUezd(); Object.entries(U.u).forEach(([k, n]) => { NAMES['u:' + k] = n; }); Object.entries(U.w || {}).forEach(([k, n]) => { NAMES['w:' + k] = n; });
-    const [p, v] = await Promise.all(['data/places.json', 'data/villages.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => r.json())));
+    const [p, v] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json')]);
     p.forEach((x) => { NAMES['p:' + x.id] = x.name; }); v.forEach((x) => { NAMES['v:' + x.id] = x.name; });
     NAMES_OK = true;
   } catch (e) {}

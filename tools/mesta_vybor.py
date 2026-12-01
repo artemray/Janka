@@ -35,17 +35,19 @@ names = {}
 for v, n in site:
     if v.get('lat') is None: continue
     for s in (n.get('ru'), n.get('be')):
-        if s: names.setdefault(s.lower(), []).append((v['lat'], v['lng']))
+        if s: names.setdefault(s.lower(), []).append((v['lat'], v['lng'], v['id']))
 P = []
 def rd(r):
     la, lo = float(r['lat']), float(r['lon'])
     if r['addr:district']: return fix(r['addr:district']), fix(r['addr:region'])
     k = near(la, lo); return (k[2], k[3]) if k else ('', '')
+S = {}
 for r in OSM:
     ru = r['name:ru'] or r['name']; be = r['name:be'] or r['name']
     if not ru or not be: continue
     la, lo = float(r['lat']), float(r['lon'])
-    if any(dist(la, lo, a, b) < 2 for s in {ru.lower(), be.lower()} for a, b in names.get(s, [])): continue
+    same = [i for s in {ru.lower(), be.lower()} for a, b, i in names.get(s, []) if dist(la, lo, a, b) < 2]
+    if same: S[r['osm_id']] = same[0]; continue   # узел OSM стал местом сайта: o:<id> → v:<место> (владения, воспоминания, старые ссылки)
     d, o = rd(r)
     alt = ' '.join(dict.fromkeys(x for x in (r['old_name:ru'], r['old_name:be'], r['old_name'], r['alt_name:ru'], r['alt_name:be'], r['alt_name'], r['name:pl']) if x and x not in (ru, be)))
     P.append([int(r['osm_id']), ru, be, round(la, 4), round(lo, 4), idx(DI, d), idx(OB, o), KIND.get(r['place'], '')] + ([alt] if alt else []))
@@ -58,6 +60,6 @@ ru_d = lambda b: (RU.get(b.replace(' раён', ''), b.replace(' раён', ''))
 OBL = {'Брэсцкая вобласць': 'Брестская область', 'Віцебская вобласць': 'Витебская область', 'Гомельская вобласць': 'Гомельская область',
        'Гродзенская вобласць': 'Гродненская область', 'Магілёўская вобласць': 'Могилёвская область', 'Мінская вобласць': 'Минская область'}
 ru_o = lambda b: OBL.get(b, b)
-out = {'d': [[ru_d(x), x] for x in DI], 'o': [[ru_o(x), x] for x in OB], 'p': P}
+out = {'d': [[ru_d(x), x] for x in DI], 'o': [[ru_o(x), x] for x in OB], 'p': P, 's': S}
 json.dump(out, open(R + 'data/mesta-vybor.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('mesta-vybor:', len(P), 'мест,', len(DI), 'районов')

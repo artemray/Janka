@@ -442,7 +442,7 @@
       let n = 0;
       want.forEach((k) => {
         const e = by[k], ed = o.places[k] || {}; if (!e && ed.lat == null) return;
-        if (villages.some((v) => v.oid === k.slice(2))) return;
+        if (villages.some((v) => v.oid === k.slice(2) || v.osmId === k.slice(2))) return;
         const be = ed.be || (e && (e[2] || e[1])) || '', ru = ed.ru || (e && e[1]) || be, kk = K[e && e[7]] || ['деревня', 'вёска', 'village'];
         villages.push({ id: 'o' + k.slice(2), oid: k.slice(2), name: { ru, be, en: ed.en || latBe(be) }, kind: { ru: kk[0], be: kk[1], en: kk[2] },
           lat: ed.lat != null ? ed.lat : e[3], lng: ed.lng != null ? ed.lng : e[4], revisions: [], page: true, manual: true, osm: true, alt: [ru, be].join(' ') });

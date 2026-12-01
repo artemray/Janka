@@ -28,7 +28,7 @@ const fmtD = (iso) => (iso ? new Date(iso + 'T12:00:00Z').toLocaleDateString(LAN
 const NAMES = {};
 async function loadNames() {
   try {
-    const [p, v] = await Promise.all(['data/places.json', 'data/villages.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => r.json())));
+    const [p, v] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json')]);
     p.forEach((x) => { NAMES['p:' + x.id] = x.name; }); v.forEach((x) => { NAMES['v:' + x.id] = x.name; });
   } catch (e) {}
 }

@@ -110,6 +110,13 @@ function targetId() {
   const q = new URLSearchParams(location.search);
   return q.get('p') ? 'p:' + q.get('p') : q.get('v') ? 'v:' + q.get('v') : q.get('o') ? 'o:' + q.get('o') : '';
 }
+/* у места, бывшего деревней OSM, воспоминания могли быть записаны на o:<id> — показываем и их (01.12.2026) */
+async function aliasesOf(target) {
+  const out = [target], m = /^v:([a-z0-9-]+)$/.exec(target); if (!m) return out;
+  try { const np = typeof newPlacesSoon === 'function' ? await newPlacesSoon() : {}; if (np[m[1]] && np[m[1]].osm) out.push('o:' + np[m[1]].osm); } catch (e) {}
+  if (out.length === 1) try { const v = await (await fetch(`data/villages/${m[1]}.json`)).json(); if (v.osmId) out.push('o:' + v.osmId); } catch (e) {}
+  return out;
+}
 async function placeSection() {
   const target = targetId(); if (!target) return;
   sec.hidden = false;
@@ -117,7 +124,7 @@ async function placeSection() {
     <p class="mem-lead">${esc(S.lead)}</p><div class="mem-form" hidden></div><div class="mem-list"></div>`;
   const list = sec.querySelector('.mem-list');
   try {
-    const snap = await F.getDocs(F.query(F.collection(db, 'stories'), F.where('target', '==', target), F.where('status', 'in', ['published', 'verified'])));
+    const snap = await F.getDocs(F.query(F.collection(db, 'stories'), F.where('target', 'in', await aliasesOf(target)), F.where('status', 'in', ['published', 'verified'])));
     const items = snap.docs.map((d) => d.data()).sort(byDate);
     list.innerHTML = items.length ? items.map(card).join('') : `<p class="mem-none">${esc(S.none)}</p>`;
     list.querySelectorAll('.mem-more').forEach((b) => b.addEventListener('click', () => { b.closest('.mem-card').classList.add('open'); b.remove(); }));
@@ -129,7 +136,7 @@ async function villageMode() {
   const target = targetId();
   const JF = window.JankaFinds = window.JankaFinds || { mem: [] };
   try {
-    const snap = await F.getDocs(F.query(F.collection(db, 'stories'), F.where('target', '==', target), F.where('status', 'in', ['published', 'verified'])));
+    const snap = await F.getDocs(F.query(F.collection(db, 'stories'), F.where('target', 'in', await aliasesOf(target)), F.where('status', 'in', ['published', 'verified'])));
     JF.mem = snap.docs.map((d) => ({ ...d.data(), mem: true })).sort(byDate);
     if (JF.redraw) JF.redraw();
   } catch (e) {}
@@ -188,6 +195,7 @@ async function formInto(box, target, onCancel, tname) {
     const btn = f.querySelector('.al-main'); btn.disabled = true;
     try {
       const h1 = document.querySelector('h1');
+      if (/^o:\d+$/.test(target) && typeof siteTarget === 'function') target = await siteTarget(target);   /* деревня OSM → адрес сайта v: (01.12.2026) */
       await F.addDoc(F.collection(db, 'stories'), {
         target, targetName: tname || { [LANG]: h1 ? h1.textContent.trim() : '' }, title: f.title.value.trim(), text,
         authorUid: u.uid, authorName: f.anon.checked ? '' : (u.displayName || '').slice(0, 80),
@@ -195,6 +203,7 @@ async function formInto(box, target, onCancel, tname) {
       });
       if (/^o:\d+$/.test(target) && window.JankaApi) window.JankaApi('osmAdd', { target }).then(() => { try { sessionStorage.removeItem('janka-owners5'); } catch (e) {} }).catch(() => null);   /* место OSM — на карту */
       box.innerHTML = `<p class="al-msg ok">${esc(tname ? S.thanksAcc : own ? S.thanksDed : S.thanks)}</p>`;
+      if (/^v:/.test(target) && new URLSearchParams(location.search).get('o')) setTimeout(() => location.replace(targetHref(target)), 1500);   /* страница OSM → страница нового места */
       if (tname && acc) accountSections(u);
     } catch (e) { msg.textContent = S.err; btn.disabled = false; }
   });

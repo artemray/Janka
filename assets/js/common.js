@@ -156,7 +156,46 @@ function parseCSV(text) {
 /* форма слова для числа: [1, 2–4, 5+] */
 const plural = (n, f) => { const a = n % 100, b = n % 10; return a > 10 && a < 20 ? f[2] : b === 1 ? f[0] : b > 1 && b < 5 ? f[1] : f[2]; };
 const bust = (url) => url + (url.includes('?') ? '&' : '?') + 'r=' + Math.floor(Date.now() / 60000);
-async function loadJSON(url) { const r = await fetch(bust(url), { cache: 'no-cache' }); if (!r.ok) throw new Error(url); return r.json(); }
+async function loadJSON(url) {
+  const r = await fetch(bust(url), { cache: 'no-cache' }); if (!r.ok) throw new Error(url);
+  const j = await r.json();
+  if (url === 'data/villages.json' && Array.isArray(j)) { try { addNewPlaces(j, await newPlacesSoon()); } catch (e) {} }   /* + новые места из OSM (лист «Новые места») */
+  return j;
+}
+/* ---------- новые места из OSM (решение автора 01.12.2026) ----------
+   Деревня OpenStreetMap (o:<id>) при первом действии (заявка, владение, воспоминание, правка) получает адрес сайта v:<латинка>
+   (Apps Script osmPlace, лист «Новые места»); до выкладки такие места приходят с owners (newp) и добавляются в список мест. */
+async function newPlacesSoon() {
+  for (let i = 0; i < 30 && !window.JANKA_EDITS; i++) await new Promise((r) => setTimeout(r, 50));
+  const O = await Promise.race([loadOwners(), new Promise((r) => setTimeout(() => r(null), 2500))]);
+  return (O && O.newp) || {};
+}
+function addNewPlaces(list, newp) {
+  Object.entries(newp || {}).forEach(([id, n]) => {
+    if (list.some((v) => v.id === id)) return;
+    const be = n.be || n.ru || id;
+    list.push({ id, name: { ru: n.ru || be, be, en: n.en || latBe(be) }, kind: { ru: 'деревня', be: 'вёска', en: 'village' }, lat: n.lat, lng: n.lng,
+      parish: null, revisions: [], page: true, manual: true, fresh: true, osmId: n.osm, alt: [n.ru, be].join(' ') });
+  });
+  return list;
+}
+const slugOf = (s) => latBe(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+/* o:<id> → v:<адрес>: уже ставший местом сайта, уже получивший адрес или новый (просим сервер); при ошибке — прежний o: */
+async function siteTarget(t) {
+  const m = /^o:(\d+)$/.exec(String(t || '')); if (!m) return t;
+  const id = m[1];
+  await osmNames([t]); if (OSM_SITE[id]) return 'v:' + OSM_SITE[id];
+  const newp = await newPlacesSoon(), had = Object.keys(newp).find((k) => newp[k].osm === id); if (had) return 'v:' + had;
+  const n = (await osmNames([t]))[t]; if (!n || !window.JankaApi) return t;
+  let slug = slugOf(n.be || n.ru), taken = new Set();
+  try { (await loadJSON('data/mesta-vybor.json')).p.forEach((e) => { if (typeof e[0] === 'string') taken.add(e[0].slice(2)); }); } catch (e) {}
+  if (taken.has(slug) && n.d) slug += '-' + slugOf(n.d[1].replace(/ раён$/, ''));
+  try {
+    const r = await window.JankaApi('osmPlace', { target: t, slug, ru: n.ru, be: n.be, en: n.en, lat: n.lat, lng: n.lng });
+    if (r && r.ok && r.target) { try { sessionStorage.removeItem('janka-owners5'); } catch (e) {} ownersP = null; return r.target; }
+  } catch (e) {}
+  return t;
+}
 /* адрес страницы владения или места письма: p: — храм, v: — место сайта, o: — населённый пункт OSM, которого ещё нет на карте
    (решение автора 30.11.2026: шляхтича можно сделать дедичем и такого места — как в воспоминаниях из аккаунта) */
 /* кто прислал индекс (решение автора 30.11.2026): «Индекс прислал: Имя · ✉ написать» — чтобы можно было уточнить детали.
@@ -173,16 +212,21 @@ function senderLine(senders) {
 }
 function targetHref(t) {
   const id = encodeURIComponent(String(t || '').slice(2));
+  if (t[0] === 'o' && OSM_SITE[String(t).slice(2)]) return `derevnja.html?v=${encodeURIComponent(OSM_SITE[String(t).slice(2)])}`;   /* узел OSM уже стал местом сайта */
   return t[0] === 'p' ? `prihod.html?p=${id}` : t[0] === 'v' ? `derevnja.html?v=${id}` : t[0] === 'o' ? `derevnja.html?o=${id}` : '';
 }
 /* названия мест OSM (o:<id>) из data/mesta-vybor.json — файл грузится, только если такие места есть: {'o:<id>': {ru, be, en, d}} */
 let OSM_NAMES = null;
+/* узлы OSM, ставшие местами сайта (tools/mesta_vybor.py → поле s): {osm id: id места} — владение o:<id> показывается как это место (с 01.12.2026) */
+const OSM_SITE = {};
 async function osmNames(keys) {
   const need = (keys || []).filter((k) => k && k[0] === 'o');
   if (!need.length) return {};
   OSM_NAMES = OSM_NAMES || loadJSON('data/mesta-vybor.json').then((X) => {
     const m = {};
-    X.p.forEach((e) => { if (typeof e[0] === 'number') { const be = e[2] || e[1]; m['o:' + e[0]] = { ru: e[1] || be, be, en: latBe(be), d: X.d[e[5]] }; } });
+    const sv = {};
+    X.p.forEach((e) => { if (typeof e[0] === 'number') { const be = e[2] || e[1]; m['o:' + e[0]] = { ru: e[1] || be, be, en: latBe(be), d: X.d[e[5]], lat: e[3], lng: e[4] }; } else sv[e[0]] = e; });
+    Object.entries(X.s || {}).forEach(([o, id]) => { const e = sv['v:' + id]; OSM_SITE[o] = id; if (e) m['o:' + o] = { ru: e[1], be: e[2] || e[1], en: latBe(e[2] || e[1]), site: id }; });
     return m;
   }).catch(() => ({}));
   const m = await OSM_NAMES;
@@ -420,7 +464,7 @@ function loadOwners(fresh) {
     if (!fresh) { try { const c = JSON.parse(sessionStorage.getItem('janka-owners5') || 'null'); if (c && Date.now() - c.t < 60000) return c.o; } catch (e) {} }
     const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"owners"}' })).json();
     if (!r || !r.ok) return null;
-    const o = { owners: r.owners || {}, kal: r.kal || {}, people: r.people || {}, places: r.places || {}, gk: r.gk || '', osm: r.osm || [] };
+    const o = { owners: r.owners || {}, kal: r.kal || {}, people: r.people || {}, places: r.places || {}, gk: r.gk || '', osm: r.osm || [], newp: r.newp || {} };
     try { sessionStorage.setItem('janka-owners5', JSON.stringify({ t: Date.now(), o })); } catch (e) {}
     return o;
   })().catch(() => null));

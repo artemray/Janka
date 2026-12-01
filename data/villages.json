@@ -40759,5 +40759,90 @@
    "be": "Мінскі павет, Мінская губерня",
    "en": "Minsk district, Minsk governorate"
   }
+ },
+ {
+  "id": "bakacy",
+  "name": {
+   "ru": "Бокачи",
+   "be": "Бакачы",
+   "en": "Bakačy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.025612,
+  "lng": 26.96397,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "bak-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 47,
+    "households": 7,
+    "m": 22,
+    "f": 25
+   },
+   {
+    "key": "bak-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 39,
+    "households": 7,
+    "m": 39,
+    "f": 0
+   },
+   {
+    "key": "bak-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 57,
+    "households": 7,
+    "m": 32,
+    "f": 25
+   },
+   {
+    "key": "bak-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 82,
+    "households": 7,
+    "m": 45,
+    "f": 37
+   },
+   {
+    "key": "bak-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 94,
+    "households": 7,
+    "m": 50,
+    "f": 44
+   },
+   {
+    "key": "bak-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 82,
+    "households": 7,
+    "m": 43,
+    "f": 39
+   }
+  ],
+  "page": true,
+  "alt": "Бокачи Бакачы Bakačy Бакачи Багачи Bokacze",
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
  }
 ]

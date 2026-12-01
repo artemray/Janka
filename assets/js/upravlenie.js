@@ -5,6 +5,7 @@ let ctx;
 const box = document.getElementById('adm'), msg = document.getElementById('adm-msg');
 const money = (g) => (window.JankaMoney ? window.JankaMoney(g, 1) : g + ' гр.');
 async function api(action, extra) {
+  if (extra && Array.isArray(extra.lands)) extra = Object.assign({}, extra, { lands: await Promise.all(extra.lands.map((x) => siteTarget(x))) });   /* o: → v: (01.12.2026) */
   const r = await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
     body: JSON.stringify(Object.assign({ action, token: await ctx.auth.currentUser.getIdToken() }, extra || {})) });
   return r.json();
@@ -12,10 +13,10 @@ async function api(action, extra) {
 const fmtD = (iso) => (iso ? new Date(iso + 'T12:00:00Z').toLocaleDateString('ru-RU', { day: '2-digit', month: '2-digit', year: '2-digit' }) : '');
 /* названия храмов и мест для владений дедичей */
 let NAMES = {}, UZ = { u: {}, m: {} };
-async function loadNames() {
-  if (Object.keys(NAMES).length) return;
+async function loadNames(again) {
+  if (Object.keys(NAMES).length && !again) return;
   try {
-    const [p, v] = await Promise.all(['data/places.json', 'data/villages.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => r.json())));
+    const [p, v] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json')]);
     p.forEach((x) => { NAMES['p:' + x.id] = (x.name.ru || '') + ' (храм)'; });
     v.filter((x) => x.page !== false).forEach((x) => { NAMES['v:' + x.id] = x.name.ru || x.id; });
     UZ = await loadUezd(); Object.entries(UZ.u).forEach(([k, n]) => { NAMES['u:' + k] = n.ru; }); Object.entries(UZ.w || {}).forEach(([k, n]) => { const u = UZ.u[n.uezd]; NAMES['w:' + k] = n.ru + (u ? ' (' + u.ru.replace(' уезд', '') + ')' : ''); });
@@ -26,10 +27,12 @@ let CLAIMS = [];   /* заявки на владение (решение авт�
 const landLink = (t) => t[0] === 'u' || t[0] === 'w' ? `<b>${esc(landName(t))}</b>` : `<a href="${targetHref(t)}" target="_blank" rel="noopener">${esc(landName(t))}</a>`;
 /* дедичем можно сделать и в населённом пункте, которого ещё нет на карте сайта (решение автора 30.11.2026):
    владение o:<id узла OSM>, как у воспоминаний из аккаунта; список — data/mesta-vybor.json (грузится при первом наборе) */
-const osmLabel = (n) => n.ru + (n.d ? ', ' + n.d[0] : '') + ' — нет на карте';
+/* с 01.12.2026 (решение автора): такие места сами выходят на карту (osmList скрипта), поэтому «— нет на карте» не пишем;
+   в владениях — просто название, как у мест сайта; в подсказках выбора — с районом, чтобы различать одноимённые */
+const osmLabel = (n) => n.ru + (n.d ? ', ' + n.d[0] : '');
 async function osmFill(people) {
   const m = await osmNames((people || []).flatMap((p) => p.lands || []).concat(CLAIMS.map((c) => c.target)));
-  Object.entries(m).forEach(([k, n]) => { NAMES[k] = osmLabel(n); });
+  Object.entries(m).forEach(([k, n]) => { NAMES[k] = n.ru; });
 }
 let OSMI = null;
 async function osmIndex() {
@@ -68,6 +71,13 @@ const ST = ['новая', 'внести', 'сомнительно', 'внесе�
       }
       if (!d.ok) { msg.textContent = 'Не удалось загрузить данные (' + d.err + ').'; return; }
       CLAIMS = d.claims || []; await osmFill(d.people); msg.textContent = ''; draw(d); syncDedichy(d.people);
+      /* старые владения o:<узел OSM> → адрес сайта v:<латинка> (решение автора 01.12.2026); один раз, пока такие есть */
+      let r = d;
+      for (const p of (d.people || []).filter((x) => (x.lands || []).some((t) => /^o:\d+$/.test(t)))) {
+        const x = await api('setLands', { uid: p.uid, lands: p.lands });
+        if (x && x.ok) r = x;
+      }
+      if (r !== d) { CLAIMS = r.claims || []; await loadNames(true); await osmFill(r.people); draw(r); syncDedichy(r.people); }
     } catch (e) { msg.textContent = 'Не удалось загрузить данные. Попробуйте обновить страницу.'; }
   });
 })();
