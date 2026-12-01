@@ -339,6 +339,23 @@
     const many = ys.length > 6, shown = many ? [...ys.slice(0, 3).map(one), '<span class="y gap">…</span>', ...ys.slice(-2).map(one)] : ys.map(one);
     return `<span class="revs-t">${esc(t('revTitle'))}${revs.length > 1 ? ` · <span title="${esc(ys.join(', '))}">${esc(dels(revs.length))}</span>` : ''}</span><div class="ylist">${shown.join('')}</div>`;
   }
+  /* дедич деревни, державца волости и староста уезда — строкой под «деревня» (решение автора 01.12.2026; раньше в карточке не показывали).
+     Данные — owners() (кэш вкладки), волость и уезд — с живым составом волостей (loadUezd). Подсказки и карточки — на странице места. */
+  function holdersLine(card, tg) {
+    if (!window.JANKA_EDITS) return;
+    Promise.all([loadOwners(), loadUezd()]).then(([o, U]) => {
+      const el = card.querySelector('.holders'); if (!o || !el || !el.isConnected) return;
+      const wt = (U.mw || {})[tg] ? 'w:' + U.mw[tg] : '', ut = U.m[tg] ? 'u:' + U.m[tg] : '';
+      const who = [['d', o.owners[tg]], ['w', wt && o.owners[wt]], ['u', ut && o.owners[ut]]].filter(([, uid]) => uid && o.people[uid]);
+      if (!who.length) return;
+      const lab = (k, P) => (k === 'd' ? dedName(P.sex) : k === 'w' ? L3('Державца', 'Дзяржаўца', 'Dzierżawca') : L3('Староста', 'Стараста', 'Starosta'));
+      const by = []; who.forEach(([k, uid]) => { const x = by.find((y) => y.uid === uid); if (x) x.k.push(k); else by.push({ uid, k: [k] }); });   /* один человек — одна подпись: «Дедич и державца» */
+      const and = L3(' и ', ' і ', ' and ');
+      el.innerHTML = by.map(({ uid, k }) => { const P = o.people[uid], ls = k.map((x) => lab(x, P));
+        return `<span>${esc(ls.map((x, i) => (i ? x.toLowerCase() : x)).join(and))}: <b>${esc(P.name)}</b></span>`; }).join('<span class="sep"> · </span>');
+      el.title = el.textContent; el.hidden = false;
+    }).catch(() => {});
+  }
   function renderVillage(v) {
     const card = document.getElementById('card');
     card.classList.remove('has-icon');
@@ -363,13 +380,14 @@
     const stats = last ? `<dl class="stats vst">${(lstStat ? [['hh', last.households], ['recsW', last.n]] : [['hh', last.households], ['men', last.m], ['women', last.f]]).map(([k, n]) => `<div><dt>${esc(t(k))}</dt><dd>${n == null ? '—' : Number(n).toLocaleString('ru-RU')}</dd></div>`).join('')}</dl>
       <span class="byrev">${esc((last.kind === 'inv' ? t('byInv') : last.kind === 'list' ? t('byList') : t('byRev')).replace('%', last.year))}</span>` : '';
     card.innerHTML = `
-      <div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="15" height="15"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(pick(v.name))}</h2><span class="church">${esc(pick(v.kind))}${parish ? ` · ${esc(t('parishWord'))}: <a href="#" data-goto="${esc(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</span>${walk}</div>
+      <div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="15" height="15"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(pick(v.name))}</h2><span class="church">${esc(pick(v.kind))}${parish ? ` · ${esc(t('parishWord'))}: <a href="#" data-goto="${esc(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</span><span class="holders" hidden></span>${walk}</div>
       <div class="revs">${yearsLine(revs)}</div>
       ${stats}
       ${v.owner && !vf ? `<span class="owner">${esc(t('owner').replace('%', v.owner.year))}: ${esc(pick(v.owner))}</span>` : ''}
       ${vf ? quoteHTML(vf, vfs.length).replace('class="quote"', 'class="quote vq"') : ''}
       ${v.demo ? `<span class="demo">${esc(t('demo'))}</span>` : ''}
       ${v.page ? `<a class="btn-line" href="${v.oid ? `derevnja.html?o=${encodeURIComponent(v.oid)}` : `derevnja.html?v=${encodeURIComponent(v.id)}`}">${esc(t('openVillage'))}</a>` : `<span class="btn-line off">${esc(t('pageSoon'))}</span>`}`;
+    holdersLine(card, v.oid ? 'o:' + v.oid : 'v:' + v.id);
     /* много отметок документов — факт не помещается: убираем его, кнопка «Место и документы» важнее */
     const vq = card.querySelector('.quote.vq'), btn = card.querySelector('.btn-line'), over = () => !!btn && btn.getBoundingClientRect().bottom > card.getBoundingClientRect().bottom - 2;
     if (vq && over()) { vq.classList.add('q2'); if (over()) { vq.classList.add('q1'); if (over()) vq.remove(); } }   /* 3 → 2 → 1 строка, иначе без факта */
