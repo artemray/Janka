@@ -231,6 +231,80 @@ ${dedCard(uid, P)}</span></span>`;
     if (window.JankaWrite) window.JankaWrite(uid, o.people[uid].name); else if (window.JankaLogin) window.JankaLogin(); }));
 })();
 
+/* «Назначить» на странице деревни или храма (решение автора 02.12.2026): великий князь — везде, староста — в своём уезде.
+   Деревне — дедич (один), храму — калятары (несколько). Сервер: action appointInfo / appoint (как раздел «Назначения в уезде»). */
+(async function () {
+  const q = new URLSearchParams(location.search), t = /prihod\.html/.test(location.pathname) && q.get('p') ? 'p:' + q.get('p') : /derevnja\.html/.test(location.pathname) && q.get('v') ? 'v:' + q.get('v') : /derevnja\.html/.test(location.pathname) && q.get('o') ? 'o:' + q.get('o') : '';
+  if (!t || !window.JANKA_EDITS) return;
+  const c = await window.JankaReady; if (!c) return;
+  const ready = (m) => {
+    if (!m || !c.auth.currentUser) return;
+    loadUezd().then((U) => {
+      const ut = U.m[t] ? 'u:' + U.m[t] : '';
+      if (!(m.rank === 'великий князь' || (m.rank === 'староста' && ut && (m.lands || []).indexOf(ut) >= 0))) return;
+      appointBtn(t);
+    });
+  };
+  document.addEventListener('janka-me', (e) => ready(e.detail), { once: true });
+  c.A.onAuthStateChanged(c.auth, (u) => { if (!u) return; try { const x = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'); if (x && x.m) ready(x.m); } catch (e) {} });
+})();
+const AP = {
+  btnV: L3('Назначить дедича', 'Прызначыць дзедзіча', 'Appoint a dziedzic'), btnP: L3('Назначить калятара', 'Прызначыць калятара', 'Appoint a kolator'),
+  now: L3('Сейчас', 'Цяпер', 'Now'), none: L3('никого', 'нікога', 'no one'), who: L3('Человек', 'Чалавек', 'Person'),
+  ph: L3('начните вводить имя', 'пачніце ўводзіць імя', 'start typing a name'), go: L3('Назначить', 'Прызначыць', 'Appoint'), rm: L3('снять', 'зняць', 'remove'),
+  lead: L3('Список — люди, которые заходили на сайт. Крестьянин станет шляхтичем.', 'Спіс — людзі, якія заходзілі на сайт. Селянін стане шляхціцам.', 'The list shows people who have signed in to the site. A peasant becomes a nobleman.'),
+  pick: L3('Выберите человека из списка.', 'Абярыце чалавека са спісу.', 'Choose a person from the list.'), done: L3('Готово.', 'Гатова.', 'Done.'),
+  err: { taken: L3('у деревни уже есть дедич', 'у вёскі ўжо ёсць дзедзіч', 'the village already has a dziedzic'), rank: L3('этому человеку здесь назначить нельзя', 'гэтаму чалавеку тут прызначыць нельга', 'this person cannot be appointed here'),
+    notmine: L3('это место не в вашем уезде', 'гэтае месца не ў вашым павеце', 'this place is not in your district'), x: L3('не вышло, попробуйте ещё раз', 'не атрымалася, паспрабуйце яшчэ раз', 'that did not work, please try again') },
+};
+function appointBtn(t) {
+  const go = async () => {
+    for (let i = 0; i < 50 && !document.querySelector('#hero h1'); i++) await new Promise((r) => setTimeout(r, 200));
+    const h = document.querySelector('#hero h1'); if (!h || h.parentNode.querySelector('.appoint-btn')) return;
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'linkbtn claim-btn appoint-btn'; b.textContent = t[0] === 'p' ? AP.btnP : AP.btnV;
+    b.addEventListener('click', () => appointDialog(t));
+    const after = h.parentNode.querySelector('.docs-btn') || h.parentNode.querySelector('.claim-btn') || h.parentNode.querySelector('.mesto-btn');
+    if (after) after.insertAdjacentElement('afterend', b); else h.parentNode.appendChild(b);
+  };
+  go();
+}
+async function appointDialog(t) {
+  if (!ctx) ctx = await window.JankaReady;
+  let d = document.getElementById('appoint-dlg');
+  if (!d) { d = document.createElement('dialog'); d.id = 'appoint-dlg'; d.className = 'acct-dlg mem-dlg'; document.body.appendChild(d); }
+  const title = (t[0] === 'p' ? AP.btnP : AP.btnV) + ': ' + (((document.querySelector('#hero h1') || {}).textContent || '').trim());
+  d.innerHTML = `<button type="button" class="al-x" aria-label="×">×</button><h2>${esc(title)}</h2><p class="mem-none">…</p>`;
+  d.querySelector('.al-x').onclick = () => d.close();
+  d.showModal();
+  let A = null; const key = await siteTarget(t);
+  const draw = (msg) => {
+    const held = A.people.filter((p) => p.lands.indexOf(key) >= 0);
+    d.innerHTML = `<button type="button" class="al-x" aria-label="×">×</button><h2>${esc(title)}</h2>
+      <p class="mem-lead">${esc(AP.now)}: ${held.length ? held.map((p) => `<span class="adm-land">${esc(p.name)} <button type="button" title="${esc(AP.rm)}" data-rm="${esc(p.uid)}">×</button></span>`).join(' ') : esc(AP.none)}</p>
+      <form class="mem-form ap-one"><label>${esc(AP.who)}<input list="ap-one-people" name="who" required autocomplete="off" placeholder="${esc(AP.ph)}"></label>
+        <datalist id="ap-one-people">${A.people.filter((p) => held.indexOf(p) < 0).map((p) => `<option value="${esc(p.name)} · ${esc(p.uid)}">${esc(rankName(p.rank, p.sex))}</option>`).join('')}</datalist>
+        <p class="mem-none">${esc(AP.lead)}</p><p class="mem-none ap-msg" aria-live="polite">${esc(msg || '')}</p>
+        <div class="mem-btns"><button type="submit" class="al-main">${esc(AP.go)}</button></div></form>`;
+    d.querySelector('.al-x').onclick = () => d.close();
+    const f = d.querySelector('form'), m = d.querySelector('.ap-msg');
+    const run = async (body, el) => {
+      if (el) el.disabled = true; m.textContent = '…';
+      let r; try { r = await window.JankaApi('appoint', Object.assign({ land: key }, body)); } catch (e) { r = { ok: false, err: 'x' }; }
+      if (r && r.ok) { A = r; try { sessionStorage.removeItem('janka-owners6'); } catch (e) {} d.dataset.changed = 1; draw(AP.done); return; }
+      if (el) el.disabled = false; m.textContent = (AP.err[r && r.err] || AP.err.x) + (r && r.who ? ' (' + r.who + ')' : '');
+    };
+    f.onsubmit = (e) => { e.preventDefault(); const uid = (/·\s*(\S+)\s*$/.exec(f.who.value) || [])[1];
+      if (!uid || !A.people.some((p) => p.uid === uid)) { m.textContent = AP.pick; return; }
+      run({ uid, op: 'add' }, f.querySelector('[type=submit]')); };
+    d.querySelectorAll('[data-rm]').forEach((x) => x.onclick = () => run({ uid: x.dataset.rm, op: 'remove' }, x));
+  };
+  try { A = await window.JankaApi('appointInfo'); } catch (e) { A = null; }
+  if (!A || !A.ok) { d.querySelector('.mem-none').textContent = AP.err.x; return; }
+  A.people.sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+  draw('');
+  d.addEventListener('close', () => { if (d.dataset.changed) { delete d.dataset.changed; location.reload(); } }, { once: true });   /* новое имя в строке «Дедич: …» */
+}
+
 (async function () {
   if (!window.JANKA_EDITS) return;
   ctx = await window.JankaReady;
