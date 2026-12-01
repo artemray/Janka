@@ -229,7 +229,7 @@ function owners() {
   return res;
 }
 /* ---------- рейтинг для страницы «Статут» (01.12.2026, замысел автора) ----------
-   Три первых места: больше всего внесённых правок, больше всего разных строк (записей), самый богатый (баланс).
+   Первые места: самый богатый (баланс), больше всего новых записей (строки присланных документов, data/vnesli.json сайта), больше всего внесённых правок; rows — разные исправленные записи (на сайте пока не показывается).
    Наружу — только имя (первое слово), сословие, пол и владения, без чисел. Великий князь (составитель) не участвует; кто отказался (лист «Люди», колонка I «Без рейтинга») — тоже.
    Кэш 10 минут. */
 function rating() {
@@ -242,10 +242,14 @@ function rating() {
   const ed = {}, uniq = {};
   rows('Правки').forEach((r) => { const uid = String(r[11]); if (!people[uid] || String(r[1]).trim() !== 'внесено') return;
     ed[uid] = (ed[uid] || 0) + 1; (uniq[uid] = uniq[uid] || {})[[r[5], r[4], r[3]].join('|')] = 1; });
+  /* новые записи — строки внесённых документов, которые человек прислал (сайт считает tools/vnesli.py → data/vnesli.json) */
+  let vn = {};
+  try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/data/vnesli.json', { muteHttpExceptions: true }); if (r.getResponseCode() === 200) vn = JSON.parse(r.getContentText()) || {}; } catch (e) {}
   const best = (score) => { let top = '', v = 0; Object.keys(people).forEach((uid) => { const x = score(uid); if (x > v) { v = x; top = uid; } }); return top ? Object.assign({ uid: top }, people[top]) : null; };
   const res = { ok: true,
     edits: best((uid) => ed[uid] || 0),
     rows: best((uid) => Object.keys(uniq[uid] || {}).length),
+    fresh: best((uid) => vn[uid] || 0),
     rich: best((uid) => { try { return wallet(uid).balance; } catch (e) { return 0; } }) };
   try { c.put('rating1', JSON.stringify(res), 600); } catch (e) {}
   return res;

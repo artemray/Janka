@@ -155,7 +155,7 @@
     const set = { rec, ch: places.length, pl: villages.length };
     document.querySelectorAll('#r-nums [data-k]').forEach((b) => { b.textContent = fmt(set[b.dataset.k]); });
   }).catch(() => { const n = document.getElementById('r-nums'); if (n) n.hidden = true; });
-  /* «Первые в Янке» (замысел автора 01.12.2026): больше всего правок, больше всего разных строк, самый богатый —
+  /* «Первые в Янке» (замысел автора 01.12.2026): самый богатый, больше всего новых записей (строки присланных документов), больше всего правок —
      без чисел, человек в полном статусе. Сервер: action rating (имя — первое слово; великий князь не участвует). */
   const andJoin = (a) => (a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + L3(' и ', ' і ', ' and ') + a[a.length - 1]);
   async function landNames(lands) {
@@ -177,7 +177,7 @@
     return parts.join('; ');
   };
   const AV = { 'крестьянин': 'k', 'шляхтич': 's', 'державца': 's', 'староста': 'st' };
-  const CAT = [['edits', L3('Больше всего правок', 'Больш за ўсё правак', 'Most corrections')], ['rows', L3('Больше всего исправленных записей', 'Больш за ўсё выпраўленых запісаў', 'Most records corrected')], ['rich', L3('Самый богатый', 'Самы багаты', 'The wealthiest')]];
+  const CAT = [['rich', L3('Самый богатый', 'Самы багаты', 'The wealthiest')], ['fresh', L3('Больше всего новых записей', 'Больш за ўсё новых запісаў', 'Most new records')], ['edits', L3('Больше всего правок', 'Больш за ўсё правак', 'Most corrections')]];   /* порядок — решение автора 01.12.2026 */
   async function loadRating() {
     const box = document.getElementById('r-top'); if (!box) return;
     try {
