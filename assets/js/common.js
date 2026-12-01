@@ -1,7 +1,7 @@
 /* Янка | Janka — общие функции: языки, шапка, поиск с опечатками, CSV */
 const I18N = {
   ru: {
-    slogan: 'История, открытая каждому', map: 'Карта', search: 'Поиск по записям', mail: 'Почта', rules: 'Правила', parishes: 'Приходы', about: 'Об исследовании',
+    slogan: 'История, открытая каждому', map: 'Карта', search: 'Поиск по записям', mail: 'Почта', rules: 'Как это устроено', parishes: 'Приходы', about: 'Об исследовании',
     period: 'Годы', legendOnly: 'Показать только эти', legendAll: 'Показать все', periodAll: 'Все годы', periodFrom: 'С года', periodTo: 'По год', introN: 'На данный момент всего % #.', recForms: ['запись', 'записи', 'записей'], intro: 'Метрические книги, инвентари, ревизские сказки и другие документы Беларуси XVIII–XX веков.',
     searchPh: 'Фамилия, деревня или приход — можно с ошибкой',
     homePh: 'Деревня, храм или фамилия — можно с ошибкой',
@@ -26,7 +26,7 @@ const I18N = {
     parish: 'Приход', type: 'Тип', date: 'Дата', person: 'Запись', loading: 'Загрузка…'
   },
   be: {
-    slogan: 'Гісторыя, адкрытая кожнаму', map: 'Мапа', search: 'Пошук па запісах', mail: 'Пошта', rules: 'Правілы', parishes: 'Парафіі', about: 'Пра даследаванне',
+    slogan: 'Гісторыя, адкрытая кожнаму', map: 'Мапа', search: 'Пошук па запісах', mail: 'Пошта', rules: 'Як гэта ўладкавана', parishes: 'Парафіі', about: 'Пра даследаванне',
     period: 'Гады', legendOnly: 'Паказаць толькі гэтыя', legendAll: 'Паказаць усе', periodAll: 'Усе гады', periodFrom: 'З года', periodTo: 'Па год', introN: 'На дадзены момант усяго % #.', recForms: ['запіс', 'запісы', 'запісаў'], intro: 'Метрычныя кнігі, інвентары, рэвізскія казкі і іншыя дакументы Беларусі XVIII–XX стагоддзяў.',
     searchPh: 'Прозвішча, вёска або парафія — можна з памылкай',
     homePh: 'Вёска, храм або прозвішча — можна з памылкай',
@@ -51,7 +51,7 @@ const I18N = {
     parish: 'Парафія', type: 'Тып', date: 'Дата', person: 'Запіс', loading: 'Загрузка…'
   },
   en: {
-    slogan: 'History open to everyone', map: 'Map', search: 'Search records', mail: 'Mail', rules: 'Rules', parishes: 'Parishes', about: 'About',
+    slogan: 'History open to everyone', map: 'Map', search: 'Search records', mail: 'Mail', rules: 'How it works', parishes: 'Parishes', about: 'About',
     period: 'Years', legendOnly: 'Show only these', legendAll: 'Show all', periodAll: 'All years', periodFrom: 'From year', periodTo: 'To year', introN: 'So far, % # in total.', recForms: ['record', 'records', 'records'], intro: 'Parish registers, estate inventories, revision lists and other records from Belarus, 18th–20th centuries.',
     searchPh: 'Surname, village or parish — typos are fine',
     homePh: 'Village, church or surname — typos are fine',

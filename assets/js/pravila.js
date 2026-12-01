@@ -7,7 +7,7 @@
   const SOON = { share: true, check: true, appoint: true, kal20: true, derzChurch: true, kalName: true, empty: true, ai: true };
   const soon = (k) => (SOON[k] ? ` <span class="r-soon">${esc(L3('скоро', 'хутка', 'coming soon'))}</span>` : '');
   const coin = (n) => `<img class="r-coin" src="img/coins/grosz.webp" alt="" width="18" height="18">`.repeat(n || 1);
-  document.title = L3('Правила', 'Правілы', 'Rules') + ' — Янка | Janka';
+  document.title = t('rules') + ' — Янка | Janka';
 
   /* сословия: ava — картинка, land — что держит, free — где правит без проверки, n — 1 грош с каждых n чужих правок,
      pct — доля от дел на его земле, more — что ещё может */
@@ -59,7 +59,7 @@
   const tick = '<span class="r-tick" aria-hidden="true">✓</span>';
   const el = document.getElementById('rules');
   el.insertAdjacentHTML('beforeend', `
-  <h1 class="r-h1">${esc(L3('Правила', 'Правілы', 'Rules'))}</h1>
+  <h1 class="r-h1">${esc(t('rules'))}</h1>
   <p class="r-lead">${esc(L3('Как устроены сословия: кто что может делать на сайте и за что начисляются гроши.', 'Як уладкаваныя саслоўі: хто што можа рабіць на сайце і за што налічваюцца грошы.', 'How the estates work: who can do what on the site and what earns grosze.'))}</p>
 
   <section class="r-sec">
