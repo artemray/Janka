@@ -43454,5 +43454,56 @@
    "be": "Барысаўскі павет, Мінская губерня",
    "en": "Barysaŭ district, Minsk governorate"
   }
+ },
+ {
+  "id": "dubrova-kotava",
+  "name": {
+   "ru": "Дуброва",
+   "be": "Дуброва",
+   "en": "Dubrova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Дуброва Dubrova Котово Котава Сураж",
+  "manual": true,
+  "region": {
+   "ru": "Котовский сельсовет, Суражский район, Витебский округ (1926)",
+   "be": "Котаўскі сельсавет, Суражскі раён, Віцебская акруга (1926)",
+   "en": "Kotava village council, Suraž district, Viciebsk okrug (1926)"
+  }
+ },
+ {
+  "id": "vuhly-rahacou",
+  "name": {
+   "ru": "Углы",
+   "be": "Вуглы",
+   "en": "Vuhly"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.8951,
+  "lng": 30.3791,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Углы Вуглы Uhły Vuhly Городец",
+  "manual": true,
+  "region": {
+   "ru": "Угловский сельсовет, Городецкая волость, Рогачёвский уезд (1923)",
+   "be": "Вуглаўскі сельсавет, Гарадзецкая воласць, Рагачоўскі павет (1923)",
+   "en": "Vuhly village council, Haradziec volost, Rahačoŭ district (1923)"
+  },
+  "osmId": "243044354"
  }
 ]

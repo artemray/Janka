@@ -1,0 +1,112 @@
+{
+ "id": "dubrova-kotava",
+ "name": {
+  "ru": "Дуброва",
+  "be": "Дуброва",
+  "en": "Dubrova"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Дуброва Dubrova Котово Котава Сураж",
+ "docs": [
+  {
+   "key": "sd1926",
+   "type": "list",
+   "kind": "list",
+   "sheet": "",
+   "local": true,
+   "tab": {
+    "ru": "Домохозяева",
+    "be": "Гаспадары",
+    "en": "Householders"
+   },
+   "tabShort": {
+    "ru": "дом.",
+    "be": "гасп.",
+    "en": "hh."
+   },
+   "title": {
+    "ru": "Список домохозяев (перепись 1926)",
+    "be": "Спіс гаспадароў (перапіс 1926)",
+    "en": "List of householders (1926 census)"
+   },
+   "year": "1926",
+   "filter": {
+    "col": "Место (id)",
+    "vals": [
+     "dubrova-kotava"
+    ]
+   },
+   "cols": [
+    {
+     "ru": "Фамилия",
+     "be": "Прозвішча",
+     "en": "Surname"
+    },
+    {
+     "ru": "Имя и отчество",
+     "be": "Імя і імя па бацьку",
+     "en": "Name and patronymic"
+    },
+    {
+     "ru": "Народность и листки (муж., жен., всего)",
+     "be": "Народнасць і лісткі (муж., жан., усяго)",
+     "en": "Nationality and census sheets (male, female, total)"
+    },
+    {
+     "ru": "Дело",
+     "be": "Справа",
+     "en": "File"
+    }
+   ],
+   "description": {
+    "ru": "Всесоюзная перепись населения 1926 года, «Список домохозяев» (в документе — Дуброва (Котовский с/с, Суражский р-н)): домохозяин (как в бланке), народность и число личных листков, составленных на членов хозяйства, — мужского, женского и обоего пола. 24 хозяйств, 136 человек по листкам. Индекс набран вручную; записи как в источнике.",
+    "be": "Усесаюзны перапіс насельніцтва 1926 года, «Спіс гаспадароў» (у дакуменце — Дуброва (Котовский с/с, Суражский р-н)): гаспадар (як у бланку), народнасць і колькасць асабовых лісткоў, складзеных на членаў гаспадаркі, — мужчынскага, жаночага і абодвух полаў. 24 гаспадарак, 136 чалавек паводле лісткоў. Індэкс набраны ўручную; запісы як у крыніцы.",
+    "en": "1926 All-Union census, “List of householders” (Дуброва (Котовский с/с, Суражский р-н) in the document): head of household (as on the form), nationality and the number of personal census sheets filled in for the household — male, female and total. 24 households, 136 people by the sheets. The index was typed by hand; entries are as in the source."
+   },
+   "households": 24,
+   "csv": {
+    "zhiteli": "data/docs/sd1926/zhiteli.csv"
+   },
+   "sources": [
+    {
+     "code": "НАРБ, ф. 30, оп. 2, д. 6204",
+     "doc": "Перепись 1926 г., список домохозяев: Дуброва (Котовский с/с, Суражский р-н)",
+     "years": "1926",
+     "leaves": "",
+     "records": "хозяйств 24",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "CSV",
+     "href": "data/docs/sd1926/zhiteli.csv"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Yahor Taranau",
+     "uid": "sMcoDNE9aKTDy6QZGtvxY2fAico1",
+     "sex": "m",
+     "what": {
+      "ru": "список домохозяев 1926",
+      "be": "спіс гаспадароў 1926",
+      "en": "list of householders, 1926"
+     }
+    }
+   ]
+  }
+ ],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Котовский сельсовет, Суражский район, Витебский округ (1926)",
+  "be": "Котаўскі сельсавет, Суражскі раён, Віцебская акруга (1926)",
+  "en": "Kotava village council, Suraž district, Viciebsk okrug (1926)"
+ }
+}

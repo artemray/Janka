@@ -11544,6 +11544,51 @@
    "lng": null,
    "parish": "piarsai-kasciol",
    "alt": "Думнище Думнішчэ Dumnišče"
+  },
+  {
+   "id": "dubrova-kotava",
+   "name": {
+    "ru": "Дуброва",
+    "be": "Дуброва",
+    "en": "Dubrova"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Котовский сельсовет, Суражский район, Витебский округ (1926)",
+    "be": "Котаўскі сельсавет, Суражскі раён, Віцебская акруга (1926)",
+    "en": "Kotava village council, Suraž district, Viciebsk okrug (1926)"
+   },
+   "lat": null,
+   "lng": null,
+   "parish": null,
+   "alt": "Дуброва Dubrova Котово Котава Сураж"
+  },
+  {
+   "id": "vuhly-rahacou",
+   "name": {
+    "ru": "Углы",
+    "be": "Вуглы",
+    "en": "Vuhly"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Угловский сельсовет, Городецкая волость, Рогачёвский уезд (1923)",
+    "be": "Вуглаўскі сельсавет, Гарадзецкая воласць, Рагачоўскі павет (1923)",
+    "en": "Vuhly village council, Haradziec volost, Rahačoŭ district (1923)"
+   },
+   "lat": 52.8951,
+   "lng": 30.3791,
+   "parish": null,
+   "alt": "Углы Вуглы Uhły Vuhly Городец",
+   "osmId": "243044354"
   }
  ]
 }
