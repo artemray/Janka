@@ -1,0 +1,23 @@
+{
+ "id": "miendzilejeva",
+ "name": {
+  "ru": "Мендзилеева",
+  "be": "Мендзилеева",
+  "en": "Miendzilejeva"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Мендзилеева Miendzilejeva Фольварок Мендзилев Фольварок Менцишев",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

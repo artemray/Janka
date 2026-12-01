@@ -1,0 +1,23 @@
+{
+ "id": "viendziez",
+ "name": {
+  "ru": "Вендеж",
+  "be": "Вендзеж",
+  "en": "Viendziež"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Вендеж Вендзеж Viendziež Венцежъ Фольвар. Венцеть",
+ "docs": [],
+ "lat": 53.55397,
+ "lng": 28.079,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

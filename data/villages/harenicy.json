@@ -1,0 +1,23 @@
+{
+ "id": "harenicy",
+ "name": {
+  "ru": "Гореничи",
+  "be": "Гарэнічы",
+  "en": "Hareničy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Гореничи Гарэнічы Hareničy Горечицы Деревня",
+ "docs": [],
+ "lat": 53.774559,
+ "lng": 29.003481,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "unuchau",
+ "name": {
+  "ru": "Унухов",
+  "be": "Унухаў",
+  "en": "Unuchaŭ"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Унухов Унухаў Unuchaŭ Упухало Упухало Урочище",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "zatyssa",
+ "name": {
+  "ru": "Затишье",
+  "be": "Затышша",
+  "en": "Zatyšša"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Затишье Затышша Zatyšša Новики или Зацише Новики или Зацише ф[ольварок]",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

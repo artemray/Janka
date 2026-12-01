@@ -1,0 +1,23 @@
+{
+ "id": "sutyn",
+ "name": {
+  "ru": "Сутин",
+  "be": "Сутын",
+  "en": "Sutyn"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Сутин Сутын Sutyn Суцинъ Сутин Околица",
+ "docs": [],
+ "lat": 53.301281,
+ "lng": 28.231001,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

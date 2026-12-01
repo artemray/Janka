@@ -1,0 +1,23 @@
+{
+ "id": "baravaja-blon",
+ "name": {
+  "ru": "Боровая",
+  "be": "Баравая",
+  "en": "Baravaja"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Боровая Баравая Baravaja Боровая Слобода Околица Боровая Слобода",
+ "docs": [],
+ "lat": 53.497025,
+ "lng": 28.23913,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

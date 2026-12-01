@@ -1,0 +1,23 @@
+{
+ "id": "zariecje-ili-smilovicskij-bieriensk",
+ "name": {
+  "ru": "Заречье или Смиловичский Береньск",
+  "be": "Заречье или Смиловичский Береньск",
+  "en": "Zariečje ili Smiłovičskij Bierieńsk"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Заречье или Смиловичский Береньск Zariečje ili Smiłovičskij Bierieńsk Заречье или Смиловичский Перешек",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

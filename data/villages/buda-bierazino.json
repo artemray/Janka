@@ -1,0 +1,23 @@
+{
+ "id": "buda-bierazino",
+ "name": {
+  "ru": "Буда",
+  "be": "Буда",
+  "en": "Buda"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Буда Buda Буда Фольварок",
+ "docs": [],
+ "lat": 53.68057,
+ "lng": 29.16038,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

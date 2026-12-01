@@ -1,0 +1,23 @@
+{
+ "id": "visniouka",
+ "name": {
+  "ru": "Вишнёвка",
+  "be": "Вішнёўка",
+  "en": "Višnioŭka"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Вишнёвка Вішнёўка Višnioŭka Кострынь Двор Кострынь",
+ "docs": [],
+ "lat": 53.597958,
+ "lng": 28.041502,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

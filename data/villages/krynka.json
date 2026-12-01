@@ -1,0 +1,23 @@
+{
+ "id": "krynka",
+ "name": {
+  "ru": "Кринка",
+  "be": "Крынка",
+  "en": "Krynka"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Кринка Крынка Krynka Кричка Кричка Фольварок",
+ "docs": [],
+ "lat": 53.219744,
+ "lng": 28.386771,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

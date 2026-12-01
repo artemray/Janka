@@ -1,0 +1,23 @@
+{
+ "id": "novyja-zialonki",
+ "name": {
+  "ru": "Новые Зеленки",
+  "be": "Новыя Зялёнкі",
+  "en": "Novyja Zialonki"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Новые Зеленки Новыя Зялёнкі Novyja Zialonki Зеленки Фольварок Зеленки",
+ "docs": [],
+ "lat": 53.833552,
+ "lng": 28.340941,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

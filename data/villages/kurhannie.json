@@ -1,0 +1,23 @@
+{
+ "id": "kurhannie",
+ "name": {
+  "ru": "Курганье",
+  "be": "Курганне",
+  "en": "Kurhannie"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Курганье Курганне Kurhannie Курганы Курганы Фольварок",
+ "docs": [],
+ "lat": 53.68658,
+ "lng": 28.80263,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

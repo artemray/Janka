@@ -1,0 +1,23 @@
+{
+ "id": "troscinka",
+ "name": {
+  "ru": "Трощинка",
+  "be": "Трощинка",
+  "en": "Troščinka"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Трощинка Troščinka Троцынка фольварк",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

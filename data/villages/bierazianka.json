@@ -1,0 +1,23 @@
+{
+ "id": "bierazianka",
+ "name": {
+  "ru": "Березянка",
+  "be": "Беразянка",
+  "en": "Bierazianka"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Березянка Беразянка Bierazianka Застенок Березянка",
+ "docs": [],
+ "lat": 53.466717,
+ "lng": 28.3014,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

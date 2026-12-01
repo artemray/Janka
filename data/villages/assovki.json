@@ -1,0 +1,23 @@
+{
+ "id": "assovki",
+ "name": {
+  "ru": "Ассовки",
+  "be": "Ассовки",
+  "en": "Assovki"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Ассовки Assovki Урочище Ахховки",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

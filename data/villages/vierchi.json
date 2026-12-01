@@ -1,0 +1,23 @@
+{
+ "id": "vierchi",
+ "name": {
+  "ru": "Верхи",
+  "be": "Верхи",
+  "en": "Vierchi"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Верхи Vierchi Урочище Верхи",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "majouka",
+ "name": {
+  "ru": "Маёвка",
+  "be": "Маёўка",
+  "en": "Majoŭka"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Маёвка Маёўка Majoŭka Пуцков Пуцков фольварк",
+ "docs": [],
+ "lat": 53.602542,
+ "lng": 29.031243,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

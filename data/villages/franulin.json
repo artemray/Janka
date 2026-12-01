@@ -1,0 +1,23 @@
+{
+ "id": "franulin",
+ "name": {
+  "ru": "Франулин",
+  "be": "Франулін",
+  "en": "Franulin"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Франулин Франулін Franulin Фольвар. Франулин",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

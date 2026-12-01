@@ -1,0 +1,23 @@
+{
+ "id": "hryva",
+ "name": {
+  "ru": "Грива",
+  "be": "Грыва",
+  "en": "Hryva"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Грива Грыва Hryva Деревня Прыва",
+ "docs": [],
+ "lat": 53.802806,
+ "lng": 28.097902,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

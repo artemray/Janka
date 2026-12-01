@@ -1,0 +1,23 @@
+{
+ "id": "zacissa-cervien",
+ "name": {
+  "ru": "Затишье",
+  "be": "Зацішша",
+  "en": "Zacišša"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Затишье Зацішша Zacišša Запполе Фольварок Затисье",
+ "docs": [],
+ "lat": 53.54908,
+ "lng": 28.210831,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

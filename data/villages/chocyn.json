@@ -1,0 +1,23 @@
+{
+ "id": "chocyn",
+ "name": {
+  "ru": "Хочин",
+  "be": "Хочын",
+  "en": "Chočyn"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Хочин Хочын Chočyn Укочь Застенок Ухочь",
+ "docs": [],
+ "lat": 53.636129,
+ "lng": 28.142193,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

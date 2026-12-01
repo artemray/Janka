@@ -1,0 +1,23 @@
+{
+ "id": "tapol",
+ "name": {
+  "ru": "Тополь",
+  "be": "Таполь",
+  "en": "Tapol"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Тополь Таполь Tapol Перевоз Перевоз Двор",
+ "docs": [],
+ "lat": 53.681862,
+ "lng": 28.94923,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "kuten",
+ "name": {
+  "ru": "Кутень",
+  "be": "Кутэнь",
+  "en": "Kuteń"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Кутень Кутэнь Kuteń Куцень Урочище Куцень",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "bazyna",
+ "name": {
+  "ru": "Божино",
+  "be": "Бажына",
+  "en": "Bažyna"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Божино Бажына Bažyna Божин Божин Двор",
+ "docs": [],
+ "lat": 53.723999,
+ "lng": 28.949579,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "slabada-bierazino",
+ "name": {
+  "ru": "Слобода",
+  "be": "Слабада",
+  "en": "Słabada"
+ },
+ "kind": {
+  "ru": "слобода",
+  "be": "слабада",
+  "en": "sloboda"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Слобода Слабада Słabada Березинская Слобода Березинская",
+ "docs": [],
+ "lat": 53.847511,
+ "lng": 29.016609,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

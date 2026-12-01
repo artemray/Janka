@@ -1,0 +1,23 @@
+{
+ "id": "hizhajlava",
+ "name": {
+  "ru": "Гижгайлово",
+  "be": "Гіжгайлава",
+  "en": "Hižhajłava"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Гижгайлово Гіжгайлава Hižhajłava Гейжгайлов Гайнгалов Околица",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

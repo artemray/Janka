@@ -1,0 +1,23 @@
+{
+ "id": "asova",
+ "name": {
+  "ru": "Осово",
+  "be": "Асова",
+  "en": "Asova"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Осово Асова Asova Оссов Двор Оссов",
+ "docs": [],
+ "lat": 53.46711,
+ "lng": 28.2292,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

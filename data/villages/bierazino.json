@@ -1,0 +1,23 @@
+{
+ "id": "bierazino",
+ "name": {
+  "ru": "Березино",
+  "be": "Беразіно",
+  "en": "Bierazino"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Березино Беразіно Bierazino Березина М. Березина",
+ "docs": [],
+ "lat": 53.834671,
+ "lng": 28.993817,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

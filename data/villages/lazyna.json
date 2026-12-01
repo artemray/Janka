@@ -1,0 +1,23 @@
+{
+ "id": "lazyna",
+ "name": {
+  "ru": "Ляжино",
+  "be": "Ляжына",
+  "en": "Lažyna"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Ляжино Ляжына Lažyna Ляжин Ляжин Застенок",
+ "docs": [],
+ "lat": 53.89747,
+ "lng": 28.79723,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

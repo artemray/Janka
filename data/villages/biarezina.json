@@ -1,0 +1,23 @@
+{
+ "id": "biarezina",
+ "name": {
+  "ru": "Березино",
+  "be": "Бярэзіна",
+  "en": "Biarezina"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Березино Бярэзіна Biarezina Березинский Двор Березинский",
+ "docs": [],
+ "lat": 53.834671,
+ "lng": 28.993817,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

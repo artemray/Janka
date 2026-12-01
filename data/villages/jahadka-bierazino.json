@@ -1,0 +1,23 @@
+{
+ "id": "jahadka-bierazino",
+ "name": {
+  "ru": "Ягодка",
+  "be": "Ягадка",
+  "en": "Jahadka"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Ягодка Ягадка Jahadka Ягодка Фольварок",
+ "docs": [],
+ "lat": 53.811806,
+ "lng": 29.39716,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

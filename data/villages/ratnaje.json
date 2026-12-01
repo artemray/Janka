@@ -1,0 +1,23 @@
+{
+ "id": "ratnaje",
+ "name": {
+  "ru": "Ратное",
+  "be": "Ратнае",
+  "en": "Ratnaje"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Ратное Ратнае Ratnaje Ратнио урочиско",
+ "docs": [],
+ "lat": 53.78528,
+ "lng": 28.74805,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

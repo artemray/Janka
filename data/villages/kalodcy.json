@@ -1,0 +1,23 @@
+{
+ "id": "kalodcy",
+ "name": {
+  "ru": "Колодцы",
+  "be": "Калодцы",
+  "en": "Kałodcy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Колодцы Калодцы Kałodcy Колодзище фолвар Колодзище фолвар.",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

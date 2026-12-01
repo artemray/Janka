@@ -1,0 +1,23 @@
+{
+ "id": "ubiel",
+ "name": {
+  "ru": "Убель",
+  "be": "Убель",
+  "en": "Ubiel"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Убель Ubiel Двор Убель",
+ "docs": [],
+ "lat": 53.720287,
+ "lng": 28.123257,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

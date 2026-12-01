@@ -1,0 +1,23 @@
+{
+ "id": "kavalouka",
+ "name": {
+  "ru": "Ковалевка",
+  "be": "Кавалёўка",
+  "en": "Kavaloŭka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Ковалевка Кавалёўка Kavaloŭka Коваловка Ковыловка Урочиско",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

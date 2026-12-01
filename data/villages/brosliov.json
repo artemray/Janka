@@ -1,0 +1,23 @@
+{
+ "id": "brosliov",
+ "name": {
+  "ru": "Брослиов",
+  "be": "Брослиов",
+  "en": "Brosliov"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Брослиов Brosliov Бросиов Околица",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

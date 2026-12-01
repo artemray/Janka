@@ -1,0 +1,23 @@
+{
+ "id": "prudok",
+ "name": {
+  "ru": "Прудок",
+  "be": "Прудок",
+  "en": "Prudok"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Прудок Prudok Урочище Трудока",
+ "docs": [],
+ "lat": 53.761984,
+ "lng": 28.620105,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

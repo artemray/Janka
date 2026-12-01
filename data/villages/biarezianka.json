@@ -1,0 +1,23 @@
+{
+ "id": "biarezianka",
+ "name": {
+  "ru": "Березянка",
+  "be": "Бярэзянка",
+  "en": "Biarezianka"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Березянка Бярэзянка Biarezianka Березлянка урочище",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

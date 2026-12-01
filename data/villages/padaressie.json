@@ -1,0 +1,23 @@
+{
+ "id": "padaressie",
+ "name": {
+  "ru": "Подоресье",
+  "be": "Падарэссе",
+  "en": "Padaressie"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Подоресье Падарэссе Padaressie Подоресье Фольварок",
+ "docs": [],
+ "lat": 53.140891,
+ "lng": 28.049964,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

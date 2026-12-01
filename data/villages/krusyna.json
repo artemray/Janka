@@ -1,0 +1,23 @@
+{
+ "id": "krusyna",
+ "name": {
+  "ru": "Крушина",
+  "be": "Крушына",
+  "en": "Krušyna"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Крушина Крушына Krušyna Крушина Двор",
+ "docs": [],
+ "lat": 54.0042,
+ "lng": 28.73635,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

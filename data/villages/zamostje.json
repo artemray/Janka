@@ -1,0 +1,23 @@
+{
+ "id": "zamostje",
+ "name": {
+  "ru": "Замостье",
+  "be": "Замостье",
+  "en": "Zamostje"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Замостье Zamostje Застенок Демахово",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "piekalin",
+ "name": {
+  "ru": "Пекалин",
+  "be": "Пекалін",
+  "en": "Piekalin"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Пекалин Пекалін Piekalin Двор Пекашина",
+ "docs": [],
+ "lat": 53.907541,
+ "lng": 28.123059,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "slabodka-kolbcanskaja",
+ "name": {
+  "ru": "Слободка Колбчанская",
+  "be": "Слабодка Колбчанская",
+  "en": "Słabodka Kołbčanskaja"
+ },
+ "kind": {
+  "ru": "слобода",
+  "be": "слабада",
+  "en": "sloboda"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Слободка Колбчанская Слабодка Колбчанская Słabodka Kołbčanskaja Бродецкая Слобода Бродецкая",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

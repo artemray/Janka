@@ -1,0 +1,23 @@
+{
+ "id": "harelec",
+ "name": {
+  "ru": "Горелец",
+  "be": "Гарэлец",
+  "en": "Harelec"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Горелец Гарэлец Harelec Фольварк Горелец",
+ "docs": [],
+ "lat": 53.426643,
+ "lng": 27.926903,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

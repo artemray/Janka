@@ -1,0 +1,23 @@
+{
+ "id": "anietov",
+ "name": {
+  "ru": "Анетов",
+  "be": "Анетов",
+  "en": "Anietov"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Анетов Anietov Антов Застенок",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

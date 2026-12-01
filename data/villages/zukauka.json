@@ -1,0 +1,23 @@
+{
+ "id": "zukauka",
+ "name": {
+  "ru": "Жуковка",
+  "be": "Жукаўка",
+  "en": "Žukaŭka"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Жуковка Жукаўка Žukaŭka Жуковка Застенок",
+ "docs": [],
+ "lat": 53.473184,
+ "lng": 28.552308,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

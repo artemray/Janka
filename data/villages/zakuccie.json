@@ -1,0 +1,23 @@
+{
+ "id": "zakuccie",
+ "name": {
+  "ru": "Закутье",
+  "be": "Закуцце",
+  "en": "Zakuccie"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Закутье Закуцце Zakuccie Закуцъ Закуцю Фольварок",
+ "docs": [],
+ "lat": 53.591648,
+ "lng": 29.32869,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

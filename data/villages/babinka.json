@@ -1,0 +1,23 @@
+{
+ "id": "babinka",
+ "name": {
+  "ru": "Бабинка",
+  "be": "Бабінка",
+  "en": "Babinka"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Бабинка Бабінка Babinka Бабинка Фольвар.",
+ "docs": [],
+ "lat": 53.8537,
+ "lng": 29.305456,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

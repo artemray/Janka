@@ -1,0 +1,23 @@
+{
+ "id": "holenbierh",
+ "name": {
+  "ru": "Голенберг",
+  "be": "Голенберг",
+  "en": "Holenbierh"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Голенберг Holenbierh Гелеонберг Фольварк Гелеонберг",
+ "docs": [],
+ "lat": 53.700909,
+ "lng": 27.96089,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

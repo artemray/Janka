@@ -1,0 +1,23 @@
+{
+ "id": "vierch-carnica",
+ "name": {
+  "ru": "Верх-Черница",
+  "be": "Верх-Чарніца",
+  "en": "Vierch-Čarnica"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Верх-Черница Верх-Чарніца Vierch-Čarnica Урочище Ворон Терницы",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

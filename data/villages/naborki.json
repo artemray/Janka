@@ -1,0 +1,23 @@
+{
+ "id": "naborki",
+ "name": {
+  "ru": "Наборки",
+  "be": "Наборкі",
+  "en": "Naborki"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Наборки Наборкі Naborki Наборки Фольварк",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

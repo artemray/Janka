@@ -1,0 +1,23 @@
+{
+ "id": "padhorje",
+ "name": {
+  "ru": "Подгорье",
+  "be": "Падгор'е",
+  "en": "Padhorje"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Подгорье Падгор'е Padhorje Деревня Подгорье",
+ "docs": [],
+ "lat": 53.728935,
+ "lng": 28.070601,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

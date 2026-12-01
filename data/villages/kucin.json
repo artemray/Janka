@@ -1,0 +1,23 @@
+{
+ "id": "kucin",
+ "name": {
+  "ru": "Куцин",
+  "be": "Куцін",
+  "en": "Kucin"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Куцин Куцін Kucin Уцъшинъ у Кропивна Уцынин у Кропивны",
+ "docs": [],
+ "lat": 53.671028,
+ "lng": 29.115692,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

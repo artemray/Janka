@@ -1,0 +1,23 @@
+{
+ "id": "vuscie",
+ "name": {
+  "ru": "Устье",
+  "be": "Вусце",
+  "en": "Vuscie"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Устье Вусце Vuscie Уйсьце Околица Уйсьце",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

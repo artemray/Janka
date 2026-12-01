@@ -1,0 +1,23 @@
+{
+ "id": "hrabouje",
+ "name": {
+  "ru": "Грабовье",
+  "be": "Грабоўе",
+  "en": "Hraboŭje"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Грабовье Грабоўе Hraboŭje Застенок Грабовье",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "zurouka",
+ "name": {
+  "ru": "Журовка",
+  "be": "Журоўка",
+  "en": "Žuroŭka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Журовка Журоўка Žuroŭka Журовка Деревня",
+ "docs": [],
+ "lat": 53.90493,
+ "lng": 29.071461,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

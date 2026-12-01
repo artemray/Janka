@@ -1,0 +1,23 @@
+{
+ "id": "vierasouka",
+ "name": {
+  "ru": "Вересовка",
+  "be": "Верасоўка",
+  "en": "Vierasoŭka"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Вересовка Верасоўка Vierasoŭka Застенок Вересовка",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "corny-brod",
+ "name": {
+  "ru": "Чёрный Брод",
+  "be": "Чорны Брод",
+  "en": "Čorny Brod"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Чёрный Брод Чорны Брод Čorny Brod Черный Брод Застенок Серый Брод",
+ "docs": [],
+ "lat": 53.62693,
+ "lng": 28.52738,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

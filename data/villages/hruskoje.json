@@ -1,0 +1,23 @@
+{
+ "id": "hruskoje",
+ "name": {
+  "ru": "Груское",
+  "be": "Груское",
+  "en": "Hruskoje"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Груское Hruskoje Урочище Ягусково",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

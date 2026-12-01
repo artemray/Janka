@@ -1,0 +1,23 @@
+{
+ "id": "nivietier",
+ "name": {
+  "ru": "Ниветер",
+  "be": "Ниветер",
+  "en": "Nivietier"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Ниветер Nivietier Застенок Нивотер Застенок Ниветер",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

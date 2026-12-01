@@ -1,0 +1,23 @@
+{
+ "id": "cierabuty",
+ "name": {
+  "ru": "Церебуты, имение",
+  "be": "Церабуты",
+  "en": "Cierabuty"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Церебуты, имение Церабуты Cierabuty Церебуты Церебутов фольварок",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "padlipie",
+ "name": {
+  "ru": "Подлипье",
+  "be": "Падліпе",
+  "en": "Padlipie"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Подлипье Падліпе Padlipie Застенок Подлипье",
+ "docs": [],
+ "lat": 53.93489,
+ "lng": 28.34498,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

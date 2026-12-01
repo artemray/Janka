@@ -1,0 +1,23 @@
+{
+ "id": "skavilauka",
+ "name": {
+  "ru": "Шкавиловка",
+  "be": "Шкавілаўка",
+  "en": "Škaviłaŭka"
+ },
+ "kind": {
+  "ru": "село",
+  "be": "сяло",
+  "en": "village"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Шкавиловка Шкавілаўка Škaviłaŭka Село Шкавиловка",
+ "docs": [],
+ "lat": 53.597569,
+ "lng": 28.192381,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

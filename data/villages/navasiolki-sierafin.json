@@ -1,0 +1,23 @@
+{
+ "id": "navasiolki-sierafin",
+ "name": {
+  "ru": "Новосёлки",
+  "be": "Навасёлкі",
+  "en": "Navasiołki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Новосёлки Навасёлкі Navasiołki Новоселки Новосалки Деревня",
+ "docs": [],
+ "lat": 53.074703,
+ "lng": 28.03207,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

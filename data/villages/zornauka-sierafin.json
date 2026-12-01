@@ -1,0 +1,23 @@
+{
+ "id": "zornauka-sierafin",
+ "name": {
+  "ru": "Жорновка",
+  "be": "Жорнаўка",
+  "en": "Žornaŭka"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Жорновка Жорнаўка Žornaŭka Жорновки Жорновки Двор",
+ "docs": [],
+ "lat": 53.455449,
+ "lng": 28.588428,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

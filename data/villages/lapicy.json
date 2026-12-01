@@ -1,0 +1,23 @@
+{
+ "id": "lapicy",
+ "name": {
+  "ru": "Лапичи",
+  "be": "Лапічы",
+  "en": "Łapičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Лапичи Лапічы Łapičy Лаппичи деревня",
+ "docs": [],
+ "lat": 53.436227,
+ "lng": 28.543955,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

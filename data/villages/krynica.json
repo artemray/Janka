@@ -1,0 +1,23 @@
+{
+ "id": "krynica",
+ "name": {
+  "ru": "Криница",
+  "be": "Крыніца",
+  "en": "Krynica"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Криница Крыніца Krynica Корчма Криница",
+ "docs": [],
+ "lat": 53.689614,
+ "lng": 28.08396,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

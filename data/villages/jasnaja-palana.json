@@ -1,0 +1,23 @@
+{
+ "id": "jasnaja-palana",
+ "name": {
+  "ru": "Ясная Поляна",
+  "be": "Ясная Паляна",
+  "en": "Jasnaja Palana"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Ясная Поляна Ясная Паляна Jasnaja Palana Сущин Фольварок Сущина",
+ "docs": [],
+ "lat": 53.5786,
+ "lng": 28.44429,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "dieriemiscie",
+ "name": {
+  "ru": "Деремище",
+  "be": "Деремище",
+  "en": "Dieriemiščie"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Деремище Dieriemiščie Дзержинцы",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

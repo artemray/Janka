@@ -1,0 +1,23 @@
+{
+ "id": "ovsisca",
+ "name": {
+  "ru": "Овсища",
+  "be": "Овсища",
+  "en": "Ovsišča"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Овсища Ovsišča Застенок Сеница Застенок Овсище",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "lipsk",
+ "name": {
+  "ru": "Липск",
+  "be": "Ліпск",
+  "en": "Lipsk"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Липск Ліпск Lipsk Двор Липск",
+ "docs": [],
+ "lat": 53.45303,
+ "lng": 27.92338,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

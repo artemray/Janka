@@ -1,0 +1,23 @@
+{
+ "id": "hanutava",
+ "name": {
+  "ru": "Ганутово",
+  "be": "Ганутава",
+  "en": "Hanutava"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Ганутово Ганутава Hanutava",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

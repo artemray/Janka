@@ -1,0 +1,23 @@
+{
+ "id": "smyk",
+ "name": {
+  "ru": "Смык",
+  "be": "Смык",
+  "en": "Smyk"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Смык Smyk Сенки Фольварок",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

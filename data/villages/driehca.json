@@ -1,0 +1,23 @@
+{
+ "id": "driehca",
+ "name": {
+  "ru": "Дрегча",
+  "be": "Дрегча",
+  "en": "Driehča"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Дрегча Driehča Дрегча Деревня",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

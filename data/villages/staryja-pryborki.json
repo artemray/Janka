@@ -1,0 +1,23 @@
+{
+ "id": "staryja-pryborki",
+ "name": {
+  "ru": "Старые Приборки",
+  "be": "Старыя Прыборкі",
+  "en": "Staryja Pryborki"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Старые Приборки Старыя Прыборкі Staryja Pryborki Приборки Присорки Фольвар.",
+ "docs": [],
+ "lat": 53.868111,
+ "lng": 29.34963,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

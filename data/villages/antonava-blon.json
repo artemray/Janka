@@ -1,0 +1,23 @@
+{
+ "id": "antonava-blon",
+ "name": {
+  "ru": "Антоново",
+  "be": "Антонава",
+  "en": "Antonava"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Антоново Антонава Antonava Антонов Двор Антонов",
+ "docs": [],
+ "lat": 53.53963,
+ "lng": 28.038962,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

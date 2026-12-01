@@ -1,0 +1,23 @@
+{
+ "id": "recki-cervien",
+ "name": {
+  "ru": "Речки",
+  "be": "Рэчкі",
+  "en": "Rečki"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Речки Рэчкі Rečki Ржечки Двор Ржечки Двор Речки",
+ "docs": [],
+ "lat": 53.61182,
+ "lng": 28.79285,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

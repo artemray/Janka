@@ -1,5 +1,65 @@
 [
  {
+  "key": "p:sierafin-kasciol",
+  "title": {
+   "ru": "Серафин — список прихожан 1867",
+   "be": "Серафін — спіс парафіян 1867",
+   "en": "Sierafin — list of parishioners, 1867"
+  },
+  "code": {
+   "ru": "LVIA, ф. 694, оп. 1, д. 2260 · 1 369 записей",
+   "be": "LVIA, ф. 694, оп. 1, д. 2260 · 1 369 запісаў",
+   "en": "LVIA, ф. 694, оп. 1, д. 2260 · 1 369 entries"
+  },
+  "href": "prihod.html?p=sierafin-kasciol",
+  "date": "2026-12-01T12:05:45+01:00"
+ },
+ {
+  "key": "p:blon-kasciol",
+  "title": {
+   "ru": "Блонь — список прихожан 1867",
+   "be": "Блонь — спіс парафіян 1867",
+   "en": "Bloń — list of parishioners, 1867"
+  },
+  "code": {
+   "ru": "LVIA, ф. 694, оп. 1, д. 2260 · 2 569 записей",
+   "be": "LVIA, ф. 694, оп. 1, д. 2260 · 2 569 запісаў",
+   "en": "LVIA, ф. 694, оп. 1, д. 2260 · 2 569 entries"
+  },
+  "href": "prihod.html?p=blon-kasciol",
+  "date": "2026-12-01T12:05:45+01:00"
+ },
+ {
+  "key": "p:bierazino-kasciol",
+  "title": {
+   "ru": "Березино — список прихожан 1867",
+   "be": "Беразіно — спіс парафіян 1867",
+   "en": "Bierazino — list of parishioners, 1867"
+  },
+  "code": {
+   "ru": "LVIA, ф. 694, оп. 1, д. 2260 · 3 171 запись",
+   "be": "LVIA, ф. 694, оп. 1, д. 2260 · 3 171 запіс",
+   "en": "LVIA, ф. 694, оп. 1, д. 2260 · 3 171 entries"
+  },
+  "href": "prihod.html?p=bierazino-kasciol",
+  "date": "2026-12-01T12:05:45+01:00"
+ },
+ {
+  "key": "p:cervien-kasciol",
+  "title": {
+   "ru": "Червень (Игумен) — список прихожан 1867",
+   "be": "Чэрвень (Ігумен) — спіс парафіян 1867",
+   "en": "Červień (Ihumień) — list of parishioners, 1867"
+  },
+  "code": {
+   "ru": "LVIA, ф. 694, оп. 1, д. 2260 · 2 412 записей",
+   "be": "LVIA, ф. 694, оп. 1, д. 2260 · 2 412 запісаў",
+   "en": "LVIA, ф. 694, оп. 1, д. 2260 · 2 412 entries"
+  },
+  "href": "prihod.html?p=cervien-kasciol",
+  "date": "2026-12-01T12:05:45+01:00"
+ },
+ {
   "key": "p:brodnica",
   "title": {
    "ru": "Бродница — метрические книги 1840–1881",

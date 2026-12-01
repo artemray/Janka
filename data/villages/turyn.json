@@ -1,0 +1,23 @@
+{
+ "id": "turyn",
+ "name": {
+  "ru": "Турин",
+  "be": "Турын",
+  "en": "Turyn"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Турин Турын Turyn Двор Турин",
+ "docs": [],
+ "lat": 53.58581,
+ "lng": 28.24015,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

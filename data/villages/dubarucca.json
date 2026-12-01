@@ -1,0 +1,23 @@
+{
+ "id": "dubarucca",
+ "name": {
+  "ru": "Дубовручье",
+  "be": "Дубаручча",
+  "en": "Dubaručča"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Дубовручье Дубаручча Dubaručča Дубовруче Дубовруче Деревня",
+ "docs": [],
+ "lat": 53.8815,
+ "lng": 28.67852,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

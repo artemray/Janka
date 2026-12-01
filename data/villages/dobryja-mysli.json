@@ -1,0 +1,23 @@
+{
+ "id": "dobryja-mysli",
+ "name": {
+  "ru": "Добрые Мысли",
+  "be": "Добрыя Мыслі",
+  "en": "Dobryja Mysli"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Добрые Мысли Добрыя Мыслі Dobryja Mysli Фольв. Добрые Мысли",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

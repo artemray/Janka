@@ -1,0 +1,23 @@
+{
+ "id": "asovina",
+ "name": {
+  "ru": "Осовино",
+  "be": "Асовіна",
+  "en": "Asovina"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Осовино Асовіна Asovina Осовина Застенок Осовино",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

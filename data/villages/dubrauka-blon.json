@@ -1,0 +1,23 @@
+{
+ "id": "dubrauka-blon",
+ "name": {
+  "ru": "Дубровка",
+  "be": "Дубраўка",
+  "en": "Dubraŭka"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Дубровка Дубраўка Dubraŭka Дубровки Фольвар. Дубровки",
+ "docs": [],
+ "lat": 53.59371,
+ "lng": 28.14217,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

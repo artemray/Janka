@@ -1,0 +1,23 @@
+{
+ "id": "zalacyza",
+ "name": {
+  "ru": "Залочижа",
+  "be": "Залачыжа",
+  "en": "Załačyža"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Залочижа Залачыжа Załačyža Застенок Залочитье",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

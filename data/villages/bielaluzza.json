@@ -1,0 +1,23 @@
+{
+ "id": "bielaluzza",
+ "name": {
+  "ru": "Белолужье",
+  "be": "Белалужжа",
+  "en": "Biełałužža"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Белолужье Белалужжа Biełałužža Белая Лужа Застенок Белая Лужа",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

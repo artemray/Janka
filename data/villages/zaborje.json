@@ -1,0 +1,23 @@
+{
+ "id": "zaborje",
+ "name": {
+  "ru": "Заборье",
+  "be": "Забор'е",
+  "en": "Zaborje"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Заборье Забор'е Zaborje Заборие Заборие Застенок",
+ "docs": [],
+ "lat": 53.83713,
+ "lng": 28.82177,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

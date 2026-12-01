@@ -1,0 +1,23 @@
+{
+ "id": "kaziniec",
+ "name": {
+  "ru": "Казинец",
+  "be": "Казінец",
+  "en": "Kaziniec"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Казинец Казінец Kaziniec Козинец Урочище Козинец",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "dombrovo",
+ "name": {
+  "ru": "Домброво",
+  "be": "Домброво",
+  "en": "Dombrovo"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Домброво Dombrovo Дошнорово Застенок",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

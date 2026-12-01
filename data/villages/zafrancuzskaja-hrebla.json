@@ -1,0 +1,23 @@
+{
+ "id": "zafrancuzskaja-hrebla",
+ "name": {
+  "ru": "Зафранцузская Гребля или Французская Гребля",
+  "be": "Зафранцузская Грэбля",
+  "en": "Zafrancuzskaja Hrebla"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Зафранцузская Гребля или Французская Гребля Зафранцузская Грэбля Zafrancuzskaja Hrebla За Французскою Греблею",
+ "docs": [],
+ "lat": 53.524227,
+ "lng": 28.429108,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

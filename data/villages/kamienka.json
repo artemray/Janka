@@ -1,0 +1,23 @@
+{
+ "id": "kamienka",
+ "name": {
+  "ru": "Каменка",
+  "be": "Каменка",
+  "en": "Kamienka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Каменка Kamienka Камионка деревня",
+ "docs": [],
+ "lat": 53.353561,
+ "lng": 28.2486,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "sciafanava",
+ "name": {
+  "ru": "Стефаново",
+  "be": "Сцяфанава",
+  "en": "Sciafanava"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Стефаново Сцяфанава Sciafanava Стефанов Стефанов Фольварк",
+ "docs": [],
+ "lat": 53.753282,
+ "lng": 28.884018,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

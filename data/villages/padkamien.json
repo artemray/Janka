@@ -1,0 +1,23 @@
+{
+ "id": "padkamien",
+ "name": {
+  "ru": "Подкамень",
+  "be": "Падкамень",
+  "en": "Padkamień"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Подкамень Падкамень Padkamień",
+ "docs": [],
+ "lat": 53.566633,
+ "lng": 28.396783,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

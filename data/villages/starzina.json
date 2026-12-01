@@ -1,0 +1,23 @@
+{
+ "id": "starzina",
+ "name": {
+  "ru": "Старжина",
+  "be": "Старжина",
+  "en": "Staržina"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Старжина Staržina Урочище Старшина",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

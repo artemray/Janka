@@ -1,0 +1,23 @@
+{
+ "id": "biarozauka-sierafin",
+ "name": {
+  "ru": "Березовка",
+  "be": "Бярозаўка",
+  "en": "Biarozaŭka"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Березовка Бярозаўка Biarozaŭka Березовка Застенок",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

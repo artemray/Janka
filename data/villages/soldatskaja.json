@@ -1,0 +1,23 @@
+{
+ "id": "soldatskaja",
+ "name": {
+  "ru": "Солдатская",
+  "be": "Солдатская",
+  "en": "Sołdatskaja"
+ },
+ "kind": {
+  "ru": "слобода",
+  "be": "слабада",
+  "en": "sloboda"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Солдатская Sołdatskaja Солдатская Слобода",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

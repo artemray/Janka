@@ -1,0 +1,23 @@
+{
+ "id": "pahulanka",
+ "name": {
+  "ru": "Погулянка",
+  "be": "Пагулянка",
+  "en": "Pahulanka"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Погулянка Пагулянка Pahulanka Погуланка Погулянка Урочищ.",
+ "docs": [],
+ "lat": 53.865655,
+ "lng": 28.708996,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

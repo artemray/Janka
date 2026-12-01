@@ -1,0 +1,23 @@
+{
+ "id": "prasnisca",
+ "name": {
+  "ru": "Проснище",
+  "be": "Праснішча",
+  "en": "Prasnišča"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Проснище Праснішча Prasnišča Праснище Околица Травнище",
+ "docs": [],
+ "lat": 53.620633,
+ "lng": 28.446517,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

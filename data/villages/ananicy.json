@@ -1,0 +1,23 @@
+{
+ "id": "ananicy",
+ "name": {
+  "ru": "Ананичи",
+  "be": "Ананічы",
+  "en": "Ananičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Ананичи Ананічы Ananičy Деревня Ананичи",
+ "docs": [],
+ "lat": 53.63202,
+ "lng": 28.12733,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

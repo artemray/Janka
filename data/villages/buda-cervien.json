@@ -1,0 +1,23 @@
+{
+ "id": "buda-cervien",
+ "name": {
+  "ru": "Буда",
+  "be": "Буда",
+  "en": "Buda"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Буда Buda Двор Буда",
+ "docs": [],
+ "lat": 53.75911,
+ "lng": 28.2486,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "miezieriecje",
+ "name": {
+  "ru": "Межеречье",
+  "be": "Межеречье",
+  "en": "Miežieriečje"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Межеречье Miežieriečje Межеречье Застенок",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

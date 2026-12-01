@@ -1,0 +1,23 @@
+{
+ "id": "krupa",
+ "name": {
+  "ru": "Крупа",
+  "be": "Крупа",
+  "en": "Krupa"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Крупа Krupa Крупа Околица",
+ "docs": [],
+ "lat": 53.955837,
+ "lng": 28.696681,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

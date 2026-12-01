@@ -1,0 +1,23 @@
+{
+ "id": "padosava",
+ "name": {
+  "ru": "Подосово",
+  "be": "Падосава",
+  "en": "Padosava"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Подосово Падосава Padosava Подосово деревня",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

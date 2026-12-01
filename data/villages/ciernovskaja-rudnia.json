@@ -1,0 +1,23 @@
+{
+ "id": "ciernovskaja-rudnia",
+ "name": {
+  "ru": "Черновская Рудня",
+  "be": "Черновская Рудня",
+  "en": "Čiernovskaja Rudnia"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Черновская Рудня Čiernovskaja Rudnia Фольварок Грибовка [?]",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "palazyna",
+ "name": {
+  "ru": "Положино",
+  "be": "Палажына",
+  "en": "Pałažyna"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Положино Палажына Pałažyna Положин Положин Фольварк",
+ "docs": [],
+ "lat": 53.84262,
+ "lng": 28.92992,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

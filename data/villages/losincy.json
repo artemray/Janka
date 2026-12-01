@@ -1,0 +1,23 @@
+{
+ "id": "losincy",
+ "name": {
+  "ru": "Лосинцы",
+  "be": "Лосинцы",
+  "en": "Łosincy"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Лосинцы Łosincy Урочище Лосицы",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

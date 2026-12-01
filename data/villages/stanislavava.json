@@ -1,0 +1,23 @@
+{
+ "id": "stanislavava",
+ "name": {
+  "ru": "Станиславово",
+  "be": "Станіславава",
+  "en": "Stanisłavava"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Станиславово Станіславава Stanisłavava Станиславов Двор Станиславов",
+ "docs": [],
+ "lat": 53.574059,
+ "lng": 27.944839,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "pasieki",
+ "name": {
+  "ru": "Пасеки",
+  "be": "Пасекі",
+  "en": "Pasieki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Пасеки Пасекі Pasieki Веленские Пасъки Валенские Пасеки",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

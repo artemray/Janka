@@ -1,0 +1,23 @@
+{
+ "id": "kublisca",
+ "name": {
+  "ru": "Кублище",
+  "be": "Кублішча",
+  "en": "Kublišča"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Кублище Кублішча Kublišča Кублице Застенок",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

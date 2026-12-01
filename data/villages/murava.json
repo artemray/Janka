@@ -1,0 +1,23 @@
+{
+ "id": "murava",
+ "name": {
+  "ru": "Мурово",
+  "be": "Мурава",
+  "en": "Murava"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Мурово Мурава Murava Мурава Застенок",
+ "docs": [],
+ "lat": 54.043384,
+ "lng": 28.837971,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}
