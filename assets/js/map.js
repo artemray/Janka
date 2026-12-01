@@ -468,7 +468,7 @@
       church: L3('храм', 'храм', 'church'), noPt: L3('без точки — страница места', 'без пункта — старонка месца', 'no location — place page') };
     const ICON = { c: MODE_ICON.c, v: MODE_ICON.v };
     const icon = (x) => (x.k === 'c' ? `<svg class="mi" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[x.o.rite === 'latin' ? 'latin' : 'east']}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg>` : ICON.v);
-    let items = [], act = -1, list = [];
+    let items = [], act = -1, list = [], qw1 = [];
     const idx = () => {
       if (list.length) return list;
       places.forEach((p) => list.push({ k: 'c', id: p.id, o: p, n: [pick(p.name), p.name.ru, p.name.be, p.name.en, p.alt || ''].join(' ') }));
@@ -480,7 +480,8 @@
       if (x.f === qn || x.fa.includes(qn)) return 0;
       if (x.f.startsWith(qn) || x.fa.some((f) => f.startsWith(qn))) return 1;
       if (x.w.some((w) => w.startsWith(qn))) return 2;
-      return m(x.w) ? 3 : 9;
+      /* похожие — не больше одной ошибки в каждом слове запроса (решение автора 01.12.2026: «Мошница» ≠ Лешница, Лошица) */
+      return qw1.length && qw1.every((q) => x.w.some((w) => w.startsWith(q) || (q.length > 3 && lev(w, q) <= 1))) ? 3 : 9;
     };
     const sub = (x) => {
       if (x.k === 'c') return [pick(x.o.church || {}) || S.church].filter(Boolean).join('');
@@ -490,7 +491,7 @@
     const show = () => {
       const q = inp.value.trim();
       if (q.length < 2) { close(); return; }
-      const qn = norm(q).replace(/[^a-z0-9 ]+/g, ' ').trim(), m = makeMatcher(q);
+      const qn = norm(q).replace(/[^a-z0-9 ]+/g, ' ').trim(), m = null; qw1 = words(q);
       const found = idx().map((x) => [score(x, q, qn, m), x]).filter((a) => a[0] < 9)
         .sort((a, b) => a[0] - b[0] || (a[1].k === mode ? -1 : 1) - (b[1].k === mode ? -1 : 1) || a[1].f.localeCompare(b[1].f)).slice(0, 7);
       items = found.map((a) => ({ s: a[0], x: a[1] })).concat([{ rec: true }]);
