@@ -41704,5 +41704,140 @@
    "be": "Ракаўская гміна, Валожынскі павет (1935)",
    "en": "Raków commune, Wołożyn county (1935)"
   }
+ },
+ {
+  "id": "hniazdzilava",
+  "name": {
+   "ru": "Гнездилово",
+   "be": "Гняздзілава",
+   "en": "Hniazdzilava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.819099,
+  "lng": 27.748058,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hnz-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 237,
+    "households": 22,
+    "m": 147,
+    "f": 90
+   },
+   {
+    "key": "hnz-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 278,
+    "households": 40,
+    "m": 180,
+    "f": 98
+   }
+  ],
+  "page": true,
+  "alt": "Гнездилово Гняздзілава Hniazdzilava имение Гнездилово",
+  "region": {
+   "ru": "Вилейский уезд (1834 — Минская губерния, 1850 — Виленская)",
+   "be": "Вілейскі павет (1834 — Мінская губерня, 1850 — Віленская)",
+   "en": "Vilejka district (1834 Minsk governorate, 1850 Vilna governorate)"
+  }
+ },
+ {
+  "id": "buj",
+  "name": {
+   "ru": "Буй",
+   "be": "Буй",
+   "en": "Buj"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.786667,
+  "lng": 27.748716,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hnz-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 69,
+    "households": 6,
+    "m": 42,
+    "f": 27
+   },
+   {
+    "key": "hnz-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 74,
+    "households": 6,
+    "m": 54,
+    "f": 20
+   }
+  ],
+  "page": true,
+  "alt": "Буй Buj",
+  "region": {
+   "ru": "Вилейский уезд (1834 — Минская губерния, 1850 — Виленская)",
+   "be": "Вілейскі павет (1834 — Мінская губерня, 1850 — Віленская)",
+   "en": "Vilejka district (1834 Minsk governorate, 1850 Vilna governorate)"
+  }
+ },
+ {
+  "id": "sielisca-parafjanava",
+  "name": {
+   "ru": "Селище",
+   "be": "Селішча",
+   "en": "Sielišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.773472,
+  "lng": 27.72662,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hnz-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 57,
+    "households": 5,
+    "m": 41,
+    "f": 16
+   },
+   {
+    "key": "hnz-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 72,
+    "households": 5,
+    "m": 48,
+    "f": 24
+   }
+  ],
+  "page": true,
+  "alt": "Селище Селішча Sielišča",
+  "region": {
+   "ru": "Вилейский уезд (1834 — Минская губерния, 1850 — Виленская)",
+   "be": "Вілейскі павет (1834 — Мінская губерня, 1850 — Віленская)",
+   "en": "Vilejka district (1834 Minsk governorate, 1850 Vilna governorate)"
+  }
  }
 ]

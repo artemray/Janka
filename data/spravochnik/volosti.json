@@ -514,7 +514,7 @@
  "maladziecnienskaja": {"ru": "Молодечненская волость", "be": "Маладзечненская воласць", "en": "Maładziečnienskaja volost", "uezd": "vilejski", "beAuto": true, "places": []},
  "miadzielskaja": {"ru": "Мядельская волость", "be": "Мядзельская воласць", "en": "Miadzielskaja volost", "uezd": "vilejski", "beAuto": true, "places": []},
  "noryckaja": {"ru": "Норицкая волость", "be": "Норыцкая воласць", "en": "Noryckaja volost", "uezd": "vilejski", "beAuto": true, "places": []},
- "parafjanauskaja": {"ru": "Парафьяновская волость", "be": "Парафьянаўская воласць", "en": "Parafjanaŭskaja volost", "uezd": "vilejski", "beAuto": true, "places": []},
+ "parafjanauskaja": {"ru": "Парафьяновская волость", "be": "Парафьянаўская воласць", "en": "Parafjanaŭskaja volost", "uezd": "vilejski", "beAuto": true, "places": ["v:hniazdzilava", "v:buj", "v:sielisca-parafjanava"]},
  "parpliscskaja": {"ru": "Порплищская волость", "be": "Парплішчская воласць", "en": "Parpliščskaja volost", "uezd": "vilejski", "beAuto": true, "places": []},
  "rabunskaja": {"ru": "Рабуньская волость", "be": "Рабуньская воласць", "en": "Rabuńskaja volost", "uezd": "vilejski", "beAuto": true, "places": []},
  "radoskauskaja": {"ru": "Радошковская волость", "be": "Радошкаўская воласць", "en": "Radoškaŭskaja volost", "uezd": "vilejski", "beAuto": true, "places": ["p:radaskovicy-kasciol", "v:radaskovicy"]},
