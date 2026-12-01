@@ -39,7 +39,7 @@
   const perN = (n) => L3(`1 грош с каждых ${n} чужих правок`, `1 грош з кожных ${n} чужых правак`, `1 grosz per ${n} corrections by others`);
 
   const card = (r) => `<article class="r-card r-${r.id}">
-    <img class="r-ava" src="img/ava/${r.ava}.webp" alt="" width="84" height="84" loading="lazy">
+    <img class="r-ava" src="img/ava/${r.ava}.webp" alt="" width="56" height="56" loading="lazy">
     <div class="r-body">
       <h3>${esc(r.name)}</h3>
       <p class="r-land">${esc(r.land)}</p>
@@ -78,9 +78,9 @@
   <section class="r-sec">
     <h2>${esc(L3('Монеты', 'Манеты', 'Coins'))}</h2>
     <div class="r-coins">
-      <div><img src="img/coins/grosz.webp" alt="" width="56" height="56"><b>${esc(L3('Грош', 'Грош', 'Grosz'))}</b><small>${esc(L3('медь, основная монета', 'медзь, асноўная манета', 'copper, the basic coin'))}</small></div>
-      <div><img src="img/coins/zloty.webp" alt="" width="56" height="56"><b>${esc(L3('Злотый', 'Злоты', 'Złoty'))}</b><small>= 30 ${esc(L3('грошей', 'грошаў', 'grosze'))}</small></div>
-      <div><img src="img/coins/taler.webp" alt="" width="56" height="56"><b>${esc(L3('Талер', 'Талер', 'Thaler'))}</b><small>= 8 ${esc(L3('злотых', 'злотых', 'złote'))} = 240 ${esc(L3('грошей', 'грошаў', 'grosze'))}</small></div>
+      <div><img src="img/coins/grosz.webp" alt="" width="40" height="40"><b>${esc(L3('Грош', 'Грош', 'Grosz'))}</b><small>${esc(L3('медь, основная монета', 'медзь, асноўная манета', 'copper, the basic coin'))}</small></div>
+      <div><img src="img/coins/zloty.webp" alt="" width="40" height="40"><b>${esc(L3('Злотый', 'Злоты', 'Złoty'))}</b><small>= 30 ${esc(L3('грошей', 'грошаў', 'grosze'))}</small></div>
+      <div><img src="img/coins/taler.webp" alt="" width="40" height="40"><b>${esc(L3('Талер', 'Талер', 'Thaler'))}</b><small>= 8 ${esc(L3('злотых', 'злотых', 'złote'))} = 240 ${esc(L3('грошей', 'грошаў', 'grosze'))}</small></div>
     </div>
   </section>
 
