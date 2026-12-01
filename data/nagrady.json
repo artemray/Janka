@@ -242,22 +242,22 @@
    }
   },
   {
-   "id": "nievuk",
+   "id": "liberum-veto",
    "icon": "question",
    "name": {
-    "ru": "Неук",
-    "be": "Невук",
-    "en": "Nievuk — The Unlettered"
+    "ru": "Liberum veto",
+    "be": "Liberum veto",
+    "en": "Liberum veto"
    },
    "desc": {
-    "ru": "Честно признались, что ничего не поняли. С этого начинается всякая наука.",
-    "be": "Шчыра прызналіся, што нічога не зразумелі. З гэтага пачынаецца ўсякая навука.",
-    "en": "You honestly admitted you understood nothing. Every kind of learning starts here."
+    "ru": "Одним «Nie pozwalam!» сорвали сейм. Статут не принят — по крайней мере, вами.",
+    "be": "Адным «Nie pozwalam!» сарвалі сойм. Статут не прыняты — прынамсі, вамі.",
+    "en": "One “Nie pozwalam!” and the Sejm is broken up. The Statute is not adopted — at least not by you."
    },
    "need": {
-    "ru": "Найти одну кнопку в «Статуте»",
-    "be": "Знайсці адну кнопку ў «Статуце»",
-    "en": "Find a certain button in the Statute"
+    "ru": "Сорвать сейм в «Статуте»",
+    "be": "Сарваць сойм у «Статуце»",
+    "en": "Break up the Sejm on the Statute page"
    },
    "cond": {
     "type": "flag",
