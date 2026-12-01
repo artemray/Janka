@@ -52,7 +52,7 @@ const S = {
     const parts = [];
     if (r === 'великий князь') parts.push(L3('за каждые 100 правок по всему сайту', 'за кожныя 100 правак па ўсім сайце', 'per 100 corrections across the site'));
     if (has('v:') || has('o:')) parts.push(L3('за каждые 10 — в ваших деревнях', 'за кожныя 10 — у вашых вёсках', 'per 10 in your villages'));
-    if (has('p:')) parts.push(L3('за каждые 25 — в ваших храмах', 'за кожныя 25 — у вашых храмах', 'per 25 in your churches'));
+    if (has('p:')) parts.push(L3('за каждые 20 — в ваших храмах', 'за кожныя 20 — у вашых храмах', 'per 20 in your churches'));
     if (has('w:')) parts.push(L3('за каждые 25 — во всей вашей волости', 'за кожныя 25 — ва ўсёй вашай воласці', 'per 25 in your whole volost'));
     if (has('u:')) parts.push(L3('за каждые 50 — во всём вашем уезде', 'за кожныя 50 — ва ўсім вашым павеце', 'per 50 in your whole district'));
     if (parts.length) out.push(L3('Доход с владений — грош с чужих правок: ', 'Даход з уладанняў — грош з чужых правак: ', 'Income from your lands — a grosz from others’ corrections: ') + parts.join('; ') +
