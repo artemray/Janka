@@ -50,7 +50,7 @@ function counts(m, u, ex) {
 function test(a, c) {
   const k = a.cond || {}, t = k.type;
   if (t === 'rank') return [(k.any || []).includes(c.rank), 0, 0];
-  if (t === 'flag') return [(c.flags || []).includes(k.key), 0, 0];
+  if (t === 'flag') { const h = (c.flags || []).includes(k.key); return [h, h ? 1 : 0, 1]; }   /* 0/1 в списке (решение автора 01.12.2026) */
   if (t === 'created') return [!!c.created && c.created <= k.before, 0, 0];
   const have = c[t]; if (have == null) return [null, 0, k.n || 1];
   return [have >= (k.n || 1), Math.min(have, k.n || 1), k.n || 1];

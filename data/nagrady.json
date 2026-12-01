@@ -245,14 +245,14 @@
    "id": "jan-sa-snova",
    "icon": "question",
    "name": {
-    "ru": "Ничего ты не знаешь, Ян из Снова",
-    "be": "Нічога ты не ведаеш, Ян са Снова",
-    "en": "You know nothing, Jan of Snoŭ"
+    "ru": "Ян из Снова",
+    "be": "Ян са Снова",
+    "en": "Jan of Snoŭ"
    },
    "desc": {
-    "ru": "Честно признались, что ничего не поняли. Зима близко, а метрики уже ждут.",
-    "be": "Шчыра прызналіся, што нічога не зразумелі. Зіма блізка, а метрыкі ўжо чакаюць.",
-    "en": "You honestly admitted you understood nothing. Winter is coming, and the registers are waiting."
+    "ru": "Ничего ты не знаешь, Ян из Снова. Зима близко, но за метриками всегда тепло.",
+    "be": "Нічога ты не ведаеш, Ян са Снова. Зіма блізка, але за метрыкамі заўсёды цёпла.",
+    "en": "You know nothing, Jan of Snoŭ. Winter is coming, but it is always warm over the registers."
    },
    "about": {
     "ru": "Снов — местечко в Несвижском уезде, недалеко от владений Радзивиллов.",
@@ -260,9 +260,9 @@
     "en": "Snoŭ is a small town in the Nieśwież district, not far from the Radziwiłł estates."
    },
    "need": {
-    "ru": "Найти одну кнопку в «Статуте»",
-    "be": "Знайсці адну кнопку ў «Статуце»",
-    "en": "Find a certain button in the Statute"
+    "ru": "Нажать какую-то кнопку",
+    "be": "Націснуць нейкую кнопку",
+    "en": "Press a certain button"
    },
    "cond": {
     "type": "flag",
