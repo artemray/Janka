@@ -1058,21 +1058,23 @@ b.hit { font-weight: 700; color: var(--ink); }
 .r-plus { color: var(--teal); } .r-minus { color: var(--red); } .r-zero { color: var(--grey); }
 .r-tbl { margin-top: 6px; }
 .r-tbl table { width: 100%; font-size: 13px; }
-.r-why { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(260px, 1fr); gap: 14px 32px; align-items: start; }
-@media (max-width: 760px) { .r-why { grid-template-columns: 1fr; } }
+.r-why { display: grid; gap: 14px; }   /* «О чём этот проект» и «Первые в Державе» — две карточки одного вида, одна под другой (01.12.2026) */
+.r-why > div, .r-top { padding: 14px 18px; background: var(--paper); border: 1px solid var(--line2); border-top: 3px solid var(--gold); border-radius: 10px; box-shadow: 0 4px 12px rgba(43,39,35,.05); }
+.r-why h2, .r-top h3 { margin: 0 0 8px; font: 700 19px/1.2 var(--serif); }
 .r-why p { margin: 0 0 8px; color: var(--ink2); }
 .r-nums { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; margin: 10px 0 0 !important; padding-top: 8px; border-top: 1px solid var(--line2); font-size: 13.5px; color: var(--muted); }
 .r-nums b { font: 700 18px/1.1 var(--serif); color: var(--teal); font-variant-numeric: tabular-nums; }
-.r-top { padding: 12px 14px; background: var(--paper); border: 1px solid var(--line2); border-top: 3px solid var(--gold); border-radius: 10px; box-shadow: 0 4px 12px rgba(43,39,35,.05); }
 .r-top[hidden] { display: none; }
-.r-top h3 { margin: 0 0 2px; font: 700 16px/1.2 var(--serif); }
-.r-top-list { color: var(--muted); font-size: 13.5px; }
-.r-top-it { display: flex; gap: 10px; align-items: flex-start; padding: 7px 0; border-bottom: 1px solid var(--line2); }
-.r-top-it:last-child { border-bottom: 0; padding-bottom: 0; }
+.r-top-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); color: var(--muted); font-size: 13.5px; }
+.r-top-it { display: flex; gap: 10px; align-items: flex-start; padding: 4px 14px; border-left: 1px solid var(--line2); }
+.r-top-it:first-child { border-left: 0; padding-left: 0; }
+.r-top-it:last-child { padding-right: 0; }
 .r-top-it img { flex: 0 0 40px; width: 40px; height: 40px; border-radius: 50%; object-fit: cover; background: var(--line2); }
 .r-top-it small { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
 .r-top-it b { display: block; font: 700 15.5px/1.25 var(--serif); color: var(--ink); }
 .r-top-it span { display: block; font-size: 13px; color: var(--ink2); line-height: 1.35; }
+@media (max-width: 900px) { .r-top-list { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 10px; } .r-top-it:nth-child(odd) { border-left: 0; padding-left: 0; } .r-top-it:nth-child(even) { padding-right: 0; } }
+@media (max-width: 520px) { .r-top-list { grid-template-columns: 1fr; } .r-top-it { border-left: 0; padding: 7px 0; border-top: 1px solid var(--line2); } .r-top-it:first-child { border-top: 0; } }
 .wal-hide { display: flex; gap: 8px; align-items: flex-start; margin: 10px 0; font-size: 14px; color: var(--muted); cursor: pointer; }
 .wal-hide input { margin-top: 3px; }
 .r-example .r-ex2 { margin: 8px 0 0; padding-top: 6px; border-top: 1px solid var(--line2); font-size: 13px; color: var(--muted); }
