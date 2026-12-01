@@ -40844,5 +40844,50 @@
    "be": "Мінскі павет, Мінская губерня",
    "en": "Minsk district, Minsk governorate"
   }
+ },
+ {
+  "id": "bahapolle",
+  "name": {
+   "ru": "Богополье",
+   "be": "Багаполле",
+   "en": "Bahapolle"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "bhp-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 54,
+    "households": 7,
+    "m": 26,
+    "f": 28
+   },
+   {
+    "key": "bhp-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 83,
+    "households": 8,
+    "m": 39,
+    "f": 44
+   }
+  ],
+  "page": true,
+  "alt": "Богополье Багаполле Bahapolle Bohopolie Bogopolje",
+  "region": {
+   "ru": "Юревичская волость, Игуменский уезд, Минская губерния",
+   "be": "Юрэвіцкая воласць, Ігуменскі павет, Мінская губерня",
+   "en": "Jurevičy volost, Ihumień district, Minsk governorate"
+  }
  }
 ]

@@ -70,7 +70,7 @@
  "uzdzienskaja": {"ru": "Узденская волость", "be": "Уздзенская воласць", "en": "Uzdzienskaja volost", "uezd": "ihumienski", "places": []},
  "cytvianskaja": {"ru": "Цитвянская волость", "be": "Цытвянская воласць", "en": "Cytvianskaja volost", "uezd": "ihumienski", "places": []},
  "sackaja": {"ru": "Шацкая волость", "be": "Шацкая воласць", "en": "Šackaja volost", "uezd": "ihumienski", "places": []},
- "jurevickaja": {"ru": "Юревичская волость", "be": "Юрэвіцкая воласць", "en": "Jurevickaja volost", "uezd": "ihumienski", "places": []},
+ "jurevickaja": {"ru": "Юревичская волость", "be": "Юрэвіцкая воласць", "en": "Jurevickaja volost", "uezd": "ihumienski", "places": ["v:bahapolle"]},
  "jaksyckaja": {"ru": "Якшицкая волость", "be": "Якшыцкая воласць", "en": "Jakšyckaja volost", "uezd": "ihumienski", "places": []},
  "biarozauskaja": {"ru": "Березовская волость", "be": "Бярозаўская воласць", "en": "Biarozaŭskaja volost", "uezd": "mozyrski", "places": []},
  "bujnavickaja": {"ru": "Буйновичская волость", "be": "Буйнавіцкая воласць", "en": "Bujnavickaja volost", "uezd": "mozyrski", "places": []},
