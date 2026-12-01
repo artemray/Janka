@@ -203,8 +203,10 @@
     const lang = LANG === 'be' ? 'be' : 'ru';
     const role = (title, names, isAdj) => {
       if (!names.length) return '';
-      if (LANG === 'en') return `${title} of ${andJoin(names)}`;
-      return `${title} ${andJoin(names.map((x) => (isAdj ? adj(x, lang, f) : gen(x, lang)) || x))}`;
+      if (LANG === 'en') return `${title} of ${names.length > 4 ? names.slice(0, 3).join(', ') + ` and ${names.length - 3} more` : andJoin(names)}`;
+      const d = names.map((x) => (isAdj ? adj(x, lang, f) : gen(x, lang)) || x);
+      /* длинный список — первые три и «ещё N» */
+      return `${title} ${d.length > 4 ? d.slice(0, 3).join(', ') + L3(` и ещё ${d.length - 3}`, ` і яшчэ ${d.length - 3}`, ` and ${d.length - 3} more`) : andJoin(d)}`;
     };
     const parts = [
       role(rankName('староста', P.sex), by('u'), true),
@@ -216,7 +218,7 @@
     return parts.join(LANG === 'en' ? '; ' : ', ');
   };
   const AV = { 'крестьянин': 'k', 'шляхтич': 's', 'державца': 's', 'староста': 'st' };
-  const CAT = [['rich', (f) => (f ? L3('Самая богатая', 'Самая багатая', 'The wealthiest') : L3('Самый богатый', 'Самы багаты', 'The wealthiest'))], ['fresh', L3('Больше всего новых записей', 'Больш за ўсё новых запісаў', 'Most new records')], ['edits', L3('Больше всего правок', 'Больш за ўсё правак', 'Most corrections')]];   /* порядок — решение автора 01.12.2026 */
+  const CAT = [['rich', (f) => (f ? L3('Самая богатая', 'Самая багатая', 'The wealthiest') : L3('Самый богатый', 'Самы багаты', 'The wealthiest'))], ['fresh', L3('Больше всего новых записей', 'Больш за ўсё новых запісаў', 'Most new records')], ['edits', L3('Больше всего правок', 'Больш за ўсё правак', 'Most corrections')], ['lands', L3('Больше всего дедичных владений', 'Больш за ўсё дзедзічных уладанняў', 'Most villages held')]];   /* порядок — решение автора 01.12.2026 */
   async function loadRating() {
     const box = document.getElementById('r-top'); if (!box) return;
     try {

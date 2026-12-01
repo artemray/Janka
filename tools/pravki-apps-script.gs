@@ -250,7 +250,8 @@ function rating() {
     edits: best((uid) => ed[uid] || 0),
     rows: best((uid) => Object.keys(uniq[uid] || {}).length),
     fresh: best((uid) => vn[uid] || 0),
-    rich: best((uid) => { try { return wallet(uid).balance; } catch (e) { return 0; } }) };
+    rich: best((uid) => { try { return wallet(uid).balance; } catch (e) { return 0; } }),
+    lands: best((uid) => people[uid].lands.filter((x) => x[0] === 'v' || x[0] === 'o').length) };   // больше всего дедичных владений (деревень)
   try { c.put('rating1', JSON.stringify(res), 600); } catch (e) {}
   return res;
 }
