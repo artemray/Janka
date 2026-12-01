@@ -168,8 +168,17 @@ function oldWant(people) {
 }
 
 /* люди: поиск и листание (решение автора 30.11.2026: 700+ человек); состояние переживает перерисовку */
-const PPL = { q: '', r: '', page: 0, per: 20 };   /* 20 человек на лист (решение автора 30.11.2026) */
-const EDP = { page: 0, per: 20 };   /* правки — тоже по 20 на лист */
+const PPL = { q: '', r: '', page: 0, per: 10 };   /* 10 человек на лист (решение автора 01.12.2026; было 20) */
+const EDP = { page: 0, per: 10 };   /* правки — тоже по 10 на лист */
+const CLP = { page: 0, per: 5 };    /* заявки на владение — по 5 на лист (решение автора 01.12.2026) */
+function clView() {
+  const rows = [...box.querySelectorAll('.cl-body tr')], pages = Math.max(1, Math.ceil(rows.length / CLP.per));
+  if (CLP.page >= pages) CLP.page = pages - 1;
+  rows.forEach((tr, i) => { tr.hidden = Math.floor(i / CLP.per) !== CLP.page; });
+  const pg = document.getElementById('cl-pg'); if (!pg) return;
+  pg.innerHTML = pages > 1 ? `<span class="pages"><button type="button" data-cp="-1"${CLP.page ? '' : ' disabled'}>← Назад</button><span>стр. ${CLP.page + 1} из ${pages}</span><button type="button" data-cp="1"${CLP.page < pages - 1 ? '' : ' disabled'}>Вперёд →</button></span>` : '';
+  pg.querySelectorAll('[data-cp]').forEach((b) => b.addEventListener('click', () => { CLP.page += +b.dataset.cp; clView(); document.getElementById('adm-claims').scrollIntoView({ block: 'start' }); }));
+}
 function edView() {
   const rows = [...box.querySelectorAll('.ed-body tr')], pages = Math.max(1, Math.ceil(rows.length / EDP.per));
   if (EDP.page >= pages) EDP.page = pages - 1;
@@ -215,7 +224,7 @@ function draw(d) {
 
   <section class="acct-card mem-acc adm-sec" id="adm-people">
     <h2>Люди и сословия</h2>
-    <p class="mem-none">Шляхтич становится дедичем деревни или калятаром храма, когда вы отдаёте их ему; державца держит волость (состав волостей — справочник data/spravochnik/volosti.json, ведёт составитель); староста держит целый уезд (уезд храма или места — справочник data/uezd-map.json). Державце и старосте, как и шляхтичу, можно дать и отдельные деревни и храмы — тогда в них он ещё и дедич или калятар. Там они правят записи сразу, без проверки, разбирают чужие правки и проверяют воспоминания (на этой же странице, у них она называется «Управление владением»). Доход с владений — грош с чужих правок на их землях (внесённых и отклонённых, подтверждённых и удалённых воспоминаний): дедичу за каждые 10 в деревне, калятару за 25 в храме, державце за 25 в волости, старосте за 50 в уезде, великому князю за 100 по всему сайту; свои правки дают только грош автору; в остальных местах и у крестьян правки идут на разбор. У деревни один дедич, у храма может быть несколько калятаров, у волости один державца, у уезда один староста; их имена видны на странице места или храма («Дедич: …», «Калятары: …»). Здесь только те, кто заходил на сайт с подтверждённой почтой после 28.11.2026; полный список аккаунтов — в консоли Firebase: Authentication → Users.</p>
+    <p class="mem-none">Шляхтичу отдают деревни (дедич) и храмы (калятар), державце — волости, старосте — уезды. На своих землях они правят записи без проверки, разбирают чужие правки и воспоминания и получают грош с чужих правок: дедич за каждые 10, калятар и державца за 25, староста за 50, великий князь за 100. Здесь — вошедшие с подтверждённой почтой после 28.11.2026.</p>
     <div class="adm-find"><input type="search" id="ppl-q" placeholder="Имя, почта или владение" autocomplete="off" value="${esc(PPL.q)}">
       <select id="ppl-r"><option value="">все сословия</option>${['великий князь', 'староста', 'державца', 'шляхтич', 'крестьянин'].map((r) => `<option${PPL.r === r ? ' selected' : ''}>${r}</option>`).join('')}<option value="*"${PPL.r === '*' ? ' selected' : ''}>все, кроме крестьян</option></select>
       <span class="mem-none" id="ppl-n"></span></div>
@@ -255,7 +264,7 @@ function draw(d) {
     <div class="pager" id="ed-pg"></div>
   </section>`;
 
-  edView();
+  edView(); clView();
   const vf = box.querySelector('#vf-form');
   if (vf) vf.addEventListener('submit', async (e) => {
     e.preventDefault(); const m = box.querySelector('#vf-msg'), btn = vf.querySelector('button'); btn.disabled = true; m.textContent = 'проверяю…';
@@ -321,17 +330,17 @@ function draw(d) {
 }
 function alertRow(el, err, msg) { const td = el.closest('td'); const s = document.createElement('small'); s.textContent = ' ошибка: ' + err + (msg ? ' — ' + msg : ''); td.appendChild(s); }
 
-/* заявки на владение: новые — с кнопками, решённые — последние 20 */
+/* заявки на владение: новые — с кнопками, решённые — последние 20; по 5 на лист */
 function claimsHtml(C) {
   if (!C.length) return '';
   const nw = C.filter((c) => c.status === 'новая').length;
   return `<section class="acct-card mem-acc adm-sec" id="adm-claims">
     <h2>Заявки на владение${nw ? ` · новых ${nw}` : ''}</h2>
     <p class="mem-none">Человек просит деревню без дедича или калятарство храма и объясняет, почему. «Принять» — место добавляется в его владения; крестьянин становится шляхтичем. Ответ (необязательно) человек увидит в «Имуществе».</p>
-    <div class="tablebox"><table class="adm-t"><thead><tr><th>Дата</th><th>Кто</th><th>Что</th><th>Обоснование</th><th>Решение</th></tr></thead><tbody>
+    <div class="tablebox"><table class="adm-t"><thead><tr><th>Дата</th><th>Кто</th><th>Что</th><th>Обоснование</th><th>Решение</th></tr></thead><tbody class="cl-body">
     ${C.map((c) => `<tr data-row="${c.row}"><td class="nowrap">${esc(c.date)}</td><td><b>${esc(c.name || '—')}</b><br><small>${esc(c.email)}</small></td><td>${landLink(c.target)}</td>
       <td style="max-width:420px;white-space:pre-wrap">${esc(c.why)}</td>
       <td>${c.status === 'новая' ? `<div class="cl-act"><input type="text" class="cl-note" placeholder="ответ (необязательно)" maxlength="500"><span><button type="button" class="linkbtn cl-yes" data-claim="accept">✓ Принять</button><button type="button" class="linkbtn cl-no" data-claim="reject">✕ Отклонить</button></span></div>`
         : `${esc(c.status)}${c.note ? `<br><small>${esc(c.note)}</small>` : ''}`}</td></tr>`).join('')}
-    </tbody></table></div></section>`;
+    </tbody></table></div><div class="pager" id="cl-pg"></div></section>`;
 }

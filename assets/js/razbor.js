@@ -23,6 +23,8 @@ const S = {
     own: L3('Свои правки разбирать нельзя.', 'Свае праўкі разбіраць нельга.', 'You cannot review your own corrections.'), forbidden: L3('Это не ваша деревня или храм.', 'Гэта не ваша вёска ці храм.', 'This is not your village or church.'),
     apply: L3('Не получилось внести:', 'Не атрымалася ўнесці:', 'Could not put it in:'), any: L3('Не получилось. Попробуйте ещё раз.', 'Не атрымалася. Паспрабуйце яшчэ раз.', 'Something went wrong. Please try again.') },
   more: (n) => L3(`и ещё ${n}`, `і яшчэ ${n}`, `and ${n} more`),
+  prev: L3('← Назад', '← Назад', '← Back'), next: L3('Вперёд →', 'Наперад →', 'Next →'),
+  page: (a, b) => L3(`стр. ${a} из ${b}`, `стар. ${a} з ${b}`, `page ${a} of ${b}`),
 };
 const fmtD = (iso) => (iso ? new Date(iso + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'short' }) : '');
 const NAMES = {};
@@ -66,10 +68,20 @@ function draw(box, q) {
   const sec = document.createElement('section'); sec.className = 'acct-card mem-acc rz'; sec.id = 'razbor';
   const head = () => `<h2>${esc(S.title)} <span class="mem-n">${left}</span></h2>
     <p class="mem-none">${esc(q.all ? S.leadAll : S.leadDed)}</p><p class="rz-stat">${esc(S.done(reviewed))}</p>`;
-  const SHOW = 30;
-  sec.innerHTML = `<div class="rz-head">${head()}</div><div class="rz-list">${q.list.length ? q.list.slice(0, SHOW).map(card).join('') : `<p class="mem-none">${esc(S.none)}</p>`}</div>
-    ${q.list.length > SHOW ? `<p class="mem-none">${esc(S.more(q.list.length - SHOW))}</p>` : ''}`;
+  /* по 10 правок на лист (решение автора 01.12.2026; было 30 и «и ещё N») */
+  const PER = 10; let page = 0;
+  sec.innerHTML = `<div class="rz-head">${head()}</div><div class="rz-list">${q.list.length ? q.list.map(card).join('') : `<p class="mem-none">${esc(S.none)}</p>`}</div>
+    <div class="pager rz-pg"></div>`;
   box.appendChild(sec);
+  const view = () => {
+    const cards = [...sec.querySelectorAll('.rz-list > .rz-card')], pages = Math.max(1, Math.ceil(cards.length / PER));
+    if (page >= pages) page = pages - 1;
+    cards.forEach((c, i) => { c.hidden = Math.floor(i / PER) !== page; });
+    const pg = sec.querySelector('.rz-pg');
+    pg.innerHTML = pages > 1 ? `<span class="pages"><button type="button" data-rp="-1"${page ? '' : ' disabled'}>${esc(S.prev)}</button><span>${esc(S.page(page + 1, pages))}</span><button type="button" data-rp="1"${page < pages - 1 ? '' : ' disabled'}>${esc(S.next)}</button></span>` : '';
+    pg.querySelectorAll('[data-rp]').forEach((b) => b.addEventListener('click', () => { page += +b.dataset.rp; view(); sec.scrollIntoView({ block: 'start' }); }));
+  };
+  view();
   if (location.hash === '#razbor') sec.scrollIntoView({ block: 'start' });
   sec.querySelectorAll('.rz-card').forEach((c) => c.querySelectorAll('[data-v]').forEach((b) => b.addEventListener('click', async () => {
     const e = q.list[+c.dataset.i], msg = c.querySelector('.rz-res'), inp = c.querySelector('.rz-new');

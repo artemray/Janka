@@ -49,6 +49,13 @@ const S = {
     'Новыя ўспаміны ўжо апублікаваныя. Пацвердзіце сапраўдныя або выдаліце спам: пацверджаны ўспамін прыносіць грош аўтару і лічыцца ў даход з вашых уладанняў.',
     'New memories are already published. Confirm genuine ones or delete spam: a confirmed memory earns its author a grosz and counts toward the income from your lands.'),
   verifiedList: L3('Подтверждённые', 'Пацверджаныя', 'Confirmed'),
+  yes: L3('✓ Одобрить', '✓ Ухваліць', '✓ Approve'), no: L3('✕ Не одобрить', '✕ Не ўхваляць', '✕ Reject'),
+  noSure: L3('Точно удалить?', 'Сапраўды выдаліць?', 'Delete it?'),
+  modOne: L3('По одному: «Одобрить» — воспоминание подтверждено, автору грош; «Не одобрить» — оно удаляется.',
+    'Па адным: «Ухваліць» — успамін пацверджаны, аўтару грош; «Не ўхваляць» — ён выдаляецца.',
+    'One at a time: “Approve” confirms the memory and earns its author a grosz; “Reject” deletes it.'),
+  of: (a, b) => L3(`${a} из ${b}`, `${a} з ${b}`, `${a} of ${b}`),
+  prev: L3('← Предыдущее', '← Папярэдні', '← Previous'), next: L3('Следующее →', 'Наступны →', 'Next →'),
   del: L3('удалить', 'выдаліць', 'delete'),
   delSure: L3('Удалить это воспоминание?', 'Выдаліць гэты ўспамін?', 'Delete this memory?'),
   mod: L3('Новые воспоминания', 'Новыя ўспаміны', 'New memories'),
@@ -329,19 +336,27 @@ async function modSection(box, u, lands) {
     return all.flatMap((x) => x.docs);
   };
   const tell = (id, act) => (window.JankaApi ? window.JankaApi('mem', { id, act }).catch(() => null) : Promise.resolve(null));
-  const draw = async () => {
-    const [p, ver] = await Promise.all([get(['pending', 'published']), get(['verified'])]);
-    const pend = p.map((d) => ({ id: d.id, ...d.data() })).filter((s) => s.authorUid !== u.uid).sort(byDate).reverse();
-    const done = ver.map((d) => ({ id: d.id, ...d.data() })).sort(byDate);
-    mod.innerHTML = `<h2>${esc(lands ? S.modDed : S.mod)} <span class="mem-n">${pend.length}</span></h2><p class="mem-none">${esc(S.modLead2)}</p>
-      ${pend.length ? pend.map((s) => `<article class="mem-card open" data-id="${esc(s.id)}">
+  let cur = 0, pend = [], done = [];
+  const draw = async (keep) => {
+    if (!keep) {
+      const [p, ver] = await Promise.all([get(['pending', 'published']), get(['verified'])]);
+      pend = p.map((d) => ({ id: d.id, ...d.data() })).filter((s) => s.authorUid !== u.uid).sort(byDate).reverse();
+      done = ver.map((d) => ({ id: d.id, ...d.data() })).sort(byDate);
+    }
+    /* по одному (решение автора 01.12.2026): одно воспоминание, «Одобрить» / «Не одобрить», листание ← → */
+    if (cur >= pend.length) cur = Math.max(0, pend.length - 1);
+    const s = pend[cur];
+    mod.innerHTML = `<h2>${esc(lands ? S.modDed : S.mod)} <span class="mem-n">${pend.length}</span></h2><p class="mem-none">${esc(S.modOne)}</p>
+      ${s ? `<article class="mem-card open" data-id="${esc(s.id)}">
         <p class="mem-where"><a href="${targetUrl(s.target)}">${esc(nameOf(s.targetName))}</a> · ${esc(s.authorName || S.anonName)} · ${esc(fmt(s.createdAt))}</p>
         <h3>${esc(s.title || '')}</h3><div class="mem-text">${paras(s.text)}</div>
-        <div class="mem-btns"><button type="button" class="btn-line" data-act="ok">${esc(S.ok)}</button><button type="button" class="linkbtn danger" data-act="del">${esc(S.spam)}</button></div></article>`).join('') : `<p class="mem-none">${esc(S.modNone)}</p>`}
+        <div class="mem-btns"><button type="button" class="btn-line" data-act="ok">${esc(S.yes)}</button><button type="button" class="btn-line mem-no" data-act="del" data-one="1">${esc(S.no)}</button></div></article>
+        ${pend.length > 1 ? `<div class="pager"><span class="pages"><button type="button" data-mp="-1"${cur ? '' : ' disabled'}>${esc(S.prev)}</button><span>${esc(S.of(cur + 1, pend.length))}</span><button type="button" data-mp="1"${cur < pend.length - 1 ? '' : ' disabled'}>${esc(S.next)}</button></span></div>` : ''}` : `<p class="mem-none">${esc(S.modNone)}</p>`}
       ${done.length ? `<details class="mem-pub"><summary>${esc(S.verifiedList)} (${done.length})</summary>${done.map((s) => `<div class="mem-row" data-id="${esc(s.id)}"><div><a href="${targetUrl(s.target)}">${esc(nameOf(s.targetName))}</a> · <b>${esc(s.title || '—')}</b><span class="mem-date">${esc(fmt(s.createdAt))}</span></div><button type="button" class="linkbtn danger" data-act="del">${esc(S.spam)}</button></div>`).join('')}</details>` : ''}`;
+    mod.querySelectorAll('[data-mp]').forEach((b) => b.addEventListener('click', () => { cur += +b.dataset.mp; draw(true); }));
     mod.querySelectorAll('[data-act]').forEach((b) => b.addEventListener('click', async () => {
       const row = b.closest('[data-id]'), id = row.dataset.id, act = b.dataset.act;
-      if (act === 'del' && !b.dataset.sure) { b.dataset.sure = 1; b.textContent = S.delSure; return; }
+      if (act === 'del' && !b.dataset.sure) { b.dataset.sure = 1; b.textContent = b.dataset.one ? S.noSure : S.delSure; return; }
       row.querySelectorAll('button').forEach((x) => { x.disabled = true; });
       try {
         await tell(id, act);
