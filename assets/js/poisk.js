@@ -124,28 +124,105 @@ const POISK_VER = ((document.currentScript && document.currentScript.src) || '')
       const jobs = (await buildJobs()).filter((j) => keys.includes(j.key) && j.sheet);
       let changed = 0;
       await pool(jobs, 4, async (j) => { const rows = await j.sheet(); if (rows.length) { const it = j.make(rows); it.forEach((r) => { r.k = j.key; }); parts[j.key] = it; changed++; } });
-      if (changed) { all = flat(); run(true); }
+      if (changed) { all = flat(); run('fresh'); }
     }, 1200);
   };
-  let limit = 100;
-  function run(fromFresh) {
+  /* точность (решение автора 01.12.2026): сначала точные совпадения, ниже — «начинается так же», ниже — похожие (с опечаткой);
+     выбор «точно / + начало / + похожие» запоминается; результаты — таблицей по страницам */
+  const SN = { exact: L3('Точно', 'Дакладна', 'Exact'), pre: L3('+ начало слова', '+ пачатак слова', '+ word start'), all: L3('+ похожие', '+ падобныя', '+ similar'),
+    lab: L3('Совпадения:', 'Супадзенні:', 'Matches:'),
+    g: [L3('Точные совпадения', 'Дакладныя супадзенні', 'Exact matches'), L3('Дальше — менее точные: начинаются так же', 'Далей — менш дакладныя: пачынаюцца гэтак жа', 'Less exact from here: starting the same way'), L3('Дальше — похожие написания (возможна опечатка)', 'Далей — падобныя напісанні (магчымая памылка)', 'From here: similar spellings (possible typos)')] };
+  let sens = 'all'; try { sens = localStorage.getItem('janka-sens') || 'all'; } catch (e) {}
+  const sensEl = document.createElement('div'); sensEl.className = 'sens'; $('count').before(sensEl);
+  const drawSens = () => { sensEl.innerHTML = `<span>${esc(SN.lab)}</span>` + ['exact', 'pre', 'all'].map((k) => `<button type="button" data-s="${k}" aria-pressed="${sens === k}">${esc(SN[k])}</button>`).join(''); };
+  drawSens();
+  sensEl.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; sens = b.dataset.s; try { localStorage.setItem('janka-sens', sens); } catch (er) {} drawSens(); page = 0; run(true); });
+  /* губерния / уезд / волость (решение автора 01.12.2026): по месту строки (храм p: или место v:) — data/uezd-map.json; волости пока назначены не всем местам */
+  const U = await loadUezd();
+  const pkOf = (r) => r.pk || (r.pk = r.pid ? 'p:' + r.pid : (/derevnja\.html\?v=([^&]+)/.exec(r.href || '') || [])[1] ? 'v:' + decodeURIComponent(/derevnja\.html\?v=([^&]+)/.exec(r.href)[1]) : (/prihod\.html\?p=([^&]+)/.exec(r.href || '') || [])[1] ? 'p:' + decodeURIComponent(/prihod\.html\?p=([^&]+)/.exec(r.href)[1]) : '');
+  const uzOf = (r) => U.m[pkOf(r)] || '', wOf = (r) => (U.mw || {})[pkOf(r)] || '';
+  const gubOf = (uz) => (U.u[uz] && U.u[uz].gub ? U.u[uz].gub.ru : '');
+  const GN = {}; Object.values(U.u).forEach((x) => { if (x.gub) GN[x.gub.ru] = x.gub; });
+  const geoCnt = { g: {}, u: {}, w: {} };
+  all.forEach((r) => { const uz = uzOf(r); if (!uz) return; const g = gubOf(uz); geoCnt.u[uz] = (geoCnt.u[uz] || 0) + 1; if (g) geoCnt.g[g] = (geoCnt.g[g] || 0) + 1; const w = wOf(r); if (w) geoCnt.w[w] = (geoCnt.w[w] || 0) + 1; });
+  const geo = { g: params.get('g') || '', u: params.get('u') || '', w: '' };
+  const geoEl = document.createElement('div'); geoEl.className = 'geo'; sensEl.before(geoEl);
+  const GL = { g: L3('Губерния', 'Губерня', 'Governorate'), u: L3('Уезд', 'Павет', 'District'), w: L3('Волость', 'Воласць', 'Volost'), any: L3('все', 'усе', 'all') };
+  const drawGeo = () => {
+    const sel = (k, opts) => `<label><span>${esc(GL[k])}</span><select data-k="${k}"${opts.length ? '' : ' disabled'}><option value="">${esc(GL.any)}</option>${opts.map(([v, n, c]) => `<option value="${esc(v)}"${geo[k] === v ? ' selected' : ''}>${esc(n)} (${c.toLocaleString('ru-RU')})</option>`).join('')}</select></label>`;
+    const by = (a, b) => a[1].localeCompare(b[1], LANG);
+    const gs = Object.keys(geoCnt.g).map((g) => [g, pick(GN[g] || { ru: g }), geoCnt.g[g]]).sort(by);
+    const us = Object.keys(geoCnt.u).filter((u) => !geo.g || gubOf(u) === geo.g).map((u) => [u, pick(U.u[u]), geoCnt.u[u]]).sort(by);
+    const ws = Object.keys(geoCnt.w).filter((w) => { const x = U.w[w]; return x && (!geo.u || x.uezd === geo.u) && (!geo.g || gubOf(x.uezd) === geo.g); }).map((w) => [w, pick(U.w[w]), geoCnt.w[w]]).sort(by);
+    /* волости пока назначены единицам мест — список закрыт (решение автора 01.12.2026), откроется с базой состава волостей */
+    geoEl.innerHTML = sel('g', gs) + sel('u', us) + `<label class="off" title="${esc(L3('Волости появятся, когда к ним будут привязаны деревни', 'Воласці з’явяцца, калі да іх будуць прывязаны вёскі', 'Volosts will be available once villages are assigned to them'))}"><span>${esc(GL.w)}</span><select disabled><option>${esc(L3('пока недоступно', 'пакуль недаступна', 'not yet available'))}</option></select></label>`;
+  };
+  drawGeo();
+  geoEl.addEventListener('change', (e) => {
+    const k = e.target.dataset.k; if (!k) return; geo[k] = e.target.value;
+    if (k === 'g') { if (geo.u && gubOf(geo.u) !== geo.g && geo.g) geo.u = ''; if (geo.w && geo.u === '' && geo.g && gubOf((U.w[geo.w] || {}).uezd) !== geo.g) geo.w = ''; }
+    if (k === 'u') { if (geo.w && geo.u && (U.w[geo.w] || {}).uezd !== geo.u) geo.w = ''; if (geo.u) geo.g = gubOf(geo.u); }
+    if (k === 'w' && geo.w) { geo.u = (U.w[geo.w] || {}).uezd || geo.u; geo.g = gubOf(geo.u); }
+    drawGeo(); lastQ = null; run();
+  });
+  const levelOf = (qt, ws) => {   /* 0 — все слова запроса есть целиком, 1 — какое-то только началом слова, 2 — какое-то похоже (опечатка, внутри слова) */
+    let worst = 0;
+    for (const q of qt) {
+      let best = 3;
+      for (const w of ws) { const l = w === q ? 0 : w.startsWith(q) ? 1 : (w.includes(q) || (q.length > 3 && lev(w, q) <= (q.length > 6 ? 2 : 1))) ? 2 : 3; if (l < best) best = l; if (!best) break; }
+      if (best > worst) worst = best; if (worst === 3) return 3;
+    }
+    return worst;
+  };
+  let page = 0, per = 50; try { per = +localStorage.getItem('janka-per') || 50; } catch (e) {}
+  if (![25, 50, 100, 200].includes(per)) per = 50;
+  const TYPEW = (r) => (r.tp === 'conv' ? (LANG === 'en' ? 'conversion' : LANG === 'be' ? 'пераход' : 'переход') : r.tp === 'list' ? t('listW') : r.tp === 'rev' ? (LANG === 'en' ? 'revision' : LANG === 'be' ? 'рэвізія' : 'ревизия') : r.tp === 'inv' ? (LANG === 'en' ? 'inventory' : LANG === 'be' ? 'інвентар' : 'инвентарь') : t(TYPE_KEY[r.tp]));
+  const rowHtml = (r) => `<tr><td>${r.href === '' ? esc(r.pname) : `<a href="${r.href || `prihod.html?p=${encodeURIComponent(r.pid)}`}">${esc(r.pname)}</a>`}</td><td>${esc(TYPEW(r))}</td><td class="nowrap">${esc(fmtDate(r.date))}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.a)}</td><td>${esc([r.b, r.c].filter(Boolean).join(' · '))}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}</td></tr>`;
+  let lastQ = null, hitsAll = [], cnt = [0, 0, 0];
+  function run(keepPage) {
     const q = $('q').value.trim(), pl = $('pl').value.trim();
-    const qs = new URLSearchParams(); if (q) qs.set('q', q); if (pl) qs.set('pl', pl);
+    const qs = new URLSearchParams(); if (q) qs.set('q', q); if (pl) qs.set('pl', pl); ['g', 'u', 'w'].forEach((k) => { if (geo[k]) qs.set(k, geo[k]); });
     history.replaceState(null, '', qs.toString() ? '?' + qs : location.pathname);
-    if (!q && !pl) { $('thead').innerHTML = ''; $('tbody').innerHTML = ''; $('more').innerHTML = ''; $('count').textContent = ''; return; }
-    const match = q ? makeMatcher(q) : null, mpl = pl ? makeMatcher(pl) : null;
-    const hits = all.filter((r) => (!mpl || mpl(r.lw)) && (!match || match(r.words)));
-    if (!fromFresh) freshen(hits);
+    sensEl.hidden = !q;
+    const hasGeo = !!(geo.g || geo.u || geo.w);
+    if (!q && !pl && !hasGeo) { $('thead').innerHTML = ''; $('tbody').innerHTML = ''; $('more').innerHTML = ''; $('count').textContent = ''; return; }
+    const key = [q, pl, geo.g, geo.u, geo.w].join('\u0001');
+    if (key !== lastQ || keepPage === 'fresh') {
+      const qt = words(q), mpl = pl ? makeMatcher(pl) : null;
+      const L = [[], [], []];
+      const okGeo = (r) => { if (!hasGeo) return true; const uz = uzOf(r); return (!geo.u || uz === geo.u) && (!geo.g || gubOf(uz) === geo.g) && (!geo.w || wOf(r) === geo.w); };
+      for (const r of all) { if (mpl && !mpl(r.lw)) continue; if (!okGeo(r)) continue; if (!qt.length) { L[0].push(r); continue; } const l = levelOf(qt, r.words); if (l < 3) L[l].push(r); }
+      cnt = L.map((x) => x.length); hitsAll = L.map((x, i) => x.map((r) => [i, r])).flat();
+      if (key !== lastQ) { page = 0; freshen(hitsAll.map((x) => x[1])); }
+      lastQ = key;
+    } else if (!keepPage) page = 0;
+    const maxL = sens === 'exact' ? 0 : sens === 'pre' ? 1 : 2;
+    const hits = hitsAll.filter((x) => x[0] <= maxL);
     $('thead').innerHTML = `<tr><th>${esc(t('parish'))}</th><th>${esc(t('type'))}</th><th>${esc(t('date'))}</th><th>${esc(t('person'))}</th><th></th><th></th></tr>`;
-    const guest = isGuest() && hits.length > GUEST_N, lim = guest ? GUEST_N : limit;
-    $('tbody').innerHTML = hits.slice(0, lim).map((r) => `<tr><td>${r.href === '' ? esc(r.pname) : `<a href="${r.href || `prihod.html?p=${encodeURIComponent(r.pid)}`}">${esc(r.pname)}</a>`}</td><td>${esc(r.tp === 'conv' ? (LANG === 'en' ? 'conversion' : LANG === 'be' ? 'пераход' : 'переход') : r.tp === 'list' ? t('listW') : r.tp === 'rev' ? (LANG === 'en' ? 'revision' : LANG === 'be' ? 'рэвізія' : 'ревизия') : r.tp === 'inv' ? (LANG === 'en' ? 'inventory' : LANG === 'be' ? 'інвентар' : 'инвентарь') : t(TYPE_KEY[r.tp]))}</td><td class="nowrap">${esc(fmtDate(r.date))}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${esc(r.a)}</td><td>${esc([r.b, r.c].filter(Boolean).join(' · '))}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
-    $('more').innerHTML = guest ? guestNote(hits.length) : hits.length > limit ? `<button type="button">${esc(t('showMore'))}</button>` : '';
-    const mb = $('more').querySelector('button'); if (mb) mb.addEventListener('click', () => { limit += 200; run(); });
-    $('count').textContent = t('shown').replace('%', Math.min(lim, hits.length).toLocaleString('ru-RU')).replace('#', hits.length.toLocaleString('ru-RU'));
+    const guest = isGuest() && hits.length > GUEST_N;
+    const pp = guest ? GUEST_N : per, pages = Math.max(1, Math.ceil(hits.length / pp));
+    if (page >= pages) page = pages - 1;
+    const slice = hits.slice(page * pp, page * pp + pp);
+    let prev = page * pp > 0 ? hits[page * pp - 1][0] : -1, html = '';
+    /* одна таблица: точные — первыми, дальше менее точные; на стыке — только тонкая черта (решение автора 01.12.2026) */
+    /* подпись — только на стыке (и вверху страницы, если она начинается не с точных): «дальше — менее точные» */
+    slice.forEach(([g, r], i) => { if (g > 0 && (g !== prev || i === 0)) html += `<tr class="lvl"><td colspan="6">↓ ${esc(SN.g[g])} · ${cnt[g].toLocaleString('ru-RU')}</td></tr>`; prev = g; html += rowHtml(r); });
+    $('tbody').innerHTML = html || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}${q && maxL < 2 && cnt[maxL + 1] + (maxL === 0 ? cnt[2] : 0) ? ` <button type="button" class="linkbtn" id="sens-more">${esc(L3('Показать похожие', 'Паказаць падобныя', 'Show similar'))}</button>` : ''}</td></tr>`;
+    const sm = $('sens-more'); if (sm) sm.addEventListener('click', () => { sens = 'all'; try { localStorage.setItem('janka-sens', sens); } catch (er) {} drawSens(); run(true); });
+    $('more').innerHTML = guest ? guestNote(hits.length) : hits.length > 25 ? `<div class="pager">
+      <label>${esc(t('perPage'))} <select id="per">${[25, 50, 100, 200].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
+      ${pages > 1 ? `<span class="pages"><button type="button" id="pg-prev"${page === 0 ? ' disabled' : ''}>${esc(t('prev'))}</button><span>${esc(t('pageOf').replace('%', page + 1).replace('#', pages))}</span><button type="button" id="pg-next"${page >= pages - 1 ? ' disabled' : ''}>${esc(t('next'))}</button></span>` : ''}</div>` : '';
+    const ps = $('per'); if (ps) ps.addEventListener('change', (e) => { per = +e.target.value; try { localStorage.setItem('janka-per', per); } catch (er) {} page = 0; run(true); });
+    const pv = $('pg-prev'), nx = $('pg-next');
+    if (pv) pv.addEventListener('click', () => { page--; run(true); $('count').scrollIntoView({ block: 'start' }); });
+    if (nx) nx.addEventListener('click', () => { page++; run(true); $('count').scrollIntoView({ block: 'start' }); });
+    const from = hits.length ? page * pp + 1 : 0, to = Math.min(hits.length, page * pp + pp);
+    $('count').textContent = (hits.length ? `${from.toLocaleString('ru-RU')}–${to.toLocaleString('ru-RU')} ${L3('из', 'з', 'of')} ${hits.length.toLocaleString('ru-RU')}` : t('notFound'))
+      + (q && cnt[0] + cnt[1] + cnt[2] ? ` · ${L3('точных', 'дакладных', 'exact')} ${cnt[0]}, ${L3('по началу', 'па пачатку', 'word start')} ${cnt[1]}, ${L3('похожих', 'падобных', 'similar')} ${cnt[2]}` : '');
   }
   let timer;
-  ['q', 'pl'].forEach((id) => $(id).addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { limit = 100; run(); }, 250); }));
-  $('form').addEventListener('submit', (e) => { e.preventDefault(); limit = 100; run(); });
-  document.addEventListener('janka-user', () => run());
+  ['q', 'pl'].forEach((id) => $(id).addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => run(), 250); }));
+  $('form').addEventListener('submit', (e) => { e.preventDefault(); run(); });
+  document.addEventListener('janka-user', () => run(true));
   run();
 })();
