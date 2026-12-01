@@ -109,6 +109,7 @@ function addEdit(d, u) {
 const GK = 'великий князь';
 function normRank(v) { v = String(v || '').trim(); return v === GK || v === 'князь' || v === 'составитель' ? GK : v === 'староста' ? 'староста' : v === 'державца' ? 'державца' : v === 'шляхтич' || v === 'доверенный' ? 'шляхтич' : 'крестьянин'; }
 function rank(uid) {
+  if (MEMO && MEMO['Люди']) { const r = MEMO['Люди'].find((x) => String(x[0]) === uid); return normRank(r ? r[5] : ''); }   /* лист уже прочитан — без обращения к кэшу (рейтинг, 01.12.2026) */
   const c = CacheService.getScriptCache(), hit = c.get('r_' + uid); if (hit !== null) return hit;
   const r = rows('Люди').find((x) => String(x[0]) === uid);
   const out_ = normRank(r ? r[5] : '');
@@ -256,7 +257,7 @@ function rating() {
     fresh: best((uid) => vn[uid] || 0),
     rich: best((uid) => { try { return wallet(uid).balance; } catch (e) { return 0; } }),
     lands: best((uid) => people[uid].lands.filter((x) => x[0] === 'v' || x[0] === 'o').length) };   // больше всего дедичных владений (деревень)
-  try { c.put('rating1', JSON.stringify(res), 600); } catch (e) {}
+  try { c.put('rating1', JSON.stringify(res), 1800); } catch (e) {}
   return res;
 }
 function noRating(d, u) {
@@ -738,10 +739,15 @@ function volostMap() {
 }
 /* деревни, добавленные человеком в волость (лист «Состав волостей», решение автора 01.12.2026): по грошу за каждую,
    если она и сейчас в этой волости по его записи (последнее действие по паре — «добавлена» им); перенос не считается */
-function volAdded(uid) {
-  const sh = ss().getSheetByName('Состав волостей'); if (!sh) return 0;
-  const last = {}; sh.getDataRange().getValues().slice(1).forEach((r) => { const k = String(r[1]) + '|' + String(r[3]); if (String(r[1]) && String(r[3])) last[k] = [String(r[2]).trim(), String(r[7])]; });
-  return Object.keys(last).filter((k) => last[k][0] === 'добавлена' && last[k][1] === uid).length;
+function volAdded(uid) {   /* счёт по всем людям — один раз за запрос (MEMO.__va): рейтинг зовёт wallet для каждого человека */
+  if (!(MEMO && MEMO.__va)) {
+    const sh = ss().getSheetByName('Состав волостей'), n = {};
+    if (sh) { const last = {}; sh.getDataRange().getValues().slice(1).forEach((r) => { const k = String(r[1]) + '|' + String(r[3]); if (String(r[1]) && String(r[3])) last[k] = [String(r[2]).trim(), String(r[7])]; });
+      Object.keys(last).forEach((k) => { if (last[k][0] === 'добавлена') n[last[k][1]] = (n[last[k][1]] || 0) + 1; }); }
+    if (!MEMO) return n[uid] || 0;
+    MEMO.__va = n;
+  }
+  return MEMO.__va[uid] || 0;
 }
 function canVolost(uid, w) {
   const r = rank(uid); if (r === GK) return true;
@@ -1200,7 +1206,7 @@ function memSheet() {
   if (String(sh.getRange(1, 8).getValue()) !== 'Автор (UID)') sh.getRange(1, 1, 1, 8).setValues([['Дата', 'ID воспоминания', 'Место', 'Действие', 'Заголовок', 'Кто', 'UID', 'Автор (UID)']]);
   return sh;
 }
-const memCount = (uid) => { const sh = ss().getSheetByName('Воспоминания'); if (!sh) return 0; return rows('Воспоминания').filter((r) => String(r[6]) === uid).length; };
+const memCount = (uid) => { if (!(MEMO && MEMO['Воспоминания']) && !ss().getSheetByName('Воспоминания')) return 0; return rows('Воспоминания').filter((r) => String(r[6]) === uid).length; };
 function memReview(d, u) {
   const id = s(d.id, 80), act = d.act === 'del' ? 'удалено (спам)' : 'подтверждено';
   if (!/^[A-Za-z0-9_-]{6,80}$/.test(id)) return { ok: false, err: 'id' };

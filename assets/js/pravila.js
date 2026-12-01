@@ -224,7 +224,10 @@
     const box = document.getElementById('r-top'); if (!box) return;
     try {
       for (let i = 0; i < 30 && !window.JANKA_EDITS; i++) await new Promise((r) => setTimeout(r, 100));
-      const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"rating"}' })).json();
+      const ac = new AbortController(), tm = setTimeout(() => ac.abort(), 60000);   /* сервер не ответил за минуту — блок прячется, а не висит на «Загрузка…» */
+      const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"rating"}', signal: ac.signal })).json();
+      clearTimeout(tm);
+      if (r && !r.ok) console.warn('rating:', r.err, r.msg || '');
       if (!r || !r.ok) throw 0;
       const got = CAT.filter(([k]) => r[k]);
       if (!got.length) throw 0;
