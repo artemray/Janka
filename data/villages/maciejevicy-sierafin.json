@@ -1,0 +1,23 @@
+{
+ "id": "maciejevicy-sierafin",
+ "name": {
+  "ru": "Мацеевичи, имение",
+  "be": "Мацеевічы",
+  "en": "Maciejevičy"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Мацеевичи, имение Мацеевічы Maciejevičy Мацеевичи Мацкевичи Двор",
+ "docs": [],
+ "lat": 53.36454,
+ "lng": 28.197933,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

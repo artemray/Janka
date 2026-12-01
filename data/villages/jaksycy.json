@@ -1,0 +1,23 @@
+{
+ "id": "jaksycy",
+ "name": {
+  "ru": "Якшицы",
+  "be": "Якшыцы",
+  "en": "Jakšycy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Якшицы Якшыцы Jakšycy Акшицы Акшицы деревня",
+ "docs": [],
+ "lat": 53.622648,
+ "lng": 28.911856,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "amialisca",
+ "name": {
+  "ru": "Омелище",
+  "be": "Амялішча",
+  "en": "Amiališča"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Омелище Амялішча Amiališča Омелище застенок",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

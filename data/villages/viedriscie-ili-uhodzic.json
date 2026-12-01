@@ -1,0 +1,23 @@
+{
+ "id": "viedriscie-ili-uhodzic",
+ "name": {
+  "ru": "Ведрище или Угодзичъ",
+  "be": "Ведрище или Угодзичъ",
+  "en": "Viedriščie ili Uhodzič"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Ведрище или Угодзичъ Viedriščie ili Uhodzič Везрище или Укроздин",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

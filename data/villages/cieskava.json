@@ -1,0 +1,23 @@
+{
+ "id": "cieskava",
+ "name": {
+  "ru": "Тешково",
+  "be": "Цешкава",
+  "en": "Cieškava"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Тешково Цешкава Cieškava Цъшковъ Двор Цешиков",
+ "docs": [],
+ "lat": 53.563839,
+ "lng": 28.200529,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

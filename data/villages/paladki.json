@@ -1,0 +1,23 @@
+{
+ "id": "paladki",
+ "name": {
+  "ru": "Полядки",
+  "be": "Палядкі",
+  "en": "Paladki"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Полядки Палядкі Paladki Полятки Полятки Околица",
+ "docs": [],
+ "lat": 53.87009,
+ "lng": 28.69835,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "syc",
+ "name": {
+  "ru": "Сыч",
+  "be": "Сыч",
+  "en": "Syč"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Сыч Syč Сыч Деревня",
+ "docs": [],
+ "lat": 54.011943,
+ "lng": 28.752744,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

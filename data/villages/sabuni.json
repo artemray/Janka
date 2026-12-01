@@ -1,0 +1,23 @@
+{
+ "id": "sabuni",
+ "name": {
+  "ru": "Шабуни",
+  "be": "Шабуні",
+  "en": "Šabuni"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Шабуни Шабуні Šabuni Застенок Шабуни",
+ "docs": [],
+ "lat": 53.918072,
+ "lng": 28.18268,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

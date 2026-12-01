@@ -1,0 +1,23 @@
+{
+ "id": "asipovicy",
+ "name": {
+  "ru": "Осиповичи",
+  "be": "Асіповічы",
+  "en": "Asipovičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Осиповичи Асіповічы Asipovičy Осиповичи Деревня",
+ "docs": [],
+ "lat": 53.308463,
+ "lng": 28.638207,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

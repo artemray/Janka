@@ -1,0 +1,23 @@
+{
+ "id": "michalina",
+ "name": {
+  "ru": "Михалина",
+  "be": "Міхаліна",
+  "en": "Michalina"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Михалина Міхаліна Michalina Михалин Урочище Михалин",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

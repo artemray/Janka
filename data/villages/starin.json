@@ -1,0 +1,23 @@
+{
+ "id": "starin",
+ "name": {
+  "ru": "Старин",
+  "be": "Старин",
+  "en": "Starin"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Старин Starin Деревня Отарянк.",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

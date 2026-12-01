@@ -1,0 +1,23 @@
+{
+ "id": "duleva",
+ "name": {
+  "ru": "Дулево",
+  "be": "Дулева",
+  "en": "Duleva"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Дулево Дулева Duleva Дулево Фольварк",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

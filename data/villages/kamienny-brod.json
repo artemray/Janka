@@ -1,0 +1,23 @@
+{
+ "id": "kamienny-brod",
+ "name": {
+  "ru": "Каменный Брод",
+  "be": "Каменны Брод",
+  "en": "Kamienny Brod"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Каменный Брод Каменны Брод Kamienny Brod Двор Каменный Брод",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "klinok",
+ "name": {
+  "ru": "Клинок",
+  "be": "Клінок",
+  "en": "Klinok"
+ },
+ "kind": {
+  "ru": "село",
+  "be": "сяло",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Клинок Клінок Klinok Село Климок",
+ "docs": [],
+ "lat": 53.669891,
+ "lng": 28.187749,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

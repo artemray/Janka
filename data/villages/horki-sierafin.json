@@ -1,0 +1,23 @@
+{
+ "id": "horki-sierafin",
+ "name": {
+  "ru": "Горки",
+  "be": "Горкі",
+  "en": "Horki"
+ },
+ "kind": {
+  "ru": "село",
+  "be": "сяло",
+  "en": "village"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Горки Горкі Horki Горка Горка Село",
+ "docs": [],
+ "lat": 53.040154,
+ "lng": 28.051252,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

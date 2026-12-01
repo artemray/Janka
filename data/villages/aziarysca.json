@@ -1,0 +1,23 @@
+{
+ "id": "aziarysca",
+ "name": {
+  "ru": "Озерище",
+  "be": "Азярышча",
+  "en": "Aziaryšča"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Озерище Азярышча Aziaryšča Озерище Деревня",
+ "docs": [],
+ "lat": 53.409252,
+ "lng": 28.559164,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "haradzien",
+ "name": {
+  "ru": "Городень",
+  "be": "Гарадзень",
+  "en": "Haradzień"
+ },
+ "kind": {
+  "ru": "город",
+  "be": "горад",
+  "en": "town"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Городень Гарадзень Haradzień Двор Городно Двор",
+ "docs": [],
+ "lat": 53.427166,
+ "lng": 28.319834,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

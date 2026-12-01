@@ -1,0 +1,23 @@
+{
+ "id": "studzionka",
+ "name": {
+  "ru": "Студёнка",
+  "be": "Студзёнка",
+  "en": "Studzionka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Студёнка Студзёнка Studzionka Стюдионка Деревня Стиодионка",
+ "docs": [],
+ "lat": 53.973422,
+ "lng": 28.245356,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

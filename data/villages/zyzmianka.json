@@ -1,0 +1,23 @@
+{
+ "id": "zyzmianka",
+ "name": {
+  "ru": "Жизмянка",
+  "be": "Жызмянка",
+  "en": "Žyzmianka"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Жизмянка Жызмянка Žyzmianka Жижлянка Жилевичка Застенок",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

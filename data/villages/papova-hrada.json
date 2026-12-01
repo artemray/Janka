@@ -1,0 +1,23 @@
+{
+ "id": "papova-hrada",
+ "name": {
+  "ru": "Попова Гряда",
+  "be": "Папова Града",
+  "en": "Papova Hrada"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Попова Гряда Папова Града Papova Hrada Фольварок Попова Гряда Фольварок Попов Груд",
+ "docs": [],
+ "lat": 53.585217,
+ "lng": 28.603717,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

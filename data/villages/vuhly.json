@@ -1,0 +1,23 @@
+{
+ "id": "vuhly",
+ "name": {
+  "ru": "Углы",
+  "be": "Вуглы",
+  "en": "Vuhły"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Углы Вуглы Vuhły Углы Застенок",
+ "docs": [],
+ "lat": 54.25727,
+ "lng": 28.55295,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

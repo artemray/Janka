@@ -1,0 +1,23 @@
+{
+ "id": "dvoriscie",
+ "name": {
+  "ru": "Дворище",
+  "be": "Дворище",
+  "en": "Dvoriščie"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Дворище Dvoriščie Застенок Дворище",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

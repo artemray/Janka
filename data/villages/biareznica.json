@@ -1,0 +1,23 @@
+{
+ "id": "biareznica",
+ "name": {
+  "ru": "Березница",
+  "be": "Бярэзніца",
+  "en": "Biareznica"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Березница Бярэзніца Biareznica Березница Фольварк",
+ "docs": [],
+ "lat": 53.74065,
+ "lng": 29.103041,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

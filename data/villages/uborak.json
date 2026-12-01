@@ -1,0 +1,23 @@
+{
+ "id": "uborak",
+ "name": {
+  "ru": "Уборок",
+  "be": "Уборак",
+  "en": "Uborak"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Уборок Уборак Uborak Уборки Околица Уборки",
+ "docs": [],
+ "lat": 53.500744,
+ "lng": 28.570126,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

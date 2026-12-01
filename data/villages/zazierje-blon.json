@@ -1,0 +1,23 @@
+{
+ "id": "zazierje-blon",
+ "name": {
+  "ru": "Зазерье",
+  "be": "Зазер'е",
+  "en": "Zazierje"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Зазерье Зазер'е Zazierje Двор Зазерье",
+ "docs": [],
+ "lat": 53.659317,
+ "lng": 27.802841,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

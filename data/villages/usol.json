@@ -1,0 +1,23 @@
+{
+ "id": "usol",
+ "name": {
+  "ru": "Усолъ",
+  "be": "Усолъ",
+  "en": "Usoł"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Усолъ Usoł Околица Чесин",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

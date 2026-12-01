@@ -1,0 +1,23 @@
+{
+ "id": "samin",
+ "name": {
+  "ru": "Самин",
+  "be": "Самін",
+  "en": "Samin"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Самин Самін Samin Урочище Сомин",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

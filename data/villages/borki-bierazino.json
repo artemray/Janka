@@ -1,0 +1,23 @@
+{
+ "id": "borki-bierazino",
+ "name": {
+  "ru": "Борки",
+  "be": "Боркі",
+  "en": "Borki"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Борки Боркі Borki Борки Застенок",
+ "docs": [],
+ "lat": 53.833736,
+ "lng": 28.884083,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

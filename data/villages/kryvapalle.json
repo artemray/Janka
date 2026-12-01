@@ -1,0 +1,23 @@
+{
+ "id": "kryvapalle",
+ "name": {
+  "ru": "Кривополье",
+  "be": "Крывапалле",
+  "en": "Kryvapałle"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Кривополье Крывапалле Kryvapałle Кривое Поле Деревня Кривое Поле",
+ "docs": [],
+ "lat": 53.751209,
+ "lng": 28.20316,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

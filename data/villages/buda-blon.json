@@ -1,0 +1,23 @@
+{
+ "id": "buda-blon",
+ "name": {
+  "ru": "Буда",
+  "be": "Буда",
+  "en": "Buda"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Буда Buda Околица Буда",
+ "docs": [],
+ "lat": 53.459611,
+ "lng": 28.470668,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

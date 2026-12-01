@@ -1,0 +1,23 @@
+{
+ "id": "padrasochi",
+ "name": {
+  "ru": "Подроссохи",
+  "be": "Падрасохі",
+  "en": "Padrasochi"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Подроссохи Падрасохі Padrasochi Подрасохи Урочище Подрясли",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

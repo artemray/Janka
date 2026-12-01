@@ -1,0 +1,23 @@
+{
+ "id": "pieracoki",
+ "name": {
+  "ru": "Перетоки",
+  "be": "Перацокі",
+  "en": "Pieracoki"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Перетоки Перацокі Pieracoki Урочище Перетоки",
+ "docs": [],
+ "lat": 53.8495,
+ "lng": 28.1347,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

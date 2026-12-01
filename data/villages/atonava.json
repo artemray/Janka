@@ -1,0 +1,23 @@
+{
+ "id": "atonava",
+ "name": {
+  "ru": "Оттоново",
+  "be": "Атонава",
+  "en": "Atonava"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Оттоново Атонава Atonava Оттонов Фольварок Оттонов[..]",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

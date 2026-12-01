@@ -1051,6 +1051,130 @@
   }
  },
  {
+  "id": "sierafin-kasciol",
+  "name": {
+   "ru": "Серафин",
+   "be": "Серафін",
+   "en": "Sierafin"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.360657,
+  "lng": 28.369093,
+  "coverage": 1,
+  "years": "1867",
+  "stats": null,
+  "page": true,
+  "alt": "Серафин Серафін Sierafin Serafin Серафины Серафинский костёл касцёл kościół прихожане исповедные ведомости",
+  "selective": true,
+  "lists": [
+   "1867"
+  ],
+  "listStats": {
+   "year": "1867",
+   "people": 1369,
+   "hh": 192,
+   "places": 57
+  }
+ },
+ {
+  "id": "blon-kasciol",
+  "name": {
+   "ru": "Блонь",
+   "be": "Блонь",
+   "en": "Bloń"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.527198,
+  "lng": 28.176937,
+  "coverage": 1,
+  "years": "1867",
+  "stats": null,
+  "page": true,
+  "alt": "Блонь Bloń Blon Błoń костёл касцёл kościół прихожане исповедные ведомости",
+  "selective": true,
+  "lists": [
+   "1867"
+  ],
+  "listStats": {
+   "year": "1867",
+   "people": 2569,
+   "hh": 382,
+   "places": 115
+  }
+ },
+ {
+  "id": "bierazino-kasciol",
+  "name": {
+   "ru": "Березино",
+   "be": "Беразіно",
+   "en": "Bierazino"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.834671,
+  "lng": 28.993817,
+  "coverage": 1,
+  "years": "1867",
+  "stats": null,
+  "page": true,
+  "alt": "Березино Беразіно Bierazino Berezyna Березина Бярэзіна костёл касцёл kościół прихожане исповедные ведомости",
+  "selective": true,
+  "lists": [
+   "1867"
+  ],
+  "listStats": {
+   "year": "1867",
+   "people": 3171,
+   "hh": 483,
+   "places": 160
+  }
+ },
+ {
+  "id": "cervien-kasciol",
+  "name": {
+   "ru": "Червень (Игумен)",
+   "be": "Чэрвень (Ігумен)",
+   "en": "Červień (Ihumień)"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.714182,
+  "lng": 28.418141,
+  "coverage": 1,
+  "years": "1867",
+  "stats": null,
+  "page": true,
+  "alt": "Червень Чэрвень Červień Czerwień Игумен Ігумен Ihumień Ihumen Igumen костёл касцёл kościół прихожане исповедные ведомости",
+  "selective": true,
+  "lists": [
+   "1867"
+  ],
+  "listStats": {
+   "year": "1867",
+   "people": 2412,
+   "hh": 393,
+   "places": 117
+  }
+ },
+ {
   "id": "lubonicy",
   "name": {
    "ru": "Любоничи",

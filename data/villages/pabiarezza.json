@@ -1,0 +1,23 @@
+{
+ "id": "pabiarezza",
+ "name": {
+  "ru": "Побережье",
+  "be": "Пабярэжжа",
+  "en": "Pabiarežža"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Побережье Пабярэжжа Pabiarežža Мурава Фолварк",
+ "docs": [],
+ "lat": 54.054263,
+ "lng": 28.826784,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

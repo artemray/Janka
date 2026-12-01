@@ -1,0 +1,23 @@
+{
+ "id": "caslavava",
+ "name": {
+  "ru": "Чеславово",
+  "be": "Чаславава",
+  "en": "Časłavava"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Чеславово Чаславава Časłavava Фольварк Чеславово",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

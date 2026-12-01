@@ -1,0 +1,23 @@
+{
+ "id": "aminavicy",
+ "name": {
+  "ru": "Аминовичи",
+  "be": "Амінавічы",
+  "en": "Aminavičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Аминовичи Амінавічы Aminavičy Алиново Аминово",
+ "docs": [],
+ "lat": 53.482559,
+ "lng": 28.63295,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

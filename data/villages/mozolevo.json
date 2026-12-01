@@ -1,0 +1,23 @@
+{
+ "id": "mozolevo",
+ "name": {
+  "ru": "Мозолево",
+  "be": "Мозолево",
+  "en": "Mozolevo"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Мозолево Mozolevo Мозолево Застенок",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

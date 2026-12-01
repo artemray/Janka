@@ -1,0 +1,23 @@
+{
+ "id": "damavick",
+ "name": {
+  "ru": "Домовицк",
+  "be": "Дамавіцк",
+  "en": "Damavick"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Домовицк Дамавіцк Damavick Деревня Домовицк",
+ "docs": [],
+ "lat": 53.81824,
+ "lng": 28.49897,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "sastovka",
+ "name": {
+  "ru": "Шастовка",
+  "be": "Шастовка",
+  "en": "Šastovka"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Шастовка Šastovka Шастовка Фольварк",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

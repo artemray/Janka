@@ -1,0 +1,23 @@
+{
+ "id": "izabieleva",
+ "name": {
+  "ru": "Изабелево",
+  "be": "Ізабелева",
+  "en": "Izabieleva"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Изабелево Ізабелева Izabieleva Изабелиов Двор Изабелиов",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

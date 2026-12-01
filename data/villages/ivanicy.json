@@ -1,0 +1,23 @@
+{
+ "id": "ivanicy",
+ "name": {
+  "ru": "Иваничи",
+  "be": "Іванічы",
+  "en": "Ivaničy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Иваничи Іванічы Ivaničy Деревня Ивашичи",
+ "docs": [],
+ "lat": 53.663177,
+ "lng": 28.332249,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

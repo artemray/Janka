@@ -1,0 +1,23 @@
+{
+ "id": "astup",
+ "name": {
+  "ru": "Оступ",
+  "be": "Аступ",
+  "en": "Astup"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Оступ Аступ Astup Оступ Деревня",
+ "docs": [],
+ "lat": 53.647911,
+ "lng": 29.060518,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

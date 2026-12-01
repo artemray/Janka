@@ -1,0 +1,23 @@
+{
+ "id": "biarozauka",
+ "name": {
+  "ru": "Берёзовка 1",
+  "be": "Бярозаўка",
+  "en": "Biarozaŭka"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Берёзовка 1 Бярозаўка Biarozaŭka Березовка Березовка Застенок",
+ "docs": [],
+ "lat": 53.80194,
+ "lng": 29.13042,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

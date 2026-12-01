@@ -1,0 +1,23 @@
+{
+ "id": "carnievicy",
+ "name": {
+  "ru": "Черневичи",
+  "be": "Чарневічы",
+  "en": "Čarnievičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Черневичи Чарневічы Čarnievičy Чертовичи Чернювичи Деревня",
+ "docs": [],
+ "lat": 54.038437,
+ "lng": 28.756208,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

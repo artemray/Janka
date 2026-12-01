@@ -1,0 +1,23 @@
+{
+ "id": "dzierc",
+ "name": {
+  "ru": "Дерть",
+  "be": "Дзерць",
+  "en": "Dzierć"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Дерть Дзерць Dzierć Урочище Дзерцы",
+ "docs": [],
+ "lat": 53.65654,
+ "lng": 28.46094,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

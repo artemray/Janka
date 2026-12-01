@@ -1,0 +1,23 @@
+{
+ "id": "volchava",
+ "name": {
+  "ru": "Ольхово",
+  "be": "Вольхава",
+  "en": "Volchava"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Ольхово Вольхава Volchava Ольхов Двор Ольхов",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

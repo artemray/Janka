@@ -1,0 +1,23 @@
+{
+ "id": "bor-vialiki",
+ "name": {
+  "ru": "Бор Великий",
+  "be": "Бор Вялікі",
+  "en": "Bor Vialiki"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Бор Великий Бор Вялікі Bor Vialiki Бор Великий фольварк",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

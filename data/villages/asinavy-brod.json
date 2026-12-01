@@ -1,0 +1,23 @@
+{
+ "id": "asinavy-brod",
+ "name": {
+  "ru": "Осиновый Брод",
+  "be": "Асінавы Брод",
+  "en": "Asinavy Brod"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Осиновый Брод Асінавы Брод Asinavy Brod Урочище Ожиновый Брод",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

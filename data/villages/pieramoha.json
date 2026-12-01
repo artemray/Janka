@@ -1,0 +1,23 @@
+{
+ "id": "pieramoha",
+ "name": {
+  "ru": "Победа",
+  "be": "Перамога",
+  "en": "Pieramoha"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Победа Перамога Pieramoha Остраполе Двор Остраполе",
+ "docs": [],
+ "lat": 53.623601,
+ "lng": 28.010254,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

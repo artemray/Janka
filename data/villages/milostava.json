@@ -1,0 +1,23 @@
+{
+ "id": "milostava",
+ "name": {
+  "ru": "Милостово",
+  "be": "Мілостава",
+  "en": "Miłostava"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Милостово Мілостава Miłostava Милостов Милостов Фольварк",
+ "docs": [],
+ "lat": 53.78451,
+ "lng": 29.15351,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

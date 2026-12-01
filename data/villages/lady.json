@@ -1,0 +1,23 @@
+{
+ "id": "lady",
+ "name": {
+  "ru": "Ляды",
+  "be": "Ляды",
+  "en": "Lady"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Ляды Lady Двор Ляды",
+ "docs": [],
+ "lat": 53.77747,
+ "lng": 28.08681,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

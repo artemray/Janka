@@ -1,0 +1,23 @@
+{
+ "id": "haradzisca-bierazino",
+ "name": {
+  "ru": "Городище",
+  "be": "Гарадзішча",
+  "en": "Haradzišča"
+ },
+ "kind": {
+  "ru": "город",
+  "be": "горад",
+  "en": "town"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Городище Гарадзішча Haradzišča фольварк Городыще фольварк",
+ "docs": [],
+ "lat": 53.649761,
+ "lng": 28.922371,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

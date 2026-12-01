@@ -1,0 +1,23 @@
+{
+ "id": "hriebionka",
+ "name": {
+  "ru": "Гребионка",
+  "be": "Гребионка",
+  "en": "Hriebionka"
+ },
+ "kind": {
+  "ru": "село",
+  "be": "сяло",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Гребионка Hriebionka Село Грешники",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

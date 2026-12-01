@@ -1,0 +1,23 @@
+{
+ "id": "hutnovka",
+ "name": {
+  "ru": "Гутновка",
+  "be": "Гутновка",
+  "en": "Hutnovka"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Гутновка Hutnovka Гутинка фольвар.",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

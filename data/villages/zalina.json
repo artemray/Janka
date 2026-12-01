@@ -1,0 +1,23 @@
+{
+ "id": "zalina",
+ "name": {
+  "ru": "Жалино",
+  "be": "Жаліна",
+  "en": "Žalina"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Жалино Жаліна Žalina Жалин Жалин Околица",
+ "docs": [],
+ "lat": 53.61932,
+ "lng": 28.996718,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

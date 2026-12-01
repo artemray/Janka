@@ -1,0 +1,23 @@
+{
+ "id": "kazlou-bierah",
+ "name": {
+  "ru": "Козлов Берег",
+  "be": "Казлоў Бераг",
+  "en": "Kazłoŭ Bierah"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Козлов Берег Казлоў Бераг Kazłoŭ Bierah Козловый-Берег Козловый-Берег Деревня",
+ "docs": [],
+ "lat": 53.827445,
+ "lng": 29.29399,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

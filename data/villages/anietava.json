@@ -1,0 +1,23 @@
+{
+ "id": "anietava",
+ "name": {
+  "ru": "Анетово",
+  "be": "Анетава",
+  "en": "Anietava"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Анетово Анетава Anietava Анетов Двор Анетов",
+ "docs": [],
+ "lat": 53.615871,
+ "lng": 27.863411,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

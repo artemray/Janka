@@ -1,0 +1,23 @@
+{
+ "id": "duleva-slabada",
+ "name": {
+  "ru": "Дулево Слобода",
+  "be": "Дулева Слабада",
+  "en": "Duleva Słabada"
+ },
+ "kind": {
+  "ru": "слобода",
+  "be": "слабада",
+  "en": "sloboda"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Дулево Слобода Дулева Слабада Duleva Słabada Дулевская Дулевская Слобода",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

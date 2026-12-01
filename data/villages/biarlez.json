@@ -1,0 +1,23 @@
+{
+ "id": "biarlez",
+ "name": {
+  "ru": "Берлеж",
+  "be": "Бярлеж",
+  "en": "Biarlež"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Берлеж Бярлеж Biarlež Берлежъ Берлезов деревня",
+ "docs": [],
+ "lat": 53.414322,
+ "lng": 28.31529,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

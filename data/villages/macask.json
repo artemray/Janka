@@ -1,0 +1,23 @@
+{
+ "id": "macask",
+ "name": {
+  "ru": "Маческ",
+  "be": "Мачаск",
+  "en": "Mačask"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Маческ Мачаск Mačask Мочоски Мочоски Деревня",
+ "docs": [],
+ "lat": 53.820841,
+ "lng": 29.317743,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

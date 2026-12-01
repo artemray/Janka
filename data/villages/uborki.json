@@ -1,0 +1,23 @@
+{
+ "id": "uborki",
+ "name": {
+  "ru": "Уборки",
+  "be": "Уборкі",
+  "en": "Uborki"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Уборки Уборкі Uborki Уборки Фольварк",
+ "docs": [],
+ "lat": 53.90341,
+ "lng": 28.4024,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

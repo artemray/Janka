@@ -1,0 +1,23 @@
+{
+ "id": "areskavicy",
+ "name": {
+  "ru": "Орешковичи",
+  "be": "Арэшкавічы",
+  "en": "Areškavičy"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Орешковичи Арэшкавічы Areškavičy Орешковичи Околица",
+ "docs": [],
+ "lat": 53.397072,
+ "lng": 28.368071,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

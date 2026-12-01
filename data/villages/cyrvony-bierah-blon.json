@@ -1,0 +1,23 @@
+{
+ "id": "cyrvony-bierah-blon",
+ "name": {
+  "ru": "Чирвоный Берег",
+  "be": "Чырвоны Бераг",
+  "en": "Čyrvony Bierah"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Чирвоный Берег Чырвоны Бераг Čyrvony Bierah Красный Берег",
+ "docs": [],
+ "lat": 53.62684,
+ "lng": 28.31855,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

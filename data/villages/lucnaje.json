@@ -1,0 +1,23 @@
+{
+ "id": "lucnaje",
+ "name": {
+  "ru": "Лучное",
+  "be": "Лучнае",
+  "en": "Łučnaje"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Лучное Лучнае Łučnaje Лучно Застенок Лучно",
+ "docs": [],
+ "lat": 53.642666,
+ "lng": 28.415592,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "dubovy-loh",
+ "name": {
+  "ru": "Дубовый Лог",
+  "be": "Дубовы Лог",
+  "en": "Dubovy Łoh"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Дубовый Лог Дубовы Лог Dubovy Łoh Дубовый-Лог Дубовый-Лог околица",
+ "docs": [],
+ "lat": 53.65123,
+ "lng": 28.824415,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

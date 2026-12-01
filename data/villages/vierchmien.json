@@ -1,0 +1,23 @@
+{
+ "id": "vierchmien",
+ "name": {
+  "ru": "Верхмень",
+  "be": "Верхмень",
+  "en": "Vierchmień"
+ },
+ "kind": {
+  "ru": "село",
+  "be": "сяло",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Верхмень Vierchmień Село Вер[..]нова",
+ "docs": [],
+ "lat": 53.940418,
+ "lng": 28.239227,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

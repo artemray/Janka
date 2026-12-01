@@ -1,0 +1,23 @@
+{
+ "id": "piastun",
+ "name": {
+  "ru": "Пестун",
+  "be": "Пястун",
+  "en": "Piastun"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Пестун Пястун Piastun Пестуны Застенок Пестуны",
+ "docs": [],
+ "lat": 53.53852,
+ "lng": 28.31872,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

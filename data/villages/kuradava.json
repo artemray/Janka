@@ -1,0 +1,23 @@
+{
+ "id": "kuradava",
+ "name": {
+  "ru": "Курадово",
+  "be": "Курадава",
+  "en": "Kuradava"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Курадово Курадава Kuradava Курадов Урочище Курадов",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

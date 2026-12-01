@@ -1,0 +1,23 @@
+{
+ "id": "juljanpol",
+ "name": {
+  "ru": "Юльянполь",
+  "be": "Юльянполь",
+  "en": "Juljanpol"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Юльянполь Juljanpol Фольвар. Юльянполь",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

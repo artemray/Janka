@@ -1,0 +1,23 @@
+{
+ "id": "padkossie",
+ "name": {
+  "ru": "Подкосье",
+  "be": "Падкоссе",
+  "en": "Padkossie"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Подкосье Падкоссе Padkossie Околица Подковье",
+ "docs": [],
+ "lat": 53.538617,
+ "lng": 28.46717,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

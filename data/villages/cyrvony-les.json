@@ -1,0 +1,23 @@
+{
+ "id": "cyrvony-les",
+ "name": {
+  "ru": "Красный Лес",
+  "be": "Чырвоны Лес",
+  "en": "Čyrvony Les"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Красный Лес Чырвоны Лес Čyrvony Les Красны Лес Красны Лес Околица",
+ "docs": [],
+ "lat": 53.604012,
+ "lng": 29.215481,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

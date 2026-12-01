@@ -1,0 +1,23 @@
+{
+ "id": "zabrodzje",
+ "name": {
+  "ru": "Забродзье",
+  "be": "Забродзье",
+  "en": "Zabrodźje"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Забродзье Zabrodźje Застенок Загродзье Застенок Загродзе",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

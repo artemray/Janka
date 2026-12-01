@@ -1,0 +1,23 @@
+{
+ "id": "troski",
+ "name": {
+  "ru": "Троски",
+  "be": "Троскі",
+  "en": "Troski"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Троски Троскі Troski Троски Околица",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "hrady",
+ "name": {
+  "ru": "Грады",
+  "be": "Грады",
+  "en": "Hrady"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Грады Hrady Грады Застенок",
+ "docs": [],
+ "lat": 53.95634,
+ "lng": 28.83096,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

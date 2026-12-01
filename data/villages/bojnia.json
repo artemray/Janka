@@ -1,0 +1,23 @@
+{
+ "id": "bojnia",
+ "name": {
+  "ru": "Бойня",
+  "be": "Бойня",
+  "en": "Bojnia"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Бойня Bojnia Бойня или Леусъ Заст. Бойня или Лецк",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

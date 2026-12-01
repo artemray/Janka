@@ -1,0 +1,23 @@
+{
+ "id": "litovo",
+ "name": {
+  "ru": "Литово",
+  "be": "Литово",
+  "en": "Litovo"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Литово Litovo Урочище Литово",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

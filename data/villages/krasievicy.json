@@ -1,0 +1,23 @@
+{
+ "id": "krasievicy",
+ "name": {
+  "ru": "Красевичи",
+  "be": "Красевічы",
+  "en": "Krasievičy"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Красевичи Красевічы Krasievičy Двор Крачевичи",
+ "docs": [],
+ "lat": 53.735209,
+ "lng": 28.047938,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

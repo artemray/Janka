@@ -1,0 +1,23 @@
+{
+ "id": "ciaresina",
+ "name": {
+  "ru": "Тересино",
+  "be": "Цярэсіна",
+  "en": "Ciaresina"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Тересино Цярэсіна Ciaresina Церешин Церешин Деревня",
+ "docs": [],
+ "lat": 53.79773,
+ "lng": 29.41795,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

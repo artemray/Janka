@@ -1,0 +1,23 @@
+{
+ "id": "jahadka",
+ "name": {
+  "ru": "Ягодка",
+  "be": "Ягадка",
+  "en": "Jahadka"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Ягодка Ягадка Jahadka Фольварок Ягодна",
+ "docs": [],
+ "lat": 53.77859,
+ "lng": 28.15521,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

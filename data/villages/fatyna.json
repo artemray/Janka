@@ -1,0 +1,23 @@
+{
+ "id": "fatyna",
+ "name": {
+  "ru": "Фотына",
+  "be": "Фатына",
+  "en": "Fatyna"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Фотына Фатына Fatyna Фатина Фатина урочище",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

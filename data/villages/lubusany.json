@@ -1,0 +1,23 @@
+{
+ "id": "lubusany",
+ "name": {
+  "ru": "Любушаны",
+  "be": "Любушаны",
+  "en": "Lubušany"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Любушаны Lubušany Любошаны Лесишаны фольвар.",
+ "docs": [],
+ "lat": 53.799783,
+ "lng": 29.227637,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "cahielnia",
+ "name": {
+  "ru": "Цагельня",
+  "be": "Цагельня",
+  "en": "Cahielnia"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Цагельня Cahielnia Цегельня Застенок Цегельня",
+ "docs": [],
+ "lat": 53.483082,
+ "lng": 28.200359,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

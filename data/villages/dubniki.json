@@ -1,0 +1,23 @@
+{
+ "id": "dubniki",
+ "name": {
+  "ru": "Дубники",
+  "be": "Дубнікі",
+  "en": "Dubniki"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Дубники Дубнікі Dubniki Застенок Дубники",
+ "docs": [],
+ "lat": 53.987812,
+ "lng": 28.457073,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

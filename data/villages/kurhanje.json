@@ -1,0 +1,23 @@
+{
+ "id": "kurhanje",
+ "name": {
+  "ru": "Курганье",
+  "be": "Курган'е",
+  "en": "Kurhanje"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Курганье Курган'е Kurhanje Застенок Курган",
+ "docs": [],
+ "lat": 53.941504,
+ "lng": 28.355013,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

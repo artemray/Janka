@@ -1,0 +1,23 @@
+{
+ "id": "fiodarausk",
+ "name": {
+  "ru": "Фёдоровск",
+  "be": "Фёдараўск",
+  "en": "Fiodaraŭsk"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Фёдоровск Фёдараўск Fiodaraŭsk Федоровск Фольварок Федоровск",
+ "docs": [],
+ "lat": 53.72915,
+ "lng": 28.46781,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

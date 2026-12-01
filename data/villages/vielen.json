@@ -1,0 +1,23 @@
+{
+ "id": "vielen",
+ "name": {
+  "ru": "Велень",
+  "be": "Велень",
+  "en": "Vieleń"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Велень Vieleń Фольварк Велень",
+ "docs": [],
+ "lat": 53.440804,
+ "lng": 28.046289,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

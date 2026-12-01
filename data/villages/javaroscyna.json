@@ -1,0 +1,23 @@
+{
+ "id": "javaroscyna",
+ "name": {
+  "ru": "Яворовщина",
+  "be": "Яварошчына",
+  "en": "Javaroščyna"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Яворовщина Яварошчына Javaroščyna Иваровщина Застенок Шаровщина",
+ "docs": [],
+ "lat": 53.932232,
+ "lng": 28.08869,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

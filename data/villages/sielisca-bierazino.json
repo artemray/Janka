@@ -1,0 +1,23 @@
+{
+ "id": "sielisca-bierazino",
+ "name": {
+  "ru": "Селище",
+  "be": "Селішча",
+  "en": "Sielišča"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Селище Селішча Sielišča Селище фольварк",
+ "docs": [],
+ "lat": 53.88596,
+ "lng": 29.07806,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

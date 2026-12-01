@@ -1,0 +1,23 @@
+{
+ "id": "kodunava",
+ "name": {
+  "ru": "Кодуново",
+  "be": "Кодунава",
+  "en": "Kodunava"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Кодуново Кодунава Kodunava Кадунин Фольварк Кадунин",
+ "docs": [],
+ "lat": 53.675976,
+ "lng": 27.874943,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

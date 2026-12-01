@@ -1,0 +1,23 @@
+{
+ "id": "asinauka",
+ "name": {
+  "ru": "Осиновка",
+  "be": "Асінаўка",
+  "en": "Asinaŭka"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Осиновка Асінаўка Asinaŭka Осиновка Урочище",
+ "docs": [],
+ "lat": 53.565819,
+ "lng": 29.130251,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

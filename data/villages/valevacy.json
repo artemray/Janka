@@ -1,0 +1,23 @@
+{
+ "id": "valevacy",
+ "name": {
+  "ru": "Волевачи",
+  "be": "Валевачы",
+  "en": "Valevačy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Волевачи Валевачы Valevačy Деревня Волевачи",
+ "docs": [],
+ "lat": 53.757114,
+ "lng": 28.152398,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

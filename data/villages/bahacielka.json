@@ -1,0 +1,23 @@
+{
+ "id": "bahacielka",
+ "name": {
+  "ru": "Богателька",
+  "be": "Багацелька",
+  "en": "Bahacielka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Богателька Багацелька Bahacielka Корчма Богатыйка",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

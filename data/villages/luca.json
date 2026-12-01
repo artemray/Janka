@@ -1,0 +1,23 @@
+{
+ "id": "luca",
+ "name": {
+  "ru": "Луча",
+  "be": "Луча",
+  "en": "Łuča"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Луча Łuča Урочище Луго Урочище Луги",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}
