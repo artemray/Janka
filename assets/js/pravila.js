@@ -67,13 +67,11 @@
       <h2>${esc(t('whyTitle'))}</h2>
       <p>${esc(t('why1'))}</p>
       <p>${esc(t('why2'))}</p>
+      <p class="r-nums" id="r-nums"><span><b data-k="rec">…</b> ${esc(L3('записей в индексе', 'запісаў у індэксе', 'records indexed'))}</span><span><b data-k="ch">…</b> ${esc(L3('храмов', 'храмаў', 'churches'))}</span><span><b data-k="pl">…</b> ${esc(L3('мест на карте', 'месцаў на мапе', 'places on the map'))}</span><a href="index.html">${esc(L3('Открыть карту →', 'Адкрыць мапу →', 'Open the map →'))}</a></p>
     </div>
-    <aside class="r-nums" id="r-nums" aria-label="${esc(L3('Янка в цифрах', 'Янка ў лічбах', 'Janka in numbers'))}">
-      <h3>${esc(L3('Янка в цифрах', 'Янка ў лічбах', 'Janka in numbers'))}</h3>
-      <div class="r-num"><b data-k="rec">…</b><span>${esc(L3('записей в индексе', 'запісаў у індэксе', 'records indexed'))}</span></div>
-      <div class="r-num"><b data-k="ch">…</b><span>${esc(L3('храмов на карте', 'храмаў на мапе', 'churches on the map'))}</span></div>
-      <div class="r-num"><b data-k="pl">…</b><span>${esc(L3('мест на карте', 'месцаў на мапе', 'places on the map'))}</span></div>
-      <a href="index.html">${esc(L3('Открыть карту →', 'Адкрыць мапу →', 'Open the map →'))}</a>
+    <aside class="r-top" id="r-top" aria-label="${esc(L3('Первые в Янке', 'Першыя ў Янцы', 'Janka’s first'))}">
+      <h3>${esc(L3('Первые в Янке', 'Першыя ў Янцы', 'Janka’s first'))}</h3>
+      <div class="r-top-list">${esc(t('loading'))}</div>
     </aside>
   </section>
 
@@ -157,4 +155,41 @@
     const set = { rec, ch: places.length, pl: villages.length };
     document.querySelectorAll('#r-nums [data-k]').forEach((b) => { b.textContent = fmt(set[b.dataset.k]); });
   }).catch(() => { const n = document.getElementById('r-nums'); if (n) n.hidden = true; });
+  /* «Первые в Янке» (замысел автора 01.12.2026): больше всего правок, больше всего разных строк, самый богатый —
+     без чисел, человек в полном статусе. Сервер: action rating (имя — первое слово; великий князь не участвует). */
+  const andJoin = (a) => (a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + L3(' и ', ' і ', ' and ') + a[a.length - 1]);
+  async function landNames(lands) {
+    const N = {};
+    try { const U = await loadUezd(); Object.entries(U.u).forEach(([k, n]) => { N['u:' + k] = n; }); Object.entries(U.w || {}).forEach(([k, n]) => { N['w:' + k] = n; }); } catch (e) {}
+    try { const [p, v] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json')]); p.forEach((x) => { N['p:' + x.id] = x.name; }); v.forEach((x) => { N['v:' + x.id] = x.name; }); } catch (e) {}
+    try { Object.assign(N, await osmNames(lands)); } catch (e) {}
+    return (w) => { const n = N[w]; return n ? pick(n) : ''; };
+  }
+  const status = (P, nm) => {
+    const ls = P.lands || [], f = P.sex === 'f', by = (c) => ls.filter((x) => c.includes(x[0])).map(nm).filter(Boolean);
+    const parts = [];
+    const uz = by('u'), wz = by('w'), kk = by('p'), dd = by('vo');
+    if (uz.length) parts.push(`${rankName('староста', P.sex)}: ${andJoin(uz)}`);
+    if (wz.length) parts.push(`${rankName('державца', P.sex)}: ${andJoin(wz)}`);
+    if (kk.length) parts.push(`${kalName(P.sex).toLowerCase()}: ${andJoin(kk)}`);
+    if (dd.length) parts.push(`${(f ? L3('дедичка', 'дзедзічка', 'dziedziczka') : L3('дедич', 'дзедзіч', 'dziedzic'))}: ${andJoin(dd)}`);
+    if (!parts.length) parts.push(rankName(P.rank || 'крестьянин', P.sex));
+    return parts.join('; ');
+  };
+  const AV = { 'крестьянин': 'k', 'шляхтич': 's', 'державца': 's', 'староста': 'st' };
+  const CAT = [['edits', L3('Больше всего правок', 'Больш за ўсё правак', 'Most corrections')], ['rows', L3('Больше всего разных строк', 'Больш за ўсё розных радкоў', 'Most distinct records')], ['rich', L3('Самый богатый', 'Самы багаты', 'The wealthiest')]];
+  async function loadRating() {
+    const box = document.getElementById('r-top'); if (!box) return;
+    try {
+      for (let i = 0; i < 30 && !window.JANKA_EDITS; i++) await new Promise((r) => setTimeout(r, 100));
+      const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"rating"}' })).json();
+      if (!r || !r.ok) throw 0;
+      const got = CAT.filter(([k]) => r[k]);
+      if (!got.length) throw 0;
+      const nm = await landNames(got.flatMap(([k]) => r[k].lands || []));
+      box.querySelector('.r-top-list').innerHTML = got.map(([k, title]) => { const P = r[k], sx = P.sex === 'f' ? 'f' : 'm';
+        return `<div class="r-top-it"><img src="img/ava/${AV[P.rank] || 'k'}-${sx}1.webp" alt="" width="52" height="52" loading="lazy"><div><small>${esc(title)}</small><b>${esc(P.name)}</b><span>${esc(status(P, nm))}</span></div></div>`; }).join('');
+    } catch (e) { box.hidden = true; }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadRating); else setTimeout(loadRating, 0);
 })();

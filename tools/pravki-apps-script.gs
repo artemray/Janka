@@ -28,6 +28,7 @@ function doPost(e) {
     if (d.action === 'person') return out(person(d));
     if (d.action === 'vesti') return out(vesti());
     if (d.action === 'okrecs') return out(okRecs());                        // записи с внесёнными правками — галочка на сайте, открыто                          // «Возный оглашает»: кто чем пожалован — открыто, без входа                       // карточка человека по UID (подпись «Индекс прислал») — открыто, без входа                       // кто дедич какой деревни или храма — открыто, без входа
+    if (d.action === 'rating') return out(rating());   // «Статут»: первые по правкам, строкам и богатству — без чисел, открыто (01.12.2026)
     const u = checkUser(d.token);
     if (!u) return out({ ok: false, err: 'auth' });
     const act = d.action || 'edit';
@@ -224,6 +225,28 @@ function owners() {
   const gk = rows('Люди').find((r) => normRank(r[5]) === GK);
   const res = { ok: true, owners: o, kal, people, places: placesMap(), osm: osmList(o), newp: newPlaces().by, gk: gk ? String(gk[0]) : '', sostav: sostavMap(), volosti: volostMap() };
   try { c.put('owners3', JSON.stringify(res), 300); } catch (e) {}
+  return res;
+}
+/* ---------- рейтинг для страницы «Статут» (01.12.2026, замысел автора) ----------
+   Три первых места: больше всего внесённых правок, больше всего разных строк (записей), самый богатый (баланс).
+   Наружу — только имя (первое слово), сословие, пол и владения, без чисел. Великий князь (составитель) не участвует.
+   Кэш 10 минут. */
+function rating() {
+  const c = CacheService.getScriptCache(), hit = c.get('rating1'); if (hit) return JSON.parse(hit);
+  MEMO = MEMO || {};
+  const people = {};
+  rows('Люди').forEach((r) => { const uid = String(r[0]); if (!uid || normRank(r[5]) === GK) return;
+    people[uid] = { name: String(r[1] || '').trim().split(/\s+/)[0].slice(0, 40), rank: normRank(r[5]), sex: String(r[7] || ''),
+      lands: String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean) }; });
+  const ed = {}, uniq = {};
+  rows('Правки').forEach((r) => { const uid = String(r[11]); if (!people[uid] || String(r[1]).trim() !== 'внесено') return;
+    ed[uid] = (ed[uid] || 0) + 1; (uniq[uid] = uniq[uid] || {})[[r[5], r[4], r[3]].join('|')] = 1; });
+  const best = (score) => { let top = '', v = 0; Object.keys(people).forEach((uid) => { const x = score(uid); if (x > v) { v = x; top = uid; } }); return top ? Object.assign({ uid: top }, people[top]) : null; };
+  const res = { ok: true,
+    edits: best((uid) => ed[uid] || 0),
+    rows: best((uid) => Object.keys(uniq[uid] || {}).length),
+    rich: best((uid) => { try { return wallet(uid).balance; } catch (e) { return 0; } }) };
+  try { c.put('rating1', JSON.stringify(res), 600); } catch (e) {}
   return res;
 }
 function setLands(d) {
