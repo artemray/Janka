@@ -103,14 +103,24 @@
     const srv = window.JANKA_EDITS ? await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"vesti"}' }).then((r) => r.json()).catch(() => null) : null;
     const added = await loadJSON('data/added.json').catch(() => []);
     const items = [];
-    ((srv && srv.vesti) || []).forEach((v) => items.push({ date: v.date, v }));
+    /* одна весть на человека за день (решение автора 01.12.2026): пожалование в сословие и все владения этого дня — одной строкой */
+    const byDay = new Map();
+    ((srv && srv.vesti) || []).forEach((v) => {
+      if ((v.kind !== 'land' && v.kind !== 'rank') || !v.uid) { items.push({ date: v.date, v }); return; }
+      const k = v.uid + '|' + String(v.date).slice(0, 10);
+      let g = byDay.get(k);
+      if (!g) { g = { date: v.date, v: Object.assign({}, v, { kind: 'day', rankV: null, landV: null }) }; byDay.set(k, g); items.push(g); }
+      if (v.kind === 'rank') g.v.rankV = g.v.rankV || v;
+      else g.v.landV = g.v.landV ? Object.assign({}, g.v.landV, { what: g.v.landV.what + ', ' + v.what }) : v;
+      if (String(v.date) > String(g.date)) g.date = v.date;
+    });
     added.slice(0, N).forEach((a) => items.push({ date: String(a.date || ''), a }));
         const tm = (d) => Date.parse(d.length > 10 ? d : d + 'T12:00:00') || 0;   /* по времени: свежее сверху */
     items.sort((x, y) => tm(y.date) - tm(x.date));
     /* фильтр «все вести / только документы» (решение автора 30.11.2026); выбор помнится в браузере */
     const docsAll = added.slice(0, N).map((a) => ({ date: String(a.date || ''), a }));
     const pickTop = (only) => (only ? docsAll : items).slice(0, N);
-    const keys = [...new Set(items.slice(0, N).filter((x) => x.v && x.v.kind === 'land').flatMap((x) => x.v.what.split(',').map((s) => s.trim())))];
+    const keys = [...new Set(items.slice(0, N).filter((x) => x.v && x.v.kind === 'day' && x.v.landV).flatMap((x) => x.v.landV.what.split(',').map((s) => s.trim())))];
     const uniq = [...new Set(items.slice(0, N).concat(docsAll).filter((x) => x.a))];
     const [M, sndList] = await Promise.all([keys.length ? names(keys) : {}, Promise.all(uniq.map((x) => senderOf(x.a)))]);
     const SND = new Map(uniq.map((x, i) => [x.a, sndList[i]]));
@@ -119,8 +129,11 @@
     const li = (x, withDate) => {
       let t = '';
       if (x.a) t = docText(x.a, SND.get(x.a));
-      else if (x.v.kind === 'land') t = landText(x.v, M);
-      else if (x.v.kind === 'rank') t = rankText(x.v);
+      else if (x.v.kind === 'day') {
+        const r = x.v.rankV ? rankText(x.v.rankV) : '', l = x.v.landV ? landText(x.v.landV, M) : '';
+        const who = `<b>${esc(x.v.name)}</b> `;
+        t = r && l && l.startsWith(who) ? r.replace(/\.$/, '') + ' ' + L3('и', 'і', 'and') + ' ' + l.slice(who.length) : r || l;
+      }
       else if (x.v.kind === 'text') t = esc(L3(x.v.ru, x.v.be || x.v.ru, x.v.en || x.v.ru));
       return t ? `<li class="vs${x.a ? ' vs-doc' : ''}${withDate ? ' vs-day' : ''}">${withDate ? `<time>${esc(day(x.date))}</time>` : ''}<p>${t}</p></li>` : '';
     };
