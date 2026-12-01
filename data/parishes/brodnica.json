@@ -1,0 +1,94 @@
+{
+ "id": "brodnica",
+ "name": {
+  "ru": "Бродница",
+  "be": "Бродніца",
+  "en": "Brodnica"
+ },
+ "church": {
+  "ru": "Крестовоздвиженская церковь · Пинский уезд",
+  "be": "Царква Узвіжання Святога Крыжа · Пінскі павет",
+  "en": "Church of the Exaltation of the Holy Cross · Pinsk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Крестовоздвиженская церковь в Броднице Пинского уезда (ныне Ивановский район). Индекс частичный: выборка записей 1840–1881 годов, в основном по деревне Суловы, — крещения 163, браки 52, погребения 95. Набран вручную; записи по-русски, как в индексе. Шифры дел 1840 и 1860–1881 годов указаны по году книги.",
+  "be": "Царква Узвіжання Святога Крыжа ў Бродніцы Пінскага павета (цяпер Іванаўскі раён). Індэкс частковы: выбарка запісаў 1840–1881 гадоў, пераважна па вёсцы Сулавы, — хрышчэнні 163, шлюбы 52, пахаванні 95. Набраны ўручную; запісы па-руску, як у індэксе. Шыфры спраў 1840 і 1860–1881 гадоў пададзены па годзе кнігі.",
+  "en": "Church of the Exaltation of the Holy Cross in Brodnica, Pinsk district (now Ivanava district). A partial index: selected entries of 1840–1881, mostly for the village of Sulavy: baptisms 163, marriages 52, burials 95. Indexed by hand; entries are in Russian, as in the index. File numbers for 1840 and 1860–1881 are given by the year of the book."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/brodnica/kreshchenija.csv",
+  "braki": "data/parishes/brodnica/braki.csv",
+  "pogrebenija": "data/parishes/brodnica/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/brodnica-1840-1881-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/brodnica-1840-1881.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/brodnica/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/brodnica/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/brodnica/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "выборка из метрик 1840–1881",
+  "be": "выбарка з метрык 1840–1881",
+  "en": "selected entries 1840–1881"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 14, д. 380",
+   "years": "1840",
+   "records": "крещения 5, браки 1",
+   "link": ""
+  },
+  {
+   "code": "Метрические книги Бродницкой церкви (шифр не установлен)",
+   "years": "1841–1859",
+   "records": "крещения 50, браки 13, погребения 27",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 17, д. 41",
+   "years": "1860–1870",
+   "records": "крещения 36, браки 18, погребения 20",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 17, д. 42",
+   "years": "1871–1881",
+   "records": "крещения 72, браки 20, погребения 48",
+   "link": ""
+  }
+ ],
+ "alt": "Бродница Бродніца Brodnica Крестовоздвиженская церковь Суловы Сулавы Sułowy",
+ "sheet": "1mtlFcfQGQg4zuV035r50QPgWxL3YciV0s-mo9CYpOEY",
+ "senders": [
+  {
+   "name": "Екатерина Козлова",
+   "uid": "ltzb3oA4gnc3sNmoa6FtSkgJPVD2",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "метрики 1840–1881, выборка",
+    "be": "метрыкі 1840–1881, выбарка",
+    "en": "registers 1840–1881, selection"
+   }
+  }
+ ]
+}

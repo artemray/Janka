@@ -2147,5 +2147,32 @@
   "icon": null,
   "page": true,
   "alt": "Старинки Старынкі Starynki Starinki Starinkowska"
+ },
+ {
+  "id": "brodnica",
+  "name": {
+   "ru": "Бродница",
+   "be": "Бродніца",
+   "en": "Brodnica"
+  },
+  "church": {
+   "ru": "Крестовоздвиженская церковь",
+   "be": "Царква Узвіжання Святога Крыжа",
+   "en": "Church of the Exaltation of the Holy Cross"
+  },
+  "rite": "east",
+  "lat": 52.12841,
+  "lng": 25.68955,
+  "coverage": 1,
+  "years": "1840–1881",
+  "stats": {
+   "b": 163,
+   "m": 52,
+   "d": 95
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Бродница Бродніца Brodnica Крестовоздвиженская церковь Суловы Сулавы Sułowy",
+  "selective": true
  }
 ]

@@ -133,7 +133,7 @@
  "cernichauskaja": {"ru": "Черниховская волость", "be": "Чэрніхаўская воласць", "en": "Černichaŭskaja volost", "uezd": "novohrudski", "places": []},
  "scorsauskaja": {"ru": "Щорсовская волость", "be": "Шчорсаўская воласць", "en": "Ščorsaŭskaja volost", "uezd": "novohrudski", "places": []},
  "jastreblinskaja": {"ru": "Ястребинская волость", "be": "Ястрэблінская воласць", "en": "Jastreblinskaja volost", "uezd": "novohrudski", "places": []},
- "brodnickaja": {"ru": "Бродницкая волость", "be": "Бродніцкая воласць", "en": "Brodnickaja volost", "uezd": "pinski", "places": []},
+ "brodnickaja": {"ru": "Бродницкая волость", "be": "Бродніцкая воласць", "en": "Brodnickaja volost", "uezd": "pinski", "places": ["p:brodnica"]},
  "vitceuskaja": {"ru": "Витчевская волость", "be": "Вітчэўская воласць", "en": "Vitčeŭskaja volost", "uezd": "pinski", "places": []},
  "dabraslauskaja": {"ru": "Доброславская волость", "be": "Дабраслаўская воласць", "en": "Dabrasłaŭskaja volost", "uezd": "pinski", "places": []},
  "zabcyckaja": {"ru": "Жабчицкая волость", "be": "Жабчыцкая воласць", "en": "Žabčyckaja volost", "uezd": "pinski", "places": []},
