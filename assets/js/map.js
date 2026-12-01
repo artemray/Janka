@@ -3,8 +3,8 @@
   renderHeader('map');
   renderFooter();
   document.getElementById('intro').textContent = t('intro');
-  document.getElementById('q').placeholder = t('searchPh');
-  document.getElementById('q-label').textContent = t('searchPh');
+  document.getElementById('q').placeholder = t('homePh');
+  document.getElementById('q-label').textContent = t('homePh');
   document.getElementById('why-title').textContent = t('whyTitle');
   document.getElementById('why1').textContent = t('why1');
   document.getElementById('why2').textContent = t('why2');
@@ -455,4 +455,78 @@
     drawMarkers();
     if (selected) { const v = villages.find((y) => y.id === selected); if (v) renderVillage(v); }
   }).catch(() => {});
+
+  /* ---------- поиск на главной (решение автора 01.12.2026): одно поле — и по карте, и по записям ----------
+     При наборе — подсказки: храмы и места сайта (с опечатками и латиницей); выбор — карта едет к месту и открывает карточку.
+     Последняя строка — «Искать … в записях» (poisk.html: фамилии, имена, деревни в записях). Enter: первое место, если название
+     совпало с началом; иначе — поиск по записям. */
+  (() => {
+    const inp = document.getElementById('q'), form = inp && inp.closest('form'); if (!form) return;
+    const drop = document.createElement('div'); drop.className = 'qs-drop'; drop.hidden = true; drop.setAttribute('role', 'listbox'); form.appendChild(drop);
+    inp.setAttribute('role', 'combobox'); inp.setAttribute('aria-expanded', 'false'); inp.setAttribute('aria-autocomplete', 'list');
+    const S = { inRec: L3('Искать «%» в записях', 'Шукаць «%» у запісах', 'Search records for “%”'), inRecSub: L3('фамилии, имена, деревни в метриках, ревизиях и списках', 'прозвішчы, імёны, вёскі ў метрыках, рэвізіях і спісах', 'surnames, names and villages in registers, revisions and lists'),
+      church: L3('храм', 'храм', 'church'), noPt: L3('без точки — страница места', 'без пункта — старонка месца', 'no location — place page') };
+    const ICON = { c: MODE_ICON.c, v: MODE_ICON.v };
+    const icon = (x) => (x.k === 'c' ? `<svg class="mi" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[x.o.rite === 'latin' ? 'latin' : 'east']}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg>` : ICON.v);
+    let items = [], act = -1, list = [];
+    const idx = () => {
+      if (list.length) return list;
+      places.forEach((p) => list.push({ k: 'c', id: p.id, o: p, n: [pick(p.name), p.name.ru, p.name.be, p.name.en, p.alt || ''].join(' ') }));
+      villages.forEach((v) => list.push({ k: 'v', id: v.id, o: v, n: [pick(v.name), v.name.ru, v.name.be, v.name.en, v.alt || '', v.nameNow ? pick(v.nameNow) : ''].join(' ') }));
+      list.forEach((x) => { x.w = words(x.n); x.f = norm(pick(x.o.name)); x.fa = ['ru', 'be', 'en'].map((k) => norm(x.o.name[k] || '')).filter(Boolean); });
+      return list;
+    };
+    const score = (x, q, qn, m) => {
+      if (x.f === qn || x.fa.includes(qn)) return 0;
+      if (x.f.startsWith(qn) || x.fa.some((f) => f.startsWith(qn))) return 1;
+      if (x.w.some((w) => w.startsWith(qn))) return 2;
+      return m(x.w) ? 3 : 9;
+    };
+    const sub = (x) => {
+      if (x.k === 'c') return [pick(x.o.church || {}) || S.church].filter(Boolean).join('');
+      const c = x.o.parish && places.find((p) => p.id === x.o.parish);
+      return [pick(x.o.kind || {}), c ? pick(c.name) : x.o.region ? pick(x.o.region).split(',')[0] : '', x.o.lat == null ? S.noPt : ''].filter(Boolean).join(' · ');
+    };
+    const show = () => {
+      const q = inp.value.trim();
+      if (q.length < 2) { close(); return; }
+      const qn = norm(q).replace(/[^a-z0-9 ]+/g, ' ').trim(), m = makeMatcher(q);
+      const found = idx().map((x) => [score(x, q, qn, m), x]).filter((a) => a[0] < 9)
+        .sort((a, b) => a[0] - b[0] || (a[1].k === mode ? -1 : 1) - (b[1].k === mode ? -1 : 1) || a[1].f.localeCompare(b[1].f)).slice(0, 7);
+      items = found.map((a) => ({ s: a[0], x: a[1] })).concat([{ rec: true }]);
+      act = items[0] && !items[0].rec && items[0].s === 0 ? 0 : items.length - 1;   /* Enter: место — только при точном совпадении названия («Воробей» ≠ Воробейки) */
+      drop.innerHTML = items.map((it, i) => it.rec
+        ? `<a class="qs-it qs-rec" role="option" data-i="${i}" href="poisk.html?q=${encodeURIComponent(q)}"><span class="qs-ic">⌕</span><span><b>${esc(S.inRec.replace('%', q))}</b><small>${esc(S.inRecSub)}</small></span></a>`
+        : `<a class="qs-it" role="option" data-i="${i}" href="${it.x.k === 'c' ? 'prihod.html?p=' : 'derevnja.html?v='}${encodeURIComponent(it.x.id)}"><span class="qs-ic">${icon(it.x)}</span><span><b>${esc(pick(it.x.o.name))}</b><small>${esc(sub(it.x))}</small></span></a>`).join('');
+      mark(); drop.hidden = false; inp.setAttribute('aria-expanded', 'true');
+    };
+    const mark = () => drop.querySelectorAll('.qs-it').forEach((a, i) => a.classList.toggle('on', i === act));
+    const close = () => { drop.hidden = true; inp.setAttribute('aria-expanded', 'false'); act = -1; };
+    const go = (it) => {
+      if (!it) return;
+      if (it.rec) { location.href = `poisk.html?q=${encodeURIComponent(inp.value.trim())}`; return; }
+      const x = it.x; close(); inp.blur();
+      if (x.o.lat == null || x.o.lng == null) { location.href = x.k === 'c' ? `prihod.html?p=${encodeURIComponent(x.id)}` : `derevnja.html?v=${encodeURIComponent(x.id)}`; return; }
+      if (mode !== x.k) { mode = x.k; history.replaceState(null, '', mode === 'v' ? '#villages' : location.pathname + location.search); }
+      kind = ''; if (!inYears(x.o)) { ia.value = Y0; ib.value = Y1; ya = Y0; yb = Y1; showY(); }
+      drawModes(); drawLegend();
+      map.setView([x.o.lat, x.o.lng], Math.max(map.getZoom(), 13));
+      select(x.id);
+      const box = document.querySelector('.mapbox'); if (box && box.getBoundingClientRect().top < 0) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    let tm;
+    inp.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(show, 80); });
+    inp.addEventListener('focus', () => { if (inp.value.trim().length >= 2) show(); });
+    inp.addEventListener('keydown', (e) => {
+      if (drop.hidden) return;
+      if (e.key === 'ArrowDown') { e.preventDefault(); act = (act + 1) % items.length; mark(); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); act = (act - 1 + items.length) % items.length; mark(); }
+      else if (e.key === 'Escape') close();
+    });
+    form.addEventListener('submit', (e) => { const q = inp.value.trim(); if (!q) { e.preventDefault(); return; } if (drop.hidden) show(); e.preventDefault(); go(items[act] || items[items.length - 1]); });
+    drop.addEventListener('mousedown', (e) => e.preventDefault());   /* не терять фокус поля до щелчка */
+    drop.addEventListener('click', (e) => { const a = e.target.closest('.qs-it'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); go(items[+a.dataset.i]); });
+    drop.addEventListener('mousemove', (e) => { const a = e.target.closest('.qs-it'); if (a && +a.dataset.i !== act) { act = +a.dataset.i; mark(); } });
+    document.addEventListener('click', (e) => { if (!form.contains(e.target)) close(); });
+  })();
 })();

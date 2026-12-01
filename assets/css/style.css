@@ -42,6 +42,16 @@ img { max-width: 100%; }
 .intro { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; padding: 18px 0 16px; }
 .intro p { flex: 1.5 1 380px; margin: 0; font-size: 15px; color: var(--muted); }
 .intro .search { flex: 1 1 420px; }
+/* подсказки поиска на главной: места на карте + «искать в записях» (01.12.2026) */
+.qs-drop { position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 1200; background: var(--paper); border: 1px solid #CFC4AC; border-radius: 8px; box-shadow: 0 8px 24px rgba(60, 45, 20, .16); padding: 4px 0; max-height: 70vh; overflow: auto; }
+.qs-it { display: flex; align-items: center; gap: 10px; padding: 7px 12px; color: var(--ink); text-decoration: none; line-height: 1.25; }
+.qs-it b { display: block; font-weight: 600; font-size: 15px; }
+.qs-it small { display: block; font-size: 12.5px; color: var(--muted); }
+.qs-it.on { background: #EFE7D6; }
+.qs-ic { flex: 0 0 22px; display: flex; justify-content: center; color: var(--muted); }
+.qs-ic .mi { width: 17px; height: 17px; position: static; pointer-events: none; }
+.qs-rec { border-top: 1px solid #E4DBC8; margin-top: 2px; padding-top: 9px; }
+.qs-rec .qs-ic { font-size: 18px; }
 
 /* map block */
 .mapbox { display: flex; flex-wrap: wrap; border-radius: 12px; overflow: hidden; background: var(--paper); box-shadow: 0 1px 0 var(--line), 0 12px 32px rgba(43,39,35,.10); }
