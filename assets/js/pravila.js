@@ -149,18 +149,17 @@
     </table></div>
   </section>
 
-  <p class="r-lost"><button type="button" class="linkbtn" id="r-lost">${esc(L3('Nie pozwalam! (ничего не понятно)', 'Nie pozwalam! (нічога незразумела)', 'Nie pozwalam! (I don’t get it)'))}</button></p>`);
-  /* «Ничего не понятно» (замысел автора 01.12.2026): шуточная ачивка «Liberum veto» (флажок в localStorage, nagrady.js)
+  <p class="r-lost"><button type="button" class="linkbtn" id="r-lost">${esc(L3('Я ничего не знаю', 'Я нічога не ведаю', 'I know nothing'))}</button></p>`);
+  /* «Ничего не понятно» (замысел автора 01.12.2026): шуточная ачивка «Ничего ты не знаешь, Ян из Снова» (флажок в localStorage, nagrady.js)
      и окно с двумя простыми делами — воспоминание о своей деревне или прислать документы */
   document.getElementById('r-lost').addEventListener('click', () => {
     try { const f = JSON.parse(localStorage.getItem('janka-flags') || '[]'); if (f.indexOf('confused') < 0) { f.push('confused'); localStorage.setItem('janka-flags', JSON.stringify(f)); } } catch (e) {}
-    document.dispatchEvent(new CustomEvent('janka-flag'));
     let d = document.getElementById('lost-dlg');
     if (!d) { d = document.createElement('dialog'); d.id = 'lost-dlg'; d.className = 'acct-dlg mem-dlg r-lost-dlg'; document.body.appendChild(d); }
     const signed = !!window.JankaUser;
     d.innerHTML = `<button type="button" class="al-x" aria-label="${esc(L3('Закрыть', 'Закрыць', 'Close'))}">×</button>
-      <h2>${esc(L3('Сейм сорван', 'Сойм сарваны', 'The Sejm is broken up'))}</h2>
-      <p class="mem-lead">${esc(L3('Статут можно и не читать — начните с одного из двух простых дел:', 'Статут можна і не чытаць — пачніце з адной з дзвюх простых спраў:', 'You don’t have to read the Statute. Start with one of two simple things:'))}</p>
+      <h2>${esc(L3('Зима близко', 'Зіма блізка', 'Winter is coming'))}</h2>
+      <p class="mem-lead">${esc(L3('…а Статут можно и не читать. Начните с одного из двух простых дел:', '…а Статут можна і не чытаць. Пачніце з адной з дзвюх простых спраў:', '…and you don’t have to read the Statute. Start with one of two simple things:'))}</p>
       <div class="r-lost-go">
         <a class="r-lost-b" href="index.html"><b>${esc(L3('Добавить воспоминание', 'Дадаць успамін', 'Add a memory'))}</b><span>${esc(L3('Найдите на карте свою деревню и расскажите о ней, о людях и семьях.', 'Знайдзіце на мапе сваю вёску і раскажыце пра яе, пра людзей і сем’і.', 'Find your village on the map and tell its story, about the people and families.'))}</span></a>
         <button type="button" class="r-lost-b" data-docs><b>${esc(L3('Прислать документы', 'Даслаць дакументы', 'Send documents'))}</b><span>${esc(L3('Если у вас есть сканы метрик, ревизий или семейные бумаги — напишите Янке.', 'Калі ў вас ёсць сканы метрык, рэвізій або сямейныя паперы — напішыце Янку.', 'If you have scans of registers, revisions or family papers, write to Janka.'))}</span></button>
@@ -168,6 +167,7 @@
       ${signed ? '' : `<p class="mem-none">${esc(L3('Войдите на сайт — и за эту кнопку вас будет ждать небольшое достижение.', 'Увайдзіце на сайт — і за гэтую кнопку вас будзе чакаць невялікае дасягненне.', 'Sign in, and a small achievement will be waiting for you for this button.'))}</p>`}`;
     d.querySelector('.al-x').onclick = () => d.close();
     d.querySelector('[data-docs]').onclick = () => { d.close(); if (window.JankaDocs) window.JankaDocs(); else if (window.JankaLogin) window.JankaLogin(); };
+    d.addEventListener('close', () => document.dispatchEvent(new CustomEvent('janka-flag')), { once: true });   /* окно достижения — после закрытия, иначе оно под диалогом */
     d.showModal();
   });
   /* «Янка в цифрах» — считаются так же, как счётчик на главной (map.js) */

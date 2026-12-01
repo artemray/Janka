@@ -242,22 +242,27 @@
    }
   },
   {
-   "id": "liberum-veto",
+   "id": "jan-sa-snova",
    "icon": "question",
    "name": {
-    "ru": "Liberum veto",
-    "be": "Liberum veto",
-    "en": "Liberum veto"
+    "ru": "Ничего ты не знаешь, Ян из Снова",
+    "be": "Нічога ты не ведаеш, Ян са Снова",
+    "en": "You know nothing, Jan of Snoŭ"
    },
    "desc": {
-    "ru": "Одним «Nie pozwalam!» сорвали сейм. Статут не принят — по крайней мере, вами.",
-    "be": "Адным «Nie pozwalam!» сарвалі сойм. Статут не прыняты — прынамсі, вамі.",
-    "en": "One “Nie pozwalam!” and the Sejm is broken up. The Statute is not adopted — at least not by you."
+    "ru": "Честно признались, что ничего не поняли. Зима близко, а метрики уже ждут.",
+    "be": "Шчыра прызналіся, што нічога не зразумелі. Зіма блізка, а метрыкі ўжо чакаюць.",
+    "en": "You honestly admitted you understood nothing. Winter is coming, and the registers are waiting."
+   },
+   "about": {
+    "ru": "Снов — местечко в Несвижском уезде, недалеко от владений Радзивиллов.",
+    "be": "Сноў — мястэчка ў Нясвіжскім павеце, непадалёк ад уладанняў Радзівілаў.",
+    "en": "Snoŭ is a small town in the Nieśwież district, not far from the Radziwiłł estates."
    },
    "need": {
-    "ru": "Сорвать сейм в «Статуте»",
-    "be": "Сарваць сойм у «Статуце»",
-    "en": "Break up the Sejm on the Statute page"
+    "ru": "Найти одну кнопку в «Статуте»",
+    "be": "Знайсці адну кнопку ў «Статуце»",
+    "en": "Find a certain button in the Statute"
    },
    "cond": {
     "type": "flag",
