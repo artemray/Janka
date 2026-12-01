@@ -3,6 +3,7 @@
   renderHeader('parishes');
   renderFooter();
   const id = new URLSearchParams(location.search).get('p') || 'samachvalavicy';
+  const recId = new URLSearchParams(location.search).get('rec') || '';
   const $ = (s) => document.getElementById(s);
   $('back').textContent = t('back');
   let data;
@@ -340,7 +341,7 @@
     if (page >= pages) page = pages - 1;
     const from = page * size;
     const SHEET = { kreshchenija: 'Крещения', braki: 'Браки', pogrebenija: 'Погребения' }[tab];
-    $('tbody').innerHTML = list.slice(from, from + size).map((r) => `<tr><td class="nowrap">${esc(fmtDate(r.date))}</td><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${esc(r.c)}</td><td>${esc(r.e)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}${fixBtn(r.row, SHEET, data.sheet)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
+    $('tbody').innerHTML = list.slice(from, from + size).map((r) => `<tr${r.id ? ` data-id="${esc(r.id)}"` : ''}${r.id && r.id === recId ? ' class="hl"' : ''}><td class="nowrap">${esc(fmtDate(r.date))}</td><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${esc(r.c)}</td><td>${esc(r.e)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}${fixBtn(r.row, SHEET, data.sheet)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
     $('more').innerHTML = `<div class="pager">
       <label>${esc(t('perPage'))} <select id="per">${[25, 50, 100, 200, 0].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n || esc(t('all'))}</option>`).join('')}</select></label>
       ${pages > 1 ? `<span class="pages"><button type="button" id="pg-prev"${page === 0 ? ' disabled' : ''}>${esc(t('prev'))}</button><span>${esc(t('pageOf').replace('%', page + 1).replace('#', pages))}</span><button type="button" id="pg-next"${page >= pages - 1 ? ' disabled' : ''}>${esc(t('next'))}</button></span>` : ''}</div>`;
@@ -353,7 +354,16 @@
     const okN = recs[tab].filter((r) => r.ok).length;
     if (okN && !cap) $('count').textContent += ' · ' + t('checkedN').replace('%', `${okN.toLocaleString('ru-RU')} из ${recs[tab].length.toLocaleString('ru-RU')}`.replace(' из ', LANG === 'en' ? ' of ' : LANG === 'be' ? ' з ' : ' из '));
   }
+  /* переход из поиска: prihod.html?p=…&rec=<ID> — открыть вкладку и страницу этой записи и подсветить её (решение автора 01.12.2026) */
+  if (recId) {
+    const tp = TYPES.find((x) => recs[x].some((r) => r.id === recId));
+    if (tp) {
+      tab = tp; $('tabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.tp === tp)));
+      const size = per > 0 ? per : recs[tp].length || 1; page = Math.floor(recs[tp].findIndex((r) => r.id === recId) / size);
+    }
+  }
   drawTable();
+  if (recId) { const tr = document.querySelector(`#tbody tr[data-id="${CSS.escape(recId)}"]`); if (tr) setTimeout(() => tr.scrollIntoView({ block: 'center' }), 50); }
   document.addEventListener('janka-user', () => drawTable());
 })();
 
