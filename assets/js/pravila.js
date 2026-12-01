@@ -4,7 +4,7 @@
   renderHeader('rules');
   renderFooter();
   const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
-  const SOON = { share: false, check: true, appoint: true, kal20: false, derzChurch: false, kalName: false, empty: true, ai: false };
+  const SOON = { share: false, check: false, appoint: true, kal20: false, derzChurch: false, kalName: false, empty: true, ai: false };
   const soon = (k) => (SOON[k] ? ` <span class="r-soon">${esc(L3('скоро', 'хутка', 'coming soon'))}</span>` : '');
   const coin = (n) => `<img class="r-coin" src="img/coins/grosz.webp" alt="" width="18" height="18">`.repeat(n || 1);
   document.title = t('rules') + ' — Янка | Janka';

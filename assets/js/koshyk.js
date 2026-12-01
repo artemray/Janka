@@ -100,6 +100,7 @@ const S = {
     return L3('доход с владений', 'даход з уладанняў', 'income from lands') + (det ? ` (${L3('чужих правок', 'чужых правак', 'others’ corrections')}: ${det})` : ''); },
   whyMems: (n) => L3(`подтверждённые воспоминания: ${n}`, `пацверджаныя ўспаміны: ${n}`, `confirmed memories: ${n}`),
   whyPlaces: (n) => L3(`принятые названия и точки мест: ${n}`, `прынятыя назвы і пункты месцаў: ${n}`, `accepted place names and locations: ${n}`),
+  whyFixed: (n) => L3(`ваши правки в сверенных записях, которые исправили другие: ${n}`, `вашы праўкі ў звераных запісах, якія выправілі іншыя: ${n}`, `your corrections in verified records that others fixed: ${n}`),
   whyShare: (n) => L3(`доля от присланных дел на ваших землях: ${n}`, `доля ад дасланых спраў на вашых землях: ${n}`, `share of documents sent in for your lands: ${n}`),
   whyVols: (n) => L3(`деревни, добавленные в волости: ${n}`, `вёскі, дададзеныя ў воласці: ${n}`, `villages added to volosts: ${n}`),
   bought: L3('куплено', 'набыта', 'bought'), month: L3('месяц ко всем записям', 'месяц да ўсіх запісаў', 'a month of all records'),
@@ -292,6 +293,7 @@ function whyText(w) {
   if ((m = /^places:(\d+)$/.exec(w))) return S.whyPlaces(m[1]);
   if ((m = /^vols:(\d+)$/.exec(w))) return S.whyVols(m[1]);
   if ((m = /^share:(\d+)$/.exec(w))) return S.whyShare(m[1]);
+  if ((m = /^fixed:(\d+)$/.exec(w))) return S.whyFixed(m[1]);
   return w;
 }
 /* сумма в книге — монетами с числами, без слов (слова — в подсказке): столбцы не «бегают» */

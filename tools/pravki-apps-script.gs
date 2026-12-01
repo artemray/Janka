@@ -84,10 +84,11 @@ function addEdit(d, u) {
   const comment = s(d.comment, 2000);
   if ((!trusted && comment.length < 5) || !s(d.recId, 60)) return { ok: false, err: 'data' };
   const base = [new Date(), 'новая', s(d.page, 300), s(d.recId, 60), s(d.sheet, 100), s(d.sheetId, 100)];
+  const ok_ = recChecked(d.sheetId, d.sheet, d.recId) ? 'да' : '';   /* запись уже сверена (✓) — колонка P «Сверена» */
   const who_ = d.anon ? '' : s(u.displayName || d.name, 80);
   let applied = 0;
   const list = (ch.length ? ch : [{}]).map((c) => {
-    const r = base.concat([s(c.col, 100), s(c.old, 1000), s(c.new, 1000)], [comment, who_, u.localId, s(d.lang, 5), '']);
+    const r = base.concat([s(c.col, 100), s(c.old, 1000), s(c.new, 1000)], [comment, who_, u.localId, s(d.lang, 5), '', ok_]);
     if (trusted && c.col) {
       const res = applyEdit(d.sheetId, d.sheet, d.recId, c.col, c.old, c.new);
       if (res === true) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + rank(u.localId) + ')'; applied++; }
@@ -96,6 +97,7 @@ function addEdit(d, u) {
     return r;
   });
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  { const sh_ = ss().getSheetByName('Правки'); if (String(sh_.getRange(1, 16).getValue()) !== 'Сверена (✓)') sh_.getRange(1, 16).setValue('Сверена (✓)'); }
   append('Правки', list);
   lock.releaseLock();
   return { ok: true, applied, queued: list.length - applied };
@@ -420,7 +422,7 @@ function admin() {
       rank: normRank(r[5]), sex: String(r[7] || ''),
       lands: String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean),
       accepted: x.accepted, pending: x.pending, rejected: x.rejected, reviewed: x.reviewed,
-      balance: (x.accepted - (x.free || 0) + (MM[String(r[0])] || 0)) * p.edit + landIncome(String(r[0]), normRank(r[5]), String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean)).coins
+      balance: (x.accepted - (x.free || 0) - (checkedInfo().minus[String(r[0])] || 0) + (MM[String(r[0])] || 0)) * p.edit + landIncome(String(r[0]), normRank(r[5]), String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean)).coins
         + docShare(String(r[0]), normRank(r[5]), String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean)).coins + x.ops - x.spent };
   }).sort((a, b) => (b.last > a.last ? 1 : -1));
   const cnt = { 'новая': 0, 'внести': 0, 'сомнительно': 0, 'внесено': 0, 'отклонено': 0 };
@@ -538,6 +540,19 @@ function applyEdit(url, sheetName, recId, col, oldV, newV) {
   if (sq(now_) !== sq(oldV)) return 'в ячейке уже другое значение';
   target.setValue(txt(String(newV)));
   return true;
+}
+
+/* сверена ли запись со сканом (колонка «Проверено» = да/так/yes/✓/+) — в момент правки (правило галочки, 01.12.2026) */
+function recChecked(url, sheetName, recId) {
+  try {
+    const m = /\/d\/([\w-]{20,})/.exec(String(url || '')) || /^([\w-]{20,})$/.exec(String(url || ''));
+    if (!m || /^ИСТ-/.test(String(recId))) return false;
+    const sh = SpreadsheetApp.openById(m[1]).getSheetByName(String(sheetName || '')); if (!sh) return false;
+    const head = sh.getRange(1, 1, 1, sh.getLastColumn()).getDisplayValues()[0].map((h) => String(h).trim());
+    const idCol = head.indexOf('ID') + 1, okCol = head.indexOf('Проверено') + 1; if (!idCol || !okCol) return false;
+    const cell = sh.getRange(2, idCol, Math.max(sh.getLastRow() - 1, 1), 1).createTextFinder(String(recId)).matchEntireCell(true).findNext();
+    return !!cell && /^(да|так|yes|✓|\+)$/i.test(String(sh.getRange(cell.getRow(), okCol).getDisplayValue()).trim());
+  } catch (e) { return false; }
 }
 
 function prices() {
@@ -903,7 +918,7 @@ function memFill() {
 function events() {
   if (MEMO && MEMO.__ev) return MEMO.__ev;
   const ev = [];   // t — храм/место, a — автор, k — e (запись) / p (место) / m (воспоминание), ok — внесено (грош автору)
-  rows('Правки').forEach((r) => { const st = String(r[1]).trim(); if (st === 'внесено' || st === 'отклонено') ev.push({ t: pageTarget(r[2]), a: String(r[11]), k: 'e', ok: st === 'внесено' }); });
+  rows('Правки').forEach((r) => { const st = String(r[1]).trim(); if ((st === 'внесено' || st === 'отклонено') && !String(r[15] || '').trim()) ev.push({ t: pageTarget(r[2]), a: String(r[11]), k: 'e', ok: st === 'внесено' }); });
   const sh = ss().getSheetByName('Места');
   if (sh) { const seen_ = {}; sh.getDataRange().getValues().slice(1).forEach((r) => { const q = String(r[9]), st = String(r[7]).trim();
     if (!q || seen_[q] || (st !== 'внесено' && st !== 'отклонено')) return; seen_[q] = 1; ev.push({ t: String(r[1]), a: String(r[6]), k: 'p', ok: st === 'внесено' }); }); }
@@ -969,7 +984,25 @@ function manualSet() {
   return set;
 }
 /* правка даёт грош автору? Своя прямая правка держателя («внесено сразу») на странице с ручным индексом — нет */
-function editPays(r) { return !(/^внесено сразу/.test(String(r[13] || '')) && manualSet()[pageTarget(r[2])]); }
+/* правило галочки (решение автора 01.12.2026): правка уже сверенной записи (колонка P «Сверена»), когда её приняли:
+   тот же человек уже правил эту запись — гроша нет (free); иначе автору грош как обычно, а тот, чья прежняя принятая правка
+   этого поля стояла последней, теряет грош (minus). Доход держателям с правок сверенных записей не идёт (events). */
+let CHK = null;
+function checkedInfo() {
+  if (CHK) return CHK;
+  const free = {}, minus = {}, recBy = {}, last = {};
+  rows('Правки').forEach((r) => {
+    if (String(r[1]).trim() !== 'внесено') return;
+    const rec = [r[5], r[4], r[3]].join('|'), fld = rec + '|' + r[6], a = String(r[11]);
+    if (String(r[15] || '').trim()) {
+      if (recBy[rec] && recBy[rec][a]) free[rowKey(r)] = 1;
+      else if (last[fld] && last[fld] !== a) minus[last[fld]] = (minus[last[fld]] || 0) + 1;
+    }
+    (recBy[rec] = recBy[rec] || {})[a] = 1; last[fld] = a;
+  });
+  return (CHK = { free, minus });
+}
+function editPays(r) { return !((/^внесено сразу/.test(String(r[13] || '')) && manualSet()[pageTarget(r[2])]) || checkedInfo().free[rowKey(r)]); }
 function wallet(uid) {
   const p = prices();
   const ed = { new: 0, accepted: 0, doubt: 0, rejected: 0 };
@@ -984,12 +1017,13 @@ function wallet(uid) {
   const land = landIncome(uid);
   const vols = volAdded(uid);   /* деревни, добавленные в волость — по грошу (01.12.2026) */
   const share = docShare(uid);   /* доля от присланных дел на своей земле (01.12.2026) */
-  const earned = (ed.accepted - (ed.free || 0) + mems + vols) * p.edit + land.coins + share.coins, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);
+  const minus = checkedInfo().minus[uid] || 0;   /* прежняя правка сверенной записи оказалась ошибочной */
+  const earned = (ed.accepted - (ed.free || 0) - minus + mems + vols) * p.edit + land.coins + share.coins, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);
   const now = new Date();
   let allUntil = null; const items = [];
   acc.forEach((a) => { if (a.what === 'всё') { const t = a.until ? new Date(a.until) : null; if (t && t > now && (!allUntil || t > allUntil)) allUntil = t; }
     else if (!a.until || new Date(a.until) > now) items.push(a.what); });
-  return { p, ed, ops, acc, reviewed, mems, vols, land, share, earned, balance: earned + opsSum - spent, allUntil, items };
+  return { p, ed, ops, acc, reviewed, mems, vols, land, share, minus, earned, balance: earned + opsSum - spent, allUntil, items };
 }
 
 function me(u) {
@@ -1013,6 +1047,7 @@ function me(u) {
   const pa = (placeStats()[u.localId] || {}).acc || 0;   /* принятые названия и точки мест — по грошу */
   if (pa) hist.push({ date: '', coins: pa * w.p.edit, why: 'places:' + pa, from: '' });
   if (w.vols) hist.push({ date: '', coins: w.vols * w.p.edit, why: 'vols:' + w.vols, from: '' });
+  if (w.minus) hist.push({ date: '', coins: -w.minus * w.p.edit, why: 'fixed:' + w.minus, from: '' });   /* ошибки в сверенных записях, исправленные другими */
   if (w.share.coins) hist.push({ date: '', coins: w.share.coins, why: 'share:' + w.share.n, from: '' });   /* доля от присланных дел — одной строкой */   /* деревни, добавленные в волости */
   const noR = !!String(((rows('Люди').find((x) => String(x[0]) === u.localId)) || [])[8] || '').trim();
   return { ok: true, noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
