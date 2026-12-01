@@ -2236,5 +2236,32 @@
   "page": true,
   "selective": true,
   "alt": "Радошковичи Радашковічы Radaškovičy Radoszkowicze Радошковичская церковь Радашковіцкая царква брачные обыски"
+ },
+ {
+  "id": "sacilki-kasciol",
+  "name": {
+   "ru": "Шацилки",
+   "be": "Шацілкі",
+   "en": "Šacilki"
+  },
+  "church": {
+   "ru": "Римско-католический филиальный костёл",
+   "be": "Рымска-каталіцкі філіяльны касцёл",
+   "en": "Roman Catholic filial church"
+  },
+  "rite": "latin",
+  "lat": 52.635744,
+  "lng": 29.753002,
+  "coverage": 1,
+  "years": "1916",
+  "stats": {
+   "b": 43,
+   "m": 0,
+   "d": 0
+  },
+  "icon": "img/sacilki-kasciol-icon.webp",
+  "page": true,
+  "alt": "Шацилки Шацілкі Šacilki Szacilki Светлогорск Светлагорск костёл касцёл kościół",
+  "selective": true
  }
 ]
