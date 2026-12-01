@@ -21,7 +21,12 @@ function femOf(sex, name) {
   const ord = (n) => n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th');
   const N = 8;   /* до восьми вестей; сколько влезет до нижней линии «Почему „Янка“» (решение автора 30.11.2026) */
 
-  const day = (iso) => { const d = new Date(String(iso).slice(0, 10) + 'T12:00:00');
+  /* день — по центральноевропейскому времени (CET/CEST; решение автора 01.12.2026) */
+  const TZ = 'Europe/Madrid';
+  const cetDay = (iso) => { const s = String(iso || ''); if (s.length <= 10) return s;
+    const t = Date.parse(s); if (!t) return s.slice(0, 10);
+    try { return new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(t)); } catch (e) { return s.slice(0, 10); } };
+  const day = (iso) => { const d = new Date(cetDay(iso) + 'T12:00:00');
     return LANG === 'en' ? `The ${ord(d.getDate())} day of ${MON_EN[d.getMonth()]}` : LANG === 'be' ? `Месяца ${MON_BE[d.getMonth()]}, ${d.getDate()} дня` : `Месеца ${MON[d.getMonth()]}, ${d.getDate()} дня`; };
   const list = (a, and) => (a.length < 2 ? a[0] : a.slice(0, -1).join(', ') + ` ${and} ` + a[a.length - 1]);
 
@@ -116,8 +121,11 @@ function femOf(sex, name) {
     const byDay = new Map();
     ((srv && srv.vesti) || []).forEach((v) => {
       if ((v.kind !== 'land' && v.kind !== 'rank') || !v.uid) { items.push({ date: v.date, v }); return; }
-      const k = v.uid + '|' + String(v.date).slice(0, 10);
+      /* вместе — только близкие по времени (≤ 3 ч от последней вести этого человека) и в один день по CET; старое не «всплывает» к новому */
+      const k = v.uid + '|' + cetDay(v.date);
       let g = byDay.get(k);
+      const tv = Date.parse(String(v.date).length > 10 ? v.date : v.date + 'T12:00:00') || 0, tg = g ? (Date.parse(String(g.date).length > 10 ? g.date : g.date + 'T12:00:00') || 0) : 0;
+      if (g && Math.abs(tv - tg) > 3 * 3600 * 1000) g = null;
       if (!g) { g = { date: v.date, v: Object.assign({}, v, { kind: 'day', rankV: null, landV: null }) }; byDay.set(k, g); items.push(g); }
       if (v.kind === 'rank') g.v.rankV = g.v.rankV || v;
       else g.v.landV = g.v.landV ? Object.assign({}, g.v.landV, { what: g.v.landV.what + ', ' + v.what }) : v;
@@ -134,7 +142,7 @@ function femOf(sex, name) {
     const [M, sndList] = await Promise.all([keys.length ? names(keys) : {}, Promise.all(uniq.map((x) => senderOf(x.a)))]);
     const SND = new Map(uniq.map((x, i) => [x.a, sndList[i]]));
     /* дата — только у первой вести дня (решение автора 30.11.2026) */
-    const render = (arr) => { let prev = ''; return arr.map((x) => { const d = x.date.slice(0, 10), h = li(x, d !== prev); if (h) prev = d; return h; }).filter(Boolean); };
+    const render = (arr) => { let prev = ''; return arr.map((x) => { const d = cetDay(x.date), h = li(x, d !== prev); if (h) prev = d; return h; }).filter(Boolean); };
     const li = (x, withDate) => {
       let t = '';
       if (x.a) t = docText(x.a, SND.get(x.a));
