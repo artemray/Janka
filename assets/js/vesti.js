@@ -104,7 +104,7 @@ function femOf(sex, name) {
   }
   async function senderOf(a) {   /* кто прислал — из JSON прихода (senders) */
     const m = /derevnja\.html\?v=([^&#]+)/.exec(a.href || '');   /* документы мест — senders у документа места (с 01.12.2026) */
-    if (m) { try { const j = await loadJSON(`data/villages/${m[1]}.json`); const d = (j.docs || []).find((x) => x.senders && x.senders.length); return d ? d.senders[0] : null; } catch (e) { return null; } }
+    if (m) { try { const j = await loadJSON(`data/villages/${m[1]}.json`); const tk = /^d:/.test(a.key || '') ? a.key.slice(2) : '', ds = (j.docs || []).filter((x) => x.senders && x.senders.length); const d = (tk && ds.find((x) => ((x.title || {}).ru || '') === tk)) || ds[0]; return d ? d.senders[0] : null;   /* документ — по названию из ключа «d:…», а не первый попавшийся (01.12.2026: инвентарь Старинок приписывался Миките) */ } catch (e) { return null; } }
     if (!/^p:/.test(a.key || '')) return null;
     try { const j = await loadJSON(`data/parishes/${a.key.slice(2)}.json`); return (j.senders || [])[0] || null; } catch (e) { return null; }
   }
