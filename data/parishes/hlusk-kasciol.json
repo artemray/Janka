@@ -13,14 +13,14 @@
  "rite": "latin",
  "panorama": "img/hlusk-kasciol-panorama.webp",
  "description": {
-  "ru": "Римско-католический приход в местечке Глуск Бобруйского уезда Минской губернии. Индекс — список прихожан костёла за 1878 год: 1548 человек, около 238 дворов — в самом Глуске и в имениях, фольварках, застенках, околицах и деревнях прихода. Список составил администратор костёла ксёндз Альфонс Гедройц 21 октября 1878 года; копию заверил бобруйский декан в январе 1879 года. Два листа списка на фото отсутствуют.",
-  "be": "Рыма-каталіцкая парафія ў мястэчку Глуск Бабруйскага павета Мінскай губерні. Індэкс — спіс парафіян касцёла за 1878 год: 1548 чалавек, каля 238 двароў — у самім Глуску і ў маёнтках, фальварках, засценках, ваколіцах і вёсках парафіі. Спіс склаў адміністратар касцёла ксёндз Альфонс Гедройц 21 кастрычніка 1878 года; копію засведчыў бабруйскі дэкан у студзені 1879 года. Двух старонак спісу на фота няма.",
-  "en": "The Roman Catholic parish in the town of Hłusk, Babrujsk district, Minsk province. The index is the 1878 list of parishioners: 1548 people in about 238 households — in Hłusk itself and on the estates, farmsteads, hamlets and villages of the parish. The list was drawn up by the church administrator Fr Alfons Giedroyć on 21 October 1878 and the copy was certified by the Babrujsk dean in January 1879. Two pages of the list are missing from the photographs."
+  "ru": "Римско-католический приход в местечке Глуск Бобруйского уезда Минской губернии. Индекс — список прихожан костёла за 1878 год: 1548 человек, около 238 дворов — в самом Глуске и в имениях, фольварках, застенках, околицах и деревнях прихода. Список составил администратор костёла ксёндз Альфонс Гедройц 21 октября 1878 года; копию заверил бобруйский декан в январе 1879 года. Два листа списка на фото отсутствуют. Кроме того — выписка из метрической книги рождений 1868 года (НИАБ, ф. 736, оп. 1, д. 3, лл. 231–237): 40 записей крещений, набрана вручную.",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Глуск Бабруйскага павета Мінскай губерні. Індэкс — спіс парафіян касцёла за 1878 год: 1548 чалавек, каля 238 двароў — у самім Глуску і ў маёнтках, фальварках, засценках, ваколіцах і вёсках парафіі. Спіс склаў адміністратар касцёла ксёндз Альфонс Гедройц 21 кастрычніка 1878 года; копію засведчыў бабруйскі дэкан у студзені 1879 года. Двух старонак спісу на фота няма. Акрамя таго — выпіска з метрычнай кнігі нараджэнняў 1868 года (НГАБ, ф. 736, воп. 1, спр. 3, арк. 231–237): 40 запісаў хрышчэнняў, набраная ўручную.",
+  "en": "The Roman Catholic parish in the town of Hłusk, Babrujsk district, Minsk province. The index is the 1878 list of parishioners: 1548 people in about 238 households — in Hłusk itself and on the estates, farmsteads, hamlets and villages of the parish. The list was drawn up by the church administrator Fr Alfons Giedroyć on 21 October 1878 and the copy was certified by the Babrujsk dean in January 1879. Two pages of the list are missing from the photographs. Also an extract from the 1868 register of births (National Historical Archives of Belarus, fond 736, inventory 1, file 3, leaves 231–237): 40 baptism entries, indexed by hand."
  },
  "chartNote": {
-  "ru": "список прихожан за 1878 год",
-  "be": "спіс парафіян за 1878 год",
-  "en": "list of parishioners for 1878"
+  "ru": "крещения 1868 (выписка)",
+  "be": "хрышчэнні 1868 (выпіска)",
+  "en": "baptisms 1868 (extract)"
  },
  "finds": [],
  "sources": [
@@ -28,6 +28,12 @@
    "code": "LVIA, ф. 694, оп. 1, д. 2412",
    "years": "1878",
    "records": "прихожане 1548 (м. 766, ж. 782)",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 736, оп. 1, д. 3",
+   "years": "1868",
+   "records": "крещения 40",
    "link": ""
   }
  ],
@@ -53,6 +59,10 @@
   {
    "label": "CSV · 1878",
    "href": "data/parishes/hlusk-kasciol/prihozhane-1878.csv"
+  },
+  {
+   "label": "CSV · крещения 1868",
+   "href": "data/parishes/hlusk-kasciol/kreshchenija.csv"
   }
  ],
  "alt": "Глуск Hłusk Hlusk Głusk Глусск костёл касцёл kościół прихожане Глусский костёл",
@@ -957,5 +967,23 @@
     "asIs": "Имение Турики"
    }
   ]
- }
+ },
+ "records": {
+  "kreshchenija": "data/parishes/hlusk-kasciol/kreshchenija.csv",
+  "braki": "data/parishes/hlusk-kasciol/braki.csv",
+  "pogrebenija": "data/parishes/hlusk-kasciol/pogrebenija.csv"
+ },
+ "senders": [
+  {
+   "name": "Николай Телюк",
+   "uid": "mXRJMeBtWibeTXcmKpuqs48apbK2",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрики рождений 1868, выписка",
+    "be": "метрыкі нараджэнняў 1868, выпіска",
+    "en": "births 1868, extract"
+   }
+  }
+ ]
 }

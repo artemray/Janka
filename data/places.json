@@ -1879,8 +1879,12 @@
   "lat": 52.891679,
   "lng": 28.689759,
   "coverage": 1,
-  "years": "1878",
-  "stats": null,
+  "years": "1868, 1878",
+  "stats": {
+   "b": 40,
+   "m": 0,
+   "d": 0
+  },
   "icon": "img/hlusk-kasciol-icon.webp",
   "page": true,
   "alt": "Глуск Hłusk Hlusk Głusk Глусск костёл касцёл kościół прихожане Глусский костёл",

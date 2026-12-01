@@ -1,3 +1,12 @@
+/* пол: из таблицы «Люди» (m/f); если не указан — по имени: -а/-я/-a — женский, кроме мужских имён на -а (решение автора 01.12.2026) */
+const MALE_A = new Set(['никита', 'кузьма', 'илья', 'фома', 'лука', 'савва', 'данила', 'гаврила', 'иона', 'миша', 'саша', 'паша', 'женя', 'ваня', 'дима', 'гена', 'нікіта', 'кузьма', 'ілля', 'nikita', 'kuzma', 'ilya', 'illia', 'ilja', 'luka', 'sasha', 'misha', 'kostya', 'jarema', 'barnaba', 'kosma', 'mikola', 'mykola', 'micha', 'andrea']);
+function femOf(sex, name) {
+  if (sex === 'f') return true;
+  if (sex === 'm') return false;
+  const w = String(name || '').trim().split(/[\s.·_]+/)[0].toLowerCase().replace(/[^a-zа-яёіўłńśćźżąę-]/g, '');
+  if (w.length < 3 || MALE_A.has(w)) return false;
+  return /[аяa]$/.test(w);
+}
 /* «Возный оглашает» (решение автора 30.11.2026): вести на главной — кто стал дедичем, калятаром, державцей, старостой,
    кто пожалован в сословие, какие документы прибыли (data/added.json), и вести, вписанные автором руками.
    Текст — в духе объявлений канцелярии ВКЛ (как привилей), английский — перевод. Данные — action «vesti» таблицы правок
@@ -34,7 +43,7 @@
     return order.map((k, i) => landPart(v, M, by[k], i > 0)).join(' ');
   }
   function landPart(v, M, ks, more) {
-    const f = v.sex === 'f', k = ks[0][0], one = ks.length === 1;
+    const f = femOf(v.sex, v.name), k = ks[0][0], one = ks.length === 1;
     const nm = (x) => (LANG === 'be' ? M[x].be || M[x].ru : LANG === 'en' ? M[x].en || M[x].ru : M[x].ru);
     const who = more ? L3(f ? 'Она же' : 'Он же', f ? 'Яна ж' : 'Ён жа', f ? 'She' : 'He') : `<b>${esc(v.name)}</b>`;
     if (LANG === 'en') {
@@ -54,7 +63,7 @@
     return `${who} ${took} ${be ? 'у дзедзічнае дзяржанне' : 'в дедичное держанье'} ${one ? (be ? 'вёску' : 'деревню') : (be ? 'вёскі' : 'деревни')} ${items()}.`;
   }
   function rankText(v) {
-    const f = v.sex === 'f', who = `<b>${esc(v.name)}</b>`, r = v.what;
+    const f = femOf(v.sex, v.name), who = `<b>${esc(v.name)}</b>`, r = v.what;
     if (LANG === 'en') return `${who} has been raised to the rank of ${r === 'староста' ? 'starosta' : r === 'державца' ? 'dzierżawca' : f ? 'szlachcianka (noblewoman)' : 'szlachcic (nobleman)'}.`;
     if (LANG === 'be') return `${who} ${f ? 'пажалавана' : 'пажалаваны'} ${r === 'староста' ? 'у старасты' : r === 'державца' ? 'у дзяржаўцы' : 'да стану шляхецкага'}.`;
     return `${who} ${f ? 'пожалована' : 'пожалован'} ${r === 'староста' ? 'в старосты' : r === 'державца' ? 'в державцы' : 'до стану шляхетского'}.`;
@@ -69,7 +78,7 @@
   function docText(a, snd) {
     const t = `<a href="${esc(a.href)}"><b>${esc(pick(a.title))}</b></a>`, n = numOf(a), so = souls(a);
     const who = snd ? `<b>${esc(snd.name)}</b>` : '';
-    const f = snd && snd.sex === 'f';
+    const f = snd ? femOf(snd.sex, snd.name) : false;
     if (LANG === 'en') {
       const cnt = n ? ` — ${fmtN(n)} ${so ? 'souls' : 'entries'}` : '';
       if (VAR === 1) return `Brought to the chancery and entered in the books: ${t}${cnt}.`;
