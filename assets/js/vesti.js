@@ -5,14 +5,15 @@
 (function () {
   if (!document.getElementById('recent')) return;
   const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
-  const MON = ['генваря', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентебря', 'октебря', 'ноября', 'декабря'];
+  /* месяцы — как в листах канцелярии ВКЛ («месеца генвара …»), стилизованно (решение автора 01.12.2026) */
+  const MON = ['генвара', 'фебраля', 'марца', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентебра', 'октебра', 'ноябра', 'декабра'];
+  const MON_BE = ['генвара', 'фебраля', 'марца', 'апрэля', 'мая', 'іюня', 'іюля', 'аўгуста', 'сентэбра', 'актэбра', 'наябра', 'дзекабра'];
   const MON_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   const ord = (n) => n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th');
   const N = 8;   /* до восьми вестей; сколько влезет до нижней линии «Почему „Янка“» (решение автора 30.11.2026) */
 
   const day = (iso) => { const d = new Date(String(iso).slice(0, 10) + 'T12:00:00');
-    return LANG === 'en' ? `The ${ord(d.getDate())} day of ${MON_EN[d.getMonth()]}` : `Месеца ${MON[d.getMonth()]}, ${d.getDate()} дня`; };
-  const yer = (w) => (/[бвгджзклмнпрстфхцчшщ]$/i.test(w) ? w + 'ъ' : w);   /* старое письмо: твёрдый знак на конце */
+    return LANG === 'en' ? `The ${ord(d.getDate())} day of ${MON_EN[d.getMonth()]}` : LANG === 'be' ? `Месяца ${MON_BE[d.getMonth()]}, ${d.getDate()} дня` : `Месеца ${MON[d.getMonth()]}, ${d.getDate()} дня`; };
   const list = (a, and) => (a.length < 2 ? a[0] : a.slice(0, -1).join(', ') + ` ${and} ` + a[a.length - 1]);
 
   async function names(keys) {
@@ -35,7 +36,7 @@
   function landPart(v, M, ks, more) {
     const f = v.sex === 'f', k = ks[0][0], one = ks.length === 1;
     const nm = (x) => (LANG === 'be' ? M[x].be || M[x].ru : LANG === 'en' ? M[x].en || M[x].ru : M[x].ru);
-    const who = more ? L3(f ? 'Она же' : 'Онъ же', f ? 'Яна ж' : 'Ён жа', f ? 'She' : 'He') : `<b>${esc(v.name)}</b>`;
+    const who = more ? L3(f ? 'Она же' : 'Он же', f ? 'Яна ж' : 'Ён жа', f ? 'She' : 'He') : `<b>${esc(v.name)}</b>`;
     if (LANG === 'en') {
       const items = list(ks.map((x) => link(x, nm(x))), 'and');
       if (k === 'p') return `${who} has been made kolator of ${one ? 'the church at ' : 'the churches at '}${items}.`;
@@ -43,23 +44,27 @@
       if (k === 'u') return `${who} has been made starosta of ${items}.`;
       return `${who} has received ${one ? 'the village of ' : 'the villages of '}${items} to hold as ${f ? 'dziedziczka' : 'dziedzic'}.`;
     }
-    const took = f ? 'взяла' : 'взялъ', made = f ? 'учинена' : 'учиненъ';
-    if (k === 'p') return `${who} ${made} ${f ? 'калятаркою' : 'калятаромъ'} ${one ? 'храма' : 'храмовъ'} ${list(ks.map((x) => link(x, nm(x))), 'и')}.`;
-    if (k === 'w') return `${who} ${took} въ державу ${list(ks.map((x) => link(x, nm(x).replace(/ая(\s)/, 'ую$1'))), 'и')}.`;   /* «Дудичская волость» → «Дудичскую волость» */
-    if (k === 'u') return `${who} ${made} старостою: ${list(ks.map((x) => link(x, nm(x))), 'и')}.`;
-    return `${who} ${took} въ дедичное владенье ${one ? 'деревню' : 'деревни'} ${list(ks.map((x) => link(x, nm(x))), 'и')}.`;
+    /* стилизованный старобелорусский канцелярский язык ВКЛ (решение автора 01.12.2026), без «ъ» */
+    const be = LANG === 'be', and = be ? 'і' : 'и';
+    const took = be ? (f ? 'узяла' : 'узяў') : (f ? 'взяла' : 'взял'), made = be ? (f ? 'учынена' : 'учынены') : (f ? 'учинена' : 'учинен');
+    const items = (fn) => list(ks.map((x) => link(x, fn ? fn(nm(x)) : nm(x))), and);
+    if (k === 'p') return `${who} ${made} ${be ? (f ? 'калятаркаю' : 'калятарам') : (f ? 'калятаркою' : 'калятором')} ${one ? 'храма' : be ? 'храмаў' : 'храмов'} ${items()}.`;
+    if (k === 'w') return `${who} ${took} ${be ? 'у дзяржаву' : 'в державу'} ${items((n) => n.replace(/ая(\s)/, 'ую$1'))}.`;   /* «Дудичская волость» → «Дудичскую волость» */
+    if (k === 'u') return `${who} ${made} ${be ? 'старастою' : 'старостою'}: ${items()}.`;
+    return `${who} ${took} ${be ? 'у дзедзічнае дзяржанне' : 'в дедичное держанье'} ${one ? (be ? 'вёску' : 'деревню') : (be ? 'вёскі' : 'деревни')} ${items()}.`;
   }
   function rankText(v) {
     const f = v.sex === 'f', who = `<b>${esc(v.name)}</b>`, r = v.what;
     if (LANG === 'en') return `${who} has been raised to the rank of ${r === 'староста' ? 'starosta' : r === 'державца' ? 'dzierżawca' : f ? 'szlachcianka (noblewoman)' : 'szlachcic (nobleman)'}.`;
-    return `${who} ${f ? 'пожалована' : 'пожалованъ'} ${r === 'староста' ? 'въ старосты' : r === 'державца' ? 'въ державцы' : 'въ шляхетский станъ'}.`;
+    if (LANG === 'be') return `${who} ${f ? 'пажалавана' : 'пажалаваны'} ${r === 'староста' ? 'у старасты' : r === 'державца' ? 'у дзяржаўцы' : 'да стану шляхецкага'}.`;
+    return `${who} ${f ? 'пожалована' : 'пожалован'} ${r === 'староста' ? 'в старосты' : r === 'державца' ? 'в державцы' : 'до стану шляхетского'}.`;
   }
   /* вести о документах — тем же видом, только крупнее; три подачи (VAR, выбирает автор) */
   const VAR = +(new URLSearchParams(location.search).get('vs') || 2);
   const numOf = (a) => { const m = String((a.code || {}).ru || '').match(/([\d\s ]+)\s+запис/); return m ? +m[1].replace(/\D/g, '') : 0; };
   const fmtN = (n) => n.toLocaleString(LANG === 'en' ? 'en-GB' : 'ru-RU');
   const souls = (a) => /список|ревиз|инвентар|перепис|визитац/i.test((a.title || {}).ru || '');
-  const duszy = (n) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'душа' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'души' : 'душъ'; };
+  const duszy = (n) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'душа' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? (LANG === 'be' ? 'душы' : 'души') : 'душ'; };
   const zap = (n) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'запись' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'записи' : 'записей'; };
   function docText(a, snd) {
     const t = `<a href="${esc(a.href)}"><b>${esc(pick(a.title))}</b></a>`, n = numOf(a), so = souls(a);
@@ -71,20 +76,29 @@
       if (VAR === 3) return `${t}: ${n ? `${fmtN(n)} ${so ? 'souls written down' : 'entries written down'}` : 'entered in the books'}${who ? `, sent by ${who}` : ''}.`;
       return who ? `${who} has delivered to the chancery ${t}${cnt}.` : `Brought to the chancery: ${t}${cnt}.`;
     }
+    if (LANG === 'be') {
+      const zb = (x) => { const a = x % 10, b = x % 100; return a === 1 && b !== 11 ? 'запіс' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'запісы' : 'запісаў'; };
+      const cb = n ? ` — ${fmtN(n)} ${so ? duszy(n) : zb(n)}` : '';
+      if (VAR === 1) return `Да канцылярыі прывезена і да кніг упісана: ${t}${cb}.`;
+      if (VAR === 3) return `${t}: ${n ? (so ? `перапісана ${fmtN(n)} ${duszy(n)}` : `упісана ${fmtN(n)} ${zb(n)}`) : 'упісана да кніг'}${who ? `, ${f ? 'даслала' : 'даслаў'} ${who}` : ''}.`;
+      return who ? `${who} ${f ? 'падала' : 'падаў'} да канцылярыі: ${t}${cb}.` : `Да канцылярыі прывезена: ${t}${cb}.`;
+    }
     const cnt = n ? ` — ${fmtN(n)} ${so ? duszy(n) : zap(n)}` : '';
-    if (VAR === 1) return `Въ канцелярию привезено и до книгъ вписано: ${t}${cnt}.`;
-    if (VAR === 3) return `${t}: ${n ? (so ? `переписано ${fmtN(n)} ${duszy(n)}` : `вписано ${fmtN(n)} ${zap(n)}`) : 'вписано до книгъ'}${who ? `, ${f ? 'прислала' : 'прислалъ'} ${who}` : ''}.`;
-    return who ? `${who} ${f ? 'предоставила' : 'предоставилъ'} въ канцелярию: ${t}${cnt}.` : `Въ канцелярию привезено: ${t}${cnt}.`;
+    if (VAR === 1) return `До канцелярыи привезено и до книг вписано: ${t}${cnt}.`;
+    if (VAR === 3) return `${t}: ${n ? (so ? `переписано ${fmtN(n)} ${duszy(n)}` : `вписано ${fmtN(n)} ${zap(n)}`) : 'вписано до книг'}${who ? `, ${f ? 'прислала' : 'прислал'} ${who}` : ''}.`;
+    return who ? `${who} ${f ? 'подала' : 'подал'} до канцелярыи: ${t}${cnt}.` : `До канцелярыи привезено: ${t}${cnt}.`;
   }
   async function senderOf(a) {   /* кто прислал — из JSON прихода (senders) */
+    const m = /derevnja\.html\?v=([^&#]+)/.exec(a.href || '');   /* документы мест — senders у документа места (с 01.12.2026) */
+    if (m) { try { const j = await loadJSON(`data/villages/${m[1]}.json`); const d = (j.docs || []).find((x) => x.senders && x.senders.length); return d ? d.senders[0] : null; } catch (e) { return null; } }
     if (!/^p:/.test(a.key || '')) return null;
     try { const j = await loadJSON(`data/parishes/${a.key.slice(2)}.json`); return (j.senders || [])[0] || null; } catch (e) { return null; }
   }
 
   (async () => {
-    const tip = L3('Возный — служебный человек суда в Великом Княжестве Литовском: вручал позвы, вводил во владение имениями и оглашал решения. Здесь он оглашает, кто чем пожалован на сайте и какие документы прибыли.',
-      'Возны — службовы чалавек суда ў Вялікім Княстве Літоўскім: уручаў позвы, уводзіў у валоданне маёнткамі і абвяшчаў рашэнні. Тут ён абвяшчае, хто чым пажалаваны на сайце і якія дакументы прыбылі.',
-      'The woźny was a court officer in the Grand Duchy of Lithuania: he served summonses, put people in possession of estates and proclaimed decisions. Here he proclaims who has been granted what on the site and which documents have arrived.');
+    const tip = L3('Возный — служебный человек суда в Великом Княжестве Литовском: вручал позвы, вводил во владение имениями и оглашал решения. Здесь он оглашает, кто чем пожалован на сайте, какие документы прибыли и какие важные перемены случились на сайте.',
+      'Возны — службовы чалавек суда ў Вялікім Княстве Літоўскім: уручаў позвы, уводзіў у валоданне маёнткамі і абвяшчаў рашэнні. Тут ён абвяшчае, хто чым пажалаваны на сайце, якія дакументы прыбылі і якія важныя змены адбыліся на сайце.',
+      'The woźny was a court officer in the Grand Duchy of Lithuania: he served summonses, put people in possession of estates and proclaimed decisions. Here he proclaims who has been granted what on the site, which documents have arrived and what important changes the site has seen.');
     for (let i = 0; i < 40 && !window.JANKA_EDITS; i++) await new Promise((r) => setTimeout(r, 100));   /* адрес скрипта — из firebase-config.js */
     const srv = window.JANKA_EDITS ? await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"vesti"}' }).then((r) => r.json()).catch(() => null) : null;
     const added = await loadJSON('data/added.json').catch(() => []);
