@@ -1,0 +1,137 @@
+/* Страница «Правила» (01.12.2026): сословия, права, гроши — по спецификации автора (план, раздел 3а).
+   SOON — пункты, которых ещё нет в коде сервера; пока true, у них значок «скоро». Когда сделано — убрать ключ. */
+(function () {
+  renderHeader('rules');
+  renderFooter();
+  const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
+  const SOON = { share: true, check: true, appoint: true, kal20: true, derzChurch: true, kalName: true, empty: true, ai: true };
+  const soon = (k) => (SOON[k] ? ` <span class="r-soon">${esc(L3('скоро', 'хутка', 'coming soon'))}</span>` : '');
+  const coin = (n) => `<img class="r-coin" src="img/coins/grosz.webp" alt="" width="18" height="18">`.repeat(n || 1);
+  document.title = L3('Правила', 'Правілы', 'Rules') + ' — Янка | Janka';
+
+  /* сословия: ava — картинка, land — что держит, free — где правит без проверки, n — 1 грош с каждых n чужих правок,
+     pct — доля от дел на его земле, more — что ещё может */
+  const R = [
+    { id: 'k', ava: 'k-m2', name: L3('Крестьянин', 'Селянін', 'Peasant'), land: L3('с этого начинает каждый', 'з гэтага пачынае кожны', 'where everyone starts'),
+      free: '', n: 0, pct: 0,
+      more: [L3('Предлагает правки записей, названий и точек деревень, пишет воспоминания — всё идёт на проверку.', 'Прапануе праўкі запісаў, назваў і пунктаў вёсак, піша ўспаміны — усё ідзе на праверку.', 'Suggests corrections to records, village names and map points, and writes memories; everything goes to review.'),
+        L3('За каждую принятую правку или воспоминание — 1 грош.', 'За кожную прынятую праўку ці ўспамін — 1 грош.', '1 grosz for every accepted correction or memory.')] },
+    { id: 'd', ava: 's-m1', name: L3('Дедич', 'Дзедзіч', 'Dziedzic'), land: L3('деревня', 'вёска', 'a village'),
+      free: L3('в своей деревне', 'у сваёй вёсцы', 'in their village'), n: 10, pct: 2, more: [] },
+    { id: 'kal', ava: 's-f3', name: L3('Калятар', 'Калятар', 'Kolator'), land: L3('храм (калятаров может быть несколько)', 'храм (калятараў можа быць некалькі)', 'a church (it may have several kolators)'),
+      free: L3('в своём храме', 'у сваім храме', 'in their church'), n: 20, nSoon: 'kal20', pct: 0.5,
+      more: [L3('Добавляет и убирает деревни прихода.', 'Дадае і прыбірае вёскі парафіі.', 'Adds and removes the villages of the parish.'),
+        L3('Правит сведения о приходе и второе название храма (посвящение), но не основное.', 'Правіць звесткі пра парафію і другую назву храма (пасвячэнне), але не асноўную.', 'Edits the parish details and the church’s second name (its dedication), but not the main name.') + soon('kalName')] },
+    { id: 'w', ava: 's-m4', name: L3('Державца', 'Дзяржаўца', 'Dzierżawca'), land: L3('волость', 'воласць', 'a volost'),
+      free: L3('во всей волости — деревни и храмы', 'ва ўсёй воласці — вёскі і храмы', 'in the whole volost, villages and churches'), freeSoon: 'derzChurch', n: 25, pct: 1,
+      more: [L3('Добавляет и убирает деревни волости.', 'Дадае і прыбірае вёскі воласці.', 'Adds and removes the villages of the volost.')] },
+    { id: 'st', ava: 'st-m1', name: L3('Староста', 'Стараста', 'Starosta'), land: L3('уезд', 'павет', 'a district'),
+      free: L3('во всём уезде', 'ва ўсім павеце', 'in the whole district'), n: 50, pct: 0.5,
+      more: [L3('Всё, что может державца, во всём уезде.', 'Усё, што можа дзяржаўца, ва ўсім павеце.', 'Everything a dzierżawca can do, across the district.'),
+        L3('Распределяет деревни между волостями.', 'Размяркоўвае вёскі паміж валасцямі.', 'Assigns villages to volosts.'),
+        L3('Назначает дедичей, калятаров и державцев в своём уезде.', 'Прызначае дзедзічаў, калятараў і дзяржаўцаў у сваім павеце.', 'Appoints dziedzics, kolators and dzierżawcas in their district.') + soon('appoint'),
+        L3('Может быть дедичем и калятаром в своём уезде, но не державцей.', 'Можа быць дзедзічам і калятарам у сваім павеце, але не дзяржаўцам.', 'May also be a dziedzic or kolator in their district, but not a dzierżawca.')] },
+    { id: 'gk', ava: 'gk-m1', name: L3('Великий князь', 'Вялікі князь', 'Grand Duke'), land: L3('весь сайт', 'увесь сайт', 'the whole site'),
+      free: L3('везде', 'усюды', 'everywhere'), n: 100, pct: 0,
+      more: [L3('Может всё: раздаёт деревни, храмы, волости и уезды.', 'Можа ўсё: раздае вёскі, храмы, воласці і паветы.', 'Can do everything: grants villages, churches, volosts and districts.')] },
+  ];
+  const pctS = (p) => (LANG === 'en' ? String(p) : String(p).replace('.', ',')) + ' %';
+  const perN = (n) => L3(`1 грош с каждых ${n} чужих правок`, `1 грош з кожных ${n} чужых правак`, `1 grosz per ${n} corrections by others`);
+
+  const card = (r) => `<article class="r-card r-${r.id}">
+    <img class="r-ava" src="img/ava/${r.ava}.webp" alt="" width="84" height="84" loading="lazy">
+    <div class="r-body">
+      <h3>${esc(r.name)}</h3>
+      <p class="r-land">${esc(r.land)}</p>
+      <dl>
+        <dt>${esc(L3('Без проверки', 'Без праверкі', 'No review'))}</dt><dd>${r.free ? esc(r.free) + (r.freeSoon ? soon(r.freeSoon) : '') : '—'}</dd>
+        <dt>${esc(L3('Доход с правок', 'Даход з правак', 'Income from edits'))}</dt><dd>${r.n ? `<span class="r-ratio">${coin()}<b>1</b> / ${r.n}</span>` + (r.nSoon ? soon(r.nSoon) : '') : '—'}</dd>
+        <dt>${esc(L3('Доля от дел', 'Доля ад спраў', 'Share of documents'))}</dt><dd>${r.pct ? `<b>${pctS(r.pct)}</b>` + soon('share') : '—'}</dd>
+      </dl>
+      ${r.more.length ? `<ul>${r.more.map((m) => `<li>${m}</li>`).join('')}</ul>` : ''}
+    </div>
+  </article>`;
+
+  /* пример доли от дела: 600 грошей отправителю */
+  const EX = 600, ex = R.filter((r) => r.pct);
+  const exRows = ex.map((r) => { const g = Math.floor(EX * r.pct / 100); return `<div class="r-bar"><span class="r-bar-l">${esc(r.name)} · ${pctS(r.pct)}</span><span class="r-bar-t"><i style="width:${g / 12 * 100}%"></i></span><b>${g}</b></div>`; }).join('');
+
+  const tick = '<span class="r-tick" aria-hidden="true">✓</span>';
+  const el = document.getElementById('rules');
+  el.insertAdjacentHTML('beforeend', `
+  <h1 class="r-h1">${esc(L3('Правила', 'Правілы', 'Rules'))}</h1>
+  <p class="r-lead">${esc(L3('Как устроены сословия: кто что может делать на сайте и за что начисляются гроши.', 'Як уладкаваныя саслоўі: хто што можа рабіць на сайце і за што налічваюцца грошы.', 'How the estates work: who can do what on the site and what earns grosze.'))}</p>
+
+  <section class="r-sec">
+    <h2>${esc(L3('Монеты', 'Манеты', 'Coins'))}</h2>
+    <div class="r-coins">
+      <div><img src="img/coins/grosz.webp" alt="" width="56" height="56"><b>${esc(L3('Грош', 'Грош', 'Grosz'))}</b><small>${esc(L3('медь, основная монета', 'медзь, асноўная манета', 'copper, the basic coin'))}</small></div>
+      <div><img src="img/coins/zloty.webp" alt="" width="56" height="56"><b>${esc(L3('Злотый', 'Злоты', 'Złoty'))}</b><small>= 30 ${esc(L3('грошей', 'грошаў', 'grosze'))}</small></div>
+      <div><img src="img/coins/taler.webp" alt="" width="56" height="56"><b>${esc(L3('Талер', 'Талер', 'Thaler'))}</b><small>= 8 ${esc(L3('злотых', 'злотых', 'złote'))} = 240 ${esc(L3('грошей', 'грошаў', 'grosze'))}</small></div>
+    </div>
+  </section>
+
+  <section class="r-sec">
+    <h2>${esc(L3('Как получить грош', 'Як атрымаць грош', 'How to earn a grosz'))}</h2>
+    <p class="r-note">${esc(L3('Любому человеку — по 1 грошу за каждое из этих дел, когда его примут:', 'Любому чалавеку — па 1 грошу за кожную з гэтых спраў, калі яе прымуць:', 'Anyone gets 1 grosz for each of these once it is accepted:'))}</p>
+    <ul class="r-earn">
+      <li><span>${coin()}</span>${esc(L3('правка записи', 'праўка запісу', 'a correction to a record'))}</li>
+      <li><span>${coin()}</span>${esc(L3('перенесённая точка деревни на карте', 'перанесены пункт вёскі на мапе', 'a village point moved on the map'))}</li>
+      <li><span>${coin()}</span>${esc(L3('исправленное название деревни', 'выпраўленая назва вёскі', 'a corrected village name'))}</li>
+      <li><span>${coin()}</span>${esc(L3('воспоминание', 'успамін', 'a memory'))}</li>
+    </ul>
+    <p class="r-note">${esc(L3('Гроши начисляются и за присланные документы, и за другую помощь проекту.', 'Грошы налічваюцца і за дасланыя дакументы, і за іншую дапамогу праекту.', 'Grosze are also given for documents sent in and for other help with the project.'))}</p>
+  </section>
+
+  <section class="r-sec">
+    <h2>${esc(L3('Сословия', 'Саслоўі', 'Estates'))}</h2>
+    <p class="r-note">${esc(L3('Деревню, храм, волость или уезд даёт великий князь (или староста в своём уезде). На своей земле держатель правит без проверки, разбирает чужие правки и получает доход. За её пределами у всех те же права, что у крестьянина.', 'Вёску, храм, воласць або павет дае вялікі князь (або стараста ў сваім павеце). На сваёй зямлі трымальнік правіць без праверкі, разбірае чужыя праўкі і атрымлівае даход. За яе межамі ва ўсіх тыя ж правы, што ў селяніна.', 'A village, church, volost or district is granted by the grand duke (or by a starosta within their district). On their own land a holder edits without review, handles other people’s corrections and receives income. Outside it, everyone has the same rights as a peasant.'))}</p>
+    <div class="r-cards">${R.map(card).join('')}</div>
+  </section>
+
+  <section class="r-sec">
+    <h2>${esc(L3('Доход с правок', 'Даход з правак', 'Income from corrections'))}</h2>
+    <ul class="r-list">
+      <li>${esc(L3('Считаются чужие правки на земле держателя, которые уже разобраны: и принятые, и отклонённые — работа сделана.', 'Лічацца чужыя праўкі на зямлі трымальніка, якія ўжо разабраныя: і прынятыя, і адхіленыя — праца зроблена.', 'Corrections by others on the holder’s land count once they have been handled, whether accepted or declined: the work was done.'))}</li>
+      <li>${esc(L3('Разобрать правку может любой, кто держит это место. Доход получают все держатели: если староста разобрал 10 правок в деревне дедича, дедич всё равно получает свой грош, а державца и староста — свою долю.', 'Разабраць праўку можа любы, хто трымае гэтае месца. Даход атрымліваюць усе трымальнікі: калі стараста разабраў 10 правак у вёсцы дзедзіча, дзедзіч усё роўна атрымлівае свой грош, а дзяржаўца і стараста — сваю долю.', 'Any holder of the place may handle a correction. All holders receive income regardless of who handled it: if the starosta handles 10 corrections in a dziedzic’s village, the dziedzic still gets their grosz, and the dzierżawca and starosta get their share.'))}</li>
+      <li>${esc(L3('Свои правки дохода не дают.', 'Свае праўкі даходу не даюць.', 'Your own corrections bring no income.'))}</li>
+      <li>${esc(L3('Исключение — записи ИИ-индексации: за свою правку в них держатель получает 1 грош.', 'Выключэнне — запісы ШІ-індэксацыі: за сваю праўку ў іх трымальнік атрымлівае 1 грош.', 'The exception is AI-indexed records: a holder gets 1 grosz for their own correction there.'))}${soon('ai')}</li>
+    </ul>
+  </section>
+
+  <section class="r-sec">
+    <h2>${esc(L3('Доля от присланных дел', 'Доля ад дасланых спраў', 'Share of documents sent in'))}${soon('share')}</h2>
+    <p class="r-note">${esc(L3('Когда кто-то присылает дело (документ) по земле держателя, держатель получает долю от суммы, которую за это дело получил отправитель. Своё дело доли не даёт. Доля округляется вниз до гроша; остаток копится и выплачивается, когда наберётся целый грош.', 'Калі нехта дасылае справу (дакумент) па зямлі трымальніка, трымальнік атрымлівае долю ад сумы, якую за гэтую справу атрымаў адпраўнік. Сваёй справы доля не дае. Доля акругляецца ўніз да граша; рэшта збіраецца і выплачваецца, калі набярэцца цэлы грош.', 'When someone sends in a document about a holder’s land, the holder gets a share of the amount the sender received for it. Your own documents bring no share. The share is rounded down to a whole grosz; the remainder accumulates and is paid out once it makes a whole grosz.'))}</p>
+    <div class="r-example">
+      <p><b>${esc(L3('Пример', 'Прыклад', 'Example'))}:</b> ${esc(L3(`отправитель получил за дело по деревне ${EX} грошей. Держатели этой деревни получают:`, `адпраўнік атрымаў за справу па вёсцы ${EX} грошаў. Трымальнікі гэтай вёскі атрымліваюць:`, `the sender received ${EX} grosze for a document about a village. The holders of that village receive:`))}</p>
+      ${exRows}
+    </div>
+  </section>
+
+  <section class="r-sec">
+    <h2>${esc(L3('Сверенные записи', 'Звераныя запісы', 'Verified records'))} ${tick}${soon('check')}</h2>
+    <p class="r-note">${esc(L3('Запись с галочкой уже сверена со сканом. Если в ней всё же нашлась ошибка:', 'Запіс з птушкай ужо звераны са сканам. Калі ў ім усё ж знайшлася памылка:', 'A record with a tick has already been checked against the scan. If a mistake is still found in it:'))}</p>
+    <div class="r-check">
+      <div><b class="r-plus">+1</b><span>${esc(L3('тот, кто её заметил, получает грош, когда правку примут;', 'той, хто яе заўважыў, атрымлівае грош, калі праўку прымуць;', 'whoever spotted it gets a grosz once the correction is accepted;'))}</span></div>
+      <div><b class="r-minus">−1</b><span>${esc(L3('тот, чья прежняя правка этого поля была принята, теряет грош;', 'той, чыя ранейшая праўка гэтага поля была прынятая, губляе грош;', 'whoever’s earlier accepted correction of that field loses a grosz;'))}</span></div>
+      <div><b class="r-zero">0</b><span>${esc(L3('повторная правка того же человека и доход держателей — без грошей.', 'паўторная праўка таго ж чалавека і даход трымальнікаў — без грошаў.', 'a repeat correction by the same person, and holders’ income, bring nothing.'))}</span></div>
+    </div>
+  </section>
+
+  <section class="r-sec">
+    <h2>${esc(L3('Деревни: добавить и убрать', 'Вёскі: дадаць і прыбраць', 'Villages: adding and removing'))}</h2>
+    <ul class="r-list">
+      <li>${esc(L3('Добавлять и убирать деревни могут калятар (в приходе), державца (в волости), староста (в уезде) и великий князь.', 'Дадаваць і прыбіраць вёскі могуць калятар (у парафіі), дзяржаўца (у воласці), стараста (у павеце) і вялікі князь.', 'Villages can be added and removed by a kolator (in the parish), a dzierżawca (in the volost), a starosta (in the district) and the grand duke.'))}</li>
+      <li>${esc(L3('Убрать можно только пустую деревню: у неё нет дедича, нет воспоминаний и нет упоминаний в документах.', 'Прыбраць можна толькі пустую вёску: у яе няма дзедзіча, няма ўспамінаў і няма згадак у дакументах.', 'Only an empty village can be removed: one with no dziedzic, no memories and no mentions in documents.'))}${soon('empty')}</li>
+      <li>${esc(L3('Ту же деревню в той же точке второй раз добавить нельзя.', 'Тую ж вёску ў тым жа пункце другі раз дадаць нельга.', 'The same village cannot be added twice at the same point.'))}${soon('empty')}</li>
+    </ul>
+  </section>
+
+  <section class="r-sec">
+    <h2>${esc(L3('Всё вместе', 'Усё разам', 'At a glance'))}</h2>
+    <div class="tablebox r-tbl"><table>
+      <thead><tr><th>${esc(L3('Сословие', 'Саслоўе', 'Estate'))}</th><th>${esc(L3('Держит', 'Трымае', 'Holds'))}</th><th>${esc(L3('Без проверки', 'Без праверкі', 'No review'))}</th><th>${esc(L3('Доход с правок', 'Даход з правак', 'Income from edits'))}</th><th>${esc(L3('Доля от дел', 'Доля ад спраў', 'Share of documents'))}</th></tr></thead>
+      <tbody>${R.map((r) => `<tr><td><b>${esc(r.name)}</b></td><td>${esc(r.id === 'k' ? '—' : r.land.replace(/ \(.*\)$/, ''))}</td><td>${esc(r.free || '—')}</td><td>${r.n ? esc(perN(r.n)) : '—'}</td><td>${r.pct ? pctS(r.pct) : '—'}</td></tr>`).join('')}</tbody>
+    </table></div>
+  </section>`);
+})();
