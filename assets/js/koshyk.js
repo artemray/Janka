@@ -46,6 +46,9 @@ const S = {
     const out = [L3(`${money(p.edit, 1)} — за каждую свою внесённую правку: исправление записи (кнопка ✎\uFE0E), название или точку места, подтверждённое воспоминание`,
       `${money(p.edit, 1)} — за кожную сваю ўнесеную праўку: выпраўленне запісу (кнопка ✎\uFE0E), назву ці пункт месца, пацверджаны ўспамін`,
       `${money(p.edit, 1)} for each of your accepted corrections: a record fix (the ✎\uFE0E button), a place name or location, a confirmed memory`)];
+    if (r === 'державца' || r === 'староста' || r === 'великий князь') out.push(L3(`${money(p.edit, 1)} — за каждую деревню, добавленную в вашу волость (раздел «Деревни волости» в «Управлении владением»); перенос между волостями монет не даёт`,
+      `${money(p.edit, 1)} — за кожную вёску, дададзеную ў вашу воласць (раздзел «Вёскі воласці» ў «Кіраванні ўладаннем»); перанос паміж валасцямі манет не дае`,
+      `${money(p.edit, 1)} for each village added to your volost (“Villages of the volost” under “Managing your lands”); moving between volosts earns nothing`));
     const parts = [];
     if (r === 'великий князь') parts.push(L3('за каждые 100 правок по всему сайту', 'за кожныя 100 правак па ўсім сайце', 'per 100 corrections across the site'));
     if (has('v:') || has('o:')) parts.push(L3('за каждые 10 — в ваших деревнях', 'за кожныя 10 — у вашых вёсках', 'per 10 in your villages'));
@@ -97,6 +100,7 @@ const S = {
     return L3('доход с владений', 'даход з уладанняў', 'income from lands') + (det ? ` (${L3('чужих правок', 'чужых правак', 'others’ corrections')}: ${det})` : ''); },
   whyMems: (n) => L3(`подтверждённые воспоминания: ${n}`, `пацверджаныя ўспаміны: ${n}`, `confirmed memories: ${n}`),
   whyPlaces: (n) => L3(`принятые названия и точки мест: ${n}`, `прынятыя назвы і пункты месцаў: ${n}`, `accepted place names and locations: ${n}`),
+  whyVols: (n) => L3(`деревни, добавленные в волости: ${n}`, `вёскі, дададзеныя ў воласці: ${n}`, `villages added to volosts: ${n}`),
   bought: L3('куплено', 'набыта', 'bought'), month: L3('месяц ко всем записям', 'месяц да ўсіх запісаў', 'a month of all records'),
   load: L3('Загрузка…', 'Загрузка…', 'Loading…'),
   err: L3('Имущество сейчас не загрузилось. Попробуйте обновить страницу.', 'Маёмасць зараз не загрузілася. Паспрабуйце абнавіць старонку.', 'Your property could not be loaded. Please reload the page.'),
@@ -285,6 +289,7 @@ function whyText(w) {
   if ((m = /^land:(.*)$/.exec(w))) return S.whyLand(m[1]);
   if ((m = /^mems:(\d+)$/.exec(w))) return S.whyMems(m[1]);
   if ((m = /^places:(\d+)$/.exec(w))) return S.whyPlaces(m[1]);
+  if ((m = /^vols:(\d+)$/.exec(w))) return S.whyVols(m[1]);
   return w;
 }
 /* сумма в книге — монетами с числами, без слов (слова — в подсказке): столбцы не «бегают» */

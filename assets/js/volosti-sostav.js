@@ -6,9 +6,9 @@
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
   title: L3('Деревни волости', 'Вёскі воласці', 'Villages of the volost'),
-  lead: L3('Состав ваших волостей. Деревню можно убрать, перенести в другую вашу волость или добавить — из справочника мест Беларуси. Если деревни в справочнике нет (старый хутор, застенок, исчезнувшая деревня), добавьте её отдельно и коротко напишите, откуда она известна.',
-    'Склад вашых валасцей. Вёску можна прыбраць, перанесці ў іншую вашу воласць або дадаць — з даведніка месцаў Беларусі. Калі вёскі ў даведніку няма (стары хутар, засценак, зніклая вёска), дадайце яе асобна і коратка напішыце, адкуль яна вядомая.',
-    'The make-up of your volosts. A village can be removed, moved to another of your volosts or added from the gazetteer of places in Belarus. If a village is not in the gazetteer (an old farmstead, a hamlet, a vanished village), add it separately with a short note on where it is known from.'),
+  lead: L3('Состав ваших волостей. Деревню можно убрать, перенести в другую вашу волость или добавить — из справочника мест Беларуси. Если деревни в справочнике нет (старый хутор, застенок, исчезнувшая деревня), добавьте её отдельно и коротко напишите, откуда она известна. За каждую добавленную деревню — грош.',
+    'Склад вашых валасцей. Вёску можна прыбраць, перанесці ў іншую вашу воласць або дадаць — з даведніка месцаў Беларусі. Калі вёскі ў даведніку няма (стары хутар, засценак, зніклая вёска), дадайце яе асобна і коратка напішыце, адкуль яна вядомая. За кожную дададзеную вёску — грош.',
+    'The make-up of your volosts. A village can be removed, moved to another of your volosts or added from the gazetteer of places in Belarus. If a village is not in the gazetteer (an old farmstead, a hamlet, a vanished village), add it separately with a short note on where it is known from. Each village added earns a grosz.'),
   none: L3('В волости пока нет деревень из справочника.', 'У воласці пакуль няма вёсак з даведніка.', 'No villages from the gazetteer in this volost yet.'),
   rm: L3('убрать из волости', 'прыбраць з воласці', 'remove from the volost'),
   rmQ: (n) => L3(`Убрать «${n}» из волости?`, `Прыбраць «${n}» з воласці?`, `Remove “${n}” from the volost?`),

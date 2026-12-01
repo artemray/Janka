@@ -621,6 +621,13 @@ function volostMap() {
     if (op === 'убрана') { if (m.add[t] === w) delete m.add[t]; m.del[t] = w; } else { m.add[t] = w; if (m.del[t] === w) delete m.del[t]; if (nm) m.names[t] = nm; } });
   if (MEMO) MEMO.__vol = m; return m;
 }
+/* деревни, добавленные человеком в волость (лист «Состав волостей», решение автора 01.12.2026): по грошу за каждую,
+   если она и сейчас в этой волости по его записи (последнее действие по паре — «добавлена» им); перенос не считается */
+function volAdded(uid) {
+  const sh = ss().getSheetByName('Состав волостей'); if (!sh) return 0;
+  const last = {}; sh.getDataRange().getValues().slice(1).forEach((r) => { const k = String(r[1]) + '|' + String(r[3]); if (String(r[1]) && String(r[3])) last[k] = [String(r[2]).trim(), String(r[7])]; });
+  return Object.keys(last).filter((k) => last[k][0] === 'добавлена' && last[k][1] === uid).length;
+}
 function canVolost(uid, w) {
   const r = rank(uid); if (r === GK) return true;
   const my = lands(uid);
@@ -645,7 +652,7 @@ function volostEdit(d, u) {
   }
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
   try {
-    if (op === 'move') { volostRow(w, 'убрана', place, d.name, d.why, u); volostRow(to, 'добавлена', place, d.name, d.why, u); }
+    if (op === 'move') { volostRow(w, 'убрана', place, d.name, d.why, u); volostRow(to, 'перенесена', place, d.name, d.why, u); }   // перенос монет не даёт
     else volostRow(w, op, place, d.name, d.why, u);
   } finally { lock.releaseLock(); }
   CacheService.getScriptCache().remove('owners3');
@@ -841,12 +848,13 @@ function wallet(uid) {
   const acc = rows('Доступ').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], what: String(r[3]), until: r[4] || null, coins: parseInt(r[5], 10) || 0 }));
   const mems = events().filter((e) => e.k === 'm' && e.ok && e.a === uid).length;   /* свои подтверждённые воспоминания */
   const land = landIncome(uid);
-  const earned = (ed.accepted + mems) * p.edit + land.coins, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);
+  const vols = volAdded(uid);   /* деревни, добавленные в волость — по грошу (01.12.2026) */
+  const earned = (ed.accepted + mems + vols) * p.edit + land.coins, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);
   const now = new Date();
   let allUntil = null; const items = [];
   acc.forEach((a) => { if (a.what === 'всё') { const t = a.until ? new Date(a.until) : null; if (t && t > now && (!allUntil || t > allUntil)) allUntil = t; }
     else if (!a.until || new Date(a.until) > now) items.push(a.what); });
-  return { p, ed, ops, acc, reviewed, mems, land, earned, balance: earned + opsSum - spent, allUntil, items };
+  return { p, ed, ops, acc, reviewed, mems, vols, land, earned, balance: earned + opsSum - spent, allUntil, items };
 }
 
 function me(u) {
@@ -869,6 +877,7 @@ function me(u) {
   if (w.mems) hist.push({ date: '', coins: w.mems * w.p.edit, why: 'mems:' + w.mems, from: '' });
   const pa = (placeStats()[u.localId] || {}).acc || 0;   /* принятые названия и точки мест — по грошу */
   if (pa) hist.push({ date: '', coins: pa * w.p.edit, why: 'places:' + pa, from: '' });
+  if (w.vols) hist.push({ date: '', coins: w.vols * w.p.edit, why: 'vols:' + w.vols, from: '' });   /* деревни, добавленные в волости */
   return { ok: true, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
 }
 
