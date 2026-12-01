@@ -48,7 +48,7 @@
         <dt>${esc(L3('Доход с правок', 'Даход з правак', 'Income from edits'))}</dt><dd>${r.n ? `<span class="r-ratio">${coin()}<b>1</b> / ${r.n}</span>` + (r.nSoon ? soon(r.nSoon) : '') : '—'}</dd>
         <dt>${esc(L3('Доля от дел', 'Доля ад спраў', 'Share of documents'))}</dt><dd>${r.pct ? `<b>${pctS(r.pct)}</b>` + soon('share') : '—'}</dd>
       </dl>
-      ${r.more.length ? `<ul>${r.more.map((m) => `<li>${m}</li>`).join('')}</ul>` : ''}
+      ${r.more.length ? `<div class="r-more"><button type="button" class="r-more-b" aria-expanded="false">${esc(L3('Что ещё может', 'Што яшчэ можа', 'What else'))} <span aria-hidden="true">▾</span></button><ul>${r.more.map((m) => `<li>${m}</li>`).join('')}</ul></div>` : ''}
     </div>
   </article>`;
 
@@ -230,6 +230,12 @@
   };
   const AV = { 'крестьянин': 'k', 'шляхтич': 's', 'державца': 's', 'староста': 'st' };
   const CAT = [['rich', (f) => (f ? L3('Самая богатая', 'Самая багатая', 'The wealthiest') : L3('Самый богатый', 'Самы багаты', 'The wealthiest'))], ['fresh', L3('Больше всего новых записей', 'Больш за ўсё новых запісаў', 'Most new records')], ['edits', L3('Больше всего правок', 'Больш за ўсё правак', 'Most corrections')], ['lands', L3('Больше всего дедичных владений', 'Больш за ўсё дзедзічных уладанняў', 'Most villages held')]];   /* порядок — решение автора 01.12.2026 */
+  /* «Что ещё может» — всплывающий список: по наведению (компьютер) и по нажатию (телефон) (решение автора 01.12.2026) */
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('.r-more-b');
+    document.querySelectorAll('.r-more.open').forEach((m) => { if (!b || m !== b.parentNode) { m.classList.remove('open'); m.firstElementChild.setAttribute('aria-expanded', 'false'); } });
+    if (b) { const on = b.parentNode.classList.toggle('open'); b.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+  });
   async function loadRating() {
     const box = document.getElementById('r-top'); if (!box) return;
     try {
