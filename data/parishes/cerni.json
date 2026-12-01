@@ -13,14 +13,19 @@
  "rite": "east",
  "panorama": "img/cerni-panorama.webp",
  "description": {
-  "ru": "Приход в деревне Черни Брестского уезда Гродненской губернии (ныне Брестский район), церковь святого апостола Иоанна Богослова. Индекс — список прихожан 1823 года по 10 деревням прихода: 1013 человек (500 мужчин, 513 женщин), 144 дворов. Индекс составлен вручную Станиславом Шпильчуком (каждая строка набрана человеком, без автоматического распознавания), с возрастом и родством внутри двора.",
-  "be": "Парафія ў вёсцы Чэрні Брэсцкага павета Гродзенскай губерні (цяпер Брэсцкі раён), царква святога апостала Іаана Багаслова. Індэкс — спіс парафіян 1823 года па 10 вёсках парафіі: 1013 чалавек (500 мужчын, 513 жанчын), 144 двароў. Індэкс складзены ўручную Станіславам Шпільчуком (кожны радок набраны чалавекам, без аўтаматычнага распазнавання), з узростам і роднасцю ўнутры двара.",
-  "en": "The parish in the village of Černi, Brest district, Hrodna province (now Brest district), church of St John the Apostle and Evangelist. The index is the 1823 list of parishioners in the 10 villages of the parish: 1013 people (500 men, 513 women), 144 households. The index was compiled by hand by Stanisłaŭ Szpilczuk (every line typed by a person, no automatic text recognition), with ages and family relations within each household."
+  "ru": "Приход в деревне Черни Брестского уезда Гродненской губернии (ныне Брестский район), церковь святого апостола Иоанна Богослова. Индекс — список прихожан 1823 года по 10 деревням прихода: 1013 человек (500 мужчин, 513 женщин), 144 дворов. Индекс составлен вручную Станиславом Шпильчуком (каждая строка набрана человеком, без автоматического распознавания), с возрастом и родством внутри двора. Метрические записи 1889–1901 — частичный индекс того же составителя, набранный вручную по метрическим книгам (ф. 881, оп. 2, д. 18 и 40): выписки, где встречаются его семьи и их кумовья, прежде всего Шпильчуки из Мощенки и Ботухи из Черней, — 78 крещений, 12 браков, 9 смертей.",
+  "be": "Парафія ў вёсцы Чэрні Брэсцкага павета Гродзенскай губерні (цяпер Брэсцкі раён), царква святога апостала Іаана Багаслова. Індэкс — спіс парафіян 1823 года па 10 вёсках парафіі: 1013 чалавек (500 мужчын, 513 жанчын), 144 двароў. Індэкс складзены ўручную Станіславам Шпільчуком (кожны радок набраны чалавекам, без аўтаматычнага распазнавання), з узростам і роднасцю ўнутры двара. Метрычныя запісы 1889–1901 — частковы індэкс таго ж складальніка, набраны ўручную па метрычных кнігах (ф. 881, воп. 2, спр. 18 і 40): выпіскі, дзе сустракаюцца яго сем’і і іх кумы, найперш Шпільчукі з Мошчанкі і Ботухі з Чэрняў, — 78 хрышчэнняў, 12 шлюбаў, 9 смерцяў.",
+  "en": "The parish in the village of Černi, Brest district, Hrodna province (now Brest district), church of St John the Apostle and Evangelist. The index is the 1823 list of parishioners in the 10 villages of the parish: 1013 people (500 men, 513 women), 144 households. The index was compiled by hand by Stanisłaŭ Szpilczuk (every line typed by a person, no automatic text recognition), with ages and family relations within each household. The metric records of 1889–1901 are a partial index by the same compiler, typed by hand from the metric books (f. 881, op. 2, d. 18 and 40): extracts where his families and their godparents appear, above all the Szpilczuks of Moščenki and the Botuchs of Černi — 78 baptisms, 12 marriages, 9 deaths."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/cerni/kreshchenija.csv",
+  "braki": "data/parishes/cerni/braki.csv",
+  "pogrebenija": "data/parishes/cerni/pogrebenija.csv"
  },
  "chartNote": {
-  "ru": "список прихожан 1823 года",
-  "be": "спіс парафіян 1823 года",
-  "en": "list of parishioners, 1823"
+  "ru": "выписки из метрик 1889–1901 (частичный индекс)",
+  "be": "выпіскі з метрык 1889–1901 (частковы індэкс)",
+  "en": "extracts from metric books, 1889–1901 (partial index)"
  },
  "finds": [],
  "sources": [
@@ -29,6 +34,18 @@
    "years": "1823",
    "records": "прихожане 1013 (м. 500, ж. 513)",
    "link": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9G3-12WV?i=1003&cat=1136964"
+  },
+  {
+   "code": "ф. 881, оп. 2, д. 18",
+   "years": "1889–1897",
+   "records": "крещения 46, браки 8, смерти 5 (выписки)",
+   "link": ""
+  },
+  {
+   "code": "ф. 881, оп. 2, д. 40",
+   "years": "1898–1901",
+   "records": "крещения 32, браки 4, смерти 4 (выписки)",
+   "link": ""
   }
  ],
  "lists": [
@@ -47,21 +64,54 @@
    "primary": true
   },
   {
+   "label": "Для ИИ (TXT) · метрики",
+   "href": "downloads/cerni-metriki-dlya-ii.txt"
+  },
+  {
    "label": "Excel",
    "href": "downloads/cerni.xlsx"
   },
   {
    "label": "CSV · 1823",
    "href": "data/parishes/cerni/prihozhane-1823.csv"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/cerni/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/cerni/braki.csv"
+  },
+  {
+   "label": "CSV: смерти",
+   "href": "data/parishes/cerni/pogrebenija.csv"
   }
  ],
- "alt": "Черни Чэрні Černi Cerni Czerni церковь царква Чернинская церковь Иоанна Богослова прихожане",
+ "alt": "Черни Чэрні Černi Cerni Czerni церковь царква Чернинская церковь Иоанна Богослова прихожане метрики крещения браки смерти Мощенки Шпильчук Ботух",
  "sheet": "1WcKSjppveqqmGOhp5ybx8-bXuTxlsbNfCSHTM4s0lkA",
  "senders": [
   {
    "name": "Станислав Шпильчук",
    "uid": "OEhMGkAS3IU1IeH2iNVomxxVeYX2",
-   "sex": "m"
+   "sex": "m",
+   "what": {
+    "ru": "список прихожан 1823",
+    "be": "спіс парафіян 1823",
+    "en": "list of parishioners, 1823"
+   },
+   "sec": "lists"
+  },
+  {
+   "name": "Станислав Шпильчук",
+   "uid": "OEhMGkAS3IU1IeH2iNVomxxVeYX2",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "выписки из метрик 1889–1901",
+    "be": "выпіскі з метрык 1889–1901",
+    "en": "metric book extracts, 1889–1901"
+   }
   }
  ],
  "sostav": {

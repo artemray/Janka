@@ -16,7 +16,7 @@
  "novadarozskaja": {"ru": "Новодорогская волость", "be": "Новадарожская воласць", "en": "Novadarožskaja volost", "uezd": "bobrujski", "places": []},
  "azaryckaja": {"ru": "Озаричская волость", "be": "Азарыцкая воласць", "en": "Azaryckaja volost", "uezd": "bobrujski", "places": []},
  "asavieckaja": {"ru": "Осовецкая волость", "be": "Асавецкая воласць", "en": "Asavieckaja volost", "uezd": "bobrujski", "places": []},
- "paryckaja": {"ru": "Паричская волость", "be": "Парыцкая воласць", "en": "Paryckaja volost", "uezd": "bobrujski", "places": []},
+ "paryckaja": {"ru": "Паричская волость", "be": "Парыцкая воласць", "en": "Paryckaja volost", "uezd": "bobrujski", "places": ["p:sacilki-kasciol"]},
  "rudabielskaja": {"ru": "Рудобельская волость", "be": "Рудабельская воласць", "en": "Rudabielskaja volost", "uezd": "bobrujski", "places": []},
  "svislackaja": {"ru": "Свислочская волость", "be": "Свіслацкая воласць", "en": "Svisłackaja volost", "uezd": "bobrujski", "places": []},
  "sciepskaja": {"ru": "Степская волость", "be": "Сцепская воласць", "en": "Sciepskaja volost", "uezd": "bobrujski", "places": []},

@@ -2087,8 +2087,12 @@
   "lat": 52.150391,
   "lng": 23.755852,
   "coverage": 1,
-  "years": "1823",
-  "stats": null,
+  "years": "1823, 1889–1901",
+  "stats": {
+   "b": 78,
+   "m": 12,
+   "d": 9
+  },
   "icon": "img/cerni-icon.webp",
   "page": true,
   "alt": "Черни Чэрні Černi Cerni Czerni церковь царква Чернинская церковь Иоанна Богослова прихожане",
