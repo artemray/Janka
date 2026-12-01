@@ -41839,5 +41839,950 @@
    "be": "Вілейскі павет (1834 — Мінская губерня, 1850 — Віленская)",
    "en": "Vilejka district (1834 Minsk governorate, 1850 Vilna governorate)"
   }
+ },
+ {
+  "id": "solan",
+  "name": {
+   "ru": "Солон",
+   "be": "Солан",
+   "en": "Solan"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.044925,
+  "lng": 28.113592,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 5,
+    "households": 0,
+    "m": 5,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Солон Солан Solan Солона",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "sorahi",
+  "name": {
+   "ru": "Сороги",
+   "be": "Сорагі",
+   "en": "Sorahi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.031679,
+  "lng": 27.925038,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 31,
+    "households": 0,
+    "m": 18,
+    "f": 13
+   }
+  ],
+  "page": true,
+  "alt": "Сороги Сорагі Sorahi Сорог",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "stareva",
+  "name": {
+   "ru": "Старево",
+   "be": "Старэва",
+   "en": "Stareva"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.145186,
+  "lng": 27.882917,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 5,
+    "households": 0,
+    "m": 3,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Старево Старэва Stareva",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "amhovicy",
+  "name": {
+   "ru": "Омговичи",
+   "be": "Амговічы",
+   "en": "Amhovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.098389,
+  "lng": 27.807301,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 8,
+    "households": 0,
+    "m": 5,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Омговичи Амговічы Amhovičy",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "zaluzza-horki",
+  "name": {
+   "ru": "Залужье",
+   "be": "Залужжа",
+   "en": "Zalužža"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.08965,
+  "lng": 28.104333,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 16,
+    "households": 0,
+    "m": 10,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Залужье Залужжа Zalužža",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "horki-horki",
+  "name": {
+   "ru": "Горки",
+   "be": "Горкі",
+   "en": "Horki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.040154,
+  "lng": 28.051252,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 7,
+    "households": 0,
+    "m": 2,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Горки Горкі Horki",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "kruhlaje-horki",
+  "name": {
+   "ru": "Круглое",
+   "be": "Круглае",
+   "en": "Kruhlaje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.034187,
+  "lng": 27.853306,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Круглое Круглае Kruhlaje",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "jazyl",
+  "name": {
+   "ru": "Языль",
+   "be": "Языль",
+   "en": "Jazyĺ"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.978624,
+  "lng": 27.970307,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 15,
+    "households": 0,
+    "m": 6,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Языль Jazyĺ",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "urecca",
+  "name": {
+   "ru": "Уречье",
+   "be": "Урэчча",
+   "en": "Urečča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.947961,
+  "lng": 27.883464,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 22,
+    "households": 0,
+    "m": 11,
+    "f": 11
+   }
+  ],
+  "page": true,
+  "alt": "Уречье Урэчча Urečča Уречья",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "novy-hutkou",
+  "name": {
+   "ru": "Новый Гутков",
+   "be": "Новы Гуткоў",
+   "en": "Novy Hutkoŭ"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.071482,
+  "lng": 27.900163,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 8,
+    "households": 0,
+    "m": 4,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Новый Гутков Новы Гуткоў Novy Hutkoŭ Н. Гутков Н.-Гутков",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "volasava",
+  "name": {
+   "ru": "Волошево",
+   "be": "Волашава",
+   "en": "Volašava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.055545,
+  "lng": 27.936181,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 5,
+    "households": 0,
+    "m": 1,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Волошево Волашава Volašava Валашево Волешево",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "padaressie",
+  "name": {
+   "ru": "Подоресье",
+   "be": "Падарэссе",
+   "en": "Padaressie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.140891,
+  "lng": 28.049964,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 5,
+    "households": 0,
+    "m": 3,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Подоресье Падарэссе Padaressie",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "zabalaccie-horki",
+  "name": {
+   "ru": "Заболотье",
+   "be": "Забалацце",
+   "en": "Zabalaccie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.030755,
+  "lng": 27.994502,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 1,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Заболотье Забалацце Zabalaccie",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "atocka",
+  "name": {
+   "ru": "Оточка",
+   "be": "Аточка",
+   "en": "Atočka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.951493,
+  "lng": 27.962169,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 5,
+    "households": 0,
+    "m": 2,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Оточка Аточка Atočka Оточки",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "kublisca",
+  "name": {
+   "ru": "Кублище",
+   "be": "Кублішча",
+   "en": "Kublišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.986263,
+  "lng": 27.836397,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 0,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Кублище Кублішча Kublišča Кубелище",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "viarchucina",
+  "name": {
+   "ru": "Верхутино",
+   "be": "Вярхуціна",
+   "en": "Viarchucina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.969265,
+  "lng": 28.052144,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 0,
+    "m": 1,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Верхутино Вярхуціна Viarchucina Верхутин Верхушино",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "baraviki-horki",
+  "name": {
+   "ru": "Боровики",
+   "be": "Баравікі",
+   "en": "Baraviki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.9965,
+  "lng": 28.06569,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 0,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Боровики Баравікі Baraviki",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "ryzyca",
+  "name": {
+   "ru": "Рыжица",
+   "be": "Рыжыца",
+   "en": "Ryžyca"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.069582,
+  "lng": 27.937167,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 0,
+    "m": 2,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Рыжица Рыжыца Ryžyca",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "vuhly-horki",
+  "name": {
+   "ru": "Углы",
+   "be": "Вуглы",
+   "en": "Vuhly"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.088773,
+  "lng": 28.010289,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 0,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Углы Вуглы Vuhly",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "rabak",
+  "name": {
+   "ru": "Рабак",
+   "be": "Рабак",
+   "en": "Rabak"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.998395,
+  "lng": 27.908204,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 0,
+    "m": 1,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Рабак Rabak Рабака",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "mielitonava",
+  "name": {
+   "ru": "Мелитоново",
+   "be": "Мелітонава",
+   "en": "Mielitonava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.081373,
+  "lng": 27.921655,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Мелитоново Мелітонава Mielitonava",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "chorasava",
+  "name": {
+   "ru": "Хорошево",
+   "be": "Хорашава",
+   "en": "Chorašava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.14441,
+  "lng": 27.838055,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 0,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Хорошево Хорашава Chorašava",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "smaliarnia-horki",
+  "name": {
+   "ru": "Смолярня",
+   "be": "Смалярня",
+   "en": "Smaliarnia"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.00045,
+  "lng": 28.042682,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 0,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Смолярня Смалярня Smaliarnia",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "karycisca",
+  "name": {
+   "ru": "Корытище",
+   "be": "Карыцішча",
+   "en": "Karycišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.117181,
+  "lng": 28.035835,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 0,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Корытище Карыцішча Karycišča",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "astupisca",
+  "name": {
+   "ru": "Оступище",
+   "be": "Аступішча",
+   "en": "Astupišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.049276,
+  "lng": 27.836515,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 0,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Оступище Аступішча Astupišča",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "sliuka",
+  "name": {
+   "ru": "Сливка",
+   "be": "Сліўка",
+   "en": "Sliŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.090848,
+  "lng": 27.849382,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 0,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Сливка Сліўка Sliŭka Заст. Сливка",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
+ },
+ {
+  "id": "paulauka-horki",
+  "name": {
+   "ru": "Павловка",
+   "be": "Паўлаўка",
+   "en": "Paŭlaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.13638,
+  "lng": 27.808958,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrk-1922",
+    "year": 1922,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 0,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Павловка Паўлаўка Paŭlaŭka",
+  "region": {
+   "ru": "Горковская волость, Бобруйский уезд (1922)",
+   "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+   "en": "Horki volost, Babrujsk district (1922)"
+  }
  }
 ]

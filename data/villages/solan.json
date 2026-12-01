@@ -1,0 +1,153 @@
+{
+ "id": "solan",
+ "name": {
+  "ru": "Солон",
+  "be": "Солан",
+  "en": "Solan"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Солон Солан Solan Солона",
+ "region": {
+  "ru": "Горковская волость, Бобруйский уезд (1922)",
+  "be": "Горкаўская воласць, Бабруйскі павет (1922)",
+  "en": "Horki volost, Babrujsk district (1922)"
+ },
+ "docs": [
+  {
+   "key": "hrk-1922",
+   "type": "revision",
+   "sheet": "1DiK1dyD2uqyPYDafeMgZhOO8D5SbHYMs12c-qqFRgCo",
+   "title": {
+    "ru": "Умершие 1922 года, Горковская волость",
+    "be": "Памерлыя 1922 года, Горкаўская воласць",
+    "en": "Deaths of 1922, Horki volost"
+   },
+   "subtitle": {
+    "ru": "Горковская волость · Бобруйский уезд",
+    "be": "Горкаўская воласць · Бабруйскі павет",
+    "en": "Horki volost · Babrujsk district"
+   },
+   "description": {
+    "ru": "Записи об умерших в Горковской волости Бобруйского уезда за 1922 год (ГАМн, ф. 2295, оп. 1, д. 47 — январь–апрель, д. 48 — май–декабрь): только лица старше 18 лет — фамилия и имя, возраст, населённый пункт и лист дела. 183 записей. Ныне — места Слуцкого, Стародорожского и Любанского районов. Индекс набран вручную; записи даны как в индексе, «(?)» и «…» — неуверенное или неразобранное чтение.",
+    "be": "Запісы аб памерлых у Горкаўскай воласці Бабруйскага павета за 1922 год (ДАМн, ф. 2295, воп. 1, спр. 47 — студзень–красавік, спр. 48 — травень–снежань): толькі асобы старэйшыя за 18 гадоў — прозвішча і імя, узрост, населены пункт і аркуш справы. 183 запісаў. Цяпер — месцы Слуцкага, Старадарожскага і Любанскага раёнаў. Індэкс набраны ўручную; запісы пададзены як у індэксе, «(?)» і «…» — няўпэўненае або неразабранае чытанне.",
+    "en": "Death records of Horki volost, Babrujsk district, for 1922 (State Archive of Minsk Region, fond 2295, inventory 1, file 47 — January–April, file 48 — May–December): persons over 18 only, with surname and name, age, locality and leaf. 183 entries. Today the places lie in Sluck, Staryja Darohi and Liuban districts. Indexed by hand; entries are as in the index; “(?)” and “…” mark uncertain or illegible readings."
+   },
+   "tab": {
+    "ru": "Умершие 1922",
+    "be": "Памерлыя 1922",
+    "en": "Deaths 1922"
+   },
+   "tabShort": {
+    "ru": "умер.",
+    "be": "пам.",
+    "en": "deaths"
+   },
+   "csv": {
+    "zhiteli": "data/docs/hrk-1922/zhiteli.csv",
+    "itogi": "data/docs/hrk-1922/itogi.csv",
+    "familii": "data/docs/hrk-1922/familii.csv"
+   },
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/hrk-1922-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/hrk-1922/zhiteli.csv"
+    }
+   ],
+   "year": "1922",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Солон",
+     "Солона"
+    ],
+    "main": [
+     "Солон"
+    ]
+   },
+   "findKeys": {
+    "mine": [
+     "Соло"
+    ],
+    "all": []
+   },
+   "siblings": [
+    "solan",
+    "sorahi",
+    "stareva",
+    "amhovicy",
+    "zaluzza-horki",
+    "horki-horki",
+    "kruhlaje-horki",
+    "jazyl",
+    "urecca",
+    "novy-hutkou",
+    "volasava",
+    "padaressie",
+    "zabalaccie-horki",
+    "atocka",
+    "kublisca",
+    "viarchucina",
+    "baraviki-horki",
+    "ryzyca",
+    "vuhly-horki",
+    "rabak",
+    "mielitonava",
+    "chorasava",
+    "smaliarnia-horki",
+    "karycisca",
+    "astupisca",
+    "sliuka",
+    "paulauka-horki"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null,
+   "finds": [],
+   "sources": [
+    {
+     "code": "ГАМн, ф. 2295, оп. 1, д. 47",
+     "doc": "Записи об умерших, Горковская волость Бобруйского уезда, январь–апрель 1922 г. (в индексе — лица старше 18 лет)",
+     "years": "1922",
+     "leaves": "",
+     "records": "умершие 92",
+     "link": ""
+    },
+    {
+     "code": "ГАМн, ф. 2295, оп. 1, д. 48",
+     "doc": "Записи об умерших, Горковская волость Бобруйского уезда, май–декабрь 1922 г. (в индексе — лица старше 18 лет)",
+     "years": "1922",
+     "leaves": "",
+     "records": "умершие 91",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Николай Телюк",
+     "uid": "mXRJMeBtWibeTXcmKpuqs48apbK2",
+     "sex": "m",
+     "what": {
+      "ru": "умершие 1922",
+      "be": "памерлыя 1922",
+      "en": "deaths 1922"
+     }
+    }
+   ]
+  }
+ ]
+}

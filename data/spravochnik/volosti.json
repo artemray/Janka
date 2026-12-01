@@ -5,7 +5,7 @@
  "brozskaja": {"ru": "Брожская волость", "be": "Брожская воласць", "en": "Brožskaja volost", "uezd": "bobrujski", "places": []},
  "hluskaja": {"ru": "Глуская волость", "be": "Глуская воласць", "en": "Hłuskaja volost", "uezd": "bobrujski", "places": []},
  "harbacevickaja": {"ru": "Горбацевичская волость", "be": "Гарбацэвіцкая воласць", "en": "Harbacevickaja volost", "uezd": "bobrujski", "places": []},
- "horkauskaja": {"ru": "Горковская волость", "be": "Горкаўская воласць", "en": "Horkaŭskaja volost", "uezd": "bobrujski", "places": []},
+ "horkauskaja": {"ru": "Горковская волость", "be": "Горкаўская воласць", "en": "Horkaŭskaja volost", "uezd": "bobrujski", "places": ["v:solan", "v:sorahi", "v:stareva", "v:amhovicy", "v:zaluzza-horki", "v:horki-horki", "v:kruhlaje-horki", "v:jazyl", "v:urecca", "v:novy-hutkou", "v:volasava", "v:padaressie", "v:zabalaccie-horki", "v:atocka", "v:kublisca", "v:viarchucina", "v:baraviki-horki", "v:ryzyca", "v:vuhly-horki", "v:rabak", "v:mielitonava", "v:chorasava", "v:smaliarnia-horki", "v:karycisca", "v:astupisca", "v:sliuka", "v:paulauka-horki"]},
  "haradockaja": {"ru": "Городковская волость", "be": "Гарадоцкая воласць", "en": "Haradockaja volost", "uezd": "bobrujski", "places": []},
  "zycinskaja": {"ru": "Житинская волость", "be": "Жыцінская воласць", "en": "Žycinskaja volost", "uezd": "bobrujski", "places": []},
  "zabalockaja": {"ru": "Заболотская волость", "be": "Забалоцкая воласць", "en": "Zabałockaja volost", "uezd": "bobrujski", "places": []},
