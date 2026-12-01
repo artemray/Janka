@@ -704,11 +704,11 @@ function volostEdit(d, u) {
   const op = d.op === 'remove' ? 'убрана' : d.op === 'add' ? 'добавлена' : d.op === 'move' ? 'move' : '';
   if (!/^[a-z0-9-]+$/.test(w) || !/^(v:[a-z0-9-]+|o:\d+)$/.test(place) || !op || (op === 'move' && !/^[a-z0-9-]+$/.test(to))) return { ok: false, err: 'data' };
   if (!canVolost(u.localId, w) || (op === 'move' && !canVolost(u.localId, to))) return { ok: false, err: 'forbidden' };
-  if (op === 'убрана') {   /* убрать нельзя, если у деревни есть дедич или на сайте есть её записи (решение автора 01.12.2026); перенос — можно */
-    const own = rows('Люди').some((r) => String(r[6] || '').split(',').map((x) => x.trim()).indexOf(place) >= 0);
-    if (own) return { ok: false, err: 'owned' };
-    if (/^v:/.test(place) && recordPlaces().indexOf(place.slice(2)) >= 0) return { ok: false, err: 'records' };
+  if (op === 'убрана') {   /* убрать можно только пустую деревню: без дедича, записей, упоминаний в документах и воспоминаний (решение автора 01.12.2026); перенос — можно */
+    const busy = placeBusy(place, s(d.place, 80));
+    if (busy) return { ok: false, err: busy };
   }
+  if (op === 'добавлена' && volostOf(place) === 'w:' + w) return { ok: false, err: 'dup' };   /* уже в этой волости */
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
   try {
     if (op === 'move') { volostRow(w, 'убрана', place, d.name, d.why, u); volostRow(to, 'перенесена', place, d.name, d.why, u); }   // перенос монет не даёт
@@ -728,12 +728,60 @@ function recordPlaces() {
   }
   return v ? v.split(',') : [];
 }
+/* ---------- «убрать можно только пустую деревню», «без дублей» (решение автора 01.12.2026, план 3а, п. 10) ---------- */
+/* JSON с сайта, кэш 6 ч (только небольшие ответы — в кэш влезает до 100 КБ) */
+function siteJson(path, key, pack) {
+  const c = CacheService.getScriptCache(); let v = c.get(key);
+  if (v === null) {
+    try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/' + path, { muteHttpExceptions: true }); v = r.getResponseCode() === 200 ? JSON.stringify(pack(JSON.parse(r.getContentText()))) : 'null'; } catch (e) { v = 'null'; }
+    try { c.put(key, v, 21600); } catch (e) {}
+  }
+  return JSON.parse(v);
+}
+/* деревни, упомянутые в метриках (data/upominanija.json сайта): id мест сайта */
+function mentionedPlaces() { return siteJson('data/upominanija.json', 'upom1', (d) => Object.keys(d || {})) || []; }
+/* опубликованные воспоминания места (Firestore, открытые для чтения) */
+function hasMemories(place, alias) {
+  try {
+    const vals = [place, alias].filter(Boolean).filter((x, i, a) => a.indexOf(x) === i).map((x) => ({ stringValue: x }));
+    const q = { structuredQuery: { from: [{ collectionId: 'stories' }], where: { compositeFilter: { op: 'AND', filters: [
+      { fieldFilter: { field: { fieldPath: 'target' }, op: 'IN', value: { arrayValue: { values: vals } } } },
+      { fieldFilter: { field: { fieldPath: 'status' }, op: 'IN', value: { arrayValue: { values: [{ stringValue: 'published' }, { stringValue: 'verified' }] } } } }] } }, limit: 1 } };
+    const r = UrlFetchApp.fetch(`https://firestore.googleapis.com/v1/projects/${FB_PROJECT}/databases/(default)/documents:runQuery?key=${API_KEY}`,
+      { method: 'post', contentType: 'application/json', payload: JSON.stringify(q), muteHttpExceptions: true });
+    if (r.getResponseCode() !== 200) return false;
+    return JSON.parse(r.getContentText()).some((x) => x.document);
+  } catch (e) { return false; }
+}
+/* почему деревню нельзя убрать: owned — есть дедич; records — есть записи; mentions — упоминается в документах; memories — есть воспоминания */
+function placeBusy(place, alias) {
+  const ids = [place, alias].filter(Boolean);
+  if (rows('Люди').some((r) => String(r[6] || '').split(',').map((x) => toV(x.trim())).some((x) => ids.indexOf(x) >= 0))) return 'owned';
+  const v = ids.filter((x) => /^v:/.test(x)).map((x) => x.slice(2));
+  if (v.some((x) => recordPlaces().indexOf(x) >= 0)) return 'records';
+  if (v.some((x) => mentionedPlaces().indexOf(x) >= 0)) return 'mentions';
+  if (hasMemories(place, alias)) return 'memories';
+  return '';
+}
+/* та же деревня в той же точке: место сайта или новое место с тем же названием ближе 300 м */
+const nameKey = (x) => String(x || '').toLowerCase().replace(/ё/g, 'е').replace(/[^a-zа-яіўë0-9]+/g, '');
+function samePlaceNear(names, lat, lng) {
+  if (!(lat > 45 && lat < 60 && lng > 18 && lng < 40)) return '';
+  const want = names.map(nameKey).filter(Boolean); if (!want.length) return '';
+  const near = (la, lo) => { const dy = (la - lat) * 111320, dx = (lo - lng) * 111320 * Math.cos(lat * Math.PI / 180); return Math.sqrt(dx * dx + dy * dy) <= 300; };
+  const V = siteJson('data/villages.json', 'vill1', (d) => d.filter((x) => x.lat && x.lng).map((x) => [x.id, nameKey(x.name && x.name.ru), nameKey(x.name && x.name.be), Math.round(x.lat * 1e5) / 1e5, Math.round(x.lng * 1e5) / 1e5])) || [];
+  const hit = V.find((x) => (want.indexOf(x[1]) >= 0 || want.indexOf(x[2]) >= 0) && near(x[3], x[4]));
+  if (hit) return 'v:' + hit[0];
+  const np = newPlaces().by, k = Object.keys(np).find((id) => np[id].lat && (want.indexOf(nameKey(np[id].ru)) >= 0 || want.indexOf(nameKey(np[id].be)) >= 0) && near(np[id].lat, np[id].lng));
+  return k ? 'v:' + k : '';
+}
 /* новая деревня, которой нет в справочнике: адрес v:<латинка> в листе «Новые места» (без OSM) + сразу в волость */
 function volostNew(d, u) {
   const w = s(d.w, 80).replace(/^w:/, ''), ru = s(d.ru, 120).trim(), why = s(d.why, 500).trim();
   if (!/^[a-z0-9-]+$/.test(w) || ru.length < 2) return { ok: false, err: 'data' };
   if (why.length < 15) return { ok: false, err: 'why' };
   if (!canVolost(u.localId, w)) return { ok: false, err: 'forbidden' };
+  { const same = samePlaceNear([ru, s(d.be, 120)], +d.lat, +d.lng); if (same) return { ok: false, err: 'dup', target: same }; }   /* та же деревня в той же точке */
   const c = CacheService.getScriptCache(), k = 'np_' + u.localId, n = +(c.get(k) || 0);
   if (n >= 20) return { ok: false, err: 'limit' };
   let slug = String(d.slug || '').toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 50);

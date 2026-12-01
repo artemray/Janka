@@ -4,7 +4,7 @@
   renderHeader('rules');
   renderFooter();
   const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
-  const SOON = { share: false, check: false, appoint: true, kal20: false, derzChurch: false, kalName: false, empty: true, ai: false };
+  const SOON = { share: false, check: false, appoint: true, kal20: false, derzChurch: false, kalName: false, empty: false, ai: false };
   const soon = (k) => (SOON[k] ? ` <span class="r-soon">${esc(L3('скоро', 'хутка', 'coming soon'))}</span>` : '');
   const coin = (n) => `<img class="r-coin" src="img/coins/grosz.webp" alt="" width="18" height="18">`.repeat(n || 1);
   document.title = t('rules') + ' — Янка | Janka';
@@ -136,8 +136,8 @@
     <h2>${esc(L3('Деревни: добавить и убрать', 'Вёскі: дадаць і прыбраць', 'Villages: adding and removing'))}</h2>
     <ul class="r-list">
       <li>${esc(L3('Добавлять и убирать деревни могут калятар (в приходе), державца (в волости), староста (в уезде) и великий князь.', 'Дадаваць і прыбіраць вёскі могуць калятар (у парафіі), дзяржаўца (у воласці), стараста (у павеце) і вялікі князь.', 'Villages can be added and removed by a kolator (in the parish), a dzierżawca (in the volost), a starosta (in the district) and the grand duke.'))}</li>
-      <li>${esc(L3('Убрать можно только пустую деревню: у неё нет дедича, нет воспоминаний и нет упоминаний в документах.', 'Прыбраць можна толькі пустую вёску: у яе няма дзедзіча, няма ўспамінаў і няма згадак у дакументах.', 'Only an empty village can be removed: one with no dziedzic, no memories and no mentions in documents.'))}${soon('empty')}</li>
-      <li>${esc(L3('Ту же деревню в той же точке второй раз добавить нельзя.', 'Тую ж вёску ў тым жа пункце другі раз дадаць нельга.', 'The same village cannot be added twice at the same point.'))}${soon('empty')}</li>
+      <li>${esc(L3('Убрать деревню из волости можно, только если она пуста: у неё нет дедича, записей, воспоминаний и упоминаний в документах. Перенести в другую волость можно всегда.', 'Прыбраць вёску з воласці можна, толькі калі яна пустая: у яе няма дзедзіча, запісаў, успамінаў і згадак у дакументах. Перанесці ў іншую воласць можна заўсёды.', 'A village can be removed from a volost only if it is empty: no dziedzic, records, memories or mentions in documents. Moving it to another volost is always allowed.'))}${soon('empty')}</li>
+      <li>${esc(L3('Ту же деревню в той же точке второй раз добавить нельзя: сервер откажет, если деревня с тем же названием уже стоит ближе 300 м.', 'Тую ж вёску ў тым жа пункце другі раз дадаць нельга: сервер адмовіць, калі вёска з той жа назвай ужо стаіць бліжэй за 300 м.', 'The same village cannot be added twice at the same point: the server refuses if a village with the same name already stands within 300 m.'))}${soon('empty')}</li>
     </ul>
   </section>
 
