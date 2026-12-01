@@ -1,0 +1,68 @@
+{
+ "id": "barysau",
+ "name": {
+  "ru": "Борисов",
+  "be": "Барысаў",
+  "en": "Barysaŭ"
+ },
+ "church": {
+  "ru": "Воскресенский собор · Борисовский уезд",
+  "be": "Уваскрасенскі сабор · Барысаўскі павет",
+  "en": "Cathedral of the Resurrection · Barysaŭ district"
+ },
+ "rite": "east",
+ "panorama": "img/barysau-panorama.webp",
+ "description": {
+  "ru": "Соборная Воскресенская церковь в Борисове, Борисовский уезд. Индекс метрической книги о родившихся за 1918 год (НИАБ, ф. 134, оп. 34, д. 50): 314 записей — имя ребёнка, родители, место жительства. Числа рождения в книге не выписаны, только месяц; записи апреля отдельно не отмечены и стоят вместе с мартовскими. Набран вручную; записи как в индексе.",
+  "be": "Саборная Уваскрасенская царква ў Барысаве, Барысаўскі павет. Індэкс метрычнай кнігі аб нарадзіўшыхся за 1918 год (НГАБ, ф. 134, воп. 34, спр. 50): 314 запісаў — імя дзіцяці, бацькі, месца жыхарства. Дат нараджэння ў выпісках няма, толькі месяц; красавіцкія запісы асобна не адзначаныя і стаяць разам з сакавіцкімі. Набраны ўручную; запісы як у індэксе.",
+  "en": "The Cathedral Church of the Resurrection in Barysaŭ, Barysaŭ district. Index of the 1918 register of births (National Historical Archives of Belarus, fond 134, inventory 34, file 50): 314 entries giving the child, the parents and their place of residence. Only the month is given, not the day; April entries are not marked separately and are listed with March. Indexed by hand; entries are as in the index."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/barysau/kreshchenija.csv",
+  "braki": "data/parishes/barysau/braki.csv",
+  "pogrebenija": "data/parishes/barysau/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/barysau-1918-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/barysau-1918.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/barysau/kreshchenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "рождения 1918",
+  "be": "нараджэнні 1918",
+  "en": "births 1918"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 134, оп. 34, д. 50",
+   "years": "1918",
+   "records": "крещения 314",
+   "link": ""
+  }
+ ],
+ "alt": "Борисов Барысаў Barysaŭ Borisov Воскресенский собор Уваскрасенскі",
+ "sheet": "1UwF8YwBSMTby6OWL7wvXoYmEwY9z62ISMlNTUNx8Cp4",
+ "senders": [
+  {
+   "name": "Николай Телюк",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрики о родившихся 1918",
+    "be": "метрыкі аб нарадзіўшыхся 1918",
+    "en": "births register 1918"
+   }
+  }
+ ]
+}

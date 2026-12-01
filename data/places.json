@@ -2174,5 +2174,32 @@
   "page": true,
   "alt": "Бродница Бродніца Brodnica Крестовоздвиженская церковь Суловы Сулавы Sułowy",
   "selective": true
+ },
+ {
+  "id": "barysau",
+  "name": {
+   "ru": "Борисов",
+   "be": "Барысаў",
+   "en": "Barysaŭ"
+  },
+  "church": {
+   "ru": "Воскресенский собор",
+   "be": "Уваскрасенскі сабор",
+   "en": "Cathedral of the Resurrection"
+  },
+  "rite": "east",
+  "lat": 54.245266,
+  "lng": 28.504563,
+  "coverage": 1,
+  "years": "1918",
+  "stats": {
+   "b": 314,
+   "m": 0,
+   "d": 0
+  },
+  "icon": "img/barysau-icon.webp",
+  "page": true,
+  "alt": "Борисов Барысаў Barysaŭ Borisov Воскресенский собор Уваскрасенскі",
+  "selective": true
  }
 ]
