@@ -60,7 +60,7 @@
   const el = document.getElementById('rules');
   el.insertAdjacentHTML('beforeend', `
   <h1 class="r-h1">${esc(t('rules'))}</h1>
-  <p class="r-lead">${esc(L3('Как устроены сословия: кто что может делать на сайте и за что начисляются гроши.', 'Як уладкаваныя саслоўі: хто што можа рабіць на сайце і за што налічваюцца грошы.', 'How the estates work: who can do what on the site and what earns grosze.'))}</p>
+  <p class="r-lead">${esc(L3('Как это устроено: сословия, кто что может делать на сайте и за что начисляются гроши.', 'Як гэта ўладкавана: саслоўі, хто што можа рабіць на сайце і за што налічваюцца грошы.', 'How it works: the estates, who can do what on the site and what earns grosze.'))}</p>
 
   <section class="r-sec">
     <h2>${esc(L3('Монеты', 'Манеты', 'Coins'))}</h2>
