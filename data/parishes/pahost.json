@@ -707,6 +707,18 @@
     "ru": "ревизские сказки 1795–1816",
     "be": "рэвізскія казкі 1795–1816",
     "en": "revision lists 1795–1816"
+   },
+   "sec": "sostav"
+  },
+  {
+   "name": "Александр Клещенок",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрики 1707–1865",
+    "be": "метрыкі 1707–1865",
+    "en": "parish registers 1707–1865"
    }
   }
  ]

@@ -284,7 +284,7 @@
     const status = p.docStats && !p.stats ? pick(p.docStats.label) : p.revStats && !p.stats ? t('revOnly') : p.lists && !p.stats ? t('listsOnly') : p.selective ? t('selective') : p.coverage ? t('indexed') : t('notPreserved');
     const finds = (data.finds || []);
     const f = finds.length ? finds[factIndex % finds.length] : null;
-    const stats = `<dl class="stats">${['b', 'm', 'd'].map((k) => `<div><dt>${esc(t(k))}</dt><dd${p.stats ? '' : ' class="nil"'}>${p.stats && p.stats[k] != null ? p.stats[k].toLocaleString('ru-RU') : '—'}</dd></div>`).join('')}</dl>`;
+    const stats = `<dl class="stats">${(p.stats && p.stats.o ? ['b', 'm', 'd', 'o'].filter((k) => p.stats[k]) : ['b', 'm', 'd']).map((k) => `<div><dt>${esc(t(k))}</dt><dd${p.stats ? '' : ' class="nil"'}>${p.stats && p.stats[k] != null ? p.stats[k].toLocaleString('ru-RU') : '—'}</dd></div>`).join('')}</dl>`;
     card.classList.toggle('has-icon', !!p.icon);
     card.innerHTML = `${p.icon ? `<span class="cicon" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"><img src="${esc(p.icon)}" alt=""${!p.coverage ? ' style="filter:grayscale(1)"' : ''}></span>` : ''}
       <div><h2 class="ttl"><svg class="ti" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" style="color:${!p.coverage ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>${esc(pick(p.name))}</h2><span class="church">${esc(pick(p.church))}</span></div>

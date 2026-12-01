@@ -258,23 +258,24 @@
 
   /* записи */
   const recs = {};
-  await Promise.all(TYPES.map(async (tp) => {
+  const PT = ptypes(data);   /* виды записей этого храма */
+  await Promise.all(PT.map(async (tp) => {
     const rows = await loadRecords(data, tp);
     raw[tp] = rows;
     recs[tp] = rows.map((r) => { const s = shapeRow(tp, r); s.words = words([s.a, s.b, s.c, s.e].join(' ')); return s; });
   }));
 
   /* график по годам */
-  const allYears = TYPES.flatMap((tp) => recs[tp].map((r) => parseInt(r.year, 10)).filter((y) => y > 1500));
+  const allYears = PT.flatMap((tp) => recs[tp].map((r) => parseInt(r.year, 10)).filter((y) => y > 1500));
   const y0 = Math.min(...allYears), y1 = Math.max(...allYears);
-  const COLORS = { kreshchenija: '#2C6E7C', braki: '#C9A45C', pogrebenija: '#8C7F6E' };
-  const PL = { kreshchenija: ['крещение', 'крещения', 'крещений'], braki: ['брак', 'брака', 'браков'], pogrebenija: ['погребение', 'погребения', 'погребений'] };
+  const COLORS = { kreshchenija: '#2C6E7C', braki: '#C9A45C', pogrebenija: '#8C7F6E', obyski: '#7C6A8E' };
+  const PL = { kreshchenija: ['крещение', 'крещения', 'крещений'], braki: ['брак', 'брака', 'браков'], pogrebenija: ['погребение', 'погребения', 'погребений'], obyski: ['обыск', 'обыска', 'обысков'] };
   const plural = (n, f) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? f[0] : a >= 2 && a <= 4 && (b < 12 || b > 14) ? f[1] : f[2]; };
   $('chart-sec').hidden = false;
   $('chart-title').textContent = t('byYear');
   const defaultRead = `${t('hover')}${data.chartNote ? ' · ' + pick(data.chartNote) : ''}`;
   $('readout').textContent = defaultRead;
-  $('series').innerHTML = TYPES.map((tp) => {
+  $('series').innerHTML = PT.map((tp) => {
     const counts = Array(y1 - y0 + 1).fill(0);
     recs[tp].forEach((r) => { const y = parseInt(r.year, 10); if (y >= y0) counts[y - y0]++; });
     const max = Math.max(1, ...counts);
@@ -296,9 +297,9 @@
   /* таблица записей */
   $('records-sec').hidden = false;
   $('rq').placeholder = t('searchPh'); $('rq-label').textContent = t('searchPh');
-  let tab = TYPES.find((tp) => recs[tp].length) || 'kreshchenija'; let per = 50; let page = 0;   /* первая вкладка, где есть записи (у Белоруча — только браки) */
+  let tab = PT.find((tp) => recs[tp].length) || PT[0]; let per = 50; let page = 0;   /* первая вкладка, где есть записи (у Белоруча — только браки) */
   try { per = +(localStorage.getItem('janka-per') || 50); } catch (e) {}
-  $('tabs').innerHTML = TYPES.map((tp) => `<button type="button" role="tab" data-tp="${tp}" aria-selected="${tp === tab}">${esc(t(TYPE_KEY[tp]))}</button>`).join('');
+  $('tabs').innerHTML = PT.map((tp) => `<button type="button" role="tab" data-tp="${tp}" aria-selected="${tp === tab}">${esc(t(TYPE_KEY[tp]))}</button>`).join('');
   $('tabs').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
     tab = b.dataset.tp; page = 0;
@@ -340,7 +341,7 @@
     const pages = Math.max(1, Math.ceil(list.length / size));
     if (page >= pages) page = pages - 1;
     const from = page * size;
-    const SHEET = { kreshchenija: 'Крещения', braki: 'Браки', pogrebenija: 'Погребения' }[tab];
+    const SHEET = SHEET_TABS[tab];
     $('tbody').innerHTML = list.slice(from, from + size).map((r) => `<tr${r.id ? ` data-id="${esc(r.id)}"` : ''}${r.id && r.id === recId ? ' class="hl"' : ''}><td class="nowrap">${esc(fmtDate(r.date))}</td><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${esc(r.c)}</td><td>${esc(r.e)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}${fixBtn(r.row, SHEET, data.sheet)}</td></tr>`).join('') || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}</td></tr>`;
     $('more').innerHTML = `<div class="pager">
       <label>${esc(t('perPage'))} <select id="per">${[25, 50, 100, 200, 0].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n || esc(t('all'))}</option>`).join('')}</select></label>
@@ -356,7 +357,7 @@
   }
   /* переход из поиска: prihod.html?p=…&rec=<ID> — открыть вкладку и страницу этой записи и подсветить её (решение автора 01.12.2026) */
   if (recId) {
-    const tp = TYPES.find((x) => recs[x].some((r) => r.id === recId));
+    const tp = PT.find((x) => recs[x].some((r) => r.id === recId));
     if (tp) {
       tab = tp; $('tabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.tp === tp)));
       const size = per > 0 ? per : recs[tp].length || 1; page = Math.floor(recs[tp].findIndex((r) => r.id === recId) / size);

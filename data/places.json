@@ -2119,11 +2119,11 @@
   "lat": 54.159692,
   "lng": 27.235522,
   "coverage": 1,
-  "years": "1749–1771",
+  "years": "1738–1824",
   "stats": {
-   "b": 2,
-   "m": 508,
-   "d": 432
+   "b": 401,
+   "m": 577,
+   "d": 487
   },
   "icon": "img/radaskovicy-kasciol-icon.webp",
   "page": true,
@@ -2208,5 +2208,33 @@
   "page": true,
   "alt": "Борисов Барысаў Barysaŭ Borisov Воскресенский собор Уваскрасенскі",
   "selective": true
+ },
+ {
+  "id": "radaskovicy-carkva",
+  "name": {
+   "ru": "Радошковичи",
+   "be": "Радашковічы",
+   "en": "Radaškovičy"
+  },
+  "church": {
+   "ru": "Церковь",
+   "be": "Царква",
+   "en": "Church"
+  },
+  "rite": "east",
+  "lat": 54.1572,
+  "lng": 27.2385,
+  "coverage": 1,
+  "years": "1840–1849",
+  "stats": {
+   "b": 0,
+   "m": 0,
+   "d": 0,
+   "o": 223
+  },
+  "icon": "img/radaskovicy-carkva-icon.webp",
+  "page": true,
+  "selective": true,
+  "alt": "Радошковичи Радашковічы Radaškovičy Radoszkowicze Радошковичская церковь Радашковіцкая царква брачные обыски"
  }
 ]

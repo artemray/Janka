@@ -13,9 +13,9 @@
  "rite": "latin",
  "panorama": "img/radaskovicy-kasciol-panorama.webp",
  "description": {
-  "ru": "Римско-католический приход Святой Троицы в местечке Радошковичи (в XVIII в. — Минское воеводство, в XIX в. — Вилейский уезд Виленской губернии). Первый деревянный костёл построен в середине XV века; нынешний каменный освящён в 1860 году. Индекс — метрическая книга 1749–1771 годов (НИАБ, ф. 937, оп. 5, д. 11): 508 браков и 432 погребения, а также две записи о крещениях. Записи — по-латыни, как в книге; «?» — неуверенное чтение. Индекс составлен с помощью ИИ и ещё не сверен со сканами.",
-  "be": "Рыма-каталіцкая парафія Святой Тройцы ў мястэчку Радашковічы (у XVIII ст. — Мінскае ваяводства, у XIX ст. — Вілейскі павет Віленскай губерні). Першы драўляны касцёл пабудаваны ў сярэдзіне XV стагоддзя; цяперашні мураваны асвячоны ў 1860 годзе. Індэкс — метрычная кніга 1749–1771 гадоў (НГАБ, ф. 937, воп. 5, спр. 11): 508 шлюбаў і 432 пахаванні, а таксама два запісы пра хрышчэнні. Запісы — па-латыні, як у кнізе; «?» — няпэўнае чытанне. Індэкс складзены з дапамогай ШІ і яшчэ не звераны са сканамі.",
-  "en": "The Roman Catholic parish of the Holy Trinity in the town of Radaškovičy (in the 18th century in the Minsk voivodeship, in the 19th in Vilejka district, Vilnia governorate). The first wooden church was built in the mid-15th century; the present stone church was consecrated in 1860. The index covers the register of 1749–1771 (National Historical Archives of Belarus, f. 937, inv. 5, file 11): 508 marriages and 432 burials, plus two baptism entries. Entries are in Latin as in the book; “?” marks an uncertain reading. The index was made with the help of AI and has not yet been checked against the scans."
+  "ru": "Римско-католический приход Святой Троицы в местечке Радошковичи (в XVIII в. — Минское воеводство, в XIX в. — Вилейский уезд Виленской губернии). Первый деревянный костёл построен в середине XV века; нынешний каменный освящён в 1860 году. Индекс — метрическая книга 1738–1797 годов (НИАБ, ф. 937, оп. 5, д. 11): 401 крещений, 577 браков и 487 погребений. Записи 1749–1771 годов сначала прочитаны с помощью ИИ по-латыни, затем сверены по ручному индексу; крещения и записи после 1771 года — по ручному индексу, имена даны в польской форме. После 1771 года ручной индекс выборочный. «?» — неуверенное чтение.",
+  "be": "Рыма-каталіцкая парафія Святой Тройцы ў мястэчку Радашковічы (у XVIII ст. — Мінскае ваяводства, у XIX ст. — Вілейскі павет Віленскай губерні). Першы драўляны касцёл пабудаваны ў сярэдзіне XV стагоддзя; цяперашні мураваны асвячоны ў 1860 годзе. Індэкс — метрычная кніга 1738–1797 гадоў (НГАБ, ф. 937, воп. 5, спр. 11): 401 хрышчэнняў, 577 шлюбаў і 487 пахаванняў. Запісы 1749–1771 гадоў спачатку прачытаныя з дапамогай ШІ па-латыні, потым звераныя па ручным індэксе; хрышчэнні і запісы пасля 1771 года — па ручным індэксе, імёны дадзены ў польскай форме. Пасля 1771 года ручны індэкс выбарачны. «?» — няпэўнае чытанне.",
+  "en": "The Roman Catholic parish of the Holy Trinity in the town of Radaškovičy (in the 18th century in the Minsk voivodeship, in the 19th in Vilejka district, Vilnia governorate). The first wooden church was built in the mid-15th century; the present stone church was consecrated in 1860. The index covers the register of 1738–1797 (National Historical Archives of Belarus, f. 937, inv. 5, file 11): 401 baptisms, 577 marriages and 487 burials. Entries of 1749–1771 were first read in Latin with the help of AI and then checked against a manual index; baptisms and entries after 1771 come from the manual index, with names in Polish form. After 1771 the manual index is selective. “?” marks an uncertain reading."
  },
  "records": {
   "kreshchenija": "data/parishes/radaskovicy-kasciol/kreshchenija.csv",
@@ -25,12 +25,12 @@
  "downloads": [
   {
    "label": "Для ИИ (.txt)",
-   "href": "downloads/radaskovicy-kasciol-1749-1771-dlya-ii.txt",
+   "href": "downloads/radaskovicy-kasciol-1738-1824-dlya-ii.txt",
    "primary": true
   },
   {
    "label": "Excel",
-   "href": "downloads/radaskovicy-kasciol-1749-1771.xlsx"
+   "href": "downloads/radaskovicy-kasciol-1738-1824.xlsx"
   },
   {
    "label": "CSV: крещения",
@@ -46,9 +46,9 @@
   }
  ],
  "chartNote": {
-  "ru": "1749–1771: браки и погребения",
-  "be": "1749–1771: шлюбы і пахаванні",
-  "en": "1749–1771: marriages and burials"
+  "ru": "крещения 1740–1797; браки и погребения полностью — 1749–1771, после 1771 года — выборочно",
+  "be": "хрышчэнні 1740–1797; шлюбы і пахаванні цалкам — 1749–1771, пасля 1771 года — выбарачна",
+  "en": "baptisms 1740–1797; marriages and burials in full for 1749–1771, selectively after 1771"
  },
  "finds": [
   {
@@ -139,11 +139,24 @@
  "sources": [
   {
    "code": "НИАБ, ф. 937, оп. 5, д. 11",
-   "years": "1749–1771",
-   "records": "крещения 2, браки 508, погребения 432",
+   "years": "1738–1797",
+   "records": "крещения 401, браки 577, погребения 487",
    "link": ""
   }
  ],
  "alt": "Радошковичи Радашковічы Radaškovičy Radoszkowicze Радошковичский костёл Радашковіцкі касцёл Святой Троицы Trójcy kościół",
- "sheet": "1_3mdncR-b8SpvtMz8g0zOy21mmLHHpFethqf3V_Ke1w"
+ "sheet": "1_3mdncR-b8SpvtMz8g0zOy21mmLHHpFethqf3V_Ke1w",
+ "senders": [
+  {
+   "name": "Dia",
+   "uid": "eUhnNtxWubbZdDYxDfowMAytdpG3",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "метрики 1738–1797, сверено вручную",
+    "be": "метрыкі 1738–1797, звераныя ўручную",
+    "en": "parish registers 1738–1797, checked manually"
+   }
+  }
+ ]
 }

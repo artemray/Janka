@@ -26,7 +26,10 @@ for p in J('data/places.json'):
     nm = d.get('name') or p['name']
     if not n and not d.get('lists'): continue   # храм без метрик и списков (Погост — только ревизии мест) — строку даёт документ места
     if n:
-        title = {'ru': f"{nm['ru']} — метрические книги {p['years']}", 'be': f"{nm['be']} — метрычныя кнігі {p['years']}", 'en': f"{nm['en']} — parish registers, {p['years']}"}
+        if set((d.get('records') or {}).keys()) == {'obyski'}:   # только брачные обыски — отдельный документ
+            title = {'ru': f"{nm['ru']} — брачные обыски {p['years']}", 'be': f"{nm['be']} — шлюбныя вобыскі {p['years']}", 'en': f"{nm['en']} — marriage inquiries, {p['years']}"}
+        else:
+            title = {'ru': f"{nm['ru']} — метрические книги {p['years']}", 'be': f"{nm['be']} — метрычныя кнігі {p['years']}", 'en': f"{nm['en']} — parish registers, {p['years']}"}
     else:
         L = (d.get('lists') or [{}])[0]; n = (p.get('listStats') or {}).get('people', 0)
         title = {'ru': f"{nm['ru']} — список прихожан {L.get('year', '')}", 'be': f"{nm['be']} — спіс парафіян {L.get('year', '')}", 'en': f"{nm['en']} — list of parishioners, {L.get('year', '')}"}

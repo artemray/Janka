@@ -1,0 +1,67 @@
+{
+ "id": "radaskovicy-carkva",
+ "name": {
+  "ru": "Радошковичи",
+  "be": "Радашковічы",
+  "en": "Radaškovičy"
+ },
+ "church": {
+  "ru": "Церковь · Вилейский уезд",
+  "be": "Царква · Вілейскі павет",
+  "en": "Church · Vilejka district"
+ },
+ "rite": "east",
+ "panorama": "img/radaskovicy-carkva-panorama.webp",
+ "description": {
+  "ru": "Церковь местечка Радошковичи Вилейского уезда (до 1839 года — униатская, затем православная). Метрических книг церкви на сайте пока нет. Индекс — брачные обыски и расписки 1840–1849 годов: 223 документа. Брачный обыск — отдельный документ, а не запись о браке: перед венчанием в нём проверяли, нет ли препятствий к браку, и записывали поручителей. Записи даны так, как в документах; «(?)» — неуверенное чтение. Точное место храма не установлено — точка стоит в центре местечка.",
+  "be": "Царква мястэчка Радашковічы Вілейскага павета (да 1839 года — уніяцкая, потым праваслаўная). Метрычных кніг царквы на сайце пакуль няма. Індэкс — шлюбныя вобыскі і распіскі 1840–1849 гадоў: 223 дакументы. Шлюбны вобыск — асобны дакумент, а не запіс пра шлюб: перад вянчаннем у ім правяралі, ці няма перашкод да шлюбу, і запісвалі паручыцеляў. Запісы дадзены так, як у дакументах; «(?)» — няпэўнае чытанне. Дакладнае месца храма не ўстаноўлена — пункт стаіць у цэнтры мястэчка.",
+  "en": "The church of the town of Radaškovičy, Vilejka district (Uniate until 1839, then Orthodox). The church’s parish registers are not on the site yet. The index covers marriage inquiries and pledges of 1840–1849: 223 documents. A marriage inquiry (obysk) is a separate document, not a marriage entry: before the wedding it checked that there was no impediment to the marriage and named the sureties. Entries are given as in the documents; “(?)” marks an uncertain reading. The exact site of the church is not established; the point marks the centre of the town."
+ },
+ "records": {
+  "obyski": "data/parishes/radaskovicy-carkva/obyski.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/radaskovicy-carkva-1840-1849-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/radaskovicy-carkva-1840-1849.xlsx"
+  },
+  {
+   "label": "CSV: брачные обыски",
+   "href": "data/parishes/radaskovicy-carkva/obyski.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "брачные обыски и расписки 1840–1849",
+  "be": "шлюбныя вобыскі і распіскі 1840–1849",
+  "en": "marriage inquiries and pledges, 1840–1849"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "(шифр не установлен)",
+   "years": "1840–1849",
+   "records": "брачные обыски 223",
+   "link": ""
+  }
+ ],
+ "alt": "Радошковичи Радашковічы Radaškovičy Radoszkowicze Радошковичская церковь Радашковіцкая царква брачные обыски",
+ "sheet": "1cvPGtIMh98DGppL2DofB1eQpyyaOuREZWoaaFGjJc8A",
+ "senders": [
+  {
+   "name": "Dia",
+   "uid": "eUhnNtxWubbZdDYxDfowMAytdpG3",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "брачные обыски 1840–1849",
+    "be": "шлюбныя вобыскі 1840–1849",
+    "en": "marriage inquiries 1840–1849"
+   }
+  }
+ ]
+}
