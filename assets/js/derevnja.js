@@ -259,7 +259,7 @@
     /* итоги */
     if (lst) {
       const fm = new Set(recs.map((r) => r.fam.toLowerCase()).filter(Boolean)).size;
-      const st = [[L3('записей', 'запісаў', 'entries'), fmt(recs.length)], [L3('фамилий', 'прозвішчаў', 'surnames'), fmt(fm)]];
+      const st = [[d.cols ? L3('надгробий', 'надмагілляў', 'gravestones') : L3('записей', 'запісаў', 'entries'), fmt(recs.length)]].concat(d.cols ? [] : [[L3('фамилий', 'прозвішчаў', 'surnames'), fmt(fm)]]);   /* d.cols — свои заголовки колонок (кладбище: имя на надгробии, даты, фото) */
       if (d.households) st.push([L3('дворов (по автору)', 'двароў (паводле аўтара)', 'households (per author)'), fmt(d.households)]);
       $('rstats').innerHTML = st.map(([k, val]) => `<div><dt>${esc(k)}</dt><dd>${val}</dd></div>`).join('');
     }
@@ -355,6 +355,7 @@
     if (page >= pages) page = pages - 1;
     const from = page * size;
     const cols = cv ? [L3('Дата', 'Дата', 'Date'), L3('Имя, отчество, фамилия', 'Імя, імя па бацьку, прозвішча', 'Name'), L3('Отношение', 'Адносіны', 'Relation'), L3('Лет', 'Гадоў', 'Age'), L3('Сословие', 'Саслоўе', 'Estate'), L3('Откуда → куда', 'Адкуль → куды', 'From → to'), L3('Лист', 'Ліст', 'Folio')]
+      : lst && cur.cols ? cur.cols.map(pick)
       : lst ? [L3('Фамилия', 'Прозвішча', 'Surname'), L3('Имя', 'Імя', 'Name'), L3('Семья и прочее (как у автора)', 'Сям’я і іншае (як у аўтара)', 'Family and other (as given)'), L3('Лист', 'Ліст', 'Folio')]
       : inv
       ? [L3('Двор', 'Двор', 'Household'), L3('Как написано', 'Як напісана', 'As written'), L3('Имя и фамилия (польск.)', 'Імя і прозвішча (польск.)', 'Name (Polish form)'), L3('Отношение к главе', 'Адносіны да гаспадара', 'Relation to head'), L3('Лет', 'Гадоў', 'Age'), L3('Лист', 'Ліст', 'Folio')]
