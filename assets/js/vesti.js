@@ -160,7 +160,9 @@ function femOf(sex, name) {
         const who = `<b>${esc(x.v.name)}</b> `;
         t = r && l && l.startsWith(who) ? r.replace(/\.$/, '') + ' ' + L3('и', 'і', 'and') + ' ' + l.slice(who.length) : r || l;
       }
-      else if (x.v.kind === 'text') t = esc(L3(x.v.ru, x.v.be || x.v.ru, x.v.en || x.v.ru));
+      else if (x.v.kind === 'text') t = esc(L3(x.v.ru, x.v.be || x.v.ru, x.v.en || x.v.ru))
+        /* колонка «Что» — страница сайта (poisk, pravila…): ссылка в конце вести (02.12.2026) */
+        + (/^[a-z][a-z-]*$/.test(x.v.what || '') ? ` <a href="${x.v.what}.html">${esc(L3('Открыть →', 'Адкрыць →', 'Open →'))}</a>` : '');
       return t ? `<li class="vs${x.a ? ' vs-doc' : ''}${withDate ? ' vs-day' : ''}">${withDate ? `<time>${esc(day(x.date))}</time>` : ''}<p>${t}</p></li>` : '';
     };
     let only = false; try { only = localStorage.getItem('janka-vesti-docs') === '1'; } catch (e) {}
