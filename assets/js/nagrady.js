@@ -39,7 +39,8 @@ function counts(m, u, ex) {
     coins: (m.earned || 0) + hist.filter((h) => h.coins > 0 && !/^buy:/.test(h.why)).reduce((s, h) => s + h.coins, 0),
     gifts: hist.filter((h) => h.coins > 0 && !/^buy:/.test(h.why)).length,
     buys: hist.filter((h) => /^buy:/.test(h.why)).length,
-    buysMonth: hist.filter((h) => h.why === 'buy:month').length, rejected: (m.edits && m.edits.rejected) || 0,
+    buysMonth: hist.filter((h) => h.why === 'buy:month').length,
+    spent: hist.filter((h) => /^buy:/.test(h.why)).reduce((s, h) => s + Math.abs(h.coins), 0),   /* потрачено грошей (1 талер = 240), решение автора 01.12.2026 */ rejected: (m.edits && m.edits.rejected) || 0,
     lands: (m.lands || []).length, villages: (m.lands || []).filter((x) => /^v:/.test(x)).length, rank: m.rank || 'крестьянин',
     created: u && u.metadata && u.metadata.creationTime ? new Date(u.metadata.creationTime).toISOString().slice(0, 10) : '',
     flags: (() => { try { return JSON.parse(localStorage.getItem('janka-flags') || '[]'); } catch (e) { return []; } })(),   /* шуточные: кнопка «Ничего не понятно» в «Статуте» (01.12.2026) */

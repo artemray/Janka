@@ -227,23 +227,23 @@
     "en": "Panie Kochanku"
    },
    "desc": {
-    "ru": "Первая покупка. Радзивилл Пане Коханку, говорят, посыпал дорогу солью, чтобы летом кататься на санях. Вы тоже знаете, на что тратить.",
-    "be": "Першая пакупка. Радзівіл Пане Каханку, кажуць, пасыпаў дарогу соллю, каб улетку катацца на санях. Вы таксама ведаеце, на што траціць.",
-    "en": "First purchase. Radziwiłł “Panie Kochanku” reportedly had a road strewn with salt to go sledging in summer. You too know how to spend."
+    "ru": "Первый потраченный талер. Радзивилл Пане Коханку, говорят, посыпал дорогу солью, чтобы летом кататься на санях. Вы тоже знаете, на что тратить.",
+    "be": "Першы патрачаны талер. Радзівіл Пане Каханку, кажуць, пасыпаў дарогу соллю, каб улетку катацца на санях. Вы таксама ведаеце, на што траціць.",
+    "en": "Your first thaler spent. Radziwiłł “Panie Kochanku” reportedly had a road strewn with salt to go sledging in summer. You too know how to spend."
    },
    "need": {
-    "ru": "Купить доступ на месяц",
-    "be": "Купіць доступ на месяц",
-    "en": "Buy a month of access"
+    "ru": "Потратить 1 талер",
+    "be": "Патраціць 1 талер",
+    "en": "Spend 1 thaler"
    },
    "cond": {
-    "type": "buysMonth",
-    "n": 1
+    "type": "spent",
+    "n": 240
    }
   },
   {
    "id": "jan-sa-snova",
-   "icon": "img/nagrady/jan-sa-snova.webp",
+   "icon": "img/nagrady/jan-sa-snova.webp?v=2",
    "name": {
     "ru": "Ян из Снова",
     "be": "Ян са Снова",
