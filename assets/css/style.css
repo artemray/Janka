@@ -1086,7 +1086,7 @@ b.hit { font-weight: 700; color: var(--ink); }
 .r-example .r-ex2 { margin: 8px 0 0; padding-top: 6px; border-top: 1px solid var(--line2); font-size: 13px; color: var(--muted); }
 
 /* «Ничего не понятно» внизу «Статута» (01.12.2026) */
-.r-lost { margin: 26px 0 0; text-align: center; font-size: 12.5px; }
+.r-lost { margin: 10px 0 0; text-align: center; font-size: 12.5px; }
 .r-lost .linkbtn { color: var(--muted); text-decoration: underline dotted; text-underline-offset: 3px; }
 .r-lost-dlg { max-width: 520px; }
 .r-lost-go { display: grid; gap: 8px; margin: 10px 0 8px; }

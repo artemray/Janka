@@ -422,6 +422,15 @@ const DC = {
 };
 /* то же письмо Янке — для «Статута» (кнопка «Ничего не понятно», 01.12.2026) */
 window.JankaDocs = (nm) => { if (window.JankaWrite) window.JankaWrite(JANKA_UID, 'Janka', { lead: DC.lead, subj: DC.subj + (nm || ''), ph: DC.ph }); else if (window.JankaLogin) window.JankaLogin(); };
+/* akkaunt.html#add-docs — из «Статута»: сразу письмо Янке о документах (когда человек вошёл) */
+if (location.hash === '#add-docs') (async () => {
+  const c = await window.JankaReady; if (!c) return;
+  c.A.onAuthStateChanged(c.auth, async (u) => {
+    if (!u || location.hash !== '#add-docs') return;
+    for (let i = 0; i < 50 && !window.JankaWrite; i++) await new Promise((r) => setTimeout(r, 100));
+    history.replaceState(null, '', location.pathname + location.search); window.JankaDocs();
+  });
+})();
 async function docsButton(h, t) {
   for (let i = 0; i < 20 && !h.parentNode.querySelector('.mesto-btn'); i++) await new Promise((r) => setTimeout(r, 200));
   if (h.parentNode.querySelector('.docs-btn')) return;

@@ -299,6 +299,7 @@ async function accountSections(u) {
   const mine = document.createElement('section'); mine.className = 'acct-card mem-acc'; acc.appendChild(mine);
   mine.innerHTML = `<div class="mem-head"><h2>${esc(S.mine)}</h2><button type="button" class="btn-line mem-add">+ ${esc(S.add)}</button></div><div class="mem-rows"></div>`;
   mine.querySelector('.mem-add').addEventListener('click', openPick);
+  if (location.hash === '#add-memory') { history.replaceState(null, '', location.pathname + location.search); openPick(); }   /* из «Статута» (01.12.2026) */
   try {
     const snap = await F.getDocs(F.query(F.collection(db, 'stories'), F.where('authorUid', '==', u.uid)));
     const rows = snap.docs.map((d) => ({ id: d.id, ...d.data() })).sort(byDate);

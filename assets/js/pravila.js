@@ -152,8 +152,16 @@
   <p class="r-lost"><button type="button" class="linkbtn" id="r-lost">${esc(L3('Я ничего не знаю', 'Я нічога не ведаю', 'I know nothing'))}</button></p>`);
   /* «Ничего не понятно» (замысел автора 01.12.2026): шуточная ачивка «Ничего ты не знаешь, Ян из Снова» (флажок в localStorage, nagrady.js)
      и окно с двумя простыми делами — воспоминание о своей деревне или прислать документы */
+  /* порядок (решение автора 01.12.2026): сначала окно достижения, потом выбор из двух дел; дела ведут в аккаунт:
+     akkaunt.html#add-memory — окно «Добавить воспоминание» (vosp.js), #add-docs — письмо Янке о документах (koshyk.js) */
   document.getElementById('r-lost').addEventListener('click', () => {
-    try { const f = JSON.parse(localStorage.getItem('janka-flags') || '[]'); if (f.indexOf('confused') < 0) { f.push('confused'); localStorage.setItem('janka-flags', JSON.stringify(f)); } } catch (e) {}
+    let fresh = false;
+    try { const f = JSON.parse(localStorage.getItem('janka-flags') || '[]'); if (f.indexOf('confused') < 0) { fresh = true; f.push('confused'); localStorage.setItem('janka-flags', JSON.stringify(f)); } } catch (e) {}
+    const signed = !!window.JankaUser;
+    if (signed && fresh) { document.dispatchEvent(new CustomEvent('janka-flag')); setTimeout(choice, 3800); } else choice();
+  });
+  function choice() {
+    document.querySelectorAll('.ach-pop').forEach((p) => p.remove());
     let d = document.getElementById('lost-dlg');
     if (!d) { d = document.createElement('dialog'); d.id = 'lost-dlg'; d.className = 'acct-dlg mem-dlg r-lost-dlg'; document.body.appendChild(d); }
     const signed = !!window.JankaUser;
@@ -161,15 +169,13 @@
       <h2>${esc(L3('Зима близко', 'Зіма блізка', 'Winter is coming'))}</h2>
       <p class="mem-lead">${esc(L3('…а Статут можно и не читать. Начните с одного из двух простых дел:', '…а Статут можна і не чытаць. Пачніце з адной з дзвюх простых спраў:', '…and you don’t have to read the Statute. Start with one of two simple things:'))}</p>
       <div class="r-lost-go">
-        <a class="r-lost-b" href="index.html"><b>${esc(L3('Добавить воспоминание', 'Дадаць успамін', 'Add a memory'))}</b><span>${esc(L3('Найдите на карте свою деревню и расскажите о ней, о людях и семьях.', 'Знайдзіце на мапе сваю вёску і раскажыце пра яе, пра людзей і сем’і.', 'Find your village on the map and tell its story, about the people and families.'))}</span></a>
-        <button type="button" class="r-lost-b" data-docs><b>${esc(L3('Прислать документы', 'Даслаць дакументы', 'Send documents'))}</b><span>${esc(L3('Если у вас есть сканы метрик, ревизий или семейные бумаги — напишите Янке.', 'Калі ў вас ёсць сканы метрык, рэвізій або сямейныя паперы — напішыце Янку.', 'If you have scans of registers, revisions or family papers, write to Janka.'))}</span></button>
+        <a class="r-lost-b" href="akkaunt.html#add-memory"><b>${esc(L3('Добавить воспоминание', 'Дадаць успамін', 'Add a memory'))}</b><span>${esc(L3('Расскажите о своей деревне, о людях и семьях.', 'Раскажыце пра сваю вёску, пра людзей і сем’і.', 'Tell the story of your village, its people and families.'))}</span></a>
+        <a class="r-lost-b" href="akkaunt.html#add-docs"><b>${esc(L3('Прислать документы', 'Даслаць дакументы', 'Send documents'))}</b><span>${esc(L3('Если у вас есть сканы метрик, ревизий или семейные бумаги — пока через письмо Янке.', 'Калі ў вас ёсць сканы метрык, рэвізій або сямейныя паперы — пакуль праз ліст Янку.', 'If you have scans of registers, revisions or family papers, for now by a letter to Janka.'))}</span></a>
       </div>
       ${signed ? '' : `<p class="mem-none">${esc(L3('Войдите на сайт — и за эту кнопку вас будет ждать небольшое достижение.', 'Увайдзіце на сайт — і за гэтую кнопку вас будзе чакаць невялікае дасягненне.', 'Sign in, and a small achievement will be waiting for you for this button.'))}</p>`}`;
     d.querySelector('.al-x').onclick = () => d.close();
-    d.querySelector('[data-docs]').onclick = () => { d.close(); if (window.JankaDocs) window.JankaDocs(); else if (window.JankaLogin) window.JankaLogin(); };
-    d.addEventListener('close', () => document.dispatchEvent(new CustomEvent('janka-flag')), { once: true });   /* окно достижения — после закрытия, иначе оно под диалогом */
     d.showModal();
-  });
+  }
   /* «Янка в цифрах» — считаются так же, как счётчик на главной (map.js) */
   Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json').catch(() => [])]).then(([places, villages]) => {
     const rec = places.reduce((s, p) => s + (p.stats ? Object.values(p.stats).reduce((a, b) => a + b, 0) : 0) + [].concat(p.listStats || []).reduce((a, l) => a + (l.people || 0), 0), 0)
