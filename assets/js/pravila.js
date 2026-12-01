@@ -63,9 +63,18 @@
   <p class="r-lead">${esc(L3('О проекте и о том, как он устроен: сословия, кто что может делать на сайте и за что начисляются гроши.', 'Пра праект і пра тое, як ён уладкаваны: саслоўі, хто што можа рабіць на сайце і за што налічваюцца грошы.', 'About the project and how it works: the estates, who can do what on the site and what earns grosze.'))}</p>
 
   <section class="r-sec r-why">
-    <h2>${esc(t('whyTitle'))}</h2>
-    <p>${esc(t('why1'))}</p>
-    <p>${esc(t('why2'))}</p>
+    <div>
+      <h2>${esc(t('whyTitle'))}</h2>
+      <p>${esc(t('why1'))}</p>
+      <p>${esc(t('why2'))}</p>
+    </div>
+    <aside class="r-nums" id="r-nums" aria-label="${esc(L3('Янка в цифрах', 'Янка ў лічбах', 'Janka in numbers'))}">
+      <h3>${esc(L3('Янка в цифрах', 'Янка ў лічбах', 'Janka in numbers'))}</h3>
+      <div class="r-num"><b data-k="rec">…</b><span>${esc(L3('записей в индексе', 'запісаў у індэксе', 'records indexed'))}</span></div>
+      <div class="r-num"><b data-k="ch">…</b><span>${esc(L3('храмов на карте', 'храмаў на мапе', 'churches on the map'))}</span></div>
+      <div class="r-num"><b data-k="pl">…</b><span>${esc(L3('мест на карте', 'месцаў на мапе', 'places on the map'))}</span></div>
+      <a href="index.html">${esc(L3('Открыть карту →', 'Адкрыць мапу →', 'Open the map →'))}</a>
+    </aside>
   </section>
 
   <section class="r-sec">
@@ -140,4 +149,12 @@
       <tbody>${R.map((r) => `<tr><td><b>${esc(r.name)}</b></td><td>${esc(r.id === 'k' ? '—' : r.land.replace(/ \(.*\)$/, ''))}</td><td>${esc(r.free || '—')}</td><td>${r.n ? esc(perN(r.n)) : '—'}</td><td>${r.pct ? pctS(r.pct) : '—'}</td></tr>`).join('')}</tbody>
     </table></div>
   </section>`);
+  /* «Янка в цифрах» — считаются так же, как счётчик на главной (map.js) */
+  Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json').catch(() => [])]).then(([places, villages]) => {
+    const rec = places.reduce((s, p) => s + (p.stats ? Object.values(p.stats).reduce((a, b) => a + b, 0) : 0) + [].concat(p.listStats || []).reduce((a, l) => a + (l.people || 0), 0), 0)
+      + villages.reduce((s, v) => s + (v.revisions || []).reduce((a, r) => a + (r.state === 'indexed' && !r.dup ? r.n || (r.m || 0) + (r.f || 0) : 0), 0), 0);
+    const fmt = (n) => n.toLocaleString(LANG === 'en' ? 'en-US' : 'ru-RU').replace(/\s/g, '\u00a0');
+    const set = { rec, ch: places.length, pl: villages.length };
+    document.querySelectorAll('#r-nums [data-k]').forEach((b) => { b.textContent = fmt(set[b.dataset.k]); });
+  }).catch(() => { const n = document.getElementById('r-nums'); if (n) n.hidden = true; });
 })();

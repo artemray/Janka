@@ -1056,4 +1056,13 @@ b.hit { font-weight: 700; color: var(--ink); }
 .r-check b { flex: 0 0 40px; text-align: center; font: 700 18px/1 var(--serif); }
 .r-plus { color: var(--teal); } .r-minus { color: var(--red); } .r-zero { color: var(--grey); }
 .r-tbl table { width: 100%; }
-.r-why p { margin: 0 0 10px; max-width: 820px; color: var(--ink2); }
+.r-why { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(260px, 1fr); gap: 20px 40px; align-items: start; }
+@media (max-width: 760px) { .r-why { grid-template-columns: 1fr; } }
+.r-why p { margin: 0 0 10px; color: var(--ink2); }
+.r-nums { padding: 18px 20px; background: var(--paper); border: 1px solid var(--line2); border-top: 4px solid var(--gold); border-radius: 12px; box-shadow: 0 6px 18px rgba(43,39,35,.06); }
+.r-nums[hidden] { display: none; }
+.r-nums h3 { margin: 0 0 10px; font: 700 18px/1.2 var(--serif); }
+.r-num { display: flex; align-items: baseline; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line2); }
+.r-num b { font: 700 28px/1.1 var(--serif); color: var(--teal); font-variant-numeric: tabular-nums; }
+.r-num span { color: var(--muted); font-size: 14.5px; }
+.r-nums a { display: inline-block; margin-top: 12px; font-size: 15px; }
