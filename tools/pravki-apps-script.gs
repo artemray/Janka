@@ -293,13 +293,13 @@ function setLands(d) {
    Крестьянин, получив деревню или храм, становится шляхтичем, получив волость — державцей; шляхтич с волостью — державцей.
    Ниже не понижает. Старосту и великого князя не трогает (кроме самого себя: дедичем и калятаром в своём уезде быть может,
    державцей — нет). У деревни один дедич, у волости один державца, калятаров у храма — несколько. */
-function starostaUezds(uid) { return rank(uid) === 'староста' ? lands(uid).filter((x) => /^u:/.test(x)) : []; }
+function starostaUezds(uid) { const r = rank(uid); return r === GK ? ['*'] : r === 'староста' ? lands(uid).filter((x) => /^u:/.test(x)) : []; }   /* '*' — великий князь: везде (кнопка на странице места, 02.12.2026) */
 function landUezd(t) { if (/^w:/.test(t)) { const uz = siteMaps().wu[t.slice(2)]; return uz ? 'u:' + uz : ''; } return uezdOf(t); }
 function appointInfo(u) {
   const my = starostaUezds(u.localId); if (!my.length) return { ok: false, err: 'forbidden' };
   const people = rows('Люди').filter((r) => r[0]).map((r) => { const rk = normRank(r[5]);
     return { uid: String(r[0]), name: String(r[1] || '').slice(0, 80) || '—', rank: rk, sex: String(r[7] || ''),
-      lands: String(r[6] || '').split(',').map((x) => toV(x.trim())).filter((x) => x && !/^u:/.test(x) && my.indexOf(landUezd(x)) >= 0) }; })
+      lands: String(r[6] || '').split(',').map((x) => toV(x.trim())).filter((x) => x && !/^u:/.test(x) && (my[0] === '*' || my.indexOf(landUezd(x)) >= 0)) }; })
     .filter((p) => p.rank !== GK);
   return { ok: true, uezds: my, me: u.localId, people };
 }
@@ -307,12 +307,12 @@ function appoint(d, u) {
   const my = starostaUezds(u.localId); if (!my.length) return { ok: false, err: 'forbidden' };
   const uid = s(d.uid, 60), t = toV(s(d.land, 120).trim()), add = d.op !== 'remove';
   if (!/^([pvw]:[a-z0-9-]+|o:\d+)$/.test(t)) return { ok: false, err: 'data' };
-  if (my.indexOf(landUezd(t)) < 0) return { ok: false, err: 'notmine' };
+  if (my[0] !== '*' && my.indexOf(landUezd(t)) < 0) return { ok: false, err: 'notmine' };
   const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 7).getValues();
   const i = v.findIndex((x, j) => j > 0 && String(x[0]) === uid);
   if (i < 1) return { ok: false, err: 'nouser' };
   const tr = normRank(v[i][5]), self = uid === u.localId;
-  if (tr === GK || (tr === 'староста' && !self)) return { ok: false, err: 'rank' };
+  if (tr === GK || (tr === 'староста' && !self && my[0] !== '*')) return { ok: false, err: 'rank' };   /* князь может дать старосте деревню или храм */
   if (/^w:/.test(t) && tr === 'староста') return { ok: false, err: 'starosta' };   /* староста не может быть державцей */
   const was = String(v[i][6] || '').split(',').map((x) => toV(x.trim())).filter(Boolean);
   let want;
