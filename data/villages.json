@@ -2132,6 +2132,16 @@
     "f": 108
    },
    {
+    "key": "dzh-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 222,
+    "households": 36,
+    "m": 104,
+    "f": 118
+   },
+   {
     "key": "koj-inv-1796",
     "year": 1796,
     "kind": "inv",
