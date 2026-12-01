@@ -88,23 +88,33 @@ const ST = ['новая', 'внести', 'сомнительно', 'внесе�
 })();
 
 /* владения дедичей — копия в Firestore (dedichy/<uid>), по ней правила разрешают дедичу проверять воспоминания своих мест.
-   Пишет только администратор; сверяется при каждом открытии «Управления» и при смене сословия или владений. */
+   Список считает сервер (action dedichy, 01.12.2026): живой состав волостей («Деревни волости»), храм — по волости своего места,
+   у старосты — весь уезд. Сервер сам пишет его в Firestore (и после каждой смены сословия, владений, состава волости);
+   если не смог — пишет эта страница (только администратор). Сверяется при каждом открытии «Управления». */
 async function syncDedichy(people) {
   try { sessionStorage.removeItem('janka-owners6'); } catch (e) {}   /* дедичи и старосты на страницах этой вкладки — сразу новые */
   try {
-    const F = await import(ctx.base + 'firebase-firestore.js'), db = F.getFirestore(ctx.app);
-    const have = {}, want = {};
+    const r = await api('dedichy');
+    if (r && r.ok) return;
+    let want = r && r.want;
+    if (!want && r && r.err === 'action') want = oldWant(people || []);   /* старая версия скрипта, пока не задеплоена новая */
+    if (!want) { console.warn('dedichy', r && r.err, r && r.msg); return; }
+    if (r.msg) console.warn('dedichy: сервер не записал в Firestore —', r.msg);
+    const F = await import(ctx.base + 'firebase-firestore.js'), db = F.getFirestore(ctx.app), have = {};
     (await F.getDocs(F.collection(db, 'dedichy'))).docs.forEach((x) => { have[x.id] = (x.data().lands || []).join(','); });
-    /* у старосты уезд раскрывается во все его храмы и места: правила Firestore проверяют список мест */
-    const all = Object.entries(UZ.m);
-    people.forEach((p) => { if (p.rank === 'крестьянин' || !p.lands || !p.lands.length) return;
-      const l = new Set(p.lands.filter((x) => x[0] !== 'u' && x[0] !== 'w'));
-      if (p.rank === 'державца' || p.rank === 'староста') p.lands.filter((x) => x[0] === 'w').forEach((w) => Object.entries(UZ.mw || {}).forEach(([t, id]) => { if ('w:' + id === w) l.add(t); }));
-      if (p.rank === 'староста') p.lands.filter((x) => x[0] === 'u').forEach((u) => all.forEach(([t, id]) => { if ('u:' + id === u) l.add(t); }));
-      if (l.size) want[p.uid] = [...l].sort(); });
     for (const uid in want) if (have[uid] !== want[uid].join(',')) await F.setDoc(F.doc(db, 'dedichy', uid), { lands: want[uid] });
     for (const uid in have) if (!want[uid]) await F.deleteDoc(F.doc(db, 'dedichy', uid));
   } catch (e) { console.warn('dedichy', e); }
+}
+/* прежний расчёт на странице (только по справочнику сайта) — пока на сервере нет action dedichy */
+function oldWant(people) {
+  const want = {}, all = Object.entries(UZ.m);
+  people.forEach((p) => { if (p.rank === 'крестьянин' || !p.lands || !p.lands.length) return;
+    const l = new Set(p.lands.filter((x) => x[0] !== 'u' && x[0] !== 'w'));
+    if (p.rank === 'державца' || p.rank === 'староста') p.lands.filter((x) => x[0] === 'w').forEach((w) => Object.entries(UZ.mw || {}).forEach(([t, id]) => { if ('w:' + id === w) l.add(t); }));
+    if (p.rank === 'староста') p.lands.filter((x) => x[0] === 'u').forEach((u) => all.forEach(([t, id]) => { if ('u:' + id === u) l.add(t); }));
+    if (l.size) want[p.uid] = [...l].sort(); });
+  return want;
 }
 
 /* люди: поиск и листание (решение автора 30.11.2026: 700+ человек); состояние переживает перерисовку */

@@ -7,7 +7,7 @@
           если там нет — большинство мест с известным уездом в 8 км вокруг;
   место — его «region» → колонка «Уезд» дел о переходе в православие → уезд/повет в заголовке его документа (если один) →
           уезд его прихода → уезд ближайшего храма в 12 км; вручную можно задать в prihod-uezd.json ключом «v:<место>».
-Выход: {"u": {<id уезда>: {"ru","be","en"}}, "m": {"p:<храм>" | "v:<место>": <id уезда>}}.
+Выход: {"u": {<id уезда>: {"ru","be","en"}}, "m": {"p:<храм>" | "v:<место>": <id уезда>}, "w", "mw" — волости, "pv": {"p:<храм>": "v:<его место>"}}.
 Запускается из tools/added.py."""
 import unicodedata, re, json, glob, math, re, collections, os, sys
 
@@ -104,6 +104,15 @@ if os.path.exists(vp):
     W = {k: v for k, v in json.load(open(vp, encoding='utf-8')).items() if not k.startswith('_')}
     out['w'] = {k: {'ru': v['ru'], 'be': v['be'], 'en': v['en'], 'uezd': v.get('uezd', '')} for k, v in sorted(W.items())}
     out['mw'] = {t: k for k, v in sorted(W.items()) for t in v.get('places', [])}
+# храм → место, где он стоит (ближайшее место сайта не дальше 1,5 км; то же id — сразу): храм входит в волость своей деревни
+# (решение 01.12.2026 — иначе державца не видит правок метрик храма в своей волости). Сервер: volostOf('p:…') → volostOf(pv).
+PV = {}
+for p in places:
+    if p['id'] in vlist and vlist[p['id']].get('page') is not False: PV['p:' + p['id']] = 'v:' + p['id']; continue
+    if p.get('lat') is None: continue
+    best = min(((dist(p, v), v['id']) for v in vlist.values() if v.get('lat') is not None and v.get('page') is not False), default=None)
+    if best and best[0] <= 1.5: PV['p:' + p['id']] = 'v:' + best[1]
+out['pv'] = dict(sorted(PV.items()))
 json.dump(out, open(os.path.join(ROOT, 'data/uezd-map.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 cnt = collections.Counter(M.values())
 print('uezd-map:', len(M), 'из', len(places) + len(V), '·', dict(src), '·', ', '.join(f"{U[k]['ru']} {n}" for k, n in cnt.most_common()))

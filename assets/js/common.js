@@ -470,13 +470,20 @@ const sexOf = (u) => ((/img\/ava\/[a-z]+-([mf])\d/.exec((u && u.photoURL) || '')
 /* уезды храмов и мест (tools/uezdy.py → data/uezd-map.json): {u: {<id>: {ru, be, en}}, m: {'p:…'|'v:…': <id>}} */
 let uezdP = null;
 /* и волости (data/spravochnik/volosti.json): w: {<id>: {ru, be, en, uezd}}, mw: {'p:…'|'v:…': <id>} */
-function loadUezd() { return uezdP || (uezdP = fetch('data/uezd-map.json').then((r) => r.json()).then((d) => Object.assign({ w: {}, mw: {} }, d)).catch(() => ({ u: {}, m: {}, w: {}, mw: {} }))
-  .then(async (U) => { try { applyVolosti(U, ((await Promise.race([loadOwners(), new Promise((r) => setTimeout(() => r(null), 2500))])) || {}).volosti); } catch (e) {} return U; })); }
+function loadUezd() { return uezdP || (uezdP = fetch('data/uezd-map.json').then((r) => r.json()).then((d) => Object.assign({ w: {}, mw: {}, pv: {} }, d)).catch(() => ({ u: {}, m: {}, w: {}, mw: {}, pv: {} }))
+  .then(async (U) => { try { const V = ((await Promise.race([loadOwners(), new Promise((r) => setTimeout(() => r(null), 2500))])) || {}).volosti; if (V) applyVolosti(U, V); else churchVolosti(U); } catch (e) {} return U; })); }
 /* правки состава волостей державцами и старостами (лист «Состав волостей», owners().volosti, 01.12.2026) — поверх справочника */
 function applyVolosti(U, V) {
   if (!V || !U) return U;
   Object.entries(V.del || {}).forEach(([t, w]) => { if (U.mw[t] === w) delete U.mw[t]; });
   Object.entries(V.add || {}).forEach(([t, w]) => { U.mw[t] = w; if (!U.m[t] && U.w[w] && U.w[w].uezd) U.m[t] = U.w[w].uezd; });
+  churchVolosti(U, V);
+  return U;
+}
+/* храм, которого нет в составе ни одной волости, — в волости своего места (pv: место, где храм стоит; так же считает сервер, 01.12.2026) */
+function churchVolosti(U, V) {
+  const del = (V && V.del) || {};
+  Object.entries(U.pv || {}).forEach(([p, v]) => { if (!U.mw[p] && !del[p] && U.mw[v]) U.mw[p] = U.mw[v]; });
   return U;
 }
 /* дедичи, старосты, правки названий и точек мест, uid великого князя — один запрос к серверу на вкладку (кэш 5 мин) */

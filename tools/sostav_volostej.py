@@ -1,7 +1,7 @@
 """Состав волостей от державцев и старост (лист «Состав волостей» таблицы правок, решение автора 01.12.2026) → data/spravochnik/volosti.json.
 Запуск при выкладке: выгрузить лист коннектором Google Sheets (get_values «Состав волостей!A1:H») в JSON-файл и
   python3 tools/sostav_volostej.py <файл.json>
-затем tools/added.py (uezdy.py пересоберёт data/uezd-map.json). В силе последнее действие по паре (волость, место);
+затем tools/added.py (uezdy.py пересоберёт data/uezd-map.json). В силе последнее действие по паре (волость, место); «перенесена» — как «добавлена»;
 место переносится: из всех других волостей оно убирается. Адреса o:<OSM>, уже ставшие v:, — по листу «Новые места» (mesta-ruchnye.json, osmId)."""
 import json, os, re, sys
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -23,7 +23,7 @@ for n, l in enumerate(lines):
 ch = 0
 for (w, t), (_, op) in sorted(last.items(), key=lambda kv: kv[1][0]):
     if w not in idx: continue
-    if op == 'добавлена':
+    if op in ('добавлена', 'перенесена'):   # перенос между волостями — тоже «добавлена» в новую (01.12.2026: раньше терялся)
         for k, (n, d, c) in idx.items():
             if k != w and t in d['places']: d['places'].remove(t); ch += 1
         if t not in idx[w][1]['places']: idx[w][1]['places'].append(t); ch += 1
