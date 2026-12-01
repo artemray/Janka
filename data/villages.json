@@ -42784,5 +42784,50 @@
    "be": "Горкаўская воласць, Бабруйскі павет (1922)",
    "en": "Horki volost, Babrujsk district (1922)"
   }
+ },
+ {
+  "id": "niemanica",
+  "name": {
+   "ru": "Неманица",
+   "be": "Нёманіца",
+   "en": "Niemanica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.272108,
+  "lng": 28.60148,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nem-inv-1670",
+    "year": 1670,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 33,
+    "households": 27,
+    "m": 33,
+    "f": 0
+   },
+   {
+    "key": "nem-inv-1781",
+    "year": 1781,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 39,
+    "households": 39,
+    "m": 39,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Неманица Нёманица Немоница Нёманіца Неманіца Niemanica",
+  "region": {
+   "ru": "Борисовский уезд, Минская губерния",
+   "be": "Барысаўскі павет, Мінская губерня",
+   "en": "Barysaŭ district, Minsk governorate"
+  }
  }
 ]

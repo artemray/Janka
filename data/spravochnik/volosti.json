@@ -38,7 +38,7 @@
  "kiscyna-slabodskaja": {"ru": "Кищино-Слободская волость", "be": "Кішчына-Слабодская воласць", "en": "Kiščyna-Słabodskaja volost", "uezd": "borysouski", "places": []},
  "krasnaluckaja": {"ru": "Краснолукская волость", "be": "Красналуцкая воласць", "en": "Krasnałuckaja volost", "uezd": "borysouski", "places": []},
  "lahojskaja": {"ru": "Логойская волость", "be": "Лагойская воласць", "en": "Łahojskaja volost", "uezd": "borysouski", "places": []},
- "losnickaja": {"ru": "Лошницкая волость", "be": "Лошніцкая воласць", "en": "Łošnickaja volost", "uezd": "borysouski", "places": []},
+ "losnickaja": {"ru": "Лошницкая волость", "be": "Лошніцкая воласць", "en": "Łošnickaja volost", "uezd": "borysouski", "places": ["v:niemanica"]},
  "milcanskaja": {"ru": "Мильчанская волость", "be": "Мільчанская воласць", "en": "Milčanskaja volost", "uezd": "borysouski", "places": []},
  "mscizskaja": {"ru": "Мстижская волость", "be": "Мсціжская воласць", "en": "Mscižskaja volost", "uezd": "borysouski", "places": []},
  "vosauskaja": {"ru": "Осовская волость", "be": "Восаўская воласць", "en": "Vosaŭskaja volost", "uezd": "borysouski", "places": []},
