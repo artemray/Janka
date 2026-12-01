@@ -1,0 +1,23 @@
+{
+ "id": "volchauka-bierazino",
+ "name": {
+  "ru": "Ольховка",
+  "be": "Вольхаўка",
+  "en": "Volchaŭka"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Ольховка Вольхаўка Volchaŭka Ольховка Фольварк",
+ "docs": [],
+ "lat": 53.87541,
+ "lng": 28.89001,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

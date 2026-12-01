@@ -1,0 +1,23 @@
+{
+ "id": "zabod",
+ "name": {
+  "ru": "Забод",
+  "be": "Забод",
+  "en": "Zabod"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Забод Zabod Домброва Двор Домброва",
+ "docs": [],
+ "lat": 53.64152,
+ "lng": 28.55064,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

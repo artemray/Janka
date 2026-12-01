@@ -1,0 +1,23 @@
+{
+ "id": "usa-bierazino",
+ "name": {
+  "ru": "Уша",
+  "be": "Уша",
+  "en": "Uša"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Уша Uša Уша Двор",
+ "docs": [],
+ "lat": 53.979354,
+ "lng": 28.81784,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

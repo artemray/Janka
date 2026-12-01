@@ -1,0 +1,23 @@
+{
+ "id": "chidra",
+ "name": {
+  "ru": "Хидра",
+  "be": "Хідра",
+  "en": "Chidra"
+ },
+ "kind": {
+  "ru": "село",
+  "be": "сяло",
+  "en": "village"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Хидра Хідра Chidra Село Хидра",
+ "docs": [],
+ "lat": 53.522041,
+ "lng": 28.35795,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

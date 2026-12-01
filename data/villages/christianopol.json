@@ -1,0 +1,23 @@
+{
+ "id": "christianopol",
+ "name": {
+  "ru": "Христианополь",
+  "be": "Христианополь",
+  "en": "Christianopol"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Христианополь Christianopol Христианополь ф[ольварок]",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

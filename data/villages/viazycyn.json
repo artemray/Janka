@@ -1,0 +1,23 @@
+{
+ "id": "viazycyn",
+ "name": {
+  "ru": "Вязычин",
+  "be": "Вязычын",
+  "en": "Viazyčyn"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Вязычин Вязычын Viazyčyn Вязичин Вязичин Околица",
+ "docs": [],
+ "lat": 53.90957,
+ "lng": 28.85482,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

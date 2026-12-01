@@ -1,0 +1,23 @@
+{
+ "id": "rudziensk",
+ "name": {
+  "ru": "Руденск",
+  "be": "Рудзенск",
+  "en": "Rudziensk"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Руденск Рудзенск Rudziensk Двор Рудзенск",
+ "docs": [],
+ "lat": 53.592,
+ "lng": 27.860785,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

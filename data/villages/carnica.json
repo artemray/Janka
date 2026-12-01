@@ -1,0 +1,23 @@
+{
+ "id": "carnica",
+ "name": {
+  "ru": "Черница",
+  "be": "Чарніца",
+  "en": "Čarnica"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Черница Чарніца Čarnica Двор Терницы",
+ "docs": [],
+ "lat": 53.99952,
+ "lng": 28.12852,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "dabravodka",
+ "name": {
+  "ru": "Доброводка",
+  "be": "Дабраводка",
+  "en": "Dabravodka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Доброводка Дабраводка Dabravodka Деревня Доброводки",
+ "docs": [],
+ "lat": 53.939711,
+ "lng": 28.288358,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

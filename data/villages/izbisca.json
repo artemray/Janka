@@ -1,0 +1,23 @@
+{
+ "id": "izbisca",
+ "name": {
+  "ru": "Избище",
+  "be": "Ізбішча",
+  "en": "Izbišča"
+ },
+ "kind": {
+  "ru": "село",
+  "be": "сяло",
+  "en": "village"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Избище Ізбішча Izbišča Исбище Село Избище",
+ "docs": [],
+ "lat": 53.487709,
+ "lng": 28.170231,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

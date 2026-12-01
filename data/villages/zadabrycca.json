@@ -1,0 +1,23 @@
+{
+ "id": "zadabrycca",
+ "name": {
+  "ru": "Задобричье",
+  "be": "Задабрычча",
+  "en": "Zadabryčča"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Задобричье Задабрычча Zadabryčča Задобриче Задобриче Фольвар.",
+ "docs": [],
+ "lat": 53.64719,
+ "lng": 28.76856,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "sypiany",
+ "name": {
+  "ru": "Шипяны",
+  "be": "Шыпяны",
+  "en": "Šypiany"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Шипяны Шыпяны Šypiany Шипьяны Фольварок Шипвяны",
+ "docs": [],
+ "lat": 53.96133,
+ "lng": 28.29031,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

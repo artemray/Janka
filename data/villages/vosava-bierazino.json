@@ -1,0 +1,23 @@
+{
+ "id": "vosava-bierazino",
+ "name": {
+  "ru": "Осово",
+  "be": "Восава",
+  "en": "Vosava"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Осово Восава Vosava Оссов Оссов Застенок",
+ "docs": [],
+ "lat": 54.0711,
+ "lng": 28.77937,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

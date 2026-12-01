@@ -1,0 +1,23 @@
+{
+ "id": "horielica",
+ "name": {
+  "ru": "Горелица",
+  "be": "Горелица",
+  "en": "Horielica"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Горелица Horielica Деревня Горелицо Деревня Борницо",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

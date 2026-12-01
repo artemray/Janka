@@ -1,0 +1,23 @@
+{
+ "id": "kryceviec",
+ "name": {
+  "ru": "Кричевец",
+  "be": "Крычэвец",
+  "en": "Kryčeviec"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Кричевец Крычэвец Kryčeviec Крицавец Крицавец Застенок",
+ "docs": [],
+ "lat": 53.482171,
+ "lng": 28.56254,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

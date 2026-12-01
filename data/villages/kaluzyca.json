@@ -1,0 +1,23 @@
+{
+ "id": "kaluzyca",
+ "name": {
+  "ru": "Калюжица",
+  "be": "Калюжыца",
+  "en": "Kalužyca"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Калюжица Калюжыца Kalužyca Калюныца Двор",
+ "docs": [],
+ "lat": 53.978805,
+ "lng": 28.811634,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

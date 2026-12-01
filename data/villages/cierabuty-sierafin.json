@@ -1,0 +1,23 @@
+{
+ "id": "cierabuty-sierafin",
+ "name": {
+  "ru": "Церебуты",
+  "be": "Церабуты",
+  "en": "Cierabuty"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Церебуты Церабуты Cierabuty Церебутово Щечебутово Застенок",
+ "docs": [],
+ "lat": 53.391243,
+ "lng": 28.369093,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "viazzie",
+ "name": {
+  "ru": "Вязье",
+  "be": "Вяззе",
+  "en": "Viazzie"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Вязье Вяззе Viazzie Вязя Вязя Двор",
+ "docs": [],
+ "lat": 53.364941,
+ "lng": 28.685348,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "lubin",
+ "name": {
+  "ru": "Любин",
+  "be": "Любін",
+  "en": "Lubin"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Любин Любін Lubin Двор Любин",
+ "docs": [],
+ "lat": 53.580921,
+ "lng": 28.149891,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

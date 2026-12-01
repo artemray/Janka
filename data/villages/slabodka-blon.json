@@ -1,0 +1,23 @@
+{
+ "id": "slabodka-blon",
+ "name": {
+  "ru": "Слободка",
+  "be": "Слабодка",
+  "en": "Słabodka"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Слободка Слабодка Słabodka Околица Слободка",
+ "docs": [],
+ "lat": 53.513007,
+ "lng": 28.556573,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

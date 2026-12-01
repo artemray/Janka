@@ -1,0 +1,23 @@
+{
+ "id": "zadau-kalodziez",
+ "name": {
+  "ru": "Колодезь Жадов",
+  "be": "Жадаў Калодзеж",
+  "en": "Žadaŭ Kałodziež"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Колодезь Жадов Жадаў Калодзеж Žadaŭ Kałodziež Жабий Колодезь Жадий Колодезь",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

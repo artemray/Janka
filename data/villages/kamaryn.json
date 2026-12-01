@@ -1,0 +1,23 @@
+{
+ "id": "kamaryn",
+ "name": {
+  "ru": "Комарин",
+  "be": "Камарын",
+  "en": "Kamaryn"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Комарин Камарын Kamaryn Комаричи Застенок",
+ "docs": [],
+ "lat": 53.330347,
+ "lng": 28.69999,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

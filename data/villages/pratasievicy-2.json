@@ -1,0 +1,23 @@
+{
+ "id": "pratasievicy-2",
+ "name": {
+  "ru": "Протасевичи 2",
+  "be": "Пратасевічы 2",
+  "en": "Pratasievičy 2"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Протасевичи 2 Пратасевічы 2 Pratasievičy 2 Протасевичи Протасевичи Двор",
+ "docs": [],
+ "lat": 53.290626,
+ "lng": 28.58869,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

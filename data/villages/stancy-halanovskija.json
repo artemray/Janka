@@ -1,0 +1,23 @@
+{
+ "id": "stancy-halanovskija",
+ "name": {
+  "ru": "Станцы Галановския",
+  "be": "Станцы Галановския",
+  "en": "Stancy Hałanovskija"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Станцы Галановския Stancy Hałanovskija Околица Станицы Галановския",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

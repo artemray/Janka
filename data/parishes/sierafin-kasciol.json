@@ -1,0 +1,619 @@
+{
+ "id": "sierafin-kasciol",
+ "name": {
+  "ru": "Серафин",
+  "be": "Серафін",
+  "en": "Sierafin"
+ },
+ "church": {
+  "ru": "Римско-католический приходской костёл · Игуменский деканат",
+  "be": "Рыма-каталіцкі парафіяльны касцёл · Ігуменскі дэканат",
+  "en": "Roman Catholic parish church · Ihumień deanery"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход Серафинского костёла Игуменского деканата. Индекс — исповедная ведомость (список прихожан) за 1867 год: 1369 человек (652 мужчин, 717 женщин), около 192 дворов в 57 населённых пунктах. Машинное чтение рукописи с проверкой по снимкам; перед использованием в родословной запись стоит сверить со снимком (номер кадра указан у каждой строки).",
+  "be": "Рыма-каталіцкая парафія Серафінскага касцёла Ігуменскага дэканата. Індэкс — спавядальны рэестр (спіс парафіян) за 1867 год: 1369 чалавек (652 мужчын, 717 жанчын), каля 192 двароў у 57 населеных пунктах. Машыннае чытанне рукапісу з праверкай па здымках; перад выкарыстаннем у радаводзе запіс варта зверыць са здымкам (нумар кадра пазначаны ў кожным радку).",
+  "en": "Roman Catholic parish of Sierafin, Ihumień deanery. The index is the 1867 confession register (list of parishioners): 1369 people (652 men, 717 women), about 192 households in 57 places. Machine reading of the manuscript checked against the photos; verify a record against its photo (frame number on every row) before using it in a family tree."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1867 год",
+  "be": "спіс парафіян за 1867 год",
+  "en": "list of parishioners for 1867"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "LVIA, ф. 694, оп. 1, д. 2260",
+   "years": "1867",
+   "records": "прихожане 1369 (м. 652, ж. 717); кадры 04751–04769",
+   "link": ""
+  }
+ ],
+ "lists": [
+  {
+   "year": "1867",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "local": true,
+   "csv": "data/parishes/sierafin-kasciol/prihozhane-1867.csv",
+   "placesCsv": "data/parishes/sierafin-kasciol/mesta-1867.csv"
+  }
+ ],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/sierafin-kasciol-1867-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/sierafin-kasciol-1867.xlsx"
+  },
+  {
+   "label": "CSV · 1867",
+   "href": "data/parishes/sierafin-kasciol/prihozhane-1867.csv"
+  }
+ ],
+ "alt": "Серафин Серафін Sierafin Serafin Серафины Серафинский костёл касцёл kościół прихожане исповедные ведомости",
+ "sostav": {
+  "kind": "list",
+  "sources": [
+   {
+    "year": "1867",
+    "ru": "Список прихожан Серафинского костёла 1867 г. (LVIA, ф. 694, оп. 1, д. 2260)",
+    "link": ""
+   }
+  ],
+  "note": {
+   "ru": "В столбце 1867 — число прихожан этого места в списке. «(?)» — сопоставление с нынешним местом не проверено; места без расстояния пока не найдены на карте — на их страницах можно предложить название и точку.",
+   "be": "У слупку 1867 — колькасць парафіян гэтага месца ў спісе. «(?)» — супастаўленне з цяперашнім месцам не праверана; месцы без адлегласці пакуль не знойдзены на мапе — на іх старонках можна прапанаваць назву і пункт.",
+   "en": "The 1867 column gives the number of parishioners of the place in the list. “(?)” — the match with today’s place is unverified; places without a distance are not yet located — you can suggest a name and location on their pages."
+  },
+  "places": [
+   {
+    "ru": "Сутин",
+    "be": "Сутын",
+    "en": "Sutyn",
+    "site": "sutyn",
+    "lat": 53.301281,
+    "lng": 28.231001,
+    "y1867": "228",
+    "asIs": "Суцинъ",
+    "km": 11.3
+   },
+   {
+    "ru": "Жуковка",
+    "be": "Жукаўка",
+    "en": "Žukaŭka",
+    "site": "zukauka",
+    "lat": 53.473184,
+    "lng": 28.552308,
+    "y1867": "83",
+    "asIs": "Жуковка",
+    "km": 17.4
+   },
+   {
+    "ru": "Селище",
+    "be": "Селішча",
+    "en": "Sielišča",
+    "site": "sielisca-sierafin",
+    "lat": 53.360657,
+    "lng": 28.369093,
+    "y1867": "74",
+    "asIs": "Селище",
+    "km": 0.0
+   },
+   {
+    "ru": "Орешковичи",
+    "be": "Арэшкавічы",
+    "en": "Areškavičy",
+    "site": "areskavicy",
+    "lat": 53.397072,
+    "lng": 28.368071,
+    "y1867": "70",
+    "asIs": "Орешковичи",
+    "km": 4.0
+   },
+   {
+    "ru": "Домброво",
+    "be": "Домброво",
+    "en": "Dombrovo",
+    "site": "dombrovo",
+    "y1867": "59",
+    "asIs": "Домброво",
+    "unsure": true
+   },
+   {
+    "ru": "Кричевец",
+    "be": "Крычэвец",
+    "en": "Kryčeviec",
+    "site": "kryceviec",
+    "lat": 53.482171,
+    "lng": 28.56254,
+    "y1867": "45",
+    "asIs": "Крицавец",
+    "km": 18.6
+   },
+   {
+    "ru": "Комарин",
+    "be": "Камарын",
+    "en": "Kamaryn",
+    "site": "kamaryn",
+    "lat": 53.330347,
+    "lng": 28.69999,
+    "y1867": "43",
+    "asIs": "Комарин",
+    "unsure": true,
+    "km": 22.2
+   },
+   {
+    "ru": "Мацеевичи, имение",
+    "be": "Мацеевічы",
+    "en": "Maciejevičy",
+    "site": "maciejevicy-sierafin",
+    "lat": 53.36454,
+    "lng": 28.197933,
+    "y1867": "43",
+    "asIs": "Мацеевичи (двор); Мацеевичи (деревня)",
+    "km": 11.3
+   },
+   {
+    "ru": "Новосёлки",
+    "be": "Навасёлкі",
+    "en": "Navasiołki",
+    "site": "navasiolki-sierafin",
+    "lat": 53.074703,
+    "lng": 28.03207,
+    "y1867": "41",
+    "asIs": "Новоселки",
+    "unsure": true,
+    "km": 38.9
+   },
+   {
+    "ru": "Омелище",
+    "be": "Амялішча",
+    "en": "Amiališča",
+    "site": "amialisca",
+    "y1867": "36",
+    "asIs": "Омелище"
+   },
+   {
+    "ru": "Великая Грава",
+    "be": "Вялікая Грава",
+    "en": "Vialikaja Hrava",
+    "site": "vialikaja-hrava",
+    "lat": 53.436295,
+    "lng": 28.582325,
+    "y1867": "34",
+    "asIs": "Грава Великая",
+    "km": 16.4
+   },
+   {
+    "ru": "Борок",
+    "be": "Барок",
+    "en": "Barok",
+    "site": "barok",
+    "y1867": "31",
+    "asIs": "Борок",
+    "unsure": true
+   },
+   {
+    "ru": "Оранна",
+    "be": "Оранна",
+    "en": "Oranna",
+    "site": "oranna",
+    "y1867": "31",
+    "asIs": "Оранна",
+    "unsure": true
+   },
+   {
+    "ru": "Церебуты",
+    "be": "Церабуты",
+    "en": "Cierabuty",
+    "site": "cierabuty-sierafin",
+    "lat": 53.391243,
+    "lng": 28.369093,
+    "y1867": "31",
+    "asIs": "Церебутово",
+    "unsure": true,
+    "km": 3.4
+   },
+   {
+    "ru": "Ведрище или Угодзичъ",
+    "be": "Ведрище или Угодзичъ",
+    "en": "Viedriščie ili Uhodzič",
+    "site": "viedriscie-ili-uhodzic",
+    "y1867": "30",
+    "asIs": "Ведрище или Угодзичъ",
+    "unsure": true
+   },
+   {
+    "ru": "Подосово",
+    "be": "Падосава",
+    "en": "Padosava",
+    "site": "padosava",
+    "y1867": "30",
+    "asIs": "Подосово",
+    "unsure": true
+   },
+   {
+    "ru": "Горки",
+    "be": "Горкі",
+    "en": "Horki",
+    "site": "horki-sierafin",
+    "lat": 53.040154,
+    "lng": 28.051252,
+    "y1867": "30",
+    "asIs": "Горка",
+    "km": 41.4
+   },
+   {
+    "ru": "Слободка Цельская",
+    "be": "Цэлеўская Слабада",
+    "en": "Celeŭskaja Słabada",
+    "site": "celeuskaja-slabada",
+    "y1867": "23",
+    "asIs": "Цельская"
+   },
+   {
+    "ru": "Протасевичи 2",
+    "be": "Пратасевічы 2",
+    "en": "Pratasievičy 2",
+    "site": "pratasievicy-2",
+    "lat": 53.290626,
+    "lng": 28.58869,
+    "y1867": "23",
+    "asIs": "Протасевичи",
+    "km": 16.5
+   },
+   {
+    "ru": "Цель",
+    "be": "Цэль",
+    "en": "Cel",
+    "site": "cel",
+    "lat": 53.396088,
+    "lng": 28.454299,
+    "y1867": "22",
+    "asIs": "Цель",
+    "km": 6.9
+   },
+   {
+    "ru": "Заболотье",
+    "be": "Забалоцце",
+    "en": "Zabałoccie",
+    "site": "zabaloccie-sierafin",
+    "lat": 53.300678,
+    "lng": 28.58824,
+    "y1867": "22",
+    "asIs": "Забалоцье",
+    "unsure": true,
+    "km": 16.0
+   },
+   {
+    "ru": "Анетов",
+    "be": "Анетов",
+    "en": "Anietov",
+    "site": "anietov",
+    "y1867": "20",
+    "asIs": "Анетов",
+    "unsure": true
+   },
+   {
+    "ru": "Лапичи",
+    "be": "Лапічы",
+    "en": "Łapičy",
+    "site": "lapicy",
+    "lat": 53.436227,
+    "lng": 28.543955,
+    "y1867": "20",
+    "asIs": "Лапичи",
+    "km": 14.3
+   },
+   {
+    "ru": "Березовка",
+    "be": "Бярозаўка",
+    "en": "Biarozaŭka",
+    "site": "biarozauka-sierafin",
+    "y1867": "19",
+    "asIs": "Березовка",
+    "unsure": true
+   },
+   {
+    "ru": "Гравка",
+    "be": "Граўка",
+    "en": "Hraŭka",
+    "site": "hrauka",
+    "y1867": "19",
+    "asIs": "Грава Малая"
+   },
+   {
+    "ru": "Жорновка",
+    "be": "Жорнаўка",
+    "en": "Žornaŭka",
+    "site": "zornauka-sierafin",
+    "lat": 53.455449,
+    "lng": 28.588428,
+    "y1867": "19",
+    "asIs": "Жорновки (двор); Жорновки (деревня)",
+    "km": 17.9
+   },
+   {
+    "ru": "Смык",
+    "be": "Смык",
+    "en": "Smyk",
+    "site": "smyk",
+    "y1867": "19",
+    "asIs": "Смык",
+    "unsure": true
+   },
+   {
+    "ru": "Слободка",
+    "be": "Слабодка",
+    "en": "Słabodka",
+    "site": "slabodka-sierafin",
+    "lat": 53.360657,
+    "lng": 28.343853,
+    "y1867": "18",
+    "asIs": "деревня",
+    "km": 1.7
+   },
+   {
+    "ru": "Усоха",
+    "be": "Усоха",
+    "en": "Usocha",
+    "site": "usocha",
+    "y1867": "16",
+    "asIs": "Усоха",
+    "unsure": true
+   },
+   {
+    "ru": "Подоресье",
+    "be": "Падарэссе",
+    "en": "Padaressie",
+    "site": "padaressie",
+    "lat": 53.140891,
+    "lng": 28.049964,
+    "y1867": "14",
+    "asIs": "Подоресье",
+    "km": 32.4
+   },
+   {
+    "ru": "Городень",
+    "be": "Гарадзень",
+    "en": "Haradzień",
+    "site": "haradzien",
+    "lat": 53.427166,
+    "lng": 28.319834,
+    "y1867": "12",
+    "asIs": "Двор",
+    "km": 8.1
+   },
+   {
+    "ru": "Вязье",
+    "be": "Вяззе",
+    "en": "Viazzie",
+    "site": "viazzie",
+    "lat": 53.364941,
+    "lng": 28.685348,
+    "y1867": "11",
+    "asIs": "Вязя",
+    "km": 21.0
+   },
+   {
+    "ru": "Жизмянка",
+    "be": "Жызмянка",
+    "en": "Žyzmianka",
+    "site": "zyzmianka",
+    "y1867": "11",
+    "asIs": "Жижлянка",
+    "unsure": true
+   },
+   {
+    "ru": "Дражно",
+    "be": "Дражна",
+    "en": "Dražna",
+    "site": "drazna",
+    "lat": 53.167137,
+    "lng": 28.12374,
+    "y1867": "11",
+    "asIs": "Дражно (фольварок); Дражно (село)",
+    "km": 27.0
+   },
+   {
+    "ru": "Колодезь Жадов",
+    "be": "Жадаў Калодзеж",
+    "en": "Žadaŭ Kałodziež",
+    "site": "zadau-kalodziez",
+    "y1867": "10",
+    "asIs": "Жабий Колодезь",
+    "unsure": true
+   },
+   {
+    "ru": "Буда",
+    "be": "Буда",
+    "en": "Buda",
+    "site": "buda-blon",
+    "lat": 53.459611,
+    "lng": 28.470668,
+    "y1867": "9",
+    "asIs": "Буда",
+    "unsure": true,
+    "km": 12.9
+   },
+   {
+    "ru": "Церебуты, имение",
+    "be": "Церабуты",
+    "en": "Cierabuty",
+    "site": "cierabuty",
+    "y1867": "9",
+    "asIs": "Церебуты"
+   },
+   {
+    "ru": "Захвойнище",
+    "be": "Захвойнище",
+    "en": "Zachvojniščie",
+    "site": "zachvojniscie",
+    "y1867": "9",
+    "asIs": "Захвойнище",
+    "unsure": true
+   },
+   {
+    "ru": "Березянка",
+    "be": "Бярэзянка",
+    "en": "Biarezianka",
+    "site": "biarezianka",
+    "y1867": "8",
+    "asIs": "Березянка",
+    "unsure": true
+   },
+   {
+    "ru": "Целянка",
+    "be": "Цалянка (Ручай)",
+    "en": "Calanka (Ručaj)",
+    "site": "calanka-rucaj",
+    "y1867": "8",
+    "asIs": "Целянка"
+   },
+   {
+    "ru": "Житин",
+    "be": "Жыцін",
+    "en": "Žycin",
+    "site": "zycin-sierafin",
+    "lat": 53.244586,
+    "lng": 28.172593,
+    "y1867": "8",
+    "asIs": "Жицин",
+    "km": 18.3
+   },
+   {
+    "ru": "Мойсеевичи",
+    "be": "Мойсеевічы",
+    "en": "Mojsiejevičy",
+    "site": "mojsiejevicy",
+    "lat": 53.214658,
+    "lng": 28.286635,
+    "y1867": "8",
+    "asIs": "Мойсевичи",
+    "km": 17.1
+   },
+   {
+    "ru": "Берлеж",
+    "be": "Бярлеж",
+    "en": "Biarlež",
+    "site": "biarlez",
+    "lat": 53.414322,
+    "lng": 28.31529,
+    "y1867": "7",
+    "asIs": "Берлежъ",
+    "km": 6.9
+   },
+   {
+    "ru": "Озерище",
+    "be": "Азярышча",
+    "en": "Aziaryšča",
+    "site": "aziarysca",
+    "lat": 53.409252,
+    "lng": 28.559164,
+    "y1867": "7",
+    "asIs": "Озерище",
+    "km": 13.7
+   },
+   {
+    "ru": "Затишье",
+    "be": "Затышша",
+    "en": "Zatyšša",
+    "site": "zatyssa",
+    "y1867": "7",
+    "asIs": "Новики или Зацише",
+    "unsure": true
+   },
+   {
+    "ru": "Кринка",
+    "be": "Крынка",
+    "en": "Krynka",
+    "site": "krynka",
+    "lat": 53.219744,
+    "lng": 28.386771,
+    "y1867": "6",
+    "asIs": "Кричка",
+    "km": 15.7
+   },
+   {
+    "ru": "Осиповичи",
+    "be": "Асіповічы",
+    "en": "Asipovičy",
+    "site": "asipovicy",
+    "lat": 53.308463,
+    "lng": 28.638207,
+    "y1867": "6",
+    "asIs": "Осиповичи",
+    "km": 18.8
+   },
+   {
+    "ru": "Каменка",
+    "be": "Каменка",
+    "en": "Kamienka",
+    "site": "kamienka",
+    "lat": 53.353561,
+    "lng": 28.2486,
+    "y1867": "5",
+    "asIs": "Каменка",
+    "km": 8.0
+   },
+   {
+    "ru": "Фотына",
+    "be": "Фатына",
+    "en": "Fatyna",
+    "site": "fatyna",
+    "y1867": "5",
+    "asIs": "Фатина"
+   },
+   {
+    "ru": "Мощище или Угломощи",
+    "be": "Мощище или Угломощи",
+    "en": "Moščiščie ili Uhłomošči",
+    "site": "mosciscie-ili-uhlomosci",
+    "y1867": "5",
+    "asIs": "Мощище или Угломощи",
+    "unsure": true
+   },
+   {
+    "ru": "Заровочье",
+    "be": "Заровачча",
+    "en": "Zarovačča",
+    "site": "zarovacca",
+    "y1867": "4",
+    "asIs": "Заровче"
+   },
+   {
+    "ru": "Щитковичи, имение",
+    "be": "Шчыткавічы",
+    "en": "Ščytkavičy",
+    "site": "scytkavicy",
+    "lat": 53.219519,
+    "lng": 27.988031,
+    "y1867": "4",
+    "asIs": "Щитковичи",
+    "km": 29.8
+   },
+   {
+    "ru": "Сорокомля",
+    "be": "Сарокамля",
+    "en": "Sarokamla",
+    "site": "sarokamla",
+    "y1867": "4",
+    "asIs": "Сырокомля"
+   },
+   {
+    "ru": "Христианополь",
+    "be": "Христианополь",
+    "en": "Christianopol",
+    "site": "christianopol",
+    "y1867": "2",
+    "asIs": "Христианополь",
+    "unsure": true
+   }
+  ]
+ }
+}

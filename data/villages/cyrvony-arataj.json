@@ -1,0 +1,23 @@
+{
+ "id": "cyrvony-arataj",
+ "name": {
+  "ru": "Чирвоный Аратый",
+  "be": "Чырвоны Аратай",
+  "en": "Čyrvony Arataj"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Чирвоный Аратый Чырвоны Аратай Čyrvony Arataj Боратичы Боратичы Двор",
+ "docs": [],
+ "lat": 53.64341,
+ "lng": 28.95747,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

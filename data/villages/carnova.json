@@ -1,0 +1,23 @@
+{
+ "id": "carnova",
+ "name": {
+  "ru": "Чернова",
+  "be": "Чарнова",
+  "en": "Čarnova"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Чернова Чарнова Čarnova Двор Чернова",
+ "docs": [],
+ "lat": 53.86082,
+ "lng": 28.33958,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

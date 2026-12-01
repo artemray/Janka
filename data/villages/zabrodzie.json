@@ -1,0 +1,23 @@
+{
+ "id": "zabrodzie",
+ "name": {
+  "ru": "Забродье",
+  "be": "Забродзе",
+  "en": "Zabrodzie"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Забродье Забродзе Zabrodzie Забродзец Забродзец Фольварк",
+ "docs": [],
+ "lat": 53.78443,
+ "lng": 29.26432,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

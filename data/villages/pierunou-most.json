@@ -1,0 +1,23 @@
+{
+ "id": "pierunou-most",
+ "name": {
+  "ru": "Перунов Мост",
+  "be": "Перуноў Мост",
+  "en": "Pierunoŭ Most"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Перунов Мост Перуноў Мост Pierunoŭ Most Околица Перунов Мост Околица Перциовы Мосты",
+ "docs": [],
+ "lat": 53.615601,
+ "lng": 28.607281,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

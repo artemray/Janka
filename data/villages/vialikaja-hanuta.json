@@ -1,0 +1,23 @@
+{
+ "id": "vialikaja-hanuta",
+ "name": {
+  "ru": "Великая Ганута",
+  "be": "Вялікая Ганута",
+  "en": "Vialikaja Hanuta"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Великая Ганута Вялікая Ганута Vialikaja Hanuta Ганута Ганута фольварк",
+ "docs": [],
+ "lat": 53.70718,
+ "lng": 28.74556,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

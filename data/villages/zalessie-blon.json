@@ -1,0 +1,23 @@
+{
+ "id": "zalessie-blon",
+ "name": {
+  "ru": "Залесье",
+  "be": "Залессе",
+  "en": "Zalessie"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Залесье Залессе Zalessie Застенок Залесье",
+ "docs": [],
+ "lat": 53.488616,
+ "lng": 28.399899,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

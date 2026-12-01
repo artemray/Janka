@@ -1,0 +1,23 @@
+{
+ "id": "hrynica",
+ "name": {
+  "ru": "Гриница",
+  "be": "Грыніца",
+  "en": "Hrynica"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Гриница Грыніца Hrynica Грыница Грыница Околица",
+ "docs": [],
+ "lat": 53.777266,
+ "lng": 28.877201,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

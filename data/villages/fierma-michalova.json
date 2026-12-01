@@ -1,0 +1,23 @@
+{
+ "id": "fierma-michalova",
+ "name": {
+  "ru": "Ферма Михалова",
+  "be": "Ферма Михалова",
+  "en": "Fierma Michałova"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Ферма Михалова Fierma Michałova Ферма Мишановка",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "smilavicy-cervien",
+ "name": {
+  "ru": "Смиловичи",
+  "be": "Смілавічы",
+  "en": "Smiłavičy"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Смиловичи Смілавічы Smiłavičy Местечко Смиловичи",
+ "docs": [],
+ "lat": 53.751787,
+ "lng": 28.009455,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

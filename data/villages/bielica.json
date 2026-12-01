@@ -1,0 +1,23 @@
+{
+ "id": "bielica",
+ "name": {
+  "ru": "Белица",
+  "be": "Беліца",
+  "en": "Bielica"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Белица Беліца Bielica Белица Фольварок",
+ "docs": [],
+ "lat": 53.95695,
+ "lng": 28.78538,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

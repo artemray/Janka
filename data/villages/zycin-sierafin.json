@@ -1,0 +1,23 @@
+{
+ "id": "zycin-sierafin",
+ "name": {
+  "ru": "Житин",
+  "be": "Жыцін",
+  "en": "Žycin"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Житин Жыцін Žycin Жицин Жицин Фольварок",
+ "docs": [],
+ "lat": 53.244586,
+ "lng": 28.172593,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "stary-dvor",
+ "name": {
+  "ru": "Старый Двор",
+  "be": "Стары Двор",
+  "en": "Stary Dvor"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Старый Двор Стары Двор Stary Dvor Пудицк Двор Пудицк",
+ "docs": [],
+ "lat": 53.641981,
+ "lng": 28.117599,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

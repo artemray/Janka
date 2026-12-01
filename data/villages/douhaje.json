@@ -1,0 +1,23 @@
+{
+ "id": "douhaje",
+ "name": {
+  "ru": "Долгое",
+  "be": "Доўгае",
+  "en": "Doŭhaje"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Долгое Доўгае Doŭhaje Долга Долга фольварк",
+ "docs": [],
+ "lat": 53.595082,
+ "lng": 29.689232,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

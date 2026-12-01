@@ -1,0 +1,23 @@
+{
+ "id": "miescina",
+ "name": {
+  "ru": "Местино",
+  "be": "Месціна",
+  "en": "Miescina"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Местино Месціна Miescina Мъсцинъ Мосцин Двор",
+ "docs": [],
+ "lat": 53.597141,
+ "lng": 28.97146,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "kaplancy",
+ "name": {
+  "ru": "Капланцы",
+  "be": "Капланцы",
+  "en": "Kapłancy"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Капланцы Kapłancy Капланцы Фольварк",
+ "docs": [],
+ "lat": 53.799605,
+ "lng": 29.091876,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

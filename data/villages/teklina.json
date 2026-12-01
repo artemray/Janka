@@ -1,0 +1,23 @@
+{
+ "id": "teklina",
+ "name": {
+  "ru": "Теклино",
+  "be": "Тэкліна",
+  "en": "Teklina"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Теклино Тэкліна Teklina Циоклин Циоклин Застенок",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

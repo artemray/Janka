@@ -1,0 +1,23 @@
+{
+ "id": "usonka",
+ "name": {
+  "ru": "Ушонка",
+  "be": "Ушонка",
+  "en": "Ušonka"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Ушонка Ušonka Урочище Угонка",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

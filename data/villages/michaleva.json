@@ -1,0 +1,23 @@
+{
+ "id": "michaleva",
+ "name": {
+  "ru": "Михалево",
+  "be": "Міхалева",
+  "en": "Michaleva"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Михалево Міхалева Michaleva Михалев Двор Михалев",
+ "docs": [],
+ "lat": 53.552117,
+ "lng": 28.22885,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "sovysi-dierievnia-zhursk",
+ "name": {
+  "ru": "Совыши Деревня Згурск",
+  "be": "Совыши Деревня Згурск",
+  "en": "Sovyši Dierievnia Zhursk"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Совыши Деревня Згурск Sovyši Dierievnia Zhursk Урочище Собчинин Деревня Дуринка",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

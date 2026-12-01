@@ -1,0 +1,23 @@
+{
+ "id": "spuscik",
+ "name": {
+  "ru": "Спустик",
+  "be": "Спусцік",
+  "en": "Spuscik"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Спустик Спусцік Spuscik Застенок Спутник",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

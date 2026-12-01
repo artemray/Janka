@@ -1,0 +1,23 @@
+{
+ "id": "zabiarezianka",
+ "name": {
+  "ru": "Заберезянка",
+  "be": "Забярэзянка",
+  "en": "Zabiarezianka"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Заберезянка Забярэзянка Zabiarezianka Забржезянка Урочище Задрищенка",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

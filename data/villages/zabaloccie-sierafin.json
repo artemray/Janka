@@ -1,0 +1,23 @@
+{
+ "id": "zabaloccie-sierafin",
+ "name": {
+  "ru": "Заболотье",
+  "be": "Забалоцце",
+  "en": "Zabałoccie"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Заболотье Забалоцце Zabałoccie Забалоцье Забалицье Деревня",
+ "docs": [],
+ "lat": 53.300678,
+ "lng": 28.58824,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

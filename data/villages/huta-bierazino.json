@@ -1,0 +1,23 @@
+{
+ "id": "huta-bierazino",
+ "name": {
+  "ru": "Гута",
+  "be": "Гута",
+  "en": "Huta"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Гута Huta Гута Фольварк",
+ "docs": [],
+ "lat": 53.76941,
+ "lng": 28.93112,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

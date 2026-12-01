@@ -1,0 +1,23 @@
+{
+ "id": "nalazy",
+ "name": {
+  "ru": "Налазы",
+  "be": "Налазы",
+  "en": "Nałazy"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Налазы Nałazy Налази Нилази Застенок",
+ "docs": [],
+ "lat": 53.658939,
+ "lng": 28.99678,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

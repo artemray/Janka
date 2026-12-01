@@ -1,0 +1,23 @@
+{
+ "id": "lubac",
+ "name": {
+  "ru": "Любач",
+  "be": "Любач",
+  "en": "Lubač"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Любач Lubač Любач Околица",
+ "docs": [],
+ "lat": 53.946464,
+ "lng": 28.851955,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "kaziennaja-viecina",
+ "name": {
+  "ru": "Казенная Вечина",
+  "be": "Казенная Вечина",
+  "en": "Kaziennaja Viečina"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Казенная Вечина Kaziennaja Viečina Фольварок Казенный Вчина",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

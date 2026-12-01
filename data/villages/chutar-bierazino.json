@@ -1,0 +1,23 @@
+{
+ "id": "chutar-bierazino",
+ "name": {
+  "ru": "Хутор",
+  "be": "Хутар",
+  "en": "Chutar"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Хутор Хутар Chutar Футор",
+ "docs": [],
+ "lat": 53.83335,
+ "lng": 29.34534,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "alesina",
+ "name": {
+  "ru": "Алесино",
+  "be": "Алесіна",
+  "en": "Alesina"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Алесино Алесіна Alesina Олесин Двор Слесин",
+ "docs": [],
+ "lat": 53.953339,
+ "lng": 28.23555,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

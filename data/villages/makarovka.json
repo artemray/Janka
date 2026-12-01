@@ -1,0 +1,23 @@
+{
+ "id": "makarovka",
+ "name": {
+  "ru": "Макаровка",
+  "be": "Макаровка",
+  "en": "Makarovka"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Макаровка Makarovka Макаровка Застенок",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

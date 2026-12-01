@@ -1,0 +1,23 @@
+{
+ "id": "zalezkava",
+ "name": {
+  "ru": "Железково",
+  "be": "Жалезкава",
+  "en": "Žalezkava"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Железково Жалезкава Žalezkava Залесково Залесково Застенок",
+ "docs": [],
+ "lat": 53.83043,
+ "lng": 28.74873,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

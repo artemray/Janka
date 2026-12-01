@@ -1,0 +1,23 @@
+{
+ "id": "puchavicy",
+ "name": {
+  "ru": "Пуховичи",
+  "be": "Пухавічы",
+  "en": "Puchavičy"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Пуховичи Пухавічы Puchavičy Двор Туховичи",
+ "docs": [],
+ "lat": 53.52838,
+ "lng": 28.252702,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

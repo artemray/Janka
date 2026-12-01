@@ -1,0 +1,23 @@
+{
+ "id": "krupka",
+ "name": {
+  "ru": "Крупка",
+  "be": "Крупка",
+  "en": "Krupka"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Крупка Krupka Леонполь Леополь Фольварк",
+ "docs": [],
+ "lat": 53.575896,
+ "lng": 28.915496,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

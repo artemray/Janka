@@ -1,0 +1,23 @@
+{
+ "id": "hanaratava",
+ "name": {
+  "ru": "Гоноратово",
+  "be": "Ганаратава",
+  "en": "Hanaratava"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Гоноратово Ганаратава Hanaratava Гоноратов Гоноратов Фольвар.",
+ "docs": [],
+ "lat": 53.624667,
+ "lng": 29.291085,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

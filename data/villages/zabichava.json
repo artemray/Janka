@@ -1,0 +1,23 @@
+{
+ "id": "zabichava",
+ "name": {
+  "ru": "Жабихово",
+  "be": "Жабіхава",
+  "en": "Žabichava"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Жабихово Жабіхава Žabichava Жабихов Жабихов Околица",
+ "docs": [],
+ "lat": 53.77129,
+ "lng": 28.85525,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "padziejevicy",
+ "name": {
+  "ru": "Падеевичи",
+  "be": "Падзеевічы",
+  "en": "Padziejevičy"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Падеевичи Падзеевічы Padziejevičy Падзевичъ Падзевиче фольварк",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

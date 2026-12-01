@@ -1,0 +1,23 @@
+{
+ "id": "podlsok",
+ "name": {
+  "ru": "Подлъсокъ",
+  "be": "Подлъсокъ",
+  "en": "Podłsok"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Подлъсокъ Podłsok Урочище Подлесок",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

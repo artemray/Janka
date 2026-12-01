@@ -1,0 +1,23 @@
+{
+ "id": "hrodna",
+ "name": {
+  "ru": "Гродно",
+  "be": "Гродна",
+  "en": "Hrodna"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Гродно Гродна Hrodna Градно Градно Деревня",
+ "docs": [],
+ "lat": 53.93892,
+ "lng": 28.6496,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

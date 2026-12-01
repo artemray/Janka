@@ -1,0 +1,23 @@
+{
+ "id": "ruzanpol",
+ "name": {
+  "ru": "Ружанполь",
+  "be": "Ружанполь",
+  "en": "Ružanpol"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Ружанполь Ružanpol Ружамполь Двор Ружамполь",
+ "docs": [],
+ "lat": 53.563983,
+ "lng": 28.149483,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

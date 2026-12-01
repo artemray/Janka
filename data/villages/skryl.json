@@ -1,0 +1,23 @@
+{
+ "id": "skryl",
+ "name": {
+  "ru": "Скрыль",
+  "be": "Скрыль",
+  "en": "Skryl"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Скрыль Skryl Двор Скрыль",
+ "docs": [],
+ "lat": 53.518192,
+ "lng": 27.946096,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

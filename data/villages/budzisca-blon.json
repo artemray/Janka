@@ -1,0 +1,23 @@
+{
+ "id": "budzisca-blon",
+ "name": {
+  "ru": "Будище",
+  "be": "Будзішча",
+  "en": "Budzišča"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Будище Будзішча Budzišča Станцы Будзище Станицы Будзище",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

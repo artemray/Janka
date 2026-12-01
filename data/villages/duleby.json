@@ -1,0 +1,23 @@
+{
+ "id": "duleby",
+ "name": {
+  "ru": "Дулебы",
+  "be": "Дулебы",
+  "en": "Duleby"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Дулебы Duleby Дулебы Деревня",
+ "docs": [],
+ "lat": 53.754565,
+ "lng": 29.323173,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

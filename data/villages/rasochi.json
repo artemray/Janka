@@ -1,0 +1,23 @@
+{
+ "id": "rasochi",
+ "name": {
+  "ru": "Россохи",
+  "be": "Расохі",
+  "en": "Rasochi"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Россохи Расохі Rasochi Райсохи Урочище Райсохи",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

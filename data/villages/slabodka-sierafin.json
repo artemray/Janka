@@ -1,0 +1,23 @@
+{
+ "id": "slabodka-sierafin",
+ "name": {
+  "ru": "Слободка",
+  "be": "Слабодка",
+  "en": "Słabodka"
+ },
+ "kind": {
+  "ru": "слобода",
+  "be": "слабада",
+  "en": "sloboda"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Слободка Слабодка Słabodka деревня Слободка деревня",
+ "docs": [],
+ "lat": 53.360657,
+ "lng": 28.343853,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "viesialova",
+ "name": {
+  "ru": "Веселово",
+  "be": "Весялова",
+  "en": "Viesiałova"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Веселово Весялова Viesiałova Весолово Околица Весолово Околица Веселово",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

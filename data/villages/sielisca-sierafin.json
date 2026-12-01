@@ -1,0 +1,23 @@
+{
+ "id": "sielisca-sierafin",
+ "name": {
+  "ru": "Селище",
+  "be": "Селішча",
+  "en": "Sielišča"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Селище Селішча Sielišča Селище застенок",
+ "docs": [],
+ "lat": 53.360657,
+ "lng": 28.369093,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

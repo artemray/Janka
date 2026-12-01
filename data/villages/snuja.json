@@ -1,0 +1,23 @@
+{
+ "id": "snuja",
+ "name": {
+  "ru": "Снуя",
+  "be": "Снуя",
+  "en": "Snuja"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Снуя Snuja Спуя Застенок",
+ "docs": [],
+ "lat": 54.033122,
+ "lng": 28.848148,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

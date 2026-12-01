@@ -1,0 +1,23 @@
+{
+ "id": "pisanka",
+ "name": {
+  "ru": "Писанка",
+  "be": "Пісанка",
+  "en": "Pisanka"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Писанка Пісанка Pisanka Урочище Писанка",
+ "docs": [],
+ "lat": 53.838133,
+ "lng": 28.160367,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,1192 @@
+{
+ "id": "cervien-kasciol",
+ "name": {
+  "ru": "Червень (Игумен)",
+  "be": "Чэрвень (Ігумен)",
+  "en": "Červień (Ihumień)"
+ },
+ "church": {
+  "ru": "Римско-католический приходской костёл · Игуменский деканат",
+  "be": "Рыма-каталіцкі парафіяльны касцёл · Ігуменскі дэканат",
+  "en": "Roman Catholic parish church · Ihumień deanery"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход Игуменского костёла Игуменского деканата. Индекс — исповедная ведомость (список прихожан) за 1867 год: 2412 человек (1115 мужчин, 1297 женщин), около 393 дворов в 117 населённых пунктах. Настоятелем прихода был ксендз Доминик Лавцевич, викарием — Станислав Лемницкий. Машинное чтение рукописи с проверкой по снимкам; перед использованием в родословной запись стоит сверить со снимком (номер кадра указан у каждой строки).",
+  "be": "Рыма-каталіцкая парафія Ігуменскага касцёла Ігуменскага дэканата. Індэкс — спавядальны рэестр (спіс парафіян) за 1867 год: 2412 чалавек (1115 мужчын, 1297 жанчын), каля 393 двароў у 117 населеных пунктах. Пробашчам парафіі быў ксёндз Дамінік Лаўцэвіч, вікарыем — Станіслаў Лемніцкі. Машыннае чытанне рукапісу з праверкай па здымках; перад выкарыстаннем у радаводзе запіс варта зверыць са здымкам (нумар кадра пазначаны ў кожным радку).",
+  "en": "Roman Catholic parish of Ihumień, Ihumień deanery. The index is the 1867 confession register (list of parishioners): 2412 people (1115 men, 1297 women), about 393 households in 117 places. The parish priest was Fr. Dominik Ławcewicz, the vicar Stanisław Lemnicki. Machine reading of the manuscript checked against the photos; verify a record against its photo (frame number on every row) before using it in a family tree."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1867 год",
+  "be": "спіс парафіян за 1867 год",
+  "en": "list of parishioners for 1867"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "LVIA, ф. 694, оп. 1, д. 2260",
+   "years": "1867",
+   "records": "прихожане 2412 (м. 1115, ж. 1297); кадры 04625–04668",
+   "link": ""
+  }
+ ],
+ "lists": [
+  {
+   "year": "1867",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "local": true,
+   "csv": "data/parishes/cervien-kasciol/prihozhane-1867.csv",
+   "placesCsv": "data/parishes/cervien-kasciol/mesta-1867.csv"
+  }
+ ],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/cervien-kasciol-1867-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/cervien-kasciol-1867.xlsx"
+  },
+  {
+   "label": "CSV · 1867",
+   "href": "data/parishes/cervien-kasciol/prihozhane-1867.csv"
+  }
+ ],
+ "alt": "Червень Чэрвень Červień Czerwień Игумен Ігумен Ihumień Ihumen Igumen костёл касцёл kościół прихожане исповедные ведомости",
+ "sostav": {
+  "kind": "list",
+  "sources": [
+   {
+    "year": "1867",
+    "ru": "Список прихожан Игуменского костёла 1867 г. (LVIA, ф. 694, оп. 1, д. 2260)",
+    "link": ""
+   }
+  ],
+  "note": {
+   "ru": "В столбце 1867 — число прихожан этого места в списке. «(?)» — сопоставление с нынешним местом не проверено; места без расстояния пока не найдены на карте — на их страницах можно предложить название и точку.",
+   "be": "У слупку 1867 — колькасць парафіян гэтага месца ў спісе. «(?)» — супастаўленне з цяперашнім месцам не праверана; месцы без адлегласці пакуль не знойдзены на мапе — на іх старонках можна прапанаваць назву і пункт.",
+   "en": "The 1867 column gives the number of parishioners of the place in the list. “(?)” — the match with today’s place is unverified; places without a distance are not yet located — you can suggest a name and location on their pages."
+  },
+  "places": [
+   {
+    "ru": "Червень",
+    "be": "Чэрвень",
+    "en": "Červień",
+    "site": "cervien",
+    "lat": 53.714182,
+    "lng": 28.418141,
+    "y1867": "358",
+    "asIs": "Игумен; Плебания",
+    "km": 0.0
+   },
+   {
+    "ru": "Смиловичи",
+    "be": "Смілавічы",
+    "en": "Smiłavičy",
+    "site": "smilavicy-cervien",
+    "lat": 53.751787,
+    "lng": 28.009455,
+    "y1867": "344",
+    "asIs": "Смиловичи (двор); Смиловичи (местечко)",
+    "km": 27.1
+   },
+   {
+    "ru": "Заречье или Смиловичский Береньск",
+    "be": "Заречье или Смиловичский Береньск",
+    "en": "Zariečje ili Smiłovičskij Bierieńsk",
+    "site": "zariecje-ili-smilovicskij-bieriensk",
+    "y1867": "109",
+    "asIs": "Заречье или Смиловичский Береньск",
+    "unsure": true
+   },
+   {
+    "ru": "Усолъ",
+    "be": "Усолъ",
+    "en": "Usoł",
+    "site": "usol",
+    "y1867": "94",
+    "asIs": "Усолъ",
+    "unsure": true
+   },
+   {
+    "ru": "Ляды",
+    "be": "Ляды",
+    "en": "Lady",
+    "site": "lady",
+    "lat": 53.77747,
+    "lng": 28.08681,
+    "y1867": "60",
+    "asIs": "Ляды (двор); Ляды (местечко); Ляды (деревня)",
+    "km": 22.8
+   },
+   {
+    "ru": "Подлипье",
+    "be": "Падліпе",
+    "en": "Padlipie",
+    "site": "padlipie",
+    "lat": 53.93489,
+    "lng": 28.34498,
+    "y1867": "59",
+    "asIs": "Подлипье",
+    "km": 25.0
+   },
+   {
+    "ru": "Вишенька",
+    "be": "Вішанька",
+    "en": "Višańka",
+    "site": "visanka",
+    "lat": 53.832585,
+    "lng": 28.453816,
+    "y1867": "55",
+    "asIs": "Вишеньки",
+    "km": 13.3
+   },
+   {
+    "ru": "Лучное",
+    "be": "Лучнае",
+    "en": "Łučnaje",
+    "site": "lucnaje",
+    "lat": 53.642666,
+    "lng": 28.415592,
+    "y1867": "55",
+    "asIs": "Лучно",
+    "km": 7.9
+   },
+   {
+    "ru": "Ивники",
+    "be": "Ивники",
+    "en": "Ivniki",
+    "site": "ivniki",
+    "y1867": "49",
+    "asIs": "Ивники",
+    "unsure": true
+   },
+   {
+    "ru": "Яворовщина",
+    "be": "Яварошчына",
+    "en": "Javaroščyna",
+    "site": "javaroscyna",
+    "lat": 53.932232,
+    "lng": 28.08869,
+    "y1867": "47",
+    "asIs": "Иваровщина",
+    "unsure": true,
+    "km": 32.4
+   },
+   {
+    "ru": "Солдатская",
+    "be": "Солдатская",
+    "en": "Sołdatskaja",
+    "site": "soldatskaja",
+    "y1867": "37",
+    "asIs": "Солдатская",
+    "unsure": true
+   },
+   {
+    "ru": "Новинки",
+    "be": "Навінкі",
+    "en": "Navinki",
+    "site": "navinki",
+    "y1867": "33",
+    "asIs": "Новинка"
+   },
+   {
+    "ru": "Перунов Мост",
+    "be": "Перуноў Мост",
+    "en": "Pierunoŭ Most",
+    "site": "pierunou-most",
+    "lat": 53.615601,
+    "lng": 28.607281,
+    "y1867": "31",
+    "asIs": "Перунов Мост(?)",
+    "unsure": true,
+    "km": 16.6
+   },
+   {
+    "ru": "Волевачи",
+    "be": "Валевачы",
+    "en": "Valevačy",
+    "site": "valevacy",
+    "lat": 53.757114,
+    "lng": 28.152398,
+    "y1867": "31",
+    "asIs": "Волевачи",
+    "km": 18.1
+   },
+   {
+    "ru": "Межница",
+    "be": "Межніца",
+    "en": "Miežnica",
+    "site": "mieznica",
+    "lat": 53.79001,
+    "lng": 28.55278,
+    "y1867": "30",
+    "asIs": "Межницо(?)",
+    "unsure": true,
+    "km": 12.2
+   },
+   {
+    "ru": "Дерть",
+    "be": "Дзерць",
+    "en": "Dzierć",
+    "site": "dzierc",
+    "lat": 53.65654,
+    "lng": 28.46094,
+    "y1867": "30",
+    "asIs": "Дзерць",
+    "km": 7.0
+   },
+   {
+    "ru": "Кутень",
+    "be": "Кутэнь",
+    "en": "Kuteń",
+    "site": "kuten",
+    "y1867": "30",
+    "asIs": "Куцень"
+   },
+   {
+    "ru": "Студёнка",
+    "be": "Студзёнка",
+    "en": "Studzionka",
+    "site": "studzionka",
+    "lat": 53.973422,
+    "lng": 28.245356,
+    "y1867": "28",
+    "asIs": "Стюдионка",
+    "unsure": true,
+    "km": 30.9
+   },
+   {
+    "ru": "Слобода",
+    "be": "Слабада",
+    "en": "Słabada",
+    "site": "slabada-cervien",
+    "lat": 53.975382,
+    "lng": 28.107618,
+    "y1867": "27",
+    "asIs": "Черницкая Слобода (фольварок); Черницкая Слобода (деревня)",
+    "unsure": true,
+    "km": 35.4
+   },
+   {
+    "ru": "Алесино",
+    "be": "Алесіна",
+    "en": "Alesina",
+    "site": "alesina",
+    "lat": 53.953339,
+    "lng": 28.23555,
+    "y1867": "27",
+    "asIs": "Олесин",
+    "km": 29.1
+   },
+   {
+    "ru": "Дворище",
+    "be": "Дворище",
+    "en": "Dvoriščie",
+    "site": "dvoriscie",
+    "y1867": "27",
+    "asIs": "Дворище",
+    "unsure": true
+   },
+   {
+    "ru": "Домовицк",
+    "be": "Дамавіцк",
+    "en": "Damavick",
+    "site": "damavick",
+    "lat": 53.81824,
+    "lng": 28.49897,
+    "y1867": "25",
+    "asIs": "Домовицк (деревня); Домовицк (двор)",
+    "km": 12.7
+   },
+   {
+    "ru": "Рудня Островитая",
+    "be": "Рудня Астравітая",
+    "en": "Rudnia Astravitaja",
+    "site": "rudnia-astravitaja",
+    "lat": 53.73001,
+    "lng": 28.27143,
+    "y1867": "22",
+    "asIs": "Рудня Островитов(?); Пропущенивазок Двора Рудни",
+    "unsure": true,
+    "km": 9.8
+   },
+   {
+    "ru": "Проснище",
+    "be": "Праснішча",
+    "en": "Prasnišča",
+    "site": "prasnisca",
+    "lat": 53.620633,
+    "lng": 28.446517,
+    "y1867": "22",
+    "asIs": "Праснище",
+    "unsure": true,
+    "km": 10.6
+   },
+   {
+    "ru": "Чёрный Брод",
+    "be": "Чорны Брод",
+    "en": "Čorny Brod",
+    "site": "corny-brod",
+    "lat": 53.62693,
+    "lng": 28.52738,
+    "y1867": "22",
+    "asIs": "Черный Брод",
+    "unsure": true,
+    "km": 12.1
+   },
+   {
+    "ru": "Пекалин",
+    "be": "Пекалін",
+    "en": "Piekalin",
+    "site": "piekalin",
+    "lat": 53.907541,
+    "lng": 28.123059,
+    "y1867": "22",
+    "asIs": "Пекалин (двор); Пекалин (застенок)",
+    "unsure": true,
+    "km": 28.9
+   },
+   {
+    "ru": "Дубники",
+    "be": "Дубнікі",
+    "en": "Dubniki",
+    "site": "dubniki",
+    "lat": 53.987812,
+    "lng": 28.457073,
+    "y1867": "22",
+    "asIs": "Дубники",
+    "km": 30.5
+   },
+   {
+    "ru": "Ясная Поляна",
+    "be": "Ясная Паляна",
+    "en": "Jasnaja Palana",
+    "site": "jasnaja-palana",
+    "lat": 53.5786,
+    "lng": 28.44429,
+    "y1867": "21",
+    "asIs": "Сущин",
+    "unsure": true,
+    "km": 15.1
+   },
+   {
+    "ru": "Доброводка",
+    "be": "Дабраводка",
+    "en": "Dabravodka",
+    "site": "dabravodka",
+    "lat": 53.939711,
+    "lng": 28.288358,
+    "y1867": "21",
+    "asIs": "Доброводка",
+    "km": 26.4
+   },
+   {
+    "ru": "Осовино",
+    "be": "Асовіна",
+    "en": "Asovina",
+    "site": "asovina",
+    "y1867": "20",
+    "asIs": "Осовина"
+   },
+   {
+    "ru": "Хочин",
+    "be": "Хочын",
+    "en": "Chočyn",
+    "site": "chocyn",
+    "lat": 53.636129,
+    "lng": 28.142193,
+    "y1867": "18",
+    "asIs": "Укочь",
+    "unsure": true,
+    "km": 20.1
+   },
+   {
+    "ru": "Войнилово",
+    "be": "Вайнілава",
+    "en": "Vajniłava",
+    "site": "vajnilava",
+    "lat": 53.763323,
+    "lng": 28.348493,
+    "y1867": "16",
+    "asIs": "Войнилово",
+    "km": 7.1
+   },
+   {
+    "ru": "Казинец",
+    "be": "Казінец",
+    "en": "Kaziniec",
+    "site": "kaziniec",
+    "y1867": "16",
+    "asIs": "Козинец"
+   },
+   {
+    "ru": "Белолужье",
+    "be": "Белалужжа",
+    "en": "Biełałužža",
+    "site": "bielaluzza",
+    "y1867": "16",
+    "asIs": "Белая Лужа"
+   },
+   {
+    "ru": "Шабуни",
+    "be": "Шабуні",
+    "en": "Šabuni",
+    "site": "sabuni",
+    "lat": 53.918072,
+    "lng": 28.18268,
+    "y1867": "15",
+    "asIs": "Шабуни",
+    "km": 27.4
+   },
+   {
+    "ru": "Верх-Черница",
+    "be": "Верх-Чарніца",
+    "en": "Vierch-Čarnica",
+    "site": "vierch-carnica",
+    "y1867": "14",
+    "asIs": "Верх-Черница",
+    "unsure": true
+   },
+   {
+    "ru": "Кленник",
+    "be": "Кленник",
+    "en": "Klennik",
+    "site": "klennik",
+    "y1867": "14",
+    "asIs": "Кленник",
+    "unsure": true
+   },
+   {
+    "ru": "Забод",
+    "be": "Забод",
+    "en": "Zabod",
+    "site": "zabod",
+    "lat": 53.64152,
+    "lng": 28.55064,
+    "y1867": "13",
+    "asIs": "Домброва",
+    "unsure": true,
+    "km": 11.9
+   },
+   {
+    "ru": "Курганье",
+    "be": "Курган'е",
+    "en": "Kurhanje",
+    "site": "kurhanje",
+    "lat": 53.941504,
+    "lng": 28.355013,
+    "y1867": "13",
+    "asIs": "Курганье",
+    "unsure": true,
+    "km": 25.6
+   },
+   {
+    "ru": "Совыши Деревня Згурск",
+    "be": "Совыши Деревня Згурск",
+    "en": "Sovyši Dierievnia Zhursk",
+    "site": "sovysi-dierievnia-zhursk",
+    "y1867": "13",
+    "asIs": "Совыши Деревня Згурск",
+    "unsure": true
+   },
+   {
+    "ru": "Натальевск",
+    "be": "Натальеўск",
+    "en": "Nataljeŭsk",
+    "site": "nataljeusk",
+    "lat": 53.72924,
+    "lng": 28.43408,
+    "y1867": "12",
+    "asIs": "Натальевск",
+    "km": 2.0
+   },
+   {
+    "ru": "Чарнечов",
+    "be": "Чарнечов",
+    "en": "Čarniečov",
+    "site": "carniecov",
+    "y1867": "12",
+    "asIs": "Чарнечов",
+    "unsure": true
+   },
+   {
+    "ru": "Онуфринов",
+    "be": "Онуфринов",
+    "en": "Onufrinov",
+    "site": "onufrinov",
+    "y1867": "12",
+    "asIs": "Онуфринов",
+    "unsure": true
+   },
+   {
+    "ru": "Купалки",
+    "be": "Купалкі",
+    "en": "Kupałki",
+    "site": "kupalki",
+    "y1867": "12",
+    "asIs": "Купалки",
+    "unsure": true
+   },
+   {
+    "ru": "Чесловое",
+    "be": "Чаславое",
+    "en": "Časłavoje",
+    "site": "caslavoje",
+    "lat": 53.667655,
+    "lng": 28.121506,
+    "y1867": "12",
+    "asIs": "Станево",
+    "unsure": true,
+    "km": 20.2
+   },
+   {
+    "ru": "Павлов или Нетовка",
+    "be": "Павлов или Нетовка",
+    "en": "Pavłov ili Nietovka",
+    "site": "pavlov-ili-nietovka",
+    "y1867": "12",
+    "asIs": "Павлов или Нетовка",
+    "unsure": true
+   },
+   {
+    "ru": "Попова Гряда",
+    "be": "Папова Града",
+    "en": "Papova Hrada",
+    "site": "papova-hrada",
+    "lat": 53.585217,
+    "lng": 28.603717,
+    "y1867": "11",
+    "asIs": "Попова Гряда(?)",
+    "unsure": true,
+    "km": 18.8
+   },
+   {
+    "ru": "Ореховка",
+    "be": "Арэхаўка",
+    "en": "Arechaŭka",
+    "site": "arechauka",
+    "lat": 53.59019,
+    "lng": 28.51896,
+    "y1867": "11",
+    "asIs": "Ореховка(?)",
+    "unsure": true,
+    "km": 15.3
+   },
+   {
+    "ru": "Верхи",
+    "be": "Верхи",
+    "en": "Vierchi",
+    "site": "vierchi",
+    "y1867": "11",
+    "asIs": "Верхи",
+    "unsure": true
+   },
+   {
+    "ru": "Завязок",
+    "be": "Завязак",
+    "en": "Zaviazak",
+    "site": "zaviazak",
+    "lat": 53.987467,
+    "lng": 28.2012,
+    "y1867": "11",
+    "asIs": "Завязок",
+    "km": 33.5
+   },
+   {
+    "ru": "Шипяны",
+    "be": "Шыпяны",
+    "en": "Šypiany",
+    "site": "sypiany",
+    "lat": 53.96133,
+    "lng": 28.29031,
+    "y1867": "11",
+    "asIs": "Шипьяны",
+    "km": 28.7
+   },
+   {
+    "ru": "Подостровье",
+    "be": "Подостровье",
+    "en": "Podostrovje",
+    "site": "podostrovje",
+    "y1867": "11",
+    "asIs": "Подостровье",
+    "unsure": true
+   },
+   {
+    "ru": "Овсища",
+    "be": "Овсища",
+    "en": "Ovsišča",
+    "site": "ovsisca",
+    "y1867": "10",
+    "asIs": "Овсища",
+    "unsure": true
+   },
+   {
+    "ru": "Буда",
+    "be": "Буда",
+    "en": "Buda",
+    "site": "buda-cervien",
+    "lat": 53.75911,
+    "lng": 28.2486,
+    "y1867": "10",
+    "asIs": "Буда",
+    "km": 12.2
+   },
+   {
+    "ru": "Ниветер",
+    "be": "Ниветер",
+    "en": "Nivietier",
+    "site": "nivietier",
+    "y1867": "10",
+    "asIs": "Ниветер",
+    "unsure": true
+   },
+   {
+    "ru": "Фёдоровск",
+    "be": "Фёдараўск",
+    "en": "Fiodaraŭsk",
+    "site": "fiodarausk",
+    "lat": 53.72915,
+    "lng": 28.46781,
+    "y1867": "10",
+    "asIs": "Федоровск",
+    "km": 3.7
+   },
+   {
+    "ru": "Веселово",
+    "be": "Весялова",
+    "en": "Viesiałova",
+    "site": "viesialova",
+    "y1867": "10",
+    "asIs": "Весолово(?)",
+    "unsure": true
+   },
+   {
+    "ru": "Залочижа",
+    "be": "Залачыжа",
+    "en": "Załačyža",
+    "site": "zalacyza",
+    "y1867": "10",
+    "asIs": "Залочижа",
+    "unsure": true
+   },
+   {
+    "ru": "Казенная Вечина",
+    "be": "Казенная Вечина",
+    "en": "Kaziennaja Viečina",
+    "site": "kaziennaja-viecina",
+    "y1867": "10",
+    "asIs": "Казенная Вечина",
+    "unsure": true
+   },
+   {
+    "ru": "Черница",
+    "be": "Чарніца",
+    "en": "Čarnica",
+    "site": "carnica",
+    "lat": 53.99952,
+    "lng": 28.12852,
+    "y1867": "10",
+    "asIs": "Черница",
+    "km": 36.9
+   },
+   {
+    "ru": "Замостье",
+    "be": "Замостье",
+    "en": "Zamostje",
+    "site": "zamostje",
+    "y1867": "10",
+    "asIs": "Замостье",
+    "unsure": true
+   },
+   {
+    "ru": "Гребионка",
+    "be": "Гребионка",
+    "en": "Hriebionka",
+    "site": "hriebionka",
+    "y1867": "10",
+    "asIs": "Гребионка",
+    "unsure": true
+   },
+   {
+    "ru": "Прудок",
+    "be": "Прудок",
+    "en": "Prudok",
+    "site": "prudok",
+    "lat": 53.761984,
+    "lng": 28.620105,
+    "y1867": "9",
+    "asIs": "Прудок",
+    "unsure": true,
+    "km": 14.3
+   },
+   {
+    "ru": "Кривополье",
+    "be": "Крывапалле",
+    "en": "Kryvapałle",
+    "site": "kryvapalle",
+    "lat": 53.751209,
+    "lng": 28.20316,
+    "y1867": "9",
+    "asIs": "Кривое Поле",
+    "km": 14.7
+   },
+   {
+    "ru": "Ферма Михалова",
+    "be": "Ферма Михалова",
+    "en": "Fierma Michałova",
+    "site": "fierma-michalova",
+    "y1867": "9",
+    "asIs": "Ферма Михалова",
+    "unsure": true
+   },
+   {
+    "ru": "Перетоки",
+    "be": "Перацокі",
+    "en": "Pieracoki",
+    "site": "pieracoki",
+    "lat": 53.8495,
+    "lng": 28.1347,
+    "y1867": "9",
+    "asIs": "Перетоки",
+    "km": 23.9
+   },
+   {
+    "ru": "Чернова",
+    "be": "Чарнова",
+    "en": "Čarnova",
+    "site": "carnova",
+    "lat": 53.86082,
+    "lng": 28.33958,
+    "y1867": "9",
+    "asIs": "Чернова",
+    "km": 17.1
+   },
+   {
+    "ru": "Ферма",
+    "be": "Ферма",
+    "en": "Fierma",
+    "site": "fierma",
+    "y1867": "9",
+    "asIs": "Ферма Езуполе или Ляды",
+    "unsure": true
+   },
+   {
+    "ru": "Горелица",
+    "be": "Горелица",
+    "en": "Horielica",
+    "site": "horielica",
+    "y1867": "8",
+    "asIs": "Горелица",
+    "unsure": true
+   },
+   {
+    "ru": "Забродзье",
+    "be": "Забродзье",
+    "en": "Zabrodźje",
+    "site": "zabrodzje",
+    "y1867": "8",
+    "asIs": "Забродзье",
+    "unsure": true
+   },
+   {
+    "ru": "Ачижа",
+    "be": "Ачыжа",
+    "en": "Ačyža",
+    "site": "acyza",
+    "lat": 53.60684,
+    "lng": 28.51536,
+    "y1867": "8",
+    "asIs": "Очижа",
+    "km": 13.5
+   },
+   {
+    "ru": "Грива",
+    "be": "Грыва",
+    "en": "Hryva",
+    "site": "hryva",
+    "lat": 53.802806,
+    "lng": 28.097902,
+    "y1867": "8",
+    "asIs": "Грыва",
+    "unsure": true,
+    "km": 23.2
+   },
+   {
+    "ru": "Подроссохи",
+    "be": "Падрасохі",
+    "en": "Padrasochi",
+    "site": "padrasochi",
+    "y1867": "8",
+    "asIs": "Подрасохи",
+    "unsure": true
+   },
+   {
+    "ru": "Писанка",
+    "be": "Пісанка",
+    "en": "Pisanka",
+    "site": "pisanka",
+    "lat": 53.838133,
+    "lng": 28.160367,
+    "y1867": "8",
+    "asIs": "Писанка",
+    "km": 21.8
+   },
+   {
+    "ru": "Поциголо",
+    "be": "Поциголо",
+    "en": "Pocihoło",
+    "site": "pociholo",
+    "y1867": "8",
+    "asIs": "Поциголо",
+    "unsure": true
+   },
+   {
+    "ru": "Вересовка",
+    "be": "Верасоўка",
+    "en": "Vierasoŭka",
+    "site": "vierasouka",
+    "y1867": "7",
+    "asIs": "Вересовка"
+   },
+   {
+    "ru": "Загорье",
+    "be": "Загор'е",
+    "en": "Zahorje",
+    "site": "zahorje",
+    "lat": 53.763351,
+    "lng": 27.936516,
+    "y1867": "7",
+    "asIs": "Загорье",
+    "km": 32.1
+   },
+   {
+    "ru": "Иваничи",
+    "be": "Іванічы",
+    "en": "Ivaničy",
+    "site": "ivanicy",
+    "lat": 53.663177,
+    "lng": 28.332249,
+    "y1867": "7",
+    "asIs": "Иваничи",
+    "km": 8.0
+   },
+   {
+    "ru": "Корзуны",
+    "be": "Карзуны",
+    "en": "Karzuny",
+    "site": "karzuny",
+    "lat": 53.75439,
+    "lng": 27.98166,
+    "y1867": "7",
+    "asIs": "Корзуны",
+    "km": 29.0
+   },
+   {
+    "ru": "Старина",
+    "be": "Старина",
+    "en": "Starina",
+    "site": "starina",
+    "y1867": "7",
+    "asIs": "Старина",
+    "unsure": true
+   },
+   {
+    "ru": "Верхмень",
+    "be": "Верхмень",
+    "en": "Vierchmień",
+    "site": "vierchmien",
+    "lat": 53.940418,
+    "lng": 28.239227,
+    "y1867": "7",
+    "asIs": "Верхмень",
+    "unsure": true,
+    "km": 27.7
+   },
+   {
+    "ru": "Пальчик",
+    "be": "Пальчык",
+    "en": "Palčyk",
+    "site": "palcyk",
+    "lat": 53.65353,
+    "lng": 28.422581,
+    "y1867": "6",
+    "asIs": "Пальчик",
+    "km": 6.7
+   },
+   {
+    "ru": "Горча",
+    "be": "Горча",
+    "en": "Horča",
+    "site": "horca",
+    "y1867": "6",
+    "asIs": "Горча",
+    "unsure": true
+   },
+   {
+    "ru": "Богателька",
+    "be": "Багацелька",
+    "en": "Bahacielka",
+    "site": "bahacielka",
+    "y1867": "6",
+    "asIs": "Богателька",
+    "unsure": true
+   },
+   {
+    "ru": "Лосинцы",
+    "be": "Лосинцы",
+    "en": "Łosincy",
+    "site": "losincy",
+    "y1867": "6",
+    "asIs": "Лосинцы",
+    "unsure": true
+   },
+   {
+    "ru": "Черновская Рудня",
+    "be": "Черновская Рудня",
+    "en": "Čiernovskaja Rudnia",
+    "site": "ciernovskaja-rudnia",
+    "y1867": "6",
+    "asIs": "Черновская Рудня",
+    "unsure": true
+   },
+   {
+    "ru": "Мендзилеева",
+    "be": "Мендзилеева",
+    "en": "Miendzilejeva",
+    "site": "miendzilejeva",
+    "y1867": "5",
+    "asIs": "Мендзилеева",
+    "unsure": true
+   },
+   {
+    "ru": "Лес Дубовый",
+    "be": "Лес Дубовы",
+    "en": "Les Dubovy",
+    "site": "les-dubovy",
+    "y1867": "5",
+    "asIs": "Дубовый Лес"
+   },
+   {
+    "ru": "Заберезянка",
+    "be": "Забярэзянка",
+    "en": "Zabiarezianka",
+    "site": "zabiarezianka",
+    "y1867": "5",
+    "asIs": "Забржезянка",
+    "unsure": true
+   },
+   {
+    "ru": "Подгорье",
+    "be": "Падгор'е",
+    "en": "Padhorje",
+    "site": "padhorje",
+    "lat": 53.728935,
+    "lng": 28.070601,
+    "y1867": "5",
+    "asIs": "Подгорье",
+    "km": 22.9
+   },
+   {
+    "ru": "Ягодка",
+    "be": "Ягадка",
+    "en": "Jahadka",
+    "site": "jahadka",
+    "lat": 53.77859,
+    "lng": 28.15521,
+    "y1867": "5",
+    "asIs": "Ягодка",
+    "km": 18.7
+   },
+   {
+    "ru": "Клинок",
+    "be": "Клінок",
+    "en": "Klinok",
+    "site": "klinok",
+    "lat": 53.669891,
+    "lng": 28.187749,
+    "y1867": "5",
+    "asIs": "Клинок",
+    "unsure": true,
+    "km": 15.9
+   },
+   {
+    "ru": "Драчково",
+    "be": "Драчкава",
+    "en": "Dračkava",
+    "site": "drackava",
+    "lat": 53.819366,
+    "lng": 28.075708,
+    "y1867": "5",
+    "asIs": "Драчков",
+    "km": 25.3
+   },
+   {
+    "ru": "Новые Зеленки",
+    "be": "Новыя Зялёнкі",
+    "en": "Novyja Zialonki",
+    "site": "novyja-zialonki",
+    "lat": 53.833552,
+    "lng": 28.340941,
+    "y1867": "5",
+    "asIs": "Зеленки",
+    "km": 14.2
+   },
+   {
+    "ru": "Криница",
+    "be": "Крыніца",
+    "en": "Krynica",
+    "site": "krynica",
+    "lat": 53.689614,
+    "lng": 28.08396,
+    "y1867": "5",
+    "asIs": "Криница",
+    "km": 22.1
+   },
+   {
+    "ru": "Курадово",
+    "be": "Курадава",
+    "en": "Kuradava",
+    "site": "kuradava",
+    "y1867": "4",
+    "asIs": "Курадов"
+   },
+   {
+    "ru": "Красевичи",
+    "be": "Красевічы",
+    "en": "Krasievičy",
+    "site": "krasievicy",
+    "lat": 53.735209,
+    "lng": 28.047938,
+    "y1867": "4",
+    "asIs": "Красевичи",
+    "km": 24.4
+   },
+   {
+    "ru": "Затишье",
+    "be": "Зацішша",
+    "en": "Zacišša",
+    "site": "zacissa-cervien",
+    "lat": 53.54908,
+    "lng": 28.210831,
+    "y1867": "4",
+    "asIs": "Запполе",
+    "unsure": true,
+    "km": 22.9
+   },
+   {
+    "ru": "Убель",
+    "be": "Убель",
+    "en": "Ubiel",
+    "site": "ubiel",
+    "lat": 53.720287,
+    "lng": 28.123257,
+    "y1867": "4",
+    "asIs": "Убель",
+    "km": 19.4
+   },
+   {
+    "ru": "Старин",
+    "be": "Старин",
+    "en": "Starin",
+    "site": "starin",
+    "y1867": "4",
+    "asIs": "Старин",
+    "unsure": true
+   },
+   {
+    "ru": "Захарский Мечток",
+    "be": "Захарский Мечток",
+    "en": "Zacharskij Miečtok",
+    "site": "zacharskij-miectok",
+    "y1867": "3",
+    "asIs": "Захарский Мечток",
+    "unsure": true
+   },
+   {
+    "ru": "Ивановск",
+    "be": "Іванаўск",
+    "en": "Ivanaŭsk",
+    "site": "ivanausk",
+    "y1867": "3",
+    "asIs": "Ивановск"
+   },
+   {
+    "ru": "Речки",
+    "be": "Рэчкі",
+    "en": "Rečki",
+    "site": "recki-cervien",
+    "lat": 53.61182,
+    "lng": 28.79285,
+    "y1867": "3",
+    "asIs": "Ржечки(?)",
+    "unsure": true,
+    "km": 27.2
+   },
+   {
+    "ru": "Груское",
+    "be": "Груское",
+    "en": "Hruskoje",
+    "site": "hruskoje",
+    "y1867": "3",
+    "asIs": "Груское",
+    "unsure": true
+   },
+   {
+    "ru": "Лог Дубовый",
+    "be": "Лог Дубовы",
+    "en": "Łoh Dubovy",
+    "site": "loh-dubovy",
+    "y1867": "3",
+    "asIs": "Дубовый Луг",
+    "unsure": true
+   },
+   {
+    "ru": "Волковыск",
+    "be": "Ваўкавыск",
+    "en": "Vaŭkavysk",
+    "site": "vaukavysk",
+    "lat": 53.761714,
+    "lng": 28.180118,
+    "y1867": "2",
+    "asIs": "Нергая",
+    "unsure": true,
+    "km": 16.5
+   },
+   {
+    "ru": "Россохи",
+    "be": "Расохі",
+    "en": "Rasochi",
+    "site": "rasochi",
+    "y1867": "2",
+    "asIs": "Райсохи",
+    "unsure": true
+   },
+   {
+    "ru": "Луча",
+    "be": "Луча",
+    "en": "Łuča",
+    "site": "luca",
+    "y1867": "1",
+    "asIs": "Луча",
+    "unsure": true
+   },
+   {
+    "ru": "Петровинка",
+    "be": "Пятровінка",
+    "en": "Piatrovinka",
+    "site": "piatrovinka",
+    "lat": 53.71582,
+    "lng": 28.1352,
+    "y1867": "1",
+    "asIs": "Петровинка",
+    "unsure": true,
+    "km": 18.6
+   }
+  ]
+ }
+}

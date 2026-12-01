@@ -1,0 +1,23 @@
+{
+ "id": "chutar",
+ "name": {
+  "ru": "Хутор",
+  "be": "Хутар",
+  "en": "Chutar"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Хутор Хутар Chutar Раваницкий Футор Раваницки",
+ "docs": [],
+ "lat": 53.760812,
+ "lng": 28.6845,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

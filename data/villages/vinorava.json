@@ -1,0 +1,23 @@
+{
+ "id": "vinorava",
+ "name": {
+  "ru": "Винорово",
+  "be": "Вінорава",
+  "en": "Vinorava"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Винорово Вінорава Vinorava Леоноров Леоноров фольварк",
+ "docs": [],
+ "lat": 53.707088,
+ "lng": 28.93318,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

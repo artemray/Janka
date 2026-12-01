@@ -1,0 +1,23 @@
+{
+ "id": "ravanickaja-slabada",
+ "name": {
+  "ru": "Рованичская Слобода",
+  "be": "Раваніцкая Слабада",
+  "en": "Ravanickaja Słabada"
+ },
+ "kind": {
+  "ru": "слобода",
+  "be": "слабада",
+  "en": "sloboda"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Рованичская Слобода Раваніцкая Слабада Ravanickaja Słabada Раваницкая Слобода Раваницкая",
+ "docs": [],
+ "lat": 53.91492,
+ "lng": 28.562754,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

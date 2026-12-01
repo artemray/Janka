@@ -1,0 +1,23 @@
+{
+ "id": "les-dubovy",
+ "name": {
+  "ru": "Лес Дубовый",
+  "be": "Лес Дубовы",
+  "en": "Les Dubovy"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Лес Дубовый Лес Дубовы Les Dubovy Дубовый Лес Урочище Дубовый Лес",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "zaviazak",
+ "name": {
+  "ru": "Завязок",
+  "be": "Завязак",
+  "en": "Zaviazak"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Завязок Завязак Zaviazak Застенок Завязок",
+ "docs": [],
+ "lat": 53.987467,
+ "lng": 28.2012,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "podostrovje",
+ "name": {
+  "ru": "Подостровье",
+  "be": "Подостровье",
+  "en": "Podostrovje"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Подостровье Podostrovje Застенок Подострово",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

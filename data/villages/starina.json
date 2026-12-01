@@ -1,0 +1,23 @@
+{
+ "id": "starina",
+ "name": {
+  "ru": "Старина",
+  "be": "Старина",
+  "en": "Starina"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Старина Starina Урочище Спарина",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

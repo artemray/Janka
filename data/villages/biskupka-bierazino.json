@@ -1,0 +1,23 @@
+{
+ "id": "biskupka-bierazino",
+ "name": {
+  "ru": "Бискупка",
+  "be": "Біскупка",
+  "en": "Biskupka"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Бискупка Біскупка Biskupka Быскупка Быскупка Фольварок",
+ "docs": [],
+ "lat": 53.93437,
+ "lng": 29.38748,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

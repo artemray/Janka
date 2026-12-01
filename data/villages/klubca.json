@@ -1,0 +1,23 @@
+{
+ "id": "klubca",
+ "name": {
+  "ru": "Клубча",
+  "be": "Клубча",
+  "en": "Kłubča"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Клубча Kłubča Клупча Клупча Фольварок",
+ "docs": [],
+ "lat": 53.811479,
+ "lng": 29.12002,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "maciejevicy",
+ "name": {
+  "ru": "Матевичи",
+  "be": "Мацеевічы",
+  "en": "Maciejevičy"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Матевичи Мацеевічы Maciejevičy Мациевиче Мациевиче Фольвар.",
+ "docs": [],
+ "lat": 53.68692,
+ "lng": 29.237539,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

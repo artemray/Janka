@@ -1,0 +1,23 @@
+{
+ "id": "pociholo",
+ "name": {
+  "ru": "Поциголо",
+  "be": "Поциголо",
+  "en": "Pocihoło"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Поциголо Pocihoło Фольварок Погирелье",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

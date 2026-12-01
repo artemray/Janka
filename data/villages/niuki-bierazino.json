@@ -1,0 +1,23 @@
+{
+ "id": "niuki-bierazino",
+ "name": {
+  "ru": "Нивки",
+  "be": "Ніўкі",
+  "en": "Niŭki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Нивки Ніўкі Niŭki Нивки Фолварк Нивнки Нивнии Застенок",
+ "docs": [],
+ "lat": 54.05884,
+ "lng": 28.792195,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

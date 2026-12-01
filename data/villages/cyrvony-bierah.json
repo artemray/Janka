@@ -1,0 +1,23 @@
+{
+ "id": "cyrvony-bierah",
+ "name": {
+  "ru": "Красный Берег",
+  "be": "Чырвоны Бераг",
+  "en": "Čyrvony Bierah"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Красный Берег Чырвоны Бераг Čyrvony Bierah Нигоничи Нигоничи Двор",
+ "docs": [],
+ "lat": 53.783743,
+ "lng": 28.941482,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "lachauka",
+ "name": {
+  "ru": "Ляховка",
+  "be": "Ляхаўка",
+  "en": "Lachaŭka"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Ляховка Ляхаўка Lachaŭka Ляховка Урочище",
+ "docs": [],
+ "lat": 53.798698,
+ "lng": 29.478053,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

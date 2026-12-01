@@ -1,0 +1,23 @@
+{
+ "id": "spokojnost",
+ "name": {
+  "ru": "Спокойность",
+  "be": "Спокойность",
+  "en": "Spokojnost"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Спокойность Spokojnost Двор Спокойность",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

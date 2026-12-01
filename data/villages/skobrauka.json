@@ -1,0 +1,23 @@
+{
+ "id": "skobrauka",
+ "name": {
+  "ru": "Скобровка",
+  "be": "Скобраўка",
+  "en": "Skobraŭka"
+ },
+ "kind": {
+  "ru": "село",
+  "be": "сяло",
+  "en": "village"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Скобровка Скобраўка Skobraŭka Село Скобровка",
+ "docs": [],
+ "lat": 53.586522,
+ "lng": 28.104615,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

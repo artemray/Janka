@@ -1,0 +1,23 @@
+{
+ "id": "lucny-most",
+ "name": {
+  "ru": "Лучной Мост",
+  "be": "Лучны Мост",
+  "en": "Łučny Most"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Лучной Мост Лучны Мост Łučny Most Лучный мост",
+ "docs": [],
+ "lat": 53.613684,
+ "lng": 28.957559,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

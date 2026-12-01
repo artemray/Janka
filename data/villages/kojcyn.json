@@ -1,0 +1,23 @@
+{
+ "id": "kojcyn",
+ "name": {
+  "ru": "Койцын",
+  "be": "Койцын",
+  "en": "Kojcyn"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Койцын Kojcyn Койцин Койцин Застенок",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

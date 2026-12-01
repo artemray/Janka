@@ -1,0 +1,23 @@
+{
+ "id": "valy",
+ "name": {
+  "ru": "Волы",
+  "be": "Валы",
+  "en": "Vały"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Волы Валы Vały Волы Деревня",
+ "docs": [],
+ "lat": 53.883088,
+ "lng": 29.345645,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

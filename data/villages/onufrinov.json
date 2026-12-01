@@ -1,0 +1,23 @@
+{
+ "id": "onufrinov",
+ "name": {
+  "ru": "Онуфринов",
+  "be": "Онуфринов",
+  "en": "Onufrinov"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Онуфринов Onufrinov Фольварок Онуфринов",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

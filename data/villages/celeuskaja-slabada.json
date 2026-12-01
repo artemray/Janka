@@ -1,0 +1,23 @@
+{
+ "id": "celeuskaja-slabada",
+ "name": {
+  "ru": "Слободка Цельская",
+  "be": "Цэлеўская Слабада",
+  "en": "Celeŭskaja Słabada"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Слободка Цельская Цэлеўская Слабада Celeŭskaja Słabada Цельская Целевская Слободка",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

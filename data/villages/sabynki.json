@@ -1,0 +1,23 @@
+{
+ "id": "sabynki",
+ "name": {
+  "ru": "Шабыньки",
+  "be": "Шабынькі",
+  "en": "Šabyńki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Шабыньки Шабынькі Šabyńki Шабинки Шабинки Деревня",
+ "docs": [],
+ "lat": 54.02484,
+ "lng": 28.7247,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

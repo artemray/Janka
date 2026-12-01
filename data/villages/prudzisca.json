@@ -1,0 +1,23 @@
+{
+ "id": "prudzisca",
+ "name": {
+  "ru": "Прудище",
+  "be": "Прудзішча",
+  "en": "Prudzišča"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Прудище Прудзішча Prudzišča Прудище Застенок",
+ "docs": [],
+ "lat": 53.883083,
+ "lng": 28.479067,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

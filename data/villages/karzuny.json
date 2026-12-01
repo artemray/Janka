@@ -1,0 +1,23 @@
+{
+ "id": "karzuny",
+ "name": {
+  "ru": "Корзуны",
+  "be": "Карзуны",
+  "en": "Karzuny"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Корзуны Карзуны Karzuny Деревня Корзуны",
+ "docs": [],
+ "lat": 53.75439,
+ "lng": 27.98166,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

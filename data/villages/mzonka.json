@@ -1,0 +1,23 @@
+{
+ "id": "mzonka",
+ "name": {
+  "ru": "Мъжонка",
+  "be": "Мъжонка",
+  "en": "Mžonka"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Мъжонка Mžonka Митонка Околица",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

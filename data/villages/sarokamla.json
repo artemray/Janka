@@ -1,0 +1,23 @@
+{
+ "id": "sarokamla",
+ "name": {
+  "ru": "Сорокомля",
+  "be": "Сарокамля",
+  "en": "Sarokamla"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Сорокомля Сарокамля Sarokamla Сырокомля Сырокомля Двор",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния",
+  "be": "Бабруйскі павет, Мінская губерня",
+  "en": "Babrujsk district, Minsk governorate"
+ }
+}

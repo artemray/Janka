@@ -1,0 +1,23 @@
+{
+ "id": "vaukavysk",
+ "name": {
+  "ru": "Волковыск",
+  "be": "Ваўкавыск",
+  "en": "Vaŭkavysk"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Волковыск Ваўкавыск Vaŭkavysk Нергая Урочище Нерачь",
+ "docs": [],
+ "lat": 53.761714,
+ "lng": 28.180118,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

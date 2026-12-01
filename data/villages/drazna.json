@@ -1,0 +1,23 @@
+{
+ "id": "drazna",
+ "name": {
+  "ru": "Дражно",
+  "be": "Дражна",
+  "en": "Dražna"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "sierafin-kasciol",
+ "alt": "Дражно Дражна Dražna Дражно Фольварок",
+ "docs": [],
+ "lat": 53.167137,
+ "lng": 28.12374,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

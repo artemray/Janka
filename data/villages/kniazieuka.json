@@ -1,0 +1,23 @@
+{
+ "id": "kniazieuka",
+ "name": {
+  "ru": "Князевка",
+  "be": "Князеўка",
+  "en": "Kniazieŭka"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Князевка Князеўка Kniazieŭka Князювка Князювка фольв.",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

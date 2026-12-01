@@ -1,0 +1,23 @@
+{
+ "id": "astrauki",
+ "name": {
+  "ru": "Островки",
+  "be": "Астраўкі",
+  "en": "Astraŭki"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Островки Астраўкі Astraŭki Островки Двор",
+ "docs": [],
+ "lat": 53.646069,
+ "lng": 29.084591,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

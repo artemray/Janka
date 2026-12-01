@@ -1,0 +1,23 @@
+{
+ "id": "alaksandrauka",
+ "name": {
+  "ru": "Александровка",
+  "be": "Аляксандраўка",
+  "en": "Alaksandraŭka"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Александровка Аляксандраўка Alaksandraŭka Александровка фольварк",
+ "docs": [],
+ "lat": 53.671854,
+ "lng": 28.689854,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

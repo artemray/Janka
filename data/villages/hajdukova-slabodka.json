@@ -1,0 +1,23 @@
+{
+ "id": "hajdukova-slabodka",
+ "name": {
+  "ru": "Гайдукова Слободка",
+  "be": "Гайдукова Слабодка",
+  "en": "Hajdukova Słabodka"
+ },
+ "kind": {
+  "ru": "слобода",
+  "be": "слабада",
+  "en": "sloboda"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Гайдукова Слободка Гайдукова Слабодка Hajdukova Słabodka Гайдукова Слобода Гайдукова",
+ "docs": [],
+ "lat": 53.87343,
+ "lng": 28.64342,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

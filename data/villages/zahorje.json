@@ -1,0 +1,23 @@
+{
+ "id": "zahorje",
+ "name": {
+  "ru": "Загорье",
+  "be": "Загор'е",
+  "en": "Zahorje"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Загорье Загор'е Zahorje Фольварок Загорье",
+ "docs": [],
+ "lat": 53.763351,
+ "lng": 27.936516,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

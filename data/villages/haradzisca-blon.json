@@ -1,0 +1,23 @@
+{
+ "id": "haradzisca-blon",
+ "name": {
+  "ru": "Городище",
+  "be": "Гарадзішча",
+  "en": "Haradzišča"
+ },
+ "kind": {
+  "ru": "фольварк",
+  "be": "фальварак",
+  "en": "folwark"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Городище Гарадзішча Haradzišča Фольварк Городынце",
+ "docs": [],
+ "lat": 53.688191,
+ "lng": 28.105944,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

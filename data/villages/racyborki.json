@@ -1,0 +1,23 @@
+{
+ "id": "racyborki",
+ "name": {
+  "ru": "Рачиборки",
+  "be": "Рачыборкі",
+  "en": "Račyborki"
+ },
+ "kind": {
+  "ru": "околица",
+  "be": "ваколіца",
+  "en": "okolica"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Рачиборки Рачыборкі Račyborki Рачиборки Околица",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

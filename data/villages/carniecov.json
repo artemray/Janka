@@ -1,0 +1,23 @@
+{
+ "id": "carniecov",
+ "name": {
+  "ru": "Чарнечов",
+  "be": "Чарнечов",
+  "en": "Čarniečov"
+ },
+ "kind": {
+  "ru": "застенок",
+  "be": "засценак",
+  "en": "zaścianek"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Чарнечов Čarniečov Застенок Барне[..] Застенок Гарнеров",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

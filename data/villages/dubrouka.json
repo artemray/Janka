@@ -1,0 +1,23 @@
+{
+ "id": "dubrouka",
+ "name": {
+  "ru": "Дубровка",
+  "be": "Дуброўка",
+  "en": "Dubroŭka"
+ },
+ "kind": {
+  "ru": "урочище",
+  "be": "урочышча",
+  "en": "tract"
+ },
+ "parish": "bierazino-kasciol",
+ "alt": "Дубровка Дуброўка Dubroŭka Домбровы Домбровы Урочище",
+ "docs": [],
+ "lat": 53.720821,
+ "lng": 29.17308,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

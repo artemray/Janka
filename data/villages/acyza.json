@@ -1,0 +1,23 @@
+{
+ "id": "acyza",
+ "name": {
+  "ru": "Ачижа",
+  "be": "Ачыжа",
+  "en": "Ačyža"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Ачижа Ачыжа Ačyža Очижа Двор Очижа",
+ "docs": [],
+ "lat": 53.60684,
+ "lng": 28.51536,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

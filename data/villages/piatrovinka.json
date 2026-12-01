@@ -1,0 +1,23 @@
+{
+ "id": "piatrovinka",
+ "name": {
+  "ru": "Петровинка",
+  "be": "Пятровінка",
+  "en": "Piatrovinka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "cervien-kasciol",
+ "alt": "Петровинка Пятровінка Piatrovinka Деревня Петровщина",
+ "docs": [],
+ "lat": 53.71582,
+ "lng": 28.1352,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}

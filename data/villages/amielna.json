@@ -1,0 +1,23 @@
+{
+ "id": "amielna",
+ "name": {
+  "ru": "Омельно",
+  "be": "Амельна",
+  "en": "Amielna"
+ },
+ "kind": {
+  "ru": "двор",
+  "be": "двор",
+  "en": "manor"
+ },
+ "parish": "blon-kasciol",
+ "alt": "Омельно Амельна Amielna Двор Омельно",
+ "docs": [],
+ "lat": 53.360025,
+ "lng": 28.033843,
+ "region": {
+  "ru": "Игуменский уезд, Минская губерния",
+  "be": "Ігуменскі павет, Мінская губерня",
+  "en": "Ihumień district, Minsk governorate"
+ }
+}
