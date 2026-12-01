@@ -190,6 +190,8 @@ function draw(d) {
       <label>Кому<select name="uid">${P.map((p) => `<option value="${esc(p.uid)}">${esc(p.name || p.email)} — ${esc(p.email)}</option>`).join('')}</select></label>
       <label>Сколько<span class="adm-sum"><input name="n" type="number" step="1" value="1" required><select name="unit"><option value="1">грошей</option><option value="30" selected>злотых</option><option value="240">талеров</option></select></span></label>
       <label class="adm-why">За что<input name="why" required maxlength="300" placeholder="Например: сканы метрик Озера 1790-х"></label>
+      <label class="adm-why">Место дела <small>(необязательно; от суммы держателям — дедичу 2 %, калятару 0,5 %, державце 1 %, старосте 0,5 %)</small><input name="place" list="adm-places" maxlength="120" placeholder="Начните вводить деревню или храм"></label>
+      <datalist id="adm-places"></datalist>
       <button type="submit" class="btn-line">Начислить</button><span class="adm-res" role="status"></span>
     </form>
   </section>
@@ -252,19 +254,29 @@ function draw(d) {
     document.getElementById('adm-pay').scrollIntoView({ behavior: 'smooth', block: 'start' }); f.n.focus();
   }));
   const f = box.querySelector('.adm-form');
+  /* место дела — подсказки из храмов и мест сайта: «Долгиново (деревня)» → v:dauhinava */
+  Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json')]).then(([pp, vv]) => {
+    const dl = document.getElementById('adm-places'); if (!dl) return;
+    const o = pp.map((x) => [`${x.name.ru} (храм)`, 'p:' + x.id]).concat(vv.map((x) => [`${x.name.ru} (место)`, 'v:' + x.id]));
+    o.forEach(([l, c]) => { PLACE_CODE[l] = c; });
+    dl.innerHTML = o.map(([l]) => `<option value="${esc(l)}"></option>`).join('');
+  }).catch(() => {});
   f.addEventListener('submit', async (ev) => {
     ev.preventDefault();
     const coins = Math.round(+f.n.value * +f.unit.value), res = f.querySelector('.adm-res'), bt = f.querySelector('button');
     if (!coins) { res.textContent = 'Укажите число.'; return; }
     bt.disabled = true; res.textContent = '';
     try {
-      const r = await api('credit', { uid: f.uid.value, coins, why: f.why.value.trim() });
+      const pl = f.place.value.trim(), place = PLACE_CODE[pl] || pl;
+      if (place && !/^([pv]:[a-z0-9-]+|o:\d+)$/.test(place)) { res.textContent = 'Место не найдено — выберите из списка.'; bt.disabled = false; return; }
+      const r = await api('credit', { uid: f.uid.value, coins, why: f.why.value.trim(), place });
       if (!r.ok) { res.textContent = 'Не получилось (' + r.err + ').'; bt.disabled = false; return; }
       const who = f.uid.selectedOptions[0].textContent; draw(r);
       box.querySelector('.adm-res').textContent = `✓ ${coins > 0 ? 'Начислено' : 'Списано'}: ${money(Math.abs(coins))} — ${who}`;
     } catch (e) { res.textContent = 'Не получилось. Попробуйте ещё раз.'; bt.disabled = false; }
   });
 }
+const PLACE_CODE = {};
 function alertRow(el, err, msg) { const td = el.closest('td'); const s = document.createElement('small'); s.textContent = ' ошибка: ' + err + (msg ? ' — ' + msg : ''); td.appendChild(s); }
 
 /* заявки на владение: новые — с кнопками, решённые — последние 20 */

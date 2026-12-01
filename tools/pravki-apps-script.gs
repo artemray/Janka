@@ -420,7 +420,8 @@ function admin() {
       rank: normRank(r[5]), sex: String(r[7] || ''),
       lands: String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean),
       accepted: x.accepted, pending: x.pending, rejected: x.rejected, reviewed: x.reviewed,
-      balance: (x.accepted + (MM[String(r[0])] || 0)) * p.edit + landIncome(String(r[0]), normRank(r[5]), String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean)).coins + x.ops - x.spent };
+      balance: (x.accepted + (MM[String(r[0])] || 0)) * p.edit + landIncome(String(r[0]), normRank(r[5]), String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean)).coins
+        + docShare(String(r[0]), normRank(r[5]), String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean)).coins + x.ops - x.spent };
   }).sort((a, b) => (b.last > a.last ? 1 : -1));
   const cnt = { 'новая': 0, 'внести': 0, 'сомнительно': 0, 'внесено': 0, 'отклонено': 0 };
   E.forEach((r) => { const st = String(r[1]).trim() || 'новая'; cnt[st] = (cnt[st] || 0) + 1; });
@@ -442,11 +443,14 @@ function setRank(d) {
   return admin();
 }
 function credit(d, u) {
-  const uid = s(d.uid, 60), coins = parseInt(d.coins, 10), why = s(d.why, 300);
+  const uid = s(d.uid, 60), coins = parseInt(d.coins, 10), why = s(d.why, 300), place = toV(s(d.place, 120).trim());
+  if (place && !/^([pv]:[a-z0-9-]+|o:\d+)$/.test(place)) return { ok: false, err: 'place' };
   if (!uid || !coins || Math.abs(coins) > 100000 || why.length < 2) return { ok: false, err: 'data' };
   const r = rows('Люди').find((x) => String(x[0]) === uid);
   if (!r) return { ok: false, err: 'nouser' };
-  append('Операции', [[new Date(), uid, [r[1], r[2]].filter(String).join(' · '), coins, why, u.displayName || GK]]);
+  const sh = ss().getSheetByName('Операции'); if (String(sh.getRange(1, 7).getValue()) !== 'Место дела') sh.getRange(1, 7).setValue('Место дела');
+  append('Операции', [[new Date(), uid, [r[1], r[2]].filter(String).join(' · '), coins, why, u.displayName || GK, place]]);
+  MEMO = {}; CacheService.getScriptCache().remove('rating1');
   return admin();
 }
 
@@ -924,6 +928,30 @@ function landIncome(uid, r, ls) {
   c.coins = ['d', 'k', 'w', 'u', 'all'].reduce((a, x) => a + Math.floor(c[x] / LAND[x]), 0);
   return c;
 }
+/* ---------- доля от присланных дел (решение автора 01.12.2026, план, раздел 3а) ----------
+   Начисление за дело — строка листа «Операции» с колонкой G «Место дела» (v:<место>, o:<OSM>, p:<храм>). Держатели этого места,
+   кроме самого отправителя, получают долю от суммы: дедич места — 2 %, калятар храма — 0,5 %, державца волости места — 1 %,
+   староста уезда места — 0,5 %. Доли складываются в дробях, выплачивается целая часть (остаток копится до целого гроша).
+   Великий князь доли не получает. Списания (отрицательные суммы) долю не дают. */
+const SHARE = { d: 2, k: 0.5, w: 1, u: 0.5 };
+function docShare(uid, r, ls) {
+  r = r || rank(uid); const my = {}; (ls || lands(uid)).forEach((x) => { my[toV(x)] = 1; });
+  const c = { n: 0, frac: 0, coins: 0, list: [] };
+  if (r === GK || r === 'крестьянин' || !Object.keys(my).length) return c;
+  rows('Операции').forEach((o) => {
+    const t = toV(String(o[6] || '').trim()), coins = parseInt(o[3], 10) || 0;
+    if (!t || coins <= 0 || String(o[1]) === uid) return;
+    let pct = 0;
+    if (my[t]) pct += t[0] === 'p' ? SHARE.k : SHARE.d;
+    if ((r === 'державца' || r === 'староста') && my[volostOf(t)]) pct += SHARE.w;
+    if (r === 'староста' && my[uezdOf(t)]) pct += SHARE.u;
+    if (!pct) return;
+    const g = coins * pct / 100; c.n++; c.frac += g;
+    c.list.push({ date: o[0], t, pct, g: Math.round(g * 100) / 100, coins });
+  });
+  c.coins = Math.floor(c.frac + 1e-9);
+  return c;
+}
 function wallet(uid) {
   const p = prices();
   const ed = { new: 0, accepted: 0, doubt: 0, rejected: 0 };
@@ -937,12 +965,13 @@ function wallet(uid) {
   const mems = events().filter((e) => e.k === 'm' && e.ok && e.a === uid).length;   /* свои подтверждённые воспоминания */
   const land = landIncome(uid);
   const vols = volAdded(uid);   /* деревни, добавленные в волость — по грошу (01.12.2026) */
-  const earned = (ed.accepted + mems + vols) * p.edit + land.coins, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);
+  const share = docShare(uid);   /* доля от присланных дел на своей земле (01.12.2026) */
+  const earned = (ed.accepted + mems + vols) * p.edit + land.coins + share.coins, opsSum = ops.reduce((a, o) => a + o.coins, 0), spent = acc.reduce((a, o) => a + o.coins, 0);
   const now = new Date();
   let allUntil = null; const items = [];
   acc.forEach((a) => { if (a.what === 'всё') { const t = a.until ? new Date(a.until) : null; if (t && t > now && (!allUntil || t > allUntil)) allUntil = t; }
     else if (!a.until || new Date(a.until) > now) items.push(a.what); });
-  return { p, ed, ops, acc, reviewed, mems, vols, land, earned, balance: earned + opsSum - spent, allUntil, items };
+  return { p, ed, ops, acc, reviewed, mems, vols, land, share, earned, balance: earned + opsSum - spent, allUntil, items };
 }
 
 function me(u) {
@@ -965,7 +994,8 @@ function me(u) {
   if (w.mems) hist.push({ date: '', coins: w.mems * w.p.edit, why: 'mems:' + w.mems, from: '' });
   const pa = (placeStats()[u.localId] || {}).acc || 0;   /* принятые названия и точки мест — по грошу */
   if (pa) hist.push({ date: '', coins: pa * w.p.edit, why: 'places:' + pa, from: '' });
-  if (w.vols) hist.push({ date: '', coins: w.vols * w.p.edit, why: 'vols:' + w.vols, from: '' });   /* деревни, добавленные в волости */
+  if (w.vols) hist.push({ date: '', coins: w.vols * w.p.edit, why: 'vols:' + w.vols, from: '' });
+  if (w.share.coins) hist.push({ date: '', coins: w.share.coins, why: 'share:' + w.share.n, from: '' });   /* доля от присланных дел — одной строкой */   /* деревни, добавленные в волости */
   const noR = !!String(((rows('Люди').find((x) => String(x[0]) === u.localId)) || [])[8] || '').trim();
   return { ok: true, noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
 }
