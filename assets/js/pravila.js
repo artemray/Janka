@@ -60,7 +60,13 @@
   const el = document.getElementById('rules');
   el.insertAdjacentHTML('beforeend', `
   <h1 class="r-h1">${esc(t('rules'))}</h1>
-  <p class="r-lead">${esc(L3('Как это устроено: сословия, кто что может делать на сайте и за что начисляются гроши.', 'Як гэта ўладкавана: саслоўі, хто што можа рабіць на сайце і за што налічваюцца грошы.', 'How it works: the estates, who can do what on the site and what earns grosze.'))}</p>
+  <p class="r-lead">${esc(L3('О проекте и о том, как он устроен: сословия, кто что может делать на сайте и за что начисляются гроши.', 'Пра праект і пра тое, як ён уладкаваны: саслоўі, хто што можа рабіць на сайце і за што налічваюцца грошы.', 'About the project and how it works: the estates, who can do what on the site and what earns grosze.'))}</p>
+
+  <section class="r-sec r-why">
+    <h2>${esc(t('whyTitle'))}</h2>
+    <p>${esc(t('why1'))}</p>
+    <p>${esc(t('why2'))}</p>
+  </section>
 
   <section class="r-sec">
     <h2>${esc(L3('Монеты', 'Манеты', 'Coins'))}</h2>

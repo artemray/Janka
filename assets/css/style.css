@@ -1056,3 +1056,4 @@ b.hit { font-weight: 700; color: var(--ink); }
 .r-check b { flex: 0 0 40px; text-align: center; font: 700 18px/1 var(--serif); }
 .r-plus { color: var(--teal); } .r-minus { color: var(--red); } .r-zero { color: var(--grey); }
 .r-tbl table { width: 100%; }
+.r-why p { margin: 0 0 10px; max-width: 820px; color: var(--ink2); }
