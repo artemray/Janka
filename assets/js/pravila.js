@@ -147,7 +147,29 @@
       <thead><tr><th>${esc(L3('Сословие', 'Саслоўе', 'Estate'))}</th><th>${esc(L3('Держит', 'Трымае', 'Holds'))}</th><th>${esc(L3('Без проверки', 'Без праверкі', 'No review'))}</th><th>${esc(L3('Доход с правок', 'Даход з правак', 'Income from edits'))}</th><th>${esc(L3('Доля от дел', 'Доля ад спраў', 'Share of documents'))}</th></tr></thead>
       <tbody>${R.map((r) => `<tr><td><b>${esc(r.name)}</b></td><td>${esc(r.id === 'k' ? '—' : r.land.replace(/ \(.*\)$/, ''))}</td><td>${esc(r.free || '—')}</td><td>${r.n ? esc(perN(r.n)) : '—'}</td><td>${r.pct ? pctS(r.pct) : '—'}</td></tr>`).join('')}</tbody>
     </table></div>
-  </section>`);
+  </section>
+
+  <p class="r-lost"><button type="button" class="linkbtn" id="r-lost">${esc(L3('Ничего не понятно', 'Нічога незразумела', 'I understood nothing'))}</button></p>`);
+  /* «Ничего не понятно» (замысел автора 01.12.2026): шуточная ачивка «Неук» (флажок в localStorage, nagrady.js)
+     и окно с двумя простыми делами — воспоминание о своей деревне или прислать документы */
+  document.getElementById('r-lost').addEventListener('click', () => {
+    try { const f = JSON.parse(localStorage.getItem('janka-flags') || '[]'); if (f.indexOf('confused') < 0) { f.push('confused'); localStorage.setItem('janka-flags', JSON.stringify(f)); } } catch (e) {}
+    document.dispatchEvent(new CustomEvent('janka-flag'));
+    let d = document.getElementById('lost-dlg');
+    if (!d) { d = document.createElement('dialog'); d.id = 'lost-dlg'; d.className = 'acct-dlg mem-dlg r-lost-dlg'; document.body.appendChild(d); }
+    const signed = !!window.JankaUser;
+    d.innerHTML = `<button type="button" class="al-x" aria-label="${esc(L3('Закрыть', 'Закрыць', 'Close'))}">×</button>
+      <h2>${esc(L3('Ничего страшного', 'Нічога страшнага', 'No worries'))}</h2>
+      <p class="mem-lead">${esc(L3('Все правила можно не читать. Начните с одного из двух простых дел:', 'Усе правілы можна не чытаць. Пачніце з адной з дзвюх простых спраў:', 'You don’t need to read all the rules. Start with one of two simple things:'))}</p>
+      <div class="r-lost-go">
+        <a class="r-lost-b" href="index.html"><b>${esc(L3('Добавить воспоминание', 'Дадаць успамін', 'Add a memory'))}</b><span>${esc(L3('Найдите на карте свою деревню и расскажите о ней, о людях и семьях.', 'Знайдзіце на мапе сваю вёску і раскажыце пра яе, пра людзей і сем’і.', 'Find your village on the map and tell its story, about the people and families.'))}</span></a>
+        <button type="button" class="r-lost-b" data-docs><b>${esc(L3('Прислать документы', 'Даслаць дакументы', 'Send documents'))}</b><span>${esc(L3('Если у вас есть сканы метрик, ревизий или семейные бумаги — напишите Янке.', 'Калі ў вас ёсць сканы метрык, рэвізій або сямейныя паперы — напішыце Янку.', 'If you have scans of registers, revisions or family papers, write to Janka.'))}</span></button>
+      </div>
+      ${signed ? '' : `<p class="mem-none">${esc(L3('Войдите на сайт — и за эту кнопку вас будет ждать небольшое достижение.', 'Увайдзіце на сайт — і за гэтую кнопку вас будзе чакаць невялікае дасягненне.', 'Sign in, and a small achievement will be waiting for you for this button.'))}</p>`}`;
+    d.querySelector('.al-x').onclick = () => d.close();
+    d.querySelector('[data-docs]').onclick = () => { d.close(); if (window.JankaDocs) window.JankaDocs(); else if (window.JankaLogin) window.JankaLogin(); };
+    d.showModal();
+  });
   /* «Янка в цифрах» — считаются так же, как счётчик на главной (map.js) */
   Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json').catch(() => [])]).then(([places, villages]) => {
     const rec = places.reduce((s, p) => s + (p.stats ? Object.values(p.stats).reduce((a, b) => a + b, 0) : 0) + [].concat(p.listStats || []).reduce((a, l) => a + (l.people || 0), 0), 0)

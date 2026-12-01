@@ -240,6 +240,29 @@
     "type": "buysMonth",
     "n": 1
    }
+  },
+  {
+   "id": "nievuk",
+   "icon": "question",
+   "name": {
+    "ru": "Неук",
+    "be": "Невук",
+    "en": "Nievuk — The Unlettered"
+   },
+   "desc": {
+    "ru": "Честно признались, что ничего не поняли. С этого начинается всякая наука.",
+    "be": "Шчыра прызналіся, што нічога не зразумелі. З гэтага пачынаецца ўсякая навука.",
+    "en": "You honestly admitted you understood nothing. Every kind of learning starts here."
+   },
+   "need": {
+    "ru": "Найти одну кнопку в «Статуте»",
+    "be": "Знайсці адну кнопку ў «Статуце»",
+    "en": "Find a certain button in the Statute"
+   },
+   "cond": {
+    "type": "flag",
+    "key": "confused"
+   }
   }
  ]
 }

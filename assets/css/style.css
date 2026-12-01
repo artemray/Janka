@@ -1084,3 +1084,13 @@ b.hit { font-weight: 700; color: var(--ink); }
 .wal-hide { display: flex; gap: 8px; align-items: flex-start; margin: 10px 0; font-size: 14px; color: var(--muted); cursor: pointer; }
 .wal-hide input { margin-top: 3px; }
 .r-example .r-ex2 { margin: 8px 0 0; padding-top: 6px; border-top: 1px solid var(--line2); font-size: 13px; color: var(--muted); }
+
+/* «Ничего не понятно» внизу «Статута» (01.12.2026) */
+.r-lost { margin: 26px 0 0; text-align: center; font-size: 12.5px; }
+.r-lost .linkbtn { color: var(--muted); text-decoration: underline dotted; text-underline-offset: 3px; }
+.r-lost-dlg { max-width: 520px; }
+.r-lost-go { display: grid; gap: 8px; margin: 10px 0 8px; }
+.r-lost-b { display: block; width: 100%; padding: 11px 14px; text-align: left; font: inherit; color: var(--ink); text-decoration: none; background: var(--paper); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 8px; cursor: pointer; }
+.r-lost-b:hover { background: #FBF6EA; }
+.r-lost-b b { display: block; font: 700 16px/1.25 var(--serif); }
+.r-lost-b span { display: block; margin-top: 2px; font-size: 13.5px; color: var(--ink2); line-height: 1.35; }

@@ -21,6 +21,7 @@ const ICON = {
   tower: '<path d="M6 21V9l-1-1V4h3v2h2V4h4v2h2V4h3v4l-1 1v12zM10 21v-4h4v4"/>',
   star: '<path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6-4.5-4.2 6.1-.7z"/>',
   coin: '<circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10h5M9.5 14h5"/>',
+  question: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5v.7M12 17v.2"/>',
   seal: '<circle cx="12" cy="10" r="6"/><path d="M8 15l-2 6 6-3 6 3-2-6"/>',
 };
 const badge = (a) => (/^img\//.test(a.icon || '') ? `<img src="${esc(a.icon)}" alt="" loading="lazy">`
@@ -41,6 +42,7 @@ function counts(m, u, ex) {
     buysMonth: hist.filter((h) => h.why === 'buy:month').length, rejected: (m.edits && m.edits.rejected) || 0,
     lands: (m.lands || []).length, villages: (m.lands || []).filter((x) => /^v:/.test(x)).length, rank: m.rank || 'крестьянин',
     created: u && u.metadata && u.metadata.creationTime ? new Date(u.metadata.creationTime).toISOString().slice(0, 10) : '',
+    flags: (() => { try { return JSON.parse(localStorage.getItem('janka-flags') || '[]'); } catch (e) { return []; } })(),   /* шуточные: кнопка «Ничего не понятно» в «Статуте» (01.12.2026) */
     memories: ex ? ex.memories : null, letters: ex ? ex.letters : null, correspondents: ex ? ex.people : null,
   };
 }
@@ -48,6 +50,7 @@ function counts(m, u, ex) {
 function test(a, c) {
   const k = a.cond || {}, t = k.type;
   if (t === 'rank') return [(k.any || []).includes(c.rank), 0, 0];
+  if (t === 'flag') return [(c.flags || []).includes(k.key), 0, 0];
   if (t === 'created') return [!!c.created && c.created <= k.before, 0, 0];
   const have = c[t]; if (have == null) return [null, 0, k.n || 1];
   return [have >= (k.n || 1), Math.min(have, k.n || 1), k.n || 1];
@@ -109,7 +112,12 @@ function render(box, res, n) {
 (async function () {
   ctx = await window.JankaReady; if (!ctx) return;
   let q = Promise.resolve(); const go = (m) => { q = q.then(() => run(m)).catch(() => {}); };   /* по очереди — без двойных окон */
-  document.addEventListener('janka-me', (e) => go(e.detail));
+  let lastM = null;
+  document.addEventListener('janka-me', (e) => { lastM = e.detail; go(e.detail); });
+  /* шуточная ачивка: страница поставила флажок — проверяем сразу, с последним ответом «me» */
+  document.addEventListener('janka-flag', () => { const u = ctx.auth.currentUser; let m = lastM;
+    if (!m && u) { try { const c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'); m = c && c.m; } catch (e) {} }
+    if (m) go(m); });
   /* страница уже получила «me» раньше нас — берём из кэша */
   ctx.A.onAuthStateChanged(ctx.auth, (u) => { if (!u) return; try { const c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'); if (c && c.m) go(c.m); } catch (e) {} });
 })();

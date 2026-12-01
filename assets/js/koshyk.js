@@ -420,6 +420,8 @@ const DC = {
   subj: L3('Документы: ', 'Дакументы: ', 'Documents: '),
   ph: L3('Например: есть сканы метрических книг костёла за 1880–1900 годы (НИАБ, ф. 937), около 300 кадров; есть индекс в Excel по деревне.', 'Напрыклад: ёсць сканы метрычных кніг касцёла за 1880–1900 гады (НГАБ, ф. 937), каля 300 кадраў; ёсць індэкс у Excel па вёсцы.', 'For example: I have scans of the church registers for 1880–1900 (NIAB, f. 937), about 300 frames, and an Excel index for the village.'),
 };
+/* то же письмо Янке — для «Статута» (кнопка «Ничего не понятно», 01.12.2026) */
+window.JankaDocs = (nm) => { if (window.JankaWrite) window.JankaWrite(JANKA_UID, 'Janka', { lead: DC.lead, subj: DC.subj + (nm || ''), ph: DC.ph }); else if (window.JankaLogin) window.JankaLogin(); };
 async function docsButton(h, t) {
   for (let i = 0; i < 20 && !h.parentNode.querySelector('.mesto-btn'); i++) await new Promise((r) => setTimeout(r, 200));
   if (h.parentNode.querySelector('.docs-btn')) return;
