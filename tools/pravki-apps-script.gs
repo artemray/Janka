@@ -33,7 +33,7 @@ function doPost(e) {
     if (!u) return out({ ok: false, err: 'auth' });
     const act = d.action || 'edit';
     if (act === 'edit') return out(addEdit(d, u));
-    if (act === 'me') { seen(u, d.sex); MEMO = {}; return out(me(u)); }
+    if (act === 'me') { seen(u, d.sex); MEMO = {}; try { pendApply(u); } catch (e) { console.warn('pend', e); } return out(me(u)); }
     if (act === 'buy') return out(buy(d, u));
     if (act === 'noRating') return out(noRating(d, u));
     if (act === 'appointInfo') return out(appointInfo(u));   // староста: кто держит что в его уезде (01.12.2026)
@@ -297,34 +297,55 @@ function starostaUezds(uid) { const r = rank(uid); return r === GK ? ['*'] : r =
 function landUezd(t) { if (/^w:/.test(t)) { const uz = siteMaps().wu[t.slice(2)]; return uz ? 'u:' + uz : ''; } return uezdOf(t); }
 function appointInfo(u) {
   const my = starostaUezds(u.localId); if (!my.length) return { ok: false, err: 'forbidden' };
+  const mine = (x) => my[0] === '*' || my.indexOf(landUezd(x)) >= 0;
   const people = rows('Люди').filter((r) => r[0]).map((r) => { const rk = normRank(r[5]);
     return { uid: String(r[0]), name: String(r[1] || '').slice(0, 80) || '—', rank: rk, sex: String(r[7] || ''),
-      lands: String(r[6] || '').split(',').map((x) => toV(x.trim())).filter((x) => x && !/^u:/.test(x) && (my[0] === '*' || my.indexOf(landUezd(x)) >= 0)) }; })
+      lands: String(r[6] || '').split(',').map((x) => toV(x.trim())).filter((x) => x && !/^u:/.test(x) && mine(x)) }; })
     .filter((p) => p.rank !== GK);
-  return { ok: true, uezds: my, me: u.localId, people };
+  /* назначения по почте, которые ждут первого входа человека: почта — только замаскированной */
+  const pend = pendRows().filter((r) => !String(r[4]).trim() && mine(String(r[2]))).map((r) => ({ email: maskEmail(String(r[1])), land: String(r[2]), row: r.row }));
+  return { ok: true, uezds: my, me: u.localId, people, pending: pend };
 }
-function appoint(d, u) {
-  const my = starostaUezds(u.localId); if (!my.length) return { ok: false, err: 'forbidden' };
-  const uid = s(d.uid, 60), t = toV(s(d.land, 120).trim()), add = d.op !== 'remove';
-  if (!/^([pvw]:[a-z0-9-]+|o:\d+)$/.test(t)) return { ok: false, err: 'data' };
-  if (my[0] !== '*' && my.indexOf(landUezd(t)) < 0) return { ok: false, err: 'notmine' };
+/* назначение по почте (решение автора 02.12.2026): почта есть в листе «Люди» — назначаем этому человеку; есть аккаунт Firebase,
+   но человек ещё не заходил после 28.11 — заводим ему строку в «Люди»; аккаунта нет — запись в лист «Назначения по почте»,
+   владение выдаётся при его первом входе с этой почтой (seen). Почта на сайте нигде не показывается. */
+const PENDH = ['Дата', 'Почта', 'Владение', 'Кто назначил (UID)', 'Выдано'];
+function pendSheet() { let sh = ss().getSheetByName('Назначения по почте'); if (!sh) { sh = ss().insertSheet('Назначения по почте'); sh.setFrozenRows(1); sh.getRange(1, 1, 1, PENDH.length).setValues([PENDH]); } return sh; }
+function pendRows() { const sh = ss().getSheetByName('Назначения по почте'); if (!sh || sh.getLastRow() < 2) return [];
+  return sh.getRange(2, 1, sh.getLastRow() - 1, PENDH.length).getValues().map((r, i) => Object.assign(r, { row: i + 2 })); }
+const maskEmail = (e) => { const m = /^(.)([^@]*)(@.*)$/.exec(e); return m ? m[1] + '•••' + m[3] : '•••'; };
+function fbUserByEmail(email) {
+  const H = { Authorization: 'Bearer ' + ScriptApp.getOAuthToken(), 'X-Goog-User-Project': FB_PROJECT };
+  const r = UrlFetchApp.fetch(`https://identitytoolkit.googleapis.com/v1/projects/${FB_PROJECT}/accounts:lookup`, { method: 'post', contentType: 'application/json', headers: H, payload: JSON.stringify({ email: [email] }), muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) return null;
+  return (JSON.parse(r.getContentText()).users || [])[0] || null;
+}
+function uidByEmail(email) {
+  const r = rows('Люди').find((x) => String(x[2]).trim().toLowerCase() === email); if (r) return String(r[0]);
+  let fu = null; try { fu = fbUserByEmail(email); } catch (e) {}
+  if (!fu || !fu.localId) return '';
+  append('Люди', [[fu.localId, fu.displayName || '', email, '', '', '', '', '']]); MEMO = {};
+  return fu.localId;
+}
+/* выдать или снять владение t человеку uid; ошибки — как в appoint */
+function landGive(uid, t, add, byGK, self) {
   const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 7).getValues();
   const i = v.findIndex((x, j) => j > 0 && String(x[0]) === uid);
   if (i < 1) return { ok: false, err: 'nouser' };
-  const tr = normRank(v[i][5]), self = uid === u.localId;
-  if (tr === GK || (tr === 'староста' && !self && my[0] !== '*')) return { ok: false, err: 'rank' };   /* князь может дать старосте деревню или храм */
+  const tr = normRank(v[i][5]);
+  if (tr === GK || (tr === 'староста' && !self && !byGK)) return { ok: false, err: 'rank' };   /* князь может дать старосте деревню или храм */
   if (/^w:/.test(t) && tr === 'староста') return { ok: false, err: 'starosta' };   /* староста не может быть державцей */
   const was = String(v[i][6] || '').split(',').map((x) => toV(x.trim())).filter(Boolean);
   let want;
   if (add) {
-    if (was.indexOf(t) >= 0) return appointInfo(u);
+    if (was.indexOf(t) >= 0) return { ok: true };
     if (t[0] !== 'p') for (let j = 1; j < v.length; j++) {   /* у деревни один дедич, у волости один державца */
       if (j === i) continue;
       if (String(v[j][6] || '').split(',').map((x) => toV(x.trim())).indexOf(t) >= 0) return { ok: false, err: 'taken', who: String(v[j][1] || '') };
     }
     want = was.concat([t]);
   } else {
-    if (was.indexOf(t) < 0) return appointInfo(u);
+    if (was.indexOf(t) < 0) return { ok: true };
     want = was.filter((x) => x !== t);
   }
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
@@ -339,7 +360,40 @@ function appoint(d, u) {
   if (add) vestLands(uid, [t]);
   MEMO = {};
   dedichyLater();
-  return appointInfo(u);
+  return { ok: true };
+}
+function appoint(d, u) {
+  const my = starostaUezds(u.localId); if (!my.length) return { ok: false, err: 'forbidden' };
+  const t = toV(s(d.land, 120).trim()), add = d.op !== 'remove';
+  if (!/^([pvw]:[a-z0-9-]+|o:\d+)$/.test(t)) return { ok: false, err: 'data' };
+  if (my[0] !== '*' && my.indexOf(landUezd(t)) < 0) return { ok: false, err: 'notmine' };
+  if (d.op === 'unpend') {   /* отменить ожидающее назначение по почте */
+    const r = pendRows().find((x) => x.row === Number(d.row) && String(x[2]) === t && !String(x[4]).trim());
+    if (r) pendSheet().deleteRow(r.row);
+    return appointInfo(u);
+  }
+  let uid = s(d.uid, 60);
+  if (!uid && d.email) {
+    const email = s(d.email, 200).trim().toLowerCase();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return { ok: false, err: 'email' };
+    uid = uidByEmail(email);
+    if (!uid) {   /* аккаунта ещё нет — ждём первого входа */
+      if (t[0] !== 'p') { const busy = rows('Люди').find((x) => String(x[6] || '').split(',').map((y) => toV(y.trim())).indexOf(t) >= 0); if (busy) return { ok: false, err: 'taken', who: String(busy[1] || '') }; }
+      pendSheet().appendRow([new Date(), email, t, u.localId, '']);
+      return Object.assign(appointInfo(u), { pendingAdded: true });
+    }
+  }
+  const r = landGive(uid, t, add, my[0] === '*', uid === u.localId);
+  return r.ok ? appointInfo(u) : r;
+}
+/* при входе: ожидающие назначения на эту почту (seen) */
+function pendApply(u) {
+  const email = String(u.email || '').trim().toLowerCase(); if (!email || !u.emailVerified) return;
+  const sh = ss().getSheetByName('Назначения по почте'); if (!sh) return;
+  pendRows().filter((r) => String(r[1]).trim().toLowerCase() === email && !String(r[4]).trim()).forEach((r) => {
+    const x = landGive(u.localId, String(r[2]), true, true, false);
+    sh.getRange(r.row, 5).setValue(x.ok ? Utilities.formatDate(new Date(), 'GMT', 'yyyy-MM-dd') : 'не выдано: ' + x.err + (x.who ? ' (' + x.who + ')' : ''));
+  });
 }
 
 /* ---------- названия и точки мест (решение автора 29.11.2026) ----------

@@ -251,10 +251,11 @@ ${dedCard(uid, P)}</span></span>`;
 const AP = {
   btnV: L3('Назначить дедича', 'Прызначыць дзедзіча', 'Appoint a dziedzic'), btnP: L3('Назначить калятара', 'Прызначыць калятара', 'Appoint a kolator'),
   now: L3('Сейчас', 'Цяпер', 'Now'), none: L3('никого', 'нікога', 'no one'), who: L3('Человек', 'Чалавек', 'Person'),
-  ph: L3('начните вводить имя', 'пачніце ўводзіць імя', 'start typing a name'), go: L3('Назначить', 'Прызначыць', 'Appoint'), rm: L3('снять', 'зняць', 'remove'),
-  lead: L3('Список — люди, которые заходили на сайт. Крестьянин станет шляхтичем.', 'Спіс — людзі, якія заходзілі на сайт. Селянін стане шляхціцам.', 'The list shows people who have signed in to the site. A peasant becomes a nobleman.'),
-  pick: L3('Выберите человека из списка.', 'Абярыце чалавека са спісу.', 'Choose a person from the list.'), done: L3('Готово.', 'Гатова.', 'Done.'),
-  err: { taken: L3('у деревни уже есть дедич', 'у вёскі ўжо ёсць дзедзіч', 'the village already has a dziedzic'), rank: L3('этому человеку здесь назначить нельзя', 'гэтаму чалавеку тут прызначыць нельга', 'this person cannot be appointed here'),
+  ph: L3('имя из списка или почта', 'імя са спісу або пошта', 'a name from the list or an email'), go: L3('Назначить', 'Прызначыць', 'Appoint'), rm: L3('снять', 'зняць', 'remove'),
+  lead: L3('Выберите человека из списка или впишите его почту. Если он ещё не заходил на сайт, владение получит при первом входе с этой почтой. Крестьянин станет шляхтичем. Почта нигде на сайте не показывается.', 'Абярыце чалавека са спісу або ўпішыце яго пошту. Калі ён яшчэ не заходзіў на сайт, уладанне атрымае пры першым уваходзе з гэтай поштай. Селянін стане шляхціцам. Пошта нідзе на сайце не паказваецца.', 'Choose a person from the list or enter their email. If they have not signed in yet, they get the holding the first time they sign in with that email. A peasant becomes a nobleman. The email is never shown on the site.'),
+  wait: L3('ждёт входа', 'чакае ўваходу', 'awaiting sign-in'), pend: L3('Назначение ждёт: человек получит его при первом входе с этой почтой.', 'Прызначэнне чакае: чалавек атрымае яго пры першым уваходзе з гэтай поштай.', 'The appointment is waiting: the person gets it the first time they sign in with this email.'),
+  pick: L3('Выберите человека из списка или впишите почту.', 'Абярыце чалавека са спісу або ўпішыце пошту.', 'Choose a person from the list or enter an email.'), done: L3('Готово.', 'Гатова.', 'Done.'),
+  err: { email: L3('почта написана с ошибкой', 'пошта напісана з памылкай', 'the email looks wrong'), taken: L3('у деревни уже есть дедич', 'у вёскі ўжо ёсць дзедзіч', 'the village already has a dziedzic'), rank: L3('этому человеку здесь назначить нельзя', 'гэтаму чалавеку тут прызначыць нельга', 'this person cannot be appointed here'),
     notmine: L3('это место не в вашем уезде', 'гэтае месца не ў вашым павеце', 'this place is not in your district'), x: L3('не вышло, попробуйте ещё раз', 'не атрымалася, паспрабуйце яшчэ раз', 'that did not work, please try again') },
 };
 function appointBtn(t) {
@@ -278,9 +279,9 @@ async function appointDialog(t) {
   d.showModal();
   let A = null; const key = await siteTarget(t);
   const draw = (msg) => {
-    const held = A.people.filter((p) => p.lands.indexOf(key) >= 0);
+    const held = A.people.filter((p) => p.lands.indexOf(key) >= 0), pend = (A.pending || []).filter((x) => x.land === key);
     d.innerHTML = `<button type="button" class="al-x" aria-label="×">×</button><h2>${esc(title)}</h2>
-      <p class="mem-lead">${esc(AP.now)}: ${held.length ? held.map((p) => `<span class="adm-land">${esc(p.name)} <button type="button" title="${esc(AP.rm)}" data-rm="${esc(p.uid)}">×</button></span>`).join(' ') : esc(AP.none)}</p>
+      <p class="mem-lead">${esc(AP.now)}: ${held.length || pend.length ? held.map((p) => `<span class="adm-land">${esc(p.name)} <button type="button" title="${esc(AP.rm)}" data-rm="${esc(p.uid)}">×</button></span>`).concat(pend.map((x) => `<span class="adm-land">${esc(x.email)} <small>(${esc(AP.wait)})</small> <button type="button" title="${esc(AP.rm)}" data-unpend="${x.row}">×</button></span>`)).join(' ') : esc(AP.none)}</p>
       <form class="mem-form ap-one"><label>${esc(AP.who)}<input list="ap-one-people" name="who" required autocomplete="off" placeholder="${esc(AP.ph)}"></label>
         <datalist id="ap-one-people">${A.people.filter((p) => held.indexOf(p) < 0).map((p) => `<option value="${esc(p.name)} · ${esc(p.uid)}">${esc(rankName(p.rank, p.sex))}</option>`).join('')}</datalist>
         <p class="mem-none">${esc(AP.lead)}</p><p class="mem-none ap-msg" aria-live="polite">${esc(msg || '')}</p>
@@ -290,13 +291,15 @@ async function appointDialog(t) {
     const run = async (body, el) => {
       if (el) el.disabled = true; m.textContent = '…';
       let r; try { r = await window.JankaApi('appoint', Object.assign({ land: key }, body)); } catch (e) { r = { ok: false, err: 'x' }; }
-      if (r && r.ok) { A = r; try { sessionStorage.removeItem('janka-owners6'); } catch (e) {} d.dataset.changed = 1; draw(AP.done); return; }
+      if (r && r.ok) { A = r; try { sessionStorage.removeItem('janka-owners6'); } catch (e) {} d.dataset.changed = 1; draw(r.pendingAdded ? AP.pend : AP.done); return; }
       if (el) el.disabled = false; m.textContent = (AP.err[r && r.err] || AP.err.x) + (r && r.who ? ' (' + r.who + ')' : '');
     };
-    f.onsubmit = (e) => { e.preventDefault(); const uid = (/·\s*(\S+)\s*$/.exec(f.who.value) || [])[1];
-      if (!uid || !A.people.some((p) => p.uid === uid)) { m.textContent = AP.pick; return; }
-      run({ uid, op: 'add' }, f.querySelector('[type=submit]')); };
+    f.onsubmit = (e) => { e.preventDefault(); const val = f.who.value.trim(), uid = (/·\s*(\S+)\s*$/.exec(val) || [])[1];
+      if (uid && A.people.some((p) => p.uid === uid)) { run({ uid, op: 'add' }, f.querySelector('[type=submit]')); return; }
+      if (/^[^@\s·]+@[^@\s·]+\.[^@\s·]+$/.test(val)) { run({ email: val, op: 'add' }, f.querySelector('[type=submit]')); return; }   /* по почте (02.12.2026) */
+      m.textContent = AP.pick; };
     d.querySelectorAll('[data-rm]').forEach((x) => x.onclick = () => run({ uid: x.dataset.rm, op: 'remove' }, x));
+    d.querySelectorAll('[data-unpend]').forEach((x) => x.onclick = () => run({ row: +x.dataset.unpend, op: 'unpend' }, x));
   };
   try { A = await window.JankaApi('appointInfo'); } catch (e) { A = null; }
   if (!A || !A.ok) { d.querySelector('.mem-none').textContent = AP.err.x; return; }
