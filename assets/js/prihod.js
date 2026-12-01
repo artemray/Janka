@@ -88,34 +88,107 @@
 
   /* дела о переходе в православие / католичество, где упомянут этот храм */
   if (data.conv && data.conv.length) drawConv();
-  if (data.sostav && data.sostav.places && data.sostav.places.length) drawSostav();
-  /* состав прихода по справочникам (1878, 1887 …): data/spravochnik/sostav-prihodov.json → tools/sostav.py */
-  function drawSostav() {
+  drawSostav();
+  document.addEventListener('janka-user', () => drawSostav());
+  /* «Деревни прихода»: состав по справочникам (data/spravochnik/sostav-prihodov.json → tools/sostav.py), ревизиям или спискам;
+     если его нет — места сайта, отнесённые к этому приходу. Калятар храма (и великий князь) добавляет деревни и убирает их
+     (решение автора 01.12.2026): сервер — action sostavEdit, лист «Состав приходов»; сводка — owners().sostav */
+  let stIdx = null;
+  async function drawSostav() {
     const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
-    /* столбцы лет — какие есть в данных: справочники (1878, 1887) или ревизии (1795, 1811…; kind: 'rev' — число жителей в индексе) */
-    const S = data.sostav, rev = S.kind === 'rev' || S.kind === 'list', list = S.kind === 'list';
-    const ys = [...new Set(S.places.flatMap((x) => Object.keys(x).filter((k) => /^y\d{4}$/.test(k)).map((k) => k.slice(1))))].sort();
-    const hasMetr = S.places.some((x) => x.metr);
+    const key = 'p:' + id;
+    const [O, vills, pls] = await Promise.all([loadOwners().catch(() => null), loadJSON('data/villages.json').catch(() => []), loadJSON('data/places.json').catch(() => [])]);
+    const ch = pls.find((x) => x.id === id) || {};
+    const uid = window.JankaUser && window.JankaUser.uid;
+    const canEdit = !!(uid && O && (uid === O.gk || (O.kal[key] || []).includes(uid)));
+    const E = (O && O.sostav && O.sostav[key]) || { add: {}, del: [] };
+    const S0 = data.sostav && data.sostav.places && data.sostav.places.length ? data.sostav : null;
+    const vb = Object.fromEntries(vills.map((v) => [v.id, v]));
+    const kmOf = (x) => (x.lat != null && ch.lat != null ? Math.round(Math.hypot((x.lat - ch.lat) * 111, (x.lng - ch.lng) * 111 * Math.cos(ch.lat * Math.PI / 180)) * 10) / 10 : null);
+    let places = S0 ? S0.places.map((x) => Object.assign({}, x))
+      : vills.filter((v) => v.parish === id).map((v) => ({ ru: v.name.ru, be: v.name.be, en: v.name.en, site: v.id, lat: v.lat, lng: v.lng }));
+    const kOf = (x) => (x.site ? 'v:' + x.site : x.osm || '');
+    places = places.filter((x) => !kOf(x) || !E.del.includes(kOf(x)));
+    const have = new Set(places.map(kOf));
+    const addK = Object.keys(E.add).filter((t) => !have.has(t));
+    const on = await osmNames(addK.filter((t) => t[0] === 'o'));
+    addK.forEach((t) => {
+      const v = t[0] === 'v' && vb[t.slice(2)], o = on[t], nm = E.add[t] || t;
+      places.push(v ? { ru: v.name.ru, be: v.name.be, en: v.name.en, site: v.id, lat: v.lat, lng: v.lng, added: true }
+        : o && o.site ? { ru: o.ru, be: o.be, en: o.en, site: o.site, added: true }
+        : { ru: (o && o.ru) || nm, be: (o && o.be) || nm, en: (o && o.en) || latBe(nm), osm: t, lat: o && o.lat, lng: o && o.lng, added: true });
+    });
+    places.forEach((x) => { if (x.km == null) { const k = kmOf(x); if (k != null) x.km = k; } });
+    if (!S0) places.sort((a, b) => (a.km == null) - (b.km == null) || (a.km || 0) - (b.km || 0) || pick(a).localeCompare(pick(b)));
+    if (!places.length && !canEdit) { $('sostav-sec').hidden = true; return; }
+    const S = S0 || { kind: 'site', sources: [] }, rev = S.kind === 'rev' || S.kind === 'list', list = S.kind === 'list';
+    const ys = [...new Set(places.flatMap((x) => Object.keys(x).filter((k) => /^y\d{4}$/.test(k)).map((k) => k.slice(1))))].sort();
+    const hasMetr = places.some((x) => x.metr);
     $('sostav-sec').hidden = false;
     $('sostav-title').textContent = L3('Деревни прихода', 'Вёскі парафіі', 'Villages of the parish');
-    $('sostav-intro').textContent = list
+    const nAdd = places.filter((x) => x.added).length, nBase = places.length - nAdd;
+    $('sostav-intro').textContent = !S0
+      ? L3(`Места, отнесённые к приходу на сайте: ${places.length}.`, `Месцы, аднесеныя да парафіі на сайце: ${places.length}.`, `Places assigned to the parish on the site: ${places.length}.`)
+      : list
       ? (ys.length > 1
-        ? L3(`По спискам прихожан ${ys.join(' и ')} годов: ${S.places.length} мест; ${S.places.filter((x) => x.lat != null).length} из них отмечены на карте.`, `Паводле спісаў парафіян ${ys.join(' і ')} гадоў: ${S.places.length} месцаў; ${S.places.filter((x) => x.lat != null).length} з іх адзначаны на мапе.`, `From the ${ys.join(' and ')} lists of parishioners: ${S.places.length} places, ${S.places.filter((x) => x.lat != null).length} of them on the map.`)
-        : L3(`По списку прихожан ${ys[0]} года: ${S.places.length} мест; ${S.places.filter((x) => x.lat != null).length} из них отмечены на карте.`, `Паводле спісу парафіян ${ys[0]} года: ${S.places.length} месцаў; ${S.places.filter((x) => x.lat != null).length} з іх адзначаны на мапе.`, `From the ${ys[0]} list of parishioners: ${S.places.length} places, ${S.places.filter((x) => x.lat != null).length} of them on the map.`))
+        ? L3(`По спискам прихожан ${ys.join(' и ')} годов: ${nBase} мест; ${places.filter((x) => x.lat != null).length} из них отмечены на карте.`, `Паводле спісаў парафіян ${ys.join(' і ')} гадоў: ${nBase} месцаў; ${places.filter((x) => x.lat != null).length} з іх адзначаны на мапе.`, `From the ${ys.join(' and ')} lists of parishioners: ${nBase} places, ${places.filter((x) => x.lat != null).length} of them on the map.`)
+        : L3(`По списку прихожан ${ys[0]} года: ${nBase} мест; ${places.filter((x) => x.lat != null).length} из них отмечены на карте.`, `Паводле спісу парафіян ${ys[0]} года: ${nBase} месцаў; ${places.filter((x) => x.lat != null).length} з іх адзначаны на мапе.`, `From the ${ys[0]} list of parishioners: ${nBase} places, ${places.filter((x) => x.lat != null).length} of them on the map.`))
       : rev
-      ? L3(`По ревизским сказкам ${ys[0]}–${ys[ys.length - 1]} годов: ${S.places.length} населённых пунктов прихода.`, `Паводле рэвізскіх казак ${ys[0]}–${ys[ys.length - 1]} гадоў: ${S.places.length} населеных пунктаў парафіі.`, `From the revision lists of ${ys[0]}–${ys[ys.length - 1]}: ${S.places.length} places of the parish.`)
-      : L3(`По церковным справочникам ${ys.join(' и ')} годов: ${S.places.length} населённых пунктов. Названия в столбцах лет — как в книге. «(?)» — сопоставление с нынешней деревней не подтверждено.`,
-      `Паводле царкоўных даведнікаў ${ys.join(' і ')} гадоў: ${S.places.length} населеных пунктаў. Назвы ў слупках гадоў — як у кнізе. «(?)» — супастаўленне з цяперашняй вёскай не пацверджана.`,
-      `From the church directories of ${ys.join(' and ')}: ${S.places.length} places. Names in the year columns are as in the book. “(?)” — the match with today's village is unverified.`);
+      ? L3(`По ревизским сказкам ${ys[0]}–${ys[ys.length - 1]} годов: ${nBase} населённых пунктов прихода.`, `Паводле рэвізскіх казак ${ys[0]}–${ys[ys.length - 1]} гадоў: ${nBase} населеных пунктаў парафіі.`, `From the revision lists of ${ys[0]}–${ys[ys.length - 1]}: ${nBase} places of the parish.`)
+      : L3(`По церковным справочникам ${ys.join(' и ')} годов: ${nBase} населённых пунктов. Названия в столбцах лет — как в книге. «(?)» — сопоставление с нынешней деревней не подтверждено.`,
+      `Паводле царкоўных даведнікаў ${ys.join(' і ')} гадоў: ${nBase} населеных пунктаў. Назвы ў слупках гадоў — як у кнізе. «(?)» — супастаўленне з цяперашняй вёскай не пацверджана.`,
+      `From the church directories of ${ys.join(' and ')}: ${nBase} places. Names in the year columns are as in the book. “(?)” — the match with today's village is unverified.`);
+    if (S0 && nAdd) $('sostav-intro').textContent += ' ' + L3(`Ещё ${nAdd} — добавлены калятаром храма.`, `Яшчэ ${nAdd} — дададзены калятарам храма.`, `${nAdd} more added by the church's kolator.`);
     $('sthead').innerHTML = `<tr><th>${esc(L3('Деревня (ныне)', 'Вёска (цяпер)', 'Village (today)'))}</th>${ys.map((y) => `<th${rev ? ' class="num"' : ''}>${y}</th>`).join('')}${hasMetr ? `<th>${esc(L3('В метриках', 'У метрыках', 'In the registers'))}</th>` : ''}<th class="num">${esc(L3('от храма', 'ад храма', 'from church'))}</th></tr>`;
-    $('stbody').innerHTML = S.places.map((x) => {
+    const xT = L3('Убрать из прихода', 'Прыбраць з парафіі', 'Remove from the parish');
+    $('stbody').innerHTML = places.map((x) => {
       const nm = esc(pick(x)) + (x.unsure ? ' <span class="hhn" style="display:inline">(?)</span>' : '');
       const now = x.now ? ` <span class="hhn" style="display:inline">${esc(L3('ныне', 'цяпер', 'now'))} ${esc(pick(x.now))}</span>` : '';   /* как записано в книге — не показываем (решение автора 30.11.2026), оно есть в alt места для поиска */
-      const link = (x.site ? `<a href="derevnja.html?v=${encodeURIComponent(x.site)}">${nm}</a>` : x.parishLink ? `<a href="prihod.html?p=${encodeURIComponent(x.parishLink)}">${nm}</a>` : nm) + now;
-      return `<tr><td>${link}</td>${ys.map((y) => `<td${rev ? ' class="num"' : ''}>${esc(x['y' + y] || '—')}</td>`).join('')}${hasMetr ? `<td>${x.metr ? '✓' : ''}</td>` : ''}<td class="num nowrap">${x.km != null && x.km >= 0.5 ? esc(String(x.km).replace('.', LANG === 'en' ? '.' : ',')) + ' ' + L3('км', 'км', 'km') : ''}</td></tr>`;
-    }).join('');
-    $('sostav-note').textContent = S.note ? pick(S.note) : '';
-    $('sostav-src').innerHTML = esc(L3('Источники: ', 'Крыніцы: ', 'Sources: ')) + S.sources.map((s) => s.link ? `<a href="${esc(s.link)}"${/^https?:/.test(s.link) ? ' target="_blank" rel="noopener"' : ''}>${esc(s.ru)}</a>` : esc(s.ru)).join('; ') + '.';
+      const link = (x.site ? `<a href="derevnja.html?v=${encodeURIComponent(x.site)}">${nm}</a>` : x.osm ? `<a href="derevnja.html?o=${encodeURIComponent(x.osm.slice(2))}">${nm}</a>` : x.parishLink ? `<a href="prihod.html?p=${encodeURIComponent(x.parishLink)}">${nm}</a>` : nm) + now;
+      const del = canEdit && kOf(x) ? `<button type="button" class="st-x" data-k="${esc(kOf(x))}" title="${esc(xT)}" aria-label="${esc(xT)}">×</button>` : '';
+      return `<tr${x.added ? ' class="st-added"' : ''}><td>${link}</td>${ys.map((y) => `<td${rev ? ' class="num"' : ''}>${esc(x['y' + y] || '—')}</td>`).join('')}${hasMetr ? `<td>${x.metr ? '✓' : ''}</td>` : ''}<td class="num nowrap">${x.km != null && x.km >= 0.5 ? esc(String(x.km).replace('.', LANG === 'en' ? '.' : ',')) + ' ' + L3('км', 'км', 'km') : ''}${del}</td></tr>`;
+    }).join('') || `<tr><td colspan="${2 + ys.length + (hasMetr ? 1 : 0)}" class="empty">${esc(L3('Деревень пока нет.', 'Вёсак пакуль няма.', 'No villages yet.'))}</td></tr>`;
+    $('sostav-note').textContent = S0 && S.note ? pick(S.note) : '';
+    $('sostav-src').innerHTML = S.sources.length ? esc(L3('Источники: ', 'Крыніцы: ', 'Sources: ')) + S.sources.map((s) => s.link ? `<a href="${esc(s.link)}"${/^https?:/.test(s.link) ? ' target="_blank" rel="noopener"' : ''}>${esc(s.ru)}</a>` : esc(s.ru)).join('; ') + '.' : '';
+    /* правка состава — только калятару */
+    let ed = $('sostav-edit');
+    if (!canEdit) { if (ed) ed.remove(); return; }
+    if (!ed) { ed = document.createElement('div'); ed.id = 'sostav-edit'; ed.className = 'st-edit'; $('sostav-note').before(ed); }
+    ed.innerHTML = `<button type="button" class="linkbtn st-open">+ ${esc(L3('Добавить деревню в приход', 'Дадаць вёску ў парафію', 'Add a village to the parish'))}</button>
+      <div class="st-pick" hidden><input type="search" autocomplete="off" placeholder="${esc(L3('Название деревни', 'Назва вёскі', 'Village name'))}"><ul class="mp-list" role="listbox"></ul>
+      <p class="st-msg"></p></div>`;
+    const box = ed.querySelector('.st-pick'), q = box.querySelector('input'), ul = box.querySelector('ul'), msg = box.querySelector('.st-msg');
+    let found = [];
+    const send = async (op, place, name) => {
+      msg.textContent = L3('сохраняю…', 'захоўваю…', 'saving…');
+      try {
+        const r = await window.JankaApi('sostavEdit', { p: key, place, op, name });
+        if (!r || !r.ok) { msg.textContent = r && r.err === 'forbidden' ? L3('Менять состав прихода может только калятар храма.', 'Мяняць склад парафіі можа толькі калятар храма.', 'Only the church’s kolator can change the parish.') : L3('Не удалось сохранить.', 'Не ўдалося захаваць.', 'Could not save.'); return; }
+        O.sostav = r.sostav || {};
+        try { const c = JSON.parse(sessionStorage.getItem('janka-owners5') || 'null'); if (c) { c.o.sostav = O.sostav; sessionStorage.setItem('janka-owners5', JSON.stringify(c)); } } catch (e) {}
+        drawSostav();
+      } catch (e) { msg.textContent = L3('Не удалось сохранить.', 'Не ўдалося захаваць.', 'Could not save.'); }
+    };
+    $('stbody').querySelectorAll('.st-x').forEach((b) => b.addEventListener('click', () => {
+      const tr = b.closest('tr'), nm = tr.querySelector('td').textContent.trim();
+      if (!confirm(L3(`Убрать «${nm}» из деревень прихода?`, `Прыбраць «${nm}» з вёсак парафіі?`, `Remove “${nm}” from the villages of the parish?`))) return;
+      send('remove', b.dataset.k, nm);
+    }));
+    ed.querySelector('.st-open').addEventListener('click', () => { box.hidden = !box.hidden; if (!box.hidden) q.focus(); });
+    const show = async () => {
+      const v = norm(q.value).trim();
+      if (v.length < 2) { ul.innerHTML = ''; return; }
+      if (!stIdx) { ul.innerHTML = `<li class="mp-msg">${esc(L3('загружаю…', 'загружаю…', 'loading…'))}</li>`;
+        const X = await loadJSON('data/mesta-vybor.json');
+        stIdx = X.p.map((e) => ({ key: typeof e[0] === 'number' ? 'o:' + e[0] : e[0], ru: e[1], be: e[2] || e[1], lat: e[3], lng: e[4], d: X.d[e[5]], n: norm(e[1] || e[2] || ''), nb: norm(e[2] || e[1] || ''), site: typeof e[0] === 'string' })); }
+      const sc = (x) => (x.n === v || x.nb === v ? 0 : x.n.startsWith(v) || x.nb.startsWith(v) ? 1 : (' ' + x.n).includes(' ' + v) ? 2 : 9);
+      found = stIdx.map((x) => [sc(x), x]).filter((a) => a[0] < 9).map((a) => { const k = kmOf(a[1]); return [a[0], k == null ? 9999 : k, a[1]]; })
+        .sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, 12).map((a) => Object.assign({ km: a[1] }, a[2]));
+      ul.innerHTML = found.length ? found.map((x, i) => `<li role="option" data-i="${i}">${esc(LANG === 'be' ? x.be : LANG === 'en' ? latBe(x.be) : x.ru)}${x.d ? ` <span class="mp-d">· ${esc(LANG === 'be' ? x.d[1] : x.d[0])}</span>` : ''}${x.km < 9999 ? ` <span class="mp-d">· ${esc(String(x.km).replace('.', ','))} ${esc(L3('км', 'км', 'km'))}</span>` : ''}</li>`).join('')
+        : `<li class="mp-msg">${esc(L3('Ничего не нашлось.', 'Нічога не знайшлося.', 'Nothing found.'))}</li>`;
+    };
+    let tm; q.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(show, 150); });
+    ul.addEventListener('click', (e) => { const li = e.target.closest('[data-i]'); if (!li) return; const x = found[+li.dataset.i]; send('add', x.key, x.ru); });
   }
   async function drawConv() {
     const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);

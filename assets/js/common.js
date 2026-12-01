@@ -481,7 +481,7 @@ function loadOwners(fresh) {
     if (!fresh) { try { const c = JSON.parse(sessionStorage.getItem('janka-owners5') || 'null'); if (c && Date.now() - c.t < 60000) return c.o; } catch (e) {} }
     const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"owners"}' })).json();
     if (!r || !r.ok) return null;
-    const o = { owners: r.owners || {}, kal: r.kal || {}, people: r.people || {}, places: r.places || {}, gk: r.gk || '', osm: r.osm || [], newp: r.newp || {} };
+    const o = { owners: r.owners || {}, kal: r.kal || {}, people: r.people || {}, places: r.places || {}, gk: r.gk || '', osm: r.osm || [], newp: r.newp || {}, sostav: r.sostav || {} };
     try { sessionStorage.setItem('janka-owners5', JSON.stringify({ t: Date.now(), o })); } catch (e) {}
     return o;
   })().catch(() => null));

@@ -43,6 +43,7 @@ function doPost(e) {
     if (act === 'claim') return out(claim(d, u));
     if (act === 'osmAdd') return out(osmAdd(d, u));
     if (act === 'osmPlace') return out(osmPlace(d, u));
+    if (act === 'sostavEdit') return out(sostavEdit(d, u));
     if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands' || act === 'claimReview' || act === 'verifyEmail') {          // «Управление» — только князь
       if (rank(u.localId) !== GK) return out({ ok: false, err: 'forbidden' });
       if (act === 'verifyEmail') return out(verifyEmail(d));
@@ -220,7 +221,7 @@ function owners() {
       since: r[3] instanceof Date ? Utilities.formatDate(r[3], 'GMT', 'yyyy-MM-dd') : '' };
   });
   const gk = rows('Люди').find((r) => normRank(r[5]) === GK);
-  const res = { ok: true, owners: o, kal, people, places: placesMap(), osm: osmList(o), newp: newPlaces().by, gk: gk ? String(gk[0]) : '' };
+  const res = { ok: true, owners: o, kal, people, places: placesMap(), osm: osmList(o), newp: newPlaces().by, gk: gk ? String(gk[0]) : '', sostav: sostavMap() };
   try { c.put('owners3', JSON.stringify(res), 300); } catch (e) {}
   return res;
 }
@@ -563,6 +564,37 @@ function osmAdd(d, u) {
   finally { lock.releaseLock(); }
   CacheService.getScriptCache().remove('owners3');
   return { ok: true };
+}
+
+/* ---------- состав прихода (решение автора 01.12.2026) ----------
+   Калятар храма (и великий князь; державца и староста — в своей волости и уезде, как с правками) добавляет деревни
+   в «Деревни прихода» на странице храма и убирает их. Лист «Состав приходов» (создаётся сам):
+   Дата | Приход (p:) | Действие (добавлена / убрана) | Место (v:/o:) | Название | Кто | UID.
+   В силе последнее действие по паре «приход + место»; сайт получает сводку в owners() → sostav. */
+const SOH = ['Дата', 'Приход', 'Действие', 'Место', 'Название', 'Кто', 'UID'];
+function sostavSheet() {
+  let sh = ss().getSheetByName('Состав приходов');
+  if (!sh) { sh = ss().insertSheet('Состав приходов'); sh.setFrozenRows(1); sh.getRange(1, 1, 1, SOH.length).setValues([SOH]); }
+  return sh;
+}
+function sostavEdit(d, u) {
+  const p = s(d.p, 80), place = s(d.place, 80), op = d.op === 'remove' ? 'убрана' : d.op === 'add' ? 'добавлена' : '';
+  if (!/^p:[a-z0-9-]+$/.test(p) || !/^(v:[a-z0-9-]+|o:\d+)$/.test(place) || !op) return { ok: false, err: 'data' };
+  if (!canApply(u.localId, p)) return { ok: false, err: 'forbidden' };
+  const sh = sostavSheet(), lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try { sh.getRange(sh.getLastRow() + 1, 1, 1, SOH.length).setValues([safe([new Date(), p, op, place, s(d.name, 120), s(u.displayName || u.email, 80), u.localId])]); }
+  finally { lock.releaseLock(); }
+  CacheService.getScriptCache().remove('owners3');
+  return { ok: true, sostav: sostavMap() };
+}
+function sostavMap() {
+  const sh = ss().getSheetByName('Состав приходов'); if (!sh) return {};
+  const last = {};
+  sh.getDataRange().getValues().slice(1).forEach((r) => { const p = String(r[1]), t = String(r[3]); if (p && t) last[p + '|' + t] = [String(r[2]).trim(), String(r[4] || '')]; });
+  const m = {};
+  Object.keys(last).forEach((k) => { const [p, t] = k.split('|'), [op, nm] = last[k], e = m[p] = m[p] || { add: {}, del: [] };
+    if (op === 'убрана') e.del.push(t); else e.add[t] = nm; });
+  return m;
 }
 
 /* ---------- подтвердить почту вручную (решение автора 30.11.2026) ----------

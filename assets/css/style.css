@@ -976,3 +976,11 @@ b.hit { font-weight: 700; color: var(--ink); }
 .sbar .geo label.off select { width: 140px; }
 .sbar .geo select[data-k="g"] { width: 236px; } .sbar .geo select[data-k="u"] { width: 170px; }
 .sbar .geo { gap: 8px 12px; }
+/* состав прихода: калятар добавляет и убирает деревни (01.12.2026) */
+.st-x { margin-left: 8px; border: 0; background: none; color: #B9AE98; font-size: 16px; line-height: 1; cursor: pointer; padding: 0 2px; vertical-align: -1px; }
+.st-x:hover { color: #9B3B2E; }
+.st-edit { margin: 10px 0 4px; }
+.st-pick { margin-top: 8px; max-width: 460px; }
+.st-pick input { width: 100%; box-sizing: border-box; font: inherit; padding: 8px 12px; border: 1px solid var(--line2, #e3dccb); border-radius: 10px; background: #fff; }
+.st-msg:empty { display: none; }
+.st-msg { font-size: 13px; color: var(--muted, #6b6457); margin: 6px 0 0; }
