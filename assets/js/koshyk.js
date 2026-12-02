@@ -30,7 +30,7 @@ const S = {
   allTill: (d) => L3(`ко всем записям — до ${d}`, `да ўсіх запісаў — да ${d}`, `to all records — until ${d}`),
   allNo: L3('ко всем записям — нет', 'да ўсіх запісаў — няма', 'to all records — none'),
   /* пока записи не закрыты (window.JANKA_OPEN в firebase-config.js), доступ есть у всех */
-  allOpen: L3('ко всем записям — открыт всем, пока бесплатно', 'да ўсіх запісаў — адкрыты ўсім, пакуль бясплатна', 'to all records — open to everyone, free for now'),
+  allOpen: L3('пока доступ ко всем записям открыт всем', 'пакуль доступ да ўсіх запісаў адкрыты ўсім', 'for now, all records are open to everyone'),
   openNote: L3('покупать пока не нужно', 'купляць пакуль не трэба', 'no need to buy yet'),
   items: L3('Открыты навсегда:', 'Адкрыты назаўсёды:', 'Unlocked for good:'),
   buyMonth: (p) => L3(`Месяц ко всем записям — ${money(p.month, 1)}`, `Месяц да ўсіх запісаў — ${money(p.month, 1)}`, `A month of access to all records — ${money(p.month, 1)}`),
