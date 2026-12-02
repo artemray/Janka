@@ -21,7 +21,7 @@
   {
    "key": "rad-1935-29",
    "type": "revision",
-   "sheet": "1zfx4vPtjsIUUMKCVB3K6qkUyl-9Ikl0QfXpoitKFH-s",
+   "sheet": "1FQ91AwPosCI_yzYGyrJ5IUF0_Vyu9VSKtcJKpzW3kcY",
    "title": {
     "ru": "Список избирателей участка № 29 (Вазгелы)",
     "be": "Спіс выбаршчыкаў участка № 29 (Вазгелы)",
@@ -139,7 +139,10 @@
       "en": "voter list of 1935"
      }
     }
-   ]
+   ],
+   "sheetTab": "Участок 29",
+   "sheetShared": 1,
+   "srcWhere": "A = 'ЗГАМол, ф. 393, оп. 2, д. 31'"
   }
  ]
 }

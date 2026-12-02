@@ -12,6 +12,7 @@
 документ на страницах мест (data/villages/<id>.json, data/villages.json) и места в волости (data/spravochnik/volosti.json).
 
 Запуск: python3 tools/izbirateli.py ФАЙЛ tools/izb/<key>.json [--sheet ID]
+Несколько дел в одной Google-таблице (по листу на дело): в конфиге "sheetTab": "<лист>"; таблицу собирает tools/izbirateli_google.py.
 Печатает число строк, уникальных строк и мест."""
 import argparse, collections, csv, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -180,6 +181,8 @@ for pid, p in used.items():
            'downloads': [{'label': 'Для ИИ (TXT)', 'href': f'downloads/{KEY}-dlya-ii.txt', 'primary': True}, {'label': 'Excel', 'href': 'xlsx'}, {'label': 'CSV', 'href': f'data/docs/{KEY}/zhiteli.csv'}],
            'year': '1935', 'filter': {'col': 'Населённый пункт', 'vals': [p['ru']], 'main': [p['ru']]}, 'findKeys': None, 'siblings': sibs, 'srcYear': None,
            'leavesWord': None, 'catCol': 'Категория', 'placeInfo': None, 'finds': [], 'sources': srcs, 'senders': senders}
+    if C.get('sheetTab'):   # общая таблица нескольких участков (слово автора 02.12.2026): записи — лист sheetTab, источники — строка своего шифра
+        doc.update({'sheetTab': C['sheetTab'], 'sheetShared': 1, 'srcWhere': f"A = '{T['srcCode']}'"})
     vf = P('data/villages', pid + '.json')
     j = json.load(open(vf, encoding='utf-8')) if os.path.exists(vf) else {'id': pid, 'name': name, 'kind': KIND[p.get('kind', 'village')], 'parish': None, 'alt': alt, 'region': region}
     if a.sheet == '' and os.path.exists(vf):   # перезапуск без --sheet не теряет id таблицы

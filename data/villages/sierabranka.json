@@ -21,7 +21,7 @@
   {
    "key": "rad-1935-27",
    "type": "revision",
-   "sheet": "1FC34kBZaKK-z855ZVHtpsOWhKHHetaxIP0DFA7_a2VU",
+   "sheet": "1FQ91AwPosCI_yzYGyrJ5IUF0_Vyu9VSKtcJKpzW3kcY",
    "title": {
     "ru": "Список избирателей участка № 27 (Радошковичи)",
     "be": "Спіс выбаршчыкаў участка № 27 (Радашковічы)",
@@ -119,7 +119,10 @@
       "en": "voter list of 1935"
      }
     }
-   ]
+   ],
+   "sheetTab": "Участок 27",
+   "sheetShared": 1,
+   "srcWhere": "A = 'ЗГАМол, ф. 393, оп. 2, д. 19'"
   }
  ]
 }

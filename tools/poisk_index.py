@@ -14,6 +14,7 @@ for v in V:
         if d.get('type') in ('list', 'conv'): continue
         k = d['csv']['zhiteli']
         e = out.setdefault(k, {'sheet': d.get('sheet') or '', 'local': bool(d.get('local')), 'sheetByYear': bool(d.get('sheetByYear')), 'vs': []})
+        if d.get('sheetTab') and not d.get('sheetWhere'): e['tab'] = d['sheetTab']   # общая таблица: свой лист записей
         e['vs'].append({'v': v['id'], 'type': d['type'], 'year': d.get('year'), 'filter': d['filter']})
 json.dump([dict(k=k, **e) for k, e in out.items()], open(R + 'data/poisk-docs.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('poisk-docs:', len(out), 'документов,', sum(len(e['vs']) for e in out.values()), 'привязок к местам,', os.path.getsize(R + 'data/poisk-docs.json') // 1024, 'КБ')

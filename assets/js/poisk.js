@@ -53,7 +53,7 @@ const POISK_VER = ((document.currentScript && document.currentScript.src) || '')
     /* документы мест: указатель data/poisk-docs.json (собирает tools/poisk_index.py) — один файл вместо JSON каждого места */
     const vById = Object.fromEntries(vills.map((x) => [x.id, x]));
     const pdocs = await loadJSON('data/poisk-docs.json').catch(() => []);
-    pdocs.forEach((e) => jobs.push({ key: `v:${e.k}`, local: () => loadCSV(e.k), sheet: e.sheet && !e.local && !e.sheetByYear && (() => loadSheet(e.sheet, 'Жители', 'ID')),
+    pdocs.forEach((e) => jobs.push({ key: `v:${e.k}`, local: () => loadCSV(e.k), sheet: e.sheet && !e.local && !e.sheetByYear && (() => loadSheet(e.sheet, e.tab || 'Жители', 'ID')),
       make: (rows) => e.vs.flatMap((x) => { const vv = vById[x.v]; if (!vv) return []; const rr = rows.filter((r) => x.filter.vals.includes(r[x.filter.col] || '') && (!x.filter.year || r['Год'] === x.filter.year)); return x.type === 'inventory' ? invRows(vv, x, rr) : revRows(vv, rr); }) }));
     /* публикации Е. К. Анищенко: один файл на все вошедшие места */
     /* с 02.12.2026 — все записи: без точного места строка ведёт на страницу документа (dokument.html), место — «как в документе» */

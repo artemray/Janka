@@ -21,7 +21,7 @@
   {
    "key": "rad-1935-28",
    "type": "revision",
-   "sheet": "1JuQbhPd7XMHnMQgAkf76sLxWm7cGAymgRlFSVFsPHKc",
+   "sheet": "1FQ91AwPosCI_yzYGyrJ5IUF0_Vyu9VSKtcJKpzW3kcY",
    "title": {
     "ru": "Список избирателей участка № 28",
     "be": "Спіс выбаршчыкаў участка № 28",
@@ -139,7 +139,10 @@
       "en": "voter list of 1935"
      }
     }
-   ]
+   ],
+   "sheetTab": "Участок 28",
+   "sheetShared": 1,
+   "srcWhere": "A = 'ЗГАМол, ф. 393, оп. 2, д. 30'"
   }
  ]
 }

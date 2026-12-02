@@ -46754,16 +46754,6 @@
   "parish": null,
   "revisions": [
    {
-    "key": "rad-1935-29",
-    "year": 1935,
-    "kind": "list",
-    "state": "indexed",
-    "n": 1,
-    "households": 0,
-    "m": 1,
-    "f": 0
-   },
-   {
     "key": "rad-1935-28",
     "year": 1935,
     "kind": "list",
@@ -46772,6 +46762,16 @@
     "households": 0,
     "m": 1,
     "f": 3
+   },
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
    }
   ],
   "page": true,
