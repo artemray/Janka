@@ -132,7 +132,7 @@ async function placeSection() {
   const list = sec.querySelector('.mem-list');
   try {
     const snap = await F.getDocs(F.query(F.collection(db, 'stories'), F.where('target', 'in', await aliasesOf(target)), F.where('status', 'in', ['published', 'verified'])));
-    const items = snap.docs.map((d) => d.data()).sort(byDate);
+    const items = await liveNames(snap.docs.map((d) => d.data()).sort(byDate), 'authorUid', 'authorName');   /* имя автора — нынешнее */
     list.innerHTML = items.length ? items.map(card).join('') : `<p class="mem-none">${esc(S.none)}</p>`;
     list.querySelectorAll('.mem-more').forEach((b) => b.addEventListener('click', () => { b.closest('.mem-card').classList.add('open'); b.remove(); }));
   } catch (e) { list.innerHTML = `<p class="mem-none">${esc(S.none)}</p>`; }
@@ -144,7 +144,7 @@ async function villageMode() {
   const JF = window.JankaFinds = window.JankaFinds || { mem: [] };
   try {
     const snap = await F.getDocs(F.query(F.collection(db, 'stories'), F.where('target', 'in', await aliasesOf(target)), F.where('status', 'in', ['published', 'verified'])));
-    JF.mem = snap.docs.map((d) => ({ ...d.data(), mem: true })).sort(byDate);
+    JF.mem = await liveNames(snap.docs.map((d) => ({ ...d.data(), mem: true })).sort(byDate), 'authorUid', 'authorName');
     if (JF.redraw) JF.redraw();
   } catch (e) {}
   const hero = document.getElementById('hero');
@@ -342,6 +342,7 @@ async function modSection(box, u, lands) {
       const [p, ver] = await Promise.all([get(['pending', 'published']), get(['verified'])]);
       pend = p.map((d) => ({ id: d.id, ...d.data() })).filter((s) => s.authorUid !== u.uid).sort(byDate).reverse();
       done = ver.map((d) => ({ id: d.id, ...d.data() })).sort(byDate);
+      await liveNames(pend.concat(done), 'authorUid', 'authorName');
     }
     /* по одному (решение автора 01.12.2026): одно воспоминание, «Одобрить» / «Не одобрить», листание ← → */
     if (cur >= pend.length) cur = Math.max(0, pend.length - 1);

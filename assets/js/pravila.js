@@ -277,7 +277,7 @@
       if (!got.length) throw 0;
       const nm = await landNames(got.flatMap(([k]) => r[k].lands || []));
       box.querySelector('.r-top-list').innerHTML = got.map(([k, title]) => { const P = r[k], sx = P.sex === 'f' ? 'f' : 'm';
-        return `<div class="r-top-it"><img src="img/ava/${AV[P.rank] || 'k'}-${sx}1.webp" alt="" width="52" height="52" loading="lazy"><div><small>${esc(typeof title === 'function' ? title(P.sex === 'f') : title)}</small><b>${esc(P.name)}</b><span>${esc(status(P, nm))}</span></div></div>`; }).join('');
+        return `<div class="r-top-it"><img src="img/ava/${AV[P.rank] || 'k'}-${sx}1.webp" alt="" width="52" height="52" loading="lazy"><div><small>${esc(typeof title === 'function' ? title(P.sex === 'f') : title)}</small><b>${esc(P.name)}</b>${P.tag ? ` <small class="p-tag">@${esc(P.tag)}</small>` : ''}<span>${esc(status(P, nm))}</span></div></div>`; }).join('');
     } catch (e) { box.hidden = true; }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadRating); else setTimeout(loadRating, 0);

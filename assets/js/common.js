@@ -87,6 +87,36 @@ let LANG = detectLang();
 const t = (k) => (I18N[LANG] && I18N[LANG][k] !== undefined ? I18N[LANG][k] : I18N.ru[k]);
 const pick = (obj) => (obj == null ? '' : typeof obj === 'string' ? obj : obj[LANG] || obj.ru || '');
 
+/* теги людей (решение автора 02.12.2026): @ник аккаунта, лист «Люди», колонка J. Человек в списках — «Имя @тег · UID»;
+   pickPerson понимает и выбор из списка, и вписанный @тег */
+const tagAt = (p) => (p && p.tag ? '@' + p.tag : '');
+function pickPerson(val, people) {
+  const v = String(val || '').trim(), uid = (/·\s*(\S+)\s*$/.exec(v) || [])[1];
+  if (uid) { const p = people.find((x) => x.uid === uid); if (p) return p; }
+  const t = v.replace(/^@+/, '').toLowerCase();
+  return (/^[a-z][a-z0-9_.]{1,29}$/.test(t) && people.find((x) => x.tag === t)) || null;
+}
+/* имена людей — всегда нынешние, из листа «Люди» (решение автора 02.12.2026): подпись «Индекс прислал», письма и воспоминания
+   хранят имя на момент записи; при показе оно заменяется нынешним по UID (action person, по 20 за запрос; кэш на вкладку) */
+const LIVE = {};
+async function livePeople(uids) {
+  const need = [...new Set((uids || []).filter((u) => u && /^[A-Za-z0-9]{10,40}$/.test(u) && !(u in LIVE)))];
+  if (need.length && window.JANKA_EDITS) {
+    for (let i = 0; i < need.length; i += 20) {
+      const part = need.slice(i, i + 20);
+      try { const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'person', uids: part }) })).json();
+        if (r && r.ok) part.forEach((u) => { LIVE[u] = (r.people || {})[u] || null; }); } catch (e) {}
+    }
+  }
+  const out = {}; (uids || []).forEach((u) => { if (LIVE[u]) out[u] = LIVE[u]; }); return out;
+}
+/* подставить нынешние имена в список (поле имени — nameKey, UID — uidKey); пустое имя (аноним) не трогаем */
+async function liveNames(list, uidKey, nameKey) {
+  const P = await livePeople((list || []).map((x) => x[uidKey]));
+  (list || []).forEach((x) => { const p = P[x[uidKey]]; if (p && p.name && x[nameKey]) x[nameKey] = p.name; });
+  return list;
+}
+const personOpt = (p) => `${p.name || '—'}${p.tag ? ' @' + p.tag : ''} · ${p.uid}`;
 function esc(v) {
   return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 }

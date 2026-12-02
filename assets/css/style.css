@@ -1117,3 +1117,12 @@ b.hit { font-weight: 700; color: var(--ink); }
 #appoint-dlg .ap-msg { padding: 8px 12px; background: #F3EEDF; border-radius: 8px; color: var(--ink2); }
 #appoint-dlg .ap-one .mem-btns { margin-top: 4px; }
 #appoint-dlg .mem-lead { margin: 6px 0 14px; line-height: 2; }
+/* теги людей (@ник, 02.12.2026) */
+.p-tag { font-weight: 400; font-size: .85em; color: var(--muted); white-space: nowrap; }
+.r-top-it small.p-tag { display: inline; text-transform: none; letter-spacing: 0; font-size: 12px; }
+.tag-dd .p-tag { font-weight: 600; color: inherit; font-size: 1em; }
+.tag-form { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 6px; }
+.tag-form input { width: 14em; max-width: 100%; }
+.tag-form .tag-at { color: var(--muted); }
+.tag-form small { flex-basis: 100%; }
+.tag-msg:empty { display: none; }

@@ -267,7 +267,9 @@ function drawPage(u) {
   anf.addEventListener('submit', async (e) => {
     e.preventDefault();
     const v = anf.name.value.trim(); if (!v) return;
-    try { await A.updateProfile(u, { displayName: v }); an.querySelector('.an-v').textContent = v; anOpen(false); drawHead(u); } catch (er) { say(errText(er)); }
+    try { await A.updateProfile(u, { displayName: v }); an.querySelector('.an-v').textContent = v; anOpen(false); drawHead(u); } catch (er) { say(errText(er)); return; }
+    /* новое имя — сразу в лист «Люди» (оттуда его берут подписи, вести, держатели мест, рейтинг): свежий токен и запрос «me» (02.12.2026) */
+    try { await u.getIdToken(true); ['janka-owners6', 'janka-me-' + u.uid].forEach((k) => sessionStorage.removeItem(k)); if (window.JankaMe) await window.JankaMe(true); } catch (er) {}
   });
   const pk = page.querySelector('.ava-pick');
   page.querySelector('[data-ava]').addEventListener('click', () => { pk.hidden = !pk.hidden; });

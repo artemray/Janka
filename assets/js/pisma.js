@@ -10,7 +10,7 @@ const S = {
   to: L3('Письмо', 'Ліст', 'Letter to'),
   newL: L3('Новое письмо', 'Новы ліст', 'New letter'),
   toF: L3('Кому', 'Каму', 'To'), subj: L3('Тема', 'Тэма', 'Subject'),
-  toPh: L3('Имя участника — начните вводить', 'Імя ўдзельніка — пачніце ўводзіць', 'Member name — start typing'),
+  toPh: L3('Имя или @тег участника', 'Імя або @тэг удзельніка', 'Member name or @tag'),
   subjPh: L3('Например: Шишковцы в ревизии 1795 года', 'Напрыклад: Шышкоўцы ў рэвізіі 1795 года', 'E.g. the Szyszkowiec family in the 1795 revision'),
   ph: L3('Текст письма. Ваш адрес почты получатель не увидит — ответ придёт сюда же, в «Почту».', 'Тэкст ліста. Ваш адрас пошты атрымальнік не ўбачыць — адказ прыйдзе сюды ж, у «Пошту».', 'Your message. The recipient will not see your email address — the reply will arrive here, in “Mail”.'),
   replyPh: L3('Ответ…', 'Адказ…', 'Reply…'),
@@ -19,7 +19,7 @@ const S = {
   open: L3('Открыть почту →', 'Адкрыць пошту →', 'Open mail →'),
   verify: L3('Чтобы писать, подтвердите почту — ссылка в письме после регистрации.', 'Каб пісаць, пацвердзіце пошту — спасылка ў лісце пасля рэгістрацыі.', 'To write, please confirm your email first.'),
   err: L3('Не получилось отправить. Попробуйте ещё раз.', 'Не атрымалася адправіць. Паспрабуйце яшчэ раз.', 'Could not send. Please try again.'),
-  noTo: L3('Выберите получателя из списка.', 'Выберыце атрымальніка са спісу.', 'Choose a recipient from the list.'),
+  noTo: L3('Выберите получателя из списка или впишите его @тег.', 'Выберыце атрымальніка са спісу або ўпішыце яго @тэг.', 'Choose a recipient from the list or enter their @tag.'),
   self: L3('Это вы.', 'Гэта вы.', 'That is you.'),
   mail: L3('Почта', 'Пошта', 'Mail'), none: L3('Писем пока нет.', 'Лістоў пакуль няма.', 'No letters yet.'),
   noneHint: L3('Написать можно дедичу, калятару или старосте — кнопка «Написать» в его карточке на странице места или храма — или любому, с кем вы уже переписывались.', 'Напісаць можна дзедзічу, калятару або старасту — кнопка «Напісаць» у яго картцы на старонцы месца або храма — або любому, з кім вы ўжо перапісваліся.', 'You can write to a holder of a place — the “Write” button in their card on a place or church page — or to anyone you have corresponded with.'),
@@ -133,7 +133,12 @@ function openWrite(toUid, toName, opts) {
     const t = f.t.value.trim(), s = f.s.value.trim(), msg = f.querySelector('.al-msg'), b = f.querySelector('.al-main');
     let to = toUid, name = toName;
     if (pickTo) {
-      const p = (opts.people || []).find((x) => x.label === f.to.value.trim()) || (opts.people || []).filter((x) => x.name === f.to.value.trim())[0];
+      const tv = f.to.value.trim(), tg = /^@[A-Za-z][A-Za-z0-9_.]{1,29}$/.test(tv) ? tv.slice(1).toLowerCase() : '';
+      let p = (opts.people || []).find((x) => x.label === tv) || (opts.people || []).filter((x) => x.name === tv)[0] || (tg && (opts.people || []).find((x) => x.tag === tg));
+      if (!p && tg) try {   /* любой участник по @тегу (02.12.2026) */
+        const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'byTag', tag: tg }) })).json();
+        if (r && r.ok && !(M.u && r.uid === M.u.uid)) p = { uid: r.uid, name: r.name || '@' + r.tag };
+      } catch (e) {}
       if (!p) { msg.textContent = S.noTo; return; }
       to = p.uid; name = p.name;
     }
@@ -163,6 +168,8 @@ async function load(u) {
   if (old.length) { await Promise.all(old.map((l) => forget(l).catch(() => {}))); all = all.filter((l) => !old.includes(l)); }
   all = all.filter((l) => !l[mine(l, 'gone')]);
   M.trashN = all.filter((l) => l[mine(l, 'trash')]).length;
+  /* имя собеседника — нынешнее, из «Людей» (если он сменил имя после письма; 02.12.2026) */
+  try { await liveNames(all.filter((l) => l.in), 'fromUid', 'fromName'); await liveNames(all.filter((l) => !l.in), 'toUid', 'toName'); } catch (e) {}
   M.all = all; M.threads = group(all.filter((l) => !l[mine(l, 'trash')])); M.trash = group(all.filter((l) => l[mine(l, 'trash')]));
 }
 const TRASH_MS = 30 * 864e5;
@@ -213,14 +220,14 @@ function people() {
   return P;
 }
 async function newLetter() {
-  const P = people();
+  const P = people(), TAG = {};
   const o = await loadOwners().catch(() => null);
   if (o) {
-    Object.entries(o.people || {}).forEach(([uid, p]) => { if (uid !== M.u.uid && p.name) P[uid] = p.name; });
+    Object.entries(o.people || {}).forEach(([uid, p]) => { if (uid !== M.u.uid && p.name) { P[uid] = p.name; if (p.tag) TAG[uid] = p.tag; } });
     if (o.gk && o.gk !== M.u.uid && !P[o.gk]) P[o.gk] = (o.people[o.gk] || {}).name || S.gk;
   }
   const cnt = {}; Object.values(P).forEach((n) => { cnt[n] = (cnt[n] || 0) + 1; });
-  const list = Object.entries(P).map(([uid, name]) => ({ uid, name, label: cnt[name] > 1 ? `${name} (${uid.slice(0, 5)})` : name }))
+  const list = Object.entries(P).map(([uid, name]) => ({ uid, name, tag: TAG[uid] || '', label: TAG[uid] ? `${name} @${TAG[uid]}` : cnt[name] > 1 ? `${name} (${uid.slice(0, 5)})` : name }))
     .sort((a, b) => a.label.localeCompare(b.label, 'ru'));
   openWrite('', '', { people: list, onSent: async (id) => { await load(M.u); M.cur = (M.threads.find((t) => t.letters.some((l) => l.id === id)) || {}).key || ''; go(M.cur); } });
 }

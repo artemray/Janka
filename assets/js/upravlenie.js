@@ -78,13 +78,13 @@ async function appointDraw(ap, L3) {
     <p class="mem-none">${L3('Отдайте деревню (дедич), храм (калятар) или волость (державца) человеку, который заходил на сайт. Крестьянин станет шляхтичем, за волость — державцей. У деревни и волости один держатель, у храма калятаров может быть несколько.',
       'Аддайце вёску (дзедзіч), храм (калятар) або воласць (дзяржаўца) чалавеку, які заходзіў на сайт. Селянін стане шляхціцам, за воласць — дзяржаўцам. У вёскі і воласці адзін трымальнік, у храма калятараў можа быць некалькі.',
       'Give a village (dziedzic), a church (kolator) or a volost (dzierżawca) to someone who has signed in to the site. A peasant becomes a nobleman, or a dzierżawca for a volost. A village or volost has one holder; a church may have several kolators.')}</p>
-    <form class="adm-find" id="ap-form"><input list="ap-people" name="who" placeholder="${L3('человек', 'чалавек', 'person')}" required autocomplete="off">
+    <form class="adm-find" id="ap-form"><input list="ap-people" name="who" placeholder="${L3('имя или @тег', 'імя або @тэг', 'name or @tag')}" required autocomplete="off">
       <input list="ap-lands" name="land" placeholder="${L3('деревня, храм или волость', 'вёска, храм або воласць', 'village, church or volost')}" required autocomplete="off">
       <button type="submit" class="btn-line">${L3('Назначить', 'Прызначыць', 'Appoint')}</button><span class="mem-none" id="ap-msg" role="status"></span></form>
-    <datalist id="ap-people">${A.people.map((p) => `<option value="${esc(p.name)} · ${esc(p.uid)}">${esc(rankName(p.rank, p.sex))}</option>`).join('')}</datalist>
+    <datalist id="ap-people">${A.people.map((p) => `<option value="${esc(personOpt(p))}">${esc(rankName(p.rank, p.sex))}</option>`).join('')}</datalist>
     <datalist id="ap-lands">${opts.map((k) => `<option value="${esc(nm(k))} · ${esc(k)}">${esc(kind(k))}</option>`).join('')}</datalist>
     ${held.length ? `<div class="tablebox"><table class="adm-t"><thead><tr><th>${L3('Человек', 'Чалавек', 'Person')}</th><th>${L3('Сословие', 'Саслоўе', 'Rank')}</th><th>${L3('Владения в уезде', 'Уладанні ў павеце', 'Holdings in the district')}</th></tr></thead><tbody>
-      ${held.map((p) => `<tr data-uid="${esc(p.uid)}"><td><b>${esc(p.name)}</b></td><td>${esc(rankName(p.rank, p.sex))}</td><td class="adm-lands">${p.lands.map((t) => `<span class="adm-land" data-t="${esc(t)}">${esc(nm(t))}<button type="button" title="${L3('снять', 'зняць', 'remove')}" data-ap-rm>×</button></span>`).join('')}</td></tr>`).join('')}
+      ${held.map((p) => `<tr data-uid="${esc(p.uid)}"><td><b>${esc(p.name)}</b>${p.tag ? ` <small class="p-tag">${esc(tagAt(p))}</small>` : ''}</td><td>${esc(rankName(p.rank, p.sex))}</td><td class="adm-lands">${p.lands.map((t) => `<span class="adm-land" data-t="${esc(t)}">${esc(nm(t))}<button type="button" title="${L3('снять', 'зняць', 'remove')}" data-ap-rm>×</button></span>`).join('')}</td></tr>`).join('')}
     </tbody></table></div>` : `<p class="mem-none">${L3('В уезде пока никого не назначено.', 'У павеце пакуль нікога не прызначана.', 'No one has been appointed in the district yet.')}</p>`}`;
     const f = sec.querySelector('#ap-form'), m = sec.querySelector('#ap-msg');
     const code = (v) => (/·\s*(\S+)\s*$/.exec(v) || [])[1] || '';
@@ -95,8 +95,8 @@ async function appointDraw(ap, L3) {
       el && (el.disabled = false);
       m.textContent = L3('Не вышло: ', 'Не атрымалася: ', 'Failed: ') + (ERR[r.err] || r.err) + (r.who ? ' (' + r.who + ')' : '');
     };
-    f.onsubmit = (e) => { e.preventDefault(); const uid = code(f.who.value), land = code(f.land.value);
-      if (!uid || !A.people.some((p) => p.uid === uid)) { m.textContent = L3('Выберите человека из списка.', 'Абярыце чалавека са спісу.', 'Choose a person from the list.'); return; }
+    f.onsubmit = (e) => { e.preventDefault(); const pp = pickPerson(f.who.value, A.people), uid = pp && pp.uid, land = code(f.land.value);
+      if (!uid) { m.textContent = L3('Выберите человека из списка.', 'Абярыце чалавека са спісу.', 'Choose a person from the list.'); return; }
       if (opts.indexOf(land) < 0) { m.textContent = ERR.data; return; }
       run({ uid, land, op: 'add' }, f.querySelector('button')); };
     sec.querySelectorAll('[data-ap-rm]').forEach((b) => b.onclick = () => run({ uid: b.closest('tr').dataset.uid, land: b.closest('[data-t]').dataset.t, op: 'remove' }, b));
@@ -188,7 +188,7 @@ function edView() {
   pg.querySelectorAll('[data-ep]').forEach((b) => b.addEventListener('click', () => { EDP.page += +b.dataset.ep; edView(); document.getElementById('adm-edits').scrollIntoView({ block: 'start' }); }));
 }
 function pplView() {
-  const rows = [...box.querySelectorAll('.adm-ppl tbody tr')], q = norm(PPL.q).trim();
+  const rows = [...box.querySelectorAll('.adm-ppl tbody tr')], q = norm(PPL.q.replace(/^\s*@/, '')).trim();   /* «@тег» — ищется и с собачкой */
   const hit = rows.filter((tr) => (!q || tr.dataset.s.includes(q)) && (!PPL.r || (PPL.r === '*' ? tr.dataset.r !== 'крестьянин' : tr.dataset.r === PPL.r)));
   const pages = Math.max(1, Math.ceil(hit.length / PPL.per)); if (PPL.page >= pages) PPL.page = pages - 1;
   const on = new Set(hit.slice(PPL.page * PPL.per, (PPL.page + 1) * PPL.per));
@@ -225,11 +225,11 @@ function draw(d) {
   <section class="acct-card mem-acc adm-sec" id="adm-people">
     <h2>Люди и сословия</h2>
     <p class="mem-none">Шляхтичу отдают деревни (дедич) и храмы (калятар), державце — волости, старосте — уезды. На своих землях они правят записи без проверки, разбирают чужие правки и воспоминания и получают грош с чужих правок: дедич за каждые 10, калятар и державца за 25, староста за 50, великий князь за 100. Здесь — вошедшие с подтверждённой почтой после 28.11.2026.</p>
-    <div class="adm-find"><input type="search" id="ppl-q" placeholder="Имя, почта или владение" autocomplete="off" value="${esc(PPL.q)}">
+    <div class="adm-find"><input type="search" id="ppl-q" placeholder="Имя, @тег, почта или владение" autocomplete="off" value="${esc(PPL.q)}">
       <select id="ppl-r"><option value="">все сословия</option>${['великий князь', 'староста', 'державца', 'шляхтич', 'крестьянин'].map((r) => `<option${PPL.r === r ? ' selected' : ''}>${r}</option>`).join('')}<option value="*"${PPL.r === '*' ? ' selected' : ''}>все, кроме крестьян</option></select>
       <span class="mem-none" id="ppl-n"></span></div>
     <div class="tablebox"><table class="adm-t adm-ppl"><thead><tr><th>Человек</th><th>Сословие</th><th>Впервые</th><th>Последний раз</th><th>Владения</th><th class="num" title="внесено · ждут · отклонено">Правки</th><th class="num">Разобрал</th><th class="num">Баланс</th><th></th></tr></thead>
-    <tbody>${P.map((p) => `<tr data-uid="${esc(p.uid)}" data-r="${esc(p.rank)}" data-s="${esc(norm([p.name, p.email, (p.lands || []).map(landName).join(' ')].join(' ')))}"><td><b>${esc(p.name || '—')}</b><br><small>${esc(p.email)}</small></td>
+    <tbody>${P.map((p) => `<tr data-uid="${esc(p.uid)}" data-r="${esc(p.rank)}" data-s="${esc(norm([p.name, p.tag || '', p.email, (p.lands || []).map(landName).join(' ')].join(' ')))}"><td><b>${esc(p.name || '—')}</b>${p.tag ? ` <small class="p-tag" title="${p.tagChanged ? 'тег выбран самим человеком' : 'тег сделан сайтом из имени'}">${esc(tagAt(p))}</small>` : ''}<br><small>${esc(p.email)}</small></td>
       <td>${p.rank === 'великий князь' ? `<span class="wal-rank">${esc(rankName(p.rank, p.sex))}</span>` : `<select data-rank>${[['', 'крестьянин'], ['шляхтич', 'шляхтич'], ['державца', 'державца'], ['староста', 'староста']].map(([v, n]) => `<option value="${v}"${p.rank === n ? ' selected' : ''}>${esc(rankName(n, p.sex))}</option>`).join('')}</select>`}</td>
       <td class="nowrap">${esc(fmtD(p.first))}</td><td class="nowrap">${esc(fmtD(p.last))}</td>
       <td class="adm-lands">${p.rank === 'крестьянин' ? '<small>—</small>' : `${(p.lands || []).map((t) => `<span class="adm-land" data-t="${esc(t)}">${landLink(t)}<button type="button" title="убрать" data-rm>×</button></span>`).join('')}${p.rank === 'староста' ? '<input list="adm-uezdy" placeholder="+ уезд" data-add>' : p.rank === 'державца' ? '<input list="adm-volosti" placeholder="+ волость" data-add>' : ''}<input list="adm-places" placeholder="+ деревня или храм (и не на карте)" data-add>`}</td>
@@ -246,7 +246,7 @@ function draw(d) {
     <h2>Начислить монеты</h2>
     <p class="mem-none">За деньги, присланные материалы или работу. Можно и списать — со знаком минус. 1 злотый = 30 грошей, 1 талер = 240 грошей. Запись попадёт в лист «Операции».</p>
     <form class="adm-form">
-      <label>Кому<select name="uid">${P.map((p) => `<option value="${esc(p.uid)}">${esc(p.name || p.email)} — ${esc(p.email)}</option>`).join('')}</select></label>
+      <label>Кому<select name="uid">${P.map((p) => `<option value="${esc(p.uid)}">${esc(p.name || p.email)}${p.tag ? ' @' + esc(p.tag) : ''} — ${esc(p.email)}</option>`).join('')}</select></label>
       <label>Сколько<span class="adm-sum"><input name="n" type="number" step="1" value="1" required><select name="unit"><option value="1">грошей</option><option value="30" selected>злотых</option><option value="240">талеров</option></select></span></label>
       <label class="adm-why">За что<input name="why" required maxlength="300" placeholder="Например: сканы метрик Озера 1790-х"></label>
       <label class="adm-why">Место дела <small>(необязательно; от суммы держателям — дедичу 2 %, калятару 0,5 %, державце 1 %, старосте 0,5 %)</small><input name="place" list="adm-places" maxlength="160" placeholder="Начните вводить деревню или храм"></label>

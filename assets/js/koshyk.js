@@ -156,7 +156,7 @@ function dedCard(uid, P) {
   const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
   const ls = P.lands || [], uz = ls.filter((x) => x[0] === 'u'), wz = ls.filter((x) => x[0] === 'w'), kk = ls.filter((x) => x[0] === 'p'), dd = ls.filter((x) => x[0] === 'v' || x[0] === 'o');
   return `<span class="ded-card" role="tooltip">
-      <span class="ded-h"><b>${esc(P.name)}</b> · ${esc(rankName(P.rank, P.sex))}</span>
+      <span class="ded-h"><b>${esc(P.name)}</b>${P.tag ? ` <small class="p-tag">${esc(tagAt(P))}</small>` : ''} · ${esc(rankName(P.rank, P.sex))}</span>
       ${uz.length ? `<span class="ded-row">${esc(L3('Староста', 'Стараста', 'Starosta of'))}: ${uz.map(itemLink).join(', ')}</span>` : ''}
       ${wz.length ? `<span class="ded-row">${esc(L3('Державца', 'Дзяржаўца', 'Dzierżawca of'))}: ${wz.map(itemLink).join(', ')}</span>` : ''}
       ${kk.length ? `<span class="ded-row">${esc(kalName(P.sex) + L3(' храмов', ' храмаў', ' of'))}: ${kk.map(itemLink).join(', ')}</span>` : ''}
@@ -175,14 +175,12 @@ function dedCard(uid, P) {
   const uids = [...new Set(els.map((e) => e.dataset.person))];
   const o = await loadOwners().catch(() => null), P = Object.assign({}, (o && o.people) || {});
   const need = uids.filter((u) => !P[u]);
-  if (need.length) try {
-    const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'person', uids: need }) })).json();
-    if (r && r.ok) Object.assign(P, r.people || {});
-  } catch (e) {}
+  if (need.length) Object.assign(P, await livePeople(need));
   const have = uids.filter((u) => P[u]); if (!have.length) return;   /* старый скрипт или человека нет в «Людях» — остаётся простое облачко */
   await loadNames(have.flatMap((u) => P[u].lands || []));
   els.forEach((el) => { const u = el.dataset.person, x = P[u]; if (!x) return;
     const old = el.querySelector('.ded-card'); if (old) old.outerHTML = dedCard(u, x);
+    const nb = el.querySelector(':scope > b'); if (nb && x.name) nb.textContent = x.name;   /* имя — нынешнее, из «Людей» (02.12.2026) */
     const b = el.querySelector('.ded-write'); if (b) b.addEventListener('click', (e) => { e.preventDefault();
       if (window.JankaWrite) window.JankaWrite(u, x.name); else if (window.JankaLogin) window.JankaLogin(); });
   });
@@ -251,13 +249,22 @@ ${dedCard(uid, P)}</span></span>`;
   document.addEventListener('janka-me', (e) => ready(e.detail), { once: true });
   c.A.onAuthStateChanged(c.auth, (u) => { if (!u) return; try { const x = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'); if (x && x.m) ready(x.m); } catch (e) {} });
 })();
+const TG = {
+  tip: L3('Ваш тег на сайте — по нему вас можно найти и назначить, ему можно написать. Почта нигде не показывается.', 'Ваш тэг на сайце — па ім вас можна знайсці і прызначыць, яму можна напісаць. Пошта нідзе не паказваецца.', 'Your tag on the site: people can find you, appoint you or write to you by it. Your email is never shown.'),
+  change: L3('сменить (один раз)', 'змяніць (адзін раз)', 'change (once)'), save: L3('Сохранить', 'Захаваць', 'Save'), cancel: L3('отмена', 'адмена', 'cancel'),
+  rule: L3('3–30 знаков: латинские буквы, цифры, «_» и «.»; начинается с буквы. Сменить можно только один раз.', '3–30 знакаў: лацінскія літары, лічбы, «_» і «.»; пачынаецца з літары. Змяніць можна толькі адзін раз.', '3–30 characters: Latin letters, digits, “_” and “.”, starting with a letter. It can be changed only once.'),
+  sure: (t) => L3(`Сменить тег на @${t}? Больше сменить его будет нельзя.`, `Змяніць тэг на @${t}? Больш змяніць яго будзе нельга.`, `Change your tag to @${t}? You will not be able to change it again.`),
+  err: { tagbad: L3('Такой тег не подходит: 3–30 знаков, латинские буквы, цифры, «_» и «.», начинается с буквы.', 'Такі тэг не падыходзіць: 3–30 знакаў, лацінскія літары, лічбы, «_» і «.», пачынаецца з літары.', 'This tag is not allowed: 3–30 characters, Latin letters, digits, “_” and “.”, starting with a letter.'),
+    tagtaken: L3('Этот тег уже занят.', 'Гэты тэг ужо заняты.', 'This tag is already taken.'), tagonce: L3('Тег уже меняли — второй раз нельзя.', 'Тэг ужо мянялі — другі раз нельга.', 'The tag has already been changed once.'),
+    tagsame: L3('Это и есть ваш нынешний тег.', 'Гэта і ёсць ваш цяперашні тэг.', 'That is already your tag.') },
+};
 const AP = {
   btnV: L3('Назначить дедича', 'Прызначыць дзедзіча', 'Appoint a dziedzic'), btnP: L3('Назначить калятара', 'Прызначыць калятара', 'Appoint a kolator'),
   now: L3('Сейчас', 'Цяпер', 'Now'), none: L3('никого', 'нікога', 'no one'), who: L3('Человек', 'Чалавек', 'Person'),
-  ph: L3('имя из списка или почта', 'імя са спісу або пошта', 'a name from the list or an email'), go: L3('Назначить', 'Прызначыць', 'Appoint'), rm: L3('снять', 'зняць', 'remove'),
-  lead: L3('Выберите человека из списка или впишите его почту. Если он ещё не заходил на сайт, владение получит при первом входе с этой почтой. Крестьянин станет шляхтичем. Почта нигде на сайте не показывается.', 'Абярыце чалавека са спісу або ўпішыце яго пошту. Калі ён яшчэ не заходзіў на сайт, уладанне атрымае пры першым уваходзе з гэтай поштай. Селянін стане шляхціцам. Пошта нідзе на сайце не паказваецца.', 'Choose a person from the list or enter their email. If they have not signed in yet, they get the holding the first time they sign in with that email. A peasant becomes a nobleman. The email is never shown on the site.'),
+  ph: L3('имя, @тег или почта', 'імя, @тэг або пошта', 'a name, @tag or email'), go: L3('Назначить', 'Прызначыць', 'Appoint'), rm: L3('снять', 'зняць', 'remove'),
+  lead: L3('Выберите человека из списка, впишите его @тег или почту. Если он ещё не заходил на сайт, владение получит при первом входе с этой почтой. Крестьянин станет шляхтичем. Почта нигде на сайте не показывается.', 'Абярыце чалавека са спісу, упішыце яго @тэг або пошту. Калі ён яшчэ не заходзіў на сайт, уладанне атрымае пры першым уваходзе з гэтай поштай. Селянін стане шляхціцам. Пошта нідзе на сайце не паказваецца.', 'Choose a person from the list or enter their @tag or email. If they have not signed in yet, they get the holding the first time they sign in with that email. A peasant becomes a nobleman. The email is never shown on the site.'),
   wait: L3('ждёт входа', 'чакае ўваходу', 'awaiting sign-in'), pend: L3('Назначение ждёт: человек получит его при первом входе с этой почтой.', 'Прызначэнне чакае: чалавек атрымае яго пры першым уваходзе з гэтай поштай.', 'The appointment is waiting: the person gets it the first time they sign in with this email.'),
-  pick: L3('Выберите человека из списка или впишите почту.', 'Абярыце чалавека са спісу або ўпішыце пошту.', 'Choose a person from the list or enter an email.'), done: L3('Готово.', 'Гатова.', 'Done.'),
+  pick: L3('Выберите человека из списка или впишите @тег или почту.', 'Абярыце чалавека са спісу або ўпішыце @тэг ці пошту.', 'Choose a person from the list or enter a @tag or email.'), done: L3('Готово.', 'Гатова.', 'Done.'),
   err: { email: L3('почта написана с ошибкой', 'пошта напісана з памылкай', 'the email looks wrong'), taken: L3('у деревни уже есть дедич', 'у вёскі ўжо ёсць дзедзіч', 'the village already has a dziedzic'), rank: L3('этому человеку здесь назначить нельзя', 'гэтаму чалавеку тут прызначыць нельга', 'this person cannot be appointed here'),
     notmine: L3('это место не в вашем уезде', 'гэтае месца не ў вашым павеце', 'this place is not in your district'), x: L3('не вышло, попробуйте ещё раз', 'не атрымалася, паспрабуйце яшчэ раз', 'that did not work, please try again') },
 };
@@ -284,9 +291,9 @@ async function appointDialog(t) {
   const draw = (msg) => {
     const held = A.people.filter((p) => p.lands.indexOf(key) >= 0), pend = (A.pending || []).filter((x) => x.land === key);
     d.innerHTML = `<button type="button" class="al-x" aria-label="×">×</button><h2>${esc(title)}</h2>
-      <p class="mem-lead">${esc(AP.now)}: ${held.length || pend.length ? held.map((p) => `<span class="adm-land">${esc(p.name)} <button type="button" title="${esc(AP.rm)}" data-rm="${esc(p.uid)}">×</button></span>`).concat(pend.map((x) => `<span class="adm-land">${esc(x.email)} <small>(${esc(AP.wait)})</small> <button type="button" title="${esc(AP.rm)}" data-unpend="${x.row}">×</button></span>`)).join(' ') : esc(AP.none)}</p>
+      <p class="mem-lead">${esc(AP.now)}: ${held.length || pend.length ? held.map((p) => `<span class="adm-land">${esc(p.name)}${p.tag ? ` <small class="p-tag">${esc(tagAt(p))}</small>` : ''} <button type="button" title="${esc(AP.rm)}" data-rm="${esc(p.uid)}">×</button></span>`).concat(pend.map((x) => `<span class="adm-land">${esc(x.email)} <small>(${esc(AP.wait)})</small> <button type="button" title="${esc(AP.rm)}" data-unpend="${x.row}">×</button></span>`)).join(' ') : esc(AP.none)}</p>
       <form class="mem-form ap-one"><label>${esc(AP.who)}<input list="ap-one-people" name="who" required autocomplete="off" placeholder="${esc(AP.ph)}"></label>
-        <datalist id="ap-one-people">${A.people.filter((p) => held.indexOf(p) < 0).map((p) => `<option value="${esc(p.name)} · ${esc(p.uid)}">${esc(rankName(p.rank, p.sex))}</option>`).join('')}</datalist>
+        <datalist id="ap-one-people">${A.people.filter((p) => held.indexOf(p) < 0).map((p) => `<option value="${esc(personOpt(p))}">${esc(rankName(p.rank, p.sex))}</option>`).join('')}</datalist>
         <p class="mem-none">${esc(AP.lead)}</p><p class="mem-none ap-msg" aria-live="polite">${esc(msg || '')}</p>
         <div class="mem-btns"><button type="submit" class="al-main">${esc(AP.go)}</button></div></form>`;
     d.querySelector('.al-x').onclick = () => d.close();
@@ -297,8 +304,8 @@ async function appointDialog(t) {
       if (r && r.ok) { A = r; try { sessionStorage.removeItem('janka-owners6'); } catch (e) {} d.dataset.changed = 1; draw(r.pendingAdded ? AP.pend : AP.done); return; }
       if (el) el.disabled = false; m.textContent = (AP.err[r && r.err] || AP.err.x) + (r && r.who ? ' (' + r.who + ')' : '');
     };
-    f.onsubmit = (e) => { e.preventDefault(); const val = f.who.value.trim(), uid = (/·\s*(\S+)\s*$/.exec(val) || [])[1];
-      if (uid && A.people.some((p) => p.uid === uid)) { run({ uid, op: 'add' }, f.querySelector('[type=submit]')); return; }
+    f.onsubmit = (e) => { e.preventDefault(); const val = f.who.value.trim(), pp = pickPerson(val, A.people), uid = pp && pp.uid;   /* из списка или @тег (02.12.2026) */
+      if (uid) { run({ uid, op: 'add' }, f.querySelector('[type=submit]')); return; }
       if (/^[^@\s·]+@[^@\s·]+\.[^@\s·]+$/.test(val)) { run({ email: val, op: 'add' }, f.querySelector('[type=submit]')); return; }   /* по почте (02.12.2026) */
       m.textContent = AP.pick; };
     d.querySelectorAll('[data-rm]').forEach((x) => x.onclick = () => run({ uid: x.dataset.rm, op: 'remove' }, x));
@@ -399,6 +406,10 @@ function draw(box, m) {
   box.innerHTML = `<section class="acct-card mem-acc wal" id="wallet">
     <div class="wal-head"><h2><img class="wal-bag" src="img/coins/kashalok.webp" alt="">${esc(S.title)}</h2>${m.rank === 'великий князь' || (m.lands && m.lands.length) ? `<a class="btn-line wal-adm" href="admin.html">${esc(L3('Управление владением', 'Кіраванне ўладаннем', 'Managing your lands'))}</a>` : ''}</div>
     <dl class="acct-dl">
+      ${m.tag ? `<dt>${esc(L3('Тег', 'Тэг', 'Tag'))}</dt><dd class="tag-dd"><b class="p-tag tip" tabindex="0" data-tip="${esc(TG.tip)}">@${esc(m.tag)}</b>${m.tagChanged ? '' : ` <button type="button" class="linkbtn" data-tag-ch>${esc(TG.change)}</button>`}
+        <form class="tag-form" hidden><span class="tag-at">@</span><input name="tag" maxlength="31" autocomplete="off" spellcheck="false" value="${esc(m.tag)}" pattern="@?[A-Za-z][A-Za-z0-9_.]{2,29}" required>
+          <button type="submit" class="btn-line">${esc(TG.save)}</button><button type="button" class="linkbtn" data-tag-no>${esc(TG.cancel)}</button>
+          <small class="mem-none">${esc(TG.rule)}</small><small class="tag-msg" role="status"></small></form></dd>` : ''}
       ${m.rank ? `<dt>${esc(S.rankT)}</dt><dd><span class="wal-rank tip" tabindex="0" data-tip="${esc(S.rankTip(m.rank, sexOf(ctx.auth.currentUser)))}">${esc(rankName(m.rank, sexOf(ctx.auth.currentUser)))}</span></dd>` : ''}
       ${(m.lands || []).some((x) => x[0] === 'u') ? `<dt>${esc(L3('Уезд', 'Павет', 'District'))}</dt><dd>${m.lands.filter((x) => x[0] === 'u').map(itemLink).join(', ')}</dd>` : ''}
       ${(m.lands || []).some((x) => x[0] === 'w') ? `<dt>${esc(L3('Волость', 'Воласць', 'Volost'))}</dt><dd>${m.lands.filter((x) => x[0] === 'w').map(itemLink).join(', ')}</dd>` : ''}
@@ -416,6 +427,21 @@ function draw(box, m) {
     <label class="wal-hide"><input type="checkbox" data-hide${m.noRating ? ' checked' : ''}> ${esc(L3('Не показывать меня в «Первых в Державе» на странице «Статут»', 'Не паказваць мяне ў «Першых у Дзяржаве» на старонцы «Статут»', 'Don’t show me in “First in the Realm” on the Statute page'))}</label>
     ${book(m.hist)}
   </section>`;
+  /* тег (02.12.2026): сделан сайтом из имени; сменить на свой можно один раз */
+  const tb = box.querySelector('[data-tag-ch]'), tf = box.querySelector('.tag-form');
+  if (tb && tf) {
+    tb.onclick = () => { tf.hidden = false; tb.hidden = true; tf.tag.focus(); tf.tag.select(); };
+    tf.querySelector('[data-tag-no]').onclick = () => { tf.hidden = true; tb.hidden = false; };
+    tf.onsubmit = async (e) => {
+      e.preventDefault(); const tm = tf.querySelector('.tag-msg'), v = tf.tag.value.trim().replace(/^@+/, '').toLowerCase();
+      if (!/^[a-z][a-z0-9_.]{2,29}$/.test(v) || /\.\.|\.$/.test(v)) { tm.textContent = TG.err.tagbad; return; }
+      if (!confirm(TG.sure(v))) return;
+      const bt = tf.querySelector('[type=submit]'); bt.disabled = true; tm.textContent = '…';
+      try { const r = await api('setTag', { tag: v }); if (!r.ok) { tm.textContent = TG.err[r.err] || S.err; bt.disabled = false; return; }
+        try { sessionStorage.removeItem('janka-owners6'); } catch (er) {} draw(box, r); }
+      catch (er) { tm.textContent = S.err; bt.disabled = false; }
+    };
+  }
   /* отказ от рейтинга «Первые в Державе» (решение автора 01.12.2026: показываются все, кто не отказался) */
   const hb = box.querySelector('[data-hide]');
   if (hb) hb.addEventListener('change', async () => {
