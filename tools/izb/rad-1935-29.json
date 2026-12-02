@@ -1,0 +1,382 @@
+{
+ "key": "rad-1935-29",
+ "prefix": "RAD29",
+ "code": "ЗГАМол 393-2-31",
+ "volost": "radoskauskaja",
+ "doc": {
+  "title": {
+   "ru": "Список избирателей участка № 29 (Вазгелы)",
+   "be": "Спіс выбаршчыкаў участка № 29 (Вазгелы)",
+   "en": "Voter list of polling district No. 29 (Vazhely)"
+  },
+  "subtitle": {
+   "ru": "Радошковичская гмина · Молодечненский повет",
+   "be": "Радашковіцкая гміна · Маладзечанскі павет",
+   "en": "Radoszkowice commune · Mołodeczno county"
+  },
+  "description": {
+   "ru": "Списки избирателей избирательного участка № 29 (Ушанский округ) с помещением в школе деревни Вазгелы Радошковичской гмины Молодечненского повета, 1935 год (ЗГАМол, ф. 393, оп. 2, д. 31, 18 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт и с какого времени живёт там; записи по-польски. {N} человек из {M} населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
+   "be": "Спісы выбаршчыкаў выбарчага ўчастка № 29 (Ушанская акруга) з памяшканнем у школе вёскі Вазгелы Радашковіцкай гміны Маладзечанскага павета, 1935 год (ЗДАМал, ф. 393, воп. 2, спр. 31, 18 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт і з якога часу жыве там; запісы па-польску. {N} чалавек з {M} населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+   "en": "Voter lists of polling district No. 29 (Usza district), polling station at the school in Vazhely, Radoszkowice commune, Mołodeczno county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 31, 18 leaves). For each voter: surname and name, year of birth, occupation, locality and since when resident there; entries in Polish. {N} people from {M} localities. Indexed by hand; records are given as in the source."
+  },
+  "srcCode": "ЗГАМол, ф. 393, оп. 2, д. 31",
+  "srcDoc": "Списки избирателей избирательного участка № 29 (Ушанский), д. Вазгелы Радошковичской гмины (1935)",
+  "leaves": "18 лл."
+ },
+ "senders": [
+  {
+   "name": "Анатоль Анисько",
+   "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2"
+  },
+  {
+   "name": "Влади Слав",
+   "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2"
+  }
+ ],
+ "heads": {
+  "Гаище": [
+   "haiscza",
+   "деревня"
+  ],
+  "Крыница": [
+   "krynica-rakau",
+   "деревня"
+  ],
+  "ф. Романы": [
+   "ramany-radaskovicy",
+   "фольварк"
+  ],
+  "Романы": [
+   "ramany-radaskovicy",
+   "деревня"
+  ],
+  "Saninskie-Góry": [
+   "saninskija-hory",
+   ""
+  ],
+  "Селедчики": [
+   "sialedcyki",
+   "деревня"
+  ],
+  "Турковщина": [
+   "turkauscyna",
+   "деревня"
+  ],
+  "Уша": [
+   "usza-radaskovicy",
+   "деревня"
+  ],
+  "ф. Уша": [
+   "usza-radaskovicy",
+   "фольварк"
+  ],
+  "им. Вязынь": [
+   "viazyn-radaskovicy",
+   "имение"
+  ],
+  "ф. Маеровщина": [
+   "majerauscyna",
+   "фольварк"
+  ],
+  "ос. Греченята": [
+   "hraczaniaty",
+   "осада"
+  ],
+  "Володьки": [
+   "valodzki",
+   "деревня"
+  ],
+  "Вазгелы": [
+   "vazhely",
+   "деревня"
+  ],
+  "Залесье": [
+   "zalessie-radaskovicy",
+   "деревня"
+  ],
+  "ф. Залесье": [
+   "zalessie-radaskovicy",
+   "фольварк"
+  ],
+  "Гурновичи": [
+   "hurnavicy",
+   "деревня"
+  ],
+  "Strażnica Hurnowicze": [
+   "hurnavicy",
+   "стражница"
+  ],
+  "ф. Гурновичи": [
+   "hurnavicy",
+   "фольварк"
+  ],
+  "Повязынь": [
+   "paviazyn",
+   "деревня"
+  ],
+  "Strażnica Powiazyń": [
+   "paviazyn",
+   "стражница"
+  ],
+  "Веремейки": [
+   "vieramiejki",
+   "деревня"
+  ],
+  "з. Голубовщина": [
+   "halubauscyna-radaskovicy",
+   "застенок"
+  ],
+  "Войтели": [
+   "vajteli",
+   "деревня"
+  ],
+  "ф. Войиели": [
+   "vajteli",
+   "фольварк"
+  ],
+  "ок. Войтели": [
+   "vajteli",
+   "околица"
+  ],
+  "Шеметовщина": [
+   "szemietauscyna",
+   "деревня"
+  ],
+  "Путники": [
+   "putniki-radaskovicy",
+   "деревня"
+  ],
+  "Вписаны дополнительно": [
+   "by-text",
+   ""
+  ],
+  "Przew.": "skip",
+  "Zast.": "skip"
+ },
+ "ignore": [
+  "ЗГАМол 393-2-31",
+  "Rok 1935, Gmina Radoszkowiczy",
+  "Участок №29, на 18 листах",
+  "Obwód Uszanski № 29",
+  "Siedziba: w. Wazgiely, Lokal – szkolny."
+ ],
+ "byText": {
+  "Olechnowicze": [
+   "alachnovicy",
+   "вписан дополнительно"
+  ],
+  "Brygrdpol": [
+   "brygidpol",
+   "вписан дополнительно"
+  ],
+  "Radoszkowicze": [
+   "radaskovicy",
+   "вписан дополнительно"
+  ]
+ },
+ "places": [
+  {
+   "id": "haiscza",
+   "ru": "Гаище",
+   "be": "Гаішча",
+   "osm": "2936361938",
+   "alt": [
+    "Haisczce"
+   ]
+  },
+  {
+   "id": "krynica-rakau",
+   "ru": "Крыница",
+   "be": "Крыніца",
+   "keepVolost": true,
+   "q": true
+  },
+  {
+   "id": "ramany-radaskovicy",
+   "ru": "Романы",
+   "be": "Раманы",
+   "osm": "243009149",
+   "alt": [
+    "Romany"
+   ]
+  },
+  {
+   "id": "saninskija-hory",
+   "ru": "Санинские Горы",
+   "be": "Санінскія Горы",
+   "alt": [
+    "Saninskie-Góry"
+   ]
+  },
+  {
+   "id": "sialedcyki",
+   "ru": "Селедчики",
+   "be": "Сяледчыкі",
+   "osm": "13789343066",
+   "alt": [
+    "Sieledczyki"
+   ]
+  },
+  {
+   "id": "turkauscyna",
+   "ru": "Турковщина",
+   "be": "Туркаўшчына",
+   "keepVolost": true
+  },
+  {
+   "id": "usza-radaskovicy",
+   "ru": "Уша",
+   "be": "Уша",
+   "osm": "243009135",
+   "alt": [
+    "Usza"
+   ],
+   "volost": "krasnasielskaja",
+   "q": true
+  },
+  {
+   "id": "viazyn-radaskovicy",
+   "ru": "Вязынь",
+   "be": "Вязынь",
+   "kind": "estate",
+   "alt": [
+    "Wiazyń"
+   ]
+  },
+  {
+   "id": "majerauscyna",
+   "ru": "Маеровщина",
+   "be": "Маераўшчына",
+   "kind": "folwark",
+   "alt": [
+    "Majerowszczyzna"
+   ]
+  },
+  {
+   "id": "hraczaniaty",
+   "ru": "Греченята",
+   "be": "Грачаняты",
+   "kind": "osada",
+   "alt": [
+    "Greczeniata"
+   ]
+  },
+  {
+   "id": "valodzki",
+   "ru": "Володьки",
+   "be": "Валодзькі",
+   "osm": "243011517",
+   "alt": [
+    "Wołodzki"
+   ]
+  },
+  {
+   "id": "vazhely",
+   "ru": "Вазгелы",
+   "be": "Вазгелы",
+   "osm": "243011425",
+   "alt": [
+    "Wazgeły",
+    "Wazgieły"
+   ]
+  },
+  {
+   "id": "zalessie-radaskovicy",
+   "ru": "Залесье",
+   "be": "Залессе",
+   "osm": "243011465",
+   "alt": [
+    "Zalesie"
+   ]
+  },
+  {
+   "id": "hurnavicy",
+   "ru": "Гурновичи",
+   "be": "Гурнавічы",
+   "osm": "13789343065",
+   "alt": [
+    "Hurnowicze"
+   ]
+  },
+  {
+   "id": "paviazyn",
+   "ru": "Повязынь",
+   "be": "Повязынь",
+   "osm": "243011454",
+   "alt": [
+    "Powiazyń",
+    "Павязынь"
+   ]
+  },
+  {
+   "id": "vieramiejki",
+   "ru": "Веремейки",
+   "be": "Верамейкі",
+   "osm": "13789343067",
+   "alt": [
+    "Wiermiejki"
+   ]
+  },
+  {
+   "id": "halubauscyna-radaskovicy",
+   "ru": "Голубовщина",
+   "be": "Галубоўшчына",
+   "kind": "zasc",
+   "alt": [
+    "Hołubowszczyzna"
+   ]
+  },
+  {
+   "id": "vajteli",
+   "ru": "Войтели",
+   "be": "Вайтэлі",
+   "osm": "243011523",
+   "alt": [
+    "Wojtele"
+   ],
+   "volost": "krasnasielskaja"
+  },
+  {
+   "id": "szemietauscyna",
+   "ru": "Шеметовщина",
+   "be": "Шэметаўшчына",
+   "osm": "243011532",
+   "alt": [
+    "Szemietowszczyzna"
+   ]
+  },
+  {
+   "id": "putniki-radaskovicy",
+   "ru": "Путники",
+   "be": "Путнікі",
+   "osm": "243011514",
+   "alt": [
+    "Putniki"
+   ]
+  },
+  {
+   "id": "alachnovicy",
+   "ru": "Олехновичи",
+   "be": "Аляхновічы",
+   "keepVolost": true
+  },
+  {
+   "id": "brygidpol",
+   "ru": "Бригидполь",
+   "be": "Брыгідполь",
+   "kind": "folwark",
+   "alt": [
+    "Brygidpol",
+    "Брыгидпол"
+   ]
+  },
+  {
+   "id": "radaskovicy",
+   "ru": "Радошковичи",
+   "be": "Радашковічы",
+   "kind": "town",
+   "keepVolost": true,
+   "noDedich": true
+  }
+ ]
+}

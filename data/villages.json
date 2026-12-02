@@ -14870,6 +14870,16 @@
     "households": 13,
     "m": null,
     "f": null
+   },
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 95,
+    "households": 0,
+    "m": 49,
+    "f": 46
    }
   ],
   "page": true,
@@ -26599,7 +26609,28 @@
   "lat": 54.159692,
   "lng": 27.235522,
   "parish": "radaskovicy-kasciol",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "rad-1935-27",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1247,
+    "households": 100,
+    "m": 543,
+    "f": 704
+   },
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 2,
+    "f": 0
+   }
+  ],
   "page": true,
   "alt": "Радошковичи Радашковічы Radoszkowice Radaškovičy Radaškovičy",
   "manual": true,
@@ -41795,6 +41826,16 @@
     "households": 2,
     "m": 4,
     "f": 3
+   },
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 25,
+    "households": 0,
+    "m": 14,
+    "f": 11
    }
   ],
   "page": true,
@@ -42278,6 +42319,16 @@
   "revisions": [
    {
     "key": "rak-1935",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   },
+   {
+    "key": "rad-1935-29",
     "year": 1935,
     "kind": "list",
     "state": "indexed",
@@ -46254,6 +46305,1496 @@
    "ru": "Бобруйский уезд, Минская губерния (сельсовет в списках 1925–1926 не указан; хутора у Глуска)",
    "be": "Бабруйскі павет, Мінская губерня (сельсавет у спісах 1925–1926 не пазначаны; хутары каля Глуска)",
    "en": "Babrujsk district, Minsk governorate (the village council is not named in the 1925–1926 lists; farmsteads near Hłusk)"
+  }
+ },
+ {
+  "id": "udranka",
+  "name": {
+   "ru": "Удранка",
+   "be": "Удранка",
+   "en": "Udranka"
+  },
+  "kind": {
+   "ru": "лесничество",
+   "be": "лясніцтва",
+   "en": "forestry"
+  },
+  "lat": 54.182587,
+  "lng": 27.251505,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-27",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 21,
+    "households": 9,
+    "m": 10,
+    "f": 11
+   },
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 1,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Удранка Udranka",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "sierabranka",
+  "name": {
+   "ru": "Серебрянка",
+   "be": "Сярэбранка",
+   "en": "Siarebranka"
+  },
+  "kind": {
+   "ru": "осада",
+   "be": "асада",
+   "en": "settlement"
+  },
+  "lat": 54.173568,
+  "lng": 27.226481,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-27",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 7,
+    "households": 3,
+    "m": 3,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Серебрянка Сярэбранка Siarebranka Srebrzanka",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "malyja-bakszty",
+  "name": {
+   "ru": "Малые Бакшты",
+   "be": "Малыя Бакшты",
+   "en": "Małyja Bakšty"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 54.221615,
+  "lng": 27.269167,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 14,
+    "households": 0,
+    "m": 7,
+    "f": 7
+   }
+  ],
+  "page": true,
+  "alt": "Малые Бакшты Малыя Бакшты Małyja Bakšty Bakszty Małe Bakszyt-Małe",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "maksimauka-radaskovicy",
+  "name": {
+   "ru": "Максимовка",
+   "be": "Максімаўка",
+   "en": "Maksimaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.213058,
+  "lng": 27.277334,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 94,
+    "households": 0,
+    "m": 42,
+    "f": 52
+   }
+  ],
+  "page": true,
+  "alt": "Максимовка Максімаўка Maksimaŭka Maksimówka",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "asinauka-radaskovicy",
+  "name": {
+   "ru": "Осиновка",
+   "be": "Асінаўка",
+   "en": "Asinaŭka"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": 54.246508,
+  "lng": 27.319569,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 0,
+    "m": 2,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Осиновка Асінаўка Asinaŭka Osinówka",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "zahorcy",
+  "name": {
+   "ru": "Загорцы",
+   "be": "Загорцы",
+   "en": "Zahorcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.233471,
+  "lng": 27.278267,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 163,
+    "households": 0,
+    "m": 77,
+    "f": 86
+   }
+  ],
+  "page": true,
+  "alt": "Загорцы Zahorcy Zagorce Заболотье",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "zosina-radaskovicy",
+  "name": {
+   "ru": "Зосино",
+   "be": "Зосіна",
+   "en": "Zosina"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 1,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Зосино Зосіна Zosina Zosino",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "vialikija-bakszty",
+  "name": {
+   "ru": "Большие Бакшты",
+   "be": "Вялікія Бакшты",
+   "en": "Vialikija Bakšty"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 54.192669,
+  "lng": 27.28545,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 14,
+    "households": 0,
+    "m": 8,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Большие Бакшты Вялікія Бакшты Vialikija Bakšty Wielkie Bakszty Baksty-Wielkie Великие Бакшты",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "barany-radaskovicy",
+  "name": {
+   "ru": "Бараны",
+   "be": "Бараны",
+   "en": "Barany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 42,
+    "households": 0,
+    "m": 23,
+    "f": 19
+   }
+  ],
+  "page": true,
+  "alt": "Бараны Barany",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "cyhanava",
+  "name": {
+   "ru": "Цыганово",
+   "be": "Цыганава",
+   "en": "Cyhanava"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 1,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Цыганово Цыганава Cyhanava Cuganowo Cyganowo",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "klimanty",
+  "name": {
+   "ru": "Климонты",
+   "be": "Кліманты",
+   "en": "Klimanty"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.218182,
+  "lng": 27.297812,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 155,
+    "households": 0,
+    "m": 75,
+    "f": 80
+   }
+  ],
+  "page": true,
+  "alt": "Климонты Кліманты Klimanty Klimonty Климанты",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "andreeuka-radaskovicy",
+  "name": {
+   "ru": "Андреевка",
+   "be": "Андрэеўка",
+   "en": "Andrejeŭka"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 0,
+    "m": 2,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Андреевка Андрэеўка Andrejeŭka Andrzejówka",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "brygidpol",
+  "name": {
+   "ru": "Бригидполь",
+   "be": "Брыгідполь",
+   "en": "Bryhidpol"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   },
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 0,
+    "m": 1,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Бригидполь Брыгідполь Bryhidpol Brygidpol Брыгидпол",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "bervec",
+  "name": {
+   "ru": "Бервеч",
+   "be": "Бервеч",
+   "en": "Biervieč"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 6,
+    "households": 0,
+    "m": 3,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Бервеч Biervieč Berwecz",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "juchnovicy",
+  "name": {
+   "ru": "Юхновичи",
+   "be": "Юхновічы",
+   "en": "Juchnovičy"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 1,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Юхновичи Юхновічы Juchnovičy Juchnowicze",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "mihauka",
+  "name": {
+   "ru": "Миговка",
+   "be": "Мігаўка",
+   "en": "Mihaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.184576,
+  "lng": 27.20573,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 50,
+    "households": 0,
+    "m": 24,
+    "f": 26
+   }
+  ],
+  "page": true,
+  "alt": "Миговка Мігаўка Mihaŭka Migówka",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "piaciuli",
+  "name": {
+   "ru": "Пецюли",
+   "be": "Пецюлі",
+   "en": "Pieciuli"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 181,
+    "households": 0,
+    "m": 89,
+    "f": 92
+   }
+  ],
+  "page": true,
+  "alt": "Пецюли Пецюлі Pieciuli Pieciule",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "bor-radaskovicy",
+  "name": {
+   "ru": "Бор",
+   "be": "Бор",
+   "en": "Bor"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 49,
+    "households": 0,
+    "m": 28,
+    "f": 21
+   }
+  ],
+  "page": true,
+  "alt": "Бор Bor Bor I Bor II Bor III Bor IV Bor V",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "sycevicy",
+  "name": {
+   "ru": "Сыцевичи",
+   "be": "Сыцэвічы",
+   "en": "Sycevičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.212379,
+  "lng": 27.232056,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 248,
+    "households": 0,
+    "m": 123,
+    "f": 125
+   }
+  ],
+  "page": true,
+  "alt": "Сыцевичи Сыцэвічы Sycevičy Sycewicze Сычевичи Сычавічы",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "malakauscyna",
+  "name": {
+   "ru": "Малоковщина",
+   "be": "Малакоўшчына",
+   "en": "Małakoŭščyna"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 1,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Малоковщина Малакоўшчына Małakoŭščyna Malokowszczyzna",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "vialkauscyna",
+  "name": {
+   "ru": "Вельковщина",
+   "be": "Вялькоўшчына",
+   "en": "Vialkoŭščyna"
+  },
+  "kind": {
+   "ru": "осада",
+   "be": "асада",
+   "en": "settlement"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 0,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Вельковщина Вялькоўшчына Vialkoŭščyna Wielkowszczyzna",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "siarhubauscyna",
+  "name": {
+   "ru": "Серугудовщина",
+   "be": "Сергубоўшчына",
+   "en": "Sierhuboŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": 54.158166,
+  "lng": 27.27929,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 0,
+    "m": 1,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Серугудовщина Сергубоўшчына Sierhuboŭščyna Sierugudowszczyzna Сергубовщина",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "valoki-radaskovicy",
+  "name": {
+   "ru": "Волоки",
+   "be": "Валокі",
+   "en": "Vałoki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.151997,
+  "lng": 27.218197,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 79,
+    "households": 0,
+    "m": 38,
+    "f": 41
+   }
+  ],
+  "page": true,
+  "alt": "Волоки Валокі Vałoki Wołoki",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "dziakszniany",
+  "name": {
+   "ru": "Декшняны",
+   "be": "Дзякшняны",
+   "en": "Dziakšniany"
+  },
+  "kind": {
+   "ru": "осада",
+   "be": "асада",
+   "en": "settlement"
+  },
+  "lat": 54.167336,
+  "lng": 27.192903,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-28",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 26,
+    "households": 0,
+    "m": 13,
+    "f": 13
+   }
+  ],
+  "page": true,
+  "alt": "Декшняны Дзякшняны Dziakšniany Dekszniany",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "haiscza",
+  "name": {
+   "ru": "Гаище",
+   "be": "Гаішча",
+   "en": "Hajišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.070321,
+  "lng": 27.176776,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 28,
+    "households": 0,
+    "m": 11,
+    "f": 17
+   }
+  ],
+  "page": true,
+  "alt": "Гаище Гаішча Hajišča Haisczce",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "ramany-radaskovicy",
+  "name": {
+   "ru": "Романы",
+   "be": "Раманы",
+   "en": "Ramany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.129008,
+  "lng": 27.110054,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 77,
+    "households": 0,
+    "m": 36,
+    "f": 41
+   }
+  ],
+  "page": true,
+  "alt": "Романы Раманы Ramany Romany",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "saninskija-hory",
+  "name": {
+   "ru": "Санинские Горы",
+   "be": "Санінскія Горы",
+   "en": "Saninskija Hory"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 1,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Санинские Горы Санінскія Горы Saninskija Hory Saninskie-Góry",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "sialedcyki",
+  "name": {
+   "ru": "Селедчики",
+   "be": "Сяледчыкі",
+   "en": "Sialedčyki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.102006,
+  "lng": 27.193873,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 87,
+    "households": 0,
+    "m": 35,
+    "f": 52
+   }
+  ],
+  "page": true,
+  "alt": "Селедчики Сяледчыкі Sialedčyki Sieledczyki",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "usza-radaskovicy",
+  "name": {
+   "ru": "Уша",
+   "be": "Уша",
+   "en": "Uša"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.171973,
+  "lng": 27.101368,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 149,
+    "households": 0,
+    "m": 75,
+    "f": 74
+   }
+  ],
+  "page": true,
+  "alt": "Уша Uša Usza",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "viazyn-radaskovicy",
+  "name": {
+   "ru": "Вязынь",
+   "be": "Вязынь",
+   "en": "Viazyń"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 0,
+    "m": 2,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Вязынь Viazyń Wiazyń",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "majerauscyna",
+  "name": {
+   "ru": "Маеровщина",
+   "be": "Маераўшчына",
+   "en": "Majeraŭščyna"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Маеровщина Маераўшчына Majeraŭščyna Majerowszczyzna",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "hraczaniaty",
+  "name": {
+   "ru": "Греченята",
+   "be": "Грачаняты",
+   "en": "Hračaniaty"
+  },
+  "kind": {
+   "ru": "осада",
+   "be": "асада",
+   "en": "settlement"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 9,
+    "households": 0,
+    "m": 5,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Греченята Грачаняты Hračaniaty Greczeniata",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "valodzki",
+  "name": {
+   "ru": "Володьки",
+   "be": "Валодзькі",
+   "en": "Vałodźki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.14603,
+  "lng": 27.16404,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 114,
+    "households": 0,
+    "m": 50,
+    "f": 64
+   }
+  ],
+  "page": true,
+  "alt": "Володьки Валодзькі Vałodźki Wołodzki",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "vazhely",
+  "name": {
+   "ru": "Вазгелы",
+   "be": "Вазгелы",
+   "en": "Vazhieły"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.114541,
+  "lng": 27.133506,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 85,
+    "households": 0,
+    "m": 39,
+    "f": 46
+   }
+  ],
+  "page": true,
+  "alt": "Вазгелы Vazhieły Wazgeły Wazgieły",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "zalessie-radaskovicy",
+  "name": {
+   "ru": "Залесье",
+   "be": "Залессе",
+   "en": "Zalessie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.139847,
+  "lng": 27.14307,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 40,
+    "households": 0,
+    "m": 18,
+    "f": 22
+   }
+  ],
+  "page": true,
+  "alt": "Залесье Залессе Zalessie Zalesie",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "hurnavicy",
+  "name": {
+   "ru": "Гурновичи",
+   "be": "Гурнавічы",
+   "en": "Hurnavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.115582,
+  "lng": 27.192774,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 58,
+    "households": 0,
+    "m": 26,
+    "f": 32
+   }
+  ],
+  "page": true,
+  "alt": "Гурновичи Гурнавічы Hurnavičy Hurnowicze",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "paviazyn",
+  "name": {
+   "ru": "Повязынь",
+   "be": "Повязынь",
+   "en": "Poviazyń"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.136434,
+  "lng": 27.206299,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 131,
+    "households": 0,
+    "m": 64,
+    "f": 67
+   }
+  ],
+  "page": true,
+  "alt": "Повязынь Poviazyń Powiazyń Павязынь",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "vieramiejki",
+  "name": {
+   "ru": "Веремейки",
+   "be": "Верамейкі",
+   "en": "Vieramiejki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.121012,
+  "lng": 27.204337,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 82,
+    "households": 0,
+    "m": 45,
+    "f": 37
+   }
+  ],
+  "page": true,
+  "alt": "Веремейки Верамейкі Vieramiejki Wiermiejki",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "halubauscyna-radaskovicy",
+  "name": {
+   "ru": "Голубовщина",
+   "be": "Галубоўшчына",
+   "en": "Hałuboŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 6,
+    "households": 0,
+    "m": 3,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Голубовщина Галубоўшчына Hałuboŭščyna Hołubowszczyzna",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "vajteli",
+  "name": {
+   "ru": "Войтели",
+   "be": "Вайтэлі",
+   "en": "Vajteli"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.151779,
+  "lng": 27.12722,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 26,
+    "households": 0,
+    "m": 11,
+    "f": 15
+   }
+  ],
+  "page": true,
+  "alt": "Войтели Вайтэлі Vajteli Wojtele",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "szemietauscyna",
+  "name": {
+   "ru": "Шеметовщина",
+   "be": "Шэметаўшчына",
+   "en": "Šemietaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.167318,
+  "lng": 27.138481,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 43,
+    "households": 0,
+    "m": 23,
+    "f": 20
+   }
+  ],
+  "page": true,
+  "alt": "Шеметовщина Шэметаўшчына Šemietaŭščyna Szemietowszczyzna",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "putniki-radaskovicy",
+  "name": {
+   "ru": "Путники",
+   "be": "Путнікі",
+   "en": "Putniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.163305,
+  "lng": 27.164948,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rad-1935-29",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 182,
+    "households": 0,
+    "m": 82,
+    "f": 100
+   }
+  ],
+  "page": true,
+  "alt": "Путники Путнікі Putniki",
+  "region": {
+   "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+   "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
   }
  }
 ]

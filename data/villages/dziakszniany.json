@@ -1,0 +1,145 @@
+{
+ "id": "dziakszniany",
+ "name": {
+  "ru": "Декшняны",
+  "be": "Дзякшняны",
+  "en": "Dziakšniany"
+ },
+ "kind": {
+  "ru": "осада",
+  "be": "асада",
+  "en": "settlement"
+ },
+ "parish": null,
+ "alt": "Декшняны Дзякшняны Dziakšniany Dekszniany",
+ "region": {
+  "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
+  "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
+  "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+ },
+ "docs": [
+  {
+   "key": "rad-1935-28",
+   "type": "revision",
+   "sheet": "1JuQbhPd7XMHnMQgAkf76sLxWm7cGAymgRlFSVFsPHKc",
+   "title": {
+    "ru": "Список избирателей участка № 28",
+    "be": "Спіс выбаршчыкаў участка № 28",
+    "en": "Voter list of polling district No. 28"
+   },
+   "subtitle": {
+    "ru": "Радошковичская гмина · Молодечненский повет",
+    "be": "Радашковіцкая гміна · Маладзечанскі павет",
+    "en": "Radoszkowice commune · Mołodeczno county"
+   },
+   "description": {
+    "ru": "Списки избирателей избирательного участка № 28 Радошковичской гмины Молодечненского повета, 1935 год (ЗГАМол, ф. 393, оп. 2, д. 30, 17 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт и с какого времени живёт там; записи по-польски. 1 146 человек из 23 населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
+    "be": "Спісы выбаршчыкаў выбарчага ўчастка № 28 Радашковіцкай гміны Маладзечанскага павета, 1935 год (ЗДАМал, ф. 393, воп. 2, спр. 30, 17 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт і з якога часу жыве там; запісы па-польску. 1 146 чалавек з 23 населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+    "en": "Voter lists of polling district No. 28, Radoszkowice commune, Mołodeczno county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 30, 17 leaves). For each voter: surname and name, year of birth, occupation, locality and since when resident there; entries in Polish. 1,146 people from 23 localities. Indexed by hand; records are given as in the source."
+   },
+   "tab": {
+    "ru": "Список избирателей 1935",
+    "be": "Спіс выбаршчыкаў 1935",
+    "en": "Voter list 1935"
+   },
+   "tabShort": {
+    "ru": "изб.",
+    "be": "выб.",
+    "en": "voters"
+   },
+   "csv": {
+    "zhiteli": "data/docs/rad-1935-28/zhiteli.csv",
+    "itogi": "data/docs/rad-1935-28/itogi.csv",
+    "familii": "data/docs/rad-1935-28/familii.csv"
+   },
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/rad-1935-28-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/rad-1935-28/zhiteli.csv"
+    }
+   ],
+   "year": "1935",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Декшняны"
+    ],
+    "main": [
+     "Декшняны"
+    ]
+   },
+   "findKeys": null,
+   "siblings": [
+    "malyja-bakszty",
+    "maksimauka-radaskovicy",
+    "asinauka-radaskovicy",
+    "zahorcy",
+    "zosina-radaskovicy",
+    "vialikija-bakszty",
+    "udranka",
+    "barany-radaskovicy",
+    "cyhanava",
+    "klimanty",
+    "andreeuka-radaskovicy",
+    "brygidpol",
+    "bervec",
+    "juchnovicy",
+    "mihauka",
+    "piaciuli",
+    "bor-radaskovicy",
+    "sycevicy",
+    "malakauscyna",
+    "vialkauscyna",
+    "siarhubauscyna",
+    "valoki-radaskovicy",
+    "dziakszniany"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null,
+   "finds": [],
+   "sources": [
+    {
+     "code": "ЗГАМол, ф. 393, оп. 2, д. 30",
+     "doc": "Списки избирателей избирательного участка № 28 Радошковичской гмины (1935)",
+     "years": "1935",
+     "leaves": "17 лл.",
+     "records": "избиратели 1146",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1935",
+      "be": "спіс выбаршчыкаў 1935",
+      "en": "voter list of 1935"
+     }
+    },
+    {
+     "name": "Влади Слав",
+     "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1935",
+      "be": "спіс выбаршчыкаў 1935",
+      "en": "voter list of 1935"
+     }
+    }
+   ]
+  }
+ ]
+}

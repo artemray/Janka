@@ -1,0 +1,399 @@
+{
+ "key": "rad-1935-28",
+ "prefix": "RAD28",
+ "code": "ЗГАМол 393-2-30",
+ "volost": "radoskauskaja",
+ "doc": {
+  "title": {
+   "ru": "Список избирателей участка № 28",
+   "be": "Спіс выбаршчыкаў участка № 28",
+   "en": "Voter list of polling district No. 28"
+  },
+  "subtitle": {
+   "ru": "Радошковичская гмина · Молодечненский повет",
+   "be": "Радашковіцкая гміна · Маладзечанскі павет",
+   "en": "Radoszkowice commune · Mołodeczno county"
+  },
+  "description": {
+   "ru": "Списки избирателей избирательного участка № 28 Радошковичской гмины Молодечненского повета, 1935 год (ЗГАМол, ф. 393, оп. 2, д. 30, 17 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт и с какого времени живёт там; записи по-польски. {N} человек из {M} населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
+   "be": "Спісы выбаршчыкаў выбарчага ўчастка № 28 Радашковіцкай гміны Маладзечанскага павета, 1935 год (ЗДАМал, ф. 393, воп. 2, спр. 30, 17 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт і з якога часу жыве там; запісы па-польску. {N} чалавек з {M} населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+   "en": "Voter lists of polling district No. 28, Radoszkowice commune, Mołodeczno county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 30, 17 leaves). For each voter: surname and name, year of birth, occupation, locality and since when resident there; entries in Polish. {N} people from {M} localities. Indexed by hand; records are given as in the source."
+  },
+  "srcCode": "ЗГАМол, ф. 393, оп. 2, д. 30",
+  "srcDoc": "Списки избирателей избирательного участка № 28 Радошковичской гмины (1935)",
+  "leaves": "17 лл."
+ },
+ "senders": [
+  {
+   "name": "Анатоль Анисько",
+   "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2"
+  },
+  {
+   "name": "Влади Слав",
+   "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2"
+  }
+ ],
+ "heads": {
+  "им. Бакшты Малые": [
+   "malyja-bakszty",
+   "имение"
+  ],
+  "Максимовка": [
+   "maksimauka-radaskovicy",
+   "деревня"
+  ],
+  "з. Осиновка": [
+   "asinauka-radaskovicy",
+   "застенок"
+  ],
+  "Загорцы": [
+   "zahorcy",
+   "деревня"
+  ],
+  "з. Зосино": [
+   "zosina-radaskovicy",
+   "застенок"
+  ],
+  "им. Бакшты Большие": [
+   "vialikija-bakszty",
+   "имение"
+  ],
+  "лесн. Удранка": [
+   "udranka",
+   "лесничество"
+  ],
+  "Бараны": [
+   "barany-radaskovicy",
+   "деревня"
+  ],
+  "ф. Цыганово": [
+   "cyhanava",
+   "фольварк"
+  ],
+  "Климонты": [
+   "klimanty",
+   "деревня"
+  ],
+  "ф. Андреевка": [
+   "andreeuka-radaskovicy",
+   "фольварк"
+  ],
+  "ф. Брыгидпол": [
+   "brygidpol",
+   "фольварк"
+  ],
+  "ф. Бервеч": [
+   "bervec",
+   "фольварк"
+  ],
+  "ф. Юхновичи": [
+   "juchnovicy",
+   "фольварк"
+  ],
+  "ф. Миговка": [
+   "mihauka",
+   "фольварк"
+  ],
+  "Миговка": [
+   "mihauka",
+   "деревня"
+  ],
+  "Пецюли": [
+   "piaciuli",
+   "деревня"
+  ],
+  "з. Бор I": [
+   "bor-radaskovicy",
+   "застенок Бор I"
+  ],
+  "з. Бор II": [
+   "bor-radaskovicy",
+   "застенок Бор II"
+  ],
+  "з. Бор III": [
+   "bor-radaskovicy",
+   "застенок Бор III"
+  ],
+  "з. Бор IV": [
+   "bor-radaskovicy",
+   "застенок Бор IV"
+  ],
+  "з. Бор V": [
+   "bor-radaskovicy",
+   "застенок Бор V"
+  ],
+  "ос. Сыцевичы": [
+   "sycevicy",
+   "осада"
+  ],
+  "Сыцевичы": [
+   "sycevicy",
+   "деревня"
+  ],
+  "ф. Малоковщина": [
+   "malakauscyna",
+   "фольварк"
+  ],
+  "ос. Вельковщина": [
+   "vialkauscyna",
+   "осада"
+  ],
+  "з. Серугудовщина": [
+   "siarhubauscyna",
+   "застенок"
+  ],
+  "Волоки": [
+   "valoki-radaskovicy",
+   "деревня"
+  ],
+  "ос. Декшняны": [
+   "dziakszniany",
+   "осада"
+  ],
+  "вписаны дополнительно": [
+   "by-text",
+   ""
+  ]
+ },
+ "ignore": [
+  "ЗГАМол 393-2-30",
+  "Rok 1935, Gmina Radoszkowicze",
+  "Списки избирателей избирательного участка №28, на 17 листах"
+ ],
+ "byText": {
+  "Wielkie Bakszty": [
+   "vialikija-bakszty",
+   "вписан дополнительно"
+  ]
+ },
+ "places": [
+  {
+   "id": "malyja-bakszty",
+   "ru": "Малые Бакшты",
+   "be": "Малыя Бакшты",
+   "osm": "243011550",
+   "kind": "estate",
+   "alt": [
+    "Bakszty Małe",
+    "Bakszyt-Małe"
+   ]
+  },
+  {
+   "id": "maksimauka-radaskovicy",
+   "ru": "Максимовка",
+   "be": "Максімаўка",
+   "osm": "243011547",
+   "alt": [
+    "Maksimówka"
+   ]
+  },
+  {
+   "id": "asinauka-radaskovicy",
+   "ru": "Осиновка",
+   "be": "Асінаўка",
+   "osm": "3207145347",
+   "kind": "zasc",
+   "alt": [
+    "Osinówka"
+   ],
+   "q": true
+  },
+  {
+   "id": "zahorcy",
+   "ru": "Загорцы",
+   "be": "Загорцы",
+   "osm": "2467196493",
+   "alt": [
+    "Zagorce",
+    "Заболотье"
+   ]
+  },
+  {
+   "id": "zosina-radaskovicy",
+   "ru": "Зосино",
+   "be": "Зосіна",
+   "kind": "zasc",
+   "alt": [
+    "Zosino"
+   ]
+  },
+  {
+   "id": "vialikija-bakszty",
+   "ru": "Большие Бакшты",
+   "be": "Вялікія Бакшты",
+   "osm": "243011502",
+   "kind": "estate",
+   "alt": [
+    "Wielkie Bakszty",
+    "Baksty-Wielkie",
+    "Великие Бакшты"
+   ]
+  },
+  {
+   "id": "udranka",
+   "ru": "Удранка",
+   "be": "Удранка",
+   "osm": "243011505",
+   "kind": "forest",
+   "alt": [
+    "Udranka"
+   ]
+  },
+  {
+   "id": "barany-radaskovicy",
+   "ru": "Бараны",
+   "be": "Бараны",
+   "alt": [
+    "Barany"
+   ]
+  },
+  {
+   "id": "cyhanava",
+   "ru": "Цыганово",
+   "be": "Цыганава",
+   "kind": "folwark",
+   "alt": [
+    "Cuganowo",
+    "Cyganowo"
+   ]
+  },
+  {
+   "id": "klimanty",
+   "ru": "Климонты",
+   "be": "Кліманты",
+   "osm": "2467196494",
+   "alt": [
+    "Klimonty",
+    "Климанты"
+   ]
+  },
+  {
+   "id": "andreeuka-radaskovicy",
+   "ru": "Андреевка",
+   "be": "Андрэеўка",
+   "kind": "folwark",
+   "alt": [
+    "Andrzejówka"
+   ]
+  },
+  {
+   "id": "brygidpol",
+   "ru": "Бригидполь",
+   "be": "Брыгідполь",
+   "kind": "folwark",
+   "alt": [
+    "Brygidpol",
+    "Брыгидпол"
+   ]
+  },
+  {
+   "id": "bervec",
+   "ru": "Бервеч",
+   "be": "Бервеч",
+   "kind": "folwark",
+   "alt": [
+    "Berwecz"
+   ]
+  },
+  {
+   "id": "juchnovicy",
+   "ru": "Юхновичи",
+   "be": "Юхновічы",
+   "kind": "folwark",
+   "alt": [
+    "Juchnowicze"
+   ]
+  },
+  {
+   "id": "mihauka",
+   "ru": "Миговка",
+   "be": "Мігаўка",
+   "osm": "243011489",
+   "alt": [
+    "Migówka"
+   ]
+  },
+  {
+   "id": "piaciuli",
+   "ru": "Пецюли",
+   "be": "Пецюлі",
+   "alt": [
+    "Pieciule"
+   ]
+  },
+  {
+   "id": "bor-radaskovicy",
+   "ru": "Бор",
+   "be": "Бор",
+   "kind": "zasc",
+   "alt": [
+    "Bor I",
+    "Bor II",
+    "Bor III",
+    "Bor IV",
+    "Bor V"
+   ]
+  },
+  {
+   "id": "sycevicy",
+   "ru": "Сыцевичи",
+   "be": "Сыцэвічы",
+   "osm": "3039751361",
+   "alt": [
+    "Sycewicze",
+    "Сычевичи",
+    "Сычавічы"
+   ],
+   "q": true
+  },
+  {
+   "id": "malakauscyna",
+   "ru": "Малоковщина",
+   "be": "Малакоўшчына",
+   "kind": "folwark",
+   "alt": [
+    "Malokowszczyzna"
+   ]
+  },
+  {
+   "id": "vialkauscyna",
+   "ru": "Вельковщина",
+   "be": "Вялькоўшчына",
+   "kind": "osada",
+   "alt": [
+    "Wielkowszczyzna"
+   ]
+  },
+  {
+   "id": "siarhubauscyna",
+   "ru": "Серугудовщина",
+   "be": "Сергубоўшчына",
+   "osm": "13789343063",
+   "kind": "zasc",
+   "alt": [
+    "Sierugudowszczyzna",
+    "Сергубовщина"
+   ],
+   "q": true
+  },
+  {
+   "id": "valoki-radaskovicy",
+   "ru": "Волоки",
+   "be": "Валокі",
+   "osm": "13789343062",
+   "alt": [
+    "Wołoki"
+   ]
+  },
+  {
+   "id": "dziakszniany",
+   "ru": "Декшняны",
+   "be": "Дзякшняны",
+   "osm": "282035421",
+   "kind": "osada",
+   "alt": [
+    "Dekszniany"
+   ]
+  }
+ ]
+}
