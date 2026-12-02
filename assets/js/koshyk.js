@@ -90,7 +90,9 @@ const S = {
     'Скарб — казна ў Вялікім Княстве Літоўскім; скарбовыя кнігі — запісы яе прыходаў і выдаткаў. Тут — вашыя: колькі, за што і ад каго.',
     'Skarb was the treasury of the Grand Duchy of Lithuania; treasury books recorded its income and spending. Here are yours: how much, for what and from whom.'),
   bookNone: L3('Пока пусто: здесь появятся гроши за правки, сканы и индексы.', 'Пакуль пуста: тут з’явяцца грошы за праўкі, сканы і індэксы.', 'Empty for now: coins for corrections, scans and indexes will appear here.'),
-  bookAll: (n) => L3(`все записи (${n})`, `усе запісы (${n})`, `all entries (${n})`),
+  bookPage: (a, b) => L3(`${a} из ${b}`, `${a} з ${b}`, `${a} of ${b}`),
+  bookPrev: L3('Предыдущие записи', 'Папярэднія запісы', 'Previous entries'),
+  bookNext: L3('Следующие записи', 'Наступныя запісы', 'Next entries'),
   fromT: L3('от', 'ад', 'from'),
   whyEdits: (n) => L3(`внесённые правки: ${n}`, `унесеныя праўкі: ${n}`, `accepted corrections: ${n}`),
   whyReview: (n) => L3(`разбор правок и воспоминаний: ${n}, за каждые 10`, `разбор правак і ўспамінаў: ${n}, за кожныя 10`, `corrections and memories reviewed: ${n}, per 10`),
@@ -359,7 +361,8 @@ function itemLink(w) {
   return `<a href="${targetHref(w)}">${esc(nameOf(w))}</a>`;
 }
 const OPEN = () => window.JANKA_OPEN !== false;
-/* «Скарбовая книга»: дата · ±монеты · за что · от кого; первые 6 строк, остальные — под «все записи» */
+/* «Скарбовая книга»: дата · ±монеты · за что · от кого; по 3 записи на странице с листанием (решение автора 02.12.2026) */
+const BOOK_PG = 3;
 function whyText(w) {
   let m;
   if (w === 'buy:month') return `${S.bought}: ${S.month}`;
@@ -382,10 +385,10 @@ function coinsShort(gr) {
 }
 function book(hist) {
   const row = (h) => `<div class="book-row"><span class="book-d">${esc(h.date ? new Date(h.date + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: '2-digit', month: '2-digit', year: '2-digit' }) : '')}</span><span class="wal-op book-c ${h.coins < 0 ? 'minus' : 'plus'}" title="${esc(money(Math.abs(h.coins), 1))}">${h.coins < 0 ? '−' : '+'}${coinsShort(Math.abs(h.coins))}</span><span class="book-w">${esc(whyText(h.why))}${h.from ? `<small> · ${esc(S.fromT)} ${esc(h.from)}</small>` : ''}</span></div>`;
-  const H = hist || [];
+  const H = hist || [], N = Math.ceil(H.length / BOOK_PG);
   return `<p class="wal-sub"><span class="tip" tabindex="0" data-tip="${esc(S.bookTip)}">${esc(S.bookT)}</span></p>
-    <div class="book">${H.length ? H.slice(0, 6).map(row).join('') : `<p class="mem-none">${esc(S.bookNone)}</p>`}
-    ${H.length > 6 ? `<details class="book-more"><summary>${esc(S.bookAll(H.length))}</summary>${H.slice(6).map(row).join('')}</details>` : ''}</div>
+    <div class="book">${H.length ? H.map((h, i) => row(h).replace('<div class="book-row"', `<div class="book-row"${i >= BOOK_PG ? ' hidden' : ''}`)).join('') : `<p class="mem-none">${esc(S.bookNone)}</p>`}</div>
+    ${N > 1 ? `<div class="book-pg" data-pages="${N}"><button type="button" data-bp="-1" disabled aria-label="${esc(S.bookPrev)}">‹</button><span>${esc(S.bookPage(1, N))}</span><button type="button" data-bp="1" aria-label="${esc(S.bookNext)}">›</button></div>` : ''}
     <p class="mem-none">${esc(S.rate)}</p>`;
 }
 function draw(box, m) {
@@ -420,6 +423,14 @@ function draw(box, m) {
     try { const r = await api('noRating', { hide: hb.checked }); if (!r.ok) throw 0; draw(box, r); }
     catch (e) { msg.textContent = S.err; hb.checked = !hb.checked; hb.disabled = false; }
   });
+  /* листание «Скарбовой книги» */
+  const bp = box.querySelector('.book-pg');
+  if (bp) { let pg = 0; const N = +bp.dataset.pages, rows = box.querySelectorAll('.book-row');
+    bp.addEventListener('click', (e) => { const t = e.target.closest('[data-bp]'); if (!t) return;
+      pg = Math.min(N - 1, Math.max(0, pg + +t.dataset.bp));
+      rows.forEach((r, i) => { r.hidden = Math.floor(i / BOOK_PG) !== pg; });
+      bp.querySelector('span').textContent = S.bookPage(pg + 1, N);
+      bp.querySelector('[data-bp="-1"]').disabled = pg === 0; bp.querySelector('[data-bp="1"]').disabled = pg === N - 1; }); }
   const b = box.querySelector('[data-buy]');
   if (b) b.addEventListener('click', async () => {
     b.disabled = true;
