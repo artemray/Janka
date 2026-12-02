@@ -246,6 +246,7 @@ function drawPage(u) {
           <form class="an-form" hidden><input name="name" value="${esc(u.displayName || '')}" autocomplete="name" maxlength="80"><button type="submit" class="linkbtn">${esc(S.save)}</button><button type="button" class="linkbtn an-no">${esc(S.cancel)}</button></form></div></div>
       <div class="ava-pick" hidden></div>
       <dl class="acct-dl">
+        <dt class="tag-dt" hidden>${esc(L3('Тег', 'Тэг', 'Tag'))}</dt><dd class="tag-dd" id="tag-slot" hidden></dd>   <!-- тег — заполняет koshyk.js (fillTag), 02.12.2026 -->
         <dt>${esc(S.email)}</dt><dd>${esc(u.email || '')}${google ? '' : ` · <span class="${u.emailVerified ? 'v-ok' : 'v-no'}">${esc(u.emailVerified ? S.verified : S.unverified)}</span>${u.emailVerified ? '' : ` <button type="button" class="linkbtn" data-resend>${esc(S.resend)}</button>`}`}</dd>
         <dt>${esc(S.sex)}</dt><dd class="acct-sex"></dd>
         <dt>${esc(S.via)}</dt><dd>${esc(google ? S.viaGoogle : S.viaMail)}</dd>
@@ -257,6 +258,7 @@ function drawPage(u) {
     </div>
     <p class="acct-soon">${esc(S.soon)}</p>
     <p class="acct-priv">${esc(S.privacy)}</p>`;
+  document.dispatchEvent(new CustomEvent('janka-acct-drawn'));
   const m = page.querySelector('[data-m]'), say = (t1, ok) => { m.textContent = t1; m.classList.toggle('ok', !!ok); };
   /* имя — как всё на сайте: текст и карандаш, по щелчку поле */
   const an = page.querySelector('.acct-name'), anf = an.querySelector('.an-form'), anr = an.querySelector('.an-row');

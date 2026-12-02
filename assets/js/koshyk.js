@@ -256,7 +256,8 @@ const TG = {
   sure: (t) => L3(`Сменить тег на @${t}? Больше сменить его будет нельзя.`, `Змяніць тэг на @${t}? Больш змяніць яго будзе нельга.`, `Change your tag to @${t}? You will not be able to change it again.`),
   err: { tagbad: L3('Такой тег не подходит: 3–30 знаков, латинские буквы, цифры, «_» и «.», начинается с буквы.', 'Такі тэг не падыходзіць: 3–30 знакаў, лацінскія літары, лічбы, «_» і «.», пачынаецца з літары.', 'This tag is not allowed: 3–30 characters, Latin letters, digits, “_” and “.”, starting with a letter.'),
     tagtaken: L3('Этот тег уже занят.', 'Гэты тэг ужо заняты.', 'This tag is already taken.'), tagonce: L3('Тег уже меняли — второй раз нельзя.', 'Тэг ужо мянялі — другі раз нельга.', 'The tag has already been changed once.'),
-    tagsame: L3('Это и есть ваш нынешний тег.', 'Гэта і ёсць ваш цяперашні тэг.', 'That is already your tag.') },
+    tagsame: L3('Это и есть ваш нынешний тег.', 'Гэта і ёсць ваш цяперашні тэг.', 'That is already your tag.'),
+    tagres: L3('Этот тег оставлен за сайтом.', 'Гэты тэг пакінуты за сайтам.', 'This tag is reserved for the site.') },
 };
 const AP = {
   btnV: L3('Назначить дедича', 'Прызначыць дзедзіча', 'Appoint a dziedzic'), btnP: L3('Назначить калятара', 'Прызначыць калятара', 'Appoint a kolator'),
@@ -398,6 +399,31 @@ function book(hist) {
     ${N > 1 ? `<div class="book-pg" data-pages="${N}"><button type="button" data-bp="-1" disabled aria-label="${esc(S.bookPrev)}">‹</button><span>${esc(S.bookPage(1, N))}</span><button type="button" data-bp="1" aria-label="${esc(S.bookNext)}">›</button></div>` : ''}
     <p class="mem-none">${esc(S.rate)}</p>`;
 }
+/* тег (02.12.2026): в левой карточке аккаунта над почтой (место — #tag-slot из auth.js); сделан сайтом из имени, сменить можно один раз */
+let tagM = null;
+document.addEventListener('janka-acct-drawn', () => { if (tagM) fillTag(tagM); });
+function fillTag(m) {
+  tagM = m; const slot = document.getElementById('tag-slot'); if (!slot || !m || !m.tag) return;
+  slot.hidden = false; if (slot.previousElementSibling) slot.previousElementSibling.hidden = false;
+  slot.innerHTML = `<b class="p-tag tip" tabindex="0" data-tip="${esc(TG.tip)}">@${esc(m.tag)}</b>${m.tagChanged ? '' : ` <button type="button" class="linkbtn" data-tag-ch>${esc(TG.change)}</button>`}
+    <form class="tag-form" hidden><span class="tag-at">@</span><input name="tag" maxlength="31" autocomplete="off" spellcheck="false" value="${esc(m.tag)}" required>
+      <button type="submit" class="btn-line">${esc(TG.save)}</button><button type="button" class="linkbtn" data-tag-no>${esc(TG.cancel)}</button>
+      <small class="mem-none">${esc(TG.rule)}</small><small class="tag-msg" role="status"></small></form>`;
+  const tb = slot.querySelector('[data-tag-ch]'), tf = slot.querySelector('.tag-form');
+  if (!tb) return;
+  tb.onclick = () => { tf.hidden = false; tb.hidden = true; tf.tag.focus(); tf.tag.select(); };
+  tf.querySelector('[data-tag-no]').onclick = () => { tf.hidden = true; tb.hidden = false; };
+  tf.onsubmit = async (e) => {
+    e.preventDefault(); const tm = tf.querySelector('.tag-msg'), v = tf.tag.value.trim().replace(/^@+/, '').toLowerCase();
+    if (!/^[a-z][a-z0-9_.]{2,29}$/.test(v) || /\.\.|\.$/.test(v)) { tm.textContent = TG.err.tagbad; return; }
+    if (!confirm(TG.sure(v))) return;
+    const bt = tf.querySelector('[type=submit]'); bt.disabled = true; tm.textContent = '…';
+    try { const r = await api('setTag', { tag: v }); if (!r.ok) { tm.textContent = TG.err[r.err] || S.err; bt.disabled = false; return; }
+      try { sessionStorage.removeItem('janka-owners6'); } catch (er) {}
+      const wb = document.querySelector('#wallet'); if (wb && wb.parentNode) draw(wb.parentNode, r); else fillTag(r); }
+    catch (er) { tm.textContent = S.err; bt.disabled = false; }
+  };
+}
 function draw(box, m) {
   const p = m.prices, need = p.month - m.balance;
   headCoins(m);
@@ -406,10 +432,6 @@ function draw(box, m) {
   box.innerHTML = `<section class="acct-card mem-acc wal" id="wallet">
     <div class="wal-head"><h2><img class="wal-bag" src="img/coins/kashalok.webp" alt="">${esc(S.title)}</h2>${m.rank === 'великий князь' || (m.lands && m.lands.length) ? `<a class="btn-line wal-adm" href="admin.html">${esc(L3('Управление владением', 'Кіраванне ўладаннем', 'Managing your lands'))}</a>` : ''}</div>
     <dl class="acct-dl">
-      ${m.tag ? `<dt>${esc(L3('Тег', 'Тэг', 'Tag'))}</dt><dd class="tag-dd"><b class="p-tag tip" tabindex="0" data-tip="${esc(TG.tip)}">@${esc(m.tag)}</b>${m.tagChanged ? '' : ` <button type="button" class="linkbtn" data-tag-ch>${esc(TG.change)}</button>`}
-        <form class="tag-form" hidden><span class="tag-at">@</span><input name="tag" maxlength="31" autocomplete="off" spellcheck="false" value="${esc(m.tag)}" pattern="@?[A-Za-z][A-Za-z0-9_.]{2,29}" required>
-          <button type="submit" class="btn-line">${esc(TG.save)}</button><button type="button" class="linkbtn" data-tag-no>${esc(TG.cancel)}</button>
-          <small class="mem-none">${esc(TG.rule)}</small><small class="tag-msg" role="status"></small></form></dd>` : ''}
       ${m.rank ? `<dt>${esc(S.rankT)}</dt><dd><span class="wal-rank tip" tabindex="0" data-tip="${esc(S.rankTip(m.rank, sexOf(ctx.auth.currentUser)))}">${esc(rankName(m.rank, sexOf(ctx.auth.currentUser)))}</span></dd>` : ''}
       ${(m.lands || []).some((x) => x[0] === 'u') ? `<dt>${esc(L3('Уезд', 'Павет', 'District'))}</dt><dd>${m.lands.filter((x) => x[0] === 'u').map(itemLink).join(', ')}</dd>` : ''}
       ${(m.lands || []).some((x) => x[0] === 'w') ? `<dt>${esc(L3('Волость', 'Воласць', 'Volost'))}</dt><dd>${m.lands.filter((x) => x[0] === 'w').map(itemLink).join(', ')}</dd>` : ''}
@@ -427,21 +449,7 @@ function draw(box, m) {
     <label class="wal-hide"><input type="checkbox" data-hide${m.noRating ? ' checked' : ''}> ${esc(L3('Не показывать меня в «Первых в Державе» на странице «Статут»', 'Не паказваць мяне ў «Першых у Дзяржаве» на старонцы «Статут»', 'Don’t show me in “First in the Realm” on the Statute page'))}</label>
     ${book(m.hist)}
   </section>`;
-  /* тег (02.12.2026): сделан сайтом из имени; сменить на свой можно один раз */
-  const tb = box.querySelector('[data-tag-ch]'), tf = box.querySelector('.tag-form');
-  if (tb && tf) {
-    tb.onclick = () => { tf.hidden = false; tb.hidden = true; tf.tag.focus(); tf.tag.select(); };
-    tf.querySelector('[data-tag-no]').onclick = () => { tf.hidden = true; tb.hidden = false; };
-    tf.onsubmit = async (e) => {
-      e.preventDefault(); const tm = tf.querySelector('.tag-msg'), v = tf.tag.value.trim().replace(/^@+/, '').toLowerCase();
-      if (!/^[a-z][a-z0-9_.]{2,29}$/.test(v) || /\.\.|\.$/.test(v)) { tm.textContent = TG.err.tagbad; return; }
-      if (!confirm(TG.sure(v))) return;
-      const bt = tf.querySelector('[type=submit]'); bt.disabled = true; tm.textContent = '…';
-      try { const r = await api('setTag', { tag: v }); if (!r.ok) { tm.textContent = TG.err[r.err] || S.err; bt.disabled = false; return; }
-        try { sessionStorage.removeItem('janka-owners6'); } catch (er) {} draw(box, r); }
-      catch (er) { tm.textContent = S.err; bt.disabled = false; }
-    };
-  }
+  fillTag(m);
   /* отказ от рейтинга «Первые в Державе» (решение автора 01.12.2026: показываются все, кто не отказался) */
   const hb = box.querySelector('[data-hide]');
   if (hb) hb.addEventListener('change', async () => {
