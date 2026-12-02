@@ -1,0 +1,177 @@
+{
+ "id": "kulakova",
+ "name": {
+  "ru": "Кулаково",
+  "be": "Кулакова",
+  "en": "Kułakova"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Кулаково Кулакова Kułakova заст. Кулаково",
+ "region": {
+  "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+  "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+  "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+ },
+ "docs": [
+  {
+   "key": "mdz-rev-1858",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Ревизская сказка имения Мядель",
+    "be": "Рэвізская казка маёнтка Мядзел",
+    "en": "Revision list of the Miadzieł estate"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизская сказка 1858 · Вилейский уезд",
+    "be": "Рэвізская казка 1858 · Вілейскі павет",
+    "en": "Revision list 1858 · Vilejka district"
+   },
+   "description": {
+    "ru": "Ревизская сказка X ревизии (1858) имения Мядель Вилейского уезда Виленской губернии и соседних имений (Менчененты, Сутоки, Новики, Белявино, Кононово, Юхново): местечко Мядель и около 70 деревень и застенков, ныне в Мядельском и Поставском районах. Крестьяне по семьям — с номерами семей по IX и X ревизиям, возрастом по прошлой ревизии и в 1858 году, пометками о выбывших (умер, рекрут, в бегах, перечислен по люстрации). Индекс набран вручную по сканам FamilySearch; архивный шифр в индексе не указан; в колонке «Лист» — страницы плёнки. «(?)» — неуверенное чтение, записи даны как в индексе.",
+    "be": "Рэвізская казка X рэвізіі (1858) маёнтка Мядзел Вілейскага павета Віленскай губерні і суседніх маёнткаў (Менчэненты, Сутокі, Новікі, Бялявіна, Кононава, Юхнава): мястэчка Мядзел і каля 70 вёсак і засценкаў, цяпер у Мядзельскім і Пастаўскім раёнах. Сяляне па сем’ях — з нумарамі сем’яў паводле IX і X рэвізій, узростам паводле мінулай рэвізіі і ў 1858 годзе, пазнакамі пра выбылых (памёр, рэкрут, у бегах, пераведзены паводле люстрацыі). Індэкс набраны ўручную па сканах FamilySearch; архіўны шыфр у індэксе не пазначаны; у слупку «Аркуш» — старонкі плёнкі. «(?)» — няўпэўненае чытанне, запісы пададзены як у індэксе.",
+    "en": "Revision list of the 10th revision (1858) of the Miadzieł estate, Vilejka district, Vilna governorate, and neighbouring estates (Mienčenienty, Sutoki, Noviki, Bialavina, Kononava, Juchnava): the small town of Miadzieł and about 70 villages and hamlets, now in Miadzieł and Pastavy districts. Peasants by family, with family numbers in the 9th and 10th revisions, ages at the previous revision and in 1858, and notes on those who left (died, recruited, fled, transferred by the lustration). Indexed by hand from FamilySearch scans; the archival reference is not given in the index; the “Folio” column gives pages of the film. “(?)” marks uncertain readings; records are given as in the index."
+   },
+   "csv": {
+    "zhiteli": "data/docs/mdz-rev/zhiteli.csv",
+    "itogi": "data/docs/mdz-rev/itogi.csv",
+    "familii": "data/docs/mdz-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "шифр не установлен (сканы FamilySearch, плёнка 110407504)",
+     "doc": "Ревизская сказка X ревизии (1858): имение Мядель Вилейского уезда и соседние имения (Менчененты, Сутоки, Новики, Белявино, Кононово, Юхново)",
+     "years": "1858",
+     "leaves": "547 л.",
+     "records": "жители 5703",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анастасия Журавлевлевич",
+     "sex": "f",
+     "what": {
+      "ru": "ревизская сказка 1858",
+      "be": "рэвізская казка 1858",
+      "en": "revision list 1858"
+     },
+     "uid": "sJrGUsSrBAW7I3D64Hcoh7M9DiN2"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/mdz-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/mdz-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1858",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Кулаково"
+    ],
+    "main": [
+     "Кулаково"
+    ],
+    "year": "1858"
+   },
+   "findKeys": null,
+   "siblings": [
+    "miadziel",
+    "navasiolki-miadziel",
+    "studzianica-miadziel",
+    "usauscyna",
+    "zani",
+    "ramanauscyna-miadziel",
+    "kacany",
+    "badzieni",
+    "carviacova",
+    "piatrova-miadziel",
+    "mazaleuscyna",
+    "akalodziec",
+    "kanciani",
+    "hniazdzisca",
+    "mochavicy",
+    "misuny",
+    "skarady",
+    "hukava",
+    "biaraznaki-miadziel",
+    "lipava-miadziel",
+    "mahdulina",
+    "kasonauka",
+    "starynki-miadziel",
+    "vuhly-miadziel",
+    "kalinauka-miadziel",
+    "macki",
+    "sklienikava",
+    "pamarauscyna",
+    "azarki-pudavinka",
+    "azarki-dvarysca",
+    "azarki-staryja",
+    "lukjanavicy",
+    "kruci",
+    "sykavicy",
+    "padkacarhi",
+    "baklai",
+    "trydany",
+    "noviki-miadziel",
+    "pilkauscyna",
+    "pruchanka",
+    "alsevicy",
+    "valocak",
+    "sabaleuscyna",
+    "tarasauscyna",
+    "pierahradz",
+    "rasochi",
+    "bijuci",
+    "bacviny",
+    "pastavy",
+    "hutary",
+    "kulakova",
+    "makarauscyna",
+    "chvalkova",
+    "avlasy",
+    "vauki-pastavy",
+    "paharcy",
+    "kursevicy",
+    "michnicy-pastavy",
+    "kurylavicy-pastavy",
+    "savicy-pastavy",
+    "mniski",
+    "hohava",
+    "laskinsyki",
+    "huri",
+    "ravy",
+    "turcyn",
+    "malyski-miadziel",
+    "laskicinki",
+    "bakacy-miadziel"
+   ],
+   "srcYear": "1858",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ]
+}

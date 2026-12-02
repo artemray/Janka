@@ -43505,5 +43505,2430 @@
    "en": "Vuhly village council, Haradziec volost, Rahačoŭ district (1923)"
   },
   "osmId": "243044354"
+ },
+ {
+  "id": "miadziel",
+  "name": {
+   "ru": "Мядель",
+   "be": "Мядзел",
+   "en": "Miadzieł"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.870753,
+  "lng": 26.92999,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 475,
+    "households": 93,
+    "m": 245,
+    "f": 230
+   }
+  ],
+  "page": true,
+  "alt": "Мядель Мядзел Miadzieł",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "navasiolki-miadziel",
+  "name": {
+   "ru": "Новоселки",
+   "be": "Навасёлкі",
+   "en": "Navasiołki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.92507,
+  "lng": 27.244043,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 275,
+    "households": 31,
+    "m": 132,
+    "f": 143
+   }
+  ],
+  "page": true,
+  "alt": "Новоселки Навасёлкі Navasiołki д.Новоселки",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "studzianica-miadziel",
+  "name": {
+   "ru": "Студеница",
+   "be": "Студзяніца",
+   "en": "Studzianica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.907471,
+  "lng": 27.028852,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 240,
+    "households": 29,
+    "m": 143,
+    "f": 97
+   }
+  ],
+  "page": true,
+  "alt": "Студеница Студзяніца Studzianica д. Сцюденица",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "usauscyna",
+  "name": {
+   "ru": "Усовщина",
+   "be": "Вусаўшчына",
+   "en": "Vusaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.8937,
+  "lng": 27.05323,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 33,
+    "households": 3,
+    "m": 19,
+    "f": 14
+   }
+  ],
+  "page": true,
+  "alt": "Усовщина Вусаўшчына Vusaŭščyna З-к Усовщина",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "zani",
+  "name": {
+   "ru": "Зани",
+   "be": "Зані",
+   "en": "Zani"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.886602,
+  "lng": 27.089947,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 162,
+    "households": 19,
+    "m": 89,
+    "f": 73
+   }
+  ],
+  "page": true,
+  "alt": "Зани Зані Zani Белявин д. Зани",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "ramanauscyna-miadziel",
+  "name": {
+   "ru": "Романовщина",
+   "be": "Раманаўшчына",
+   "en": "Ramanaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.886749,
+  "lng": 27.07555,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 33,
+    "households": 3,
+    "m": 16,
+    "f": 17
+   }
+  ],
+  "page": true,
+  "alt": "Романовщина Раманаўшчына Ramanaŭščyna заст. Романовщина д. Романовщина",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "kacany",
+  "name": {
+   "ru": "Качаны",
+   "be": "Качаны",
+   "en": "Kačany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.890869,
+  "lng": 27.11237,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 111,
+    "households": 13,
+    "m": 53,
+    "f": 58
+   }
+  ],
+  "page": true,
+  "alt": "Качаны Kačany д. Качаны",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "badzieni",
+  "name": {
+   "ru": "Бадени",
+   "be": "Бадзені",
+   "en": "Badzieni"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.900124,
+  "lng": 27.138793,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 101,
+    "households": 15,
+    "m": 58,
+    "f": 43
+   }
+  ],
+  "page": true,
+  "alt": "Бадени Бадзені Badzieni д. Бадзени",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "carviacova",
+  "name": {
+   "ru": "Червячово",
+   "be": "Чарвячова",
+   "en": "Čarviačova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.889839,
+  "lng": 27.16069,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 30,
+    "households": 4,
+    "m": 18,
+    "f": 12
+   }
+  ],
+  "page": true,
+  "alt": "Червячово Чарвячова Čarviačova заст. Червячово",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "piatrova-miadziel",
+  "name": {
+   "ru": "Петрово",
+   "be": "Пятрова",
+   "en": "Piatrova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.896554,
+  "lng": 27.171507,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 16,
+    "households": 2,
+    "m": 11,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Петрово Пятрова Piatrova заст. Петрова",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "mazaleuscyna",
+  "name": {
+   "ru": "Мозолевщина",
+   "be": "Мазалеўшчына",
+   "en": "Mazaleŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.89848,
+  "lng": 27.187104,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 63,
+    "households": 6,
+    "m": 32,
+    "f": 31
+   }
+  ],
+  "page": true,
+  "alt": "Мозолевщина Мазалеўшчына Mazaleŭščyna д. Мозолевщина",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "akalodziec",
+  "name": {
+   "ru": "Околодец",
+   "be": "Акалодзец",
+   "en": "Akałodziec"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.8877,
+  "lng": 27.197417,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 8,
+    "households": 1,
+    "m": 3,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Околодец Акалодзец Akałodziec заст. Околодец",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "kanciani",
+  "name": {
+   "ru": "Кончани",
+   "be": "Канчані",
+   "en": "Kančani"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.90113,
+  "lng": 27.21757,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 160,
+    "households": 21,
+    "m": 82,
+    "f": 78
+   }
+  ],
+  "page": true,
+  "alt": "Кончани Канчані Kančani д. Кончани",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "hniazdzisca",
+  "name": {
+   "ru": "Гнездище",
+   "be": "Гняздзішча",
+   "en": "Hniazdzišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.870407,
+  "lng": 27.131548,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 14,
+    "households": 1,
+    "m": 7,
+    "f": 7
+   }
+  ],
+  "page": true,
+  "alt": "Гнездище Гняздзішча Hniazdzišča Заст. Гнездище",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "mochavicy",
+  "name": {
+   "ru": "Моховичи",
+   "be": "Мохавічы",
+   "en": "Mochavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.876369,
+  "lng": 27.053383,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 128,
+    "households": 14,
+    "m": 66,
+    "f": 62
+   }
+  ],
+  "page": true,
+  "alt": "Моховичи Мохавічы Mochavičy д. Моховичи",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "misuny",
+  "name": {
+   "ru": "Мисуны",
+   "be": "Місуны",
+   "en": "Misuny"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.872008,
+  "lng": 27.091756,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 126,
+    "households": 11,
+    "m": 60,
+    "f": 66
+   }
+  ],
+  "page": true,
+  "alt": "Мисуны Місуны Misuny д. Мисуны",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "skarady",
+  "name": {
+   "ru": "Скороды",
+   "be": "Скарады",
+   "en": "Skarady"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.86203,
+  "lng": 27.04911,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 82,
+    "households": 9,
+    "m": 41,
+    "f": 41
+   }
+  ],
+  "page": true,
+  "alt": "Скороды Скарады Skarady д. Скороды",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "hukava",
+  "name": {
+   "ru": "Гуково",
+   "be": "Гукава",
+   "en": "Hukava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 9,
+    "households": 1,
+    "m": 3,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Гуково Гукава Hukava д. Гуково",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "biaraznaki-miadziel",
+  "name": {
+   "ru": "Березняки",
+   "be": "Беразнякі",
+   "en": "Bierazniaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.845718,
+  "lng": 27.0571,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 14,
+    "households": 3,
+    "m": 7,
+    "f": 7
+   }
+  ],
+  "page": true,
+  "alt": "Березняки Беразнякі Bierazniaki Заст. Березняки",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "lipava-miadziel",
+  "name": {
+   "ru": "Липово",
+   "be": "Ліпава",
+   "en": "Lipava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.833679,
+  "lng": 27.09945,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 36,
+    "households": 5,
+    "m": 19,
+    "f": 17
+   }
+  ],
+  "page": true,
+  "alt": "Липово Ліпава Lipava Заст. Липово 1-е",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "mahdulina",
+  "name": {
+   "ru": "Магдулино",
+   "be": "Магдуліна",
+   "en": "Mahdulina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.821857,
+  "lng": 27.09318,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 13,
+    "households": 2,
+    "m": 7,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Магдулино Магдуліна Mahdulina Заст. Магдулин",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "kasonauka",
+  "name": {
+   "ru": "Кашоновка",
+   "be": "Кашонаўка",
+   "en": "Kašonaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.826321,
+  "lng": 27.073919,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 9,
+    "households": 1,
+    "m": 7,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Кашоновка Кашонаўка Kašonaŭka Заст. Кашоновка",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "starynki-miadziel",
+  "name": {
+   "ru": "Старинки",
+   "be": "Старынкі",
+   "en": "Starynki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.82675,
+  "lng": 27.0637,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 29,
+    "households": 3,
+    "m": 15,
+    "f": 14
+   }
+  ],
+  "page": true,
+  "alt": "Старинки Старынкі Starynki Заст. Старинки",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  },
+  "nameNow": {
+   "ru": "Старинки 1",
+   "be": "Старынкі 1",
+   "en": "Starynki 1"
+  }
+ },
+ {
+  "id": "vuhly-miadziel",
+  "name": {
+   "ru": "Углы",
+   "be": "Вуглы",
+   "en": "Vuhły"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.8269,
+  "lng": 27.044817,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 29,
+    "households": 3,
+    "m": 13,
+    "f": 16
+   }
+  ],
+  "page": true,
+  "alt": "Углы Вуглы Vuhły Заст. Углы",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "kalinauka-miadziel",
+  "name": {
+   "ru": "Калиновка",
+   "be": "Калінаўка",
+   "en": "Kalinaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.821011,
+  "lng": 27.04748,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 100,
+    "households": 10,
+    "m": 54,
+    "f": 46
+   }
+  ],
+  "page": true,
+  "alt": "Калиновка Калінаўка Kalinaŭka д. Калиновка Заст. Калиновка",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "macki",
+  "name": {
+   "ru": "Мацки",
+   "be": "Мацкі",
+   "en": "Macki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.779289,
+  "lng": 27.08791,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 112,
+    "households": 10,
+    "m": 64,
+    "f": 48
+   }
+  ],
+  "page": true,
+  "alt": "Мацки Мацкі Macki д. Мацки",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "sklienikava",
+  "name": {
+   "ru": "Шкленниково",
+   "be": "Шкленікава",
+   "en": "Šklenikava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.788397,
+  "lng": 27.057334,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 155,
+    "households": 13,
+    "m": 87,
+    "f": 68
+   }
+  ],
+  "page": true,
+  "alt": "Шкленниково Шкленікава Šklenikava д. Шкленниково",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "pamarauscyna",
+  "name": {
+   "ru": "Поморовщина",
+   "be": "Памараўшчына",
+   "en": "Pamaraŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.770394,
+  "lng": 27.043026,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 60,
+    "households": 6,
+    "m": 33,
+    "f": 27
+   }
+  ],
+  "page": true,
+  "alt": "Поморовщина Памараўшчына Pamaraŭščyna д. Помаровщина",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "azarki-pudavinka",
+  "name": {
+   "ru": "Азарки-Пудовинка",
+   "be": "Азаркі-Пудавінка",
+   "en": "Azarki-Pudavinka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.828732,
+  "lng": 26.978649,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 115,
+    "households": 14,
+    "m": 60,
+    "f": 55
+   }
+  ],
+  "page": true,
+  "alt": "Азарки-Пудовинка Азаркі-Пудавінка Azarki-Pudavinka д. Азарки Пудовинка",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "azarki-dvarysca",
+  "name": {
+   "ru": "Азарки-Дворище",
+   "be": "Азаркі-Дворышча",
+   "en": "Azarki-Dvoryšča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.83551,
+  "lng": 26.986799,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 74,
+    "households": 9,
+    "m": 35,
+    "f": 39
+   }
+  ],
+  "page": true,
+  "alt": "Азарки-Дворище Азаркі-Дворышча Azarki-Dvoryšča д. Азарки Дворище",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "azarki-staryja",
+  "name": {
+   "ru": "Азарки Старые",
+   "be": "Азаркі Старыя",
+   "en": "Azarki Staryja"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.839291,
+  "lng": 26.993919,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 72,
+    "households": 7,
+    "m": 34,
+    "f": 38
+   }
+  ],
+  "page": true,
+  "alt": "Азарки Старые Азаркі Старыя Azarki Staryja д. Азарки Стари",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "lukjanavicy",
+  "name": {
+   "ru": "Лукьяновичи",
+   "be": "Лук'янавічы",
+   "en": "Łukjanavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.85156,
+  "lng": 27.01246,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 256,
+    "households": 33,
+    "m": 144,
+    "f": 112
+   }
+  ],
+  "page": true,
+  "alt": "Лукьяновичи Лук'янавічы Łukjanavičy д. Лукьяновиче",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "kruci",
+  "name": {
+   "ru": "Круцы",
+   "be": "Круці",
+   "en": "Kruci"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.855622,
+  "lng": 26.982938,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 199,
+    "households": 23,
+    "m": 102,
+    "f": 97
+   }
+  ],
+  "page": true,
+  "alt": "Круцы Круці Kruci д. Круцы",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  },
+  "nameNow": {
+   "ru": "Крути",
+   "be": "Круці",
+   "en": "Kruci"
+  }
+ },
+ {
+  "id": "sykavicy",
+  "name": {
+   "ru": "Шиковичи",
+   "be": "Шыкавічы",
+   "en": "Šykavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.838157,
+  "lng": 26.95,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 81,
+    "households": 8,
+    "m": 35,
+    "f": 46
+   }
+  ],
+  "page": true,
+  "alt": "Шиковичи Шыкавічы Šykavičy д. Шиковичи",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "padkacarhi",
+  "name": {
+   "ru": "Подкочерги",
+   "be": "Падкачэргі",
+   "en": "Padkačerhi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 11,
+    "households": 1,
+    "m": 7,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Подкочерги Падкачэргі Padkačerhi заст. Подкочерги",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "baklai",
+  "name": {
+   "ru": "Баклаи",
+   "be": "Баклаі",
+   "en": "Bakłaji"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.86118,
+  "lng": 26.96162,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 78,
+    "households": 9,
+    "m": 41,
+    "f": 37
+   }
+  ],
+  "page": true,
+  "alt": "Баклаи Баклаі Bakłaji д. Баклаи",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "trydany",
+  "name": {
+   "ru": "Триданы",
+   "be": "Трыданы",
+   "en": "Trydany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.872684,
+  "lng": 26.997921,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 199,
+    "households": 23,
+    "m": 109,
+    "f": 90
+   }
+  ],
+  "page": true,
+  "alt": "Триданы Трыданы Trydany д. Триданы",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "noviki-miadziel",
+  "name": {
+   "ru": "Новики",
+   "be": "Новікі",
+   "en": "Noviki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.78851,
+  "lng": 27.102183,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 166,
+    "households": 20,
+    "m": 83,
+    "f": 83
+   }
+  ],
+  "page": true,
+  "alt": "Новики Новікі Noviki Новики и д. Новики",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "pilkauscyna",
+  "name": {
+   "ru": "Пильковщина",
+   "be": "Пількаўшчына",
+   "en": "Pilkaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.808811,
+  "lng": 27.099501,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 47,
+    "households": 8,
+    "m": 20,
+    "f": 27
+   }
+  ],
+  "page": true,
+  "alt": "Пильковщина Пількаўшчына Pilkaŭščyna Новики заст. Пильковщина",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "pruchanka",
+  "name": {
+   "ru": "Пруханка",
+   "be": "Пруханка",
+   "en": "Pruchanka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 12,
+    "households": 2,
+    "m": 5,
+    "f": 7
+   }
+  ],
+  "page": true,
+  "alt": "Пруханка Pruchanka Новики заст Пруханка",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "alsevicy",
+  "name": {
+   "ru": "Ольсевичи",
+   "be": "Альсевічы",
+   "en": "Alsievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.769421,
+  "lng": 27.01264,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 116,
+    "households": 13,
+    "m": 56,
+    "f": 60
+   }
+  ],
+  "page": true,
+  "alt": "Ольсевичи Альсевічы Alsievičy д. Ольсевичи",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "valocak",
+  "name": {
+   "ru": "Волочек",
+   "be": "Валачок",
+   "en": "Vałačok"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.908886,
+  "lng": 26.888392,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 28,
+    "households": 4,
+    "m": 15,
+    "f": 13
+   }
+  ],
+  "page": true,
+  "alt": "Волочек Валачок Vałačok Заст Волочек",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "sabaleuscyna",
+  "name": {
+   "ru": "Соболевщина",
+   "be": "Сабалеўшчына",
+   "en": "Sabaleŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 15,
+    "households": 2,
+    "m": 8,
+    "f": 7
+   }
+  ],
+  "page": true,
+  "alt": "Соболевщина Сабалеўшчына Sabaleŭščyna Заст Соболевщиша",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "tarasauscyna",
+  "name": {
+   "ru": "Тарасовщина",
+   "be": "Тарасаўшчына",
+   "en": "Tarasaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 46,
+    "households": 6,
+    "m": 21,
+    "f": 25
+   }
+  ],
+  "page": true,
+  "alt": "Тарасовщина Тарасаўшчына Tarasaŭščyna д. Тарасовщина",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "pierahradz",
+  "name": {
+   "ru": "Перегродь",
+   "be": "Пярэградзь",
+   "en": "Piarehradź"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.948636,
+  "lng": 26.896746,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 127,
+    "households": 15,
+    "m": 66,
+    "f": 61
+   }
+  ],
+  "page": true,
+  "alt": "Перегродь Пярэградзь Piarehradź д. Пржегродь",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "rasochi",
+  "name": {
+   "ru": "Росохи",
+   "be": "Расохі",
+   "en": "Rasochi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.961692,
+  "lng": 26.875938,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 70,
+    "households": 11,
+    "m": 31,
+    "f": 39
+   }
+  ],
+  "page": true,
+  "alt": "Росохи Расохі Rasochi д. Росохи",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "bijuci",
+  "name": {
+   "ru": "Биюти",
+   "be": "Біюці",
+   "en": "Bijuci"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.99258,
+  "lng": 26.9977,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 31,
+    "households": 2,
+    "m": 13,
+    "f": 18
+   }
+  ],
+  "page": true,
+  "alt": "Биюти Біюці Bijuci д. Бюцы",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "bacviny",
+  "name": {
+   "ru": "Ботвины",
+   "be": "Боцьвіны",
+   "en": "Boćviny"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.072294,
+  "lng": 26.89614,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 61,
+    "households": 8,
+    "m": 35,
+    "f": 26
+   }
+  ],
+  "page": true,
+  "alt": "Ботвины Боцьвіны Boćviny д. Ботвины",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "pastavy",
+  "name": {
+   "ru": "Поставы",
+   "be": "Паставы",
+   "en": "Pastavy"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 55.112922,
+  "lng": 26.83992,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 21,
+    "households": 3,
+    "m": 9,
+    "f": 12
+   }
+  ],
+  "page": true,
+  "alt": "Поставы Паставы Pastavy Сутоки Юрисдына м-ко Поставы",
+  "region": {
+   "ru": "Вилейский уезд, Виленская губерния (в сказке — имение Сутоки)",
+   "be": "Вілейскі павет, Віленская губерня (у казцы — маёнтак Сутокі)",
+   "en": "Vilejski district, Vilna governorate (estate of Sutoki in the list)"
+  }
+ },
+ {
+  "id": "hutary",
+  "name": {
+   "ru": "Гуторы",
+   "be": "Гутары",
+   "en": "Hutary"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.127654,
+  "lng": 26.929049,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 62,
+    "households": 7,
+    "m": 33,
+    "f": 29
+   }
+  ],
+  "page": true,
+  "alt": "Гуторы Гутары Hutary д. Гутори",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "kulakova",
+  "name": {
+   "ru": "Кулаково",
+   "be": "Кулакова",
+   "en": "Kułakova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.096018,
+  "lng": 26.924285,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 30,
+    "households": 3,
+    "m": 16,
+    "f": 14
+   }
+  ],
+  "page": true,
+  "alt": "Кулаково Кулакова Kułakova заст. Кулаково",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "makarauscyna",
+  "name": {
+   "ru": "Макаровщина",
+   "be": "Макараўшчына",
+   "en": "Makaraŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 53,
+    "households": 5,
+    "m": 26,
+    "f": 27
+   }
+  ],
+  "page": true,
+  "alt": "Макаровщина Макараўшчына Makaraŭščyna заст.Макаровщина",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "chvalkova",
+  "name": {
+   "ru": "Хвальково",
+   "be": "Хвалькова",
+   "en": "Chvalkova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 22,
+    "households": 2,
+    "m": 13,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Хвальково Хвалькова Chvalkova заст Хвальково",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "avlasy",
+  "name": {
+   "ru": "Авласы",
+   "be": "Аўласы",
+   "en": "Aŭłasy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.093771,
+  "lng": 26.8088,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 12,
+    "households": 1,
+    "m": 6,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Авласы Аўласы Aŭłasy заст Авласы",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "vauki-pastavy",
+  "name": {
+   "ru": "Волки",
+   "be": "Ваўкі",
+   "en": "Vaŭki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.137393,
+  "lng": 26.984428,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 68,
+    "households": 9,
+    "m": 34,
+    "f": 34
+   }
+  ],
+  "page": true,
+  "alt": "Волки Ваўкі Vaŭki д. Волки",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "paharcy",
+  "name": {
+   "ru": "Погорцы",
+   "be": "Пагарцы",
+   "en": "Paharcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.125891,
+  "lng": 27.004137,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 166,
+    "households": 19,
+    "m": 88,
+    "f": 78
+   }
+  ],
+  "page": true,
+  "alt": "Погорцы Пагарцы Paharcy д. Погарцы",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "kursevicy",
+  "name": {
+   "ru": "Курсевичи",
+   "be": "Курсевічы",
+   "en": "Kursievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.109242,
+  "lng": 26.978315,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 155,
+    "households": 20,
+    "m": 82,
+    "f": 73
+   }
+  ],
+  "page": true,
+  "alt": "Курсевичи Курсевічы Kursievičy д. Курсевиче",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "michnicy-pastavy",
+  "name": {
+   "ru": "Михничи",
+   "be": "Міхнічы",
+   "en": "Michničy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.079893,
+  "lng": 26.958153,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 166,
+    "households": 22,
+    "m": 88,
+    "f": 78
+   }
+  ],
+  "page": true,
+  "alt": "Михничи Міхнічы Michničy д. Михниче",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "kurylavicy-pastavy",
+  "name": {
+   "ru": "Куриловичи",
+   "be": "Курылавічы",
+   "en": "Kuryłavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.093473,
+  "lng": 26.963564,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 122,
+    "households": 14,
+    "m": 59,
+    "f": 63
+   }
+  ],
+  "page": true,
+  "alt": "Куриловичи Курылавічы Kuryłavičy д. Куриловичи",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "savicy-pastavy",
+  "name": {
+   "ru": "Савичи",
+   "be": "Савічы",
+   "en": "Savičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.059284,
+  "lng": 26.943605,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 121,
+    "households": 14,
+    "m": 62,
+    "f": 59
+   }
+  ],
+  "page": true,
+  "alt": "Савичи Савічы Savičy д. Савичи",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "mniski",
+  "name": {
+   "ru": "Мниски",
+   "be": "Мніскі",
+   "en": "Mniski"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 77,
+    "households": 10,
+    "m": 48,
+    "f": 29
+   }
+  ],
+  "page": true,
+  "alt": "Мниски Мніскі Mniski д. Мниски Вольные хлебопашцы",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "hohava",
+  "name": {
+   "ru": "Гогово",
+   "be": "Гогава",
+   "en": "Hohava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.048633,
+  "lng": 26.947675,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 60,
+    "households": 9,
+    "m": 31,
+    "f": 29
+   }
+  ],
+  "page": true,
+  "alt": "Гогово Гогава Hohava д. Гогово",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "laskinsyki",
+  "name": {
+   "ru": "Ласкиншики",
+   "be": "Ласкіншыкі",
+   "en": "Łaskinšyki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 10,
+    "households": 1,
+    "m": 3,
+    "f": 7
+   }
+  ],
+  "page": true,
+  "alt": "Ласкиншики Ласкіншыкі Łaskinšyki Заст Ласкиншики",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "huri",
+  "name": {
+   "ru": "Гури",
+   "be": "Гуры",
+   "en": "Hury"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 3,
+    "households": 1,
+    "m": 2,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Гури Гуры Hury Заст Гури",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "ravy",
+  "name": {
+   "ru": "Ровы",
+   "be": "Равы",
+   "en": "Ravy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.087995,
+  "lng": 27.048729,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 27,
+    "households": 2,
+    "m": 12,
+    "f": 15
+   }
+  ],
+  "page": true,
+  "alt": "Ровы Равы Ravy Заст Ровы",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "turcyn",
+  "name": {
+   "ru": "Турчин",
+   "be": "Турчын",
+   "en": "Turčyn"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 11,
+    "households": 1,
+    "m": 5,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Турчин Турчын Turčyn д. Турчин",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "malyski-miadziel",
+  "name": {
+   "ru": "Малышки",
+   "be": "Малышкі",
+   "en": "Małyški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 28,
+    "households": 2,
+    "m": 17,
+    "f": 11
+   }
+  ],
+  "page": true,
+  "alt": "Малышки Малышкі Małyški д. Малышки",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "laskicinki",
+  "name": {
+   "ru": "Ласкитинки",
+   "be": "Ласкіцінкі",
+   "en": "Łaskicinki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 27,
+    "households": 3,
+    "m": 14,
+    "f": 13
+   }
+  ],
+  "page": true,
+  "alt": "Ласкитинки Ласкіцінкі Łaskicinki д. Ласкитинки",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "bakacy-miadziel",
+  "name": {
+   "ru": "Бокачи",
+   "be": "Бакачы",
+   "en": "Bakačy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.926812,
+  "lng": 27.142489,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "mdz-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 35,
+    "households": 2,
+    "m": 18,
+    "f": 17
+   }
+  ],
+  "page": true,
+  "alt": "Бокачи Бакачы Bakačy д. Бакачи д. Бокачи",
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
  }
 ]

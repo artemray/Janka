@@ -1,0 +1,173 @@
+#!/usr/bin/env python3
+"""Шаблон РС: ревизская сказка из Excel отправителя (колонки «Год ревизии · Семья, № 9-й/10-й ревизии · Имение · Местечко · Фамилия ·
+Имя, Отчество · Вид родства · Лета последней ревизии · Лета в <год> · Когда выбыл · Причина · страница») → запасная копия по шаблону РС
+(data/docs/<key>/zhiteli.csv, itogi.csv, familii.csv; downloads/<key>-dlya-ii.txt) и документ <key>-<год> на страницах мест.
+
+Места — в конфиге tools/rs/<key>.json: «как в сказке» (колонка «Местечко») → место сайта; новое место заводится со своей
+точкой OSM (узел из data/spravochnik/osm-mesta.tsv) или без точки, и вносится в волость (data/spravochnik/volosti.json).
+Записи — как в файле: ничего не исправляем, только обрезаем пробелы по краям. «Пол» — по родству, иначе по имени.
+
+Запуск: python3 tools/rs_import.py ФАЙЛ.xlsx tools/rs/<key>.json --sender "Имя" --uid UID --sex f --sheet <id Google-таблицы или пусто>
+Печатает число уникальных строк и гроши (ручная индексация, 1 за 3). Затем — tools/added.py."""
+import argparse, csv, collections, fnmatch, json, os, re, sys
+import openpyxl
+
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+P = lambda *a: os.path.join(R, *a)
+ap = argparse.ArgumentParser()
+ap.add_argument('xlsx'); ap.add_argument('cfg'); ap.add_argument('--sender', required=True); ap.add_argument('--uid', default='')
+ap.add_argument('--sex', default='m'); ap.add_argument('--sheet', default=''); ap.add_argument('--list', default='РС1858 под паролем')
+a = ap.parse_args()
+C = json.load(open(a.cfg, encoding='utf-8'))
+KEY, YEAR, PFX = C['key'], C['year'], C['prefix']
+DK = f'{KEY}-{YEAR}'
+
+def latBe(s):   # как latBe в assets/js/common.js
+    SOFT, VOW = 'еёіюяь', 'аеёіоуыэюяў'; IOT = {'е': 'e', 'ё': 'o', 'ю': 'u', 'я': 'a'}; SOFTC = {'н': 'ń', 'с': 'ś', 'з': 'ź', 'ц': 'ć'}
+    BASE = dict(zip('абвгґджзійкмнопрстуўфцчшыэ', ['a', 'b', 'v', 'h', 'g', 'd', 'ž', 'z', 'i', 'j', 'k', 'm', 'n', 'o', 'p', 'r', 's', 't', 'u', 'ŭ', 'f', 'c', 'č', 'š', 'y', 'e'])); BASE['х'] = 'ch'
+    out = ''
+    for i, ch in enumerate(s):
+        lo = ch.lower(); up = ch != lo; prev = s[i - 1].lower() if i else ' '; nxt = (s[i + 1] if i + 1 < len(s) else ' ').lower()
+        if lo in IOT: r = ('j' + IOT[lo]) if (prev in VOW or not prev.isalpha() or prev in "ь'’ў") else IOT[lo] if prev == 'л' else 'i' + IOT[lo]
+        elif lo == 'і' and i and (prev in VOW or prev in "'’"): r = 'ji'
+        elif lo == 'л': r = 'l' if nxt in SOFT else 'ł'
+        elif lo in "ь'’": r = ''
+        elif lo in SOFTC and nxt == 'ь': r = SOFTC[lo]
+        else: r = BASE.get(lo, ch)
+        if up and r: r = r[0].upper() + r[1:]
+        out += r
+    return out
+
+# --- места
+osm = {}
+for o in csv.DictReader(open(P('data/spravochnik/osm-mesta.tsv'), encoding='utf-8'), delimiter='\t'): osm[o['osm_id']] = o
+U = json.load(open(P('data/spravochnik/uezdy.json'), encoding='utf-8'))
+VOL = json.load(open(P('data/spravochnik/volosti.json'), encoding='utf-8'))[C['volost']]
+uz = U[VOL['uezd']]
+def place_of(src):
+    s = (src or '').strip()
+    for p in C['places']:
+        for pat in p['as']:
+            if s == pat or ('*' in pat and fnmatch.fnmatchcase(s, pat)): return p
+    sys.exit(f'нет места для «{src}» в {a.cfg}')
+
+# --- чтение
+ws = openpyxl.load_workbook(a.xlsx, data_only=False)[a.list]
+grid = list(ws.iter_rows(values_only=True))
+H = [str(h or '').strip() for h in grid[0]]
+def col(*keys):
+    for j, h in enumerate(H):
+        if all(k.lower() in h.lower() for k in keys): return j
+    sys.exit('нет колонки ' + ' '.join(keys))
+cY, c9, c10, cEst, cPl, cFam, cName, cRel, cPrev, cNow, cOutY, cWhy, cPg = (col('Год ревизии'), col('9-й'), col('10-й'), col('Имение'), col('Местечко'), col('Фамилия'),
+    col('Имя'), col('родства'), col('последней'), col('Лета в'), col('Когда выбыл'), col('Причина'), col('страница'))
+S = lambda v: '' if v is None else re.sub(r'\.0$', '', str(v)).strip()
+FEM = {'вдова', 'дочь', 'жена', 'сестра', 'мать', 'племянница', 'братовая', 'дядина', 'дидина', 'вдова', 'тетка', 'тётка', 'теща', 'тёща', 'внучка', 'незаконнорожденная', 'родственница', 'мачеха', 'падчерица', 'невестка', 'сноха'}
+MAS = {'сын', 'брат', 'племянник', 'приемыш', 'приёмыш', 'дядя', 'зять', 'шурин', 'братанец', 'пасынок', 'отчим', 'отец', 'сват', 'внук', 'незаконнорожденный', 'начастник'}
+MALE_A = {'Кузьма', 'Фома', 'Никита', 'Илья', 'Лука', 'Савва', 'Сава', 'Мина', 'Гришка', 'Данила', 'Михайла', 'Кузма', 'Иёна', 'Иона', 'Захария', 'Иеремия', 'Евзебия'}
+def sex(rel, name):
+    for w in reversed(re.findall(r'[а-яё]+', rel.lower())):
+        if w in FEM: return 'Ж'
+        if w in MAS: return 'М'
+    n = (name.split() or [''])[0]
+    if n in MALE_A or 'глава' in rel.lower(): return 'М'   # глава двора — мужчина (вдова — по «Виду родства»)
+    return 'Ж' if re.search(r'[ая]$', n) and not re.search(r'(ка|ла|ша)$', n) else 'М'
+
+out, uniq, places_used = [], set(), collections.OrderedDict()
+for r in grid[1:]:
+    r = list(r) + [None] * 20
+    cells = [S(r[j]) for j in (cY, c9, c10, cEst, cPl, cFam, cName, cRel, cPrev, cNow, cOutY, cWhy, cPg)]
+    if sum(1 for x in cells if x) < 2: continue
+    if all(x in ('', 'х') for x in cells[3:10]): continue   # строка-заглушка «х» (пропущенная семья)
+    uniq.add(tuple(cells))
+    p = place_of(S(r[cPl]))
+    est, pl = S(r[cEst]), S(r[cPl])
+    cat = ' · '.join(x for x in [est if est and est != 'Мядель' else '', pl] if x and x != 'х') or 'деревня не указана'
+    nm = S(r[cName]).split(None, 1)
+    prev, now = S(r[cPrev]), S(r[cNow])
+    born = ''
+    if re.fullmatch(r'\d+', now): born = str(YEAR - int(now))
+    elif re.fullmatch(r'\d+', prev): born = str(1850 - int(prev))
+    outv = ' '.join(x for x in [S(r[cOutY]), S(r[cWhy])] if x and x != '-')
+    places_used.setdefault(p['id'], p)
+    out.append({'Ревизия': str(YEAR), 'Год': str(YEAR), 'Населённый пункт': p['ru'], 'Категория': cat, 'Двор': S(r[c10]), 'Прежн. №': S(r[c9]),
+                'Фамилия (как в сказке)': S(r[cFam]), 'Фамилия (норм.)': S(r[cFam]), 'Имя': nm[0] if nm else '', 'Отчество': nm[1] if len(nm) > 1 else '',
+                'Родство': S(r[cRel]), 'Пол': sex(S(r[cRel]), S(r[cName])), 'Лет прежн.': prev, 'Выбыл': outv, 'Лет ныне': now, 'Год рожд. (расч.)': born,
+                'Польск.': '', 'Лист': ('с. ' + S(r[cPg])) if S(r[cPg]) else '', 'Проверено': ''})
+HEAD = ['ID', 'Ревизия', 'Год', '№', 'Населённый пункт', 'Категория', 'Двор', 'Прежн. №', 'Фамилия (как в сказке)', 'Фамилия (норм.)', 'Имя', 'Отчество',
+        'Родство', 'Пол', 'Лет прежн.', 'Выбыл', 'Лет ныне', 'Год рожд. (расч.)', 'Польск.', 'Лист', 'Проверено']
+num = collections.Counter()
+for i, x in enumerate(out, 1):
+    x['ID'] = f'{PFX}-R{YEAR}-{i:04d}'; num[x['Населённый пункт']] += 1; x['№'] = str(num[x['Населённый пункт']])
+D = P('data/docs', KEY); os.makedirs(D, exist_ok=True)
+def wcsv(path, head, rows):
+    with open(path, 'w', encoding='utf-8', newline='') as f: w = csv.DictWriter(f, head); w.writeheader(); w.writerows(rows)
+wcsv(os.path.join(D, 'zhiteli.csv'), HEAD, out)
+
+# итоги: наличные (без «Выбыл», с возрастом ныне) по местам
+present = lambda x: x['Лет ныне'] and not x['Выбыл']
+it = []
+for pid, p in places_used.items():
+    rs = [x for x in out if x['Населённый пункт'] == p['ru']]
+    it.append({'Ревизия': str(YEAR), 'Год': str(YEAR), 'Населённый пункт': p['ru'], 'Раздел': 'крестьяне', 'М': sum(1 for x in rs if present(x) and x['Пол'] == 'М'),
+               'Ж': sum(1 for x in rs if present(x) and x['Пол'] == 'Ж'), 'Лист': '', 'Итог в сказке': '', 'Сходится с индексом': 'итог сказки в индексе не приведён'})
+wcsv(os.path.join(D, 'itogi.csv'), ['Ревизия', 'Год', 'Населённый пункт', 'Раздел', 'М', 'Ж', 'Лист', 'Итог в сказке', 'Сходится с индексом'], it)
+fam = collections.defaultdict(collections.Counter)
+for x in out:
+    if x['Фамилия (норм.)'] and x['Фамилия (норм.)'] != 'х': fam[x['Фамилия (норм.)']][x['Населённый пункт']] += 1
+wcsv(os.path.join(D, 'familii.csv'), ['Фамилия (норм.)', 'Ревизия: НП, строк', 'Как в сказке (рус. / польск.)'],
+     [{'Фамилия (норм.)': f, 'Ревизия: НП, строк': f'{YEAR}: ' + '; '.join(f'{k} {v}' for k, v in c.most_common()), 'Как в сказке (рус. / польск.)': f} for f, c in sorted(fam.items())])
+
+# --- описание документа
+T = C['doc']
+names = sorted(p['ru'] for p in places_used.values())
+srcs = [{'code': T['code'], 'doc': T['srcDoc'], 'years': str(YEAR), 'leaves': T.get('leaves', ''), 'records': f'жители {len(out)}', 'link': T.get('link', '')}]
+open(P('downloads', f'{KEY}-dlya-ii.txt'), 'w', encoding='utf-8').write(
+    f"# {T['title']['ru']} — {T['subtitle']['ru']}\n\n{T['description']['ru']}\n\nПолная выгрузка Google-таблицы документа; «?» — неуверенное чтение, записи даны как в источнике.\n\n## Sheet name: Жители\n"
+    + open(os.path.join(D, 'zhiteli.csv'), encoding='utf-8').read())
+
+# --- места: villages.json и data/villages/<id>.json
+VP = P('data/villages.json'); V = json.load(open(VP, encoding='utf-8')); have = {v['id']: i for i, v in enumerate(V)}
+KIND = {'village': {'ru': 'деревня', 'be': 'вёска', 'en': 'village'}, 'town': {'ru': 'местечко', 'be': 'мястэчка', 'en': 'small town'}}
+REG = {'ru': f"{VOL['ru']}, {uz['ru']}, Виленская губерния", 'be': f"{VOL['be']}, {uz['be']}, Віленская губерня", 'en': f"{VOL['en']}, {uz['en']}, Vilna governorate"}
+sibs = list(places_used)
+for pid, p in places_used.items():
+    o = osm.get(p.get('osm', ''))
+    lat, lng = (round(float(o['lat']), 6), round(float(o['lon']), 6)) if o else (None, None)
+    name = {'ru': p['ru'], 'be': p['be'], 'en': latBe(p['be'])}
+    alt = ' '.join(dict.fromkeys([p['ru'], p['be'], name['en']] + [re.sub(r'^(Имение|Имения|Менчененты|Сутоки|Кононово,)\s+', '', s) for s in p['as'] if s and '*' not in s and s not in ('х',) and 'Причисл' not in s]))
+    rs = [x for x in out if x['Населённый пункт'] == p['ru']]
+    rev = {'key': DK, 'year': YEAR, 'kind': 'rev', 'state': 'indexed', 'n': len(rs), 'households': len({x['Двор'] for x in rs if x['Двор']}),
+           'm': sum(1 for x in rs if x['Пол'] == 'М'), 'f': sum(1 for x in rs if x['Пол'] == 'Ж')}
+    region = dict(REG) if not p.get('noVolost') else {'ru': f"{uz['ru']}, Виленская губерния (в сказке — имение Сутоки)", 'be': f"{uz['be']}, Віленская губерня (у казцы — маёнтак Сутокі)", 'en': f"{uz['en']}, Vilna governorate (estate of Sutoki in the list)"}
+    e = {'id': pid, 'name': name, 'kind': KIND[p.get('kind', 'village')], 'lat': lat, 'lng': lng, 'parish': None, 'revisions': [rev], 'page': True, 'alt': alt, 'region': region}
+    if p.get('now'): e['nameNow'] = {'ru': p['now'][0], 'be': p['now'][1], 'en': latBe(p['now'][1])}
+    if pid in have:   # место уже на сайте — только добавить ревизию
+        v = V[have[pid]]; v['revisions'] = [x for x in v.get('revisions', []) if x.get('key') != DK] + [rev]; v.pop('manual', None)
+    else: V.append(e); have[pid] = len(V) - 1
+    doc = {'key': DK, 'type': 'revision', 'sheet': a.sheet, 'title': T['title'], 'sheetByYear': True, 'subtitle': T['subtitle'], 'description': T['description'],
+           'csv': {'zhiteli': f'data/docs/{KEY}/zhiteli.csv', 'itogi': f'data/docs/{KEY}/itogi.csv', 'familii': f'data/docs/{KEY}/familii.csv'}, 'finds': [], 'sources': srcs,
+           'senders': [dict({'name': a.sender, 'sex': a.sex, 'what': T['what']}, **({'uid': a.uid} if a.uid else {}))],
+           'downloads': [{'label': 'Для ИИ (TXT)', 'href': f'downloads/{KEY}-dlya-ii.txt', 'primary': True}, {'label': 'Excel', 'href': 'xlsx'}, {'label': 'CSV', 'href': f'data/docs/{KEY}/zhiteli.csv'}],
+           'year': str(YEAR), 'filter': {'col': 'Населённый пункт', 'vals': [p['ru']], 'main': [p['ru']], 'year': str(YEAR)},
+           'findKeys': None, 'siblings': sibs, 'srcYear': str(YEAR), 'leavesWord': {'ru': 'с.', 'be': 'с.', 'en': 'pp.'}, 'catCol': 'Категория', 'placeInfo': None}
+    vf = P('data/villages', pid + '.json')
+    j = json.load(open(vf, encoding='utf-8')) if os.path.exists(vf) else {'id': pid, 'name': e['name'], 'kind': e['kind'], 'parish': None, 'alt': alt, 'region': region}
+    if p.get('now'): j['nameNow'] = e['nameNow']
+    j['docs'] = [d for d in j.get('docs', []) if d['key'] != DK] + [doc]
+    json.dump(j, open(vf, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+json.dump(V, open(VP, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+# --- волость
+vt = open(P('data/spravochnik/volosti.json'), encoding='utf-8').read().split('\n')
+for n, l in enumerate(vt):
+    m = re.match(r'^ "([a-z0-9-]+)": (\{.*\}),?$', l)
+    if m and m.group(1) == C['volost']:
+        d = json.loads(m.group(2))
+        for pid, p in places_used.items():
+            if not p.get('noVolost') and 'v:' + pid not in d['places']: d['places'].append('v:' + pid)
+        vt[n] = f' "{m.group(1)}": ' + json.dumps(d, ensure_ascii=False) + (',' if l.endswith(',') else '')
+open(P('data/spravochnik/volosti.json'), 'w', encoding='utf-8').write('\n'.join(vt))
+
+print(f'{DK}: {len(out)} строк, мест {len(places_used)}; уникальных строк файла {len(uniq)} → гроши {len(uniq) // 3} (1 за 3)')
+print('дедичество:', ', '.join('v:' + k for k, p in places_used.items() if not p.get('noDedich')))
