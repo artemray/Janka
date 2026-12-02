@@ -175,7 +175,7 @@ function docTrusted(uid, id) {
 /* документ правки: страница документа (?d=) или пометка #doc= (правка на вкладке документа на странице места) */
 const docOf = (page) => { const m = /[?&#](?:d|doc)=([^&#]+)/.exec(String(page || '')); try { return m ? decodeURIComponent(m[1]) : ''; } catch (e) { return ''; } };
 /* у документа нет Google-таблицы (или листа) — правка держателя/владельца действует поверх запасной копии сайта (action okrecs → vals) */
-const NOTABLE = /^(нет ссылки на таблицу|нет листа)/;
+const NOTABLE = /^(нет ссылки на таблицу|нет листа|нет строки источника)/;
 const OVER = 'поверх запасной копии сайта';
 /* карточка человека для облачка на сайте (как у дедича): только для UID, которые сайт сам показывает (≤ 20 за раз) */
 function person(d) {
@@ -703,15 +703,16 @@ function applyEdit(url, sheetName, recId, col, oldV, newV) {
   const idCol = head.indexOf('ID') + 1, fCol = head.indexOf(String(col).trim()) + 1;
   if (!fCol) return 'на листе нет колонки «' + col + '»';
   let rowN;
-  const src = /^ИСТ-(\d+)$/.exec(String(recId));
+  const src = /^ИСТ-(?:(.+)-)?(\d+)$/.exec(String(recId));
   if (src && !idCol) {
     /* лист «Источники»: своей колонки ID нет, сайт шлёт «ИСТ-N» = N-я строка данных. Если строки сдвинулись —
        ищем в колонке единственную ячейку с прежним значением */
-    rowN = +src[1] + 1;
-    if (String(sh.getRange(rowN, fCol).getDisplayValue()).trim() !== String(oldV || '').trim() && String(oldV || '').trim()) {
+    /* «ИСТ-<документ>-N» — источник из запасной копии сайта: номер строки листа неизвестен, ищем единственную ячейку с прежним значением */
+    rowN = src[1] ? 0 : +src[2] + 1;
+    if (!rowN || (String(sh.getRange(rowN, fCol).getDisplayValue()).trim() !== String(oldV || '').trim() && String(oldV || '').trim())) {
       const vals = sh.getRange(2, fCol, Math.max(sh.getLastRow() - 1, 1), 1).getDisplayValues().map((r) => String(r[0]).trim());
-      const hit = vals.map((v, i) => (v === String(oldV).trim() ? i : -1)).filter((i) => i >= 0);
-      if (hit.length === 1) rowN = hit[0] + 2;
+      const hit = vals.map((v, i) => (v === String(oldV || '').trim() ? i : -1)).filter((i) => i >= 0);
+      if (hit.length === 1) rowN = hit[0] + 2; else if (!rowN) return 'нет строки источника';
     }
   } else {
     if (!idCol) return 'на листе нет колонки ID';

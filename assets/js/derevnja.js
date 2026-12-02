@@ -328,7 +328,7 @@
       $('dl-links').innerHTML = d.downloads.map((x) => `<a href="${esc(x.href === 'xlsx' ? sheetXLSX(d.sheet) : x.href)}" download${x.primary ? ' class="primary"' : ''}>${esc(x.label)}</a>`).join('');
     }
     /* куда вносить правку источника: таблица документа (у дел о переходе — таблица по направлению) */
-    const srcId = d.sheet || (d.type === 'conv' ? ((d.key || '').includes('1781-16-340') ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
+    const srcId = d.sheet || (/^ani-/.test(d.key || '') ? '1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ' : d.type === 'conv' ? ((d.key || '').includes('1781-16-340') ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
     await fixReady(); let src = srcRows(d.sources, srcId, docId);
     try {
       const s = await fromSheet(d, 'Источники', 'Архив, шифр');
@@ -369,8 +369,10 @@
     let prev = null;
     /* куда вносить правку: лист и таблица автора (дела о переходе: лист = шифр дела, таблица — по направлению) */
     const delo = cv ? (cur.key || '').replace(/@.*$/, '').replace(/^per-/, '') : '';
-    const fxSheet = cur.sheetByYear ? String(cur.filter.year || cur.year) : cv ? delo : 'Жители';
-    const fxId = cur.sheet || (cv ? (delo === '1781-16-340' ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
+    /* публикации Анищенко — общая таблица Anishchenko-dlya-Google, лист «Записи» (ID те же) */
+    const ani = /^ani-/.test(cur.key || '');
+    const fxSheet = cur.sheetByYear ? String(cur.filter.year || cur.year) : cv ? delo : ani ? 'Записи' : 'Жители';
+    const fxId = cur.sheet || (ani ? '1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ' : cv ? (delo === '1781-16-340' ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
     $('tbody').innerHTML = list.slice(from, from + size).map((r) => withFix(rowHTML(r), r.row, fxSheet, fxId, !!(cur.local || !cur.sheet))).join('') || `<tr><td colspan="${cols.length}" class="empty">${esc(t('notFound'))}</td></tr>`;
     function rowHTML(r) {
       const key = r.cat + '|' + r.hh, first = key !== prev; prev = key;
