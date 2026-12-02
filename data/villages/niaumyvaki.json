@@ -16,7 +16,7 @@
   {
    "key": "ani-ANI-0116-niaumyvaki",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -66,12 +66,15 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/neumyvaki.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/neumyvaki.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/neumyvaki.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0116'",
+   "sheetShared": 1
   },
   {
    "key": "per-136-1-41749",
    "type": "conv",
-   "sheet": "",
+   "sheet": "1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE",
    "kind": "conv",
    "dir": "prav",
    "tab": {
@@ -124,7 +127,9 @@
       "en": "conversion to Orthodoxy, 1866"
      }
     }
-   ]
+   ],
+   "sheetTab": "136-1-41749",
+   "sheetShared": 1
   }
  ],
  "nameNow": null,

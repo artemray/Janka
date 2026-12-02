@@ -16,7 +16,7 @@
   {
    "key": "ani-ANI-0641-kurcoucy-lidskij",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -65,7 +65,10 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/kurchoucy.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/kurchoucy.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/kurchoucy.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0641'",
+   "sheetShared": 1
   }
  ],
  "nameNow": null,

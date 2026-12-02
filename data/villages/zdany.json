@@ -16,7 +16,7 @@
   {
    "key": "ani-ANI-0532-zdany",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "list",
    "tab": {
     "ru": "Список",
@@ -67,12 +67,15 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/zhdany-urochishche-3902.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/zhdany-urochishche-3902.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/zhdany-urochishche-3902.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0532'",
+   "sheetShared": 1
   },
   {
    "key": "ani-ANI-0352-zdany",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -122,12 +125,15 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/zhdany-urochishche-3902.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/zhdany-urochishche-3902.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/zhdany-urochishche-3902.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0352'",
+   "sheetShared": 1
   },
   {
    "key": "ani-ANI-0359-zdany",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -178,12 +184,15 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/zhdany-urochishche-3902.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/zhdany-urochishche-3902.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/zhdany-urochishche-3902.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0359'",
+   "sheetShared": 1
   },
   {
    "key": "ani-ANI-0361-zdany",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -234,7 +243,10 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/zhdany-urochishche-3902.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/zhdany-urochishche-3902.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/zhdany-urochishche-3902.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0361'",
+   "sheetShared": 1
   }
  ],
  "nameNow": null,

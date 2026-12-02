@@ -16,7 +16,7 @@
   {
    "key": "ani-ANI-0317-vasileuka",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -67,7 +67,10 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/vasilevka.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/vasilevka.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/vasilevka.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0317'",
+   "sheetShared": 1
   }
  ],
  "nameNow": null,

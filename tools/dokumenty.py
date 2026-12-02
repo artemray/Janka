@@ -78,7 +78,7 @@ for f in sorted(glob.glob(P('data/villages/*.json'))):
     for d in v.get('docs', []):
         i = doc_id(d, v['id'])
         if i not in docs:
-            docs[i] = {k: d.get(k) for k in ('key', 'type', 'kind', 'dir', 'title', 'tab', 'tabShort', 'year', 'subtitle', 'description', 'sources', 'downloads', 'csv', 'sheet', 'sheetByYear', 'local', 'srcNote', 'srcYear', 'leavesWord') if d.get(k) is not None}
+            docs[i] = {k: d.get(k) for k in ('key', 'type', 'kind', 'dir', 'title', 'tab', 'tabShort', 'year', 'subtitle', 'description', 'sources', 'downloads', 'csv', 'sheet', 'sheetTab', 'sheetWhere', 'sheetShared', 'sheetByYear', 'local', 'srcNote', 'srcYear', 'leavesWord') if d.get(k) is not None}
             docs[i]['filter'] = {k: d['filter'][k] for k in ('col', 'year') if k in (d.get('filter') or {})}
         members[i].append((v['id'], d))
 

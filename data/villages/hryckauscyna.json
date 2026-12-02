@@ -16,7 +16,7 @@
   {
    "key": "per-1781-16-340",
    "type": "conv",
-   "sheet": "",
+   "sheet": "1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU",
    "kind": "conv",
    "dir": "kat",
    "tab": {
@@ -69,7 +69,9 @@
       "en": "conversion to Catholicism, 1905"
      }
     }
-   ]
+   ],
+   "sheetTab": "1781-16-340",
+   "sheetShared": 1
   }
  ]
 }

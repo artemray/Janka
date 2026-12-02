@@ -60,10 +60,18 @@
   /* лист Google-таблицы документа, при недоступности — запасная копия */
   const cache = {};
   const fromSheet = (d, name, col, csv) => {
-    const k = (d.sheet || csv || '') + '|' + name;
+    /* sheetShared: общая таблица нескольких документов (Анищенко, переходы) — из неё живьём только записи (лист sheetTab, строки sheetWhere);
+       описание, находки и источники — из запасной копии (02.12.2026) */
+    const rec = col === 'ID' && !!csv, tab = d.sheetShared ? (rec ? d.sheetTab : '') : name;
+    const k = (d.sheet || csv || '') + '|' + name + '|' + (d.sheetWhere || '');
     if (!cache[k]) cache[k] = (async () => {
       /* local: таблица автора в своём формате (ревизии Телешевичей, Великого Села) — сайт читает только запасную копию */
-      if (d.sheet && !d.local) { try { return await loadSheet(d.sheet, name, col); } catch (e) { /* запасная копия */ } }
+      if (d.sheet && !d.local && tab) { try { const live = await loadSheet(d.sheet, tab, col, rec ? d.sheetWhere : '');
+        /* общая таблица большая и смешанная: Google-выгрузка может отдать пустую ячейку там, где в колонке другой тип (число / текст) —
+           такие пустые берём из запасной копии той же записи; новые строки таблицы (добавленные записи) идут как есть */
+        if (d.sheetShared && rec && csv) { try { const B = {}; (await loadCSV(csv)).forEach((r) => { B[r.ID] = r; });
+          live.forEach((r) => { const b = B[r.ID]; if (b) Object.keys(b).forEach((c) => { if (!String(r[c] == null ? '' : r[c]).trim() && String(b[c] || '').trim()) r[c] = b[c]; }); }); } catch (e) {} }
+        return live; } catch (e) { /* запасная копия */ } }
       if (!csv) throw new Error(name);
       return loadCSV(csv);
     })();
@@ -371,7 +379,7 @@
     const delo = cv ? (cur.key || '').replace(/@.*$/, '').replace(/^per-/, '') : '';
     /* публикации Анищенко — общая таблица Anishchenko-dlya-Google, лист «Записи» (ID те же) */
     const ani = /^ani-/.test(cur.key || '');
-    const fxSheet = cur.sheetByYear ? String(cur.filter.year || cur.year) : cv ? delo : ani ? 'Записи' : 'Жители';
+    const fxSheet = cur.sheetTab ? cur.sheetTab : cur.sheetByYear ? String(cur.filter.year || cur.year) : cv ? delo : ani ? 'Записи' : 'Жители';
     const fxId = cur.sheet || (ani ? '1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ' : cv ? (delo === '1781-16-340' ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
     $('tbody').innerHTML = list.slice(from, from + size).map((r) => withFix(rowHTML(r), r.row, fxSheet, fxId, !!(cur.local || !cur.sheet))).join('') || `<tr><td colspan="${cols.length}" class="empty">${esc(t('notFound'))}</td></tr>`;
     function rowHTML(r) {

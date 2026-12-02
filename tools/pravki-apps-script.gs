@@ -123,11 +123,11 @@ function addNew(d, u, ch, comment, trusted, doc) {
   const tags = [doc && !docOf(s(d.page, 300).replace(/#.*$/, '')) ? 'doc=' + encodeURIComponent(doc) : ''].filter(String);
   const page = s(d.page, 300).replace(/#.*$/, '') + (tags.length ? '#' + tags.join('&') : '');
   const who_ = d.anon ? '' : s(u.displayName || d.name, 80);
-  let id = NEW, note = 'новая запись', st = 'новая';
+  const tpl = s(d.tplId, 60); let id = NEW, note = 'новая запись' + (tpl ? ' (образец ID ' + tpl + ')' : ''), st = 'новая';
   if (trusted) {
-    const res = addRow(d.sheetId, d.sheet, ch.map((c) => [s(c.col, 100), s(c.new, 1000)]));
+    const res = addRow(d.sheetId, d.sheet, ch.map((c) => [s(c.col, 100), s(c.new, 1000)]), false, s(d.tplId, 60));
     if (res.id) { id = res.id; st = 'внесено'; note = 'новая запись; внесено сразу (' + rank(u.localId) + ')'; }
-    else note = 'новая запись; не внесено сразу: ' + res.err;
+    else note += '; не внесено сразу: ' + res.err;
   }
   const at = new Date();
   const list = ch.map((c) => [at, st, page, id, s(d.sheet, 100), s(d.sheetId, 100), s(c.col, 100), '', s(c.new, 1000), comment, who_, u.localId, s(d.lang, 5), note, '', '']);
@@ -138,7 +138,7 @@ function addNew(d, u, ch, comment, trusted, doc) {
   return { ok: true, applied: st === 'внесено' ? 1 : 0, queued: st === 'внесено' ? 0 : 1, id: st === 'внесено' ? id : '' };
 }
 /* дописать строку в конец листа: ID — следующий по образцу последних ID листа (MDZ-R1858-0001 → …-5704); лист без колонки ID (Источники) — «ИСТ-N» */
-function addRow(url, sheetName, pairs, held) {   /* held — блокировку уже держит разбор */
+function addRow(url, sheetName, pairs, held, tplId) {   /* tplId — ID соседней записи: образец нового ID (в общей таблице Анищенко у каждого документа свой: ANI-0001-…) */   /* held — блокировку уже держит разбор */
   const m = /\/d\/([\w-]{20,})/.exec(String(url || '')) || /^([\w-]{20,})$/.exec(String(url || ''));
   if (!m) return { err: 'нет ссылки на таблицу' };
   let book; try { book = SpreadsheetApp.openById(m[1]); } catch (e) { return { err: 'таблица не открылась' }; }
@@ -154,7 +154,7 @@ function addRow(url, sheetName, pairs, held) {   /* held — блокировк�
     let id;
     if (idCol >= 0) {
       const ids = last > 1 ? sh.getRange(2, idCol + 1, last - 1, 1).getDisplayValues().map((r) => String(r[0]).trim()).filter(Boolean) : [];
-      const pat = ids.slice(-50).map((x) => /^(.*?)(\d+)$/.exec(x)).filter(Boolean).pop();
+      const pat = (tplId && /^(.*?)(\d+)$/.exec(tplId)) || ids.slice(-50).map((x) => /^(.*?)(\d+)$/.exec(x)).filter(Boolean).pop();
       if (!pat) return { err: 'на листе нет образца ID' };
       const pre = pat[1], w = pat[2].length;
       const max = ids.reduce((a, x) => { const k = x.indexOf(pre) === 0 && /^\d+$/.test(x.slice(pre.length)) ? +x.slice(pre.length) : 0; return Math.max(a, k); }, 0);
@@ -726,7 +726,7 @@ function review(d, u) {
     let st, by = u.localId; const notes = {}, put = {};
     if (verdict === 'accept' && String(r0[3]) === NEW) {   /* новая запись: строка дописывается в лист целиком, NEW → её ID */
       const pairs = open_.filter((i) => String(v[i][6]).trim()).map((i) => { const k = rowKey(v[i]); put[i] = k in vals ? s(vals[k], 1000) : String(v[i][8]); return [String(v[i][6]), put[i]]; }).filter((x) => String(x[1]).trim());
-      const res = addRow(r0[5], r0[4], pairs, true);
+      const res = addRow(r0[5], r0[4], pairs, true, (/образец ID ([^)\s]+)/.exec(String(r0[13] || '')) || [])[1] || '');
       if (!res.id) return { ok: false, err: 'apply', msg: res.err };
       open_.forEach((i) => { sh.getRange(i + 1, 4).setValue(res.id); notes[i] = 'новая запись; принято: ' + nm + ', ' + day + (put[i] != null && put[i] !== String(v[i][8]) ? '; внесено «' + put[i] + '»' : '') + (why ? '; ' + why : ''); });
       st = 'внесено';

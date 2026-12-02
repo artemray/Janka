@@ -16,7 +16,7 @@
   {
    "key": "ani-ANI-0169-puhacy",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -66,7 +66,10 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/puhacze.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/puhacze.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/puhacze.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0169'",
+   "sheetShared": 1
   },
   {
    "key": "rak-1935",

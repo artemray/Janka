@@ -192,7 +192,9 @@ function openAdd(ti) {
   }
   const body = d.querySelector('.fix-body'), log = d.querySelector('.fix-log');
   const u = ctx.auth.currentUser, row = tpl.row, role = myRole(), isSrc = tpl.sheet === 'Источники';
-  const cols = Object.keys(row).filter((c) => c && !HIDE.test(c) && !PRIVATE.test(c));
+  /* «Документ» и «Дело» — чья это строка в общей таблице (Анищенко, переходы): берутся как у соседних записей и не правятся */
+  const KEEP = /^(Документ|Дело)$/;
+  const cols = Object.keys(row).filter((c) => c && !HIDE.test(c) && !PRIVATE.test(c) && !(!isSrc && KEEP.test(c)));
   const need = (isSrc ? NEED_SRC : NEED).map((re) => cols.find((c) => re.test(c) && !/погребен|\(id\)/i.test(c))).filter(Boolean);
   /* на странице деревни место подставляется как у соседних записей этой таблицы (написание источника) */
   const plc = !isSrc && /^v:/.test(targetId()) ? cols.find((c) => NEED[3].test(c) && !/погребен|\(id\)|откуда/i.test(c)) : '';
@@ -225,10 +227,12 @@ function openAdd(ti) {
     if (!role && why.length < 5) { msg.textContent = S.whyShort; f.why.focus(); return; }
     const changes = cols.map((c) => ({ col: c, old: '', new: val(c).trim() })).filter((c) => c.new);
     /* ревизия: «Ревизия» и «Год» служебные (окно их не показывает) — те же, что у остальных записей листа */
-    if ('Ревизия' in row) ['Ревизия', 'Год'].forEach((c) => { if (c in row && String(row[c] || '').trim()) changes.push({ col: c, old: '', new: String(row[c]).trim() }); });
+    if (!isSrc && 'Место (id)' in row && /^v:/.test(targetId())) changes.push({ col: 'Место (id)', old: '', new: targetId().slice(2) });   /* дела о переходе: запись видна на странице деревни по id места */
+    if (!isSrc) Object.keys(row).filter((c) => KEEP.test(c) && String(row[c] || '').trim()).forEach((c) => changes.push({ col: c, old: '', new: String(row[c]).trim() }));
+    if ('Ревизия' in row || ('Документ' in row && 'Год' in row)) ['Ревизия', 'Год'].forEach((c) => { if (c in row && String(row[c] || '').trim()) changes.push({ col: c, old: '', new: String(row[c]).trim() }); });
     lastWhy = why; lastAnon = f.anon.checked;
     f.outerHTML = `<p class="al-msg ok fix-end">${esc(S.sendingT)}</p>`;
-    send({ add: 1, target: targetId(), doc: window.JankaDoc || '', page: location.href.slice(0, 300), title: title.slice(0, 150), recId: 'новая запись', sheet: tpl.sheet, sheetId: `https://docs.google.com/spreadsheets/d/${tpl.sheetId}/edit`,
+    send({ add: 1, target: targetId(), doc: window.JankaDoc || '', page: location.href.slice(0, 300), title: title.slice(0, 150), recId: 'новая запись', tplId: isSrc ? '' : String(row.ID || ''), sheet: tpl.sheet, sheetId: `https://docs.google.com/spreadsheets/d/${tpl.sheetId}/edit`,
       changes: changes.slice(0, 30), comment: why, anon: lastAnon, name: u.displayName || '', lang: LANG }, isSrc ? S.newSrcT : S.newT, log, null,
       (a) => { const p = body.querySelector('.fix-end'); if (!p) return; p.textContent = !a ? S.err : a.applied ? S.added(a.id) : S.addedQ; });
   });

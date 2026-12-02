@@ -16,7 +16,7 @@
   {
    "key": "ani-ANI-0420-rutka",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -68,12 +68,15 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0420'",
+   "sheetShared": 1
   },
   {
    "key": "ani-ANI-0066-rutka",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -122,12 +125,15 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0066'",
+   "sheetShared": 1
   },
   {
    "key": "ani-ANI-0065-rutka",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -176,12 +182,15 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0065'",
+   "sheetShared": 1
   },
   {
    "key": "ani-ANI-0534-rutka",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -230,7 +239,10 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/rutka.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0534'",
+   "sheetShared": 1
   }
  ],
  "nameNow": null,

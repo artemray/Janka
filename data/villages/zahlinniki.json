@@ -16,7 +16,7 @@
   {
    "key": "ani-ANI-0211-zahlinniki",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -65,12 +65,15 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/zaglinniki_1.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/zaglinniki_1.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/zaglinniki_1.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0211'",
+   "sheetShared": 1
   },
   {
    "key": "ani-ANI-0612-zahlinniki",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -119,12 +122,15 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/zaglinniki_1.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/zaglinniki_1.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/zaglinniki_1.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0612'",
+   "sheetShared": 1
   },
   {
    "key": "ani-ANI-0613-zahlinniki",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -174,7 +180,10 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/zaglinniki_1.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/zaglinniki_1.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/zaglinniki_1.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0613'",
+   "sheetShared": 1
   }
  ],
  "nameNow": null,

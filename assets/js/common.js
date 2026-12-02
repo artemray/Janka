@@ -251,14 +251,14 @@ async function loadCSV(url) {
 
 /* Google-таблица прихода — главная копия; если она недоступна, берём запасную копию с сайта */
 const SHEET_TABS = { kreshchenija: 'Крещения', braki: 'Браки', pogrebenija: 'Погребения', obyski: 'Брачные обыски' };
-const sheetCSV = (id, name) => `https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(name)}`;
+const sheetCSV = (id, name, where) => `https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(name)}${where ? '&tq=' + encodeURIComponent('select * where ' + where) : ''}`;   /* where — строки одного документа в общей таблице (Анищенко: B = 'ANI-0001') */
 /* архивный шифр: «ф. 572», «оп. 1», «д. 1» не разрываются */
 const codeNb = (c) => String(c || '').replace(/(ф|оп|д|л|лл|т|sygn|dz)\. (?=\S)/g, '$1.\u00a0');
 const sheetXLSX = (id) => `https://docs.google.com/spreadsheets/d/${id}/export?format=xlsx`;
-async function loadSheet(id, name, needCol) {
+async function loadSheet(id, name, needCol, where) {
   const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 10000);
   try {
-    const r = await fetch(sheetCSV(id, name), { signal: ctl.signal, cache: 'no-store' });
+    const r = await fetch(sheetCSV(id, name, where), { signal: ctl.signal, cache: 'no-store' });
     if (!r.ok) throw new Error(name);
     const rows = parseCSV(await r.text());
     if (!rows.length || !(needCol in rows[0])) throw new Error(name);

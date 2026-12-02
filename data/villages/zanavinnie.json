@@ -16,7 +16,7 @@
   {
    "key": "ani-ANI-0395-zanavinnie",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -65,12 +65,15 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/zanovinye.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/zanovinye.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/zanovinye.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0395'",
+   "sheetShared": 1
   },
   {
    "key": "ani-ANI-0396-zanavinnie",
    "type": "list",
-   "sheet": "",
+   "sheet": "1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ",
    "kind": "inv",
    "tab": {
     "ru": "Инвентарь",
@@ -119,7 +122,10 @@
     "ru": "radzima.net: https://www.radzima.net/ru/mesto/zanovinye.html",
     "be": "radzima.net: https://www.radzima.net/ru/mesto/zanovinye.html",
     "en": "radzima.net: https://www.radzima.net/ru/mesto/zanovinye.html"
-   }
+   },
+   "sheetTab": "Записи",
+   "sheetWhere": "B = 'ANI-0396'",
+   "sheetShared": 1
   }
  ],
  "nameNow": null,

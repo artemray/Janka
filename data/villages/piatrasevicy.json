@@ -2813,7 +2813,7 @@
   {
    "key": "per-136-1-41749",
    "type": "conv",
-   "sheet": "",
+   "sheet": "1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE",
    "kind": "conv",
    "dir": "prav",
    "tab": {
@@ -2866,12 +2866,14 @@
       "en": "conversion to Orthodoxy, 1866"
      }
     }
-   ]
+   ],
+   "sheetTab": "136-1-41749",
+   "sheetShared": 1
   },
   {
    "key": "per-136-1-41750",
    "type": "conv",
-   "sheet": "",
+   "sheet": "1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE",
    "kind": "conv",
    "dir": "prav",
    "tab": {
@@ -2924,12 +2926,14 @@
       "en": "conversion to Orthodoxy, 1866–1869"
      }
     }
-   ]
+   ],
+   "sheetTab": "136-1-41750",
+   "sheetShared": 1
   },
   {
    "key": "per-136-1-32571",
    "type": "conv",
-   "sheet": "",
+   "sheet": "1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE",
    "kind": "conv",
    "dir": "prav",
    "tab": {
@@ -2970,12 +2974,14 @@
      "records": "62 чел.",
      "link": ""
     }
-   ]
+   ],
+   "sheetTab": "136-1-32571",
+   "sheetShared": 1
   },
   {
    "key": "per-1781-16-340",
    "type": "conv",
-   "sheet": "",
+   "sheet": "1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU",
    "kind": "conv",
    "dir": "kat",
    "tab": {
@@ -3028,7 +3034,9 @@
       "en": "conversion to Catholicism, 1905"
      }
     }
-   ]
+   ],
+   "sheetTab": "1781-16-340",
+   "sheetShared": 1
   },
   {
    "key": "p572-1914",
