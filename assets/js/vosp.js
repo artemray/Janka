@@ -33,6 +33,11 @@ const S = {
   more: L3('читать дальше', 'чытаць далей', 'read more'),
   err: L3('Не получилось отправить. Попробуйте ещё раз.', 'Не атрымалася адправіць. Паспрабуйце яшчэ раз.', 'Could not submit. Please try again.'),
   mine: L3('Мои воспоминания', 'Мае ўспаміны', 'My memories'),
+  docs: L3('Мои документы', 'Мае дакументы', 'My documents'),
+  docsAdd: L3('Прислать документы', 'Даслаць дакументы', 'Send documents'),
+  docsNone: L3('Здесь появятся документы, индекс которых вы прислали. Пока таких нет.', 'Тут з’явяцца дакументы, індэкс якіх вы даслалі. Пакуль такіх няма.', 'Documents whose index you have sent will appear here. There are none yet.'),
+  docsWith: L3('вместе с', 'разам з', 'together with'),
+  docsRec: (n) => n.toLocaleString(LANG === 'en' ? 'en-GB' : 'ru-RU') + ' ' + (LANG === 'en' ? (n === 1 ? 'record' : 'records') : LANG === 'be' ? plural(n, ['запіс', 'запісы', 'запісаў']) : plural(n, ['запись', 'записи', 'записей'])),
   mineNone: L3('Вы ещё не добавляли воспоминаний. Добавить можно здесь или на странице любого места.', 'Вы яшчэ не дадавалі ўспамінаў. Дадаць можна тут або на старонцы любога месца.', 'You have not added any memories yet. You can add one here or on the page of any place.'),
   place: L3('Место', 'Месца', 'Place'),
   placePh: L3('Деревня, местечко, хутор — любой населённый пункт Беларуси', 'Вёска, мястэчка, хутар — любы населены пункт Беларусі', 'Village, town, farmstead — any place in Belarus'),
@@ -307,6 +312,7 @@ async function accountSections(u) {
   mine.innerHTML = `<div class="mem-head"><h2>${esc(S.mine)}</h2><button type="button" class="btn-line mem-add">+ ${esc(S.add)}</button></div><div class="mem-rows"></div>`;
   mine.querySelector('.mem-add').addEventListener('click', openPick);
   if (location.hash === '#add-memory') { history.replaceState(null, '', location.pathname + location.search); openPick(); }   /* из «Статута» (01.12.2026) */
+  docsSection(u);
   try {
     const snap = await F.getDocs(F.query(F.collection(db, 'stories'), F.where('authorUid', '==', u.uid)));
     const rows = snap.docs.map((d) => ({ id: d.id, ...d.data() })).sort(byDate);
@@ -319,6 +325,26 @@ async function accountSections(u) {
       try { await F.deleteDoc(F.doc(db, 'stories', row.dataset.id)); row.remove(); } catch (e) {}
     }));
   } catch (e) {}
+}
+/* «Мои документы» (решение автора 02.12.2026): под воспоминаниями — документы, индекс которых человек прислал (один или с соавторами).
+   Список — data/otpraviteli.json по UID (tools/dokumenty.py из senders документов мест и храмов); имена соавторов — нынешние (livePeople) */
+async function docsSection(u) {
+  const box = document.createElement('section'); box.className = 'acct-card mem-acc doc-acc'; acc.appendChild(box);
+  box.innerHTML = `<div class="mem-head"><h2>${esc(S.docs)}</h2><button type="button" class="btn-line mem-add">+ ${esc(S.docsAdd)}</button></div><div class="mem-rows"></div>`;
+  box.querySelector('.mem-add').addEventListener('click', () => window.JankaDocs && window.JankaDocs());
+  const rows = box.querySelector('.mem-rows');
+  let list = [];
+  try { list = (await loadJSON('data/otpraviteli.json'))[u.uid] || []; } catch (e) {}
+  if (!list.length) { rows.innerHTML = `<p class="mem-none">${esc(S.docsNone)}</p>`; return; }
+  const P = await livePeople([...new Set(list.flatMap((x) => x.co || []))]);
+  const and = LANG === 'be' ? ' і ' : LANG === 'en' ? ' and ' : ' и ';
+  rows.innerHTML = list.map((x) => {
+    const co = (x.co || []).map((c) => P[c] && P[c].name).filter(Boolean);
+    const what = x.w ? pick(x.w) : x.y || '';
+    return `<div class="mem-row"><div><a href="${esc(x.h)}">${esc(pick(x.t))}</a>${x.m ? ` · ${esc(pick(x.m))}` : ''}${what ? ` <span class="mem-date">${esc(what)}</span>` : ''}`
+      + `${co.length ? `<span class="mem-date">${esc(S.docsWith)} ${esc(co.join(and))}</span>` : ''}</div>`
+      + `${x.n ? `<div><span class="mem-st">${esc(S.docsRec(x.n))}</span></div>` : ''}</div>`;
+  }).join('');
 }
 /* воспоминания своих мест: администратор (документ admins/<uid>) — все, на странице «Управление»;
    дедич/староста (lands) — только своих мест («Управление владением»). Новые уже опубликованы: «Подтвердить» (verified) или

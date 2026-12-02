@@ -143,3 +143,30 @@ json.dump({'total': _met + _pri + _doc, 'metriki': _met, 'prihozhane': _pri, 'do
 print('счётчик записей:', _met + _pri + _doc)
 c = collections.Counter(x['type'] for x in index)
 print('dokumenty:', len(index), dict(c), '· с пропусками листов:', sum(1 for x in index if x['gaps']))
+
+# «Мои документы» в аккаунте (решение автора 02.12.2026): что человек прислал — по UID отправителя.
+# data/otpraviteli.json: {uid: [{h: ссылка, t: название {ru,be,en}, w: что прислал {ru,be,en}?, y: год?, n: строк?, co: [uid соавторов]}]}
+# документы мест — страница документа (dokument.html?d=…); храмы — страница храма (метрики, списки, ревизии храма)
+SND = collections.defaultdict(list)
+VNAME = {os.path.basename(f)[:-5]: json.load(open(f, encoding='utf-8')).get('name') for f in glob.glob(P('data/villages/*.json'))}
+def _put(uid, item):
+    if uid and not any(x['h'] == item['h'] and x.get('w') == item.get('w') for x in SND[uid]): SND[uid].append(item)
+for i, meta in docs.items():
+    ss = [x for vid, d in members[i] for x in (d.get('senders') or []) if x.get('uid')]
+    uids = list(dict.fromkeys(x['uid'] for x in ss))
+    n = next((x['n'] for x in index if x['id'] == i), None)
+    vids = [vid for vid, d in members[i] if vid]
+    m = VNAME.get(vids[0]) if len(vids) == 1 else None   # место — только у документа одного места (списки 1925/1926 одинаково названы)
+    for u in uids:
+        w = next((x.get('what') for x in ss if x['uid'] == u and x.get('what')), None)
+        _put(u, {k: v for k, v in {'h': 'dokument.html?d=' + i, 't': meta.get('title'), 'w': w, 'y': meta.get('year') or None, 'n': n or None, 'm': m,
+                                   'co': [o for o in uids if o != u]}.items() if v})
+for f in sorted(glob.glob(P('data/parishes/*.json'))):
+    pj = json.load(open(f, encoding='utf-8')); pid = os.path.basename(f)[:-5]
+    ss = [x for x in (pj.get('senders') or []) if x.get('uid')]
+    for s in ss:
+        key = json.dumps(s.get('what'), sort_keys=True)
+        co = list(dict.fromkeys(o['uid'] for o in ss if o['uid'] != s['uid'] and json.dumps(o.get('what'), sort_keys=True) == key))
+        _put(s['uid'], {k: v for k, v in {'h': 'prihod.html?p=' + pid, 't': pj.get('name'), 'w': s.get('what'), 'n': s.get('n'), 'co': co}.items() if v})
+json.dump(SND, open(P('data/otpraviteli.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+print('otpraviteli:', len(SND), 'чел.,', sum(len(v) for v in SND.values()), 'док.')
