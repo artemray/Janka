@@ -42336,6 +42336,16 @@
     "households": 0,
     "m": 1,
     "f": 0
+   },
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 267,
+    "households": 0,
+    "m": 138,
+    "f": 129
    }
   ],
   "page": true,
@@ -47332,6 +47342,26 @@
     "households": 0,
     "m": 75,
     "f": 74
+   },
+   {
+    "key": "krs-1935-10",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 45,
+    "households": 0,
+    "m": 22,
+    "f": 23
+   },
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 185,
+    "households": 0,
+    "m": 89,
+    "f": 96
    }
   ],
   "page": true,
@@ -47717,6 +47747,16 @@
     "households": 0,
     "m": 11,
     "f": 15
+   },
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 44,
+    "households": 0,
+    "m": 18,
+    "f": 26
    }
   ],
   "page": true,
@@ -47795,6 +47835,1506 @@
    "ru": "Радошковская волость, Вилейский уезд, Виленская губерния",
    "be": "Радошкаўская воласць, Вілейскі павет, Віленская губерня",
    "en": "Radoškaŭskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "krasnaje",
+  "name": {
+   "ru": "Красное",
+   "be": "Краснае",
+   "en": "Krasnaje"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.249104,
+  "lng": 27.078309,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-10",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1064,
+    "households": 0,
+    "m": 578,
+    "f": 486
+   },
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 0,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Красное Краснае Krasnaje Krasne Krasne nad Uszą",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "plabian-krasnaje",
+  "name": {
+   "ru": "Плебань",
+   "be": "Плябань",
+   "en": "Plabań"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.22628,
+  "lng": 27.09668,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-10",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 116,
+    "households": 0,
+    "m": 53,
+    "f": 63
+   },
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Плебань Плябань Plabań Plebanja",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "dvarec-krasnaje",
+  "name": {
+   "ru": "Дворец",
+   "be": "Дварэц",
+   "en": "Dvarec"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": 54.200116,
+  "lng": 27.093191,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-10",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 5,
+    "households": 0,
+    "m": 3,
+    "f": 2
+   },
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 0,
+    "m": 2,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Дворец Дварэц Dvarec Dworzec",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "varsauscyna-krasnaje",
+  "name": {
+   "ru": "Ворсовщина",
+   "be": "Ворсаўшчына",
+   "en": "Vorsaŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-10",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 0,
+    "m": 2,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Ворсовщина Ворсаўшчына Vorsaŭščyna Worsowszczyzna",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "losi-krasnaje",
+  "name": {
+   "ru": "Лоси",
+   "be": "Лосі",
+   "en": "Łosi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.211937,
+  "lng": 27.10051,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-10",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 143,
+    "households": 0,
+    "m": 77,
+    "f": 66
+   }
+  ],
+  "page": true,
+  "alt": "Лоси Лосі Łosi Łosie",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "kasciuski-krasnaje",
+  "name": {
+   "ru": "Костюшки",
+   "be": "Касцюшкі",
+   "en": "Kasciuški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.264301,
+  "lng": 27.084221,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-10",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 138,
+    "households": 0,
+    "m": 69,
+    "f": 69
+   }
+  ],
+  "page": true,
+  "alt": "Костюшки Касцюшкі Kasciuški Kościuszki",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "babinka-krasnaje",
+  "name": {
+   "ru": "Бабинка",
+   "be": "Бабінка",
+   "en": "Babinka"
+  },
+  "kind": {
+   "ru": "осада",
+   "be": "асада",
+   "en": "settlement"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-10",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 12,
+    "households": 0,
+    "m": 6,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Бабинка Бабінка Babinka",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "dziublieuscyna",
+  "name": {
+   "ru": "Дюблевщина",
+   "be": "Дзюблеўшчына",
+   "en": "Dziubleŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.146103,
+  "lng": 27.121195,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 74,
+    "households": 0,
+    "m": 35,
+    "f": 39
+   }
+  ],
+  "page": true,
+  "alt": "Дюблевщина Дзюблеўшчына Dziubleŭščyna Dziublewszczyzna",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "jakubava-krasnaje",
+  "name": {
+   "ru": "Якубово",
+   "be": "Якубава",
+   "en": "Jakubava"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 15,
+    "households": 0,
+    "m": 9,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Якубово Якубава Jakubava Jakubowo",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "janauscyna-krasnaje",
+  "name": {
+   "ru": "Яновщина",
+   "be": "Янаўшчына",
+   "en": "Janaŭščyna"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": 54.16955,
+  "lng": 27.0629,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 16,
+    "households": 0,
+    "m": 7,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Яновщина Янаўшчына Janaŭščyna Janowszczyzna",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "krynica-krasnaje",
+  "name": {
+   "ru": "Криница",
+   "be": "Крыніца",
+   "en": "Krynica"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": 54.180433,
+  "lng": 27.048967,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 5,
+    "households": 0,
+    "m": 2,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Криница Крыніца Krynica",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "latucinki-krasnaje",
+  "name": {
+   "ru": "Латуцинки",
+   "be": "Латуцінкі",
+   "en": "Łatucinki"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 5,
+    "households": 0,
+    "m": 2,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Латуцинки Латуцінкі Łatucinki",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "zyhmuntava-krasnaje",
+  "name": {
+   "ru": "Зигмунтово",
+   "be": "Зыгмунтава",
+   "en": "Zyhmuntava"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 1,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Зигмунтово Зыгмунтава Zyhmuntava Zygmuntowo",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "rackauscyna-krasnaje",
+  "name": {
+   "ru": "Рацковщина",
+   "be": "Рацкоўшчына",
+   "en": "Rackoŭščyna"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 12,
+    "households": 0,
+    "m": 9,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Рацковщина Рацкоўшчына Rackoŭščyna Rackowszczyzna",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "starynki-krasnaje",
+  "name": {
+   "ru": "Старинки",
+   "be": "Старынкі",
+   "en": "Starynki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.145512,
+  "lng": 27.06345,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 64,
+    "households": 0,
+    "m": 29,
+    "f": 35
+   }
+  ],
+  "page": true,
+  "alt": "Старинки Старынкі Starynki Starzynki",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "vialikaje-pole-krasnaje",
+  "name": {
+   "ru": "Великое Поле",
+   "be": "Вялікае Поле",
+   "en": "Vialikaje Pole"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 0,
+    "m": 2,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Великое Поле Вялікае Поле Vialikaje Pole Wielkie-Pole",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "bajary-krasnaje",
+  "name": {
+   "ru": "Бояры",
+   "be": "Баяры",
+   "en": "Bajary"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.194341,
+  "lng": 27.080644,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 63,
+    "households": 0,
+    "m": 30,
+    "f": 33
+   }
+  ],
+  "page": true,
+  "alt": "Бояры Баяры Bajary Bojary",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "hruncishki-krasnaje",
+  "name": {
+   "ru": "Грунтишки",
+   "be": "Грунцішкі",
+   "en": "Hrunciški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.189735,
+  "lng": 27.054886,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 15,
+    "households": 0,
+    "m": 8,
+    "f": 7
+   }
+  ],
+  "page": true,
+  "alt": "Грунтишки Грунцішкі Hrunciški Gruncinski",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "kazly-krasnaje",
+  "name": {
+   "ru": "Козлы",
+   "be": "Казлы",
+   "en": "Kazły"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.19919,
+  "lng": 27.069429,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 73,
+    "households": 0,
+    "m": 35,
+    "f": 38
+   }
+  ],
+  "page": true,
+  "alt": "Козлы Казлы Kazły Kozły",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "lieusauscyna-krasnaje",
+  "name": {
+   "ru": "Леушовщина",
+   "be": "Леўшоўшчына",
+   "en": "Leŭšoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.18746,
+  "lng": 27.070088,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 41,
+    "households": 0,
+    "m": 21,
+    "f": 20
+   }
+  ],
+  "page": true,
+  "alt": "Леушовщина Леўшоўшчына Leŭšoŭščyna Leuszowszczyzna",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "marjampal-krasnaje",
+  "name": {
+   "ru": "Марьямполь",
+   "be": "Мар'ямпаль",
+   "en": "Marjampal"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 6,
+    "households": 0,
+    "m": 2,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Марьямполь Мар'ямпаль Marjampal Marjampol",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "naudziechi-krasnaje",
+  "name": {
+   "ru": "Новдехи",
+   "be": "Наўдзехі",
+   "en": "Naŭdziechi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.181483,
+  "lng": 27.065467,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 47,
+    "households": 0,
+    "m": 23,
+    "f": 24
+   }
+  ],
+  "page": true,
+  "alt": "Новдехи Наўдзехі Naŭdziechi Naudziechy",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "nroki-krasnaje",
+  "name": {
+   "ru": "Нроки",
+   "be": "Нрокі",
+   "en": "Nroki"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 12,
+    "households": 0,
+    "m": 4,
+    "f": 8
+   }
+  ],
+  "page": true,
+  "alt": "Нроки Нрокі Nroki",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "proncavicy-krasnaje",
+  "name": {
+   "ru": "Пронцевичи",
+   "be": "Пронцавічы",
+   "en": "Proncavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.187041,
+  "lng": 27.081741,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 16,
+    "households": 0,
+    "m": 7,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Пронцевичи Пронцавічы Proncavičy Proncewicze",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "dajnava-krasnaje",
+  "name": {
+   "ru": "Дайново",
+   "be": "Дайнава",
+   "en": "Dajnava"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": 54.176305,
+  "lng": 27.126617,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 0,
+    "m": 1,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Дайново Дайнава Dajnava Dajnowo",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "barany-krasnaje",
+  "name": {
+   "ru": "Бараны",
+   "be": "Бараны",
+   "en": "Barany"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 11,
+    "households": 0,
+    "m": 5,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Бараны Barany",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "dyrvany-krasnaje",
+  "name": {
+   "ru": "Дырваны",
+   "be": "Дырваны",
+   "en": "Dyrvany"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 12,
+    "households": 0,
+    "m": 7,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Дырваны Dyrvany Dyrwany",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "dubrova-krasnaje",
+  "name": {
+   "ru": "Дуброво",
+   "be": "Дуброва",
+   "en": "Dubrova"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 0,
+    "m": 2,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Дуброво Дуброва Dubrova Dubrowo",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "juzafova-krasnaje",
+  "name": {
+   "ru": "Юзефово",
+   "be": "Юзэфава",
+   "en": "Juzefava"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 8,
+    "households": 0,
+    "m": 4,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Юзефово Юзэфава Juzefava Józefowo",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "karsakovicy-krasnaje",
+  "name": {
+   "ru": "Корсаковичи",
+   "be": "Карсаковічы",
+   "en": "Karsakovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.191307,
+  "lng": 27.117234,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 66,
+    "households": 0,
+    "m": 36,
+    "f": 30
+   }
+  ],
+  "page": true,
+  "alt": "Корсаковичи Карсаковічы Karsakovičy Korsakowicze",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "babryki-krasnaje",
+  "name": {
+   "ru": "Бобрики",
+   "be": "Бабрыкі",
+   "en": "Babryki"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 0,
+    "m": 1,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Бобрики Бабрыкі Babryki Bobryki",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "klinki-krasnaje",
+  "name": {
+   "ru": "Клинки",
+   "be": "Клінкі",
+   "en": "Klinki"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": 54.2944,
+  "lng": 26.989617,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 5,
+    "households": 0,
+    "m": 3,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Клинки Клінкі Klinki Klinek",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "mlieczkauscyna-krasnaje",
+  "name": {
+   "ru": "Млечковщина",
+   "be": "Млечкаўшчына",
+   "en": "Mlečkaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 11,
+    "households": 0,
+    "m": 5,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Млечковщина Млечкаўшчына Mlečkaŭščyna Mleczkowszczyzna",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "navasiolki-krasnaje",
+  "name": {
+   "ru": "Новосёлки",
+   "be": "Навасёлкі",
+   "en": "Navasiołki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.198162,
+  "lng": 27.123022,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 34,
+    "households": 0,
+    "m": 14,
+    "f": 20
+   }
+  ],
+  "page": true,
+  "alt": "Новосёлки Навасёлкі Navasiołki Nowosiołki",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "piennaje-krasnaje",
+  "name": {
+   "ru": "Пенное",
+   "be": "Пеннае",
+   "en": "Piennaje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 10,
+    "households": 0,
+    "m": 4,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Пенное Пеннае Piennaje Piennoje",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "papouscyna-krasnaje",
+  "name": {
+   "ru": "Поповщина",
+   "be": "Папоўшчына",
+   "en": "Papoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.2062,
+  "lng": 27.13177,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 31,
+    "households": 0,
+    "m": 15,
+    "f": 16
+   }
+  ],
+  "page": true,
+  "alt": "Поповщина Папоўшчына Papoŭščyna Popowszczyzna",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "paravicy-krasnaje",
+  "name": {
+   "ru": "Поровичи",
+   "be": "Паравічы",
+   "en": "Paravičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.184029,
+  "lng": 27.161866,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 25,
+    "households": 0,
+    "m": 13,
+    "f": 12
+   }
+  ],
+  "page": true,
+  "alt": "Поровичи Паравічы Paravičy Porewicze",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "szaduchi-krasnaje",
+  "name": {
+   "ru": "Шадухи",
+   "be": "Шадухі",
+   "en": "Šaduchi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 34,
+    "households": 0,
+    "m": 19,
+    "f": 15
+   }
+  ],
+  "page": true,
+  "alt": "Шадухи Шадухі Šaduchi Szaduchy",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "lachvajniaki-krasnaje",
+  "name": {
+   "ru": "Лахвойняки",
+   "be": "Лахвайнякі",
+   "en": "Łachvajniaki"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 0,
+    "m": 2,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Лахвойняки Лахвайнякі Łachvajniaki Łachwojniaki",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "liemnauscyna-krasnaje",
+  "name": {
+   "ru": "Лемновщина",
+   "be": "Лемнаўшчына",
+   "en": "Lemnaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 1,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Лемновщина Лемнаўшчына Lemnaŭščyna Lemnowszczyzna",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "maladziecna",
+  "name": {
+   "ru": "Молодечно",
+   "be": "Маладзечна",
+   "en": "Maładziečna"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.307333,
+  "lng": 26.838911,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Молодечно Маладзечна Maładziečna Mołodeczno",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "krasauscyna-krasnaje",
+  "name": {
+   "ru": "Красовщина",
+   "be": "Красоўшчына",
+   "en": "Krasoŭščyna"
+  },
+  "kind": {
+   "ru": "лесничество",
+   "be": "лясніцтва",
+   "en": "forestry"
+  },
+  "lat": 54.216759,
+  "lng": 27.12739,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "krs-1935-11",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Красовщина Красоўшчына Krasoŭščyna Krasowszczyzna",
+  "region": {
+   "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
   }
  }
 ]

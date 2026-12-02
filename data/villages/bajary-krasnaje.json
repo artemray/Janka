@@ -1,0 +1,166 @@
+{
+ "id": "bajary-krasnaje",
+ "name": {
+  "ru": "Бояры",
+  "be": "Баяры",
+  "en": "Bajary"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Бояры Баяры Bajary Bojary",
+ "region": {
+  "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+  "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+  "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+ },
+ "docs": [
+  {
+   "key": "krs-1935-11",
+   "type": "revision",
+   "sheet": "1BLY1geGkFbVuNJs9AfIV_95hAMXMp-Tkws9gqyNHAYA",
+   "title": {
+    "ru": "Список избирателей участка № 11",
+    "be": "Спіс выбаршчыкаў участка № 11",
+    "en": "Voter list of polling district No. 11"
+   },
+   "subtitle": {
+    "ru": "Красненская гмина · Молодечненский повет",
+    "be": "Красненская гміна · Маладзечанскі павет",
+    "en": "Krasne commune · Mołodeczno county"
+   },
+   "description": {
+    "ru": "Списки избирателей избирательного участка № 11 (Дюблевщина, Олехновичи, Старинки, Войтели, Бояры, Козлы, Уша и др.), с дополнительным списком Красненской гмины Молодечненского повета, 1935 год (ЗГАМол, ф. 393, оп. 2, д. 11, 35 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт, номер дома и с какого времени живёт там; записи по-польски. Зачёркнутые в списке строки отмечены в колонке «Выбыл». 1 236 человек из 41 населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
+    "be": "Спісы выбаршчыкаў выбарчага ўчастка № 11 (Дзюблеўшчына, Аляхновічы, Старынкі, Вайтэлі, Баяры, Казлы, Уша і інш.), з дадатковым спісам Красненскай гміны Маладзечанскага павета, 1935 год (ЗДАМал, ф. 393, воп. 2, спр. 11, 35 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт, нумар дома і з якога часу жыве там; запісы па-польску. Закрэсленыя ў спісе радкі пазначаны ў калонцы «Выбыў». 1 236 чалавек з 41 населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+    "en": "Voter lists of polling district No. 11 (Dziublieŭščyna, Alachnovičy, Starynki, Vajteli, Bajary, Kazły, Uša etc.), with a supplementary list, Krasne commune, Mołodeczno county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 11, 35 leaves). For each voter: surname and name, year of birth, occupation, locality, house number and since when resident there; entries in Polish. Lines struck out in the list are marked in the “Left” column. 1,236 people from 41 localities. Indexed by hand; records are given as in the source."
+   },
+   "tab": {
+    "ru": "Список избирателей 1935",
+    "be": "Спіс выбаршчыкаў 1935",
+    "en": "Voter list 1935"
+   },
+   "tabShort": {
+    "ru": "изб.",
+    "be": "выб.",
+    "en": "voters"
+   },
+   "csv": {
+    "zhiteli": "data/docs/krs-1935-11/zhiteli.csv",
+    "itogi": "data/docs/krs-1935-11/itogi.csv",
+    "familii": "data/docs/krs-1935-11/familii.csv"
+   },
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/krs-1935-11-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/krs-1935-11/zhiteli.csv"
+    }
+   ],
+   "year": "1935",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Бояры"
+    ],
+    "main": [
+     "Бояры"
+    ]
+   },
+   "findKeys": null,
+   "siblings": [
+    "dziublieuscyna",
+    "jakubava-krasnaje",
+    "janauscyna-krasnaje",
+    "krynica-krasnaje",
+    "latucinki-krasnaje",
+    "krasnaje",
+    "alachnovicy",
+    "zyhmuntava-krasnaje",
+    "rackauscyna-krasnaje",
+    "starynki-krasnaje",
+    "vajteli",
+    "vialikaje-pole-krasnaje",
+    "bajary-krasnaje",
+    "hruncishki-krasnaje",
+    "dvarec-krasnaje",
+    "usza-radaskovicy",
+    "kazly-krasnaje",
+    "lieusauscyna-krasnaje",
+    "marjampal-krasnaje",
+    "naudziechi-krasnaje",
+    "nroki-krasnaje",
+    "proncavicy-krasnaje",
+    "dajnava-krasnaje",
+    "barany-krasnaje",
+    "dyrvany-krasnaje",
+    "dubrova-krasnaje",
+    "juzafova-krasnaje",
+    "karsakovicy-krasnaje",
+    "babryki-krasnaje",
+    "klinki-krasnaje",
+    "mlieczkauscyna-krasnaje",
+    "navasiolki-krasnaje",
+    "piennaje-krasnaje",
+    "papouscyna-krasnaje",
+    "paravicy-krasnaje",
+    "szaduchi-krasnaje",
+    "lachvajniaki-krasnaje",
+    "liemnauscyna-krasnaje",
+    "maladziecna",
+    "krasauscyna-krasnaje",
+    "plabian-krasnaje"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null,
+   "finds": [],
+   "sources": [
+    {
+     "code": "ЗГАМол, ф. 393, оп. 2, д. 11",
+     "doc": "Списки избирателей избирательного участка № 11 Красненской гмины (1935), с дополнительным списком",
+     "years": "1935",
+     "leaves": "35 лл.",
+     "records": "избиратели 1236",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1935",
+      "be": "спіс выбаршчыкаў 1935",
+      "en": "voter list of 1935"
+     }
+    },
+    {
+     "name": "Влади Слав",
+     "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1935",
+      "be": "спіс выбаршчыкаў 1935",
+      "en": "voter list of 1935"
+     }
+    }
+   ],
+   "sheetTab": "Участок 11",
+   "sheetShared": 1,
+   "srcWhere": "A = 'ЗГАМол, ф. 393, оп. 2, д. 11'"
+  }
+ ]
+}

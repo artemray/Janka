@@ -111,12 +111,15 @@ else:
             if 'имя' in q: name += ' (?)'
             if 'возраст' in q or 'год' in q: born = (born + ' (?)').strip()
         typ, naz = S(r[cTyp]), S(r[cNaz])
-        pid, cat = MAPX.get(f'{typ} {naz}', MAPX['*'])
-        cat = cat or naz
+        pid, cat = MAPX.get(f'{typ} {naz}') or MAPX.get('=' + naz) or MAPX['*']   # точно «тип название», иначе по названию («=название»), иначе по умолчанию
+        cat = cat or (f'{typ} {naz}'.strip() if C.get('catTyp') and typ != 'miasto' else naz)
+        vyb = ''
+        if 'зачёркнут' in q:   # пометка в самом списке (красным): «zmarł», «opuścił miejsce» …
+            m = re.search(r'красным:\s*«([^»]+)»', S(r[cKom])); vyb = 'зачёркнуто' + (': ' + m.group(1) if m else '')
         dom = S(r[cDom])
         pol = ' '.join(x for x in [S(r[cFam]), S(r[cName]), S(r[cBorn]) if not S(r[cBorn]).startswith('=') else (age + '…' if age else ''), S(r[cProf]),
                                     naz if typ == 'miasto' else f'{typ} {naz}', ('d. №' + dom) if dom else ''] if x) + (', ' + S(r[cDop]) if S(r[cDop]) else '')
-        rows.append({'place': pid, 'cat': cat, 'fam': fam, 'name': name, 'otch': '', 'born': born, 'age': '', 'dvor': dom, 'pol': pol,
+        rows.append({'place': pid, 'cat': cat, 'fam': fam, 'name': name, 'otch': '', 'born': born, 'age': '', 'dvor': dom, 'pol': pol, 'vyb': vyb,
                      'list': f'{CODE}, л. {S(r[cPg])}' if S(r[cPg]) else CODE})
 
 uniq = {(x['fam'], x['name'], x['otch'], x['born'], x['age'], x['pol']) for x in rows}
@@ -127,7 +130,7 @@ for i, x in enumerate(rows, 1):
     p = PLACES[x['place']]; used.setdefault(p['id'], p); num[p['ru']] += 1
     out.append({'ID': f'{PFX}-{i:04d}', 'Ревизия': '1935', 'Год': '1935', '№': str(num[p['ru']]), 'Населённый пункт': p['ru'], 'Категория': x['cat'], 'Двор': x['dvor'],
                 'Прежн. №': '', 'Фамилия (как в сказке)': x['fam'], 'Фамилия (норм.)': x['fam'].replace(' (?)', ''), 'Имя': x['name'], 'Отчество': x['otch'], 'Родство': '',
-                'Пол': sex(x['name'], x['fam']), 'Лет прежн.': '', 'Выбыл': '', 'Лет ныне': x['age'], 'Год рожд. (расч.)': x['born'], 'Польск.': x['pol'],
+                'Пол': sex(x['name'], x['fam']), 'Лет прежн.': '', 'Выбыл': x.get('vyb', ''), 'Лет ныне': x['age'], 'Год рожд. (расч.)': x['born'], 'Польск.': x['pol'],
                 'Лист': x['list'], 'Проверено': 'да'})
 D = P('data/docs', KEY); os.makedirs(D, exist_ok=True)
 def wcsv(path, head, rs):

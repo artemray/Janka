@@ -1,0 +1,133 @@
+{
+ "id": "losi-krasnaje",
+ "name": {
+  "ru": "Лоси",
+  "be": "Лосі",
+  "en": "Łosi"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Лоси Лосі Łosi Łosie",
+ "region": {
+  "ru": "Красносельская волость, Вилейский уезд, Виленская губерния",
+  "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
+  "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
+ },
+ "docs": [
+  {
+   "key": "krs-1935-10",
+   "type": "revision",
+   "sheet": "1BLY1geGkFbVuNJs9AfIV_95hAMXMp-Tkws9gqyNHAYA",
+   "title": {
+    "ru": "Список избирателей участка № 10 (Красное)",
+    "be": "Спіс выбаршчыкаў участка № 10 (Краснае)",
+    "en": "Voter list of polling district No. 10 (Krasnaje)"
+   },
+   "subtitle": {
+    "ru": "Красненская гмина · Молодечненский повет",
+    "be": "Красненская гміна · Маладзечанскі павет",
+    "en": "Krasne commune · Mołodeczno county"
+   },
+   "description": {
+    "ru": "Списки избирателей избирательного участка № 10 — местечко Красное и соседние деревни Красненской гмины Молодечненского повета, 1935 год (ЗГАМол, ф. 393, оп. 2, д. 10, 36 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт, номер дома и с какого времени живёт там; записи по-польски. Зачёркнутые в списке строки отмечены в колонке «Выбыл». 1 527 человек из 8 населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
+    "be": "Спісы выбаршчыкаў выбарчага ўчастка № 10 — мястэчка Краснае і суседнія вёскі Красненскай гміны Маладзечанскага павета, 1935 год (ЗДАМал, ф. 393, воп. 2, спр. 10, 36 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт, нумар дома і з якога часу жыве там; запісы па-польску. Закрэсленыя ў спісе радкі пазначаны ў калонцы «Выбыў». 1 527 чалавек з 8 населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+    "en": "Voter lists of polling district No. 10 — the town of Krasnaje and nearby villages, Krasne commune, Mołodeczno county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 10, 36 leaves). For each voter: surname and name, year of birth, occupation, locality, house number and since when resident there; entries in Polish. Lines struck out in the list are marked in the “Left” column. 1,527 people from 8 localities. Indexed by hand; records are given as in the source."
+   },
+   "tab": {
+    "ru": "Список избирателей 1935",
+    "be": "Спіс выбаршчыкаў 1935",
+    "en": "Voter list 1935"
+   },
+   "tabShort": {
+    "ru": "изб.",
+    "be": "выб.",
+    "en": "voters"
+   },
+   "csv": {
+    "zhiteli": "data/docs/krs-1935-10/zhiteli.csv",
+    "itogi": "data/docs/krs-1935-10/itogi.csv",
+    "familii": "data/docs/krs-1935-10/familii.csv"
+   },
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/krs-1935-10-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/krs-1935-10/zhiteli.csv"
+    }
+   ],
+   "year": "1935",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Лоси"
+    ],
+    "main": [
+     "Лоси"
+    ]
+   },
+   "findKeys": null,
+   "siblings": [
+    "krasnaje",
+    "usza-radaskovicy",
+    "plabian-krasnaje",
+    "dvarec-krasnaje",
+    "varsauscyna-krasnaje",
+    "losi-krasnaje",
+    "kasciuski-krasnaje",
+    "babinka-krasnaje"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null,
+   "finds": [],
+   "sources": [
+    {
+     "code": "ЗГАМол, ф. 393, оп. 2, д. 10",
+     "doc": "Списки избирателей избирательного участка № 10, м. Красное Красненской гмины (1935)",
+     "years": "1935",
+     "leaves": "36 лл.",
+     "records": "избиратели 1527",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1935",
+      "be": "спіс выбаршчыкаў 1935",
+      "en": "voter list of 1935"
+     }
+    },
+    {
+     "name": "Влади Слав",
+     "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1935",
+      "be": "спіс выбаршчыкаў 1935",
+      "en": "voter list of 1935"
+     }
+    }
+   ],
+   "sheetTab": "Участок 10",
+   "sheetShared": 1,
+   "srcWhere": "A = 'ЗГАМол, ф. 393, оп. 2, д. 10'"
+  }
+ ]
+}

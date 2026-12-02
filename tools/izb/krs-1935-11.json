@@ -1,0 +1,586 @@
+{
+ "key": "krs-1935-11",
+ "prefix": "KRS11",
+ "code": "ЗГАМол 393-2-11",
+ "volost": "krasnasielskaja",
+ "sheetTab": "Участок 11",
+ "catTyp": true,
+ "doc": {
+  "title": {
+   "ru": "Список избирателей участка № 11",
+   "be": "Спіс выбаршчыкаў участка № 11",
+   "en": "Voter list of polling district No. 11"
+  },
+  "subtitle": {
+   "ru": "Красненская гмина · Молодечненский повет",
+   "be": "Красненская гміна · Маладзечанскі павет",
+   "en": "Krasne commune · Mołodeczno county"
+  },
+  "description": {
+   "ru": "Списки избирателей избирательного участка № 11 (Дюблевщина, Олехновичи, Старинки, Войтели, Бояры, Козлы, Уша и др.), с дополнительным списком Красненской гмины Молодечненского повета, 1935 год (ЗГАМол, ф. 393, оп. 2, д. 11, 35 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт, номер дома и с какого времени живёт там; записи по-польски. Зачёркнутые в списке строки отмечены в колонке «Выбыл». {N} человек из {M} населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
+   "be": "Спісы выбаршчыкаў выбарчага ўчастка № 11 (Дзюблеўшчына, Аляхновічы, Старынкі, Вайтэлі, Баяры, Казлы, Уша і інш.), з дадатковым спісам Красненскай гміны Маладзечанскага павета, 1935 год (ЗДАМал, ф. 393, воп. 2, спр. 11, 35 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт, нумар дома і з якога часу жыве там; запісы па-польску. Закрэсленыя ў спісе радкі пазначаны ў калонцы «Выбыў». {N} чалавек з {M} населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+   "en": "Voter lists of polling district No. 11 (Dziublieŭščyna, Alachnovičy, Starynki, Vajteli, Bajary, Kazły, Uša etc.), with a supplementary list, Krasne commune, Mołodeczno county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 11, 35 leaves). For each voter: surname and name, year of birth, occupation, locality, house number and since when resident there; entries in Polish. Lines struck out in the list are marked in the “Left” column. {N} people from {M} localities. Indexed by hand; records are given as in the source."
+  },
+  "srcCode": "ЗГАМол, ф. 393, оп. 2, д. 11",
+  "srcDoc": "Списки избирателей избирательного участка № 11 Красненской гмины (1935), с дополнительным списком",
+  "leaves": "35 лл."
+ },
+ "senders": [
+  {
+   "name": "Анатоль Анисько",
+   "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2"
+  },
+  {
+   "name": "Влади Слав",
+   "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2"
+  }
+ ],
+ "xlsxPlaces": {
+  "*": [
+   "krasnaje",
+   ""
+  ],
+  "=Olechnowicze": [
+   "alachnovicy",
+   ""
+  ],
+  "=Usza": [
+   "usza-radaskovicy",
+   ""
+  ],
+  "=Nowe Pole Usza": [
+   "usza-radaskovicy",
+   ""
+  ],
+  "=Winiówka-Usza": [
+   "usza-radaskovicy",
+   ""
+  ],
+  "=Dziublewszczyzna": [
+   "dziublieuscyna",
+   ""
+  ],
+  "=Kozły": [
+   "kazly-krasnaje",
+   ""
+  ],
+  "=Korsakowicze": [
+   "karsakovicy-krasnaje",
+   ""
+  ],
+  "=Starzynki": [
+   "starynki-krasnaje",
+   ""
+  ],
+  "=Bojary": [
+   "bajary-krasnaje",
+   ""
+  ],
+  "=Leuszowszczyzna": [
+   "lieusauscyna-krasnaje",
+   ""
+  ],
+  "=Wojtele": [
+   "vajteli",
+   ""
+  ],
+  "=Naudziechy": [
+   "naudziechi-krasnaje",
+   ""
+  ],
+  "=Nowosiołki": [
+   "navasiolki-krasnaje",
+   ""
+  ],
+  "=Szaduchy": [
+   "szaduchi-krasnaje",
+   ""
+  ],
+  "=Popowszczyzna": [
+   "papouscyna-krasnaje",
+   ""
+  ],
+  "=Porewicze": [
+   "paravicy-krasnaje",
+   ""
+  ],
+  "=Janowszczyzna": [
+   "janauscyna-krasnaje",
+   ""
+  ],
+  "=Proncewicze": [
+   "proncavicy-krasnaje",
+   ""
+  ],
+  "=Jakubowo": [
+   "jakubava-krasnaje",
+   ""
+  ],
+  "=Gruncinski": [
+   "hruncishki-krasnaje",
+   ""
+  ],
+  "=Rackowszczyzna": [
+   "rackauscyna-krasnaje",
+   ""
+  ],
+  "=Nroki": [
+   "nroki-krasnaje",
+   ""
+  ],
+  "=Mleczkowszczyzna": [
+   "mlieczkauscyna-krasnaje",
+   ""
+  ],
+  "=Piennoje": [
+   "piennaje-krasnaje",
+   ""
+  ],
+  "=Józefowo": [
+   "juzafova-krasnaje",
+   ""
+  ],
+  "=Dyrwany": [
+   "dyrvany-krasnaje",
+   ""
+  ],
+  "=Marjampol": [
+   "marjampal-krasnaje",
+   ""
+  ],
+  "=Barany": [
+   "barany-krasnaje",
+   ""
+  ],
+  "=Krynica": [
+   "krynica-krasnaje",
+   ""
+  ],
+  "=Łatucinki": [
+   "latucinki-krasnaje",
+   ""
+  ],
+  "=Klinek": [
+   "klinki-krasnaje",
+   ""
+  ],
+  "=Dajnowo": [
+   "dajnava-krasnaje",
+   ""
+  ],
+  "=Bobryki": [
+   "babryki-krasnaje",
+   ""
+  ],
+  "=Łachwojniaki": [
+   "lachvajniaki-krasnaje",
+   ""
+  ],
+  "=Wielkie-Pole": [
+   "vialikaje-pole-krasnaje",
+   ""
+  ],
+  "=Dworzec": [
+   "dvarec-krasnaje",
+   ""
+  ],
+  "=Dubrowo": [
+   "dubrova-krasnaje",
+   ""
+  ],
+  "=Zygmuntowo": [
+   "zyhmuntava-krasnaje",
+   ""
+  ],
+  "=Lemnowszczyzna": [
+   "liemnauscyna-krasnaje",
+   ""
+  ],
+  "=Mołodeczno": [
+   "maladziecna",
+   ""
+  ],
+  "=Krasowszczyzna": [
+   "krasauscyna-krasnaje",
+   ""
+  ],
+  "=Plebanja": [
+   "plabian-krasnaje",
+   ""
+  ]
+ },
+ "places": [
+  {
+   "id": "alachnovicy",
+   "ru": "Олехновичи",
+   "be": "Аляхновічы",
+   "keepVolost": true
+  },
+  {
+   "id": "usza-radaskovicy",
+   "ru": "Уша",
+   "be": "Уша",
+   "keepVolost": true
+  },
+  {
+   "id": "dziublieuscyna",
+   "ru": "Дюблевщина",
+   "be": "Дзюблеўшчына",
+   "osm": "243011499",
+   "alt": [
+    "Dziublewszczyzna"
+   ]
+  },
+  {
+   "id": "kazly-krasnaje",
+   "ru": "Козлы",
+   "be": "Казлы",
+   "osm": "243009157",
+   "alt": [
+    "Kozły"
+   ]
+  },
+  {
+   "id": "karsakovicy-krasnaje",
+   "ru": "Корсаковичи",
+   "be": "Карсаковічы",
+   "osm": "243011526",
+   "alt": [
+    "Korsakowicze"
+   ]
+  },
+  {
+   "id": "starynki-krasnaje",
+   "ru": "Старинки",
+   "be": "Старынкі",
+   "osm": "243009172",
+   "alt": [
+    "Starzynki"
+   ]
+  },
+  {
+   "id": "bajary-krasnaje",
+   "ru": "Бояры",
+   "be": "Баяры",
+   "osm": "243009191",
+   "alt": [
+    "Bojary"
+   ]
+  },
+  {
+   "id": "lieusauscyna-krasnaje",
+   "ru": "Леушовщина",
+   "be": "Леўшоўшчына",
+   "osm": "2791484007",
+   "alt": [
+    "Leuszowszczyzna"
+   ]
+  },
+  {
+   "id": "vajteli",
+   "ru": "Войтели",
+   "be": "Вайтэлі",
+   "keepVolost": true
+  },
+  {
+   "id": "naudziechi-krasnaje",
+   "ru": "Новдехи",
+   "be": "Наўдзехі",
+   "osm": "5737791641",
+   "alt": [
+    "Naudziechy"
+   ]
+  },
+  {
+   "id": "navasiolki-krasnaje",
+   "ru": "Новосёлки",
+   "be": "Навасёлкі",
+   "osm": "243011535",
+   "alt": [
+    "Nowosiołki"
+   ],
+   "q": true
+  },
+  {
+   "id": "szaduchi-krasnaje",
+   "ru": "Шадухи",
+   "be": "Шадухі",
+   "alt": [
+    "Szaduchy"
+   ]
+  },
+  {
+   "id": "papouscyna-krasnaje",
+   "ru": "Поповщина",
+   "be": "Папоўшчына",
+   "osm": "243011496",
+   "alt": [
+    "Popowszczyzna"
+   ]
+  },
+  {
+   "id": "paravicy-krasnaje",
+   "ru": "Поровичи",
+   "be": "Паравічы",
+   "osm": "243011493",
+   "alt": [
+    "Porewicze"
+   ],
+   "q": true
+  },
+  {
+   "id": "janauscyna-krasnaje",
+   "ru": "Яновщина",
+   "be": "Янаўшчына",
+   "osm": "5737786201",
+   "kind": "folwark",
+   "alt": [
+    "Janowszczyzna"
+   ]
+  },
+  {
+   "id": "proncavicy-krasnaje",
+   "ru": "Пронцевичи",
+   "be": "Пронцавічы",
+   "osm": "2791484011",
+   "alt": [
+    "Proncewicze"
+   ]
+  },
+  {
+   "id": "jakubava-krasnaje",
+   "ru": "Якубово",
+   "be": "Якубава",
+   "kind": "folwark",
+   "alt": [
+    "Jakubowo"
+   ]
+  },
+  {
+   "id": "hruncishki-krasnaje",
+   "ru": "Грунтишки",
+   "be": "Грунцішкі",
+   "osm": "1434038838",
+   "alt": [
+    "Gruncinski"
+   ],
+   "q": true
+  },
+  {
+   "id": "rackauscyna-krasnaje",
+   "ru": "Рацковщина",
+   "be": "Рацкоўшчына",
+   "kind": "folwark",
+   "alt": [
+    "Rackowszczyzna"
+   ]
+  },
+  {
+   "id": "nroki-krasnaje",
+   "ru": "Нроки",
+   "be": "Нрокі",
+   "kind": "zasc",
+   "alt": [
+    "Nroki"
+   ]
+  },
+  {
+   "id": "mlieczkauscyna-krasnaje",
+   "ru": "Млечковщина",
+   "be": "Млечкаўшчына",
+   "alt": [
+    "Mleczkowszczyzna"
+   ]
+  },
+  {
+   "id": "piennaje-krasnaje",
+   "ru": "Пенное",
+   "be": "Пеннае",
+   "alt": [
+    "Piennoje"
+   ]
+  },
+  {
+   "id": "juzafova-krasnaje",
+   "ru": "Юзефово",
+   "be": "Юзэфава",
+   "kind": "folwark",
+   "alt": [
+    "Józefowo"
+   ]
+  },
+  {
+   "id": "dyrvany-krasnaje",
+   "ru": "Дырваны",
+   "be": "Дырваны",
+   "kind": "zasc",
+   "alt": [
+    "Dyrwany"
+   ]
+  },
+  {
+   "id": "marjampal-krasnaje",
+   "ru": "Марьямполь",
+   "be": "Мар'ямпаль",
+   "kind": "folwark",
+   "alt": [
+    "Marjampol"
+   ]
+  },
+  {
+   "id": "barany-krasnaje",
+   "ru": "Бараны",
+   "be": "Бараны",
+   "kind": "zasc",
+   "alt": [
+    "Barany"
+   ]
+  },
+  {
+   "id": "krynica-krasnaje",
+   "ru": "Криница",
+   "be": "Крыніца",
+   "osm": "5737793067",
+   "kind": "folwark",
+   "alt": [
+    "Krynica"
+   ],
+   "q": true
+  },
+  {
+   "id": "latucinki-krasnaje",
+   "ru": "Латуцинки",
+   "be": "Латуцінкі",
+   "kind": "folwark",
+   "alt": [
+    "Łatucinki"
+   ]
+  },
+  {
+   "id": "klinki-krasnaje",
+   "ru": "Клинки",
+   "be": "Клінкі",
+   "osm": "5737793617",
+   "kind": "folwark",
+   "alt": [
+    "Klinek"
+   ],
+   "q": true
+  },
+  {
+   "id": "dajnava-krasnaje",
+   "ru": "Дайново",
+   "be": "Дайнава",
+   "osm": "13789343069",
+   "kind": "folwark",
+   "alt": [
+    "Dajnowo"
+   ]
+  },
+  {
+   "id": "babryki-krasnaje",
+   "ru": "Бобрики",
+   "be": "Бабрыкі",
+   "kind": "folwark",
+   "alt": [
+    "Bobryki"
+   ]
+  },
+  {
+   "id": "lachvajniaki-krasnaje",
+   "ru": "Лахвойняки",
+   "be": "Лахвайнякі",
+   "kind": "folwark",
+   "alt": [
+    "Łachwojniaki"
+   ]
+  },
+  {
+   "id": "vialikaje-pole-krasnaje",
+   "ru": "Великое Поле",
+   "be": "Вялікае Поле",
+   "kind": "zasc",
+   "alt": [
+    "Wielkie-Pole"
+   ]
+  },
+  {
+   "id": "dvarec-krasnaje",
+   "ru": "Дворец",
+   "be": "Дварэц",
+   "osm": "13789343068",
+   "kind": "folwark",
+   "alt": [
+    "Dworzec"
+   ]
+  },
+  {
+   "id": "dubrova-krasnaje",
+   "ru": "Дуброво",
+   "be": "Дуброва",
+   "kind": "zasc",
+   "alt": [
+    "Dubrowo"
+   ]
+  },
+  {
+   "id": "zyhmuntava-krasnaje",
+   "ru": "Зигмунтово",
+   "be": "Зыгмунтава",
+   "kind": "folwark",
+   "alt": [
+    "Zygmuntowo"
+   ]
+  },
+  {
+   "id": "liemnauscyna-krasnaje",
+   "ru": "Лемновщина",
+   "be": "Лемнаўшчына",
+   "alt": [
+    "Lemnowszczyzna"
+   ]
+  },
+  {
+   "id": "maladziecna",
+   "ru": "Молодечно",
+   "be": "Маладзечна",
+   "osm": "1816928488",
+   "kind": "town",
+   "alt": [
+    "Mołodeczno"
+   ],
+   "noDedich": true,
+   "keepVolost": true
+  },
+  {
+   "id": "krasauscyna-krasnaje",
+   "ru": "Красовщина",
+   "be": "Красоўшчына",
+   "osm": "243011563",
+   "kind": "forest",
+   "alt": [
+    "Krasowszczyzna"
+   ]
+  },
+  {
+   "id": "plabian-krasnaje",
+   "ru": "Плебань",
+   "be": "Плябань",
+   "osm": "243009277",
+   "alt": [
+    "Plebanja"
+   ]
+  },
+  {
+   "id": "krasnaje",
+   "ru": "Красное",
+   "be": "Краснае",
+   "osm": "243009124",
+   "kind": "town",
+   "alt": [
+    "Krasne",
+    "Krasne nad Uszą"
+   ]
+  }
+ ]
+}

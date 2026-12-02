@@ -1,0 +1,150 @@
+{
+ "key": "krs-1935-10",
+ "prefix": "KRS10",
+ "code": "ЗГАМол 393-2-10",
+ "volost": "krasnasielskaja",
+ "sheetTab": "Участок 10",
+ "catTyp": true,
+ "doc": {
+  "title": {
+   "ru": "Список избирателей участка № 10 (Красное)",
+   "be": "Спіс выбаршчыкаў участка № 10 (Краснае)",
+   "en": "Voter list of polling district No. 10 (Krasnaje)"
+  },
+  "subtitle": {
+   "ru": "Красненская гмина · Молодечненский повет",
+   "be": "Красненская гміна · Маладзечанскі павет",
+   "en": "Krasne commune · Mołodeczno county"
+  },
+  "description": {
+   "ru": "Списки избирателей избирательного участка № 10 — местечко Красное и соседние деревни Красненской гмины Молодечненского повета, 1935 год (ЗГАМол, ф. 393, оп. 2, д. 10, 36 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт, номер дома и с какого времени живёт там; записи по-польски. Зачёркнутые в списке строки отмечены в колонке «Выбыл». {N} человек из {M} населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
+   "be": "Спісы выбаршчыкаў выбарчага ўчастка № 10 — мястэчка Краснае і суседнія вёскі Красненскай гміны Маладзечанскага павета, 1935 год (ЗДАМал, ф. 393, воп. 2, спр. 10, 36 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт, нумар дома і з якога часу жыве там; запісы па-польску. Закрэсленыя ў спісе радкі пазначаны ў калонцы «Выбыў». {N} чалавек з {M} населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+   "en": "Voter lists of polling district No. 10 — the town of Krasnaje and nearby villages, Krasne commune, Mołodeczno county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 10, 36 leaves). For each voter: surname and name, year of birth, occupation, locality, house number and since when resident there; entries in Polish. Lines struck out in the list are marked in the “Left” column. {N} people from {M} localities. Indexed by hand; records are given as in the source."
+  },
+  "srcCode": "ЗГАМол, ф. 393, оп. 2, д. 10",
+  "srcDoc": "Списки избирателей избирательного участка № 10, м. Красное Красненской гмины (1935)",
+  "leaves": "36 лл."
+ },
+ "senders": [
+  {
+   "name": "Анатоль Анисько",
+   "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2"
+  },
+  {
+   "name": "Влади Слав",
+   "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2"
+  }
+ ],
+ "xlsxPlaces": {
+  "*": [
+   "krasnaje",
+   ""
+  ],
+  "=Łosie": [
+   "losi-krasnaje",
+   ""
+  ],
+  "=Kościuszki": [
+   "kasciuski-krasnaje",
+   ""
+  ],
+  "=Plebanja": [
+   "plabian-krasnaje",
+   ""
+  ],
+  "koszarka kolejowa Plebanja, koszarka kolejowa": [
+   "plabian-krasnaje",
+   ""
+  ],
+  "=Usza, stacja kolejowa": [
+   "usza-radaskovicy",
+   ""
+  ],
+  "=Babinka": [
+   "babinka-krasnaje",
+   ""
+  ],
+  "=Dworzec": [
+   "dvarec-krasnaje",
+   ""
+  ],
+  "=Worsowszczyzna": [
+   "varsauscyna-krasnaje",
+   ""
+  ]
+ },
+ "places": [
+  {
+   "id": "losi-krasnaje",
+   "ru": "Лоси",
+   "be": "Лосі",
+   "osm": "243009137",
+   "alt": [
+    "Łosie"
+   ]
+  },
+  {
+   "id": "kasciuski-krasnaje",
+   "ru": "Костюшки",
+   "be": "Касцюшкі",
+   "osm": "243009111",
+   "alt": [
+    "Kościuszki"
+   ]
+  },
+  {
+   "id": "plabian-krasnaje",
+   "ru": "Плебань",
+   "be": "Плябань",
+   "osm": "243009277",
+   "alt": [
+    "Plebanja"
+   ]
+  },
+  {
+   "id": "usza-radaskovicy",
+   "ru": "Уша",
+   "be": "Уша",
+   "keepVolost": true
+  },
+  {
+   "id": "babinka-krasnaje",
+   "ru": "Бабинка",
+   "be": "Бабінка",
+   "kind": "osada",
+   "alt": [
+    "Babinka"
+   ]
+  },
+  {
+   "id": "dvarec-krasnaje",
+   "ru": "Дворец",
+   "be": "Дварэц",
+   "osm": "13789343068",
+   "kind": "folwark",
+   "alt": [
+    "Dworzec"
+   ]
+  },
+  {
+   "id": "varsauscyna-krasnaje",
+   "ru": "Ворсовщина",
+   "be": "Ворсаўшчына",
+   "kind": "zasc",
+   "alt": [
+    "Worsowszczyzna"
+   ]
+  },
+  {
+   "id": "krasnaje",
+   "ru": "Красное",
+   "be": "Краснае",
+   "osm": "243009124",
+   "kind": "town",
+   "alt": [
+    "Krasne",
+    "Krasne nad Uszą"
+   ]
+  }
+ ]
+}
