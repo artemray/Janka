@@ -17,7 +17,7 @@
   let vills = [];
   try { vills = await loadJSON('data/villages.json'); } catch (e) {}
   const V = Object.fromEntries(vills.map((x) => [x.id, x]));
-  const kind = { revision: L3('ревизская сказка', 'рэвізская казка', 'revision list'), inventory: L3('инвентарь', 'інвентар', 'inventory'), conv: L3('дело о переходе', 'справа аб пераходзе', 'conversion file'), list: L3('список', 'спіс', 'list') }[d.type] || '';
+  const kind = d.kindWord ? pick(d.kindWord) : { revision: L3('ревизская сказка', 'рэвізская казка', 'revision list'), inventory: L3('инвентарь', 'інвентар', 'inventory'), conv: L3('дело о переходе', 'справа аб пераходзе', 'conversion file'), list: L3('список', 'спіс', 'list') }[d.type] || '';
   const title = `${pick(d.title)}${d.year ? ' · ' + d.year : ''}`;
   document.title = `${title} — Янка | Janka`;
   const doc = '<svg class="vh" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z M14 3v4h4 M9 12h6 M9 16h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';

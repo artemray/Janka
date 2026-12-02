@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""Единая загрузка присланных документов (02.12.2026): тред запускает скрипт и не читает строки файла в контекст.
+
+  python3 tools/zagruzka.py vnesti ФАЙЛ.xlsx --vid ВИД --sender "Имя на сайте" --uid UID [--sex f] [--ai] [--delo "шифр"] ...
+      ВИД и что ещё нужно:
+        metriki     церковные: метрические книги (листы крещений/браков/погребений узнаются по названиям) --prihod <храм> [--razdel]
+        obyski      церковные: брачные обыски                                                           --prihod <храм>
+        prihozhane  церковные: списки прихожан, исповедные ведомости                                    --prihod <храм> --god ГОД
+        rs          ревизская сказка (шаблон РС)                                                         --cfg tools/rs/<key>.json
+        inv         инвентарь по шаблону РС                                                              --cfg tools/rs/<key>.json
+        perepis     другая перепись по шаблону РС                                                        --cfg tools/rs/<key>.json
+        sd1926      список домохозяев 1926                                                               --mesto <id> --as "Как в документе"
+        sx1925      список хозяйств 1925                                                                 --mesto <id> --as "Как в документе"
+      Пишет запасную копию, места и описание документа, считает гроши (вручную 1 за 3 уникальные строки, --ai 1 за 10),
+      собирает .xlsx для Google-таблицы и /tmp/zagruzka/<ключ>.json: строки для листов «Операции» и «Вести»,
+      места для дедичества, папку на Диске и что делать с таблицей. Печатает 3–6 строк.
+  python3 tools/zagruzka.py tablica КЛЮЧ ID   — прописать id новой Google-таблицы документу (без «local»)
+  python3 tools/zagruzka.py vypusk            — перед выкладкой: новая версия ?v= и var V во всех HTML, version.txt,
+                                                tools/added.py (страницы документов, поиск) и tools/vnesli.py
+Порядок шагов треда — в памятке dokumenty/pamjatka.md (и docs/pamjatka.md в репозитории)."""
+import argparse, csv, datetime, glob, json, os, re, subprocess, sys
+import openpyxl
+
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+P = lambda *a: os.path.join(R, *a)
+T = lambda *a: os.path.join(R, 'tools', *a)
+PY = sys.executable
+
+
+def run(cmd):
+    r = subprocess.run(cmd, capture_output=True, text=True, cwd=R)
+    if r.returncode: sys.exit((r.stdout[-1500:] + r.stderr[-1500:]).strip())
+    return r.stdout
+
+
+def find_doc(key):
+    for f in sorted(glob.glob(P('data/villages/*.json'))):
+        j = json.load(open(f, encoding='utf-8'))
+        for d in j.get('docs', []):
+            if d['key'] == key: return j, d
+    return None, None
+
+
+def google_xlsx(key, out):
+    """Новая Google-таблица документа места в формате сайта — из запасной копии (все ячейки — текст)."""
+    v, d = find_doc(key)
+    if not d: sys.exit(f'нет документа {key} в data/villages/*.json')
+    wb = openpyxl.Workbook(); ws = wb.active; ws.title = 'Как пользоваться'
+    rec = str(d.get('year')) if d.get('sheetByYear') else 'Жители'
+    for line in [f"{d['title']['ru']} · {d.get('year', '')} — индекс для сайта «Янка | Janka»",
+                 'Эта таблица — главная копия данных сайта. Что исправлено здесь, через несколько минут появляется на сайте.', '',
+                 'Листы', f'{rec} — записи, как в источнике. Колонку ID не менять: по ней правки от посетителей находят нужную строку. «(?)» — неуверенное чтение.',
+                 'Проверено — после сверки записи со сканом поставьте «да».', 'Находки — интересные записи и факты. «Показывать»: да / нет.',
+                 'Описание — подзаголовок и описание документа на трёх языках.', 'Источники — архивное дело (одно дело — одна строка), годы, листы, ссылка на сканы.', '',
+                 'Правила', 'Не переименовывать листы и не менять заголовки колонок — сайт читает их по названиям.']:
+        ws.append([line])
+    sheets = [(rec, d['csv']['zhiteli'])] + [(n, d['csv'][k]) for k, n in (('itogi', 'Итоги'), ('familii', 'Фамилии'), ('dvory', 'Дворы'), ('mesta', 'Места')) if d['csv'].get(k)]
+    for name, path in sheets:
+        w = wb.create_sheet(name[:31]); rows = list(csv.reader(open(P(path), encoding='utf-8')))
+        for r in rows: w.append(r)
+    w = wb.create_sheet('Находки'); w.append(['ID', 'Показывать', 'Вид', 'Дата', 'Источник', 'Ярлык RU', 'Ярлык BE', 'Ярлык EN', 'Текст RU', 'Текст BE', 'Текст EN', 'Полный текст RU', 'Полный текст BE', 'Полный текст EN'])
+    w = wb.create_sheet('Описание'); w.append(['Поле', 'RU', 'BE', 'EN'])
+    for k, n in (('subtitle', 'Подзаголовок'), ('description', 'Описание')):
+        if d.get(k): w.append([n, d[k].get('ru', ''), d[k].get('be', ''), d[k].get('en', '')])
+    w = wb.create_sheet('Источники'); w.append(['Архив, шифр', 'Документ', 'Годы', 'Листы / кадры', 'Записей в индексе', 'Сканы онлайн'])
+    for s in d.get('sources', []): w.append([s.get('code', ''), s.get('doc', ''), s.get('years', ''), s.get('leaves', ''), s.get('records', ''), s.get('link', '')])
+    for w in wb.worksheets:
+        for row in w.iter_rows():
+            for c in row: c.number_format = '@'
+    os.makedirs(out, exist_ok=True)
+    import unicodedata
+    en = (v.get('name', {}).get('en') or v['id']).replace('ł', 'l').replace('Ł', 'L')
+    name = re.sub(r'[^A-Za-z0-9-]+', '-', unicodedata.normalize('NFKD', en).encode('ascii', 'ignore').decode()).strip('-') + f"-{d.get('year', '')}-dlya-Google"
+    xp = os.path.join(out, name + '.xlsx'); wb.save(xp)
+    reg = (v.get('region') or {}).get('ru', '')
+    return xp, name, reg
+
+
+def vnesti(a):
+    os.makedirs(a.out, exist_ok=True)
+    common = ['--sender', a.sender, '--sex', a.sex] + (['--uid', a.uid] if a.uid else [])
+    if a.vid in ('metriki', 'obyski', 'prihozhane'):
+        if not a.prihod: sys.exit('нужен --prihod <храм>')
+        cmd = [PY, T('cerkov_import.py'), a.file, '--prihod', a.prihod, '--vid', a.vid, '--out', a.out] + common
+        for k in ('razdel', 'god', 'delo', 'link', 'list'):
+            if getattr(a, k): cmd += ['--' + k, getattr(a, k)]
+        for x in a.map: cmd += ['--map', x]
+        for x in a.skip: cmd += ['--skip', x]
+        if a.ai: cmd += ['--ai']
+        if a.start: cmd += ['--start', str(a.start)]
+        o = run(cmd).strip().split('\n'); info = json.loads(o[-1]); colmap = o[0]
+        info['google'] = {'mode': 'append', 'sheet': info['sheet'], 'xlsx': info['xlsx'], 'tabs': info.pop('append')}
+        dedich = []
+    elif a.vid in ('rs', 'inv', 'perepis'):
+        if not a.cfg: sys.exit('нужен --cfg tools/rs/<key>.json (места «как в документе» → места сайта)')
+        o = run([PY, T('rs_import.py'), a.file, a.cfg, '--vid', a.vid] + common + (['--list', a.list] if a.list else []) + (['--ai'] if a.ai else []))
+        m = re.search(r'^(\S+): (\d+) строк.*уникальных строк файла (\d+)', o, re.M)
+        key, n, u = m.group(1), int(m.group(2)), int(m.group(3))
+        dedich = (re.search(r'^дедичество: (.*)$', o, re.M).group(1) or '').split(', ')
+        colmap = ''
+        info = {'key': key, 'rows': n, 'uniq': u, 'place': dedich[0] if dedich and dedich[0] else '', 'what': {'rs': 'ревизская сказка', 'inv': 'инвентарь', 'perepis': 'перепись'}[a.vid]}
+    elif a.vid in ('sd1926', 'sx1925'):
+        if not (a.mesto and a.as_): sys.exit('нужны --mesto <id> и --as "Как в документе"')
+        cmd = [PY, T('spisok1926.py'), a.file, '--mesto', a.mesto, '--as', a.as_, '--form', a.vid[2:]] + common + (['--delo', a.delo] if a.delo else []) + (['--list', a.list] if a.list else [])
+        o = run(cmd); m = re.search(r'^(\S+): (\d+) хозяйств, (\d+) человек', o, re.M)
+        key, n = m.group(1), int(m.group(2)); dedich = ['v:' + a.mesto]; colmap = ''
+        info = {'key': key, 'rows': n, 'uniq': n, 'place': 'v:' + a.mesto, 'what': 'список хозяйств 1925' if a.vid == 'sx1925' else 'список домохозяев 1926'}
+    else: sys.exit('неизвестный --vid')
+    if a.vid not in ('metriki', 'obyski', 'prihozhane'):
+        xp, name, reg = google_xlsx(info['key'], a.out)
+        parts = [x.strip() for x in reg.split(',') if x.strip()]
+        info['google'] = {'mode': 'new', 'xlsx': xp, 'title': name, 'folder': parts,
+                          'hint': 'папка волости (последняя существующая из списка: губерния → уезд → волость); нет волости — папка губернии'}
+    rate = 10 if a.ai else 3
+    coins = info['uniq'] // rate
+    today = datetime.date.today().isoformat()
+    why = f"{info['what']} ({'ИИ' if a.ai else 'вручную'}): {info['uniq']} уникальных строк, 1 за {rate}"
+    info.update({'coins': coins, 'rate': rate,
+                 'operacii': [today, a.uid, a.sender, coins, why, '', info.get('place', '')],
+                 'dedich': [x for x in dedich if x],
+                 'vesti': [today, 'land', a.uid, ','.join(x for x in dedich if x), '', '', '', ''] if [x for x in dedich if x] else None})
+    jp = os.path.join(a.out, info['key'] + '.json')
+    json.dump(info, open(jp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(f"{info['key']}: {info['rows']} строк ({info['uniq']} уникальных) → {coins} грошей (1 за {rate})")
+    if colmap: print(colmap)
+    g = info['google']
+    print('Google: ' + (f"дописать в таблицу {g['sheet']} листы " + ', '.join(f"{t['sheet']} +{t['rows']} (с {t['first_id']}{', новый лист' if t['newSheet'] else ''})" for t in g['tabs']) if g['mode'] == 'append'
+                        else f"новая таблица «{g['title']}» в папку {' / '.join(g['folder']) or 'губернии'}") + f" — файл {g['xlsx']}")
+    if info['dedich']: print('дедичество (если места свободны): ' + ', '.join(info['dedich']))
+    print('строки для «Операций» и «Вестей»: ' + jp)
+
+
+def tablica(a):
+    n = 0
+    for f in sorted(glob.glob(P('data/villages/*.json'))):
+        s = open(f, encoding='utf-8').read(); j = json.loads(s); ch = False
+        for d in j.get('docs', []):
+            if d['key'] == a.key: d['sheet'] = a.id; d.pop('local', None); ch = True; n += 1
+        if ch: open(f, 'w', encoding='utf-8').write(json.dumps(j, ensure_ascii=False, indent=1) + ('\n' if s.endswith('\n') else ''))
+    pj = P('data/parishes', a.key + '.json')
+    if not n and os.path.exists(pj):
+        s = open(pj, encoding='utf-8').read(); j = json.loads(s); j['sheet'] = a.id; n = 1
+        open(pj, 'w', encoding='utf-8').write(json.dumps(j, ensure_ascii=False, indent=1) + ('\n' if s.endswith('\n') else ''))
+    print(f'{a.key}: таблица {a.id} прописана в {n} местах' if n else f'документ {a.key} не найден')
+
+
+def vypusk(a):
+    old = open(P('version.txt'), encoding='utf-8').read().strip()
+    day = datetime.date.today().strftime('%Y%m%d')
+    if old.startswith(day):
+        suf = old[len(day):] or ''
+        nxt = (suf[:-1] + chr(ord(suf[-1]) + 1)) if suf and suf[-1] < 'z' else suf + 'a'
+        new = day + nxt
+    else: new = day + 'a'
+    n = 0
+    for f in glob.glob(P('*.html')):
+        s = open(f, encoding='utf-8').read(); t = re.sub(r'\?v=\d{8}[a-z]*', '?v=' + new, s); t = re.sub(r"var V='[^']*'", f"var V='{new}'", t)
+        if t != s: open(f, 'w', encoding='utf-8').write(t); n += 1
+    open(P('version.txt'), 'w', encoding='utf-8').write(new + '\n')
+    o = run([PY, T('added.py')]); run([PY, T('vnesli.py')])
+    warn = [l for l in o.split('\n') if 'ВНИМАНИЕ' in l]
+    print(f'версия {old} → {new} ({n} HTML); added.py, dokumenty, поиск, vnesli — готово' + ('; ' + ' '.join(warn) if warn else ''))
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sp = ap.add_subparsers(dest='cmd', required=True)
+    v = sp.add_parser('vnesti'); v.add_argument('file'); v.add_argument('--vid', required=True, choices=['metriki', 'obyski', 'prihozhane', 'rs', 'inv', 'perepis', 'sd1926', 'sx1925'])
+    v.add_argument('--sender', required=True); v.add_argument('--uid', default=''); v.add_argument('--sex', default='m', choices=['m', 'f'])
+    v.add_argument('--ai', action='store_true', help='ИИ-индексация: 1 грош за 10 строк, без «Проверено»')
+    v.add_argument('--prihod', default=''); v.add_argument('--razdel', default=''); v.add_argument('--god', default='')
+    v.add_argument('--cfg', default=''); v.add_argument('--mesto', default=''); v.add_argument('--as', dest='as_', default='')
+    v.add_argument('--delo', default=''); v.add_argument('--link', default=''); v.add_argument('--list', default='')
+    v.add_argument('--map', action='append', default=[]); v.add_argument('--skip', action='append', default=[]); v.add_argument('--start', type=int, default=0)
+    v.add_argument('--out', default='/tmp/zagruzka')
+    t = sp.add_parser('tablica'); t.add_argument('key'); t.add_argument('id')
+    sp.add_parser('vypusk')
+    a = ap.parse_args()
+    {'vnesti': vnesti, 'tablica': tablica, 'vypusk': vypusk}[a.cmd](a)
+
+
+if __name__ == '__main__':
+    main()
