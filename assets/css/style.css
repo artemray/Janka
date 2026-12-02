@@ -1121,6 +1121,7 @@ b.hit { font-weight: 700; color: var(--ink); }
 .p-tag { font-weight: 400; font-size: .85em; color: var(--muted); white-space: nowrap; }
 .r-top-it small.p-tag { display: inline; text-transform: none; letter-spacing: 0; font-size: 12px; }
 .tag-dd .p-tag { font-weight: 600; color: inherit; font-size: 1em; }
+.tag-form[hidden] { display: none; }
 .tag-form { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 6px; }
 .tag-form input { width: 14em; max-width: 100%; }
 .tag-form .tag-at { color: var(--muted); }

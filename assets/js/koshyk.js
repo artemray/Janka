@@ -406,9 +406,9 @@ function fillTag(m) {
   tagM = m; const slot = document.getElementById('tag-slot'); if (!slot || !m || !m.tag) return;
   slot.hidden = false; if (slot.previousElementSibling) slot.previousElementSibling.hidden = false;
   slot.innerHTML = `<b class="p-tag tip" tabindex="0" data-tip="${esc(TG.tip)}">@${esc(m.tag)}</b>${m.tagChanged ? '' : ` <button type="button" class="linkbtn" data-tag-ch>${esc(TG.change)}</button>`}
-    <form class="tag-form" hidden><span class="tag-at">@</span><input name="tag" maxlength="31" autocomplete="off" spellcheck="false" value="${esc(m.tag)}" required>
+    ${m.tagChanged ? '' : `<form class="tag-form" hidden><span class="tag-at">@</span><input name="tag" maxlength="31" autocomplete="off" spellcheck="false" value="${esc(m.tag)}" required>
       <button type="submit" class="btn-line">${esc(TG.save)}</button><button type="button" class="linkbtn" data-tag-no>${esc(TG.cancel)}</button>
-      <small class="mem-none">${esc(TG.rule)}</small><small class="tag-msg" role="status"></small></form>`;
+      <small class="mem-none">${esc(TG.rule)}</small><small class="tag-msg" role="status"></small></form>`}`;   /* тег уже сменён — формы нет */
   const tb = slot.querySelector('[data-tag-ch]'), tf = slot.querySelector('.tag-form');
   if (!tb) return;
   tb.onclick = () => { tf.hidden = false; tb.hidden = true; tf.tag.focus(); tf.tag.select(); };
