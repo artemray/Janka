@@ -371,7 +371,7 @@
     const delo = cv ? (cur.key || '').replace(/@.*$/, '').replace(/^per-/, '') : '';
     const fxSheet = cur.sheetByYear ? String(cur.filter.year || cur.year) : cv ? delo : 'Жители';
     const fxId = cur.sheet || (cv ? (delo === '1781-16-340' ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
-    $('tbody').innerHTML = list.slice(from, from + size).map((r) => withFix(rowHTML(r), r.row, fxSheet, fxId)).join('') || `<tr><td colspan="${cols.length}" class="empty">${esc(t('notFound'))}</td></tr>`;
+    $('tbody').innerHTML = list.slice(from, from + size).map((r) => withFix(rowHTML(r), r.row, fxSheet, fxId, !!(cur.local || !cur.sheet))).join('') || `<tr><td colspan="${cols.length}" class="empty">${esc(t('notFound'))}</td></tr>`;
     function rowHTML(r) {
       const key = r.cat + '|' + r.hh, first = key !== prev; prev = key;
       const sx = r.sex === 'М' ? L3('м', 'м', 'm') : r.sex === 'Ж' ? L3('ж', 'ж', 'f') : '';

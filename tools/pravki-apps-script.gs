@@ -86,7 +86,9 @@ function addEdit(d, u) {
   const ch = (Array.isArray(d.changes) ? d.changes : []).slice(0, 30);
   const comment = s(d.comment, 2000);
   if ((!trusted && comment.length < 5) || !s(d.recId, 60)) return { ok: false, err: 'data' };
-  const page = s(d.page, 300).replace(/#.*$/, '') + (doc && !docOf(d.page) ? '#doc=' + encodeURIComponent(doc) : '');
+  /* #doc= — документ правки (если адрес страницы его не называет); over=1 — сайт показывает запись по запасной копии, внесённое значение ложится поверх неё */
+  const over = !!d.over, tags = [doc && !docOf(s(d.page, 300).replace(/#.*$/, '')) ? 'doc=' + encodeURIComponent(doc) : '', over ? 'over=1' : ''].filter(String);
+  const page = s(d.page, 300).replace(/#.*$/, '') + (tags.length ? '#' + tags.join('&') : '');
   const base = [new Date(), 'новая', page, s(d.recId, 60), s(d.sheet, 100), s(d.sheetId, 100)];
   const ok_ = recChecked(d.sheetId, d.sheet, d.recId) ? 'да' : '';   /* запись уже сверена (✓) — колонка P «Сверена» */
   const who_ = d.anon ? '' : s(u.displayName || d.name, 80);
@@ -95,7 +97,7 @@ function addEdit(d, u) {
     const r = base.concat([s(c.col, 100), s(c.old, 1000), s(c.new, 1000)], [comment, who_, u.localId, s(d.lang, 5), '', ok_]);
     if (trusted && c.col) {
       const res = applyEdit(d.sheetId, d.sheet, d.recId, c.col, c.old, c.new);
-      if (res === true) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + rank(u.localId) + ')'; applied++; }
+      if (res === true) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + rank(u.localId) + ')' + (over ? '; ' + OVER : ''); applied++; }
       else if (NOTABLE.test(String(res))) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + rank(u.localId) + '); ' + OVER; applied++; }
       else r[13] = 'не внесено сразу: ' + res;
     }
@@ -672,7 +674,7 @@ function review(d, u) {
       for (const i of open_) {
         const r = v[i]; if (!String(r[6]).trim()) continue;
         const k = rowKey(r), val = k in vals ? s(vals[k], 1000) : !d.group && d.value != null ? s(d.value, 1000) : String(r[8]);
-        const res = applyEdit(r[5], r[4], r[3], r[6], r[7], val), over = res !== true && NOTABLE.test(String(res));
+        const res = applyEdit(r[5], r[4], r[3], r[6], r[7], val), over = (res !== true && NOTABLE.test(String(res))) || (res === true && /[#&]over=1/.test(String(r[2])));
         if (res !== true && !over) return { ok: false, err: 'apply', msg: String(r[6]) + ': ' + res };   // уже внесённые поля при повторе совпадут («уже стоит»)
         put[i] = val; notes[i] = 'принято: ' + nm + ', ' + day + (val !== String(r[8]) ? '; внесено «' + val + '»' : '') + (over ? '; ' + OVER : '') + (why ? '; ' + why : '');
       }

@@ -128,7 +128,7 @@ function openDialog(i) {
     if (!changes.length && why.length < 10) { msg.textContent = S.none; return; }
     if (!role && why.length < 5) { msg.textContent = S.whyShort; f.why.focus(); return; }
     lastWhy = why; lastAnon = f.anon.checked;
-    send({ target: targetId(), doc: window.JankaDoc || '', page: location.href.slice(0, 300), title: title.slice(0, 150), recId: String(row.ID), sheet: rec.sheet || '', sheetId: rec.sheetId ? `https://docs.google.com/spreadsheets/d/${rec.sheetId}/edit` : '',
+    send({ target: targetId(), doc: window.JankaDoc || '', over: rec.over ? 1 : 0, page: location.href.slice(0, 300), title: title.slice(0, 150), recId: String(row.ID), sheet: rec.sheet || '', sheetId: rec.sheetId ? `https://docs.google.com/spreadsheets/d/${rec.sheetId}/edit` : '',
       changes, comment: why, anon: f.anon.checked, name: u.displayName || '', lang: LANG }, String(row.ID), log,
       () => changes.forEach((c) => { row[c.col] = c.new; }));
     sentN = sentN || 1;

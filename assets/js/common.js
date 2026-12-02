@@ -339,13 +339,13 @@ function srcRows(list, sheetId, tag) {
     const row = { ID: 'ИСТ-' + (tag ? tag + '-' : '') + (i + 1) };
     Object.keys(SRC_COLS).forEach((k) => { row[SRC_COLS[k]] = x[k] || ''; });
     fixApply([row]);
-    const y = Object.assign({}, x, { sheetId: sheetId || '', row });
+    const y = Object.assign({}, x, { sheetId: sheetId || '', row, over: true });
     Object.keys(SRC_COLS).forEach((k) => { y[k] = row[SRC_COLS[k]]; });
     if (y.link && !/^https?:/.test(y.link)) y.link = '';
     return y;
   });
 }
-const srcFix = (html, x) => (x.row ? withFix(html, x.row, 'Источники', x.sheetId || '') : html);
+const srcFix = (html, x) => (x.row ? withFix(html, x.row, 'Источники', x.sheetId || '', !!x.over) : html);
 /* «Лист» со ссылкой на скан (Поляны: «арк. 444; https://familysearch…»): ссылка — коротким «скан ↗» */
 function leafHtml(s) {
   return esc(s || '').replace(/https?:\/\/\S+?(?=;\s|\s|;?$)/g, (u) => `<a href="${u.replace(/&amp;/g, '&').replace(/"/g, '%22')}" target="_blank" rel="noopener" style="color:var(--teal)">${LANG === 'en' ? 'scan' : LANG === 'be' ? 'скан' : 'скан'} ↗</a>`);
@@ -425,9 +425,9 @@ const riteBadge = (rite, size) => `<span class="badge" style="width:${size}px;he
 /* «Предложить правку»: кнопка ✎ в последней ячейке строки записи (pravki.js открывает форму).
    Запись не меняется: предложение уходит на проверку составителю, он сам вносит правку в таблицу. */
 const JankaRecs = window.JankaRecs = window.JankaRecs || { list: [] };
-function fixBtn(row, sheet, sheetId) {
+function fixBtn(row, sheet, sheetId, over) {
   if (!row || !row.ID) return '';
-  const i = JankaRecs.list.push({ row, sheet, sheetId }) - 1;
+  const i = JankaRecs.list.push({ row, sheet, sheetId, over: !!over }) - 1;
   const tt = LANG === 'en' ? 'Suggest a correction' : LANG === 'be' ? 'Прапанаваць праўку' : 'Предложить правку';
   return `${okMark(row)}<button type="button" class="fix" data-fix="${i}" title="${esc(tt)}" aria-label="${esc(tt)}">✎</button>`;
 }
@@ -477,7 +477,8 @@ const fixReady = () => Promise.race([OKP, new Promise((r) => setTimeout(r, 2000)
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => setTimeout(go, 300)); else setTimeout(go, 300);
 })();
-function withFix(html, row, sheet, sheetId) { return html.replace(/<\/td><\/tr>$/, fixBtn(row, sheet, sheetId) + '</td></tr>'); }
+/* over — сайт показывает эту запись по запасной копии (документ без таблицы или local): внесённая правка ложится поверх неё */
+function withFix(html, row, sheet, sheetId, over) { return html.replace(/<\/td><\/tr>$/, fixBtn(row, sheet, sheetId, over) + '</td></tr>'); }
 
 /* сословия аккаунтов (решения автора 28–29.11): великий князь — составитель; староста — держит уезд; шляхтич — дедич
    деревень и храмов; крестьянин — все остальные (правки на проверку) */
@@ -575,6 +576,7 @@ function holds(m, target, U) {
   if (!HOLDERS.includes(m.rank)) return false;
   if (l.includes(target)) return true;
   if (!U) return false;
-  if (m.rank === 'староста' && U.m[target] && l.includes('u:' + U.m[target])) return true;
+  const uz = U.m[target] || ((U.w || {})[(U.mw || {})[target]] || {}).uezd;   /* уезд — из справочника или по волости (новые деревни), как на сервере */
+  if (m.rank === 'староста' && uz && l.includes('u:' + uz)) return true;
   return (m.rank === 'державца' || m.rank === 'староста') && !!(U.mw || {})[target] && l.includes('w:' + U.mw[target]);
 }
