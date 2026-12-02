@@ -122,5 +122,13 @@ for f in glob.glob(os.path.join(OUT, '*.json')):
     if os.path.basename(f)[:-5] not in docs: os.remove(f)
 index.sort(key=lambda x: (str(x.get('year')), x['id']))
 json.dump(index, open(P('data/dokumenty.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# счётчик записей на главной (решение 02.12.2026): метрики и списки прихожан храмов + все строки документов (с местом и без);
+# пересчитывается при каждом выпуске (zagruzka.py vypusk → added.py → dokumenty.py)
+_pl = json.load(open(P('data/places.json'), encoding='utf-8'))
+_met = sum(sum((p.get('stats') or {}).values()) for p in _pl)
+_pri = sum(l.get('people') or 0 for p in _pl for l in ([p['listStats']] if isinstance(p.get('listStats'), dict) else (p.get('listStats') or [])))
+_doc = sum(x['n'] for x in index)
+json.dump({'total': _met + _pri + _doc, 'metriki': _met, 'prihozhane': _pri, 'dokumenty': _doc}, open(P('data/schetchik.json'), 'w', encoding='utf-8'))
+print('счётчик записей:', _met + _pri + _doc)
 c = collections.Counter(x['type'] for x in index)
 print('dokumenty:', len(index), dict(c), '· с пропусками листов:', sum(1 for x in index if x['gaps']))
