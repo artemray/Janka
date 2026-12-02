@@ -23,6 +23,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument('xlsx'); ap.add_argument('--mesto', required=True); ap.add_argument('--as', dest='as_', required=True)
 ap.add_argument('--delo', required=True); ap.add_argument('--sender', required=True); ap.add_argument('--uid', default='')
 ap.add_argument('--sex', default='m'); ap.add_argument('--list', default='')
+ap.add_argument('--sheet', default='')   # id Google-таблицы списка в папке волости на Диске (правило 02.12.2026); без него — только запасная копия
 a = ap.parse_args()
 
 vf = P('data/villages', a.mesto + '.json')
@@ -68,7 +69,7 @@ v = json.load(open(vf, encoding='utf-8'))
 people = sum(int(x) for r in out for x in re.findall(r'всего (\d+)', r['Семья и прочее']))
 n = len(out)
 doc = {
-    'key': KEY, 'type': 'list', 'kind': 'list', 'sheet': '', 'local': True,
+    'key': KEY, 'type': 'list', 'kind': 'list', 'sheet': a.sheet, **({} if a.sheet else {'local': True}),
     'tab': {'ru': 'Домохозяева', 'be': 'Гаспадары', 'en': 'Householders'},
     'tabShort': {'ru': 'дом.', 'be': 'гасп.', 'en': 'hh.'},
     'title': {'ru': 'Список домохозяев (перепись 1926)', 'be': 'Спіс гаспадароў (перапіс 1926)', 'en': 'List of householders (1926 census)'},
