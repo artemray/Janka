@@ -1,0 +1,23 @@
+{
+ "id": "sarocyna",
+ "name": {
+  "ru": "Сорочино",
+  "be": "Сарочына",
+  "en": "Saročyna"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Сорочино Сарочына Saročyna",
+ "docs": [],
+ "lat": 55.033441,
+ "lng": 26.879996,
+ "region": {
+  "ru": "Маньковичская волость, Вилейский уезд, Виленская губерния",
+  "be": "Манькавіцкая воласць, Вілейскі павет, Віленская губерня",
+  "en": "Mańkavickaja volost, Vilejski district, Vilna governorate"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "mauchanki",
+ "name": {
+  "ru": "Молчанки",
+  "be": "Маўчанкі",
+  "en": "Maŭčanki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Молчанки Маўчанкі Maŭčanki",
+ "docs": [],
+ "lat": 54.985453,
+ "lng": 26.842851,
+ "region": {
+  "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+  "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+  "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+ }
+}

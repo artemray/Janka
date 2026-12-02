@@ -137,7 +137,7 @@ for pid, p in places_used.items():
     o = osm.get(p.get('osm', ''))
     lat, lng = (round(float(o['lat']), 6), round(float(o['lon']), 6)) if o else (None, None)
     name = {'ru': p['ru'], 'be': p['be'], 'en': latBe(p['be'])}
-    alt = ' '.join(dict.fromkeys([p['ru'], p['be'], name['en']] + [re.sub(r'^(Имение|Имения|Менчененты|Сутоки|Кононово,)\s+', '', s) for s in p['as'] if s and '*' not in s and s not in ('х',) and 'Причисл' not in s]))
+    alt = ' '.join(dict.fromkeys([p['ru'], p['be'], name['en']] + [re.sub(r'^(Имение|Имения|Менчененты|Сутоки|Кононово,)\s+', '', s) for s in p['as'] if s and '*' not in s and s not in ('х',) and 'Причисл' not in s] + p.get('alt', [])))
     rs = [x for x in out if x['Населённый пункт'] == p['ru']]
     rev = {'key': DK, 'year': YEAR, 'kind': 'rev', 'state': 'indexed', 'n': len(rs), 'households': len({x['Двор'] for x in rs if x['Двор']}),
            'm': sum(1 for x in rs if x['Пол'] == 'М'), 'f': sum(1 for x in rs if x['Пол'] == 'Ж')}

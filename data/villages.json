@@ -44839,7 +44839,7 @@
    }
   ],
   "page": true,
-  "alt": "Новики Новікі Noviki Новики и д. Новики",
+  "alt": "Новики Новікі Noviki Новики и д. Новики Слобода Слабада Słabada",
   "region": {
    "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
    "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
@@ -45929,6 +45929,131 @@
    "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
    "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
    "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "mauchany",
+  "name": {
+   "ru": "Молчаны",
+   "be": "Маўчаны",
+   "en": "Maŭčany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.976011,
+  "lng": 26.849433,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Молчаны Маўчаны Maŭčany",
+  "manual": true,
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "mauchanki",
+  "name": {
+   "ru": "Молчанки",
+   "be": "Маўчанкі",
+   "en": "Maŭčanki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.985453,
+  "lng": 26.842851,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Молчанки Маўчанкі Maŭčanki",
+  "manual": true,
+  "region": {
+   "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+   "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "radzki",
+  "name": {
+   "ru": "Радьки",
+   "be": "Радзькі",
+   "en": "Radźki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.980728,
+  "lng": 26.908091,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Радьки Радзькі Radźki",
+  "manual": true,
+  "region": {
+   "ru": "Маньковичская волость, Вилейский уезд, Виленская губерния",
+   "be": "Манькавіцкая воласць, Вілейскі павет, Віленская губерня",
+   "en": "Mańkavickaja volost, Vilejski district, Vilna governorate"
+  }
+ },
+ {
+  "id": "kucynscyna",
+  "name": {
+   "ru": "Кучинщина",
+   "be": "Кучыншчына",
+   "en": "Kučynščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Кучинщина Кучыншчына Kučynščyna",
+  "manual": true,
+  "region": {
+   "ru": "Маньковичская волость, Вилейский уезд, Виленская губерния, на р. Мяделке; ныне не существует",
+   "be": "Манькавіцкая воласць, Вілейскі павет, Віленская губерня, на р. Мядзелцы; цяпер не існуе",
+   "en": "Mańkavickaja volost, Vilejski district, Vilna governorate, on the Miadzielka river; no longer exists"
+  }
+ },
+ {
+  "id": "sarocyna",
+  "name": {
+   "ru": "Сорочино",
+   "be": "Сарочына",
+   "en": "Saročyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.033441,
+  "lng": 26.879996,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Сорочино Сарочына Saročyna",
+  "manual": true,
+  "region": {
+   "ru": "Маньковичская волость, Вилейский уезд, Виленская губерния",
+   "be": "Манькавіцкая воласць, Вілейскі павет, Віленская губерня",
+   "en": "Mańkavickaja volost, Vilejski district, Vilna governorate"
   }
  }
 ]

@@ -1,0 +1,23 @@
+{
+ "id": "mauchany",
+ "name": {
+  "ru": "Молчаны",
+  "be": "Маўчаны",
+  "en": "Maŭčany"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Молчаны Маўчаны Maŭčany",
+ "docs": [],
+ "lat": 54.976011,
+ "lng": 26.849433,
+ "region": {
+  "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+  "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+  "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+ }
+}

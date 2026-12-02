@@ -11589,6 +11589,116 @@
    "parish": null,
    "alt": "Углы Вуглы Uhły Vuhly Городец",
    "osmId": "243044354"
+  },
+  {
+   "id": "mauchany",
+   "name": {
+    "ru": "Молчаны",
+    "be": "Маўчаны",
+    "en": "Maŭčany"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+    "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+    "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+   },
+   "lat": 54.976011,
+   "lng": 26.849433,
+   "parish": null,
+   "alt": "Молчаны Маўчаны Maŭčany"
+  },
+  {
+   "id": "mauchanki",
+   "name": {
+    "ru": "Молчанки",
+    "be": "Маўчанкі",
+    "en": "Maŭčanki"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Мядельская волость, Вилейский уезд, Виленская губерния",
+    "be": "Мядзельская воласць, Вілейскі павет, Віленская губерня",
+    "en": "Miadzielskaja volost, Vilejski district, Vilna governorate"
+   },
+   "lat": 54.985453,
+   "lng": 26.842851,
+   "parish": null,
+   "alt": "Молчанки Маўчанкі Maŭčanki"
+  },
+  {
+   "id": "radzki",
+   "name": {
+    "ru": "Радьки",
+    "be": "Радзькі",
+    "en": "Radźki"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Маньковичская волость, Вилейский уезд, Виленская губерния",
+    "be": "Манькавіцкая воласць, Вілейскі павет, Віленская губерня",
+    "en": "Mańkavickaja volost, Vilejski district, Vilna governorate"
+   },
+   "lat": 54.980728,
+   "lng": 26.908091,
+   "parish": null,
+   "alt": "Радьки Радзькі Radźki"
+  },
+  {
+   "id": "kucynscyna",
+   "name": {
+    "ru": "Кучинщина",
+    "be": "Кучыншчына",
+    "en": "Kučynščyna"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Маньковичская волость, Вилейский уезд, Виленская губерния, на р. Мяделке; ныне не существует",
+    "be": "Манькавіцкая воласць, Вілейскі павет, Віленская губерня, на р. Мядзелцы; цяпер не існуе",
+    "en": "Mańkavickaja volost, Vilejski district, Vilna governorate, on the Miadzielka river; no longer exists"
+   },
+   "lat": null,
+   "lng": null,
+   "parish": null,
+   "alt": "Кучинщина Кучыншчына Kučynščyna"
+  },
+  {
+   "id": "sarocyna",
+   "name": {
+    "ru": "Сорочино",
+    "be": "Сарочына",
+    "en": "Saročyna"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Маньковичская волость, Вилейский уезд, Виленская губерния",
+    "be": "Манькавіцкая воласць, Вілейскі павет, Віленская губерня",
+    "en": "Mańkavickaja volost, Vilejski district, Vilna governorate"
+   },
+   "lat": 55.033441,
+   "lng": 26.879996,
+   "parish": null,
+   "alt": "Сорочино Сарочына Saročyna"
   }
  ]
 }

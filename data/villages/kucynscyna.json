@@ -1,0 +1,23 @@
+{
+ "id": "kucynscyna",
+ "name": {
+  "ru": "Кучинщина",
+  "be": "Кучыншчына",
+  "en": "Kučynščyna"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Кучинщина Кучыншчына Kučynščyna",
+ "docs": [],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Маньковичская волость, Вилейский уезд, Виленская губерния, на р. Мяделке; ныне не существует",
+  "be": "Манькавіцкая воласць, Вілейскі павет, Віленская губерня, на р. Мядзелцы; цяпер не існуе",
+  "en": "Mańkavickaja volost, Vilejski district, Vilna governorate, on the Miadzielka river; no longer exists"
+ }
+}
