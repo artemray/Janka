@@ -56,9 +56,12 @@ const POISK_VER = ((document.currentScript && document.currentScript.src) || '')
     pdocs.forEach((e) => jobs.push({ key: `v:${e.k}`, local: () => loadCSV(e.k), sheet: e.sheet && !e.local && !e.sheetByYear && (() => loadSheet(e.sheet, 'Жители', 'ID')),
       make: (rows) => e.vs.flatMap((x) => { const vv = vById[x.v]; if (!vv) return []; const rr = rows.filter((r) => x.filter.vals.includes(r[x.filter.col] || '') && (!x.filter.year || r['Год'] === x.filter.year)); return x.type === 'inventory' ? invRows(vv, x, rr) : revRows(vv, rr); }) }));
     /* публикации Е. К. Анищенко: один файл на все вошедшие места */
-    jobs.push({ key: 'ani', local: () => loadCSV('data/docs/ani/poisk.csv'), make: (rows) => rows.filter((r) => vById[r['Место (id)']]).map((r) => { const vv = vById[r['Место (id)']];
-      return { tp: 'inv', href: `derevnja.html?v=${encodeURIComponent(vv.id)}`, pname: pick(vv.name), date: r['Год'], ok: isChecked(r), a: [r['Фамилия'], r['Имя']].filter(Boolean).join(' '), b: r['Семья и прочее'], c: r['Населённый пункт'], s: r['Лист'] || '',
-        words: words([r['Как у автора'], r['Фамилия'], r['Имя']].join(' ')), lw: words(r['Населённый пункт'] || '').concat(pw(vv)) }; }) });
+    /* с 02.12.2026 — все записи: без точного места строка ведёт на страницу документа (dokument.html), место — «как в документе» */
+    jobs.push({ key: 'ani', local: () => loadCSV('data/docs/ani/poisk.csv'), make: (rows) => rows.map((r) => { const vv = vById[r['Место (id)']];
+      const base = { tp: 'inv', date: r['Год'], ok: isChecked(r), a: [r['Фамилия'], r['Имя']].filter(Boolean).join(' '), b: r['Семья и прочее'], c: r['Населённый пункт'], s: r['Лист'] || '',
+        words: words([r['Как у автора'], r['Фамилия'], r['Имя']].join(' ')) };
+      if (vv) return { ...base, href: `derevnja.html?v=${encodeURIComponent(vv.id)}`, pname: pick(vv.name), lw: words(r['Населённый пункт'] || '').concat(pw(vv)) };
+      return { ...base, href: `dokument.html?d=${encodeURIComponent('ani-' + r['Документ'])}`, pname: r['Населённый пункт'] || r['Публикация'] || r['Документ'], lw: words([r['Населённый пункт'], r['Публикация']].join(' ')) }; }) });
     /* дела о переходе в православие / католичество: ссылка — на место или на храм */
     const pById = Object.fromEntries(places.map((x) => [x.id, x]));
     const perIdx = await loadJSON('data/docs/per/index.json').catch(() => []);
@@ -80,8 +83,9 @@ const POISK_VER = ((document.currentScript && document.currentScript.src) || '')
       const row = { tp: r[1], date: r[3], ok: !!r[4], a: r[5], b: r[6], c: r[7], s: r[8], words: r[9] ? r[9].split(' ') : [], lw: (r[10] ? r[10].split(' ') : []).concat(placeW(ref)), e: r[11] || '', w2: r[12] ? r[12].split(' ') : [], id: r[13] || '' };
       if (ref.startsWith('p:')) { row.pid = ref.slice(2); if (r[1] === 'conv') row.href = `prihod.html?p=${encodeURIComponent(row.pid)}`; }
       else if (ref.startsWith('v:')) row.href = `derevnja.html?v=${encodeURIComponent(ref.slice(2))}`;
+      else if (ref.startsWith('d:')) row.href = `dokument.html?d=${encodeURIComponent(ref.slice(2, ref.indexOf('|')))}`;   /* страница документа (Анищенко без точного места) */
       else row.href = '';
-      row.pname = o ? pick(o.name) : ref.startsWith('x:') ? ref.slice(2) : '';
+      row.pname = o ? pick(o.name) : ref.startsWith('x:') ? ref.slice(2) : ref.startsWith('d:') ? ref.slice(ref.indexOf('|') + 1) : '';
       (out[k] = out[k] || []).push(row);
     });
     return out;
@@ -104,7 +108,8 @@ const POISK_VER = ((document.currentScript && document.currentScript.src) || '')
   if (params.get('build')) {
     const P = [], pi = {}, K = Object.keys(parts), ki = Object.fromEntries(K.map((k, i) => [k, i]));
     const ref = (r) => { const m = /derevnja\.html\?v=([^&]+)/.exec(r.href || ''), m2 = /prihod\.html\?p=([^&]+)/.exec(r.href || '');
-      const x = r.pid && !r.href ? 'p:' + r.pid : m ? 'v:' + decodeURIComponent(m[1]) : m2 ? 'p:' + decodeURIComponent(m2[1]) : 'x:' + (r.pname || '');
+      const m3 = /dokument\.html\?d=([^&]+)/.exec(r.href || '');
+      const x = r.pid && !r.href ? 'p:' + r.pid : m ? 'v:' + decodeURIComponent(m[1]) : m2 ? 'p:' + decodeURIComponent(m2[1]) : m3 ? 'd:' + decodeURIComponent(m3[1]) + '|' + (r.pname || '') : 'x:' + (r.pname || '');
       if (!(x in pi)) { pi[x] = P.length; P.push(x); } return pi[x]; };
     const pwOf = {}; const PWs = (x) => pwOf[x] || (pwOf[x] = new Set(PLN[x] ? pw(PLN[x]) : []));   /* слова названия места — на сайте добавляются по ссылке, в указатель не пишем */
     const R = all.map((r) => { const x = ref(r), ps = PWs(P[x]); return [ki[r.k], r.tp, x, r.date || '', r.ok ? 1 : 0, r.a || '', r.b || '', r.c || '', r.s || '', (r.words || []).join(' '), [...new Set(r.lw || [])].filter((w) => !ps.has(w)).join(' '), r.e || '', (r.w2 || []).join(' '), r.id || '']; });

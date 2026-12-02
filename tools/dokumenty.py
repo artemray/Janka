@@ -82,12 +82,20 @@ for f in sorted(glob.glob(P('data/villages/*.json'))):
             docs[i]['filter'] = {k: d['filter'][k] for k in ('col', 'year') if k in (d.get('filter') or {})}
         members[i].append((v['id'], d))
 
+# публикации Анищенко без точного места (tools/ani_vse.py, решение 02.12.2026): страница документа есть, мест на карте нет
+_bez = P('data/docs/ani/bez-mest.json')
+for d in (json.load(open(_bez, encoding='utf-8')) if os.path.exists(_bez) else []):
+    if d['key'] not in docs:
+        docs[d['key']] = {k: v for k, v in d.items() if k != 'pub'}
+        members[d['key']] = [(None, d)]
+
 index = []
 for i, meta in docs.items():
     csvp = (meta.get('csv') or {}).get('zhiteli')
     R = [r for r in rows(csvp) if year_ok(members[i][0][1], r)] if csvp else []
     places, hit = [], set()
     for vid, d in members[i]:
+        if vid is None: continue
         f = d.get('filter') or {}
         n = 0
         for j, r in enumerate(R):

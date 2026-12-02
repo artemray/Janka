@@ -1,5 +1,21 @@
 [
  {
+  "key": "d:ani",
+  "title": {
+   "ru": "Публикации Е. К. Анищенко: инвентари и списки",
+   "be": "Публікацыі Я. К. Анішчанкі: інвентары і спісы",
+   "en": "Publications by Yevgeny Anishchenko: inventories and lists"
+  },
+  "code": {
+   "ru": "НИАБ, ЛГИА · 695 документов · 267 мест · 34 036 записей",
+   "be": "НГАБ, ЛДГА · 695 дакументаў · 267 месцаў · 34 036 запісаў",
+   "en": "NHAB, LSHA · 695 documents · 267 places · 34 036 entries"
+  },
+  "href": "index.html#villages",
+  "date": "2026-12-02T22:24:17+00:00",
+  "n": 34036
+ },
+ {
   "key": "p:smilavicy",
   "title": {
    "ru": "Смиловичи (Успенская церковь) — метрические книги 1725–1865",
@@ -1038,22 +1054,6 @@
   "href": "derevnja.html?v=drycyn",
   "date": "2026-11-28T15:54:51+01:00",
   "n": 1604
- },
- {
-  "key": "d:ani",
-  "title": {
-   "ru": "Публикации Е. К. Анищенко: инвентари и списки",
-   "be": "Публікацыі Я. К. Анішчанкі: інвентары і спісы",
-   "en": "Publications by Yevgeny Anishchenko: inventories and lists"
-  },
-  "code": {
-   "ru": "НИАБ, ЛГИА · 267 мест · 3 587 записей",
-   "be": "НГАБ, ЛДГА · 267 месцаў · 3 587 запісаў",
-   "en": "NHAB, LSHA · 267 places · 3 587 entries"
-  },
-  "href": "index.html#villages",
-  "date": "2026-11-28T15:37:35+01:00",
-  "n": 3587
  },
  {
   "key": "p:lubonicy",

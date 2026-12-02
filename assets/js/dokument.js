@@ -21,7 +21,7 @@
   const title = `${pick(d.title)}${d.year ? ' · ' + d.year : ''}`;
   document.title = `${title} — Янка | Janka`;
   const doc = '<svg class="vh" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z M14 3v4h4 M9 12h6 M9 16h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
-  $('hero').innerHTML = `<div><h1>${esc(title)}</h1><p>${doc}${esc([kind, `${fmt(d.n)} ${plural(d.n, [L3('запись', 'запіс', 'record'), L3('записи', 'запісы', 'records'), L3('записей', 'запісаў', 'records')])}`, `${d.places.length} ${plural(d.places.length, [L3('место', 'месца', 'place'), L3('места', 'месцы', 'places'), L3('мест', 'месцаў', 'places')])}`].filter(Boolean).join(' · '))}</p></div>`;
+  $('hero').innerHTML = `<div><h1>${esc(title)}</h1><p>${doc}${esc([kind, `${fmt(d.n)} ${plural(d.n, [L3('запись', 'запіс', 'record'), L3('записи', 'запісы', 'records'), L3('записей', 'запісаў', 'records')])}`, d.places.length ? `${d.places.length} ${plural(d.places.length, [L3('место', 'месца', 'place'), L3('места', 'месцы', 'places'), L3('мест', 'месцаў', 'places')])}` : ''].filter(Boolean).join(' · '))}</p></div>`;
   if (d.description) { $('ddesc').hidden = false; $('ddesc').innerHTML = `<p>${esc(pick(d.description))}</p>`; }
 
   /* ---------- листы ---------- */
@@ -78,6 +78,14 @@
       const mk = pts.map((p) => L.circleMarker([p.v.lat, p.v.lng], { radius: 6, color: '#2C6E7C', weight: 2, fillColor: '#fff', fillOpacity: 1 }).bindTooltip(pick(p.v.name)).on('click', () => { location.href = `derevnja.html?v=${encodeURIComponent(p.id)}`; }).addTo(map));
       if (mk.length > 1) map.fitBounds(L.featureGroup(mk).getBounds().pad(0.2), { maxZoom: 12 });
     } catch (e) { /* без карты */ } else $('dk-map').hidden = true;
+  }
+  /* публикация Анищенко без точного места (решение 02.12.2026): места — как у автора, без точек на карте */
+  else if ((d.asPlaces || []).length || ((d.unplaced || {}).names || []).some(([n]) => n !== '—')) {
+    $('pl-sec').hidden = false;
+    $('pl-title').textContent = L3('Места документа', 'Месцы дакумента', 'Places in the document');
+    document.querySelector('#pl-sec .dk-places').style.display = 'none';
+    const as = d.asPlaces && d.asPlaces.length ? d.asPlaces : (d.unplaced.names || []).map(([n]) => n).filter((n) => n !== '—');
+    $('pl-un').textContent = L3('Места этого документа пока не определены на карте. В документе: ', 'Месцы гэтага дакумента пакуль не вызначаны на мапе. У дакуменце: ', 'The places of this document are not yet located on the map. In the document: ') + as.join('; ').replace(/[.\s]+$/, '') + '.';
   }
 
   /* ---------- все записи ---------- */

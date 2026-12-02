@@ -59,6 +59,10 @@ for f in sorted(glob.glob(R + 'data/villages/*.json')):
 for g, e in G.items():
     ys = sorted(e['years']); yr = ys[0] if len(ys) == 1 else f'{ys[0]}–{ys[-1]}'
     if g == 'ani':
+        # с 02.12.2026 на сайте все документы Анищенко (и без точного места): записи — все строки поиска, документы — все страницы
+        import csv as _csv
+        _ids = {r['ID']: r['Документ'] for r in _csv.DictReader(open(R + 'data/docs/ani/poisk.csv', encoding='utf-8'))}
+        e['n'] = len(_ids); e['docs'] = len(set(_ids.values()))
         title = {'ru': 'Публикации Е. К. Анищенко: инвентари и списки', 'be': 'Публікацыі Я. К. Анішчанкі: інвентары і спісы', 'en': 'Publications by Yevgeny Anishchenko: inventories and lists'}
         href = 'index.html#villages'; code = {'ru': 'НИАБ, ЛГИА', 'be': 'НГАБ, ЛДГА', 'en': 'NHAB, LSHA'}
     elif g == 'per':
@@ -68,7 +72,8 @@ for g, e in G.items():
         t = e['title']; title = {l: f'{short(t[l])}, {yr}' for l in t}
         href = 'derevnja.html?v=' + max(e['places'], key=e['places'].get); code = {l: short(e['code']) for l in t}
     pl, rc = forms(len(e['places']), *PL), forms(e['n'], *REC)
-    items.append({'key': 'd:' + g, 'title': title, 'code': {l: ' · '.join(x for x in [code[l], pl[l], rc[l]] if x) for l in pl}, 'href': href,
+    dc = forms(e['docs'], ('документ', 'документа', 'документов'), ('дакумент', 'дакументы', 'дакументаў'), ('document', 'documents')) if e.get('docs') else {}
+    items.append({'key': 'd:' + g, 'title': title, 'code': {l: ' · '.join(x for x in [code[l], dc.get(l), pl[l], rc[l]] if x) for l in pl}, 'href': href,
                   'path': ['data/docs/' + x for x in sorted(e['folders'])]})
 out = []
 for it in items:
