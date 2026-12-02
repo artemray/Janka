@@ -16,7 +16,7 @@
       места для дедичества, папку на Диске и что делать с таблицей. Печатает 3–6 строк.
   python3 tools/zagruzka.py tablica КЛЮЧ ID   — прописать id новой Google-таблицы документу (без «local»)
   python3 tools/zagruzka.py vypusk            — перед выкладкой: новая версия ?v= и var V во всех HTML, version.txt,
-                                                tools/added.py (страницы документов, поиск) и tools/vnesli.py
+                                                tools/added.py (страницы документов, поиск)
 Порядок шагов треда — в памятке dokumenty/pamjatka.md (и docs/pamjatka.md в репозитории)."""
 import argparse, csv, datetime, glob, json, os, re, subprocess, sys
 import openpyxl
@@ -116,7 +116,7 @@ def vnesti(a):
     today = datetime.date.today().isoformat()
     why = f"{info['what']} ({'ИИ' if a.ai else 'вручную'}): {info['uniq']} уникальных строк, 1 за {rate}"
     info.update({'coins': coins, 'rate': rate,
-                 'operacii': [today, a.uid, a.sender, coins, why, '', info.get('place', '')],
+                 'operacii': [today, a.uid, a.sender, coins, why, '', info.get('place', ''), info['uniq']],   # H «Строк» — для «Больше всего новых записей» (02.12.2026)
                  'dedich': [x for x in dedich if x],
                  'vesti': [today, 'land', a.uid, ','.join(x for x in dedich if x), '', '', '', ''] if [x for x in dedich if x] else None})
     jp = os.path.join(a.out, info['key'] + '.json')
@@ -157,9 +157,9 @@ def vypusk(a):
         s = open(f, encoding='utf-8').read(); t = re.sub(r'\?v=\d{8}[a-z]*', '?v=' + new, s); t = re.sub(r"var V='[^']*'", f"var V='{new}'", t)
         if t != s: open(f, 'w', encoding='utf-8').write(t); n += 1
     open(P('version.txt'), 'w', encoding='utf-8').write(new + '\n')
-    o = run([PY, T('added.py')]); run([PY, T('vnesli.py')])
+    o = run([PY, T('added.py')])
     warn = [l for l in o.split('\n') if 'ВНИМАНИЕ' in l]
-    print(f'версия {old} → {new} ({n} HTML); added.py, dokumenty, поиск, vnesli — готово' + ('; ' + ' '.join(warn) if warn else ''))
+    print(f'версия {old} → {new} ({n} HTML); added.py, dokumenty, поиск — готово' + ('; ' + ' '.join(warn) if warn else ''))
 
 
 def main():
