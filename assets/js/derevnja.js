@@ -326,7 +326,9 @@
       $('dl-text').textContent = t('dlText') + (inv ? ' ' + L3('Файлы — весь инвентарь, по всем местам.', 'Файлы — увесь інвентар, па ўсіх месцах.', 'The files cover the whole inventory, all villages.') : '');
       $('dl-links').innerHTML = d.downloads.map((x) => `<a href="${esc(x.href === 'xlsx' ? sheetXLSX(d.sheet) : x.href)}" download${x.primary ? ' class="primary"' : ''}>${esc(x.label)}</a>`).join('');
     }
-    let src = d.sources || [];
+    /* куда вносить правку источника: таблица документа (у дел о переходе — таблица по направлению) */
+    const srcId = d.sheet || (d.type === 'conv' ? ((d.key || '').includes('1781-16-340') ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
+    let src = srcRows(d.sources, srcId);
     try {
       const s = await fromSheet(d, 'Источники', 'Архив, шифр');
       const ss = srcList(s, d.sheet).map((x) => Object.assign(x, { code: x.row['Архив, шифр'] || '' }));

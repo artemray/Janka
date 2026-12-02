@@ -293,6 +293,7 @@ async function loadParish(id) {
   /* srcSheet — таблица, откуда «Источники», если своей таблицы у храма нет (Погост: таблица ревизий прихода) */
   if (!data.sheet) {
     if (data.srcSheet) { try { const src = srcList(await loadSheet(data.srcSheet, 'Источники', 'Архив, шифр'), data.srcSheet); if (src.length) data.sources = src; } catch (e) {} }
+    data.sources = srcRows(data.sources, data.srcSheet);
     return data;
   }
   const [f, p, s] = await Promise.allSettled([loadSheet(data.sheet, 'Находки', 'Текст RU'), loadSheet(data.sheet, 'Приход', 'RU'), loadSheet(data.sheet, 'Источники', 'Архив, шифр')]);
@@ -310,6 +311,7 @@ async function loadParish(id) {
     const src = srcList(s.value, data.sheet);
     if (src.length) data.sources = src;
   }
+  data.sources = srcRows(data.sources, data.sheet);
   return data;
 }
 /* строки листа «Источники» → источники страницы; row — для правки (✎): ID «ИСТ-N» = N-я строка данных листа
@@ -321,7 +323,13 @@ function srcList(rows, sheetId) {
       records: r['Записей в индексе'] || '', link: /^https?:/.test(link) ? link : '', row: Object.assign({ ID: 'ИСТ-' + (i + 1) }, r), sheetId };
   });
 }
-const srcFix = (html, x) => (x.row && x.sheetId ? withFix(html, x.row, 'Источники', x.sheetId) : html);
+/* источники из запасной копии (JSON) — тоже с ✎ (решение автора 02.12.2026: источники правятся так же, как записи):
+   строка «ИСТ-N» с колонками листа «Источники»; таблицы нет — правка уходит на разбор, как у записей без таблицы */
+function srcRows(list, sheetId) {
+  return (list || []).map((x, i) => (x.row ? x : Object.assign({}, x, { sheetId: sheetId || '', row: { ID: 'ИСТ-' + (i + 1), 'Архив, шифр': x.code || '', 'Документ': x.doc || '',
+    'Годы': x.years || '', 'Листы / кадры': x.leaves || '', 'Записей в индексе': x.records || '', 'Сканы онлайн': x.link || '' } })));
+}
+const srcFix = (html, x) => (x.row ? withFix(html, x.row, 'Источники', x.sheetId || '') : html);
 /* «Лист» со ссылкой на скан (Поляны: «арк. 444; https://familysearch…»): ссылка — коротким «скан ↗» */
 function leafHtml(s) {
   return esc(s || '').replace(/https?:\/\/\S+?(?=;\s|\s|;?$)/g, (u) => `<a href="${u.replace(/&amp;/g, '&').replace(/"/g, '%22')}" target="_blank" rel="noopener" style="color:var(--teal)">${LANG === 'en' ? 'scan' : LANG === 'be' ? 'скан' : 'скан'} ↗</a>`);

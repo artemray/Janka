@@ -119,11 +119,15 @@
     $('dl-text').textContent = t('dlText');
     $('dl-links').innerHTML = d.downloads.map((x) => `<a href="${esc(x.href === 'xlsx' ? sheetXLSX(d.sheet) : x.href)}" download${x.primary ? ' class="primary"' : ''}>${esc(x.label)}</a>`).join('');
   }
-  const src = (d.sources || []).filter((x) => !d.srcYear || (x.years || '').startsWith(d.srcYear));
+  /* источники — с ✎, как у записей (решение автора 02.12.2026): из листа «Источники» таблицы документа, иначе из запасной копии */
+  const srcId = d.sheet || (d.type === 'conv' ? (id.includes('1781-16-340') ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
+  let src = srcRows(d.sources, srcId);
+  if (d.sheet && !d.local) try { const ss = srcList(await loadSheet(d.sheet, 'Источники', 'Архив, шифр'), d.sheet).map((x) => Object.assign(x, { code: x.row['Архив, шифр'] || '' })); if (ss.length) src = ss; } catch (e) {}
+  src = src.filter((x) => !d.srcYear || (x.years || '').startsWith(d.srcYear));
   if (src.length) {
     $('src-sec').hidden = false;
     $('src-title').textContent = t('sourcesTitle');
     $('src-head').innerHTML = `<tr><th>${esc(t('code'))}</th><th>${esc(L3('Документ', 'Дакумент', 'Document'))}</th><th>${esc(t('years'))}</th><th>${esc(t('what'))}</th><th>${esc(t('scans'))}</th></tr>`;
-    $('src-body').innerHTML = src.map((x) => `<tr><td>${esc(codeNb(x.code))}</td><td style="font-size:13px">${esc(x.doc)}${x.leaves ? `<span class="hhn">${esc(x.leaves)}</span>` : ''}</td><td class="nowrap">${esc(x.years)}</td><td>${esc(x.records)}</td><td>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:var(--teal)">${esc(/familysearch/i.test(x.link) ? 'FamilySearch' : L3('открыть', 'адкрыць', 'open'))}</a>` : '—'}</td></tr>`).join('');
+    $('src-body').innerHTML = src.map((x) => srcFix(`<tr><td>${esc(codeNb(x.code))}</td><td style="font-size:13px">${esc(x.doc)}${x.leaves ? `<span class="hhn">${esc(x.leaves)}</span>` : ''}</td><td class="nowrap">${esc(x.years)}</td><td>${esc(x.records)}</td><td>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:var(--teal)">${esc(/familysearch/i.test(x.link) ? 'FamilySearch' : L3('открыть', 'адкрыць', 'open'))}</a>` : '—'}</td></tr>`, x)).join('');
   }
 })();
