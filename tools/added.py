@@ -64,7 +64,7 @@ for g, e in G.items():
         _ids = {r['ID']: r['Документ'] for r in _csv.DictReader(open(R + 'data/docs/ani/poisk.csv', encoding='utf-8'))}
         e['n'] = len(_ids); e['docs'] = len(set(_ids.values()))
         title = {'ru': 'Публикации Е. К. Анищенко: инвентари и списки', 'be': 'Публікацыі Я. К. Анішчанкі: інвентары і спісы', 'en': 'Publications by Yevgeny Anishchenko: inventories and lists'}
-        href = 'index.html#villages'; code = {'ru': 'НИАБ, ЛГИА', 'be': 'НГАБ, ЛДГА', 'en': 'NHAB, LSHA'}
+        href = 'dokument.html?pub=ani'; code = {'ru': 'НИАБ, ЛГИА', 'be': 'НГАБ, ЛДГА', 'en': 'NHAB, LSHA'}
     elif g == 'per':
         title = {'ru': f'Дела о переходе в православие и католичество, {yr}', 'be': f'Справы аб пераходзе ў праваслаўе і каталіцтва, {yr}', 'en': f'Files on conversion to Orthodoxy and Catholicism, {yr}'}
         href = 'derevnja.html?v=' + max(e['places'], key=e['places'].get); code = {'ru': 'НИАБ', 'be': 'НГАБ', 'en': 'NHAB'}

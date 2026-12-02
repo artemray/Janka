@@ -126,6 +126,9 @@ for i, meta in docs.items():
     json.dump(meta, open(os.path.join(OUT, i + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     index.append({'id': i, 'type': meta['type'], 'title': meta.get('title'), 'year': meta.get('year'), 'n': len(R), 'places': len(places),
                   'gaps': sum(l['nGap'] for l in leaves if l['total'])})
+    if i.startswith('ani-'):   # раздел публикаций Анищенко (dokument.html?pub=ani): название документа у автора, тип
+        mm = re.match(r'«(.*?)»\.', (meta.get('description') or {}).get('ru', ''))
+        index[-1].update({'name': mm.group(1) if mm else i[4:], 'tab': meta.get('tab')})
 for f in glob.glob(os.path.join(OUT, '*.json')):
     if os.path.basename(f)[:-5] not in docs: os.remove(f)
 index.sort(key=lambda x: (str(x.get('year')), x['id']))

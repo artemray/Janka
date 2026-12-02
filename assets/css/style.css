@@ -1127,3 +1127,18 @@ b.hit { font-weight: 700; color: var(--ink); }
 .tag-form .tag-at { color: var(--muted); }
 .tag-form small { flex-basis: 100%; }
 .tag-msg:empty { display: none; }
+
+/* раздел публикаций Анищенко (dokument.html?pub=ani) */
+.pub { margin: 6px 0 22px; }
+.pub h1 { margin: 4px 0 6px; }
+.pub-intro { margin: 0 0 12px; max-width: 760px; }
+.pub-q { max-width: 520px; }
+.pub-list { list-style: none; margin: 6px 0 0; padding: 0; max-height: 360px; overflow-y: auto; border: 1px solid var(--line2); border-radius: 6px; }
+.pub-list li { border-bottom: 1px solid var(--line2); }
+.pub-list li:last-child { border-bottom: 0; }
+.pub-list a { display: block; padding: 7px 12px; text-decoration: none; color: inherit; }
+.pub-list a:hover { background: var(--line2); }
+.pub-list li.on a { background: var(--line2); box-shadow: inset 3px 0 0 var(--red); }
+.pub-list b { font-weight: 600; display: block; }
+.pub-list span { font-size: 13px; opacity: .75; }
+.pub-list li.empty { padding: 10px 12px; }

@@ -10,6 +10,33 @@
   const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
   const fmt = (n) => Number(n).toLocaleString('ru-RU');
   $('back').textContent = L3('← Карта мест', '← Мапа месцаў', '← Map of places');
+  /* раздел публикаций Е. К. Анищенко (решение автора 02.12.2026): dokument.html?pub=ani[&d=<id>] — список всех документов
+     (поиск и прокрутка по алфавиту), ниже — выбранный документ, как обычная страница документа */
+  if (new URLSearchParams(location.search).get('pub') === 'ani') {
+    let list = [];
+    try { list = (await loadJSON('data/dokumenty.json')).filter((x) => /^ani-/.test(x.id)); } catch (e) {}
+    list.sort((a, b) => (a.name || '').localeCompare(b.name || '', 'ru') || String(a.year).localeCompare(String(b.year)));
+    $('pub-sec').hidden = false;
+    $('pub-title').textContent = L3('Публикации Е. К. Анищенко: инвентари и списки', 'Публікацыі Я. К. Анішчанкі: інвентары і спісы', 'Publications by Yevgeny Anishchenko: inventories and lists');
+    const tot = list.reduce((a, x) => a + (x.n || 0), 0);
+    $('pub-intro').textContent = L3(`Указатели к спискам, опубликованным историком Е. К. Анищенко: ${fmt(list.length)} документов, ${fmt(tot)} записей. Выберите документ — ниже откроются его записи.`,
+      `Паказальнікі да спісаў, апублікаваных гісторыкам Я. К. Анішчанкам: ${fmt(list.length)} дакументаў, ${fmt(tot)} запісаў. Выберыце дакумент — ніжэй адкрыюцца яго запісы.`,
+      `Indexes to lists published by the historian Yevgeny Anishchenko: ${fmt(list.length)} documents, ${fmt(tot)} records. Choose a document to see its records below.`);
+    $('pq').placeholder = L3('Название, место, год', 'Назва, месца, год', 'Title, place, year');
+    $('pq-label').textContent = $('pq').placeholder;
+    const W = (s) => (s || '').toLowerCase().replace(/ё/g, 'е');
+    const draw = () => {
+      const q = W($('pq').value).split(/\s+/).filter(Boolean);
+      const hit = list.filter((x) => { const t = W([x.name, x.year, pick(x.tab || {})].join(' ')); return q.every((w) => t.includes(w)); });
+      $('pub-count').textContent = `${fmt(hit.length)} ${L3('из', 'з', 'of')} ${fmt(list.length)}`;
+      $('pub-list').innerHTML = hit.map((x) => `<li${x.id === id ? ' class="on"' : ''}><a href="dokument.html?pub=ani&d=${encodeURIComponent(x.id)}#hero"><b>${esc(x.name || x.id)}</b><span>${esc([x.year, pick(x.tab || {}).toLowerCase(), `${fmt(x.n)} ${plural(x.n, [L3('запись', 'запіс', 'record'), L3('записи', 'запісы', 'records'), L3('записей', 'запісаў', 'records')])}`].filter(Boolean).join(' · '))}</span></a></li>`).join('')
+        || `<li class="empty">${esc(L3('Ничего не найдено', 'Нічога не знойдзена', 'Nothing found'))}</li>`;
+    };
+    $('pq').addEventListener('input', draw); draw();
+    const on = document.querySelector('#pub-list li.on'); if (on) on.scrollIntoView({ block: 'nearest' });
+    if (!id) { document.title = `${$('pub-title').textContent} — Янка | Janka`; $('hero').hidden = true; return; }
+  }
+  if (/^ani-/.test(id)) { $('back').href = 'dokument.html?pub=ani'; $('back').textContent = L3('← Все публикации Е. К. Анищенко', '← Усе публікацыі Я. К. Анішчанкі', '← All publications by Yevgeny Anishchenko'); }
   let d;
   try { d = await loadJSON(`data/docs/meta/${encodeURIComponent(id)}.json`); }
   catch (e) { $('hero').innerHTML = `<div><h1>${esc(L3('Документ не найден', 'Дакумент не знойдзены', 'Document not found'))}</h1></div>`; return; }
