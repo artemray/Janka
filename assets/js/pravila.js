@@ -176,9 +176,9 @@
     d.querySelector('.al-x').onclick = () => d.close();
     d.showModal();
   }
-  /* «Янка в цифрах» — считаются так же, как счётчик на главной (map.js) */
-  Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json').catch(() => [])]).then(([places, villages]) => {
-    const rec = places.reduce((s, p) => s + (p.stats ? Object.values(p.stats).reduce((a, b) => a + b, 0) : 0) + [].concat(p.listStats || []).reduce((a, l) => a + (l.people || 0), 0), 0)
+  /* «Янка в цифрах» — записи из data/schetchik.json, как счётчик на главной (map.js); без файла — по местам */
+  Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json').catch(() => []), loadJSON('data/schetchik.json').catch(() => null)]).then(([places, villages, sch]) => {
+    const rec = (sch && sch.total) || places.reduce((s, p) => s + (p.stats ? Object.values(p.stats).reduce((a, b) => a + b, 0) : 0) + [].concat(p.listStats || []).reduce((a, l) => a + (l.people || 0), 0), 0)
       + villages.reduce((s, v) => s + (v.revisions || []).reduce((a, r) => a + (r.state === 'indexed' && !r.dup ? r.n || (r.m || 0) + (r.f || 0) : 0), 0), 0);
     const fmt = (n) => n.toLocaleString(LANG === 'en' ? 'en-US' : 'ru-RU').replace(/\s/g, '\u00a0');
     const set = { rec, ch: places.length, pl: villages.length };
