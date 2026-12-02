@@ -104,7 +104,7 @@ function render(box, res, n) {
     <div class="ach-grid">${res.map(([a, ok, have, need]) => {
       /* полученная — название и описание; неполученная — серая, видно только, что нужно сделать (решение автора) */
       const prog = !ok && need >= 1 && ok !== null, card = /^img\//.test(a.icon || '') ? ' pic' : '';
-      const tip = ok ? `${pick(a.name)} — ${pick(a.desc)}`   /* справку about пока не показываем (решение автора 29.11) */ : `${pick(a.need || a.desc)}${prog ? ` (${have} ${S.of} ${need})` : ''}`;
+      const tip = ok ? (pick(a.desc).includes(pick(a.name)) ? pick(a.desc) : `${pick(a.name)} — ${pick(a.desc)}`)   /* название уже в описании — не повторять (Ян из Снова, 02.12.2026) */   /* справку about пока не показываем (решение автора 29.11) */ : `${pick(a.need || a.desc)}${prog ? ` (${have} ${S.of} ${need})` : ''}`;
       return `<span class="ach-i tip${ok ? ' got' : ''}" tabindex="0" data-tip="${esc(tip)}"><span class="ach-b${ok ? ' got' : ''}${card}">${badge(a)}</span><span class="ach-t">${esc(ok ? pick(a.name) : pick(a.need || a.name))}</span>${prog ? `<span class="ach-p"><i style="width:${Math.round(have / need * 100)}%"></i></span><span class="ach-c">${have}/${need}</span>` : ''}</span>`;
     }).join('')}</div>
 </section>`;
