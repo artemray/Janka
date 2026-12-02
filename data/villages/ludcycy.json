@@ -70,6 +70,7 @@
    },
    "sheetTab": "Записи",
    "sheetWhere": "B = 'ANI-0367'",
+   "srcWhere": "G = 'ANI-0367'",
    "sheetShared": 1
   }
  ],

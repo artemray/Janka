@@ -45,7 +45,7 @@ const S = {
   lastOnPage: L3('Это последняя запись на этой странице таблицы.', 'Гэта апошні запіс на гэтай старонцы табліцы.', 'This is the last record on this page of the table.'),
   err: L3('Не получилось отправить. Попробуйте ещё раз.', 'Не атрымалася адправіць. Паспрабуйце яшчэ раз.', 'Could not submit. Please try again.'),
 };
-const HIDE = /^(ID|Проверено|Место \(id\)|Приход из \(id\)|Приход в \(id\)|Год|Ревизия|Примечание|Искомые фамилии)$/;   /* + рабочие колонки автора не показываются */   /* служебные колонки не правятся */
+const HIDE = /^(ID|ID документа|Проверено|Место \(id\)|Приход из \(id\)|Приход в \(id\)|Год|Ревизия|Примечание|Искомые фамилии)$/;   /* + рабочие колонки автора не показываются */   /* служебные колонки не правятся */
 const PRIVATE = /примечан|искомые|пометк|коммент|статус сверки|сопоставлен|сходится/i;   /* рабочие колонки автора не показываются посетителю */
 let ctx;
 
@@ -193,8 +193,8 @@ function openAdd(ti) {
   const body = d.querySelector('.fix-body'), log = d.querySelector('.fix-log');
   const u = ctx.auth.currentUser, row = tpl.row, role = myRole(), isSrc = tpl.sheet === 'Источники';
   /* «Документ» и «Дело» — чья это строка в общей таблице (Анищенко, переходы): берутся как у соседних записей и не правятся */
-  const KEEP = /^(Документ|Дело)$/;
-  const cols = Object.keys(row).filter((c) => c && !HIDE.test(c) && !PRIVATE.test(c) && !(!isSrc && KEEP.test(c)));
+  const KEEP = isSrc ? /^ID документа$/ : /^(Документ|Дело)$/;   /* у источника общей таблицы — номер его документа (ANI-0001) */
+  const cols = Object.keys(row).filter((c) => c && !HIDE.test(c) && !PRIVATE.test(c) && !KEEP.test(c));
   const need = (isSrc ? NEED_SRC : NEED).map((re) => cols.find((c) => re.test(c) && !/погребен|\(id\)/i.test(c))).filter(Boolean);
   /* на странице деревни место подставляется как у соседних записей этой таблицы (написание источника) */
   const plc = !isSrc && /^v:/.test(targetId()) ? cols.find((c) => NEED[3].test(c) && !/погребен|\(id\)|откуда/i.test(c)) : '';
@@ -228,7 +228,7 @@ function openAdd(ti) {
     const changes = cols.map((c) => ({ col: c, old: '', new: val(c).trim() })).filter((c) => c.new);
     /* ревизия: «Ревизия» и «Год» служебные (окно их не показывает) — те же, что у остальных записей листа */
     if (!isSrc && 'Место (id)' in row && /^v:/.test(targetId())) changes.push({ col: 'Место (id)', old: '', new: targetId().slice(2) });   /* дела о переходе: запись видна на странице деревни по id места */
-    if (!isSrc) Object.keys(row).filter((c) => KEEP.test(c) && String(row[c] || '').trim()).forEach((c) => changes.push({ col: c, old: '', new: String(row[c]).trim() }));
+    Object.keys(row).filter((c) => KEEP.test(c) && String(row[c] || '').trim()).forEach((c) => changes.push({ col: c, old: '', new: String(row[c]).trim() }));
     if ('Ревизия' in row || ('Документ' in row && 'Год' in row)) ['Ревизия', 'Год'].forEach((c) => { if (c in row && String(row[c] || '').trim()) changes.push({ col: c, old: '', new: String(row[c]).trim() }); });
     lastWhy = why; lastAnon = f.anon.checked;
     f.outerHTML = `<p class="al-msg ok fix-end">${esc(S.sendingT)}</p>`;

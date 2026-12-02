@@ -69,6 +69,7 @@
    },
    "sheetTab": "Записи",
    "sheetWhere": "B = 'ANI-0360'",
+   "srcWhere": "G = 'ANI-0360'",
    "sheetShared": 1
   },
   {
@@ -128,6 +129,7 @@
    },
    "sheetTab": "Записи",
    "sheetWhere": "B = 'ANI-0359'",
+   "srcWhere": "G = 'ANI-0359'",
    "sheetShared": 1
   },
   {
@@ -187,6 +189,7 @@
    },
    "sheetTab": "Записи",
    "sheetWhere": "B = 'ANI-0361'",
+   "srcWhere": "G = 'ANI-0361'",
    "sheetShared": 1
   }
  ],

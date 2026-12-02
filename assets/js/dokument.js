@@ -123,7 +123,7 @@
   /* источники — с ✎, как у записей (решение автора 02.12.2026): из листа «Источники» таблицы документа, иначе из запасной копии */
   const srcId = d.sheet || (/^ani-/.test(id) ? '1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ' : d.type === 'conv' ? (id.includes('1781-16-340') ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
   await fixReady(); let src = srcRows(d.sources, srcId, id);
-  if (d.sheet && !d.local && !d.sheetShared) try { const ss = srcList(await loadSheet(d.sheet, 'Источники', 'Архив, шифр'), d.sheet).map((x) => Object.assign(x, { code: x.row['Архив, шифр'] || '' })); if (ss.length) src = ss; } catch (e) {}
+  if (d.sheet && !d.local && (!d.sheetShared || d.srcWhere)) try { const ss = srcList(await loadSheet(d.sheet, 'Источники', 'Архив, шифр', d.srcWhere || ''), d.sheet, d.srcWhere ? id : '').map((x) => Object.assign(x, { code: x.row['Архив, шифр'] || '' })); if (ss.length) src = ss; } catch (e) {}
   src = src.filter((x) => !d.srcYear || (x.years || '').startsWith(d.srcYear));
   if (src.length) {
     $('src-sec').hidden = false;

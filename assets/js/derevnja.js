@@ -62,11 +62,11 @@
   const fromSheet = (d, name, col, csv) => {
     /* sheetShared: общая таблица нескольких документов (Анищенко, переходы) — из неё живьём только записи (лист sheetTab, строки sheetWhere);
        описание, находки и источники — из запасной копии (02.12.2026) */
-    const rec = col === 'ID' && !!csv, tab = d.sheetShared ? (rec ? d.sheetTab : '') : name;
+    const rec = col === 'ID' && !!csv, srcW = d.sheetShared && name === 'Источники' ? d.srcWhere || '' : '', tab = d.sheetShared ? (rec ? d.sheetTab : srcW ? name : '') : name;
     const k = (d.sheet || csv || '') + '|' + name + '|' + (d.sheetWhere || '');
     if (!cache[k]) cache[k] = (async () => {
       /* local: таблица автора в своём формате (ревизии Телешевичей, Великого Села) — сайт читает только запасную копию */
-      if (d.sheet && !d.local && tab) { try { const live = await loadSheet(d.sheet, tab, col, rec ? d.sheetWhere : '');
+      if (d.sheet && !d.local && tab) { try { const live = await loadSheet(d.sheet, tab, col, rec ? d.sheetWhere : srcW);
         /* общая таблица большая и смешанная: Google-выгрузка может отдать пустую ячейку там, где в колонке другой тип (число / текст) —
            такие пустые берём из запасной копии той же записи; новые строки таблицы (добавленные записи) идут как есть */
         if (d.sheetShared && rec && csv) { try { const B = {}; (await loadCSV(csv)).forEach((r) => { B[r.ID] = r; });
@@ -340,7 +340,7 @@
     await fixReady(); let src = srcRows(d.sources, srcId, docId);
     try {
       const s = await fromSheet(d, 'Источники', 'Архив, шифр');
-      const ss = srcList(s, d.sheet).map((x) => Object.assign(x, { code: x.row['Архив, шифр'] || '' }));
+      const ss = srcList(s, d.sheet, d.srcWhere ? docId : '').map((x) => Object.assign(x, { code: x.row['Архив, шифр'] || '' }));
       if (ss.length) src = d.srcYear ? ss.filter((x) => (x.years || '').startsWith(d.srcYear)) : ss;
     } catch (e) {}
     if (d !== cur) return;

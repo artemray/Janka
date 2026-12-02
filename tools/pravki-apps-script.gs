@@ -770,6 +770,13 @@ function applyEdit(url, sheetName, recId, col, oldV, newV) {
        ищем в колонке единственную ячейку с прежним значением */
     /* «ИСТ-<документ>-N» — источник из запасной копии сайта: номер строки листа неизвестен, ищем единственную ячейку с прежним значением */
     rowN = src[1] ? 0 : +src[2] + 1;
+    /* общая таблица (Анищенко): колонка «ID документа» — N-я строка источников этого документа (02.12.2026) */
+    const dCol = head.indexOf('ID документа') + 1;
+    if (src[1] && dCol) {
+      const code = src[1].replace(/^ani-/, ''), ds = sh.getRange(2, dCol, Math.max(sh.getLastRow() - 1, 1), 1).getDisplayValues().map((r) => String(r[0]).trim());
+      const at = ds.map((v, i) => (v === code ? i : -1)).filter((i) => i >= 0)[+src[2] - 1];
+      if (at != null) rowN = at + 2;
+    }
     if (!rowN || (String(sh.getRange(rowN, fCol).getDisplayValue()).trim() !== String(oldV || '').trim() && String(oldV || '').trim())) {
       const vals = sh.getRange(2, fCol, Math.max(sh.getLastRow() - 1, 1), 1).getDisplayValues().map((r) => String(r[0]).trim());
       const hit = vals.map((v, i) => (v === String(oldV || '').trim() ? i : -1)).filter((i) => i >= 0);

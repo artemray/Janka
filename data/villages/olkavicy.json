@@ -68,6 +68,7 @@
    },
    "sheetTab": "Записи",
    "sheetWhere": "B = 'ANI-0422'",
+   "srcWhere": "G = 'ANI-0422'",
    "sheetShared": 1
   }
  ],
