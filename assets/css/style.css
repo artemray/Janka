@@ -1097,8 +1097,8 @@ b.hit { font-weight: 700; color: var(--ink); }
 .r-top-it small { display: block; font-size: 10.5px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
 .r-top-it b { display: block; font: 700 15px/1.25 var(--serif); color: var(--ink); }
 .r-top-it span { display: block; font-size: 13px; color: var(--ink2); line-height: 1.35; }
-.wal-hide { display: flex; gap: 8px; align-items: flex-start; margin: 10px 0; font-size: 14px; color: var(--muted); cursor: pointer; }
-.wal-hide input { margin-top: 3px; }
+.wal-hide { display: flex; gap: 8px; align-items: flex-start; margin: 10px 0; font-size: 12px; line-height: 1.35; color: var(--muted); cursor: pointer; }
+.wal-hide input { margin-top: 1px; flex: none; }
 .r-example .r-ex2 { margin: 8px 0 0; padding-top: 6px; border-top: 1px solid var(--line2); font-size: 13px; color: var(--muted); }
 
 /* «Ничего не понятно» внизу «Статута» (01.12.2026) */
