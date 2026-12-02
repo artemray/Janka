@@ -353,8 +353,8 @@ th { font-size: 11px; }
 .al-or::before, .al-or::after { content: ''; flex: 1; height: 1px; background: var(--line); }
 .al-form label { display: block; margin-bottom: 10px; font-size: 13px; color: var(--ink2); }
 .al-form label small { color: var(--muted); }
-.al-form input, .acct-name input { display: block; width: 100%; margin-top: 4px; min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; font: inherit; font-size: 15px; color: var(--ink); }
-.al-form input:focus, .acct-name input:focus { outline: 2px solid var(--teal); outline-offset: 0; border-color: var(--teal); }
+.al-form input, .acct-name input, .acct-pass input { display: block; width: 100%; margin-top: 4px; min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; font: inherit; font-size: 15px; color: var(--ink); }
+.al-form input:focus, .acct-name input:focus, .acct-pass input:focus { outline: 2px solid var(--teal); outline-offset: 0; border-color: var(--teal); }
 .al-main { width: 100%; min-height: 44px; border: 0; border-radius: 8px; background: var(--ink); color: var(--paper); font-size: 15px; cursor: pointer; }
 .al-main:disabled { opacity: .6; }
 .al-msg { min-height: 0; margin: 0 0 8px; font-size: 13px; color: var(--red); }
@@ -388,6 +388,7 @@ th { font-size: 11px; }
 .btn-line.danger { border-color: var(--red); }
 .acct-confirm { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line2); }
 .acct-confirm p { flex-basis: 100%; margin: 0; font-size: 14px; }
+.acct-pass { flex-basis: 100%; max-width: 320px; font-size: 14px; }   /* пароль для удаления аккаунта (02.12.2026) */
 .acct-soon { margin: 18px 0 6px; font-size: 14px; color: var(--ink2); }
 .acct-priv { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
 

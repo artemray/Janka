@@ -27,6 +27,9 @@ const S = {
   delSure: L3('Вы уверены, что хотите удалить аккаунт? Вход, почта и имя будут удалены без возможности восстановления. Присланные документы, правки и воспоминания останутся на сайте с подписью «Удалённый аккаунт».',
     'Вы ўпэўненыя, што хочаце выдаліць акаўнт? Уваход, пошта і імя будуць выдаленыя беззваротна. Дасланыя дакументы, праўкі і ўспаміны застануцца на сайце з подпісам «Выдалены акаўнт».',
     'Are you sure you want to delete the account? Sign-in, email and name will be deleted permanently. Submitted documents, corrections and memories will stay on the site, signed “Deleted account”.'),
+  delPass: L3('Для подтверждения введите пароль', 'Для пацверджання ўвядзіце пароль', 'Enter your password to confirm'),
+  delGoogle: L3('Для подтверждения откроется окно входа Google.', 'Для пацверджання адкрыецца акно ўваходу Google.', 'A Google sign-in window will open to confirm.'),
+  delNoPass: L3('Введите пароль.', 'Увядзіце пароль.', 'Enter the password.'),
   delYes: L3('Да, удалить', 'Так, выдаліць', 'Yes, delete'),
   cancel: L3('Отмена', 'Адмена', 'Cancel'),
   deleted: L3('Аккаунт удалён.', 'Акаўнт выдалены.', 'The account has been deleted.'),
@@ -241,6 +244,7 @@ function drawPage(u) {
     return;
   }
   const google = u.providerData.some((p) => p.providerId === 'google.com');
+  const hasPass = u.providerData.some((p) => p.providerId === 'password');   /* подтверждение удаления: пароль или повторный вход Google (02.12.2026) */
   const created = u.metadata && u.metadata.creationTime ? new Date(u.metadata.creationTime).toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU') : '';
   page.innerHTML = `
     <div class="acct-card">
@@ -258,7 +262,7 @@ function drawPage(u) {
       </dl>
       <p class="al-msg" data-m></p>
       <div class="acct-act"><button type="button" class="btn-line" data-out>${esc(S.logout)}</button><button type="button" class="linkbtn danger" data-del>${esc(S.del)}</button></div>
-      <div class="acct-confirm" hidden><p>${esc(S.delSure)}</p><button type="button" class="btn-line danger" data-yes>${esc(S.delYes)}</button><button type="button" class="linkbtn" data-no>${esc(S.cancel)}</button></div>
+      <div class="acct-confirm" hidden><p>${esc(S.delSure)}</p>${hasPass ? `<label class="acct-pass">${esc(S.delPass)}<input type="password" data-pw autocomplete="current-password"></label>` : `<p class="desc">${esc(S.delGoogle)}</p>`}<button type="button" class="btn-line danger" data-yes>${esc(S.delYes)}</button><button type="button" class="linkbtn" data-no>${esc(S.cancel)}</button></div>
     </div>
     <p class="acct-soon">${esc(S.soon)}</p>
     <p class="acct-priv">${esc(S.privacy)} <a href="privatnost.html">${esc(S.privMore)}</a></p>`;
@@ -285,11 +289,23 @@ function drawPage(u) {
   page.querySelector('[data-out]').addEventListener('click', () => A.signOut(auth));
   const cf = page.querySelector('.acct-confirm');
   page.querySelector('[data-del]').addEventListener('click', () => { cf.hidden = false; });
-  page.querySelector('[data-no]').addEventListener('click', () => { cf.hidden = true; });
+  page.querySelector('[data-no]').addEventListener('click', () => { cf.hidden = true; const pw = page.querySelector('[data-pw]'); if (pw) pw.value = ''; });
   page.querySelector('[data-yes]').addEventListener('click', async () => {
     /* 02.12.2026: удаляет сервер — снимает почту, тег и владения в таблицах, имя в подписях → «Удалённый аккаунт»,
        воспоминания и правки остаются; вход удаляет в Firebase сам (без повторного входа). */
-    const yes = page.querySelector('[data-yes]'); yes.disabled = true;
+    const yes = page.querySelector('[data-yes]');
+    /* сначала — пароль (или повторный вход Google): удалить чужой открытый аккаунт нельзя */
+    try {
+      if (hasPass) {
+        const pw = page.querySelector('[data-pw]').value; if (!pw) { say(S.delNoPass); return; }
+        yes.disabled = true;
+        await A.reauthenticateWithCredential(u, A.EmailAuthProvider.credential(u.email, pw));
+      } else { yes.disabled = true; await A.reauthenticateWithPopup(u, new A.GoogleAuthProvider()); }
+    } catch (e) {
+      yes.disabled = false;
+      if (e.code !== 'auth/popup-closed-by-user' && e.code !== 'auth/cancelled-popup-request') say(errText(e));
+      return;
+    }
     let r = null;
     try { r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'deleteMe', token: await u.getIdToken() }) })).json(); } catch (e) {}
     if (!r || (!r.ok && r.err !== 'firebase')) { say(S.delErr); yes.disabled = false; return; }
