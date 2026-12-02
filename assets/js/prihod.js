@@ -52,7 +52,7 @@
     $('src-sec').hidden = false;
     $('src-title').textContent = t('sourcesTitle');
     $('src-head').innerHTML = `<tr><th>${esc(t('code'))}</th><th>${esc(t('years'))}</th><th>${esc(t('what'))}</th><th>${esc(t('scans'))}</th></tr>`;
-    $('src-body').innerHTML = data.sources.map((s) => srcFix(`<tr><td>${esc(codeNb(s.code))}</td><td class="nowrap">${esc(s.years)}</td><td>${esc(s.records)}</td><td>${s.link ? `<a href="${esc(s.link)}" target="_blank" rel="noopener" style="color:var(--teal)">${esc(/familysearch/i.test(s.link) ? 'FamilySearch' : (s.link.match(/^https?:\/\/(?:www\.)?([^/]+)/) || [, s.link])[1])}</a>` : '—'}</td></tr>`, s)).join('');
+    $('src-body').innerHTML = data.sources.map((s) => srcFix(`<tr><td>${esc(codeNb(s.code))}</td><td class="nowrap">${esc(s.years)}</td><td>${esc(s.records)}</td><td>${srcLinks(s.link)}</td></tr>`, s)).join('');
   }
 
   /* скачивание */

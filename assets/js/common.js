@@ -346,6 +346,13 @@ function srcRows(list, sheetId, tag) {
   });
 }
 const srcFix = (html, x) => (x.row ? withFix(html, x.row, 'Источники', x.sheetId || '', !!x.over) : html);
+/* ячейка «Сканы онлайн» может держать несколько ссылок («… или …», 02.12.2026) — каждая отдельной ссылкой */
+function srcLinks(link) {
+  const us = String(link || '').match(/https?:\/\/[^\s;,]+/g) || [];
+  if (!us.length) return '—';
+  const name = (u) => /familysearch/i.test(u) ? 'FamilySearch' : /archyvai\.lt/i.test(u) ? 'EAIS' : (u.match(/^https?:\/\/(?:www\.)?([^/]+)/) || [, u])[1];
+  return us.map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener" style="color:var(--teal)">${esc(name(u))}</a>`).join(' · ');
+}
 /* «Лист» со ссылкой на скан (Поляны: «арк. 444; https://familysearch…»): ссылка — коротким «скан ↗» */
 function leafHtml(s) {
   return esc(s || '').replace(/https?:\/\/\S+?(?=;\s|\s|;?$)/g, (u) => `<a href="${u.replace(/&amp;/g, '&').replace(/"/g, '%22')}" target="_blank" rel="noopener" style="color:var(--teal)">${LANG === 'en' ? 'scan' : LANG === 'be' ? 'скан' : 'скан'} ↗</a>`);

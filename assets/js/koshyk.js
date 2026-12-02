@@ -124,6 +124,7 @@ async function api(action, extra) {
   return r.json();
 }
 window.JankaApi = (a, x) => api(a, x);
+window.JankaMe = async (fresh) => { if (!ctx) ctx = await window.JankaReady; return getMe(ctx.auth.currentUser.uid, fresh); };   /* звание и земли для окна правки (pravki.js), если кошелёк ещё не открывали в этой вкладке */
 
 /* баланс: запрос к серверу не чаще раза в 10 минут на вкладку (сервер небыстрый, у Google есть квоты) */
 let meFlight = null;   /* один запрос «me» за раз: два одновременных раньше давали две строки человека в листе «Люди» */

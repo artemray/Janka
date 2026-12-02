@@ -30,6 +30,9 @@ const S = {
   applyNext: L3('Внести и к следующей', 'Унесці і да наступнага', 'Apply and go to next'), apply: L3('Внести', 'Унесці', 'Apply'),
   applied: L3('внесено в таблицу', 'унесена ў табліцу', 'entered in the table'),
   partly: (a, q) => L3(`внесено ${a}, на разбор ${q} (в ячейке уже другое или нет колонки)`, `унесена ${a}, на разбор ${q} (у ячэйцы ўжо іншае або няма калонкі)`, `${a} applied, ${q} sent for review (cell already changed or no such column)`),
+  done: L3('Готово! Правка внесена.', 'Гатова! Праўка ўнесена.', 'Done! The correction has been entered.'),
+  doneQ: L3('Правка отправлена на рассмотрение.', 'Праўка адпраўлена на разгляд.', 'The correction has been sent for review.'),
+  sendingT: L3('Правка отправляется… Окно можно не закрывать: ответ таблицы иногда идёт до полуминуты.', 'Праўка адпраўляецца… Акно можна не закрываць: адказ табліцы часам ідзе да паўхвіліны.', 'Sending… The table sometimes takes up to half a minute to answer.'),
   sending: L3('отправляется…', 'адпраўляецца…', 'sending…'), sent: L3('отправлена', 'адпраўлена', 'sent'), retry: L3('повторить', 'паўтарыць', 'retry'),
   lastOnPage: L3('Это последняя запись на этой странице таблицы.', 'Гэта апошні запіс на гэтай старонцы табліцы.', 'This is the last record on this page of the table.'),
   err: L3('Не получилось отправить. Попробуйте ещё раз.', 'Не атрымалася адправіць. Паспрабуйце яшчэ раз.', 'Could not submit. Please try again.'),
@@ -55,27 +58,33 @@ function targetId() {
 let lastWhy = '', lastAnon = false, sentN = 0;
 /* роль (составитель / доверенный) — из ответа сервера, который кошелёк кладёт в sessionStorage */
 /* правит сразу: великий князь — везде, староста — в своём уезде, шляхтич — там, где он дедич (сервер проверяет то же самое) */
-let UZ = null; loadUezd().then((d) => { UZ = d; });
-function myRole() { try { const u = ctx.auth.currentUser, c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'), m = c && c.m; if (!m) return '';
+let UZ = null, knownRole = ''; loadUezd().then((d) => { UZ = d; });
+/* звание могло быть ещё не загружено в этой вкладке (кошелёк не открывали) — тогда спросить у сервера и перерисовать окно, пока в нём ничего не меняли */
+let meAsk = null;
+function roleSoon() { return meAsk || (meAsk = Promise.all([window.JankaMe ? window.JankaMe().catch(() => null) : null, loadUezd().then((d) => { UZ = d; })]).then(() => myRole())); }
+function myRole() { try { if (knownRole) return knownRole === 'ok' ? myRank() : knownRole; const u = ctx.auth.currentUser, c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'), m = c && c.m; if (!m) return '';
   /* документ (02.12.2026): владелец документа (кто прислал индекс) и держатель любого из его мест правят сразу — сервер проверяет то же */
   const D = window.JankaDocInfo || {};
   if (holds(m, targetId(), UZ) || (D.owners || []).includes(u.uid) || (D.places || []).some((t) => holds(m, t, UZ))) return m.rank || 'крестьянин';
   return ''; } catch (e) { return ''; } }
+function myRank() { try { const c = JSON.parse(sessionStorage.getItem('janka-me-' + ctx.auth.currentUser.uid) || 'null'); return (c && c.m && c.m.rank) || 'крестьянин'; } catch (e) { return 'крестьянин'; } }
 const btns = () => [...document.querySelectorAll('.fix[data-fix]')];
 function mark(i) {
   document.querySelectorAll('tr.fixing').forEach((x) => x.classList.remove('fixing'));
   const b = document.querySelector(`.fix[data-fix="${i}"]`), tr = b && b.closest('tr');
   if (tr) { tr.classList.add('fixing'); tr.scrollIntoView({ block: 'nearest' }); }
 }
-function send(payload, id, log, onApplied) {
+function send(payload, id, log, onApplied, onDone) {
   const li = document.createElement('li'); li.textContent = `${id} — ${S.sending}`; log.prepend(li);
   const go = () => ctx.auth.currentUser.getIdToken().then((token) => fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(Object.assign({ token }, payload)) }))
     .then((r) => r.json()).then((a) => { if (!a.ok) throw new Error(a.err); li.className = 'ok'; sentN++;
       if (a.applied) try { sessionStorage.removeItem('janka-okrecs2'); } catch (e) {}   /* правка поверх запасной копии видна после перезагрузки */
       if (a.applied && !a.queued) { li.textContent = `✓ ${id} — ${S.applied}`; if (onApplied) onApplied(); }
       else if (a.applied) li.textContent = `✓ ${id} — ${S.partly(a.applied, a.queued)}`;
-      else li.textContent = `✓ ${id} — ${S.sent}`; })
-    .catch(() => { li.className = 'bad'; li.innerHTML = `✗ ${esc(id)} — ${esc(S.err)} <button type="button" class="linkbtn">${esc(S.retry)}</button>`; li.querySelector('button').onclick = () => { li.className = ''; li.textContent = `${id} — ${S.sending}`; go(); }; });
+      else li.textContent = `✓ ${id} — ${S.sent}`;
+      if (a.applied && !a.queued) knownRole = knownRole || 'ok';   /* сервер внёс сразу — дальше окно не говорит о рассмотрении */
+      if (onDone) onDone(a); })
+    .catch(() => { if (onDone) onDone(null); li.className = 'bad'; li.innerHTML = `✗ ${esc(id)} — ${esc(S.err)} <button type="button" class="linkbtn">${esc(S.retry)}</button>`; li.querySelector('button').onclick = () => { li.className = ''; li.textContent = `${id} — ${S.sending}`; go(); }; });
   go();
 }
 function openDialog(i) {
@@ -116,6 +125,7 @@ function openDialog(i) {
   if (!d.open) d.showModal();
   mark(i);
   const f = body.querySelector('form'); if (!f) return;
+  if (!role) roleSoon().then((r) => { if (r && d.open && body.contains(f) && !f.querySelector('.chg') && !f.why.value.trim().replace(lastWhy, '')) openDialog(i); });
   const msg = body.querySelector('.al-msg');
   f.querySelectorAll('[data-col]').forEach((x) => x.addEventListener('input', () => x.classList.toggle('chg', x.value.trim() !== String(row[x.dataset.col] || '').trim())));
   f.addEventListener('keydown', (e) => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); f.requestSubmit(); } });
@@ -130,9 +140,11 @@ function openDialog(i) {
     lastWhy = why; lastAnon = f.anon.checked;
     send({ target: targetId(), doc: window.JankaDoc || '', over: rec.over ? 1 : 0, page: location.href.slice(0, 300), title: title.slice(0, 150), recId: String(row.ID), sheet: rec.sheet || '', sheetId: rec.sheetId ? `https://docs.google.com/spreadsheets/d/${rec.sheetId}/edit` : '',
       changes, comment: why, anon: f.anon.checked, name: u.displayName || '', lang: LANG }, String(row.ID), log,
-      () => changes.forEach((c) => { row[c.col] = c.new; }));
+      () => changes.forEach((c) => { row[c.col] = c.new; }),
+      next === null ? (a) => { const p = body.querySelector('.fix-end'); if (!p) return;
+        if (!a) p.textContent = S.err; else if (a.applied && !a.queued) p.textContent = S.done; else if (a.applied) p.textContent = S.partly(a.applied, a.queued); else p.textContent = role ? S.doneQ : S.thanks; } : null);
     sentN = sentN || 1;
     if (next !== null) openDialog(next);
-    else f.outerHTML = `<p class="al-msg ok">${esc(S.thanks)}</p><p class="mem-none">${esc(S.lastOnPage)}</p>`;
+    else f.outerHTML = `<p class="al-msg ok fix-end">${esc(S.sendingT)}</p><p class="mem-none">${esc(S.lastOnPage)}</p>`;   /* итог — по ответу сервера: «внесена» или «на рассмотрении» */
   });
 }
