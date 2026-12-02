@@ -5,9 +5,9 @@
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
   title: L3('Предложить правку', 'Прапанаваць праўку', 'Suggest a correction'),
-  lead: L3('Исправьте поля, где видите ошибку чтения, и напишите, на чём основана правка. Сама запись сразу не меняется: правки разбираются раз в месяц.',
-    'Выпраўце палі, дзе бачыце памылку чытання, і напішыце, на чым грунтуецца праўка. Сам запіс адразу не мяняецца: праўкі разбіраюцца раз на месяц.',
-    'Correct the fields where you see a misreading and say what the correction is based on. The record does not change at once: corrections are reviewed once a month.'),
+  lead: L3('Исправьте поля, где видите ошибку чтения, и напишите, на чём основана правка. Запись изменится после рассмотрения правки.',
+    'Выпраўце палі, дзе бачыце памылку чытання, і напішыце, на чым грунтуецца праўка. Запіс зменіцца пасля разгляду праўкі.',
+    'Correct the fields where you see a misreading and say what the correction is based on. The record will change once the correction has been reviewed.'),
   rec: L3('Запись', 'Запіс', 'Record'),
   more: L3('Другие поля записи', 'Іншыя палі запісу', 'Other fields of the record'),
   why: L3('На чём основана правка', 'На чым грунтуецца праўка', 'What the correction is based on'),
@@ -19,7 +19,7 @@ const S = {
   cancel: L3('Отмена', 'Адмена', 'Cancel'),
   none: L3('Исправьте хотя бы одно поле или опишите ошибку в комментарии.', 'Выпраўце хаця б адно поле або апішыце памылку ў каментары.', 'Change at least one field or describe the error in the comment.'),
   whyShort: L3('Напишите, на чём основана правка (хотя бы пару слов).', 'Напішыце, на чым грунтуецца праўка (хаця б пару слоў).', 'Please say what the correction is based on (a few words at least).'),
-  thanks: L3('Спасибо! Правка отправлена. Правки разбираются раз в месяц.', 'Дзякуй! Праўка адпраўлена. Праўкі разбіраюцца раз на месяц.', 'Thank you! The correction has been sent. Corrections are reviewed once a month.'),
+  thanks: L3('Спасибо! Правка отправлена. Запись изменится после рассмотрения.', 'Дзякуй! Праўка адпраўлена. Запіс зменіцца пасля разгляду.', 'Thank you! The correction has been sent. The record will change once it has been reviewed.'),
   verify: L3('Чтобы предлагать правки, подтвердите почту — ссылка в письме после регистрации (оно могло попасть в спам).', 'Каб прапаноўваць праўкі, пацвердзіце пошту — спасылка ў лісце пасля рэгістрацыі (ён мог трапіць у спам).', 'To suggest corrections, please confirm your email — the link is in the sign-up email (check spam).'),
   sendNext: L3('Отправить и к следующей', 'Адправіць і да наступнага', 'Submit and go to next'),
   prev: L3('предыдущая', 'папярэдні', 'previous'), next: L3('следующая', 'наступны', 'next'), of: L3('из', 'з', 'of'),
@@ -57,7 +57,10 @@ let lastWhy = '', lastAnon = false, sentN = 0;
 /* правит сразу: великий князь — везде, староста — в своём уезде, шляхтич — там, где он дедич (сервер проверяет то же самое) */
 let UZ = null; loadUezd().then((d) => { UZ = d; });
 function myRole() { try { const u = ctx.auth.currentUser, c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'), m = c && c.m; if (!m) return '';
-  return holds(m, targetId(), UZ) ? m.rank : ''; } catch (e) { return ''; } }
+  /* документ (02.12.2026): владелец документа (кто прислал индекс) и держатель любого из его мест правят сразу — сервер проверяет то же */
+  const D = window.JankaDocInfo || {};
+  if (holds(m, targetId(), UZ) || (D.owners || []).includes(u.uid) || (D.places || []).some((t) => holds(m, t, UZ))) return m.rank || 'крестьянин';
+  return ''; } catch (e) { return ''; } }
 const btns = () => [...document.querySelectorAll('.fix[data-fix]')];
 function mark(i) {
   document.querySelectorAll('tr.fixing').forEach((x) => x.classList.remove('fixing'));
@@ -68,6 +71,7 @@ function send(payload, id, log, onApplied) {
   const li = document.createElement('li'); li.textContent = `${id} — ${S.sending}`; log.prepend(li);
   const go = () => ctx.auth.currentUser.getIdToken().then((token) => fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(Object.assign({ token }, payload)) }))
     .then((r) => r.json()).then((a) => { if (!a.ok) throw new Error(a.err); li.className = 'ok'; sentN++;
+      if (a.applied) try { sessionStorage.removeItem('janka-okrecs2'); } catch (e) {}   /* правка поверх запасной копии видна после перезагрузки */
       if (a.applied && !a.queued) { li.textContent = `✓ ${id} — ${S.applied}`; if (onApplied) onApplied(); }
       else if (a.applied) li.textContent = `✓ ${id} — ${S.partly(a.applied, a.queued)}`;
       else li.textContent = `✓ ${id} — ${S.sent}`; })
@@ -97,7 +101,7 @@ function openDialog(i) {
   body.innerHTML = `<button type="button" class="al-x" aria-label="${esc(S.cancel)}">×</button><h2>${esc(role ? S.titleT : S.title)}</h2>
     ${sentN ? '' : `<p class="mem-lead">${esc(role ? S.leadT(role) : S.lead)}</p>`}
     <div class="fix-nav"><button type="button" class="linkbtn" data-go="${prev ?? ''}"${prev === null ? ' disabled' : ''}>← ${esc(S.prev)}</button>
-      <span class="fix-rec">${/^ИСТ-/.test(row.ID) ? `${esc(L3('Источник', 'Крыніца', 'Source'))} <b>${esc(row.ID.slice(4))}</b>` : `${esc(S.rec)} <b>${esc(row.ID)}</b>`} · ${esc(rec.sheet || '')}${pos >= 0 ? ` · ${pos + 1} ${esc(S.of)} ${all.length}` : ''}</span>
+      <span class="fix-rec">${/^ИСТ-/.test(row.ID) ? `${esc(L3('Источник', 'Крыніца', 'Source'))} <b>${esc(row.ID.replace(/^.*-/, ''))}</b>` : `${esc(S.rec)} <b>${esc(row.ID)}</b>`} · ${esc(rec.sheet || '')}${pos >= 0 ? ` · ${pos + 1} ${esc(S.of)} ${all.length}` : ''}</span>
       <button type="button" class="linkbtn" data-go="${next ?? ''}"${next === null ? ' disabled' : ''}>${esc(S.next)} →</button></div>
     ${u.emailVerified ? `<form class="mem-form">
       <div class="fix-grid">${filled.map(field).join('')}</div>
@@ -124,7 +128,7 @@ function openDialog(i) {
     if (!changes.length && why.length < 10) { msg.textContent = S.none; return; }
     if (!role && why.length < 5) { msg.textContent = S.whyShort; f.why.focus(); return; }
     lastWhy = why; lastAnon = f.anon.checked;
-    send({ target: targetId(), page: location.href.slice(0, 300), title: title.slice(0, 150), recId: String(row.ID), sheet: rec.sheet || '', sheetId: rec.sheetId ? `https://docs.google.com/spreadsheets/d/${rec.sheetId}/edit` : '',
+    send({ target: targetId(), doc: window.JankaDoc || '', page: location.href.slice(0, 300), title: title.slice(0, 150), recId: String(row.ID), sheet: rec.sheet || '', sheetId: rec.sheetId ? `https://docs.google.com/spreadsheets/d/${rec.sheetId}/edit` : '',
       changes, comment: why, anon: f.anon.checked, name: u.displayName || '', lang: LANG }, String(row.ID), log,
       () => changes.forEach((c) => { row[c.col] = c.new; }));
     sentN = sentN || 1;

@@ -13,6 +13,7 @@
   let d;
   try { d = await loadJSON(`data/docs/meta/${encodeURIComponent(id)}.json`); }
   catch (e) { $('hero').innerHTML = `<div><h1>${esc(L3('Документ не найден', 'Дакумент не знойдзены', 'Document not found'))}</h1></div>`; return; }
+  window.JankaDoc = id; window.JankaDocInfo = { owners: d.owners || [], places: (d.places || []).map((p) => 'v:' + p.id) };
   let vills = [];
   try { vills = await loadJSON('data/villages.json'); } catch (e) {}
   const V = Object.fromEntries(vills.map((x) => [x.id, x]));
@@ -121,7 +122,7 @@
   }
   /* источники — с ✎, как у записей (решение автора 02.12.2026): из листа «Источники» таблицы документа, иначе из запасной копии */
   const srcId = d.sheet || (d.type === 'conv' ? (id.includes('1781-16-340') ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
-  let src = srcRows(d.sources, srcId);
+  await fixReady(); let src = srcRows(d.sources, srcId, id);
   if (d.sheet && !d.local) try { const ss = srcList(await loadSheet(d.sheet, 'Источники', 'Архив, шифр'), d.sheet).map((x) => Object.assign(x, { code: x.row['Архив, шифр'] || '' })); if (ss.length) src = ss; } catch (e) {}
   src = src.filter((x) => !d.srcYear || (x.years || '').startsWith(d.srcYear));
   if (src.length) {

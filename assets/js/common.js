@@ -241,7 +241,13 @@ async function osmNames(keys) {
   const m = await OSM_NAMES;
   return Object.fromEntries(need.filter((k) => m[k]).map((k) => [k, m[k]]));
 }
-async function loadCSV(url) { const r = await fetch(bust(url), { cache: 'no-cache' }); if (!r.ok) throw new Error(url); return parseCSV(await r.text()); }
+async function loadCSV(url) {
+  const r = await fetch(bust(url), { cache: 'no-cache' }); if (!r.ok) throw new Error(url);
+  const rows = parseCSV(await r.text());
+  /* записи документов без Google-таблицы: внесённые правки — поверх запасной копии (решение автора 02.12.2026) */
+  if (rows.length && 'ID' in rows[0]) { await fixReady(); fixApply(rows); }
+  return rows;
+}
 
 /* Google-таблица прихода — главная копия; если она недоступна, берём запасную копию с сайта */
 const SHEET_TABS = { kreshchenija: 'Крещения', braki: 'Браки', pogrebenija: 'Погребения', obyski: 'Брачные обыски' };
@@ -293,7 +299,7 @@ async function loadParish(id) {
   /* srcSheet — таблица, откуда «Источники», если своей таблицы у храма нет (Погост: таблица ревизий прихода) */
   if (!data.sheet) {
     if (data.srcSheet) { try { const src = srcList(await loadSheet(data.srcSheet, 'Источники', 'Архив, шифр'), data.srcSheet); if (src.length) data.sources = src; } catch (e) {} }
-    data.sources = srcRows(data.sources, data.srcSheet);
+    await fixReady(); data.sources = srcRows(data.sources, data.srcSheet, 'p:' + id);
     return data;
   }
   const [f, p, s] = await Promise.allSettled([loadSheet(data.sheet, 'Находки', 'Текст RU'), loadSheet(data.sheet, 'Приход', 'RU'), loadSheet(data.sheet, 'Источники', 'Архив, шифр')]);
@@ -311,7 +317,7 @@ async function loadParish(id) {
     const src = srcList(s.value, data.sheet);
     if (src.length) data.sources = src;
   }
-  data.sources = srcRows(data.sources, data.sheet);
+  await fixReady(); data.sources = srcRows(data.sources, data.sheet, 'p:' + id);
   return data;
 }
 /* строки листа «Источники» → источники страницы; row — для правки (✎): ID «ИСТ-N» = N-я строка данных листа
@@ -325,9 +331,19 @@ function srcList(rows, sheetId) {
 }
 /* источники из запасной копии (JSON) — тоже с ✎ (решение автора 02.12.2026: источники правятся так же, как записи):
    строка «ИСТ-N» с колонками листа «Источники»; таблицы нет — правка уходит на разбор, как у записей без таблицы */
-function srcRows(list, sheetId) {
-  return (list || []).map((x, i) => (x.row ? x : Object.assign({}, x, { sheetId: sheetId || '', row: { ID: 'ИСТ-' + (i + 1), 'Архив, шифр': x.code || '', 'Документ': x.doc || '',
-    'Годы': x.years || '', 'Листы / кадры': x.leaves || '', 'Записей в индексе': x.records || '', 'Сканы онлайн': x.link || '' } })));
+const SRC_COLS = { code: 'Архив, шифр', doc: 'Документ', years: 'Годы', leaves: 'Листы / кадры', records: 'Записей в индексе', link: 'Сканы онлайн' };
+/* tag — документ или храм («ИСТ-<tag>-N», чтобы правка поверх запасной копии не попала в чужой источник); перед вызовом — await fixReady() */
+function srcRows(list, sheetId, tag) {
+  return (list || []).map((x, i) => {
+    if (x.row) return x;
+    const row = { ID: 'ИСТ-' + (tag ? tag + '-' : '') + (i + 1) };
+    Object.keys(SRC_COLS).forEach((k) => { row[SRC_COLS[k]] = x[k] || ''; });
+    fixApply([row]);
+    const y = Object.assign({}, x, { sheetId: sheetId || '', row });
+    Object.keys(SRC_COLS).forEach((k) => { y[k] = row[SRC_COLS[k]]; });
+    if (y.link && !/^https?:/.test(y.link)) y.link = '';
+    return y;
+  });
 }
 const srcFix = (html, x) => (x.row ? withFix(html, x.row, 'Источники', x.sheetId || '') : html);
 /* «Лист» со ссылкой на скан (Поляны: «арк. 444; https://familysearch…»): ссылка — коротким «скан ↗» */
@@ -436,15 +452,23 @@ function okMark(row) {
   const tip = tips.join('\n');
   return `<span class="okE" title="${esc(tip)}" aria-label="${esc(tip)}">✓</span>`;
 }
-(function loadOkRecs() {
+/* OKFIX — значения правок поверх запасной копии {ID: {колонка: значение}} (документы без Google-таблицы, 02.12.2026) */
+let OKFIX = {};
+function fixApply(rows) { rows.forEach((r) => { const v = r && OKFIX[r.ID]; if (v) Object.keys(v).forEach((c) => { if (c in r) r[c] = v[c]; }); }); }
+const OKP = (async function loadOkRecs() {
+  for (let i = 0; i < 40 && !window.JANKA_EDITS; i++) await new Promise((r) => setTimeout(r, 100));   /* адрес — из firebase-config.js */
+  if (!window.JANKA_EDITS) return;
+  try { const c = JSON.parse(sessionStorage.getItem('janka-okrecs2') || 'null'); if (c && Date.now() - c.t < 300000) { OKREC = c.m; OKFIX = c.v || {}; } } catch (e) {}
+  if (!OKREC) try {
+    const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"okrecs"}' })).json();
+    if (r && r.ok) { OKREC = r.recs || {}; OKFIX = r.vals || {}; try { sessionStorage.setItem('janka-okrecs2', JSON.stringify({ t: Date.now(), m: OKREC, v: OKFIX })); } catch (e) {} }
+  } catch (e) {}
+})();
+/* ждать правки поверх запасной копии не дольше 2 с (без них страница рисуется по запасной копии) */
+const fixReady = () => Promise.race([OKP, new Promise((r) => setTimeout(r, 2000))]);
+(function drawOkMarks() {
   const go = async () => {
-    for (let i = 0; i < 40 && !window.JANKA_EDITS; i++) await new Promise((r) => setTimeout(r, 100));   /* адрес — из firebase-config.js */
-    if (!window.JANKA_EDITS) return;
-    try { const c = JSON.parse(sessionStorage.getItem('janka-okrecs') || 'null'); if (c && Date.now() - c.t < 300000) OKREC = c.m; } catch (e) {}
-    if (!OKREC) try {
-      const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"okrecs"}' })).json();
-      if (r && r.ok) { OKREC = r.recs || {}; try { sessionStorage.setItem('janka-okrecs', JSON.stringify({ t: Date.now(), m: OKREC })); } catch (e) {} }
-    } catch (e) {}
+    await OKP;
     if (!OKREC) return;
     document.querySelectorAll('.fix[data-fix]').forEach((b) => {   /* таблицы, нарисованные до ответа */
       if (b.previousElementSibling && b.previousElementSibling.classList.contains('okE')) return;

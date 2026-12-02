@@ -230,6 +230,7 @@
     $('ddesc').hidden = false;
     const dk = d.key.replace(/@.*$/, ''), owner = d.key.includes('@') ? d.key.split('@')[1] : v.id;   /* документ присоединённого места */
     const docId = dk.startsWith('ani-') && dk.endsWith('-' + owner) ? dk.slice(0, -(owner.length + 1)) : dk;
+    window.JankaDoc = docId; window.JankaDocInfo = { owners: (d.senders || []).map((x) => x.uid).filter(Boolean), places: [] };   /* правки записей и источников этого документа: владелец документа правит сразу (pravki.js → сервер) */
     /* кто прислал индекс документа (решение автора 30.11.2026; на местах — с 01.12.2026) */
     $('ddesc').innerHTML = senderLine(d.senders).replace('class="votchina sender"', 'class="votchina sender sender-doc"') + `<p>${esc(pick(d.description))}</p>`
       + `<p class="dlink"><a href="dokument.html?d=${encodeURIComponent(docId)}">${esc(L3('Документ целиком: все места, листы и записи →', 'Дакумент цалкам: усе месцы, аркушы і запісы →', 'The whole document: all places, folios and records →'))}</a></p>`
@@ -328,7 +329,7 @@
     }
     /* куда вносить правку источника: таблица документа (у дел о переходе — таблица по направлению) */
     const srcId = d.sheet || (d.type === 'conv' ? ((d.key || '').includes('1781-16-340') ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
-    let src = srcRows(d.sources, srcId);
+    await fixReady(); let src = srcRows(d.sources, srcId, docId);
     try {
       const s = await fromSheet(d, 'Источники', 'Архив, шифр');
       const ss = srcList(s, d.sheet).map((x) => Object.assign(x, { code: x.row['Архив, шифр'] || '' }));

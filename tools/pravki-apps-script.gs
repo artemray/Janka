@@ -79,13 +79,15 @@ const who = (u) => [u.displayName || '', u.email || ''].filter(Boolean).join(' �
 function addEdit(d, u) {
   const cache = CacheService.getScriptCache(), k = 'n_' + u.localId, n = +(cache.get(k) || 0);
   const target = s(d.target, 120) || pageTarget(d.page);
-  const trusted = canApply(u.localId, target);
+  const doc = s(d.doc, 120) || docOf(d.page);
+  const trusted = canApply(u.localId, target) || (!!doc && docTrusted(u.localId, doc));
   if (!trusted && n >= PER_HOUR) return { ok: false, err: 'limit' };
   cache.put(k, String(n + 1), 3600);
   const ch = (Array.isArray(d.changes) ? d.changes : []).slice(0, 30);
   const comment = s(d.comment, 2000);
   if ((!trusted && comment.length < 5) || !s(d.recId, 60)) return { ok: false, err: 'data' };
-  const base = [new Date(), 'новая', s(d.page, 300), s(d.recId, 60), s(d.sheet, 100), s(d.sheetId, 100)];
+  const page = s(d.page, 300).replace(/#.*$/, '') + (doc && !docOf(d.page) ? '#doc=' + encodeURIComponent(doc) : '');
+  const base = [new Date(), 'новая', page, s(d.recId, 60), s(d.sheet, 100), s(d.sheetId, 100)];
   const ok_ = recChecked(d.sheetId, d.sheet, d.recId) ? 'да' : '';   /* запись уже сверена (✓) — колонка P «Сверена» */
   const who_ = d.anon ? '' : s(u.displayName || d.name, 80);
   let applied = 0;
@@ -94,6 +96,7 @@ function addEdit(d, u) {
     if (trusted && c.col) {
       const res = applyEdit(d.sheetId, d.sheet, d.recId, c.col, c.old, c.new);
       if (res === true) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + rank(u.localId) + ')'; applied++; }
+      else if (NOTABLE.test(String(res))) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + rank(u.localId) + '); ' + OVER; applied++; }
       else r[13] = 'не внесено сразу: ' + res;
     }
     return r;
@@ -102,6 +105,7 @@ function addEdit(d, u) {
   { const sh_ = ss().getSheetByName('Правки'); if (String(sh_.getRange(1, 16).getValue()) !== 'Сверена (✓)') sh_.getRange(1, 16).setValue('Сверена (✓)'); }
   append('Правки', list);
   lock.releaseLock();
+  if (applied) CacheService.getScriptCache().remove('okrecs');
   return { ok: true, applied, queued: list.length - applied };
 }
 
@@ -144,6 +148,33 @@ function lands(uid) { const r = rows('Люди').find((x) => String(x[0]) === ui
 function pageTarget(page) { const m = /[?&]([pv])=([a-z0-9-]+)/.exec(String(page || '')); return m ? m[1] + ':' + m[2] : ''; }
 /* править сразу: великий князь — везде; староста — в своём уезде (и где он дедич); шляхтич — там, где он дедич */
 function canApply(uid, target) { const r = rank(uid); return r === GK || (HOLDERS.indexOf(r) >= 0 && covers(uid, r, lands(uid), target)); }
+/* документ (решение автора 02.12.2026): его записи и источники сразу правят владелец документа (кто прислал индекс — owners)
+   и держатели любого из его мест. Места и владельцы — из data/docs/meta/<id>.json сайта (tools/dokumenty.py), кэш 6 ч */
+const DOCS = {};
+function docMeta(id) {
+  id = String(id || '').trim(); if (!/^[\w.@-]{1,120}$/.test(id)) return null;
+  if (id in DOCS) return DOCS[id];
+  const c = CacheService.getScriptCache(), k = 'doc1_' + id; let m = null;
+  try { const h = c.get(k); if (h) m = JSON.parse(h); } catch (e) {}
+  if (!m) {
+    m = { places: [], owners: [] };
+    try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/data/docs/meta/' + encodeURIComponent(id) + '.json', { muteHttpExceptions: true });
+      if (r.getResponseCode() === 200) { const j = JSON.parse(r.getContentText()); m = { places: (j.places || []).map((p) => 'v:' + p.id), owners: (j.owners || []).map(String) }; } } catch (e) {}
+    try { c.put(k, JSON.stringify(m), 21600); } catch (e) {}
+  }
+  return (DOCS[id] = m);
+}
+function docTrusted(uid, id) {
+  const m = docMeta(id); if (!m) return false;
+  if (m.owners.indexOf(uid) >= 0) return true;
+  const r = rank(uid); if (r === GK) return true; if (HOLDERS.indexOf(r) < 0) return false;
+  const my = lands(uid); return m.places.some((t) => covers(uid, r, my, t));
+}
+/* документ правки: страница документа (?d=) или пометка #doc= (правка на вкладке документа на странице места) */
+const docOf = (page) => { const m = /[?&#](?:d|doc)=([^&#]+)/.exec(String(page || '')); try { return m ? decodeURIComponent(m[1]) : ''; } catch (e) { return ''; } };
+/* у документа нет Google-таблицы (или листа) — правка держателя/владельца действует поверх запасной копии сайта (action okrecs → vals) */
+const NOTABLE = /^(нет ссылки на таблицу|нет листа)/;
+const OVER = 'поверх запасной копии сайта';
 /* карточка человека для облачка на сайте (как у дедича): только для UID, которые сайт сам показывает (≤ 20 за раз) */
 function person(d) {
   const want = (Array.isArray(d.uids) ? d.uids : []).map(String).filter((x) => /^[A-Za-z0-9]{10,40}$/.test(x)).slice(0, 20);
@@ -204,15 +235,17 @@ function vesti() {
 function okRecs() {
   const c = CacheService.getScriptCache(), hit = c.get('okrecs'); if (hit) return JSON.parse(hit);
   const N = {}; rows('Люди').forEach((r) => { N[String(r[0])] = String(r[1] || '').slice(0, 60); });
-  const m = {};
+  const m = {}, vals = {};
   rows('Правки').forEach((r) => {
     if (String(r[1]).trim() !== 'внесено') return;
-    const id = String(r[3] || '').trim(); if (!id || /^ИСТ-/.test(id)) return;
+    const id = String(r[3] || '').trim();
+    if (id && String(r[6] || '') && String(r[13] || '').indexOf(OVER) >= 0) (vals[id] = vals[id] || {})[String(r[6])] = String(r[8]);   /* значение поверх запасной копии */
+    if (!id || /^ИСТ-/.test(id)) return;
     const by = String(r[14] || ''), auto = /внесено сразу/.test(String(r[13] || '')) || !by || by === String(r[11]);
     m[id] = [r[0] instanceof Date ? Utilities.formatDate(r[0], 'Europe/Minsk', 'yyyy-MM-dd') : String(r[0]).slice(0, 10),
       String(r[10] || N[String(r[11])] || '').slice(0, 60), auto ? '' : (N[by] || '')];
   });
-  const res = { ok: true, recs: m }, js = JSON.stringify(res);
+  const res = { ok: true, recs: m, vals }, js = JSON.stringify(res);
   if (js.length < 95000) try { c.put('okrecs', js, 300); } catch (e) {}
   return res;
 }
@@ -603,7 +636,7 @@ function queue(u) {
   const by = {};
   for (let i = v.length - 1; i >= 1; i--) {
     const r = v[i], st = String(r[1]).trim() || 'новая', t = pageTarget(r[2]);
-    if (st !== 'новая' || String(r[11]) === u.localId || !(R.all || covers(u.localId, R.r, R.my, t))) continue;
+    if (st !== 'новая' || String(r[11]) === u.localId || !(R.all || covers(u.localId, R.r, R.my, t) || (docOf(r[2]) && docTrusted(u.localId, docOf(r[2]))))) continue;
     const k = gKey(r);
     if (!by[k]) { if (list.length >= 100) continue;
       by[k] = { group: 1, key: k, date: fd(r[0]), target: t, page: String(r[2]), recId: String(r[3]), sheet: String(r[4]), table: String(r[5]),
@@ -631,7 +664,7 @@ function review(d, u) {
     if (!open_.length) return { ok: false, err: 'done', status: String(v[idx[0]][1]) };
     const r0 = v[open_[0]];
     if (String(r0[11]) === u.localId) return { ok: false, err: 'own' };
-    if (!(R.all || covers(u.localId, R.r, R.my, pageTarget(r0[2])))) return { ok: false, err: 'forbidden' };
+    if (!(R.all || covers(u.localId, R.r, R.my, pageTarget(r0[2])) || (docOf(r0[2]) && docTrusted(u.localId, docOf(r0[2]))))) return { ok: false, err: 'forbidden' };
     const vals = d.vals && typeof d.vals === 'object' ? d.vals : {};
     let st, by = u.localId; const notes = {}, put = {};
     if (verdict === 'accept') {
@@ -639,9 +672,9 @@ function review(d, u) {
       for (const i of open_) {
         const r = v[i]; if (!String(r[6]).trim()) continue;
         const k = rowKey(r), val = k in vals ? s(vals[k], 1000) : !d.group && d.value != null ? s(d.value, 1000) : String(r[8]);
-        const res = applyEdit(r[5], r[4], r[3], r[6], r[7], val);
-        if (res !== true) return { ok: false, err: 'apply', msg: String(r[6]) + ': ' + res };   // уже внесённые поля при повторе совпадут («уже стоит»)
-        put[i] = val; notes[i] = 'принято: ' + nm + ', ' + day + (val !== String(r[8]) ? '; внесено «' + val + '»' : '') + (why ? '; ' + why : '');
+        const res = applyEdit(r[5], r[4], r[3], r[6], r[7], val), over = res !== true && NOTABLE.test(String(res));
+        if (res !== true && !over) return { ok: false, err: 'apply', msg: String(r[6]) + ': ' + res };   // уже внесённые поля при повторе совпадут («уже стоит»)
+        put[i] = val; notes[i] = 'принято: ' + nm + ', ' + day + (val !== String(r[8]) ? '; внесено «' + val + '»' : '') + (over ? '; ' + OVER : '') + (why ? '; ' + why : '');
       }
       st = 'внесено';
     } else if (verdict === 'reject') { st = 'отклонено'; open_.forEach((i) => { notes[i] = 'отклонено: ' + nm + ', ' + day + (why ? '; ' + why : ''); }); }
@@ -652,7 +685,7 @@ function review(d, u) {
       sh.getRange(i + 1, 2).setValue(st);
       sh.getRange(i + 1, 14, 1, 2).setValues([[notes[i] || ('принято: ' + nm + ', ' + day), by]]);
     });
-    CacheService.getScriptCache().remove('owners3');
+    CacheService.getScriptCache().remove('owners3'); if (st === 'внесено') CacheService.getScriptCache().remove('okrecs');
     return { ok: true, status: st };
   } finally { lock.releaseLock(); }
 }

@@ -102,7 +102,7 @@ function draw(box, q) {
       left--;
       c.classList.add('rz-done'); msg.textContent = S.res[r.status] || r.status; msg.className = 'rz-res ok';
       sec.querySelector('.rz-head').innerHTML = head();
-      try { sessionStorage.removeItem('janka-me-' + ctx.auth.currentUser.uid); } catch (x) {}
+      try { sessionStorage.removeItem('janka-me-' + ctx.auth.currentUser.uid); sessionStorage.removeItem('janka-okrecs2'); } catch (x) {}
     } catch (x) { msg.textContent = S.err.any; msg.className = 'rz-res bad'; c.querySelectorAll('button').forEach((y) => { y.disabled = false; }); }
   })));
 }

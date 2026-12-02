@@ -112,7 +112,9 @@ for i, meta in docs.items():
         lo, hi = (1, max(tot, max(have))) if tot else (min(have), max(have))
         gaps = ranges(set(range(lo, hi + 1)) - have)
         leaves.append({'delo': delo, 'unit': unit, 'total': tot, 'from': lo, 'to': hi, 'have': ranges(have), 'gaps': gaps, 'nHave': len(have), 'nGap': sum(b - a + 1 for a, b in gaps)})
-    meta.update({'id': i, 'n': len(R), 'places': places, 'unplaced': unplaced, 'leaves': leaves})
+    # владельцы документа — кто прислал индекс (uid аккаунта): правят его источники и записи сразу (решение автора 02.12.2026)
+    owners = sorted({x['uid'] for vid, d in members[i] for x in (d.get('senders') or []) if x.get('uid')})
+    meta.update({'id': i, 'n': len(R), 'places': places, 'unplaced': unplaced, 'leaves': leaves, 'owners': owners})
     json.dump(meta, open(os.path.join(OUT, i + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     index.append({'id': i, 'type': meta['type'], 'title': meta.get('title'), 'year': meta.get('year'), 'n': len(R), 'places': len(places),
                   'gaps': sum(l['nGap'] for l in leaves if l['total'])})
