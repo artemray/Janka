@@ -107,11 +107,13 @@ function femOf(sex, name) {
   /* индекс прислали вдвоём (и больше): все отправители с тем же «что», что у первого, — одной вестью «Ирина и Игорь подали» (02.12.2026) */
   const joint = (ss) => { if (!ss || !ss.length) return null; const k = JSON.stringify(ss[0].what || ''), g = ss.filter((x) => JSON.stringify(x.what || '') === k && (x.sec || '') === (ss[0].sec || ''));
     return g.length > 1 ? { name: g.map((x) => x.name).join(L3(' и ', ' і ', ' and ')), pl: true } : ss[0]; };
+  /* имена отправителей — нынешние, из листа «Люди» по UID (в JSON документа — имя на момент присылки), 02.12.2026 */
+  const liveJoint = async (ss) => joint(ss && ss.length ? await liveNames(ss.map((x) => ({ ...x })), 'uid', 'name') : ss);
   async function senderOf(a) {   /* кто прислал — из JSON прихода (senders) */
     const m = /derevnja\.html\?v=([^&#]+)/.exec(a.href || '');   /* документы мест — senders у документа места (с 01.12.2026) */
-    if (m) { try { const j = await loadJSON(`data/villages/${m[1]}.json`); const tk = /^d:/.test(a.key || '') ? a.key.slice(2) : '', ds = (j.docs || []).filter((x) => x.senders && x.senders.length); const d = (tk && ds.find((x) => ((x.title || {}).ru || '') === tk)) || ds[0]; return d ? joint(d.senders) : null;   /* документ — по названию из ключа «d:…», а не первый попавшийся (01.12.2026: инвентарь Старинок приписывался Миките) */ } catch (e) { return null; } }
+    if (m) { try { const j = await loadJSON(`data/villages/${m[1]}.json`); const tk = /^d:/.test(a.key || '') ? a.key.slice(2) : '', ds = (j.docs || []).filter((x) => x.senders && x.senders.length); const d = (tk && ds.find((x) => ((x.title || {}).ru || '') === tk)) || ds[0]; return d ? await liveJoint(d.senders) : null;   /* документ — по названию из ключа «d:…», а не первый попавшийся (01.12.2026: инвентарь Старинок приписывался Миките) */ } catch (e) { return null; } }
     if (!/^p:/.test(a.key || '')) return null;
-    try { const j = await loadJSON(`data/parishes/${a.key.slice(2)}.json`); return joint(j.senders); } catch (e) { return null; }
+    try { const j = await loadJSON(`data/parishes/${a.key.slice(2)}.json`); return await liveJoint(j.senders); } catch (e) { return null; }
   }
 
   (async () => {
