@@ -11699,6 +11699,182 @@
    "lng": 26.879996,
    "parish": null,
    "alt": "Сорочино Сарочына Saročyna"
+  },
+  {
+   "id": "varonicy-hresk",
+   "name": {
+    "ru": "Вороничи",
+    "be": "Варонічы",
+    "en": "Varoničy"
+   },
+   "kind": {
+    "ru": "застенок",
+    "be": "засценак",
+    "en": "gentry hamlet"
+   },
+   "region": {
+    "ru": "Поликарповский сельсовет, Грэсский район, Слуцкий округ (1925–1926); Слуцкий уезд, Минская губерния",
+    "be": "Палікараўскі сельсавет, Грэскі раён, Слуцкая акруга (1925–1926); Слуцкі павет, Мінская губерня",
+    "en": "Palikaraŭka village council, Hresk district, Slutsk okrug (1925–1926); Słuck district, Minsk governorate"
+   },
+   "lat": null,
+   "lng": null,
+   "parish": null,
+   "alt": "Вороничи Варонічы Varoničy Застенок Вороничи Поликаровка Грэск Греск"
+  },
+  {
+   "id": "zialonaja-dubrova",
+   "name": {
+    "ru": "Зелёная Дуброва",
+    "be": "Зялёная Дуброва",
+    "en": "Zialonaja Dubrova"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Бобруйский уезд, Минская губерния; в 1925–1926 — Житинский сельсовет, Стародорожский район, Слуцкий округ",
+    "be": "Бабруйскі павет, Мінская губерня; у 1925–1926 — Жыцінскі сельсавет, Старадарожскі раён, Слуцкая акруга",
+    "en": "Babrujsk district, Minsk governorate; in 1925–1926 Žycin village council, Staryja Darohi district, Slutsk okrug"
+   },
+   "lat": 53.164119,
+   "lng": 28.26987,
+   "parish": null,
+   "alt": "Зелёная Дуброва Зялёная Дуброва Zialonaja Dubrova Zialionaja Dubrova Житин Старые Дороги"
+  },
+  {
+   "id": "baravisca-hlusk",
+   "name": {
+    "ru": "Боровище",
+    "be": "Баравішча",
+    "en": "Baravišča"
+   },
+   "kind": {
+    "ru": "хутор",
+    "be": "хутар",
+    "en": "farmstead"
+   },
+   "region": {
+    "ru": "Бобруйский уезд, Минская губерния (сельсовет в списках 1925–1926 не указан; хутора у Глуска)",
+    "be": "Бабруйскі павет, Мінская губерня (сельсавет у спісах 1925–1926 не пазначаны; хутары каля Глуска)",
+    "en": "Babrujsk district, Minsk governorate (the village council is not named in the 1925–1926 lists; farmsteads near Hłusk)"
+   },
+   "lat": 52.975071,
+   "lng": 28.505356,
+   "parish": null,
+   "alt": "Боровище Баравішча Baravišča хутор Боровище"
+  },
+  {
+   "id": "mascisca-2",
+   "name": {
+    "ru": "Мостище 2",
+    "be": "Масцішча 2",
+    "en": "Mascišča 2"
+   },
+   "kind": {
+    "ru": "хутор",
+    "be": "хутар",
+    "en": "farmstead"
+   },
+   "region": {
+    "ru": "Бобруйский уезд, Минская губерния (сельсовет в списках 1925–1926 не указан; хутора у Глуска)",
+    "be": "Бабруйскі павет, Мінская губерня (сельсавет у спісах 1925–1926 не пазначаны; хутары каля Глуска)",
+    "en": "Babrujsk district, Minsk governorate (the village council is not named in the 1925–1926 lists; farmsteads near Hłusk)"
+   },
+   "lat": null,
+   "lng": null,
+   "parish": null,
+   "alt": "Мостище 2 Масцішча 2 Mascišča 2 хутор Мостище"
+  },
+  {
+   "id": "bierlicau-roh",
+   "name": {
+    "ru": "Берличев Рог",
+    "be": "Берлічаў Рог",
+    "en": "Bierličaŭ Roh"
+   },
+   "kind": {
+    "ru": "хутор",
+    "be": "хутар",
+    "en": "farmstead"
+   },
+   "region": {
+    "ru": "Бобруйский уезд, Минская губерния (сельсовет в списках 1925–1926 не указан; хутора у Глуска)",
+    "be": "Бабруйскі павет, Мінская губерня (сельсавет у спісах 1925–1926 не пазначаны; хутары каля Глуска)",
+    "en": "Babrujsk district, Minsk governorate (the village council is not named in the 1925–1926 lists; farmsteads near Hłusk)"
+   },
+   "lat": null,
+   "lng": null,
+   "parish": null,
+   "alt": "Берличев Рог Берлічаў Рог Bierličaŭ Roh"
+  },
+  {
+   "id": "puciakou",
+   "name": {
+    "ru": "Путяков",
+    "be": "Пуцякоў",
+    "en": "Puciakoŭ"
+   },
+   "kind": {
+    "ru": "хутор",
+    "be": "хутар",
+    "en": "farmstead"
+   },
+   "region": {
+    "ru": "Бобруйский уезд, Минская губерния (сельсовет в списках 1925–1926 не указан; хутора у Глуска)",
+    "be": "Бабруйскі павет, Мінская губерня (сельсавет у спісах 1925–1926 не пазначаны; хутары каля Глуска)",
+    "en": "Babrujsk district, Minsk governorate (the village council is not named in the 1925–1926 lists; farmsteads near Hłusk)"
+   },
+   "lat": null,
+   "lng": null,
+   "parish": null,
+   "alt": "Путяков Пуцякоў Puciakoŭ"
+  },
+  {
+   "id": "arechauka-hlusk",
+   "name": {
+    "ru": "Ореховка",
+    "be": "Арэхаўка",
+    "en": "Arechaŭka"
+   },
+   "kind": {
+    "ru": "хутор",
+    "be": "хутар",
+    "en": "farmstead"
+   },
+   "region": {
+    "ru": "Бобруйский уезд, Минская губерния (сельсовет в списках 1925–1926 не указан; хутора у Глуска)",
+    "be": "Бабруйскі павет, Мінская губерня (сельсавет у спісах 1925–1926 не пазначаны; хутары каля Глуска)",
+    "en": "Babrujsk district, Minsk governorate (the village council is not named in the 1925–1926 lists; farmsteads near Hłusk)"
+   },
+   "lat": 52.979891,
+   "lng": 28.544317,
+   "parish": null,
+   "alt": "Ореховка Арэхаўка Arechaŭka"
+  },
+  {
+   "id": "lysaja-hara-hlusk",
+   "name": {
+    "ru": "Лысая Гора",
+    "be": "Лысая Гара",
+    "en": "Łysaja Hara"
+   },
+   "kind": {
+    "ru": "хутор",
+    "be": "хутар",
+    "en": "farmstead"
+   },
+   "region": {
+    "ru": "Бобруйский уезд, Минская губерния (сельсовет в списках 1925–1926 не указан; хутора у Глуска)",
+    "be": "Бабруйскі павет, Мінская губерня (сельсавет у спісах 1925–1926 не пазначаны; хутары каля Глуска)",
+    "en": "Babrujsk district, Minsk governorate (the village council is not named in the 1925–1926 lists; farmsteads near Hłusk)"
+   },
+   "lat": null,
+   "lng": null,
+   "parish": null,
+   "alt": "Лысая Гора Лысая Гара Łysaja Hara Лысые Горы"
   }
  ]
 }

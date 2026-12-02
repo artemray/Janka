@@ -1,0 +1,111 @@
+{
+ "id": "puciakou",
+ "name": {
+  "ru": "Путяков",
+  "be": "Пуцякоў",
+  "en": "Puciakoŭ"
+ },
+ "kind": {
+  "ru": "хутор",
+  "be": "хутар",
+  "en": "farmstead"
+ },
+ "parish": null,
+ "alt": "Путяков Пуцякоў Puciakoŭ",
+ "docs": [
+  {
+   "key": "sd1926-puciakou",
+   "type": "list",
+   "kind": "list",
+   "sheet": "1nYxmPf7yk2Ti2I7RxV7dk7r5bKJtGB4sUR5bjIT9QLM",
+   "tab": {
+    "ru": "Домохозяева",
+    "be": "Гаспадары",
+    "en": "Householders"
+   },
+   "tabShort": {
+    "ru": "дом.",
+    "be": "гасп.",
+    "en": "hh."
+   },
+   "title": {
+    "ru": "Список домохозяев (перепись 1926)",
+    "be": "Спіс гаспадароў (перапіс 1926)",
+    "en": "List of householders (1926 census)"
+   },
+   "year": "1926",
+   "filter": {
+    "col": "Место (id)",
+    "vals": [
+     "puciakou"
+    ]
+   },
+   "cols": [
+    {
+     "ru": "Фамилия",
+     "be": "Прозвішча",
+     "en": "Surname"
+    },
+    {
+     "ru": "Имя и отчество",
+     "be": "Імя і імя па бацьку",
+     "en": "Name and patronymic"
+    },
+    {
+     "ru": "Народность и листки (муж., жен., всего)",
+     "be": "Народнасць і лісткі (муж., жан., усяго)",
+     "en": "Nationality and census sheets (male, female, total)"
+    },
+    {
+     "ru": "Дело",
+     "be": "Справа",
+     "en": "File"
+    }
+   ],
+   "description": {
+    "ru": "Всесоюзная перепись населения 1926 года, «Список домохозяев» (в документе — хутор Путяков): домохозяин (как в бланке), народность и число личных листков, составленных на членов хозяйства, — мужского, женского и обоего пола. 6 хозяйств, 28 человек по листкам. Индекс набран вручную; записи как в источнике.",
+    "be": "Усесаюзны перапіс насельніцтва 1926 года, «Спіс гаспадароў» (у дакуменце — хутор Путяков): гаспадар (як у бланку), народнасць і колькасць асабовых лісткоў, складзеных на членаў гаспадаркі, — мужчынскага, жаночага і абодвух полаў. 6 гаспадарак, 28 чалавек паводле лісткоў. Індэкс набраны ўручную; запісы як у крыніцы.",
+    "en": "1926 All-Union census, “List of householders” (хутор Путяков in the document): head of household (as on the form), nationality and the number of personal census sheets filled in for the household — male, female and total. 6 households, 28 people by the sheets. The index was typed by hand; entries are as in the source."
+   },
+   "households": 6,
+   "csv": {
+    "zhiteli": "data/docs/sd1926/puciakou.csv"
+   },
+   "sources": [
+    {
+     "code": "шифр не указан",
+     "doc": "Перепись 1926 г., список домохозяев: хутор Путяков",
+     "years": "1926",
+     "leaves": "",
+     "records": "хозяйств 6",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "CSV",
+     "href": "data/docs/sd1926/puciakou.csv"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Antonij Nowak",
+     "uid": "6gfaSQ6MdcZlc5ly54jy3MWQdUe2",
+     "sex": "m",
+     "what": {
+      "ru": "список домохозяев 1926",
+      "be": "спіс гаспадароў 1926",
+      "en": "list of householders, 1926"
+     }
+    }
+   ]
+  }
+ ],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Бобруйский уезд, Минская губерния (сельсовет в списках 1925–1926 не указан; хутора у Глуска)",
+  "be": "Бабруйскі павет, Мінская губерня (сельсавет у спісах 1925–1926 не пазначаны; хутары каля Глуска)",
+  "en": "Babrujsk district, Minsk governorate (the village council is not named in the 1925–1926 lists; farmsteads near Hłusk)"
+ }
+}
