@@ -14,6 +14,8 @@ function femOf(sex, name) {
 (function () {
   if (!document.getElementById('recent')) return;
   const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
+  window.JankaVestiOwn = true;   /* колонку рисует возный — map.js её не трогает (заголовок — сразу, без «Недавно добавлено») */
+  { const h0 = document.getElementById('recent-title'); if (h0) h0.textContent = L3('Возный оглашает', 'Возны абвяшчае', 'The woźny proclaims'); }
   /* месяцы — как в листах канцелярии ВКЛ («месеца генвара …»), стилизованно (решение автора 01.12.2026) */
   const MON = ['генвара', 'фебраля', 'марца', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентебра', 'октебра', 'ноябра', 'декабра'];
   const MON_BE = ['генвара', 'фебраля', 'марца', 'апрэля', 'мая', 'іюня', 'іюля', 'аўгуста', 'сентэбра', 'актэбра', 'наябра', 'дзекабра'];
@@ -113,9 +115,23 @@ function femOf(sex, name) {
     const tip = L3('Возный — служебный человек суда в Великом Княжестве Литовском: вручал позвы, вводил во владение имениями и оглашал решения. Здесь он оглашает, кто чем пожалован на сайте, какие документы прибыли и какие важные перемены случились на сайте.',
       'Возны — службовы чалавек суда ў Вялікім Княстве Літоўскім: уручаў позвы, уводзіў у валоданне маёнткамі і абвяшчаў рашэнні. Тут ён абвяшчае, хто чым пажалаваны на сайце, якія дакументы прыбылі і якія важныя змены адбыліся на сайце.',
       'The woźny was a court officer in the Grand Duchy of Lithuania: he served summonses, put people in possession of estates and proclaimed decisions. Here he proclaims who has been granted what on the site, which documents have arrived and what important changes the site has seen.');
-    for (let i = 0; i < 40 && !window.JANKA_EDITS; i++) await new Promise((r) => setTimeout(r, 100));   /* адрес скрипта — из firebase-config.js */
-    const srv = window.JANKA_EDITS ? await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"vesti"}' }).then((r) => r.json()).catch(() => null) : null;
+    /* быстро (02.12.2026): прежний блок «Недавно добавлено» (map.js) больше не мелькает, пока сервер отвечает. Сразу рисуем
+       вести из прошлого ответа (localStorage этого устройства; в первый раз — только документы), потом — свежие с сервера. */
     const added = await loadJSON('data/added.json').catch(() => []);
+    const CK = 'janka-vesti-srv';
+    let cached = null; try { cached = JSON.parse(localStorage.getItem(CK) || 'null'); } catch (e) {}
+    let headDone = false, shownKey = null, fitNow = () => {};
+    const freshP = (async () => {
+      for (let i = 0; i < 40 && !window.JANKA_EDITS; i++) await new Promise((r) => setTimeout(r, 100));   /* адрес скрипта — из firebase-config.js */
+      return window.JANKA_EDITS ? fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"vesti"}' }).then((r) => r.json()).catch(() => null) : null;
+    })();
+    await show(cached, false);
+    const srv = await freshP;
+    if (srv && srv.vesti) { try { localStorage.setItem(CK, JSON.stringify({ vesti: srv.vesti })); } catch (e) {} }
+    await show(srv || cached, true);
+
+  async function show(srv, last) {
+    const key = JSON.stringify((srv && srv.vesti) || []); if (key === shownKey) return; shownKey = key;
     const items = [];
     /* одна весть на человека за день (решение автора 01.12.2026): пожалование в сословие и все владения этого дня — одной строкой */
     const byDay = new Map();
@@ -167,8 +183,7 @@ function femOf(sex, name) {
     };
     let only = false; try { only = localStorage.getItem('janka-vesti-docs') === '1'; } catch (e) {}
     const html = render(pickTop(only));
-    if (!html.length) return;
-    window.JankaVestiOwn = true;   /* колонку рисует возный — map.js её больше не трогает */
+    if (!html.length) { if (last && !document.querySelector('#recent li')) { window.JankaVestiOwn = false; document.dispatchEvent(new Event('janka-vesti')); } return; }   /* вестей нет — прежний блок map.js */
     const ul = document.getElementById('recent'); ul.innerHTML = html.join('');
     /* колонка вестей кончается по нижней линии «Почему „Янка“»: лишние вести снизу убираем (не меньше трёх) */
     const left = ul.closest('.recent').previousElementSibling;
@@ -181,20 +196,27 @@ function femOf(sex, name) {
       while (ul.children.length > 3 && bottom(ul.lastElementChild) > bottom(left.lastElementChild) + 2) ul.lastElementChild.remove();
       ul.style.justifyContent = '';
     };
-    fit(); let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(fit, 150); });
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    fitNow = fit; fit();
+    if (!headDone) { headDone = true; let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => fitNow(), 150); });
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitNow()); }
     const h = document.getElementById('recent-title');
-    if (h) {
+    const fb = document.querySelector('.vs-flt');
+    if (fb) fb.onclick = (e) => { const b = e.target.closest('button'); if (!b) return;
+        only = b.dataset.d === '1'; try { localStorage.setItem('janka-vesti-docs', only ? '1' : '0'); } catch (x) {}
+        fb.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+        cur = render(pickTop(only)); fit(); };
+    if (h && !fb) {
       h.innerHTML = `<span class="tip" tabindex="0" data-tip="${esc(tip)}">${esc(L3('Возный', 'Возны', 'The woźny'))}</span> ${esc(L3('оглашает', 'абвяшчае', 'proclaims'))}`;
       const f = document.createElement('div'); f.className = 'vs-flt'; f.setAttribute('role', 'group');
       f.innerHTML = [[0, L3('все', 'усе', 'all')], [1, L3('документы', 'дакументы', 'documents')]]
         .map(([k, n]) => `<button type="button" data-d="${k}" aria-pressed="${!!k === only}">${esc(n)}</button>`).join('');
       const row = document.createElement('div'); row.className = 'vs-head'; h.replaceWith(row); row.append(h, f);
-      f.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return;
+      f.onclick = (e) => { const b = e.target.closest('button'); if (!b) return;
         only = b.dataset.d === '1'; try { localStorage.setItem('janka-vesti-docs', only ? '1' : '0'); } catch (x) {}
         f.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-        cur = render(pickTop(only)); fit(); });
+        cur = render(pickTop(only)); fit(); };
     }
     document.dispatchEvent(new Event('janka-vesti'));
+  }
   })();
 })();

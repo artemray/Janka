@@ -48,6 +48,13 @@ for f in sorted(glob.glob(R + 'data/villages/*.json')):
         e['folders'].add(folder); e['years'].add(str(d['year']))
         rv = next((r for r in V.get(j['id'], {}).get('revisions', []) if r.get('key') == d['key'] or (r.get('key', '').startswith(d['key']) and str(r.get('year')) == str(d['year']))), None)
         k = rv.get('n', 0) if rv and not rv.get('dup') else 0
+        if not rv and d.get('sheet'):   # документ из своей Google-таблицы без строки в revisions (02.12.2026): считаем по запасной копии CSV
+            try:
+                import csv
+                rows = list(csv.DictReader(open(R + d['csv']['zhiteli'], encoding='utf-8')))
+                flt = d.get('filter') or {}
+                k = sum(1 for r in rows if not flt or r.get(flt.get('col', ''), '') in flt.get('vals', []))
+            except Exception: k = 0
         e['n'] += k or 0; e['places'][j['id']] = e['places'].get(j['id'], 0) + (k or 0)
 for g, e in G.items():
     ys = sorted(e['years']); yr = ys[0] if len(ys) == 1 else f'{ys[0]}–{ys[-1]}'
