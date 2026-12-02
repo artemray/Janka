@@ -72,9 +72,12 @@
       'The email address is used for signing in and for notices about a new letter on the site. There are no newsletters. The data is not sold or shared with third parties; it is kept only in the services named above.'))}
 
   ${sec(['Удаление', 'Выдаленне', 'Deletion'],
-    P('Аккаунт можно удалить в любой момент на странице аккаунта: вход, имя и почта удаляются из Firebase. Свои воспоминания можно удалить там же заранее. Принятые правки и присланные документы остаются частью индекса. Чтобы убрать имя из подписей и строку из служебной таблицы, достаточно написать владельцу сайта через «Почту» на сайте.',
-      'Акаўнт можна выдаліць у любы момант на старонцы акаўнта: уваход, імя і пошта выдаляюцца з Firebase. Свае ўспаміны можна выдаліць там жа загадзя. Прынятыя праўкі і дасланыя дакументы застаюцца часткай індэкса. Каб прыбраць імя з подпісаў і радок са службовай табліцы, дастаткова напісаць уладальніку сайта праз «Пошту» на сайце.',
-      'The account can be deleted at any time on the account page: sign-in, name and email are removed from Firebase. Your memories can be deleted there beforehand. Accepted corrections and submitted documents remain part of the index. To have your name removed from credits and your row removed from the working spreadsheet, write to the site owner through the site’s Mail.') +
+    P('Аккаунт можно удалить в любой момент на странице аккаунта, после подтверждения. Удаляются вход в Firebase и почта — из всех служебных таблиц; снимаются тег, пол и владения, участник убирается из рейтинга. Имя в подписях заменяется на «Удалённый аккаунт».',
+      'Акаўнт можна выдаліць у любы момант на старонцы акаўнта, пасля пацверджання. Выдаляюцца ўваход у Firebase і пошта — з усіх службовых табліц; здымаюцца тэг, пол і ўладанні, удзельнік прыбіраецца з рэйтынгу. Імя ў подпісах замяняецца на «Выдалены акаўнт».',
+      'The account can be deleted at any time on the account page, after a confirmation. The Firebase sign-in and the email address are deleted, the latter from all working spreadsheets; the tag, gender and holdings are removed, and the member leaves the ranking. The name in credits is replaced with “Deleted account”.') +
+    P('Присланные документы, принятые правки и воспоминания остаются на сайте с подписью «Удалённый аккаунт». Свои воспоминания можно удалить и целиком — на странице аккаунта, до удаления аккаунта. Письма, уже отправленные другим участникам, остаются у получателей.',
+      'Дасланыя дакументы, прынятыя праўкі і ўспаміны застаюцца на сайце з подпісам «Выдалены акаўнт». Свае ўспаміны можна выдаліць і цалкам — на старонцы акаўнта, да выдалення акаўнта. Лісты, ужо адпраўленыя іншым удзельнікам, застаюцца ў атрымальнікаў.',
+      'Submitted documents, accepted corrections and memories stay on the site, signed “Deleted account”. Your memories can also be deleted entirely on the account page before the account is deleted. Letters already sent to other members stay with their recipients.') +
     `<p><a href="akkaunt.html">${esc(L3('Страница аккаунта', 'Старонка акаўнта', 'Account page'))}</a></p>`)}
   `);
 })();

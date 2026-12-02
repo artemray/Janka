@@ -17,7 +17,7 @@ const I18N = {
     soon: 'Слой «%» готовится — скоро появится.', whyTitle: 'О чём этот проект', recentTitle: 'Недавно добавлено', allParishes: 'Все приходы',
     why1: 'О своих предках многие из нас знают совсем немного. Их имена записаны в метрических книгах, ревизских сказках и инвентарях, но эти документы лежат в архивах, написаны старым почерком на разных языках, и добраться до них бывает непросто.',
     why2: '«Янка» собирает их в одном месте, в увлекательном, немного игровом виде: рукописи становятся таблицами, деревни и храмы — точками на карте. Так история становится доступнее, а мы — ближе к своим предкам и своей культуре. Проект назван в честь Янки Малиновского — первого предка из XIX века, найденного автором в потёртой записи метрической книги.',
-    footer1: 'Данные открыты: таблицы можно скачать в CSV и Excel', footer2: 'Ссылаясь на индекс, указывайте архивный шифр дела', privacy: 'Конфиденциальность',
+    footer1: 'Данные открыты: таблицы можно скачать в CSV и Excel', footer2: 'Ссылаясь на индекс, указывайте архивный шифр дела', privacy: 'Конфиденциальность', deletedAcc: 'Удалённый аккаунт',
     back: '← Карта', finds: 'Интересные находки', moreFinds: 'другие находки ↻', byYear: 'Записи по годам', hover: 'Наведите на столбец',
     year: 'год', dlTitle: 'Скачать весь индекс прихода', dlText: 'Файл «для ИИ» — один текстовый файл с описанием колонок: загрузите его в Claude или ChatGPT и задавайте вопросы по записям.',
     sourcesTitle: 'Источники', code: 'Архив, шифр', years: 'Годы', what: 'Что проиндексировано', scans: 'Сканы',
@@ -42,7 +42,7 @@ const I18N = {
     soon: 'Пласт «%» рыхтуецца — хутка з’явіцца.', whyTitle: 'Пра што гэты праект', recentTitle: 'Нядаўна дададзена', allParishes: 'Усе парафіі',
     why1: 'Пра сваіх продкаў многія з нас ведаюць зусім няшмат. Іх імёны запісаны ў метрычных кнігах, рэвізскіх казках і інвентарах, але гэтыя дакументы ляжаць у архівах, напісаныя старым почыркам на розных мовах, і дабрацца да іх бывае няпроста.',
     why2: '«Янка» збірае іх у адным месцы, у захапляльным, трохі гульнявым выглядзе: рукапісы становяцца табліцамі, вёскі і храмы — пунктамі на карце. Так гісторыя робіцца даступнейшай, а мы — бліжэйшымі да сваіх продкаў і сваёй культуры. Праект названы ў гонар Янкі Маліноўскага — першага продка з XIX стагоддзя, знойдзенага аўтарам у пацёртым запісе метрычнай кнігі.',
-    footer1: 'Даныя адкрытыя: табліцы можна спампаваць у CSV і Excel', footer2: 'Спасылаючыся на індэкс, указвайце архіўны шыфр справы', privacy: 'Канфідэнцыйнасць',
+    footer1: 'Даныя адкрытыя: табліцы можна спампаваць у CSV і Excel', footer2: 'Спасылаючыся на індэкс, указвайце архіўны шыфр справы', privacy: 'Канфідэнцыйнасць', deletedAcc: 'Выдалены акаўнт',
     back: '← Мапа', finds: 'Цікавыя знаходкі', moreFinds: 'іншыя знаходкі ↻', byYear: 'Запісы па гадах', hover: 'Навядзіце на слупок',
     year: 'год', dlTitle: 'Спампаваць увесь індэкс парафіі', dlText: 'Файл «для ШІ» — адзін тэкставы файл з апісаннем калонак: загрузіце яго ў Claude або ChatGPT і задавайце пытанні па запісах.',
     sourcesTitle: 'Крыніцы', code: 'Архіў, шыфр', years: 'Гады', what: 'Што праіндэксавана', scans: 'Сканы',
@@ -67,7 +67,7 @@ const I18N = {
     soon: 'The “%” layer is being prepared.', whyTitle: 'What this project is about', recentTitle: 'Recently added', allParishes: 'All parishes',
     why1: 'Many of us know very little about our ancestors. Their names are written in parish registers, revision lists and inventories, but these documents sit in archives, in old handwriting and in many languages, and they can be hard to reach.',
     why2: 'Janka brings them together in one place, in an engaging, slightly playful form: manuscripts become tables, villages and churches become points on the map. This makes history more accessible and brings us closer to our ancestors and our culture. The project is named after Janka Malinoŭski, the first 19th-century ancestor the author found in a worn entry of a parish register.',
-    footer1: 'Open data: tables can be downloaded as CSV and Excel', footer2: 'When citing the index, give the archival reference', privacy: 'Privacy',
+    footer1: 'Open data: tables can be downloaded as CSV and Excel', footer2: 'When citing the index, give the archival reference', privacy: 'Privacy', deletedAcc: 'Deleted account',
     back: '← Map', finds: 'Interesting finds', moreFinds: 'more finds ↻', byYear: 'Records by year', hover: 'Hover over a bar',
     year: '', dlTitle: 'Download the full parish index', dlText: 'The “for AI” file is a single text file with column descriptions: upload it to Claude or ChatGPT and ask questions about the records.',
     sourcesTitle: 'Sources', code: 'Archive reference', years: 'Years', what: 'Indexed', scans: 'Scans',
@@ -118,6 +118,7 @@ async function liveNames(list, uidKey, nameKey) {
 }
 const personOpt = (p) => `${p.name || '—'}${p.tag ? ' @' + p.tag : ''} · ${p.uid}`;
 function esc(v) {
+  if (v === 'Удалённый аккаунт') v = t('deletedAcc');   /* подпись удалённого аккаунта (сервер пишет по-русски), 02.12.2026 */
   return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 }
 

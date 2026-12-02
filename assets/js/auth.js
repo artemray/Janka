@@ -24,7 +24,9 @@ const S = {
   account: L3('Аккаунт', 'Акаўнт', 'Account'),
   logout: L3('Выйти', 'Выйсці', 'Sign out'),
   del: L3('Удалить аккаунт', 'Выдаліць акаўнт', 'Delete account'),
-  delSure: L3('Аккаунт будет удалён без возможности восстановления. Удалить?', 'Акаўнт будзе выдалены беззваротна. Выдаліць?', 'The account will be deleted permanently. Delete it?'),
+  delSure: L3('Вы уверены, что хотите удалить аккаунт? Вход, почта и имя будут удалены без возможности восстановления. Присланные документы, правки и воспоминания останутся на сайте с подписью «Удалённый аккаунт».',
+    'Вы ўпэўненыя, што хочаце выдаліць акаўнт? Уваход, пошта і імя будуць выдаленыя беззваротна. Дасланыя дакументы, праўкі і ўспаміны застануцца на сайце з подпісам «Выдалены акаўнт».',
+    'Are you sure you want to delete the account? Sign-in, email and name will be deleted permanently. Submitted documents, corrections and memories will stay on the site, signed “Deleted account”.'),
   delYes: L3('Да, удалить', 'Так, выдаліць', 'Yes, delete'),
   cancel: L3('Отмена', 'Адмена', 'Cancel'),
   deleted: L3('Аккаунт удалён.', 'Акаўнт выдалены.', 'The account has been deleted.'),
@@ -44,9 +46,11 @@ const S = {
   saved: L3('Сохранено', 'Захавана', 'Saved'),
   editName: L3('Изменить имя', 'Змяніць імя', 'Change name'),
   soon: L3('Здесь появятся личные функции сайта.', 'Тут з’явяцца асабістыя функцыі сайта.', 'Personal features of the site will appear here.'),
-  privacy: L3('Что хранится: почта, имя и дата регистрации — в Firebase (сервис Google), через который работает вход. Данные никому не передаются и нигде не публикуются. Аккаунт можно удалить в любой момент на этой странице.',
-    'Што захоўваецца: пошта, імя і дата рэгістрацыі — у Firebase (сэрвіс Google), праз які працуе ўваход. Дадзеныя нікому не перадаюцца і нідзе не публікуюцца. Акаўнт можна выдаліць у любы момант на гэтай старонцы.',
-    'What is stored: your email, name and sign-up date, in Firebase (a Google service) that handles sign-in. The data is not shared or published. You can delete the account on this page at any time.'),
+  privacy: L3('Почта, имя и дата регистрации хранятся в Firebase (сервис Google), через который работает вход. Почта нигде не показывается и никому не передаётся. Аккаунт можно удалить в любой момент на этой странице.',
+    'Пошта, імя і дата рэгістрацыі захоўваюцца ў Firebase (сэрвіс Google), праз які працуе ўваход. Пошта нідзе не паказваецца і нікому не перадаецца. Акаўнт можна выдаліць у любы момант на гэтай старонцы.',
+    'Your email, name and sign-up date are stored in Firebase (a Google service) that handles sign-in. The email is never shown or shared. You can delete the account on this page at any time.'),
+  privMore: L3('Подробнее', 'Падрабязней', 'More'),
+  delErr: L3('Не удалось удалить аккаунт. Попробуйте ещё раз позже.', 'Не атрымалася выдаліць акаўнт. Паспрабуйце яшчэ раз пазней.', 'The account could not be deleted. Please try again later.'),
   pleaseLogin: L3('Войдите, чтобы открыть аккаунт.', 'Увайдзіце, каб адкрыць акаўнт.', 'Sign in to open your account.'),
 };
 const ERR = {
@@ -257,7 +261,7 @@ function drawPage(u) {
       <div class="acct-confirm" hidden><p>${esc(S.delSure)}</p><button type="button" class="btn-line danger" data-yes>${esc(S.delYes)}</button><button type="button" class="linkbtn" data-no>${esc(S.cancel)}</button></div>
     </div>
     <p class="acct-soon">${esc(S.soon)}</p>
-    <p class="acct-priv">${esc(S.privacy)}</p>`;
+    <p class="acct-priv">${esc(S.privacy)} <a href="privatnost.html">${esc(S.privMore)}</a></p>`;
   document.dispatchEvent(new CustomEvent('janka-acct-drawn'));
   const m = page.querySelector('[data-m]'), say = (t1, ok) => { m.textContent = t1; m.classList.toggle('ok', !!ok); };
   /* имя — как всё на сайте: текст и карандаш, по щелчку поле */
@@ -283,9 +287,17 @@ function drawPage(u) {
   page.querySelector('[data-del]').addEventListener('click', () => { cf.hidden = false; });
   page.querySelector('[data-no]').addEventListener('click', () => { cf.hidden = true; });
   page.querySelector('[data-yes]').addEventListener('click', async () => {
-    try { await A.deleteUser(u); page.innerHTML = `<p class="desc">${esc(S.deleted)}</p>`; } catch (e) {
-      say(errText(e));
-      if (e.code === 'auth/requires-recent-login') { await A.signOut(auth); }
+    /* 02.12.2026: удаляет сервер — снимает почту, тег и владения в таблицах, имя в подписях → «Удалённый аккаунт»,
+       воспоминания и правки остаются; вход удаляет в Firebase сам (без повторного входа). */
+    const yes = page.querySelector('[data-yes]'); yes.disabled = true;
+    let r = null;
+    try { r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'deleteMe', token: await u.getIdToken() }) })).json(); } catch (e) {}
+    if (!r || (!r.ok && r.err !== 'firebase')) { say(S.delErr); yes.disabled = false; return; }
+    if (!r.ok) {   /* таблицы очищены, но вход сервер удалить не смог — удаляем отсюда */
+      try { await A.deleteUser(u); } catch (e) { say(errText(e)); if (e.code === 'auth/requires-recent-login') await A.signOut(auth); return; }
     }
+    try { Object.keys(localStorage).filter((k) => k.indexOf(u.uid) >= 0).forEach((k) => localStorage.removeItem(k)); sessionStorage.clear(); } catch (e) {}
+    try { await A.signOut(auth); } catch (e) {}
+    page.innerHTML = `<p class="desc">${esc(S.deleted)}</p>`;
   });
 }
