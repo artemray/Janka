@@ -189,10 +189,12 @@ td.nowrap { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .more { padding: 10px 12px; }
 .pager { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; font-size: 14px; color: var(--muted); }
 .pager select { font: 15px var(--sans); color: var(--ink); min-height: 36px; padding: 0 8px; margin-left: 6px; background: var(--paper); border: 1px solid #CFC4AC; border-radius: 8px; }
-.pages { display: flex; align-items: center; gap: 12px; }
-.pages button { min-height: 36px; padding: 0 12px; border: 1px solid var(--ink); border-radius: 8px; background: none; }
-.pages button:disabled { opacity: .35; cursor: default; }
-.more button { min-height: 40px; padding: 0 16px; border: 1px solid var(--ink); border-radius: 8px; background: none; }
+/* листание таблиц — единый вид на всём сайте (решение автора 02.12.2026): «← Назад», «стр. N из M», «Вперёд →» с промежутками */
+.pages { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.pages > span, .dk-recs .more > span { font-size: 14px; color: var(--grey); min-width: 90px; text-align: center; }
+.pages button, .more button { min-height: 34px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; background: none; color: var(--teal); font-size: 14px; cursor: pointer; }
+.pages button:hover:not(:disabled), .more button:hover:not(:disabled) { border-color: var(--teal); }
+.pages button:disabled, .more button:disabled { opacity: .4; cursor: default; }
 .count { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
 
 .dl { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: center; justify-content: space-between; padding: 18px 20px; background: var(--paper); border-radius: 12px; box-shadow: 0 1px 0 var(--line); }
@@ -1142,9 +1144,5 @@ b.hit { font-weight: 700; color: var(--ink); }
 .pub-list b { font-weight: 600; display: block; }
 .pub-list span { font-size: 13px; opacity: .75; }
 .pub-list li.empty { padding: 10px 12px; }
-/* листание записей на странице документа: кнопки с промежутком, номер страницы между ними */
+/* листание записей на странице документа: кнопки по центру (вид кнопок — общий, .pages / .more button) */
 .dk-recs .more { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; }
-.dk-recs .more button { min-height: 34px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; color: var(--teal); font-size: 14px; }
-.dk-recs .more button:hover:not(:disabled) { border-color: var(--teal); }
-.dk-recs .more button:disabled { opacity: .4; cursor: default; }
-.dk-recs .more span { font-size: 14px; color: var(--grey); min-width: 90px; text-align: center; }
