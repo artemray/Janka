@@ -918,6 +918,7 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .book-pg button { min-height: 0; width: 24px; height: 24px; padding: 0; border: 1px solid var(--line); border-radius: 6px; background: none; color: var(--teal); font: 15px/1 var(--sans); cursor: pointer; }
 .book-pg button:disabled { color: var(--line); cursor: default; }
 .book-row .wal-op { white-space: nowrap; font-weight: 600; overflow: hidden; }
+.book-w { text-wrap: pretty; }   /* без одного слова на второй строке (02.12.2026) */
 .book-w small { color: var(--muted); }
 
 /* «Индекс прислал: … ✉ написать» в шапке храма (30.11.2026) */
