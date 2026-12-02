@@ -13,9 +13,9 @@
  "rite": "latin",
  "panorama": "img/rakau-kasciol-panorama.webp",
  "description": {
-  "ru": "Римско-католический приход в местечке Раков, Минский уезд. Отдельные записи 1822–1891 годов по семьям Борздыни, Кучкунов, Козельщизны и соседних деревень — браки и предбрачные экзамены, крещения и погребения; прочитаны по сканам волонтёрского проекта «Ракаў Архіў» и индексу Geneteka с помощью ИИ и ещё не сверены. Записи 1925–1931 годов — экстракты метрик из книги Я. Янушкевіча «Сем шчасьлівых гадоў: Ракаўская парафія 1925–1931» (оригиналы — НИАБ): 986 рождений, 249 браков, 505 смертей; текст — по-польски, как в книге.",
-  "be": "Рымска-каталіцкая парафія ў мястэчку Ракаў, Мінскі павет. Асобныя запісы 1822–1891 гадоў па сем’ях Барздыні, Кучкуноў, Казельшчызны і суседніх вёсак — шлюбы і перадшлюбныя экзамены, хрышчэнні і пахаванні; прачытаныя па сканах валанцёрскага праекта «Ракаў Архіў» і індэксе Geneteka з дапамогай ШІ і яшчэ не звераныя. Запісы 1925–1931 гадоў — экстракты метрык з кнігі Я. Янушкевіча «Сем шчасьлівых гадоў: Ракаўская парафія 1925–1931» (арыгіналы — НГАБ): 986 нараджэнняў, 249 шлюбаў, 505 смерцяў; тэкст — па-польску, як у кнізе.",
-  "en": "Roman Catholic parish in the town of Rakaŭ, Minsk district. Individual entries of 1822–1891 for families of Barzdyń, Kučkuny, Kazieĺščyzna and nearby villages — marriages and pre-marriage examinations, baptisms and burials, read from the scans of the volunteer project “Rakaŭ Archiŭ” and the Geneteka index with the help of AI; not checked yet. Entries of 1925–1931 are register extracts from J. Januszkiewicz’s book “Siem ščaslivych hadoŭ: Rakaŭskaja parafija 1925–1931” (originals in the National Historical Archives of Belarus): 986 births, 249 marriages, 505 deaths; the text is in Polish, as in the book."
+  "ru": "Римско-католический приход в местечке Раков, Минский уезд. Отдельные записи 1822–1891 годов по семьям Борздыни, Кучкунов, Козельщизны и соседних деревень — браки и предбрачные экзамены, крещения и погребения; прочитаны по сканам волонтёрского проекта «Ракаў Архіў» и индексу Geneteka с помощью ИИ и ещё не сверены. Записи 1925–1931 годов — экстракты метрик из книги Я. Янушкевіча «Сем шчасьлівых гадоў: Ракаўская парафія 1925–1931» (оригиналы — НИАБ): 986 рождений, 249 браков, 505 смертей; текст — по-польски, как в книге. Погребения 1846–1848 годов (192 записи) — ИИ-индексация части 3 метрической книги («о умерших»); не сверены.",
+  "be": "Рымска-каталіцкая парафія ў мястэчку Ракаў, Мінскі павет. Асобныя запісы 1822–1891 гадоў па сем’ях Барздыні, Кучкуноў, Казельшчызны і суседніх вёсак — шлюбы і перадшлюбныя экзамены, хрышчэнні і пахаванні; прачытаныя па сканах валанцёрскага праекта «Ракаў Архіў» і індэксе Geneteka з дапамогай ШІ і яшчэ не звераныя. Запісы 1925–1931 гадоў — экстракты метрык з кнігі Я. Янушкевіча «Сем шчасьлівых гадоў: Ракаўская парафія 1925–1931» (арыгіналы — НГАБ): 986 нараджэнняў, 249 шлюбаў, 505 смерцяў; тэкст — па-польску, як у кнізе. Пахаванні 1846–1848 гадоў (192 запісы) — ШІ-індэксацыя часткі 3 метрычнай кнігі («аб памерлых»); не звераныя.",
+  "en": "Roman Catholic parish in the town of Rakaŭ, Minsk district. Individual entries of 1822–1891 for families of Barzdyń, Kučkuny, Kazieĺščyzna and nearby villages — marriages and pre-marriage examinations, baptisms and burials, read from the scans of the volunteer project “Rakaŭ Archiŭ” and the Geneteka index with the help of AI; not checked yet. Entries of 1925–1931 are register extracts from J. Januszkiewicz’s book “Siem ščaslivych hadoŭ: Rakaŭskaja parafija 1925–1931” (originals in the National Historical Archives of Belarus): 986 births, 249 marriages, 505 deaths; the text is in Polish, as in the book. Burials of 1846–1848 (192 entries) are an AI index of part 3 of the register book (deaths); not checked yet."
  },
  "records": {
   "kreshchenija": "data/parishes/rakau-kasciol/kreshchenija.csv",
@@ -46,9 +46,9 @@
   }
  ],
  "chartNote": {
-  "ru": "выборочно: 1822–1891; 1925–1931 — по книге Я. Янушкевіча",
-  "be": "выбарачна: 1822–1891; 1925–1931 — паводле кнігі Я. Янушкевіча",
-  "en": "selective: 1822–1891; 1925–1931 — from J. Januszkiewicz’s book"
+  "ru": "выборочно: 1822–1891; погребения 1846–1848 — ИИ-индекс; 1925–1931 — по книге Я. Янушкевіча",
+  "be": "выбарачна: 1822–1891; пахаванні 1846–1848 — ШІ-індэкс; 1925–1931 — паводле кнігі Я. Янушкевіча",
+  "en": "selective: 1822–1891; burials 1846–1848 — AI index; 1925–1931 — from J. Januszkiewicz’s book"
  },
  "finds": [
   {
@@ -169,6 +169,12 @@
    "years": "1925–1931",
    "records": "крещения 986, браки 249, погребения 505",
    "link": ""
+  },
+  {
+   "code": "Метрическая книга Раковского костёла, ч. 3 (о умерших), 1846–1848 (шифр не установлен)",
+   "years": "1846–1848",
+   "records": "погребения 192",
+   "link": ""
   }
  ],
  "alt": "Раков Ракаў Rakaŭ Raków Rakow Rakov Раковский костёл Ракаўскі касцёл костёл Девы Марии Розария Янушкевіч Januszkiewicz Сем шчасьлівых гадоў",
@@ -183,6 +189,17 @@
     "be": "метрыкі 1925–1931",
     "en": "registers 1925–1931"
    }
+  },
+  {
+   "name": "Влади Слав",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "погребения 1846–1848 (ИИ)",
+    "be": "пахаванні 1846–1848 (ШІ)",
+    "en": "burials 1846–1848 (AI)"
+   },
+   "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2"
   }
  ]
 }
