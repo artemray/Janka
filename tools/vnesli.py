@@ -33,6 +33,9 @@ for f in sorted(glob.glob('data/parishes/*.json')):
     default = 'records' if d.get('records') else 'lists' if d.get('lists') else 'sostav'
     by = {}
     for s in snd:
+        if s.get('n'):   # точное число строк этого человека (когда в приходе есть и чужие строки), 02.12.2026
+            out[s['uid']] = out.get(s['uid'], 0) + int(s['n'])
+            continue
         by.setdefault(s.get('sec') or default, set()).add(s['uid'])
     for sec, uids in by.items():
         for u in uids:

@@ -1152,6 +1152,18 @@
      "records": "89 чел.",
      "link": ""
     }
+   ],
+   "senders": [
+    {
+     "name": "Игорь",
+     "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+     "sex": "m",
+     "what": {
+      "ru": "переход в православие 1865",
+      "be": "пераход у праваслаўе 1865",
+      "en": "conversion to Orthodoxy, 1865"
+     }
+    }
    ]
   },
   {
@@ -1197,6 +1209,18 @@
      "leaves": "857 л.",
      "records": "402 чел.",
      "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Игорь",
+     "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+     "sex": "m",
+     "what": {
+      "ru": "переход в православие 1866",
+      "be": "пераход у праваслаўе 1866",
+      "en": "conversion to Orthodoxy, 1866"
+     }
     }
    ]
   },

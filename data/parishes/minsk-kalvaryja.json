@@ -187,5 +187,19 @@
   }
  ],
  "alt": "Минск Мінск Mińsk Minsk Кальвария Кальварыя Kalwaria костёл касцёл kościół",
- "sheet": "1hn2YatSLW-QpfuX8ET8iU8Ps9Sh6CfXIFcZXUXHRMVI"
+ "sheet": "1hn2YatSLW-QpfuX8ET8iU8Ps9Sh6CfXIFcZXUXHRMVI",
+ "senders": [
+  {
+   "name": "Игорь",
+   "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+   "sex": "m",
+   "sec": "records",
+   "n": 21,
+   "what": {
+    "ru": "выписки из метрик 1893",
+    "be": "выпіскі з метрык 1893",
+    "en": "metric book extracts, 1893"
+   }
+  }
+ ]
 }

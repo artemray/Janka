@@ -57,6 +57,18 @@
      "records": "74 чел.",
      "link": ""
     }
+   ],
+   "senders": [
+    {
+     "name": "Игорь",
+     "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+     "sex": "m",
+     "what": {
+      "ru": "переход в православие 1866–1869",
+      "be": "пераход у праваслаўе 1866–1869",
+      "en": "conversion to Orthodoxy, 1866–1869"
+     }
+    }
    ]
   }
  ]

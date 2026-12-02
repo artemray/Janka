@@ -117,6 +117,18 @@
      "records": "89 чел.",
      "link": ""
     }
+   ],
+   "senders": [
+    {
+     "name": "Игорь",
+     "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+     "sex": "m",
+     "what": {
+      "ru": "переход в православие 1865",
+      "be": "пераход у праваслаўе 1865",
+      "en": "conversion to Orthodoxy, 1865"
+     }
+    }
    ]
   }
  ],

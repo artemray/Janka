@@ -935,5 +935,19 @@
     "km": 15.4
    }
   ]
- }
+ },
+ "senders": [
+  {
+   "name": "Игорь",
+   "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+   "sex": "m",
+   "sec": "records",
+   "n": 6,
+   "what": {
+    "ru": "выписки из метрик 1908",
+    "be": "выпіскі з метрык 1908",
+    "en": "metric book extracts, 1908"
+   }
+  }
+ ]
 }

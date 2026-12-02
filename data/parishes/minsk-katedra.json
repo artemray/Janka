@@ -424,5 +424,19 @@
  "sheet": "1_zj7-KWHeaNRAkkf0-iw-7-2BTUCRrbRpuoBDmQzX0g",
  "conv": [
   "per-136-1-41750"
+ ],
+ "senders": [
+  {
+   "name": "Игорь",
+   "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+   "sex": "m",
+   "sec": "records",
+   "n": 280,
+   "what": {
+    "ru": "выписки из метрик 1793–1893",
+    "be": "выпіскі з метрык 1793–1893",
+    "en": "metric book extracts, 1793–1893"
+   }
+  }
  ]
 }

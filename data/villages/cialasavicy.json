@@ -1001,6 +1001,18 @@
      "records": "89 чел.",
      "link": ""
     }
+   ],
+   "senders": [
+    {
+     "name": "Игорь",
+     "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+     "sex": "m",
+     "what": {
+      "ru": "переход в православие 1865",
+      "be": "пераход у праваслаўе 1865",
+      "en": "conversion to Orthodoxy, 1865"
+     }
+    }
    ]
   },
   {
@@ -1047,6 +1059,18 @@
      "records": "402 чел.",
      "link": ""
     }
+   ],
+   "senders": [
+    {
+     "name": "Игорь",
+     "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+     "sex": "m",
+     "what": {
+      "ru": "переход в православие 1866",
+      "be": "пераход у праваслаўе 1866",
+      "en": "conversion to Orthodoxy, 1866"
+     }
+    }
    ]
   },
   {
@@ -1092,6 +1116,18 @@
      "leaves": "",
      "records": "15 чел.",
      "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Игорь",
+     "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+     "sex": "m",
+     "what": {
+      "ru": "переход в католичество 1905",
+      "be": "пераход у каталіцтва 1905",
+      "en": "conversion to Catholicism, 1905"
+     }
     }
    ]
   },
