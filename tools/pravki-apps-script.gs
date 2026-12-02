@@ -149,7 +149,7 @@ function person(d) {
   const want = (Array.isArray(d.uids) ? d.uids : []).map(String).filter((x) => /^[A-Za-z0-9]{10,40}$/.test(x)).slice(0, 20);
   const acc = {}, people = {};
   if (!want.length) return { ok: true, people };
-  rows('Правки').forEach((r) => { if (String(r[1]).trim() === 'внесено') acc[String(r[11])] = (acc[String(r[11])] || 0) + 1; });
+  Object.assign(acc, acceptedBy());   /* правка = запись целиком (02.12.2026) */
   rows('Люди').forEach((r) => { const uid = String(r[0]); if (want.indexOf(uid) < 0 || people[uid]) return;
     people[uid] = { name: String(r[1] || '').slice(0, 80), rank: normRank(r[5]), sex: String(r[7] || ''),
       lands: String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean), accepted: acc[uid] || 0,
@@ -220,7 +220,7 @@ function okRecs() {
 function owners() {
   const c = CacheService.getScriptCache(), hit = c.get('owners3'); if (hit) return JSON.parse(hit);
   const o = {}, kal = {}, people = {}, acc = {};
-  rows('Правки').forEach((r) => { if (String(r[1]).trim() === 'внесено') acc[String(r[11])] = (acc[String(r[11])] || 0) + 1; });
+  Object.assign(acc, acceptedBy());   /* правка = запись целиком (02.12.2026) */
   rows('Люди').forEach((r) => { const st = normRank(r[5]); if (st === 'крестьянин') return;
     const uid = String(r[0]), ls = String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean);
     if (!ls.length) return;
@@ -245,7 +245,7 @@ function rating() {
     people[uid] = { name: String(r[1] || '').trim().split(/\s+/)[0].slice(0, 40), rank: normRank(r[5]), sex: String(r[7] || ''),
       lands: String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean) }; });
   const ed = {}, uniq = {};
-  rows('Правки').forEach((r) => { const uid = String(r[11]); if (!people[uid] || String(r[1]).trim() !== 'внесено') return;
+  editGroups().forEach((g) => { const uid = g.uid, r = g.r; if (!people[uid] || g.st !== 'внесено') return;
     ed[uid] = (ed[uid] || 0) + 1; (uniq[uid] = uniq[uid] || {})[[r[5], r[4], r[3]].join('|')] = 1; });
   /* новые записи — строки внесённых документов, которые человек прислал (сайт считает tools/vnesli.py → data/vnesli.json) */
   let vn = {};
@@ -520,9 +520,10 @@ function admin() {
   const E = rows('Правки'), O = rows('Операции'), A = rows('Доступ');
   const per = {};
   const get = (uid) => (per[uid] = per[uid] || { accepted: 0, pending: 0, rejected: 0, ops: 0, spent: 0, reviewed: 0 });
-  E.forEach((r) => { const st = String(r[1]).trim(), x = get(String(r[11]));
-    if (st === 'внесено') { x.accepted++; if (!editPays(r)) x.free = (x.free || 0) + 1; } else if (st === 'отклонено') x.rejected++; else x.pending++;
-    if (r[14]) get(String(r[14])).reviewed++; });
+  EG = null; const G = editGroups();   /* правка = запись целиком (02.12.2026) */
+  G.forEach((g) => { const st = g.st, x = get(g.uid);
+    if (st === 'внесено') { x.accepted++; if (!editPays(g.r)) x.free = (x.free || 0) + 1; } else if (st === 'отклонено') x.rejected++; else x.pending++;
+    Object.keys(g.revs).forEach((by) => { get(by).reviewed++; }); });
   O.forEach((r) => { get(String(r[1])).ops += parseInt(r[3], 10) || 0; });
   A.forEach((r) => { get(String(r[1])).spent += parseInt(r[5], 10) || 0; });
   if (ss().getSheetByName('Воспоминания')) rows('Воспоминания').forEach((r) => { if (r[6]) get(String(r[6])).reviewed++; });
@@ -537,9 +538,11 @@ function admin() {
         + docShare(String(r[0]), normRank(r[5]), String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean)).coins + x.ops - x.spent };
   }).sort((a, b) => (b.last > a.last ? 1 : -1));
   const cnt = { 'новая': 0, 'внести': 0, 'сомнительно': 0, 'внесено': 0, 'отклонено': 0 };
-  E.forEach((r) => { const st = String(r[1]).trim() || 'новая'; cnt[st] = (cnt[st] || 0) + 1; });
-  const recent = E.slice(-300).reverse().map((r) => ({ date: fd(r[0]), status: String(r[1]), page: String(r[2]), recId: String(r[3]), sheet: String(r[4]),
-    table: String(r[5]), col: String(r[6]), old: String(r[7]), now: String(r[8]), why: String(r[9]), who: String(r[10]), note: String(r[13] || '') }));
+  G.forEach((g) => { cnt[g.st] = (cnt[g.st] || 0) + 1; });
+  const recent = G.slice(-300).reverse().map((g) => { const r = g.rows[0];
+    return { date: fd(r[0]), status: g.st, page: String(r[2]), recId: String(r[3]), sheet: String(r[4]), table: String(r[5]),
+      fields: g.rows.filter((x) => String(x[6])).map((x) => ({ col: String(x[6]), old: String(x[7]), now: String(x[8]), status: String(x[1]) })),
+      col: String(r[6]), old: String(r[7]), now: String(r[8]), why: String(r[9]), who: String(r[10]), note: g.rows.map((x) => String(x[13] || '')).filter(String).filter((x, i, a) => a.indexOf(x) === i).join('; ') }; });
   return { ok: true, people, edits: cnt, recent, claims: claimList(), prices: p, editsUrl: SpreadsheetApp.getActive().getUrl() };
 }
 function setRank(d) {
@@ -569,19 +572,43 @@ function credit(d, u) {
 
 /* ---------- разбор правок дедичем (и князем) ---------- */
 const rowKey = (r) => [r[0] instanceof Date ? r[0].getTime() : String(r[0]), r[3], r[6], r[11]].join('|');
+/* одна правка = одна запись целиком (решение автора 02.12.2026): поля одной отправки формы — строки листа «Правки»
+   с одной датой (до миллисекунды), одной записью и одним автором; считаются, разбираются и оплачиваются как одна правка.
+   Старые правки сводятся так же. g.st — внесено (хоть одно поле внесено), новая (что-то ждёт разбора), сомнительно, отклонено. */
+const gKey = (r) => [r[0] instanceof Date ? r[0].getTime() : String(r[0]), r[3], r[11]].join('|');
+let EG = null;
+function editGroups() {
+  if (EG) return EG;
+  const by = {}, list = [];
+  rows('Правки').forEach((r) => { const k = gKey(r); let g = by[k]; if (!g) { g = by[k] = { key: k, rows: [] }; list.push(g); } g.rows.push(r); });
+  list.forEach((g) => {
+    const st = g.rows.map((r) => String(r[1]).trim() || 'новая'), has = (x) => st.indexOf(x) >= 0;
+    g.st = has('внесено') ? 'внесено' : has('новая') || has('внести') ? 'новая' : has('сомнительно') ? 'сомнительно' : 'отклонено';
+    g.r = g.rows.find((r) => String(r[1]).trim() === 'внесено') || g.rows[0];
+    g.uid = String(g.r[11]);
+    g.revs = {}; g.rows.forEach((r) => { if (String(r[14] || '')) g.revs[String(r[14])] = 1; });
+    g.chk = g.rows.some((r) => String(r[15] || '').trim());
+  });
+  return (EG = list);
+}
+const acceptedBy = () => { const acc = {}; editGroups().forEach((g) => { if (g.st === 'внесено') acc[g.uid] = (acc[g.uid] || 0) + 1; }); return acc; };
+const reviewedEdits = (uid) => editGroups().filter((g) => g.revs[uid]).length;
 function reviewer(u) { const r = rank(u.localId), my = lands(u.localId); return r === GK ? { all: true, my, r } : HOLDERS.indexOf(r) >= 0 && my.length ? { all: false, my, r } : null; }
 function queue(u) {
   MEMO = MEMO || {};   // листы и состав волостей читаются один раз на запрос (только чтение)
   const R = reviewer(u); if (!R) return { ok: false, err: 'forbidden' };
   const v = ss().getSheetByName('Правки').getDataRange().getValues(), list = [];
-  let reviewed = 0;
-  for (let i = 1; i < v.length; i++) if (String(v[i][14]) === u.localId) reviewed++;
-  reviewed += memCount(u.localId) + placeCount(u.localId);
-  for (let i = v.length - 1; i >= 1 && list.length < 100; i--) {
+  const reviewed = reviewedEdits(u.localId) + memCount(u.localId) + placeCount(u.localId);
+  /* одна карточка = одна правка записи: все новые поля одной отправки вместе (02.12.2026) */
+  const by = {};
+  for (let i = v.length - 1; i >= 1; i--) {
     const r = v[i], st = String(r[1]).trim() || 'новая', t = pageTarget(r[2]);
     if (st !== 'новая' || String(r[11]) === u.localId || !(R.all || covers(u.localId, R.r, R.my, t))) continue;
-    list.push({ row: i + 1, key: rowKey(r), date: fd(r[0]), target: t, page: String(r[2]), recId: String(r[3]), sheet: String(r[4]), table: String(r[5]),
-      col: String(r[6]), old: String(r[7]), now: String(r[8]), why: String(r[9]), who: String(r[10]), note: String(r[13] || '') });
+    const k = gKey(r);
+    if (!by[k]) { if (list.length >= 100) continue;
+      by[k] = { group: 1, key: k, date: fd(r[0]), target: t, page: String(r[2]), recId: String(r[3]), sheet: String(r[4]), table: String(r[5]),
+        why: String(r[9]), who: String(r[10]), note: String(r[13] || ''), fields: [] }; list.push(by[k]); }
+    by[k].fields.unshift({ row: i + 1, key: rowKey(r), col: String(r[6]), old: String(r[7]), now: String(r[8]) });
   }
   return { ok: true, list, places: placeQueue(u), reviewed, all: R.all, lands: R.my, prices: prices() };
 }
@@ -592,26 +619,39 @@ function review(d, u) {
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
   try {
     const sh = ss().getSheetByName('Правки'), v = sh.getDataRange().getValues();
-    let i = (parseInt(d.row, 10) || 0) - 1;
-    if (!(i >= 1 && v[i] && rowKey(v[i]) === String(d.key))) i = v.findIndex((r, j) => j > 0 && rowKey(r) === String(d.key));
-    if (i < 1) return { ok: false, err: 'gone' };
-    const r = v[i];
-    if ((String(r[1]).trim() || 'новая') !== 'новая') return { ok: false, err: 'done', status: String(r[1]) };
-    if (String(r[11]) === u.localId) return { ok: false, err: 'own' };
-    if (!(R.all || covers(u.localId, R.r, R.my, pageTarget(r[2])))) return { ok: false, err: 'forbidden' };
-    let st, note, by = u.localId;
+    /* правка целиком (02.12.2026): d.key — ключ отправки (gKey), разбираются все её новые поля сразу; d.vals — {ключ поля: значение} поправленные разбирающим.
+       Старый сайт (d.row + ключ поля) — одно поле, как раньше */
+    let idx = [];
+    if (d.group) { v.forEach((r, j) => { if (j > 0 && gKey(r) === String(d.key)) idx.push(j); }); }
+    else { let i = (parseInt(d.row, 10) || 0) - 1;
+      if (!(i >= 1 && v[i] && rowKey(v[i]) === String(d.key))) i = v.findIndex((r, j) => j > 0 && rowKey(r) === String(d.key));
+      if (i >= 1) idx = [i]; }
+    if (!idx.length) return { ok: false, err: 'gone' };
+    const open_ = idx.filter((i) => (String(v[i][1]).trim() || 'новая') === 'новая');
+    if (!open_.length) return { ok: false, err: 'done', status: String(v[idx[0]][1]) };
+    const r0 = v[open_[0]];
+    if (String(r0[11]) === u.localId) return { ok: false, err: 'own' };
+    if (!(R.all || covers(u.localId, R.r, R.my, pageTarget(r0[2])))) return { ok: false, err: 'forbidden' };
+    const vals = d.vals && typeof d.vals === 'object' ? d.vals : {};
+    let st, by = u.localId; const notes = {}, put = {};
     if (verdict === 'accept') {
-      if (!String(r[6]).trim()) return { ok: false, err: 'nocol' };
-      const val = d.value != null ? s(d.value, 1000) : String(r[8]);
-      const res = applyEdit(r[5], r[4], r[3], r[6], r[7], val);
-      if (res !== true) return { ok: false, err: 'apply', msg: res };
-      st = 'внесено'; note = 'принято: ' + nm + ', ' + day + (val !== String(r[8]) ? '; внесено «' + val + '»' : '') + (why ? '; ' + why : '');
-      if (val !== String(r[8])) sh.getRange(i + 1, 9).setValue(txt(val));
-    } else if (verdict === 'reject') { st = 'отклонено'; note = 'отклонено: ' + nm + ', ' + day + (why ? '; ' + why : ''); }
-    else { st = 'сомнительно'; by = ''; note = 'передано составителю: ' + nm + ', ' + day + (why ? '; ' + why : ''); }
+      if (!open_.some((i) => String(v[i][6]).trim())) return { ok: false, err: 'nocol' };
+      for (const i of open_) {
+        const r = v[i]; if (!String(r[6]).trim()) continue;
+        const k = rowKey(r), val = k in vals ? s(vals[k], 1000) : !d.group && d.value != null ? s(d.value, 1000) : String(r[8]);
+        const res = applyEdit(r[5], r[4], r[3], r[6], r[7], val);
+        if (res !== true) return { ok: false, err: 'apply', msg: String(r[6]) + ': ' + res };   // уже внесённые поля при повторе совпадут («уже стоит»)
+        put[i] = val; notes[i] = 'принято: ' + nm + ', ' + day + (val !== String(r[8]) ? '; внесено «' + val + '»' : '') + (why ? '; ' + why : '');
+      }
+      st = 'внесено';
+    } else if (verdict === 'reject') { st = 'отклонено'; open_.forEach((i) => { notes[i] = 'отклонено: ' + nm + ', ' + day + (why ? '; ' + why : ''); }); }
+    else { st = 'сомнительно'; by = ''; open_.forEach((i) => { notes[i] = 'передано составителю: ' + nm + ', ' + day + (why ? '; ' + why : ''); }); }
     if (!String(sh.getRange(1, 15).getValue())) sh.getRange(1, 15).setValue('Рассмотрел (UID)');
-    sh.getRange(i + 1, 2).setValue(st);
-    sh.getRange(i + 1, 14, 1, 2).setValues([[note, by]]);
+    open_.forEach((i) => {
+      if (put[i] != null && put[i] !== String(v[i][8])) sh.getRange(i + 1, 9).setValue(txt(put[i]));
+      sh.getRange(i + 1, 2).setValue(st);
+      sh.getRange(i + 1, 14, 1, 2).setValues([[notes[i] || ('принято: ' + nm + ', ' + day), by]]);
+    });
     CacheService.getScriptCache().remove('owners3');
     return { ok: true, status: st };
   } finally { lock.releaseLock(); }
@@ -1082,7 +1122,7 @@ function memFill() {
 function events() {
   if (MEMO && MEMO.__ev) return MEMO.__ev;
   const ev = [];   // t — храм/место, a — автор, k — e (запись) / p (место) / m (воспоминание), ok — внесено (грош автору)
-  rows('Правки').forEach((r) => { const st = String(r[1]).trim(); if ((st === 'внесено' || st === 'отклонено') && !String(r[15] || '').trim()) ev.push({ t: pageTarget(r[2]), a: String(r[11]), k: 'e', ok: st === 'внесено' }); });
+  editGroups().forEach((g) => { if ((g.st === 'внесено' || g.st === 'отклонено') && !g.chk) ev.push({ t: pageTarget(g.r[2]), a: g.uid, k: 'e', ok: g.st === 'внесено' }); });   /* правка = запись целиком */
   const sh = ss().getSheetByName('Места');
   if (sh) { const seen_ = {}; sh.getDataRange().getValues().slice(1).forEach((r) => { const q = String(r[9]), st = String(r[7]).trim();
     if (!q || seen_[q] || (st !== 'внесено' && st !== 'отклонено')) return; seen_[q] = 1; ev.push({ t: String(r[1]), a: String(r[6]), k: 'p', ok: st === 'внесено' }); }); }
@@ -1156,25 +1196,27 @@ let CHK = null;
 function checkedInfo() {
   if (CHK) return CHK;
   const free = {}, minus = {}, recBy = {}, last = {};
-  rows('Правки').forEach((r) => {
-    if (String(r[1]).trim() !== 'внесено') return;
-    const rec = [r[5], r[4], r[3]].join('|'), fld = rec + '|' + r[6], a = String(r[11]);
-    if (String(r[15] || '').trim()) {
-      if (recBy[rec] && recBy[rec][a]) free[rowKey(r)] = 1;
-      else if (last[fld] && last[fld] !== a) minus[last[fld]] = (minus[last[fld]] || 0) + 1;
+  /* по правкам целиком (02.12.2026): гроша нет или минус — один на правку записи, а не на каждое поле */
+  editGroups().forEach((g) => {
+    if (g.st !== 'внесено') return;
+    const r = g.r, rec = [r[5], r[4], r[3]].join('|'), a = g.uid, acc = g.rows.filter((x) => String(x[1]).trim() === 'внесено');
+    if (g.chk) {
+      if (recBy[rec] && recBy[rec][a]) free[g.key] = 1;
+      else { const lost = {}; acc.forEach((x) => { const l = last[rec + '|' + x[6]]; if (l && l !== a) lost[l] = 1; });
+        Object.keys(lost).forEach((l) => { minus[l] = (minus[l] || 0) + 1; }); }
     }
-    (recBy[rec] = recBy[rec] || {})[a] = 1; last[fld] = a;
+    (recBy[rec] = recBy[rec] || {})[a] = 1; acc.forEach((x) => { last[rec + '|' + x[6]] = a; });
   });
   return (CHK = { free, minus });
 }
-function editPays(r) { return !((/^внесено сразу/.test(String(r[13] || '')) && manualSet()[pageTarget(r[2])]) || checkedInfo().free[rowKey(r)]); }
+function editPays(r) { return !((/^внесено сразу/.test(String(r[13] || '')) && manualSet()[pageTarget(r[2])]) || checkedInfo().free[gKey(r)]); }
 function wallet(uid) {
   const p = prices();
   const ed = { new: 0, accepted: 0, doubt: 0, rejected: 0 };
   let reviewed = 0;
   reviewed += memCount(uid) + placeCount(uid);   /* разобранные воспоминания (лист «Воспоминания») и предложения мест (лист «Места») */
-  rows('Правки').forEach((r) => { if (String(r[14]) === uid) reviewed++; if (String(r[11]) !== uid) return; const st = String(r[1]).trim();
-    if (st === 'внесено') { ed.accepted++; if (!editPays(r)) ed.free = (ed.free || 0) + 1; } else if (st === 'отклонено') ed.rejected++; else if (st === 'сомнительно') ed.doubt++; else ed.new++; });
+  editGroups().forEach((g) => { if (g.revs[uid]) reviewed++; if (g.uid !== uid) return; const st = g.st;   /* правка = запись целиком (02.12.2026) */
+    if (st === 'внесено') { ed.accepted++; if (!editPays(g.r)) ed.free = (ed.free || 0) + 1; } else if (st === 'отклонено') ed.rejected++; else if (st === 'сомнительно') ed.doubt++; else ed.new++; });
   ed.accepted += (placeStats()[uid] || {}).acc || 0;   /* принятые названия, точки и объединения мест — тоже правки */
   const ops = rows('Операции').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], coins: parseInt(r[3], 10) || 0, why: String(r[4]), from: String(r[5] || '') }));
   const acc = rows('Доступ').filter((r) => String(r[1]) === uid).map((r) => ({ date: r[0], what: String(r[3]), until: r[4] || null, coins: parseInt(r[5], 10) || 0 }));
@@ -1196,8 +1238,8 @@ function me(u) {
   /* «Скарбовая книга» (30.11.2026): приходы и расходы — начисления составителя (лист «Операции»: за что, кто внёс),
      внесённые правки по дням (кто разобрал — колонка O), гроши за разбор, покупки */
   const fmt = (d) => Utilities.formatDate(new Date(d), 'GMT', 'yyyy-MM-dd'), byDay = {};
-  rows('Правки').forEach((r) => { if (String(r[11]) !== u.localId || String(r[1]).trim() !== 'внесено' || !r[0] || !editPays(r)) return;
-    const k = fmt(r[0]); byDay[k] = byDay[k] || { n: 0, from: {} }; byDay[k].n++; const by = String(r[14] || ''); if (by) byDay[k].from[by] = 1; });
+  editGroups().forEach((g) => { const r = g.r; if (g.uid !== u.localId || g.st !== 'внесено' || !r[0] || !editPays(r)) return;
+    const k = fmt(r[0]); byDay[k] = byDay[k] || { n: 0, from: {} }; byDay[k].n++; Object.keys(g.revs).forEach((by) => { byDay[k].from[by] = 1; }); });
   const names = {}; rows('Люди').forEach((r) => { names[String(r[0])] = String(r[1] || ''); });
   const edits = Object.keys(byDay).map((k) => ({ date: k, coins: byDay[k].n * w.p.edit, why: 'edits:' + byDay[k].n,
     from: Object.keys(byDay[k].from).map((x) => names[x] || '').filter(String).join(', ') }));
@@ -1280,7 +1322,7 @@ function memReview(d, u) {
   } finally { lock.releaseLock(); }
   return { ok: true, counted: true, reviewed: reviewedOf(u.localId) };
 }
-const reviewedOf = (uid) => rows('Правки').filter((r) => String(r[14]) === uid).length + memCount(uid);
+const reviewedOf = (uid) => reviewedEdits(uid) + memCount(uid);
 
 function checkUser(token) {
   if (!token) return null;

@@ -84,12 +84,13 @@ function draw(box, q) {
   view();
   if (location.hash === '#razbor') sec.scrollIntoView({ block: 'start' });
   sec.querySelectorAll('.rz-card').forEach((c) => c.querySelectorAll('[data-v]').forEach((b) => b.addEventListener('click', async () => {
-    const e = q.list[+c.dataset.i], msg = c.querySelector('.rz-res'), inp = c.querySelector('.rz-new');
+    const e = q.list[+c.dataset.i], msg = c.querySelector('.rz-res');
     c.querySelectorAll('button').forEach((x) => { x.disabled = true; });
     msg.textContent = '…'; msg.className = 'rz-res';
     try {
-      const extra = { row: e.row, key: e.key, verdict: b.dataset.v, why: c.querySelector('.rz-why-in').value.trim() };
-      if (b.dataset.v === 'accept' && inp && inp.value !== e.now) extra.value = inp.value;
+      /* правка записи целиком (решение автора 02.12.2026): все поля одной отправки разбираются одной кнопкой */
+      const extra = { group: 1, key: e.key, verdict: b.dataset.v, why: c.querySelector('.rz-why-in').value.trim(), vals: {} };
+      if (b.dataset.v === 'accept') c.querySelectorAll('.rz-new').forEach((inp) => { const f = e.fields[+inp.dataset.f]; if (f && inp.value !== f.now) extra.vals[f.key] = inp.value; });
       const r = await api('review', extra);
       if (!r.ok) {
         msg.textContent = r.err === 'apply' ? `${S.err.apply} ${r.msg}` : S.err[r.err] || S.err.any; msg.className = 'rz-res bad';
@@ -107,11 +108,12 @@ function draw(box, q) {
 }
 
 function card(e, i) {
+  const cols = (e.fields || []).filter((f) => f.col);
   return `<article class="rz-card" data-i="${i}">
     <p class="rz-where"><a href="${esc(pageOf(e))}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a> · ${esc(S.rec)} <b>${esc(e.recId)}</b>${e.sheet ? ` · ${esc(e.sheet)}` : ''}<span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
-    ${e.col ? `<div class="rz-ch"><span class="rz-col">${esc(e.col)}</span><s>${esc(e.old || '—')}</s><span aria-hidden="true">→</span><input class="rz-new" value="${esc(e.now)}" maxlength="1000"></div>` : `<p class="mem-none">${esc(S.noCol)}</p>`}
+    ${cols.length ? e.fields.map((f, k) => (f.col ? `<div class="rz-ch"><span class="rz-col">${esc(f.col)}</span><s>${esc(f.old || '—')}</s><span aria-hidden="true">→</span><input class="rz-new" data-f="${k}" value="${esc(f.now)}" maxlength="1000"></div>` : '')).join('') : `<p class="mem-none">${esc(S.noCol)}</p>`}
     ${e.why ? `<p class="rz-why">${esc(e.why)}</p>` : ''}
-    <div class="rz-btns">${e.col ? `<button type="button" class="btn-line" data-v="accept">${esc(S.accept)}</button>` : ''}<button type="button" class="btn-line rz-no" data-v="reject">${esc(S.reject)}</button><button type="button" class="linkbtn" data-v="pass">${esc(S.pass)}</button>
+    <div class="rz-btns">${cols.length ? `<button type="button" class="btn-line" data-v="accept">${esc(S.accept)}</button>` : ''}<button type="button" class="btn-line rz-no" data-v="reject">${esc(S.reject)}</button><button type="button" class="linkbtn" data-v="pass">${esc(S.pass)}</button>
       <input class="rz-why-in" placeholder="${esc(S.why)}" maxlength="500"></div>
     <p class="rz-res" role="status"></p>
   </article>`;

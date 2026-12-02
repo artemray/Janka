@@ -88,7 +88,7 @@
     <h2>${esc(L3('Как получить грош', 'Як атрымаць грош', 'How to earn a grosz'))}</h2>
     <p class="r-note">${esc(L3('Любому человеку — по 1 грошу за каждое из этих дел, когда его примут:', 'Любому чалавеку — па 1 грошу за кожную з гэтых спраў, калі яе прымуць:', 'Anyone gets 1 grosz for each of these once it is accepted:'))}</p>
     <ul class="r-earn">
-      <li><span>${coin()}</span>${esc(L3('правка записи', 'праўка запісу', 'a correction to a record'))}</li>
+      <li><span>${coin()}</span><span>${esc(L3('правка записи', 'праўка запісу', 'a correction to a record'))}<small class="r-sub">${esc(L3('вся запись целиком, сколько бы полей в ней ни исправили', 'увесь запіс цалкам, колькі б палёў у ім ні выправілі', 'the whole record, however many fields were corrected'))}</small></span></li>
       <li><span>${coin()}</span>${esc(L3('перенесённая точка деревни на карте', 'перанесены пункт вёскі на мапе', 'a village point moved on the map'))}</li>
       <li><span>${coin()}</span>${esc(L3('исправленное название деревни', 'выпраўленая назва вёскі', 'a corrected village name'))}</li>
       <li><span>${coin()}</span>${esc(L3('воспоминание', 'успамін', 'a memory'))}</li>
