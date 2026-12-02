@@ -33,6 +33,14 @@ const S = {
   done: L3('Готово! Правка внесена.', 'Гатова! Праўка ўнесена.', 'Done! The correction has been entered.'),
   doneQ: L3('Правка отправлена на рассмотрение.', 'Праўка адпраўлена на разгляд.', 'The correction has been sent for review.'),
   sendingT: L3('Правка отправляется… Окно можно не закрывать: ответ таблицы иногда идёт до полуминуты.', 'Праўка адпраўляецца… Акно можна не закрываць: адказ табліцы часам ідзе да паўхвіліны.', 'Sending… The table sometimes takes up to half a minute to answer.'),
+  addRec: L3('Добавить запись', 'Дадаць запіс', 'Add a record'), addSrc: L3('Добавить источник', 'Дадаць крыніцу', 'Add a source'),
+  newT: L3('Новая запись', 'Новы запіс', 'New record'), newSrcT: L3('Новый источник', 'Новая крыніца', 'New source'),
+  newLead: L3('Заполните поля как в источнике, без перевода и исправлений. Запись добавится в таблицу после рассмотрения (правки).', 'Запоўніце палі як у крыніцы, без перакладу і выпраўленняў. Запіс дададзецца ў табліцу пасля разгляду (праўкі).', 'Fill in the fields as in the source, without translating or correcting. The record is added to the table once it has been reviewed.'),
+  newLeadT: (r) => L3(`Вы — ${rankName(r, sexOf(ctx.auth.currentUser))}: запись добавится в таблицу сразу. Поля — как в источнике, без перевода и исправлений.`, `Вы — ${rankName(r, sexOf(ctx.auth.currentUser))}: запіс дададзецца ў табліцу адразу. Палі — як у крыніцы, без перакладу і выпраўленняў.`, `You are a ${rankName(r, sexOf(ctx.auth.currentUser))}: the record goes into the table at once. Fields as in the source, without translating or correcting.`),
+  need: (c) => L3(`Заполните обязательные поля: ${c}.`, `Запоўніце абавязковыя палі: ${c}.`, `Please fill in the required fields: ${c}.`),
+  added: (id) => L3(`Готово! Запись добавлена${id ? ': ' + id : ''}.`, `Гатова! Запіс дададзены${id ? ': ' + id : ''}.`, `Done! The record has been added${id ? ': ' + id : ''}.`),
+  addedQ: L3('Спасибо! Запись отправлена и добавится после рассмотрения.', 'Дзякуй! Запіс адпраўлены і дададзецца пасля разгляду.', 'Thank you! The record has been sent and will be added once reviewed.'),
+  add: L3('Добавить', 'Дадаць', 'Add'), addSend: L3('Отправить на рассмотрение', 'Адправіць на разгляд', 'Submit for review'),
   sending: L3('отправляется…', 'адпраўляецца…', 'sending…'), sent: L3('отправлена', 'адпраўлена', 'sent'), retry: L3('повторить', 'паўтарыць', 'retry'),
   lastOnPage: L3('Это последняя запись на этой странице таблицы.', 'Гэта апошні запіс на гэтай старонцы табліцы.', 'This is the last record on this page of the table.'),
   err: L3('Не получилось отправить. Попробуйте ещё раз.', 'Не атрымалася адправіць. Паспрабуйце яшчэ раз.', 'Could not submit. Please try again.'),
@@ -45,7 +53,9 @@ let ctx;
   if (!window.JANKA_EDITS) return;
   ctx = await window.JankaReady;
   if (!ctx) return;
-  document.addEventListener('click', (e) => { const b = e.target.closest('.fix[data-fix]'); if (b) { e.preventDefault(); openDialog(+b.dataset.fix); } });
+  document.addEventListener('click', (e) => { const b = e.target.closest('.fix[data-fix]'); if (b) { e.preventDefault(); openDialog(+b.dataset.fix); }
+    const a = e.target.closest('.add-rec[data-tpl]'); if (a) { e.preventDefault(); openAdd(+a.dataset.tpl); } });
+  let t = 0; new MutationObserver(() => { clearTimeout(t); t = setTimeout(addButtons, 300); }).observe(document.body, { childList: true, subtree: true }); addButtons();
   document.body.classList.add('can-fix');
 })();
 
@@ -146,5 +156,80 @@ function openDialog(i) {
     sentN = sentN || 1;
     if (next !== null) openDialog(next);
     else f.outerHTML = `<p class="al-msg ok fix-end">${esc(S.sendingT)}</p><p class="mem-none">${esc(S.lastOnPage)}</p>`;   /* итог — по ответу сервера: «внесена» или «на рассмотрении» */
+  });
+}
+
+/* ---------- новая запись / новый источник в имеющейся таблице (решение автора 02.12.2026) ----------
+   Кнопка под каждой таблицей с ✎, у которой есть Google-таблица (не «поверх запасной копии»). Права — как у правки:
+   владелец документа, дедич, калятар, державца, староста, великий князь добавляют сразу, остальные — на рассмотрение.
+   У записи обязательны лист, имя, фамилия и место — те из них, что есть среди колонок листа. */
+const NEED = [/^(лист|листы|кадр|страниц)/i, /^(имя|умерш|жених$|невеста$)/i, /^фамилия/i, /(населённый пункт|деревня|^место$|откуда)/i];
+const NEED_SRC = [/^документ/i];
+function addButtons() {
+  const L = (window.JankaRecs || { list: [] }).list, seen = {};
+  L.forEach((r, i) => {
+    if (!r || !r.sheetId || r.over || !r.sheet) return;
+    const k = r.sheetId + '|' + r.sheet; if (seen[k]) return;
+    const b = document.querySelector(`.fix[data-fix="${i}"]`), tb = b && b.closest('table'); if (!tb) return;
+    seen[k] = 1;
+    const box = tb.parentElement && /wrap|scroll/.test(tb.parentElement.className) ? tb.parentElement : tb;
+    const nx = box.nextElementSibling;
+    if (nx && nx.classList.contains('add-rec-row')) { nx.querySelector('.add-rec').dataset.tpl = i; return; }
+    const p = document.createElement('p'); p.className = 'add-rec-row';
+    p.innerHTML = `<button type="button" class="linkbtn add-rec" data-tpl="${i}">＋ ${esc(r.sheet === 'Источники' ? S.addSrc : S.addRec)}</button>`;
+    box.after(p);
+  });
+}
+function openAdd(ti) {
+  const tpl = (window.JankaRecs || { list: [] }).list[ti];
+  if (!tpl) return;
+  if (!ctx.auth.currentUser) return window.JankaLogin();
+  let d = document.getElementById('fix-dlg');
+  if (!d) {
+    d = document.createElement('dialog'); d.id = 'fix-dlg'; d.className = 'acct-dlg mem-dlg fix-dlg';
+    d.innerHTML = '<div class="fix-body"></div><ul class="fix-log" aria-live="polite"></ul>';
+    document.body.appendChild(d);
+  }
+  const body = d.querySelector('.fix-body'), log = d.querySelector('.fix-log');
+  const u = ctx.auth.currentUser, row = tpl.row, role = myRole(), isSrc = tpl.sheet === 'Источники';
+  const cols = Object.keys(row).filter((c) => c && !HIDE.test(c) && !PRIVATE.test(c));
+  const need = (isSrc ? NEED_SRC : NEED).map((re) => cols.find((c) => re.test(c) && !/погребен|\(id\)/i.test(c))).filter(Boolean);
+  /* на странице деревни место подставляется как у соседних записей этой таблицы (написание источника) */
+  const plc = !isSrc && /^v:/.test(targetId()) ? cols.find((c) => NEED[3].test(c) && !/погребен|\(id\)|откуда/i.test(c)) : '';
+  const field = (c) => `<label class="fix-f"><span>${esc(c)}${need.includes(c) ? ' <b class="req">*</b>' : ''}</span><input data-col="${esc(c)}" value="${c === plc ? esc(String(row[c] || '')) : ''}"></label>`;
+  const h1 = document.querySelector('h1'), title = h1 ? h1.textContent.trim() : '';
+  body.innerHTML = `<button type="button" class="al-x" aria-label="${esc(S.cancel)}">×</button><h2>${esc(isSrc ? S.newSrcT : S.newT)}</h2>
+    <p class="mem-lead">${esc(role ? S.newLeadT(role) : S.newLead)}</p>
+    <p class="fix-rec">${esc(tpl.sheet)}</p>
+    ${u.emailVerified ? `<form class="mem-form">
+      <div class="fix-grid">${cols.map(field).join('')}</div>
+      <label class="fix-why">${esc(S.why)}${role ? ` <small>(${esc(S.opt)})</small>` : ''}<textarea name="why" rows="2" maxlength="2000">${esc(lastWhy)}</textarea></label>
+      <label class="chk"><input type="checkbox" name="anon"${lastAnon ? ' checked' : ''}> ${esc(S.anon)}${u.displayName ? ` <small>(${esc(u.displayName)})</small>` : ''}</label>
+      <p class="al-msg" role="status"></p>
+      <div class="mem-btns"><button type="submit" class="al-main">${esc(role ? S.add : S.addSend)}</button><span class="fix-key">Ctrl+Enter</span></div>
+    </form>` : `<p class="al-msg">${esc(S.verify)}</p>`}`;
+  body.querySelector('.al-x').addEventListener('click', () => d.close());
+  if (!d.open) d.showModal();
+  const f = body.querySelector('form'); if (!f) return;
+  const msg = body.querySelector('.al-msg');
+  if (!role) roleSoon().then((r) => { if (r && d.open && body.contains(f) && ![...f.querySelectorAll('[data-col]')].some((x) => x.value.trim())) openAdd(ti); });
+  f.addEventListener('keydown', (e) => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); f.requestSubmit(); } });
+  const first = f.querySelector('[data-col]'); if (first) first.focus({ preventScroll: true });
+  f.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const val = (c) => (f.querySelector(`[data-col="${CSS.escape(c)}"]`) || {}).value || '';
+    const miss = need.filter((c) => !val(c).trim());
+    f.querySelectorAll('[data-col]').forEach((x) => x.classList.toggle('bad', miss.includes(x.dataset.col)));
+    if (miss.length) { msg.textContent = S.need(miss.join(', ')); return; }
+    const why = f.why.value.trim();
+    if (!role && why.length < 5) { msg.textContent = S.whyShort; f.why.focus(); return; }
+    const changes = cols.map((c) => ({ col: c, old: '', new: val(c).trim() })).filter((c) => c.new);
+    /* ревизия: «Ревизия» и «Год» служебные (окно их не показывает) — те же, что у остальных записей листа */
+    if ('Ревизия' in row) ['Ревизия', 'Год'].forEach((c) => { if (c in row && String(row[c] || '').trim()) changes.push({ col: c, old: '', new: String(row[c]).trim() }); });
+    lastWhy = why; lastAnon = f.anon.checked;
+    f.outerHTML = `<p class="al-msg ok fix-end">${esc(S.sendingT)}</p>`;
+    send({ add: 1, target: targetId(), doc: window.JankaDoc || '', page: location.href.slice(0, 300), title: title.slice(0, 150), recId: 'новая запись', sheet: tpl.sheet, sheetId: `https://docs.google.com/spreadsheets/d/${tpl.sheetId}/edit`,
+      changes: changes.slice(0, 30), comment: why, anon: lastAnon, name: u.displayName || '', lang: LANG }, isSrc ? S.newSrcT : S.newT, log, null,
+      (a) => { const p = body.querySelector('.fix-end'); if (!p) return; p.textContent = !a ? S.err : a.applied ? S.added(a.id) : S.addedQ; });
   });
 }

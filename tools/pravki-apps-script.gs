@@ -85,6 +85,7 @@ function addEdit(d, u) {
   cache.put(k, String(n + 1), 3600);
   const ch = (Array.isArray(d.changes) ? d.changes : []).slice(0, 30);
   const comment = s(d.comment, 2000);
+  if (d.add) return addNew(d, u, ch, comment, trusted, doc);
   if ((!trusted && comment.length < 5) || !s(d.recId, 60)) return { ok: false, err: 'data' };
   /* #doc= — документ правки (если адрес страницы его не называет); over=1 — сайт показывает запись по запасной копии, внесённое значение ложится поверх неё */
   const over = !!d.over, tags = [doc && !docOf(s(d.page, 300).replace(/#.*$/, '')) ? 'doc=' + encodeURIComponent(doc) : '', over ? 'over=1' : ''].filter(String);
@@ -109,6 +110,60 @@ function addEdit(d, u) {
   lock.releaseLock();
   if (applied) CacheService.getScriptCache().remove('okrecs');
   return { ok: true, applied, queued: list.length - applied };
+}
+
+/* ---------- новая запись или новый источник в имеющейся таблице (решение автора 02.12.2026) ----------
+   Те же правила, что у правки: владелец документа, дедич, державца, староста, великий князь — вносится сразу; остальные — на рассмотрение.
+   В листе «Правки» это одна правка (одна отправка формы): строки с «Запись» = NEW, «Было» пусто; после внесения NEW заменяется на ID новой строки.
+   Грош — как за правку (одна правка = одна запись). У записи обязательны лист, имя, фамилия и место (сайт проверяет то же по колонкам листа). */
+const NEW = 'новая запись';
+function addNew(d, u, ch, comment, trusted, doc) {
+  ch = ch.filter((c) => s(c.col, 100) && s(c.new, 1000).trim());
+  if (!ch.length || (!trusted && comment.length < 5) || !s(d.sheet, 100) || !/\/d\/[\w-]{20,}/.test(s(d.sheetId, 200))) return { ok: false, err: 'data' };
+  const tags = [doc && !docOf(s(d.page, 300).replace(/#.*$/, '')) ? 'doc=' + encodeURIComponent(doc) : ''].filter(String);
+  const page = s(d.page, 300).replace(/#.*$/, '') + (tags.length ? '#' + tags.join('&') : '');
+  const who_ = d.anon ? '' : s(u.displayName || d.name, 80);
+  let id = NEW, note = 'новая запись', st = 'новая';
+  if (trusted) {
+    const res = addRow(d.sheetId, d.sheet, ch.map((c) => [s(c.col, 100), s(c.new, 1000)]));
+    if (res.id) { id = res.id; st = 'внесено'; note = 'новая запись; внесено сразу (' + rank(u.localId) + ')'; }
+    else note = 'новая запись; не внесено сразу: ' + res.err;
+  }
+  const at = new Date();
+  const list = ch.map((c) => [at, st, page, id, s(d.sheet, 100), s(d.sheetId, 100), s(c.col, 100), '', s(c.new, 1000), comment, who_, u.localId, s(d.lang, 5), note, '', '']);
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  append('Правки', list);
+  lock.releaseLock();
+  if (st === 'внесено') CacheService.getScriptCache().remove('okrecs');
+  return { ok: true, applied: st === 'внесено' ? 1 : 0, queued: st === 'внесено' ? 0 : 1, id: st === 'внесено' ? id : '' };
+}
+/* дописать строку в конец листа: ID — следующий по образцу последних ID листа (MDZ-R1858-0001 → …-5704); лист без колонки ID (Источники) — «ИСТ-N» */
+function addRow(url, sheetName, pairs, held) {   /* held — блокировку уже держит разбор */
+  const m = /\/d\/([\w-]{20,})/.exec(String(url || '')) || /^([\w-]{20,})$/.exec(String(url || ''));
+  if (!m) return { err: 'нет ссылки на таблицу' };
+  let book; try { book = SpreadsheetApp.openById(m[1]); } catch (e) { return { err: 'таблица не открылась' }; }
+  const sh = book.getSheetByName(String(sheetName || ''));
+  if (!sh) return { err: 'нет листа «' + sheetName + '»' };
+  const lock = held ? null : LockService.getScriptLock(); if (lock) lock.waitLock(10000);
+  try {
+    const head = sh.getRange(1, 1, 1, sh.getLastColumn()).getDisplayValues()[0].map((h) => String(h).trim());
+    const row = head.map(() => ''), miss = [];
+    pairs.forEach(([c, v]) => { const i = head.indexOf(String(c).trim()); if (i >= 0) row[i] = v; else miss.push(c); });
+    if (miss.length === pairs.length) return { err: 'на листе нет таких колонок' };
+    const idCol = head.indexOf('ID'), last = sh.getLastRow();
+    let id;
+    if (idCol >= 0) {
+      const ids = last > 1 ? sh.getRange(2, idCol + 1, last - 1, 1).getDisplayValues().map((r) => String(r[0]).trim()).filter(Boolean) : [];
+      const pat = ids.slice(-50).map((x) => /^(.*?)(\d+)$/.exec(x)).filter(Boolean).pop();
+      if (!pat) return { err: 'на листе нет образца ID' };
+      const pre = pat[1], w = pat[2].length;
+      const max = ids.reduce((a, x) => { const k = x.indexOf(pre) === 0 && /^\d+$/.test(x.slice(pre.length)) ? +x.slice(pre.length) : 0; return Math.max(a, k); }, 0);
+      id = pre + String(max + 1).padStart(w, '0');
+      row[idCol] = id;
+    } else id = 'ИСТ-' + last;   /* N-я строка данных = строка листа N+1 */
+    sh.getRange(last + 1, 1, 1, row.length).setValues([safe(row)]);
+    return { id };
+  } finally { if (lock) lock.releaseLock(); }
 }
 
 /* сословие — из листа «Люди» (колонка F); старые «князь», «составитель», «доверенный» тоже понимаются; иначе крестьянин */
@@ -669,7 +724,13 @@ function review(d, u) {
     if (!(R.all || covers(u.localId, R.r, R.my, pageTarget(r0[2])) || (docOf(r0[2]) && docTrusted(u.localId, docOf(r0[2]))))) return { ok: false, err: 'forbidden' };
     const vals = d.vals && typeof d.vals === 'object' ? d.vals : {};
     let st, by = u.localId; const notes = {}, put = {};
-    if (verdict === 'accept') {
+    if (verdict === 'accept' && String(r0[3]) === NEW) {   /* новая запись: строка дописывается в лист целиком, NEW → её ID */
+      const pairs = open_.filter((i) => String(v[i][6]).trim()).map((i) => { const k = rowKey(v[i]); put[i] = k in vals ? s(vals[k], 1000) : String(v[i][8]); return [String(v[i][6]), put[i]]; }).filter((x) => String(x[1]).trim());
+      const res = addRow(r0[5], r0[4], pairs, true);
+      if (!res.id) return { ok: false, err: 'apply', msg: res.err };
+      open_.forEach((i) => { sh.getRange(i + 1, 4).setValue(res.id); notes[i] = 'новая запись; принято: ' + nm + ', ' + day + (put[i] != null && put[i] !== String(v[i][8]) ? '; внесено «' + put[i] + '»' : '') + (why ? '; ' + why : ''); });
+      st = 'внесено';
+    } else if (verdict === 'accept') {
       if (!open_.some((i) => String(v[i][6]).trim())) return { ok: false, err: 'nocol' };
       for (const i of open_) {
         const r = v[i]; if (!String(r[6]).trim()) continue;

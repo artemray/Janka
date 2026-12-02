@@ -110,8 +110,8 @@ function draw(box, q) {
 function card(e, i) {
   const cols = (e.fields || []).filter((f) => f.col);
   return `<article class="rz-card" data-i="${i}">
-    <p class="rz-where"><a href="${esc(pageOf(e))}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a> · ${esc(S.rec)} <b>${esc(e.recId)}</b>${e.sheet ? ` · ${esc(e.sheet)}` : ''}<span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
-    ${cols.length ? e.fields.map((f, k) => (f.col ? `<div class="rz-ch"><span class="rz-col">${esc(f.col)}</span><s>${esc(f.old || '—')}</s><span aria-hidden="true">→</span><input class="rz-new" data-f="${k}" value="${esc(f.now)}" maxlength="1000"></div>` : '')).join('') : `<p class="mem-none">${esc(S.noCol)}</p>`}
+    <p class="rz-where"><a href="${esc(pageOf(e))}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a> · ${e.recId === 'новая запись' ? `<b>${esc(L3('Новая запись', 'Новы запіс', 'New record'))}</b>` : `${esc(S.rec)} <b>${esc(e.recId)}</b>`}${e.sheet ? ` · ${esc(e.sheet)}` : ''}<span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
+    ${cols.length ? e.fields.map((f, k) => (f.col ? `<div class="rz-ch"><span class="rz-col">${esc(f.col)}</span>${e.recId === 'новая запись' ? '' : `<s>${esc(f.old || '—')}</s><span aria-hidden="true">→</span>`}<input class="rz-new" data-f="${k}" value="${esc(f.now)}" maxlength="1000"></div>` : '')).join('') : `<p class="mem-none">${esc(S.noCol)}</p>`}
     ${e.why ? `<p class="rz-why">${esc(e.why)}</p>` : ''}
     <div class="rz-btns">${cols.length ? `<button type="button" class="btn-line" data-v="accept">${esc(S.accept)}</button>` : ''}<button type="button" class="btn-line rz-no" data-v="reject">${esc(S.reject)}</button><button type="button" class="linkbtn" data-v="pass">${esc(S.pass)}</button>
       <input class="rz-why-in" placeholder="${esc(S.why)}" maxlength="500"></div>
