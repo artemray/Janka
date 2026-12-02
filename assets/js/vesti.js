@@ -85,30 +85,33 @@ function femOf(sex, name) {
   function docText(a, snd) {
     const t = `<a href="${esc(a.href)}"><b>${esc(pick(a.title))}</b></a>`, n = numOf(a), so = souls(a);
     const who = snd ? `<b>${esc(snd.name)}</b>` : '';
-    const f = snd ? femOf(snd.sex, snd.name) : false;
+    const f = snd ? femOf(snd.sex, snd.name) : false, pl = !!(snd && snd.pl);   /* pl — индекс прислали вдвоём (и больше) */
     if (LANG === 'en') {
       const cnt = n ? ` — ${fmtN(n)} ${so ? 'souls' : 'entries'}` : '';
       if (VAR === 1) return `Brought to the chancery and entered in the books: ${t}${cnt}.`;
       if (VAR === 3) return `${t}: ${n ? `${fmtN(n)} ${so ? 'souls written down' : 'entries written down'}` : 'entered in the books'}${who ? `, sent by ${who}` : ''}.`;
-      return who ? `${who} has delivered to the chancery ${t}${cnt}.` : `Brought to the chancery: ${t}${cnt}.`;
+      return who ? `${who} ${pl ? 'have' : 'has'} delivered to the chancery ${t}${cnt}.` : `Brought to the chancery: ${t}${cnt}.`;
     }
     if (LANG === 'be') {
       const zb = (x) => { const a = x % 10, b = x % 100; return a === 1 && b !== 11 ? 'запіс' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'запісы' : 'запісаў'; };
       const cb = n ? ` — ${fmtN(n)} ${so ? duszy(n) : zb(n)}` : '';
       if (VAR === 1) return `Да канцылярыі прывезена і да кніг упісана: ${t}${cb}.`;
-      if (VAR === 3) return `${t}: ${n ? (so ? `перапісана ${fmtN(n)} ${duszy(n)}` : `упісана ${fmtN(n)} ${zb(n)}`) : 'упісана да кніг'}${who ? `, ${f ? 'даслала' : 'даслаў'} ${who}` : ''}.`;
-      return who ? `${who} ${f ? 'падала' : 'падаў'} да канцылярыі: ${t}${cb}.` : `Да канцылярыі прывезена: ${t}${cb}.`;
+      if (VAR === 3) return `${t}: ${n ? (so ? `перапісана ${fmtN(n)} ${duszy(n)}` : `упісана ${fmtN(n)} ${zb(n)}`) : 'упісана да кніг'}${who ? `, ${pl ? 'даслалі' : f ? 'даслала' : 'даслаў'} ${who}` : ''}.`;
+      return who ? `${who} ${pl ? 'падалі' : f ? 'падала' : 'падаў'} да канцылярыі: ${t}${cb}.` : `Да канцылярыі прывезена: ${t}${cb}.`;
     }
     const cnt = n ? ` — ${fmtN(n)} ${so ? duszy(n) : zap(n)}` : '';
     if (VAR === 1) return `До канцелярыи привезено и до книг вписано: ${t}${cnt}.`;
-    if (VAR === 3) return `${t}: ${n ? (so ? `переписано ${fmtN(n)} ${duszy(n)}` : `вписано ${fmtN(n)} ${zap(n)}`) : 'вписано до книг'}${who ? `, ${f ? 'прислала' : 'прислал'} ${who}` : ''}.`;
-    return who ? `${who} ${f ? 'подала' : 'подал'} до канцелярыи: ${t}${cnt}.` : `До канцелярыи привезено: ${t}${cnt}.`;
+    if (VAR === 3) return `${t}: ${n ? (so ? `переписано ${fmtN(n)} ${duszy(n)}` : `вписано ${fmtN(n)} ${zap(n)}`) : 'вписано до книг'}${who ? `, ${pl ? 'прислали' : f ? 'прислала' : 'прислал'} ${who}` : ''}.`;
+    return who ? `${who} ${pl ? 'подали' : f ? 'подала' : 'подал'} до канцелярыи: ${t}${cnt}.` : `До канцелярыи привезено: ${t}${cnt}.`;
   }
+  /* индекс прислали вдвоём (и больше): все отправители с тем же «что», что у первого, — одной вестью «Ирина и Игорь подали» (02.12.2026) */
+  const joint = (ss) => { if (!ss || !ss.length) return null; const k = JSON.stringify(ss[0].what || ''), g = ss.filter((x) => JSON.stringify(x.what || '') === k && (x.sec || '') === (ss[0].sec || ''));
+    return g.length > 1 ? { name: g.map((x) => x.name).join(L3(' и ', ' і ', ' and ')), pl: true } : ss[0]; };
   async function senderOf(a) {   /* кто прислал — из JSON прихода (senders) */
     const m = /derevnja\.html\?v=([^&#]+)/.exec(a.href || '');   /* документы мест — senders у документа места (с 01.12.2026) */
-    if (m) { try { const j = await loadJSON(`data/villages/${m[1]}.json`); const tk = /^d:/.test(a.key || '') ? a.key.slice(2) : '', ds = (j.docs || []).filter((x) => x.senders && x.senders.length); const d = (tk && ds.find((x) => ((x.title || {}).ru || '') === tk)) || ds[0]; return d ? d.senders[0] : null;   /* документ — по названию из ключа «d:…», а не первый попавшийся (01.12.2026: инвентарь Старинок приписывался Миките) */ } catch (e) { return null; } }
+    if (m) { try { const j = await loadJSON(`data/villages/${m[1]}.json`); const tk = /^d:/.test(a.key || '') ? a.key.slice(2) : '', ds = (j.docs || []).filter((x) => x.senders && x.senders.length); const d = (tk && ds.find((x) => ((x.title || {}).ru || '') === tk)) || ds[0]; return d ? joint(d.senders) : null;   /* документ — по названию из ключа «d:…», а не первый попавшийся (01.12.2026: инвентарь Старинок приписывался Миките) */ } catch (e) { return null; } }
     if (!/^p:/.test(a.key || '')) return null;
-    try { const j = await loadJSON(`data/parishes/${a.key.slice(2)}.json`); return (j.senders || [])[0] || null; } catch (e) { return null; }
+    try { const j = await loadJSON(`data/parishes/${a.key.slice(2)}.json`); return joint(j.senders); } catch (e) { return null; }
   }
 
   (async () => {

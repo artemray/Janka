@@ -1,87 +1,1013 @@
-ID,№,Лист,Дата,Год,Жених,Отец жениха,Жених: М/В,Невеста,Отец невесты,Невеста: Д/В,Жених откуда,Невеста откуда,Свидетели,Проверено
-SMI-B-0001,1,1065: 76,????-??-??,,[не указано],—,,[не указано],—,,,,Sciepan Siwczyk; Sawka Antonow; Klim Mowczan z Wierchlesu,
-SMI-B-0002,2,1065: 76,1725-10-28,1725,Wasil Ałychwierczyk,—,,Awdotia Szczucka,—,,Dubrowka,Korzuny,Miedhied Ałychierczyk; Wasko Ałychierczyk stryi rodzony; Miron Mowczan,
-SMI-B-0003,3,1065: 76,1725-11-04,1725,Jwan Andrzejow,—,,Julianna,—,,Lady,Lady,Jewchim bywszy starce z Lada; Sawa z Zalesia,
-SMI-B-0004,4,1065: 76–76об,1725-11-20,1725,Piotr Szczuczyk,—,,Ahafia Slepowronowna,—,,,,Pan Jozef Slenczewski; Paweł Rudkowski; Fiedor Lowkowicz,
-SMI-B-0005,5,1065: 76об,1726-02-17,1726,Amelian Wowczok,—,,Eufrosinia Harkuszanka,—,Д,,Korzuny,Alexiey Korzun; Siemion Korzun,
-SMI-B-0006,6,1065: 76об–77,1726-02-17,1726,Łukjan,—,,Polonia Tkaczowna,—,Д,Słoboda Piasek(?),Smiłowicze,Alexander Nieciewski; Nikifor Oparowicz,
-SMI-B-0007,7,1065: 77,1726-07-03,1726,Andrzej Bytus,—,,Xienia Hniedczyczowna,—,,Dukorka,Griwa,Huryn z Lada; Pawluk z Hrywy,
-SMI-B-0008,8,1065: 77об,1726-11-30,1726,Maxym Kasaczow,—,,Tosia Macwiejowna,—,,Dubrowka,Snieżki,Jaska Kasaczow; Mieched Ałychierczyk; Kuzma Kasaczow,
-SMI-B-0009,9,1065: 77об,1727-01-18,1727,Andros Sawkow,—,,Alesa,Jwan Jakuszow,,Pudzick(?),Lady,Apanas Żaunier z Pudzicka; Andrey Żaunier z Pudzicka; Pauluk Cyhanok z Lada; Kiryk Kudzinow z Lada,
-SMI-B-0010,10,1065: 78,1727-01-25,1727,Karniej Krukow,—,,Łukieria,Jwan Mironow,,,,Łazar Krukow; Sciepan Krukow; Chwiedor Sciepanow; Jwan Mironow,
-SMI-B-0011,11,1065: 78,1727-01-31,1727,Fiedor Bożkow,—,,Xienia Zankowa,—,,,,Niescier Zanko; Manuyła Bożkow; Kondrat Cyhanok,
-SMI-B-0012,12,1065: 78–78об,1727-04-16,1727,Josif Krukow,—,,Mełania Karnauchego,—,,Griwa,Snieżki,Nikifor Krukow; Marko Bożkow; Maciey Karnauchi,
-SMI-B-0013,13,1065: 78об,1727-05-09,1727,Fiedor Rożkow,—,,Marya Szczucka,—,,,,Wasil Szydłowski; Wasil Mieleszkow; Theodor Szczucka; Anikiey Kozyra,
-SMI-B-0014,14,1065: 78об–79,1727-11-12,1727,Masiej Pawlukow,—,,Natalia,—,,Żurawkowicze,Zalesie,Dimitry Grudzinski; Patap Ałychierow; Ahapon Kijew,
-SMI-B-0015,15,1065: 79,1727-11-12,1727,Marcin Czerwiak,—,,Matrona Alenska,—,,,,Łohwin Czerwiak; Siemion Sosnowski; Astap Sosnowski,
-SMI-B-0016,16,1065: 79–79об,1728-01-14,1728,Jwan Kamieyka,—,,Ahafia Sawina,Sawa,,,Zalesie,Nikifor Krukow; Jwan Kamieykow; Jwan Sawin,
-SMI-B-0017,17,1065: 79об,1728-02-18,1728,Jwan Rudy,—,,Łuca Kanczewska,—,,,,Huryn Kanczewski; Jewchim Pietrusiow,
-SMI-B-0018,18,1065: 79об,1728-03-02,1728,Stefan Szczetka,—,,Teodora Szydłowska,—,,,,Wasil Meleszkow; Samus Kusznierczyk,
-SMI-B-0019,19,1065: 80,1728-05-12,1728,Filimon Mowczan,—,,Jewhenia Ałychierczykowna,—,,Klinok(?),Dubrowka,Miechied Ałychierczyk,
-SMI-B-0020,20,1065: 80об,1728-11-09,1728,Siemion Bożkow,—,,Natalia Kasaczowna,—,,,,Marko Bożkow; Patap z Dubrowki,
-SMI-B-0021,21,1065: 80об,1729-01-30,1729,Jeusiej Strachow,—,,Anastasia Jaworowska,—,,,,Wasil; Stefan Szczotka,
-SMI-B-0022,22,1065: 81,1729-01-30,1729,Patap Mowczan,—,,Jewdokia Ałychierczykowna,—,,,,Cit Mowczam; Wasilij Ałychierczyk; Miron Mowczan; Miechied Ałychierczyk,
-SMI-B-0023,23,1065: 81–81об,1729-02-12,1729,Jakim Kudzinowicz,—,,Eudokija Jakubowiczowna,—,Д,Draczkowo,,Paweł Soroka; Jarmak Arechow,
-SMI-B-0024,24,1065: 81об,1729-02-13,1729,Michał Zielenkiewicz,—,,Tatiana Hryczanki,—,,,,Antoni Zielenkiewicz; Jan Alexandrowicz,
-SMI-B-0025,25,1065: 81об,1729-09-21,1729,Sawa Bielanki(?),—,,Jewdokia Pinczukowna,—,,,,Wasil Szydłowski; Wasilij Mieleszkow,
-SMI-B-0026,26,1065: 82,1729-11-11,1729,Cit Brecza(?),—,,Maryna Hanczarowna,—,,,,Jakow Biziuk; Pawluk Ahaponow z Żorawkowicz,
-SMI-B-0027,27,1065: 82,1730-11-11,1730,Ftoma Alenski,—,,Maryia Kureiowna,—,,,,Anikiey Kazyrka; Stefan Karnauchaho z Snieżek,
-SMI-B-0028,28,1065: 82об,1731-10-05,1731,Kiryk Szykowczyn(?),—,,Piełahia Ałychierczykowna,—,,,,Cimoch Szykowczyk; Miechied Ałychierczyk,
-SMI-B-0029,29,1065: 83,1733-10-17,1733,Sebestyan Saczywica,—,,Ahapa Jaroszewiczowna,—,,,,Samuel Łysy; Dziemian Pietuszek,
-SMI-B-0030,30,1065: 83,1733-11-07,1733,Tomasz Hrynkiewicz,—,,Paraska Szczucka,—,,,Korzuny,Sidor Kozyrko,
-SMI-B-0031,31,1065: 83об,1734-07-25,1734,Klim,—,,Justyna,—,В,,Wierzlas,Pawluk Kurasz,
-SMI-B-0032,32,1065: 83об,1734-07-25,1734,Klim Judow(?),—,,Fiewhin..,—,,,Griwa,Łazar Kruk; Jhnat Kruk,
-SMI-B-0033,33,1065: 84,1736-09-22,1736,Wasili Tabała,—,,Justyna Kuktowno,—,Д,Lady,Lady,Jawchim Tabała; Awdzey Sawicz,
-SMI-B-0034,34,1065: 84–84об,1736-09-28,1736,[не указано],—,,[не указано],—,,Lady,Lady,Не указано,
-SMI-B-0035,35,1065: 84,1736-10-03,1736,Paweł Mowczan,—,,Ewdokio Parapieczkowna,—,Д,Wierzlas,Starzyna,Asip Mowczan; Stefan Piatuszok,
-SMI-B-0036,36,1065: 84об,1736-10-11,1736,Stefan Szuszyn,—,,Pełahia Konczewska,—,,Rudnia,Lady,Pawluk Łapiego z Rudni; Jewsiey Szuszyn z Rudni,
-SMI-B-0037,37,1065: 84об–85,1736-10-16,1736,Jan Lewicki,—,В,Jewdokija Jhnatowiczowna,—,,,,Nikifor Oparowicz; Piotr Kołaskiewicz,
-SMI-B-0038,38,1065: 85,1736-10-18,1736,Jan Hołubowicz,—,,Helena Saczycowna,—,Д,,,Nikifor Oparowicz; Stefan Pietuch; Alexiey Soczywica,
-SMI-B-0039,39,1065: 85,1737-10-03,1737,Stefan Aluchwierczyk,—,,Paladza Bożkowno,—,,,,Symon Bażkow; Kiryk Szykawka,
-SMI-B-0040,40,1065: 86,1739-07-02,1739,Jan Anisczyk,—,,Daryo Haczkowno,—,Д,Puchowicze,,Jacko Procko; Ławren Kabiernik,
-SMI-B-0041,41,1065: 86об,1739-11-08,1739,Jan Kałaskiewicz,—,,Małania Aparowiczowa,—,Д,Kojdanów,,Nikifor Aporowicz; Piotr Kałaskiewicz,
-SMI-B-0042,42,1065: 87об,1741-11-14,1741,Chalimon Cziereszkow,—,,[неразборчиво] Ałuchwerczykowa,—,,,Dubrowka,Klim Bitus; Jawmeni Ałychwierczyk,
-SMI-B-0043,43,1065: 88,1742-11-08,1742,Siarhei Wasilonek,—,,Katerzyna Starcowna,—,,Sześcisnopy,Bereżek,Prakop Wasilonek,
-SMI-B-0044,44,1065: 88,1742-11-08,1742,Jwan Karzun,—,,Wiera [неразборчиво],—,,Korzuny,,Jwan Karzun,
-SMI-B-0045,45,1065: 88об,1742-11-08,1742,Jakow Aładek,—,,Mocia Łazarewno,—,,dobra biskupie,,Paweł Kuraczow z Nierczaj,
-SMI-B-0046,46,1065: 88об–89,1742-11-14,1742,Hrysko Hanczar,—,,Hanna Ałcherczowna,—,,Żurawkowicze,Dubrowka,Manuył Bażko z Zyrawkowicz; Hawryła Siwczyk z Zyrawkowicz,
-SMI-B-0047,47,1065: 89,1743-02-03,1743,Cimoch Kazłowski,—,В,Chwilina Kameyka,Jhnat Kameyka,Д,Suki(?),Suki(?),Asip Mowczan z Wierchlesa; Awdziey Krawcow Sawin syn z Zalesia,
-SMI-B-0048,48,1065: 89об,1743-02-08,1743,Kiryk Trypuza,—,,Hanna Kłaczkowna,—,,Żurawkowicze,Żurawkowicze,Manuył Bażok z Zyrawkowicz,
-SMI-B-0049,49,1065: 89об–90,1743-04-30,1743,Macwiej Zanko,—,,Chryscina Apieluszowna,—,,,,Wasil Zanka z Zyrawkowicz; Siamion Szakun z Matarowa,
-SMI-B-0050,50,1065: 90–90об,1743-04-30,1743,Michałko Hirynski,—,,Kaciaryna Hawrylczykowna,—,,,,Hryszka Hirynski z Walawaczow; Daniła Kasowski z Dubrowki,
-SMI-B-0051,51,1065: 90об,1743-05-29,1743,Dzianis Kruk,—,,Taciana,Michałko,,Zalesie,Starzyna,Awdziey Krawcow z Zalesia; Jhnat Kameyka z Kamieiek,
-SMI-B-0052,52,1065: 91–91об,1743-10-25,1743,Ławren Mowczan,—,,Alona Samionowiczowko,Prakop,,,,Anton Tabała; Fiedor Kuczynski,
-SMI-B-0053,53,1065: 91об–92,1743-10-30,1743,Jakim Krawczonek,—,,Hanna Kazyrczanko,—,,Lady,Korzuny,Chwieder Maczuła z Lad; Dziemian Karzun z Karzunow,
-SMI-B-0054,54,1065: 92,1743-11-06,1743,Kastis Pawarotny,—,,Wasiuta Karzunowno,—,,Zapole,Korzuny,Jakow Karzun; Hryszka Skubiada z Zapolia,
-SMI-B-0055,55,1065: 92об,1743-11-08,1743,Samus Krawczonek,—,,Kacieryna Hniedczykowna,—,,Zalesie,Griwa,Jwan Krawcow; Niczyper Kruk starzec włosci,
-SMI-B-0056,56,1065: 92об–93,1743-11-10,1743,Teodor Hołubowicz,—,,Apolonio Turłaiowno,—,Д,Bereżek,Smiłowicze,Paweł Sacukiewicz młynarz z Smiłowicz; Samaiel Lewaszkiewicz na usługach Dwornych z Smiłowicz,
-SMI-B-0057,57,1065: 93–93об,1743-11-13,1743,Supron Kałoszęk(?),—,,Aksinia Kudzinowna,—,,Starzyna,Lady,Dziamid Kruk z Staryny; Andrey ?tuchij z Lad,
-SMI-B-0058,58,1065: 93об–94,1743-11-13,1743,Sciepan Wawczok,—,В,Chwiesia Kureyszanko,—,,Zapole,Snieżki,Mikita Wawczok z Zapolia; Wasil Sasnowski z Snieżek,
-SMI-B-0059,59,1065: 94об,1744-01-29,1744,Jakow Kazyrka,—,,Paraska Karzunowno,—,,Korzuny,Korzuny,Jakow Karzun Krywieki z Karzunow; Anikiey Kazyrka z Karzunow; Apanas Karzun z Karzunow; Ciszka Szczotka z Lad,
-SMI-B-0060,60,1065: 94об–95,1744-04-29,1744,Stefan Hanczar,—,В,Choco Alucherczykowie,—,В,Żurawkowicze,Dubrowka,Karpiey Zanko; Kandrat Zanko; Ewsiey Zanko,
-SMI-B-0061,61,1065: 95,1744-05-14,1744,Piotr Kałaskowicz,—,В,Matruna Pietuszkowna,—,Д,Smiłowicze,Smiłowicze,Nikifor Aparowicz młynarz z Smiłowicz; Pilip Bieganski kowal z Smiłowicz,
-SMI-B-0062,62,1065: 95–95об,1744-05-20,1744,Asip Sawascieiew(?),—,,Awdzucha,—,,Griwa,Griwa,Anton Hawryłowicz Aleynik z Zapolla; Daniła Kasacz krawiec z Wierchlesia,
-SMI-B-0063,63,1065: 95об–96,1744-10-22,1744,Alisiej Pyzow(?),—,,Kulina Kowskowna,—,Д,Pudzick(?),Dubrowka,Tomasz Aporowicz młynarz z Smiłowicz; Siamion Bazok z Dubrowki,
-SMI-B-0064,64,1065: 96–96об,1744-11-08,1744,Jozep Nazarow,—,,Paładzia,Chama,Д,Dukora,Starzyna,Dziemian …rowicz woyt Dukorsky,
-SMI-B-0065,65,1065: 96об–97,1744-11-08,1744,Kondrat Pancik(?),—,,Wiera Kazyrczanko,—,Д,Łogowska Słobóda,Korzuny,Sider Kazyrka z Korzunow,
-SMI-B-0066,66,1065: 97–97об,1744-11-08,1744,Alaksiej Moszer,—,,Chwilina Krawczonkowa,Awdziej,Д,Żurawkowicze,Zalesie,Hryhor Niezewcow z Zyrawkowicz; Sawko Krawczonek syn Awdzieia z Zalesia,
-SMI-B-0067,67,1065: 97об,1744-11-11,1744,Chama Manuszko,—,,Kacieryna Alenskowno,—,Д,Klinok(?),Korzuny,Anikiey Kazyrka z Karzunow,
-SMI-B-0068,68,1065: 97об–98,1744-11-11,1744,Apanas Karzun,—,,Maria Kamieyczycha,—,В,Korzuny,,Jakow Karzun z Karzunow,
-SMI-B-0069,69,1065: 98–98 об,1745-02-10,1745,Hryszka Wiara…,—,,Awducha Kamieyczanko,—,,Turzec(?),,Jwan Rudy z Lad; Chwieska Rudy z Zyrawkowicz,
-SMI-B-0070,70,1065: 98 об,1745-07-07,1745,Anikiej Mawczan,—,,Wasiuta,—,В,Wierzlas,Kamiejki,Nieczyper Huszcza; Asip Mawczan,
-SMI-B-0071,71,1065: 99,1745-09-26,1745,Chwieder Zanko,—,,Kacieryna Krukowna,—,,Nieżówka,Griwa,Stefan Czernik z Smiłowicz; Hryhory Rucewicz z Wierchlesia,
-SMI-B-0072,72,1147: 13,1789-10-21,1789,Mamon Burdakow,—,,Małanija Krawczonkowna,—,Д,Korzuny,Zalesie,Sawka Szydłowskj z Korzunow; Jawchim Kruk z Zalesia,
-SMI-B-0073,73,1147: 13,1789-10-28,1789,Ławren Wieraszczak,—,,Krystyna Bank…owno,—,Д,Dryczyn,"Ubiel, majątek",Ławren Chocianicz z Dryczyna; Andrej Kipiec z Dw. Ubielskiego,
-SMI-B-0074,74,1147: 13,1789-11-04,1789,Piotr Czerniawskj,—,,Ewdokija Kasaczowno,—,Д,Walewacze,Smiłowicze,Macwiej Kasacz z Wolowaczow; Hryszka Kasacz z Smiłowicz,
-SMI-B-0075,75,1147: 13,1789-11-08,1789,Kalejnikow Bawtus,—,,Ludwo Skorobohacianka,—,Д,Żurawkowicze,Smiłowicze,Cit Nieżewiec z Żurawkowicz; Siamion Soroka z Smiłowicz,
-SMI-B-0076,76,1147: 13,1790-01-06,1790,Kalejnikow Breczka,—,,Chadora Bielecko,—,Д,Żurawkowicze,Żurawkowicze,Hawryła Nieżewiec z Żurawkowicz; Jhnat Nieżewiec z Żurawkowicz,
-SMI-B-0077,77,1147: 13,1790-01-13,1790,Cit Tabalincow,—,,Katarzyna Bażkowna,—,Д,Lady,Podgórze,Kiryk Tabaliniec z Lady; Wasil Bażok z Podhoryja,
-SMI-B-0078,78,1147: 13,1790-01-27,1790,Andrej Maczuła,—,В,Chadosia Andrejczykowno,—,Д,Lady,Bereżek,Andrej Tiatiuch z Lady; Hryhory Maskalewskj z Sokołowszczyzny,
-SMI-B-0079,79,1147: 13,1790-10-20,1790,Mitrofan Rakowec,—,,Taciana Karzunowno,—,Д,Kuliki,Korzuny,Dziemian Kawryha z Kulikow; Sawasciej Karzun z Korzunow,
-SMI-B-0080,80,1147: 13об,1790-11-03,1790,Janka Kreier,—,,Zofija Burdakowna,—,Д,Zagórze,Korzuny,Janka Szydłowski; Kasciuk Karzun z Korzunow,
-SMI-B-0081,81,1147: 13об,1790-11-08,1790,Jan Sobolewski,—,,Paraskewia Korzunowna,—,Д,,Korzuny,Stefan Sobolewski; Kasciuk Karzun z Korzunow,
-SMI-B-0082,82,1147: 13об,1790-11-10,1790,Kasciuk,—,В,Maria Rawackowna,—,Д,Lady,Lady,Alexiej Mowczan z Lady; Piotr Mowczan z Lady,
-SMI-B-0083,83,1147: 13об,1790-11-12,1790,Antoni Jaroski,—,,Barbara Lewicka,—,В,Smiłowicze,Smiłowicze,Alexander Kołoskiewicz z Smiłowicz; Hryhory Sobolewski z Smiłowicz,
-SMI-B-0084,84,1147: 13об,1791-01-19,1791,Theodor Krukow,—,,Paraskowija Ałuchierczykowno,—,Д,Griwa,Sześcisnopy,Prokop Kaljta z Hrywy; Chwiedor Kamiejka z Kamiejek,
-SMI-B-0085,85,1147: 13об,1791-01-26,1791,Apanas Rawocka,—,,Daryja Kapszakowno,—,Д,Lady,Lady,Hryhory Pietrusiow z Lady; Andrej Rudy z Lady,
-SMI-B-0086,86,1147: 13об,1791-02-02,1791,Jakow Karzun,—,,Nastazyja Skobielkowna,—,Д,Korzuny,Lady,Sawka Szydłowski z Korzunow; Jwan Tabała z Lady,
+ID,№,Лист,Дата,Год,Жених,Отец жениха,Жених: М/В,Невеста,Отец невесты,Невеста: Д/В,Жених откуда,Невеста откуда,Свидетели,Проверено,Жених: № брака,Жених: возраст,Жених: год рождения,Жених: вера,Невеста: № брака,Невеста: возраст,Невеста: год рождения,Невеста: вера,Жених: приход,Свидетели: откуда,Невеста: приход,Свидетели невесты,Свидетели невесты: откуда
+SMI-B-0001,1,1065: 76,????-??-??,,[не указано],—,,[не указано],—,,,,Sciepan Siwczyk; Sawka Antonow; Klim Mowczan z Wierchlesu,,,,,,,,,,,,,,
+SMI-B-0002,2,1065: 76,1725-10-28,1725,Wasil Ałychwierczyk,—,,Awdotia Szczucka,—,,Dubrowka,Korzuny,Miedhied Ałychierczyk; Wasko Ałychierczyk stryi rodzony; Miron Mowczan,,,,,,,,,,,,,,
+SMI-B-0003,3,1065: 76,1725-11-04,1725,Jwan Andrzejow,—,,Julianna,—,,Lady,Lady,Jewchim bywszy starce z Lada; Sawa z Zalesia,,,,,,,,,,,,,,
+SMI-B-0004,4,1065: 76–76об,1725-11-20,1725,Piotr Szczuczyk,—,,Ahafia Slepowronowna,—,,,,Pan Jozef Slenczewski; Paweł Rudkowski; Fiedor Lowkowicz,,,,,,,,,,,,,,
+SMI-B-0005,5,1065: 76об,1726-02-17,1726,Amelian Wowczok,—,,Eufrosinia Harkuszanka,—,Д,,Korzuny,Alexiey Korzun; Siemion Korzun,,,,,,,,,,,,,,
+SMI-B-0006,6,1065: 76об–77,1726-02-17,1726,Łukjan,—,,Polonia Tkaczowna,—,Д,Słoboda Piasek(?),Smiłowicze,Alexander Nieciewski; Nikifor Oparowicz,,,,,,,,,,,,,,
+SMI-B-0007,7,1065: 77,1726-07-03,1726,Andrzej Bytus,—,,Xienia Hniedczyczowna,—,,Dukorka,Griwa,Huryn z Lada; Pawluk z Hrywy,,,,,,,,,,,,,,
+SMI-B-0008,8,1065: 77об,1726-11-30,1726,Maxym Kasaczow,—,,Tosia Macwiejowna,—,,Dubrowka,Snieżki,Jaska Kasaczow; Mieched Ałychierczyk; Kuzma Kasaczow,,,,,,,,,,,,,,
+SMI-B-0009,9,1065: 77об,1727-01-18,1727,Andros Sawkow,—,,Alesa,Jwan Jakuszow,,Pudzick(?),Lady,Apanas Żaunier z Pudzicka; Andrey Żaunier z Pudzicka; Pauluk Cyhanok z Lada; Kiryk Kudzinow z Lada,,,,,,,,,,,,,,
+SMI-B-0010,10,1065: 78,1727-01-25,1727,Karniej Krukow,—,,Łukieria,Jwan Mironow,,,,Łazar Krukow; Sciepan Krukow; Chwiedor Sciepanow; Jwan Mironow,,,,,,,,,,,,,,
+SMI-B-0011,11,1065: 78,1727-01-31,1727,Fiedor Bożkow,—,,Xienia Zankowa,—,,,,Niescier Zanko; Manuyła Bożkow; Kondrat Cyhanok,,,,,,,,,,,,,,
+SMI-B-0012,12,1065: 78–78об,1727-04-16,1727,Josif Krukow,—,,Mełania Karnauchego,—,,Griwa,Snieżki,Nikifor Krukow; Marko Bożkow; Maciey Karnauchi,,,,,,,,,,,,,,
+SMI-B-0013,13,1065: 78об,1727-05-09,1727,Fiedor Rożkow,—,,Marya Szczucka,—,,,,Wasil Szydłowski; Wasil Mieleszkow; Theodor Szczucka; Anikiey Kozyra,,,,,,,,,,,,,,
+SMI-B-0014,14,1065: 78об–79,1727-11-12,1727,Masiej Pawlukow,—,,Natalia,—,,Żurawkowicze,Zalesie,Dimitry Grudzinski; Patap Ałychierow; Ahapon Kijew,,,,,,,,,,,,,,
+SMI-B-0015,15,1065: 79,1727-11-12,1727,Marcin Czerwiak,—,,Matrona Alenska,—,,,,Łohwin Czerwiak; Siemion Sosnowski; Astap Sosnowski,,,,,,,,,,,,,,
+SMI-B-0016,16,1065: 79–79об,1728-01-14,1728,Jwan Kamieyka,—,,Ahafia Sawina,Sawa,,,Zalesie,Nikifor Krukow; Jwan Kamieykow; Jwan Sawin,,,,,,,,,,,,,,
+SMI-B-0017,17,1065: 79об,1728-02-18,1728,Jwan Rudy,—,,Łuca Kanczewska,—,,,,Huryn Kanczewski; Jewchim Pietrusiow,,,,,,,,,,,,,,
+SMI-B-0018,18,1065: 79об,1728-03-02,1728,Stefan Szczetka,—,,Teodora Szydłowska,—,,,,Wasil Meleszkow; Samus Kusznierczyk,,,,,,,,,,,,,,
+SMI-B-0019,19,1065: 80,1728-05-12,1728,Filimon Mowczan,—,,Jewhenia Ałychierczykowna,—,,Klinok(?),Dubrowka,Miechied Ałychierczyk,,,,,,,,,,,,,,
+SMI-B-0020,20,1065: 80об,1728-11-09,1728,Siemion Bożkow,—,,Natalia Kasaczowna,—,,,,Marko Bożkow; Patap z Dubrowki,,,,,,,,,,,,,,
+SMI-B-0021,21,1065: 80об,1729-01-30,1729,Jeusiej Strachow,—,,Anastasia Jaworowska,—,,,,Wasil; Stefan Szczotka,,,,,,,,,,,,,,
+SMI-B-0022,22,1065: 81,1729-01-30,1729,Patap Mowczan,—,,Jewdokia Ałychierczykowna,—,,,,Cit Mowczam; Wasilij Ałychierczyk; Miron Mowczan; Miechied Ałychierczyk,,,,,,,,,,,,,,
+SMI-B-0023,23,1065: 81–81об,1729-02-12,1729,Jakim Kudzinowicz,—,,Eudokija Jakubowiczowna,—,Д,Draczkowo,,Paweł Soroka; Jarmak Arechow,,,,,,,,,,,,,,
+SMI-B-0024,24,1065: 81об,1729-02-13,1729,Michał Zielenkiewicz,—,,Tatiana Hryczanki,—,,,,Antoni Zielenkiewicz; Jan Alexandrowicz,,,,,,,,,,,,,,
+SMI-B-0025,25,1065: 81об,1729-09-21,1729,Sawa Bielanki(?),—,,Jewdokia Pinczukowna,—,,,,Wasil Szydłowski; Wasilij Mieleszkow,,,,,,,,,,,,,,
+SMI-B-0026,26,1065: 82,1729-11-11,1729,Cit Brecza(?),—,,Maryna Hanczarowna,—,,,,Jakow Biziuk; Pawluk Ahaponow z Żorawkowicz,,,,,,,,,,,,,,
+SMI-B-0027,27,1065: 82,1730-11-11,1730,Ftoma Alenski,—,,Maryia Kureiowna,—,,,,Anikiey Kazyrka; Stefan Karnauchaho z Snieżek,,,,,,,,,,,,,,
+SMI-B-0028,28,1065: 82об,1731-10-05,1731,Kiryk Szykowczyn(?),—,,Piełahia Ałychierczykowna,—,,,,Cimoch Szykowczyk; Miechied Ałychierczyk,,,,,,,,,,,,,,
+SMI-B-0029,29,1065: 83,1733-10-17,1733,Sebestyan Saczywica,—,,Ahapa Jaroszewiczowna,—,,,,Samuel Łysy; Dziemian Pietuszek,,,,,,,,,,,,,,
+SMI-B-0030,30,1065: 83,1733-11-07,1733,Tomasz Hrynkiewicz,—,,Paraska Szczucka,—,,,Korzuny,Sidor Kozyrko,,,,,,,,,,,,,,
+SMI-B-0031,31,1065: 83об,1734-07-25,1734,Klim,—,,Justyna,—,В,,Wierzlas,Pawluk Kurasz,,,,,,,,,,,,,,
+SMI-B-0032,32,1065: 83об,1734-07-25,1734,Klim Judow(?),—,,Fiewhin..,—,,,Griwa,Łazar Kruk; Jhnat Kruk,,,,,,,,,,,,,,
+SMI-B-0033,33,1065: 84,1736-09-22,1736,Wasili Tabała,—,,Justyna Kuktowno,—,Д,Lady,Lady,Jawchim Tabała; Awdzey Sawicz,,,,,,,,,,,,,,
+SMI-B-0034,34,1065: 84–84об,1736-09-28,1736,[не указано],—,,[не указано],—,,Lady,Lady,Не указано,,,,,,,,,,,,,,
+SMI-B-0035,35,1065: 84,1736-10-03,1736,Paweł Mowczan,—,,Ewdokio Parapieczkowna,—,Д,Wierzlas,Starzyna,Asip Mowczan; Stefan Piatuszok,,,,,,,,,,,,,,
+SMI-B-0036,36,1065: 84об,1736-10-11,1736,Stefan Szuszyn,—,,Pełahia Konczewska,—,,Rudnia,Lady,Pawluk Łapiego z Rudni; Jewsiey Szuszyn z Rudni,,,,,,,,,,,,,,
+SMI-B-0037,37,1065: 84об–85,1736-10-16,1736,Jan Lewicki,—,В,Jewdokija Jhnatowiczowna,—,,,,Nikifor Oparowicz; Piotr Kołaskiewicz,,,,,,,,,,,,,,
+SMI-B-0038,38,1065: 85,1736-10-18,1736,Jan Hołubowicz,—,,Helena Saczycowna,—,Д,,,Nikifor Oparowicz; Stefan Pietuch; Alexiey Soczywica,,,,,,,,,,,,,,
+SMI-B-0039,39,1065: 85,1737-10-03,1737,Stefan Aluchwierczyk,—,,Paladza Bożkowno,—,,,,Symon Bażkow; Kiryk Szykawka,,,,,,,,,,,,,,
+SMI-B-0040,40,1065: 86,1739-07-02,1739,Jan Anisczyk,—,,Daryo Haczkowno,—,Д,Puchowicze,,Jacko Procko; Ławren Kabiernik,,,,,,,,,,,,,,
+SMI-B-0041,41,1065: 86об,1739-11-08,1739,Jan Kałaskiewicz,—,,Małania Aparowiczowa,—,Д,Kojdanów,,Nikifor Aporowicz; Piotr Kałaskiewicz,,,,,,,,,,,,,,
+SMI-B-0042,42,1065: 87об,1741-11-14,1741,Chalimon Cziereszkow,—,,[неразборчиво] Ałuchwerczykowa,—,,,Dubrowka,Klim Bitus; Jawmeni Ałychwierczyk,,,,,,,,,,,,,,
+SMI-B-0043,43,1065: 88,1742-11-08,1742,Siarhei Wasilonek,—,,Katerzyna Starcowna,—,,Sześcisnopy,Bereżek,Prakop Wasilonek,,,,,,,,,,,,,,
+SMI-B-0044,44,1065: 88,1742-11-08,1742,Jwan Karzun,—,,Wiera [неразборчиво],—,,Korzuny,,Jwan Karzun,,,,,,,,,,,,,,
+SMI-B-0045,45,1065: 88об,1742-11-08,1742,Jakow Aładek,—,,Mocia Łazarewno,—,,dobra biskupie,,Paweł Kuraczow z Nierczaj,,,,,,,,,,,,,,
+SMI-B-0046,46,1065: 88об–89,1742-11-14,1742,Hrysko Hanczar,—,,Hanna Ałcherczowna,—,,Żurawkowicze,Dubrowka,Manuył Bażko z Zyrawkowicz; Hawryła Siwczyk z Zyrawkowicz,,,,,,,,,,,,,,
+SMI-B-0047,47,1065: 89,1743-02-03,1743,Cimoch Kazłowski,—,В,Chwilina Kameyka,Jhnat Kameyka,Д,Suki(?),Suki(?),Asip Mowczan z Wierchlesa; Awdziey Krawcow Sawin syn z Zalesia,,,,,,,,,,,,,,
+SMI-B-0048,48,1065: 89об,1743-02-08,1743,Kiryk Trypuza,—,,Hanna Kłaczkowna,—,,Żurawkowicze,Żurawkowicze,Manuył Bażok z Zyrawkowicz,,,,,,,,,,,,,,
+SMI-B-0049,49,1065: 89об–90,1743-04-30,1743,Macwiej Zanko,—,,Chryscina Apieluszowna,—,,,,Wasil Zanka z Zyrawkowicz; Siamion Szakun z Matarowa,,,,,,,,,,,,,,
+SMI-B-0050,50,1065: 90–90об,1743-04-30,1743,Michałko Hirynski,—,,Kaciaryna Hawrylczykowna,—,,,,Hryszka Hirynski z Walawaczow; Daniła Kasowski z Dubrowki,,,,,,,,,,,,,,
+SMI-B-0051,51,1065: 90об,1743-05-29,1743,Dzianis Kruk,—,,Taciana,Michałko,,Zalesie,Starzyna,Awdziey Krawcow z Zalesia; Jhnat Kameyka z Kamieiek,,,,,,,,,,,,,,
+SMI-B-0052,52,1065: 91–91об,1743-10-25,1743,Ławren Mowczan,—,,Alona Samionowiczowko,Prakop,,,,Anton Tabała; Fiedor Kuczynski,,,,,,,,,,,,,,
+SMI-B-0053,53,1065: 91об–92,1743-10-30,1743,Jakim Krawczonek,—,,Hanna Kazyrczanko,—,,Lady,Korzuny,Chwieder Maczuła z Lad; Dziemian Karzun z Karzunow,,,,,,,,,,,,,,
+SMI-B-0054,54,1065: 92,1743-11-06,1743,Kastis Pawarotny,—,,Wasiuta Karzunowno,—,,Zapole,Korzuny,Jakow Karzun; Hryszka Skubiada z Zapolia,,,,,,,,,,,,,,
+SMI-B-0055,55,1065: 92об,1743-11-08,1743,Samus Krawczonek,—,,Kacieryna Hniedczykowna,—,,Zalesie,Griwa,Jwan Krawcow; Niczyper Kruk starzec włosci,,,,,,,,,,,,,,
+SMI-B-0056,56,1065: 92об–93,1743-11-10,1743,Teodor Hołubowicz,—,,Apolonio Turłaiowno,—,Д,Bereżek,Smiłowicze,Paweł Sacukiewicz młynarz z Smiłowicz; Samaiel Lewaszkiewicz na usługach Dwornych z Smiłowicz,,,,,,,,,,,,,,
+SMI-B-0057,57,1065: 93–93об,1743-11-13,1743,Supron Kałoszęk(?),—,,Aksinia Kudzinowna,—,,Starzyna,Lady,Dziamid Kruk z Staryny; Andrey ?tuchij z Lad,,,,,,,,,,,,,,
+SMI-B-0058,58,1065: 93об–94,1743-11-13,1743,Sciepan Wawczok,—,В,Chwiesia Kureyszanko,—,,Zapole,Snieżki,Mikita Wawczok z Zapolia; Wasil Sasnowski z Snieżek,,,,,,,,,,,,,,
+SMI-B-0059,59,1065: 94об,1744-01-29,1744,Jakow Kazyrka,—,,Paraska Karzunowno,—,,Korzuny,Korzuny,Jakow Karzun Krywieki z Karzunow; Anikiey Kazyrka z Karzunow; Apanas Karzun z Karzunow; Ciszka Szczotka z Lad,,,,,,,,,,,,,,
+SMI-B-0060,60,1065: 94об–95,1744-04-29,1744,Stefan Hanczar,—,В,Choco Alucherczykowie,—,В,Żurawkowicze,Dubrowka,Karpiey Zanko; Kandrat Zanko; Ewsiey Zanko,,,,,,,,,,,,,,
+SMI-B-0061,61,1065: 95,1744-05-14,1744,Piotr Kałaskowicz,—,В,Matruna Pietuszkowna,—,Д,Smiłowicze,Smiłowicze,Nikifor Aparowicz młynarz z Smiłowicz; Pilip Bieganski kowal z Smiłowicz,,,,,,,,,,,,,,
+SMI-B-0062,62,1065: 95–95об,1744-05-20,1744,Asip Sawascieiew(?),—,,Awdzucha,—,,Griwa,Griwa,Anton Hawryłowicz Aleynik z Zapolla; Daniła Kasacz krawiec z Wierchlesia,,,,,,,,,,,,,,
+SMI-B-0063,63,1065: 95об–96,1744-10-22,1744,Alisiej Pyzow(?),—,,Kulina Kowskowna,—,Д,Pudzick(?),Dubrowka,Tomasz Aporowicz młynarz z Smiłowicz; Siamion Bazok z Dubrowki,,,,,,,,,,,,,,
+SMI-B-0064,64,1065: 96–96об,1744-11-08,1744,Jozep Nazarow,—,,Paładzia,Chama,Д,Dukora,Starzyna,Dziemian …rowicz woyt Dukorsky,,,,,,,,,,,,,,
+SMI-B-0065,65,1065: 96об–97,1744-11-08,1744,Kondrat Pancik(?),—,,Wiera Kazyrczanko,—,Д,Łogowska Słobóda,Korzuny,Sider Kazyrka z Korzunow,,,,,,,,,,,,,,
+SMI-B-0066,66,1065: 97–97об,1744-11-08,1744,Alaksiej Moszer,—,,Chwilina Krawczonkowa,Awdziej,Д,Żurawkowicze,Zalesie,Hryhor Niezewcow z Zyrawkowicz; Sawko Krawczonek syn Awdzieia z Zalesia,,,,,,,,,,,,,,
+SMI-B-0067,67,1065: 97об,1744-11-11,1744,Chama Manuszko,—,,Kacieryna Alenskowno,—,Д,Klinok(?),Korzuny,Anikiey Kazyrka z Karzunow,,,,,,,,,,,,,,
+SMI-B-0068,68,1065: 97об–98,1744-11-11,1744,Apanas Karzun,—,,Maria Kamieyczycha,—,В,Korzuny,,Jakow Karzun z Karzunow,,,,,,,,,,,,,,
+SMI-B-0069,69,1065: 98–98 об,1745-02-10,1745,Hryszka Wiara…,—,,Awducha Kamieyczanko,—,,Turzec(?),,Jwan Rudy z Lad; Chwieska Rudy z Zyrawkowicz,,,,,,,,,,,,,,
+SMI-B-0070,70,1065: 98 об,1745-07-07,1745,Anikiej Mawczan,—,,Wasiuta,—,В,Wierzlas,Kamiejki,Nieczyper Huszcza; Asip Mawczan,,,,,,,,,,,,,,
+SMI-B-0071,71,1065: 99,1745-09-26,1745,Chwieder Zanko,—,,Kacieryna Krukowna,—,,Nieżówka,Griwa,Stefan Czernik z Smiłowicz; Hryhory Rucewicz z Wierchlesia,,,,,,,,,,,,,,
+SMI-B-0072,72,1147: 13,1789-10-21,1789,Mamon Burdakow,—,,Małanija Krawczonkowna,—,Д,Korzuny,Zalesie,Sawka Szydłowskj z Korzunow; Jawchim Kruk z Zalesia,,,,,,,,,,,,,,
+SMI-B-0073,73,1147: 13,1789-10-28,1789,Ławren Wieraszczak,—,,Krystyna Bank…owno,—,Д,Dryczyn,"Ubiel, majątek",Ławren Chocianicz z Dryczyna; Andrej Kipiec z Dw. Ubielskiego,,,,,,,,,,,,,,
+SMI-B-0074,74,1147: 13,1789-11-04,1789,Piotr Czerniawskj,—,,Ewdokija Kasaczowno,—,Д,Walewacze,Smiłowicze,Macwiej Kasacz z Wolowaczow; Hryszka Kasacz z Smiłowicz,,,,,,,,,,,,,,
+SMI-B-0075,75,1147: 13,1789-11-08,1789,Kalejnikow Bawtus,—,,Ludwo Skorobohacianka,—,Д,Żurawkowicze,Smiłowicze,Cit Nieżewiec z Żurawkowicz; Siamion Soroka z Smiłowicz,,,,,,,,,,,,,,
+SMI-B-0076,76,1147: 13,1790-01-06,1790,Kalejnikow Breczka,—,,Chadora Bielecko,—,Д,Żurawkowicze,Żurawkowicze,Hawryła Nieżewiec z Żurawkowicz; Jhnat Nieżewiec z Żurawkowicz,,,,,,,,,,,,,,
+SMI-B-0077,77,1147: 13,1790-01-13,1790,Cit Tabalincow,—,,Katarzyna Bażkowna,—,Д,Lady,Podgórze,Kiryk Tabaliniec z Lady; Wasil Bażok z Podhoryja,,,,,,,,,,,,,,
+SMI-B-0078,78,1147: 13,1790-01-27,1790,Andrej Maczuła,—,В,Chadosia Andrejczykowno,—,Д,Lady,Bereżek,Andrej Tiatiuch z Lady; Hryhory Maskalewskj z Sokołowszczyzny,,,,,,,,,,,,,,
+SMI-B-0079,79,1147: 13,1790-10-20,1790,Mitrofan Rakowec,—,,Taciana Karzunowno,—,Д,Kuliki,Korzuny,Dziemian Kawryha z Kulikow; Sawasciej Karzun z Korzunow,,,,,,,,,,,,,,
+SMI-B-0080,80,1147: 13об,1790-11-03,1790,Janka Kreier,—,,Zofija Burdakowna,—,Д,Zagórze,Korzuny,Janka Szydłowski; Kasciuk Karzun z Korzunow,,,,,,,,,,,,,,
+SMI-B-0081,81,1147: 13об,1790-11-08,1790,Jan Sobolewski,—,,Paraskewia Korzunowna,—,Д,,Korzuny,Stefan Sobolewski; Kasciuk Karzun z Korzunow,,,,,,,,,,,,,,
+SMI-B-0082,82,1147: 13об,1790-11-10,1790,Kasciuk,—,В,Maria Rawackowna,—,Д,Lady,Lady,Alexiej Mowczan z Lady; Piotr Mowczan z Lady,,,,,,,,,,,,,,
+SMI-B-0083,83,1147: 13об,1790-11-12,1790,Antoni Jaroski,—,,Barbara Lewicka,—,В,Smiłowicze,Smiłowicze,Alexander Kołoskiewicz z Smiłowicz; Hryhory Sobolewski z Smiłowicz,,,,,,,,,,,,,,
+SMI-B-0084,84,1147: 13об,1791-01-19,1791,Theodor Krukow,—,,Paraskowija Ałuchierczykowno,—,Д,Griwa,Sześcisnopy,Prokop Kaljta z Hrywy; Chwiedor Kamiejka z Kamiejek,,,,,,,,,,,,,,
+SMI-B-0085,85,1147: 13об,1791-01-26,1791,Apanas Rawocka,—,,Daryja Kapszakowno,—,Д,Lady,Lady,Hryhory Pietrusiow z Lady; Andrej Rudy z Lady,,,,,,,,,,,,,,
+SMI-B-0086,86,1147: 13об,1791-02-02,1791,Jakow Karzun,—,,Nastazyja Skobielkowna,—,Д,Korzuny,Lady,Sawka Szydłowski z Korzunow; Jwan Tabała z Lady,,,,,,,,,,,,,,
+SMI-B-0087,,,15.01.1796*,1796,Семён нет Белоумный,,,Варвара нет Калейникова,,,Корзуны,Заполье,нет,да,1,19,1777,правосл,1,18,1778,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0088,,,15.01.1796*,1796,Никифор нет нет,,,Праскевия Филимонова нет,,,Залесье,Залесье,нет,да,1,18,1778,правосл,1,17,1779,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0089,,,15.01.1796*,1796,Григорий Ермолаев нет,,,Евдокия Иосифова нет,,,Ляды,Журавковичи,нет,да,1,16,1780,правосл,1,15,1781,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0090,,,23.01.1796*,1796,Иоанн нет Карзун,,,Ефросинья Григорьевна нет,,,Корзуны,Корзуны,нет,да,1,20,1776,правосл,1,18,1778,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0091,,,27.01.1796*,1796,Карней нет Камейка,,,Мария нет нет,,,Камейки,Ляды,нет,да,1,21,1775,правосл,1,19,1777,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0092,,,10.06.1796*,1796,Авдей Иванов нет,,,Ульяна Савельева нет,,,Старино,Корзуны,нет,да,1,19,1777,правосл,1,17,1779,правосл,Смил. Св. Георгиевская ц.,нет,нет,нет,нет
+SMI-B-0093,,,10.06.1796*,1796,Василий Савельев нет,,,Екатерина Ильина нет,,,Корзуны,Войска,нет,да,1,20,1776,правосл,1,20,1776,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0094,,,10.06.1796*,1796,Иван Иванов нет,,,Домникия нет нет,,,Корзуны,Корзуны,нет,да,1,19,1777,правосл,1,17,1779,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0095,,,12.06.1796*,1796,Андрей нет Сахончик,,,Праскевия Васильева нет,,,Журавковичи,Журавковичи,нет,да,1,21,1775,правосл,1,20,1776,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0096,,,05.07.1796*,1796,Андрей нет Сасновский,,,Агафия нет Черенская,,,Снежки,Валевачи,нет,да,1,23,1773,правосл,1,21,1775,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0097,,,19.10.1796*,1796,Карпей нет Голубец,,,Агафия Макарова нет,,,Валевачи,Войска,нет,да,1,18,1778,правосл,1,16,1780,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0098,,,26.10.1796*,1796,Матфей нет Голубец,,,Анна Матвеевна нет,,,Валевачи,Верхлес,нет,да,1,16,1780,правосл,1,15,1781,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0099,,,26.10.1796*,1796,Данила Панкратов нет,,,Анастасия Никитина нет,,,Журавковичи,Ляды,нет,да,1,17,1779,правосл,1,16,1780,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0100,,,26.10.1796*,1796,Иосиф нет Табалиниц,,,Мария Гаврилова нет,,,Залесье,Залесье,нет,да,1,18,1778,правосл,1,18,1778,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0101,,,26.10.1796*,1796,Антоний Елисеев нет,,,Агафия Гаврилова нет,,,Турец,Смоленка,нет,да,1,16,1780,правосл,1,15,1781,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0102,,,26.10.1796*,1796,Иоанн нет Щербиня,,,Анна Прокофьева нет,,,Турец,Турец,нет,да,2,35,1761,правосл,2,33,1763,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0103,,,02.11.1796*,1796,Гавриил Ильин нет,,,Варвара нет нет,,,Турец,Старино,нет,да,1,21,1775,правосл,1,19,1777,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0104,,,02.11.1796*,1796,Прокофий нет Неживиц,,,Ксения Авдеева Латушко,,,Журавковичи,Ляды,нет,да,1,20,1776,правосл,1,18,1778,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0105,,,02.11.1796*,1796,Роман Самуилов нет,,,Агафия нет нет,,,Шестиснопы,Шестиснопы,нет,да,1,17,1779,правосл,1,17,1779,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0106,,,09.11.1796*,1796,Савелий Алексеев нет,,,Федора Атрафимова нет,,,Корзуны,Валевачи,нет,да,1,16,1780,правосл,1,17,1779,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0107,,,09.11.1796*,1796,Тарасий Михеев нет,,,Феодора Калейникова нет,,,Верхлес,Валевачи,нет,да,1,17,1779,правосл,1,18,1778,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0108,,,09.11.1796*,1796,Феодор Григорьев нет,,,Агрипина Иванова нет,,,Корзуны,Корзуны,нет,да,1,22,1774,правосл,1,21,1775,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0109,,,09.11.1796*,1796,Дмитрий Косьмин нет,,,Евдокия Мамонова нет,,,Ляды,Валевачи,нет,да,1,20,1776,правосл,1,19,1777,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0110,,,10.11.1796*,1796,Емельян нет Кеда,,,Евфимия Карнеева нет,,,Кулики,Корзуны,нет,да,1,19,1777,правосл,1,17,1779,правосл,Смил. Св. Георгиевская ц.,нет,нет,нет,нет
+SMI-B-0111,,,11.01.1797*,1797,Демьян нет Латушчик,,,Агафия нет нет,,,Войска,Войска,нет,да,1,23,1774,правосл,1,21,1776,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0112,,,11.01.1797*,1797,Фёдор нет Тыркич?,,,Матрёна Иванова нет,,,Турец,Смоленка,нет,да,1,20,1777,правосл,1,19,1778,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0113,,,23.04.1797*,1797,Дмитрий нет Шилин,,,Агафия нет Степанова,,,Шестиснопы,Войска,нет,да,2,27,1770,правосл,2,25,1772,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0114,,,30.04.1797*,1797,Пархим нет Савин,,,Зося Григоровичова нет,,,Залесье,Корзуны,нет,да,2,38,1759,правосл,2,32,1765,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0115,,,17.05.1797*,1797,Герман нет Микульчик,,,Агафия нет Корзунова,,,Старино,Корзуны,нет,да,1,19,1778,правосл,1,17,1780,правосл,Смил. Св. Георгиевская ц.,нет,нет,нет,нет
+SMI-B-0116,,,17.05.1797*,1797,Антоний Васильев нет,,,Катерина нет Табалинцова,,,Старино,Ляды,нет,да,1,17,1780,правосл,1,15,1782,правосл,Смил. Св. Георгиевская ц.,нет,нет,нет,нет
+SMI-B-0117,,,17.05.1797*,1797,Пётр Степанов нет,,,Екатерина нет Вовчкова,,,Журавковичи,Журавковичи,нет,да,1,16,1781,правосл,1,15,1782,правосл,Смил. Св. Георгиевская ц.,нет,нет,нет,нет
+SMI-B-0118,,,26.07.1797*,1797,Иосиф нет Сосновский,,,Прасковия нет нет,,,Снежки,Залесье,нет,да,2,27,1770,правосл,2,26,1771,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0119,,,26.07.1797*,1797,Ермолай нет Емельянчик,,,Прасковья нет Козыркова,,,Войска,Корзуны,нет,да,2,30,1767,правосл,2,29,1768,правосл,Смил. Св. Георгиевская ц.,нет,нет,нет,нет
+SMI-B-0120,,,05.10.1797*,1797,Лаврентий нет Ражков,,,Грипина нет Голубцова,,,Старино,Валевачи,нет,да,1,16,1781,правосл,1,16,1781,правосл,Смил. Св. Георгиевская ц.,нет,нет,нет,нет
+SMI-B-0121,,,05.10.1797*,1797,Харитон нет Пикулик,,,Феврония нет Касачова,,,Смоленка,Смоленка,нет,да,1,18,1779,правосл,1,16,1781,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0122,,,05.10.1797*,1797,Семён нет Жилка,,,Прасковия нет Трипузова,,,Валевачи,Валевачи,нет,да,2,25,1772,правосл,2,24,1773,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0123,,,12.10.1797*,1797,Михаил нет Еринский,,,Наталья Фёдорова нет,,,Валевачи,Ляды,нет,да,1,18,1779,правосл,1,16,1781,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0124,,,15.10.1797*,1797,Игнатий нет нет,,,Прасковия нет нет,,,"Смиловичи, шпиталь","Смиловичи, шпиталь",нет,да,1,20,1777,правосл,1,19,1778,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0125,,,20.10.1797*,1797,Анисим нет Мовчан,,,Агафия Ерошова нет,,,Ляды,Ляды,нет,да,2,28,1769,правосл,2,27,1770,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0126,,,10.01.1798*,1798,Никита нет Табалиниц,,,Малания нет Ражкова,,,Смоленка,Старино,нет,да,1,17,1781,правосл,1,16,1782,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0127,,,10.01.1798*,1798,Яков нет Табалиниц,,,Агафия нет Занкова,,,Ляды,Валевачи,нет,да,1,19,1779,правосл,1,18,1780,правосл,Смил. Св. Георгиевская ц.,нет,нет,нет,нет
+SMI-B-0128,,,10.01.1798*,1798,Даниил Пархимович Рудый,,,Домникия нет Козлова,,,Журавковичи,Подгорье,нет,да,1,15,1783,правосл,1,16,1782,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0129,,,17.01.1798*,1798,Евсевий нет Гутник,,,Фекла нет Занкова,,,Гута,Журавковичи,нет,да,1,18,1780,правосл,1,18,1780,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0130,,,17.01.1798*,1798,Роман нет Заранчук,,,Ксения нет Шилина,,,Валевачи,Гута,нет,да,1,20,1778,правосл,1,20,1778,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0131,,,17.01.1798*,1798,Иван нет Мовчан,,,Мария нет Карзунова,,,Верхлес,Верхлес,нет,да,1,25,1773,правосл,2,26,1772,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0132,,,25.01.1798*,1798,Кондрат нет Бавтушка,,,Агафия нет Монюшкова,,,Журавковичи,Корзуны,нет,да,1,нет,нет,правосл,1,нет,нет,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0133,,,27.01.1798*,1798,Карней нет Проходчиков,,,Евдокия нет Карзунова,,,Борыки?,Корзуны,нет,да,1,нет,нет,правосл,1,нет,нет,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0134,,,27.01.1798*,1798,Никита нет Рожок,,,Евфимия нет Карзунова,,,Старино,Корзуны,нет,да,1,нет,нет,правосл,1,нет,нет,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0135,,,28.01.1798*,1798,Павел нет Казырка,,,Филина нет Вовчкова,,,Заполье,Заполье,нет,да,1,20,1778,правосл,1,19,1779,правосл,Смил. Св. Георгиевская ц.,нет,нет,нет,нет
+SMI-B-0136,,,29.01.1798*,1798,Похом нет Сосновский,,,Домникия нет Щербакова,,,Снежки,Гудовичи,нет,да,1,19,1779,правосл,1,17,1781,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0137,,,30.01.1798*,1798,Дмитрий нет Бурдак,,,Грипина нет Калошина,,,Корзуны,Шестиснопы,нет,да,1,18,1780,правосл,1,16,1782,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0138,,,31.10.1798*,1798,Никита нет Касач,,,Евфимия нет нет,,,Валевачи,Шестиснопы,нет,да,2,28,1770,правосл,1,19,1779,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0139,,,31.10.1798*,1798,Демьян нет Копка?,,,Татьяна нет Карзунова,,,Верхлес,Верхлес,нет,да,1,22,1776,правосл,1,19,1779,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0140,,,31.10.1798*,1798,Андрей нет Скрипка,,,Марина нет Табалинцова,,,Корзуны,Ляды,нет,да,1,23,1775,правосл,1,17,1781,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0141,,,07.01.1799*,1799,Михаил нет Корзун,,,Мария нет Козлова,,,Верхлес,Подгорье,нет,да,1,16,1783,правосл,1,15,1784,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0142,,,07.01.1799*,1799,Иоанн нет Червяк,,,Феодосия нет Розомова,,,Журавковичи,Журавковичи,нет,да,1,19,1780,правосл,1,19,1780,правосл,Смил. Св. Георгиевская ц.,нет,нет,нет,нет
+SMI-B-0143,,,07.01.1799*,1799,Даниил Гаврилович Неживиц,,,Евдокия Васильевна Мовчанова,,,Журавковичи,Верхлес,нет,да,1,17,1782,правосл,1,16,1783,правосл,Смил. Св. Георгиевская ц.,нет,нет,нет,нет
+SMI-B-0144,,,08.01.1799*,1799,Иоаким нет Занков,,,Мария нет Смоликова,,,Валевачи,Турец,нет,да,1,16,1783,правосл,1,16,1783,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0145,,,08.01.1799*,1799,Семён нет Заранчук,,,Анна нет Ерофейчикова,,,Корзуны,Ляды,нет,да,1,19,1780,правосл,1,18,1781,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0146,,,15.01.1799*,1799,Максим нет Ковалевский,,,Домникия нет Сасновская,,,Нерчаи,Валевачи,нет,да,1,19,1780,правосл,1,19,1780,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0147,,,05.06.1799*,1799,Феодор нет Гарбачевский,,,Феодора нет Бурдакова,,,Дукорка,Корзуны,нет,да,1,18,1781,правосл,1,16,1783,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0148,,,15.06.1799*,1799,Григорий нет Веребьев,,,Евимия нет Вовчкова,,,Гудовичи,Заполье,нет,да,1,23,1776,правосл,1,22,1777,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0149,,,23.10.1799*,1799,Иосиф нет Юшков,,,Ульяна нет Табалинцова,,,Шестиснопы,Смоленка,нет,да,1,16,1783,правосл,1,17,1782,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0150,,,23.10.1799*,1799,Давыд нет Табалиниц,,,Филина нет Касачова,,,Ляды,Смоленка,нет,да,1,17,1782,правосл,1,17,1782,правосл,Смил. Св. Георгиевская ц.,нет,нет,нет,нет
+SMI-B-0151,,,08.11.1799*,1799,Исидар нет Лебедевич,,,Ксения нет Колошонкова,,,Залесье,Старины (не сущ01),нет,да,1,19,1780,правосл,1,20,1779,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0152,,,08.11.1799*,1799,Михаил нет Ляшков,,,Марина нет Шеляхова?,,,Валевачи,Смоленка,нет,да,1,16,1783,правосл,1,16,1783,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0153,,,13.10.1801*,1801,Фёдор Игнатьев Неживцов,,,Мелания Дмитриева Сосновская,,,Журавковичи,Войска,нет,да,1,15,1786,правосл,1,20,1781,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0154,,,26.10.1801*,1801,Фёдор Моисеев нет,,,Пелагея Иванова Крючкова,,,Заполье,Камейки,нет,да,1,20,1781,правосл,1,15,1786,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0155,,,30.10.1801*,1801,Мартин Григорьев Ражков,,,Агафия Стефанова нет,,,Старино,Камейки,нет,да,1,20,1781,правосл,1,20,1781,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0156,,,30.10.1801*,1801,Каленик Калеников нет,,,Варвара Фёдорова нет,,,Залесье,Залесье,нет,да,1,19,1782,правосл,1,19,1782,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0157,,,30.10.1801*,1801,Стефан нет Молчан,,,Настасия нет Кручковна,,,Верхлес,Залесье,нет,да,1,18,1783,правосл,1,17,1784,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0158,,,30.10.1801*,1801,Харитон нет Кривицкий,,,Ефросиния нет Трипузовна,,,Слобода (Петровинка),Журавковичи,нет,да,1,20,1781,правосл,1,19,1782,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0159,,,06.02.1802*,1802,Михаил Иванов Юшков,,,Настасия Иванова Устарева,,,Смиловичи,Старино,нет,да,1,18,1784,правосл,1,15,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0160,,,12.10.1802*,1802,Игнат Яковов Ражков,,,Параскева Георгиева Балтухина,,,Смиловичи,Заполье,нет,да,1,21,1781,правосл,2,23,1779,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0161,,,16.10.1802*,1802,Василий Прокофьев Заранчуков,,,Ефросиния Максимова Таболин,,,Подгорье,Смоленка,нет,да,1,19,1783,правосл,1,17,1785,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0162,,,19.10.1802*,1802,Константин Мартинов Калейников,,,Мария Ермолаева Лизурина,,,Заполье,Камейки,нет,да,1,15,1787,правосл,1,16,1786,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0163,,,19.10.1802*,1802,Иосиф Кондратов Русаков,,,Наталья Семёнова Лебедевич,,,Журавковичи,Залесье,нет,да,1,30,1772,правосл,1,17,1785,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0164,,,26.10.1802*,1802,Самуил Гаврилов Курейчиков,,,Агафия Силкова Курейчикова,,,Залесье,Залесье,нет,да,1,16,1786,правосл,1,15,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0165,,,26.10.1802*,1802,Савастей Иванов Трипузов,,,Феодора Матвеева Камейка,,,Журавковичи,Камейки,нет,да,1,17,1785,правосл,1,15,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0166,,,02.11.1802*,1802,Степан Демьянов Трипуза,,,Гликерия Демьянова Волчкова,,,Журавковичи,Журавковичи,нет,да,1,20,1782,правосл,1,17,1785,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0167,,,08.11.1802*,1802,Иван Иванов Таболинцов,,,Христина Кондратова Рабчёнкова,,,Журавковичи,Журавковичи,нет,да,1,16,1786,правосл,1,15,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0168,,,08.11.1802*,1802,Артемий Лявонов Семенчиков,,,Агафия Антонова Гузикова,,,Турец,Корзуны,нет,да,1,16,1786,униат,1,18,1784,правосл,Дукорская ц.,нет,нет,нет,нет
+SMI-B-0169,,,09.11.1802*,1802,Иван Григорьев Щоткин,,,Зиновия Иванова Левкина,,,Ляды,Ляды,нет,да,1,20,1782,правосл,1,17,1785,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0170,,,09.11.1802*,1802,Сымон Константинов Черников?,,,Екатерина Иванова Юшкова,,,Смиловичи,Шестиснопы,нет,да,1,18,1784,католик,1,18,1784,правосл,Смил. костёл,нет,нет,нет,нет
+SMI-B-0171,,,09.11.1802*,1802,Лаврентий Емилиянов Калейников,,,Устиния Карнеева Бародавкина,,,Заполье,Валевачи,нет,да,1,18,1784,правосл,1,16,1786,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0172,,,08.02.1803*,1803,Антон Антонов Русаков,,,Прасковия Дмитриева Дарашкова,,,Корзуны,нет,нет,да,1,18,1785,правосл,1,15,1788,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0173,,,12.07.1803*,1803,Филип Иванов Шила,,,Анна Игнатова Корзун,,,Шестиснопы,нет,нет,да,2,37,1766,правосл,1,34,1769,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0174,,,11.10.1803*,1803,Ануфрий Иванов Галуферчиков,,,Аксиния Андреева Мовчанова,,,Шестиснопы,нет,нет,да,1,17,1786,правосл,1,15,1788,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0175,,,19.10.1803*,1803,Иван Андреев Данильчик,,,Малания Елисеева Мовчанова,,,Шестиснопы,нет,нет,да,1,20,1783,правосл,1,17,1786,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0176,,,25.10.1803*,1803,Яким Иванов Раков,,,Катерина Гаврилова Низовцова,,,Заполье,Журавковичи,нет,да,1,19,1784,правосл,1,17,1786,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0177,,,25.10.1803*,1803,Кондрат Тарасов Вовчок,,,Дарья Сафронова Парфенчикова,,,Заполье,нет,нет,да,1,17,1786,правосл,1,17,1786,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0178,,,25.10.1803*,1803,Кирил Васильев Жабков,,,Авдотья Григорьева Пилецкая,,,Подгорье,нет,нет,да,1,17,1786,правосл,1,16,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0179,,,25.10.1803*,1803,Василий Петров Голубчиков,,,Елена Семёнова Низовцова,,,Валевачи,нет,нет,да,1,18,1785,правосл,1,17,1786,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0180,,,25.10.1803*,1803,Каленик Мамонов Криштопчиков,,,Макрида Петрова Шилова,,,Валевачи,нет,нет,да,1,17,1786,правосл,1,18,1785,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0181,,,01.11.1803*,1803,Нестер Антонов Аксенчиков,,,Анна Яколвеа Микульчикова,,,Старино,Журавковичи,нет,да,1,18,1785,правосл,1,17,1786,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0182,,,01.11.1803*,1803,Сидор Мартинов Жонца(Занько),,,Авдотья Григорьева Каленикова,,,Валевачи,заполье,нет,да,1,18,1785,правосл,1,17,1786,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0183,,,01.11.1803*,1803,Василий Григорьев Русаков,,,Прасковия Семёнова Василенкова,,,Войска,Шестиснопы,нет,да,1,19,1784,правосл,1,16,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0184,,,08.11.1803*,1803,Пётр Васильев Битузов,,,Мария Давыдова Лабусова,,,Залесье,Журавковичи,нет,да,1,16,1787,правосл,1,16,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0185,,,08.11.1803*,1803,Стефан Алексеев Корзун,,,Малания Иванова Камейкова,,,Корзуны,нет,нет,да,1,17,1786,правосл,1,15,1788,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0186,,,08.11.1803*,1803,Янка нет Мовчанов,,,Евдокия Осипова Жидкова,,,Ляды,нет,нет,да,1,17,1786,правосл,1,16,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0187,,,08.11.1803*,1803,Евстрат Осипов Житников,,,Прасковия Иванова Мовчанова,,,Ляды,нет,нет,да,1,18,1785,правосл,1,16,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0188,,,10.11.1803*,1803,Макар Иванов Рудога,,,Настасия Евсеева Табалинцова,,,Ляды,нет,нет,да,2,40,1763,правосл,2,30,1773,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0189,,,08.05.1804*,1804,Макар Гаврилов Нежевец,,,Макрена Мамонова Криштопчик,,,Журавковичи,Валевачи,нет,да,1,16,1788,правосл,1,17,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0190,,,16.10.1804*,1804,Василий Яковлев Калеников,,,Агафия Иванова Щербак,,,Заполье,нет,нет,да,1,20,1784,правосл,1,16,1788,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0191,,,23.10.1804*,1804,Маисей Евменов Бизюк,,,Агафия нет Барзюкова,,,Журавковичи,Подгорье,нет,да,1,20,1784,правосл,1,22,1782,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0192,,,23.10.1804*,1804,Никифор Яковлев Щербак,,,Дария Андреева Нежевец,,,Гудовичи,нет,нет,да,1,17,1787,правосл,1,16,1788,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0193,,,30.10.1804*,1804,Астап Васильев Нежевец,,,нет Васильев Битузова,,,Журавковичи,нет,нет,да,1,19,1785,правосл,1,18,1786,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0194,,,06.12.1804*,1804,Матвей Григорьев Трипуза,,,Дария Павлова Малазанова,,,Журавковичи,нет,нет,да,1,20,1784,правосл,1,18,1786,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0195,,,08.12.1804*,1804,Феодор Осипов Ситник,,,Параскевия Михайлова Крукова,,,Журавковичи,нет,нет,да,1,26,1778,правосл,1,19,1785,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0196,,,08.01.1805*,1805,Иосиф Яковлев Поворот,,,Ксения Гаврилова Бледько,,,Заполье,нет,нет,да,1,19,1786,правосл,1,17,1788,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0197,,,12.01.1805*,1805,Павел Иосифов Молчан,,,Мария Иванова Корзун,,,Верхлес,Корзуны,нет,да,1,19,1786,правосл,1,18,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0198,,,02.02.1805*,1805,Григор Карпов Рожок,,,Евдокия Леонова Сосновская,,,Войска,нет,нет,да,1,17,1788,правосл,1,16,1789,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0199,,,30.05.1805*,1805,Тарас Лаврентьев Вовчок,,,Зиновия Николаева Козырь,,,Заполье,нет,нет,да,2,40,1765,правосл,2,30,1775,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0200,,,07.06.1805*,1805,Цит Леонов Шила,,,Зиновия Симеонова Голубчикова,,,Залесье,нет,нет,да,1,20,1785,правосл,1,16,1789,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0201,,,07.06.1805*,1805,Фома Самуилов Поворот,,,Зиновия Логинова Потапчик,,,Заполье,нет,нет,да,1,18,1787,правосл,1,18,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0202,,,22.10.1805*,1805,Павел Алексев Вовчков,,,Евдокия Григорьева Трипуза,,,Вовчки,нет,нет,да,1,17,1788,правосл,1,18,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0203,,,22.10.1805*,1805,Карп Гаврилов Маковский,,,Татьяна Харитонова Кудинович,,,Смоленка,нет,нет,да,1,16,1789,правосл,1,15,1790,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0204,,,22.10.1805*,1805,Тарас Иванов Трипуз,,,Мария Дмитриева Шила,,,Журавковичи,нет,нет,да,1,18,1787,правосл,1,17,1788,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0205,,,29.10.1805*,1805,Андрей Михеев Остапчик,,,Анна Кондратова Латушка,,,Журавковичи,нет,нет,да,1,19,1786,правосл,1,16,1789,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0206,,,05.11.1805*,1805,Улас Кирилов Корзун,,,Мария Ермеева Русак,,,Верхлес,нет,нет,да,1,17,1788,правосл,1,15,1790,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0207,,,01.02.1806*,1806,Яков Алексеев Кузик,,,Анна Самуилов Тоболинец,,,Гудовичи,нет,нет,да,1,18,1788,правосл,1,15,1791,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0208,,,29.04.1806*,1806,Павел Игнатов Корзун,,,Дария Парфёнова Козяковская,,,Верхлес,нет,нет,да,2,40,1766,правосл,2,36,1770,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0209,,,20.05.1806*,1806,Никита Гаврилов Малажевский,,,Домна Савастеева Мануйлик,,,Войска,нет,нет,да,1,17,1789,правосл,1,18,1788,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0210,,,14.10.1806*,1806,Езеп Марков Потапчик,,,Евдокия Трофимова Щербак,,,Подгорье,нет,нет,да,1,19,1787,правосл,1,17,1789,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0211,,,21.10.1806*,1806,Иван Тимохов Розум,,,Агафия Васильева Крук,,,Журавковичи,нет,нет,да,1,18,1788,правосл,1,17,1789,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0212,,,04.11.1806*,1806,Гавриил Иванов Еворовский,,,Мария Григорьева Косач,,,Смоленка,нет,нет,да,1,25,1781,правосл,2,25,1781,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0213,,,08.11.1806*,1806,Игнат Никитов Лизура,,,Катерина Антонова Каленик,,,Войска,Заполье,нет,да,1,18,1788,правосл,1,19,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0214,,,08.11.1806*,1806,Иван Савастеев Поворот,,,Ефросиния Яковлева Тоболинцова,,,Заполье,нет,нет,да,1,20,1786,правосл,1,19,1787,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0215,,,11.11.1806*,1806,Филип Николаев Рачинский,,,Пелагея Емельянова Щербак,,,Гудовичи,нет,нет,да,1,20,1786,правосл,1,18,1788,правосл,Смил. Св. Успенская ц.,нет,нет,нет,нет
+SMI-B-0216,,,06.01.1807*,1807,Мартин Васильев Молчан,,,Мелания Феодорова Юка?,,,Верхлес,нет,Данило Калеников,да,1,20,1787,правосл,1,18,1789,правосл,Смил. Св. Успенская ц.,Верхлес,нет,Евсей Галуферчик,Шестиснопы
+SMI-B-0217,,,08.05.1807*,1807,Пётр Сахонов Сахончик,,,Лукерия Якимова Процька,,,Журавковичи,нет,Данило Рудый,да,2,50,1757,правосл,2,40,1767,правосл,Смил. Св. Успенская ц.,Журавковичи,нет,Яков Рудый,Журавковичи
+SMI-B-0218,,,23.05.1807*,1807,Иосиф Иванов Молчан,,,Христина Григорьева Трипуз,,,Верхлес,нет,Стефан Молчан,да,2,47,1760,правосл,2,40,1767,правосл,Смил. Св. Успенская ц.,Верхлес,нет,Иван Трипуз,Журавковичи
+SMI-B-0219,,,30.06.1807*,1807,Гаврило Игнатов Филонович,,,Пелагия Иосифова Ризук,,,Пережир,нет,Симеон Бородавка,да,2,53,1754,правосл,2,40,1767,правосл,Смил. Св. Успенская ц.,нет,нет,"Феодор Ковалевич, Сидор Косач",нет
+SMI-B-0220,,,28.07.1807*,1807,Кондрат Евфимиев нет,,,Катерина Мартинова Занко,,,Залесье,нет,"Емельян Кравчонок, Иван Савин",да,2,45,1762,правосл,2,26,1781,правосл,Смил. Св. Успенская ц.,Залесье,нет,Мартин Занко,нет
+SMI-B-0221,,,13.10.1807*,1807,Емельян? Иосифов Голубец,,,Ефросиния Андреева Рудая,,,Валевачи,Валевачи,Карп Голубец,да,1,17,1790,правосл,1,17,1790,правосл,Смил. Св. Успенская ц.,Валевачи,нет,Михаил Ляшок,Валевачи
+SMI-B-0222,,,20.10.1807*,1807,Павел Григорьев Бледько,,,Агафия Мартинова Каленикова,,,Залесье,нет,Имя Авдеев,да,1,17,1790,правосл,1,16,1791,правосл,Смил. Св. Успенская ц.,Залесье,нет,Исай Калеников,Заполье
+SMI-B-0223,,,31.10.1807*,1807,Филип Максимов Тоболинец,,,Филина Ничипорова Пикулик,,,Смоленка,нет,Микита Тоболинец,да,1,20,1787,правосл,1,18,1789,правосл,Смил. Св. Успенская ц.,Смоленка,нет,Яков Пикулик,Смоленка
+SMI-B-0224,,,03.11.1807*,1807,Михаил Григорьев Вовчок,,,Агафия Прохорова Ярошова,,,Заполье,нет,Матей? Калеников,да,1,17,1790,правосл,1,17,1790,правосл,Смил. Св. Успенская ц.,Заполье,нет,Тарас Вовчок,Заполье
+SMI-B-0225,,,03.11.1807*,1807,Пётр Иванов Андрейчиков,,,Агафия Фёдорова Юшка,,,Дукорка,нет,Михаил Соболевский,да,1,20,1787,правосл,1,18,1789,правосл,Смил. Св. Успенская ц.,Смиловичи,нет,Леонти Голубович,нет
+SMI-B-0226,,,03.11.1807*,1807,Евдоким Уласов Юшка,,,Филина Васильева Рудая,,,Турец,нет,Олисей Рак,да,1,23,1784,правосл,1,18,1789,правосл,Смил. Св. Успенская ц.,Турец,нет,Ярош Сосновский,Валевачи
+SMI-B-0227,,,08.11.1807*,1807,Григорий Иванов Корзун,,,Христина Игнатова Нежевец,,,Корзуны,Журавковичи,Ничипер Петух,да,1,20,1787,правосл,1,18,1789,правосл,Смил. Св. Успенская ц.,Смиловичи,нет,Василий Розум,Журавковичи
+SMI-B-0228,,,10.11.1807*,1807,Павел Димитриев Шила,,,Зиновия Кузьмова Бледько,,,Шестиснопы,Корзуны,Василий Сенкевич,да,1,20,1787,правосл,1,20,1787,правосл,Смил. Св. Успенская ц.,Шестиснопы,нет,Игнат Шила,Шестиснопы
+SMI-B-0229,,,6.01.1808,1808,Роман Демянов Колощик,,,Феврония Иосифовна Гарбацевич,,,Войска,нет,нет,да,нет,17,1791,правосл,нет,17,1791,правосл,нет,нет,нет,нет,нет
+SMI-B-0230,,,12.01.1808,1808,Хома Филипов Шила,,,Наталия Симеоновна нет,,,Шестислопы,нет,нет,да,нет,20,1788,правосл,нет,20,1788,правосл,нет,нет,нет,нет,нет
+SMI-B-0231,,,16.01.1808,1808,Нестер Феодоров Волчок,,,Мария Кириковна Молчан,,,Волчки,нет,нет,да,?,43,1765,правосл,?,34,1774,правосл,нет,нет,нет,нет,нет
+SMI-B-0232,,,26.01.1808,1808,Харитон Савастеев Корзун,,,Макрида Лазаревна Сосновская,,,Корзуны,нет,нет,да,нет,20,1788,правосл,нет,19,1789,правосл,нет,нет,нет,нет,нет
+SMI-B-0233,,,23.04.1808,1808,Иван Григориев Плескач,,,Агафия Васильевна Божок,,,Турец,нет,нет,да,?,28,1780,правосл,?,23,1785,правосл,нет,нет,нет,нет,нет
+SMI-B-0234,,,10.05.1808,1808,Павел Игнатов Корзун,,,Мария Григорьевна Корзун,,,Верхлис,нет,нет,да,?,40,1768,правосл,?,30,1778,правосл,нет,нет,нет,нет,нет
+SMI-B-0235,,,14.05.1808,1808,Прокопий Иванов Рожок,,,Матрона Андреевна Галанчик?,,,Старина,нет,нет,да,нет,40,1768,правосл,нет,30,1778,правосл,нет,нет,нет,нет,нет
+SMI-B-0236,,,4.10.1808,1808,Евсей Иванов Галуферчик,,,Мария Андреевна Ткутик,,,Шестислопы,нет,нет,да,нет,17,1791,правосл,нет,18,1790,правосл,нет,нет,нет,нет,нет
+SMI-B-0237,,,4.10.1808,1808,Евфимий Яковов Тоболинец,,,Мария Яковлевна Голубцова,,,Ляды,нет,нет,да,нет,20,1788,правосл,нет,18,1790,правосл,нет,нет,нет,нет,нет
+SMI-B-0238,,,10.10.1808,1808,Игнат Мартинов Занко,,,Параскевия Стефановна Мольчан,,,Воловачи,нет,нет,да,нет,17,1791,правосл,нет,14,1794,правосл,нет,нет,нет,нет,нет
+SMI-B-0239,,,11.10.1808,1808,Савка Максимов Жудрак,,,Наталия Яковлевна Розум,,,Заполье,нет,нет,да,нет,17,1791,правосл,нет,17,1791,правосл,нет,нет,нет,нет,нет
+SMI-B-0240,,,15.10.1808,1808,Василий Самуилов Калеников,,,Филипа / Акулина Ивановна Сосновская,,,Заполье,нет,нет,да,нет,19,1789,правосл,нет,18,1790,правосл,нет,нет,нет,нет,нет
+SMI-B-0241,,,18.10.1808,1808,Кузма Емельянов Кравчонок,,,Хима Андреевна Лизура,,,Камейки,нет,нет,да,нет,20,1788,правосл,нет,16,1792,правосл,нет,нет,нет,нет,нет
+SMI-B-0242,,,25.10.1808,1808,Иван Стефанов Корзун,,,Феодосия Васильевна Молчан,,,Корзуны,нет,нет,да,нет,17,1791,правосл,нет,18,1790,правосл,нет,нет,нет,нет,нет
+SMI-B-0243,,,25.10.1808,1808,Стефан Цитов Поварич,,,Анна Атрошовна? Гиринского,,,Клинок,нет,нет,да,нет,20,1788,правосл,нет,20,1788,правосл,нет,нет,нет,нет,нет
+SMI-B-0244,,,1.11.1808,1808,Фома Иванов Микулчик,,,Агафия Потаповна Голубец,,,Верхлис,нет,нет,да,нет,20,1788,правосл,нет,18,1790,правосл,нет,нет,нет,нет,нет
+SMI-B-0245,,,3.11.1808,1808,Логин Атрошов Гиринский,,,Наталия Давыдовна Лабус,,,Воловачи,нет,нет,да,нет,20,1788,правосл,нет,19,1789,правосл,нет,нет,нет,нет,нет
+SMI-B-0246,,,10.01.1809,1809,Леонтий Малахов Камейка,,,Хима Феодоровна Сосновская,,,Камейки,нет,нет,да,нет,18,1791,правосл,нет,17,1792,правосл,нет,нет,нет,нет,нет
+SMI-B-0247,,,31.01.1809,1809,Иван Кириков Гулак,,,Фекла Лазаревна Корзун,,,Корзуны,нет,нет,да,нет,18,1791,правосл,нет,16,1793,правосл,нет,нет,нет,нет,нет
+SMI-B-0248,,,31.01.1809,1809,Халимон Антониев Калеников,,,Агафия Иосифовна Занько,,,Заполье,нет,нет,да,нет,18,1791,правосл,нет,18,1791,правосл,нет,нет,нет,нет,нет
+SMI-B-0249,,,6.05.1809,1809,Тихон Исаев Калеников,,,Евдокия Игнатовна Мочула,,,Заполье,нет,нет,да,нет,17,1792,правосл,нет,18,1791,правосл,нет,нет,нет,нет,нет
+SMI-B-0250,,,16.05.1809,1809,Стефан Макаров Мазовка,,,Агафия Михайловна Мозоль,,,Старина,нет,нет,да,нет,17,1792,правосл,нет,18,1791,правосл,нет,нет,нет,нет,нет
+SMI-B-0251,,,16.05.1809,1809,Артемий Микитов Бурак,,,Параскевия Самуиловна Каленикова,,,Дукорка,нет,нет,да,нет,19,1790,правосл,нет,16,1793,правосл,нет,нет,нет,нет,нет
+SMI-B-0252,,,31.10.1809,1809,Савасцей Цитов Щербак,,,Параскевия Яковлевна Каленикова,,,Гудовичи,Заполье,нет,да,нет,17,1792,правосл,нет,18,1791,правосл,нет,нет,нет,нет,нет
+SMI-B-0253,,,11.11.1809,1809,Силько Григориев Туник?,,,Мария Симеоновна Лебедь,,,Залесье,нет,нет,да,нет,20,1789,правосл,нет,18,1791,правосл,нет,нет,нет,нет,нет
+SMI-B-0254,,,9.01.1810,1810,Михаил Андреев Товкач,,,Катерина Григорьевна Волчок,,,Войска,Войска,нет,да,нет,18,1792,правосл,нет,15,1795,правосл,нет,нет,нет,нет,нет
+SMI-B-0255,,,5.06.1810,1810,Симеон Димитиев Сосновский,,,Зофия Ермеевна нет,,,Войска,Войска,нет,да,?,30,1780,правосл,нет,21,1789,правосл,нет,нет,нет,нет,нет
+SMI-B-0256,,,5.06.1810,1810,Филип Максимов Пикулик,,,Настасия Ивановна Микульчик,,,Смолянка,Верхлис,нет,да,?,22,1788,правосл,нет,20,1790,правосл,нет,нет,нет,нет,нет
+SMI-B-0257,,,6.06.1810,1810,Лазар Иванов Корзун,,,Мария Никитична Волчок,,,Корзуны,Заполье,нет,да,?,36,1774,правосл,?,30,1780,правосл,нет,нет,нет,нет,нет
+SMI-B-0258,,,16.07.1810,1810,Илия Феодоров Молчан,,,Зыновия Сидоровна Шила,,,Войска,Войска,нет,да,нет,18,1792,правосл,нет,17,1793,правосл,нет,нет,нет,нет,нет
+SMI-B-0259,,,24.07.1810,1810,Давыд Иванов Волчок,,,Дария Мамоновна Крыштопчик,,,Журавковичи,Журавковичи,нет,да,?,36,1774,правосл,?,34,1776,правосл,нет,нет,нет,нет,нет
+SMI-B-0260,,,9.10.1810,1810,Моисей Иосифов Волчок,,,Анна Ивановна Лухвич,,,Шестислопы,Шестислопы,нет,да,нет,16,1794,правосл,нет,17,1793,правосл,нет,нет,нет,нет,нет
+SMI-B-0261,,,23.10.1810,1810,Потап Мамонов Сосновский,,,Юстина Потаповна Голубец,,,Воловачи,Воловачи,нет,да,нет,18,1792,правосл,нет,19,1791,правосл,нет,нет,нет,нет,нет
+SMI-B-0262,,,23.10.1810,1810,Михаил Никитов Лизура,,,Пелагия Калениковна Камейка,,,Залесье,Камейки,нет,да,нет,17,1793,правосл,нет,16,1794,правосл,нет,нет,нет,нет,нет
+SMI-B-0263,,,30.10.1810,1810,Симеон Сильев Кравчонок,,,Мария Ивановна? / Кондратовна? Нежевец,,,Залесье,Журавковичи,нет,да,нет,18,1792,правосл,нет,19,1791,правосл,нет,нет,нет,нет,нет
+SMI-B-0264,,,30.10.1810,1810,Данило Савастеев Поворот,,,Мария Филиповна Волчок,,,Заполье,Заполье,нет,да,нет,17,1793,правосл,нет,20,1790,правосл,нет,нет,нет,нет,нет
+SMI-B-0265,,,30.10.1810,1810,Алексей Гаврилов Микульчик,,,Агафия Лаврентьевна Камейка,,,Старина,Камейки,нет,да,нет,20,1790,правосл,нет,19,1791,правосл,нет,нет,нет,нет,нет
+SMI-B-0266,,,6.11.1810,1810,Потап Парфимов Кравчонок,,,Анна Кузьминична Козырка,,,Залесье,Заполье,нет,да,нет,17,1793,правосл,нет,18,1792,правосл,нет,нет,нет,нет,нет
+SMI-B-0267,,,6.11.1810,1810,Василий Васильев Грибовский,,,Мария Ивановна Молчан,,,Верхлис,Верхлис,нет,да,нет,19,1791,правосл,нет,18,1792,правосл,нет,нет,нет,нет,нет
+SMI-B-0268,,,6.11.1810,1810,Евфимий Михайлов Пилецкий,,,Филина Ивановна Трипуза,,,Подгорье,Журавковичи,нет,да,нет,18,1792,правосл,нет,17,1793,правосл,нет,нет,нет,нет,нет
+SMI-B-0269,,,6.11.1810,1810,Кузма Евсеев Тоболинец,,,Мария Уласовна Корзун,,,Верхлис,Верхлис,нет,да,нет,20,1790,правосл,нет,18,1792,правосл,нет,нет,нет,нет,нет
+SMI-B-0270,,,6.11.1810,1810,Сидор Наумов Кононович,,,Евдокия Алексеевна Корзун,,,Воловачи,Воловачи,нет,да,нет,19,1791,правосл,нет,18,1792,правосл,нет,нет,нет,нет,нет
+SMI-B-0271,,,8.11.1810,1810,Исайя Леонтиев Калеников,,,Анна Стефановна Лизура,,,Заполье,Залесье,нет,да,?,40,1770,правосл,?,35,1775,правосл,нет,нет,нет,нет,нет
+SMI-B-0272,,,8.01.1811,1811,Иван Калеников Галуферчик,,,Агафия Симеоновна Щербак,,,Верхлис,Гудовичи,нет,да,2 брак,35,1776,правосл,?,30,1781,правосл,нет,нет,нет,нет,нет
+SMI-B-0273,,,28.01.1811,1811,Иосиф Евсеев Галуферчик,,,Евдокия Парфимовна Нежевец,,,Шестислопы,Журавковичи,нет,да,нет,16,1795,правосл,нет,17,1794,правосл,нет,нет,нет,нет,нет
+SMI-B-0274,,,5.02.1811,1811,Цит Григорьев Щербак,,,Катерина Мартиновна Занько,,,Гудовичи,Воловачи,нет,да,2 брак,36,1775,правосл,?,30,1781,правосл,нет,нет,нет,нет,нет
+SMI-B-0275,,,16.04.1811,1811,Михей Иванов Щотка,,,Евгения Яковлевна Каленикова,,,Заполье,Заполье,нет,да,нет,18,1793,правосл,нет,17,1794,правосл,нет,нет,нет,нет,нет
+SMI-B-0276,,,21.05.1811,1811,Малах Мартинов Русак,,,Филина Афанасьевна Камейка,,,Корзуны,Камейки,нет,да,нет,20,1791,правосл,нет,17,1794,правосл,нет,нет,нет,нет,нет
+SMI-B-0277,,,21.05.1811,1811,Василий Гавриилов Нежевец,,,Улияна Кузьминична Бледка,,,Журавковичи,Корзуны,нет,да,нет,18,1793,правосл,нет,17,1794,правосл,нет,нет,нет,нет,нет
+SMI-B-0278,,,21.05.1811,1811,Стефан Филипов Волчок,,,Мария Селевейстровна Крук,,,Заполье,Журавковичи,нет,да,нет,19,1792,правосл,нет,18,1793,правосл,нет,нет,нет,нет,нет
+SMI-B-0279,,,27.05.1811,1811,Улас Кириков Корзун,,,Настасия Мамоновна Сосновская,,,Верхлис,Верхлис,нет,да,2 брак,30,1781,правосл,?,28,1783,правосл,нет,нет,нет,нет,нет
+SMI-B-0280,,,15.07.1811,1811,Харитон Парфимов Корзун,,,Лукерия Васильевна Косач,,,Корзуны,Заполье,нет,да,нет,19,1792,правосл,нет,15,1796,правосл,нет,нет,нет,нет,нет
+SMI-B-0281,,,15.10.1811,1811,Феодор Иосифов Голубец,,,Анна Кондратовна Бородавка,,,Воловачи,Воловачи,нет,да,нет,17,1794,правосл,нет,16,1795,правосл,нет,нет,нет,нет,нет
+SMI-B-0282,,,22.10.1811,1811,Мина Ильин Шандюк,,,Ирина Андреевна Мочула,,,Подгорье,Шестислопы,нет,да,нет,18,1793,правосл,нет,17,1794,правосл,нет,нет,нет,нет,нет
+SMI-B-0283,,,29.10.1811,1811,Никита Алексеев Корзун,,,Лукерия Ивановна Камейка,,,Корзуны,Камейки,нет,да,нет,19,1792,правосл,нет,18,1793,правосл,нет,нет,нет,нет,нет
+SMI-B-0284,,,7.01.1812,1812,Никифор нет Парфимчик,,,Грипина Якимовна Каленикова,,,Заполье,Заполье,нет,да,нет,17,1795,правосл,нет,16,1796,правосл,нет,нет,нет,нет,нет
+SMI-B-0285,,,15.02.1812,1812,Лукиян Софрониев Волчок,,,Парскевия Косьминична Рожок,,,Ляды,Гудовичи,нет,да,2 брак,26,1786,правосл,нет,20,1792,правосл,нет,нет,нет,нет,нет
+SMI-B-0286,,,25.02.1812,1812,Никифор Яковин Щербак,,,Евдокия Леонтьевна Сосновская,,,Гудовичи,Войска,нет,да,2 брак,30,1782,правосл,?,26,1786,правосл,нет,нет,нет,нет,нет
+SMI-B-0287,,,19.10.1812,1812,Фома Иоаннов Микульчик,,,Варвара Васильевна Табулинцова,,,Верхлис,Смолянка,нет,да,нет,16,1796,правосл,нет,14,1798,правосл,нет,нет,нет,нет,нет
+SMI-B-0288,,,3.11.1812,1812,Василий Иоаннов Латушка,,,Параскевия Потаповна Голубцова,,,Воловачи,Воловачи,нет,да,нет,20,1792,правосл,нет,18,1794,правосл,нет,нет,нет,нет,нет
+SMI-B-0289,,,15.02.1813,1813,Емельян Сильин Савин,,,Евдокия Герасимовна Божок,,,Залесье,Журавковичи,нет,да,?,30,1783,правосл,?,27,1786,правосл,нет,нет,нет,нет,нет
+SMI-B-0290,,,15.05.1813,1813,Михей Иванов нет,,,Матрона нет нет,,,Журавковичи,нет,нет,да,?,28,1785,правосл,?,25,1788,правосл,нет,нет,нет,нет,нет
+SMI-B-0291,,,18.05.1813,1813,Григорий? Иосифович Волчок,,,Анна Ильинична Шендик,,,Шестислопы,Подгорье,нет,да,нет,20,1793,правосл,нет,18,1795,правосл,нет,нет,нет,нет,нет
+SMI-B-0292,,,18.05.1813,1813,Василий Никитич Бурак,,,Евгения? Григорьевна Трипуза,,,Дукорщина,Журавковичи,нет,да,нет,22,1791,правосл,нет,20,1793,правосл,нет,нет,нет,нет,нет
+SMI-B-0293,,,18.05.1813,1813,Кирик нет Молчан?,,,Варвара нет Божок,,,Подгорье,нет,нет,да,?,30,1783,правосл,?,29,1784,правосл,нет,нет,нет,нет,нет
+SMI-B-0294,,,2.06.1813,1813,Евстафий Романов Таболинец,,,Христина Андреевна Пошчула?,,,Смолянка,Смолянка,нет,да,нет,23,1790,правосл,нет,20,1793,правосл,нет,нет,нет,нет,нет
+SMI-B-0295,,,2.06.1813,1813,Лазар Иванович Корзун,,,Мария Григорьевна нет,,,Корзуны,Корзуны,нет,да,3,34,1779,правосл,?,30,1783,правосл,нет,нет,нет,нет,нет
+SMI-B-0296,,,13.06.1813,1813,Никита Васильев Таболинец,,,Евдокия Ивановна Корзун,,,Смолянка,Смолянка,нет,да,?,26,1787,правосл,?,24,1789,правосл,нет,нет,нет,нет,нет
+SMI-B-0297,,,17.06.1813,1813,Григорий Стефанов Божок,,,Филина Моисеевна Волчок,,,Подгорье,Заполье,нет,да,?,30,1783,правосл,?,28,1785,правосл,нет,нет,нет,нет,нет
+SMI-B-0298,,,19.10.1813,1813,Евмен? Софрониев Волчок,,,Параскевия Стефановна Молчан,,,Верхлис,Верхлис,нет,да,?,26,1787,правосл,?,20,1793,правосл,нет,нет,нет,нет,нет
+SMI-B-0299,,,19.10.1813,1813,Лаврентий Михайлов Мозоль,,,Мелания Мамоновна Сосновская,,,Войска,Войска,нет,да,нет,29,1784,правосл,?,29,1784,правосл,нет,нет,нет,нет,нет
+SMI-B-0300,,,2.11.1813,1813,Леонтий Алексеев Корзун,,,Параскевия Стефановна Трипуза,,,Корзуны,Корзуны,нет,да,нет,20,1793,правосл,нет,16,1797,правосл,нет,нет,нет,нет,нет
+SMI-B-0301,,,2.11.1813,1813,Роман? Симеонов Ковалевский?,,,Марина Петровна нет,,,Ляды,нет,нет,да,нет,21,1792,правосл,нет,16,1797,правосл,нет,нет,нет,нет,нет
+SMI-B-0302,,,11.01.1814,1814,Андрей Филипов Шила,,,Наталия Ермолаевна нет,,,Шестислопы,Шестислопы,нет,да,нет,20,1794,правосл,нет,18,1796,правосл,нет,нет,нет,нет,нет
+SMI-B-0303,,,18.01.1814,1814,Савастей Нестеров Волчок,,,Домникия Яковлевна Тоболинец,,,Волчки,Заполье,нет,да,нет,18,1796,правосл,нет,16,1798,правосл,нет,нет,нет,нет,нет
+SMI-B-0304,,,18.01.1814,1814,Лаврентий Афанасиев Козаковский,,,Мария Никитична Занько,,,Воловачи,Воловачи,нет,да,нет,18,1796,правосл,нет,16,1798,правосл,нет,нет,нет,нет,нет
+SMI-B-0305,,,24.01.1814,1814,Феодор Иосифов Богдановка,,,Агафия Иосифовна Молчан,,,Шестислопы,Верхлис,нет,да,нет,19,1795,правосл,нет,16,1798,правосл,нет,нет,нет,нет,нет
+SMI-B-0306,,,24.01.1814,1814,Фома Григорьев Бурак,,,Улияния Евсеевна Галуферчик,,,Смиловичи,Шестислопы,нет,да,нет,20,1794,правосл,нет,18,1796,правосл,нет,нет,нет,нет,нет
+SMI-B-0307,,,25.01.1814,1814,Александр Илин нет,,,Катерина Стефановна Василевская,,,Казанская губерния,Ляды,нет,да,нет,25,1789,правосл,нет,20,1794,правосл,нет,нет,нет,нет,нет
+SMI-B-0308,,,1.02.1814,1814,Михаил нет Корзун,,,Феодосия нет Галуферчик,,,Верхлис,Шестислопы,нет,да,?,30,1784,правосл,2 брак,26,1788,правосл,нет,нет,нет,нет,нет
+SMI-B-0309,,,26.04.1814,1814,Ефимий Фоминов Сосновский,,,Ефросиния Димитриевна Дорошко,,,Гудовичи,Войска,нет,да,нет,17,1797,правосл,нет,16,1798,правосл,нет,нет,нет,нет,нет
+SMI-B-0310,,,27.04.1814,1814,Григорий Андреев Камейка,,,Варвара Емельяновна Савина,,,Камейки,Залесье,нет,да,нет,20,1794,правосл,нет,17,1797,правосл,нет,нет,нет,нет,нет
+SMI-B-0311,,,12.05.1814,1814,Прокопий Васильев Молчан,,,Зыновия Ермеевна Русак,,,Верхлис,Верхлис,нет,да,нет,19,1795,правосл,нет,17,1797,правосл,нет,нет,нет,нет,нет
+SMI-B-0312,,,18.05.1814,1814,Потап Феодоров Юшко,,,Параскевия Николаевна Божок,,,Шестислопы,Шестислопы,нет,да,нет,17,1797,правосл,нет,16,1798,правосл,нет,нет,нет,нет,нет
+SMI-B-0313,,,19.05.1814,1814,Стефан Василиев нет,,,Грипина Алексеевна Кузик,,,Корзуны,Воловачи,нет,да,?,22,1792,правосл,нет,18,1796,правосл,нет,нет,нет,нет,нет
+SMI-B-0314,,,26.07.1814,1814,Давыд Иванов Волчок,,,Евгения Даниловна Лизура,,,Волчки,Войска,нет,да,?,35,1779,правосл,?,30,1784,правосл,нет,нет,нет,нет,нет
+SMI-B-0315,,,1.11.1814,1814,Илия Максимов Тоболинец,,,Мария Парфимовна Нежевец,,,Смолянка,Журавковичи,нет,да,нет,19,1795,правосл,нет,18,1796,правосл,нет,нет,нет,нет,нет
+SMI-B-0316,,,15.11.1814,1814,Емелиян Григориев Щотка,,,Мария Михайловна Рак,,,Ляды,Пудицк,нет,да,?,25,1789,правосл,?,20,1794,правосл,нет,нет,нет,нет,нет
+SMI-B-0317,,,15.11.1814,1814,Иван Яковлев Калеников,,,Параскевия Никитична Жгутик,,,Заполье,Шестислопы,нет,да,нет,20,1794,правосл,нет,18,1796,правосл,нет,нет,нет,нет,нет
+SMI-B-0318,,,13.06.1815,1815,Яков Алексеев Заранчук,,,Ефросинья Григорьевна Трипуза,,,Волчки,Журавковичи,нет,да,?,34,1781,правосл,?,27,1788,правосл,нет,нет,нет,нет,нет
+SMI-B-0319,,,2.11.1815,1815,Алексей Потапов Голубец,,,Ирина Евменовна Молчун,,,Воловачи,Ельня(?),нет,да,?,21,1794,правосл,?,21,1794,правосл,нет,нет,нет,нет,нет
+SMI-B-0320,,,7.11.1815,1815,Моисей Иванов Савин,,,Мария Симеоновна Бородавка,,,Залесье,Воловачи,нет,да,нет,18,1797,правосл,нет,17,1798,правосл,нет,нет,нет,нет,нет
+SMI-B-0321,,,7.11.1815,1815,Лука Григорьев Волчок,,,Мария Карнеевна Камейка,,,Заполье,Камейки,нет,да,нет,17,1798,правосл,нет,16,1799,правосл,нет,нет,нет,нет,нет
+SMI-B-0322,,,9.01.1816,1816,Андрей Алексеев Тарасовский,,,Татьяна Ильинична Шендюк,,,Журавковичи,Подгорье,нет,да,?,36,1780,правосл,?,25,1791,правосл,нет,нет,нет,нет,нет
+SMI-B-0323,,,5.02.1816,1816,Лаврентий Стефанов Жабка,,,Катерина Самуиловна Тоболинец,,,Журавковичи,Гудовичи,нет,да,"должен быть вдовцом, в 1811 он зять у василия розума",28,1788,правосл,нет,17,1799,правосл,нет,нет,нет,нет,нет
+SMI-B-0324,,,7.05.1816,1816,Феодор нет Галуферчик,,,Евгения Григорьевна Волчок,,,Верхлис,Войско,нет,да,нет,19,1797,правосл,нет,17,1799,правосл,нет,нет,нет,нет,нет
+SMI-B-0325,,,22.10.1816,1816,Лаврентий Яковлев Калеников,,,Ефросинья Стефановна Савина,,,Заполье,Залесье,нет,да,нет,18,1798,правосл,нет,17,1799,правосл,нет,нет,нет,нет,нет
+SMI-B-0326,,,22.10.1816,1816,Лаврентий Иосифов Мозоль,,,Параскевия Павловна Гончарик,,,Войско,Гудовичи,нет,да,нет,16,1800,правосл,нет,15,1801,правосл,нет,нет,нет,нет,нет
+SMI-B-0327,,,22.10.1816,1816,Василий Ефимов Бречко,,,Анна Остаповна Колощик,,,Журавковичи,Подгорье,нет,да,нет,17,1799,правосл,нет,16,1800,правосл,нет,нет,нет,нет,нет
+SMI-B-0328,,,7.01.1817,1817,Онуфрий Ермеев Русак,,,Грипина Васильевна нет,,,Верхлис,Шестислопы,нет,да,2 брак,32,1785,правосл,2 брак,28,1789,правосл,нет,нет,нет,нет,нет
+SMI-B-0329,,,21.01.1817,1817,Тит Денисов Галуферчик,,,Улияния Архиповна Щербак,,,Верхлис,Гудовичи,нет,да,нет,22,1795,правосл,нет,19,1798,правосл,нет,нет,нет,нет,нет
+SMI-B-0330,,,22.04.1817,1817,Игнатий Михайлов Таращик,,,Анна Марковна Галуферчик,,,Старина,Шестислопы,нет,да,нет,19,1798,правосл,нет,18,1799,правосл,нет,нет,нет,нет,нет
+SMI-B-0331,,,21.10.1817,1817,Константин Иванов Рак,,,Розалия Афанасиева Камейка,,,Заполье,Камейки,нет,да,нет,22,1795,правосл,нет,19,1798,правосл,нет,нет,нет,нет,нет
+SMI-B-0332,,,28.10.1817,1817,Филип Романов Корзун,,,Анна Кириковна Тоболинец,,,Верхлис,Ляды,нет,да,нет,16,1801,правосл,нет,15,1802,правосл,нет,нет,нет,нет,нет
+SMI-B-0333,,,13.01.1818,1818,Иван Демьянов Тоболинец,,,Ксения Ивановна Каменая?,,,Ляды,Журавковичи,нет,да,нет,17,1801,правосл,нет,16,1802,правосл,нет,нет,нет,нет,нет
+SMI-B-0334,,,15.01.1818,1818,Виктор Филиппович Добровольский,,,Анна Демьяновна Антипович,,,Рудня,Смиловичи,нет,да,нет,23,1795,правосл,нет,20,1798,правосл,нет,нет,нет,нет,нет
+SMI-B-0335,,,5.05.1818,1818,Кузма Ермеев Лизура,,,Анна Симеоновна Молчан,,,Журавковичи,Верхлис,нет,да,нет,21,1797,правосл,нет,20,1798,правосл,нет,нет,нет,нет,нет
+SMI-B-0336,,,29.09.1818,1818,Феодор Афанасиев Камейко,,,Анна Михайловна Жилинская / Гиринская,,,Камейки,Воловачи,нет,да,нет,23,1795,правосл,нет,19,1799,правосл,нет,нет,нет,нет,нет
+SMI-B-0337,,,13.10.1818,1818,Каленик Матвеев Калеников,,,Параскевия Иосифовна Голубец,,,Заполье,Воловачи,нет,да,нет,17,1801,правосл,нет,16,1802,правосл,нет,нет,нет,нет,нет
+SMI-B-0338,,,20.10.1818,1818,Лаврентий Иванов Сосновский,,,Евгения Евсеевна Галуферчик,,,Снежки,Шестислопы,нет,да,нет,18,1800,правосл,нет,17,1801,правосл,нет,нет,нет,нет,нет
+SMI-B-0339,,,27.10.1818,1818,Иосиф Феодоров Волчок,,,Ирина Григорьевна Рудый,,,Волчки,Журавковичи,нет,да,нет,19,1799,правосл,нет,18,1800,правосл,нет,нет,нет,нет,нет
+SMI-B-0340,,,27.10.1818,1818,Григорий Прокопов Нежевец,,,Евгения Марковна Бизюк,,,Журавковичи,Журавковичи,нет,да,нет,20,1798,правосл,нет,18,1800,правосл,нет,нет,нет,нет,нет
+SMI-B-0341,,,3.11.1818,1818,Фома Гаврилов Лизура,,,Параскевия Якимовна Галуферчик,,,Воловачи,Шестислопы,нет,да,нет,21,1797,правосл,нет,19,1799,правосл,нет,нет,нет,нет,нет
+SMI-B-0342,,,3.11.1818,1818,Лукаш Мартинов Русак,,,Параскевия Алексеевна Корзун,,,Корзуны,Вольвачи,нет,да,нет,21,1797,правосл,нет,20,1798,правосл,нет,нет,нет,нет,нет
+SMI-B-0343,,,9.11.1818,1818,Каленик Иванов Щербак,,,Зыновия Уласовна Корзун,,,Гудовичи,Верхлис,нет,да,нет,17,1801,правосл,нет,16,1802,правосл,нет,нет,нет,нет,нет
+SMI-B-0344,,,10.11.1818,1818,Михаил Алексеев Камейко,,,Матрона Парфимовна Нежевец,,,Камейки,Журавковичи,нет,да,нет,16,1802,правосл,нет,15,1803,правосл,нет,нет,нет,нет,нет
+SMI-B-0345,,,11.11.1818,1818,Никифор Логинов Потапчик,,,Варвара Григорьевна Божок,,,Воловачи,Подгория,нет,да,нет,19,1799,правосл,нет,18,1800,правосл,нет,нет,нет,нет,нет
+SMI-B-0346,,,9.01.1819,1819,Иван Афанасиев Камейко,,,Мелания Димитриевна Шила,,,Камейки,Шестислопы,нет,да,нет,18,1801,правосл,нет,16,1803,правосл,нет,нет,нет,нет,нет
+SMI-B-0347,,,27.04.1819,1819,Ефимий Даниилов Волчок,,,Екатерина Прокопьевна Нежевец,,,Ляды,Журавковичи,нет,да,нет,20,1799,правосл,нет,19,1800,правосл,нет,нет,нет,нет,нет
+SMI-B-0348,,,8.11.1819,1819,Григорий Калеников Камейко,,,Елена Ивановна Коток,,,Камейки,Заполье,нет,да,нет,21,1798,правосл,нет,20,1799,правосл,нет,нет,нет,нет,нет
+SMI-B-0349,,,8.11.1819,1819,Иван Григорьев Божок,,,Мелания Павловна Волчок,,,Заполье,Заполье,нет,да,нет,20,1799,правосл,нет,18,1801,правосл,нет,нет,нет,нет,нет
+SMI-B-0350,,,9.11.1819,1819,Кузма Евсеев Бурак,,,Елена Максимовна Каленикова,,,Воловачи,Заполье,нет,да,нет,26,1793,правосл,нет,20,1799,правосл,нет,нет,нет,нет,нет
+SMI-B-0351,,,27.01.1820,1820,Иван Флорианов Молчан,,,Мавра Григорьевна Шилина?,,,Шабуни,Шабуни,нет,да,нет,20,1800,правосл,нет,18,1802,правосл,нет,нет,нет,нет,нет
+SMI-B-0352,,,31.01.1820,1820,Григорий Федоров Бурдак,,,Матрона Тарасовна Волчок,,,Корзуны,Заполье,нет,да,нет,24,1796,правосл,нет,20,1800,правосл,нет,нет,нет,нет,нет
+SMI-B-0353,,,16.05.1820,1820,Иван Иванов Рудый,,,Евгения Антониевна Тишкова?,,,Журавковичи,Заполье,нет,да,нет,18,1802,правосл,нет,16,1804,правосл,нет,нет,нет,нет,нет
+SMI-B-0354,,,18.07.1820,1820,Харитон Григориев Лухвич,,,Агафия Радионовна Хилька,,,Шестислопы,Пудзицк,нет,да,?,45,1775,правосл,?,35,1785,правосл,нет,нет,нет,нет,нет
+SMI-B-0355,,,17.10.1820,1820,Иосиф Марков Бизюк,,,Параскевия Даниловна Парфимчик,,,Журавковичи,Журавковичи,нет,да,нет,21,1799,правосл,нет,18,1802,правосл,нет,нет,нет,нет,нет
+SMI-B-0356,,,24.10.1820,1820,Иосиф Алексеев? Корзун,,,Катерина Исаева Каленик,,,Корзуны,Заполье,нет,да,нет,18,1802,правосл,нет,17,1803,правосл,нет,нет,нет,нет,нет
+SMI-B-0357,,,30.01.1821,1821,Симеон Демьянов Колощик,,,Дария Симоновна Молчан,,,Гудовичи,Верхлис,нет,да,нет,21,1800,правосл,нет,21,1800,правосл,нет,нет,нет,нет,нет
+SMI-B-0358,,,29.05.1821,1821,Марко Стефанов Кузик / Гузик,,,Улияния Павловна Молчан,,,Корзуны,Верхлис,нет,да,нет,21,1800,правосл,нет,20,1801,правосл,нет,нет,нет,нет,нет
+SMI-B-0359,,,15.01.1822,1822,Игнатий Симеонов Саковский?,,,Варвара Васильевна Шпакова,,,Смиловичи,Екатеринославская губ.,нет,да,нет,19,1803,правосл,нет,18,1804,правосл,нет,нет,нет,нет,нет
+SMI-B-0360,,,1.10.1822,1822,Феодор Иванов Божок,,,Мария Калиниковна Бовтушка,,,Журавковичи,Журавковичи,нет,да,нет,23,1799,правосл,нет,18,1804,правосл,нет,нет,нет,нет,нет
+SMI-B-0361,,,21.01.1823,1823,Сидор Григорьев Бурак,,,Грипина Никитична Косач,,,Смиловичи,Шестислопы,нет,да,2 брак,40,1783,правосл,?,38,1785,правосл,нет,нет,нет,нет,нет
+SMI-B-0362,,,3.06.1823,1823,Емелиян Кириков Щербак,,,Настасия Демяновна Латушка,,,Гудовичи,Ляды,нет,да,нет,20,1803,правосл,нет,19,1804,правосл,нет,нет,нет,нет,нет
+SMI-B-0363,,,21.07.1823,1823,Стефан Филимонов Гиринский,,,Анна Иосифовна Голубец,,,Воловачи,Воловачи,нет,да,?,30,1793,правосл,нет,21,1802,правосл,нет,нет,нет,нет,нет
+SMI-B-0364,,,21.10.1823,1823,Иван Филиппов Шила,,,Дария Малаховна Камейка,,,Шестислопы,Камейки,нет,да,нет,16,1807,правосл,нет,15,1808,правосл,нет,нет,нет,нет,нет
+SMI-B-0365,,,23.10.1823,1823,Иван Стефанов Корзун,,,Евдокия Игнатьевна Мочула,,,Корзуны,Заполье,нет,да,2 брак,30,1793,правосл,?,29,1794,правосл,нет,нет,нет,нет,нет
+SMI-B-0366,,,8.11.1823,1823,Калиник Симеонов Жилка,,,Анна Прокофьевна Сивчик,,,Воловачи,Воловачи,нет,да,нет,19,1804,правосл,нет,18,1805,правосл,нет,нет,нет,нет,нет
+SMI-B-0367,,,8.11.1823,1823,Василий Наумов Корзун,,,Екатерина Алексеевна Корзун,,,Воловачи,Воловачи,нет,да,нет,20,1803,правосл,нет,19,1804,правосл,нет,нет,нет,нет,нет
+SMI-B-0368,,,8.11.1823,1823,Григорий Васильев Розум,,,Наталия Марковна Бизюк,,,Журавковичи,Журавковичи,нет,да,нет,19,1804,правосл,нет,18,1805,правосл,нет,нет,нет,нет,нет
+SMI-B-0369,,,11.11.1823,1823,Иван Стефанович Коток,,,Феодора Ивановна Волчок,,,Заполье,Заполье,нет,да,2 брак,40,1783,правосл,нет,22,1801,правосл,нет,нет,нет,нет,нет
+SMI-B-0370,,,11.11.1823,1823,Тимофей Никифорович Пикулик,,,Агафия Димитриевна Дорошка,,,Верхлис,Ляды,нет,да,2 брак,42,1781,правосл,?,38,1785,правосл,нет,нет,нет,нет,нет
+SMI-B-0371,,,27.01.1824,1824,Никифор Леонтьевич Брегейко,,,Мария Симеоновна Жилка,,,Турец,Волевачи,нет,да,?,28,1796,правосл,нет,20,1804,правосл,нет,нет,нет,нет,нет
+SMI-B-0372,,,2.02.1824,1824,Даниил Парфимович Гладкий,,,Наталия Димитриевна Трипуза,,,Вороничи,Журавковичи,нет,да,2 брак,50,1774,правосл,нет,20,1804,правосл,нет,нет,нет,нет,нет
+SMI-B-0373,,,10.02.1824,1824,Андрей Корнеев Камейко,,,Агафия Халимоновна Гиринская,,,Камейки,Волевачи,нет,да,нет,19,1805,правосл,нет,18,1806,правосл,нет,нет,нет,нет,нет
+SMI-B-0374,,,18.05.1824,1824,Иосиф Карпов Сивчик,,,Мария Калиникова Рудая,,,Журавковичи,Журавковичи,нет,да,нет,22,1802,правосл,нет,19,1805,правосл,нет,нет,нет,нет,нет
+SMI-B-0375,,,18.05.1824,1824,Казимир Фомич Короцкий,,,Анна Ивановна Кашучик,,,Заблотье,Журавковичи,нет,да,нет,25,1799,правосл,нет,20,1804,правосл,нет,нет,нет,нет,нет
+SMI-B-0376,,,27.05.1824,1824,Тадеуш Гапонов Андрейчик,,,Филина Стефановна Трипуза,,,Дукорщина,Журавковичи,нет,да,нет,19,1805,правосл,нет,18,1806,правосл,нет,нет,нет,нет,нет
+SMI-B-0377,,,27.05.1824,1824,Никита Максимович Кавалевич,,,Улияна Никитова Занько,,,Вольвачи,Вольвачи,нет,да,нет,20,1804,правосл,нет,19,1805,правосл,нет,нет,нет,нет,нет
+SMI-B-0378,,,27.07.1824,1824,Симеон Пахомов Рудый,,,Елена Сидоровна Касач,,,Вольвачи,Вольвачи,нет,да,нет,21,1803,правосл,нет,20,1804,правосл,нет,нет,нет,нет,нет
+SMI-B-0379,,,5.10.1824,1824,Яков Сидорович Лебедевич,,,Параскевия Уласава Пилецкая,,,Убель,Подгорье,нет,да,нет,19,1805,правосл,нет,18,1806,правосл,нет,нет,нет,нет,нет
+SMI-B-0380,,,26.10.1824,1824,Михаил Максимов Микульчик,,,Елена Карнеева Камейка,,,Журавковичи,Камейки,нет,да,нет,18,1806,правосл,нет,17,1807,правосл,нет,нет,нет,нет,нет
+SMI-B-0381,,,3.11.1824,1824,Адам Романов Тоболинец,,,Евдокия Яковлевна Розум,,,Смолянка,Журавковичи,нет,да,нет,16,1808,правосл,нет,15,1809,правосл,нет,нет,нет,нет,нет
+SMI-B-0382,,,8.11.1824,1824,Мартин Васильев Голубец,,,Дария Савастеевна Поворот,,,Вольвачи,Заполье,нет,да,нет,18,1806,правосл,нет,17,1807,правосл,нет,нет,нет,нет,нет
+SMI-B-0383,,,12.01.1825,1825,Игнат Васильев Корзун,,,Екатерина Романовна Камейка,,,Смолянка,Камейки,нет,да,нет,18,1807,правосл,нет,17,1808,правосл,нет,нет,нет,нет,нет
+SMI-B-0384,,,18.01.1825,1825,Евтихий Феодоров Гутник,,,Настасья Титовна Заранчук,,,Залесье,Залесье,нет,да,нет,18,1807,правосл,нет,15,1810,правосл,нет,нет,нет,нет,нет
+SMI-B-0385,,,18.01.1825,1825,Игнат Симеонов Рогодко,,,Екатерина Самуиловна Тоболинец,,,Ляды,Гудовичи,нет,да,?,36,1789,правосл,?,25,1800,правосл,нет,нет,нет,нет,нет
+SMI-B-0386,,,26.04.1825,1825,Михаил Уласев Корзун,,,Параскевия Симеонова Каленикова,,,Верхлес,Гудовичи,нет,да,нет,16,1809,правосл,нет,15,1810,правосл,нет,нет,нет,нет,нет
+SMI-B-0387,,,6.05.1825,1825,Симеон Симеонов Козаковский,,,Евгения Григорьевна Волчок,,,Верхлес,Ляды,нет,да,2 брак,36?,нет,правосл,2 брак,27?,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0388,,,19.05.1825,1825,Роман Иванов Калеников / Волчок,,,Евфросинья Ильина Каленикова,,,Заполье,Заполье,нет,да,нет,25,1800,правосл,нет,20,1805,правосл,нет,нет,нет,нет,нет
+SMI-B-0389,,,27.09.1825,1825,Леонтий Алексеев Камейка,,,Настасия Наумовна Сиомчик,,,Камейки,Ляды,нет,да,нет,20,1805,правосл,2 брак,27,1798,правосл,нет,нет,нет,нет,нет
+SMI-B-0390,,,11.10.1825,1825,Герасим Петров Сахончик,,,Ирина / Марина Калениковна Бовтушка,,,Журавковичи,Журавковичи,нет,да,нет,25,1800,правосл,нет,18,1807,правосл,нет,нет,нет,нет,нет
+SMI-B-0391,,,11.10.1825,1825,Иван Иванов Сивчик,,,Агафия Марковна Бизюк,,,Журавковичи,Журавковичи,нет,да,нет,20,1805,правосл,нет,19,1806,правосл,нет,нет,нет,нет,нет
+SMI-B-0392,,,8.11.1825,1825,Андрей Прокопов Нежевец,,,Настасия Феодоровна Занько,,,Журавковичи,Журавковичи,нет,да,нет,20,1805,правосл,нет,18,1807,правосл,нет,нет,нет,нет,нет
+SMI-B-0393,,,31.01.1826,1826,Симеон Петров Божок,,,Анна Афанасьевна Камейка,,,Старина,Камейки,нет,да,нет,19,1807,католик,нет,18,1808,правосл,нет,нет,нет,нет,нет
+SMI-B-0394,,,6.06.1826,1826,Иван Степанов Рожок,,,Настасия Стефановна Корзун,,,Старина,Камейки,нет,да,нет,16,1810,католик,нет,16,1810,правосл,нет,нет,нет,нет,нет
+SMI-B-0395,,,25.07.1826,1826,Лука Мартинов Корзун,,,Настасия Ивановна Коток,,,Корзуны,Заполье,нет,да,2 брак,32,1794,католик,нет,19,1807,правосл,нет,нет,нет,нет,нет
+SMI-B-0396,,,24.10.1826,1826,Марко Емельянов Савин,,,Мария Игнатовна Сивчик,,,Залесье,Залесье,нет,да,нет,17,1809,правосл,нет,16,1810,правосл,нет,нет,нет,нет,нет
+SMI-B-0397,,,8.11.1826,1826,Онуфрий Карпов Сивчик,,,Мария Марковна Хлистунова,,,Журавковичи,нет,нет,да,нет,20,1806,католик,нет,19,1807,правосл,нет,нет,нет,нет,нет
+SMI-B-0398,,,6.01.1827,1827,Денис Корнеев Камейко,,,Анна Васильева Голубец,,,Камейки,Вольвачи,нет,да,нет,20,1807,правосл,нет,19,1808,правосл,нет,нет,нет,нет,нет
+SMI-B-0399,,,22.05.1827,1827,Игнатий Константинов Калеников,,,Лукерия Кондратовна Волчок,,,Заполье,Заполия,нет,да,нет,20,1807,правосл,нет,19,1808,правосл,нет,нет,нет,нет,нет
+SMI-B-0400,,,22.05.1827,1827,Николай Калиникович Козырок,,,Екатерина Емилияновна Мануйлик,,,Заполия,Корзуны,нет,да,нет,21,1806,правосл,нет,20,1807,правосл,нет,нет,нет,нет,нет
+SMI-B-0401,,,23.05.1827,1827,Каленик Григорьевич Трипуза,,,Лукерия Ермеевна Каленикова,,,Журавковичи,Заполия,нет,да,нет,42,1785,правосл,2 брак,40,1787,правосл,нет,нет,нет,нет,нет
+SMI-B-0402,,,23.05.1827,1827,Василий Давыдов Лабус,,,Параскевия Данииловна Нежевец,,,Журавковичи,Журавковичи,нет,да,нет,21,1806,правосл,2 брак,20,1807,правосл,нет,нет,нет,нет,нет
+SMI-B-0403,,,29.05.1827,1827,Яким Исаевич Волчок,,,Лукерия Ермеевна Лизура,,,Заполия,Журавковичи,нет,да,нет,20,1807,католик,нет,19,1808,правосл,нет,нет,нет,нет,нет
+SMI-B-0404,,,25.07.1827,1827,Александр Теофилиев Влохович,,,Евгения Андреевна Гурчиц,,,Домашаны,Королев Стан,нет,да,нет,32,1795,католик,нет,?,нет,католик,нет,нет,нет,нет,нет
+SMI-B-0405,,,23.10.1827,1827,Симеон Лукиянович Волчок,,,Мария Исаевна Каленикова,,,Заполия,Заполия,нет,да,нет,22,1805,правосл,нет,21,1806,правосл,нет,нет,нет,нет,нет
+SMI-B-0406,,,30.10.1827,1827,Иван Ермеевич Емельянчик,,,Параскевия Демяновна Латушка,,,Гудовичи,Заполия,нет,да,нет,20,1807,правосл,нет,19,1808,правосл,нет,нет,нет,нет,нет
+SMI-B-0407,,,30.10.1827,1827,Игнатий Феодоров Корзун,,,Елена Андреевна Сохончик,,,Корзуны,Журавковичи,нет,да,нет,20,1807,католик,нет,19,1808,правосл,нет,нет,нет,нет,нет
+SMI-B-0408,,,6.11.1827,1827,Лукиян Демянович Сосновский,,,Анна Демяновна Латушка,,,Гудовичи,Гудовичи,нет,да,нет,24,1803,правосл,нет,19,1808,правосл,нет,нет,нет,нет,нет
+SMI-B-0409,,,6.11.1827,1827,Василий Романович Корзун,,,Агафия Григорьевна Сосновская,,,Верхлис,Гудовичи,нет,да,нет,21,1806,правосл,нет,20,1807,правосл,нет,нет,нет,нет,нет
+SMI-B-0410,,,6.11.1827,1827,Иосиф Яковлев Корзун,,,Евдокия Ивановна Волчок,,,Корзуны,Заполия,нет,да,нет,19,1808,католик,нет,18,1809,правосл,нет,нет,нет,нет,нет
+SMI-B-0411,,,8.01.1828,1828,Артемий Антониевич Калеников,,,Феодора Иосифовна Поворотная,,,Заполье,Заполье,нет,да,нет,23,1805,правосл,нет,19,1809,правосл,нет,нет,нет,нет,нет
+SMI-B-0412,,,22.01.1828,1828,Калиник Иванов Брегейко,,,Мария Исааковна Щерба,,,Турец,Шестислопы,нет,да,нет,18,1810,униат,нет,17,1811,правосл,нет,нет,нет,нет,нет
+SMI-B-0413,,,22.01.1828,1828,Никифор Михайлович Юшко,,,Агафия Антоновна Божок,,,Шестислопы,Подгорье,нет,да,нет,17,1811,правосл,нет,16,1812,правосл,нет,нет,нет,нет,нет
+SMI-B-0414,,,22.01.1828,1828,Яков Карпович Голубец,,,Настасия Максимовна Жудрак,,,Вольвачи,Заполье,нет,да,2 брак,20,1808,правосл,нет,19,1809,правосл,нет,нет,нет,нет,нет
+SMI-B-0415,,,22.01.1828,1828,Андрей Родионов Пыж,,,Мария Васильевна Русак,,,Турец,Шестислопы,нет,да,нет,20,1808,правосл,нет,19,1809,правосл,нет,нет,нет,нет,нет
+SMI-B-0416,,,28.10.1828,1828,Иван Ерофтеев Сосновский,,,Фтеодора Никитова Занько,,,Вольвачи,Вольвачи,нет,да,нет,20,1808,правосл,нет,19,1809,правосл,нет,нет,нет,нет,нет
+SMI-B-0417,,,28.10.1828,1828,Леонтий Филимонов Гиринский,,,София Наумова Кононович,,,Вольвачи,Вольвачи,нет,да,нет,23,1805,правосл,нет,20,1808,правосл,нет,нет,нет,нет,нет
+SMI-B-0418,,,4.11.1828,1828,Антоний Романов Камейко,,,Елена Алексеевна Камейка,,,Камейки,Камейки,нет,да,нет,23,1805,правосл,нет,19,1809,правосл,нет,нет,нет,нет,нет
+SMI-B-0419,,,8.11.1828,1828,Афанасий Павлов Ганчарик,,,Анна Яковлева Таболин,,,Гудовичи,Ляды,нет,да,нет,20,1808,правосл,нет,17,1811,правосл,нет,нет,нет,нет,нет
+SMI-B-0420,,,10.11.1828,1828,Андрей Димитриев Трипуз,,,Елена Карнеевна Камейка,,,Журавковичи,Камейки,нет,да,нет,25,1803,правосл,?,21,1807,правосл,нет,нет,нет,нет,нет
+SMI-B-0421,,,2.06.1829,1829,Адам Филипов Колощик,,,Акилина Михайловна Щербак,,,Ворнавка,Гудовичи,нет,да,нет,22,1807,католик,нет,18,1811,правосл,нет,нет,нет,нет,нет
+SMI-B-0422,,,2.06.1829,1829,Иван Емельянов Голубец,,,Ева Калениковна Криштопчик,,,Вольвачи,Вольвачи,нет,да,нет,23,1806,правосл,нет,18,1811,правосл,нет,нет,нет,нет,нет
+SMI-B-0423,,,3.06.1829,1829,Стефан Димитриев Дорошков,,,Мария Еремеевна Молчан,,,Гудовичи,Верхлесе,нет,да,нет,25,1804,правосл,?,26,1803,правосл,нет,нет,нет,нет,нет
+SMI-B-0424,,,21.06.1829,1829,Яков Авдеев Бородовка,,,Настасия Михайловна Рудый,,,Вольвачи,Вольвачи,нет,да,нет,23,1806,правосл,нет,19,1810,правосл,нет,нет,нет,нет,нет
+SMI-B-0425,,,3.11.1829,1829,Каленик Иванов Авдеев,,,Мария Косьминична Камейка,,,Залесье,Камейки,нет,да,нет,24,1805,правосл,нет,20,1809,правосл,нет,нет,нет,нет,нет
+SMI-B-0426,,,10.11.1829,1829,Андрей Даниилов Панкратик,,,Агафия Кондратовна Рудый,,,Журавковичи,Журавковичи,нет,да,нет,23,1806,правосл,нет,20,1809,правосл,нет,нет,нет,нет,нет
+SMI-B-0427,,,28.01.1830,1830,Адам Лукьянов / Леонович Кручок,,,Ирина Петровна Авдеева,,,Залесье,Залесье,нет,да,нет,20,1810,правосл,нет,18,1812,правосл,нет,нет,нет,нет,нет
+SMI-B-0428,,,27.04.1830,1830,Лаврентий Иосифов Мозоль,,,Анна Алексеева Камейка,,,Гудовичи,Камейки,нет,да,2 брак,30,1800,правосл,нет,18,1812,правосл,нет,нет,нет,нет,нет
+SMI-B-0429,,,4.05.1830,1830,Яков Николаевич Божок,,,Пелагия Потаповна Юшко,,,Шестислопы,Шестислопы,нет,да,нет,20,1810,правосл,нет,19,1811,правосл,нет,нет,нет,нет,нет
+SMI-B-0430,,,11.05.1830,1830,Андрей Кирикович Щербак,,,Зиновия Иосифовна Молчан,,,Гудовичи,Верхлис,нет,да,нет,22,1808,правосл,нет,21,1809,правосл,нет,нет,нет,нет,нет
+SMI-B-0431,,,26.05.1830,1830,Филип Павлов Курейчик,,,Акилина Андреева Сахончик,,,Гудовичи,Журавковичи,нет,да,нет,23,1807,правосл,нет,19,1811,правосл,нет,нет,нет,нет,нет
+SMI-B-0432,,,26.05.1830,1830,Стефан нет Жабка,,,Евгения Марковна Бизюк,,,Журавковичи,Журавковичи,нет,да,нет,47,1783,правосл,нет,23/28,#VALUE!,правосл,нет,нет,нет,нет,нет
+SMI-B-0433,,,9.11.1830,1830,Савастей Харитонов Кривицкий,,,Анна Косьмина Камейка,,,Слобода Петровинка,Камейка,нет,да,нет,21,1809,правосл,нет,18,1812,правосл,нет,нет,нет,нет,нет
+SMI-B-0434,,,10.1831,1831,Матвей Васильев Заранчук,,,Домникия Уласева Пилецкая,,,Старина,Подгорье,нет,да,2 брак,25,1806,католик,нет,19,1812,правосл,нет,нет,нет,нет,нет
+SMI-B-0435,,,4.10.1831,1831,Василий Григорьевич Щербак,,,Агафия Константиновна Каленикова,,,Заполье,Заполье,нет,да,нет,19,1812,правосл,нет,18,1813,правосл,нет,нет,нет,нет,нет
+SMI-B-0436,,,25.10.1831,1831,Павел Иосифов Галуферчик,,,Марина Андреевна Лизура,,,Шестислопы,Камейки,нет,да,нет,19,1812,правосл,нет,18,1813,правосл,нет,нет,нет,нет,нет
+SMI-B-0437,,,25.10.1831,1831,Мартин Малахиевич Камейка,,,Мария Онуфриева Галуферчика,,,Камейки,Шестислопы,нет,да,нет,22,1809,правосл,нет,18,1813,правосл,нет,нет,нет,нет,нет
+SMI-B-0438,,,8.11.1831,1831,Давид Кондратов Бовтушка,,,Мария Кирикова Божок,,,Журавковичи,Подгорье,нет,да,нет,20,1811,правосл,нет,18,1813,правосл,нет,нет,нет,нет,нет
+SMI-B-0439,,,14.02.1832,1832,Фома Антонов Пилецкий,,,Мариана Симеоновна Бородавка,,,Подгорье,Залесья,нет,да,2 брак,33,1799,правосл,2 брак,30,1802,правосл,нет,нет,нет,нет,нет
+SMI-B-0440,,,19.05.1832,1832,Петр Иосифов Потапчик,,,Параскевия Яковлевна Розум,,,Подгорье,Журавковичи,нет,да,нет,22,1810,правосл,нет,19,1813,правосл,нет,нет,нет,нет,нет
+SMI-B-0441,,,29.05.1832,1832,Николай Филипов Рожок,,,Ксения Моисеевна Волчок,,,Старина,Шестислопы,нет,да,нет,20,1812,католик,нет,18,1814,правосл,нет,нет,нет,нет,нет
+SMI-B-0442,,,30.05.1832,1832,Мартин Ермеев Дорофейчик,,,Параскевия Яковлевна Калиникова,,,Ляды,Гудовичи,нет,да,2 брак,46,1786,униат,2 брак,43,1789,правосл,нет,нет,нет,нет,нет
+SMI-B-0443,,,9.10.1832,1832,Стефан Стефанов Колошонок,,,Параскевия Емельяновна Савина,,,Убель,Залесье,нет,да,нет,20,1812,униат,нет,19,1813,правосл,нет,нет,нет,нет,нет
+SMI-B-0444,,,29.10.1832,1832,Франтишек Иванов Пикулик,,,Параскевия Симеоновна Авдеева,,,Смолянка,Журавковичи,нет,да,нет,19,1813,католик,нет,18,1814,правосл,нет,нет,нет,нет,нет
+SMI-B-0445,,,31.10.1832,1832,Тадеуш Иванов Розум,,,Мелания Герасимовна Божок,,,Журавковичи,Журавковичи,нет,да,нет,21,1811,католик,нет,19,1813,правосл,нет,нет,нет,нет,нет
+SMI-B-0446,,,29.01.1833,1833,Феодор Макаров Нежевец,,,Анна Данииловна Нежевец,,,Журавковичи,Журавковичи,нет,да,нет,22,1811,правосл,нет,20,1813,правосл,нет,нет,нет,нет,нет
+SMI-B-0447,,,2.02.1833,1833,Антон Федоров Юшко,,,Марина нет Каленикова,,,Шестиснопы,Журавковичи,нет,да,2 брак,28,1805,католик,2 брак,25,1808,правосл,нет,нет,нет,нет,нет
+SMI-B-0448,,,5.02.1833,1833,Антоний Евсевиев Гутник,,,Агафия Петровна Савина,,,Подгорье,Залесье,нет,да,нет,23,1810,католик,нет,20,1813,правосл,нет,нет,нет,нет,нет
+SMI-B-0449,,,16.04.1833,1833,Михаил Авдеев Бородавка,,,Мелания Алексеевна Голубец,,,Волевачи,Волевачи,нет,да,нет,20,1813,правосл,нет,18,1815,правосл,нет,нет,нет,нет,нет
+SMI-B-0450,,,23.04.1833,1833,Николай Фомин Сосновский,,,Елена Исидоровна Занько,,,Гудовичи,Волевачи,нет,да,2 брак,29,1804,правосл,нет,21,1812,правосл,нет,нет,нет,нет,нет
+SMI-B-0451,,,7.05.1833,1833,Михаил Федоров Бурак,,,Агрипина Евсевиевна Голуферчик,,,Красная Слобода,Шестиснопы,нет,да,нет,20,1813,правосл,нет,17,1816,правосл,нет,нет,нет,нет,нет
+SMI-B-0452,,,22.05.1833,1833,Матвей Иванов Сивчик,,,Мария Даниловна Нежевец,,,Журавковичи,Журавковичи,нет,да,нет,19,1814,католик,нет,18,1815,правосл,нет,нет,нет,нет,нет
+SMI-B-0453,,,22.05.1833,1833,Гавриил Павлов? / Исаевич Каленик / Волчок,,,Марина Андреевна Софончик,,,Заполье,Журавковичи,нет,да,нет,24,1809,католик,нет,20,1813,правосл,нет,нет,нет,нет,нет
+SMI-B-0454,,,22.05.1833,1833,Иван Михайлов Микульчик,,,Елена Данииловна нет,,,Старина,Журавковичи,нет,да,нет,21,1812,католик,нет,21,1812,правосл,нет,нет,нет,нет,нет
+SMI-B-0455,,,28.05.1833,1833,Игнат Семенов Русак,,,Дария Игнатовна Щербак,,,Гудовичи,Гудовичи,нет,да,нет,22,1811,правосл,нет,21,1812,правосл,нет,нет,нет,нет,нет
+SMI-B-0456,,,29.05.1833,1833,Калинник нет Щербак,,,Екатерина нет Рогоская?,,,Верхлис,Гудовичи,нет,да,2 брак,37,1796,правосл,2 брак,34,1799,правосл,нет,нет,нет,нет,нет
+SMI-B-0457,,,8.10.1833,1833,Карп Никитин Хилько,,,Елена Иванова нет,,,Камейки,Камейки,нет,да,2 брак,38,1795,правосл,2 брак,33,1800,правосл,нет,нет,нет,нет,нет
+SMI-B-0458,,,29.10.1833,1833,Фома Андреев Нежевец,,,Викентия Игнатовна Сивчик,,,Журавковичи,Камейки,нет,да,нет,19,1814,правосл,нет,18,1815,правосл,нет,нет,нет,нет,нет
+SMI-B-0459,,,29.10.1833,1833,Иосиф Иванов Сивчик,,,Параскева Андреевна Парфильчик,,,Журавковичи,Журавковичи,нет,да,нет,20,1813,правосл,нет,19,1814,правосл,нет,нет,нет,нет,нет
+SMI-B-0460,,,29.10.1833,1833,Емельян Онуфриев Олуферчик,,,Евдокия Асиповна Поворотная,,,Шестиснопы,Заполье,нет,да,нет,21,1812,правосл,нет,19,1814,правосл,нет,нет,нет,нет,нет
+SMI-B-0461,,,5.11.1833,1833,Федор Григорьев Шатерник,,,Варвара Васильевна Калиникова,,,Старина,Заполье,нет,да,нет,22,1811,правосл,нет,21,1812,правосл,нет,нет,нет,нет,нет
+SMI-B-0462,,,5.11.1833,1833,Даниил Патапов Юшко,,,Тереса Архипиевна Лошонок / Калашонок,,,Шестиснопы,Старина,нет,да,нет,25,1808,правосл,нет,22,1811,правосл,нет,нет,нет,нет,нет
+SMI-B-0463,,,9.11.1833,1833,Федор Иванов Волчок,,,Ефросиния Евсевиевна Олуферчик,,,Заполье,Шестиснопы,нет,да,нет,19,1814,правосл,нет,17,1816,правосл,нет,нет,нет,нет,нет
+SMI-B-0464,,,14.11.1833,1833,Прохор Никитин Лизура,,,Варвара Игнатова нет,,,Залесье,Залесье,нет,да,2 брак,36,1797,правосл,2 брак,31,1802,правосл,нет,нет,нет,нет,нет
+SMI-B-0465,,,20.02.1834,1834,Фома Леонтиев Камейко,,,Екатерина Леонтьевна Корзун,,,Камейки,Корзуны,нет,да,нет,21,1813,правосл,нет,18,1816,правосл,нет,нет,нет,нет,нет
+SMI-B-0466,,,1.05.1834,1834,Симеон Павлов Тоболинец,,,Анна Яковлевна Щербак,,,Ляды,Ляды,нет,да,нет,20,1814,правосл,нет,20,1814,правосл,нет,нет,нет,нет,нет
+SMI-B-0467,,,2.05.1834,1834,Григорий Ильин Соболевский,,,Мария Алексеевна Камейка,,,Смиловичи,Камейки,нет,да,нет,22,1812,католик,нет,20,1814,правосл,нет,нет,нет,нет,нет
+SMI-B-0468,,,9.05.1834,1834,Мартин Филимонов Гиринский,,,Мартияна Васильевна Голубец,,,Вольвачи,Вольвачи,нет,да,нет,23,1811,правосл,нет,12,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0469,,,9.05.1834,1834,Яков Кондратов Волчок,,,Мария Матвеевна Трипуза,,,Заполье,Корзуны,нет,да,нет,22,1812,правосл,нет,20,1814,правосл,нет,нет,нет,нет,нет
+SMI-B-0470,,,11.05.1834,1834,Симеон Алексеев Камейко,,,Татьяна Яковова Костюкова,,,Камейки,Корзуны,нет,да,нет,19,1815,правосл,нет,18,1816,правосл,нет,нет,нет,нет,нет
+SMI-B-0471,,,11.05.1834,1834,Никифор Герасимов Божок,,,Настасия Максимовна Микульчик,,,Журавковичи,Журавковичи,нет,да,нет,19,1815,правосл,нет,18,1816,правосл,нет,нет,нет,нет,нет
+SMI-B-0472,,,11.05.1834,1834,Карп Константинов Калиников,,,Марина Никитична Юшка,,,Заполье,Шестислопы,нет,да,нет,22,1812,правосл,нет,21,1813,правосл,нет,нет,нет,нет,нет
+SMI-B-0473,,,3.06.1834,1834,Моисей Ермолов Ермечик?,,,Гликерия Кондратовна нет,,,Журавковичи,Заполье,нет,да,нет,22,1812,правосл,2 брак,22,1812,правосл,нет,нет,нет,нет,нет
+SMI-B-0474,,,8.07.1834,1834,Борис Петров Занька,,,Акилина Андреева нет,,,Верхлис,Гудовичи,нет,да,нет,22,1812,правосл,2 брак,21,1813,правосл,нет,нет,нет,нет,нет
+SMI-B-0475,,,4.11.1834,1834,Потапий Парфимов Савин,,,Доминика Яковова Тоболинец,,,Залесье,Заполье,нет,да,2 брак,45,1789,правосл,2 брак,38,1796,правосл,нет,нет,нет,нет,нет
+SMI-B-0476,,,1.09.1835,1835,Архип Давыдов Белевич,,,Мария Калиникова нет,,,Двор Смиловичи,нет,нет,да,2 брак,38,1797,правосл,2 брак,35,1800,правосл,нет,нет,нет,нет,нет
+SMI-B-0477,,,6.10.1835,1835,Матфей Уласов Корзун,,,Наталия Васильевна Божкова,,,Верхлис,Ляды,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0478,,,26.10.1835,1835,Иван Ефимиев Сосновский,,,Пелагия Кирикова Щербакова,,,Гудовичи,Гудовичи,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0479,,,27.10.1835,1835,Василий Макаров Нежевец,,,Анна Стефанова Корзун,,,Журавковичи,Камейки,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0480,,,27.10.1835,1835,Казимер Станиславов Странчинский,,,Агафия Радионовна Колощик,,,Старина,Шестислопы,нет,да,2 брак,нет,нет,правосл,2 брак,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0481,,,3.11.1835,1835,Леонтий Симеонов Черник,,,Анна Яковлева Розум,,,Дукорщина,Журавковичи,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0482,,,10.11.1835,1835,Онуфрий Уласиев Корзун,,,Мария Антонова нет,,,Верхлис,Верхлис,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0483,,,1836,1836,Иосиф Потапов Савин,,,Мария Леонтьева Камейка,,,Залесье,Камейки,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0484,,,25.01.1836,1836,Симеон Никитов Рудый,,,Мария Исаева нет,,,Волевачи,нет,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0485,,,2.05.1836,1836,Ефимий Фомин Сосновский,,,Анна Стефанова Лизура,,,Гудовичи,Ляды,нет,да,2 брак,нет,нет,правосл,2 брак,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0486,,,7.05.1836,1836,Алексей Никитов Юшко,,,Феодора Андреева нет,,,Шестиснопы,Заполье,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0487,,,9.05.1836,1836,Василий Константинов Калеников,,,Пелагия Павлова нет,,,Заполье,Ляды,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0488,,,9.05.1836,1836,Иван Емельянов Андрейчик,,,Феодора Иванова нет,,,Красная Слобода,Заполье,нет,да,2 брак,нет,нет,правосл,2 брак,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0489,,,17.05.1836,1836,Михаил Феодоров Голубец,,,Анна Михайловна Рудая,,,Волевачи,Волевачи,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0490,,,17.05.1836,1836,Игнатий Емельянов Голубец,,,Анна Стефанова нет,,,Волевачи,Волевачи,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0491,,,17.05.1836,1836,Самуил Игнатов Кашутчик,,,Евдокия Патапьева Юшкова,,,Шестиснопы,Шестиснопы,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0492,,,29.06.1836,1836,Михаил Иванов Юшко,,,Анна Кондратова нет,,,Снежки,Заполье,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0493,,,29.06.1836,1836,Дионисий Антонов Скрыпка,,,Люба Иванова Рувокова,,,Ясновска,нет,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0494,,,29.06.1836,1836,Василий Алексеев Малчонов?,,,Агрипина Онуфриева Балановская,,,Новгородская губерния,Двор Смиловичи,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0495,,,16.08.1836,1836,Максим Васильев Кривощокий,,,Стефанида Дорофеева нет,,,Пережиры,нет,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0496,,,18.10.1836,1836,Максим Демьянов Василиев,,,Анна Илинова Каленикова,,,Шестислопы,Заполье,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0497,,,31.10.1836,1836,Фома Феодоров Нежевец,,,Мария Васильева Тоболинец,,,Журавковичи,Смолянка,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0498,,,1.11.1836,1836,Иван Иванов Жгутик,,,Александра Васильева Русак,,,Шестиснопы,нет,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0499,,,21.02.1837,1837,Кондрат Иванов Каленик,,,Иульяния Семенова Корзун,,,Заполье,Корзуны,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0500,,,9.05.1837,1837,Иван Федоров Волчок,,,Елена Ивановна Поворотная,,,Заполье,Заполье,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0501,,,16.05.1837,1837,Станислав Титов Шилин,,,Гликерия Иосифова Потапчик,,,Лисицы,Подгорье,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0502,,,30.05.1837,1837,Павел Демьянов Василев,,,Матрона Даниловна нет,,,Шестиснопы,Журавковичи,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0503,,,7.06.1837,1837,Григорий Михайлов Сахончик,,,Христина Иванова Подбережная,,,Журавковичи,Ляды,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0504,,,1.07.1837,1837,Антоний Никитин Корзун,,,Агафия Потапиевна Савина,,,Камейки,Залесье,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0505,,,31.07.1837,1837,Илья Максимов Лизура,,,Ульяния Иосифова нет,,,Ляды,Гудовичи,нет,да,2 брак,нет,нет,правосл,2 брак,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0506,,,3.10.1837,1837,нет нет нет,,,Евва Николаевна Арцимович,,,нет,Турец,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0507,,,28.10.1837,1837,Онисим Михайлов Корзун,,,Марьяна Феодоровна Нежевец,,,Шестиснопы,Журавковичи,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0508,,,31.10.1837,1837,Самуил Гаврилов Курейчик,,,Дарья нет Таболинцова,,,Верхлес,Ляды,нет,да,2 брак,нет,нет,правосл,2 брак,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0509,,,05.1838,1838,Илья Иосифович Лухверчик,,,Мария Иванова Ганчарик,,,Корзуны,Журавковичи,нет,да,нет,20,1818,правосл,нет,19,1819,правосл,нет,нет,нет,нет,нет
+SMI-B-0510,,,14.04.1838,1838,Яким Авдеев Бородавка,,,София Наумова Гиринская,,,Волевачи,Волевачи,нет,да,2 брак,27,1811,правосл,2 брак,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0511,,,24.04.1838,1838,Корнелий Евфимиевич Бречка,,,Настасия Харитоновна Лухверчик,,,Журавковичи,Шестиснопы,нет,да,нет,26,1812,правосл,нет,18,1820,правосл,нет,нет,нет,нет,нет
+SMI-B-0512,,,3.10.1838,1838,Косьма Федоров Бурак,,,Екатерина Антонова Бородавка,,,Волевачи,Волевачи,нет,да,3 брак,34,1804,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0513,,,16.10.1838,1838,Андрей Иванов Богушевич,,,Фелицианна Винцентиева Козловская?,,,нет,нет,нет,да,2 брак,52,1786,правосл,нет,24,1814,католик,нет,нет,нет,нет,нет
+SMI-B-0514,,,8.11.1838,1838,Протасий Васильевич Каленик,,,Матрона Васильева Поворот / Каленик,,,Заполье,Заполье,нет,да,нет,20,1818,правосл,нет,20,1818,правосл,нет,нет,нет,нет,нет
+SMI-B-0515,,,10.11.1838,1838,Николай Ильин Лизура,,,Юстина Яковлева? Таболинец,,,Ляды,нет,нет,да,нет,19,1819,правосл,нет,18,1820,правосл,нет,нет,нет,нет,нет
+SMI-B-0516,,,15.01.1839,1839,Иван Савин Калеников,,,Евгения Димитриева Трипузовна,,,Журавковичи,Журавковичи,нет,да,нет,22,1817,правосл,нет,20,1819,правосл,нет,нет,нет,нет,нет
+SMI-B-0517,,,23.01.1839,1839,Иосиф Потапов Сивчик,,,Екатерина нет Потапчикова,,,Залесье,нет,нет,да,нет,21,1818,правосл,?,19,1820,правосл,нет,нет,нет,нет,нет
+SMI-B-0518,,,23.01.1839,1839,Макар Ефремов Пищер?,,,Варвара Иванова Шкультецкая,,,нет,нет,нет,да,нет,28,1811,правосл,нет,26,1813,правосл,нет,нет,нет,нет,нет
+SMI-B-0519,,,4.05.1839,1839,Адам Григорьев Камейка,,,Акулина Петровна Авдеева,,,Камейки,Залесье,нет,да,нет,19,1820,правосл,нет,18,1821,правосл,нет,нет,нет,нет,нет
+SMI-B-0520,,,14.05.1839,1839,Антон Яковов Щербак,,,Марьяна Яковина Щербак,,,Ляды,Ляды,нет,да,нет,20,1819,правосл,нет,20,1819,правосл,нет,нет,нет,нет,нет
+SMI-B-0521,,,14.05.1839,1839,Иван Леонов Кручок,,,Настасия Косьмова Кулащик,,,Залесье,Камейки,нет,да,нет,20,1819,правосл,нет,19,1820,правосл,нет,нет,нет,нет,нет
+SMI-B-0522,,,14.05.1839,1839,Павел Иосифов Лухверчик,,,Дарья Михеева Каленик,,,Корзуны,Заполье,нет,да,2 брак,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0523,,,8.11.1839,1839,Иван Филипов Рачинский,,,Анна Игнатовна Рагодзки,,,Гудовичи,Гудовичи,нет,да,нет,23,1816,правосл,нет,19,1820,правосл,нет,нет,нет,нет,нет
+SMI-B-0524,,,8.11.1839,1839,Викентий Самуилов Курейчик,,,Марья Федорова нет,,,Верхлес,Верхлес,нет,да,нет,20,1819,правосл,нет,25,1814,правосл,нет,нет,нет,нет,нет
+SMI-B-0525,,,9.11.1839,1839,Иван Никитов Корзун,,,Анна Евсеева Сивчик,,,Камейки,Залесье,нет,да,нет,нет,нет,правосл,нет,24,1815,правосл,нет,нет,нет,нет,нет
+SMI-B-0526,,,18.02.1840,1840,Аникей Захаров Лишна?,,,Евгения Ивановна Потапчик,,,нет,Смиловичи,нет,да,нет,46,1794,правосл,нет,42,1798,правосл,нет,нет,нет,нет,нет
+SMI-B-0527,,,28.04.1840,1840,Захарий Михайлов Муковоз,,,Марья нет Таболинцова,,,нет,Смолянка,нет,да,нет,45,1795,правосл,3 брак,40,1800,правосл,нет,нет,нет,нет,нет
+SMI-B-0528,,,28.04.1840,1840,Севастьянов нет Шабан,,,Евдокия Степанова (А)вдейчикова,,,Моторова,Моторова,нет,да,2 брак,43,1797,правосл,2 брак,40,1800,правосл,нет,нет,нет,нет,нет
+SMI-B-0529,,,26.05.1840,1840,Василий Алексеев Камейка,,,Антонина Косьмина Камейка,,,Камейки,Камейки,нет,да,нет,21,1819,правосл,нет,18,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0530,,,2.06.1840,1840,Петр Кандратов Волчок,,,Мариана Федорова Нежевец,,,Заполье,Журавковичи,нет,да,нет,19,1821,правосл,нет,19,1821,правосл,нет,нет,нет,нет,нет
+SMI-B-0531,,,2.06.1840,1840,Антон Леонтиев Мелещик,,,Елисавета Онуфриева Голуферчик,,,Дукорщина,Журавковичи,нет,да,нет,21,1819,католик,нет,18,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0532,,,13.07.1840,1840,Лаврентий Евфимиевич Бречка,,,Елена Корнеевна Трипузова,,,Журавковичи,нет,нет,да,нет,27,1813,правосл,3 брак,28,1812,правосл,нет,нет,нет,нет,нет
+SMI-B-0533,,,15.08.1840,1840,Тит Леонов Шилин,,,София нет Морхоткова,,,Лисицы,нет,нет,да,2 брак,52,1788,правосл,нет,40,1800,правосл,нет,нет,нет,нет,нет
+SMI-B-0534,,,10.11.1840,1840,Михаил Иванович Трипуза / Рабчонок,,,Екатерина Харитонова Верин,,,Журавковичи,Корзуны,нет,да,нет,23,1817,правосл,нет,20,1820,правосл,нет,нет,нет,нет,нет
+SMI-B-0535,,,10.04.1841,1841,Антоний Никифоров Потапчик,,,Евгения Антонова Божок,,,Подгорье,Подгорье,нет,да,нет,18,1823,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0536,,,12.04.1841,1841,Роман Харитонов Лухверчик,,,Гликерия / Лукерья Каленикова / Еремеевна Лизура,,,Шестислопы,нет,нет,да,2 брак,32,1809,правосл,2 брак,30,1811,правосл,нет,нет,нет,нет,нет
+SMI-B-0537,,,14.04.1841,1841,Борис Петров Жабка,,,Еактерина Павловна Курейчик,,,Верхлис,нет,нет,да,2 брак,29,1812,правосл,нет,22,1819,правосл,нет,нет,нет,нет,нет
+SMI-B-0538,,,18.05.1841,1841,Винцентий Никитич Лухверчик,,,Ирина Ефимовна Бречка,,,Шестислопы,Журавковичи,нет,да,нет,18,1823,правосл,нет,19,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0539,,,22.05.1841,1841,Адам Михайлов Сивчик,,,Пелагия нет Сосновская,,,Гудовичи,нет,нет,да,нет,22,1819,правосл,2 брак,20,1821,правосл,нет,нет,нет,нет,нет
+SMI-B-0540,,,5.10.1841,1841,Мельхиор Иосифов Станкевич,,,Параскевия нет Левицкая,,,местечко Ляды,нет,нет,да,нет,22,1819,правосл,2 брак,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0541,,,12.10.1841,1841,Григорий Андреев / Михайлович Сахончик,,,Татьяна Янковна Бизюк,,,Журавковичи,Журавковичи,нет,да,2 брак,24,1817,правосл,нет,20,1821,правосл,нет,нет,нет,нет,нет
+SMI-B-0542,,,18.10.1841,1841,Игнат Моисеев Волчок,,,Марьяна Кондратова Волчок,,,Шестислопы,Заполье,нет,да,нет,23,1818,правосл,нет,21,1820,правосл,нет,нет,нет,нет,нет
+SMI-B-0543,,,2.11.1841,1841,Антон Константинов Рачок,,,Марьяна Леоновна Корзун,,,Корзуны,Корзуны,нет,да,нет,22,1819,католик,нет,19,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0544,,,1842,1842,Лука Семенов Гурский,,,Королина Иосифова Инчик,,,Пекалин,Пекалин,нет,да,нет,38,1804,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0545,,,нет,1842,Илья Ефимов Товсцик,,,Елисавета Томашовна Бурак,,,Рудня Островитая,Смиловичи,нет,да,нет,30,1812,правосл,нет,24,1818,правосл,нет,нет,нет,нет,нет
+SMI-B-0546,,,25.01.1842,1842,Иван Иосифов Волчка,,,Параскевия Федорова Нежевец,,,Заполье,Журавковичи,нет,да,нет,21,1821,правосл,нет,20,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0547,,,8.02.1842,1842,Лаврен Иосифов Мозоль,,,Настасия Косьмина Тоболинец,,,Гудовичи,Верхлис,нет,да,3 брак,44,1798,католик,нет,20,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0548,,,8.02.1842,1842,Иван Емельянов Нахимчик,,,Федора Феодорова Голубец,,,Кривополье,Волевачи,нет,да,нет,20,1822,правосл,нет,19,1823,правосл,нет,нет,нет,нет,нет
+SMI-B-0549,,,22.02.1842,1842,Иван Филимонов Гиринский,,,Анеля нет Мякота,,,нет,нет,нет,да,нет,40,1802,правосл,нет,18,1824,католик,нет,нет,нет,нет,нет
+SMI-B-0550,,,11.05.1842,1842,Иван Емельянов Савин,,,Агафия Степанова Колошонок,,,Залесье,Лисицы,нет,да,нет,20,1822,правосл,нет,19,1823,правосл,нет,нет,нет,нет,нет
+SMI-B-0551,,,11.05.1842,1842,Станислав Антонов Лухверчик,,,Анна нет Гончарова,,,Верхлис,нет,нет,да,нет,20,1822,правосл,2 брак,20,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0552,,,28.05.1842,1842,Павлюк Гришков Шатерник,,,Анна Иванова Пикулик,,,Старина,Смолянка,нет,да,2 брак,32,1810,католик,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0553,,,31.05.1842,1842,Петр Иванов Гончарик,,,Агафия Григорьева Бурдак,,,Журавковичи,Корзуны,нет,да,2 брак,23,1819,правосл,нет,19,1823,правосл,нет,нет,нет,нет,нет
+SMI-B-0554,,,7.06.1842,1842,Ефимий Якимов Русак,,,Домникия Михеева Щотка,,,Старина,Заполье,нет,да,нет,19,1823,правосл,нет,20,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0555,,,7.06.1842,1842,Павел Федоров Щербак,,,Анна Кириковна Щербак,,,Верхлес,Гудовичи,нет,да,нет,23,1819,правосл,нет,19,1823,правосл,нет,нет,нет,нет,нет
+SMI-B-0556,,,7.06.1842,1842,Василий Семенов Корзун,,,Марьяна Лавреновна Сосновская,,,Корзуны,Корзуны,нет,да,нет,19,1823,католик,нет,19,1823,правосл,нет,нет,нет,нет,нет
+SMI-B-0557,,,7.06.1842,1842,Иван Павлов Волчок,,,Ксения Иосифовна Лухверчик,,,Заполье,Корзуны,нет,да,нет,25,1817,правосл,нет,20,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0558,,,9.06.1842,1842,Василий Тишков Нежевец,,,Мария Кондратовна Рудая,,,Журавковичи,Журавковичи,нет,да,нет,24,1818,католик,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0559,,,5.10.1842,1842,Игнат Захаров Шацерник,,,Екатерина Моисеева Волчок,,,Старина,Шестислопы,нет,да,нет,27,1815,католик,нет,22,1820,правосл,нет,нет,нет,нет,нет
+SMI-B-0560,,,18.10.1842,1842,Тадеуш Яковин Лухверчик,,,Елисавета Лавренова Врублевская,,,Смиловичи,Старина,нет,да,нет,18,1824,правосл,нет,19,1823,католик,нет,нет,нет,нет,нет
+SMI-B-0561,,,8.11.1842,1842,Николай Кондратов Камейко,,,Марьяна Логинова Гиринская,,,Камейки,Волевачи,нет,да,нет,20,1822,правосл,нет,20,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0562,,,9.11.1842,1842,Павел Иосифов Поворотный,,,Анна Каленикова Щотка,,,Заполье,Журавковичи,нет,да,нет,24,1818,правосл,?,20,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0563,,,13.01.1843,1843,Викентий Калеников / Тихонович Цишка? / Каленик,,,Елена Васильева Сосновская,,,Снежки,нет,нет,да,нет,21,1822,правосл,нет,18,1825,правосл,нет,нет,нет,нет,нет
+SMI-B-0564,,,17.01.1843,1843,Григорий Иванов Стаховский?,,,Марьяна Иванова Вараксиха,,,нет,нет,нет,да,нет,37,1806,правосл,2 брак,38,1805,католик,нет,нет,нет,нет,нет
+SMI-B-0565,,,24.01.1843,1843,Никифор Яковлев Камлюк,,,Оршуля Иосифовна Лопатова,,,нет,нет,нет,да,нет,36,1807,правосл,2 брак,28,1815,католик,нет,нет,нет,нет,нет
+SMI-B-0566,,,24.04.1843,1843,Иван Григорьев Камейко,,,Марьяна Григорьевна Савина,,,Камейки,нет,нет,да,нет,20,1823,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0567,,,16.05.1843,1843,Андрей Константинов Каленик,,,Ульяна Иванова Божок,,,Заполье,нет,нет,да,нет,21,1822,правосл,нет,16,1827,правосл,нет,нет,нет,нет,нет
+SMI-B-0568,,,16.05.1843,1843,Иосиф Никитин Корзун,,,Марьяна Станиславова Таболинцова,,,Камейки,нет,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0569,,,30.05.1843,1843,Флориан Наумов Рожок,,,Мелания Андреева Гулак,,,Старина,нет,нет,да,нет,нет,нет,католик,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0570,,,30.05.1843,1843,Иван Михайлов Микульчик,,,Ирина Васильева Божкова,,,Старина,нет,нет,да,нет,нет,нет,католик,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0571,,,16.01.1844,1844,Григорий Михайлов Мозоль,,,Фекла нет Тоболинца,,,Гудовичи,Ляды,нет,да,нет,24,1820,правосл,нет,19,1825,правосл,нет,нет,нет,нет,нет
+SMI-B-0572,,,16.01.1844,1844,Николай Леонтьев Мелещик,,,Матрона Ивановна Волчок,,,Красная Слобода,Шестислопы,нет,да,нет,21,1823,правосл,нет,21,1823,правосл,нет,нет,нет,нет,нет
+SMI-B-0573,,,23.01.1844,1844,Михаил Иванов Ободольский,,,Марцеля Григорьевна Молчан,,,Село Соменович(?),Смиловичи,нет,да,нет,23,1821,правосл,нет,24,1820,католик,нет,нет,нет,нет,нет
+SMI-B-0574,,,14.05.1844,1844,Григорий Лаврентьев Мозоль,,,Розалия Филипова Щербак,,,Гудовичи,Гудовичи,нет,да,нет,20,1824,правосл,нет,19,1825,правосл,нет,нет,нет,нет,нет
+SMI-B-0575,,,14.05.1844,1844,Александр Макаров Васильев,,,Вера Титова Юшка,,,Шестислопы,Шестислопы,нет,да,нет,21,1823,правосл,нет,22,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0576,,,14.05.1844,1844,Ермолай Иосифович Лухверчик,,,Анна Ивановна Шацерник,,,Корзуны,Старина,нет,да,нет,18,1826,правосл,нет,18,1826,правосл,нет,нет,нет,нет,нет
+SMI-B-0577,,,14.05.1844,1844,Симеон Васильевич Бречка,,,Настасия Артемьевна Бурак,,,Журавковичи,Дукорщина,нет,да,нет,19,1825,правосл,нет,18,1826,правосл,нет,нет,нет,нет,нет
+SMI-B-0578,,,21.05.1844,1844,Степан Макаров Мазовка,,,Доминикия Власьева Заранчукова,,,Старина,Старина,нет,да,2 брак,46,1798,католик,2 брак,37,1807,правосл,нет,нет,нет,нет,нет
+SMI-B-0579,,,9.07.1844,1844,Федор Матвеев Волчок,,,Анна Косьмина Тоболинец,,,Ляды,Верхлис,нет,да,нет,19,1825,правосл,нет,20,1824,правосл,нет,нет,нет,нет,нет
+SMI-B-0580,,,18.02.1845,1845,Леонтий Никитов Занько,,,Елена Никитова Рудая,,,Волевачи,Волевачи,нет,да,2 брак,30,1815,правосл,нет,20,1825,правосл,нет,нет,нет,нет,нет
+SMI-B-0581,,,27.05.1845,1845,Кондрат Ильин Каленик,,,Варвара Константинова Каленик,,,Заполье,Заполье,нет,да,2 брак,30,1815,правосл,нет,18,1827,правосл,нет,нет,нет,нет,нет
+SMI-B-0582,,,3.06.1845,1845,Янко Цишков Нежевец,,,Варвара Константинова Каленик,,,Журавковичи,Заполье,нет,да,нет,23,1822,католик,нет,17,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0583,,,3.06.1845,1845,Григорий Яковин Волчок,,,Параска Иванова Божок,,,Заполье,Заполье,нет,да,нет,24,1821,правосл,нет,22,1823,правосл,нет,нет,нет,нет,нет
+SMI-B-0584,,,3.06.1845,1845,Иван Лавренов Сосновский,,,Ева Филипова Голубовичовна,,,Корзуны,Старина,нет,да,нет,18,1827,правосл,нет,20,1825,католик,нет,нет,нет,нет,нет
+SMI-B-0585,,,4.06.1845,1845,Иван Степанов Колошонок,,,Федосья Косьмина Кулащиковна,,,Лисицы,Камейки,нет,да,нет,21,1824,правосл,нет,18,1827,правосл,нет,нет,нет,нет,нет
+SMI-B-0586,,,7.06.1845,1845,Петр Иосифов Потапчик,,,Анна Андреева Шендюкова,,,Подгорье,Подгорье,нет,да,2 брак,38,1807,правосл,2 брак,30,1815,правосл,нет,нет,нет,нет,нет
+SMI-B-0587,,,10.06.1845,1845,Иван Гаврилов Щотка,,,Фекла Семенова Цитова,,,Ляды,Ляды,нет,да,нет,19,1826,правосл,нет,20,1825,правосл,нет,нет,нет,нет,нет
+SMI-B-0588,,,14.10.1845,1845,Иосиф Самуилов Соболевский,,,Анна Томашова Буракова,,,Смиловичи,Смиловичи,нет,да,нет,19,1826,католик,нет,21,1824,правосл,нет,нет,нет,нет,нет
+SMI-B-0589,,,20.10.1845,1845,Макар Леонтиев Камейко,,,Агнеша Верчиковна Гаврилова,,,Камейки,Убель,нет,да,нет,19,1826,правосл,нет,17,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0590,,,4.11.1845,1845,Савосцей Мартинов Шацерник,,,Анна Артемьева Бураковна,,,Старина,Дукорщина,нет,да,2 брак,30,1815,католик,нет,20,1825,правосл,нет,нет,нет,нет,нет
+SMI-B-0591,,,8.11.1845,1845,Данило Янков Молчан,,,Анна Карнеева Парфимчиковна,,,Ляды,Ляды,нет,да,2 брак,36,1809,правосл,нет,23,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0592,,,нет,1845,Павел Иосифов Поворотный,,,Евдокия нет Шацерникова,,,Залесье,Старина,нет,да,2 брак,30,1815,правосл,2 брак,29,1816,правосл,нет,нет,нет,нет,нет
+SMI-B-0593,,,нет,1845,Михаил Каспаров Мацеевский,,,Анна Васильева Латушкова,,,нет,Волевачи,нет,да,нет,37,1808,католик,нет,18,1827,правосл,нет,нет,нет,нет,нет
+SMI-B-0594,,,нет,1845,Павел Иванов Камейко,,,Евдокия Степанова Доятковна?,,,Камейки,двор Убель,нет,да,нет,20,1825,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0595,,,6.01.1846,1846,Андрей Павлов Молчан,,,Елисавета Антонова Сиомчик,,,Ляды,Ляды,нет,да,нет,26,1820,правосл,нет,17,1829,правосл,нет,нет,нет,нет,нет
+SMI-B-0596,,,20.01.1846,1846,Матвей Васильев Копанец?,,,Марьяна Карнеева Камейка,,,Убель,Камейки,нет,да,2 брак,25,1821,правосл,нет,17,1829,правосл,нет,нет,нет,нет,нет
+SMI-B-0597,,,20.07.1846,1846,Емельян Никитов Акулич,,,Елисавета нет Товсцикова,,,нет,нет,нет,да,нет,38,1808,правосл,2 брак,25,1821,правосл,нет,нет,нет,нет,нет
+SMI-B-0598,,,20.07.1846,1846,Мартин Филимонов Гиринский,,,Филина нет Камейкова,,,Волевачи,нет,нет,да,2 брак,33,1813,правосл,2 брак,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0599,,,10.11.1846,1846,Мартин Иванов Юшка,,,Варвара Леонтиева Корзун,,,Корзуны,Корзуны,нет,да,нет,22,1824,католик,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0600,,,6.01.1847,1847,Михайлов Алексеев Камейко,,,Марьяна Емельянова Савина,,,Камейки,Залесье,нет,да,2 брак,56(?),нет,правосл,нет,25(?),нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0601,,,20.04.1847,1847,Михаил Николаев Маковский,,,Евдокия Иосифова Лухверчик,,,Смолянка,Шестислопы,нет,да,2 брак,33,1814,правосл,2 брак,32,1815,правосл,нет,нет,нет,нет,нет
+SMI-B-0602,,,25.04.1847,1847,Флориан Васильев Щотка,,,Матрона Андреева Милещиковна,,,Смиловичи,Журавковичи,нет,да,2 брак,нет,нет,католик,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0603,,,3.05.1847,1847,Игнат Михайлов Микульчик,,,Ксения Моисеева Шацерникова,,,Старина,Старина,нет,да,2 брак,41,1806,католик,2 брак,33,1814,правосл,нет,нет,нет,нет,нет
+SMI-B-0604,,,3.05.1847,1847,нет нет нет,,,Варвара Назарова Ильчинская,,,нет,Двор Людвиново,нет,да,2 брак,50,1797,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0605,,,30.06.1847,1847,Янко Калеников Жилко,,,Евдокия Потапова Сосновская,,,Волевачи,Волевачи,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0606,,,13.07.1847,1847,Климентий Павлов Товсцик,,,Анна Семенова Гиринская,,,нет,нет,нет,да,нет,нет,нет,правосл,?,23,1824,правосл,нет,нет,нет,нет,нет
+SMI-B-0607,,,7.09.1847,1847,Макар Леонтиев Камейко,,,Марьяна Иосифова Авдеева,,,Камейки,Залесье,нет,да,2 брак,нет,нет,правосл,2 брак,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0608,,,14.09.1847,1847,Константин Егоров Богомолов,,,Михалина Андреева Бураковна,,,Смиловичи,Смиловичи,нет,да,нет,нет,нет,правосл,нет,нет,нет,католик,нет,нет,нет,нет,нет
+SMI-B-0609,,,19.09.1847,1847,Стефан Андреев Камейко,,,Марьяна Петрова Пилецкая,,,Камейки,Подгорье,нет,да,нет,нет,нет,правосл,нет,нет,нет,католик,нет,нет,нет,нет,нет
+SMI-B-0610,,,2.10.1847,1847,Симеон Потапов Савин,,,Настасия Малаховна Камейковна,,,Залесье,Камейки,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0611,,,2.10.1847,1847,Янко Андреев Нежевец,,,Екатерина Макарова Василева,,,Журавковичи,Шестислопы,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0612,,,2.11.1847,1847,Николай Лазарев Манюшко,,,Ульяна Лукашова Лабусова,,,Дукорщина,Журавковичи,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0613,,,9.11.1847,1847,Иосиф Павлов Курейчик,,,Ульяния Федорова Данильчиковна,,,Гудовичи,Гудовичи,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0614,,,18.01.1848,1848,Петр Васильев Нежевец,,,Екатерина Харитонова Рабчонкова,,,Корзуны,Корзуны,нет,да,нет,23,1825,католик,2 брак,27,1821,правосл,нет,нет,нет,нет,нет
+SMI-B-0615,,,25.01.1848,1848,Антон Павлов Щербак,,,Наталья Андреевна Трипузовна,,,Журавковичи,Журавковичи,нет,да,нет,24,1824,католик,нет,18,1830,правосл,нет,нет,нет,нет,нет
+SMI-B-0616,,,1.02.1848,1848,Филип Андреев Яскевич,,,Евгения Петрова Андрейчикова,,,Смиловицкий Шпиталь,Дукорщина,нет,да,нет,21,1827,правосл,нет,28,1820,правосл,нет,нет,нет,нет,нет
+SMI-B-0617,,,2.02.1848,1848,Петр Софониев Заранчук,,,Леонора Якубовна Черниковна,,,нет,Смиловичи,нет,да,нет,33,1815,правосл,нет,32,1816,католик,нет,нет,нет,нет,нет
+SMI-B-0618,,,8.02.1848,1848,Аксион Евфимиев Зигмунтович,,,Елена Яковлева Гнедчикова,,,Гривы,нет,нет,да,нет,23,1825,правосл,нет,20,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0619,,,25.04.1848,1848,Антон Михайлов Гиринский,,,Марьяна Лукьянова Рудая,,,Волевачи,Волевачи,нет,да,нет,23,1825,правосл,нет,19,1829,правосл,нет,нет,нет,нет,нет
+SMI-B-0620,,,8.05.1848,1848,Фома Андреев Каленик,,,Варвара Лукашова Волчковна,,,Заполье,Заполье,нет,да,нет,25,1823,правосл,нет,23,1825,правосл,нет,нет,нет,нет,нет
+SMI-B-0621,,,16.05.1848,1848,Александр Макаров Васильев,,,Анна Данилова Лухверчикова,,,Шестислопы,Старина,нет,да,нет,25,1823,правосл,2 брак,33,1815,католик,нет,нет,нет,нет,нет
+SMI-B-0622,,,16.05.1848,1848,Адам Петров Шацерник,,,Елисавета До..тва? Нежевцовна,,,Журавковичи,Журавковичи,нет,да,нет,19,1829,католик,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0623,,,20.05.1848,1848,Адам Степанов Крук,,,Евдокия Ермакова Зигмунтовичовна,,,Слободка,Слободка,нет,да,нет,22,1826,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0624,,,23.05.1848,1848,Андрей Кириков Щербак,,,Юстина Яковлева Лазурчикова,,,Гудовичи,Гудовичи,нет,да,2 брак,37,1811,правосл,2 брак,31,1817,правосл,нет,нет,нет,нет,нет
+SMI-B-0625,,,23.05.1848,1848,Адам Михайлов Сивчик,,,Екатерина Васильева Сиомчиковна,,,Гудовичи,Ляды,нет,да,2 брак,30,1818,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0626,,,30.05.1848,1848,Янко Васильев Черник,,,Марцеля Онуфриева Лухверчикова,,,Дукорщина,Шесцислопы,нет,да,нет,20,1828,правосл,нет,23,1825,правосл,нет,нет,нет,нет,нет
+SMI-B-0627,,,31.05.1848,1848,Янко Кондратов Камейко,,,Анна Фомина? Пилецкая,,,Камейки,Подгорье,нет,да,нет,23,1825,правосл,нет,20,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0628,,,6.06.1848,1848,Карней Ефимов Бречка,,,Елена Алексеева Кулащикова,,,Журавковичи,Камейки,нет,да,3 брак,38,1810,правосл,2 брак,35,1813,правосл,нет,нет,нет,нет,нет
+SMI-B-0629,,,16.09.1848,1848,Лаврен Ефимов Бречка,,,Агафия Григорьева Разумова,,,Журавковичи,Журавковичи,нет,да,2 брак,33,1815,правосл,2 брак,30,1818,правосл,нет,нет,нет,нет,нет
+SMI-B-0630,,,23.10.1848,1848,Яков Иванов Каток,,,София Осипова Корзунова,,,Корзуны,Корзуны,нет,да,нет,23,1825,правосл,нет,20,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0631,,,23.10.1848,1848,Франц Никифоров Щербак,,,Наталия Карнеева Марковна,,,Гудовичи,Гудовичи,нет,да,нет,20,1828,правосл,нет,18,1830,правосл,нет,нет,нет,нет,нет
+SMI-B-0632,,,23.10.1848,1848,Михаил Гаврилов? Зигмунтович,,,Леонора Мойсеева Без..нка?,,,Гривы,нет,нет,да,нет,28,1820,правосл,нет,25,1823,правосл,нет,нет,нет,нет,нет
+SMI-B-0633,,,7.11.1848,1848,Петр Моисеев Волчик,,,Марья Феодоровна Кашутчиковна,,,Шестислопы,Шестислопы,нет,да,нет,26,1822,правосл,нет,20,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0634,,,7.11.1848,1848,Иван Гаврилов Щотка,,,Евва Андреева Пархимчиковна,,,Гудовичи,Гудовичи,нет,да,нет,28,1820,правосл,нет,20,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0635,,,8.11.1848,1848,Осип Никифоров Калашонок,,,Марьяна Лавреновна Сосновская,,,Старина,Корзуны,нет,да,3 брак,38,1810,католик,2 брак,24,1824,правосл,нет,нет,нет,нет,нет
+SMI-B-0636,,,9.11.1848,1848,Андрей Карнеев Камейко,,,Агафия Потапова Корзуновна,,,Камейки,Камейки,нет,да,2 брак,44,1804,правосл,2 брак,33,1815,правосл,нет,нет,нет,нет,нет
+SMI-B-0637,,,9.11.1848,1848,Франц Викентиев Василевский,,,Ксеня Кирикова Гнедчиковна,,,Гривы,Гривы,нет,да,нет,32,1816,католик,нет,24,1824,правосл,нет,нет,нет,нет,нет
+SMI-B-0638,,,12.11.1848,1848,Василий Иванов Иванов,,,Михалина Игнатова Федоровичовна,,,нет,Застенок Заямочна,нет,да,нет,24,1824,правосл,нет,23,1825,католик,нет,нет,нет,нет,нет
+SMI-B-0639,,,9.01.1849,1849,Янко Антонов Божок,,,Анна Леонтьева Камейко,,,Подгорье,Подгорье,нет,да,нет,19,1830,правосл,нет,26,1823,правосл,нет,нет,нет,нет,нет
+SMI-B-0640,,,26.01.1849,1849,Иосиф Иванов Скржипчинский,,,Александра Юльяновна Антипович,,,Смиловичи,Смиловичи,нет,да,нет,22,1827,правосл,нет,20,1829,правосл,нет,нет,нет,нет,нет
+SMI-B-0641,,,8.05.1849,1849,Викентий Пилипов? / Тихонович Каленик,,,Елисавета Иосифовна Волчкова,,,Снежки,Заполье,нет,да,2 брак,30,1819,правосл,нет,19,1830,правосл,нет,нет,нет,нет,нет
+SMI-B-0642,,,15.05.1849,1849,Михаил Алексеев Камейко,,,Екатерина Леонтьева Камейко,,,Камейки,Камейки,нет,да,3 брак,53,1796,правосл,2 брак,32/39,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0643,,,23.05.1849,1849,Михаил Васильев Гутник,,,Евва Антонова Божкова,,,Подгорье,Подгорье,нет,да,нет,19,1830,правосл,нет,21,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0644,,,23.05.1849,1849,Иван Герасимов Розум,,,Параскевия Иванова Бречкова,,,Журавковичи,Журавковичи,нет,да,нет,19,1830,правосл,нет,23,1826,правосл,нет,нет,нет,нет,нет
+SMI-B-0645,,,23.05.1849,1849,Стефан Мартинов Дорофеев,,,Марья Иосифовна Семиончиковна?,,,Гудовичи,Гудовичи,нет,да,нет,23,1826,правосл,нет,18,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0646,,,23.05.1849,1849,Семен Михайлов Сахончик,,,Марья Лукьянова Лабусовна,,,Журавковичи,Журавковичи,нет,да,нет,22,1827,правосл,нет,21,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0647,,,23.05.1849,1849,Иосиф Иванов Пикулик,,,Марьяна Семенова Таболинцова,,,Смолянка,Смолянка,нет,да,нет,22,1827,правосл,нет,20,1829,католик,нет,нет,нет,нет,нет
+SMI-B-0648,,,23.05.1849,1849,Петр Васильев Каленик,,,Екатерина Данилова Розумова,,,Заполье,Смиловичи,нет,да,нет,21,1828,правосл,нет,23,1826,правосл,нет,нет,нет,нет,нет
+SMI-B-0649,,,24.07.1849,1849,Дорофей? Федоров Волчок,,,Марья Константиновна Волчковна,,,Заполье,Корзуны,нет,да,нет,нет,нет,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0650,,,24.07.1849,1849,Василь Васильев Зигмунтович,,,Виктория Семенова Раводзкова,,,Гривы,Гривы,нет,да,2 брак,54?,нет,правосл,нет,29,1820,правосл,нет,нет,нет,нет,нет
+SMI-B-0651,,,24.07.1849,1849,Антон Семенов Козяковский,,,Марьяна Иванова Щотка,,,Верхлес,Ляды,нет,да,нет,22,1827,правосл,нет,21,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0652,,,4.09.1849,1849,Сильвестр Доментиев Нежевец,,,Мария Григорьева Розумовна,,,Журавковичи,Журавковичи,нет,да,нет,18,1831,правосл,нет,21,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0653,,,2.10.1849,1849,Иван Антонов Беркович,,,Юлия Терентьевна Гахович,,,нет,нет,нет,да,нет,22,1827,правосл,нет,16,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0654,,,6.11.1849,1849,Емельян Иванов Шилин,,,Анна Васильева Черник,,,Шестислопы,Дукорщина,нет,да,нет,18,1831,правосл,нет,22,1827,правосл,нет,нет,нет,нет,нет
+SMI-B-0655,,,08.1850,1850,Стефан Лукашов Онищик,,,Марьяна Андреевна Латушкова,,,нет,Ляды,нет,да,нет,27?,нет,правосл,нет,24?,нет,католик,нет,нет,нет,нет,нет
+SMI-B-0656,,,22.01.1850,1850,Феликс Феодоров Янковец,,,Иосафата Андреева Гнедчикова,,,нет,Слободка,нет,да,нет,20,1830,правосл,нет,18,1832,правосл,нет,нет,нет,нет,нет
+SMI-B-0657,,,2.02.1850,1850,Иван Степанов Кисель,,,Наталия Иосифова Лаховичова,,,Слободка,Слободка,нет,да,2 брак,40,1810,правосл,нет,18,1832,правосл,нет,нет,нет,нет,нет
+SMI-B-0658,,,11.02.1850,1850,Семен Петров Мозоль,,,Пелагия Петрова Щербакова,,,Гудовичи,Ляды,нет,да,нет,21,1829,правосл,нет,19,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0659,,,19.02.1850,1850,Денис Михеев Щотка,,,Марья Леоновна Башковна / Бежок,,,Заполье,нет,нет,да,нет,18,1832,правосл,нет,18,1832,правосл,нет,нет,нет,нет,нет
+SMI-B-0660,,,9.05.1850,1850,Василий Авдеев Бородавка,,,Евва Кузмина Бурак,,,Волевачи,Волевачи,нет,да,нет,20,1830,правосл,нет,19,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0661,,,27.05.1850,1850,Илья Андреев Гнедчик,,,Евгения Николаевна Круковн,,,Казенное имение,Казенное имение,нет,да,нет,21,1829,правосл,нет,19,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0662,,,10.06.1850,1850,Андрей Василиев Голубец,,,Матрона Томасова Криштопчикова,,,Волевачи,Волевачи,нет,да,нет,29,1821,правосл,нет,22,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0663,,,11.06.1850,1850,Францись Романов Бурдак,,,Магдалина Арциомова Бураковна,,,нет,нет,нет,да,нет,20,1830,правосл,нет,20,1830,правосл,нет,нет,нет,нет,нет
+SMI-B-0664,,,11.06.1850,1850,Микалай? Захаров Каленик,,,Марьяна Макарова Юшкова,,,Заполье,нет,нет,да,нет,20,1830,правосл,нет,19,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0665,,,11.06.1850,1850,Павел Лукашов Волчок,,,Марья Семенова Козляковская?,,,Ляды,Ляды,нет,да,нет,28,1822,правосл,нет,19,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0666,,,11.06.1850,1850,Мартин Янков Лизура,,,Фекла Иванова Шилиновна,,,Дукорщина,Шестислопы,нет,да,нет,20,1830,правосл,нет,21,1829,правосл,нет,нет,нет,нет,нет
+SMI-B-0667,,,12.06.1850,1850,Яким Мартинов Голубец,,,Евва Николаевна Борадавичовна,,,Волевачи,Волевачи,нет,да,нет,24,1826,правосл,нет,18?,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0668,,,2.09.1850,1850,Викентий Яковлев Молчан?,,,Елисавета Фомина Окуличиха,,,Смиловичи,нет,нет,да,2 брак,42,1808,католик,2 брак,30,1820,правосл,нет,нет,нет,нет,нет
+SMI-B-0669,,,12.09.1850,1850,Иоан Константинов? Зигмунтович,,,Иосафата? Стефанова? Гнедчикова,,,Ляденский монастырь,Гривы,нет,да,нет,23,1827,правосл,нет,18,1832,правосл,нет,нет,нет,нет,нет
+SMI-B-0670,,,1.10.1850,1850,Никофор Леонтиев Камейко,,,Федосья Емельянова Савина,,,Камейки,Залесье,нет,да,нет,20,1830,правосл,нет,19,1831,католик,нет,нет,нет,нет,нет
+SMI-B-0671,,,22.10.1850,1850,Илья Матвеев Волчок,,,Александра Лавринова Щотковна,,,Ляды,Ляды,нет,да,нет,18,1832,правосл,нет,18,1832,правосл,нет,нет,нет,нет,нет
+SMI-B-0672,,,4.11.1850,1850,Казимир Никитов Лухверчик,,,Ульяна Григорова Бурдак,,,Шестислопы,Корзуны,нет,да,нет,19,1831,правосл,нет,19,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0673,,,08.11.1850,1850,Иван Андреев Парфимчик,,,Матрона Лукьянова Сасновская,,,нет,Верхлис,нет,да,нет,20,1830,правосл,нет,16,1834,правосл,нет,нет,нет,нет,нет
+SMI-B-0674,,,08.11.1850,1850,Григорий Алексеев Каберник,,,Евгения нет Кривицкая,,,Волмы,нет,нет,да,нет,46,1804,правосл,2 брак,35,1815,правосл,нет,нет,нет,нет,нет
+SMI-B-0675,,,1.01.1851,1851,Осип Данилович Волчок,,,Анна Михайловна Сивчик,,,Гудовичи,Гудовичи,нет,да,нет,23,1828,правосл,нет,18,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0676,,,1.01.1851,1851,Иван Михайлович Сивчик,,,Анна Ивановна Латушко,,,Гудовичи,Гудовичи,нет,да,нет,23,1828,католик,нет,20,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0677,,,1.01.1851,1851,Михаил Семенович Сосновский,,,Агафья Кондратовна Буцько,,,Верхлес,Ляды,нет,да,нет,22,1829,правосл,нет,18,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0678,,,7.01.1851,1851,Николай Осипович Ревоцько,,,Юстина Кириковна Гнедчик,,,Слободка,Грива,нет,да,нет,25,1826,правосл,нет,20,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0679,,,10.02.1851,1851,Кузьма Якимович Габарь,,,Параска Григорьевна Гнедчик,,,Грива,Грива,нет,да,нет,22,1829,правосл,нет,20,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0680,,,21.04.1851,1851,Федор Матвеевич Волчок,,,Елена Мартиновна Парфенчик,,,Верхлес,Ляды,нет,да,2 брак,24,1827,правосл,нет,21,1830,правосл,нет,нет,нет,нет,нет
+SMI-B-0681,,,22.04.1851,1851,Николай Васильевич Латушко,,,Катерина Михайловна Гиринская,,,Волевачи,Волевачи,нет,да,нет,28,1823,правосл,нет,30,1821,правосл,нет,нет,нет,нет,нет
+SMI-B-0682,,,29.04.1851,1851,Александр Стефанович Смолич,,,Мария Юльяновна Антипович,,,нет,Смиловичи,нет,да,нет,23,1828,правосл,нет,20,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0683,,,12.05.1851,1851,Даниил Иванович Крюк,,,Катерина Ермаковна нет,,,Слободка,Слободка,нет,да,нет,20,1831,правосл,нет,19,1832,правосл,нет,нет,нет,нет,нет
+SMI-B-0684,,,25.05.1851,1851,Семен Васильевич Бречко,,,Фёкла Лавреновна Сосновская,,,Журавковичи,Корзуны,нет,да,2 брак,26,1825,правосл,нет,21,1830,правосл,нет,нет,нет,нет,нет
+SMI-B-0685,,,25.05.1851,1851,Мартин Прокопьевич Молчан,,,Прасковья Семеновна Титова,,,Верхлес,Ляды,нет,да,нет,21,1830,правосл,нет,20,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0686,,,26.05.1851,1851,Петр Тимофеевич Пикулик,,,Анна Ивановна Романова,,,Верхлес,Ляды,нет,да,нет,28,1823,правосл,нет,20,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0687,,,26.05.1851,1851,Филип Андреевич Яскевич,,,Каролина Ивановна Зигмунтович,,,Смиловичи,Слободка,нет,да,2 брак,25,1826,правосл,нет,27,1824,правосл,нет,нет,нет,нет,нет
+SMI-B-0688,,,26.05.1851,1851,Викентий Васильевич Голубец,,,Екатерина Калениковна Жилко,,,Волевачи,Волевачи,нет,да,нет,32,1819,правосл,нет,17,1834,правосл,нет,нет,нет,нет,нет
+SMI-B-0689,,,1.06.1851,1851,Стефан Матвеевич Голубец,,,Параскевия Емельяновна Голубец,,,Волевачи,Волевачи,нет,да,нет,22,1829,правосл,нет,20,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0690,,,1.06.1851,1851,Матвей Иванович Щербак,,,Павлина Васильевна Русак,,,Ляды,Ляды,нет,да,нет,21,1830,правосл,нет,19,1832,правосл,нет,нет,нет,нет,нет
+SMI-B-0691,,,29.07.1851,1851,Алексей Демьянович Пилат,,,Анна Нестеровна Волчок,,,"Виленской губ., д.Поцеев?",Заполье,нет,да,нет,35,1816,католик,нет,26,1825,правосл,нет,нет,нет,нет,нет
+SMI-B-0692,,,14.10.1851,1851,Антон Семенович Козиковский,,,Пелагея Андреевна Щотка,,,Верхлес,Верхлес,нет,да,нет,22,1829,правосл,нет,22,1829,правосл,нет,нет,нет,нет,нет
+SMI-B-0693,,,18.10.1851,1851,Василий Романович Волчок,,,Катерина Фоминична Волчок,,,Заполье,Заполье,нет,да,нет,24,1827,правосл,нет,21,1830,католичка,нет,нет,нет,нет,нет
+SMI-B-0694,,,28.10.1851,1851,Иван Павлович Курейчик,,,Ксения Карповна Рабцова,,,Гудовичи,Ляды,нет,да,нет,24,1827,правосл,нет,17,1834,правосл,нет,нет,нет,нет,нет
+SMI-B-0695,,,2.11.1851,1851,Семен Каленикович Авдеев,,,Магдалена Яковлевна Шидловская,,,Камейки,Камейки,нет,да,нет,19,1832,правосл,нет,24,1827,правосл,нет,нет,нет,нет,нет
+SMI-B-0696,,,2.11.1851,1851,Иван Антонович Шендюк,,,Прасковья Леоновна Камейко,,,Подгорье,Камейки,нет,да,нет,19,1832,правосл,нет,24,1827,правосл,нет,нет,нет,нет,нет
+SMI-B-0697,,,4.11.1851,1851,Петр Емельянович Потапчук,,,Дарья Федоровна Кашутчик,,,Подгорье,Шестислопы,нет,да,нет,24,1827,правосл,нет,20,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0698,,,4.11.1851,1851,Никита Самуилович Мазаник,,,Настя Леоновна Корзун,,,Заболотье,Корзуны,нет,да,нет,23,1828,правосл,нет,19,1832,правосл,нет,нет,нет,нет,нет
+SMI-B-0699,,,4.11.1851,1851,Ефим Семенович Таболин,,,Катерина Кузьминична Таболина,,,Гудовичи,Гудовичи,нет,да,2 брак,39,1812,правосл,нет,20,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0700,,,3.02.1852,1852,Иван Ильич Станкевич,,,Тереса Семеновна Михалевич,,,Ляденская юриздика,Ляденская юриздика,нет,да,нет,36,1816,правосл,нет,нет,#VALUE!,правосл,нет,нет,нет,нет,нет
+SMI-B-0701,,,13.04.1852,1852,Иван Каленикович Бречко,,,Бригида Астаповна Шидловская,,,Журавковичи,Журавковичи,нет,да,2 брак,45,1807,правосл,2 брак,34,1818,правосл,нет,нет,нет,нет,нет
+SMI-B-0702,,,11.05.1852,1852,Петр Ефимович Зигмунтович,,,Настасья Степановна Гнедчик,,,Грива,Грива,нет,да,нет,21,1831,правосл,нет,17,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0703,,,18.05.1852,1852,Григорий Онуфриевич Лухверчик,,,Параска Михеевна Щотка,,,Шестиснопы,Заполье,нет,да,нет,20,1832,правосл,нет,20,1832,правосл,нет,нет,нет,нет,нет
+SMI-B-0704,,,18.05.1852,1852,Михаил Павлович Волчок,,,Зиновия Ивановна Сосновская,,,Заполье,Снежки,нет,да,нет,27,1825,правосл,нет,20,1832,католичка,нет,нет,нет,нет,нет
+SMI-B-0705,,,24.07.1852,1852,Макар Иосифович Симончик,,,Софья Андреевна Щербак,,,Ляды,Ляды,нет,да,2 брак,35,1817,правосл,2 брак,38,1814,правосл,нет,нет,нет,нет,нет
+SMI-B-0706,,,24.08.1852,1852,Станислав Якимович Обмётко,,,Текля Петровна Сугусфичева?,,,Ляденская юриздика,Ляденская юриздика,нет,да,нет,25,1827,правосл,нет,22,1830,правосл,нет,нет,нет,нет,нет
+SMI-B-0707,,,7.09.1852,1852,Адам Емельянович Голуб,,,Параска Ивановна Бородавко,,,Волевачи,Волевачи,нет,да,нет,20,1832,правосл,нет,20,1832,правосл,нет,нет,нет,нет,нет
+SMI-B-0708,,,15.09.1852,1852,Дмитрий Ефимович Сосновский,,,Пелагея Кондратовна Будько,,,Гудовичи,Ляды,нет,да,нет,22,1830,правосл,нет,17,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0709,,,21.09.1852,1852,Иван Николаевич Бородавко,,,Агафья Мартиновна Голубец,,,Волевачи,Волевачи,нет,да,нет,20,1832,правосл,нет,19,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0710,,,19.10.1852,1852,Петр Савич Ерахович,,,Ульяна Осиповна Курейчик,,,Ляды,Гудовичи,нет,да,нет,32,1820,правосл,2 брак,26,1826,правосл,нет,нет,нет,нет,нет
+SMI-B-0711,,,2.11.1852,1852,Иван Михайлович Камейко,,,Марьяна Герасимовна Розум,,,Камейки,Журавковичи,нет,да,нет,20,1832,правосл,нет,21,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0712,,,2.11.1852,1852,Венедикт Васильевич Зигмунтович,,,Агафья Ивановна Крюк,,,Грива,Слободка,нет,да,нет,22,1830,правосл,нет,18,1834,правосл,нет,нет,нет,нет,нет
+SMI-B-0713,,,2.11.1852,1852,Тимофей Данилович Гнедчик,,,Федора Онуфриевна Ревоцько,,,Грива,Грива,нет,да,нет,21,1831,правосл,нет,19,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0714,,,9.11.1852,1852,Михаил Григорьевич Тубылин,,,Марья Антоновна Шендюк,,,Камейки,Подгорье,нет,да,нет,20,1832,правосл,нет,21,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0715,,,11.01.1853,1853,Станислав Лукич Каленик,,,Франтишка Фадеевна Сосновская,,,Заполье,Снежки,нет,да,2 брак,31,1822,правосл,2 брак,25,1828,католичка,нет,нет,нет,нет,нет
+SMI-B-0716,,,16.01.1853,1853,Евстрат Михеевич Крюк,,,Параска Кузьминична Зенькевич,,,Грива,Грива,нет,да,нет,27,1826,правосл,нет,19,1834,правосл,нет,нет,нет,нет,нет
+SMI-B-0717,,,16.01.1853,1853,Андрей Петрович Щербак,,,Михалина Даниловна Молчан,,,Ляды,Ляды,нет,да,нет,22,1831,правосл,нет,20,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0718,,,16.01.1853,1853,Михаил Яковлевич Лухверчик,,,Евдокия Антоновна Бангицинова?,,,Смиловичи,Копейное?,нет,да,нет,22,1831,правосл,нет,24,1829,правосл,нет,нет,нет,нет,нет
+SMI-B-0719,,,02.02.1853,1853,Викентий Андреевич Шатерник,,,Агафья Андреевна Нежевец,,,Старина,Журавковичи,нет,да,нет,22,1831,католик,нет,22,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0720,,,08.02.1853,1853,Онисий Данилович Молчан,,,Лукия Антоновна Семчик,,,Ляды,Ляды,нет,да,нет,23,1830,правосл,нет,18,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0721,,,22.02.1853,1853,Тимофей Антонович Семчик,,,Елена Фадеевна Таболина,,,Ляды,Ляды,нет,да,нет,19,1834,правосл,нет,18,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0722,,,08.06.1853,1853,Иван Николаевич Фалевич,,,Елена Константиновна? Корзаневская?,,,нет,нет,нет,да,нет,22,1831,правосл,нет,16,1837,правосл,нет,нет,нет,нет,нет
+SMI-B-0723,,,08.06.1853,1853,Терентий Иосифович Корзун,,,Меланья Макаровна Шидловская,,,Корзуны,Корзуны,нет,да,нет,23,1830,правосл,нет,21,1832,правосл,нет,нет,нет,нет,нет
+SMI-B-0724,,,08.06.1853,1853,Викентий Никитович? Кавалевич,,,Параска нет Голубец,,,Волевачи,Волевачи,нет,да,нет,20,1833,правосл,нет,20,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0725,,,08.06.1853,1853,Адам Степанович Гиринский,,,Ева Алексеевна Голубец,,,Волевачи,Волевачи,нет,да,нет,20,1833,правосл,нет,23,1830,правосл,нет,нет,нет,нет,нет
+SMI-B-0726,,,08.06.1853,1853,Ермак Мартинович Парфенчик,,,Анна Петровна Мозоль,,,Ляды,Гудовичи,нет,да,нет,22,1831,правосл,нет,18,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0727,,,09.06.1853,1853,Езеп Никифорович Щотка,,,Ева Петровна Щербак,,,Ляды,Ляды,нет,да,нет,19,1834,правосл,нет,20,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0728,,,09.06.1853,1853,Степан Иванович Лизурчик,,,Федора Павловна Заранчук,,,Заполье,Корзуны,нет,да,нет,21,1832,правосл,нет,19,1834,католичка,нет,нет,нет,нет,нет
+SMI-B-0729,,,09.06.1853,1853,Антон Семенович Таболин,,,Параска Моисеевна Волчок,,,Смоленка,Шестиснопы,нет,да,нет,25,1828,правосл,нет,27,1826,правосл,нет,нет,нет,нет,нет
+SMI-B-0730,,,16.08.1853,1853,Михаил Фомич Мякота,,,Матрона Николаевна Бородавко,,,Волевачи,Волевачи,нет,да,нет,30,1823,католик,нет,25,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0731,,,16.08.1853,1853,Адам Потапович Сосновский,,,Магдалена Ефимовна Бородавко,,,Волевачи,Волевачи,нет,да,нет,23,1830,правосл,нет,18,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0732,,,20.09.1853,1853,Иван Яковлевич Шатерник,,,Ксения Моисеевна Микульчик,,,Старина,Старина,нет,да,2 брак,40,1813,католик,3 брак,45,1808,правосл,нет,нет,нет,нет,нет
+SMI-B-0733,,,18.10.1853,1853,Михаил Иванович Гулан,,,Лукия Фоминична Бурак,,,Смиловичи,Смиловичи,нет,да,нет,35,1818,правосл,нет,32,1821,правосл,нет,нет,нет,нет,нет
+SMI-B-0734,,,18.10.1853,1853,Николай Антонович Петушко,,,Елена Ивановна Зигмунтович,,,Ляды,Грива,нет,да,нет,35,1818,правосл,нет,27,1826,правосл,нет,нет,нет,нет,нет
+SMI-B-0735,,,10.01.1854,1854,Антон Евсеевич Гутник,,,Анна Потаповна Сосновская,,,Камейки,Волевачи,нет,да,3 брак,38,1816,правосл,нет,30,1824,правосл,нет,нет,нет,нет,нет
+SMI-B-0736,,,31.01.1854,1854,Кароль Семенович Микулич,,,Ирина Никифоровна Волкановская,,,Слободка,Старина,нет,да,нет,28,1826,правосл,нет,19,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0737,,,31.01.1854,1854,Станислав Васильевич Капаницкий,,,Елена Кузьминична Кулагина,,,Убель,Камейки,нет,да,нет,20,1834,правосл,нет,19,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0738,,,16.05.1854,1854,Мартин Андреевич Шатерник,,,Матрона Васильевна Нежевец,,,Старина,Журавковичи,нет,да,нет,24,1830,католик,нет,16,1838,правосл,нет,нет,нет,нет,нет
+SMI-B-0739,,,23.05.1854,1854,Петр Иосифович Волчок,,,Марьяна Лукична Каленик,,,Заполье,Заполье,нет,да,нет,20,1834,католик,нет,20,1834,правосл,нет,нет,нет,нет,нет
+SMI-B-0740,,,23.05.1854,1854,Федор Иванович Волчок,,,Агния Иосифовна Поворотная,,,Корзуны,Смоленка,нет,да,2 брак,39,1815,правосл,нет,26,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0741,,,31.05.1854,1854,Мартин Прокопьевич Молчан,,,Марьяна Кузьминична Таболина,,,Верхлес,Верхлес,нет,да,2 брак,24,1830,правосл,нет,21,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0742,,,31.05.1854,1854,Николай Каленикович Щербак,,,Наталья нет Ревоцько,,,Верхлес,Ляды,нет,да,нет,26,1828,правосл,нет,17,1837,правосл,нет,нет,нет,нет,нет
+SMI-B-0743,,,31.05.1854,1854,Иван Лукич Волчок,,,Елена Кондратовна Буцько,,,Ляды,Ляды,нет,да,нет,22,1832,правосл,нет,19,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0744,,,31.05.1854,1854,Викентий Данилович Молчан,,,Дарья Семеновна Титова,,,Ляды,Ляды,нет,да,нет,20,1834,правосл,нет,19,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0745,,,31.05.1854,1854,Иван Малахович Русак,,,Анна Харитоновна Верина,,,Корзуны,Корзуны,нет,да,нет,23,1831,католик,нет,18,1836,правосл,нет,нет,нет,нет,нет
+SMI-B-0746,,,06.06.1854,1854,Иван Якимович Врублевский,,,Марина Петровна Калашонок,,,Старина,Старина,нет,да,нет,26,1828,правосл,нет,23,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0747,,,08.11.1854,1854,Леон Иванович Романов,,,Пракседа Ивановна Калащик,,,Ляды,Верхлес,нет,да,нет,26,1828,правосл,нет,21,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0748,,,.01.1855,1855,Иван Никитич Корзун,,,Анисья нет Потапчик,,,Камейки,Подгорье,нет,да,нет,20,1835,правосл,нет,18,1837,правосл,нет,нет,нет,нет,нет
+SMI-B-0749,,,23.01.1855,1855,Николай Иванович Заранчук,,,Анна Ивановна Корзун,,,Корзуны,Корзуны,нет,да,нет,23,1832,католик,нет,28,1827,правосл,нет,нет,нет,нет,нет
+SMI-B-0750,,,21.04.1855,1855,Матвей Емельянович Щербак,,,Анна Филипповна Щербак,,,Верхлес,Гудовичи,нет,да,нет,20,1835,правосл,нет,20,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0751,,,28.04.1855,1855,Андрей Яковлевич Волчок,,,Матрона Емельяновна Щербак,,,Верхлес,Верхлес,нет,да,нет,21,1834,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0752,,,05.05.1855,1855,Яков Лавренович Манюшко,,,Христина Харитоновна Лухверчик,,,Журавковичи,Шестиснопы,нет,да,нет,28,1827,католик,нет,28,1827,правосл,нет,нет,нет,нет,нет
+SMI-B-0753,,,05.05.1855,1855,Феодосий Яковлевич Божок,,,Анна Кириковна Горбацевич,,,Шестиснопы,Дукора,нет,да,нет,24,1831,правосл,нет,24,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0754,,,15.05.1855,1855,Федор Андреевич Трипузо,,,Ева Петровна Шатерник,,,Журавковичи,Журавковичи,нет,да,нет,22,1833,правосл,нет,20,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0755,,,15.05.1855,1855,Никита Иванович Рабчонок,,,Параска Антоновна Кулащик,,,Журавковичи,Камейки,нет,да,нет,26,1829,правосл,нет,20,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0756,,,15.05.1855,1855,Феликс Иосифович Зигмунтович,,,Татьяна Васильевна Лабус,,,нет,Журавковичи,нет,да,нет,24,1831,правосл,нет,22,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0757,,,17.05.1855,1855,Степан Герасимович Сахончик,,,Юстина Иосифовна Корзун,,,Шестиснопы,Корзуны,нет,да,нет,27,1828,правосл,нет,25,1830,правосл,нет,нет,нет,нет,нет
+SMI-B-0758,,,17.05.1855,1855,Михаил Семенович Вилькевич,,,Розалия Семеновна Калачова?,,,Петровщизна,Смиловичи,нет,да,нет,38,1817,правосл,нет,40,1815,католичка,нет,нет,нет,нет,нет
+SMI-B-0759,,,18.09.1855,1855,Адам Васильевич Кононович,,,Елена Никитовна Кавалевич,,,Волевачи,Волевачи,нет,да,нет,22,1833,правосл,нет,20,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0760,,,22.09.1855,1855,Онуфрий Яковлевич Корзун,,,Мария Евстратовна Титова,,,Ляды,Ляды,нет,да,нет,19,1836,правосл,нет,20,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0761,,,02.10.1855,1855,Антон Иосифович Губарь,,,Марьяна Степановна нет,,,Грива,Грива,нет,да,нет,30,1825,правосл,нет,16,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0762,,,09.10.1855,1855,Николай Иванович Бречко,,,Ефросинья Петровна Розум,,,Журавковичи,Журавковичи,нет,да,нет,20,1835,правосл,нет,21,1834,правосл,нет,нет,нет,нет,нет
+SMI-B-0763,,,09.10.1855,1855,Иван Михайлович Бурак,,,Магдалена Петровна Шатерник,,,Дукорщина,Старина,нет,да,нет,18,1837,правосл,нет,20,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0764,,,16.10.1855,1855,Ефим Андреевич Емельянов?,,,Марьяна Павловна Ецербанова?,,,Ляды,Ляды,нет,да,2 брак,35,1820,католик,2 брак,35,1820,правосл,нет,нет,нет,нет,нет
+SMI-B-0765,,,16.10.1855,1855,Яков Андреевич Парфенчик,,,Марьяна Макаровна Каленик,,,Ляды,Заполье,нет,да,2 брак,30,1825,правосл,2 брак,25,1830,правосл,нет,нет,нет,нет,нет
+SMI-B-0766,,,16.10.1855,1855,Василий Матвеевич Волчок,,,Агафья Павловна Курейчик,,,Ляды,Ляды,нет,да,нет,20,1835,правосл,нет,22,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0767,,,16.10.1855,1855,Андрей Лукьянович Волчок,,,Марфа Ивановна нет,,,Ляды,Ляды,нет,да,нет,18,1837,правосл,нет,20,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0768,,,23.10.1855,1855,Трофим нет Лизура,,,Марьяна Максимовна Титова,,,Ляды,Ляды,нет,да,нет,22,1833,правосл,нет,20,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0769,,,30.10.1855,1855,Иван Леонович Гнедчик,,,Лукия Даниловна Гнедчик?,,,Слободка,Грива,нет,да,нет,18,1837,правосл,нет,20,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0770,,,06.11.1855,1855,Викентий Петрович Щербак,,,Параска Федоровна Божко,,,Ляды,Гудовичи,нет,да,нет,19,1836,правосл,нет,19,1836,правосл,нет,нет,нет,нет,нет
+SMI-B-0771,,,22.01.1856,1856,Иван Петрович Голубович,,,Настасия Астаповна? Лисицкая,,,нет,нет,нет,да,нет,35,1821,правосл,нет,20,1836,правосл,нет,нет,нет,нет,нет
+SMI-B-0772,,,05.02.1856,1856,Николай Анисимович Крюк,,,Марфа Бар…? Прихоцько?,,,Грива,Грива,нет,да,3 брак,45,1811,правосл,нет,25,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0773,,,05.02.1856,1856,Михаил Григорьевич Сахиневский,,,Анна Савастеевна Корзун,,,Смиловичи,Корзуны,нет,да,нет,19,1837,правосл,нет,22,1834,католичка,нет,нет,нет,нет,нет
+SMI-B-0774,,,12.02.1856,1856,Петр Андреевич Гнедчик,,,Агафья Иосифовна Губарь,,,Слободка,Грива,нет,да,нет,20,1836,правосл,нет,20,1836,правосл,нет,нет,нет,нет,нет
+SMI-B-0775,,,12.02.1856,1856,Иван Васильевич Гутник,,,Авдотья Титовна Юшко,,,Подгорье,Шестиснопы,нет,да,нет,20,1836,правосл,нет,20,1836,правосл,нет,нет,нет,нет,нет
+SMI-B-0776,,,06.05.1856,1856,Григорий Иосифович Юшко,,,Марья Кондратовна Нежевец,,,Смоленка,Журавковичи,нет,да,2 брак,40,1816,католик,2 брак,35,1821,правосл,нет,нет,нет,нет,нет
+SMI-B-0777,,,13.05.1856,1856,Адам Михайлович Сивчик,,,Ульяна Фадеевна Таболина,,,Гудовичи,Ляды,нет,да,2 брак,35,1821,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0778,,,03.06.1856,1856,Викентий Васильевич Черник,,,Наталья Ивановна Андрейчик,,,Дукорщина,Дукорщина,нет,да,нет,23,1833,правосл,нет,25,1831,католичка,нет,нет,нет,нет,нет
+SMI-B-0779,,,07.06.1856,1856,Константин Мартинович Камейко,,,Ева Михайловна Шатерник,,,Шестиснопы,Старина,нет,да,нет,20,1836,правосл,нет,21,1835,католичка,нет,нет,нет,нет,нет
+SMI-B-0780,,,29.06.1856,1856,Исакий Иванович Гнедчик,,,Антонина Борисовна Зубова,,,Грива,Грива,нет,да,нет,19,1837,правосл,нет,20,1836,правосл,нет,нет,нет,нет,нет
+SMI-B-0781,,,29.07.1856,1856,Петр Григорьевич Розум,,,Татьяна Федоровна Нежевец,,,Журавковичи,Журавковичи,нет,да,нет,21,1835,правосл,нет,18,1838,правосл,нет,нет,нет,нет,нет
+SMI-B-0782,,,29.07.1856,1856,Петр Иванович Заранчук,,,Параска Иосифовна Лухверчик,,,Корзуны,Корзуны,нет,да,нет,20,1836,католик,нет,18,1838,правосл,нет,нет,нет,нет,нет
+SMI-B-0783,,,30.09.1856,1856,Евфим Артёмович Каленик,,,Пелагея Васильевна Щербак,,,Заполье,Заполье,нет,да,нет,20,1836,правосл,нет,18,1838,правосл,нет,нет,нет,нет,нет
+SMI-B-0784,,,21.10.1856,1856,Фома Васильевич Кононович,,,Варвара Евдокимовна Дадалка,,,Волевачи,Пальчики?,нет,да,нет,30,1826,правосл,нет,20,1836,правосл,нет,нет,нет,нет,нет
+SMI-B-0785,,,28.10.1856,1856,Василий Романович Корзун,,,Анна Петровна Мозоль,,,Гудовичи,Ляды,нет,да,2 брак,35,1821,правосл,2 брак,20,1836,правосл,нет,нет,нет,нет,нет
+SMI-B-0786,,,14.11.1856,1856,Петр Емельянович Потапчик,,,Катерина Антоновна Шендюк,,,Подгорье,Подгорье,нет,да,2 брак,28,1828,правосл,нет,22,1834,правосл,нет,нет,нет,нет,нет
+SMI-B-0787,,,14.11.1856,1856,Михаил Петрович Лухверчик,,,Фёкла Ивановна Кашутчик,,,Старина,Шестиснопы,нет,да,нет,23,1833,католик,нет,18,1838,правосл,нет,нет,нет,нет,нет
+SMI-B-0788,,,20.01.1857,1857,Семен Фомич Пилецкий,,,Марья Никифоровна Юшко,,,Подгорье,Подгорье,нет,да,нет,20,1837,правосл,нет,18,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0789,,,21.04.1857,1857,Кирилл Николаевич Крюк,,,Параскевия Григорьевна Зигмунтович,,,Грива,Грива,нет,да,нет,20,1837,правосл,2 брак,25,1832,правосл,нет,нет,нет,нет,нет
+SMI-B-0790,,,21.04.1857,1857,Яким Андреевич Губарь,,,Фёкла Ермоловна Ревоцько,,,Грива,Грива,нет,да,2 брак,49,1808,правосл,нет,35,1822,правосл,нет,нет,нет,нет,нет
+SMI-B-0791,,,05.05.1857,1857,Леон Адамович Крюк,,,Христина Корнеевна Божко,,,Залесье,Камейки,нет,да,нет,19,1838,католик,нет,18,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0792,,,26.05.1857,1857,Артём Филиппович Латушко,,,Анна Семеновна Гиринская,,,Волевачи,Волевачи,нет,да,нет,25,1832,правосл,нет,18,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0793,,,26.05.1857,1857,Лука Михеевич Щетко,,,Марья Михайловна Волчок,,,Заполье,Заполье,нет,да,нет,20,1837,правосл,нет,19,1838,католичка,нет,нет,нет,нет,нет
+SMI-B-0794,,,26.05.1857,1857,Илья Потапович Пикулик,,,Евгения Яковлевна Пилецкая,,,Смоленка,Подгорье,нет,да,нет,20,1837,правосл,нет,17,1840,правосл,нет,нет,нет,нет,нет
+SMI-B-0795,,,26.05.1857,1857,Иван Антонович Юшко,,,Пелагея Ивановна Шимкова,,,Шестиснопы,Шестиснопы,нет,да,нет,20,1837,правосл,нет,19,1838,правосл,нет,нет,нет,нет,нет
+SMI-B-0796,,,26.05.1857,1857,Михаил Степанович Семчик,,,Ева Гавриловна Щетко,,,Ляды,Ляды,нет,да,нет,20,1837,правосл,нет,18,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0797,,,26.05.1857,1857,Адам Иосифович Пикулик,,,Наталья Кузьминична Таболина,,,Смоленка,Смоленка,нет,да,нет,20,1837,правосл,нет,18,1839,католичка,нет,нет,нет,нет,нет
+SMI-B-0798,,,26.05.1857,1857,Иван Станиславович Таболин,,,Марьяна Васильевна Черник,,,Смоленка,Дукорщина,нет,да,нет,20,1837,католик,нет,18,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0799,,,02.06.1857,1857,Матвей Данилович Жуков,,,Анеля Васильевна Сухоцкая,,,Грива,Игумен,нет,да,нет,32,1825,правосл,нет,30,1827,католичка,нет,нет,нет,нет,нет
+SMI-B-0800,,,07.07.1857,1857,Василий Моисеевич Лизурчик,,,Ева Николаевна Волчок,,,Журавковичи,Шестиснопы,нет,да,нет,19,1838,правосл,нет,17,1840,правосл,нет,нет,нет,нет,нет
+SMI-B-0801,,,21.07.1857,1857,Николай Васильевич Русак,,,Варвара Андреевна Щербак,,,Ляды,Гудовичи,нет,да,нет,22,1835,правосл,нет,19,1838,правосл,нет,нет,нет,нет,нет
+SMI-B-0802,,,28.07.1857,1857,Иван Клементьевич Томкович,,,Елена Ивановна нет,,,Минск,Смиловичи,нет,да,нет,25,1832,католик,нет,18,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0803,,,03.11.1857,1857,Осип Яковлевич Бородавко,,,Михалина Матвеевна Рыбчинская,,,Волевачи,Крыницы,нет,да,нет,25,1832,правосл,нет,22,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0804,,,03.11.1857,1857,Осип Иванович Андрейчик,,,Марья Ивановна Боровик,,,Дукорщина,Корзуны,нет,да,нет,21,1836,правосл,нет,20,1837,католичка,нет,нет,нет,нет,нет
+SMI-B-0805,,,03.11.1857,1857,Андрей Герасимович Гончарик,,,Мария Осиповна Сосновская,,,Журавковичи,Снежки,нет,да,нет,20,1837,правосл,нет,19,1838,католичка,нет,нет,нет,нет,нет
+SMI-B-0806,,,03.11.1857,1857,Давид Кузьмич Янковец,,,Марьяна Мартиновна Калита,,,Грива,Грива,нет,да,нет,21,1836,правосл,нет,20,1837,правосл,нет,нет,нет,нет,нет
+SMI-B-0807,,,03.11.1857,1857,Иван Романович Крюк,,,Евдокия Даниловна Гнедчик,,,нет,Слободка,нет,да,нет,22,1835,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0808,,,10.11.1857,1857,Сидор Федорович Нежевец,,,Зеновия Казимировна Лухверчик,,,Журавковичи,Дукорщина,нет,да,нет,25,1832,правосл,нет,20,1837,правосл,нет,нет,нет,нет,нет
+SMI-B-0809,,,12.01.1858,1858,Константин Ермакович Ревоцько,,,Дорофея Иосифовна Губарь,,,Грива,Грива,нет,да,нет,35,1823,правосл,нет,25,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0810,,,26.01.1858,1858,Викентий Станиславович Шабуня,,,Елена Даниловна Гнедчик,,,Грива,Слободка,нет,да,нет,25,1833,католик,нет,25,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0811,,,26.01.1858,1858,Дмитрий Макарович Васильев,,,Пелагея Васильевна Филипович,,,нет,Дукора,нет,да,нет,20,1838,правосл,нет,21,1837,правосл,нет,нет,нет,нет,нет
+SMI-B-0812,,,26.01.1858,1858,Федор Иванович Киселёк,,,Ульяна Ефимовна Курейчик,,,Грива,Грива,нет,да,нет,22,1836,правосл,нет,18,1840,правосл,нет,нет,нет,нет,нет
+SMI-B-0813,,,26.01.1858,1858,Иван Михайлович Камейко,,,Настасья Потаповна Пикулик,,,Камейки,Смоленка,нет,да,2 брак,25,1833,правосл,2 брак,25,1833,католичка,нет,нет,нет,нет,нет
+SMI-B-0814,,,13.04.1858,1858,Анисим Емельянович Щербак,,,Авдотья Лавреновна Мозоль,,,Верхлес,Гудовичи,нет,да,нет,20,1838,правосл,нет,20,1838,правосл,нет,нет,нет,нет,нет
+SMI-B-0815,,,20.04.1858,1858,Осип Васильевич Ероцкий,,,Дарья Ивановна Сосновская,,,Волевачи,Волевачи,нет,да,нет,22,1836,католик,нет,18,1840,правосл,нет,нет,нет,нет,нет
+SMI-B-0816,,,27.04.1858,1858,Василий Емельянович Песенка,,,Марцеля Матвеевна Соболевская,,,Смиловичи,Смиловичи,нет,да,нет,39,1819,правосл,нет,25,1833,католичка,нет,нет,нет,нет,нет
+SMI-B-0817,,,27.04.1858,1858,Григорий Титович Щербак,,,Мария Прокоповна Молчан,,,Ляды,Верхлес,нет,да,нет,20,1838,правосл,нет,18,1840,правосл,нет,нет,нет,нет,нет
+SMI-B-0818,,,27.04.1858,1858,Адам Фадеевич Розум,,,Настя Лукьяновна Юшко,,,Журавковичи,Смоленка,нет,да,нет,20,1838,правосл,нет,19,1839,католичка,нет,нет,нет,нет,нет
+SMI-B-0819,,,04.05.1858,1858,Григорий Васильевич Бервенский,,,Юстина Степановна Аникелова,,,Горча двор,Горча двор,нет,да,нет,41,1817,правосл,нет,17,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0820,,,04.05.1858,1858,Игнатий Григорьевич Таболин,,,Елизавета Федоровна Адачинчик,,,Камейки,Заболотье,нет,да,нет,37,1821,правосл,нет,19,1839,католичка,нет,нет,нет,нет,нет
+SMI-B-0821,,,04.05.1858,1858,Фома Степанович Калашонок,,,Настя Станиславовна Шилина,,,Лисицы,Лисицы,нет,да,нет,20,1838,правосл,нет,19,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0822,,,11.05.1858,1858,Осип Иванович Бречко,,,Христина Фоминична Нежевец,,,Журавковичи,Журавковичи,нет,да,нет,20,1838,правосл,нет,19,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0823,,,18.05.1858,1858,Михаил Николаевич Маковский,,,Параска Моисеевна Волчок,,,Смоленка,Шестиснопы,нет,да,2 брак,47,1811,католик,2 брак,35,1823,правосл,нет,нет,нет,нет,нет
+SMI-B-0824,,,20.06.1858,1858,Алексей Яковлевич Калашонок,,,Марья Кондратовна Камейко,,,Камейки,Камейки,нет,да,нет,20,1838,правосл,нет,19,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0825,,,05.10.1858,1858,Семен Яковлевич Пилецкий,,,Анна Петровна Потапчик,,,Подгорье,Подгорье,нет,да,нет,20,1838,правосл,нет,20,1838,правосл,нет,нет,нет,нет,нет
+SMI-B-0826,,,19.10.1858,1858,Данило Яковлевич Ерек,,,Ульяна Герасимовна нет,,,Ляды,Ляды,нет,да,нет,22,1836,правосл,нет,20,1838,правосл,нет,нет,нет,нет,нет
+SMI-B-0827,,,19.10.1858,1858,Семен Петрович Потапчик,,,Агафья Герасимовна Юшко,,,Подгорье,Шестиснопы,нет,да,нет,20,1838,правосл,нет,19,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0828,,,26.10.1858,1858,Иван Степанович Гиринский,,,Анеля Васильевна Филипович,,,Волевачи,Дукора,нет,да,нет,32,1826,правосл,нет,25,1833,правосл,нет,нет,нет,нет,нет
+SMI-B-0829,,,26.10.1858,1858,Тимофей Антонович Камейко,,,Марина Даниловна Камейко,,,Камейки,Камейки,нет,да,нет,20,1838,правосл,нет,19,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0830,,,26.10.1858,1858,Флориан Севастеевич Шатерник,,,Марьяна Васильевна Шатерник,,,Старина,Старина,нет,да,нет,19,1839,правосл,нет,20,1838,католичка,нет,нет,нет,нет,нет
+SMI-B-0831,,,02.11.1858,1858,Федор Иванович Голубец,,,Анна Емельяновна Савина,,,Волевачи,Залесье,нет,да,нет,25,1833,правосл,нет,20,1838,католичка,нет,нет,нет,нет,нет
+SMI-B-0832,,,05.11.1858,1858,Алексей Васильевич Лабус,,,Наталья Карповна Каленик,,,Заполье,Заполье,нет,да,нет,20,1838,правосл,нет,19,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0833,,,05.11.1858,1858,Евфим Осипович Зигмунтович,,,Наталья Ивановна Крюк,,,нет,Слободка,нет,да,нет,22,1836,правосл,нет,20,1838,правосл,нет,нет,нет,нет,нет
+SMI-B-0834,,,18.01.1859,1859,Григорий Осипович Скрипко,,,Цецилия нет Петушко,,,Смиловичи,Смиловичи,нет,да,нет,40,1819,правосл,2 брак,35,1824,католичка,нет,нет,нет,нет,нет
+SMI-B-0835,,,25.01.1859,1859,Василий Михайлович Рудаков,,,Меланья Николаевна Волчок,,,Журавковичи,Смиловичи,нет,да,нет,35,1824,правосл,нет,25,1834,правосл,нет,нет,нет,нет,нет
+SMI-B-0836,,,25.01.1859,1859,Степан Иванович Боровик,,,Настасья Осиповна Корзун,,,Корзуны,Корзуны,нет,да,нет,30,1829,правосл,нет,20,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0837,,,01.02.1859,1859,Сильвестр Осипович Губарь,,,Авдотья Ивановна Гнедчик,,,Грива,Грива,нет,да,нет,20,1839,правосл,нет,18,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0838,,,01.02.1859,1859,Осип Мартинович Калита,,,Виктория Кузьминична Янковец,,,Грива,Грива,нет,да,нет,20,1839,правосл,нет,17,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0839,,,01.02.1859,1859,Степан Герасимович Сахончик,,,Варвара Дементьевна Нежевец,,,Шестиснопы,Журавковичи,нет,да,2 брак,30,1829,правосл,нет,20,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0840,,,02.02.1859,1859,Алексей Никитович Юшко,,,Варвара Ивановна Чех,,,Шестиснопы,Волма,нет,да,2 брак,40,1819,правосл,нет,25,1834,правосл,нет,нет,нет,нет,нет
+SMI-B-0841,,,08.02.1859,1859,Станислав Иванович Чернявский,,,Магдалена Захаровна Муковозчик,,,Турец,Подгорье,нет,да,нет,20,1839,правосл,нет,18,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0842,,,03.05.1859,1859,Михаил Никифорович Юшко,,,Марина Францевна Пикулик,,,Подгорье,Смоленка,нет,да,нет,20,1839,правосл,нет,19,1840,правосл,нет,нет,нет,нет,нет
+SMI-B-0843,,,03.05.1859,1859,Осип Ефимович Бречко,,,Анна Моисеевна Каленик,,,Заполье,Корзуны,нет,да,2 брак,45,1814,правосл,2 брак,40,1819,католичка,нет,нет,нет,нет,нет
+SMI-B-0844,,,10.05.1859,1859,Марк Данилович Камейко,,,Александра Петровна нет,,,Камейки,Журавковичи,нет,да,нет,19,1840,правосл,нет,29,1830,правосл,нет,нет,нет,нет,нет
+SMI-B-0845,,,17.05.1859,1859,Михаил Семенович Сосновский,,,Марья Калениковна Щербак,,,Ляды,Гудовичи,нет,да,2 брак,30,1829,правосл,нет,20,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0846,,,01.06.1859,1859,Семен Фёдорович Волчок,,,Марьяна Матвеевна Лизурчик,,,Заполье,Ляды,нет,да,2 брак,40,1819,правосл,нет,20,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0847,,,01.06.1859,1859,Василий Андреевич Шидловский,,,Марья Петровна Мозоль,,,Корзуны,Гудовичи,нет,да,нет,20,1839,католик,нет,17,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0848,,,01.06.1859,1859,Станислав Адамович Пилецкий,,,Прокседа Фоминична Бурак,,,Подгорье,Дукорщина,нет,да,2 брак,24,1835,католик,нет,18,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0849,,,01.06.1859,1859,Семен Лавренович Мозоль,,,София Ивановна Семчик,,,Гудовичи,Ляды,нет,да,нет,20,1839,правосл,нет,17,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0850,,,01.06.1859,1859,Осип Лавренович Сосновский,,,Агафья Васильевна Нежевец,,,Корзуны,Журавковичи,нет,да,нет,20,1839,правосл,нет,18,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0851,,,01.06.1859,1859,Петр Николаевич Сосновский,,,Катерина Григорьевна Мозоль,,,Гудовичи,Верхлес,нет,да,нет,20,1839,правосл,нет,18,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0852,,,01.06.1859,1859,Федосий Григорьевич Савин,,,Ирина Федоровна Нежевец,,,Камейки,Журавковичи,нет,да,нет,21,1838,правосл,нет,18,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0853,,,01.06.1859,1859,Павел Андреевич Нежевец,,,Агафья Петровна Таболина,,,Журавковичи,Смоленка,нет,да,нет,23,1836,правосл,нет,20,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0854,,,01.06.1859,1859,Михаил Андреевич Юшко,,,Татьяна Семеновна Волчок,,,Шестиснопы,Заполье,нет,да,нет,22,1837,правосл,нет,18,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0855,,,01.06.1859,1859,Михаил Васильевич Кононович,,,Пелагея Яковлевна Бородавко,,,Волевачи,Волевачи,нет,да,нет,24,1835,правосл,нет,18,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0856,,,05.06.1859,1859,Лаврен Ефимович Бречко,,,Филина Петровна Авдеева,,,Журавковичи,Волевачи,нет,да,3 брак,45,1814,правосл,3 брак,35,1824,правосл,нет,нет,нет,нет,нет
+SMI-B-0857,,,08.09.1859,1859,Василий Денисович Пилецкий,,,Бригида Астаповна Бречко,,,Журавковичи,Журавковичи,нет,да,3 брак,50,1809,католик,3 брак,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0858,,,27.09.1859,1859,Василий Григорьевич Розум,,,Ефросинья Павловна Нежевец,,,Журавковичи,Журавковичи,нет,да,нет,20,1839,правосл,нет,18,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0859,,,27.09.1859,1859,Павел Геронимович Микулич,,,Анна Ильинична Домбровская,,,Ляды,Ляды,нет,да,2 брак,55,1804,правосл,2 брак,50,1809,правосл,нет,нет,нет,нет,нет
+SMI-B-0860,,,27.09.1859,1859,Людвиг Викентьевич Кушнерчик,,,Катерина Калениковна нет,,,Ляды,Волевачи,нет,да,нет,21,1838,католик,нет,25,1834,правосл,нет,нет,нет,нет,нет
+SMI-B-0861,,,25.10.1859,1859,Фадей Лукич Русак,,,Авдотья Осиповна Корзун,,,Корзуны,Корзуны,нет,да,нет,24,1835,католик,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0862,,,11.11.1859,1859,Михаил Иванович Пилецкий,,,Марьяна Демьяновна Пикулик,,,Подгорье,Ляды,нет,да,нет,20,1839,правосл,нет,19,1840,правосл,нет,нет,нет,нет,нет
+SMI-B-0863,,,24.01.1860,1860,Григорий Данилович Гнедчик,,,Парасья нет Зигмунтович,,,Грива,Грива,нет,да,нет,22,1838,правосл,нет,18,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0864,,,02.02.1860,1860,Степан Максимович Титов,,,Елена Кондратовна Буцько,,,Ляды,Ляды,нет,да,нет,35,1825,правосл,2 брак,25,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0865,,,07.02.1860,1860,Степан Корнеевич Камейко,,,Елена Станиславовна Шилина,,,Камейки,Лисицы,нет,да,нет,25,1835,правосл,нет,20,1840,правосл,нет,нет,нет,нет,нет
+SMI-B-0866,,,07.02.1860,1860,Мартин Григорьевич Соболевский,,,Агафья Игнатьевна Пеньковская,,,Смиловичи,Смиловичи,нет,да,нет,20,1840,правосл,нет,20,1840,католичка,нет,нет,нет,нет,нет
+SMI-B-0867,,,07.02.1860,1860,Фома Антонович Гутник,,,Ульяна Фоминична Камейко,,,Камейки,Камейки,нет,да,нет,22,1838,правосл,нет,19,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0868,,,17.04.1860,1860,Фома Федорович Нежевец,,,Варвара Лукична Волчок,,,Журавковичи,Заполье,нет,да,2 брак,45,1815,правосл,2 брак,35,1825,правосл,нет,нет,нет,нет,нет
+SMI-B-0869,,,22.04.1860,1860,Иван Осипович Пикулик,,,Настасья Емельяновна Лухверчик,,,Смоленка,Смоленка,нет,да,нет,20,1840,правосл,нет,18,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0870,,,24.04.1860,1860,Андрей Онуфриевич Корзун,,,Антония Григорьевна Волчок,,,Верхлес,Верхлес,нет,да,нет,19,1841,правосл,нет,17,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0871,,,24.04.1860,1860,Викентий Денисович Пилецкий,,,Елена Ивановна Корзун,,,Смоленка,Корзуны,нет,да,нет,40,1820,католик,нет,25,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0872,,,24.04.1860,1860,Даниил Никитович Корзун,,,Мария Ивановна Гутник,,,Камейки,Убель,нет,да,нет,19,1841,правосл,нет,18,1842,католичка,нет,нет,нет,нет,нет
+SMI-B-0873,,,09.05.1860,1860,Анзельм Никитович Батурчик,,,Арина Титовна Шатерник,,,Старина,Старина,нет,да,2 брак,45,1815,католик,2 брак,35,1825,правосл,нет,нет,нет,нет,нет
+SMI-B-0874,,,23.05.1860,1860,Иван Никитович Юшко,,,Агафья Максимовна Юшко,,,Заполье,Заполье,нет,да,нет,20,1840,правосл,нет,18,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0875,,,23.05.1860,1860,Николай Васильевич Гутник,,,Александра Степановна Калашонок,,,Убель,Лисицы,нет,да,нет,21,1839,католик,нет,19,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0876,,,23.05.1860,1860,Онуфрий Власович Корзун,,,Матрона Савична Парфенчик,,,Верхлес,Ляды,нет,да,2 брак,45,1815,правосл,2 брак,35,1825,правосл,нет,нет,нет,нет,нет
+SMI-B-0877,,,23.05.1860,1860,Емельян Ильич Лухверчик,,,Меланья Семеновна Божок,,,Корзуны,Старина,нет,да,нет,20,1840,правосл,нет,19,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0878,,,23.05.1860,1860,Иван Леонтьевич Зенько,,,Стефания Степановна Гиринская,,,Волевачи,Волевачи,нет,да,нет,21,1839,правосл,нет,18,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0879,,,23.05.1860,1860,Михаил Леонтьевич Черник,,,Магдалена Станиславовна Шатерник,,,Дукорщина,Старина,нет,да,нет,20,1840,правосл,нет,19,1841,католичка,нет,нет,нет,нет,нет
+SMI-B-0880,,,28.08.1860,1860,Павел Евсеевич Гутник,,,Парасья нет Потапчик,,,Лисицы,Шестиснопы,нет,да,2 брак,40,1820,католик,3 брак,50,1810,правосл,нет,нет,нет,нет,нет
+SMI-B-0881,,,09.10.1860,1860,Станислав Титович Шилин,,,Марьяна Андреевна Шендюк,,,Лисицы,Подгорье,нет,да,2 брак,42,1818,правосл,2 брак,30,1830,католичка,нет,нет,нет,нет,нет
+SMI-B-0882,,,16.10.1860,1860,Прокофий Михайлович Юшко,,,Анна Осиповна Волчок,,,Корзуны,Заполье,нет,да,нет,20,1840,правосл,нет,19,1841,католичка,нет,нет,нет,нет,нет
+SMI-B-0883,,,23.10.1860,1860,Иван Васильевич Блецько,,,Марья Моисеевна Даранкевич,,,Корзуны,Родковщина им.,нет,да,нет,25,1835,католик,нет,21,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0884,,,23.10.1860,1860,Лука Иванович Волчок,,,Анна Николаевна Сосновская,,,Верхлес,Гудовичи,нет,да,нет,19,1841,правосл,нет,17,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0885,,,23.10.1860,1860,Викентий Васильевич Корзун,,,Ксения Герасимовна Гончарик,,,Корзуны,Журавковичи,нет,да,нет,20,1840,католик,нет,18,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0886,,,29.10.1860,1860,Фадей Якимович Губарь,,,Марья Мартиновна Калита,,,Грива,Грива,нет,да,нет,25,1835,правосл,нет,20,1840,правосл,нет,нет,нет,нет,нет
+SMI-B-0887,,,06.11.1860,1860,Емельян Сидорович Кушнер,,,Йозефа нет Неведомская,,,нет,Лебединец,нет,да,нет,40,1820,правосл,нет,45,1815,правосл,нет,нет,нет,нет,нет
+SMI-B-0888,,,02.02.1861,1861,Викентий Григорьевич Мозоль,,,Марья Матвеевна Гракович,,,Верхлес,Ляды,нет,да,нет,29,1832,католик,нет,25,1836,правосл,нет,нет,нет,нет,нет
+SMI-B-0889,,,12.02.1861,1861,Адам Максимович Кудравец,,,Елизавета Кондратовна Сосновская,,,нет,Смиловичи,нет,да,нет,40,1821,правосл,нет,30,1831,католичка,нет,нет,нет,нет,нет
+SMI-B-0890,,,26.02.1861,1861,Николай Кондратович Камейко,,,Катерина Харитоновна Верина,,,Камейки,Корзуны,нет,да,2 брак,45,1816,правосл,3 брак,40,1821,правосл,нет,нет,нет,нет,нет
+SMI-B-0891,,,07.05.1861,1861,Афанасий Семенович Камейко,,,Евгения Ивановна Крюк,,,Камейки,Залесье,нет,да,нет,20,1841,правосл,нет,18,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0892,,,07.05.1861,1861,Андрей нет Пилецкий,,,Ева Петровна Таболина,,,Подгорье,Смоленка,нет,да,нет,25,1836,католик,нет,20,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0893,,,21.05.1861,1861,Евхим Лукич Рудой,,,Параскевия Михайловна Бородавка,,,Волевачи,Волевачи,нет,да,нет,19,1842,правосл,нет,18,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0894,,,04.06.1861,1861,Василий Иванович Шилин,,,Авдотья Антоновна нет,,,Шестиснопы,Подгорье,нет,да,нет,21,1840,правосл,нет,19,1842,католичка,нет,нет,нет,нет,нет
+SMI-B-0895,,,04.06.1861,1861,Николай Васильевич Черник,,,Авдотья Антоновна нет,,,Дукорщина,Дукорщина,нет,да,нет,28,1833,правосл,нет,19,1842,католичка,нет,нет,нет,нет,нет
+SMI-B-0896,,,04.06.1861,1861,Емельян Мартинович Камейко,,,Параскевия Фоминична Нежевец,,,Шестиснопы,Журавковичи,нет,да,нет,19,1842,правосл,нет,18,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0897,,,04.06.1861,1861,Иван Фадеевич Розум,,,Авдотья Ивановна Микульчик,,,Журавковичи,Старина,нет,да,нет,18,1843,правосл,нет,19,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0898,,,04.06.1861,1861,Филипп Моисеевич Сивчик,,,Парасья Никифоровна Юшко,,,Журавковичи,Подгорье,нет,да,нет,22,1839,католик,нет,19,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0899,,,04.06.1861,1861,Савва Викентьевич Лухверчик,,,Петронеля Федоровна Юшко,,,Шестиснопы,Шестиснопы,нет,да,нет,19,1842,правосл,нет,20,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0900,,,04.06.1861,1861,Юстин Ильич Волчок,,,Матрена Лаврентьевна Мозоль,,,Гудовичи,Гудовичи,нет,да,нет,23,1838,правосл,нет,19,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0901,,,12.06.1861,1861,Викентий Якимович Русак,,,Авдотья Осиповна Батурчик,,,Старина,Старина,нет,да,нет,26,1835,правосл,нет,18,1843,католичка,нет,нет,нет,нет,нет
+SMI-B-0902,,,12.06.1861,1861,Яков Романович Волчок,,,Марья Петровна Мануйлик,,,Заполье,Корзуны,нет,да,2 брак,31,1830,правосл,нет,22,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0903,,,12.06.1861,1861,Иван нет Еремейчик,,,Настасья Емельяновна Шатерник,,,Дукорка,Старина,нет,да,нет,19,1842,правосл,нет,19,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0904,,,12.06.1861,1861,Лука Михеевич Щетко,,,Марина Михайловна Рудая,,,Заполье,Журавковичи,нет,да,нет,21,1840,правосл,нет,20,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0905,,,12.06.1861,1861,Петр Иванович Романов,,,Авдотья Кондратовна Буцько,,,Ляды,Ляды,нет,да,нет,19,1842,правосл,нет,18,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0906,,,09.07.1861,1861,Василий нет Рабчок,,,Авдотья Константиновна Рачок,,,Корзуны,Корзуны,нет,да,нет,35,1826,правосл,нет,25,1836,правосл,нет,нет,нет,нет,нет
+SMI-B-0907,,,10.09.1861,1861,Яков Иванович Семчик,,,Луцея Титовна Щербак,,,Ляды,Ляды,нет,да,нет,20,1841,правосл,нет,18,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0908,,,17.09.1861,1861,Кирил Антонович Семчик,,,Павлина Кондратовна Буцько,,,Ляды,Ляды,нет,да,нет,19,1842,правосл,нет,18,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0909,,,24.09.1861,1861,Федор Викентьевич Волчок,,,Марья Яковлевна Курейчик,,,Ляды,Гудовичи,нет,да,нет,20,1841,правосл,нет,18,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0910,,,15.10.1861,1861,Николай Степанович Волчок,,,Луцея Федоровна Таболина,,,Верхлес,Ляды,нет,да,нет,20,1841,правосл,нет,17,1844,правосл,нет,нет,нет,нет,нет
+SMI-B-0911,,,29.10.1861,1861,Кирилл Васильевич Нежевец,,,Ева Фоминична Шатерник,,,Журавковичи,Заполье,нет,да,нет,21,1840,правосл,нет,18,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0912,,,29.10.1861,1861,Викентий Адамович Крюк,,,Макрида Андреевна Панкрат,,,Залесье,Журавковичи,нет,да,нет,22,1839,правосл,нет,20,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0913,,,29.10.1861,1861,Василий Михайлович Бурак,,,Марина Васильевна Черник,,,Дукорщина,Дукорщина,нет,да,нет,23,1838,правосл,нет,18,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0914,,,08.11.1861,1861,Андрей Григорьевич Мозоль,,,Матрона Романовна Волчок,,,Верхлес,Заполье,нет,да,нет,20,1841,католик,нет,20,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0915,,,08.11.1861,1861,Петр Иванович Бречко,,,Марья Адамовна Рабчонок,,,Журавковичи,Журавковичи,нет,да,нет,21,1840,правосл,нет,19,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0916,,,14.01.1862,1862,Алексей Викентьевич Потапчик,,,Юлия нет Зирская,,,Подгорье,Дукора,нет,да,нет,25,1837,правосл,нет,20,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0917,,,21.01.1862,1862,Исак Федорович Кашутчик,,,Софья Кузьминична Янковец,,,Грива,Грива,нет,да,нет,21,1841,правосл,нет,19,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0918,,,21.01.1862,1862,Савва Николаевич Лизура,,,Марья Станиславовна Волчок,,,Гудовичи,Верхлес,нет,да,нет,19,1843,правосл,нет,18,1844,правосл,нет,нет,нет,нет,нет
+SMI-B-0919,,,28.01.1862,1862,Григорий Матвеевич Козловский,,,Евгения Васильевна Боровская,,,Лебединец,Лебединец,нет,да,нет,40,1822,правосл,нет,34,1828,правосл,нет,нет,нет,нет,нет
+SMI-B-0920,,,29.04.1862,1862,Михаил Викентьевич Шелепин,,,Анна Юлиановна Антипович,,,нет,нет,нет,да,нет,23,1839,правосл,нет,18,1844,правосл,нет,нет,нет,нет,нет
+SMI-B-0921,,,29.04.1862,1862,Евдоким Андреевич Губарь,,,Анна Ивановна Юркевич,,,Грива,Ляды,нет,да,3 брак,45,1817,правосл,нет,40,1822,католичка,нет,нет,нет,нет,нет
+SMI-B-0922,,,29.04.1862,1862,Кузьма Мартинович Голубец,,,София Ивановна Сосновская,,,Волевачи,Волевачи,нет,да,нет,27,1835,правосл,нет,26,1836,правосл,нет,нет,нет,нет,нет
+SMI-B-0923,,,24.05.1862,1862,Семен Павлович Лухверчик,,,Ева Григорьевна Бурдак,,,Корзуны,Корзуны,нет,да,нет,24,1838,правосл,нет,22,1840,правосл,нет,нет,нет,нет,нет
+SMI-B-0924,,,24.05.1862,1862,Самуил Яковлевич Волчок,,,Елизавета Фоминична Волчок,,,Заполье,Заполье,нет,да,нет,20,1842,правосл,нет,19,1843,католичка,нет,нет,нет,нет,нет
+SMI-B-0925,,,28.05.1862,1862,Василий Иванович Андрейчик,,,Татьяна Даниловна Юшко,,,Дукорщина,Шестиснопы,нет,да,нет,19,1843,правосл,нет,18,1844,правосл,нет,нет,нет,нет,нет
+SMI-B-0926,,,28.05.1862,1862,Демьян Леонович Гнедчик,,,Грипина Петровна Щербак,,,Слободка,Ляды,нет,да,нет,22,1840,правосл,нет,21,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0927,,,28.05.1862,1862,Никита Петрович Потапчик,,,Марья Доминиковна Нежевец,,,Подгорье,Журавковичи,нет,да,нет,27,1835,правосл,нет,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0928,,,28.05.1862,1862,Феодосий Харитонович Корзун,,,Матруна нет Щетко,,,нет,Смиловичи,нет,да,нет,45,1817,правосл,2 брак,40?,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-0929,,,28.05.1862,1862,Семен Леонович Божок,,,Луцея нет Гулакович?,,,Шестиснопы,Снежки,нет,да,нет,22,1840,правосл,нет,19,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0930,,,22.07.1862,1862,Иосафат Петрович Пршигодский?,,,Зеновия нет Слигович?,,,Дворец,нет,нет,да,2 брак,50,1812,католик,2 брак,45,1817,правосл,нет,нет,нет,нет,нет
+SMI-B-0931,,,14.10.1862,1862,Викентий Иванович Дорофейчик,,,Екатерина Михайловна Божок,,,Ляды,Ляды,нет,да,нет,20,1842,правосл,нет,19,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0932,,,14.10.1862,1862,Осип Емельянович Агейчик,,,Матрона нет Мякота?,,,Смиловичи,Волевачи,нет,да,нет,23,1839,католик,2 брак,35,1827,правосл,нет,нет,нет,нет,нет
+SMI-B-0933,,,20.05.1863,1863,Михаил Фомич Волчок,,,Матрона Герасимовна Гончарик,,,Заполье,Журавковичи,нет,да,нет,20,1843,католик,нет,18,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-0934,,,20.05.1863,1863,Николай Антонович Агейчик,,,Ксения Францевна Пикулик,,,Слободка,Смоленка,нет,да,нет,21,1842,правосл,нет,19,1844,правосл,нет,нет,нет,нет,нет
+SMI-B-0935,,,20.05.1863,1863,Антон Иванович Каленик,,,Марья Адамовна Пилецкая,,,Журавковичи,Подгорье,нет,да,нет,20,1843,правосл,нет,18,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-0936,,,20.05.1863,1863,Хрисонор Яковлевич Пилецкий,,,Татьяна Даниловна Юшко,,,Подгорье,Шестиснопы,нет,да,нет,22,1841,правосл,нет,21,1842,правосл,нет,нет,нет,нет,нет
+SMI-B-0937,,,20.05.1863,1863,Тарас Фомич Нежевец,,,Ксения Михайловна Юшко,,,Журавковичи,Корзуны,нет,да,нет,20,1843,правосл,нет,19,1844,правосл,нет,нет,нет,нет,нет
+SMI-B-0938,,,20.05.1863,1863,Антон Васильевич Нежевец,,,Анисия Лавреновна Мозоль,,,Журавковичи,Гудовичи,нет,да,нет,21,1842,католик,нет,18,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-0939,,,20.05.1863,1863,Иван Иванович Корзун,,,Магдалена Петровна Мозоль,,,Корзуны,Гудовичи,нет,да,нет,23,1840,католик,нет,17,1846,правосл,нет,нет,нет,нет,нет
+SMI-B-0940,,,20.05.1863,1863,Михаил Иванович Блецько,,,Агафья Ильинична Лухверчик,,,Корзуны,Корзуны,нет,да,нет,22,1841,католик,нет,19,1844,правосл,нет,нет,нет,нет,нет
+SMI-B-0941,,,20.05.1863,1863,Михаил Никифорович Рабчонок,,,Евдокия Ивановна Волчок,,,Дукорщина,Заполье,нет,да,нет,22,1841,правосл,нет,20,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0942,,,21.05.1863,1863,Филип Иванович Андрейчик,,,Елена Ивановна Волчок,,,Дукорщина,Заполье,нет,да,нет,21,1842,правосл,нет,18,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-0943,,,21.05.1863,1863,Фома Николаевич Каленик,,,Ефросинья Наумовна Шатерник,,,Заполье,Смиловичи,нет,да,нет,22,1841,правосл,2 брак,35,1828,католичка,нет,нет,нет,нет,нет
+SMI-B-0944,,,21.05.1863,1863,Иван Леонович Занько,,,Матрона Фоминична Голубец,,,Волевачи,Волевачи,нет,да,2 брак,30,1833,правосл,2 брак,32,1831,правосл,нет,нет,нет,нет,нет
+SMI-B-0945,,,20.10.1863,1863,Константин Иеронимович Тарасевич,,,Станислава нет Рак,,,Смиловичи,Смиловичи,нет,да,нет,20,1843,правосл,нет,25,1838,католичка,нет,нет,нет,нет,нет
+SMI-B-0946,,,20.10.1863,1863,Роман Федорович Катющик,,,Анна Станиславовна Шабуня,,,Грива,Грива,нет,да,нет,22,1841,правосл,нет,19,1844,католичка,нет,нет,нет,нет,нет
+SMI-B-0947,,,27.10.1863,1863,Антон Иванович Рабчонок,,,Евдокия Федоровна Нежевец,,,Журавковичи,Журавковичи,нет,да,нет,23,1840,правосл,нет,19,1844,правосл,нет,нет,нет,нет,нет
+SMI-B-0948,,,27.10.1863,1863,Степан Иванович Волчок,,,Ева Степановна Нежевец,,,Заполье,Журавковичи,нет,да,нет,20,1843,правосл,нет,19,1844,правосл,нет,нет,нет,нет,нет
+SMI-B-0949,,,19.01.1864,1864,Никита Емельянович Савин,,,Марина Семеновна Козяковская,,,Залесье,Ляды,нет,да,2 брак,40,1824,правосл,2 брак,35,1829,правосл,нет,нет,нет,нет,нет
+SMI-B-0950,,,19.01.1864,1864,Филип Михайлович Таболин,,,Евдокия Станиславовна Лухверчик,,,Верхлес,Гудовичи,нет,да,нет,20,1844,присоединившийся,нет,19,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-0951,,,19.01.1864,1864,Михаил Фомич Таболин,,,Фёкла нет Мозоль,,,Ляды,Ляды,нет,да,нет,21,1843,правосл,нет,18,1846,правосл,нет,нет,нет,нет,нет
+SMI-B-0952,,,26.01.1864,1864,Прохор Фомич Крюк,,,Стефанида Ильинична Шишкова,,,Слободка,Ляды,нет,да,нет,20,1844,правосл,нет,18,1846,правосл,нет,нет,нет,нет,нет
+SMI-B-0953,,,26.01.1864,1864,Михаил Мартинович Калита,,,Парасковия Фоминична Петух,,,Грива,Ляды,нет,да,нет,22,1842,правосл,нет,19,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-0954,,,26.01.1864,1864,Митрофан Ильич Толстик?,,,Марина Казимировна Голубович,,,Смиловичи,Смиловичи,нет,да,нет,20,1844,правосл,нет,20,1844,католичка,нет,нет,нет,нет,нет
+SMI-B-0955,,,26.01.1864,1864,Степан Васильевич Волчок,,,Анна Фадеевна Розум,,,Заполье,Журавковичи,нет,да,нет,23,1841,католик,нет,20,1844,правосл,нет,нет,нет,нет,нет
+SMI-B-0956,,,16.02.1864,1864,Никита Станиславович Лухверчик,,,Христина Григорьевна Мочуло,,,Гудовичи,Ляды,нет,да,нет,21,1843,правосл,нет,18,1846,правосл,нет,нет,нет,нет,нет
+SMI-B-0957,,,16.02.1864,1864,Казимир Андреевич Козырь,,,София Николаевна Волчок,,,Ляды,Ляды,нет,да,нет,40,1824,католик,нет,27,1837,правосл,нет,нет,нет,нет,нет
+SMI-B-0958,,,23.02.1864,1864,Викентий Никитович Лухверчик,,,Парасья Кузьминична Губарь,,,Шестиснопы,Грива,нет,да,2 брак,40,1824,правосл,2 брак,30,1834,правосл,нет,нет,нет,нет,нет
+SMI-B-0959,,,23.02.1864,1864,Илья Емельянович нет,,,Лукерья Карповна Каленик,,,Гудовичи,Заполье,нет,да,нет,30,1834,правосл,нет,25,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0960,,,23.02.1864,1864,Супрон Максимович Титов,,,Екатерина Филиповна Щербак,,,Ляды,Гудовичи,нет,да,нет,25,1839,правосл,нет,20,1844,католичка,нет,нет,нет,нет,нет
+SMI-B-0961,,,23.02.1864,1864,Илья Осипович Батурчик,,,Анна Давидовна нет,,,Старина,Смиловичи,нет,да,нет,20,1844,католик,нет,20,1844,правосл,нет,нет,нет,нет,нет
+SMI-B-0962,,,10.05.1864,1864,Леонтий Михайлович Бородавко,,,Елена Венедиктовна Писукова?,,,Волевачи,Красносеки? Вилейск.у.,нет,да,нет,19,1845,правосл,нет,25,1839,присоединившаяся,нет,нет,нет,нет,нет
+SMI-B-0963,,,10.05.1864,1864,Семен Григорьевич Волчок,,,Елена Даниловна Гнедчик,,,Ляды,Грива,нет,да,нет,19,1845,правосл,нет,19,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-0964,,,17.05.1864,1864,Иван Осипович Андрейчик,,,Мария Яковлевна Волчок,,,Дукорщина,Заполье,нет,да,нет,20,1844,католик,нет,18,1846,правосл,нет,нет,нет,нет,нет
+SMI-B-0965,,,17.05.1864,1864,Никифор Алексеевич Сосновский,,,Анна Кондратовна Бузко,,,Снежки,Ляды,нет,да,нет,19,1845,правосл,нет,17,1847,правосл,нет,нет,нет,нет,нет
+SMI-B-0966,,,24.05.1864,1864,Иван Антонович Божок,,,Евхимия Иосифовна Пикулик,,,Подгорье,Смоленка,нет,да,2 брак,30,1834,правосл,нет,25,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0967,,,31.05.1864,1864,Степан Казимирович Острейко,,,Агафья Михайловна Камейко,,,Убель,Камейки,нет,да,нет,19,1845,присоединившийся,нет,17,1847,правосл,нет,нет,нет,нет,нет
+SMI-B-0968,,,31.05.1864,1864,Григорий Михайлович Маруга?,,,Елена Федоровна Шатерник,,,Турец,Старина,нет,да,нет,20,1844,правосл,нет,19,1845,католичка,нет,нет,нет,нет,нет
+SMI-B-0969,,,07.06.1864,1864,Иван Петрович Шидловский,,,Анна Адамовна Монюшко,,,Корзуны,Корзуны,нет,да,нет,21,1843,католик,нет,18,1846,правосл,нет,нет,нет,нет,нет
+SMI-B-0970,,,08.06.1864,1864,Степан Михеевич Щетко,,,Параскевия Ивановна Сосновская,,,Заполье,Заполье,нет,да,нет,20,1844,правосл,нет,20,1844,католичка,нет,нет,нет,нет,нет
+SMI-B-0971,,,08.06.1864,1864,Тит Иванович Кашутчик,,,Фёкла Антоновна Шендюк,,,Шестиснопы,Подгорье,нет,да,нет,22,1842,правосл,нет,18,1846,католичка,нет,нет,нет,нет,нет
+SMI-B-0972,,,08.06.1864,1864,Прокоп Станиславович Рабчонок,,,Екатерина Николаевна Шатерник,,,Заболотье,Старина,нет,да,нет,20,1844,правосл,нет,18,1846,католичка,нет,нет,нет,нет,нет
+SMI-B-0973,,,08.06.1864,1864,Казимир Евсеевич Гутник,,,Лукерья Адамовна Крюк,,,Камейки,Залесье,нет,да,2 брак,32,1832,правосл,нет,25,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0974,,,08.06.1864,1864,Матвей Данилович Губарь,,,Марья Мартиновна Калита,,,Грива,Грива,нет,да,нет,20,1844,правосл,нет,18,1846,правосл,нет,нет,нет,нет,нет
+SMI-B-0975,,,08.06.1864,1864,Карп Наумович Куличок,,,Марья Павловна Мелещик,,,Заболотье,Дукорщина,нет,да,нет,20,1844,правосл,нет,19,1845,католичка,нет,нет,нет,нет,нет
+SMI-B-0976,,,05.07.1864,1864,Михаил нет Сосновский,,,Настасья Даниловна Мозоль,,,Гудовичи,Верхлес,нет,да,2 брак,32,1832,правосл,2 брак,30,1834,католичка,нет,нет,нет,нет,нет
+SMI-B-0977,,,19.07.1864,1864,Даниил Иванович Ерошевич,,,Юлия Павловна Томарович?,,,Ляды,Волевачи,нет,да,нет,20,1844,правосл,нет,19,1845,католичка,нет,нет,нет,нет,нет
+SMI-B-0978,,,20.09.1864,1864,Адам Семенович Пичук,,,Магдалена Андреевна Барановская,,,Волевачи,Юрьево,нет,да,нет,25,1839,правосл,нет,23,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0979,,,18.10.1864,1864,Исидор Борисович Жабка,,,Ева Мартиновна Сосновская,,,Верхлес,Снежки,нет,да,нет,30,1834,правосл,2 брак,25,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0980,,,18.10.1864,1864,Иван Иванович Голубец,,,Анна Евдокимовна Бородавка,,,Волевачи,Волевачи,нет,да,нет,23,1841,правосл,нет,24,1840,правосл,нет,нет,нет,нет,нет
+SMI-B-0981,,,22.10.1864,1864,Осип Фомич Нежевец,,,Параска Ивановна Сивчик,,,Журавковичи,Журавковичи,нет,да,нет,21,1843,правосл,нет,24,1840,правосл,нет,нет,нет,нет,нет
+SMI-B-0982,,,08.11.1864,1865,Ермолай Осипович Лухверчик,,,Татьяна Павловна Лощина,,,Корзуны,Клинок,нет,да,2 брак,45,1820,правосл,2 брак,30,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0983,,,10.01.1865,1865,Иосиф Иванович Касперович,,,Марья Фоминична Бурак,,,Ляденская юриздика,Смиловичи,нет,да,нет,27,1838,католик,нет,26,1839,правосл,нет,нет,нет,нет,нет
+SMI-B-0984,,,10.01.1865,1865,Адам Иосифович Сивчик,,,Анна Ивановна Романова,,,Журавковичи,Ляды,нет,да,нет,25,1840,правосл,2 брак,24,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-0985,,,10.01.1865,1865,Павел Михайлович Ахрамович,,,Михалина Евдокимовна Ревоцько,,,Заречье,Грива,нет,да,нет,21,1844,правосл,нет,19,1846,правосл,нет,нет,нет,нет,нет
+SMI-B-0986,,,17.01.1865,1865,Яков Иванович Семчик,,,Анна Петровна Шидловская,,,Ляды,Корзуны,нет,да,нет,20,1845,правосл,нет,19,1846,католичка,нет,нет,нет,нет,нет
+SMI-B-0987,,,17.01.1865,1865,Константин Андреевич Камейко,,,Марья нет Бородавко,,,Камейки,Волевачи,нет,да,нет,25,1840,правосл,нет,20,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-0988,,,31.01.1865,1865,Кузьма Николаевич Гнедчик,,,Дарья Адамовна Гнедчик,,,Слободка,Грива,нет,да,нет,21,1844,правосл,нет,20,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-0989,,,18.05.1865,1865,Андрей Егорович Шерингин?,,,Агафья Юлиановна Антипович,,,Малоосиновка Перм.губ,нет,нет,да,нет,27,1838,правосл,нет,17,1848,правосл,нет,нет,нет,нет,нет
+SMI-B-0990,,,18.05.1865,1865,Семен Фомич Пилецкий,,,Авдотья Михайловна Маковская,,,Подгорье,Смоленка,нет,да,2 брак,30,1835,правосл,нет,20,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-0991,,,23.05.1865,1865,Тимофей Иванович Волчок,,,Ирина Федоровна Волчок,,,Заполье,Корзуны,нет,да,нет,21,1844,правосл,нет,22,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-0992,,,23.05.1865,1865,Михаил Станиславович Волчок,,,Анна Ефимовна Русак,,,Заполье,Старина,нет,да,нет,19,1846,правосл,нет,20,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-0993,,,23.05.1865,1865,Андрей Лукашевич Волчок,,,Анна Антоновна Ксеневич,,,Ляды,Писемка? Ур.,нет,да,2 брак,22,1843,правосл,нет,20,1845,католичка,нет,нет,нет,нет,нет
+SMI-B-0994,,,23.05.1865,1865,Андрей Фомич Толкач,,,Анна Ивановна Лизурчик,,,Дукорщина,Заполье,нет,да,нет,21,1844,правосл,нет,20,1845,католичка,нет,нет,нет,нет,нет
+SMI-B-0995,,,23.05.1865,1865,Петр Яковлевич Таболин,,,Агафья Кузьминична Ситник,,,Смоленка,Дукорщина,нет,да,нет,21,1844,католик,нет,20,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-0996,,,23.05.1865,1865,Василий Макарович Шидловский,,,Филина Васильевна Черник,,,Корзуны,Дукорщина,нет,да,нет,25,1840,католик,нет,20,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-0997,,,24.05.1865,1865,Викентий Матвеевич Ковалевский,,,Ева нет Кушнерская,,,Дричин,Ляденская юриздика,нет,да,нет,37,1828,правосл,2 брак,30,1835,правосл,нет,нет,нет,нет,нет
+SMI-B-0998,,,24.05.1865,1865,Петр Михайлович Волчок,,,Меланья Григорьевна Сахончик,,,Верхлес,Журавковичи,нет,да,нет,20,1845,правосл,нет,20,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-0999,,,24.05.1865,1865,Яким Игнатович Волчок,,,София Даниловна Юшко,,,Шестиснопы,Шестиснопы,нет,да,нет,22,1843,правосл,нет,20,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-1000,,,24.05.1865,1865,Дмитрий Ефимович Сосновский,,,Ева Осиповна Волчок,,,Гудовичи,Заполье,нет,да,2 брак,31,1834,правосл,нет,22,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-1001,,,24.05.1865,1865,Карл Станиславович Писаревич,,,Юстина Анисимовна Кашутчик,,,Минск,Шестиснопы,нет,да,нет,28,1837,правосл,нет,25,1840,правосл,нет,нет,нет,нет,нет
+SMI-B-1002,,,24.05.1865,1865,Викентий Данилович Молчан,,,Анна Никифоровна Божок,,,Ляды,Журавковичи,нет,да,2 брак,32,1833,правосл,нет,21,1844,правосл,нет,нет,нет,нет,нет
+SMI-B-1003,,,24.05.1865,1865,Никифор Александрович Калита,,,Йозефа Михайловна Журавская,,,нет,Слоним Грод.губ.,нет,да,нет,27,1838,правосл,нет,18,1847,католичка,нет,нет,нет,нет,нет
+SMI-B-1004,,,04.07.1865,1865,Василий Михайлович Рабчонок,,,Настасья Михайловна Шатерник,,,Корзуны,Старина,нет,да,нет,22,1843,правосл,нет,22,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-1005,,,04.07.1865,1865,Алексей Иванович Волчок,,,Федора Васильевна Каленик,,,Заполье,Заполье,нет,да,нет,20,1845,католик,нет,18,1847,правосл,нет,нет,нет,нет,нет
+SMI-B-1006,,,04.07.1865,1865,Федор Ефимов Грачов,,,Меланья Михайловна Рудакова,,,нет,Журавковичи,нет,да,нет,34,1831,правосл,нет,24,1841,правосл,нет,нет,нет,нет,нет
+SMI-B-1007,,,04.07.1865,1865,Николай Лукашевич Волчок,,,Авдотья Лавреновна Щербак,,,Ляды,Верхлес,нет,да,2 брак,40,1825,правосл,2 брак,нет,нет,правосл,нет,нет,нет,нет,нет
+SMI-B-1008,,,06.07.1865,1865,Яков Емельянович Богданов,,,Евдокия Алексеевна Викова?,,,нет,Греск Слуц.у.,нет,да,2 брак,42,1823,правосл,2 брак,38,1827,правосл,нет,нет,нет,нет,нет
+SMI-B-1009,,,06.07.1865,1865,Степан Ефимович нет,,,Ирина Яковлевна Голубец,,,нет,Шестиснопы,нет,да,нет,41,1824,правосл,нет,22,1843,правосл,нет,нет,нет,нет,нет
+SMI-B-1010,,,11.07.1865,1865,Станислав нет Малиновский,,,Францишка нет Станкевич,,,Перевоз,Волевачи,нет,да,нет,25,1840,католик,нет,20,1845,правосл,нет,нет,нет,нет,нет
+SMI-B-1011,,,06.10.1865,1865,Александр Викентьевич Борткевич,,,Мария Фоминична Бурак,,,Минск,Смиловичи,нет,да,нет,21,1844,католик,нет,19,1846,правосл,нет,нет,нет,нет,нет
+SMI-B-1012,,,10.10.1865,1865,Иван Семенович Каленик,,,Мария Викентьевна Блецько,,,Заполье,Корзуны,нет,да,нет,19,1846,правосл,нет,18,1847,католичка,нет,нет,нет,нет,нет

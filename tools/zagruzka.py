@@ -86,6 +86,7 @@ def vnesti(a):
             if getattr(a, k): cmd += ['--' + k, getattr(a, k)]
         for x in a.map: cmd += ['--map', x]
         for x in a.skip: cmd += ['--skip', x]
+        for x in a.also: cmd += ['--also', x]
         if a.ai: cmd += ['--ai']
         if a.start: cmd += ['--start', str(a.start)]
         o = run(cmd).strip().split('\n'); info = json.loads(o[-1]); colmap = o[0]
@@ -115,8 +116,13 @@ def vnesti(a):
     coins = info['uniq'] // rate
     today = datetime.date.today().isoformat()
     why = f"{info['what']} ({'ИИ' if a.ai else 'вручную'}): {info['uniq']} уникальных строк, 1 за {rate}"
+    # индекс прислали несколько человек (--also "Имя|uid|f"): гроши и «Строк» поровну, остаток — первым по порядку
+    who = [(a.sender, a.uid)] + [tuple((x.split('|') + [''])[:2]) for x in a.also]
+    k = len(who); part = lambda tot, i: tot // k + (1 if i < tot % k else 0)
+    why_k = why + (f"; прислали вдвоём, поровну" if k == 2 else f"; прислали {k}, поровну" if k > 2 else '')
+    ops = [[today, uid.strip(), nm.strip(), part(coins, i), why_k, '', info.get('place', ''), part(info['uniq'], i)] for i, (nm, uid) in enumerate(who)]
     info.update({'coins': coins, 'rate': rate,
-                 'operacii': [today, a.uid, a.sender, coins, why, '', info.get('place', ''), info['uniq']],   # H «Строк» — для «Больше всего новых записей» (02.12.2026)
+                 'operacii': ops[0] if k == 1 else ops,   # H «Строк» — для «Больше всего новых записей» (02.12.2026); при нескольких — список строк
                  'dedich': [x for x in dedich if x],
                  'vesti': [today, 'land', a.uid, ','.join(x for x in dedich if x), '', '', '', ''] if [x for x in dedich if x] else None})
     jp = os.path.join(a.out, info['key'] + '.json')
@@ -124,7 +130,7 @@ def vnesti(a):
     print(f"{info['key']}: {info['rows']} строк ({info['uniq']} уникальных) → {coins} грошей (1 за {rate})")
     if colmap: print(colmap)
     g = info['google']
-    print('Google: ' + (f"дописать в таблицу {g['sheet']} листы " + ', '.join(f"{t['sheet']} +{t['rows']} (с {t['first_id']}{', новый лист' if t['newSheet'] else ''})" for t in g['tabs']) if g['mode'] == 'append'
+    print('Google: ' + (f"дописать в таблицу {g['sheet']} листы " + ', '.join(f"{t['sheet']} +{t['rows']} (с {t['first_id']}{', новый лист' if t['newSheet'] else ''}{', в заголовок дописать: ' + ' | '.join(t['newCols']) if t.get('newCols') else ''})" for t in g['tabs']) if g['mode'] == 'append'
                         else f"новая таблица «{g['title']}» в папку {' / '.join(g['folder']) or 'губернии'}") + f" — файл {g['xlsx']}")
     if info['dedich']: print('дедичество (если места свободны): ' + ', '.join(info['dedich']))
     print('строки для «Операций» и «Вестей»: ' + jp)
@@ -172,6 +178,7 @@ def main():
     v.add_argument('--cfg', default=''); v.add_argument('--mesto', default=''); v.add_argument('--as', dest='as_', default='')
     v.add_argument('--delo', default=''); v.add_argument('--link', default=''); v.add_argument('--list', default='')
     v.add_argument('--map', action='append', default=[]); v.add_argument('--skip', action='append', default=[]); v.add_argument('--start', type=int, default=0)
+    v.add_argument('--also', action='append', default=[], help='ещё отправитель «Имя|uid|f»: гроши и «Строк» делятся поровну')
     v.add_argument('--out', default='/tmp/zagruzka')
     t = sp.add_parser('tablica'); t.add_argument('key'); t.add_argument('id')
     sp.add_parser('vypusk')

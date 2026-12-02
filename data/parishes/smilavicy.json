@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/smilavicy-panorama.webp",
  "description": {
-  "ru": "Униатская церковь Успения Богородицы в местечке Смиловичи — одна из двух церквей местечка (вторая — Юрьевская). Индекс — ручная работа другого исследователя, перенесённая без сверки со сканами: крещения 1725–1797 годов, браки и погребения за отдельные годы. Приход вели Василий Царикович, Шафаловичи и Билиновичи. В приход входили местечко с предместьями Бережок и Соколовщина, Корзуны, Валевачи, Драчково, Грива и Журавковичи.",
-  "be": "Уніяцкая царква Успення Багародзіцы ў мястэчку Смілавічы — адна з дзвюх цэркваў мястэчка (другая — Юр'еўская). Індэкс — ручная праца іншага даследчыка, перанесеная без звярэння са сканамі: хрышчэнні 1725–1797 гадоў, шлюбы і пахаванні за асобныя гады. Парафію вялі Васіль Царыковіч, Шафаловічы і Біліновічы. У парафію ўваходзілі мястэчка з прадмесцямі Беражок і Сакалоўшчына, Карзуны, Валевачы, Драчкава, Грыва і Жураўковічы.",
-  "en": "The Uniate Church of the Assumption of the Theotokos in the small town of Smiłavičy — one of the town's two churches (the other being St George's). The index is the manual work of another researcher, transferred without checking against the scans: baptisms for 1725–1797, with marriages and burials for some years only. The parish was run by Bazyli Carykowicz, the Szafałowicz family and the Bilinowicz family. It covered the town with its suburbs of Bieražok and Sakałoŭščyna, Karzuny, Valevačy, Dračkava, Hryva and Žuraŭkovičy."
+  "ru": "Униатская церковь Успения Богородицы в местечке Смиловичи — одна из двух церквей местечка (вторая — Юрьевская). Записи 1725–1797 годов — ручная работа другого исследователя, перенесённая без сверки со сканами: крещения, браки и погребения за отдельные годы. Метрики 1796–1865 годов (крещения и браки 1796–1865, погребения 1798–1850) проиндексировали вручную Ирина и Игорь. Приход вели Василий Царикович, Шафаловичи и Билиновичи. В приход входили местечко с предместьями Бережок и Соколовщина, Корзуны, Валевачи, Драчково, Грива и Журавковичи.",
+  "be": "Уніяцкая царква Успення Багародзіцы ў мястэчку Смілавічы — адна з дзвюх цэркваў мястэчка (другая — Юр'еўская). Запісы 1725–1797 гадоў — ручная праца іншага даследчыка, перанесеная без звярэння са сканамі: хрышчэнні, шлюбы і пахаванні за асобныя гады. Метрыкі 1796–1865 гадоў (хрышчэнні і шлюбы 1796–1865, пахаванні 1798–1850) праіндэксавалі ўручную Ірына і Ігар. Парафію вялі Васіль Царыковіч, Шафаловічы і Біліновічы. У парафію ўваходзілі мястэчка з прадмесцямі Беражок і Сакалоўшчына, Карзуны, Валевачы, Драчкава, Грыва і Жураўковічы.",
+  "en": "The Uniate Church of the Assumption of the Theotokos in the small town of Smiłavičy — one of the town's two churches (the other being St George's). Records for 1725–1797 are the manual work of another researcher, transferred without checking against the scans: baptisms, with marriages and burials for some years only. The registers for 1796–1865 (baptisms and marriages 1796–1865, burials 1798–1850) were indexed by hand by Irina and Igor. The parish was run by Bazyli Carykowicz, the Szafałowicz family and the Bilinowicz family. It covered the town with its suburbs of Bieražok and Sakałoŭščyna, Karzuny, Valevačy, Dračkava, Hryva and Žuraŭkovičy."
  },
  "records": {
   "kreshchenija": "data/parishes/smilavicy/kreshchenija.csv",
@@ -25,12 +25,12 @@
  "downloads": [
   {
    "label": "Для ИИ (.txt)",
-   "href": "downloads/smilavicy-1725-1797-dlya-ii.txt",
+   "href": "downloads/smilavicy-1725-1865-dlya-ii.txt",
    "primary": true
   },
   {
    "label": "Excel",
-   "href": "downloads/smilavicy-1725-1797.xlsx"
+   "href": "downloads/smilavicy-1725-1865.xlsx"
   },
   {
    "label": "CSV: крещения",
@@ -46,9 +46,9 @@
   }
  ],
  "chartNote": {
-  "ru": "браки и погребения — только за отдельные годы",
-  "be": "шлюбы і пахаванні — толькі за асобныя гады",
-  "en": "marriages and burials for some years only"
+  "ru": "до 1796 года браки и погребения — только за отдельные годы",
+  "be": "да 1796 года шлюбы і пахаванні — толькі за асобныя гады",
+  "en": "before 1796, marriages and burials for some years only"
  },
  "finds": [
   {
@@ -196,8 +196,41 @@
    "years": "1789–1797",
    "records": "крещения 358, браки 15, погребения 191",
    "link": ""
+  },
+  {
+   "code": "(шифр не установлен)",
+   "doc": "Смиловичская Успенская церковь: метрические книги — крещения 1796–1865, браки 1796–1865, погребения 1798–1850. Индекс — ручная работа Ирины и Игоря.",
+   "years": "1796–1865",
+   "records": "крещения 2415, браки 926, погребения 1498",
+   "link": ""
   }
  ],
  "alt": "Смиловичи Смілавічы Smiłowicze Smilavičy Smilovichi Успенская Смиловичи Смілавічы Smiłowicze Smiłavičy Smilovichi Успенская",
- "sheet": "1dAvWQHV_bKmqffMvY5rKBVAoYNLv6SN2bYGyng3_uok"
+ "sheet": "1dAvWQHV_bKmqffMvY5rKBVAoYNLv6SN2bYGyng3_uok",
+ "senders": [
+  {
+   "name": "Ирина",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1796–1865",
+    "be": "метрычныя кнігі 1796–1865",
+    "en": "metric books, 1796–1865"
+   },
+   "uid": "Qq1TUy9QUBd9dQ3bhSBnqgImdw42",
+   "n": 4839
+  },
+  {
+   "name": "Игорь",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1796–1865",
+    "be": "метрычныя кнігі 1796–1865",
+    "en": "metric books, 1796–1865"
+   },
+   "uid": "JoixMuY2YmaSOXLx38cTQFMrUq63",
+   "n": 4839
+  }
+ ]
 }

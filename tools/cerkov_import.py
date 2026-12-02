@@ -5,6 +5,10 @@
 Записи — как в файле отправителя: ничего не переводим и не исправляем, только обрезаем пробелы по краям.
 Колонки файла сопоставляются с колонками запасной копии храма по названиям (синонимы ниже). Если колонка файла
 не узнана — скрипт останавливается и называет её: --map "Колонка файла=Колонка сайта" или --skip "Колонка файла".
+--map (02.12.2026): колонку файла можно назвать номером («#11=…», с 1 — если заголовки повторяются, например «Комментарий»);
+несколько колонок файла в одну колонку сайта — склеиваются через пробел в порядке файла («Имя отца», «Отчество отца»,
+«Фамилия отца» → «Отец»); «=+Новая колонка» — новая колонка в конце таблицы (у старых строк пусто; заголовок в
+Google-таблицу дописывается по подсказке zagruzka.py). Ещё отправители: --also "Имя|uid|f" (в senders храма).
 «Примечание», «Искомые фамилии» и рабочие пометки отбрасываются сами (в публичное не выводятся).
 Ручная индексация — «Проверено = да», ИИ (--ai) — пусто.
 
@@ -69,6 +73,7 @@ def main():
     ap.add_argument('--map', action='append', default=[]); ap.add_argument('--skip', action='append', default=[])
     ap.add_argument('--ai', action='store_true'); ap.add_argument('--delo', default=''); ap.add_argument('--link', default='')
     ap.add_argument('--sender', required=True); ap.add_argument('--uid', default=''); ap.add_argument('--sex', default='m')
+    ap.add_argument('--also', action='append', default=[], help='ещё отправитель: "Имя|uid|m/f" (индекс прислали вдвоём)')
     ap.add_argument('--start', type=int, default=0, help='следующий номер ID, если в Google-таблице строк больше, чем в запасной копии')
     ap.add_argument('--out', default='/tmp/zagruzka'); ap.add_argument('--dry', action='store_true')
     a = ap.parse_args()
@@ -77,6 +82,8 @@ def main():
     PJ = json.load(open(pj, encoding='utf-8'))
     if a.vid == 'prihozhane' and not a.god: sys.exit('для списка прихожан нужен --god')
     MAP = dict(x.split('=', 1) for x in a.map); SKIP = {norm(x) for x in a.skip}
+    NEWC = [v[1:] for v in MAP.values() if v.startswith('+')]   # новые колонки сайта (в конце таблицы)
+    MAP = {k: v.lstrip('+') for k, v in MAP.items()}
 
     wb = openpyxl.load_workbook(a.xlsx, data_only=True)
     sheets = [wb[a.list]] if a.list else [ws for ws in wb.worksheets if ws.max_row > 1]
@@ -100,6 +107,7 @@ def main():
             with open(path, encoding='utf-8') as f: rows = list(csv.reader(f))
             head, old = rows[0], rows[1:]
         else: head, old = next(csv.reader([dflt])), []
+        had_cols = len(head)
         grid = [list(r) for r in ws.iter_rows(values_only=True)]
         hi = next(i for i, r in enumerate(grid) if sum(1 for c in r if S(c)) >= 2)   # строка заголовков — первая заполненная
         H = [S(h) for h in grid[hi]]; body = [r + [None] * (len(H) - len(r)) for r in grid[hi + 1:]]
@@ -107,6 +115,7 @@ def main():
         m, used = {}, set()
         for j, h in enumerate(H):
             if not h: continue
+            if f'#{j + 1}' in MAP: m[j] = MAP[f'#{j + 1}']; continue
             if h in MAP: m[j] = MAP[h]; continue
             nh = norm(h)
             if nh in SKIP or any(w in nh for w in DROP) or not any(S(r[j]) for r in body): continue
@@ -121,7 +130,10 @@ def main():
             if cands: m[j] = cands[0][1]; used.add(cands[0][1])
         bad = [h for j, h in enumerate(H) if h and j not in m and norm(h) not in SKIP and not any(w in norm(h) for w in DROP) and any(S(r[j]) for r in body)]
         if bad: sys.exit(f'лист «{ws.title}»: не узнаны колонки {bad}. Колонки сайта: {head}. Дайте --map "Колонка файла=Колонка сайта" или --skip "Колонка файла"')
-        if any(t not in head for t in m.values()): sys.exit(f'в --map колонки не из таблицы сайта: {[t for t in m.values() if t not in head]}')
+        for t in m.values():
+            if t not in head and t in NEWC: head = head + [t]
+        if any(t not in head for t in m.values()): sys.exit(f'в --map колонки не из таблицы сайта: {[t for t in m.values() if t not in head]} (новая колонка — «=+Название»)')
+        old = [r + [''] * (len(head) - len(r)) for r in old]
         maplog.append(f'{ws.title}→{gsheet}: ' + '; '.join(f'{H[j]}→{t}' for j, t in m.items() if H[j] != t))
         # ID
         pfx = next((re.match(r'^(.*-)\d+$', r[0]).group(1) for r in old if r and re.match(r'^.*-\d+$', r[0] or '')), None)
@@ -137,7 +149,10 @@ def main():
         nxt = max(nxt, a.start or 0)
         new = []
         for r in body:
-            vals = {t: S(r[j]) for j, t in m.items()}
+            vals = {}
+            for j, t in m.items():   # несколько колонок файла в одну — через пробел
+                v = S(r[j])
+                if v: vals[t] = (vals[t] + ' ' + v) if vals.get(t) else v
             if sum(1 for v in vals.values() if v) < 2: continue
             uniq.add((rz,) + tuple(S(c) for c in r if S(c)))
             if 'Год' in head and not vals.get('Год'):
@@ -146,7 +161,7 @@ def main():
             if 'Проверено' in head: vals['Проверено'] = '' if a.ai else 'да'
             new.append([vals.get(t, '') for t in head])
         if not new: continue
-        d = done.setdefault(fname, {'head': head, 'old': old, 'new': [], 'gsheet': gsheet, 'rz': rz, 'path': path})
+        d = done.setdefault(fname, {'head': head, 'old': old, 'new': [], 'gsheet': gsheet, 'rz': rz, 'path': path, 'had_cols': had_cols})
         d['new'] += new
     if not done: sys.exit('в файле не найдено записей')
 
@@ -206,8 +221,10 @@ def main():
             pl['lists'] = [L['year'] for L in lists]
             pl['listStats'] = {'year': a.god, 'people': len(rows), 'hh': sum(len(c['hh']) for c in cnt.values()), 'places': len(cnt)}
             years.add(a.god)
-        if years and not pl.get('years'):
-            ys = sorted(years); pl['years'] = ys[0] if len(ys) == 1 else f'{ys[0]}–{ys[-1]}'
+        if years:   # годы храма — весь охват (прежние «1725–1797» расширяются новыми книгами)
+            import re as _re
+            ys = sorted(years | set(_re.findall(r'\d{4}', str(pl.get('years', '')))))
+            pl['years'] = ys[0] if len(ys) == 1 else f'{ys[0]}–{ys[-1]}'
         json.dump(PL, open(P('data/places.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         recs = {'kreshchenija': 'крещения', 'braki': 'браки', 'pogrebenija': 'погребения', 'obyski': 'брачные обыски', 'prihozhane': 'прихожане'}
         ny = sorted({r[d['head'].index('Год')] for d in done.values() if 'Год' in d['head'] for r in d['new'] if r[d['head'].index('Год')]} | ({a.god} if a.god else set()))
@@ -220,11 +237,17 @@ def main():
         snd = {'name': a.sender, 'sex': a.sex, 'sec': 'lists' if a.vid == 'prihozhane' else 'records', 'what': {'ru': what_ru, 'be': what_be, 'en': what_en}}
         if a.uid: snd['uid'] = a.uid
         PJ.setdefault('senders', []).append(snd)
+        for x in a.also:   # индекс прислали вдвоём (и больше)
+            nm, uid, sx = (x.split('|') + ['', ''])[:3]
+            o = dict(snd, name=nm.strip(), sex=(sx.strip() or 'm')); o.pop('uid', None)
+            if uid.strip(): o['uid'] = uid.strip()
+            PJ['senders'].append(o)
         open(pj, 'w', encoding='utf-8').write(json.dumps(PJ, ensure_ascii=False, indent=1) + '\n')
     n = sum(len(d['new']) for d in done.values())
     print('колонки: ' + ' | '.join(maplog) + (f' | пропущены листы: {skipped_sheets}' if skipped_sheets else ''))
     print(json.dumps({'key': a.prihod, 'kind': 'parish', 'rows': n, 'uniq': len(uniq), 'place': 'p:' + a.prihod, 'sheet': PJ.get('sheet', ''),
-                      'xlsx': xp, 'append': [{'sheet': d['gsheet'], 'rows': len(d['new']), 'first_id': d['new'][0][0], 'had': len(d['old']), 'newSheet': not d['old']} for d in done.values()],
+                      'xlsx': xp, 'append': [{'sheet': d['gsheet'], 'rows': len(d['new']), 'first_id': d['new'][0][0], 'had': len(d['old']), 'newSheet': not d['old'],
+                                 'newCols': d['head'][d['had_cols']:] if d['old'] else []} for d in done.values()],
                       'what': what_ru if not a.dry else a.vid}, ensure_ascii=False))
 
 

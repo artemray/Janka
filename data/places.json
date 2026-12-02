@@ -904,11 +904,11 @@
   "lat": 53.752,
   "lng": 28.009,
   "coverage": 1,
-  "years": "1725–1797",
+  "years": "1725–1865",
   "stats": {
-   "b": 1373,
-   "m": 86,
-   "d": 191
+   "b": 3788,
+   "m": 1012,
+   "d": 1689
   },
   "icon": "img/smilavicy-icon.webp",
   "page": true,
