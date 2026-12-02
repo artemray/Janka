@@ -42,8 +42,11 @@ def latBe(s):   # как latBe в assets/js/common.js
 osm = {}
 for o in csv.DictReader(open(P('data/spravochnik/osm-mesta.tsv'), encoding='utf-8'), delimiter='\t'): osm[o['osm_id']] = o
 U = json.load(open(P('data/spravochnik/uezdy.json'), encoding='utf-8'))
-VOL = json.load(open(P('data/spravochnik/volosti.json'), encoding='utf-8'))[C['volost']]
-uz = U[VOL['uezd']]
+VOLS = json.load(open(P('data/spravochnik/volosti.json'), encoding='utf-8'))
+GUB = {'vilejski': ('Виленская губерния', 'Віленская губерня', 'Vilna governorate'), 'dzisnienski': ('Виленская губерния', 'Віленская губерня', 'Vilna governorate')}
+def reg_of(p):   # волость места: своя (p['volost']) или общая документа
+    w = VOLS[p.get('volost', C['volost'])]; u = U[w['uezd']]; g = GUB.get(w['uezd'], ('', '', ''))
+    return {l: ', '.join(x for x in [w[l], u[l], g[i]] if x) for i, l in enumerate(('ru', 'be', 'en'))}
 def place_of(src):
     s = (src or '').strip()
     for p in C['places']:
@@ -129,7 +132,6 @@ open(P('downloads', f'{KEY}-dlya-ii.txt'), 'w', encoding='utf-8').write(
 # --- места: villages.json и data/villages/<id>.json
 VP = P('data/villages.json'); V = json.load(open(VP, encoding='utf-8')); have = {v['id']: i for i, v in enumerate(V)}
 KIND = {'village': {'ru': 'деревня', 'be': 'вёска', 'en': 'village'}, 'town': {'ru': 'местечко', 'be': 'мястэчка', 'en': 'small town'}}
-REG = {'ru': f"{VOL['ru']}, {uz['ru']}, Виленская губерния", 'be': f"{VOL['be']}, {uz['be']}, Віленская губерня", 'en': f"{VOL['en']}, {uz['en']}, Vilna governorate"}
 sibs = list(places_used)
 for pid, p in places_used.items():
     o = osm.get(p.get('osm', ''))
@@ -139,7 +141,7 @@ for pid, p in places_used.items():
     rs = [x for x in out if x['Населённый пункт'] == p['ru']]
     rev = {'key': DK, 'year': YEAR, 'kind': 'rev', 'state': 'indexed', 'n': len(rs), 'households': len({x['Двор'] for x in rs if x['Двор']}),
            'm': sum(1 for x in rs if x['Пол'] == 'М'), 'f': sum(1 for x in rs if x['Пол'] == 'Ж')}
-    region = dict(REG) if not p.get('noVolost') else {'ru': f"{uz['ru']}, Виленская губерния (в сказке — имение Сутоки)", 'be': f"{uz['be']}, Віленская губерня (у казцы — маёнтак Сутокі)", 'en': f"{uz['en']}, Vilna governorate (estate of Sutoki in the list)"}
+    region = reg_of(p)
     e = {'id': pid, 'name': name, 'kind': KIND[p.get('kind', 'village')], 'lat': lat, 'lng': lng, 'parish': None, 'revisions': [rev], 'page': True, 'alt': alt, 'region': region}
     if p.get('now'): e['nameNow'] = {'ru': p['now'][0], 'be': p['now'][1], 'en': latBe(p['now'][1])}
     if pid in have:   # место уже на сайте — только добавить ревизию
@@ -158,16 +160,17 @@ for pid, p in places_used.items():
     json.dump(j, open(vf, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 json.dump(V, open(VP, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
-# --- волость
+# --- волости: место — в свою волость, из остальных убирается
+want = {'v:' + pid: p.get('volost', C['volost']) for pid, p in places_used.items() if not p.get('noVolost')}
 vt = open(P('data/spravochnik/volosti.json'), encoding='utf-8').read().split('\n')
 for n, l in enumerate(vt):
     m = re.match(r'^ "([a-z0-9-]+)": (\{.*\}),?$', l)
-    if m and m.group(1) == C['volost']:
-        d = json.loads(m.group(2))
-        for pid, p in places_used.items():
-            if not p.get('noVolost') and 'v:' + pid not in d['places']: d['places'].append('v:' + pid)
-        vt[n] = f' "{m.group(1)}": ' + json.dumps(d, ensure_ascii=False) + (',' if l.endswith(',') else '')
+    if not m: continue
+    d = json.loads(m.group(2)); old = list(d['places'])
+    d['places'] = [x for x in d['places'] if x not in want or want[x] == m.group(1)] + [t for t, w in want.items() if w == m.group(1) and t not in d['places']]
+    if d['places'] != old: vt[n] = f' "{m.group(1)}": ' + json.dumps(d, ensure_ascii=False) + (',' if l.endswith(',') else '')
 open(P('data/spravochnik/volosti.json'), 'w', encoding='utf-8').write('\n'.join(vt))
 
 print(f'{DK}: {len(out)} строк, мест {len(places_used)}; уникальных строк файла {len(uniq)} → гроши {len(uniq) // 3} (1 за 3)')
+print('волости:', dict(__import__('collections').Counter(want.values())))
 print('дедичество:', ', '.join('v:' + k for k, p in places_used.items() if not p.get('noDedich')))
