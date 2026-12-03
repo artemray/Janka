@@ -20,3 +20,22 @@ print('== письма и воспоминания в базе пробы, из�
 print(q(PROBA, "SELECT kol, left(id,6), versija, to_char(izmenen AT TIME ZONE 'Europe/Belgrade','HH24:MI'), left(coalesce(kto,''),4), udalen IS NOT NULL FROM fs_docs WHERE izmenen > now() - interval '3 hours' AND coalesce(kto,'') NOT LIKE 'proba%' AND kto <> 'перенос' ORDER BY izmenen"))
 print('== журнал Caddy: запросы к /api/gas за 3 часа (число)')
 print(subprocess.run("sudo journalctl -u caddy --since '-3h' 2>/dev/null | grep -c '/api/gas' ; sudo journalctl -u janka-zapis --since '-3h' --no-pager 2>/dev/null | tail -5", shell=True, capture_output=True, text=True).stdout.strip())
+print('== Firestore (живой) и своя база: письма и воспоминания за последние 3 часа')
+import json, time, urllib.request
+from google.oauth2 import service_account
+from google.auth.transport.requests import Request
+cr = service_account.Credentials.from_service_account_file('/etc/janka/sa.json', scopes=['https://www.googleapis.com/auth/datastore']); cr.refresh(Request())
+B = 'https://firestore.googleapis.com/v1/projects/janka-9fc86/databases/(default)/documents'
+for col, fld in [('letters', 'createdAt'), ('stories', 'createdAt'), ('stories', 'reviewedAt')]:
+    n, fresh, tok = 0, 0, ''
+    while True:
+        j = json.loads(urllib.request.urlopen(urllib.request.Request(f'{B}/{col}?pageSize=300' + (f'&pageToken={tok}' if tok else ''), headers={'Authorization': 'Bearer ' + cr.token}), timeout=60).read())
+        for d in j.get('documents', []):
+            n += 1; ts = (d.get('fields', {}).get(fld) or {}).get('timestampValue', '')
+            if ts and ts[:19] > time.strftime('%Y-%m-%dT%H:%M:%S', time.gmtime(time.time() - 3 * 3600)): fresh += 1
+        tok = j.get('nextPageToken', '')
+        if not tok: break
+    print(f'  Firestore {col}: всего {n}, с {fld} за 3 часа: {fresh}')
+for db, nm in [(LIVE, 'живая база'), (PROBA, 'проба')]:
+    print(f'  {nm}:', q(db, "SELECT string_agg(kol || ' ' || c, ', ') FROM (SELECT kol, count(*) c FROM fs_docs WHERE udalen IS NULL GROUP BY kol) x"))
+    print(f'  {nm}, изменено за 3 часа:', q(db, "SELECT string_agg(kol || ' v' || versija || ' ' || left(coalesce(kto,''),4), ', ') FROM fs_docs WHERE izmenen > now() - interval '3 hours' AND kol <> 'dedichy'"))
