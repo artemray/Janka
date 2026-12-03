@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 18:25 — почта через Brevo, пробное письмо.
+# Перезапуск: 03.12.2026 18:35 — повтор запросов по журналу.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
@@ -183,6 +183,9 @@ if [ -z "$(sudo -u postgres psql -d janka -tAc "select 1 from pg_tables where ta
 fi
 if [ -f /etc/janka/sa.json ]; then echo "== закрытые данные"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/backup/zakrytye-dannye.py || true; fi
 if [ -f "$(dirname "$0")/SVERKA_V" ]; then echo "== сверка владельцев: база = Apps Script"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/db/sverka_vladenij.py 2>&1 | tail -45 || true; fi
+echo "== журнал записи: запросы без ответа"; sudo -u ubuntu env $(sudo cat /etc/janka/zapis.env | xargs) node /opt/janka/zapis/povtor.js 2>&1 | tail -20
+if [ -f "$(dirname "$0")/POVTOR" ]; then echo "== повтор запросов: $(cat "$(dirname "$0")/POVTOR")"; sudo systemctl stop janka-zapis
+  sudo -u ubuntu env $(sudo cat /etc/janka/zapis.env | xargs) node /opt/janka/zapis/povtor.js $(cat "$(dirname "$0")/POVTOR") 2>&1 | tail -40; sudo systemctl start janka-zapis; fi
 echo "== почта"; sudo -u ubuntu python3 /opt/janka/zapis/pochta.py proverka
 if [ -f "$(dirname "$0")/POCHTA_TEST" ]; then sudo -u ubuntu python3 /opt/janka/zapis/pochta.py test; sleep 2; psql "$LIVE" -XAtc "select 'пробное письмо: ' || coalesce('отправлено, Brevo ' || id_servisa, 'не ушло: ' || oshibka) from pochta_ochered where tema like 'Проверка почты сервера%' order by id desc limit 1" | sed -E 's/[^ "@<]+@[^ "@>]+\.[A-Za-z]{2,}/•@•/g'; fi
 if [ -f "$(dirname "$0")/PROBA_Z" ]; then echo "== проба всех действий записи (база-копия janka_proba)"; sudo -u ubuntu timeout 1200 /opt/janka/venv/bin/python /opt/janka/zapis/proba_zapisi.py 2>&1 | sed -E 's/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -80 || true; fi

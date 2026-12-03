@@ -282,8 +282,15 @@ function verifyIdToken(tok) {
 }
 /* проба: вход от имени любого человека для проверки записи — только в базе-копии и только с ключом пробы с сервера */
 const PROBA_KEY = CFG.proba ? (process.env.JANKA_PROBA_KEY || (fs.existsSync('/etc/janka/proba.key') ? fs.readFileSync('/etc/janka/proba.key', 'utf8').trim() : '')) : '';
+/* повтор запроса из журнала (povtor.js, только внутри процесса, не по сети): разовый ключ на одного человека */
+const POVTOR = new Map();
 function lookup(req, payload) {
   let tok = ''; try { tok = JSON.parse(payload).idToken; } catch (e) {}
+  const pv = /^povtor:([A-Za-z0-9]{6,40}):([0-9a-f]{32})$/.exec(String(tok || ''));
+  if (pv && POVTOR.get(pv[2]) === pv[1]) {
+    req.uid = pv[1];
+    return resp(200, JSON.stringify({ users: [{ localId: pv[1], email: POVTOR.get(pv[2] + ':email') || '', emailVerified: true, displayName: POVTOR.get(pv[2] + ':name') || '' }] }));
+  }
   const pm = /^proba:([A-Za-z0-9]{6,40}):(.+)$/.exec(String(tok || ''));
   if (pm && PROBA_KEY.length >= 16 && pm[2] === PROBA_KEY) {
     req.uid = pm[1];
@@ -390,7 +397,9 @@ function run(body) {
   try { d = JSON.parse(body); } catch (e) {}
   if (d && d.token) {   /* кто прислал — для журнала (скрипт сам проверяет вход и может взять его из кэша) */
     const pm = /^proba:([A-Za-z0-9]{6,40}):(.+)$/.exec(String(d.token));
-    if (pm) { if (PROBA_KEY.length >= 16 && pm[2] === PROBA_KEY) req.uid = pm[1]; }
+    const pv = /^povtor:([A-Za-z0-9]{6,40}):([0-9a-f]{32})$/.exec(String(d.token));
+    if (pv) { if (POVTOR.get(pv[2]) === pv[1]) req.uid = pv[1]; }
+    else if (pm) { if (PROBA_KEY.length >= 16 && pm[2] === PROBA_KEY) req.uid = pm[1]; }
     else { const c = verifyIdToken(d.token); if (c) req.uid = c.user_id || c.sub; }
   }
   /* журнал: запрос сохраняется ДО обработки (без токена, с проверенным UID) — при сбое его можно обработать заново */
@@ -419,4 +428,11 @@ function run(body) {
   return text;
 }
 
-module.exports = { run, CFG, formatDate, verifyIdToken, psql, lit, store, memCache };
+/* повторить запрос от имени uid (имя и почта — из «Людей», как их отдал бы вход) */
+function runAs(uid, zapros, name, email) {
+  const n = crypto.randomBytes(16).toString('hex'); POVTOR.set(n, uid); POVTOR.set(n + ':name', name || ''); POVTOR.set(n + ':email', email || '');
+  try { return run(JSON.stringify(Object.assign({}, zapros, { token: `povtor:${uid}:${n}` }))); }
+  finally { POVTOR.delete(n); POVTOR.delete(n + ':name'); POVTOR.delete(n + ':email'); }
+}
+
+module.exports = { run, runAs, CFG, formatDate, verifyIdToken, psql, lit, store, memCache };
