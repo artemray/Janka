@@ -87,7 +87,8 @@ img { max-width: 100%; }
 .quote.vq.q1 blockquote { height: 1.45em; -webkit-line-clamp: 1; }
 .quote span { display: block; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .btn-line { display: flex; align-items: center; justify-content: center; min-height: 44px; border: 1px solid var(--ink); border-radius: 8px; text-decoration: none; margin-top: auto; }
-.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; font-size: 13px; color: var(--ink2); }
+.legend { display: flex; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; white-space: nowrap; gap: 6px 14px; margin-top: 9px; padding: 3px 2px; font-size: 13px; color: var(--ink2); }   /* в один ряд (03.12.2026) */
+.legend > * { flex: none; }
 .legend span { display: flex; align-items: center; gap: 8px; }
 .badge { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; flex: none; }
 
@@ -921,7 +922,7 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 /* «Скарбовая книга» в «Имуществе» (30.11.2026) */
 .tip.tip-pre::after { white-space: pre-line; }
 .wal-bal.tip { border-bottom-style: dotted; }
-.wal-bal { white-space: nowrap; }   /* талеры, злотые и гроши — в один ряд (03.12.2026) */
+/* «На счету»: монета с числом не разрываются; если не помещается в ряд — следующая монета переносится на новую строку, размер не уменьшается (03.12.2026) */
 .wal .wal-bal .coin-amt { margin-right: .4em; }
 .book { margin: 4px 0 6px; }
 .book-row { display: grid; grid-template-columns: 5.2em 7.4em 1fr; gap: 2px 10px; align-items: baseline; padding: 3px 0; border-bottom: 1px solid var(--line); font-size: 12.5px; line-height: 1.35; }
@@ -934,7 +935,7 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .book-pg { display: flex; align-items: center; gap: 8px; margin: 2px 0 8px; font-size: 12px; color: var(--muted); }
 .book-pg button { min-height: 0; width: 24px; height: 24px; padding: 0; border: 1px solid var(--line); border-radius: 6px; background: none; color: var(--teal); font: 15px/1 var(--sans); cursor: pointer; }
 .book-pg button:disabled { color: var(--line); cursor: default; }
-.book-row .wal-op { white-space: nowrap; font-weight: 600; overflow: hidden; }
+.book-row .wal-op { font-weight: 600; }   /* большая сумма переносится на следующую строку, монета с числом не разрываются (03.12.2026) */
 .book-w { text-wrap: pretty; }   /* без одного слова на второй строке (02.12.2026) */
 .book-w small { color: var(--muted); }
 

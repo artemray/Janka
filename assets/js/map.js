@@ -13,13 +13,11 @@
     const REV = QT.size && (mode === 'v' ? villages : places).some(hasQ) ? lf('rev', `<span class="mk-q lg">!</span>${esc(L3('есть правки на разбор', 'ёсць праўкі на разбор', 'corrections to review'))}`) : '';
     const MINE = hasMine() ? lf('mine', `<span class="badge mine-b"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v9c0 5-3.5 8-7 9.5C8.5 20 5 17 5 12z" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linejoin="round"/></svg></span>${esc(L3('мои владения', 'мае ўладанні', 'my lands'))}`) : '';
     document.getElementById('legend').innerHTML = mode === 'v' ? `${MINE}${REV}
-    <span><span class="vdot" style="width:16px;height:16px;background:conic-gradient(var(--teal) 0 60%, #CFC4AC 0)"></span>${esc(t('vShare'))}</span>
     <span><span class="rv idx">1834</span>${esc(t('vIdx'))}</span>
     <span><span class="rv ex">1850</span>${esc(t('vEx'))}</span>
     <span><span class="rv lost">1858</span>${esc(t('vLost'))}</span>` : `
     ${MINE}${REV}${lf('east', `${riteBadge('east', 18)}${esc(t('eastern'))}`)}
     ${lf('latin', `${riteBadge('latin', 18)}${esc(t('latin'))}`)}
-    <span><span class="badge" style="background:conic-gradient(var(--gold) 0 60%, #CFC4AC 0)"></span>${esc(t('share'))}</span>
     ${places.some((p) => p.selective) ? lf('sel', `<span class="badge" style="background:${SEL_RING}"></span>${esc(t('selective').toLowerCase())}`) : ''}
     ${places.some((p) => !p.coverage) ? lf('lost', `<span class="badge" style="background:var(--grey)"></span>${esc(t('lost'))}`) : `<span><span class="badge" style="background:var(--grey)"></span>${esc(t('lost'))}</span>`}`;
     document.getElementById('legend').classList.toggle('filtering', !!kind && (mode === 'c' || kind === 'mine' || kind === 'rev'));
