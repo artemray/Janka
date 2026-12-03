@@ -1427,7 +1427,9 @@ function me(u) {
   if (w.share.coins) hist.push({ date: '', coins: w.share.coins, why: 'share:' + w.share.n, from: '' });   /* доля от присланных дел — одной строкой */   /* деревни, добавленные в волости */
   const meRow = rows('Люди').find((x) => String(x[0]) === u.localId) || [];
   const noR = !!String(meRow[8] || '').trim();
-  return { ok: true, tag: tagOf(meRow), tagChanged: !!String(meRow[10] || '').trim(), welcome: welcomeDue(meRow) ? { coins: parseInt(meRow[INH_COL - 1], 10) || 0 } : null, sexLocked: !!String(meRow[HELLO_COL - 1] || '').trim(), noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, SITE_TZ, 'yyyy-MM-dd') : null, items: w.items, hist };
+  /* свои новые записи без соавторов (ачивка «Число зверя», 03.12.2026): «Строк» из «Операций», где индекс прислал один */
+  const rowsSolo = rows('Операции').filter((r) => String(r[1]) === u.localId && !/прислали/i.test(String(r[4]))).reduce((a_, r) => a_ + (parseInt(r[7], 10) || 0), 0);
+  return { ok: true, rowsSolo, tag: tagOf(meRow), tagChanged: !!String(meRow[10] || '').trim(), welcome: welcomeDue(meRow) ? { coins: parseInt(meRow[INH_COL - 1], 10) || 0 } : null, sexLocked: !!String(meRow[HELLO_COL - 1] || '').trim(), noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, SITE_TZ, 'yyyy-MM-dd') : null, items: w.items, hist };
 }
 
 function buy(d, u) {
