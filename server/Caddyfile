@@ -1,7 +1,18 @@
-# Веб-сервер «Янка». Пока домена нет — простой HTTP по IP (пробная страница).
-# Когда будет домен, вместо «:80» будет имя домена, и Caddy сам получит HTTPS-сертификат.
+# Веб-сервер «Янка».
+# :80 — по IP (пробная страница и API); api.jankaby.com — API по HTTPS (сертификат Caddy получит сам,
+# как только у домена появится запись A api → 158.178.152.12).
+(api) {
+	handle /api/* {
+		reverse_proxy 127.0.0.1:8100
+	}
+}
 :80 {
+	import api
 	root * /srv/janka/www
 	file_server
 	header Cache-Control "no-store"
+}
+api.jankaby.com {
+	import api
+	respond "Янка | Janka — API" 200
 }

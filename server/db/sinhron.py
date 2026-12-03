@@ -1,0 +1,46 @@
+#!/usr/bin/env python3
+"""Синхронизация каждые 5 минут (03.12.2026): какие Google-таблицы сайта изменились (Drive API, modifiedTime,
+робот-читатель) — те скачиваются целиком и переимпортируются в базу тем же импортом без потерь
+(изменённые строки — новая версия, прежняя — в «versii»). Состояние — /srv/janka/sync.json.
+"""
+import datetime as dt, json, os, sys, tempfile, urllib.request
+from google.oauth2 import service_account
+from google.auth.transport.requests import Request
+import psycopg
+sys.path.insert(0, os.path.dirname(__file__))
+import import_syroe as I
+
+ST = '/srv/janka/sync.json'
+ids = [x.strip() for x in open('/opt/janka/backup/tablicy.txt') if x.strip()]
+cred = service_account.Credentials.from_service_account_file('/etc/janka/sa.json', scopes=['https://www.googleapis.com/auth/drive.readonly']); cred.refresh(Request())
+st = json.load(open(ST)) if os.path.exists(ST) else {'mod': {}}
+mod, changed, err = st.get('mod', {}), [], []
+
+
+def get(url):
+    rq = urllib.request.Request(url, headers={'Authorization': 'Bearer ' + cred.token})
+    with urllib.request.urlopen(rq, timeout=120) as r: return r.read()
+
+
+for sid in ids:
+    try:
+        m = json.loads(get(f'https://www.googleapis.com/drive/v3/files/{sid}?fields=modifiedTime&supportsAllDrives=true'))['modifiedTime']
+    except Exception as e:
+        err.append(f'{sid}: {e}'); continue
+    if mod.get(sid) == m: continue
+    if sid not in mod:   # первый запуск — запоминаем время, данные уже в базе из ночного импорта
+        mod[sid] = m; continue
+    try:
+        b = get(f'https://www.googleapis.com/drive/v3/files/{sid}/export?mimeType=application%2Fvnd.openxmlformats-officedocument.spreadsheetml.sheet')
+        with tempfile.NamedTemporaryFile(suffix='.xlsx') as f:
+            f.write(b); f.flush()
+            with psycopg.connect(I.DB) as con, con.cursor() as cur:
+                I.NOW = dt.datetime.now(dt.timezone.utc)
+                rep = I.load(cur, sid, 'google', '', I.sheets_xlsx(f.name)); con.commit()
+        mod[sid] = m; changed.append({sid: {k: v for k, v in rep.items() if v['novyh'] or v['izmeneno'] or v['ischezlo']}})
+    except Exception as e:
+        err.append(f'{sid}: {e}')
+
+json.dump({'mod': mod, 'proverka': dt.datetime.now(dt.timezone.utc).isoformat(), 'izmeneno': changed[-20:], 'oshibki': err[:20]}, open(ST + '.tmp', 'w'), ensure_ascii=False)
+os.replace(ST + '.tmp', ST)
+if changed or err: print(json.dumps({'izmeneno': changed, 'oshibki': err}, ensure_ascii=False))

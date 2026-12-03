@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 — робот-читатель Google подключён; части копий по 45 МБ.
+# Перезапуск: 03.12.2026 — API и синхронизация.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
@@ -65,7 +65,7 @@ U
 # 5б. Импорт в базу: Python-окружение, копия репозитория сайта, права на пароль базы
 sudo chown root:ubuntu /etc/janka/db.env && sudo chmod 640 /etc/janka/db.env
 [ -d /opt/janka/venv ] || sudo python3 -m venv /opt/janka/venv
-sudo /opt/janka/venv/bin/pip install -q --upgrade openpyxl "psycopg[binary]" google-auth requests
+sudo /opt/janka/venv/bin/pip install -q --upgrade openpyxl "psycopg[binary]" google-auth requests starlette "uvicorn[standard]" psycopg_pool
 sudo rm -rf /opt/janka/db && sudo cp -r "$(dirname "$0")/db" /opt/janka/db
 sudo tee /opt/janka/db/import.sh >/dev/null <<'U'
 #!/usr/bin/env bash
@@ -82,7 +82,40 @@ if [ -s ~/sa.json ]; then sudo install -o root -g ubuntu -m 640 ~/sa.json /etc/j
 [ -f ~/.ssh/kopii_ed25519 ] || ssh-keygen -q -t ed25519 -N '' -C 'janka-server -> janka-kopii' -f ~/.ssh/kopii_ed25519
 echo "== ключ для janka-kopii (Deploy key, с правом записи):"; cat ~/.ssh/kopii_ed25519.pub
 
+# 5г. API (листы из базы в виде gviz) и синхронизация изменённых таблиц каждые 5 минут
+sudo rm -rf /opt/janka/api && sudo cp -r "$(dirname "$0")/api" /opt/janka/api
+sudo tee /etc/systemd/system/janka-api.service >/dev/null <<'U'
+[Unit]
+Description=Янка: API
+After=network.target postgresql.service
+[Service]
+User=ubuntu
+ExecStart=/opt/janka/venv/bin/uvicorn app:app --host 127.0.0.1 --port 8100 --workers 2 --app-dir /opt/janka/api
+Restart=always
+[Install]
+WantedBy=multi-user.target
+U
+sudo tee /etc/systemd/system/janka-sinhron.service >/dev/null <<'U'
+[Unit]
+Description=Янка: синхронизация изменённых Google-таблиц
+[Service]
+Type=oneshot
+User=ubuntu
+WorkingDirectory=/opt/janka/db
+ExecStart=/opt/janka/venv/bin/python /opt/janka/db/sinhron.py
+U
+sudo tee /etc/systemd/system/janka-sinhron.timer >/dev/null <<'U'
+[Unit]
+Description=Янка: синхронизация каждые 5 минут
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+[Install]
+WantedBy=timers.target
+U
+
 sudo systemctl daemon-reload && sudo systemctl enable --now janka-kopija.timer
+sudo systemctl enable janka-api && sudo systemctl restart janka-api && sudo systemctl enable --now janka-sinhron.timer
 if [ ! -d "/srv/janka/backup/tablicy/$(date -u +%F)" ]; then
   echo "== первая копия таблиц"; sudo -u ubuntu /opt/janka/backup/kopija-tablic.sh | tail -1
   grep "^НЕТ" "/srv/janka/backup/tablicy/$(date -u +%F)/otchet.txt" | head -40 || true
@@ -91,6 +124,8 @@ if [ -z "$(sudo -u postgres psql -d janka -tAc "select 1 from pg_tables where ta
   echo "== импорт в базу"; sudo -u ubuntu /opt/janka/db/import.sh || echo "!! импорт: есть ошибки или расхождения (см. выше)"
 fi
 if [ -f /etc/janka/sa.json ]; then echo "== закрытые данные"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/backup/zakrytye-dannye.py || true; fi
+if [ -f "$(dirname "$0")/SVERKA" ]; then echo "== сверка сервер = Google"; sleep 3; (cd /opt/janka/db && sudo -u ubuntu /opt/janka/venv/bin/python sverka_gviz.py) | head -40 || true; fi
+VNE=0   # копия вне Oracle — ночью; при настройке не повторяем
 if [ "${VNE:-1}" = 1 ]; then echo "== копия вне Oracle"; sudo -u ubuntu /opt/janka/backup/kopija-vne-oracle.sh 2>&1 | tail -4 || echo "!! копия вне Oracle не отправлена (ключ ещё не добавлен?)"; fi
 
 # 6. Сводка

@@ -1,0 +1,59 @@
+"""API «Янки», шаг Э2 (03.12.2026): листы таблиц из базы — в том же виде, что gviz Google
+(CSV, первая строка — заголовки, все поля в кавычках). Сайт спрашивает сначала здесь, при ошибке — Google.
+
+GET /api/list?id=<таблица>&list=<лист>[&where=<буква> = '<значение>']  → CSV
+GET /api/zdorove                                                     → состояние базы и синхронизации
+"""
+import csv, io, json, os, re
+import psycopg
+from psycopg_pool import ConnectionPool
+from starlette.applications import Starlette
+from starlette.middleware import Middleware
+from starlette.middleware.cors import CORSMiddleware
+from starlette.responses import JSONResponse, Response
+from starlette.routing import Route
+
+DB = open('/etc/janka/db.env').read().split('=', 1)[1].strip()
+pool = ConnectionPool(DB, min_size=1, max_size=8, open=True)
+WHERE = re.compile(r"^\s*([A-Z]{1,2})\s*=\s*'((?:[^']|'')*)'\s*$")
+
+
+def col_index(letters):
+    n = 0
+    for ch in letters: n = n * 26 + (ord(ch) - 64)
+    return n - 1
+
+
+async def sheet(request):
+    q = request.query_params
+    sid, lst, where = q.get('id', ''), q.get('list', ''), q.get('where', '')
+    if not re.fullmatch(r'[A-Za-z0-9_-]{20,60}', sid) or not lst:
+        return Response('bad request', status_code=400)
+    with pool.connection() as con, con.cursor() as cur:
+        cur.execute("SELECT kolonki FROM listy WHERE istochnik=%s AND list=%s", (sid, lst))
+        r = cur.fetchone()
+        if not r: return Response('not found', status_code=404)
+        cols = r[0]
+        cur.execute("SELECT dannye FROM stroki WHERE istochnik=%s AND list=%s AND removed_at IS NULL ORDER BY nomer", (sid, lst))
+        rows = [[d.get(c, '') for c in cols] for (d,) in cur.fetchall()]
+    if where:
+        m = WHERE.match(where)
+        if not m: return Response('bad where', status_code=400)
+        i, val = col_index(m.group(1)), m.group(2).replace("''", "'")
+        rows = [x for x in rows if i < len(x) and x[i] == val]
+    buf = io.StringIO(); w = csv.writer(buf, quoting=csv.QUOTE_ALL, lineterminator='\n')
+    w.writerow(cols); w.writerows(rows)
+    return Response(buf.getvalue(), media_type='text/csv; charset=utf-8', headers={'Cache-Control': 'no-store'})
+
+
+async def zdorove(request):
+    with pool.connection() as con, con.cursor() as cur:
+        cur.execute("SELECT count(*) FROM stroki WHERE removed_at IS NULL"); n = cur.fetchone()[0]
+        cur.execute("SELECT max(imported_at) FROM istochniki"); last = cur.fetchone()[0]
+    s = {}
+    if os.path.exists('/srv/janka/sync.json'): s = json.load(open('/srv/janka/sync.json'))
+    return JSONResponse({'strok': n, 'poslednij_import': last.isoformat() if last else None, 'sinhronizacija': s})
+
+
+app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove)],
+                middleware=[Middleware(CORSMiddleware, allow_origins=['https://jankaby.com', 'https://www.jankaby.com', 'https://artemray.github.io', 'http://localhost:8765'], allow_methods=['GET'])])
