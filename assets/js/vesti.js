@@ -116,7 +116,8 @@ function femOf(sex, name) {
     /* «p:<храм>#list-<год>» — список прихожан храма с метриками (03.12.2026): отправители списка; у строки метрик — сначала отправители записей */
     const [pid, part] = a.key.slice(2).split('#');
     try { const j = await loadJSON(`data/parishes/${pid}.json`), ss = j.senders || [];
-      const pick = part ? ss.filter((x) => x.sec === 'lists') : (ss.filter((x) => x.sec !== 'lists').length ? ss.filter((x) => x.sec !== 'lists') : ss);
+      const sec = part && /^conv/.test(part) ? 'conv' : part ? 'lists' : '', rec = ss.filter((x) => x.sec !== 'lists' && x.sec !== 'conv');   /* «#conv-…» — дело о переходе (03.12.2026) */
+      const pick = sec ? ss.filter((x) => x.sec === sec) : (rec.length ? rec : ss);
       return await liveJoint(pick); } catch (e) { return null; }
   }
 
