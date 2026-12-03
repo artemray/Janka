@@ -49651,5 +49651,3285 @@
    "be": "Койданаўская воласць, Мінскі павет",
    "en": "Kojdanaŭskaja volost, Minski district"
   }
+ },
+ {
+  "id": "talacyn",
+  "name": {
+   "ru": "Толочин",
+   "be": "Талачын",
+   "en": "Tałačyn"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.409757,
+  "lng": 29.693817,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 367,
+    "households": 0,
+    "m": 292,
+    "f": 53
+   }
+  ],
+  "page": true,
+  "alt": "Толочин Талачын Tałačyn Tołoczyn Tołoczyn (Polski) Tołoczyn (Rossyjski)",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "smaljany",
+  "name": {
+   "ru": "Смольяны",
+   "be": "Смальяны",
+   "en": "Smaljany"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.59928,
+  "lng": 30.061729,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 205,
+    "households": 0,
+    "m": 142,
+    "f": 37
+   }
+  ],
+  "page": true,
+  "alt": "Смольяны Смальяны Smaljany Smolany",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "sybieki",
+  "name": {
+   "ru": "Шибеки",
+   "be": "Шыбекі",
+   "en": "Šybieki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.617623,
+  "lng": 29.960642,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 57,
+    "households": 0,
+    "m": 55,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Шибеки Шыбекі Šybieki Szybieki",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "krupki",
+  "name": {
+   "ru": "Крупки",
+   "be": "Крупкі",
+   "en": "Krupki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.317196,
+  "lng": 29.139851,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 0,
+    "m": 5,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Крупки Крупкі Krupki",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "viazmicy",
+  "name": {
+   "ru": "Вязьмичи",
+   "be": "Вязьмічы",
+   "en": "Viaźmičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.581047,
+  "lng": 30.000424,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 145,
+    "households": 0,
+    "m": 140,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Вязьмичи Вязьмічы Viaźmičy Wiaźnicze Wiaźnice Wiaźmicze",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "ciulpin",
+  "name": {
+   "ru": "Тюльпин",
+   "be": "Цюльпін",
+   "en": "Ciulpin"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.600447,
+  "lng": 30.008791,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 20,
+    "households": 0,
+    "m": 19,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Тюльпин Цюльпін Ciulpin Ciulpina Ciulpino",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "sialec-arsa",
+  "name": {
+   "ru": "Селец",
+   "be": "Сялец",
+   "en": "Sialec"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.331081,
+  "lng": 29.737858,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 26,
+    "households": 0,
+    "m": 25,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Селец Сялец Sialec Sielec",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "pustynki",
+  "name": {
+   "ru": "Пустынки",
+   "be": "Пустынкі",
+   "en": "Pustynki"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.848118,
+  "lng": 29.905973,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 0,
+    "m": 8,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Пустынки Пустынкі Pustynki",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "prychaby",
+  "name": {
+   "ru": "Прихабы",
+   "be": "Прыхабы",
+   "en": "Prychaby"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.652363,
+  "lng": 30.062111,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 33,
+    "households": 0,
+    "m": 33,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Прихабы Прыхабы Prychaby Przychaby Bryhaby Pryhaby",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "kisialeva",
+  "name": {
+   "ru": "Киселево",
+   "be": "Кісялева",
+   "en": "Kisialeva"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.57926,
+  "lng": 29.787177,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 0,
+    "m": 13,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Киселево Кісялева Kisialeva Kisielewo Kisilewo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "bahrynava",
+  "name": {
+   "ru": "Багриново",
+   "be": "Багрынава",
+   "en": "Bahrynava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.584092,
+  "lng": 30.309731,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 7,
+    "households": 0,
+    "m": 7,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Багриново Багрынава Bahrynava Batrynowo Bachrynów Bahrynowo Babrynowo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "kakoucyna",
+  "name": {
+   "ru": "Коковчино",
+   "be": "Какоўчына",
+   "en": "Kakoŭčyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.689709,
+  "lng": 30.086306,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 19,
+    "households": 0,
+    "m": 17,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Коковчино Какоўчына Kakoŭčyna Kakowczyna Kakowczyn",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "dahanouka",
+  "name": {
+   "ru": "Догоновка",
+   "be": "Даганоўка",
+   "en": "Dahanoŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.71386,
+  "lng": 30.076835,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 41,
+    "households": 0,
+    "m": 34,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Догоновка Даганоўка Dahanoŭka Dyganowka Dyganówka",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "manastyr",
+  "name": {
+   "ru": "Монастырь",
+   "be": "Манастыр",
+   "en": "Manastyr"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.586987,
+  "lng": 29.741105,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 0,
+    "m": 12,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Монастырь Манастыр Manastyr Monastyrzyno Monastyr",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "niakludava",
+  "name": {
+   "ru": "Неклюдово",
+   "be": "Няклюдава",
+   "en": "Niakludava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.607671,
+  "lng": 29.738356,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 58,
+    "households": 0,
+    "m": 53,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Неклюдово Няклюдава Niakludava Niekłudów",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "filistava",
+  "name": {
+   "ru": "Филистово",
+   "be": "Філістава",
+   "en": "Filistava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.531127,
+  "lng": 29.964491,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 23,
+    "households": 0,
+    "m": 19,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Филистово Філістава Filistava Filistowo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "zurauli",
+  "name": {
+   "ru": "Журавли",
+   "be": "Жураўлі",
+   "en": "Žuraŭli"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.502277,
+  "lng": 29.884589,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 20,
+    "households": 0,
+    "m": 17,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Журавли Жураўлі Žuraŭli Żurawle",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "lednievicy",
+  "name": {
+   "ru": "Ледневичи",
+   "be": "Ледневічы",
+   "en": "Lednievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.715496,
+  "lng": 30.158058,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 50,
+    "households": 0,
+    "m": 48,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Ледневичи Ледневічы Lednievičy Ledniewicze",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "scytniki",
+  "name": {
+   "ru": "Щитники",
+   "be": "Шчытнікі",
+   "en": "Ščytniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.702,
+  "lng": 30.134203,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 11,
+    "households": 0,
+    "m": 11,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Щитники Шчытнікі Ščytniki Szczytnik Szczytniki",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "litusava",
+  "name": {
+   "ru": "Литусово",
+   "be": "Літусава",
+   "en": "Litusava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.683102,
+  "lng": 30.173688,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 21,
+    "households": 0,
+    "m": 20,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Литусово Літусава Litusava Litusowo Litusów",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "bortniki",
+  "name": {
+   "ru": "Бортники",
+   "be": "Бортнікі",
+   "en": "Bortniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.691232,
+  "lng": 30.188698,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 0,
+    "m": 5,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Бортники Бортнікі Bortniki",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "hiermanava",
+  "name": {
+   "ru": "Германово",
+   "be": "Германава",
+   "en": "Hiermanava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.689667,
+  "lng": 30.06967,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 0,
+    "m": 18,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Германово Германава Hiermanava Hermanowo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "semietauka",
+  "name": {
+   "ru": "Шеметовка",
+   "be": "Шэметаўка",
+   "en": "Šemietaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.726559,
+  "lng": 30.104895,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 0,
+    "m": 12,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Шеметовка Шэметаўка Šemietaŭka Szemetowka Szemiotówka",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "alonavicy",
+  "name": {
+   "ru": "Алёновичи",
+   "be": "Алёнавічы",
+   "en": "Alonavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.539018,
+  "lng": 29.917941,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 20,
+    "households": 0,
+    "m": 20,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Алёновичи Алёнавічы Alonavičy Allonowicze",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "kryvyja",
+  "name": {
+   "ru": "Кривые",
+   "be": "Крывыя",
+   "en": "Kryvyja"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.595696,
+  "lng": 29.879525,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Кривые Крывыя Kryvyja Krzywa",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "zybaly",
+  "name": {
+   "ru": "Зыбалы",
+   "be": "Зыбалы",
+   "en": "Zybały"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.62234,
+  "lng": 29.738879,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 21,
+    "households": 0,
+    "m": 17,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Зыбалы Zybały Żybały Zybaty",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "mihulina",
+  "name": {
+   "ru": "Мигулино",
+   "be": "Мігуліна",
+   "en": "Mihulina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.6897,
+  "lng": 29.759433,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 0,
+    "m": 2,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Мигулино Мігуліна Mihulina Mihulino",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "abolcy",
+  "name": {
+   "ru": "Обольцы",
+   "be": "Абольцы",
+   "en": "Abolcy"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.594757,
+  "lng": 29.824055,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 62,
+    "households": 0,
+    "m": 59,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Обольцы Абольцы Abolcy Obolce",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "voukavicy",
+  "name": {
+   "ru": "Волковичи",
+   "be": "Воўкавічы",
+   "en": "Voŭkavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.379495,
+  "lng": 29.837858,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 25,
+    "households": 0,
+    "m": 24,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Волковичи Воўкавічы Voŭkavičy Wołkowicze",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "danilkava",
+  "name": {
+   "ru": "Данилково",
+   "be": "Данілкава",
+   "en": "Daniłkava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.569859,
+  "lng": 29.80694,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 49,
+    "households": 0,
+    "m": 45,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Данилково Данілкава Daniłkava Daniłkowo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "rasna",
+  "name": {
+   "ru": "Рясно",
+   "be": "Расна",
+   "en": "Rasna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.648209,
+  "lng": 29.836294,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 17,
+    "households": 0,
+    "m": 17,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Рясно Расна Rasna",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "mazuleva",
+  "name": {
+   "ru": "Можулево",
+   "be": "Мажулева",
+   "en": "Mažuleva"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.671277,
+  "lng": 29.926472,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 0,
+    "m": 5,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Можулево Мажулева Mažuleva Mażulewo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "harbaceva",
+  "name": {
+   "ru": "Горбачево",
+   "be": "Гарбачэва",
+   "en": "Harbačeva"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.516528,
+  "lng": 29.885007,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 0,
+    "m": 11,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Горбачево Гарбачэва Harbačeva Horbaczewo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "niakrasava",
+  "name": {
+   "ru": "Некрашево",
+   "be": "Някрашава",
+   "en": "Niakrašava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.659626,
+  "lng": 30.043533,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 0,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Некрашево Някрашава Niakrašava Niekraszewo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "niamojta",
+  "name": {
+   "ru": "Немойта",
+   "be": "Нямойта",
+   "en": "Niamojta"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.745888,
+  "lng": 29.772094,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 0,
+    "m": 1,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Немойта Нямойта Niamojta Niemojty Niemojta",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "aziercy",
+  "name": {
+   "ru": "Озерцы",
+   "be": "Азерцы",
+   "en": "Aziercy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.420776,
+  "lng": 29.768722,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 25,
+    "households": 0,
+    "m": 24,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Озерцы Азерцы Aziercy Ozierce",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "lemnica",
+  "name": {
+   "ru": "Лемница",
+   "be": "Лемніца",
+   "en": "Lemnica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.639039,
+  "lng": 29.897134,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 0,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Лемница Лемніца Lemnica",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "uznosnaje",
+  "name": {
+   "ru": "Узносное",
+   "be": "Узноснае",
+   "en": "Uznosnaje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.599181,
+  "lng": 29.714477,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 20,
+    "households": 0,
+    "m": 18,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Узносное Узноснае Uznosnaje Uznosne",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "liplansk",
+  "name": {
+   "ru": "Липлянск",
+   "be": "Ліплянск",
+   "en": "Liplansk"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.707507,
+  "lng": 30.110973,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 0,
+    "m": 9,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Липлянск Ліплянск Liplansk Liplańskie Lipłańskie",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "miezyjova",
+  "name": {
+   "ru": "Межиёво",
+   "be": "Межыёва",
+   "en": "Miežyjova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.559132,
+  "lng": 29.928301,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 31,
+    "households": 0,
+    "m": 29,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Межиёво Межыёва Miežyjova Mierzejewo Mieżejewo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "hanysava",
+  "name": {
+   "ru": "Ганышево",
+   "be": "Ганышава",
+   "en": "Hanyšava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.594532,
+  "lng": 30.119045,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 0,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Ганышево Ганышава Hanyšava Hanyżewo Hanyszewo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "kucyna",
+  "name": {
+   "ru": "Кучино",
+   "be": "Кучына",
+   "en": "Kučyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.581186,
+  "lng": 30.122795,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Кучино Кучына Kučyna Kuczyn",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "karpauscyna",
+  "name": {
+   "ru": "Карповщина",
+   "be": "Карпаўшчына",
+   "en": "Karpaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.645061,
+  "lng": 30.009245,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Карповщина Карпаўшчына Karpaŭščyna Karpowszczyzna",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "ryzycy",
+  "name": {
+   "ru": "Рыжичи",
+   "be": "Рыжычы",
+   "en": "Ryžyčy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.473591,
+  "lng": 29.827993,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 85,
+    "households": 0,
+    "m": 84,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Рыжичи Рыжычы Ryžyčy Ryżyce Małe Ryżyce Mniejsze Ryżyce Większe Ryżyce",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "kicyna",
+  "name": {
+   "ru": "Кичино",
+   "be": "Кічына",
+   "en": "Kičyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.877476,
+  "lng": 30.157604,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 0,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Кичино Кічына Kičyna Kiczyn",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "bialenieva",
+  "name": {
+   "ru": "Беленево",
+   "be": "Бяленева",
+   "en": "Bialenieva"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.732205,
+  "lng": 30.072633,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 14,
+    "households": 0,
+    "m": 14,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Беленево Бяленева Bialenieva Bieleniewo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "zabalaccie",
+  "name": {
+   "ru": "Заболотье",
+   "be": "Забалацце",
+   "en": "Zabałaccie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.530484,
+  "lng": 30.308937,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Заболотье Забалацце Zabałaccie Zabołocie",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "prusinicy",
+  "name": {
+   "ru": "Прусиничи",
+   "be": "Прусінічы",
+   "en": "Prusiničy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.627553,
+  "lng": 29.722483,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 21,
+    "households": 0,
+    "m": 21,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Прусиничи Прусінічы Prusiničy Prusinicze",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "kochanava",
+  "name": {
+   "ru": "Коханово",
+   "be": "Коханава",
+   "en": "Kochanava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.460559,
+  "lng": 30.001004,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Коханово Коханава Kochanava Kochanów",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "buj-arsa",
+  "name": {
+   "ru": "Буй",
+   "be": "Буй",
+   "en": "Buj"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.728137,
+  "lng": 29.709026,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 0,
+    "m": 6,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Буй Buj",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "raschodna",
+  "name": {
+   "ru": "Расходно",
+   "be": "Расходна",
+   "en": "Raschodna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.710815,
+  "lng": 29.716619,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 0,
+    "m": 11,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Расходно Расходна Raschodna Rozchodnie",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "andrejcyki-arsa",
+  "name": {
+   "ru": "Андрейчики",
+   "be": "Андрэйчыкі",
+   "en": "Andrejčyki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.699631,
+  "lng": 29.772723,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 0,
+    "m": 3,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Андрейчики Андрэйчыкі Andrejčyki Andrejczyki",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "hlebausk",
+  "name": {
+   "ru": "Глебовск",
+   "be": "Глебаўск",
+   "en": "Hlebaŭsk"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.688798,
+  "lng": 29.733229,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 8,
+    "households": 0,
+    "m": 8,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Глебовск Глебаўск Hlebaŭsk Hlebowskie",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "mikulina-arsa",
+  "name": {
+   "ru": "Микулино",
+   "be": "Мікуліна",
+   "en": "Mikulina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.622771,
+  "lng": 29.778666,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 0,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Микулино Мікуліна Mikulina Mikulin",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "klimavicy-arsa",
+  "name": {
+   "ru": "Климовичи",
+   "be": "Клімавічы",
+   "en": "Klimavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.706574,
+  "lng": 29.749195,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Климовичи Клімавічы Klimavičy Klimowicze",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "hancarouka",
+  "name": {
+   "ru": "Гончаровка",
+   "be": "Ганчароўка",
+   "en": "Hančaroŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.37295,
+  "lng": 29.775863,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 12,
+    "households": 0,
+    "m": 12,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Гончаровка Ганчароўка Hančaroŭka Hanczarówka",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "cudnia",
+  "name": {
+   "ru": "Чудня",
+   "be": "Чудня",
+   "en": "Čudnia"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.883491,
+  "lng": 30.091706,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 24,
+    "households": 0,
+    "m": 23,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Чудня Čudnia Czudnia",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "luzki",
+  "name": {
+   "ru": "Лужки",
+   "be": "Лужкі",
+   "en": "Łužki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.755021,
+  "lng": 30.278118,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 0,
+    "m": 9,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Лужки Лужкі Łužki Łużki",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "varasyly",
+  "name": {
+   "ru": "Ворошилы",
+   "be": "Варашылы",
+   "en": "Varašyły"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.848259,
+  "lng": 30.142757,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 20,
+    "households": 0,
+    "m": 15,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Ворошилы Варашылы Varašyły Woroszyły",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "dvorysca",
+  "name": {
+   "ru": "Дворище",
+   "be": "Дворышча",
+   "en": "Dvoryšča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.383202,
+  "lng": 29.315466,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 0,
+    "m": 3,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Дворище Дворышча Dvoryšča Dworyszcze",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "duby",
+  "name": {
+   "ru": "Дубы",
+   "be": "Дубы",
+   "en": "Duby"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.505421,
+  "lng": 29.175294,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 1,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Дубы Duby",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "stryhi",
+  "name": {
+   "ru": "Стриги",
+   "be": "Стрыгі",
+   "en": "Stryhi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.885372,
+  "lng": 30.027952,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 0,
+    "m": 3,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Стриги Стрыгі Stryhi",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "krupiazyna",
+  "name": {
+   "ru": "Крупяжино",
+   "be": "Крупяжына",
+   "en": "Krupiažyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.70208,
+  "lng": 30.092594,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 0,
+    "m": 10,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Крупяжино Крупяжына Krupiažyna Krupiażyn",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "lisuny",
+  "name": {
+   "ru": "Лисуны",
+   "be": "Лісуны",
+   "en": "Lisuny"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.45318,
+  "lng": 30.138844,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Лисуны Лісуны Lisuny Lizuny",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "ivaskava",
+  "name": {
+   "ru": "Ивашково",
+   "be": "Івашкава",
+   "en": "Ivaškava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.621656,
+  "lng": 30.349474,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 0,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Ивашково Івашкава Ivaškava Iwaszkowo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "kuliki",
+  "name": {
+   "ru": "Кулики",
+   "be": "Кулікі",
+   "en": "Kuliki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.683261,
+  "lng": 30.052184,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Кулики Кулікі Kuliki Kulik",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "zavazannie",
+  "name": {
+   "ru": "Завожанье",
+   "be": "Заважанне",
+   "en": "Zavažannie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.746757,
+  "lng": 30.191449,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Завожанье Заважанне Zavažannie Zaważany",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "suplaki",
+  "name": {
+   "ru": "Шупляки",
+   "be": "Шуплякі",
+   "en": "Šuplaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.710606,
+  "lng": 30.176067,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Шупляки Шуплякі Šuplaki Szuplahi",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "varonina",
+  "name": {
+   "ru": "Воронино",
+   "be": "Вароніна",
+   "en": "Varonina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.658234,
+  "lng": 29.881728,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 18,
+    "households": 0,
+    "m": 16,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Воронино Вароніна Varonina Woronino",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "cuvatava",
+  "name": {
+   "ru": "Чуватово",
+   "be": "Чуватава",
+   "en": "Čuvatava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.566914,
+  "lng": 29.899807,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 41,
+    "households": 0,
+    "m": 41,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Чуватово Чуватава Čuvatava Czuwatowo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "piscakina",
+  "name": {
+   "ru": "Пищакино",
+   "be": "Пішчакіна",
+   "en": "Piščakina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.5723,
+  "lng": 29.885351,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 3,
+    "households": 0,
+    "m": 3,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Пищакино Пішчакіна Piščakina Piszczekino",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "packava",
+  "name": {
+   "ru": "Пацково",
+   "be": "Пацкава",
+   "en": "Packava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.658155,
+  "lng": 29.799532,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 9,
+    "households": 0,
+    "m": 9,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Пацково Пацкава Packava Paczkowo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "cacanieva",
+  "name": {
+   "ru": "Чеченево",
+   "be": "Чачанева",
+   "en": "Čačanieva"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.615443,
+  "lng": 29.844557,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 23,
+    "households": 0,
+    "m": 22,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Чеченево Чачанева Čačanieva Czeczeniowo Czeczeniewo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "vasilkova",
+  "name": {
+   "ru": "Васильково",
+   "be": "Васількова",
+   "en": "Vasilkova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.664259,
+  "lng": 29.840752,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 15,
+    "households": 0,
+    "m": 15,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Васильково Васількова Vasilkova Wasylkowo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "subacava",
+  "name": {
+   "ru": "Субочево",
+   "be": "Субачава",
+   "en": "Subačava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.599214,
+  "lng": 29.937554,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 13,
+    "households": 0,
+    "m": 11,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Субочево Субачава Subačava Sobaczewo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "pukalava",
+  "name": {
+   "ru": "Пуколово",
+   "be": "Пукалава",
+   "en": "Pukałava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.60512,
+  "lng": 29.770229,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 10,
+    "households": 0,
+    "m": 8,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Пуколово Пукалава Pukałava Pukałewo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "prysmaki",
+  "name": {
+   "ru": "Присмаки",
+   "be": "Прысмакі",
+   "en": "Prysmaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.555721,
+  "lng": 29.960863,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 5,
+    "households": 0,
+    "m": 5,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Присмаки Прысмакі Prysmaki",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "chvatynka",
+  "name": {
+   "ru": "Хватынка",
+   "be": "Хватынка",
+   "en": "Chvatynka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.524654,
+  "lng": 29.426995,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Хватынка Chvatynka Hotynka",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "drozdava",
+  "name": {
+   "ru": "Дроздово",
+   "be": "Дроздава",
+   "en": "Drozdava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.460609,
+  "lng": 29.775773,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 16,
+    "households": 0,
+    "m": 15,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Дроздово Дроздава Drozdava Drozdowo",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "michajlauscyna",
+  "name": {
+   "ru": "Михайловщина",
+   "be": "Міхайлаўшчына",
+   "en": "Michajłaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.439533,
+  "lng": 29.815612,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 11,
+    "households": 0,
+    "m": 10,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Михайловщина Міхайлаўшчына Michajłaŭščyna Michałowczyzna",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "vuhaleuscyna",
+  "name": {
+   "ru": "Уголевщина",
+   "be": "Вугалеўшчына",
+   "en": "Vuhaleŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.436913,
+  "lng": 29.753725,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 6,
+    "households": 0,
+    "m": 6,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Уголевщина Вугалеўшчына Vuhaleŭščyna Uhłowczyzna",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "kanapielcycy",
+  "name": {
+   "ru": "Конопельчицы",
+   "be": "Канапельчыцы",
+   "en": "Kanapielčycy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.448343,
+  "lng": 29.71976,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sng-orsha-1776",
+    "year": 1776,
+    "kind": "inv",
+    "label": {
+     "ru": "недоимки 1776–1795",
+     "be": "нядоімкі 1776–1795",
+     "en": "arrears 1776–1795"
+    },
+    "state": "indexed",
+    "n": 60,
+    "households": 0,
+    "m": 59,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Конопельчицы Канапельчыцы Kanapielčycy Konopelczyce",
+  "region": {
+   "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+   "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+   "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
  }
 ]

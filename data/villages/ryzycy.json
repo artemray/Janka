@@ -1,0 +1,217 @@
+{
+ "id": "ryzycy",
+ "name": {
+  "ru": "Рыжичи",
+  "be": "Рыжычы",
+  "en": "Ryžyčy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Рыжичи Рыжычы Ryžyčy Ryżyce Małe Ryżyce Mniejsze Ryżyce Większe Ryżyce",
+ "region": {
+  "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
+  "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
+  "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+ },
+ "docs": [
+  {
+   "key": "sng-orsha-1776",
+   "type": "inventory",
+   "sheet": "1FJ_-qcrt3fJB0Ke9PBKQ6xJ5HlUGGpQeQsBCJzRuem4",
+   "title": {
+    "ru": "Недоимки и ссуды крестьян и мещан оршанских имений Сангушек",
+    "be": "Нядоімкі і пазыкі сялян і мяшчан аршанскіх маёнткаў Сангушкаў",
+    "en": "Arrears and loans of peasants and townspeople of the Sanguszko estates near Orša"
+   },
+   "subtitle": {
+    "ru": "Счета имений 1776–1795 · Оршанский повет",
+    "be": "Рахункі маёнткаў 1776–1795 · Аршанскі павет",
+    "en": "Estate accounts 1776–1795 · Orša powiat"
+   },
+   "description": {
+    "ru": "Счета «белорусских» (оршанских) имений князей Сангушек из Архива Сангушек (Национальный архив в Кракове, ф. 29/637): недоимки и ссуды крестьян и мещан по ключам Смольяны, Толочин (Юзефполь), Кичин, Гаврилков, Обольцы, Горбачево, Озерцы, Неклюдов, Лемница, Буй и др. — 1776–1795. Набраны дело 1.2/881 целиком (2449 строк), дело 1.2/876 — сканы 134–145 и дело 1.2/878 — сканы 5–14. Каждая строка — человек с недоимкой или ссудой: имя и фамилия как в рукописи (по-польски), деревня, ключ, дата и за что (чинш, остаток капитала, зерно и т. п.), сумма. Индекс набран ИИ по сканам и человеком не сверен; [?] — неуверенное чтение. Деревни сопоставлены с нынешними по OpenStreetMap; около трети записей (деревни, которые не удалось уверенно найти) — только в «Документе целиком».",
+    "be": "Рахункі «беларускіх» (аршанскіх) маёнткаў князёў Сангушкаў з Архіва Сангушкаў (Нацыянальны архіў у Кракаве, ф. 29/637): нядоімкі і пазыкі сялян і мяшчан па ключах Смальяны, Талачын (Юзэфполь), Кічын, Гаўрылкаў, Абольцы, Гарбачэва, Азерцы, Няклюдаў, Лемніца, Буй і інш. — 1776–1795. Набраны справа 1.2/881 цалкам (2449 радкоў), справа 1.2/876 — сканы 134–145 і справа 1.2/878 — сканы 5–14. Кожны радок — чалавек з нядоімкай або пазыкай: імя і прозвішча як у рукапісе (па-польску), вёска, ключ, дата і за што (чынш, рэшта капіталу, збожжа і г. д.), сума. Індэкс набраны ШІ па сканах і чалавекам не звераны; [?] — няўпэўненае чытанне. Вёскі супастаўлены з цяперашнімі па OpenStreetMap; каля траціны запісаў (вёскі, якія не ўдалося ўпэўнена знайсці) — толькі ў «Дакуменце цалкам».",
+    "en": "Accounts of the “Belarusian” (Orša) estates of the Sanguszko princes, Sanguszko Archive (National Archives in Kraków, fonds 29/637): arrears and loans of peasants and townspeople in the keys of Smaliany, Talačyn (Józefpol), Kičyn, Haŭrylkaŭ, Abolcy, Harbačeva, Azercy, Niakludaŭ, Lemnica, Buj and others, 1776–1795. File 1.2/881 is transcribed in full (2449 lines), file 1.2/876 scans 134–145 and file 1.2/878 scans 5–14. Each line is a person with an arrear or loan: name as in the manuscript (Polish), village, key, date and purpose (rent, remaining capital, grain etc.), sum. The index was made by AI from scans and has not been checked by a person; [?] marks uncertain readings. Villages are matched to present-day ones via OpenStreetMap; about a third of the records (villages that could not be found with confidence) are only in the full document."
+   },
+   "csv": {
+    "zhiteli": "data/docs/sng-orsha/zhiteli.csv",
+    "mesta": "data/docs/sng-orsha/mesta.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "ANK Kraków, 29/637 (Archiwum Sanguszków), 1.2/881",
+     "doc": "Remanenta pieniężne kasy generalnej dóbr białoruskich 1776–1795",
+     "years": "1776–1795",
+     "leaves": "целиком",
+     "records": "жители 2449",
+     "link": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41798567"
+    },
+    {
+     "code": "ANK Kraków, 29/637 (Archiwum Sanguszków), 1.2/876",
+     "doc": "Rachunki ogólne białoruskich dóbr książąt Sanguszków (1701–1797): remanenta na ludziach, Smolany/Tołoczyn",
+     "years": "1776–1795",
+     "leaves": "сканы 134–145",
+     "records": "жители 365",
+     "link": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41798562"
+    },
+    {
+     "code": "ANK Kraków, 29/637 (Archiwum Sanguszków), 1.2/878",
+     "doc": "Rachunki ogólne białoruskich dóbr książąt Sanguszków: fragment inwentarza, regestr poborów z wsi koło Smolan",
+     "years": "1776–1795",
+     "leaves": "сканы 5–14",
+     "records": "жители 222",
+     "link": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41798564"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Влади Слав",
+     "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2",
+     "sex": "m",
+     "what": {
+      "ru": "недоимки 1776–1795 (ИИ)",
+      "be": "нядоімкі 1776–1795 (ШІ)",
+      "en": "arrears 1776–1795 (AI)"
+     }
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/sng-orsha-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/sng-orsha/zhiteli.csv"
+    }
+   ],
+   "year": "1776–1795",
+   "filter": {
+    "col": "Место (норм.)",
+    "vals": [
+     "Рыжичи"
+    ],
+    "main": [
+     "Рыжичи"
+    ]
+   },
+   "findKeys": null,
+   "siblings": [
+    "talacyn",
+    "smaljany",
+    "sybieki",
+    "krupki",
+    "viazmicy",
+    "ciulpin",
+    "sialec-arsa",
+    "pustynki",
+    "prychaby",
+    "kisialeva",
+    "bahrynava",
+    "kakoucyna",
+    "dahanouka",
+    "manastyr",
+    "niakludava",
+    "filistava",
+    "zurauli",
+    "lednievicy",
+    "scytniki",
+    "litusava",
+    "bortniki",
+    "hiermanava",
+    "semietauka",
+    "alonavicy",
+    "kryvyja",
+    "zybaly",
+    "mihulina",
+    "abolcy",
+    "voukavicy",
+    "danilkava",
+    "rasna",
+    "mazuleva",
+    "harbaceva",
+    "niakrasava",
+    "niamojta",
+    "aziercy",
+    "lemnica",
+    "uznosnaje",
+    "liplansk",
+    "miezyjova",
+    "hanysava",
+    "kucyna",
+    "karpauscyna",
+    "ryzycy",
+    "kicyna",
+    "bialenieva",
+    "zabalaccie",
+    "prusinicy",
+    "kochanava",
+    "buj-arsa",
+    "raschodna",
+    "andrejcyki-arsa",
+    "hlebausk",
+    "mikulina-arsa",
+    "klimavicy-arsa",
+    "hancarouka",
+    "cudnia",
+    "luzki",
+    "varasyly",
+    "dvorysca",
+    "duby",
+    "stryhi",
+    "krupiazyna",
+    "lisuny",
+    "ivaskava",
+    "kuliki",
+    "zavazannie",
+    "suplaki",
+    "varonina",
+    "cuvatava",
+    "piscakina",
+    "packava",
+    "cacanieva",
+    "vasilkova",
+    "subacava",
+    "pukalava",
+    "prysmaki",
+    "chvatynka",
+    "drozdava",
+    "michajlauscyna",
+    "vuhaleuscyna",
+    "kanapielcycy"
+   ],
+   "srcYear": "1776–1795",
+   "leavesWord": null,
+   "catCol": "Ключ (имение)",
+   "placeInfo": {
+    "as": "Ryżyce Małe[?], Ryżyce Mniejsze, Ryżyce Większe, Ryżyce Małe, Ryżyce",
+    "leaves": ""
+   },
+   "kindWord": {
+    "ru": "недоимки",
+    "be": "нядоімкі",
+    "en": "arrears"
+   },
+   "tab": {
+    "ru": "Недоимки",
+    "be": "Нядоімкі",
+    "en": "Arrears"
+   },
+   "tabShort": {
+    "ru": "недоим.",
+    "be": "нядоім.",
+    "en": "arr."
+   }
+  }
+ ]
+}
