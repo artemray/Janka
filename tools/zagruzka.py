@@ -11,6 +11,8 @@
         perepis     другая перепись по шаблону РС                                                        --cfg tools/rs/<key>.json
         sd1926      список домохозяев 1926                                                               --mesto <id> --as "Как в документе"
         sx1925      список хозяйств 1925                                                                 --mesto <id> --as "Как в документе"
+        sh1927      школьная перепись 1927 (ведомость учащихся)                                          --mesto <id> --as "Школа" [--razdel Лист]
+      Лист с несколькими деревнями (1925/1926) сначала разбить: tools/razdely.py ФАЙЛ --list Лист --mesto "д. X=<id>".
       Пишет запасную копию, места и описание документа, считает гроши (вручную 1 за 3 уникальные строки, --ai 1 за 10),
       собирает .xlsx для Google-таблицы и /tmp/zagruzka/<ключ>.json: строки для листов «Операции» и «Вести»,
       места для дедичества, папку на Диске и что делать с таблицей. Печатает 3–6 строк.
@@ -106,6 +108,12 @@ def vnesti(a):
         o = run(cmd); m = re.search(r'^(\S+): (\d+) хозяйств, (\d+) человек', o, re.M)
         key, n = m.group(1), int(m.group(2)); dedich = ['v:' + a.mesto]; colmap = ''
         info = {'key': key, 'rows': n, 'uniq': n, 'place': 'v:' + a.mesto, 'what': 'список хозяйств 1925' if a.vid == 'sx1925' else 'список домохозяев 1926'}
+    elif a.vid == 'sh1927':
+        if not (a.mesto and a.as_): sys.exit('нужны --mesto <id> и --as "Название школы, как в ведомости"')
+        cmd = [PY, T('shkola1927.py'), a.file, '--shkola', f'{a.as_}={a.mesto}'] + common + (['--list', a.razdel] if a.razdel else [])
+        o = run(cmd); m = re.search(r'^(\S+): (\d+) учеников, (\d+) уникальных', o, re.M)
+        key, n, u = m.group(1), int(m.group(2)), int(m.group(3)); dedich = ['v:' + a.mesto]; colmap = ''
+        info = {'key': key, 'rows': n, 'uniq': u, 'place': 'v:' + a.mesto, 'what': 'школьная перепись 1927'}
     else: sys.exit('неизвестный --vid')
     if a.vid not in ('metriki', 'obyski', 'prihozhane'):
         xp, name, reg = google_xlsx(info['key'], a.out)
@@ -259,7 +267,7 @@ def vylozhit(a):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest='cmd', required=True)
-    v = sp.add_parser('vnesti'); v.add_argument('file'); v.add_argument('--vid', required=True, choices=['metriki', 'obyski', 'prihozhane', 'rs', 'inv', 'perepis', 'sd1926', 'sx1925'])
+    v = sp.add_parser('vnesti'); v.add_argument('file'); v.add_argument('--vid', required=True, choices=['metriki', 'obyski', 'prihozhane', 'rs', 'inv', 'perepis', 'sd1926', 'sx1925', 'sh1927'])
     v.add_argument('--sender', required=True); v.add_argument('--uid', default=''); v.add_argument('--sex', default='m', choices=['m', 'f'])
     v.add_argument('--ai', action='store_true', help='ИИ-индексация: 1 грош за 10 строк, без «Проверено»')
     v.add_argument('--prihod', default=''); v.add_argument('--razdel', default=''); v.add_argument('--god', default='')

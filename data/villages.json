@@ -55373,5 +55373,293 @@
    "be": "Ельскі р-н, Кузьміцкі с/с (1926)",
    "en": "Jeĺsk district, Kuźmičy village council (1926)"
   }
+ },
+ {
+  "id": "sibiaki",
+  "name": {
+   "ru": "Сибяки",
+   "be": "Сібякі",
+   "en": "Sibiaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.453644,
+  "lng": 30.796587,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Сибяки Себяки Сібякі Sibiaki Siebiaki Себякская школа",
+  "manual": true,
+  "region": {
+   "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+   "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+   "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+  },
+  "osmId": "243046728"
+ },
+ {
+  "id": "punisca-viciebsk",
+  "name": {
+   "ru": "Пунище",
+   "be": "Пунішча",
+   "en": "Punišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.474831,
+  "lng": 30.732054,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Пунище Пунішча Punišča",
+  "manual": true,
+  "region": {
+   "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+   "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+   "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+  },
+  "osmId": "243046736"
+ },
+ {
+  "id": "kazakova-viciebsk",
+  "name": {
+   "ru": "Казаково",
+   "be": "Казакова",
+   "en": "Kazakova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.469048,
+  "lng": 30.737007,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Казаково Козаково Казакова Kazakova Kozakowo Казаковская школа",
+  "manual": true,
+  "region": {
+   "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+   "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+   "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+  },
+  "osmId": "243046733"
+ },
+ {
+  "id": "konki-viciebsk",
+  "name": {
+   "ru": "Коньки",
+   "be": "Канькі",
+   "en": "Kańki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.468533,
+  "lng": 30.854097,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Коньки Канькі Kańki Konki",
+  "manual": true,
+  "region": {
+   "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+   "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+   "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+  },
+  "osmId": "243046744"
+ },
+ {
+  "id": "slabada-drycaluki",
+  "name": {
+   "ru": "Слобода",
+   "be": "Слабада",
+   "en": "Slabada"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.391434,
+  "lng": 30.72126,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Слобода Слабада Slabada Słoboda Дрычалукская школа Дрычалуки",
+  "manual": true,
+  "region": {
+   "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+   "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+   "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+  },
+  "osmId": "243046722"
+ },
+ {
+  "id": "prianiki-viciebsk",
+  "name": {
+   "ru": "Пряники",
+   "be": "Прянікі",
+   "en": "Prianiki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Пряники Прянікі Prianiki Стукалинская школа",
+  "manual": true,
+  "region": {
+   "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+   "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+   "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+  }
+ },
+ {
+  "id": "kaspliany",
+  "name": {
+   "ru": "Каспляны",
+   "be": "Каспляны",
+   "en": "Kaspliany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.374278,
+  "lng": 30.765809,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Каспляны Kaspliany Касплянская школа",
+  "manual": true,
+  "region": {
+   "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+   "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+   "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+  },
+  "osmId": "243046716"
+ },
+ {
+  "id": "spaskaje-sumilina",
+  "name": {
+   "ru": "Спасское",
+   "be": "Спаскае",
+   "en": "Spaskaje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.36448,
+  "lng": 29.419138,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Спасское Спаскае Spaskaje Spasskoje Сиротино Шумилино",
+  "manual": true,
+  "region": {
+   "ru": "Спасский с/с, Сиротинский р-н, Витебский округ (1925–1926); ныне Шумилинский р-н",
+   "be": "Спаскі с/с, Сіроцінскі р-н, Віцебская акруга (1925–1926); цяпер Шумілінскі р-н",
+   "en": "Spaski village council, Sirocina district, Viciebsk okrug (1925–1926); now Šumilina district"
+  },
+  "osmId": "243031513"
+ },
+ {
+  "id": "spaskaje-pahost",
+  "name": {
+   "ru": "Спасское, погост",
+   "be": "Спаскае, пагост",
+   "en": "Spaskaje, pahost"
+  },
+  "kind": {
+   "ru": "погост",
+   "be": "пагост",
+   "en": "pahost (church settlement)"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Спасское погост Спасское село Спаскае пагост Spaskaje pahost Сиротино Шумилино",
+  "manual": true,
+  "region": {
+   "ru": "Спасский с/с, Сиротинский р-н, Витебский округ (1925–1926); ныне Шумилинский р-н",
+   "be": "Спаскі с/с, Сіроцінскі р-н, Віцебская акруга (1925–1926); цяпер Шумілінскі р-н",
+   "en": "Spaski village council, Sirocina district, Viciebsk okrug (1925–1926); now Šumilina district"
+  }
+ },
+ {
+  "id": "plihauki-spaskija",
+  "name": {
+   "ru": "Плиговки",
+   "be": "Плігаўкі",
+   "en": "Plihaŭki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 55.366045,
+  "lng": 29.400204,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Плиговки Плиговки Спасские Плиговки 1 Плігаўкі Plihaŭki",
+  "manual": true,
+  "nameNow": {
+   "ru": "Плиговки 1",
+   "be": "Плігаўкі 1",
+   "en": "Plihaŭki 1"
+  },
+  "region": {
+   "ru": "Спасский с/с, Сиротинский р-н, Витебский округ (1925–1926); ныне Шумилинский р-н",
+   "be": "Спаскі с/с, Сіроцінскі р-н, Віцебская акруга (1925–1926); цяпер Шумілінскі р-н",
+   "en": "Spaski village council, Sirocina district, Viciebsk okrug (1925–1926); now Šumilina district"
+  },
+  "osmId": "243031504"
+ },
+ {
+  "id": "tvierdunauka",
+  "name": {
+   "ru": "Твердуновка",
+   "be": "Цвярдуноўка",
+   "en": "Cviardunoŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Твердуновка Цвярдуноўка Cviardunoŭka Tverdunovka",
+  "manual": true,
+  "region": {
+   "ru": "Спасский с/с, Сиротинский р-н, Витебский округ (1925–1926); ныне Шумилинский р-н",
+   "be": "Спаскі с/с, Сіроцінскі р-н, Віцебская акруга (1925–1926); цяпер Шумілінскі р-н",
+   "en": "Spaski village council, Sirocina district, Viciebsk okrug (1925–1926); now Šumilina district"
+  }
  }
 ]

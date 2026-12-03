@@ -11928,6 +11928,200 @@
     "be": "скасаваны падчас калектывізацыі",
     "en": "abolished during collectivisation"
    }
+  },
+  {
+   "id": "sibiaki",
+   "name": {
+    "ru": "Сибяки",
+    "be": "Сібякі",
+    "en": "Sibiaki"
+   },
+   "region": {
+    "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+    "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+    "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+   },
+   "lat": 55.453644,
+   "lng": 30.796587,
+   "alt": "Сибяки Себяки Сібякі Sibiaki Siebiaki Себякская школа",
+   "osmId": "243046728"
+  },
+  {
+   "id": "punisca-viciebsk",
+   "name": {
+    "ru": "Пунище",
+    "be": "Пунішча",
+    "en": "Punišča"
+   },
+   "region": {
+    "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+    "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+    "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+   },
+   "lat": 55.474831,
+   "lng": 30.732054,
+   "alt": "Пунище Пунішча Punišča",
+   "osmId": "243046736"
+  },
+  {
+   "id": "kazakova-viciebsk",
+   "name": {
+    "ru": "Казаково",
+    "be": "Казакова",
+    "en": "Kazakova"
+   },
+   "region": {
+    "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+    "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+    "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+   },
+   "lat": 55.469048,
+   "lng": 30.737007,
+   "alt": "Казаково Козаково Казакова Kazakova Kozakowo Казаковская школа",
+   "osmId": "243046733"
+  },
+  {
+   "id": "konki-viciebsk",
+   "name": {
+    "ru": "Коньки",
+    "be": "Канькі",
+    "en": "Kańki"
+   },
+   "region": {
+    "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+    "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+    "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+   },
+   "lat": 55.468533,
+   "lng": 30.854097,
+   "alt": "Коньки Канькі Kańki Konki",
+   "osmId": "243046744"
+  },
+  {
+   "id": "slabada-drycaluki",
+   "name": {
+    "ru": "Слобода",
+    "be": "Слабада",
+    "en": "Slabada"
+   },
+   "region": {
+    "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+    "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+    "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+   },
+   "lat": 55.391434,
+   "lng": 30.72126,
+   "alt": "Слобода Слабада Slabada Słoboda Дрычалукская школа Дрычалуки",
+   "osmId": "243046722"
+  },
+  {
+   "id": "prianiki-viciebsk",
+   "name": {
+    "ru": "Пряники",
+    "be": "Прянікі",
+    "en": "Prianiki"
+   },
+   "region": {
+    "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+    "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+    "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+   },
+   "lat": null,
+   "lng": null,
+   "alt": "Пряники Прянікі Prianiki Стукалинская школа"
+  },
+  {
+   "id": "kaspliany",
+   "name": {
+    "ru": "Каспляны",
+    "be": "Каспляны",
+    "en": "Kaspliany"
+   },
+   "region": {
+    "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+    "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+    "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+   },
+   "lat": 55.374278,
+   "lng": 30.765809,
+   "alt": "Каспляны Kaspliany Касплянская школа",
+   "osmId": "243046716"
+  },
+  {
+   "id": "spaskaje-sumilina",
+   "name": {
+    "ru": "Спасское",
+    "be": "Спаскае",
+    "en": "Spaskaje"
+   },
+   "region": {
+    "ru": "Спасский с/с, Сиротинский р-н, Витебский округ (1925–1926); ныне Шумилинский р-н",
+    "be": "Спаскі с/с, Сіроцінскі р-н, Віцебская акруга (1925–1926); цяпер Шумілінскі р-н",
+    "en": "Spaski village council, Sirocina district, Viciebsk okrug (1925–1926); now Šumilina district"
+   },
+   "lat": 55.36448,
+   "lng": 29.419138,
+   "alt": "Спасское Спаскае Spaskaje Spasskoje Сиротино Шумилино",
+   "osmId": "243031513"
+  },
+  {
+   "id": "spaskaje-pahost",
+   "name": {
+    "ru": "Спасское, погост",
+    "be": "Спаскае, пагост",
+    "en": "Spaskaje, pahost"
+   },
+   "region": {
+    "ru": "Спасский с/с, Сиротинский р-н, Витебский округ (1925–1926); ныне Шумилинский р-н",
+    "be": "Спаскі с/с, Сіроцінскі р-н, Віцебская акруга (1925–1926); цяпер Шумілінскі р-н",
+    "en": "Spaski village council, Sirocina district, Viciebsk okrug (1925–1926); now Šumilina district"
+   },
+   "lat": null,
+   "lng": null,
+   "alt": "Спасское погост Спасское село Спаскае пагост Spaskaje pahost Сиротино Шумилино",
+   "kind": {
+    "ru": "погост",
+    "be": "пагост",
+    "en": "pahost (church settlement)"
+   }
+  },
+  {
+   "id": "plihauki-spaskija",
+   "name": {
+    "ru": "Плиговки",
+    "be": "Плігаўкі",
+    "en": "Plihaŭki"
+   },
+   "region": {
+    "ru": "Спасский с/с, Сиротинский р-н, Витебский округ (1925–1926); ныне Шумилинский р-н",
+    "be": "Спаскі с/с, Сіроцінскі р-н, Віцебская акруга (1925–1926); цяпер Шумілінскі р-н",
+    "en": "Spaski village council, Sirocina district, Viciebsk okrug (1925–1926); now Šumilina district"
+   },
+   "lat": 55.366045,
+   "lng": 29.400204,
+   "alt": "Плиговки Плиговки Спасские Плиговки 1 Плігаўкі Plihaŭki",
+   "osmId": "243031504",
+   "nameNow": {
+    "ru": "Плиговки 1",
+    "be": "Плігаўкі 1",
+    "en": "Plihaŭki 1"
+   }
+  },
+  {
+   "id": "tvierdunauka",
+   "name": {
+    "ru": "Твердуновка",
+    "be": "Цвярдуноўка",
+    "en": "Cviardunoŭka"
+   },
+   "region": {
+    "ru": "Спасский с/с, Сиротинский р-н, Витебский округ (1925–1926); ныне Шумилинский р-н",
+    "be": "Спаскі с/с, Сіроцінскі р-н, Віцебская акруга (1925–1926); цяпер Шумілінскі р-н",
+    "en": "Spaski village council, Sirocina district, Viciebsk okrug (1925–1926); now Šumilina district"
+   },
+   "lat": null,
+   "lng": null,
+   "alt": "Твердуновка Цвярдуноўка Cviardunoŭka Tverdunovka"
   }
  ]
 }

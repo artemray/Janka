@@ -55,6 +55,7 @@ def col(*keys):
 c_no, c_name = col('№'), col('Фамилия')
 c_nar = col('Народност') if col('Народност') is not None else col('Национальн')
 c_m, c_w, c_t, c_z = col('Мужск'), col('Женск'), col('Об'), col('Замечан')
+c_l = col('Лист')   # лист у каждой строки (04.12.2026); иначе --list на весь список
 if c_z is None and Y == '1925': c_z = col('промысл')   # бланк 1925, гр. 22: промыслы, ремёсла (04.12.2026)
 num = lambda s: re.sub(r'\.0$', '', s)
 # бланк 1925: (заголовок, как писать в «Семья и прочее»)
@@ -62,9 +63,9 @@ F25 = [(('землю',), 'землю: {}'), (('Пользуется',), '{}'), (
        (('грамотных',), 'грамотных {}'), (('отсутствующ',), 'отсутствующих {}'), (('Рабочих лошадей',), 'раб. лошадей {}'),
        (('Жеребят',), 'жеребят {}'), (('Рабочих волов',), 'раб. волов {}'), (('Коров',), 'коров {}'), (('Телок',), 'телок и бычков {}'),
        (('Свиней',), 'свиней {}'), (('Овец',), 'овец {}'), (('Конных',), 'молотилок конных {}'), (('Ручных',), 'молотилок ручных {}'),
-       (('Веялок',), 'веялок {}')]
+       (('Веялок',), 'веялок {}'), (('Занятых',), 'занятых лиц {}')]   # «число занятых лиц» при промысле (04.12.2026)
 C25 = [(col(*k), f) for k, f in F25] if Y == '1925' else []
-DASH = ('—', '-', '–', '')
+DASH = ('—', '-', '–', '', 'графа не заполнена')   # пометка индексатора, не текст источника
 
 out = []
 for r in grid[hi + 1:]:
@@ -80,7 +81,7 @@ for r in grid[hi + 1:]:
     z = g(c_z)
     if z and z not in DASH: rest.append(z)
     out.append({'Год': Y, 'Населённый пункт': a.as_, 'Место (id)': a.mesto, 'Фамилия': fam, 'Имя': nm,
-                'Семья и прочее': '; '.join(x for x in rest if x), 'Как у автора': raw, 'Лист': a.list or a.delo, 'Дело': DELO})
+                'Семья и прочее': '; '.join(x for x in rest if x), 'Как у автора': raw, 'Лист': g(c_l) or a.list or a.delo, 'Дело': DELO})
 
 # --- общий CSV: строки этой деревни и этого дела заменяются
 old = list(csv.DictReader(open(P(CSV), encoding='utf-8'))) if os.path.exists(P(CSV)) else []
@@ -126,11 +127,11 @@ doc = {
     'tab': T['tab'], 'tabShort': T['tabShort'], 'title': T['title'], 'year': Y,
     'filter': {'col': 'Место (id)', 'vals': [a.mesto]},
     'cols': [{'ru': 'Фамилия', 'be': 'Прозвішча', 'en': 'Surname'}, {'ru': 'Имя и отчество', 'be': 'Імя і імя па бацьку', 'en': 'Name and patronymic'},
-             T['col3'], {'ru': 'Лист', 'be': 'Ліст', 'en': 'Page'} if a.list else {'ru': 'Дело', 'be': 'Справа', 'en': 'File'}],
+             T['col3'], {'ru': 'Лист', 'be': 'Ліст', 'en': 'Page'} if (a.list or c_l is not None) else {'ru': 'Дело', 'be': 'Справа', 'en': 'File'}],
     'description': T['description'],
     'households': n,
     'csv': {'zhiteli': CSV},
-    'sources': [{'code': DELO, 'doc': T['src'], 'years': Y, 'leaves': a.list, 'records': f'хозяйств {n}', 'link': ''}],
+    'sources': [{'code': DELO, 'doc': T['src'], 'years': Y, 'leaves': a.list or ', '.join(dict.fromkeys(r['Лист'] for r in out if c_l is not None and r['Лист'])), 'records': f'хозяйств {n}', 'link': ''}],
     'downloads': [{'label': 'CSV', 'href': CSV}],
     'senders': [{k: x for k, x in {'name': a.sender, 'uid': a.uid, 'sex': a.sex, 'what': T['what']}.items() if x}],
 }

@@ -1,0 +1,112 @@
+{
+ "id": "prianiki-viciebsk",
+ "name": {
+  "ru": "Пряники",
+  "be": "Прянікі",
+  "en": "Prianiki"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Пряники Прянікі Prianiki Стукалинская школа",
+ "docs": [
+  {
+   "key": "sh1927-prianiki-viciebsk",
+   "type": "list",
+   "kind": "list",
+   "sheet": "",
+   "local": true,
+   "tab": {
+    "ru": "Ученики",
+    "be": "Вучні",
+    "en": "Pupils"
+   },
+   "tabShort": {
+    "ru": "уч.",
+    "be": "вуч.",
+    "en": "pup."
+   },
+   "title": {
+    "ru": "Ведомость учащихся (школьная перепись 1927)",
+    "be": "Ведамасць вучняў (школьны перапіс 1927)",
+    "en": "List of pupils (1927 school census)"
+   },
+   "year": "1927",
+   "filter": {
+    "col": "Место (id)",
+    "vals": [
+     "prianiki-viciebsk"
+    ]
+   },
+   "cols": [
+    {
+     "ru": "Фамилия",
+     "be": "Прозвішча",
+     "en": "Surname"
+    },
+    {
+     "ru": "Имя",
+     "be": "Імя",
+     "en": "Name"
+    },
+    {
+     "ru": "Школа, пол, возраст, семья, учёба",
+     "be": "Школа, пол, узрост, сям’я, вучоба",
+     "en": "School, sex, age, family, schooling"
+    },
+    {
+     "ru": "Лист",
+     "be": "Ліст",
+     "en": "Page"
+    }
+   ],
+   "description": {
+    "ru": "Всесоюзная школьная перепись 15 декабря 1927 года, «Ведомости учащихся школ Соцвоса»: Стукалинская школа (1 ступени), в документе — д.Пряники. Ученик (как в ведомости), пол, возраст на 15.12.1927, народность и родной язык, на чьём иждивении и чем занят отец, который год учится и с какого возраста, группа, язык обучения, где живёт и далеко ли до школы. 2 учеников (мальчиков 1, девочек 1). Индекс набран вручную; записи как в источнике.",
+    "be": "Усесаюзны школьны перапіс 15 снежня 1927 года, «Ведамасці вучняў школ Сацвыхавання»: Стукалинская школа (1 ступени) (у дакуменце — д.Пряники). Вучань (як у ведамасці), пол, узрост на 15.12.1927, народнасць і родная мова, на чыім утрыманні і чым заняты бацька, які год вучыцца і з якога ўзросту, група, мова навучання, дзе жыве і ці далёка да школы. 2 вучняў (хлопчыкаў 1, дзяўчынак 1). Індэкс набраны ўручную; запісы як у крыніцы.",
+    "en": "All-Union school census of 15 December 1927, “Lists of pupils of social-education schools”: Стукалинская школа (1 ступени) (д.Пряники in the document). Pupil (as in the list), sex, age on 15.12.1927, nationality and native language, who supports the pupil and the father’s occupation, year of schooling and age at entry, group, language of instruction, where the pupil lives and the distance to school. 2 pupils (1 boys, 1 girls). The index was typed by hand; entries are as in the source."
+   },
+   "pupils": 2,
+   "csv": {
+    "zhiteli": "data/docs/sh1927/prianiki-viciebsk.csv"
+   },
+   "sources": [
+    {
+     "code": "НАРБ, ф. 30, оп. 2, д. 5147",
+     "doc": "Школьная перепись 1927: Стукалинская школа",
+     "years": "1927",
+     "leaves": "л.54, л.54об",
+     "records": "учеников 2",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "CSV",
+     "href": "data/docs/sh1927/prianiki-viciebsk.csv"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Дзяніс",
+     "uid": "5tQQ4Qoni2MZWbQa1PCu7Nxtltj1",
+     "sex": "m",
+     "what": {
+      "ru": "школьная перепись 1927",
+      "be": "школьны перапіс 1927",
+      "en": "school census, 1927"
+     }
+    }
+   ]
+  }
+ ],
+ "lat": null,
+ "lng": null,
+ "region": {
+  "ru": "Суражский р-н, Витебский округ (1925–1927); ныне Витебский р-н",
+  "be": "Суражскі р-н, Віцебская акруга (1925–1927); цяпер Віцебскі р-н",
+  "en": "Suraž district, Viciebsk okrug (1925–1927); now Viciebsk district"
+ }
+}
