@@ -216,7 +216,8 @@ if [ -f "$(dirname "$0")/OTLADKA" ]; then echo "== отладка сверки";
 if [ -f /srv/janka/sverka-gas.log ] && [ ! -f "$(dirname "$0")/SVERKA_G" ]; then echo "== прошлая сверка записи ($(date -r /srv/janka/sverka-gas.log -u +%H:%M) UTC)"; grep -E "расхождений [0-9]+$|обновлена" /srv/janka/sverka-gas.log | tail -20; fi   # только итоги: подробности содержат имена (журнал задач публичный)
 if [ -f "$(dirname "$0")/SVERKA_G" ] && ! systemctl is-active -q janka-sverka-gas; then echo "== сверка записи: Node.js на сервере = Apps Script в Google"; curl -s http://127.0.0.1:8200/; echo
   sudo -u ubuntu timeout 900 /opt/janka/venv/bin/python /opt/janka/zapis/sverka_gas.py $(cat "$(dirname "$0")/SVERKA_G") > /tmp/sverka-gas.log 2>&1 || echo "!! сверка не дошла до конца (15 мин)"
-  sed -E 's/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' /tmp/sverka-gas.log | tail -80; sudo -u ubuntu cp /tmp/sverka-gas.log /srv/janka/sverka-gas.log; fi
+  # только итоги: подробности содержат имена и UID (журнал публичный, 03.12.2026)
+  grep -E "расхождений [0-9]+$|обновлена|не дошла" /tmp/sverka-gas.log | tail -40; sudo -u ubuntu cp /tmp/sverka-gas.log /srv/janka/sverka-gas.log; fi
 if [ -f "$(dirname "$0")/SVERKA_Z" ]; then echo "== сверка действий: сервер = Apps Script"; sleep 3; sudo -u ubuntu timeout 1200 /opt/janka/venv/bin/python /opt/janka/db/sverka_zapis.py "$(cat "$(dirname "$0")/SVERKA_Z")" 2>&1 | tail -120 || true; fi
 echo "== API"; sleep 2; curl -s http://127.0.0.1:8100/api/zdorove -o /tmp/zdorove.json || true; head -c 400 /tmp/zdorove.json; echo   # без «| head»: curl иначе падает с кодом 23
 if [ -f /srv/janka/sverka.json ]; then echo "== последняя сверка сервер = Google ($(date -r /srv/janka/sverka.json -u +%H:%M) UTC)"; jq -r '"совпало \(.sovpalo), расхождений \(.rashozhdenija)", (.podrobno|to_entries[:30][]|"  \(.key) — \(.value|if type=="array" then join("; ") else . end)")' /srv/janka/sverka.json | cut -c1-300; fi

@@ -58,6 +58,14 @@ function doPost(e) {
     if (act === 'volostNew') return out(volostNew(d, u));
     if (act === 'vest') {   // своя весть Возного (текст на трёх языках, «Что» — страница сайта) — только великий князь (03.12.2026)
       if (rank(u.localId) !== GK) return out({ ok: false, err: 'forbidden' });
+      if (d.dedupe) {   /* повторные вести о владениях (тот же человек, то же «Что», в пределах суток) — пометка «нет» в «Показывать»; ничего не удаляется */
+        const sh = vestiSheet(), v = sh.getDataRange().getValues(), seenV = {}; let n = 0;
+        for (let i = 1; i < v.length; i++) { const r = v[i]; if (String(r[1]).trim() !== 'land' || String(r[7]).trim() === 'нет') continue;
+          const k = String(r[2]) + '|' + String(r[3]).trim(), t = r[0] instanceof Date ? r[0].getTime() : 0;
+          if (seenV[k] !== undefined && Math.abs(t - seenV[k]) < 864e5) { sh.getRange(i + 1, 8).setValue('нет'); n++; } else seenV[k] = t; }
+        try { CacheService.getScriptCache().remove('vesti'); } catch (e) {}
+        return out({ ok: true, hidden: n });
+      }
       const ru = s(d.ru, 600).trim(); if (!ru) return out({ ok: false, err: 'data' });
       const what = s(d.what, 60).trim(); if (what && !/^[a-z][a-z-]*(#[a-z-]+)?$/.test(what)) return out({ ok: false, err: 'data' });
       append('Вести', [[new Date(), 'text', u.localId, what, ru, s(d.be, 600).trim(), s(d.en, 600).trim(), '']]);

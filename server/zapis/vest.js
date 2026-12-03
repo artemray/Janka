@@ -8,5 +8,5 @@ const gk = JSON.parse(G.psql(`SELECT coalesce(json_agg(json_build_array(dannye->
 if (!gk) { console.log('великий князь не найден'); process.exit(1); }
 list.forEach((v, i) => {
   let o = {}; try { o = JSON.parse(G.runAs(gk[0], Object.assign({ action: 'vest' }, v), gk[1], gk[2])); } catch (e) { o = { err: String(e.message || e) }; }
-  console.log(`весть ${i + 1}: ${o.ok ? 'ок' : 'ошибка ' + (o.err || '')} — ${String(v.ru).slice(0, 60)}…`);
+  console.log(`весть ${i + 1}: ${o.ok ? 'ок' : 'ошибка ' + (o.err || '')}${v.dedupe ? ` — скрыто повторов: ${o.hidden}` : ` — ${String(v.ru).slice(0, 60)}…`}`);
 });
