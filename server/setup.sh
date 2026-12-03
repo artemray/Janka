@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 17:30 — String(дата) как в Apps Script (пояс проекта), отладка скарбовой книги.
+# Перезапуск: 03.12.2026 17:40 — полная сверка записи (открытая и закрытая).
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
@@ -162,10 +162,10 @@ fi
 if [ -f /etc/janka/sa.json ]; then echo "== закрытые данные"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/backup/zakrytye-dannye.py || true; fi
 if [ -f "$(dirname "$0")/SVERKA_V" ]; then echo "== сверка владельцев: база = Apps Script"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/db/sverka_vladenij.py 2>&1 | tail -45 || true; fi
 if [ -f "$(dirname "$0")/OTLADKA" ]; then echo "== отладка сверки"; sudo -u ubuntu timeout 600 /opt/janka/venv/bin/python /opt/janka/zapis/otladka.py $(cat "$(dirname "$0")/OTLADKA") 2>&1 | sed -E 's/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -120 || true; fi
-if [ -f /srv/janka/sverka-gas.log ]; then echo "== прошлая сверка записи ($(date -r /srv/janka/sverka-gas.log -u +%H:%M) UTC)"; tail -80 /srv/janka/sverka-gas.log; fi
-if [ -f "$(dirname "$0")/SVERKA_G" ] && ! systemctl is-active -q janka-sverka-gas; then echo "== сверка записи запущена в фоне (итог — при следующей настройке или /srv/janka/sverka-gas.log)"; sleep 3; curl -s http://127.0.0.1:8200/; echo
-  sudo systemctl reset-failed janka-sverka-gas 2>/dev/null || true
-  sudo systemd-run -q --unit=janka-sverka-gas --uid=ubuntu -p RuntimeMaxSec=3h /bin/bash -c "/opt/janka/venv/bin/python /opt/janka/zapis/sverka_gas.py $(cat "$(dirname "$0")/SVERKA_G") > /srv/janka/sverka-gas.log 2>&1"; fi
+if [ -f /srv/janka/sverka-gas.log ] && [ ! -f "$(dirname "$0")/SVERKA_G" ]; then echo "== прошлая сверка записи ($(date -r /srv/janka/sverka-gas.log -u +%H:%M) UTC)"; tail -80 /srv/janka/sverka-gas.log; fi
+if [ -f "$(dirname "$0")/SVERKA_G" ] && ! systemctl is-active -q janka-sverka-gas; then echo "== сверка записи: Node.js на сервере = Apps Script в Google"; curl -s http://127.0.0.1:8200/; echo
+  sudo -u ubuntu timeout 900 /opt/janka/venv/bin/python /opt/janka/zapis/sverka_gas.py $(cat "$(dirname "$0")/SVERKA_G") > /tmp/sverka-gas.log 2>&1 || echo "!! сверка не дошла до конца (15 мин)"
+  sed -E 's/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' /tmp/sverka-gas.log | tail -80; sudo -u ubuntu cp /tmp/sverka-gas.log /srv/janka/sverka-gas.log; fi
 if [ -f "$(dirname "$0")/SVERKA_Z" ]; then echo "== сверка действий: сервер = Apps Script"; sleep 3; sudo -u ubuntu timeout 1200 /opt/janka/venv/bin/python /opt/janka/db/sverka_zapis.py "$(cat "$(dirname "$0")/SVERKA_Z")" 2>&1 | tail -120 || true; fi
 echo "== API"; sleep 2; curl -s http://127.0.0.1:8100/api/zdorove | head -c 400; echo
 if [ -f /srv/janka/sverka.json ]; then echo "== последняя сверка сервер = Google ($(date -r /srv/janka/sverka.json -u +%H:%M) UTC)"; jq -r '"совпало \(.sovpalo), расхождений \(.rashozhdenija)", (.podrobno|to_entries[:30][]|"  \(.key) — \(.value|if type=="array" then join("; ") else . end)")' /srv/janka/sverka.json | cut -c1-300; fi
