@@ -109,6 +109,7 @@ function srcOf(row) {
   const inY = (x) => { const m = x.years.match(/(\d{4})(?:\D+(\d{4}))?/); return m && y >= +m[1] && y <= +(m[2] || m[1]); };
   const src = (y && S_.find(inY)) || (S_.length === 1 ? S_[0] : null) || S_.find((x) => x.code) || {};
   const fs = /^[0-9A-Z]{4}-[0-9A-Z]{3,4}-[0-9A-Z]{3,4}$/.test(kadr) ? 'https://www.familysearch.org/ark:/61903/3:1:' + kadr : '';   /* кадр FamilySearch — сразу на скан */
+  { const m = /^(\d+[а-я]?)\s*:\s*(.+)$/i.exec(list), d = /д\.\s*(\d+[а-я]?)\s*$/i.exec(src.code || ''); if (m && d && m[1] === d[1]) list = m[2].trim(); }   /* «1312: 4об» при д. 1312 → «4об» */
   return { delo: src.code || '', list, kadr, kadrLink: fs, link: /^https?:/.test(src.link || '') ? src.link : '' };
 }
 const srcText = (x) => [x.delo || L3('дело не указано', 'справа не пазначана', 'file not given'), x.list ? L3('л. ', 'арк. ', 'f. ') + x.list : L3('лист не указан', 'аркуш не пазначаны', 'folio not given'), x.kadr ? L3('кадр ', 'кадр ', 'frame ') + x.kadr : '', x.kadrLink || x.link].filter(Boolean).join(' · ');
