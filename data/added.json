@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:litviany#vyp-vyp-cgia-2292-2-69",
+  "title": {
+   "ru": "Выписки о крещении шляхты, первая половина XIX века",
+   "be": "Выпіскі аб хрышчэнні шляхты, першая палова XIX стагоддзя",
+   "en": "Baptism extracts of the nobility, first half of the 19th century"
+  },
+  "code": {
+   "ru": "ЦГИА СПб, ф. 2292, оп. 2, д. 69 · 186 записей",
+   "be": "ЦГИА СПб, ф. 2292, оп. 2, д. 69 · 186 запісаў",
+   "en": "ЦГИА СПб, ф. 2292, оп. 2, д. 69 · 186 entries"
+  },
+  "href": "prihod.html?p=litviany#doc=vyp",
+  "date": "2026-12-04T00:06:37+01:00",
+  "n": 186
+ },
+ {
   "key": "p:budslau-kasciol",
   "title": {
    "ru": "Будслав — метрические книги 1912–1918",

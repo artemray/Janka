@@ -66,6 +66,16 @@ for e in J('data/docs/per/index.json'):
                             'be': f"{nm['be']} — " + ('пераход у каталіцтва' if kat else 'пераход у праваслаўе') + f", {e['years']}",
                             'en': f"{nm['en']} — " + ('conversion to Catholicism' if kat else 'conversion to Orthodoxy') + f", {e['years']}"},
                   'code': {l: ' · '.join(x for x in [short(e['source']['code']), c2[l]] if x) for l in c2}, 'href': f"prihod.html?p={pid}#doc=conv", 'path': e['csv']})
+# выписки из дел по нескольким храмам (data/docs/vyp, 04.12.2026) — строкой храма с наибольшим числом строк: «p:<храм>#vyp-<ключ>»
+try: _vx = J('data/docs/vyp/index.json')
+except Exception: _vx = []
+for e in _vx:
+    _rows = list(_pc.DictReader(open(R + e['csv'], encoding='utf-8')))
+    _c = collections.Counter(x for r in _rows for x in (r.get('Храм (id)') or '').split() if x)
+    if not _c: continue
+    pid = _c.most_common(1)[0][0]; c2 = forms(len(_rows), *REC)
+    items.append({'key': f"p:{pid}#vyp-{e['key']}", 'title': e['title'], 'code': {l: ' · '.join(x for x in [e['shifr'], c2[l]] if x) for l in c2},
+                  'href': f"prihod.html?p={pid}#doc=vyp", 'path': e['csv']})
 # документы мест: группа = одинаковое название документа (папка data/docs/<ключ>)
 V = {v['id']: v for v in J('data/villages.json')}
 G = collections.OrderedDict()

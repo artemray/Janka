@@ -841,5 +841,21 @@
    "local": true,
    "doc": "Список униатов 1835–1836 гг. (выписки)"
   }
+ ],
+ "vyp": [
+  "vyp-cgia-2292-2-69"
+ ],
+ "senders": [
+  {
+   "name": "Игорь",
+   "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+   "sex": "m",
+   "sec": "vyp",
+   "what": {
+    "ru": "выписки о крещении шляхты, ЦГИА СПб 2292-2-69",
+    "be": "выпіскі аб хрышчэнні шляхты, ЦДГА СПб 2292-2-69",
+    "en": "baptism extracts of the nobility, CSHA SPb 2292-2-69"
+   }
+  }
  ]
 }

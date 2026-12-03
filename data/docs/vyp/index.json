@@ -1,0 +1,43 @@
+[
+ {
+  "key": "vyp-cgia-2292-2-69",
+  "shifr": "ЦГИА СПб, ф. 2292, оп. 2, д. 69",
+  "csv": "data/docs/vyp/cgia-2292-2-69.csv",
+  "n": 186,
+  "title": {
+   "ru": "Выписки о крещении шляхты, первая половина XIX века",
+   "be": "Выпіскі аб хрышчэнні шляхты, першая палова XIX стагоддзя",
+   "en": "Baptism extracts of the nobility, first half of the 19th century"
+  },
+  "about": {
+   "ru": "Дело ЦГИА СПб (ф. 2292, оп. 2, д. 69) — выписки о крещении шляхты из метрических книг церквей и костёлов. Индекс по листам: храм, фамилии на листе, у части — сама выписка (дата, ребёнок, родители, кумовья, место). Строка только с храмом — лист, с которого в деле начинаются выписки этого храма. Индекс набран вручную; записи даны как в источнике.",
+   "be": "Справа ЦДГА СПб (ф. 2292, воп. 2, спр. 69) — выпіскі аб хрышчэнні шляхты з метрычных кніг цэркваў і касцёлаў. Індэкс па аркушах: храм, прозвішчы на аркушы, у часткі — сама выпіска (дата, дзіця, бацькі, хросныя, месца). Радок толькі з храмам — аркуш, з якога ў справе пачынаюцца выпіскі гэтага храма. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+   "en": "File of the Central State Historical Archive in St Petersburg (fond 2292, inv. 2, file 69): baptism extracts of the nobility from the registers of Orthodox and Catholic churches. Indexed by leaf: church, surnames on the leaf, and for some the extract itself (date, child, parents, godparents, place). A row with only a church marks the leaf where that church’s extracts begin. Indexed by hand; records are given as in the source."
+  },
+  "churches": [
+   "cyki",
+   "haruciski",
+   "kojdanava",
+   "kojdanava-kasciol",
+   "krysava",
+   "litviany",
+   "navasady",
+   "novy-svierzan",
+   "rakau-kasciol",
+   "rubiazevicy",
+   "rubiazevicy-kasciol",
+   "rudzica",
+   "stankava",
+   "staraje-sialo",
+   "stary-svierzan",
+   "tonava-slabada",
+   "zasullie"
+  ],
+  "tab": {
+   "ru": "Выписки о крещении шляхты (ЦГИА СПб 2292-2-69)",
+   "be": "Выпіскі аб хрышчэнні шляхты (ЦДГА СПб 2292-2-69)",
+   "en": "Baptism extracts of the nobility (CSHA SPb 2292-2-69)"
+  },
+  "years": "первая половина XIX в."
+ }
+]

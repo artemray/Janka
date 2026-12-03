@@ -457,5 +457,21 @@
   }
  ],
  "alt": "Чики Чыкі Czyki Čyki Chiki",
- "sheet": "1fOeR_BwJJsZxgap-1JlMvmiZ9GYEMPvmY0wJXVz-90Y"
+ "sheet": "1fOeR_BwJJsZxgap-1JlMvmiZ9GYEMPvmY0wJXVz-90Y",
+ "vyp": [
+  "vyp-cgia-2292-2-69"
+ ],
+ "senders": [
+  {
+   "name": "Игорь",
+   "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+   "sex": "m",
+   "sec": "vyp",
+   "what": {
+    "ru": "выписки о крещении шляхты, ЦГИА СПб 2292-2-69",
+    "be": "выпіскі аб хрышчэнні шляхты, ЦДГА СПб 2292-2-69",
+    "en": "baptism extracts of the nobility, CSHA SPb 2292-2-69"
+   }
+  }
+ ]
 }

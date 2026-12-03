@@ -522,5 +522,21 @@
   "per-136-1-41749",
   "per-136-1-41750",
   "per-rakau-arhiu-1905"
+ ],
+ "vyp": [
+  "vyp-cgia-2292-2-69"
+ ],
+ "senders": [
+  {
+   "name": "Игорь",
+   "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+   "sex": "m",
+   "sec": "vyp",
+   "what": {
+    "ru": "выписки о крещении шляхты, ЦГИА СПб 2292-2-69",
+    "be": "выпіскі аб хрышчэнні шляхты, ЦДГА СПб 2292-2-69",
+    "en": "baptism extracts of the nobility, CSHA SPb 2292-2-69"
+   }
+  }
  ]
 }

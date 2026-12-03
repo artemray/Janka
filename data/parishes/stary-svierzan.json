@@ -78,5 +78,21 @@
   }
  ],
  "alt": "Старый Свержень Стары Свержань Stary Svieržań Stary Świerżeń Свержень Старый Старосвержанская церковь Церковь Рождества Богородицы",
- "sheet": "1IUD4T13K8jMNYKSgztVEzb3yB9dHpASdXXbOV9wyXhA"
+ "sheet": "1IUD4T13K8jMNYKSgztVEzb3yB9dHpASdXXbOV9wyXhA",
+ "vyp": [
+  "vyp-cgia-2292-2-69"
+ ],
+ "senders": [
+  {
+   "name": "Игорь",
+   "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+   "sex": "m",
+   "sec": "vyp",
+   "what": {
+    "ru": "выписки о крещении шляхты, ЦГИА СПб 2292-2-69",
+    "be": "выпіскі аб хрышчэнні шляхты, ЦДГА СПб 2292-2-69",
+    "en": "baptism extracts of the nobility, CSHA SPb 2292-2-69"
+   }
+  }
+ ]
 }

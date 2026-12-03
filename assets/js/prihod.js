@@ -89,6 +89,8 @@
 
   /* дела о переходе в православие / католичество, где упомянут этот храм */
   var CONV_P = data.conv && data.conv.length ? drawConv() : null, LIST_SET = null, METR_YRS = '';
+  /* выписки из дел о шляхте (data/docs/vyp, 04.12.2026): новое дело по нескольким храмам — свои строки у каждого храма */
+  var VYP_P = data.vyp && data.vyp.length ? drawVyp() : null;
   drawSostav();
   document.addEventListener('janka-user', () => drawSostav());
   /* «Деревни прихода»: состав по справочникам (data/spravochnik/sostav-prihodov.json → tools/sostav.py), ревизиям или спискам;
@@ -191,6 +193,37 @@
     let tm; q.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(show, 150); });
     ul.addEventListener('click', (e) => { const li = e.target.closest('[data-i]'); if (!li) return; const x = found[+li.dataset.i]; send('add', x.key, x.ru); });
   }
+  async function drawVyp() {
+    const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
+    let idx = [], vills = [];
+    try { [idx, vills] = await Promise.all([loadJSON('data/docs/vyp/index.json'), loadJSON('data/villages.json').catch(() => [])]); } catch (e) { return; }
+    const vb = Object.fromEntries(vills.map((x) => [x.id, x]));
+    const dd = idx.filter((x) => data.vyp.includes(x.key)); if (!dd.length) return;
+    const rows = (await Promise.all(dd.map(async (x) => { try { return (await loadCSV(x.csv)).map((r) => ({ r, x })); } catch (e) { return []; } }))).flat()
+      .filter(({ r }) => (r['Храм (id)'] || '').split(' ').includes(id))
+      .map(({ r, x }) => ({ r, x, words: words([r['Фамилия'], r['Запись'], r['Место (как в деле)'], r['Храм (как в деле)'], r['Лист']].join(' ')) }));
+    if (!rows.length) return;
+    const d0 = dd[0];
+    $('vyp-sec').hidden = false;
+    $('vyp-title').textContent = pick(d0.title);
+    $('vyp-intro').textContent = pick(d0.about) + ' ' + L3(`Здесь — строки этого храма (${d0.shifr}).`, `Тут — радкі гэтага храма (${d0.shifr}).`, `Shown: rows for this church (${d0.shifr}).`);
+    $('vq').placeholder = t('searchPh'); $('vq-label').textContent = t('searchPh');
+    const H = [L3('Лист', 'Аркуш', 'Leaf'), L3('Храм (как в деле)', 'Храм (як у справе)', 'Church (as written)'), L3('Дата', 'Дата', 'Date'), L3('Фамилия', 'Прозвішча', 'Surname'), L3('Запись', 'Запіс', 'Entry'), L3('Место', 'Месца', 'Place')];
+    $('vthead').innerHTML = `<tr>${H.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
+    const draw = () => {
+      const q = $('vq').value.trim(), m = q ? makeMatcher(q) : null;
+      const list = rows.filter((o) => !m || m(o.words));
+      $('vtbody').innerHTML = list.map(({ r }) => { const ids = (r['Место (id)'] || '').split(' ').filter((x) => vb[x]);
+        const pl = ids.length ? ids.map((v) => `<a href="derevnja.html?v=${encodeURIComponent(v)}">${esc(pick(vb[v].name))}</a>`).join(', ') + (r['Место (как в деле)'] ? `<span class="hhn">${esc(r['Место (как в деле)'])}</span>` : '') : esc(r['Место (как в деле)']);
+        return `<tr data-id="${esc(r.ID)}"><td class="nowrap" style="font-size:12.5px">${esc(L3('л. ', 'арк. ', 'f. ') + r['Лист'])}</td><td style="font-size:13px">${esc(r['Храм (как в деле)'])}</td><td class="nowrap">${esc(r['Дата'] || r['Год'])}</td><td>${esc(r['Фамилия'])}</td><td style="font-size:13px">${esc(r['Запись'])}</td><td>${pl}</td></tr>`; }).join('')
+        || `<tr><td colspan="6">${esc(t('notFound'))}</td></tr>`;
+      $('vcount').textContent = t('shown').replace('%', list.length.toLocaleString('ru-RU')).replace('#', rows.length.toLocaleString('ru-RU'));
+    };
+    let tm; $('vq').addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(draw, 200); });
+    draw();
+    return d0;
+  }
+
   async function drawConv() {
     const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
     let idx = [], vills = [];
@@ -249,6 +282,7 @@
      метрики, каждый год списка прихожан, переход в другое вероисповедание; виден только выбранный; ?…#doc=lists-1891 */
   async function docBar() {
     try { await CONV_P; } catch (e) {}
+    let VYP = null; try { VYP = await VYP_P; } catch (e) {}
     const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
     const docs = [];
     if (!$('records-sec').hidden) {
@@ -259,6 +293,7 @@
       const ys = [...$('ltabs').querySelectorAll('button')].map((b) => b.dataset.y);
       (ys.length ? ys : [(data.lists[data.lists.length - 1] || {}).year]).forEach((y) => docs.push({ k: 'lists-' + y, y, secs: ['lists-sec'], name: L3('Список прихожан ', 'Спіс парафіян ', 'Parishioners, ') + y }));
     }
+    if (!$('vyp-sec').hidden && VYP) docs.push({ k: 'vyp', secs: ['vyp-sec'], name: pick(VYP.tab || VYP.title) });
     if (!$('conv-sec').hidden) docs.push({ k: 'conv', secs: ['conv-sec'], name: L3('Переход в другое вероисповедание', 'Пераход у іншае веравызнанне', 'Change of confession') });
     const bar = $('dtabs');
     if (docs.length < 2) { bar.hidden = true; return; }

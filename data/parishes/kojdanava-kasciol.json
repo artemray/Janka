@@ -396,6 +396,17 @@
     "en": "list of parishioners, 1891"
    },
    "uid": "Bt3X8NR5oGgTxLIqs6pJihNabBU2"
+  },
+  {
+   "name": "Игорь",
+   "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+   "sex": "m",
+   "sec": "vyp",
+   "what": {
+    "ru": "выписки о крещении шляхты, ЦГИА СПб 2292-2-69",
+    "be": "выпіскі аб хрышчэнні шляхты, ЦДГА СПб 2292-2-69",
+    "en": "baptism extracts of the nobility, CSHA SPb 2292-2-69"
+   }
   }
  ],
  "lists": [
@@ -406,5 +417,8 @@
    "csv": "data/parishes/kojdanava-kasciol/prihozhane-1891.csv",
    "placesCsv": "data/parishes/kojdanava-kasciol/mesta-1891.csv"
   }
+ ],
+ "vyp": [
+  "vyp-cgia-2292-2-69"
  ]
 }

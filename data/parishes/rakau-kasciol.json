@@ -217,9 +217,23 @@
     "be": "спіс тых, хто перайшоў у каталіцтва, 1905 (уручную)",
     "en": "list of converts to Catholicism, 1905 (by hand)"
    }
+  },
+  {
+   "name": "Игорь",
+   "uid": "38RkzEGZlHbUzThlzb0bm4uxzZz1",
+   "sex": "m",
+   "sec": "vyp",
+   "what": {
+    "ru": "выписки о крещении шляхты, ЦГИА СПб 2292-2-69",
+    "be": "выпіскі аб хрышчэнні шляхты, ЦДГА СПб 2292-2-69",
+    "en": "baptism extracts of the nobility, CSHA SPb 2292-2-69"
+   }
   }
  ],
  "conv": [
   "per-rakau-arhiu-1905"
+ ],
+ "vyp": [
+  "vyp-cgia-2292-2-69"
  ]
 }
