@@ -293,8 +293,9 @@
       if (!got.length) throw 0;
       const nm = await landNames(got.flatMap(([k]) => r[k].lands || []));
       box.querySelector('.r-top-list').innerHTML = got.map(([k, title]) => { const P = r[k], sx = P.sex === 'f' ? 'f' : 'm';
-        return `<div class="r-top-it"><img src="img/ava/${AV[P.rank] || 'k'}-${sx}1.webp" alt="" width="52" height="52" loading="lazy"><div><small>${esc(typeof title === 'function' ? title(P.sex === 'f') : title)}</small><b>${esc(P.name)}</b>${P.tag ? ` <small class="p-tag">@${esc(P.tag)}</small>` : ''}<span data-full="${esc(status(P, nm))}">${esc(status(P, nm))}</span></div></div>`; }).join('');
-      fitTitles(box); if (!window.__rTopRz) { window.__rTopRz = 1; let t; window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => fitTitles(box), 150); }); }
+        return `<div class="r-top-it"><img src="img/ava/${AV[P.rank] || 'k'}-${sx}1.webp" alt="" width="52" height="52" loading="lazy"><div><small>${esc(typeof title === 'function' ? title(P.sex === 'f') : title)}</small>${P.uid ? `<span class="ded" tabindex="0" data-person="${esc(P.uid)}" data-keep="1"><b>${esc(P.name)}</b><span class="ded-card" role="tooltip"><span class="ded-h"><b>${esc(P.name)}</b></span></span></span>` : `<b>${esc(P.name)}</b>`}<span data-full="${esc(status(P, nm))}">${esc(status(P, nm))}</span></div></div>`; }).join('');
+      fitTitles(box);
+      (function cl(n) { if (window.JankaPersonClouds) window.JankaPersonClouds(box); else if (n < 40) setTimeout(() => cl(n + 1), 250); })(0);   /* облачко человека, как у держателей (03.12.2026) */ if (!window.__rTopRz) { window.__rTopRz = 1; let t; window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => fitTitles(box), 150); }); }
     } catch (e) { box.hidden = true; }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadRating); else setTimeout(loadRating, 0);

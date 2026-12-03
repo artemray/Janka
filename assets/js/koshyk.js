@@ -172,6 +172,11 @@ function dedCard(uid, P) {
   let els = [];
   for (let i = 0; i < 60; i++) { els = [...document.querySelectorAll('.sender .ded[data-person]')]; if (els.length) break; await new Promise((r) => setTimeout(r, 250)); }
   if (!els.length) return;
+  await personClouds(els);
+})();
+/* облачко человека для любых .ded[data-person] (решение автора 03.12.2026: и у «Первых в Державе») — window.JankaPersonClouds(корень) */
+async function personClouds(els) {
+  if (!els.length || !window.JANKA_EDITS) return;
   const uids = [...new Set(els.map((e) => e.dataset.person))];
   const o = await loadOwners().catch(() => null), P = Object.assign({}, (o && o.people) || {});
   const need = uids.filter((u) => !P[u]);
@@ -180,11 +185,12 @@ function dedCard(uid, P) {
   await loadNames(have.flatMap((u) => P[u].lands || []));
   els.forEach((el) => { const u = el.dataset.person, x = P[u]; if (!x) return;
     const old = el.querySelector('.ded-card'); if (old) old.outerHTML = dedCard(u, x);
-    const nb = el.querySelector(':scope > b'); if (nb && x.name) nb.textContent = x.name;   /* имя — нынешнее, из «Людей» (02.12.2026) */
+    const nb = el.querySelector(':scope > b'); if (nb && x.name && !el.dataset.keep) nb.textContent = x.name;   /* имя — нынешнее, из «Людей» (02.12.2026); в рейтинге — как есть (только имя) */
     const b = el.querySelector('.ded-write'); if (b) b.addEventListener('click', (e) => { e.preventDefault();
       if (window.JankaWrite) window.JankaWrite(u, x.name); else if (window.JankaLogin) window.JankaLogin(); });
   });
-})();
+}
+window.JankaPersonClouds = (root) => personClouds([...(root || document).querySelectorAll('.ded[data-person]')]);
 
 /* дедич на странице храма или места: «Дедич: <имя аккаунта>»; при наведении — карточка (его владения, правки) и «Написать» */
 (async function () {

@@ -102,7 +102,8 @@ function send(payload, id, log, onApplied, onDone) {
    Уходит с правкой (src), разбирающий видит, где смотреть оригинал. */
 function srcOf(row) {
   const g = (...k) => { for (const x of k) { const v = String(row[x] || '').trim(); if (v) return v; } return ''; };
-  const list = g('Лист', 'Листы', 'Лист / кадр', 'Лист (кадр)', 'Страница'), kadr = g('Кадр');
+  let list = g('Лист', 'Листы', 'Лист / кадр', 'Лист (кадр)', 'Страница'), kadr = g('Кадр');
+  const lm = /(?:^|[\s,])(?:л|арк|f)\.\s*(.+)$/i.exec(list); if (lm) list = lm[1].trim();   /* «ЗГАМол 393-2-35, л. 2» → «2»: дело и так в строке */
   const y = +(g('Год') || g('Дата', 'Дата крещения').slice(0, 4)) || 0;
   const S_ = (window.JankaSources || []).map((x) => ({ code: x.code || (x.row && x.row['Архив, шифр']) || '', link: x.link || '', years: String(x.years || '') }));
   const inY = (x) => { const m = x.years.match(/(\d{4})(?:\D+(\d{4}))?/); return m && y >= +m[1] && y <= +(m[2] || m[1]); };

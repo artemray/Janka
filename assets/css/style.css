@@ -1132,9 +1132,9 @@ b.hit { font-weight: 700; color: var(--ink); }
 .r-top-it:first-child { border-top: 0; padding-top: 0; }
 .r-top-it:last-child { padding-bottom: 0; }
 .r-top-it img { flex: 0 0 38px; width: 38px; height: 38px; border-radius: 50%; object-fit: cover; background: var(--line2); }
-.r-top-it small { display: block; font-size: 10.5px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
-.r-top-it b { display: block; font: 700 15px/1.25 var(--serif); color: var(--ink); }
-.r-top-it span { display: block; font-size: 9.5px; color: var(--ink2); line-height: 1.35; }   /* титулы на ~27 % мельче, не больше двух строк (03.12.2026; обрезает pravila.js fitTitles) */
+.r-top-it > div > small { display: block; font-size: 10.5px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.r-top-it > div > b, .r-top-it > div > .ded > b { display: block; font: 700 15px/1.25 var(--serif); color: var(--ink); }
+.r-top-it span[data-full] { display: block; font-size: 9.5px; color: var(--ink2); line-height: 1.35; }   /* титулы на ~27 % мельче, не больше двух строк (03.12.2026; обрезает pravila.js fitTitles) */
 .wal-hide { display: flex; gap: 8px; align-items: flex-start; margin: 10px 0; font-size: 12px; line-height: 1.35; color: var(--muted); cursor: pointer; }
 .wal-hide input { margin-top: 1px; flex: none; }
 .r-example .r-ex2 { margin: 8px 0 0; padding-top: 6px; border-top: 1px solid var(--line2); font-size: 13px; color: var(--muted); }
@@ -1225,3 +1225,6 @@ b.hit { font-weight: 700; color: var(--ink); }
 .fix-src { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
 .fix-src a, .rz-src a { color: var(--teal); }
 .rz-src { color: var(--muted); font-size: 13px; }
+
+/* «Первые в Державе»: имя с облачком человека, как у держателей (03.12.2026) */
+.r-top-it > div > .ded { display: inline-block; }
