@@ -61,7 +61,7 @@ function doPost(e) {
       if (d.dedupe) {   /* повторные вести о владениях (тот же человек, то же «Что», в пределах суток) — пометка «нет» в «Показывать»; ничего не удаляется */
         const sh = vestiSheet(), v = sh.getDataRange().getValues(), seenV = {}; let n = 0;
         for (let i = 1; i < v.length; i++) { const r = v[i]; if (String(r[1]).trim() !== 'land' || String(r[7]).trim() === 'нет') continue;
-          const k = String(r[2]) + '|' + String(r[3]).trim(), t = r[0] instanceof Date ? r[0].getTime() : 0;
+          const k = String(r[2]) + '|' + String(r[3]).split(',').map((x) => toV(x.trim())).sort().join(','), t =   /* o:<OSM> и v:<адрес сайта> — одно место */ r[0] instanceof Date ? r[0].getTime() : 0;
           if (seenV[k] !== undefined && Math.abs(t - seenV[k]) < 864e5) { sh.getRange(i + 1, 8).setValue('нет'); n++; } else seenV[k] = t; }
         try { CacheService.getScriptCache().remove('vesti'); } catch (e) {}
         return out({ ok: true, hidden: n });
