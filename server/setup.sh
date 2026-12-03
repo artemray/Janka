@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 18:50 — письма и воспоминания в базе (fs), перенос из Firestore, проба.
+# Перезапуск: 03.12.2026 18:55 — флаги пробы и переноса сняты.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
