@@ -2447,5 +2447,31 @@
    "hh": 384,
    "places": 186
   }
+ },
+ {
+  "id": "pabalava",
+  "name": {
+   "ru": "Поболово",
+   "be": "Побалава",
+   "en": "Pobalava"
+  },
+  "church": {
+   "ru": "Поболовская церковь, униатская",
+   "be": "Побалаўская царква, уніяцкая",
+   "en": "Church of Pobalava, Uniate"
+  },
+  "rite": "east",
+  "lat": 53.016042,
+  "lng": 29.777922,
+  "coverage": 1,
+  "years": "1747–1802",
+  "stats": {
+   "b": 1105,
+   "m": 23,
+   "d": 2
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Поболово Побалава Pobalava Pobolowo Бобруйский"
  }
 ]
