@@ -46,7 +46,7 @@ if not os.path.exists(vf): sys.exit(f'нет страницы места {vf}')
 # --- чтение: колонки по заголовкам бланка
 ws = openpyxl.load_workbook(a.xlsx, data_only=True).active
 grid = [[('' if c is None else str(c).strip()) for c in r] for r in ws.iter_rows(values_only=True)]
-hi = next(i for i, r in enumerate(grid) if any('Фамилия' in c for c in r))
+hi = next(i for i, r in enumerate(grid) if any('фамилия' in c.lower() for c in r))   # бывает и «ФАМИЛИЯ» (04.12.2026)
 H = grid[hi]
 def col(*keys):
     for j, h in enumerate(H):
@@ -55,6 +55,7 @@ def col(*keys):
 c_no, c_name = col('№'), col('Фамилия')
 c_nar = col('Народност') if col('Народност') is not None else col('Национальн')
 c_m, c_w, c_t, c_z = col('Мужск'), col('Женск'), col('Об'), col('Замечан')
+if c_z is None and Y == '1925': c_z = col('промысл')   # бланк 1925, гр. 22: промыслы, ремёсла (04.12.2026)
 num = lambda s: re.sub(r'\.0$', '', s)
 # бланк 1925: (заголовок, как писать в «Семья и прочее»)
 F25 = [(('землю',), 'землю: {}'), (('Пользуется',), '{}'), (('посев',), 'посев: {}'), (('Всего душ',), 'душ {}'),
