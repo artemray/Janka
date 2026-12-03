@@ -1,0 +1,118 @@
+{
+ "id": "majdan-naraula",
+ "name": {
+  "ru": "Майдан",
+  "be": "Майдан",
+  "en": "Majdan"
+ },
+ "kind": {
+  "ru": "колония",
+  "be": "калонія",
+  "en": "colony"
+ },
+ "parish": null,
+ "alt": "Майдан Majdan колония Майдан Берёзовский с/с Новый Майдан Новы Майдан Novy Majdan",
+ "docs": [
+  {
+   "key": "sd1926-majdan-naraula",
+   "type": "list",
+   "kind": "list",
+   "sheet": "",
+   "local": true,
+   "tab": {
+    "ru": "Домохозяева",
+    "be": "Гаспадары",
+    "en": "Householders"
+   },
+   "tabShort": {
+    "ru": "дом.",
+    "be": "гасп.",
+    "en": "hh."
+   },
+   "title": {
+    "ru": "Список домохозяев (перепись 1926)",
+    "be": "Спіс гаспадароў (перапіс 1926)",
+    "en": "List of householders (1926 census)"
+   },
+   "year": "1926",
+   "filter": {
+    "col": "Место (id)",
+    "vals": [
+     "majdan-naraula"
+    ]
+   },
+   "cols": [
+    {
+     "ru": "Фамилия",
+     "be": "Прозвішча",
+     "en": "Surname"
+    },
+    {
+     "ru": "Имя и отчество",
+     "be": "Імя і імя па бацьку",
+     "en": "Name and patronymic"
+    },
+    {
+     "ru": "Народность и листки (муж., жен., всего)",
+     "be": "Народнасць і лісткі (муж., жан., усяго)",
+     "en": "Nationality and census sheets (male, female, total)"
+    },
+    {
+     "ru": "Лист",
+     "be": "Ліст",
+     "en": "Page"
+    }
+   ],
+   "description": {
+    "ru": "Всесоюзная перепись населения 1926 года, «Список домохозяев» (в документе — Колония Майдан): домохозяин (как в бланке), народность и число личных листков, составленных на членов хозяйства, — мужского, женского и обоего пола. 24 хозяйств, 136 человек по листкам. Индекс набран вручную; записи как в источнике.",
+    "be": "Усесаюзны перапіс насельніцтва 1926 года, «Спіс гаспадароў» (у дакуменце — Колония Майдан): гаспадар (як у бланку), народнасць і колькасць асабовых лісткоў, складзеных на членаў гаспадаркі, — мужчынскага, жаночага і абодвух полаў. 24 гаспадарак, 136 чалавек паводле лісткоў. Індэкс набраны ўручную; запісы як у крыніцы.",
+    "en": "1926 All-Union census, “List of householders” (Колония Майдан in the document): head of household (as on the form), nationality and the number of personal census sheets filled in for the household — male, female and total. 24 households, 136 people by the sheets. The index was typed by hand; entries are as in the source."
+   },
+   "households": 24,
+   "csv": {
+    "zhiteli": "data/docs/sd1926/majdan-naraula.csv"
+   },
+   "sources": [
+    {
+     "code": "НАРБ, ф. 30, оп. 2, д. 6321",
+     "doc": "Перепись 1926 г., список домохозяев: Колония Майдан",
+     "years": "1926",
+     "leaves": "л. 118",
+     "records": "хозяйств 24",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "CSV",
+     "href": "data/docs/sd1926/majdan-naraula.csv"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Екатерина Лопорт",
+     "uid": "DINjGE2zmPVdJxoBpRuLUv78jCH2",
+     "sex": "f",
+     "what": {
+      "ru": "список домохозяев 1926",
+      "be": "спіс гаспадароў 1926",
+      "en": "list of householders, 1926"
+     }
+    }
+   ]
+  }
+ ],
+ "lat": 51.5734,
+ "lng": 29.6744,
+ "nameNow": {
+  "ru": "позже д. Новый Майдан, упразднена после аварии на ЧАЭС",
+  "be": "пазней в. Новы Майдан, скасавана пасля аварыі на ЧАЭС",
+  "en": "later Novy Majdan, abandoned after the Chernobyl disaster"
+ },
+ "region": {
+  "ru": "Наровлянский р-н",
+  "be": "Нараўлянскі р-н",
+  "en": "Naraŭla district"
+ },
+ "osmId": "243038011"
+}

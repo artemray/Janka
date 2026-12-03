@@ -55312,5 +55312,66 @@
    "be": "Ракаўская гміна, Валожынскі павет (1938)",
    "en": "Raków commune, Wołożyn county (1938)"
   }
+ },
+ {
+  "id": "majdan-naraula",
+  "name": {
+   "ru": "Майдан",
+   "be": "Майдан",
+   "en": "Majdan"
+  },
+  "kind": {
+   "ru": "колония",
+   "be": "калонія",
+   "en": "colony"
+  },
+  "lat": 51.5734,
+  "lng": 29.6744,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Майдан Majdan колония Майдан Берёзовский с/с Новый Майдан Новы Майдан Novy Majdan",
+  "manual": true,
+  "nameNow": {
+   "ru": "позже д. Новый Майдан, упразднена после аварии на ЧАЭС",
+   "be": "пазней в. Новы Майдан, скасавана пасля аварыі на ЧАЭС",
+   "en": "later Novy Majdan, abandoned after the Chernobyl disaster"
+  },
+  "region": {
+   "ru": "Наровлянский р-н",
+   "be": "Нараўлянскі р-н",
+   "en": "Naraŭla district"
+  },
+  "osmId": "243038011"
+ },
+ {
+  "id": "usoh-jelsk",
+  "name": {
+   "ru": "Усох",
+   "be": "Усох",
+   "en": "Usoch"
+  },
+  "kind": {
+   "ru": "хутор",
+   "be": "хутар",
+   "en": "farmstead"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Усох Усохи Usoch хутор Усох Кузьмичский с/с Каролинский р-н",
+  "manual": true,
+  "nameNow": {
+   "ru": "упразднён во время коллективизации",
+   "be": "скасаваны падчас калектывізацыі",
+   "en": "abolished during collectivisation"
+  },
+  "region": {
+   "ru": "Ельский р-н, Кузьмичский с/с (1926)",
+   "be": "Ельскі р-н, Кузьміцкі с/с (1926)",
+   "en": "Jeĺsk district, Kuźmičy village council (1926)"
+  }
  }
 ]

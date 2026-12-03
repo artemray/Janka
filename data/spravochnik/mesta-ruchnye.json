@@ -11875,6 +11875,59 @@
    "lng": null,
    "parish": null,
    "alt": "Лысая Гора Лысая Гара Łysaja Hara Лысые Горы"
+  },
+  {
+   "id": "majdan-naraula",
+   "name": {
+    "ru": "Майдан",
+    "be": "Майдан",
+    "en": "Majdan"
+   },
+   "kind": {
+    "ru": "колония",
+    "be": "калонія",
+    "en": "colony"
+   },
+   "region": {
+    "ru": "Наровлянский р-н",
+    "be": "Нараўлянскі р-н",
+    "en": "Naraŭla district"
+   },
+   "lat": 51.5734,
+   "lng": 29.6744,
+   "alt": "Майдан Majdan колония Майдан Берёзовский с/с Новый Майдан Новы Майдан Novy Majdan",
+   "osmId": "243038011",
+   "nameNow": {
+    "ru": "позже д. Новый Майдан, упразднена после аварии на ЧАЭС",
+    "be": "пазней в. Новы Майдан, скасавана пасля аварыі на ЧАЭС",
+    "en": "later Novy Majdan, abandoned after the Chernobyl disaster"
+   }
+  },
+  {
+   "id": "usoh-jelsk",
+   "name": {
+    "ru": "Усох",
+    "be": "Усох",
+    "en": "Usoch"
+   },
+   "kind": {
+    "ru": "хутор",
+    "be": "хутар",
+    "en": "farmstead"
+   },
+   "region": {
+    "ru": "Ельский р-н, Кузьмичский с/с (1926)",
+    "be": "Ельскі р-н, Кузьміцкі с/с (1926)",
+    "en": "Jeĺsk district, Kuźmičy village council (1926)"
+   },
+   "lat": null,
+   "lng": null,
+   "alt": "Усох Усохи Usoch хутор Усох Кузьмичский с/с Каролинский р-н",
+   "nameNow": {
+    "ru": "упразднён во время коллективизации",
+    "be": "скасаваны падчас калектывізацыі",
+    "en": "abolished during collectivisation"
+   }
   }
  ]
 }
