@@ -49336,5 +49336,210 @@
    "be": "Краснасельская воласць, Вілейскі павет, Віленская губерня",
    "en": "Krasnasielskaja volost, Vilejski district, Vilna governorate"
   }
+ },
+ {
+  "id": "karzuny",
+  "name": {
+   "ru": "Корзуны",
+   "be": "Карзуны",
+   "en": "Karzuny"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.75439,
+  "lng": 27.98166,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smi-vykup-1864",
+    "year": 1864,
+    "kind": "list",
+    "state": "indexed",
+    "n": 23,
+    "households": 21,
+    "m": 23,
+    "f": 0,
+    "label": {
+     "ru": "список 1864",
+     "be": "спіс 1864",
+     "en": "list 1864"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Корзуны Карзуны Karzuny",
+  "region": {
+   "ru": "Смиловичская волость, Игуменский уезд",
+   "be": "Смілавіцкая воласць, Ігуменскі павет",
+   "en": "Smiłavickaja volost, Ihumienski district"
+  }
+ },
+ {
+  "id": "zapolle-smilavicy",
+  "name": {
+   "ru": "Заполье",
+   "be": "Заполле",
+   "en": "Zapołle"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.768379,
+  "lng": 27.990681,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smi-vykup-1864",
+    "year": 1864,
+    "kind": "list",
+    "state": "indexed",
+    "n": 24,
+    "households": 21,
+    "m": 24,
+    "f": 0,
+    "label": {
+     "ru": "список 1864",
+     "be": "спіс 1864",
+     "en": "list 1864"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Заполье Заполле Zapołle",
+  "region": {
+   "ru": "Смиловичская волость, Игуменский уезд",
+   "be": "Смілавіцкая воласць, Ігуменскі павет",
+   "en": "Smiłavickaja volost, Ihumienski district"
+  }
+ },
+ {
+  "id": "sniazki",
+  "name": {
+   "ru": "Снежки",
+   "be": "Сняжкі",
+   "en": "Sniažki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.76297,
+  "lng": 27.98081,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smi-vykup-1864",
+    "year": 1864,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0,
+    "label": {
+     "ru": "список 1864",
+     "be": "спіс 1864",
+     "en": "list 1864"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Снежки Сняжкі Sniažki",
+  "region": {
+   "ru": "Смиловичская волость, Игуменский уезд",
+   "be": "Смілавіцкая воласць, Ігуменскі павет",
+   "en": "Smiłavickaja volost, Ihumienski district"
+  }
+ },
+ {
+  "id": "zuraukavicy",
+  "name": {
+   "ru": "Журавковичи",
+   "be": "Жураўкавічы",
+   "en": "Žuraŭkavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.748931,
+  "lng": 28.040896,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smi-vykup-1864",
+    "year": 1864,
+    "kind": "list",
+    "state": "indexed",
+    "n": 32,
+    "households": 22,
+    "m": 31,
+    "f": 1,
+    "label": {
+     "ru": "список 1864",
+     "be": "спіс 1864",
+     "en": "list 1864"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Журавковичи Жураўкавічы Žuraŭkavičy",
+  "region": {
+   "ru": "Смиловичская волость, Игуменский уезд",
+   "be": "Смілавіцкая воласць, Ігуменскі павет",
+   "en": "Smiłavickaja volost, Ihumienski district"
+  },
+  "nameNow": {
+   "ru": "Журавковичи (часть Смиловичей)",
+   "be": "Жураўкавічы (частка Смілавіч)",
+   "en": "Žuraŭkavičy (častka Smiłavič)"
+  }
+ },
+ {
+  "id": "dukorscyna",
+  "name": {
+   "ru": "Дукорщина",
+   "be": "Дукоршчына",
+   "en": "Dukorščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.72254,
+  "lng": 27.96965,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "smi-vykup-1864",
+    "year": 1864,
+    "kind": "list",
+    "state": "indexed",
+    "n": 11,
+    "households": 11,
+    "m": 11,
+    "f": 0,
+    "label": {
+     "ru": "список 1864",
+     "be": "спіс 1864",
+     "en": "list 1864"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Дукорщина Дукоршчына Dukorščyna",
+  "region": {
+   "ru": "Смиловичская волость, Игуменский уезд",
+   "be": "Смілавіцкая воласць, Ігуменскі павет",
+   "en": "Smiłavickaja volost, Ihumienski district"
+  }
  }
 ]

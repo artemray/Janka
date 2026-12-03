@@ -66,7 +66,7 @@
  "pahosckaja-ihumienski": {"ru": "Погостская волость", "be": "Пагосцкая воласць", "en": "Pahosckaja volost", "uezd": "ihumienski", "places": ["v:biskupka", "v:chutar-huzyk", "v:huzyk", "v:karytnica", "v:pahost", "v:prybor", "v:zornauka"]},
  "puchavickaja": {"ru": "Пуховичская волость", "be": "Пухавіцкая воласць", "en": "Puchavickaja volost", "uezd": "ihumienski", "places": []},
  "slaboda-pyrasauskaja": {"ru": "Слободо-Пырашевская волость", "be": "Слабода-Пырашаўская воласць", "en": "Słaboda-Pyrašaŭskaja volost", "uezd": "ihumienski", "places": ["v:hlinki"]},
- "smilavickaja": {"ru": "Смиловичская волость", "be": "Смілавіцкая воласць", "en": "Smiłavickaja volost", "uezd": "ihumienski", "places": ["p:smilavicy", "p:smilavicy-jurauskaja", "p:volma", "v:kalita", "v:lohauskaja-slabada"]},
+ "smilavickaja": {"ru": "Смиловичская волость", "be": "Смілавіцкая воласць", "en": "Smiłavickaja volost", "uezd": "ihumienski", "places": ["p:smilavicy", "p:smilavicy-jurauskaja", "p:volma", "v:kalita", "v:lohauskaja-slabada", "v:karzuny", "v:zapolle-smilavicy", "v:sniazki", "v:zuraukavicy", "v:dukorscyna"]},
  "uzdzienskaja": {"ru": "Узденская волость", "be": "Уздзенская воласць", "en": "Uzdzienskaja volost", "uezd": "ihumienski", "places": ["v:bukovicy", "v:svitajlauka", "v:uzda"]},
  "cytvianskaja": {"ru": "Цитвянская волость", "be": "Цытвянская воласць", "en": "Cytvianskaja volost", "uezd": "ihumienski", "places": []},
  "sackaja": {"ru": "Шацкая волость", "be": "Шацкая воласць", "en": "Šackaja volost", "uezd": "ihumienski", "places": ["v:michalevicy", "v:zadascennie"]},
