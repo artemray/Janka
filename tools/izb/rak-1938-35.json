@@ -1,0 +1,321 @@
+{
+ "key": "rak-1938-35",
+ "prefix": "RAK38-35",
+ "code": "ЗГАМол 392-2-34",
+ "volost": "rakauskaja",
+ "year": 1938,
+ "region": {
+  "ru": "Раковская гмина, Воложинский повет (1938)",
+  "be": "Ракаўская гміна, Валожынскі павет (1938)",
+  "en": "Raków commune, Wołożyn county (1938)"
+ },
+ "doc": {
+  "title": {
+   "ru": "Список избирателей в Сейм 1938, участок № 35 (Дуброво)",
+   "be": "Спіс выбаршчыкаў у Сейм 1938, участак № 35 (Дубрава)",
+   "en": "Voter list for the Sejm 1938, polling district No. 35 (Dubrava)"
+  },
+  "subtitle": {
+   "ru": "Раковская гмина · Воложинский повет · выборы в Сейм 1938",
+   "be": "Ракаўская гміна · Валожынскі павет · выбары ў Сейм 1938",
+   "en": "Raków commune · Wołożyn county · Sejm elections 1938"
+  },
+  "description": {
+   "ru": "Списки избирателей в Сейм, избирательный участок № 35 (Дуброво) Раковской гмины Воложинского повета, 1938 год (ЗГАМол, ф. 392, оп. 2, д. 34, 23 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт, номер дома и с какого времени живёт там; записи по-польски. {N} человек из {M} населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
+   "be": "Спісы выбаршчыкаў у Сейм, выбарчы ўчастак № 35 (Дубрава) Ракаўскай гміны Валожынскага павета, 1938 год (ЗДАМал, ф. 392, воп. 2, спр. 34, 23 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт, нумар дома і з якога часу жыве там; запісы па-польску. {N} чалавек з {M} населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+   "en": "Voter lists for the Sejm, polling district No. 35 (Dubrava), Raków commune, Wołożyn county, 1938 (Zonal State Archive in Maladziečna, fond 392, inventory 2, file 34, 23 leaves). For each voter: surname and name, year of birth, occupation, locality, house number and since when resident there; entries in Polish. {N} people from {M} localities. Indexed by hand; records are given as in the source."
+  },
+  "srcCode": "ЗГАМол, ф. 392, оп. 2, д. 34",
+  "srcDoc": "Списки избирателей в Сейм, избирательный участок № 35 (Дуброво) Раковской гмины (1938)",
+  "leaves": "23 лл."
+ },
+ "senders": [
+  {
+   "name": "Анатоль Анисько",
+   "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2"
+  },
+  {
+   "name": "Влади Слав",
+   "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2"
+  }
+ ],
+ "xlsxPlaces": {
+  "wieś Chaleckowszczyzna": [
+   "chaleckauscyna",
+   "деревня"
+  ],
+  "folwark Chaleckowszczyzna": [
+   "chaleckauscyna",
+   "фольварк"
+  ],
+  "wieś Dubrowa": [
+   "dubrava-rakau",
+   "деревня"
+  ],
+  "strażnica K.O.P. Dubrowa": [
+   "dubrava-rakau",
+   "застава КОП"
+  ],
+  "osada Dubrowa": [
+   "dubrava-rakau",
+   "осада"
+  ],
+  "zaścianek Gaj-Pole": [
+   "haj-pole",
+   "застенок"
+  ],
+  "osada Gojżewo": [
+   "hojzava",
+   "осада"
+  ],
+  "osada Gojewo": [
+   "hojzava",
+   "осада"
+  ],
+  "kolonja Gojewo": [
+   "hojzava",
+   "колония"
+  ],
+  "folwark Hudoweczyzna": [
+   "hudauscyna-rakau",
+   "фольварк"
+  ],
+  "wieś Duża-Jelonka": [
+   "vialikaja-jalonka",
+   "деревня"
+  ],
+  "wieś Mała-Jelonka": [
+   "malaja-jalonka",
+   "деревня"
+  ],
+  "zaścianek Krynica": [
+   "krynica-rakau",
+   "застенок"
+  ],
+  "fut. Kalinówka": [
+   "kalinauka-rakau",
+   "хутор"
+  ],
+  "folwark Krzeczowce": [
+   "krecaucy",
+   "фольварк"
+  ],
+  "kolonja Krzeczowce": [
+   "krecaucy",
+   "колония"
+  ],
+  "wieś Kajcienie": [
+   "kajcieni",
+   "деревня"
+  ],
+  "folwark Kułakowszczyzna": [
+   "kulakauscyna",
+   "фольварк"
+  ],
+  "kolonja Kułakowszczyzna": [
+   "kulakauscyna",
+   "колония"
+  ],
+  "folwark Kaszyno": [
+   "kasyna",
+   "фольварк"
+  ],
+  "kolonja Kaszyno": [
+   "kasyna",
+   "колония"
+  ],
+  "zaścianek Małyszówka": [
+   "malysouka",
+   "застенок"
+  ],
+  "wieś Nowosiołki": [
+   "navasiolki-rakau",
+   "деревня"
+  ],
+  "wieś Puchacze": [
+   "puhacy",
+   "деревня"
+  ],
+  "wieś Poźniaki": [
+   "pazniaki-rakau",
+   "деревня"
+  ],
+  "wieś Stecki": [
+   "sciacki",
+   "деревня"
+  ],
+  "osada Sołomierka": [
+   "salamierka",
+   "осада"
+  ],
+  "wieś Tatarskie": [
+   "tatarskija",
+   "деревня"
+  ],
+  "folwark Zalesie": [
+   "zalessie-rakau",
+   "фольварк"
+  ],
+  "ok. Zalesie": [
+   "zalessie-rakau",
+   "околица"
+  ],
+  "wieś Zalesie": [
+   "zalessie-rakau",
+   "деревня"
+  ],
+  "*": [
+   "dubrava-rakau",
+   "место не указано"
+  ]
+ },
+ "places": [
+  {
+   "id": "chaleckauscyna",
+   "ru": "Халецковщина",
+   "be": "Халецкаўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "dubrava-rakau",
+   "ru": "Дуброво",
+   "be": "Дубрава",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "haj-pole",
+   "ru": "Гай-Поле",
+   "be": "Гай-Поле",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "hojzava",
+   "ru": "Гойжево",
+   "be": "Гойжава",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "hudauscyna-rakau",
+   "ru": "Гудовщина",
+   "be": "Гудоўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "vialikaja-jalonka",
+   "ru": "Елонка Большая",
+   "be": "Вялікая Ялонка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "malaja-jalonka",
+   "ru": "Елонка Малая",
+   "be": "Малая Ялонка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "krynica-rakau",
+   "ru": "Крыница",
+   "be": "Крыніца",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "kalinauka-rakau",
+   "ru": "Калиновка",
+   "be": "Калінаўка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "krecaucy",
+   "ru": "Кречевцы",
+   "be": "Крэчаўцы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "kajcieni",
+   "ru": "Кайцени",
+   "be": "Кайцені",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "kulakauscyna",
+   "ru": "Кулаковщина",
+   "be": "Кулакоўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "kasyna",
+   "ru": "Кашино",
+   "be": "Кашына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "malysouka",
+   "ru": "Малышовка",
+   "be": "Малышоўка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "navasiolki-rakau",
+   "ru": "Новосёлки",
+   "be": "Навасёлкі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "puhacy",
+   "ru": "Пугачи",
+   "be": "Пугачы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "pazniaki-rakau",
+   "ru": "Позняки",
+   "be": "Пазнякі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "sciacki",
+   "ru": "Стецки",
+   "be": "Сцяцкі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "salamierka",
+   "ru": "Саломерка",
+   "be": "Саламерка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "tatarskija",
+   "ru": "Татарские",
+   "be": "Татарскія",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "zalessie-rakau",
+   "ru": "Залесье",
+   "be": "Залессе",
+   "keepVolost": true,
+   "alt": []
+  }
+ ]
+}

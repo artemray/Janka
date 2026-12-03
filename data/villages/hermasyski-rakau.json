@@ -1,0 +1,153 @@
+{
+ "id": "hermasyski-rakau",
+ "name": {
+  "ru": "Гермашишки",
+  "be": "Гермашышкі",
+  "en": "Hiermašyški"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Гермашишки Гермашышкі Hiermašyški Hermaszyzki",
+ "region": {
+  "ru": "Раковская гмина, Воложинский повет (1938)",
+  "be": "Ракаўская гміна, Валожынскі павет (1938)",
+  "en": "Raków commune, Wołożyn county (1938)"
+ },
+ "docs": [
+  {
+   "key": "rak-1938-34",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Список избирателей в Сейм 1938, участок № 34 (Гиревичи)",
+    "be": "Спіс выбаршчыкаў у Сейм 1938, участак № 34 (Гіравічы)",
+    "en": "Voter list for the Sejm 1938, polling district No. 34 (Hiravičy)"
+   },
+   "subtitle": {
+    "ru": "Раковская гмина · Воложинский повет · выборы в Сейм 1938",
+    "be": "Ракаўская гміна · Валожынскі павет · выбары ў Сейм 1938",
+    "en": "Raków commune · Wołożyn county · Sejm elections 1938"
+   },
+   "description": {
+    "ru": "Списки избирателей в Сейм, избирательный участок № 34 (Гиревичи) Раковской гмины Воложинского повета, 1938 год (ЗГАМол, ф. 392, оп. 2, д. 33, 22 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт, номер дома и с какого времени живёт там; записи по-польски. 1 564 человек из 31 населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
+    "be": "Спісы выбаршчыкаў у Сейм, выбарчы ўчастак № 34 (Гіравічы) Ракаўскай гміны Валожынскага павета, 1938 год (ЗДАМал, ф. 392, воп. 2, спр. 33, 22 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт, нумар дома і з якога часу жыве там; запісы па-польску. 1 564 чалавек з 31 населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+    "en": "Voter lists for the Sejm, polling district No. 34 (Hiravičy), Raków commune, Wołożyn county, 1938 (Zonal State Archive in Maladziečna, fond 392, inventory 2, file 33, 22 leaves). For each voter: surname and name, year of birth, occupation, locality, house number and since when resident there; entries in Polish. 1,564 people from 31 localities. Indexed by hand; records are given as in the source."
+   },
+   "tab": {
+    "ru": "Список избирателей 1938",
+    "be": "Спіс выбаршчыкаў 1938",
+    "en": "Voter list 1938"
+   },
+   "tabShort": {
+    "ru": "изб.",
+    "be": "выб.",
+    "en": "voters"
+   },
+   "csv": {
+    "zhiteli": "data/docs/rak-1938-34/zhiteli.csv",
+    "itogi": "data/docs/rak-1938-34/itogi.csv",
+    "familii": "data/docs/rak-1938-34/familii.csv"
+   },
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/rak-1938-34-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/rak-1938-34/zhiteli.csv"
+    }
+   ],
+   "year": "1938",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Гермашишки"
+    ],
+    "main": [
+     "Гермашишки"
+    ]
+   },
+   "findKeys": null,
+   "siblings": [
+    "adamaryn",
+    "bortniki-rakau",
+    "buhvalouscyna-rakau",
+    "bahdanava-rakau",
+    "budrauscyna-rakau",
+    "carnarucy-rakau",
+    "daminovo-rakau",
+    "hiravicy",
+    "hiervieli",
+    "hinevicy-rakau",
+    "hermasyski-rakau",
+    "japimachi",
+    "krupscyna-rakau",
+    "kascuki-rakau",
+    "laby-rakau",
+    "macevicy-rakau",
+    "marcajeuscyna-rakau",
+    "novy-dvor-rakau",
+    "aharodniki-rakau",
+    "puhaceuscyna-rakau",
+    "palikszty",
+    "stary-rakau",
+    "sapavaly-rakau",
+    "sasnoucy-rakau",
+    "voukauscyna-rakau",
+    "vaznouscyna-rakau",
+    "vanhlinscyna-rakau",
+    "vasileuscyna-rakau",
+    "zablockauscyna-rakau",
+    "zahajna-rakau",
+    "rakau"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null,
+   "finds": [],
+   "sources": [
+    {
+     "code": "ЗГАМол, ф. 392, оп. 2, д. 33",
+     "doc": "Списки избирателей в Сейм, избирательный участок № 34 (Гиревичи) Раковской гмины (1938)",
+     "years": "1938",
+     "leaves": "22 лл.",
+     "records": "избиратели 1564",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1938",
+      "be": "спіс выбаршчыкаў 1938",
+      "en": "voter list of 1938"
+     }
+    },
+    {
+     "name": "Влади Слав",
+     "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1938",
+      "be": "спіс выбаршчыкаў 1938",
+      "en": "voter list of 1938"
+     }
+    }
+   ]
+  }
+ ]
+}

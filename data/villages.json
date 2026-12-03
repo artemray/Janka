@@ -14909,6 +14909,16 @@
     "households": 63,
     "m": 83,
     "f": 87
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 186,
+    "households": 69,
+    "m": 89,
+    "f": 97
    }
   ],
   "page": true,
@@ -19875,6 +19885,16 @@
     "households": 25,
     "m": null,
     "f": null
+   },
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 146,
+    "households": 52,
+    "m": 71,
+    "f": 75
    }
   ],
   "page": true,
@@ -19927,6 +19947,16 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 171,
+    "households": 64,
+    "m": 86,
+    "f": 85
    }
   ],
   "page": true,
@@ -26182,7 +26212,18 @@
   "lat": 54.01764,
   "lng": 27.155533,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 137,
+    "households": 50,
+    "m": 68,
+    "f": 69
+   }
+  ],
   "page": true,
   "alt": "Пеликшты Палікшты Palikšty Peliksze Пелики",
   "manual": true
@@ -41576,6 +41617,16 @@
     "households": 7,
     "m": 43,
     "f": 39
+   },
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 60,
+    "households": 25,
+    "m": 25,
+    "f": 35
    }
   ],
   "page": true,
@@ -41656,6 +41707,16 @@
     "households": 6,
     "m": 13,
     "f": 14
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 31,
+    "households": 10,
+    "m": 14,
+    "f": 17
    }
   ],
   "page": true,
@@ -41691,6 +41752,16 @@
     "households": 85,
     "m": 152,
     "f": 165
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 331,
+    "households": 91,
+    "m": 167,
+    "f": 164
    }
   ],
   "page": true,
@@ -41726,6 +41797,16 @@
     "households": 9,
     "m": 7,
     "f": 9
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 18,
+    "households": 10,
+    "m": 8,
+    "f": 10
    }
   ],
   "page": true,
@@ -41761,6 +41842,16 @@
     "households": 28,
     "m": 49,
     "f": 51
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 123,
+    "households": 30,
+    "m": 60,
+    "f": 63
    }
   ],
   "page": true,
@@ -41790,6 +41881,16 @@
    {
     "key": "rak-1935",
     "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 1,
+    "m": 2,
+    "f": 1
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
     "kind": "list",
     "state": "indexed",
     "n": 3,
@@ -41831,6 +41932,16 @@
     "households": 36,
     "m": 44,
     "f": 47
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 109,
+    "households": 34,
+    "m": 51,
+    "f": 58
    }
   ],
   "page": true,
@@ -41860,6 +41971,16 @@
    {
     "key": "rak-1935",
     "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 12,
+    "households": 4,
+    "m": 6,
+    "f": 6
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
     "kind": "list",
     "state": "indexed",
     "n": 12,
@@ -41911,6 +42032,16 @@
     "households": 0,
     "m": 14,
     "f": 11
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 7,
+    "households": 2,
+    "m": 4,
+    "f": 3
    }
   ],
   "page": true,
@@ -41946,6 +42077,16 @@
     "households": 3,
     "m": 4,
     "f": 4
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 12,
+    "households": 4,
+    "m": 5,
+    "f": 7
    }
   ],
   "page": true,
@@ -41981,6 +42122,16 @@
     "households": 8,
     "m": 14,
     "f": 15
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 34,
+    "households": 6,
+    "m": 16,
+    "f": 18
    }
   ],
   "page": true,
@@ -42016,6 +42167,16 @@
     "households": 32,
     "m": 36,
     "f": 42
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 87,
+    "households": 34,
+    "m": 41,
+    "f": 46
    }
   ],
   "page": true,
@@ -42051,6 +42212,16 @@
     "households": 6,
     "m": 9,
     "f": 10
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 20,
+    "households": 6,
+    "m": 11,
+    "f": 9
    }
   ],
   "page": true,
@@ -42086,6 +42257,16 @@
     "households": 8,
     "m": 17,
     "f": 13
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 33,
+    "households": 8,
+    "m": 17,
+    "f": 16
    }
   ],
   "page": true,
@@ -42121,6 +42302,16 @@
     "households": 2,
     "m": 2,
     "f": 3
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 2,
+    "m": 2,
+    "f": 2
    }
   ],
   "page": true,
@@ -42156,6 +42347,16 @@
     "households": 79,
     "m": 109,
     "f": 114
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 236,
+    "households": 92,
+    "m": 114,
+    "f": 122
    }
   ],
   "page": true,
@@ -42191,6 +42392,16 @@
     "households": 12,
     "m": 16,
     "f": 17
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 38,
+    "households": 14,
+    "m": 15,
+    "f": 23
    }
   ],
   "page": true,
@@ -42226,6 +42437,16 @@
     "households": 18,
     "m": 28,
     "f": 25
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 58,
+    "households": 20,
+    "m": 27,
+    "f": 31
    }
   ],
   "page": true,
@@ -42261,6 +42482,16 @@
     "households": 3,
     "m": 5,
     "f": 4
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 12,
+    "households": 3,
+    "m": 5,
+    "f": 7
    }
   ],
   "page": true,
@@ -42296,6 +42527,16 @@
     "households": 41,
     "m": 55,
     "f": 47
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 120,
+    "households": 43,
+    "m": 62,
+    "f": 58
    }
   ],
   "page": true,
@@ -42330,6 +42571,16 @@
     "n": 120,
     "households": 33,
     "m": 59,
+    "f": 61
+   },
+   {
+    "key": "rak-1938-35",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 117,
+    "households": 32,
+    "m": 56,
     "f": 61
    }
   ],
@@ -42366,6 +42617,16 @@
     "households": 0,
     "m": 3,
     "f": 0
+   },
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 51,
+    "households": 18,
+    "m": 27,
+    "f": 24
    }
   ],
   "page": true,
@@ -42456,6 +42717,16 @@
     "households": 0,
     "m": 1,
     "f": 0
+   },
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 131,
+    "households": 30,
+    "m": 66,
+    "f": 65
    }
   ],
   "page": true,
@@ -52930,6 +53201,2116 @@
    "ru": "Оршанский повет (ныне Толочинский, Оршанский, Сенненский, Крупский районы)",
    "be": "Аршанскі павет (цяпер Талачынскі, Аршанскі, Сенненскі, Крупскі раёны)",
    "en": "Orša powiat (now Talačyn, Orša, Sianno, Krupki districts)"
+  }
+ },
+ {
+  "id": "kijavec-rakau",
+  "name": {
+   "ru": "Киевец",
+   "be": "Кіявец",
+   "en": "Kijaviec"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.983154,
+  "lng": 26.888338,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 31,
+    "households": 7,
+    "m": 16,
+    "f": 15
+   }
+  ],
+  "page": true,
+  "alt": "Киевец Кіявец Kijaviec Kijowiec Kijowice",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "bucki-rakau",
+  "name": {
+   "ru": "Буцьки",
+   "be": "Буцькі",
+   "en": "Bućki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 5,
+    "households": 1,
+    "m": 2,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Буцьки Буцькі Bućki",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "haruzy-rakau",
+  "name": {
+   "ru": "Хоружи",
+   "be": "Харужы",
+   "en": "Charužy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.003859,
+  "lng": 26.875155,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 70,
+    "households": 30,
+    "m": 39,
+    "f": 31
+   }
+  ],
+  "page": true,
+  "alt": "Хоружи Харужы Charužy Choruże",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "druzycy-rakau",
+  "name": {
+   "ru": "Дружичи",
+   "be": "Дружычы",
+   "en": "Družyčy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.986732,
+  "lng": 26.877657,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 46,
+    "households": 14,
+    "m": 22,
+    "f": 24
+   }
+  ],
+  "page": true,
+  "alt": "Дружичи Дружычы Družyčy Drużycze",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "franciskova-rakau",
+  "name": {
+   "ru": "Францишково",
+   "be": "Францішкова",
+   "en": "Franciškova"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 15,
+    "households": 3,
+    "m": 9,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Францишково Францішкова Franciškova Franciszkowo",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "hrydkauscyna-rakau",
+  "name": {
+   "ru": "Гридковщина",
+   "be": "Грыдкаўшчына",
+   "en": "Hrydkaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 39,
+    "households": 14,
+    "m": 21,
+    "f": 18
+   }
+  ],
+  "page": true,
+  "alt": "Гридковщина Грыдкаўшчына Hrydkaŭščyna Grydkowszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "habryjelouka-rakau",
+  "name": {
+   "ru": "Габриелёвка",
+   "be": "Габрыелёўка",
+   "en": "Habryjeloŭka"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 1,
+    "m": 1,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Габриелёвка Габрыелёўка Habryjeloŭka Gabrjelówka",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "jacauscyna-rakau",
+  "name": {
+   "ru": "Яцевщина",
+   "be": "Яцаўшчына",
+   "en": "Jacaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.941609,
+  "lng": 26.961263,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 69,
+    "households": 10,
+    "m": 38,
+    "f": 31
+   }
+  ],
+  "page": true,
+  "alt": "Яцевщина Яцаўшчына Jacaŭščyna Jacowszczyzna Jacewszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "jurzyski-rakau",
+  "name": {
+   "ru": "Юржишки",
+   "be": "Юржышкі",
+   "en": "Juržyški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.953977,
+  "lng": 26.93124,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 132,
+    "households": 49,
+    "m": 63,
+    "f": 69
+   }
+  ],
+  "page": true,
+  "alt": "Юржишки Юржышкі Juržyški Jurżyszki Jurzyszki",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "kazaki-rakau",
+  "name": {
+   "ru": "Козаки",
+   "be": "Казакі",
+   "en": "Kazaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 27,
+    "households": 8,
+    "m": 13,
+    "f": 14
+   }
+  ],
+  "page": true,
+  "alt": "Козаки Казакі Kazaki Kozaki",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "kazki-rakau",
+  "name": {
+   "ru": "Козки",
+   "be": "Казкі",
+   "en": "Kazki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 16,
+    "households": 6,
+    "m": 8,
+    "f": 8
+   }
+  ],
+  "page": true,
+  "alt": "Козки Казкі Kazki Kozki",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "kryvicy-rakau",
+  "name": {
+   "ru": "Кривичи",
+   "be": "Крывічы",
+   "en": "Kryvičy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 70,
+    "households": 14,
+    "m": 32,
+    "f": 38
+   }
+  ],
+  "page": true,
+  "alt": "Кривичи Крывічы Kryvičy Krzywicze Mała-Krzywicze Wielkie-Krzywicze",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "kaseuscyna-rakau",
+  "name": {
+   "ru": "Кашевщина",
+   "be": "Кашэўшчына",
+   "en": "Kašeŭščyna"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 1,
+    "m": 1,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Кашевщина Кашэўшчына Kašeŭščyna Kaszewszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "laskouka-rakau",
+  "name": {
+   "ru": "Ласковка",
+   "be": "Ласкоўка",
+   "en": "Łaskoŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 53,
+    "households": 18,
+    "m": 26,
+    "f": 27
+   }
+  ],
+  "page": true,
+  "alt": "Ласковка Ласкоўка Łaskoŭka Laskówka",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "lehacy-rakau",
+  "name": {
+   "ru": "Лехачи",
+   "be": "Лехачы",
+   "en": "Lechačy"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 5,
+    "households": 3,
+    "m": 2,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Лехачи Лехачы Lechačy Lechacze",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "lahezy-rakau",
+  "name": {
+   "ru": "Легезы",
+   "be": "Лягезы",
+   "en": "Lahiezy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.03943,
+  "lng": 26.9577,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 51,
+    "households": 19,
+    "m": 27,
+    "f": 24
+   }
+  ],
+  "page": true,
+  "alt": "Легезы Лягезы Lahiezy Legiezy",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "lapincy-rakau",
+  "name": {
+   "ru": "Лапинцы",
+   "be": "Лапінцы",
+   "en": "Łapincy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.00862,
+  "lng": 26.85522,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 6,
+    "households": 2,
+    "m": 4,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Лапинцы Лапінцы Łapincy Łapińce",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "mihalova-rakau",
+  "name": {
+   "ru": "Михалово",
+   "be": "Міхалова",
+   "en": "Michałova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.990809,
+  "lng": 26.957629,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 42,
+    "households": 13,
+    "m": 18,
+    "f": 24
+   }
+  ],
+  "page": true,
+  "alt": "Михалово Міхалова Michałova Michałowo",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "mizrecca-rakau",
+  "name": {
+   "ru": "Междуречье",
+   "be": "Міжрэчча",
+   "en": "Mižrečča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.987216,
+  "lng": 26.9469,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 15,
+    "households": 2,
+    "m": 5,
+    "f": 10
+   }
+  ],
+  "page": true,
+  "alt": "Междуречье Міжрэчча Mižrečča Międzyrzecze",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "navasiolki-kijaviec",
+  "name": {
+   "ru": "Новосёлки",
+   "be": "Навасёлкі",
+   "en": "Navasiołki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 55,
+    "households": 20,
+    "m": 28,
+    "f": 27
+   }
+  ],
+  "page": true,
+  "alt": "Новосёлки Навасёлкі Navasiołki Nowosiołki",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "noviny-rakau",
+  "name": {
+   "ru": "Новины",
+   "be": "Новіны",
+   "en": "Noviny"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 81,
+    "households": 24,
+    "m": 37,
+    "f": 44
+   }
+  ],
+  "page": true,
+  "alt": "Новины Новіны Noviny Nowiny",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "astravec-rakau",
+  "name": {
+   "ru": "Островец",
+   "be": "Астравец",
+   "en": "Astraviec"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 9,
+    "households": 3,
+    "m": 4,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Островец Астравец Astraviec Ostrowiec",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "alsanka-rakau",
+  "name": {
+   "ru": "Ольшанка",
+   "be": "Альшанка",
+   "en": "Alšanka"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 13,
+    "households": 2,
+    "m": 7,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Ольшанка Альшанка Alšanka Olszanka",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "asinauka-rakau",
+  "name": {
+   "ru": "Осиновка",
+   "be": "Асінаўка",
+   "en": "Asinaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.936967,
+  "lng": 26.898513,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 6,
+    "households": 2,
+    "m": 2,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Осиновка Асінаўка Asinaŭka Osinówka",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "papkouscyna-rakau",
+  "name": {
+   "ru": "Попковщина",
+   "be": "Папкоўшчына",
+   "en": "Papkoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 18,
+    "households": 6,
+    "m": 9,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Попковщина Папкоўшчына Papkoŭščyna Popkowszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "paskouscyna-rakau",
+  "name": {
+   "ru": "Пашковщина",
+   "be": "Пашкоўшчына",
+   "en": "Paškoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 10,
+    "households": 3,
+    "m": 5,
+    "f": 5
+   }
+  ],
+  "page": true,
+  "alt": "Пашковщина Пашкоўшчына Paškoŭščyna Paszkowszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "patrovicy-rakau",
+  "name": {
+   "ru": "Петровичи",
+   "be": "Пятровічы",
+   "en": "Piatrovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.986854,
+  "lng": 26.887195,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 74,
+    "households": 24,
+    "m": 35,
+    "f": 39
+   }
+  ],
+  "page": true,
+  "alt": "Петровичи Пятровічы Piatrovičy Piotrowicze",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "rusaki-rakau",
+  "name": {
+   "ru": "Русаки",
+   "be": "Русакі",
+   "en": "Rusaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.028786,
+  "lng": 26.97092,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 54,
+    "households": 22,
+    "m": 25,
+    "f": 29
+   }
+  ],
+  "page": true,
+  "alt": "Русаки Русакі Rusaki",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "starynki-rakau",
+  "name": {
+   "ru": "Старинки",
+   "be": "Старынкі",
+   "en": "Starynki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.034022,
+  "lng": 26.934359,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 1,
+    "m": 2,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Старинки Старынкі Starynki Starzynki",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "salaui-rakau",
+  "name": {
+   "ru": "Соловьи",
+   "be": "Салаўі",
+   "en": "Sałaŭji"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.05196,
+  "lng": 26.97006,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 37,
+    "households": 17,
+    "m": 18,
+    "f": 19
+   }
+  ],
+  "page": true,
+  "alt": "Соловьи Салаўі Sałaŭji Sołowie",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "strazeuscyna-rakau",
+  "name": {
+   "ru": "Стражевщина",
+   "be": "Стражэўшчына",
+   "en": "Stražeŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 22,
+    "households": 10,
+    "m": 10,
+    "f": 12
+   }
+  ],
+  "page": true,
+  "alt": "Стражевщина Стражэўшчына Stražeŭščyna Strażewszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "strapleucy-rakau",
+  "name": {
+   "ru": "Страплевцы",
+   "be": "Страплеўцы",
+   "en": "Strapleŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 59,
+    "households": 20,
+    "m": 28,
+    "f": 31
+   }
+  ],
+  "page": true,
+  "alt": "Страплевцы Страплеўцы Strapleŭcy Straplowce",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "zarecca-rakau",
+  "name": {
+   "ru": "Заречье",
+   "be": "Зарэчча",
+   "en": "Zarečča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.047408,
+  "lng": 26.861403,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 42,
+    "households": 11,
+    "m": 19,
+    "f": 23
+   }
+  ],
+  "page": true,
+  "alt": "Заречье Зарэчча Zarečča Zarzecze",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "rakau",
+  "name": {
+   "ru": "Раков",
+   "be": "Ракаў",
+   "en": "Rakaŭ"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 53.966892,
+  "lng": 27.052513,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 2,
+    "f": 0
+   },
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
+    "m": 2,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Раков Ракаў Rakaŭ Raków",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "haradzejka-rakau",
+  "name": {
+   "ru": "Городейко",
+   "be": "Гарадзейка",
+   "en": "Haradziejka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-33",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Городейко Гарадзейка Haradziejka Horodziejko",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "bortniki-rakau",
+  "name": {
+   "ru": "Бортники",
+   "be": "Бортнікі",
+   "en": "Bortniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.078442,
+  "lng": 27.098893,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 56,
+    "households": 19,
+    "m": 24,
+    "f": 32
+   }
+  ],
+  "page": true,
+  "alt": "Бортники Бортнікі Bortniki",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "buhvalouscyna-rakau",
+  "name": {
+   "ru": "Бухваловщина",
+   "be": "Бухвалоўшчына",
+   "en": "Buchvałoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 7,
+    "households": 3,
+    "m": 3,
+    "f": 4
+   }
+  ],
+  "page": true,
+  "alt": "Бухваловщина Бухвалоўшчына Buchvałoŭščyna Buchwałowszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "bahdanava-rakau",
+  "name": {
+   "ru": "Богданово",
+   "be": "Багданава",
+   "en": "Bahdanava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.033775,
+  "lng": 27.102229,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 21,
+    "households": 8,
+    "m": 10,
+    "f": 11
+   }
+  ],
+  "page": true,
+  "alt": "Богданово Багданава Bahdanava Bohdanowo",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "budrauscyna-rakau",
+  "name": {
+   "ru": "Будровщина",
+   "be": "Будраўшчына",
+   "en": "Budraŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.060607,
+  "lng": 27.137212,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 11,
+    "households": 6,
+    "m": 5,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Будровщина Будраўшчына Budraŭščyna Budrowszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "carnarucy-rakau",
+  "name": {
+   "ru": "Черноруцы",
+   "be": "Чарнаруцы",
+   "en": "Čarnarucy"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 1,
+    "m": 1,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Черноруцы Чарнаруцы Čarnarucy Czarnoruce",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "daminovo-rakau",
+  "name": {
+   "ru": "Доминово",
+   "be": "Даміново",
+   "en": "Daminovo"
+  },
+  "kind": {
+   "ru": "осада",
+   "be": "асада",
+   "en": "settlement"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 21,
+    "households": 6,
+    "m": 12,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Доминово Даміново Daminovo Dominowo",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "hinevicy-rakau",
+  "name": {
+   "ru": "Гиневичи",
+   "be": "Гіневічы",
+   "en": "Hinievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.052343,
+  "lng": 27.058162,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 108,
+    "households": 37,
+    "m": 48,
+    "f": 60
+   }
+  ],
+  "page": true,
+  "alt": "Гиневичи Гіневічы Hinievičy Giniewicze",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "hermasyski-rakau",
+  "name": {
+   "ru": "Гермашишки",
+   "be": "Гермашышкі",
+   "en": "Hiermašyški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.010761,
+  "lng": 27.178788,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 20,
+    "households": 6,
+    "m": 12,
+    "f": 8
+   }
+  ],
+  "page": true,
+  "alt": "Гермашишки Гермашышкі Hiermašyški Hermaszyzki",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "krupscyna-rakau",
+  "name": {
+   "ru": "Крупщина",
+   "be": "Крупшчына",
+   "en": "Krupščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.034525,
+  "lng": 27.065231,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 61,
+    "households": 18,
+    "m": 33,
+    "f": 28
+   }
+  ],
+  "page": true,
+  "alt": "Крупщина Крупшчына Krupščyna Krupszczyzna Krupeszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "kascuki-rakau",
+  "name": {
+   "ru": "Костюки",
+   "be": "Касцюкі",
+   "en": "Kasciuki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.0602,
+  "lng": 27.115136,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 30,
+    "households": 8,
+    "m": 16,
+    "f": 14
+   }
+  ],
+  "page": true,
+  "alt": "Костюки Касцюкі Kasciuki Kościuki",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "laby-rakau",
+  "name": {
+   "ru": "Лабы",
+   "be": "Лабы",
+   "en": "Łaby"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.047964,
+  "lng": 27.038037,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 45,
+    "households": 16,
+    "m": 22,
+    "f": 23
+   }
+  ],
+  "page": true,
+  "alt": "Лабы Łaby",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "macevicy-rakau",
+  "name": {
+   "ru": "Мацевичи",
+   "be": "Мацэвічы",
+   "en": "Macevičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 78,
+    "households": 30,
+    "m": 38,
+    "f": 40
+   }
+  ],
+  "page": true,
+  "alt": "Мацевичи Мацэвічы Macevičy Macewicze",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "marcajeuscyna-rakau",
+  "name": {
+   "ru": "Марчаевщина",
+   "be": "Марчаеўшчына",
+   "en": "Marčajeŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 20,
+    "households": 7,
+    "m": 10,
+    "f": 10
+   }
+  ],
+  "page": true,
+  "alt": "Марчаевщина Марчаеўшчына Marčajeŭščyna Marchajewszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "novy-dvor-rakau",
+  "name": {
+   "ru": "Новый Двор",
+   "be": "Новы Двор",
+   "en": "Novy Dvor"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": 54.050884,
+  "lng": 27.017072,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 7,
+    "households": 1,
+    "m": 4,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Новый Двор Новы Двор Novy Dvor Nowy-Dwór",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "aharodniki-rakau",
+  "name": {
+   "ru": "Огородники",
+   "be": "Агароднікі",
+   "en": "Aharodniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.07659,
+  "lng": 27.06748,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 112,
+    "households": 39,
+    "m": 53,
+    "f": 59
+   }
+  ],
+  "page": true,
+  "alt": "Огородники Агароднікі Aharodniki Ogrodniki",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "puhaceuscyna-rakau",
+  "name": {
+   "ru": "Пугачевщина",
+   "be": "Пугачэўшчына",
+   "en": "Puhačeŭščyna"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 2,
+    "m": 2,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Пугачевщина Пугачэўшчына Puhačeŭščyna Puchaczewszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "stary-rakau",
+  "name": {
+   "ru": "Старый Раков",
+   "be": "Стары Ракаў",
+   "en": "Stary Rakaŭ"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.018824,
+  "lng": 27.112321,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 108,
+    "households": 34,
+    "m": 56,
+    "f": 52
+   }
+  ],
+  "page": true,
+  "alt": "Старый Раков Стары Ракаў Stary Rakaŭ Stary-Raków",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "sapavaly-rakau",
+  "name": {
+   "ru": "Шаповалы",
+   "be": "Шапавалы",
+   "en": "Šapavały"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.052275,
+  "lng": 27.155913,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 47,
+    "households": 18,
+    "m": 25,
+    "f": 22
+   }
+  ],
+  "page": true,
+  "alt": "Шаповалы Шапавалы Šapavały Szapowały",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "sasnoucy-rakau",
+  "name": {
+   "ru": "Сосновцы",
+   "be": "Сасноўцы",
+   "en": "Sasnoŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.060483,
+  "lng": 26.99515,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 78,
+    "households": 21,
+    "m": 40,
+    "f": 38
+   }
+  ],
+  "page": true,
+  "alt": "Сосновцы Сасноўцы Sasnoŭcy Sosnowce Sosnowe",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "voukauscyna-rakau",
+  "name": {
+   "ru": "Волковщина",
+   "be": "Воўкаўшчына",
+   "en": "Voŭkaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 23,
+    "households": 9,
+    "m": 9,
+    "f": 14
+   }
+  ],
+  "page": true,
+  "alt": "Волковщина Воўкаўшчына Voŭkaŭščyna Wołkowszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "vaznouscyna-rakau",
+  "name": {
+   "ru": "Возновщина",
+   "be": "Вазноўшчына",
+   "en": "Vaznoŭščyna"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 9,
+    "households": 2,
+    "m": 6,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Возновщина Вазноўшчына Vaznoŭščyna Woznowszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "vanhlinscyna-rakau",
+  "name": {
+   "ru": "Венглиньщина",
+   "be": "Вянгліньшчына",
+   "en": "Vianhlińščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 20,
+    "households": 7,
+    "m": 8,
+    "f": 12
+   }
+  ],
+  "page": true,
+  "alt": "Венглиньщина Вянгліньшчына Vianhlińščyna Węglińszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "vasileuscyna-rakau",
+  "name": {
+   "ru": "Василевщина",
+   "be": "Васілеўшчына",
+   "en": "Vasileŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 13,
+    "households": 5,
+    "m": 6,
+    "f": 7
+   }
+  ],
+  "page": true,
+  "alt": "Василевщина Васілеўшчына Vasileŭščyna Wasilewszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "zablockauscyna-rakau",
+  "name": {
+   "ru": "Заблоцковщина",
+   "be": "Заблоцкаўшчына",
+   "en": "Zabłockaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 15,
+    "households": 6,
+    "m": 8,
+    "f": 7
+   }
+  ],
+  "page": true,
+  "alt": "Заблоцковщина Заблоцкаўшчына Zabłockaŭščyna Zabłockowszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
+  }
+ },
+ {
+  "id": "zahajna-rakau",
+  "name": {
+   "ru": "Загайно",
+   "be": "Загайна",
+   "en": "Zahajna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1938-34",
+    "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 10,
+    "households": 3,
+    "m": 4,
+    "f": 6
+   }
+  ],
+  "page": true,
+  "alt": "Загайно Загайна Zahajna Zagajno",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1938)",
+   "be": "Ракаўская гміна, Валожынскі павет (1938)",
+   "en": "Raków commune, Wołożyn county (1938)"
   }
  }
 ]

@@ -1,0 +1,585 @@
+{
+ "key": "rak-1938-33",
+ "prefix": "RAK38-33",
+ "code": "ЗГАМол 392-2-32",
+ "volost": "rakauskaja",
+ "year": 1938,
+ "region": {
+  "ru": "Раковская гмина, Воложинский повет (1938)",
+  "be": "Ракаўская гміна, Валожынскі павет (1938)",
+  "en": "Raków commune, Wołożyn county (1938)"
+ },
+ "doc": {
+  "title": {
+   "ru": "Список избирателей в Сейм 1938, участок № 33 (Киевец)",
+   "be": "Спіс выбаршчыкаў у Сейм 1938, участак № 33 (Кіявец)",
+   "en": "Voter list for the Sejm 1938, polling district No. 33 (Kijaviec)"
+  },
+  "subtitle": {
+   "ru": "Раковская гмина · Воложинский повет · выборы в Сейм 1938",
+   "be": "Ракаўская гміна · Валожынскі павет · выбары ў Сейм 1938",
+   "en": "Raków commune · Wołożyn county · Sejm elections 1938"
+  },
+  "description": {
+   "ru": "Списки избирателей в Сейм, избирательный участок № 33 (Киевец) Раковской гмины Воложинского повета, 1938 год (ЗГАМол, ф. 392, оп. 2, д. 32, 18 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт, номер дома и с какого времени живёт там; записи по-польски. {N} человек из {M} населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
+   "be": "Спісы выбаршчыкаў у Сейм, выбарчы ўчастак № 33 (Кіявец) Ракаўскай гміны Валожынскага павета, 1938 год (ЗДАМал, ф. 392, воп. 2, спр. 32, 18 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт, нумар дома і з якога часу жыве там; запісы па-польску. {N} чалавек з {M} населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+   "en": "Voter lists for the Sejm, polling district No. 33 (Kijaviec), Raków commune, Wołożyn county, 1938 (Zonal State Archive in Maladziečna, fond 392, inventory 2, file 32, 18 leaves). For each voter: surname and name, year of birth, occupation, locality, house number and since when resident there; entries in Polish. {N} people from {M} localities. Indexed by hand; records are given as in the source."
+  },
+  "srcCode": "ЗГАМол, ф. 392, оп. 2, д. 32",
+  "srcDoc": "Списки избирателей в Сейм, избирательный участок № 33 (Киевец) Раковской гмины (1938)",
+  "leaves": "18 лл."
+ },
+ "senders": [
+  {
+   "name": "Анатоль Анисько",
+   "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2"
+  },
+  {
+   "name": "Влади Слав",
+   "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2"
+  }
+ ],
+ "xlsxPlaces": {
+  "wieś Bokacze": [
+   "bakacy",
+   "деревня"
+  ],
+  "fut. Bućki": [
+   "bucki-rakau",
+   "хутор"
+  ],
+  "wieś Choruże": [
+   "haruzy-rakau",
+   "деревня"
+  ],
+  "wieś Drużycze": [
+   "druzycy-rakau",
+   "деревня"
+  ],
+  "folwark Franciszkowo": [
+   "franciskova-rakau",
+   "фольварк"
+  ],
+  "kolonja Grydkowszczyzna": [
+   "hrydkauscyna-rakau",
+   "колония"
+  ],
+  "folwark Gabrjelówka": [
+   "habryjelouka-rakau",
+   "фольварк"
+  ],
+  "wieś Jacowszczyzna": [
+   "jacauscyna-rakau",
+   "деревня"
+  ],
+  "wieś Jacewszczyzna": [
+   "jacauscyna-rakau",
+   "деревня"
+  ],
+  "osada Jacewszczyzna": [
+   "jacauscyna-rakau",
+   "осада"
+  ],
+  "folwark Jacewszczyzna": [
+   "jacauscyna-rakau",
+   "фольварк"
+  ],
+  "wieś Jurżyszki": [
+   "jurzyski-rakau",
+   "деревня"
+  ],
+  "wieś Jurzyszki": [
+   "jurzyski-rakau",
+   "деревня"
+  ],
+  "wieś Kozaki": [
+   "kazaki-rakau",
+   "деревня"
+  ],
+  "wieś Kozki": [
+   "kazki-rakau",
+   "деревня"
+  ],
+  "wieś Kijowiec": [
+   "kijavec-rakau",
+   "деревня"
+  ],
+  "majątek Kijowiec": [
+   "kijavec-rakau",
+   "имение"
+  ],
+  "plebania Kijowiec": [
+   "kijavec-rakau",
+   "плебания"
+  ],
+  "majątek Krzywicze": [
+   "kryvicy-rakau",
+   "имение"
+  ],
+  "osada Krzywicze": [
+   "kryvicy-rakau",
+   "осада"
+  ],
+  "majątek Mała-Krzywicze": [
+   "kryvicy-rakau",
+   "имение"
+  ],
+  "majątek Wielkie-Krzywicze": [
+   "kryvicy-rakau",
+   "имение"
+  ],
+  "wieś Krzywicze": [
+   "kryvicy-rakau",
+   "деревня"
+  ],
+  "folwark Kaszewszczyzna": [
+   "kaseuscyna-rakau",
+   "фольварк"
+  ],
+  "okolica Laskówka": [
+   "laskouka-rakau",
+   "околица"
+  ],
+  "majątek Lechacze": [
+   "lehacy-rakau",
+   "имение"
+  ],
+  "wieś Legiezy": [
+   "lahezy-rakau",
+   "деревня"
+  ],
+  "wieś Łapińce": [
+   "lapincy-rakau",
+   "деревня"
+  ],
+  "osada Michałowo": [
+   "mihalova-rakau",
+   "осада"
+  ],
+  "folwark Michałowo": [
+   "mihalova-rakau",
+   "фольварк"
+  ],
+  "majątek Międzyrzecze": [
+   "mizrecca-rakau",
+   "имение"
+  ],
+  "wieś Nowosiołki": [
+   "navasiolki-kijaviec",
+   "деревня"
+  ],
+  "wieś Nowiny": [
+   "noviny-rakau",
+   "деревня"
+  ],
+  "zaścianek Ostrowiec": [
+   "astravec-rakau",
+   "застенок"
+  ],
+  "folwark Olszanka": [
+   "alsanka-rakau",
+   "фольварк"
+  ],
+  "folwark Osinówka": [
+   "asinauka-rakau",
+   "фольварк"
+  ],
+  "wieś Popkowszczyzna": [
+   "papkouscyna-rakau",
+   "деревня"
+  ],
+  "wieś Paszkowszczyzna": [
+   "paskouscyna-rakau",
+   "деревня"
+  ],
+  "wieś Piotrowicze": [
+   "patrovicy-rakau",
+   "деревня"
+  ],
+  "wieś Rusaki": [
+   "rusaki-rakau",
+   "деревня"
+  ],
+  "zaścianek Starzynki": [
+   "starynki-rakau",
+   "застенок"
+  ],
+  "osad. Sołowie": [
+   "salaui-rakau",
+   "осада"
+  ],
+  "wieś Strażewszczyzna": [
+   "strazeuscyna-rakau",
+   "деревня"
+  ],
+  "wieś Straplowce": [
+   "strapleucy-rakau",
+   "деревня"
+  ],
+  "wieś Zarzecze": [
+   "zarecca-rakau",
+   "деревня"
+  ],
+  " Raków": [
+   "rakau",
+   "местечко"
+  ],
+  " Kijowice": [
+   "kijavec-rakau",
+   "деревня"
+  ],
+  " Horodziejko": [
+   "haradzejka-rakau",
+   "деревня"
+  ],
+  "*": [
+   "kijavec-rakau",
+   "место не указано"
+  ]
+ },
+ "places": [
+  {
+   "id": "bakacy",
+   "ru": "Бокачи",
+   "be": "Бакачы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "bucki-rakau",
+   "ru": "Буцьки",
+   "be": "Буцькі",
+   "kind": "village",
+   "alt": [
+    "Bućki"
+   ]
+  },
+  {
+   "id": "haruzy-rakau",
+   "ru": "Хоружи",
+   "be": "Харужы",
+   "osm": "243004005",
+   "kind": "village",
+   "alt": [
+    "Choruże"
+   ]
+  },
+  {
+   "id": "druzycy-rakau",
+   "ru": "Дружичи",
+   "be": "Дружычы",
+   "osm": "1854405567",
+   "kind": "village",
+   "alt": [
+    "Drużycze"
+   ]
+  },
+  {
+   "id": "franciskova-rakau",
+   "ru": "Францишково",
+   "be": "Францішкова",
+   "kind": "folwark",
+   "alt": [
+    "Franciszkowo"
+   ]
+  },
+  {
+   "id": "hrydkauscyna-rakau",
+   "ru": "Гридковщина",
+   "be": "Грыдкаўшчына",
+   "kind": "village",
+   "alt": [
+    "Grydkowszczyzna"
+   ]
+  },
+  {
+   "id": "habryjelouka-rakau",
+   "ru": "Габриелёвка",
+   "be": "Габрыелёўка",
+   "kind": "folwark",
+   "alt": [
+    "Gabrjelówka"
+   ]
+  },
+  {
+   "id": "jacauscyna-rakau",
+   "ru": "Яцевщина",
+   "be": "Яцаўшчына",
+   "osm": "243004880",
+   "kind": "village",
+   "alt": [
+    "Jacowszczyzna",
+    "Jacewszczyzna"
+   ]
+  },
+  {
+   "id": "jurzyski-rakau",
+   "ru": "Юржишки",
+   "be": "Юржышкі",
+   "osm": "243004029",
+   "kind": "village",
+   "alt": [
+    "Jurżyszki",
+    "Jurzyszki"
+   ]
+  },
+  {
+   "id": "kazaki-rakau",
+   "ru": "Козаки",
+   "be": "Казакі",
+   "kind": "village",
+   "alt": [
+    "Kozaki"
+   ]
+  },
+  {
+   "id": "kazki-rakau",
+   "ru": "Козки",
+   "be": "Казкі",
+   "kind": "village",
+   "alt": [
+    "Kozki"
+   ]
+  },
+  {
+   "id": "kijavec-rakau",
+   "ru": "Киевец",
+   "be": "Кіявец",
+   "osm": "729976451",
+   "kind": "village",
+   "alt": [
+    "Kijowiec",
+    "Kijowice"
+   ]
+  },
+  {
+   "id": "kryvicy-rakau",
+   "ru": "Кривичи",
+   "be": "Крывічы",
+   "kind": "estate",
+   "alt": [
+    "Krzywicze",
+    "Mała-Krzywicze",
+    "Wielkie-Krzywicze"
+   ]
+  },
+  {
+   "id": "kaseuscyna-rakau",
+   "ru": "Кашевщина",
+   "be": "Кашэўшчына",
+   "kind": "folwark",
+   "alt": [
+    "Kaszewszczyzna"
+   ]
+  },
+  {
+   "id": "laskouka-rakau",
+   "ru": "Ласковка",
+   "be": "Ласкоўка",
+   "kind": "village",
+   "alt": [
+    "Laskówka"
+   ]
+  },
+  {
+   "id": "lehacy-rakau",
+   "ru": "Лехачи",
+   "be": "Лехачы",
+   "kind": "estate",
+   "alt": [
+    "Lechacze"
+   ]
+  },
+  {
+   "id": "lahezy-rakau",
+   "ru": "Легезы",
+   "be": "Лягезы",
+   "osm": "243004785",
+   "kind": "village",
+   "alt": [
+    "Legiezy"
+   ]
+  },
+  {
+   "id": "lapincy-rakau",
+   "ru": "Лапинцы",
+   "be": "Лапінцы",
+   "osm": "243004015",
+   "kind": "village",
+   "alt": [
+    "Łapińce"
+   ]
+  },
+  {
+   "id": "mihalova-rakau",
+   "ru": "Михалово",
+   "be": "Міхалова",
+   "osm": "243004968",
+   "kind": "village",
+   "alt": [
+    "Michałowo"
+   ]
+  },
+  {
+   "id": "mizrecca-rakau",
+   "ru": "Междуречье",
+   "be": "Міжрэчча",
+   "osm": "2542738680",
+   "kind": "village",
+   "alt": [
+    "Międzyrzecze"
+   ]
+  },
+  {
+   "id": "navasiolki-kijaviec",
+   "ru": "Новосёлки",
+   "be": "Навасёлкі",
+   "kind": "village",
+   "alt": [
+    "Nowosiołki"
+   ]
+  },
+  {
+   "id": "noviny-rakau",
+   "ru": "Новины",
+   "be": "Новіны",
+   "kind": "village",
+   "alt": [
+    "Nowiny"
+   ]
+  },
+  {
+   "id": "astravec-rakau",
+   "ru": "Островец",
+   "be": "Астравец",
+   "kind": "zasc",
+   "alt": [
+    "Ostrowiec"
+   ]
+  },
+  {
+   "id": "alsanka-rakau",
+   "ru": "Ольшанка",
+   "be": "Альшанка",
+   "kind": "folwark",
+   "alt": [
+    "Olszanka"
+   ]
+  },
+  {
+   "id": "asinauka-rakau",
+   "ru": "Осиновка",
+   "be": "Асінаўка",
+   "osm": "2542728017",
+   "kind": "village",
+   "alt": [
+    "Osinówka"
+   ]
+  },
+  {
+   "id": "papkouscyna-rakau",
+   "ru": "Попковщина",
+   "be": "Папкоўшчына",
+   "kind": "village",
+   "alt": [
+    "Popkowszczyzna"
+   ]
+  },
+  {
+   "id": "paskouscyna-rakau",
+   "ru": "Пашковщина",
+   "be": "Пашкоўшчына",
+   "kind": "village",
+   "alt": [
+    "Paszkowszczyzna"
+   ]
+  },
+  {
+   "id": "patrovicy-rakau",
+   "ru": "Петровичи",
+   "be": "Пятровічы",
+   "osm": "243004027",
+   "kind": "village",
+   "alt": [
+    "Piotrowicze"
+   ]
+  },
+  {
+   "id": "rusaki-rakau",
+   "ru": "Русаки",
+   "be": "Русакі",
+   "osm": "243004962",
+   "kind": "village",
+   "alt": [
+    "Rusaki"
+   ]
+  },
+  {
+   "id": "starynki-rakau",
+   "ru": "Старинки",
+   "be": "Старынкі",
+   "osm": "5737788808",
+   "kind": "village",
+   "alt": [
+    "Starzynki"
+   ]
+  },
+  {
+   "id": "salaui-rakau",
+   "ru": "Соловьи",
+   "be": "Салаўі",
+   "osm": "243004807",
+   "kind": "village",
+   "alt": [
+    "Sołowie"
+   ]
+  },
+  {
+   "id": "strazeuscyna-rakau",
+   "ru": "Стражевщина",
+   "be": "Стражэўшчына",
+   "kind": "village",
+   "alt": [
+    "Strażewszczyzna"
+   ]
+  },
+  {
+   "id": "strapleucy-rakau",
+   "ru": "Страплевцы",
+   "be": "Страплеўцы",
+   "kind": "village",
+   "alt": [
+    "Straplowce"
+   ]
+  },
+  {
+   "id": "zarecca-rakau",
+   "ru": "Заречье",
+   "be": "Зарэчча",
+   "osm": "243004044",
+   "kind": "village",
+   "alt": [
+    "Zarzecze"
+   ]
+  },
+  {
+   "id": "rakau",
+   "ru": "Раков",
+   "be": "Ракаў",
+   "osm": "243004944",
+   "kind": "town",
+   "alt": [
+    "Raków"
+   ]
+  },
+  {
+   "id": "haradzejka-rakau",
+   "ru": "Городейко",
+   "be": "Гарадзейка",
+   "kind": "village",
+   "alt": [
+    "Horodziejko"
+   ]
+  }
+ ]
+}

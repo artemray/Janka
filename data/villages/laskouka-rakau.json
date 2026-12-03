@@ -1,0 +1,158 @@
+{
+ "id": "laskouka-rakau",
+ "name": {
+  "ru": "Ласковка",
+  "be": "Ласкоўка",
+  "en": "Łaskoŭka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Ласковка Ласкоўка Łaskoŭka Laskówka",
+ "region": {
+  "ru": "Раковская гмина, Воложинский повет (1938)",
+  "be": "Ракаўская гміна, Валожынскі павет (1938)",
+  "en": "Raków commune, Wołożyn county (1938)"
+ },
+ "docs": [
+  {
+   "key": "rak-1938-33",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Список избирателей в Сейм 1938, участок № 33 (Киевец)",
+    "be": "Спіс выбаршчыкаў у Сейм 1938, участак № 33 (Кіявец)",
+    "en": "Voter list for the Sejm 1938, polling district No. 33 (Kijaviec)"
+   },
+   "subtitle": {
+    "ru": "Раковская гмина · Воложинский повет · выборы в Сейм 1938",
+    "be": "Ракаўская гміна · Валожынскі павет · выбары ў Сейм 1938",
+    "en": "Raków commune · Wołożyn county · Sejm elections 1938"
+   },
+   "description": {
+    "ru": "Списки избирателей в Сейм, избирательный участок № 33 (Киевец) Раковской гмины Воложинского повета, 1938 год (ЗГАМол, ф. 392, оп. 2, д. 32, 18 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт, номер дома и с какого времени живёт там; записи по-польски. 1 245 человек из 36 населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
+    "be": "Спісы выбаршчыкаў у Сейм, выбарчы ўчастак № 33 (Кіявец) Ракаўскай гміны Валожынскага павета, 1938 год (ЗДАМал, ф. 392, воп. 2, спр. 32, 18 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт, нумар дома і з якога часу жыве там; запісы па-польску. 1 245 чалавек з 36 населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+    "en": "Voter lists for the Sejm, polling district No. 33 (Kijaviec), Raków commune, Wołożyn county, 1938 (Zonal State Archive in Maladziečna, fond 392, inventory 2, file 32, 18 leaves). For each voter: surname and name, year of birth, occupation, locality, house number and since when resident there; entries in Polish. 1,245 people from 36 localities. Indexed by hand; records are given as in the source."
+   },
+   "tab": {
+    "ru": "Список избирателей 1938",
+    "be": "Спіс выбаршчыкаў 1938",
+    "en": "Voter list 1938"
+   },
+   "tabShort": {
+    "ru": "изб.",
+    "be": "выб.",
+    "en": "voters"
+   },
+   "csv": {
+    "zhiteli": "data/docs/rak-1938-33/zhiteli.csv",
+    "itogi": "data/docs/rak-1938-33/itogi.csv",
+    "familii": "data/docs/rak-1938-33/familii.csv"
+   },
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/rak-1938-33-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/rak-1938-33/zhiteli.csv"
+    }
+   ],
+   "year": "1938",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Ласковка"
+    ],
+    "main": [
+     "Ласковка"
+    ]
+   },
+   "findKeys": null,
+   "siblings": [
+    "bakacy",
+    "kijavec-rakau",
+    "bucki-rakau",
+    "haruzy-rakau",
+    "druzycy-rakau",
+    "franciskova-rakau",
+    "hrydkauscyna-rakau",
+    "habryjelouka-rakau",
+    "jacauscyna-rakau",
+    "jurzyski-rakau",
+    "kazaki-rakau",
+    "kazki-rakau",
+    "kryvicy-rakau",
+    "kaseuscyna-rakau",
+    "laskouka-rakau",
+    "lehacy-rakau",
+    "lahezy-rakau",
+    "lapincy-rakau",
+    "mihalova-rakau",
+    "mizrecca-rakau",
+    "navasiolki-kijaviec",
+    "noviny-rakau",
+    "astravec-rakau",
+    "alsanka-rakau",
+    "asinauka-rakau",
+    "papkouscyna-rakau",
+    "paskouscyna-rakau",
+    "patrovicy-rakau",
+    "rusaki-rakau",
+    "starynki-rakau",
+    "salaui-rakau",
+    "strazeuscyna-rakau",
+    "strapleucy-rakau",
+    "zarecca-rakau",
+    "rakau",
+    "haradzejka-rakau"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null,
+   "finds": [],
+   "sources": [
+    {
+     "code": "ЗГАМол, ф. 392, оп. 2, д. 32",
+     "doc": "Списки избирателей в Сейм, избирательный участок № 33 (Киевец) Раковской гмины (1938)",
+     "years": "1938",
+     "leaves": "18 лл.",
+     "records": "избиратели 1245",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1938",
+      "be": "спіс выбаршчыкаў 1938",
+      "en": "voter list of 1938"
+     }
+    },
+    {
+     "name": "Влади Слав",
+     "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1938",
+      "be": "спіс выбаршчыкаў 1938",
+      "en": "voter list of 1938"
+     }
+    }
+   ]
+  }
+ ]
+}
