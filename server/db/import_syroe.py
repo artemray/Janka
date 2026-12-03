@@ -100,7 +100,8 @@ def main():
         cur.execute("INSERT INTO importy (kopija) VALUES (%s) RETURNING id", (kop,)); imp = cur.fetchone()[0]
         con.commit()
         otchet, bad = {}, []
-        for f in sorted(glob.glob(kop + '*.xlsx')):
+        rabota = os.path.exists('/etc/janka/zapis-rezhim') and open('/etc/janka/zapis-rezhim').read().strip() == 'rabota'
+        for f in ([] if rabota else sorted(glob.glob(kop + '*.xlsx'))):   # после переключения главная копия — база: Google-таблицы (архив) не переимпортируются
             sid = os.path.basename(f)[:-5]
             try:
                 otchet[sid] = load(cur, sid, 'google', '', sheets_xlsx(f)); con.commit()

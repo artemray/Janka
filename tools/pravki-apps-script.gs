@@ -20,6 +20,8 @@
    Баланс = внесённые правки × «за правку» + ⌊разобранные / 10⌋ × «за 10 разборов» + сумма «Операций» − сумма «Доступа». */
 const API_KEY = 'AIzaSyCVMWVxnbK3tp2t93Sx1rJW3I_VGOvt8Po';   // ключ Firebase сайта (не секретный)
 const PER_HOUR = 40;                                          // не больше 40 правок в час от одного человека
+/* часовой пояс сайта (решение автора 03.12.2026: «весь сайт по CET») — даты в ответах: вести, галочки правок, скарбовая книга, «на сайте с» */
+const SITE_TZ = 'Europe/Belgrade';
 
 function doPost(e) {
   try {
@@ -70,7 +72,7 @@ const ss = () => SpreadsheetApp.getActive();
 let MEMO = null;
 const rows = (name) => { if (MEMO && MEMO[name]) return MEMO[name]; const sh = ss().getSheetByName(name); const v = sh.getDataRange().getValues().slice(1); if (MEMO) MEMO[name] = v; return v; };
 const s = (v, m) => String(v == null ? '' : v).slice(0, m);
-const fd = (v) => (v instanceof Date ? Utilities.formatDate(v, 'GMT', 'yyyy-MM-dd') : String(v || ''));
+const fd = (v) => (v instanceof Date ? Utilities.formatDate(v, SITE_TZ, 'yyyy-MM-dd') : String(v || ''));
 /* строка, которую таблица иначе превратит в число, дату или время («1087:18», «1783-10-13», «18»), или формула — пишем как текст */
 const txt = (v) => (typeof v === 'string' && /^\s*[=+\-@\d]/.test(v) ? "'" + v : v);
 const safe = (r) => r.map(txt);
@@ -251,7 +253,7 @@ function person(d) {
   rows('Люди').forEach((r) => { const uid = String(r[0]); if (want.indexOf(uid) < 0 || people[uid]) return;
     people[uid] = { name: String(r[1] || '').slice(0, 80), rank: normRank(r[5]), sex: String(r[7] || ''),
       lands: String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean), accepted: acc[uid] || 0,
-      since: r[3] instanceof Date ? Utilities.formatDate(r[3], 'GMT', 'yyyy-MM-dd') : '' };
+      since: r[3] instanceof Date ? Utilities.formatDate(r[3], SITE_TZ, 'yyyy-MM-dd') : '' };
   });
   return { ok: true, people };
 }
@@ -289,7 +291,7 @@ function vesti() {
     const r = v[i]; if (String(r[7]).trim() === 'нет') continue;
     const kind = String(r[1]).trim(), p = P[String(r[2])] || {};
     if (kind !== 'text' && !p.name) continue;
-    list.push({ date: r[0] instanceof Date ? Utilities.formatDate(r[0], 'Europe/Minsk', "yyyy-MM-dd'T'HH:mm:ssXXX") : String(r[0]).slice(0, 10), kind, uid: String(r[2]),
+    list.push({ date: r[0] instanceof Date ? Utilities.formatDate(r[0], SITE_TZ, "yyyy-MM-dd'T'HH:mm:ssXXX") : String(r[0]).slice(0, 10), kind, uid: String(r[2]),
       name: p.name || '', sex: p.sex || '', rank: p.rank || '', what: String(r[3] || ''), ru: String(r[4] || ''), be: String(r[5] || ''), en: String(r[6] || '') });
   }
   const res = { ok: true, vesti: list };
@@ -309,7 +311,7 @@ function okRecs() {
     if (id && String(r[6] || '') && String(r[13] || '').indexOf(OVER) >= 0) (vals[id] = vals[id] || {})[String(r[6])] = String(r[8]);   /* значение поверх запасной копии */
     if (!id || /^ИСТ-/.test(id)) return;
     const by = String(r[14] || ''), auto = /внесено сразу/.test(String(r[13] || '')) || !by || by === String(r[11]);
-    m[id] = [r[0] instanceof Date ? Utilities.formatDate(r[0], 'Europe/Minsk', 'yyyy-MM-dd') : String(r[0]).slice(0, 10),
+    m[id] = [r[0] instanceof Date ? Utilities.formatDate(r[0], SITE_TZ, 'yyyy-MM-dd') : String(r[0]).slice(0, 10),
       String(r[10] || N[String(r[11])] || '').slice(0, 60), auto ? '' : (N[by] || '')];
   });
   const res = { ok: true, recs: m, vals }, js = JSON.stringify(res);
@@ -326,7 +328,7 @@ function owners() {
     if (!ls.length) return;
     ls.forEach((t) => { if (!o[t]) o[t] = uid; if (t[0] === 'p') (kal[t] = kal[t] || []).push(uid); });   // калятары храма — все (kal), owners — первый, для старых страниц
     people[uid] = { name: String(r[1] || '').slice(0, 80), rank: st, sex: String(r[7] || ''), lands: ls, accepted: acc[uid] || 0,
-      since: r[3] instanceof Date ? Utilities.formatDate(r[3], 'GMT', 'yyyy-MM-dd') : '' };
+      since: r[3] instanceof Date ? Utilities.formatDate(r[3], SITE_TZ, 'yyyy-MM-dd') : '' };
   });
   const gk = rows('Люди').find((r) => normRank(r[5]) === GK);
   const res = { ok: true, owners: o, kal, people, places: placesMap(), osm: osmList(o), newp: newPlaces().by, gk: gk ? String(gk[0]) : '', sostav: sostavMap(), volosti: volostMap() };
@@ -492,7 +494,7 @@ function pendApply(u) {
   const sh = ss().getSheetByName('Назначения по почте'); if (!sh) return;
   pendRows().filter((r) => String(r[1]).trim().toLowerCase() === email && !String(r[4]).trim()).forEach((r) => {
     const x = landGive(u.localId, String(r[2]), true, true, false);
-    sh.getRange(r.row, 5).setValue(x.ok ? Utilities.formatDate(new Date(), 'GMT', 'yyyy-MM-dd') : 'не выдано: ' + x.err + (x.who ? ' (' + x.who + ')' : ''));
+    sh.getRange(r.row, 5).setValue(x.ok ? Utilities.formatDate(new Date(), SITE_TZ, 'yyyy-MM-dd') : 'не выдано: ' + x.err + (x.who ? ' (' + x.who + ')' : ''));
   });
 }
 
@@ -715,7 +717,7 @@ function queue(u) {
 function review(d, u) {
   const R = reviewer(u); if (!R) return { ok: false, err: 'forbidden' };
   const verdict = String(d.verdict || ''); if (['accept', 'reject', 'pass'].indexOf(verdict) < 0) return { ok: false, err: 'data' };
-  const why = s(d.why, 500), nm = s(u.displayName || u.email, 80), day = Utilities.formatDate(new Date(), 'GMT', 'yyyy-MM-dd');
+  const why = s(d.why, 500), nm = s(u.displayName || u.email, 80), day = Utilities.formatDate(new Date(), SITE_TZ, 'yyyy-MM-dd');
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
   try {
     const sh = ss().getSheetByName('Правки'), v = sh.getDataRange().getValues();
@@ -1351,7 +1353,7 @@ function me(u) {
   const w = wallet(u.localId);
   /* «Скарбовая книга» (30.11.2026): приходы и расходы — начисления составителя (лист «Операции»: за что, кто внёс),
      внесённые правки по дням (кто разобрал — колонка O), гроши за разбор, покупки */
-  const fmt = (d) => Utilities.formatDate(new Date(d), 'GMT', 'yyyy-MM-dd'), byDay = {};
+  const fmt = (d) => Utilities.formatDate(new Date(d), SITE_TZ, 'yyyy-MM-dd'), byDay = {};
   editGroups().forEach((g) => { const r = g.r; if (g.uid !== u.localId || g.st !== 'внесено' || !r[0] || !editPays(r)) return;
     const k = fmt(r[0]); byDay[k] = byDay[k] || { n: 0, from: {} }; byDay[k].n++; Object.keys(g.revs).forEach((by) => { byDay[k].from[by] = 1; }); });
   const names = {}; rows('Люди').forEach((r) => { names[String(r[0])] = String(r[1] || ''); });
@@ -1371,7 +1373,7 @@ function me(u) {
   if (w.minus) hist.push({ date: '', coins: -w.minus * w.p.edit, why: 'fixed:' + w.minus, from: '' });   /* ошибки в сверенных записях, исправленные другими */
   if (w.share.coins) hist.push({ date: '', coins: w.share.coins, why: 'share:' + w.share.n, from: '' });   /* доля от присланных дел — одной строкой */   /* деревни, добавленные в волости */
   const noR = !!String(((rows('Люди').find((x) => String(x[0]) === u.localId)) || [])[8] || '').trim();
-  return { ok: true, noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, 'GMT', 'yyyy-MM-dd') : null, items: w.items, hist };
+  return { ok: true, noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, SITE_TZ, 'yyyy-MM-dd') : null, items: w.items, hist };
 }
 
 function buy(d, u) {

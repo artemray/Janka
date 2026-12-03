@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 20:25 — владельцы пересчитываются сразу после записи.
+# Перезапуск: 03.12.2026 20:40 — переключение: пауза записи.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
@@ -127,14 +127,31 @@ sudo rm -rf /opt/janka/zapis && sudo cp -r "$(dirname "$0")/zapis" /opt/janka/za
 if [ ! -f /etc/janka/proba.key ]; then openssl rand -hex 24 | sudo tee /etc/janka/proba.key >/dev/null; sudo chown root:ubuntu /etc/janka/proba.key; sudo chmod 640 /etc/janka/proba.key; fi
 [ -f /etc/janka/zapis-rezhim ] || echo proba | sudo tee /etc/janka/zapis-rezhim >/dev/null
 REZHIM=$(cat /etc/janka/zapis-rezhim); LIVE=$(sudo cut -d= -f2- /etc/janka/db.env)
+# Переключение (файл server/REZHIM: pauza → rabota). pauza — сервер записи на всё отвечает «идёт переезд»;
+# rabota — последняя синхронизация с Google, даты таблицы правок → CET, сервер пишет в живую базу, Google больше не читается.
+HOT=$(cat "$(dirname "$0")/REZHIM" 2>/dev/null || true)
+if [ -n "$HOT" ] && [ "$HOT" != "$REZHIM" ]; then
+  echo "== режим записи: $REZHIM → $HOT"
+  if [ "$HOT" = pauza ]; then echo pauza | sudo tee /etc/janka/zapis-rezhim >/dev/null
+  elif [ "$HOT" = rabota ] && [ "$REZHIM" = pauza ]; then
+    sudo systemctl stop janka-sinhron.timer
+    echo "-- последняя синхронизация с Google"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/db/sinhron.py 2>&1 | tail -3
+    echo "-- даты в CET"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/zapis/vremja_cet.py
+    echo rabota | sudo tee /etc/janka/zapis-rezhim >/dev/null
+    echo "-- письма и воспоминания: последний перенос"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/zapis/fs_import.py zhivaja 2>&1 | tail -2
+    sudo systemctl start janka-sinhron.timer
+  else echo "!! переход $REZHIM → $HOT не предусмотрен — оставляю $REZHIM"; fi
+  REZHIM=$(cat /etc/janka/zapis-rezhim)
+fi
 sudo -u postgres psql -d janka -q -c "GRANT ALL ON SCHEMA public TO janka;" >/dev/null 2>&1 || true
 psql "$LIVE" -q -v ON_ERROR_STOP=1 -f /opt/janka/zapis/schema.sql
-if [ "$REZHIM" = proba ]; then
+if [ "$REZHIM" = proba ] || [ "$REZHIM" = pauza ]; then
   sudo -u postgres psql -tAc "select 1 from pg_database where datname='janka_proba'" | grep -q 1 || sudo -u ubuntu /opt/janka/zapis/proba-obnovit.sh vse
   ZDB="${LIVE%/janka}/janka_proba"
   psql "$ZDB" -q -v ON_ERROR_STOP=1 -f /opt/janka/zapis/schema.sql   # новые колонки журнала — и в пробе
 else ZDB="$LIVE"; fi
-printf 'TZ=Europe/Amsterdam\nJANKA_SHEET_TZ=America/Los_Angeles\nJANKA_FS=baza\nJANKA_REZHIM=%s\nDATABASE_URL=%s\n' "$REZHIM" "$ZDB" | sudo tee /etc/janka/zapis.env >/dev/null
+STZ=America/Los_Angeles; [ "$REZHIM" = rabota ] && STZ=Europe/Belgrade   # после переключения таблица правок живёт по CET
+printf 'TZ=Europe/Amsterdam\nJANKA_SHEET_TZ=%s\nJANKA_FS=baza\nJANKA_REZHIM=%s\nDATABASE_URL=%s\n' "$STZ" "$REZHIM" "$ZDB" | sudo tee /etc/janka/zapis.env >/dev/null
 sudo chown root:ubuntu /etc/janka/zapis.env && sudo chmod 640 /etc/janka/zapis.env
 sudo tee /etc/systemd/system/janka-zapis.service >/dev/null <<'U'
 [Unit]

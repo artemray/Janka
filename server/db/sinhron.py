@@ -27,6 +27,8 @@ def get(url):
     with urllib.request.urlopen(rq, timeout=120) as r: return r.read()
 
 
+RABOTA = os.path.exists('/etc/janka/zapis-rezhim') and open('/etc/janka/zapis-rezhim').read().strip() == 'rabota'
+if RABOTA: ids = []   # после переключения главная копия — база (пишет сервер записи); Google-таблицы — архив, не переимпортируются
 for sid in ids:
     try:
         m = json.loads(get(f'https://www.googleapis.com/drive/v3/files/{sid}?fields=modifiedTime&supportsAllDrives=true'))['modifiedTime']
@@ -46,7 +48,12 @@ for sid in ids:
     except Exception as e:
         err.append(f'{sid}: {e}')
 
-json.dump({'mod': mod, 'proverka': dt.datetime.now(dt.timezone.utc).isoformat(), 'izmeneno': changed[-20:], 'oshibki': err[:20]}, open(ST + '.tmp', 'w'), ensure_ascii=False)
+last_chg = ''
+if RABOTA:   # записи меняет сервер записи — указатель поиска пересобирается, когда строки в базе изменились
+    with psycopg.connect(I.DB) as con, con.cursor() as cur:
+        cur.execute("SELECT max(changed_at)::text FROM stroki WHERE istochnik <> %s", (PRAVKI,)); last_chg = cur.fetchone()[0] or ''
+    if last_chg != st.get('stroki_changed', ''): changed.append({'baza': last_chg})
+json.dump({'stroki_changed': last_chg or st.get('stroki_changed', ''), 'mod': mod, 'proverka': dt.datetime.now(dt.timezone.utc).isoformat(), 'izmeneno': changed[-20:], 'oshibki': err[:20]}, open(ST + '.tmp', 'w'), ensure_ascii=False)
 os.replace(ST + '.tmp', ST)
 if changed or err: print(json.dumps({'izmeneno': changed, 'oshibki': err}, ensure_ascii=False))
 

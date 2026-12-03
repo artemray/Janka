@@ -17,7 +17,7 @@ const CFG = {
   gs: process.env.JANKA_GS || path.join(__dirname, 'pravki-apps-script.gs'),
   repo: process.env.JANKA_REPO || '/srv/janka/repo',
   sa: process.env.JANKA_SA || '/etc/janka/sa.json',
-  proba: process.env.JANKA_REZHIM === 'proba',
+  proba: process.env.JANKA_REZHIM === 'proba' || process.env.JANKA_REZHIM === 'pauza',
   fs: process.env.JANKA_FS === 'baza',   /* письма, воспоминания, dedichy — из своей базы (fs.js), а не из Firestore */
   pravki: '1gdwLJweHuFZLQPu2fTuSMMgudLiKE-3a5DtPTJK-h-g',
   project: 'janka-9fc86',
@@ -429,7 +429,9 @@ function zhBuffer(zh) {
     p.stdin.end(`INSERT INTO zapis_zhurnal (action, uid, ms, zapros, otvet, zhurnal, status) VALUES ${vals};`);
   }, 5000);
 }
+const PAUZA = () => { try { return fs.readFileSync('/etc/janka/zapis-rezhim', 'utf8').trim() === 'pauza'; } catch (e) { return false; } };
 function run(body) {
+  if (PAUZA()) return JSON.stringify({ ok: false, err: 'server', msg: 'Идёт переезд сайта на свой сервер — около 15 минут. Попробуйте чуть позже: ничего не потеряется.' });
   const t0 = Date.now(), vers = versions(), ctx = vm.createContext({});
   const D = vm.runInContext('Date', ctx), req = new Req(D, vers);
   D.prototype.toString = gasDateString;
