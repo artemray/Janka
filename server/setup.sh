@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 — API и синхронизация.
+# Перезапуск: 03.12.2026 — сверка в фоне.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
@@ -124,7 +124,9 @@ if [ -z "$(sudo -u postgres psql -d janka -tAc "select 1 from pg_tables where ta
   echo "== импорт в базу"; sudo -u ubuntu /opt/janka/db/import.sh || echo "!! импорт: есть ошибки или расхождения (см. выше)"
 fi
 if [ -f /etc/janka/sa.json ]; then echo "== закрытые данные"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/backup/zakrytye-dannye.py || true; fi
-if [ -f "$(dirname "$0")/SVERKA" ]; then echo "== сверка сервер = Google"; sleep 3; (cd /opt/janka/db && sudo -u ubuntu /opt/janka/venv/bin/python sverka_gviz.py) | head -40 || true; fi
+echo "== API"; sleep 2; curl -s http://127.0.0.1:8100/api/zdorove | head -c 400; echo
+if [ -f /srv/janka/sverka.json ]; then echo "== последняя сверка сервер = Google ($(date -r /srv/janka/sverka.json -u +%H:%M) UTC)"; jq -r '"совпало \(.sovpalo), расхождений \(.rashozhdenija)", (.podrobno|to_entries[:30][]|"  \(.key) — \(.value|if type=="array" then join("; ") else . end)")' /srv/janka/sverka.json | cut -c1-300; fi
+if [ -f "$(dirname "$0")/SVERKA" ] && ! systemctl is-active -q janka-sverka; then echo "== сверка запущена в фоне"; sudo systemctl reset-failed janka-sverka 2>/dev/null || true; sudo systemd-run -q --unit=janka-sverka --uid=ubuntu --working-directory=/opt/janka/db /opt/janka/venv/bin/python sverka_gviz.py; fi
 VNE=0   # копия вне Oracle — ночью; при настройке не повторяем
 if [ "${VNE:-1}" = 1 ]; then echo "== копия вне Oracle"; sudo -u ubuntu /opt/janka/backup/kopija-vne-oracle.sh 2>&1 | tail -4 || echo "!! копия вне Oracle не отправлена (ключ ещё не добавлен?)"; fi
 

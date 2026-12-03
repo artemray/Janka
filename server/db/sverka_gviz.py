@@ -5,6 +5,7 @@
 (или они объяснены и безвредны).
 """
 import csv, io, json, time, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 import psycopg
 import import_syroe as I
 
@@ -18,17 +19,16 @@ out, bad, ok = {}, 0, 0
 with psycopg.connect(I.DB) as con, con.cursor() as cur:
     cur.execute("SELECT l.istochnik, l.list FROM listy l JOIN istochniki i ON i.id=l.istochnik WHERE i.vid='google' ORDER BY 1,2")
     lists = cur.fetchall()
-for sid, lst in lists:
+def one(sl):
+    sid, lst = sl
     q = urllib.parse.urlencode({'id': sid, 'list': lst})
     try:
         a = rows(fetch(f'http://127.0.0.1:8100/api/list?{q}'))
         g = rows(fetch(f'https://docs.google.com/spreadsheets/d/{sid}/gviz/tq?tqx=out:csv&headers=1&sheet={urllib.parse.quote(lst)}'))
-        time.sleep(0.3)
     except Exception as e:
-        out[f'{sid} / {lst}'] = f'ошибка: {e}'; bad += 1; continue
-    # gviz отбрасывает пустые хвостовые колонки и иногда пустые строки — сравниваем по заголовкам gviz
+        return f'{sid} / {lst}', f'ошибка: {e}'
     ga = {h: i for i, h in enumerate(a[0])} if a else {}
-    diff, nrow = [], 0
+    diff = []
     gd = [r for r in g[1:] if any(c.strip() for c in r)]
     ad = a[1:]
     if len(gd) != len(ad): diff.append(f'строк: Google {len(gd)}, сервер {len(ad)}')
@@ -41,8 +41,12 @@ for sid, lst in lists:
                 cells += 1
                 if len(diff) < 6: diff.append(f'«{h}»: Google «{gr[j][:40]}» ≠ сервер «{ar[ga[h]][:40]}»')
     if cells: diff.append(f'различных ячеек: {cells}')
-    if diff: out[f'{sid} / {lst}'] = diff; bad += 1
-    else: ok += 1
+    return f'{sid} / {lst}', diff
+
+with ThreadPoolExecutor(6) as ex:
+    for k, d in ex.map(one, lists):
+        if d: out[k] = d; bad += 1
+        else: ok += 1
 json.dump({'sovpalo': ok, 'rashozhdenija': bad, 'podrobno': out}, open('/srv/janka/sverka.json', 'w'), ensure_ascii=False, indent=1)
 print(f'листов совпало: {ok}, с расхождениями: {bad}')
 for k, v in list(out.items())[:25]: print(' ', k, '—', v if isinstance(v, str) else '; '.join(v[:3]))
