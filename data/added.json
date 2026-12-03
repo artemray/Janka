@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:babrujsk-kasciol",
+  "title": {
+   "ru": "Бобруйск — список прихожан 1875",
+   "be": "Бабруйск — спіс парафіян 1875",
+   "en": "Babrujsk — list of parishioners, 1875"
+  },
+  "code": {
+   "ru": "LVIA, ф. 694, оп. 1, д. 2380 · 3 598 записей",
+   "be": "LVIA, ф. 694, оп. 1, д. 2380 · 3 598 запісаў",
+   "en": "LVIA, ф. 694, оп. 1, д. 2380 · 3 598 entries"
+  },
+  "href": "prihod.html?p=babrujsk-kasciol",
+  "date": "2026-12-03T23:33:13+01:00",
+  "n": 3598
+ },
+ {
   "key": "p:rakau-kasciol#conv-per-rakau-arhiu-1905",
   "title": {
    "ru": "Раков — переход в католичество, 1905",

@@ -2413,5 +2413,37 @@
    "hh": 481,
    "places": 74
   }
+ },
+ {
+  "id": "babrujsk-kasciol",
+  "name": {
+   "ru": "Бобруйск",
+   "be": "Бабруйск",
+   "en": "Babrujsk"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.1384,
+  "lng": 29.2214,
+  "coverage": 1,
+  "years": "1875",
+  "stats": null,
+  "icon": "img/babrujsk-kasciol-icon.webp",
+  "page": true,
+  "alt": "Бобруйск Бабруйск Babrujsk Bobrujsk Bobruisk костёл касцёл kościół прихожане исповедные Бобруйский костёл",
+  "selective": true,
+  "lists": [
+   "1875"
+  ],
+  "listStats": {
+   "year": "1875",
+   "people": 3598,
+   "hh": 384,
+   "places": 186
+  }
  }
 ]

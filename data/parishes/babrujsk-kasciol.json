@@ -1,0 +1,72 @@
+{
+ "id": "babrujsk-kasciol",
+ "name": {
+  "ru": "Бобруйск",
+  "be": "Бабруйск",
+  "en": "Babrujsk"
+ },
+ "church": {
+  "ru": "Римско-католический костёл · Бобруйский уезд",
+  "be": "Рыма-каталіцкі касцёл · Бабруйскі павет",
+  "en": "Roman Catholic church · Babrujsk district"
+ },
+ "rite": "latin",
+ "panorama": "img/babrujsk-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в уездном городе Бобруйске Минской губернии; в 1875 году приходским храмом был старый костёл свв. апостолов Петра и Павла, сгоревший в 1885 году (на картинке — построенный позже неоготический костёл). Индекс — исповедные списки прихожан (status animarum) за 1875 год (LVIA, ф. 694, оп. 1, д. 2380): 3598 человек — жители города и католики всего Бобруйского уезда (местечки, деревни, имения, фольварки, застенки, урочища) и части Речицкого уезда. Индекс составлен с помощью ИИ, записи переданы в написании книги; «(?)» — неуверенное прочтение.",
+  "be": "Рыма-каталіцкая парафія ў павятовым горадзе Бабруйску Мінскай губерні; у 1875 годзе парафіяльным храмам быў стары касцёл свв. апосталаў Пятра і Паўла, які згарэў у 1885 годзе (на малюнку — пазнейшы неагатычны касцёл). Індэкс — споведныя спісы парафіян (status animarum) за 1875 год (LVIA, ф. 694, воп. 1, спр. 2380): 3598 чалавек — жыхары горада і католікі ўсяго Бабруйскага павета (мястэчкі, вёскі, маёнткі, фальваркі, засценкі, урочышчы) і часткі Рэчыцкага павета. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі; «(?)» — няпэўнае прачытанне.",
+  "en": "A Roman Catholic parish in the district town of Babrujsk, Minsk province; in 1875 the parish church was the old church of Saints Peter and Paul, which burned down in 1885 (the picture shows the later neo-Gothic church). The index covers the confession lists of parishioners (status animarum) for 1875 (LVIA, f. 694, inv. 1, file 2380): 3598 people — residents of the town and Catholics of the whole Babrujsk district (towns, villages, estates, manor farms, hamlets) and part of Rečyca district. The index was made with AI; entries keep the spelling of the book; “(?)” marks an uncertain reading."
+ },
+ "chartNote": {
+  "ru": "исповедные списки за 1875 год",
+  "be": "споведныя спісы за 1875 год",
+  "en": "confession lists for 1875"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/babrujsk-kasciol-1875-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/babrujsk-kasciol-1875.xlsx"
+  },
+  {
+   "label": "CSV · 1875",
+   "href": "data/parishes/babrujsk-kasciol/prihozhane-1875.csv"
+  }
+ ],
+ "alt": "Бобруйск Бабруйск Babrujsk Bobrujsk Bobruisk костёл касцёл kościół прихожане исповедные Бобруйский костёл",
+ "lists": [
+  {
+   "year": "1875",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/babrujsk-kasciol/prihozhane-1875.csv",
+   "placesCsv": "data/parishes/babrujsk-kasciol/mesta-1875.csv"
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 694, оп. 1, д. 2380",
+   "years": "1875",
+   "records": "прихожане 3598",
+   "link": ""
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1875",
+    "be": "спіс парафіян 1875",
+    "en": "list of parishioners, 1875"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  }
+ ]
+}
