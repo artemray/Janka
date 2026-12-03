@@ -49,7 +49,13 @@ function offsetMs(ms, tz) { const w = wall(ms, tz); return Date.UTC(w.year, w.mo
 function zonedMs(y, mo, d, h, mi, s, msec, tz) {   /* стенное время пояса → миллисекунды */
   const guess = Date.UTC(y, mo, d, h, mi, s, msec); let t = guess - offsetMs(guess, tz); t = guess - offsetMs(t, tz); return t;
 }
+const MS_CACHE = new Map();   /* строка даты → мс: перевод поясов дорогой, а даты в листах повторяются от запроса к запросу */
 function cellMs(s) {
+  if (typeof s !== 'string' || s.length < 19 || s[10] !== 'T') return null;
+  const hit = MS_CACHE.get(s); if (hit !== undefined) return hit;
+  const v = cellMs0(s); if (MS_CACHE.size > 500000) MS_CACHE.clear(); MS_CACHE.set(s, v); return v;
+}
+function cellMs0(s) {
   const m = ISO.exec(s); if (!m) return null;
   const ms = m[7] ? Math.round(+('0.' + m[7]) * 1000) : 0;
   return zonedMs(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6], ms, SHEET_TZ);
@@ -76,7 +82,12 @@ const autoName = (k, i) => k === '_' + (i + 1);
 function dispOf(kol) {
   return kol.map((k, i) => { if (autoName(k, i)) return ''; const m = /^(.*) \((\d+)\)$/.exec(k); return m && kol.slice(0, i).includes(m[1]) ? m[1] : k; });
 }
-function versions() {
+let VERS = { t: 0, v: null };
+function versions(fresh) {   /* версии листов в базе; чаще раза в 2 с не спрашиваем (пишет в базу только этот процесс) */
+  if (!fresh && VERS.v && Date.now() - VERS.t < 2000) return VERS.v;
+  VERS = { t: Date.now(), v: versions0() }; return VERS.v;
+}
+function versions0() {
   const out = psql("SELECT coalesce(json_object_agg(istochnik, v), '{}') FROM (SELECT istochnik, max(imported_at)::text v FROM listy GROUP BY istochnik) x;").trim();
   return JSON.parse(out || '{}');
 }
@@ -401,6 +412,17 @@ function services(req) {
 }
 
 const PRIVATE = /^(token|idToken)$/;
+/* журнал чтения: пачкой раз в 5 с отдельным процессом psql (не держит запросы) */
+let ZH = [], zhTimer = null;
+function zhBuffer(zh) {
+  ZH.push(zh); if (zhTimer) return;
+  zhTimer = setTimeout(() => {
+    const batch = ZH; ZH = []; zhTimer = null;
+    const vals = batch.map((z) => `(${lit(z.action)}, ${lit(z.uid)}, ${+z.ms || 0}, ${lit(JSON.stringify(z.zapros))}::jsonb, ${lit(JSON.stringify(z.otvet))}::jsonb, ${lit(z.log)}, 'gotovo')`).join(',\n');
+    const p = cp.spawn('psql', [CFG.db, '-X', '-q'], { stdio: ['pipe', 'ignore', 'inherit'] });
+    p.stdin.end(`INSERT INTO zapis_zhurnal (action, uid, ms, zapros, otvet, zhurnal, status) VALUES ${vals};`);
+  }, 5000);
+}
 function run(body) {
   const t0 = Date.now(), vers = versions(), ctx = vm.createContext({});
   const D = vm.runInContext('Date', ctx), req = new Req(D, vers);
@@ -418,8 +440,9 @@ function run(body) {
   /* журнал: запрос сохраняется ДО обработки (без токена, с проверенным UID) — при сбое его можно обработать заново */
   const zapros = {}; Object.keys(d && typeof d === 'object' ? d : {}).forEach((k) => { zapros[k] = PRIVATE.test(k) ? '•' : d[k]; });
   if (!d || typeof d !== 'object') zapros.raw = String(body).slice(0, 2000);
+  const READ = /^(owners|person|vesti|okrecs|rating|queue|appointInfo|admin|sverka)$/.test(String((d && d.action) || ''));
   let zid = '';
-  try { zid = psql(`INSERT INTO zapis_zhurnal (action, uid, zapros, status) VALUES (${lit(String((d && d.action) || 'edit'))}, ${lit(req.uid)}, ${lit(JSON.stringify(zapros))}::jsonb, 'prinjat') RETURNING id;`).trim(); }
+  if (!READ) try { zid = psql(`INSERT INTO zapis_zhurnal (action, uid, zapros, status) VALUES (${lit(String((d && d.action) || 'edit'))}, ${lit(req.uid)}, ${lit(JSON.stringify(zapros))}::jsonb, 'prinjat') RETURNING id;`).trim(); }
   catch (e) { console.error('журнал', e.message); return JSON.stringify({ ok: false, err: 'server', msg: 'журнал недоступен' }); }
   try { GS.runInContext(ctx, { timeout: 300000 }); text = ctx.__doPost({ postData: { contents: body, type: 'text/plain', length: body.length }, parameter: {}, parameters: {} }).getContent(); }
   catch (e) { text = JSON.stringify({ ok: false, err: 'server', msg: String(e && e.message || e).slice(0, 300) }); req.log.push('error: ' + (e && e.stack || e)); }
@@ -429,9 +452,10 @@ function run(body) {
   const zh = { id: zid, action: String((d && d.action) || 'edit'), uid: req.uid, ms: Date.now() - t0, zapros,
     otvet: wrote ? (text.length < 300000 ? otvet : { ok: otvet.ok, err: otvet.err, dlina: text.length }) : { ok: otvet.ok, err: otvet.err },
     izmeneno: listy.map((l) => ({ ist: l.ist === CFG.pravki ? 'правки' : l.ist, list: l.list, add: l.add.length, upd: l.upd.length, del: l.del.length })), log: req.log.join('\n').slice(0, 20000) };
+  if (READ && !wrote) { zhBuffer(zh); return text; }   /* чтение без записи — в журнал пачкой, не задерживая ответ */
   try {
     psql(`SELECT zapis_primenit(${lit(JSON.stringify({ listy, pochta: req.pochta, zh }))}::jsonb);`);
-    if (listy.length) { const v = versions(); listy.forEach((l) => { const s = store.get(l.ist); if (s) s.ver = v[l.ist]; }); }
+    if (listy.length) { const v = versions(true); listy.forEach((l) => { const s = store.get(l.ist); if (s) s.ver = v[l.ist]; }); }
   } catch (e) {
     listy.forEach((l) => store.delete(l.ist));   /* запись не прошла — память к базе: перечитать */
     console.error('zapis_primenit', e.message);
