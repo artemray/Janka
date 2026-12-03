@@ -90,14 +90,21 @@ const POISK_VER = ((document.currentScript && document.currentScript.src) || '')
     });
     return out;
   };
-  let idxOk = false;
-  if (!params.get('build')) {
+  /* поиск на своём сервере (03.12.2026): браузер не качает указатель (62 МБ) — ищет сервер той же логикой;
+     сервер не ответил за 4 с — прежний путь (указатель в браузере) */
+  let SRV = null;
+  if (!params.get('build') && typeof apiOn === 'function' && apiOn()) {
+    const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 4000);
+    try { const r = await fetch(`${JANKA_API}/api/poisk/geo`, { signal: ctl.signal, cache: 'no-store' }); if (r.ok) SRV = await r.json(); } catch (e) { SRV = null; } finally { clearTimeout(tm); }
+  }
+  let idxOk = !!SRV;
+  if (!params.get('build') && !SRV) {
     try {
       const r = await fetch(`data/poisk/idx.json${POISK_VER ? '?v=' + POISK_VER : ''}`);
       if (r.ok) { const X = await r.json(); Object.assign(parts, fromIdx(X)); idxOk = true; }
     } catch (e) { /* прежний путь */ }
   }
-  if (!idxOk) {
+  if (!idxOk && !SRV) {
     const jobs = await buildJobs();
     let done = 0;
     await pool(jobs, 10, async (j) => { parts[j.key] = j.make(await j.local()); done++; if (done % 10 === 0) $('count').textContent = `${t('loading')} ${Math.round(done / jobs.length * 100)}%`; });
@@ -150,7 +157,8 @@ const POISK_VER = ((document.currentScript && document.currentScript.src) || '')
   const gubOf = (uz) => (U.u[uz] && U.u[uz].gub ? U.u[uz].gub.ru : '');
   const GN = {}; Object.values(U.u).forEach((x) => { if (x.gub) GN[x.gub.ru] = x.gub; });
   const geoCnt = { g: {}, u: {}, w: {} };
-  all.forEach((r) => { const uz = uzOf(r); if (!uz) return; const g = gubOf(uz); geoCnt.u[uz] = (geoCnt.u[uz] || 0) + 1; if (g) geoCnt.g[g] = (geoCnt.g[g] || 0) + 1; const w = wOf(r); if (w) geoCnt.w[w] = (geoCnt.w[w] || 0) + 1; });
+  if (SRV) { geoCnt.g = SRV.g || {}; geoCnt.u = SRV.u || {}; }
+  else all.forEach((r) => { const uz = uzOf(r); if (!uz) return; const g = gubOf(uz); geoCnt.u[uz] = (geoCnt.u[uz] || 0) + 1; if (g) geoCnt.g[g] = (geoCnt.g[g] || 0) + 1; const w = wOf(r); if (w) geoCnt.w[w] = (geoCnt.w[w] || 0) + 1; });
   const geo = { g: params.get('g') || '', u: params.get('u') || '', w: '' };
   const geoEl = document.createElement('div'); geoEl.className = 'geo'; sensEl.before(geoEl);
   const GL = { g: L3('Губерния', 'Губерня', 'Governorate'), u: L3('Уезд', 'Павет', 'District'), w: L3('Волость', 'Воласць', 'Volost'), any: L3('все', 'усе', 'all') };
@@ -191,7 +199,56 @@ const POISK_VER = ((document.currentScript && document.currentScript.src) || '')
     return out + esc(str.slice(last)); };
   const rowHtml = (r) => `<tr><td>${r.href === '' ? esc(r.pname) : `<a href="${r.href || `prihod.html?p=${encodeURIComponent(r.pid)}${r.id && TYPES.includes(r.tp) ? `&rec=${encodeURIComponent(r.id)}` : ''}#records-sec`}">${esc(r.pname)}</a>`}</td><td>${esc(TYPEW(r))}</td><td class="nowrap">${esc(fmtDate(r.date))}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${hl(r.a)}</td><td>${hl([r.b, r.c].filter(Boolean).join(' · '))}${r.e ? `<br><small class="muted">${esc(r.tp === 'braki' ? L3('свид.', 'сведкі', 'witn.') : r.tp === 'obyski' ? L3('поруч.', 'паруч.', 'sureties') : L3('восп.', 'хросн.', 'godp.'))} ${hl(r.e)}</small>` : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}</td></tr>`;
   let lastQ = null, hitsAll = [], cnt = [0, 0, 0, 0];
+  const rowFromSrv = (x) => {   /* [группа, ключ, место, тип, дата, сверено, a, b, c, лист, e, ID] → строка как из указателя */
+    const [, k, ref, tp, date, ok, a, b, c, s, e, id] = x, o = PLN[ref];
+    const row = { k, tp, date, ok: !!ok, a, b, c, s, e: e || '', id: id || '' };
+    if (ref.startsWith('p:')) { row.pid = ref.slice(2); if (tp === 'conv') row.href = `prihod.html?p=${encodeURIComponent(row.pid)}`; }
+    else if (ref.startsWith('v:')) row.href = `derevnja.html?v=${encodeURIComponent(ref.slice(2))}`;
+    else if (ref.startsWith('d:')) row.href = `dokument.html?d=${encodeURIComponent(ref.slice(2, ref.indexOf('|')))}`;
+    else row.href = '';
+    row.pname = o ? pick(o.name) : ref.startsWith('x:') ? ref.slice(2) : ref.startsWith('d:') ? ref.slice(ref.indexOf('|') + 1) : '';
+    return row;
+  };
+  let srvSeq = 0;
+  async function runSrv(keepPage) {
+    const q = $('q').value.trim(), pl = $('pl').value.trim();
+    const qs = new URLSearchParams(); if (q) qs.set('q', q); if (pl) qs.set('pl', pl); ['g', 'u', 'w'].forEach((k) => { if (geo[k]) qs.set(k, geo[k]); });
+    history.replaceState(null, '', qs.toString() ? '?' + qs : location.pathname);
+    sensEl.hidden = !q;
+    if (!q && !pl && !geo.g && !geo.u) { $('thead').innerHTML = ''; $('tbody').innerHTML = ''; $('more').innerHTML = ''; $('count').textContent = ''; return; }
+    const key = [q, pl, geo.g, geo.u].join('\u0001');
+    if (key !== lastQ || !keepPage) page = 0;
+    lastQ = key;
+    const guestM = isGuest(), pp = guestM ? GUEST_N : per;
+    const my = ++srvSeq;
+    $('count').textContent = t('loading');
+    let res;
+    try {
+      const u = new URLSearchParams({ q, pl, g: geo.g, u: geo.u, sens, page: String(page), per: String(pp) });
+      const r = await fetch(`${JANKA_API}/api/poisk?${u}`, { cache: 'no-store' }); if (!r.ok) throw new Error(r.status); res = await r.json();
+    } catch (e) { if (my === srvSeq) $('count').textContent = t('notFound'); return; }
+    if (my !== srvSeq) return;   /* пришёл ответ на старый запрос */
+    cnt = res.cnt; HQ = q ? words(q) : [];
+    const maxL = sens === 'exact' ? 1 : sens === 'pre' ? 2 : 3, total = res.total;
+    $('thead').innerHTML = `<tr><th>${esc(t('parish'))}</th><th>${esc(t('type'))}</th><th>${esc(t('date'))}</th><th>${esc(t('person'))}</th><th></th><th></th></tr>`;
+    const guest = guestM && total > GUEST_N, pages = Math.max(1, Math.ceil(total / pp));
+    let prev = -1, html = '';
+    res.rows.forEach((x, i) => { const g = x[0], r = rowFromSrv(x); if (g > 0 && (g !== prev || i === 0)) html += `<tr class="lvl"><td colspan="6">↓ ${esc(SN.g[g])} · ${cnt[g].toLocaleString('ru-RU')}</td></tr>`; prev = g; html += rowHtml(r); });
+    $('tbody').innerHTML = html || `<tr><td colspan="6" class="empty">${esc(t('notFound'))}${q && maxL < 3 && cnt.slice(maxL + 1).some(Boolean) ? ` <button type="button" class="linkbtn" id="sens-more">${esc(L3('Показать похожие', 'Паказаць падобныя', 'Show similar'))}</button>` : ''}</td></tr>`;
+    const sm = $('sens-more'); if (sm) sm.addEventListener('click', () => { sens = 'all'; try { localStorage.setItem('janka-sens', sens); } catch (er) {} drawSens(); runSrv(true); });
+    $('more').innerHTML = guest ? guestNote(total) : total > 25 ? `<div class="pager">
+      <label>${esc(t('perPage'))} <select id="per">${[25, 50, 100, 200].map((n) => `<option value="${n}"${n === per ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
+      ${pages > 1 ? `<span class="pages"><button type="button" id="pg-prev"${page === 0 ? ' disabled' : ''}>${esc(t('prev'))}</button><span>${esc(t('pageOf').replace('%', page + 1).replace('#', pages))}</span><button type="button" id="pg-next"${page >= pages - 1 ? ' disabled' : ''}>${esc(t('next'))}</button></span>` : ''}</div>` : '';
+    const ps = $('per'); if (ps) ps.addEventListener('change', (e) => { per = +e.target.value; try { localStorage.setItem('janka-per', per); } catch (er) {} page = 0; runSrv(true); });
+    const pv = $('pg-prev'), nx = $('pg-next');
+    if (pv) pv.addEventListener('click', () => { page--; runSrv(true); $('count').scrollIntoView({ block: 'start' }); });
+    if (nx) nx.addEventListener('click', () => { page++; runSrv(true); $('count').scrollIntoView({ block: 'start' }); });
+    const from = total ? page * pp + 1 : 0, to = Math.min(total, page * pp + pp);
+    $('count').textContent = (total ? `${from.toLocaleString('ru-RU')}–${to.toLocaleString('ru-RU')} ${L3('из', 'з', 'of')} ${total.toLocaleString('ru-RU')}` : t('notFound'))
+      + (q && cnt.some(Boolean) ? ` · ${L3('точных', 'дакладных', 'exact')} ${cnt[0]}, ${L3('у восприемников и свидетелей', 'у хросных і сведак', 'godparents/witnesses')} ${cnt[1]}, ${L3('по началу', 'па пачатку', 'word start')} ${cnt[2]}, ${L3('похожих', 'падобных', 'similar')} ${cnt[3]}` : '');
+  }
   function run(keepPage) {
+    if (SRV) return runSrv(keepPage);
     const q = $('q').value.trim(), pl = $('pl').value.trim();
     const qs = new URLSearchParams(); if (q) qs.set('q', q); if (pl) qs.set('pl', pl); ['g', 'u', 'w'].forEach((k) => { if (geo[k]) qs.set(k, geo[k]); });
     history.replaceState(null, '', qs.toString() ? '?' + qs : location.pathname);
