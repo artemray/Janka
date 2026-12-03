@@ -347,7 +347,6 @@ function rating() {
   const ed = {}, uniq = {};
   editGroups().forEach((g) => { const uid = g.uid, r = g.r; if (!people[uid] || g.st !== 'внесено') return;
     ed[uid] = (ed[uid] || 0) + 1; (uniq[uid] = uniq[uid] || {})[[r[5], r[4], r[3]].join('|')] = 1; });
-  /* новые записи — сумма колонки «Строк» по присланным документам человека (лист «Операции») */
   /* «Больше всего новых записей» — колонка H «Строк» листа «Операции» (строки присланных документов; 03.12.2026: файла data/vnesli.json
      сайт не собирает — пункт пропадал) */
   const vn = {}; rows('Операции').forEach((o) => { const n = parseInt(o[7], 10) || 0; if (n > 0 && o[1]) vn[String(o[1])] = (vn[String(o[1])] || 0) + n; });
