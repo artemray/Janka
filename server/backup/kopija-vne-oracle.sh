@@ -22,10 +22,10 @@ T=$(ls -d /srv/janka/backup/tablicy/*/ | tail -1); Z=$(ls -d /srv/janka/backup/z
 tar cf - -C $W/tmp baza.dump -C "$T" . ${Z:+-C "$Z" .} | age -R /opt/janka/backup/klyuch.pub > $W/tmp/kopija-$D.tar.age
 rm -f $W/tmp/baza.dump
 
-# репозиторий: последние 7 ночей, части по 90 МБ (предел GitHub — 100 МБ на файл)
+# репозиторий: последние 7 ночей, части по 45 МБ (предел GitHub — 100 МБ на файл)
 R=$W/repo
 [ -d $R/.git ] || { git init -q -b main $R; git -C $R remote add origin git@github.com:artemray/janka-kopii.git; }
-mkdir -p $R/kopii && split -b 90m -d $W/tmp/kopija-$D.tar.age $R/kopii/kopija-$D.tar.age. && rm -f $W/tmp/kopija-$D.tar.age
+mkdir -p $R/kopii && split -b 45m -d $W/tmp/kopija-$D.tar.age $R/kopii/kopija-$D.tar.age. && rm -f $W/tmp/kopija-$D.tar.age
 ls -1 $R/kopii | sed 's/\.tar\.age\..*//' | sort -u | head -n -7 | while read -r old; do rm -f $R/kopii/$old.tar.age.*; done
 printf '# Копии «Янки»\nЗашифрованы ключом автора (age). Последние 7 ночей. Расшифровка: `cat kopija-ДАТА.tar.age.* | age -d -i janka-kljuch-kopij.txt | tar x`\n' > $R/README.md
 cd $R && git checkout -q --orphan new && git add -A && git -c user.name="janka-server" -c user.email="server@janka" commit -q -m "Копия $D" && git branch -M new main
