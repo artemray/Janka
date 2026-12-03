@@ -40,6 +40,7 @@ function doPost(e) {
     if (act === 'me') { seen(u, d.sex); try { tagsFill(u.localId); } catch (e) { console.warn('tags', e); } MEMO = {}; try { pendApply(u); } catch (e) { console.warn('pend', e); } return out(me(u)); }
     if (act === 'buy') return out(buy(d, u));
     if (act === 'setTag') return out(setTag(d, u));
+    if (act === 'welcome') return out(welcome(d, u));   // окно «Вітаем у гэтым свеце»: наследство 1–9 грошей, тег, имя, пол, картинка (03.12.2026)
     if (act === 'noRating') return out(noRating(d, u));
     if (act === 'appointInfo') return out(appointInfo(u));   // староста: кто держит что в его уезде (01.12.2026)
     if (act === 'appoint') return out(appoint(d, u));          // староста назначает дедичей, калятаров и державцев в своём уезде   // отказ от рейтинга «Первые в Державе» (01.12.2026)
@@ -1376,7 +1377,7 @@ function me(u) {
   if (w.share.coins) hist.push({ date: '', coins: w.share.coins, why: 'share:' + w.share.n, from: '' });   /* доля от присланных дел — одной строкой */   /* деревни, добавленные в волости */
   const meRow = rows('Люди').find((x) => String(x[0]) === u.localId) || [];
   const noR = !!String(meRow[8] || '').trim();
-  return { ok: true, tag: tagOf(meRow), tagChanged: !!String(meRow[10] || '').trim(), noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, SITE_TZ, 'yyyy-MM-dd') : null, items: w.items, hist };
+  return { ok: true, tag: tagOf(meRow), tagChanged: !!String(meRow[10] || '').trim(), welcome: welcomeDue(meRow) ? { coins: parseInt(meRow[INH_COL - 1], 10) || 0 } : null, sexLocked: !!String(meRow[HELLO_COL - 1] || '').trim(), noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, SITE_TZ, 'yyyy-MM-dd') : null, items: w.items, hist };
 }
 
 function buy(d, u) {
@@ -1404,7 +1405,8 @@ function seen(u, sex) {
     const i = rowsOf.length ? rowsOf[0] : -1, sx = sex === 'm' || sex === 'f' ? sex : '';
     if (!String(sh.getRange(1, 8).getValue())) sh.getRange(1, 8).setValue('Пол (m/f, по аватарке)');
     if (i > 0) {
-      sh.getRange(i + 1, 2, 1, 4).setValues([[u.displayName || '', u.email || '', sh.getRange(i + 1, 4).getValue(), new Date()]]); if (sx) sh.getRange(i + 1, 8).setValue(sx);
+      sh.getRange(i + 1, 2, 1, 4).setValues([[u.displayName || '', u.email || '', sh.getRange(i + 1, 4).getValue(), new Date()]]);
+      if (sx && !(String(sh.getRange(i + 1, HELLO_COL).getValue() || '').trim() && String(sh.getRange(i + 1, 8).getValue() || '').trim())) sh.getRange(i + 1, 8).setValue(sx);   /* пол после окна первого захода не меняется (03.12.2026) */
       /* лишние строки того же UID (остались от прежней ошибки) — убираем, если в них не назначено сословие и владения */
       rowsOf.slice(1).reverse().forEach((j) => { if (!String(v[j][5]).trim() && !String(v[j][6]).trim()) sh.deleteRow(j + 1); });
     } else append('Люди', [[u.localId, u.displayName || '', u.email || '', new Date(), new Date(), '', '', sx]]);
@@ -1466,6 +1468,47 @@ function setTag(d, u) {
   try { const c = CacheService.getScriptCache(); ['owners3', 'rating1'].forEach((k) => c.remove(k)); } catch (e) {}
   return me(u);
 }
+/* ---------- первый заход (решение автора 03.12.2026) ----------
+   Новичку (первый заход после WELCOME_FROM) сайт показывает окно: предки оставили в наследство 1–9 медных грошей
+   (число выбирает сервер один раз — лист «Операции», «Наследство предков»; колонка L «Наследство»), ниже — тег, имя, пол, картинка.
+   «Готово» — колонка M «Приветствие» (дата): больше окно не показывается. Тег и пол, выбранные в этом окне, окончательные
+   (тег — ставится K «Тег сменён»; пол — seen() больше не меняет колонку H, на сайте переключатель пола скрыт: sexLocked). */
+const INH_COL = 12, HELLO_COL = 13, WELCOME_FROM = new Date('2026-12-03T20:00:00Z');
+const welcomeDue = (r) => !!r && !!r[0] && !String(r[HELLO_COL - 1] || '').trim() && r[3] instanceof Date && r[3] >= WELCOME_FROM;
+function welcome(d, u) {
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  let coins = 0;
+  try {
+    const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), HELLO_COL).getValues();
+    if (String(v[0][INH_COL - 1]) !== 'Наследство') sh.getRange(1, INH_COL).setValue('Наследство');
+    if (String(v[0][HELLO_COL - 1]) !== 'Приветствие') sh.getRange(1, HELLO_COL).setValue('Приветствие');
+    const i = v.findIndex((r, j) => j > 0 && String(r[0]) === u.localId);
+    if (i < 1) return { ok: false, err: 'auth' };
+    if (!welcomeDue(v[i])) return { ok: false, err: 'done' };
+    coins = parseInt(v[i][INH_COL - 1], 10) || 0;
+    if (!coins) {
+      coins = 1 + Math.floor(Math.random() * 9);
+      append('Операции', [[new Date(), u.localId, [v[i][1], v[i][2]].filter(String).join(' · '), coins, 'Наследство предков', '', '']]);
+      sh.getRange(i + 1, INH_COL).setValue(coins);
+      try { CacheService.getScriptCache().remove('rating1'); } catch (e) {}
+    }
+    if (d.step === 'done') {
+      const t = String(d.tag || '').trim().replace(/^@+/, '').toLowerCase();
+      if (t && t !== tagOf(v[i])) {
+        if (!/^[a-z][a-z0-9_.]{2,29}$/.test(t) || /\.\.|\.$/.test(t)) return { ok: false, err: 'tagbad', coins };
+        if (TAG_BAN.indexOf(t) >= 0 && rank(u.localId) !== GK) return { ok: false, err: 'tagres', coins };
+        if (v.some((r, j) => j > 0 && j !== i && tagOf(r) === t)) return { ok: false, err: 'tagtaken', coins };
+        sh.getRange(i + 1, TAG_COL).setValue(t);
+        try { const c = CacheService.getScriptCache(); ['owners3', 'rating1'].forEach((k) => c.remove(k)); } catch (e) {}
+      }
+      sh.getRange(i + 1, TAG_CH_COL).setValue(new Date());   /* тег выбран в этом окне — больше не меняется (решение автора 03.12.2026) */
+      sh.getRange(i + 1, HELLO_COL).setValue(new Date());
+    }
+  } finally { lock.releaseLock(); }
+  MEMO = {};
+  return { ok: true, coins };
+}
+
 /* письмо по @тегу (pisma.js): только UID и имя */
 function byTag(d) {
   const t = String(d.tag || '').trim().replace(/^@+/, '').toLowerCase();

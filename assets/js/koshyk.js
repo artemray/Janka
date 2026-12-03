@@ -339,6 +339,7 @@ async function appointDialog(t) {
     try {
       const m = await getMe(u.uid, !!box);
       headCoins(m);
+      if ((m.welcome || (location.hash === '#privet' && m.rank === 'великий князь')) && !document.getElementById('privet')) privet(m, !m.welcome);
       if (box) {
         shown = m; draw(box, m);
         try { localStorage.setItem('janka-wal-' + u.uid, JSON.stringify({ t: Date.now(), m })); } catch (e) {}
@@ -373,6 +374,7 @@ const OPEN = () => window.JANKA_OPEN !== false;
 const BOOK_PG = 3;
 function whyText(w) {
   let m;
+  if (w === 'Наследство предков') return L3('наследство предков', 'спадчына продкаў', 'inheritance from your ancestors');
   if (w === 'buy:month') return `${S.bought}: ${S.month}`;
   if (/^buy:/.test(w)) return `${S.bought}: ${nameOf(w.slice(4))}`;
   if ((m = /^edits:(\d+)$/.exec(w))) return S.whyEdits(m[1]);
@@ -564,4 +566,84 @@ async function docsButton(h, t) {
   });
   const after = h.parentNode.querySelector('.claim-btn:not(.docs-btn)') || h.parentNode.querySelector('.mesto-btn');
   if (after) after.insertAdjacentElement('afterend', b); else h.parentNode.appendChild(b);
+}
+
+
+/* ---------- первый заход: «Вітаем у гэтым свеце!» (решение автора 03.12.2026) ----------
+   Предки оставляют новичку 1–9 медных грошей (число выбирает сервер один раз, action welcome); ниже — тег, имя, пол и картинка.
+   «Готово» — окно больше не появляется; закрыли — появится в следующий раз (в этой вкладке — нет).
+   Великий князь может посмотреть окно без начислений: адрес с #privet. */
+const PV = {
+  /* заголовок — как весть Возного (vesti.js): дата по-канцелярски и оглашение, на языке сайта */
+  kick: () => { const d = new Date(), M = L3(['генвара', 'фебраля', 'марца', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентебра', 'октебра', 'ноябра', 'декабра'],
+      ['генвара', 'фебраля', 'марца', 'апрэля', 'мая', 'іюня', 'іюля', 'аўгуста', 'сентэбра', 'актэбра', 'наябра', 'дзекабра'], ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'])[d.getMonth()];
+    return L3(`Возный оглашает · Месеца ${M}, ${d.getDate()} дня`, `Возны абвяшчае · Месяца ${M}, ${d.getDate()} дня`, `The woźny proclaims · the ${d.getDate()}${[, 'st', 'nd', 'rd'][d.getDate() % 10 * !(d.getDate() > 10 && d.getDate() < 14)] || 'th'} day of ${M}`); },
+  hi: L3('Добро пожаловать в сей свет!', 'Вітаем у гэтым свеце!', 'Welcome to this world!'),
+  gift1: L3('Предки оставили вам в наследство', 'Продкі пакінулі вам у спадчыну', 'Your ancestors have left you'),
+  gift2: (n) => L3(plural(n, 'медный грош', 'медных гроша', 'медных грошей'), plural(n, 'медны грош', 'медныя грошы', 'медных грошаў'), `copper ${n === 1 ? 'grosz' : 'grosze'}`),
+  gift3: L3('и много любопытства. Распорядитесь ими разумно.', 'і шмат цікаўнасці. Распараджайцеся імі разумна.', 'and plenty of curiosity. Use them wisely.'),
+  tag: L3('Тег', 'Тэг', 'Tag'), tagHint: L3('Только один раз · a–z, 0–9, _ и .', 'Толькі адзін раз · a–z, 0–9, _ і .', 'Once only · a–z, 0–9, _ and .'), once: L3('выбирается один раз', 'выбіраецца адзін раз', 'chosen once'),
+  name: L3('Имя на сайте', 'Імя на сайце', 'Name on the site'), sex: L3('Пол', 'Пол', 'Gender'), sexM: L3('Мужчина', 'Мужчына', 'Man'), sexF: L3('Женщина', 'Жанчына', 'Woman'),
+  ava: L3('Картинка', 'Малюнак', 'Picture'), go: L3('Готово', 'Гатова', 'Done'), later: L3('Позже', 'Пазней', 'Later'),
+  demo: L3('Просмотр: монеты не начисляются, ничего не сохраняется.', 'Прагляд: манеты не налічваюцца, нічога не захоўваецца.', 'Preview: no coins are credited, nothing is saved.'),
+  err: { tagbad: L3('Такой тег не подходит: 3–30 знаков, латинские буквы, цифры, «_» и «.», начинается с буквы.', 'Такі тэг не падыходзіць: 3–30 знакаў, лацінскія літары, лічбы, «_» і «.», пачынаецца з літары.', 'This tag will not do: 3–30 characters, Latin letters, digits, “_” and “.”, starting with a letter.'),
+    tagtaken: L3('Этот тег уже занят.', 'Гэты тэг ужо заняты.', 'This tag is already taken.'), tagres: L3('Этот тег оставлен за сайтом.', 'Гэты тэг пакінуты за сайтам.', 'This tag is reserved for the site.'),
+    name: L3('Впишите имя.', 'Упішыце імя.', 'Please enter a name.'), any: L3('Не получилось. Попробуйте ещё раз.', 'Не атрымалася. Паспрабуйце яшчэ раз.', 'Something went wrong. Please try again.') },
+};
+async function privet(m, demo) {
+  try { if (!demo && sessionStorage.getItem('janka-privet-later')) return; } catch (e) {}
+  const u = ctx.auth.currentUser; if (!u) return;
+  const cur = /img\/ava\/[a-z]+-([mf])(\d)\.webp/.exec(u.photoURL || '');
+  let sex = cur ? cur[1] : 'm', n = cur ? +cur[2] : 1 + Math.floor(Math.random() * 6);
+  const d = document.createElement('dialog'); d.id = 'privet'; d.className = 'acct-dlg privet';
+  d.innerHTML = `<p class="pv-kick">${esc(PV.kick())}</p><h2>${esc(PV.hi)}</h2>
+    <p class="pv-gift">${esc(PV.gift1)} <b class="pv-n"><i class="coin gr" aria-hidden="true"></i><span>?</span></b> <span class="pv-g2"></span><br>${esc(PV.gift3)}</p>
+    ${demo ? `<p class="mem-none">${esc(PV.demo)}</p>` : ''}
+    <form class="pv-form">
+      <div class="pv-two"><label>${esc(PV.tag)}<span class="pv-tag"><span>@</span><input name="tag" maxlength="31" autocomplete="off" spellcheck="false" value="${esc(m.tag || '')}"></span><small>${esc(PV.tagHint)}</small></label>
+      <label>${esc(PV.name)}<input name="name" maxlength="60" autocomplete="name" value="${esc(u.displayName || '')}"></label></div>
+      <div class="pv-row"><span>${esc(PV.sex)} <small>· ${esc(PV.once)}</small></span><div class="ava-sex" role="group">${[['m', PV.sexM], ['f', PV.sexF]].map(([k, t]) => `<button type="button" data-sex="${k}" aria-pressed="${k === sex}">${esc(t)}</button>`).join('')}</div></div>
+      <div class="pv-row pv-ava"><span>${esc(PV.ava)}</span><div class="ava-vars"></div></div>
+      <p class="pv-msg" role="status"></p>
+      <div class="pv-btns"><button type="submit" class="btn-line primary">${esc(PV.go)}</button><button type="button" class="linkbtn" data-later>${esc(PV.later)}</button></div>
+    </form>`;
+  document.body.appendChild(d);
+  const f = d.querySelector('form'), msg = d.querySelector('.pv-msg');
+  const avas = () => {
+    const box = d.querySelector('.ava-vars');
+    box.innerHTML = Array.from({ length: 6 }, (_, i) => `<button type="button" data-n="${i + 1}" aria-pressed="${n === i + 1}"><img src="img/ava/k-${sex}${i + 1}.webp" alt=""></button>`).join('');
+    box.querySelectorAll('[data-n]').forEach((b) => { b.onclick = () => { n = +b.dataset.n; avas(); }; });
+  };
+  avas();
+  d.querySelectorAll('[data-sex]').forEach((b) => { b.onclick = () => { sex = b.dataset.sex; d.querySelectorAll('[data-sex]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); avas(); }; });
+  const later = () => { try { sessionStorage.setItem('janka-privet-later', '1'); } catch (e) {} d.close(); d.remove(); };
+  d.querySelector('[data-later]').onclick = later;
+  d.addEventListener('cancel', (e) => { e.preventDefault(); later(); });
+  d.showModal();
+  /* наследство: число «перебирается», пока сервер не ответит, и останавливается на нём */
+  const nEl = d.querySelector('.pv-n span'), g2 = d.querySelector('.pv-g2');
+  let spin = setInterval(() => { nEl.textContent = 1 + Math.floor(Math.random() * 9); }, 70);
+  const stop = (k) => setTimeout(() => { clearInterval(spin); nEl.textContent = k; g2.textContent = PV.gift2(k); d.querySelector('.pv-n').classList.add('done'); }, 1200);
+  if (demo) stop(1 + Math.floor(Math.random() * 9));
+  else api('welcome', { step: 'gift' }).then((r) => { if (r && r.ok) stop(r.coins); else { clearInterval(spin); d.querySelector('.pv-gift').hidden = true; } }).catch(() => { clearInterval(spin); d.querySelector('.pv-gift').hidden = true; });
+  f.onsubmit = async (e) => {
+    e.preventDefault();
+    const name = f.name.value.trim(), tag = f.tag.value.trim().replace(/^@+/, '').toLowerCase();
+    if (!name) { msg.textContent = PV.err.name; return; }
+    if (!/^[a-z][a-z0-9_.]{2,29}$/.test(tag) || /\.\.|\.$/.test(tag)) { msg.textContent = PV.err.tagbad; return; }
+    if (demo) { d.close(); d.remove(); return; }
+    const bt = f.querySelector('[type=submit]'); bt.disabled = true; msg.textContent = '…';
+    try {
+      const r = await api('welcome', { step: 'done', tag });
+      if (!r.ok && r.err !== 'done') { msg.textContent = PV.err[r.err] || PV.err.any; bt.disabled = false; return; }
+      await ctx.A.updateProfile(u, { displayName: name, photoURL: new URL(`img/ava/k-${sex}${n}.webp`, location.href).href });
+      await u.getIdToken(true);
+      ['janka-owners6', 'janka-me-' + u.uid, 'janka-wal-' + u.uid].forEach((k) => { try { sessionStorage.removeItem(k); localStorage.removeItem(k); } catch (er) {} });
+      d.close(); d.remove();
+      const m2 = await getMe(u.uid, true); headCoins(m2);
+      document.dispatchEvent(new CustomEvent('janka-me', { detail: m2 }));
+      document.dispatchEvent(new CustomEvent('janka-sex'));
+      if (document.getElementById('acct-page') || /akkaunt\.html/.test(location.pathname)) location.reload();
+    } catch (er) { msg.textContent = PV.err.any; bt.disabled = false; }
+  };
 }

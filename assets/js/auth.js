@@ -102,7 +102,7 @@ async function init() {
     const u = auth.currentUser; if (!u) return;
     window.JankaUser = { ava: avaUrl(u), full: avaFull(u), uid: u.uid };
     drawHead(u);
-    const ph = document.querySelector('.acct-ph'); if (ph) { ph.src = avaUrl(u); drawPick(u); }
+    const ph = document.querySelector('.acct-ph'); if (ph) { ph.src = avaUrl(u); drawPick(u); drawSex(u); }
     document.dispatchEvent(new CustomEvent('janka-user', { detail: u }));
   });
 }
@@ -149,6 +149,9 @@ async function saveAva(u, p, close) {
 function drawSex(u) {
   const box = document.querySelector('.acct-sex'); if (!box) return;
   const cur = avaPick(u), sex = cur.set ? cur.sex : '';
+  /* пол выбран в окне первого захода — больше не меняется (решение автора 03.12.2026; сервер: sexLocked) */
+  let locked = false; try { const c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'); locked = !!(c && c.m && c.m.sexLocked); } catch (e) {}
+  if (locked && sex) { box.innerHTML = `<span class="sex-fixed">${esc(sex === 'f' ? S.sexF : S.sexM)}</span>`; return; }
   box.innerHTML = `<div class="ava-sex" role="group">${[['m', S.sexM], ['f', S.sexF]].map(([k, n]) => `<button type="button" data-sex="${k}" aria-pressed="${k === sex}">${esc(n)}</button>`).join('')}</div>`;
   box.querySelectorAll('[data-sex]').forEach((b) => b.addEventListener('click', () => saveAva(u, { sex: b.dataset.sex, n: cur.n, rk: cur.set ? cur.rk : '' })));
 }
