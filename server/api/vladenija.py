@@ -149,7 +149,10 @@ def build(db):
             'gk': gk, 'sostav': sostav, 'volosti': vol, 'src': 'база'}
 
 
-def get(db, ttl=60):
-    if _cache['v'] is None or time.time() - _cache['t'] > ttl:
-        _cache['v'] = build(db); _cache['t'] = time.time()
+def get(db, ttl=600):
+    """пересчёт, как только таблица правок в базе изменилась (сервер записи пишет — новое место, владение видно сразу), иначе раз в 10 мин"""
+    with psycopg.connect(db) as con, con.cursor() as cur:
+        cur.execute("SELECT max(imported_at) FROM listy WHERE istochnik=%s", (PRAVKI,)); ver = cur.fetchone()[0]
+    if _cache['v'] is None or _cache.get('ver') != ver or time.time() - _cache['t'] > ttl:
+        _cache['v'] = build(db); _cache['t'] = time.time(); _cache['ver'] = ver
     return _cache['v']
