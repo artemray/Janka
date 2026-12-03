@@ -539,9 +539,19 @@ tr:hover .fix, .fix:focus-visible { opacity: 1; color: var(--teal); }
 .mem-form .fix-f .chg { border-color: var(--teal); background: #EEF6F5; }
 .mem-form .fix-f .bad { border-color: #B5432F; background: #FBEDEA; }
 .fix-f .req { color: #B5432F; font-weight: 600; }
-.add-rec-row { margin: 8px 0 0; display: none; }
+.add-rec-row { margin: 8px 0 0; padding-left: 8px; display: none; }
+.add-rec-row .add-rec { padding-left: 0; }
 body.can-fix .add-rec-row { display: block; }
 .add-rec-row .add-rec { font-size: 14px; color: var(--teal); }
+/* строка под записями: «Добавить запись» слева, «Скачать» справа (03.12.2026) */
+.rec-foot { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; padding: 8px 12px 0 8px; }   /* слева — как текст в ячейках (td: 8px) */
+.rec-foot .add-rec-row { margin: 0; padding-left: 0; }
+.dl-mini { margin-left: auto; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; font-size: 13px; color: var(--muted); }
+.dl-mini[hidden] { display: none; }
+.dl-mini #dl-links { display: flex; flex-wrap: wrap; gap: 2px 12px; }
+.dl-mini a { color: var(--ink2); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.dl-mini a:hover { text-decoration-color: var(--ink2); }
+.dl.dl-gone { display: none; }
 .fix-key { font-size: 12px; color: var(--muted); }
 .fix-log { list-style: none; margin: 10px 0 0; padding: 0; max-height: 66px; overflow: auto; font-size: 12.5px; color: var(--muted); }
 .fix-log:empty { display: none; }
@@ -684,6 +694,13 @@ tr.fixing td { background: #FFF4D6; }
 .rz-res:empty { display: none; }
 .rz-res.ok { color: var(--teal); }
 .rz-res.bad { color: var(--red); }
+/* полоска правок на странице места и ссылка к ней из карточки на карте (03.12.2026) */
+.rz-page { margin-top: 24px; }
+.rz-page .acct-card { border-left: 3px solid #C0392B; }
+.rz-page .rz-list { max-height: 70vh; overflow-y: auto; }
+.rz-maplink { display: flex; align-items: center; gap: 7px; margin: 10px 0 8px; font-size: 14px; color: #A93226; text-decoration: none; }
+.rz-maplink:hover { text-decoration: underline; text-underline-offset: 3px; }
+.rz-maplink .mk-q.lg { --b: 15px; position: static; transform: none; flex: none; font-size: 10px; box-shadow: none; }
 .adm-own { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; margin-top: 24px; }
 .adm-own > div:empty { display: none; }
 .adm-own:has(> div:empty) { grid-template-columns: minmax(0, 760px); }

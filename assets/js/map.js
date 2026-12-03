@@ -80,14 +80,17 @@
   const myRedraw = () => { if ((kind === 'mine' && !hasMine()) || (kind === 'rev' && !QT.size)) kind = ''; drawLegend(); drawModes(); drawMarkers(); };
   /* правки на разбор — красный «!» у храма или деревни (решение автора 03.12.2026): тем, кто разбирает (дедич, калятар, державца,
      староста, великий князь) — сервер «queue»; грузится после карты, кэш вкладки 2 мин */
-  let QT = new Set();
-  const hasQ = (p) => QT.has(tgt(p)) || (!!p.oid && QT.has('o:' + p.oid));   /* новые места (предложения из OSM) — «o:номер» */
+  let QT = new Set(), QN = {};
+  const hasQ = (p) => QT.has(tgt(p)) || (!!p.oid && QT.has('o:' + p.oid));
+  const nQ = (p) => (QN[tgt(p)] || 0) + (p.oid ? QN['o:' + p.oid] || 0 : 0);
+  /* в карточке места — «Правки на разбор: N →» (решение автора 03.12.2026): ведёт к полоске правок на странице места (razbor.js) */
+  const qLink = (p, href) => { const n = nQ(p); return n && href ? `<a class="rz-maplink" href="${href}#razbor"><span class="mk-q lg">!</span>${esc(L3('Правки на разбор', 'Праўкі на разбор', 'Corrections to review'))}: ${n} →</a>` : ''; };   /* новые места (предложения из OSM) — «o:номер» */
   const loadQueue = async (m) => {
     if (!m || !window.JankaApi || !((m.lands || []).length || m.rank === 'великий князь')) { if (QT.size) { QT = new Set(); myRedraw(); } return; }
     const ju = window.JankaUser, ck = 'janka-q-' + (ju && ju.uid);
     let q = null; try { const c = JSON.parse(sessionStorage.getItem(ck) || 'null'); if (c && Date.now() - c.t < 120000) q = c.q; } catch (e) {}
     if (!q) { try { const r = await window.JankaApi('queue'); if (r && r.ok) { q = [...(r.list || []).map((x) => x.target), ...(r.places || []).map((x) => x.target)].filter(Boolean); sessionStorage.setItem(ck, JSON.stringify({ t: Date.now(), q })); } } catch (e) {} }
-    QT = new Set(q || []); myRedraw();
+    QT = new Set(q || []); QN = {}; (q || []).forEach((k) => { QN[k] = (QN[k] || 0) + 1; }); myRedraw();
   };
   document.addEventListener('janka-me', (e) => { setTimeout(() => loadQueue(e.detail), 300); });
   document.addEventListener('janka-me', (e) => { MYM = e.detail || null; if (MYM && (MYM.rank === 'староста' || MYM.rank === 'державца') && !UZ) loadUezd().then((d) => { UZ = d; myRedraw(); }); else myRedraw(); });
@@ -304,7 +307,7 @@
       ${f ? quoteHTML(f, finds.length) : ''}
       ${!f && p.revStats ? `<figure class="quote"><figcaption><span class="fc"><b class="tag-fact">${esc(t('revOnly'))}</b><span class="fd">&nbsp;· ${esc(p.revStats.years)}</span></span></figcaption><blockquote>${esc(LANG === 'en' ? `${p.revStats.people.toLocaleString('en')} residents of ${p.revStats.places} places of the parish in the revision lists. The registers are not indexed yet.` : LANG === 'be' ? `${p.revStats.people.toLocaleString('ru-RU')} жыхароў ${p.revStats.places} месцаў парафіі ў рэвізскіх казках. Метрычныя кнігі пакуль не праіндэксаваныя.` : `${p.revStats.people.toLocaleString('ru-RU')} жителей ${p.revStats.places} мест прихода в ревизских сказках. Метрические книги пока не проиндексированы.`)}</blockquote></figure>` : ''}
       ${!f && p.listStats ? `<figure class="quote"><figcaption><span class="fc"><b class="tag-fact">${esc(t('listsOnly'))}</b><span class="fd">&nbsp;· ${esc(p.listStats.year)}</span></span></figcaption><blockquote>${esc(LANG === 'en' ? `${p.listStats.people.toLocaleString('en')} parishioners in ${p.listStats.hh} households, ${p.listStats.places} places — by name, age and household.` : LANG === 'be' ? `${p.listStats.people.toLocaleString('ru-RU')} парафіян у ${p.listStats.hh} дварах, ${p.listStats.places} населеных пунктаў — з імёнамі, узростам і дварамі.` : `${p.listStats.people.toLocaleString('ru-RU')} прихожан в ${p.listStats.hh} дворах, ${p.listStats.places} населённых пунктов — с именами, возрастом и дворами.`)}</blockquote></figure>` : ''}
-      ${p.page ? `<a class="btn-line" href="prihod.html?p=${encodeURIComponent(p.id)}">${esc(t('openParish'))}</a>` : ''}`;
+      ${p.page ? qLink(p, `prihod.html?p=${encodeURIComponent(p.id)}`) + `<a class="btn-line" href="prihod.html?p=${encodeURIComponent(p.id)}">${esc(t('openParish'))}</a>` : ''}`;
     /* длинное название не переносится: уменьшаем шрифт, чтобы поместилось рядом со значком */
     const h = card.querySelector('h2.ttl');
     if (h) {
@@ -397,7 +400,7 @@
       ${v.owner && !vf ? `<span class="owner">${esc(t('owner').replace('%', v.owner.year))}: ${esc(pick(v.owner))}</span>` : ''}
       ${vf ? quoteHTML(vf, vfs.length).replace('class="quote"', 'class="quote vq"') : ''}
       ${v.demo ? `<span class="demo">${esc(t('demo'))}</span>` : ''}
-      ${v.page ? `<a class="btn-line" href="${v.oid ? `derevnja.html?o=${encodeURIComponent(v.oid)}` : `derevnja.html?v=${encodeURIComponent(v.id)}`}">${esc(t('openVillage'))}</a>` : `<span class="btn-line off">${esc(t('pageSoon'))}</span>`}`;
+      ${v.page ? qLink(v, v.oid ? `derevnja.html?o=${encodeURIComponent(v.oid)}` : `derevnja.html?v=${encodeURIComponent(v.id)}`) : ''}${v.page ? `<a class="btn-line" href="${v.oid ? `derevnja.html?o=${encodeURIComponent(v.oid)}` : `derevnja.html?v=${encodeURIComponent(v.id)}`}">${esc(t('openVillage'))}</a>` : `<span class="btn-line off">${esc(t('pageSoon'))}</span>`}`;
     holdersLine(card, v.oid ? 'o:' + v.oid : 'v:' + v.id);
     /* много отметок документов — факт не помещается: убираем его, кнопка «Место и документы» важнее */
     const vq = card.querySelector('.quote.vq'), btn = card.querySelector('.btn-line'), over = () => !!btn && btn.getBoundingClientRect().bottom > card.getBoundingClientRect().bottom - 2;

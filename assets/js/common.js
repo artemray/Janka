@@ -642,3 +642,48 @@ function holds(m, target, U) {
   if (m.rank === 'староста' && uz && l.includes('u:' + uz)) return true;
   return (m.rank === 'державца' || m.rank === 'староста') && !!(U.mw || {})[target] && l.includes('w:' + U.mw[target]);
 }
+
+/* «Скачать» — не отдельным громоздким блоком, а строкой под записями, справа от «Добавить запись» (решение автора 03.12.2026):
+   страница заполняет #dl-sec как раньше, здесь ссылки переносятся под главную таблицу и получают короткие подписи */
+(function () {
+  const LL = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
+  const short = (s) => s.replace(/^Для ИИ\s*\((?:TXT|\.txt)\)/i, LL('для ИИ', 'для ШІ', 'for AI')).replace(/^CSV(?::\s*|\s*·\s*)(?=\S)/, '');
+  function place() {
+    const sec = document.getElementById('dl-sec'), links = document.getElementById('dl-links');
+    if (!sec || !links) return;
+    const has = links.children.length > 0 && !sec.hidden;   /* sec.hidden — решение страницы; сам блок прячем классом dl-gone */
+    let mini = links.closest('.dl-mini');
+    if (!has) { if (mini) mini.hidden = true; return; }
+    const tbl = ['tbody', 'ltbody'].map((id) => document.getElementById(id)).map((b) => b && b.closest('table'))
+      .find((t) => t && t.offsetParent !== null && t.querySelector('tr'));
+    if (!tbl) { if (mini) { mini.hidden = true; sec.append(links); } sec.classList.remove('dl-gone'); return; }   /* таблицы нет — прежний блок */
+    let foot = tbl.nextElementSibling;
+    if (!foot || !foot.classList.contains('rec-foot')) {
+      const old = document.querySelector('.rec-foot'); if (old && !old.contains(links)) old.remove();
+      foot = document.createElement('div'); foot.className = 'rec-foot'; tbl.after(foot);
+    }
+    const ars = [...tbl.parentElement.children].filter((e) => e.classList.contains('add-rec-row'));   /* «Добавить запись» (pravki.js) — в эту же строку, слева */
+    if (ars.length) { if (!foot.querySelector('.add-rec-row')) foot.prepend(ars.shift()); ars.forEach((e) => e.remove()); }
+    if (!mini) { mini = document.createElement('div'); mini.className = 'dl-mini'; mini.innerHTML = `<span>${esc(LL('Скачать:', 'Спампаваць:', 'Download:'))}</span>`; }
+    if (mini.parentElement !== foot) foot.append(mini);
+    if (links.parentElement !== mini) mini.append(links);
+    mini.hidden = false; sec.classList.add('dl-gone');
+    const tip = (document.getElementById('dl-text') || {}).textContent || '';
+    links.querySelectorAll('a').forEach((a) => {
+      if (!a.dataset.full) a.dataset.full = a.textContent;
+      const s = short(a.dataset.full); if (a.textContent !== s) a.textContent = s;
+      a.title = /\.txt|для ИИ/i.test(a.getAttribute('href') + a.dataset.full) && tip ? tip : a.dataset.full;
+    });
+  }
+  let busy = false;
+  const run = () => { if (busy) return; busy = true; requestAnimationFrame(() => { try { place(); } finally { busy = false; } }); };
+  const start = () => {
+    const sec = document.getElementById('dl-sec'), links = document.getElementById('dl-links');
+    if (!sec || !links) return;
+    new MutationObserver(run).observe(sec, { attributes: true, attributeFilter: ['hidden'] });
+    new MutationObserver(run).observe(links, { childList: true });
+    ['tbody', 'ltbody'].forEach((id) => { const b = document.getElementById(id); if (b) new MutationObserver(run).observe(b, { childList: true }); });
+    run();
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();

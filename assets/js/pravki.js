@@ -173,11 +173,12 @@ function addButtons() {
     const b = document.querySelector(`.fix[data-fix="${i}"]`), tb = b && b.closest('table'); if (!tb) return;
     seen[k] = 1;
     const box = tb.parentElement && /wrap|scroll/.test(tb.parentElement.className) ? tb.parentElement : tb;
-    const nx = box.nextElementSibling;
+    const nx = box.nextElementSibling, inFoot = nx && nx.classList.contains('rec-foot') && nx.querySelector('.add-rec-row');   /* строка под таблицей вместе со «Скачать» (common.js) */
+    if (inFoot) { inFoot.querySelector('.add-rec').dataset.tpl = i; return; }
     if (nx && nx.classList.contains('add-rec-row')) { nx.querySelector('.add-rec').dataset.tpl = i; return; }
     const p = document.createElement('p'); p.className = 'add-rec-row';
     p.innerHTML = `<button type="button" class="linkbtn add-rec" data-tpl="${i}">＋ ${esc(r.sheet === 'Источники' ? S.addSrc : S.addRec)}</button>`;
-    box.after(p);
+    if (nx && nx.classList.contains('rec-foot')) nx.prepend(p); else box.after(p);
   });
 }
 function openAdd(ti) {

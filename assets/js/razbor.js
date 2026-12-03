@@ -8,6 +8,9 @@ const S = {
   leadDed: L3('Правки других участников к вашим деревням и храмам (где вы дедич, калятар или староста уезда). «Внести» — значение сразу попадёт в таблицу; перед этим его можно поправить. Если сомневаетесь — передайте составителю.',
     'Праўкі іншых удзельнікаў да вашых вёсак і храмаў (дзе вы дзедзіч, калятар або стараста павета). «Унесці» — значэнне адразу трапіць у табліцу; перад гэтым яго можна паправіць. Калі сумняваецеся — перадайце складальніку.',
     'Corrections from other participants to your villages and churches (where you are dziedzic, kolator or district starosta). “Accept” puts the value into the table at once; you can adjust it first. If in doubt, pass it to the compiler.'),
+  leadPage: L3('Правки участников к этому месту, которые можете разобрать вы. «Внести» — значение сразу попадёт в таблицу; перед этим его можно поправить. Пока правка не разобрана, она ждёт здесь и в «Управлении», а на карте у места стоит «!».',
+    'Праўкі ўдзельнікаў да гэтага месца, якія можаце разабраць вы. «Унесці» — значэнне адразу трапіць у табліцу; перад гэтым яго можна паправіць. Пакуль праўка не разабрана, яна чакае тут і ў «Кіраванні», а на мапе каля месца стаіць «!».',
+    'Corrections to this place that you can review. “Accept” puts the value into the table at once; you can adjust it first. Until reviewed, a correction waits here and in “Management”, and the place has a “!” on the map.'),
   leadAll: L3('Все новые правки участников. «Внести» — значение сразу попадёт в таблицу; перед этим его можно поправить.',
     'Усе новыя праўкі ўдзельнікаў. «Унесці» — значэнне адразу трапіць у табліцу; перад гэтым яго можна паправіць.',
     'All new corrections from participants. “Accept” puts the value into the table at once; you can adjust it first.'),
@@ -44,11 +47,54 @@ async function api(action, extra) {
   return r.json();
 }
 
+/* На странице храма, деревни или документа (решение автора 03.12.2026): над записями — полоска «Правки на разбор» только с правками
+   этого места, тому, кто может их разобрать (дедич, калятар, державца, староста, великий князь). На карте к ней ведёт красный «!». */
+const PAGE = (() => {
+  const f = location.pathname.split('/').pop() || '', s = new URLSearchParams(location.search);
+  if (/^prihod/.test(f) && s.get('p')) return { tg: ['p:' + s.get('p')] };
+  if (/^derevnja/.test(f) && (s.get('v') || s.get('o'))) return { tg: s.get('v') ? ['v:' + s.get('v')] : ['o:' + s.get('o'), 'v:o' + s.get('o')] };
+  if (/^dokument/.test(f) && s.get('d')) return { doc: s.get('d') };
+  return null;
+})();
+const relPage = (u) => String(u || '').replace(/^https?:\/\/[^/]+\/(?:Janka\/)?/i, '');
+const isReviewer = (m) => !!m && (((m.lands || []).length > 0) || m.rank === 'великий князь');
+async function pageMode() {
+  ctx = await window.JankaReady;
+  if (!ctx) return;
+  let shown = false;
+  ctx.A.onAuthStateChanged(ctx.auth, async (u) => {
+    if (!u) { const old = document.getElementById('razbor-box'); if (old) old.remove(); shown = false; return; }
+    if (!u.emailVerified || shown) return;
+    /* «me» — из кэша вкладки или по событию koshyk.js; не проверяющим запрос не делаем */
+    let m = null; try { const c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'); m = c && c.m; } catch (e) {}
+    if (!m) m = await new Promise((r) => { const h = (e) => { document.removeEventListener('janka-me', h); r(e.detail); }; document.addEventListener('janka-me', h); setTimeout(() => r(null), 15000); });
+    if (!isReviewer(m)) return;
+    let q; try { q = await api('queue'); } catch (e) { return; }
+    if (!q || !q.ok) return;
+    let keep = (e) => PAGE.tg && PAGE.tg.includes(e.target);
+    if (PAGE.doc) {   /* документ: правки к его таблице — по таблице записей на странице */
+      for (let i = 0; i < 40 && !(window.JankaRecs && window.JankaRecs.list.some((r) => r && r.sheetId)); i++) await new Promise((r) => setTimeout(r, 250));
+      const ids = new Set(((window.JankaRecs || {}).list || []).map((r) => r && r.sheetId).filter(Boolean));
+      keep = (e) => ids.has(e.table) || relPage(e.page).includes('d=' + PAGE.doc);
+    }
+    const list = (q.list || []).filter(keep), places = PAGE.tg ? (q.places || []).filter((e) => PAGE.tg.includes(e.target)) : [];
+    if (!list.length && !places.length) return;
+    shown = true;
+    await loadNames();
+    const box = document.createElement('div'); box.id = 'razbor-box'; box.className = 'rz-page';
+    const tb = document.getElementById('tbody'), sec = tb && tb.closest('section');
+    if (sec) sec.before(box); else (document.querySelector('main') || document.body).append(box);
+    const qq = Object.assign({}, q, { list, places });
+    draw(box, qq, true); if (places.length) drawPlaces(box, qq);
+  });
+}
+
 /* window.JankaRazbor — обещание: true, если этот человек дедич или князь (раздел показан); его ждёт upravlenie.js */
 let done_;
 window.JankaRazbor = new Promise((r) => { done_ = r; });
 (async function () {
   const box = document.getElementById('adm-review');
+  if (!box && PAGE) { done_(false); return pageMode(); }
   if (!box || !window.JANKA_EDITS) return done_(false);
   ctx = await window.JankaReady;
   if (!ctx) return done_(false);
@@ -62,15 +108,16 @@ window.JankaRazbor = new Promise((r) => { done_ = r; });
   });
 })();
 
-function draw(box, q) {
+function draw(box, q, onPage) {
   const per = (q.prices && q.prices.review) || 1;
   let reviewed = q.reviewed | 0, left = q.list.length;
   const sec = document.createElement('section'); sec.className = 'acct-card mem-acc rz'; sec.id = 'razbor';
-  const head = () => `<h2>${esc(S.title)} <span class="mem-n">${left}</span></h2>
+  const head = () => onPage ? `<h2>${esc(S.title)} <span class="mem-n">${left}</span></h2><p class="mem-none">${esc(S.leadPage)}</p>`
+    : `<h2>${esc(S.title)} <span class="mem-n">${left}</span></h2>
     <p class="mem-none">${esc(q.all ? S.leadAll : S.leadDed)}</p><p class="rz-stat">${esc(S.done(reviewed))}</p>`;
   /* по 10 правок на лист (решение автора 01.12.2026; было 30 и «и ещё N») */
   const PER = 10; let page = 0;
-  sec.innerHTML = `<div class="rz-head">${head()}</div><div class="rz-list">${q.list.length ? q.list.map(card).join('') : `<p class="mem-none">${esc(S.none)}</p>`}</div>
+  sec.innerHTML = `<div class="rz-head">${head()}</div><div class="rz-list">${q.list.length ? q.list.map((e, i) => card(e, i, onPage)).join('') : `<p class="mem-none">${esc(S.none)}</p>`}</div>
     <div class="pager rz-pg"></div>`;
   box.appendChild(sec);
   const view = () => {
@@ -102,15 +149,15 @@ function draw(box, q) {
       left--;
       c.classList.add('rz-done'); msg.textContent = S.res[r.status] || r.status; msg.className = 'rz-res ok';
       sec.querySelector('.rz-head').innerHTML = head();
-      try { sessionStorage.removeItem('janka-me-' + ctx.auth.currentUser.uid); sessionStorage.removeItem('janka-okrecs2'); } catch (x) {}
+      try { const u = ctx.auth.currentUser.uid; sessionStorage.removeItem('janka-me-' + u); sessionStorage.removeItem('janka-okrecs2'); sessionStorage.removeItem('janka-q-' + u); } catch (x) {}   /* janka-q — «!» на карте */
     } catch (x) { msg.textContent = S.err.any; msg.className = 'rz-res bad'; c.querySelectorAll('button').forEach((y) => { y.disabled = false; }); }
   })));
 }
 
-function card(e, i) {
+function card(e, i, onPage) {
   const cols = (e.fields || []).filter((f) => f.col);
   return `<article class="rz-card" data-i="${i}">
-    <p class="rz-where"><a href="${esc(pageOf(e))}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a> · ${e.recId === 'новая запись' ? `<b>${esc(L3('Новая запись', 'Новы запіс', 'New record'))}</b>` : `${esc(S.rec)} <b>${esc(e.recId)}</b>`}${e.sheet ? ` · ${esc(e.sheet)}` : ''}<span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
+    <p class="rz-where">${onPage ? '' : `<a href="${esc(pageOf(e))}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a> · `}${e.recId === 'новая запись' ? `<b>${esc(L3('Новая запись', 'Новы запіс', 'New record'))}</b>` : onPage && e.page ? `${esc(S.rec)} <a href="${esc(relPage(e.page))}"><b>${esc(e.recId)}</b></a>` : `${esc(S.rec)} <b>${esc(e.recId)}</b>`}${e.sheet ? ` · ${esc(e.sheet)}` : ''}<span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
     ${cols.length ? e.fields.map((f, k) => (f.col ? `<div class="rz-ch"><span class="rz-col">${esc(f.col)}</span>${e.recId === 'новая запись' ? '' : `<s>${esc(f.old || '—')}</s><span aria-hidden="true">→</span>`}<input class="rz-new" data-f="${k}" value="${esc(f.now)}" maxlength="1000"></div>` : '')).join('') : `<p class="mem-none">${esc(S.noCol)}</p>`}
     ${e.why ? `<p class="rz-why">${esc(e.why)}</p>` : ''}
     <div class="rz-btns">${cols.length ? `<button type="button" class="btn-line" data-v="accept">${esc(S.accept)}</button>` : ''}<button type="button" class="btn-line rz-no" data-v="reject">${esc(S.reject)}</button><button type="button" class="linkbtn" data-v="pass">${esc(S.pass)}</button>
