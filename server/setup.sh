@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 17:10 — закрытая сверка записи (me, admin, queue, appointInfo).
+# Перезапуск: 03.12.2026 17:20 — схема записи и в пробе; итог закрытой сверки.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
@@ -132,6 +132,7 @@ psql "$LIVE" -q -v ON_ERROR_STOP=1 -f /opt/janka/zapis/schema.sql
 if [ "$REZHIM" = proba ]; then
   sudo -u postgres psql -tAc "select 1 from pg_database where datname='janka_proba'" | grep -q 1 || sudo -u ubuntu /opt/janka/zapis/proba-obnovit.sh vse
   ZDB="${LIVE%/janka}/janka_proba"
+  psql "$ZDB" -q -v ON_ERROR_STOP=1 -f /opt/janka/zapis/schema.sql   # новые колонки журнала — и в пробе
 else ZDB="$LIVE"; fi
 printf 'TZ=America/Los_Angeles\nJANKA_REZHIM=%s\nDATABASE_URL=%s\n' "$REZHIM" "$ZDB" | sudo tee /etc/janka/zapis.env >/dev/null
 sudo chown root:ubuntu /etc/janka/zapis.env && sudo chmod 640 /etc/janka/zapis.env
