@@ -93,6 +93,12 @@ img { max-width: 100%; }
 
 /* markers */
 .mk { display: flex; flex-direction: column; align-items: center; gap: 3px; background: none; border: 0; padding: 0; }
+.mk-q { --b: clamp(10px, 26%, 14px); --e: 0px; position: absolute; width: var(--b); height: var(--b); left: calc(50% + .7071 * (50% + var(--e) + var(--b) / 4)); top: calc(50% - .7071 * (50% + var(--e) + var(--b) / 4)); transform: translate(-50%, -50%); border-radius: 50%; background: #C0392B; color: #fff; display: flex; align-items: center; justify-content: center; font: 700 8px/1 var(--sans); box-shadow: 0 0 0 1px var(--paper); pointer-events: none; z-index: 2; }   /* правки на разбор (03.12.2026): центр — на диагонали вверх-вправо, на 1/4 своего диаметра заходит на кружок, при любом размере */
+.mk-q.vq { --b: clamp(8px, 45%, 10px); font-size: 7px; }
+.cl { position: relative; }
+.mk-q.cq { --b: 11px; --e: 3px; }
+.vcl .mk-q.cq { --b: 9px; --e: 2px; font-size: 7px; }
+.legend .mk-q.lg { --b: 15px; position: static; transform: none; flex: none; font-size: 10px; box-shadow: none; }
 .cl { transform: translate(-50%, -50%); width: 36px; height: 36px; border-radius: 50%; border: 3px solid var(--gold); background: var(--ink); color: var(--paper); font: 700 15px var(--sans); display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 1.5px var(--paper), 0 4px 10px rgba(43,39,35,.35); padding: 0; }
 .mk .ring { position: relative; display: flex; border-radius: 50%; padding: 3px; box-shadow: 0 0 0 1.5px #5A4636, 0 4px 10px rgba(43,39,35,.35); }
 .mk img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; }
@@ -959,8 +965,8 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .ml-left { font-size: 11.5px; color: var(--muted, #7a7266); margin-left: 6px; }
 
 /* «Возный оглашает»: один вид для всех вестей, документы — крупнее (решение автора 30.11.2026) */
-.bottom:has(.vs) { grid-template-columns: 1fr 2fr; }   /* вести — на две трети ширины (решение автора 30.11.2026) */
-@media (max-width: 900px) { .bottom:has(.vs) { grid-template-columns: 1fr; } }
+.bottom:has(.vs), #about.bottom { grid-template-columns: 1fr 2fr; }   /* вести — на две трети ширины (решение автора 30.11.2026); на главной — сразу, без скачка при загрузке (03.12.2026) */
+@media (max-width: 900px) { .bottom:has(.vs), #about.bottom { grid-template-columns: 1fr; } }
 .recent ul:has(.vs) { justify-content: space-between; gap: 6px; }
 .recent li.vs.vs-day:not(:first-child) { margin-top: 6px; }
 .recent li.vs time { font: italic 12px/1.3 var(--serif); color: #9a4a32; }

@@ -10,18 +10,19 @@
   document.getElementById('why2').textContent = t('why2');
   document.getElementById('recent-title').textContent = t('recentTitle');
   function drawLegend() {
+    const REV = QT.size && (mode === 'v' ? villages : places).some(hasQ) ? lf('rev', `<span class="mk-q lg">!</span>${esc(L3('есть правки на разбор', 'ёсць праўкі на разбор', 'corrections to review'))}`) : '';
     const MINE = hasMine() ? lf('mine', `<span class="badge mine-b"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v9c0 5-3.5 8-7 9.5C8.5 20 5 17 5 12z" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linejoin="round"/></svg></span>${esc(L3('мои владения', 'мае ўладанні', 'my lands'))}`) : '';
-    document.getElementById('legend').innerHTML = mode === 'v' ? `${MINE}
+    document.getElementById('legend').innerHTML = mode === 'v' ? `${MINE}${REV}
     <span><span class="vdot" style="width:16px;height:16px;background:conic-gradient(var(--teal) 0 60%, #CFC4AC 0)"></span>${esc(t('vShare'))}</span>
     <span><span class="rv idx">1834</span>${esc(t('vIdx'))}</span>
     <span><span class="rv ex">1850</span>${esc(t('vEx'))}</span>
     <span><span class="rv lost">1858</span>${esc(t('vLost'))}</span>` : `
-    ${MINE}${lf('east', `${riteBadge('east', 18)}${esc(t('eastern'))}`)}
+    ${MINE}${REV}${lf('east', `${riteBadge('east', 18)}${esc(t('eastern'))}`)}
     ${lf('latin', `${riteBadge('latin', 18)}${esc(t('latin'))}`)}
     <span><span class="badge" style="background:conic-gradient(var(--gold) 0 60%, #CFC4AC 0)"></span>${esc(t('share'))}</span>
     ${places.some((p) => p.selective) ? lf('sel', `<span class="badge" style="background:${SEL_RING}"></span>${esc(t('selective').toLowerCase())}`) : ''}
     ${places.some((p) => !p.coverage) ? lf('lost', `<span class="badge" style="background:var(--grey)"></span>${esc(t('lost'))}`) : `<span><span class="badge" style="background:var(--grey)"></span>${esc(t('lost'))}</span>`}`;
-    document.getElementById('legend').classList.toggle('filtering', !!kind && (mode === 'c' || kind === 'mine'));
+    document.getElementById('legend').classList.toggle('filtering', !!kind && (mode === 'c' || kind === 'mine' || kind === 'rev'));
   }
   /* фильтр по легенде: щелчок по пункту — на карте только такие храмы, повторный щелчок — все */
   function lf(k, html) { return `<button type="button" class="lf" data-k="${k}" aria-pressed="${kind === k}" title="${esc(t(kind === k ? 'legendAll' : 'legendOnly'))}">${html}</button>`; }
@@ -29,7 +30,7 @@
     const b = e.target.closest('.lf'); if (!b) return;
     const was = kind; kind = kind === b.dataset.k ? '' : b.dataset.k;
     drawLegend(); drawModes(); drawMarkers();
-    if (kind === 'mine' || was === 'mine') fitAll();   /* свои владения — показать их все */
+    if (kind === 'mine' || was === 'mine' || kind === 'rev' || was === 'rev') fitAll();   /* свои владения или места с правками — показать их все */
   });
 
   /* лента эпох: пока доступна только «Сейчас» */
@@ -69,7 +70,7 @@
   let ya = Y0, yb = Y1;
   let kind = '';
   const KIND = { east: (p) => p.rite !== 'latin', latin: (p) => p.rite === 'latin', sel: (p) => !!p.selective, lost: (p) => !p.coverage };
-  const inKind = (p) => !kind || (kind === 'mine' ? isMine(p) : !!p.revisions || KIND[kind](p));
+  const inKind = (p) => !kind || (kind === 'mine' ? isMine(p) : kind === 'rev' ? hasQ(p) : !!p.revisions || KIND[kind](p));
   /* «мои владения» (решение автора 29.11): у дедича и старосты на карте только его храмы и места (староста — весь уезд).
      Владения — из ответа сервера «me» (koshyk.js, событие janka-me); у великого князя — только назначенные ему, если есть */
   let MYM = null, UZ = null;
@@ -78,11 +79,23 @@
   const isMine = (p) => { const l = (MYM && MYM.lands) || []; if (!l.length) return false; const k = tgt(p);
     return l.includes(k) || (!!UZ && !!UZ.m[k] && l.includes('u:' + UZ.m[k])) || (!!UZ && !!(UZ.mw || {})[k] && l.includes('w:' + UZ.mw[k])); };
   const hasMine = () => !!MYM && (MYM.lands || []).length > 0 && (places.some(isMine) || villages.some(isMine));
-  const myRedraw = () => { if (kind === 'mine' && !hasMine()) kind = ''; drawLegend(); drawModes(); drawMarkers(); };
+  const myRedraw = () => { if ((kind === 'mine' && !hasMine()) || (kind === 'rev' && !QT.size)) kind = ''; drawLegend(); drawModes(); drawMarkers(); };
+  /* правки на разбор — красный «!» у храма или деревни (решение автора 03.12.2026): тем, кто разбирает (дедич, калятар, державца,
+     староста, великий князь) — сервер «queue»; грузится после карты, кэш вкладки 2 мин */
+  let QT = new Set();
+  const hasQ = (p) => QT.has(tgt(p)) || (!!p.oid && QT.has('o:' + p.oid));   /* новые места (предложения из OSM) — «o:номер» */
+  const loadQueue = async (m) => {
+    if (!m || !window.JankaApi || !((m.lands || []).length || m.rank === 'великий князь')) { if (QT.size) { QT = new Set(); myRedraw(); } return; }
+    const ju = window.JankaUser, ck = 'janka-q-' + (ju && ju.uid);
+    let q = null; try { const c = JSON.parse(sessionStorage.getItem(ck) || 'null'); if (c && Date.now() - c.t < 120000) q = c.q; } catch (e) {}
+    if (!q) { try { const r = await window.JankaApi('queue'); if (r && r.ok) { q = [...(r.list || []).map((x) => x.target), ...(r.places || []).map((x) => x.target)].filter(Boolean); sessionStorage.setItem(ck, JSON.stringify({ t: Date.now(), q })); } } catch (e) {} }
+    QT = new Set(q || []); myRedraw();
+  };
+  document.addEventListener('janka-me', (e) => { setTimeout(() => loadQueue(e.detail), 300); });
   document.addEventListener('janka-me', (e) => { MYM = e.detail || null; if (MYM && (MYM.rank === 'староста' || MYM.rank === 'державца') && !UZ) loadUezd().then((d) => { UZ = d; myRedraw(); }); else myRedraw(); });
   document.addEventListener('janka-user', (e) => { if (!e.detail) { MYM = null; myRedraw(); } });
   /* если «me» пришёл раньше, чем карта загрузилась, — из кэша вкладки */
-  try { const ju = window.JankaUser, c = ju && ju.uid && JSON.parse(sessionStorage.getItem('janka-me-' + ju.uid) || 'null'); if (c && c.m) { MYM = c.m; if (MYM.rank === 'староста' || MYM.rank === 'державца') loadUezd().then((d) => { UZ = d; myRedraw(); }); } } catch (e) {}
+  try { const ju = window.JankaUser, c = ju && ju.uid && JSON.parse(sessionStorage.getItem('janka-me-' + ju.uid) || 'null'); if (c && c.m) { setTimeout(() => loadQueue(c.m), 300); MYM = c.m; if (MYM.rank === 'староста' || MYM.rank === 'державца') loadUezd().then((d) => { UZ = d; myRedraw(); }); } } catch (e) {}
   const inYears = (p) => {
     if (ya === Y0 && yb === Y1) return true;
     if (p.revisions) return vYears(p).some((y) => y >= ya && y <= yb);
@@ -151,7 +164,7 @@
       <span class="ring" style="width:${size}px;height:${size}px;padding:${pad}px;background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC ${pct}% 100%)`}">
         ${p.icon ? `<img src="${esc(p.icon)}" alt=""${grey ? ' style="filter:grayscale(1)"' : ''}>` : `<span class="noimg"><svg width="${Math.round(size * 0.42)}" height="${Math.round(size * 0.42)}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg></span>`}
         ${badge ? `<span class="rite" style="${size < 45 ? 'width:15px;height:15px;right:-4px;bottom:-4px;' : ''}background:${grey ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><svg width="${size < 45 ? 8 : 11}" height="${size < 45 ? 8 : 11}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linecap="square"/></svg></span>` : ''}
-      </span>
+      ${hasQ(p) ? `<span class="mk-q" title="${esc(L3('Есть правки на разбор', 'Ёсць праўкі на разбор', 'Corrections to review'))}">!</span>` : ''}</span>
       ${label ? `<span class="lbl">${esc(pick(p.name))}</span>` : ''}</button>`;
   }
   /* деревня: простой кружок, кольцо — доля проиндексированных ревизий */
@@ -161,7 +174,7 @@
     const pct = Math.round(revShare(v) * 100);
     const n = (v.revisions || []).reduce((a, r) => a + (r.state === 'indexed' ? r.n || (r.m || 0) + (r.f || 0) : 0), 0);
     return `<button type="button" class="mk vmk${sel ? ' sel' : ''}" data-pr="${sel ? 1e9 : n}" style="transform:translate(-50%, -${size / 2}px)" aria-label="${esc(pick(v.name))}" title="${esc(pick(v.name))}">
-      <span class="vdot" style="width:${size}px;height:${size}px;background:conic-gradient(var(--teal) 0 ${pct}%, #CFC4AC ${pct}% 100%)"></span>
+      <span class="vdot" style="position:relative;width:${size}px;height:${size}px;background:conic-gradient(var(--teal) 0 ${pct}%, #CFC4AC ${pct}% 100%)">${hasQ(v) ? `<span class="mk-q vq">!</span>` : ''}</span>
       ${z >= 11 ? `<span class="lbl vl">${esc(pick(v.name))}</span>` : ''}</button>`;
   }
   const layer = L.layerGroup().addTo(map);
@@ -213,7 +226,7 @@
         const lat = g.items.reduce((s2, o) => s2 + o.p.lat, 0) / g.items.length;
         const lng = g.items.reduce((s2, o) => s2 + o.p.lng, 0) / g.items.length;
         const names = g.items.map((o) => pick(o.p.name)).join(', ');
-        const icon = L.divIcon({ className: '', iconSize: [0, 0], html: `<button type="button" class="cl${mode === 'v' ? ' vcl' : ''}" aria-label="${esc(names)}" title="${esc(names)}">${g.items.length}</button>` });
+        const icon = L.divIcon({ className: '', iconSize: [0, 0], html: `<button type="button" class="cl${mode === 'v' ? ' vcl' : ''}" aria-label="${esc(names)}" title="${esc(names)}">${g.items.length}${g.items.some((o) => hasQ(o.p)) ? '<span class="mk-q cq">!</span>' : ''}</button>` });
         L.marker([lat, lng], { icon, zIndexOffset: 500 }).addTo(layer).on('click', () => {
           map.fitBounds(L.latLngBounds(g.items.map((o) => [o.p.lat, o.p.lng])).pad(0.8), { maxZoom: 18 });
         });
@@ -398,7 +411,7 @@
 
   function fitAll() {
     let list = onMap(mode === 'v' ? villages : places);
-    if (list.length > 2 && kind !== 'mine') { /* далёкие места (литовские деревни, Любоничи под Бобруйском) не растягивают общий вид */
+    if (list.length > 2 && kind !== 'mine' && kind !== 'rev') { /* далёкие места (литовские деревни, Любоничи под Бобруйском) не растягивают общий вид */
       const med = (a) => a.slice().sort((x, y) => x - y)[a.length >> 1], mla = med(list.map((p) => p.lat)), mln = med(list.map((p) => p.lng));
       const near = list.filter((p) => Math.abs(p.lat - mla) < 1 && Math.abs(p.lng - mln) < 1.5); if (near.length) list = near;
     }
