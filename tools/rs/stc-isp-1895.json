@@ -1,0 +1,42 @@
+{
+ "_": "Исповедальный список 1895, Стахи (04.12.2026)",
+ "key": "stc-isp",
+ "prefix": "STI",
+ "year": 1895,
+ "volost": "dalhinauskaja",
+ "places": [
+  {
+   "id": "stachi",
+   "ru": "Стахи",
+   "be": "Стахі",
+   "as": [
+    ""
+   ]
+  }
+ ],
+ "doc": {
+  "code": "(шифр не установлен)",
+  "srcDoc": "Исповедальные списки",
+  "leaves": "",
+  "title": {
+   "ru": "Исповедальный список деревни Стахи",
+   "be": "Спавядальны спіс вёскі Стахі",
+   "en": "Confession list of the village of Stachi"
+  },
+  "subtitle": {
+   "ru": "Исповедальный список 1895 · Вилейский уезд",
+   "be": "Спавядальны спіс 1895 · Вілейскі павет",
+   "en": "Confession list 1895 · Vilejka district"
+  },
+  "description": {
+   "ru": "Исповедальный список 1895 года деревни Стахи Вилейского уезда Виленской губернии (Долгиновская волость; приход Долгиново): 27 домов, жители по домам с возрастами. Индекс — рабочая сводка Hanna Dubanevich (архивный шифр не указан); в колонке «Как написано» — текст клетки сводки без изменений; фамилия, которой нет в самой клетке, взята по дому; «?» — неуверенное чтение автора.",
+   "be": "Спавядальны спіс 1895 года вёскі Стахі Вілейскага павета Віленскай губерні (Далгінаўская воласць; парафія Далгінава): 27 дамоў, жыхары па дварах з узростамі. Індэкс — працоўны звод Hanna Dubanevich (архіўны шыфр не названы); у слупку «Як напісана» — тэкст клеткі звода без змен; прозвішча, якога няма ў самой клетцы, узята па двары; «?» — няўпэўненае чытанне аўтара.",
+   "en": "The 1895 confession list of the village of Stachi, Vilejka district, Vilna province (Dauhinava volost; Dauhinava parish): 27 households, people by household with ages. The index is a working compilation by Hanna Dubanevich (archive reference not given); the “As written” column keeps the cell text unchanged; a surname missing from the cell itself is taken from the household; “?” marks the author’s uncertain reading."
+  },
+  "what": {
+   "ru": "исповедальный список 1895",
+   "be": "спавядальны спіс 1895",
+   "en": "confession list 1895"
+  }
+ }
+}

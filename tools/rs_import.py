@@ -20,6 +20,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument('xlsx'); ap.add_argument('cfg'); ap.add_argument('--sender', required=True); ap.add_argument('--uid', default='')
 ap.add_argument('--sex', default='m'); ap.add_argument('--sheet', default=''); ap.add_argument('--list', default='')
 ap.add_argument('--vid', default='rs', choices=['rs', 'inv', 'perepis'])
+ap.add_argument('--merge', action='store_true', help='добавить год к уже внесённым годам документа (общий zhiteli.csv, 04.12.2026)')
 ap.add_argument('--ai', action='store_true')   # ИИ-индексация — без «Проверено»; ручная — «да» (правило автора 30.11.2026)
 a = ap.parse_args()
 C = json.load(open(a.cfg, encoding='utf-8'))
@@ -76,6 +77,7 @@ cY, c9, c10, cEst, cPl, cFam, cName, cRel, cPrev, cNow, cOutY, cWhy, cPg = (col(
     col('Местечко', 'Населённый пункт', 'Населенный пункт', 'Деревня', need=not one_place), col('Фамилия', need=True),
     col('Имя', need=True), col('родства', 'Родство', 'Отношение'), col('последней', 'Лет прежн'), col('Лета в', 'Лет ныне', 'Возраст', 'Лет'), col('Когда выбыл', 'Выбыл'), col('Причина'),
     col('страница', 'Лист', 'Стр'))
+cRaw = col('Как написано')   # необязательная колонка: исходный текст клетки (свободная сводка → шаблон РС)
 S = lambda v: '' if v is None else re.sub(r'\.0$', '', str(v)).strip()
 FEM = {'вдова', 'дочь', 'жена', 'сестра', 'мать', 'племянница', 'братовая', 'дядина', 'дидина', 'вдова', 'тетка', 'тётка', 'теща', 'тёща', 'внучка', 'незаконнорожденная', 'родственница', 'мачеха', 'падчерица', 'невестка', 'сноха'}
 MAS = {'сын', 'брат', 'племянник', 'приемыш', 'приёмыш', 'дядя', 'зять', 'шурин', 'братанец', 'пасынок', 'отчим', 'отец', 'сват', 'внук', 'незаконнорожденный', 'начастник'}
@@ -102,36 +104,42 @@ for r in grid[1:]:
     prev, now = S(r[cPrev]), S(r[cNow])
     born = ''
     if re.fullmatch(r'\d+', now): born = str(YEAR - int(now))
-    elif re.fullmatch(r'\d+', prev): born = str(1850 - int(prev))
+    elif re.fullmatch(r'\d+', prev) and C.get('prevYear'): born = str(int(C['prevYear']) - int(prev))
     outv = ' '.join(x for x in [S(r[cOutY]), S(r[cWhy])] if x and x != '-')
     places_used.setdefault(p['id'], p)
     out.append({'Ревизия': str(YEAR), 'Год': str(YEAR), 'Населённый пункт': p['ru'], 'Категория': cat, 'Двор': S(r[c10]), 'Прежн. №': S(r[c9]),
                 'Фамилия (как в сказке)': S(r[cFam]), 'Фамилия (норм.)': S(r[cFam]), 'Имя': nm[0] if nm else '', 'Отчество': nm[1] if len(nm) > 1 else '',
                 'Родство': S(r[cRel]), 'Пол': sex(S(r[cRel]), S(r[cName])), 'Лет прежн.': prev, 'Выбыл': outv, 'Лет ныне': now, 'Год рожд. (расч.)': born,
-                'Польск.': '', 'Лист': (('с. ' if 'стр' in H[cPg].lower() else '') + S(r[cPg])) if cPg < len(H) and S(r[cPg]) else '', 'Проверено': '' if a.ai else 'да'})
+                'Польск.': '', 'Как написано': S(r[cRaw]) if cRaw < len(H) else '', 'Лист': (('с. ' if 'стр' in H[cPg].lower() else '') + S(r[cPg])) if cPg < len(H) and S(r[cPg]) else '', 'Проверено': '' if a.ai else 'да'})
 HEAD = ['ID', 'Ревизия', 'Год', '№', 'Населённый пункт', 'Категория', 'Двор', 'Прежн. №', 'Фамилия (как в сказке)', 'Фамилия (норм.)', 'Имя', 'Отчество',
-        'Родство', 'Пол', 'Лет прежн.', 'Выбыл', 'Лет ныне', 'Год рожд. (расч.)', 'Польск.', 'Лист', 'Проверено']
+        'Родство', 'Пол', 'Лет прежн.', 'Выбыл', 'Лет ныне', 'Год рожд. (расч.)', 'Польск.', 'Лист', 'Проверено'] + (['Как написано'] if any(x['Как написано'] for x in out) else [])
 num = collections.Counter()
 for i, x in enumerate(out, 1):
     x['ID'] = f'{PFX}-R{YEAR}-{i:04d}'; num[x['Населённый пункт']] += 1; x['№'] = str(num[x['Населённый пункт']])
 D = P('data/docs', KEY); os.makedirs(D, exist_ok=True)
 def wcsv(path, head, rows):
     with open(path, 'w', encoding='utf-8', newline='') as f: w = csv.DictWriter(f, head); w.writeheader(); w.writerows(rows)
-wcsv(os.path.join(D, 'zhiteli.csv'), HEAD, out)
+ALL = out
+zp = os.path.join(D, 'zhiteli.csv')
+if a.merge and os.path.exists(zp):   # другие годы документа остаются (общий zhiteli.csv)
+    old = [x for x in csv.DictReader(open(zp, encoding='utf-8')) if x['Ревизия'] != str(YEAR)]
+    ALL = sorted(old + out, key=lambda x: x['Ревизия'])
+    for h in [h for h in old[0] if h not in HEAD] if old else []: HEAD.append(h)
+wcsv(zp, HEAD, ALL)
 
 # итоги: наличные (без «Выбыл», с возрастом ныне) по местам
 present = lambda x: x['Лет ныне'] and not x['Выбыл']
-it = []
+it = [x for x in csv.DictReader(open(os.path.join(D, 'itogi.csv'), encoding='utf-8')) if x['Ревизия'] != str(YEAR)] if a.merge and os.path.exists(os.path.join(D, 'itogi.csv')) else []
 for pid, p in places_used.items():
     rs = [x for x in out if x['Населённый пункт'] == p['ru']]
     it.append({'Ревизия': str(YEAR), 'Год': str(YEAR), 'Населённый пункт': p['ru'], 'Раздел': 'крестьяне', 'М': sum(1 for x in rs if present(x) and x['Пол'] == 'М'),
                'Ж': sum(1 for x in rs if present(x) and x['Пол'] == 'Ж'), 'Лист': '', 'Итог в сказке': '', 'Сходится с индексом': 'итог сказки в индексе не приведён'})
 wcsv(os.path.join(D, 'itogi.csv'), ['Ревизия', 'Год', 'Населённый пункт', 'Раздел', 'М', 'Ж', 'Лист', 'Итог в сказке', 'Сходится с индексом'], it)
-fam = collections.defaultdict(collections.Counter)
-for x in out:
-    if x['Фамилия (норм.)'] and x['Фамилия (норм.)'] != 'х': fam[x['Фамилия (норм.)']][x['Населённый пункт']] += 1
+fam = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))
+for x in ALL:
+    if x['Фамилия (норм.)'] and x['Фамилия (норм.)'] != 'х': fam[x['Фамилия (норм.)']][x['Ревизия']][x['Населённый пункт']] += 1
 wcsv(os.path.join(D, 'familii.csv'), ['Фамилия (норм.)', 'Ревизия: НП, строк', 'Как в сказке (рус. / польск.)'],
-     [{'Фамилия (норм.)': f, 'Ревизия: НП, строк': f'{YEAR}: ' + '; '.join(f'{k} {v}' for k, v in c.most_common()), 'Как в сказке (рус. / польск.)': f} for f, c in sorted(fam.items())])
+     [{'Фамилия (норм.)': f, 'Ревизия: НП, строк': '; '.join(f'{y}: ' + ', '.join(f'{k} {v}' for k, v in c.most_common()) for y, c in sorted(ys.items())), 'Как в сказке (рус. / польск.)': f} for f, ys in sorted(fam.items())])
 
 # --- описание документа
 T = C['doc']

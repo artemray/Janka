@@ -33807,10 +33807,65 @@
   "lat": 54.608253,
   "lng": 27.54847,
   "parish": "dauhinava-kasciol",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "stc-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 72,
+    "households": 12,
+    "m": 42,
+    "f": 30
+   },
+   {
+    "key": "stc-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 53,
+    "households": 12,
+    "m": 49,
+    "f": 4
+   },
+   {
+    "key": "stc-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 81,
+    "households": 12,
+    "m": 45,
+    "f": 36
+   },
+   {
+    "key": "stc-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 121,
+    "households": 12,
+    "m": 71,
+    "f": 50
+   },
+   {
+    "key": "stc-isp-1895",
+    "year": 1895,
+    "kind": "list",
+    "state": "indexed",
+    "n": 192,
+    "households": 27,
+    "m": 98,
+    "f": 94,
+    "label": {
+     "ru": "список 1895",
+     "be": "спіс 1895",
+     "en": "list 1895"
+    }
+   }
+  ],
   "page": true,
   "alt": "Стахи Стахі Stachi д.Стахи",
-  "manual": true,
   "region": {
    "ru": "Вилейский уезд, Виленская губерния",
    "be": "Вілейскі павет, Віленская губерня",
