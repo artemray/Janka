@@ -9,27 +9,11 @@ window.JANKA_FB = {
   appId: '1:53060991711:web:8d254970069e9cb5d5c76a'
 };
 
-/* Куда уходят правки посетителей («Предложить правку»): веб-приложение Apps Script при таблице
-   «Янка — правки посетителей» (код — tools/pravki-apps-script.gs). Пока пусто — кнопки ✎ нет. */
-window.JANKA_EDITS = 'https://script.google.com/macros/s/AKfycbxjlZAr5gBDEcWeMQ2J6-wQykZGKn2IIVMnJ3w213ZMyX0sK89lCZlRIoLUihhwrA79/exec';
+/* Куда уходят правки посетителей, кошельки, разбор, владения (действия бывшего Apps Script): свой сервер записи
+   (с 03.12.2026 — тот же код tools/pravki-apps-script.gs, server/zapis/). Пока пусто — кнопки ✎ нет. */
+window.JANKA_EDITS = 'https://api.jankaby.com/api/gas';
+/* письма, воспоминания, права дедичей — со своего сервера вместо Firestore (те же правила); модуль — fs-server.js */
+window.JANKA_FS = (function () { const me = document.currentScript && document.currentScript.src; return me ? new URL('fs-server.js?v=20261203m', me).href : 'https://jankaby.com/assets/js/fs-server.js'; })();
 
 /* записи открыты всем (монеты пока не нужны для доступа); false — когда записи станут платными */
 window.JANKA_OPEN = true;
-
-/* Свой сервер записи (03.12.2026): тот же скрипт правок, письма и воспоминания — на api.jankaby.com.
-   Пока переключение не сделано, сервер включается только у того, кто откроет сайт с ?zapis=server (запомнится в браузере;
-   ?zapis=off — вернуть Google). Сервер сейчас в режиме пробы: всё записанное так уходит в копию базы, живые данные не меняются. */
-(function () {
-  let m = '';
-  try { const q = new URLSearchParams(location.search).get('zapis'); if (q) localStorage.setItem('janka-zapis', q); m = localStorage.getItem('janka-zapis') || ''; } catch (e) {}
-  if (m !== 'server') return;
-  const me = document.currentScript && document.currentScript.src;
-  window.JANKA_EDITS = 'https://api.jankaby.com/api/gas';
-  window.JANKA_FS = me ? new URL('fs-server.js?v=20261203m', me).href : 'https://jankaby.com/assets/js/fs-server.js';
-  document.addEventListener('DOMContentLoaded', () => {
-    const b = document.createElement('div');
-    b.textContent = 'Запись — свой сервер (проба: изменения уходят в копию базы). Вернуть Google: ?zapis=off';
-    b.style.cssText = 'position:fixed;left:8px;bottom:8px;z-index:9999;background:#7a3b00;color:#fff;font:12px/1.4 sans-serif;padding:4px 8px;border-radius:4px;opacity:.9';
-    document.body.appendChild(b);
-  });
-})();
