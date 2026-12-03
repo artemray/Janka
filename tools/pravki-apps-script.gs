@@ -31,13 +31,15 @@ function doPost(e) {
     if (d.action === 'vesti') return out(vesti());
     if (d.action === 'okrecs') return out(okRecs());                        // записи с внесёнными правками — галочка на сайте, открыто                          // «Возный оглашает»: кто чем пожалован — открыто, без входа                       // карточка человека по UID (подпись «Индекс прислал») — открыто, без входа                       // кто дедич какой деревни или храма — открыто, без входа
     if (d.action === 'rating') return out(rating());   // «Статут»: первые по правкам, строкам и богатству — без чисел, открыто (01.12.2026)
-    if (d.action === 'sverka') return out(sverka(d));   // сверка со своим сервером (03.12.2026): только робот janka-server, только чтение
+    if (d.action === 'sverka') return out(sverka(d));
+    if (d.action === 'byTag') return out(byTag(d));     // письмо по @тегу: по тегу — UID и имя, больше ничего (открыто)   // сверка со своим сервером (03.12.2026): только робот janka-server, только чтение
     const u = checkUser(d.token);
     if (!u) return out({ ok: false, err: 'auth' });
     const act = d.action || 'edit';
     if (act === 'edit') return out(addEdit(d, u));
-    if (act === 'me') { seen(u, d.sex); MEMO = {}; try { pendApply(u); } catch (e) { console.warn('pend', e); } return out(me(u)); }
+    if (act === 'me') { seen(u, d.sex); try { tagsFill(u.localId); } catch (e) { console.warn('tags', e); } MEMO = {}; try { pendApply(u); } catch (e) { console.warn('pend', e); } return out(me(u)); }
     if (act === 'buy') return out(buy(d, u));
+    if (act === 'setTag') return out(setTag(d, u));
     if (act === 'noRating') return out(noRating(d, u));
     if (act === 'appointInfo') return out(appointInfo(u));   // староста: кто держит что в его уезде (01.12.2026)
     if (act === 'appoint') return out(appoint(d, u));          // староста назначает дедичей, калятаров и державцев в своём уезде   // отказ от рейтинга «Первые в Державе» (01.12.2026)
@@ -251,7 +253,7 @@ function person(d) {
   if (!want.length) return { ok: true, people };
   Object.assign(acc, acceptedBy());   /* правка = запись целиком (02.12.2026) */
   rows('Люди').forEach((r) => { const uid = String(r[0]); if (want.indexOf(uid) < 0 || people[uid]) return;
-    people[uid] = { name: String(r[1] || '').slice(0, 80), rank: normRank(r[5]), sex: String(r[7] || ''),
+    people[uid] = { name: String(r[1] || '').slice(0, 80), tag: tagOf(r), rank: normRank(r[5]), sex: String(r[7] || ''),
       lands: String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean), accepted: acc[uid] || 0,
       since: r[3] instanceof Date ? Utilities.formatDate(r[3], SITE_TZ, 'yyyy-MM-dd') : '' };
   });
@@ -327,7 +329,7 @@ function owners() {
     const uid = String(r[0]), ls = String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean);
     if (!ls.length) return;
     ls.forEach((t) => { if (!o[t]) o[t] = uid; if (t[0] === 'p') (kal[t] = kal[t] || []).push(uid); });   // калятары храма — все (kal), owners — первый, для старых страниц
-    people[uid] = { name: String(r[1] || '').slice(0, 80), rank: st, sex: String(r[7] || ''), lands: ls, accepted: acc[uid] || 0,
+    people[uid] = { name: String(r[1] || '').slice(0, 80), tag: tagOf(r), rank: st, sex: String(r[7] || ''), lands: ls, accepted: acc[uid] || 0,
       since: r[3] instanceof Date ? Utilities.formatDate(r[3], SITE_TZ, 'yyyy-MM-dd') : '' };
   });
   const gk = rows('Люди').find((r) => normRank(r[5]) === GK);
@@ -344,7 +346,7 @@ function rating() {
   MEMO = MEMO || {};
   const people = {};
   rows('Люди').forEach((r) => { const uid = String(r[0]); if (!uid || normRank(r[5]) === GK || String(r[8] || '').trim()) return;   // колонка I «Без рейтинга» — человек отказался
-    people[uid] = { name: String(r[1] || '').trim().split(/\s+/)[0].slice(0, 40), rank: normRank(r[5]), sex: String(r[7] || ''),
+    people[uid] = { name: String(r[1] || '').trim().split(/\s+/)[0].slice(0, 40), tag: tagOf(r), rank: normRank(r[5]), sex: String(r[7] || ''),
       lands: String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean) }; });
   const ed = {}, uniq = {};
   editGroups().forEach((g) => { const uid = g.uid, r = g.r; if (!people[uid] || g.st !== 'внесено') return;
@@ -401,7 +403,7 @@ function appointInfo(u) {
   const my = starostaUezds(u.localId); if (!my.length) return { ok: false, err: 'forbidden' };
   const mine = (x) => my[0] === '*' || my.indexOf(landUezd(x)) >= 0;
   const people = rows('Люди').filter((r) => r[0]).map((r) => { const rk = normRank(r[5]);
-    return { uid: String(r[0]), name: String(r[1] || '').slice(0, 80) || '—', rank: rk, sex: String(r[7] || ''),
+    return { uid: String(r[0]), name: String(r[1] || '').slice(0, 80) || '—', tag: tagOf(r), rank: rk, sex: String(r[7] || ''),
       lands: String(r[6] || '').split(',').map((x) => toV(x.trim())).filter((x) => x && !/^u:/.test(x) && mine(x)) }; })
     .filter((p) => p.rank !== GK);
   /* назначения по почте, которые ждут первого входа человека: почта — только замаскированной */
@@ -632,7 +634,7 @@ function admin() {
   const PS = placeStats(); Object.keys(PS).forEach((uid) => { get(uid).reviewed += PS[uid].rev || 0; get(uid).accepted += PS[uid].acc || 0; });
   const MM = {}; events().forEach((e) => { if (e.k === 'm' && e.ok) MM[e.a] = (MM[e.a] || 0) + 1; });
   const people = rows('Люди').filter((r) => r[0]).map((r) => { const x = get(String(r[0]));
-    return { uid: String(r[0]), name: String(r[1]), email: String(r[2]), first: fd(r[3]), last: fd(r[4]),
+    return { uid: String(r[0]), name: String(r[1]), tag: tagOf(r), email: String(r[2]), first: fd(r[3]), last: fd(r[4]),
       rank: normRank(r[5]), sex: String(r[7] || ''),
       lands: String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean),
       accepted: x.accepted, pending: x.pending, rejected: x.rejected, reviewed: x.reviewed,
@@ -1372,8 +1374,9 @@ function me(u) {
   if (w.vols) hist.push({ date: '', coins: w.vols * w.p.edit, why: 'vols:' + w.vols, from: '' });
   if (w.minus) hist.push({ date: '', coins: -w.minus * w.p.edit, why: 'fixed:' + w.minus, from: '' });   /* ошибки в сверенных записях, исправленные другими */
   if (w.share.coins) hist.push({ date: '', coins: w.share.coins, why: 'share:' + w.share.n, from: '' });   /* доля от присланных дел — одной строкой */   /* деревни, добавленные в волости */
-  const noR = !!String(((rows('Люди').find((x) => String(x[0]) === u.localId)) || [])[8] || '').trim();
-  return { ok: true, noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, SITE_TZ, 'yyyy-MM-dd') : null, items: w.items, hist };
+  const meRow = rows('Люди').find((x) => String(x[0]) === u.localId) || [];
+  const noR = !!String(meRow[8] || '').trim();
+  return { ok: true, tag: tagOf(meRow), tagChanged: !!String(meRow[10] || '').trim(), noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, SITE_TZ, 'yyyy-MM-dd') : null, items: w.items, hist };
 }
 
 function buy(d, u) {
@@ -1406,6 +1409,69 @@ function seen(u, sex) {
       rowsOf.slice(1).reverse().forEach((j) => { if (!String(v[j][5]).trim() && !String(v[j][6]).trim()) sh.deleteRow(j + 1); });
     } else append('Люди', [[u.localId, u.displayName || '', u.email || '', new Date(), new Date(), '', '', sx]]);
   } finally { lock.releaseLock(); }
+}
+
+/* ---------- теги людей (решение автора 02.12.2026; вернули 03.12.2026) ----------
+   Лист «Люди»: J «Тег», K «Тег сменён» (дата). Тег делает сервер из имени латиницей (ivan_petrov, при совпадении ivan_petrov2;
+   без имени — user, user2…; почта не используется) — всем, у кого его нет, при заходе («me»). Сменить можно один раз
+   (setTag): 3–30 знаков, латиница, цифры, «_» и «.», с буквы, без «..» и точки в конце, уникален без учёта регистра.
+   Теги из TAG_BAN может взять только великий князь. */
+const TAG_COL = 10, TAG_CH_COL = 11;
+const TAG_BAN = ['janka', 'yanka', 'admin', 'administrator', 'root', 'system', 'support', 'moderator', 'help', 'info', 'noreply', 'vozny', 'statut', 'kniaz', 'velikiy_knyaz', 'vialiki_kniaz'];
+const tagOf = (r) => String((r && r[TAG_COL - 1]) || '').trim().toLowerCase();
+const TR = { а: 'a', б: 'b', в: 'v', г: 'g', ґ: 'g', д: 'd', е: 'e', ё: 'e', є: 'ye', ж: 'zh', з: 'z', и: 'i', і: 'i', ї: 'yi', й: 'y', к: 'k', л: 'l', м: 'm', н: 'n',
+  о: 'o', п: 'p', р: 'r', с: 's', т: 't', у: 'u', ў: 'u', ф: 'f', х: 'kh', ц: 'ts', ч: 'ch', ш: 'sh', щ: 'shch', ъ: '', ы: 'y', ь: '', э: 'e', ю: 'yu', я: 'ya',
+  ł: 'l', ß: 'ss', æ: 'ae', ø: 'o', œ: 'oe', "'": '', '’': '', 'ʼ': '' };
+function tagBase(name) {
+  let t = String(name || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC');
+  t = t.split('').map((ch) => (ch in TR ? TR[ch] : ch)).join('').replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').replace(/^[0-9_]+/, '');
+  t = t.slice(0, 26).replace(/_+$/, '');
+  return t.length >= 3 ? t : 'user';
+}
+function tagFree(base, used) { if (!used[base] && TAG_BAN.indexOf(base) < 0) return base; for (let k = 2; ; k++) { const t = base + k; if (!used[t]) return t; } }
+/* выдать теги всем, у кого их нет (если у этого человека тега нет — значит, есть и другие без тега) */
+function tagsFill(uid) {
+  const r0 = peopleRow(uid); if (r0 && tagOf(r0)) return;
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    const sh = ss().getSheetByName('Люди'), n = Math.max(sh.getLastRow(), 1), v = sh.getRange(1, 1, n, TAG_CH_COL).getValues();
+    if (String(v[0][TAG_COL - 1]) !== 'Тег') sh.getRange(1, TAG_COL).setValue('Тег');
+    if (String(v[0][TAG_CH_COL - 1]) !== 'Тег сменён') sh.getRange(1, TAG_CH_COL).setValue('Тег сменён');
+    const used = {}; v.slice(1).forEach((r) => { const t = tagOf(r); if (t) used[t] = 1; });
+    for (let i = 1; i < v.length; i++) {
+      if (!String(v[i][0]).trim() || tagOf(v[i])) continue;
+      const t = normRank(v[i][5]) === GK && !used.janka ? 'janka' : tagFree(tagBase(v[i][1]), used);   /* великий князь — @janka (решение автора 03.12.2026) */
+      used[t] = 1; sh.getRange(i + 1, TAG_COL).setValue(t);
+    }
+  } finally { lock.releaseLock(); }
+  MEMO = {};
+  try { const c = CacheService.getScriptCache(); ['owners3', 'rating1'].forEach((k) => c.remove(k)); } catch (e) {}
+}
+function setTag(d, u) {
+  const t = String(d.tag || '').trim().replace(/^@+/, '').toLowerCase();
+  if (!/^[a-z][a-z0-9_.]{2,29}$/.test(t) || /\.\.|\.$/.test(t)) return { ok: false, err: 'tagbad' };
+  const gk = rank(u.localId) === GK;
+  if (TAG_BAN.indexOf(t) >= 0 && !gk) return { ok: false, err: 'tagres' };
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    const sh = ss().getSheetByName('Люди'), v = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), TAG_CH_COL).getValues();
+    const i = v.findIndex((r, j) => j > 0 && String(r[0]) === u.localId);
+    if (i < 1) return { ok: false, err: 'auth' };
+    if (tagOf(v[i]) === t) return { ok: false, err: 'tagsame' };
+    if (String(v[i][TAG_CH_COL - 1] || '').trim() && !gk) return { ok: false, err: 'tagonce' };
+    if (v.some((r, j) => j > 0 && j !== i && tagOf(r) === t)) return { ok: false, err: 'tagtaken' };
+    sh.getRange(i + 1, TAG_COL, 1, 2).setValues([[t, new Date()]]);
+  } finally { lock.releaseLock(); }
+  MEMO = {};
+  try { const c = CacheService.getScriptCache(); ['owners3', 'rating1'].forEach((k) => c.remove(k)); } catch (e) {}
+  return me(u);
+}
+/* письмо по @тегу (pisma.js): только UID и имя */
+function byTag(d) {
+  const t = String(d.tag || '').trim().replace(/^@+/, '').toLowerCase();
+  if (!/^[a-z][a-z0-9_.]{1,29}$/.test(t)) return { ok: false, err: 'data' };
+  const r = rows('Люди').find((x) => tagOf(x) === t);
+  return r ? { ok: true, uid: String(r[0]), name: String(r[1] || '').slice(0, 80), tag: t } : { ok: false, err: 'nouser' };
 }
 
 /* воспоминания (с 29.11.2026 публикуются сразу): дедич/староста места или великий князь подтверждает или удаляет (спам).
