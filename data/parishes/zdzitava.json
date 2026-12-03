@@ -1,0 +1,76 @@
+{
+ "id": "zdzitava",
+ "name": {
+  "ru": "Здитово",
+  "be": "Здзітава",
+  "en": "Zdzitava"
+ },
+ "church": {
+  "ru": "Здитовская церковь · Слонимский уезд",
+  "be": "Здзітаўская царква · Слонімскі павет",
+  "en": "Church of Zdzitava · Słonim district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Церковь в местечке Здитово Слонимского уезда, Песковская волость (ныне деревня Здитово Берёзовского района). Выборочные выписки из метрической книги 1903 и 1906 годов, не вся книга: записи по Здитову, Горбову и Хриси — крещения 14, браки 4, смерти 6. Индекс набран вручную; записи как в выписке, даты по старому стилю.",
+  "be": "Царква ў мястэчку Здзітава Слонімскага павета, Пескаўская воласць (цяпер вёска Здзітава Бярозаўскага раёна). Выбарачныя выпіскі з метрычнай кнігі 1903 і 1906 гадоў, не ўся кніга: запісы па Здзітаве, Горбаве і Хрысе — хрышчэнні 14, шлюбы 4, смерці 6. Індэкс набраны ўручную; запісы як у выпісцы, даты па старым стылі.",
+  "en": "Church in the small town of Zdzitava, Słonim district, Pieskaŭskaja volost (now the village of Zdzitava, Biaroza district). Selected extracts from the register of 1903 and 1906, not the whole book: entries for Zdzitava, Horbava and Chrysa — baptisms 14, marriages 4, deaths 6. Indexed by hand; entries as in the extracts, dates in the Old Style."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/zdzitava/kreshchenija.csv",
+  "braki": "data/parishes/zdzitava/braki.csv",
+  "pogrebenija": "data/parishes/zdzitava/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/zdzitava-1903-1906-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/zdzitava-1903-1906.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/zdzitava/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/zdzitava/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/zdzitava/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "выборочные выписки 1903 и 1906",
+  "be": "выбарачныя выпіскі 1903 і 1906",
+  "en": "selected extracts 1903 and 1906"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ в г. Гродно, ф. 1838, оп. 2, д. 90",
+   "years": "1903, 1906",
+   "records": "крещения 14, браки 4, погребения 6",
+   "link": ""
+  }
+ ],
+ "alt": "Здитово Здзітава Zdzitava Zdzitów Здитовская церковь Горбово Горбава Хрися Хрисо Хрыса Chryssa Песковская волость Слонимский уезд",
+ "sheet": "1WG8EpNyzAEZp7C6JlRoSbfpZa2vxlhu0v_pN_mBIMgU",
+ "senders": [
+  {
+   "name": "Вероника Шарай",
+   "uid": "RanbcHbhMNYt1EAAhZYboyZ1N4y2",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "выборочные выписки 1903 и 1906",
+    "be": "выбарачныя выпіскі 1903 і 1906",
+    "en": "selected extracts 1903 and 1906"
+   }
+  }
+ ]
+}

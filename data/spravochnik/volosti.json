@@ -772,7 +772,7 @@
  "marjinskaja": {"ru": "Марьинская волость", "be": "Мар'інская воласць", "en": "Marjinskaja volost", "uezd": "slonimski", "beAuto": true, "places": []},
  "mizevickaja": {"ru": "Мижевичская волость", "be": "Міжэвіцкая воласць", "en": "Miževickaja volost", "uezd": "slonimski", "beAuto": true, "places": []},
  "pacauskaja": {"ru": "Пацовская волость", "be": "Пацаўская воласць", "en": "Pacaŭskaja volost", "uezd": "slonimski", "beAuto": true, "places": []},
- "pieskauskaja-slonimski": {"ru": "Песковская волость", "be": "Пескаўская воласць", "en": "Pieskaŭskaja volost", "uezd": "slonimski", "beAuto": true, "places": []},
+ "pieskauskaja-slonimski": {"ru": "Песковская волость", "be": "Пескаўская воласць", "en": "Pieskaŭskaja volost", "uezd": "slonimski", "beAuto": true, "places": ["p:zdzitava"]},
  "rahocienskaja": {"ru": "Роготенская волость", "be": "Рагоценская воласць", "en": "Rahocienskaja volost", "uezd": "slonimski", "beAuto": true, "places": []},
  "ruzanskaja": {"ru": "Ружанская волость", "be": "Ружанская воласць", "en": "Ružanskaja volost", "uezd": "slonimski", "beAuto": true, "places": []},
  "staravieskaja": {"ru": "Старовеская волость", "be": "Старавеская воласць", "en": "Staravieskaja volost", "uezd": "slonimski", "beAuto": true, "places": []},

@@ -2187,6 +2187,33 @@
   "selective": true
  },
  {
+  "id": "zdzitava",
+  "name": {
+   "ru": "Здитово",
+   "be": "Здзітава",
+   "en": "Zdzitava"
+  },
+  "church": {
+   "ru": "Здитовская церковь",
+   "be": "Здзітаўская царква",
+   "en": "Church of Zdzitava"
+  },
+  "rite": "east",
+  "lat": 52.4249,
+  "lng": 25.2602,
+  "coverage": 1,
+  "years": "1903, 1906",
+  "stats": {
+   "b": 14,
+   "m": 4,
+   "d": 6
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Здитово Здзітава Zdzitava Zdzitów Здитовская церковь Горбово Горбава Хрися Хрисо Хрыса Chryssa Песковская волость Слонимский уезд",
+  "selective": true
+ },
+ {
   "id": "barysau",
   "name": {
    "ru": "Борисов",
