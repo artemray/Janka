@@ -14,7 +14,7 @@ GAS = re.search(r"JANKA_EDITS\s*=\s*'([^']+)'", cfg).group(1)
 NODE = 'http://127.0.0.1:8200/'
 MODE = sys.argv[1] if len(sys.argv) > 1 else 'vse'
 subprocess.run(['/opt/janka/venv/bin/python', '/opt/janka/db/sinhron.py'], capture_output=True, timeout=1800)
-print(subprocess.run(['/opt/janka/zapis/proba-obnovit.sh'], capture_output=True, text=True).stdout.strip())
+print(subprocess.run(["/opt/janka/zapis/proba-obnovit.sh"], capture_output=True, text=True).stdout.strip(), flush=True)
 diffs, notes = {}, []
 LIVE = open('/etc/janka/db.env').read().split('=', 1)[1].strip()
 SQL = """SELECT DISTINCT e.value FROM stroki s, jsonb_each_text(s.dannye) e
@@ -54,6 +54,7 @@ def cmp(path, a, b, out):
 
 def section(name, a, b):
     out = []; cmp(name, a, b, out); diffs[name] = out
+    print(time.strftime('%H:%M:%S'), name, 'расхождений', len(out), flush=True)
 
 
 ow_g, ow_n = both({'action': 'owners'})
