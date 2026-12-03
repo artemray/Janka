@@ -87,7 +87,7 @@
   }
 
   /* дела о переходе в православие / католичество, где упомянут этот храм */
-  if (data.conv && data.conv.length) drawConv();
+  var CONV_P = data.conv && data.conv.length ? drawConv() : null, LIST_SET = null, METR_YRS = '';
   drawSostav();
   document.addEventListener('janka-user', () => drawSostav());
   /* «Деревни прихода»: состав по справочникам (data/spravochnik/sostav-prihodov.json → tools/sostav.py), ревизиям или спискам;
@@ -240,7 +240,42 @@
       $('no-index').innerHTML = `${esc(L('Метрические книги этого прихода пока не проиндексированы. Документы прихода:', 'Метрычныя кнігі гэтай парафіі пакуль не праіндэксаваныя. Дакументы парафіі:', 'The registers of this parish are not indexed yet. Documents of the parish:'))} `
         + data.docs.map((d) => `<a href="dokument.html?d=${encodeURIComponent(d.key)}">${esc(pick(d.title))}</a>${(d.places || []).length ? ` (${d.places.map((id) => `<a href="derevnja.html?v=${encodeURIComponent(id)}">${esc(nm(id))}</a>`).join(', ')})` : ''}`).join('; ') + '.';
     }
+    await docBar();
     return;
+  }
+
+  /* документы храма — кнопками сверху, как вкладки документов на странице места (03.12.2026, решение автора):
+     метрики, каждый год списка прихожан, переход в другое вероисповедание; виден только выбранный; ?…#doc=lists-1891 */
+  async function docBar() {
+    try { await CONV_P; } catch (e) {}
+    const L3 = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
+    const docs = [];
+    if (!$('records-sec').hidden) {
+      const onlyOb = (Object.keys(data.records || {}).join() === 'obyski');
+      docs.push({ k: 'rec', secs: ['chart-sec', 'records-sec'], name: (onlyOb ? L3('Брачные обыски', 'Шлюбныя вобыскі', 'Marriage inquiries') : L3('Метрические книги', 'Метрычныя кнігі', 'Parish registers')) + (METR_YRS ? ' ' + METR_YRS : '') });
+    }
+    if (!$('lists-sec').hidden) {
+      const ys = [...$('ltabs').querySelectorAll('button')].map((b) => b.dataset.y);
+      (ys.length ? ys : [(data.lists[data.lists.length - 1] || {}).year]).forEach((y) => docs.push({ k: 'lists-' + y, y, secs: ['lists-sec'], name: L3('Список прихожан ', 'Спіс парафіян ', 'Parishioners, ') + y }));
+    }
+    if (!$('conv-sec').hidden) docs.push({ k: 'conv', secs: ['conv-sec'], name: L3('Переход в другое вероисповедание', 'Пераход у іншае веравызнанне', 'Change of confession') });
+    const bar = $('dtabs');
+    if (docs.length < 2) { bar.hidden = true; return; }
+    $('ltabs').hidden = true;
+    const m = /doc=([\w-]+)/.exec(location.hash), want = m && docs.find((d) => d.k === m[1]);
+    let cur = want || docs[0];
+    const show = () => {
+      docs.forEach((d) => d.secs.forEach((id) => { $(id).hidden = !cur.secs.includes(id); }));
+      if (cur.y && LIST_SET) LIST_SET(cur.y);
+      bar.querySelectorAll('button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.k === cur.k)));
+    };
+    bar.innerHTML = docs.map((d) => `<button type="button" role="tab" data-k="${esc(d.k)}">${esc(d.name)}</button>`).join('');
+    bar.hidden = false;
+    if (!bar.dataset.on) {
+      bar.dataset.on = '1';
+      bar.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; cur = docs.find((d) => d.k === b.dataset.k) || cur; show(); history.replaceState(null, '', '#doc=' + cur.k); });
+    }
+    show();
   }
 
   async function drawLists() {
@@ -262,6 +297,7 @@
       $('ltabs').innerHTML = years.map((y) => `<button type="button" role="tab" data-y="${esc(y)}" aria-selected="${y === yr}">${esc(y)}</button>`).join('');
       $('ltabs').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; yr = b.dataset.y; $('ltabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x === b))); setYear(); });
     }
+    LIST_SET = (y) => { if (y === yr || !sets[y]) return; yr = y; $('ltabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.y === y))); setYear(); };
     $('lq').placeholder = t('searchPh'); $('lq-label').textContent = t('searchPh'); $('lplace-label').textContent = t('placeCol');
     function setYear() {
       const S = sets[yr], rows = S.rows;
@@ -341,6 +377,7 @@
   /* график по годам */
   const allYears = PT.flatMap((tp) => recs[tp].map((r) => parseInt(r.year, 10)).filter((y) => y > 1500));
   const y0 = Math.min(...allYears), y1 = Math.max(...allYears);
+  METR_YRS = y0 === y1 ? String(y0) : `${y0}–${y1}`;
   const COLORS = { kreshchenija: '#2C6E7C', braki: '#C9A45C', pogrebenija: '#8C7F6E', obyski: '#7C6A8E' };
   const PL = { kreshchenija: ['крещение', 'крещения', 'крещений'], braki: ['брак', 'брака', 'браков'], pogrebenija: ['погребение', 'погребения', 'погребений'], obyski: ['обыск', 'обыска', 'обысков'] };
   const plural = (n, f) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? f[0] : a >= 2 && a <= 4 && (b < 12 || b > 14) ? f[1] : f[2]; };
@@ -439,6 +476,7 @@
   drawTable();
   if (recId) { const tr = document.querySelector(`#tbody tr[data-id="${CSS.escape(recId)}"]`); if (tr) setTimeout(() => tr.scrollIntoView({ block: 'center' }), 50); }
   document.addEventListener('janka-user', () => drawTable());
+  docBar();
 })();
 
 /* «Индекс прислал» — под заголовком того документа, который человек прислал (решение автора 30.11.2026):

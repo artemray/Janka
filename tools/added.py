@@ -36,6 +36,17 @@ for p in J('data/places.json'):
     code = short((d.get('sources') or [{}])[0].get('code', ''))
     cnt = forms(n, *REC)
     items.append({'key': 'p:' + p['id'], 'title': title, 'code': {l: ' · '.join(x for x in [code, cnt[l]] if x) for l in cnt}, 'href': f"prihod.html?p={p['id']}", 'path': f"data/parishes/{p['id']}.json"})
+    if n and d.get('lists') and (p.get('stats') or {}):   # у храма с метриками список прихожан — отдельной строкой (03.12.2026: Койданово 1891)
+        for L in d['lists']:
+            try:
+                import csv as _c
+                k = sum(1 for _ in _c.DictReader(open(R + L['csv'], encoding='utf-8')))
+            except Exception: k = 0
+            src = next((s for s in d.get('sources') or [] if 'прихож' in str(s.get('records', ''))), {})
+            c2 = forms(k, *REC)
+            items.append({'key': f"p:{p['id']}#list-{L['year']}",
+                          'title': {'ru': f"{nm['ru']} — список прихожан {L['year']}", 'be': f"{nm['be']} — спіс парафіян {L['year']}", 'en': f"{nm['en']} — list of parishioners, {L['year']}"},
+                          'code': {l: ' · '.join(x for x in [short(src.get('code', '')), c2[l]] if x) for l in c2}, 'href': f"prihod.html?p={p['id']}", 'path': L['csv']})
 # документы мест: группа = одинаковое название документа (папка data/docs/<ключ>)
 V = {v['id']: v for v in J('data/villages.json')}
 G = collections.OrderedDict()

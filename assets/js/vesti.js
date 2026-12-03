@@ -113,7 +113,11 @@ function femOf(sex, name) {
     const m = /derevnja\.html\?v=([^&#]+)/.exec(a.href || '');   /* документы мест — senders у документа места (с 01.12.2026) */
     if (m) { try { const j = await loadJSON(`data/villages/${m[1]}.json`); const tk = /^d:/.test(a.key || '') ? a.key.slice(2) : '', ds = (j.docs || []).filter((x) => x.senders && x.senders.length); const d = (tk && ds.find((x) => ((x.title || {}).ru || '') === tk)) || ds[0]; return d ? await liveJoint(d.senders) : null;   /* документ — по названию из ключа «d:…», а не первый попавшийся (01.12.2026: инвентарь Старинок приписывался Миките) */ } catch (e) { return null; } }
     if (!/^p:/.test(a.key || '')) return null;
-    try { const j = await loadJSON(`data/parishes/${a.key.slice(2)}.json`); return await liveJoint(j.senders); } catch (e) { return null; }
+    /* «p:<храм>#list-<год>» — список прихожан храма с метриками (03.12.2026): отправители списка; у строки метрик — сначала отправители записей */
+    const [pid, part] = a.key.slice(2).split('#');
+    try { const j = await loadJSON(`data/parishes/${pid}.json`), ss = j.senders || [];
+      const pick = part ? ss.filter((x) => x.sec === 'lists') : (ss.filter((x) => x.sec !== 'lists').length ? ss.filter((x) => x.sec !== 'lists') : ss);
+      return await liveJoint(pick); } catch (e) { return null; }
   }
 
   (async () => {

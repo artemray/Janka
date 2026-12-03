@@ -1147,3 +1147,7 @@ b.hit { font-weight: 700; color: var(--ink); }
 .pub-list li.empty { padding: 10px 12px; }
 /* листание записей на странице документа: кнопки по центру (вид кнопок — общий, .pages / .more button) */
 .dk-recs .more { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; }
+
+/* документы храма — кнопки сверху (03.12.2026) */
+.doctabs { flex-wrap: wrap; gap: 2px; width: fit-content; max-width: 100%; margin: 22px 0 4px; }
+.doctabs button { min-height: 36px; font-size: 14.5px; }
