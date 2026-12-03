@@ -168,6 +168,91 @@ def vypusk(a):
     print(f'версия {old} → {new} ({n} HTML); added.py, dokumenty, поиск — готово' + ('; ' + ' '.join(warn) if warn else ''))
 
 
+# ---------- выкладка из нескольких чатов сразу (03.12.2026) ----------
+# Чат работает без своих коммитов и не запускает vypusk сам: всё лежит незакоммиченным, «vylozhit» делает остальное.
+# Свои изменения откладываются (stash), берётся свежий main, свои изменения ложатся сверху:
+#   data/places.json и справочники-словари — по записям (свои id/ключи поверх чужих), остальное — заплаткой (3-way);
+# потом vypusk (версия, поиск, «Недавно добавлено», уезды), commit, push. Успел выложить другой чат — повтор.
+MERGE_LIST = {'data/places.json': 'id'}                      # список записей с id
+MERGE_DICT = ['data/spravochnik/prihod-uezd.json']           # словари: ключ → значение
+GEN = re.compile(r'^(data/poisk/|version\.txt$|data/added\.json$|data/uezd-map\.json$|data/schetchik\.json$|data/dokumenty\.json$|data/otpraviteli\.json$|data/docs/meta/)')
+
+
+def git(*a, ok=False):
+    r = subprocess.run(['git'] + list(a), capture_output=True, text=True, cwd=R)
+    if r.returncode and not ok: sys.exit('git ' + ' '.join(a[:3]) + ': ' + (r.stderr or r.stdout).strip()[-800:])
+    return r
+
+
+def jload(txt): return json.loads(txt) if txt.strip() else None
+
+
+def jdump(path, obj):
+    old = open(P(path), encoding='utf-8').read()
+    open(P(path), 'w', encoding='utf-8').write(json.dumps(obj, ensure_ascii=False, indent=1) + ('\n' if old.endswith('\n') else ''))
+
+
+def vylozhit(a):
+    for attempt in range(5):
+        if git('status', '--porcelain').stdout.strip() == '': sys.exit('нечего выкладывать')
+        if git('rev-list', '--count', 'origin/main..HEAD', ok=True).stdout.strip() not in ('', '0'):
+            sys.exit('есть свои коммиты, не выложенные на GitHub — vylozhit работает с незакоммиченными изменениями')
+        git('stash', 'push', '-u', '-q', '-m', 'vylozhit')
+        try:
+            git('pull', '-q', '--rebase')
+            base, st = 'stash@{0}^1', 'stash@{0}'
+            files = git('diff', '--name-only', base, st).stdout.split()
+            new = git('ls-tree', '-r', '--name-only', 'stash@{0}^3', ok=True).stdout.split()
+            bad = []
+            vb, vo = (git('show', f'{x}:version.txt', ok=True).stdout.strip() for x in (base, st))
+            for f in files:
+                if GEN.match(f): continue
+                if f in MERGE_LIST or f in MERGE_DICT:
+                    b, o, h = (jload(git('show', f'{x}:{f}', ok=True).stdout) for x in (base, st, 'HEAD'))
+                    if f in MERGE_LIST:
+                        k = MERGE_LIST[f]; bi = {x[k]: x for x in b}; hi = {x[k]: i for i, x in enumerate(h)}
+                        for x in o:
+                            if bi.get(x[k]) == x: continue                      # не меняли
+                            if x[k] in hi: h[hi[x[k]]] = x
+                            else: h.append(x)
+                    else:
+                        for kk, v in o.items():
+                            if b.get(kk) != v: h[kk] = v
+                    jdump(f, h); continue
+                show = lambda x: subprocess.run(['git', 'show', f'{x}:{f}'], capture_output=True, cwd=R).stdout
+                b, o = show(base), show(st)
+                if vb and vo and vb != vo: o = o.replace(vo.encode(), vb.encode())   # своя версия ?v= от прежнего vypusk — не изменение
+                if o == b: continue
+                cur = open(P(f), 'rb').read() if os.path.exists(P(f)) else b''
+                if cur == b: open(P(f), 'wb').write(o); continue                     # другие чаты файл не трогали
+                if b'\0' in o + b + cur: bad.append(f); continue                    # двоичный файл поменяли оба
+                import tempfile
+                with tempfile.TemporaryDirectory() as td:
+                    for n, c in (('cur', cur), ('base', b), ('our', o)): open(os.path.join(td, n), 'wb').write(c)
+                    r = subprocess.run(['git', 'merge-file', '-p', os.path.join(td, 'cur'), os.path.join(td, 'base'), os.path.join(td, 'our')], capture_output=True)
+                if r.returncode: bad.append(f); continue
+                open(P(f), 'wb').write(r.stdout)
+            for f in new:
+                if GEN.match(f): continue
+                if os.path.exists(P(f)) and git('ls-files', '--error-unmatch', f, ok=True).returncode == 0: bad.append(f + ' (уже есть на GitHub)'); continue
+                os.makedirs(os.path.dirname(P(f)) or R, exist_ok=True)
+                open(P(f), 'wb').write(subprocess.run(['git', 'show', f'stash@{{0}}^3:{f}'], capture_output=True, cwd=R).stdout)
+            if bad:
+                sys.exit('конфликт с выложенным другим чатом: ' + ', '.join(bad) + '. Свои изменения — в git stash (vylozhit); спросить Артёма.')
+        except SystemExit:
+            raise
+        git('stash', 'drop', '-q')
+        vypusk(a)
+        git('add', '-A')
+        tr = os.environ.get('JANKA_TRAILER', '')
+        git('commit', '-q', '-m', a.msg + ('\n\n' + tr if tr else ''))
+        if git('push', '-q', ok=True).returncode == 0:
+            print('выложено: ' + git('log', '--oneline', '-1').stdout.strip()); return
+        git('reset', '-q', '--soft', 'HEAD~1'); git('reset', '-q')   # кто-то успел раньше — свои изменения обратно в рабочую копию, повтор
+        print(f'GitHub уже ушёл вперёд — повтор {attempt + 2}')
+    sys.exit('не удалось выложить за 5 попыток')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest='cmd', required=True)
@@ -182,8 +267,9 @@ def main():
     v.add_argument('--out', default='/tmp/zagruzka')
     t = sp.add_parser('tablica'); t.add_argument('key'); t.add_argument('id')
     sp.add_parser('vypusk')
+    y = sp.add_parser('vylozhit'); y.add_argument('msg', help='описание коммита по-русски')
     a = ap.parse_args()
-    {'vnesti': vnesti, 'tablica': tablica, 'vypusk': vypusk}[a.cmd](a)
+    {'vnesti': vnesti, 'tablica': tablica, 'vypusk': vypusk, 'vylozhit': vylozhit}[a.cmd](a)
 
 
 if __name__ == '__main__':
