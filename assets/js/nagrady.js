@@ -99,6 +99,15 @@ async function syncFlags(u) {
     if (all.length !== srv.length) await F.setDoc(ref, { list: all });
   } catch (e) { flagsSynced = false; }
 }
+/* дописать флажки (браузер + сервер) — в т. ч. «a:<id>» — показанные ачивки (03.12.2026) */
+async function addFlags(u, add) {
+  let loc = []; try { loc = JSON.parse(localStorage.getItem('janka-flags') || '[]'); } catch (e) {}
+  const all = [...new Set([...loc, ...add])].slice(-50);
+  if (all.length === loc.length) return;
+  try { localStorage.setItem('janka-flags', JSON.stringify(all)); } catch (e) {}
+  if (!window.JANKA_FS) return;
+  try { const F = await import(window.JANKA_FS), db = F.getFirestore(ctx.app); await F.setDoc(F.doc(db, 'flagi', u.uid), { list: all }); } catch (e) {}
+}
 async function run(m) {
   const u = ctx && ctx.auth.currentUser; if (!u || !m) return;
   await syncFlags(u);
@@ -106,13 +115,21 @@ async function run(m) {
   const box = document.getElementById('acct-nagrady');
   if (box && !extra) { try { extra = await firestoreCounts(u); } catch (e) { extra = null; } }
   const c = counts(m, u, extra), res = L.map((a) => [a, ...test(a, c)]);
-  /* новые — окно; при первом запуске на устройстве только запоминаем */
-  const key = 'janka-ach-' + u.uid; let seen = null;
-  try { seen = JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) {}
+  /* новые — окно при первом заходе после получения (решение автора 03.12.2026): показанные помнит сервер (флажки «a:<id>»),
+     поэтому окно не теряется при смене устройства или адреса сайта. Самый первый раз (ничего не помечено нигде) — только запоминаем,
+     чтобы давно полученные не высыпались разом */
+  const key = 'janka-ach-' + u.uid; let local = null;
+  try { local = JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) {}
+  const srvSeen = (c.flags || []).filter((x) => /^a:/.test(x)).map((x) => x.slice(2));
   const got = res.filter((r) => r[1] === true).map((r) => r[0].id);
-  try { localStorage.setItem(key, JSON.stringify([...new Set([...(seen || []), ...got])])); } catch (e) {}
+  const first = !srvSeen.length && !local;
+  const seen = [...new Set([...srvSeen, ...(local || [])])];
+  try { localStorage.setItem(key, JSON.stringify([...new Set([...seen, ...got])])); } catch (e) {}
   if (box) render(box, res, got.length);
-  if (seen) { const fresh = res.filter((r) => r[1] === true && !seen.includes(r[0].id)); fresh.forEach((r, i) => setTimeout(() => popup(r[0]), 600 + i * 1200)); }
+  const fresh = first ? [] : res.filter((r) => r[1] === true && !seen.includes(r[0].id));
+  fresh.forEach((r, i) => setTimeout(() => popup(r[0]), 600 + i * 1200));
+  const mark = got.filter((id) => !srvSeen.includes(id)).map((id) => 'a:' + id);
+  if (mark.length) await addFlags(u, mark);
 }
 function render(box, res, n) {
   const L = res.map((r) => r[0]);
