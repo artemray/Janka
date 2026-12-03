@@ -38,7 +38,33 @@ sudo cp "$(dirname "$0")/Caddyfile" /etc/caddy/Caddyfile
 sudo systemctl enable --now caddy
 sudo systemctl reload caddy
 
-# 5. Сводка
+# 5. Ночная копия Google-таблиц (02:30 UTC) + первый запуск сразу
+sudo mkdir -p /opt/janka /srv/janka/backup && sudo chown -R ubuntu:ubuntu /srv/janka/backup
+sudo rm -rf /opt/janka/backup && sudo cp -r "$(dirname "$0")/backup" /opt/janka/backup && sudo chmod +x /opt/janka/backup/*.sh
+sudo tee /etc/systemd/system/janka-kopija.service >/dev/null <<'U'
+[Unit]
+Description=Янка: ночная копия Google-таблиц
+[Service]
+Type=oneshot
+User=ubuntu
+ExecStart=/opt/janka/backup/kopija-tablic.sh
+U
+sudo tee /etc/systemd/system/janka-kopija.timer >/dev/null <<'U'
+[Unit]
+Description=Янка: ночная копия Google-таблиц
+[Timer]
+OnCalendar=*-*-* 02:30:00 UTC
+Persistent=true
+[Install]
+WantedBy=timers.target
+U
+sudo systemctl daemon-reload && sudo systemctl enable --now janka-kopija.timer
+if [ ! -d "/srv/janka/backup/tablicy/$(date -u +%F)" ]; then
+  echo "== первая копия таблиц"; sudo -u ubuntu /opt/janka/backup/kopija-tablic.sh | tail -1
+  grep "^НЕТ" "/srv/janka/backup/tablicy/$(date -u +%F)/otchet.txt" | head -40 || true
+fi
+
+# 6. Сводка
 echo "== версии"; psql --version; caddy version; echo "== диски"; df -h / | tail -1; free -h | sed -n 2p
 echo "== проверка с самого сервера"; curl -s -o /dev/null -w "http %{http_code}\n" http://127.0.0.1/
 echo "== готово"
