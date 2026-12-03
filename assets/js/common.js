@@ -246,7 +246,7 @@ function senderLine(senders) {
     : `<b>${esc(s.name)}</b>`);
   /* несколько человек за одно и то же дело — одной строкой: «Индекс прислали (…): А и Б» (с 01.12.2026) */
   const groups = [];
-  senders.forEach((s) => { const k = s.what ? pick(s.what) : ''; const g = groups.find((x) => x.k === k); g ? g.list.push(s) : groups.push({ k, list: [s] }); });
+  senders.forEach((s) => { const k = s.what ? pick(s.what) : ''; const g = groups.find((x) => x.k === k); if (g && g.list.some((y) => (y.uid || y.name) === (s.uid || s.name))) return; g ? g.list.push(s) : groups.push({ k, list: [s] }); });   /* один человек дважды не пишется (03.12.2026) */
   const and = L3(' и ', ' і ', ' and ');
   return `<p class="votchina sender">${groups.map((g) => `<span>${esc(lab(g.list))}${g.k ? ` (${esc(g.k)})` : ''}: ${g.list.map(one).join(and)}</span>`).join('<span class="votchina-sep"> · </span>')}</p>`;
 }

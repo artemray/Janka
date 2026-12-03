@@ -271,7 +271,7 @@ function draw(d) {
       <select id="ppl-r"><option value="">все сословия</option>${['великий князь', 'староста', 'державца', 'шляхтич', 'крестьянин'].map((r) => `<option${PPL.r === r ? ' selected' : ''}>${r}</option>`).join('')}<option value="*"${PPL.r === '*' ? ' selected' : ''}>все, кроме крестьян</option></select>
       <span class="mem-none" id="ppl-n"></span></div>
     <div class="tablebox"><table class="adm-t adm-ppl"><thead><tr><th>Человек</th><th>Сословие</th><th>Впервые</th><th>Последний раз</th><th>Владения</th><th class="num" title="внесено · ждут · отклонено">Правки</th><th class="num">Разобрал</th><th class="num">Баланс</th><th></th></tr></thead>
-    <tbody>${P.map((p) => `<tr data-uid="${esc(p.uid)}" data-r="${esc(p.rank)}" data-s="${esc(norm([p.name, p.tag || '', p.email, (p.lands || []).map(landName).join(' ')].join(' ')))}"><td><b>${esc(p.name || '—')}</b>${p.tag ? ` <small class="p-tag" title="${p.tagChanged ? 'тег выбран самим человеком' : 'тег сделан сайтом из имени'}">${esc(tagAt(p))}</small>` : ''}<br><small>${esc(p.email)}</small></td>
+    <tbody>${P.map((p) => `<tr data-uid="${esc(p.uid)}" data-r="${esc(p.rank)}" data-s="${esc(norm([p.name, p.tag || '', p.email, (p.lands || []).map(landName).join(' ')].join(' ')))}"><td><b>${esc(p.name || '—')}</b>${p.tag ? ` <small class="p-tag" title="${p.tagChanged ? 'тег выбран самим человеком' : 'тег сделан сайтом из имени'}">${esc(tagAt(p))}</small>` : ''}<br><small>${esc(p.email)}</small><br><small class="p-uid" tabindex="0" title="UID — нажмите, чтобы скопировать">${esc(p.uid)}</small></td>
       <td>${p.rank === 'великий князь' ? `<span class="wal-rank">${esc(rankName(p.rank, p.sex))}</span>` : `<select data-rank>${[['', 'крестьянин'], ['шляхтич', 'шляхтич'], ['державца', 'державца'], ['староста', 'староста']].map(([v, n]) => `<option value="${v}"${p.rank === n ? ' selected' : ''}>${esc(rankName(n, p.sex))}</option>`).join('')}</select>`}</td>
       <td class="nowrap">${esc(fmtD(p.first))}</td><td class="nowrap">${esc(fmtD(p.last))}</td>
       <td class="adm-lands">${p.rank === 'крестьянин' ? '<small>—</small>' : `${(p.lands || []).map((t) => `<span class="adm-land" data-t="${esc(t)}">${landLink(t)}<button type="button" title="убрать" data-rm>×</button></span>`).join('')}${p.rank === 'староста' ? '<input list="adm-uezdy" placeholder="+ уезд" data-add>' : p.rank === 'державца' ? '<input list="adm-volosti" placeholder="+ волость" data-add>' : ''}<input list="adm-places" placeholder="+ деревня или храм (и не на карте)" data-add>`}</td>
@@ -377,3 +377,7 @@ function claimsHtml(C) {
         : `${esc(c.status)}${c.note ? `<br><small>${esc(c.note)}</small>` : ''}`}</td></tr>`).join('')}
     </tbody></table></div><div class="pager" id="cl-pg"></div></section>`;
 }
+
+/* UID человека в «Людях и сословиях» — щелчок копирует (решение автора 03.12.2026: UID нужен чатам загрузки) */
+document.addEventListener('click', (e) => { const el = e.target.closest('.p-uid'); if (!el) return;
+  const t = el.textContent.trim(); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => { const o = el.textContent; el.textContent = 'скопировано ✓'; setTimeout(() => { el.textContent = o; }, 1200); }).catch(() => {}); });

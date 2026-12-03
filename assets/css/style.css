@@ -1233,3 +1233,5 @@ b.hit { font-weight: 700; color: var(--ink); }
 .vs-pg[hidden] { display: none; }
 .vs-pg button { border: 0; background: none; padding: 2px 0; font: inherit; color: var(--teal); cursor: pointer; }
 .vs-pg button:disabled { color: var(--muted); opacity: .45; cursor: default; }
+.p-uid { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11px; color: var(--muted); cursor: copy; }
+.p-uid:hover { color: var(--teal); }

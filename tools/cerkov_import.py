@@ -65,6 +65,24 @@ norm = lambda s: re.sub(r'\s+', ' ', re.sub(r'[^\w/№ ]', ' ', str(s or '').low
 S = lambda v: '' if v is None else re.sub(r'\.0$', '', str(v)).strip() if not hasattr(v, 'strftime') else v.strftime('%Y-%m-%d')
 
 
+
+def add_sender(PJ, o):
+    """Отправитель в senders храма без повторов (03.12.2026): тот же человек (uid или имя) с тем же видом записей
+    второй раз не добавляется — годы в «что» расширяются (1747–1770 + 1788–1802 → 1747–1802)."""
+    S = PJ.setdefault('senders', [])
+    me = o.get('uid') or o['name']
+    for x in S:
+        if (x.get('uid') or x['name']) != me or x.get('sec') != o.get('sec'): continue
+        def yrs(t): return [int(y) for y in re.findall(r'\b(1[5-9]\d\d|20\d\d)\b', t)]
+        def base(t): return re.sub(r',?\s*\d{4}(–\d{4})?$', '', t).strip()
+        if base(x['what']['ru']) != base(o['what']['ru']): continue
+        y = yrs(x['what']['ru']) + yrs(o['what']['ru'])
+        if y:
+            r = str(min(y)) if min(y) == max(y) else f'{min(y)}–{max(y)}'
+            x['what'] = {k: base(x['what'][k]) + (', ' if k == 'en' else ' ') + r for k in ('ru', 'be', 'en')}
+        return
+    S.append(o)
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('xlsx'); ap.add_argument('--prihod', required=True); ap.add_argument('--vid', required=True, choices=['metriki', 'obyski', 'prihozhane'])
@@ -238,12 +256,13 @@ def main():
         what_en = {'metriki': 'metric books', 'obyski': 'marriage inquiries', 'prihozhane': 'list of parishioners'}[a.vid] + (f', {yrs}' if yrs else '')
         snd = {'name': a.sender, 'sex': a.sex, 'sec': 'lists' if a.vid == 'prihozhane' else 'records', 'what': {'ru': what_ru, 'be': what_be, 'en': what_en}}
         if a.uid: snd['uid'] = a.uid
-        PJ.setdefault('senders', []).append(snd)
+        add = [snd]
         for x in a.also:   # индекс прислали вдвоём (и больше)
             nm, uid, sx = (x.split('|') + ['', ''])[:3]
             o = dict(snd, name=nm.strip(), sex=(sx.strip() or 'm')); o.pop('uid', None)
             if uid.strip(): o['uid'] = uid.strip()
-            PJ['senders'].append(o)
+            add.append(o)
+        for o in add: add_sender(PJ, o)
         open(pj, 'w', encoding='utf-8').write(json.dumps(PJ, ensure_ascii=False, indent=1) + '\n')
     n = sum(len(d['new']) for d in done.values())
     print('колонки: ' + ' | '.join(maplog) + (f' | пропущены листы: {skipped_sheets}' if skipped_sheets else ''))
