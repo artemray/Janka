@@ -370,13 +370,18 @@ function run(body) {
     if (pm) { if (PROBA_KEY.length >= 16 && pm[2] === PROBA_KEY) req.uid = pm[1]; }
     else { const c = verifyIdToken(d.token); if (c) req.uid = c.user_id || c.sub; }
   }
+  /* журнал: запрос сохраняется ДО обработки (без токена, с проверенным UID) — при сбое его можно обработать заново */
+  const zapros = {}; Object.keys(d && typeof d === 'object' ? d : {}).forEach((k) => { zapros[k] = PRIVATE.test(k) ? '•' : d[k]; });
+  if (!d || typeof d !== 'object') zapros.raw = String(body).slice(0, 2000);
+  let zid = '';
+  try { zid = psql(`INSERT INTO zapis_zhurnal (action, uid, zapros, status) VALUES (${lit(String((d && d.action) || 'edit'))}, ${lit(req.uid)}, ${lit(JSON.stringify(zapros))}::jsonb, 'prinjat') RETURNING id;`).trim(); }
+  catch (e) { console.error('журнал', e.message); return JSON.stringify({ ok: false, err: 'server', msg: 'журнал недоступен' }); }
   try { GS.runInContext(ctx, { timeout: 300000 }); text = ctx.__doPost({ postData: { contents: body, type: 'text/plain', length: body.length }, parameter: {}, parameters: {} }).getContent(); }
   catch (e) { text = JSON.stringify({ ok: false, err: 'server', msg: String(e && e.message || e).slice(0, 300) }); req.log.push('error: ' + (e && e.stack || e)); }
-  const listy = req.changes(), zapros = {};
-  Object.keys(d || {}).forEach((k) => { zapros[k] = PRIVATE.test(k) ? '•' : d[k]; });
+  const listy = req.changes();
   let otvet; try { otvet = JSON.parse(text); } catch (e) { otvet = { raw: text.slice(0, 1000) }; }
   const wrote = listy.length || req.pochta.length;
-  const zh = { action: String((d && d.action) || 'edit'), uid: req.uid, ms: Date.now() - t0, zapros,
+  const zh = { id: zid, action: String((d && d.action) || 'edit'), uid: req.uid, ms: Date.now() - t0, zapros,
     otvet: wrote ? (text.length < 300000 ? otvet : { ok: otvet.ok, err: otvet.err, dlina: text.length }) : { ok: otvet.ok, err: otvet.err },
     izmeneno: listy.map((l) => ({ ist: l.ist === CFG.pravki ? 'правки' : l.ist, list: l.list, add: l.add.length, upd: l.upd.length, del: l.del.length })), log: req.log.join('\n').slice(0, 20000) };
   try {
@@ -385,6 +390,7 @@ function run(body) {
   } catch (e) {
     listy.forEach((l) => store.delete(l.ist));   /* запись не прошла — память к базе: перечитать */
     console.error('zapis_primenit', e.message);
+    try { psql(`UPDATE zapis_zhurnal SET status = 'oshibka_zapisi', zhurnal = ${lit(String(e.message).slice(0, 2000))} WHERE id = ${+zid || 0};`); } catch (e2) {}
     return JSON.stringify({ ok: false, err: 'server', msg: 'запись в базу не удалась' });
   }
   return text;

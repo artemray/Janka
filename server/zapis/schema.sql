@@ -12,8 +12,10 @@ CREATE TABLE IF NOT EXISTS zapis_zhurnal (       -- журнал всех зап
   zapros    jsonb,                                -- запрос без токена
   otvet     jsonb,                                -- ответ (у чтения — только ok/err)
   izmeneno  jsonb,                                -- какие листы и строки записаны
-  zhurnal   text                                  -- console.warn / error скрипта
+  zhurnal   text,                                 -- console.warn / error скрипта
+  status    text                                  -- prinjat (сохранён до обработки) | gotovo | oshibka_zapisi
 );
+ALTER TABLE zapis_zhurnal ADD COLUMN IF NOT EXISTS status text;
 CREATE INDEX IF NOT EXISTS zapis_zhurnal_t ON zapis_zhurnal (t);
 
 CREATE TABLE IF NOT EXISTS pochta_ochered (      -- письма MailApp.sendEmail: отправляет почтовый сервис
@@ -58,8 +60,13 @@ BEGIN
   END LOOP;
   INSERT INTO pochta_ochered (komu, ot_imeni, tema, tekst)
     SELECT p->>'komu', p->>'ot', p->>'tema', p->>'tekst' FROM jsonb_array_elements(coalesce(j->'pochta', '[]')) p;
-  INSERT INTO zapis_zhurnal (t, action, uid, ms, zapros, otvet, izmeneno, zhurnal)
-    VALUES (ts, j->'zh'->>'action', j->'zh'->>'uid', (j->'zh'->>'ms')::int, j->'zh'->'zapros', j->'zh'->'otvet', j->'zh'->'izmeneno', j->'zh'->>'log')
-    RETURNING id INTO zid;
+  zid := (j->'zh'->>'id')::bigint;
+  UPDATE zapis_zhurnal SET ms = (j->'zh'->>'ms')::int, otvet = j->'zh'->'otvet', izmeneno = j->'zh'->'izmeneno', zhurnal = j->'zh'->>'log', status = 'gotovo'
+    WHERE id = zid;
+  IF NOT FOUND THEN
+    INSERT INTO zapis_zhurnal (t, action, uid, ms, zapros, otvet, izmeneno, zhurnal, status)
+      VALUES (ts, j->'zh'->>'action', j->'zh'->>'uid', (j->'zh'->>'ms')::int, j->'zh'->'zapros', j->'zh'->'otvet', j->'zh'->'izmeneno', j->'zh'->>'log', 'gotovo')
+      RETURNING id INTO zid;
+  END IF;
   RETURN zid;
 END $f$;
