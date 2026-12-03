@@ -286,7 +286,23 @@ const sheetCSV = (id, name, where) => `https://docs.google.com/spreadsheets/d/${
 /* архивный шифр: «ф. 572», «оп. 1», «д. 1» не разрываются */
 const codeNb = (c) => String(c || '').replace(/(ф|оп|д|л|лл|т|sygn|dz)\. (?=\S)/g, '$1.\u00a0');
 const sheetXLSX = (id) => `https://docs.google.com/spreadsheets/d/${id}/export?format=xlsx`;
+/* свой сервер (03.12.2026, этап Э2): листы — из базы на сервере в том же виде, что gviz Google;
+   не ответил за 4 с или нет листа — Google, как раньше. Выключить у себя: localStorage 'janka-api' = 'off' */
+const JANKA_API = 'https://api.jankaby.com';
+const apiOn = () => { try { return localStorage.getItem('janka-api') !== 'off'; } catch (e) { return true; } };
+async function loadSheetApi(id, name, needCol, where) {
+  const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 4000);
+  try {
+    const q = new URLSearchParams({ id, list: name }); if (where) q.set('where', where);
+    const r = await fetch(`${JANKA_API}/api/list?${q}`, { signal: ctl.signal, cache: 'no-store' });
+    if (!r.ok) throw new Error(name);
+    const rows = parseCSV(await r.text());
+    if (!rows.length || !(needCol in rows[0])) throw new Error(name);
+    return rows;
+  } finally { clearTimeout(tm); }
+}
 async function loadSheet(id, name, needCol, where) {
+  if (apiOn()) { try { return await loadSheetApi(id, name, needCol, where); } catch (e) { /* сервер недоступен — Google */ } }
   const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 10000);
   try {
     const r = await fetch(sheetCSV(id, name, where), { signal: ctl.signal, cache: 'no-store' });
