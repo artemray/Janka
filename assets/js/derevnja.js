@@ -404,10 +404,12 @@
     $('count').textContent = cap ? '' : list.length ? t('shown').replace('%', `${fmt(from + 1)}–${fmt(Math.min(from + size, list.length))}`).replace('#', fmt(list.length)) : '';
   }
   /* переход из списка правок / поиска: derevnja.html?v=…&rec=<ID> — вкладка документа с этой записью, её страница, подсветка (03.12.2026) */
-  const recId = new URLSearchParams(location.search).get('rec') || '';
-  (async () => {
-    await setDoc();
-    if (!recId) return;
+  let recId = new URLSearchParams(location.search).get('rec') || '';
+  /* переход к записи без перезагрузки страницы (разбор правок на этой же странице, 03.12.2026): window.JankaGoRec(ID) */
+  const goRec = async (id, first) => {
+    if (first) await setDoc();
+    recId = id || '';
+    if (!recId) return false;
     const has = () => recs.findIndex((r) => String((r.row || {}).ID || '') === recId);
     let i = has();
     for (const d of docs) {
@@ -416,10 +418,14 @@
       cur = d; if ($('rtabs')) $('rtabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.k === d.key)));
       await setDoc(); i = has();
     }
-    if (i < 0) return;
+    if (i < 0) return false;
     let per = 50; try { per = +(localStorage.getItem('janka-per') || 50); } catch (e) {}
     page = per > 0 ? Math.floor(i / per) : 0; drawTable();
     const tr = document.querySelector('#tbody tr.hl'); if (tr) setTimeout(() => tr.scrollIntoView({ block: 'center' }), 50);
-  })();
+    return true;
+  };
+  goRec(recId, true);
+  window.JankaGoRec = (id) => goRec(id);
+  window.JankaRecRow = (id) => { const r = recs.find((x) => String((x.row || {}).ID || '') === id); return r ? r.row : null; };
   document.addEventListener('janka-user', () => drawTable());
 })();

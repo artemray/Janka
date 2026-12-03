@@ -3,7 +3,7 @@
   renderHeader('parishes');
   renderFooter();
   const id = new URLSearchParams(location.search).get('p') || 'samachvalavicy';
-  const recId = new URLSearchParams(location.search).get('rec') || '';
+  let recId = new URLSearchParams(location.search).get('rec') || '';
   const $ = (s) => document.getElementById(s);
   $('back').textContent = t('back');
   let data;
@@ -467,15 +467,21 @@
     if (okN && !cap) $('count').textContent += ' · ' + t('checkedN').replace('%', `${okN.toLocaleString('ru-RU')} из ${recs[tab].length.toLocaleString('ru-RU')}`.replace(' из ', LANG === 'en' ? ' of ' : LANG === 'be' ? ' з ' : ' из '));
   }
   /* переход из поиска: prihod.html?p=…&rec=<ID> — открыть вкладку и страницу этой записи и подсветить её (решение автора 01.12.2026) */
-  if (recId) {
-    const tp = PT.find((x) => recs[x].some((r) => r.id === recId));
+  /* переход к записи без перезагрузки (разбор правок на этой же странице, 03.12.2026): window.JankaGoRec(ID) */
+  const goRec = (id) => {
+    recId = id || '';
+    const tp = recId && PT.find((x) => recs[x].some((r) => r.id === recId));
     if (tp) {
       tab = tp; $('tabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.tp === tp)));
       const size = per > 0 ? per : recs[tp].length || 1; page = Math.floor(recs[tp].findIndex((r) => r.id === recId) / size);
     }
-  }
-  drawTable();
-  if (recId) { const tr = document.querySelector(`#tbody tr[data-id="${CSS.escape(recId)}"]`); if (tr) setTimeout(() => tr.scrollIntoView({ block: 'center' }), 50); }
+    drawTable();
+    if (recId) { const tr = document.querySelector(`#tbody tr[data-id="${CSS.escape(recId)}"]`); if (tr) setTimeout(() => tr.scrollIntoView({ block: 'center' }), 50); }
+    return !!tp;
+  };
+  goRec(recId);
+  window.JankaGoRec = goRec;
+  window.JankaRecRow = (id) => { for (const x of PT) { const r = (raw[x] || []).find((y) => String(y.ID || '') === id); if (r) return r; } return null; };
   document.addEventListener('janka-user', () => drawTable());
   docBar();
 })();

@@ -117,6 +117,8 @@ const srcLine = (x) => { const a = (u, t) => (u ? `<a href="${esc(u)}" target="_
   return [a(x.link, x.delo || L3('дело не указано', 'справа не пазначана', 'file not given')), esc(x.list ? L3('л. ', 'арк. ', 'f. ') + x.list : L3('лист не указан', 'аркуш не пазначаны', 'folio not given')),
     x.kadr ? a(x.kadrLink, L3('кадр ', 'кадр ', 'frame ') + x.kadr) : ''].filter(Boolean).join(' · '); };
 
+window.JankaSrcLine = (row) => (row ? srcLine(srcOf(row)) : '');   /* для карточек разбора на странице места (razbor.js) */
+
 function openDialog(i) {
   const rec = (window.JankaRecs || { list: [] }).list[i];
   if (!rec) return;

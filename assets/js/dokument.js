@@ -130,8 +130,10 @@
     $('rpl').innerHTML = `<option value="">${esc(L3('Все места', 'Усе месцы', 'All places'))}</option>` + (fc ? P.map((p) => `<option value="${esc(p.id)}">${esc(pick(p.v.name))}</option>`).join('') : '');
     R.forEach((r) => { r._w = words(cols.map((c) => r[c]).join(' ')); });
     /* переход из списка правок / поиска: dokument.html?d=…&rec=<ID> — страница этой записи, подсвечена (03.12.2026) */
-    const recId = new URLSearchParams(location.search).get('rec') || '';
+    let recId = new URLSearchParams(location.search).get('rec') || '';
     let page = 0, recDone = !recId;
+    window.JankaGoRec = (id) => { recId = id || ''; recDone = !recId; draw(); const tr = document.querySelector('#tbody tr.hl'); if (tr) setTimeout(() => tr.scrollIntoView({ block: 'center' }), 50); return !!tr; };   /* без перезагрузки (03.12.2026) */
+    window.JankaRecRow = (id) => R.find((r) => String(r.ID || '') === id) || null;
     const draw = () => {
       const guest = isGuest(); document.querySelector('.rec-head').hidden = guest;
       if (guest) { $('thead').innerHTML = ''; $('tbody').innerHTML = ''; $('count').textContent = ''; $('more').innerHTML = guestNote(null, true); return; }
