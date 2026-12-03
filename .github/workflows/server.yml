@@ -36,5 +36,10 @@ jobs:
           SA: ${{ secrets.GOOGLE_SA_KEY }}
         run: |
           if [ -n "$SA" ]; then printf '%s' "$SA" | ssh -i ~/.ssh/key "ubuntu@${{ secrets.SERVER_HOST }}" 'umask 077; cat > ~/sa.json'; echo "ключ робота передан"; else echo "секрета GOOGLE_SA_KEY пока нет"; fi
+      - name: Ключ почты (Brevo)
+        env:
+          BREVO: ${{ secrets.BREVO_API_KEY }}
+        run: |
+          if [ -n "$BREVO" ]; then printf '%s' "$BREVO" | ssh -i ~/.ssh/key "ubuntu@${{ secrets.SERVER_HOST }}" 'umask 077; cat > ~/brevo.key'; echo "ключ почты передан"; else echo "секрета BREVO_API_KEY пока нет"; fi
       - name: Настройка
         run: ssh -i ~/.ssh/key "ubuntu@${{ secrets.SERVER_HOST }}" 'bash ~/janka-server/setup.sh'

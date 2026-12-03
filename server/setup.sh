@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 18:35 — проба записи (повтор с исправленным osmPlace).
+# Перезапуск: 03.12.2026 18:25 — почта через Brevo, пробное письмо.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
@@ -149,7 +149,29 @@ Restart=always
 WantedBy=multi-user.target
 U
 
+# 5е. Почта: письма из очереди (MailApp скрипта) — через Brevo, раз в минуту; только из живой базы
+if [ -s ~/brevo.key ]; then sudo install -o root -g ubuntu -m 640 ~/brevo.key /etc/janka/brevo.key; rm -f ~/brevo.key; fi
+sudo tee /etc/systemd/system/janka-pochta.service >/dev/null <<'U'
+[Unit]
+Description=Янка: отправка писем из очереди (Brevo)
+[Service]
+Type=oneshot
+User=ubuntu
+ExecStart=/usr/bin/python3 /opt/janka/zapis/pochta.py
+TimeoutStartSec=5min
+U
+sudo tee /etc/systemd/system/janka-pochta.timer >/dev/null <<'U'
+[Unit]
+Description=Янка: почта раз в минуту
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=1min
+[Install]
+WantedBy=timers.target
+U
+
 sudo systemctl daemon-reload && sudo systemctl enable --now janka-kopija.timer
+sudo systemctl enable --now janka-pochta.timer
 sudo systemctl enable janka-zapis && sudo systemctl restart janka-zapis
 sudo systemctl enable janka-api && sudo systemctl restart janka-api && sudo systemctl enable --now janka-sinhron.timer
 if [ ! -d "/srv/janka/backup/tablicy/$(date -u +%F)" ]; then
@@ -161,6 +183,8 @@ if [ -z "$(sudo -u postgres psql -d janka -tAc "select 1 from pg_tables where ta
 fi
 if [ -f /etc/janka/sa.json ]; then echo "== закрытые данные"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/backup/zakrytye-dannye.py || true; fi
 if [ -f "$(dirname "$0")/SVERKA_V" ]; then echo "== сверка владельцев: база = Apps Script"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/db/sverka_vladenij.py 2>&1 | tail -45 || true; fi
+echo "== почта"; sudo -u ubuntu python3 /opt/janka/zapis/pochta.py proverka
+if [ -f "$(dirname "$0")/POCHTA_TEST" ]; then sudo -u ubuntu python3 /opt/janka/zapis/pochta.py test; sleep 2; psql "$LIVE" -XAtc "select 'пробное письмо: ' || coalesce('отправлено, Brevo ' || id_servisa, 'не ушло: ' || oshibka) from pochta_ochered where tema like 'Проверка почты сервера%' order by id desc limit 1" | sed -E 's/[^ "@<]+@[^ "@>]+\.[A-Za-z]{2,}/•@•/g'; fi
 if [ -f "$(dirname "$0")/PROBA_Z" ]; then echo "== проба всех действий записи (база-копия janka_proba)"; sudo -u ubuntu timeout 1200 /opt/janka/venv/bin/python /opt/janka/zapis/proba_zapisi.py 2>&1 | sed -E 's/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -80 || true; fi
 if [ -f "$(dirname "$0")/OTLADKA" ]; then echo "== отладка сверки"; sudo -u ubuntu timeout 600 /opt/janka/venv/bin/python /opt/janka/zapis/otladka.py $(cat "$(dirname "$0")/OTLADKA") 2>&1 | sed -E 's/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -120 || true; fi
 if [ -f /srv/janka/sverka-gas.log ] && [ ! -f "$(dirname "$0")/SVERKA_G" ]; then echo "== прошлая сверка записи ($(date -r /srv/janka/sverka-gas.log -u +%H:%M) UTC)"; tail -80 /srv/janka/sverka-gas.log; fi

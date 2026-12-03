@@ -70,3 +70,5 @@ BEGIN
   END IF;
   RETURN zid;
 END $f$;
+ALTER TABLE pochta_ochered ADD COLUMN IF NOT EXISTS popytok int NOT NULL DEFAULT 0;   -- сколько раз пробовали отправить
+ALTER TABLE pochta_ochered ADD COLUMN IF NOT EXISTS id_servisa text;                   -- номер письма у почтового сервиса (Brevo messageId)
