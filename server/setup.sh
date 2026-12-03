@@ -8,7 +8,7 @@ echo "== $(date -u) · $(hostname) · $(uname -m)"
 
 # 1. Пакеты: база Postgres, веб-сервер Caddy (сам получает HTTPS-сертификаты), автообновления безопасности
 sudo apt-get update -q
-sudo apt-get install -y -q postgresql postgresql-contrib caddy unattended-upgrades netfilter-persistent iptables-persistent python3-venv python3-pip curl jq
+sudo apt-get install -y -q postgresql postgresql-contrib caddy unattended-upgrades netfilter-persistent iptables-persistent python3-venv python3-pip curl jq age
 sudo dpkg-reconfigure -f noninteractive unattended-upgrades || true
 
 # 2. Брандмауэр Ubuntu в образах Oracle пропускает только SSH — открываем 80 и 443 (один раз)
@@ -49,6 +49,8 @@ Type=oneshot
 User=ubuntu
 ExecStart=/opt/janka/backup/kopija-tablic.sh
 ExecStartPost=/opt/janka/db/import.sh
+ExecStartPost=/opt/janka/venv/bin/python /opt/janka/backup/zakrytye-dannye.py
+ExecStartPost=/opt/janka/backup/kopija-vne-oracle.sh
 TimeoutStartSec=3h
 U
 sudo tee /etc/systemd/system/janka-kopija.timer >/dev/null <<'U'
@@ -63,7 +65,7 @@ U
 # 5б. Импорт в базу: Python-окружение, копия репозитория сайта, права на пароль базы
 sudo chown root:ubuntu /etc/janka/db.env && sudo chmod 640 /etc/janka/db.env
 [ -d /opt/janka/venv ] || sudo python3 -m venv /opt/janka/venv
-sudo /opt/janka/venv/bin/pip install -q --upgrade openpyxl "psycopg[binary]"
+sudo /opt/janka/venv/bin/pip install -q --upgrade openpyxl "psycopg[binary]" google-auth requests
 sudo rm -rf /opt/janka/db && sudo cp -r "$(dirname "$0")/db" /opt/janka/db
 sudo tee /opt/janka/db/import.sh >/dev/null <<'U'
 #!/usr/bin/env bash
@@ -75,6 +77,11 @@ else git clone -q --depth=1 https://github.com/artemray/Janka.git /srv/janka/rep
 U
 sudo chmod +x /opt/janka/db/import.sh && sudo mkdir -p /srv/janka/repo && sudo chown -R ubuntu:ubuntu /srv/janka
 
+# 5в. Ключ робота Google (если задача положила его в ~/sa.json) и ключ для отправки копий в janka-kopii
+if [ -s ~/sa.json ]; then sudo install -o root -g ubuntu -m 640 ~/sa.json /etc/janka/sa.json; rm -f ~/sa.json; fi
+[ -f ~/.ssh/kopii_ed25519 ] || ssh-keygen -q -t ed25519 -N '' -C 'janka-server -> janka-kopii' -f ~/.ssh/kopii_ed25519
+echo "== ключ для janka-kopii (Deploy key, с правом записи):"; cat ~/.ssh/kopii_ed25519.pub
+
 sudo systemctl daemon-reload && sudo systemctl enable --now janka-kopija.timer
 if [ ! -d "/srv/janka/backup/tablicy/$(date -u +%F)" ]; then
   echo "== первая копия таблиц"; sudo -u ubuntu /opt/janka/backup/kopija-tablic.sh | tail -1
@@ -83,6 +90,8 @@ fi
 if [ -z "$(sudo -u postgres psql -d janka -tAc "select 1 from pg_tables where tablename='importy'")" ] || [ "${IMPORT:-0}" = 1 ]; then
   echo "== импорт в базу"; sudo -u ubuntu /opt/janka/db/import.sh || echo "!! импорт: есть ошибки или расхождения (см. выше)"
 fi
+if [ -f /etc/janka/sa.json ]; then echo "== закрытые данные"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/backup/zakrytye-dannye.py || true; fi
+if [ "${VNE:-1}" = 1 ]; then echo "== копия вне Oracle"; sudo -u ubuntu /opt/janka/backup/kopija-vne-oracle.sh 2>&1 | tail -4 || echo "!! копия вне Oracle не отправлена (ключ ещё не добавлен?)"; fi
 
 # 6. Сводка
 echo "== версии"; psql --version; caddy version; echo "== диски"; df -h / | tail -1; free -h | sed -n 2p

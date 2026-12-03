@@ -28,5 +28,10 @@ jobs:
       - name: Копия папки server на сервер
         run: |
           tar czf - server | ssh -i ~/.ssh/key "ubuntu@${{ secrets.SERVER_HOST }}" 'rm -rf ~/janka-server && mkdir -p ~/janka-server && tar xzf - -C ~/janka-server --strip-components=1'
+      - name: Ключ робота Google
+        env:
+          SA: ${{ secrets.GOOGLE_SA_KEY }}
+        run: |
+          if [ -n "$SA" ]; then printf '%s' "$SA" | ssh -i ~/.ssh/key "ubuntu@${{ secrets.SERVER_HOST }}" 'umask 077; cat > ~/sa.json'; echo "ключ робота передан"; else echo "секрета GOOGLE_SA_KEY пока нет"; fi
       - name: Настройка
         run: ssh -i ~/.ssh/key "ubuntu@${{ secrets.SERVER_HOST }}" 'bash ~/janka-server/setup.sh'
