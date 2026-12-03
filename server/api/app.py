@@ -20,6 +20,8 @@ pool = ConnectionPool(DB, min_size=1, max_size=8, open=True)
 # наружу — только открытые таблицы сайта (список server/backup/tablicy.txt); таблица правок (почты людей) — никогда
 OPEN = {x.strip() for x in open('/opt/janka/backup/tablicy.txt') if x.strip()}
 import vladenija as VL
+import zapis as ZP
+import vhod as VH
 WHERE = re.compile(r"^\s*([A-Z]{1,2})\s*=\s*'((?:[^']|'')*)'\s*$")
 
 
@@ -75,9 +77,49 @@ async def vladenija(request):
     return JSONResponse(await run_in_threadpool(VL.get, DB), headers={'Cache-Control': 'no-store'})
 
 
+READ_OPEN = {'person', 'vesti', 'okrecs', 'rating', 'owners'}
+READ_AUTH = {'me', 'queue', 'appointInfo', 'admin'}
+
+
+def janka_do(d):
+    """действия Apps Script (пока только чтение) — тот же протокол: {action, token, …} → JSON"""
+    a = d.get('action') or 'edit'
+    if a == 'owners': return VL.get(DB)
+    Z = ZP.z(DB)
+    if a == 'person': return Z.person(d)
+    if a == 'vesti': return Z.vesti()
+    if a == 'okrecs': return Z.okrecs()
+    if a == 'rating': return Z.rating()
+    u = VH.check_user(d.get('token'))
+    if not u: return {'ok': False, 'err': 'auth'}
+    uid = u['localId']
+    if a == 'me': return Z.me(uid)
+    if a == 'queue': return Z.queue(uid)
+    if a == 'appointInfo': return Z.appoint_info(uid)
+    if a == 'admin':
+        if Z.rank(uid) != ZP.GK: return {'ok': False, 'err': 'forbidden'}
+        return Z.admin()
+    return {'ok': False, 'err': 'action', 'msg': 'на сервере пока только чтение'}
+
+
+async def janka(request):
+    try:
+        b = await request.body()
+        if len(b) > 200000: return JSONResponse({'ok': False, 'err': 'data'}, status_code=413)
+        d = json.loads(b or b'{}')
+        if not isinstance(d, dict): raise ValueError
+    except ValueError:
+        return JSONResponse({'ok': False, 'err': 'data'}, status_code=400)
+    try:
+        res = await run_in_threadpool(janka_do, d)
+    except Exception as e:
+        res = {'ok': False, 'err': 'server', 'msg': str(e)[:300]}
+    return JSONResponse(res, headers={'Cache-Control': 'no-store'})
+
+
 async def poisk_geo(request):
     return JSONResponse(await run_in_threadpool(PS.geo), headers={'Cache-Control': 'no-store'})
 
 
-app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove), Route('/api/poisk', poisk), Route('/api/poisk/geo', poisk_geo), Route('/api/vladenija', vladenija)],
-                middleware=[Middleware(CORSMiddleware, allow_origins=['https://jankaby.com', 'https://www.jankaby.com', 'https://artemray.github.io', 'http://localhost:8765'], allow_methods=['GET'])])
+app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove), Route('/api/poisk', poisk), Route('/api/poisk/geo', poisk_geo), Route('/api/vladenija', vladenija), Route('/api/janka', janka, methods=['POST'])],
+                middleware=[Middleware(CORSMiddleware, allow_origins=['https://jankaby.com', 'https://www.jankaby.com', 'https://artemray.github.io', 'http://localhost:8765'], allow_methods=['GET', 'POST'])])
