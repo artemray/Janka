@@ -3,7 +3,9 @@
 Источник — зеркало таблицы «Янка — правки посетителей» в базе (обновляется каждые 5 минут).
 Пока это только чтение: записывает по-прежнему Apps Script в таблицу.
 """
-import re, time
+import datetime as dt, re, time
+from zoneinfo import ZoneInfo
+TZ = ZoneInfo('America/Los_Angeles')   # часовой пояс таблицы правок (время в «Вестях» — тихоокеанское)
 import psycopg
 
 PRAVKI = '1gdwLJweHuFZLQPu2fTuSMMgudLiKE-3a5DtPTJK-h-g'
@@ -87,7 +89,10 @@ def build(db):
         for t in ls:
             o.setdefault(t, uid)
             if t[0] == 'p': kal.setdefault(t, []).append(uid)
-        since = S(r[3])[:10] if re.match(r'\d{4}-\d\d-\d\d', S(r[3])) else ''
+        since = ''
+        if re.match(r'\d{4}-\d\d-\d\d', S(r[3])):   # как Utilities.formatDate(дата, 'GMT', 'yyyy-MM-dd'): время таблицы → Гринвич
+            try: since = dt.datetime.fromisoformat(S(r[3])).replace(tzinfo=TZ).astimezone(dt.timezone.utc).strftime('%Y-%m-%d')
+            except ValueError: since = S(r[3])[:10]
         people[uid] = {'name': S(r[1])[:80], 'rank': st, 'sex': S(r[7]), 'lands': ls, 'accepted': acc.get(uid, 0), 'since': since}
     gk = next((S(r[0]) for r in L if norm_rank(r[5]) == GK), '')
     # правки названий и точек (placesMap)
@@ -108,11 +113,13 @@ def build(db):
             for k, name in PF.items():
                 if name == f: e[k] = v
     # места OSM на карте (osmList)
-    os_ = {t for t in o if re.fullmatch(r'o:\d+', t)}
+    os_ = {}   # порядок — как Object.keys в Apps Script: владения, «Места», «Воспоминания»
+    for t in o:
+        if re.fullmatch(r'o:\d+', t): os_[t] = 1
     for r in M or []:
-        if re.fullmatch(r'o:\d+', S(r[1])) and live(r): os_.add(S(r[1]))
+        if re.fullmatch(r'o:\d+', S(r[1])) and live(r): os_[S(r[1])] = 1
     for r in V or []:
-        if re.fullmatch(r'o:\d+', S(r[2])) and S(r[3]).strip() == 'подтверждено': os_.add(S(r[2]))
+        if re.fullmatch(r'o:\d+', S(r[2])) and S(r[3]).strip() == 'подтверждено': os_[S(r[2])] = 1
     # состав приходов (sostavMap)
     last = {}
     for r in SP or []:
@@ -138,7 +145,7 @@ def build(db):
             vol['add'][t] = w
             if vol['del'].get(t) == w: del vol['del'][t]
             if nm: vol['names'][t] = nm
-    return {'ok': True, 'owners': o, 'kal': kal, 'people': people, 'places': places, 'osm': sorted(os_), 'newp': by,
+    return {'ok': True, 'owners': o, 'kal': kal, 'people': people, 'places': places, 'osm': list(os_), 'newp': by,
             'gk': gk, 'sostav': sostav, 'volosti': vol, 'src': 'база'}
 
 

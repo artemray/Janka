@@ -22,8 +22,9 @@ def cmp(path, a, b):
             if k not in a: diffs.append(f'{path}.{k}: только в базе = {json.dumps(b[k], ensure_ascii=False)[:120]}')
             elif k not in b: diffs.append(f'{path}.{k}: только в Apps Script = {json.dumps(a[k], ensure_ascii=False)[:120]}')
             else: cmp(f'{path}.{k}', a[k], b[k])
-    elif isinstance(a, list) and isinstance(b, list) and path.endswith('.osm'):
-        if sorted(map(str, a)) != sorted(map(str, b)): diffs.append(f'{path}: {len(a)} ≠ {len(b)}')
+    elif isinstance(a, list) and isinstance(b, list) and path == 'osm':
+        if sorted(map(str, a)) != sorted(map(str, b)): diffs.append(f'{path}: состав разный ({len(a)} и {len(b)})')
+        elif a != b: diffs.append(f'{path}: тот же состав, другой порядок')
     elif isinstance(a, (int, float)) and isinstance(b, (int, float)):
         if abs(a - b) > 1e-6: diffs.append(f'{path}: Apps Script {a} ≠ база {b}')
     elif a != b:
