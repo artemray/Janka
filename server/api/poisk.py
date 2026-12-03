@@ -9,7 +9,9 @@ from bisect import bisect_left
 from rapidfuzz.distance import Levenshtein
 
 REPO = '/srv/janka/repo'
-IDX = f'{REPO}/data/poisk/idx.json'
+IDX_DB = '/srv/janka/poisk/idx.json'   # из базы (server/poisk/stroit.py) — главный
+IDX_REPO = f'{REPO}/data/poisk/idx.json'   # из репозитория — запасной
+IDX = IDX_DB if os.path.exists(IDX_DB) else IDX_REPO
 CYR = {'а': 'a', 'б': 'b', 'в': 'v', 'г': 'h', 'ґ': 'g', 'д': 'd', 'е': 'e', 'ё': 'e', 'ж': 'zh', 'з': 'z', 'и': 'i', 'й': 'i', 'і': 'i', 'к': 'k', 'л': 'l', 'м': 'm', 'н': 'n', 'о': 'o', 'п': 'p', 'р': 'r', 'с': 's', 'т': 't', 'у': 'u', 'ў': 'u', 'ф': 'f', 'х': 'ch', 'ц': 'c', 'ч': 'ch', 'ш': 'sh', 'щ': 'shch', 'ъ': '', 'ы': 'i', 'ь': '', 'э': 'e', 'ю': 'iu', 'я': 'ia', 'ѣ': 'e'}
 CYR_RE = re.compile('[а-яёіўґѣ]')
 COMB = re.compile('[̀-ͯ]')
@@ -43,6 +45,8 @@ class Index:
         self.mtime = None; self.lock = threading.Lock(); self.load()
 
     def fresh(self):
+        global IDX
+        if IDX != IDX_DB and os.path.exists(IDX_DB): IDX = IDX_DB; self.mtime = None
         try:
             if os.path.getmtime(IDX) != self.mtime:
                 with self.lock:
@@ -52,7 +56,7 @@ class Index:
 
     def load(self):
         mt = os.path.getmtime(IDX)
-        X = json.load(open(IDX, encoding='utf-8'))
+        X = json.load(open(IDX, encoding='utf-8')); X['_src'] = 'база' if IDX == IDX_DB else 'репозиторий'
         places = json.load(open(f'{REPO}/data/places.json', encoding='utf-8'))
         try: vills = json.load(open(f'{REPO}/data/villages.json', encoding='utf-8'))
         except Exception: vills = []
@@ -142,7 +146,7 @@ class Index:
         sl = hits[page * per: page * per + per]
         K, P = self.X['K'], self.X['P']
         rows = [[gi, K[r[0]], P[r[2]], r[1], r[3], r[4], r[5], r[6], r[7], r[8], r[11] if len(r) > 11 else '', r[13] if len(r) > 13 else ''] for gi, r in ((gi, self.R[i]) for gi, i in sl)]   # [группа, ключ, место, тип, дата, сверено, a, b, c, лист, e, ID]
-        return {'cnt': cnt, 'total': total, 'page': page, 'per': per, 'rows': rows, 'built': self.X.get('built')}
+        return {'cnt': cnt, 'total': total, 'page': page, 'per': per, 'rows': rows, 'built': self.X.get('built'), 'src': self.X.get('_src')}
 
 
 IDXOBJ = None

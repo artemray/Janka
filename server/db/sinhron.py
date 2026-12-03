@@ -47,3 +47,8 @@ for sid in ids:
 json.dump({'mod': mod, 'proverka': dt.datetime.now(dt.timezone.utc).isoformat(), 'izmeneno': changed[-20:], 'oshibki': err[:20]}, open(ST + '.tmp', 'w'), ensure_ascii=False)
 os.replace(ST + '.tmp', ST)
 if changed or err: print(json.dumps({'izmeneno': changed, 'oshibki': err}, ensure_ascii=False))
+
+# в базе что-то изменилось — пересобрать указатель поиска (по правилам сайта, из базы)
+if changed or not os.path.exists('/srv/janka/poisk/idx.json'):
+    r = subprocess.run(['/opt/janka/venv/bin/python', '/opt/janka/poisk/stroit.py'], capture_output=True, text=True, timeout=1800)
+    print((r.stdout + r.stderr).strip()[-500:])

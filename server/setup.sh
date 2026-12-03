@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 — поиск на сервере.
+# Перезапуск: 03.12.2026 — указатель поиска из базы.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
@@ -65,7 +65,7 @@ U
 # 5б. Импорт в базу: Python-окружение, копия репозитория сайта, права на пароль базы
 sudo chown root:ubuntu /etc/janka/db.env && sudo chmod 640 /etc/janka/db.env
 [ -d /opt/janka/venv ] || sudo python3 -m venv /opt/janka/venv
-sudo /opt/janka/venv/bin/pip install -q --upgrade openpyxl "psycopg[binary]" google-auth requests starlette "uvicorn[standard]" psycopg_pool rapidfuzz
+sudo /opt/janka/venv/bin/pip install -q --upgrade openpyxl "psycopg[binary]" google-auth requests starlette "uvicorn[standard]" psycopg_pool rapidfuzz playwright
 sudo rm -rf /opt/janka/db && sudo cp -r "$(dirname "$0")/db" /opt/janka/db
 sudo tee /opt/janka/db/import.sh >/dev/null <<'U'
 #!/usr/bin/env bash
@@ -84,6 +84,10 @@ echo "== ключ для janka-kopii (Deploy key, с правом записи):
 
 # 5г. API (листы из базы в виде gviz) и синхронизация изменённых таблиц каждые 5 минут
 sudo rm -rf /opt/janka/api && sudo cp -r "$(dirname "$0")/api" /opt/janka/api
+sudo rm -rf /opt/janka/poisk && sudo cp -r "$(dirname "$0")/poisk" /opt/janka/poisk && sudo mkdir -p /srv/janka/poisk && sudo chown ubuntu:ubuntu /srv/janka/poisk
+# Chromium для сборки указателя поиска (ARM64); зависимости — системные пакеты
+sudo /opt/janka/venv/bin/playwright install-deps chromium >/dev/null 2>&1 || true
+sudo -u ubuntu /opt/janka/venv/bin/playwright install chromium >/dev/null 2>&1 || echo "!! chromium не установился"
 sudo tee /etc/systemd/system/janka-api.service >/dev/null <<'U'
 [Unit]
 Description=Янка: API
@@ -103,6 +107,7 @@ Type=oneshot
 User=ubuntu
 WorkingDirectory=/opt/janka/db
 ExecStart=/opt/janka/venv/bin/python /opt/janka/db/sinhron.py
+TimeoutStartSec=40min
 U
 sudo tee /etc/systemd/system/janka-sinhron.timer >/dev/null <<'U'
 [Unit]
