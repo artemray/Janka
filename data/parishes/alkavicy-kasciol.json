@@ -1,0 +1,66 @@
+{
+ "id": "alkavicy-kasciol",
+ "name": {
+  "ru": "Ольковичи",
+  "be": "Альковічы",
+  "en": "Alkavičy"
+ },
+ "church": {
+  "ru": "Римско-католический костёл · Вилейский уезд",
+  "be": "Рыма-каталіцкі касцёл · Вілейскі павет",
+  "en": "Roman Catholic church · Vilejka district"
+ },
+ "rite": "latin",
+ "panorama": "img/alkavicy-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в местечке Ольковичи Вилейского уезда Виленской губернии (почта Крайск). Индекс — списки бракосочетавшихся, поданные настоятелем в Виленскую духовную консисторию («Ne temere», 1908–1918); в деле LVIA, ф. 694, оп. 5, д. 3215 лежат рапорты нескольких приходов Вилейского уезда. Индекс составлен вручную, записи — в написании источника; «(?)» — неуверенное прочтение. Места жительства в списках нет: в «откуда» указано, в каком костёле крещён каждый из супругов. Лист — рапорты настоятеля 1912–1913 годов о крещённых в Ольковичах и вступивших в брак в 1908–1913 годах: браки заключены в Ольковичах и в других костёлах (колонка «Место брака»); о супруге из другого прихода обычно только имя.",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Альковічы Вілейскага павета Віленскай губерні (пошта Крайск). Індэкс — спісы шлюбаў, пададзеныя настаяцелем у Віленскую духоўную кансісторыю («Ne temere», 1908–1918); у справе LVIA, ф. 694, воп. 5, спр. 3215 ляжаць рапарты некалькіх парафій Вілейскага павета. Індэкс складзены ўручную, запісы — у напісанні крыніцы; «(?)» — няпэўнае прачытанне. Месца жыхарства ў спісах няма: у «адкуль» названа, у якім касцёле хрышчаны кожны з маладых. Спіс — рапарты настаяцеля 1912–1913 гадоў пра хрышчаных у Альковічах, што ўступілі ў шлюб у 1908–1913 гадах: шлюбы заключаны ў Альковічах і ў іншых касцёлах (калонка «Месца шлюбу»); пра суджанага з іншай парафіі звычайна толькі імя.",
+  "en": "A Roman Catholic parish in the small town of Alkavičy, Vilejka district, Vilna province (post office Krajsk). The index covers lists of persons married, submitted by the parish priest to the Vilna spiritual consistory (“Ne temere”, 1908–1918); file LVIA, f. 694, inv. 5, no. 3215 holds reports from several parishes of Vilejka district. The index was made by hand; entries keep the spelling of the source; “(?)” marks an uncertain reading. The lists give no residence: “from” shows the church where each spouse was baptised. The list comes from the priest’s reports of 1912–1913 on persons baptised at Alkavičy who married in 1908–1913: weddings took place at Alkavičy and in other churches (column “Place of marriage”); for a spouse from another parish usually only the first name is given."
+ },
+ "chartNote": {
+  "ru": "списки браков 1908–1913",
+  "be": "спісы шлюбаў 1908–1913",
+  "en": "lists of marriages 1908–1913"
+ },
+ "records": {
+  "braki": "data/parishes/alkavicy-kasciol/braki.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/alkavicy-kasciol-1908-1913-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/alkavicy-kasciol-1908-1913.xlsx"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/alkavicy-kasciol/braki.csv"
+  }
+ ],
+ "finds": [],
+ "sources": [
+  {
+   "code": "LVIA, ф. 694, оп. 5, д. 3215",
+   "years": "1908–1913",
+   "records": "браки 39",
+   "link": ""
+  }
+ ],
+ "alt": "Ольковичи Альковічы Alkavičy Olkowicze Olkovichi Ольковичский костёл касцёл kościół Крайск Вилейский браки",
+ "senders": [
+  {
+   "name": "Katsiaryna Harbatava",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "списки браков 1908–1913",
+    "be": "спісы шлюбаў 1908–1913",
+    "en": "lists of marriages, 1908–1913"
+   },
+   "uid": "EoVegS8UxwOo7y6FgxAr4UqPqYY2"
+  }
+ ]
+}

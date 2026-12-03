@@ -1,0 +1,66 @@
+{
+ "id": "budslau-kasciol",
+ "name": {
+  "ru": "Будслав",
+  "be": "Будслаў",
+  "en": "Budsłaŭ"
+ },
+ "church": {
+  "ru": "Римско-католический костёл · Вилейский уезд",
+  "be": "Рыма-каталіцкі касцёл · Вілейскі павет",
+  "en": "Roman Catholic church · Vilejka district"
+ },
+ "rite": "latin",
+ "panorama": "img/budslau-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в местечке Будслав Вилейского уезда Виленской губернии (ныне Мядельский район). Индекс — списки бракосочетавшихся, поданные настоятелем в Виленскую духовную консисторию («Ne temere», 1908–1918); в деле LVIA, ф. 694, оп. 5, д. 3215 лежат рапорты нескольких приходов Вилейского уезда. Индекс составлен вручную, записи — в написании источника; «(?)» — неуверенное прочтение. Места жительства в списках нет: в «откуда» указано, в каком костёле крещён каждый из супругов. Браки 1912–1918 годов (рапорты 1913, 1914 и 1918 годов).",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Будслаў Вілейскага павета Віленскай губерні (цяпер Мядзельскі раён). Індэкс — спісы шлюбаў, пададзеныя настаяцелем у Віленскую духоўную кансісторыю («Ne temere», 1908–1918); у справе LVIA, ф. 694, воп. 5, спр. 3215 ляжаць рапарты некалькіх парафій Вілейскага павета. Індэкс складзены ўручную, запісы — у напісанні крыніцы; «(?)» — няпэўнае прачытанне. Месца жыхарства ў спісах няма: у «адкуль» названа, у якім касцёле хрышчаны кожны з маладых. Шлюбы 1912–1918 гадоў (рапарты 1913, 1914 і 1918 гадоў).",
+  "en": "A Roman Catholic parish in the small town of Budsłaŭ, Vilejka district, Vilna province (today Miadzieĺ district). The index covers lists of persons married, submitted by the parish priest to the Vilna spiritual consistory (“Ne temere”, 1908–1918); file LVIA, f. 694, inv. 5, no. 3215 holds reports from several parishes of Vilejka district. The index was made by hand; entries keep the spelling of the source; “(?)” marks an uncertain reading. The lists give no residence: “from” shows the church where each spouse was baptised. Marriages of 1912–1918 (reports of 1913, 1914 and 1918)."
+ },
+ "chartNote": {
+  "ru": "списки браков 1912–1918",
+  "be": "спісы шлюбаў 1912–1918",
+  "en": "lists of marriages 1912–1918"
+ },
+ "records": {
+  "braki": "data/parishes/budslau-kasciol/braki.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/budslau-kasciol-1912-1918-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/budslau-kasciol-1912-1918.xlsx"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/budslau-kasciol/braki.csv"
+  }
+ ],
+ "finds": [],
+ "sources": [
+  {
+   "code": "LVIA, ф. 694, оп. 5, д. 3215",
+   "years": "1912–1918",
+   "records": "браки 133",
+   "link": ""
+  }
+ ],
+ "alt": "Будслав Будслаў Budsłaŭ Budslau Budslav Будславский костёл касцёл kościół Budsław браки",
+ "senders": [
+  {
+   "name": "Katsiaryna Harbatava",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "списки браков 1912–1918",
+    "be": "спісы шлюбаў 1912–1918",
+    "en": "lists of marriages, 1912–1918"
+   },
+   "uid": "EoVegS8UxwOo7y6FgxAr4UqPqYY2"
+  }
+ ]
+}

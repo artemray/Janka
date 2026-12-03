@@ -1,0 +1,66 @@
+{
+ "id": "pliaban-kasciol",
+ "name": {
+  "ru": "Плебань",
+  "be": "Плябань",
+  "en": "Pliabań"
+ },
+ "church": {
+  "ru": "Красносельский костёл · Вилейский уезд",
+  "be": "Краснасельскі касцёл · Вілейскі павет",
+  "en": "Krasnaje church · Vilejka district"
+ },
+ "rite": "latin",
+ "panorama": "img/pliaban-kasciol-panorama.webp",
+ "description": {
+  "ru": "Красносельский римско-католический костёл стоял в деревне Плебань, рядом с Красным (Вилейский уезд Виленской губернии; ныне Молодечненский район). Индекс — списки бракосочетавшихся, поданные настоятелем в Виленскую духовную консисторию («Ne temere», 1908–1918); в деле LVIA, ф. 694, оп. 5, д. 3215 лежат рапорты нескольких приходов Вилейского уезда. Индекс составлен вручную, записи — в написании источника; «(?)» — неуверенное прочтение. Места жительства в списках нет: в «откуда» указано, в каком костёле крещён каждый из супругов. Браки в Красном 1912–1913 годов (рапорт настоятеля 1913 года).",
+  "be": "Краснасельскі рыма-каталіцкі касцёл стаяў у вёсцы Плябань, непадалёк ад Краснага (Вілейскі павет Віленскай губерні; цяпер Маладзечанскі раён). Індэкс — спісы шлюбаў, пададзеныя настаяцелем у Віленскую духоўную кансісторыю («Ne temere», 1908–1918); у справе LVIA, ф. 694, воп. 5, спр. 3215 ляжаць рапарты некалькіх парафій Вілейскага павета. Індэкс складзены ўручную, запісы — у напісанні крыніцы; «(?)» — няпэўнае прачытанне. Месца жыхарства ў спісах няма: у «адкуль» названа, у якім касцёле хрышчаны кожны з маладых. Шлюбы ў Краснасельскім касцёле 1912–1913 гадоў (рапарт настаяцеля 1913 года).",
+  "en": "The Roman Catholic church of Krasnaje stood in the village of Pliabań, near Krasnaje (Vilejka district, Vilna province; today Maladziečna district). The index covers lists of persons married, submitted by the parish priest to the Vilna spiritual consistory (“Ne temere”, 1908–1918); file LVIA, f. 694, inv. 5, no. 3215 holds reports from several parishes of Vilejka district. The index was made by hand; entries keep the spelling of the source; “(?)” marks an uncertain reading. The lists give no residence: “from” shows the church where each spouse was baptised. Marriages at Krasnaje, 1912–1913 (the priest’s report of 1913)."
+ },
+ "chartNote": {
+  "ru": "списки браков 1912–1913",
+  "be": "спісы шлюбаў 1912–1913",
+  "en": "lists of marriages 1912–1913"
+ },
+ "records": {
+  "braki": "data/parishes/pliaban-kasciol/braki.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/pliaban-kasciol-1912-1913-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/pliaban-kasciol-1912-1913.xlsx"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/pliaban-kasciol/braki.csv"
+  }
+ ],
+ "finds": [],
+ "sources": [
+  {
+   "code": "LVIA, ф. 694, оп. 5, д. 3215",
+   "years": "1912–1913",
+   "records": "браки 9",
+   "link": ""
+  }
+ ],
+ "alt": "Плебань Плябань Pliabań Pliaban Красное Краснае Krasnaje Красносельский Краснасельскі костёл касцёл kościół Вилейский браки",
+ "senders": [
+  {
+   "name": "Katsiaryna Harbatava",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "списки браков 1912–1913",
+    "be": "спісы шлюбаў 1912–1913",
+    "en": "lists of marriages, 1912–1913"
+   },
+   "uid": "EoVegS8UxwOo7y6FgxAr4UqPqYY2"
+  }
+ ]
+}

@@ -2473,5 +2473,105 @@
   "icon": "img/pabalava-icon.webp",
   "page": true,
   "alt": "Поболово Побалава Pobalava Pobolowo Бобруйский"
+ },
+ {
+  "id": "budslau-kasciol",
+  "name": {
+   "ru": "Будслав",
+   "be": "Будслаў",
+   "en": "Budsłaŭ"
+  },
+  "church": {
+   "ru": "Римско-католический костёл · Вилейский уезд",
+   "be": "Рыма-каталіцкі касцёл · Вілейскі павет",
+   "en": "Roman Catholic church · Vilejka district"
+  },
+  "rite": "latin",
+  "lat": 54.7962,
+  "lng": 27.4154,
+  "coverage": 1,
+  "years": "1912–1918",
+  "stats": {
+   "m": 133
+  },
+  "icon": "img/budslau-kasciol-icon.webp",
+  "page": true,
+  "alt": "Будслав Будслаў Budsłaŭ Budslau Budslav Будславский костёл касцёл kościół Budsław браки",
+  "selective": true
+ },
+ {
+  "id": "kryvicy-kasciol",
+  "name": {
+   "ru": "Кривичи",
+   "be": "Крывічы",
+   "en": "Kryvičy"
+  },
+  "church": {
+   "ru": "Римско-католический костёл · Вилейский уезд",
+   "be": "Рыма-каталіцкі касцёл · Вілейскі павет",
+   "en": "Roman Catholic church · Vilejka district"
+  },
+  "rite": "latin",
+  "lat": 54.7142,
+  "lng": 27.2896,
+  "coverage": 1,
+  "years": "1909–1913",
+  "stats": {
+   "m": 72
+  },
+  "icon": "img/kryvicy-kasciol-icon.webp",
+  "page": true,
+  "alt": "Кривичи Крывічы Kryvičy Kryvichi Krewo Krzywicze Кривичский костёл касцёл kościół Кривичи Вилейский браки",
+  "selective": true
+ },
+ {
+  "id": "alkavicy-kasciol",
+  "name": {
+   "ru": "Ольковичи",
+   "be": "Альковічы",
+   "en": "Alkavičy"
+  },
+  "church": {
+   "ru": "Римско-католический костёл · Вилейский уезд",
+   "be": "Рыма-каталіцкі касцёл · Вілейскі павет",
+   "en": "Roman Catholic church · Vilejka district"
+  },
+  "rite": "latin",
+  "lat": 54.493,
+  "lng": 27.4298,
+  "coverage": 1,
+  "years": "1908–1913",
+  "stats": {
+   "m": 39
+  },
+  "icon": "img/alkavicy-kasciol-icon.webp",
+  "page": true,
+  "alt": "Ольковичи Альковічы Alkavičy Olkowicze Olkovichi Ольковичский костёл касцёл kościół Крайск Вилейский браки",
+  "selective": true
+ },
+ {
+  "id": "pliaban-kasciol",
+  "name": {
+   "ru": "Плебань",
+   "be": "Плябань",
+   "en": "Pliabań"
+  },
+  "church": {
+   "ru": "Красносельский костёл · Вилейский уезд",
+   "be": "Краснасельскі касцёл · Вілейскі павет",
+   "en": "Krasnaje church · Vilejka district"
+  },
+  "rite": "latin",
+  "lat": 54.226286,
+  "lng": 27.096761,
+  "coverage": 1,
+  "years": "1912–1913",
+  "stats": {
+   "m": 9
+  },
+  "icon": "img/pliaban-kasciol-icon.webp",
+  "page": true,
+  "alt": "Плебань Плябань Pliabań Pliaban Красное Краснае Krasnaje Красносельский Краснасельскі костёл касцёл kościół Вилейский браки",
+  "selective": true
  }
 ]
