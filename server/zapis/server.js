@@ -30,4 +30,8 @@ http.createServer((rq, rs) => {
     rs.writeHead(200, Object.assign({ 'Content-Type': 'application/json; charset=utf-8' }, h));
     rs.end(text);
   });
-}).listen(PORT, '127.0.0.1', () => console.log(`запись «Янки»: 127.0.0.1:${PORT}, режим ${G.CFG.proba ? 'проба' : 'работа'}`));
+}).listen(PORT, '127.0.0.1', () => {
+  console.log(`запись «Янки»: 127.0.0.1:${PORT}, режим ${G.CFG.proba ? 'проба' : 'работа'}`);
+  /* прогрев после запуска: листы в память, рейтинг и владельцы — в кэш (первые посетители не ждут) */
+  setTimeout(() => { ['owners', 'rating', 'vesti', 'okrecs'].forEach((a) => { try { G.run(JSON.stringify({ action: a })); } catch (e) {} }); }, 100);
+});

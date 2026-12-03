@@ -170,8 +170,17 @@ function addRow(url, sheetName, pairs, held, tplId) {   /* tplId — ID сосе
 /* сословие — из листа «Люди» (колонка F); старые «князь», «составитель», «доверенный» тоже понимаются; иначе крестьянин */
 const GK = 'великий князь';
 function normRank(v) { v = String(v || '').trim(); return v === GK || v === 'князь' || v === 'составитель' ? GK : v === 'староста' ? 'староста' : v === 'державца' ? 'державца' : v === 'шляхтич' || v === 'доверенный' ? 'шляхтич' : 'крестьянин'; }
+/* первая строка «Людей» с этим UID; в пределах запроса (MEMO) — по указателю: рейтинг спрашивает сословие и владения
+   каждого из ~6 000 человек, поиск перебором стоил секунды (03.12.2026). Тот же результат, что find() */
+function peopleRow(uid) {
+  if (MEMO && MEMO['Люди']) {
+    if (!MEMO.__pidx || MEMO.__pidxOf !== MEMO['Люди']) { const m = Object.create(null); MEMO['Люди'].forEach((x) => { const k = String(x[0]); if (!(k in m)) m[k] = x; }); MEMO.__pidx = m; MEMO.__pidxOf = MEMO['Люди']; }
+    return MEMO.__pidx[uid];
+  }
+  return rows('Люди').find((x) => String(x[0]) === uid);
+}
 function rank(uid) {
-  if (MEMO && MEMO['Люди']) { const r = MEMO['Люди'].find((x) => String(x[0]) === uid); return normRank(r ? r[5] : ''); }   /* лист уже прочитан — без обращения к кэшу (рейтинг, 01.12.2026) */
+  if (MEMO && MEMO['Люди']) { const r = peopleRow(uid); return normRank(r ? r[5] : ''); }   /* лист уже прочитан — без обращения к кэшу (рейтинг, 01.12.2026) */
   const c = CacheService.getScriptCache(), hit = c.get('r_' + uid); if (hit !== null) return hit;
   const r = rows('Люди').find((x) => String(x[0]) === uid);
   const out_ = normRank(r ? r[5] : '');
@@ -202,7 +211,7 @@ const HOLDERS = ['шляхтич', 'державца', 'староста'];
 function covers(uid, r, my, target) { target = toV(target); return !!target && (my.indexOf(target) >= 0 || (r === 'староста' && my.indexOf(uezdOf(target)) >= 0)
   || ((r === 'державца' || r === 'староста') && my.indexOf(volostOf(target)) >= 0)); }
 /* владения: колонка G листа «Люди» — «p:<приход>, v:<место>, o:<узел OSM>» через запятую; у места один дедич, у храма может быть несколько калятаров */
-function lands(uid) { const r = rows('Люди').find((x) => String(x[0]) === uid); return r ? String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean) : []; }
+function lands(uid) { const r = peopleRow(uid); return r ? String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean) : []; }
 function pageTarget(page) { const m = /[?&]([pv])=([a-z0-9-]+)/.exec(String(page || '')); return m ? m[1] + ':' + m[2] : ''; }
 /* править сразу: великий князь — везде; староста — в своём уезде (и где он дедич); шляхтич — там, где он дедич */
 function canApply(uid, target) { const r = rank(uid); return r === GK || (HOLDERS.indexOf(r) >= 0 && covers(uid, r, lands(uid), target)); }
@@ -338,9 +347,10 @@ function rating() {
   const ed = {}, uniq = {};
   editGroups().forEach((g) => { const uid = g.uid, r = g.r; if (!people[uid] || g.st !== 'внесено') return;
     ed[uid] = (ed[uid] || 0) + 1; (uniq[uid] = uniq[uid] || {})[[r[5], r[4], r[3]].join('|')] = 1; });
-  /* новые записи — строки внесённых документов, которые человек прислал (сайт считает tools/vnesli.py → data/vnesli.json) */
-  let vn = {};
-  try { const r = UrlFetchApp.fetch('https://jankaby.com/data/vnesli.json', { muteHttpExceptions: true }); if (r.getResponseCode() === 200) vn = JSON.parse(r.getContentText()) || {}; } catch (e) {}
+  /* новые записи — сумма колонки «Строк» по присланным документам человека (лист «Операции») */
+  /* «Больше всего новых записей» — колонка H «Строк» листа «Операции» (строки присланных документов; 03.12.2026: файла data/vnesli.json
+     сайт не собирает — пункт пропадал) */
+  const vn = {}; rows('Операции').forEach((o) => { const n = parseInt(o[7], 10) || 0; if (n > 0 && o[1]) vn[String(o[1])] = (vn[String(o[1])] || 0) + n; });
   const best = (score) => { let top = '', v = 0; Object.keys(people).forEach((uid) => { const x = score(uid); if (x > v) { v = x; top = uid; } }); return top ? Object.assign({ uid: top }, people[top]) : null; };
   const res = { ok: true,
     edits: best((uid) => ed[uid] || 0),
