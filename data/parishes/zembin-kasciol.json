@@ -1,0 +1,66 @@
+{
+ "id": "zembin-kasciol",
+ "name": {
+  "ru": "Зембин",
+  "be": "Зембін",
+  "en": "Zembin"
+ },
+ "church": {
+  "ru": "Зембинский костёл · Борисовский уезд",
+  "be": "Зембінскі касцёл · Барысаўскі павет",
+  "en": "Catholic church of Zembin · Barysaŭ district"
+ },
+ "rite": "latin",
+ "panorama": "img/zembin-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический костёл в местечке Зембин Борисовского уезда. В индексе — частичная выборка браков 1800–1804 годов (НИАБ, ф. 937, оп. 4, д. 36): жених, невеста и откуда они. Индекс набран вручную; записи даны как в источнике.",
+  "be": "Рымска-каталіцкі касцёл у мястэчку Зембін Барысаўскага павета. У індэксе — частковая выбарка шлюбаў 1800–1804 гадоў (НГАБ, ф. 937, воп. 4, спр. 36): жаніх, нявеста і адкуль яны. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+  "en": "Roman Catholic church in the small town of Zembin, Barysaŭ district. The index is a partial selection of marriages of 1800–1804 (NHAB, fond 937, inventory 4, file 36): groom, bride and where they came from. Indexed by hand; records are given as in the source."
+ },
+ "chartNote": {
+  "ru": "выборочно",
+  "be": "выбарачна",
+  "en": "selected entries"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 937, оп. 4, д. 36",
+   "years": "1800–1804",
+   "records": "браки 51",
+   "link": ""
+  }
+ ],
+ "alt": "Зембин Зембін Zembin Ziembin Борисовский",
+ "senders": [
+  {
+   "name": "Николай Телюк",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1800–1804",
+    "be": "метрычныя кнігі 1800–1804",
+    "en": "metric books, 1800–1804"
+   },
+   "uid": "mXRJMeBtWibeTXcmKpuqs48apbK2"
+  }
+ ],
+ "records": {
+  "braki": "data/parishes/zembin-kasciol/braki.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/zembin-kasciol-1800-1804-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/zembin-kasciol-1800-1804.xlsx"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/zembin-kasciol/braki.csv"
+  }
+ ]
+}

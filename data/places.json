@@ -2573,5 +2573,29 @@
   "page": true,
   "alt": "Плебань Плябань Pliabań Pliaban Красное Краснае Krasnaje Красносельский Краснасельскі костёл касцёл kościół Вилейский браки",
   "selective": true
+ },
+ {
+  "id": "zembin-kasciol",
+  "name": {
+   "ru": "Зембин",
+   "be": "Зембін",
+   "en": "Zembin"
+  },
+  "church": {
+   "ru": "Зембинский костёл, римско-католический",
+   "be": "Зембінскі касцёл, рымска-каталіцкі",
+   "en": "Roman Catholic church of Zembin"
+  },
+  "rite": "latin",
+  "lat": 54.358334,
+  "lng": 28.21706,
+  "coverage": 1,
+  "years": "1800–1804",
+  "stats": {
+   "m": 51
+  },
+  "icon": "img/zembin-kasciol-icon.webp",
+  "page": true,
+  "alt": "Зембин Зембін Zembin Ziembin Борисовский"
  }
 ]
