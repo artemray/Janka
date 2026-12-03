@@ -1,42 +1,22 @@
 #!/usr/bin/env python3
-"""Разовая отладка сверки: скарбовая книга (hist) людей из аргументов — Google и сервер рядом, плюс их строки «Операций» и «Доступа» в зеркале.
-Без почт и без чужих данных в выводе: только даты, суммы и первые слова «за что»."""
-import json, re, subprocess, sys, urllib.request
-from google.oauth2 import service_account
-from google.auth.transport.requests import Request
-
-cfg = open('/srv/janka/repo/assets/js/firebase-config.js', encoding='utf-8').read()
-GAS = re.search(r"JANKA_EDITS\s*=\s*'([^']+)'", cfg).group(1)
+"""Разовая отладка репетиции: куда ушли правки (живая таблица или проба) и журнал сервера записи. Без почт и сумм."""
+import subprocess
 LIVE = open('/etc/janka/db.env').read().split('=', 1)[1].strip()
-uids = sys.argv[1:]
 PROBA = LIVE.rsplit('/', 1)[0] + '/janka_proba'
-if uids[:1] == ['knjaz']:   # великий князь — UID берём из «Людей», в репозиторий не пишем
-    uids = subprocess.run(['psql', LIVE, '-XAt', '-c', "SELECT dannye->>'UID' FROM stroki WHERE istochnik='1gdwLJweHuFZLQPu2fTuSMMgudLiKE-3a5DtPTJK-h-g' AND list='Люди' AND removed_at IS NULL AND trim(dannye->>'Сословие') IN ('великий князь','князь','составитель') LIMIT 1"], capture_output=True, text=True).stdout.split()
-    print('== журнал пробы за 2 часа (действие, статус, что записано, ответ)')
-    print(subprocess.run(['psql', PROBA, '-XAt', '-F', ' | ', '-c', "SELECT id, to_char(t AT TIME ZONE 'Europe/Belgrade','HH24:MI'), action, CASE WHEN uid = ANY(ARRAY[" + ','.join("'" + u + "'" for u in uids) + "]) THEN 'князь' WHEN uid LIKE 'proba%' THEN 'проба' WHEN uid='' THEN '—' ELSE left(uid,4) END, status, ms, (SELECT string_agg(x->>'list' || ' +' || (x->>'add') || ' ~' || (x->>'upd'), ', ') FROM jsonb_array_elements(izmeneno) x), otvet->>'ok', otvet->>'err', left(zhurnal, 150) FROM zapis_zhurnal WHERE t > now() - interval '2 hours' AND coalesce(uid,'') NOT LIKE 'proba%' ORDER BY id"], capture_output=True, text=True).stdout)
-cr = service_account.IDTokenCredentials.from_service_account_file('/etc/janka/sa.json', target_audience='janka-sverka'); cr.refresh(Request())
+P = "'1gdwLJweHuFZLQPu2fTuSMMgudLiKE-3a5DtPTJK-h-g'"
 
 
-def post(url, p):
-    rq = urllib.request.Request(url, data=json.dumps(p).encode(), headers={'Content-Type': 'text/plain;charset=utf-8'})
-    return json.loads(urllib.request.urlopen(rq, timeout=300).read())
+def q(db, sql):
+    r = subprocess.run(['psql', db, '-XAt', '-F', ' | ', '-c', sql], capture_output=True, text=True)
+    return (r.stdout + r.stderr).strip()
 
 
-p = {'action': 'sverka', 'idToken': cr.token, 'what': 'me', 'uids': uids}
-
-g, n = post(GAS, p).get('res', {}), post('http://127.0.0.1:8200/', p).get('res', {})
-for u in uids:
-    print('==', u[:4])
-    a0, b0 = g.get(u) or {}, n.get(u) or {}
-    for k in sorted(set(a0) | set(b0)):
-        if k != 'hist' and a0.get(k) != b0.get(k): print(f'  {k}: Google {json.dumps(a0.get(k), ensure_ascii=False)[:150]} | сервер {json.dumps(b0.get(k), ensure_ascii=False)[:150]}')
-    hg, hn = (g.get(u) or {}).get('hist', []), (n.get(u) or {}).get('hist', [])
-    for i in range(max(len(hg), len(hn))):
-        a = hg[i] if i < len(hg) else {}; b = hn[i] if i < len(hn) else {}
-        f = lambda h: f"{h.get('date', '')} {h.get('coins', '')} {str(h.get('why', ''))[:28]}"
-        print(f"  {i:2} G: {f(a):48} | S: {f(b)}{'' if a == b else '   ≠'}")
-    for lst, col in [('Операции', 'Дата'), ('Доступ', 'Дата')]:
-        sql = f"""SELECT nomer, dannye->>'{col}', dannye->>'Гроши', left(coalesce(dannye->>'За что', dannye->>'Что', ''), 28) FROM stroki
-                 WHERE istochnik='1gdwLJweHuFZLQPu2fTuSMMgudLiKE-3a5DtPTJK-h-g' AND list='{lst}' AND removed_at IS NULL AND dannye->>'UID' = '{u}' ORDER BY nomer"""
-        out = subprocess.run(['psql', LIVE, '-XAt', '-F', ' | ', '-c', sql], capture_output=True, text=True).stdout.strip()
-        if out: print(f'  зеркало «{lst}»:'); print('   ', out.replace('\n', '\n    '))
+for nm, db in [('живая база (зеркало Google)', LIVE), ('проба (сервер записи)', PROBA)]:
+    print(f'== {nm}: правки с VIC-K-0046 / KJK-S-0101 / PGS-K-0149')
+    print(q(db, f"SELECT nomer, dannye->>'Статус', dannye->>'Запись', dannye->>'Поле', left(dannye->>'Пометка', 50), dannye->>'Дата' FROM stroki WHERE istochnik={P} AND list='Правки' AND removed_at IS NULL AND dannye->>'Запись' IN ('VIC-K-0046','KJK-S-0101','PGS-K-0149') ORDER BY nomer"))
+print('== журнал сервера записи (проба), за 3 часа, кроме выдуманных людей')
+print(q(PROBA, "SELECT id, to_char(t AT TIME ZONE 'Europe/Belgrade','HH24:MI'), action, left(coalesce(uid,''),4), status, ms, (SELECT string_agg(x->>'list' || ' +' || (x->>'add') || ' ~' || (x->>'upd'), ', ') FROM jsonb_array_elements(izmeneno) x), otvet->>'ok', otvet->>'err' FROM zapis_zhurnal WHERE t > now() - interval '3 hours' AND coalesce(uid,'') NOT LIKE 'proba%' ORDER BY id DESC LIMIT 60"))
+print('== письма и воспоминания в базе пробы, изменённые за 3 часа (кто — не выдуманный)')
+print(q(PROBA, "SELECT kol, left(id,6), versija, to_char(izmenen AT TIME ZONE 'Europe/Belgrade','HH24:MI'), left(coalesce(kto,''),4), udalen IS NOT NULL FROM fs_docs WHERE izmenen > now() - interval '3 hours' AND coalesce(kto,'') NOT LIKE 'proba%' AND kto <> 'перенос' ORDER BY izmenen"))
+print('== журнал Caddy: запросы к /api/gas за 3 часа (число)')
+print(subprocess.run("sudo journalctl -u caddy --since '-3h' 2>/dev/null | grep -c '/api/gas' ; sudo journalctl -u janka-zapis --since '-3h' --no-pager 2>/dev/null | tail -5", shell=True, capture_output=True, text=True).stdout.strip())
