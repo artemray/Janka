@@ -935,7 +935,8 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .book-pg { display: flex; align-items: center; gap: 8px; margin: 2px 0 8px; font-size: 12px; color: var(--muted); }
 .book-pg button { min-height: 0; width: 24px; height: 24px; padding: 0; border: 1px solid var(--line); border-radius: 6px; background: none; color: var(--teal); font: 15px/1 var(--sans); cursor: pointer; }
 .book-pg button:disabled { color: var(--line); cursor: default; }
-.book-row .wal-op { font-weight: 600; }   /* большая сумма переносится на следующую строку, монета с числом не разрываются (03.12.2026) */
+.book-row .wal-op { font-weight: 600; display: flex; align-items: baseline; }
+.book-row .book-s { flex: none; }   /* знак отдельно: перенесённая монета встаёт ровно под первой, а не под «+» (03.12.2026) */   /* большая сумма переносится на следующую строку, монета с числом не разрываются (03.12.2026) */
 .book-w { text-wrap: pretty; }   /* без одного слова на второй строке (02.12.2026) */
 .book-w small { color: var(--muted); }
 

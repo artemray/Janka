@@ -392,7 +392,7 @@ function coinsShort(gr) {
   return parts.join(' ') || '0';
 }
 function book(hist) {
-  const row = (h) => `<div class="book-row"><span class="book-d">${esc(h.date ? new Date(h.date + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: '2-digit', month: '2-digit', year: '2-digit' }) : '')}</span><span class="wal-op book-c ${h.coins < 0 ? 'minus' : 'plus'}" title="${esc(money(Math.abs(h.coins), 1))}">${h.coins < 0 ? '−' : '+'}${coinsShort(Math.abs(h.coins))}</span><span class="book-w">${esc(whyText(h.why))}${h.from ? `<small> · ${esc(S.fromT)} ${esc(h.from)}</small>` : ''}</span></div>`;
+  const row = (h) => `<div class="book-row"><span class="book-d">${esc(h.date ? new Date(h.date + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: '2-digit', month: '2-digit', year: '2-digit' }) : '')}</span><span class="wal-op book-c ${h.coins < 0 ? 'minus' : 'plus'}" title="${esc(money(Math.abs(h.coins), 1))}"><span class="book-s">${h.coins < 0 ? '−' : '+'}</span><span>${coinsShort(Math.abs(h.coins))}</span></span><span class="book-w">${esc(whyText(h.why))}${h.from ? `<small> · ${esc(S.fromT)} ${esc(h.from)}</small>` : ''}</span></div>`;
   const H = hist || [], N = Math.ceil(H.length / BOOK_PG);
   return `<p class="wal-sub"><span class="tip" tabindex="0" data-tip="${esc(S.bookTip)}">${esc(S.bookT)}</span></p>
     <div class="book">${H.length ? H.map((h, i) => row(h).replace('<div class="book-row"', `<div class="book-row"${i >= BOOK_PG ? ' hidden' : ''}`)).join('') : `<p class="mem-none">${esc(S.bookNone)}</p>`}</div>
