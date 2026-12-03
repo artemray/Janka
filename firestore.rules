@@ -1,71 +1,35 @@
 rules_version = '2';
-// Правила доступа к базе Firestore сайта «Янка | Janka».
+// Правила Firestore сайта «Янка | Janka» ПОСЛЕ ПЕРЕЕЗДА НА СВОЙ СЕРВЕР (03.12.2026).
+// Письма, воспоминания и права дедичей теперь хранит сервер (api.jankaby.com); Firestore — архив:
+// читать можно как раньше (только своё), записывать — никому.
 // Вставить в консоли Firebase: Firestore Database → Rules → Publish.
 service cloud.firestore {
   match /databases/{database}/documents {
     function signedIn() { return request.auth != null; }
-    function verified() { return signedIn() && request.auth.token.email_verified == true; }
     function isAdmin() { return signedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)); }
-    // дедич: документ dedichy/<UID> { lands: ['v:<место>', 'p:<приход>'] }; пишет «Управление» (только администратор)
     function isDedich(t) { return signedIn() && exists(/databases/$(database)/documents/dedichy/$(request.auth.uid))
       && t in get(/databases/$(database)/documents/dedichy/$(request.auth.uid)).data.lands; }
 
-    // Администраторы: документ admins/<UID>; создаётся вручную в консоли
     match /admins/{uid} {
       allow read: if signedIn() && request.auth.uid == uid;
       allow write: if false;
     }
-
-    // Дедичи и их деревни/храмы: видны всем; меняет только администратор (страница «Управление»)
     match /dedichy/{uid} {
       allow read: if true;
-      allow write: if isAdmin();
+      allow write: if false;
     }
-
-    // Воспоминания (с 29.11.2026): публикуются сразу; дедич/староста этого места или администратор может подтвердить
-    // (status 'verified') или удалить (спам); автор может удалить своё
     match /stories/{id} {
       allow read: if resource.data.status in ['published', 'verified']
                   || (signedIn() && resource.data.authorUid == request.auth.uid)
                   || isAdmin() || isDedich(resource.data.target);
-      allow create: if verified()
-        && request.resource.data.keys().hasOnly(['target', 'targetName', 'title', 'text', 'authorUid', 'authorName', 'status', 'createdAt', 'lang'])
-        && request.resource.data.authorUid == request.auth.uid
-        && request.resource.data.status in ['published', 'pending']
-        && request.resource.data.createdAt == request.time
-        && request.resource.data.target is string && request.resource.data.target.size() < 100
-        && request.resource.data.title is string && request.resource.data.title.size() <= 150
-        && request.resource.data.text is string && request.resource.data.text.size() >= 20 && request.resource.data.text.size() <= 20000
-        && request.resource.data.authorName is string && request.resource.data.authorName.size() <= 80;
-      allow update: if (isAdmin() || isDedich(resource.data.target))
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'reviewedAt', 'reviewedBy'])
-        && request.resource.data.status in ['pending', 'published', 'verified', 'rejected'];
-      allow delete: if isAdmin() || isDedich(resource.data.target) || (signedIn() && resource.data.authorUid == request.auth.uid);
+      allow write: if false;
     }
-
-    // Письма между участниками (например, дедичу): видят только отправитель и получатель; почты друг друга они не видят
     match /letters/{id} {
       allow read: if signedIn() && (resource.data.fromUid == request.auth.uid || resource.data.toUid == request.auth.uid);
-      allow create: if verified()
-        && request.resource.data.keys().hasOnly(['fromUid', 'fromName', 'toUid', 'toName', 'subject', 'thread', 'text', 'target', 'createdAt', 'read'])
-        && (!('subject' in request.resource.data) || (request.resource.data.subject is string && request.resource.data.subject.size() <= 150))
-        && (!('thread' in request.resource.data) || (request.resource.data.thread is string && request.resource.data.thread.size() <= 60))
-        && request.resource.data.fromUid == request.auth.uid
-        && request.resource.data.toUid is string && request.resource.data.toUid.size() > 0 && request.resource.data.toUid.size() <= 60
-        && request.resource.data.toUid != request.auth.uid
-        && request.resource.data.read == false
-        && request.resource.data.createdAt == request.time
-        && request.resource.data.text is string && request.resource.data.text.size() >= 2 && request.resource.data.text.size() <= 3000
-        && request.resource.data.fromName is string && request.resource.data.fromName.size() <= 80
-        && request.resource.data.toName is string && request.resource.data.toName.size() <= 80
-        && request.resource.data.target is string && request.resource.data.target.size() <= 120;
-      // получатель: прочитано и своя корзина (trashT — время в мс, goneT — удалено насовсем); отправитель — своя корзина (trashF, goneF)
-      allow update: if signedIn() && (
-        (resource.data.toUid == request.auth.uid
-          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read', 'trashT', 'goneT']))
-        || (resource.data.fromUid == request.auth.uid
-          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['trashF', 'goneF'])));
-      allow delete: if signedIn() && (resource.data.fromUid == request.auth.uid || resource.data.toUid == request.auth.uid);
+      allow write: if false;
+    }
+    match /{document=**} {
+      allow write: if false;
     }
   }
 }

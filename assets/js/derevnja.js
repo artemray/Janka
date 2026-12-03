@@ -381,7 +381,7 @@
     const ani = /^ani-/.test(cur.key || '');
     const fxSheet = cur.sheetTab ? cur.sheetTab : cur.sheetByYear ? String(cur.filter.year || cur.year) : cv ? delo : ani ? 'Записи' : 'Жители';
     const fxId = cur.sheet || (ani ? '1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ' : cv ? (delo === '1781-16-340' ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
-    $('tbody').innerHTML = list.slice(from, from + size).map((r) => withFix(rowHTML(r), r.row, fxSheet, fxId, !!(cur.local || !cur.sheet))).join('') || `<tr><td colspan="${cols.length}" class="empty">${esc(t('notFound'))}</td></tr>`;
+    $('tbody').innerHTML = list.slice(from, from + size).map((r) => withFix(rowHTML(r), r.row, fxSheet, fxId, !!(cur.local || !cur.sheet)).replace(/^<tr(?: class="([^"]*)")?/, (m0, c) => (recId && String((r.row || {}).ID || '') === recId ? `<tr class="${c ? c + ' ' : ''}hl"` : m0))).join('') || `<tr><td colspan="${cols.length}" class="empty">${esc(t('notFound'))}</td></tr>`;
     function rowHTML(r) {
       const key = r.cat + '|' + r.hh, first = key !== prev; prev = key;
       const sx = r.sex === 'М' ? L3('м', 'м', 'm') : r.sex === 'Ж' ? L3('ж', 'ж', 'f') : '';
@@ -402,6 +402,23 @@
     if (cap) $('more').innerHTML = guestNote(all.length);
     $('count').textContent = cap ? '' : list.length ? t('shown').replace('%', `${fmt(from + 1)}–${fmt(Math.min(from + size, list.length))}`).replace('#', fmt(list.length)) : '';
   }
-  setDoc();
+  /* переход из списка правок / поиска: derevnja.html?v=…&rec=<ID> — вкладка документа с этой записью, её страница, подсветка (03.12.2026) */
+  const recId = new URLSearchParams(location.search).get('rec') || '';
+  (async () => {
+    await setDoc();
+    if (!recId) return;
+    const has = () => recs.findIndex((r) => String((r.row || {}).ID || '') === recId);
+    let i = has();
+    for (const d of docs) {
+      if (i >= 0) break;
+      if (d === cur) continue;
+      cur = d; if ($('rtabs')) $('rtabs').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.k === d.key)));
+      await setDoc(); i = has();
+    }
+    if (i < 0) return;
+    let per = 50; try { per = +(localStorage.getItem('janka-per') || 50); } catch (e) {}
+    page = per > 0 ? Math.floor(i / per) : 0; drawTable();
+    const tr = document.querySelector('#tbody tr.hl'); if (tr) setTimeout(() => tr.scrollIntoView({ block: 'center' }), 50);
+  })();
   document.addEventListener('janka-user', () => drawTable());
 })();

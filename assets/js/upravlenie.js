@@ -105,6 +105,14 @@ async function appointDraw(ap, L3) {
 }
 const ST = ['новая', 'внести', 'сомнительно', 'внесено', 'отклонено'];
 
+/* ссылка на строку записи на странице сайта (раньше — на Google-таблицу; после переезда 03.12.2026 таблицы — архив):
+   страница правки + &rec=<ID>; источники («ИСТ-…») и новые записи без ID — просто страница */
+function recUrl(e) {
+  const [base, hash] = String(e.page || '').split('#'), id = String(e.recId || '');
+  if (!base) return '#';
+  if (!id || /^ИСТ-/.test(id) || id === 'новая запись') return base + (hash ? '#' + hash : '');
+  return base + (base.includes('?') ? '&' : '?') + 'rec=' + encodeURIComponent(id) + (hash ? '#' + hash : '');
+}
 (async function () {
   if (!window.JANKA_EDITS) { msg.textContent = 'Сервер не настроен.'; return; }
   ctx = await window.JankaReady;
@@ -259,7 +267,7 @@ function draw(d) {
     <p>${ST.map((s) => `${s}: <b>${d.edits[s] || 0}</b>`).join(' · ')} · <a href="${esc(d.editsUrl)}" target="_blank" rel="noopener">таблица правок ↗</a></p>
     <div class="tablebox"><table class="adm-t"><thead><tr><th>Дата</th><th>Статус</th><th>Запись</th><th>Поле: было → стало</th><th>Обоснование</th><th>Кто</th></tr></thead>
     <tbody class="ed-body">${d.recent.map((e) => `<tr><td class="nowrap">${esc(fmtD(e.date))}</td><td>${esc(e.status)}</td>
-      <td class="nowrap"><a href="${esc(e.page)}" target="_blank" rel="noopener">${esc(e.recId)}</a>${e.table ? ` · <a href="${esc(e.table)}" target="_blank" rel="noopener">${esc(e.sheet || 'таблица')}</a>` : ` · ${esc(e.sheet)}`}</td>
+      <td class="nowrap"><a href="${esc(recUrl(e))}" target="_blank" rel="noopener">${esc(e.recId)}</a> · <a href="${esc(recUrl(e))}" target="_blank" rel="noopener">${esc(e.sheet || 'запись')}</a></td>
       <td>${(e.fields || (e.col ? [e] : [])).map((f) => `<b>${esc(f.col)}</b>: <s>${esc(f.old || '—')}</s> → ${esc(f.now || '—')}`).join('<br>') || '—'}</td><td>${esc(e.why)}${e.note ? `<br><small>${esc(e.note)}</small>` : ''}</td><td>${esc(e.who || '—')}</td></tr>`).join('') || '<tr><td colspan="6" class="empty">Правок пока нет.</td></tr>'}</tbody></table></div>
     <div class="pager" id="ed-pg"></div>
   </section>`;

@@ -129,18 +129,23 @@
     const fc = d.filter && d.filter.col, conv = d.type === 'conv';
     $('rpl').innerHTML = `<option value="">${esc(L3('Все места', 'Усе месцы', 'All places'))}</option>` + (fc ? P.map((p) => `<option value="${esc(p.id)}">${esc(pick(p.v.name))}</option>`).join('') : '');
     R.forEach((r) => { r._w = words(cols.map((c) => r[c]).join(' ')); });
-    let page = 0;
+    /* переход из списка правок / поиска: dokument.html?d=…&rec=<ID> — страница этой записи, подсвечена (03.12.2026) */
+    const recId = new URLSearchParams(location.search).get('rec') || '';
+    let page = 0, recDone = !recId;
     const draw = () => {
       const guest = isGuest(); document.querySelector('.rec-head').hidden = guest;
       if (guest) { $('thead').innerHTML = ''; $('tbody').innerHTML = ''; $('count').textContent = ''; $('more').innerHTML = guestNote(null, true); return; }
       const q = $('rq').value.trim(), pl = $('rpl').value, m = q ? makeMatcher(q) : null;
       const p = pl && P.find((x) => x.id === pl);
       const list = R.filter((r) => (!p || (conv ? (r[fc] || '').split(' ').some((x) => p.vals.includes(x)) : p.vals.includes(r[fc] || ''))) && (!m || m(r._w)));
-      const per = 20, pages = Math.max(1, Math.ceil(list.length / per)); page = Math.min(page, pages - 1);
+      const per = 20, pages = Math.max(1, Math.ceil(list.length / per));
+      if (!recDone) { const i = list.findIndex((r) => String(r.ID || '') === recId); if (i >= 0) page = Math.floor(i / per); }
+      page = Math.min(page, pages - 1);
       $('thead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
-      $('tbody').innerHTML = list.slice(page * per, page * per + per).map((r) => `<tr>${cols.map((c) => `<td>${esc(r[c] || '')}</td>`).join('')}</tr>`).join('') || `<tr><td class="empty" colspan="${cols.length}">${esc(L3('Ничего не найдено', 'Нічога не знойдзена', 'Nothing found'))}</td></tr>`;
+      $('tbody').innerHTML = list.slice(page * per, page * per + per).map((r) => `<tr${recId && String(r.ID || '') === recId ? ' class="hl"' : ''}>${cols.map((c) => `<td>${esc(r[c] || '')}</td>`).join('')}</tr>`).join('') || `<tr><td class="empty" colspan="${cols.length}">${esc(L3('Ничего не найдено', 'Нічога не знойдзена', 'Nothing found'))}</td></tr>`;
       $('more').innerHTML = pages > 1 ? `<button type="button" class="linkbtn" data-p="-1"${page ? '' : ' disabled'}>← ${esc(L3('Назад', 'Назад', 'Back'))}</button><span>${esc(L3('стр.', 'с.', 'p.'))} ${page + 1} ${esc(L3('из', 'з', 'of'))} ${pages}</span><button type="button" class="linkbtn" data-p="1"${page < pages - 1 ? '' : ' disabled'}>${esc(L3('Вперёд', 'Наперад', 'Next'))} →</button>` : '';
       $('more').querySelectorAll('[data-p]').forEach((b) => b.addEventListener('click', () => { page += +b.dataset.p; draw(); }));
+      if (!recDone) { recDone = true; const tr = document.querySelector('#tbody tr.hl'); if (tr) setTimeout(() => tr.scrollIntoView({ block: 'center' }), 50); }
       $('count').textContent = `${fmt(list.length)} ${L3('из', 'з', 'of')} ${fmt(R.length)}`;
     };
     $('rq').addEventListener('input', () => { page = 0; draw(); }); $('rpl').addEventListener('change', () => { page = 0; draw(); });

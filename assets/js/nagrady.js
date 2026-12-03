@@ -84,8 +84,23 @@ function popup(a) {
   setTimeout(close, 7000);
 }
 
+/* флажки (шуточные достижения) — и в браузере, и на сервере (03.12.2026): при смене адреса сайта или устройства не пропадают.
+   Раз за вкладку: серверные дописываются в браузер, браузерные — на сервер */
+let flagsSynced = false;
+async function syncFlags(u) {
+  if (flagsSynced || !window.JANKA_FS) return; flagsSynced = true;
+  try {
+    const F = await import(window.JANKA_FS), db = F.getFirestore(ctx.app), ref = F.doc(db, 'flagi', u.uid);
+    let loc = []; try { loc = JSON.parse(localStorage.getItem('janka-flags') || '[]'); } catch (e) {}
+    const s = await F.getDoc(ref), srv = (s.exists() && s.data().list) || [];
+    const all = [...new Set([...srv, ...loc])].slice(0, 50);
+    if (all.length !== loc.length) try { localStorage.setItem('janka-flags', JSON.stringify(all)); } catch (e) {}
+    if (all.length !== srv.length) await F.setDoc(ref, { list: all });
+  } catch (e) { flagsSynced = false; }
+}
 async function run(m) {
   const u = ctx && ctx.auth.currentUser; if (!u || !m) return;
+  await syncFlags(u);
   const L = await list(); if (!L.length) return;
   const box = document.getElementById('acct-nagrady');
   if (box && !extra) { try { extra = await firestoreCounts(u); } catch (e) { extra = null; } }
@@ -116,7 +131,7 @@ function render(box, res, n) {
   let lastM = null;
   document.addEventListener('janka-me', (e) => { lastM = e.detail; go(e.detail); });
   /* шуточная ачивка: страница поставила флажок — проверяем сразу, с последним ответом «me» */
-  document.addEventListener('janka-flag', () => { const u = ctx.auth.currentUser; let m = lastM;
+  document.addEventListener('janka-flag', () => { const u = ctx.auth.currentUser; let m = lastM; flagsSynced = false;
     if (!m && u) { try { const c = JSON.parse(sessionStorage.getItem('janka-me-' + u.uid) || 'null'); m = c && c.m; } catch (e) {} }
     if (m) go(m); });
   /* страница уже получила «me» раньше нас — берём из кэша */
