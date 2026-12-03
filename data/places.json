@@ -2381,5 +2381,37 @@
    "hh": 114,
    "places": 49
   }
+ },
+ {
+  "id": "lebiedzieva-kasciol",
+  "name": {
+   "ru": "Лебедево",
+   "be": "Лебедзева",
+   "en": "Lebiedzieva"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 54.31263,
+  "lng": 26.70768,
+  "coverage": 1,
+  "years": "1926",
+  "stats": null,
+  "icon": "img/lebiedzieva-kasciol-icon.webp",
+  "page": true,
+  "alt": "Лебедево Лебедзева Lebiedzieva Lebiedziew Lebiedziewo Lebedevo костёл касцёл kościół прихожане Лебедевский костёл Молодечно",
+  "selective": true,
+  "lists": [
+   "1926"
+  ],
+  "listStats": {
+   "year": "1926",
+   "people": 1647,
+   "hh": 481,
+   "places": 74
+  }
  }
 ]

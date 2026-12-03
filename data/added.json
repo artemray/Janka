@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:lebiedzieva-kasciol",
+  "title": {
+   "ru": "Лебедево — список прихожан 1926",
+   "be": "Лебедзева — спіс парафіян 1926",
+   "en": "Lebiedzieva — list of parishioners, 1926"
+  },
+  "code": {
+   "ru": "LVIA, ф. 604, оп. 1, д. 7348 · 1 647 записей",
+   "be": "LVIA, ф. 604, оп. 1, д. 7348 · 1 647 запісаў",
+   "en": "LVIA, ф. 604, оп. 1, д. 7348 · 1 647 entries"
+  },
+  "href": "prihod.html?p=lebiedzieva-kasciol",
+  "date": "2026-12-03T22:46:43+01:00",
+  "n": 1647
+ },
+ {
   "key": "p:orsa-kasciol",
   "title": {
    "ru": "Орша — список прихожан 1843",

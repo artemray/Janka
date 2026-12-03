@@ -1,0 +1,83 @@
+{
+ "id": "lebiedzieva-kasciol",
+ "name": {
+  "ru": "Лебедево",
+  "be": "Лебедзева",
+  "en": "Lebiedzieva"
+ },
+ "church": {
+  "ru": "Римско-католический костёл · Вилейский уезд",
+  "be": "Рыма-каталіцкі касцёл · Вілейскі павет",
+  "en": "Roman Catholic church · Vilejka district"
+ },
+ "rite": "latin",
+ "panorama": "img/lebiedzieva-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в местечке Лебедево Вилейского уезда Виленской губернии (в 1926 году — Молодечненский повет Виленского воеводства, ныне агрогородок Лебедево Молодечненского района). Индекс — список прихожан Лебедевского костёла, составленный в 1926 году (LVIA, ф. 604, оп. 1, д. 7348): 1647 человек в 481 семье — местечко Лебедево, деревни, фольварки, имения, застенки и железнодорожные будки прихода. Индекс составлен с помощью ИИ, записи переданы в написании книги (по-польски); «(?)» — неуверенное прочтение.",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Лебедзева Вілейскага павета Віленскай губерні (у 1926 годзе — Маладзечанскі павет Віленскага ваяводства, цяпер аграгарадок Лебедзева Маладзечанскага раёна). Індэкс — спіс парафіян Лебедзеўскага касцёла, складзены ў 1926 годзе (LVIA, ф. 604, воп. 1, спр. 7348): 1647 чалавек у 481 сям'і — мястэчка Лебедзева, вёскі, фальваркі, маёнткі, засценкі і чыгуначныя будкі парафіі. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі (па-польску); «(?)» — няпэўнае прачытанне.",
+  "en": "A Roman Catholic parish in the small town of Lebiedzieva, Vilejka district, Vilna province (in 1926 — Mołodeczno county, Wilno voivodeship; today the agrotown of Lebiedzieva, Maladziečna district). The index covers the list of parishioners of the Lebiedzieva church compiled in 1926 (LVIA, f. 604, inv. 1, file 7348): 1647 people in 481 families — the town of Lebiedzieva and the villages, manor farms, estates, hamlets and railway posts of the parish. The index was made with AI; entries keep the spelling of the book (Polish); “(?)” marks an uncertain reading."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1926 год",
+  "be": "спіс парафіян за 1926 год",
+  "en": "list of parishioners for 1926"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/lebiedzieva-kasciol-1926-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/lebiedzieva-kasciol-1926.xlsx"
+  },
+  {
+   "label": "CSV · 1926",
+   "href": "data/parishes/lebiedzieva-kasciol/prihozhane-1926.csv"
+  }
+ ],
+ "alt": "Лебедево Лебедзева Lebiedzieva Lebiedziew Lebiedziewo Lebedevo костёл касцёл kościół прихожане Лебедевский костёл Молодечно",
+ "lists": [
+  {
+   "year": "1926",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/lebiedzieva-kasciol/prihozhane-1926.csv",
+   "placesCsv": "data/parishes/lebiedzieva-kasciol/mesta-1926.csv"
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 7348",
+   "years": "1926",
+   "records": "прихожане 1647",
+   "link": ""
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ]
+}
