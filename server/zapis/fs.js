@@ -46,6 +46,13 @@ module.exports = function (psql, lit, verifyIdToken) {
   const LETTER_KEYS = ['fromUid', 'fromName', 'toUid', 'toName', 'subject', 'thread', 'text', 'target', 'createdAt', 'read'];
 
   const rules = {
+    /* флажки достижений человека (03.12.2026; раньше — только localStorage браузера): свой документ flagi/<UID> {list: [...]} */
+    flagi: {
+      read: (a, id) => signedIn(a) && a.uid === id,
+      create: (a, id, n) => signedIn(a) && a.uid === id && hasOnly(n, ['list']) && Array.isArray(n.list) && n.list.length <= 50 && n.list.every((x) => str(x) && x.length <= 40),
+      update: (a, id, r, n) => signedIn(a) && a.uid === id && hasOnly(n, ['list']) && Array.isArray(n.list) && n.list.length <= 50 && n.list.every((x) => str(x) && x.length <= 40),
+      delete: () => false,
+    },
     admins: { read: (a, id) => signedIn(a) && a.uid === id, create: () => false, update: () => false, delete: () => false },
     dedichy: { read: () => true, create: (a) => isAdmin(a), update: (a) => isAdmin(a), delete: (a) => isAdmin(a) },
     stories: {
