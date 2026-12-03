@@ -24,7 +24,8 @@ for p in J('data/places.json'):
     if not p.get('page') or not os.path.exists(R + f"data/parishes/{p['id']}.json"): continue
     d = J(f"data/parishes/{p['id']}.json"); n = sum((p.get('stats') or {}).values()) if p.get('stats') else 0
     nm = d.get('name') or p['name']
-    if not n and not d.get('lists'): continue   # храм без метрик и списков (Погост — только ревизии мест) — строку даёт документ места
+    if not n and not d.get('lists'): continue
+    metr = n > 0   # есть метрики (n ниже может стать числом людей списка)   # храм без метрик и списков (Погост — только ревизии мест) — строку даёт документ места
     if n:
         if set((d.get('records') or {}).keys()) == {'obyski'}:   # только брачные обыски — отдельный документ
             title = {'ru': f"{nm['ru']} — брачные обыски {p['years']}", 'be': f"{nm['be']} — шлюбныя вобыскі {p['years']}", 'en': f"{nm['en']} — marriage inquiries, {p['years']}"}
@@ -36,7 +37,7 @@ for p in J('data/places.json'):
     code = short((d.get('sources') or [{}])[0].get('code', ''))
     cnt = forms(n, *REC)
     items.append({'key': 'p:' + p['id'], 'title': title, 'code': {l: ' · '.join(x for x in [code, cnt[l]] if x) for l in cnt}, 'href': f"prihod.html?p={p['id']}", 'path': f"data/parishes/{p['id']}.json"})
-    if n and d.get('lists') and (p.get('stats') or {}):   # у храма с метриками список прихожан — отдельной строкой (03.12.2026: Койданово 1891)
+    if metr and d.get('lists'):   # у храма с метриками список прихожан — отдельной строкой; храм только со списком — одна строка (03.12.2026: Орша)   # у храма с метриками список прихожан — отдельной строкой (03.12.2026: Койданово 1891)
         for L in d['lists']:
             try:
                 import csv as _c
