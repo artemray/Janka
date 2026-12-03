@@ -2797,6 +2797,16 @@
     "f": 0
    },
    {
+    "key": "ptc-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 96,
+    "households": 5,
+    "m": 87,
+    "f": 9
+   },
+   {
     "key": "koj-inv-1796",
     "year": 1796,
     "kind": "inv",
@@ -2812,6 +2822,21 @@
     "f": 1
    },
    {
+    "key": "ptc-rev-1800",
+    "year": 1800,
+    "kind": "list",
+    "state": "indexed",
+    "n": 17,
+    "households": 0,
+    "m": 17,
+    "f": 0,
+    "label": {
+     "ru": "список 1800",
+     "be": "спіс 1800",
+     "en": "list 1800"
+    }
+   },
+   {
     "key": "str-inv-1802",
     "year": 1802,
     "kind": "inv",
@@ -2825,6 +2850,26 @@
     "households": 39,
     "m": 97,
     "f": 84
+   },
+   {
+    "key": "ptc-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 121,
+    "households": 33,
+    "m": 121,
+    "f": 0
+   },
+   {
+    "key": "ptc-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
    },
    {
     "key": "cvs-rev-1850",
@@ -11307,6 +11352,16 @@
   "parish": null,
   "revisions": [
    {
+    "key": "cvs-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 73,
+    "households": 19,
+    "m": 36,
+    "f": 37
+   },
+   {
     "key": "str-inv-1802",
     "year": 1802,
     "kind": "inv",
@@ -11738,6 +11793,16 @@
   "parish": null,
   "revisions": [
    {
+    "key": "cvs-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 49,
+    "households": 11,
+    "m": 29,
+    "f": 20
+   },
+   {
     "key": "str-inv-1802",
     "year": 1802,
     "kind": "inv",
@@ -11751,6 +11816,16 @@
     "households": 19,
     "m": 53,
     "f": 41
+   },
+   {
+    "key": "cvs-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 69,
+    "households": 3,
+    "m": 68,
+    "f": 1
    },
    {
     "key": "cvs-rev-1816",
@@ -49540,6 +49615,41 @@
    "ru": "Смиловичская волость, Игуменский уезд",
    "be": "Смілавіцкая воласць, Ігуменскі павет",
    "en": "Smiłavickaja volost, Ihumienski district"
+  }
+ },
+ {
+  "id": "haruciski",
+  "name": {
+   "ru": "Горутишки",
+   "be": "Гаруцішкі",
+   "en": "Haruciški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.763309,
+  "lng": 27.086189,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "hrc-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 32,
+    "households": 6,
+    "m": 18,
+    "f": 14
+   }
+  ],
+  "page": true,
+  "alt": "Горутишки Гаруцішкі Haruciški",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
   }
  }
 ]

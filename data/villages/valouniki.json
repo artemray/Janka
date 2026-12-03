@@ -14,6 +14,149 @@
  "alt": "Воловники Валоўнікі Vałoŭniki",
  "docs": [
   {
+   "key": "cvs-rev-1795",
+   "type": "revision",
+   "sheet": "1rG5kHgCgr_rd752vN60hp7DJDvdqg1dg3rj9sNT9RkU",
+   "title": {
+    "ru": "Ревизские сказки Телешевичей, Великого Села и окрестностей",
+    "be": "Рэвізскія казкі Целяшэвічаў, Вялікага Сяла і ваколіц",
+    "en": "Revision lists of Cielaševičy, Vialikaje Siało and surroundings"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки 1795–1858 · Минский уезд",
+    "be": "Рэвізскія казкі 1795–1858 · Мінскі павет",
+    "en": "Revision lists 1795–1858 · Minsk district"
+   },
+   "description": {
+    "ru": "Выписки из ревизских сказок 1795, 1811, 1816, 1834, 1850 и 1858 годов (НИАБ, ф. 333, оп. 9) по Телешевичам, Великому Селу, Старинкам, Хотову, Мешицам, Лубени, Петрашевичам и соседним деревням Минского уезда — нынешних окрестностей Рубежевичей. Таблица собрана из двух частных индексов; записи об одних и тех же людях объединены. Индексы не сплошные: составители выписывали отдельные семьи, поэтому полную сказку таблица не заменяет.",
+    "be": "Выпіскі з рэвізскіх казак 1795, 1811, 1816, 1834, 1850 і 1858 гадоў (НГАБ, ф. 333, воп. 9) па Цялешавічах, Вялікім Сяле, Старынках, Хатаве, Мешыцах, Лубені, Пятрашавічах і суседніх вёсках Мінскага павета — цяперашніх ваколіцах Рубяжэвічаў. Табліца сабрана з двух прыватных індэксаў; запісы пра адных і тых жа людзей аб’яднаныя. Індэксы не суцэльныя: складальнікі выпісвалі асобныя сем’і, таму поўную казку табліца не замяняе.",
+    "en": "Extracts from the revision lists of 1795, 1811, 1816, 1834, 1850 and 1858 (NHAB, fond 333, inventory 9) for Cialešavičy, Vialikaje Sioła, Starynki, Chatava, Mieshycy, Lubień, Piatrašavičy and neighbouring villages of Minsk district, around present-day Rubiaževičy. The table combines two private indexes; records of the same people are merged. The indexes are selective — individual families were copied — so the table does not replace the full lists."
+   },
+   "csv": {
+    "zhiteli": "data/docs/cvs-rev/zhiteli.csv",
+    "itogi": "data/docs/cvs-rev/itogi.csv",
+    "familii": "data/docs/cvs-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "шифр не установлен",
+     "doc": "Ревизская сказка 1795: Воловники (сводная таблица ревизий, прислал Михаил)",
+     "years": "1795",
+     "leaves": "",
+     "records": "жители 49",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/cvs-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/cvs-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1795",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Воловники"
+    ],
+    "main": [
+     "Воловники"
+    ],
+    "year": "1795"
+   },
+   "findKeys": {
+    "mine": [
+     "Воловн"
+    ],
+    "all": [
+     "Бакино",
+     "Борово",
+     "Боровс",
+     "Велико",
+     "Волка",
+     "Воловн",
+     "Вонячи",
+     "Зуи",
+     "Карачу",
+     "Кимбар",
+     "Ковали",
+     "Лубень",
+     "Лучицы",
+     "Маковч",
+     "Мешицы",
+     "Морозо",
+     "Недзве",
+     "Пелики",
+     "Перетя",
+     "Петраш",
+     "Поедын",
+     "Полоне",
+     "Попель",
+     "Пудчин",
+     "Рудица",
+     "Русецк",
+     "Садовщ",
+     "Сакови",
+     "Слобод",
+     "Старин",
+     "Сула",
+     "Телеше",
+     "Хотово",
+     "Шпаки",
+     "Юхнови"
+    ]
+   },
+   "siblings": [
+    "cialasavicy",
+    "chatava",
+    "mesycy",
+    "starynki",
+    "piatrasevicy",
+    "lubien",
+    "vialikaje-sialo",
+    "niadzviedzeuscyna",
+    "makaucycy",
+    "voniacy",
+    "zuji",
+    "bakinava",
+    "slabada-cialasavicy",
+    "marozavicy",
+    "pieraciatki",
+    "palanievicy",
+    "karacuny",
+    "spaki",
+    "baravaja-rudzica",
+    "vouka"
+   ],
+   "srcYear": "1795",
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": null,
+   "senders": [
+    {
+     "name": "Михаил",
+     "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795–1811",
+      "be": "рэвізскія казкі 1795–1811",
+      "en": "revision lists, 1795–1811"
+     }
+    }
+   ]
+  },
+  {
    "key": "str-inv-1802",
    "type": "list",
    "sheet": "1xBq1lxmN9CZH1LwV4nPKIVAld7uiGubIQbbQOnaTPL8",
@@ -147,6 +290,139 @@
     "be": "інв.",
     "en": "inv."
    }
+  },
+  {
+   "key": "cvs-rev-1811",
+   "type": "revision",
+   "sheet": "1rG5kHgCgr_rd752vN60hp7DJDvdqg1dg3rj9sNT9RkU",
+   "title": {
+    "ru": "Ревизские сказки Телешевичей, Великого Села и окрестностей",
+    "be": "Рэвізскія казкі Целяшэвічаў, Вялікага Сяла і ваколіц",
+    "en": "Revision lists of Cielaševičy, Vialikaje Siało and surroundings"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизские сказки 1795–1858 · Минский уезд",
+    "be": "Рэвізскія казкі 1795–1858 · Мінскі павет",
+    "en": "Revision lists 1795–1858 · Minsk district"
+   },
+   "description": {
+    "ru": "Выписки из ревизских сказок 1795, 1811, 1816, 1834, 1850 и 1858 годов (НИАБ, ф. 333, оп. 9) по Телешевичам, Великому Селу, Старинкам, Хотову, Мешицам, Лубени, Петрашевичам и соседним деревням Минского уезда — нынешних окрестностей Рубежевичей. Таблица собрана из двух частных индексов; записи об одних и тех же людях объединены. Индексы не сплошные: составители выписывали отдельные семьи, поэтому полную сказку таблица не заменяет.",
+    "be": "Выпіскі з рэвізскіх казак 1795, 1811, 1816, 1834, 1850 і 1858 гадоў (НГАБ, ф. 333, воп. 9) па Цялешавічах, Вялікім Сяле, Старынках, Хатаве, Мешыцах, Лубені, Пятрашавічах і суседніх вёсках Мінскага павета — цяперашніх ваколіцах Рубяжэвічаў. Табліца сабрана з двух прыватных індэксаў; запісы пра адных і тых жа людзей аб’яднаныя. Індэксы не суцэльныя: складальнікі выпісвалі асобныя сем’і, таму поўную казку табліца не замяняе.",
+    "en": "Extracts from the revision lists of 1795, 1811, 1816, 1834, 1850 and 1858 (NHAB, fond 333, inventory 9) for Cialešavičy, Vialikaje Sioła, Starynki, Chatava, Mieshycy, Lubień, Piatrašavičy and neighbouring villages of Minsk district, around present-day Rubiaževičy. The table combines two private indexes; records of the same people are merged. The indexes are selective — individual families were copied — so the table does not replace the full lists."
+   },
+   "csv": {
+    "zhiteli": "data/docs/cvs-rev/zhiteli.csv",
+    "itogi": "data/docs/cvs-rev/itogi.csv",
+    "familii": "data/docs/cvs-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "шифр не установлен",
+     "doc": "Ревизская сказка 1811: Воловники (сводная таблица ревизий, прислал Михаил)",
+     "years": "1811",
+     "leaves": "",
+     "records": "жители 69",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/cvs-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/cvs-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1811",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Воловники"
+    ],
+    "main": [
+     "Воловники"
+    ],
+    "year": "1811"
+   },
+   "findKeys": {
+    "mine": [
+     "Воловн"
+    ],
+    "all": [
+     "Бакино",
+     "Борово",
+     "Боровс",
+     "Велико",
+     "Волка",
+     "Воловн",
+     "Вонячи",
+     "Зуи",
+     "Карачу",
+     "Кимбар",
+     "Ковали",
+     "Лубень",
+     "Лучицы",
+     "Маковч",
+     "Мешицы",
+     "Морозо",
+     "Недзве",
+     "Пелики",
+     "Перетя",
+     "Петраш",
+     "Поедын",
+     "Полоне",
+     "Попель",
+     "Пудчин",
+     "Рудица",
+     "Русецк",
+     "Садовщ",
+     "Сакови",
+     "Слобод",
+     "Старин",
+     "Сула",
+     "Телеше",
+     "Хотово",
+     "Шпаки",
+     "Юхнови"
+    ]
+   },
+   "siblings": [
+    "chatava",
+    "piatrasevicy",
+    "lubien",
+    "vialikaje-sialo",
+    "niadzviedzeuscyna",
+    "kimbary",
+    "zuji",
+    "pieliki",
+    "juchnavicy",
+    "pieraciatki"
+   ],
+   "srcYear": "1811",
+   "leavesWord": null,
+   "catCol": null,
+   "placeInfo": null,
+   "senders": [
+    {
+     "name": "Михаил",
+     "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки 1795–1811",
+      "be": "рэвізскія казкі 1795–1811",
+      "en": "revision lists, 1795–1811"
+     }
+    }
+   ]
   },
   {
    "key": "cvs-rev-1816",
