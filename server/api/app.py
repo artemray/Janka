@@ -12,6 +12,8 @@ from starlette.middleware import Middleware
 from starlette.middleware.cors import CORSMiddleware
 from starlette.responses import JSONResponse, Response
 from starlette.routing import Route
+from starlette.concurrency import run_in_threadpool
+import poisk as PS
 
 DB = open('/etc/janka/db.env').read().split('=', 1)[1].strip()
 pool = ConnectionPool(DB, min_size=1, max_size=8, open=True)
@@ -55,5 +57,18 @@ async def zdorove(request):
     return JSONResponse({'strok': n, 'poslednij_import': last.isoformat() if last else None, 'sinhronizacija': s})
 
 
-app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove)],
+async def poisk(request):
+    q = request.query_params
+    try: page, per = max(0, int(q.get('page', 0))), min(200, max(1, int(q.get('per', 50))))
+    except ValueError: return Response('bad request', status_code=400)
+    sens = q.get('sens', 'all') if q.get('sens') in ('exact', 'pre', 'all') else 'all'
+    res = await run_in_threadpool(PS.get().search, q.get('q', '')[:200], q.get('pl', '')[:200], q.get('g', ''), q.get('u', ''), sens, page, per)
+    return JSONResponse(res, headers={'Cache-Control': 'no-store'})
+
+
+async def poisk_geo(request):
+    return JSONResponse(await run_in_threadpool(PS.geo), headers={'Cache-Control': 'no-store'})
+
+
+app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove), Route('/api/poisk', poisk), Route('/api/poisk/geo', poisk_geo)],
                 middleware=[Middleware(CORSMiddleware, allow_origins=['https://jankaby.com', 'https://www.jankaby.com', 'https://artemray.github.io', 'http://localhost:8765'], allow_methods=['GET'])])

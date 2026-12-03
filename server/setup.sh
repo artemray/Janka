@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 — сверка в фоне.
+# Перезапуск: 03.12.2026 — поиск на сервере.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
@@ -65,7 +65,7 @@ U
 # 5б. Импорт в базу: Python-окружение, копия репозитория сайта, права на пароль базы
 sudo chown root:ubuntu /etc/janka/db.env && sudo chmod 640 /etc/janka/db.env
 [ -d /opt/janka/venv ] || sudo python3 -m venv /opt/janka/venv
-sudo /opt/janka/venv/bin/pip install -q --upgrade openpyxl "psycopg[binary]" google-auth requests starlette "uvicorn[standard]" psycopg_pool
+sudo /opt/janka/venv/bin/pip install -q --upgrade openpyxl "psycopg[binary]" google-auth requests starlette "uvicorn[standard]" psycopg_pool rapidfuzz
 sudo rm -rf /opt/janka/db && sudo cp -r "$(dirname "$0")/db" /opt/janka/db
 sudo tee /opt/janka/db/import.sh >/dev/null <<'U'
 #!/usr/bin/env bash

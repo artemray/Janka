@@ -11,6 +11,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 import import_syroe as I
 
 ST = '/srv/janka/sync.json'
+# свежая копия репозитория сайта: указатель поиска (data/poisk/idx.json) и справочники обновляются при каждой выкладке
+import subprocess
+subprocess.run('git -C /srv/janka/repo fetch -q --depth=1 origin main && git -C /srv/janka/repo reset -q --hard origin/main', shell=True)
 ids = [x.strip() for x in open('/opt/janka/backup/tablicy.txt') if x.strip()]
 cred = service_account.Credentials.from_service_account_file('/etc/janka/sa.json', scopes=['https://www.googleapis.com/auth/drive.readonly']); cred.refresh(Request())
 st = json.load(open(ST)) if os.path.exists(ST) else {'mod': {}}
