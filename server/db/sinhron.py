@@ -48,12 +48,27 @@ for sid in ids:
     except Exception as e:
         err.append(f'{sid}: {e}')
 
+# новые и изменённые CSV репозитория (документы, загруженные пакетом: храм без таблицы, local) — в базу сразу,
+# а не ночью; тогда и указатель поиска пересобирается в ближайшие 5 минут (первая загрузка на сервер, 03.12.2026)
+import glob, time
+t0 = st.get('repo_t') or (time.time() - 6 * 3600)   # первый запуск — то, что выложено за последние 6 часов
+fl = [f for f in glob.glob('/srv/janka/repo/data/**/*.csv', recursive=True) if os.path.getmtime(f) > t0]   # git reset меняет время только у изменённых файлов
+st['repo_t'] = time.time()
+if fl:
+    with psycopg.connect(I.DB) as con, con.cursor() as cur:
+        I.NOW = dt.datetime.now(dt.timezone.utc)
+        for f in fl:
+            rel = os.path.relpath(f, '/srv/janka/repo')
+            try: I.load(cur, rel, 'repo', '', I.sheets_csv(f)); con.commit()
+            except Exception as e: con.rollback(); err.append(f'{rel}: {e}')
+    changed.append({'repo': len(fl)})
+
 last_chg = ''
 if RABOTA:   # записи меняет сервер записи — указатель поиска пересобирается, когда строки в базе изменились
     with psycopg.connect(I.DB) as con, con.cursor() as cur:
         cur.execute("SELECT max(changed_at)::text FROM stroki WHERE istochnik <> %s", (PRAVKI,)); last_chg = cur.fetchone()[0] or ''
     if last_chg != st.get('stroki_changed', ''): changed.append({'baza': last_chg})
-json.dump({'stroki_changed': last_chg or st.get('stroki_changed', ''), 'mod': mod, 'proverka': dt.datetime.now(dt.timezone.utc).isoformat(), 'izmeneno': changed[-20:], 'oshibki': err[:20]}, open(ST + '.tmp', 'w'), ensure_ascii=False)
+json.dump({'stroki_changed': last_chg or st.get('stroki_changed', ''), 'repo_t': st.get('repo_t'), 'mod': mod, 'proverka': dt.datetime.now(dt.timezone.utc).isoformat(), 'izmeneno': changed[-20:], 'oshibki': err[:20]}, open(ST + '.tmp', 'w'), ensure_ascii=False)
 os.replace(ST + '.tmp', ST)
 if changed or err: print(json.dumps({'izmeneno': changed, 'oshibki': err}, ensure_ascii=False))
 
