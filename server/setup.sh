@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 — закрытый ключ заменён.
+# Перезапуск: 03.12.2026 — закрытый ключ заменён. Импорт в базу — первый.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
@@ -48,6 +48,8 @@ Description=Янка: ночная копия Google-таблиц
 Type=oneshot
 User=ubuntu
 ExecStart=/opt/janka/backup/kopija-tablic.sh
+ExecStartPost=/opt/janka/db/import.sh
+TimeoutStartSec=3h
 U
 sudo tee /etc/systemd/system/janka-kopija.timer >/dev/null <<'U'
 [Unit]
@@ -58,10 +60,28 @@ Persistent=true
 [Install]
 WantedBy=timers.target
 U
+# 5б. Импорт в базу: Python-окружение, копия репозитория сайта, права на пароль базы
+sudo chown root:ubuntu /etc/janka/db.env && sudo chmod 640 /etc/janka/db.env
+[ -d /opt/janka/venv ] || sudo python3 -m venv /opt/janka/venv
+sudo /opt/janka/venv/bin/pip install -q --upgrade openpyxl "psycopg[binary]"
+sudo rm -rf /opt/janka/db && sudo cp -r "$(dirname "$0")/db" /opt/janka/db
+sudo tee /opt/janka/db/import.sh >/dev/null <<'U'
+#!/usr/bin/env bash
+# свежая копия репозитория (данные local есть только там) + импорт сырого зеркала
+set -e
+if [ -d /srv/janka/repo/.git ]; then git -C /srv/janka/repo pull -q --depth=1 --rebase=false origin main || (rm -rf /srv/janka/repo && git clone -q --depth=1 https://github.com/artemray/Janka.git /srv/janka/repo)
+else git clone -q --depth=1 https://github.com/artemray/Janka.git /srv/janka/repo; fi
+/opt/janka/venv/bin/python /opt/janka/db/import_syroe.py
+U
+sudo chmod +x /opt/janka/db/import.sh && sudo mkdir -p /srv/janka/repo && sudo chown -R ubuntu:ubuntu /srv/janka
+
 sudo systemctl daemon-reload && sudo systemctl enable --now janka-kopija.timer
 if [ ! -d "/srv/janka/backup/tablicy/$(date -u +%F)" ]; then
   echo "== первая копия таблиц"; sudo -u ubuntu /opt/janka/backup/kopija-tablic.sh | tail -1
   grep "^НЕТ" "/srv/janka/backup/tablicy/$(date -u +%F)/otchet.txt" | head -40 || true
+fi
+if [ -z "$(sudo -u postgres psql -d janka -tAc "select 1 from pg_tables where tablename='importy'")" ] || [ "${IMPORT:-0}" = 1 ]; then
+  echo "== импорт в базу"; sudo -u ubuntu /opt/janka/db/import.sh || echo "!! импорт: есть ошибки или расхождения (см. выше)"
 fi
 
 # 6. Сводка
