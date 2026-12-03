@@ -107,7 +107,8 @@ const POISK_VER = ((document.currentScript && document.currentScript.src) || '')
   if (!idxOk && !SRV) {
     const jobs = await buildJobs();
     let done = 0;
-    await pool(jobs, 10, async (j) => { parts[j.key] = j.make(await j.local()); done++; if (done % 10 === 0) $('count').textContent = `${t('loading')} ${Math.round(done / jobs.length * 100)}%`; });
+    const fromDb = params.get('src') === 'db';   /* сборка указателя на сервере (03.12.2026): листы — из базы (loadSheet → API), иначе запасная копия */
+    await pool(jobs, 10, async (j) => { parts[j.key] = j.make(await (fromDb && j.sheet ? j.sheet().catch(() => j.local()) : j.local())); done++; if (done % 10 === 0) $('count').textContent = `${t('loading')} ${Math.round(done / jobs.length * 100)}%`; });
   }
   Object.entries(parts).forEach(([k, rows]) => rows.forEach((r) => { r.k = k; }));   /* ключ задания у строки — для фонового обновления */
   all = flat();
