@@ -344,6 +344,7 @@
       if (ss.length) src = d.srcYear ? ss.filter((x) => (x.years || '').startsWith(d.srcYear)) : ss;
     } catch (e) {}
     if (d !== cur) return;
+    window.JankaSources = src;   /* «Где смотреть» в форме правки (pravki.js) */
     $('src-sec').hidden = !src.length;
     if (src.length) {
       $('src-title').textContent = t('sourcesTitle');

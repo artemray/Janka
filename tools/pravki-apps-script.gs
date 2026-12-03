@@ -117,7 +117,7 @@ function addEdit(d, u) {
   const who_ = d.anon ? '' : s(u.displayName || d.name, 80);
   let applied = 0;
   const list = (ch.length ? ch : [{}]).map((c) => {
-    const r = base.concat([s(c.col, 100), s(c.old, 1000), s(c.new, 1000)], [comment, who_, u.localId, s(d.lang, 5), '', ok_]);
+    const r = base.concat([s(c.col, 100), s(c.old, 1000), s(c.new, 1000)], [comment, who_, u.localId, s(d.lang, 5), '', ok_, s(d.src, 300)]);   /* Q «Где смотреть»: дело · лист · ссылка (03.12.2026) */
     if (trusted && c.col) {
       const res = applyEdit(d.sheetId, d.sheet, d.recId, c.col, c.old, c.new);
       if (res === true) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + rank(u.localId) + ')' + (over ? '; ' + OVER : ''); applied++; }
@@ -127,7 +127,8 @@ function addEdit(d, u) {
     return r;
   });
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
-  { const sh_ = ss().getSheetByName('Правки'); if (String(sh_.getRange(1, 16).getValue()) !== 'Сверена (✓)') sh_.getRange(1, 16).setValue('Сверена (✓)'); }
+  { const sh_ = ss().getSheetByName('Правки'); if (String(sh_.getRange(1, 16).getValue()) !== 'Сверена (✓)') sh_.getRange(1, 16).setValue('Сверена (✓)');
+    if (String(sh_.getRange(1, 17).getValue()) !== 'Где смотреть') sh_.getRange(1, 17).setValue('Где смотреть'); }
   append('Правки', list);
   lock.releaseLock();
   if (applied) CacheService.getScriptCache().remove('okrecs');
@@ -729,7 +730,7 @@ function queue(u) {
     const k = gKey(r);
     if (!by[k]) { if (list.length >= 100) continue;
       by[k] = { group: 1, key: k, date: fd(r[0]), target: t, page: String(r[2]), recId: String(r[3]), sheet: String(r[4]), table: String(r[5]),
-        why: String(r[9]), who: String(r[10]), note: String(r[13] || ''), fields: [] }; list.push(by[k]); }
+        why: String(r[9]), who: String(r[10]), note: String(r[13] || ''), src: String(r[16] || ''), fields: [] }; list.push(by[k]); }
     by[k].fields.unshift({ row: i + 1, key: rowKey(r), col: String(r[6]), old: String(r[7]), now: String(r[8]) });
   }
   return { ok: true, list, places: placeQueue(u), reviewed, all: R.all, lands: R.my, prices: prices() };
@@ -763,7 +764,11 @@ function review(d, u) {
       open_.forEach((i) => { sh.getRange(i + 1, 4).setValue(res.id); notes[i] = 'новая запись; принято: ' + nm + ', ' + day + (put[i] != null && put[i] !== String(v[i][8]) ? '; внесено «' + put[i] + '»' : '') + (why ? '; ' + why : ''); });
       st = 'внесено';
     } else if (verdict === 'accept') {
-      if (!open_.some((i) => String(v[i][6]).trim())) return { ok: false, err: 'nocol' };
+      if (!open_.some((i) => String(v[i][6]).trim())) {   /* правка только комментарием (например, данные съехали в соседнюю колонку): «принять» —
+                                                             разбирающий исправляет запись сам (✎ у записи), правка засчитывается (03.12.2026) */
+        open_.forEach((i) => { notes[i] = 'принято (без полей — исправлено разбирающим): ' + nm + ', ' + day + (why ? '; ' + why : ''); });
+        st = 'внесено';
+      } else
       for (const i of open_) {
         const r = v[i]; if (!String(r[6]).trim()) continue;
         const k = rowKey(r), val = k in vals ? s(vals[k], 1000) : !d.group && d.value != null ? s(d.value, 1000) : String(r[8]);
@@ -1329,19 +1334,47 @@ function manualSet() {
    тот же человек уже правил эту запись — гроша нет (free); иначе автору грош как обычно, а тот, чья прежняя принятая правка
    этого поля стояла последней, теряет грош (minus). Доход держателям с правок сверенных записей не идёт (events). */
 let CHK = null;
+/* кто составил ручной индекс записи (решение автора 03.12.2026): владельцы документа (meta) или отправители индекса храма */
+const PSEND = {};
+function indexers(page) {
+  const d = docOf(page); if (d) { const m = docMeta(d); if (m && m.owners.length) return m.owners; }
+  const t = pageTarget(page); if (!/^p:[a-z0-9-]+$/.test(t)) return [];
+  if (t in PSEND) return PSEND[t];
+  const c = CacheService.getScriptCache(), k = 'psend1_' + t; let l = null;
+  try { const h = c.get(k); if (h) l = JSON.parse(h); } catch (e) {}
+  if (!l) { l = [];
+    try { const r = UrlFetchApp.fetch('https://jankaby.com/data/parishes/' + t.slice(2) + '.json', { muteHttpExceptions: true });
+      if (r.getResponseCode() === 200) l = (JSON.parse(r.getContentText()).senders || []).map((x) => String(x.uid || '')).filter(String); } catch (e) {}
+    try { c.put(k, JSON.stringify(l), 21600); } catch (e) {} }
+  return (PSEND[t] = l);
+}
 function checkedInfo() {
   if (CHK) return CHK;
   const free = {}, minus = {}, recBy = {}, last = {};
-  /* по правкам целиком (02.12.2026): гроша нет или минус — один на правку записи, а не на каждое поле */
+  /* по правкам целиком (02.12.2026): гроша нет или минус — один на правку записи, а не на каждое поле.
+     С 03.12.2026 (решение автора): запись с принятой правкой — такая же сверенная (✓), как ручная «Проверено = да».
+     Дальнейшие правки её автора и того, кто её одобрил, гроша не дают; правка другого человека — ему грош,
+     а автор предыдущей принятой правки этой записи теряет грош. */
+  const NEW_RULE = new Date('2026-12-03T21:15:00Z').getTime(), lastF = {}, byOld = {};   /* новое правило — для правок с 03.12.2026 22:15 CET; прежние считаются как раньше */
   editGroups().forEach((g) => {
     if (g.st !== 'внесено') return;
     const r = g.r, rec = [r[5], r[4], r[3]].join('|'), a = g.uid, acc = g.rows.filter((x) => String(x[1]).trim() === 'внесено');
-    if (g.chk) {
-      if (recBy[rec] && recBy[rec][a]) free[g.key] = 1;
-      else { const lost = {}; acc.forEach((x) => { const l = last[rec + '|' + x[6]]; if (l && l !== a) lost[l] = 1; });
+    const t = r[0] instanceof Date ? r[0].getTime() : 0;
+    if (t >= NEW_RULE) {
+      if (g.chk || recBy[rec]) {
+        /* ручной индекс («Проверено = да») без принятых правок: «предыдущий автор» — составитель индекса */
+        const ix = !recBy[rec] && g.chk ? indexers(r[2]) : [];
+        if ((recBy[rec] && recBy[rec][a]) || ix.indexOf(a) >= 0) free[g.key] = 1;
+        else { const l = last[rec] || ix[0]; if (l && l !== a) minus[l] = (minus[l] || 0) + 1; }
+      }
+    } else if (g.chk) {   /* прежнее правило (01.12.2026): только «Проверено = да», минус — автору последней правки того же поля */
+      if (byOld[rec] && byOld[rec][a]) free[g.key] = 1;
+      else { const lost = {}; acc.forEach((x) => { const l = lastF[rec + '|' + x[6]]; if (l && l !== a) lost[l] = 1; });
         Object.keys(lost).forEach((l) => { minus[l] = (minus[l] || 0) + 1; }); }
     }
-    (recBy[rec] = recBy[rec] || {})[a] = 1; acc.forEach((x) => { last[rec + '|' + x[6]] = a; });
+    (byOld[rec] = byOld[rec] || {})[a] = 1; acc.forEach((x) => { lastF[rec + '|' + x[6]] = a; });
+    const m = (recBy[rec] = recBy[rec] || {}); m[a] = 1; Object.keys(g.revs || {}).forEach((x) => { m[x] = 1; });   /* автор и одобривший */
+    last[rec] = a;
   });
   return (CHK = { free, minus });
 }

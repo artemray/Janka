@@ -165,6 +165,7 @@
   await fixReady(); let src = srcRows(d.sources, srcId, id);
   if (d.sheet && !d.local && (!d.sheetShared || d.srcWhere)) try { const ss = srcList(await loadSheet(d.sheet, 'Источники', 'Архив, шифр', d.srcWhere || ''), d.sheet, d.srcWhere ? id : '').map((x) => Object.assign(x, { code: x.row['Архив, шифр'] || '' })); if (ss.length) src = ss; } catch (e) {}
   src = src.filter((x) => !d.srcYear || (x.years || '').startsWith(d.srcYear));
+  window.JankaSources = src;   /* «Где смотреть» в форме правки (pravki.js) */
   if (src.length) {
     $('src-sec').hidden = false;
     $('src-title').textContent = t('sourcesTitle');

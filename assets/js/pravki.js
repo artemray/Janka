@@ -97,6 +97,25 @@ function send(payload, id, log, onApplied, onDone) {
     .catch(() => { if (onDone) onDone(null); li.className = 'bad'; li.innerHTML = `✗ ${esc(id)} — ${esc(S.err)} <button type="button" class="linkbtn">${esc(S.retry)}</button>`; li.querySelector('button').onclick = () => { li.className = ''; li.textContent = `${id} — ${S.sending}`; go(); }; });
   go();
 }
+/* «Где смотреть» (решение автора 03.12.2026): дело, лист (кадр) и ссылка на сканы — из записи и источников страницы
+   (window.JankaSources: prihod.js / dokument.js / derevnja.js); чего нет в источниках — «не указано», не выдумывать.
+   Уходит с правкой (src), разбирающий видит, где смотреть оригинал. */
+function srcOf(row) {
+  const g = (...k) => { for (const x of k) { const v = String(row[x] || '').trim(); if (v) return v; } return ''; };
+  const list = g('Лист', 'Листы', 'Лист / кадр', 'Лист (кадр)', 'Страница'), kadr = g('Кадр');
+  const y = +(g('Год') || g('Дата', 'Дата крещения').slice(0, 4)) || 0;
+  const S_ = (window.JankaSources || []).map((x) => ({ code: x.code || (x.row && x.row['Архив, шифр']) || '', link: x.link || '', years: String(x.years || '') }));
+  const inY = (x) => { const m = x.years.match(/(\d{4})(?:\D+(\d{4}))?/); return m && y >= +m[1] && y <= +(m[2] || m[1]); };
+  const src = (y && S_.find(inY)) || (S_.length === 1 ? S_[0] : null) || S_.find((x) => x.code) || {};
+  const fs = /^[0-9A-Z]{4}-[0-9A-Z]{3,4}-[0-9A-Z]{3,4}$/.test(kadr) ? 'https://www.familysearch.org/ark:/61903/3:1:' + kadr : '';   /* кадр FamilySearch — сразу на скан */
+  return { delo: src.code || '', list, kadr, kadrLink: fs, link: /^https?:/.test(src.link || '') ? src.link : '' };
+}
+const srcText = (x) => [x.delo || L3('дело не указано', 'справа не пазначана', 'file not given'), x.list ? L3('л. ', 'арк. ', 'f. ') + x.list : L3('лист не указан', 'аркуш не пазначаны', 'folio not given'), x.kadr ? L3('кадр ', 'кадр ', 'frame ') + x.kadr : '', x.kadrLink || x.link].filter(Boolean).join(' · ');
+/* в форме: дело — ссылка на источник (сканы дела), кадр — ссылка на сам скан, если они есть */
+const srcLine = (x) => { const a = (u, t) => (u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>` : esc(t));
+  return [a(x.link, x.delo || L3('дело не указано', 'справа не пазначана', 'file not given')), esc(x.list ? L3('л. ', 'арк. ', 'f. ') + x.list : L3('лист не указан', 'аркуш не пазначаны', 'folio not given')),
+    x.kadr ? a(x.kadrLink, L3('кадр ', 'кадр ', 'frame ') + x.kadr) : ''].filter(Boolean).join(' · '); };
+
 function openDialog(i) {
   const rec = (window.JankaRecs || { list: [] }).list[i];
   if (!rec) return;
@@ -122,6 +141,7 @@ function openDialog(i) {
     <div class="fix-nav"><button type="button" class="linkbtn" data-go="${prev ?? ''}"${prev === null ? ' disabled' : ''}>← ${esc(S.prev)}</button>
       <span class="fix-rec">${/^ИСТ-/.test(row.ID) ? `${esc(L3('Источник', 'Крыніца', 'Source'))} <b>${esc(row.ID.replace(/^.*-/, ''))}</b>` : `${esc(S.rec)} <b>${esc(row.ID)}</b>`} · ${esc(rec.sheet || '')}${pos >= 0 ? ` · ${pos + 1} ${esc(S.of)} ${all.length}` : ''}</span>
       <button type="button" class="linkbtn" data-go="${next ?? ''}"${next === null ? ' disabled' : ''}>${esc(S.next)} →</button></div>
+    ${/^ИСТ-/.test(row.ID) ? '' : (() => { const x = srcOf(row); return `<p class="fix-src">${esc(L3('Где смотреть', 'Дзе глядзець', 'Where to look'))}: ${srcLine(x)}</p>`; })()}
     ${u.emailVerified ? `<form class="mem-form">
       <div class="fix-grid">${filled.map(field).join('')}</div>
       ${empty.length ? `<details class="fix-more"><summary>${esc(S.more)} (${empty.length})</summary><div class="fix-grid">${empty.map(field).join('')}</div></details>` : ''}
@@ -149,7 +169,7 @@ function openDialog(i) {
     if (!role && why.length < 5) { msg.textContent = S.whyShort; f.why.focus(); return; }
     lastWhy = why; lastAnon = f.anon.checked;
     send({ target: targetId(), doc: window.JankaDoc || '', over: rec.over ? 1 : 0, page: location.href.slice(0, 300), title: title.slice(0, 150), recId: String(row.ID), sheet: rec.sheet || '', sheetId: rec.sheetId ? `https://docs.google.com/spreadsheets/d/${rec.sheetId}/edit` : '',
-      changes, comment: why, anon: f.anon.checked, name: u.displayName || '', lang: LANG }, String(row.ID), log,
+      changes, comment: why, anon: f.anon.checked, name: u.displayName || '', lang: LANG, src: /^ИСТ-/.test(row.ID) ? '' : srcText(srcOf(row)).slice(0, 300) }, String(row.ID), log,
       () => changes.forEach((c) => { row[c.col] = c.new; }),
       next === null ? (a) => { const p = body.querySelector('.fix-end'); if (!p) return;
         if (!a) p.textContent = S.err; else if (a.applied && !a.queued) p.textContent = S.done; else if (a.applied) p.textContent = S.partly(a.applied, a.queued); else p.textContent = role ? S.doneQ : S.thanks; } : null);

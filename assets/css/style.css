@@ -1221,3 +1221,7 @@ b.hit { font-weight: 700; color: var(--ink); }
 .privet .pv-tag { justify-content: center; width: 100%; }
 .privet .pv-form input { text-align: left; }   /* внутри полей — как обычно, по левому краю */
 .privet .pv-btns { justify-content: center; }
+/* «Где смотреть» — дело, лист, сканы: в форме правки и в карточке разбора (03.12.2026) */
+.fix-src { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.fix-src a, .rz-src a { color: var(--teal); }
+.rz-src { color: var(--muted); font-size: 13px; }

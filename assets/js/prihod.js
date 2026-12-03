@@ -48,6 +48,7 @@
   }
 
   /* источники */
+  window.JankaSources = data.sources || [];   /* «Где смотреть» в форме правки (pravki.js) */
   if (data.sources && data.sources.length) {
     $('src-sec').hidden = false;
     $('src-title').textContent = t('sourcesTitle');

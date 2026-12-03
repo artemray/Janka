@@ -154,13 +154,17 @@ function draw(box, q, onPage) {
   })));
 }
 
+/* номер записи — ссылка на эту запись в таблице (?rec= подсвечивает строку); «Где смотреть» — дело, лист, сканы (03.12.2026) */
+const recLink = (e) => { const u = relPage(e.page).replace(/#.*$/, ''); return u ? u + (u.includes('?') ? '&' : '?') + 'rec=' + encodeURIComponent(e.recId) : ''; };
+const srcHTML = (t) => { if (!t) return ''; const m = /\s·\s(https?:\S+)$/.exec(t), txt = m ? t.slice(0, m.index) : t;
+  return ` · <span class="rz-src">${esc(txt)}${m ? ` · <a href="${esc(m[1])}" target="_blank" rel="noopener">${esc(L3('сканы', 'сканы', 'scans'))} ↗</a>` : ''}</span>`; };
 function card(e, i, onPage) {
   const cols = (e.fields || []).filter((f) => f.col);
   return `<article class="rz-card" data-i="${i}">
-    <p class="rz-where">${onPage ? '' : `<a href="${esc(pageOf(e))}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a> · `}${e.recId === 'новая запись' ? `<b>${esc(L3('Новая запись', 'Новы запіс', 'New record'))}</b>` : onPage && e.page ? `${esc(S.rec)} <a href="${esc(relPage(e.page))}"><b>${esc(e.recId)}</b></a>` : `${esc(S.rec)} <b>${esc(e.recId)}</b>`}${e.sheet ? ` · ${esc(e.sheet)}` : ''}<span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
+    <p class="rz-where">${onPage ? '' : `<a href="${esc(pageOf(e))}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a> · `}${e.recId === 'новая запись' ? `<b>${esc(L3('Новая запись', 'Новы запіс', 'New record'))}</b>` : recLink(e) ? `${esc(S.rec)} <a href="${esc(recLink(e))}"${onPage ? '' : ' target="_blank" rel="noopener"'}><b>${esc(e.recId)}</b></a>` : `${esc(S.rec)} <b>${esc(e.recId)}</b>`}${e.sheet ? ` · ${esc(e.sheet)}` : ''}${srcHTML(e.src)}<span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
     ${cols.length ? e.fields.map((f, k) => (f.col ? `<div class="rz-ch"><span class="rz-col">${esc(f.col)}</span>${e.recId === 'новая запись' ? '' : `<s>${esc(f.old || '—')}</s><span aria-hidden="true">→</span>`}<input class="rz-new" data-f="${k}" value="${esc(f.now)}" maxlength="1000"></div>` : '')).join('') : `<p class="mem-none">${esc(S.noCol)}</p>`}
     ${e.why ? `<p class="rz-why">${esc(e.why)}</p>` : ''}
-    <div class="rz-btns">${cols.length ? `<button type="button" class="btn-line" data-v="accept">${esc(S.accept)}</button>` : ''}<button type="button" class="btn-line rz-no" data-v="reject">${esc(S.reject)}</button><button type="button" class="linkbtn" data-v="pass">${esc(S.pass)}</button>
+    <div class="rz-btns">${cols.length ? `<button type="button" class="btn-line" data-v="accept">${esc(S.accept)}</button>` : `<button type="button" class="btn-line" data-v="accept">${esc(L3('Принять', 'Прыняць', 'Accept'))}</button>`}<button type="button" class="btn-line rz-no" data-v="reject">${esc(S.reject)}</button><button type="button" class="linkbtn" data-v="pass">${esc(S.pass)}</button>
       <input class="rz-why-in" placeholder="${esc(S.why)}" maxlength="500"></div>
     <p class="rz-res" role="status"></p>
   </article>`;
