@@ -301,13 +301,13 @@
     const stats = `<dl class="stats">${(p.stats && p.stats.o ? ['b', 'm', 'd', 'o'].filter((k) => p.stats[k]) : ['b', 'm', 'd']).map((k) => `<div><dt>${esc(t(k))}</dt><dd${p.stats ? '' : ' class="nil"'}>${p.stats && p.stats[k] != null ? p.stats[k].toLocaleString('ru-RU') : '—'}</dd></div>`).join('')}</dl>`;
     card.classList.toggle('has-icon', !!p.icon);
     card.innerHTML = `${p.icon ? `<span class="cicon" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"><img src="${esc(p.icon)}" alt=""${!p.coverage ? ' style="filter:grayscale(1)"' : ''}></span>` : ''}
-      <div><h2 class="ttl"><svg class="ti" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" style="color:${!p.coverage ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>${esc(pick(p.name))}</h2><span class="church">${esc(pick(p.church))}</span></div>
-      <span class="status">${status && !p.icon ? `<span class="dot" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"></span>` : ''}<span class="st">${[status && esc(status), p.years && `<span class="yrs-c">${esc(p.years)}</span>`].filter(Boolean).join(' · ')}</span></span>
+      <div><h2 class="ttl"><svg class="ti" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" style="color:${!p.coverage ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>${esc(pick(p.name))}</h2><span class="church">${esc(churchLine(pick(p.church)))}</span></div>
+      <div class="st-box"><span class="status">${status && !p.icon ? `<span class="dot" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"></span>` : ''}<span class="st">${[status && esc(status), p.years && `<span class="yrs-c">${esc(p.years)}</span>`].filter(Boolean).join(' · ')}</span></span>${p.page ? qLink(p, `prihod.html?p=${encodeURIComponent(p.id)}`) : ''}</div>
       ${stats}
       ${f ? quoteHTML(f, finds.length) : ''}
       ${!f && p.revStats ? `<figure class="quote"><figcaption><span class="fc"><b class="tag-fact">${esc(t('revOnly'))}</b><span class="fd">&nbsp;· ${esc(p.revStats.years)}</span></span></figcaption><blockquote>${esc(LANG === 'en' ? `${p.revStats.people.toLocaleString('en')} residents of ${p.revStats.places} places of the parish in the revision lists. The registers are not indexed yet.` : LANG === 'be' ? `${p.revStats.people.toLocaleString('ru-RU')} жыхароў ${p.revStats.places} месцаў парафіі ў рэвізскіх казках. Метрычныя кнігі пакуль не праіндэксаваныя.` : `${p.revStats.people.toLocaleString('ru-RU')} жителей ${p.revStats.places} мест прихода в ревизских сказках. Метрические книги пока не проиндексированы.`)}</blockquote></figure>` : ''}
       ${!f && p.listStats ? `<figure class="quote"><figcaption><span class="fc"><b class="tag-fact">${esc(t('listsOnly'))}</b><span class="fd">&nbsp;· ${esc(p.listStats.year)}</span></span></figcaption><blockquote>${esc(LANG === 'en' ? `${p.listStats.people.toLocaleString('en')} parishioners in ${p.listStats.hh} households, ${p.listStats.places} places — by name, age and household.` : LANG === 'be' ? `${p.listStats.people.toLocaleString('ru-RU')} парафіян у ${p.listStats.hh} дварах, ${p.listStats.places} населеных пунктаў — з імёнамі, узростам і дварамі.` : `${p.listStats.people.toLocaleString('ru-RU')} прихожан в ${p.listStats.hh} дворах, ${p.listStats.places} населённых пунктов — с именами, возрастом и дворами.`)}</blockquote></figure>` : ''}
-      ${p.page ? qLink(p, `prihod.html?p=${encodeURIComponent(p.id)}`) + `<a class="btn-line" href="prihod.html?p=${encodeURIComponent(p.id)}">${esc(t('openParish'))}</a>` : ''}`;
+      ${p.page ? `<a class="btn-line" href="prihod.html?p=${encodeURIComponent(p.id)}">${esc(t('openParish'))}</a>` : ''}`;
     /* длинное название не переносится: уменьшаем шрифт, чтобы поместилось рядом со значком */
     const h = card.querySelector('h2.ttl');
     if (h) {
@@ -394,13 +394,13 @@
     const stats = last ? `<dl class="stats vst">${(lstStat ? [['hh', last.households], ['recsW', last.n]] : [['hh', last.households], ['men', last.m], ['women', last.f]]).map(([k, n]) => `<div><dt>${esc(t(k))}</dt><dd>${n == null ? '—' : Number(n).toLocaleString('ru-RU')}</dd></div>`).join('')}</dl>
       <span class="byrev">${esc((last.kind === 'inv' ? t('byInv') : last.kind === 'list' ? t('byList') : t('byRev')).replace('%', last.year))}</span>` : '';
     card.innerHTML = `
-      <div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="15" height="15"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(pick(v.name))}</h2><span class="church">${esc(pick(v.kind))}${parish ? ` · ${esc(t('parishWord'))}: <a href="#" data-goto="${esc(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</span><span class="holders" hidden></span>${walk}</div>
+      <div><h2 class="ttl">${MODE_ICON.v.replace('class="mi" width="15" height="15"', 'class="ti house" width="19" height="19" style="color:var(--teal)"')}${esc(pick(v.name))}</h2><span class="church">${esc(pick(v.kind))}${parish ? ` · ${esc(t('parishWord'))}: <a href="#" data-goto="${esc(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</span><span class="holders" hidden></span>${walk}${v.page ? qLink(v, v.oid ? `derevnja.html?o=${encodeURIComponent(v.oid)}` : `derevnja.html?v=${encodeURIComponent(v.id)}`) : ''}</div>
       <div class="revs">${yearsLine(revs)}</div>
       ${stats}
       ${v.owner && !vf ? `<span class="owner">${esc(t('owner').replace('%', v.owner.year))}: ${esc(pick(v.owner))}</span>` : ''}
       ${vf ? quoteHTML(vf, vfs.length).replace('class="quote"', 'class="quote vq"') : ''}
       ${v.demo ? `<span class="demo">${esc(t('demo'))}</span>` : ''}
-      ${v.page ? qLink(v, v.oid ? `derevnja.html?o=${encodeURIComponent(v.oid)}` : `derevnja.html?v=${encodeURIComponent(v.id)}`) : ''}${v.page ? `<a class="btn-line" href="${v.oid ? `derevnja.html?o=${encodeURIComponent(v.oid)}` : `derevnja.html?v=${encodeURIComponent(v.id)}`}">${esc(t('openVillage'))}</a>` : `<span class="btn-line off">${esc(t('pageSoon'))}</span>`}`;
+      ${v.page ? `<a class="btn-line" href="${v.oid ? `derevnja.html?o=${encodeURIComponent(v.oid)}` : `derevnja.html?v=${encodeURIComponent(v.id)}`}">${esc(t('openVillage'))}</a>` : `<span class="btn-line off">${esc(t('pageSoon'))}</span>`}`;
     holdersLine(card, v.oid ? 'o:' + v.oid : 'v:' + v.id);
     /* много отметок документов — факт не помещается: убираем его, кнопка «Место и документы» важнее */
     const vq = card.querySelector('.quote.vq'), btn = card.querySelector('.btn-line'), over = () => !!btn && btn.getBoundingClientRect().bottom > card.getBoundingClientRect().bottom - 2;
@@ -516,7 +516,7 @@
       return qw1.length && qw1.every((q) => x.w.some((w) => w.startsWith(q) || (q.length > 3 && lev(w, q) <= 1))) ? 3 : 9;
     };
     const sub = (x) => {
-      if (x.k === 'c') return [pick(x.o.church || {}) || S.church].filter(Boolean).join('');
+      if (x.k === 'c') return [churchLine(pick(x.o.church || {})) || S.church].filter(Boolean).join('');
       const c = x.o.parish && places.find((p) => p.id === x.o.parish);
       return [pick(x.o.kind || {}), c ? pick(c.name) : x.o.region ? pick(x.o.region).split(',')[0] : '', x.o.lat == null ? S.noPt : ''].filter(Boolean).join(' · ');
     };

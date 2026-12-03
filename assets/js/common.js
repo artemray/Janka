@@ -471,6 +471,7 @@ function churchLine(s) {
     .replace(/,\s*(с|з)\s+1839\s+(года|г\.)\s+(православная|праваслаўная)/gi, '')
     .replace(/,\s*Orthodox from 1839/gi, '')
     .replace(/,\s*(униатская|православная|уніяцкая|праваслаўная|Uniate|Orthodox)(?=\s*[,·(]|\s*$)/gi, '')
+    .replace(/\bBasilian Uniate church\b/g, 'Basilian church')
     .replace(/\s+\(/g, ' (');
 }
 function fmtDate(d) { const m = /^(\d{4})-(\d{2})-(\d{2}|…|\?\?)/.exec(d || ''); return m ? `${m[3]}.${m[2]}.${m[1]}` : (d || ''); }
