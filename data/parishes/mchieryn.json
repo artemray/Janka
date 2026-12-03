@@ -1,0 +1,66 @@
+{
+ "id": "mchieryn",
+ "name": {
+  "ru": "Мхерин",
+  "be": "Мхерын",
+  "en": "Mchieryn"
+ },
+ "church": {
+  "ru": "Мхеринская церковь, униатская, затем православная · Борисовский уезд",
+  "be": "Мхерынская царква, уніяцкая, потым праваслаўная · Барысаўскі павет",
+  "en": "Church of Mchieryn, Uniate, later Orthodox · Barysaŭ district"
+ },
+ "rite": "east",
+ "panorama": "img/mchieryn-panorama.webp",
+ "description": {
+  "ru": "Униатская, затем православная церковь в селе Мхерин Борисовского уезда. В индексе — метрические книги крещений 1776–1812 годов (НИАБ, ф. 136, оп. 13, д. 836): 768 записей; 1779 и 1780 годов в деле нет. Индекс составлен с помощью ИИ, записи переданы в написании книги.",
+  "be": "Уніяцкая, потым праваслаўная царква ў сяле Мхерын Барысаўскага павета. У індэксе — метрычныя кнігі хрышчэнняў 1776–1812 гадоў (НГАБ, ф. 136, воп. 13, спр. 836): 768 запісаў; 1779 і 1780 гадоў у справе няма. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі.",
+  "en": "A Uniate, later Orthodox church in the village of Mchieryn, Barysaŭ district. The index covers the baptism registers of 1776–1812 (NIAB, f. 136, inv. 13, file 836): 768 entries; 1779 and 1780 are missing from the file. The index was made with AI; entries keep the spelling of the book."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/mchieryn/kreshchenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/mchieryn-1776-1812-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/mchieryn-1776-1812.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/mchieryn/kreshchenija.csv"
+  }
+ ],
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 836",
+   "years": "1776–1812",
+   "records": "крещения 768",
+   "link": ""
+  }
+ ],
+ "alt": "Мхерин Мхерын Mchieryn Борисовский",
+ "senders": [
+  {
+   "name": "Константин",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1776–1812",
+    "be": "метрычныя кнігі 1776–1812",
+    "en": "metric books, 1776–1812"
+   },
+   "uid": "Onaqnbx8lOUVSr4clr9YkeeGGXG3"
+  }
+ ],
+ "chartNote": {
+  "ru": "1779 и 1780 годов в деле нет",
+  "be": "1779 і 1780 гадоў у справе няма",
+  "en": "1779 and 1780 are missing from the file"
+ }
+}

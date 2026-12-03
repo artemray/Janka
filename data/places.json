@@ -2321,5 +2321,29 @@
   "page": true,
   "alt": "Шацилки Шацілкі Šacilki Szacilki Светлогорск Светлагорск костёл касцёл kościół",
   "selective": true
+ },
+ {
+  "id": "mchieryn",
+  "name": {
+   "ru": "Мхерин",
+   "be": "Мхерын",
+   "en": "Mchieryn"
+  },
+  "church": {
+   "ru": "Мхеринская церковь, униатская",
+   "be": "Мхерынская царква, уніяцкая",
+   "en": "Church of Mchieryn, Uniate"
+  },
+  "rite": "east",
+  "lat": 54.523554,
+  "lng": 28.881151,
+  "coverage": 1,
+  "years": "1776–1812",
+  "stats": {
+   "b": 768
+  },
+  "icon": "img/mchieryn-icon.webp",
+  "page": true,
+  "alt": "Мхерин Мхерын Mchieryn Mcheryn Борисовский"
  }
 ]

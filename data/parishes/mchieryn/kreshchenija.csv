@@ -1,0 +1,769 @@
+ID,№,Лист,Дата,Год,Пол,Имя ребёнка,Имя при миропомазании,Отец,Мать,Фамилия (как в книге),Деревня / откуда кумовья,Восприемник,Восприемница,Дата рождения,Проверено,Кадр
+MCH-K-0001,1,2,1776-01-01,1776,ж,Melania,,Jakuba Skarubow,Ahafij Skarubow,,Poharatego,"Sidora Kałasnia, Ewhenij Szatakowich (?) z teyże Wioski Poharatego",,,,3Q9M-CSM4-GT1Q
+MCH-K-0002,2,2,1776-01-10,1776,м,Jan,,Hryszki Miadzielcow,Tatiany Miadzielcow,,Poharetego,"Daniły Basackiego, Ewdokij Skarubickiey z teyże wioski Poharetego",,,,3Q9M-CSM4-GT1Q
+MCH-K-0003,3,2,1776-01-10,1776,м,Jan,,Daniły Miadzielcow,Marij Miadzielcow,,Podalcowa,"Asipk[a] Kazła, Xenij Miadzielcowey z teyże wioski Podalcowa",,,,3Q9M-CSM4-GT1Q
+MCH-K-0004,4,2,1776-01-10,1776,ж,Tatiana,,Achrema Siewierynow,Marij Siewierynow,,Imchirzyna,"Wasyla Zyzniewskiego, Parasi Kaykiewiczowey z teyże wioski Imchirzyna",,,,3Q9M-CSM4-GT1Q
+MCH-K-0005,5,2,1776-01-17,1776,ж,Tatiana,,Andreia Zyzniewskich,Natalij Zyzniewskich,,Imchirzyna,"Isaka Kapacza z wioski Szamek, Ahafij Miadzielcowey z wioski Podalcowa",,,,3Q9M-CSM4-GT1Q
+MCH-K-0006,6,2,1776-01-24,1776,ж,Xenia,,Awsieja Charytonczykow,Ahafij Charytonczykow,,Poharetego,"Jakuba Jarmakowicza, Darij Szytaczyki z teyże Wioski Poharetego",,,,3Q9M-CSM4-GT1Q
+MCH-K-0007,7,2,1776-01-24,1776,ж,Tatiana,,Andreia Miadzielcow,Kacieryny Miadzielcow,,Podalcowa,"Ywana Kazła z wioski Imchirzyna, Awdiuch[i] Patamarzych[i] z Podalcowa",,,,3Q9M-CSM4-GT1Q
+MCH-K-0008,8,2,1776-03-14,1776,м,Kondrat,,Alexija Miadzielcow,Chadosi Miadzielcow,,Podalcowa,"Siamiona Czarneckiego z wioski Michaiowki, Awkini Łysakowey z wioski Hradki (?)",,,,3Q9M-CSM4-GT1Q
+MCH-K-0009,9,2,1776-03-20,1776,ж,Ahafia,,Sciepana Patamarow,Matrony Patamarow,,Podalcowa,"Klimaty Jarmakowicza (?) z wioski Poharetego, Prosi Drynkowey z wioski Imchirzyna",,,,3Q9M-CSM4-GT1Q
+MCH-K-0010,10,2 об.,1776-03-27,1776,м,Wasila,,Ysaka Kapaczow,Parasi Kapaczow,,Szamek,"Wasila Kandypauy (?) z Wioski Krasnatuczky, Ahaffi Kapaczowey z Wioski Szamek",,,,3Q9M-CSM4-G1WM
+MCH-K-0011,11,2 об.,1776-05-01,1776,ж,Ahaffia,,Prakopa Kaykiewiczow,Parasi Kaykiewiczow,,Imchirzyna,"Hryszky Kuczynskiego z Wioski Imchirzyna, Natali Łyzniewskiey (?) z Wioski Imchirzyna",,,,3Q9M-CSM4-G1WM
+MCH-K-0012,12,2 об.,1776-05-08,1776,ж,Aryny,,Nikypera Awsiukow,Matani Awsiukow,,Imchirzyna,"Marcina Rybskiego z Wioski Imchirzyna, Affi Miakuszkiney z Wioski Imchirzyna",,,,3Q9M-CSM4-G1WM
+MCH-K-0013,13,2 об.,1776-06-19,1776,м,Lawona,,Ywana Kazłowych,Mariy Kazłowych,,Imchirzyna,"Wasila Zyzniewskiego z Wioski Imchirzyna, Parasi Hrybaczowey z Wioski Imchirzyna",,,,3Q9M-CSM4-G1WM
+MCH-K-0014,14,2 об.,1776-06-26,1776,м,Dawyda,,Kuzyty Chwastkow (?),Pataniey Chwastkow,,Elaszowky,"Andreia Madzielca z Wioski Padalcowa, Aryney Bokrynowey z Wioski Elaszowky",,,,3Q9M-CSM4-G1WM
+MCH-K-0015,15,2 об.,1776-07-10,1776,м,Prakopa,,Ysaka Madzielcow,Dari Madzielcow,,Paharetaho,"Yakowa Skarubky z Wiosky Paharetaho, Ahapa Kałaszniowey z Wioski Paharetaho",,,,3Q9M-CSM4-G1WM
+MCH-K-0016,16,2 об.,1776-07-20,1776,ж,Maryny,,Kuzmy Chmielniow,Piokty Chmielniow,,Paharetaho,"Wasyla Szytakowaho (?) z Wioski Paharetaho, Dari Szcebietowe z Wiosky Padharetaho",,,,3Q9M-CSM4-G1WM
+MCH-K-0017,17,3,1776-10-09,1776,ж,Zosia,,Kuzyty Chwastkow,Pataniey Chwastkow,,Alaszowki,"Chwiedora Pałdmarca (?) z Wioski Padalcowa, Ahapa Madziełcowa z Wioski Padalcowa",,,,3Q9M-CSM4-G1WM
+MCH-K-0018,18,3,1776-10-16,1776,м,Karpa,,Antona Biadrycich (?),Chimy Biadrycich (?),,Imchirzyna,"Achrema Kaykiewicza z Wioski Imchirzyna, Kacierzyny Hrybaczowey z Wioski Imchirzyna",,,,3Q9M-CSM4-G1WM
+MCH-K-0019,19,3,1776-10-20,1776,м,Karpa,,Klamity Karpiwych,Chwiesi Karpiwych,,Paharetaho,"Banadyki Kałasniowaho z Wioski Paharetaho, Ahapy Skarubki z Wioski Paharetaho",,,,3Q9M-CSM4-G1WM
+MCH-K-0020,20,3,1776-11-02,1776,м,Jana,,Michalki Czereyskich,Pataniey Czereyskich,,Paharetaho,"Jakowa Skarubki z Wioski Pahareta, Uscini Kałasniowey z Wiosky Paharetaho",,,,3Q9M-CSM4-G1WM
+MCH-K-0021,21,3,1776-11-06,1776,м,Janka,,Sciepana Lahkich,Hrypiny Lahkich,,Padalcowa,"Sidora Kałasnia z Wioski Padalcowa, Parasi Madzielcowey z Wiosky Padalcowa",,,,3Q9M-CSM4-G1WM
+MCH-K-0022,22,3 об.,1777-01-01,1777,м,Karpa,,Jakoszka (?) [Kazłow],Pataniey Kazłow,,Jmchirzyna,Jwana Kazła; Natali Łysniewohay (?),,,,3Q9M-CSM4-G144
+MCH-K-0023,23,3 об.,1777-01-01,1777,ж,Małani,,Wasiła [Szytakow],Chimy Szytakow,,Paharetahe,Lawona Kałasnia (?); Maryany Miadziatcowey,,,,3Q9M-CSM4-G144
+MCH-K-0024,24,3 об.,1777-01-22,1777,ж,Taciany,,Chwiedora [Miatuskow],Hany Miatuskow,,Jmchirzyna,Wasiła Kazła; Marij Kazikiewiczowey (?),,,,3Q9M-CSM4-G144
+MCH-K-0025,25,3 об.,1777-02-11,1777,м,Sydora,,Hryszki [Makuskow (?)],Ahapy Makuskow (?),,Jmchirzyna,Sciepana Kapacza z Szamek; Awdulichi Biał…kiey (?) z Jmchirzyna,,,,3Q9M-CSM4-G144
+MCH-K-0026,26,3 об.,1777-04-07,1777,м,Arciema,,Astapki [Kudrysow],Katryny Kudrysow,,Jmchirzyna,Pałuka Kaykiewicza (?) z Jmchirzyna; Pihły (?) Kamarowey z Kapaczewki,,,,3Q9M-CSM4-G144
+MCH-K-0027,27,3 об.,1777-04-30,1777,м,Siamiona,,Hryski [Kuczynskich (?)],Kasi Kuczynskich (?),,Jmchirzyna,Asipa Hry… (?) z Jmchirzyna; Chrysci… (?) Chrybaczowey,,,,3Q9M-CSM4-G144
+MCH-K-0028,28,3 об.,1777-06,1777,м,Kiryła,,Klamiaty (?) [Karpowych],Pataniey Karpowych,,Paharetego,Wasiła Szytaka z Paharetego; Kaciaryny Miadz… (?) z Paharetego,,,,3Q9M-CSM4-G144
+MCH-K-0029,29,4,1777-11-08,1777,м,Siarkieia,,Sidora [Kałasniowych],Chadosij Kałasniowych,,Paharetahe,Jakima Kamara z Kapaczewki; Maryj Miadziatcowey z Paharetego,,,,3Q9M-CSM4-G144
+MCH-K-0030,30,4,1777-11-08,1777,м,Michała,,Banadysia (?) [Kałasniowych],Hapy Kałasniowych,,Paharetahe,Apanasa Charytonczyka; Darij Szytakowey,,,,3Q9M-CSM4-G144
+MCH-K-0031,31,4,1777-11-12,1777,ж,Aksiniu,,Hnata [Miadziatcowych],Prosi Miadziatcowych,,Podałcowa,Akieia Kaikiewicza z Jmchir…; Chadosi Miadziatcowey z Podałcowa,,,,3Q9M-CSM4-G144
+MCH-K-0032,32,4,1777-11-12,1777,м,Minu,,Harasima [Miadzietcowych],Parasij Miadzietcowych,,Podałcowe,Janki Miadzietca z Podałcowa; Hrypiny Łyskowey (?) z Michiejowski (?),,,,3Q9M-CSM4-G144
+MCH-K-0033,33,4,1778-01-21,1778,м,Hryhora,,Sidora [Hrebiuniow (?)],Kaciariny Hrebiuniow (?),,Paharetahe,Wasiła Charytonczyk z Paharetahe; Hrypiny Szytakowey z Paharetego,,,,3Q9M-CSM4-G144
+MCH-K-0034,34,4 об.,1778-03-25,1778,м,Jakowa,,Apanasa Chritonczykow,Matuny Chritonczykow,,Paharetaho,"Ysaka Miadzielca y Parasi Miadzielcowey, z wioski Paharetaho",,,,3Q9M-CSM4-GTBZ
+MCH-K-0035,35,4 об.,1778-03-25,1778,ж,Maria,,Michałki Drinkow,Prosi Drinkow,,Jmchirzyna,"Hryski Drinki, wioski Jmchir[zyna], y Azuchy (?) Pałamarowey z wioski Padalewa",,,,3Q9M-CSM4-GTBZ
+MCH-K-0036,36,4 об.,1778-04-01,1778,ж,Maria,,Chlimona Szczybietow,Dariy Szczybietow,,Paharetaho,Ysaka Miadzielca y Aksini Sapronowey z wioski Pahar[etaho],,,,3Q9M-CSM4-GTBZ
+MCH-K-0037,37,4 об.,1778-04-08,1778,ж,Maria,,Romana Połotkow,Kastus(i) (?) Połotkow,,Szamek,"Ysaka Rapacza z wioski Szamek, Maiana (?) Kandybaiłowa z wioski Krasnałuczky",,,,3Q9M-CSM4-GTBZ
+MCH-K-0038,38,5,1781-01-08,1781,ж,Tatiana,,Jakowa Łarmałow (?),Kacieryny Łarmałow (?),,Poharełego,Awsieia Charytonczyka y Awhinki Karpowey z teyże wioski Poharełego,,,,3Q9M-CSM4-GTBZ
+MCH-K-0039,39,5,1781-01-21,1781,ж,Ewkenia,,Sciepana Łohcich,Rypiny Łohcich,,Podalowa,Sidora Miadzielca y Matruny Paramanowey z teyże wioski Podalowa,,,,3Q9M-CSM4-GTBZ
+MCH-K-0040,40,5,1781-02-03,1781,ж,Ewdokia,,Cita Miadzielcow,Akafii Miadzielcow,,Poharełego,Sciepana Miadzielca y Akafii Karpowey z teyże wioski Poharełego,,,,3Q9M-CSM4-GTBZ
+MCH-K-0041,41,5,1781-04-16,1781,ж,Aryna,,Andrya Lyzniewskich,Natalli Lyzniewskich,,Jmchirzyna,Janka Rapacza y Maryi Rapaczowey z wioski Szamek,,,,3Q9M-CSM4-GTBZ
+MCH-K-0042,42,5,1781-04-20,1781,ж,Awdocia,,Chalimona Basackich,Dariy Basackich,,Paharetaho,Ysaka Miadzielca y Channy Jarmakowizowey z teyże wioski Paharełego,,,,3Q9M-CSM4-GTBZ
+MCH-K-0043,43,5,1781-05-02,1781,м,Jakow,,Sidora Hrebeniow,Ekateryny Hrebeniow,,Paharetaho,Stasia Basackaho y Natali Skarubiny z teyże wioski Paharetaho,,,,3Q9M-CSM4-GTBZ
+MCH-K-0044,44,5 об.,1781-05-02,1781,м,Jakow,,Janki [Hrybaczow],Anny Hrybaczow,,Paharetaho,Piatrysia Charytonczyka (?); Alesi Jarmakowych,,,,3Q9M-CSM4-GT1Z
+MCH-K-0045,45,5 об.,1781-06-06,1781,м,Jsak,,Stefana [Nieczajowych],Zienowi Nieczajowych,,ymchirzyna,Janki Konoczyka (?); Hrypiny Kudrysowa,,,,3Q9M-CSM4-GT1Z
+MCH-K-0046,46,5 об.,1781-07-24,1781,м,Stefan,,Siamiona [Miatuskow],Ahafij Miatuskow,,Podalcowa,Chalimona Basackaho z Pah…; Kasi Żyżniewskiey z ymchirzyna,,,,3Q9M-CSM4-GT1Z
+MCH-K-0047,47,5 об.,1781-08-06,1781,м,Jsak,,Kuźmy [J…kow (?)],Ahapij J…kow (?),,Poharetaho,Lawona Kałasnia; Ahafij Charytonczykowey,,,,3Q9M-CSM4-GT1Z
+MCH-K-0048,48,6,1781-08-08,1781,м,Jsak,,Apanasa [Kudrysow],Małani Kudrysow,,ymchirzyna,Jana Kazła; … Biadryckaho (?),,,,3Q9M-CSM4-GT1Z
+MCH-K-0049,49,6,1781-08-15,1781,ж,Natalka,,Antona [Biadryckich],Jefymij (?) Biadryckich,,ymchirzyna,Achrema Kaikiewicza; Tatiany Kudrusowych,,,,3Q9M-CSM4-GT1Z
+MCH-K-0050,50,6,1781-11-14,1781,м,Lawon,,Pawluka [Kuczyńskich (?)],Ekaterzyny Kuczyńskich (?),,ymchirzyna,Wasiła Kazła; Hrypiny Wadeckich,,,,3Q9M-CSM4-GT1Z
+MCH-K-0051,51,6,1782-01,1782,м,Stefan,,Michałki [Miadzielcow],Natali Miadzielcow,,Podalcowa,Makara Kaywałapa (?) z Podalca; Hrypiny Kazłowey,,,,3Q9M-CSM4-GT1Z
+MCH-K-0052,52,6,1782-01-22,1782,м,Adam,,Jana [Miadzialow],Łofij (?) Miadzialow,,Padalcowa,Jakuba Swirydowicza z Poharetego; Ahafij z Mcheryna,,,,3Q9M-CSM4-GT1Z
+MCH-K-0053,53,6 об.,1782-03-06,1782,м,Harasima,,Jakowa Skarubkow,Ahafij Skarubkow,,Paharetego,"Janki Kałasnia, Awkini Skaławinoz (?) z teyże wioski Paharetego",,,,3Q9M-CSM4-GT11
+MCH-K-0054,54,6 об.,1782-03-25,1782,м,Cimiocha,,Siomiona Kaykiewiczow,Ahafii Kaykiewiczow,,Ychirzyna (?),"Anbrosa Kamara z Wioski Kapaczewki, Katryny Kamarowey z Wioski Kapa[cze]",,,,3Q9M-CSM4-GT11
+MCH-K-0055,55,6 об.,1782-08-03,1782,м,Prachora,,Hryhora Konowczykow,Ahafij Konowczykow,,Ymchirzyna,"Antona Biadrycich (?), Patanij Kałłowey (?) z teyże wioski Ymchir[zyna]",,,,3Q9M-CSM4-GT11
+MCH-K-0056,56,6 об.,1782-08-03,1782,м,Jermat,,Lawrena Drynkow,Chadosi Drynkow,,Imchirzyna,"Wasila Kazła, Ahafij Miakuszkowey z teyże wioski Imchirzyna",,,,3Q9M-CSM4-GT11
+MCH-K-0057,57,6 об.,1782-08-23,1782,м,Amiljan,,Cita (?) Drynkow,Chadosi Drynkow,,Imchirzyna,"Dimocha Kucryca (?), Matrony Kazłowey z teyże wioski Imchirzyna",,,,3Q9M-CSM4-GT11
+MCH-K-0058,58,6 об.,1782-08-27,1782,ж,Natala,,Chwiodora Kałasniow,Patanij Kałasniow,,Paharetego,"Janki Chmielnicza (?), Marij Baranowey z teyże wioski Paharetego",,,,3Q9M-CSM4-GT11
+MCH-K-0059,59,7,"1782, число 21 (?)",1782,ж,Natallia,,Awdakima Lakotkow,Ahafij Lakotkow,,Szamek,"Wasila Kandybat[y] z wioski Krasnatuczki, Taciany Lakotkowey z wioski Szam[ek]",,,,3Q9M-CSM4-GT11
+MCH-K-0060,60,7,1782-10-02,1782,ж,Uscinia,,Alexandry Miadzielcow,Chadosi Miadzielcow,,Padalcowa,"Antona Ałochinowicza z wioski Michiawki (?), Marij Rybskiey",,,,3Q9M-CSM4-GT11
+MCH-K-0061,61,7,1782-10-22,1782,м,Andrey,,Jermata Czarnuchinych,Jewdoki Czarnuchinych,,Szamek,"Janki Chwateckaho z wioski Krasnatuczki, Ahafij Patamarowey z wioski Podalcowa",,,,3Q9M-CSM4-GT11
+MCH-K-0062,62,7,1782-12-26,1782,ж,Nosta,,Lawona Kałasniow,Patałij Kałasniow,,Paharetaho,"Jakowa Skarubki, Daryi Basackiey wszyscy z Paha[retaho]",,,,3Q9M-CSM4-GT11
+MCH-K-0063,63,7,1783-01-01,1783,ж,Tatiana,,Wasyla Szytakow,Chimy Szytakow,,Poharetaho,"Lawona Kałasnia, Ahofij Skarubcz[y] wszyscy z Poharetah[o]",,,,3Q9M-CSM4-GT11
+MCH-K-0064,64,7,1783-01-01,1783,м,Wasila,,Jermata Miadzielcow,Hchty (?) Miadzielcow,,Podalcowa,"Sciepana Patamara, Parasij Miadzielcowey wszyscy z Podal[cowa]",,,,3Q9M-CSM4-GT11
+MCH-K-0065,65,7 об.,1783-04-30,1783,м,Wasil,,Petruna Patamarow,Matruny Patamarow,,Podolca,"Klima Jarmakowicza, Jefrosynji Miadzielcowey ze wsi Paharetey",,,,3Q9M-CSM4-GY94
+MCH-K-0066,66,7 об.,1783-08-01,1783,ж,Hanna,,Jakowa Natalowiczow,Katerzyny Natalowiczow,,Paharataho,"Awsieja Chrytonczyka, Łanowyi (?) Chrytonczykowey ze wsi Paharedey",,,,3Q9M-CSM4-GY94
+MCH-K-0067,67,7 об.,1783-08-01,1783,м,Stefan,,Harasima Kapaczowow,Krystyny Kapaczowow,,Szamek,"Jermat[a] Czar[nu]ch[i] (?), Darii Mickowey (?) z wioski Szamek",,,,3Q9M-CSM4-GY94
+MCH-K-0068,68,7 об.,1783-08-21,1783,м,Kuzma,,Spianasa Kudrysow,Madami Kudrysow,,Imchirzyna,"Jana Kazła, Kokelij Drynkowey (?) z wioski Imchirzyna",,,,3Q9M-CSM4-GY94
+MCH-K-0069,69,7 об.,1783-10-01,1783,м,Jan,,Jana Madzielcow,Ahafiy Madzielcow,,Paharetaho,"Hryski Karaka (?) z wioski Hryckowicz, Agaty Zyzniewskiey z wioski Imchirzyna",,,,3Q9M-CSM4-GY94
+MCH-K-0070,70,8,1783-10-01,1783,ж,Parascewia,,Kadrata Hrybaczow,Aksini Hrybaczow,,Imchirzyna,"Wasila Zyzniewskiego, Taciany Kudrysowey z teyże wioski Imchirzyna",,,,3Q9M-CSM4-GY94
+MCH-K-0071,71,8,1783-10-06,1783,ж,Tekla,,Wasila Kazłow,Matruny Kazłow,,Imchirzyna,"Hnata Miadzielca z wioski Padalcowa, Ewdoki Ławkanow (?) z wioski Borkow",,,,3Q9M-CSM4-GY94
+MCH-K-0072,72,8,1783-10-06,1783,ж,Aryna,,Awsieja Chrytonczykow,Ahafiy Chrytonczykow,,Paharetaho,"Jakowa Jarmakowicza, Dariy Szytakowey z teyże wioski Paharetaho",,,,3Q9M-CSM4-GY94
+MCH-K-0073,73,8,1783-11-03,1783,ж,Aryna,,Hryski Kuczynskich,Kasi Kuczynskich,,Imchirzyna,"Teodora Bohusyna (?) ze wsi Elaszowski, Tatiany Hrybaczowey ze wsi Imchirzyna",,,,3Q9M-CSM4-GY94
+MCH-K-0074,74,8,1783-12-10,1783,ж,Anna,,Michałki Drynkow,Prosi Drynkow,,Padalcowa,"Hryski Drynki z wsi [нрзб.]kow (?), Matrony Patamarowey z wioski Padalcowa",,,,3Q9M-CSM4-GY94
+MCH-K-0075,75,8,1783-12-10,1783,ж,Anna,,Achrema Chrytonczykow,Katryny Chrytonczykow,,Paharetaho,"Chalimona Basackaho, Dariy Szytakowey z teyże wsi",,,,3Q9M-CSM4-GY94
+MCH-K-0076,76,8,1783-12-17,1783,м,Jakub,,Mikołaia Czarnuchow,Kuliny Czarnuchow,,Szamek,"Waski Walkuty (?), Tekli Raiewiczowey z teyże wsi",,,,3Q9M-CSM4-GY94
+MCH-K-0077,77,8,1783-12-17,1783,ж,Nasta,,Jwana Charytonczykow,Axinij Charytonczykow,,Pahare[tego],"Chalimona Basackaho, Darij Szytakowey z teyże wsi",,,,3Q9M-CSM4-GY94
+MCH-K-0078,78,8 об.,1783-12-24,1783,м,Jewstaffia,,Banadyzia Kalasniow,Ahafij Kalasniow,,Paharełaho,Apanasa Charytonczyka y Darij Bałackiey (?) z teże wsi,,,,3Q9M-CSM4-G1QB
+MCH-K-0079,79,8 об.,1784-01-07,1784,ж,Awkinia,,Chwiedara Charytonczykow,Awduchi Charytonczykow,,Paharełaho,Chwiedara Kalasnia y Alesi Chrytonczykowey z teże wsi,,,,3Q9M-CSM4-G1QB
+MCH-K-0080,80,8 об.,1784-01-14,1784,ж,Matania,,Steffana Niciaiow,Zienowij Niciaiow,,Jmchirzyna,Janki Konawczyka (?) y Chimy Biadryckiey z teyże wsi,,,,3Q9M-CSM4-G1QB
+MCH-K-0081,81,8 об.,1784-02-02,1784,м,Anton,,Awsieja Charytonczykow,Ahapy Charytonczykow,,Paharełaho,Jakowa Karpowa y Darij Szytakowey z teyże wsi,,,,3Q9M-CSM4-G1QB
+MCH-K-0082,82,8 об.,1784-02-24,1784,ж,Ahapa,,Steffana Rawikow (?),Parasi Rawikow (?),,Padałcowa,Wasiła Kozła y Darji Szytakowey z teże wsi,,,,3Q9M-CSM4-G1QB
+MCH-K-0083,83,9,1784-03-06,1784,ж,Hrypina,,Małacha Charytaczyłow (?),Kaciaryny Charytaczyłow (?),,Paharełaho,Banadyzia Klinskaho (?) y Hanny Chrytaczyłowey z teże wsi,,,,3Q9M-CSM4-G1QB
+MCH-K-0084,84,9,1784-04-02,1784,м,Cimoch,,Jakusza Kozłow,Pałaniey Kozłow,,Jmchirzyna,Iwana Kozła y Natalli Żyzniewskiey z teże wsi,,,,3Q9M-CSM4-G1QB
+MCH-K-0085,85,9,1784-04-18,1784,м,Anton,,Awsieja Kurpienkow (?),Kuliny Kurpienkow (?),,Szamek,Jakowa Szłaciaka (?) y Maryj Drynkowey z teże wsi,,,,3Q9M-CSM4-G1QB
+MCH-K-0086,86,9,1784-06-09,1784,ж,Pałachija,,Apanasa Chrutaczyłow (?),Zienowij Chrutaczyłow (?),,Paharełaho,Isaka Miadzialca y Ahafij Jarmakowey z teże wsi,,,,3Q9M-CSM4-G1QB
+MCH-K-0087,87,9,1784-06-16,1784,ж,Hrypina,,Kuzmy Jarmakowych,Parasi Jarmakowych,,Paharełaho,Ławona Kuka y Ahapy Chrytaczyłowey z teże wsi,,,,3Q9M-CSM4-G1QB
+MCH-K-0088,88,9,1784-06-23,1784,м,Sidar,,Piotra Szumskich,Hanny Szumskich,,Padałcowa,Janka Chryłaczyła (?) y Piokły Saławinoy (?) z teże wsi,,,,3Q9M-CSM4-G1QB
+MCH-K-0089,89,9,1784-07-23,1784,ж,Nasta,,Pawluha Kuczynskich,Kaciaryny Kuczynskich,,Jmchirzyna,Wasiła Kozła y Hrypiny Kudrycowey z teże wsi,,,,3Q9M-CSM4-G1QB
+MCH-K-0090,90,9,1784-07-23,1784,м,Ehan (?),,Nikipera Drynkow,Matanij Drynkow,,Jmchirzyna,Wasiła Kozła y Ahapy Basachowey z teże wsi,,,,3Q9M-CSM4-G1QB
+MCH-K-0091,91,9,1784-09-08,1784,м,Michałka,,Siamiona Kaykowskich,Ahafij Kaykowskich,,Jmchirzyna,Ambroza Murański (?) y Hrypiny Kamarowey z wioski Kopaczewki,,,,3Q9M-CSM4-G1QB
+MCH-K-0092,92,9,1784-10-29,1784,ж,Nastazja,,Cita Drynkow,Chadosi Drynkow,,Jmchirzyna,Cimocha Kurpa (?) y Matruny Kozłowey z teże wsi,,,,3Q9M-CSM4-G1QB
+MCH-K-0093,93,9 об.,1784-11-01,1784,м,Prakop,,Michałki [Miadzielcow],Natalli Miadzielcow,,Podalcowa,Makara Nawika z Rudca; Hrypiny S…owey (?) z Jmchirzyna,,,,3Q9M-CSM4-G17Z
+MCH-K-0094,94,9 об.,1784-11-16,1784,ж,Hrypina,,Andreja [Miadzielcow],Kaciaryny Miadzielcow,,Paharetaho,Jwana Kazła; Matrany Pałamarowey,,,,3Q9M-CSM4-G17Z
+MCH-K-0095,95,9 об.,1784-12-25,1784,м,Jozef,,Jsaka [Kapaczow],Ahapy Kapaczow,,Szamek,Jmca Adama Zabłockiego z Bahdanowa; Maryany Mich…wej (?); Wasiła Mid… (?); Tekli Łaśc…iey (?) z Szamek,,,,3Q9M-CSM4-G17Z
+MCH-K-0096,96,9 об.,1785-02-06,1785,м,Martynian,,Janki [Lochich (?)],Kseni (?) Lochich (?),,Podalcowa,Aksiona …ki (?) ze wsi Bo…; Chadosi Czy…nowey (?) z Podalcowa,,,,3Q9M-CSM4-G17Z
+MCH-K-0097,97,9 об.,1785-02-16,1785,м,Łusteen (?),,Chwiedora [Kałasniow],Pataniey Kałasniow,,Paharetaho,Janki Chrytonczyka z Paharetaho; Maryi Mich…wej (?) z Kaz…nawiczki (?),,,,3Q9M-CSM4-G17Z
+MCH-K-0098,98,9 об.,1785-02-16,1785,м,Chwiedor,,Janki [Kałasniow],Kuliny Kałasniow,,Paharetaho,Pilipa Miadzielca; Paty (?) Basackiey,,,,3Q9M-CSM4-G17Z
+MCH-K-0099,99,10,1785-02-21,1785,ж,Ahafia,,Prokopa [Miadzielcow],Chimy Miadzielcow,,Paharetaho,Banadysia Kałasnia; Hanny Chrytonczykowe,,,,3Q9M-CSM4-G17Z
+MCH-K-0100,100,10,1785-03-02,1785,м,Prakop,,Wasiła [Szytakow],Chimy Szytakow,,Paharetaho,Lawona Kałasnia; Hanny Szytakowey,,,,3Q9M-CSM4-G17Z
+MCH-K-0101,101,10,1785-04-01,1785,ж,Matruna,,Jakuba [Asmaczkow],Taciany Asmaczkow,,Jmchirzyna,Cita Drynki; Agaty Żyżniewskiey,,,,3Q9M-CSM4-G17Z
+MCH-K-0102,102,10,1785-05-11,1785,ж,Patanieja,,Andreia [Żyzniewski],Natali Żyzniewski,,Jmchirzyna,Wasiła Kazła; Kasi As…kowey (?),,,,3Q9M-CSM4-G17Z
+MCH-K-0103,103,10,1785-05-22,1785,м,Hryhor,,Stefana [Natalewiczow],Tekli Natalewiczow,,Paharetaho,Mikołaja Szytaka; Chadosi Kałasniowe,,,,3Q9M-CSM4-G17Z
+MCH-K-0104,104,10,1785-06-25,1785,ж,Hrypina,,Hryski [Konowczykow],Ahafij Konowczykow,,Jmchirzyna,Antona Biadryckiego; Pataniei Kazłowey,,,,3Q9M-CSM4-G17Z
+MCH-K-0105,105,10 об.,1785-09-14,1785,м,Jozef,,Tarasa [Alaxandrowiczow],Krysi Alaxandrowiczow,,Jmchirzyna,Jakusza Kazła; Aksini Hrybaczowey,,,,3Q9M-CSM4-GT19
+MCH-K-0106,106,10 об.,1785-09-23,1785,ж,Prosia,,Antona [Biadryckich],Chimy Biadryckich,,Jmchirzyna,Siamiona Kaykiewicza; Tacianij Asmaczkowey,,,,3Q9M-CSM4-GT19
+MCH-K-0107,107,10 об.,1785-10-16,1785,м,Hryhor,,Sidora [Nawikow],Hanny Nawikow,,Szamek,Pawluka Czarnuchi; Ahafiy Kapaczowe,,,,3Q9M-CSM4-GT19
+MCH-K-0108,108,10 об.,1785-10-16,1785,ж,Parasia,,Kadriła (?) [Hrybaczow],Aksini Hrybaczow,,Szamek,Pawluka Karotkaho z Barkow; Taciany Asmaczkowey z Jmchirzyna,,,,3Q9M-CSM4-GT19
+MCH-K-0109,109,10 об.,1785-11-24,1785,ж,Katerzyna,,Stefana [Nieczajow (?)],Zianowij (?) Nieczajow (?),,Jmchirzyna,Janki Konowczka (?); Chimy Biadryckiey,,,,3Q9M-CSM4-GT19
+MCH-K-0110,110,11,1786-01-10,1786,м,Jan,,Hryhorego [Kuczynskich (?)],Kasi Kuczynskich (?),,ymchirzyna,Asipa Hrybacza; Tatiany Asmaczkowa,,,,3Q9M-CSM4-GT19
+MCH-K-0111,111,11,1786-02-23,1786,ж,Jewheniia,,Bołtromieia [Miadziełcow],Awdokiy Miadziełcow,,Poharetego,Lawona Kałasnia; Pataniyi Jermakowiczowa,,,,3Q9M-CSM4-GT19
+MCH-K-0112,112,11,1786-03-26,1786,м,Stefan,,Xię[dza] Antoniego Andrzyeiwskiego (?),Wiktorii Fidorowiczow,,,Jana Kukała (?) ekonoma ymchirzynskiego; Katterzyny Mazurkowny z dworu Padałskiego,,,,3Q9M-CSM4-GT19
+MCH-K-0113,113,11,1786-03-26,1786,м,Franciszek Ignacy,,Kazimierza [Miłaszewskich],Teodory z Janowskich Miłaszewskich,,,Kazimierza Podolskiego; Katterzyny Fidorowiczowey,,1786-02-18,,3Q9M-CSM4-GT19
+MCH-K-0114,114,11 об.,1786-08-16,1786,м,Maxim,,Jozefowa [Kazadow (?)],Warki Kazadow (?),,Szamak,Jozefa Matuskowicza z Hrychowicz (?); Daroty Filowna z Szamak,,,,3Q9M-CSM4-G17X
+MCH-K-0115,115,11 об.,1786-08-20,1786,м,Andrzy,,Jerzego [Skurata],Rypiny Skurata,,Zaprudia,Jana Wanio…ka (?) z Zaprudia; Paraskowyj Skuranowna (?) z Zaprudia,,,,3Q9M-CSM4-G17X
+MCH-K-0116,116,11 об.,1786-08-26,1786,ж,Anna,,Hawryła [Szytaka],Paraskowiy Szytaka,,Poharetego,Chwiedora Kałasnia; Paraskowiy Jarmakowiczowny,,,,3Q9M-CSM4-G17X
+MCH-K-0117,117,11 об.,1786-10-01,1786,ж,Palahiia,,Grzegoria [Nawikow],Anny Nawikow,,Zaprudia,Lawona Kałasnia; Hanny Charytonczyka,,,,3Q9M-CSM4-G17X
+MCH-K-0118,118,11 об.,1786-10-20,1786,м,Arciom,,Michała [Drynkow],Frużyny (?) Drynkow,,Padałca,Hryhorego Drynka; Mariany Pałamarowna,,,,3Q9M-CSM4-G17X
+MCH-K-0119,119,11 об.,1786-10-20,1786,ж,Paraskowia,,Symona [Nawikow],Taciany Nawikow,,Szamak,Mikołaia Czarnucha; Hanny Kazakowny,,,,3Q9M-CSM4-G17X
+MCH-K-0120,120,12,1786-10-25,1786,м,Pilip,,Stefana [Łapkow],Rypiny Łapkow,,Padałca,Sidora Nawika; Paraskowiy Miadziatowna,,,,3Q9M-CSM4-G17X
+MCH-K-0121,121,12,1786-11-01,1786,ж,Lia…owia (?),,Pawła [Czarnuchow],Rypiny Czarnuchow,,Szamak,Harasima Miadziatca z Szamak; Mariany Nawikow z Padałca,,,,3Q9M-CSM4-G17X
+MCH-K-0122,122,12,1786-11-06,1786,ж,Pałahiia,,Jana [Dziachiiarow (?)],Ahafiy Dziachiiarow (?),,Padałca,Spiryda Kozaka z Padałca; Ahafiy Żyżniewskiey (?),,,,3Q9M-CSM4-G17X
+MCH-K-0123,123,12,1786-11-22,1786,м,Hryhory,,Andreia [Karpowiczow],Katteryny Karpowiczow,,Straszynoha (?),Jermoła Szołtaka (?) z Strasznowki (?); Chadory Kałasmowa z Paharetego,,,,3Q9M-CSM4-G17X
+MCH-K-0124,124,12,1786-11-26,1786,ж,Katteryna,,Jakubowa [Brycykow (?)],Chadory Brycykow (?),,Szamak,Illi Szuli (?) z Barkow; Marianny Kapaczowna z Szamak,,,,3Q9M-CSM4-G17X
+MCH-K-0125,125,12,1786-12-13,1786,ж,Ewheniia,,Pawła,Katteryny,,Jmchirzyna,Wasiła Kozła z Jmchirzyna; Rypina Krasnikowna z Szkłow (?),,,,3Q9M-CSM4-G17X
+MCH-K-0126,126,12 об.,1786-12-14,1786,ж,Ewheniia,,Jsaka [Kapaczow],Ahafiy Kapaczow,,Szamak,Wasiła Michi z Wałosaczow (?); A…heni (?) Łezmakowey z Szamak,,,,3Q9M-CSM4-G1WV
+MCH-K-0127,127,77,1786-10-23,1786,м,Jakub,,Xędza Antoniego [Andrzyeiwskich (?)],Wiktoryi Andrzyeiwskich (?),,Emchirzynie,Jakub Hryniewiecky; Reyna Fiedorowiczowo; Jan Alaszewicz; Krystyna Weszemirska (?),,,,3Q9M-CSM4-G19P
+MCH-K-0128,128,12 об.,1787-01-10,1787,м,Jan,,Hryhora [Kawołow (?)],Agaty Kawołow (?),,ymchirzyna,Parchwiena Kozła; Nasty Kudrysowa,,,,3Q9M-CSM4-G1WV
+MCH-K-0129,129,12 об.,1787-01-24,1787,м,Antoni,,Karpy [Miadzie…],Warki Miadzie…,,Padalca,Chalimona Basacki z Paharetaha; Nasta Miadziełowna z Paharetego,,,,3Q9M-CSM4-G1WV
+MCH-K-0130,130,12 об.,1787-02-14,1787,м,Nikifor,,Stafana [Pałamarow],Mariany Pałamarow,,Podalcowa,Jana Fidorowicza; Jefrozini Miadzielcowa,,,,3Q9M-CSM4-G1WV
+MCH-K-0131,131,13,1787-02-16,1787,м,Marcin,,Symona [Katkawiczow (?)],Ahafiy Katkawiczow (?),,ymchirzyna,Ambrosa Dziewaryn…ow (?) z Kapaczewki; Hrypiny Nawikowna z ymchirzyna,,,,3Q9M-CSM4-G1WV
+MCH-K-0132,132,13,1787-02-21,1787,ж,Ewheniia,,Prachora [Kozłow],Hanny Kozłow,,Emchyrzyna,Michała Miadzielc; Praksedy Miadzielcowe,,,,3Q9M-CSM4-G1WV
+MCH-K-0133,133,13,1787-03-14,1787,м,Kondratt,,Jermoła [Czarnuchow],Awdokiy Czarnuchow,,Szamak,Awscieia Chwatecki z Krasnatuczki; Matruny Pałamarowną z Podalcow,,,,3Q9M-CSM4-G1WV
+MCH-K-0134,134,13,1787-03-28,1787,м,Stefan,,Kazimierza [Kałasniow],Chadory Kałasniow,,Paharetego,Łazara Harawego; Hanny Jarmakowiczowna,,,,3Q9M-CSM4-G1WV
+MCH-K-0135,135,13,1787-06-13,1787,ж,Ekwilina,,Łukasia [Miadzielcow],Chadory Miadzielcow,,Podalcow,Kondrata Kozłow; Choniy (?) Kozłowna z Emchirzyna,,,,3Q9M-CSM4-G1WV
+MCH-K-0136,136,13,1787-08-12,1787,м,Nikifor,,Kazimierza [Miadziatcow],Awkini Miadziatcow,,Paharetego,Jana Szytaka; Prosi Hrebiniowa,,,,3Q9M-CSM4-G1WV
+MCH-K-0137,137,13 об.,1787-09-17,1787,ж,Zofia,,Bazylego Kozikow,Aryny Kozikow,,Paharełego,Chwiedora Kałasnia i Kuliny Kałasniowa z Paharełego,,,,3Q9M-CSM4-GTY5
+MCH-K-0138,138,13 об.,1787-09-17,1787,ж,Zofia,,Asipa Kozłow,Hanny Kozłow,,Padalowa,Stefana Łochciaka i Awhini Miadzielcowa z wioski Padal[i],,,,3Q9M-CSM4-GTY5
+MCH-K-0139,139,13 об.,1787-09-19,1787,м,Arachim,,Nikifora Pałamarow,Tatianny Pałamarow,,Podalowa,Prakopa Kozła i Chadory Miadzielowa z wioski Podalca,,,,3Q9M-CSM4-GTY5
+MCH-K-0140,140,13 об.,1787-09-27,1787,ж,Prosia,,Filipa Miadzielow,Anny Miadzielow,,Poharełego,Zmitroka Kałasnia i Dariy Szyłakowny z Poharełego,,,,3Q9M-CSM4-GTY5
+MCH-K-0141,141,13 об.,1787-09-27,1787,ж,Zofia,,Cita Drynkow,Chadosi Drynkow,,Emchiryna,"Cimocha Wodeyszy, Zola (?) Kazłowa z Emchiryna",,,,3Q9M-CSM4-GTY5
+MCH-K-0142,142,13 об.,1787-12-17,1787,м,Daniła,,Jakuba Asmaczkow (?),Tatianny Asmaczkow (?),,Emchiryna,Cita Drynki i Agaty Zyzniewskiey z wioski Emchiryna,,,,3Q9M-CSM4-GTY5
+MCH-K-0143,143,13 об.,1787-12-21 (?),1787,м,Josifa,,Wasila Szyłakow,Natali Szyłakow,,Poharełego,Aleksadra Maiewskiego i Anny Crytonczykowy z wioski Poharełego,,,,3Q9M-CSM4-GTY5
+MCH-K-0144,144,14,1788-01-09,1788,м,Jan,,Szymona Siwiarynczykow,Akafiy Siwiarynczykow,,Emchiryna,"Ambrosa Kamara y Hany Kamarowa, oboie ze wsi Rapaczewki",,,,3Q9M-CSM4-GTY5
+MCH-K-0145,145,14,1788-01-19,1788,м,Jan,,Kondrata Hrybaczow,Xeni Hrybaczow,,Emchiryna,Pawła Baira (?) z Barkow y Chrysy (?) Hrybaczowey z Emchiryna,,,,3Q9M-CSM4-GTY5
+MCH-K-0146,146,14,1788-01-23,1788,ж,Tatiana,,Prakopa Kozłow,Anny Kozłow,,Emchiryna,Aleia Siawaryna i Ahapy Miadzielcowey ze wsi Podalowa,,,,3Q9M-CSM4-GTY5
+MCH-K-0147,147,14,1788-01-23,1788,ж,Nasta,,Cimocha Wodeyszow,Parasi Wodeyszow,,Emchiryna,"Hryhora Kuczynskaho i Natali Zyzniewskie[y], z wioski Emchiryna",,,,3Q9M-CSM4-GTY5
+MCH-K-0148,148,14 об.,1788-04-23,1788,м,Andrey,,Chwiedora Kałasniow,Pataniey Kałasniow,,Paharetego,"Jana Charytonczyka, Maryi Michałkowey ze wsi Krasnotuczki",,,,3Q9M-CSM4-G17W
+MCH-K-0149,149,14 об.,1788-06-24,1788,м,Jan,,Antona Biednyckich,Chimy Biednyckich,,Emchirzyna,"Symona Kaykowicza y Tatiany Asmaczkowey, wszyscy ze wsi Emchirzyna",,,,3Q9M-CSM4-G17W
+MCH-K-0150,150,14 об.,1788-09-01,1788,м,Symon,,Ahieja Kaykowiczow,Maryny Kaykowiczow,,Emchirzyna,Jakuba Osmaczka y Krystyny Hrybaczowey ze wsi Emchirzyna,,,,3Q9M-CSM4-G17W
+MCH-K-0151,151,14 об.,1788-09-04,1788,м,Andrey,,Michałki Miadzielcow,Natali Miadzielcow,,Padalcowa,"Makara Krywataha (?) ze wsi Trudca (?), Krystyny Karotkiey ze wsi Emchirzyna",,,,3Q9M-CSM4-G17W
+MCH-K-0152,152,14 об.,1788-09-08,1788,м,Dimian,,Jana Charytonczykow,Aksimii Charytonczykow,,Paharetego,"Łazara Skaruby, Mariany Basackiey ze wsi Paharetego",,,,3Q9M-CSM4-G17W
+MCH-K-0153,153,14 об.,1788-09-25,1788,м,Bartłomey,,Chwiedora Charytonczykow,Awdoci Charytonczykow,,Paharetego,Jana Kałasnia y Alesi Skarubcow (?) ze wsi Paharetego,,,,3Q9M-CSM4-G17W
+MCH-K-0154,154,14 об.,1788-10-14,1788,ж,Praskiewija,,Cimocha Karotkich,Krypiny (?) Karotkich,,Emchirzyna,Cimocha Wadeyszy y Chimi Kazłowey oboje ze wsi Emchirzyna,,,,3Q9M-CSM4-G17W
+MCH-K-0155,155,15,1788-10-14,1788,ж,Praskiewija,,Michała Drynkow,Prosi Drynkow,,Podalcowa,"Mikita Kłannia ze wsi Halaszowki, Matryny Patamarowey ze wsi Podalcowa",,,,3Q9M-CSM4-G17W
+MCH-K-0156,156,15,1788-10-18,1788,ж,Praskiewija,,Odiana (?) Furmana,Chadozi Furmana,,Emchirzyna,Wasila Kazła y Aksini Hrybaczowey oboje ze wsi Emchirzyna,,,,3Q9M-CSM4-G17W
+MCH-K-0157,157,15,1788-11-13,1788,м,Jan,,Harasima Sidlarow,Krystyny Sidlarow,,Emchirzyna,Hryhora Nawoia y Awdokiy Wadeyszew ze wsi Emchirzyna,,,,3Q9M-CSM4-G17W
+MCH-K-0158,158,15,1788-12-20,1788,м,Ihnat,,Jana Lochkich,Jaksini Lochkich,,Podalcowa,"Axioma Szylki (?) ze wsi Borkow, Chadosi Miadzielcow ze wsi Podalcowa",,,,3Q9M-CSM4-G17W
+MCH-K-0159,159,15,1788-12-31,1788,ж,Matania,,Sydera Kakowiczow,Maryny Kakowiczow,,Emchirzyna,"Symona Kaykowicza, Krypiny Karotkiey oboje ze wsi Emchirzyna",,,,3Q9M-CSM4-G17W
+MCH-K-0160,160,15,1789-01-11,1789,м,Wincentij,,Jakuba Hryniewiczow,Teodory Hryniewiczow,,Emchirzynie,J[ego]m[oś]ć Pana Kyllaka (?) Ekon[oma] Łaskiego (?) i J[ej]m[oś]ć Panny Krystyny Wiszniewskiey. Asystent J[ego]m[oś]ć Pan Kozowski z J[ej]m[oś]ć Panną Krystyną Hryniewiczowną.,,,,3Q9M-CSM4-G17W
+MCH-K-0161,161,15 об.,1789-02-08,1789,м,Jakub,,Atrochorego Nawojow,Agaty Nawojow,,Mchirzyna,"Parfiena Kozła y Tatiany Kudrysowey, wszyscy z wioski Mchirzyna",,,,3Q9M-CSM4-G175
+MCH-K-0162,162,15 об.,1789-02-10,1789,ж,Ahafija,,Wasila Szytakow,Chimy Szytakow,,Paharetego,Stefana Natalewicza y Anny Szumskiey oboyh z wioski Paharatego,,,,3Q9M-CSM4-G175
+MCH-K-0163,163,15 об.,1789-02-10,1789,ж,Ahafija,,Łukasza Miadzielcow,Chadosi Miadzielcow,,Padalcowa,Kadrata Kozła y Tekli Kozłowey oboje ze wsi Mchirzyna,,,,3Q9M-CSM4-G175
+MCH-K-0164,164,15 об.,1789-02-20,1789,м,Leon,,Dymitra Kałasniowey,Tatiany Kałasniowey,,Paharetego,Hawryły Szytka (?) y Taciany Charytonczykowey oboje z wioski Paharetego,,,,3Q9M-CSM4-G175
+MCH-K-0165,165,15 об.,1789-03-11,1789,м,Wasili,,Chalimona Bosackich,Dariy Bosackich,,Paharatego,Ysaka Miadzielca y Hanny Szumkiey oboje z wioski Paharetego,,,,3Q9M-CSM4-G175
+MCH-K-0166,166,15 об.,1789-06-24,1789,ж,Hrypina,,Hrehorego Biadryckich,Krystiwny (?) Biadryckich,,Mchirzyna,Kadrata Kozła y Agaty Mazuro[wey] (?) oboje z wioski Mchirzyna,,,,3Q9M-CSM4-G175
+MCH-K-0167,167,16,1789-07-20,1789,ж,Eliaf (?),,Stefana Lochkich,Matrony Lochkich,,Podalcowa,"Sidora Szyfki (?), Praskowiy Miadzielcowey oboje z wioski Podalcowa",,,,3Q9M-CSM4-G175
+MCH-K-0168,168,16,1789-08-19,1789,м,Miron,,Mikity Kłanniow,Kateryny Kłanniow,,Haleszowki,Antona Kłannia y Mariany Adamczykowey z wioski Hrychowicz,,,,3Q9M-CSM4-G175
+MCH-K-0169,169,16,1789-08-23,1789,ж,Ewchimija,,Harasima Miadzielcow,Zofiy Miadzielcow,,Aleszowki,Antona Kłania y Anary Miadzielcowey (?) oboje z wioski Aleszowki,,,,3Q9M-CSM4-G175
+MCH-K-0170,170,16,1789-08-25,1789,ж,Natalija,,Sidora Basackich,Piokty Basackich,,Paharetego,Pana Dzierzewiaki z wioski Hałkow y Dariy Szytakowey z wioski Paharetego,,,,3Q9M-CSM4-G175
+MCH-K-0171,171,16,1789-09-24,1789,ж,Tekla,,Jana Miadzielcow,Ahafiy Miadzielcow,,Padalcowa,Hrehorego Kozaka z wioski Hrychowicz y Ahafiy Zyzniewskiey ze wsi Mchirzyna,,,,3Q9M-CSM4-G175
+MCH-K-0172,172,16,1789-09-29,1789,ж,,,Woysaia (?) Szatałow,Praskowiy Szatałow,,Paharetego,Eliasza Kozła y Katryny Charytonczykowey oboje ze wsi Paharetego,,,,3Q9M-CSM4-G175
+MCH-K-0173,173,16,1789-09-29,1789,ж,Justyna,,Łazara Charytonczykow,Alesi Charytonczykow,,Paharetego,Sidora Basackiego y Praskowiy Szatałowey oboje ze wsi Paharetego,,,,3Q9M-CSM4-G175
+MCH-K-0174,174,16 об.,1789-12-11,1789,м,Wasiey,,Pawła [Kuczyńskich (?)],Katryny Kuczyńskich (?),,mchirzyna,Wasiła Kazła z Mchirzyna; Hrypiny Krasnialowey (?) z …ków (?),,,,3Q9M-CSM4-G1CT
+MCH-K-0175,175,16 об.,1789-12-18,1789,м,Symon,,Parfiena [Kozłow],Anny Kozłow,,mchirzyna,Sidora Kaykiewicza z Mchirzyna; Praskowiy Miadziałowey z Podalcowa,,,,3Q9M-CSM4-G1CT
+MCH-K-0176,176,16 об.,1789-12-29,1789,ж,Nastaya,,Chalimona [Parfienowiczow],Tatianiy Parfienowiczow,,,Hawryła Krawca z Krasn…welki (?); Paraskowiy Miadzielcowey z Podalcowa,,,,3Q9M-CSM4-G1CT
+MCH-K-0177,177,16 об.,1790-01-19,1790,ж,Małania,,Stefana [Pałamarow],Matruny Pałamarow,,Podalcowa,Wie…ka (?) Krawczyka z Krasne…welki (?); Natally Miadzielcowey z Podalcowa,,,,3Q9M-CSM4-G1CT
+MCH-K-0178,178,16 об.,1790-01-27,1790,ж,Ksena,,Jermoła [Czarnuszkow (?)],Ewdodokiny (?) Czarnuszkow (?),,Szamek,Awdeja Chwałechaho (?) ze wsi Krasne…; Matryny Pałamarowey z Podalcowa,,,,3Q9M-CSM4-G1CT
+MCH-K-0179,179,17,1790-02-17,1790,м,Chwiedor,,Bałtromieja [Miadzielcow],Jewdokiy Miadzielcow,,Paharetaho,Dymitrego Kałasnia; Katryny Szytakowey,,,,3Q9M-CSM4-G1CT
+MCH-K-0180,180,17,1790-02-17,1790,ж,Ahafija,,Macieja [Drynkow],Zianowiy Drynkow,,Paharetaho,Stefana Natalewicza; Katryny Hrebieniowey,,,,3Q9M-CSM4-G1CT
+MCH-K-0181,181,17,1790-02-17,1790,м,Alexander,,Kądrata [Hrybaczow],Akseniy Hrybaczow,,Jmcheryna,Pawluka Łowkaho (?) z Borkow; Tajany Asmakowey,,,,3Q9M-CSM4-G1CT
+MCH-K-0182,182,17,1790-02-27,1790,ж,Jewhenija,,Nikifora [Hrybaczow],Dariy Hrybaczow,,Paharetaho,Dymitrego Szytaka; Alesi Harawey,,,,3Q9M-CSM4-G1CT
+MCH-K-0183,183,17,1790-04-22,1790,м,Alexander,,Akieja [Kaykiewiczow],Maryny Kaykiewiczow,,Jmcheryna,Jakuba Asmaczka; Krystyny Hrybaczowey,,,,3Q9M-CSM4-G1CT
+MCH-K-0184,184,17,1790-04-29,1790,м,Grzegorz,,Jozefa [Miadzieł…ich (?)],Warki Miadzieł…ich (?),,Szamek,Jozefa Miadziełkaho (?) z Hry…wicz (?); Ahafij Kapaczowey z Szamek,,,,3Q9M-CSM4-G1CT
+MCH-K-0185,185,17 об.,1790-07-25,1790,ж,Mariana,,Sidora Nawikow,Akafiy Nawikow,,Paharełego,Chwiedora Kałaśnia i Chadosi Szułkowey (?) z teyże wsi,,,,3Q9M-CSM4-GTYW
+MCH-K-0186,186,17 об.,1790-08-01,1790,м,Awdakim,,Kuzmy Kałasniow,Chadosi Kałasniow,,Paharełego,Jakowa Harowego ze wsi Paharełego i Hanny Szumskiey z teyże wsi,,,,3Q9M-CSM4-GTYW
+MCH-K-0187,187,17 об.,1790-08-18,1790,м,Miron,,Illi Kazłow,Dariy Kazłow,,Paharełego,Andreia Jarmokowicza z wioski Zascianku i Nastazij Chrytonczykowey z teyże wsi,,,,3Q9M-CSM4-GTYW
+MCH-K-0188,188,18,1790-08-18,1790,ж,Ekwilina,,Symona Kłaniow (?),Natali Kłaniow (?),,Ałaszowki,Hanny Miadzielca (?) z wioski Padalowa y Zofiy Miadzielcowey z teyże wsi Ałaszowki,,,,3Q9M-CSM4-GTYW
+MCH-K-0189,189,18,1790-08-26,1790,м,Sawka,,Mikołaja Hrybaczow,Kuliny Hrybaczow,,Jmchirzyna,Jana Patowskaho (?) y Aryny Wadeczkiey z teyże wsi Jmchirzyna,,,,3Q9M-CSM4-GTYW
+MCH-K-0190,190,18,1790-08-29,1790,м,Anufry,,Alexandry Miadzielcow,Kuliny Miadzielcow,,Padalowa,"Jakuba Łokcia (?) y Matruny Pałamarowey, oboie z teyże wsi Padalewa",,,,3Q9M-CSM4-GTYW
+MCH-K-0191,191,18,1790-08-29,1790,м,Dziemjan,,Filipa Miadzielcow,Anny Miadzielcow,,Paharetaho,"Zmitroka Kałasnia y Darij Chrytonczykowey, wszyscy z wioski Paharetaho",,,,3Q9M-CSM4-GTYW
+MCH-K-0192,192,18,1790-08-29,1790,м,Andrzey,,Antoniego Biaryckich (?),Chimy Biaryckich (?),,Jmchirzyna,"Symona Kasikiewicza (?) y Tatjany Hrybaczowey, oboie z teyże wsi Jmchirzyna",,,,3Q9M-CSM4-GTYW
+MCH-K-0193,193,18,1790-09-01,1790,м,Symon,,Jana Kałasniow,Anny Kałasniow,,Paharełego,"Isaka Miadzielca y Marji Basackiey, wszyscy ze wsi Paharełego",,,,3Q9M-CSM4-GTYW
+MCH-K-0194,194,18,1790-09-08,1790,ж,Jewdokija,,Sidora Szumskich,Anny Szumskich,,Paharełego,"Jana Chrytonczka y Tatjany Kałasniowey, wszyscy ze wsi Paharełego",,,,3Q9M-CSM4-GTYW
+MCH-K-0195,195,18,1790-10-06,1790,ж,Justyna,,Awsieia Chrytonczkow,Akafiy Chrytonczkow,,Paharełego,Jakowa Jarmakowicza y Darij Szyłakowey z teyże wsi Paharełego,,,,3Q9M-CSM4-GTYW
+MCH-K-0196,196,18 об.,1790-10-07,1790,ж,Pałahija,,Harasima Miadzielcow,Parasi Miadzielcow,,Padałcowa,Arcioma Filipionka z wioski Padałcowa y Kuliny Baszkirowey (?) ze wsi Michiejowki,,,,3Q9M-CSM4-G1QF
+MCH-K-0197,197,18 об.,1790-11-06,1790,м,Lukjan,,Stefana Pałamarow,Matruny Pałamarow,,Padałcowa,Prakopa Kaszka (?) ze wsi Jmchirzyna y Chrystyny Parfienowiczowey ze wsi Padałcowa,,,,3Q9M-CSM4-G1QF
+MCH-K-0198,198,18 об.,1790-11-11,1790,м,Jakow,,Mikołaja Szpakow,Uscinii Szpakow,,Paharełaho,Jiwana Chrystonczka (?) y Awhinii Szatawinoy (?) wszyscy ze wsi Paharełaho,,,,3Q9M-CSM4-G1QF
+MCH-K-0199,199,18 об.,1790-11-11,1790,м,Daniła,,Hawryły Szpakow,Paraskowiy Szpakow,,Paharełaho,Chwiedora Kalesnia (?) y Paraskowiy Jermakowiczowey wszyscy ze wsi Paharełaho,,,,3Q9M-CSM4-G1QF
+MCH-K-0200,200,19,1791-02-02,1791,ж,Kenija,,Lukjana Wadeyzow (?),Natalii Wadeyzow (?),,Jmchirzyna,Mikity Astafijewicza (?) ze wsi Hołnow (?) y Chimy Bedryckiey ze wsi Jmchirzyna,,,,3Q9M-CSM4-G1QF
+MCH-K-0201,201,19,1791-08-03,1791,м,Isak,,Parfiena Kozłow,Anny Kozłow,,Jmchirzyna,Sydora Kaykiewicza (?) y Akafiy Kaykiewiczowey (?) wszyscy ze wsi Jmchirzyna,,,,3Q9M-CSM4-G1QF
+MCH-K-0202,202,19,1791-08-03,1791,м,Stefan,,Bartłomieja Miadzielcow,Ewdociy Miadzielcow,,Poharełego,Jzaka Miadzielca y Kateryny Łysakowey (?) wszyscy ze wsi Poharełego,,,,3Q9M-CSM4-G1QF
+MCH-K-0203,203,19,1791-09-13,1791,м,Hryhory,,Jana Bardaszonkow,Choniy Bardaszonkow,,Jmchirzyna,Michaiła Łukana ze wsi Napadzewki (?) y Ewdocii Bajarzynowey (?) ze wsi Borkow,,,,3Q9M-CSM4-G1QF
+MCH-K-0204,204,19 об.,1791-10-05,1791,ж,Krystyna,,Jana Bryczkow,Tetjany Bryczkow,,Łamek,Pawła Czarnuchy y Kateryny Zybajłowey (?) ze wsi Krasnałuczki,,,,3Q9M-CSM4-GTYF
+MCH-K-0205,205,19 об.,1791-10-09,1791,ж,Pałahia,,Nicipora Hrybaczow,Darjy Hrybaczow,,Paharełego,"Zmitroka Syłaka y Alesi Harowoy, wszyscy ze wsi Paharełego",,,,3Q9M-CSM4-GTYF
+MCH-K-0206,206,19 об.,1791-10-28,1791,ж,Nastasia,,Małacha Miaruszkow (?),Prosi Miaruszkow (?),,Ałaszowki,Jurzi Mycki ze wsi Krasnałuczki y Natalli Klarniewey (?) Aleszowki,,,,3Q9M-CSM4-GTYF
+MCH-K-0207,207,19 об.,1791-10-28,1791,м,Chryton,,Jana Chrytaćczykow (?),Ełeniy (?) Chrytaćczykow (?),,Paharełego,Łazara Harawoka (?) y Hanny Dzirawiakowey ze wsi Hołkow (?),,,,3Q9M-CSM4-GTYF
+MCH-K-0208,208,19 об.,1791-10-30,1791,ж,Marjana,,Siasieja (?) Driziów (?),Edokiy Driziów (?),,Jmchierzyna,Hawryły Syłaka Paharełego y Anny Koźłowey ze wsi Jmchierzyna,,,,3Q9M-CSM4-GTYF
+MCH-K-0209,209,20,1791-11-11,1791,м,Fteodor,,Zmitroka Kałasniow,Tetjany Kałasniow,,Paharełego,"Hawryły Syłaka y Alesji (?) Harawoy, wszyscy ze wsi Paharełego",,,,3Q9M-CSM4-GTYF
+MCH-K-0210,210,20,1791-11-11,1791,м,Dymitry,,Filipa Miadzielcow,Anny Miadzielcow,,Paharełego,"Zmitroka Kałasnia y Darji Syłakowey, wszyscy z teyże wsi",,,,3Q9M-CSM4-GTYF
+MCH-K-0211,211,20,1791-11-12,1791,м,Jan,,Jakuba JP Aryniewieckich (?),Teodory JP Aryniewieckich (?),,Jmchierzynie,JP Jana Kudawa (?) z JP Reginą Fiedorowiczową. Asystent JP Antoni Milewski z JP Marjanną Aryniewiecką (?),,,,3Q9M-CSM4-GTYF
+MCH-K-0212,212,20,1791-11-14,1791,м,Dawid,,Jana Klarniew (?),Akafiy Klarniew (?),,Ałaszowki,"Antona Nowika y Marjany Miadzielcowey, wszyscy ze wsi Ałaszowki",,,,3Q9M-CSM4-GTYF
+MCH-K-0213,213,20 об.,1792-01-18,1792,м,Chwiedor,,Leona [Rybskich],Aksenij Rybskich,,Jmchirzyna,Mikity Wadeyszy; Anny Kozłowey,,,,3Q9M-CSM4-GYMW
+MCH-K-0214,214,20 об.,1792-01-18,1792,м,Antoni,,Cita [Drynkow],Chadosi Drynkow,,Jmchirzyna,Cimocha Wadeyszy; Zienowi Kozłowey,,,,3Q9M-CSM4-GYMW
+MCH-K-0215,215,20 об.,1792-02-02,1792,м,Wasili,,Jsaka [Kapaczow],Praskowij Kapaczow,,Szamek,Wasiła Michi z Krasnatuczki; Anny Kozłowey z Jmchirzyna,,,,3Q9M-CSM4-GYMW
+MCH-K-0216,216,20 об.,1792-02-22,1792,м,Cimoch,,Jakowa [Miadzielcow],Praskowii Miadzielcow,,Podalcowa,Wasiła Kozła z Jmchirzyna; Darij Szytakowey z Poharetego,,,,3Q9M-CSM4-GYMW
+MCH-K-0217,217,20 об.,1792-03-07,1792,м,Teodor,,Jana [Piatrowskich],Chadosi Piatrowskich,,Jmchirzyna,Zmitroka Asmaczka; Hanny Kozłowey,,,,3Q9M-CSM4-GYMW
+MCH-K-0218,218,20 об.,1792-03,1792,м,Harasija,,Asipa [Kazłow],Hanny Kazłow,,Padalcowa,Scipana Lochkich; Chadosi Miadziałcowa,,,,3Q9M-CSM4-GYMW
+MCH-K-0219,219,20 об.,1792-03-08,1792,м,Antoni,,Jozefa [Rodzimińskich (?)],Marianny z Kryńskich Rodzimińskich (?),,,Pawła Ch…ckiego (?); Anny Pohoskiey z Jmchirzyna,,1792-01-27,,3Q9M-CSM4-GYMW
+MCH-K-0220,220,21,1792-03-09,1792,м,Wasili,,Stefana [Pałamarow],Katerzny Pałamarow,,Jmchirzyna,Koźmy Kazaka z Łużkow; Natali Miadzielcowey z Podalcowa,,,,3Q9M-CSM4-GYMW
+MCH-K-0221,221,21,1792-03-18,1792,м,Stefan,,Łazara [Brycukow],Taciany Brycukow,,Szamek,Mikołaia Czarnuchi; Chadosi Kapaczowey,,,,3Q9M-CSM4-GYMW
+MCH-K-0222,222,21,1792-03-27,1792,м,Alaksiey,,Zmitroka [Asmaczow (?)],Kuliny Asmaczow (?),,Mchirzyna,Jakuba Kozła; Ahafij Kaykiewiczowey,,,,3Q9M-CSM4-GYMW
+MCH-K-0223,223,21,1792-03-27,1792,ж,Daria,,Jakuba [Brycukow],Chadory Brycukow,,Szamek,Abramka Sinicy z Krasnatuczki; Chadory Bielskiej (?) z Szamek,,,,3Q9M-CSM4-GYMW
+MCH-K-0224,224,21,1792-03-30,1792,ж,Daria,,Dymiana [Włodimirskich],Chadory Włodimirskich,,Mchirzyna,Tomasza Kozieniewskiego; Belic… Hryniewieckiey (?),,,,3Q9M-CSM4-GYMW
+MCH-K-0225,225,21 об.,1792-04-11,1792,ж,Chima,,Sidora Kaykiwiczow,Maryny Kaykiwiczow,,Mchyrzyna,"Symona Kaykiwicza, Hrypiny Karotkiey oboya ze Mchyrzyna",,,,3Q9M-CSM4-GTYS
+MCH-K-0226,226,21 об.,1792-05-05,1792,ж,Ahaffiya,,Prakopa Kozłow,Janny Kozłow,,Mchyrzyna,Mikita Miadzielca y Paras[i] Miadzielcowey ze wsi Podalcowa,,,,3Q9M-CSM4-GTYS
+MCH-K-0227,227,21 об.,1792-05-05,1792,ж,Ahafiya,,Nikifora Potomarow,Tauciany Potomarow,,Podalcowa,"Prokopa Kozła ze wsi Mchyrzyna, Tacyany ze wsi Podalcowa",,,,3Q9M-CSM4-GTYS
+MCH-K-0228,228,21 об.,1792-05-16,1792,ж,Fteodora,,Mikołaya Czarnuchow,Kuliny Czarnuchow,,Szamek,"Nikipera Kapacza ze wsi Szamek, Ahafij Piotrowczyki (?) ze wsi Krasnotuczki",,,,3Q9M-CSM4-GTYS
+MCH-K-0229,229,21 об.,1792-06-21,1792,ж,Ułana,,Hrasima Miadzielcow,Zosi Miadzielcow,,Eliyaszowki,"Antona Kłania, Janny Kłaniowey oboya z Eliyaszowk[i]",,,,3Q9M-CSM4-GTYS
+MCH-K-0230,230,21 об.,1792-08-31,1792,м,Zmitroka,,Pilipa Miadzielcow,Janny Miadzielcow,,Poharetego,Zmitroka Kałasnia y Daryi Hrybaczowey ze wsi Poharetego,,,,3Q9M-CSM4-GTYS
+MCH-K-0231,231,22,1792-10-24,1792,ж,Praskewiya,,Mikołaya Hrybaczow,Kuliny Hrybaczow,,Mchyrzyna,"Jana Pietrowicza, Janny Wadeyszowey ze wsi Mchyrzyna",,,,3Q9M-CSM4-GTYS
+MCH-K-0232,232,22,1792-10-25,1792,м,Jakow,,Maysieya Parsfijanowiczow (?),Krystyny Parsfijanowiczow (?),,Podalcowa,Antona Miadzielca y Parany Miadzielcow z wsi Podalcowa,,,,3Q9M-CSM4-GTYS
+MCH-K-0233,233,22,1792-11-13,1792,ж,Chadora,,Chalimona Parafijanowiczow (?),Tauciany Parafijanowiczow (?),,Podalcowa,"Fliy Michiwicza (?) ze wsi Krasnotuczki, Praskowi Miadzielcowey ze wsi Podalcowa",,,,3Q9M-CSM4-GTYS
+MCH-K-0234,234,22,1792-12-19,1792,м,Daniła,,Wasila Biedryckich,Parasi Biedryckich,,Mchyrzyna,Wasila Kozła y Aksini Byryckiey (?) oboya ze wsi Mchyrzyna,,,,3Q9M-CSM4-GTYS
+MCH-K-0235,235,22,1792-12-26,1792,ж,Awkiniya,,Prokopa Łownicza (?),Zienowi Łownicza (?),,Mchyrzyna,Cierkiya Drynki y Aksini Hrybaczowey oboya ze wsi Mchyrzyna,,,,3Q9M-CSM4-GTYS
+MCH-K-0236,236,22 об.,1793-01-16,1793,ж,Nastasija,,Samusia Jarmakowiczow,Natali Jarmakowiczow,,Emchirzna,"Hawryły Szytaka ze wsi Pocharetego, Anny Chrytonczykowey ze wsi Poharetego",,,,3Q9M-CSM4-G17Q
+MCH-K-0237,237,22 об.,1793-01-22,1793,ж,Nasta,,Nikipera Szulkow,Aksini Szulkow,,Poharetego,"Michałki Szytaka ze wsi Poharetego, Piokty Basackiey z zascianku Zarubieża",,,,3Q9M-CSM4-G17Q
+MCH-K-0238,238,22 об.,1793-01-29,1793,ж,Nasta,,Astapki Wadeyszow,Ahafij Wadeyszow,,Emchirzyna,"J[ego]m[oś]ci Jakuba Hryniewickiego, Agaty Zyzniewskiey oboje ze wsi Imchyrzyna",,,,3Q9M-CSM4-G17Q
+MCH-K-0239,239,23,1793-02-27,1793,м,Janow,,Kozmy Jarmarow,Chadozi Jarmarow,,Poharatego,Joxowa Harawoła (?) i Janny Szumkiey oboich ze Wsi Poharatego,,,,3Q9M-CSM4-G17Q
+MCH-K-0240,240,23,1793-03-20,1793,м,Hawryła,,Alexieia Miadzielcow,Kuliny Miadzielcow,,Podalcowa,"Jana Lachowicza ze Wsi Michaiowki, Kateryny Patamarowey ze Wsi Padalcowa",,,,3Q9M-CSM4-G17Q
+MCH-K-0241,241,23,1793-04-26,1793,м,Harasym,,Amiliana Miadzielcow,Praskowia Miadzielcow,,Padalcowa,"Prakopa Kozła, Zinowii Kozłowey oboje ze Wsi Meherzyna",,,,3Q9M-CSM4-G17Q
+MCH-K-0242,242,23,1793-04-26,1793,м,Hawryło,,Stasia Basackich,Nasty Basackich,,Zarobierzy (?),"Isaka Bochura ze Wsi Traianowki, Xieni Chrytonczykowey ze Wsi Poharatego",,,,3Q9M-CSM4-G17Q
+MCH-K-0243,243,23,1793-04-26,1793,ж,Jauhenia,,Nauma Miadzielcow,Daryi Miadzielcow,,Padalcowa,"Aułasa Szulki z Miasteczka Krasnatucz[ki], Justyny Miedzielcowey ze Wsi Padalcowa",,,,3Q9M-CSM4-G17Q
+MCH-K-0244,244,23 об.,1793-04-03,1793,ж,Matruna,,Siemiona Kayziewiczow,Akafii Kayziewiczow,,Mcherzyna,"Ambroża Dzierewiaki y Hrypiny Choczkowey, ze wsi Rapaczewi",,,,3Q9M-CSM4-G1HY
+MCH-K-0245,245,23 об.,1793-05-15,1793,м,Sidor,,Bauluka Czarnuchow,Hrypiny Czarnuchow,,Szamek (?),"Harasima Miadziela y Hrypiny Łochciey, ze wsi Padaliewa",,,,3Q9M-CSM4-G1HY
+MCH-K-0246,246,23 об.,1793-05-22,1793,ж,Halina,,Cita Drynkow,Chadosi Drynkow,,Mcherzyna,"Cimocha Wodeyszy i Kacieryny Kazłowey, oboie ze wsi Mcherzyna",,,,3Q9M-CSM4-G1HY
+MCH-K-0247,247,23 об.,1793-06-15 (?),1793,м,Drafe[y] (?),,Hryhora Kuczynskich,Parsi (?) Kuczynskich,,Mcherzyna,"Asipa Hrybacza y Taciany Asmaczonkowey, ze wsi Mcherzyna",,,,3Q9M-CSM4-G1HY
+MCH-K-0248,248,23 об.,1793-06-19,1793,ж,Juliana,,Łazara Bryczkow,Taciany Bryczkow,,Szamek,"Mikołaia Czarnuchi y Chadosi Rapaczowey, oboie ze wsi Szamek",,,,3Q9M-CSM4-G1HY
+MCH-K-0249,249,24,1793-08-06,1793,м,Stefan,,Parchwiena Kozłow,Hanny Kozłow,,Mcherzyna,"Sidora Kayziewicza y Ahapi Kayziewiczowey, wszyscy ze wsi Mcherzyna",,,,3Q9M-CSM4-G1HY
+MCH-K-0250,250,24,1793-08-06,1793,м,Stefan,,Jakuba Asmiaczkow (?),Taciany Asmiaczkow (?),,Mcherzyna,"Cita Drynki y Haty Lyzniewskiey (?), oboie ze wsi Mcherzyna",,,,3Q9M-CSM4-G1HY
+MCH-K-0251,251,24,1793-08-12,1793,м,Jan,,Stefana Nataliewiczow,Łucie Nataliewiczow,,Paharełego,"Mikołaia Szyłaka y Chwiedozi Kałasniowey, oboie ze wsi Paharełego",,,,3Q9M-CSM4-G1HY
+MCH-K-0252,252,24,1793-09-05,1793,м,Hryhor,,Awdakima Rapaczow,Chimy Rapaczow,,Szamek,Michały Rabowicza (?) ze wsi Krasnałuczki y Aryny Łypkowey ze wsi Michaiowki (?),,,,3Q9M-CSM4-G1HY
+MCH-K-0253,253,24,1793-09-30,1793,ж,Linowia (?),,Chomy Miadzielcow,Maryany Miadzielcow,,Padaliewa,"Andreia Rapacza ze wsi Szamek, Daryi Miadzielcowey ze wsi Padaliewa",,,,3Q9M-CSM4-G1HY
+MCH-K-0254,254,24 об.,1793-12-27,1793,м,Jakow,,Kuzmy Kaleśniow,Chwiedosi Kaleśniow,,Paharełego,Jakowa Harawaho ze wsi Paharełego y Hanny Szumskiey ze wsi Paharełego,,,,3Q9M-CSM4-GTBT
+MCH-K-0255,255,24 об.,1794-01-01,1794,м,Awdanim,,Cimocha Szytakow,Kacieryny Szytakow,,Paharełego,Michałki Szytaka ze wsi Paharełego y Nasty Basackiey zascianku Zarubieża,,,,3Q9M-CSM4-GTBT
+MCH-K-0256,256,24 об.,1794-02-12,1794,м,Stutas,,Arcioma Pilipionkow,Hapiej Pilipionkow,,Podałcowa,Nikipera Kapacza ze wsi Szam[iec] y Hrypiny Magirey ze wsi Podałcowa,,,,3Q9M-CSM4-GTBT
+MCH-K-0257,257,25,1794-03-06,1794,м,Anton,,Hryhora Nawoijow,Agaty Nawoijow,,Mcherzyna,Parfiena Kozła ze wsi Mcherzyna i Nasty Kazakowey ze wsi Borkow,,,,3Q9M-CSM4-GTBT
+MCH-K-0258,258,25,1794-04-02,1794,ж,Matruna,,Stefana Pałamarow,Katiaryny Pałamarow,,Podałcowa,Pawła Kużaka (?) ze wsi Łużkow i Natalla Miadzielcowa z zascianku Strasznego,,,,3Q9M-CSM4-GTBT
+MCH-K-0259,259,25,1794-04-02,1794,м,Stefan,,Janki Kozłow,Choni Kozłow,,Mcherzyna,Michałki Stukana (?) ze wsi Kopaczewki i Audoci Bajarzynowa ze wsi Borkow,,,,3Q9M-CSM4-GTBT
+MCH-K-0260,260,25,1794-04-06,1794,м,Chwiedor,,Mikołaia Hrybaczow,Kuliny Hrybaczow,,Mcherzyna,Sidora Kaykiewicza i Aryny Wadayczowey wszyscy ze wsi Mcherzyna,,,,3Q9M-CSM4-GTBT
+MCH-K-0261,261,25,1794-04-09,1794,м,Hryszka,,Łukasza Miadzielcow,Chwedossi Miadzielcow,,Podałcowa,Wasiła Kozła i Połanii Kozłowey oboie ze wsi M[cherzyna],,,,3Q9M-CSM4-GTBT
+MCH-K-0262,262,25 об.,1794-04-16 (?),1794,ж,Aryna,,Chalimona Szulkow,Chadossi Szulkow,,Poharedego,"Stasia Bosackiego z Ascianku Zarobieżu, Ahapy Bosackiey ze Wsi Poharedego",,,,3Q9M-CSM4-GYM9
+MCH-K-0263,263,25 об.,1794-04-16,1794,ж,Ahapa,,Sidora Besackich,Piokty Besackich,,Poharedego,"Janki Dziesetwiaki ze Wsi Stolkow, Audoci Drynkowey ze wsi Mcherzyna",,,,3Q9M-CSM4-GYM9
+MCH-K-0264,264,25 об.,1794-05-10,1794,ж,Aryna,,Jana Furmana,Taiciany Furmana,,Szemek,"Pawła Czarnuszki ze Wsi Szamek, Katerzyny Zybejdowiey ze wsi Krasnatuczki (?)",,,,3Q9M-CSM4-GYM9
+MCH-K-0265,265,25 об.,1794-05-10,1794,ж,Aryna,,Ahieja (?) Kuzykowiczow,Maryny Kuzykowiczow,,Mcherzyna,"Hryhora Miakuszki, Nasty Karotkiey oboich ze wsi Mcherzyna",,,,3Q9M-CSM4-GYM9
+MCH-K-0266,266,25 об.,1794-05-21,1794,м,Chwiedor,,Michałka Kłanisow (?),Asimi Kłanisow (?),,Elaszowki,"Ławrena Wadasacza ze Wsi Wadasaczow, Maryny Kulczewiczow ze wsi Krasnaduczki",,,,3Q9M-CSM4-GYM9
+MCH-K-0267,267,26,1794-06-25,1794,м,Jana,,Sawki Miakuszki,Patanieyi Miakuszki,,Mcherzyna,"Kondrata Kazła, Hrypiny Karotkiey wszyscy ze wsi Mcherzyna",,,,3Q9M-CSM4-GYM9
+MCH-K-0268,268,26,1794-06-25,1794,ж,Tekla,,Kondrata Kazłow,Xieni Kazłow,,Mcherzyna,"Pawła Douhaka ze Wsi Borkow, Taiciany Asmaczkowey ze wsi Emcherzyna, J[ego] Pan Jakub Hryniewiecki, Ahapą Kaykiewiczową",,,,3Q9M-CSM4-GYM9
+MCH-K-0269,269,26,1794-07-02,1794,ж,Hrypina,,Chwiedora Chrytonczykow,Natalli Chrytonczykow,,Pohoredego,"Jana Kałasnia, Azimi Chrytonczykowey wszyscy ze wsi Pohoredego",,,,3Q9M-CSM4-GYM9
+MCH-K-0270,270,26,1794-07-04,1794,ж,Alona,,Bałtromieja Miadzielcow,Audoci Miadzielcow,,Pohorodego,"Isaka Miadzielca, Aryny Elepowfkiey (?) wszyscy ze Wsi Pohoredego",,,,3Q9M-CSM4-GYM9
+MCH-K-0271,271,26,1794-07-04,1794,м,Andrey,,Hryhora Kozłow,Zosi Kozłow,,Mcherzyna,"Nikity Wadeyszy, Taiciany Asmaczkowey wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-GYM9
+MCH-K-0272,272,26 об.,1794-07-20,1794,м,Michał,,W[iele]bnego Oyca Bazylego Fiedorowiczow,Reyny Fiedorowiczow,,Mcherzynie,"Benedykt Łegicki (?), Por. Brygady Kowien., z Wincentą Iwaszkiewiczową; 2ga Para Mikołay Iwaszkiewicz z Joanną Chrapkowiczowną (?); Jmć Pan Grzegorz Strzecki (?) z Panną Jankiewiczową; J.P. Jakub Ałucewicz (?) z Panną Brazidą Aryniewiecką (?)",,,,3Q9M-CSM4-G1HS
+MCH-K-0273,273,26 об.,1794-08-06,1794,м,Isak,,Łukiana Wodeyszow,Natalli Wodeyszow,,Mcherzyna,"Ławrena Dudki i Ulity Biedryckiey, wszyscy ze wsi Mcherzyna",,,,3Q9M-CSM4-G1HS
+MCH-K-0274,274,26 об.,1794-08-06,1794,м,Isak,,Sciepana Klarniow (?),Mariany Klarniow (?),,Eliaszowki,Chalimona Dziurki (?) ze wsi Struki i Pałakieyi (?) Mickowey ze wsi Krasnałuczki,,,,3Q9M-CSM4-G1HS
+MCH-K-0275,275,26 об.,1794-10-18,1794,м,Nestor,,Leona Rybski[ch] (?),Asinni Rybski[ch] (?),,Mcherzyna,"Mikity Wodeyszy i Anny Kazłowey, wszyscy ze wsi Mcherzyna",,,,3Q9M-CSM4-G1HS
+MCH-K-0276,276,27,1794-10-28,1794,м,Awram,,Zmitroka Szyłakow,Prosi Szyłakow,,Zascianku Zarobieża,Prakopa Miadzielca ze wsi Poharełego i Poliky Hrebeniowey ze wsi Poho[r],,,,3Q9M-CSM4-G1HS
+MCH-K-0277,277,27,1794-10-31,1794,м,Charyton,,Nikiperow Kaykiewiczow,Akapy Kaykiewiczow,,Mcherzyna,Michała Miadzielca z Zascianku Strasznego i Agatą Zyzniewską ze wsi Mcherzyna,,,,3Q9M-CSM4-G1HS
+MCH-K-0278,278,27,1794-10-31,1794,м,Hryhor,,Antona Biaryckich,Chimy Biaryckich,,Mcherzyna,"Siamiona Kaykiewicza i Taciany Asmaczkowey, wszyscy ze wsi Mcherzyna",,,,3Q9M-CSM4-G1HS
+MCH-K-0279,279,27,1794-12-26,1794,ж,Awhinnia,,Sidora Kuykiewiczow,Maryny Kuykiewiczow,,Mcherzyna,"Siemiona Kaykiewicza i Hrypiny Karotkiey, wszyscy ze wsi Mcherzyna",,,,3Q9M-CSM4-G1HS
+MCH-K-0280,280,27,1795-01-14,1795,ж,Taciana,,Tarasa Michałukow,Aryny Michałukow,,Eliaszowki,Radhima (?) Mitkowicza i Maryjany Rabcewiczowey ze wsi Krasnałuczki,,,,3Q9M-CSM4-G1HS
+MCH-K-0281,281,27,1795-01-14,1795,м,Dymian,,Antona Miadzielcow,Wiery Miadzielcow,,Podalowa,Wana Chrytonczyka i Pasi Szyłakowey z Poharełego,,,,3Q9M-CSM4-G1HS
+MCH-K-0282,282,27 об.,1795-01-25,1795,м,Jan,,Franciszka Jankowskich,Rozaliy z Kołodzinskich Jankowskich,,,P. Jan Olechnowicz y Maryanna Kołodzinska; 2ga para P. Samuel Baranowski y Teodora Chmielewska z Emcherzyna,,1795-01-06,,3Q9M-CSM4-GYSD
+MCH-K-0283,283,27 об.,1795-05-20 (?),1795,ж,Anna,,Domana Sałamiczowych (?),Prośki Sałamiczowych (?),,Baranowicz,Ławryna Doborica (?) y Zienowiy Zaborkowey (?) z teyże wsi,,,,3Q9M-CSM4-GYSD
+MCH-K-0284,284,27 об.,1795-05-27 (?),1795,м,Karp,,Jiwana Koharonowych (?),Kateryny Koharonowych (?),,Emchirzyna,Siemiona Kozła y Pani Raÿny Fiedorowiczowey (?) Prezbiterowey Emchirzyńskiey,,,,3Q9M-CSM4-GYSD
+MCH-K-0285,285,27 об.,1795-07-08,1795,ж,Marta,,Antona Klimow (?),Taryny Klimow (?),,Eliaszowki,Mikityna Juzbaca (?) y Parascy Miadzielcowey oboje ze wsi Padałcowa,,,,3Q9M-CSM4-GYSD
+MCH-K-0286,286,28,1795-07-08,1795,м,Piotr,,Matieja Michalukow (?),Prosi Michalukow (?),,Eliaszowki,Justi Mieki (?) ze wsi Krasnołuki y Wiery Michalukowey ze wsi Eliaszowki,,,,3Q9M-CSM4-GYSD
+MCH-K-0287,287,28,1795-07-08,1795,м,Piotr,,Jakuba Bryciukow (?),Chwedory Bryciukow (?),,Szamiec,Ludwika Walentynowicza Ekonom Sza[m]skiego y Chwedory Dańkiey (?) z teyze wsi,,,,3Q9M-CSM4-GYSD
+MCH-K-0288,288,28,1795-08-24,1795,ж,Aryna,,Jana Kalesniow,Kaliny Kalesniow,,Poharełego,Jaska Miadzielca y Hanny Szumskiey oboje ze wsi Poharełego,,,,3Q9M-CSM4-GYSD
+MCH-K-0289,289,28,1795-08-26,1795,м,Stefan,,Naicistana (?) Rudziewinskich,Rozedy (?) Rudziewinskich,,Dwór Szambów (?),Daniel Michalewicz (?) y Dorota Michalewiczowa (?),,,,3Q9M-CSM4-GYSD
+MCH-K-0290,290,28,1795-10-07,1795,ж,Chrystyna,,Mirona Łatmachow (?),Praskowiy Łatmachow (?),,Maximowki,Miłana Miadzielca ze wsi Padałcowa y Anny Burey ze wsi Maximowki,,,,3Q9M-CSM4-GYSD
+MCH-K-0291,291,28,1795-10-07,1795,м,Jan,,Mikity Klimow,Kateryny Klimow,,Paharełego,Antona Klimnia ze wsi Eliaszowki y Maryi Kowalewey (?) ze wsi Hryckowicz (?),,,,3Q9M-CSM4-GYSD
+MCH-K-0292,292,28 об.,1795-10-25,1795,ж,Tekla,,Antony Michalukow,Wiery Michalukow,,Eliaszowki,[imię poprawione] Bairy ze wsi Barkow y Katoryny Midzkowey (?) ze wsi Krasnołuczki,,,,3Q9M-CSM4-G1QJ
+MCH-K-0293,293,28 об.,1795-11-24,1795,ж,Warwary,,Cimocha Karotkich,Hrypiny Karotkich,,Emchirzyna,"Cimocha Wodeyszy y Akapiy Kozłowey, oboie ze wsi Emchirzynie",,,,3Q9M-CSM4-G1QJ
+MCH-K-0294,294,28 об.,1795-12-27,1795,м,Stefan,,Macieia Parfianowiczow,Chrysiny Parfianowiczow,,Emchirzyna,"Kuzma Miadzielca y Parasi Miadzielcowey, oboie ze wsi Padalowa",,,,3Q9M-CSM4-G1QJ
+MCH-K-0295,295,28 об.,1795-12-24 (?),1795,м,Stefan,,Łazara Harawych,Alesi Harawych,,Paharełego,Stasici (?) Basackiego z Zascianku Zarubieża y Parasi Szutkowey ze wsi Paharełego,,,,3Q9M-CSM4-G1QJ
+MCH-K-0296,296,28 об.,1796-01-20,1796,м,Makar,,Samusia Jarmakowiczow,Natali Jarmakowiczow,,Paharełego,"Hawryły Szyłaka y Akapy Chrytonczykowey, oboie ze wsi Paharełego",,,,3Q9M-CSM4-G1QJ
+MCH-K-0297,297,29,1796-01-20,1796,м,Piotr,,Parfiena Kozłow,Anny Kozłow,,Emchirzyna,"Sidora Kaykowicza y Akafiy Kaykowiczowey, oboie ze wsi Emchirzyna",,,,3Q9M-CSM4-G1QJ
+MCH-K-0298,298,29,1796-01-20,1796,ж,Jewkenia,,Jakuba Asmaczkow,Taciany Asmaczkow,,Emchirzyna,"Cita Drynki y Agaty Zyzniewskiey, oboie z Emchirzyna",,,,3Q9M-CSM4-G1QJ
+MCH-K-0299,299,29,1796-01-27,1796,м,Hryhor,,Mikołaia Szyłakow,Usinni Szyłakow,,Paharełego,Borysa Szałazka (?) z Zascianku Atroszkowki (?) y Kuliny Kałasniowey ze wsi Paharełego,,,,3Q9M-CSM4-G1QJ
+MCH-K-0300,300,29,1796-01-27,1796,ж,Xenia,,Stasia Basakich (?),Nafty Basakich (?),,Zarubieża,Jakuba Kudzia (?) ze wsi Traianowki y Anni Chrytonczykowey ze wsi Paharełego,,,,3Q9M-CSM4-G1QJ
+MCH-K-0301,301,29,1796-02-17,1796,м,Fteodor,,Ostapki Hrybaczow,Akafiy Hrybaczow,,Emchirzyna,"Szymona Kaykowicza y Maryny Kaykowiczowey, oboie ze wsi Emchirzyna",,,,3Q9M-CSM4-G1QJ
+MCH-K-0302,302,29 об.,1796-03-01,1796,ж,Matruna,,Awrty (?) Choczkow,Aryny Choczkow,,Szopy,"Hryhora Krasnida (?) y Joci Choczkowey, takoż z Szopy",,,,3Q9M-CSM4-GTT2
+MCH-K-0303,303,29 об.,1796-03-12,1796,м,Anton,,Stefana Pałamarow,Kaciaryny Pałamarow,,Padalew,Kuzmy Wałpasacza (?) z Łużkow y Parasi Miadzielcowey ze wsi Padalew,,,,3Q9M-CSM4-GTT2
+MCH-K-0304,304,29 об.,1796-04-06,1796,ж,Marja,,Siamiona Kenyciowych (?),Akafii Kenyciowych (?),,Pohareła,"Sidora Basackaho y Chadosi Kałasniowey, takoż z Paharetaho",,,,3Q9M-CSM4-GTT2
+MCH-K-0305,305,29 об.,1796-04-13,1796,м,Wasil,,Jana Redkowiczow (?),Taciany Redkowiczow (?),,Poharełego,"Wasila Buczaho (?) y Kaciaryny Harytonczykowey, takoż ze wsi Paharełego",,,,3Q9M-CSM4-GTT2
+MCH-K-0306,306,30,1796-05-04,1796,м,Borys,,Romana Anczymnikow (?),Marty Anczymnikow (?),,Szopy,Michałki Stukana ze wsi Rapaczewki y Hanny Ausiemnikowa (?) ze wsi Maczuliszka,,,,3Q9M-CSM4-GTT2
+MCH-K-0307,307,30,1796-05-16,1796,ж,Hryhiryia (?),,Awdakima Kopaczow (?),Chimy Kopaczow (?),,Szamek,Michałki Rabcewicza ze wsi Krasnołuczki y Ahapa Bohadziarzowa ze wsi Michieiowki,,,,3Q9M-CSM4-GTT2
+MCH-K-0308,308,30,1796-06-29,1796,м,Jan,,Nauma Miadzielcow,Daryi Miadzielcow,,Podalowa,Antona Miadzielca y Usini Miadzielcowey,,,,3Q9M-CSM4-GTT2
+MCH-K-0309,309,30,1796-07-06,1796,м,Andrey,,Siarkieia Drynkow,Awdoci Drynkow,,Emcherzyna,Auryty (?) Szyłaka z Paharełego y Hanny Kazłowey z Emcherzyna,,,,3Q9M-CSM4-GTT2
+MCH-K-0310,310,30 об.,1796-07-14,1796,ж,Kultrna (?),,Symona [Łyżniewskich],Swederski (?) / … Łyżniewskich,,Emcheryna,Zmitrona Smyczka; Ausini Kuczyńskiey,,,,3Q9M-CSM4-G17L
+MCH-K-0311,311,30 об.,1796-08-10,1796,м,Demian,,Karpy [Miedzielcowych],Ahafij Miedzielcowych,,Podalcowa,Nauma Miadzielca; Audokij Miadzielcowey,,,,3Q9M-CSM4-G17L
+MCH-K-0312,312,30 об.,1796-08-17,1796,ж,Auheria (?),,Zmitrona [Asmaczkow],Chadory Asmaczkow,,Emcheryna,Jakuba Hryniewieckiego; Reiny Fiedorowiczowey,,,,3Q9M-CSM4-G17L
+MCH-K-0313,313,30 об.,1796-08-31,1796,ж,Natalia,,Kiryły [Wadeyszow],Audokij Wadeyszow,,Emcheryna,Prakopa Kozła; Taciany Asmaczkowey,,,,3Q9M-CSM4-G17L
+MCH-K-0314,314,30 об.,1796-08-31,1796,ж,Praskowia,,Cita [Drynkow],Chadosi Drynkow,,Emcheryna,Cimocha Wadeyszy; Matrury Kozłowey,,,,3Q9M-CSM4-G17L
+MCH-K-0315,315,31,1796-09-27,1796,ж,Piotła (?),,Hryhora [Bedryckich],… Bedryckich,,Emcheryna,Kądrata Kozła; Ahafij Wadeyszowey,,,,3Q9M-CSM4-G17L
+MCH-K-0316,316,31,1796-09-27,1796,ж,Joanna,,Hryhora [Łyżniewskich],Agaty Łyżniewskich,,Emcheryna,Parchwiena Kozła; Prasi Konanowey,,,,3Q9M-CSM4-G17L
+MCH-K-0317,317,31,1796-09-29,1796,м,Jan,,Sydora [Kaykiewiczow],Maryna Kaykiewiczow,,Emcheryna,Siamiona Kaykowicza; Hrypiny Karotkiey,,,,3Q9M-CSM4-G17L
+MCH-K-0318,318,31,1796-11-30,1796,м,Andrey,,Nikipera [Kaykowiczow],Hany Kaykowiczow,,Emcheryna,Michałki Miadzielca; Agaty Łyżniewskiey,,,,3Q9M-CSM4-G17L
+MCH-K-0319,319,31,1796-11-30,1796,ж,Kaciaryna,,Amiliana [Symonowiczow],Praxedy Symonowiczow,,Zabakia (?),Andreia Slapionka (?); Marianny Ziennowiczowey,,,,3Q9M-CSM4-G17L
+MCH-K-0320,320,31,1796-11-30,1796,м,Andrey,,Prakopa [Kozłow],Anny Kozłow,,Emcheryna,Michałki Miadzielca; Łukirij Wadeyszowey,,,,3Q9M-CSM4-G17L
+MCH-K-0321,321,31,1796-10-07,1796,м,Ihnat,,Michała [Szwo…kowskich (?)],Marceli Szwo…kowskich (?),,Szamek,Wincentego Hryniewieckiego; Magdalena Kaminska,,,,3Q9M-CSM4-G17L
+MCH-K-0322,322,31 об.,1796-12 (?),1796,ж,Kateryna,,Nikipera Hrybaczow,Daryi Hrybaczow,,Emcherzyna,Zmitroka Asmacza y Alesi Harawoy takoż z E[m]cherzyna,,,,3Q9M-CSM4-GTYK
+MCH-K-0323,323,31 об.,1797-01-17,1797,ж,Ahafia,,Prakopa Miadzielcow,Marty Miadzielcow,,Paharełego,Sydora Basackaho y Kaciaryny Miadzielcowey tako z Paharełego,,,,3Q9M-CSM4-GTYK
+MCH-K-0324,324,31 об.,1797-01-27,1797,м,Hryhor,,Zmitrona Szytakowych,Prosi Szytakowych,,Rubieża,Prakopa Miadzielcow y Kaciaryny Hrebieniowey takoż z Paharełego,,,,3Q9M-CSM4-GTYK
+MCH-K-0325,325,31 об.,1797-02-02,1797,м,Adam,,Kadrata Kozłowych,Axini Kozłowych,,Emcherzyna,Jakuba Hryniewieckiego y Ahapy Kaykiewiczowey takoż z Emcherzyna,,,,3Q9M-CSM4-GTYK
+MCH-K-0326,326,31 об.,1797-02-02,1797,м,Jan,,Aheia Kaykowiczow,Maryny Kaykowiczow,,Emcherzyna,Hryhora Jakusza (?) y Ahafii Kaykiewiczowey,,,,3Q9M-CSM4-GTYK
+MCH-K-0327,327,31 об.,1797-02-10,1797,м,Kazimierz,,Piotra Jankowskich,Maryanny z Werikow (?) Jankowskich,,,P. Adam Prasiewicz (?) y Kateryna Chmielewska,,,,3Q9M-CSM4-GTYK
+MCH-K-0328,328,32,1797-02-14,1797,м,Mrtyian,,Jana Kalasniow,Ewy Kalasniow,,zascianku Zaprudzia,Siarhieja Szytaka z zascianku Strasznego y Aryny Kalasniowey ze wsi Poharełego,,,,3Q9M-CSM4-GTYK
+MCH-K-0329,329,32,1797-02-14,1797,ж,Ahafija,,Prakopa Miadzielcow,Marsty Miadzielcow,,Poharełego,Sidora Basackiego z Zarubieża y Kaciaryny Jermakowiczowey z zascianku Strasznego,,,,3Q9M-CSM4-GTYK
+MCH-K-0330,330,32,1797-02-15,1797,ж,Ahaffija,,Sidora Basackich,Piokły Basackich,,zascianku Zarubieża,Janki Dzierzewiaki (?) z wioski Hołkow y Awdoci Drynkowey z wioski Emchirzyna,,,,3Q9M-CSM4-GTYK
+MCH-K-0331,331,32,1797-05-03,1797,ж,Pałahija,,Kuzmy Kalasniow,Chadosi Kalasniow,,Poharełego,Łazara Harawaha (?) i Anny Szumskiey z wioski Poharełego,,,,3Q9M-CSM4-GTYK
+MCH-K-0332,332,32,1797-05-03,1797,ж,Pałahija,,Romana Szukow (?),Mary Szukow (?),,Poharełego,Borysa Szełecha z zascianku Atroszkowki y Małainii Szytałowny z wioski Poharełego,,,,3Q9M-CSM4-GTYK
+MCH-K-0333,333,32,1797-05-10,1797,ж,Aryna,,Hawryły Szytakow,Paraskiewji Szytakow,,Poharełego,Chwiedra Kaleśnia z zascianku Zaprudziu i Parasi Jarmakowiczowey z wioski Poharełego,,,,3Q9M-CSM4-GTYK
+MCH-K-0334,334,32 об.,1797-05-15,1797,м,Leon,,Maxima Kozłow,Kaciarzyny Kozłow,,Emchirzyna,"Wasila Biednyckiego ze wsi Emchirzyna, Kaciarzyny Wadeyszowey ze wsi Emchirzyna",,,,3Q9M-CSM4-GYZD
+MCH-K-0335,335,32 об.,1797-05-15,1797,м,Kuźma,,Lawona Rybskich,Azinni Rybskich,,Emchirzyna,"Mikity Wadeszy, Anny Kozłowey ze wsi Emchirzyna",,,,3Q9M-CSM4-GYZD
+MCH-K-0336,336,32 об.,1797-06-13,1797,ж,Ahafija,,Bałtromieja Miadzielcow,Audoci Miadzielcow,,Paharetego,Isaka Miadzielca i Anny Kałasniowey z wioski Poharetego,,,,3Q9M-CSM4-GYZD
+MCH-K-0337,337,32 об.,1797-06-17,1797,ж,Ahafija,,Wasila Biednyckich,Awdoci Biednyckich,,Emchirzyna,J[ego]m[oś]ć Pana Jakuba Hryniewieckiego i J[ej]m[oś]ć Pani Reginy Fiedorowiczowey ze wsi Emchirzyna,,,,3Q9M-CSM4-GYZD
+MCH-K-0338,338,32 об.,1797-06-17,1797,м,Mina,,Samiona Kaykowiczow,Ahafji Kaykowiczow,,Emchirzyna,Ambrosa Chodzki ze wsi Kopaczewki i Paraski Konocyłowey (?) ze wsi Rudzea (?),,,,3Q9M-CSM4-GYZD
+MCH-K-0339,339,32 об.,1797-06-24,1797,м,Amiellan,,Illi Jarmakowiczow,Daryi Jarmakowiczow,,Pharedego,"Andreja Jarmakowicza z Zaścianku Straszn[e]go (?), Nasty Bosackiey z Zaścianku Zarubieża",,,,3Q9M-CSM4-GYZD
+MCH-K-0340,340,32 об.,1797-06-28,1797,ж,Akwilina,,Tarasa Nowikow,Aryny Nowikow,,Allaszowki,"Harasima Lawonowicza z Miasteczka Prystajow (?), Maryi Babcewiczowey ze wsi Krasnotuczki",,,,3Q9M-CSM4-GYZD
+MCH-K-0341,341,33,1797-07-14,1797,ж,Marjanna,,Nikipera Czereyskich,Azimni Czereyskich,,Paharedego,Michałki Szytaka z wioski Poharetego i Luceyi Natalewiczowey z wioski Poharetego,,,,3Q9M-CSM4-GYZD
+MCH-K-0342,342,33,1797-07-18 (?),1797,м,Steffan,,Sierhieja Kałasniow,Aryny Kałasniow,,Poharetego,Jwana Chrytończyka i Kaciarzyny Hrebieniowey z wioski Poharetego,,,,3Q9M-CSM4-GYZD
+MCH-K-0343,343,33,1797-08-12,1797,м,Zmitrok,,Jwana Chrytaczy[k]ow,Axinni Chrytaczy[k]ow,,Poharedego,Łazara Harawoła i Marjanny Dziewdziah[o]wey (?) z wioski Poharedego,,,,3Q9M-CSM4-GYZD
+MCH-K-0344,344,33,1797-08-30,1797,ж,Natalla,,Denysy Stasienkow,Natalji Stasienkow,,Nowinek,Zachorij Pohoriłaho (?) y Chryściny Woronowey z Zaścianku Wierżowa,,,,3Q9M-CSM4-GYZD
+MCH-K-0345,345,33,1797-08-30,1797,ж,Anna,,Sawki Miakuszkow,Patanieji Miakuszkow,,Emchirzyna,Kondrata Kozła y Hrypiny Karotkiey z wioski Emchirzyna,,,,3Q9M-CSM4-GYZD
+MCH-K-0346,346,33,1797-09-20,1797,м,Arachim,,Sakawa Bryczkow (?),Taciany Bryczkow (?),,Szamek,Pawłuka Bartkowskiego z wioski Szamek i Hrypiny Łohkiey z wioski Padalcawa,,,,3Q9M-CSM4-GYZD
+MCH-K-0347,347,33,1797-09-27,1797,ж,Natalla,,Sierhieja Jarmakowiczow,Chadory Jarmakowiczow,,Strasznego,Hawryły Szytaka z wioski Poharetego i Zinowiji Jarmakowiczowey z Zaścianku Strasznego,,,,3Q9M-CSM4-GYZD
+MCH-K-0348,348,33 об.,1797-11-19,1797,ж,Matryna,,Nikipera [Miadzielcow],Uścinii Miadzielcow,,Podalcowa,Miry (?) Miadzielca; Kseni Lo…kicy (?),,,,3Q9M-CSM4-GYZH
+MCH-K-0349,349,33 об.,1797-11-01,1797,м,Kuźma,,Chwiedara [Łap…cow (?)],Kaciarẏny Łap…cow (?),,Elis…oski (?),Michałki Klannia; Maryi Klanniowey,,,,3Q9M-CSM4-GYZH
+MCH-K-0350,350,33 об.,1797-11-12,1797,м,Michałka,,Jana [Nowikow],Taciany Nowikow,,Podalcowa,Westora Lohkaho; Parasii Miadzielcowey,,,,3Q9M-CSM4-GYZH
+MCH-K-0351,351,33 об.,1797-11-19,1797,м,Stefan,,Fiedora [Miadzielcow],Piotły Miadzielcow,,Padalcowa,Chalimona Szytaka; Daryi Harawoja,,,,3Q9M-CSM4-GYZH
+MCH-K-0352,352,33 об.,1797-12-06,1797,ж,Warwara,,Antona [Miadzielcow],Wieny (?) Miadzielcow,,Padalcowa,Iwana Chrytonczyka z Paharetego; Maryi Miatuszkowey z Padalcowa,,,,3Q9M-CSM4-GYZH
+MCH-K-0353,353,33 об.,1797-11-13,1797,м,Daniła,,Wasiła [Miadzielcow],Ahafij Miadzielcow,,Padalcowa (?),Hryszki Pałamara; Uliy Miadzielcowey,,,,3Q9M-CSM4-GYZH
+MCH-K-0354,354,34,1797-12-20,1797,м,Daniła,,Mirona [Hrybaczow],Ahafij Hrybaczow,,Emchirzyna,Zmitraka Asmaczka; Ahafij Kaykiewiczowey,,,,3Q9M-CSM4-GYZH
+MCH-K-0355,355,34,1798-01-16,1798,м,Piotr,,Cimocha [Wadeyszow],A…y (?) Wadeyszow,,Emchirzyna,Hryhora Kuczyńskaho; Ahafij Hradyl…owej (?),,,,3Q9M-CSM4-GYZH
+MCH-K-0356,356,34,1798-01-17,1798,м,Paweł,,Parfiena [Kozłow],Hanny Kozłow,,Emchirzyna,Sidora Kaykowicza; Ahafij Kaykowiczowey,,,,3Q9M-CSM4-GYZH
+MCH-K-0357,357,34,1798-01-31,1798,ж,Xenia,,Hryhora [Kozłow],Łosi Kozłow,,Emchirzyna,Mikity Wadeyszy; Taciany Asmaczkowey,,,,3Q9M-CSM4-GYZH
+MCH-K-0358,358,34,1798-04-18,1798,ж,Aryna,,Filipa [Kałasniow],Zenowij Kałasniow,,Paharetego,Zmitroka Szytaka; Taciany Szytakowey,,,,3Q9M-CSM4-GYZH
+MCH-K-0359,359,34 об.,1798-05-20,1798,ж,Helena,,Antona [Bedryckich],Chymy Bedryckich,,Emcherzyna,Siamiona Kaykowicza y Taciany Asmaczkowe,,,,3Q9M-CSM4-G1QT
+MCH-K-0360,360,34 об.,1798-05-20,1798,ж,Helena,,Benedysia [Klanniow],Aryny Klanniow,,Eliaszowki,Michałki Klannia y Łosi Miadzielcowey,,,,3Q9M-CSM4-G1QT
+MCH-K-0361,361,34 об.,1798-06-20 (?),1798,ж,Rypina,,Prakopa [Miadzielcow],Marty Miadzielcow,,Poharetego,Sidora Basackiego z Zarubicza y Kaciaryny Jermakowiczowey z Zascianku Strasznego,,,,3Q9M-CSM4-G1QT
+MCH-K-0362,362,34 об.,1798-06-20 (?),1798,м,Leon,,Małacha [Miatuszkow],Prosi Miatuszkow,,Eliaszowki,Jurki Michi z Krasnotuczki y Wiary Michalankowey z Eliaszowki,,,,3Q9M-CSM4-G1QT
+MCH-K-0363,363,34 об.,1798-06-26 (?),1798,м,Pawła,,Scipana [Klanniow],Mariany Klanniow,,Eliaszowki,Chalimona Dziwki (?) z … y Palahij Michowey z Krasnotuczki,,,,3Q9M-CSM4-G1QT
+MCH-K-0364,364,34 об.,1798-06-28 (?),1798,ж,Hrypina,,Andreia [Raczniow (?)],Ahapy Raczniow (?),,Szamak,Michała Rabcewicza (?) z Krasnotuczki y Chadory Dowhiny z Szamak,,,,3Q9M-CSM4-G1QT
+MCH-K-0365,365,35,1798-07-13,1798,м,Kuryła,,Janki [Lochkich],Aksinni Lochkich,,Podalcowa,Karpa Miadzielca y Chadosii Miadzielcowey,,,,3Q9M-CSM4-G1QT
+MCH-K-0366,366,35,1798-07-21,1798,м,Miłłan,,Łukiana [Wadeyszow],Natali Wadeyszow,,Emcheryna,Mikity Astapkow ze wsi Hołkow (?) y Ulity Budryckiey ze wsi Emcheryna,,,,3Q9M-CSM4-G1QT
+MCH-K-0367,367,35,1798-09-12,1798,м,Jakim,,Antona [Michalankow],Wiery Michalankow,,Eliaszowki,"Tomasza Korzeniewskiego, ekonoma Eliaszowskiego, y Reyny Fiedorowiczowey z Emcheryna",,,,3Q9M-CSM4-G1QT
+MCH-K-0368,368,35,1798-09-12,1798,ж,Anna,,Antona [Michalankow],Wiery Michalankow,,Eliaszowki,Marcina Baiary (?) ze wsi Borkow y Małani Smolkowny (?) ze wsi Caniwocza (?),,,,3Q9M-CSM4-G1QT
+MCH-K-0369,369,35,1798-10-30,1798,м,Awram,,Stefana [Pałamarow],Kaciaryny Pałamarow,,Podalcowa,Kuźmy Wadasacza (?) ze wsi Wodosaczow y Parassi Miadzielcowey z Podalcowa,,,,3Q9M-CSM4-G1QT
+MCH-K-0370,370,35,1798-10-30,1798,ж,Tekla,,Michałki [Szytakow],Mariany Szytakow,,Zarubicza,Michałki Kaykowicza y Awdoci Drynkowey z Emcheryna,,,,3Q9M-CSM4-G1QT
+MCH-K-0371,371,35,1798-10-30,1798,м,Andrey,,Kuprcia (?) [Olszewskich],Ahapy Olszewskich,,Emcheryna,Wasiła y Hanny Kozłowych,,,,3Q9M-CSM4-G1QT
+MCH-K-0372,372,35 об.,1798-11-01,1798,м,Jakow,,Wana Abochnowiczow,Kaciaryny Abochnowiczow,,Emcherzyna,"Siamiona Kozła y Jmć Pani Reyny Fiedorowiczowey, wszyscy z Emcherzyna",,,,3Q9M-CSM4-G1QH
+MCH-K-0373,373,35 об.,1798-12-19,1798,ж,Anna,,Łazara Horowych,Alesi Horowych,,Poharełego,Sidora Basackiego z Zarubieża y Parassi Szyłakowey z Poharełego,,,,3Q9M-CSM4-G1QH
+MCH-K-0374,374,35 об.,1798-12-20,1798,м,Jożef,,Amielliana Miadzielcow,Parasi Miadzielcow,,Podalowa,Prakopa Kozła z Emcherzyna y Awhinni Łochkich z wsi Podalowa,,,,3Q9M-CSM4-G1QH
+MCH-K-0375,375,35 об.,1799-01-08,1799,м (?),Małania (?),,Hryhora Miadzielcow,Mariy Miadzielcow,,Podalowa,"Alexieia Miadzielcow i Mariy Miarkuszowey (?), wszyscy ze wsi Podalowa",,,,3Q9M-CSM4-G1QH
+MCH-K-0376,376,35 об.,1799-01-15,1799,м,Piotr,,Lawona Miadzielcow,Aksinni Miadzielcow,,Podalowa,"Mikity Wodeyszy i Hanna Kozłowa, oboje ze wsi Emcherzyna",,,,3Q9M-CSM4-G1QH
+MCH-K-0377,377,36,1799-01-20,1799,ж,Taciana,,Awdakima Rapaczow,Chymy Rapaczow,,Szamku,Michałki Miecki z wsi Krasnałuczki i Aryny Łysikowey z wsi Michiowki (?),,,,3Q9M-CSM4-G1QH
+MCH-K-0378,378,36,1799-01-23,1799,м,Maxar (?),,Łazara Bruczukow (?),Taciany Bruczukow (?),,Szamku,"Jakuba Czarnuchy i Taicany Prakopcowey, wszyscy ze wsi Szamku",,,,3Q9M-CSM4-G1QH
+MCH-K-0379,379,36,1799-01-23,1799,ж,Taciana,,Siamiona Zyzniewskich,Hrypiny Zyzniewskich,,Emcherzyna,"Nicipara Kaynowicza (?) i Rusi Kuczynskiey, wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-G1QH
+MCH-K-0380,380,36,1799-02-06,1799,ж,Akapa,,Alexia Miedzilcow,Kaliny Miedzilcow,,Podalowa,Janki Abochnowicza ze wsi Michiowki y Mariy Połamarowey ze wsi Podalow,,,,3Q9M-CSM4-G1QH
+MCH-K-0381,381,36,1799-02 (?),1799,ж,Akapa,,Wasila Kozłowych,Maryi Kozłowych,,Mcherzyna,"Prakopa Zyzniewskiego i Łofij (?) Kozłowey, wszyscy ze wsi Mcherzyna",,,,3Q9M-CSM4-G1QH
+MCH-K-0382,382,36 об.,1799-02-20,1799,м,Tomasz,,Andreia Komorkow (?),Daryi Komorkow (?),,zascianku Krawcowey Niwy,Jana Kami[e]ski (?) z miasta Chołopienicz y Marcyianny Hałkowskiey (?),,,,3Q9M-CSM4-G13G
+MCH-K-0383,383,36 об.,1799-03-20,1799,м,Maksiey,,Iwana Chrytonczykow,Xsenij Chrytonczykow,,Paharełego,Łazarza Korowiego (?) i Marysi Dziewiałowey (?) ze wsi Hołkow,,,,3Q9M-CSM4-G13G
+MCH-K-0384,384,36 об.,1799-03-25,1799,м,Wasil,,Prakopa Żyzniewskich,Kuliny Żyzniewskich,,Mcherzyna,Sidora Kachowicz (?) i Hanny Bartowey (?) oboia ze wsi Mcherzyna,,,,3Q9M-CSM4-G13G
+MCH-K-0385,385,36 об.,1799-04-08,1799,м,Jan,,Jozefa Kukowych,Hanny Kukowych,,Szopy,Michałki Stukana (?) ze wsi Kapaczewki i Maryi Łużakowey (?) ze wsi Kapaczewki,,,,3Q9M-CSM4-G13G
+MCH-K-0386,386,36 об.,1799-04-14,1799,м,Marcin,,Nauma Miadzielcow,Darij Miadzielcow,,Poharełego,Karpa Miadzielca i Uscinny Miadzielcowey oboia ze wsi Podałcowa,,,,3Q9M-CSM4-G13G
+MCH-K-0387,387,36 об.,1799-04-19,1799,м,Symon,,Nikipora Kaykiewiczow,Ahafij Kaykiewiczow,,Mcherzyna,Michałki Miadzielca ze wsi Strasznego i Agaty Żyzniowskiey ze wsi M[cherzyna],,,,3Q9M-CSM4-G13G
+MCH-K-0388,388,37,1799-04-19,1799,м,Symon,,Sciepana Łochkich,Rypiny Łochkich,,Podałcowa,Sidora Szumskiego i Parasi Miadzielcowey wszyscy ze wsi Podałcowa,,,,3Q9M-CSM4-G13G
+MCH-K-0389,389,37,1799-04-20,1799,ж,Ftedozia,,Macieia Parfienowiczow,Krystyny Parfienowiczow,,Poharełego,Antona Miadzielca i Ulity Miadzielcowey oboie ze wsi Podałcowa,,,,3Q9M-CSM4-G13G
+MCH-K-0390,390,37,1799-06-30,1799,м,Kuryła,,Cita Drynkow (?),Chadosi Drynkow,,Poharełego,Cimocha Wadeyczy (?) i Zienowiy Kozłowey oboie ze wsi Emcherzyna,,,,3Q9M-CSM4-G13G
+MCH-K-0391,391,37,1799-07-06,1799,ж,Jewhenia,,Prakopa Kozłow,Hanny Kozłow,,Emcherzyna,Michałki Miadzielca z zascianku Strasznego i Parasi Miadzielcowey ze wsi Podałcowa,,,,3Q9M-CSM4-G13G
+MCH-K-0392,392,37,1799-07-24,1799,м,Arachim,,Mikołaia Czarnuchow,Kuliny Czarnuchow,,Szamiec,Nikipera Kapacza ze wsi Szamał (?) i Ahafy Pietrowiczowey ze wsi Krasnołuczki,,,,3Q9M-CSM4-G13G
+MCH-K-0393,393,37,1799-09-25,1799,ж,Jefrosinia,,Wasiła Miadzielcow,Parasi Miadzielcow,,Podałcowa,Hryszki Pałamara i Maryiy Łochkiey wszyscy ze wsi Podałcowa,,,,3Q9M-CSM4-G13G
+MCH-K-0394,394,37,1799-10-10,1799,м,Jakub,,Wasili Biedryckich,Jawdoci Biedryckich,,Emcherzyna,P. Hryniewieckiego i P. Reiny Fiedorowiczowey wszyscy ze wsi Emcherzyna,,,,3Q9M-CSM4-G13G
+MCH-K-0395,395,37 об.,1799-10-10,1799,м,Wasil,,Sciepana Samużniow (?),Łucey Samużniow (?),,Poharełego,"Mikołaia Szyłaka i Taciany Kałasniowey, wszyscy ze wsi Poharełego",,,,3Q9M-CSM4-GYS9
+MCH-K-0396,396,37 об.,1799-10-18,1799,м,Dziemian,,Sidora Kaykowiczow,Maryny Kaykowiczow,,Emcherzyna,"Siamiona Siewiaryna i Rypiny Karotkiey, wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-GYS9
+MCH-K-0397,397,37 об.,1799-10-20,1799,м,Siarkiey,,Sciepana Niczaiow,Zienowiy Niczaiow,,Emcherzyna,"Cimocha Karotkaho i Kaciaryny Łachnowiczowey, wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-GYS9
+MCH-K-0398,398,37 об.,1799-11-15,1799,м,Symon,,Sciepana Łochkich,Rypiny Łochkich,,Podalowa,Sidora Szumskiego ze wsi Poharełego i Parasi Miadzielcowey ze wsi Podalowa,,,,3Q9M-CSM4-GYS9
+MCH-K-0399,399,37 об.,1799-12-11,1799,м,Filip,,Leona Pohorskich,Jedo[...] Pohorskich,,Zascianku Wosowa,"Abraham Słabucho z Zascianku Wirszowey Niwy (?), Taciana P[a]kusowa (?) z Zascianku Wierseni (?)",,,,3Q9M-CSM4-GYS9
+MCH-K-0400,400,37 об.,1799-12-11,1799,м,Dziansi (?),,Ławrentego Iwaszkiewiczow,Frasiei Iwaszkiewiczow,,Traianowki,"Pauluka Pincialewskiego (?), Mafija Krzywałsowa (?) z Cimoch P[?]s i Tosio Maiaszowo, wszyscy ze wsi Traianowki",,,,3Q9M-CSM4-GYS9
+MCH-K-0401,401,77,1799-06-29,1799,м,Piotr,,Xędza Bazylego [Fiedorowiczow],Reyny (?) Fiedorowiczow,,Mcherzynie,Jan Galinowski; Joanna C…apowiczowa (?); Piotr Legiecki; Franciszka Galinowska; Benedykt Legiecki; Winkenta J…kiewiczowa (?),,,,3Q9M-CSM4-G19P
+MCH-K-0402,402,38,1800-01-19,1800,ж,Nastazia,,Sierkieia Miadzielcow,Chadory Miadzielcow,,Zascianku Hrafierego (?),"Michałki Miadzielcow i Zienowiy Jarmakowiczowey, wszyscy z Zascianku Hrafierego (?)",,,,3Q9M-CSM4-GYS9
+MCH-K-0403,403,38,1800-01-29,1800,м,Ignacy,,Illi Kałasniow,Usinni Kałasniow,,Zascianku Zaprudziu,"Kuzmy Makaronka i Awdoci Sadaduszkowey (?), wszyscy z Zascianku Zaprudzia",,,,3Q9M-CSM4-GYS9
+MCH-K-0404,404,38,1800-01-29,1800,ж,Nastazia,,Sierkieia Drynkow,Awdoci Drynkow,,Poharełego,"Hawryły Szyłaka i Zanowiy Kałasniowey, ze wsi Poharełego",,,,3Q9M-CSM4-GYS9
+MCH-K-0405,405,38,1800-01-29,1800,м,Ihnat,,Hryszki Kozłow,Łosi Kozłow,,Emcherzyna,"Mikity Wodeyszy i Taciany Asmaczkowey, wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-GYS9
+MCH-K-0406,406,38,1800-01-24,1800,ж,Akafia,,Michałki Klanniow,Aksinni Klanniow,,Eliaszowki,Apanas Wałpasacz ze wsi Eliaszowki i Maria Rabcewiczowa ze wsi Krasnołuczki,,,,3Q9M-CSM4-GYS9
+MCH-K-0407,407,38,1800-01-24,1800,м,Teodor,,Nikipera Pałamar[ow],Taciany Pałamar[ow],,Podalowa,"Prakopa Kozioł i Taciany Miadzielcowey, wszyscy ze wsi Podalowa",,,,3Q9M-CSM4-GYS9
+MCH-K-0408,408,38,1800-02-10,1800,м,Kazimierz,,Ignacego Niewiarowskich,Maryanny z Pietkiewiczow Niewiarowskich,,,Eliasz Kubliewicz (?) i Teressa Fiedorowiczowa,,,,3Q9M-CSM4-GYS9
+MCH-K-0409,409,38 об.,1800-04-22,1800,ж,Ahafiia,,Janki Kozłow,Jechoni Kozłow,,Emcherzyna,"Michałku Chodźka ze wsi Kapeczewki, Jawdon Dowhey (?) ze wsi Borkow",,,,3Q9M-CSM4-G17S
+MCH-K-0410,410,38 об.,1800-04-27,1800,ж,Alena,,Janki Bosackich,Mariy Bosackich,,Poharedego,"Filip Kałasniow i Azinni Chrytczykowey, wszyscy ze wsi Poharedego",,,,3Q9M-CSM4-G17S
+MCH-K-0411,411,38 об.,1800-05-14,1800,м,Sidora,,Kuzmy Kałasniow,Chadosi Kałasniow,,Podalcowa,"Łezur Harawy (?) y Hanna Sznyszka (?), wszyscy ze wsi Podalcowa",,,,3Q9M-CSM4-G17S
+MCH-K-0412,412,38 об.,1800-05-25,1800,ж,Elena,,Jana Bosuckich,Marianny Bosuckich,,Poharedego,"Filip Kałasien, Krystyna Chrytanczykowa, wszyscy ze wsi Poharedego",,,,3Q9M-CSM4-G17S
+MCH-K-0413,413,38 об.,1800-06-30,1800,ж,Hrypina,,Nikipera Miadzielcow,Usiinii Miadzielcow,,Poharedego,"Harasim Miadzilec i Axinnia Łochacziu (?), wszyscy ze wsi Poharede[go]",,,,3Q9M-CSM4-G17S
+MCH-K-0414,414,39,1800-07-10,1800,ж,Marta,,Antona Miadzielcow,Wiery Miadzielcow,,Poharedego,"Jwan Jarmakowicz, Mariy Łohkiny (?), ze wsi Poharedego",,,,3Q9M-CSM4-G17S
+MCH-K-0415,415,39,1800-08-20,1800,ж,Natalia,,Sidora Mięgułow (?),Mariy Mięgułow (?),,Poharedego,Wasil Miadzilec i Maria Patamarowa ze wsi Poharedego,,,,3Q9M-CSM4-G17S
+MCH-K-0416,416,39,1800-08-30,1800,ж,Nataliia,,Parchwiena Kozłow,Hanny Kozłow,,Emcherzyna,Sidor Kaykowicz i Ahapa Siewierynczykowa ze wsi Emcherzyna,,,,3Q9M-CSM4-G17S
+MCH-K-0417,417,39,1800-08-30,1800,м,Jan,,Chwiedora Miadzielcow,Piokty Miadzielcow,,Poharedego,Mikołey Szytak i Alesi Harawoy ze wsi Poharedego,,,,3Q9M-CSM4-G17S
+MCH-K-0418,418,39,1800-09-25,1800,ж,Axinnia,,Wasila Miadzielcow,Parasi Miadzielcow,,Podalcowa,Hryszka Patamar i Mariy Lochkiey ze wsi Podalcowa,,,,3Q9M-CSM4-G17S
+MCH-K-0419,419,39,1800-11-03,1800,м,Jan,,Adama Birulow,Anny z Szyteyrow Biutynicach (?) Birulow,,Emcherzyna,Paweł Limodro i Marya Szyszkowa,,,,3Q9M-CSM4-G17S
+MCH-K-0420,420,39 об.,1800-12-04,1800,м,Adam,,Kuzyty Pukoskich,Chadosi Pukoskich,,zaścianku Piłiki,"Zachar Pukoski ze wsi Piłiki, Krystyna Horonowa ze wsi Wieszpowey Nowiny",,,,3Q9M-CSM4-GTRT
+MCH-K-0421,421,39 об.,1800-12-07,1800,м,Jan,,Michałki Szytakow,Mariy Szytakow,,zaścianku Zarubieża,"Michałka Siewieryn ze wsi Emcherzyna, Awdoci Dzykowey ze wsi Poharedego",,,,3Q9M-CSM4-GTRT
+MCH-K-0422,422,39 об.,1800-12-16,1800,ж,Ewheniy,,Michałki Zylinskich,Awdoci Zylinskich,,Mohilnego,"Hryszka Łukowicz z wsi Mohilnego, Pania Zylinska z zaścianku Krwcowey (?) Nowiny",,,,3Q9M-CSM4-GTRT
+MCH-K-0423,423,39 об.,1800-12-19,1800,ж,Chadosia,,Mikity Kłaniow,Kucizyny (?) Kłaniow,,Eliaszowki,"Stefan Kłaniow i Wiera Michalczykowa, wszyscy ze wsi Eliaszowki",,,,3Q9M-CSM4-GTRT
+MCH-K-0424,424,39 об.,1801-01-24,1801,ж,Alenia,,Kupria Łazorkow,Dariy Łazorkow,,zaścianku Szopy,"Hryszka Chomicz i Xenia Kul[k]owy (?), z zaścianku Szopy",,,,3Q9M-CSM4-GTRT
+MCH-K-0425,425,40,1801-01-31,1801,м,Kuzyta (?),,Prakopa Miadzielcow,Marfty Miadzielcow,,Poharedego,Sidor Bosacki ze wsi Zarubieża i Kacierzyna Jarmakowiczowa ze wsi Strasznego,,,,3Q9M-CSM4-GTRT
+MCH-K-0426,426,40,1801-02-17,1801,ж,Ahafia,,Lawona Pahoskich,Audoci Pahoskich,,zaścianku Cierechowa,"Abrahaam Stabrucha (?) i Awdoci Maczulska, z zaścianku Wieszpowey Nowiny",,,,3Q9M-CSM4-GTRT
+MCH-K-0427,427,40,1801-02-17,1801,ж,Agata,,Karpia Miadzielcow,Ahapy Miadzielcow,,Podalcowa,Naum Miadzilec ze wsi Poharedego i Wiery Miadzielcowey ze wsi Podalcowa,,,,3Q9M-CSM4-GTRT
+MCH-K-0428,428,40,1801-03-15,1801,ж,Daria,,Sidora (?) Ałochinowiczow,Kaciarzyny Ałochinowiczow,,Emcherzyna,"Hryszka Kozioł i J[ej] P[ani] Reginy Fiedorowiczowey, wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-GTRT
+MCH-K-0429,429,40,1801-06-10,1801,м,Adam,,Antona Michalczykow,Wiery Michalczykow,,Eliaszowki,Tomasz Korzeniewski ze wsi Eliaszowki i Zona Mickowa ze wsi Krasnotuczki,,,,3Q9M-CSM4-GTRT
+MCH-K-0430,430,40 об.,1801-06-18,1801,ж,Rosia,,Jakuba Asmuczkow (?),Taciany Asmuczkow (?),,Emcherzyna (?),Lit Drynko (?) i Ałłapa Kajkiewiczowa (?) oboje ze wsi Emcherzyna,,,,3Q9M-CSM4-G1Q2
+MCH-K-0431,431,40 об.,1801-07-07,1801,ж,Marta,,Harasima Miadzielcow,Zosi Miadzielcow,,Elisypowki (?),Taras Michaluk (?) ze wsi Elisyposży (?) i Uliana Dziurżowa (?) ze wsi Struki (?),,,,3Q9M-CSM4-G1Q2
+MCH-K-0432,432,40 об.,1801-07-07,1801,м,Piotra,,Hryszki Pałamarzykow (?),Maruty Pałamarzykow (?),,Podałcowa,Jiwan Ałochowicz (?) ze wsi Michieiowki i Awkinia Miadzielcowa ze wsi Podałcowa,,,,3Q9M-CSM4-G1Q2
+MCH-K-0433,433,40 об.,1801-08-11,1801,ж,Ahiniia (?),,Antona Kłopow (?),Kacieryny Kłopow (?),,Elisypowki (?),Fiedor Kowalewski i Maryna Klimiowa (?) wszyscy ze wsi Elisypowki (?),,,,3Q9M-CSM4-G1Q2
+MCH-K-0434,434,41,1801-08-15,1801,м,Maxima,,Kallima Miadzielcow (?),Dasiy Miadzielcow,,Poharełego,Łazar Harawy (?) i Awdocia Drynkowa (?) wszyscy ze wsi Poharełego,,,,3Q9M-CSM4-G1Q2
+MCH-K-0435,435,41,1801-09-09,1801,м,Jeffima,,Hryszki Nowoiow (?),Pałaniey Nowoiow (?),,Emcherzyna (?),Parfien Kozioł i Akinia Kozłowa wszyscy ze wsi Emcherzyna,,,,3Q9M-CSM4-G1Q2
+MCH-K-0436,436,41,1801-10-07,1801,м,Miękitę (?),,Wasiła Kozłowych,Mariany Kozłowych,,Emcherzyna (?),Karp Łyzwien (?) i Ziancy (?) Kozłowey wszyscy z Emcherzyna,,,,3Q9M-CSM4-G1Q2
+MCH-K-0437,437,41,1801-11-10,1801,ж,Zienowia,,Romana Owczynnikow,Marty Owczynnikow,,Łozy,Michaiło Łukan i Ałłapa Kukawacia (?) wszyscy z Łozy,,,,3Q9M-CSM4-G1Q2
+MCH-K-0438,438,41,1801-11-28,1801,м,Hryhor,,Sciepana Saładuchow,Awdoci Saładuchow,,Zaprudziu,Akuda Kowalewski (?) ześcianka Atreszkowszy (?) i Mariy Bołausiy (?) ze wsi Poharełego,,,,3Q9M-CSM4-G1Q2
+MCH-K-0439,439,41 об.,1801-11-29,1801,м,Piotr,,Juzowa Hrybuczow,Chadory Hrybuczow,,Emcheryna,Jazub (?) Aleknaczow (?) i Nafty Kuykowiczowey,,,,3Q9M-CSM4-GTYQ
+MCH-K-0440,440,41 об.,1801-12-01,1801,ж,Warka,,Jwana Chryćczykow (?),Adinii Chryćczykow (?),,Połuckiego (?),Łazar Hołowey (?) i Marysia Dziadwahow (?),,,,3Q9M-CSM4-GTYQ
+MCH-K-0441,441,41 об.,1801-12-06,1801,м,Miśołay (?),,Nisipora Kuykowiczow,Akafiy Kuykowiczow,,Emcheryna,Michalka Miedziuka i Awhinii Zyzniawskiey (?),,,,3Q9M-CSM4-GTYQ
+MCH-K-0442,442,41 об.,1801-12-08,1801,м,Daniła,,Hryhory (?) Beidzyk (?),Limowiy (?) Beidzyk (?),,Emcheryna,"Razatat (?) Kozioł, Akapa Hrybuczowa",,,,3Q9M-CSM4-GTYQ
+MCH-K-0443,443,42,1801-12-15,1801,м,Andrey,,Małachu Kulhawych,Awdoci Kulhawych,,Szopy (?),Apanas Chomuzin (?) i Nafty Dziuradianiowa (?),,,,3Q9M-CSM4-GTYQ
+MCH-K-0444,444,42,1802-01-12,1802,м,Antoni,,Sawfy Bawachowskich (?),Nataliy Bawachowskich (?),,Chinbiwa (?),Lawon Pahofka (?) i Jmci Pani Małgorzaty Wansowiczowey,,,,3Q9M-CSM4-GTYQ
+MCH-K-0445,445,42,1802-02-02,1802,м,Kuryła,,Hesia Boraseych (?),Nafty Boraseych (?),,Zascianku Zarubisza (?),Janka Kaburien (?) i Aginnia Jermakowiczowa,,,,3Q9M-CSM4-GTYQ
+MCH-K-0446,446,42,1802-03-09,1802,ж,Jaukinia (?),,Steffana Boraseych (?),Paraski Boraseych (?),,Zascianku Zarubieża (?),Jozef Słysaniay (?) Uliana Szyckowa (?),,,,3Q9M-CSM4-GTYQ
+MCH-K-0447,447,42,1802-03-10,1802,м,Grzegorza,,Janka Kuhynio[w] (?),Johdy Kuhynio[w] (?),,Połuckiego (?),Swasticy (?) Jarmakowicz i Ałyna Kazynska (?),,,,3Q9M-CSM4-GTYQ
+MCH-K-0448,448,42 об.,1802-03-20,1802,м,Aleksiey,,Cita [Kałasniow],Audoci Kałasniow,,Poharetego,Nikiper Czercyski (?); Zienowia Kałasniowa,,,,3Q9M-CSM4-G14P
+MCH-K-0449,449,42 об.,1802-03-20,1802,ж,Daria,,Sidora [Asmaczkow],Matru…y (?) Asmaczkow,,Emcheryna,Fiedor Sisie…icz (?); Matruna Asmaczowa,,,,3Q9M-CSM4-G14P
+MCH-K-0450,450,42 об.,1802-04-27,1802,м,Marcin,,Jakuba [Michałakow],Kuliny Michałakow,,Emcheryna,Siamion Łyżniewski z Emcheryna; Marianna Klanniowa z Elij…ows[i] (?),,,,3Q9M-CSM4-G14P
+MCH-K-0451,451,42 об.,1802-04-29 (?),1802,м,Chwiedor,,Kądrata [Kozłow],Aksini Kozłow,,Emcheryna,Marcin Hryniewiecki (?); Ahapa Sawianowa (?),,,,3Q9M-CSM4-G14P
+MCH-K-0452,452,42 об.,1802-04-23,1802,ж,Efrozynija,,Jana [Szab…owskich (?)],Rosi Szab…owskich (?),,Emcheryna,Sidor Basacki z Zarubicza; Anna Kozłowa z Emcheryna,,,,3Q9M-CSM4-G14P
+MCH-K-0453,453,43,1802-05-18 (?),1802,м,Fiedor,,Siamiona [Łyżniewskich],Rypiny Łyżniewskich,,Emcheryna,Nikiper Kaykowicz; Aksinia Rybska,,,,3Q9M-CSM4-G14P
+MCH-K-0454,454,43,1802-06-01,1802,м,Mikite,,Michałka [Kaykowskich],Awkinii Kaykowskich,,Emcheryna,Jefim (?) Kaykowicz; Łosia Kozłowa,,,,3Q9M-CSM4-G14P
+MCH-K-0455,455,43,1802-07-20,1802,ж,Maryna,,Stefana [Natalewiczow],Łucii Natalewiczow,,Zarubicza,Hawryła Szytak; Chadosia Kałasniowa,,,,3Q9M-CSM4-G14P
+MCH-K-0456,456,43,1802-07-20,1802,ж,Maryna,,Jakowa [Kuczyńskich],Aryny Kuczyńskich,,Mcheryna,Prakop Kozioł (?); Audocia Biadrycka,,,,3Q9M-CSM4-G14P
+MCH-K-0457,457,43,1802-07-26,1802,м,Nikiper,,Macieja [Parfienowiczow],Chrystiny Parfienowiczow,,Podalcowa,Naum Nieczay; Sarawisia (?) Miadzielcowa,,,,3Q9M-CSM4-G14P
+MCH-K-0458,458,43 об.,1802-07-29,1802,м,Borys,,Sciepana Łohkich,Hrypiny Łohkich,,Poharedego,"Sidor Szumski i Parasia Miadzielcowa, wszyscy ze wsi Poharedego",,,,3Q9M-CSM4-GTRF
+MCH-K-0459,459,43 об.,1802-08-10,1802,ж,Natalia (?),,Mikołaia Kozłowskich,Daryi Kozłowskich,,Mcherzyna,"Jan Chrapowicki i Regina Fiedorowiczowa, Roman Wadeysza i Zosia Kozłowska, wszyscy ze Mcherzyna",,,,3Q9M-CSM4-GTRF
+MCH-K-0460,460,43 об.,1802-08-18,1802,ж,Natalia,,Masieja Zyzniewskich,Aukini Zyzniewskich,,Mcherzyna,"Wasil Biadnycki i Anna Kozłowa, wszyscy ze Mcherzyna",,,,3Q9M-CSM4-GTRF
+MCH-K-0461,461,43 об.,1802-09-13,1802,ж,Anna,,Janki Szyszkow,Hrypiny Szyszkow,,Poharedego,"Sierhiey Szytak i Aksini[a] Jermakowna, wszyscy z Poharedego",,,,3Q9M-CSM4-GTRF
+MCH-K-0462,462,44,1802-09-13,1802,ж,Teodora,,Sianhieja Drynkow (?),Audoci Drynkow,,Poharedego,"Hawryła Szytak i Lienowija (?) Kałasniowa, wszyscy ze wsi Poharedego",,,,3Q9M-CSM4-GTRF
+MCH-K-0463,463,44,1802-10-12,1802,ж,Patakieja (?),,Zachara Pohoskich,Chadory Pohoskich,,zaścianku Zaruckowia,"Daniła Pohoski i Zosi Plakowey (?), wszyscy z zaścianku Zaruckowia",,,,3Q9M-CSM4-GTRF
+MCH-K-0464,464,44,1802-11-06,1802,м,Paweł,,Michała Szytakow,Mary Szytakow,,Emchirzyna (?),"Michałka Kaykowicz z Awdosią Derękową, wszyscy ze wsi Emchirzyna",,,,3Q9M-CSM4-GTRF
+MCH-K-0465,465,44,1802-11-08,1802,ж,Lienowie,,Prakopa Kozłow,Anny Kozłow,,Emchirzyna,Ila Miadzilec z Praskowią Miadzielcow[ą] ze wsi Ortowki,,,,3Q9M-CSM4-GTRF
+MCH-K-0466,466,44,1802-11-19,1802,м,Hryhor,,Leona Pahoskich,Audosi Pahoskich,,zaścianku Osowa,Abram Stabucha z Ahafią Ptakową ze wsi Emchirzyna,,,,3Q9M-CSM4-GTRF
+MCH-K-0467,467,44 об.,1802-11-21,1802,м,Hryhor,,Leona [Kozłow],Uściniy Kozłow,,Emchirzyna,Maysiey Łyżniewski; Daria Kozłowska,,,,3Q9M-CSM4-G179
+MCH-K-0468,468,44 об.,1802-11-25,1802,м,Paweł,,Sidora [Kaykowiczow],Nataliy Kaykowiczow,,Emchirzyna,Jan Kaykowicz; Wdocia Bedrycka,,,,3Q9M-CSM4-G179
+MCH-K-0469,469,44 об.,1802-12-21,1802,м,Daniła,,Michaiła [Czubanowych],Praxewiy Czubanowych,,Wierszowey Niwy,Anton Warona; Taciana Kryształowych (?),,,,3Q9M-CSM4-G179
+MCH-K-0470,470,44 об.,1802-12-21,1802,ж,Justyna,,Sidora [Basackich],Pietły (?) Basackich,,Poharatego,Janka Dziera…ak (?); Wdocia Dzier…nikowa (?),,,,3Q9M-CSM4-G179
+MCH-K-0471,471,44 об.,1802-12-21,1802,м,Ignacy,,Lawona [Kałasniow],Jawdokij Kałasniow,,Poharatego,Maksim Natalewicz; Natalia Harawowa,,,,3Q9M-CSM4-G179
+MCH-K-0472,472,44 об.,1802-12-26,1802,ж,Ewhenia,,Karpy [Miadzielcow],Ahafiy Miadzielcow,,Podalcow,Hryszka Pałamar; Ula Char…tacykowa (?),,,,3Q9M-CSM4-G179
+MCH-K-0473,473,45,1803-01-15,1803,ж,Taciana,,Mirona [Wadeyszow],Taciany Wadeyszow,,Mcheryna,Zmitrok Asmak; Kulina Łyżniewska,,,,3Q9M-CSM4-G179
+MCH-K-0474,474,45,1803-01-18,1803,м,Paweł,,Kiryły [Pahoskich (?)],Nataliy Pahoskich (?),,Poharetego,Antoni Truf z Osowa (?); Domna Maksuchowa z Wierszowa (?),,,,3Q9M-CSM4-G179
+MCH-K-0475,475,45,1803-01-18,1803,ж,Taciana,,Iwana [Charytonczykow],Ułasi Charytonczykow,,Poharetego,Łasar Harawyj; Taciana Kałasniowa,,,,3Q9M-CSM4-G179
+MCH-K-0476,476,45,1803-01-18,1803,ж,Taciana,,Pan…ia (?) [Miadzielcow],Nataliy Miadzielcow,,Poharetego,Hawryła Szytak; Ar…na (?) Jarmakowiczowa,,,,3Q9M-CSM4-G179
+MCH-K-0477,477,45,1803-01-21,1803,ж,Arina,,Mataska (?) [Miadzielcow],Warwary Miadzielcow,,Orłowki,Mina Miadzielc; Zinowia Kozłowa,,,,3Q9M-CSM4-G179
+MCH-K-0478,478,45 об.,1803-01-21,1803,м,Hryhor,,Antona Miadzielcow,Wiery Miadzielcow,,Poharełego,Łukian Charytonczyk i Mariana Magierowa wszyscy ze wsi Poharełego,,,,3Q9M-CSM4-G1Q4
+MCH-K-0479,479,45 об.,1803-01-24,1803,ж,Taciana,,Jana Bar[a]kich (?),Maryi Bar[a]kich (?),,Poharełego,Leon Kalasien i Aksinia Charytonczykowa (?) wszyscy ze wsi Poharełego,,,,3Q9M-CSM4-G1Q4
+MCH-K-0480,480,45 об.,1803-02-14,1803,ж,Maria,,Wasiła Klaniow (?),Maryi Klaniow (?),,Błaszc[z]ki (?),Ałasey Łukoski (?) i Darya Szelniakowa (?) oboje ze wsi Dworyszcza,,,,3Q9M-CSM4-G1Q4
+MCH-K-0481,481,45 об.,1803-02-22,1803,ж,Ahafija,,Timfy (?) Saładuchow,Zienowiy Saładuchow,,Paharełego,Janka Kalasien i Nasta Moszynska (?) oboje zascianku Zaprudzia,,,,3Q9M-CSM4-G1Q4
+MCH-K-0482,482,45 об.,1803-02-22,1803,ж,Zienowija,,Chłimona Szytakow,Dariy Szytakow,,Paharełego,Michałka Szytak y Uscinia Kalasniowa wszyscy ze wsi Paharełego,,,,3Q9M-CSM4-G1Q4
+MCH-K-0483,483,46,1803-02-22,1803,м,Cimocha,,Siamona Wadeyszow,Taciany Wadeyszow,,Jmchierzyna,Mikita Wadeysz (?) y Ahafija Wadeysz (?) wszyscy ze wsi Jmchierzyna,,,,3Q9M-CSM4-G1Q4
+MCH-K-0484,484,46,1803-03-01,1803,м,Prakopa,,Hryhora Karłow (?),Zosi Karłow (?),,Mcherzyna,Nikita Wadeysz (?) i Matrona Asmaczkowa wszyscy ze wsi Mcherzyna,,,,3Q9M-CSM4-G1Q4
+MCH-K-0485,485,46,1803-03-05,1803,м,Wasiła,,Kondrata Honorow (?),Zofiy Honorow (?),,заст. Zabałyk (?),Piotr Romanowski zascianku Wiaciary (?) y Jewdokija Pohoska z tegoż zascianku Zabałyk (?),,,,3Q9M-CSM4-G1Q4
+MCH-K-0486,486,46,1803-03-08,1803,м,Wasiła,,Hawryły Szytakow,Parasi Szytakow,,Paharełaho,Chwiedor Kalasien z zascianku Zaprudzia y Parasiy Jermakowiczowey z teyże wioski Paharełaho,,,,3Q9M-CSM4-G1Q4
+MCH-K-0487,487,46 об.,1803-03-08,1803,ж,Jewkenija,,Małacha Kulhawych,Jewdokiy Kulhawych,,Mcherzyna,"Apanas Miłynarz (?) y Nasta Michałowska, oboje z wsi Hołkow",,,,3Q9M-CSM4-G1HH
+MCH-K-0488,488,46 об.,1803-03-15,1803,ж,Daria,,Hryhora Biadryckich,Zienowiy Biadryckich,,Mcherzynie,"Kondrat Kazioł, Akafija Wodeyszkowa (?), wszyscy y dziecie w Mcherzynie",,,,3Q9M-CSM4-G1HH
+MCH-K-0489,489,46 об.,1803-04-06,1803,ж,Mariana,,Wasila Biadryckich,Jewdokiy Biadryckich,,Mcherzyna,"Pachwien Kazioł, Hrypina Zyzniewska, wszyscy ze wsi Mcherzyna",,,,3Q9M-CSM4-G1HH
+MCH-K-0490,490,46 об.,1803-04-23,1803,м,Jana,,Jakuba Asmaczkow,Taciany Asmaczkow,,Mcherzyna,"Cita Drynki y Hafij Kaykiewiczowey, wszyscy ze wsi Mcherzyna",,,,3Q9M-CSM4-G1HH
+MCH-K-0491,491,47,1803-04-23,1803,ж,Akafija,,Janki Ciapko[?]skich,Kaciaryny Ciapko[?]skich,,Zoscianku Strasznego (?),Janka Rabcewicz z wsi Rudnego (?) y Chadocia Kałasniowa z wsi Paharełego,,,,3Q9M-CSM4-G1HH
+MCH-K-0492,492,47,1803-06-07,1803,ж,Justyna,,Piatroka Kawalow,Chadorij Kawalow,,Szamek,"Michałka Łachnowicza z wsi Szamek, Chadora Szimiewa (?) z wsi Michiejowki",,,,3Q9M-CSM4-G1HH
+MCH-K-0493,493,47,1803-08-30,1803,м,Jana,,Chwiedora Miadzielcow,Pistyi (?) Miadzielcow,,Paharełego,"Mikołaj Szyłak y Natała Harawaja, wszyscy z wsi Paharełego",,,,3Q9M-CSM4-G1HH
+MCH-K-0494,494,47,1803-09-06,1803,ж,Maryna,,Michała Lisinskich,Awdokiy Lisinskich,,Zoscianku Mohilnego (?),Michałka Kulhawy z wsi Szopy y Marjany Lienkowiczowey z Zoscianku Osowa,,,,3Q9M-CSM4-G1HH
+MCH-K-0495,495,47 об.,1803-10-11,1803,м,Tomasza,,Jakuba [Miatuszkow],Kuliny Miatuszkow,,Jmchirzyna,Siamion Łyżniewski; Taciana Asmaczkowa,,,,3Q9M-CSM4-G14S
+MCH-K-0496,496,47 об.,1803-10-25,1803,м,Arciom,,Piotra [Chrytonczykow],Sparasij (?) Chrytonczykow,,Paharetego,Stefan Harawyj; Daria Szytakowa,,,,3Q9M-CSM4-G14S
+MCH-K-0497,497,47 об.,1803-10-25,1803,м,Marcin,,Chwiedora [Kałasniow],Usciniy Kałasniow,,Paharetego,Hryhor Masz…ski (?) z Zaprudria; Zinowia Chrytonczykowa,,,,3Q9M-CSM4-G14S
+MCH-K-0498,498,47 об.,1803-11-28,1803,ж,Katryna,,Krysty [Kudrysow],Awdoci Kudrysow,,Mcheryna,Jakub Michałonek; Chadora Asmaczkowa,,,,3Q9M-CSM4-G14S
+MCH-K-0499,499,47 об.,1803-11-29,1803,ж,Warwary,,Akuły [Chodzkow (?)],Anny Chodzkow (?),,Kapaczewki,Hryhor Astaszkow; Anny Chodzkowey (?),,,,3Q9M-CSM4-G14S
+MCH-K-0500,500,47а,1803-11-29,1803,м,Andrey,,Maysieja [Łyżniewskich],Awchini Łyżniewskich,,Mcheryna,Wasil Biadrycki; Anna Kozłowa,,,,3Q9M-CSM4-G14S
+MCH-K-0501,501,47а,1803-11-29,1803,ж,Warka,,Michałki [Szytakow],Mariany Szytakow,,Zarubicza,Michałka Szytak; Alesia Harawoha,,,,3Q9M-CSM4-G14S
+MCH-K-0502,502,47а,1803-12,1803,ж,Anna,,Awrama [Sinicow],Awkini Sinicow,,Szamek,Jermoł Czarnucha z Szamek; Mariana Rakcewiczowa (?) z Krasnatuczki,,,,3Q9M-CSM4-G14S
+MCH-K-0503,503,47а,1803-12,1803,м,Daniła,,Niesciera [Magierow],Mariany Magierow,,Paharetego,Stefan Basacki z Zarubicza; Hanny Hrebieniowey z Paharetaho,,,,3Q9M-CSM4-G14S
+MCH-K-0504,504,47а,1804-01-29,1804,ж,Zinowija,,Andreia [Mij…kow (?)],Hrypiny Mij…kow (?),,Osowa (?),"Symon … (?), Krystyna Fiedorowiczowna; K…(?); Praskowia Botowska (?)",,,,3Q9M-CSM4-G14S
+MCH-K-0505,505,47а об.,1804-01-16,1804,м,Piotra,,Jwana Pradziadow,Chrysiny Pradziadow,,Paharełego,"Koryło (?) Pradziad i Anna Pawłowna, wszyscy z wioski Paharełego",,,,3Q9M-CSM4-GTTR
+MCH-K-0506,506,47а об.,1804-01-30,1804,ж,Xenia,,Janki Kałasniow,Kuliny Kałasniow,,Paharełego,"Isak Miadzielcow i Proty (?) B[a]sackiey, wszyscy z wioski Paharełego",,,,3Q9M-CSM4-GTTR
+MCH-K-0507,507,47а об.,1804-02-02,1804,м,Jona,,Stefani Basackich,Parasi Basackich,,Paharełego,"Josef Weber i Natalicia Szyłakowicz, wszyscy z wioski Paharełego",,,,3Q9M-CSM4-GTTR
+MCH-K-0508,508,47а об.,1804-02-14,1804,м,Marcina,,Jakowa Hrybaczow,Chadory Hrybaczow,,Paharełego,"Dawiła (?) C[?]cz y Nafty Kuykowiczowey, wszyscy z wioski Paharełego",,,,3Q9M-CSM4-GTTR
+MCH-K-0509,509,48,1804-03-20,1804,ж,Aryne,,Nikipora Kaykiewiczow (?),Akafy Kaykiewiczow (?),,Emch[erzyna],"Michałka Miadzielica y Linowa Kozłowa, wszyscy z Emch[erzyna]",,,,3Q9M-CSM4-GTTR
+MCH-K-0510,510,48,1804-04-03,1804,м,Fteodota,,Harasima Szutkow (?),Matani (?) Szutkow (?),,Poharełego,"JP Jan Sirkun (?) z Panną Anną Rydzewską, Piotr Charytonczyk, Prakseda Bucucka (?), wszyscy wsi Poharełego",,,,3Q9M-CSM4-GTTR
+MCH-K-0511,511,48,1804-09-20,1804,ж,Marja,,Kuzmy Burych,Anny Burych,,Osowa,"Kuryła pahoski (?) Praskowija Stubeckowa (?), wszyscy ze wsi Osowa",,,,3Q9M-CSM4-GTTR
+MCH-K-0512,512,48,1804-10-03,1804,ж,Paraskowia,,Parfiena Kozłowych,Anny Kozłowych,,Emcherzyna,"Sidor Paykowicz, Akapa Kaykowiczowa, wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-GTTR
+MCH-K-0513,513,48,1804-11-08,1804,м,Wiktora,,Zachara Pahorskich,Fiedory Pahorskich,,Osowa,"Nikipor Illuszynek (?), Hasienkowa (?), wszyscy ze wsi Osowa",,,,3Q9M-CSM4-GTTR
+MCH-K-0514,514,48 об.,1804-11-13,1804,м,Fteodora,,Aristana Miadzielcow,Parasi Miadzielcow,,Padałcowa,Prokop Kozioł z Mcher[zyna] i Awkinia Miadzielcowa z zascianku Ortowa,,,,3Q9M-CSM4-GT5T
+MCH-K-0515,515,48 об.,1804-11-13,1804,ж,Marjanne,,Hryhora Hrebeniow,Anny Hrebeniow,,Poharełego,Siemion Kalasien i Nasta Miadzielcowa wszyscy ze wsi Poharełego,,,,3Q9M-CSM4-GT5T
+MCH-K-0516,516,48 об.,1804-11-17,1804,ж,Warwarę,,Awdokima Rudzkow,Matroni Rudzkow (?),,Mohilna,Michałko Żylinski i Pałania Żylinska wszyscy z Mohilna,,,,3Q9M-CSM4-GT5T
+MCH-K-0517,517,48 об.,1804-12-06,1804,ж,Warwarę,,Jana Bardaszewiczow,Nasty Bardaszewiczow,,Emcherzyna,Jan Borowski i Natalia Szyszkiewiczowa wszyscy ze wsi Emcherzyna,,,,3Q9M-CSM4-GT5T
+MCH-K-0518,518,48 об.,1804-12-10,1804,ж,Katerzyny,,Siemiona Żyzniewskich,Hrypiny Żyzniewskich,,Emcherzyna,Kondrat Kozioł i Axina Ryboka wszyscy ze wsi Emcherzyna,,,,3Q9M-CSM4-GT5T
+MCH-K-0519,519,48 об.,1804-12-10,1804,м,Jan,,Ławna Bryciukow (?),Taciany Bryciukow,,Szamiec,Aleksander Rorowa (?) i Nasta Carpuch (?) wszyscy ze wsi Szamiec,,,,3Q9M-CSM4-GT5T
+MCH-K-0520,520,49,1805-01-01,1805,м,Wasilija,,Steffana Miadzielcow,Katarzyny Miadzielcow,,Orłowki,Łucian Chrytonczyk i Ahaffia Kolesniowa ze wsi Poharełego,,,,3Q9M-CSM4-GT5T
+MCH-K-0521,521,49,1805-01-07,1805,м,Jana,,Jakowa Kuczyńskich,Aryny Kuczyńskich,,Mcherzyna,Prokofiy Kozioł i Jewdokija Biedrycka ze wsi Mcherzyna,,,,3Q9M-CSM4-GT5T
+MCH-K-0522,522,49,1805-01-11,1805,м,Mikitę,,Joseffa Hrebieniow,Katarzyny Hrebieniow,,Poharełego,Łukian Chrytonczyk i Kaciarzyna Kalasniowa,,,,3Q9M-CSM4-GT5T
+MCH-K-0523,523,49,1805-01-15,1805,ж,Marjannę,,Macyieja Parfienowych,Krystyny Parfienowych,,Padałcowa,Anton Miadzielec i Parasia Miadzielcowa,,,,3Q9M-CSM4-GT5T
+MCH-K-0524,524,49,1805-01-20,1805,м,Andryja,,Wasiła Nawoio[w] (?),Melanij Nawoio[w] (?),,Mcherzyna,Nicecier Magierow (?) i Ahaffija Siewierynowa,,,,3Q9M-CSM4-GT5T
+MCH-K-0525,525,49 об.,1805-01-20,1805,ж,Wiery,,Hryhorego Kozłowych,Zoffij Kozłowych,,Mcherzyna,Mikita Wadeyczyca (?) i Matrona Asmaczkowa,,,,3Q9M-CSM4-G1Q6
+MCH-K-0526,526,49 об.,1805-02-07,1805,ж,Iruzynę (?),,Łacharyi (?) Miadzielcow,Hrypiny Miadzielcow,,заст. Orłowki,Steffan Bosacki i Katarzyna Kolesniowa,,,,3Q9M-CSM4-G1Q6
+MCH-K-0527,527,49 об.,1805-02-10,1805,ж,Ewę,,Demiana Burych,Anny Burych,,Osowa,Paweł Saładucha i Jewdokija Pohoska,,,,3Q9M-CSM4-G1Q6
+MCH-K-0528,528,49 об.,1805-02-20,1805,ж,Agatę,,Sawy Barkowiczow,Paraskiewij Barkowiczow,,Osowa,Kuryło Pohoski i Jewdokija Żylinska,,,,3Q9M-CSM4-G1Q6
+MCH-K-0529,529,49 об.,1805-02-30 (?),1805,ж,Daryę,,Charytona Kozłowych,Ahafij Kozłowych,,Elijaszowki,Michałko Futoński (?) i Josifa Michałowa,,,,3Q9M-CSM4-G1Q6
+MCH-K-0530,530,50,1805-02-30 (?),1805,м,Karpij,,Jana Szypczkow (?),Hrypiny Szypczkow (?),,Poharełego,Sierhiey Miadzielec i Taciana Natalewiczowa,,,,3Q9M-CSM4-G1Q6
+MCH-K-0531,531,50,1805-03-10,1805,ж,Daryę,,Miny Piotuchowych,Maryi Piotuchowych,,Osowa,Daniel Pohoski i Fteodora Pohoska,,,,3Q9M-CSM4-G1Q6
+MCH-K-0532,532,50,1805-03-25,1805,ж,Ewę,,Leona Rybolich (?),Xenij Rybolich (?),,Mcherzyna,Mikita Wadeyczyca (?) i Paraskiewija Karotkaja (?),,,,3Q9M-CSM4-G1Q6
+MCH-K-0533,533,50,1805-05-10,1805,м,Mikołaja,,Michała Hryszczepowych (?),Maryi Hryszczepowych (?),,заст. Szopy,Aniełko Kukawy i Anna Łazukowa (?),,,,3Q9M-CSM4-G1Q6
+MCH-K-0534,534,50,1805-06-18,1805,м,Sawelija,,Jana Ławmierowych (?),Maryi Ławmierowych (?),,Poharełego,[?] Kalasien i Xensija Chrystonczkowa (?),,,,3Q9M-CSM4-G1Q6
+MCH-K-0535,535,50 об.,1805-07-23,1805,м,Illa,,Steffana Szelechowych,Zofij Szelechowych,,Osowa,Charyton Szelech i Jewdokija Szelechowa ze wsi Atroszkowki (?),,,,3Q9M-CSM4-G1Q3
+MCH-K-0536,536,50 об.,1805-07-24,1805,ж,Marzeny,,Małacha Kukawych,Jewdokij Kukawych,,Szopy,Apanas Młynarow ze wsi Szopy y Nastasya Kudrawaja (?) ze wsi Hołnow,,,,3Q9M-CSM4-G1Q3
+MCH-K-0537,537,50 об.,1805-09-18,1805,ж,Zoffię,,Łacharyi (?) Miadzielcow,Hrypiny Miadzielcow,,Orłowki,Steffan Bosacki z zascianku Zarubieża i Kaciaryna Kalesniowa ze wsi Poharełego,,,,3Q9M-CSM4-G1Q3
+MCH-K-0538,538,51,1805-09-28,1805,ж,Jeffrosinę,,Bartłomieja Miadzielcow,Jewdokij Miadzielcow,,Poharełego,Prokop Miadzielec i Jewdokija Hłuzaja (?) ze wsi Poharełego,,,,3Q9M-CSM4-G1Q3
+MCH-K-0539,539,51,1805-10-05,1805,м,Fłomy,,Wasiła Kowalonkow,Zienowij Kowalonkow,,Poharełego,Janko Kalasien i Ulita Charytonczykowa ze wsi Poharełego,,,,3Q9M-CSM4-G1Q3
+MCH-K-0540,540,51,1805-10-05,1805,м,Tomasa,,Borysa Kukawych,Melanij Kukawych,,Szopy,Fiedar Dziewiaha (?) i Zoffija Dziewiahowa (?) ze wsi Hołnow,,,,3Q9M-CSM4-G1Q3
+MCH-K-0541,541,51,1805-10-05,1805,ж,Julijannę,,Maxima Szumskich,Hrypiny Szumskich,,Poharełego,Siemion Kalasien i Katryna Charytonczykowa ze wsi Poharełego,,,,3Q9M-CSM4-G1Q3
+MCH-K-0542,542,51,1805-10-06,1805,м,Sierhieja,,Nikifora Kukawych,[N]atalij Kukawych,,Szopy,"Fiedor Żylinski (?) y Anna Kukawaja; kuma, kum z zascianku Mikilzego (?)",,,,3Q9M-CSM4-G1Q3
+MCH-K-0543,543,51 об.,1805-10-22,1805,м,Łukasza,,Filipa Sitawow (?),Anny Sitawow (?),,Mcherzyna,Małach Kukawy z zascianku Szopy i Panna Praxeda Hryniewiecka ze wsi Mcherzyna,,,,3Q9M-CSM4-G1SY
+MCH-K-0544,544,51 об.,1805-10-22,1805,ж,Praxedę,,Tomasa Żyżniewskich (?),Heleny Żyżniewskich (?),,Mcherzyna,Roman Kudyga (?) i Fteodora Asmaczkowa ze wsi Mcherzyna,,,,3Q9M-CSM4-G1SY
+MCH-K-0545,545,51 об.,1805-11-02,1805,м,Symona,,Jana Bajarzynow,Zoffij Bajarzynow,,Osowa,Kuźma Bury i Taciana Ruska ze wsi Osowa,,,,3Q9M-CSM4-G1SY
+MCH-K-0546,546,51 об.,1805-11-05,1805,м,Pawła,,Fiedara Ułanowiczow,Pałaniey Ułanowiczow,,Osowa,Zacharyja Łohofski (?) i Paraskiewija Borowiczowa ze wsi Osowa,,,,3Q9M-CSM4-G1SY
+MCH-K-0547,547,51 об.,1805-11-10,1805,ж,Nastazyę,,Michała Szytałow,Jewhenij Szytałow,,Poharełego,Daniła Szytał z zascianku Rubieża i Pani Agata Chmielewska (?) Prezbiterowa z miasta Chołopienicz,,,,3Q9M-CSM4-G1SY
+MCH-K-0548,548,52,1805-11-10,1805,м,Romana,,Prokopa Żyżniewskich (?),Kuliny Żyżniewskich (?),,Mcherzyna,Macyiey Żyżniewski (?) i Matruna Hrybaczowa (?),,,,3Q9M-CSM4-G1SY
+MCH-K-0549,549,52,1805-11-10,1805,м,Mikołaja,,Sidora Kaykiewiczow,Natalij Kaykiewiczow,,Mcherzyna,Siemion Siewieryn (?) i Jewdokija Biedrycka ze wsi Mcherzyna,,,,3Q9M-CSM4-G1SY
+MCH-K-0550,550,52,1805-11-12,1805,м,Jana,,Alexija Szelechowych,Justyny Szelechowych,,Osowa,Małach Ruski (?) i Zoffija Krycka (?) ze wsi Osowa,,,,3Q9M-CSM4-G1SY
+MCH-K-0551,551,52,1805-11-14,1805,м,Jana,,Hryszki Biedryckich,Zienowij Biedryckich,,Mcherzyna,Kondraty Kozioł i Matrona Kudrycowa (?) ze wsi Mcherzyna,,,,3Q9M-CSM4-G1SY
+MCH-K-0552,552,52,1806-01-28,1806,ж,Tacianę,,Jana Łachkich (?),Xienij Łachkich (?),,Padałcowa,Karp Miadzielec ze Hafia Miadzielcowa (?),,,,3Q9M-CSM4-G1SY
+MCH-K-0553,553,52,1806-01-29,1806,ж,Maryannę (?),,Andrzeja Alupienkow (?),Hrypinij Alupienkow (?),,Osowa (?),(?) i Panna Krystyna Fiedorowiczowna (?),,,,3Q9M-CSM4-G1SY
+MCH-K-0554,554,52 об.,1806-01-29,1806,ж,Zienowija,,Masieja Zyzniewskich,Aukini Zyzniewskich,,Mcherzyna,"Wasil Biadnycki, Anna Kozłowa, wszyscy ze wsi Mcherzyna",,,,3Q9M-CSM4-GTR2
+MCH-K-0555,555,52 об.,1806-01-29,1806,м,Tymoffey,,Mikołaia Kozłowych,Daryi Kozłowych,,Mcherzyna,"Roman Wadeysza z Ahafią Asmakową, wszyscy ze wsi Mcherzyna",,,,3Q9M-CSM4-GTR2
+MCH-K-0556,556,52 об.,1806-01-30,1806,м,Jan,,Amilana Drynkow,Anny Drynkow,,Osowa,Achrem Tymanski (?) z Paskowią Kozłową ze wsi Osowa,,,,3Q9M-CSM4-GTR2
+MCH-K-0557,557,52 об.,1806-02-04,1806,м,Antoni,,Jana Rymaszewskich,Juli z Arciszewskich Rymaszewskich,,Mcherzyna,"J[ego]m[oś]ć Pan Jakob Hryniewiecki z Reginą Fiedorowiczową, Roman Wadeysza z Rozalią Jankowską z Mcherzyna",,,,3Q9M-CSM4-GTR2
+MCH-K-0558,558,53,1806-01-28,1806,ж,Ziunowia (?),,Moysia Zyzniewskich,Ahafij Zyzniewskich,,,,,,,3Q9M-CSM4-GTR2
+MCH-K-0559,559,53,1806-04-15,1806,м,Wasila,,Zacharyia Karotkich,Hany Karotkich,,Ostrowki (?),Darafiey Sycię (?) y Hana Borkowska ze wsi Ostrowki,,,,3Q9M-CSM4-GTR2
+MCH-K-0560,560,53,1806-09-18,1806,ж,Wiera,,Amielliana Burzych (?),Auliny Burzych (?),,Maksimowki,Hryszka Kuźkiewicz z Alapią Srodziadową (?),,,,3Q9M-CSM4-GTR2
+MCH-K-0561,561,53,1806-09-01,1806,ж,Krystyna,,Sawki Borkowiczow,Praskowij Borkowiczow,,Osowa,Danil Pahoski z Mataniją Raczkiewiczową (?) ze wsi Osowa,,,,3Q9M-CSM4-GTR2
+MCH-K-0562,562,53 об.,1806-09-01,1806,ж,Łuceja,,Joachima Baiarynow,Awdocii Baiarynow,,Osowa,"Chwiedor Romanowski z Chadoro Pahosko (?), wszyscy ze wsi Osowa",,,,3Q9M-CSM4-G13R
+MCH-K-0563,563,53 об.,1806-09-01,1806,м,Stanisław,,Serkieja Drynkow,Awdoci Drynkow,,Paharatego,"Hawryła Szutak z Zinowiją Miadzielcową, wszyscy ze wsi Paharatego",,,,3Q9M-CSM4-G13R
+MCH-K-0564,564,53 об.,1806-09-23 (?),1806,м,Joseffat,,Kondrata Bakowskich (?),Chadory Bakowskich (?),,Nowego Sioła,Stefan Słabucho ze wsi Wirszowey Nowiny y Łosia Błażowa z Zascianku Wierseni,,,,3Q9M-CSM4-G13R
+MCH-K-0565,565,53 об.,1806-09 (?),1806,м,Andreja,,Jakuba Czarnuchow,Akuliny Czarnuchow,,Szamek,"Hryszka Jozepowicz y Maxim[a] Burakowska (?), wszyscy ze wsi Szamek",,,,3Q9M-CSM4-G13R
+MCH-K-0566,566,53 об.,1806-11-18,1806,м,Alexandra,,Prakopa Miadzielcow,Marty Miadzielcow,,Pohareła,"Jmć Pan Wiktor Wyszołowaty (?) z Jmć Panną Anastazją Kułakowną (?), w 2. parze Sidor Basacki z Natallą Harawowną, wszyscy ze wsi Pohareła",,,,3Q9M-CSM4-G13R
+MCH-K-0567,567,54,1806-11-21,1806,м,Piotr,,Leona Kałasniow,Praskowij Kałasniow,,Pohareł[a],"Maxim Natalewicz i Alesią Szerowaiową (?), wszyscy z Pohareł[a]",,,,3Q9M-CSM4-G13R
+MCH-K-0568,568,54,1806-11-25,1806,м,Joana,,Stefana Kołasniow,Heleny Kołasniow,,Pohareł[a],"Wasil Piotrowicz z Chadosią Makrytową (?), z Pohareł[a]",,,,3Q9M-CSM4-G13R
+MCH-K-0569,569,54,1806-11-26,1806,м,Klemensa (?),,Jakuba Michajłowkow (?),Kuliny Michajłowkow (?),,Mcher[zyn] (?),Symon Zyzniewski z Praską Woydeyszową z Mcher[zyna],,,,3Q9M-CSM4-G13R
+MCH-K-0570,570,54,1806-12-20,1806,ж,Katarzyna,,Jakowa Hrybaczow,Chadory Hrybaczow,,Emcherzyna,"Daniło Amiczonek z Nastazią Kaykową (?), z Emcherzyna",,,,3Q9M-CSM4-G13R
+MCH-K-0571,571,54,1806-12-21,1806,ж,Anne,,Hryszki Hrybaczow,Matruny Hrybaczow,,Emcher[zyna],Mikołay Kazioł z Parasią Wys[?]czową z Emcherz[yna],,,,3Q9M-CSM4-G13R
+MCH-K-0572,572,54,1807-02-09,1807,м,Izydor,,Atoniego Miadzilicow,Warwary Miadzilicow,,Padalew[a],"Chrytonczyka y Paraskiewią Pyczkową (?), kumowe z Ch[?]owni",,,,3Q9M-CSM4-G13R
+MCH-K-0573,573,54,1807-02-12,1807,м,Bazylego,,Nauma Macielcow,Dari Macielcow,,Pahareła,"Łazar Harawy, kuma Edocia Szałaczycha (?), z Pahareła",,,,3Q9M-CSM4-G13R
+MCH-K-0574,574,54 об.,1807-02-15,1807,м,Jan,,Atoniego Mieciałca,Krystyny Mieciałca,,,Miron Hrybacz i Alona Łachowiczowa z Podałcow,,,,3Q9M-CSM4-G1H7
+MCH-K-0575,575,54 об.,1807-03-07,1807,ж,Awdokę,,Stefana Saładuchowych,Awdokij Saładuchowych,,Nowegosioła,"Bazyli Szawurowek (?) ze wsi Poharełego, z Maryią Saładuszkową z teyże wsi",,,,3Q9M-CSM4-G1H7
+MCH-K-0576,576,54 об.,1807-03-21,1807,ж,Mariannę,,Daniella Asmakowych,Zofij Asmakowych,,Mcherzyna,Moyseiy Kozłow z Matroną Biedrycką z teyże wsi Mcherzyna,,,,3Q9M-CSM4-G1H7
+MCH-K-0577,577,54 об.,1807-04-03,1807,м,Mikitu,,Grzegora Pereyskich (?),Tatiany Pereyskich (?),,Poharełego,Maxim Natallowicz z Justyną Harawkową z teyże wsi Poharełego,,,,3Q9M-CSM4-G1H7
+MCH-K-0578,578,54 об.,1807-05-03,1807,ж,Mariannę,,Stefana Artaszowych (?),Kateryny Artaszowych (?),,Poharełego,Łukian Charytonczyk z Agatą Kalasniową z teyże wsi Poharełego,,,,3Q9M-CSM4-G1H7
+MCH-K-0579,579,55,1807-05-06,1807,ж,Iryndię,,Jana Grybowskich,Natallij Grybowskich,,Mcherzyna,"Artemi Bury z Nowegosioła, z Zofią Brudanowną (?) ze wsi Kopaczewki",,,,3Q9M-CSM4-G1H7
+MCH-K-0580,580,55,1807-05-20,1807,м,Piotra,,Emiliana Radikowych (?),Awdokij Radikowych (?),,заст. Mohyłna,Michał Żyliński ze wsi Mcherzyna i Marftą Żylińską z zascianku Mohyłna,,,,3Q9M-CSM4-G1H7
+MCH-K-0581,581,55,1807-08-25,1807,ж,Natallę,,Jakuba Kowalewskich,Barbary Kowalewskich,,Poharełego,Jan Dziornaczonek (?) z Aloną Szelechową z teyże wsi Poharełego,,,,3Q9M-CSM4-G1H7
+MCH-K-0582,582,55 об.,1808-03-14,1808,м,Nikepor,,Pracopa Zyzniewskich,Kuliny Zyzniewskich,,Emchirzyna,"Moysiey Zyzniewski y Matrona Hrabaczowa, wszyscy z tey wsi",,,,3Q9M-CSM4-G1Z9
+MCH-K-0583,583,55 об.,1808-03-15,1808,ж,Dawya (?),,Andreja Stepšiukow (?),Chrypiny Stepšiukow (?),,Osowka / Osowa (?),"Nikodym Baranowski y Taciana Roznako (?), wszyscy ze wsi Osowa",,,,3Q9M-CSM4-G1Z9
+MCH-K-0584,584,55 об.,1808-03-25,1808,м,Jakowa,,Bałtramieja Miadzielcowych,Ułany Miadzielcowych,,Poharetego,Kałasniow z Poharetego y Natalla Natalewiczowa z zaścianku Rubieża,,,,3Q9M-CSM4-G1Z9
+MCH-K-0585,585,55 об.,1808-03-25,1808,м,Hryhor,,Parfiena Kazłowych,Anny Kazłowych,,Emchirzyna,"Sior (?) Kaykowicz y Ahafia Kaykowiczowa, wszyscy ze wsi Emchirzyna",,,,3Q9M-CSM4-G1Z9
+MCH-K-0586,586,55 об.,1808-05-02,1808,м,Symona,,Achrema Szulkow,Malanii Szulkow,,Poharetego,"Daniła Szytak i Parasia Basacka, wszyscy ze wsi Poharetego",,,,3Q9M-CSM4-G1Z9
+MCH-K-0587,587,56,1808-05-21,1808,м,Hteodor (?),,Jakuba Asmakow,Taciany Asmakow,,Emchirzyna,"Cit Drynka, Ahafia Kaykowiczowa, wszyscy z tey wsi",,,,3Q9M-CSM4-G1Z9
+MCH-K-0588,588,56,1808-05-21,1808,ж,Patakia,,Sciepana Sutaduchow (?),Audoci Sutaduchow (?),,Poharetego,"Wasil Szurnowicz (?) i Maryia Basacka, wszyscy z tey wsi",,,,3Q9M-CSM4-G1Z9
+MCH-K-0589,589,56,1808-06-07,1808,ж,Kwilina,,Miny Miadzielcow,Awkinni Miadzielcow,,zaścianku Ortowsi,Janiec Kałasien y Kaciarzyna Chrytonczykowa ze wsi Poharetego,,,,3Q9M-CSM4-G1Z9
+MCH-K-0590,590,56,1808-06-29,1808,ж,Ahrypina,,Siamiona Kałasniow,Axinni Kałasniow,,Poharetego,Sciepan Miadzielca z zaścianku Artowki i Natalla Nataliowiczowa z zaścianku Rubieża,,,,3Q9M-CSM4-G1Z9
+MCH-K-0591,591,56 об.,1808-06-29,1808,ж,Maryyna (?),,Jelina (?) Sohickich,Nastazyi Sohickich,,Poharełego,"Lawon Kałaśnin y Hrypryna Miadzielicowa, wszyscy ze wsi Poharełego",,,,3Q9M-CSM4-GY3C
+MCH-K-0592,592,56 об.,1808-06-28 (?),1808,м,Illia,,Hryhora Czereyskich,Taciany Czereyskich,,Poharełego,"Maxim Nataliewicz y Justyna Harawaya, wszyscy ze wsi Poharełego",,,,3Q9M-CSM4-GY3C
+MCH-K-0593,593,56 об.,1808-06-20,1808,ж,Aqata,,Sydora Miaruskow,Matrony Miaruskow,,Emcheryna,"Sciepan Sztutak (?) y Maryjanna Karotkowa, wszyscy ze wsi Emcheryna",,,,3Q9M-CSM4-GY3C
+MCH-K-0594,594,56 об.,1808-07-12,1808,м,Hryhory,,Ahieja (?) Szyłakow,Anastazyi Szyłakow,,Poharełego,"Awtas Jarmakowicz y Marta Susarowiczowa, wszyscy ze wsi Poharełego",,,,3Q9M-CSM4-GY3C
+MCH-K-0595,595,57,1808-07-28,1808,ж,Paraskowia,,Wasila Miadzielicow,Łucyi Miadzielicow,,Poharełego,"Prakop Miadzielic, Awdocia Harawaya, wszyscy ze wsi Poharełego",,,,3Q9M-CSM4-GY3C
+MCH-K-0596,596,57,1808-08-02,1808,ж,Paraskowia,,Jana Łohcich,Xeniy Łohcich,,Poharełego,"Janka Pilipienek y Chadocia Nierajowa (?), wszyscy ze wsi Poharełego",,,,3Q9M-CSM4-GY3C
+MCH-K-0597,597,57,1808-08-05,1808,м,Illia,,Michała Szyłakow,Maryianny Szyłakow,,Zascianku Rubieża,"Jakub Awchimow (?) y Awdocia Drynkowa, wszyscy z Zascianku Rubieża",,,,3Q9M-CSM4-GY3C
+MCH-K-0598,598,57,1808-08-15,1808,ж,Nastazya,,Mikałaja Kazłow,Daryi Kazłow,,Emcheryna,"Roman Wodeysza y Akafia Asmanowa (?), wszyscy ze wsi Emcheryna",,,,3Q9M-CSM4-GY3C
+MCH-K-0599,599,57 об.,1808-08-23,1808,м,Mirona,,Chwiedara Kozaczenkow,Ahafia Kozaczenkow,,Osowa,Janka Babarzyn (?) y Chadora Pahoskaja (?) wszyscy ze wsi Osowa,,,,3Q9M-CSM4-G1HP
+MCH-K-0600,600,57 об.,1808-08-23,1808,м,Maxim,,Hryhora Hrebniow,Anny Hrebniow,,Poharełego,Siemion Kalasien y Marfta Miadzielcowa wszyscy ze wsi Poharełego,,,,3Q9M-CSM4-G1HP
+MCH-K-0601,601,57 об.,1808-08-23,1808,м,Ftadey,,Jana Szawurow,Hrypiny Szawurow,,Poharełego,Janka Pilipionek i Taciana Nataliewiczowa wszyscy z Poharełego,,,,3Q9M-CSM4-G1HP
+MCH-K-0602,602,57 об.,1808-08-23,1808,м,Tyt,,Ławona Kozłow,Uscinni Kozłow,,Emcherzyna,Wincenty Życniewski (?) y Praskowia Kozłowa z tey wsi,,,,3Q9M-CSM4-G1HP
+MCH-K-0603,603,58,1808-08-30,1808,ж,Natalla,,Chwiedara Awramowiczow,Awdoci Awramowiczow,,Eliaszowki,"P. Wiktor Wiszowaty, namiestnik XX Dominikanow Chołopienickich z folwarku Emcherzyna, i Pani Anna Romanowska z folwarku Eliaszowki; 2do Chwiedar Łatmaszek (?) i Xenia Klimikowa (?) oboje z Eliaszowki",,,,3Q9M-CSM4-G1HP
+MCH-K-0604,604,58,1808-09-08,1808,ж,Katarzyna,,Symona Kalasniow,Anny Kalasniow,,Poharełego,Ławon Kalasien z tey wsi y Apolonia Łękiewiczowna (?) z zascianku Sieliszcza,,,,3Q9M-CSM4-G1HP
+MCH-K-0605,605,58,1808-09-13,1808,ж,Ftedora (?),,Awraama Awramow (?),Xenij Awramow (?),,Szamiec,"Jermat Czemiecha (?) z Szamiec, Anna Rabowiczowa ze wsi Krasnołuki",,,,3Q9M-CSM4-G1HP
+MCH-K-0606,606,58 об.,1808-09-14,1808,м,Nikita,,Hryszki Biedryckich,Limowij (?) Biedryckich,,Emcheryna,"Kondrat Kazioł y Matrona Hrybaczowa, wszyscy ze wsi Emcheryna",,,,3Q9M-CSM4-GY34
+MCH-K-0607,607,58 об.,1808-09-26,1808,м,Jan,,Małacha Roskich,Taciony Roskich,,Osowa,Jmć Pan Jakub Kozłowski Łowczy z Zascianku Biabie (?) i Pani Nastazyją Bohdanowską Prezbiterową Emcherynską,,,,3Q9M-CSM4-GY34
+MCH-K-0608,608,58 об.,1808-09-26,1808,м,Foma,,Moysieja Zyzniewskich,Awhinii Zyzniewskich,,Emcheryna,"Wasil Biedrycki y Usinnia Hrybaczowa, wszyscy ze wsi Emcheryna",,,,3Q9M-CSM4-GY34
+MCH-K-0609,609,58 об.,1808-10-11,1808,ж,Chrysana (?),,Pilipa Łohcich (?),Maryi Łohcich (?),,Poharełego,Zacharyia Miadzielic z Zascianku Artowki y Natalla Szyłakowa ze wsi Poharełego,,,,3Q9M-CSM4-GY34
+MCH-K-0610,610,59,1808-10-11,1808,м,Michała,,Nikity Wodeyszow,Paraski Wodeyszow,,Emcheryna,"Daniła Aomaczon (?) z Ahinnią Sierwiczynową (?), wszyscy ze wsi Emcheryna",,,,3Q9M-CSM4-GY34
+MCH-K-0611,611,59,1808-10-13,1808,м,Kuzma,,Zacharyia Miadzielicow,Hrypryny Miadzielicow,,Zascianku Artowki,"Sciepan Basacki (?) z Zascianku Rubieża, Kaciaryna Kałasniowa ze wsi Poharełego",,,,3Q9M-CSM4-GY34
+MCH-K-0612,612,59,1808-11-08,1808,м,Michała,,Cimocha Powtarackich,Anny Powtarackich,,Osowa,"Awhim Bacaryn (?) y Taciana Ruskaja, wszyscy ze wsi Osowa",,,,3Q9M-CSM4-GY34
+MCH-K-0613,613,59,1808-11-14,1808,ж,Maryjanna,,Mironi P[?]tuchow,Maryianny P[?]tuchow,,Osowa,"Daniła Pohorski y Hrypryna Stupionkowa (?), wszyscy ze wsi Osowa",,,,3Q9M-CSM4-GY34
+MCH-K-0614,614,59 об.,1808-12-03,1808,м,Andreja,,Jana [Awcay…kow (?)],Chadory Awcay…kow (?),,Szopy,Janka Krystop z Babie; Ahapa Kulhawaja (?) z Szopy,,,,3Q9M-CSM4-GTRZ
+MCH-K-0615,615,59 об.,1808-12-22,1808,ж,Julianna,,Maxima [Sawarskich (?)],Hrypiny Sawarskich (?),,Paharetego,Scipan Radziw…icz (?); Kaciaryna Charytonczykowa,,,,3Q9M-CSM4-GTRZ
+MCH-K-0616,616,59 об.,1808-12-24,1808,ж,Jewhenia,,Nikipera [Kulhawych],Natallij Kulhawych,,Szopy,Arciom Siława; Anna Łazu…na (?),,,,3Q9M-CSM4-GTRZ
+MCH-K-0617,617,59 об.,1809-01-01,1809,ж,Małania,,Wasiła [Kałasniow],Ahafij Kałasniow,,Artowki,Hryhor Miedzilc; Ulita Chrytonczykowa,,,,3Q9M-CSM4-GTRZ
+MCH-K-0618,618,60,1809-01-01,1809,ж,Domnika,,Borysa [Kulhawych],Małanij Kulhawych,,Szopy,Chwiedar Dziew…ika (?); Łosia Dziew…kowa (?) z Mokow (?),,,,3Q9M-CSM4-GTRZ
+MCH-K-0619,619,60,1809-01-03,1809,ж,Małania,,Scipana [Natalliewiczow],Łucij Natalliewiczow,,Rubiża,Hawryła Szytak; Chadocia Michałowa z Poharetego,,,,3Q9M-CSM4-GTRZ
+MCH-K-0620,620,60,1809-01-10,1809,ж,Pałahia,,Nikipera [Czery…skich (?)],Uscinii Czery…skich (?),,Poharetego (?),Michaiła Hrebin; Natała Natalliewiczowa,,,,3Q9M-CSM4-GTRZ
+MCH-K-0621,621,60,1809-02-02,1809,м,Prokopij,,Nauma [Nieczajow],Daryij Nieczajow,,Poharetego,Łazar Harawyj; Maryianna Drynkowa (?),,,,3Q9M-CSM4-GTRZ
+MCH-K-0622,622,60 об.,1809-02-07,1809,ж,Akafia,,Antona Miadzielicow,Wiery Miadzielicow,,Podalowa,"Darafiey Syczik (?) y Parasia Szycienka (?), kumowie ze wsi Chratowki (?)",,,,3Q9M-CSM4-G138
+MCH-K-0623,623,60 об.,1809-02-11,1809,м,Nikifor,,Sawki Bawrowiczow,Praskowij Bawrowiczow,,Osowa,"Daniła Pohorski y Matruna Radzkowa, wszyscy z tey wsi",,,,3Q9M-CSM4-G138
+MCH-K-0624,624,60 об.,1809-02-13,1809,м,Nikifor,,Iwanowa Kulhawych,Uliany Kulhawych,,Szopy,"Iwan Łyska ze wsi Chociechowa Starego, Domna Habudowa z Zascianku Wciszowey Nowiny (?)",,,,3Q9M-CSM4-G138
+MCH-K-0625,625,60 об.,1809-02-14,1809,м,Izydor,,Atona Słabuchow,Milanij Słabuchow,,Zascianku Szopy,"Aniska Kulhawy i Awdocia Kulhawaja, wszyscy z tegoż Zascianku",,,,3Q9M-CSM4-G138
+MCH-K-0626,626,61,1809-02-21,1809,ж,Akafia,,Daniły Szyłakow,Awdoci Szyłakow,,Poharełego,Łukien Charytonczyk i Ahapa Kałasniowa z Zascianku Artowki,,,,3Q9M-CSM4-G138
+MCH-K-0627,627,61,1809-03-04,1809,ж,Jewdokia,,Panka Pohorskich,Chwedory Pohorskich,,Hołkow i synu Leżewiego (?),"Kondrat Ałaszko[w] (?) y Ławia (?) Sidorowa, kumowie ze wsi Hołkow",,,,3Q9M-CSM4-G138
+MCH-K-0628,628,61,1809-03-14,1809,м,Benedykta,,Wasia Matusewiczow,Hrypiny Matusewiczow,,Emcheryna,"Tomasz Zyzniewski y Hrypina Zyzniewska, wszyscy ze wsi Emcheryna",,,,3Q9M-CSM4-G138
+MCH-K-0629,629,61,1809-03-20,1809,ж,Daryia,,Hryszki Masyrczich (?),Aryny Masyrczich (?),,Poharełego,"Sciepan Sołoducha y Taciana Czereyska, wszyscy ze wsi Poharełego",,,,3Q9M-CSM4-G138
+MCH-K-0630,630,61 об.,1809-03-23,1809,м,Wasilia,,Hryszki Szwiecow,Matruny Szwiecow,,Osowa,Małach Ruski ze wsi Osowa i Alona Kumoska (?) z zascianku Krawcowey Nowiny,,,,3Q9M-CSM4-G137
+MCH-K-0631,631,61 об.,1809-03-28,1809,м,Hawryił,,Stefana Kryckich,Zosi Kryckich,,Osowa,Małach Ruski z tey wsi i Pałahia Łękiewiczowa (?) z zascianku Krawcowey Nowiny,,,,3Q9M-CSM4-G137
+MCH-K-0632,632,61 об.,1809-04-01,1809,ж,Anna,,Kuźmy Burych,Anny Burych,,Osowa,Kuryło Pohoski y Taciana Ruskaja wszyscy ze wsi Osowa,,,,3Q9M-CSM4-G137
+MCH-K-0633,633,61 об.,1809-04-02,1809,м,Ipatij,,Tomasa Żyzniewskich,Aleny Żyzniewskich,,Emcherzyna,Roman Wadeycza i Chadora Asmaczkowa; 2do Daniła Asmacz i Sawełka Hryniewiecka (?) wszyscy ze wsi Emcherzyna,,,,3Q9M-CSM4-G137
+MCH-K-0634,634,62,1809-04-02,1809,м,Domnikia,,Barysa Kukawych,Małanij Kukawych,,заст. Szopy,Chwiedar Dziewiaha (?) i Zosia Dziewiątkowa (?) ze wsi Holkow,,,,3Q9M-CSM4-G137
+MCH-K-0635,635,62,1809-04-02,1809,м,Sym[o]na,,Kuryły Pohoskich,Natallij Pohoskich,,Osowa,Hryhory Łękiewicz z zascianku Krawcowey nowiny i Pani Małgorzata Iwankowiczowa z zascianku Łaborca (?),,,,3Q9M-CSM4-G137
+MCH-K-0636,636,62,1809-05-18,1809,ж,Alena,,Iwana Szczytanow (?),Prosi Szczytanow (?),,Emcherzyna,Pan Hryniewiecki i Anna Kozłowa wszyscy ze wsi Emcherzyna,,,,3Q9M-CSM4-G137
+MCH-K-0637,637,62,1809-06-19,1809,ж,Hrypina,,Amillana Drynkow,Anny Drynkow,,Emcherzyna,Tomasz Żyżniewski i Daryia Kozłowa wszyscy ze wsi Emcherzyna,,,,3Q9M-CSM4-G137
+MCH-K-0638,638,62 об.,1809-06-19,1809,м,Ewsewia,,Sciepana Miadzielicow,Kaciaryny Miadzielicow,,Zascianku Artowki,"Łukian Hrytonczyk (?) i Akapa Kałaśniowa, wszyscy z Zascianku Artowki",,,,3Q9M-CSM4-GT52
+MCH-K-0639,639,62 об.,1809-06-13,1809,ж,Akwilina,,Mikołaja Słapionkow (?),Anny Słapionkow (?),,Osowa,"Awdakim Radzkiewicz y Taciana Ruskaja, wszyscy ze wsi Osowa",,,,3Q9M-CSM4-GT52
+MCH-K-0640,640,62 об.,1809-06-17,1809,м,Sawery,,Michasia Krysztopow,Maryi Krysztopow,,Zascianku Szopy,Hryhory Łękiewicz (?) z Zascianku Krawcowey Nowiny y Anna Ładzielowa (?) z Szopy,,,,3Q9M-CSM4-GT52
+MCH-K-0641,641,62 об.,1809-06-17,1809,ж,Akwilina,,Antocia (?) Miadzielicow,Usinnia Miadzielicow,,Podalowa,Miron Hrybacz z Emcherzyna i Aksinnia Rabcewiczowa z Michiejowki,,,,3Q9M-CSM4-GT52
+MCH-K-0642,642,63,1809-06-19,1809,м,Sawelia,,Awchima Baiarynow,Awdoci Baiarynow,,Osowa,"Chwiedar Romanowski i Chadora Pohorska, wszyscy ze wsi Osowa",,,,3Q9M-CSM4-GT52
+MCH-K-0643,643,63,1809-07-03,1809,ж,Marta,,Chwieda Kamorskich,Akuty (?) Kamorskich,,Zascianku Krawcowey Nowiny,Małach Ruski z Osowa y Maryia Łykowska z Zascianku Mohilna,,,,3Q9M-CSM4-GT52
+MCH-K-0644,644,63,1809-07-10,1809,м,Andreja,,Chrytona Jarmakowiczow,Akafij Jarmakowiczow,,Podalowa,"Jakub Nawoy z Hryciowic (?) i Natalla Kazarowa, 2do Ichnat Jasmikow (?) i Prosia Łarmakowa (?) z Podalowa",,,,3Q9M-CSM4-GT52
+MCH-K-0645,645,63,1809-07-17,1809,м,Prakop,,Piatrana Saładachow,Parasi Saładachow,,Poharełego,"Sciepan Harawyi y Daryia Niczajowa, wszyscy ze wsi Poharełego",,,,3Q9M-CSM4-GT52
+MCH-K-0646,646,63 об.,1809-07-11,1809,ж,Marfta,,Sidara Drynkow,Maryi Drynkow,,заст. Artowki,Wasil Miadzielic z Podałcowa i Polia Miadzielowa (?) z tego zascianku,,,,3Q9M-CSM4-GT5W
+MCH-K-0647,647,63 об.,1809-07-11,1809,ж,Anna,,Kuźmy Miszynskich (?),Praskowij Miszynskich (?),,Poharełego,Hryhor Hrebin i Taciana Czarycowa (?) wszyscy ze wsi Poharełego,,,,3Q9M-CSM4-GT5W
+MCH-K-0648,648,63 об.,1809-07-11,1809,м,Ftoma,,Hryhora Miadzielcow,Pałahij Miadzielcow,,заст. Artowki,Ławon Kozioł z Emchierzyna i Zosia Pilipionkowa z zascianku Straszniego,,,,3Q9M-CSM4-GT5W
+MCH-K-0649,649,63 об.,1809-07-18,1809,м,Hawryiła,,Jakuba Czarnichow,Zienowij Czarnichow,,Szamiec,Siopan (?) Karotki i Maryia Karotkaia ze wsi Borkow,,,,3Q9M-CSM4-GT5W
+MCH-K-0650,650,64,1809-07-25,1809,ж,Maryia,,Łaona Kalasniow,Kaciaryny Kalasniow,,Poharełego,Chalimon Sytak i Parasia Basacka z zascianku Rubieża,,,,3Q9M-CSM4-GT5W
+MCH-K-0651,651,64,1809-07-29,1809,ж,Anna,,Charytona Szytakow,Daryi Szytakow,,заст. Rubieża,Michalka Hrebin i Awdocia Harawaja (?) wszyscy z zascianku Rubieża,,,,3Q9M-CSM4-GT5W
+MCH-K-0652,652,64,1809-07-29,1809,ж,Anna,,Charytona Szytakow,Daryi Szytakow,,заст. Rubieża,Sydar Bask[a]ki (?) i Natalla Natalliewiczowa wszyscy z zascianku Rubieża,,,,3Q9M-CSM4-GT5W
+MCH-K-0653,653,64,1809-07-29,1809,ж,Paraskowia,,Łaseja Czarnichow (?),Kastusi Czarnichow (?),,Osowa,Małach Ruski y Anna Buraya wszyscy ze wsi Osowa,,,,3Q9M-CSM4-GT5W
+MCH-K-0654,654,64 об.,1809-08-06,1809,м,Domęty,,Kuryły Pohorskich,Natalli Pohorskich,,Osowa,"Jakub Pohorski ze wsi Jełmrysza (?), Chadora Pohorska z Osowa",,,,3Q9M-CSM4-G1S5
+MCH-K-0655,655,64 об.,1809-08-15,1809,ж,Maryia,,Janki Baicrynow (?),Łosi Baicrynow (?),,Osowa,"Hryszka Słabucha, Taciana Ruskaja, wszyscy ze wsi Osowa",,,,3Q9M-CSM4-G1S5
+MCH-K-0656,656,64 об.,1809-09-22 (?),1809,м,Kondrat,,«Oyca niewiadomego»,Łosi Bobyłow,,Emcherzyna,"Hryhor Kuczynski, Natalla Szumskaja, wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-G1S5
+MCH-K-0657,657,64 об.,1809-09-23,1809,м,Ftadey,,Jakowa Hrybaczow,Chadory Hrybaczow,,Emcherzyna,"Daniła Asmacz, Nasta Kazłowa, wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-G1S5
+MCH-K-0658,658,65,1809-10-01,1809,м,Jan,,Piatrana Akulonow,Chadory Akulonow,,Szamek,"Wasil Rapaczonek (?) y Chadora Dockaja (?), wszyscy ze wsi Szamek",,,,3Q9M-CSM4-G1S5
+MCH-K-0659,659,65,1809-10-05,1809,м,Dyonizy,,Millana Nowikow,Akapa Nowikow,,Zascianku Łubaczych (?),Aruta (?) Kawalkowski z Zascianku Atoroszowki (?) y Anina Czybanowa z Zascianku Szopy,,,,3Q9M-CSM4-G1S5
+MCH-K-0660,660,65,1809-10-05,1809,ж,Jewdokia,,Daniły Pohorskich,Chadory Pohorskich,,Osowa,Leon Pohorski z wsi Jełmysza (?) z Maryjanną Juszkiewiczową (?) z Zascianku Krawcowey Nowiny,,,,3Q9M-CSM4-G1S5
+MCH-K-0661,661,65,1809-10-18,1809,м,Karpa,,Jozki Hrebniow,Kaciaryny Hrebniow,,Poharełego,"Łukian Charytonczyk z Zascianku Artowki, Kaciaryna Kalaśniowa ze wsi Poharełego",,,,3Q9M-CSM4-G1S5
+MCH-K-0662,662,65 об.,1809-10-17,1809,м,Łukian,,Siamiona Kałasniow,Xenij Kałasniow,,zaścianku Artowki,Sciepan Miadzielc z tegoż zaścianku Artowki i Natalla Nataliowiczowa z zaścianku Rubieża,,,,3Q9M-CSM4-GTTC
+MCH-K-0663,663,65 об.,1809-10-31,1809,м,Nestory,,Jakuba Michalcow (?),Kuliny Michalcow (?),,Emcherzyna,"Siemion Zyzniewski, Parassia Hrybaczowa, wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-GTTC
+MCH-K-0664,664,65 об.,1809-11-04,1809,ж,Nastazyia,,Teodora Kowalow,Rypiny Kowalow,,Bornow (?),"Zachar Krakowski, Nastazyia Sidorowna, kumowie z Holkow",,,,3Q9M-CSM4-GTTC
+MCH-K-0665,665,65 об.,1809-11-08,1809,ж,Nastazyia,,Dymitryia Asmakow,Chadory Asmakow,,Emcherzyna,"Mikita Wadeysza i Anna Kozłowa, wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-GTTC
+MCH-K-0666,666,66,1809-11-11,1809,м,Michała,,Daniły Asmakow,Ahapy Asmakow,,Emcherzyna,"Maysij Kozioł y Matrona Biadrycka, wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-GTTC
+MCH-K-0667,667,66,1809-11-21,1809,м,Roman,,Sciepana Miaruszk[o]w (?),Parassii Miaruszk[o]w (?),,Podalcowa,"Apanas Młynar ze wsi Hołkow, Wiera Miadzielcowa z Podalcowa",,,,3Q9M-CSM4-GTTC
+MCH-K-0668,668,66,1809-11-21,1809,ж,Ekaterzyna,,Łukiana Charytonczykow,Ulity Charytonczykow,,zaścianku Artowki,Sciepan Miadzilec z zaścianku tegoż i Daryia Szytakowa z zaścianku Rubieża,,,,3Q9M-CSM4-GTTC
+MCH-K-0669,669,66,1809-11-29,1809,ж,Warwara,,Oyca niewiadomego,Kaciarzyny Kozłowey,,dworu Bagiemłowa (?),"Siemion Zyzniewski, Maryna Kozłowa z Emcherzyna",,,,3Q9M-CSM4-GTTC
+MCH-K-0670,670,66 об.,1809-12-05,1809,ж,Warwara,,Siepana Miadzielcow,Prosi Miadzielcow,,заст. Artowki,Janka Biedrycki z Emcherzyna i Maryia Szytakowa z zascianku Rubieża,,,,3Q9M-CSM4-GT5S
+MCH-K-0671,671,66 об.,1809-12-07,1809,ж,Anna,,Nikipera Kaykiewiczow,Ałłapy Kaykiewiczow,,Emcherzyna,Michałka Miadzielec z Artowki i Awkinnia Żyzniewska z Emcherzyna,,,,3Q9M-CSM4-GT5S
+MCH-K-0672,672,66 об.,1809-12-12,1809,ж,Anna,,Jacima Bobyłow,Parasi Bobyłow,,Poharełego,Pracop Miadzielic i Awdocia Harawaja (?) wszyscy ze wsi Poharełego,,,,3Q9M-CSM4-GT5S
+MCH-K-0673,673,66 об.,1809-12-12,1809,м,Daniła,,Michałki Hrebniow,Maryi Hrebniow,,заст. Rubieża,Jakow Awchimow (?) ze wsi Kapsaczowki i Maryanna Pilipionkowa ze wsi Poharełego,,,,3Q9M-CSM4-GT5S
+MCH-K-0674,674,67,1810-01-01,1810,м,Jehnalij (?),,Sierhieja Drynkow,Awdoci Drynkow,,Poharełego,Hawryła Szytak i Zienowia Miadzielcowa wszyscy ze wsi Poharełego,,,,3Q9M-CSM4-GT5S
+MCH-K-0675,675,67,1810-01-01,1810,ж,Maryia,,,Xenij Bobyłow,,Podałcowa,Jakut Jasnik (?) i Parasia Miarusznikowa (?) wszyscy ze wsi Podałcowa,,,,3Q9M-CSM4-GT5S
+MCH-K-0676,676,67,1810-01-05,1810,м,Natalia (?),,Wasilia Miadzielcow,Piorty Miadzielcow (?),,Podałcowa,Wasil Pałamar i Awdocia Jasnikowa (?) wszyscy ze wsi Podałcowa,,,,3Q9M-CSM4-GT5S
+MCH-K-0677,677,67,1810-01-09,1810,м,Emillan,,Ławona Kozłow,Uscinni Kozłow,,Emcherzyna,Gabryel Korotki (?) i Daryia Kozłowa wszyscy ze wsi Emcherzyna,,,,3Q9M-CSM4-GT5S
+MCH-K-0678,678,67 об.,1810-01-23,1810,ж,Xenia,,Karpa Szałapaciow (?),Anna Szałapaciow (?),,Osowa,"Stefan Krycki (?) y Rypina Waranowiczowa, wszyscy ze wsi Osowa",,,,3Q9M-CSM4-GTYB
+MCH-K-0679,679,67 об.,1810-01-28,1810,м,Hryhory,,Fteodara Romanowskich,Anna Romanowskich,,Osowey,"Małach Ruski y Maryjanna Łękiewiczowa (?), wszyscy ze wsi Osowa",,,,3Q9M-CSM4-GTYB
+MCH-K-0680,680,67 об.,1810-01-30,1810,м,Jan,,Dziomiła (?) Chrytonczykow,Kaciaryny Chrytonczykow,,Poharełego,"Lawon Kałaśnin i Awdocia Szyłakowa, wszyscy ze wsi Poharełego",,,,3Q9M-CSM4-GTYB
+MCH-K-0681,681,67 об.,1810-02-06,1810,м,Kuryła,,Hryszki Drynkow,Łosi Drynkow,,Podalowa,"Iwan Abochnowicz ze wsi Michiejowki, Awhinnia Miadzielicowa z Zascianku Artowki",,,,3Q9M-CSM4-GTYB
+MCH-K-0682,682,68,1810-02-11,1810,ж,Akafia,,Moysieja Kozłowych,Matruny Kozłowych,,Emcherzyna,"Siemon Zyzniewski, Matruna Hrybaczowa, wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-GTYB
+MCH-K-0683,683,68,1810-02-13,1810,ж,Akafia,,Prakopa Miadzielicow,Marty Miadzielicow,,Poharełego,Asap (?) Basacki i Natalla Natalliewiczowa z Zascianku Rubieża,,,,3Q9M-CSM4-GTYB
+MCH-K-0684,684,68,1810-02-17,1810,м,Porfiryia,,Samsona Ładzielow (?),Anny Ładzielow (?),,Zascianku Szopy,"Hryszka Ładziela z Zascianku Zacharcz (?) z Włosci Birzynowskiey (?), Matrunia Kulhawaja z Zascianku Szopy",,,,3Q9M-CSM4-GTYB
+MCH-K-0685,685,68,1810-02-17,1810,ж,Jewdokia,,Hryszki Hrybaczow,Matruny Hrybaczow,,Emcherzyna,"Mikołay Kazioł i Baska (?) Wodeyszowa, wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-GTYB
+MCH-K-0686,686,68 об.,1810-03-12,1810,м,Kondrat,,Wasilia Sztucow (?),Chimy Sztucow (?),,Osowa,Sawka Borkowski (?) i Nattalia Ptaszecznina (?) wszyscy ze wsi Osowa,,,,3Q9M-CSM4-GTY8
+MCH-K-0687,687,68 об.,1810-04-04,1810,ж,Maryia,,Jana Pilipionkow,Maryi Pilipionkow,,Poharełego,Ławon Kalasien i Ahapa Charytonczykowa wszyscy ze wsi Poharełego,,,,3Q9M-CSM4-GTY8
+MCH-K-0688,688,68 об.,1810-04-27,1810,м,Sawa,,Ławona Rybokich,Xenij Rybokich,,Emcherzyna,Mikita Wadeycza (?) i Jwkinia Kozłowa wszyscy ze wsi Emcherzyna,,,,3Q9M-CSM4-GTY8
+MCH-K-0689,689,68 об.,1810-05-10,1810,м,Mikołaj,,Maxima Nataliewiczow,Taciany Nataliewiczow,,заст. Rubieża,Sidor (?) z tegoż zascianku i Awkinnia Miadzielcowa z zascianku Artowki,,,,3Q9M-CSM4-GTY8
+MCH-K-0690,690,68 об.,1810-05-15,1810,ж,Łukeryia (?),,Zacharyi Bichunow (?),Ahafij Bichunow (?),,заст. Borsuki,Hryszka Kowalewski i Alena Szelechowa z zascianku Atroszkowki,,,,3Q9M-CSM4-GTY8
+MCH-K-0691,691,69,1810-05-15,1810,ж,Łukeryia,,Jakuta Jasnikow (?),Ewdocij Jasnikow (?),,Podałcowa,Jllia Miadzielic z zascianku Artowki i Natalla Natalliewiczowa z zascianku Rubieża,,,,3Q9M-CSM4-GTY8
+MCH-K-0692,692,69,1810-05-21,1810,м,Fteodora,,Awdama Radzewiczow,Małanij Radzewiczow,,Osowa,Achim Bury ze wsi Maximowki i Natalla Ptaszecznina (?) ze wsi Osowa,,,,3Q9M-CSM4-GTY8
+MCH-K-0693,693,69,1810-05-29,1810,м,Fteodosia,,Hryhoryca Łoyow (?),Matruny Łoyow (?),,Osowa,Małach Ruski z tey wsi i Alena Kamoska (?) z zascianku Krawcowey Nowiny,,,,3Q9M-CSM4-GTY8
+MCH-K-0694,694,69,1810-05-29,1810,м,Nikita,,Ławona Kalesniow,Praskowij Kalesniow,,Poharełego,Maxim Nataliewicz z zascianku Rubieża i Justyna Harawaja (?) z Poharełego,,,,3Q9M-CSM4-GTY8
+MCH-K-0695,695,69,1810-06-06,1810,ж,Justyna,,Alexandry Stokowich (?),Ewy Stokowich (?),,dwór Szamiecki,Pan Symon Fiedorowicz Ekonom Szamiecki i Panna Praxeda Hryniewiczowna z Emcherzyna,,,,3Q9M-CSM4-GTY8
+MCH-K-0696,696,69 об.,1810-06-13,1810,м,Tychona,,Prakopa Drynkow,Ahafii Drynkow,,Padalcow[a],"Pawluk Paskanniec (?) ze wsi Hałkow, Ahafia Kałasniowa z zaścianku Ortowki",,,,3Q9M-CSM4-GTPN
+MCH-K-0697,697,69 об.,1810-06-25,1810,ж,Hrypina,,Jakuba Asmakow,Taciany Asmakow,,Emcherzyna,Cit Drynka y Ewheniy Kaykowiczowa z teyże wsi,,,,3Q9M-CSM4-GTPN
+MCH-K-0698,698,69 об.,1810-08-15,1810,м,Dymitry,,Ojca niewiadomego,Taciany Ałowiczowey (?),,Emcherzyna,Mikołay Kozioł y Ewhenija Lachowiczowey z teyże wsi,,,,3Q9M-CSM4-GTPN
+MCH-K-0699,699,69 об.,1810-08-15,1810,ж,Maryia,,Janki Sachownnikow (?),Ahapy Sachownnikow (?),,Osowa,"Hryhory Cieżkiewicz z zaścianka Kwarcowey (?) Nowiny, Niełko Płaszczkown (?) ze wsi Osowa",,,,3Q9M-CSM4-GTPN
+MCH-K-0700,700,69 об.,1810-08-21,1810,ж,Mariana,,Parchwiena Kozłow,Hanny Kozłow,,Emcherzyna,Jermat Kaykowicz y Ahafia Kaykowiczowey z teyże wsi,,,,3Q9M-CSM4-GTPN
+MCH-K-0701,701,69 об.,1810-08-21,1810,м,Tadeusz,,Siamiona Szałokow,Ewdokii Szałokow,,zaścianku Zaprudzia,"Nikepor Jarmakowicz z zaścianku Strasznoha, Daryja Szałokowey z zaścianku Rubieża",,,,3Q9M-CSM4-GTPN
+MCH-K-0702,702,70,1810-08-21,1810,ж,Maria,,Atrochima Szałakow,Hrypiny Szałakow,,Zaprudzia,Wryhor Miadzieliec z zaścianku Ortowki y Xieni Radkiewiczowey ze wsi Paharetaho,,,,3Q9M-CSM4-GTPN
+MCH-K-0703,703,70,1810-08-28,1810,м,Moysey,,Isaka Awsiukow,Chadosi Awsiukow,,Poharetego,"Janka Natalliewicz, Awkymia Miadzielcowa (?) ze wsi Poharetego",,,,3Q9M-CSM4-GTPN
+MCH-K-0704,704,70,1810-09-17,1810,ж,Zofia,,Astapa Kułkawych,Chimy Kułkawych,,zaścianku Siliszcza,"Awsiey Kułkowy ze wsi Madimiarki (?), Ullana Kułkawaja ze wsi Szopy",,,,3Q9M-CSM4-GTPN
+MCH-K-0705,705,70,1810-09-24,1810,м,Kondratij,,Matacha Kazłow,Maryi Kazłow,,Emcherzyna,"Pracop Zyzniewski, Sawelia Hryniewiecka (?) ze wsi Emcherzyna. Вторая пара J[ego] Pan Wawryniec Pawszynski (?) z miasteczka Wołosowicz, J[ej] Pani Anastazyia Bohdanowska prezbit[erowa] Emcherzynskiey",,,,3Q9M-CSM4-GTPN
+MCH-K-0706,706,70,1810-10-08,1810,м,Syo[d]ar (?),,Matacha Kułkawych,Audoci Kułkawych,,zaścianku Szopy,"J[ego]m[oś]ć Pan Jan Konstantynowicz Łowczy ze wsi Ruda, Dadona Kudzinowna (?) ze wsi Holkow",,,,3Q9M-CSM4-GTPN
+MCH-K-0707,707,70 об.,1810-10-25,1810,ж,Paraskowia,,niewiadomego,Nasty Wadeyszowny,,Emcheryna,Lawon Rybi; Chadota Hrybarzowa (?),,,,3Q9M-CSM4-G1Q5
+MCH-K-0708,708,70 об.,1810-10-27,1810,ж,Anastazyia,,Stefana [Asmarow (?)],Natalii Asmarow (?),,Emcheryna,Andrzej Kozioł (?); Tekla Kozłowa,,,,3Q9M-CSM4-G1Q5
+MCH-K-0709,709,70 об.,1810-11-06,1810,м,Pawła,,Iwana [Kozłow],Nasty Kozłow,,Emcheryna,Stefan Asmar; Paraskia Wadeyszowa,,,,3Q9M-CSM4-G1Q5
+MCH-K-0710,710,70 об.,1810-11-13,1810,м,Wincenty,,Prakopa [Kulkow ych (?)],Azimi (?) Kulkowych (?),,Siliszcza (?),Chwiedor Lylinski (?) z Mohilna; Polonia Łuc…owna (?) z Krawcowey Nowiny,,,,3Q9M-CSM4-G1Q5
+MCH-K-0711,711,72,1810-12-06,1810,м,Joan,,Jwana [Łylinskich],Maryianny Łylinskich,,Mohilna,Achrem Bury z Maximowic; Audocia Łylinska z Mohilna; Augustyn Rec… (?) z Mohilna; Polonia Łyc… (? ) z Krawcowey Nowiny,,,,3Q9M-CSM4-GTGK
+MCH-K-0712,712,72,1810-12-10,1810,ж,Anna,,Jarasa (?) [Kulha…ych (?)],Ulany Kulha…ych (?),,Szopy,Jozep Łyskow z …owo Starego; Domna Makuchowa z Wierszowey Nowiny,,,,3Q9M-CSM4-GTGK
+MCH-K-0713,713,72,1810-12-22,1810,ж,Julianna,,Łacharyjasza [Pohoskich],Hrypiny Pohoskich,,Osowa,Stefan Stabucha (?) z Ostowa (?); Anna Kozłowska z tegoż zaścianku,,,,3Q9M-CSM4-GTGK
+MCH-K-0714,714,71,1811-03-19,1811,ж,Daryia,,Wasiła [Putamarow (?)],Kaciaryny Putamarow (?),,,Ihnat Jar… (?) z Podoliowa (?); Taciana Wałaraczowa (?) z Michuiowic (?),,,,3Q9M-CSM4-G1Q5
+MCH-K-0715,715,71,1811-03-26,1811,м,Hawryił,,Kuryły [Wadeyszow],Ewdokij Wadeyszow,,Emcheryna,Mikołay Kozioł; Sawela Hryniewicka (?),,,,3Q9M-CSM4-G1Q5
+MCH-K-0716,716,71,1811-03-26,1811,м,Hawryił,,Wasiła [Miadzdilicow (?)],Praskowij Miadzdilicow (?),,Pokaritego (?),Prakop Miadzdilic (?); Ewdokia Harawaja (?),,,,3Q9M-CSM4-G1Q5
+MCH-K-0717,717,71,1811-03-26,1811,ж,Maryia,,Teodora [Kamarow (?)],Eleny Kamarow (?),,Krawcowey Nowiny,Matey (?) z Cowa (?); Maryia Lylinska (?) z Mohilna,,,,3Q9M-CSM4-G1Q5
+MCH-K-0718,718,71,1811-04-09,1811,м,Aleksiej,,Łazeya [Szenow (?)],Wazimi Szenow (?),,Cowa (?),Hawrył Rusi (?); Tekla Kawalowna,,,,3Q9M-CSM4-G1Q5
+MCH-K-0719,719,71 об.,1811-04-09,1811,ж,Maryia,,Sawki [Buriowskich (?)],Paraskowij Buriowskich (?),,Osowa,Danił Pohoski; Matrania Radziw…owa (?),,,,3Q9M-CSM4-GTGK
+MCH-K-0720,720,71 об.,1811-04-23,1811,ж,Iryna,,Domity [Asmakow],Ahapy Asmakow,,Emcheryna,Maysiey Kozioł; Matruna Budrycka (?),,,,3Q9M-CSM4-GTGK
+MCH-K-0721,721,71 об.,1811-04-25,1811,м,Sawa,,Janki [Szawarow (?)],Hrypiny Szawarow (?),,Poharetego,Januł Pilipionek; Taciana Natalliewiczowa z Rubiża,,,,3Q9M-CSM4-GTGK
+MCH-K-0722,722,71 об.,1811-04-26,1811,м,Fiedora,,Mikołaja [Kozłow],Daryi Kozłow,,Emcheryna,Roman Wadeysza; Awchimnia Asmaczowa,,,,3Q9M-CSM4-GTGK
+MCH-K-0723,723,71 об.,1811-04-30,1811,м,Jasona,,Scipana [Radziwiczow (?)],Łyli (?) Radziwiczow (?),,Poharetego,Jsac Kałasnia; Ulana Miedzilcowa,,,,3Q9M-CSM4-GTGK
+MCH-K-0724,724,72,1811-01-01,1811,м,Je…aty (?),,Scipana [Hrebniow],Anny Hrebniow,,Rubiża,Sidor Basacki z Rubiża; Kaciaryna Hrebnicka z Poharetego,,,,3Q9M-CSM4-GTGK
+MCH-K-0725,725,72 об.,1811-01-01,1811,ж,Małania,,Hryhora [Kuczynskich],Aryny Kuczynskich,,Emcheryna (?),Daniła Asmak; Daryia Kozłowa,,,,3Q9M-CSM4-G1W6
+MCH-K-0726,726,72 об.,1811-01-26,1811,м,Maxima,,Daniły [Kozaczenkow (?)],Maryi Kozaczenkow (?),,Osowa,Kuźma Bury; Paraskowia Buriowska,,,,3Q9M-CSM4-G1W6
+MCH-K-0727,727,72 об.,1811-02-19,1811,м,Aw…ty (?),,Ahieja [Szytakow],Nasty Szytakow,,Poharetego,Jsac Jarm…owicz (?); Łofia Pilipionkowa z Strasznego (?),,,,3Q9M-CSM4-G1W6
+MCH-K-0728,728,72 об.,1811-02-26,1811,м,Jan,,Scipana [Sałabuchow],Awdoci Sałabuchow,,Zaprudria,Wasiliy Sawaronok z Zaprudria; Maryia Pilipionkowa z Poharetego,,,,3Q9M-CSM4-G1W6
+MCH-K-0729,729,72 об.,1811-02-26,1811,ж,Ma…ława (?),,Antona [Michałenkow],Wary Michałenkow,,Zaprudria,Nikodem B…nowski (?) z Osowa; Hryhory Miszyniec z Poharetego; Jewdocia Sałabuchowa,,,,3Q9M-CSM4-G1W6
+MCH-K-0730,730,73,1811-05-11,1811,м,Jana,,Michała [Łylinskich],Awdoci Łylinskich,,Mohilna,Michał Łylin…icz (?) z Mohilna; Audocia Kulhawa z Szopy,,,,3Q9M-CSM4-G1W6
+MCH-K-0731,731,73,1811-05-21,1811,м,Fiedora,,Pilipa [Lochich],Maryi Lochich,,Poharetego,Łachar Miedzilec z Artowik; Audocia Szytakowa z Poharetego,,,,3Q9M-CSM4-G1W6
+MCH-K-0732,732,73,1811-05-21,1811,ж,Elena,,Łacharyia [Miedzilcow],Hrypiny Miedzilcow,,Artowik,Scipan Basacki z Rubiża; Taciana Kałasniowa z Poharetego,,,,3Q9M-CSM4-G1W6
+MCH-K-0733,733,73,1811-06-01,1811,ж,Jewdocia,,Awchima [Baci(y)nów (?)],Jewdocij Baci(y)nów (?),,Osowa,Pietro Raz…owski (?); Chadora S…ona (?),,,,3Q9M-CSM4-G1W6
+MCH-K-0734,734,73,1811-06-11,1811,ж,Paraskowia,,Karpy [Sk…łakow (?)],Aryna Sk…łakow (?),,Osowa,Maxim Buriowski; Anna Buraia,,,,3Q9M-CSM4-G1W6
+MCH-K-0735,735,73 об.,1811-06-11,1811,м,D…ły (?),,Cimo… (?) [Poł…ow (?)],Anny Poł…ow (?),,Osowa,Awelian Baci… (?) ; Taciana Rus…aja (?),,,,3Q9M-CSM4-G1WQ
+MCH-K-0736,736,73 об.,1811-06-11,1811,ж,Justyna,,Hałimona [Czytakow],Daryi Czytakow,,Rubiża,Michałka Hrebin z Rubiża; Audocia Harawaja z Poharetego,,,,3Q9M-CSM4-G1WQ
+MCH-K-0737,737,73 об.,1811-06-11,1811,ж,Ak…lina (?),,Hryhora [Carcy…ich (?)],Taciani Carcy…ich (?),,Poharetego,Maksim Nattalewicz z Rubiża; Justyna Harawaja z Poharetego,,,,3Q9M-CSM4-G1WQ
+MCH-K-0738,738,73 об.,1811-06-16,1811,м,Tychon,,Maxima [Natalliewiczow],Taciany Natalliewiczow,,Rubiża,Scipan Bar… (?) z Rubiża; Awchimna Miedzilcowa z Artowik (?),,,,3Q9M-CSM4-G1WQ
+MCH-K-0739,739,73 об.,1811-06-16,1811,ж,Saweła (?),,Maxima [Natalliewiczow],Taciany Natalliewiczow,,Rubiża,Scipan Hrebin; Chadora Miedzilcowa,,,,3Q9M-CSM4-G1WQ
+MCH-K-0740,740,74,1811-06-18,1811,ж,Ahrypina,,Hryhora [Hrebniow],Anny Hrebniow,,Poharetego,Siemion Kałas… (?) z Artowik; Marty Miedzilcowey z Poharetego,,,,3Q9M-CSM4-G1WQ
+MCH-K-0741,741,74,1811-06-25,1811,ж,Ahrypina,,Karpy [Szałapow (?)],Anny Szałapow (?),,Osowa,Jan Babary… (?); Chadora Sokoła,,,,3Q9M-CSM4-G1WQ
+MCH-K-0742,742,74,1811-06-29,1811,ж,Jewrowia (?),,niewiadomego,Chadory Wawrzy…owey (?),,Osowa,Łacharyia Bury; Łosia Kry… (?),,,,3Q9M-CSM4-G1WQ
+MCH-K-0743,743,74,1811-07-09,1811,м,Prokopij,,Hryszki [Biadryckich],Zinowia Biadryckich,,Emcheryna,Prakop Łyżniewski; Matruna Hrybaczowa,,,,3Q9M-CSM4-G1WQ
+MCH-K-0744,744,74,1811-07-23,1811,ж,Maryia,,Mikołaja [Nowicow (?)],Magdaleny Nowicow (?),,Emcheryna,Prakop Kozioł; Awchim… Kozłowa,,,,3Q9M-CSM4-G1WQ
+MCH-K-0745,745,74 об.,1811-07-25,1811,м,Trochima,,Pracopa Życniewskich (?),Zienowij Życniewskich (?),,Emcherzyna,Michał Hrynicwicz (?) i Matruna Hrybaciowa wszyscy ze wsi Emcherzyna,,,,3Q9M-CSM4-GTBW
+MCH-K-0746,746,74 об.,1811-07-29,1811,ж,Prawaskiewia,,Mikołaja Szapowałow,Anny Szapowałow,,Osowa,Makar Radzewicz i Chima Rusnacia (?) wszyscy ze wsi Osowa,,,,3Q9M-CSM4-GTBW
+MCH-K-0747,747,74 об.,1811-08-15,1811,ж,Marya,,Hryhorego Miadzielcow,Pałahij Miadzielcow,,заст. Artowki,Isak Kozioł ze wsi Emcherzyna i Łucya Brasznirowa (?) ze wsi Walasow,,,,3Q9M-CSM4-GTBW
+MCH-K-0748,748,74 об.,1811-08-20,1811,ж,Natallia,,Wasilia Szawurow,Zienowia Szawurow,,заст. Zaprudzia,Janka Kalasien i Ulita Charytonczykowa z zascianku Artowki,,,,3Q9M-CSM4-GTBW
+MCH-K-0749,749,74 об.,1811-08-27,1811,м,Tyta,,Wasilia Kalasniow,Ahafij Kalasniow,,заст. Artowki,Hryhor Miadziel i Ulita Charytonczykowa wszyscy z zascianku Artowki,,,,3Q9M-CSM4-GTBW
+MCH-K-0750,750,75,1811-09-24,1811,ж,Fiekla,,Maksa Wawarionow (?),Hrypiny Wawarionow (?),,Osowa,Chwałon (?) z zascianku Krawcowey nowiny i Praskowia Borkowska ze wsi Osowa,,,,3Q9M-CSM4-GTBW
+MCH-K-0751,751,75,1811-09-24,1811,м,Kondrat,,,Chadory Nowikowey,,заст. Zaprudzia,Wasil Szawura i Jewdocia Saładuchowa wszyscy z zascianku Zaprudzia,,,,3Q9M-CSM4-GTBW
+MCH-K-0752,752,75,1811-10-01,1811,м,Charyton,,Jana Nataliewiczow,Natalli Nataliewiczow,,заст. Rubieża,Ławon Kalasien i Aryna Pałaszczkowa (?) ze wsi Poharełego,,,,3Q9M-CSM4-GTBW
+MCH-K-0753,753,75,1811-10-26,1811,м,Artemij,,Minici Pietkoniow (?),Maryi Pietkoniow (?),,Osowa,Awsiey Bury z Maximowki i Polna Babarykowa (?) ze wsi Osowa,,,,3Q9M-CSM4-GTBW
+MCH-K-0754,754,75,1811-10-28,1811,м,Dymitryj,,,Nasty Dowhiey,,Szamiec,"Felix Kwisa (?) sołdat pułku Ekaterynosławskiego, Chadora Kowalowa z Szamiec; 2do Kalinnik Pranopow (?) tegoż pułku i Panna Tekla Steckiewicz (?) z dworu Szamiec",,,,3Q9M-CSM4-GTBW
+MCH-K-0755,755,75 об.,1811-10-29,1811,м,Nestorij,,Ichnata Lohkich,Nasty Lohkich,,Poharetego,"Dymitrij Kałasien ze wsi Poharetego, Hrypina Natalliewiczowa z zaścianku Rubieża",,,,3Q9M-CSM4-GTPZ
+MCH-K-0756,756,75 об.,1811-11-05,1811,ж,Parascewia,,Maysieja Kazłow,Matruny Kazłow,,Emcherzyna,"Cimech Kozioł, Matrona Hrybaczowa, wszyscy ze wsi Emcherzyna",,,,3Q9M-CSM4-GTPZ
+MCH-K-0757,757,75 об.,1811-11-17,1811,м,Filipa,,Iwana Baranowskich,Matruny Baranowskich,,Osowa,"Kuzma Bury i Połua Babarynowa (?), wszyscy ze wsi Osowa",,,,3Q9M-CSM4-GTPZ
+MCH-K-0758,758,75 об.,1811-11-19,1811,м,Hryhory,,Stefana Kryckich,Zosi Kryckich,,Osowa,"Małach Ruski z tey wsi, Polonia Zynowiczowna z zaścianku Krawcowey Nowiny",,,,3Q9M-CSM4-GTPZ
+MCH-K-0759,759,75 об.,1811-11-26,1811,м,Hryhory,,Maxima Szumskich,Hrypiny Szumskich,,Poharetego,"Stefan Radkowicz, Kaciarzyna Charytonczykowa, wszyscy ze wsi Poharetego",,,,3Q9M-CSM4-GTPZ
+MCH-K-0760,760,76,1811-12-03,1811,ж,Warwara,,Sciepana Miadzielcow,Awkinnii Miadzielcow,,Poharetego,"Filip Lohki, Maryia Drynkowa, wszyscy ze wsi Poharetego",,,,3Q9M-CSM4-GTPZ
+MCH-K-0761,761,76,1811-12-16,1811,ж,Łucia,,Kuźmy Nowinow,Xenij Nowinow,,Osowa,"Zahar Bury, Zosia Barynowa, wszyscy ze wsi Osowa",,,,3Q9M-CSM4-GTPZ
+MCH-K-0762,762,76,1812-01-01,1812,ж,Alonie,,Oyca niewiadomego,Awkinnii Hrebiniowey,,Poharetego,"Maxim Szumaski (?) z Alunią Lohkawą, wszyscy ze wsi Poharetego",,,,3Q9M-CSM4-GTPZ
+MCH-K-0763,763,76,1812-01-01,1812,ж,Matanię,,Jakuba Wasilewskich,Zianowij Wasilewskich,,Szamek,"Gabryiel Alexandrowicz ze wsi Emcherzyna, Uscinnia Baranowska ze wsi Szamek. 2do Piotr Kalkowski z Teklą Storowną (?) oboje ze dworu Szamowie[go]",,,,3Q9M-CSM4-GTPZ
+MCH-K-0764,764,76 об.,1812-01-01,1812,ж,Julianna,,Kuźmy [Burych],Anny Burych,,Osowa,Kostantyn Andrejow … (?); Parascowia Bor…owska (?); Kuryło P… (?); Taciana Rus…aja (?),,,,3Q9M-CSM4-G19P
+MCH-K-0765,765,76 об.,1812-01-01,1812,м,Ihnatyia,,Scipana [Michalowych],Ałyny (?) Michalowych,,Poharetego,Scipan Miedzielc; Prosia Miedzielcowa z Artowik (?),,,,3Q9M-CSM4-G19P
+MCH-K-0766,766,76 об.,1812-01-06,1812,ж,Małania,,Bołtramieja [Miedzielcow],Ulany Miedzielcow,,Poharetego,Maksim Charytonczyk; Ulana Niecza…owa (?),,,,3Q9M-CSM4-G19P
+MCH-K-0767,767,76 об.,1812-01-30,1812,ж,Arina,,Jakowa [Hrybaczow],Chadory Hrybaczow,,Emcheryna,Januł Asmak; Nasta Kozłowa,,,,3Q9M-CSM4-G19P
+MCH-K-0768,768,76 об.,1812-02-04,1812,м,Trochima,,niewiadomego,Małaniy Kałasniowny,,Krawcowey Nowiny,Mate… (?) Rus…i (?) z Osowa; Alena Kamarowa,,,,3Q9M-CSM4-G19P

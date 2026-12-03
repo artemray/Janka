@@ -111,7 +111,7 @@ def main():
         else: head, old = next(csv.reader([dflt])), []
         had_cols = len(head)
         grid = [list(r) for r in ws.iter_rows(values_only=True)]
-        hi = next(i for i, r in enumerate(grid) if sum(1 for c in r if S(c)) >= 2)   # строка заголовков — первая заполненная
+        hi = next(i for i, r in enumerate(grid) if sum(1 for c in r if S(c)) >= 4)   # строка заголовков — первая, где заполнено 4+ ячеек (сверху бывают заголовок файла и пометки; 03.12.2026)
         H = [S(h) for h in grid[hi]]; body = [r + [None] * (len(H) - len(r)) for r in grid[hi + 1:]]
         # сопоставление колонок
         m, used = {}, set()

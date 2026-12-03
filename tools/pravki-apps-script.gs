@@ -686,7 +686,8 @@ function credit(d, u) {
   const r = rows('Люди').find((x) => String(x[0]) === uid);
   if (!r) return { ok: false, err: 'nouser' };
   const sh = ss().getSheetByName('Операции'); if (String(sh.getRange(1, 7).getValue()) !== 'Место дела') sh.getRange(1, 7).setValue('Место дела');
-  append('Операции', [[new Date(), uid, [r[1], r[2]].filter(String).join(' · '), coins, why, u.displayName || GK, place]]);
+  const rowsN = parseInt(d.rows, 10) || '';   /* «Строк» (H) — свои уникальные строки присланного индекса: рейтинг «Больше всего новых записей» (03.12.2026) */
+  append('Операции', [[new Date(), uid, [r[1], r[2]].filter(String).join(' · '), coins, why, u.displayName || GK, place, rowsN]]);
   MEMO = {}; CacheService.getScriptCache().remove('rating1');
   return admin();
 }
