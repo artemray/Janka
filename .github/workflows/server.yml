@@ -18,9 +18,13 @@ jobs:
       - name: Ключ
         run: |
           install -m 700 -d ~/.ssh
-          printf '%s\n' "${{ secrets.SERVER_SSH_KEY }}" > ~/.ssh/key
+          printf '%s\n' "$KEY" | tr -d '\r' | sed '/^[[:space:]]*$/d' > ~/.ssh/key
           chmod 600 ~/.ssh/key
+          echo "строк в ключе: $(wc -l < ~/.ssh/key); первая: $(head -1 ~/.ssh/key | cut -c1-40)"
+          ssh-keygen -y -f ~/.ssh/key > /dev/null && echo "ключ читается"
           ssh-keyscan -T 15 "${{ secrets.SERVER_HOST }}" >> ~/.ssh/known_hosts
+        env:
+          KEY: ${{ secrets.SERVER_SSH_KEY }}
       - name: Копия папки server на сервер
         run: |
           tar czf - server | ssh -i ~/.ssh/key "ubuntu@${{ secrets.SERVER_HOST }}" 'rm -rf ~/janka-server && mkdir -p ~/janka-server && tar xzf - -C ~/janka-server --strip-components=1'
