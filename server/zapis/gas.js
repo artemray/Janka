@@ -31,21 +31,43 @@ function lit(s) {   /* строка SQL в долларовых кавычках
   return '$' + t + '$' + s + '$' + t + '$';
 }
 
-/* ---------- время: зеркало хранит даты строкой по времени таблицы (America/Los_Angeles; процесс работает в том же поясе, TZ) ---------- */
+/* ---------- время ----------
+   Две зоны, как в Google: таблица правок живёт по времени America/Los_Angeles (в нём зеркало хранит даты строкой,
+   в нём же скрипт пишет новые даты), а сам скрипт — по поясу проекта Apps Script (Центральная Европа, язык nl):
+   от него зависит только String(дата) — процесс запущен с TZ=Europe/Amsterdam, подпись пояса — по-нидерландски. */
+const SHEET_TZ = process.env.JANKA_SHEET_TZ || 'America/Los_Angeles';
 const ISO = /^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d):(\d\d)(?:\.(\d{1,6}))?$/;
 const isDate = (v) => Object.prototype.toString.call(v) === '[object Date]';
+const p2 = (n, w = 2) => String(n).padStart(w, '0');
+const zfmt = {};
+function wall(ms, tz) {   /* части времени в поясе tz */
+  const f = zfmt[tz] || (zfmt[tz] = new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }));
+  const o = {}; f.formatToParts(new Date(ms)).forEach((p) => { o[p.type] = +p.value; }); o.hour %= 24; return o;
+}
+function offsetMs(ms, tz) { const w = wall(ms, tz); return Date.UTC(w.year, w.month - 1, w.day, w.hour, w.minute, w.second) - Math.floor(ms / 1000) * 1000; }
+function zonedMs(y, mo, d, h, mi, s, msec, tz) {   /* стенное время пояса → миллисекунды */
+  const guess = Date.UTC(y, mo, d, h, mi, s, msec); let t = guess - offsetMs(guess, tz); t = guess - offsetMs(t, tz); return t;
+}
 function cellMs(s) {
   const m = ISO.exec(s); if (!m) return null;
   const ms = m[7] ? Math.round(+('0.' + m[7]) * 1000) : 0;
-  return new Date(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6], ms).getTime();
+  return zonedMs(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6], ms, SHEET_TZ);
 }
-const p2 = (n, w = 2) => String(n).padStart(w, '0');
 function dateCell(d) {
-  if (isNaN(d.getTime())) return '';
-  const s = `${p2(d.getFullYear(), 4)}-${p2(d.getMonth() + 1)}-${p2(d.getDate())}T${p2(d.getHours())}:${p2(d.getMinutes())}:${p2(d.getSeconds())}`;
-  return d.getMilliseconds() ? s + '.' + p2(d.getMilliseconds(), 3) : s;
+  const t = d.getTime(); if (isNaN(t)) return '';
+  const w = wall(t, SHEET_TZ), msec = ((t % 1000) + 1000) % 1000;
+  const s = `${p2(w.year, 4)}-${p2(w.month)}-${p2(w.day)}T${p2(w.hour)}:${p2(w.minute)}:${p2(w.second)}`;
+  return msec ? s + '.' + p2(msec, 3) : s;
 }
-function displayDate(ms) { const d = new Date(ms); return `${d.getMonth() + 1}/${d.getDate()}/${d.getFullYear()} ${d.getHours()}:${p2(d.getMinutes())}:${p2(d.getSeconds())}`; }
+function displayDate(ms) { const w = wall(ms, SHEET_TZ); return `${w.month}/${w.day}/${w.year} ${w.hour}:${p2(w.minute)}:${p2(w.second)}`; }
+/* String(дата) как в Apps Script: «Fri Jan 02 2026 09:00:00 GMT+0100 (Midden-Europese standaardtijd)» */
+const TZ_NAME = new Intl.DateTimeFormat('nl', { timeZoneName: 'long' });
+function gasDateString() {
+  const t = this.getTime(); if (isNaN(t)) return 'Invalid Date';
+  const base = Date.prototype.toString.call(new Date(t)).replace(/ \(.*\)$/, '');
+  const nm = (TZ_NAME.formatToParts(new Date(t)).find((p) => p.type === 'timeZoneName') || {}).value || '';
+  return base + (nm ? ' (' + nm + ')' : '');
+}
 
 /* ---------- листы ---------- */
 const store = new Map();   // источник → { ver, listy: Map(имя → данные листа) }
@@ -362,6 +384,7 @@ const PRIVATE = /^(token|idToken)$/;
 function run(body) {
   const t0 = Date.now(), vers = versions(), ctx = vm.createContext({});
   const D = vm.runInContext('Date', ctx), req = new Req(D, vers);
+  D.prototype.toString = gasDateString;
   Object.assign(ctx, services(req));
   let text, d = {};
   try { d = JSON.parse(body); } catch (e) {}

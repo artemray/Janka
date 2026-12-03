@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 17:20 — схема записи и в пробе; итог закрытой сверки.
+# Перезапуск: 03.12.2026 17:30 — String(дата) как в Apps Script (пояс проекта), отладка скарбовой книги.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
@@ -134,7 +134,7 @@ if [ "$REZHIM" = proba ]; then
   ZDB="${LIVE%/janka}/janka_proba"
   psql "$ZDB" -q -v ON_ERROR_STOP=1 -f /opt/janka/zapis/schema.sql   # новые колонки журнала — и в пробе
 else ZDB="$LIVE"; fi
-printf 'TZ=America/Los_Angeles\nJANKA_REZHIM=%s\nDATABASE_URL=%s\n' "$REZHIM" "$ZDB" | sudo tee /etc/janka/zapis.env >/dev/null
+printf 'TZ=Europe/Amsterdam\nJANKA_SHEET_TZ=America/Los_Angeles\nJANKA_REZHIM=%s\nDATABASE_URL=%s\n' "$REZHIM" "$ZDB" | sudo tee /etc/janka/zapis.env >/dev/null
 sudo chown root:ubuntu /etc/janka/zapis.env && sudo chmod 640 /etc/janka/zapis.env
 sudo tee /etc/systemd/system/janka-zapis.service >/dev/null <<'U'
 [Unit]
@@ -161,6 +161,7 @@ if [ -z "$(sudo -u postgres psql -d janka -tAc "select 1 from pg_tables where ta
 fi
 if [ -f /etc/janka/sa.json ]; then echo "== закрытые данные"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/backup/zakrytye-dannye.py || true; fi
 if [ -f "$(dirname "$0")/SVERKA_V" ]; then echo "== сверка владельцев: база = Apps Script"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/db/sverka_vladenij.py 2>&1 | tail -45 || true; fi
+if [ -f "$(dirname "$0")/OTLADKA" ]; then echo "== отладка сверки"; sudo -u ubuntu timeout 600 /opt/janka/venv/bin/python /opt/janka/zapis/otladka.py $(cat "$(dirname "$0")/OTLADKA") 2>&1 | sed -E 's/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -120 || true; fi
 if [ -f /srv/janka/sverka-gas.log ]; then echo "== прошлая сверка записи ($(date -r /srv/janka/sverka-gas.log -u +%H:%M) UTC)"; tail -80 /srv/janka/sverka-gas.log; fi
 if [ -f "$(dirname "$0")/SVERKA_G" ] && ! systemctl is-active -q janka-sverka-gas; then echo "== сверка записи запущена в фоне (итог — при следующей настройке или /srv/janka/sverka-gas.log)"; sleep 3; curl -s http://127.0.0.1:8200/; echo
   sudo systemctl reset-failed janka-sverka-gas 2>/dev/null || true

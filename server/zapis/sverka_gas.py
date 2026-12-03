@@ -52,8 +52,13 @@ def cmp(path, a, b, out):
         out.append(f'{path}: Google {json.dumps(a, ensure_ascii=False)[:100]} ≠ сервер {json.dumps(b, ensure_ascii=False)[:100]}')
 
 
+MAIL = re.compile(r'[^\s"@]+@[^\s"@]+\.[A-Za-z]{2,}')
+
+
 def section(name, a, b):
-    out = []; cmp(name, a, b, out); diffs[name] = out
+    out = []; cmp(name, a, b, out)
+    out = [MAIL.sub('•@•', x) for x in out]   # почты — никогда в журнал (журнал задачи GitHub открытый)
+    diffs[name] = out
     print(time.strftime('%H:%M:%S'), name, 'расхождений', len(out), flush=True)
 
 
