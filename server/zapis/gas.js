@@ -349,9 +349,15 @@ const cacheSvc = {
 };
 
 /* ---------- Utilities.formatDate (шаблоны Java SimpleDateFormat, которые нужны скрипту) ---------- */
+const FD_CACHE = new Map();   /* одна и та же дата в одном поясе и шаблоне — один раз («Управление» форматирует ~12 000 дат) */
 function formatDate(d, tz, fmt) {
   if (!isDate(d) || isNaN(d.getTime())) throw new Error('Invalid argument: date');
+  const key = d.getTime() + '|' + tz + '|' + fmt, hit = FD_CACHE.get(key); if (hit !== undefined) return hit;
+  const v = formatDate0(d, tz, fmt); if (FD_CACHE.size > 300000) FD_CACHE.clear(); FD_CACHE.set(key, v); return v;
+}
+function formatDate0(d, tz, fmt) {
   tz = tz === 'GMT' || tz === 'UTC' ? 'UTC' : String(tz);
+  if (tz === 'UTC' && fmt === 'yyyy-MM-dd') return `${p2(d.getUTCFullYear(), 4)}-${p2(d.getUTCMonth() + 1)}-${p2(d.getUTCDate())}`;   /* частый случай — без Intl */
   const parts = {}; new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' })
     .formatToParts(d).forEach((p) => { parts[p.type] = p.value; });
   const loc = Date.UTC(+parts.year, +parts.month - 1, +parts.day, +parts.hour % 24, +parts.minute, +parts.second), off = Math.round((loc - Math.floor(d.getTime() / 1000) * 1000) / 60000);
