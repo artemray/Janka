@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Янка | Janka — проверка сервера</title>
+<style>
+  body { font: 17px/1.5 Georgia, serif; background: #f3eee2; color: #2b2620; max-width: 640px; margin: 48px auto; padding: 0 20px; }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  .ok { color: #2f6b3a; } .bad { color: #a3382c; }
+  #res { font: 16px/1.6 system-ui, sans-serif; margin-top: 18px; padding: 14px 16px; background: #fff8; border: 1px solid #d8ccb4; border-radius: 6px; }
+</style>
+</head>
+<body>
+<h1>Янка | Janka</h1>
+<p>Это пробная страница нового сервера сайта. Если вы её видите, первая проверка пройдена.</p>
+<div id="res">Проверяю загрузку большого файла…</div>
+<script>
+  /* «заморозка TCP»: маленькая страница открывается, а файл крупнее ~16 КБ обрывается */
+  const res = document.getElementById('res'), t0 = performance.now();
+  const ctl = new AbortController(); setTimeout(() => ctl.abort(), 20000);
+  fetch('probe.bin?' + Date.now(), { signal: ctl.signal })
+    .then((r) => r.arrayBuffer())
+    .then((b) => {
+      const s = ((performance.now() - t0) / 1000).toFixed(1);
+      res.innerHTML = b.byteLength >= 524288
+        ? `<b class="ok">✓ Всё работает.</b> Файл 512 КБ загружен за ${s} с. Напишите, пожалуйста, автору: «работает» и ваш город и провайдера.`
+        : `<b class="bad">✗ Файл загрузился не полностью</b> (${b.byteLength} байт). Напишите автору: «не полностью», город и провайдера.`;
+    })
+    .catch(() => { res.innerHTML = '<b class="bad">✗ Большой файл не загрузился за 20 секунд.</b> Напишите, пожалуйста, автору: «не загрузилось», ваш город и провайдера.'; });
+</script>
+</body>
+</html>

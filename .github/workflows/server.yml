@@ -1,0 +1,28 @@
+# Настройка сервера «Янка» (Oracle Cloud): при изменении папки server/ GitHub заходит на сервер
+# ключом из секрета SERVER_SSH_KEY и запускает server/setup.sh. Секреты в журнал не попадают.
+name: server
+on:
+  push:
+    branches: [main]
+    paths: ['server/**', '.github/workflows/server.yml']
+  workflow_dispatch:
+concurrency: server
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: server
+      - name: Ключ
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "${{ secrets.SERVER_SSH_KEY }}" > ~/.ssh/key
+          chmod 600 ~/.ssh/key
+          ssh-keyscan -T 15 "${{ secrets.SERVER_HOST }}" >> ~/.ssh/known_hosts
+      - name: Копия папки server на сервер
+        run: |
+          tar czf - server | ssh -i ~/.ssh/key "ubuntu@${{ secrets.SERVER_HOST }}" 'rm -rf ~/janka-server && mkdir -p ~/janka-server && tar xzf - -C ~/janka-server --strip-components=1'
+      - name: Настройка
+        run: ssh -i ~/.ssh/key "ubuntu@${{ secrets.SERVER_HOST }}" 'bash ~/janka-server/setup.sh'
