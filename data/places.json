@@ -231,7 +231,16 @@
   },
   "icon": "img/haruciski-icon.webp",
   "page": true,
-  "alt": "Горутишки Гаруцішкі Haruciški Garuciszki Garutishki"
+  "alt": "Горутишки Гаруцішкі Haruciški Garuciszki Garutishki",
+  "lists": [
+   "1835–1836"
+  ],
+  "listStats": {
+   "year": "1835–1836",
+   "people": 105,
+   "hh": 23,
+   "places": 4
+  }
  },
  {
   "id": "navasady",
@@ -257,7 +266,16 @@
   },
   "icon": "img/navasady-icon.webp",
   "page": true,
-  "alt": "Новосады Навасады Nowosady Navasady Novosady"
+  "alt": "Новосады Навасады Nowosady Navasady Novosady",
+  "lists": [
+   "1835"
+  ],
+  "listStats": {
+   "year": "1835",
+   "people": 524,
+   "hh": 91,
+   "places": 10
+  }
  },
  {
   "id": "litviany",

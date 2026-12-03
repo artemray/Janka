@@ -787,6 +787,12 @@
    "years": "1841–1895",
    "records": "крещения 129, браки 48, погребения 409",
    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMZ-C3PZ-P?view=index&action=view"
+  },
+  {
+   "code": "НИАБ, ф. 3245, оп. 8, д. 22",
+   "years": "1835",
+   "records": "прихожане 524",
+   "link": ""
   }
  ],
  "alt": "Новосады Навасады Nowosady Navasady Novosady",
@@ -805,6 +811,27 @@
     "be": "метрыкі 1835–1909",
     "en": "registers 1835–1909"
    }
+  },
+  {
+   "name": "Михаил",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1835",
+    "be": "спіс парафіян 1835",
+    "en": "list of parishioners, 1835"
+   },
+   "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2"
+  }
+ ],
+ "lists": [
+  {
+   "year": "1835",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/navasady/prihozhane-1835.csv",
+   "placesCsv": "data/parishes/navasady/mesta-1835.csv",
+   "doc": "Список униатов 1835 г. (деревни помещиков Берковича, Волковой, Вержбовского и др.)"
   }
  ]
 }
