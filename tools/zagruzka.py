@@ -220,6 +220,9 @@ def vylozhit(a):
                             if b.get(kk) != v: h[kk] = v
                     jdump(f, h); continue
                 show = lambda x: subprocess.run(['git', 'show', f'{x}:{f}'], capture_output=True, cwd=R).stdout
+                if git('cat-file', '-e', f'{st}:{f}', ok=True).returncode:   # файл удалён у себя
+                    if os.path.exists(P(f)): git('rm', '-q', '--', f)
+                    continue
                 b, o = show(base), show(st)
                 if vb and vo and vb != vo: o = o.replace(vo.encode(), vb.encode())   # своя версия ?v= от прежнего vypusk — не изменение
                 if o == b: continue
