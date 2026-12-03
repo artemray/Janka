@@ -48,6 +48,24 @@ for p in J('data/places.json'):
             items.append({'key': f"p:{p['id']}#list-{L['year']}",
                           'title': {'ru': f"{nm['ru']} — список прихожан {L['year']}", 'be': f"{nm['be']} — спіс парафіян {L['year']}", 'en': f"{nm['en']} — list of parishioners, {L['year']}"},
                           'code': {l: ' · '.join(x for x in [short(src.get('code', '')), c2[l]] if x) for l in c2}, 'href': f"prihod.html?p={p['id']}", 'path': L['csv']})
+# дела о переходе без мест (только приходы, напр. «Ракаў Архіў» 1905, 03.12.2026) — строкой храма, куда переходили: «p:<храм>#conv-<ключ>»
+import csv as _pc
+for e in J('data/docs/per/index.json'):
+    try: _rows = list(_pc.DictReader(open(R + e['csv'], encoding='utf-8')))
+    except Exception: continue
+    if any(r.get('Место (id)') for r in _rows): continue   # с местами — в общей строке «Дела о переходе»
+    _to = collections.Counter(x for r in _rows for x in (r.get('Приход в (id)') or '').split() if x)
+    if not _to: continue
+    pid = _to.most_common(1)[0][0]
+    try: nm = json.load(open(R + f'data/parishes/{pid}.json', encoding='utf-8'))['name']
+    except Exception: continue
+    nm = nm if isinstance(nm, dict) else {'ru': nm, 'be': nm, 'en': nm}
+    c2 = forms(len(_rows), *REC); kat = e.get('dir') == 'kat'
+    items.append({'key': f"p:{pid}#conv-{e['key']}",
+                  'title': {'ru': f"{nm['ru']} — " + ('переход в католичество' if kat else 'переход в православие') + f", {e['years']}",
+                            'be': f"{nm['be']} — " + ('пераход у каталіцтва' if kat else 'пераход у праваслаўе') + f", {e['years']}",
+                            'en': f"{nm['en']} — " + ('conversion to Catholicism' if kat else 'conversion to Orthodoxy') + f", {e['years']}"},
+                  'code': {l: ' · '.join(x for x in [short(e['source']['code']), c2[l]] if x) for l in c2}, 'href': f"prihod.html?p={pid}#doc=conv", 'path': e['csv']})
 # документы мест: группа = одинаковое название документа (папка data/docs/<ключ>)
 V = {v['id']: v for v in J('data/villages.json')}
 G = collections.OrderedDict()
