@@ -582,7 +582,14 @@ function loadOwners(fresh) {
   return (ownersP = (async () => {
     if (!window.JANKA_EDITS) return null;
     if (!fresh) { try { const c = JSON.parse(sessionStorage.getItem('janka-owners6') || 'null'); if (c && Date.now() - c.t < 60000) return c.o; } catch (e) {} }
-    const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"owners"}' })).json();
+    /* свой сервер (03.12.2026, этап Э3): владельцы из базы — быстрее и без предела Apps Script; сверено с Apps Script поле в поле.
+       После своей правки владений (fresh) — сразу Apps Script: сервер подхватывает таблицу правок раз в 5 минут */
+    let r = null;
+    if (!fresh && typeof apiOn === 'function' && apiOn()) {
+      const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 4000);
+      try { const x = await fetch(`${JANKA_API}/api/vladenija`, { signal: ctl.signal, cache: 'no-store' }); if (x.ok) r = await x.json(); } catch (e) { r = null; } finally { clearTimeout(tm); }
+    }
+    if (!r || !r.ok) r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"owners"}' })).json();
     if (!r || !r.ok) return null;
     const o = { owners: r.owners || {}, kal: r.kal || {}, people: r.people || {}, places: r.places || {}, gk: r.gk || '', osm: r.osm || [], newp: r.newp || {}, sostav: r.sostav || {}, volosti: r.volosti || null };
     try { sessionStorage.setItem('janka-owners6', JSON.stringify({ t: Date.now(), o })); } catch (e) {}
