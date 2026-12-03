@@ -170,13 +170,15 @@ function femOf(sex, name) {
     items.sort((x, y) => tm(y.date) - tm(x.date));
     /* фильтр «все вести / только документы» (решение автора 30.11.2026); выбор помнится в браузере */
     const docsAll = added.slice(0, N).map((a) => ({ date: String(a.date || ''), a }));
-    const pickTop = (only) => (only ? docsAll : items).slice(0, N);
-    const keys = [...new Set(items.slice(0, N).filter((x) => x.v && x.v.kind === 'day' && x.v.landV).flatMap((x) => x.v.landV.what.split(',').map((s) => s.trim())))];
-    const uniq = [...new Set(items.slice(0, N).concat(docsAll).filter((x) => x.a))];
+    /* весть без текста (владение, уже оглашённое раньше) места в списке не занимает: берём с запасом, пустые отбрасываем,
+       потом первые N (03.12.2026: иначе после повторных пожалований оставалось три вести на всю колонку) */
+    const pickTop = (only) => (only ? docsAll : items).slice(0, N * 3);
+    const keys = [...new Set(items.slice(0, N * 3).filter((x) => x.v && x.v.kind === 'day' && x.v.landV).flatMap((x) => x.v.landV.what.split(',').map((s) => s.trim())))];
+    const uniq = [...new Set(items.slice(0, N * 3).concat(docsAll).filter((x) => x.a))];
     const [M, sndList] = await Promise.all([keys.length ? names(keys) : {}, Promise.all(uniq.map((x) => senderOf(x.a)))]);
     const SND = new Map(uniq.map((x, i) => [x.a, sndList[i]]));
     /* дата — только у первой вести дня (решение автора 30.11.2026) */
-    const render = (arr) => { let prev = ''; return arr.map((x) => { const d = cetDay(x.date), h = li(x, d !== prev); if (h) prev = d; return h; }).filter(Boolean); };
+    const render = (arr) => { let prev = ''; return arr.map((x) => { const d = cetDay(x.date), h = li(x, d !== prev); if (h) prev = d; return h; }).filter(Boolean).slice(0, N); };
     const li = (x, withDate) => {
       let t = '';
       if (x.a) t = docText(x.a, SND.get(x.a));
