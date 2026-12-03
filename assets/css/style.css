@@ -1219,5 +1219,5 @@ b.hit { font-weight: 700; color: var(--ink); }
 .privet .pv-row .ava-sex { align-self: center; }
 .privet .ava-vars { justify-content: center; }
 .privet .pv-tag { justify-content: center; width: 100%; }
-.privet .pv-form input { text-align: center; }
+.privet .pv-form input { text-align: left; }   /* внутри полей — как обычно, по левому краю */
 .privet .pv-btns { justify-content: center; }

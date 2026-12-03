@@ -203,6 +203,9 @@ if [ -f "$(dirname "$0")/SVERKA_V" ]; then echo "== сверка владель�
 echo "== журнал записи: запросы без ответа"; sudo -u ubuntu env $(sudo cat /etc/janka/zapis.env | xargs) node /opt/janka/zapis/povtor.js 2>&1 | tail -20
 if [ -f "$(dirname "$0")/REPETICIJA" ]; then echo "== повтор действий с репетиции: $(cat "$(dirname "$0")/REPETICIJA")"; sudo systemctl stop janka-zapis
   sudo -u ubuntu env $(sudo cat /etc/janka/zapis.env | xargs) node /opt/janka/zapis/repeticija.js $(cat "$(dirname "$0")/REPETICIJA") 2>&1 | tail -20; sudo systemctl start janka-zapis; fi
+if [ -f "$(dirname "$0")/VEST" ]; then echo "== вести Возного"; sudo systemctl stop janka-zapis
+  sudo cp "$(dirname "$0")/VEST" /tmp/janka-vest.json && sudo chmod 644 /tmp/janka-vest.json
+  sudo -u ubuntu env $(sudo cat /etc/janka/zapis.env | xargs) node /opt/janka/zapis/vest.js /tmp/janka-vest.json 2>&1 | tail -10; sudo systemctl start janka-zapis; fi
 if [ -f "$(dirname "$0")/POVTOR" ]; then echo "== повтор запросов: $(cat "$(dirname "$0")/POVTOR")"; sudo systemctl stop janka-zapis
   sudo -u ubuntu env $(sudo cat /etc/janka/zapis.env | xargs) node /opt/janka/zapis/povtor.js $(cat "$(dirname "$0")/POVTOR") 2>&1 | tail -40; sudo systemctl start janka-zapis; fi
 echo "== почта"; sudo -u ubuntu python3 /opt/janka/zapis/pochta.py proverka

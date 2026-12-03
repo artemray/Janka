@@ -189,7 +189,7 @@ function femOf(sex, name) {
       }
       else if (x.v.kind === 'text') t = esc(L3(x.v.ru, x.v.be || x.v.ru, x.v.en || x.v.ru))
         /* колонка «Что» — страница сайта (poisk, pravila…): ссылка в конце вести (02.12.2026) */
-        + (/^[a-z][a-z-]*$/.test(x.v.what || '') ? ` <a href="${x.v.what}.html">${esc(L3('Открыть →', 'Адкрыць →', 'Open →'))}</a>` : '');
+        + (/^[a-z][a-z-]*(#[a-z-]+)?$/.test(x.v.what || '') ? ` <a href="${x.v.what.replace(/^([a-z-]+)/, '$1.html')}">${esc(L3('Открыть →', 'Адкрыць →', 'Open →'))}</a>` : '');   /* «akkaunt#tag-slot» — место на странице */
       return t ? `<li class="vs${x.a ? ' vs-doc' : ''}${withDate ? ' vs-day' : ''}">${withDate ? `<time>${esc(day(x.date))}</time>` : ''}<p>${t}</p></li>` : '';
     };
     let only = false; try { only = localStorage.getItem('janka-vesti-docs') === '1'; } catch (e) {}

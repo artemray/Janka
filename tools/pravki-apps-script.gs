@@ -56,6 +56,14 @@ function doPost(e) {
     if (act === 'sostavEdit') return out(sostavEdit(d, u));
     if (act === 'volostEdit') return out(volostEdit(d, u));   // состав волостей — державца/староста (01.12.2026)
     if (act === 'volostNew') return out(volostNew(d, u));
+    if (act === 'vest') {   // своя весть Возного (текст на трёх языках, «Что» — страница сайта) — только великий князь (03.12.2026)
+      if (rank(u.localId) !== GK) return out({ ok: false, err: 'forbidden' });
+      const ru = s(d.ru, 600).trim(); if (!ru) return out({ ok: false, err: 'data' });
+      const what = s(d.what, 60).trim(); if (what && !/^[a-z][a-z-]*(#[a-z-]+)?$/.test(what)) return out({ ok: false, err: 'data' });
+      append('Вести', [[new Date(), 'text', u.localId, what, ru, s(d.be, 600).trim(), s(d.en, 600).trim(), '']]);
+      try { CacheService.getScriptCache().remove('vesti'); } catch (e) {}
+      return out({ ok: true });
+    }
     if (act === 'admin' || act === 'setRank' || act === 'credit' || act === 'setLands' || act === 'claimReview' || act === 'verifyEmail' || act === 'dedichy') {          // «Управление» — только князь
       if (rank(u.localId) !== GK) return out({ ok: false, err: 'forbidden' });
       if (act === 'dedichy') return out(dedichySync());
