@@ -166,20 +166,24 @@ function femOf(sex, name) {
       else g.v.landV = g.v.landV ? Object.assign({}, g.v.landV, { what: [...new Set((g.v.landV.what + ', ' + v.what).split(',').map((s) => s.trim()).filter(Boolean))].join(', ') }) : v;   /* одно и то же владение дважды — один раз */
       if (String(v.date) > String(g.date)) g.date = v.date;
     });
-    added.slice(0, N).forEach((a) => items.push({ date: String(a.date || ''), a }));
+    added.forEach((a) => items.push({ date: String(a.date || ''), a }));   /* все документы — для листания (03.12.2026) */
         const tm = (d) => Date.parse(d.length > 10 ? d : d + 'T12:00:00') || 0;   /* по времени: свежее сверху */
     items.sort((x, y) => tm(y.date) - tm(x.date));
     /* фильтр «все вести / только документы» (решение автора 30.11.2026); выбор помнится в браузере */
-    const docsAll = added.slice(0, N).map((a) => ({ date: String(a.date || ''), a }));
+    const docsAll = added.map((a) => ({ date: String(a.date || ''), a }));
     /* весть без текста (владение, уже оглашённое раньше) места в списке не занимает: берём с запасом, пустые отбрасываем,
        потом первые N (03.12.2026: иначе после повторных пожалований оставалось три вести на всю колонку) */
-    const pickTop = (only) => (only ? docsAll : items).slice(0, N * 3);
-    const keys = [...new Set(items.slice(0, N * 3).filter((x) => x.v && x.v.kind === 'day' && x.v.landV).flatMap((x) => x.v.landV.what.split(',').map((s) => s.trim())))];
-    const uniq = [...new Set(items.slice(0, N * 3).concat(docsAll).filter((x) => x.a))];
-    const [M, sndList] = await Promise.all([keys.length ? names(keys) : {}, Promise.all(uniq.map((x) => senderOf(x.a)))]);
-    const SND = new Map(uniq.map((x, i) => [x.a, sndList[i]]));
-    /* дата — только у первой вести дня (решение автора 30.11.2026) */
-    const render = (arr) => { let prev = ''; return arr.map((x) => { const d = cetDay(x.date), h = li(x, d !== prev); if (h) prev = d; return h; }).filter(Boolean).slice(0, N); };
+    const pickTop = (only) => (only ? docsAll : items);
+    const keys = [...new Set(items.filter((x) => x.v && x.v.kind === 'day' && x.v.landV).flatMap((x) => x.v.landV.what.split(',').map((s) => s.trim())))];
+    const M = keys.length ? await names(keys) : {};
+    /* отправители документов — только для показываемой страницы (файл храма/места на документ) */
+    const SND = new Map();
+    const ensureSnd = async (arr) => { const need = arr.filter((x) => x.a && !SND.has(x.a)); const r = await Promise.all(need.map((x) => senderOf(x.a))); need.forEach((x, i) => SND.set(x.a, r[i])); };
+    /* листание (решение автора 03.12.2026): страница — сколько влезет в колонку; «← новее» / «раньше →».
+       Дата — у первой вести дня и у первой вести страницы (решение автора 30.11.2026) */
+    const PG = 30;
+    const entries = (arr) => arr.filter((x) => !!li(x, false));
+    const render = async (E, from) => { const part = E.slice(from, from + PG); await ensureSnd(part); let prev = ''; return part.map((x) => { const d = cetDay(x.date), h = li(x, d !== prev); prev = d; return h; }); };
     const li = (x, withDate) => {
       let t = '';
       if (x.a) t = docText(x.a, SND.get(x.a));
@@ -194,15 +198,18 @@ function femOf(sex, name) {
       return t ? `<li class="vs${x.a ? ' vs-doc' : ''}${withDate ? ' vs-day' : ''}">${withDate ? `<time>${esc(day(x.date))}</time>` : ''}<p>${t}</p></li>` : '';
     };
     let only = false; try { only = localStorage.getItem('janka-vesti-docs') === '1'; } catch (e) {}
-    const html = render(pickTop(only));
+    let E = entries(pickTop(only)), starts = [0];
+    const html = await render(E, 0);
     if (!html.length) { if (last && !document.querySelector('#recent li')) { window.JankaVestiOwn = false; document.dispatchEvent(new Event('janka-vesti')); } return; }   /* вестей нет — прежний блок map.js */
     const ul = document.getElementById('recent'); ul.innerHTML = html.join('');
     /* колонка вестей кончается по нижней линии «Почему „Янка“»: лишние вести снизу убираем (не меньше трёх) */
     const left = ul.closest('.recent').previousElementSibling;
     let cur = html;
+    let shown = 0;
     const fit = () => {
       ul.innerHTML = cur.join('');
-      if (!left || ul.closest('.recent').offsetTop !== left.offsetTop) return;
+      const side = left && ul.closest('.recent').offsetTop === left.offsetTop;
+      if (!side) { while (ul.children.length > N) ul.lastElementChild.remove(); shown = ul.children.length; pager(); return; }   /* узкий экран — по N на странице */
       const bottom = (el) => el.getBoundingClientRect().bottom;
       ul.style.justifyContent = 'flex-start';
       /* последний видимый блок левой колонки: счётчик «храмов / мест» появляется позже вестей, пока он скрыт — меряли по нулю
@@ -210,6 +217,18 @@ function femOf(sex, name) {
       const lastVis = [...left.children].reverse().find((el) => el.getBoundingClientRect().height > 0) || left;
       while (ul.children.length > 3 && bottom(ul.lastElementChild) > bottom(lastVis) + 2) ul.lastElementChild.remove();
       ul.style.justifyContent = '';
+      shown = ul.children.length; pager();
+    };
+    /* «← новее · стр. N · раньше →» под вестями */
+    const pager = () => {
+      let pg = document.querySelector('.vs-pg');
+      if (!pg) { pg = document.createElement('div'); pg.className = 'vs-pg'; ul.after(pg);
+        pg.onclick = async (e) => { const b = e.target.closest('button'); if (!b || b.disabled) return;
+          if (b.dataset.p === '1') starts.push(starts[starts.length - 1] + shown); else if (starts.length > 1) starts.pop();
+          cur = await render(E, starts[starts.length - 1]); fit(); ul.closest('.recent').scrollIntoView({ block: 'nearest' }); }; }
+      const from = starts[starts.length - 1], more = from + shown < E.length;
+      pg.hidden = starts.length === 1 && !more;
+      pg.innerHTML = `<button type="button" data-p="-1"${starts.length > 1 ? '' : ' disabled'}>← ${esc(L3('новее', 'навейшыя', 'newer'))}</button><span>${starts.length}</span><button type="button" data-p="1"${more ? '' : ' disabled'}>${esc(L3('раньше', 'раней', 'older'))} →</button>`;
     };
     fitNow = fit; fit();
     if (!headDone) { headDone = true; let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => fitNow(), 150); });
@@ -220,7 +239,7 @@ function femOf(sex, name) {
     if (fb) fb.onclick = (e) => { const b = e.target.closest('button'); if (!b) return;
         only = b.dataset.d === '1'; try { localStorage.setItem('janka-vesti-docs', only ? '1' : '0'); } catch (x) {}
         fb.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-        cur = render(pickTop(only)); fit(); };
+        E = entries(pickTop(only)); starts = [0]; render(E, 0).then((h) => { cur = h; fit(); }); };
     if (h && !fb) {
       h.innerHTML = `<span class="tip" tabindex="0" data-tip="${esc(tip)}">${esc(L3('Возный', 'Возны', 'The woźny'))}</span> ${esc(L3('оглашает', 'абвяшчае', 'proclaims'))}`;
       const f = document.createElement('div'); f.className = 'vs-flt'; f.setAttribute('role', 'group');
@@ -230,7 +249,7 @@ function femOf(sex, name) {
       f.onclick = (e) => { const b = e.target.closest('button'); if (!b) return;
         only = b.dataset.d === '1'; try { localStorage.setItem('janka-vesti-docs', only ? '1' : '0'); } catch (x) {}
         f.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-        cur = render(pickTop(only)); fit(); };
+        E = entries(pickTop(only)); starts = [0]; render(E, 0).then((h) => { cur = h; fit(); }); };
     }
     document.dispatchEvent(new Event('janka-vesti'));
   }

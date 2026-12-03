@@ -307,7 +307,7 @@ function vesti() {
   const c = CacheService.getScriptCache(), hit = c.get('vesti'); if (hit) return JSON.parse(hit);
   const P = {}; rows('Люди').forEach((r) => { P[String(r[0])] = { name: String(r[1] || '').slice(0, 80), sex: String(r[7] || ''), rank: normRank(r[5]) }; });
   const v = vestiSheet().getDataRange().getValues().slice(1), list = [];
-  for (let i = v.length - 1; i >= 0 && list.length < 40; i--) {
+  for (let i = v.length - 1; i >= 0 && list.length < 150; i--) {   /* 150 — для листания вестей на главной (03.12.2026) */
     const r = v[i]; if (String(r[7]).trim() === 'нет') continue;
     const kind = String(r[1]).trim(), p = P[String(r[2])] || {};
     if (kind !== 'text' && !p.name) continue;

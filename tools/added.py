@@ -113,7 +113,7 @@ for it in items:
     elif old: date = now   # новое в уже собранном списке — сегодня (а не дата первого коммита старого файла)
     else: date = min([d for d in (first_date(p) for p in paths) if d] or [now])
     # большое пополнение (≥ 100 записей; решение автора 01.12) — снова в «Вести» с сегодняшней датой
-    if o and o.get('n') and n - o['n'] >= 100: date = now
+    if o and o.get('n') and n - o['n'] >= 200: date = now   # обновление документа — весть, если прибавилось 200+ записей (решение автора 03.12.2026)
     out.append(dict(it, date=date, n=n))
 out.sort(key=lambda x: x['date'], reverse=True)
 json.dump(out, open(R + 'data/added.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
