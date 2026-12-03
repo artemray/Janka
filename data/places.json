@@ -2345,5 +2345,41 @@
   "icon": "img/mchieryn-icon.webp",
   "page": true,
   "alt": "Мхерин Мхерын Mchieryn Mcheryn Борисовский"
+ },
+ {
+  "id": "orsa-kasciol",
+  "name": {
+   "ru": "Орша",
+   "be": "Орша",
+   "en": "Orša"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 54.509544,
+  "lng": 30.425594,
+  "coverage": 1,
+  "years": "1843",
+  "stats": {
+   "b": 0,
+   "m": 0,
+   "d": 0
+  },
+  "icon": "img/orsa-kasciol-icon.webp",
+  "page": true,
+  "alt": "Орша Орша Orša Orsha Orsza Ворша костёл касцёл kościół прихожане Оршанский костёл",
+  "selective": true,
+  "lists": [
+   "1843"
+  ],
+  "listStats": {
+   "year": "1843",
+   "people": 1116,
+   "hh": 114,
+   "places": 49
+  }
  }
 ]
