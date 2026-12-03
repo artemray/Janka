@@ -1,0 +1,83 @@
+{
+ "id": "hlybokaje-kasciol",
+ "name": {
+  "ru": "Глубокое",
+  "be": "Глыбокае",
+  "en": "Hlybokaje"
+ },
+ "church": {
+  "ru": "Римско-католический костёл · Дисненский уезд",
+  "be": "Рыма-каталіцкі касцёл · Дзісенскі павет",
+  "en": "Roman Catholic church · Dzisna district"
+ },
+ "rite": "latin",
+ "panorama": "img/hlybokaje-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в местечке Глубокое Дисненского уезда Виленской губернии (в 1926 году — Дисненский повет Виленского воеводства, ныне город Глубокое Витебской области); приходской храм — костёл Святой Троицы. Индекс — список прихожан Глубокского костёла 1926 года (LVIA, ф. 694, оп. 5, д. 883): 4499 человек — улицы Глубокого, имения, фольварки, застенки, деревни, железнодорожные казармы и будки прихода. Индекс составлен с помощью ИИ, записи переданы в написании книги (по-польски); «(?)» — неуверенное прочтение.",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Глыбокае Дзісенскага павета Віленскай губерні (у 1926 годзе — Дзісенскі павет Віленскага ваяводства, цяпер горад Глыбокае Віцебскай вобласці); парафіяльны храм — касцёл Святой Тройцы. Індэкс — спіс парафіян Глыбоцкага касцёла 1926 года (LVIA, ф. 694, воп. 5, спр. 883): 4499 чалавек — вуліцы Глыбокага, маёнткі, фальваркі, засценкі, вёскі, чыгуначныя казармы і будкі парафіі. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі (па-польску); «(?)» — няпэўнае прачытанне.",
+  "en": "A Roman Catholic parish in the small town of Hlybokaje, Dzisna district, Vilna province (in 1926 — Dzisna county, Wilno voivodeship; today the town of Hlybokaje, Viciebsk region); the parish church is the church of the Holy Trinity. The index covers the 1926 list of parishioners of the Hlybokaje church (LVIA, f. 694, inv. 5, file 883): 4499 people — the streets of Hlybokaje and the estates, manor farms, hamlets, villages and railway barracks and posts of the parish. The index was made with AI; entries keep the spelling of the book (Polish); “(?)” marks an uncertain reading."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1926 год",
+  "be": "спіс парафіян за 1926 год",
+  "en": "list of parishioners for 1926"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/hlybokaje-kasciol-1926-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/hlybokaje-kasciol-1926.xlsx"
+  },
+  {
+   "label": "CSV · 1926",
+   "href": "data/parishes/hlybokaje-kasciol/prihozhane-1926.csv"
+  }
+ ],
+ "alt": "Глубокое Глыбокае Hlybokaje Głębokie Glubokoye Glubokoe костёл касцёл kościół прихожане Глубокский костёл Троицы",
+ "lists": [
+  {
+   "year": "1926",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/hlybokaje-kasciol/prihozhane-1926.csv",
+   "placesCsv": "data/parishes/hlybokaje-kasciol/mesta-1926.csv"
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 694, оп. 5, д. 883",
+   "years": "1926",
+   "records": "прихожане 4499",
+   "link": ""
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ]
+}

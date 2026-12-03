@@ -2597,5 +2597,37 @@
   "icon": "img/zembin-kasciol-icon.webp",
   "page": true,
   "alt": "Зембин Зембін Zembin Ziembin Борисовский"
+ },
+ {
+  "id": "hlybokaje-kasciol",
+  "name": {
+   "ru": "Глубокое",
+   "be": "Глыбокае",
+   "en": "Hlybokaje"
+  },
+  "church": {
+   "ru": "Костёл Святой Троицы",
+   "be": "Касцёл Святой Тройцы",
+   "en": "Church of the Holy Trinity"
+  },
+  "rite": "latin",
+  "lat": 55.1408,
+  "lng": 27.6939,
+  "coverage": 1,
+  "years": "1926",
+  "stats": null,
+  "icon": "img/hlybokaje-kasciol-icon.webp",
+  "page": true,
+  "alt": "Глубокое Глыбокае Hlybokaje Głębokie Glubokoye Glubokoe костёл касцёл kościół прихожане Глубокский костёл Троицы",
+  "selective": true,
+  "lists": [
+   "1926"
+  ],
+  "listStats": {
+   "year": "1926",
+   "people": 4499,
+   "hh": 0,
+   "places": 163
+  }
  }
 ]
