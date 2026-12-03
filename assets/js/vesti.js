@@ -202,11 +202,15 @@ function femOf(sex, name) {
       if (!left || ul.closest('.recent').offsetTop !== left.offsetTop) return;
       const bottom = (el) => el.getBoundingClientRect().bottom;
       ul.style.justifyContent = 'flex-start';
-      while (ul.children.length > 3 && bottom(ul.lastElementChild) > bottom(left.lastElementChild) + 2) ul.lastElementChild.remove();
+      /* последний видимый блок левой колонки: счётчик «храмов / мест» появляется позже вестей, пока он скрыт — меряли по нулю
+         и оставляли три вести, растянутые на всю высоту (03.12.2026) */
+      const lastVis = [...left.children].reverse().find((el) => el.getBoundingClientRect().height > 0) || left;
+      while (ul.children.length > 3 && bottom(ul.lastElementChild) > bottom(lastVis) + 2) ul.lastElementChild.remove();
       ul.style.justifyContent = '';
     };
     fitNow = fit; fit();
     if (!headDone) { headDone = true; let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => fitNow(), 150); });
+      if (left && window.ResizeObserver) new ResizeObserver(() => { clearTimeout(rz); rz = setTimeout(() => fitNow(), 150); }).observe(left);   /* левая колонка выросла (счётчик, шрифты) — подогнать заново */
       if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitNow()); }
     const h = document.getElementById('recent-title');
     const fb = document.querySelector('.vs-flt');
