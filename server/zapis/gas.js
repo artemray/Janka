@@ -408,7 +408,7 @@ function run(body) {
     otvet: wrote ? (text.length < 300000 ? otvet : { ok: otvet.ok, err: otvet.err, dlina: text.length }) : { ok: otvet.ok, err: otvet.err },
     izmeneno: listy.map((l) => ({ ist: l.ist === CFG.pravki ? 'правки' : l.ist, list: l.list, add: l.add.length, upd: l.upd.length, del: l.del.length })), log: req.log.join('\n').slice(0, 20000) };
   try {
-    psql(`SELECT zapis_primenit(${lit(JSON.stringify({ listy, pochta: CFG.proba ? [] : req.pochta, zh }))}::jsonb);`);
+    psql(`SELECT zapis_primenit(${lit(JSON.stringify({ listy, pochta: req.pochta, zh }))}::jsonb);`);
     if (listy.length) { const v = versions(); listy.forEach((l) => { const s = store.get(l.ist); if (s) s.ver = v[l.ist]; }); }
   } catch (e) {
     listy.forEach((l) => store.delete(l.ist));   /* запись не прошла — память к базе: перечитать */

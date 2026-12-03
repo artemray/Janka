@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 17:45 — полная сверка записи (повтор: прошлая фоновая ещё шла).
+# Перезапуск: 03.12.2026 18:20 — проба всех действий записи.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
@@ -161,6 +161,7 @@ if [ -z "$(sudo -u postgres psql -d janka -tAc "select 1 from pg_tables where ta
 fi
 if [ -f /etc/janka/sa.json ]; then echo "== закрытые данные"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/backup/zakrytye-dannye.py || true; fi
 if [ -f "$(dirname "$0")/SVERKA_V" ]; then echo "== сверка владельцев: база = Apps Script"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/db/sverka_vladenij.py 2>&1 | tail -45 || true; fi
+if [ -f "$(dirname "$0")/PROBA_Z" ]; then echo "== проба всех действий записи (база-копия janka_proba)"; sudo -u ubuntu timeout 1200 /opt/janka/venv/bin/python /opt/janka/zapis/proba_zapisi.py 2>&1 | sed -E 's/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -80 || true; fi
 if [ -f "$(dirname "$0")/OTLADKA" ]; then echo "== отладка сверки"; sudo -u ubuntu timeout 600 /opt/janka/venv/bin/python /opt/janka/zapis/otladka.py $(cat "$(dirname "$0")/OTLADKA") 2>&1 | sed -E 's/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -120 || true; fi
 if [ -f /srv/janka/sverka-gas.log ] && [ ! -f "$(dirname "$0")/SVERKA_G" ]; then echo "== прошлая сверка записи ($(date -r /srv/janka/sverka-gas.log -u +%H:%M) UTC)"; tail -80 /srv/janka/sverka-gas.log; fi
 if [ -f "$(dirname "$0")/SVERKA_G" ] && ! systemctl is-active -q janka-sverka-gas; then echo "== сверка записи: Node.js на сервере = Apps Script в Google"; curl -s http://127.0.0.1:8200/; echo

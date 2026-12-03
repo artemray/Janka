@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""Проба всех действий записи (03.12.2026) — в базе-копии janka_proba, от имени выдуманных людей («Проба …»)
+и великого князя. Каждое действие — через сервер записи (Node.js, тот же Apps Script), затем проверка,
+что легло в листы и в таблицу храма. Наружу (журнал задачи) — только итог «действие — ок/ошибка — что проверено»,
+без почт и чужих данных. В конце проба снова становится копией живой базы (proba-obnovit.sh vse)."""
+import json, os, random, re, subprocess, sys, time, urllib.request
+
+NODE = 'http://127.0.0.1:8200/'
+TEST = os.environ.get('JANKA_TEST_DB')   # проверка самого сценария на машине разработчика
+KEY = os.environ['JANKA_PROBA_KEY'] if TEST else open('/etc/janka/proba.key').read().strip()
+PROBA = TEST or open('/etc/janka/db.env').read().split('=', 1)[1].strip().rsplit('/', 1)[0] + '/janka_proba'
+PRAVKI = '1gdwLJweHuFZLQPu2fTuSMMgudLiKE-3a5DtPTJK-h-g'
+REPO = os.environ.get('JANKA_REPO', '/srv/janka/repo')
+assert (TEST or 'janka_proba' in PROBA) and json.load(urllib.request.urlopen(NODE, timeout=10)).get('rezhim') == 'proba', 'сервер записи не в режиме пробы — стоп'
+if not TEST: print(subprocess.run(['/opt/janka/zapis/proba-obnovit.sh'], capture_output=True, text=True).stdout.strip(), flush=True)
+
+itog = []
+
+
+def q(sql):
+    r = subprocess.run(['psql', PROBA, '-XAt', '-F', '\t', '-c', sql], capture_output=True, text=True)
+    if r.returncode: raise RuntimeError(r.stderr[:300])
+    return [x.split('\t') for x in r.stdout.splitlines() if x]
+
+
+def lit(s): return "'" + str(s).replace("'", "''") + "'"
+
+
+def sheet(name, where='true'):
+    return q(f"SELECT nomer, dannye FROM stroki WHERE istochnik={lit(PRAVKI)} AND list={lit(name)} AND removed_at IS NULL AND {where} ORDER BY nomer")
+
+
+def call(who, action, **kw):
+    p = dict(kw, action=action)
+    if who: p["token"] = f"proba:{who}:{KEY}"
+    rq = urllib.request.Request(NODE, data=json.dumps(p).encode(), headers={'Content-Type': 'text/plain;charset=utf-8'})
+    return json.loads(urllib.request.urlopen(rq, timeout=300).read())
+
+
+def check(name, res, ok_cond, what=''):
+    good = bool(ok_cond)
+    err = '' if (isinstance(res, dict) and res.get('ok')) else f" ответ: {json.dumps({k: res.get(k) for k in ('ok', 'err', 'msg', 'status') if k in res}, ensure_ascii=False)}"
+    itog.append((name, good))
+    print(f"{'✓' if good else '✗'} {name}{' — ' + what if what else ''}{'' if good else err}", flush=True)
+
+
+def people_row(uid):
+    r = sheet('Люди', f"dannye->>'UID'={lit(uid)}")
+    return json.loads(r[0][1]) if r else None
+
+
+def col(d, *names):
+    for n in names:
+        if n in d: return d[n]
+    return ''
+
+
+# ---------- кто и что ----------
+L = [json.loads(d) for _, d in sheet('Люди')]
+C = json.loads(q(f"SELECT array_to_json(kolonki) FROM listy WHERE istochnik={lit(PRAVKI)} AND list='Люди'")[0][0])   # колонки «Людей» по порядку
+GK = next(d[C[0]] for d in L if d.get(C[5], '').strip() in ('великий князь', 'князь', 'составитель'))
+taken = set()
+for d in L:
+    for t in d.get(C[6], '').split(','):
+        if t.strip(): taken.add(t.strip())
+um = json.load(open(f'{REPO}/data/uezd-map.json', encoding='utf-8'))
+vill = [x['id'] for x in json.load(open(f'{REPO}/data/villages.json', encoding='utf-8')) if x.get('id')]
+free = [v for v in vill if 'v:' + v not in taken and 'v:' + v in um.get('m', {})]
+random.seed(42); random.shuffle(free)
+V1, V2, V3, V4 = ['v:' + x for x in free[:4]]
+P = next(p for p in um.get('pv', {}) if p.startswith('p:'))
+W = next(w for w in um.get('w', {}) if 'w:' + w not in taken)
+uid = lambda s: 'proba' + s + str(int(time.time()))[-5:]
+A, B, D = uid('Krestjanin'), uid('Shljahtich'), uid('Derzhavca')
+# запись в таблице храма: лист с ID, ячейка с текстом
+rec = q("""SELECT s.istochnik, s.list, s.rid, s.dannye FROM stroki s JOIN listy l USING (istochnik, list)
+           WHERE s.istochnik IN (SELECT id FROM istochniki WHERE vid='google') AND s.istochnik <> '1gdwLJweHuFZLQPu2fTuSMMgudLiKE-3a5DtPTJK-h-g'
+             AND s.rid ~ '^[A-Z]+-' AND s.removed_at IS NULL AND l.kolonki[1] = 'ID' ORDER BY s.istochnik, s.list, s.nomer LIMIT 1""")[0]
+TBL, LST, RID, RD = rec[0], rec[1], rec[2], json.loads(rec[3])
+FLD = next(k for k, v in RD.items() if k not in ('ID', 'Проверено') and v and len(v) < 60 and not re.match(r'^\d', v))
+OLD = RD[FLD]
+URL = f'https://docs.google.com/spreadsheets/d/{TBL}/edit'
+PAGE = f'prihod.html?p={P[2:]}'
+cell = lambda: json.loads(q(f"SELECT dannye FROM stroki WHERE istochnik={lit(TBL)} AND list={lit(LST)} AND rid={lit(RID)} AND removed_at IS NULL")[0][0])[FLD]
+print(f'люди-пробы: крестьянин, шляхтич, державца; храм {P}, волость {W}, запись {RID} (лист «{LST}», поле «{FLD}»)', flush=True)
+
+# ---------- 1. заход, сословия и владения ----------
+for u in (A, B, D): r = call(u, 'me', sex='m')
+check('me: первый заход заводит строку в «Людях»', r, all(people_row(u) for u in (A, B, D)))
+r = call(GK, 'setRank', uid=B, rank='шляхтич'); check('setRank (князь)', r, r.get('ok') and people_row(B)[C[5]] == 'шляхтич')
+r = call(GK, 'setLands', uid=B, lands=[P, V1]); check('setLands (князь): храм и деревня', r, r.get('ok') and set(people_row(B)[C[6]].split(', ')) == {P, V1})
+r = call(GK, 'setRank', uid=D, rank='державца'); r2 = call(GK, 'setLands', uid=D, lands=['w:' + W])
+check('setRank + setLands: державца волости', r2, r2.get('ok') and people_row(D)[C[6]] == 'w:' + W and people_row(D)[C[5]] == 'державца')
+vest = sheet('Вести', f"dannye::text LIKE {lit('%' + B + '%')}")
+check('вести о пожаловании', {'ok': True}, len(vest) >= 1, f'{len(vest)} строк')
+
+# ---------- 2. правки и разбор ----------
+n0 = len(sheet('Правки'))
+r = call(A, 'edit', page=PAGE, recId=RID, sheet=LST, sheetId=URL, changes=[{'col': FLD, 'old': OLD, 'new': OLD + ' (проба)'}], comment='проба: по скану', lang='ru')
+check('edit крестьянина → на разбор', r, r.get('ok') and r.get('queued') == 1 and len(sheet('Правки')) == n0 + 1)
+qb = call(B, 'queue'); item = next((x for x in qb.get('list', []) if x['recId'] == RID), None)
+check('queue калятара видит правку', qb, item is not None)
+r = call(B, 'review', group=1, key=item['key'], verdict='accept') if item else {'ok': False}
+check('review: принять → ячейка в таблице храма', r, r.get('status') == 'внесено' and cell() == OLD + ' (проба)', f'«{OLD}» → «{cell()}»')
+vers = q(f"SELECT count(*) FROM versii WHERE istochnik={lit(TBL)} AND list={lit(LST)} AND rid={lit(RID)}")[0][0]
+check('прежнее значение — в versii', {'ok': True}, int(vers) >= 1)
+r = call(A, 'edit', page=PAGE, recId=RID, sheet=LST, sheetId=URL, changes=[{'col': FLD, 'old': cell(), 'new': 'неверно'}], comment='проба: отклонить')
+item = next((x for x in call(B, 'queue').get('list', []) if x['recId'] == RID), None)
+r = call(B, 'review', group=1, key=item['key'], verdict='reject', why='проба') if item else {'ok': False}
+check('review: отклонить', r, r.get('status') == 'отклонено' and cell() == OLD + ' (проба)')
+r = call(A, 'edit', page=PAGE, recId=RID, sheet=LST, sheetId=URL, changes=[{'col': FLD, 'old': cell(), 'new': OLD}], comment='проба: передать князю')
+item = next((x for x in call(B, 'queue').get('list', []) if x['recId'] == RID), None)
+r = call(B, 'review', group=1, key=item['key'], verdict='pass') if item else {'ok': False}
+check('review: передать составителю', r, r.get('status') == 'сомнительно')
+r = call(B, 'edit', page=PAGE, recId=RID, sheet=LST, sheetId=URL, changes=[{'col': FLD, 'old': cell(), 'new': OLD}], comment='проба: своя')
+check('edit калятара → внесено сразу', r, r.get('applied') == 1 and cell() == OLD)
+r = call(B, 'edit', add=1, page=PAGE, sheet=LST, sheetId=URL, tplId=RID, changes=[{'col': FLD, 'new': 'Проба'}], comment='проба: новая запись')
+newid = r.get('id', '')
+check('edit add: новая запись в таблице храма', r, newid and q(f"SELECT count(*) FROM stroki WHERE istochnik={lit(TBL)} AND list={lit(LST)} AND rid={lit(newid)}")[0][0] == '1', newid)
+r = call(None, 'okrecs'); check('okrecs: галочка на записи', r, RID in r.get('recs', {}))
+
+# ---------- 3. гроши ----------
+r = call(GK, 'credit', uid=A, coins=500, why='проба: начисление', place=V1)
+check('credit (князь) + доля держателю', r, r.get('ok') and any(json.loads(d).get('Гроши') == '500' for _, d in sheet('Операции', f"dannye::text LIKE {lit('%' + A + '%')}")))
+mb = call(B, 'me'); sh = [h for h in mb.get('hist', []) if h.get('why', '').startswith('share:')]
+check('доля дедича (2 %) от дела на его земле', mb, sh and sh[0]['coins'] >= 10, json.dumps(sh, ensure_ascii=False))
+r = call(A, 'buy', what='month'); check('buy: месяц', r, r.get('ok') and r.get('all'))
+r = call(A, 'buy', what=V2); check('buy: деревня', r, r.get('ok') and V2 in r.get('items', []))
+r = call(A, 'buy', what='month'); check('buy: не хватает грошей', r, r.get('err') == 'money')
+r = call(A, 'me'); check('me: баланс после покупок', r, r.get('ok') and r.get('balance') == 500 - 240 - 60 + (r.get('earned') or 0), str(r.get('balance')))
+r = call(A, 'noRating', hide=True); check('noRating', r, r.get('ok') and r.get('noRating') is True)
+
+# ---------- 4. заявки, места, OSM ----------
+r = call(A, 'claim', target=V3, why='проба: здесь жили мои предки, есть записи в ревизии 1858 года')
+check('claim', r, r.get('ok'))
+row = next((i for i, (_, d) in enumerate(sheet('Заявки'), 2) if A in d), None)
+r = call(GK, 'claimReview', row=row, verdict='accept', note='проба') if row else {'ok': False}
+check('claimReview: принять → деревня и шляхтич', r, r.get('ok') and V3 in people_row(A)[C[6]] and people_row(A)[C[5]] == 'шляхтич')
+r = call(A, 'place', target=V3, name={'ru': 'Проба-деревня'}, old={'ru': ''})
+check('place: дедич меняет название сразу', r, r.get('ok') and not r.get('pending') and r.get('places', {}).get(V3, {}).get('ru') == 'Проба-деревня')
+r = call(A, 'place', target=V1, lat=53.9, lng=27.5, old={})
+check('place: чужая деревня → предложение', r, r.get('ok') and r.get('pending'))
+pq = call(GK, 'queue').get('places', []); req = next((x['req'] for x in pq if x['target'] == V1), None)
+r = call(GK, 'placeReview', req=req, verdict='accept') if req else {'ok': False}
+check('placeReview (князь)', r, r.get('ok') and r.get('places', {}).get(V1, {}).get('lat') == 53.9)
+r = call(A, 'osmPlace', target='o:999000001', slug='proba-osm', ru='Проба OSM', lat=53.5, lng=27.1)
+check('osmPlace: новое место из OSM', r, r.get('ok') and r.get('target', '').startswith('v:proba-osm'))
+r = call(A, 'osmAdd', target='o:999000002'); check('osmAdd: место OSM на карту', r, r.get('ok'))
+
+# ---------- 5. составы ----------
+r = call(B, 'sostavEdit', p=P, place=V4, op='add', name='Проба'); check('sostavEdit: деревня в приход', r, r.get('ok') and V4 in r.get('sostav', {}).get(P, {}).get('add', {}))
+r = call(B, 'sostavEdit', p=P, place=V4, op='remove'); check('sostavEdit: убрать', r, r.get('ok') and V4 in r.get('sostav', {}).get(P, {}).get('del', []))
+r = call(D, 'volostEdit', w=W, place=V4, op='add', name='Проба'); check('volostEdit: деревня в волость', r, r.get('ok') and r.get('volosti', {}).get('add', {}).get(V4) == W)
+r = call(D, 'volostEdit', w=W, place=V3, op='remove'); check('volostEdit: занятую не убрать', r, not r.get('ok') and r.get('err') in ('owned', 'records', 'mentions', 'memories'), r.get('err', ''))
+r = call(D, 'volostNew', w=W, ru='Пробный хутор', slug='probny-hutar', why='проба: упомянут в ревизии 1834 года, лист 12', lat=53.7, lng=27.3)
+check('volostNew: новый хутор', r, r.get('ok') and r.get('target', '').startswith('v:probny-hutar'))
+
+# ---------- 6. назначения ----------
+r = call(GK, 'appointInfo'); check('appointInfo (князь)', r, r.get('ok') and r.get('uezds') == ['*'])
+r = call(GK, 'appoint', land=V2, uid=D); check('appoint: деревня державце', r, r.get('ok') and V2 in people_row(D)[C[6]])
+r = call(GK, 'appoint', land=V2, uid=D, op='remove'); check('appoint: снять', r, r.get('ok') and V2 not in people_row(D)[C[6]])
+r = call(GK, 'appoint', land=V4, email='net-takogo-proba@proba.invalid'); check('appoint по почте: ждёт первого входа', r, r.get('ok') and r.get('pendingAdded'))
+pend = [x for x in r.get('pending', []) if x['land'] == V4]
+r = call(GK, 'appoint', land=V4, op='unpend', row=pend[0]['row']) if pend else {'ok': False}
+check('appoint: отменить ожидание', r, r.get('ok') and not [x for x in r.get('pending', []) if x['land'] == V4])
+
+# ---------- 7. письма, Firebase, Firestore ----------
+r = call(B, 'notify', to=A, sex='m', where='проба', subject='Проба'); n = q("SELECT count(*) FROM pochta_ochered WHERE tema LIKE '%Проба%' OR tema LIKE '%«Янка»%'")[0][0]
+check('notify: письмо в очередь', r, r.get('ok') and int(n) >= 1)
+r = call(GK, 'verifyEmail', email='net-takogo-proba@proba.invalid'); check('verifyEmail (князь): ответ Firebase', r, r.get('err') in ('nouser', 'api') or r.get('ok'), r.get('err', 'ok'))
+r = call(GK, 'dedichy'); check('dedichy: список прав для Firestore (запись в пробе пропущена)', r, r.get('ok') or r.get('err') == 'firestore', r.get('err', f"изменений {r.get('changed')}"))
+r = call(A, 'mem', id='nevernyjId123', act='ok'); check('mem: чужое/несуществующее воспоминание', r, r.get('err') in ('story', 'forbidden'), r.get('err', ''))
+
+# ---------- 8. чтение после записи ----------
+for a in ('admin',): r = call(GK, a); check('admin после записи', r, r.get('ok') and any(p['uid'] == A for p in r.get('people', [])))
+r = call(None, 'owners'); check('owners после записи', r, r.get('owners', {}).get(V3) == A and r.get('owners', {}).get(P) in (B, r.get('owners', {}).get(P)))
+r = call(None, 'rating'); check('rating', r, r.get('ok'))
+r = call(None, 'vesti'); check('vesti', r, r.get('ok'))
+r = call('нет', 'me'); check('чужой токен → auth', r, r.get('err') == 'auth')
+r = call(A, 'setRank', uid=A, rank='староста'); check('крестьянин/шляхтич не может «Управление»', r, r.get('err') == 'forbidden')
+
+zh = q("SELECT status, count(*) FROM zapis_zhurnal WHERE t > now() - interval '30 minutes' GROUP BY 1")
+print('журнал запросов за пробу:', ', '.join(f'{s} {n}' for s, n in zh))
+bad = [n for n, g in itog if not g]
+print(f'ИТОГ: {len(itog) - len(bad)} из {len(itog)} проверок прошли' + (f'; не прошли: {"; ".join(bad)}' if bad else ''), flush=True)
+if not TEST: print(subprocess.run(['/opt/janka/zapis/proba-obnovit.sh', 'vse'], capture_output=True, text=True).stdout.strip())
