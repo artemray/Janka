@@ -60,7 +60,7 @@ const initial = (n) => esc((String(n || '?').trim()[0] || '?').toUpperCase());
   ctx = await window.JankaReady;
   const page = document.getElementById('mail');
   if (!ctx) { if (page) page.innerHTML = `<p class="mem-none">${esc(S.none)}</p>`; return; }
-  F = await import(ctx.base + 'firebase-firestore.js');
+  F = await import(window.JANKA_FS || (ctx.base + 'firebase-firestore.js'));
   db = F.getFirestore(ctx.app);
   window.JankaWrite = openWrite;
   ctx.A.onAuthStateChanged(ctx.auth, (u) => { if (page) mailPage(page, u); else badge(u); });

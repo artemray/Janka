@@ -61,7 +61,7 @@ function test(a, c) {
 async function firestoreCounts(u) {
   const key = 'janka-ach-ex-' + u.uid;
   try { const c = JSON.parse(sessionStorage.getItem(key) || 'null'); if (c && Date.now() - c.t < 600000) return c.x; } catch (e) {}
-  const F = await import(ctx.base + 'firebase-firestore.js'), db = F.getFirestore(ctx.app);
+  const F = await import(window.JANKA_FS || (ctx.base + 'firebase-firestore.js')), db = F.getFirestore(ctx.app);
   const [st, lt] = await Promise.all([
     F.getDocs(F.query(F.collection(db, 'stories'), F.where('authorUid', '==', u.uid))),
     F.getDocs(F.query(F.collection(db, 'letters'), F.where('fromUid', '==', u.uid))),

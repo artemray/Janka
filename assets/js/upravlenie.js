@@ -150,7 +150,7 @@ async function syncDedichy(people) {
     if (!want && r && r.err === 'action') want = oldWant(people || []);   /* старая версия скрипта, пока не задеплоена новая */
     if (!want) { console.warn('dedichy', r && r.err, r && r.msg); return; }
     if (r.msg) console.warn('dedichy: сервер не записал в Firestore —', r.msg);
-    const F = await import(ctx.base + 'firebase-firestore.js'), db = F.getFirestore(ctx.app), have = {};
+    const F = await import(window.JANKA_FS || (ctx.base + 'firebase-firestore.js')), db = F.getFirestore(ctx.app), have = {};
     (await F.getDocs(F.collection(db, 'dedichy'))).docs.forEach((x) => { have[x.id] = (x.data().lands || []).join(','); });
     for (const uid in want) if (have[uid] !== want[uid].join(',')) await F.setDoc(F.doc(db, 'dedichy', uid), { lands: want[uid] });
     for (const uid in have) if (!want[uid]) await F.deleteDoc(F.doc(db, 'dedichy', uid));

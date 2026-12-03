@@ -101,7 +101,7 @@ async function myLands(uid) {
 (async function () {
   ctx = await window.JankaReady;
   if (!ctx) return;
-  F = await import(ctx.base + 'firebase-firestore.js');
+  F = await import(window.JANKA_FS || (ctx.base + 'firebase-firestore.js'));
   db = F.getFirestore(ctx.app);
   if (sec) placeSection();
   else if (document.getElementById('finds') && /^[vo]:/.test(targetId())) villageMode();
