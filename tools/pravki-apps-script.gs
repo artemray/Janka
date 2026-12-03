@@ -854,7 +854,7 @@ function osmPlace(d, u) {
     let v = slug, i = 2; while (taken(v)) v = slug + '-' + i++;
     const la = +d.lat, lo = +d.lng, ok = la > 45 && la < 60 && lo > 18 && lo < 40;
     const sh = newSheet();
-    sh.getRange(sh.getLastRow() + 1, 1, 1, NPH.length).setValues([safe([new Date(), 'o:' + m[1], 'v:' + v, s(d.ru, 120), s(d.be, 120), s(d.en, 120), ok ? la : '', ok ? lo : '', s(u.displayName || u.email, 80), u.localId])]);
+    sh.getRange(sh.getLastRow() + 1, 1, 1, NPH.length).setValues([safe([new Date(), 'o:' + m[1], 'v:' + v, s(d.ru, 120), s(d.be, 120), s(d.en, 120), ok ? la : '', ok ? lo : '', s(u.displayName || u.email, 80), u.localId, ''])]);   /* 11-я колонка «Обоснование» (у места из OSM пусто): без неё setValues падал — новое место из OSM не заводилось (найдено сверкой 03.12.2026) */
     if (MEMO) delete MEMO.__newp;
     c.put(k, String(n + 1), 3600); c.remove('owners3');
     return { ok: true, target: 'v:' + v };

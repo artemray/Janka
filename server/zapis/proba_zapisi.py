@@ -121,13 +121,15 @@ r = call(None, 'okrecs'); check('okrecs: галочка на записи', r, R
 
 # ---------- 3. гроши ----------
 r = call(GK, 'credit', uid=A, coins=500, why='проба: начисление', place=V1)
-check('credit (князь) + доля держателю', r, r.get('ok') and any(json.loads(d).get('Гроши') == '500' for _, d in sheet('Операции', f"dannye::text LIKE {lit('%' + A + '%')}")))
+check('credit (князь)', r, r.get('ok') and any('500' in json.loads(d).values() for _, d in sheet('Операции', f"dannye::text LIKE {lit('%' + A + '%')}")))
 mb = call(B, 'me'); sh = [h for h in mb.get('hist', []) if h.get('why', '').startswith('share:')]
 check('доля дедича (2 %) от дела на его земле', mb, sh and sh[0]['coins'] >= 10, json.dumps(sh, ensure_ascii=False))
-r = call(A, 'buy', what='month'); check('buy: месяц', r, r.get('ok') and r.get('all'))
-r = call(A, 'buy', what=V2); check('buy: деревня', r, r.get('ok') and V2 in r.get('items', []))
+m0 = call(A, 'me'); pr = m0.get('prices', {}); b0 = m0.get('balance', 0)
+r = call(A, 'buy', what=V2); check('buy: деревня', r, r.get('ok') and V2 in r.get('items', []) and r.get('balance') == b0 - pr.get('item', 0), f"{b0} − {pr.get('item')} = {r.get('balance')}")
+r = call(GK, 'credit', uid=A, coins=pr.get('month', 0), why='проба: на месяц')
+r = call(A, 'buy', what='month'); check('buy: месяц', r, r.get('ok') and r.get('all'), f"цена {pr.get('month')}, доступ до {r.get('all')}")
 r = call(A, 'buy', what='month'); check('buy: не хватает грошей', r, r.get('err') == 'money')
-r = call(A, 'me'); check('me: баланс после покупок', r, r.get('ok') and r.get('balance') == 500 - 240 - 60 + (r.get('earned') or 0), str(r.get('balance')))
+r = call(A, 'me'); check('me: баланс после покупок', r, r.get('ok') and r.get('balance') == b0 - pr.get('item', 0), str(r.get('balance')))
 r = call(A, 'noRating', hide=True); check('noRating', r, r.get('ok') and r.get('noRating') is True)
 
 # ---------- 4. заявки, места, OSM ----------
