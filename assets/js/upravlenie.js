@@ -208,6 +208,12 @@ function pplView() {
     pg.querySelectorAll('[data-pp]').forEach((b) => b.addEventListener('click', () => { PPL.page += +b.dataset.pp; pplView(); document.getElementById('adm-people').scrollIntoView({ block: 'start' }); }));
   }
 }
+/* раскрытые разделы «Управления» помнятся между перерисовками (после правки сословия, владений, начисления) */
+const OPEN = new Set();
+let openSec = () => {};
+function lazySec(id, key, title, extra) {
+  return `<details class="acct-card mem-acc adm-sec adm-lazy" id="${id}" data-lazy="${key}"${OPEN.has(key) ? ' open' : ''}><summary><h2>${title}</h2>${extra ? `<span class="mem-none">${esc(extra)}</span>` : ''}</summary><div class="adm-lz"></div></details>`;
+}
 function draw(d) {
   const P = d.people, peasants = P.filter((p) => p.rank === 'крестьянин').length;
   const week = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
@@ -230,49 +236,13 @@ function draw(d) {
     <form class="adm-find" id="vf-form"><input type="email" id="vf-email" placeholder="почта, напр. name@mail.ru" required autocomplete="off"><button type="submit" class="btn-line">Подтвердить</button><span class="mem-none" id="vf-msg" role="status"></span></form>
   </section>
 
-  <section class="acct-card mem-acc adm-sec" id="adm-people">
-    <h2>Люди и сословия</h2>
-    <p class="mem-none">Шляхтичу отдают деревни (дедич) и храмы (калятар), державце — волости, старосте — уезды. На своих землях они правят записи без проверки, разбирают чужие правки и воспоминания и получают грош с чужих правок: дедич за каждые 10, калятар и державца за 25, староста за 50, великий князь за 100. Здесь — вошедшие с подтверждённой почтой после 28.11.2026.</p>
-    <div class="adm-find"><input type="search" id="ppl-q" placeholder="Имя, @тег, почта или владение" autocomplete="off" value="${esc(PPL.q)}">
-      <select id="ppl-r"><option value="">все сословия</option>${['великий князь', 'староста', 'державца', 'шляхтич', 'крестьянин'].map((r) => `<option${PPL.r === r ? ' selected' : ''}>${r}</option>`).join('')}<option value="*"${PPL.r === '*' ? ' selected' : ''}>все, кроме крестьян</option></select>
-      <span class="mem-none" id="ppl-n"></span></div>
-    <div class="tablebox"><table class="adm-t adm-ppl"><thead><tr><th>Человек</th><th>Сословие</th><th>Впервые</th><th>Последний раз</th><th>Владения</th><th class="num" title="внесено · ждут · отклонено">Правки</th><th class="num">Разобрал</th><th class="num">Баланс</th><th></th></tr></thead>
-    <tbody>${P.map((p) => `<tr data-uid="${esc(p.uid)}" data-r="${esc(p.rank)}" data-s="${esc(norm([p.name, p.tag || '', p.email, (p.lands || []).map(landName).join(' ')].join(' ')))}"><td><b>${esc(p.name || '—')}</b>${p.tag ? ` <small class="p-tag" title="${p.tagChanged ? 'тег выбран самим человеком' : 'тег сделан сайтом из имени'}">${esc(tagAt(p))}</small>` : ''}<br><small>${esc(p.email)}</small></td>
-      <td>${p.rank === 'великий князь' ? `<span class="wal-rank">${esc(rankName(p.rank, p.sex))}</span>` : `<select data-rank>${[['', 'крестьянин'], ['шляхтич', 'шляхтич'], ['державца', 'державца'], ['староста', 'староста']].map(([v, n]) => `<option value="${v}"${p.rank === n ? ' selected' : ''}>${esc(rankName(n, p.sex))}</option>`).join('')}</select>`}</td>
-      <td class="nowrap">${esc(fmtD(p.first))}</td><td class="nowrap">${esc(fmtD(p.last))}</td>
-      <td class="adm-lands">${p.rank === 'крестьянин' ? '<small>—</small>' : `${(p.lands || []).map((t) => `<span class="adm-land" data-t="${esc(t)}">${landLink(t)}<button type="button" title="убрать" data-rm>×</button></span>`).join('')}${p.rank === 'староста' ? '<input list="adm-uezdy" placeholder="+ уезд" data-add>' : p.rank === 'державца' ? '<input list="adm-volosti" placeholder="+ волость" data-add>' : ''}<input list="adm-places" placeholder="+ деревня или храм (и не на карте)" data-add>`}</td>
-      <td class="num">${p.accepted} · ${p.pending} · ${p.rejected}</td><td class="num">${p.reviewed || 0}</td><td class="num nowrap">${esc(money(p.balance))}</td>
-      <td><button type="button" class="linkbtn" data-pay>+ монеты</button></td></tr>`).join('')}</tbody></table></div>
-    <datalist id="adm-uezdy">${Object.entries(NAMES).filter(([k]) => k[0] === 'u').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
-    <datalist id="adm-volosti">${Object.entries(NAMES).filter(([k]) => k[0] === 'w').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
-    <datalist id="adm-places">${Object.entries(NAMES).filter(([k]) => k[0] !== 'u' && k[0] !== 'w').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
-    <div class="pager" id="ppl-pg"></div>
-    <p class="mem-none">${P.length} чел. · старост: ${P.filter((p) => p.rank === 'староста').length} · державцев: ${P.filter((p) => p.rank === 'державца').length} · шляхтичей: ${P.filter((p) => p.rank === 'шляхтич').length} · крестьян: ${peasants}</p>
-  </section>
+  ${lazySec('adm-people', 'people', 'Люди и сословия', `${P.length} чел.`)}
 
-  <section class="acct-card mem-acc adm-sec" id="adm-pay">
-    <h2>Начислить монеты</h2>
-    <p class="mem-none">За деньги, присланные материалы или работу. Можно и списать — со знаком минус. 1 злотый = 30 грошей, 1 талер = 240 грошей. Запись попадёт в лист «Операции».</p>
-    <form class="adm-form">
-      <label>Кому<select name="uid">${P.map((p) => `<option value="${esc(p.uid)}">${esc(p.name || p.email)}${p.tag ? ' @' + esc(p.tag) : ''} — ${esc(p.email)}</option>`).join('')}</select></label>
-      <label>Сколько<span class="adm-sum"><input name="n" type="number" step="1" value="1" required><select name="unit"><option value="1">грошей</option><option value="30" selected>злотых</option><option value="240">талеров</option></select></span></label>
-      <label class="adm-why">За что<input name="why" required maxlength="300" placeholder="Например: сканы метрик Озера 1790-х"></label>
-      <label class="adm-why">Место дела <small>(необязательно; от суммы держателям — дедичу 2 %, калятару 0,5 %, державце 1 %, старосте 0,5 %)</small><input name="place" list="adm-places" maxlength="160" placeholder="Начните вводить деревню или храм"></label>
-      <button type="submit" class="btn-line">Начислить</button><span class="adm-res" role="status"></span>
-    </form>
-  </section>
+  ${lazySec('adm-pay', 'pay', 'Начислить монеты', '')}
 
-  <section class="acct-card mem-acc adm-sec" id="adm-edits">
-    <h2>Правки</h2>
-    <p>${ST.map((s) => `${s}: <b>${d.edits[s] || 0}</b>`).join(' · ')} · <a href="${esc(d.editsUrl)}" target="_blank" rel="noopener">таблица правок ↗</a></p>
-    <div class="tablebox"><table class="adm-t"><thead><tr><th>Дата</th><th>Статус</th><th>Запись</th><th>Поле: было → стало</th><th>Обоснование</th><th>Кто</th></tr></thead>
-    <tbody class="ed-body">${d.recent.map((e) => `<tr><td class="nowrap">${esc(fmtD(e.date))}</td><td>${esc(e.status)}</td>
-      <td class="nowrap"><a href="${esc(recUrl(e))}" target="_blank" rel="noopener">${esc(e.recId)}</a> · <a href="${esc(recUrl(e))}" target="_blank" rel="noopener">${esc(e.sheet || 'запись')}</a></td>
-      <td>${(e.fields || (e.col ? [e] : [])).map((f) => `<b>${esc(f.col)}</b>: <s>${esc(f.old || '—')}</s> → ${esc(f.now || '—')}`).join('<br>') || '—'}</td><td>${esc(e.why)}${e.note ? `<br><small>${esc(e.note)}</small>` : ''}</td><td>${esc(e.who || '—')}</td></tr>`).join('') || '<tr><td colspan="6" class="empty">Правок пока нет.</td></tr>'}</tbody></table></div>
-    <div class="pager" id="ed-pg"></div>
-  </section>`;
+  ${lazySec('adm-edits', 'edits', 'Правки', ST.map((s) => `${s}: ${d.edits[s] || 0}`).join(' · '))}`;
 
-  edView(); clView();
+  clView();
   const vf = box.querySelector('#vf-form');
   if (vf) vf.addEventListener('submit', async (e) => {
     e.preventDefault(); const m = box.querySelector('#vf-msg'), btn = vf.querySelector('button'); btn.disabled = true; m.textContent = 'проверяю…';
@@ -291,7 +261,29 @@ function draw(d) {
       else { tr.querySelectorAll('button').forEach((x) => { x.disabled = false; }); alertRow(b, r.err === 'taken' ? 'у места уже есть дедич' : r.err, r.msg); } }
     catch (e) { tr.querySelectorAll('button').forEach((x) => { x.disabled = false; }); }
   }));
-  box.querySelectorAll('[data-rank]').forEach((sel) => sel.addEventListener('change', async () => {
+
+  /* тяжёлые разделы (6 000 человек, правки, список «Кому») строятся, только когда их раскрыли (решение автора 03.12.2026) */
+  const B = {
+    people: (el) => {
+      el.innerHTML = `
+    <p class="mem-none">Шляхтичу отдают деревни (дедич) и храмы (калятар), державце — волости, старосте — уезды. На своих землях они правят записи без проверки, разбирают чужие правки и воспоминания и получают грош с чужих правок: дедич за каждые 10, калятар и державца за 25, староста за 50, великий князь за 100. Здесь — вошедшие с подтверждённой почтой после 28.11.2026.</p>
+    <div class="adm-find"><input type="search" id="ppl-q" placeholder="Имя, @тег, почта или владение" autocomplete="off" value="${esc(PPL.q)}">
+      <select id="ppl-r"><option value="">все сословия</option>${['великий князь', 'староста', 'державца', 'шляхтич', 'крестьянин'].map((r) => `<option${PPL.r === r ? ' selected' : ''}>${r}</option>`).join('')}<option value="*"${PPL.r === '*' ? ' selected' : ''}>все, кроме крестьян</option></select>
+      <span class="mem-none" id="ppl-n"></span></div>
+    <div class="tablebox"><table class="adm-t adm-ppl"><thead><tr><th>Человек</th><th>Сословие</th><th>Впервые</th><th>Последний раз</th><th>Владения</th><th class="num" title="внесено · ждут · отклонено">Правки</th><th class="num">Разобрал</th><th class="num">Баланс</th><th></th></tr></thead>
+    <tbody>${P.map((p) => `<tr data-uid="${esc(p.uid)}" data-r="${esc(p.rank)}" data-s="${esc(norm([p.name, p.tag || '', p.email, (p.lands || []).map(landName).join(' ')].join(' ')))}"><td><b>${esc(p.name || '—')}</b>${p.tag ? ` <small class="p-tag" title="${p.tagChanged ? 'тег выбран самим человеком' : 'тег сделан сайтом из имени'}">${esc(tagAt(p))}</small>` : ''}<br><small>${esc(p.email)}</small></td>
+      <td>${p.rank === 'великий князь' ? `<span class="wal-rank">${esc(rankName(p.rank, p.sex))}</span>` : `<select data-rank>${[['', 'крестьянин'], ['шляхтич', 'шляхтич'], ['державца', 'державца'], ['староста', 'староста']].map(([v, n]) => `<option value="${v}"${p.rank === n ? ' selected' : ''}>${esc(rankName(n, p.sex))}</option>`).join('')}</select>`}</td>
+      <td class="nowrap">${esc(fmtD(p.first))}</td><td class="nowrap">${esc(fmtD(p.last))}</td>
+      <td class="adm-lands">${p.rank === 'крестьянин' ? '<small>—</small>' : `${(p.lands || []).map((t) => `<span class="adm-land" data-t="${esc(t)}">${landLink(t)}<button type="button" title="убрать" data-rm>×</button></span>`).join('')}${p.rank === 'староста' ? '<input list="adm-uezdy" placeholder="+ уезд" data-add>' : p.rank === 'державца' ? '<input list="adm-volosti" placeholder="+ волость" data-add>' : ''}<input list="adm-places" placeholder="+ деревня или храм (и не на карте)" data-add>`}</td>
+      <td class="num">${p.accepted} · ${p.pending} · ${p.rejected}</td><td class="num">${p.reviewed || 0}</td><td class="num nowrap">${esc(money(p.balance))}</td>
+      <td><button type="button" class="linkbtn" data-pay>+ монеты</button></td></tr>`).join('')}</tbody></table></div>
+    <datalist id="adm-uezdy">${Object.entries(NAMES).filter(([k]) => k[0] === 'u').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
+    <datalist id="adm-volosti">${Object.entries(NAMES).filter(([k]) => k[0] === 'w').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
+    <datalist id="adm-places">${Object.entries(NAMES).filter(([k]) => k[0] !== 'u' && k[0] !== 'w').sort((a, b) => a[1].localeCompare(b[1], 'ru')).map(([k, n]) => `<option value="${esc(n)} · ${esc(k)}">`).join('')}</datalist>
+    <div class="pager" id="ppl-pg"></div>
+    <p class="mem-none">${P.length} чел. · старост: ${P.filter((p) => p.rank === 'староста').length} · державцев: ${P.filter((p) => p.rank === 'державца').length} · шляхтичей: ${P.filter((p) => p.rank === 'шляхтич').length} · крестьян: ${peasants}</p>
+  `;
+  el.querySelectorAll('[data-rank]').forEach((sel) => sel.addEventListener('change', async () => {
     sel.disabled = true;
     try { const r = await api('setRank', { uid: sel.closest('tr').dataset.uid, rank: sel.value }); if (r.ok) { CLAIMS = r.claims || []; await osmFill(r.people); draw(r); syncDedichy(r.people); } else { alertRow(sel, r.err, r.msg); sel.disabled = false; } }
     catch (e) { sel.disabled = false; }
@@ -302,24 +294,36 @@ function draw(d) {
     catch (e) { el.disabled = false; }
   };
   const cur = (tr) => [...tr.querySelectorAll('.adm-land')].map((x) => x.dataset.t);
-  box.querySelectorAll('[data-add]').forEach((inp) => inp.addEventListener('input', () => { if (inp.getAttribute('list') === 'adm-places') osmOptions(inp); }));
-  box.querySelectorAll('[data-add]').forEach((inp) => inp.addEventListener('change', () => {
+  el.querySelectorAll('[data-add]').forEach((inp) => inp.addEventListener('input', () => { if (inp.getAttribute('list') === 'adm-places') osmOptions(inp); }));
+  el.querySelectorAll('[data-add]').forEach((inp) => inp.addEventListener('change', () => {
     const m = /·\s*([pvuw]:[a-z0-9-]+|o:\d+)\s*$/.exec(inp.value); if (!m) return;
     const tr = inp.closest('tr'), l = cur(tr); if (!l.includes(m[1])) l.push(m[1]);
     saveLands(tr, l, inp);
   }));
-  box.querySelectorAll('[data-rm]').forEach((b) => b.addEventListener('click', () => {
+  el.querySelectorAll('[data-rm]').forEach((b) => b.addEventListener('click', () => {
     const tr = b.closest('tr'); saveLands(tr, cur(tr).filter((t) => t !== b.closest('.adm-land').dataset.t), b);
   }));
   const pq = document.getElementById('ppl-q'), pr = document.getElementById('ppl-r');
   if (pq) pq.addEventListener('input', () => { PPL.q = pq.value; PPL.page = 0; pplView(); });
   if (pr) pr.addEventListener('change', () => { PPL.r = pr.value; PPL.page = 0; pplView(); });
   pplView();
-  box.querySelectorAll('[data-pay]').forEach((b) => b.addEventListener('click', () => {
-    const f = box.querySelector('.adm-form'); f.uid.value = b.closest('tr').dataset.uid;
+  el.querySelectorAll('[data-pay]').forEach((b) => b.addEventListener('click', () => {
+    openSec('pay'); const f = box.querySelector('.adm-form'); f.uid.value = b.closest('tr').dataset.uid;
     document.getElementById('adm-pay').scrollIntoView({ behavior: 'smooth', block: 'start' }); f.n.focus();
   }));
-  const f = box.querySelector('.adm-form');
+    },
+    pay: (el) => {
+      el.innerHTML = `
+    <p class="mem-none">За деньги, присланные материалы или работу. Можно и списать — со знаком минус. 1 злотый = 30 грошей, 1 талер = 240 грошей. Запись попадёт в лист «Операции».</p>
+    <form class="adm-form">
+      <label>Кому<select name="uid">${P.map((p) => `<option value="${esc(p.uid)}">${esc(p.name || p.email)}${p.tag ? ' @' + esc(p.tag) : ''} — ${esc(p.email)}</option>`).join('')}</select></label>
+      <label>Сколько<span class="adm-sum"><input name="n" type="number" step="1" value="1" required><select name="unit"><option value="1">грошей</option><option value="30" selected>злотых</option><option value="240">талеров</option></select></span></label>
+      <label class="adm-why">За что<input name="why" required maxlength="300" placeholder="Например: сканы метрик Озера 1790-х"></label>
+      <label class="adm-why">Место дела <small>(необязательно; от суммы держателям — дедичу 2 %, калятару 0,5 %, державце 1 %, старосте 0,5 %)</small><input name="place" list="adm-places" maxlength="160" placeholder="Начните вводить деревню или храм"></label>
+      <button type="submit" class="btn-line">Начислить</button><span class="adm-res" role="status"></span>
+    </form>
+  `;
+  const f = el.querySelector('.adm-form');
   f.place.addEventListener('input', () => osmOptions(f.place));   /* те же подсказки, что у владений: «Название · v:…» */
   f.addEventListener('submit', async (ev) => {
     ev.preventDefault();
@@ -335,6 +339,27 @@ function draw(d) {
       box.querySelector('.adm-res').textContent = `✓ ${coins > 0 ? 'Начислено' : 'Списано'}: ${money(Math.abs(coins))} — ${who}`;
     } catch (e) { res.textContent = 'Не получилось. Попробуйте ещё раз.'; bt.disabled = false; }
   });
+    },
+    edits: (el) => {
+      el.innerHTML = `
+    <p>${ST.map((s) => `${s}: <b>${d.edits[s] || 0}</b>`).join(' · ')} · <a href="${esc(d.editsUrl)}" target="_blank" rel="noopener">таблица правок ↗</a></p>
+    <div class="tablebox"><table class="adm-t"><thead><tr><th>Дата</th><th>Статус</th><th>Запись</th><th>Поле: было → стало</th><th>Обоснование</th><th>Кто</th></tr></thead>
+    <tbody class="ed-body">${d.recent.map((e) => `<tr><td class="nowrap">${esc(fmtD(e.date))}</td><td>${esc(e.status)}</td>
+      <td class="nowrap"><a href="${esc(recUrl(e))}" target="_blank" rel="noopener">${esc(e.recId)}</a> · <a href="${esc(recUrl(e))}" target="_blank" rel="noopener">${esc(e.sheet || 'запись')}</a></td>
+      <td>${(e.fields || (e.col ? [e] : [])).map((f) => `<b>${esc(f.col)}</b>: <s>${esc(f.old || '—')}</s> → ${esc(f.now || '—')}`).join('<br>') || '—'}</td><td>${esc(e.why)}${e.note ? `<br><small>${esc(e.note)}</small>` : ''}</td><td>${esc(e.who || '—')}</td></tr>`).join('') || '<tr><td colspan="6" class="empty">Правок пока нет.</td></tr>'}</tbody></table></div>
+    <div class="pager" id="ed-pg"></div>
+  `;
+      edView();
+    },
+  };
+  const built = {};
+  openSec = (k) => { const dt = box.querySelector(`details[data-lazy="${k}"]`); if (!dt) return; dt.open = true; OPEN.add(k); if (!built[k]) { built[k] = 1; B[k](dt.querySelector('.adm-lz')); } };
+  box.querySelectorAll('details[data-lazy]').forEach((dt) => {
+    const k = dt.dataset.lazy;
+    if (dt.open) openSec(k);
+    dt.addEventListener('toggle', () => { if (dt.open) openSec(k); else OPEN.delete(k); });
+  });
+  box.querySelectorAll('.adm-tiles a[href^="#adm-"]').forEach((x) => x.addEventListener('click', () => { const k = { '#adm-people': 'people', '#adm-edits': 'edits' }[x.getAttribute('href')]; if (k) openSec(k); }));
 }
 function alertRow(el, err, msg) { const td = el.closest('td'); const s = document.createElement('small'); s.textContent = ' ошибка: ' + err + (msg ? ' — ' + msg : ''); td.appendChild(s); }
 
