@@ -17,6 +17,9 @@ import poisk as PS
 
 DB = open('/etc/janka/db.env').read().split('=', 1)[1].strip()
 pool = ConnectionPool(DB, min_size=1, max_size=8, open=True)
+# наружу — только открытые таблицы сайта (список server/backup/tablicy.txt); таблица правок (почты людей) — никогда
+OPEN = {x.strip() for x in open('/opt/janka/backup/tablicy.txt') if x.strip()}
+import vladenija as VL
 WHERE = re.compile(r"^\s*([A-Z]{1,2})\s*=\s*'((?:[^']|'')*)'\s*$")
 
 
@@ -31,6 +34,8 @@ async def sheet(request):
     sid, lst, where = q.get('id', ''), q.get('list', ''), q.get('where', '')
     if not re.fullmatch(r'[A-Za-z0-9_-]{20,60}', sid) or not lst:
         return Response('bad request', status_code=400)
+    if sid not in OPEN:
+        return Response('not found', status_code=404)
     with pool.connection() as con, con.cursor() as cur:
         cur.execute("SELECT kolonki FROM listy WHERE istochnik=%s AND list=%s", (sid, lst))
         r = cur.fetchone()
@@ -66,9 +71,13 @@ async def poisk(request):
     return JSONResponse(res, headers={'Cache-Control': 'no-store'})
 
 
+async def vladenija(request):
+    return JSONResponse(await run_in_threadpool(VL.get, DB), headers={'Cache-Control': 'no-store'})
+
+
 async def poisk_geo(request):
     return JSONResponse(await run_in_threadpool(PS.geo), headers={'Cache-Control': 'no-store'})
 
 
-app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove), Route('/api/poisk', poisk), Route('/api/poisk/geo', poisk_geo)],
+app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove), Route('/api/poisk', poisk), Route('/api/poisk/geo', poisk_geo), Route('/api/vladenija', vladenija)],
                 middleware=[Middleware(CORSMiddleware, allow_origins=['https://jankaby.com', 'https://www.jankaby.com', 'https://artemray.github.io', 'http://localhost:8765'], allow_methods=['GET'])])
