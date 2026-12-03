@@ -215,7 +215,7 @@ function docMeta(id) {
   try { const h = c.get(k); if (h) m = JSON.parse(h); } catch (e) {}
   if (!m) {
     m = { places: [], owners: [] };
-    try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/data/docs/meta/' + encodeURIComponent(id) + '.json', { muteHttpExceptions: true });
+    try { const r = UrlFetchApp.fetch('https://jankaby.com/data/docs/meta/' + encodeURIComponent(id) + '.json', { muteHttpExceptions: true });
       if (r.getResponseCode() === 200) { const j = JSON.parse(r.getContentText()); m = { places: (j.places || []).map((p) => 'v:' + p.id), owners: (j.owners || []).map(String) }; } } catch (e) {}
     try { c.put(k, JSON.stringify(m), 21600); } catch (e) {}
   }
@@ -339,7 +339,7 @@ function rating() {
     ed[uid] = (ed[uid] || 0) + 1; (uniq[uid] = uniq[uid] || {})[[r[5], r[4], r[3]].join('|')] = 1; });
   /* новые записи — строки внесённых документов, которые человек прислал (сайт считает tools/vnesli.py → data/vnesli.json) */
   let vn = {};
-  try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/data/vnesli.json', { muteHttpExceptions: true }); if (r.getResponseCode() === 200) vn = JSON.parse(r.getContentText()) || {}; } catch (e) {}
+  try { const r = UrlFetchApp.fetch('https://jankaby.com/data/vnesli.json', { muteHttpExceptions: true }); if (r.getResponseCode() === 200) vn = JSON.parse(r.getContentText()) || {}; } catch (e) {}
   const best = (score) => { let top = '', v = 0; Object.keys(people).forEach((uid) => { const x = score(uid); if (x > v) { v = x; top = uid; } }); return top ? Object.assign({ uid: top }, people[top]) : null; };
   const res = { ok: true,
     edits: best((uid) => ed[uid] || 0),
@@ -599,7 +599,7 @@ function notify(d, u) {
   const from = s(u.displayName || 'участник сайта', 80), wrote = d.sex === 'f' ? 'написала' : d.sex === 'm' ? 'написал' : 'написал(а)';
   MailApp.sendEmail({ to: String(r[2]), name: 'Янка | Janka',
     subject: 'Письмо на сайте «Янка» от ' + from,
-    body: 'Здравствуйте!\n\n' + from + ' ' + wrote + ' вам на сайте «Янка | Janka»' + (d.where ? ' (' + s(d.where, 150) + ')' : '') + '.' + (d.subject ? '\nТема: «' + s(d.subject, 150) + '»' : '') + '\n\nПрочитать и ответить: https://artemray.github.io/Janka/pochta.html\n\nЭто письмо отправлено автоматически; отвечать на него не нужно.' });
+    body: 'Здравствуйте!\n\n' + from + ' ' + wrote + ' вам на сайте «Янка | Janka»' + (d.where ? ' (' + s(d.where, 150) + ')' : '') + '.' + (d.subject ? '\nТема: «' + s(d.subject, 150) + '»' : '') + '\n\nПрочитать и ответить: https://jankaby.com/pochta.html\n\nЭто письмо отправлено автоматически; отвечать на него не нужно.' });
   return { ok: true };
 }
 
@@ -982,7 +982,7 @@ function volostEdit(d, u) {
 function recordPlaces() {
   const c = CacheService.getScriptCache(); let v = c.get('recplaces');
   if (v === null) {
-    try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/data/villages.json', { muteHttpExceptions: true });
+    try { const r = UrlFetchApp.fetch('https://jankaby.com/data/villages.json', { muteHttpExceptions: true });
       v = r.getResponseCode() === 200 ? JSON.parse(r.getContentText()).filter((x) => (x.revisions || []).length).map((x) => x.id).join(',') : ''; } catch (e) { v = ''; }
     try { c.put('recplaces', v, 21600); } catch (e) {}
   }
@@ -993,7 +993,7 @@ function recordPlaces() {
 function siteJson(path, key, pack) {
   const c = CacheService.getScriptCache(); let v = c.get(key);
   if (v === null) {
-    try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/' + path, { muteHttpExceptions: true }); v = r.getResponseCode() === 200 ? JSON.stringify(pack(JSON.parse(r.getContentText()))) : 'null'; } catch (e) { v = 'null'; }
+    try { const r = UrlFetchApp.fetch('https://jankaby.com/' + path, { muteHttpExceptions: true }); v = r.getResponseCode() === 200 ? JSON.stringify(pack(JSON.parse(r.getContentText()))) : 'null'; } catch (e) { v = 'null'; }
     try { c.put(key, v, 21600); } catch (e) {}
   }
   return JSON.parse(v);
@@ -1200,7 +1200,7 @@ function siteMaps() {   /* data/uezd-map.json сайта: u — уезд мес�
   let v = K.map((k) => hit[k]);
   if (v.some((x) => !x)) {
     let j = { m: {}, mw: {}, w: {}, pv: {} };
-    try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/data/uezd-map.json', { muteHttpExceptions: true }); if (r.getResponseCode() === 200) j = JSON.parse(r.getContentText()); } catch (e) {}
+    try { const r = UrlFetchApp.fetch('https://jankaby.com/data/uezd-map.json', { muteHttpExceptions: true }); if (r.getResponseCode() === 200) j = JSON.parse(r.getContentText()); } catch (e) {}
     const wu = {}; Object.keys(j.w || {}).forEach((k) => { wu[k] = (j.w[k] || {}).uezd || ''; });
     v = [j.m || {}, j.mw || {}, wu, j.pv || {}].map((x) => JSON.stringify(x));
     try { const o = {}; K.forEach((k, i) => { o[k] = v[i]; }); c.putAll(o, 21600); } catch (e) {}
@@ -1285,7 +1285,7 @@ function manualSet() {
   try { const h = c.get('ruchnye1'); if (h) list = JSON.parse(h); } catch (e) {}
   if (!list) {
     list = [];
-    try { const r = UrlFetchApp.fetch('https://artemray.github.io/Janka/data/ruchnye.json', { muteHttpExceptions: true }); if (r.getResponseCode() === 200) list = (JSON.parse(r.getContentText()) || {}).t || []; } catch (e) {}
+    try { const r = UrlFetchApp.fetch('https://jankaby.com/data/ruchnye.json', { muteHttpExceptions: true }); if (r.getResponseCode() === 200) list = (JSON.parse(r.getContentText()) || {}).t || []; } catch (e) {}
     try { c.put('ruchnye1', JSON.stringify(list), 3600); } catch (e) {}
   }
   const set = {}; list.forEach((t) => { set[t] = 1; });
@@ -1434,7 +1434,7 @@ function checkUser(token) {
   const hit = cache.get(key); if (hit) return JSON.parse(hit);
   const r = UrlFetchApp.fetch('https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=' + API_KEY, {
     method: 'post', contentType: 'application/json', payload: JSON.stringify({ idToken: token }),
-    headers: { Referer: 'https://artemray.github.io/' }, muteHttpExceptions: true });
+    headers: { Referer: 'https://jankaby.com/' }, muteHttpExceptions: true });
   if (r.getResponseCode() !== 200) return null;
   const u = (JSON.parse(r.getContentText()).users || [])[0];
   if (!(u && u.emailVerified)) return null;
