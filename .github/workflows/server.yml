@@ -4,7 +4,7 @@ name: server
 on:
   push:
     branches: [main]
-    paths: ['server/**', '.github/workflows/server.yml']
+    paths: ['server/**', 'tools/pravki-apps-script.gs', '.github/workflows/server.yml']
   workflow_dispatch:
 concurrency: server
 jobs:
@@ -14,7 +14,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: server
+          sparse-checkout: |
+            server
+            tools/pravki-apps-script.gs
       - name: Ключ
         run: |
           install -m 700 -d ~/.ssh
@@ -27,6 +29,7 @@ jobs:
           KEY: ${{ secrets.SERVER_SSH_KEY }}
       - name: Копия папки server на сервер
         run: |
+          cp tools/pravki-apps-script.gs server/zapis/pravki-apps-script.gs   # запись на сервере исполняет тот же файл скрипта
           tar czf - server | ssh -i ~/.ssh/key "ubuntu@${{ secrets.SERVER_HOST }}" 'rm -rf ~/janka-server && mkdir -p ~/janka-server && tar xzf - -C ~/janka-server --strip-components=1'
       - name: Ключ робота Google
         env:

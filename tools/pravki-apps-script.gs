@@ -29,6 +29,7 @@ function doPost(e) {
     if (d.action === 'vesti') return out(vesti());
     if (d.action === 'okrecs') return out(okRecs());                        // записи с внесёнными правками — галочка на сайте, открыто                          // «Возный оглашает»: кто чем пожалован — открыто, без входа                       // карточка человека по UID (подпись «Индекс прислал») — открыто, без входа                       // кто дедич какой деревни или храма — открыто, без входа
     if (d.action === 'rating') return out(rating());   // «Статут»: первые по правкам, строкам и богатству — без чисел, открыто (01.12.2026)
+    if (d.action === 'sverka') return out(sverka(d));   // сверка со своим сервером (03.12.2026): только робот janka-server, только чтение
     const u = checkUser(d.token);
     if (!u) return out({ ok: false, err: 'auth' });
     const act = d.action || 'edit';
@@ -1443,3 +1444,26 @@ function checkUser(token) {
   return small;
 }
 function out(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
+
+/* ---------- сверка со своим сервером (03.12.2026, перенос записи) ----------
+   Сервер api.jankaby.com считает то же, что этот скрипт (кошельки, разбор, «Управление»), и сверяет до гроша.
+   Спрашивать может только робот сервера janka-server: он присылает ID-токен Google (аудитория janka-sverka),
+   скрипт проверяет его у Google. Общих паролей нет. Ничего не пишет — только отдаёт то, что увидел бы человек. */
+const SVERKA_SA = 'janka-server@janka-9fc86.iam.gserviceaccount.com';
+function sverkaOk(t) {
+  if (!t) return false;
+  const r = UrlFetchApp.fetch('https://oauth2.googleapis.com/tokeninfo?id_token=' + encodeURIComponent(String(t)), { muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) return false;
+  const j = JSON.parse(r.getContentText());
+  return j.email === SVERKA_SA && String(j.email_verified) === 'true' && j.aud === 'janka-sverka' && +j.exp * 1000 > Date.now();
+}
+function sverka(d) {
+  if (!sverkaOk(d.idToken)) return { ok: false, err: 'auth' };
+  MEMO = {}; EG = null; CHK = null;
+  const what = String(d.what || '');
+  if (what === 'admin') return admin();
+  const uids = (Array.isArray(d.uids) ? d.uids : []).map(String).filter((x) => /^[A-Za-z0-9]{10,40}$/.test(x)).slice(0, 300), res = {};
+  uids.forEach((uid) => { const u = { localId: uid };
+    res[uid] = what === 'queue' ? queue(u) : what === 'appoint' ? appointInfo(u) : me(u); });
+  return { ok: true, res };
+}

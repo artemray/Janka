@@ -3,6 +3,11 @@
 # как только у домена появится запись A api → 158.178.152.12).
 (api) {
 	encode zstd gzip   # сжатие ответов (совет друга автора, 03.12.2026): листы и поиск в 5–8 раз меньше
+	# запись (тот же Apps Script в Node.js)
+	handle /api/gas* {
+		uri strip_prefix /api/gas
+		reverse_proxy 127.0.0.1:8200
+	}
 	handle /api/* {
 		reverse_proxy 127.0.0.1:8100
 	}

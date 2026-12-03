@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 — сжатие ответов (gzip/zstd).
+# Перезапуск: 03.12.2026 — запись: тот же Apps Script в Node.js (проба), сверка с Google.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
 
 # 1. Пакеты: база Postgres, веб-сервер Caddy (сам получает HTTPS-сертификаты), автообновления безопасности
 sudo apt-get update -q
-sudo apt-get install -y -q postgresql postgresql-contrib caddy unattended-upgrades netfilter-persistent iptables-persistent python3-venv python3-pip curl jq age
+sudo apt-get install -y -q postgresql postgresql-contrib caddy unattended-upgrades netfilter-persistent iptables-persistent python3-venv python3-pip curl jq age nodejs
 sudo dpkg-reconfigure -f noninteractive unattended-upgrades || true
 
 # 2. Брандмауэр Ubuntu в образах Oracle пропускает только SSH — открываем 80 и 443 (один раз)
@@ -119,7 +119,37 @@ OnUnitActiveSec=5min
 WantedBy=timers.target
 U
 
+# 5д. Запись «Янки»: тот же Apps Script (tools/pravki-apps-script.gs) в Node.js, замены служб Google — server/zapis/gas.js.
+#     До переключения — режим «проба»: своя база-копия janka_proba, письма не уходят, Firestore не трогается.
+#     Режим — /etc/janka/zapis-rezhim (proba | rabota); переключает только автор (слово «переключай»).
+sudo rm -rf /opt/janka/zapis && sudo cp -r "$(dirname "$0")/zapis" /opt/janka/zapis && sudo chmod +x /opt/janka/zapis/*.sh
+[ -f /opt/janka/zapis/pravki-apps-script.gs ] || echo "!! нет pravki-apps-script.gs в server/zapis (задача копирует его из tools/)"
+if [ ! -f /etc/janka/proba.key ]; then openssl rand -hex 24 | sudo tee /etc/janka/proba.key >/dev/null; sudo chown root:ubuntu /etc/janka/proba.key; sudo chmod 640 /etc/janka/proba.key; fi
+[ -f /etc/janka/zapis-rezhim ] || echo proba | sudo tee /etc/janka/zapis-rezhim >/dev/null
+REZHIM=$(cat /etc/janka/zapis-rezhim); LIVE=$(sudo cut -d= -f2- /etc/janka/db.env)
+sudo -u postgres psql -d janka -q -c "GRANT ALL ON SCHEMA public TO janka;" >/dev/null 2>&1 || true
+psql "$LIVE" -q -v ON_ERROR_STOP=1 -f /opt/janka/zapis/schema.sql
+if [ "$REZHIM" = proba ]; then
+  sudo -u postgres psql -tAc "select 1 from pg_database where datname='janka_proba'" | grep -q 1 || sudo -u ubuntu /opt/janka/zapis/proba-obnovit.sh vse
+  ZDB="${LIVE%/janka}/janka_proba"
+else ZDB="$LIVE"; fi
+printf 'TZ=America/Los_Angeles\nJANKA_REZHIM=%s\nDATABASE_URL=%s\n' "$REZHIM" "$ZDB" | sudo tee /etc/janka/zapis.env >/dev/null
+sudo chown root:ubuntu /etc/janka/zapis.env && sudo chmod 640 /etc/janka/zapis.env
+sudo tee /etc/systemd/system/janka-zapis.service >/dev/null <<'U'
+[Unit]
+Description=Янка: запись (Apps Script в Node.js)
+After=network.target postgresql.service
+[Service]
+User=ubuntu
+EnvironmentFile=/etc/janka/zapis.env
+ExecStart=/usr/bin/node /opt/janka/zapis/server.js
+Restart=always
+[Install]
+WantedBy=multi-user.target
+U
+
 sudo systemctl daemon-reload && sudo systemctl enable --now janka-kopija.timer
+sudo systemctl enable janka-zapis && sudo systemctl restart janka-zapis
 sudo systemctl enable janka-api && sudo systemctl restart janka-api && sudo systemctl enable --now janka-sinhron.timer
 if [ ! -d "/srv/janka/backup/tablicy/$(date -u +%F)" ]; then
   echo "== первая копия таблиц"; sudo -u ubuntu /opt/janka/backup/kopija-tablic.sh | tail -1
@@ -130,6 +160,7 @@ if [ -z "$(sudo -u postgres psql -d janka -tAc "select 1 from pg_tables where ta
 fi
 if [ -f /etc/janka/sa.json ]; then echo "== закрытые данные"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/backup/zakrytye-dannye.py || true; fi
 if [ -f "$(dirname "$0")/SVERKA_V" ]; then echo "== сверка владельцев: база = Apps Script"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/db/sverka_vladenij.py 2>&1 | tail -45 || true; fi
+if [ -f "$(dirname "$0")/SVERKA_G" ]; then echo "== сверка записи: Node.js на сервере = Apps Script в Google ($(node -v))"; sleep 3; curl -s http://127.0.0.1:8200/; echo; sudo -u ubuntu timeout 1200 /opt/janka/venv/bin/python /opt/janka/zapis/sverka_gas.py "$(cat "$(dirname "$0")/SVERKA_G")" 2>&1 | tail -150 || true; fi
 if [ -f "$(dirname "$0")/SVERKA_Z" ]; then echo "== сверка действий: сервер = Apps Script"; sleep 3; sudo -u ubuntu timeout 1200 /opt/janka/venv/bin/python /opt/janka/db/sverka_zapis.py "$(cat "$(dirname "$0")/SVERKA_Z")" 2>&1 | tail -120 || true; fi
 echo "== API"; sleep 2; curl -s http://127.0.0.1:8100/api/zdorove | head -c 400; echo
 if [ -f /srv/janka/sverka.json ]; then echo "== последняя сверка сервер = Google ($(date -r /srv/janka/sverka.json -u +%H:%M) UTC)"; jq -r '"совпало \(.sovpalo), расхождений \(.rashozhdenija)", (.podrobno|to_entries[:30][]|"  \(.key) — \(.value|if type=="array" then join("; ") else . end)")' /srv/janka/sverka.json | cut -c1-300; fi
