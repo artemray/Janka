@@ -20,6 +20,11 @@ http.createServer((rq, rs) => {
   rq.on('data', (c) => { n += c.length; if (n > 2e6) rq.destroy(); else chunks.push(c); });
   rq.on('end', () => {
     let text;
+    if (rq.url.split('?')[0] === '/fs') {   /* письма и воспоминания (вместо Firestore) */
+      try { text = JSON.stringify(G.FS.handle(JSON.parse(Buffer.concat(chunks).toString('utf8') || '{}'))); }
+      catch (e) { text = JSON.stringify({ error: { code: e.code || 'internal', message: String(e.message).slice(0, 200) } }); }
+      rs.writeHead(200, Object.assign({ 'Content-Type': 'application/json; charset=utf-8' }, h)); return rs.end(text);
+    }
     try { text = G.run(Buffer.concat(chunks).toString('utf8')); }
     catch (e) { console.error(e); text = JSON.stringify({ ok: false, err: 'server', msg: String(e.message).slice(0, 300) }); }
     rs.writeHead(200, Object.assign({ 'Content-Type': 'application/json; charset=utf-8' }, h));

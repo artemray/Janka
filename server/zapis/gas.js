@@ -18,6 +18,7 @@ const CFG = {
   repo: process.env.JANKA_REPO || '/srv/janka/repo',
   sa: process.env.JANKA_SA || '/etc/janka/sa.json',
   proba: process.env.JANKA_REZHIM === 'proba',
+  fs: process.env.JANKA_FS === 'baza',   /* письма, воспоминания, dedichy — из своей базы (fs.js), а не из Firestore */
   pravki: '1gdwLJweHuFZLQPu2fTuSMMgudLiKE-3a5DtPTJK-h-g',
   project: 'janka-9fc86',
 };
@@ -315,6 +316,13 @@ function robotToken() {
   return oauth.tok;
 }
 
+/* вход для писем и воспоминаний — тот же токен Firebase; в пробе ещё «proba:<UID>:<ключ>» (подтверждённая почта) */
+const FS = require('./fs')(psql, lit, (t) => {
+  const pm = /^proba:([A-Za-z0-9]{6,40}):(.+)$/.exec(String(t || ''));
+  if (pm) return CFG.proba && PROBA_KEY.length >= 16 && pm[2] === PROBA_KEY ? { user_id: pm[1], sub: pm[1], email_verified: true, name: 'Проба ' + pm[1].slice(0, 6) } : null;
+  return verifyIdToken(t);
+});
+
 /* ---------- CacheService: память процесса ---------- */
 const memCache = new Map();
 const cacheSvc = {
@@ -367,6 +375,11 @@ function services(req) {
     url = String(url); p = p || {};
     const m = SITE.exec(url); if (m) return siteFile(m);
     if (/^https:\/\/identitytoolkit\.googleapis\.com\/v1\/accounts:lookup\?key=/.test(url)) return lookup(req, p.payload);
+    if (CFG.fs && /^https:\/\/firestore\.googleapis\.com\//.test(url)) {   /* Firestore → своя база (те же правила) */
+      const b = /^Bearer (.+)$/.exec((p.headers || {}).Authorization || ''), x = FS.rest(url, p, !!(b && oauth.tok && b[1] === oauth.tok));
+      if (x.code >= 400 && !p.muteHttpExceptions) throw new Error(`Request failed for ${url.split('?')[0]} returned code ${x.code}`);
+      return resp(x.code, x.text);
+    }
     if (CFG.proba && sideEffect(url, p)) { req.log.push('проба: пропущен запрос ' + String(p.method || 'post').toUpperCase() + ' ' + url.split('?')[0]); return resp(200, '{}'); }
     return curl(url, p);
   };
@@ -435,4 +448,4 @@ function runAs(uid, zapros, name, email) {
   finally { POVTOR.delete(n); POVTOR.delete(n + ':name'); POVTOR.delete(n + ':email'); }
 }
 
-module.exports = { run, runAs, CFG, formatDate, verifyIdToken, psql, lit, store, memCache };
+module.exports = { run, runAs, FS, CFG, formatDate, verifyIdToken, psql, lit, store, memCache };

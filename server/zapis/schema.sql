@@ -72,3 +72,37 @@ BEGIN
 END $f$;
 ALTER TABLE pochta_ochered ADD COLUMN IF NOT EXISTS popytok int NOT NULL DEFAULT 0;   -- сколько раз пробовали отправить
 ALTER TABLE pochta_ochered ADD COLUMN IF NOT EXISTS id_servisa text;                   -- номер письма у почтового сервиса (Brevo messageId)
+
+-- Письма, воспоминания, права дедичей — вместо Firestore (fs.js). Ничего не удаляется: изменение — новая версия, удаление — пометка.
+CREATE TABLE IF NOT EXISTS fs_docs (
+  kol      text NOT NULL,                         -- коллекция: letters, stories, dedichy, admins
+  id       text NOT NULL,
+  dannye   jsonb NOT NULL,                        -- поля документа; время — {"__ts": мс}
+  versija  int NOT NULL DEFAULT 1,
+  sozdan   timestamptz NOT NULL DEFAULT now(),
+  izmenen  timestamptz NOT NULL DEFAULT now(),
+  kto      text,                                  -- UID того, кто записал последним (или «перенос», «apps-script»)
+  udalen   timestamptz,
+  PRIMARY KEY (kol, id)
+);
+CREATE INDEX IF NOT EXISTS fs_docs_dannye ON fs_docs USING gin (dannye jsonb_path_ops);
+CREATE TABLE IF NOT EXISTS fs_versii (
+  kol text NOT NULL, id text NOT NULL, versija int NOT NULL, dannye jsonb NOT NULL, kto text, udalen timestamptz,
+  zameneno timestamptz NOT NULL DEFAULT now(), PRIMARY KEY (kol, id, versija)
+);
+CREATE OR REPLACE FUNCTION fs_zapisat(k text, i text, d jsonb, w text) RETURNS void LANGUAGE plpgsql AS $f$
+BEGIN
+  PERFORM pg_advisory_xact_lock(770432);
+  INSERT INTO fs_versii (kol, id, versija, dannye, kto, udalen) SELECT kol, id, versija, dannye, kto, udalen FROM fs_docs WHERE kol = k AND id = i
+    ON CONFLICT DO NOTHING;
+  INSERT INTO fs_docs (kol, id, dannye, kto) VALUES (k, i, d, w)
+    ON CONFLICT (kol, id) DO UPDATE SET dannye = EXCLUDED.dannye, versija = fs_docs.versija + 1, izmenen = now(), kto = EXCLUDED.kto, udalen = NULL
+    WHERE fs_docs.dannye IS DISTINCT FROM EXCLUDED.dannye OR fs_docs.udalen IS NOT NULL;
+END $f$;
+CREATE OR REPLACE FUNCTION fs_udalit(k text, i text, w text) RETURNS void LANGUAGE plpgsql AS $f$
+BEGIN
+  PERFORM pg_advisory_xact_lock(770432);
+  INSERT INTO fs_versii (kol, id, versija, dannye, kto, udalen) SELECT kol, id, versija, dannye, kto, udalen FROM fs_docs WHERE kol = k AND id = i AND udalen IS NULL
+    ON CONFLICT DO NOTHING;
+  UPDATE fs_docs SET udalen = now(), versija = versija + 1, kto = w WHERE kol = k AND id = i AND udalen IS NULL;
+END $f$;

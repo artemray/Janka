@@ -173,6 +173,27 @@ r = call(GK, 'verifyEmail', email='net-takogo-proba@proba.invalid'); check('veri
 r = call(GK, 'dedichy'); check('dedichy: список прав для Firestore (запись в пробе пропущена)', r, r.get('ok') or r.get('err') == 'firestore', r.get('err', f"изменений {r.get('changed')}"))
 r = call(A, 'mem', id='nevernyjId123', act='ok'); check('mem: чужое/несуществующее воспоминание', r, r.get('err') in ('story', 'forbidden'), r.get('err', ''))
 
+# ---------- 7б. письма и воспоминания (вместо Firestore: те же правила) ----------
+def fs(who, **kw):
+    p = dict(kw); p['token'] = f"proba:{who}:{KEY}" if who else ''
+    rq = urllib.request.Request(NODE + 'fs', data=json.dumps(p).encode(), headers={'Content-Type': 'text/plain;charset=utf-8'})
+    return json.loads(urllib.request.urlopen(rq, timeout=60).read())
+ST = {'__fs': 'serverTimestamp'}
+r = fs(A, op='add', col='letters', data={'fromUid': A, 'fromName': 'Проба', 'toUid': B, 'toName': 'Проба', 'subject': 'проба', 'text': 'Добрый день!', 'target': '', 'createdAt': ST, 'read': False})
+lid = r.get('id'); check('письмо: отправить', r, lid)
+r = fs(B, op='query', col='letters', where=[['toUid', '==', B]]); check('письмо: входящие получателя', r, any(x['id'] == lid for x in r.get('docs', [])))
+r = fs(D, op='query', col='letters', where=[['toUid', '==', B]]); check('письмо: чужой не видит', r, not r.get('docs'))
+r = fs(B, op='update', col='letters', id=lid, data={'read': True}); check('письмо: прочитано', r, r.get('id') == lid)
+r = fs(D, op='delete', col='letters', id=lid); check('письмо: чужой не удалит', r, (r.get('error') or {}).get('code') == 'permission-denied')
+r = fs(A, op='update', col='letters', id=lid, data={'trashF': int(time.time() * 1000)}); check('письмо: в корзину отправителя', r, r.get('id') == lid)
+r = fs(B, op='add', col='stories', data={'target': V3, 'targetName': 'Проба', 'title': 'Проба', 'text': 'Воспоминание для проверки сервера, двадцать знаков.', 'authorUid': B, 'authorName': 'Проба', 'status': 'published', 'createdAt': ST, 'lang': 'ru'})
+sid = r.get('id'); check('воспоминание: опубликовать', r, sid)
+r = fs(None, op='query', col='stories', where=[['target', 'in', [V3]], ['status', 'in', ['published', 'verified']]]); check('воспоминание: видно всем', r, any(x['id'] == sid for x in r.get('docs', [])))
+r = call(GK, 'dedichy'); check('dedichy → своя база (права дедичей)', r, r.get('ok'), f"изменений {r.get('changed')}")
+r = fs(A, op='update', col='stories', id=sid, data={'status': 'verified', 'reviewedAt': ST, 'reviewedBy': A}); check('воспоминание: дедич подтверждает', r, r.get('id') == sid)
+r = fs(D, op='update', col='stories', id=sid, data={'status': 'rejected'}); check('воспоминание: чужой не подтвердит', r, (r.get('error') or {}).get('code') == 'permission-denied')
+r = call(A, 'mem', id=sid, act='ok'); check('mem: разбор воспоминания засчитан', r, r.get('ok') and r.get('counted'))
+
 # ---------- 8. чтение после записи ----------
 for a in ('admin',): r = call(GK, a); check('admin после записи', r, r.get('ok') and any(p['uid'] == A for p in r.get('people', [])))
 r = call(None, 'owners'); check('owners после записи', r, r.get('owners', {}).get(V3) == A and r.get('owners', {}).get(P) in (B, r.get('owners', {}).get(P)))

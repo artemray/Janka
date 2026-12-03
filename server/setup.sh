@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Настройка сервера «Янка» (Oracle Cloud, Ubuntu 24.04 ARM). Запускается задачей GitHub
 # .github/workflows/server.yml при каждом изменении папки server/. Можно запускать повторно.
-# Перезапуск: 03.12.2026 18:35 — повтор запросов по журналу.
+# Перезапуск: 03.12.2026 18:50 — письма и воспоминания в базе (fs), перенос из Firestore, проба.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 echo "== $(date -u) · $(hostname) · $(uname -m)"
@@ -134,7 +134,7 @@ if [ "$REZHIM" = proba ]; then
   ZDB="${LIVE%/janka}/janka_proba"
   psql "$ZDB" -q -v ON_ERROR_STOP=1 -f /opt/janka/zapis/schema.sql   # новые колонки журнала — и в пробе
 else ZDB="$LIVE"; fi
-printf 'TZ=Europe/Amsterdam\nJANKA_SHEET_TZ=America/Los_Angeles\nJANKA_REZHIM=%s\nDATABASE_URL=%s\n' "$REZHIM" "$ZDB" | sudo tee /etc/janka/zapis.env >/dev/null
+printf 'TZ=Europe/Amsterdam\nJANKA_SHEET_TZ=America/Los_Angeles\nJANKA_FS=baza\nJANKA_REZHIM=%s\nDATABASE_URL=%s\n' "$REZHIM" "$ZDB" | sudo tee /etc/janka/zapis.env >/dev/null
 sudo chown root:ubuntu /etc/janka/zapis.env && sudo chmod 640 /etc/janka/zapis.env
 sudo tee /etc/systemd/system/janka-zapis.service >/dev/null <<'U'
 [Unit]
@@ -188,6 +188,7 @@ if [ -f "$(dirname "$0")/POVTOR" ]; then echo "== повтор запросов:
   sudo -u ubuntu env $(sudo cat /etc/janka/zapis.env | xargs) node /opt/janka/zapis/povtor.js $(cat "$(dirname "$0")/POVTOR") 2>&1 | tail -40; sudo systemctl start janka-zapis; fi
 echo "== почта"; sudo -u ubuntu python3 /opt/janka/zapis/pochta.py proverka
 if [ -f "$(dirname "$0")/POCHTA_TEST" ]; then sudo -u ubuntu python3 /opt/janka/zapis/pochta.py test; sleep 2; psql "$LIVE" -XAtc "select 'пробное письмо: ' || coalesce('отправлено, Brevo ' || id_servisa, 'не ушло: ' || oshibka) from pochta_ochered where tema like 'Проверка почты сервера%' order by id desc limit 1" | sed -E 's/[^ "@<]+@[^ "@>]+\.[A-Za-z]{2,}/•@•/g'; fi
+if [ -f "$(dirname "$0")/FS_IMPORT" ]; then echo "== письма и воспоминания: Firestore → база"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/zapis/fs_import.py $(cat "$(dirname "$0")/FS_IMPORT") 2>&1 | tail -5; fi
 if [ -f "$(dirname "$0")/PROBA_Z" ]; then echo "== проба всех действий записи (база-копия janka_proba)"; sudo -u ubuntu timeout 1200 /opt/janka/venv/bin/python /opt/janka/zapis/proba_zapisi.py 2>&1 | sed -E 's/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -80 || true; fi
 if [ -f "$(dirname "$0")/OTLADKA" ]; then echo "== отладка сверки"; sudo -u ubuntu timeout 600 /opt/janka/venv/bin/python /opt/janka/zapis/otladka.py $(cat "$(dirname "$0")/OTLADKA") 2>&1 | sed -E 's/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -120 || true; fi
 if [ -f /srv/janka/sverka-gas.log ] && [ ! -f "$(dirname "$0")/SVERKA_G" ]; then echo "== прошлая сверка записи ($(date -r /srv/janka/sverka-gas.log -u +%H:%M) UTC)"; tail -80 /srv/janka/sverka-gas.log; fi
