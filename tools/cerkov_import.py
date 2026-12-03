@@ -89,7 +89,9 @@ def main():
     sheets = [wb[a.list]] if a.list else [ws for ws in wb.worksheets if ws.max_row > 1]
     def razdel_of(ws):
         if a.vid == 'obyski': return 'obyski'
-        if a.vid == 'prihozhane': return 'prihozhane'
+        if a.vid == 'prihozhane':   # в файле в формате сайта есть и «Как пользоваться», «Места», «Находки»… — берём только лист прихожан
+            if len(sheets) == 1 or any(w in ws.title.lower() for w in RAZDEL['prihozhane'][4]): return 'prihozhane'
+            return None
         if a.razdel: return a.razdel
         n = ws.title.lower()
         for k in ('kreshchenija', 'braki', 'pogrebenija'):

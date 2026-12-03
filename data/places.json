@@ -701,7 +701,16 @@
   "icon": "img/kojdanava-kasciol-icon.webp",
   "page": true,
   "alt": "Койданово Койданава Kojdanów Kojdanava Дзержинск Дзяржынск костёл касцёл kościół Анна святой Анны",
-  "selective": true
+  "selective": true,
+  "lists": [
+   "1891"
+  ],
+  "listStats": {
+   "year": "1891",
+   "people": 13716,
+   "hh": 2842,
+   "places": 323
+  }
  },
  {
   "id": "minsk-katedra",

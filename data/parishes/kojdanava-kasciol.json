@@ -346,6 +346,12 @@
    "years": "1901",
    "records": "крещения 17, погребения 10",
    "link": ""
+  },
+  {
+   "code": "(шифр не установлен)",
+   "years": "1891",
+   "records": "прихожане 13716",
+   "link": "https://www.facebook.com/p/%D0%A0%D0%B0%D0%BA%D0%B0%D1%9E-%D0%90%D0%A0%D0%A5%D0%86%D0%8E-61553970699306/"
   }
  ],
  "alt": "Койданово Койданава Kojdanów Kojdanava Дзержинск Дзяржынск костёл касцёл kościół Анна святой Анны",
@@ -368,6 +374,37 @@
     "be": "выпіскі: шлюбы 1851–1890, памерлыя 1891–1915",
     "en": "extracts: marriages 1851–1890, deaths 1891–1915"
    }
+  },
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1891",
+    "be": "спіс парафіян 1891",
+    "en": "list of parishioners, 1891"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Богдан Заботкин",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1891",
+    "be": "спіс парафіян 1891",
+    "en": "list of parishioners, 1891"
+   },
+   "uid": "Bt3X8NR5oGgTxLIqs6pJihNabBU2"
+  }
+ ],
+ "lists": [
+  {
+   "year": "1891",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/kojdanava-kasciol/prihozhane-1891.csv",
+   "placesCsv": "data/parishes/kojdanava-kasciol/mesta-1891.csv"
   }
  ]
 }
