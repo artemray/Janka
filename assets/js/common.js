@@ -124,7 +124,7 @@ function esc(v) {
 
 function renderHeader(active) {
   const el = document.getElementById('site-head');
-  const nav = [['index.html', 'map', 'map'], ['poisk.html', 'search', 'search'], ['pochta.html', 'mail', 'mail'], ['pravila.html', 'rules', 'rules']];
+  const nav = [['index.html', 'map', 'map'], ['pochta.html', 'mail', 'mail'], ['pravila.html', 'rules', 'rules']];   /* «Поиск по записям» из шапки убран (решение автора 03.12.2026): поиск — строкой на главной */
   el.innerHTML = `
     <a class="brand" href="index.html"><b>Янка <span>|</span> Janka</b><small>${esc(t('slogan'))}</small></a>
     <div class="head-right">

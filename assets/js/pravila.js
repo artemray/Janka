@@ -264,6 +264,22 @@
     document.querySelectorAll('.r-more.open').forEach((m) => { if (!b || m !== b.parentNode) { m.classList.remove('open'); m.firstElementChild.setAttribute('aria-expanded', 'false'); } });
     if (b) { const on = b.parentNode.classList.toggle('open'); b.setAttribute('aria-expanded', on ? 'true' : 'false'); }
   });
+  /* титулы в «Первых в Державе» — не больше двух строк (решение автора 03.12.2026): лишнее с конца убирается, в конце «и др.» */
+  function fitTitles(box) {
+    const etc = L3(' и др.', ' і інш.', ' etc.');
+    box.querySelectorAll('.r-top-it span[data-full]').forEach((el) => {
+      el.textContent = el.dataset.full;
+      const lh = parseFloat(getComputedStyle(el).lineHeight) || 13, max = lh * 2 + 2;
+      if (el.scrollHeight <= max) return;
+      let toks = el.dataset.full.split(/(?=, |; )/);
+      while (toks.length > 1 && el.scrollHeight > max) {
+        toks = toks.slice(0, -1);
+        const last = toks.length - 1;
+        toks[last] = toks[last].replace(/ (и ещё|і яшчэ|and) \d+( more)?$/, '');
+        el.textContent = toks.join('') + etc;
+      }
+    });
+  }
   async function loadRating() {
     const box = document.getElementById('r-top'); if (!box) return;
     try {
@@ -277,7 +293,8 @@
       if (!got.length) throw 0;
       const nm = await landNames(got.flatMap(([k]) => r[k].lands || []));
       box.querySelector('.r-top-list').innerHTML = got.map(([k, title]) => { const P = r[k], sx = P.sex === 'f' ? 'f' : 'm';
-        return `<div class="r-top-it"><img src="img/ava/${AV[P.rank] || 'k'}-${sx}1.webp" alt="" width="52" height="52" loading="lazy"><div><small>${esc(typeof title === 'function' ? title(P.sex === 'f') : title)}</small><b>${esc(P.name)}</b>${P.tag ? ` <small class="p-tag">@${esc(P.tag)}</small>` : ''}<span>${esc(status(P, nm))}</span></div></div>`; }).join('');
+        return `<div class="r-top-it"><img src="img/ava/${AV[P.rank] || 'k'}-${sx}1.webp" alt="" width="52" height="52" loading="lazy"><div><small>${esc(typeof title === 'function' ? title(P.sex === 'f') : title)}</small><b>${esc(P.name)}</b>${P.tag ? ` <small class="p-tag">@${esc(P.tag)}</small>` : ''}<span data-full="${esc(status(P, nm))}">${esc(status(P, nm))}</span></div></div>`; }).join('');
+      fitTitles(box); if (!window.__rTopRz) { window.__rTopRz = 1; let t; window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => fitTitles(box), 150); }); }
     } catch (e) { box.hidden = true; }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadRating); else setTimeout(loadRating, 0);

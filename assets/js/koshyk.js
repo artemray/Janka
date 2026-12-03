@@ -439,7 +439,7 @@ function draw(box, m) {
       ${(m.lands || []).some((x) => 'vo'.includes(x[0])) ? `<dt>${esc(sexOf(ctx.auth.currentUser) === 'f' ? L3('Дедичка в', 'Дзедзічка ў', 'Dziedziczka of') : S.landsT)}</dt><dd>${m.lands.filter((x) => 'vo'.includes(x[0])).map(itemLink).join(', ')}</dd>` : ''}
       <dt>${esc(S.access)}</dt><dd>${esc(m.all ? S.allTill(fmtD(m.all)) : OPEN() ? S.allOpen : S.allNo)}${m.items.length ? `<br>${esc(S.items)} ${m.items.map(itemLink).join(', ')}` : ''}</dd>
       <dt>${esc(S.editsT)}</dt><dd class="nowrap">${esc(S.edits(m.edits))}</dd>
-      ${(m.claims || []).length ? `<dt>${esc(L3('Заявки', 'Заяўкі', 'Claims'))}</dt><dd>${m.claims.map((c) => `<span class="claim-st">${itemLink(c.target)} — ${esc(c.status === 'принята' ? L3('принята', 'прынята', 'granted') : c.status === 'отклонена' ? L3('отклонена', 'адхілена', 'declined') : L3('на рассмотрении', 'на разглядзе', 'under review'))}${c.note ? ` <span class="mem-none">(${esc(c.note)})</span>` : ''}</span>`).join('<br>')}</dd>` : ''}
+      <!-- «Заявки» в «Имуществе» не показываем (решение автора 03.12.2026) -->
       ${m.reviewed || (m.lands && m.lands.length) ? `<dt>${esc(L3('Разобрано', 'Разабрана', 'Reviewed'))}</dt><dd><a href="admin.html#razbor">${m.reviewed | 0}</a></dd>` : ''}
       <dt>${esc(S.bal)}</dt><dd><span class="tip tip-pre wal-bal" tabindex="0" data-tip="${esc(S.earnT + ':\n' + S.earnList(p, m).map((x) => '• ' + x).join('\n') + '\n\n' + S.rate)}">${money(m.balance)}</span></dd>
     </dl>
