@@ -2869,18 +2869,19 @@
    "en": "Hieršony"
   },
   "church": {
-   "ru": "Гершоновичская церковь",
-   "be": "Гершонавіцкая царква",
-   "en": "Church of Hieršony"
+   "ru": "Церковь Рождества Пресвятой Богородицы",
+   "be": "Царква Нараджэння Найсвяцейшай Багародзіцы",
+   "en": "Church of the Nativity of the Mother of God"
   },
   "rite": "east",
   "lat": 52.050167,
   "lng": 23.704031,
   "coverage": 1,
-  "years": "1894–1913",
+  "years": "1894–1938",
   "stats": {
-   "b": 42,
-   "m": 3
+   "b": 45,
+   "m": 3,
+   "d": 6
   },
   "icon": "img/hiersony-icon.webp",
   "page": true,
