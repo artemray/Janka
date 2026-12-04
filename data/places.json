@@ -2693,5 +2693,37 @@
    "hh": 1099,
    "places": 177
   }
+ },
+ {
+  "id": "zuprany-kasciol",
+  "name": {
+   "ru": "Жупраны",
+   "be": "Жупраны",
+   "en": "Župrany"
+  },
+  "church": {
+   "ru": "Костёл Святых Петра и Павла",
+   "be": "Касцёл Святых Пятра і Паўла",
+   "en": "Church of Saints Peter and Paul"
+  },
+  "rite": "latin",
+  "lat": 54.471136,
+  "lng": 26.085819,
+  "coverage": 1,
+  "years": "1908",
+  "stats": null,
+  "icon": null,
+  "page": true,
+  "alt": "Жупраны Жупраны Župrany Zhuprany Żuprany костёл касцёл kościół прихожане Жупранский костёл Петра и Павла Богушевич",
+  "selective": true,
+  "lists": [
+   "1908"
+  ],
+  "listStats": {
+   "year": "1908",
+   "people": 6032,
+   "hh": 1012,
+   "places": 97
+  }
  }
 ]

@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:zuprany-kasciol",
+  "title": {
+   "ru": "Жупраны — список прихожан 1908",
+   "be": "Жупраны — спіс парафіян 1908",
+   "en": "Župrany — list of parishioners, 1908"
+  },
+  "code": {
+   "ru": "LVIA, ф. 604, оп. 1, д. 8479 · 6 032 записи",
+   "be": "LVIA, ф. 604, оп. 1, д. 8479 · 6 032 запісы",
+   "en": "LVIA, ф. 604, оп. 1, д. 8479 · 6 032 entries"
+  },
+  "href": "prihod.html?p=zuprany-kasciol",
+  "date": "2026-12-04T01:44:06+01:00",
+  "n": 6032
+ },
+ {
   "key": "p:kreva-kasciol",
   "title": {
    "ru": "Крево — список прихожан 1909",
