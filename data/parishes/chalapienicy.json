@@ -1,0 +1,66 @@
+{
+ "id": "chalapienicy",
+ "name": {
+  "ru": "Холопеничи",
+  "be": "Халапенічы",
+  "en": "Chałapieničy"
+ },
+ "church": {
+  "ru": "Холопеничская церковь · Борисовский уезд",
+  "be": "Халапеніцкая царква · Барысаўскі павет",
+  "en": "Church of Chałapieničy · Barysaŭ district"
+ },
+ "rite": "east",
+ "panorama": "img/chalapienicy-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь в местечке Холопеничи Борисовского уезда (ныне Крупский район). В индексе — метрическая книга крещений 1776–1801 годов (НИАБ, ф. 136, оп. 13, д. 846, 144 листа): 1894 записи. В книгу вписаны и выписки из прежних записей и других приходов, поэтому встречаются даты вне 1776–1801 годов. Индекс составлен с помощью ИИ по сканам FamilySearch (плёнка 007766982, кадры 80–229); лист каждой записи ведёт на её кадр.",
+  "be": "Уніяцкая царква ў мястэчку Халапенічы Барысаўскага павета (цяпер Крупскі раён). У індэксе — метрычная кніга хрышчэнняў 1776–1801 гадоў (НГАБ, ф. 136, воп. 13, спр. 846, 144 аркушы): 1894 запісы. У кнігу ўпісаны і выпіскі з ранейшых запісаў і іншых парафій, таму сустракаюцца даты па-за 1776–1801 гадамі. Індэкс складзены з дапамогай ШІ па сканах FamilySearch (плёнка 007766982, кадры 80–229); аркуш кожнага запісу вядзе на яго кадр.",
+  "en": "The Uniate church in the town of Chałapieničy, Barysaŭ district (now Krupki district). The index covers the baptismal register of 1776–1801 (NHAB, f. 136, inv. 13, file 846, 144 leaves): 1,894 entries. The book also contains copies of earlier entries and of entries from other parishes, so some dates fall outside 1776–1801. The index was made with AI from FamilySearch scans (film 007766982, frames 80–229); the leaf of each entry links to its frame."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/chalapienicy/kreshchenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/chalapienicy-1776-1801-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/chalapienicy-1776-1801.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/chalapienicy/kreshchenija.csv"
+  }
+ ],
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 846",
+   "years": "1776–1801",
+   "records": "крещения 1894",
+   "link": "https://www.familysearch.org/search/film/007766982"
+  }
+ ],
+ "alt": "Холопеничи Халапенічы Chałapieničy Chalopienicze Холопеничская Борисовский Крупский",
+ "senders": [
+  {
+   "name": "Константин",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1776–1801",
+    "be": "метрычныя кнігі 1776–1801",
+    "en": "metric books, 1776–1801"
+   },
+   "uid": "Onaqnbx8lOUVSr4clr9YkeeGGXG3"
+  }
+ ],
+ "chartNote": {
+  "ru": "записи 1772, 1775, 1804 и 1806 годов — выписки, вписанные в книгу",
+  "be": "запісы 1772, 1775, 1804 і 1806 гадоў — выпіскі, упісаныя ў кнігу",
+  "en": "entries of 1772, 1775, 1804 and 1806 are copies entered into the book"
+ }
+}

@@ -3391,5 +3391,29 @@
    "hh": 1136,
    "places": 119
   }
+ },
+ {
+  "id": "chalapienicy",
+  "name": {
+   "ru": "Холопеничи",
+   "be": "Халапенічы",
+   "en": "Chałapieničy"
+  },
+  "church": {
+   "ru": "Холопеничская церковь, униатская",
+   "be": "Халапеніцкая царква, уніяцкая",
+   "en": "Church of Chałapieničy, Uniate"
+  },
+  "rite": "east",
+  "lat": 54.5173,
+  "lng": 28.9593,
+  "coverage": 1,
+  "years": "1776–1801",
+  "stats": {
+   "b": 1894
+  },
+  "icon": "img/chalapienicy-icon.webp",
+  "page": true,
+  "alt": "Холопеничи Халапенічы Chałapieničy Chalopienicze Холопеничская Борисовский Крупский"
  }
 ]
