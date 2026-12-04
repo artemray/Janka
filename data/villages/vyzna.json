@@ -1,0 +1,144 @@
+{
+ "id": "vyzna",
+ "name": {
+  "ru": "Вызна",
+  "be": "Вызна",
+  "en": "Vyzna"
+ },
+ "kind": {
+  "ru": "местечко",
+  "be": "мястэчка",
+  "en": "small town"
+ },
+ "parish": null,
+ "alt": "Вызна Vyzna Wyszna Wyżna",
+ "region": {
+  "ru": "Вызнянская волость, Слуцкий уезд",
+  "be": "Вызненская воласць, Слуцкі павет",
+  "en": "Vyznienskaja volost, Słucki district"
+ },
+ "nameNow": {
+  "ru": "Красная Слобода",
+  "be": "Чырвоная Слабада",
+  "en": "Čyrvonaja Słabada"
+ },
+ "docs": [
+  {
+   "key": "slk-inv-1765",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Инвентарь города Слуцка",
+    "be": "Інвентар горада Слуцка",
+    "en": "Inventory of the town of Sluck"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "1765 · Слуцкое княжество",
+    "be": "1765 · Слуцкае княства",
+    "en": "1765 · Duchy of Sluck"
+   },
+   "description": {
+    "ru": "Инвентарь города Слуцка — столицы Слуцкого княжества Радзивиллов — составлен 1 мая 1765 года комиссарами Конфедерации ВКЛ Марцином Яном Непомуценом Олизаровичем и Людвиком Станиславом Сурыном для опекунов имений (епископа Игнатия Масальского, гетмана Михаила Масальского, канцлера Михаила Чарторыйского, подканцлера Антония Пшездецкого, Юзефа Радзивилла); подписан 5 июня 1765 года. В нём: дома города по кварталам рынка и улицам — хозяева, христианские и еврейские дымы, прэнты плаца, коморники, ремесло («кондиция»), сыновья; предместья Остров и Тройчаны, городские морги и сенокосы; описания Старого и Нового замков, арсенала, театра (комедиантгауза), аптеки, казарм и Персидской фабрики поясов с жалованьем работников; стации с волостей Слуцкого и Копыльского княжеств; поимённые списки выбранцов 14 деревень, приписанных к Слуцкой крепости; опись Урецкой зеркальной фабрики со штатом работников; акциза, аренды и контракты с арендаторами. Записи — как в документе, по-польски; «(?)» — неуверенное чтение. Числа граф двора (дым, прэнты, ремесло, сыновья, зятья, братья, жалованье) — во всплывающей подсказке «Хозяйство». Деревни выбранцов сопоставлены по сводке документа; Подлечье, Граево и Быково прочитаны неуверенно и точек на карте не имеют. Индекс составлен с помощью ИИ.",
+    "be": "Інвентар горада Слуцка — сталіцы Слуцкага княства Радзівілаў — складзены 1 мая 1765 года камісарамі Канфедэрацыі ВКЛ Марцінам Янам Непамуцэнам Алізаровічам і Людвікам Станіславам Сурынам для апекуноў маёнткаў (біскупа Ігнацыя Масальскага, гетмана Міхала Масальскага, канцлера Міхала Чартарыйскага, падканцлера Антонія Пшэздзецкага, Юзафа Радзівіла); падпісаны 5 чэрвеня 1765 года. У ім: дамы горада па кварталах рынку і вуліцах — гаспадары, хрысціянскія і габрэйскія дымы, прэнты пляца, каморнікі, рамяство («кандыцыя»), сыны; прадмесці Востраў і Тройчаны, гарадскія маргі і сенажаці; апісанні Старога і Новага замкаў, арсенала, тэатра (камедыянтгаўза), аптэкі, казармаў і Персідскай фабрыкі паясоў з жалаваннем працаўнікоў; стацыі з воласцей Слуцкага і Капыльскага княстваў; паіменныя спісы выбранцаў 14 вёсак, прыпісаных да Слуцкай крэпасці; вопіс Урэцкай люстэркавай фабрыкі са штатам працаўнікоў; акцыза, арэнды і кантракты з арандатарамі. Запісы — як у дакуменце, па-польску; «(?)» — няпэўнае чытанне. Лічбы граф двара (дым, прэнты, рамяство, сыны, зяці, браты, жалаванне) — ва ўсплывальнай падказцы «Гаспадарка». Вёскі выбранцаў супастаўлены паводле зводкі дакумента; Падлечча, Граева і Быкава прачытаныя няпэўна і пунктаў на карце не маюць. Індэкс складзены з дапамогай ШІ.",
+    "en": "Inventory of the town of Sluck, capital of the Radziwiłł Duchy of Sluck, drawn up on 1 May 1765 by the commissioners of the Confederation of the Grand Duchy of Lithuania, Marcin Jan Nepomucen Olizarowicz and Ludwik Stanisław Suryn, for the guardians of the estates (Bishop Ignacy Massalski, Hetman Michał Massalski, Chancellor Michał Czartoryski, Vice-Chancellor Antoni Przezdziecki, Józef Radziwiłł); signed on 5 June 1765. It contains the town's houses by market quarters and streets — owners, Christian and Jewish hearths, plot sizes in pręty, lodgers, trade (“kondycja”), sons; the suburbs of Ostrow and Trojczany, town fields and meadows; descriptions of the Old and New Castles, the arsenal, the theatre (Komedianthaus), the pharmacy, barracks and the Persian sash manufactory with its workers' pay; grain dues from the districts of the Duchies of Sluck and Kopyl; name lists of the wybrańcy of 14 villages attached to the Sluck fortress; an inventory of the Urečča mirror manufactory with its staff; excise, leases and contracts with leaseholders. Entries keep the Polish of the document; “(?)” marks an uncertain reading. The household figures (hearth, plot, trade, sons, sons-in-law, brothers, pay) are shown in the “Household” tooltip. The wybrańcy villages are matched by the document's own summary; Padlečča, Hrajeva and Bykava are uncertain readings and have no map point. The index was made with AI."
+   },
+   "csv": {
+    "zhiteli": "data/docs/slk-inv/zhiteli.csv",
+    "itogi": "data/docs/slk-inv/itogi.csv",
+    "familii": "data/docs/slk-inv/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 3839 a (1/354/0/25/3839 a)",
+     "doc": "Inwentarz Miasta Słucka do Księstwa Słuckiego należącego, 1765",
+     "years": "1765",
+     "leaves": "с. 3–241",
+     "records": "жители 2265",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Jan Kabay",
+     "sex": "m",
+     "what": {
+      "ru": "инвентарь 1765",
+      "be": "інвентар 1765",
+      "en": "inventory, 1765"
+     },
+     "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/slk-inv-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/slk-inv.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/slk-inv/zhiteli.csv"
+    }
+   ],
+   "kindWord": {
+    "ru": "инвентарь",
+    "be": "інвентар",
+    "en": "inventory"
+   },
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "tabShort": {
+    "ru": "инв.",
+    "be": "інв.",
+    "en": "inv."
+   },
+   "year": "1765",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Вызна"
+    ],
+    "main": [
+     "Вызна"
+    ],
+    "year": "1765"
+   },
+   "findKeys": null,
+   "siblings": [
+    "sluck",
+    "branavicy",
+    "lucniki",
+    "varkavicy",
+    "sierahi",
+    "vasilinki-sluck",
+    "padlecca",
+    "aharodniki-sluck",
+    "hrajeva",
+    "pracavicy",
+    "isierna",
+    "bykava",
+    "astrouki-sluck",
+    "kryvicy-sluck",
+    "vyzna",
+    "urecca"
+   ],
+   "srcYear": "1765",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ]
+}

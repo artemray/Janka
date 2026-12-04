@@ -148,6 +148,164 @@
      }
     }
    ]
+  },
+  {
+   "key": "slk-inv-1765",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Инвентарь города Слуцка",
+    "be": "Інвентар горада Слуцка",
+    "en": "Inventory of the town of Sluck"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "1765 · Слуцкое княжество",
+    "be": "1765 · Слуцкае княства",
+    "en": "1765 · Duchy of Sluck"
+   },
+   "description": {
+    "ru": "Инвентарь города Слуцка — столицы Слуцкого княжества Радзивиллов — составлен 1 мая 1765 года комиссарами Конфедерации ВКЛ Марцином Яном Непомуценом Олизаровичем и Людвиком Станиславом Сурыном для опекунов имений (епископа Игнатия Масальского, гетмана Михаила Масальского, канцлера Михаила Чарторыйского, подканцлера Антония Пшездецкого, Юзефа Радзивилла); подписан 5 июня 1765 года. В нём: дома города по кварталам рынка и улицам — хозяева, христианские и еврейские дымы, прэнты плаца, коморники, ремесло («кондиция»), сыновья; предместья Остров и Тройчаны, городские морги и сенокосы; описания Старого и Нового замков, арсенала, театра (комедиантгауза), аптеки, казарм и Персидской фабрики поясов с жалованьем работников; стации с волостей Слуцкого и Копыльского княжеств; поимённые списки выбранцов 14 деревень, приписанных к Слуцкой крепости; опись Урецкой зеркальной фабрики со штатом работников; акциза, аренды и контракты с арендаторами. Записи — как в документе, по-польски; «(?)» — неуверенное чтение. Числа граф двора (дым, прэнты, ремесло, сыновья, зятья, братья, жалованье) — во всплывающей подсказке «Хозяйство». Деревни выбранцов сопоставлены по сводке документа; Подлечье, Граево и Быково прочитаны неуверенно и точек на карте не имеют. Индекс составлен с помощью ИИ.",
+    "be": "Інвентар горада Слуцка — сталіцы Слуцкага княства Радзівілаў — складзены 1 мая 1765 года камісарамі Канфедэрацыі ВКЛ Марцінам Янам Непамуцэнам Алізаровічам і Людвікам Станіславам Сурынам для апекуноў маёнткаў (біскупа Ігнацыя Масальскага, гетмана Міхала Масальскага, канцлера Міхала Чартарыйскага, падканцлера Антонія Пшэздзецкага, Юзафа Радзівіла); падпісаны 5 чэрвеня 1765 года. У ім: дамы горада па кварталах рынку і вуліцах — гаспадары, хрысціянскія і габрэйскія дымы, прэнты пляца, каморнікі, рамяство («кандыцыя»), сыны; прадмесці Востраў і Тройчаны, гарадскія маргі і сенажаці; апісанні Старога і Новага замкаў, арсенала, тэатра (камедыянтгаўза), аптэкі, казармаў і Персідскай фабрыкі паясоў з жалаваннем працаўнікоў; стацыі з воласцей Слуцкага і Капыльскага княстваў; паіменныя спісы выбранцаў 14 вёсак, прыпісаных да Слуцкай крэпасці; вопіс Урэцкай люстэркавай фабрыкі са штатам працаўнікоў; акцыза, арэнды і кантракты з арандатарамі. Запісы — як у дакуменце, па-польску; «(?)» — няпэўнае чытанне. Лічбы граф двара (дым, прэнты, рамяство, сыны, зяці, браты, жалаванне) — ва ўсплывальнай падказцы «Гаспадарка». Вёскі выбранцаў супастаўлены паводле зводкі дакумента; Падлечча, Граева і Быкава прачытаныя няпэўна і пунктаў на карце не маюць. Індэкс складзены з дапамогай ШІ.",
+    "en": "Inventory of the town of Sluck, capital of the Radziwiłł Duchy of Sluck, drawn up on 1 May 1765 by the commissioners of the Confederation of the Grand Duchy of Lithuania, Marcin Jan Nepomucen Olizarowicz and Ludwik Stanisław Suryn, for the guardians of the estates (Bishop Ignacy Massalski, Hetman Michał Massalski, Chancellor Michał Czartoryski, Vice-Chancellor Antoni Przezdziecki, Józef Radziwiłł); signed on 5 June 1765. It contains the town's houses by market quarters and streets — owners, Christian and Jewish hearths, plot sizes in pręty, lodgers, trade (“kondycja”), sons; the suburbs of Ostrow and Trojczany, town fields and meadows; descriptions of the Old and New Castles, the arsenal, the theatre (Komedianthaus), the pharmacy, barracks and the Persian sash manufactory with its workers' pay; grain dues from the districts of the Duchies of Sluck and Kopyl; name lists of the wybrańcy of 14 villages attached to the Sluck fortress; an inventory of the Urečča mirror manufactory with its staff; excise, leases and contracts with leaseholders. Entries keep the Polish of the document; “(?)” marks an uncertain reading. The household figures (hearth, plot, trade, sons, sons-in-law, brothers, pay) are shown in the “Household” tooltip. The wybrańcy villages are matched by the document's own summary; Padlečča, Hrajeva and Bykava are uncertain readings and have no map point. The index was made with AI."
+   },
+   "csv": {
+    "zhiteli": "data/docs/slk-inv/zhiteli.csv",
+    "itogi": "data/docs/slk-inv/itogi.csv",
+    "familii": "data/docs/slk-inv/familii.csv"
+   },
+   "finds": [
+    {
+     "kind": "record",
+     "date": "01.05.1765",
+     "source": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 3839 a, с. 153–176",
+     "tag": {
+      "ru": "Зеркальная фабрика",
+      "be": "Люстэркавая фабрыка",
+      "en": "The mirror manufactory"
+     },
+     "text": {
+      "ru": "В Уречье описана зеркальная фабрика Радзивиллов: гуты, шлифовальня и полировальня на водяных колёсах, людвисарня для литья пушек и колоколов, блехауз с «комином для перегонки живого серебра» — зеркала покрывали оловянной фольгой с ртутью. Штат на 1 мая 1765 года — 70 работников по цехам, 14 304 злотых в год.",
+      "be": "Ва Урэччы апісана люстэркавая фабрыка Радзівілаў: гуты, шліфавальня і паліравальня на вадзяных колах, людвісарня для ліцця гармат і званоў, блехаўз з «комінам для перагонкі жывога срэбра» — люстэркі пакрывалі алавянай фольгай з ртуццю. Штат на 1 мая 1765 года — 70 працаўнікоў па цэхах, 14 304 злотыя ў год.",
+      "en": "The Radziwiłł mirror manufactory at Urečča is described: glassworks, grinding and polishing mills on water wheels, a foundry for cannon and bells, and a “Blechhaus” with a chimney for distilling quicksilver, as the mirrors were backed with tin foil and mercury. The staff on 1 May 1765 was 70 workers in several crafts, costing 14,304 złotys a year."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1765",
+     "source": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 3839 a, с. 168",
+     "tag": {
+      "ru": "Смерть мастера",
+      "be": "Смерць майстра",
+      "en": "Death of the master"
+     },
+     "text": {
+      "ru": "Старейший мастер фабрики, немец Кристиан Теодор Шербер, недавно умер; его пенсию передали писарю Ежи Смигельскому, служившему при фабрике 22 года, а старому писарю Анджею Иоксману назначили пожизненную выплату и жильё в доме покойного.",
+      "be": "Найстарэйшы майстар фабрыкі, немец Крысціян Тэадор Шэрбер, нядаўна памёр; яго пенсію перадалі пісару Ежы Смігельскаму, які служыў пры фабрыцы 22 гады, а стараму пісару Анджэю Іоксману прызначылі пажыццёвую выплату і жытло ў доме нябожчыка.",
+      "en": "The oldest master of the works, the German Krystyan Theodor Szerber, had recently died; his pension passed to the clerk Jerzy Śmigielski, who had served the works for 22 years, while the old clerk Andrzej Joxman was granted a life allowance and lodgings in the late master’s house."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 3839 a (1/354/0/25/3839 a)",
+     "doc": "Inwentarz Miasta Słucka do Księstwa Słuckiego należącego, 1765",
+     "years": "1765",
+     "leaves": "с. 3–241",
+     "records": "жители 2265",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Jan Kabay",
+     "sex": "m",
+     "what": {
+      "ru": "инвентарь 1765",
+      "be": "інвентар 1765",
+      "en": "inventory, 1765"
+     },
+     "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/slk-inv-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/slk-inv.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/slk-inv/zhiteli.csv"
+    }
+   ],
+   "kindWord": {
+    "ru": "инвентарь",
+    "be": "інвентар",
+    "en": "inventory"
+   },
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "tabShort": {
+    "ru": "инв.",
+    "be": "інв.",
+    "en": "inv."
+   },
+   "year": "1765",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Уречье"
+    ],
+    "main": [
+     "Уречье"
+    ],
+    "year": "1765"
+   },
+   "findKeys": null,
+   "siblings": [
+    "sluck",
+    "branavicy",
+    "lucniki",
+    "varkavicy",
+    "sierahi",
+    "vasilinki-sluck",
+    "padlecca",
+    "aharodniki-sluck",
+    "hrajeva",
+    "pracavicy",
+    "isierna",
+    "bykava",
+    "astrouki-sluck",
+    "kryvicy-sluck",
+    "vyzna",
+    "urecca"
+   ],
+   "srcYear": "1765",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
   }
  ]
 }

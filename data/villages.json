@@ -43564,6 +43564,21 @@
     "households": 0,
     "m": 11,
     "f": 11
+   },
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 96,
+    "households": 87,
+    "m": 96,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
    }
   ],
   "page": true,
@@ -61654,6 +61669,611 @@
    "ru": "Слуцкий уезд",
    "be": "Слуцкі павет",
    "en": "Słucki district"
+  }
+ },
+ {
+  "id": "sluck",
+  "name": {
+   "ru": "Слуцк",
+   "be": "Слуцк",
+   "en": "Słuck"
+  },
+  "kind": {
+   "ru": "город",
+   "be": "горад",
+   "en": "town"
+  },
+  "lat": 53.027735,
+  "lng": 27.551975,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 1859,
+    "households": 877,
+    "m": 1666,
+    "f": 193,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Слуцк Słuck Слуцак",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "branavicy",
+  "name": {
+   "ru": "Брановичи",
+   "be": "Бранавічы",
+   "en": "Branavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.029388,
+  "lng": 27.51914,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 47,
+    "households": 47,
+    "m": 46,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Брановичи Бранавічы Branavičy Wieś Branowicze Branowicze",
+  "region": {
+   "ru": "Слуцкая волость, Слуцкий уезд",
+   "be": "Слуцкая воласць, Слуцкі павет",
+   "en": "Słuckaja volost, Słucki district"
+  }
+ },
+ {
+  "id": "lucniki",
+  "name": {
+   "ru": "Лучники",
+   "be": "Лучнікі",
+   "en": "Łučniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.040495,
+  "lng": 27.517231,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 61,
+    "households": 61,
+    "m": 60,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Лучники Лучнікі Łučniki Wieś Dwerniki(?) Łuczniki Lucniki",
+  "region": {
+   "ru": "Слуцкая волость, Слуцкий уезд",
+   "be": "Слуцкая воласць, Слуцкі павет",
+   "en": "Słuckaja volost, Słucki district"
+  }
+ },
+ {
+  "id": "varkavicy",
+  "name": {
+   "ru": "Варковичи",
+   "be": "Варкавічы",
+   "en": "Varkavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.06162,
+  "lng": 27.499001,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 51,
+    "households": 51,
+    "m": 47,
+    "f": 4,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Варковичи Варкавічы Varkavičy Wieś Warkowicze Warkowicze",
+  "region": {
+   "ru": "Слуцкая волость, Слуцкий уезд",
+   "be": "Слуцкая воласць, Слуцкі павет",
+   "en": "Słuckaja volost, Słucki district"
+  }
+ },
+ {
+  "id": "sierahi",
+  "name": {
+   "ru": "Сераги",
+   "be": "Сярагі",
+   "en": "Siarahi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.063296,
+  "lng": 27.470583,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 29,
+    "households": 29,
+    "m": 29,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Сераги Сярагі Siarahi Wieś Świrahy(?) Sirahy Świrahy",
+  "region": {
+   "ru": "Слуцкая волость, Слуцкий уезд",
+   "be": "Слуцкая воласць, Слуцкі павет",
+   "en": "Słuckaja volost, Słucki district"
+  }
+ },
+ {
+  "id": "vasilinki-sluck",
+  "name": {
+   "ru": "Василинки",
+   "be": "Васілінкі",
+   "en": "Vasilinki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.067054,
+  "lng": 27.562196,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Василинки Васілінкі Vasilinki Wieś Wasilonki(?) Wasilinki Wasilonki",
+  "region": {
+   "ru": "Слуцкая волость, Слуцкий уезд",
+   "be": "Слуцкая воласць, Слуцкі павет",
+   "en": "Słuckaja volost, Słucki district"
+  }
+ },
+ {
+  "id": "padlecca",
+  "name": {
+   "ru": "Подлечье",
+   "be": "Падлечча",
+   "en": "Padlečča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 11,
+    "households": 11,
+    "m": 11,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Подлечье Падлечча Padlečča Wieś Padziewe(?) Padliecze Padziewe",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "aharodniki-sluck",
+  "name": {
+   "ru": "Огородники",
+   "be": "Агароднікі",
+   "en": "Aharodniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.030307,
+  "lng": 27.615866,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 15,
+    "households": 15,
+    "m": 14,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Огородники Агароднікі Aharodniki Wieś Horodniki Ogrodniki Horodniki",
+  "region": {
+   "ru": "Слуцкая волость, Слуцкий уезд",
+   "be": "Слуцкая воласць, Слуцкі павет",
+   "en": "Słuckaja volost, Słucki district"
+  }
+ },
+ {
+  "id": "hrajeva",
+  "name": {
+   "ru": "Граево",
+   "be": "Граева",
+   "en": "Hrajeva"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 10,
+    "households": 10,
+    "m": 10,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Граево Граева Hrajeva Wieś Kraiewo(?) Hrajewo Kraiewo",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "pracavicy",
+  "name": {
+   "ru": "Працевичи",
+   "be": "Працавічы",
+   "en": "Pracavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.92663,
+  "lng": 27.60547,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 19,
+    "households": 19,
+    "m": 17,
+    "f": 2,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Працевичи Працавічы Pracavičy Wieś Pracowicze Pracowicze",
+  "region": {
+   "ru": "Царевская волость, Слуцкий уезд",
+   "be": "Царэўская воласць, Слуцкі павет",
+   "en": "Careŭskaja volost, Słucki district"
+  }
+ },
+ {
+  "id": "isierna",
+  "name": {
+   "ru": "Исерно",
+   "be": "Ісерна",
+   "en": "Isierna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.901177,
+  "lng": 27.639066,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 4,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Исерно Ісерна Isierna Wieś Isierno Isierno",
+  "region": {
+   "ru": "Погостская волость, Слуцкий уезд",
+   "be": "Пагосцкая воласць, Слуцкі павет",
+   "en": "Pahosckaja volost, Słucki district"
+  }
+ },
+ {
+  "id": "bykava",
+  "name": {
+   "ru": "Быково",
+   "be": "Быкава",
+   "en": "Bykava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 5,
+    "f": 2,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Быково Быкава Bykava Wieś Dykowo Bykowo Dykowo",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "astrouki-sluck",
+  "name": {
+   "ru": "Островки",
+   "be": "Астроўкі",
+   "en": "Astroŭki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.846789,
+  "lng": 27.400105,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 19,
+    "households": 19,
+    "m": 19,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Островки Астроўкі Astroŭki Wieś Ostrowki Ostrowki",
+  "region": {
+   "ru": "Царевская волость, Слуцкий уезд",
+   "be": "Царэўская воласць, Слуцкі павет",
+   "en": "Careŭskaja volost, Słucki district"
+  }
+ },
+ {
+  "id": "kryvicy-sluck",
+  "name": {
+   "ru": "Кривичи",
+   "be": "Крывічы",
+   "en": "Kryvičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.824139,
+  "lng": 27.390862,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 5,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Кривичи Крывічы Kryvičy Wieś Krywicze(?) Krywicze",
+  "region": {
+   "ru": "Старобинская волость, Слуцкий уезд",
+   "be": "Старобінская воласць, Слуцкі павет",
+   "en": "Starobinskaja volost, Słucki district"
+  }
+ },
+ {
+  "id": "vyzna",
+  "name": {
+   "ru": "Вызна",
+   "be": "Вызна",
+   "en": "Vyzna"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 52.853775,
+  "lng": 27.172069,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "slk-inv-1765",
+    "year": 1765,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 24,
+    "households": 24,
+    "m": 23,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1765",
+     "be": "інв. 1765",
+     "en": "inv. 1765"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Вызна Vyzna Wyszna Wyżna",
+  "region": {
+   "ru": "Вызнянская волость, Слуцкий уезд",
+   "be": "Вызненская воласць, Слуцкі павет",
+   "en": "Vyznienskaja volost, Słucki district"
+  },
+  "nameNow": {
+   "ru": "Красная Слобода",
+   "be": "Чырвоная Слабада",
+   "en": "Čyrvonaja Słabada"
   }
  }
 ]

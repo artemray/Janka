@@ -1,0 +1,240 @@
+{
+ "id": "sluck",
+ "name": {
+  "ru": "Слуцк",
+  "be": "Слуцк",
+  "en": "Słuck"
+ },
+ "kind": {
+  "ru": "город",
+  "be": "горад",
+  "en": "town"
+ },
+ "parish": null,
+ "alt": "Слуцк Słuck Слуцак",
+ "region": {
+  "ru": "Слуцкий уезд",
+  "be": "Слуцкі павет",
+  "en": "Słucki district"
+ },
+ "docs": [
+  {
+   "key": "slk-inv-1765",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Инвентарь города Слуцка",
+    "be": "Інвентар горада Слуцка",
+    "en": "Inventory of the town of Sluck"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "1765 · Слуцкое княжество",
+    "be": "1765 · Слуцкае княства",
+    "en": "1765 · Duchy of Sluck"
+   },
+   "description": {
+    "ru": "Инвентарь города Слуцка — столицы Слуцкого княжества Радзивиллов — составлен 1 мая 1765 года комиссарами Конфедерации ВКЛ Марцином Яном Непомуценом Олизаровичем и Людвиком Станиславом Сурыном для опекунов имений (епископа Игнатия Масальского, гетмана Михаила Масальского, канцлера Михаила Чарторыйского, подканцлера Антония Пшездецкого, Юзефа Радзивилла); подписан 5 июня 1765 года. В нём: дома города по кварталам рынка и улицам — хозяева, христианские и еврейские дымы, прэнты плаца, коморники, ремесло («кондиция»), сыновья; предместья Остров и Тройчаны, городские морги и сенокосы; описания Старого и Нового замков, арсенала, театра (комедиантгауза), аптеки, казарм и Персидской фабрики поясов с жалованьем работников; стации с волостей Слуцкого и Копыльского княжеств; поимённые списки выбранцов 14 деревень, приписанных к Слуцкой крепости; опись Урецкой зеркальной фабрики со штатом работников; акциза, аренды и контракты с арендаторами. Записи — как в документе, по-польски; «(?)» — неуверенное чтение. Числа граф двора (дым, прэнты, ремесло, сыновья, зятья, братья, жалованье) — во всплывающей подсказке «Хозяйство». Деревни выбранцов сопоставлены по сводке документа; Подлечье, Граево и Быково прочитаны неуверенно и точек на карте не имеют. Индекс составлен с помощью ИИ.",
+    "be": "Інвентар горада Слуцка — сталіцы Слуцкага княства Радзівілаў — складзены 1 мая 1765 года камісарамі Канфедэрацыі ВКЛ Марцінам Янам Непамуцэнам Алізаровічам і Людвікам Станіславам Сурынам для апекуноў маёнткаў (біскупа Ігнацыя Масальскага, гетмана Міхала Масальскага, канцлера Міхала Чартарыйскага, падканцлера Антонія Пшэздзецкага, Юзафа Радзівіла); падпісаны 5 чэрвеня 1765 года. У ім: дамы горада па кварталах рынку і вуліцах — гаспадары, хрысціянскія і габрэйскія дымы, прэнты пляца, каморнікі, рамяство («кандыцыя»), сыны; прадмесці Востраў і Тройчаны, гарадскія маргі і сенажаці; апісанні Старога і Новага замкаў, арсенала, тэатра (камедыянтгаўза), аптэкі, казармаў і Персідскай фабрыкі паясоў з жалаваннем працаўнікоў; стацыі з воласцей Слуцкага і Капыльскага княстваў; паіменныя спісы выбранцаў 14 вёсак, прыпісаных да Слуцкай крэпасці; вопіс Урэцкай люстэркавай фабрыкі са штатам працаўнікоў; акцыза, арэнды і кантракты з арандатарамі. Запісы — як у дакуменце, па-польску; «(?)» — няпэўнае чытанне. Лічбы граф двара (дым, прэнты, рамяство, сыны, зяці, браты, жалаванне) — ва ўсплывальнай падказцы «Гаспадарка». Вёскі выбранцаў супастаўлены паводле зводкі дакумента; Падлечча, Граева і Быкава прачытаныя няпэўна і пунктаў на карце не маюць. Індэкс складзены з дапамогай ШІ.",
+    "en": "Inventory of the town of Sluck, capital of the Radziwiłł Duchy of Sluck, drawn up on 1 May 1765 by the commissioners of the Confederation of the Grand Duchy of Lithuania, Marcin Jan Nepomucen Olizarowicz and Ludwik Stanisław Suryn, for the guardians of the estates (Bishop Ignacy Massalski, Hetman Michał Massalski, Chancellor Michał Czartoryski, Vice-Chancellor Antoni Przezdziecki, Józef Radziwiłł); signed on 5 June 1765. It contains the town's houses by market quarters and streets — owners, Christian and Jewish hearths, plot sizes in pręty, lodgers, trade (“kondycja”), sons; the suburbs of Ostrow and Trojczany, town fields and meadows; descriptions of the Old and New Castles, the arsenal, the theatre (Komedianthaus), the pharmacy, barracks and the Persian sash manufactory with its workers' pay; grain dues from the districts of the Duchies of Sluck and Kopyl; name lists of the wybrańcy of 14 villages attached to the Sluck fortress; an inventory of the Urečča mirror manufactory with its staff; excise, leases and contracts with leaseholders. Entries keep the Polish of the document; “(?)” marks an uncertain reading. The household figures (hearth, plot, trade, sons, sons-in-law, brothers, pay) are shown in the “Household” tooltip. The wybrańcy villages are matched by the document's own summary; Padlečča, Hrajeva and Bykava are uncertain readings and have no map point. The index was made with AI."
+   },
+   "csv": {
+    "zhiteli": "data/docs/slk-inv/zhiteli.csv",
+    "itogi": "data/docs/slk-inv/itogi.csv",
+    "familii": "data/docs/slk-inv/familii.csv"
+   },
+   "finds": [
+    {
+     "kind": "record",
+     "date": "01.05.1765",
+     "source": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 3839 a, с. 19",
+     "tag": {
+      "ru": "Город по ремёслам",
+      "be": "Горад па рамёствах",
+      "en": "The town by trades"
+     },
+     "text": {
+      "ru": "Итоговая сводка инвентаря насчитывает в Слуцке 609 христианских и 262 еврейских дыма. Больше всего сапожников (102) и кушнеров (64), дальше купцы (51), шинкари (34), сафьянники (26), кузнецы (24) и портные (22). Записаны также 6 музыкантов и 1 аптекарь.",
+      "be": "Выніковая зводка інвентару налічвае ў Слуцку 609 хрысціянскіх і 262 габрэйскія дымы. Найбольш шаўцоў (102) і кушнераў (64), далей купцы (51), шынкары (34), саф’яннікі (26), кавалі (24) і краўцы (22). Запісаны таксама 6 музыкаў і 1 аптэкар.",
+      "en": "The summary of the inventory counts 609 Christian and 262 Jewish hearths in Sluck. Shoemakers (102) and furriers (64) are the most numerous, followed by merchants (51), tavern-keepers (34), morocco-leather makers (26), smiths (24) and tailors (22). There are also 6 musicians and 1 apothecary."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1765",
+     "source": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 3839 a, с. 89–96",
+     "tag": {
+      "ru": "Персидская фабрика",
+      "be": "Персідская фабрыка",
+      "en": "The Persian manufactory"
+     },
+     "text": {
+      "ru": "Мастер Персидской фабрики Ян Мадзарский получает 200 червонных злотых в год, два станка для собственной работы и квартиру в Новых казармах. Среди работников названы писарь Антоний Бургет и челядники; про челядника Базыля Райского сказано, что он «ходит в задумчивости» и за станок не садится, и комиссары велят урезать ему жалованье до уровня мальчиков.",
+      "be": "Майстар Персідскай фабрыкі Ян Мадзарскі атрымлівае 200 чырвоных злотых у год, два станкі для ўласнай працы і кватэру ў Новых казармах. Сярод працаўнікоў названыя пісар Антоній Бургет і чаляднікі; пра чалядніка Базыля Райскага сказана, што ён «ходзіць у задуменні» і за станок не сядае, і камісары загадваюць урэзаць яму жалаванне да ўзроўню хлопчыкаў.",
+      "en": "The master of the Persian manufactory, Jan Madżarski, receives 200 red złotys a year, two looms of his own and lodgings in the New Barracks. The workers include the clerk Antoni Burgiett and journeymen; of the journeyman Bazyli Rayski it is said that he “walks about lost in thought” and never sits at the loom, and the commissioners order his pay cut to the level of the boys."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1765",
+     "source": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 3839 a, с. 68",
+     "tag": {
+      "ru": "Театр при дворе",
+      "be": "Тэатр пры двары",
+      "en": "A court theatre"
+     },
+     "text": {
+      "ru": "На Усциновской улице описан «Komedyant hauz» — придворный театр: 36 малёванных декораций, ложа для капеллы, 7 зеркал над сценой, лавки в голубом и кармазиновом сукне.",
+      "be": "На Усцінаўскай вуліцы апісаны «Komedyant hauz» — прыдворны тэатр: 36 маляваных дэкарацый, ложа для капэлы, 7 люстэркаў над сцэнай, лавы ў блакітным і кармазінавым сукне.",
+      "en": "On Uscinowska Street the “Komedyant hauz”, the court theatre, is described: 36 painted sets, a box for the orchestra, 7 mirrors above the stage, benches covered in blue and crimson cloth."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1765",
+     "source": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 3839 a, с. 188",
+     "tag": {
+      "ru": "Кромы на рынке",
+      "be": "Крамы на рынку",
+      "en": "Stalls in the market square"
+     },
+     "text": {
+      "ru": "Магистрат и христиане Слуцка жалуются комиссарам, что евреи застроили рынок кромами вопреки декрету 1714 года и уставам Богуслава Радзивилла; комиссары велят магистрату эти постройки снести.",
+      "be": "Магістрат і хрысціяне Слуцка скардзяцца камісарам, што габрэі забудавалі рынак крамамі насуперак дэкрэту 1714 года і ўставам Багуслава Радзівіла; камісары загадваюць магістрату гэтыя пабудовы знесці.",
+      "en": "The magistrate and Christians of Sluck complain to the commissioners that Jews have built stalls over the market square contrary to the decree of 1714 and the ordinances of Bogusław Radziwiłł; the commissioners order the magistrate to pull them down."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1765",
+     "source": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 3839 a, с. 6, 27",
+     "tag": {
+      "ru": "Кто не платит городу",
+      "be": "Хто не плаціць гораду",
+      "en": "Who pays nothing to the town"
+     },
+     "text": {
+      "ru": "Жители юридик — монастыря с церковью святого Ильи, Замковой церкви и церкви святого Стефана — записаны с пометкой, что они «городу никогда никакой повинности не платят»; у Замковой юридики 17 хозяев даже не названы по именам.",
+      "be": "Жыхары юрыдык — манастыра з царквой святога Ільлі, Замкавай царквы і царквы святога Стэфана — запісаныя з паметкай, што яны «гораду ніколі ніякай павіннасці не плацяць»; у Замкавай юрыдыцы 17 гаспадароў нават не названыя па імёнах.",
+      "en": "Residents of the jurydyki (the convent with St Elijah’s church, the Castle church and St Stephen’s church) are noted as “never paying any dues to the town”; the 17 householders of the Castle jurydyka are not even named."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 3839 a (1/354/0/25/3839 a)",
+     "doc": "Inwentarz Miasta Słucka do Księstwa Słuckiego należącego, 1765",
+     "years": "1765",
+     "leaves": "с. 3–241",
+     "records": "жители 2265",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Jan Kabay",
+     "sex": "m",
+     "what": {
+      "ru": "инвентарь 1765",
+      "be": "інвентар 1765",
+      "en": "inventory, 1765"
+     },
+     "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/slk-inv-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/slk-inv.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/slk-inv/zhiteli.csv"
+    }
+   ],
+   "kindWord": {
+    "ru": "инвентарь",
+    "be": "інвентар",
+    "en": "inventory"
+   },
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "tabShort": {
+    "ru": "инв.",
+    "be": "інв.",
+    "en": "inv."
+   },
+   "year": "1765",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Слуцк"
+    ],
+    "main": [
+     "Слуцк"
+    ],
+    "year": "1765"
+   },
+   "findKeys": null,
+   "siblings": [
+    "sluck",
+    "branavicy",
+    "lucniki",
+    "varkavicy",
+    "sierahi",
+    "vasilinki-sluck",
+    "padlecca",
+    "aharodniki-sluck",
+    "hrajeva",
+    "pracavicy",
+    "isierna",
+    "bykava",
+    "astrouki-sluck",
+    "kryvicy-sluck",
+    "vyzna",
+    "urecca"
+   ],
+   "srcYear": "1765",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ]
+}

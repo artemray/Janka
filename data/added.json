@@ -1,5 +1,21 @@
 [
  {
+  "key": "d:Инвентарь города Слуцка",
+  "title": {
+   "ru": "Инвентарь города Слуцка, 1765",
+   "be": "Інвентар горада Слуцка, 1765",
+   "en": "Inventory of the town of Sluck, 1765"
+  },
+  "code": {
+   "ru": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 3839 a · 16 мест · 2 265 записей",
+   "be": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 3839 a · 16 месцаў · 2 265 запісаў",
+   "en": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 3839 a · 16 places · 2 265 entries"
+  },
+  "href": "derevnja.html?v=sluck",
+  "date": "2026-12-04T17:19:22+01:00",
+  "n": 2265
+ },
+ {
   "key": "d:Инвентарь графства Цимковичского",
   "title": {
    "ru": "Инвентарь графства Цимковичского, 1779",
