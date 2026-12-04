@@ -57208,6 +57208,21 @@
     "households": 134,
     "m": 486,
     "f": 400
+   },
+   {
+    "key": "mot-zem-1906",
+    "year": 1906,
+    "kind": "list",
+    "state": "indexed",
+    "n": 579,
+    "households": 575,
+    "m": 579,
+    "f": 0,
+    "label": {
+     "ru": "список 1906",
+     "be": "спіс 1906",
+     "en": "list 1906"
+    }
    }
   ],
   "page": true,
@@ -57286,10 +57301,25 @@
   "lat": 52.268215,
   "lng": 25.54186,
   "parish": "motal",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "mot-zem-1906",
+    "year": 1906,
+    "kind": "list",
+    "state": "indexed",
+    "n": 9,
+    "households": 3,
+    "m": 9,
+    "f": 0,
+    "label": {
+     "ru": "список 1906",
+     "be": "спіс 1906",
+     "en": "list 1906"
+    }
+   }
+  ],
   "page": true,
   "alt": "Калилы Калілы Kalily Kaliły",
-  "manual": true,
   "region": {
    "ru": "Пинский уезд, Минская губерния",
    "be": "Пінскі павет, Мінская губерня",
