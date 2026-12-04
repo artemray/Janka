@@ -29,6 +29,16 @@ if [ ! -f /etc/janka/db.env ]; then
   sudo -u postgres psql -v ON_ERROR_STOP=1 -c "CREATE DATABASE janka OWNER janka ENCODING 'UTF8' TEMPLATE template0;"
 fi
 sudo -u postgres psql -d janka -c "CREATE EXTENSION IF NOT EXISTS pg_trgm; CREATE EXTENSION IF NOT EXISTS unaccent;" >/dev/null
+# Смена пароля базы (флаг server/PAROL с любым словом; одно слово — одна смена). Пароль нигде не печатается;
+# zapis.env пересобирается ниже из db.env, службы перезапускаются ниже. 04.12.2026 — после утечки части пароля в журнал задачи.
+if [ -f "$(dirname "$0")/PAROL" ] && [ ! -f "/etc/janka/parol-$(cat "$(dirname "$0")/PAROL").done" ]; then
+  PW=$(openssl rand -hex 24)
+  sudo -u postgres psql -q -v ON_ERROR_STOP=1 -c "ALTER ROLE janka PASSWORD '${PW}';" >/dev/null 2>&1 && \
+  echo "DATABASE_URL=postgresql://janka:${PW}@127.0.0.1:5432/janka" | sudo tee /etc/janka/db.env.new >/dev/null && \
+  sudo chown root:ubuntu /etc/janka/db.env.new && sudo chmod 640 /etc/janka/db.env.new && sudo mv /etc/janka/db.env.new /etc/janka/db.env && \
+  sudo touch "/etc/janka/parol-$(cat "$(dirname "$0")/PAROL").done" && echo "== пароль базы сменён" || echo "!! пароль базы НЕ сменён"
+  unset PW
+fi
 
 # 4. Пробная страница — проверить доступ из России и Беларуси.
 #    probe.bin (512 КБ) ловит «заморозку TCP»: при ней страница открывается, а большой файл обрывается после ~16 КБ.

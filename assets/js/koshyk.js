@@ -122,8 +122,10 @@ async function api(action, extra) {
     if (/^o:\d+$/.test(extra.target || '')) extra.target = await siteTarget(extra.target);
     if (Array.isArray(extra.lands)) extra.lands = await Promise.all(extra.lands.map((x) => siteTarget(x)));
   }
-  const r = await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(Object.assign({ action, token: await u.getIdToken() }, extra || {})) });
-  return r.json();
+  const send = async (fresh) => (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(Object.assign({ action, token: await u.getIdToken(fresh) }, extra || {})) })).json();
+  const r = await send(false);
+  /* токен истёк, пока вкладка спала (журнал сервера 04.12.2026: «me · auth» у 20 человек) — один повтор со свежим */
+  return r && r.ok === false && r.err === 'auth' ? send(true) : r;
 }
 window.JankaApi = (a, x) => api(a, x);
 window.JankaMe = async (fresh) => { if (!ctx) ctx = await window.JankaReady; return getMe(ctx.auth.currentUser.uid, fresh); };   /* звание и земли для окна правки (pravki.js), если кошелёк ещё не открывали в этой вкладке */

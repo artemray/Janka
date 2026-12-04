@@ -98,16 +98,29 @@ function pickPerson(val, people) {
 }
 /* имена людей — всегда нынешние, из листа «Люди» (решение автора 02.12.2026): подпись «Индекс прислал», письма и воспоминания
    хранят имя на момент записи; при показе оно заменяется нынешним по UID (action person, по 20 за запрос; кэш на вкладку) */
-const LIVE = {};
+/* 04.12.2026: запросы person были 90 % всей нагрузки сервера (~12 000 в час: вести главной звали по запросу на каждый документ).
+   Теперь UID со всей страницы собираются за 30 мс в один запрос (по 20), одинаковые ждут тот же ответ, ответ помнится 10 минут во вкладке. */
+const LIVE = (() => { try { const c = JSON.parse(sessionStorage.getItem('janka-live1') || 'null'); return c && Date.now() - c.t < 600000 ? c.p : {}; } catch (e) { return {}; } })();
+const LIVE_W = {}; let LIVE_B = null;
+function liveOne(u) {
+  if (u in LIVE) return Promise.resolve();
+  if (LIVE_W[u]) return LIVE_W[u];
+  if (!LIVE_B) {
+    const b = LIVE_B = { uids: [] };
+    b.p = new Promise((r) => setTimeout(r, 30)).then(() => { LIVE_B = null;
+      const parts = []; for (let i = 0; i < b.uids.length; i += 20) parts.push(b.uids.slice(i, i + 20));
+      return Promise.all(parts.map(async (part) => {
+        try { const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'person', uids: part }) })).json();
+          if (r && r.ok) part.forEach((x) => { LIVE[x] = (r.people || {})[x] || null; }); } catch (e) {}
+      })).then(() => { try { sessionStorage.setItem('janka-live1', JSON.stringify({ t: Date.now(), p: LIVE })); } catch (e) {} });
+    });
+  }
+  LIVE_B.uids.push(u);
+  return (LIVE_W[u] = LIVE_B.p.then(() => { delete LIVE_W[u]; }));
+}
 async function livePeople(uids) {
   const need = [...new Set((uids || []).filter((u) => u && /^[A-Za-z0-9]{10,40}$/.test(u) && !(u in LIVE)))];
-  if (need.length && window.JANKA_EDITS) {
-    for (let i = 0; i < need.length; i += 20) {
-      const part = need.slice(i, i + 20);
-      try { const r = await (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'person', uids: part }) })).json();
-        if (r && r.ok) part.forEach((u) => { LIVE[u] = (r.people || {})[u] || null; }); } catch (e) {}
-    }
-  }
+  if (need.length && window.JANKA_EDITS) await Promise.all(need.map(liveOne));
   const out = {}; (uids || []).forEach((u) => { if (LIVE[u]) out[u] = LIVE[u]; }); return out;
 }
 /* подставить нынешние имена в список (поле имени — nameKey, UID — uidKey); пустое имя (аноним) не трогаем */

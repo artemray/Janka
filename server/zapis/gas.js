@@ -431,8 +431,15 @@ function zhBuffer(zh) {
   }, 5000);
 }
 const PAUZA = () => { try { return fs.readFileSync('/etc/janka/zapis-rezhim', 'utf8').trim() === 'pauza'; } catch (e) { return false; } };
+let DELETE_ME = null;
 function run(body) {
   if (PAUZA()) return JSON.stringify({ ok: false, err: 'server', msg: 'Идёт переезд сайта на свой сервер — около 15 минут. Попробуйте чуть позже: ничего не потеряется.' });
+  /* удаление аккаунта — своим кодом (udalenie.js, 04.12.2026): обезличивание и в истории, вход Firebase */
+  let d0 = null; try { d0 = JSON.parse(body); } catch (e) {}
+  if (d0 && d0.action === 'deleteMe') {
+    DELETE_ME = DELETE_ME || require('./udalenie')({ psql, lit, verifyIdToken, robotToken, curl, CFG, memCache, store, sideEffectOff: CFG.proba });
+    try { return JSON.stringify(DELETE_ME(d0)); } catch (e) { console.error('deleteMe:', String(e && e.message || e).slice(0, 200).replace(/\S+@\S+/g, '•@•')); return JSON.stringify({ ok: false, err: 'server' }); }
+  }
   const t0 = Date.now(), vers = versions(), ctx = vm.createContext({});
   const D = vm.runInContext('Date', ctx), req = new Req(D, vers);
   D.prototype.toString = gasDateString;
