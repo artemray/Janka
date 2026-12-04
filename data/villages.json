@@ -41800,8 +41800,8 @@
    "be": "вёска",
    "en": "village"
   },
-  "lat": null,
-  "lng": null,
+  "lat": 53.754616,
+  "lng": 28.727266,
   "parish": null,
   "revisions": [
    {
@@ -41826,12 +41826,13 @@
    }
   ],
   "page": true,
-  "alt": "Богополье Багаполле Bahapolle Bohopolie Bogopolje",
+  "alt": "Богополье Багаполле Bahapolle Bohopolie Bogopolje Луница Луніца Lunica Хуторский Червенский",
   "region": {
    "ru": "Юревичская волость, Игуменский уезд, Минская губерния",
    "be": "Юрэвіцкая воласць, Ігуменскі павет, Мінская губерня",
    "en": "Jurevičy volost, Ihumień district, Minsk governorate"
-  }
+  },
+  "osmId": "243022917"
  },
  {
   "id": "chaleckauscyna",
@@ -57806,32 +57807,6 @@
    "en": "Chutar village council, Červień district, Minsk okrug (1925); now Červień district"
   },
   "osmId": "243022912"
- },
- {
-  "id": "lunica",
-  "name": {
-   "ru": "Луница",
-   "be": "Луніца",
-   "en": "Lunica"
-  },
-  "kind": {
-   "ru": "деревня",
-   "be": "вёска",
-   "en": "village"
-  },
-  "lat": 53.754616,
-  "lng": 28.727266,
-  "parish": null,
-  "revisions": [],
-  "page": true,
-  "alt": "Луница Луніца Lunica Хуторский Червенский Лядский",
-  "manual": true,
-  "region": {
-   "ru": "Хуторский сельсовет, Червенский район, Минский округ (1925); ныне Червенский р-н",
-   "be": "Хутарскі сельсавет, Чэрвеньскі раён, Мінская акруга (1925); цяпер Чэрвеньскі р-н",
-   "en": "Chutar village council, Červień district, Minsk okrug (1925); now Červień district"
-  },
-  "osmId": "243022917"
  },
  {
   "id": "malaja-hanuta",
