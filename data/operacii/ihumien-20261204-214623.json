@@ -1,0 +1,19 @@
+{
+ "key": "ihumien-20261204-214623",
+ "doc": "ihumien",
+ "credit": [
+  {
+   "uid": "ZUwcvYzoV0gMJcREN9nTiZ3RELj2",
+   "coins": 3345,
+   "why": "метрические книги 1796–1865 (вручную): 10036 уникальных строк, 1 за 3",
+   "place": "p:ihumien",
+   "rows": 10036
+  }
+ ],
+ "appoint": [
+  {
+   "land": "p:ihumien",
+   "uid": "ZUwcvYzoV0gMJcREN9nTiZ3RELj2"
+  }
+ ]
+}
