@@ -116,7 +116,8 @@ window.JankaPlaceEdit = async function (target, hint) {
   const target = vid ? 'v:' + vid : pid ? 'p:' + pid : 'o:' + oid;   /* место, храм или место OSM */
   for (let i = 0; i < 50 && !document.querySelector('#hero h1'); i++) await new Promise((r) => setTimeout(r, 200));
   const h = document.querySelector('#hero h1'); if (!h) return;
-  loadOwners().then((o) => { const e = o && o.places[target]; const n = e && (e[LANG] || e.ru); if (n) { h.textContent = n; document.title = `${n} — Янка | Janka`; } });
+  loadOwners().then((o) => { const e = o && o.places[target];   /* правка названия — только на своём языке (04.12.2026: правка только ru ставила русское название и в be/en) */
+    const n = e && (e[LANG] || (LANG === 'en' && e.be ? latBe(e.be) : '')); if (n) { h.textContent = n; document.title = `${n} — Янка | Janka`; } });
   const show = async () => {
     if (h.parentNode.querySelector('.mesto-btn')) return;
     const b = document.createElement('button'); b.type = 'button'; b.className = 'linkbtn mesto-btn'; b.textContent = S.btn;
