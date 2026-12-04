@@ -12224,6 +12224,24 @@
    "parish": "motal",
    "osmId": 242990580,
    "alt": "Псищево Псышчава Psyščava Pszczewo Псыщево"
+  },
+  {
+   "id": "kalily",
+   "name": {
+    "ru": "Калилы",
+    "be": "Калілы",
+    "en": "Kalily"
+   },
+   "region": {
+    "ru": "Пинский уезд, Минская губерния",
+    "be": "Пінскі павет, Мінская губерня",
+    "en": "Pinsk district, Minsk governorate"
+   },
+   "lat": 52.268215,
+   "lng": 25.54186,
+   "parish": "motal",
+   "osmId": 242991026,
+   "alt": "Калилы Калілы Kalily Kaliły"
   }
  ]
 }

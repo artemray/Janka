@@ -57230,5 +57230,31 @@
    "en": "Pinsk district, Minsk governorate"
   },
   "osmId": 242990580
+ },
+ {
+  "id": "kalily",
+  "name": {
+   "ru": "Калилы",
+   "be": "Калілы",
+   "en": "Kalily"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.268215,
+  "lng": 25.54186,
+  "parish": "motal",
+  "revisions": [],
+  "page": true,
+  "alt": "Калилы Калілы Kalily Kaliły",
+  "manual": true,
+  "region": {
+   "ru": "Пинский уезд, Минская губерния",
+   "be": "Пінскі павет, Мінская губерня",
+   "en": "Pinsk district, Minsk governorate"
+  },
+  "osmId": 242991026
  }
 ]
