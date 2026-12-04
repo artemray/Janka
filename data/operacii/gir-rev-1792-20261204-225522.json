@@ -1,0 +1,21 @@
+{
+ "key": "gir-rev-1792-20261204-225522",
+ "doc": "gir-rev-1792",
+ "credit": [
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 13,
+   "why": "перепись (ИИ): 258 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "v:hieraniony-gir-rev",
+   "rows": 129
+  },
+  {
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1",
+   "coins": 12,
+   "why": "перепись (ИИ): 258 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "v:hieraniony-gir-rev",
+   "rows": 129
+  }
+ ],
+ "appoint": []
+}

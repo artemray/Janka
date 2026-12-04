@@ -1,0 +1,23 @@
+{
+ "_": "Протокол ревизии вольного города Гераноны Виленского воеводства 1792 (прислали Janka и Ольга, ИИ-индексация 04.12.2026, без дедичества). Место — Геранёны, узел OSM 242992062; волость 1909 не определена (noVolost), регион после импорта — Ошмянский повет.",
+ "key": "gir-rev",
+ "prefix": "GRV",
+ "year": 1792,
+ "volost": "bakstanskaja",
+ "places": [
+  {"id": "hieraniony-gir-rev", "ru": "Геранёны", "be": "Геранёны", "kind": "town", "noVolost": true, "osm": "242992062", "as": [""], "alt": ["Gieranony", "Gieranoni", "Hieraniony", "Геранены"]}
+ ],
+ "doc": {
+  "title": {"ru": "Протокол ревизии вольного города Гераноны", "be": "Пратакол рэвізіі вольнага горада Геранёны", "en": "Revision protocol of the free town of Hieraniony"},
+  "subtitle": {"ru": "1792 · Ошмянский повет", "be": "1792 · Ашмянскі павет", "en": "1792 · Ašmiany district"},
+  "description": {
+   "ru": "«Protokuł Rewizyi Miasta Wolnego Gieranon» — опись города Гераноны (Ошмянский повет Виленского воеводства) 1792 года, составленная ревизорами Виленского отдела. По улицам (Рынок, Виленская, к Выгону, Замковая) перечислены 52 дома: хозяин, жена, дети с возрастом, родственники; отдельно — люди без домов («nie possessionaci») — с промыслом и без него; корчмы и кузница с жителями-евреями, пробоство, шпиталь (4 деда и 5 баб), органист, ризничий. Итог документа — 122 мужчины и 124 женщины. В начале — описание города: старый замок, два костёла, тракт из Новогрудка в Вильню. Жёны, записанные без имени («z Żoną»), внесены строкой без имени; дети евреев, указанные только числом, не внесены. Записи — как в документе, по-польски; фамилия в [ ] — по главе дома; «(?)» — неуверенное чтение. Индекс составлен с помощью ИИ.",
+   "be": "«Protokuł Rewizyi Miasta Wolnego Gieranon» — апіс горада Геранёны (Ашмянскі павет Віленскага ваяводства) 1792 года, складзены рэвізорамі Віленскага аддзела. Па вуліцах (Рынак, Віленская, да Выгану, Замкавая) пералічаны 52 дамы: гаспадар, жонка, дзеці з узростам, сваякі; асобна — людзі без дамоў («nie possessionaci») — з промыслам і без яго; карчмы і кузня з жыхарамі-габрэямі, прабоства, шпіталь (4 дзяды і 5 баб), арганіст, рызнічы. Вынік дакумента — 122 мужчыны і 124 жанчыны. На пачатку — апісанне горада: стары замак, два касцёлы, тракт з Навагрудка ў Вільню. Жонкі, запісаныя без імя («z Żoną»), унесены радком без імя; дзеці габрэяў, пазначаныя толькі лікам, не ўнесены. Запісы — як у дакуменце, па-польску; прозвішча ў [ ] — паводле гаспадара дома; «(?)» — няпэўнае чытанне. Індэкс складзены з дапамогай ШІ.",
+   "en": "“Protokuł Rewizyi Miasta Wolnego Gieranon” — a 1792 description of the town of Hieraniony (Ašmiany district, Vilna voivodeship) made by the revisors of the Vilna department. Street by street (Market square, Vilna street, to the Common, Castle street) it lists 52 houses: the owner, his wife, children with ages and relatives; separately, people without houses (“nie possessionaci”), with or without a living; inns and a smithy with Jewish residents, the provostry, the hospital (4 old men and 5 old women), the organist and the sacristan. The document totals 122 men and 124 women. It opens with a description of the town: the old castle, two churches and the highway from Navahrudak to Vilnia. Wives recorded without a name (“z Żoną”) are entered as a nameless line; Jewish children given only as a number are not included. Entries keep the Polish of the document; a surname in [ ] is taken from the head of the house; “(?)” marks an uncertain reading. The index was made with AI."
+  },
+  "code": "(шифр не установлен)",
+  "leaves": "с. 1–3",
+  "srcDoc": "Protokuł Rewizyi Miasta Wolnego Gieranon Wydziału Wilenskiego, 1792 (5 листов)",
+  "what": {"ru": "ревизия 1792", "be": "рэвізія 1792", "en": "revision, 1792"}
+ }
+}

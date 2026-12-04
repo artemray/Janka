@@ -64580,5 +64580,45 @@
    "be": "Віленскі павет (фальварак Бузырышкі)",
    "en": "Vilna district (Buzyryszki manor)"
   }
+ },
+ {
+  "id": "hieraniony-gir-rev",
+  "name": {
+   "ru": "Геранёны",
+   "be": "Геранёны",
+   "en": "Hieraniony"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 54.114838,
+  "lng": 25.578221,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-rev-1792",
+    "year": 1792,
+    "kind": "list",
+    "state": "indexed",
+    "n": 258,
+    "households": 51,
+    "m": 130,
+    "f": 128,
+    "label": {
+     "ru": "список 1792",
+     "be": "спіс 1792",
+     "en": "list 1792"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Геранёны Hieraniony Gieranony Gieranoni Геранены",
+  "region": {
+   "ru": "Ошмянский повет",
+   "be": "Ашмянскі павет",
+   "en": "Ašmiany district"
+  }
  }
 ]
