@@ -2726,5 +2726,31 @@
    "hh": 1012,
    "places": 97
   }
+ },
+ {
+  "id": "mikalajeuscyna",
+  "name": {
+   "ru": "Николаевщина",
+   "be": "Мікалаеўшчына",
+   "en": "Mikalajeŭščyna"
+  },
+  "church": {
+   "ru": "Николаевщинская церковь",
+   "be": "Мікалаеўшчынская царква",
+   "en": "Church of Mikalajeŭščyna"
+  },
+  "rite": "east",
+  "lat": 53.405742,
+  "lng": 26.837928,
+  "coverage": 1,
+  "years": "1929",
+  "stats": null,
+  "icon": null,
+  "page": true,
+  "alt": "Николаевщина Мікалаеўшчына Mikalajeŭščyna Mikołajewszczyzna Никольская церковь прихожане исповедные",
+  "selective": true,
+  "lists": [
+   "1929"
+  ]
  }
 ]
