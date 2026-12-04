@@ -94,3 +94,8 @@ const S = {
     };
   });
 })();
+
+/* «Вести Возного» (04.12.2026) — подключается отсюда, чтобы не править admin.html (его версии меняют все чаты сразу) */
+(() => { const me = document.querySelector('script[src*="volosti-proverit.js"]'), v = me ? (me.src.split('v=')[1] || '') : '';
+  if (!document.getElementById('adm-vesti')) { const c = document.getElementById('adm-check'), d = document.createElement('div'); d.id = 'adm-vesti'; d.className = 'adm-vol'; if (c) c.after(d); }
+  import('./vesti-upr.js' + (v ? '?v=' + v : '')).catch(() => {}); })();
