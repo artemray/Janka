@@ -2710,14 +2710,15 @@
   "lat": 54.471136,
   "lng": 26.085819,
   "coverage": 1,
-  "years": "1908",
+  "years": "1908–1909",
   "stats": null,
   "icon": "img/zuprany-kasciol-icon.webp",
   "page": true,
   "alt": "Жупраны Жупраны Župrany Zhuprany Żuprany костёл касцёл kościół прихожане Жупранский костёл Петра и Павла Богушевич",
   "selective": true,
   "lists": [
-   "1908"
+   "1908",
+   "1909"
   ],
   "listStats": {
    "year": "1908",

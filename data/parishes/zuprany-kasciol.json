@@ -13,9 +13,9 @@
  "rite": "latin",
  "panorama": "img/zuprany-kasciol-panorama.webp",
  "description": {
-  "ru": "Римско-католический приход в местечке Жупраны Ошмянского уезда Виленской губернии (ныне агрогородок Жупраны Ошмянского района). Нынешний неоготический костёл Святых Петра и Павла построен в 1854–1875 годах; у его стен похоронен Францишек Богушевич. Индекс — приходской список прихожан за 1908 год (LVIA, ф. 604, оп. 1, д. 8479), составленный ксендзом Л. Радзевичем: 6032 человека (по итогу книги 6003: м. 2931, ж. 3072) в 97 населённых пунктах, с номерами душ, дворами и родственными связями внутри семей. Индекс составлен ИИ по фото книги; «(?)» — неуверенное чтение.",
-  "be": "Рыма-каталіцкая парафія ў мястэчку Жупраны Ашмянскага павета Віленскай губерні (цяпер аграгарадок Жупраны Ашмянскага раёна). Цяперашні неагатычны касцёл Святых Пятра і Паўла пабудаваны ў 1854–1875 гадах; каля яго сцен пахаваны Францішак Багушэвіч. Індэкс — парафіяльны спіс парафіян за 1908 год (LVIA, ф. 604, воп. 1, спр. 8479), складзены ксяндзом Л. Радзевічам: 6032 чалавекі (паводле выніку кнігі 6003: м. 2931, ж. 3072) у 97 паселішчах, з нумарамі душ, дварамі і роднаснымі сувязямі ўнутры сем’яў. Індэкс складзены ШІ па фота кнігі; «(?)» — няпэўнае чытанне.",
-  "en": "The Roman Catholic parish in the town of Župrany, Ašmiany district, Vilna province (now the agrotown of Župrany, Ašmiany district). The present neo-Gothic church of Saints Peter and Paul was built in 1854–1875; Franciszek Bohuszewicz is buried by its walls. The index is the 1908 parish list of parishioners (LVIA, f. 604, inv. 1, file 8479) compiled by Fr. L. Radziewicz: 6032 people (the book total is 6003: 2931 m, 3072 f) in 97 places, with soul numbers, households and family relations. The index was made by AI from photos of the book; \"(?)\" marks an uncertain reading."
+  "ru": "Римско-католический приход в местечке Жупраны Ошмянского уезда Виленской губернии (ныне агрогородок Жупраны Ошмянского района). Нынешний неоготический костёл Святых Петра и Павла построен в 1854–1875 годах; у его стен похоронен Францишек Богушевич. Индекс — приходской список прихожан за 1908 год (LVIA, ф. 604, оп. 1, д. 8479), составленный ксендзом Л. Радзевичем: 6032 человека (по итогу книги 6003: м. 2931, ж. 3072) в 97 населённых пунктах, с номерами душ, дворами и родственными связями внутри семей. Индекс составлен ИИ по фото книги; «(?)» — неуверенное чтение. Отдельно — «Алфавит присоединившихся из православия в католичество с 1905 по 1909 год» из того же дела: 487 человек с годом присоединения и пометкой (дата и номер).",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Жупраны Ашмянскага павета Віленскай губерні (цяпер аграгарадок Жупраны Ашмянскага раёна). Цяперашні неагатычны касцёл Святых Пятра і Паўла пабудаваны ў 1854–1875 гадах; каля яго сцен пахаваны Францішак Багушэвіч. Індэкс — парафіяльны спіс парафіян за 1908 год (LVIA, ф. 604, воп. 1, спр. 8479), складзены ксяндзом Л. Радзевічам: 6032 чалавекі (паводле выніку кнігі 6003: м. 2931, ж. 3072) у 97 паселішчах, з нумарамі душ, дварамі і роднаснымі сувязямі ўнутры сем’яў. Індэкс складзены ШІ па фота кнігі; «(?)» — няпэўнае чытанне. Асобна — «Алфавіт далучаных з праваслаўя ў каталіцтва з 1905 па 1909 год» з той жа справы: 487 чалавек з годам далучэння і паметкай (дата і нумар).",
+  "en": "The Roman Catholic parish in the town of Župrany, Ašmiany district, Vilna province (now the agrotown of Župrany, Ašmiany district). The present neo-Gothic church of Saints Peter and Paul was built in 1854–1875; Franciszek Bohuszewicz is buried by its walls. The index is the 1908 parish list of parishioners (LVIA, f. 604, inv. 1, file 8479) compiled by Fr. L. Radziewicz: 6032 people (the book total is 6003: 2931 m, 3072 f) in 97 places, with soul numbers, households and family relations. The index was made by AI from photos of the book; \"(?)\" marks an uncertain reading. Separately — the \"Alphabet of those who converted from Orthodoxy to Catholicism, 1905–1909\" from the same file: 487 people with the year of conversion and a note (date and number)."
  },
  "chartNote": {
   "ru": "список прихожан за 1908 год",
@@ -29,6 +29,12 @@
    "years": "1908",
    "records": "прихожане 6032",
    "link": ""
+  },
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 8479",
+   "years": "1905–1909",
+   "records": "присоединившиеся из православия 487",
+   "link": ""
   }
  ],
  "lists": [
@@ -38,6 +44,16 @@
    "places": "Места",
    "csv": "data/parishes/zuprany-kasciol/prihozhane-1908.csv",
    "placesCsv": "data/parishes/zuprany-kasciol/mesta-1908.csv"
+  },
+  {
+   "year": "1909",
+   "sheet": "Прихожане 1909",
+   "csv": "data/parishes/zuprany-kasciol/prihozhane-1909.csv",
+   "label": {
+    "ru": "Присоединившиеся из православия, 1905–",
+    "be": "Далучаныя з праваслаўя, 1905–",
+    "en": "Converts from Orthodoxy, 1905–"
+   }
   }
  ],
  "downloads": [
@@ -53,6 +69,10 @@
   {
    "label": "CSV · 1908",
    "href": "data/parishes/zuprany-kasciol/prihozhane-1908.csv"
+  },
+  {
+   "label": "CSV · присоединившиеся 1905–1909",
+   "href": "data/parishes/zuprany-kasciol/prihozhane-1909.csv"
   }
  ],
  "alt": "Жупраны Жупраны Župrany Zhuprany Żuprany костёл касцёл kościół прихожане Жупранский костёл Петра и Павла Богушевич",
@@ -62,9 +82,9 @@
    "sex": "f",
    "sec": "lists",
    "what": {
-    "ru": "список прихожан 1908",
-    "be": "спіс парафіян 1908",
-    "en": "list of parishioners, 1908"
+    "ru": "список прихожан 1908 и алфавит присоединившихся 1905–1909",
+    "be": "спіс парафіян 1908 і алфавіт далучаных 1905–1909",
+    "en": "list of parishioners, 1908, and converts, 1905–1909"
    },
    "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
   },
@@ -73,9 +93,9 @@
    "sex": "m",
    "sec": "lists",
    "what": {
-    "ru": "список прихожан 1908",
-    "be": "спіс парафіян 1908",
-    "en": "list of parishioners, 1908"
+    "ru": "список прихожан 1908 и алфавит присоединившихся 1905–1909",
+    "be": "спіс парафіян 1908 і алфавіт далучаных 1905–1909",
+    "en": "list of parishioners, 1908, and converts, 1905–1909"
    },
    "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
   }
