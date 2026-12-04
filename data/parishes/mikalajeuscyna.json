@@ -11,11 +11,11 @@
   "en": "Church of Mikalajeŭščyna · Minsk district"
  },
  "rite": "east",
- "panorama": null,
+ "panorama": "img/mikalajeuscyna-panorama.webp",
  "description": {
-  "ru": "Православная Никольская церковь в Николаевщине (1-е Столбцовское благочиние; до 1920-х — Минский уезд). В индексе — исповедная ведомость за 1929 год (ЛГИА, ф. 605, оп. 12, д. 2486): 1130 человек по дворам, с причтом. Населённый пункт в ведомости не назван: дворы 1–204 идут одной нумерацией — по-видимому, само село. Индекс составлен с помощью ИИ; записи даны как в источнике.",
-  "be": "Праваслаўная Мікольская царква ў Мікалаеўшчыне (1-я Стаўбцоўская благачыння; да 1920-х — Мінскі павет). У індэксе — спавядальная ведамасць за 1929 год (ЛДГА, ф. 605, воп. 12, спр. 2486): 1130 чалавек па дварах, з прычтам. Населены пункт у ведамасці не названы: двары 1–204 ідуць адной нумарацыяй — відаць, само сяло. Індэкс складзены з дапамогай ШІ; запісы пададзены як у крыніцы.",
-  "en": "Orthodox St Nicholas church in Mikalajeŭščyna (1st Stoŭbcy deanery; formerly Minsk district). The index is the confession list for 1929 (LVIA, fond 605, inv. 12, file 2486): 1130 people by household, including the clergy. The locality is not named in the list: households 1–204 are numbered in one series, apparently the village itself. Indexed with AI; records are given as in the source."
+  "ru": "Православная Никольская церковь в Николаевщине (1-е Столбцовское благочиние; до 1920-х — Минский уезд). В индексе — исповедная ведомость за 1929 год (ЛГИА, ф. 605, оп. 12, д. 2486): 1129 человек по дворам, с причтом. Населённый пункт в ведомости не назван: дворы 1–204 идут одной нумерацией — по-видимому, само село. Индекс составлен с помощью ИИ; записи даны как в источнике.",
+  "be": "Праваслаўная Мікольская царква ў Мікалаеўшчыне (1-я Стаўбцоўская благачыння; да 1920-х — Мінскі павет). У індэксе — спавядальная ведамасць за 1929 год (ЛДГА, ф. 605, воп. 12, спр. 2486): 1129 чалавек па дварах, з прычтам. Населены пункт у ведамасці не названы: двары 1–204 ідуць адной нумарацыяй — відаць, само сяло. Індэкс складзены з дапамогай ШІ; запісы пададзены як у крыніцы.",
+  "en": "Orthodox St Nicholas church in Mikalajeŭščyna (1st Stoŭbcy deanery; formerly Minsk district). The index is the confession list for 1929 (LVIA, fond 605, inv. 12, file 2486): 1129 people by household, including the clergy. The locality is not named in the list: households 1–204 are numbered in one series, apparently the village itself. Indexed with AI; records are given as in the source."
  },
  "chartNote": {
   "ru": "исповедная ведомость за 1929 год",
@@ -27,7 +27,7 @@
   {
    "code": "ЛГИА (LVIA), ф. 605, оп. 12, д. 2486",
    "years": "1929",
-   "records": "исповедная ведомость 1130 чел.",
+   "records": "исповедная ведомость 1129 чел.",
    "link": ""
   }
  ],
