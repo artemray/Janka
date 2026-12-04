@@ -17,9 +17,9 @@
    "en": "Krasne commune · Mołodeczno county"
   },
   "description": {
-   "ru": "Списки избирателей избирательного участка № 10 — местечко Красное и соседние деревни Красненской гмины Молодечненского повета, 1935 год (ЗГАМол, ф. 393, оп. 2, д. 10, 36 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт, номер дома и с какого времени живёт там; записи по-польски. Зачёркнутые в списке строки отмечены в колонке «Выбыл». {N} человек из {M} населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
-   "be": "Спісы выбаршчыкаў выбарчага ўчастка № 10 — мястэчка Краснае і суседнія вёскі Красненскай гміны Маладзечанскага павета, 1935 год (ЗДАМал, ф. 393, воп. 2, спр. 10, 36 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт, нумар дома і з якога часу жыве там; запісы па-польску. Закрэсленыя ў спісе радкі пазначаны ў калонцы «Выбыў». {N} чалавек з {M} населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
-   "en": "Voter lists of polling district No. 10 — the town of Krasnaje and nearby villages, Krasne commune, Mołodeczno county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 10, 36 leaves). For each voter: surname and name, year of birth, occupation, locality, house number and since when resident there; entries in Polish. Lines struck out in the list are marked in the “Left” column. {N} people from {M} localities. Indexed by hand; records are given as in the source."
+   "ru": "Списки избирателей избирательного участка № 10 — местечко Красное и соседние деревни Красненской гмины Молодечненского повета, 1935 год (ЗГАМол, ф. 393, оп. 2, д. 10, 36 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт, номер дома и с какого времени живёт там; записи по-польски. Зачёркнутые в списке строки отмечены в колонке «Выбыл». {N} человек из {M} населённых пунктов. Индекс сделан с помощью ИИ и не сверен; записи даны как в источнике.",
+   "be": "Спісы выбаршчыкаў выбарчага ўчастка № 10 — мястэчка Краснае і суседнія вёскі Красненскай гміны Маладзечанскага павета, 1935 год (ЗДАМал, ф. 393, воп. 2, спр. 10, 36 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт, нумар дома і з якога часу жыве там; запісы па-польску. Закрэсленыя ў спісе радкі пазначаны ў калонцы «Выбыў». {N} чалавек з {M} населеных пунктаў. Індэкс зроблены з дапамогай ШІ і не звераны; запісы пададзены як у крыніцы.",
+   "en": "Voter lists of polling district No. 10 — the town of Krasnaje and nearby villages, Krasne commune, Mołodeczno county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 10, 36 leaves). For each voter: surname and name, year of birth, occupation, locality, house number and since when resident there; entries in Polish. Lines struck out in the list are marked in the “Left” column. {N} people from {M} localities. Indexed with AI, not checked; records are given as in the source."
   },
   "srcCode": "ЗГАМол, ф. 393, оп. 2, д. 10",
   "srcDoc": "Списки избирателей избирательного участка № 10, м. Красное Красненской гмины (1935)",
@@ -146,5 +146,6 @@
     "Krasne nad Uszą"
    ]
   }
- ]
+ ],
+ "ai": true
 }

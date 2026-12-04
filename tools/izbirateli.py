@@ -134,7 +134,7 @@ for i, x in enumerate(rows, 1):
     out.append({'ID': f'{PFX}-{i:04d}', 'Ревизия': str(YEAR), 'Год': str(YEAR), '№': str(num[p['ru']]), 'Населённый пункт': p['ru'], 'Категория': x['cat'], 'Двор': x['dvor'],
                 'Прежн. №': '', 'Фамилия (как в сказке)': x['fam'], 'Фамилия (норм.)': x['fam'].replace(' (?)', ''), 'Имя': x['name'], 'Отчество': x['otch'], 'Родство': '',
                 'Пол': sex(x['name'], x['fam']), 'Лет прежн.': '', 'Выбыл': x.get('vyb', ''), 'Лет ныне': x['age'], 'Год рожд. (расч.)': x['born'], 'Польск.': x['pol'],
-                'Лист': x['list'], 'Проверено': 'да'})
+                'Лист': x['list'], 'Проверено': '' if C.get('ai') else 'да'})
 D = P('data/docs', KEY); os.makedirs(D, exist_ok=True)
 def wcsv(path, head, rs):
     with open(path, 'w', encoding='utf-8', newline='') as f: w = csv.DictWriter(f, head); w.writeheader(); w.writerows(rs)
