@@ -153,6 +153,10 @@ r = call(A, 'osmAdd', target='o:999000002'); check('osmAdd: место OSM на 
 r = call(B, 'sostavEdit', p=P, place=V4, op='add', name='Проба'); check('sostavEdit: деревня в приход', r, r.get('ok') and V4 in r.get('sostav', {}).get(P, {}).get('add', {}))
 r = call(B, 'sostavEdit', p=P, place=V4, op='remove'); check('sostavEdit: убрать', r, r.get('ok') and V4 in r.get('sostav', {}).get(P, {}).get('del', []))
 r = call(D, 'volostEdit', w=W, place=V4, op='add', name='Проба'); check('volostEdit: деревня в волость', r, r.get('ok') and r.get('volosti', {}).get('add', {}).get(V4) == W)
+r0 = r
+r = call(D, 'volostEdit', w=W, place=V4, op='check', name='Проба'); vv = r.get('volosti', {})
+check('volostEdit check: «Верно»', r, r.get('ok') and vv.get('ok', {}).get(V4) == W and vv.get('add', {}).get(V4) == W and vv.get('del') == r0.get('volosti', {}).get('del'))
+r = call(D, 'volostEdit', w=W + '-net', place=V4, op='check'); check('volostEdit check: чужая волость', r, not r.get('ok') and r.get('err') in ('forbidden', 'data'), r.get('err', ''))
 r = call(D, 'volostEdit', w=W, place=V3, op='remove'); check('volostEdit: занятую не убрать', r, not r.get('ok') and r.get('err') in ('owned', 'records', 'mentions', 'memories'), r.get('err', ''))
 r = call(D, 'volostNew', w=W, ru='Пробный хутор', slug='probny-hutar', why='проба: упомянут в ревизии 1834 года, лист 12', lat=53.7, lng=27.3)
 check('volostNew: новый хутор', r, r.get('ok') and r.get('target', '').startswith('v:probny-hutar'))

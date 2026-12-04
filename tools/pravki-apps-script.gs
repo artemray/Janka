@@ -989,8 +989,11 @@ function volostSheet() {
 }
 function volostMap() {
   if (MEMO && MEMO.__vol) return MEMO.__vol;
-  const sh = ss().getSheetByName('Состав волостей'), last = {}, m = { add: {}, del: {}, names: {} };
-  if (sh) sh.getDataRange().getValues().slice(1).forEach((r, i) => { const w = String(r[1]).replace(/^w:/, ''), t = toV(String(r[3])); if (w && t) last[w + '|' + t] = [i, String(r[2]).trim(), String(r[4] || '')]; });   // o:, ставшие v:, — как v: (01.12.2026)
+  const sh = ss().getSheetByName('Состав волостей'), last = {}, m = { add: {}, del: {}, names: {}, ok: {} };   /* ok — «Верно» (проверена), всегда есть: по нему страница знает, что сервер умеет «Верно» (04.12.2026) */
+  if (sh) sh.getDataRange().getValues().slice(1).forEach((r, i) => { const w = String(r[1]).replace(/^w:/, ''), t = toV(String(r[3])), op = String(r[2]).trim();
+    if (!w || !t) return;
+    if (op === 'проверена') { m.ok[t] = w; return; }   /* «Верно» не меняет состав: add/del считаются без этих строк */
+    last[w + '|' + t] = [i, op, String(r[4] || '')]; });   // o:, ставшие v:, — как v: (01.12.2026)
   Object.keys(last).sort((a, b) => last[a][0] - last[b][0]).forEach((k) => { const [w, t] = k.split('|'), [, op, nm] = last[k];
     if (op === 'убрана') { if (m.add[t] === w) delete m.add[t]; m.del[t] = w; } else { m.add[t] = w; if (m.del[t] === w) delete m.del[t]; if (nm) m.names[t] = nm; } });
   if (MEMO) MEMO.__vol = m; return m;
@@ -1000,7 +1003,7 @@ function volostMap() {
 function volAdded(uid) {   /* счёт по всем людям — один раз за запрос (MEMO.__va): рейтинг зовёт wallet для каждого человека */
   if (!(MEMO && MEMO.__va)) {
     const sh = ss().getSheetByName('Состав волостей'), n = {};
-    if (sh) { const last = {}; sh.getDataRange().getValues().slice(1).forEach((r) => { const k = String(r[1]) + '|' + String(r[3]); if (String(r[1]) && String(r[3])) last[k] = [String(r[2]).trim(), String(r[7])]; });
+    if (sh) { const last = {}; sh.getDataRange().getValues().slice(1).forEach((r) => { const k = String(r[1]) + '|' + String(r[3]); if (String(r[1]) && String(r[3]) && String(r[2]).trim() !== 'проверена') last[k] = [String(r[2]).trim(), String(r[7])]; });
       Object.keys(last).forEach((k) => { if (last[k][0] === 'добавлена') n[last[k][1]] = (n[last[k][1]] || 0) + 1; }); }
     if (!MEMO) return n[uid] || 0;
     MEMO.__va = n;
@@ -1021,7 +1024,7 @@ function volostRow(w, op, place, name, why, u) {
 }
 function volostEdit(d, u) {
   const w = s(d.w, 80).replace(/^w:/, ''), to = s(d.to, 80).replace(/^w:/, ''), place = toV(s(d.place, 80));
-  const op = d.op === 'remove' ? 'убрана' : d.op === 'add' ? 'добавлена' : d.op === 'move' ? 'move' : '';
+  const op = d.op === 'remove' ? 'убрана' : d.op === 'add' ? 'добавлена' : d.op === 'move' ? 'move' : d.op === 'check' ? 'проверена' : '';   /* check — «Верно» в «Проверить волости 1909 г.» (04.12.2026): без грошей */
   if (!/^[a-z0-9-]+$/.test(w) || !/^(v:[a-z0-9-]+|o:\d+)$/.test(place) || !op || (op === 'move' && !/^[a-z0-9-]+$/.test(to))) return { ok: false, err: 'data' };
   if (!canVolost(u.localId, w) || (op === 'move' && !canVolost(u.localId, to))) return { ok: false, err: 'forbidden' };
   if (op === 'убрана') {   /* убрать можно только пустую деревню: без дедича, записей, упоминаний в документах и воспоминаний (решение автора 01.12.2026); перенос — можно */
@@ -1029,6 +1032,7 @@ function volostEdit(d, u) {
     if (busy) return { ok: false, err: busy };
   }
   if (op === 'добавлена' && volostOf(place) === 'w:' + w) return { ok: false, err: 'dup' };   /* уже в этой волости */
+  if (op === 'проверена' && volostOf(place) !== 'w:' + w) return { ok: false, err: 'data' };   /* «Верно» — только той волости, где место стоит сейчас */
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
   try {
     if (op === 'move') { volostRow(w, 'убрана', place, d.name, d.why, u); volostRow(to, 'перенесена', place, d.name, d.why, u); }   // перенос монет не даёт

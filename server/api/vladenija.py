@@ -149,11 +149,13 @@ def build(db):
         if op == 'убрана': e['del'].append(t)
         else: e['add'][t] = nm
     # состав волостей (volostMap)
-    lastv = {}
+    lastv, okv = {}, {}
     for i, r in enumerate(SV or []):
         w, t = re.sub('^w:', '', S(r[1])), toV(S(r[3]))
-        if w and t: lastv[w + '|' + t] = [i, S(r[2]).strip(), S(r[4])]
-    vol = {'add': {}, 'del': {}, 'names': {}}
+        if not (w and t): continue
+        if S(r[2]).strip() == 'проверена': okv[t] = w; continue   # «Верно» не меняет состав (04.12.2026)
+        lastv[w + '|' + t] = [i, S(r[2]).strip(), S(r[4])]
+    vol = {'add': {}, 'del': {}, 'names': {}, 'ok': okv}
     for k in sorted(lastv, key=lambda k: lastv[k][0]):
         w, t = k.split('|', 1); _, op, nm = lastv[k]
         if op == 'убрана':

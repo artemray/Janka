@@ -187,11 +187,13 @@ class Z:
 
     def volost_map(self):
         def f():
-            last = {}
+            last, ok = {}, {}
             for i, r in enumerate(self.R('Состав волостей')):
                 w, t = re.sub('^w:', '', S(r[1])), self.toV(S(r[3]))
-                if w and t: last[w + '|' + t] = [i, S(r[2]).strip(), S(r[4])]
-            m = {'add': {}, 'del': {}, 'names': {}}
+                if not (w and t): continue
+                if S(r[2]).strip() == 'проверена': ok[t] = w; continue
+                last[w + '|' + t] = [i, S(r[2]).strip(), S(r[4])]
+            m = {'add': {}, 'del': {}, 'names': {}, 'ok': ok}
             for k in sorted(last, key=lambda k: last[k][0]):
                 w, t = k.split('|', 1); _, op, nm = last[k]
                 if op == 'убрана':
@@ -408,7 +410,7 @@ class Z:
         def f():
             last, n = {}, {}
             for r in self.R('Состав волостей'):
-                if S(r[1]) and S(r[3]): last[S(r[1]) + '|' + S(r[3])] = [S(r[2]).strip(), S(r[7])]
+                if S(r[1]) and S(r[3]) and S(r[2]).strip() != 'проверена': last[S(r[1]) + '|' + S(r[3])] = [S(r[2]).strip(), S(r[7])]
             for op, u in last.values():
                 if op == 'добавлена': n[u] = n.get(u, 0) + 1
             return n
