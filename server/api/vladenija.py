@@ -3,7 +3,7 @@
 Источник — зеркало таблицы «Янка — правки посетителей» в базе (обновляется каждые 5 минут).
 Пока это только чтение: записывает по-прежнему Apps Script в таблицу.
 """
-import datetime as dt, re, time
+import datetime as dt, json, os, re, time
 from zoneinfo import ZoneInfo
 TZ = ZoneInfo('America/Los_Angeles')   # часовой пояс таблицы правок (время в «Вестях» — тихоокеанское)
 import psycopg
@@ -12,6 +12,18 @@ PRAVKI = '1gdwLJweHuFZLQPu2fTuSMMgudLiKE-3a5DtPTJK-h-g'
 GK = 'великий князь'
 PF = {'ru': 'название ru', 'be': 'название be', 'en': 'название en', 'pt': 'точка', 'merge': 'объединить'}
 _cache = {'t': 0, 'v': None}
+_os = {'mt': 0, 'v': {}}
+REPO = os.environ.get('JANKA_REPO', '/srv/janka/repo')
+
+
+def osm_site():
+    """узлы OSM, ставшие местами сайта (data/mesta-vybor.json, поле s): {osm: id места} — одна деревня, один адрес (04.12.2026)"""
+    f = os.path.join(REPO, 'data/mesta-vybor.json')
+    try:
+        mt = os.path.getmtime(f)
+        if mt != _os['mt']: _os['v'] = json.load(open(f, encoding='utf-8')).get('s') or {}; _os['mt'] = mt
+    except Exception: pass
+    return _os['v']
 
 
 def S(v):
@@ -62,10 +74,16 @@ def build(db):
         if (o and not re.fullmatch(r'\d+', o)) or not re.fullmatch('[a-z0-9-]+', v): continue
         by[v] = {'osm': o, 'ru': S(r[3]), 'be': S(r[4]), 'en': S(r[5]), 'lat': num(r[6]) or None, 'lng': num(r[7]) or None, 'why': S(r[10])}
         if o: osm[o] = v
-    def toV(t):
-        m = re.fullmatch(r'o:(\d+)', S(t))
-        if not m: return t
-        v = osm.get(m.group(1)); return 'v:' + v if v else t
+        st = osm_site().get(o) if o else None
+        if st and st != v: by[v]['merge'] = 'v:' + st   # узел OSM потом стал местом сайта — двойник (04.12.2026)
+    OS = osm_site()
+    def toV(t):   # как toV в Apps Script: o: места сайта и двойники — адресом места сайта
+        t = S(t); m = re.fullmatch(r'o:(\d+)', t)
+        if m:
+            if OS.get(m.group(1)): return 'v:' + OS[m.group(1)]
+            v = osm.get(m.group(1)); return toV('v:' + v) if v else t
+        m = re.fullmatch(r'v:([a-z0-9-]+)', t); n = by.get(m.group(1)) if m else None
+        return n['merge'] if n and n.get('merge') else t
     # принятые правки (acceptedBy через editGroups)
     groups, order = {}, []
     for r in E:
@@ -84,7 +102,7 @@ def build(db):
     for r in L:
         st = norm_rank(r[5])
         if st == 'крестьянин': continue
-        uid = S(r[0]); ls = [x.strip() for x in S(r[6]).split(',') if x.strip()]
+        uid = S(r[0]); ls = [toV(x.strip()) for x in S(r[6]).split(',') if x.strip()]
         if not ls: continue
         for t in ls:
             o.setdefault(t, uid)
@@ -123,7 +141,7 @@ def build(db):
     # состав приходов (sostavMap)
     last = {}
     for r in SP or []:
-        p, t = S(r[1]), S(r[3])
+        p, t = S(r[1]), toV(S(r[3]))
         if p and t: last[p + '|' + t] = [S(r[2]).strip(), S(r[4])]
     sostav = {}
     for k, (op, nm) in last.items():
@@ -145,6 +163,7 @@ def build(db):
             vol['add'][t] = w
             if vol['del'].get(t) == w: del vol['del'][t]
             if nm: vol['names'][t] = nm
+    os_ = {t: 1 for t in os_ if not OS.get(t[2:])}   # узел, ставший местом сайта, отдельной точкой не выводится
     return {'ok': True, 'owners': o, 'kal': kal, 'people': people, 'places': places, 'osm': list(os_), 'newp': by,
             'gk': gk, 'sostav': sostav, 'volosti': vol, 'src': 'база'}
 
