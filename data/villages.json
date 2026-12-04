@@ -57168,10 +57168,40 @@
   "lat": 52.316672,
   "lng": 25.609241,
   "parish": "motal",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "mot-inv-1803",
+    "year": 1803,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 811,
+    "households": 148,
+    "m": 392,
+    "f": 419,
+    "label": {
+     "ru": "инв. 1803",
+     "be": "інв. 1803",
+     "en": "inv. 1803"
+    }
+   },
+   {
+    "key": "mot-inv-1829",
+    "year": 1829,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 178,
+    "households": 178,
+    "m": 178,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1829",
+     "be": "інв. 1829",
+     "en": "inv. 1829"
+    }
+   }
+  ],
   "page": true,
   "alt": "Мотоль Моталь Motaĺ Motal Motol Motoł",
-  "manual": true,
   "region": {
    "ru": "Пинский уезд, Минская губерния",
    "be": "Пінскі павет, Мінская губерня",
