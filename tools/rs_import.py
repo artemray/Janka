@@ -118,7 +118,7 @@ for i, x in enumerate(out, 1):
     x['ID'] = f'{PFX}-R{YEAR}-{i:04d}'; num[x['Населённый пункт']] += 1; x['№'] = str(num[x['Населённый пункт']])
 D = P('data/docs', KEY); os.makedirs(D, exist_ok=True)
 def wcsv(path, head, rows):
-    with open(path, 'w', encoding='utf-8', newline='') as f: w = csv.DictWriter(f, head); w.writeheader(); w.writerows(rows)
+    with open(path, 'w', encoding='utf-8', newline='') as f: w = csv.DictWriter(f, head, extrasaction='ignore'); w.writeheader(); w.writerows(rows)
 ALL = out
 zp = os.path.join(D, 'zhiteli.csv')
 if a.merge and os.path.exists(zp):   # другие годы документа остаются (общий zhiteli.csv)

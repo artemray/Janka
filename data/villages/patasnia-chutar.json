@@ -1,0 +1,127 @@
+{
+ "id": "patasnia-chutar",
+ "name": {
+  "ru": "Поташня (хутор)",
+  "be": "Паташня (хутар)",
+  "en": "Patašnia (chutar)"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Поташня (хутор) Паташня (хутар) Patašnia (chutar) хутор Пат... хутор Поташня Поташня Паташня",
+ "region": {
+  "ru": "Хойникская волость, Речицкий уезд",
+  "be": "Хойніцкая воласць, Рэчыцкі павет",
+  "en": "Chojnickaja volost, Rečycki district"
+ },
+ "docs": [
+  {
+   "key": "ptn-1930",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Похозяйственная книга",
+    "be": "Пагаспадарчая кніга",
+    "en": "Household register"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "1930 · Хойникский район (бывш. Речицкий уезд)",
+    "be": "1930 · Хойніцкі раён (былы Рэчыцкі павет)",
+    "en": "1930 · Chojniki district (former Rečyca district)"
+   },
+   "description": {
+    "ru": "Похозяйственная книга 1930 года: деревня Старая Поташня, посёлки Прополовица и Новая Поташня, хутор Поташня (Хойникский район; до 1920-х — Речицкий уезд Минской губернии). По дворам: глава хозяйства и члены семьи с отношением к главе и возрастом. В индексе дворы 1–28 и 34–41. Индекс составлен с помощью ИИ, записи переданы в написании книги (по-белорусски).",
+    "be": "Пагаспадарчая кніга 1930 года: вёска Старая Паташня, пасёлкі Прапалавіца і Новая Паташня, хутар Паташня (Хойніцкі раён; да 1920-х — Рэчыцкі павет Мінскай губерні). Па дварах: гаспадар і члены сям’і з адносінамі да гаспадара і ўзростам. У індэксе двары 1–28 і 34–41. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі.",
+    "en": "Household register of 1930: the village of Staraja Patašnia, the settlements of Prapalavica and Novaja Patašnia, and the Patašnia farmstead (Chojniki district; until the 1920s Rečyca district, Minsk governorate). By household: the head and family members with their relation to the head and age. The index covers households 1–28 and 34–41. The index was made with AI; entries keep the spelling of the register (Belarusian)."
+   },
+   "csv": {
+    "zhiteli": "data/docs/ptn/zhiteli.csv",
+    "itogi": "data/docs/ptn/itogi.csv",
+    "familii": "data/docs/ptn/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НАРБ, ф. 48, оп. 1, д. 5115",
+     "doc": "Похозяйственная книга, 1930 г. (Старая Поташня, Прополовица, Новая Поташня, хутор Поташня; Хойникский район)",
+     "years": "1930",
+     "leaves": "",
+     "records": "жители 157",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "drewo",
+     "sex": "m",
+     "what": {
+      "ru": "похозяйственная книга 1930",
+      "be": "пагаспадарчая кніга 1930",
+      "en": "household register, 1930"
+     },
+     "uid": "7IuFdEFNXERGRPDGnGfOatFQ5FA2"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/ptn-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/ptn.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/ptn/zhiteli.csv"
+    }
+   ],
+   "kindWord": {
+    "ru": "перепись",
+    "be": "перапіс",
+    "en": "census"
+   },
+   "tab": {
+    "ru": "Перепись",
+    "be": "Перапіс",
+    "en": "Census"
+   },
+   "tabShort": {
+    "ru": "перепись",
+    "be": "перапіс",
+    "en": "census"
+   },
+   "year": "1930",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Поташня (хутор)"
+    ],
+    "main": [
+     "Поташня (хутор)"
+    ],
+    "year": "1930"
+   },
+   "findKeys": null,
+   "siblings": [
+    "staraja-patasnia",
+    "prapalavica",
+    "novaja-patasnia",
+    "patasnia-chutar"
+   ],
+   "srcYear": "1930",
+   "leavesWord": {
+    "ru": "л.",
+    "be": "арк.",
+    "en": "ff."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ]
+}

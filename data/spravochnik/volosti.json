@@ -2085,7 +2085,11 @@
   "en": "Chojnickaja volost",
   "uezd": "recycki",
   "places": [
-   "v:chojniki"
+   "v:chojniki",
+   "v:staraja-patasnia",
+   "v:prapalavica",
+   "v:novaja-patasnia",
+   "v:patasnia-chutar"
   ]
  },
  "cholmieckaja": {

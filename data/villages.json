@@ -58020,5 +58020,165 @@
    "en": "Amchinicy village council, Lupałava district, Mahiloŭ okrug (1925); now Mahiloŭ district"
   },
   "osmId": "243042494"
+ },
+ {
+  "id": "staraja-patasnia",
+  "name": {
+   "ru": "Старая Поташня",
+   "be": "Старая Паташня",
+   "en": "Staraja Patašnia"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 51.897621,
+  "lng": 29.814071,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ptn-1930",
+    "year": 1930,
+    "kind": "list",
+    "state": "indexed",
+    "n": 104,
+    "households": 22,
+    "m": 49,
+    "f": 55,
+    "label": {
+     "ru": "список 1930",
+     "be": "спіс 1930",
+     "en": "list 1930"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Старая Поташня Старая Паташня Staraja Patašnia д. Старая Поташня Паташня Potasznia",
+  "region": {
+   "ru": "Хойникская волость, Речицкий уезд",
+   "be": "Хойніцкая воласць, Рэчыцкі павет",
+   "en": "Chojnickaja volost, Rečycki district"
+  }
+ },
+ {
+  "id": "prapalavica",
+  "name": {
+   "ru": "Прополовица",
+   "be": "Прапалавіца",
+   "en": "Prapałavica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ptn-1930",
+    "year": 1930,
+    "kind": "list",
+    "state": "indexed",
+    "n": 19,
+    "households": 6,
+    "m": 13,
+    "f": 6,
+    "label": {
+     "ru": "список 1930",
+     "be": "спіс 1930",
+     "en": "list 1930"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Прополовица Прапалавіца Prapałavica пос. Прополовица",
+  "region": {
+   "ru": "Хойникская волость, Речицкий уезд",
+   "be": "Хойніцкая воласць, Рэчыцкі павет",
+   "en": "Chojnickaja volost, Rečycki district"
+  }
+ },
+ {
+  "id": "novaja-patasnia",
+  "name": {
+   "ru": "Новая Поташня",
+   "be": "Новая Паташня",
+   "en": "Novaja Patašnia"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ptn-1930",
+    "year": 1930,
+    "kind": "list",
+    "state": "indexed",
+    "n": 31,
+    "households": 7,
+    "m": 15,
+    "f": 16,
+    "label": {
+     "ru": "список 1930",
+     "be": "спіс 1930",
+     "en": "list 1930"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Новая Поташня Новая Паташня Novaja Patašnia пос. Новая Па... Поташня Паташня",
+  "region": {
+   "ru": "Хойникская волость, Речицкий уезд",
+   "be": "Хойніцкая воласць, Рэчыцкі павет",
+   "en": "Chojnickaja volost, Rečycki district"
+  }
+ },
+ {
+  "id": "patasnia-chutar",
+  "name": {
+   "ru": "Поташня (хутор)",
+   "be": "Паташня (хутар)",
+   "en": "Patašnia (chutar)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ptn-1930",
+    "year": 1930,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 1,
+    "m": 1,
+    "f": 2,
+    "label": {
+     "ru": "список 1930",
+     "be": "спіс 1930",
+     "en": "list 1930"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Поташня (хутор) Паташня (хутар) Patašnia (chutar) хутор Пат... хутор Поташня Поташня Паташня",
+  "region": {
+   "ru": "Хойникская волость, Речицкий уезд",
+   "be": "Хойніцкая воласць, Рэчыцкі павет",
+   "en": "Chojnickaja volost, Rečycki district"
+  }
  }
 ]
