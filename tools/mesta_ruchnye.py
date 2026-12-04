@@ -7,6 +7,11 @@ VP = os.path.join(R, 'data/villages.json')
 V = json.load(open(VP, encoding='utf-8'))
 have = {v['id']: v for v in V}
 KIND = {'ru': 'деревня', 'be': 'вёска', 'en': 'village'}
+# новые места — проверка адреса и соседей (tools/mesta_proverka.py, 04.12.2026); принято — запуск с --mesta-ok
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import mesta_proverka
+nov = [p for p in S if p['id'] not in have]
+if nov: mesta_proverka.proverit([{'id': p['id'], 'ru': p['name']['ru'], 'new': True, 'volost': p.get('volost'), 'doc': p.get('doc', ''), 'lat': p.get('lat'), 'lng': p.get('lng')} for p in nov],
+                               '', ok='--mesta-ok' in sys.argv)
 n = 0
 for p in S:
     f = os.path.join(R, f"data/villages/{p['id']}.json")

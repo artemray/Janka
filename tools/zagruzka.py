@@ -99,7 +99,7 @@ def vnesti(a):
         dedich = []
     elif a.vid in ('rs', 'inv', 'perepis'):
         if not a.cfg: sys.exit('нужен --cfg tools/rs/<key>.json (места «как в документе» → места сайта)')
-        o = run([PY, T('rs_import.py'), a.file, a.cfg, '--vid', a.vid] + common + (['--list', a.list] if a.list else []) + (['--ai'] if a.ai else []))
+        o = run([PY, T('rs_import.py'), a.file, a.cfg, '--vid', a.vid] + common + (['--list', a.list] if a.list else []) + (['--ai'] if a.ai else []) + (['--mesta-ok'] if a.mesta_ok else []))
         m = re.search(r'^(\S+): (\d+) строк.*уникальных строк файла (\d+)', o, re.M)
         key, n, u = m.group(1), int(m.group(2)), int(m.group(3))
         dedich = (re.search(r'^дедичество: (.*)$', o, re.M).group(1) or '').split(', ')
@@ -326,6 +326,7 @@ def main():
     v.add_argument('--map', action='append', default=[]); v.add_argument('--skip', action='append', default=[]); v.add_argument('--start', type=int, default=0)
     v.add_argument('--also', action='append', default=[], help='ещё отправитель «Имя|uid|f»: гроши и «Строк» делятся поровну')
     v.add_argument('--out', default='/tmp/zagruzka')
+    v.add_argument('--mesta-ok', action='store_true', help='замечания проверки мест приняты (спросили Артёма)')
     v.add_argument('--bez-naznachenij', dest='naznachat', action='store_false', help='не назначать калятара/дедича (Артём сказал не назначать)')
     t = sp.add_parser('tablica'); t.add_argument('key'); t.add_argument('id')
     sp.add_parser('vypusk')

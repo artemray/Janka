@@ -21,6 +21,7 @@ ap.add_argument('xlsx'); ap.add_argument('cfg'); ap.add_argument('--sender', req
 ap.add_argument('--sex', default='m'); ap.add_argument('--sheet', default=''); ap.add_argument('--list', default='')
 ap.add_argument('--vid', default='rs', choices=['rs', 'inv', 'perepis'])
 ap.add_argument('--merge', action='store_true', help='добавить год к уже внесённым годам документа (общий zhiteli.csv, 04.12.2026)')
+ap.add_argument('--mesta-ok', action='store_true', help='места проверены (замечания tools/mesta_proverka.py приняты)')
 ap.add_argument('--ai', action='store_true')   # ИИ-индексация — без «Проверено»; ручная — «да» (правило автора 30.11.2026)
 a = ap.parse_args()
 C = json.load(open(a.cfg, encoding='utf-8'))
@@ -157,6 +158,11 @@ TAB = {'inv': {'ru': 'Инвентарь', 'be': 'Інвентар', 'en': 'Inve
 TABS = {'inv': {'ru': 'инв.', 'be': 'інв.', 'en': 'inv.'}, 'perepis': {'ru': 'перепись', 'be': 'перапіс', 'en': 'census'}}.get(a.vid)
 KWORD = {'inv': {'ru': 'инвентарь', 'be': 'інвентар', 'en': 'inventory'}, 'perepis': {'ru': 'перепись', 'be': 'перапіс', 'en': 'census'}}.get(a.vid)
 VP = P('data/villages.json'); V = json.load(open(VP, encoding='utf-8')); have = {v['id']: i for i, v in enumerate(V)}
+# проверка мест до записи (04.12.2026): адрес нового места — «название-волость»/«название-документ», дальние и неоднозначные привязки — спросить
+sys.path.insert(0, P('tools')); import mesta_proverka
+mesta_proverka.proverit([{'id': pid, 'ru': p['ru'], 'new': pid not in have, 'volost': None if p.get('noVolost') else p.get('volost', C['volost']),
+    'lat': float(osm[p['osm']]['lat']) if p.get('osm') in osm else None, 'lng': float(osm[p['osm']]['lon']) if p.get('osm') in osm else None}
+    for pid, p in places_used.items()], KEY, ok=a.mesta_ok)
 KIND = {'village': {'ru': 'деревня', 'be': 'вёска', 'en': 'village'}, 'town': {'ru': 'местечко', 'be': 'мястэчка', 'en': 'small town'}}
 sibs = list(places_used)
 for pid, p in places_used.items():
