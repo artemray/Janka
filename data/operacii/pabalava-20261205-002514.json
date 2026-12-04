@@ -1,0 +1,19 @@
+{
+ "key": "pabalava-20261205-002514",
+ "doc": "pabalava",
+ "credit": [
+  {
+   "uid": "Onaqnbx8lOUVSr4clr9YkeeGGXG3",
+   "coins": 51,
+   "why": "метрические книги 1789–1802 (ИИ): 513 уникальных строк, 1 за 10",
+   "place": "p:pabalava",
+   "rows": 513
+  }
+ ],
+ "appoint": [
+  {
+   "land": "p:pabalava",
+   "uid": "Onaqnbx8lOUVSr4clr9YkeeGGXG3"
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-# Поболово — метрические книги 1747–1802 (НИАБ, ф. 136, оп. 13, дд. 643, 659, 671)
+# Поболово — метрические книги 1747–1802 (НИАБ, ф. 136, оп. 13, дд. 643, 659, 671, 672)
 Индекс сайта «Янка | Janka» (jankaby.com). Записи — в написании книги; «(?)» — неуверенное чтение. Индекс составлен с помощью ИИ.
 Колонки: ID — номер записи на сайте; № — номер акта; Лист — лист дела; Кадр — кадр скана; Дело — шифр дела НИАБ (ф. 136, оп. 13).
 
@@ -1135,8 +1135,521 @@ PAB-B-0020,20,8 (?),1778-??-28 (?),1778,Małsteiu (?),,,Paraską Donaumowną (?)
 PAB-B-0021,21,8 (?),1778-??-28 (?),1778,Teodoru,,,Marią Andreiową,,,,,Iwan Sachanowicz; Stefan Kołos,,,12.jpg,136-13-659
 PAB-B-0022,22,8 (?),1780-11-14 (?),1780,Feodozowi,,,Katerzyno Rybakowicz,,,,,Jakow Bruchawiecki; Chwiedor Bruchawiecki,,,12.jpg,136-13-659
 PAB-B-0023,23,8 (?),1781-01-10 (?),1781,Andreiu Szynkiewiczowi,,,Marianna Parachniewiczowne (?),,,,,Kasy[a]n Szynkiewicz (?); Ławryn Lenkiewicz (?),,,12.jpg,136-13-659
+PAB-B-0024,1,1,1789-01-21 (?),1789,"Ihnatu Grabowskiemu, młodzianowi ze wsi Słobody Kołodziedzney (?)",,,"Annie Siemienownie, Pannie z teyże wsi",,,,,Karnieju Hubski[m] (?) y Uscimu Żytkiewiczu,,,058.jpg,136-13-672
+PAB-B-0025,2,1,1789-01-21 (?),1789,"Stasiu Skirmantu, młodzianowi ze wsi Krasnego Brzegu",,,"Jewdokiy Romaniąkowey, Pannie z teyże wsi",,,,,Dziemianu Rodczanku (?) y Siemionu Skirmantu,,,058.jpg,136-13-672
+PAB-B-0026,3,1,1789-01-21 (?),1789,"Iwanu Romaniąku, młodzianowi ze wsi Krasnego Brzegu",,,"Choesze (?) Nowickownie, Pannie z teyże wsi",,,,,Sawku Romaniąku y sieńkieju (?) Skirmantu,,,058.jpg,136-13-672
+PAB-B-0027,4,1 об.,1789-05-20,1789,"Kasieju Chudaleju, młodzianowi ze wsi Ostrowia",,,"Jewdokiy Parachniewiczownie, Pannie z teyże wsi",,,,,Andreju Chudaleju y Andreju Szankiewiczu,,,056.jpg,136-13-672
+PAB-B-0028,5,1 об.,1789-05-21,1789,"Anapieju Ceykowcu, wdowcowi ze wsi Ostrowia",,,"Ułanie Zachodzey, wdowie z teyże wsi",,,,,Prakopu Wojtu (?) y Iwanu Samowstiemu (?),,,056.jpg,136-13-672
+PAB-B-0029,6,1 об.,1789-05-23,1789,"Witu Puńkiewiczu, młodzianowi z miasteczka Pobołowa",,,"Annie Lemkiewiczownie (?), Pannie z teyże wsi",,,,,Andreju Kankiewiczu y Hryszku Szynkiewiczu,,,056.jpg,136-13-672
+PAB-B-0030,7,2,1789-11-03,1789,"Aheju Bruchowieckiemu, młodzianowi ze wsi Popowiec",,,"Ułanie Jakowownie, Pannie z teyże wsi",,,,,Chwiedoru Kuczynskim y Ihnatu Szwarcu,,,056.jpg,136-13-672
+PAB-B-0031,8,2,1790-11-08 (?),1790,"Wasilu Sciepanowemu, młodzianowi ze wsi Omelni",,,"Ahapie Toukaczownie, Pannie z teyże wsi",,,,,Iwanu Toukaczu y Sciepanu Zachodzemu,,,056.jpg,136-13-672
+PAB-B-0032,9,2,1790-11-08 (?),1790,"Wasilu Romanowiczowi, młodzianowi ze wsi Omelni",,,"Chwiedorze Zygierowiczownie, Pannie z teyże wsi",,,,,Chodowiczowi y Iwanu Taukaczu,,,056.jpg,136-13-672
+PAB-B-0033,10,2,1790-11-11 (?),1790,"Jakubowi Leszczynskiemu, młodzianowi ze wsi Dworca",,,"Chadosi Żyłkiewiczownie, Pannie z teyże wsi",,,,,Ławreniu Żyłkiewicz[u] y Julian[u] Leszczynskiemu (?),,,056.jpg,136-13-672
+PAB-B-0034,11,2 об.,1790-11-15,1790,"Citowi Kozaczęku, młodzianowi ze wsi Dworca",,,"Nastazyi Lisieckiey, Pannie z teyże wsi",,,,,Chwiedaru Pilipiąku y Jakowu Kozacząku,,,054.jpg,136-13-672
+PAB-B-0035,12,2 об.,1790-11-15,1790,"Andreiu Harłaczu, młodzianowi ze wsi Dworca",,,"Elenie Kalewiczkownie, Pannie",,,,,"Chwiedoru Puhaczu, Pawluku Kalinowiczku",,,054.jpg,136-13-672
+PAB-B-0036,13,2 об.,1790-11-15,1790,"Harasimu Kutaiowomu, młodzianowi ze wsi Słobodki",,,"Jelenie Chodkiewiczownie, Pannie",,,,,Mataiciu Kozacząku y Matewieju Kataiaku,,,054.jpg,136-13-672
+PAB-B-0037,14,3,1791-01-18,1791,"Parchomu Chromianiuku, wdowcowi z miasteczka Pobołowa",,,"Annie Szankiewiczownie, Pannie ze wsi Ostrowia",,,,,Jakowu Pahniku (?) y Jurku Kałąciąku (?),,,054.jpg,136-13-672
+PAB-B-0038,15,3,1791-02-02,1791,"Charytonu Jezypowemu (?) / Jezepowemu (?), młodzianowi ze wsi Popowiec",,,"Paraskiewią Bieliniszyney (?) / Bielniszyney (?), Pannie z teyże wsi",,,,,Chwiedaru Kazisie (?) y Minie Szwarionku (?),,,054.jpg,136-13-672
+PAB-B-0039,16,3,1791-02-02,1791,"Sawku Chromianiąku, młodzianowi z miasteczka Pobołowa",,,"Chowry Hapiwołowey (?), Pannie ze wsi Ostrowia",,,,,Pawłu Szankiewiczu y Daniu Chromianku z miasteczka Pobołowa,,,054.jpg,136-13-672
+PAB-B-0040,17,3,1791-02-05,1791,"Klimu Siworotkowi (?), wdowcowi z miasteczka Pobołowa",,,"Natali Kandraczyckowey (?), wdowie z miasteczka Pobołowa",,,,,Jakowu Pahniku (?) y Citu Chudaliu,,,054.jpg,136-13-672
+PAB-B-0041,18,3 об.,1791-02-08,1791,"Jewstratu Szewczyku, młodzianowi ze wsi Omelni",,,"Jewfimii Zaliewownie, Pannie z teyże wsi",,,,,Andreiu Wierabieu y Dzienisiu Szewczyku,,,052.jpg,136-13-672
+PAB-B-0042,19,3 об.,1791-02-08,1791,"Janku Waszczyńskiemu, młodzianowi ze wsi Omelni",,,"Nastaziy Romanowiczownie, Pannie z teyże wsi",,,,,Hryszku Chudowcu y Symonu Waszczyńskim,,,052.jpg,136-13-672
+PAB-B-0043,20,3 об.,1791-02-08 (?),1791,"Ławreniu Masadyiu (?), młodzianowi ze Słobodki Omelenskiey",,,"Tacia[n]ie Szarszutkowey (?), Pannie z teyże wsi",,,,,Sawku Jurkowcu y Dzienisiu Szewczyku,,,052.jpg,136-13-672
+PAB-B-0044,21,3 об.,1791-02-08 (?),1791,"Mawuciu Romaniunku, młodzianowi ze wsi Krasnego Brzegu",,,"Jeleniy Korzownie, Pannie z teyże wsi",,,,,Chomie Sachonowiczu y Konanu Staskiewiczu,,,052.jpg,136-13-672
+PAB-B-0045,22,4,1791-02-09,1791,"Illi Supronowiczowi, wdowcowi ze wsi Ostrowia",,,"Marianie Cuykowcowey, Pannie z teyże wsi",,,,,Siamionu Supronowiczu y Prokopu Cuykowcu,,,052.jpg,136-13-672
+PAB-B-0046,23,4,1791-10-05,1791,"Amellianu Ramanowiczowi, wdowcowi ze wsi Omelni",,,"Nataliy Hołubowskiey, wdowie",,,,,Hryszku Chudowcu,,,052.jpg,136-13-672
+PAB-B-0047,24,4,1791-10-10,1791,"Amellianu Durmanionkow (?), młodzianowi ze wsi Krasnego brzegu",,,"Maryi Łaycownie, Pannie ze wsi Ostrowia",,,,,Sciepanu Ramaniąnku y Hryszku Łazowskim,,,052.jpg,136-13-672
+PAB-B-0048,25,4,1791-10-10,1791,"Nicyporowi Bruchawieckiemu, młodzianowi ze wsi Popowcow",,,"Paraskiewiy Łyżkiewiczownie (?), Pannie ze wsi Słobod Rukasiew… (?)",,,,,Mawuciu Bruchawieckim y Onisiu Hoławaczu,,,052.jpg,136-13-672
+PAB-B-0049,26,4 об.,1791-10-19,1791,"Hłimu (?) Morczankowi, młodzianowi ze wsi Popowcow",,,"Maryni Dawickiey, Pannie ze wsi Popowcow",,,,,Chwiedoru Kuczyńskim y Ihnatu Szwarce,,,051.jpg,136-13-672
+PAB-B-0050,27,4 об.,1791-10-25,1791,"Andreiu Pszołkowi, ze wsi Omelni",,,"Marianie Łygierowskiey, Pannie z teyże wsi",,,,,Ihnatu Łygierowskim,,,051.jpg,136-13-672
+PAB-B-0051,28,4 об.,1791-10-25,1791,"Franciszku Waszczyńskiemu, młodzianowi ze wsi Omelni",,,"Łinie Pszołkownie, Pannie z teyże wsi",,,,,Amiellanu Ramaniąku,,,051.jpg,136-13-672
+PAB-B-0052,29,4 об.,1791-11-10,1791,"Zachariu Dudzickiemu, młodzianowi ze wsi Omelni",,,"Łukiryi Tawkaczownie, Pannie z teyże wsi",,,,,Macieiu Dołmatu,,,051.jpg,136-13-672
+PAB-B-0053,30,5,1792-09-03,1792,"Zmitru Kozaronkowowi (?), wdowcowi ze wsi Dworca",,,"Akilinie Pilipowey (?), wdowie ze wsi Płaskinki",,,,,Chwiedoru Drozd[u] y Pawłu Pietrowiczu,,,051.jpg,136-13-672
+PAB-B-0054,31,5,1792-09-10,1792,"Onufryiu Jurewiczu, młodzianowi ze wsi Płaskinki",,,"Nataliy Bz[y]kownie (?), Pannie z teyże wsi",,,,,Wasilu Biłyku (?) y Mikołeiu Biewapnicki (?),,,051.jpg,136-13-672
+PAB-B-0055,32,5 об.,1792-11-07,1792,"Kądratu Cuykowcowi, wdowcowi ze wsi Ostrowia",,,"Adaryi Parachniewiczownie, Pannie z teyże wsi",,,,,Citu Chudaliu y Prokopu Cuykowcu,,,050.jpg,136-13-672
+PAB-B-0056,33,5 об.,1792-11-07,1792,"Hreciomu Szynkiewiczowi, wdowcowi ze wsi Ostrowia",,,"Chwiedory Chudaliowownie, Pannie z teyże wsi",,,,,Maximu Szynkiewiczu y Otrochu Szynkiewiczu,,,050.jpg,136-13-672
+PAB-B-0057,34,5 об.,1792-11-07,1792,"Wasilu Marozowu, młodzianowi ze wsi Ostrowia",,,"Anie Cuykownie, Pannie z teyże wsi",,,,,Ramanu Cuykowcu y Karniciu Sawiczu,,,050.jpg,136-13-672
+PAB-B-0058,35,6,1792-11-07,1792,"Michału Bruchawieckiemu, młodzianowi ze wsi Popowiec",,,"Annie Zachorzy, wdowie ze wsi Omelni",,,,,Jakowu Bruchawieckim y Minu Iezysowiczu (?),,,050.jpg,136-13-672
+PAB-B-0059,36,6,1792-11-07,1792,"Hryhoru Sawiku, młodzianowi ze wsi Popowiec",,,"Paraskiewiy Bruchawieckiey, Pannie z teyże wsi",,,,,Sidku Atrachimowym y Ałku (?) Bruchawieckim,,,050.jpg,136-13-672
+PAB-B-0060,37,6,1793-01-16,1793,"Atrachimu Gawarkowskiemu, młodzianowi z miasteczka Pobołowa",,,"Matronie Sorokownie, Pannie z tegoż miasteczka",,,,,Macwieiu Papichayliku y Jurku Kałącięku (?),,,050.jpg,136-13-672
+PAB-B-0061,38,6 об.,1793-11-01,1793,"Jermolu Rybuchowi, młodzianowi ze wsi Mazałowa",,,"Barbary Siamusiewnie (?), Pannie z okolicy Siamuszyk (?)",,,,,Jakimu Rybucu y Jurku Rybucu,,,049.jpg,136-13-672
+PAB-B-0062,39,6 об.,1794-01-03,1794,Jmć Panu Stefanu Siamuszkiemu (?),,,"J Panno Doroto Charkiewiczowo, Wdowo z okolicy Siamuszyk (?)",,,,,"J Pan Ignacy Parchimowicz, J Pan Stanisław Siamuszki (?)",,,049.jpg,136-13-672
+PAB-B-0063,40,7,1794-01-29,1794,"Sciepanu Zyngierowskiemu, wdowcowi ze wsi Omelni",,,Panno Parasią Dziatłowną ze wsi Omelni,,,,,Ihnatu Zyngierowskim y Mikołaju Łowodzku (?),,,049.jpg,136-13-672
+PAB-B-0064,41,7,1794-01-29,1794,"Jsaju Szpilkiewiczu, młodzianowi ze wsi Mazałowa",,,"Panno Jewdokijo Ryberyńkowno (?), z Słobodki Herburowskiey (?)",,,,,horachoru (?) Cinczuku (?) y Samuelu Szpilkiewiczu,,,049.jpg,136-13-672
+PAB-B-0065,42,7,1794-02-05,1794,"Kiryle Dzierawianku, młodzianowi z miasteczka pobołowa",,,Panno Uścinią Hawaruszkowną z miasteczka pobołowa,,,,,Jsipu Hawaruszce y Charomie Rafa… (?),,,049.jpg,136-13-672
+PAB-B-0066,43,7 об.,1794-11-05,1794,"Wasilu Ramaniąku, młodzianowi ze wsi Krasnego brzegu",,,"Pałahij Kałąciankowey (?), Pannie z miasteczka Pobołowa",,,,,Chomie Sachonowiczu y Hryszku Łozowskim,,,048.jpg,136-13-672
+PAB-B-0067,44,7 об.,1794-11-05,1794,"Pilip[u] Cuykowcowi, młodzianowi z Ostrowia",,,"Chowry Szankiewiczownie, Pannie z teyże Wsi",,,,,Siemionu Supronowiczu y Cimochu Ramaniąku,,,048.jpg,136-13-672
+PAB-B-0068,45,7 об.,1794-11-05,1794,"Konana Chwisinku, młodzianowi ze wsi Krasnego brzegu",,,"Chwiedory Cuykownie, Pannie ze wsi Ostrowia",,,,,Chamie Sachonowiczu y Hryszku Łozowskim,,,048.jpg,136-13-672
+PAB-B-0069,46,7 об.,1794-11-12,1794,"Sciepanu Zyngirewskiemu, wdowcowi ze wsi Omelni",,,"Parasi Dziatłownie, Pannie z teyże wsi",,,,,Maniu Krasce (?) y Ihnatu Piotrowym,,,048.jpg,136-13-672
+PAB-B-0070,47,8,1795-01-21 (?),1795,"Knonu (?) Chwisinku, młodzianowi ze wsi Korzyna (?), Cerkwi Pankratowskiey",,,"Feodory Cuykownie, Pannie ze wsi Ostrowia",,,,,Siemionu Hawaruszce y Kireiu Chwisinku,,,048.jpg,136-13-672
+PAB-B-0071,48,8,1795-01-21 (?),1795,"Lonu Cuykowcowi, wdowcowi ze wsi Ostrowia",,,"Paraskiewiy Ramaniąkownie, Pannie ze wsi Krasnego brzegu",,,,,Siemionu Supronowiczu y Pawłu Cuykowcu,,,048.jpg,136-13-672
+PAB-B-0072,49,8,1795-02-02,1795,"Prokopu Sawiczu, młodzianowi ze wsi Ostrowia",,,"Jewdokiy Hawaruszkownie, Pannie z miasteczka Pobołowa",,,,,Hryszku Łozowskim y Wasilu Mrozu,,,048.jpg,136-13-672
+PAB-B-0073,50,8,1795-02-02,1795,"Karniciu Bruchawieckiemu, młodzianowi ze wsi Popowiec",,,"Żini Hoławaczownie, Pannie ze Słobody Dworeckiey",,,,,Chwiedoru Bruchawieckim y Knaporu Pilipiąku,,,048.jpg,136-13-672
+PAB-B-0074,51,8 об.,1795-02-03,1795,młodzian Ilia Czorny,,,panna Parasia Jewdakimowa,,,,,"Sciepan Uł[…] (?), Marcin Szaszka (?)",,,047.jpg,136-13-672
+PAB-B-0075,52,8 об.,1795-02-03,1795,młodzian Sciepan Pankiewicz,,,panna Parasia Nawikowa,,,,,"Hryszka Mielnik, Chomka Łubarwicz (?)",,,047.jpg,136-13-672
+PAB-B-0076,53,8 об.,1795-02-04,1795,wdowiec Jakow Kobasiuk,,,wdowa Nastazija Palahenkowa,,,,,"Karp Kałasiuk, Chryszko Kalko",,,047.jpg,136-13-672
+PAB-B-0077,54,8 об.,1795-02-04,1795,młodzian Mikołay Ciućkowiec,,,panna Chwiedora Supronowiczowna,,,,,"Kazimey Ciućkowiec (?), Iłła Supronowicz",,,047.jpg,136-13-672
+PAB-B-0078,55,9,1795-10-29,1795,młodzian Andrey Zmitrowy,,,panna Jewdokija Łękowiczowna (?),,,,,"Dziemian Krywonos (?), Siamion Pilipionak (?)",,,047.jpg,136-13-672
+PAB-B-0079,56,9,1795-11-04,1795,Dziemian Hawaruszka,,,panna Paraskiewija Kapuszynowna,,,,,"Hryszko Hawaruszka, Konan Hawaruszka",,,047.jpg,136-13-672
+PAB-B-0080,57,9,1795-11-04,1795,młodzian Awsey Szynkiewicz,,,panna Anna Kałaciankowna (?),,,,,"Andrey Szynkiewicz, Hryhory Szynkiewicz",,,047.jpg,136-13-672
+PAB-B-0081,58,9 об.,1796-10-26,1796,młodzian Michał Kałasiuk,,,panna Maryja Czerniankowna (?),,,,,"Karp Kałasiuk, Maciey Kałasiuk",,,046.jpg,136-13-672
+PAB-B-0082,59,9 об.,1796-10-26,1796,"młodzian Adanazy (?) Szkierman, z Krasnego brzegu",,,"panna Łina Ciućkowna, ze wsi Ostrowia",,,,,"Kądrat Ciućkowiec, Staś Szkierman",,,046.jpg,136-13-672
+PAB-B-0083,60,9 об.,1796-10-26,1796,wdowiec Hryhory Szynkiewicz,,,panna Paraskiewija Hawaraskowna,,,,,"Taras Młynarz, Paweł Szynkiewicz",,,046.jpg,136-13-672
+PAB-B-0084,61,9 об.,1796-10-26,1796,młodzian Leon Ramaniuk,,,panna Łukeryja Siewczykowna,,,,,"Jozef Hawaruszka, Konan Hawaruszka",,,046.jpg,136-13-672
+PAB-B-0085,62,10,1796-11-03,1796,młodzian Iwan Chudowiec,,,panna Warwara Czerczkowna (?),,,,,"Tadeusz Faszczyński, Wasil Łyngirewski",,,046.jpg,136-13-672
+PAB-B-0086,63,10,1796-11-03,1796,młodzian Wasil Szentkiewicz (?),,,panna Jewdokija Ciućkowna,,,,,"Siamion Sasowski, Andrey Chudaley",,,046.jpg,136-13-672
+PAB-B-0087,64,10,1796-11-08,1796,"młodzian Iljan (?) Bruchowiecki, ze wsi Popowiec",,,"panna Kaciaryna Nocikowna (?), ze wsi Płoskinie",,,,,"Sawka Bruchowiecki, Marcin Łeniewski (?)",,,046.jpg,136-13-672
+PAB-B-0088,65,10,1796-11-08,1796,młodzian Chwiedar Baradula,,,panna Taciana Szworczykowna (?),,,,,"Tadeusz Faszczyński, Mikołay Nowik",,,046.jpg,136-13-672
+PAB-B-0089,66,10 об.,1797-02-01,1797,młodzian Pilip Pinczuk,,,panna Jewdokija Sinkiewiczowna (?),,,,,"Andrey Nawik, Parafian Sańkiewicz (?)",,,045.jpg,136-13-672
+PAB-B-0090,67,10 об.,1797-02-01,1797,"młodzian Zachary Dudzicki, ze wsi Omelni",,,"panna Agacia Nocikowna (?), ze wsi Popowce",,,,,"Awray (?) Suwiec (?), Iwan Tawkacz",,,045.jpg,136-13-672
+PAB-B-0091,68,10 об.,1797-02-01,1797,młodzian Kuzma Amellianowy,,,panna Małania Tawkaczowna,,,,,"Horyszko Chudowiec, Bazyli Faszczyński",,,045.jpg,136-13-672
+PAB-B-0092,69,10 об.,1797-02-02,1797,wdowiec Simion Parachniewicz,,,panna Natalija Ciuykowna,,,,,"Karp Parachniewicz, Sciepan Chudaley",,,045.jpg,136-13-672
+PAB-B-0093,70,11,1797-02-02,1797,młodzian Sciepan Howaruszka,,,panna Oksenija Kalkowna,,,,,"Maciey Kałasiuk, Awram Howaruszka",,,045.jpg,136-13-672
+PAB-B-0094,71,11,1797-02-05,1797,"młodzian Dawyd Czyczyk (?), ze wsi Słobody Liskowskiey, bazyliański parafianin",,,"panna Warwara Jenerałowna, ze wsi Dworca",,,,,"Jakub Leszczyński, Jan Czyczyk (?)",,,045.jpg,136-13-672
+PAB-B-0095,72,11,1797-02-12,1797,młodzian Michał Kobasiuk,,,panna Maryja Chwaniankowa (?),,,,,"Karp Kałasiuk (?), Astap Szynkiewicz",,,045.jpg,136-13-672
+PAB-B-0096,73,11,1797-10-11,1797,"młodzian Osip Oszurka (?), ze wsi Horbacewiczy",,,"panna Natalia Ciuykowna, ze wsi Ostrowia",,,,,"Klim Seliman, Sciepan Klimow",,,045.jpg,136-13-672
+PAB-B-0097,74,11 об.,1797-10-29,1797,młodzian Jan Paryka (?),,,panna Maryja Zarowłowna (?),,,,,"Jakow Szewczyk, Sciepan Łyngirewski",,,044.jpg,136-13-672
+PAB-B-0098,75,11 об.,1797-10-30,1797,młodzian Iwan Pachniewicz (?),,,panna Anna Szynkiewiczowna,,,,,"Sawosta Parachniewicz, Siemion Sasowski",,,044.jpg,136-13-672
+PAB-B-0099,76,11 об.,1797-11-19,1797,młodzian Leon Ramaniuk,,,panna Łukeryja Sieczykowna (?),,,,,"Paweł Szynkiewicz, Urman Howoruszka (?)",,,044.jpg,136-13-672
+PAB-B-0100,77,12,1798-01-31,1798,młodzian Wasil Sieminienko (?),,,panna Ahafija Hirtkowna (?),,,,,"Anikey Haławan (?), Wasil Bulko (?)",,,044.jpg,136-13-672
+PAB-B-0101,78,12,1798-02-04,1798,młodzian Daniło Parachniewicz,,,panna Łukeryja Szynkiewiczowna,,,,,"Leon Szynkiewicz, Kądrat Ciućkowiec",,,044.jpg,136-13-672
+PAB-B-0102,79,12,1798-02,1798,"młodzian Ihnat Drozdowski, ze wsi Dworca",,,"panna Chrystyna Siemienczkowna (?), z Słobody Dworzeckiey",,,,,"Jakub Leszczyński, Maciey Kazaczonek",,,044.jpg,136-13-672
+PAB-B-0103,80,12 об.,1798-11-03,1798,"młodzian Wasil Łacienko, ze wsi Łozek (?) parafii Mazalowskiey (?)",,,"panna Marfa Łękiewiczowna (?), z Słobodki Horbacewskiey (?)",,,,,"Janko Łękiewicz (?), Cichon Hawryłow",,,043.jpg,136-13-672
+PAB-B-0104,81,12 об.,1798-11-09,1798,młodzian Hryhory Supronowicz,,,panna Katryna Szynkiewiczowna,,,,,"Maksim Szynkiewicz, Iłła Supronowicz",,,043.jpg,136-13-672
+PAB-B-0105,82,12 об.,1798-11-13,1798,młodzian Karniey Macwieyczyk,,,panna Taciana Prokopowna,,,,,"Staś Seliman (?), Marcin Iwanczykow",,,043.jpg,136-13-672
+PAB-B-0106,83,12 об.,1798-11-17,1798,młodzian Sawka Marczonek (?),,,panna Jewdokija Supronowna,,,,,"Ihnat Szwarka, Awiey Ozipow (?)",,,043.jpg,136-13-672
+PAB-B-0107,84,13,1798-11-17,1798,młodzian Iwan Pawłowy,,,panna Fewronija Bruchowiecka,,,,,"Dominik Strawiński, Maciey Bruchowiecki",,,043.jpg,136-13-672
+PAB-B-0108,85,13,1799-01-15,1799,młodzian Gabryel Łenkiewicz,,,panna Maryja Palahenkowna,,,,,"Astap Szynkiewicz, Mamuyko Szynkiewicz (?)",,,043.jpg,136-13-672
+PAB-B-0109,86,13,1799-01-15,1799,"młodzian Radion Kalko, z Miasteczka Pobołowa",,,"panna Jewdokija Chudaleyowna, ze wsi Ostrowa",,,,,"Maciey Kobasiuk, Taras Palahenik",,,043.jpg,136-13-672
+PAB-B-0110,87,13 об.,1799-02-02,1799,"młodzian Fiedar Kalko, amozy, z Miasteczka Pobołowa",,,"panna Pasakieja (?) Sochonowiczowna, ze wsi Krasnego brzegu",,,,,"Mokiey Kałasiuk, Michał Kalko",,,042.jpg,136-13-672
+PAB-B-0111,88,13 об.,1799-11-06,1799,wdowiec Bazyli Jakimowski (?),,,dziewka Zinowija Trypuczłowna (?),,,,,"Gabryel Sawicki, Siemion Pilipionak (?)",,,042.jpg,136-13-672
+PAB-B-0112,89,13 об.,1800-01-11,1800,młodzian Harasim Ciereszko (?),,,wdowa Maryja Stalmachowa,,,,,"Jurko Kałasiuk, […] Kałasiuk",,,042.jpg,136-13-672
+PAB-B-0113,90,14,1800-01-22,1800,Mikita Mikiciuk,,,dziewka Warwara Bruchowiecka,,,,,"Fiedos Bruchawiecki, Cimoch Chatkiewicz",,,042.jpg,136-13-672
+PAB-B-0114,91,14,1800-01-22,1800,wdowiec Mikita Lewonowicz,,,"dziewka Chadosija Iwanowa, z Popowiec",,,,,"Symon Zając, Amellian Ułończyk (?)",,,042.jpg,136-13-672
+PAB-B-0115,92,14,1800-01-30,1800,młodzian Amellian Chudaley,,,"dziewka Jewkenija Ozierkowna (?), ze wsi Krasnego Brzegu",,,,,"Andrey Chudaley, Hawryło Chudaley",,,042.jpg,136-13-672
+PAB-B-0116,93,14 об.,1800-02-05,1800,"młodzian Iwan Paciewicz (?), z Miasteczka Pobołowa",,,"dziewka Oksenija Kołowiczowna (?), z Jacowytek",,,,,"Iwan Kobasiuk, Taras Palahenik (?)",,,041.jpg,136-13-672
+PAB-B-0117,94,14 об.,1800-02-05,1800,"młodzian Iwan Kotowicz, z Jacowytek",,,"dziewka Paraskiewija Koborowna (?), z Pobołowa",,,,,"Wasil Łyniewski (?), Iwan Kobosiuk (?)",,,041.jpg,136-13-672
+PAB-B-0118,95,14 об.,1800-02-05,1800,"Symon Chudowiec, ze wsi Omelni",,,"dziewka Nastazija Bielinowna, ze wsi Popowcow",,,,,"Hryhory Chudowiec, Bazyl Faszczyński",,,041.jpg,136-13-672
+PAB-B-0119,96,14 об.,1800-02-12,1800,"młodzian Wasil Kozaczuk (?), ze wsi Dworca",,,"dziewka Matrona Bruchowiecka, ze wsi Popowiec",,,,,"Fiedos Sawczak (?), Karniey Bruchowiecki",,,041.jpg,136-13-672
+PAB-B-0120,97,15 об.,1800-04-15,1800,wdowiec Anton Pawłowy Kłasiuk (?),,,wdowa Zinowija Cichonowa Howaruszkowa (?),,,,,"Jurko Kałasiuk (?), Parchom Chwianiuk (?)",,,039.jpg,136-13-672
+PAB-B-0121,98,15 об.,1800-04-16,1800,wdowiec Jan Chamin Haimanczyk,,,wdowa Maryja Jermolina Kądraczycha (?),,,,,"Macwiey Haimanczyk, Anton Ramaniuk",,,039.jpg,136-13-672
+PAB-B-0122,99,15 об.,1800-04-21,1800,młodzyca Adam Iwanowy syn Iwanczykowych,,,dziewka Chrycyna córka Leona Kabasiuka (?),,,,,"Hryszka Szauda (?), Cichon Iwanczykow",,,039.jpg,136-13-672
+PAB-B-0123,100,16,1800-04-21,1800,młodzyca Iwan Hryszkowy syn Szaudy (?),,,dziewka Pałahija córka Micieia Iwanczykowego,,,,,"Cichon Iwanczykow, Maxim Łotwinczyk (?)",,,039.jpg,136-13-672
+PAB-B-0124,101,16,1800-04-21,1800,wdowiec Kirey Swirydowy syn Siwierynczyk (?),,,wdowa Jewdokija Macyjowna Szkiermakowna (?),,,,,"Sawka Ramaniuk, Hrywody Łozowski (?)",,,039.jpg,136-13-672
+PAB-B-0125,102,16,1800-04-23,1800,młodzyca Władys syn Kas[i]ja Ciućkowiec,,,dziewka Magdalena córka Ławryna Chudaley,,,,,"Kaziey Chudaley (?), Iłła Supronowicz",,,039.jpg,136-13-672
+PAB-B-0126,103,16,1800-04-24,1800,wdowiec Iwan Maciejowy syn Ramaniuk,,,wdowa Małania córka Iwana Makowczyka (?),,,,,"Sawka Ramaniuk, Charyta (?) Iwanow",,,039.jpg,136-13-672
+PAB-B-0127,104,16 об.,1800-07-25,1800,"wdowiec Leon Antonowy syn Ramaniuk, z Miasteczka Pobołowa",,,"wdowa Jekienia (?) Leonowa córka Hryszczycha (?), ze wsi Ostrowia",,,,,"Gabryel Łenkiewicz, Kądraty Ciućkowiec",,,038.jpg,136-13-672
+PAB-B-0128,105,16 об.,1800-10-14,1800,"wdowiec Prokop Bukiniuk (?), ze wsi Turkow parafii Turkowskiey",,,"wdowa Małania Iwanowa córka Chudowcowa, parafii moiey",,,,,"Wasil Pszołka, Iwan Tawkacz",,,038.jpg,136-13-672
+PAB-B-0129,106,16 об.,1800-10-16,1800,"młodzyca Janko Bukiniuk (?), ze wsi Turkow",,,"dziewka Maryja Andreiowa córka Wierabjowa, ze wsi Omelni",,,,,"Ihnat Tawkacz, Hryszko Chudowiec",,,038.jpg,136-13-672
+PAB-B-0130,107,17,1800-10-16,1800,Simiwon Andreja syn Tawkacz,,,dziewka Natałka Patapa córka Pinczuk,,,,,"Iwan Tawkacz, Symon Faszczyński",,,038.jpg,136-13-672
+PAB-B-0131,108,17,1800-10-16,1800,"młodzyca Karp Łukianowy syn Leszczyński, ze wsi Dworca",,,"dziewka Wiera Borysa córka Sidorąkowna (?), z Słobody Dworeckiey",,,,,"Fiedar Pilipionak, Jakub Leszczyński",,,038.jpg,136-13-672
+PAB-B-0132,109,17,1800-11-01,1800,"młodzyca Łukian Dorofiejowy syn Pomazowicz (?), z Słobody Omelenskiey",,,"dziewka Jefrozinija Jewdakimowa córka Lisowska, z teyże Słobody Omelskiey",,,,,"Onufry Andreiew, Piotro Pinczuk",,,038.jpg,136-13-672
+PAB-B-0133,110,17 об.,1800-11-04,1800,"wdowiec Macwiey syn Jeryndy (?) Ramaniuk, ze wsi Krasnego brzegu",,,"dziewka dworna Maryana Piotrowa, ze wsi Rohacza (?) parafii Horbacewickiey",,,,,"Sawka Ramaniuk, Iłłia (?) Seliman",,,037.jpg,136-13-672
+PAB-B-0134,111,17 об.,1800-11-04,1800,"młodzyca Michał Marinowy syn Iwanczyk, ze wsi Dolvohorza (?)",,,"dziewka Ałona Patapa córka Hetmanczyka, ze wsi Krasnego brzegu",,,,,"Dziemian Radwonak (?), Hryszka Szauda (?)",,,037.jpg,136-13-672
+PAB-B-0135,112,17 об.,1800-11-04,1800,"młodzyca Franciszek Jana syn Chatkiewicz, ze wsi dworca",,,"dziewka Ahafija córka Jakowa Bruchawieckiego, ze wsi Popopowiec",,,,,"Anikey Haławan (?), Cimoch Chatkiewicz",,,037.jpg,136-13-672
+PAB-B-0136,113,18,1801-01-13,1801,młodzyca Hryszka Alekziejowy syn Nowik,,,dziewka Kukina (?) Gabrusiowa córka Ciućkowa,,,,,"Macwiey Hecimanczyk (?), Kazimey Chudaley",,,037.jpg,136-13-672
+PAB-B-0137,114,18,1801-01-13,1801,młodzyca Pankrat Sciepanowy syn Kazaczonek,,,dziewka Ałona Jakowina córka Czarniakowna,,,,,"Maciey Kazaczonek, Łukian Leszczyński",,,037.jpg,136-13-672
+PAB-B-0138,115,18,1801-01-13,1801,"młodzyca Kirey Stefanowy syn Biracz, z Słobody Omelskiey",,,"dziewka Fiedora Prokopa córka Kresa, ze wsi Omelni",,,,,"Fiedos Czorny, Łon Biracz",,,037.jpg,136-13-672
+PAB-B-0139,116,18 об.,1801-01-20,1801,wdowiec Sciepan Ramanowy syn Dzieniszczyk (?) z wsi Radzińkowicz (?),,,"dziewka Pałahija Fiedara córka Pukona (?), parafianka",,,,,"Łukian Leszczyński, Maciey Kazaczonek (?)",,,036.jpg,136-13-672
+PAB-B-0140,117,18 об.,1801-01-20,1801,"młodzyca Andrey Prokopowy syn Kres, kucharz dworu Omelskiego",,,"dziewka Taciana Andreja córka Tawkacza, ze wsi Omelni",,,,,"Symon Faszczyński, Jewstrat Szewczyk",,,036.jpg,136-13-672
+PAB-B-0141,118,18 об.,1801-01-26,1801,młodzyca Wasil Supronowy syn Zdanowicz,,,dziewka Marya Jewseia córka Chilki (?),,,,,"Jewsey Zdanowicz, Paweł Bruchawiecki",,,036.jpg,136-13-672
+PAB-B-0142,119,19,1801-05-12,1801,"młodzyca Foma Kostiejowy syn Pawucza (?), ze wsi Ostrowia",,,"dziewka Jefrozinija Piotrowa córka Dydowna (?), ze wsi Krasnego brzegu",,,,,"Wasil Maroz, Andrey Chudaley",,,036.jpg,136-13-672
+PAB-B-0143,120,19,1801-07-20,1801,"młodzyca Filip Mawujowy syn Szynkiewicz, ze wsi Ostrowia",,,"dziewka Ahafija Stefana córka Palczykowna (?), z Miasteczka Pobołowa",,,,,"Maksim Szynkiewicz, Klim Seliman",,,036.jpg,136-13-672
+PAB-B-0144,121,19,1801-10-06,1801,"młodzyca Macwiey Andreyowy syn Kałamiaczka (?), ze wsi Ostrowia",,,"dziewka Warka Pinczukowna, ze wsi Krasnego brzega",,,,,"Macwiey Haimanczyk, Janko Pinczuk",,,036.jpg,136-13-672
+PAB-B-0145,122,19 об.,1801-10-06,1801,młodzyca Jakow Pinczuk,,,dziewka Parasia Chudaleyowna,,,,,"Maksim Szymkiewicz, Andrey Chudaley",,,035.jpg,136-13-672
+PAB-B-0146,123,19 об.,1801-10-06,1801,młodzyca Łukian Szymkiewicz,,,dziewka Zosia Hacimanczykowna (?),,,,,"Michał Parachniewicz, Cimoch Szymkiewicz",,,035.jpg,136-13-672
+PAB-B-0147,124,19 об.,1801-10-13,1801,młodzyca Maciey Prokopowy syn Ciuckowiec,,,dziewka Kukina (?) Palic[…] (?),,,,,"Ilia Supronowicz, Kondrat Ciuckowiec",,,035.jpg,136-13-672
+PAB-B-0148,125,20,1801-10-13,1801,wdowiec Kiryło Jankowy syn Dzieraniała (?),,,dziewka Chapa Prokopowna,,,,,"Chwiedor Sachorowicz (?), Sawka Ramaniuk",,,035.jpg,136-13-672
+PAB-B-0149,126,20,1801-10-27,1801,młodzyca Anikey Alekziejowy Kapuszyn (?),,,dziewka Łukirja Kalkowna (?),,,,,"Symon Hawaruszka, Taras Pałahienik (?)",,,035.jpg,136-13-672
+PAB-B-0150,127,20,1801-10-27,1801,wdowiec Franciszek Ihnatowy syn Faszczyński,,,dziewka Kaciaryna Tawkaczowna,,,,,"Wasil Łyngirewski, Symon Faszczyński",,,035.jpg,136-13-672
+PAB-B-0151,128,20 об.,1801-10-27,1801,młodzyca Jakowa Onufrawe[go] syna Łozowskiego,,,dziewka Ałona Biraczowna,,,,,"Andrey Kozłowski, Sarfim Kowal",,,034.jpg,136-13-672
+PAB-B-0152,129,20 об.,1801-10-27,1801,młodzyca Jakow Patapiew syn Ramaniuka,,,dziewka Jewdokija Hasiliniczowna (?),,,,,"Mikita Tkacz, Sawka Ramaniuk",,,034.jpg,136-13-672
+PAB-B-0153,130,20 об.,1801-10-27,1801,wdowiec Arciom Łahuciuk,,,dziewka Jewdokija Ciućkowna,,,,,"Paweł Chudaley, Michał Parachniewicz",,,034.jpg,136-13-672
+PAB-B-0154,131,21,1801-10-27,1801,młodzyca Iwan Macwiejowy syn Motoka (?),,,dziewka Parasia Słytkowna (?),,,,,"Mikita Łękowicz (?), Ałekziey Uszczyk (?)",,,034.jpg,136-13-672
+PAB-B-0155,132,21,1801-11-03,1801,młodzyca Amellian Jakowowy syn Gimer (?),,,dziewka Parasia Łękowiczowna (?),,,,,"Karniey Suytka (?), Mikita Łękowicz (?)",,,034.jpg,136-13-672
+PAB-B-0156,133,21,1801-11-03,1801,młodzyca Kądrat Łękowicz (?),,,dziewka Zinowija Gimrown[a] (?),,,,,"Maksim Moroz, Alekziey Uszczyk (?)",,,034.jpg,136-13-672
+PAB-B-0157,134,21 об.,1802-01-09,1802,"młodzieniec Chałimon Ciw[o]chowego syn Stalmasonka (?), ze wsi Kicina (?)",,,dziewka Anna Michała córka Pawcięka (?),,,,,Jestrat Fiedorow y Samuy Zmitrokow (?),,,033.jpg,136-13-672
+PAB-B-0158,135,21 об.,1802-02-02,1802,"młodzieniec Jewdakim Jankowego syn Bielena, ze wsi Popowcach",,,"dziewka Jewdolija córka Miny Zdanowicza, ze wsi Popowcach",,,,,"Wasilu Bielękiem (?) / Bieleniem (?), y Charytoniem Zdanowiczem",,,033.jpg,136-13-672
+PAB-B-0159,136,22,1802-02-16,1802,"młodzieniec Isak Jewfimowego syn Szwarka (?), ze wsi Popowiec",,,"dziewka Nastazija Amellanowa Będorowych, ze wsi Jaskini",,,,,Amellan Uszczuk (?) y Taras młynarz,,,033.jpg,136-13-672
+PAB-B-0160,137,22,1802-02-16,1802,"młodzieniec Symon Łokinowego syn Ramanięka, z Krasnego brzegu",,,"dziewka Marjana Iwanowa, z Krasnego brzegu",,,,,Cichon Iwanczykow y Fiedor Radczonka (?),,,033.jpg,136-13-672
+PAB-B-0161,138,22,1802-02-16,1802,"młodzieniec Jakim Romanowego syn Ciuykowca, ze wsi Ostrowia",,,"dziewka Marja Jankowa Szaułowa (?), ze wsi Krasnego brzegu",,,,,Cimoch Supronowicz y Sciepan Ciuykowiec,,,033.jpg,136-13-672
+PAB-B-0162,139,22 об.,1802-02-16,1802,"młodzieniec Jan Ihnatowego syn Hrybucha, ze wsi Słobodki Horbacewskiey",,,"dziewka Ahapa Illino[wa] (?) Siwkołowska (?), ze wsi Słobodki Horbacewskiey",,,,,Jakow Kowal y Pilip Zmitrow,,,032.jpg,136-13-672
+PAB-B-0163,140,22 об.,1802-02-16,1802,"młodzieniec Kasiey Michayłowego syn Fabiak (?), z miasteczka Pobołowa",,,"dziewka Aryna Awdzieia córka Pieczułowa (?), ze wsi Krasnego brzegu",,,,,Arciom Fabiak (?) y Mokiey Kałasięk,,,032.jpg,136-13-672
+PAB-B-0164,141,22 об.,1802-05-04,1802,"młodzieniec Sidor Ciuykowiec, ze wsi Krasnego brzegu",,,"dziewka Katerzyna Karnijowa Szlikmanowa (?), z teyże wsi",,,,,Piotr (?) Aniciewski (?) y Hrysko Szałik,,,032.jpg,136-13-672
+PAB-B-0165,142,23,1802-05-04,1802,młodzieniec Symon Sciepanowego syn Wirebiey,,,dziewka Jowka Karnijowa Macieyńczykowa,,,,,Hrysko Łazowski y Sawka Ramaniuk,,,032.jpg,136-13-672
+PAB-B-0166,143,23,1802-05-11,1802,"młodzieniec Roman Sciepanowego syn Parachniewicza, ze wsi Ostrowia",,,"dziewka Akinija Astafyowa córka Szynkiewiczowna, z miasteczka Pobołowa",,,,,Taras Mielnik y Paweł Szynkiewicz,,,032.jpg,136-13-672
+PAB-B-0167,144,23,1802-05-11,1802,"wdowiec Aleksiej Mikołaiowego syn Woyta, z Słobody Omelenskiey",,,"wdowa Pałahia Prochorowa, z miasteczka Kazimierzowa",,,,,Andrey Kożowski (?) i Parfen Kowalik,,,032.jpg,136-13-672
 
 ## Sheet name: Погребения
-ID,№,Лист,Дата,Год,Пол,Умерший,Возраст,Деревня,Дата погребения,Причина смерти,Где погребён,Проверено,Кадр,Дело
-PAB-P-0001,1,8 об. (?),,1798,м,Petrowi[c] (?),43,,1798-03-01 (?),,na mogiłkach Ostrowskich,,12.jpg,136-13-659
-PAB-P-0002,2,8 об. (?),,1798,м,[?] Cieykowca (?),10,,1798-03-24,,na mogiłkach Ostrowa (?),,12.jpg,136-13-659
+ID,№,Лист,Дата,Год,Пол,Умерший,Возраст,Деревня,Дата погребения,Причина смерти,Где погребён,Проверено,Кадр,Дело,Священник
+PAB-P-0001,1,8 об. (?),,1798,м,Petrowi[c] (?),43,,1798-03-01 (?),,na mogiłkach Ostrowskich,,12.jpg,136-13-659,
+PAB-P-0002,2,8 об. (?),,1798,м,[?] Cieykowca (?),10,,1798-03-24,,na mogiłkach Ostrowa (?),,12.jpg,136-13-659,
+PAB-P-0003,1,24,,1790,м,Michał Szynkiewicz,50,ze wsi Ostrowia,1790-01-18,,mogiły Ostrowskie,,031.jpg,136-13-672,
+PAB-P-0004,2,24,,1790,м,Kozma Ciuykowiec,48,ze wsi Ostrowia,1790-02-05,,mogiły Ostrowskie,,031.jpg,136-13-672,
+PAB-P-0005,3,24,,1790,м,Potap Ramanionak,50,ze wsi Krasnego Brzegu,1790-02-10,,mogiły Krasnobrzeskie,,031.jpg,136-13-672,
+PAB-P-0006,4,24,,1790,ж,Anna Romanionkowa,80,ze wsi Krasnego Brzegu,1790-03-06,,mogiły Krasnobrzeskie,,031.jpg,136-13-672,
+PAB-P-0007,5,24,,1790,м,Danilan Nawitkow (?),28,ze wsi Omelni,1790-03-10,,cmytarz przy kaplicy Omelenskiey,,031.jpg,136-13-672,
+PAB-P-0008,6,24,,1790,м,Hryhory Kozak,90,ze wsi Dworca,1790-04-06,,mogiły Dworzeckie,,031.jpg,136-13-672,
+PAB-P-0009,7,24,,1790,м,Onufry Czebaronkow (?),1,ze wsi Ostrowia,1790-04-10,,cmytarz Pobołowski,,031.jpg,136-13-672,
+PAB-P-0010,8,24,,1790,ж,Matrena Kazinkowa,23,ze wsi Popowcow,1790-04-15,,mogiły Popowieckie,,031.jpg,136-13-672,
+PAB-P-0011,9,24,,1790,м,Andrey Hawaraszkow,1,ze wsi Pobołowa,1790-05-07,,cmytarz Pobołowski,,031.jpg,136-13-672,
+PAB-P-0012,10,24,,1790,м,Iwan Chudaly,80,ze wsi Ostrowia,1790-05-20,,mogiły Ostrowskie,,031.jpg,136-13-672,
+PAB-P-0013,11,24,,1790,м,Asip Szankiewicz,7,z miasteczka Pobołowa,1790-05-25,,cmytarz Pobołowski,,031.jpg,136-13-672,
+PAB-P-0014,12,24,,1790,ж,Łukiria Szankiewiczowna,1,ze wsi Ostrowia,1790-05-29,,mogiły Ostrowskie,,031.jpg,136-13-672,
+PAB-P-0015,13,24 об.,,1790,ж,Ahafiia Kałasiękowna,1,z miasteczka Pobołowa,1790-06-06,,cmytarz Pobołowski,,030.jpg,136-13-672,
+PAB-P-0016,14,24 об.,,1790,ж,Pałahija Chudowna,2,ze wsi Ostrowia,1790-06-24,,mogiły Ostrowskie,,030.jpg,136-13-672,
+PAB-P-0017,15,24 об.,,1790,м,Pawluk Chudaliow,5,ze wsi Ostrowia,1790-06-28,,mogiły Ostrowskie,,030.jpg,136-13-672,
+PAB-P-0018,16,24 об.,,1790,ж,Jefrosiniia Nawitow,3,ze wsi Krasnego Brzegu,1790-07-04,,mogiły Krasnobrzeskie,,030.jpg,136-13-672,
+PAB-P-0019,17,24 об.,,1790,ж,Ahafiia Nawitowa,1,ze wsi Krasnego Brzegu,1790-07-26,,mogiły Krasnobrzeskie,,030.jpg,136-13-672,
+PAB-P-0020,18,24 об.,,1790,м,Daniło Parachniewicz,2,ze wsi Ostrowia,1790-07-29,,mogiły Ostrowskie,,030.jpg,136-13-672,
+PAB-P-0021,19,24 об.,,1790,ж,Kateryna Nawitowa,4,ze wsi Popowcow,1790-08-07,,mogiły Popowieckie,,030.jpg,136-13-672,
+PAB-P-0022,20,24 об.,,1790,м,Iwan Wasilow Padsackich (?),1,ze wsi Płoskinki,1790-08-10,,mogiły Dworzeckie,,030.jpg,136-13-672,
+PAB-P-0023,21,24 об.,,1790,м,Piotr Szynkiewiczow,3 (?),ze wsi Ostrowia,1790-08-15,,cmytarz Pobołowski,,030.jpg,136-13-672,
+PAB-P-0024,22,24 об.,,1790,м,Jakow Snytko[w] (?),4,ze wsi Słobodki Horbacewskiey,1790-08-16,,cmytarz Pobołowski,,030.jpg,136-13-672,
+PAB-P-0025,23,25,,1790,ж,Maryna Kałasiękowna,10,z miasteczka Pobołowa,1790-08-20,,cmytarz przy Cerkwi Pobołowskiey,,030.jpg,136-13-672,
+PAB-P-0026,24,25,,1790,ж,Ahapa Szałicha,80,ze wsi Krasnego Brzegu,1790-08-24,,mogiły Krasnobrzeskie,,030.jpg,136-13-672,
+PAB-P-0027,25,25,,1790,ж,Małania Szankiewiczowa,40,ze wsi Ostrowi,1790-10-10,,cmytarz przy Cerkwi Pobołowskiey,,030.jpg,136-13-672,
+PAB-P-0028,26,25,,1790,ж,Jewchimiia Wirabiowa,42,ze wsi Omelni,1790-11-04,,cmytarz Omelenski,,030.jpg,136-13-672,
+PAB-P-0029,27,25,,1790,ж,Jewdokiia Michalicha,60,ze wsi Omelni,1790-11-18,,cmytarz Omelenski,,030.jpg,136-13-672,
+PAB-P-0030,28,25,,1790,м,Jan Wirabiow,1,ze wsi Omelni,1790-11-20,,cmytarz Omelenski,,030.jpg,136-13-672,
+PAB-P-0031,29,25,,1790,ж,Jewdokiia Pilipieńkowa,2,ze wsi Dworca,1790-11-25,,mogiły Dworzeckie,,030.jpg,136-13-672,
+PAB-P-0032,30,25,,1790,м,Stefan Zenerałowych,1,ze wsi Dworca,1790-11-29,,mogiły Dworzeckie,,030.jpg,136-13-672,
+PAB-P-0033,31,25,,1790,ж,Ahafiia Wirabiowa,3,ze wsi Omelni,1790-12-02 (?),,cmytarz przy kaplicy Omelenskiey,,030.jpg,136-13-672,
+PAB-P-0034,32,25,,1790,м,Hawryył Zytkiewiczow,5,ze wsi Słobodki Horbacewskiey,1790-12-10 (?),,cmytarz przy Cerkwi Pobołowskiey,,030.jpg,136-13-672,
+PAB-P-0035,33,25 об.,,1790,м,Danijł Kołasigow,20,z miasteczka Pobołowa,1790-12-12,,cmytarz przy Cerkwi Pobołowskiey,,029.jpg,136-13-672,
+PAB-P-0036,34,25 об.,,1790,м,Kuzma Ciuykowiec,35,ze wsi Ostrowia,1790-12-20,,mogiły Ostrowskie,,029.jpg,136-13-672,
+PAB-P-0037,35,25 об.,,1790,м,Hryhory Szwartkow,1,ze wsi Popowcow,1790-12-23,,mogiły Popowieckie,,029.jpg,136-13-672,
+PAB-P-0038,36,25 об.,,1790,ж,Exiniia Daniłowych,2,z Słobodki Omelenskiey,1790-12-25,,cmytarz Omelenski,,029.jpg,136-13-672,
+PAB-P-0039,37,25 об.,,1790,ж,Anna Kuryłowa,1,ze wsi Słobody Omelskiey,1790-12-29,,cmytarz Omelenski,,029.jpg,136-13-672,
+PAB-P-0040,38,25 об.,,1791,ж,Małania Supronowiczowna,1,ze wsi Ostrowia,1791-01-16,,cmytarz przy Cerkwi Pobołowskiey,,029.jpg,136-13-672,
+PAB-P-0041,39,25 об.,,1791,м,Stefan Parachniewicz,60,ze wsi Ostrowia,1791-02-10,,cmytarz przy Cerkwi Pobołowskiey,,029.jpg,136-13-672,
+PAB-P-0042,40,25 об.,,1791,м,Jan Haimanoczyk,8,ze wsi Ostrowia,1791-03-02,,mogiły Ostrowskie,,029.jpg,136-13-672,
+PAB-P-0043,41,25 об.,,1791,м,Daniey Szankiewicz,1,ze wsi Ostrowia,1791-03-20,,mogiły Ostrowskie,,029.jpg,136-13-672,
+PAB-P-0044,42,26,,1791,ж,Anna Sz[w]artkowna,6,ze wsi Popowcow,1791-04-25,,mogiły Popowieckie,,029.jpg,136-13-672,
+PAB-P-0045,43,26,,1791,ж,Łukiria Marczonkowna,1,ze wsi Popowcow,1791-04-27,,mogiły Popowieckie,,029.jpg,136-13-672,
+PAB-P-0046,44,26,,1791,м,Iwan Wasilonak,2,ze wsi Płoskini,1791-05-10,,mogiły Popowieckie,,029.jpg,136-13-672,
+PAB-P-0047,45,26,,1791,ж,Maryia Wasilowna,1,ze wsi Płoskini,1791-05-24,,mogiły Popowieckie,,029.jpg,136-13-672,
+PAB-P-0048,46,26,,1791,ж,Anna Zingierowiczowa,40,ze wsi Omelni,1791-05-26,,cmytarz przy kaplicy Omelenskiey,,029.jpg,136-13-672,
+PAB-P-0049,47,26,,1791,ж,Zofija Augustowna,3,ze wsi Omelni,1791-06-06,,cmytarz przy kaplicy Omelenskiey,,029.jpg,136-13-672,
+PAB-P-0050,48,26,,1791,м,Asip Zinkiewicz,60,ze wsi Słobody Horbacewskiey,1791-06-16,,cmytarz przy Cerkwi Pobołowskiey,,029.jpg,136-13-672,
+PAB-P-0051,49,26,,1791,ж,Warwara Palekiętowa (?),30,z miasteczka Pobołowa,1791-07-03,,cmytarz przy Cerkwi Pobołowskiey,,029.jpg,136-13-672,
+PAB-P-0052,50,26 об.,,1791,ж,Małania Papichayłkow,70,z miasteczka Pobołowa,1791-07-14,,cmytarz przy Cerkwi Pobołowskiey,,028.jpg,136-13-672,
+PAB-P-0053,51,26 об.,,1791,м,Janka Papichaylik,3,z miasteczka Pobołowa,1791-07-17,,cmytarz przy Cerkwi Pobołowskiey,,028.jpg,136-13-672,
+PAB-P-0054,52,26 об.,,1791,м,Awdey Pameciona (?),40,ze wsi Krasnego Brzegu,1791-07-24,,mogiły Krasnobrzeskie,,028.jpg,136-13-672,
+PAB-P-0055,53,26 об.,,1791,м,Symon Hawaruszka,2,z miasteczka,1791-08-07,,cmytarz przy Cerkwi Pobołowskiey,,028.jpg,136-13-672,
+PAB-P-0056,54,26 об.,,1791,м,Manuyła Ciuykowiec,6,ze wsi Ostrowia,1791-08-12,,mogiły Ostrowskie,,028.jpg,136-13-672,
+PAB-P-0057,55,26 об.,,1791,ж,Małania Ciuykowcowna,12,ze wsi Ostrowia,1791-08-12,,mogiły Ostrowskie,,028.jpg,136-13-672,
+PAB-P-0058,56,26 об.,,1791,м,Asep Dziad,80 (?),ze wsi Jaskini,1791-09-07,,mogiły Popowieckie,,028.jpg,136-13-672,
+PAB-P-0059,57,26 об.,,1791,ж,Maria Bruchawiecka,70 (?),ze wsi Popowcow,1791-09-12,,mogiły Popowieckie,,028.jpg,136-13-672,
+PAB-P-0060,58,27,,1791,ж,Matrona Chudaliowa,70,ze wsi Ostrowia,1791-10-14,,mogiły Ostrowskie,,028.jpg,136-13-672,
+PAB-P-0061,59,27,,1791,м,Hryhory Waszczyński,3,ze wsi Omelni,1791-11-06,,cmytarz przy kaplicy Omelenskiey,,028.jpg,136-13-672,
+PAB-P-0062,60,27,,1791,м,Iwan Hawaruszka,65,z miasteczka,1791-11-09,,cmytarz przy Cerkwi S[więtego] Mike[l]s[ciey] Bobruyskiey (?),,028.jpg,136-13-672,
+PAB-P-0063,61,27,,1791,м,Niczypar Hawaruszka,4,z miasteczka,1791-11-12,,cmytarz Pobołowski,,028.jpg,136-13-672,
+PAB-P-0064,62,27,,1791,ж,Jewdokiia Waszczyńska,70,ze wsi Omelni,1791-12-02,,cmytarz Omelenski,,028.jpg,136-13-672,
+PAB-P-0065,63,27,,1791,м,Janka Waszczyński,20 (?),ze wsi Omelni,1791-12-06,,cmytarz Omelenski,,028.jpg,136-13-672,
+PAB-P-0066,64,27,,1791,ж,Ullana Będorowa,60 (?),ze wsi Omelni,1791-12-10,,cmytarz przy kaplicy Omelenskiey,,028.jpg,136-13-672,
+PAB-P-0067,65,27,,1791,м,Aleksiey Kapuszczyna,50,z miasteczka,1791-12-13,,cmytarz przy Cerkwi Pobołowskiey,,028.jpg,136-13-672,
+PAB-P-0068,66,27 об.,,1791,м,Fiedor Haimanoczyk,1,ze wsi Ostrowia,1791-12-14,,cmytarz przy Cerkwi Pobołowskiey,,026.jpg,136-13-672,
+PAB-P-0069,67,27 об.,,1791,м,Jewdakim Pastuch,60,ze wsi Słobody Horbacewskiey,1791-12-15,,cmytarz Pobołowski,,026.jpg,136-13-672,
+PAB-P-0070,68,27 об.,,1792,ж,Iryna Hawaruszkowa,55,z miasteczka Pobołowa,1792-01-18,,cmytarz przy Cerkwi Pobołowskiey,,026.jpg,136-13-672,
+PAB-P-0071,69,27 об.,,1792,м,Awram Chudaly,1,ze wsi Ostrowia,1792-01-20,,cmytarz przy Cerkwi Pobołowskiey,,026.jpg,136-13-672,
+PAB-P-0072,70,27 об.,,1792,м,Michał Bruchawiecki,20,ze wsi Popowcow,1792-01-22,,mogiły Popowieckie,,026.jpg,136-13-672,
+PAB-P-0073,71,27 об.,,1792,ж,Ma[r]fta Chudowowa,40 (?),ze wsi Omelni,1792-01-22,,cmytarz Omelenski,,026.jpg,136-13-672,
+PAB-P-0074,72,28,,1792,ж,Maryja Szpitkiewiczowa (?),60,ze wsi Słobodki Horbacewskiey,1792-02-10,,mogiły Słobodzkie,,026.jpg,136-13-672,
+PAB-P-0075,73,28,,1792,ж,Zofija Kapuszczynowna,1,z miasteczka Pobołowa,1792-03-01,,cmytarz Pobołowski,,026.jpg,136-13-672,
+PAB-P-0076,74,28,,1792,ж,Małanija Ciuykowcowa,30,ze wsi Ostrowia,1792-03-05,,mogiły Ostrowskie,,026.jpg,136-13-672,
+PAB-P-0077,75,28,,1792,ж,Zofija Ciuykowcowa,25,ze wsi Ostrowia,1792-03-06,,mogiły Ostrowskie,,026.jpg,136-13-672,
+PAB-P-0078,76,28,,1792,м,Anisko Kapuszczyna,1,z miasteczka Pobołowa,1792-03-20,,cmytarz Pobołowski,,026.jpg,136-13-672,
+PAB-P-0079,77,28,,1792,ж,Maryja Kołosieńkowa,1,z miasteczka Pobołowa,1792-03-23,,cmytarz przy Cerkwi Pobołowskiey,,026.jpg,136-13-672,
+PAB-P-0080,78,28,,1792,м,Alexiey Towkaczow,2[?],ze wsi Omelni,1792-04-03,,przy kaplicy Omelenskiey,,026.jpg,136-13-672,
+PAB-P-0081,79,28,,1792,ж,Maryja Krawcowych,4[?],ze wsi Dworca,1792-04-07,,mogiły Dworzeckie,,026.jpg,136-13-672,
+PAB-P-0082,80,28,,1792,ж,Maryja Kozaczenkowa,3[?],ze wsi Dworca,1792-04-07,,mogiły Dworzeckie,,026.jpg,136-13-672,
+PAB-P-0083,81,29 об.,,1792,м,Paweł Krawiec,70,ze wsi Dworca,1792-05-20,,mogiły Dworzeckie,,023.jpg,136-13-672,
+PAB-P-0084,82,28,,1792,м,Danilo Kapuszczyna,7[?],z miasteczka Pobołowa,1792-05,,cmytarz przy Cerkwi Pobołowskiey,,026.jpg,136-13-672,
+PAB-P-0085,83,29 об.,,1792,м,Michał Małaciszy (?),80,ze wsi Ostrowia,1792-06-02,,mogiły Ostrowskie,,023.jpg,136-13-672,
+PAB-P-0086,84,29 об.,,1792,ж,Ewchimija Parachniewiczowna,12,ze wsi Ostrowia,1792-06-25,,mogiły Ostrowskie,,023.jpg,136-13-672,
+PAB-P-0087,85,29 об.,,1792,м,Sciepan Hawaruszka,60,z miasteczka,1792-07-10,,cmytarz przy cerkwi Pobołowskiey,,023.jpg,136-13-672,
+PAB-P-0088,86,29 об.,,1792,ж,Warwara Melnikowa,50,z miasteczka,1792-07-12,,cmytarz przy cerkwi Pobołowskiey,,023.jpg,136-13-672,
+PAB-P-0089,87,29 об.,,1792,м,Jan Hawaruszka,1,z miasteczka Pobołowa,1792-07-17,,cmytarz przy cerkwi Pobołowskiey,,023.jpg,136-13-672,
+PAB-P-0090,88,29 об.,,1792,ж,Ahafija Parachniewiczowna,1,ze wsi Ostrowia,1792-07-17,,mogiły Ostrowskie,,023.jpg,136-13-672,
+PAB-P-0091,89,30,,1792,м,Iwan Sasnowski,50,ze wsi Ostrowia,1792-09-03,,mogiły Ostrowskie,,023.jpg,136-13-672,
+PAB-P-0092,90,30,,1792,ж,Anna Sasnowska,52,ze wsi Ostrowia,1792-12-12,,mogiły Ostrowskie,,023.jpg,136-13-672,
+PAB-P-0093,91,30,,1792,м,Ihnat Sasnowski,20,ze wsi Ostrowia,1792-12-24,,mogiły Ostrowskie,,023.jpg,136-13-672,
+PAB-P-0094,92,30,,1793,м,Janka Kapuszczyna,8,z miasteczka Pobołowa,1793-02-03,,cmytarz Pobołowski,,023.jpg,136-13-672,
+PAB-P-0095,93,30,,1793,м,Ihnat Parachniewicz,40,ze wsi Ostrowia,1793-03-09,,mogiły Ostrowskie,,023.jpg,136-13-672,
+PAB-P-0096,94,30,,1793,м,Chwiedar Supronowicz,35,ze wsi Ostrowia,1793-03-13,,cmytarz Pobołowski,,023.jpg,136-13-672,
+PAB-P-0097,95,30,,1793,ж,Ewfrosinia Supronowa,60,ze wsi Ostrowia,1793-03-19,,cmytarz Pobołowski,,023.jpg,136-13-672,
+PAB-P-0098,96,30,,1793,м,Anisko Kapuszczyna,2,z miasteczka Pobołowa,1793-03-20,,cmytarz Pobołowski,,023.jpg,136-13-672,
+PAB-P-0099,97,30,,1793,м,Marcin Ciuykowiec,70,ze wsi Ostrowia,1793-03-29,,mogiły Ostrowskie,,023.jpg,136-13-672,
+PAB-P-0100,98,30 об.,,1793,ж,Chima Ciuykowcowa,30,ze wsi Ostrowia,1793-04-04,,mogiły Ostrowskie,,021.jpg,136-13-672,
+PAB-P-0101,99,30 об.,,1793,м,Hryhory Sienkiewicz,2,z miasteczka,1793-04-06,,cmytarz Pobołowski,,021.jpg,136-13-672,
+PAB-P-0102,100,30 об.,,1793,ж,Maryia Patapowych (?),80,ze wsi Omelni,1793-04-12,,przy kaplicy Omelenskiey,,021.jpg,136-13-672,
+PAB-P-0103,101,30 об.,,1793,м,Alexiey Tawkacz,25,ze wsi Omelni,1793-04-12,,przy kaplicy Omelenskiey,,021.jpg,136-13-672,
+PAB-P-0104,102,30 об.,,1793,ж,Nastazyia Papichayłowna,3,z miasteczka Pobołowa,1793-05-06,,cmytarz Pobołowski,,021.jpg,136-13-672,
+PAB-P-0105,103,30 об.,,1793,м,Jan Antonow,1,z miasteczka Pobołowa,1793-05-16,,cmytarz Pobołowski,,021.jpg,136-13-672,
+PAB-P-0106,104,30 об.,,1793,м,Symon Bieraznieczka (?),3,ze wsi Płoskinki,1793-08-03,,mogiły Popowieckie,,021.jpg,136-13-672,
+PAB-P-0107,105,30 об.,,1793,ж,Katarzyna Szynkiewiczowna,6,ze wsi Ostrowia,1793-08-13,,mogiły Ostrowskie,,021.jpg,136-13-672,
+PAB-P-0108,106,30 об.,,1793,м,Andrey Zytkiewicz,27,z Słobody Horbacewskiey,1793-10-18,,mogiły Słobodzkie,,021.jpg,136-13-672,
+PAB-P-0109,107,31,,1793,ж,Warwara Chramiankowa,60,z miasteczka Pobołowa,1793-10-20,,cmytarz Pobołowski,,021.jpg,136-13-672,
+PAB-P-0110,108,31,,1793,м,Chama Pszołka,65,z Słobody Horbacewskiey,1793-12-02,,mogiły Słobodzkie,,021.jpg,136-13-672,
+PAB-P-0111,109,31,,1793,м,Danida Hawaruszka,1,z miasteczka Pobołowa,1793-12-06,,cmytarz Pobołowski,,021.jpg,136-13-672,
+PAB-P-0112,110,31,,1793,ж,Anna Zaycowna,2,ze wsi Płoskini,1793-12-20,,mogiły Popowieckie,,021.jpg,136-13-672,
+PAB-P-0113,111,31,,1793,м,Janka Chramianionak,1,z miasteczka,1793-12-23,,cmytarz Pobołowski,,021.jpg,136-13-672,
+PAB-P-0114,112,31,,1794,ж,Anastaziia Ciuykowcowa,60,ze wsi Ostrowia,1794-01-16,,cmytarz Pobołowski,,021.jpg,136-13-672,
+PAB-P-0115,113,31 об.,,1794,м,Franciszek Kowal,50,ze wsi Omelni,1794-03-01,,cmytarz przy kaplicy Omelenskiey,,020.jpg,136-13-672,
+PAB-P-0116,114,31 об.,,1794,м,Atroch Szynkiewicz,45,ze wsi Ostrowia,1794-03-06,,cmytarz Pobołowski,,020.jpg,136-13-672,
+PAB-P-0117,115,31 об.,,1794,м,Hryhor Zingierowski,1,ze wsi Omelni,1794-03-20,,cmytarz Omelenski,,020.jpg,136-13-672,
+PAB-P-0118,116,31 об.,,1794,м,Sciepan Pszołka,60,ze wsi Omelni,1794-03-28,,cmytarz Omelenski,,020.jpg,136-13-672,
+PAB-P-0119,117,31 об.,,1794,м,Chwiedor Silkin (?),55,z Słobody Omelenskiey,1794-05-03 (?),,cmytarz Omelenski,,020.jpg,136-13-672,
+PAB-P-0120,118,31 об.,,1794,м,Taras Kapuszczyna,1,z miasteczka,1794-05-05,,cmytarz Pobołowski,,020.jpg,136-13-672,
+PAB-P-0121,119,31 об.,,1794,м,Niczypar Kapuszczyna,4,z miasteczka,1794-05-12,,cmytarz Pobołowski,,020.jpg,136-13-672,
+PAB-P-0122,120,31 об.,,1794,м,Jakow Palakicki (?),50,z miasteczka,1794-05-15,,cmytarz Pobołowski,,020.jpg,136-13-672,
+PAB-P-0123,121,31 об.,,1794,м,Karnicy Palakicki (?),8,z miasteczka,1794-05-16,,cmytarz Pobołowski,,020.jpg,136-13-672,
+PAB-P-0124,122,31 об.,,1794,ж,Pałahija Hawaruszkowna,2,z miasteczka Pobołowa,1794-05-18,,cmytarz Pobołowski,,020.jpg,136-13-672,
+PAB-P-0125,123,31 об.,,1794,м,Marcin Kałasionak,12,z miasteczka,1794-05-20,,cmytarz Pobołowski,,020.jpg,136-13-672,
+PAB-P-0126,124,31 об.,,1794,ж,Taciana Hawaruszkowna,,z miasteczka,1794-05-23,,cmytarz Pobołowski,,020.jpg,136-13-672,
+PAB-P-0127,125,32,,1794,м,Prakop Ciuykowiec,60,ze wsi Ostrowia,1794-06-06,,mogiły Ostrowskie,,020.jpg,136-13-672,
+PAB-P-0128,126,32,,1794,ж,Anna Ciuykowcowa,40,ze wsi Ostrowia,1794-06-12,,mogiły Ostrowskie,,020.jpg,136-13-672,
+PAB-P-0129,127,32,,1794,м,Jewtuch Łakucionak,3,ze wsi Ostrowia,1794-06-25,,mogiły Ostrowskie,,020.jpg,136-13-672,
+PAB-P-0130,128,32,,1794,м,Chwiedar Haławar,48,z Słobody Dworzeckiey,1794-06-28,,mogiły Dworzeckie,,020.jpg,136-13-672,
+PAB-P-0131,129,32,,1794,ж,Jewchimia Rybownkowa (?),50,z Słobody Horbacewskiey,1794-07-05,,mogiły Słobodzkie,,020.jpg,136-13-672,
+PAB-P-0132,130,32,,1794,ж,Taciana Supronowiczowna,1,ze wsi Ostrowia,1794-07-20,,mogiły Ostrowskie,,020.jpg,136-13-672,
+PAB-P-0133,131,32,,1794,м,Mina Szynkiewicz,1,ze wsi Ostrowia,1794-07-23,,cmytarz Pobołowski,,020.jpg,136-13-672,
+PAB-P-0134,132,32,,1794,м,Illa Zaic,2,ze wsi Ostrowia,1794-08-07,,mogiły Ostrowskie,,020.jpg,136-13-672,
+PAB-P-0135,133,32,,1794,м,Cimoch Hawaruszko,70,z miasteczka,1794-08-15,,cmytarz Pobołowski,,020.jpg,136-13-672,
+PAB-P-0136,134,32,,1794,м,Jurka Kabka,6,z miasteczka,1794-08-20,,cmytarz Pobołowski,,020.jpg,136-13-672,
+PAB-P-0137,135,32,,1794,м,Piotr Szynkiewicz,7,z miasteczka,1794-09-03,,cmytarz Pobołowski,,020.jpg,136-13-672,
+PAB-P-0138,136,32,,1794,ж,Anna Łabarowa (?),50,z miasteczka,1794-09-10,,cmytarz Pobołowski,,020.jpg,136-13-672,
+PAB-P-0139,137,32 об.,,1794,ж,Anna Sasnowska,18,ze wsi Ostrowia,1794-11-05,,mogiły Ostrowskie,,019.jpg,136-13-672,
+PAB-P-0140,138,32 об.,,1794,м,Iwan Pilipionak,40,ze wsi Dworca,1794-12-03,,mogiły Dworzeckie,,019.jpg,136-13-672,
+PAB-P-0141,139,32 об.,,1794,м,Cimoch Januszewski,2,ze wsi Ostrowia,1794-12-07,,mogiły Ostrowskie,,019.jpg,136-13-672,
+PAB-P-0142,140,32 об.,,1794,м,Cimoch Zingierowski,65,ze wsi Omelni,1794-12-28,,cmytarz przy kaplicy Omelenskiey,,019.jpg,136-13-672,
+PAB-P-0143,141,32 об.,,1794,м,Iwan Zenerałow,80 (?),ze wsi Dworca,1794-12-28,,mogiły Dworzeckie,,019.jpg,136-13-672,
+PAB-P-0144,142,32 об.,,1795,м,Borys Zmitrow,30,z Słobody Dworzeckiey,1795-01-20 (?),,mogiły Dworzeckie,,019.jpg,136-13-672,
+PAB-P-0145,143,33,,1795,ж,Jewdoliia Nawitowa,90 (?),Dworzec,1795-02-12,,mogiły Dworzeckie,,019.jpg,136-13-672,
+PAB-P-0146,144,33,,1795,м,"Aleksy, syn Hrehora Ciuykowca",1,Ostrow,1795-02-13,,cmytarz Pobołowski,,019.jpg,136-13-672,
+PAB-P-0147,145,33,,1795,м,Marcin Parachniewicz,4,Ostrow,1795-02-18,,cmytarz Pobołowski,,019.jpg,136-13-672,
+PAB-P-0148,146,33,,1795,м,"Stefan, syn Kasiia Chudalyia",2,Ostrow,1795-02-19,,cmytarz Pobołowski,,019.jpg,136-13-672,
+PAB-P-0149,147,33,,1795,м,Karnicy Parachniewicz,4,Ostrow,1795-02-20,,cmytarz Pobołowski,,019.jpg,136-13-672,
+PAB-P-0150,148,33,,1795,ж,Anastazja Kapitukowa (?),48,Ostrow,1795-03-09,,mogiły Ostrowskie,,019.jpg,136-13-672,
+PAB-P-0151,149,33,,1795,м,Anifis (?) Parachniewicz,2,Ostrow,1795-03-12,,cmytarz Pobołowski,,019.jpg,136-13-672,
+PAB-P-0152,150,33,,1795,ж,Maryja Piotrowa,8 (?),Omelna,1795-04-10,,mogiły Omelenskie,,019.jpg,136-13-672,
+PAB-P-0153,151,33,,1795,ж,Justyna Krawcowyc[h],4,Dworzec,1795-04-18,,mogiły Dworzeckie,,019.jpg,136-13-672,
+PAB-P-0154,152,33,,1795,ж,Anna Antonowa,1,Pobołow,1795-05-28,,cmytarz Pobołowski,,019.jpg,136-13-672,
+PAB-P-0155,153,33,,1795,ж,Anna Parachniewiczowa,3[?],,1795-06-17,,mogiły Ostrowskie,,019.jpg,136-13-672,
+PAB-P-0156,154,33,,1795,м,Iwan Leszczyński,8 (?),,1795-09-10,,mogiły Dworzeckie,,019.jpg,136-13-672,
+PAB-P-0157,155,33 об.,,1796,м,Iwan Zenerałow (?),60,Dworzec,1796-02-10,,mogiły Dworzeckie,,018.jpg,136-13-672,
+PAB-P-0158,156,33 об.,,1796,м,Jakow Chudaly,2,z Ostrowia,1796-02-10 (?),,mogiły Ostrowskie,,018.jpg,136-13-672,
+PAB-P-0159,157,33 об.,,1796,ж,Anna Bruchowiecka,50,ze wsi Popowcow,1796-03-03,,mogiły Popowieckie,,018.jpg,136-13-672,
+PAB-P-0160,158,33 об.,,1796,м,Iwan Chudowcow,18,ze wsi Omelni,1796-03-25,,mogiły Omelskie,,018.jpg,136-13-672,
+PAB-P-0161,159,33 об.,,1796,ж,Jewdolija Kapuszczynowna (?),1,z miasteczka Pobołowa,1796-03-27,,cmytarz Pobołowski,,018.jpg,136-13-672,
+PAB-P-0162,160,33 об.,,1796,м,Dawyd Iwanczykow,80,ze wsi Krasnego brzegu,1796-06-03,,mogiły Krasnobrzeskie,,018.jpg,136-13-672,
+PAB-P-0163,161,33 об.,,1796,ж,Chwiedora Parachniewiczowa,40,ze wsi Ostrowia,1796-09-15,,mogiły Ostrowskie,,018.jpg,136-13-672,
+PAB-P-0164,162,33 об.,,1796,м,Iwan Haławar,18,z Słobody Dworzeckiey,1796-09-23,,mogiły Dworzeckie,,018.jpg,136-13-672,
+PAB-P-0165,163,33 об.,,1796,ж,Anna Hawaruszkowna,1 (?),,1796-11-10,,cmytarz Pobołowski,,018.jpg,136-13-672,
+PAB-P-0166,164,34,,1796,м,Iwan Hawaruszka,70,z miasteczka Pobołowa,1796-11-13,,mogiły Pobołowskie,,018.jpg,136-13-672,
+PAB-P-0167,165,34,,1796,ж,Anna Szynkiewiczowa,30,z miasteczka Pobołowa,1796-11-25,,mogiły Pobołowskie,,018.jpg,136-13-672,
+PAB-P-0168,166,34,,1796,ж,Warwara Papichayłkowa,48,z miasteczka Pobołowa,1796-12-16,,mogiły Pobołowskie,,018.jpg,136-13-672,
+PAB-P-0169,167,34,,1796,м,Jan Faszczyński,7,ze wsi Omelni,1796-12-18,,mogiły Omelskie,,018.jpg,136-13-672,
+PAB-P-0170,168,34,,1796,м,Jakow Owaniściownak (?),1,miasteczko Pobołow,1796-12-20,,mogiły Pobołowskie,,018.jpg,136-13-672,
+PAB-P-0171,169,34,,1797,м,Karnicy Andrei Parachniewicz,3,Ostrow,1797-01-21,,cmytarz Pobołowski,,018.jpg,136-13-672,
+PAB-P-0172,170,34,,1797,ж,Aksia Pirapiełkowa,48,z Płoskini,1797-01-23,,mogiły Popowieckie,,018.jpg,136-13-672,
+PAB-P-0173,171,34,,1797,ж,Domna Nawitowa,80,z Płoskini,1797-01-26,,mogiły Dworzeckie,,018.jpg,136-13-672,
+PAB-P-0174,172,34 об.,,1797,ж,Marya Uboga,70,z miasteczka Pobołowa,1797-01-27,,cmytarz Pobołowski,,017.jpg,136-13-672,
+PAB-P-0175,173,34 об.,,1797,м,Liska Kapuszczyna (?),30,z miasteczka Pobołowa,1797-02-03,,cmytarz Pobołowski,,017.jpg,136-13-672,
+PAB-P-0176,174,34 об.,,1797,м,Hryszka Pastuch,60,z miasteczka Pobołowa,1797-02-04,,mogiły Pobołowskie,,017.jpg,136-13-672,
+PAB-P-0177,175,34 об.,,1797,м,Prochor Rautkowski (?),50,Omelna,1797-02-05,,mogiły Omelskie,,017.jpg,136-13-672,
+PAB-P-0178,176,34 об.,,1797,ж,Marya Mikołaiowa,18,ze wsi Omelni,1797-02-07,,mogiły Omelskie,,017.jpg,136-13-672,
+PAB-P-0179,177,34 об.,,1797,м,Kiryana Sidorowego,1,z miasteczka Pobołowa,1797-02-18,,cmytarz Pobołowski,,017.jpg,136-13-672,
+PAB-P-0180,178,34 об.,,1797,м,Maxim Łapow (?),5,Pobołow,1797-02-25,,cmytarz Pobołowski,,017.jpg,136-13-672,
+PAB-P-0181,179,34 об.,,1797,м,Alexey Jakowowy,1,Pobołow,1797-02-27,,cmytarz Pobołowski,,017.jpg,136-13-672,
+PAB-P-0182,180,34 об.,,1797,м,Hryszka Kabka (?),50,Pobołow,1797-03-01,,cmytarz Pobołowski,,017.jpg,136-13-672,
+PAB-P-0183,181,34 об.,,1797,ж,Pałahia Aleksiejowa,60,ze wsi Jaskini,1797-03-08,,mogiły Popowieckie,,017.jpg,136-13-672,
+PAB-P-0184,182,35,,1797,м,Iwan Wosio (?),18,Krasny brzeg,1797-03-13,,mogiły Krasnobrzeskie,,017.jpg,136-13-672,
+PAB-P-0185,183,35,,1797,ж,Anna Sidorowna,6,Pobołow,1797-04-13,,cmytarz Pobołowski,,017.jpg,136-13-672,
+PAB-P-0186,184,35,,1797,м,Jan Kapuszczowy (?),1,Pobołow,1797-06-03,,cmytarz Pobołowski,,017.jpg,136-13-672,
+PAB-P-0187,185,35,,1797,м,Iwan Papichayło,13,Pobołow,1797-07-07,,cmytarz Pobołowski,,017.jpg,136-13-672,
+PAB-P-0188,186,35,,1797,ж,"Taciana, żona Karpa Kałasigta (?)",40,Pobołow,1797-07-16,,cmytarz Pobołowski,,017.jpg,136-13-672,
+PAB-P-0189,187,35,,1797,м,Jozif Awramowy,1 (?),Pobołow,1797-08-03,,cmytarz Pobołowski,,017.jpg,136-13-672,
+PAB-P-0190,188,35 об.,,1798,ж,Adaryja Hawaruszkowa,30,z miasteczka Pobołowa,1798-01-07,,mogiły Pobołowskie,,016.jpg,136-13-672,
+PAB-P-0191,189,35 об.,,1798,м,Andrey Zmitrow,25,z Słobudki Horbacewskiey,1798-02-16,,mogiły Słobodzkie,,016.jpg,136-13-672,
+PAB-P-0192,190,35 об.,,1798,м,Jakow Hawaruszka,4,z Pobołowa,1798-02-18,,mogiły Pobołowskie,,016.jpg,136-13-672,
+PAB-P-0193,191,35 об.,,1798,м,Jakow Hawaruszka,1,z Pobołowa,1798-03-06,,mogiły Pobołowskie,,016.jpg,136-13-672,
+PAB-P-0194,192,35 об.,,1798,м,Astafi Pałatycki (?) / Falatycki (?),35,z miasteczka Pobołowa,1798-03-10,,mogiły Pobołowskie,,016.jpg,136-13-672,
+PAB-P-0195,193,35 об.,,1798,ж,Iryna Faszczyńska,15,ze wsi Omelni,1798-03-13,,mogiły Omelenskie,,016.jpg,136-13-672,
+PAB-P-0196,194,35 об.,,1798,ж,Taciana Faszczyńska,2,Omelna,1798-03-18,,mogiły Omelenskie,,016.jpg,136-13-672,
+PAB-P-0197,195,35 об.,,1798,ж,Pałahia Zaycowa,70,ze wsi Ostrowia,1798-03-26,,mogiły Ostrowskie,,016.jpg,136-13-672,
+PAB-P-0198,196,36,,1798,м,Aleksiej Hawaruszka,4,z miasteczka Pobołowa,1798-03-27,,mogiły Pobołowskie,,016.jpg,136-13-672,
+PAB-P-0199,197,36,,1798,м,"Jan, syn Mikołaia Palickiego (?)",1,ze wsi Ostrowia,1798-04-18,,mogiły Ostrowskie,,016.jpg,136-13-672,
+PAB-P-0200,198,36,,1798,м,Andrey Faszczyński,3,we wsi Omelni,1798-04-20,,mogiły Omelenskie,,016.jpg,136-13-672,
+PAB-P-0201,199,36,,1798,ж,Chrystyna Pszołkowa,3,ze wsi Omelni,1798-04-27,,mogiły Omelenskie,,016.jpg,136-13-672,
+PAB-P-0202,200,36,,1798,м,Aleksiej Hawaruszka,2,z miasteczka Pobołowa,1798-06-03,,mogiły Pobołowskie,,016.jpg,136-13-672,
+PAB-P-0203,201,36,,1798,м,Dziemian Kalasig (?),8,z miasteczka Pobołowa,1798-08-16,,mogiły Pobołowskie,,016.jpg,136-13-672,
+PAB-P-0204,202,36,,1798,м,Łukasz Szymkiewicz,2,z Ostrowia,1798-08-20,,mogiły Ostrowskie,,016.jpg,136-13-672,
+PAB-P-0205,203,36,,1798,ж,Justyna Satczukowa (?),2,z miasteczka Pobołowa,1798-09-12,,mogiły Pobołowskie,,016.jpg,136-13-672,
+PAB-P-0206,204,36 об.,,1798,ж,Jewdokija Raman[i]ukowa (?),5,Ostrow,1798-10-03,,mogiły Ostrowskie,,015.jpg,136-13-672,
+PAB-P-0207,205,36 об.,,1798,м,"Josif, syn Aleksieia Tawkacza",1,ze wsi Omelni,1798-10-19,,mogiły Omelenskie,,015.jpg,136-13-672,
+PAB-P-0208,206,36 об.,,1798,ж,"Kateryna, córka Nazara Zygierowskiego",2,Omelna,1798-12-02,,mogiły Omelenskie,,015.jpg,136-13-672,
+PAB-P-0209,207,36 об.,,1798,м,Anton Kabka (?),1,Pobołow,1798-12-07,,mogiły Pobołowskie,,015.jpg,136-13-672,
+PAB-P-0210,208,36 об.,,1798,м,Josif Howaruszka,30,z miasteczka Pobołowa,1798-12-12,,mogiły Pobołowskie,,015.jpg,136-13-672,
+PAB-P-0211,209,36 об.,,1798,ж,Adaryja Antonicha,50,ze wsi Popowcow,1798-12-15,,mogiły Popowieckie,,015.jpg,136-13-672,
+PAB-P-0212,210,36 об.,,1798,м,Andr[e]y Szumant (?),50,ze wsi Krasnego brzegu,1798-12-17,,mogiły Krasnobrzeskie,,015.jpg,136-13-672,
+PAB-P-0213,211,37,,1798,ж,"Elena, córka Wasiła Ciuykowca",1,Ostrow,1798-12-20,,mogiły Ostrowskie,,015.jpg,136-13-672,
+PAB-P-0214,212,37,,1798,м,"Jan, syn Bazyla Faszczynskiego",2,ze wsi Omelni,1798-12-25,,mogiły Omelenskie,,015.jpg,136-13-672,
+PAB-P-0215,213,37,,1799,ж,Zofiia Cimochowa,70,z miasteczka Pobołowa,1799-01-13,,mogiły Pobołowskie,,015.jpg,136-13-672,
+PAB-P-0216,214,37,,1799,м,Zinowia Parachniewicza,4,ze wsi Ostrowia,1799-01-26,,mogiły Ostrowskie,,015.jpg,136-13-672,
+PAB-P-0217,215,37,,1799,ж,Anna Kapuszczyńska,1,z miasteczka Pobołowa,1799-03-03,,mogiły Pobołowskie,,015.jpg,136-13-672,
+PAB-P-0218,216,37,,1799,ж,Wira Czytkowcow,35,ze wsi Ostrowa,1799-03-21,,mogiły Ostrowskie,,015.jpg,136-13-672,
+PAB-P-0219,217,37,,1799,ж,Anna Chudalejowa,70,ze wsi Ostrowa,1799-03-21,,mogiły Ostrowskie,,015.jpg,136-13-672,
+PAB-P-0220,218,37 об.,,1799,ж,Maryą Leonową,27,Jaskini,1799-03-25,,na mogiłach Popowieckich,,014.jpg,136-13-672,
+PAB-P-0221,219,37 об.,,1799,ж,Jewdokiją Uszacykową (?),4,Jaskini,1799-03-26,,na mogiłach Jaskinskich,,014.jpg,136-13-672,
+PAB-P-0222,220,37 об.,,1799,м,Jakowa Korza,50,Krasnegobrzegu,1799-03-26,,na mogiłach Krasnobrzeskich,,014.jpg,136-13-672,
+PAB-P-0223,221,37 об.,,1799,м,Wasiła Ramaniąka,2,Krasnegobrzegu,1799-04-01,,na mogiłach Krasnobrzeskich,,014.jpg,136-13-672,
+PAB-P-0224,222,37 об.,,1799,ж,Łofię (?),4,Dobrohorzia (?),1799-04-03,,na mogiłach Krasnobrzeskich,,014.jpg,136-13-672,
+PAB-P-0225,223,37 об.,1799-04-04,1799,ж,Maryą H[?]waskownę,25,Miasteczka Pobołowa,,,na mogiłach Pobołowskich,,014.jpg,136-13-672,
+PAB-P-0226,224,37 об.,,1799,м,Hryhoryia syna Kąndrata Ciuykowca,1,Ostrowia,1799-04-07,,na mogiłach Ostrowskich,,014.jpg,136-13-672,
+PAB-P-0227,225,37 об.,1799-04-09,1799,ж,Małanija Łabiakowa,60,Dobrohorzia (?),,,na mogiłach Krasnobrzeskich,,014.jpg,136-13-672,
+PAB-P-0228,226,37 об.,1799-04-11,1799,ж,Jewdokiją Murazonkową (?),30,Popowcow,,,na mogiłach Popowieckich,,014.jpg,136-13-672,
+PAB-P-0229,227,38,1799-04-15,1799,м,Manuyła Szynkiewicza,65,Ostrowia,,,na mogiłach Ostrowskich,,014.jpg,136-13-672,
+PAB-P-0230,228,38,1799-04-19,1799,ж,Jewdokię Faszyńską,40,Omelni,,,na mogiłach Omeleńskich,,014.jpg,136-13-672,
+PAB-P-0231,229,38,,1799,м,Jana syna Symona Faszyńskiego,1,Omelni,1799-04-19,,na mogiłach Omeleńskich,,014.jpg,136-13-672,
+PAB-P-0232,230,38,1799-04-22,1799,м,Jakima Bruchowieckiego,70,Popowcow,,,na mogiłach Popowieckich,,014.jpg,136-13-672,
+PAB-P-0233,231,38,1799-04-22,1799,ж,Jewkeniją Pamiłową (?),30,Płoskini,,,na mogiłach dworzeckich,,014.jpg,136-13-672,
+PAB-P-0234,232,38,1799-04-25,1799,ж,Maryą Gruchowiecką (?) / Bruchowiecką (?),25,Popowcow,,,na mogiłach Popowieckich,,014.jpg,136-13-672,
+PAB-P-0235,233,38,1799-04-27,1799,м,Karpa Kalasięka,45,Miasteczka Pobołowa,,,na mogiłach Pobołowskich,,014.jpg,136-13-672,
+PAB-P-0236,234,38,,1799,ж,Pałahiją Corka Wasiła Pszołki,2,Omelni,1799-04-29,,na mogiłach Omelskich,,014.jpg,136-13-672,
+PAB-P-0237,235,38 об.,,1799,ж,Fewroniją Corka Symona Chudowca,1,Omelni,1799-05-01,,na mogiłach Omeleńskich,,013.jpg,136-13-672,
+PAB-P-0238,236,38 об.,,1799,ж,Jewdokiją Corka Wasiła Zyngirewskiego,10,Omelni,1799-05-06,,na mogiłach Omeleńskich,,013.jpg,136-13-672,
+PAB-P-0239,237,38 об.,,1799,ж,Chadozię Corkę Karpa Kalasięka,7,Miasteczka Pobołowa,1799-05-31,,na mogiłach Pobołowskich,,013.jpg,136-13-672,
+PAB-P-0240,238,38 об.,,1799,ж,Pałahią Corka Hryski Kalki,8,Miasteczka Pobołowa,1799-06-04,,na mogiłach Pobołowskich,,013.jpg,136-13-672,
+PAB-P-0241,239,38 об.,1799-06-12,1799,ж,Nastazię Chudowcową,27,Omelni,,,na mogiłach Omeleńskich,,013.jpg,136-13-672,
+PAB-P-0242,240,38 об.,,1799,м,Arsiełana (?) syna Jwana Chwanianka,5,Miasteczka Pobołowa,1799-06-15,,na mogiłach Pobołowskich,,013.jpg,136-13-672,
+PAB-P-0243,241,38 об.,,1799,м,Danyło syna Michała Chwazinianka (?),2,Miasteczka Pobołowa,1799-06-17,,na mogiłach Pobołowskich,,013.jpg,136-13-672,
+PAB-P-0244,242,38 об.,,1799,ж,Małaniją Corką Jwana Chwanianka,1 (?),Miasteczka (?),1799-07-02,,na mogiłach Pobołowskich,,013.jpg,136-13-672,
+PAB-P-0245,243,39,1799-08-03,1799,ж,Elenę Ciuykowcową,45,Ostrowia,,,na mogiłach Ostrowskich,,013.jpg,136-13-672,
+PAB-P-0246,244,39,,1799,м,Piotra syna Jwana Tawkacza,6,Omelni,1799-08-13,,na mogiłach Omeleńskich,,013.jpg,136-13-672,
+PAB-P-0247,245,39,1799-08-15,1799,м,Stefana Stalmacha,60,Krasnegobrzegu,,,na mogiłach Krasnobrzeskich,,013.jpg,136-13-672,
+PAB-P-0248,246,39,,1799,м,Jhnata syna Jwana Pinczuka,1,Omelni,1799-08-19,,na mogiłach Omeleńskich,,013.jpg,136-13-672,
+PAB-P-0249,247,39,,1799,ж,Justynę Corka Jwana Kalasięka,3,Miasteczka Pobołowa,1799-09-12,,na mogiłach Pobołowskich,,013.jpg,136-13-672,
+PAB-P-0250,248,39,,1799,м,Onufrego syna Wasiła Ciuykowca,1,Ostrowia,1799-10-03,,na mogiłach Ostrowskich,,013.jpg,136-13-672,
+PAB-P-0251,249,39,,1799,м,Awrama Hawaruskę,40,Miasteczka Pobołowa,1799-10-04,,na mogiłach Pobołowskich,,013.jpg,136-13-672,
+PAB-P-0252,250,39,,1799,ж,Lukeryą Corka Stefana Ciuykowca,5,Ostrowia,1799-10-11,,na mogiłach Ostrowskich,,013.jpg,136-13-672,
+PAB-P-0253,251,39 об.,1799-10-13,1799,ж,Chworę Ramaniukową,30,Krasnegobrzegu,,,na mogiłach Krasnobrzeskich,,012.jpg,136-13-672,
+PAB-P-0254,252,39 об.,1799-10-17,1799,м,Amielliana Stalmachowego,35,Krasnegobrzegu,,,na mogiłach Krasnobrzeskich,,012.jpg,136-13-672,
+PAB-P-0255,253,39 об.,1799-10-20,1799,м,Jwana Szaidę (?),50,Krasnegobrzegu,,,na mogiłach Krasnobrzeskich,,012.jpg,136-13-672,
+PAB-P-0256,254,39 об.,1799-11-17,1799,ж,Warwarę Stalmaszychę,60,Krasnegobrzegu,,,na mogiłach Krasnobrzeskich,,012.jpg,136-13-672,
+PAB-P-0257,255,39 об.,,1799,ж,Adaryą Corkę Jana Parachniewicza,3,Ostrowia,1799-11,,na mogiłach Ostrowskich,,012.jpg,136-13-672,
+PAB-P-0258,256,39 об.,1799-12-03,1799,м,Jwana Pinczuka,38,Krasnegobrzegu,,,na mogiłach Krasnobrzeskich,,012.jpg,136-13-672,
+PAB-P-0259,257,39 об.,1799-12-05,1799,м,Kuzmę Szynkiewicza,[…]0,Miasteczka Pobołowa,,,na mogiłach Pobołowskich,,012.jpg,136-13-672,
+PAB-P-0260,258,40,1799-12-18,1799,ж,Jewdokię Łatykową,30,Miasteczka Pobołowa,,,na mogiłach Pobołowskich,,012.jpg,136-13-672,
+PAB-P-0261,259,40,1799-12-19,1799,м,Marcina Jwanczyka,60,Dobrohorzia (?),,,na mogiłach Krasnobrzeskich,,012.jpg,136-13-672,
+PAB-P-0262,260,40,1799-12-19,1799,м,Symona Schirmana,35,Krasnegobrzegu,,,na mogiłach Krasnobrzeskich,,012.jpg,136-13-672,
+PAB-P-0263,261,40,1799-12-20,1799,м,Hryszkę Zdobała (?),60,Miasteczka Pobołowa,,,na mogiłach Pobołowskich,,012.jpg,136-13-672,
+PAB-P-0264,262,40,1799-12-23,1799,м,Kąstantyja Zyngirewskiego,63,Omelni,,,na mogiłach Omeleńskich,,012.jpg,136-13-672,
+PAB-P-0265,263,40,1800-01-06,1800,ж,Lukeryą Ramaniukową,28,Miasteczka Pobołowa,,,na mogiłach Pobołowskich,,012.jpg,136-13-672,
+PAB-P-0266,264,40 об.,1800-01-15,1800,ж,Justynę Dziewaniankową (?),30,Miasteczka Pobołowa,,,na mogiłach Pobołowskich,,011.jpg,136-13-672,
+PAB-P-0267,265,40 об.,,1800,м,Pawła syna Kiryły Dziewanianki (?),4,Miasteczka Pobołowa,1800-01-16,,na mogiłach Pobołowskich,,011.jpg,136-13-672,
+PAB-P-0268,266,40 об.,,1800,м,Onufryia syna Pawła Kądraczynka,3,Miasteczka Pobołowa,1800-01-16,,na mogiłach Pobołowskich,,011.jpg,136-13-672,
+PAB-P-0269,267,40 об.,1800-01-19,1800,м,Sawkę Bruchowieckiego,70,Popowiec,,,na mogiłach Popowieckich,,011.jpg,136-13-672,
+PAB-P-0270,268,40 об.,,1800,м,Amielliana syna Symona Hawaruszki,2,Miasteczka Pobołowa,1800-01-22,,na mogiłach Pobołowskich,,011.jpg,136-13-672,
+PAB-P-0271,269,40 об.,1800-02-06,1800,м,Pawła Kądraczyńka (?),40,Miasteczka Pobołowa,,,na mogiłach Pobołowskich,,011.jpg,136-13-672,
+PAB-P-0272,270,41,,1800,м,Matwieja syna Sawosty Parachniewicza,2,Ostrowi,1800-02-07,,na mogiłach Ostrowskich,,011.jpg,136-13-672,
+PAB-P-0273,271,41,1800-02-08,1800,ж,Nastazija Korzunowa,50,Dobrohorzia (?),,,na mogiłach Krasnobrzeskich,,011.jpg,136-13-672,
+PAB-P-0274,272,41,1800-02-10,1800,ж,Natałkę Romanowiczową,53,Omelnia,,,na mogiłach Omeleńskich,,011.jpg,136-13-672,
+PAB-P-0275,273,41,1800-02-13,1800,м,Jwana Pilipienkę (?),50,Dobrohorzia (?),,,na mogiłach Krasnobrzeskich,,011.jpg,136-13-672,
+PAB-P-0276,274,41,,1800,ж,Jewdokiją Corka Marcina Jwanczyka,2,Dobrohorzia (?),1800-02-13,,na mogiłach Krasnobrzeskich,,011.jpg,136-13-672,
+PAB-P-0277,275,41,1800-02-15,1800,м,Andreja Parachniewicza,70,Ostrowia,,,na mogiłach Ostrowskich,,011.jpg,136-13-672,
+PAB-P-0278,276,41,1800-02-23,1800,ж,Jewdokię Szynkiewiczową,85 (?),Ostrowia,,,na mogiłach Ostrowskich,,011.jpg,136-13-672,
+PAB-P-0279,277,41,1800-03-28,1800,ж,Annę Wasilichę,3[…] (?),Miasteczka Pobołowa,,,na mogiłach Pobołowskich,,011.jpg,136-13-672,
+PAB-P-0280,278,41 об.,1800-03-30,1800,м,Chama Kalacianak (?),50,Pobołów,,,na mogiłach Pobołowskich,,010.jpg,136-13-672,
+PAB-P-0281,279,41 об.,,1800,ж,Paraskiewiją Corka Maiwija Haimanczyka,2,Ostrowia,1800-04-15,,na mogiłach Ostrowskich,,010.jpg,136-13-672,
+PAB-P-0282,280,41 об.,1800-04-29,1800,ж,Marfta Oarynowa (?),20,Omelni,,,na mogiłach Omeleńskich,,010.jpg,136-13-672,
+PAB-P-0283,281,41 об.,1800-05-13,1800,ж,Taiana Szynkiewiczowa,60,Ostrowia,,,na mogiłach Ostrowskich,,010.jpg,136-13-672,
+PAB-P-0284,282,41 об.,1800-05-23,1800,м,Hryszka Szynkiewicz,35,Ostrowia,,,na mogiłach Ostrowskich,,010.jpg,136-13-672,
+PAB-P-0285,283,42,,1800,ж,Łofię (?) Corka Symona Sosnowskaho,2 (?),Ostrowia,1800-08-03,,na mogiłach Ostrowskich,,010.jpg,136-13-672,
+PAB-P-0286,284,42,,1800,м,Chwiedora Bruchowieckiego,50,Popowcow,1800-08-11,,na mogiłach Popowieckich,,010.jpg,136-13-672,
+PAB-P-0287,285,42,,1800,м,Jewseja,40,Jaskini,1800-08-11,,na mogiłach Popowieckich,,010.jpg,136-13-672,
+PAB-P-0288,286,42,1800-08-18,1800,м,Kuzma Chudowiec,23,,,,na mogiłach Omeleńskich,,010.jpg,136-13-672,
+PAB-P-0289,287,42,,1800,ж,Katerynę Corkę Akiczia (?) Tawkacza,,Omelni,1800-08-25,,na mogiłach Omeleńskich,,010.jpg,136-13-672,
+PAB-P-0290,288,42,1800-09-07,1800,м,Fiedar Bądar,60,Jaskini,,,na mogiłach Popowieckich,,010.jpg,136-13-672,
+PAB-P-0291,289,42,1800-09-13,1800,м,Krypian Cz[…]ła (?),70,Ostrowia,,,na mogiłach Ostrowskich,,010.jpg,136-13-672,
+PAB-P-0292,290,42 об.,1800-10-03,1800,м,Jakow Bruchowieckiego,60,Popowiec,,,na mogiłach Popowieckich,,009.jpg,136-13-672,
+PAB-P-0293,291,42 об.,1800-10-12,1800,ж,Ahafia Bruchowiecka,45,Popowiec,,,na mogiłach Popowieckich,,009.jpg,136-13-672,
+PAB-P-0294,292,42 об.,1800-11-07,1800,м,Wasil Pierapiczka (?),80,Płoskini,,,na mogiłach dworzeckich,,009.jpg,136-13-672,
+PAB-P-0295,293,42 об.,,1800,ж,Fiedosię Corkę Awsa Hawaruszki,,Miasteczka Pobołowa,1800-11-15,,na mogiłach Pobołowskich,,009.jpg,136-13-672,
+PAB-P-0296,294,42 об.,,1800,ж,Anna Corka Jwana Pinczuka,2,Krasnegobrzegu,1800-11-15,,na mogiłach Krasnobrzeskich,,009.jpg,136-13-672,
+PAB-P-0297,295,42 об.,,1800,ж,Justynę Corkę Wasiła Zyngirewskiego,3,Omelni,1800-11-19,,na mogiłach Omeleńskich,,009.jpg,136-13-672,
+PAB-P-0298,296,42 об.,,1800,м,Kądrata syna Fiedara Kazinki,2,Popowiec,1800-11-23,,na mogiłach Popowieckich,,009.jpg,136-13-672,
+PAB-P-0299,297,43,,1800,м,Jozifa syna Pawła Schirmana (?),2,Krasnegobrzegu,1800-12-02,,na mogiłach Krasnobrzeskich,,009.jpg,136-13-672,
+PAB-P-0300,298,43,,1800,ж,Maryę Corkę Jwana Parachniewicza,1,Ostrowia,1800-12-07,,na mogiłach Ostrowskich,,009.jpg,136-13-672,
+PAB-P-0301,299,43,,1800,ж,Jewdokiją Corkę Pawła Ciuykowca,3,Ostrowia,1800-12-12,,na mogiłach Ostrowskich,,009.jpg,136-13-672,
+PAB-P-0302,300,43,,1800,м,Jakowa syn Awrama Fiedorowego,4,Słobody Omeleńskiey,1800-12-13,,na mogiłach słobodzkich,,009.jpg,136-13-672,
+PAB-P-0303,301,43,1800-12-16,1800,ж,Paraskiewija Sieminicka (?),22,Słobody Omeleńskiey,,,na mogiłach słobodzkich,,009.jpg,136-13-672,
+PAB-P-0304,302,43,1800-12-19,1800,ж,Ahafija Łahuciąkowa,27,Ostrowia,,,na mogiłach Ostrowskich,,009.jpg,136-13-672,
+PAB-P-0305,303,43 об.,1800-12-29,1800,ж,Maryna Chudowcow[a],60,Omelni,,,na mogiłach Omelskich,,008.jpg,136-13-672,
+PAB-P-0306,304,43 об.,,1801,ж,Paraskiewię Corka Chwiedara Palickaho,1,Ostrowia,1801-01-01,,na mogiłach Ostrowskich,,008.jpg,136-13-672,
+PAB-P-0307,305,43 об.,1801-01-16,1801,м,Fiedar Jwana Syn Kazinka,65,Popowiec,,,na mogiłach Popowieckich,,008.jpg,136-13-672,
+PAB-P-0308,306,43 об.,1801-01-18,1801,ж,Rozalija z Grochowskich Bahdanowiczowa,20,Witowszczyzny (?),,,na mogiłach Pobołowskich,,008.jpg,136-13-672,
+PAB-P-0309,307,43 об.,,1801,ж,Katerynę Corkę Chwiedara Kalki,1,Miasteczka Pobołowa,1801-01-25,,na mogiłach Pobołowskich,,008.jpg,136-13-672,
+PAB-P-0310,308,44,1801-02-07,1801,ж,Chadozia Corka Karnieja Bądarawa,50,Jaskini,,,na mogiłach Popowieckich,,008.jpg,136-13-672,
+PAB-P-0311,309,44,1801-03-08,1801,ж,Zinowija Faszyńska,80,Omelni,,,na mogiłach Omeleńskich,,008.jpg,136-13-672,
+PAB-P-0312,310,44,,1801,ж,Taijanę Corka Stefana Łatyki,1,Ostrowia,1801-03-22,,na mogiłach Ostrowskich,,008.jpg,136-13-672,
+PAB-P-0313,311,44,,1801,ж,Paraskiewiją Corkę Kuźmy Pinczuka,1,Omelni,1801-03-24,,na mogiłach Omeleńskich,,008.jpg,136-13-672,
+PAB-P-0314,312,44,,1801,м,Citę syna Kuźmy Worobija,1,Omelni,1801-03-28,,na mogiłach Omeleńskich,,008.jpg,136-13-672,
+PAB-P-0315,313,44,,1801,м,Archipa syna Otrocha Piotrowego,1,Omelni,1801-04-01,,na mogiłach Omeleńskich,,008.jpg,136-13-672,
+PAB-P-0316,314,44 об.,1801-04-05,1801,ж,Elena Kireia Corka Chwamigowa (?),30,Miasteczka Pobołowa,,,na mogiłach Pobołowskich,,007.jpg,136-13-672,
+PAB-P-0317,315,44 об.,1801-04-09,1801,м,Karniey Hrehorego Syn Szewczyk,45,Omelnia,,,na mogiłach Omeleńskich,,007.jpg,136-13-672,
+PAB-P-0318,316,44 об.,1801-04-16,1801,ж,Kulna (?) Corka Jwana Awzianka,17,Omelni,,,na mogiłach Omelskich,,007.jpg,136-13-672,
+PAB-P-0319,317,44 об.,,1801,м,Pawła syna Mikołeia Pierapiczy,12,Płoskinini (?),1801-04-16,,na mogiłach dworzeckich,,007.jpg,136-13-672,
+PAB-P-0320,318,44 об.,,1801,ж,Jewdokię Corka Kuźmy Chudowca,1,Omelni,1801-04-23,,na mogiłach Omelskich,,007.jpg,136-13-672,
+PAB-P-0321,319,44 об.,,1801,м,Fiedora syna Syma Cimochawego (?),7,Dworca,1801-04-24,,na mogiłach dworzeckich,,007.jpg,136-13-672,
+PAB-P-0322,320,45,1801-04-27,1801,ж,Ahafija Corka Andreia Krawcowego,17,Dworca,,,na mogiłach dworzeckich,,007.jpg,136-13-672,
+PAB-P-0323,321,45,,1801,м,Michała syna Cimocha Chockiewicza (?),2,Dworca,1801-05-03,,na mogiłach dworzeckich,,007.jpg,136-13-672,
+PAB-P-0324,322,45,1801-05-09,1801,м,Amiellian Lorka (?),80,Dworca,,,na mogiłach dworzeckich,,007.jpg,136-13-672,
+PAB-P-0325,323,45,1801-05-25,1801,м,Astafi Syn Ałocha (?) Syzarkiewicz,45,Miasteczka Pobołowa,,,na mogiłach Pobołowskich,,007.jpg,136-13-672,
+PAB-P-0326,324,45,,1801,м,Ankieja syna Machwieja Uszaczyka (?),6,Jaskini,1801-06-20,,na mogiłach Popowieckich,,007.jpg,136-13-672,
+PAB-P-0327,325,45 об.,,1801,м,Jsayia syna Jakima Ciuykowca,10,Ostrowia,1801-07-06,,na mogiłach Ostrowskich,,006.jpg,136-13-672,
+PAB-P-0328,326,45 об.,,1801,м,Jozefa syna Pawła Schirmana (?),4,Krasnegobrzegu,1801-07-12,,na mogiłach Krasnobrzeskich,,006.jpg,136-13-672,
+PAB-P-0329,327,45 об.,1801-07-21,1801,ж,Anna Żona Alekseja Mikłajowego,35,Słobody Omeleńskiey,,,na mogiłach słobodzkich,,006.jpg,136-13-672,
+PAB-P-0330,328,45 об.,,1801,м,Jwana syna Kąstantyna Senkiewicza,2,Słobody Omeleńskiey,1801-08-14,,na mogiłach słobodzkich,,006.jpg,136-13-672,
+PAB-P-0331,329,45 об.,1801-08-27,1801,ж,Matrona Żona Sciepana Wasieńka,40,Miasteczka Pobołowa,,,na mogiłach Pobołowskich,,006.jpg,136-13-672,
+PAB-P-0332,330,46,1801-09-23,1801,м,Jurka Kalasianak,50,Miasteczka Pobołowa,,,na mogiłach Pobołowskich,,006.jpg,136-13-672,
+PAB-P-0333,331,46,1801-09-26,1801,м,Gabryieł Ciuykowiec,45,Ostrowia,,,na mogiłach Ostrowskich,,006.jpg,136-13-672,
+PAB-P-0334,332,46,1801-10-03,1801,ж,Zinowija Żona Antona Kalasięka,30,Miasteczka Pobołowa,,,na mogiłach Pobołowskich,,006.jpg,136-13-672,
+PAB-P-0335,333,46,1801-10-08 (?),1801,ж,Fiedora Corka Simiona a Żona Hryszki Nowozielskiego,34,Płoskinini (?),,,na mogiłach dworzeckich,,006.jpg,136-13-672,
+PAB-P-0336,334,46 об.,,1801,ж,Paraskiewię Corka Hawryły Tawkacza,2,Omelni,1801-11-06,,na mogiłach Omeleńskich,,005.jpg,136-13-672,
+PAB-P-0337,335,46 об.,,1801,ж,Ahafię Corka Sawosty Chudalego,1 (?),Ostrowia,1801-11-18,,na mogiłach Ostrowskich,,005.jpg,136-13-672,
+PAB-P-0338,336,46 об.,,1801,м,Hryhoryia syna Janki Parachniewicza,1,Ostrowia,1801-11-20,,na mogiłach Ostrowskich,,005.jpg,136-13-672,
+PAB-P-0339,337,46 об.,1801-12-03,1801,м,Jgnat Haimanczyk,35,Ostrowia,,,na mogiłach Ostrowskich,,005.jpg,136-13-672,
+PAB-P-0340,338,46 об.,,1801,ж,Jewdkię Corka Hawryły Tawkacza,1,Omelni,1801-12-07,,na mogiłach Omeleńskich,,005.jpg,136-13-672,
+PAB-P-0341,339,46 об.,,1801,м,Antona syna Sidora Kalasięka,1,Miasteczka Pobołowa,1801-12-09,,na mogiłach Pobołowskich,,005.jpg,136-13-672,
+PAB-P-0342,340,47,,1801,м,Danyło syna Simiona Hawaruszki,1-й год,Miasteczka Pobołowa,1801-12-12,,na mogiłach Pobołowskich,,005.jpg,136-13-672,
+PAB-P-0343,341,47,1801-12-16,1801,м,Zacharyia Caryk (?),70,Omelni,,,na mogiłach Omeleńskich,,005.jpg,136-13-672,
+PAB-P-0344,342,47,1802-01-17,1802,м,Ławryn Zykiewicz (?),57,Słobody Rohaczewskiey,,,na mogiłach słobodzkich,,005.jpg,136-13-672,
+PAB-P-0345,343,47,1802-01-19,1802,ж,Jewkenija Bruchawiecka,80,Popowiec,,,na mogiłach Popowieckich,,005.jpg,136-13-672,
+PAB-P-0346,344,47,1802-01-22,1802,ж,Pałahija Żona Symona Leszczyńskiego,20,Dworca,,,na mogiłach dworzeckich,,005.jpg,136-13-672,
+PAB-P-0347,345,47 об.,1802-01-30,1802,ж,Kaziaryna Żona Jwana Macieyczyka,70,Sobkowszczyzna (?),,,na mogiłach Krasnobrzeskich,,004.jpg,136-13-672,
+PAB-P-0348,346,47 об.,1802-02-08,1802,ж,Chadosia Żona Jakowa Kałanika,50,Popowiec,,,na mogiłach Popowieckich,,004.jpg,136-13-672,
+PAB-P-0349,347,47 об.,1802-03-12,1802,м,Kandrat Prokopa Syn Chudalej,35,Ostrowia,,,na mogiłach Ostrowskich,,004.jpg,136-13-672,
+PAB-P-0350,348,47 об.,1802-03-20,1802,м,Antoni Tarnibowski (?),64,,,,na Cmyntarzu Pobołowskim,,004.jpg,136-13-672,
+PAB-P-0351,349,47 об.,1802-04-13,1802,м,Maksim Ramaniuk,55,Słobody Krasnobrzeskiey,,,na mogiłach Pobolowskich (?),,004.jpg,136-13-672,
+PAB-P-0352,350,48,,1802,ж,Matronę Corkę Michoła Ciuykowca,,Ostrowia,1802-04-22,,na mogiłach Ostrowskich,,004.jpg,136-13-672,
+PAB-P-0353,351,48,,1802,м,Filipa syna Andreja Szwarki,,Omelni,1802-05-15,,na mogiłach Omeleńskich,,004.jpg,136-13-672,
+PAB-P-0354,352,48,1802-06-06,1802,ж,Marija Żona Jakima Kabandyki,45,Omelni,,,na mogiłach Omeleńskich,,004.jpg,136-13-672,
+PAB-P-0355,353,48,1802-06-17,1802,ж,Paraskiewija Haimanczykowa,80,Ostrowia,,,na mogiłach Ostrowskich,,004.jpg,136-13-672,
+PAB-P-0356,354,48,1802-08-02,1802,ж,Krystyna Pisarowa (?) Zachorza (?),65,,,,na mogiłach Ostrowskich,,004.jpg,136-13-672,
+PAB-P-0357,355,48,,1802,м,Amielliana syna Cimocha Supronowicza,2,Ostrowia,1802-08-03,,na mogiłach Ostrowskich,,004.jpg,136-13-672,
+PAB-P-0358,356,48 об.,,1802,ж,Lukeryą Corkę Jlli Supronowicza,2,Ostrowia,1802-08-07,,na mogiłach Ostrowskich,,003.jpg,136-13-672,
+PAB-P-0359,357,48 об.,1802-08-09,1802,ж,Anastazija Żona Romana Supronowicza,70,Ostrowia,,,na mogiłach Ostrowskich,,003.jpg,136-13-672,
+PAB-P-0360,358,48 об.,1802-09-15,1802,ж,Anna Żona Amielliana Pastucha Dworu Omeleńskiego,35,,,,na mogiłach Omeleńskich,,003.jpg,136-13-672,
+PAB-P-0361,359,48 об.,1802-09-17,1802,м,Pietro Pinczuk,38 (?),Omelni,,,na mogiłach Omeleńskich,,003.jpg,136-13-672,
+PAB-P-0362,360,48 об.,,1802,м,Antona syna Dziunisa Szewczyka,2,Omelni,1802-09-17,,na mogiłach Omeleńskich,,003.jpg,136-13-672,
+PAB-P-0363,361,49,,1802,м,Stefana syna Jhnata Piotrowego,1,Omelni,1802-09-19,,na mogiłach Omeleńskich,,003.jpg,136-13-672,
+PAB-P-0364,362,49,1802-09-22,1802,м,Jewrey Pilipiniak,90,Malinpola,,,na mogiłach Malinpolskich,,003.jpg,136-13-672,
+PAB-P-0365,363,49,1802-09-28,1802,м,Marcin Zygiński (?),50,Słobody Omeleńskiey,,,na mogiłach słobodskich,,003.jpg,136-13-672,
+PAB-P-0366,364,49,,1802,ж,Ahafię Corkę Kąndrata Ciuykowca,3,Ostrowia,1802-09-30,,na mogiłach Ostrowskich,,003.jpg,136-13-672,
+PAB-P-0367,365,49,1802-11-04,1802,м,Amiellian Łozawski,65,Krasnegobrzegu,,,na mogiłach Krasnobrzeskich,,003.jpg,136-13-672,
+PAB-P-0368,366,49,,1802,м,Antona syna Jana Zi[…]wicza,2,Słobody Krasnobrzeskiey,1802-11-20,,na mogiłach słobodskich,,003.jpg,136-13-672,
+PAB-P-0369,367,49 об.,,1802,ж,"Paraskiewię, córkę Hawryły Chudałego",3,ze wsi Ostrowia,1802-12-08,,na mogiłach Ostrowskich,,001.jpg,136-13-672,X. Piotr Judycz
+PAB-P-0370,368,49 об.,,1802,м,"Apanaja, syna Łohwina (?) Ramaniąka",17,ze wsi Krasnego brzegu,1802-12-15,,na mogiłach Krasnobrzeskich,,001.jpg,136-13-672,X. Piotr Judycz
+PAB-P-0371,369,49 об.,1802-12-23,1802,ж,Anna Łohwinicha (?),43,ze wsi Dworca,,,na mogiłach Dworzeckich,,001.jpg,136-13-672,X. Piotr Judycz
