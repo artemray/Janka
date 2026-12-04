@@ -1041,7 +1041,7 @@
   "lat": 53.725797,
   "lng": 27.766809,
   "coverage": 1,
-  "years": "1747–1834",
+  "years": "1747–1906",
   "stats": {
    "b": 3066,
    "m": 819,
@@ -1049,7 +1049,16 @@
   },
   "icon": "img/lesnica-icon.webp",
   "page": true,
-  "alt": "Лешница Лешніца Leśnica Leszczyca Lešnica Lesnica Пережир"
+  "alt": "Лешница Лешніца Leśnica Leszczyca Lešnica Lesnica Пережир",
+  "lists": [
+   "1906"
+  ],
+  "listStats": {
+   "year": "1906",
+   "people": 527,
+   "hh": 66,
+   "places": 2
+  }
  },
  {
   "id": "karaliscavicy-kasciol",

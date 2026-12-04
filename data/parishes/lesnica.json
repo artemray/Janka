@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/lesnica-panorama.webp",
  "description": {
-  "ru": "Униатская церковь в деревне Лешница Игуменского уезда, в конце XVIII века объединённая с Березинской. В индексе копия ранних записей 1747–1786 годов из РГИА, подлинные книги 1773–1822 годов и копии консистории 1822–1825 годов. В начале XIX века приход вёл Ян Комар, каноник брестский и декан игуменский. Кроме Лешницы, в приход входили Токарня, Иваньковщина, Пережир, Моторово, Пески и Узляны; при них стояли каплицы с кладбищами.",
-  "be": "Уніяцкая царква ў вёсцы Лешніца Ігуменскага павета, у канцы XVIII стагоддзя аб'яднаная з Беразінскай. У індэксе копія ранніх запісаў 1747–1786 гадоў з РДГА, сапраўдныя кнігі 1773–1822 гадоў і копіі кансісторыі 1822–1825 гадоў. На пачатку XIX стагоддзя парафію вёў Ян Комар, каноннік брэсцкі і дэкан ігуменскі. Акрамя Лешніцы, у парафію ўваходзілі Токарня, Іванькаўшчына, Пярэжыр, Матарова, Пяскі і Узляны; пры іх стаялі капліцы з могілкамі.",
-  "en": "The Uniate church in the village of Lešnica, Ihumien district, united with the Biarezina church at the end of the 18th century. The index covers a copy of early entries for 1747–1786 from the Russian State Historical Archive, original registers for 1773–1822 and consistory copies for 1822–1825. In the early 19th century the parish was run by Jan Komar, canon of Brest and dean of Ihumien. Besides Lešnica, it included Tokarnia, Ivańkaŭščyna, Pieražyr, Matarova, Piaski and Uzlany, each with a chapel and graveyard."
+  "ru": "Униатская церковь в деревне Лешница Игуменского уезда, в конце XVIII века объединённая с Березинской. В индексе копия ранних записей 1747–1786 годов из РГИА, подлинные книги 1773–1822 годов и копии консистории 1822–1825 годов. В начале XIX века приход вёл Ян Комар, каноник брестский и декан игуменский. Кроме Лешницы, в приход входили Токарня, Иваньковщина, Пережир, Моторово, Пески и Узляны; при них стояли каплицы с кладбищами. Есть и часть исповедной ведомости 1906 года (НИАБ, ф. 113, оп. 1, д. 87): 16 листов по деревням Пески и Сининки, 527 человек.",
+  "be": "Уніяцкая царква ў вёсцы Лешніца Ігуменскага павета, у канцы XVIII стагоддзя аб'яднаная з Беразінскай. У індэксе копія ранніх запісаў 1747–1786 гадоў з РДГА, сапраўдныя кнігі 1773–1822 гадоў і копіі кансісторыі 1822–1825 гадоў. На пачатку XIX стагоддзя парафію вёў Ян Комар, каноннік брэсцкі і дэкан ігуменскі. Акрамя Лешніцы, у парафію ўваходзілі Токарня, Іванькаўшчына, Пярэжыр, Матарова, Пяскі і Узляны; пры іх стаялі капліцы з могілкамі. Ёсць і частка спавядальнай ведамасці 1906 года (НГАБ, ф. 113, воп. 1, спр. 87): 16 аркушаў па вёсках Пяскі і Сінінкі, 527 чалавек.",
+  "en": "The Uniate church in the village of Lešnica, Ihumien district, united with the Biarezina church at the end of the 18th century. The index covers a copy of early entries for 1747–1786 from the Russian State Historical Archive, original registers for 1773–1822 and consistory copies for 1822–1825. In the early 19th century the parish was run by Jan Komar, canon of Brest and dean of Ihumien. Besides Lešnica, it included Tokarnia, Ivańkaŭščyna, Pieražyr, Matarova, Piaski and Uzlany, each with a chapel and graveyard. There is also part of the 1906 confession list (NIAB, f. 113, op. 1, d. 87): 16 sheets for the villages of Piaski and Sininki, 527 people."
  },
  "records": {
   "kreshchenija": "data/parishes/lesnica/kreshchenija.csv",
@@ -27,6 +27,18 @@
    "label": "Для ИИ (.txt)",
    "href": "downloads/lesnica-1747-1834-dlya-ii.txt",
    "primary": true
+  },
+  {
+   "label": "Для ИИ (.txt) · 1906",
+   "href": "downloads/lesnica-1906-dlya-ii.txt"
+  },
+  {
+   "label": "Excel · 1906",
+   "href": "downloads/lesnica-1906.xlsx"
+  },
+  {
+   "label": "CSV · 1906",
+   "href": "data/parishes/lesnica/prihozhane-1906.csv"
   },
   {
    "label": "Excel",
@@ -304,8 +316,47 @@
    "years": "1747–1786",
    "records": "крещения 287, браки 112, погребения 9",
    "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 113, оп. 1, д. 87",
+   "years": "1906",
+   "records": "прихожане 527",
+   "link": ""
   }
  ],
  "alt": "Лешница Лешніца Leśnica Leszczyca Lešnica Lesnica Пережир",
- "sheet": "1bNoO5rmCR6U12fBGeCrPmWYStB_RZQFSdLCkSFAckzg"
+ "sheet": "1bNoO5rmCR6U12fBGeCrPmWYStB_RZQFSdLCkSFAckzg",
+ "lists": [
+  {
+   "year": "1906",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/lesnica/prihozhane-1906.csv",
+   "placesCsv": "data/parishes/lesnica/mesta-1906.csv"
+  }
+ ],
+ "senders": [
+  {
+   "name": "Shrubok",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1906",
+    "be": "спіс парафіян 1906",
+    "en": "list of parishioners, 1906"
+   },
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3"
+  },
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1906",
+    "be": "спіс парафіян 1906",
+    "en": "list of parishioners, 1906"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  }
+ ]
 }

@@ -1,0 +1,21 @@
+{
+ "key": "lesnica-20261204-204341",
+ "doc": "lesnica",
+ "credit": [
+  {
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3",
+   "coins": 26,
+   "why": "список прихожан 1906 (ИИ): 527 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "p:lesnica",
+   "rows": 264
+  },
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 26,
+   "why": "список прихожан 1906 (ИИ): 527 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "p:lesnica",
+   "rows": 263
+  }
+ ],
+ "appoint": []
+}
