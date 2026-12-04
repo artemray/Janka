@@ -215,6 +215,8 @@ if [ -f "$(dirname "$0")/PROBA_Z" ]; then echo "== проба всех дейс�
 if [ -f "$(dirname "$0")/GROSHI" ]; then echo "== пересчёт грошей (списки избирателей): $(cat "$(dirname "$0")/GROSHI")"
   if [ "$(cat "$(dirname "$0")/GROSHI")" = zhivaja ]; then sudo systemctl stop janka-zapis; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/zapis/groshi_pravka.py zhivaja "$(dirname "$0")/GROSHI_PLAN.json" 2>&1 | tail -60; sudo systemctl start janka-zapis
   else sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/zapis/groshi_pravka.py proba 2>&1 | tail -80; fi; fi
+if [ -f "$(dirname "$0")/DUBLI" ]; then echo "== двойники мест: $(cat "$(dirname "$0")/DUBLI")"; sudo -u ubuntu git -C /srv/janka/repo pull -q --depth=1 --rebase=false origin main 2>/dev/null || true
+  sudo -u ubuntu timeout 900 /opt/janka/venv/bin/python /opt/janka/zapis/mesta_dubli.py $(cat "$(dirname "$0")/DUBLI") 2>&1 | sed -E 's/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -80; fi
 if [ -f "$(dirname "$0")/OTLADKA" ]; then echo "== отладка сверки"; sudo -u ubuntu timeout 600 /opt/janka/venv/bin/python /opt/janka/zapis/otladka.py $(cat "$(dirname "$0")/OTLADKA") 2>&1 | sed -E 's/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -120 || true; fi
 if [ -f /srv/janka/sverka-gas.log ] && [ ! -f "$(dirname "$0")/SVERKA_G" ]; then echo "== прошлая сверка записи ($(date -r /srv/janka/sverka-gas.log -u +%H:%M) UTC)"; grep -E "расхождений [0-9]+$|обновлена" /srv/janka/sverka-gas.log | tail -20; fi   # только итоги: подробности содержат имена (журнал задач публичный)
 if [ -f "$(dirname "$0")/SVERKA_G" ] && ! systemctl is-active -q janka-sverka-gas; then echo "== сверка записи: Node.js на сервере = Apps Script в Google"; curl -s http://127.0.0.1:8200/; echo
