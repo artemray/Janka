@@ -12,7 +12,7 @@ GIR-R1805-0010,1805,1805,10,Мацюце,Maciucie,2,,[Daynarowicz (?)],[Daynarow
 GIR-R1805-0011,1805,1805,11,Мацюце,Maciucie,2,,[Daynarowicz (?)],[Daynarowicz (?)],Maciey,,воспитанник (?),М,,,13,1792,,14–15,,,Maciey 13 (над строкой: Michałowicz (?) wychowa[nek])
 GIR-R1805-0012,1805,1805,12,Мацюце,Maciucie,2,,[Daynarowicz (?)],[Daynarowicz (?)],Anna,,дочь (?),Ж,,,5,1800,,14–15,,,anna 5
 GIR-R1805-0013,1805,1805,13,Мацюце,Maciucie,2,,Januszkiewicz,Januszkiewicz,Krzysztof,,воспитанник,М,,,10,1795,,14–15,,,Zamojciowe (?) wych. Krzysztof 10 Januszkiewicz
-GIR-R1805-0014,1805,1805,14,Мацюце,Maciucie,2,,Michiewicz (?),Michiewicz (?),Wawrzyniec,,,М,,,2 (?),,,14–15,,,2gi (?) Syn Wawrzyniec Michiewicz 2
+GIR-R1805-0014,1805,1805,14,Мацюце,Maciucie,2,,Michiewicz (?),Michiewicz (?),Wawrzyniec,,сын (?),М,,,2 (?),,,14–15,,,2gi (?) Syn Wawrzyniec Michiewicz 2
 GIR-R1805-0015,1805,1805,15,Мацюце,Maciucie,2,,[Michiewicz (?)],[Michiewicz (?)],Jan,,сын,М,,,1,1804,,14–15,,,s. Jan 1
 GIR-R1805-0016,1805,1805,16,Мацюце,Maciucie,3,,Bludnicki,Bludnicki,Maciey,,,М,,,,,,14–15,"дым: м. 3, ж. 4; кадр 770",,Maciey Bludnicki
 GIR-R1805-0017,1805,1805,17,Мацюце,Maciucie,3,,[Bludnicki],[Bludnicki],Maryanna,,жена,Ж,,,,,,14–15,,,z maryanna
@@ -342,8 +342,8 @@ GIR-R1805-0340,1805,1805,7,Довгидишки,Dowgidziszki,1,,[Szaban],[Szaban
 GIR-R1805-0341,1805,1805,8,Довгидишки,Dowgidziszki,2,,Kopacz,Kopacz,Symon,,,М,,,,,,26–27,"дым: м. 3, ж. 2; кадр 784",,Symon Kopacz
 GIR-R1805-0342,1805,1805,9,Довгидишки,Dowgidziszki,2,,[Kopacz],[Kopacz],Klara,,жена,Ж,,,,,,26–27,,,z Klara
 GIR-R1805-0343,1805,1805,10,Довгидишки,Dowgidziszki,2,,[Kopacz],[Kopacz],Gabryel,,сын,М,,,12,1793,,26–27,,,s. Gabryel 12
-GIR-R1805-0344,1805,1805,11,Довгидишки,Dowgidziszki,2,,Chilmon (?),Chilmon (?),Jan,,зять,М,,,,,,26–27,,,zięć Jan Chilmon (?)
-GIR-R1805-0345,1805,1805,12,Довгидишки,Dowgidziszki,2,,[Chilmon (?)],[Chilmon (?)],Helena,,жена зятя,Ж,,,,,,26–27,,,z helena
+GIR-R1805-0344,1805,1805,11,Довгидишки,Dowgidziszki,2,,Chilimon (?),Chilimon (?),Jan,,зять,М,,,,,,26–27,,,zięć Jan Chil[i]mon (?)
+GIR-R1805-0345,1805,1805,12,Довгидишки,Dowgidziszki,2,,[Chilimon (?)],[Chilimon (?)],Helena,,жена зятя,Ж,,,,,,26–27,,,z helena
 GIR-R1805-0346,1805,1805,13,Довгидишки,Dowgidziszki,3,,Kopacz,Kopacz,Maciey,,,М,,,,,,26–27,"дым: м. 2, ж. 3; кадр 784",,Maciey Kopacz
 GIR-R1805-0347,1805,1805,14,Довгидишки,Dowgidziszki,3,,[Kopacz],[Kopacz],Maryanna,,жена,Ж,,,,,,26–27,,,z maryanna
 GIR-R1805-0348,1805,1805,15,Довгидишки,Dowgidziszki,3,,[Kopacz],[Kopacz],Tomasz,,сын,М,,,7,1798,,26–27,,,s. Tomasz 7
@@ -447,8 +447,8 @@ GIR-R1805-0445,1805,1805,112,Довгидишки,Dowgidziszki,17,,Sawicki,Sawic
 GIR-R1805-0446,1805,1805,113,Довгидишки,Dowgidziszki,17,,[Sawicki],[Sawicki],Maryanna,,жена,Ж,,,,,,26–27,,,z maryanna
 GIR-R1805-0447,1805,1805,114,Довгидишки,Dowgidziszki,17,,[Sawicki],[Sawicki],Jan,,сын,М,,,10,1795,,26–27,,,s. Jan 10
 GIR-R1805-0448,1805,1805,115,Довгидишки,Dowgidziszki,17,,[Sawicki],[Sawicki],Helena,,дочь,Ж,,,6,1799,,26–27,,,c. helena 6
-GIR-R1805-0449,1805,1805,116,Довгидишки,Dowgidziszki,17,,Chilmon (?),Chilmon (?),Alexander,,зять,М,,,,,,26–27,,,zięć Alexander Chilmon (?)
-GIR-R1805-0450,1805,1805,117,Довгидишки,Dowgidziszki,17,,[Chilmon (?)],[Chilmon (?)],Ewa,,жена зятя,Ж,,,,,,26–27,,,z Ewa
+GIR-R1805-0449,1805,1805,116,Довгидишки,Dowgidziszki,17,,Chilimon (?),Chilimon (?),Alexander,,зять,М,,,,,,26–27,,,zięć Alexander Chil[i]mon (?)
+GIR-R1805-0450,1805,1805,117,Довгидишки,Dowgidziszki,17,,[Chilimon (?)],[Chilimon (?)],Ewa,,жена зятя,Ж,,,,,,26–27,,,z Ewa
 GIR-R1805-0451,1805,1805,118,Довгидишки,Dowgidziszki,18,,Hrysiukiewicz,Hrysiukiewicz,Jan,,,М,,,,,,26–27,"дым: м. 2, ж. 3; кадр 784",,Jan Hrysiukiewicz
 GIR-R1805-0452,1805,1805,119,Довгидишки,Dowgidziszki,18,,[Hrysiukiewicz],[Hrysiukiewicz],Klara,,жена,Ж,,,,,,26–27,,,z klara
 GIR-R1805-0453,1805,1805,120,Довгидишки,Dowgidziszki,18,,[Hrysiukiewicz],[Hrysiukiewicz],Jan,,сын,М,,,6,1799,,26–27,,,s. Jan 6
