@@ -57178,5 +57178,57 @@
    "en": "Pinsk district, Minsk governorate"
   },
   "osmId": 1243660004
+ },
+ {
+  "id": "tyskavicy",
+  "name": {
+   "ru": "Тышковичи",
+   "be": "Тышкавічы",
+   "en": "Tyškavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.348388,
+  "lng": 25.612136,
+  "parish": "motal",
+  "revisions": [],
+  "page": true,
+  "alt": "Тышковичи Тышкавічы Tyškavičy Tyszkowicze",
+  "manual": true,
+  "region": {
+   "ru": "Пинский уезд, Минская губерния",
+   "be": "Пінскі павет, Мінская губерня",
+   "en": "Pinsk district, Minsk governorate"
+  },
+  "osmId": 242991003
+ },
+ {
+  "id": "psyscava",
+  "name": {
+   "ru": "Псищево",
+   "be": "Псышчава",
+   "en": "Psyščava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.292068,
+  "lng": 25.473472,
+  "parish": "motal",
+  "revisions": [],
+  "page": true,
+  "alt": "Псищево Псышчава Psyščava Pszczewo Псыщево",
+  "manual": true,
+  "region": {
+   "ru": "Пинский уезд, Минская губерния",
+   "be": "Пінскі павет, Мінская губерня",
+   "en": "Pinsk district, Minsk governorate"
+  },
+  "osmId": 242990580
  }
 ]

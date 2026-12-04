@@ -1,0 +1,24 @@
+{
+ "id": "psyscava",
+ "name": {
+  "ru": "Псищево",
+  "be": "Псышчава",
+  "en": "Psyščava"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "motal",
+ "alt": "Псищево Псышчава Psyščava Pszczewo Псыщево",
+ "docs": [],
+ "lat": 52.292068,
+ "lng": 25.473472,
+ "region": {
+  "ru": "Пинский уезд, Минская губерния",
+  "be": "Пінскі павет, Мінская губерня",
+  "en": "Pinsk district, Minsk governorate"
+ },
+ "osmId": 242990580
+}

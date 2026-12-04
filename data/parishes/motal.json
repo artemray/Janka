@@ -6,16 +6,16 @@
   "en": "Motaĺ"
  },
  "church": {
-  "ru": "Мотольская церковь · Пинский уезд",
-  "be": "Мотальская царква · Пінскі павет",
-  "en": "Church of Motaĺ · Pinsk district"
+  "ru": "Спасо-Преображенская церковь · Пинский уезд",
+  "be": "Спаса-Праабражэнская царква · Пінскі павет",
+  "en": "Church of the Transfiguration · Pinsk district"
  },
  "rite": "east",
  "panorama": "img/motal-panorama.webp",
  "description": {
-  "ru": "Церковь в местечке Мотоль Пинского уезда (ныне Ивановский район). Индекс частичный: выборка записей метрических книг 1799–1801 годов (лл. 396–439), касающихся жителей Мотоля, — крещения 110, браки 29, погребения 48. Набран вручную; записи по-русски, как в индексе. Шифр дела не установлен.",
-  "be": "Царква ў мястэчку Моталь Пінскага павета (цяпер Іванаўскі раён). Індэкс частковы: выбарка запісаў метрычных кніг 1799–1801 гадоў (лл. 396–439), што датычаць жыхароў Моталя, — хрышчэнні 110, шлюбы 29, пахаванні 48. Набраны ўручную; запісы па-руску, як у індэксе. Шыфр справы не ўстаноўлены.",
-  "en": "Church in the town of Motaĺ, Pinsk district (now Ivanava district). A partial index: selected entries of the 1799–1801 registers (ff. 396–439) concerning residents of Motaĺ: baptisms 110, marriages 29, burials 48. Indexed by hand; entries are in Russian, as in the index. The archival file number has not been established."
+  "ru": "Спасо-Преображенская церковь в местечке Мотоль Пинского уезда (ныне Ивановский район). В индексе — выборка записей метрических книг 1799–1801 годов (лл. 396–439), касающихся жителей Мотоля: крещения 110, браки 29, погребения 48 (набрана вручную), и исповедная ведомость 1908 года: 5979 человек по местечку Мотоль и деревням Тышковичи, Псищево, Панцевичи, Дедовичи и Заезерье, включая военных нижних чинов (расшифровка с помощью ИИ; листы 48–58 и конец ведомости не сняты). Записи даны как в источнике; «?» — неуверенное чтение. Шифры дел не установлены.",
+  "be": "Спаса-Праабражэнская царква ў мястэчку Моталь Пінскага павета (цяпер Іванаўскі раён). У індэксе — выбарка запісаў метрычных кніг 1799–1801 гадоў (лл. 396–439), што датычаць жыхароў Моталя: хрышчэнні 110, шлюбы 29, пахаванні 48 (набрана ўручную), і спавядальная ведамасць 1908 года: 5979 чалавек па мястэчку Моталь і вёсках Тышкавічы, Псішчава, Панцавічы, Дзядовічы і Заазер'е, уключна з ніжнімі вайсковымі чынамі (расшыфроўка з дапамогай ШІ; лісты 48–58 і канец ведамасці не зняты). Запісы пададзены як у крыніцы; «?» — няпэўнае чытанне. Шыфры спраў не ўстаноўлены.",
+  "en": "Church of the Transfiguration in the town of Motaĺ, Pinsk district (now Ivanava district). The index covers selected entries of the 1799–1801 registers (ff. 396–439) concerning residents of Motaĺ: baptisms 110, marriages 29, burials 48 (indexed by hand), and the confession list of 1908: 5,979 people of Motaĺ and the villages of Tyškavičy, Psiščava, Pancavičy, Dziadovičy and Zaazierje, including lower military ranks (transcribed with AI; ff. 48–58 and the end of the list were not photographed). Entries are given as in the source; “?” marks an uncertain reading. Archival file numbers have not been established."
  },
  "records": {
   "kreshchenija": "data/parishes/motal/kreshchenija.csv",
@@ -43,12 +43,16 @@
   {
    "label": "CSV: погребения",
    "href": "data/parishes/motal/pogrebenija.csv"
+  },
+  {
+   "label": "CSV: исповедная ведомость 1908",
+   "href": "data/parishes/motal/prihozhane-1908.csv"
   }
  ],
  "chartNote": {
-  "ru": "выборка из метрик 1799–1801",
-  "be": "выбарка з метрык 1799–1801",
-  "en": "selected entries 1799–1801"
+  "ru": "выборка из метрик 1799–1801; исповедная ведомость 1908",
+  "be": "выбарка з метрык 1799–1801; спавядальная ведамасць 1908",
+  "en": "selected entries 1799–1801; confession list 1908"
  },
  "finds": [],
  "sources": [
@@ -56,6 +60,12 @@
    "code": "Метрические книги Мотольской церкви (шифр не установлен)",
    "years": "1799–1801",
    "records": "крещения 110, браки 29, погребения 48",
+   "link": ""
+  },
+  {
+   "code": "Исповедная ведомость Мотольской Спасо-Преображенской церкви (шифр не установлен)",
+   "years": "1908",
+   "records": "исповедная ведомость 5979 чел.",
    "link": ""
   }
  ],
@@ -71,6 +81,31 @@
     "en": "metric books, 1799–1801"
    },
    "uid": "AAOXuluQSPQBMsFxmtfdjXSWcg43"
+  },
+  {
+   "name": "Мария Стасевич",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "исповедная ведомость 1908",
+    "be": "спавядальная ведамасць 1908",
+    "en": "confession list, 1908"
+   },
+   "uid": "AAOXuluQSPQBMsFxmtfdjXSWcg43"
+  }
+ ],
+ "lists": [
+  {
+   "year": "1908",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/motal/prihozhane-1908.csv",
+   "placesCsv": "data/parishes/motal/mesta-1908.csv",
+   "label": {
+    "ru": "Исповедная ведомость",
+    "be": "Спавядальная ведамасць",
+    "en": "Confession list"
+   }
   }
  ]
 }

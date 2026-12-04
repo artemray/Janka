@@ -12188,6 +12188,42 @@
    "parish": "motal",
    "osmId": 1243660004,
    "alt": "Мотоль Моталь Motaĺ Motal Motol Motoł"
+  },
+  {
+   "id": "tyskavicy",
+   "name": {
+    "ru": "Тышковичи",
+    "be": "Тышкавічы",
+    "en": "Tyškavičy"
+   },
+   "region": {
+    "ru": "Пинский уезд, Минская губерния",
+    "be": "Пінскі павет, Мінская губерня",
+    "en": "Pinsk district, Minsk governorate"
+   },
+   "lat": 52.348388,
+   "lng": 25.612136,
+   "parish": "motal",
+   "osmId": 242991003,
+   "alt": "Тышковичи Тышкавічы Tyškavičy Tyszkowicze"
+  },
+  {
+   "id": "psyscava",
+   "name": {
+    "ru": "Псищево",
+    "be": "Псышчава",
+    "en": "Psyščava"
+   },
+   "region": {
+    "ru": "Пинский уезд, Минская губерния",
+    "be": "Пінскі павет, Мінская губерня",
+    "en": "Pinsk district, Minsk governorate"
+   },
+   "lat": 52.292068,
+   "lng": 25.473472,
+   "parish": "motal",
+   "osmId": 242990580,
+   "alt": "Псищево Псышчава Psyščava Pszczewo Псыщево"
   }
  ]
 }
