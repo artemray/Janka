@@ -3104,5 +3104,37 @@
    "hh": 326,
    "places": 25
   }
+ },
+ {
+  "id": "visnieva-svir-kasciol",
+  "name": {
+   "ru": "Вишнево",
+   "be": "Вішнева",
+   "en": "Višnieva"
+  },
+  "church": {
+   "ru": "Костёл Святого Иуды Фаддея",
+   "be": "Касцёл Святога Юды Тадэвуша",
+   "en": "Church of St Jude Thaddeus"
+  },
+  "rite": "latin",
+  "lat": 54.714927,
+  "lng": 26.522882,
+  "coverage": 1,
+  "years": "1913",
+  "stats": null,
+  "icon": "img/visnieva-svir-kasciol-icon.webp",
+  "page": true,
+  "alt": "Вишнево Вішнева Višnieva Wiszniew Wiszniew Świrski Вишнев-Свирский Vishnevo костёл касцёл kościół Иуды Фаддея исповедная ведомость прихожане Свенцянский уезд Сморгонский район",
+  "selective": true,
+  "lists": [
+   "1913"
+  ],
+  "listStats": {
+   "year": "1913",
+   "people": 2816,
+   "hh": 550,
+   "places": 53
+  }
  }
 ]

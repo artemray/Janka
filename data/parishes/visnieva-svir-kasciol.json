@@ -1,0 +1,88 @@
+{
+ "id": "visnieva-svir-kasciol",
+ "name": {
+  "ru": "Вишнево",
+  "be": "Вішнева",
+  "en": "Višnieva"
+ },
+ "church": {
+  "ru": "Вишневский костёл · Свенцянский уезд",
+  "be": "Вішнеўскі касцёл · Свянцянскі павет",
+  "en": "Višnieva church · Sviancianski district"
+ },
+ "rite": "latin",
+ "panorama": "img/visnieva-svir-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в Вишнево Свенцянского уезда Виленской губернии (Вишнев-Свирский; ныне агрогородок Вишнево Сморгонского района Гродненской области — не путать с Вишнево Воложинского района); приходской храм — костёл Святого Иуды Фаддея (каменный, заложен в 1811 году). Индекс — «Книга о исповедающихся и причащающихся Вишневского римско-католического приходского костёла» с 1 марта 1913 года (LVIA, ф. 604, оп. 1, д. 6996): выписи, заверенные настоятелем кс. А. Гедговдом 2 мая 1913 года. 2816 человек в 550 дворах — местечко и имение Вишнево и ещё 51 деревня, застенок, фольварк и имение прихода. Индекс составлен с помощью ИИ, записи переданы в написании книги; «(?)» — неуверенное чтение.",
+  "be": "Рымска-каталіцкая парафія ў Вішневе Свянцянскага павета Віленскай губерні (Вішнеў-Свірскі; цяпер аграгарадок Вішнева Смаргонскага раёна Гродзенскай вобласці — не блытаць з Вішневам Валожынскага раёна); парафіяльны храм — касцёл Святога Юды Тадэвуша (мураваны, закладзены ў 1811 годзе). Індэкс — «Кніга аб тых, хто спавядаўся і прычашчаўся, Вішнеўскага рыма-каталіцкага парафіяльнага касцёла» з 1 сакавіка 1913 года (LVIA, ф. 604, воп. 1, спр. 6996): выпісы, засведчаныя настаяцелем кс. А. Гедгоўдам 2 мая 1913 года. 2816 чалавек у 550 дварах — мястэчка і маёнтак Вішнева і яшчэ 51 вёска, засценак, фальварак і маёнтак парафіі. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі; «(?)» — няпэўнае прачытанне.",
+  "en": "Roman Catholic parish of Višnieva, Sviancianski district, Vilna Governorate (Wiszniew Świrski; now the agro-town of Višnieva, Smarhoń District, Hrodna Region — not to be confused with Višnieva in Valožyn District); the parish church is the Church of St Jude Thaddeus (stone, founded in 1811). The index is the 1913 book of those who went to confession and communion at the Višnieva Roman Catholic parish church, from 1 March 1913 (LVIA, f. 604, inv. 1, file 6996): extracts certified by the parish priest Fr A. Giedgowd on 2 May 1913. 2816 people in 550 households — the town and manor of Višnieva and 51 more villages, hamlets, farmsteads and manors of the parish. The index was made with AI help; records keep the spelling of the book; “(?)” marks an uncertain reading."
+ },
+ "chartNote": {
+  "ru": "исповедная ведомость за 1913 год",
+  "be": "спавядальная ведамасць за 1913 год",
+  "en": "confession list for 1913"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/visnieva-svir-kasciol-1913-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/visnieva-svir-kasciol-1913.xlsx"
+  },
+  {
+   "label": "CSV · 1913",
+   "href": "data/parishes/visnieva-svir-kasciol/prihozhane-1913.csv"
+  }
+ ],
+ "alt": "Вишнево Вішнева Višnieva Wiszniew Wiszniew Świrski Вишнев-Свирский Vishnevo костёл касцёл kościół Иуды Фаддея исповедная ведомость прихожане Свенцянский уезд Сморгонский район",
+ "lists": [
+  {
+   "year": "1913",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/visnieva-svir-kasciol/prihozhane-1913.csv",
+   "placesCsv": "data/parishes/visnieva-svir-kasciol/mesta-1913.csv",
+   "label": {
+    "ru": "Исповедная ведомость",
+    "be": "Спавядальная ведамасць",
+    "en": "Confession list"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 6996",
+   "years": "1913",
+   "records": "исповедная ведомость 2816 чел.",
+   "link": ""
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "исповедная ведомость 1913",
+    "be": "спавядальная ведамасць 1913",
+    "en": "confession list, 1913"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "исповедная ведомость 1913",
+    "be": "спавядальная ведамасць 1913",
+    "en": "confession list, 1913"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ]
+}

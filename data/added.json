@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:visnieva-svir-kasciol",
+  "title": {
+   "ru": "Вишнево — список прихожан 1913",
+   "be": "Вішнева — спіс парафіян 1913",
+   "en": "Višnieva — list of parishioners, 1913"
+  },
+  "code": {
+   "ru": "LVIA, ф. 604, оп. 1, д. 6996 · 2 816 записей",
+   "be": "LVIA, ф. 604, оп. 1, д. 6996 · 2 816 запісаў",
+   "en": "LVIA, ф. 604, оп. 1, д. 6996 · 2 816 entries"
+  },
+  "href": "prihod.html?p=visnieva-svir-kasciol",
+  "date": "2026-12-04T20:37:21+01:00",
+  "n": 2816
+ },
+ {
   "key": "p:bielica-kasciol",
   "title": {
    "ru": "Белица — список прихожан 1926",

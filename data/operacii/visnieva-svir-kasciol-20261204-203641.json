@@ -1,0 +1,21 @@
+{
+ "key": "visnieva-svir-kasciol-20261204-203641",
+ "doc": "visnieva-svir-kasciol",
+ "credit": [
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 141,
+   "why": "список прихожан 1913 (ИИ): 2816 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "p:visnieva-svir-kasciol",
+   "rows": 1408
+  },
+  {
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1",
+   "coins": 140,
+   "why": "список прихожан 1913 (ИИ): 2816 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "p:visnieva-svir-kasciol",
+   "rows": 1408
+  }
+ ],
+ "appoint": []
+}
