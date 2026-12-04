@@ -133,6 +133,8 @@ def main(gub, MG):
     Gs = collections.defaultdict(list)
     for o in osm.values(): Gs[(int(o['lat'] * 50), int(o['lng'] * 30))].append(o)
     stat = collections.Counter(); diff = []
+    PRF = P('data/spravochnik/volosti-proverit.json')   # раздел «Проверить волости 1909 г.» в «Управлении»
+    PR = json.load(open(PRF, encoding='utf-8')) if os.path.exists(PRF) else {'_': '', 't': {}}
     for t, (la, lo, n) in co.items():
         if la is None: continue
         ks = keys(n); best, bd = None, 9
@@ -150,10 +152,11 @@ def main(gub, MG):
             continue
         if U['m'].get(t) and U['m'][t] not in MG: continue
         if t not in W[v].setdefault('places', []): W[v]['places'].append(t); stat[k] += 1
-        if k == 'n' and t not in W[v].setdefault('provierit', []): W[v]['provierit'].append(t)
+        if k == 'n' and t not in W[v].setdefault('provierit', []): W[v]['provierit'].append(t); PR['t'].setdefault(t, {'w': v, 'why': 'n'})
     if 'provierit' not in W['_']:
         W['_'] = W['_'].rstrip() + ' provierit — места, поставленные в волость по соседям (в списке 1909 г. не найдены), проверить.'
     open(P('data/spravochnik/volosti.json'), 'w', encoding='utf-8').write(json.dumps(W, ensure_ascii=False, indent=1))
+    open(PRF, 'w', encoding='utf-8').write(json.dumps(PR, ensure_ascii=False, indent=0))
     open(os.path.join(wd, f'rashozhdenija-{gub}.txt'), 'w', encoding='utf-8').write('\n'.join(sorted(diff)) + '\n')
     print('места сайта в волости: по списку', stat['s'], '· по соседям', stat['n'], '· расхождений с сайтом', len(diff))
 

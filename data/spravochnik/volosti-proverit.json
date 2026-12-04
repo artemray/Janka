@@ -1,0 +1,460 @@
+{
+"_": "Места, чья волость 1909 г. под вопросом (раздел «Проверить волости 1909 г.» в «Управлении»: старосте — свой уезд, великому князю — все). w — волость на сайте при пометке; why: n — в списке 1909 г. не найдено, поставлено по соседним деревням; d — список 1909 г. ставит в другую волость; x — в списке 1909 г. нет; m — в списке 1909 г. в другой волости (или в нескольких); to — какие волости предлагает список. Если место перенесли (волость сейчас не w) — вопрос снят. Пишет tools/volosti1909.py (04.12.2026).",
+"t": {
+"v:dubrova-hlusk": {
+"w": "hluskaja",
+"why": "n"
+},
+"v:turyno": {
+"w": "hluskaja",
+"why": "n"
+},
+"v:hlusa": {
+"w": "haradockaja",
+"why": "n"
+},
+"v:karytnaje": {
+"w": "haradockaja",
+"why": "n"
+},
+"v:pasieka-hlusk": {
+"w": "haradockaja",
+"why": "n"
+},
+"v:staryja-darohi": {
+"w": "novadarozskaja",
+"why": "n"
+},
+"p:mchieryn": {
+"w": "chalopienickaja",
+"why": "n"
+},
+"v:kacielnia-bajarskaja": {
+"w": "matykalskaja",
+"why": "n"
+},
+"p:budslau-kasciol": {
+"w": "budslauskaja",
+"why": "n"
+},
+"v:zimodry": {
+"w": "vilejskaja",
+"why": "d",
+"to": [
+"kurenieckaja"
+]
+},
+"v:malavicy": {
+"w": "viazynskaja",
+"why": "d",
+"to": [
+"chaciencyckaja"
+]
+},
+"v:novaja-huta": {
+"w": "viazynskaja",
+"why": "d",
+"to": [
+"chaciencyckaja"
+]
+},
+"v:asciukovicy": {
+"w": "viazynskaja",
+"why": "n"
+},
+"v:marhi": {
+"w": "izskaja",
+"why": "d",
+"to": [
+"vajstomskaja"
+]
+},
+"v:arpa": {
+"w": "kniahininskaja",
+"why": "d",
+"to": [
+"rabunskaja"
+]
+},
+"v:kajcieni": {
+"w": "krasnasielskaja",
+"why": "m",
+"to": [
+"zaslauskaja"
+]
+},
+"p:pliaban-kasciol": {
+"w": "krasnasielskaja",
+"why": "n"
+},
+"v:paravicy-krasnaje": {
+"w": "krasnasielskaja",
+"why": "d",
+"to": [
+"radoskauskaja"
+]
+},
+"v:chaleckauscyna": {
+"w": "krasnasielskaja",
+"why": "m",
+"to": [
+"zaslauskaja"
+]
+},
+"v:manichi": {
+"w": "kryvickaja",
+"why": "d",
+"to": [
+"kniahininskaja"
+]
+},
+"v:savina-kuraniec": {
+"w": "kurenieckaja",
+"why": "d",
+"to": [
+"padbierezskaja"
+]
+},
+"v:bakacy-miadziel": {
+"w": "miadzielskaja",
+"why": "d",
+"to": [
+"zosnianskaja"
+]
+},
+"v:bacviny": {
+"w": "miadzielskaja",
+"why": "d",
+"to": [
+"mankavickaja"
+]
+},
+"v:hohava": {
+"w": "miadzielskaja",
+"why": "d",
+"to": [
+"mankavickaja"
+]
+},
+"v:mauchanki": {
+"w": "miadzielskaja",
+"why": "d",
+"to": [
+"mankavickaja"
+]
+},
+"v:mauchany": {
+"w": "miadzielskaja",
+"why": "d",
+"to": [
+"kabylnickaja"
+]
+},
+"v:navasiolki-miadziel": {
+"w": "miadzielskaja",
+"why": "d",
+"to": [
+"zosnianskaja"
+]
+},
+"v:padrezy": {
+"w": "miadzielskaja",
+"why": "d",
+"to": [
+"kabylnickaja"
+]
+},
+"v:rybcanka": {
+"w": "chaciencyckaja",
+"why": "d",
+"to": [
+"viazynskaja"
+]
+},
+"v:kazakova-viciebsk": {
+"w": "kurynskaja",
+"why": "n"
+},
+"v:punisca-viciebsk": {
+"w": "kurynskaja",
+"why": "n"
+},
+"v:kaspliany": {
+"w": "janavickaja",
+"why": "n"
+},
+"v:sibiaki": {
+"w": "janavickaja",
+"why": "n"
+},
+"v:jalava": {
+"w": "bajarskaja",
+"why": "n"
+},
+"v:kalanaja": {
+"w": "dabravolskaja",
+"why": "n"
+},
+"v:hruscany": {
+"w": "porazava",
+"why": "n"
+},
+"v:valiskauscyna": {
+"w": "talocmanskaja",
+"why": "n"
+},
+"v:vierabiejki": {
+"w": "talocmanskaja",
+"why": "n"
+},
+"v:horiany-ziamianskija": {
+"w": "svatosyckaja",
+"why": "n"
+},
+"v:valaduta": {
+"w": "bielicanskaja",
+"why": "d",
+"to": [
+"hrabionskaja"
+]
+},
+"v:dzescanka": {
+"w": "dudzicy",
+"why": "d",
+"to": [
+"stankauskaja"
+]
+},
+"v:slabada-baravaja": {
+"w": "piarezyrskaja",
+"why": "n"
+},
+"v:zarcenicy": {
+"w": "kublickaja",
+"why": "n"
+},
+"v:ikonki": {
+"w": "niesinskaja",
+"why": "n"
+},
+"v:masiscy": {
+"w": "kojdanauskaja",
+"why": "d",
+"to": [
+"zasulskaja"
+]
+},
+"v:bucki-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:vanhlinscyna-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:voukauscyna-rakau": {
+"w": "rakauskaja",
+"why": "m",
+"to": [
+"bielaruckaja",
+"zaslauskaja",
+"sienickaja"
+]
+},
+"v:habryjelouka-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:haj-pole": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:hlinisca-rakau": {
+"w": "rakauskaja",
+"why": "m",
+"to": [
+"astrasycka-haradockaja",
+"siomkava-haradockaja"
+]
+},
+"v:haradzejka-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:hrydkauscyna-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:hudauscyna-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:vialikaja-jalonka": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:malaja-jalonka": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:zarecca-rakau": {
+"w": "rakauskaja",
+"why": "d",
+"to": [
+"ivianieckaja"
+]
+},
+"v:kazki-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:krupscyna-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:laskouka-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:malysouka": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:marcajeuscyna-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:mizrecca-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:alaskouscyna-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:asinauka-rakau": {
+"w": "rakauskaja",
+"why": "d",
+"to": [
+"ivianieckaja"
+]
+},
+"v:astravec-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:paskouscyna-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:pazniaki-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:puhaceuscyna-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:puhulanka-rakau": {
+"w": "rakauskaja",
+"why": "x"
+},
+"v:salamierka": {
+"w": "rakauskaja",
+"why": "x"
+},
+"p:rubiazevicy": {
+"w": "rubiazevickaja",
+"why": "n"
+},
+"p:rubiazevicy-kasciol": {
+"w": "rubiazevickaja",
+"why": "n"
+},
+"v:sopkauscyna": {
+"w": "rubiazevickaja",
+"why": "d",
+"to": [
+"ivianieckaja"
+]
+},
+"v:alaksiejeuka": {
+"w": "samachvalavickaja",
+"why": "d",
+"to": [
+"piarezyrskaja"
+]
+},
+"p:haradzisca-kasciol": {
+"w": "samachvalavickaja",
+"why": "n"
+},
+"v:michanavicy": {
+"w": "samachvalavickaja",
+"why": "d",
+"to": [
+"piarezyrskaja"
+]
+},
+"v:laparavicy": {
+"w": "siomkava-haradockaja",
+"why": "n"
+},
+"p:danilavicy": {
+"w": "stankauskaja",
+"why": "n"
+},
+"v:kustounica": {
+"w": "michalkauskaja",
+"why": "n"
+},
+"v:tartaki": {
+"w": "novamysskaja",
+"why": "n"
+},
+"v:darahabyl": {
+"w": "stalovickaja",
+"why": "n"
+},
+"v:padstaryny": {
+"w": "stalovickaja",
+"why": "n"
+},
+"v:vuhaleuscyna": {
+"w": "stara-talocynskaja",
+"why": "n"
+},
+"v:palonna": {
+"w": "nikicinskaja",
+"why": "n"
+},
+"v:asaniski": {
+"w": "dubotauskaja",
+"why": "n"
+},
+"v:dahanouka": {
+"w": "kakoucynskaja",
+"why": "n"
+},
+"v:kuliki": {
+"w": "kakoucynskaja",
+"why": "n"
+},
+"v:lemnica": {
+"w": "riasnianskaja-siennienski",
+"why": "n"
+},
+"v:prusinicy": {
+"w": "riasnianskaja-siennienski",
+"why": "n"
+},
+"v:uznosnaje": {
+"w": "riasnianskaja-siennienski",
+"why": "n"
+},
+"v:sybieki": {
+"w": "riasnianskaja-siennienski",
+"why": "n"
+}
+}
+}
