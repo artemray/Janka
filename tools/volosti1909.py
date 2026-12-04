@@ -113,8 +113,17 @@ def main(gub, MG):
     old = json.load(open(OUT, encoding='utf-8')) if os.path.exists(OUT) else {'s': {}, 'n': {}}
     mine = {w for w, x in W.items() if w != '_' and x['uezd'] in MG}
     res = {'s': {w: a for w, a in old['s'].items() if w not in mine}, 'n': {w: a for w, a in old['n'].items() if w not in mine}}
+    # точка на границе губерний уже стоит в волости другой губернии: «по списку» там — наше снимаем; у нас «по списку», там «по соседям» — снимаем там
+    other = {i: (w, k) for k in 'sn' for w, a in res[k].items() for i in a}
+    clash = collections.Counter()
+    for i, (v, k) in list(R.items()):
+        o = other.get(int(i))
+        if not o: continue
+        if o[1] == 's' or k == 'n': del R[i]; clash['оставлено за другой губернией'] += 1
+        else: res['n'][o[0]].remove(int(i)); clash['снято у другой губернии'] += 1
+    if clash: print('граница губерний:', dict(clash))
     for i, (v, k) in R.items(): res[k].setdefault(v, []).append(int(i))
-    gotovo = sorted(set(re.findall(r'[А-Я][а-я]+ая губерния', old.get('_', ''))) | {gub})
+    gotovo = sorted(set(re.findall(r'[А-Я][а-я]+ая', old.get('_', '').split('Готово:')[-1])) | {gub}) if 'Готово:' in old.get('_', '') else [gub]
     out = {'_': 'Точки карты (узлы OSM из osm-mesta.tsv) → волость 1909 г. (id из volosti.json). s — название есть в списке населённых мест '
                 'волости 1909 г.; n — в списке не найдено, волость по соседним точкам (проверить). Правки державцев (лист «Состав волостей») — поверх. '
                 'Собрано tools/volosti1909.py. Готово: ' + ', '.join(gotovo) + '.',

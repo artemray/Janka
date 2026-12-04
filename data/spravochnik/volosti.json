@@ -4620,7 +4620,11 @@
    "v:krupniki",
    "v:navina",
    "v:symkovscyzna",
-   "v:vaukalatka"
+   "v:vaukalatka",
+   "p:budslau-kasciol"
+  ],
+  "provierit": [
+   "p:budslau-kasciol"
   ]
  },
  "vilejskaja": {
@@ -4641,6 +4645,9 @@
    "v:porsa",
    "v:vilejka",
    "v:zautki",
+   "v:zimodry"
+  ],
+  "provierit": [
    "v:zimodry"
   ]
  },
@@ -4693,7 +4700,14 @@
    "v:sudniki",
    "v:tryhuzi",
    "v:vasilinovo",
-   "v:viazyn"
+   "v:viazyn",
+   "v:asciukovicy",
+   "p:ilja-kasciol"
+  ],
+  "provierit": [
+   "v:asciukovicy",
+   "v:malavicy",
+   "v:novaja-huta"
   ]
  },
  "hiermanisskaja": {
@@ -4748,7 +4762,8 @@
    "v:zadorynka",
    "v:zalazouje",
    "v:zary",
-   "v:zyznava"
+   "v:zyznava",
+   "p:dauhinava-kasciol"
   ]
  },
  "dunilavickaja": {
@@ -4777,6 +4792,9 @@
    "v:iza",
    "v:marhi",
    "v:sciebieraki"
+  ],
+  "provierit": [
+   "v:marhi"
   ]
  },
  "kniahininskaja": {
@@ -4809,7 +4827,11 @@
    "v:votkup",
    "v:vyhalavicy",
    "v:zabloscyna",
-   "v:zalotki"
+   "v:zalotki",
+   "p:kascianievicy-kasciol"
+  ],
+  "provierit": [
+   "v:arpa"
   ]
  },
  "krajskaja": {
@@ -4821,7 +4843,9 @@
   "places": [
    "v:prozorovo",
    "v:skarada",
-   "v:lesniki-krajsk"
+   "v:lesniki-krajsk",
+   "v:chadasy",
+   "p:alkavicy-kasciol"
   ]
  },
  "krasnasielskaja": {
@@ -4876,11 +4900,14 @@
    "v:szaduchi-krasnaje",
    "v:lachvajniaki-krasnaje",
    "v:liemnauscyna-krasnaje",
-   "v:krasauscyna-krasnaje"
+   "v:krasauscyna-krasnaje",
+   "p:pliaban-kasciol"
   ],
   "provierit": [
    "v:chaleckauscyna",
-   "v:kajcieni"
+   "v:kajcieni",
+   "p:pliaban-kasciol",
+   "v:paravicy-krasnaje"
   ]
  },
  "kryvickaja": {
@@ -4895,7 +4922,11 @@
    "v:pankraty",
    "v:siucy",
    "v:slabada-kascianievicy",
-   "v:stanki"
+   "v:stanki",
+   "p:kryvicy-kasciol"
+  ],
+  "provierit": [
+   "v:manichi"
   ]
  },
  "kurenieckaja": {
@@ -4928,7 +4959,11 @@
    "v:tatarauscyna",
    "v:trapalava",
    "v:turauscyna",
-   "v:zurychi"
+   "v:zurychi",
+   "p:kuraniec-kasciol"
+  ],
+  "provierit": [
+   "v:savina-kuraniec"
   ]
  },
  "lebiedzieuskaja": {
@@ -4937,7 +4972,9 @@
   "en": "Lebiedzieŭskaja volost",
   "uezd": "vilejski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "p:lebiedzieva-kasciol"
+  ]
  },
  "lucajskaja": {
   "ru": "Лучайская волость",
@@ -4977,7 +5014,9 @@
   "en": "Maładziečnienskaja volost",
   "uezd": "vilejski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:maladziecna"
+  ]
  },
  "miadzielskaja": {
   "ru": "Мядельская волость",
@@ -5048,6 +5087,15 @@
    "v:bakacy-miadziel",
    "v:mauchany",
    "v:mauchanki"
+  ],
+  "provierit": [
+   "v:bakacy-miadziel",
+   "v:bacviny",
+   "v:hohava",
+   "v:mauchanki",
+   "v:mauchany",
+   "v:navasiolki-miadziel",
+   "v:padrezy"
   ]
  },
  "noryckaja": {
@@ -5196,6 +5244,9 @@
    "v:vincentava",
    "v:zabarje",
    "v:zalessie"
+  ],
+  "provierit": [
+   "v:rybcanka"
   ]
  },
  "bystryckaja-vilenski": {
@@ -5212,7 +5263,9 @@
   "en": "Vornianskaja volost",
   "uezd": "vilenski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:hierviaty"
+  ]
  },
  "hiedrojckaja": {
   "ru": "Гедройцкая волость",
@@ -5348,7 +5401,9 @@
   "en": "Bohinskaja volost",
   "uezd": "dzisnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:samavolcy"
+  ]
  },
  "vierchnianskaja": {
   "ru": "Верхнянская волость",
@@ -5364,7 +5419,10 @@
   "en": "Hłubockaja volost",
   "uezd": "dzisnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:zabielle",
+   "v:kaminscyna"
+  ]
  },
  "drujskaja": {
   "ru": "Друйская волость",
@@ -5372,7 +5430,9 @@
   "en": "Drujskaja volost",
   "uezd": "dzisnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:verdy"
+  ]
  },
  "zalesskaja-dzisnienski": {
   "ru": "Залесская волость",
@@ -5380,7 +5440,10 @@
   "en": "Zalesskaja volost",
   "uezd": "dzisnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:zubki",
+   "v:rudnica"
+  ]
  },
  "ihumienauskaja": {
   "ru": "Игуменовская волость",
@@ -5388,7 +5451,12 @@
   "en": "Ihumienaŭskaja volost",
   "uezd": "dzisnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:taboly",
+   "v:audziejcyki",
+   "v:marki",
+   "v:bryciki"
+  ]
  },
  "iodskaja": {
   "ru": "Иодская волость",
@@ -5396,7 +5464,12 @@
   "en": "Iodskaja volost",
   "uezd": "dzisnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:padhajcy",
+   "v:ruksy",
+   "v:kasciuki",
+   "v:bielaboki"
+  ]
  },
  "leanpolskaja": {
   "ru": "Леонпольская волость",
@@ -5412,7 +5485,9 @@
   "en": "Łužeckaja volost",
   "uezd": "dzisnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:stalica"
+  ]
  },
  "luckaja": {
   "ru": "Луцкая волость",
@@ -5420,7 +5495,10 @@
   "en": "Łuckaja volost",
   "uezd": "dzisnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:lazoviki",
+   "v:cornaja"
+  ]
  },
  "miorskaja": {
   "ru": "Миорская волость",
@@ -5428,7 +5506,9 @@
   "en": "Miorskaja volost",
   "uezd": "dzisnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:miory"
+  ]
  },
  "nikalajeuskaja-dzisnienski": {
   "ru": "Николаевская волость",
@@ -5444,7 +5524,9 @@
   "en": "Nava-Pahosckaja volost",
   "uezd": "dzisnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:astrouki"
+  ]
  },
  "pierebrodskaja": {
   "ru": "Перебродская волость",
@@ -5478,7 +5560,9 @@
   "en": "Prazarockaja volost",
   "uezd": "dzisnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:zavulak"
+  ]
  },
  "sciefanpolskaja": {
   "ru": "Стефанпольская волость",
@@ -5590,7 +5674,10 @@
   "en": "Zabałotnaja volost",
   "uezd": "lidski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:kukli",
+   "v:kurcoucy-lidskij"
+  ]
  },
  "kaniauskaja": {
   "ru": "Конявская волость",
@@ -5646,7 +5733,9 @@
   "en": "Ostrynskaja volost",
   "uezd": "lidski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:dohieli"
+  ]
  },
  "pokrauskaja": {
   "ru": "Покровская волость",
@@ -5678,7 +5767,10 @@
   "en": "Tarnaŭskaja volost",
   "uezd": "lidski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:cybary",
+   "v:kulbaki"
+  ]
  },
  "scucynskaja": {
   "ru": "Щучинская волость",
@@ -5710,7 +5802,9 @@
   "en": "Bienickaja volost",
   "uezd": "osmianski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:panizzie"
+  ]
  },
  "visnieuskaja-osmianski": {
   "ru": "Вишневская волость",
@@ -5726,7 +5820,10 @@
   "en": "Vałožynskaja volost",
   "uezd": "osmianski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:kazielscyna",
+   "p:valozyn"
+  ]
  },
  "holsanskaja": {
   "ru": "Гольшанская волость",
@@ -5784,7 +5881,10 @@
   "en": "Kreŭskaja volost",
   "uezd": "osmianski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:kreva",
+   "p:kreva-kasciol"
+  ]
  },
  "kucevickaja": {
   "ru": "Куцевичская волость",
@@ -5834,7 +5934,10 @@
   "en": "Polanskaja volost",
   "uezd": "osmianski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:barteli",
+   "p:asmiany-kasciol"
+  ]
  },
  "siedlisskaja": {
   "ru": "Седлисская волость",
@@ -5842,7 +5945,9 @@
   "en": "Siedlisskaja volost",
   "uezd": "osmianski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:miajluny"
+  ]
  },
  "smarhonskaja": {
   "ru": "Сморгонская волость",
@@ -5858,7 +5963,9 @@
   "en": "Solskaja volost",
   "uezd": "osmianski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "p:zuprany-kasciol"
+  ]
  },
  "subbotnickaja": {
   "ru": "Субботникская волость",
@@ -5890,7 +5997,9 @@
   "en": "Aleksandraŭskaja volost",
   "uezd": "sviencianski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:sucharyski"
+  ]
  },
  "visnieuskaja-sviencianski": {
   "ru": "Вишневская волость",
@@ -5898,7 +6007,10 @@
   "en": "Višnieŭskaja volost",
   "uezd": "sviencianski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:svajhini",
+   "v:haladnicy"
+  ]
  },
  "vajstomskaja": {
   "ru": "Войстомская волость",
@@ -5930,7 +6042,12 @@
   "en": "Dubotaŭskaja volost",
   "uezd": "sviencianski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:asaniski"
+  ],
+  "provierit": [
+   "v:asaniski"
+  ]
  },
  "zanarockaja": {
   "ru": "Занарочская волость",
