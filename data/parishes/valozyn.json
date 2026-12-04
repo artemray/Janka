@@ -1,0 +1,82 @@
+{
+ "id": "valozyn",
+ "name": {
+  "ru": "Воложин",
+  "be": "Валожын",
+  "en": "Valožyn"
+ },
+ "church": {
+  "ru": "Воложинская церковь · Ошмянский уезд",
+  "be": "Валожынская царква · Ашмянскі павет",
+  "en": "Valožyn church · Ašmianski district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Православный приход в местечке Воложин Ошмянского уезда Виленской губернии (ныне город Воложин Минской области). Церковь — бывший римско-католический костёл святого Иосифа (начало XIX в.): в 1866 году костёл закрыли и обратили в православную Свято-Иосифовскую церковь, в 1919 году храм вернули католикам. Индекс — исповедная ведомость о прихожанах за 1916 год: местечко Воложин с улицами, военные и деревни прихода. В индексе 5340 человек (2630 мужчин, 2710 женщин), около 1370 семей в 39 поселениях и частях местечка. Индекс составлен ИИ по сканам дела (лл. 1–65об; сканы обрываются на деревне Богадельня(?), конец ведомости в них, вероятно, не вошёл); неуверенные прочтения отмечены «(?)», «въ отлучкѣ» — отметка из граф исповеди.",
+  "be": "Праваслаўная парафія ў мястэчку Валожын Ашмянскага павета Віленскай губерні (цяпер горад Валожын Мінскай вобласці). Царква — былы рыма-каталіцкі касцёл святога Юзафа (пачатак XIX ст.): у 1866 годзе касцёл зачынілі і ператварылі ў праваслаўную Свята-Іосіфаўскую царкву, у 1919 годзе храм вярнулі каталікам. Індэкс — спаведная ведамасць пра парафіян за 1916 год: мястэчка Валожын з вуліцамі, вайскоўцы і вёскі парафіі. У індэксе 5340 чалавек (2630 мужчын, 2710 жанчын), каля 1370 сем’яў у 39 паселішчах і частках мястэчка. Індэкс складзены ІІ па сканах справы (арк. 1–65адв.; сканы абрываюцца на вёсцы Багадзельня(?), канец ведамасці ў іх, верагодна, не ўвайшоў); няпэўныя прачытанні адзначаны «(?)», «въ отлучкѣ» — адзнака з графаў споведзі.",
+  "en": "The Orthodox parish in the town of Valožyn, Ašmiany district, Vilna province (now the town of Valožyn, Minsk region). The church was the former Roman Catholic church of St Joseph (early 19th century): closed in 1866 and turned into the Orthodox church of St Joseph, it was returned to the Catholics in 1919. The index is the 1916 confession register of parishioners: the town of Valožyn with its streets, the military and the villages of the parish. The index has 5340 people (2630 men, 2710 women), about 1370 families in 39 villages and parts of the town. It was compiled by AI from scans of the file (ff. 1–65v; the scans stop at the village of Bahadzieĺnia(?), so the end of the register is probably missing); uncertain readings are marked “(?)”, “въ отлучкѣ” (absent) comes from the confession columns."
+ },
+ "chartNote": {
+  "ru": "исповедная ведомость за 1916 год",
+  "be": "спаведная ведамасць за 1916 год",
+  "en": "confession register for 1916"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "LVIA, ф. 605, оп. 2, д. 2650",
+   "years": "1916",
+   "records": "прихожане 5340 (м. 2630, ж. 2710)",
+   "link": ""
+  }
+ ],
+ "alt": "Воложин Валожын Valožyn Volozhin Wołożyn Свято-Иосифовская церковь исповедная ведомость 1916",
+ "lists": [
+  {
+   "year": "1916",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/valozyn/prihozhane-1916.csv",
+   "placesCsv": "data/parishes/valozyn/mesta-1916.csv"
+  }
+ ],
+ "senders": [
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1916",
+    "be": "спіс парафіян 1916",
+    "en": "list of parishioners, 1916"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  },
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1916",
+    "be": "спіс парафіян 1916",
+    "en": "list of parishioners, 1916"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  }
+ ],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/valozyn-1916-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/valozyn.xlsx"
+  },
+  {
+   "label": "CSV · 1916",
+   "href": "data/parishes/valozyn/prihozhane-1916.csv"
+  }
+ ]
+}
