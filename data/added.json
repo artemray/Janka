@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:zadarozza-kasciol",
+  "title": {
+   "ru": "Задорожье — список прихожан 1926",
+   "be": "Задарожжа — спіс парафіян 1926",
+   "en": "Zadarožža — list of parishioners, 1926"
+  },
+  "code": {
+   "ru": "LVIA, ф. 694, оп. 5, д. 1492 · 4 635 записей",
+   "be": "LVIA, ф. 694, оп. 5, д. 1492 · 4 635 запісаў",
+   "en": "LVIA, ф. 694, оп. 5, д. 1492 · 4 635 entries"
+  },
+  "href": "prihod.html?p=zadarozza-kasciol",
+  "date": "2026-12-04T23:39:39+01:00",
+  "n": 4635
+ },
+ {
   "key": "p:udziela-kasciol",
   "title": {
    "ru": "Удело — список прихожан 1926",

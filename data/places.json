@@ -3296,5 +3296,37 @@
    "hh": 462,
    "places": 55
   }
+ },
+ {
+  "id": "zadarozza-kasciol",
+  "name": {
+   "ru": "Задорожье",
+   "be": "Задарожжа",
+   "en": "Zadarožža"
+  },
+  "church": {
+   "ru": "Костёл Пресвятой Девы Марии Ласковой",
+   "be": "Касцёл Найсвяцейшай Дзевы Марыі Ласкавай",
+   "en": "Church of Our Lady of Mercy"
+  },
+  "rite": "latin",
+  "lat": 55.264365,
+  "lng": 27.951684,
+  "coverage": 1,
+  "years": "1926",
+  "stats": null,
+  "icon": null,
+  "page": true,
+  "alt": "Задорожье Задарожжа Zadarožža Zadoroże Zadorozhye костёл касцёл kościół прихожане Задорожский костёл Девы Марии Ласковой Плиса Дисненский уезд",
+  "selective": true,
+  "lists": [
+   "1926"
+  ],
+  "listStats": {
+   "year": "1926",
+   "people": 4635,
+   "hh": 925,
+   "places": 146
+  }
  }
 ]

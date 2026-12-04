@@ -1,0 +1,83 @@
+{
+ "id": "zadarozza-kasciol",
+ "name": {
+  "ru": "Задорожье",
+  "be": "Задарожжа",
+  "en": "Zadarožža"
+ },
+ "church": {
+  "ru": "Задорожский костёл · Дисненский уезд",
+  "be": "Задарожскі касцёл · Дзісенскі павет",
+  "en": "Zadarožža church · Dzisna district"
+ },
+ "rite": "latin",
+ "panorama": null,
+ "description": {
+  "ru": "Римско-католический приход в Задорожье Дисненского уезда Виленской губернии (в 1926 году — гмина Плиса Дисненского повета Виленского воеводства, ныне деревня Задорожье Глубокского района); приходской храм — костёл Пресвятой Девы Марии Ласковой: деревянный 1601 года, перестроен в 1733-м, сгорел в 1902-м, нынешний кирпичный неоготический освящён в 1910 году. Индекс — «Księga ludności parafji Zadorożskiej roku 1926» (LVIA, ф. 694, оп. 5, д. 1492): 4635 человек в 925 дворах и 146 населённых пунктах — осада Задорожье, местечки Плиса и Ситцы, фольварки, деревни, хутора; с возрастом, девичьими фамилиями жён и сквозной нумерацией книги (1–4628). Индекс составлен с помощью ИИ, записи переданы в написании книги (по-польски); «(?)» — неуверенное чтение.",
+  "be": "Рыма-каталіцкая парафія ў Задарожжы Дзісенскага павета Віленскай губерні (у 1926 годзе — гміна Пліса Дзісенскага павета Віленскага ваяводства, цяпер вёска Задарожжа Глыбоцкага раёна); парафіяльны храм — касцёл Найсвяцейшай Дзевы Марыі Ласкавай: драўляны 1601 года, перабудаваны ў 1733-м, згарэў у 1902-м, цяперашні цагляны неагатычны асвячоны ў 1910 годзе. Індэкс — «Księga ludności parafji Zadorożskiej roku 1926» (LVIA, ф. 694, воп. 5, спр. 1492): 4635 чалавек у 925 дварах і 146 населеных пунктах — асада Задарожжа, мястэчкі Пліса і Сітцы, фальваркі, вёскі, хутары; з узростам, дзявочымі прозвішчамі жонак і скразной нумарацыяй кнігі (1–4628). Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі (па-польску); «(?)» — няпэўнае чытанне.",
+  "en": "Roman Catholic parish of Zadarožža, Dzisna district, Vilna governorate (in 1926 — Plisa commune, Dzisna county, Wilno voivodeship; today the village of Zadarožža, Hlybokaje district). The parish church of Our Lady of Mercy: wooden from 1601, rebuilt in 1733, burned in 1902; the present brick neo-Gothic church was consecrated in 1910. Index — «Księga ludności parafji Zadorożskiej roku 1926» (LVIA, f. 694, inv. 5, file 1492): 4635 people in 925 households and 146 localities — the Zadarožža settlement, the townlets of Plisa and Sitcy, manors, villages and farmsteads; with ages, wives' maiden names and the book's running numbers (1–4628). AI-assisted index; entries are given as spelled in the book (Polish); «(?)» marks an uncertain reading."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1926 год",
+  "be": "спіс парафіян за 1926 год",
+  "en": "list of parishioners for 1926"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/zadarozza-kasciol-1926-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/zadarozza-kasciol-1926.xlsx"
+  },
+  {
+   "label": "CSV · 1926",
+   "href": "data/parishes/zadarozza-kasciol/prihozhane-1926.csv"
+  }
+ ],
+ "alt": "Задорожье Задарожжа Zadarožža Zadoroże Zadorozhye костёл касцёл kościół прихожане Задорожский костёл Девы Марии Ласковой Плиса Дисненский уезд",
+ "lists": [
+  {
+   "year": "1926",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/zadarozza-kasciol/prihozhane-1926.csv",
+   "placesCsv": "data/parishes/zadarozza-kasciol/mesta-1926.csv"
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 694, оп. 5, д. 1492",
+   "years": "1926",
+   "records": "прихожане 4635",
+   "link": ""
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ]
+}
