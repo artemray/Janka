@@ -57511,5 +57511,40 @@
    "en": "Nača village council, Vietryna district, Polack okrug (1925); now Polack district"
   },
   "osmId": "243023824"
+ },
+ {
+  "id": "liachaucy",
+  "name": {
+   "ru": "Ляховцы",
+   "be": "Ляхаўцы",
+   "en": "Lachaŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 51.799354,
+  "lng": 24.199617,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "lch-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 518,
+    "households": 92,
+    "m": 270,
+    "f": 248
+   }
+  ],
+  "page": true,
+  "alt": "Ляховцы Ляхаўцы Lachaŭcy Lachowce Lachowcy",
+  "region": {
+   "ru": "Брестский уезд",
+   "be": "Брэсцкі павет",
+   "en": "Brescki district"
+  }
  }
 ]
