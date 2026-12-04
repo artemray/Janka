@@ -17,7 +17,7 @@
   let NP = {};   /* новые места из OSM (лист «Новые места»): адрес v:<латинка> → узел OSM (01.12.2026) */
   try { const O = await Promise.race([loadOwners(), new Promise((r) => setTimeout(() => r(null), 2500))]); OP = (O && O.places) || {}; NP = (O && O.newp) || {}; } catch (e) {}
   if (oid) { const nv = Object.keys(NP).find((k) => NP[k].osm === oid); if (nv) { location.replace(`derevnja.html?v=${encodeURIComponent(nv)}`); return; } }
-  const into = (OP['v:' + id] || {}).merge, qs = new URLSearchParams(location.search);
+  const into = (OP['v:' + id] || {}).merge || (NP[id] || {}).merge, qs = new URLSearchParams(location.search);
   if (into && !qs.get('stay')) { location.replace(`derevnja.html?v=${encodeURIComponent(into.slice(2))}&from=${encodeURIComponent(id)}`); return; }
   let v;
   let fresh = '';   /* место, получившее адрес, но ещё без своего файла: страница — как у места OSM */

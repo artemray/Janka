@@ -206,7 +206,7 @@ async function newPlacesSoon() {
 }
 function addNewPlaces(list, newp) {
   Object.entries(newp || {}).forEach(([id, n]) => {
-    if (list.some((v) => v.id === id)) return;
+    if (n.merge || list.some((v) => v.id === id)) return;   /* двойник места сайта (04.12.2026) — отдельно не выводится */
     const be = n.be || n.ru || id;
     list.push({ id, name: { ru: n.ru || be, be, en: n.en || latBe(be) }, kind: { ru: 'деревня', be: 'вёска', en: 'village' }, lat: n.lat, lng: n.lng,
       parish: null, revisions: [], page: true, manual: true, fresh: true, osmId: n.osm, alt: [n.ru, be].join(' ') });
@@ -219,7 +219,7 @@ async function siteTarget(t) {
   const m = /^o:(\d+)$/.exec(String(t || '')); if (!m) return t;
   const id = m[1];
   await osmNames([t]); if (OSM_SITE[id]) return 'v:' + OSM_SITE[id];
-  const newp = await newPlacesSoon(), had = Object.keys(newp).find((k) => newp[k].osm === id); if (had) return 'v:' + had;
+  const newp = await newPlacesSoon(), had = Object.keys(newp).find((k) => newp[k].osm === id); if (had) return newp[had].merge || 'v:' + had;
   const n = (await osmNames([t]))[t]; if (!n || !window.JankaApi) return t;
   let slug = slugOf(n.be || n.ru), taken = new Set();
   try { (await loadJSON('data/mesta-vybor.json')).p.forEach((e) => { if (typeof e[0] === 'string') taken.add(e[0].slice(2)); }); } catch (e) {}

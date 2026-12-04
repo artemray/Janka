@@ -344,7 +344,7 @@ function owners() {
   const o = {}, kal = {}, people = {}, acc = {};
   Object.assign(acc, acceptedBy());   /* правка = запись целиком (02.12.2026) */
   rows('Люди').forEach((r) => { const st = normRank(r[5]); if (st === 'крестьянин') return;
-    const uid = String(r[0]), ls = String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean);
+    const uid = String(r[0]), ls = String(r[6] || '').split(',').map((x) => toV(x.trim())).filter(Boolean);   // двойники мест — одним адресом (04.12.2026)
     if (!ls.length) return;
     ls.forEach((t) => { if (!o[t]) o[t] = uid; if (t[0] === 'p') (kal[t] = kal[t] || []).push(uid); });   // калятары храма — все (kal), owners — первый, для старых страниц
     people[uid] = { name: String(r[1] || '').slice(0, 80), tag: tagOf(r), rank: st, sex: String(r[7] || ''), lands: ls, accepted: acc[uid] || 0,
@@ -871,13 +871,27 @@ function newPlaces() {
   if (sh) sh.getDataRange().getValues().slice(1).forEach((r) => {
     const o = String(r[1]).replace(/^o:/, ''), v = String(r[2]).replace(/^v:/, ''); if ((o && !/^\d+$/.test(o)) || !/^[a-z0-9-]+$/.test(v)) return;
     by[v] = { osm: o, ru: String(r[3] || ''), be: String(r[4] || ''), en: String(r[5] || ''), lat: +r[6] || null, lng: +r[7] || null, why: String(r[10] || '') }; if (o) osm[o] = v;
+    const st = o ? osmSite()[o] : ''; if (st && st !== v) by[v].merge = 'v:' + st;   /* узел OSM потом стал местом сайта — это место его двойник (04.12.2026) */
   });
   const res = { by, osm }; if (MEMO) MEMO.__newp = res; return res;
 }
-function toV(t) { const m = /^o:(\d+)$/.exec(String(t || '')); if (!m) return t; const v = newPlaces().osm[m[1]]; return v ? 'v:' + v : t; }
+/* одна деревня — один адрес (решение автора 04.12.2026): o:<узел OSM>, ставший местом сайта (data/mesta-vybor.json, поле s), — это место сайта;
+   новое место (лист «Новые места»), чей узел OSM потом стал местом сайта, — тоже. Данные не переписываются: адрес приводится при чтении и записи. */
+function osmSite() {
+  if (MEMO && MEMO.__os) return MEMO.__os;
+  const m = siteJson('data/mesta-vybor.json', 'osmsite1', (d) => (d && d.s) || {}) || {};
+  if (MEMO) MEMO.__os = m; return m;
+}
+function toV(t) {
+  t = String(t || ''); let m = /^o:(\d+)$/.exec(t);
+  if (m) { const st = osmSite()[m[1]]; if (st) return 'v:' + st; const v = newPlaces().osm[m[1]]; return v ? toV('v:' + v) : t; }
+  m = /^v:([a-z0-9-]+)$/.exec(t); const n = m && newPlaces().by[m[1]];
+  return n && n.merge ? n.merge : t;
+}
 function osmPlace(d, u) {
   const t = s(d.target, 40), m = /^o:(\d+)$/.exec(t); if (!m) return { ok: false, err: 'data' };
-  const had = newPlaces().osm[m[1]]; if (had) return { ok: true, target: 'v:' + had };
+  const st = osmSite()[m[1]]; if (st) return { ok: true, target: 'v:' + st };   /* уже место сайта — второго адреса не заводим (04.12.2026) */
+  const had = newPlaces().osm[m[1]]; if (had) return { ok: true, target: toV('v:' + had) };
   const c = CacheService.getScriptCache(), k = 'np_' + u.localId, n = +(c.get(k) || 0);
   if (n >= 20) return { ok: false, err: 'limit' };
   let slug = String(d.slug || '').toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 50);
@@ -907,11 +921,12 @@ function osmList(o) {
   const sh = ss().getSheetByName('Места');
   if (sh) sh.getDataRange().getValues().slice(1).forEach((r) => { const t = String(r[1]); if (/^o:\d+$/.test(t) && placeLive(r)) set[t] = 1; });
   if (ss().getSheetByName('Воспоминания')) rows('Воспоминания').forEach((r) => { const t = String(r[2]); if (/^o:\d+$/.test(t) && String(r[3]).trim() === 'подтверждено') set[t] = 1; });
-  return Object.keys(set);
+  return Object.keys(set).filter((t) => !osmSite()[t.slice(2)]);   /* узел, ставший местом сайта, отдельной точкой не выводится (04.12.2026) */
 }
 function osmAdd(d, u) {
   const t = s(d.target, 40);
   if (!/^o:\d+$/.test(t)) return { ok: false, err: 'data' };
+  if (osmSite()[t.slice(2)]) return { ok: true, had: true };   /* уже место сайта */
   const sh = placesSheet();
   if (sh.getDataRange().getValues().slice(1).some((r) => String(r[1]) === t && placeLive(r))) return { ok: true, had: true };
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
@@ -933,7 +948,7 @@ function sostavSheet() {
   return sh;
 }
 function sostavEdit(d, u) {
-  const p = s(d.p, 80), place = s(d.place, 80), op = d.op === 'remove' ? 'убрана' : d.op === 'add' ? 'добавлена' : '';
+  const p = s(d.p, 80), place = toV(s(d.place, 80)), op = d.op === 'remove' ? 'убрана' : d.op === 'add' ? 'добавлена' : '';
   if (!/^p:[a-z0-9-]+$/.test(p) || !/^(v:[a-z0-9-]+|o:\d+)$/.test(place) || !op) return { ok: false, err: 'data' };
   if (!canApply(u.localId, p)) return { ok: false, err: 'forbidden' };
   const sh = sostavSheet(), lock = LockService.getScriptLock(); lock.waitLock(10000);
@@ -945,7 +960,7 @@ function sostavEdit(d, u) {
 function sostavMap() {
   const sh = ss().getSheetByName('Состав приходов'); if (!sh) return {};
   const last = {};
-  sh.getDataRange().getValues().slice(1).forEach((r) => { const p = String(r[1]), t = String(r[3]); if (p && t) last[p + '|' + t] = [String(r[2]).trim(), String(r[4] || '')]; });
+  sh.getDataRange().getValues().slice(1).forEach((r) => { const p = String(r[1]), t = toV(String(r[3])); if (p && t) last[p + '|' + t] = [String(r[2]).trim(), String(r[4] || '')]; });   // двойники — одним адресом (04.12.2026)
   const m = {};
   Object.keys(last).forEach((k) => { const [p, t] = k.split('|'), [op, nm] = last[k], e = m[p] = m[p] || { add: {}, del: [] };
     if (op === 'убрана') e.del.push(t); else e.add[t] = nm; });

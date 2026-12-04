@@ -125,7 +125,9 @@ function targetId() {
 /* у места, бывшего деревней OSM, воспоминания могли быть записаны на o:<id> — показываем и их (01.12.2026) */
 async function aliasesOf(target) {
   const out = [target], m = /^v:([a-z0-9-]+)$/.exec(target); if (!m) return out;
-  try { const np = typeof newPlacesSoon === 'function' ? await newPlacesSoon() : {}; if (np[m[1]] && np[m[1]].osm) out.push('o:' + np[m[1]].osm); } catch (e) {}
+  try { const np = typeof newPlacesSoon === 'function' ? await newPlacesSoon() : {}; if (np[m[1]] && np[m[1]].osm) out.push('o:' + np[m[1]].osm);
+    /* двойники этого места (04.12.2026): новые места, слитые с ним, и их узлы OSM */
+    Object.keys(np).filter((k) => np[k].merge === target).forEach((k) => { out.push('v:' + k); if (np[k].osm) out.push('o:' + np[k].osm); }); } catch (e) {}
   if (out.length === 1) try { const v = await (await fetch(`data/villages/${m[1]}.json`)).json(); if (v.osmId) out.push('o:' + v.osmId); } catch (e) {}
   return out;
 }
