@@ -1,0 +1,84 @@
+{
+ "id": "mosar-kasciol",
+ "name": {
+  "ru": "Мосар",
+  "be": "Мосар",
+  "en": "Mosar"
+ },
+ "church": {
+  "ru": "Мосарский костёл · Дисненский уезд",
+  "be": "Мосарскі касцёл · Дзісенскі павет",
+  "en": "Mosar church · Dzisna district"
+ },
+ "rite": "latin",
+ "panorama": "img/mosar-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в деревне Мосар (Mosarz) Дисненского уезда Виленской губернии (в 1926 году — Дисненский повет Виленского воеводства, Глубокский деканат; ныне агрогородок Мосар Глубокского района Витебской области); приходской храм — костёл Святой Анны (1792, фундаторы Роберт и Анна Бжостовские). Индекс — список прихожан Мосарского костёла, составленный в январе 1926 года («Spis parafjan, sporządzony w styczniu 1926 roku w parafji Mosarskiej», LVIA, ф. 694, оп. 5, д. 2746): 5669 человек, 1136 дворов, 119 мест — деревня и имение Мосар, около 110 деревень, застенков, фольварков, колоний, лесничёвок и станция Nowotruck. Индекс составлен с помощью ИИ, записи переданы в написании книги (по-польски); «(?)» — неуверенное прочтение. Нумерация в книге с ошибками писца (последний номер — 5656).",
+  "be": "Рыма-каталіцкая парафія ў вёсцы Мосар (Mosarz) Дзісенскага павета Віленскай губерні (у 1926 годзе — Дзісенскі павет Віленскага ваяводства, Глыбоцкі дэканат; цяпер аграгарадок Мосар Глыбоцкага раёна Віцебскай вобласці); парафіяльны храм — касцёл Святой Ганны (1792, фундатары Роберт і Ганна Бжастоўскія). Індэкс — спіс парафіян Мосарскага касцёла, складзены ў студзені 1926 года («Spis parafjan, sporządzony w styczniu 1926 roku w parafji Mosarskiej», LVIA, ф. 694, воп. 5, спр. 2746): 5669 чалавек, 1136 двароў, 119 месцаў — вёска і маёнтак Мосар, каля 110 вёсак, засценкаў, фальваркаў, калоній, лясніцтваў і станцыя Nowotruck. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі (па-польску); «(?)» — няпэўнае прачытанне. Нумарацыя ў кнізе з памылкамі пісара (апошні нумар — 5656).",
+  "en": "Roman Catholic parish in the village of Mosar (Mosarz), Dzisna district, Vilna governorate (in 1926 — Dzisna county, Wilno voivodeship, Głębokie deanery; now the agrotown of Mosar, Hlybokaje district, Viciebsk region); the parish church is St. Anne’s (1792, founded by Robert and Anna Brzostowski). The index is the list of parishioners of the Mosar church compiled in January 1926 (“Spis parafjan, sporządzony w styczniu 1926 roku w parafji Mosarskiej”, LVIA, f. 694, inv. 5, file 2746): 5669 people, 1136 households, 119 places — the village and estate of Mosar and about 110 villages, hamlets, folwarks, colonies, forestry lodges and the Nowotruck station. Indexed with AI; entries keep the spelling of the book (Polish); “(?)” marks an uncertain reading. The scribe’s numbering has errors (the last number is 5656)."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1926 год",
+  "be": "спіс парафіян за 1926 год",
+  "en": "list of parishioners for 1926"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/mosar-kasciol-1926-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/mosar-kasciol-1926.xlsx"
+  },
+  {
+   "label": "CSV · 1926",
+   "href": "data/parishes/mosar-kasciol/prihozhane-1926.csv"
+  }
+ ],
+ "alt": "Мосар Мосарь Mosar Mosarz Mosarski костёл касцёл kościół прихожане Мосарский костёл Святой Анны Глубокский деканат Дисненский уезд",
+ "lists": [
+  {
+   "year": "1926",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/mosar-kasciol/prihozhane-1926.csv",
+   "placesCsv": "data/parishes/mosar-kasciol/mesta-1926.csv"
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 694, оп. 5, д. 2746",
+   "years": "1926",
+   "records": "прихожане 5669",
+   "link": "",
+   "leaves": "стр. 1–184"
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ]
+}

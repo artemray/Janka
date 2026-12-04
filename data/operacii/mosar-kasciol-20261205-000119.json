@@ -1,0 +1,21 @@
+{
+ "key": "mosar-kasciol-20261205-000119",
+ "doc": "mosar-kasciol",
+ "credit": [
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 283,
+   "why": "список прихожан 1926 (ИИ): 5669 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "p:mosar-kasciol",
+   "rows": 2835
+  },
+  {
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1",
+   "coins": 283,
+   "why": "список прихожан 1926 (ИИ): 5669 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "p:mosar-kasciol",
+   "rows": 2834
+  }
+ ],
+ "appoint": []
+}

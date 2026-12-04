@@ -3359,5 +3359,37 @@
    "hh": 412,
    "places": 8
   }
+ },
+ {
+  "id": "mosar-kasciol",
+  "name": {
+   "ru": "Мосар",
+   "be": "Мосар",
+   "en": "Mosar"
+  },
+  "church": {
+   "ru": "Костёл Святой Анны",
+   "be": "Касцёл Святой Ганны",
+   "en": "Church of St. Anne"
+  },
+  "rite": "latin",
+  "lat": 55.2272,
+  "lng": 27.4658,
+  "coverage": 1,
+  "years": "1926",
+  "stats": null,
+  "icon": "img/mosar-kasciol-icon.webp",
+  "page": true,
+  "alt": "Мосар Мосарь Mosar Mosarz Mosarski костёл касцёл kościół прихожане Мосарский костёл Святой Анны Глубокский деканат Дисненский уезд",
+  "selective": true,
+  "lists": [
+   "1926"
+  ],
+  "listStats": {
+   "year": "1926",
+   "people": 5669,
+   "hh": 1136,
+   "places": 119
+  }
  }
 ]
