@@ -235,6 +235,13 @@
     x.words = words([x.raw, x.name, x.famR, x.rel, x.info].join(' '));
     return x;
   };
+  /* внеформатный документ (шаблон «Таблица», 04.12.2026): d.tcols = [{h: {ru,be,en}, f: 'колонка CSV' | ['колонка', …]}] — свои графы, как в документе */
+  const shapeTab = (d) => (r) => {
+    const cell = (c) => (Array.isArray(c.f) ? c.f : [c.f]).map((k) => r[k] || '').filter(Boolean).map((v) => (c.tr && c.tr[v] ? pick(c.tr[v]) : v)).join(' · ');   /* c.tr — перевод своих (не документа) слов */
+    const x = { id: r.ID, ok: isChecked(r), place: r['Населённый пункт'] || '', cat: r['Категория'] || '', hh: r['Двор'] || '', sex: r['Пол'] || '', cells: d.tcols.map(cell) };
+    x.words = words(x.cells.join(' ') + ' ' + x.place + ' ' + x.cat);
+    return x;
+  };
   /* публикации Е. К. Анищенко: строка списка как у автора */
   const shapeList = (r) => {
     const x = { id: r.ID, ok: isChecked(r), place: r['Населённый пункт'] || '', hh: '', cat: '', fam: r['Фамилия'] || '', name: r['Имя'] || '', rest: r['Семья и прочее'] || '', raw: r['Как у автора'] || '', s: r['Лист'] || '' };
@@ -284,7 +291,7 @@
     for (const p of PS) { let rr = []; try { rr = await fromSheet(p, p.sheetByYear ? String(p.filter.year || p.year) : 'Жители', 'ID', p.csv.zhiteli); } catch (e) {}   /* sheetByYear: в таблице автора лист на каждую ревизию */
       rows = rows.concat(rr.filter((r) => inDoc(p, r)).map((r) => [r, p])); }
     if (d !== cur) return;
-    { const sh = lst ? shapeList : cv ? shapeConv : inv ? shapeInv(d) : shapeRev; recs = rows.map(([r, p]) => Object.assign(sh(r), { row: r, part: p })); }
+    { const sh = d.tcols ? shapeTab(d) : lst ? shapeList : cv ? shapeConv : inv ? shapeInv(d) : shapeRev; recs = rows.map(([r, p]) => Object.assign(sh(r), { row: r, part: p })); }
     itogi = []; fams = []; dvory = [];
     if (lst || cv) { /* у публикаций и дел о переходе — только список */ } else if (!inv) {
       for (const p of PS) {
@@ -409,14 +416,14 @@
     const pages = Math.max(1, Math.ceil(list.length / size));
     if (page >= pages) page = pages - 1;
     const from = page * size;
-    const cols = cv ? [L3('Дата', 'Дата', 'Date'), L3('Имя, отчество, фамилия', 'Імя, імя па бацьку, прозвішча', 'Name'), L3('Отношение', 'Адносіны', 'Relation'), L3('Лет', 'Гадоў', 'Age'), L3('Сословие', 'Саслоўе', 'Estate'), L3('Откуда → куда', 'Адкуль → куды', 'From → to'), L3('Лист', 'Ліст', 'Folio')]
+    const cols = cur.tcols ? cur.tcols.map((c) => pick(c.h)) : cv ? [L3('Дата', 'Дата', 'Date'), L3('Имя, отчество, фамилия', 'Імя, імя па бацьку, прозвішча', 'Name'), L3('Отношение', 'Адносіны', 'Relation'), L3('Лет', 'Гадоў', 'Age'), L3('Сословие', 'Саслоўе', 'Estate'), L3('Откуда → куда', 'Адкуль → куды', 'From → to'), L3('Лист', 'Ліст', 'Folio')]
       : lst && cur.cols ? cur.cols.map(pick)   /* d.cols — свои заголовки колонок списка */
       : lst ? [L3('Фамилия', 'Прозвішча', 'Surname'), L3('Имя', 'Імя', 'Name'), L3('Семья и прочее (как у автора)', 'Сям’я і іншае (як у аўтара)', 'Family and other (as given)'), L3('Лист', 'Ліст', 'Folio')]
       : inv
       ? [L3('Двор', 'Двор', 'Household'), L3('Как написано', 'Як напісана', 'As written'), L3('Имя и фамилия (польск.)', 'Імя і прозвішча (польск.)', 'Name (Polish form)'), L3('Отношение к главе', 'Адносіны да гаспадара', 'Relation to head'), L3('Лет', 'Гадоў', 'Age'), L3('Лист', 'Ліст', 'Folio')]
       : [L3('Двор', 'Двор', 'Household'), L3('Фамилия (как в сказке)', 'Прозвішча (як у казцы)', 'Surname (as written)'), L3('Имя и отчество', 'Імя і імя па бацьку', 'Name and patronymic'), L3('Родство', 'Сваяцтва', 'Relation'), L3('Лет', 'Гадоў', 'Age'), L3('Год рожд. (расч.)', 'Год нар. (разл.)', 'Born (calc.)'), L3('Польская страница', 'Польская старонка', 'Polish page'), L3('Лист', 'Ліст', 'Folio')];
     if (inv && !recs.some((r) => r.age)) cols[4] = L3('Пол', 'Пол', 'Sex');
-    if (hasPrev) cols.splice(5, 0, L3('Прежн. ревизия', 'Папярэдняя рэвізія', 'Previous revision'));
+    if (hasPrev && !cur.tcols) cols.splice(5, 0, L3('Прежн. ревизия', 'Папярэдняя рэвізія', 'Previous revision'));
     $('thead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
     let prev = null;
     /* куда вносить правку: лист и таблица автора (дела о переходе: лист = шифр дела, таблица — по направлению) */
@@ -431,6 +438,7 @@
       const sx = r.sex === 'М' ? L3('м', 'м', 'm') : r.sex === 'Ж' ? L3('ж', 'ж', 'f') : '';
       const ok = '';   /* «сверено со сканом» — одна ✓ рядом с ✎ (common.js okMark; решение автора 30.11.2026) */
       const hhCell = `<td>${first ? `${r.hoz ? `<span class="hoz" title="${esc(r.hoz)}" style="border-bottom:1px dotted currentColor;cursor:help">${esc(r.hh || '•')}</span>` : esc(r.hh)}<span class="hhn">${esc(inv ? [r.famR, r.cat].filter(Boolean).join(' · ') : r.cat)}</span>` : ''}</td>`;
+      if (cur.tcols) return `<tr${first ? ' class="head1"' : ''}>${r.cells.map((c, i) => `<td${i === r.cells.length - 1 ? ' class="nowrap" style="font-size:12px;color:var(--muted)"' : ''}>${esc(c)}</td>`).join('')}</tr>`;
       if (cv) return `<tr${first && r.hh ? ' class="head1"' : ''}><td class="nowrap">${esc(r.date || String(cur.year))}</td><td>${esc(r.name)}${r.role && !/^присоедин|^перешедш/.test(r.role) ? `<span class="hhn">${esc(r.role)}</span>` : ''}${r.par ? `<span class="hhn">${esc(L3('родители: ', 'бацькі: ', 'parents: ') + r.par)}${r.born ? ' · ' + esc(r.born) : ''}</span>` : ''}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sx ? (r.age ? ' ' : '') + sx : ''}</td><td style="font-size:13px">${esc(r.est)}</td><td style="font-size:13px">${esc([r.from, r.to].filter(Boolean).join(' → ') || '—')}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
       if (lst) return `<tr><td>${esc(r.fam)}</td><td>${esc(r.name)}${ok}</td><td style="font-size:13.5px">${esc(r.rest)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
       if (inv) return `<tr${first ? ' class="head1"' : ''}>${hhCell}<td class="raw">${r.hoz && !first ? `<span title="${esc(r.hoz)}" style="border-bottom:1px dotted currentColor;cursor:help">${esc(r.raw)}</span>` : esc(r.raw)}</td><td>${esc(r.name)}${ok}</td><td>${esc(r.rel)}${r.info ? `<span class="hhn">${esc(r.info)}</span>` : ''}</td><td class="nowrap">${esc(r.age)}${sx ? (r.age ? ' ' : '') + sx : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;

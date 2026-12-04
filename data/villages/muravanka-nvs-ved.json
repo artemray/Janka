@@ -1,0 +1,250 @@
+{
+ "id": "muravanka-nvs-ved",
+ "name": {
+  "ru": "Мурованка",
+  "be": "Мураванка",
+  "en": "Muravanka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Мурованка Мураванка Muravanka Murowanka",
+ "region": {
+  "ru": "Виленский уезд (?)",
+  "be": "Віленскі павет (?)",
+  "en": "Vilna district (?)"
+ },
+ "docs": [
+  {
+   "key": "nvs-ved-1832",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Ведомость умерших и переселившихся крестьян имения Новосады",
+    "be": "Ведамасць памерлых і перасяленых сялян маёнтка Навасады",
+    "en": "Register of deceased and resettled peasants of the Navasady estate"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "1813–1832 · имение Новосады князей Радзивиллов",
+    "be": "1813–1832 · маёнтак Навасады князёў Радзівілаў",
+    "en": "1813–1832 · Navasady estate of the Princes Radziwiłł"
+   },
+   "description": {
+    "ru": "«Adnotacya umarłych i przeprowadzonych» — ведомость крестьян имения Новосады князей Радзивиллов, которые с 1813 по 1832 год умерли, ушли в рекруты, бежали или были переведены в другие деревни имения. Три листа, 21 деревня под Вильней (сейчас Литва): Жемайтели, Жемлы, Андрылишки, Волкогулы, Тумасы, Сковродишки, Колесники, Рутковщизна, Ганцаровщизна, Турчуки, Куле, Мурованка, Бросковщизна, Трибилы, Чапурнишки, Гудзе, Савичуны, Налидишки, Сырвиды, Гульбина, Задорожье. По каждому — номер двора, имя, отчество, фамилия, возраст (вероятно, по ревизии 1811 года) и отметка: когда умер, взят в рекруты, бежал или куда и в какой двор переведён (отметка — как в документе; «Что стало», «Когда», «Куда» — разбор отметки). Индекс составлен с помощью ИИ.",
+    "be": "«Adnotacya umarłych i przeprowadzonych» — ведамасць сялян маёнтка Навасады князёў Радзівілаў, якія з 1813 па 1832 год памерлі, пайшлі ў рэкруты, уцяклі або былі пераведзены ў іншыя вёскі маёнтка. Тры аркушы, 21 вёска каля Вільні (цяпер Літва). Па кожным — нумар двара, імя, імя па бацьку, прозвішча, узрост (верагодна, па рэвізіі 1811 года) і адзнака: калі памёр, узяты ў рэкруты, уцёк або куды і ў які двор пераведзены (адзнака — як у дакуменце; «Што сталася», «Калі», «Куды» — разбор адзнакі). Індэкс складзены з дапамогай ШІ.",
+    "en": "«Adnotacya umarłych i przeprowadzonych» — a register of peasants of the Navasady estate of the Princes Radziwiłł who died, were taken as recruits, fled or were moved to other villages of the estate between 1813 and 1832. Three folios, 21 villages near Vilna (now Lithuania). For each: household number, name, patronymic, surname, age (probably as of the 1811 revision) and a note: when he died, was recruited or fled, or where and to which household he was moved (the note is as in the document; “What happened”, “When”, “Where to” are its breakdown). The index was made with AI."
+   },
+   "csv": {
+    "zhiteli": "data/docs/nvs-ved/zhiteli.csv",
+    "itogi": "data/docs/nvs-ved/itogi.csv",
+    "familii": "data/docs/nvs-ved/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "(шифр не установлен)",
+     "doc": "Ведомость учёта умерших и переселившихся крестьян имения Новосады за 1813–1832 гг. (Радзивиллы — князья), 3 л.",
+     "years": "1813–1832",
+     "leaves": "л. 1–3 об.",
+     "records": "жители 145",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Janka",
+     "sex": "m",
+     "what": {
+      "ru": "ведомость 1813–1832",
+      "be": "ведамасць 1813–1832",
+      "en": "register, 1813–1832"
+     },
+     "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/nvs-ved-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/nvs-ved.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/nvs-ved/zhiteli.csv"
+    }
+   ],
+   "kindWord": {
+    "ru": "ведомость",
+    "be": "ведамасць",
+    "en": "register"
+   },
+   "tab": {
+    "ru": "Ведомость",
+    "be": "Ведамасць",
+    "en": "Register"
+   },
+   "tabShort": {
+    "ru": "ведомость",
+    "be": "ведамасць",
+    "en": "register"
+   },
+   "year": "1813–1832",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Мурованка"
+    ],
+    "main": [
+     "Мурованка"
+    ],
+    "year": "1813–1832"
+   },
+   "findKeys": null,
+   "siblings": [
+    "zamajcieli-nvs-ved",
+    "zemly-nvs-ved",
+    "andryliski-nvs-ved",
+    "vaukahuly-nvs-ved",
+    "tumasy-nvs-ved",
+    "skauradziski-nvs-ved",
+    "kalesniki-nvs-ved",
+    "rutouscyzna-nvs-ved",
+    "hancarouscyzna-nvs-ved",
+    "turcuki-nvs-ved",
+    "kuli-nvs-ved",
+    "muravanka-nvs-ved",
+    "braskouscyzna-nvs-ved",
+    "trybily-nvs-ved",
+    "capurniski-nvs-ved",
+    "hudzi-nvs-ved",
+    "savicuny-nvs-ved",
+    "nalidziski-nvs-ved",
+    "syrvidy-nvs-ved",
+    "hulbina-nvs-ved",
+    "zadarozza-nvs-ved"
+   ],
+   "srcYear": "1813–1832",
+   "leavesWord": "л.",
+   "catCol": "Категория",
+   "placeInfo": null,
+   "tcols": [
+    {
+     "h": {
+      "ru": "Двор",
+      "be": "Двор",
+      "en": "Household"
+     },
+     "f": "Двор"
+    },
+    {
+     "h": {
+      "ru": "Фамилия (как в документе)",
+      "be": "Прозвішча (як у дакуменце)",
+      "en": "Surname (as written)"
+     },
+     "f": "Фамилия (как в документе)"
+    },
+    {
+     "h": {
+      "ru": "Имя и отчество",
+      "be": "Імя і імя па бацьку",
+      "en": "Name and patronymic"
+     },
+     "f": [
+      "Имя",
+      "Отчество"
+     ]
+    },
+    {
+     "h": {
+      "ru": "Родство",
+      "be": "Сваяцтва",
+      "en": "Relation"
+     },
+     "f": "Родство"
+    },
+    {
+     "h": {
+      "ru": "Лет",
+      "be": "Гадоў",
+      "en": "Age"
+     },
+     "f": "Лет"
+    },
+    {
+     "h": {
+      "ru": "Что стало",
+      "be": "Што сталася",
+      "en": "What happened"
+     },
+     "f": "Что стало",
+     "tr": {
+      "умер": {
+       "ru": "умер",
+       "be": "памёр",
+       "en": "died"
+      },
+      "переведён": {
+       "ru": "переведён",
+       "be": "пераведзены",
+       "en": "moved"
+      },
+      "рекрут": {
+       "ru": "рекрут",
+       "be": "рэкрут",
+       "en": "recruit"
+      },
+      "бежал": {
+       "ru": "бежал",
+       "be": "уцёк",
+       "en": "fled"
+      }
+     }
+    },
+    {
+     "h": {
+      "ru": "Когда",
+      "be": "Калі",
+      "en": "When"
+     },
+     "f": "Когда"
+    },
+    {
+     "h": {
+      "ru": "Куда (двор)",
+      "be": "Куды (двор)",
+      "en": "Where to (household)"
+     },
+     "f": [
+      "Куда",
+      "Двор (куда)"
+     ]
+    },
+    {
+     "h": {
+      "ru": "Отметка (как в документе)",
+      "be": "Адзнака (як у дакуменце)",
+      "en": "Note (as written)"
+     },
+     "f": "Отметка (как в документе)"
+    },
+    {
+     "h": {
+      "ru": "Лист",
+      "be": "Аркуш",
+      "en": "Folio"
+     },
+     "f": "Лист"
+    }
+   ]
+  }
+ ]
+}

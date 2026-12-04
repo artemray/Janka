@@ -164,6 +164,7 @@ def vnesti(a):
     json.dump(info, open(jp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     # начисления и назначения проводит сам сервер после выкладки (04.12.2026): data/operacii/<ключ>-<время>.json, каждый файл — один раз
     opf = operacii_fajl(a, info, ops, who)
+    ishodnik(info['key'], [a.file])
     print(f"{info['key']}: {info['rows']} строк ({info['uniq']} уникальных) → {coins} грошей (1 за {rate})")
     if colmap: print(colmap)
     g = info['google']
@@ -175,6 +176,24 @@ def vnesti(a):
 
 # кого не назначать калятаром/дедичем (памятка): Артём (Janka) — и всех при его совместных индексах (с Ольгой); Jan Kabay
 NE_NAZNACHAT = {'M0fc9tsXfKdE1h4x5zlXLitss4X2', '3xiWjUOjSCfhy2D3j0YLjOeH9dJ3'}
+
+
+# исходные файлы — в закрытый репозиторий artemray/janka-originaly (решение автора 04.12.2026): клон рядом с репозиторием сайта
+ORIG = os.environ.get('JANKA_ORIGINALY') or os.path.join(os.path.dirname(R), 'janka-originaly')
+
+
+def ishodnik(key, files):
+    """Копирует файлы как есть в <ORIG>/ГГГГ-ММ/<ключ>__<имя>; выкладываются командой vylozhit (закрытый репозиторий)."""
+    import shutil
+    if not os.path.isdir(os.path.join(ORIG, '.git')):
+        print('!! исходник НЕ сохранён: нет клона artemray/janka-originaly рядом с репозиторием (add_repo + git clone, см. памятку)'); return []
+    d = os.path.join(ORIG, datetime.date.today().strftime('%Y-%m')); os.makedirs(d, exist_ok=True); out = []
+    for f in files:
+        if not os.path.isfile(f): continue
+        if os.path.getsize(f) > 95 * 1024 * 1024: print(f'!! {os.path.basename(f)} больше 95 МБ — в репозиторий не кладётся (сканы не храним)'); continue
+        t = os.path.join(d, f"{key}__{os.path.basename(f)}"); shutil.copy2(f, t); out.append(os.path.relpath(t, ORIG))
+    if out: print('исходник сохранён (выложится с vylozhit): ' + ', '.join(out))
+    return out
 
 
 def operacii_fajl(a, info, ops, who):
@@ -192,6 +211,19 @@ def operacii_fajl(a, info, ops, who):
     f = os.path.join(R, 'data', 'operacii', key + '.json')
     json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return f
+
+
+def vylozhit_ishodniki(msg, tr):
+    """Закрытый репозиторий исходников: всё новое — одним коммитом (кто-то успел раньше — pull --rebase и повтор)."""
+    if not os.path.isdir(os.path.join(ORIG, '.git')): return
+    g = lambda *x, ok=False: subprocess.run(['git', '-C', ORIG] + list(x), capture_output=True, text=True)
+    if not g('status', '--porcelain').stdout.strip(): return
+    g('add', '-A'); g('commit', '-q', '-m', 'Исходники: ' + msg + ('\n\n' + tr if tr else ''))
+    for _ in range(3):
+        if g('-c', 'push.negotiate=true', 'push', '-q', 'origin', 'HEAD:main').returncode == 0:
+            print('исходники выложены: ' + g('log', '--oneline', '-1').stdout.strip()); return
+        g('pull', '-q', '--rebase', 'origin', 'main')
+    print('!! исходники не выложены — повторить vylozhit')
 
 
 def tablica(a):
@@ -252,7 +284,7 @@ def jdump(path, obj):
 
 def vylozhit(a):
     for attempt in range(5):
-        if git('status', '--porcelain').stdout.strip() == '': sys.exit('нечего выкладывать')
+        if git('status', '--porcelain').stdout.strip() == '': vylozhit_ishodniki(a.msg, os.environ.get('JANKA_TRAILER', '')); sys.exit('на сайте нечего выкладывать')
         if git('rev-list', '--count', 'origin/main..HEAD', ok=True).stdout.strip() not in ('', '0'):
             sys.exit('есть свои коммиты, не выложенные на GitHub — vylozhit работает с незакоммиченными изменениями')
         git('stash', 'push', '-u', '-q', '-m', 'vylozhit')
@@ -308,7 +340,7 @@ def vylozhit(a):
         tr = os.environ.get('JANKA_TRAILER', '')
         git('commit', '-q', '-m', a.msg + ('\n\n' + tr if tr else ''))
         if git('push', '-q', ok=True).returncode == 0:
-            print('выложено: ' + git('log', '--oneline', '-1').stdout.strip()); return
+            print('выложено: ' + git('log', '--oneline', '-1').stdout.strip()); vylozhit_ishodniki(a.msg, tr); return
         git('reset', '-q', '--soft', 'HEAD~1'); git('reset', '-q')   # кто-то успел раньше — свои изменения обратно в рабочую копию, повтор
         print(f'GitHub уже ушёл вперёд — повтор {attempt + 2}')
     sys.exit('не удалось выложить за 5 попыток')
@@ -329,10 +361,11 @@ def main():
     v.add_argument('--mesta-ok', action='store_true', help='замечания проверки мест приняты (спросили Артёма)')
     v.add_argument('--bez-naznachenij', dest='naznachat', action='store_false', help='не назначать калятара/дедича (Артём сказал не назначать)')
     t = sp.add_parser('tablica'); t.add_argument('key'); t.add_argument('id')
+    ih = sp.add_parser('ishodnik', help='сохранить файлы как есть в закрытый репозиторий исходников (сырой результат ИИ-индексации и т. п.)'); ih.add_argument('key'); ih.add_argument('files', nargs='+')
     sp.add_parser('vypusk')
     y = sp.add_parser('vylozhit'); y.add_argument('msg', help='описание коммита по-русски')
     a = ap.parse_args()
-    {'vnesti': vnesti, 'tablica': tablica, 'vypusk': vypusk, 'vylozhit': vylozhit}[a.cmd](a)
+    {'vnesti': vnesti, 'tablica': tablica, 'vypusk': vypusk, 'vylozhit': vylozhit, 'ishodnik': lambda a: ishodnik(a.key, a.files)}[a.cmd](a)
 
 
 if __name__ == '__main__':
