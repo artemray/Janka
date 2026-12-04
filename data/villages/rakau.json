@@ -466,6 +466,241 @@
      }
     }
    ]
+  },
+  {
+   "key": "rak-1935-32",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Список избирателей участка № 32 (Раков)",
+    "be": "Спіс выбаршчыкаў участка № 32 (Ракаў)",
+    "en": "Voter list of polling district No. 32 (Rakaŭ)"
+   },
+   "subtitle": {
+    "ru": "Раковская сельская гмина · Воложинский повет",
+    "be": "Ракаўская сельская гміна · Валожынскі павет",
+    "en": "Raków rural commune · Wołożyn county"
+   },
+   "description": {
+    "ru": "Списки избирателей избирательного участка № 32 (Раков) Раковской сельской гмины Воложинского повета, 1935 год (ЗГАМол, ф. 393, оп. 2, д. 32, 19 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт, номер дома и с какого времени живёт там; записи по-польски. 1 302 человек из 22 населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
+    "be": "Спісы выбаршчыкаў выбарчага ўчастка № 32 (Ракаў) Ракаўскай сельскай гміны Валожынскага павета, 1935 год (ЗДАМал, ф. 393, воп. 2, спр. 32, 19 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт, нумар дома і з якога часу жыве там; запісы па-польску. 1 302 чалавек з 22 населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+    "en": "Voter lists of polling district No. 32 (Rakaŭ), Raków rural commune, Wołożyn county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 32, 19 leaves). For each voter: surname and name, year of birth, occupation, locality, house number and since when resident there; entries in Polish. 1,302 people from 22 localities. Indexed by hand; records are given as in the source."
+   },
+   "tab": {
+    "ru": "Список избирателей 1935",
+    "be": "Спіс выбаршчыкаў 1935",
+    "en": "Voter list 1935"
+   },
+   "tabShort": {
+    "ru": "изб.",
+    "be": "выб.",
+    "en": "voters"
+   },
+   "csv": {
+    "zhiteli": "data/docs/rak-1935-32/zhiteli.csv",
+    "itogi": "data/docs/rak-1935-32/itogi.csv",
+    "familii": "data/docs/rak-1935-32/familii.csv"
+   },
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/rak-1935-32-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/rak-1935-32/zhiteli.csv"
+    }
+   ],
+   "year": "1935",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Раков"
+    ],
+    "main": [
+     "Раков"
+    ]
+   },
+   "findKeys": null,
+   "siblings": [
+    "barok-rakau",
+    "buzuny-rakau",
+    "dubasy-rakau",
+    "duskava-rakau",
+    "hryniuki",
+    "hlinisca-rakau",
+    "kuckuny-rakau",
+    "lavonauka-rakau",
+    "monki-rakau",
+    "arlouscyna",
+    "alaskouscyna-rakau",
+    "palacanka-rakau",
+    "puhulanka-rakau",
+    "pamorscyna-rakau",
+    "pierazyry-rakau",
+    "ratyncy-rakau",
+    "rakau",
+    "sidaraucy-rakau",
+    "slabodka",
+    "trypucca-rakau",
+    "vyhanicy-rakau",
+    "zabouscyna-rakau"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null,
+   "finds": [],
+   "sources": [
+    {
+     "code": "ЗГАМол, ф. 393, оп. 2, д. 32",
+     "doc": "Списки избирателей избирательного участка № 32 (Раков) Раковской гмины (1935)",
+     "years": "1935",
+     "leaves": "19 лл.",
+     "records": "избиратели 1302",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1935",
+      "be": "спіс выбаршчыкаў 1935",
+      "en": "voter list of 1935"
+     }
+    }
+   ]
+  },
+  {
+   "key": "rak-1935-34",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Список избирателей участка № 34 (Гиревичи)",
+    "be": "Спіс выбаршчыкаў участка № 34 (Гіравічы)",
+    "en": "Voter list of polling district No. 34 (Hiravičy)"
+   },
+   "subtitle": {
+    "ru": "Раковская сельская гмина · Воложинский повет",
+    "be": "Ракаўская сельская гміна · Валожынскі павет",
+    "en": "Raków rural commune · Wołożyn county"
+   },
+   "description": {
+    "ru": "Списки избирателей избирательного участка № 34 (Гиревичи) Раковской сельской гмины Воложинского повета, 1935 год (ЗГАМол, ф. 393, оп. 2, д. 34, 21 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт, номер дома и с какого времени живёт там; записи по-польски. 1 381 человек из 33 населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
+    "be": "Спісы выбаршчыкаў выбарчага ўчастка № 34 (Гіравічы) Ракаўскай сельскай гміны Валожынскага павета, 1935 год (ЗДАМал, ф. 393, воп. 2, спр. 34, 21 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт, нумар дома і з якога часу жыве там; запісы па-польску. 1 381 чалавек з 33 населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+    "en": "Voter lists of polling district No. 34 (Hiravičy), Raków rural commune, Wołożyn county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 34, 21 leaves). For each voter: surname and name, year of birth, occupation, locality, house number and since when resident there; entries in Polish. 1,381 people from 33 localities. Indexed by hand; records are given as in the source."
+   },
+   "tab": {
+    "ru": "Список избирателей 1935",
+    "be": "Спіс выбаршчыкаў 1935",
+    "en": "Voter list 1935"
+   },
+   "tabShort": {
+    "ru": "изб.",
+    "be": "выб.",
+    "en": "voters"
+   },
+   "csv": {
+    "zhiteli": "data/docs/rak-1935-34/zhiteli.csv",
+    "itogi": "data/docs/rak-1935-34/itogi.csv",
+    "familii": "data/docs/rak-1935-34/familii.csv"
+   },
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/rak-1935-34-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/rak-1935-34/zhiteli.csv"
+    }
+   ],
+   "year": "1935",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Раков"
+    ],
+    "main": [
+     "Раков"
+    ]
+   },
+   "findKeys": null,
+   "siblings": [
+    "adamaryn",
+    "bortniki-rakau",
+    "buhvalouscyna-rakau",
+    "bahdanava-rakau",
+    "budrauscyna-rakau",
+    "carnarucy-rakau",
+    "daminovo-rakau",
+    "haj-pole",
+    "hiravicy",
+    "hiervieli",
+    "hinevicy-rakau",
+    "hermasyski-rakau",
+    "japimachi",
+    "krupscyna-rakau",
+    "kascuki-rakau",
+    "laby-rakau",
+    "macevicy-rakau",
+    "marcajeuscyna-rakau",
+    "novy-dvor-rakau",
+    "aharodniki-rakau",
+    "puhaceuscyna-rakau",
+    "palikszty",
+    "stary-rakau",
+    "sapavaly-rakau",
+    "sasnoucy-rakau",
+    "voukauscyna-rakau",
+    "vaznouscyna-rakau",
+    "vanhlinscyna-rakau",
+    "vasileuscyna-rakau",
+    "zablockauscyna-rakau",
+    "zahajna-rakau",
+    "zalessie-rakau",
+    "rakau"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null,
+   "finds": [],
+   "sources": [
+    {
+     "code": "ЗГАМол, ф. 393, оп. 2, д. 34",
+     "doc": "Списки избирателей избирательного участка № 34 (Гиревичи) Раковской гмины (1935)",
+     "years": "1935",
+     "leaves": "21 лл.",
+     "records": "избиратели 1381",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1935",
+      "be": "спіс выбаршчыкаў 1935",
+      "en": "voter list of 1935"
+     }
+    }
+   ]
   }
  ]
 }

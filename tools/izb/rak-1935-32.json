@@ -1,0 +1,1433 @@
+{
+ "key": "rak-1935-32",
+ "prefix": "RAK35-32",
+ "code": "ЗГАМол 393-2-32",
+ "volost": "rakauskaja",
+ "year": 1935,
+ "region": {
+  "ru": "Раковская гмина, Воложинский повет (1935)",
+  "be": "Ракаўская гміна, Валожынскі павет (1935)",
+  "en": "Raków commune, Wołożyn county (1935)"
+ },
+ "doc": {
+  "title": {
+   "ru": "Список избирателей участка № 32 (Раков)",
+   "be": "Спіс выбаршчыкаў участка № 32 (Ракаў)",
+   "en": "Voter list of polling district No. 32 (Rakaŭ)"
+  },
+  "subtitle": {
+   "ru": "Раковская сельская гмина · Воложинский повет",
+   "be": "Ракаўская сельская гміна · Валожынскі павет",
+   "en": "Raków rural commune · Wołożyn county"
+  },
+  "description": {
+   "ru": "Списки избирателей избирательного участка № 32 (Раков) Раковской сельской гмины Воложинского повета, 1935 год (ЗГАМол, ф. 393, оп. 2, д. 32, 19 листов). По каждому избирателю — фамилия и имя, год рождения, занятие, населённый пункт, номер дома и с какого времени живёт там; записи по-польски. {N} человек из {M} населённых пунктов. Индекс набран вручную; записи даны как в источнике.",
+   "be": "Спісы выбаршчыкаў выбарчага ўчастка № 32 (Ракаў) Ракаўскай сельскай гміны Валожынскага павета, 1935 год (ЗДАМал, ф. 393, воп. 2, спр. 32, 19 аркушаў). Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, населены пункт, нумар дома і з якога часу жыве там; запісы па-польску. {N} чалавек з {M} населеных пунктаў. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+   "en": "Voter lists of polling district No. 32 (Rakaŭ), Raków rural commune, Wołożyn county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 32, 19 leaves). For each voter: surname and name, year of birth, occupation, locality, house number and since when resident there; entries in Polish. {N} people from {M} localities. Indexed by hand; records are given as in the source."
+  },
+  "srcCode": "ЗГАМол, ф. 393, оп. 2, д. 32",
+  "srcDoc": "Списки избирателей избирательного участка № 32 (Раков) Раковской гмины (1935)",
+  "leaves": "19 лл."
+ },
+ "senders": [
+  {
+   "name": "Анатоль Анисько",
+   "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2"
+  }
+ ],
+ "xlsxPlaces": {
+  "*": [
+   "rakau",
+   ""
+  ],
+  "młyn Borek": [
+   "barok-rakau",
+   ""
+  ],
+  "folwark Borek": [
+   "barok-rakau",
+   ""
+  ],
+  "wieś Buzuny": [
+   "buzuny-rakau",
+   ""
+  ],
+  "wieś Dubasze": [
+   "dubasy-rakau",
+   ""
+  ],
+  "folwark Duszków": [
+   "duskava-rakau",
+   ""
+  ],
+  "strażnica KOP Duszków": [
+   "duskava-rakau",
+   ""
+  ],
+  "osada Duszkowo": [
+   "duskava-rakau",
+   ""
+  ],
+  "wieś Duszkowo": [
+   "duskava-rakau",
+   ""
+  ],
+  "folwark Hryniuki": [
+   "hryniuki",
+   ""
+  ],
+  "zaścianek Hliniszcze": [
+   "hlinisca-rakau",
+   ""
+  ],
+  "wieś Kuczkuny": [
+   "kuckuny-rakau",
+   ""
+  ],
+  "folwark Kuczkuny": [
+   "kuckuny-rakau",
+   ""
+  ],
+  "zaścianek Leonówka": [
+   "lavonauka-rakau",
+   ""
+  ],
+  "wieś Mońki": [
+   "monki-rakau",
+   ""
+  ],
+  "wieś Orłowszczyzna": [
+   "arlouscyna",
+   ""
+  ],
+  "wieś Orowszczyzna": [
+   "arlouscyna",
+   ""
+  ],
+  "wieś Oleszkowszczyzna": [
+   "alaskouscyna-rakau",
+   ""
+  ],
+  "młyn Połoczanka": [
+   "palacanka-rakau",
+   ""
+  ],
+  "wieś Połoczanka": [
+   "palacanka-rakau",
+   ""
+  ],
+  "=Puhulanka": [
+   "puhulanka-rakau",
+   ""
+  ],
+  "majątek Pomorszczyzna": [
+   "pamorscyna-rakau",
+   ""
+  ],
+  "majątek Pereżyre": [
+   "pierazyry-rakau",
+   ""
+  ],
+  "wieś Pereżyre": [
+   "pierazyry-rakau",
+   ""
+  ],
+  "wieś Ratynce": [
+   "ratyncy-rakau",
+   ""
+  ],
+  "futor Ratynce": [
+   "ratyncy-rakau",
+   ""
+  ],
+  "majątek Raków": [
+   "rakau",
+   ""
+  ],
+  "wieś Sidorowce": [
+   "sidaraucy-rakau",
+   ""
+  ],
+  "folwark Słobudka": [
+   "slabodka",
+   ""
+  ],
+  "wieś Trzypucie": [
+   "trypucca-rakau",
+   ""
+  ],
+  "osada Wyhonicze": [
+   "vyhanicy-rakau",
+   ""
+  ],
+  "wieś Wyhonicze": [
+   "vyhanicy-rakau",
+   ""
+  ],
+  "wieś Żabowszczyzna": [
+   "zabouscyna-rakau",
+   ""
+  ],
+  "wieś Bokacze": [
+   "bakacy",
+   ""
+  ],
+  "fut. Bućki": [
+   "bucki-rakau",
+   ""
+  ],
+  "wieś Choruże": [
+   "haruzy-rakau",
+   ""
+  ],
+  "wieś Drużycze": [
+   "druzycy-rakau",
+   ""
+  ],
+  "folwark Franciszkowo": [
+   "franciskova-rakau",
+   ""
+  ],
+  "kolonja Grydkowszczyzna": [
+   "hrydkauscyna-rakau",
+   ""
+  ],
+  "folwark Gabrjelówka": [
+   "habryjelouka-rakau",
+   ""
+  ],
+  "wieś Jacowszczyzna": [
+   "jacauscyna-rakau",
+   ""
+  ],
+  "wieś Jacewszczyzna": [
+   "jacauscyna-rakau",
+   ""
+  ],
+  "osada Jacewszczyzna": [
+   "jacauscyna-rakau",
+   ""
+  ],
+  "folwark Jacewszczyzna": [
+   "jacauscyna-rakau",
+   ""
+  ],
+  "wieś Jurżyszki": [
+   "jurzyski-rakau",
+   ""
+  ],
+  "wieś Jurzyszki": [
+   "jurzyski-rakau",
+   ""
+  ],
+  "wieś Kozaki": [
+   "kazaki-rakau",
+   ""
+  ],
+  "wieś Kozki": [
+   "kazki-rakau",
+   ""
+  ],
+  "wieś Kijowiec": [
+   "kijavec-rakau",
+   ""
+  ],
+  "majątek Kijowiec": [
+   "kijavec-rakau",
+   ""
+  ],
+  "plebania Kijowiec": [
+   "kijavec-rakau",
+   ""
+  ],
+  "majątek Krzywicze": [
+   "kryvicy-rakau",
+   ""
+  ],
+  "osada Krzywicze": [
+   "kryvicy-rakau",
+   ""
+  ],
+  "majątek Mała-Krzywicze": [
+   "kryvicy-rakau",
+   ""
+  ],
+  "majątek Wielkie-Krzywicze": [
+   "kryvicy-rakau",
+   ""
+  ],
+  "wieś Krzywicze": [
+   "kryvicy-rakau",
+   ""
+  ],
+  "folwark Kaszewszczyzna": [
+   "kaseuscyna-rakau",
+   ""
+  ],
+  "okolica Laskówka": [
+   "laskouka-rakau",
+   ""
+  ],
+  "majątek Lechacze": [
+   "lehacy-rakau",
+   ""
+  ],
+  "wieś Legiezy": [
+   "lahezy-rakau",
+   ""
+  ],
+  "wieś Łapińce": [
+   "lapincy-rakau",
+   ""
+  ],
+  "osada Michałowo": [
+   "mihalova-rakau",
+   ""
+  ],
+  "folwark Michałowo": [
+   "mihalova-rakau",
+   ""
+  ],
+  "majątek Międzyrzecze": [
+   "mizrecca-rakau",
+   ""
+  ],
+  "wieś Nowosiołki": [
+   "navasiolki-kijaviec",
+   ""
+  ],
+  "wieś Nowiny": [
+   "noviny-rakau",
+   ""
+  ],
+  "zaścianek Ostrowiec": [
+   "astravec-rakau",
+   ""
+  ],
+  "folwark Olszanka": [
+   "alsanka-rakau",
+   ""
+  ],
+  "folwark Osinówka": [
+   "asinauka-rakau",
+   ""
+  ],
+  "wieś Popkowszczyzna": [
+   "papkouscyna-rakau",
+   ""
+  ],
+  "wieś Paszkowszczyzna": [
+   "paskouscyna-rakau",
+   ""
+  ],
+  "wieś Piotrowicze": [
+   "patrovicy-rakau",
+   ""
+  ],
+  "wieś Rusaki": [
+   "rusaki-rakau",
+   ""
+  ],
+  "zaścianek Starzynki": [
+   "starynki-rakau",
+   ""
+  ],
+  "osad. Sołowie": [
+   "salaui-rakau",
+   ""
+  ],
+  "wieś Strażewszczyzna": [
+   "strazeuscyna-rakau",
+   ""
+  ],
+  "wieś Straplowce": [
+   "strapleucy-rakau",
+   ""
+  ],
+  "wieś Zarzecze": [
+   "zarecca-rakau",
+   ""
+  ],
+  " Raków": [
+   "rakau",
+   ""
+  ],
+  " Kijowice": [
+   "kijavec-rakau",
+   ""
+  ],
+  " Horodziejko": [
+   "haradzejka-rakau",
+   ""
+  ],
+  "osada Adamaryn": [
+   "adamaryn",
+   ""
+  ],
+  "wieś Bortniki": [
+   "bortniki-rakau",
+   ""
+  ],
+  "fut. Buchwałowszczyzna": [
+   "buhvalouscyna-rakau",
+   ""
+  ],
+  "wieś Bohdanowo": [
+   "bahdanava-rakau",
+   ""
+  ],
+  "wieś Budrowszczyzna": [
+   "budrauscyna-rakau",
+   ""
+  ],
+  "folwark Czarnoruce": [
+   "carnarucy-rakau",
+   ""
+  ],
+  "osada Dominowo": [
+   "daminovo-rakau",
+   ""
+  ],
+  "wieś Girewicze": [
+   "hiravicy",
+   ""
+  ],
+  "wieś Gierwiele": [
+   "hiervieli",
+   ""
+  ],
+  "wieś Giniewicze": [
+   "hinevicy-rakau",
+   ""
+  ],
+  "folwark Giniewicze": [
+   "hinevicy-rakau",
+   ""
+  ],
+  "wieś Hermaszyzki": [
+   "hermasyski-rakau",
+   ""
+  ],
+  "osada Epimachy": [
+   "japimachi",
+   ""
+  ],
+  "wieś Epimachy": [
+   "japimachi",
+   ""
+  ],
+  "kolonja Krupszczyzna": [
+   "krupscyna-rakau",
+   ""
+  ],
+  "kolonja Krupeszczyzna": [
+   "krupscyna-rakau",
+   ""
+  ],
+  "wieś Kościuki": [
+   "kascuki-rakau",
+   ""
+  ],
+  "folwark Kościuki": [
+   "kascuki-rakau",
+   ""
+  ],
+  "kolonja Łaby": [
+   "laby-rakau",
+   ""
+  ],
+  "wieś Macewicze": [
+   "macevicy-rakau",
+   ""
+  ],
+  "kolonja Marchajewszczyzna": [
+   "marcajeuscyna-rakau",
+   ""
+  ],
+  "folwark Nowy-Dwór": [
+   "novy-dvor-rakau",
+   ""
+  ],
+  "wieś Ogrodniki": [
+   "aharodniki-rakau",
+   ""
+  ],
+  "folwark Puchaczewszczyzna": [
+   "puhaceuscyna-rakau",
+   ""
+  ],
+  "wieś Pelikszty": [
+   "palikszty",
+   ""
+  ],
+  "osada Stary-Raków": [
+   "stary-rakau",
+   ""
+  ],
+  "osada Szapowały": [
+   "sapavaly-rakau",
+   ""
+  ],
+  "straż K.O.P. Szapowały": [
+   "sapavaly-rakau",
+   ""
+  ],
+  "wieś Sosnowce": [
+   "sasnoucy-rakau",
+   ""
+  ],
+  "wieś Sosnowe": [
+   "sasnoucy-rakau",
+   ""
+  ],
+  "osada Sosnowce": [
+   "sasnoucy-rakau",
+   ""
+  ],
+  "wieś Wołkowszczyzna": [
+   "voukauscyna-rakau",
+   ""
+  ],
+  "zaścianek Woznowszczyzna": [
+   "vaznouscyna-rakau",
+   ""
+  ],
+  "wieś Węglińszczyzna": [
+   "vanhlinscyna-rakau",
+   ""
+  ],
+  "kolonja Wasilewszczyzna": [
+   "vasileuscyna-rakau",
+   ""
+  ],
+  "wieś Zabłockowszczyzna": [
+   "zablockauscyna-rakau",
+   ""
+  ],
+  "wieś Zagajno": [
+   "zahajna-rakau",
+   ""
+  ],
+  "straż K.O.P. Polikszty": [
+   "palikszty",
+   ""
+  ],
+  "wieś Chaleckowszczyzna": [
+   "chaleckauscyna",
+   ""
+  ],
+  "folwark Chaleckowszczyzna": [
+   "chaleckauscyna",
+   ""
+  ],
+  "wieś Dubrowa": [
+   "dubrava-rakau",
+   ""
+  ],
+  "strażnica K.O.P. Dubrowa": [
+   "dubrava-rakau",
+   ""
+  ],
+  "osada Dubrowa": [
+   "dubrava-rakau",
+   ""
+  ],
+  "zaścianek Gaj-Pole": [
+   "haj-pole",
+   ""
+  ],
+  "osada Gojżewo": [
+   "hojzava",
+   ""
+  ],
+  "osada Gojewo": [
+   "hojzava",
+   ""
+  ],
+  "kolonja Gojewo": [
+   "hojzava",
+   ""
+  ],
+  "folwark Hudoweczyzna": [
+   "hudauscyna-rakau",
+   ""
+  ],
+  "wieś Duża-Jelonka": [
+   "vialikaja-jalonka",
+   ""
+  ],
+  "wieś Mała-Jelonka": [
+   "malaja-jalonka",
+   ""
+  ],
+  "zaścianek Krynica": [
+   "krynica-rakau",
+   ""
+  ],
+  "fut. Kalinówka": [
+   "kalinauka-rakau",
+   ""
+  ],
+  "folwark Krzeczowce": [
+   "krecaucy",
+   ""
+  ],
+  "kolonja Krzeczowce": [
+   "krecaucy",
+   ""
+  ],
+  "wieś Kajcienie": [
+   "kajcieni",
+   ""
+  ],
+  "folwark Kułakowszczyzna": [
+   "kulakauscyna",
+   ""
+  ],
+  "kolonja Kułakowszczyzna": [
+   "kulakauscyna",
+   ""
+  ],
+  "folwark Kaszyno": [
+   "kasyna",
+   ""
+  ],
+  "kolonja Kaszyno": [
+   "kasyna",
+   ""
+  ],
+  "zaścianek Małyszówka": [
+   "malysouka",
+   ""
+  ],
+  "wieś Puchacze": [
+   "puhacy",
+   ""
+  ],
+  "wieś Poźniaki": [
+   "pazniaki-rakau",
+   ""
+  ],
+  "wieś Stecki": [
+   "sciacki",
+   ""
+  ],
+  "osada Sołomierka": [
+   "salamierka",
+   ""
+  ],
+  "wieś Tatarskie": [
+   "tatarskija",
+   ""
+  ],
+  "folwark Zalesie": [
+   "zalessie-rakau",
+   ""
+  ],
+  "ok. Zalesie": [
+   "zalessie-rakau",
+   ""
+  ],
+  "wieś Zalesie": [
+   "zalessie-rakau",
+   ""
+  ]
+ },
+ "places": [
+  {
+   "id": "adamaryn",
+   "ru": "Адамарин",
+   "be": "Адамарын",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "aharodniki-rakau",
+   "ru": "Огородники",
+   "be": "Агароднікі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "alaskouscyna-rakau",
+   "ru": "Олешковщина",
+   "be": "Алешкаўшчына",
+   "kind": "village",
+   "alt": [
+    "Oleszkowszczyzna"
+   ]
+  },
+  {
+   "id": "alsanka-rakau",
+   "ru": "Ольшанка",
+   "be": "Альшанка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "arlouscyna",
+   "ru": "Орловщина",
+   "be": "Арлоўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "asinauka-rakau",
+   "ru": "Осиновка",
+   "be": "Асінаўка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "astravec-rakau",
+   "ru": "Островец",
+   "be": "Астравец",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "bahdanava-rakau",
+   "ru": "Богданово",
+   "be": "Багданава",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "bakacy",
+   "ru": "Бокачи",
+   "be": "Бакачы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "barok-rakau",
+   "ru": "Борок",
+   "be": "Барок",
+   "kind": "folwark",
+   "alt": [
+    "Borek"
+   ],
+   "osm": "243004972"
+  },
+  {
+   "id": "bortniki-rakau",
+   "ru": "Бортники",
+   "be": "Бортнікі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "bucki-rakau",
+   "ru": "Буцьки",
+   "be": "Буцькі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "budrauscyna-rakau",
+   "ru": "Будровщина",
+   "be": "Будраўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "buhvalouscyna-rakau",
+   "ru": "Бухваловщина",
+   "be": "Бухвалоўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "buzuny-rakau",
+   "ru": "Бузуны",
+   "be": "Бузуны",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "carnarucy-rakau",
+   "ru": "Черноруцы",
+   "be": "Чарнаруцы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "chaleckauscyna",
+   "ru": "Халецковщина",
+   "be": "Халецкаўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "daminovo-rakau",
+   "ru": "Доминово",
+   "be": "Даміново",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "druzycy-rakau",
+   "ru": "Дружичи",
+   "be": "Дружычы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "dubasy-rakau",
+   "ru": "Дубоши",
+   "be": "Дубашы",
+   "kind": "village",
+   "alt": [
+    "Dubasze"
+   ],
+   "osm": "243004933"
+  },
+  {
+   "id": "dubrava-rakau",
+   "ru": "Дуброво",
+   "be": "Дубрава",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "duskava-rakau",
+   "ru": "Душково",
+   "be": "Душкава",
+   "kind": "village",
+   "alt": [
+    "Duszkowo"
+   ],
+   "osm": "243005049"
+  },
+  {
+   "id": "franciskova-rakau",
+   "ru": "Францишково",
+   "be": "Францішкова",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "habryjelouka-rakau",
+   "ru": "Габриелёвка",
+   "be": "Габрыелёўка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "haj-pole",
+   "ru": "Гай-Поле",
+   "be": "Гай-Поле",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "haradzejka-rakau",
+   "ru": "Городейко",
+   "be": "Гарадзейка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "haruzy-rakau",
+   "ru": "Хоружи",
+   "be": "Харужы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "hermasyski-rakau",
+   "ru": "Гермашишки",
+   "be": "Гермашышкі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "hiervieli",
+   "ru": "Гервели",
+   "be": "Гервелі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "hinevicy-rakau",
+   "ru": "Гиневичи",
+   "be": "Гіневічы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "hiravicy",
+   "ru": "Гиревичи",
+   "be": "Гіравічы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "hlinisca-rakau",
+   "ru": "Глинище",
+   "be": "Глінішча",
+   "kind": "zasc",
+   "alt": [
+    "Hliniszcze"
+   ],
+   "osm": "5737794363"
+  },
+  {
+   "id": "hojzava",
+   "ru": "Гойжево",
+   "be": "Гойжава",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "hrydkauscyna-rakau",
+   "ru": "Гридковщина",
+   "be": "Грыдкаўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "hryniuki",
+   "ru": "Гринюки",
+   "be": "Грынюкі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "hudauscyna-rakau",
+   "ru": "Гудовщина",
+   "be": "Гудоўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "jacauscyna-rakau",
+   "ru": "Яцевщина",
+   "be": "Яцаўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "japimachi",
+   "ru": "Епимахи",
+   "be": "Япімахі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "jurzyski-rakau",
+   "ru": "Юржишки",
+   "be": "Юржышкі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "kajcieni",
+   "ru": "Кайцени",
+   "be": "Кайцені",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "kalinauka-rakau",
+   "ru": "Калиновка",
+   "be": "Калінаўка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "kascuki-rakau",
+   "ru": "Костюки",
+   "be": "Касцюкі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "kaseuscyna-rakau",
+   "ru": "Кашевщина",
+   "be": "Кашэўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "kasyna",
+   "ru": "Кашино",
+   "be": "Кашына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "kazaki-rakau",
+   "ru": "Козаки",
+   "be": "Казакі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "kazki-rakau",
+   "ru": "Козки",
+   "be": "Казкі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "kijavec-rakau",
+   "ru": "Киевец",
+   "be": "Кіявец",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "krecaucy",
+   "ru": "Кречевцы",
+   "be": "Крэчаўцы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "krupscyna-rakau",
+   "ru": "Крупщина",
+   "be": "Крупшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "krynica-rakau",
+   "ru": "Крыница",
+   "be": "Крыніца",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "kryvicy-rakau",
+   "ru": "Кривичи",
+   "be": "Крывічы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "kuckuny-rakau",
+   "ru": "Кучкуны",
+   "be": "Кучкуны",
+   "kind": "village",
+   "alt": [
+    "Kuczkuny"
+   ],
+   "osm": "243004953"
+  },
+  {
+   "id": "kulakauscyna",
+   "ru": "Кулаковщина",
+   "be": "Кулакоўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "laby-rakau",
+   "ru": "Лабы",
+   "be": "Лабы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "lahezy-rakau",
+   "ru": "Легезы",
+   "be": "Лягезы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "lapincy-rakau",
+   "ru": "Лапинцы",
+   "be": "Лапінцы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "laskouka-rakau",
+   "ru": "Ласковка",
+   "be": "Ласкоўка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "lavonauka-rakau",
+   "ru": "Леоновка",
+   "be": "Лявонаўка",
+   "kind": "zasc",
+   "alt": [
+    "Leonówka"
+   ],
+   "osm": "995024189"
+  },
+  {
+   "id": "lehacy-rakau",
+   "ru": "Лехачи",
+   "be": "Лехачы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "macevicy-rakau",
+   "ru": "Мацевичи",
+   "be": "Мацэвічы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "malaja-jalonka",
+   "ru": "Елонка Малая",
+   "be": "Малая Ялонка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "malysouka",
+   "ru": "Малышовка",
+   "be": "Малышоўка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "marcajeuscyna-rakau",
+   "ru": "Марчаевщина",
+   "be": "Марчаеўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "mihalova-rakau",
+   "ru": "Михалово",
+   "be": "Міхалова",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "mizrecca-rakau",
+   "ru": "Междуречье",
+   "be": "Міжрэчча",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "monki-rakau",
+   "ru": "Моньки",
+   "be": "Монькі",
+   "kind": "village",
+   "alt": [
+    "Mońki"
+   ],
+   "osm": "994893728"
+  },
+  {
+   "id": "navasiolki-kijaviec",
+   "ru": "Новосёлки",
+   "be": "Навасёлкі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "noviny-rakau",
+   "ru": "Новины",
+   "be": "Новіны",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "novy-dvor-rakau",
+   "ru": "Новый Двор",
+   "be": "Новы Двор",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "palacanka-rakau",
+   "ru": "Полочанка",
+   "be": "Палачанка",
+   "kind": "village",
+   "alt": [
+    "Połoczanka"
+   ],
+   "osm": "243004788"
+  },
+  {
+   "id": "palikszty",
+   "ru": "Пеликшты",
+   "be": "Палікшты",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "pamorscyna-rakau",
+   "ru": "Поморщина",
+   "be": "Паморшчына",
+   "kind": "estate",
+   "alt": [
+    "Pomorszczyzna"
+   ],
+   "osm": "243004947"
+  },
+  {
+   "id": "papkouscyna-rakau",
+   "ru": "Попковщина",
+   "be": "Папкоўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "paskouscyna-rakau",
+   "ru": "Пашковщина",
+   "be": "Пашкоўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "patrovicy-rakau",
+   "ru": "Петровичи",
+   "be": "Пятровічы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "pazniaki-rakau",
+   "ru": "Позняки",
+   "be": "Пазнякі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "pierazyry-rakau",
+   "ru": "Пережиры",
+   "be": "Пережыры",
+   "kind": "village",
+   "alt": [
+    "Pereżyre"
+   ]
+  },
+  {
+   "id": "puhaceuscyna-rakau",
+   "ru": "Пугачевщина",
+   "be": "Пугачэўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "puhacy",
+   "ru": "Пугачи",
+   "be": "Пугачы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "puhulanka-rakau",
+   "ru": "Пугулянка",
+   "be": "Пугулянка",
+   "kind": "village",
+   "alt": [
+    "Puhulanka"
+   ]
+  },
+  {
+   "id": "rakau",
+   "ru": "Раков",
+   "be": "Ракаў",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "ratyncy-rakau",
+   "ru": "Ратынцы",
+   "be": "Ратынцы",
+   "kind": "village",
+   "alt": [
+    "Ratynce"
+   ],
+   "osm": "243005058"
+  },
+  {
+   "id": "rusaki-rakau",
+   "ru": "Русаки",
+   "be": "Русакі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "salamierka",
+   "ru": "Саломерка",
+   "be": "Саламерка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "salaui-rakau",
+   "ru": "Соловьи",
+   "be": "Салаўі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "sapavaly-rakau",
+   "ru": "Шаповалы",
+   "be": "Шапавалы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "sasnoucy-rakau",
+   "ru": "Сосновцы",
+   "be": "Сасноўцы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "sciacki",
+   "ru": "Стецки",
+   "be": "Сцяцкі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "sidaraucy-rakau",
+   "ru": "Сидоровцы",
+   "be": "Сідараўцы",
+   "kind": "village",
+   "alt": [
+    "Sidorowce"
+   ],
+   "osm": "243004950"
+  },
+  {
+   "id": "slabodka",
+   "ru": "Слободка",
+   "be": "Слабодка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "stary-rakau",
+   "ru": "Старый Раков",
+   "be": "Стары Ракаў",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "starynki-rakau",
+   "ru": "Старинки",
+   "be": "Старынкі",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "strapleucy-rakau",
+   "ru": "Страплевцы",
+   "be": "Страплеўцы",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "strazeuscyna-rakau",
+   "ru": "Стражевщина",
+   "be": "Стражэўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "tatarskija",
+   "ru": "Татарские",
+   "be": "Татарскія",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "trypucca-rakau",
+   "ru": "Трипутье",
+   "be": "Трыпуцце",
+   "kind": "village",
+   "alt": [
+    "Trzypucie"
+   ]
+  },
+  {
+   "id": "vanhlinscyna-rakau",
+   "ru": "Венглиньщина",
+   "be": "Вянгліньшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "vasileuscyna-rakau",
+   "ru": "Василевщина",
+   "be": "Васілеўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "vaznouscyna-rakau",
+   "ru": "Возновщина",
+   "be": "Вазноўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "vialikaja-jalonka",
+   "ru": "Елонка Большая",
+   "be": "Вялікая Ялонка",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "voukauscyna-rakau",
+   "ru": "Волковщина",
+   "be": "Воўкаўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "vyhanicy-rakau",
+   "ru": "Выгоничи",
+   "be": "Выганічы",
+   "kind": "village",
+   "alt": [
+    "Wyhonicze"
+   ],
+   "osm": "243004903"
+  },
+  {
+   "id": "zablockauscyna-rakau",
+   "ru": "Заблоцковщина",
+   "be": "Заблоцкаўшчына",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "zabouscyna-rakau",
+   "ru": "Жабовщина",
+   "be": "Жабаўшчына",
+   "kind": "village",
+   "alt": [
+    "Żabowszczyzna"
+   ]
+  },
+  {
+   "id": "zahajna-rakau",
+   "ru": "Загайно",
+   "be": "Загайна",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "zalessie-rakau",
+   "ru": "Залесье",
+   "be": "Залессе",
+   "keepVolost": true,
+   "alt": []
+  },
+  {
+   "id": "zarecca-rakau",
+   "ru": "Заречье",
+   "be": "Зарэчча",
+   "keepVolost": true,
+   "alt": []
+  }
+ ]
+}

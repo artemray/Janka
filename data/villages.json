@@ -12251,6 +12251,16 @@
     "households": 0,
     "m": 12,
     "f": 9
+   },
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 9,
+    "households": 2,
+    "m": 5,
+    "f": 4
    }
   ],
   "page": true,
@@ -19895,6 +19905,16 @@
     "households": 52,
     "m": 71,
     "f": 75
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 137,
+    "households": 51,
+    "m": 68,
+    "f": 69
    }
   ],
   "page": true,
@@ -19957,6 +19977,16 @@
     "households": 64,
     "m": 86,
     "f": 85
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 155,
+    "households": 61,
+    "m": 75,
+    "f": 80
    }
   ],
   "page": true,
@@ -20029,6 +20059,16 @@
     "households": 6,
     "m": null,
     "f": null
+   },
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 1,
+    "m": 2,
+    "f": 2
    }
   ],
   "page": true,
@@ -20065,6 +20105,16 @@
     "households": 2,
     "m": null,
     "f": null
+   },
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 65,
+    "households": 24,
+    "m": 34,
+    "f": 31
    }
   ],
   "page": true,
@@ -26222,6 +26272,16 @@
     "households": 50,
     "m": 68,
     "f": 69
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 121,
+    "households": 47,
+    "m": 62,
+    "f": 59
    }
   ],
   "page": true,
@@ -26243,7 +26303,18 @@
   "lat": 54.010116,
   "lng": 27.049091,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 113,
+    "households": 56,
+    "m": 53,
+    "f": 60
+   }
+  ],
   "page": true,
   "alt": "Бузуны Buzuny",
   "manual": true
@@ -41682,6 +41753,16 @@
     "households": 25,
     "m": 25,
     "f": 35
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 64,
+    "households": 22,
+    "m": 30,
+    "f": 34
    }
   ],
   "page": true,
@@ -41862,6 +41943,16 @@
     "households": 10,
     "m": 8,
     "f": 10
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 1,
+    "m": 1,
+    "f": 1
    }
   ],
   "page": true,
@@ -42637,6 +42728,16 @@
     "households": 32,
     "m": 56,
     "f": 61
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
    }
   ],
   "page": true,
@@ -42682,6 +42783,16 @@
     "households": 18,
     "m": 27,
     "f": 24
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 44,
+    "households": 17,
+    "m": 23,
+    "f": 21
    }
   ],
   "page": true,
@@ -42782,6 +42893,16 @@
     "households": 30,
     "m": 66,
     "f": 65
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 122,
+    "households": 32,
+    "m": 60,
+    "f": 62
    }
   ],
   "page": true,
@@ -53283,6 +53404,16 @@
     "households": 7,
     "m": 16,
     "f": 15
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 29,
+    "households": 5,
+    "m": 16,
+    "f": 13
    }
   ],
   "page": true,
@@ -53317,6 +53448,16 @@
     "n": 5,
     "households": 1,
     "m": 2,
+    "f": 3
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 6,
+    "households": 1,
+    "m": 3,
     "f": 3
    }
   ],
@@ -53353,6 +53494,16 @@
     "households": 30,
     "m": 39,
     "f": 31
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 64,
+    "households": 27,
+    "m": 31,
+    "f": 33
    }
   ],
   "page": true,
@@ -53388,6 +53539,16 @@
     "households": 14,
     "m": 22,
     "f": 24
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 46,
+    "households": 14,
+    "m": 23,
+    "f": 23
    }
   ],
   "page": true,
@@ -53422,6 +53583,16 @@
     "n": 15,
     "households": 3,
     "m": 9,
+    "f": 6
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 12,
+    "households": 2,
+    "m": 6,
     "f": 6
    }
   ],
@@ -53458,6 +53629,16 @@
     "households": 14,
     "m": 21,
     "f": 18
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 27,
+    "households": 10,
+    "m": 16,
+    "f": 11
    }
   ],
   "page": true,
@@ -53487,6 +53668,16 @@
    {
     "key": "rak-1938-33",
     "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 1,
+    "m": 1,
+    "f": 2
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
     "kind": "list",
     "state": "indexed",
     "n": 3,
@@ -53528,6 +53719,16 @@
     "households": 10,
     "m": 38,
     "f": 31
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 64,
+    "households": 10,
+    "m": 36,
+    "f": 28
    }
   ],
   "page": true,
@@ -53563,6 +53764,16 @@
     "households": 49,
     "m": 63,
     "f": 69
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 119,
+    "households": 48,
+    "m": 57,
+    "f": 62
    }
   ],
   "page": true,
@@ -53598,6 +53809,16 @@
     "households": 8,
     "m": 13,
     "f": 14
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 47,
+    "households": 14,
+    "m": 23,
+    "f": 24
    }
   ],
   "page": true,
@@ -53668,6 +53889,16 @@
     "households": 14,
     "m": 32,
     "f": 38
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 64,
+    "households": 17,
+    "m": 30,
+    "f": 34
    }
   ],
   "page": true,
@@ -53703,6 +53934,16 @@
     "households": 1,
     "m": 1,
     "f": 2
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 0,
+    "f": 1
    }
   ],
   "page": true,
@@ -53738,6 +53979,16 @@
     "households": 18,
     "m": 26,
     "f": 27
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 39,
+    "households": 16,
+    "m": 20,
+    "f": 19
    }
   ],
   "page": true,
@@ -53773,6 +54024,16 @@
     "households": 3,
     "m": 2,
     "f": 3
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 12,
+    "households": 4,
+    "m": 6,
+    "f": 6
    }
   ],
   "page": true,
@@ -53808,6 +54069,16 @@
     "households": 19,
     "m": 27,
     "f": 24
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 49,
+    "households": 17,
+    "m": 27,
+    "f": 22
    }
   ],
   "page": true,
@@ -53843,6 +54114,16 @@
     "households": 2,
     "m": 4,
     "f": 2
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 2,
+    "m": 3,
+    "f": 1
    }
   ],
   "page": true,
@@ -53878,6 +54159,16 @@
     "households": 13,
     "m": 18,
     "f": 24
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 40,
+    "households": 10,
+    "m": 19,
+    "f": 21
    }
   ],
   "page": true,
@@ -53913,6 +54204,16 @@
     "households": 2,
     "m": 5,
     "f": 10
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 10,
+    "households": 3,
+    "m": 5,
+    "f": 5
    }
   ],
   "page": true,
@@ -53948,6 +54249,16 @@
     "households": 20,
     "m": 28,
     "f": 27
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 49,
+    "households": 18,
+    "m": 24,
+    "f": 25
    }
   ],
   "page": true,
@@ -53983,6 +54294,16 @@
     "households": 24,
     "m": 37,
     "f": 44
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 73,
+    "households": 25,
+    "m": 33,
+    "f": 40
    }
   ],
   "page": true,
@@ -54018,6 +54339,16 @@
     "households": 3,
     "m": 4,
     "f": 5
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 9,
+    "households": 4,
+    "m": 5,
+    "f": 4
    }
   ],
   "page": true,
@@ -54052,6 +54383,16 @@
     "n": 13,
     "households": 2,
     "m": 7,
+    "f": 6
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 12,
+    "households": 2,
+    "m": 6,
     "f": 6
    }
   ],
@@ -54088,6 +54429,16 @@
     "households": 2,
     "m": 2,
     "f": 4
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 2,
+    "m": 2,
+    "f": 2
    }
   ],
   "page": true,
@@ -54123,6 +54474,16 @@
     "households": 6,
     "m": 9,
     "f": 9
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 20,
+    "households": 6,
+    "m": 10,
+    "f": 10
    }
   ],
   "page": true,
@@ -54157,6 +54518,16 @@
     "n": 10,
     "households": 3,
     "m": 5,
+    "f": 5
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 11,
+    "households": 2,
+    "m": 6,
     "f": 5
    }
   ],
@@ -54193,6 +54564,16 @@
     "households": 24,
     "m": 35,
     "f": 39
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 68,
+    "households": 22,
+    "m": 33,
+    "f": 35
    }
   ],
   "page": true,
@@ -54228,6 +54609,16 @@
     "households": 22,
     "m": 25,
     "f": 29
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 46,
+    "households": 23,
+    "m": 21,
+    "f": 25
    }
   ],
   "page": true,
@@ -54257,6 +54648,16 @@
    {
     "key": "rak-1938-33",
     "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 1,
+    "m": 2,
+    "f": 2
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
     "kind": "list",
     "state": "indexed",
     "n": 4,
@@ -54298,6 +54699,16 @@
     "households": 17,
     "m": 18,
     "f": 19
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 36,
+    "households": 12,
+    "m": 17,
+    "f": 19
    }
   ],
   "page": true,
@@ -54333,6 +54744,16 @@
     "households": 10,
     "m": 10,
     "f": 12
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 21,
+    "households": 9,
+    "m": 10,
+    "f": 11
    }
   ],
   "page": true,
@@ -54367,6 +54788,16 @@
     "n": 59,
     "households": 20,
     "m": 28,
+    "f": 31
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 51,
+    "households": 20,
+    "m": 20,
     "f": 31
    }
   ],
@@ -54403,6 +54834,16 @@
     "households": 11,
     "m": 19,
     "f": 23
+   },
+   {
+    "key": "rak-1935-33",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 42,
+    "households": 11,
+    "m": 18,
+    "f": 24
    }
   ],
   "page": true,
@@ -54468,6 +54909,26 @@
     "households": 62,
     "m": 361,
     "f": 470
+   },
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 16,
+    "households": 1,
+    "m": 6,
+    "f": 10
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 0,
+    "m": 1,
+    "f": 0
    }
   ],
   "page": true,
@@ -54538,6 +54999,16 @@
     "households": 19,
     "m": 24,
     "f": 32
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 51,
+    "households": 18,
+    "m": 22,
+    "f": 29
    }
   ],
   "page": true,
@@ -54573,6 +55044,16 @@
     "households": 3,
     "m": 3,
     "f": 4
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 11,
+    "households": 4,
+    "m": 6,
+    "f": 5
    }
   ],
   "page": true,
@@ -54608,6 +55089,16 @@
     "households": 8,
     "m": 10,
     "f": 11
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 19,
+    "households": 7,
+    "m": 12,
+    "f": 7
    }
   ],
   "page": true,
@@ -54643,6 +55134,16 @@
     "households": 6,
     "m": 5,
     "f": 6
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 14,
+    "households": 6,
+    "m": 6,
+    "f": 8
    }
   ],
   "page": true,
@@ -54676,6 +55177,16 @@
     "state": "indexed",
     "n": 2,
     "households": 1,
+    "m": 1,
+    "f": 1
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 0,
     "m": 1,
     "f": 1
    }
@@ -54713,6 +55224,16 @@
     "households": 6,
     "m": 12,
     "f": 9
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 11,
+    "households": 5,
+    "m": 7,
+    "f": 4
    }
   ],
   "page": true,
@@ -54748,6 +55269,16 @@
     "households": 37,
     "m": 48,
     "f": 60
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 88,
+    "households": 35,
+    "m": 44,
+    "f": 44
    }
   ],
   "page": true,
@@ -54783,6 +55314,16 @@
     "households": 6,
     "m": 12,
     "f": 8
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 17,
+    "households": 6,
+    "m": 11,
+    "f": 6
    }
   ],
   "page": true,
@@ -54818,6 +55359,16 @@
     "households": 18,
     "m": 33,
     "f": 28
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 56,
+    "households": 17,
+    "m": 29,
+    "f": 27
    }
   ],
   "page": true,
@@ -54852,6 +55403,16 @@
     "n": 30,
     "households": 8,
     "m": 16,
+    "f": 14
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 29,
+    "households": 8,
+    "m": 15,
     "f": 14
    }
   ],
@@ -54888,6 +55449,16 @@
     "households": 16,
     "m": 22,
     "f": 23
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 43,
+    "households": 16,
+    "m": 21,
+    "f": 22
    }
   ],
   "page": true,
@@ -54923,6 +55494,16 @@
     "households": 30,
     "m": 38,
     "f": 40
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 72,
+    "households": 29,
+    "m": 34,
+    "f": 38
    }
   ],
   "page": true,
@@ -54958,6 +55539,16 @@
     "households": 7,
     "m": 10,
     "f": 10
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 15,
+    "households": 5,
+    "m": 8,
+    "f": 7
    }
   ],
   "page": true,
@@ -54992,6 +55583,16 @@
     "n": 7,
     "households": 1,
     "m": 4,
+    "f": 3
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 6,
+    "households": 2,
+    "m": 3,
     "f": 3
    }
   ],
@@ -55028,6 +55629,16 @@
     "households": 39,
     "m": 53,
     "f": 59
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 107,
+    "households": 42,
+    "m": 49,
+    "f": 58
    }
   ],
   "page": true,
@@ -55057,6 +55668,16 @@
    {
     "key": "rak-1938-34",
     "year": 1938,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 2,
+    "m": 2,
+    "f": 2
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
     "kind": "list",
     "state": "indexed",
     "n": 4,
@@ -55098,6 +55719,16 @@
     "households": 34,
     "m": 56,
     "f": 52
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 81,
+    "households": 24,
+    "m": 44,
+    "f": 37
    }
   ],
   "page": true,
@@ -55133,6 +55764,16 @@
     "households": 18,
     "m": 25,
     "f": 22
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 24,
+    "households": 7,
+    "m": 10,
+    "f": 14
    }
   ],
   "page": true,
@@ -55168,6 +55809,16 @@
     "households": 21,
     "m": 40,
     "f": 38
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 69,
+    "households": 20,
+    "m": 32,
+    "f": 37
    }
   ],
   "page": true,
@@ -55202,6 +55853,16 @@
     "n": 23,
     "households": 9,
     "m": 9,
+    "f": 14
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 24,
+    "households": 10,
+    "m": 10,
     "f": 14
    }
   ],
@@ -55238,6 +55899,16 @@
     "households": 2,
     "m": 6,
     "f": 3
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 7,
+    "households": 1,
+    "m": 5,
+    "f": 2
    }
   ],
   "page": true,
@@ -55273,6 +55944,16 @@
     "households": 7,
     "m": 8,
     "f": 12
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 18,
+    "households": 8,
+    "m": 8,
+    "f": 10
    }
   ],
   "page": true,
@@ -55308,6 +55989,16 @@
     "households": 5,
     "m": 6,
     "f": 7
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 9,
+    "households": 5,
+    "m": 4,
+    "f": 5
    }
   ],
   "page": true,
@@ -55343,6 +56034,16 @@
     "households": 6,
     "m": 8,
     "f": 7
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 13,
+    "households": 5,
+    "m": 7,
+    "f": 6
    }
   ],
   "page": true,
@@ -55378,6 +56079,16 @@
     "households": 3,
     "m": 4,
     "f": 6
+   },
+   {
+    "key": "rak-1935-34",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 8,
+    "households": 3,
+    "m": 4,
+    "f": 4
    }
   ],
   "page": true,
@@ -55770,6 +56481,601 @@
    "ru": "Ивенецкая гмина, Воложинский повет (1935)",
    "be": "Івянецкая гміна, Валожынскі павет (1935)",
    "en": "Iwieniec commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "barok-rakau",
+  "name": {
+   "ru": "Борок",
+   "be": "Барок",
+   "en": "Barok"
+  },
+  "kind": {
+   "ru": "фольварк",
+   "be": "фальварак",
+   "en": "folwark"
+  },
+  "lat": 54.01196,
+  "lng": 26.98689,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 14,
+    "households": 2,
+    "m": 7,
+    "f": 7
+   }
+  ],
+  "page": true,
+  "alt": "Борок Барок Barok Borek",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "dubasy-rakau",
+  "name": {
+   "ru": "Дубоши",
+   "be": "Дубашы",
+   "en": "Dubašy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.01462,
+  "lng": 27.00637,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 119,
+    "households": 52,
+    "m": 60,
+    "f": 59
+   }
+  ],
+  "page": true,
+  "alt": "Дубоши Дубашы Dubašy Dubasze",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "duskava-rakau",
+  "name": {
+   "ru": "Душково",
+   "be": "Душкава",
+   "en": "Duškava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.92979,
+  "lng": 27.008491,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 230,
+    "households": 68,
+    "m": 117,
+    "f": 113
+   }
+  ],
+  "page": true,
+  "alt": "Душково Душкава Duškava Duszkowo",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "hlinisca-rakau",
+  "name": {
+   "ru": "Глинище",
+   "be": "Глінішча",
+   "en": "Hlinišča"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": 54.0289,
+  "lng": 27.087267,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 1,
+    "m": 2,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Глинище Глінішча Hlinišča Hliniszcze",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "kuckuny-rakau",
+  "name": {
+   "ru": "Кучкуны",
+   "be": "Кучкуны",
+   "en": "Kučkuny"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.997041,
+  "lng": 27.101325,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 68,
+    "households": 21,
+    "m": 35,
+    "f": 33
+   }
+  ],
+  "page": true,
+  "alt": "Кучкуны Kučkuny Kuczkuny",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "lavonauka-rakau",
+  "name": {
+   "ru": "Леоновка",
+   "be": "Лявонаўка",
+   "en": "Lavonaŭka"
+  },
+  "kind": {
+   "ru": "застенок",
+   "be": "засценак",
+   "en": "hamlet"
+  },
+  "lat": 53.983613,
+  "lng": 27.040455,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 7,
+    "households": 3,
+    "m": 4,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Леоновка Лявонаўка Lavonaŭka Leonówka",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "monki-rakau",
+  "name": {
+   "ru": "Моньки",
+   "be": "Монькі",
+   "en": "Mońki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.995092,
+  "lng": 27.08013,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 27,
+    "households": 9,
+    "m": 13,
+    "f": 14
+   }
+  ],
+  "page": true,
+  "alt": "Моньки Монькі Mońki",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "alaskouscyna-rakau",
+  "name": {
+   "ru": "Олешковщина",
+   "be": "Алешкаўшчына",
+   "en": "Aleškaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 7,
+    "households": 3,
+    "m": 5,
+    "f": 2
+   }
+  ],
+  "page": true,
+  "alt": "Олешковщина Алешкаўшчына Aleškaŭščyna Oleszkowszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "palacanka-rakau",
+  "name": {
+   "ru": "Полочанка",
+   "be": "Палачанка",
+   "en": "Pałačanka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.994999,
+  "lng": 26.989028,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 16,
+    "households": 4,
+    "m": 7,
+    "f": 9
+   }
+  ],
+  "page": true,
+  "alt": "Полочанка Палачанка Pałačanka Połoczanka",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "puhulanka-rakau",
+  "name": {
+   "ru": "Пугулянка",
+   "be": "Пугулянка",
+   "en": "Puhulanka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "households": 1,
+    "m": 1,
+    "f": 1
+   }
+  ],
+  "page": true,
+  "alt": "Пугулянка Puhulanka",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "pamorscyna-rakau",
+  "name": {
+   "ru": "Поморщина",
+   "be": "Паморшчына",
+   "en": "Pamorščyna"
+  },
+  "kind": {
+   "ru": "имение",
+   "be": "маёнтак",
+   "en": "estate"
+  },
+  "lat": 53.954472,
+  "lng": 27.051065,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 33,
+    "households": 4,
+    "m": 14,
+    "f": 19
+   }
+  ],
+  "page": true,
+  "alt": "Поморщина Паморшчына Pamorščyna Pomorszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "pierazyry-rakau",
+  "name": {
+   "ru": "Пережиры",
+   "be": "Пережыры",
+   "en": "Pieriežyry"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 167,
+    "households": 57,
+    "m": 81,
+    "f": 86
+   }
+  ],
+  "page": true,
+  "alt": "Пережиры Пережыры Pieriežyry Pereżyre",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "ratyncy-rakau",
+  "name": {
+   "ru": "Ратынцы",
+   "be": "Ратынцы",
+   "en": "Ratyncy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.933966,
+  "lng": 26.964094,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 161,
+    "households": 50,
+    "m": 75,
+    "f": 86
+   }
+  ],
+  "page": true,
+  "alt": "Ратынцы Ratyncy Ratynce",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "sidaraucy-rakau",
+  "name": {
+   "ru": "Сидоровцы",
+   "be": "Сідараўцы",
+   "en": "Sidaraŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.948587,
+  "lng": 26.976495,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 74,
+    "households": 25,
+    "m": 34,
+    "f": 40
+   }
+  ],
+  "page": true,
+  "alt": "Сидоровцы Сідараўцы Sidaraŭcy Sidorowce",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "trypucca-rakau",
+  "name": {
+   "ru": "Трипутье",
+   "be": "Трыпуцце",
+   "en": "Trypuccie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 31,
+    "households": 11,
+    "m": 15,
+    "f": 16
+   }
+  ],
+  "page": true,
+  "alt": "Трипутье Трыпуцце Trypuccie Trzypucie",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "vyhanicy-rakau",
+  "name": {
+   "ru": "Выгоничи",
+   "be": "Выганічы",
+   "en": "Vyhaničy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.95734,
+  "lng": 27.007182,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 128,
+    "households": 37,
+    "m": 69,
+    "f": 59
+   }
+  ],
+  "page": true,
+  "alt": "Выгоничи Выганічы Vyhaničy Wyhonicze",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
+  }
+ },
+ {
+  "id": "zabouscyna-rakau",
+  "name": {
+   "ru": "Жабовщина",
+   "be": "Жабаўшчына",
+   "en": "Žabaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rak-1935-32",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 7,
+    "households": 2,
+    "m": 4,
+    "f": 3
+   }
+  ],
+  "page": true,
+  "alt": "Жабовщина Жабаўшчына Žabaŭščyna Żabowszczyzna",
+  "region": {
+   "ru": "Раковская гмина, Воложинский повет (1935)",
+   "be": "Ракаўская гміна, Валожынскі павет (1935)",
+   "en": "Raków commune, Wołożyn county (1935)"
   }
  }
 ]

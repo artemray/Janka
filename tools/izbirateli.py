@@ -48,7 +48,7 @@ def sex(name, fam):
         return 'Ж' if n.endswith('a') and n not in MALE_A else 'М'
     return 'Ж' if re.search(r'(ska|cka|dzka|owa|ewa|ina|yna|a)$', fam) else 'М'
 
-S = lambda v: '' if v is None else re.sub(r'\.0$', '', str(v)).strip()
+S = lambda v: '' if v is None else re.sub(r'\.0$', '', str(getattr(v, 'text', v))).strip()   # ArrayFormula → её текст («=1935-V6»)
 rows = []   # dict: place, cat, fam, name, otch, born, age, dvor, pol, list, sort
 HEADS = C.get('heads', {})   # заголовок в документе → [id места, категория] или "skip"
 def head_of(t):
