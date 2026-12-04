@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""Сводка ошибок сервера за N дней (04.12.2026): журнал записи, почта, журналы служб.
+Только итоги и обезличенные строки: почты, UID, числа и длинные значения заменяются (журнал задач GitHub публичный).
+  oshibki.py [дней=3]
+"""
+import json, re, subprocess, sys
+from collections import Counter
+
+D = int(sys.argv[1]) if len(sys.argv) > 1 else 3
+LIVE = open('/etc/janka/db.env').read().split('=', 1)[1].strip()
+
+
+def q(sql):
+    r = subprocess.run(['psql', LIVE, '-XAt', '-F', '\t', '-c', sql], capture_output=True, text=True)
+    return r.stdout.strip() if not r.returncode else 'ошибка psql: ' + r.stderr.strip()[:200]
+
+
+def norm(s, n=170):
+    s = str(s or '')
+    s = re.sub(r'[^\s"\'@<>]+@[^\s"\'@<>]+\.[A-Za-z]{2,}', '•@•', s)
+    s = re.sub(r'\b[A-Za-z0-9]{28}\b', '‹uid›', s)
+    s = re.sub(r'eyJ[\w.-]+', '‹токен›', s)
+    s = re.sub(r'"[^"]{25,}"', '"…"', s)
+    s = re.sub(r'\d+', '#', s)
+    return re.sub(r'\s+', ' ', s).strip()[:n]
+
+
+W = f"t > now() - interval '{D} days'"
+print(f'== журнал записи за {D} дн.: запросов по статусам')
+print(q(f"SELECT status, count(*) FROM zapis_zhurnal WHERE {W} GROUP BY 1 ORDER BY 2 DESC"))
+print('== ответы с ошибкой (действие · err · сообщение: сколько)')
+rows = q(f"SELECT action, coalesce(otvet->>'err',''), coalesce(otvet->>'msg', otvet->>'raw', '') FROM zapis_zhurnal WHERE {W} AND (otvet->>'ok') = 'false'")
+c = Counter()
+for ln in rows.splitlines():
+    p = (ln.split('\t') + ['', '', ''])[:3]; c[(p[0], p[1], norm(p[2], 120))] += 1
+for (a, e, m), n in c.most_common(40): print(f'  {n:5} · {a} · {e} · {m}')
+print('== запросы без ответа (prinjat) и ошибки записи в базу — по действиям')
+print(q(f"SELECT status, action, count(*), min(t)::text, max(t)::text FROM zapis_zhurnal WHERE {W} AND status IN ('prinjat','oshibka_zapisi') GROUP BY 1,2 ORDER BY 3 DESC"))
+print('== ошибки скрипта в журнале (error: …), по видам')
+c = Counter()
+for ln in q(f"SELECT action, zhurnal FROM zapis_zhurnal WHERE {W} AND zhurnal ~* '(error|exception|typeerror|referenceerror)'").split('\n'):
+    if not ln.strip(): continue
+    a, _, z = ln.partition('\t')
+    m = re.search(r'(?i)(\w*error\w*[: ].{0,160})', z)
+    c[(a, norm(m.group(1) if m else z[:160]))] += 1
+for (a, m), n in c.most_common(30): print(f'  {n:5} · {a} · {m}')
+print('== медленные запросы (больше 10 с): действие · сколько · худшее, мс')
+print(q(f"SELECT action, count(*), max(ms) FROM zapis_zhurnal WHERE {W} AND ms > 10000 GROUP BY 1 ORDER BY 2 DESC LIMIT 15"))
+print('== время ответа по действиям (сколько · медиана · 95% · худшее, мс)')
+print(q(f"SELECT action, count(*), percentile_disc(0.5) WITHIN GROUP (ORDER BY ms), percentile_disc(0.95) WITHIN GROUP (ORDER BY ms), max(ms) FROM zapis_zhurnal WHERE {W} AND ms IS NOT NULL GROUP BY 1 ORDER BY 2 DESC LIMIT 25"))
+print('== почта: отправлено / с ошибкой / в очереди')
+print(q(f"SELECT count(*) FILTER (WHERE otpravleno IS NOT NULL), count(*) FILTER (WHERE oshibka IS NOT NULL AND otpravleno IS NULL), count(*) FILTER (WHERE otpravleno IS NULL AND oshibka IS NULL) FROM pochta_ochered WHERE {W}"))
+c = Counter(norm(x, 120) for x in q(f"SELECT oshibka FROM pochta_ochered WHERE {W} AND oshibka IS NOT NULL").splitlines() if x.strip())
+for m, n in c.most_common(10): print(f'  {n:5} · {m}')
+for unit in ('janka-zapis', 'janka-api', 'janka-sinhron', 'janka-pochta', 'janka-kopija', 'caddy', 'postgresql@16-main'):
+    r = subprocess.run(['journalctl', '-u', unit, '--since', f'-{D}d', '-p', 'warning', '-o', 'cat', '--no-pager'], capture_output=True, text=True)
+    c = Counter(norm(x) for x in r.stdout.splitlines() if x.strip())
+    st = subprocess.run(['systemctl', 'show', unit, '-p', 'NRestarts,ActiveState', '--value'], capture_output=True, text=True).stdout.split()
+    print(f'== служба {unit} ({" / ".join(st)}): предупреждений и ошибок {sum(c.values())}')
+    for m, n in c.most_common(15): print(f'  {n:5} · {m}')
+    if unit in ('janka-sinhron', 'janka-api', 'janka-zapis'):   # их print/console.error уходит в обычный уровень — ищем слова ошибок
+        r = subprocess.run(['journalctl', '-u', unit, '--since', f'-{D}d', '-o', 'cat', '--no-pager'], capture_output=True, text=True)
+        c = Counter(norm(x) for x in r.stdout.splitlines() if re.search(r'(?i)error|ошибк|traceback|exception|failed|не удал|timeout', x))
+        if c: print(f'  (строки со словами ошибок: {sum(c.values())})')
+        for m, n in c.most_common(15): print(f'  {n:5} · {m}')
