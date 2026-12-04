@@ -1,237 +1,237 @@
 ID,Год,Акт,Населённый пункт,Двор,Как написано,Имя (польск.),Фамилия (в записи),Фамилия двора (рус.),Отношение к главе,Пол,Лист,Кадр,Проверено
-RUD-I-0001,1768,A,Zubrewicki zaścianek,1,Jan Wielki,Jan,Wielki,Вельки(?),глава,М,108об,120421
-RUD-I-0002,1768,A,Zubrewicki zaścianek,2,Jakub Wielki,Jakub,Wielki,Вельки(?),глава,М,108об,120421
-RUD-I-0003,1768,A,Zubrewicki zaścianek,3,Rakoszyck(?) z karczmą,,Rakoszyck(?),Ракошицк(?),глава; при корчме,М,108об,120421
-RUD-I-0004,1768,A,Zubrewicki zaścianek,4,Leon Awe…ski(?),Leon,Awe…ski(?),Аве…ский(?),глава,М,108об,120421
-RUD-I-0005,1768,A,Zubrewicki zaścianek,5,Jerzy Wasilewski,Jerzy,Wasilewski,Василевский,глава,М,108об,120421
-RUD-I-0006,1768,A,Zubrewicki zaścianek,6,Jan Żywien(?),Jan,Żywien,Живень(?),глава,М,108об,120421
-RUD-I-0007,1768,A,Zubrewicki zaścianek,7,Jan Kappa=|rewicz(?),Jan,Kapparewicz(?),Каппаревич(?),глава,М,108об,120421
-RUD-I-0008,1768,A,Zubrewicki zaścianek,8,Stanisław Jankowski,Stanisław,Jankowski,Янковский,глава,М,108об,120421
-RUD-I-0009,1768,A,Zubrewicki zaścianek,9,Piotr Lipien,Piotr,Lipien,Липень,глава,М,108об,120421
-RUD-I-0010,1768,A,Zubrewicki zaścianek,10,Jan Lipien,Jan,Lipien,Липень,глава,М,108об,120421
-RUD-I-0011,1768,A,Zubrewicki zaścianek,11,Jakub Szykier,Jakub,Szykier,Шикер,глава,М,108об,120421
-RUD-I-0012,1768,A,Zubrewicki zaścianek,12,Roman Szykier,Roman,Szykier,Шикер,глава,М,108об,120421
-RUD-I-0013,1768,A,Zubrewicki zaścianek,13,Jacek Awinkowski(?),Jacek,Awinkowski(?),Авинковский(?),глава,М,108об,120421
-RUD-I-0014,1768,A,Zubrewicki zaścianek,14,Jozef Kuczysa(?) / Kurdysa(?),Józef,Kuczysa(?),Кучиса(?),глава,М,108об,120421
-RUD-I-0015,1768,A,Zubrewicki zaścianek,15,Chwedor Nasciańkiewicz(?),Chwedor,Nasciańkiewicz(?),Насцянкевич(?),глава,М,108об,120421
-RUD-I-0016,1768,A,Zubrewicki zaścianek,16,Michał Bilina,Michał,Bilina,Билина,глава,М,108об,120421
-RUD-I-0017,1768,A,Zubrewicki zaścianek,17,Piotr Lipien,Piotr,Lipien,Липень,глава,М,108об,120421
-RUD-I-0018,1768,A,Zubrewicki zaścianek,18,Woyciech Wertyna,Wojciech,Wertyna,Вертына(?),глава,М,108об,120421
-RUD-I-0019,1768,A,Zubrewicki zaścianek,19,Samuel Spilczewski,Samuel,Spilczewski,Спильчевский(?),глава,М,108об,120421
-RUD-I-0020,1768,A,Zubrewicki zaścianek,20,Alexander Matusewicz,Aleksander,Matusewicz,Матусевич,глава,М,108об,120421
-RUD-I-0021,1768,A,Zubrewicki zaścianek,21,Alexander Żywica,Aleksander,Żywica,Живица,глава,М,108об,120421
-RUD-I-0022,1768,A,Zubrewicki zaścianek,22,Tomasz Hołakiewicz,Tomasz,Hołakiewicz,Голакевич(?),глава,М,108об,120421
-RUD-I-0023,1768,A,Zubrewicki zaścianek,23,Jan Adamowicz,Jan,Adamowicz,Адамович,глава,М,108об,120421
-RUD-I-0024,1768,A,Zubrewicki zaścianek,24,Jan Subienka,Jan,Subienka,Субенка(?),глава,М,108об,120421
-RUD-I-0025,1768,A,Zubrewicki zaścianek,25,Jerzy Kawiński(?) / Karwiński(?),Jerzy,Kawiński(?),Кавинский(?),глава,М,108об,120421
-RUD-I-0026,1768,A,Zubrewicki zaścianek,26,Jan Okutowicz,Jan,Okutowicz,Окутович,глава,М,108об,120421
-RUD-I-0027,1768,A,Zubrewicki zaścianek,27,Krzysztow Daszkiewicz,Krzysztof,Daszkiewicz,Дашкевич,глава,М,108об,120421
-RUD-I-0028,1768,A,Zubrewicki zaścianek,28,Theodor Zdanowicz,Teodor,Zdanowicz,Зданович,глава,М,108об,120421
-RUD-I-0029,1768,A,Zubrewicki zaścianek,29,Jakub Matusewicz,Jakub,Matusewicz,Матусевич,глава,М,108об,120421
-RUD-I-0030,1768,A,Zubrewicki zaścianek,30,Jan Dubrowski,Jan,Dubrowski,Дубровский,глава,М,108об,120421
-RUD-I-0031,1768,A,Zubrewicki zaścianek,31,Jan Dubrowski,Jan,Dubrowski,Дубровский,глава,М,108об,120421
-RUD-I-0032,1768,A,Zubrewicki zaścianek,32,Stanisław Josman(?),Stanisław,Josman(?),Иосман(?),глава,М,108об,120421
-RUD-I-0033,1768,A,Zubrewicki zaścianek,33,Jan Buklarewicz,Jan,Buklarewicz,Букларевич(?),глава,М,108об,120421
-RUD-I-0034,1768,A,Zubrewicki zaścianek,34,Bartłomiey Matusewicz,Bartłomiej,Matusewicz,Матусевич,глава,М,108об,120421
-RUD-I-0035,1768,A,Zubrewicki zaścianek,35,Theodor Zankiewicz,Teodor,Zankiewicz,Занкевич(?),глава,М,108об,120421
-RUD-I-0036,1768,A,Zubrewicki zaścianek,36,Kazimierz Lipian,Kazimierz,Lipian,Липень,глава,М,108об,120421
-RUD-I-0037,1768,A,Zubrewicki zaścianek,37,Michał Hołakiewicz,Michał,Hołakiewicz,Голакевич(?),глава,М,108об,120421
-RUD-I-0038,1768,A,Zubrewicki zaścianek,38,Jan Hołakiewicz,Jan,Hołakiewicz,Голакевич(?),глава,М,108об,120421
-RUD-I-0039,1768,A,Zubrewicki zaścianek,39,Stanisław Zmaczyński,Stanisław,Zmaczyński,Змачинский(?),глава,М,108об,120421
-RUD-I-0040,1768,A,Zubrewicki zaścianek,40,Szymon Zmaczyński,Szymon,Zmaczyński,Змачинский(?),глава,М,108об,120421
-RUD-I-0041,1768,A,Zubrewicki zaścianek,41,Jozef Zankiewicz,Józef,Zankiewicz,Занкевич(?),глава,М,108об,120421
-RUD-I-0042,1768,A,Zubrewicki zaścianek,42,Piotr Zankiewicz,Piotr,Zankiewicz,Занкевич(?),глава,М,108об,120421
-RUD-I-0043,1768,A,Zubrewicki zaścianek,43,Kazimierz Jeszkiewicz,Kazimierz,Jeszkiewicz,Ешкевич,глава,М,108об,120421
-RUD-I-0044,1768,A,Zubrewicki zaścianek,44,Szymon Brylewski,Szymon,Brylewski,Брылевский,глава,М,108об,120421
-RUD-I-0045,1768,A,Zubrewicki zaścianek,45,Franciszek Hołakiewicz,Franciszek,Hołakiewicz,Голакевич(?),глава,М,108об,120421
-RUD-I-0046,1768,A,Zubrewicki zaścianek,46,Dominik Prokopowicz,Dominik,Prokopowicz,Прокопович,глава,М,108об,120421
-RUD-I-0047,1768,A,Zubrewicki zaścianek,47,Michałowa Borowikowa wdowa,Michałowa,Borowikowa,Боровик,глава (вдова),Ж,108об,120421
-RUD-I-0048,1768,A,Zubrewicki zaścianek,48,Jan Dawidowski,Jan,Dawidowski,Давидовский,глава,М,108об,120421
-RUD-I-0049,1768,A,Zubrewicki zaścianek,49,Jan Balinka,Jan,Balinka,Балинка,глава,М,108об,120421
-RUD-I-0050,1768,A,Zubrewicki zaścianek,50,Hryhory Balinka,Hryhory,Balinka,Балинка,глава,М,108об,120421
-RUD-I-0051,1768,A,zaścianek Borowies(?),1,Andrzey Szykier,Andrzej,Szykier,Шикер,глава,М,108об,120421
-RUD-I-0052,1768,A,zaścianek Borowies(?),2,Samuel Niekras,Samuel,Niekras,Некрас,глава,М,108об,120421
-RUD-I-0053,1768,A,Hudanowszczyzna Mała,1,Ja[…]ey(?) Lichodziejewski,Ignacy(?),Lichodziejewski,Лиходеевский,глава,М,109,120429
-RUD-I-0054,1768,A,Hudanowszczyzna Mała,2,Stepan Żylanowicz(?),Stepan,Żylanowicz(?),Жиланович(?),глава,М,109,120429
-RUD-I-0055,1768,A,Hudanowszczyzna Mała,3,Ja[…]=|[…]inski(?),,…czyński(?),…чинский(?),глава,М,109,120429
-RUD-I-0056,1768,A,Hudanowszczyzna Wielka,1,J[…](?) Bilina,,Bilina,Билина,глава,М,109,120429
-RUD-I-0057,1768,A,Hudanowszczyzna Wielka,2,Samuel Daszkiewicz,Samuel,Daszkiewicz,Дашкевич,глава,М,109,120429
-RUD-I-0058,1768,A,Hudanowszczyzna Wielka,3,Tomasz Daszkiewicz,Tomasz,Daszkiewicz,Дашкевич,глава,М,109,120429
-RUD-I-0059,1768,A,Hudanowszczyzna Wielka,4,Kazimierz Daszkiewicz,Kazimierz,Daszkiewicz,Дашкевич,глава,М,109,120429
-RUD-I-0060,1768,A,Hudanowszczyzna Wielka,5,Antoni Daszkiewicz,Antoni,Daszkiewicz,Дашкевич,глава,М,109,120429
-RUD-I-0061,1768,A,Hudanowszczyzna Wielka,6,Szymon Daszkiewicz,Szymon,Daszkiewicz,Дашкевич,глава,М,109,120429
-RUD-I-0062,1768,A,Hudanowszczyzna Wielka,7,Michał Daszkiewicz,Michał,Daszkiewicz,Дашкевич,глава,М,109,120429
-RUD-I-0063,1768,A,Hudanowszczyzna Wielka,8,Jozef Rymaszewski,Józef,Rymaszewski,Рымашевский,глава,М,109,120429
-RUD-I-0064,1768,A,Hudanowszczyzna Wielka,9,Adam Daszkiewicz,Adam,Daszkiewicz,Дашкевич,глава,М,109,120429
-RUD-I-0065,1768,A,Hudanowszczyzna Wielka,10,Samuelowa Brylewska(?),Samuelowa,Brylewska(?),Брылевский(?),глава,Ж,109,120429
-RUD-I-0066,1768,A,Buchowszczyzna,1,Jan Łukaszewicz,Jan,Łukaszewicz,Лукашевич,глава,М,109,120429
-RUD-I-0067,1768,A,Buchowszczyzna,2,Marcin Downar,Marcin,Downar,Довнар,глава,М,109,120429
-RUD-I-0068,1768,A,Buchowszczyzna,3,Dominik Bilina,Dominik,Bilina,Билина,глава,М,109,120429
-RUD-I-0069,1768,A,Buchowszczyzna,4,Piotr Bilina,Piotr,Bilina,Билина,глава,М,109,120429
-RUD-I-0070,1768,A,Buchowszczyzna,5,Maciey Bilina,Maciej,Bilina,Билина,глава,М,109,120429
-RUD-I-0071,1768,A,Buchowszczyzna,6,Jan Druszewicz,Jan,Druszewicz,Друшевич(?),глава,М,109,120429
-RUD-I-0072,1768,A,Buchowszczyzna,7,Tomasz Brzyłuski(?),Tomasz,Brzyłuski,Бжилуский(?),глава,М,109,120429
-RUD-I-0073,1768,A,Buchowszczyzna,8,Jan Niedzwiedzki(?),Jan,Niedźwiedzki(?),Недзведский(?),глава,М,109,120429
-RUD-I-0074,1768,A,Buchowszczyzna,9,Ludwik [Nie]dzwiecki(?),Ludwik,Niedźwiecki(?),Недзвецкий(?),глава,М,109,120429
-RUD-I-0075,1768,A,Buchowszczyzna,10,Franciszek Adamowicz,Franciszek,Adamowicz,Адамович,глава,М,109,120429
-RUD-I-0076,1768,A,Buchowszczyzna,11,Jerzy Bilina,Jerzy,Bilina,Билина,глава,М,109,120429
-RUD-I-0077,1768,A,Buchowszczyzna,12,Piotr Brzy[…]ski(?),Piotr,Brzy[…]ski,Бжиский(?),глава,М,109,120429
-RUD-I-0078,1768,A,Buchowszczyzna,13,Dominik Piotrowicz,Dominik,Piotrowicz,Петрович,глава,М,109,120429
-RUD-I-0079,1768,A,Buchowszczyzna,14,Tomasz Piotrowicz,Tomasz,Piotrowicz,Петрович,глава,М,109,120429
-RUD-I-0080,1768,A,Mieżanowka,1,Jan Świdowski(?) / Kwiatkowski(?),Jan,Świdowski(?),Свидовский(?),глава,М,109,120429
-RUD-I-0081,1768,A,Mieżanowka,2,Kazimierzowa(?) Zacywiczowa(?) wdowa,Kazimierzowa(?),Zacywiczowa(?),Зацевич(?),глава (вдова),Ж,109,120429
-RUD-I-0082,1768,A,Mieżanowka,3,Jan Szykier,Jan,Szykier,Шикер,глава,М,109,120429
-RUD-I-0083,1768,A,Mieżanowka,4,Piotr Wasilewski,Piotr,Wasilewski,Василевский,глава,М,109,120429
-RUD-I-0084,1768,A,Mieżanowka,5,Samuel Wasilewski,Samuel,Wasilewski,Василевский,глава,М,109,120429
-RUD-I-0085,1768,A,Mieżanowka,6,Jan Biwitka,Jan,Biwitka,Бивитка(?),глава,М,109,120429
-RUD-I-0086,1768,A,Ostrow,1,Michał Kisiel,Michał,Kisiel,Кисель,глава,М,109,120429
-RUD-I-0087,1768,A,Ostrow,2,Piotr Mierecki,Piotr,Mierecki,Мерецкий,глава,М,109,120429
-RUD-I-0088,1768,A,Ostrow,3,Bartłomiey Mierecki,Bartłomiej,Mierecki,Мерецкий,глава,М,109,120429
-RUD-I-0089,1768,A,Ostrow,4,Ste|fan Mierecki,Stefan,Mierecki,Мерецкий,глава,М,109,120429
-RUD-I-0090,1768,A,Mosciszcze,1,Kazimierz Kołodzinski,Kazimierz,Kołodziński,Колодзинский,глава,М,109,120429
-RUD-I-0091,1768,A,Mosciszcze,2,Krzysztow Szwatkiewicz(?),Krzysztof,Szwatkiewicz(?),Швяткевич(?),глава,М,109,120429
-RUD-I-0092,1768,A,Mosciszcze,3,Hryhory Basarewski,Hryhory,Basarewski,Басаревский(?),глава,М,109,120429
-RUD-I-0093,1768,A,Mosciszcze,4,Stanisław Basarewski,Stanisław,Basarewski,Басаревский(?),глава,М,109,120429
-RUD-I-0094,1768,A,Mosciszcze,5,Kondrat Dziatko,Kondrat,Dziatko,Дятко,глава,М,109,120429
-RUD-I-0095,1768,A,Mosciszcze,6,Kazimierz Szczebłowski,Kazimierz,Szczebłowski,Щебловский(?),глава,М,109,120429
-RUD-I-0096,1768,A,Mosciszcze,7,An|toni Wasilewski,Antoni,Wasilewski,Василевский,глава,М,109,120429
-RUD-I-0097,1768,A,Mosciszcze,8,Andrzey Szczebłowski,Andrzej,Szczebłowski,Щебловский(?),глава,М,109,120429
-RUD-I-0098,1768,A,Mosciszcze,9,Jozef […]zuk(?),Józef,…zuk(?),…зук(?),глава,М,109,120429
-RUD-I-0099,1768,A,Mosciszcze,10,Dominik Obatkowski,Dominik,Obatkowski,Обатковский(?),глава,М,109,120429
-RUD-I-0100,1768,A,Komarowszczyzna,1,Krzysztow Demski,Krzysztof,Demski,Демский(?),глава,М,109,120429
-RUD-I-0101,1768,A,Komarowszczyzna,2,Jan Sudnik,Jan,Sudnik,Судник,глава,М,109,120429
-RUD-I-0102,1768,A,Komarowszczyzna,3,Maciey Kloczko,Maciej,Kloczko,Клочко(?),глава,М,109,120429
-RUD-I-0103,1768,A,Komarowszczyzna,4,Jan Downar,Jan,Downar,Довнар,глава,М,109,120429
-RUD-I-0104,1768,A,Komarowszczyzna,5,Jan Struzen,Jan,Struzen,Струзень(?),глава,М,109,120429
-RUD-I-0105,1768,A,Komarowszczyzna,6,Jan Pawluk(?) Chołiwaniec(?),Jan,Chołiwaniec(?),Холиванец(?),глава,М,109,120429
-RUD-I-0106,1768,A,Komarowszczyzna,7,Theodor Czu=|cew[ski](?),Teodor,Czu[…]cewski,Чу…(?),глава,М,109,120429
-RUD-I-0107,1768,A,Komarowszczyzna,8,Theodor Napałkiewicz(?),Teodor,Napałkiewicz(?),Напалкевич(?),глава,М,109,120429
-RUD-I-0108,1768,A,Komarowszczyzna,9,Adam Szu=|[l/k]ewski(?),Adam,Szu[l/k]ewski,Шу…овский(?),глава,М,109,120429
-RUD-I-0109,1768,A,Komarowszczyzna,10,Kazimierz Buraczewski,Kazimierz,Buraczewski,Бурачевский(?),глава,М,109,120429
-RUD-I-0110,1768,A,Komarowszczyzna,11,Szymon Hryniewicz,Szymon,Hryniewicz,Гриневич,глава,М,109,120429
-RUD-I-0111,1768,A,Komarowszczyzna,12,Antoni Chmielewski,Antoni,Chmielewski,Хмелевский,глава,М,109,120429
-RUD-I-0112,1768,A,Komarowszczyzna,13,Bazyli Buraczewski,Bazyli,Buraczewski,Бурачевский(?),глава,М,109,120429
-RUD-I-0113,1768,A,Komarowszczyzna,14,Jan Buraczewski,Jan,Buraczewski,Бурачевский(?),глава,М,109,120429
-RUD-I-0114,1768,A,Komarowszczyzna,15,Jan Ciszko,Jan,Ciszko,Цишко(?),глава,М,109,120429
-RUD-I-0115,1768,A,[K]siuchol(?),1,Ignacy Raczkowski,Ignacy,Raczkowski,Рачковский(?),глава,М,109,120429
-RUD-I-0116,1768,A,[K]siuchol(?),2,Jan Kali=|czyc,Jan,Kaliczyc,Калицыц(?),глава,М,109,120429
-RUD-I-0117,1768,A,[K]siuchol(?),3,Stefan Wasilewski,Stefan,Wasilewski,Василевский,глава,М,109,120429
-RUD-I-0118,1768,A,[K]siuchol(?),4,Dawid Downar,Dawid,Downar,Довнар,глава,М,109,120429
-RUD-I-0119,1768,A,[K]siuchol(?),5,Marcin Dziowga,Marcin,Dziowga,Дзёвга(?),глава,М,109,120429
-RUD-I-0120,1768,A,Krypowszczyzna,1,Kazimierz Warada,Kazimierz,Warada,Варада,глава,М,109,120429
-RUD-I-0121,1768,A,Krypowszczyzna,2,Michał Klimowicz,Michał,Klimowicz,Климович,глава,М,109,120429
-RUD-I-0122,1768,A,Krypowszczyzna,3,Kazimierz Klimowicz,Kazimierz,Klimowicz,Климович,глава,М,109,120429
-RUD-I-0123,1768,A,Krypowszczyzna,4,Ludwik Wereteński,Ludwik,Wereteński,Веретенский,глава,М,109,120429
-RUD-I-0124,1768,A,Krypowszczyzna,5,Stanisław Rabinowski,Stanisław,Rabinowski,Рабиновский(?),глава,М,109,120429
-RUD-I-0125,1768,A,Krypowszczyzna,6,Jan Szczodrowski,Jan,Szczodrowski,Щодровский(?),глава,М,109,120429
-RUD-I-0126,1768,A,Krypowszczyzna,7,Gabryel Rabinowski,Gabriel,Rabinowski,Рабиновский(?),глава,М,109,120429
-RUD-I-0127,1768,A,Krypowszczyzna,8,Bonifacy Piotrkowski(?),Bonifacy,Piotrkowski(?),Петрковский(?),глава,М,109об,120450
-RUD-I-0128,1768,A,Krypowszczyzna,9,Jozefowa(?) Mońkowa(?),Józefowa(?),Mońkowa(?),Монько(?),глава,Ж,109об,120450
-RUD-I-0129,1768,A,Połoniewicze,1,Stanisław Czarnowski,Stanisław,Czarnowski,Чарновский(?),глава,М,109об,120450
-RUD-I-0130,1768,A,Połoniewicze,2,Jan Downar,Jan,Downar,Довнар,глава,М,109об,120450
-RUD-I-0131,1768,A,Połoniewicze,3,Ludwik Downar,Ludwik,Downar,Довнар,глава,М,109об,120450
-RUD-I-0132,1768,A,Połoniewicze,4,Ludwik Szabania(?),Ludwik,Szabania,Шабуня(?),глава,М,109об,120450
-RUD-I-0133,1768,A,Połoniewicze,5,Mikołay Szabanica(?),Mikołaj,Szabanica(?),Шабаница(?),глава,М,109об,120450
-RUD-I-0134,1768,A,Połoniewicze,6,Szymon Wertyka(?),Szymon,Wertyka,Вертыка(?),глава,М,109об,120450
-RUD-I-0135,1768,A,Połoniewicze,7,Kazimierz Downar,Kazimierz,Downar,Довнар,глава,М,109об,120450
-RUD-I-0136,1768,A,Połoniewicze,8,Franciszek Downar,Franciszek,Downar,Довнар,глава,М,109об,120450
-RUD-I-0137,1768,A,Połoniewicze,9,Marcin Romaszyński(?),Marcin,Romaszyński(?),Ромашинский(?),глава,М,109об,120450
-RUD-I-0138,1768,A,Połoniewicze,10,Michał Birula,Michał,Birula,Бируля,глава,М,109об,120450
-RUD-I-0139,1768,A,Połoniewicze,11,Mikołay Juchnowicz,Mikołaj,Juchnowicz,Юхнович,глава,М,109об,120450
-RUD-I-0140,1768,A,Połoniewicze,12,Antoni Kołodzinski,Antoni,Kołodziński,Колодзинский,глава,М,109об,120450
-RUD-I-0141,1768,A,Połoniewicze,13,Piotr Przyszewicz(?),Piotr,Przyszewicz(?),Пришевич(?),глава,М,109об,120450
-RUD-I-0142,1768,A,Połoniewicze,14,Szymon Oszukiewicz(?),Szymon,Oszukiewicz(?),Ошукевич(?),глава,М,109об,120450
-RUD-I-0143,1768,A,Połoniewicze,15,Bazyli Birula,Bazyli,Birula,Бируля,глава,М,109об,120450
-RUD-I-0144,1768,A,Połoniewicze,16,Hieronim Powstowski(?),Hieronim,Powstowski(?),Повстовский(?),глава,М,109об,120450
-RUD-I-0145,1768,A,Połoniewicze,17,Dominik Dutkowski,Dominik,Dutkowski,Дутковский(?),глава,М,109об,120450
-RUD-I-0146,1768,A,Połoniewicze,18,Maciey Downar,Maciej,Downar,Довнар,глава,М,109об,120450
-RUD-I-0147,1768,A,Połoniewicze,19,Kazimierzowa Kisiewska(?),Kazimierzowa,Kisiewska(?),Кисевский(?),глава,Ж,109об,120450
-RUD-I-0148,1768,A,Połoniewicze,20,Tomasz Kulikowski,Tomasz,Kulikowski,Куликовский,глава,М,109об,120450
-RUD-I-0149,1768,A,Połoniewicze,21,Jerzy Birula,Jerzy,Birula,Бируля,глава,М,109об,120450
-RUD-I-0150,1768,A,Połoniewicze,22,Marcin Matowski(?),Marcin,Matowski(?),Матовский(?),глава,М,109об,120450
-RUD-I-0151,1768,A,Połoniewicze,23,Michał Jakowicz,Michał,Jakowicz,Якович(?),глава,М,109об,120450
-RUD-I-0152,1768,A,Połoniewicze,24,Dawid Kalkiewicz(?),Dawid,Kalkiewicz(?),Калкевич(?),глава,М,109об,120450
-RUD-I-0153,1768,A,Połoniewicze,25,Kondrat Poźniak,Kondrat,Poźniak,Позняк,глава,М,109об,120450
-RUD-I-0154,1768,A,Połoniewicze,26,Jozef Kulikowski,Józef,Kulikowski,Куликовский,глава,М,109об,120450
-RUD-I-0155,1768,A,Połoniewicze,27,Michał Struniewski,Michał,Struniewski,Струневский,глава,М,109об,120450
-RUD-I-0156,1768,A,Połoniewicze,28,Jan Bazanowski(?),Jan,Bazanowski(?),Базановский(?),глава,М,109об,120450
-RUD-I-0157,1768,A,Połoniewicze,29,Jan Downar,Jan,Downar,Довнар,глава,М,109об,120450
-RUD-I-0158,1768,A,Wonidowszczyzna,1,Jakub Juchnowicz,Jakub,Juchnowicz,Юхнович,глава,М,109об,120450
-RUD-I-0159,1768,A,Wonidowszczyzna,2,Jan Tatarzycki,Jan,Tatarzycki,Татарицкий(?),глава,М,109об,120450
-RUD-I-0160,1768,A,Wonidowszczyzna,3,Jan Dziadko,Jan,Dziadko,Дядько(?),глава,М,109об,120450
-RUD-I-0161,1768,A,Wonidowszczyzna,4,Franciszek Dziadko,Franciszek,Dziadko,Дядько(?),глава,М,109об,120450
-RUD-I-0162,1768,A,Wonidowszczyzna,5,Jan Dziatko,Jan,Dziatko,Дятко,глава,М,109об,120450
-RUD-I-0163,1768,A,Wonidowszczyzna,6,Roman Dziadko,Roman,Dziadko,Дядько(?),глава,М,109об,120450
-RUD-I-0164,1768,A,wieś Rudzice,1,Andrzey Hwozd,Andrzej,Hwozd,Гвоздь,глава,М,109об,120450
-RUD-I-0165,1768,A,wieś Rudzice,2,Jasko(?) Haydnik(?) woyt,Jasko(?),Haydnik(?),Гайдник(?),глава,М,109об,120450
-RUD-I-0166,1768,A,wieś Rudzice,3,Hryszko Buchowicz(?),Hryszko,Buchowicz(?),Бухович(?),глава,М,109об,120450
-RUD-I-0167,1768,A,wieś Rudzice,4,Jozef Kawol(?),Józef,Kawol(?),Каволь(?),глава,М,109об,120450
-RUD-I-0168,1768,A,wieś Rudzice,5,Roman Wałachanowicz,Roman,Wałachanowicz,Валаханович,глава,М,109об,120450
-RUD-I-0169,1768,A,wieś Rudzice,6,Danilo Bondar,Danilo,Bondar,Бондарь(?)/Бондак(?),глава,М,109об,120450
-RUD-I-0170,1768,A,wieś Rudzice,7,Hryszko Wałachan[owicz],Hryszko,Wałachanowicz,Валаханович,глава,М,109об,120450
-RUD-I-0171,1768,A,wieś Rudzice,8,Jesko Dosienia,Jesko,Dosienia,Досень,глава,М,109об,120450
-RUD-I-0172,1768,A,wieś Rudzice,9,Utas(?) Bubicha,Utas(?),Bubicha,Бубиха,глава,М,109об,120450
-RUD-I-0173,1768,A,wieś Rudzice,10,Jesko Woyciech,Jesko,Woyciech,Войцех(?),глава,М,109об,120450
-RUD-I-0174,1768,A,wieś Rudzice,11,Jesko Korsan,Jesko,Korsan,Корсан(?),глава,М,109об,120450
-RUD-I-0175,1768,A,wieś Rudzice,12,Wasil Wałachanowicz,Wasil,Wałachanowicz,Валаханович,глава,М,109об,120450
-RUD-I-0176,1768,A,wieś Rudzice,13,Jewoś Sobol,Jewoś(?),Sobol,Соболь(?),глава,М,109об,120450
-RUD-I-0177,1768,A,wieś Rudzice,14,Siemion Rybak,Siemion,Rybak,Рыбак(?),глава,М,109об,120450
-RUD-I-0178,1768,A,wieś Rudzice,15,Szczepan Łowkiet,Szczepan,Łowkiet,Ловкет,глава,М,109об,120450
-RUD-I-0179,1768,A,wieś Rudzice,16,Chwedor Wałachanowicz,Chwedor,Wałachanowicz,Валаханович,глава,М,109об,120450
-RUD-I-0180,1768,A,wieś Rudzice,17,Antoni Stelmach,Antoni,Stelmach,Стельмах,глава,М,109об,120450
-RUD-I-0181,1768,A,wieś Rudzice,18,Wasil Bubicha,Wasil,Bubicha,Бубиха,глава,М,109об,120450
-RUD-I-0182,1768,A,wieś Rudzice,19,Maciey Wałachanowicz,Maciej,Wałachanowicz,Валаханович,глава,М,109об,120450
-RUD-I-0183,1768,A,wieś Rudzice,20,Leon Bandak,Leon,Bandak,Бондак(?),глава,М,109об,120450
-RUD-I-0184,1768,A,wieś Rudzice,21,Marcin Leszewicz,Marcin,Leszewicz,Лешевич,глава,М,109об,120450
-RUD-I-0185,1768,A,wieś Rudzice,22,Wałachanowiczowa wdowa,,Wałachanowiczowa,Валаханович,глава (вдова),Ж,109об,120450
-RUD-I-0186,1768,A,wieś Rudzice,23,Pawluk Wałachanowicz,Pawluk(?),Wałachanowicz,Валаханович,глава,М,109об,120450
-RUD-I-0187,1768,A,wieś Rudzice,24,Siemien Leszewicz,Siemion,Leszewicz,Лешевич,глава,М,109об,120450
-RUD-I-0188,1768,A,wieś Rudzice,25,Tomasz Wałachanowicz,Tomasz,Wałachanowicz,Валаханович,глава,М,109об,120450
-RUD-I-0189,1768,A,wieś Rudzice,26,Jurko Bilskay(?),Jurko,Bilskay(?),Бельский(?)/Белоскурка(?),глава,М,109об,120450
-RUD-I-0190,1768,A,wieś Rudzice,27,Wasil Łowkiet,Wasil,Łowkiet,Ловкет,глава,М,109об,120450
-RUD-I-0191,1768,A,wieś Rudzice,28,Siemion Drek,Siemion,Drek,Дрек(?),глава,М,109об,120450
-RUD-I-0192,1768,A,wieś Rudzice,29,Jasko Bu-|chalewicz(?),Jasko,Buchalewicz,Бухалевич(?),глава,М,109об,120450
-RUD-I-0193,1768,A,wieś Rudzice,30,Jakow Juchowicz,Jakow,Juchowicz,Юхович,глава,М,109об,120450
-RUD-I-0194,1768,A,wieś Rudzice,31,Andrzey Juchowicz,Andrzej,Juchowicz,Юхович,глава,М,109об,120450
-RUD-I-0195,1768,A,wieś Rudzice,32,Dominik Łowkiet,Dominik,Łowkiet,Ловкет,глава,М,109об,120450
-RUD-I-0196,1768,A,wieś Rudzice,33,Siemion Bystrymowicz,Siemion,Bystrymowicz,Бустрымович,глава,М,109об,120450
-RUD-I-0197,1768,A,wieś Rudzice,34,Łukasz Meleszko,Łukasz,Meleszko,Мелешко,глава,М,109об,120450
-RUD-I-0198,1768,A,wieś Rudzice,35,Michał Nosko,Michał,Nosko,Носко,глава,М,109об,120450
-RUD-I-0199,1768,A,wieś Rudzice,36,Szczepan Bystrymowicz,Szczepan,Bystrymowicz,Бустрымович,глава,М,109об,120450
-RUD-I-0200,1768,A,wieś Rudzice,37,Szczepan Wołodźko,Szczepan,Wołodźko,Володько,глава,М,109об,120450
-RUD-I-0201,1768,A,wieś Rudzice,38,Filip Hołaciońko,Filip,Hołaciońko,Галачёнок(?),глава,М,110,120459
-RUD-I-0202,1768,A,wieś Rudzice,39,Jozef Wołodźko,Józef,Wołodźko,Володько,глава,М,110,120459
-RUD-I-0203,1768,A,wieś Rudzice,40,Ści-|pan Hancias(?),Ścipan,Hancias,Ганцяс(?),глава,М,110,120459
-RUD-I-0204,1768,A,wieś Rudzice,41,Lukian Wołodźko,Łukian,Wołodźko,Володько,глава,М,110,120459
-RUD-I-0205,1768,A,wieś Rudzice,42,Michał Łew-|kiet(?),Michał,Łewkiet,Ловкет,глава,М,110,120459
-RUD-I-0206,1768,A,wieś Rudzice,43,Ściepan Hałaciońko,Szczepan,Hałaciońko,Галачёнок(?),глава,М,110,120459
-RUD-I-0207,1768,A,wieś Rudzice,44,Szczepan Wałachanowicz,Szczepan,Wałachanowicz,Валаханович,глава,М,110,120459
-RUD-I-0208,1768,A,wieś Rudzice,45,Maciey Dosienia,Maciej,Dosienia,Досень,глава,М,110,120459
-RUD-I-0209,1768,A,wieś Rudzice,46,Chwedor Noska,Chwedor,Noska,Носко,глава,М,110,120459
-RUD-I-0210,1768,A,wieś Rudzice,47,Jesko Młynarz,Jesko,Młynarz,Млынарь,глава; мельник,М,110,120459
-RUD-I-0211,1768,A,wieś Rudzice,48,Szczepan Sulesko,Szczepan,Sulesko,Сулешко,глава,М,110,120459
-RUD-I-0212,1768,A,wieś Rudzice,49,Siemion Buryszowicz(?),Siemion,Buryszowicz(?),Бурышович(?),глава,М,110,120459
-RUD-I-0213,1768,A,wieś Wołtka,1,Jan Konowiłciun(?),Jan,Konowiłciun(?),Коновильцюн(?),глава,М,110,120459
-RUD-I-0214,1768,A,wieś Wołtka,2,Jwan Puchaczewicz,Iwan,Puchaczewicz,Пухачевич(?),глава,М,110,120459
-RUD-I-0215,1768,A,wieś Wołtka,3,Hawryła Bo-|rodzic(?),Hawryła,Borodzic,Бородич,глава,М,110,120459
-RUD-I-0216,1768,A,wieś Wołtka,4,Ściepan Caryk,Szczepan,Caryk,Царик(?),глава,М,110,120459
-RUD-I-0217,1768,A,wieś Wołtka,5,Maciey Hambro-|żyk,Maciej,Hambrożyk,Амброжик,глава,М,110,120459
-RUD-I-0218,1768,A,wieś Wołtka,6,Michałko Zuchowicz,Michałko,Zuchowicz,Зухович(?),глава,М,110,120459
-RUD-I-0219,1768,A,wieś Wołtka,7,Aleksiey Poźniak,Aleksiej,Poźniak,Позняк,глава,М,110,120459
-RUD-I-0220,1768,A,wieś Wołtka,8,Sylwester Ambrożyk,Sylwester,Ambrożyk,Амброжик,глава,М,110,120459
-RUD-I-0221,1768,A,wieś Wołtka,9,Filip Dosienia,Filip,Dosienia,Досень,глава,М,110,120459
-RUD-I-0222,1768,A,wieś Liwia,1,Pietruk Mieleszko,Pietruk,Mieleszko,Мелешко,глава,М,110,120459
-RUD-I-0223,1768,A,wieś Liwia,2,Maciey Poźniak,Maciej,Poźniak,Позняк,глава,М,110,120459
-RUD-I-0224,1768,A,wieś Liwia,3,Spirydy(?),,,,глава,М,110,120459
-RUD-I-0225,1768,A,wieś Liwia,4,Zachary Hrykosowicz(?),Zachary,Hrykosowicz(?),Грикосович(?),глава,М,110,120459
-RUD-I-0226,1768,A,wieś Liwia,5,Hryszko Suchak,Hryszko,Suchak,Сухак,глава,М,110,120459
-RUD-I-0227,1768,A,wieś Liwia,6,Maciey Korsan,Maciej,Korsan,Корсан(?),глава,М,110,120459
-RUD-I-0228,1768,A,wieś Liwia,7,Apanas Suchak,Apanas,Suchak,Сухак,глава,М,110,120459
-RUD-I-0229,1768,A,wieś Liwia,8,Siemion Poźniak,Siemion,Poźniak,Позняк,глава,М,110,120459
-RUD-I-0230,1768,A,wieś Liwia,9,Michalicha wdowa,Michalicha,,,глава (вдова),Ж,110,120459
-RUD-I-0231,1768,A,wieś Liwia,10,Maximowa wdowa,Maksymowa,,,глава (вдова),Ж,110,120459
-RUD-I-0232,1768,A,wieś Liwia,11,Anton[i]-|Mazanik,Antoni(?),Mazanik,Мазаник,глава,М,110,120459
-RUD-I-0233,1768,A,wieś Liwia,12,z Borowey wsi Bendnarz(?),,Bendnarz,Беднарь (бондарь),глава,М,110,120459
+RUD-I-0001,1768,A,Zubrewicki zaścianek,1,Jan Wielki,Jan,Wielki,Вельки(?),глава,М,168об,120421
+RUD-I-0002,1768,A,Zubrewicki zaścianek,2,Jakub Wielki,Jakub,Wielki,Вельки(?),глава,М,168об,120421
+RUD-I-0003,1768,A,Zubrewicki zaścianek,3,Rakoszyck(?) z karczmą,,Rakoszyck(?),Ракошицк(?),глава; при корчме,М,168об,120421
+RUD-I-0004,1768,A,Zubrewicki zaścianek,4,Leon Awe…ski(?),Leon,Awe…ski(?),Аве…ский(?),глава,М,168об,120421
+RUD-I-0005,1768,A,Zubrewicki zaścianek,5,Jerzy Wasilewski,Jerzy,Wasilewski,Василевский,глава,М,168об,120421
+RUD-I-0006,1768,A,Zubrewicki zaścianek,6,Jan Żywien(?),Jan,Żywien,Живень(?),глава,М,168об,120421
+RUD-I-0007,1768,A,Zubrewicki zaścianek,7,Jan Kappa=|rewicz(?),Jan,Kapparewicz(?),Каппаревич(?),глава,М,168об,120421
+RUD-I-0008,1768,A,Zubrewicki zaścianek,8,Stanisław Jankowski,Stanisław,Jankowski,Янковский,глава,М,168об,120421
+RUD-I-0009,1768,A,Zubrewicki zaścianek,9,Piotr Lipien,Piotr,Lipien,Липень,глава,М,168об,120421
+RUD-I-0010,1768,A,Zubrewicki zaścianek,10,Jan Lipien,Jan,Lipien,Липень,глава,М,168об,120421
+RUD-I-0011,1768,A,Zubrewicki zaścianek,11,Jakub Szykier,Jakub,Szykier,Шикер,глава,М,168об,120421
+RUD-I-0012,1768,A,Zubrewicki zaścianek,12,Roman Szykier,Roman,Szykier,Шикер,глава,М,168об,120421
+RUD-I-0013,1768,A,Zubrewicki zaścianek,13,Jacek Awinkowski(?),Jacek,Awinkowski(?),Авинковский(?),глава,М,168об,120421
+RUD-I-0014,1768,A,Zubrewicki zaścianek,14,Jozef Kuczysa(?) / Kurdysa(?),Józef,Kuczysa(?),Кучиса(?),глава,М,168об,120421
+RUD-I-0015,1768,A,Zubrewicki zaścianek,15,Chwedor Nasciańkiewicz(?),Chwedor,Nasciańkiewicz(?),Насцянкевич(?),глава,М,168об,120421
+RUD-I-0016,1768,A,Zubrewicki zaścianek,16,Michał Bilina,Michał,Bilina,Билина,глава,М,168об,120421
+RUD-I-0017,1768,A,Zubrewicki zaścianek,17,Piotr Lipien,Piotr,Lipien,Липень,глава,М,168об,120421
+RUD-I-0018,1768,A,Zubrewicki zaścianek,18,Woyciech Wertyna,Wojciech,Wertyna,Вертына(?),глава,М,168об,120421
+RUD-I-0019,1768,A,Zubrewicki zaścianek,19,Samuel Spilczewski,Samuel,Spilczewski,Спильчевский(?),глава,М,168об,120421
+RUD-I-0020,1768,A,Zubrewicki zaścianek,20,Alexander Matusewicz,Aleksander,Matusewicz,Матусевич,глава,М,168об,120421
+RUD-I-0021,1768,A,Zubrewicki zaścianek,21,Alexander Żywica,Aleksander,Żywica,Живица,глава,М,168об,120421
+RUD-I-0022,1768,A,Zubrewicki zaścianek,22,Tomasz Hołakiewicz,Tomasz,Hołakiewicz,Голакевич(?),глава,М,168об,120421
+RUD-I-0023,1768,A,Zubrewicki zaścianek,23,Jan Adamowicz,Jan,Adamowicz,Адамович,глава,М,168об,120421
+RUD-I-0024,1768,A,Zubrewicki zaścianek,24,Jan Subienka,Jan,Subienka,Субенка(?),глава,М,168об,120421
+RUD-I-0025,1768,A,Zubrewicki zaścianek,25,Jerzy Kawiński(?) / Karwiński(?),Jerzy,Kawiński(?),Кавинский(?),глава,М,168об,120421
+RUD-I-0026,1768,A,Zubrewicki zaścianek,26,Jan Okutowicz,Jan,Okutowicz,Окутович,глава,М,168об,120421
+RUD-I-0027,1768,A,Zubrewicki zaścianek,27,Krzysztow Daszkiewicz,Krzysztof,Daszkiewicz,Дашкевич,глава,М,168об,120421
+RUD-I-0028,1768,A,Zubrewicki zaścianek,28,Theodor Zdanowicz,Teodor,Zdanowicz,Зданович,глава,М,168об,120421
+RUD-I-0029,1768,A,Zubrewicki zaścianek,29,Jakub Matusewicz,Jakub,Matusewicz,Матусевич,глава,М,168об,120421
+RUD-I-0030,1768,A,Zubrewicki zaścianek,30,Jan Dubrowski,Jan,Dubrowski,Дубровский,глава,М,168об,120421
+RUD-I-0031,1768,A,Zubrewicki zaścianek,31,Jan Dubrowski,Jan,Dubrowski,Дубровский,глава,М,168об,120421
+RUD-I-0032,1768,A,Zubrewicki zaścianek,32,Stanisław Josman(?),Stanisław,Josman(?),Иосман(?),глава,М,168об,120421
+RUD-I-0033,1768,A,Zubrewicki zaścianek,33,Jan Buklarewicz,Jan,Buklarewicz,Букларевич(?),глава,М,168об,120421
+RUD-I-0034,1768,A,Zubrewicki zaścianek,34,Bartłomiey Matusewicz,Bartłomiej,Matusewicz,Матусевич,глава,М,168об,120421
+RUD-I-0035,1768,A,Zubrewicki zaścianek,35,Theodor Zankiewicz,Teodor,Zankiewicz,Занкевич(?),глава,М,168об,120421
+RUD-I-0036,1768,A,Zubrewicki zaścianek,36,Kazimierz Lipian,Kazimierz,Lipian,Липень,глава,М,168об,120421
+RUD-I-0037,1768,A,Zubrewicki zaścianek,37,Michał Hołakiewicz,Michał,Hołakiewicz,Голакевич(?),глава,М,168об,120421
+RUD-I-0038,1768,A,Zubrewicki zaścianek,38,Jan Hołakiewicz,Jan,Hołakiewicz,Голакевич(?),глава,М,168об,120421
+RUD-I-0039,1768,A,Zubrewicki zaścianek,39,Stanisław Zmaczyński,Stanisław,Zmaczyński,Змачинский(?),глава,М,168об,120421
+RUD-I-0040,1768,A,Zubrewicki zaścianek,40,Szymon Zmaczyński,Szymon,Zmaczyński,Змачинский(?),глава,М,168об,120421
+RUD-I-0041,1768,A,Zubrewicki zaścianek,41,Jozef Zankiewicz,Józef,Zankiewicz,Занкевич(?),глава,М,168об,120421
+RUD-I-0042,1768,A,Zubrewicki zaścianek,42,Piotr Zankiewicz,Piotr,Zankiewicz,Занкевич(?),глава,М,168об,120421
+RUD-I-0043,1768,A,Zubrewicki zaścianek,43,Kazimierz Jeszkiewicz,Kazimierz,Jeszkiewicz,Ешкевич,глава,М,168об,120421
+RUD-I-0044,1768,A,Zubrewicki zaścianek,44,Szymon Brylewski,Szymon,Brylewski,Брылевский,глава,М,168об,120421
+RUD-I-0045,1768,A,Zubrewicki zaścianek,45,Franciszek Hołakiewicz,Franciszek,Hołakiewicz,Голакевич(?),глава,М,168об,120421
+RUD-I-0046,1768,A,Zubrewicki zaścianek,46,Dominik Prokopowicz,Dominik,Prokopowicz,Прокопович,глава,М,168об,120421
+RUD-I-0047,1768,A,Zubrewicki zaścianek,47,Michałowa Borowikowa wdowa,Michałowa,Borowikowa,Боровик,глава (вдова),Ж,168об,120421
+RUD-I-0048,1768,A,Zubrewicki zaścianek,48,Jan Dawidowski,Jan,Dawidowski,Давидовский,глава,М,168об,120421
+RUD-I-0049,1768,A,Zubrewicki zaścianek,49,Jan Balinka,Jan,Balinka,Балинка,глава,М,168об,120421
+RUD-I-0050,1768,A,Zubrewicki zaścianek,50,Hryhory Balinka,Hryhory,Balinka,Балинка,глава,М,168об,120421
+RUD-I-0051,1768,A,zaścianek Borowies(?),1,Andrzey Szykier,Andrzej,Szykier,Шикер,глава,М,168об,120421
+RUD-I-0052,1768,A,zaścianek Borowies(?),2,Samuel Niekras,Samuel,Niekras,Некрас,глава,М,168об,120421
+RUD-I-0053,1768,A,Hudanowszczyzna Mała,1,Ja[…]ey(?) Lichodziejewski,Ignacy(?),Lichodziejewski,Лиходеевский,глава,М,169,120429
+RUD-I-0054,1768,A,Hudanowszczyzna Mała,2,Stepan Żylanowicz(?),Stepan,Żylanowicz(?),Жиланович(?),глава,М,169,120429
+RUD-I-0055,1768,A,Hudanowszczyzna Mała,3,Ja[…]=|[…]inski(?),,…czyński(?),…чинский(?),глава,М,169,120429
+RUD-I-0056,1768,A,Hudanowszczyzna Wielka,1,J[…](?) Bilina,,Bilina,Билина,глава,М,169,120429
+RUD-I-0057,1768,A,Hudanowszczyzna Wielka,2,Samuel Daszkiewicz,Samuel,Daszkiewicz,Дашкевич,глава,М,169,120429
+RUD-I-0058,1768,A,Hudanowszczyzna Wielka,3,Tomasz Daszkiewicz,Tomasz,Daszkiewicz,Дашкевич,глава,М,169,120429
+RUD-I-0059,1768,A,Hudanowszczyzna Wielka,4,Kazimierz Daszkiewicz,Kazimierz,Daszkiewicz,Дашкевич,глава,М,169,120429
+RUD-I-0060,1768,A,Hudanowszczyzna Wielka,5,Antoni Daszkiewicz,Antoni,Daszkiewicz,Дашкевич,глава,М,169,120429
+RUD-I-0061,1768,A,Hudanowszczyzna Wielka,6,Szymon Daszkiewicz,Szymon,Daszkiewicz,Дашкевич,глава,М,169,120429
+RUD-I-0062,1768,A,Hudanowszczyzna Wielka,7,Michał Daszkiewicz,Michał,Daszkiewicz,Дашкевич,глава,М,169,120429
+RUD-I-0063,1768,A,Hudanowszczyzna Wielka,8,Jozef Rymaszewski,Józef,Rymaszewski,Рымашевский,глава,М,169,120429
+RUD-I-0064,1768,A,Hudanowszczyzna Wielka,9,Adam Daszkiewicz,Adam,Daszkiewicz,Дашкевич,глава,М,169,120429
+RUD-I-0065,1768,A,Hudanowszczyzna Wielka,10,Samuelowa Brylewska(?),Samuelowa,Brylewska(?),Брылевский(?),глава,Ж,169,120429
+RUD-I-0066,1768,A,Buchowszczyzna,1,Jan Łukaszewicz,Jan,Łukaszewicz,Лукашевич,глава,М,169,120429
+RUD-I-0067,1768,A,Buchowszczyzna,2,Marcin Downar,Marcin,Downar,Довнар,глава,М,169,120429
+RUD-I-0068,1768,A,Buchowszczyzna,3,Dominik Bilina,Dominik,Bilina,Билина,глава,М,169,120429
+RUD-I-0069,1768,A,Buchowszczyzna,4,Piotr Bilina,Piotr,Bilina,Билина,глава,М,169,120429
+RUD-I-0070,1768,A,Buchowszczyzna,5,Maciey Bilina,Maciej,Bilina,Билина,глава,М,169,120429
+RUD-I-0071,1768,A,Buchowszczyzna,6,Jan Druszewicz,Jan,Druszewicz,Друшевич(?),глава,М,169,120429
+RUD-I-0072,1768,A,Buchowszczyzna,7,Tomasz Brzyłuski(?),Tomasz,Brzyłuski,Бжилуский(?),глава,М,169,120429
+RUD-I-0073,1768,A,Buchowszczyzna,8,Jan Niedzwiedzki(?),Jan,Niedźwiedzki(?),Недзведский(?),глава,М,169,120429
+RUD-I-0074,1768,A,Buchowszczyzna,9,Ludwik [Nie]dzwiecki(?),Ludwik,Niedźwiecki(?),Недзвецкий(?),глава,М,169,120429
+RUD-I-0075,1768,A,Buchowszczyzna,10,Franciszek Adamowicz,Franciszek,Adamowicz,Адамович,глава,М,169,120429
+RUD-I-0076,1768,A,Buchowszczyzna,11,Jerzy Bilina,Jerzy,Bilina,Билина,глава,М,169,120429
+RUD-I-0077,1768,A,Buchowszczyzna,12,Piotr Brzy[…]ski(?),Piotr,Brzy[…]ski,Бжиский(?),глава,М,169,120429
+RUD-I-0078,1768,A,Buchowszczyzna,13,Dominik Piotrowicz,Dominik,Piotrowicz,Петрович,глава,М,169,120429
+RUD-I-0079,1768,A,Buchowszczyzna,14,Tomasz Piotrowicz,Tomasz,Piotrowicz,Петрович,глава,М,169,120429
+RUD-I-0080,1768,A,Mieżanowka,1,Jan Świdowski(?) / Kwiatkowski(?),Jan,Świdowski(?),Свидовский(?),глава,М,169,120429
+RUD-I-0081,1768,A,Mieżanowka,2,Kazimierzowa(?) Zacywiczowa(?) wdowa,Kazimierzowa(?),Zacywiczowa(?),Зацевич(?),глава (вдова),Ж,169,120429
+RUD-I-0082,1768,A,Mieżanowka,3,Jan Szykier,Jan,Szykier,Шикер,глава,М,169,120429
+RUD-I-0083,1768,A,Mieżanowka,4,Piotr Wasilewski,Piotr,Wasilewski,Василевский,глава,М,169,120429
+RUD-I-0084,1768,A,Mieżanowka,5,Samuel Wasilewski,Samuel,Wasilewski,Василевский,глава,М,169,120429
+RUD-I-0085,1768,A,Mieżanowka,6,Jan Biwitka,Jan,Biwitka,Бивитка(?),глава,М,169,120429
+RUD-I-0086,1768,A,Ostrow,1,Michał Kisiel,Michał,Kisiel,Кисель,глава,М,169,120429
+RUD-I-0087,1768,A,Ostrow,2,Piotr Mierecki,Piotr,Mierecki,Мерецкий,глава,М,169,120429
+RUD-I-0088,1768,A,Ostrow,3,Bartłomiey Mierecki,Bartłomiej,Mierecki,Мерецкий,глава,М,169,120429
+RUD-I-0089,1768,A,Ostrow,4,Ste|fan Mierecki,Stefan,Mierecki,Мерецкий,глава,М,169,120429
+RUD-I-0090,1768,A,Mosciszcze,1,Kazimierz Kołodzinski,Kazimierz,Kołodziński,Колодзинский,глава,М,169,120429
+RUD-I-0091,1768,A,Mosciszcze,2,Krzysztow Szwatkiewicz(?),Krzysztof,Szwatkiewicz(?),Швяткевич(?),глава,М,169,120429
+RUD-I-0092,1768,A,Mosciszcze,3,Hryhory Basarewski,Hryhory,Basarewski,Басаревский(?),глава,М,169,120429
+RUD-I-0093,1768,A,Mosciszcze,4,Stanisław Basarewski,Stanisław,Basarewski,Басаревский(?),глава,М,169,120429
+RUD-I-0094,1768,A,Mosciszcze,5,Kondrat Dziatko,Kondrat,Dziatko,Дятко,глава,М,169,120429
+RUD-I-0095,1768,A,Mosciszcze,6,Kazimierz Szczebłowski,Kazimierz,Szczebłowski,Щебловский(?),глава,М,169,120429
+RUD-I-0096,1768,A,Mosciszcze,7,An|toni Wasilewski,Antoni,Wasilewski,Василевский,глава,М,169,120429
+RUD-I-0097,1768,A,Mosciszcze,8,Andrzey Szczebłowski,Andrzej,Szczebłowski,Щебловский(?),глава,М,169,120429
+RUD-I-0098,1768,A,Mosciszcze,9,Jozef […]zuk(?),Józef,…zuk(?),…зук(?),глава,М,169,120429
+RUD-I-0099,1768,A,Mosciszcze,10,Dominik Obatkowski,Dominik,Obatkowski,Обатковский(?),глава,М,169,120429
+RUD-I-0100,1768,A,Komarowszczyzna,1,Krzysztow Demski,Krzysztof,Demski,Демский(?),глава,М,169,120429
+RUD-I-0101,1768,A,Komarowszczyzna,2,Jan Sudnik,Jan,Sudnik,Судник,глава,М,169,120429
+RUD-I-0102,1768,A,Komarowszczyzna,3,Maciey Kloczko,Maciej,Kloczko,Клочко(?),глава,М,169,120429
+RUD-I-0103,1768,A,Komarowszczyzna,4,Jan Downar,Jan,Downar,Довнар,глава,М,169,120429
+RUD-I-0104,1768,A,Komarowszczyzna,5,Jan Struzen,Jan,Struzen,Струзень(?),глава,М,169,120429
+RUD-I-0105,1768,A,Komarowszczyzna,6,Jan Pawluk(?) Chołiwaniec(?),Jan,Chołiwaniec(?),Холиванец(?),глава,М,169,120429
+RUD-I-0106,1768,A,Komarowszczyzna,7,Theodor Czu=|cew[ski](?),Teodor,Czu[…]cewski,Чу…(?),глава,М,169,120429
+RUD-I-0107,1768,A,Komarowszczyzna,8,Theodor Napałkiewicz(?),Teodor,Napałkiewicz(?),Напалкевич(?),глава,М,169,120429
+RUD-I-0108,1768,A,Komarowszczyzna,9,Adam Szu=|[l/k]ewski(?),Adam,Szu[l/k]ewski,Шу…овский(?),глава,М,169,120429
+RUD-I-0109,1768,A,Komarowszczyzna,10,Kazimierz Buraczewski,Kazimierz,Buraczewski,Бурачевский(?),глава,М,169,120429
+RUD-I-0110,1768,A,Komarowszczyzna,11,Szymon Hryniewicz,Szymon,Hryniewicz,Гриневич,глава,М,169,120429
+RUD-I-0111,1768,A,Komarowszczyzna,12,Antoni Chmielewski,Antoni,Chmielewski,Хмелевский,глава,М,169,120429
+RUD-I-0112,1768,A,Komarowszczyzna,13,Bazyli Buraczewski,Bazyli,Buraczewski,Бурачевский(?),глава,М,169,120429
+RUD-I-0113,1768,A,Komarowszczyzna,14,Jan Buraczewski,Jan,Buraczewski,Бурачевский(?),глава,М,169,120429
+RUD-I-0114,1768,A,Komarowszczyzna,15,Jan Ciszko,Jan,Ciszko,Цишко(?),глава,М,169,120429
+RUD-I-0115,1768,A,[K]siuchol(?),1,Ignacy Raczkowski,Ignacy,Raczkowski,Рачковский(?),глава,М,169,120429
+RUD-I-0116,1768,A,[K]siuchol(?),2,Jan Kali=|czyc,Jan,Kaliczyc,Калицыц(?),глава,М,169,120429
+RUD-I-0117,1768,A,[K]siuchol(?),3,Stefan Wasilewski,Stefan,Wasilewski,Василевский,глава,М,169,120429
+RUD-I-0118,1768,A,[K]siuchol(?),4,Dawid Downar,Dawid,Downar,Довнар,глава,М,169,120429
+RUD-I-0119,1768,A,[K]siuchol(?),5,Marcin Dziowga,Marcin,Dziowga,Дзёвга(?),глава,М,169,120429
+RUD-I-0120,1768,A,Krypowszczyzna,1,Kazimierz Warada,Kazimierz,Warada,Варада,глава,М,169,120429
+RUD-I-0121,1768,A,Krypowszczyzna,2,Michał Klimowicz,Michał,Klimowicz,Климович,глава,М,169,120429
+RUD-I-0122,1768,A,Krypowszczyzna,3,Kazimierz Klimowicz,Kazimierz,Klimowicz,Климович,глава,М,169,120429
+RUD-I-0123,1768,A,Krypowszczyzna,4,Ludwik Wereteński,Ludwik,Wereteński,Веретенский,глава,М,169,120429
+RUD-I-0124,1768,A,Krypowszczyzna,5,Stanisław Rabinowski,Stanisław,Rabinowski,Рабиновский(?),глава,М,169,120429
+RUD-I-0125,1768,A,Krypowszczyzna,6,Jan Szczodrowski,Jan,Szczodrowski,Щодровский(?),глава,М,169,120429
+RUD-I-0126,1768,A,Krypowszczyzna,7,Gabryel Rabinowski,Gabriel,Rabinowski,Рабиновский(?),глава,М,169,120429
+RUD-I-0127,1768,A,Krypowszczyzna,8,Bonifacy Piotrkowski(?),Bonifacy,Piotrkowski(?),Петрковский(?),глава,М,169об,120450
+RUD-I-0128,1768,A,Krypowszczyzna,9,Jozefowa(?) Mońkowa(?),Józefowa(?),Mońkowa(?),Монько(?),глава,Ж,169об,120450
+RUD-I-0129,1768,A,Połoniewicze,1,Stanisław Czarnowski,Stanisław,Czarnowski,Чарновский(?),глава,М,169об,120450
+RUD-I-0130,1768,A,Połoniewicze,2,Jan Downar,Jan,Downar,Довнар,глава,М,169об,120450
+RUD-I-0131,1768,A,Połoniewicze,3,Ludwik Downar,Ludwik,Downar,Довнар,глава,М,169об,120450
+RUD-I-0132,1768,A,Połoniewicze,4,Ludwik Szabania(?),Ludwik,Szabania,Шабуня(?),глава,М,169об,120450
+RUD-I-0133,1768,A,Połoniewicze,5,Mikołay Szabanica(?),Mikołaj,Szabanica(?),Шабаница(?),глава,М,169об,120450
+RUD-I-0134,1768,A,Połoniewicze,6,Szymon Wertyka(?),Szymon,Wertyka,Вертыка(?),глава,М,169об,120450
+RUD-I-0135,1768,A,Połoniewicze,7,Kazimierz Downar,Kazimierz,Downar,Довнар,глава,М,169об,120450
+RUD-I-0136,1768,A,Połoniewicze,8,Franciszek Downar,Franciszek,Downar,Довнар,глава,М,169об,120450
+RUD-I-0137,1768,A,Połoniewicze,9,Marcin Romaszyński(?),Marcin,Romaszyński(?),Ромашинский(?),глава,М,169об,120450
+RUD-I-0138,1768,A,Połoniewicze,10,Michał Birula,Michał,Birula,Бируля,глава,М,169об,120450
+RUD-I-0139,1768,A,Połoniewicze,11,Mikołay Juchnowicz,Mikołaj,Juchnowicz,Юхнович,глава,М,169об,120450
+RUD-I-0140,1768,A,Połoniewicze,12,Antoni Kołodzinski,Antoni,Kołodziński,Колодзинский,глава,М,169об,120450
+RUD-I-0141,1768,A,Połoniewicze,13,Piotr Przyszewicz(?),Piotr,Przyszewicz(?),Пришевич(?),глава,М,169об,120450
+RUD-I-0142,1768,A,Połoniewicze,14,Szymon Oszukiewicz(?),Szymon,Oszukiewicz(?),Ошукевич(?),глава,М,169об,120450
+RUD-I-0143,1768,A,Połoniewicze,15,Bazyli Birula,Bazyli,Birula,Бируля,глава,М,169об,120450
+RUD-I-0144,1768,A,Połoniewicze,16,Hieronim Powstowski(?),Hieronim,Powstowski(?),Повстовский(?),глава,М,169об,120450
+RUD-I-0145,1768,A,Połoniewicze,17,Dominik Dutkowski,Dominik,Dutkowski,Дутковский(?),глава,М,169об,120450
+RUD-I-0146,1768,A,Połoniewicze,18,Maciey Downar,Maciej,Downar,Довнар,глава,М,169об,120450
+RUD-I-0147,1768,A,Połoniewicze,19,Kazimierzowa Kisiewska(?),Kazimierzowa,Kisiewska(?),Кисевский(?),глава,Ж,169об,120450
+RUD-I-0148,1768,A,Połoniewicze,20,Tomasz Kulikowski,Tomasz,Kulikowski,Куликовский,глава,М,169об,120450
+RUD-I-0149,1768,A,Połoniewicze,21,Jerzy Birula,Jerzy,Birula,Бируля,глава,М,169об,120450
+RUD-I-0150,1768,A,Połoniewicze,22,Marcin Matowski(?),Marcin,Matowski(?),Матовский(?),глава,М,169об,120450
+RUD-I-0151,1768,A,Połoniewicze,23,Michał Jakowicz,Michał,Jakowicz,Якович(?),глава,М,169об,120450
+RUD-I-0152,1768,A,Połoniewicze,24,Dawid Kalkiewicz(?),Dawid,Kalkiewicz(?),Калкевич(?),глава,М,169об,120450
+RUD-I-0153,1768,A,Połoniewicze,25,Kondrat Poźniak,Kondrat,Poźniak,Позняк,глава,М,169об,120450
+RUD-I-0154,1768,A,Połoniewicze,26,Jozef Kulikowski,Józef,Kulikowski,Куликовский,глава,М,169об,120450
+RUD-I-0155,1768,A,Połoniewicze,27,Michał Struniewski,Michał,Struniewski,Струневский,глава,М,169об,120450
+RUD-I-0156,1768,A,Połoniewicze,28,Jan Bazanowski(?),Jan,Bazanowski(?),Базановский(?),глава,М,169об,120450
+RUD-I-0157,1768,A,Połoniewicze,29,Jan Downar,Jan,Downar,Довнар,глава,М,169об,120450
+RUD-I-0158,1768,A,Wonidowszczyzna,1,Jakub Juchnowicz,Jakub,Juchnowicz,Юхнович,глава,М,169об,120450
+RUD-I-0159,1768,A,Wonidowszczyzna,2,Jan Tatarzycki,Jan,Tatarzycki,Татарицкий(?),глава,М,169об,120450
+RUD-I-0160,1768,A,Wonidowszczyzna,3,Jan Dziadko,Jan,Dziadko,Дядько(?),глава,М,169об,120450
+RUD-I-0161,1768,A,Wonidowszczyzna,4,Franciszek Dziadko,Franciszek,Dziadko,Дядько(?),глава,М,169об,120450
+RUD-I-0162,1768,A,Wonidowszczyzna,5,Jan Dziatko,Jan,Dziatko,Дятко,глава,М,169об,120450
+RUD-I-0163,1768,A,Wonidowszczyzna,6,Roman Dziadko,Roman,Dziadko,Дядько(?),глава,М,169об,120450
+RUD-I-0164,1768,A,wieś Rudzice,1,Andrzey Hwozd,Andrzej,Hwozd,Гвоздь,глава,М,169об,120450
+RUD-I-0165,1768,A,wieś Rudzice,2,Jasko(?) Haydnik(?) woyt,Jasko(?),Haydnik(?),Гайдник(?),глава,М,169об,120450
+RUD-I-0166,1768,A,wieś Rudzice,3,Hryszko Buchowicz(?),Hryszko,Buchowicz(?),Бухович(?),глава,М,169об,120450
+RUD-I-0167,1768,A,wieś Rudzice,4,Jozef Kawol(?),Józef,Kawol(?),Каволь(?),глава,М,169об,120450
+RUD-I-0168,1768,A,wieś Rudzice,5,Roman Wałachanowicz,Roman,Wałachanowicz,Валаханович,глава,М,169об,120450
+RUD-I-0169,1768,A,wieś Rudzice,6,Danilo Bondar,Danilo,Bondar,Бондарь(?)/Бондак(?),глава,М,169об,120450
+RUD-I-0170,1768,A,wieś Rudzice,7,Hryszko Wałachan[owicz],Hryszko,Wałachanowicz,Валаханович,глава,М,169об,120450
+RUD-I-0171,1768,A,wieś Rudzice,8,Jesko Dosienia,Jesko,Dosienia,Досень,глава,М,169об,120450
+RUD-I-0172,1768,A,wieś Rudzice,9,Utas(?) Bubicha,Utas(?),Bubicha,Бубиха,глава,М,169об,120450
+RUD-I-0173,1768,A,wieś Rudzice,10,Jesko Woyciech,Jesko,Woyciech,Войцех(?),глава,М,169об,120450
+RUD-I-0174,1768,A,wieś Rudzice,11,Jesko Korsan,Jesko,Korsan,Корсан(?),глава,М,169об,120450
+RUD-I-0175,1768,A,wieś Rudzice,12,Wasil Wałachanowicz,Wasil,Wałachanowicz,Валаханович,глава,М,169об,120450
+RUD-I-0176,1768,A,wieś Rudzice,13,Jewoś Sobol,Jewoś(?),Sobol,Соболь(?),глава,М,169об,120450
+RUD-I-0177,1768,A,wieś Rudzice,14,Siemion Rybak,Siemion,Rybak,Рыбак(?),глава,М,169об,120450
+RUD-I-0178,1768,A,wieś Rudzice,15,Szczepan Łowkiet,Szczepan,Łowkiet,Ловкет,глава,М,169об,120450
+RUD-I-0179,1768,A,wieś Rudzice,16,Chwedor Wałachanowicz,Chwedor,Wałachanowicz,Валаханович,глава,М,169об,120450
+RUD-I-0180,1768,A,wieś Rudzice,17,Antoni Stelmach,Antoni,Stelmach,Стельмах,глава,М,169об,120450
+RUD-I-0181,1768,A,wieś Rudzice,18,Wasil Bubicha,Wasil,Bubicha,Бубиха,глава,М,169об,120450
+RUD-I-0182,1768,A,wieś Rudzice,19,Maciey Wałachanowicz,Maciej,Wałachanowicz,Валаханович,глава,М,169об,120450
+RUD-I-0183,1768,A,wieś Rudzice,20,Leon Bandak,Leon,Bandak,Бондак(?),глава,М,169об,120450
+RUD-I-0184,1768,A,wieś Rudzice,21,Marcin Leszewicz,Marcin,Leszewicz,Лешевич,глава,М,169об,120450
+RUD-I-0185,1768,A,wieś Rudzice,22,Wałachanowiczowa wdowa,,Wałachanowiczowa,Валаханович,глава (вдова),Ж,169об,120450
+RUD-I-0186,1768,A,wieś Rudzice,23,Pawluk Wałachanowicz,Pawluk(?),Wałachanowicz,Валаханович,глава,М,169об,120450
+RUD-I-0187,1768,A,wieś Rudzice,24,Siemien Leszewicz,Siemion,Leszewicz,Лешевич,глава,М,169об,120450
+RUD-I-0188,1768,A,wieś Rudzice,25,Tomasz Wałachanowicz,Tomasz,Wałachanowicz,Валаханович,глава,М,169об,120450
+RUD-I-0189,1768,A,wieś Rudzice,26,Jurko Bilskay(?),Jurko,Bilskay(?),Бельский(?)/Белоскурка(?),глава,М,169об,120450
+RUD-I-0190,1768,A,wieś Rudzice,27,Wasil Łowkiet,Wasil,Łowkiet,Ловкет,глава,М,169об,120450
+RUD-I-0191,1768,A,wieś Rudzice,28,Siemion Drek,Siemion,Drek,Дрек(?),глава,М,169об,120450
+RUD-I-0192,1768,A,wieś Rudzice,29,Jasko Bu-|chalewicz(?),Jasko,Buchalewicz,Бухалевич(?),глава,М,169об,120450
+RUD-I-0193,1768,A,wieś Rudzice,30,Jakow Juchowicz,Jakow,Juchowicz,Юхович,глава,М,169об,120450
+RUD-I-0194,1768,A,wieś Rudzice,31,Andrzey Juchowicz,Andrzej,Juchowicz,Юхович,глава,М,169об,120450
+RUD-I-0195,1768,A,wieś Rudzice,32,Dominik Łowkiet,Dominik,Łowkiet,Ловкет,глава,М,169об,120450
+RUD-I-0196,1768,A,wieś Rudzice,33,Siemion Bystrymowicz,Siemion,Bystrymowicz,Бустрымович,глава,М,169об,120450
+RUD-I-0197,1768,A,wieś Rudzice,34,Łukasz Meleszko,Łukasz,Meleszko,Мелешко,глава,М,169об,120450
+RUD-I-0198,1768,A,wieś Rudzice,35,Michał Nosko,Michał,Nosko,Носко,глава,М,169об,120450
+RUD-I-0199,1768,A,wieś Rudzice,36,Szczepan Bystrymowicz,Szczepan,Bystrymowicz,Бустрымович,глава,М,169об,120450
+RUD-I-0200,1768,A,wieś Rudzice,37,Szczepan Wołodźko,Szczepan,Wołodźko,Володько,глава,М,169об,120450
+RUD-I-0201,1768,A,wieś Rudzice,38,Filip Hołaciońko,Filip,Hołaciońko,Галачёнок(?),глава,М,170,120459
+RUD-I-0202,1768,A,wieś Rudzice,39,Jozef Wołodźko,Józef,Wołodźko,Володько,глава,М,170,120459
+RUD-I-0203,1768,A,wieś Rudzice,40,Ści-|pan Hancias(?),Ścipan,Hancias,Ганцяс(?),глава,М,170,120459
+RUD-I-0204,1768,A,wieś Rudzice,41,Lukian Wołodźko,Łukian,Wołodźko,Володько,глава,М,170,120459
+RUD-I-0205,1768,A,wieś Rudzice,42,Michał Łew-|kiet(?),Michał,Łewkiet,Ловкет,глава,М,170,120459
+RUD-I-0206,1768,A,wieś Rudzice,43,Ściepan Hałaciońko,Szczepan,Hałaciońko,Галачёнок(?),глава,М,170,120459
+RUD-I-0207,1768,A,wieś Rudzice,44,Szczepan Wałachanowicz,Szczepan,Wałachanowicz,Валаханович,глава,М,170,120459
+RUD-I-0208,1768,A,wieś Rudzice,45,Maciey Dosienia,Maciej,Dosienia,Досень,глава,М,170,120459
+RUD-I-0209,1768,A,wieś Rudzice,46,Chwedor Noska,Chwedor,Noska,Носко,глава,М,170,120459
+RUD-I-0210,1768,A,wieś Rudzice,47,Jesko Młynarz,Jesko,Młynarz,Млынарь,глава; мельник,М,170,120459
+RUD-I-0211,1768,A,wieś Rudzice,48,Szczepan Sulesko,Szczepan,Sulesko,Сулешко,глава,М,170,120459
+RUD-I-0212,1768,A,wieś Rudzice,49,Siemion Buryszowicz(?),Siemion,Buryszowicz(?),Бурышович(?),глава,М,170,120459
+RUD-I-0213,1768,A,wieś Wołtka,1,Jan Konowiłciun(?),Jan,Konowiłciun(?),Коновильцюн(?),глава,М,170,120459
+RUD-I-0214,1768,A,wieś Wołtka,2,Jwan Puchaczewicz,Iwan,Puchaczewicz,Пухачевич(?),глава,М,170,120459
+RUD-I-0215,1768,A,wieś Wołtka,3,Hawryła Bo-|rodzic(?),Hawryła,Borodzic,Бородич,глава,М,170,120459
+RUD-I-0216,1768,A,wieś Wołtka,4,Ściepan Caryk,Szczepan,Caryk,Царик(?),глава,М,170,120459
+RUD-I-0217,1768,A,wieś Wołtka,5,Maciey Hambro-|żyk,Maciej,Hambrożyk,Амброжик,глава,М,170,120459
+RUD-I-0218,1768,A,wieś Wołtka,6,Michałko Zuchowicz,Michałko,Zuchowicz,Зухович(?),глава,М,170,120459
+RUD-I-0219,1768,A,wieś Wołtka,7,Aleksiey Poźniak,Aleksiej,Poźniak,Позняк,глава,М,170,120459
+RUD-I-0220,1768,A,wieś Wołtka,8,Sylwester Ambrożyk,Sylwester,Ambrożyk,Амброжик,глава,М,170,120459
+RUD-I-0221,1768,A,wieś Wołtka,9,Filip Dosienia,Filip,Dosienia,Досень,глава,М,170,120459
+RUD-I-0222,1768,A,wieś Liwia,1,Pietruk Mieleszko,Pietruk,Mieleszko,Мелешко,глава,М,170,120459
+RUD-I-0223,1768,A,wieś Liwia,2,Maciey Poźniak,Maciej,Poźniak,Позняк,глава,М,170,120459
+RUD-I-0224,1768,A,wieś Liwia,3,Spirydy(?),,,,глава,М,170,120459
+RUD-I-0225,1768,A,wieś Liwia,4,Zachary Hrykosowicz(?),Zachary,Hrykosowicz(?),Грикосович(?),глава,М,170,120459
+RUD-I-0226,1768,A,wieś Liwia,5,Hryszko Suchak,Hryszko,Suchak,Сухак,глава,М,170,120459
+RUD-I-0227,1768,A,wieś Liwia,6,Maciey Korsan,Maciej,Korsan,Корсан(?),глава,М,170,120459
+RUD-I-0228,1768,A,wieś Liwia,7,Apanas Suchak,Apanas,Suchak,Сухак,глава,М,170,120459
+RUD-I-0229,1768,A,wieś Liwia,8,Siemion Poźniak,Siemion,Poźniak,Позняк,глава,М,170,120459
+RUD-I-0230,1768,A,wieś Liwia,9,Michalicha wdowa,Michalicha,,,глава (вдова),Ж,170,120459
+RUD-I-0231,1768,A,wieś Liwia,10,Maximowa wdowa,Maksymowa,,,глава (вдова),Ж,170,120459
+RUD-I-0232,1768,A,wieś Liwia,11,Anton[i]-|Mazanik,Antoni(?),Mazanik,Мазаник,глава,М,170,120459
+RUD-I-0233,1768,A,wieś Liwia,12,z Borowey wsi Bendnarz(?),,Bendnarz,Беднарь (бондарь),глава,М,170,120459
 RUD-I-0234,1765,C,wieś Mosznica,1,Pawluk Kozioł,Pawluk,Kozioł,Козёл,глава; тяглый крестьянин,М,172об,120543
 RUD-I-0235,1765,C,wieś Mosznica,2,Jurko Kozioł,Jurko,Kozioł,Козёл,глава; тяглый крестьянин,М,172об,120543
 RUD-I-0236,1765,C,wieś Mosznica,3,Andrzey Baydak,Andrzej,Baydak,Байдак,глава; тяглый крестьянин,М,172об,120543
