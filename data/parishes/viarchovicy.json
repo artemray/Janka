@@ -1,0 +1,100 @@
+{
+ "id": "viarchovicy",
+ "name": {
+  "ru": "Верховичи",
+  "be": "Вярховічы",
+  "en": "Viarchovičy"
+ },
+ "church": {
+  "ru": "Верховичская церковь св. Николая Чудотворца · Брестский уезд",
+  "be": "Вярховіцкая царква св. Мікалая Цудатворца · Брэсцкі павет",
+  "en": "Church of St Nicholas the Wonderworker, Viarchovičy · Brest district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Православный приход в деревне Верховичи Брестского уезда Гродненской губернии (Высоколитовское благочиние; ныне Каменецкий район), церковь святителя Николая Чудотворца. Деревни прихода: Каленковичи, Бушмичи, Подбурье, Радевичи, Ювсичи, Березовка; у невест встречаются и деревни других приходов. Индекс составлен вручную Макарием по метрической книге 1883 года (ЛГИА, ф. 605, оп. 20, д. 660): браки и смерти; крещений в индексе нет. Отдельно — список из 10 человек 1900 года (шифр не установлен).",
+  "be": "Праваслаўная парафія ў вёсцы Вярховічы Брэсцкага павета Гродзенскай губерні (Высокалітоўскае благачынне; цяпер Камянецкі раён), царква свяціцеля Мікалая Цудатворца. Вёскі парафіі: Каленкавічы, Бушмічы, Падбур’е, Радзевічы, Юўсічы, Беразоўка; у нявест сустракаюцца і вёскі іншых парафій. Індэкс складзены ўручную Макарыем па метрычнай кнізе 1883 года (ЛДГА, ф. 605, воп. 20, спр. 660): шлюбы і смерці; хрышчэнняў у індэксе няма. Асобна — спіс з 10 чалавек 1900 года (шыфр не ўстаноўлены).",
+  "en": "Orthodox parish in the village of Viarchovičy, Brest district, Hrodna province (Vysokaje deanery; now Kamianiec district), church of St Nicholas the Wonderworker. Parish villages: Kalenkavičy, Bušmičy, Padbur’je, Radzievičy, Juŭsičy, Bierazoŭka; brides also come from villages of other parishes. The index was compiled by hand by Makary from the metric book of 1883 (LVIA, f. 605, op. 20, d. 660): marriages and deaths; no baptisms are indexed. Separately, a list of 10 people from 1900 (archival reference unknown)."
+ },
+ "records": {
+  "braki": "data/parishes/viarchovicy/braki.csv",
+  "pogrebenija": "data/parishes/viarchovicy/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/viarchovicy-1883-1900-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/viarchovicy-1883-1900.xlsx"
+  },
+  {
+   "label": "CSV · 1900",
+   "href": "data/parishes/viarchovicy/prihozhane-1900.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/viarchovicy/braki.csv"
+  },
+  {
+   "label": "CSV: смерти",
+   "href": "data/parishes/viarchovicy/pogrebenija.csv"
+  }
+ ],
+ "finds": [],
+ "sources": [
+  {
+   "code": "(шифр не установлен)",
+   "years": "1900",
+   "records": "прихожане 10",
+   "link": ""
+  },
+  {
+   "code": "LVIA, ф. 605, оп. 20, д. 660",
+   "years": "1883",
+   "records": "браки 37, погребения 98",
+   "link": ""
+  }
+ ],
+ "alt": "Верховичи Вярховічы Viarchovičy Wierzchowice Verkhovichi церковь царква Николая Чудотворца Мікалая Каменецкий Брестский",
+ "senders": [
+  {
+   "name": "Макарий",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1900",
+    "be": "спіс парафіян 1900",
+    "en": "list of parishioners, 1900"
+   },
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1"
+  },
+  {
+   "name": "Макарий",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1883",
+    "be": "метрычныя кнігі 1883",
+    "en": "metric books, 1883"
+   },
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1"
+  }
+ ],
+ "lists": [
+  {
+   "year": "1900",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/viarchovicy/prihozhane-1900.csv",
+   "placesCsv": "data/parishes/viarchovicy/mesta-1900.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "Крещений в индексе нет",
+  "be": "Хрышчэнняў у індэксе няма",
+  "en": "No baptisms are indexed"
+ }
+}
