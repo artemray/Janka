@@ -276,8 +276,9 @@ function sideEffect(url, p) {
 
 /* проверка ID-токена Firebase (вместо accounts:lookup с ключом сайта): подпись Google, проект, срок */
 let certs = { t: 0, keys: {} };
-function firebaseCerts() {
-  if (Date.now() - certs.t < 3600e3 && Object.keys(certs.keys).length) return certs.keys;
+function firebaseCerts(kid) {
+  const fresh = Date.now() - certs.t < 3600e3 && Object.keys(certs.keys).length;
+  if (fresh && (!kid || certs.keys[kid] || Date.now() - certs.t < 60e3)) return certs.keys;   /* новый ключ Google — перечитать сразу (04.12.2026) */
   const r = curl('https://www.googleapis.com/robot/v1/metadata/x509/securetoken@system.gserviceaccount.com', { muteHttpExceptions: true });
   if (r.getResponseCode() === 200) certs = { t: Date.now(), keys: JSON.parse(r.getContentText()) };
   return certs.keys;
@@ -286,7 +287,7 @@ const b64u = (s) => Buffer.from(String(s).replace(/-/g, '+').replace(/_/g, '/'),
 function verifyIdToken(tok) {
   const parts = String(tok || '').split('.'); if (parts.length !== 3) return null;
   let h, c; try { h = JSON.parse(b64u(parts[0])); c = JSON.parse(b64u(parts[1])); } catch (e) { return null; }
-  const cert = h.alg === 'RS256' && firebaseCerts()[h.kid]; if (!cert) return null;
+  const cert = h.alg === 'RS256' && firebaseCerts(h.kid)[h.kid]; if (!cert) return null;
   const ok = crypto.createVerify('RSA-SHA256').update(parts[0] + '.' + parts[1]).verify(cert, b64u(parts[2]));
   const now = Date.now() / 1000;
   if (!ok || c.aud !== CFG.project || c.iss !== 'https://securetoken.google.com/' + CFG.project || !c.sub || c.exp < now || c.iat > now + 300) return null;
