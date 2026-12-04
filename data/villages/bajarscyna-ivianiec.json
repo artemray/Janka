@@ -1,0 +1,113 @@
+{
+ "id": "bajarscyna-ivianiec",
+ "name": {
+  "ru": "Боярщина",
+  "be": "Баяршчына",
+  "en": "Bajarščyna"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Боярщина Баяршчына Bajarščyna Bojarszczyzna",
+ "region": {
+  "ru": "Ивенецкая гмина, Воложинский повет (1935)",
+  "be": "Івянецкая гміна, Валожынскі павет (1935)",
+  "en": "Iwieniec commune, Wołożyn county (1935)"
+ },
+ "docs": [
+  {
+   "key": "ivn-1935-6",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Список избирателей Ивенецкой гмины 1935 (Боярщина)",
+    "be": "Спіс выбаршчыкаў Івянецкай гміны 1935 (Баяршчына)",
+    "en": "Voter list of Iwieniec commune, 1935 (Bajarščyna)"
+   },
+   "subtitle": {
+    "ru": "Ивенецкая гмина · Воложинский повет",
+    "be": "Івянецкая гміна · Валожынскі павет",
+    "en": "Iwieniec commune · Wołożyn county"
+   },
+   "description": {
+    "ru": "Списки избирателей Ивенецкой сельской гмины Воложинского повета, 1935 год (ЗГАМол, ф. 396, оп. 1, д. 6) — выборка: деревня Боярщина, листы 18–20. По каждому избирателю — фамилия и имя, год рождения, занятие, номер дома и с какого времени живёт там; записи по-польски. 64 человек. Индекс набран вручную; записи даны как в источнике.",
+    "be": "Спісы выбаршчыкаў Івянецкай сельскай гміны Валожынскага павета, 1935 год (ЗДАМал, ф. 396, воп. 1, спр. 6) — выбарка: вёска Баяршчына, аркушы 18–20. Па кожным выбаршчыку — прозвішча і імя, год нараджэння, занятак, нумар дома і з якога часу жыве там; запісы па-польску. 64 чалавек. Індэкс набраны ўручную; запісы пададзены як у крыніцы.",
+    "en": "Voter lists of Iwieniec rural commune, Wołożyn county, 1935 (Zonal State Archive in Maladziečna, fond 396, inventory 1, file 6) — selection: the village of Bajarščyna, leaves 18–20. For each voter: surname and name, year of birth, occupation, house number and since when resident there; entries in Polish. 64 people. Indexed by hand; records are given as in the source."
+   },
+   "tab": {
+    "ru": "Список избирателей 1935",
+    "be": "Спіс выбаршчыкаў 1935",
+    "en": "Voter list 1935"
+   },
+   "tabShort": {
+    "ru": "изб.",
+    "be": "выб.",
+    "en": "voters"
+   },
+   "csv": {
+    "zhiteli": "data/docs/ivn-1935-6/zhiteli.csv",
+    "itogi": "data/docs/ivn-1935-6/itogi.csv",
+    "familii": "data/docs/ivn-1935-6/familii.csv"
+   },
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/ivn-1935-6-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/ivn-1935-6/zhiteli.csv"
+    }
+   ],
+   "year": "1935",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Боярщина"
+    ],
+    "main": [
+     "Боярщина"
+    ]
+   },
+   "findKeys": null,
+   "siblings": [
+    "bajarscyna-ivianiec"
+   ],
+   "srcYear": null,
+   "leavesWord": null,
+   "catCol": "Категория",
+   "placeInfo": null,
+   "finds": [],
+   "sources": [
+    {
+     "code": "ЗГАМол, ф. 396, оп. 1, д. 6",
+     "doc": "Списки избирателей Ивенецкой гмины (1935), выборка: д. Боярщина",
+     "years": "1935",
+     "leaves": "лл. 18–20",
+     "records": "избиратели 64",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Анатоль Анисько",
+     "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2",
+     "sex": "m",
+     "what": {
+      "ru": "список избирателей 1935",
+      "be": "спіс выбаршчыкаў 1935",
+      "en": "voter list of 1935"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -55716,5 +55716,40 @@
    "be": "Спаскі с/с, Сіроцінскі р-н, Віцебская акруга (1925–1926); цяпер Шумілінскі р-н",
    "en": "Spaski village council, Sirocina district, Viciebsk okrug (1925–1926); now Šumilina district"
   }
+ },
+ {
+  "id": "bajarscyna-ivianiec",
+  "name": {
+   "ru": "Боярщина",
+   "be": "Баяршчына",
+   "en": "Bajarščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.940089,
+  "lng": 26.882018,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "ivn-1935-6",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 64,
+    "households": 22,
+    "m": 24,
+    "f": 40
+   }
+  ],
+  "page": true,
+  "alt": "Боярщина Баяршчына Bajarščyna Bojarszczyzna",
+  "region": {
+   "ru": "Ивенецкая гмина, Воложинский повет (1935)",
+   "be": "Івянецкая гміна, Валожынскі павет (1935)",
+   "en": "Iwieniec commune, Wołożyn county (1935)"
+  }
  }
 ]
