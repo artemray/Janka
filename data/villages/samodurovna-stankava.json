@@ -12,7 +12,209 @@
  },
  "parish": "stankava",
  "alt": "Самодуровщина, застенок Самодуровщина Samodurovщиna  застенок Самодуровщина",
- "docs": [],
+ "docs": [
+  {
+   "key": "stk-inv-1795",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Инвентарь Станьковского ключа",
+    "be": "Інвентар Станькаўскага ключа",
+    "en": "Inventory of the Stańkava estate"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "1795 · Минский повет",
+    "be": "1795 · Мінскі павет",
+    "en": "1795 · Minsk district"
+   },
+   "description": {
+    "ru": "Инвентарь Станьковского ключа Радзивиллов (Минский повет) 1795 года. Составлен, когда ключ отошёл в залог: доход имения засчитан в сумму залога Вероники из князей Радзивиллов Чапской, воеводши хелминской, за малолетнего князя Радзивилла действовал его генеральный пленипотент; подписан в Вязыни в 1796 году. Опись по дымам: местечко Станьков, 11 деревень (тяглых и боярских) и 28 застенков земян и шляхты — по сводной таблице 460 дымов и 333 души мужского пола (в итоге самого местечка — 37 дымов, в сводной — 36). На каждый дым записан хозяин, в деревнях — с сыновьями, братьями, зятьями и их возрастом; при хозяине — занятие (мельник, коваль, стельмах, арендарь…). Графы хозяйства — кони, волы, пни пчёл, влоки, плацы, морги, панщина и гвалты в днях, дякло (рожь, овёс, гуси, куры, яйца, неводовые нитки) и деньги (чинш, плацовое, морговое, подрощизна, «Wgayne» — сбор на двор в Вязыни) — в подсказке «Хозяйство» у двора. В конце документа — описание повинностей местечка, тяглых, бояр и земян, сводная таблица, посев в трёх фольварках и итог дохода ключа — 27 193 zł. Записи — как в документе, по-польски; «(?)» — неуверенное чтение. Индекс составлен с помощью ИИ; дворы и графы сверены с итогами каждого места.",
+    "be": "Інвентар Станькаўскага ключа Радзівілаў (Мінскі павет) 1795 года. Складзены, калі ключ перайшоў у заклад: даход маёнтка залічаны ў суму закладу Веранікі з князёў Радзівілаў Чапскай, ваяводзіны хэлмінскай, за малалетняга князя Радзівіла дзейнічаў ягоны генеральны пленіпатэнт; падпісаны ў Вязыні ў 1796 годзе. Вопіс па дымах: мястэчка Станькаў, 11 вёсак (цяглых і баярскіх) і 28 засценкаў зямян і шляхты — паводле зводнай табліцы 460 дымоў і 333 душы мужчынскага полу (у выніку самога мястэчка — 37 дымоў, у зводнай — 36). На кожны дым запісаны гаспадар, у вёсках — з сынамі, братамі, зяцямі і іх узростам; пры гаспадару — занятак (млынар, каваль, стальмах, арандар…). Графы гаспадаркі — коні, валы, пні пчол, валокі, пляцы, маргі, паншчына і гвалты ў днях, дзякла (жыта, авёс, гусі, куры, яйкі, невадовыя ніткі) і грошы (чынш, пляцовае, марговае, падрошчына, «Wgayne» — збор на двор у Вязыні) — у падказцы «Гаспадарка» каля двара. У канцы дакумента — апісанне павіннасцяў мястэчка, цяглых, баяр і зямян, зводная табліца, сяўба ў трох фальварках і вынік даходу ключа — 27 193 zł. Запісы — як у дакуменце, па-польску; «(?)» — няпэўнае чытанне. Індэкс складзены з дапамогай ШІ; двары і графы звераны з вынікамі кожнага месца.",
+    "en": "Inventory of the Radziwiłł estate (klucz) of Stańkava, Minsk district, 1795. It was drawn up when the estate passed into pledge: its income was set against the pledge sum of Weronika née Princess Radziwiłł Czapska, wife of the Palatine of Chełmno, while the minor Prince Radziwiłł was represented by his general plenipotentiary; signed at Viazyń in 1796. It lists households (dymy) of the small town of Stańków, 11 villages (serf and boyar) and 28 zaścianki of the ziemianie and petty gentry — 460 households and 333 males by the summary table (the town's own total gives 37 households, the summary 36). For each household the head is named, in villages with sons, brothers, sons-in-law and their ages, and sometimes a trade (miller, smith, wheelwright, leaseholder…). Holding columns — horses, oxen, beehives, włóki, plots, morgi, corvée and gwałty in days, dues in kind (rye, oats, geese, hens, eggs, net thread) and money (rent, plot and morg dues, podroszczyzna, “Wgayne”, a levy for the Viazyń manor) — appear in the “Holding” tooltip by the household. The document ends with a description of the duties of townspeople, serfs, boyars and ziemianie, a summary table, the sowing in three folwarks and the estate's total income, 27,193 zł. Entries keep the Polish of the document; “(?)” marks an uncertain reading. The index was made with AI; households and columns were checked against each place's totals."
+   },
+   "csv": {
+    "zhiteli": "data/docs/stk-inv/zhiteli.csv",
+    "itogi": "data/docs/stk-inv/itogi.csv",
+    "familii": "data/docs/stk-inv/familii.csv"
+   },
+   "finds": [
+    {
+     "kind": "record",
+     "date": "1795–1796",
+     "source": "AGAD, AR XXV 4016, с. 26",
+     "tag": {
+      "ru": "Ключ в залоге",
+      "be": "Ключ у закладзе",
+      "en": "An estate in pledge"
+     },
+     "text": {
+      "ru": "Инвентарь составлен, когда Станьковский ключ отошёл в залог: годовой доход имения (27 193 zł) засчитан в сумму залога Вероники из князей Радзивиллов Чапской, воеводши хелминской. За малолетнего князя Радзивилла, сына подкомория литовского, договор заключал его генеральный пленипотент. Один экземпляр инвентаря остался «на грунте», другой ушёл в архив князя; подпись — в Вязыни, 1796 год.",
+      "be": "Інвентар складзены, калі Станькаўскі ключ перайшоў у заклад: гадавы даход маёнтка (27 193 zł) залічаны ў суму закладу Веранікі з князёў Радзівілаў Чапскай, ваяводзіны хэлмінскай. За малалетняга князя Радзівіла, сына падкаморага літоўскага, дамову заключаў ягоны генеральны пленіпатэнт. Адзін асобнік інвентара застаўся «на грунце», другі пайшоў у архіў князя; подпіс — у Вязыні, 1796 год.",
+      "en": "The inventory was drawn up when the Stańkava estate passed into pledge: its yearly income (27,193 zł) was set against the pledge held by Weronika née Princess Radziwiłł Czapska, wife of the Palatine of Chełmno. The minor Prince Radziwiłł, son of the Lithuanian Chamberlain, was represented by his general plenipotentiary. One copy stayed on the estate, the other went to the prince’s archive; signed at Viazyń, 1796."
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1795",
+     "source": "AGAD, AR XXV 4016, с. 23",
+     "tag": {
+      "ru": "Погорельцам — всем миром",
+      "be": "Пагарэльцам — усім мірам",
+      "en": "Everyone helps after a fire"
+     },
+     "text": {
+      "ru": "Если пожар случится в какой-либо деревне или застенке, все крестьяне «без żadney excepcyi», от земян до тяглых, обязаны «na zawsze» помогать: возить лес из пущи и ставить постройки погорельцам.",
+      "be": "Калі пажар здарыцца ў нейкай вёсцы ці засценку, усе сяляне «без żadney excepcyi», ад зямян да цяглых, абавязаныя «na zawsze» дапамагаць: вазіць лес з пушчы і ставіць будынкі пагарэльцам.",
+      "en": "If fire struck any village or zaścianek, all peasants “without any exception”, from ziemianie to serfs, were bound “forever” to help: to haul timber from the forest and put up buildings for those burnt out."
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1795",
+     "source": "AGAD, AR XXV 4016, с. 21",
+     "tag": {
+      "ru": "Один остаётся стеречь огонь",
+      "be": "Адзін застаецца сцерагчы агонь",
+      "en": "One stays home to watch the fire"
+     },
+     "text": {
+      "ru": "На гвалты — пять в жниво и один в пахоту — выходили всей хатой, оставляя в ней только одного человека «dla pilnowania Ognia». Освобождены очень старые и дети, которым нет двенадцати лет.",
+      "be": "На гвалты — пяць у жніво і адзін у ворыва — выходзілі ўсёй хатай, пакідаючы ў ёй толькі аднаго чалавека «dla pilnowania Ognia». Вызваленыя вельмі старыя і дзеці, якім няма дванаццаці гадоў.",
+      "en": "For the gwałty — five at harvest and one at ploughing — the whole household went out, leaving only one person at home “to watch the fire”. The very old and children under twelve were exempt."
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1795",
+     "source": "AGAD, AR XXV 4016, с. 22",
+     "tag": {
+      "ru": "Очередь земян",
+      "be": "Чарга зямян",
+      "en": "The ziemianie’s rota"
+     },
+     "text": {
+      "ru": "Земяне Станьковского фундуша приезжали «на резиденцию» по двое и сменялись каждые три дня. Следили за очередью хорунжие: если кому-то окажут «фавор», виноватых карают снятием с хорунжества.",
+      "be": "Зямяне Станькаўскага фундуша прыязджалі «на рэзідэнцыю» па двое і змяняліся кожныя тры дні. Сачылі за чаргой харунжыя: калі каму-небудзь акажуць «фавор», вінаватых караюць зняццем з харунжаства.",
+      "en": "The ziemianie of the Stańkava fund came to the residence two at a time, changing every three days. The chorążowie kept the rota; showing anyone “favour” was punished by removal from the post."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 4016",
+     "doc": "Inwentarz Klucza Stańkowskiego 1795 (pow. miński)",
+     "years": "1795",
+     "leaves": "с. 2–26",
+     "records": "жители 655",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Jan Kabay",
+     "sex": "m",
+     "what": {
+      "ru": "инвентарь 1795",
+      "be": "інвентар 1795",
+      "en": "inventory, 1795"
+     },
+     "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/stk-inv-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/stk-inv.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/stk-inv/zhiteli.csv"
+    }
+   ],
+   "kindWord": {
+    "ru": "инвентарь",
+    "be": "інвентар",
+    "en": "inventory"
+   },
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "tabShort": {
+    "ru": "инв.",
+    "be": "інв.",
+    "en": "inv."
+   },
+   "year": "1795",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Самодуровщина"
+    ],
+    "main": [
+     "Самодуровщина"
+    ],
+    "year": "1795"
+   },
+   "findKeys": null,
+   "siblings": [
+    "stankava",
+    "kamienka-stankava",
+    "mohlovna-stankava",
+    "barysauscyna-stankava",
+    "hluchouscyna-stankava",
+    "lachavicy-stankava",
+    "dabryniova",
+    "skvarcy-stankava",
+    "klosauscyna-stankava",
+    "malyja-harochaviscy",
+    "mihdalavicy-stankava",
+    "lapcievicy-stankava",
+    "hrynkouscyna-stankava",
+    "bahdanauscyna-stankava",
+    "zylicy-stankava",
+    "lucisca-stankava",
+    "lukasyna-stankava",
+    "sabunieuscyna-stankava",
+    "zahorauscyna-stankava",
+    "sakolscyna-stankava",
+    "krasny-vuhal-stankava",
+    "bobki-stankava",
+    "taukacouscyna-stankava",
+    "barki-stankava",
+    "samodurovna-stankava",
+    "carna-stankava",
+    "padubje-stankava",
+    "viasioly-vuhal-stankava",
+    "studzianka-stankava",
+    "sudniki-stankava",
+    "lichacouscyna-stankava",
+    "ploskaje-stankava",
+    "harbuzy-stankava",
+    "lisauscyna-stankava",
+    "licviany-stankava",
+    "satanauscyna-stankava",
+    "narejki",
+    "bzezanscyna-stankava",
+    "kaza-stankava"
+   ],
+   "srcYear": "1795",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ],
  "lat": null,
  "lng": null,
  "region": {

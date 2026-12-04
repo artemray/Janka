@@ -3884,6 +3884,21 @@
     "households": 18,
     "m": 24,
     "f": 0
+   },
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 20,
+    "households": 19,
+    "m": 20,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
    }
   ],
   "page": true,
@@ -23132,6 +23147,21 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 11,
+    "households": 3,
+    "m": 11,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
    }
   ],
   "page": true,
@@ -23185,6 +23215,21 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 90,
+    "households": 42,
+    "m": 90,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
    }
   ],
   "page": true,
@@ -24929,6 +24974,21 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 37,
+    "households": 36,
+    "m": 37,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
    }
   ],
   "page": true,
@@ -32171,10 +32231,25 @@
   "lat": 53.627606,
   "lng": 27.212529,
   "parish": "stankava",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 43,
+    "households": 18,
+    "m": 43,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
   "page": true,
   "alt": "Каменка Kamienka",
-  "manual": true,
   "region": {
    "ru": "Минский уезд, Минская губерния",
    "be": "Мінскі павет, Мінская губерня",
@@ -32221,10 +32296,25 @@
   "lat": 53.63328,
   "lng": 27.2691,
   "parish": "stankava",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 49,
+    "households": 20,
+    "m": 49,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
   "page": true,
   "alt": "Мигдаловичи Мігдалавічы Mihdałavičy",
-  "manual": true,
   "region": {
    "ru": "Минский уезд, Минская губерния",
    "be": "Мінскі павет, Мінская губерня",
@@ -32246,10 +32336,25 @@
   "lat": 53.617959,
   "lng": 27.19109,
   "parish": "stankava",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 27,
+    "households": 15,
+    "m": 27,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
   "page": true,
   "alt": "Ляховичи Ляхавічы Lachavičy",
-  "manual": true,
   "region": {
    "ru": "Минский уезд, Минская губерния",
    "be": "Мінскі павет, Мінская губерня",
@@ -32321,10 +32426,25 @@
   "lat": 53.65164,
   "lng": 27.278776,
   "parish": "stankava",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 8,
+    "households": 6,
+    "m": 8,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
   "page": true,
   "alt": "Гриньковщина Грынькоўшчына Hryńkoŭščyna Гринковщина",
-  "manual": true,
   "region": {
    "ru": "Минский уезд, Минская губерния",
    "be": "Мінскі павет, Мінская губерня",
@@ -32346,10 +32466,25 @@
   "lat": 53.648977,
   "lng": 27.288409,
   "parish": "stankava",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 30,
+    "households": 11,
+    "m": 30,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
   "page": true,
   "alt": "Лаптевичи (ныне Васильково) Лаптевичи Лапцевічы Łapcievičy",
-  "manual": true,
   "region": {
    "ru": "Минский уезд, Минская губерния",
    "be": "Мінскі павет, Мінская губерня",
@@ -32496,10 +32631,25 @@
   "lat": 53.638873,
   "lng": 27.358009,
   "parish": "stankava",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 35,
+    "households": 15,
+    "m": 35,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
   "page": true,
   "alt": "Скворцы Скварцы Skvarcy Сыворцы",
-  "manual": true,
   "region": {
    "ru": "Минский уезд, Минская губерния",
    "be": "Мінскі павет, Мінская губерня",
@@ -32596,10 +32746,25 @@
   "lat": null,
   "lng": null,
   "parish": "stankava",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 17,
+    "households": 12,
+    "m": 17,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
   "page": true,
   "alt": "Могилёвщина Mohиlovщиna Маганевщина Могалевщина",
-  "manual": true,
   "region": {
    "ru": "Минский уезд, Минская губерния",
    "be": "Мінскі павет, Мінская губерня",
@@ -32621,10 +32786,25 @@
   "lat": null,
   "lng": null,
   "parish": "stankava",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 16,
+    "households": 16,
+    "m": 16,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
   "page": true,
   "alt": "Самодуровщина, застенок Самодуровщина Samodurovщиna  застенок Самодуровщина",
-  "manual": true,
   "region": {
    "ru": "Минский уезд, Минская губерния",
    "be": "Мінскі павет, Мінская губерня",
@@ -58179,6 +58359,1086 @@
    "ru": "Хойникская волость, Речицкий уезд",
    "be": "Хойніцкая воласць, Рэчыцкі павет",
    "en": "Chojnickaja volost, Rečycki district"
+  }
+ },
+ {
+  "id": "barysauscyna-stankava",
+  "name": {
+   "ru": "Борисовщина",
+   "be": "Барысаўшчына",
+   "en": "Barysaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 9,
+    "households": 4,
+    "m": 9,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Борисовщина Барысаўшчына Barysaŭščyna Borysowszczyzna",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "hluchouscyna-stankava",
+  "name": {
+   "ru": "Глуховщина",
+   "be": "Глухоўшчына",
+   "en": "Hłuchoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.633649,
+  "lng": 27.166702,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 11,
+    "households": 5,
+    "m": 11,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Глуховщина Глухоўшчына Hłuchoŭščyna Głuchowszczyzna",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "klosauscyna-stankava",
+  "name": {
+   "ru": "Клосовщина",
+   "be": "Клосаўшчына",
+   "en": "Kłosaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 17,
+    "households": 6,
+    "m": 17,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Клосовщина Клосаўшчына Kłosaŭščyna Kłosowszczyzna",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "bahdanauscyna-stankava",
+  "name": {
+   "ru": "Богдановщина",
+   "be": "Багданаўшчына",
+   "en": "Bahdanaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.657313,
+  "lng": 27.284919,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "m": 8,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Богдановщина Багданаўшчына Bahdanaŭščyna Bohdanowszczyzna",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "zylicy-stankava",
+  "name": {
+   "ru": "Жилицы",
+   "be": "Жыліцы",
+   "en": "Žylicy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Жилицы Жыліцы Žylicy Żylice",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "lucisca-stankava",
+  "name": {
+   "ru": "Луцище",
+   "be": "Луцішча",
+   "en": "Łucišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": 9,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Луцище Луцішча Łucišča Luciszcze",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "lukasyna-stankava",
+  "name": {
+   "ru": "Лукашино",
+   "be": "Лукашына",
+   "en": "Łukašyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.664017,
+  "lng": 27.305647,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 20,
+    "households": 18,
+    "m": 20,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Лукашино Лукашына Łukašyna Łukoszyn",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "sabunieuscyna-stankava",
+  "name": {
+   "ru": "Шабуневщина",
+   "be": "Шабунеўшчына",
+   "en": "Šabunieŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.660918,
+  "lng": 27.33419,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 20,
+    "households": 20,
+    "m": 20,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Шабуневщина Шабунеўшчына Šabunieŭščyna Szabuniewszczyzna",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "zahorauscyna-stankava",
+  "name": {
+   "ru": "Загоровщина",
+   "be": "Загораўшчына",
+   "en": "Zahoraŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Загоровщина Загораўшчына Zahoraŭščyna Zahorowszczyzna",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "sakolscyna-stankava",
+  "name": {
+   "ru": "Сакольщина",
+   "be": "Сакольшчына",
+   "en": "Sakolščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.675611,
+  "lng": 27.367238,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 12,
+    "households": 12,
+    "m": 11,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Сакольщина Сакольшчына Sakolščyna Sokolszczyzna",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "krasny-vuhal-stankava",
+  "name": {
+   "ru": "Красный Угол",
+   "be": "Красны Вугал",
+   "en": "Krasny Vuhał"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Красный Угол Красны Вугал Krasny Vuhał Krasny Uhoł",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "bobki-stankava",
+  "name": {
+   "ru": "Бобки",
+   "be": "Бобкі",
+   "en": "Bobki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Бобки Бобкі Bobki",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "taukacouscyna-stankava",
+  "name": {
+   "ru": "Толкачёвщина",
+   "be": "Таўкачоўшчына",
+   "en": "Taŭkačoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.634762,
+  "lng": 27.376991,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 11,
+    "households": 11,
+    "m": 11,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Толкачёвщина Таўкачоўшчына Taŭkačoŭščyna Tołkaczewszczyzna",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "barki-stankava",
+  "name": {
+   "ru": "Борки",
+   "be": "Баркі",
+   "en": "Barki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.569421,
+  "lng": 27.37431,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 14,
+    "households": 14,
+    "m": 14,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Борки Баркі Barki Borki",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "carna-stankava",
+  "name": {
+   "ru": "Чарна",
+   "be": "Чарна",
+   "en": "Čarna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "m": 5,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Чарна Čarna Czarna",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "padubje-stankava",
+  "name": {
+   "ru": "Подубье",
+   "be": "Падуб'е",
+   "en": "Padubje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": 9,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Подубье Падуб'е Padubje Podubie",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "viasioly-vuhal-stankava",
+  "name": {
+   "ru": "Весёлый Угол",
+   "be": "Вясёлы Вугал",
+   "en": "Viasioły Vuhał"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.573626,
+  "lng": 27.17624,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 19,
+    "households": 19,
+    "m": 17,
+    "f": 2,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Весёлый Угол Вясёлы Вугал Viasioły Vuhał Wesoły Uhoł",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "studzianka-stankava",
+  "name": {
+   "ru": "Студянка",
+   "be": "Студзянка",
+   "en": "Studzianka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.575741,
+  "lng": 27.154377,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 7,
+    "households": 6,
+    "m": 7,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Студянка Студзянка Studzianka Ściudzionka(?) Ściudzionka",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "sudniki-stankava",
+  "name": {
+   "ru": "Судники",
+   "be": "Суднікі",
+   "en": "Sudniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "m": 7,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Судники Суднікі Sudniki",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "lichacouscyna-stankava",
+  "name": {
+   "ru": "Лихачёвщина",
+   "be": "Ліхачоўшчына",
+   "en": "Lichačoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.570688,
+  "lng": 27.161037,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 13,
+    "households": 13,
+    "m": 11,
+    "f": 2,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Лихачёвщина Ліхачоўшчына Lichačoŭščyna Lichaczewszczyzna",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "ploskaje-stankava",
+  "name": {
+   "ru": "Плоское",
+   "be": "Плоскае",
+   "en": "Płoskaje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.545603,
+  "lng": 27.180653,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 21,
+    "households": 21,
+    "m": 21,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Плоское Плоскае Płoskaje Płoska",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "harbuzy-stankava",
+  "name": {
+   "ru": "Гарбузы",
+   "be": "Гарбузы",
+   "en": "Harbuzy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.569547,
+  "lng": 27.073685,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 11,
+    "households": 11,
+    "m": 11,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Гарбузы Harbuzy",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "lisauscyna-stankava",
+  "name": {
+   "ru": "Лисовщина",
+   "be": "Лісаўшчына",
+   "en": "Lisaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.739323,
+  "lng": 27.260634,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "m": 8,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Лисовщина Лісаўшчына Lisaŭščyna Lisowszczyzna",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "licviany-stankava",
+  "name": {
+   "ru": "Литвяны",
+   "be": "Ліцвяны",
+   "en": "Licviany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.50983,
+  "lng": 27.13853,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Литвяны Ліцвяны Licviany Litwiany",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "satanauscyna-stankava",
+  "name": {
+   "ru": "Шатановщина",
+   "be": "Шатанаўшчына",
+   "en": "Šatanaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 10,
+    "households": 9,
+    "m": 10,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Шатановщина Шатанаўшчына Šatanaŭščyna Szatanowszczyzna",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "bzezanscyna-stankava",
+  "name": {
+   "ru": "Бжезанщина",
+   "be": "Бжэзаншчына",
+   "en": "Bžezanščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 7,
+    "households": 5,
+    "m": 7,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Бжезанщина Бжэзаншчына Bžezanščyna Brzezańszczyzna",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "kaza-stankava",
+  "name": {
+   "ru": "Коза",
+   "be": "Каза",
+   "en": "Kaza"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "stk-inv-1795",
+    "year": 1795,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1795",
+     "be": "інв. 1795",
+     "en": "inv. 1795"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Коза Каза Kaza Koza",
+  "region": {
+   "ru": "Станьковская волость, Минский уезд",
+   "be": "Станькаўская воласць, Мінскі павет",
+   "en": "Stańkaŭskaja volost, Minski district"
   }
  }
 ]

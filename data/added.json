@@ -1,5 +1,21 @@
 [
  {
+  "key": "d:Инвентарь Станьковского ключа",
+  "title": {
+   "ru": "Инвентарь Станьковского ключа, 1795",
+   "be": "Інвентар Станькаўскага ключа, 1795",
+   "en": "Inventory of the Stańkava estate, 1795"
+  },
+  "code": {
+   "ru": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 4016 · 39 мест · 655 записей",
+   "be": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 4016 · 39 месцаў · 655 запісаў",
+   "en": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 4016 · 39 places · 655 entries"
+  },
+  "href": "derevnja.html?v=dabryniova",
+  "date": "2026-12-04T17:11:55+01:00",
+  "n": 655
+ },
+ {
   "key": "d:Похозяйственная книга",
   "title": {
    "ru": "Похозяйственная книга, 1930",

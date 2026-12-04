@@ -1,0 +1,518 @@
+{
+ "_": "Инвентарь Станьковского ключа 1795 (AGAD, AR XXV 4016; ИИ-индексация 04.12.2026). Места: 13 уже на сайте, 15 по OSM, 12 без точки (сопоставление не установлено).",
+ "key": "stk-inv",
+ "prefix": "SKI",
+ "year": 1795,
+ "volost": "stankauskaja",
+ "places": [
+  {
+   "id": "stankava",
+   "ru": "Станьково",
+   "be": "Станькава",
+   "kind": "town",
+   "as": [
+    "Stankow"
+   ],
+   "alt": [
+    "Stankow"
+   ]
+  },
+  {
+   "id": "kamienka-stankava",
+   "ru": "Каменка",
+   "be": "Каменка",
+   "kind": "village",
+   "as": [
+    "Kamionka"
+   ],
+   "alt": [
+    "Kamionka"
+   ]
+  },
+  {
+   "id": "mohlovna-stankava",
+   "ru": "Могилёвщина",
+   "be": "Могилёвщина",
+   "kind": "village",
+   "as": [
+    "Mogiłowszczyzny Część",
+    "Mogiłowszczyzna (zaśc.)"
+   ],
+   "alt": [
+    "Mogiłowszczyzny Część",
+    "Mogiłowszczyzna"
+   ]
+  },
+  {
+   "id": "barysauscyna-stankava",
+   "ru": "Борисовщина",
+   "be": "Барысаўшчына",
+   "kind": "village",
+   "as": [
+    "Borysowszczyzna"
+   ],
+   "alt": [
+    "Borysowszczyzna"
+   ]
+  },
+  {
+   "id": "hluchouscyna-stankava",
+   "ru": "Глуховщина",
+   "be": "Глухоўшчына",
+   "osm": "243011122",
+   "kind": "village",
+   "as": [
+    "Głuchowszczyzna"
+   ],
+   "alt": [
+    "Głuchowszczyzna"
+   ]
+  },
+  {
+   "id": "lachavicy-stankava",
+   "ru": "Ляховичи",
+   "be": "Ляхавічы",
+   "kind": "village",
+   "as": [
+    "Łachowicze"
+   ],
+   "alt": [
+    "Łachowicze"
+   ]
+  },
+  {
+   "id": "dabryniova",
+   "ru": "Добринёво",
+   "be": "Дабрынёва",
+   "kind": "village",
+   "as": [
+    "Dobryniew"
+   ],
+   "alt": [
+    "Dobryniew"
+   ]
+  },
+  {
+   "id": "skvarcy-stankava",
+   "ru": "Скворцы",
+   "be": "Скварцы",
+   "kind": "village",
+   "as": [
+    "Skwarce"
+   ],
+   "alt": [
+    "Skwarce"
+   ]
+  },
+  {
+   "id": "klosauscyna-stankava",
+   "ru": "Клосовщина",
+   "be": "Клосаўшчына",
+   "kind": "village",
+   "as": [
+    "Kłosowszczyzna"
+   ],
+   "alt": [
+    "Kłosowszczyzna"
+   ]
+  },
+  {
+   "id": "malyja-harochaviscy",
+   "ru": "Малые Гороховищи",
+   "be": "Малыя Гарохавішчы",
+   "kind": "village",
+   "as": [
+    "Horochowiszcze"
+   ],
+   "alt": [
+    "Horochowiszcze"
+   ]
+  },
+  {
+   "id": "mihdalavicy-stankava",
+   "ru": "Мигдаловичи",
+   "be": "Мігдалавічы",
+   "kind": "village",
+   "as": [
+    "Migdałowicze"
+   ],
+   "alt": [
+    "Migdałowicze"
+   ]
+  },
+  {
+   "id": "lapcievicy-stankava",
+   "ru": "Лаптевичи",
+   "be": "Лапцевічы",
+   "kind": "village",
+   "as": [
+    "Łapciewicze"
+   ],
+   "alt": [
+    "Łapciewicze"
+   ]
+  },
+  {
+   "id": "hrynkouscyna-stankava",
+   "ru": "Гриньковщина",
+   "be": "Грынькоўшчына",
+   "kind": "village",
+   "as": [
+    "Hrynkowszczyzna"
+   ],
+   "alt": [
+    "Hrynkowszczyzna"
+   ]
+  },
+  {
+   "id": "bahdanauscyna-stankava",
+   "ru": "Богдановщина",
+   "be": "Багданаўшчына",
+   "osm": "243011137",
+   "kind": "village",
+   "as": [
+    "Bohdanowszczyzna"
+   ],
+   "alt": [
+    "Bohdanowszczyzna"
+   ]
+  },
+  {
+   "id": "zylicy-stankava",
+   "ru": "Жилицы",
+   "be": "Жыліцы",
+   "kind": "village",
+   "as": [
+    "Żylice"
+   ],
+   "alt": [
+    "Żylice"
+   ]
+  },
+  {
+   "id": "lucisca-stankava",
+   "ru": "Луцище",
+   "be": "Луцішча",
+   "kind": "village",
+   "as": [
+    "Luciszcze"
+   ],
+   "alt": [
+    "Luciszcze"
+   ]
+  },
+  {
+   "id": "lukasyna-stankava",
+   "ru": "Лукашино",
+   "be": "Лукашына",
+   "osm": "2936558831",
+   "kind": "village",
+   "as": [
+    "Łukoszyn"
+   ],
+   "alt": [
+    "Łukoszyn"
+   ]
+  },
+  {
+   "id": "sabunieuscyna-stankava",
+   "ru": "Шабуневщина",
+   "be": "Шабунеўшчына",
+   "osm": "243009865",
+   "kind": "village",
+   "as": [
+    "Szabuniewszczyzna"
+   ],
+   "alt": [
+    "Szabuniewszczyzna"
+   ]
+  },
+  {
+   "id": "zahorauscyna-stankava",
+   "ru": "Загоровщина",
+   "be": "Загораўшчына",
+   "kind": "village",
+   "as": [
+    "Zahorowszczyzna"
+   ],
+   "alt": [
+    "Zahorowszczyzna"
+   ]
+  },
+  {
+   "id": "sakolscyna-stankava",
+   "ru": "Сакольщина",
+   "be": "Сакольшчына",
+   "osm": "243009855",
+   "kind": "village",
+   "as": [
+    "Sokolszczyzna"
+   ],
+   "alt": [
+    "Sokolszczyzna"
+   ]
+  },
+  {
+   "id": "krasny-vuhal-stankava",
+   "ru": "Красный Угол",
+   "be": "Красны Вугал",
+   "kind": "village",
+   "as": [
+    "Krasny Uhoł"
+   ],
+   "alt": [
+    "Krasny Uhoł"
+   ]
+  },
+  {
+   "id": "bobki-stankava",
+   "ru": "Бобки",
+   "be": "Бобкі",
+   "kind": "village",
+   "as": [
+    "Bobki"
+   ],
+   "alt": [
+    "Bobki"
+   ]
+  },
+  {
+   "id": "taukacouscyna-stankava",
+   "ru": "Толкачёвщина",
+   "be": "Таўкачоўшчына",
+   "osm": "243009862",
+   "kind": "village",
+   "as": [
+    "Tołkaczewszczyzna"
+   ],
+   "alt": [
+    "Tołkaczewszczyzna"
+   ]
+  },
+  {
+   "id": "barki-stankava",
+   "ru": "Борки",
+   "be": "Баркі",
+   "osm": "243009924",
+   "kind": "village",
+   "as": [
+    "Borki"
+   ],
+   "alt": [
+    "Borki"
+   ]
+  },
+  {
+   "id": "samodurovna-stankava",
+   "ru": "Самодуровщина",
+   "be": "Самодуровщина",
+   "kind": "village",
+   "as": [
+    "Samodurowszczyzna"
+   ],
+   "alt": [
+    "Samodurowszczyzna"
+   ]
+  },
+  {
+   "id": "carna-stankava",
+   "ru": "Чарна",
+   "be": "Чарна",
+   "kind": "village",
+   "as": [
+    "Czarna"
+   ],
+   "alt": [
+    "Czarna"
+   ]
+  },
+  {
+   "id": "padubje-stankava",
+   "ru": "Подубье",
+   "be": "Падуб'е",
+   "kind": "village",
+   "as": [
+    "Podubie"
+   ],
+   "alt": [
+    "Podubie"
+   ]
+  },
+  {
+   "id": "viasioly-vuhal-stankava",
+   "ru": "Весёлый Угол",
+   "be": "Вясёлы Вугал",
+   "osm": "243011039",
+   "kind": "village",
+   "as": [
+    "Wesoły Uhoł"
+   ],
+   "alt": [
+    "Wesoły Uhoł"
+   ]
+  },
+  {
+   "id": "studzianka-stankava",
+   "ru": "Студянка",
+   "be": "Студзянка",
+   "osm": "2584678537",
+   "kind": "village",
+   "as": [
+    "Ściudzionka(?)"
+   ],
+   "alt": [
+    "Ściudzionka"
+   ]
+  },
+  {
+   "id": "sudniki-stankava",
+   "ru": "Судники",
+   "be": "Суднікі",
+   "kind": "village",
+   "as": [
+    "Sudniki"
+   ],
+   "alt": [
+    "Sudniki"
+   ]
+  },
+  {
+   "id": "lichacouscyna-stankava",
+   "ru": "Лихачёвщина",
+   "be": "Ліхачоўшчына",
+   "osm": "243011042",
+   "kind": "village",
+   "as": [
+    "Lichaczewszczyzna"
+   ],
+   "alt": [
+    "Lichaczewszczyzna"
+   ]
+  },
+  {
+   "id": "ploskaje-stankava",
+   "ru": "Плоское",
+   "be": "Плоскае",
+   "osm": "243011028",
+   "kind": "village",
+   "as": [
+    "Płoska"
+   ],
+   "alt": [
+    "Płoska"
+   ]
+  },
+  {
+   "id": "harbuzy-stankava",
+   "ru": "Гарбузы",
+   "be": "Гарбузы",
+   "osm": "243005221",
+   "kind": "village",
+   "as": [
+    "Harbuzy"
+   ],
+   "alt": [
+    "Harbuzy"
+   ]
+  },
+  {
+   "id": "lisauscyna-stankava",
+   "ru": "Лисовщина",
+   "be": "Лісаўшчына",
+   "osm": "243011173",
+   "kind": "village",
+   "as": [
+    "Lisowszczyzna"
+   ],
+   "alt": [
+    "Lisowszczyzna"
+   ]
+  },
+  {
+   "id": "licviany-stankava",
+   "ru": "Литвяны",
+   "be": "Ліцвяны",
+   "osm": "243007859",
+   "kind": "village",
+   "as": [
+    "Litwiany"
+   ],
+   "alt": [
+    "Litwiany"
+   ]
+  },
+  {
+   "id": "satanauscyna-stankava",
+   "ru": "Шатановщина",
+   "be": "Шатанаўшчына",
+   "kind": "village",
+   "as": [
+    "Szatanowszczyzna"
+   ],
+   "alt": [
+    "Szatanowszczyzna"
+   ]
+  },
+  {
+   "id": "narejki",
+   "ru": "Нарейки",
+   "be": "Нарэйкі",
+   "kind": "village",
+   "as": [
+    "Nareyki"
+   ],
+   "alt": [
+    "Nareyki"
+   ]
+  },
+  {
+   "id": "bzezanscyna-stankava",
+   "ru": "Бжезанщина",
+   "be": "Бжэзаншчына",
+   "kind": "village",
+   "as": [
+    "Brzezańszczyzna"
+   ],
+   "alt": [
+    "Brzezańszczyzna"
+   ]
+  },
+  {
+   "id": "kaza-stankava",
+   "ru": "Коза",
+   "be": "Каза",
+   "kind": "village",
+   "as": [
+    "Koza"
+   ],
+   "alt": [
+    "Koza"
+   ]
+  }
+ ],
+ "doc": {
+  "title": {
+   "ru": "Инвентарь Станьковского ключа",
+   "be": "Інвентар Станькаўскага ключа",
+   "en": "Inventory of the Stańkava estate"
+  },
+  "subtitle": {
+   "ru": "1795 · Минский повет",
+   "be": "1795 · Мінскі павет",
+   "en": "1795 · Minsk district"
+  },
+  "description": {
+   "ru": "Инвентарь Станьковского ключа Радзивиллов (Минский повет) 1795 года. Составлен, когда ключ отошёл в залог: доход имения засчитан в сумму залога Вероники из князей Радзивиллов Чапской, воеводши хелминской, за малолетнего князя Радзивилла действовал его генеральный пленипотент; подписан в Вязыни в 1796 году. Опись по дымам: местечко Станьков, 11 деревень (тяглых и боярских) и 28 застенков земян и шляхты — по сводной таблице 460 дымов и 333 души мужского пола (в итоге самого местечка — 37 дымов, в сводной — 36). На каждый дым записан хозяин, в деревнях — с сыновьями, братьями, зятьями и их возрастом; при хозяине — занятие (мельник, коваль, стельмах, арендарь…). Графы хозяйства — кони, волы, пни пчёл, влоки, плацы, морги, панщина и гвалты в днях, дякло (рожь, овёс, гуси, куры, яйца, неводовые нитки) и деньги (чинш, плацовое, морговое, подрощизна, «Wgayne» — сбор на двор в Вязыни) — в подсказке «Хозяйство» у двора. В конце документа — описание повинностей местечка, тяглых, бояр и земян, сводная таблица, посев в трёх фольварках и итог дохода ключа — 27 193 zł. Записи — как в документе, по-польски; «(?)» — неуверенное чтение. Индекс составлен с помощью ИИ; дворы и графы сверены с итогами каждого места.",
+   "be": "Інвентар Станькаўскага ключа Радзівілаў (Мінскі павет) 1795 года. Складзены, калі ключ перайшоў у заклад: даход маёнтка залічаны ў суму закладу Веранікі з князёў Радзівілаў Чапскай, ваяводзіны хэлмінскай, за малалетняга князя Радзівіла дзейнічаў ягоны генеральны пленіпатэнт; падпісаны ў Вязыні ў 1796 годзе. Вопіс па дымах: мястэчка Станькаў, 11 вёсак (цяглых і баярскіх) і 28 засценкаў зямян і шляхты — паводле зводнай табліцы 460 дымоў і 333 душы мужчынскага полу (у выніку самога мястэчка — 37 дымоў, у зводнай — 36). На кожны дым запісаны гаспадар, у вёсках — з сынамі, братамі, зяцямі і іх узростам; пры гаспадару — занятак (млынар, каваль, стальмах, арандар…). Графы гаспадаркі — коні, валы, пні пчол, валокі, пляцы, маргі, паншчына і гвалты ў днях, дзякла (жыта, авёс, гусі, куры, яйкі, невадовыя ніткі) і грошы (чынш, пляцовае, марговае, падрошчына, «Wgayne» — збор на двор у Вязыні) — у падказцы «Гаспадарка» каля двара. У канцы дакумента — апісанне павіннасцяў мястэчка, цяглых, баяр і зямян, зводная табліца, сяўба ў трох фальварках і вынік даходу ключа — 27 193 zł. Запісы — як у дакуменце, па-польску; «(?)» — няпэўнае чытанне. Індэкс складзены з дапамогай ШІ; двары і графы звераны з вынікамі кожнага месца.",
+   "en": "Inventory of the Radziwiłł estate (klucz) of Stańkava, Minsk district, 1795. It was drawn up when the estate passed into pledge: its income was set against the pledge sum of Weronika née Princess Radziwiłł Czapska, wife of the Palatine of Chełmno, while the minor Prince Radziwiłł was represented by his general plenipotentiary; signed at Viazyń in 1796. It lists households (dymy) of the small town of Stańków, 11 villages (serf and boyar) and 28 zaścianki of the ziemianie and petty gentry — 460 households and 333 males by the summary table (the town's own total gives 37 households, the summary 36). For each household the head is named, in villages with sons, brothers, sons-in-law and their ages, and sometimes a trade (miller, smith, wheelwright, leaseholder…). Holding columns — horses, oxen, beehives, włóki, plots, morgi, corvée and gwałty in days, dues in kind (rye, oats, geese, hens, eggs, net thread) and money (rent, plot and morg dues, podroszczyzna, “Wgayne”, a levy for the Viazyń manor) — appear in the “Holding” tooltip by the household. The document ends with a description of the duties of townspeople, serfs, boyars and ziemianie, a summary table, the sowing in three folwarks and the estate's total income, 27,193 zł. Entries keep the Polish of the document; “(?)” marks an uncertain reading. The index was made with AI; households and columns were checked against each place's totals."
+  },
+  "code": "AGAD, Archiwum Radziwiłłów, dz. XXV, sygn. 4016",
+  "leaves": "с. 2–26",
+  "srcDoc": "Inwentarz Klucza Stańkowskiego 1795 (pow. miński)",
+  "what": {
+   "ru": "инвентарь 1795",
+   "be": "інвентар 1795",
+   "en": "inventory, 1795"
+  }
+ }
+}
