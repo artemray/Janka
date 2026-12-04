@@ -57968,5 +57968,57 @@
    "en": "Nizkoŭski village council, Kasciukovičy district, Kalinin okrug (1925); now Kasciukovičy district"
   },
   "osmId": "243047643"
+ },
+ {
+  "id": "liaukauscyna-mahilou",
+  "name": {
+   "ru": "Левковщина",
+   "be": "Лёўкаўшчына",
+   "en": "Lioŭkaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.878784,
+  "lng": 30.64115,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Левковщина Лёвковщина Лёўкаўшчына Lioŭkaŭščyna Амхиничский Луполовский",
+  "manual": true,
+  "region": {
+   "ru": "Амхиничский сельсовет, Луполовский район, Могилёвский округ (1925); ныне Могилёвский р-н",
+   "be": "Амхініцкі сельсавет, Лупалаўскі раён, Магілёўская акруга (1925); цяпер Магілёўскі р-н",
+   "en": "Amchinicy village council, Lupałava district, Mahiloŭ okrug (1925); now Mahiloŭ district"
+  },
+  "osmId": "243042469"
+ },
+ {
+  "id": "vialikija-amchinicy",
+  "name": {
+   "ru": "Большие Амхиничи",
+   "be": "Вялікія Амхінічы",
+   "en": "Vialikija Amchiničy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.856636,
+  "lng": 30.663449,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Большие Амхиничи Великие Амхиничи Б. Амхиничи Амхиничи Вялікія Амхінічы Vialikija Amchiničy Луполовский",
+  "manual": true,
+  "region": {
+   "ru": "Амхиничский сельсовет, Луполовский район, Могилёвский округ (1925); ныне Могилёвский р-н",
+   "be": "Амхініцкі сельсавет, Лупалаўскі раён, Магілёўская акруга (1925); цяпер Магілёўскі р-н",
+   "en": "Amchinicy village council, Lupałava district, Mahiloŭ okrug (1925); now Mahiloŭ district"
+  },
+  "osmId": "243042494"
  }
 ]
