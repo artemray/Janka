@@ -2983,25 +2983,16 @@
   "lat": 52.4711,
   "lng": 23.511,
   "coverage": 1,
-  "years": "1883, 1900",
+  "years": "1883",
   "stats": {
-   "b": 0,
+   "b": 10,
    "m": 37,
    "d": 98
   },
   "icon": "img/viarchovicy-icon.webp",
   "page": true,
   "alt": "Верховичи Вярховічы Viarchovičy Wierzchowice Verkhovichi церковь царква Николая Чудотворца Мікалая Каменецкий Брестский",
-  "selective": true,
-  "lists": [
-   "1900"
-  ],
-  "listStats": {
-   "year": "1900",
-   "people": 10,
-   "hh": 0,
-   "places": 4
-  }
+  "selective": true
  },
  {
   "id": "karsakavicy",
