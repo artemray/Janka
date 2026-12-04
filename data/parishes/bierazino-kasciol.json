@@ -1,0 +1,66 @@
+{
+ "id": "bierazino-kasciol",
+ "name": {
+  "ru": "Березино",
+  "be": "Беразіно",
+  "en": "Bierazino"
+ },
+ "church": {
+  "ru": "Березинский костёл · Игуменский уезд",
+  "be": "Беразінскі касцёл · Ігуменскі павет",
+  "en": "Catholic church, Bierazino · Ihumen district"
+ },
+ "rite": "latin",
+ "panorama": "img/bierazino-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический костёл в местечке Березино Игуменского уезда Минской губернии; прихожане — мещане Игумена, Борисова и Минска, дворяне и крестьяне окрестных деревень (Бриялево, Качан, Юревичи, Гоноратово, Сосновое Болото, Ганута, Рованичи и другие). Индекс выборочный: выписки из метрических книг о крещении 1896–1901 годов. Индекс составлен вручную, записи переданы в написании источника.",
+  "be": "Рымска-каталіцкі касцёл у мястэчку Беразіно Ігуменскага павета Мінскай губерні; парафіяне — мяшчане Ігумена, Барысава і Мінска, шляхта і сяляне навакольных вёсак (Брыялева, Качан, Юрэвічы, Ганаратава, Сасновае Балота, Ганута, Раванічы і іншыя). Індэкс выбарачны: выпіскі з метрычных кніг аб хрышчэнні 1896–1901 гадоў. Індэкс складзены ўручную, запісы перададзены ў напісанні крыніцы.",
+  "en": "Roman Catholic church in the town of Bierazino, Ihumen district, Minsk province; parishioners included burghers of Ihumen, Barysaŭ and Minsk, nobles and peasants of nearby villages. Selective index: extracts from baptism registers, 1896–1901. Indexed manually; records are given as spelled in the source."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/bierazino-kasciol/kreshchenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/bierazino-kasciol-1896-1901-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/bierazino-kasciol-1896-1901.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/bierazino-kasciol/kreshchenija.csv"
+  }
+ ],
+ "finds": [],
+ "sources": [
+  {
+   "code": "(шифр не установлен)",
+   "years": "1896–1901",
+   "records": "крещения 60",
+   "link": ""
+  }
+ ],
+ "alt": "Березино Беразіно Bierazino Berezyna Березинский костёл касцёл kościół Игуменский уезд",
+ "senders": [
+  {
+   "name": "Yura M.",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1896–1901",
+    "be": "метрычныя кнігі 1896–1901",
+    "en": "metric books, 1896–1901"
+   },
+   "uid": "g95WbA6oeLgH5hwJBw7F6QOlqn53"
+  }
+ ],
+ "chartNote": {
+  "ru": "выписки из метрик 1896–1901 (выборочный индекс)",
+  "be": "выпіскі з метрык 1896–1901 (выбарачны індэкс)",
+  "en": "extracts from metric books, 1896–1901 (selective index)"
+ }
+}

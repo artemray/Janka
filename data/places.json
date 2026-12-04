@@ -3054,5 +3054,32 @@
   "icon": "img/msciz-icon.webp",
   "page": true,
   "alt": "Мстиж Мсціж Msciž Mścież Mściż Загорное Борисовский"
+ },
+ {
+  "id": "bierazino-kasciol",
+  "name": {
+   "ru": "Березино",
+   "be": "Беразіно",
+   "en": "Bierazino"
+  },
+  "church": {
+   "ru": "Костёл",
+   "be": "Касцёл",
+   "en": "Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.834671,
+  "lng": 28.993817,
+  "coverage": 1,
+  "years": "1896–1901",
+  "stats": {
+   "b": 60,
+   "m": 0,
+   "d": 0
+  },
+  "icon": "img/bierazino-kasciol-icon.webp",
+  "page": true,
+  "alt": "Березино Беразіно Bierazino Berezyna Березинский костёл касцёл kościół Игуменский уезд",
+  "selective": true
  }
 ]
