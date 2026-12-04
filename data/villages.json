@@ -54448,6 +54448,26 @@
     "households": 0,
     "m": 2,
     "f": 0
+   },
+   {
+    "key": "rak-1935-30",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 905,
+    "households": 107,
+    "m": 414,
+    "f": 491
+   },
+   {
+    "key": "rak-1935-31",
+    "year": 1935,
+    "kind": "list",
+    "state": "indexed",
+    "n": 831,
+    "households": 62,
+    "m": 361,
+    "f": 470
    }
   ],
   "page": true,
