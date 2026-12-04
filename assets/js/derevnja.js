@@ -200,7 +200,10 @@
   /* вкладки документов */
   /* много документов — короткие подписи вкладок («инв. 1721», «рев. 1795») */
   const SHORT = docs.length > 6;
-  const tabName = (d) => (SHORT && d.tabShort ? `${pick(d.tabShort)} ${d.year}` : SHORT && d.type === 'conv' ? `${L3('перех.', 'перах.', 'conv.')} ${String(d.year).slice(0, 4)}` : SHORT && !d.asName ? `${d.tab ? pick(d.tab).split(' ')[0].slice(0, 4).toLowerCase() + '.' : d.type === 'inventory' ? L3('инв.', 'інв.', 'inv.') : L3('рев.', 'рэв.', 'rev.')} ${d.year}` : d.asName ? `${d.type === 'inventory' ? L3('Инвентарь', 'Інвентар', 'Inventory') : L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year} · ${pick(d.asName)}` : d.tab ? `${pick(d.tab)} ${d.year}` : d.type === 'inventory' ? `${L3('Инвентарь', 'Інвентар', 'Inventory')} ${d.year}` : `${L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year}`);
+  /* год не дважды (04.12.2026): название вкладки или дела уже может быть с годом («Хозяйства 1916») — тогда «· 1916»/« 1916» не дописывается */
+  const yr2 = (x) => String(x).replace(/(\d{4}(?:[–-]\d{2,4})?)(\s+|\s*·\s*)\1(?!\d)/g, '$1');
+  const tabName = (d) => yr2(_tabName(d));
+  const _tabName = (d) => (SHORT && d.tabShort ? `${pick(d.tabShort)} ${d.year}` : SHORT && d.type === 'conv' ? `${L3('перех.', 'перах.', 'conv.')} ${String(d.year).slice(0, 4)}` : SHORT && !d.asName ? `${d.tab ? pick(d.tab).split(' ')[0].slice(0, 4).toLowerCase() + '.' : d.type === 'inventory' ? L3('инв.', 'інв.', 'inv.') : L3('рев.', 'рэв.', 'rev.')} ${d.year}` : d.asName ? `${d.type === 'inventory' ? L3('Инвентарь', 'Інвентар', 'Inventory') : L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year} · ${pick(d.asName)}` : d.tab ? `${pick(d.tab)} ${d.year}` : d.type === 'inventory' ? `${L3('Инвентарь', 'Інвентар', 'Inventory')} ${d.year}` : `${L3('Ревизия', 'Рэвізія', 'Revision')} ${d.year}`);
   /* одинаковые вкладки (одна ревизия из двух индексов) — с пометкой, чей индекс */
   const tabName2 = (d) => { const n = tabName(d) + (d.joinName ? ` · ${pick(d.joinName)}` : ''); return d.by && docs.some((x) => x !== d && tabName(x) === n) ? `${n} · ${pick(d.by)}` : n; };
   let cur = docs.filter((d) => d.type !== 'conv').pop() || docs[docs.length - 1], page = 0, recs = [], itogi = [], fams = [], dvory = [];
@@ -252,7 +255,7 @@
 
   async function setDoc() {
     const d = cur, inv = d.type === 'inventory', lst = d.type === 'list', cv = d.type === 'conv';
-    $('rev-title').textContent = `${pick(d.title)} · ${d.year}${d.asName ? ` · ${L3('здесь записано как', 'тут запісана як', 'recorded here as')} ${pick(d.asName)}` : ''}`;
+    $('rev-title').textContent = `${String(pick(d.title)).includes(String(d.year)) ? pick(d.title) : `${pick(d.title)} · ${d.year}`}${d.asName ? ` · ${L3('здесь записано как', 'тут запісана як', 'recorded here as')} ${pick(d.asName)}` : ''}`;
     /* о документе */
     const pi = d.placeInfo;
     const sibs = (d.siblings || []).filter((x) => x !== v.id).map((x) => vills.find((y) => y.id === x)).filter(Boolean);
