@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:udziela-kasciol",
+  "title": {
+   "ru": "Удело — список прихожан 1926",
+   "be": "Удзела — спіс парафіян 1926",
+   "en": "Udziela — list of parishioners, 1926"
+  },
+  "code": {
+   "ru": "LVIA, ф. 604, оп. 1, д. 11083 · 2 355 записей",
+   "be": "LVIA, ф. 604, оп. 1, д. 11083 · 2 355 запісаў",
+   "en": "LVIA, ф. 604, оп. 1, д. 11083 · 2 355 entries"
+  },
+  "href": "prihod.html?p=udziela-kasciol",
+  "date": "2026-12-04T23:34:45+01:00",
+  "n": 2355
+ },
+ {
   "key": "p:miory-kasciol",
   "title": {
    "ru": "Миоры — список прихожан 1926",

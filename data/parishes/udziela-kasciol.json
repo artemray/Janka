@@ -1,0 +1,84 @@
+{
+ "id": "udziela-kasciol",
+ "name": {
+  "ru": "Удело",
+  "be": "Удзела",
+  "en": "Udziela"
+ },
+ "church": {
+  "ru": "Удельский костёл · Дисненский уезд",
+  "be": "Удзелаўскі касцёл · Дзісенскі павет",
+  "en": "Udziela church · Dzisna district"
+ },
+ "rite": "latin",
+ "panorama": "img/udziela-kasciol-panorama.webp",
+ "description": {
+  "ru": "Римско-католический приход в деревне Удело (Udział) Дисненского уезда Виленской губернии (в 1926 году — Дисненский повет Виленского воеводства, Глубокский деканат; ныне деревня Удзела Глубокского района Витебской области); по печати прихода — костёл Непорочного Зачатия Девы Марии. Индекс — список прихожан Удельского костёла за 1926 год (LVIA, ф. 604, оп. 1, д. 11083), заверенный настоятелем 20 марта 1926 года: 2355 человек, 462 дворов, 55 мест — деревни, застенки, фольварки, имения и лесничёвки прихода. Индекс составлен с помощью ИИ, записи переданы в написании книги (по-польски); «(?)» — неуверенное прочтение. Нумерация в книге с ошибками писца (последний номер — 2353).",
+  "be": "Рыма-каталіцкая парафія ў вёсцы Удзела (Udział) Дзісенскага павета Віленскай губерні (у 1926 годзе — Дзісенскі павет Віленскага ваяводства, Глыбоцкі дэканат; цяпер вёска Удзела Глыбоцкага раёна Віцебскай вобласці); паводле пячаткі парафіі — касцёл Беззаганнага Зачацця Панны Марыі. Індэкс — спіс парафіян Удзелаўскага касцёла за 1926 год (LVIA, ф. 604, воп. 1, спр. 11083), засведчаны пробашчам 20 сакавіка 1926 года: 2355 чалавек, 462 двароў, 55 месцаў — вёскі, засценкі, фальваркі, маёнткі і лясніцтвы парафіі. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі (па-польску); «(?)» — няпэўнае прачытанне. Нумарацыя ў кнізе з памылкамі пісара (апошні нумар — 2353).",
+  "en": "Roman Catholic parish in the village of Udziela (Udział), Dzisna district, Vilna governorate (in 1926 — Dzisna county, Wilno voivodeship, Głębokie deanery; now the village of Udziela, Hlybokaje district, Viciebsk region); according to the parish seal, the Church of the Immaculate Conception. The index is the list of parishioners of the Udziela church for 1926 (LVIA, f. 604, inv. 1, file 11083), certified by the parish priest on 20 March 1926: 2355 people, 462 households, 55 places — villages, hamlets, manors, estates and forestry lodges of the parish. Indexed with AI; entries keep the spelling of the book (Polish); “(?)” marks an uncertain reading. The scribe’s numbering has errors (the last number is 2353)."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1926 год",
+  "be": "спіс парафіян за 1926 год",
+  "en": "list of parishioners for 1926"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/udziela-kasciol-1926-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/udziela-kasciol-1926.xlsx"
+  },
+  {
+   "label": "CSV · 1926",
+   "href": "data/parishes/udziela-kasciol/prihozhane-1926.csv"
+  }
+ ],
+ "alt": "Удело Удзела Вудзела Udziela Udział Udzial Udelo костёл касцёл kościół прихожане Удельский костёл Непорочного Зачатия Глубокский деканат Дисненский уезд",
+ "sources": [
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 11083",
+   "years": "1926",
+   "records": "прихожане 2355",
+   "link": "",
+   "leaves": "стр. 1–64"
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ],
+ "lists": [
+  {
+   "year": "1926",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/udziela-kasciol/prihozhane-1926.csv",
+   "placesCsv": "data/parishes/udziela-kasciol/mesta-1926.csv"
+  }
+ ]
+}

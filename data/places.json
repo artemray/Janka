@@ -3264,5 +3264,37 @@
    "hh": 947,
    "places": 141
   }
+ },
+ {
+  "id": "udziela-kasciol",
+  "name": {
+   "ru": "Удело",
+   "be": "Удзела",
+   "en": "Udziela"
+  },
+  "church": {
+   "ru": "Костёл Непорочного Зачатия Девы Марии",
+   "be": "Касцёл Беззаганнага Зачацця Панны Марыі",
+   "en": "Church of the Immaculate Conception"
+  },
+  "rite": "latin",
+  "lat": 55.210256,
+  "lng": 27.561366,
+  "coverage": 1,
+  "years": "1926",
+  "stats": null,
+  "icon": "img/udziela-kasciol-icon.webp",
+  "page": true,
+  "alt": "Удело Удзела Вудзела Udziela Udział Udzial Udelo костёл касцёл kościół прихожане Удельский костёл Непорочного Зачатия Глубокский деканат Дисненский уезд",
+  "selective": true,
+  "lists": [
+   "1926"
+  ],
+  "listStats": {
+   "year": "1926",
+   "people": 2355,
+   "hh": 462,
+   "places": 55
+  }
  }
 ]
