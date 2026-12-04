@@ -22,7 +22,7 @@
   python3 tools/zagruzka.py tablica КЛЮЧ ID   — прописать id новой Google-таблицы документу (без «local»)
   python3 tools/zagruzka.py vypusk            — перед выкладкой: новая версия ?v= и var V во всех HTML, version.txt,
                                                 tools/added.py (страницы документов, поиск)
-Порядок шагов треда — в памятке dokumenty/pamjatka.md (и docs/pamjatka.md в репозитории)."""
+Порядок шагов — в памятке проекта claude/pamjatka.md; выкладка — только vylozhit (vypusk сам не запускать)."""
 import argparse, csv, datetime, glob, json, os, re, subprocess, sys
 import openpyxl
 
