@@ -1,0 +1,108 @@
+{
+ "id": "turyn",
+ "name": {
+  "ru": "Турин",
+  "be": "Турын",
+  "en": "Turyn"
+ },
+ "church": {
+  "ru": "Туринская церковь · Игуменский уезд",
+  "be": "Турынская царква · Ігуменскі павет",
+  "en": "Church of Turyn · Ihumien district"
+ },
+ "rite": "east",
+ "panorama": "img/turyn-panorama.webp",
+ "description": {
+  "ru": "Преображенская церковь в селе Турин Игуменского уезда (ныне Пуховичский район). В индексе — метрические книги 1796–1865 годов: крещения 2965, браки 742, погребения 1992 записи. Книги 1796–1797 годов сохранились не полностью. Индекс составлен по микрофильмам метрических книг: Іван Кляўко (2023), дополнил и сверил Зьміцер Касьцюкевіч (2024), выписки за 1802 год — Вольга Тарасік. В крещениях дата — дата рождения. У части записей «скан ↗» ведёт на кадр книги.",
+  "be": "Праабражэнская царква ў сяле Турын Ігуменскага павета (цяпер Пухавіцкі раён). У індэксе — метрычныя кнігі 1796–1865 гадоў: хрышчэнні 2965, шлюбы 742, пахаванні 1992 запісы. Кнігі 1796–1797 гадоў захаваліся не цалкам. Індэкс складзены па мікрафільмах метрычных кніг: Іван Кляўко (2023), дапоўніў і зверыў Зьміцер Касьцюкевіч (2024), выпіскі за 1802 год — Вольга Тарасік. У хрышчэннях дата — дата нараджэння. У часткі запісаў «скан ↗» вядзе на кадр кнігі.",
+  "en": "The Church of the Transfiguration in the village of Turyn, Ihumien district (now Puchavičy district). The index covers the metric books of 1796–1865: 2,965 baptisms, 742 marriages and 1,992 burials. The books of 1796–1797 survive only in part. The index was made from microfilms of the registers by Ivan Klaŭko (2023), extended and checked by Zmicier Kaściukievič (2024); extracts for 1802 by Volha Tarasik. For baptisms the date is the date of birth. For some entries “scan ↗” opens the page of the book."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/turyn/kreshchenija.csv",
+  "braki": "data/parishes/turyn/braki.csv",
+  "pogrebenija": "data/parishes/turyn/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/turyn-1796-1865-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/turyn-1796-1865.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/turyn/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/turyn/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/turyn/pogrebenija.csv"
+  }
+ ],
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 554",
+   "years": "1796–1797",
+   "records": "крещения 18, браки 7, погребения 6",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13 (шифры дел по годам не установлены)",
+   "years": "1798–1865",
+   "records": "крещения 2922, браки 729, погребения 1952",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 1076, оп. 1, д. 13",
+   "years": "1802",
+   "records": "крещения 25, браки 6, погребения 34",
+   "link": ""
+  }
+ ],
+ "alt": "Турин Турын Turyn Туринская Преображенская Игуменский Пуховичи",
+ "senders": [
+  {
+   "name": "Зьміцер Касьцюкевіч",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1796–1865",
+    "be": "метрычныя кнігі 1796–1865",
+    "en": "metric books, 1796–1865"
+   },
+   "uid": "ATLolZjLlRagr2DpnFRX1FM2KbO2"
+  },
+  {
+   "name": "Іван Кляўко",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "индекс метрических книг 1798–1865 (2023)",
+    "be": "індэкс метрычных кніг 1798–1865 (2023)",
+    "en": "index of metric books, 1798–1865 (2023)"
+   }
+  },
+  {
+   "name": "Вольга Тарасік",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "выписки за 1802 год",
+    "be": "выпіскі за 1802 год",
+    "en": "extracts for 1802"
+   }
+  }
+ ],
+ "chartNote": {
+  "ru": "книги 1796–1797 годов — не полностью",
+  "be": "кнігі 1796–1797 гадоў — не цалкам",
+  "en": "the books of 1796–1797 are incomplete"
+ }
+}

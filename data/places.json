@@ -2940,5 +2940,31 @@
   "page": true,
   "alt": "Могилёв Магілёў Mahiloŭ Mohylew Mogilev еврейская община яўрэйская абшчына кагал kahal Jewish",
   "selective": true
+ },
+ {
+  "id": "turyn",
+  "name": {
+   "ru": "Турин",
+   "be": "Турын",
+   "en": "Turyn"
+  },
+  "church": {
+   "ru": "Туринская церковь",
+   "be": "Турынская царква",
+   "en": "Church of Turyn"
+  },
+  "rite": "east",
+  "lat": 53.58581,
+  "lng": 28.24015,
+  "coverage": 1,
+  "years": "1796–1865",
+  "stats": {
+   "b": 2965,
+   "m": 742,
+   "d": 1992
+  },
+  "icon": "img/turyn-icon.webp",
+  "page": true,
+  "alt": "Турин Турын Turyn Туринская Преображенская Игуменский Пуховичи"
  }
 ]

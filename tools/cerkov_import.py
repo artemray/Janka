@@ -133,8 +133,13 @@ def main():
         H = [S(h) for h in grid[hi]]; body = [r + [None] * (len(H) - len(r)) for r in grid[hi + 1:]]
         # сопоставление колонок
         m, used = {}, set()
+        # ссылки на кадры (FamilySearch, EAIS…) — в «Лист» через «; »: на сайте лист становится кликабельным (решение автора 04.12.2026, Турин)
+        def is_link_col(j):
+            vs = [S(r[j]) for r in body if S(r[j]) and S(r[j]).replace('\xa0', '').strip()]
+            return bool(vs) and sum(1 for v in vs if re.match(r'^\s*https?://', v)) >= 0.8 * len(vs)
+        LINKC = [j for j, h in enumerate(H) if 'Лист' in head and f'#{j + 1}' not in MAP and h not in MAP and norm(h) not in SKIP and is_link_col(j)]
         for j, h in enumerate(H):
-            if not h: continue
+            if not h or j in LINKC: continue
             if f'#{j + 1}' in MAP: m[j] = MAP[f'#{j + 1}']; continue
             if h in MAP: m[j] = MAP[h]; continue
             nh = norm(h)
@@ -148,13 +153,13 @@ def main():
             if nh in SKIP or any(w in nh for w in DROP) or not any(S(r[j]) for r in body): continue
             cands = sorted(((len(norm(x)), t) for t in head if t not in used for x in SYN.get(t, []) + [t] if len(norm(x)) > 2 and norm(x) in nh), reverse=True)
             if cands: m[j] = cands[0][1]; used.add(cands[0][1])
-        bad = [h for j, h in enumerate(H) if h and j not in m and norm(h) not in SKIP and not any(w in norm(h) for w in DROP) and any(S(r[j]) for r in body)]
+        bad = [h for j, h in enumerate(H) if h and j not in m and j not in LINKC and norm(h) not in SKIP and not any(w in norm(h) for w in DROP) and any(S(r[j]) for r in body)]
         if bad: sys.exit(f'лист «{ws.title}»: не узнаны колонки {bad}. Колонки сайта: {head}. Дайте --map "Колонка файла=Колонка сайта" или --skip "Колонка файла"')
         for t in m.values():
             if t not in head and t in NEWC: head = head + [t]
         if any(t not in head for t in m.values()): sys.exit(f'в --map колонки не из таблицы сайта: {[t for t in m.values() if t not in head]} (новая колонка — «=+Название»)')
         old = [r + [''] * (len(head) - len(r)) for r in old]
-        maplog.append(f'{ws.title}→{gsheet}: ' + '; '.join(f'{H[j]}→{t}' for j, t in m.items() if H[j] != t))
+        maplog.append(f'{ws.title}→{gsheet}: ' + '; '.join([f'{H[j]}→{t}' for j, t in m.items() if H[j] != t] + [f'{H[j] or "#" + str(j + 1)}→Лист (ссылка)' for j in LINKC]))
         # ID
         pfx = next((re.match(r'^(.*-)\d+$', r[0]).group(1) for r in old if r and re.match(r'^.*-\d+$', r[0] or '')), None)
         if not pfx:
@@ -174,6 +179,9 @@ def main():
                 v = S(r[j])
                 if v: vals[t] = (vals[t] + ' ' + v) if vals.get(t) else v
             if sum(1 for v in vals.values() if v) < 2: continue
+            for j in LINKC:
+                u = S(r[j]).replace('\xa0', '').strip()
+                if re.match(r'^https?://', u): vals['Лист'] = (vals['Лист'] + '; ' + u) if vals.get('Лист') else u
             uniq.add((rz,) + tuple(S(c) for c in r if S(c)))
             if 'Год' in head and not vals.get('Год'):
                 y = re.search(r'\b(1[5-9]\d\d)\b', vals.get('Дата', '')); vals['Год'] = y.group(1) if y else ''
