@@ -1,0 +1,88 @@
+{
+ "id": "kreva-kasciol",
+ "name": {
+  "ru": "Крево",
+  "be": "Крэва",
+  "en": "Kreva"
+ },
+ "church": {
+  "ru": "Кревский костёл · Ошмянский уезд",
+  "be": "Крэўскі касцёл · Ашмянскі павет",
+  "en": "Kreva church · Ashmiany district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход в местечке Крево Ошмянского уезда Виленской губернии (ныне агрогородок Крево Сморгонского района Гродненской области); приходской храм — костёл Преображения Господня. Индекс — список прихожан Кревского костёла за 1909 год (LVIA, ф. 604, оп. 1, д. 8838): выписи из подлинных приходских списков, заверенные ошмянским деканом 12 ноября 1910 года. 6116 человек — местечко Крево и около 180 деревень, фольварков, застенков, околиц и имений прихода. Индекс составлен с помощью ИИ, записи переданы в написании книги (по-русски, в дореформенной орфографии); «(?)» — неуверенное прочтение. Нумерация в книге с ошибками писца (пропуски и повторы номеров), итог книги — «6134 обоего пола».",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Крэва Ашмянскага павета Віленскай губерні (цяпер аграгарадок Крэва Смаргонскага раёна Гродзенскай вобласці); парафіяльны храм — касцёл Перамянення Гасподняга. Індэкс — спіс парафіян Крэўскага касцёла за 1909 год (LVIA, ф. 604, воп. 1, спр. 8838): выпісы з сапраўдных парафіяльных спісаў, засведчаныя ашмянскім дэканам 12 лістапада 1910 года. 6116 чалавек — мястэчка Крэва і каля 180 вёсак, фальваркаў, засценкаў, ваколіц і маёнткаў парафіі. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі (па-руску, у дарэформеннай арфаграфіі); «(?)» — няпэўнае прачытанне. Нумарацыя ў кнізе з памылкамі пісара (пропускі і паўторы нумароў), вынік кнігі — «6134 абодвух полаў».",
+  "en": "A Roman Catholic parish in the small town of Kreva, Ashmiany district, Vilna province (today the agrotown of Kreva, Smarhon district, Hrodna region); the parish church is the church of the Transfiguration. The index covers the 1909 list of parishioners of the Kreva church (LVIA, f. 604, inv. 1, file 8838): extracts from the original parish lists, certified by the Ashmiany dean on 12 November 1910. 6116 people — the town of Kreva and about 180 villages, manor farms, hamlets, okolicas and estates of the parish. The index was made with the help of AI; entries keep the spelling of the book (Russian, pre-reform orthography); “(?)” marks an uncertain reading. The book's numbering has scribal errors (skipped and repeated numbers); the book's total is “6134 of both sexes”."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1909 год",
+  "be": "спіс парафіян за 1909 год",
+  "en": "list of parishioners for 1909"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/kreva-kasciol-1909-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/kreva-kasciol-1909.xlsx"
+  },
+  {
+   "label": "CSV · 1909",
+   "href": "data/parishes/kreva-kasciol/prihozhane-1909.csv"
+  }
+ ],
+ "alt": "Крево Крэва Kreva Krewo Krevo Krėva костёл касцёл kościół прихожане Кревский костёл Преображения Ошмянский уезд",
+ "lists": [
+  {
+   "year": "1909",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/kreva-kasciol/prihozhane-1909.csv",
+   "placesCsv": "data/parishes/kreva-kasciol/mesta-1909.csv"
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 8838",
+   "years": "1909",
+   "records": "прихожане 6116",
+   "link": ""
+  },
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 8838",
+   "years": "1909",
+   "records": "прихожане 6116",
+   "link": ""
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1909",
+    "be": "спіс парафіян 1909",
+    "en": "list of parishioners, 1909"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1909",
+    "be": "спіс парафіян 1909",
+    "en": "list of parishioners, 1909"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ]
+}

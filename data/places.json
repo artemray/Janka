@@ -2660,5 +2660,37 @@
    "hh": 1371,
    "places": 39
   }
+ },
+ {
+  "id": "kreva-kasciol",
+  "name": {
+   "ru": "Крево",
+   "be": "Крэва",
+   "en": "Kreva"
+  },
+  "church": {
+   "ru": "Костёл Преображения Господня",
+   "be": "Касцёл Перамянення Гасподняга",
+   "en": "Church of the Transfiguration"
+  },
+  "rite": "latin",
+  "lat": 54.310879,
+  "lng": 26.282677,
+  "coverage": 1,
+  "years": "1909",
+  "stats": null,
+  "icon": null,
+  "page": true,
+  "alt": "Крево Крэва Kreva Krewo Krevo Krėva костёл касцёл kościół прихожане Кревский костёл Преображения Ошмянский уезд",
+  "selective": true,
+  "lists": [
+   "1909"
+  ],
+  "listStats": {
+   "year": "1909",
+   "people": 6116,
+   "hh": 1099,
+   "places": 177
+  }
  }
 ]
