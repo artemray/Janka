@@ -1,0 +1,83 @@
+{
+ "id": "druja-kasciol",
+ "name": {
+  "ru": "Друя",
+  "be": "Друя",
+  "en": "Druja"
+ },
+ "church": {
+  "ru": "Друйский костёл · Дисненский уезд",
+  "be": "Друйскі касцёл · Дзісенскі павет",
+  "en": "Druja church · Dzisna district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход при костёле Святой Троицы монастыря бернардинцев в местечке Друя (Сапежинская Друя, Сапежин) Дисненского уезда, в 1832 году — Минской губернии (ныне агрогородок Друя Браславского района Витебской области). Костёл построен в 1643–1646 годах на средства Казимира Льва Сапеги. Индекс — список прихожан Сапежинско-Друйского прихода, составленный 23 января 1832 года (LVIA, ф. 604, оп. 1, д. 7952): Сапежинский замок, дворы, фольварки, застенки и деревни прихода. В списке 1937 человек, 251 семей, 67 мест; на последней странице — прихожане, переданные из Миорского прихода. Итог книги — 1923 человека (761 + 756 + 202 + 204); в индекс вошли и 15 человек, у которых в книге не проставлен возраст. Индекс составлен с помощью ИИ, записи переданы в написании книги (по-польски); «(?)» — неуверенное прочтение.",
+  "be": "Рыма-каталіцкая парафія пры касцёле Святой Тройцы кляштара бернардынаў у мястэчку Друя (Сапежынская Друя, Сапежын) Дзісенскага павета, у 1832 годзе — Мінскай губерні (цяпер аграгарадок Друя Браслаўскага раёна Віцебскай вобласці). Касцёл пабудаваны ў 1643–1646 гадах коштам Казіміра Льва Сапегі. Індэкс — спіс парафіян Сапежынска-Друйскай парафіі, складзены 23 студзеня 1832 года (LVIA, ф. 604, воп. 1, спр. 7952): Сапежынскі замак, двары, фальваркі, засценкі і вёскі парафіі. У спісе 1937 чалавек, 251 сем'яў, 67 месцаў; на апошняй старонцы — парафіяне, перададзеныя з Мёрскай парафіі. Вынік кнігі — 1923 чалавекі (761 + 756 + 202 + 204); у індэкс увайшлі і 15 чалавек, у якіх у кнізе не пастаўлены ўзрост. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі (па-польску); «(?)» — няпэўнае чытанне.",
+  "en": "Roman Catholic parish of the Holy Trinity church of the Bernardine monastery in the town of Druja (Sapieha's Druja, Sapiežyn), Dzisna district, in 1832 part of Minsk governorate (now the agrotown of Druja, Braslaŭ district, Viciebsk region). The church was built in 1643–1646 at the expense of Kazimierz Lew Sapieha. Index: the list of parishioners of the Sapieżyn-Druja parish compiled on 23 January 1832 (LVIA, f. 604, inv. 1, file 7952): Sapieha castle, manors, farmsteads, hamlets and villages of the parish. The list has 1937 people, 251 families, 67 places; the last page lists parishioners transferred from the Miory parish. The book's total is 1923 people (761 + 756 + 202 + 204); the index also includes 15 people whose age is not given in the book. The index was made with AI; entries keep the spelling of the book (Polish); “(?)” marks an uncertain reading."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1832 год",
+  "be": "спіс парафіян за 1832 год",
+  "en": "list of parishioners for 1832"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/druja-kasciol-1832-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/druja-kasciol-1832.xlsx"
+  },
+  {
+   "label": "CSV · 1832",
+   "href": "data/parishes/druja-kasciol/prihozhane-1832.csv"
+  }
+ ],
+ "alt": "Друя Druja Drujа Сапежин Sapieżyn Сапежинская Друя Sapieżyńsko-Drujska костёл касцёл kościół бернардинцы bernardyni прихожане Друйский костёл Святой Троицы Дисненский уезд Браслав",
+ "lists": [
+  {
+   "year": "1832",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/druja-kasciol/prihozhane-1832.csv",
+   "placesCsv": "data/parishes/druja-kasciol/mesta-1832.csv"
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 7952",
+   "years": "1832",
+   "records": "прихожане 1937",
+   "link": "",
+   "leaves": "1–23"
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1832",
+    "be": "спіс парафіян 1832",
+    "en": "list of parishioners, 1832"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1832",
+    "be": "спіс парафіян 1832",
+    "en": "list of parishioners, 1832"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ]
+}

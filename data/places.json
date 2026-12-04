@@ -3200,5 +3200,37 @@
     "en": "Consistory letters"
    }
   }
+ },
+ {
+  "id": "druja-kasciol",
+  "name": {
+   "ru": "Друя",
+   "be": "Друя",
+   "en": "Druja"
+  },
+  "church": {
+   "ru": "Костёл Святой Троицы",
+   "be": "Касцёл Святой Тройцы",
+   "en": "Church of the Holy Trinity"
+  },
+  "rite": "latin",
+  "lat": 55.788131,
+  "lng": 27.463019,
+  "coverage": 1,
+  "years": "1832",
+  "stats": null,
+  "icon": null,
+  "page": true,
+  "alt": "Друя Druja Drujа Сапежин Sapieżyn Сапежинская Друя Sapieżyńsko-Drujska костёл касцёл kościół бернардинцы bernardyni прихожане Друйский костёл Святой Троицы Дисненский уезд Браслав",
+  "selective": true,
+  "lists": [
+   "1832"
+  ],
+  "listStats": {
+   "year": "1832",
+   "people": 1937,
+   "hh": 251,
+   "places": 67
+  }
  }
 ]

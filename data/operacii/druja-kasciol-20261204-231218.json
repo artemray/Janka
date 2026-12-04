@@ -1,0 +1,21 @@
+{
+ "key": "druja-kasciol-20261204-231218",
+ "doc": "druja-kasciol",
+ "credit": [
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 97,
+   "why": "список прихожан 1832 (ИИ): 1937 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "p:druja-kasciol",
+   "rows": 969
+  },
+  {
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1",
+   "coins": 96,
+   "why": "список прихожан 1832 (ИИ): 1937 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "p:druja-kasciol",
+   "rows": 968
+  }
+ ],
+ "appoint": []
+}
