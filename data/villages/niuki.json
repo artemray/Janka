@@ -12,7 +12,110 @@
  },
  "parish": null,
  "alt": "Нивки Ніўкі Niŭki Niwki Красная Буда",
- "docs": [],
+ "docs": [
+  {
+   "key": "niv-1909",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Посемейный список крестьян",
+    "be": "Пасямейны спіс сялян",
+    "en": "Family list of peasants"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "1909 · Красно-Будская волость, Гомельский уезд",
+    "be": "1909 · Чырвона-Будская воласць, Гомельскі павет",
+    "en": "1909 · Krasnaja Buda volost, Homieĺ district"
+   },
+   "description": {
+    "ru": "Посемейный список крестьян Могилёвской губернии, Гомельского уезда, Красно-Будской волости, Нивского сельского общества, села Нивок, составленный к 1 января 1909 года (для воинского учёта). По семействам: мужчины — с летами по ревизской сказке (1858) и к 1 января 1909 года, днём рождения по метрике, отметками о призыве и об убыли; женщины семейства — с возрастом. На сканах — лл. 93об–97об: семейства № 57 и 58 (Войтихины). Индекс составлен с помощью ИИ, записи переданы в написании списка.",
+    "be": "Пасямейны спіс сялян Магілёўскай губерні, Гомельскага павета, Чырвона-Будскай воласці, Ніўкаўскага сельскага таварыства, сяла Ніўкі, складзены на 1 студзеня 1909 года (для воінскага ўліку). Па сем’ях: мужчыны — з гадамі паводле рэвізскай казкі (1858) і на 1 студзеня 1909 года, днём нараджэння паводле метрыкі, адзнакамі пра прызыў і выбыццё; жанчыны сям’і — з узростам. На сканах — арк. 93адв–97адв: сем’і № 57 і 58 (Вайціхіны). Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні спіса.",
+    "en": "Family list of the peasants of the village of Niŭki, Niŭki rural community, Krasnaja Buda volost, Homieĺ district, Mahilioŭ governorate, compiled as of 1 January 1909 (for military registration). By family: men with their ages per the revision list (1858) and as of 1 January 1909, date of birth per the metric book, notes on conscription and departure; the women of the family with their ages. The scans cover ff. 93v–97v: families no. 57 and 58 (Vojtichin). The index was made with AI; entries keep the spelling of the list."
+   },
+   "csv": {
+    "zhiteli": "data/docs/niv/zhiteli.csv",
+    "itogi": "data/docs/niv/itogi.csv",
+    "familii": "data/docs/niv/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 3005, оп. 1, д. 11",
+     "doc": "Посемейный список крестьян Нивского сельского общества, села Нивок (Красно-Будская волость, Гомельский уезд), 1909 г.",
+     "years": "1909",
+     "leaves": "93об–97об",
+     "records": "жители 47",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Roman W",
+     "sex": "m",
+     "what": {
+      "ru": "посемейный список 1909",
+      "be": "пасямейны спіс 1909",
+      "en": "family list, 1909"
+     },
+     "uid": "7Hd4Hg8Y6ZOzSus5QeAM0O13fGF2"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/niv-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/niv/zhiteli.csv"
+    }
+   ],
+   "kindWord": {
+    "ru": "перепись",
+    "be": "перапіс",
+    "en": "census"
+   },
+   "tab": {
+    "ru": "Перепись",
+    "be": "Перапіс",
+    "en": "Census"
+   },
+   "tabShort": {
+    "ru": "перепись",
+    "be": "перапіс",
+    "en": "census"
+   },
+   "year": "1909",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Нивки"
+    ],
+    "main": [
+     "Нивки"
+    ],
+    "year": "1909"
+   },
+   "findKeys": null,
+   "siblings": [
+    "niuki"
+   ],
+   "srcYear": "1909",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ],
  "lat": 52.15802,
  "lng": 31.4076,
  "region": {
