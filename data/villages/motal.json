@@ -116,6 +116,93 @@
    "placeInfo": null
   },
   {
+   "key": "mot-rev-1816",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Ревизская сказка местечка Мотоль",
+    "be": "Рэвізская казка мястэчка Моталь",
+    "en": "Revision list of Motaĺ"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "1816 · Пинский повет",
+    "be": "1816 · Пінскі павет",
+    "en": "1816 · Pinsk district"
+   },
+   "description": {
+    "ru": "Ревизская сказка местечка Мотоль Пинского повета, 21 июля 1816 года (7-я ревизия): мужчины с летами по прошлой ревизии (1811) и в 1816 году, женщины — с летами в 1816 году; выбывшие — с годом и причиной (умер, взят в рекруты). 886 человек, 134 семьи. Записи — как в индексе отправительницы; «Как написано» — строка индекса целиком. Шифр дела не установлен.",
+    "be": "Рэвізская казка мястэчка Моталь Пінскага павета, 21 ліпеня 1816 года (7-я рэвізія): мужчыны з гадамі па мінулай рэвізіі (1811) і ў 1816 годзе, жанчыны — з гадамі ў 1816 годзе; выбылыя — з годам і прычынай (памёр, узяты ў рэкруты). 886 чалавек, 134 сям'і. Запісы — як у індэксе адпраўніцы; «Як напісана» — радок індэкса цалкам. Шыфр справы не ўстаноўлены.",
+    "en": "Revision list of the small town of Motaĺ, Pinsk district, 21 July 1816 (7th revision): men with ages at the previous revision (1811) and in 1816, women with ages in 1816; those who left are given with year and reason (died, taken as recruits). 886 people, 134 families. Entries are as in the sender's index; “As written” is the full index line. The archival file number has not been established."
+   },
+   "csv": {
+    "zhiteli": "data/docs/mot-rev/zhiteli.csv",
+    "itogi": "data/docs/mot-rev/itogi.csv",
+    "familii": "data/docs/mot-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "(шифр не установлен)",
+     "doc": "Ревизская сказка местечка Мотоль, 21 июля 1816 г.",
+     "years": "1816",
+     "leaves": "",
+     "records": "жители 886",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Мария Стасевич",
+     "sex": "f",
+     "what": {
+      "ru": "ревизская сказка 1816",
+      "be": "рэвізская казка 1816",
+      "en": "revision list 1816"
+     },
+     "uid": "AAOXuluQSPQBMsFxmtfdjXSWcg43"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/mot-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/mot-rev.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/mot-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1816",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Мотоль"
+    ],
+    "main": [
+     "Мотоль"
+    ],
+    "year": "1816"
+   },
+   "findKeys": null,
+   "siblings": [
+    "motal"
+   ],
+   "srcYear": "1816",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  },
+  {
    "key": "mot-inv-1829",
    "type": "revision",
    "sheet": "",

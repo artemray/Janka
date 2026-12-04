@@ -57198,6 +57198,16 @@
      "be": "інв. 1829",
      "en": "inv. 1829"
     }
+   },
+   {
+    "key": "mot-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 886,
+    "households": 134,
+    "m": 486,
+    "f": 400
    }
   ],
   "page": true,
