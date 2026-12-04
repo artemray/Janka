@@ -3072,5 +3072,37 @@
   "page": true,
   "alt": "Березино Беразіно Bierazino Berezyna Березинский костёл касцёл kościół Игуменский уезд",
   "selective": true
+ },
+ {
+  "id": "bielica-kasciol",
+  "name": {
+   "ru": "Белица",
+   "be": "Беліца",
+   "en": "Bielica"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 53.651577,
+  "lng": 25.318424,
+  "coverage": 1,
+  "years": "1926",
+  "stats": null,
+  "icon": null,
+  "page": true,
+  "alt": "Белица Беліца Bielica Bielicy Belica костёл касцёл kościół прихожане Белицкий костёл Лида Лидский",
+  "selective": true,
+  "lists": [
+   "1926"
+  ],
+  "listStats": {
+   "year": "1926",
+   "people": 1578,
+   "hh": 326,
+   "places": 25
+  }
  }
 ]

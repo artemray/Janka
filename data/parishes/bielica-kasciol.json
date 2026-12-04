@@ -1,0 +1,71 @@
+{
+ "id": "bielica-kasciol",
+ "name": {
+  "ru": "Белица",
+  "be": "Беліца",
+  "en": "Bielica"
+ },
+ "church": {
+  "ru": "Римско-католический костёл · Лидский уезд",
+  "be": "Рыма-каталіцкі касцёл · Лідскі павет",
+  "en": "Roman Catholic church · Lida district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход в местечке Белица Лидского уезда Виленской губернии (в 1926 году — Лидский повет Новогрудского воеводства, ныне агрогородок Белица Лидского района). Индекс — «Księga spisu parafjalnego» Белицкого костёла 1926 года (LVIA, ф. 604, оп. 1, д. 6254): 1578 человек в 327 семьях — улицы местечка (Наднеманская, Главная, Виленская, Лидская), околица Пески, деревни, колонии, осады и фольварки прихода. Для каждого в книге отмечено, умеет ли он читать и писать, и сколько земли у семьи; при деревнях записано, сколько в них православных дворов. Итог книги — 802 мужчины, 772 женщины, 1574 человека. Индекс составлен с помощью ИИ, записи переданы в написании книги (по-польски); «(?)» — неуверенное прочтение.",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Беліца Лідскага павета Віленскай губерні (у 1926 годзе — Лідскі павет Навагрудскага ваяводства, цяпер аграгарадок Беліца Лідскага раёна). Індэкс — «Księga spisu parafjalnego» Беліцкага касцёла 1926 года (LVIA, ф. 604, воп. 1, спр. 6254): 1578 чалавек у 327 сем'ях — вуліцы мястэчка (Наднёманская, Галоўная, Віленская, Лідская), ваколіца Пяскі, вёскі, калоніі, асады і фальваркі парафіі. Для кожнага ў кнізе адзначана, ці ўмее ён чытаць і пісаць, і колькі зямлі ў сям'і; пры вёсках запісана, колькі ў іх праваслаўных двароў. Вынік кнігі — 802 мужчыны, 772 жанчыны, 1574 чалавекі. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі (па-польску); «(?)» — няпэўнае прачытанне.",
+  "en": "A Roman Catholic parish in the small town of Bielica, Lida district, Vilna province (in 1926 — Lida county, Nowogródek voivodeship; today the agrotown of Bielica, Lida district). The index covers the «Księga spisu parafjalnego» of the Bielica church for 1926 (LVIA, f. 604, inv. 1, file 6254): 1578 people in 327 families — the streets of the town (Nadniemeńska, Główna, Wileńska, Lidzka), the okolica of Piaski and the villages, colonies, settlements and manor farms of the parish. For every person the book notes whether they could read and write and how much land the family held; for the villages it records the number of Orthodox households. The book's total is 802 men, 772 women, 1574 people. The index was made with AI; entries keep the spelling of the book (Polish); “(?)” marks an uncertain reading."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1926 год",
+  "be": "спіс парафіян за 1926 год",
+  "en": "list of parishioners for 1926"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/bielica-kasciol-1926-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/bielica-kasciol-1926.xlsx"
+  },
+  {
+   "label": "CSV · 1926",
+   "href": "data/parishes/bielica-kasciol/prihozhane-1926.csv"
+  }
+ ],
+ "alt": "Белица Беліца Bielica Bielicy Belica костёл касцёл kościół прихожане Белицкий костёл Лида Лидский",
+ "lists": [
+  {
+   "year": "1926",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/bielica-kasciol/prihozhane-1926.csv",
+   "placesCsv": "data/parishes/bielica-kasciol/mesta-1926.csv"
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 6254",
+   "years": "1926",
+   "records": "прихожане 1578",
+   "link": ""
+  }
+ ],
+ "senders": [
+  {
+   "name": "Jan Kabay",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+  }
+ ]
+}
