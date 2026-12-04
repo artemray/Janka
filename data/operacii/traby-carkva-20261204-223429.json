@@ -1,0 +1,21 @@
+{
+ "key": "traby-carkva-20261204-223429",
+ "doc": "traby-carkva",
+ "credit": [
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 5,
+   "why": "история Трабской церкви 1796 (ИИ): 3 страницы текста, 3 гроша за страницу; прислали вдвоём, поровну",
+   "place": "p:traby-carkva",
+   "rows": 2
+  },
+  {
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1",
+   "coins": 4,
+   "why": "история Трабской церкви 1796 (ИИ): 3 страницы текста, 3 гроша за страницу; прислали вдвоём, поровну",
+   "place": "p:traby-carkva",
+   "rows": 1
+  }
+ ],
+ "appoint": []
+}

@@ -78,6 +78,16 @@ for e in _vx:
     pid = _c.most_common(1)[0][0]; c2 = forms(len(_rows), *REC)
     items.append({'key': f"p:{pid}#vyp-{e['key']}", 'title': e['title'], 'code': {l: ' · '.join(x for x in [e['shifr'], c2[l]] if x) for l in c2},
                   'href': f"prihod.html?p={pid}#doc=vyp", 'path': e['csv']})
+# истории храмов (04.12.2026, решение автора): каждая история из data.history — своя весть «поделились историей»
+for p in J('data/places.json'):
+    if not p.get('page') or not os.path.exists(R + f"data/parishes/{p['id']}.json"): continue
+    d = J(f"data/parishes/{p['id']}.json")
+    for h in d.get('history') or []:
+        nm = d.get('name') or p['name']
+        items.append({'key': f"p:{p['id']}#hist-{h['id']}", 'kind': 'story',
+                      'title': {l: f"{nm[l]} — «{h['title'][l].strip('«»“”')}»" for l in ('ru', 'be', 'en')},
+                      'code': {l: short(h.get('source', '')) + ' · ' + h.get('date', '') for l in ('ru', 'be', 'en')},
+                      'href': f"prihod.html?p={p['id']}#hist-{h['id']}", 'path': f"data/parishes/{p['id']}.json"})
 # документы мест: группа = одинаковое название документа (папка data/docs/<ключ>)
 V = {v['id']: v for v in J('data/villages.json')}
 G = collections.OrderedDict()
@@ -120,7 +130,7 @@ for g, e in G.items():
 out = []
 for it in items:
     paths = it.pop('path'); paths = paths if isinstance(paths, list) else [paths]
-    o = old.get(it['key']); n = int(re.sub(r'\D', '', it['code']['ru'].split(' · ')[-1]) or 0)
+    o = old.get(it['key']); n = 0 if it.get('kind') == 'story' else int(re.sub(r'\D', '', it['code']['ru'].split(' · ')[-1]) or 0)
     if o: date = o['date']
     elif old: date = now   # новое в уже собранном списке — сегодня (а не дата первого коммита старого файла)
     else: date = min([d for d in (first_date(p) for p in paths) if d] or [now])

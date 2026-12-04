@@ -83,6 +83,7 @@ function femOf(sex, name) {
   const duszy = (n) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'душа' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? (LANG === 'be' ? 'душы' : 'души') : 'душ'; };
   const zap = (n) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'запись' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'записи' : 'записей'; };
   function docText(a, snd) {
+    if (a.kind === 'story') return storyText(a, snd);
     const t = `<a href="${esc(a.href)}"><b>${esc(pick(a.title))}</b></a>`, n = numOf(a), so = souls(a);
     const who = snd ? `<b>${esc(snd.name)}</b>` : '';
     const f = snd ? femOf(snd.sex, snd.name) : false, pl = !!(snd && snd.pl);   /* pl — индекс прислали вдвоём (и больше) */
@@ -104,6 +105,14 @@ function femOf(sex, name) {
     if (VAR === 3) return `${t}: ${n ? (so ? `переписано ${fmtN(n)} ${duszy(n)}` : `вписано ${fmtN(n)} ${zap(n)}`) : 'вписано до книг'}${who ? `, ${pl ? 'прислали' : f ? 'прислала' : 'прислал'} ${who}` : ''}.`;
     return who ? `${who} ${pl ? 'подали' : f ? 'подала' : 'подал'} до канцелярыи: ${t}${cnt}.` : `До канцелярыи привезено: ${t}${cnt}.`;
   }
+  /* история храма (04.12.2026): «такие-то поделились историей» — тем же канцелярским слогом */
+  function storyText(a, snd) {
+    const t = `<a href="${esc(a.href)}"><b>${esc(pick(a.title))}</b></a>`, who = snd ? `<b>${esc(snd.name)}</b>` : '';
+    const f = snd ? femOf(snd.sex, snd.name) : false, pl = !!(snd && snd.pl);
+    if (LANG === 'en') return who ? `${who} ${pl ? 'have' : 'has'} told the chancery an old story, now written into the books: ${t}.` : `An old story has been written into the books: ${t}.`;
+    if (LANG === 'be') return who ? `${who} ${pl ? 'падзяліліся' : f ? 'падзялілася' : 'падзяліўся'} з канцылярыяй даўняю гісторыяй, і тая ўпісана да кніг: ${t}.` : `Да кніг упісана даўняя гісторыя: ${t}.`;
+    return who ? `${who} ${pl ? 'поделились' : f ? 'поделилась' : 'поделился'} с канцелярыею давнею историею, и та вписана до книг: ${t}.` : `До книг вписана давняя история: ${t}.`;
+  }
   /* индекс прислали вдвоём (и больше): все отправители с тем же «что», что у первого, — одной вестью «Ирина и Игорь подали» (02.12.2026) */
   const joint = (ss) => { if (!ss || !ss.length) return null; const k = JSON.stringify(ss[0].what || ''), g = ss.filter((x) => JSON.stringify(x.what || '') === k && (x.sec || '') === (ss[0].sec || ''));
     return g.length > 1 ? { name: g.map((x) => x.name).join(L3(' и ', ' і ', ' and ')), pl: true } : ss[0]; };
@@ -116,7 +125,7 @@ function femOf(sex, name) {
     /* «p:<храм>#list-<год>» — список прихожан храма с метриками (03.12.2026): отправители списка; у строки метрик — сначала отправители записей */
     const [pid, part] = a.key.slice(2).split('#');
     try { const j = await loadJSON(`data/parishes/${pid}.json`), ss = j.senders || [];
-      const sec = part && /^(conv|vyp)/.test(part) ? part.replace(/-.*/, '') : part ? 'lists' : '', rec = ss.filter((x) => !['lists', 'conv', 'vyp'].includes(x.sec));   /* «#conv-…» — дело о переходе (03.12.2026) */
+      const sec = part && /^(conv|vyp|hist)/.test(part) ? part.replace(/-.*/, '') : part ? 'lists' : '', rec = ss.filter((x) => !['lists', 'conv', 'vyp', 'hist'].includes(x.sec));   /* «#conv-…» — дело о переходе (03.12.2026) */
       const pick = sec ? ss.filter((x) => x.sec === sec) : (rec.length ? rec : ss);
       return await liveJoint(pick); } catch (e) { return null; }
   }

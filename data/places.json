@@ -3171,5 +3171,34 @@
   "icon": "img/ihumien-icon.webp",
   "page": true,
   "alt": "Игумен Ігумен Ihumien Игуменская Рождества Богородицы Червень Чэрвень Červień"
+ },
+ {
+  "id": "traby-carkva",
+  "name": {
+   "ru": "Трабы",
+   "be": "Трабы",
+   "en": "Traby"
+  },
+  "church": {
+   "ru": "Трабская церковь",
+   "be": "Трабская царква",
+   "en": "Church of Traby"
+  },
+  "rite": "east",
+  "lat": 54.1584,
+  "lng": 25.9043,
+  "coverage": 1,
+  "years": "1796",
+  "stats": null,
+  "icon": "img/traby-carkva-icon.webp",
+  "page": true,
+  "alt": "Трабы Traby Трабская церковь Трабская униатская церковь Ошмянский Ивьевский",
+  "docStats": {
+   "label": {
+    "ru": "Переписка консистории",
+    "be": "Перапіска кансісторыі",
+    "en": "Consistory letters"
+   }
+  }
  }
 ]

@@ -1,0 +1,141 @@
+{
+ "id": "traby-carkva",
+ "name": {
+  "ru": "Трабы",
+  "be": "Трабы",
+  "en": "Traby"
+ },
+ "church": {
+  "ru": "Трабская церковь · Ошмянский уезд",
+  "be": "Трабская царква · Ашмянскі павет",
+  "en": "Church of Traby · Ašmiany district"
+ },
+ "rite": "east",
+ "panorama": "img/traby-carkva-panorama.webp",
+ "description": {
+  "ru": "Униатская церковь в местечке Трабы, рядом с латинским костёлом. Метрические книги церкви пока не найдены; на странице — переписка Литовской греко-униатской консистории 1796 года о том, как униатский и латинский причт Трабов делили прихожан.",
+  "be": "Уніяцкая царква ў мястэчку Трабы, побач з лацінскім касцёлам. Метрычныя кнігі царквы пакуль не знойдзеныя; на старонцы — перапіска Літоўскай грэка-уніяцкай кансісторыі 1796 года пра тое, як уніяцкі і лацінскі прычт Трабаў дзялілі парафіян.",
+  "en": "The Uniate church in the town of Traby, next to the Latin church. Its parish registers have not been found yet; this page holds 1796 correspondence of the Lithuanian Greek Catholic Consistory about how the Uniate and Latin clergy of Traby divided their parishioners."
+ },
+ "downloads": [],
+ "finds": [],
+ "sources": [
+  {
+   "code": "LVIA, ф. 634, оп. 3, д. 512",
+   "years": "1796",
+   "records": "переписка о прихожанах (письмо коадъютора, записки викария); поимённого списка нет",
+   "link": ""
+  }
+ ],
+ "history": [
+  {
+   "id": "traby-1796-1",
+   "date": "13.02.1796",
+   "source": "LVIA, ф. 634, оп. 3, д. 512, л. 3",
+   "title": {
+    "ru": "«Лишь бы хорошо заплатил»",
+    "be": "«Абы толькі добра заплаціў»",
+    "en": "“As long as he pays well”"
+   },
+   "teaser": {
+    "ru": "В 1796 году униатский коадъютор из Трабов жаловался соседнему ксендзу: в Трабском костёле венчают чужих прихожан без справок — лишь бы за венчание хорошо заплатили.",
+    "be": "У 1796 годзе ўніяцкі каад’ютар з Трабаў скардзіўся суседняму ксяндзу: у Трабскім касцёле вянчаюць чужых парафіян без даведак — абы толькі за шлюб добра заплацілі.",
+    "en": "In 1796 the Uniate coadjutor at Traby complained to a neighbouring priest that the Traby Latin church married other parishes’ people without any certificates — as long as they paid well."
+   },
+   "text": {
+    "ru": "13 февраля 1796 года кс. Винцентий (?) Богушевич, коадъютор униатского пробоща в Трабах, ответил на запрос кс. Ласковского, пробоща соседних Суботников: тот спрашивал, чей прихожанин Симон Мингинович (?) из деревни Жижковщина (?). Письмо по-польски сохранилось в бумагах Литовской греко-униатской консистории. Перевод:\n\n«Ясновельможный Милостивый Государь и Благодетель!\n\nНа запрос Вашей Милости, Милостивого Государя и Благодетеля, чьим прихожанином является Симон Мингинович из деревни Жижковщина, уведомляю, что он мой прихожанин, ибо он греческого обряда.\n\nСообщаю также, что венчание он взял всего после двух оглашений, в Трабском костёле и в церкви, без свидетельства от меня об исповеди перед венчанием и об оглашениях. И так делается повсеместно: в Трабском костёле о свидетельстве чужого прихожанина не спрашивают; лишь бы за венчание хорошо заплатил, непременно обвенчают, хоть бы и без оглашений и исповеди.\n\nО чём, верно донося, с должным уважением имею честь подписаться Вашей Милости, Милостивого Государя и Благодетеля, нижайшим слугой.\n\nКс. Винц. Богушевич, коадъютор пробоща Трабского греческого обряда».\n\nНа обороте — адрес: кс. Ласковскому, пробощу Суботницкому, в Суботники. Имя, фамилия и деревня жениха прочитаны неуверенно.",
+    "be": "13 лютага 1796 года кс. Вінцэнт (?) Багушэвіч, каад'ютар уніяцкага пробашча ў Трабах, адказаў на запыт кс. Ласкоўскага, пробашча суседніх Суботнікаў: той пытаўся, чый парафіянін Сымон Мінгіновіч (?) з вёскі Жыжкаўшчына (?). Ліст па-польску захаваўся ў паперах Літоўскай грэка-уніяцкай кансісторыі. Пераклад:\n\n«Яснавяльможны Міласцівы Гасудар і Дабрадзей!\n\nНа запыт Вашай Міласці, Міласцівага Гасудара і Дабрадзея, чыім парафіянінам ёсць Сымон Мінгіновіч з вёскі Жыжкаўшчына, паведамляю, што ён мой парафіянін, бо ён грэчаскага абраду.\n\nПаведамляю таксама, што вянчанне ён узяў усяго пасля дзвюх запаведзяў, у Трабскім касцёле і ў царкве, без пасведчання ад мяне пра споведзь перад вянчаннем і пра запаведзі. І так робіцца паўсюдна: у Трабскім касцёле пра пасведчанне чужога парафіяніна не пытаюцца; абы толькі за шлюб добра заплаціў — абавязкова павянчаюць, хоць бы і без запаведзяў і споведзі.\n\nПра што, верна даносячы, з належнай павагай маю гонар падпісацца Вашай Міласці, Міласцівага Гасудара і Дабрадзея, найніжэйшым слугой.\n\nКс. Вінц. Багушэвіч, каад'ютар пробашча Трабскага грэчаскага абраду».\n\nНа адвароце — адрас: кс. Ласкоўскаму, пробашчу Суботніцкаму, у Суботнікі. Імя, прозвішча і вёска жаніха прачытаныя няўпэўнена.",
+    "en": "On 13 February 1796 Fr Wincenty (?) Bohuszewicz, coadjutor of the Uniate parish priest at Traby, answered an enquiry from Fr Laskowski, parish priest of nearby Subotniki, who had asked whose parishioner Symon Minginowicz (?) of the village of Żyżkowszczyzna (?) was. The Polish letter survives among the papers of the Lithuanian Greek Catholic Consistory. Translation:\n\n“Most Honourable Sir and Benefactor,\n\nTo Your Grace’s enquiry as to whose parishioner Symon Minginowicz of the village of Żyżkowszczyzna is, I report that he is my parishioner, for he is of the Greek rite.\n\nI also report that he was married after only two banns, in the Traby church [the Latin one] and in the cerkiew, without any certificate from me of confession before the wedding or of the banns. And this is done everywhere: at the Traby church they do not ask for a certificate for another parish’s parishioner; as long as he pays well for the wedding, they will certainly marry him, even without banns and confession.\n\nReporting this faithfully, with due respect I have the honour to sign myself Your Grace’s most humble servant,\n\nFr Winc. Bohuszewicz, coadjutor of the parish priest of Traby, Greek rite.”\n\nOn the back is the address: to Fr Laskowski, parish priest of Subotniki, at Subotniki. The groom’s name and village are uncertain readings."
+   }
+  },
+  {
+   "id": "traby-1796-2",
+   "date": "1796 (?)",
+   "source": "LVIA, ф. 634, оп. 3, д. 512, л. 2",
+   "title": {
+    "ru": "Викарий против пресвитера",
+    "be": "Вікарый супраць прэзбітэра",
+    "en": "The vicar against the presbyter"
+   },
+   "teaser": {
+    "ru": "Латинский викарий в Трабах обещал «с Божьей помощью» привести униатов к римскому обряду — а униатский пресвитер, по его словам, бунтовал людей по местечку.",
+    "be": "Лацінскі вікарый у Трабах абяцаў «з Божай дапамогай» прывесці ўніятаў да рымскага абраду — а ўніяцкі прэзбітэр, паводле яго слоў, бунтаваў людзей па мястэчку.",
+    "en": "The Latin vicar at Traby promised “with God’s help” to bring the Uniates to the Roman rite — while the Uniate presbyter, he wrote, was stirring up the townspeople."
+   },
+   "text": {
+    "ru": "В том же деле лежат две записки без года, написанные «из Трабов, 12-го» и подписанные «кс. викарий» — видимо, викарием латинского Трабского костёла. Почерк беглый, перевод местами приблизительный; неуверенные места отмечены (?).\n\n«Достойнейший отец! […] Сообщаю, что трабский пресвитер собирается вскоре вызвать дознание о том, что люди в Бражах (?) перешли [в латинский обряд]. […] Однако предупреждаю: пресвитер уже бунтует людей по местечку и в Бражах (?) и вскоре хочет вызвать дознание. Есть булла папы, по которой в Королевстве Польском всем униатам дозволено перейти в латинский обряд, — так я это понимаю.\n\nС Божьей помощью, наперекор этим пресвитерам всех униатов, […] с помощью Девы Марии и при поддержке св. (?) Винцентия я приведу этих униатов к римскому обряду: многих уже вижу на воскресной науке в римском костёле. Только бы Ваша Милость […] чтобы тот Юрчик (?), что в Бражах (?) умеет играть […], был привезён в Трабы на Вознесение […]. Английскому [коню?] нужен овёс […]. Кс. викарий».\n\nРядом с письмом униатского коадъютора эти записки показывают другую сторону спора: в Трабах униатский и латинский причт соперничали за одних и тех же прихожан.",
+    "be": "У той жа справе ляжаць дзве запіскі без года, напісаныя «з Трабаў, 12-га» і падпісаныя «кс. вікарый» — відаць, вікарыем лацінскага Трабскага касцёла. Почырк хуткі, пераклад месцамі прыблізны; няўпэўненыя месцы пазначаныя (?).\n\n«Найгоднейшы ойча! […] Паведамляю, што трабскі прэзбітэр збіраецца хутка выклікаць дазнанне пра тое, што людзі ў Бражах (?) перайшлі [у лацінскі абрад]. […] Аднак папярэджваю: прэзбітэр ужо бунтуе людзей па мястэчку і ў Бражах (?) і хутка хоча выклікаць дазнанне. Ёсць була папы, паводле якой у Каралеўстве Польскім усім уніятам дазволена перайсці ў лацінскі абрад, — так я гэта разумею.\n\nЗ Божай дапамогай, насуперак гэтым прэзбітэрам усіх уніятаў, […] з дапамогай Панны Марыі і пры падтрымцы св. (?) Вінцэнта я прывяду гэтых уніятаў да рымскага абраду: многіх ужо бачу на нядзельнай навуцы ў рымскім касцёле. Толькі б Ваша Міласць […] каб той Юрчык (?), што ў Бражах (?) умее іграць […], быў прывезены ў Трабы на Ушэсце […]. Англійскаму [каню?] патрэбны авёс […]. Кс. вікарый».\n\nПобач з лістом уніяцкага каад'ютара гэтыя запіскі паказваюць другі бок спрэчкі: у Трабах уніяцкі і лацінскі прычт спаборнічалі за адных і тых жа парафіян.",
+    "en": "The same file holds two undated notes written “from Traby, the 12th” and signed “Fr Vicar” — apparently the vicar of the Latin church at Traby. The hand is hasty and the translation is approximate in places; uncertain readings are marked (?).\n\n“Most worthy Father! […] I report that the Traby presbyter means soon to bring an inquiry into the people of Braże (?) going over [to the Latin rite]. […] But I warn you: the presbyter is already stirring people up in the town and in Braże (?), and wants to bring the inquiry soon. There is a papal bull by which all Uniates in the Kingdom of Poland may change to the Latin rite — so I understand it.\n\nWith God’s help, in spite of these presbyters of all the Uniates, […] with the help of the Virgin Mary and the support of St (?) Vincent I will bring these Uniates to the Roman rite: I already see many at the Sunday teaching in the Roman church. If only Your Grace […] that Jurczyk (?) from Braże (?) who can play […] were brought to Traby for the Ascension […]. The English [horse?] needs oats […]. Fr Vicar.”\n\nSet beside the Uniate coadjutor’s letter, these notes show the other side of the quarrel: at Traby the Uniate and Latin clergy competed for the same parishioners."
+   }
+  }
+ ],
+ "alt": "Трабы Traby Трабская церковь Трабская униатская церковь Ошмянский Ивьевский",
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "hist",
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "hist",
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ],
+ "historyPeople": [
+  {
+   "name": "Symon Minginowicz (?)",
+   "alt": "Симон Мингинович Сымон Мінгіновіч Szymon Mingiłowicz",
+   "role": {
+    "ru": "жених, униат; венчался в Трабах без справки",
+    "be": "жаніх, уніят; вянчаўся ў Трабах без даведкі",
+    "en": "groom, Uniate; married at Traby without a certificate"
+   },
+   "place": "Żyżkowszczyzna (?)",
+   "placeAlt": "Жижковщина Жыжкаўшчына Zyzkowszczyzna",
+   "date": "1796",
+   "leaf": "л. 3"
+  },
+  {
+   "name": "Wincenty (?) Bohuszewicz",
+   "alt": "Винцентий Богушевич Вінцэнт Багушэвіч ксендз коадъютор",
+   "role": {
+    "ru": "коадъютор униатского пробоща в Трабах",
+    "be": "каад’ютар уніяцкага пробашча ў Трабах",
+    "en": "coadjutor of the Uniate parish priest at Traby"
+   },
+   "place": "Traby",
+   "placeAlt": "Трабы",
+   "date": "13.02.1796",
+   "leaf": "л. 3"
+  },
+  {
+   "name": "Laskowski",
+   "alt": "Ласковский Ласкоўскі ксендз",
+   "role": {
+    "ru": "ксендз, пробощ в Суботниках",
+    "be": "ксёндз, пробашч у Суботніках",
+    "en": "parish priest of Subotniki"
+   },
+   "place": "Subotniki",
+   "placeAlt": "Суботники Суботнікі Субботники",
+   "date": "1796",
+   "leaf": "л. 3"
+  },
+  {
+   "name": "Jurczyk (?)",
+   "alt": "Юрчик Юрчык",
+   "role": {
+    "ru": "умеет играть; викарий хотел привезти его в Трабы на Вознесение",
+    "be": "умее іграць; вікарый хацеў прывезці яго ў Трабы на Ушэсце",
+    "en": "can play music; the vicar wanted him brought to Traby for the Ascension"
+   },
+   "place": "Braże (?)",
+   "placeAlt": "Бражи Бражы Brzazy Brazy",
+   "date": "1796 (?)",
+   "leaf": "л. 2"
+  }
+ ]
+}

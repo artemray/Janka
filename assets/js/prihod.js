@@ -47,6 +47,23 @@
     draw();
   }
 
+  /* воспоминания и история храма (04.12.2026, решение автора): data.history — [{id, date, source, title, teaser, text}];
+     в «Воспоминаниях» — тизер и «Читать полностью», полный текст — в разделе «История» ниже */
+  const hist = data.history || [];
+  if (hist.length) {
+    const L3h = (ru, be, en) => (LANG === 'en' ? en : LANG === 'be' ? be : ru);
+    const paras = (s) => String(s || '').split(/\n{2,}/).map((x) => `<p>${esc(x).replace(/\n/g, '<br>')}</p>`).join('');
+    $('vosp-sec').hidden = false;
+    $('vosp-title').textContent = L3h('Воспоминания', 'Успаміны', 'Memories');
+    $('vosp-list').innerHTML = hist.map((h) => `<article class="mem-card open"><h3>${esc(pick(h.title))}</h3>
+      <div class="mem-text"><p>${esc(pick(h.teaser))}</p></div>
+      <p class="mem-by">${esc(h.date || '')}${h.date ? ' · ' : ''}<a href="#hist-${esc(h.id)}">${esc(L3h('Читать полностью →', 'Чытаць цалкам →', 'Read in full →'))}</a></p></article>`).join('');
+    $('hist-sec').hidden = false;
+    $('hist-title').textContent = L3h('История', 'Гісторыя', 'History');
+    $('hist-list').innerHTML = hist.map((h) => `<article class="hist-item" id="hist-${esc(h.id)}"><h3>${esc(pick(h.title))}</h3>
+      <p class="hist-meta">${esc([h.date, h.source].filter(Boolean).join(' · '))}</p><div class="hist-text">${paras(pick(h.text))}</div></article>`).join('');
+  }
+
   /* источники */
   window.JankaSources = data.sources || [];   /* «Где смотреть» в форме правки (pravki.js) */
   if (data.sources && data.sources.length) {
@@ -274,6 +291,7 @@
       $('no-index').innerHTML = `${esc(L('Метрические книги этого прихода пока не проиндексированы. Документы прихода:', 'Метрычныя кнігі гэтай парафіі пакуль не праіндэксаваныя. Дакументы парафіі:', 'The registers of this parish are not indexed yet. Documents of the parish:'))} `
         + data.docs.map((d) => `<a href="dokument.html?d=${encodeURIComponent(d.key)}">${esc(pick(d.title))}</a>${(d.places || []).length ? ` (${d.places.map((id) => `<a href="derevnja.html?v=${encodeURIComponent(id)}">${esc(nm(id))}</a>`).join(', ')})` : ''}`).join('; ') + '.';
     }
+    if ((data.history || []).length && !(data.docs || []).length) $('no-index').hidden = true;   /* храм только с историями — без пометки «индекс готовится» */
     await docBar();
     return;
   }
@@ -532,6 +550,7 @@ function placeSenders(data) {
   const by = {}; all.forEach((x) => { const k = x.sec || def; (by[k] = by[k] || []).push(x); });
   const put = (k, html) => {
     if (k === 'records') { const r = document.getElementById('records-sec'); if (r) r.insertAdjacentHTML('afterbegin', html); }
+    else if (k === 'hist') { const h = document.getElementById('hist-title'); if (h) h.insertAdjacentHTML('afterend', html); }
     else { const h = document.querySelector(`#${k}-sec .lists-head`); if (h) h.insertAdjacentHTML('afterend', html); }
   };
   Object.keys(by).forEach((k) => put(k, senderLine(by[k]).replace('class="votchina sender"', 'class="votchina sender sender-doc"')));

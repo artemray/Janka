@@ -49,6 +49,9 @@ const POISK_VER = ((document.currentScript && document.currentScript.src) || '')
     await pool(places.filter((x) => x.page), 8, async (p) => {
       const data = await loadJSON(`data/parishes/${encodeURIComponent(p.id)}.json`);
       if (data.records) ptypes(data).forEach((tp) => jobs.push({ key: `${p.id}:${tp}`, local: () => loadCSV(data.records[tp]), sheet: data.sheet && (() => loadSheet(data.sheet, SHEET_TABS[tp], 'ID')), make: (rows) => recRows(p, tp, rows) }));
+      /* истории храма (04.12.2026): названные в них люди и деревни — data.historyPeople; ссылка — на раздел «История» */
+      if ((data.historyPeople || []).length) jobs.push({ key: `${p.id}:hist`, local: async () => data.historyPeople, make: (rows) => rows.map((r) => ({ tp: 'hist', pid: p.id, pname: pick(p.name),
+        date: r.date || '', ok: false, a: r.name, b: pick(r.role) || '', c: r.place || '', s: r.leaf || '', words: words([r.name, r.alt].join(' ')), lw: words([r.place, r.placeAlt].join(' ')) })) });
       (data.lists || []).forEach((L) => jobs.push({ key: `${p.id}:list:${L.year}`, local: () => loadCSV(L.csv), sheet: data.sheet && !L.local && (() => loadSheet(data.sheet, L.sheet, 'ID')), make: (rows) => listRows(p, L, rows) }));
     });
     /* документы мест: указатель data/poisk-docs.json (собирает tools/poisk_index.py) — один файл вместо JSON каждого места */
@@ -192,14 +195,14 @@ const POISK_VER = ((document.currentScript && document.currentScript.src) || '')
   };
   let page = 0, per = 50; try { per = +localStorage.getItem('janka-per') || 50; } catch (e) {}
   if (![25, 50, 100, 200].includes(per)) per = 50;
-  const TYPEW = (r) => (r.tp === 'conv' ? (LANG === 'en' ? 'conversion' : LANG === 'be' ? 'пераход' : 'переход') : r.tp === 'list' ? t('listW') : r.tp === 'rev' ? (LANG === 'en' ? 'revision' : LANG === 'be' ? 'рэвізія' : 'ревизия') : r.tp === 'inv' ? (LANG === 'en' ? 'inventory' : LANG === 'be' ? 'інвентар' : 'инвентарь') : t(r.tp === 'kreshchenija' && JEW.has(r.pid) ? 'bJ' : TYPE_KEY[r.tp]));
+  const TYPEW = (r) => (r.tp === 'hist' ? (LANG === 'en' ? 'story' : LANG === 'be' ? 'гісторыя' : 'история') : r.tp === 'conv' ? (LANG === 'en' ? 'conversion' : LANG === 'be' ? 'пераход' : 'переход') : r.tp === 'list' ? t('listW') : r.tp === 'rev' ? (LANG === 'en' ? 'revision' : LANG === 'be' ? 'рэвізія' : 'ревизия') : r.tp === 'inv' ? (LANG === 'en' ? 'inventory' : LANG === 'be' ? 'інвентар' : 'инвентарь') : t(r.tp === 'kreshchenija' && JEW.has(r.pid) ? 'bJ' : TYPE_KEY[r.tp]));
   /* подсветка совпавших слов (решение автора 01.12.2026): только начертание, без цветных плашек */
   let HQ = [];
   const hitWord = (tok) => { const n = norm(tok).replace(/[^a-z0-9]+/g, ''); return n.length > 1 && HQ.some((q) => n === q || n.startsWith(q) || n.includes(q) || (q.length > 3 && lev(n, q) <= (q.length > 6 ? 2 : 1))); };
   const hl = (txt) => { const str = String(txt || ''); if (!HQ.length) return esc(str); let out = '', last = 0;
     str.replace(/[\p{L}\p{N}]+/gu, (m, i) => { out += esc(str.slice(last, i)) + (hitWord(m) ? `<b class="hit">${esc(m)}</b>` : esc(m)); last = i + m.length; return m; });
     return out + esc(str.slice(last)); };
-  const rowHtml = (r) => `<tr><td>${r.href === '' ? esc(r.pname) : `<a href="${r.href || `prihod.html?p=${encodeURIComponent(r.pid)}${r.id && TYPES.includes(r.tp) ? `&rec=${encodeURIComponent(r.id)}` : ''}#records-sec`}">${esc(r.pname)}</a>`}</td><td>${esc(TYPEW(r))}</td><td class="nowrap">${esc(fmtDate(r.date))}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${hl(r.a)}</td><td>${hl([r.b, r.c].filter(Boolean).join(' · '))}${r.e ? `<br><small class="muted">${esc(r.tp === 'braki' ? L3('свид.', 'сведкі', 'witn.') : r.tp === 'obyski' ? L3('поруч.', 'паруч.', 'sureties') : L3('восп.', 'хросн.', 'godp.'))} ${hl(r.e)}</small>` : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}</td></tr>`;
+  const rowHtml = (r) => `<tr><td>${r.href === '' ? esc(r.pname) : `<a href="${r.href || `prihod.html?p=${encodeURIComponent(r.pid)}${r.id && TYPES.includes(r.tp) ? `&rec=${encodeURIComponent(r.id)}` : ''}${r.tp === 'hist' ? '#hist-sec' : '#records-sec'}`}">${esc(r.pname)}</a>`}</td><td>${esc(TYPEW(r))}</td><td class="nowrap">${esc(fmtDate(r.date))}${r.ok ? ` <span class="ok" title="${esc(t('checked'))}">✓</span>` : ''}</td><td>${hl(r.a)}</td><td>${hl([r.b, r.c].filter(Boolean).join(' · '))}${r.e ? `<br><small class="muted">${esc(r.tp === 'braki' ? L3('свид.', 'сведкі', 'witn.') : r.tp === 'obyski' ? L3('поруч.', 'паруч.', 'sureties') : L3('восп.', 'хросн.', 'godp.'))} ${hl(r.e)}</small>` : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${leafHtml(r.s)}</td></tr>`;
   let lastQ = null, hitsAll = [], cnt = [0, 0, 0, 0];
   const rowFromSrv = (x) => {   /* [группа, ключ, место, тип, дата, сверено, a, b, c, лист, e, ID] → строка как из указателя */
     const [, k, ref, tp, date, ok, a, b, c, s, e, id] = x, o = PLN[ref];

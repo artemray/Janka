@@ -250,7 +250,8 @@ async function siteTarget(t) {
 function senderLine(senders) {
   if (!senders || !senders.length) return '';
   const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
-  const lab = (g) => (g.length > 1 ? L3('Индекс прислали', 'Індэкс даслалі', 'Index sent by')
+  const lab = (g) => (g[0].sec === 'hist' ? (g.length > 1 ? L3('Историей поделились', 'Гісторыяй падзяліліся', 'Story shared by') : g[0].sex === 'f' ? L3('Историей поделилась', 'Гісторыяй падзялілася', 'Story shared by') : L3('Историей поделился', 'Гісторыяй падзяліўся', 'Story shared by'))
+    : g.length > 1 ? L3('Индекс прислали', 'Індэкс даслалі', 'Index sent by')
     : g[0].sex === 'f' ? L3('Индекс прислала', 'Індэкс даслала', 'Index sent by') : L3('Индекс прислал', 'Індэкс даслаў', 'Index sent by'));
   /* имя — с облачком при наведении, как у дедича; «Написать» — в облачке (решение автора 30.11.2026) */
   const one = (s) => (s.uid
