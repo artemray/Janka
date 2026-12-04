@@ -2820,5 +2820,32 @@
    "hh": 1774,
    "places": 163
   }
+ },
+ {
+  "id": "motal",
+  "name": {
+   "ru": "Мотоль",
+   "be": "Моталь",
+   "en": "Motaĺ"
+  },
+  "church": {
+   "ru": "Мотольская церковь",
+   "be": "Мотальская царква",
+   "en": "Church of Motaĺ"
+  },
+  "rite": "east",
+  "lat": 52.316672,
+  "lng": 25.609241,
+  "coverage": 1,
+  "years": "1799–1801",
+  "stats": {
+   "b": 110,
+   "m": 29,
+   "d": 48
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Мотоль Моталь Motal Motol Мотольская церковь Пинский",
+  "selective": true
  }
 ]

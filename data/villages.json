@@ -57152,5 +57152,31 @@
    "be": "Мінскі павет, Мінская губерня",
    "en": "Minsk district, Minsk governorate"
   }
+ },
+ {
+  "id": "motal",
+  "name": {
+   "ru": "Мотоль",
+   "be": "Моталь",
+   "en": "Motaĺ"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.316672,
+  "lng": 25.609241,
+  "parish": "motal",
+  "revisions": [],
+  "page": true,
+  "alt": "Мотоль Моталь Motaĺ Motal Motol Motoł",
+  "manual": true,
+  "region": {
+   "ru": "Пинский уезд, Минская губерния",
+   "be": "Пінскі павет, Мінская губерня",
+   "en": "Pinsk district, Minsk governorate"
+  },
+  "osmId": 1243660004
  }
 ]

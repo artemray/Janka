@@ -12170,6 +12170,24 @@
    "lat": 53.886,
    "lng": 27.515,
    "alt": "Подыгрушево Падыгрушава Padyhrušava Podygruszewo Грушевка Грушаўка Минск"
+  },
+  {
+   "id": "motal",
+   "name": {
+    "ru": "Мотоль",
+    "be": "Моталь",
+    "en": "Motaĺ"
+   },
+   "region": {
+    "ru": "Пинский уезд, Минская губерния",
+    "be": "Пінскі павет, Мінская губерня",
+    "en": "Pinsk district, Minsk governorate"
+   },
+   "lat": 52.316672,
+   "lng": 25.609241,
+   "parish": "motal",
+   "osmId": 1243660004,
+   "alt": "Мотоль Моталь Motaĺ Motal Motol Motoł"
   }
  ]
 }

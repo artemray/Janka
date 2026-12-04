@@ -1,0 +1,75 @@
+{
+ "id": "motal",
+ "name": {
+  "ru": "Мотоль",
+  "be": "Моталь",
+  "en": "Motaĺ"
+ },
+ "church": {
+  "ru": "Мотольская церковь · Пинский уезд",
+  "be": "Мотальская царква · Пінскі павет",
+  "en": "Church of Motaĺ · Pinsk district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Церковь в местечке Мотоль Пинского уезда (ныне Ивановский район). Индекс частичный: выборка записей метрических книг 1799–1801 годов (лл. 396–439), касающихся жителей Мотоля, — крещения 110, браки 29, погребения 48. Набран вручную; записи по-русски, как в индексе. Шифр дела не установлен.",
+  "be": "Царква ў мястэчку Моталь Пінскага павета (цяпер Іванаўскі раён). Індэкс частковы: выбарка запісаў метрычных кніг 1799–1801 гадоў (лл. 396–439), што датычаць жыхароў Моталя, — хрышчэнні 110, шлюбы 29, пахаванні 48. Набраны ўручную; запісы па-руску, як у індэксе. Шыфр справы не ўстаноўлены.",
+  "en": "Church in the town of Motaĺ, Pinsk district (now Ivanava district). A partial index: selected entries of the 1799–1801 registers (ff. 396–439) concerning residents of Motaĺ: baptisms 110, marriages 29, burials 48. Indexed by hand; entries are in Russian, as in the index. The archival file number has not been established."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/motal/kreshchenija.csv",
+  "braki": "data/parishes/motal/braki.csv",
+  "pogrebenija": "data/parishes/motal/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/motal-1799-1801-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/motal-1799-1801.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/motal/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/motal/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/motal/pogrebenija.csv"
+  }
+ ],
+ "chartNote": {
+  "ru": "выборка из метрик 1799–1801",
+  "be": "выбарка з метрык 1799–1801",
+  "en": "selected entries 1799–1801"
+ },
+ "finds": [],
+ "sources": [
+  {
+   "code": "Метрические книги Мотольской церкви (шифр не установлен)",
+   "years": "1799–1801",
+   "records": "крещения 110, браки 29, погребения 48",
+   "link": ""
+  }
+ ],
+ "alt": "Мотоль Моталь Motal Motol Мотольская церковь",
+ "senders": [
+  {
+   "name": "Мария Стасевич",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1799–1801",
+    "be": "метрычныя кнігі 1799–1801",
+    "en": "metric books, 1799–1801"
+   },
+   "uid": "AAOXuluQSPQBMsFxmtfdjXSWcg43"
+  }
+ ]
+}
