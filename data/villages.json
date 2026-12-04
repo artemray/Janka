@@ -57911,5 +57911,62 @@
    "en": "Chutar volost, Ihumień district (1916); now Červień district"
   },
   "osmId": "243022813"
+ },
+ {
+  "id": "janouka-krasnapolle",
+  "name": {
+   "ru": "Яновка",
+   "be": "Яноўка",
+   "en": "Janoŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.268501,
+  "lng": 31.6499,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Яновка Яноўка Janoŭka Янаўка Козельско-Будский Краснопольский",
+  "manual": true,
+  "region": {
+   "ru": "Козельско-Будский сельсовет, Краснопольский район, Калининский округ (1925); ныне Краснопольский р-н",
+   "be": "Казельска-Будскі сельсавет, Краснапольскі раён, Калінінская акруга (1925); цяпер Краснапольскі р-н",
+   "en": "Kazielska-Budski village council, Krasnapollie district, Kalinin okrug (1925); now Krasnapollie district"
+  },
+  "osmId": "243045298"
+ },
+ {
+  "id": "malaja-valaskounia",
+  "name": {
+   "ru": "Малая Волосковня",
+   "be": "Малая Валаскоўня",
+   "en": "Malaja Valaskoŭnia"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.44857,
+  "lng": 32.06917,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Малая Волосковня Малая Валаскоўня Malaja Valaskoŭnia Волосковня Валаскоўня М. Волосковня Низковский Костюковичский",
+  "manual": true,
+  "nameNow": {
+   "ru": "Волосковня",
+   "be": "Валаскоўня",
+   "en": "Valaskoŭnia"
+  },
+  "region": {
+   "ru": "Низковский сельсовет, Костюковичский район, Калининский округ (1925); ныне Костюковичский р-н",
+   "be": "Нізкоўскі сельсавет, Касцюковіцкі раён, Калінінская акруга (1925); цяпер Касцюковіцкі р-н",
+   "en": "Nizkoŭski village council, Kasciukovičy district, Kalinin okrug (1925); now Kasciukovičy district"
+  },
+  "osmId": "243047643"
  }
 ]
