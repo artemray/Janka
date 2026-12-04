@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/ihumien-panorama.webp",
  "description": {
-  "ru": "Церковь Рождества Пресвятой Богородицы в уездном городе Игумен (ныне Червень). В индексе — метрические книги 1796–1865 годов (1802 год — одной записью): крещения 4882, браки 1282, погребения 3885 записей; НИАБ, ф. 136. Индекс составлен вручную, все записи прочитаны лично; внесено всё, что есть в записях. Записи униатского периода в книгах велись по-польски — в индексе они переведены на русский. В крещениях дата — дата рождения (если крестили намного позже, указаны обе). Населённые пункты и фамилии — как в книге. Ссылка «↗» у листа ведёт на кадр FamilySearch.",
-  "be": "Царква Нараджэння Найсвяцейшай Багародзіцы ў павятовым горадзе Ігумен (цяпер Чэрвень). У індэксе — метрычныя кнігі 1796–1865 гадоў (1802 год — адным запісам): хрышчэнні 4882, шлюбы 1282, пахаванні 3885 запісаў; НГАБ, ф. 136. Індэкс складзены ўручную, усе запісы прачытаныя асабіста; унесена ўсё, што ёсць у запісах. Запісы ўніяцкага перыяду ў кнігах вяліся па-польску — у індэксе яны перакладзеныя на рускую. У хрышчэннях дата — дата нараджэння (калі хрысцілі значна пазней, пазначаныя абедзве). Населеныя пункты і прозвішчы — як у кнізе. Спасылка «↗» пры аркушы вядзе на кадр FamilySearch.",
-  "en": "Church of the Nativity of the Mother of God in the district town of Ihumien (now Červień). The index covers the metric books of 1796–1865 (1802 — a single entry): 4882 baptisms, 1282 marriages, 3885 burials; NIAB, f. 136. Indexed by hand, every entry read personally; everything in the entries is included. Entries of the Uniate period were kept in Polish in the books — in the index they are translated into Russian. For baptisms the date is the date of birth (both dates are given when the baptism was much later). Places and surnames are as in the book. The “↗” link at the folio opens the FamilySearch frame."
+  "ru": "Церковь Рождества Пресвятой Богородицы в уездном городе Игумен (ныне Червень). В индексе — метрические книги 1796–1865 годов (за 1802 год — только ссылка на индекс НИАБ и номера листов в деле): крещения 4882, браки 1282, погребения 3885 записей; НИАБ, ф. 136. Индекс составлен вручную, все записи прочитаны лично; внесено всё, что есть в записях. В крещениях дата — дата рождения (если крестили намного позже, указаны обе). Населённые пункты и фамилии — как в книге. Ссылка «↗» у листа ведёт на кадр FamilySearch.",
+  "be": "Царква Нараджэння Найсвяцейшай Багародзіцы ў павятовым горадзе Ігумен (цяпер Чэрвень). У індэксе — метрычныя кнігі 1796–1865 гадоў (за 1802 год — толькі спасылка на індэкс НГАБ і нумары аркушаў у справе): хрышчэнні 4882, шлюбы 1282, пахаванні 3885 запісаў; НГАБ, ф. 136. Індэкс складзены ўручную, усе запісы прачытаныя асабіста; унесена ўсё, што ёсць у запісах. У хрышчэннях дата — дата нараджэння (калі хрысцілі значна пазней, пазначаныя абедзве). Населеныя пункты і прозвішчы — як у кнізе. Спасылка «↗» пры аркушы вядзе на кадр FamilySearch.",
+  "en": "Church of the Nativity of the Mother of God in the district town of Ihumien (now Červień). The index covers the metric books of 1796–1865 (for 1802 — only a reference to the NIAB index and the folio numbers in the file): 4882 baptisms, 1282 marriages, 3885 burials; NIAB, f. 136. Indexed by hand, every entry read personally; everything in the entries is included. For baptisms the date is the date of birth (both dates are given when the baptism was much later). Places and surnames are as in the book. The “↗” link at the folio opens the FamilySearch frame."
  },
  "records": {
   "kreshchenija": "data/parishes/ihumien/kreshchenija.csv",
@@ -481,10 +481,5 @@
    },
    "uid": "ZUwcvYzoV0gMJcREN9nTiZ3RELj2"
   }
- ],
- "chartNote": {
-  "ru": "записи униатского периода переведены с польского на русский",
-  "be": "запісы ўніяцкага перыяду перакладзеныя з польскай на рускую",
-  "en": "Uniate-period entries translated from Polish into Russian"
- }
+ ]
 }
