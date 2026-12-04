@@ -291,7 +291,7 @@
     }
     if (!$('lists-sec').hidden) {
       const ys = [...$('ltabs').querySelectorAll('button')].map((b) => b.dataset.y);
-      (ys.length ? ys : [(data.lists[data.lists.length - 1] || {}).year]).forEach((y) => docs.push({ k: 'lists-' + y, y, secs: ['lists-sec'], name: L3('Список прихожан ', 'Спіс парафіян ', 'Parishioners, ') + y }));
+      (ys.length ? ys : [(data.lists[data.lists.length - 1] || {}).year]).forEach((y) => { const lb = ((data.lists.find((L) => L.year === y) || {}).label) || null; docs.push({ k: 'lists-' + y, y, secs: ['lists-sec'], name: (lb ? (lb[LANG] || lb.ru) + ' ' : L3('Список прихожан ', 'Спіс парафіян ', 'Parishioners, ')) + y }); });
     }
     if (!$('vyp-sec').hidden && VYP) docs.push({ k: 'vyp', secs: ['vyp-sec'], name: pick(VYP.tab || VYP.title) });
     if (!$('conv-sec').hidden) docs.push({ k: 'conv', secs: ['conv-sec'], name: L3('Переход в другое вероисповедание', 'Пераход у іншае веравызнанне', 'Change of confession') });
@@ -337,7 +337,9 @@
     $('lq').placeholder = t('searchPh'); $('lq-label').textContent = t('searchPh'); $('lplace-label').textContent = t('placeCol');
     function setYear() {
       const S = sets[yr], rows = S.rows;
-      $('lists-title').textContent = `${t(years.length > 1 ? 'listsTitle' : 'listsOnly')} · ${yr}`;
+      /* своё название списка (lists[].label, ru/be/en) — например «Список прихожан (православный)» */
+      { const Lc = data.lists.find((L) => L.year === yr) || {}; const lb = Lc.label ? (Lc.label[LANG] || Lc.label.ru) : '';
+        $('lists-title').textContent = `${lb || t(years.length > 1 ? 'listsTitle' : 'listsOnly')} · ${yr}`; }
       const m = rows.filter((r) => r.sex === 'М'), f = rows.filter((r) => r.sex === 'Ж');
       const young = (r) => { const a = num(r.age); return a !== null && a < 15; };
       /* двор — номер внутри места (в Порозове нумерация по каждой улице и деревне); без номера — двор считается по месту */

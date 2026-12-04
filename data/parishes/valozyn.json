@@ -38,7 +38,12 @@
    "sheet": "Прихожане",
    "places": "Места",
    "csv": "data/parishes/valozyn/prihozhane-1916.csv",
-   "placesCsv": "data/parishes/valozyn/mesta-1916.csv"
+   "placesCsv": "data/parishes/valozyn/mesta-1916.csv",
+   "label": {
+    "ru": "Список прихожан (православный)",
+    "be": "Спіс парафіян (праваслаўны)",
+    "en": "Parishioners (Orthodox)"
+   }
   }
  ],
  "senders": [
