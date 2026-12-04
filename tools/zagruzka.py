@@ -162,13 +162,36 @@ def vnesti(a):
                  'vesti': [today, 'land', a.uid, ','.join(x for x in dedich if x), '', '', '', ''] if [x for x in dedich if x] else None})
     jp = os.path.join(a.out, info['key'] + '.json')
     json.dump(info, open(jp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    # начисления и назначения проводит сам сервер после выкладки (04.12.2026): data/operacii/<ключ>-<время>.json, каждый файл — один раз
+    opf = operacii_fajl(a, info, ops, who)
     print(f"{info['key']}: {info['rows']} строк ({info['uniq']} уникальных) → {coins} грошей (1 за {rate})")
     if colmap: print(colmap)
     g = info['google']
     print('Google: ' + (f"дописать в таблицу {g['sheet']} листы " + ', '.join(f"{t['sheet']} +{t['rows']} (с {t['first_id']}{', новый лист' if t['newSheet'] else ''}{', в заголовок дописать: ' + ' | '.join(t['newCols']) if t.get('newCols') else ''})" for t in g['tabs']) if g['mode'] == 'append'
                         else f"новая таблица «{g['title']}» в папку {' / '.join(g['folder']) or 'губернии'}") + f" — файл {g['xlsx']}")
     if info['dedich']: print('дедичество (если места свободны): ' + ', '.join(info['dedich']))
-    print('строки для «Операций» и «Вестей»: ' + jp)
+    print('гроши и назначения проведёт сервер через ~5 мин после выкладки: ' + os.path.relpath(opf, R) + ' (поправить файл до vylozhit, если нужно)')
+
+
+# кого не назначать калятаром/дедичем (памятка): Артём (Janka) — и всех при его совместных индексах (с Ольгой); Jan Kabay
+NE_NAZNACHAT = {'M0fc9tsXfKdE1h4x5zlXLitss4X2', '3xiWjUOjSCfhy2D3j0YLjOeH9dJ3'}
+
+
+def operacii_fajl(a, info, ops, who):
+    """data/operacii/<ключ>-<ГГГГММДД-ЧЧММСС>.json: {"key", "credit": [...], "appoint": [...]} — проводит сервер (server/zapis/operacii.js)."""
+    stamp = datetime.datetime.now().strftime('%Y%m%d-%H%M%S')
+    key = f"{info['key']}-{stamp}"
+    credit = [{'uid': o[1], 'coins': o[3], 'why': o[4], 'place': o[6], 'rows': o[7]} for o in ops if o[1] and o[3]]
+    uids = {u.strip() for _, u in who}
+    appoint = []
+    if a.naznachat and a.uid and not (uids & NE_NAZNACHAT):
+        lands = (['p:' + a.prihod] if a.vid in ('metriki', 'obyski', 'prihozhane') and a.prihod else []) + [x for x in info.get('dedich', []) if x]
+        appoint = [{'land': x, 'uid': a.uid} for x in dict.fromkeys(lands)]
+    d = {'key': key, 'doc': info['key'], 'credit': credit, 'appoint': appoint}
+    os.makedirs(os.path.join(R, 'data', 'operacii'), exist_ok=True)
+    f = os.path.join(R, 'data', 'operacii', key + '.json')
+    json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return f
 
 
 def tablica(a):
@@ -303,6 +326,7 @@ def main():
     v.add_argument('--map', action='append', default=[]); v.add_argument('--skip', action='append', default=[]); v.add_argument('--start', type=int, default=0)
     v.add_argument('--also', action='append', default=[], help='ещё отправитель «Имя|uid|f»: гроши и «Строк» делятся поровну')
     v.add_argument('--out', default='/tmp/zagruzka')
+    v.add_argument('--bez-naznachenij', dest='naznachat', action='store_false', help='не назначать калятара/дедича (Артём сказал не назначать)')
     t = sp.add_parser('tablica'); t.add_argument('key'); t.add_argument('id')
     sp.add_parser('vypusk')
     y = sp.add_parser('vylozhit'); y.add_argument('msg', help='описание коммита по-русски')

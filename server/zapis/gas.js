@@ -431,7 +431,7 @@ function zhBuffer(zh) {
   }, 5000);
 }
 const PAUZA = () => { try { return fs.readFileSync('/etc/janka/zapis-rezhim', 'utf8').trim() === 'pauza'; } catch (e) { return false; } };
-let DELETE_ME = null;
+let DELETE_ME = null, OPER = null;
 function run(body) {
   if (PAUZA()) return JSON.stringify({ ok: false, err: 'server', msg: 'Идёт переезд сайта на свой сервер — около 15 минут. Попробуйте чуть позже: ничего не потеряется.' });
   /* удаление аккаунта — своим кодом (udalenie.js, 04.12.2026): обезличивание и в истории, вход Firebase */
@@ -439,6 +439,12 @@ function run(body) {
   if (d0 && d0.action === 'deleteMe') {
     DELETE_ME = DELETE_ME || require('./udalenie')({ psql, lit, verifyIdToken, robotToken, curl, CFG, memCache, store, sideEffectOff: CFG.proba });
     try { return JSON.stringify(DELETE_ME(d0)); } catch (e) { console.error('deleteMe:', String(e && e.message || e).slice(0, 200).replace(/\S+@\S+/g, '•@•')); return JSON.stringify({ ok: false, err: 'server' }); }
+  }
+  if (d0 && d0.action === 'operacii') {   /* что сервер провёл сам после загрузок (operacii.js) — только великому князю */
+    const c = verifyIdToken(d0.token), uid = c && (c.user_id || c.sub);
+    OPER = OPER || require('./operacii')({ psql, lit, runAs, CFG });
+    if (!uid || !/^великий князь/.test(OPER.rank(uid))) return JSON.stringify({ ok: false, err: 'forbidden' });
+    return JSON.stringify({ ok: true, list: OPER.spisok() });
   }
   const t0 = Date.now(), vers = versions(), ctx = vm.createContext({});
   const D = vm.runInContext('Date', ctx), req = new Req(D, vers);
@@ -488,4 +494,7 @@ function runAs(uid, zapros, name, email) {
   finally { POVTOR.delete(n); POVTOR.delete(n + ':name'); POVTOR.delete(n + ':email'); }
 }
 
-module.exports = { run, runAs, FS, CFG, formatDate, verifyIdToken, psql, lit, store, memCache };
+/* начисления и назначения после загрузок — сам сервер (operacii.js, 04.12.2026): обход раз в 3 минуты, в этом же процессе (один писатель) */
+function operaciiObhod() { OPER = OPER || require('./operacii')({ psql, lit, runAs, CFG }); OPER.obhod(); }
+
+module.exports = { run, runAs, FS, CFG, formatDate, verifyIdToken, psql, lit, store, memCache, operaciiObhod };

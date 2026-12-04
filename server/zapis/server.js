@@ -34,4 +34,7 @@ http.createServer((rq, rs) => {
   console.log(`запись «Янки»: 127.0.0.1:${PORT}, режим ${G.CFG.proba ? 'проба' : 'работа'}`);
   /* прогрев после запуска: листы в память, рейтинг и владельцы — в кэш (первые посетители не ждут) */
   setTimeout(() => { ['owners', 'rating', 'vesti', 'okrecs'].forEach((a) => { try { G.run(JSON.stringify({ action: a })); } catch (e) {} }); }, 100);
+  /* начисления и назначения после загрузок (data/operacii/*.json) — раз в 3 минуты */
+  const op = () => { try { G.operaciiObhod(); } catch (e) { console.error('операции:', String(e.message).slice(0, 200)); } };
+  setTimeout(op, 60e3); setInterval(op, 180e3);
 });
