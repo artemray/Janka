@@ -64,7 +64,8 @@ if a.dry: sys.exit(0)
 
 os.makedirs(P(f'data/docs/{DIR}'), exist_ok=True)
 with open(P(CSV), 'w', encoding='utf-8', newline='') as f:
-    w = csv.DictWriter(f, HEAD); w.writeheader(); w.writerows(old + add)
+    fields = list(old[0].keys()) if old and len(old[0]) > len(HEAD) else HEAD   # дело уже пересобрано sx1925_rajon.py (полная шапка 1925) — шапку не укорачивать (04.12.2026)
+    w = csv.DictWriter(f, fields, restval=''); w.writeheader(); w.writerows(old + add)
 json.dump(META, open(P(MP), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 for vid, d, rows in todo:
     p = d['csv']['zhiteli']; ids = {r['ID'] for r in rows}

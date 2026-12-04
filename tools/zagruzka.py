@@ -13,6 +13,7 @@
         sx1925      список хозяйств 1925                                                                 --mesto <id> --as "Как в документе"
         sh1927      школьная перепись 1927 (ведомость учащихся)                                          --mesto <id> --as "Школа" [--razdel Лист]
         sx1925r     сельхозперепись 1925 по району: одно дело = один документ на все деревни             --mesta "Как в деле=<id>" (сколько нужно)
+        sx1916r     сельхозперепись 1916 по делу (волости): вход как у sx1925r (23 графы), «Семья и прочее» — графа 5     --mesta … --rajon "<род. п.>" --rajon-ru/-be/-en "<им. п.>"
         p1897       перепись 1897 (обложка формы I + переписные листы формы А)                           --mesto <id> --as "деревня X" [--volost <id>]
       Лист с несколькими деревнями (1925/1926) сначала разбить: tools/razdely.py ФАЙЛ --list Лист --mesto "д. X=<id>".
       Пишет запасную копию, места и описание документа, считает гроши (вручную 1 за 3 уникальные строки, --ai 1 за 10),
@@ -125,15 +126,15 @@ def vnesti(a):
         o = run(cmd); m = re.search(r'^(\S+): (\d+) учеников, (\d+) уникальных', o, re.M)
         key, n, u = m.group(1), int(m.group(2)), int(m.group(3)); dedich = ['v:' + a.mesto]; colmap = ''
         info = {'key': key, 'rows': n, 'uniq': u, 'place': 'v:' + a.mesto, 'what': 'школьная перепись 1927'}
-    elif a.vid == 'sx1925r':   # «Списки крестьянских хозяйств … на 1.01.1925» по району (решение автора 04.12.2026)
-        cmd = [PY, T('sx1925_rajon.py'), a.file] + common + (['--delo', a.delo] if a.delo else []) + (['--ai'] if a.ai else [])
+    elif a.vid in ('sx1925r', 'sx1916r'):   # «Списки крестьянских хозяйств … на 1.01.1925» по району (решение автора 04.12.2026)
+        cmd = [PY, T('sx1925_rajon.py'), a.file] + common + (['--delo', a.delo] if a.delo else []) + (['--ai'] if a.ai else []) + (['--form', '1916'] if a.vid == 'sx1916r' else [])
         for x in a.mesta: cmd += ['--mesto', x]
-        for k in ('rajon', 'rajon_be', 'rajon_en'):
-            if getattr(a, k): cmd += ['--' + k.replace('_', '-'), getattr(a, k)]
+        for k in ('rajon', 'rajon_ru', 'rajon_be', 'rajon_en'):
+            if getattr(a, k, ''): cmd += ['--' + k.replace('_', '-'), getattr(a, k)]
         o = run(cmd); m = re.search(r'^(\S+): (\d+) хозяйств, (\d+) новых; мест (\d+)', o, re.M)
         key, n, u = m.group(1), int(m.group(2)), int(m.group(3)); dedich = ['v:' + x.split('=', 1)[1] for x in a.mesta]; colmap = ''
         print(o.strip().split('\n')[-1])
-        info = {'key': key, 'rows': n, 'uniq': u, 'place': dedich[0] if dedich else '', 'what': 'список хозяйств 1925'}
+        info = {'key': key, 'rows': n, 'uniq': u, 'place': dedich[0] if dedich else '', 'what': 'сельхозперепись 1916' if a.vid == 'sx1916r' else 'список хозяйств 1925'}
     elif a.vid == 'p1897':
         if not (a.mesto and a.as_): sys.exit('нужны --mesto <id> и --as "Поселение, как в листе"')
         cmd = [PY, T('perepis1897.py'), a.file, '--mesto', a.mesto, '--as', a.as_] + common + (['--delo', a.delo] if a.delo else []) + (['--volost', a.volost] if a.volost else []) + (['--ai'] if a.ai else [])
@@ -293,11 +294,11 @@ def vylozhit(a):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest='cmd', required=True)
-    v = sp.add_parser('vnesti'); v.add_argument('file'); v.add_argument('--vid', required=True, choices=['metriki', 'obyski', 'prihozhane', 'rs', 'inv', 'perepis', 'sd1926', 'sx1925', 'sh1927', 'p1897', 'sx1925r'])
+    v = sp.add_parser('vnesti'); v.add_argument('file'); v.add_argument('--vid', required=True, choices=['metriki', 'obyski', 'prihozhane', 'rs', 'inv', 'perepis', 'sd1926', 'sx1925', 'sh1927', 'p1897', 'sx1925r', 'sx1916r'])
     v.add_argument('--sender', required=True); v.add_argument('--uid', default=''); v.add_argument('--sex', default='m', choices=['m', 'f'])
     v.add_argument('--ai', action='store_true', help='ИИ-индексация: 1 грош за 10 строк, без «Проверено»')
     v.add_argument('--prihod', default=''); v.add_argument('--razdel', default=''); v.add_argument('--god', default='')
-    v.add_argument('--cfg', default=''); v.add_argument('--mesto', default=''); v.add_argument('--volost', default=''); v.add_argument('--mesta', action='append', default=[]); v.add_argument('--rajon', default=''); v.add_argument('--rajon-be', default=''); v.add_argument('--rajon-en', default=''); v.add_argument('--as', dest='as_', default='')
+    v.add_argument('--cfg', default=''); v.add_argument('--mesto', default=''); v.add_argument('--volost', default=''); v.add_argument('--mesta', action='append', default=[]); v.add_argument('--rajon', default=''); v.add_argument('--rajon-ru', default=''); v.add_argument('--rajon-be', default=''); v.add_argument('--rajon-en', default=''); v.add_argument('--as', dest='as_', default='')
     v.add_argument('--delo', default=''); v.add_argument('--link', default=''); v.add_argument('--list', default='')
     v.add_argument('--map', action='append', default=[]); v.add_argument('--skip', action='append', default=[]); v.add_argument('--start', type=int, default=0)
     v.add_argument('--also', action='append', default=[], help='ещё отправитель «Имя|uid|f»: гроши и «Строк» делятся поровну')

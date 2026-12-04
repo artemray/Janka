@@ -57546,5 +57546,395 @@
    "be": "Маларыцкая воласць, Брэсцкі павет",
    "en": "Małaryckaja volost, Brescki district"
   }
+ },
+ {
+  "id": "makauje",
+  "name": {
+   "ru": "Маковье",
+   "be": "Макаўе",
+   "en": "Makaŭje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.583456,
+  "lng": 28.237935,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Маковье Макаўе Makaŭje Мстижский Зембинский",
+  "manual": true,
+  "region": {
+   "ru": "Мстижский сельсовет, Зембинский район, Борисовский округ (1925–1926); ныне Борисовский р-н",
+   "be": "Мсціжскі сельсавет, Зембінскі раён, Барысаўская акруга (1925–1926); цяпер Барысаўскі р-н",
+   "en": "Msciž village council, Zembin district, Barysaŭ okrug (1925–1926); now Barysaŭ district"
+  },
+  "osmId": "243020026"
+ },
+ {
+  "id": "chalmouka",
+  "name": {
+   "ru": "Холмовка",
+   "be": "Халмоўка",
+   "en": "Chalmoŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.60446,
+  "lng": 28.237635,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Холмовка Халмоўка Chalmoŭka Мстижский Зембинский",
+  "manual": true,
+  "region": {
+   "ru": "Мстижский сельсовет, Зембинский район, Борисовский округ (1925–1926); ныне Борисовский р-н",
+   "be": "Мсціжскі сельсавет, Зембінскі раён, Барысаўская акруга (1925–1926); цяпер Барысаўскі р-н",
+   "en": "Msciž village council, Zembin district, Barysaŭ okrug (1925–1926); now Barysaŭ district"
+  },
+  "osmId": "243020023"
+ },
+ {
+  "id": "uborak",
+  "name": {
+   "ru": "Уборок",
+   "be": "Уборак",
+   "en": "Uborak"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.560434,
+  "lng": 28.285695,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Уборок Уборак Uborak Мстижский Зембинский",
+  "manual": true,
+  "region": {
+   "ru": "Мстижский сельсовет, Зембинский район, Борисовский округ (1925–1926); ныне Борисовский р-н",
+   "be": "Мсціжскі сельсавет, Зембінскі раён, Барысаўская акруга (1925–1926); цяпер Барысаўскі р-н",
+   "en": "Msciž village council, Zembin district, Barysaŭ okrug (1925–1926); now Barysaŭ district"
+  },
+  "osmId": "243020142"
+ },
+ {
+  "id": "chutar-lady",
+  "name": {
+   "ru": "Хутор",
+   "be": "Хутар",
+   "en": "Chutar"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.760812,
+  "lng": 28.6845,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Хутор Хутар Chutar Хуторский Червенский Лядский",
+  "manual": true,
+  "region": {
+   "ru": "Хуторский сельсовет, Червенский район, Минский округ (1925); ныне Червенский р-н",
+   "be": "Хутарскі сельсавет, Чэрвеньскі раён, Мінская акруга (1925); цяпер Чэрвеньскі р-н",
+   "en": "Chutar village council, Červień district, Minsk okrug (1925); now Červień district"
+  },
+  "osmId": "243022771"
+ },
+ {
+  "id": "karpilauka-lady",
+  "name": {
+   "ru": "Карпиловка",
+   "be": "Карпілаўка",
+   "en": "Karpilaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.757047,
+  "lng": 28.655758,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Карпиловка Карпілаўка Karpilaŭka Хуторский Червенский Лядский",
+  "manual": true,
+  "region": {
+   "ru": "Хуторский сельсовет, Червенский район, Минский округ (1925); ныне Червенский р-н",
+   "be": "Хутарскі сельсавет, Чэрвеньскі раён, Мінская акруга (1925); цяпер Чэрвеньскі р-н",
+   "en": "Chutar village council, Červień district, Minsk okrug (1925); now Červień district"
+  },
+  "osmId": "243022756"
+ },
+ {
+  "id": "vosava-lady",
+  "name": {
+   "ru": "Осово",
+   "be": "Восава",
+   "en": "Vosava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.71199,
+  "lng": 28.70058,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Осово Восава Vosava Хуторский Червенский Лядский",
+  "manual": true,
+  "region": {
+   "ru": "Хуторский сельсовет, Червенский район, Минский округ (1925); ныне Червенский р-н",
+   "be": "Хутарскі сельсавет, Чэрвеньскі раён, Мінская акруга (1925); цяпер Чэрвеньскі р-н",
+   "en": "Chutar village council, Červień district, Minsk okrug (1925); now Červień district"
+  },
+  "osmId": "243022759"
+ },
+ {
+  "id": "haradzisca-lady",
+  "name": {
+   "ru": "Городище",
+   "be": "Гарадзішча",
+   "en": "Haradzišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.73791,
+  "lng": 28.70067,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Городище Гарадзішча Haradzišča Хуторский Червенский Лядский",
+  "manual": true,
+  "region": {
+   "ru": "Хуторский сельсовет, Червенский район, Минский округ (1925); ныне Червенский р-н",
+   "be": "Хутарскі сельсавет, Чэрвеньскі раён, Мінская акруга (1925); цяпер Чэрвеньскі р-н",
+   "en": "Chutar village council, Červień district, Minsk okrug (1925); now Červień district"
+  },
+  "osmId": "243022748"
+ },
+ {
+  "id": "stary-prud",
+  "name": {
+   "ru": "Старый Пруд",
+   "be": "Стары Пруд",
+   "en": "Stary Prud"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.761984,
+  "lng": 28.620105,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Старый Пруд Стары Пруд Stary Prud Хуторский Червенский Лядский",
+  "manual": true,
+  "region": {
+   "ru": "Хуторский сельсовет, Червенский район, Минский округ (1925); ныне Червенский р-н",
+   "be": "Хутарскі сельсавет, Чэрвеньскі раён, Мінская акруга (1925); цяпер Чэрвеньскі р-н",
+   "en": "Chutar village council, Červień district, Minsk okrug (1925); now Červień district"
+  },
+  "osmId": "243022754"
+ },
+ {
+  "id": "korab",
+  "name": {
+   "ru": "Короб",
+   "be": "Кораб",
+   "en": "Korab"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.804066,
+  "lng": 28.598489,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Короб Кораб Korab Хуторский Червенский Лядский",
+  "manual": true,
+  "region": {
+   "ru": "Хуторский сельсовет, Червенский район, Минский округ (1925); ныне Червенский р-н",
+   "be": "Хутарскі сельсавет, Чэрвеньскі раён, Мінская акруга (1925); цяпер Чэрвеньскі р-н",
+   "en": "Chutar village council, Červień district, Minsk okrug (1925); now Červień district"
+  },
+  "osmId": "243022899"
+ },
+ {
+  "id": "anapollie",
+  "name": {
+   "ru": "Анаполье",
+   "be": "Анаполле",
+   "en": "Anapollie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.77705,
+  "lng": 28.59801,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Анаполье Анаполле Anapollie Хуторский Червенский Лядский",
+  "manual": true,
+  "region": {
+   "ru": "Хуторский сельсовет, Червенский район, Минский округ (1925); ныне Червенский р-н",
+   "be": "Хутарскі сельсавет, Чэрвеньскі раён, Мінская акруга (1925); цяпер Чэрвеньскі р-н",
+   "en": "Chutar village council, Červień district, Minsk okrug (1925); now Červień district"
+  },
+  "osmId": "243022912"
+ },
+ {
+  "id": "lunica",
+  "name": {
+   "ru": "Луница",
+   "be": "Луніца",
+   "en": "Lunica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.754616,
+  "lng": 28.727266,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Луница Луніца Lunica Хуторский Червенский Лядский",
+  "manual": true,
+  "region": {
+   "ru": "Хуторский сельсовет, Червенский район, Минский округ (1925); ныне Червенский р-н",
+   "be": "Хутарскі сельсавет, Чэрвеньскі раён, Мінская акруга (1925); цяпер Чэрвеньскі р-н",
+   "en": "Chutar village council, Červień district, Minsk okrug (1925); now Červień district"
+  },
+  "osmId": "243022917"
+ },
+ {
+  "id": "malaja-hanuta",
+  "name": {
+   "ru": "Малая Ганута",
+   "be": "Малая Ганута",
+   "en": "Malaja Hanuta"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.71113,
+  "lng": 28.71517,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Малая Ганута Малая Ганута Malaja Hanuta Хуторский Червенский Лядский",
+  "manual": true,
+  "region": {
+   "ru": "Хуторский сельсовет, Червенский район, Минский округ (1925); ныне Червенский р-н",
+   "be": "Хутарскі сельсавет, Чэрвеньскі раён, Мінская акруга (1925); цяпер Чэрвеньскі р-н",
+   "en": "Chutar village council, Červień district, Minsk okrug (1925); now Červień district"
+  },
+  "osmId": "243022924"
+ },
+ {
+  "id": "vialikaja-hanuta",
+  "name": {
+   "ru": "Большая Ганута",
+   "be": "Вялікая Ганута",
+   "en": "Vialikaja Hanuta"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.70718,
+  "lng": 28.74556,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Большая Ганута Вялікая Ганута Vialikaja Hanuta Хуторский Червенский Лядский",
+  "manual": true,
+  "region": {
+   "ru": "Хуторский сельсовет, Червенский район, Минский округ (1925); ныне Червенский р-н",
+   "be": "Хутарскі сельсавет, Чэрвеньскі раён, Мінская акруга (1925); цяпер Чэрвеньскі р-н",
+   "en": "Chutar village council, Červień district, Minsk okrug (1925); now Červień district"
+  },
+  "osmId": "243025779"
+ },
+ {
+  "id": "baranauka-lady",
+  "name": {
+   "ru": "Барановка",
+   "be": "Баранаўка",
+   "en": "Baranaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.728083,
+  "lng": 28.730581,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Барановка Баранаўка Baranaŭka Хуторский Червенский Лядский",
+  "manual": true,
+  "region": {
+   "ru": "Хуторский сельсовет, Червенский район, Минский округ (1925); ныне Червенский р-н",
+   "be": "Хутарскі сельсавет, Чэрвеньскі раён, Мінская акруга (1925); цяпер Чэрвеньскі р-н",
+   "en": "Chutar village council, Červień district, Minsk okrug (1925); now Červień district"
+  },
+  "osmId": "243025724"
+ },
+ {
+  "id": "vielikapollie",
+  "name": {
+   "ru": "Великополье",
+   "be": "Велікаполле",
+   "en": "Vielikapollie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.67791,
+  "lng": 28.57287,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Великополье Велікаполле Vielikapollie Хуторская Игуменский",
+  "manual": true,
+  "region": {
+   "ru": "Хуторская волость, Игуменский уезд (1916); ныне Червенский р-н",
+   "be": "Хутарская воласць, Ігуменскі павет (1916); цяпер Чэрвеньскі р-н",
+   "en": "Chutar volost, Ihumień district (1916); now Červień district"
+  },
+  "osmId": "243022813"
  }
 ]

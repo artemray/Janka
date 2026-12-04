@@ -43,7 +43,7 @@ DASH = ('—', '-', '–', '', 'графа не заполнена')
 ap = argparse.ArgumentParser()
 ap.add_argument('file', help='PDF/XLSX выписки или «-» (только пересобрать документ дела, нужен --delo)'); ap.add_argument('--mesto', action='append', default=[])
 ap.add_argument('--sender', default=''); ap.add_argument('--uid', default=''); ap.add_argument('--sex', default='m')
-ap.add_argument('--form', default='1925', choices=['1925', '1926']); ap.add_argument('--ai', action='store_true'); ap.add_argument('--delo', default=''); ap.add_argument('--rajon', default=''); ap.add_argument('--rajon-be', default=''); ap.add_argument('--rajon-en', default='')
+ap.add_argument('--form', default='1925', choices=['1925', '1926', '1916']); ap.add_argument('--ai', action='store_true'); ap.add_argument('--delo', default=''); ap.add_argument('--rajon', default=''); ap.add_argument('--rajon-ru', default=''); ap.add_argument('--rajon-be', default=''); ap.add_argument('--rajon-en', default='')
 a = ap.parse_args()
 clean = lambda s: re.sub(r'\s+', ' ', str(s or '').replace('\n', ' ')).strip()
 
@@ -96,7 +96,8 @@ num = re.findall(r'\d+', DELO.split(',', 1)[1] if ',' in DELO else DELO)
 SH = '-'.join(num[:3])
 F26 = a.form == '1926'   # «Список домохозяев» переписи 1926 — то же устройство «дело = район» (решение автора 04.12.2026)
 if F26 and a.file != '-': sys.exit('список домохозяев 1926: новые файлы — tools/zagruzka.py vnesti --vid sd1926 --delo … (сам ляжет в дело)')
-BASE, DIR = ('sd1926', 'sd1926r') if F26 else ('sx1925', 'sx1925r')
+F16 = a.form == '1916'   # Всероссийская сельскохозяйственная перепись 1916 г. (новый шаблон 04.12.2026): дело = волость, тот же вход (.xlsx с 23 графами), «Семья и прочее» — из графы 5
+BASE, DIR = ('sd1926', 'sd1926r') if F26 else ('sx1916', 'sx1916r') if F16 else ('sx1925', 'sx1925r')
 KEY, CSV, MP = f'{BASE}-{SH}', f'data/docs/{DIR}/{SH}.csv', f'data/docs/{DIR}/{SH}.json'
 # сведения о деле копятся в data/docs/sx1925r/<дело>.json: район (род. п. — как в шапке дела), листов в деле, пометки выписок, отправители
 META = json.load(open(P(MP), encoding='utf-8')) if os.path.exists(P(MP)) else {'delo': DELO, 'rajon': {}, 'total': '', 'notes': [], 'senders': []}
@@ -106,7 +107,7 @@ mt = re.search(r'\((\d+)\s*л\.\)', head_text); TOTAL = (f'{mt.group(1)} л.' if
 def nom(x):   # «Ветринского района Полоцкого округа» → «Ветринский район, Полоцкий округ»
     x = re.sub(r'(\w+)ского\b', r'\1ский', x); x = re.sub(r'(\w+)цкого\b', r'\1цкий', x)
     return re.sub(r'\s+(\w+ий) округа', r', \1 округ', x.replace(' района', ' район'))
-RN = {'ru': nom(RAJ), 'be': a.rajon_be or META['rajon'].get('be') or nom(RAJ), 'en': a.rajon_en or META['rajon'].get('en') or nom(RAJ)}
+RN = {'ru': a.rajon_ru or META['rajon'].get('ru') if F16 else nom(RAJ), 'be': a.rajon_be or META['rajon'].get('be') or nom(RAJ), 'en': a.rajon_en or META['rajon'].get('en') or nom(RAJ)}
 META.update({'delo': DELO, 'rajon': {'gen': RAJ, **RN}, 'total': TOTAL})
 if note and note not in META['notes']: META['notes'].append(note)
 
@@ -132,11 +133,12 @@ for r in rows:
     fam, _, nm = r[3].partition(' '); d['Фамилия'], d['Имя'] = fam, nm
     for k, v in zip(G[4:], r[4:23]): d[k] = v
     d['Семья и прочее'] = '; '.join(f.format(d[k]) for k, f in FMT if d[k] not in DASH)
+    if F16: d['Год'] = '1916'; d['Семья и прочее'] = r[4]; d.update({k: '' for k in G[4:]})
     if sig(d) in seen: continue
     seen.add(sig(d)); new.append(d)
 allr = old + new
 allr.sort(key=lambda d: (d['Сельсовет'], d['Населённый пункт'], [int(x) for x in re.findall(r'\d+', d['Лист'])[:1]] or [0]))
-PFX = f'{"SD26R" if F26 else "SX25R"}-{SH.replace("-", "")}-'   # ID постоянные (правки посетителей привязаны к ID): прежние не меняются, новым — следующий номер
+PFX = f'{"SD26R" if F26 else "SX16R" if F16 else "SX25R"}-{SH.replace("-", "")}-'   # ID постоянные (правки посетителей привязаны к ID): прежние не меняются, новым — следующий номер
 nxt = max([int(d['ID'][len(PFX):]) for d in old if d.get('ID', '').startswith(PFX) and d['ID'][len(PFX):].isdigit()] + [0])
 for d in new: nxt += 1; d['ID'] = f'{PFX}{nxt:04d}'
 os.makedirs(os.path.dirname(P(CSV)), exist_ok=True)
@@ -164,9 +166,14 @@ if F26:
      'ru': f'Всесоюзная перепись населения 1926 года, «Списки домохозяев» {RAJ}: домохозяин (как в бланке), народность и число личных листков на членов хозяйства — мужского, женского и обоего пола. Одна таблица на всё дело (район); на странице деревни — её хозяйства. В индексе: хозяйств — {n}, человек по листкам — {souls(allr)}, населённых пунктов — {nv}{sov}. Записи как в источнике.',
      'be': f'Усесаюзны перапіс насельніцтва 1926 года, «Спісы гаспадароў» {RAJ}: гаспадар (як у бланку), народнасць і колькасць асабовых лісткоў на членаў гаспадаркі — мужчынскага, жаночага і абодвух полаў. Адна табліца на ўсю справу (раён); на старонцы вёскі — яе гаспадаркі. У індэксе: гаспадарак — {n}, чалавек паводле лісткоў — {souls(allr)}, населеных пунктаў — {nv}{sov}. Запісы як у крыніцы.',
      'en': f'1926 All-Union census, “Lists of householders” of {RAJ}: head of household (as on the form), nationality and the number of personal census sheets for the household — male, female and total. One table for the whole file (district); a village page shows its own households. The index holds {n} households, {souls(allr)} people by the sheets, {nv} settlements{sov}. Entries are as in the source.'}
+if F16:
+    DESC = {
+     'ru': f'Всероссийская сельскохозяйственная перепись 1916 года, {RN["ru"]}: дворы по деревням — номер двора, глава двора, сельское общество. Одна таблица на всё дело; на странице деревни — её дворы. В индексе {n} дворов, {nv} поселений. Записи — как в источнике.',
+     'be': f'Усерасійскі сельскагаспадарчы перапіс 1916 года, {RN["be"]}: двары па вёсках — нумар двара, гаспадар, сельскае таварыства. Адна табліца на ўсю справу; на старонцы вёскі — яе двары. У індэксе {n} двароў, {nv} паселішчаў. Запісы — як у крыніцы.',
+     'en': f'1916 All-Russian agricultural census, {RN["en"]}: households by village — household number, head of household, village community. One table for the whole file; a village page shows its own households. The index holds {n} households in {nv} settlements. Entries are as in the source.'}
 for x in META['notes']: DESC['ru'] += f' {x}.'
 senders = META['senders']
-WHAT = {'ru': 'список домохозяев 1926', 'be': 'спіс гаспадароў 1926', 'en': 'list of householders, 1926'} if F26 else {'ru': 'список хозяйств 1925', 'be': 'спіс гаспадарак 1925', 'en': 'list of households, 1925'}
+WHAT = {'ru': 'список домохозяев 1926', 'be': 'спіс гаспадароў 1926', 'en': 'list of householders, 1926'} if F26 else {'ru': 'сельхозперепись 1916', 'be': 'сельгаспперапіс 1916', 'en': 'agricultural census, 1916'} if F16 else {'ru': 'список хозяйств 1925', 'be': 'спіс гаспадарак 1925', 'en': 'list of households, 1925'}
 for vf in [P('data/villages', x + '.json') for x in dict.fromkeys(M.values())] + [P('data/villages', d['Место (id)'] + '.json') for d in old if d['Место (id)']]:
     if not os.path.exists(vf): continue
     v = json.load(open(vf, encoding='utf-8'))
@@ -179,12 +186,15 @@ if a.sender:
 json.dump(META, open(P(MP), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 TAB = {'tab': {'ru': 'Домохозяева 1926', 'be': 'Гаспадары 1926', 'en': 'Householders 1926'}, 'tabShort': {'ru': 'дом.', 'be': 'гасп.', 'en': 'hh.'},
        'title': {'ru': 'Списки домохозяев (перепись 1926)', 'be': 'Спісы гаспадароў (перапіс 1926)', 'en': 'Lists of householders (1926 census)'}} if F26 else \
+      {'tab': {'ru': 'Хозяйства 1916', 'be': 'Гаспадаркі 1916', 'en': 'Households 1916'}, 'tabShort': {'ru': 'хоз.', 'be': 'гасп.', 'en': 'hh.'},
+       'title': {'ru': 'Сельскохозяйственная перепись 1916 г.', 'be': 'Сельскагаспадарчы перапіс 1916 г.', 'en': 'Agricultural census of 1916'}} if F16 else \
       {'tab': {'ru': 'Хозяйства 1925', 'be': 'Гаспадаркі 1925', 'en': 'Households 1925'}, 'tabShort': {'ru': 'хоз.', 'be': 'гасп.', 'en': 'hh.'},
        'title': {'ru': 'Списки крестьянских хозяйств на 1 января 1925 г.', 'be': 'Спісы сялянскіх гаспадарак на 1 студзеня 1925 г.', 'en': 'Lists of peasant households as of 1 January 1925'}}
 COL3 = {'ru': 'Народность и листки (муж., жен., всего)', 'be': 'Народнасць і лісткі (муж., жан., усяго)', 'en': 'Nationality and census sheets (male, female, total)'} if F26 else \
+       {'ru': 'Двор и общество', 'be': 'Двор і таварыства', 'en': 'Household and community'} if F16 else \
        {'ru': 'Национальность, земля, душ, скот', 'be': 'Нацыянальнасць, зямля, душ, жывёла', 'en': 'Nationality, land, persons, livestock'}
-SRC = f'Списки домохозяев {RAJ} (перепись 1926)' if F26 else f'Списки крестьянских хозяйств {RAJ} на 1 января 1925 г.'
-YR = '1926' if F26 else '1925'
+SRC = f'Списки домохозяев {RAJ} (перепись 1926)' if F26 else f'Всероссийская сельскохозяйственная перепись 1916 года. {RN["ru"]}' if F16 else f'Списки крестьянских хозяйств {RAJ} на 1 января 1925 г.'
+YR = '1926' if F26 else '1916' if F16 else '1925'
 mids = sorted({d['Место (id)'] for d in allr if d['Место (id)']})
 for mid in mids:
     rs = [d for d in allr if d['Место (id)'] == mid]

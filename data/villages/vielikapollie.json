@@ -1,0 +1,118 @@
+{
+ "id": "vielikapollie",
+ "name": {
+  "ru": "Великополье",
+  "be": "Велікаполле",
+  "en": "Vielikapollie"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Великополье Велікаполле Vielikapollie Хуторская Игуменский",
+ "docs": [
+  {
+   "key": "sx1916-325-2-235",
+   "type": "list",
+   "kind": "list",
+   "sheet": "",
+   "local": true,
+   "tab": {
+    "ru": "Хозяйства 1916",
+    "be": "Гаспадаркі 1916",
+    "en": "Households 1916"
+   },
+   "tabShort": {
+    "ru": "хоз.",
+    "be": "гасп.",
+    "en": "hh."
+   },
+   "title": {
+    "ru": "Сельскохозяйственная перепись 1916 г.",
+    "be": "Сельскагаспадарчы перапіс 1916 г.",
+    "en": "Agricultural census of 1916"
+   },
+   "subtitle": {
+    "ru": "Хуторская волость, Игуменский уезд",
+    "be": "Хутарская воласць, Ігуменскі павет",
+    "en": "Chutar volost, Ihumień district"
+   },
+   "year": "1916",
+   "filter": {
+    "col": "Место (id)",
+    "vals": [
+     "vielikapollie"
+    ]
+   },
+   "cols": [
+    {
+     "ru": "Фамилия",
+     "be": "Прозвішча",
+     "en": "Surname"
+    },
+    {
+     "ru": "Имя и отчество",
+     "be": "Імя і імя па бацьку",
+     "en": "Name and patronymic"
+    },
+    {
+     "ru": "Двор и общество",
+     "be": "Двор і таварыства",
+     "en": "Household and community"
+    },
+    {
+     "ru": "Лист",
+     "be": "Ліст",
+     "en": "Page"
+    }
+   ],
+   "description": {
+    "ru": "Всероссийская сельскохозяйственная перепись 1916 года, Хуторская волость, Игуменский уезд: дворы по деревням — номер двора, глава двора, сельское общество. Одна таблица на всё дело; на странице деревни — её дворы. В индексе 87 дворов, 2 поселений. Записи — как в источнике.",
+    "be": "Усерасійскі сельскагаспадарчы перапіс 1916 года, Хутарская воласць, Ігуменскі павет: двары па вёсках — нумар двара, гаспадар, сельскае таварыства. Адна табліца на ўсю справу; на старонцы вёскі — яе двары. У індэксе 87 двароў, 2 паселішчаў. Запісы — як у крыніцы.",
+    "en": "1916 All-Russian agricultural census, Chutar volost, Ihumień district: households by village — household number, head of household, village community. One table for the whole file; a village page shows its own households. The index holds 87 households in 2 settlements. Entries are as in the source."
+   },
+   "households": 56,
+   "csv": {
+    "zhiteli": "data/docs/sx1916r/325-2-235.csv"
+   },
+   "sources": [
+    {
+     "code": "НИАБ, ф. 325, оп. 2, д. 235",
+     "doc": "Всероссийская сельскохозяйственная перепись 1916 года. Хуторская волость, Игуменский уезд",
+     "years": "1916",
+     "leaves": "",
+     "records": "хозяйств 87 (выписки)",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "CSV (всё дело)",
+     "href": "data/docs/sx1916r/325-2-235.csv"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Lizaveta B",
+     "uid": "FriveymIKqWXNm13HQI1sM8ADh82",
+     "sex": "f",
+     "what": {
+      "ru": "сельхозперепись 1916",
+      "be": "сельгаспперапіс 1916",
+      "en": "agricultural census, 1916"
+     }
+    }
+   ]
+  }
+ ],
+ "lat": 53.67791,
+ "lng": 28.57287,
+ "region": {
+  "ru": "Хуторская волость, Игуменский уезд (1916); ныне Червенский р-н",
+  "be": "Хутарская воласць, Ігуменскі павет (1916); цяпер Чэрвеньскі р-н",
+  "en": "Chutar volost, Ihumień district (1916); now Červień district"
+ },
+ "osmId": "243022813"
+}

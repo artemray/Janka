@@ -1,0 +1,23 @@
+{
+ "delo": "НИАБ, ф. 325, оп. 2, д. 235",
+ "rajon": {
+  "gen": "Хуторской волости Игуменского уезда",
+  "ru": "Хуторская волость, Игуменский уезд",
+  "be": "Хутарская воласць, Ігуменскі павет",
+  "en": "Chutar volost, Ihumień district"
+ },
+ "total": "",
+ "notes": [],
+ "senders": [
+  {
+   "name": "Lizaveta B",
+   "uid": "FriveymIKqWXNm13HQI1sM8ADh82",
+   "sex": "f",
+   "what": {
+    "ru": "сельхозперепись 1916",
+    "be": "сельгаспперапіс 1916",
+    "en": "agricultural census, 1916"
+   }
+  }
+ ]
+}
