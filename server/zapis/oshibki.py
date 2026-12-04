@@ -79,3 +79,13 @@ r = subprocess.run(['journalctl', '--since', f'-{D}d', '-o', 'short-iso', '--no-
 print('== postgres: запуски/остановки'); print('\n'.join(norm(x, 120) for x in r.stdout.splitlines()[-12:]))
 r = subprocess.run(['journalctl', '-u', 'janka-zapis', '--since', f'-{D}d', '-o', 'short-iso', '--no-pager', '-g', 'column "status"|janka_proba'], capture_output=True, text=True)
 print('== janka-zapis: ошибки janka_proba — когда'); print('\n'.join(x[:25] for x in r.stdout.splitlines()[-6:]))
+
+print('== адреса мест: место сайта и новое место сервера с одним id (страницы склеиваются)')
+try:
+    V = {v['id'] for v in json.load(open('/srv/janka/repo/data/villages.json', encoding='utf-8'))}
+    NP = q("SELECT string_agg(DISTINCT dannye->>(SELECT kolonki[3] FROM listy WHERE istochnik='1gdwLJweHuFZLQPu2fTuSMMgudLiKE-3a5DtPTJK-h-g' AND list='Новые места'), ',') FROM stroki WHERE istochnik='1gdwLJweHuFZLQPu2fTuSMMgudLiKE-3a5DtPTJK-h-g' AND list='Новые места' AND removed_at IS NULL")
+    S = json.load(open('/srv/janka/repo/data/mesta-vybor.json', encoding='utf-8')).get('s', {})
+    np_ids = {x.strip().replace('v:', '') for x in NP.split(',') if x.strip()}
+    clash = sorted(np_ids & V)
+    print(f'  совпадений: {len(clash)}' + (': ' + ', '.join(clash[:20]) if clash else ''))
+except Exception as e: print('  проверка не удалась:', str(e)[:120])
