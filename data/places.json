@@ -3028,5 +3028,31 @@
   "icon": "img/karsakavicy-icon.webp",
   "page": true,
   "alt": "Корсаковичи Карсакавічы Karsakavičy Korsakowicze Korsakowicz Борисовский"
+ },
+ {
+  "id": "msciz",
+  "name": {
+   "ru": "Мстиж",
+   "be": "Мсціж",
+   "en": "Msciž"
+  },
+  "church": {
+   "ru": "Мстижская церковь, униатская",
+   "be": "Мсціжская царква, уніяцкая",
+   "en": "Church of Msciž, Uniate"
+  },
+  "rite": "east",
+  "lat": 54.56368,
+  "lng": 28.19306,
+  "coverage": 1,
+  "years": "1779–1838",
+  "stats": {
+   "b": 3214,
+   "m": 560,
+   "d": 1175
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Мстиж Мсціж Msciž Mścież Mściż Загорное Борисовский"
  }
 ]

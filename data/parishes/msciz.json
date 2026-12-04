@@ -1,0 +1,159 @@
+{
+ "id": "msciz",
+ "name": {
+  "ru": "Мстиж",
+  "be": "Мсціж",
+  "en": "Msciž"
+ },
+ "church": {
+  "ru": "Мстижская церковь · Борисовский уезд",
+  "be": "Мсціжская царква · Барысаўскі павет",
+  "en": "Church of Msciž · Barysaŭ district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Униатская, затем православная церковь Воздвижения Креста Господня в селе Мстиж (Загорное) Борисовского уезда. В индексе — метрические книги 1779–1838 годов (НИАБ, ф. 136, оп. 13, д. 852, 928, 965, 779в и годовые дела; ф. 118, оп. 1, д. 6): крещения 3214 (1779–1838), браки 560 (1798–1834), погребения 1175 (1799–1831). Книги велись по-польски, записи переданы в написании книги. Индекс составлен с помощью ИИ и может содержать ошибки — нужны правки.",
+  "be": "Уніяцкая, потым праваслаўная царква Узвышэння Крыжа Гасподняга ў сяле Мсціж (Загорнае) Барысаўскага павета. У індэксе — метрычныя кнігі 1779–1838 гадоў (НГАБ, ф. 136, воп. 13, спр. 852, 928, 965, 779в і гадавыя справы; ф. 118, воп. 1, спр. 6): хрышчэнні 3214 (1779–1838), шлюбы 560 (1798–1834), пахаванні 1175 (1799–1831). Кнігі вяліся па-польску, запісы перададзены ў напісанні кнігі. Індэкс складзены з дапамогай ШІ і можа мець памылкі — патрэбныя праўкі.",
+  "en": "A Uniate, later Orthodox Church of the Exaltation of the Holy Cross in the village of Msciž (Zahornaje), Barysaŭ district. The index covers the registers of 1779–1838 (NIAB, f. 136, inv. 13, files 852, 928, 965, 779v and yearly files; f. 118, inv. 1, file 6): 3,214 baptisms (1779–1838), 560 marriages (1798–1834), 1,175 burials (1799–1831). The books were kept in Polish; entries keep the spelling of the book. The index was made with AI and may contain errors — corrections are welcome."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/msciz/kreshchenija.csv",
+  "braki": "data/parishes/msciz/braki.csv",
+  "pogrebenija": "data/parishes/msciz/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/msciz-1779-1838-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/msciz-1779-1838.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/msciz/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/msciz/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/msciz/pogrebenija.csv"
+  }
+ ],
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 852",
+   "years": "1779–1796",
+   "records": "крещения 30",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 928",
+   "years": "1797–1822",
+   "records": "крещения 1943",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1044",
+   "years": "1824",
+   "records": "крещения 66",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1048",
+   "years": "1825",
+   "records": "крещения 51",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1051",
+   "years": "1826",
+   "records": "крещения 46",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1056",
+   "years": "1827",
+   "records": "крещения 81",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1060",
+   "years": "1828",
+   "records": "крещения 117",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (шифр не установлен)",
+   "years": "1829",
+   "records": "крещения 87",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1063б",
+   "years": "1830–1838",
+   "records": "крещения 793",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 852",
+   "years": "1798–1800",
+   "records": "браки 21",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 965",
+   "years": "1802–1821",
+   "records": "браки 361",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 779в",
+   "years": "1822–1834",
+   "records": "браки 178",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 852",
+   "years": "1799–1802",
+   "records": "погребения 26",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 965",
+   "years": "1803–1821",
+   "records": "погребения 859",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 118, оп. 1, д. 6",
+   "years": "1822–1831",
+   "records": "погребения 290",
+   "link": ""
+  }
+ ],
+ "alt": "Мстиж Мсціж Msciž Mścież Загорное Борисовский",
+ "senders": [
+  {
+   "name": "Lizaveta B",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1779–1838",
+    "be": "метрычныя кнігі 1779–1838",
+    "en": "metric books, 1779–1838"
+   },
+   "uid": "FriveymIKqWXNm13HQI1sM8ADh82"
+  }
+ ],
+ "chartNote": {
+  "ru": "индекс ИИ — возможны ошибки",
+  "be": "індэкс ШІ — магчымыя памылкі",
+  "en": "AI index — errors possible"
+ }
+}
