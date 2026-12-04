@@ -58,6 +58,18 @@ function doPost(e) {
     if (act === 'volostNew') return out(volostNew(d, u));
     if (act === 'vest') {   // своя весть Возного (текст на трёх языках, «Что» — страница сайта) — только великий князь (03.12.2026)
       if (rank(u.localId) !== GK) return out({ ok: false, err: 'forbidden' });
+      if (d.hide && typeof d.hide === 'object') {   /* скрыть (или вернуть, show:1) вести человека за промежуток времени — пометка «нет» в «Показывать», ничего не удаляется (04.12.2026):
+           {hide: {uid, kind: 'land'|'rank'|'text'|'' (все), from: ISO, to: ISO, show: 0|1}} */
+        const H = d.hide, uid = s(H.uid, 60), kind = s(H.kind, 10).trim(), from = Date.parse(H.from), to = Date.parse(H.to), show = !!H.show;
+        if (!uid || !(from > 0) || !(to >= from)) return out({ ok: false, err: 'data' });
+        const sh = vestiSheet(), v = sh.getDataRange().getValues(); let n = 0;
+        for (let i = 1; i < v.length; i++) { const r = v[i], t = r[0] instanceof Date ? r[0].getTime() : Date.parse(String(r[0]));
+          if (String(r[2]) !== uid || (kind && String(r[1]).trim() !== kind) || !(t >= from && t <= to)) continue;
+          if ((String(r[7]).trim() === 'нет') === !show) continue;
+          sh.getRange(i + 1, 8).setValue(show ? '' : 'нет'); n++; }
+        try { CacheService.getScriptCache().remove('vesti'); } catch (e) {}
+        return out({ ok: true, [show ? 'shown' : 'hidden']: n });
+      }
       if (d.dedupe) {   /* повторные вести о владениях (тот же человек, то же «Что», в пределах суток) — пометка «нет» в «Показывать»; ничего не удаляется */
         const sh = vestiSheet(), v = sh.getDataRange().getValues(), seenV = {}; let n = 0;
         for (let i = 1; i < v.length; i++) { const r = v[i]; if (String(r[1]).trim() !== 'land' || String(r[7]).trim() === 'нет') continue;
