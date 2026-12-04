@@ -13,14 +13,14 @@
  "rite": "latin",
  "panorama": "img/budslau-kasciol-panorama.webp",
  "description": {
-  "ru": "Римско-католический приход в местечке Будслав Вилейского уезда Виленской губернии (ныне Мядельский район). Индекс — списки бракосочетавшихся, поданные настоятелем в Виленскую духовную консисторию («Ne temere», 1908–1918); в деле LVIA, ф. 694, оп. 5, д. 3215 лежат рапорты нескольких приходов Вилейского уезда. Индекс составлен вручную, записи — в написании источника; «(?)» — неуверенное прочтение. Места жительства в списках нет: в «откуда» указано, в каком костёле крещён каждый из супругов. Браки 1912–1918 годов (рапорты 1913, 1914 и 1918 годов).",
-  "be": "Рыма-каталіцкая парафія ў мястэчку Будслаў Вілейскага павета Віленскай губерні (цяпер Мядзельскі раён). Індэкс — спісы шлюбаў, пададзеныя настаяцелем у Віленскую духоўную кансісторыю («Ne temere», 1908–1918); у справе LVIA, ф. 694, воп. 5, спр. 3215 ляжаць рапарты некалькіх парафій Вілейскага павета. Індэкс складзены ўручную, запісы — у напісанні крыніцы; «(?)» — няпэўнае прачытанне. Месца жыхарства ў спісах няма: у «адкуль» названа, у якім касцёле хрышчаны кожны з маладых. Шлюбы 1912–1918 гадоў (рапарты 1913, 1914 і 1918 гадоў).",
-  "en": "A Roman Catholic parish in the small town of Budsłaŭ, Vilejka district, Vilna province (today Miadzieĺ district). The index covers lists of persons married, submitted by the parish priest to the Vilna spiritual consistory (“Ne temere”, 1908–1918); file LVIA, f. 694, inv. 5, no. 3215 holds reports from several parishes of Vilejka district. The index was made by hand; entries keep the spelling of the source; “(?)” marks an uncertain reading. The lists give no residence: “from” shows the church where each spouse was baptised. Marriages of 1912–1918 (reports of 1913, 1914 and 1918)."
+  "ru": "Римско-католический приход в местечке Будслав Вилейского уезда Виленской губернии (ныне Мядельский район). Индекс — списки бракосочетавшихся, поданные настоятелем в Виленскую духовную консисторию («Ne temere», 1908–1918); в деле LVIA, ф. 694, оп. 5, д. 3215 лежат рапорты нескольких приходов Вилейского уезда. Индекс составлен вручную, записи — в написании источника; «(?)» — неуверенное прочтение. Места жительства в списках нет: в «откуда» указано, в каком костёле крещён каждый из супругов. Браки 1912–1918 годов (рапорты 1913, 1914 и 1918 годов). Добавлен список прихожан 1926 года (LVIA, ф. 604, оп. 1, д. 6118): 5612 человек, 1338 семей — местечко Будслав по улицам и 97 деревень, фольварков и застенков прихода. Прочитан с помощью ИИ, не сверен вручную; последние листы книги попорчены пятнами, там «[…]».",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Будслаў Вілейскага павета Віленскай губерні (цяпер Мядзельскі раён). Індэкс — спісы шлюбаў, пададзеныя настаяцелем у Віленскую духоўную кансісторыю («Ne temere», 1908–1918); у справе LVIA, ф. 694, воп. 5, спр. 3215 ляжаць рапарты некалькіх парафій Вілейскага павета. Індэкс складзены ўручную, запісы — у напісанні крыніцы; «(?)» — няпэўнае прачытанне. Месца жыхарства ў спісах няма: у «адкуль» названа, у якім касцёле хрышчаны кожны з маладых. Шлюбы 1912–1918 гадоў (рапарты 1913, 1914 і 1918 гадоў). Дададзены спіс парафіян 1926 года (LVIA, ф. 604, воп. 1, спр. 6118): 5612 чалавек, 1338 сем'яў — мястэчка Будслаў па вуліцах і 97 вёсак, фальваркаў і засценкаў парафіі. Прачытаны з дапамогай ШІ, не звераны ўручную; апошнія аркушы кнігі сапсаваныя плямамі, там «[…]».",
+  "en": "A Roman Catholic parish in the small town of Budsłaŭ, Vilejka district, Vilna province (today Miadzieĺ district). The index covers lists of persons married, submitted by the parish priest to the Vilna spiritual consistory (“Ne temere”, 1908–1918); file LVIA, f. 694, inv. 5, no. 3215 holds reports from several parishes of Vilejka district. The index was made by hand; entries keep the spelling of the source; “(?)” marks an uncertain reading. The lists give no residence: “from” shows the church where each spouse was baptised. Marriages of 1912–1918 (reports of 1913, 1914 and 1918). Added: the 1926 parish list (LVIA, f. 604, inv. 1, file 6118): 5,612 people in 1,338 families — the town of Budslaŭ street by street and 97 villages, manors and hamlets of the parish. Read with AI, not checked manually; the last leaves are stained, unread parts are marked «[…]»."
  },
  "chartNote": {
-  "ru": "списки браков 1912–1918",
-  "be": "спісы шлюбаў 1912–1918",
-  "en": "lists of marriages 1912–1918"
+  "ru": "списки браков 1912–1918; список прихожан 1926",
+  "be": "спісы шлюбаў 1912–1918; спіс парафіян 1926",
+  "en": "lists of marriages 1912–1918; parish list 1926"
  },
  "records": {
   "braki": "data/parishes/budslau-kasciol/braki.csv"
@@ -38,6 +38,10 @@
   {
    "label": "CSV: браки",
    "href": "data/parishes/budslau-kasciol/braki.csv"
+  },
+  {
+   "label": "CSV · 1926",
+   "href": "data/parishes/budslau-kasciol/prihozhane-1926.csv"
   }
  ],
  "finds": [],
@@ -46,6 +50,12 @@
    "code": "LVIA, ф. 694, оп. 5, д. 3215",
    "years": "1912–1918",
    "records": "браки 133",
+   "link": ""
+  },
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 6118",
+   "years": "1926",
+   "records": "прихожане 5612",
    "link": ""
   }
  ],
@@ -61,6 +71,37 @@
     "en": "lists of marriages, 1912–1918"
    },
    "uid": "EoVegS8UxwOo7y6FgxAr4UqPqYY2"
+  },
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ],
+ "lists": [
+  {
+   "year": "1926",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/budslau-kasciol/prihozhane-1926.csv",
+   "placesCsv": "data/parishes/budslau-kasciol/mesta-1926.csv"
   }
  ]
 }

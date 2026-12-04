@@ -2529,14 +2529,23 @@
   "lat": 54.7962,
   "lng": 27.4154,
   "coverage": 1,
-  "years": "1912–1918",
+  "years": "1912–1926",
   "stats": {
    "m": 133
   },
   "icon": "img/budslau-kasciol-icon.webp",
   "page": true,
   "alt": "Будслав Будслаў Budsłaŭ Budslau Budslav Будславский костёл касцёл kościół Budsław браки",
-  "selective": true
+  "selective": true,
+  "lists": [
+   "1926"
+  ],
+  "listStats": {
+   "year": "1926",
+   "people": 5612,
+   "hh": 1338,
+   "places": 98
+  }
  },
  {
   "id": "kryvicy-kasciol",
