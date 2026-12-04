@@ -16,7 +16,10 @@ from starlette.concurrency import run_in_threadpool
 import poisk as PS
 
 DB = open('/etc/janka/db.env').read().split('=', 1)[1].strip()
-pool = ConnectionPool(DB, min_size=1, max_size=8, open=True)
+try:   # после перезапуска базы — новое соединение, а не ошибка 500 (04.12.2026; check — с psycopg_pool 3.2)
+    pool = ConnectionPool(DB, min_size=1, max_size=8, open=True, check=ConnectionPool.check_connection)
+except (TypeError, AttributeError):
+    pool = ConnectionPool(DB, min_size=1, max_size=8, open=True)
 # наружу — только открытые таблицы сайта (список server/backup/tablicy.txt); таблица правок (почты людей) — никогда
 OPEN = {x.strip() for x in open('/opt/janka/backup/tablicy.txt') if x.strip()}
 import vladenija as VL

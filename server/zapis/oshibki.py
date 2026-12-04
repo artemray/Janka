@@ -17,6 +17,8 @@ def q(sql):
 
 def norm(s, n=170):
     s = str(s or '')
+    s = re.sub(r'(?i)\b\w+://[^\s/]*@\S*', '‹адрес с паролем›', s)   # строки подключения — никогда в журнал
+    s = re.sub(r'(?i)(password|пароль|key|token)\S*\s*[=:]\s*\S+', r'\1=‹…›', s)
     s = re.sub(r'[^\s"\'@<>]+@[^\s"\'@<>]+\.[A-Za-z]{2,}', '•@•', s)
     s = re.sub(r'\b[A-Za-z0-9]{28}\b', '‹uid›', s)
     s = re.sub(r'eyJ[\w.-]+', '‹токен›', s)
@@ -63,3 +65,17 @@ for unit in ('janka-zapis', 'janka-api', 'janka-sinhron', 'janka-pochta', 'janka
         c = Counter(norm(x) for x in r.stdout.splitlines() if re.search(r'(?i)error|ошибк|traceback|exception|failed|не удал|timeout', x))
         if c: print(f'  (строки со словами ошибок: {sum(c.values())})')
         for m, n in c.most_common(15): print(f'  {n:5} · {m}')
+print('== подробно: сколько разных людей (без UID) по ошибочным действиям')
+print(q(f"SELECT action, otvet->>'err', count(*), count(DISTINCT uid), count(*) FILTER (WHERE coalesce(uid,'')='') FROM zapis_zhurnal WHERE {W} AND (otvet->>'ok')='false' GROUP BY 1,2 ORDER BY 3 DESC"))
+print('== person: запросов по часам (последние 30 ч), UID в запросе в среднем, вошедших / гостей')
+print(q(f"SELECT to_char(date_trunc('hour', t AT TIME ZONE 'Europe/Belgrade'),'DD HH24'), count(*), round(avg(jsonb_array_length(coalesce(zapros->'uids','[]'::jsonb))),1), count(*) FILTER (WHERE coalesce(uid,'')<>'') FROM zapis_zhurnal WHERE action='person' AND t > now()-interval '30 hours' GROUP BY 1 ORDER BY 1"))
+print('== person: одинаковых наборов UID подряд (повторы одного запроса), топ-5 по числу повторов')
+print(q(f"SELECT count(*), jsonb_array_length(zapros->'uids') FROM zapis_zhurnal WHERE action='person' AND {W} GROUP BY md5((zapros->'uids')::text), 2 ORDER BY 1 DESC LIMIT 5"))
+print('== всего действий по часам за сутки (все виды)')
+print(q("SELECT to_char(date_trunc('hour', t AT TIME ZONE 'Europe/Belgrade'),'DD HH24'), count(*) FROM zapis_zhurnal WHERE t > now()-interval '24 hours' GROUP BY 1 ORDER BY 1"))
+r = subprocess.run(['journalctl', '-u', 'janka-api', '--since', f'-{D}d', '-o', 'short-iso', '--no-pager', '-g', 'AdminShutdown|Internal Server Error'], capture_output=True, text=True)
+print('== janka-api: когда были ошибки 500 (время)'); print('\n'.join(x[:25] for x in r.stdout.splitlines()[-16:]))
+r = subprocess.run(['journalctl', '--since', f'-{D}d', '-o', 'short-iso', '--no-pager', '-u', 'postgresql@16-main', '-u', 'postgresql'], capture_output=True, text=True)
+print('== postgres: запуски/остановки'); print('\n'.join(norm(x, 120) for x in r.stdout.splitlines()[-12:]))
+r = subprocess.run(['journalctl', '-u', 'janka-zapis', '--since', f'-{D}d', '-o', 'short-iso', '--no-pager', '-g', 'column "status"|janka_proba'], capture_output=True, text=True)
+print('== janka-zapis: ошибки janka_proba — когда'); print('\n'.join(x[:25] for x in r.stdout.splitlines()[-6:]))
