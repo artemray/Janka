@@ -74,16 +74,23 @@ async function firestoreCounts(u) {
   return x;
 }
 
+/* окно — по одному: следующее после того, как закрылось предыдущее; в скрытой вкладке не показываем и не считаем показанным,
+   ждём, пока вкладку откроют (решение автора 04.12.2026: раньше окна «тайно» всплывали в фоновых вкладках) */
+const visible = () => new Promise((ok) => { if (!document.hidden) return ok();
+  const f = () => { if (!document.hidden) { document.removeEventListener('visibilitychange', f); ok(); } }; document.addEventListener('visibilitychange', f); });
 function popup(a) {
-  const d = document.createElement('div'); d.className = 'ach-pop'; d.setAttribute('role', 'status');
-  d.innerHTML = `<div class="ach-pop-in"><span class="ach-b got${/^img\//.test(a.icon || '') ? ' pic' : ''}">${badge(a)}</span><div><p class="ach-pop-h">${esc(S.got)}</p><p class="ach-pop-n">${esc(pick(a.name))}</p><p class="ach-pop-d">${esc(pick(a.desc))}</p></div>
+  return new Promise((done) => {
+    const d = document.createElement('div'); d.className = 'ach-pop'; d.setAttribute('role', 'status');
+    d.innerHTML = `<div class="ach-pop-in"><span class="ach-b got${/^img\//.test(a.icon || '') ? ' pic' : ''}">${badge(a)}</span><div><p class="ach-pop-h">${esc(S.got)}</p><p class="ach-pop-n">${esc(pick(a.name))}</p><p class="ach-pop-d">${esc(pick(a.desc))}</p></div>
     <button type="button" class="ach-pop-x" aria-label="${esc(S.ok)}">×</button></div>`;
-  document.body.appendChild(d);
-  requestAnimationFrame(() => d.classList.add('on'));
-  const close = () => { d.classList.remove('on'); setTimeout(() => d.remove(), 300); };
-  d.querySelector('.ach-pop-x').addEventListener('click', close);
-  setTimeout(close, 7000);
+    document.body.appendChild(d);
+    requestAnimationFrame(() => d.classList.add('on'));
+    let t = 0; const close = () => { clearTimeout(t); d.classList.remove('on'); setTimeout(() => { d.remove(); done(); }, 300); };
+    d.querySelector('.ach-pop-x').addEventListener('click', close);
+    t = setTimeout(close, 7000);
+  });
 }
+let popQ = Promise.resolve();
 
 /* флажки (шуточные достижения) — и в браузере, и на сервере (03.12.2026): при смене адреса сайта или устройства не пропадают.
    Раз за вкладку: серверные дописываются в браузер, браузерные — на сервер */
@@ -124,12 +131,25 @@ async function run(m) {
   const got = res.filter((r) => r[1] === true).map((r) => r[0].id);
   const first = !srvSeen.length && !local;
   const seen = [...new Set([...srvSeen, ...(local || [])])];
-  try { localStorage.setItem(key, JSON.stringify([...new Set([...seen, ...got])])); } catch (e) {}
   if (box) render(box, res, got.length);
-  const fresh = first ? [] : res.filter((r) => r[1] === true && !seen.includes(r[0].id));
-  fresh.forEach((r, i) => setTimeout(() => popup(r[0]), 600 + i * 1200));
-  const mark = got.filter((id) => !srvSeen.includes(id)).map((id) => 'a:' + id);
-  if (mark.length) await addFlags(u, mark);
+  const fresh = first ? [] : res.filter((r) => r[1] === true && !seen.includes(r[0].id)).map((r) => r[0]);
+  /* давно полученные (и самый первый раз — все) помечаем сразу, новые — только когда окно действительно показано */
+  const quiet = got.filter((id) => !fresh.some((a) => a.id === id));
+  const remember = async (ids) => {
+    let cur = []; try { cur = JSON.parse(localStorage.getItem(key) || '[]') || []; } catch (e) {}
+    try { localStorage.setItem(key, JSON.stringify([...new Set([...seen, ...cur, ...ids])])); } catch (e) {}
+    const mark = ids.filter((id) => !srvSeen.includes(id)).map((id) => 'a:' + id);
+    if (mark.length) await addFlags(u, mark);
+  };
+  await remember(quiet);
+  fresh.forEach((a) => { popQ = popQ.then(async () => {
+    await visible();
+    let cur = []; try { cur = JSON.parse(localStorage.getItem(key) || '[]') || []; } catch (e) {}
+    if (cur.includes(a.id)) return;   /* уже показали в другой вкладке */
+    await remember([a.id]);
+    await new Promise((r) => setTimeout(r, 600));
+    await popup(a);
+  }).catch(() => {}); });
 }
 function render(box, res, n) {
   const L = res.map((r) => r[0]);

@@ -343,7 +343,9 @@ async function appointDialog(t) {
       loadNames(shown && (shown.lands || []).concat((shown.claims || []).map((c) => c.target))).then(() => { if (shown) draw(box, shown); });
     }
     try {
-      const m = await getMe(u.uid, !!box);
+      /* обновление страницы (F5) — свежий ответ «me», а не 10-минутный кэш вкладки: иначе новая ачивка не видна (решение автора 04.12.2026) */
+      const reload = ((performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {}).type === 'reload';
+      const m = await getMe(u.uid, !!box || reload);
       headCoins(m);
       if ((m.welcome || (location.hash === '#privet' && m.rank === 'великий князь')) && !document.getElementById('privet')) privet(m, !m.welcome);
       if (box) {
@@ -353,7 +355,7 @@ async function appointDialog(t) {
         if (location.hash === '#wallet') box.scrollIntoView({ block: 'start' });
       }
       if (box && !box.dataset.sx) { box.dataset.sx = 1; document.addEventListener('janka-sex', async () => { try { draw(box, await getMe(ctx.auth.currentUser.uid, true)); } catch (e) {} }); }
-      else document.dispatchEvent(new CustomEvent('janka-me', { detail: m }));
+      document.dispatchEvent(new CustomEvent('janka-me', { detail: m }));   /* всегда, и на странице аккаунта (раньше там не уходило — ачивки брали старый кэш) */
     } catch (e) { console.error('wallet', e); if (box && !shown) box.querySelector('.mem-none').textContent = S.err; }
   });
 })();
