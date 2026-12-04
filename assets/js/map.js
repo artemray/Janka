@@ -63,7 +63,7 @@
 
   /* период: ползунок «годы» под переключателем — храмы, у которых годы книг пересекаются с периодом, и деревни с документом этих лет */
   const span = (p) => { const m = String(p.years || '').match(/(\d{4})(?:\D+(\d{4}))?/); return m ? [+m[1], +(m[2] || m[1])] : null; };
-  const vYears = (v) => (v.revisions || []).filter((r) => r.state === 'indexed').map((r) => +r.year);
+  const vYears = (v) => (v.revisions || []).filter((r) => r.state === 'indexed').flatMap((r) => (String(r.year).match(/\d{4}/g) || []).map(Number));   /* год бывает диапазоном «1813–1832» (04.12.2026) */
   const allY = places.map(span).filter(Boolean).flat().concat(villages.flatMap(vYears));
   const Y0 = Math.min(...allY), Y1 = Math.max(...allY);
   let ya = Y0, yb = Y1;
