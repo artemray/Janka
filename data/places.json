@@ -2860,5 +2860,57 @@
    "hh": 1060,
    "places": 6
   }
+ },
+ {
+  "id": "hiersony",
+  "name": {
+   "ru": "Гершоны",
+   "be": "Гершоны",
+   "en": "Hieršony"
+  },
+  "church": {
+   "ru": "Гершоновичская церковь",
+   "be": "Гершонавіцкая царква",
+   "en": "Church of Hieršony"
+  },
+  "rite": "east",
+  "lat": 52.050167,
+  "lng": 23.704031,
+  "coverage": 1,
+  "years": "1894–1913",
+  "stats": {
+   "b": 42,
+   "m": 3
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Гершоны Гершоновичи Гершановичи Hieršony Gierszony Гершоновичская церковь Котельня-Подгородская Аркадия Волька Подгородская Бернаты Брест",
+  "selective": true
+ },
+ {
+  "id": "malaryta",
+  "name": {
+   "ru": "Малорита",
+   "be": "Маларыта",
+   "en": "Malaryta"
+  },
+  "church": {
+   "ru": "Малоритская церковь",
+   "be": "Маларыцкая царква",
+   "en": "Church of Malaryta"
+  },
+  "rite": "east",
+  "lat": 51.791935,
+  "lng": 24.083525,
+  "coverage": 1,
+  "years": "1904–1911",
+  "stats": {
+   "m": 3,
+   "b": 5
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Малорита Маларыта Malaryta Małoryta Малоритская церковь Брестский",
+  "selective": true
  }
 ]

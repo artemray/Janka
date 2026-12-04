@@ -1,0 +1,88 @@
+{
+ "id": "hiersony",
+ "name": {
+  "ru": "Гершоны",
+  "be": "Гершоны",
+  "en": "Hieršony"
+ },
+ "church": {
+  "ru": "Гершоновичская церковь · Брестский уезд",
+  "be": "Гершонавіцкая царква · Брэсцкі павет",
+  "en": "Church of Hieršony · Brest district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Православная церковь в селе Гершоновичи (ныне Гершоны, в черте Бреста) Брестского уезда Гродненской губернии; в приходе — Котельня-Подгородская, Волька-Подгородская, Аркадия, Бернаты, Дубинники и другие деревни. Индекс выборочный: отдельные развороты метрических книг 1894–1913 годов (ф. 881, оп. 2 — книги церквей Брестского благочиния), где записана семья Киричуков из Котельни-Подгородской, со всеми записями этих страниц. Индекс составлен с помощью ИИ, записи переданы в написании книги.",
+  "be": "Праваслаўная царква ў сяле Гершонавічы (цяпер Гершоны, у межах Брэста) Брэсцкага павета Гродзенскай губерні; у парафіі — Кацельня-Падгародская, Воўка-Падгародская, Аркадыя, Бернаты, Дубіннікі і іншыя вёскі. Індэкс выбарачны: асобныя разгорты метрычных кніг 1894–1913 гадоў (ф. 881, воп. 2 — кнігі цэркваў Брэсцкага дабрачыння), дзе запісана сям’я Кірычукоў з Кацельні-Падгародскай, з усімі запісамі гэтых старонак. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі.",
+  "en": "Orthodox church in the village of Hieršonavičy (now Hieršony, within Brest), Brest district, Hrodna governorate; the parish included Kacieĺnia-Padharodskaja, Voŭka-Padharodskaja, Arkadyja, Biernaty, Dubinniki and other villages. Selective index: individual spreads of the metric books of 1894–1913 (f. 881, inv. 2 — books of the churches of the Brest deanery) recording the Kiryczuk family of Kacieĺnia-Padharodskaja, with every entry on those pages. The index was made with AI; entries keep the spelling of the book."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/hiersony/kreshchenija.csv",
+  "braki": "data/parishes/hiersony/braki.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/hiersony-1894-1913-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/hiersony-1894-1913.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/hiersony/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/hiersony/braki.csv"
+  }
+ ],
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ в Гродно, ф. 881, оп. 2, д. 24",
+   "years": "1894–1897",
+   "records": "крещения 12, браки 3",
+   "link": ""
+  },
+  {
+   "code": "НИАБ в Гродно, ф. 881, оп. 2, д. 60",
+   "years": "1901–1904",
+   "records": "крещения 15",
+   "link": ""
+  },
+  {
+   "code": "НИАБ в Гродно, ф. 881, оп. 2, д. 82",
+   "years": "1907–1913",
+   "records": "крещения 15",
+   "link": ""
+  },
+  {
+   "code": "НИАБ в Гродно, ф. 881, оп. 2, д. 89",
+   "years": "1913",
+   "records": "копия д. 82, лл. 450об–451 (те же 5 крещений; не вносились повторно)",
+   "link": ""
+  }
+ ],
+ "alt": "Гершоны Гершоновичи Гершановичи Hieršony Gierszony Гершоновичская церковь Котельня-Подгородская Аркадия Волька Подгородская Бернаты Брест",
+ "senders": [
+  {
+   "name": "Roman W",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1894–1913",
+    "be": "метрычныя кнігі 1894–1913",
+    "en": "metric books, 1894–1913"
+   },
+   "uid": "7Hd4Hg8Y6ZOzSus5QeAM0O13fGF2"
+  }
+ ],
+ "chartNote": {
+  "ru": "выписки из метрик 1894–1913 (выборочный индекс)",
+  "be": "выпіскі з метрык 1894–1913 (выбарачны індэкс)",
+  "en": "extracts from metric books, 1894–1913 (selective index)"
+ }
+}

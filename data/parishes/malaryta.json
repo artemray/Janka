@@ -1,0 +1,76 @@
+{
+ "id": "malaryta",
+ "name": {
+  "ru": "Малорита",
+  "be": "Маларыта",
+  "en": "Malaryta"
+ },
+ "church": {
+  "ru": "Малоритская церковь · Брестский уезд",
+  "be": "Маларыцкая царква · Брэсцкі павет",
+  "en": "Church of Malaryta · Brest district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Православная церковь в селе Малорита Брестского уезда Гродненской губернии. Индекс выборочный: отдельные развороты метрических книг (ф. 1877, оп. 1) — браки 1904 и крещения 1911 года, со всеми записями этих страниц. Индекс составлен с помощью ИИ, записи переданы в написании книги.",
+  "be": "Праваслаўная царква ў сяле Маларыта Брэсцкага павета Гродзенскай губерні. Індэкс выбарачны: асобныя разгорты метрычных кніг (ф. 1877, воп. 1) — шлюбы 1904 і хрышчэнні 1911 года, з усімі запісамі гэтых старонак. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі.",
+  "en": "Orthodox church in the village of Malaryta, Brest district, Hrodna governorate. Selective index: individual spreads of the metric books (f. 1877, inv. 1) — marriages of 1904 and baptisms of 1911, with every entry on those pages. The index was made with AI; entries keep the spelling of the book."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/malaryta/kreshchenija.csv",
+  "braki": "data/parishes/malaryta/braki.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/malaryta-1904-1911-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/malaryta-1904-1911.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/malaryta/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/malaryta/braki.csv"
+  }
+ ],
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ в Гродно, ф. 1877, оп. 1, д. 12",
+   "years": "1904",
+   "records": "браки 3",
+   "link": ""
+  },
+  {
+   "code": "НИАБ в Гродно, ф. 1877, оп. 1, д. 35",
+   "years": "1911",
+   "records": "крещения 5",
+   "link": ""
+  }
+ ],
+ "alt": "Малорита Маларыта Malaryta Małoryta Малоритская церковь Брестский",
+ "senders": [
+  {
+   "name": "Roman W",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1904–1911",
+    "be": "метрычныя кнігі 1904–1911",
+    "en": "metric books, 1904–1911"
+   },
+   "uid": "7Hd4Hg8Y6ZOzSus5QeAM0O13fGF2"
+  }
+ ],
+ "chartNote": {
+  "ru": "выписки из метрик 1904, 1911 (выборочный индекс)",
+  "be": "выпіскі з метрык 1904, 1911 (выбарачны індэкс)",
+  "en": "extracts from metric books, 1904, 1911 (selective index)"
+ }
+}
