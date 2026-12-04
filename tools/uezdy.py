@@ -104,6 +104,10 @@ if os.path.exists(vp):
     W = {k: v for k, v in json.load(open(vp, encoding='utf-8')).items() if not k.startswith('_')}
     out['w'] = {k: {'ru': v['ru'], 'be': v['be'], 'en': v['en'], 'uezd': v.get('uezd', '')} for k, v in sorted(W.items())}
     out['mw'] = {t: k for k, v in sorted(W.items()) for t in v.get('places', [])}
+    # место без уезда, но с волостью 1909 г. — уезд по волости (04.12.2026: места Ракова из списков избирателей без точки)
+    for t, k in out['mw'].items():
+        if t not in out['m'] and W[k].get('uezd') in U: out['m'][t] = W[k]['uezd']
+    out['m'] = dict(sorted(out['m'].items())); out['u'] = {k: v for k, v in sorted(U.items()) if k in set(out['m'].values()) or k in SP}
 # храм → место, где он стоит (ближайшее место сайта не дальше 1,5 км; то же id — сразу): храм входит в волость своей деревни
 # (решение 01.12.2026 — иначе державца не видит правок метрик храма в своей волости). Сервер: volostOf('p:…') → volostOf(pv).
 PV = {}

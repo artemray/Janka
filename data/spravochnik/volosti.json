@@ -970,7 +970,14 @@
    "v:budrauscyna-rakau",
    "v:hermasyski-rakau",
    "v:kascuki-rakau",
-   "v:sapavaly-rakau"
+   "v:sapavaly-rakau",
+   "v:kulakauscyna",
+   "v:bahdanava-rakau",
+   "v:daminovo-rakau",
+   "v:macevicy-rakau",
+   "v:stary-rakau",
+   "v:vaznouscyna-rakau",
+   "v:zablockauscyna-rakau"
   ]
  },
  "zasulskaja": {
@@ -1173,7 +1180,6 @@
    "v:kousava",
    "v:krecaucy",
    "v:krynica-rakau",
-   "v:kulakauscyna",
    "v:lukasy",
    "v:malaja-jalonka",
    "v:malauki",
@@ -1225,24 +1231,18 @@
    "v:haradzejka-rakau",
    "v:bortniki-rakau",
    "v:buhvalouscyna-rakau",
-   "v:bahdanava-rakau",
    "v:carnarucy-rakau",
-   "v:daminovo-rakau",
    "v:hinevicy-rakau",
    "v:krupscyna-rakau",
    "v:laby-rakau",
-   "v:macevicy-rakau",
    "v:marcajeuscyna-rakau",
    "v:novy-dvor-rakau",
    "v:aharodniki-rakau",
    "v:puhaceuscyna-rakau",
-   "v:stary-rakau",
    "v:sasnoucy-rakau",
    "v:voukauscyna-rakau",
-   "v:vaznouscyna-rakau",
    "v:vanhlinscyna-rakau",
    "v:vasileuscyna-rakau",
-   "v:zablockauscyna-rakau",
    "v:zahajna-rakau",
    "v:barok-rakau",
    "v:dubasy-rakau",
@@ -1266,8 +1266,30 @@
   "provierit": [
    "v:asinauka-rakau",
    "v:zarecca-rakau",
-   "v:bahdanava-rakau",
-   "v:stary-rakau"
+   "v:voukauscyna-rakau",
+   "v:hlinisca-rakau",
+   "v:haj-pole",
+   "v:hudauscyna-rakau",
+   "v:vialikaja-jalonka",
+   "v:malaja-jalonka",
+   "v:malysouka",
+   "v:pazniaki-rakau",
+   "v:salamierka",
+   "v:bucki-rakau",
+   "v:hrydkauscyna-rakau",
+   "v:habryjelouka-rakau",
+   "v:kazki-rakau",
+   "v:laskouka-rakau",
+   "v:mizrecca-rakau",
+   "v:astravec-rakau",
+   "v:paskouscyna-rakau",
+   "v:haradzejka-rakau",
+   "v:krupscyna-rakau",
+   "v:marcajeuscyna-rakau",
+   "v:puhaceuscyna-rakau",
+   "v:vanhlinscyna-rakau",
+   "v:alaskouscyna-rakau",
+   "v:puhulanka-rakau"
   ]
  },
  "rubiazevickaja": {
@@ -4855,6 +4877,10 @@
    "v:lachvajniaki-krasnaje",
    "v:liemnauscyna-krasnaje",
    "v:krasauscyna-krasnaje"
+  ],
+  "provierit": [
+   "v:chaleckauscyna",
+   "v:kajcieni"
   ]
  },
  "kryvickaja": {
