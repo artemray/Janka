@@ -6,6 +6,8 @@
 Индекс: составлен с помощью ИИ (не проверен вручную); записи — по-польски, как в книге; «(?)» — неуверенное прочтение, «[…]» — не читается
 Колонки: № — сквозной номер книги (L. porządkowa); № м./№ ж. — L. mężczyzn / L. kobiet; Двор — семья по порядку записи (номеров домов в книге нет); Населённый пункт — заголовок книги (Plebanja, Ul. Kolejowa, Stacja kolejowa, Posterunek…, Ochrona), строки без заголовка — «Wilejka»; Как написано — графа имени; Отношение к главе — как в книге (żona, syn, córka, s., c. …); Возраст — графа Lata: в книге числа сдвинуты на строку вверх или вниз от имён, разнесены по порядку внутри семьи; сомнительные — «(?)»
 Нумерация книги: писарь ошибается: № 1442 и 1496 дважды, 363, 1461 и 1513 пропущены, № м./№ ж. местами сбиты; внесено как в книге
+Деревни прихода: сверены с базой волостей 1909 г. (Вилейская волость): Butrymowo (в книге прочитано Kutrymowo) — Бутрымава, Horodyszcze — Гарадзішча, Czernochwostow — Чернохвостово, Kołowicze — Каловічы, Cyncewicze — Цынцавічы, Damanowo — Даманава; Jackiewicze, Sienkowo, Teklinopol, Helenowo, Słoboda, Chominee(?), Chikowo(?) в базе не найдены
+Сверка таблицы: Ignacy Broskowicz → Brostowicz (?) по написанию его семьи (№ 102–105); у 7 детей, которые почти ровесники родителей (№ 47, 547, 548, 1390, 1427, 1492, 1519), возраст помечен «(?)» — вероятно, сдвиг строки в графе Lata
 
 Группы без имён (в итоге книги, поимённо не записаны):
 - № 57: Szkoła policyjna uczniowie. 32. osoby
@@ -25,7 +27,7 @@
 - № 1895: Żołnierze sami katolicy z K.O.P. w Wilejce oficerowie i dowództwo 260 osób.
 - № 1975: 2 komendy policji Państwow. 80 osób.
 - № 2075: Więźniów prawie (w roku) 100 osób.
-- № 2391: Ze wsi należących do parafji Wilejskiej: i okol. Jackiewicze, Kutrymowo, Horodyszcze, Czernochwostow, Sienkowo, Kołowicze(?), Cyncewicze(?), Teklinopol, Helenowo, Słoboda, Chominee(?), Chikowo(?), Damanowo. mężczyzn 150. kobiet 166.
+- № 2391: Ze wsi należących do parafji Wilejskiej: i okol. Jackiewicze, Butrymowo (?), Horodyszcze, Czernochwostow, Sienkowo, Kołowicze, Cyncewicze, Teklinopol, Helenowo, Słoboda, Chominee(?), Chikowo(?), Damanowo. mężczyzn 150. kobiet 166.
 
 Заверение:
 Ogółem w parafji Wilejskiej parafjan. mężczyzn 1536 osób i kobiet 855 osób = 2391 osoba.
@@ -79,7 +81,7 @@ VIL-S-0043	26		13	Stacja kolejowa (Wilejka)	syn Wacław Prokopowicz		Wacław		Pr
 VIL-S-0044	27		13	Stacja kolejowa (Wilejka)	syn Henryk Prokopowicz		Henryk		Prokopowicz	Prokopowicz	syn	2	М	2		44			DSC07546
 VIL-S-0045		18	14	Stacja kolejowa (Wilejka)	Honorata Pieniążkowa		Honorata		Pieniążkowa	Pieniążkowa		33	Ж	2		45			DSC07546
 VIL-S-0046	28		14	Stacja kolejowa (Wilejka)	syn Witold Pieniążek		Witold		Pieniążek	Pieniążkowa	syn	16	М	2		46			DSC07546
-VIL-S-0047	29		14	Stacja kolejowa (Wilejka)	syn Jerzy Pieniążek		Jerzy		Pieniążek	Pieniążkowa	syn	27	М	2		47			DSC07546
+VIL-S-0047	29		14	Stacja kolejowa (Wilejka)	syn Jerzy Pieniążek		Jerzy		Pieniążek	Pieniążkowa	syn	27(?)	М	2		47			DSC07546
 VIL-S-0048		19	14	Stacja kolejowa (Wilejka)	siostra Józefa Engelberg		Józefa		Engelberg	Pieniążkowa	siostra	55	Ж	2		48			DSC07546
 VIL-S-0049		20	14	Stacja kolejowa (Wilejka)	służąca Aniela Wróblewska		Aniela		Wróblewska	Pieniążkowa	służąca	29	Ж	2		49			DSC07546
 VIL-S-0050	30		15	Stacja kolejowa (Wilejka)	Stefan Litorowicz		Stefan		Litorowicz (?)	Litorowicz (?)		44	М	2		50			DSC07546
@@ -103,10 +105,10 @@ VIL-S-0067		29	24	Posterunek Pol. Państw. kolejowy	córka Zofja Wiszniewska		Zo
 VIL-S-0068	70		25	Posterunek Pol. Państw. kolejowy	Aleksander Sulak		Aleksander		Sulak	Sulak		38	М	2		99			DSC07546
 VIL-S-0069		30	25	Posterunek Pol. Państw. kolejowy	żona Leonarda Sulak		Leonarda		Sulak	Sulak	żona	31	Ж	2		100			DSC07546
 VIL-S-0070		31	26	Posterunek Pol. Państw. kolejowy	Janina Mniechowiczówna		Janina		Mniechowiczówna (?)	Mniechowiczówna (?)		17	Ж	2		101			DSC07546
-VIL-S-0071	71		27	Ulica Chołopowska (?)	Ignacy Broskowicz		Ignacy		Broskowicz (?)	Broskowicz (?)		50	М	2		102			DSC07546
-VIL-S-0072		32(?)	27	Wilejka	żona Stanisława Brostowiczowa		Stanisława		Brostowiczowa	Broskowicz (?)	żona	45	Ж	3		103			DSC07547
-VIL-S-0073		33	27	Wilejka	córka Walerja Brostowiczówna		Walerja		Brostowiczówna	Broskowicz (?)	córka	18	Ж	3		104			DSC07547
-VIL-S-0074	72		27	Wilejka	syn Wacław Brostowicz		Wacław		Brostowicz	Broskowicz (?)	syn	23	М	3		105			DSC07547
+VIL-S-0071	71		27	Ulica Chołopowska (?)	Ignacy Brostowicz (?)		Ignacy		Brostowicz (?)	Brostowicz (?)		50	М	2		102			DSC07546
+VIL-S-0072		32(?)	27	Wilejka	żona Stanisława Brostowiczowa		Stanisława		Brostowiczowa	Brostowicz (?)	żona	45	Ж	3		103			DSC07547
+VIL-S-0073		33	27	Wilejka	córka Walerja Brostowiczówna		Walerja		Brostowiczówna	Brostowicz (?)	córka	18	Ж	3		104			DSC07547
+VIL-S-0074	72		27	Wilejka	syn Wacław Brostowicz		Wacław		Brostowicz	Brostowicz (?)	syn	23	М	3		105			DSC07547
 VIL-S-0075	73		28	Wilejka	Kajetan Kuźmicz		Kajetan		Kuźmicz	Kuźmicz		49	М	3		106			DSC07547
 VIL-S-0076		34	28	Wilejka	żona Katarzyna Kuźmicz		Katarzyna		Kuźmicz	Kuźmicz	żona	45	Ж	3		107			DSC07547
 VIL-S-0077	74		28	Wilejka	syn Wincenty Kuźmicz		Wincenty		Kuźmicz	Kuźmicz	syn	12(?)	М	3		108			DSC07547
@@ -525,8 +527,8 @@ VIL-S-0489	299		196	Wilejka	Byszewski Tadeusz		Tadeusz		Byszewski	Byszewski		27	
 VIL-S-0490		245	196	Wilejka	żona Helena		Helena			Byszewski	żona	27	Ж	11		544			DSC07555
 VIL-S-0491		246	196	Wilejka	matka: Malwina Byszewska		Malwina		Byszewska	Byszewski	matka	51	Ж	11		545			DSC07555
 VIL-S-0492	300		196	Wilejka	ojciec: Władysław Byszewski		Władysław		Byszewski	Byszewski	ojciec	54	М	11		546			DSC07555
-VIL-S-0493		247	196	Wilejka	c. Wanda		Wanda			Byszewski	c.	20	Ж	11		547			DSC07555
-VIL-S-0494	301		196	Wilejka	s. Kazimierz		Kazimierz			Byszewski	s.	17	М	11		548			DSC07555
+VIL-S-0493		247	196	Wilejka	c. Wanda		Wanda			Byszewski	c.	20(?)	Ж	11		547			DSC07555
+VIL-S-0494	301		196	Wilejka	s. Kazimierz		Kazimierz			Byszewski	s.	17(?)	М	11		548			DSC07555
 VIL-S-0495	302		197	Wilejka	Kazimierz Hryckiewicz		Kazimierz		Hryckiewicz	Hryckiewicz		45	М	11		549			DSC07555
 VIL-S-0496		248	197	Wilejka	żona Józefa		Józefa			Hryckiewicz	żona	45	Ж	11		550			DSC07555
 VIL-S-0497	303		197	Wilejka	s. Edward		Edward			Hryckiewicz	s.	6	М	11		551			DSC07555
@@ -933,7 +935,7 @@ VIL-S-0897	799		344	Wilejka	Ksawery Szatrowski(?)		Ksawery		Szatrowski(?)	Szatro
 VIL-S-0898	800		345	Wilejka	Leon Bohdanowicz		Leon		Bohdanowicz	Bohdanowicz		30	М	19		1387			DSC07563
 VIL-S-0899		587	345	Wilejka	żona Jadwiga Ukas(?)		Jadwiga		Ukas(?)	Bohdanowicz	żona	24	Ж	19		1388			DSC07563
 VIL-S-0900		588	345	Wilejka	c. Janina		Janina			Bohdanowicz	c.	4	Ж	19		1389			DSC07563
-VIL-S-0901	801	589 (skreślone)	345	Wilejka	s. Klemen Rychlewicz		Klemen		Rychlewicz	Bohdanowicz	s.	17	М	19		1390			DSC07563
+VIL-S-0901	801	589 (skreślone)	345	Wilejka	s. Klemen Rychlewicz		Klemen		Rychlewicz	Bohdanowicz	s.	17(?)	М	19		1390			DSC07563
 VIL-S-0902		589	345	Wilejka	Służąca Aleksandra Rychlewicz(owa?)		Aleksandra		Rychlewicz(owa?)	Bohdanowicz	Służąca	55	Ж	19		1391			DSC07563
 VIL-S-0903		590	345	Wilejka	[…] Walerja		Walerja			Bohdanowicz	[…]	45	Ж	19		1392			DSC07563
 VIL-S-0904	802		346	Wilejka	Piotr Adamczyk kucharz		Piotr		Adamczyk	Adamczyk		53	М	19		1393			DSC07563
@@ -970,7 +972,7 @@ VIL-S-0934		605	359	Wilejka	Żona Aleksandra		Aleksandra			Dąbrowa	Żona	24	Ж	
 VIL-S-0935		606	359	Wilejka	c. Wanda		Wanda			Dąbrowa	c.	1/2	Ж	19		1424			DSC07563
 VIL-S-0936		607	359	Wilejka	siostra (Wanda) Jadwiga		(Wanda) Jadwiga			Dąbrowa	siostra	25	Ж	19		1425			DSC07563
 VIL-S-0937		608	359	Wilejka	„ Helena		Helena			Dąbrowa	siostra	20	Ж	19		1426			DSC07563
-VIL-S-0938	818		359	Wilejka	s. Józef		Józef			Dąbrowa	s.	23	М	19		1427			DSC07563
+VIL-S-0938	818		359	Wilejka	s. Józef		Józef			Dąbrowa	s.	23(?)	М	19		1427			DSC07563
 VIL-S-0939		609	359	Wilejka	c. Anna		Anna			Dąbrowa	c.	16	Ж	19		1428			DSC07563
 VIL-S-0940		610	359	Wilejka	c. Leontyna		Leontyna			Dąbrowa	c.	11	Ж	19		1429			DSC07563
 VIL-S-0941	819		359	Wilejka	krewny Stanisław Gabolicki(?)		Stanisław		Gabolicki(?)	Dąbrowa	krewny	47	М	19		1430			DSC07563
@@ -1032,7 +1034,7 @@ VIL-S-0996		637	375	Wilejka	żona Helena		Helena			Sobrański(?)	żona	35	Ж	21	
 VIL-S-0997	852		375	Wilejka	s. Jacek		Jacek			Sobrański(?)	s.	5	М	21		1489			DSC07565
 VIL-S-0998		638	375	Wilejka	c. Joanna		Joanna			Sobrański(?)	c.	2	Ж	21		1490			DSC07565
 VIL-S-0999	853		376	Wilejka	Felicjan Borowik(?)		Felicjan		Borowik(?)	Borowik(?)		32	М	21		1491			DSC07565
-VIL-S-1000		639	376	Wilejka	c. Regina		Regina			Borowik(?)	c.	19	Ж	21		1492			DSC07565
+VIL-S-1000		639	376	Wilejka	c. Regina		Regina			Borowik(?)	c.	19(?)	Ж	21		1492			DSC07565
 VIL-S-1001	854		377	Wilejka	Aleksander Golimont(?)		Aleksander		Golimont(?)	Golimont(?)		62	М	21		1493			DSC07565
 VIL-S-1002	855		378	Wilejka	Edmund Bierniakowicz		Edmund		Bierniakowicz	Bierniakowicz		30	М	21		1494			DSC07565
 VIL-S-1003		640	378	Wilejka	żona ?		?			Bierniakowicz	żona	—	Ж	21		1495			DSC07565
@@ -1059,7 +1061,7 @@ VIL-S-1023		647	383	Wilejka	c. Jadwiga		Jadwiga			Jacewicz	c.	8 mies.	Ж	21		151
 VIL-S-1024		648	384	Wilejka	Antonina Szymanowska		Antonina		Szymanowska	Szymanowska		60	Ж	21		1516			DSC07565
 VIL-S-1025	869		385	Wilejka	pos. Mieczysław Ługowski		Mieczysław		Ługowski	Ługowski		24	М	21		1517			DSC07565
 VIL-S-1026		649	385	Wilejka	żona Jadwiga		Jadwiga			Ługowski	żona	21	Ж	21		1518			DSC07565
-VIL-S-1027		650	385	Wilejka	c. Stanisława		Stanisława			Ługowski	c.	11	Ж	21		1519			DSC07565
+VIL-S-1027		650	385	Wilejka	c. Stanisława		Stanisława			Ługowski	c.	11(?)	Ж	21		1519			DSC07565
 VIL-S-1028		651	386	Wilejka	Helena ur. Skuratowicz Korsak		Helena		Korsak	Korsak		25	Ж	21		1520	Skuratowicz		DSC07565
 VIL-S-1029		652	386	Wilejka	Siostra Franciszka Skuratowicz		Franciszka		Skuratowicz	Korsak	siostra	38	Ж	21		1521			DSC07565
 VIL-S-1030		653	386	Wilejka	" Antonina		Antonina			Korsak	siostra	23	Ж	21		1522			DSC07565
