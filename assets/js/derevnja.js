@@ -255,7 +255,9 @@
 
   async function setDoc() {
     const d = cur, inv = d.type === 'inventory', lst = d.type === 'list', cv = d.type === 'conv';
-    $('rev-title').textContent = `${String(pick(d.title)).includes(String(d.year)) ? pick(d.title) : `${pick(d.title)} · ${d.year}`}${d.asName ? ` · ${L3('здесь записано как', 'тут запісана як', 'recorded here as')} ${pick(d.asName)}` : ''}`;
+    { const te = OP['d:' + String(d.key).split('@')[0]] || {};   /* название, исправленное автором документа (04.12.2026) */
+      if (te.ru || te.be || te.en) d.title = Object.assign({}, d.title || {}, ...['ru', 'be', 'en'].filter((k) => te[k]).map((k) => ({ [k]: te[k] }))); }
+    $('rev-title').textContent = `${String(pick(d.title)).includes(String(d.year)) || /\b1[5-9]\d\d\b/.test(pick(d.title)) ? pick(d.title) : `${pick(d.title)} · ${d.year}`}${d.asName ? ` · ${L3('здесь записано как', 'тут запісана як', 'recorded here as')} ${pick(d.asName)}` : ''}`;
     /* о документе */
     const pi = d.placeInfo;
     const sibs = (d.siblings || []).filter((x) => x !== v.id).map((x) => vills.find((y) => y.id === x)).filter(Boolean);

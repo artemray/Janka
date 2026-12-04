@@ -45,10 +45,45 @@
   try { vills = await loadJSON('data/villages.json'); } catch (e) {}
   const V = Object.fromEntries(vills.map((x) => [x.id, x]));
   const kind = d.kindWord ? pick(d.kindWord) : { revision: L3('ревизская сказка', 'рэвізская казка', 'revision list'), inventory: L3('инвентарь', 'інвентар', 'inventory'), conv: L3('дело о переходе', 'справа аб пераходзе', 'conversion file'), list: L3('список', 'спіс', 'list') }[d.type] || '';
-  const title = `${pick(d.title)}${d.year ? ' · ' + d.year : ''}`;
+  /* название документа, исправленное автором (лист «Места», d:<ключ>; решение автора 04.12.2026) — по языкам */
+  let O0 = null; try { O0 = await Promise.race([loadOwners(), new Promise((r) => setTimeout(() => r(null), 2500))]); } catch (e) {}
+  const TE = (O0 && O0.places && O0.places['d:' + id]) || {};
+  const origTitle = Object.assign({}, d.title || {});
+  if (TE.ru || TE.be || TE.en) d.title = Object.assign({}, d.title || {}, ...['ru', 'be', 'en'].filter((k) => TE[k]).map((k) => ({ [k]: TE[k] })));
+  const title = `${pick(d.title)}${d.year && !/\b1[5-9]\d\d\b/.test(pick(d.title)) ? ' · ' + d.year : ''}`;
   document.title = `${title} — Янка | Janka`;
   const doc = '<svg class="vh" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z M14 3v4h4 M9 12h6 M9 16h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
   $('hero').innerHTML = `<div><h1>${esc(title)}</h1><p>${doc}${esc([kind, `${fmt(d.n)} ${plural(d.n, [L3('запись', 'запіс', 'record'), L3('записи', 'запісы', 'records'), L3('записей', 'запісаў', 'records')])}`, d.places.length ? `${d.places.length} ${plural(d.places.length, [L3('место', 'месца', 'place'), L3('места', 'месцы', 'places'), L3('мест', 'месцаў', 'places')])}` : ''].filter(Boolean).join(' · '))}</p></div>`;
+  /* «✎ Название документа» — авторам документа, держателям его мест и великому князю (сервер проверяет сам) */
+  (async () => {
+    const ctx = await window.JankaReady; const u = ctx && ctx.auth.currentUser; if (!u || !window.JankaApi) return;
+    const me = O0 && O0.people && O0.people[u.uid];
+    if (!((d.owners || []).includes(u.uid) || (me && me.rank === 'великий князь'))) return;
+    const a = document.createElement('p'); a.className = 'mem-add-top';
+    a.innerHTML = `<button type="button" class="linkbtn">✎ ${esc(L3('Название документа', 'Назва дакумента', 'Document title'))}</button>`;
+    $('hero').firstElementChild.appendChild(a);
+    a.querySelector('button').onclick = () => {
+      const dl = document.createElement('dialog'); dl.className = 'acct-dlg';
+      const cur = Object.assign({}, origTitle, ...['ru', 'be', 'en'].filter((k) => TE[k]).map((k) => ({ [k]: TE[k] })));
+      dl.innerHTML = `<button type="button" class="al-x" aria-label="×">×</button><h2>${esc(L3('Название документа', 'Назва дакумента', 'Document title'))}</h2>
+        <form>${['ru', 'be', 'en'].map((k) => `<label>${esc({ ru: L3('По-русски', 'Па-руску', 'Russian'), be: L3('По-белорусски', 'Па-беларуску', 'Belarusian'), en: L3('По-английски', 'Па-англійску', 'English') }[k])}<input name="${k}" maxlength="120" value="${esc(cur[k] || '')}"></label>`).join('')}
+        <p class="mem-rules">${esc(L3('Год можно написать в самом названии («Сельхозперепись 1931 г.») — тогда он не повторяется.', 'Год можна напісаць у самой назве — тады ён не паўтараецца.', 'You may put the year in the title itself — then it is not repeated.'))}</p>
+        <p class="al-msg" role="status"></p><div class="mem-btns"><button type="submit" class="al-main">${esc(L3('Сохранить', 'Захаваць', 'Save'))}</button></div></form>`;
+      document.body.appendChild(dl); dl.showModal();
+      dl.querySelector('.al-x').onclick = () => dl.remove();
+      dl.querySelector('form').onsubmit = async (ev) => {
+        ev.preventDefault(); const f = ev.target, msg = dl.querySelector('.al-msg');
+        const name = { ru: f.ru.value.trim(), be: f.be.value.trim(), en: f.en.value.trim() };
+        if (!name.ru) { msg.textContent = L3('Нужно название по-русски.', 'Патрэбна назва па-руску.', 'A Russian title is needed.'); return; }
+        msg.textContent = '…';
+        const r = await window.JankaApi('place', { target: 'd:' + id, old: cur, name }).catch(() => null);
+        if (!r || !r.ok) { msg.textContent = L3('Не получилось. Попробуйте ещё раз.', 'Не атрымалася. Паспрабуйце яшчэ раз.', 'Something went wrong. Please try again.'); return; }
+        try { sessionStorage.removeItem('janka-owners6'); } catch (e) {}
+        if (r.pending) { msg.textContent = L3('Отправлено на рассмотрение.', 'Адпраўлена на разгляд.', 'Sent for review.'); return; }
+        location.reload();
+      };
+    };
+  })();
   if (d.description) { $('ddesc').hidden = false; $('ddesc').innerHTML = `<p>${esc(pick(d.description))}</p>`; }
 
   /* ---------- листы ---------- */

@@ -577,12 +577,15 @@ function placesMap() {
   return m;
 }
 function placeEdit(d, u) {
-  const t = toV(s(d.target, 120));
-  if (!/^([pv]:[a-z0-9-]+|o:\d+)$/.test(t)) return { ok: false, err: 'data' };   // места, храмы и места OSM (o:<id> — на карте с 30.11.2026)
+  const t = /^d:/.test(String(d.target || '')) ? s(d.target, 130) : toV(s(d.target, 120));
+  /* d:<документ> — название документа (решение автора 04.12.2026): правят сразу авторы документа (owners), держатели его мест и великий князь */
+  const isDoc = /^d:[\w.@-]{1,120}$/.test(t);
+  if (!isDoc && !/^([pv]:[a-z0-9-]+|o:\d+)$/.test(t)) return { ok: false, err: 'data' };   // места, храмы и места OSM (o:<id> — на карте с 30.11.2026)
+  if (isDoc && (d.merge != null || d.lat != null)) return { ok: false, err: 'data' };
   /* дедич места, державца волости, староста уезда, великий князь — сразу; остальные — предложение на одобрение (решение автора 29.11.2026) */
   const mg = d.merge != null ? s(d.merge, 120) : null;   // объединить с другим местом (или '' — разъединить)
   if (mg && (!/^v:[a-z0-9-]+$/.test(mg) || mg === t || t[0] !== 'v')) return { ok: false, err: 'data' };
-  const direct = canApply(u.localId, t) && (!mg || canApply(u.localId, mg));
+  const direct = isDoc ? docTrusted(u.localId, t.slice(2)) : canApply(u.localId, t) && (!mg || canApply(u.localId, mg));
   if (!direct) {
     const cache = CacheService.getScriptCache(), k = 'pl_' + u.localId, n = +(cache.get(k) || 0);
     if (n >= 20) return { ok: false, err: 'limit' };

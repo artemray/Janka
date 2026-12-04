@@ -23,20 +23,20 @@
    "type": "revision",
    "sheet": "",
    "title": {
-    "ru": "Похозяйственная книга",
-    "be": "Пагаспадарчая кніга",
-    "en": "Household register"
+    "ru": "Сельскохозяйственная перепись 1931 г.",
+    "be": "Сельскагаспадарчы перапіс 1931 г.",
+    "en": "Agricultural census of 1931"
    },
    "sheetByYear": true,
    "subtitle": {
-    "ru": "1930 · Хойникский район (бывш. Речицкий уезд)",
-    "be": "1930 · Хойніцкі раён (былы Рэчыцкі павет)",
-    "en": "1930 · Chojniki district (former Rečyca district)"
+    "ru": "1931 · Хойникский район (бывш. Речицкий уезд)",
+    "be": "1931 · Хойніцкі раён (былы Рэчыцкі павет)",
+    "en": "1931 · Chojniki district (former Rečyca district)"
    },
    "description": {
-    "ru": "Похозяйственная книга 1930 года: деревня Старая Поташня, посёлки Прополовица и Новая Поташня, хутор Поташня (Хойникский район; до 1920-х — Речицкий уезд Минской губернии). По дворам: глава хозяйства и члены семьи с отношением к главе и возрастом. В индексе дворы 1–28 и 34–41. Индекс составлен с помощью ИИ, записи переданы в написании книги (по-белорусски).",
-    "be": "Пагаспадарчая кніга 1930 года: вёска Старая Паташня, пасёлкі Прапалавіца і Новая Паташня, хутар Паташня (Хойніцкі раён; да 1920-х — Рэчыцкі павет Мінскай губерні). Па дварах: гаспадар і члены сям’і з адносінамі да гаспадара і ўзростам. У індэксе двары 1–28 і 34–41. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі.",
-    "en": "Household register of 1930: the village of Staraja Patašnia, the settlements of Prapalavica and Novaja Patašnia, and the Patašnia farmstead (Chojniki district; until the 1920s Rečyca district, Minsk governorate). By household: the head and family members with their relation to the head and age. The index covers households 1–28 and 34–41. The index was made with AI; entries keep the spelling of the register (Belarusian)."
+    "ru": "Сельскохозяйственная перепись 1931 года: деревня Старая Поташня, посёлки Прополовица и Новая Поташня, хутор Поташня (Хойникский район; до 1920-х — Речицкий уезд Минской губернии). По дворам: глава хозяйства и члены семьи с отношением к главе и возрастом. В индексе дворы 1–28 и 34–41. Индекс составлен с помощью ИИ, записи переданы в написании источника (по-белорусски).",
+    "be": "Сельскагаспадарчы перапіс 1931 года: вёска Старая Паташня, пасёлкі Прапалавіца і Новая Паташня, хутар Паташня (Хойніцкі раён; да 1920-х — Рэчыцкі павет Мінскай губерні). Па дварах: гаспадар і члены сям’і з адносінамі да гаспадара і ўзростам. У індэксе двары 1–28 і 34–41. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні крыніцы.",
+    "en": "Agricultural census of 1931: the village of Staraja Patašnia, the settlements of Prapalavica and Novaja Patašnia, and the Patašnia farmstead (Chojniki district; until the 1920s Rečyca district, Minsk governorate). By household: the head and family members with their relation to the head and age. The index covers households 1–28 and 34–41. The index was made with AI; entries keep the spelling of the source (Belarusian)."
    },
    "csv": {
     "zhiteli": "data/docs/ptn/zhiteli.csv",
@@ -47,7 +47,7 @@
    "sources": [
     {
      "code": "НАРБ, ф. 48, оп. 1, д. 5115",
-     "doc": "Похозяйственная книга, 1930 г. (Старая Поташня, Прополовица, Новая Поташня, хутор Поташня; Хойникский район)",
+     "doc": "Сельскохозяйственная перепись 1931 г. (Старая Поташня, Прополовица, Новая Поташня, хутор Поташня; Хойникский район)",
      "years": "1930",
      "leaves": "",
      "records": "жители 157",
@@ -59,9 +59,9 @@
      "name": "drewo",
      "sex": "m",
      "what": {
-      "ru": "похозяйственная книга 1930",
-      "be": "пагаспадарчая кніга 1930",
-      "en": "household register, 1930"
+      "ru": "сельхозперепись 1931",
+      "be": "сельгаспперапіс 1931",
+      "en": "agricultural census, 1931"
      },
      "uid": "7IuFdEFNXERGRPDGnGfOatFQ5FA2"
     }
@@ -96,7 +96,7 @@
     "be": "перапіс",
     "en": "census"
    },
-   "year": "1930",
+   "year": "1931",
    "filter": {
     "col": "Населённый пункт",
     "vals": [
@@ -105,7 +105,7 @@
     "main": [
      "Новая Поташня"
     ],
-    "year": "1930"
+    "year": "1931"
    },
    "findKeys": null,
    "siblings": [
@@ -114,7 +114,7 @@
     "novaja-patasnia",
     "patasnia-chutar"
    ],
-   "srcYear": "1930",
+   "srcYear": "1931",
    "leavesWord": {
     "ru": "л.",
     "be": "арк.",
