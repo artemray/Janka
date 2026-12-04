@@ -1,5 +1,5 @@
 {
- "_": "Волости на 1909 г. (Минская губерния — по radzima.net, уездные страницы «-1909»; решение автора 29.11.2026: сайт ориентируется на 1909 г., державца держит волость). {id: {ru, be, en, uezd — id уезда из uezd-map, places: ['p:…'|'v:…'], beAuto — белорусское название составлено автоматически, проверить}}. Минская — с бел. названиями radzima.net; остальные губернии — по списку автора (Google-таблица 1keyxaUATikyVKr8oKkZIeKx8bKB5UomTHPeesRZ8jtw: Могилёвская 1910, Витебская 1906, Виленская 1905, Гродненская 1909, Ковенская, Сувалкская — только части нынешней Беларуси и соседние уезды). Города (Минск, Бобруйск и т. д.) — не волости, сюда не входят. tools/uezdy.py переносит в data/uezd-map.json (w — названия, mw — место → волость). Состав волостей (places): Минский и Игуменский уезды — по Списку населённых мест Минской губернии 1909 г.; Борисовский уезд — по Списку 1909 г. (24 из 28 волостей); Вилейский уезд — по Полному списку населённых мест Виленской губернии И. И. Гошкевича 1905 г. (Виленская губерния — по 1905 г.) (01.12.2026: совпадение названия и точки, либо по соседним деревням); остальные — вручную; поверх — лист «Состав волостей» (державцы и старосты).",
+ "_": "Волости на 1909 г. (Минская губерния — по radzima.net, уездные страницы «-1909»; решение автора 29.11.2026: сайт ориентируется на 1909 г., державца держит волость). {id: {ru, be, en, uezd — id уезда из uezd-map, places: ['p:…'|'v:…'], beAuto — белорусское название составлено автоматически, проверить}}. Минская — с бел. названиями radzima.net; остальные губернии — по списку автора (Google-таблица 1keyxaUATikyVKr8oKkZIeKx8bKB5UomTHPeesRZ8jtw: Могилёвская 1910, Витебская 1906, Виленская 1905, Гродненская 1909, Ковенская, Сувалкская — только части нынешней Беларуси и соседние уезды). Города (Минск, Бобруйск и т. д.) — не волости, сюда не входят. tools/uezdy.py переносит в data/uezd-map.json (w — названия, mw — место → волость). Состав волостей (places): Минский и Игуменский уезды — по Списку населённых мест Минской губернии 1909 г.; Борисовский уезд — по Списку 1909 г. (24 из 28 волостей); Вилейский уезд — по Полному списку населённых мест Виленской губернии И. И. Гошкевича 1905 г. (Виленская губерния — по 1905 г.) (01.12.2026: совпадение названия и точки, либо по соседним деревням); остальные — вручную; поверх — лист «Состав волостей» (державцы и старосты). provierit — места, поставленные в волость по соседям (в списке 1909 г. не найдены), проверить.",
  "bacevickaja": {
   "ru": "Бацевичская волость",
   "be": "Бацэвіцкая воласць",
@@ -27,7 +27,35 @@
   "en": "Hłuskaja volost",
   "uezd": "bobrujski",
   "places": [
-   "v:hlusk"
+   "v:hlusk",
+   "v:volnica",
+   "v:miezylessie",
+   "v:padzamsa",
+   "v:kalacicy",
+   "v:turyno",
+   "v:lucki-hlusk",
+   "v:zapolle-hlusk",
+   "v:juzafova",
+   "v:sielcy-hlusk",
+   "v:zhoda",
+   "v:zukavicy-hlusk",
+   "v:rozlevicy",
+   "v:biarozauka-hlusk",
+   "v:biarezki",
+   "v:usciarchi",
+   "v:zarecca-hlusk",
+   "v:krasnaje-hlusk",
+   "v:ciasnova",
+   "v:kaluha-hlusk",
+   "v:barbarova",
+   "v:dubrova-hlusk",
+   "v:mascisca",
+   "v:baravisca-hlusk",
+   "p:hlusk-kasciol"
+  ],
+  "provierit": [
+   "v:turyno",
+   "v:dubrova-hlusk"
   ]
  },
  "harbacevickaja": {
@@ -35,7 +63,10 @@
   "be": "Гарбацэвіцкая воласць",
   "en": "Harbacevickaja volost",
   "uezd": "bobrujski",
-  "places": []
+  "places": [
+   "v:bahusouka",
+   "v:zahlybokaje"
+  ]
  },
  "horkauskaja": {
   "ru": "Горковская волость",
@@ -77,21 +108,41 @@
   "be": "Гарадоцкая воласць",
   "en": "Haradockaja volost",
   "uezd": "bobrujski",
-  "places": []
+  "places": [
+   "v:hlusa",
+   "v:karytnaje",
+   "v:harodcyna",
+   "v:zavalocycy",
+   "v:dvarec-hlusk",
+   "v:vilca",
+   "v:barysauscyna",
+   "v:pasieka-hlusk",
+   "v:tarasavicy"
+  ],
+  "provierit": [
+   "v:hlusa",
+   "v:karytnaje",
+   "v:pasieka-hlusk"
+  ]
  },
  "zycinskaja": {
   "ru": "Житинская волость",
   "be": "Жыцінская воласць",
   "en": "Žycinskaja volost",
   "uezd": "bobrujski",
-  "places": []
+  "places": [
+   "v:zialonaja-dubrova"
+  ]
  },
  "zabalockaja": {
   "ru": "Заболотская волость",
   "be": "Забалоцкая воласць",
   "en": "Zabałockaja volost",
   "uezd": "bobrujski",
-  "places": []
+  "places": [
+   "v:niezyn",
+   "v:duncy"
+  ]
  },
  "zamosskaja": {
   "ru": "Замошская волость",
@@ -113,7 +164,8 @@
   "en": "Lubonickaja volost",
   "uezd": "bobrujski",
   "places": [
-   "v:lubonicy"
+   "v:lubonicy",
+   "p:lubonicy"
   ]
  },
  "laskavickaja-bobrujski": {
@@ -128,7 +180,21 @@
   "be": "Новадарожская воласць",
   "en": "Novadarožskaja volost",
   "uezd": "bobrujski",
-  "places": []
+  "places": [
+   "v:karmazy-hlusk",
+   "v:piatrovicy-hlusk",
+   "v:pastavicy",
+   "v:raducicy",
+   "v:babirova",
+   "v:novyja-darohi",
+   "v:staryja-darohi",
+   "v:novyja-isajevicy",
+   "v:kavalicy",
+   "v:arechauka-hlusk"
+  ],
+  "provierit": [
+   "v:staryja-darohi"
+  ]
  },
  "azaryckaja": {
   "ru": "Озаричская волость",
@@ -142,7 +208,9 @@
   "be": "Асавецкая воласць",
   "en": "Asavieckaja volost",
   "uezd": "bobrujski",
-  "places": []
+  "places": [
+   "v:kryvanosy"
+  ]
  },
  "paryckaja": {
   "ru": "Паричская волость",
@@ -179,7 +247,9 @@
   "be": "Туркаўская воласць",
   "en": "Turkaŭskaja volost",
   "uezd": "bobrujski",
-  "places": []
+  "places": [
+   "p:pabalava"
+  ]
  },
  "cerninskaja": {
   "ru": "Чернинская волость",
@@ -299,7 +369,8 @@
   "places": [
    "v:cmiali",
    "v:karsakavicy",
-   "v:kuski"
+   "v:kuski",
+   "p:zembin-kasciol"
   ]
  },
  "kiscyna-slabodskaja": {
@@ -323,7 +394,9 @@
   "be": "Лагойская воласць",
   "en": "Łahojskaja volost",
   "uezd": "borysouski",
-  "places": []
+  "places": [
+   "v:svidna"
+  ]
  },
  "losnickaja": {
   "ru": "Лошницкая волость",
@@ -403,7 +476,12 @@
   "be": "Халопеніцкая воласць",
   "en": "Chałopienickaja volost",
   "uezd": "borysouski",
-  "places": []
+  "places": [
+   "p:mchieryn"
+  ],
+  "provierit": [
+   "p:mchieryn"
+  ]
  },
  "esmonskaja": {
   "ru": "Эсьмонская волость",
@@ -417,7 +495,10 @@
   "be": "Юр'еўская воласць",
   "en": "Jurjeŭskaja volost",
   "uezd": "borysouski",
-  "places": []
+  "places": [
+   "v:macuzycy",
+   "v:kosina"
+  ]
  },
  "bielicanskaja": {
   "ru": "Беличанская волость",
@@ -425,6 +506,9 @@
   "en": "Bieličanskaja volost",
   "uezd": "ihumienski",
   "places": [
+   "v:valaduta"
+  ],
+  "provierit": [
    "v:valaduta"
   ]
  },
@@ -478,7 +562,6 @@
    "v:kaskany",
    "v:korma",
    "v:ladyki",
-   "v:markauscyzna",
    "v:padladdzie",
    "v:pinnoje",
    "v:rabin-barok",
@@ -488,7 +571,11 @@
    "v:tamasevicy",
    "v:vojrauka",
    "v:zancyc-lada",
-   "v:zielien-uzkaje"
+   "v:zielien-uzkaje",
+   "p:jaconka"
+  ],
+  "provierit": [
+   "v:dzescanka"
   ]
  },
  "dukorskaja": {
@@ -502,7 +589,9 @@
    "v:karavajeva",
    "v:matarova",
    "v:turec",
-   "v:zurauka"
+   "v:zurauka",
+   "p:dukora-ilinskaja",
+   "p:dukora-pietrapaulauskaja"
   ]
  },
  "klinockaja": {
@@ -530,7 +619,8 @@
   "uezd": "ihumienski",
   "places": [
    "v:drycyn",
-   "v:miadzviedauka"
+   "v:miadzviedauka",
+   "p:drycyn"
   ]
  },
  "amielnianskaja": {
@@ -556,7 +646,13 @@
    "v:lysouscyna",
    "v:sinialo",
    "v:skula",
-   "v:uzlany"
+   "v:uzlany",
+   "v:slabada-baravaja",
+   "v:piaski-dukora",
+   "p:karaliscavicy-kasciol"
+  ],
+  "provierit": [
+   "v:slabada-baravaja"
   ]
  },
  "paharelskaja": {
@@ -581,7 +677,8 @@
    "v:karytnica",
    "v:pahost",
    "v:prybor",
-   "v:zornauka"
+   "v:zornauka",
+   "p:pahost"
   ]
  },
  "puchavickaja": {
@@ -696,14 +793,18 @@
   "be": "Жыткавіцкая воласць",
   "en": "Žytkavickaja volost",
   "uezd": "mozyrski",
-  "places": []
+  "places": [
+   "v:novaja"
+  ]
  },
  "karalinskaja": {
   "ru": "Каролинская волость",
   "be": "Каралінская воласць",
   "en": "Karalinskaja volost",
   "uezd": "mozyrski",
-  "places": []
+  "places": [
+   "v:anselmauka"
+  ]
  },
  "kamarovickaja": {
   "ru": "Комаровичская волость",
@@ -775,7 +876,13 @@
   "be": "Міхалкаўская воласць",
   "en": "Michałkaŭskaja volost",
   "uezd": "mozyrski",
-  "places": []
+  "places": [
+   "v:starasielle",
+   "v:kustounica"
+  ],
+  "provierit": [
+   "v:kustounica"
+  ]
  },
  "pietrykauskaja": {
   "ru": "Петриковская волость",
@@ -858,7 +965,12 @@
    "v:sialec",
    "v:slabada-2",
    "v:turkauscyna",
-   "v:zuki-rakau"
+   "v:zuki-rakau",
+   "v:kasyna",
+   "v:budrauscyna-rakau",
+   "v:hermasyski-rakau",
+   "v:kascuki-rakau",
+   "v:sapavaly-rakau"
   ]
  },
  "zasulskaja": {
@@ -869,7 +981,8 @@
   "places": [
    "p:zasullie",
    "v:atcedka",
-   "v:jablonauka"
+   "v:jablonauka",
+   "v:liuje"
   ]
  },
  "ivianieckaja": {
@@ -933,7 +1046,6 @@
    "v:lapacin",
    "v:latuski",
    "v:ledniki",
-   "v:liuje",
    "v:lucycy",
    "v:macusievicy",
    "v:makaucycy",
@@ -969,7 +1081,15 @@
    "v:zaharoddzie",
    "v:zubrevicy",
    "v:zuji",
-   "v:zukouka"
+   "v:zukouka",
+   "p:kojdanava",
+   "p:rudzica",
+   "p:haruciski",
+   "p:navasady",
+   "p:kojdanava-kasciol"
+  ],
+  "provierit": [
+   "v:masiscy"
   ]
  },
  "astrasycka-haradockaja": {
@@ -1022,7 +1142,9 @@
    "v:siemierniki",
    "v:skrundzieuscyna",
    "v:susni",
-   "v:vajnilauscyna"
+   "v:vajnilauscyna",
+   "p:piarsai-kasciol",
+   "v:lapincy-rakau"
   ]
  },
  "rakauskaja": {
@@ -1048,7 +1170,6 @@
    "v:hudauscyna-rakau",
    "v:japimachi",
    "v:kalinauka-rakau",
-   "v:kasyna",
    "v:kousava",
    "v:krecaucy",
    "v:krynica-rakau",
@@ -1084,7 +1205,6 @@
    "v:laskouka-rakau",
    "v:lehacy-rakau",
    "v:lahezy-rakau",
-   "v:lapincy-rakau",
    "v:mihalova-rakau",
    "v:mizrecca-rakau",
    "v:navasiolki-kijaviec",
@@ -1106,13 +1226,10 @@
    "v:bortniki-rakau",
    "v:buhvalouscyna-rakau",
    "v:bahdanava-rakau",
-   "v:budrauscyna-rakau",
    "v:carnarucy-rakau",
    "v:daminovo-rakau",
    "v:hinevicy-rakau",
-   "v:hermasyski-rakau",
    "v:krupscyna-rakau",
-   "v:kascuki-rakau",
    "v:laby-rakau",
    "v:macevicy-rakau",
    "v:marcajeuscyna-rakau",
@@ -1120,7 +1237,6 @@
    "v:aharodniki-rakau",
    "v:puhaceuscyna-rakau",
    "v:stary-rakau",
-   "v:sapavaly-rakau",
    "v:sasnoucy-rakau",
    "v:voukauscyna-rakau",
    "v:vaznouscyna-rakau",
@@ -1144,7 +1260,14 @@
    "v:sidaraucy-rakau",
    "v:trypucca-rakau",
    "v:vyhanicy-rakau",
-   "v:zabouscyna-rakau"
+   "v:zabouscyna-rakau",
+   "p:kryvicy"
+  ],
+  "provierit": [
+   "v:asinauka-rakau",
+   "v:zarecca-rakau",
+   "v:bahdanava-rakau",
+   "v:stary-rakau"
   ]
  },
  "rubiazevickaja": {
@@ -1215,7 +1338,16 @@
    "v:vosava",
    "v:zapolcy",
    "v:zydavicy",
-   "v:zyvicy"
+   "v:zyvicy",
+   "p:rubiazevicy-kasciol",
+   "p:rubiazevicy",
+   "p:tonava-slabada",
+   "p:starynki"
+  ],
+  "provierit": [
+   "p:rubiazevicy-kasciol",
+   "p:rubiazevicy",
+   "v:sopkauscyna"
   ]
  },
  "samachvalavickaja": {
@@ -1247,7 +1379,14 @@
    "v:vauckavicy",
    "v:zabaloccie",
    "v:zaki",
-   "v:zmaki"
+   "v:zmaki",
+   "p:hatava",
+   "p:haradzisca-kasciol"
+  ],
+  "provierit": [
+   "p:haradzisca-kasciol",
+   "v:michanavicy",
+   "v:alaksiejeuka"
   ]
  },
  "svierzanskaja": {
@@ -1258,7 +1397,8 @@
   "places": [
    "p:novy-svierzan",
    "p:stary-svierzan",
-   "v:mikalajeuscyna"
+   "v:mikalajeuscyna",
+   "p:mikalajeuscyna"
   ]
  },
  "siomkava-haradockaja": {
@@ -1269,7 +1409,11 @@
   "places": [
    "p:salamiarecca",
    "v:nialidavicy",
-   "v:zacan"
+   "v:zacan",
+   "v:laparavicy"
+  ],
+  "provierit": [
+   "v:laparavicy"
   ]
  },
  "sienickaja": {
@@ -1291,7 +1435,9 @@
    "v:novy-dvor",
    "v:sabany",
    "v:sienica",
-   "v:zdany"
+   "v:zdany",
+   "v:dubniaki",
+   "p:siennica"
   ]
  },
  "stankauskaja": {
@@ -1325,7 +1471,15 @@
    "v:voziera",
    "v:zabalaccie-stankava",
    "v:zosina-stankava",
-   "v:zyleuscyna-stankava"
+   "v:zyleuscyna-stankava",
+   "p:stankava",
+   "p:krysava",
+   "p:danilavicy",
+   "p:jezierska",
+   "v:markauscyzna"
+  ],
+  "provierit": [
+   "p:danilavicy"
   ]
  },
  "starasielskaja": {
@@ -1363,7 +1517,8 @@
    "v:scodrauscyna",
    "v:skrobava",
    "v:strocycy",
-   "v:zascienak-kala-haradzisca"
+   "v:zascienak-kala-haradzisca",
+   "p:haradzisca"
   ]
  },
  "staubcouskaja": {
@@ -1389,28 +1544,43 @@
   "be": "Гарадзейская воласць",
   "en": "Haradziejskaja volost",
   "uezd": "novohrudski",
-  "places": []
+  "places": [
+   "v:rajouscyna"
+  ]
  },
  "haradziecnienskaja": {
   "ru": "Городечанская волость",
   "be": "Гарадзечненская воласць",
   "en": "Haradziečnienskaja volost",
   "uezd": "novohrudski",
-  "places": []
+  "places": [
+   "v:rutka",
+   "v:kuravicy",
+   "v:sulacicy"
+  ]
  },
  "haradziscanskaja": {
   "ru": "Городищская волость",
   "be": "Гарадзішчанская воласць",
   "en": "Haradziščanskaja volost",
   "uezd": "novohrudski",
-  "places": []
+  "places": [
+   "v:daski",
+   "v:boudzilaucy",
+   "v:krutaucy",
+   "v:krapacy",
+   "v:mordzicy",
+   "v:durnievicy"
+  ]
  },
  "darauskaja": {
   "ru": "Даревская волость",
   "be": "Дараўская воласць",
   "en": "Daraŭskaja volost",
   "uezd": "novohrudski",
-  "places": []
+  "places": [
+   "v:fiedziuki"
+  ]
  },
  "jaremickaja": {
   "ru": "Еремичская волость",
@@ -1424,7 +1594,13 @@
   "be": "Жухавіцкая воласць",
   "en": "Žuchavickaja volost",
   "uezd": "novohrudski",
-  "places": []
+  "places": [
+   "v:repicy",
+   "v:chomicy-mir",
+   "v:samotyji",
+   "v:duscycy",
+   "v:bierascianka"
+  ]
  },
  "karelickaja": {
   "ru": "Кореличская волость",
@@ -1438,7 +1614,10 @@
   "be": "Кашалёўская воласць",
   "en": "Kašaloŭskaja volost",
   "uezd": "novohrudski",
-  "places": []
+  "places": [
+   "v:sadouniki",
+   "v:sieniavicy"
+  ]
  },
  "kryvosynskaja": {
   "ru": "Кривошинская волость",
@@ -1452,14 +1631,25 @@
   "be": "Любчанская воласць",
   "en": "Lubčanskaja volost",
   "uezd": "novohrudski",
-  "places": []
+  "places": [
+   "v:poubierah",
+   "v:halkovicy"
+  ]
  },
  "mirskaja": {
   "ru": "Мирская волость",
   "be": "Мірская воласць",
   "en": "Mirskaja volost",
   "uezd": "novohrudski",
-  "places": []
+  "places": [
+   "v:savany",
+   "v:hradki",
+   "v:haracki",
+   "v:lubna",
+   "v:viskacy",
+   "v:inica",
+   "v:mir"
+  ]
  },
  "niahnievickaja": {
   "ru": "Негневичская волость",
@@ -1473,7 +1663,14 @@
   "be": "Новамышская воласць",
   "en": "Novamyšskaja volost",
   "uezd": "novohrudski",
-  "places": []
+  "places": [
+   "v:palonka",
+   "v:tartaki",
+   "v:zarabilovicy"
+  ],
+  "provierit": [
+   "v:tartaki"
+  ]
  },
  "vostrauskaja": {
   "ru": "Островская волость",
@@ -1487,14 +1684,24 @@
   "be": "Пачапаўская воласць",
   "en": "Pačapaŭskaja volost",
   "uezd": "novohrudski",
-  "places": []
+  "places": [
+   "v:jatra",
+   "v:kalmackauscyna",
+   "v:daniejki",
+   "v:koncavicy"
+  ]
  },
  "rajcanskaja": {
   "ru": "Райчанская волость",
   "be": "Райчанская воласць",
   "en": "Rajčanskaja volost",
   "uezd": "novohrudski",
-  "places": []
+  "places": [
+   "v:sapatnica",
+   "v:krajevicy",
+   "v:masevicy",
+   "v:jaruha"
+  ]
  },
  "snouskaja": {
   "ru": "Сновская волость",
@@ -1508,7 +1715,17 @@
   "be": "Сталовіцкая воласць",
   "en": "Stałovickaja volost",
   "uezd": "novohrudski",
-  "places": []
+  "places": [
+   "v:sakalovicy",
+   "v:krosyn",
+   "v:padstaryny",
+   "v:damasevicy",
+   "v:darahabyl"
+  ],
+  "provierit": [
+   "v:padstaryny",
+   "v:darahabyl"
+  ]
  },
  "cyrynskaja": {
   "ru": "Циринская волость",
@@ -1573,7 +1790,9 @@
   "be": "Кажан-Гарадоцкая воласць",
   "en": "Kažan-Haradockaja volost",
   "uezd": "pinski",
-  "places": []
+  "places": [
+   "v:drebsk"
+  ]
  },
  "kuchackavolskaja": {
   "ru": "Кухоцковольская волость",
@@ -1601,7 +1820,9 @@
   "be": "Лунінская воласць",
   "en": "Łuninskaja volost",
   "uezd": "pinski",
-  "places": []
+  "places": [
+   "v:vieluta"
+  ]
  },
  "lubiasouskaja": {
   "ru": "Любешовская волость",
@@ -1650,7 +1871,9 @@
   "be": "Святавольская воласць",
   "en": "Sviatavolskaja volost",
   "uezd": "pinski",
-  "places": []
+  "places": [
+   "v:hlinnaja"
+  ]
  },
  "stavockaja": {
   "ru": "Ставокская волость",
@@ -1839,14 +2062,18 @@
   "be": "Хойніцкая воласць",
   "en": "Chojnickaja volost",
   "uezd": "recycki",
-  "places": []
+  "places": [
+   "v:chojniki"
+  ]
  },
  "cholmieckaja": {
   "ru": "Холмечская волость",
   "be": "Холмецкая воласць",
   "en": "Chołmieckaja volost",
   "uezd": "recycki",
-  "places": []
+  "places": [
+   "v:siamionauka"
+  ]
  },
  "juravickaja": {
   "ru": "Юревичская волость",
@@ -1895,7 +2122,9 @@
   "be": "Грыцэвіцкая воласць",
   "en": "Hrycevickaja volost",
   "uezd": "slucki",
-  "places": []
+  "places": [
+   "v:mierviny"
+  ]
  },
  "hrozauskaja": {
   "ru": "Грозовская волость",
@@ -1909,7 +2138,9 @@
   "be": "Заастравецкая воласць",
   "en": "Zaastravieckaja volost",
   "uezd": "slucki",
-  "places": []
+  "places": [
+   "v:chaminka"
+  ]
  },
  "kijevickaja": {
   "ru": "Киевичская волость",
@@ -1951,7 +2182,9 @@
   "be": "Мядзведзіцкая воласць",
   "en": "Miadzviedzickaja volost",
   "uezd": "slucki",
-  "places": []
+  "places": [
+   "v:chaciaz"
+  ]
  },
  "pahosckaja-slucki": {
   "ru": "Погостская волость",
@@ -2014,7 +2247,9 @@
   "be": "Цімкавіцкая воласць",
   "en": "Cimkavickaja volost",
   "uezd": "slucki",
-  "places": []
+  "places": [
+   "v:komsicy"
+  ]
  },
  "careuskaja": {
   "ru": "Царевская волость",

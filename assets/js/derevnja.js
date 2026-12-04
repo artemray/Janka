@@ -113,6 +113,15 @@
   const house = '<svg class="vh" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11L12 4l8.5 7M6 9.5V20h12V9.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>';
   const parish = v.parish && places.find((p) => p.id === v.parish);
   const ve = vills.find((x) => x.id === v.id) || {};
+  /* главная подпись места — волость и уезд 1909 г. (решение автора 04.12.2026); деления из документов (гмина 1935 и т. п.) — при документе.
+     Место сайта — по составу волостей (uezd-map mw, правки державцев поверх); точка OSM — по data/spravochnik/volosti-1909-osm.json */
+  try {
+    const U = await loadUezd(); let w = U.mw['v:' + v.id], guess = false;
+    if (!w && osmOf) { const VO = await loadJSON('data/spravochnik/volosti-1909-osm.json'), n = +osmOf;
+      w = Object.keys(VO.s).find((k) => VO.s[k].includes(n)); if (!w) { w = Object.keys(VO.n).find((k) => VO.n[k].includes(n)); guess = !!w; } }
+    const W = w && U.w[w], UZ = W && U.u[W.uezd];
+    if (W) v.region = Object.fromEntries(['ru', 'be', 'en'].map((k) => [k, `${W[k]}${UZ ? ', ' + UZ[k] : ''} (1909${guess ? L3(', по соседним деревням', ', па суседніх вёсках', ', by neighbouring villages') : ''})`]));
+  } catch (e) {}
   const sub = [pick(v.kind), v.nameNow ? `${L3('ныне', 'цяпер', 'now')} ${pick(v.nameNow)}` : '', (v.oldNames || []).length ? `${v.oldNames.length > 1 ? L3('старые названия', 'старыя назвы', 'old names') : L3('старое название', 'старая назва', 'old name')}: ${v.oldNames.map(pick).join(', ')}` : '', v.region ? pick(v.region) : '', ve.owner ? `${t('owner').replace('%', ve.owner.year).toLowerCase()}: ${pick(ve.owner)}` : ''].filter(Boolean).join(' · ');
   const alsoAs = joined.length ? `<p class="v-also">${esc(L3('Объединено с: ', 'Аб’яднана з: ', 'Merged with: '))}${joined.map((j) => `<a href="derevnja.html?v=${encodeURIComponent(j.id)}&stay=1">${esc(pick(j.name))}</a>`).join(', ')}</p>` : '';
   $('hero').innerHTML = `<div><h1>${esc(pick(v.name))}</h1><p>${house}${esc(sub)}${parish ? ` · <a href="prihod.html?p=${encodeURIComponent(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</p>${alsoAs}</div>`;
