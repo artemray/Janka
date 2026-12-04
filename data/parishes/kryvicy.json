@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/kryvicy-panorama.webp",
  "description": {
-  "ru": "Униатская церковь, Кривичи, Минский уезд. Индекс выборочный: пока только браки 1819, 1820, 1822 и 1823 годов (42) — из сводного дела копий метрик браков униатских церквей Минского уезда. Крещения и погребения ещё не проиндексированы.",
-  "be": "Уніяцкая царква, Крывічы, Мінскі павет. Індэкс выбарачны: пакуль толькі шлюбы 1819, 1820, 1822 і 1823 гадоў (42) — са зводнай справы копій метрык шлюбаў уніяцкіх цэркваў Мінскага павета. Хрышчэнні і пахаванні яшчэ не праіндэксаваныя.",
-  "en": "Uniate church, Kryvičy, Minsk district. The index is selective: so far only the marriages of 1819, 1820, 1822 and 1823 (42), from a combined file of copies of marriage registers of the Uniate churches of Minsk district. Baptisms and burials are not indexed yet."
+  "ru": "Униатская церковь, Кривичи, Минский уезд. Индекс выборочный: метрические книги 1797 года (крещения 46, браки 9, погребения 6) и браки 1819, 1820, 1822 и 1823 годов (42) — из сводного дела копий метрик браков униатских церквей Минского уезда.",
+  "be": "Уніяцкая царква, Крывічы, Мінскі павет. Індэкс выбарачны: метрычныя кнігі 1797 года (хрышчэнні 46, шлюбы 9, пахаванні 6) і шлюбы 1819, 1820, 1822 і 1823 гадоў (42) — са зводнай справы копій метрык шлюбаў уніяцкіх цэркваў Мінскага павета.",
+  "en": "Uniate church, Kryvičy, Minsk district. The index is selective: the metric books of 1797 (46 baptisms, 9 marriages, 6 burials) and the marriages of 1819, 1820, 1822 and 1823 (42), the latter from a combined file of copies of marriage registers of the Uniate churches of Minsk district."
  },
  "records": {
   "kreshchenija": "data/parishes/kryvicy/kreshchenija.csv",
@@ -46,12 +46,18 @@
   }
  ],
  "chartNote": {
-  "ru": "только браки: 1819, 1820, 1822, 1823",
-  "be": "толькі шлюбы: 1819, 1820, 1822, 1823",
-  "en": "marriages only: 1819, 1820, 1822, 1823"
+  "ru": "1797 — крещения, браки, погребения; 1819, 1820, 1822, 1823 — только браки",
+  "be": "1797 — хрышчэнні, шлюбы, пахаванні; 1819, 1820, 1822, 1823 — толькі шлюбы",
+  "en": "1797: baptisms, marriages, burials; 1819, 1820, 1822, 1823: marriages only"
  },
  "finds": [],
  "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 358b",
+   "years": "1797",
+   "records": "крещения 46, браки 9, погребения 6",
+   "link": ""
+  },
   {
    "code": "НИАБ, ф. 136, оп. 13, д. 1363",
    "years": "1819",
@@ -81,5 +87,18 @@
  "sheet": "1iv7x_2OG9woUrsL_v2977tQTiN1UrM4BhMj9n58-OjQ",
  "conv": [
   "per-rakau-arhiu-1905"
+ ],
+ "senders": [
+  {
+   "name": "Анатоль Анисько",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1797",
+    "be": "метрычныя кнігі 1797",
+    "en": "metric books, 1797"
+   },
+   "uid": "6vP46rmwgZXZnmPARF6NnbkVKwu2"
+  }
  ]
 }
