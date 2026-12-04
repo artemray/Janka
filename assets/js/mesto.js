@@ -7,6 +7,9 @@ const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
   btn: L3('✎ Название и точка', '✎ Назва і пункт', '✎ Name and location'),
   title: L3('Название и точка на карте', 'Назва і пункт на мапе', 'Name and map location'),
+  beToo: (x) => L3(`Вы исправили только русское название. Белорусское «${x}» тоже исправить? Поправьте его выше — или нажмите кнопку ещё раз, чтобы оставить как есть.`,
+    `Вы выправілі толькі рускую назву. Беларускую «${x}» таксама выправіць? Папраўце яе вышэй — або націсніце кнопку яшчэ раз, каб пакінуць як ёсць.`,
+    `You changed only the Russian name. Fix the Belarusian “${x}” too? Edit it above — or press the button again to keep it as is.`),
   ru: L3('Название по-русски', 'Назва па-руску', 'Name in Russian'), be: L3('По-белорусски', 'Па-беларуску', 'In Belarusian'), en: L3('Латинкой — сама из белорусского', 'Лацінкай — сама з беларускага', 'Latin — made from Belarusian'),
   mg: L3('Это то же место, что… (если оно записано дважды — например, в списке костёла и в списке церкви)', 'Гэта тое ж месца, што… (калі яно запісана двойчы — напрыклад, у спісе касцёла і ў спісе царквы)', 'This is the same place as… (if it is recorded twice — e.g. in the Catholic and the Orthodox lists)'),
   mgPh: L3('начните вводить название', 'пачніце ўводзіць назву', 'start typing a name'),
@@ -90,6 +93,10 @@ window.JankaPlaceEdit = async function (target, hint) {
     ev.preventDefault();
     const pt = f.pt.value.trim() ? parsePt(f.pt.value) : null;
     if (f.pt.value.trim() && !pt) { msg.textContent = S.bad; return; }
+    /* исправлено только русское название — спросить про белорусское (решение автора 04.12.2026); второе нажатие — сохранить как есть */
+    if (!f.dataset.beAsked && f.ru.value.trim() !== old.ru && f.be.value.trim() === old.be && old.be) {
+      f.dataset.beAsked = '1'; msg.textContent = S.beToo(old.be); f.be.focus(); f.be.select(); return;
+    }
     const body = { action: 'place', token: await ctx.auth.currentUser.getIdToken(), target, old, name: { ru: f.ru.value.trim(), be: f.be.value.trim(), en: f.en.value.trim() } };
     if (f.mg) {
       const mv = f.mg.value.trim(), mid = mv ? (mv.split(' · ').pop() || '').trim() : '';
