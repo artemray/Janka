@@ -18,6 +18,7 @@
     <span><span class="rv lost">1858</span>${esc(t('vLost'))}</span>` : `
     ${MINE}${REV}${lf('east', `${riteBadge('east', 18)}${esc(t('eastern'))}`)}
     ${lf('latin', `${riteBadge('latin', 18)}${esc(t('latin'))}`)}
+    ${places.some((p) => p.rite === 'jewish') ? lf('jewish', `${riteBadge('jewish', 18)}${esc(t('jewish'))}`) : ''}
     ${places.some((p) => p.selective) ? lf('sel', `<span class="badge" style="background:${SEL_RING}"></span>${esc(t('selective').toLowerCase())}`) : ''}
     ${places.some((p) => !p.coverage) ? lf('lost', `<span class="badge" style="background:var(--grey)"></span>${esc(t('lost'))}`) : `<span><span class="badge" style="background:var(--grey)"></span>${esc(t('lost'))}</span>`}`;
     document.getElementById('legend').classList.toggle('filtering', !!kind && (mode === 'c' || kind === 'mine' || kind === 'rev'));
@@ -67,7 +68,7 @@
   const Y0 = Math.min(...allY), Y1 = Math.max(...allY);
   let ya = Y0, yb = Y1;
   let kind = '';
-  const KIND = { east: (p) => p.rite !== 'latin', latin: (p) => p.rite === 'latin', sel: (p) => !!p.selective, lost: (p) => !p.coverage };
+  const KIND = { east: (p) => p.rite !== 'latin' && p.rite !== 'jewish', latin: (p) => p.rite === 'latin', jewish: (p) => p.rite === 'jewish', sel: (p) => !!p.selective, lost: (p) => !p.coverage };
   const inKind = (p) => !kind || (kind === 'mine' ? isMine(p) : kind === 'rev' ? hasQ(p) : !!p.revisions || KIND[kind](p));
   /* «мои владения» (решение автора 29.11): у дедича и старосты на карте только его храмы и места (староста — весь уезд).
      Владения — из ответа сервера «me» (koshyk.js, событие janka-me); у великого князя — только назначенные ему, если есть */
@@ -163,8 +164,8 @@
     const n = p.stats ? Object.values(p.stats).reduce((a, b) => a + b, 0) : 0;
     return `<button type="button" class="mk" data-pr="${sel ? 1e9 : n}" style="transform:translate(-50%, -${size / 2 + pad}px)" aria-label="${esc(pick(p.name))}" title="${esc(pick(p.name))}">
       <span class="ring" style="width:${size}px;height:${size}px;padding:${pad}px;background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC ${pct}% 100%)`}">
-        ${p.icon ? `<img src="${esc(p.icon)}" alt=""${grey ? ' style="filter:grayscale(1)"' : ''}>` : `<span class="noimg"><svg width="${Math.round(size * 0.42)}" height="${Math.round(size * 0.42)}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg></span>`}
-        ${badge ? `<span class="rite" style="${size < 45 ? 'width:15px;height:15px;right:-4px;bottom:-4px;' : ''}background:${grey ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><svg width="${size < 45 ? 8 : 11}" height="${size < 45 ? 8 : 11}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="#FFFDF8" stroke-width="3" stroke-linecap="square"/></svg></span>` : ''}
+        ${p.icon ? `<img src="${esc(p.icon)}" alt=""${grey ? ' style="filter:grayscale(1)"' : ''}>` : `<span class="noimg"><svg width="${Math.round(size * 0.42)}" height="${Math.round(size * 0.42)}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="${riteSw(p.rite, 2.4)}" stroke-linecap="square"/></svg></span>`}
+        ${badge ? `<span class="rite" style="${size < 45 ? 'width:15px;height:15px;right:-4px;bottom:-4px;' : ''}background:${grey ? 'var(--grey)' : riteColor(p.rite)}"><svg width="${size < 45 ? 8 : 11}" height="${size < 45 ? 8 : 11}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="#FFFDF8" stroke-width="${riteSw(p.rite, 3)}" stroke-linecap="square"/></svg></span>` : ''}
       ${hasQ(p) ? `<span class="mk-q" title="${esc(L3('Есть правки на разбор', 'Ёсць праўкі на разбор', 'Corrections to review'))}">!</span>` : ''}</span>
       ${label ? `<span class="lbl">${esc(pick(p.name))}</span>` : ''}</button>`;
   }
@@ -298,10 +299,10 @@
     const status = p.docStats && !p.stats ? pick(p.docStats.label) : p.revStats && !p.stats ? t('revOnly') : p.lists && !p.stats ? t('listsOnly') : p.selective ? t('selective') : p.coverage ? t('indexed') : t('notPreserved');
     const finds = (data.finds || []);
     const f = finds.length ? finds[factIndex % finds.length] : null;
-    const stats = `<dl class="stats">${(p.stats && p.stats.o ? ['b', 'm', 'd', 'o'].filter((k) => p.stats[k]) : ['b', 'm', 'd']).map((k) => `<div><dt>${esc(t(k))}</dt><dd${p.stats ? '' : ' class="nil"'}>${p.stats && p.stats[k] != null ? p.stats[k].toLocaleString('ru-RU') : '—'}</dd></div>`).join('')}</dl>`;
+    const stats = `<dl class="stats">${(p.stats && p.stats.o ? ['b', 'm', 'd', 'o'].filter((k) => p.stats[k]) : ['b', 'm', 'd']).map((k) => `<div><dt>${esc(t(riteKey(p, k)))}</dt><dd${p.stats ? '' : ' class="nil"'}>${p.stats && p.stats[k] != null ? p.stats[k].toLocaleString('ru-RU') : '—'}</dd></div>`).join('')}</dl>`;
     card.classList.toggle('has-icon', !!p.icon);
     card.innerHTML = `${p.icon ? `<span class="cicon" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"><img src="${esc(p.icon)}" alt=""${!p.coverage ? ' style="filter:grayscale(1)"' : ''}></span>` : ''}
-      <div><h2 class="ttl"><svg class="ti" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" style="color:${!p.coverage ? 'var(--grey)' : p.rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>${esc(pick(p.name))}</h2><span class="church">${esc(churchLine(pick(p.church)))}</span></div>
+      <div><h2 class="ttl"><svg class="ti" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" style="color:${!p.coverage ? 'var(--grey)' : riteColor(p.rite)}"><path d="${RITE_SVG[p.rite] || RITE_SVG.east}" fill="none" stroke="currentColor" stroke-width="${riteSw(p.rite, 2.6)}" stroke-linecap="square"/></svg>${esc(pick(p.name))}</h2><span class="church">${esc(churchLine(pick(p.church)))}</span></div>
       <div class="st-box"><span class="status">${status && !p.icon ? `<span class="dot" style="background:${p.selective ? SEL_RING : `conic-gradient(var(--gold) 0 ${pct}%, #CFC4AC 0)`}"></span>` : ''}<span class="st">${[status && esc(status), p.years && `<span class="yrs-c">${esc(p.years)}</span>`].filter(Boolean).join(' · ')}</span></span>${p.page ? qLink(p, `prihod.html?p=${encodeURIComponent(p.id)}`) : ''}</div>
       ${stats}
       ${f ? quoteHTML(f, finds.length) : ''}
@@ -499,7 +500,7 @@
     const S = { inRec: L3('Искать «%» в записях', 'Шукаць «%» у запісах', 'Search records for “%”'), inRecSub: L3('фамилии, имена, деревни в метриках, ревизиях и списках', 'прозвішчы, імёны, вёскі ў метрыках, рэвізіях і спісах', 'surnames, names and villages in registers, revisions and lists'),
       church: L3('храм', 'храм', 'church'), noPt: L3('без точки — страница места', 'без пункта — старонка месца', 'no location — place page') };
     const ICON = { c: MODE_ICON.c, v: MODE_ICON.v };
-    const icon = (x) => (x.k === 'c' ? `<svg class="mi" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[x.o.rite === 'latin' ? 'latin' : 'east']}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg>` : ICON.v);
+    const icon = (x) => (x.k === 'c' ? `<svg class="mi" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[RITE_SVG[x.o.rite] ? x.o.rite : 'east']}" fill="none" stroke="currentColor" stroke-width="${riteSw(x.o.rite, 2.4)}" stroke-linecap="square"/></svg>` : ICON.v);
     let items = [], act = -1, list = [], qw1 = [];
     const idx = () => {
       if (list.length) return list;

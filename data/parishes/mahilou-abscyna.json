@@ -1,0 +1,65 @@
+{
+ "id": "mahilou-abscyna",
+ "name": {
+  "ru": "Могилёв",
+  "be": "Магілёў",
+  "en": "Mahiloŭ"
+ },
+ "church": {
+  "ru": "Еврейская община Могилёва · Могилёвский уезд",
+  "be": "Яўрэйская абшчына Магілёва · Магілёўскі павет",
+  "en": "Jewish community of Mahiloŭ · Mahiloŭ district"
+ },
+ "rite": "jewish",
+ "description": {
+  "ru": "Метрическая книга о родившихся еврейской общины Могилёва за 1837 год (дело охватывает 1837–1838 годы; НИАБ, ф. 3362, оп. 1, д. 1). Записи на русском языке, параллельно на иврите; указаны дата рождения, имя ребёнка и имена родителей. Индекс выборочный: 151 запись, место — Могилёв. Данные взяты из индекса FamilySearch и со снимками пока не сверены; в части записей пол и имена в индексе FamilySearch искажены. В каталоге FamilySearch дело ошибочно отнесено к коллекции «Беларусь, Минск Метрические Книги, 1700–1965».",
+  "be": "Метрычная кніга аб народжаных яўрэйскай абшчыны Магілёва за 1837 год (справа ахоплівае 1837–1838 гады; НГАБ, ф. 3362, воп. 1, спр. 1). Запісы на рускай мове, паралельна на іўрыце; пазначаны дата нараджэння, імя дзіцяці і імёны бацькоў. Індэкс выбарачны: 151 запіс, месца — Магілёў. Даныя ўзятыя з індэкса FamilySearch і са здымкамі пакуль не звераныя; у частцы запісаў пол і імёны ў індэксе FamilySearch скажоныя. У каталогу FamilySearch справа памылкова аднесена да калекцыі «Беларусь, Мінск, метрычныя кнігі, 1700–1965».",
+  "en": "Birth register of the Jewish community of Mahiloŭ for 1837 (the file covers 1837–1838; NIAB, f. 3362, inv. 1, file 1). Entries are in Russian with a parallel Hebrew text and give the date of birth, the child's name and the parents' names. Selective index: 151 entries, place — Mahiloŭ. The data come from the FamilySearch index and have not yet been checked against the images; in some entries the FamilySearch index has the sex and names wrong. The FamilySearch catalogue wrongly places the file in the collection “Belarus, Minsk Church Books, 1700–1965”."
+ },
+ "chartNote": {
+  "ru": "снимки: FamilySearch, DGS 007766479, кадры 6–25 из 108; номера листов не установлены",
+  "be": "здымкі: FamilySearch, DGS 007766479, кадры 6–25 са 108; нумары аркушаў не ўстаноўлены",
+  "en": "images: FamilySearch, DGS 007766479, frames 6–25 of 108; folio numbers not established"
+ },
+ "records": {
+  "kreshchenija": "data/parishes/mahilou-abscyna/kreshchenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/mahilou-abscyna-1837-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/mahilou-abscyna-1837.xlsx"
+  },
+  {
+   "label": "CSV: рождения",
+   "href": "data/parishes/mahilou-abscyna/kreshchenija.csv"
+  }
+ ],
+ "finds": [],
+ "alt": "Могилёв Магілёў Mahiloŭ Mohylew Mogilev еврейская община яўрэйская абшчына кагал kahal Jewish",
+ "sources": [
+  {
+   "code": "НИАБ, ф. 3362, оп. 1, д. 1 (1837–1838)",
+   "years": "1837",
+   "records": "рождения 151, кадры 6–25 (007766479_00006–00025), номера листов не установлены",
+   "link": "https://www.familysearch.org/search/film/007766479"
+  }
+ ],
+ "senders": [
+  {
+   "name": "Вероника Манеева",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "метрическая книга (рождения) 1837",
+    "be": "метрычная кніга (нараджэнні) 1837",
+    "en": "birth register, 1837"
+   },
+   "uid": "kxbLfp1JcbZqjsOBCkVIhJ82JQu1"
+  }
+ ]
+}

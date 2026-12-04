@@ -9,7 +9,7 @@ const I18N = {
     vShare: 'доля проиндексированных ревизий', vIdx: 'проиндексирована', vEx: 'сохранилась, ещё не проиндексирована', vLost: 'не сохранилась',
     revTitle: 'Ревизии, инвентари и переписи', revOf: 'проиндексировано % из #', hh: 'дворов', men: 'мужчин', women: 'женщин', byRev: 'по ревизии %', byInv: 'по инвентарю %', byList: 'по списку %', recsW: 'записей',
     owner: 'Владелец в %', parishWord: 'приход', openVillage: 'Место и документы →', pageSoon: 'Страница места готовится', vSoon: 'Здесь появятся деревни с ревизскими сказками и переписями: какие ревизии сохранились, сколько дворов и людей, кому принадлежала деревня. Первые таблицы готовятся.', demo: 'пример: данные условные',
-    eastern: 'униатские и православные', latin: 'католические', share: 'доля проиндексированных записей', lost: 'записи не сохранились',
+    eastern: 'униатские и православные', latin: 'католические', jewish: 'еврейские общины', bJ: 'рождения', share: 'доля проиндексированных записей', lost: 'записи не сохранились',
     indexed: 'Проиндексировано', partly: 'Проиндексировано ≈', notPreserved: 'Записи не сохранились', selective: 'Выборочный индекс', listsOnly: 'Список прихожан', listsTitle: 'Списки прихожан', listW: 'прихожане', people: 'прихожан', placesN: 'населённых пунктов', allPlaces: 'Все места', byPlace: 'По населённым пунктам', noMetrics: 'Метрические книги этого прихода пока не проиндексированы — ниже список прихожан.', noMetricsRev: 'Метрические книги этого прихода пока не проиндексированы. Ниже — деревни прихода по ревизским сказкам: у каждой своя страница с жителями.', revOnly: 'Ревизии прихода', placeCol: 'Место', hhCol: 'Двор', avgAge: 'средний возраст', kids: 'детей до 15 лет', boys15: 'мальчиков до 15 лет', girls15: 'девочек до 15 лет', estates: 'Сословия',
     b: 'крещения', m: 'браки', d: 'погребения', o: 'брачные обыски', fromBooks: 'Из книг', another: 'ещё ↻', anotherT: 'другая запись', openParish: 'Приход и записи →',
     eras: ['План межевания', 'Карта Шуберта', 'Российские карты', 'Польские WIG', 'РККА 1:50 000', 'Сейчас'],
@@ -34,7 +34,7 @@ const I18N = {
     vShare: 'доля праіндэксаваных рэвізій', vIdx: 'праіндэксавана', vEx: 'захавалася, яшчэ не праіндэксавана', vLost: 'не захавалася',
     revTitle: 'Рэвізіі, інвентары і перапісы', revOf: 'праіндэксавана % з #', hh: 'двароў', men: 'мужчын', women: 'жанчын', byRev: 'па рэвізіі %', byInv: 'па інвентары %', byList: 'паводле спіса %', recsW: 'запісаў',
     owner: 'Уладальнік у %', parishWord: 'парафія', openVillage: 'Месца і дакументы →', pageSoon: 'Старонка месца рыхтуецца', vSoon: 'Тут з’явяцца вёскі з рэвізскімі казкамі і перапісамі: якія рэвізіі захаваліся, колькі двароў і людзей, каму належала вёска. Першыя табліцы рыхтуюцца.', demo: 'прыклад: даныя ўмоўныя',
-    eastern: 'уніяцкія і праваслаўныя', latin: 'каталіцкія', share: 'доля праіндэксаваных запісаў', lost: 'запісы не захаваліся',
+    eastern: 'уніяцкія і праваслаўныя', latin: 'каталіцкія', jewish: 'яўрэйскія абшчыны', bJ: 'нараджэнні', share: 'доля праіндэксаваных запісаў', lost: 'запісы не захаваліся',
     indexed: 'Праіндэксавана', partly: 'Праіндэксавана ≈', notPreserved: 'Запісы не захаваліся', selective: 'Выбарачны індэкс', listsOnly: 'Спіс парафіян', listsTitle: 'Спісы парафіян', listW: 'парафіяне', people: 'парафіян', placesN: 'населеных пунктаў', allPlaces: 'Усе месцы', byPlace: 'Па населеных пунктах', noMetrics: 'Метрычныя кнігі гэтай парафіі яшчэ не праіндэксаваныя — ніжэй спіс парафіян.', noMetricsRev: 'Метрычныя кнігі гэтай парафіі яшчэ не праіндэксаваныя. Ніжэй — вёскі парафіі паводле рэвізскіх казак: у кожнай свая старонка з жыхарамі.', revOnly: 'Рэвізіі парафіі', placeCol: 'Месца', hhCol: 'Двор', avgAge: 'сярэдні ўзрост', kids: 'дзяцей да 15 гадоў', boys15: 'хлопчыкаў да 15 гадоў', girls15: 'дзяўчынак да 15 гадоў', estates: 'Саслоўі',
     b: 'хросты', m: 'шлюбы', d: 'пахаванні', o: 'шлюбныя вобыскі', fromBooks: 'З кніг', another: 'яшчэ ↻', anotherT: 'іншы запіс', openParish: 'Парафія і запісы →',
     eras: ['План межавання', 'Мапа Шуберта', 'Расійскія мапы', 'Польскія WIG', 'РСЧА 1:50 000', 'Цяпер'],
@@ -59,7 +59,7 @@ const I18N = {
     vShare: 'share of revisions indexed', vIdx: 'indexed', vEx: 'survives, not yet indexed', vLost: 'not preserved',
     revTitle: 'Revisions, inventories and censuses', revOf: '% of # indexed', hh: 'households', men: 'men', women: 'women', byRev: 'revision of %', byInv: 'inventory of %', byList: 'list of %', recsW: 'entries',
     owner: 'Owner in %', parishWord: 'parish', openVillage: 'Place and records →', pageSoon: 'Page in preparation', vSoon: 'Villages with revision lists and censuses will appear here: which revisions survive, how many households and people, who owned the village. The first tables are being prepared.', demo: 'example: placeholder data',
-    eastern: 'Uniate and Orthodox', latin: 'Catholic', share: 'share of records indexed', lost: 'records not preserved',
+    eastern: 'Uniate and Orthodox', latin: 'Catholic', jewish: 'Jewish communities', bJ: 'births', share: 'share of records indexed', lost: 'records not preserved',
     indexed: 'Indexed', partly: 'Indexed ≈', notPreserved: 'Records not preserved', selective: 'Selective index', listsOnly: 'List of parishioners', listsTitle: 'Lists of parishioners', listW: 'parishioners', people: 'parishioners', placesN: 'places', allPlaces: 'All places', byPlace: 'By place', noMetrics: 'The registers of this parish are not indexed yet — the list of parishioners is below.', noMetricsRev: 'The registers of this parish are not indexed yet. Below are the villages of the parish from the revision lists, each with its own page of residents.', revOnly: 'Parish revisions', placeCol: 'Place', hhCol: 'Household', avgAge: 'average age', kids: 'children under 15', boys15: 'boys under 15', girls15: 'girls under 15', estates: 'Estates',
     b: 'baptisms', m: 'marriages', d: 'burials', o: 'marriage inquiries', fromBooks: 'From the registers', another: 'next ↻', anotherT: 'another record', openParish: 'Parish and records →',
     eras: ['Land survey plan', 'Schubert map', 'Russian Empire maps', 'Polish WIG', 'Red Army 1:50,000', 'Today'],
@@ -464,7 +464,7 @@ const TYPE_KEY = { kreshchenija: 'b', braki: 'm', pogrebenija: 'd', obyski: 'o' 
 const ptypes = (data) => TYPES.filter((tp) => data.records && data.records[tp]);
 function shape(type, r) {
   const dt = r['Дата'] || r['Год'];
-  if (type === 'kreshchenija') return { date: dt, year: r['Год'], a: [r['Имя ребёнка'], r['Имя при миропомазании'] && !/^—/.test(r['Имя при миропомазании'].trim()) ? 'мир. ' + r['Имя при миропомазании'] : ''].filter(Boolean).join(', '), b: [[r['Отец'], r['Мать']].filter((x) => x && x !== '—').join(' и '), r['Фамилия (как в книге)']].filter(Boolean).join(' · '), c: r['Деревня / откуда кумовья'], e: [r['Восприемник'], r['Восприемница']].filter((x) => x && x !== '—').join(', '), s: r['Лист'] };
+  if (type === 'kreshchenija') return { date: dt, year: r['Год'], a: [r['Имя ребёнка'], r['Имя при миропомазании'] && !/^—/.test(r['Имя при миропомазании'].trim()) ? 'мир. ' + r['Имя при миропомазании'] : ''].filter(Boolean).join(', '), b: [[r['Отец'], r['Мать']].filter((x) => x && x !== '—').join(' и '), r['Фамилия (как в книге)']].filter(Boolean).join(' · '), c: r['Деревня / откуда кумовья'] || r['Место'] || '', e: [r['Восприемник'], r['Восприемница']].filter((x) => x && x !== '—').join(', '), s: r['Лист'] || (r['Кадр'] ? (LANG === 'en' ? 'image ' : 'кадр ') + r['Кадр'] : '') };
   if (type === 'braki') return { date: dt, year: r['Год'], a: r['Жених'] + (r['Жених: М/В'] === 'В' ? ', вдовец' : ''), b: r['Невеста'] + (r['Невеста: Д/В'] === 'В' ? ', вдова' : ''), c: [r['Жених откуда'], r['Невеста откуда']].filter((x, i, arr) => x && x !== '—' && arr.indexOf(x) === i).join(' / '), e: r['Свидетели'], s: r['Лист'] };
   if (type === 'obyski') {
     const age = (v) => (v ? `, ${v}${/^\d+$/.test(v) ? (LANG === 'en' ? '' : ' л.') : ''}` : '');
@@ -476,6 +476,7 @@ function shapeRow(type, r) { const s = shape(type, r); s.id = r.ID || ''; s.ok =
 }
 const COLS = {
   kreshchenija: { ru: ['Дата', 'Ребёнок', 'Родители и фамилия', 'Деревня', 'Восприемники', 'Источник'], be: ['Дата', 'Дзіця', 'Бацькі і прозвішча', 'Вёска', 'Хросныя', 'Крыніца'], en: ['Date', 'Child', 'Parents, surname', 'Village', 'Godparents', 'Source'] },
+  rozhdenija: { ru: ['Дата', 'Ребёнок', 'Родители и фамилия', 'Место', '', 'Источник'], be: ['Дата', 'Дзіця', 'Бацькі і прозвішча', 'Месца', '', 'Крыніца'], en: ['Date', 'Child', 'Parents, surname', 'Place', '', 'Source'] },   /* рождения еврейской общины (04.12.2026) */
   braki: { ru: ['Дата', 'Жених', 'Невеста', 'Откуда', 'Свидетели', 'Источник'], be: ['Дата', 'Жаніх', 'Нявеста', 'Адкуль', 'Сведкі', 'Крыніца'], en: ['Date', 'Groom', 'Bride', 'From', 'Witnesses', 'Source'] },
   pogrebenija: { ru: ['Дата', 'Умерший', 'Возраст', 'Деревня', '', 'Источник'], be: ['Дата', 'Памерлы', 'Узрост', 'Вёска', '', 'Крыніца'], en: ['Date', 'Deceased', 'Age', 'Village', '', 'Source'] },
   obyski: { ru: ['Дата', 'Жених', 'Невеста', 'Откуда (жених / невеста)', 'Поручители', 'Источник'], be: ['Дата', 'Жаніх', 'Нявеста', 'Адкуль (жаніх / нявеста)', 'Паручыцелі', 'Крыніца'], en: ['Date', 'Groom', 'Bride', 'From (groom / bride)', 'Sureties', 'Source'] }
@@ -490,8 +491,13 @@ function churchLine(s) {
     .replace(/\s+\(/g, ' (');
 }
 function fmtDate(d) { const m = /^(\d{4})-(\d{2})-(\d{2}|…|\?\?)/.exec(d || ''); return m ? `${m[3]}.${m[2]}.${m[1]}` : (d || ''); }
-const RITE_SVG = { east: 'M12 2.5V21.5 M8.6 6.5H15.4 M6 11.5H18', latin: 'M12 3V21 M7 8.5H17' };
-const riteBadge = (rite, size) => `<span class="badge" style="width:${size}px;height:${size}px;background:${rite === 'latin' ? 'var(--blue)' : 'var(--red)'}"><svg width="${Math.round(size * 0.6)}" height="${Math.round(size * 0.6)}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[rite] || RITE_SVG.east}" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="square"/></svg></span>`;
+/* обряд храма: east — униатские и православные, latin — католические, jewish — еврейские общины (менора, 04.12.2026) */
+const RITE_SVG = { east: 'M12 2.5V21.5 M8.6 6.5H15.4 M6 11.5H18', latin: 'M12 3V21 M7 8.5H17',
+  jewish: 'M12 3.5V20 M3 3.5V8a9 6.5 0 0 0 18 0V3.5 M6.5 3.5V8a5.5 4 0 0 0 11 0V3.5 M9.5 3.5V8a2.5 2 0 0 0 5 0V3.5 M7.5 20.5H16.5' };
+const riteColor = (rite) => (rite === 'latin' ? 'var(--blue)' : rite === 'jewish' ? 'var(--teal)' : 'var(--red)');
+const riteSw = (rite, w) => (rite === 'jewish' ? +(w * 0.78).toFixed(1) : w);   /* у меноры линии тоньше — иначе ветви сливаются */
+const riteKey = (p, k) => (k === 'b' && p && p.rite === 'jewish' ? 'bJ' : k);   /* у общины «рождения», а не «крещения» */
+const riteBadge = (rite, size) => `<span class="badge" style="width:${size}px;height:${size}px;background:${riteColor(rite)}"><svg width="${Math.round(size * 0.6)}" height="${Math.round(size * 0.6)}" viewBox="0 0 24 24" aria-hidden="true"><path d="${RITE_SVG[rite] || RITE_SVG.east}" fill="none" stroke="#FFFDF8" stroke-width="${riteSw(rite, 2.8)}" stroke-linecap="square"/></svg></span>`;
 
 /* «Предложить правку»: кнопка ✎ в последней ячейке строки записи (pravki.js открывает форму).
    Запись не меняется: предложение уходит на проверку составителю, он сам вносит правку в таблицу. */

@@ -35,6 +35,7 @@ const POISK_VER = ((document.currentScript && document.currentScript.src) || '')
     return { tp: 'inv', href: `derevnja.html?v=${encodeURIComponent(vv.id)}`, pname: pick(vv.name), date: d.year, ok: isChecked(r), a: r['Как написано'], b: [nm, r['Отношение к главе'], r['Возраст'] && r['Возраст'] + ' л.'].filter(Boolean).join(', '), c: '', s: r['Лист'] ? 'л. ' + r['Лист'] : '',
       words: words([r['Как написано'], nm, r['Фамилия двора (рус.)']].join(' ')), lw: words(r['Населённый пункт'] || '').concat(vw) }; }); };
   const [places, vills] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json').catch(() => [])]);
+  const JEW = new Set(places.filter((p) => p.rite === 'jewish').map((p) => p.id));   /* у еврейских общин — «рождения» (04.12.2026) */
   /* пришли с главной с названием прихода или деревни — переносим его в поле места */
   if ($('q').value.trim() && !$('pl').value.trim()) {
     const qw = words($('q').value);
@@ -191,7 +192,7 @@ const POISK_VER = ((document.currentScript && document.currentScript.src) || '')
   };
   let page = 0, per = 50; try { per = +localStorage.getItem('janka-per') || 50; } catch (e) {}
   if (![25, 50, 100, 200].includes(per)) per = 50;
-  const TYPEW = (r) => (r.tp === 'conv' ? (LANG === 'en' ? 'conversion' : LANG === 'be' ? 'пераход' : 'переход') : r.tp === 'list' ? t('listW') : r.tp === 'rev' ? (LANG === 'en' ? 'revision' : LANG === 'be' ? 'рэвізія' : 'ревизия') : r.tp === 'inv' ? (LANG === 'en' ? 'inventory' : LANG === 'be' ? 'інвентар' : 'инвентарь') : t(TYPE_KEY[r.tp]));
+  const TYPEW = (r) => (r.tp === 'conv' ? (LANG === 'en' ? 'conversion' : LANG === 'be' ? 'пераход' : 'переход') : r.tp === 'list' ? t('listW') : r.tp === 'rev' ? (LANG === 'en' ? 'revision' : LANG === 'be' ? 'рэвізія' : 'ревизия') : r.tp === 'inv' ? (LANG === 'en' ? 'inventory' : LANG === 'be' ? 'інвентар' : 'инвентарь') : t(r.tp === 'kreshchenija' && JEW.has(r.pid) ? 'bJ' : TYPE_KEY[r.tp]));
   /* подсветка совпавших слов (решение автора 01.12.2026): только начертание, без цветных плашек */
   let HQ = [];
   const hitWord = (tok) => { const n = norm(tok).replace(/[^a-z0-9]+/g, ''); return n.length > 1 && HQ.some((q) => n === q || n.startsWith(q) || n.includes(q) || (q.length > 3 && lev(n, q) <= (q.length > 6 ? 2 : 1))); };

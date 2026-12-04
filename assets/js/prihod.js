@@ -417,7 +417,7 @@
   const y0 = Math.min(...allYears), y1 = Math.max(...allYears);
   METR_YRS = y0 === y1 ? String(y0) : `${y0}–${y1}`;
   const COLORS = { kreshchenija: '#2C6E7C', braki: '#C9A45C', pogrebenija: '#8C7F6E', obyski: '#7C6A8E' };
-  const PL = { kreshchenija: ['крещение', 'крещения', 'крещений'], braki: ['брак', 'брака', 'браков'], pogrebenija: ['погребение', 'погребения', 'погребений'], obyski: ['обыск', 'обыска', 'обысков'] };
+  const PL = { kreshchenija: data.rite === 'jewish' ? ['рождение', 'рождения', 'рождений'] : ['крещение', 'крещения', 'крещений'], braki: ['брак', 'брака', 'браков'], pogrebenija: ['погребение', 'погребения', 'погребений'], obyski: ['обыск', 'обыска', 'обысков'] };
   const plural = (n, f) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? f[0] : a >= 2 && a <= 4 && (b < 12 || b > 14) ? f[1] : f[2]; };
   $('chart-sec').hidden = false;
   $('chart-title').textContent = t('byYear');
@@ -427,13 +427,13 @@
     const counts = Array(y1 - y0 + 1).fill(0);
     recs[tp].forEach((r) => { const y = parseInt(r.year, 10); if (y >= y0) counts[y - y0]++; });
     const max = Math.max(1, ...counts);
-    return `<div class="series"><span class="lab"><span>${esc(t(TYPE_KEY[tp]))}</span><b>${recs[tp].length.toLocaleString('ru-RU')}</b></span>
+    return `<div class="series"><span class="lab"><span>${esc(t(riteKey(data, TYPE_KEY[tp])))}</span><b>${recs[tp].length.toLocaleString('ru-RU')}</b></span>
       <div class="bars" data-tp="${tp}">${counts.map((v, i) => `<span data-y="${y0 + i}" data-v="${v}"><i style="height:${v ? Math.max(4, Math.round(v / max * 100)) : 0}%;background:${COLORS[tp]}"></i></span>`).join('')}</div></div>`;
   }).join('');
   $('series').addEventListener('mouseover', (e) => {
     const s = e.target.closest('.bars span'); if (!s) return;
     const tp = s.parentElement.dataset.tp, v = +s.dataset.v;
-    const word = LANG === 'ru' ? plural(v, PL[tp]) : t(TYPE_KEY[tp]);
+    const word = LANG === 'ru' ? plural(v, PL[tp]) : t(riteKey(data, TYPE_KEY[tp]));
     $('readout').textContent = `${s.dataset.y}${LANG === 'en' ? '' : ' ' + t('year')}: ${v} ${word}`;
     $('readout').classList.add('on');
   });
@@ -447,7 +447,7 @@
   $('rq').placeholder = t('searchPh'); $('rq-label').textContent = t('searchPh');
   let tab = PT.find((tp) => recs[tp].length) || PT[0]; let per = 50; let page = 0;   /* первая вкладка, где есть записи (у Белоруча — только браки) */
   try { per = +(localStorage.getItem('janka-per') || 50); } catch (e) {}
-  $('tabs').innerHTML = PT.map((tp) => `<button type="button" role="tab" data-tp="${tp}" aria-selected="${tp === tab}">${esc(t(TYPE_KEY[tp]))}</button>`).join('');
+  $('tabs').innerHTML = PT.map((tp) => `<button type="button" role="tab" data-tp="${tp}" aria-selected="${tp === tab}">${esc(t(riteKey(data, TYPE_KEY[tp])))}</button>`).join('');
   $('tabs').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
     tab = b.dataset.tp; page = 0;
@@ -481,7 +481,7 @@
     const inYears = (r) => { if (!a && !b) return true; const y = parseInt(r.year, 10); return y && (!a || y >= a) && (!b || y <= b); };
     const all = recs[tab].filter((r) => inYears(r) && (!match || match(r.words)));
     const cap = q && isGuest() && all.length > GUEST_N, list = cap ? all.slice(0, GUEST_N) : all;
-    const cols = (COLS[tab][LANG] || COLS[tab].ru).slice();
+    const CT = COLS[tab === 'kreshchenija' && data.rite === 'jewish' ? 'rozhdenija' : tab]; const cols = (CT[LANG] || CT.ru).slice();
     /* причина смерти — колонка есть только в некоторых книгах (Любоничи) */
     if (tab === 'pogrebenija' && recs[tab].some((r) => r.e)) cols[4] = { ru: 'Причина смерти', be: 'Прычына смерці', en: 'Cause of death' }[LANG] || 'Причина смерти';
     $('thead').innerHTML = `<tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;

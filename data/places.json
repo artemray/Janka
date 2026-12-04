@@ -2912,5 +2912,32 @@
   "page": true,
   "alt": "Малорита Маларыта Malaryta Małoryta Малоритская церковь Брестский",
   "selective": true
+ },
+ {
+  "id": "mahilou-abscyna",
+  "name": {
+   "ru": "Могилёв",
+   "be": "Магілёў",
+   "en": "Mahiloŭ"
+  },
+  "church": {
+   "ru": "Еврейская община Могилёва · Могилёвский уезд",
+   "be": "Яўрэйская абшчына Магілёва · Магілёўскі павет",
+   "en": "Jewish community of Mahiloŭ · Mahiloŭ district"
+  },
+  "rite": "jewish",
+  "lat": 53.8945,
+  "lng": 30.3307,
+  "coverage": 1,
+  "years": "1837",
+  "stats": {
+   "b": 151,
+   "m": 0,
+   "d": 0
+  },
+  "icon": null,
+  "page": true,
+  "alt": "Могилёв Магілёў Mahiloŭ Mohylew Mogilev еврейская община яўрэйская абшчына кагал kahal Jewish",
+  "selective": true
  }
 ]
