@@ -137,7 +137,11 @@ json.dump(index, open(P('data/dokumenty.json'), 'w', encoding='utf-8'), ensure_a
 # пересчитывается при каждом выпуске (zagruzka.py vypusk → added.py → dokumenty.py)
 _pl = json.load(open(P('data/places.json'), encoding='utf-8'))
 _met = sum(sum((p.get('stats') or {}).values()) for p in _pl)
-_pri = sum(l.get('people') or 0 for p in _pl for l in ([p['listStats']] if isinstance(p.get('listStats'), dict) else (p.get('listStats') or [])))
+# списки прихожан — по строкам всех CSV списков храмов (04.12.2026: listStats хранит только последний список и есть не у всех храмов — счётчик недосчитывал ~7,7 тыс.)
+def _nrows(fp):
+    try: return sum(1 for _ in csv.DictReader(open(P(fp), encoding='utf-8')))
+    except Exception: return 0
+_pri = sum(_nrows(L['csv']) for f in glob.glob(P('data/parishes/*.json')) for L in (json.load(open(f, encoding='utf-8')).get('lists') or []) if L.get('csv'))
 _doc = sum(x['n'] for x in index)
 json.dump({'total': _met + _pri + _doc, 'metriki': _met, 'prihozhane': _pri, 'dokumenty': _doc}, open(P('data/schetchik.json'), 'w', encoding='utf-8'))
 print('счётчик записей:', _met + _pri + _doc)

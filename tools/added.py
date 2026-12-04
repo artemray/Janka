@@ -32,7 +32,9 @@ for p in J('data/places.json'):
         else:
             title = {'ru': f"{nm['ru']} — метрические книги {p['years']}", 'be': f"{nm['be']} — метрычныя кнігі {p['years']}", 'en': f"{nm['en']} — parish registers, {p['years']}"}
     else:
-        L = (d.get('lists') or [{}])[0]; n = (p.get('listStats') or {}).get('people', 0)
+        L = (d.get('lists') or [{}])[0]
+        try: n = sum(1 for _ in __import__('csv').DictReader(open(R + L['csv'], encoding='utf-8')))   # по CSV списка (04.12.2026: у храмов без listStats в вестях не было числа душ)
+        except Exception: n = (p.get('listStats') or {}).get('people', 0)
         title = {'ru': f"{nm['ru']} — список прихожан {L.get('year', '')}", 'be': f"{nm['be']} — спіс парафіян {L.get('year', '')}", 'en': f"{nm['en']} — list of parishioners, {L.get('year', '')}"}
     code = short((d.get('sources') or [{}])[0].get('code', ''))
     cnt = forms(n, *REC)

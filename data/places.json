@@ -205,7 +205,13 @@
   },
   "icon": "img/rudzica-icon.webp",
   "page": true,
-  "alt": "Рудица Рудзіца Старая Рудица Rudzica Rudzica Ruditsa"
+  "alt": "Рудица Рудзіца Старая Рудица Rudzica Rudzica Ruditsa",
+  "listStats": {
+   "year": "1835–1836",
+   "people": 1384,
+   "hh": 210,
+   "places": 9
+  }
  },
  {
   "id": "haruciski",
@@ -1128,7 +1134,13 @@
   "icon": "img/kamien-kasciol-icon.webp",
   "page": true,
   "alt": "Камень Kamień Kamien Камень костёл Каменский костёл Ивенецкая волость Iwieniec",
-  "selective": true
+  "selective": true,
+  "listStats": {
+   "year": "1869",
+   "people": 24,
+   "hh": 4,
+   "places": 3
+  }
  },
  {
   "id": "rubiazevicy-kasciol",
@@ -1182,7 +1194,13 @@
   "icon": "img/rubiazevicy-icon.webp",
   "page": true,
   "alt": "Рубежевичи Рубяжэвічы Rubiaževičy Rubieżewicze Рубежевичская церковь",
-  "selective": true
+  "selective": true,
+  "listStats": {
+   "year": "1912",
+   "people": 1190,
+   "hh": 34,
+   "places": 2
+  }
  },
  {
   "id": "tonava-slabada",
@@ -1209,7 +1227,13 @@
   "icon": "img/tonava-slabada-icon.webp",
   "page": true,
   "alt": "Тонова Слобода Тонава Слабада Tonava Słabada Тоново-Слободская церковь Слободка Слабодка Słabodka",
-  "selective": true
+  "selective": true,
+  "listStats": {
+   "year": "1835–1836",
+   "people": 19,
+   "hh": 4,
+   "places": 2
+  }
  },
  {
   "id": "dzieraunaja-kasciol",
@@ -1614,7 +1638,13 @@
   "icon": "img/stary-svierzan-icon.webp",
   "page": true,
   "alt": "Старый Свержень Стары Свержань Stary Svieržań Stary Świerżeń Свержень Старый Старосвержанская церковь Церковь Рождества Богородицы",
-  "selective": true
+  "selective": true,
+  "listStats": {
+   "year": "1928",
+   "people": 1813,
+   "hh": 403,
+   "places": 6
+  }
  },
  {
   "id": "stoubcy",
@@ -2751,7 +2781,13 @@
   "selective": true,
   "lists": [
    "1929"
-  ]
+  ],
+  "listStats": {
+   "year": "1929",
+   "people": 1129,
+   "hh": 207,
+   "places": 2
+  }
  },
  {
   "id": "asmiany-kasciol",

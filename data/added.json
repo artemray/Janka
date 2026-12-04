@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:orsa-kasciol",
+  "title": {
+   "ru": "Орша — список прихожан 1843",
+   "be": "Орша — спіс парафіян 1843",
+   "en": "Orša — list of parishioners, 1843"
+  },
+  "code": {
+   "ru": "НИАБ, ф. 2392, оп. 1, д. 2 · 1 116 записей",
+   "be": "НИАБ, ф. 2392, оп. 1, д. 2 · 1 116 запісаў",
+   "en": "НИАБ, ф. 2392, оп. 1, д. 2 · 1 116 entries"
+  },
+  "href": "prihod.html?p=orsa-kasciol",
+  "date": "2026-12-04T02:45:21+01:00",
+  "n": 1116
+ },
+ {
   "key": "p:asmiany-kasciol",
   "title": {
    "ru": "Ошмяны — список прихожан 1909",
@@ -23,13 +39,13 @@
    "en": "Mikalajeŭščyna — list of parishioners, 1929"
   },
   "code": {
-   "ru": "ЛГИА · 0 записей",
-   "be": "ЛГИА · 0 запісаў",
-   "en": "ЛГИА · 0 entries"
+   "ru": "ЛГИА · 1 129 записей",
+   "be": "ЛГИА · 1 129 запісаў",
+   "en": "ЛГИА · 1 129 entries"
   },
   "href": "prihod.html?p=mikalajeuscyna",
   "date": "2026-12-04T02:27:11+01:00",
-  "n": 0
+  "n": 1129
  },
  {
   "key": "p:stary-svierzan#list-1928",
@@ -366,22 +382,6 @@
   "href": "prihod.html?p=lebiedzieva-kasciol",
   "date": "2026-12-03T22:46:43+01:00",
   "n": 1647
- },
- {
-  "key": "p:orsa-kasciol",
-  "title": {
-   "ru": "Орша — список прихожан 1843",
-   "be": "Орша — спіс парафіян 1843",
-   "en": "Orša — list of parishioners, 1843"
-  },
-  "code": {
-   "ru": "НИАБ, ф. 2392, оп. 1, д. 2 · 234 записи",
-   "be": "НИАБ, ф. 2392, оп. 1, д. 2 · 234 запісы",
-   "en": "НИАБ, ф. 2392, оп. 1, д. 2 · 234 entries"
-  },
-  "href": "prihod.html?p=orsa-kasciol",
-  "date": "2026-12-03T22:30:02+01:00",
-  "n": 234
  },
  {
   "key": "p:mchieryn",
@@ -967,13 +967,13 @@
    "en": "Piaršaji — list of parishioners, 1869"
   },
   "code": {
-   "ru": "VUB RS, ф. F5, A56-10404 · 629 записей",
-   "be": "VUB RS, ф. F5, A56-10404 · 629 запісаў",
-   "en": "VUB RS, ф. F5, A56-10404 · 629 entries"
+   "ru": "VUB RS, ф. F5, A56-10404 · 305 записей",
+   "be": "VUB RS, ф. F5, A56-10404 · 305 запісаў",
+   "en": "VUB RS, ф. F5, A56-10404 · 305 entries"
   },
   "href": "prihod.html?p=piarsai-kasciol",
   "date": "2026-11-30T11:58:43+01:00",
-  "n": 629
+  "n": 305
  },
  {
   "key": "p:cerni",
