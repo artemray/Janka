@@ -2752,5 +2752,37 @@
   "lists": [
    "1929"
   ]
+ },
+ {
+  "id": "asmiany-kasciol",
+  "name": {
+   "ru": "Ошмяны",
+   "be": "Ашмяны",
+   "en": "Ashmiany"
+  },
+  "church": {
+   "ru": "Костёл Святого Михаила Архангела",
+   "be": "Касцёл Святога Міхала Арханёла",
+   "en": "Church of St Michael the Archangel"
+  },
+  "rite": "latin",
+  "lat": 54.425235,
+  "lng": 25.93742,
+  "coverage": 1,
+  "years": "1909",
+  "stats": null,
+  "icon": null,
+  "page": true,
+  "alt": "Ошмяны Ашмяны Ashmiany Ašmiany Oszmiana Oshmyany костёл касцёл kościół прихожане Ошмянский костёл Михаила Архангела Ошмянский уезд",
+  "selective": true,
+  "lists": [
+   "1909"
+  ],
+  "listStats": {
+   "year": "1909",
+   "people": 9929,
+   "hh": 1774,
+   "places": 163
+  }
  }
 ]

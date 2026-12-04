@@ -1,0 +1,82 @@
+{
+ "id": "asmiany-kasciol",
+ "name": {
+  "ru": "Ошмяны",
+  "be": "Ашмяны",
+  "en": "Ashmiany"
+ },
+ "church": {
+  "ru": "Ошмянский костёл · Ошмянский уезд",
+  "be": "Ашмянскі касцёл · Ашмянскі павет",
+  "en": "Ashmiany church · Ashmiany district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход в уездном городе Ошмяны Виленской губернии (ныне город Ашмяны Гродненской области); приходской храм — костёл Святого Михаила Архангела (каменный, перестроен в 1904 году). Индекс — список прихожан Ошмянского костёла за 1909 год (LVIA, ф. 604, оп. 1, д. 9763): выписи из подлинных приходских списков, заверенные ошмянским деканом 12 ноября 1910 года. 9929 человек — город Ошмяны (улицы и переулки) и около 150 деревень, застенков, фольварков, околиц и имений прихода; у замужних женщин указана девичья фамилия. Индекс составлен с помощью ИИ, записи переданы в написании книги (по-русски, в дореформенной орфографии); «(?)» — неуверенное чтение.",
+  "be": "Рымска-каталіцкая парафія ў павятовым горадзе Ашмяны Віленскай губерні (цяпер горад Ашмяны Гродзенскай вобласці); парафіяльны храм — касцёл Святога Міхала Арханёла (мураваны, перабудаваны ў 1904 годзе). Індэкс — спіс парафіян Ашмянскага касцёла за 1909 год (LVIA, ф. 604, воп. 1, спр. 9763): выпісы з сапраўдных парафіяльных спісаў, засведчаныя ашмянскім дэканам 12 лістапада 1910 года. 9929 чалавек — горад Ашмяны (вуліцы і завулкі) і каля 150 вёсак, засценкаў, фальваркаў, ваколіц і маёнткаў парафіі; у замужніх жанчын пазначана дзявочае прозвішча. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі (па-руску, у дарэформенным правапісе); «(?)» — няпэўнае прачытанне.",
+  "en": "Roman Catholic parish in the district town of Ashmiany, Vilna Governorate (now the town of Ashmiany, Hrodna Region); the parish church is the Church of St Michael the Archangel (brick, rebuilt in 1904). Index: list of parishioners of the Ashmiany church for 1909 (LVIA, f. 604, inv. 1, file 9763) — extracts from the original parish lists certified by the Ashmiany dean on 12 November 1910. 9,929 people — the town of Ashmiany (streets and lanes) and about 150 villages, zaścianki, folwarks, okolicas and estates of the parish; maiden names of married women are given. The index was made with AI; entries keep the book's spelling (Russian, pre-reform orthography); “(?)” marks an uncertain reading."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1909 год",
+  "be": "спіс парафіян за 1909 год",
+  "en": "list of parishioners for 1909"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/asmiany-kasciol-1909-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/asmiany-kasciol-1909.xlsx"
+  },
+  {
+   "label": "CSV · 1909",
+   "href": "data/parishes/asmiany-kasciol/prihozhane-1909.csv"
+  }
+ ],
+ "alt": "Ошмяны Ашмяны Ashmiany Ašmiany Oszmiana Oshmyany костёл касцёл kościół прихожане Ошмянский костёл Михаила Архангела Ошмянский уезд",
+ "lists": [
+  {
+   "year": "1909",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/asmiany-kasciol/prihozhane-1909.csv",
+   "placesCsv": "data/parishes/asmiany-kasciol/mesta-1909.csv"
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 604, оп. 1, д. 9763",
+   "years": "1909",
+   "records": "прихожане 9929",
+   "link": ""
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1909",
+    "be": "спіс парафіян 1909",
+    "en": "list of parishioners, 1909"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1909",
+    "be": "спіс парафіян 1909",
+    "en": "list of parishioners, 1909"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ]
+}

@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:asmiany-kasciol",
+  "title": {
+   "ru": "Ошмяны — список прихожан 1909",
+   "be": "Ашмяны — спіс парафіян 1909",
+   "en": "Ashmiany — list of parishioners, 1909"
+  },
+  "code": {
+   "ru": "LVIA, ф. 604, оп. 1, д. 9763 · 9 929 записей",
+   "be": "LVIA, ф. 604, оп. 1, д. 9763 · 9 929 запісаў",
+   "en": "LVIA, ф. 604, оп. 1, д. 9763 · 9 929 entries"
+  },
+  "href": "prihod.html?p=asmiany-kasciol",
+  "date": "2026-12-04T02:33:56+01:00",
+  "n": 9929
+ },
+ {
   "key": "p:mikalajeuscyna",
   "title": {
    "ru": "Николаевщина — список прихожан 1929",
