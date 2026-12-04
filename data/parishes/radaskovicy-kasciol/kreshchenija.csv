@@ -1,402 +1,414 @@
-ID,№,Лист,Дата,Год,Пол,Имя ребёнка,Имя при миропомазании,Отец,Мать,Фамилия (как в книге),Деревня / откуда кумовья,Восприемник,Восприемница,Дата рождения,Проверено
-RDS-K-0001,1,209,1750-12-20,1750,М,Thomas,,Antoni Czartowicz,Nastasia,Czartowicz,Chocianowszczyzna,Casimirus Jurkiewicz,Rosalia Pilecka,,да
-RDS-K-0002,2,210об,1752-08-11,1752,М,Laurentius,,Josephus Bielakowicz,Caecilia,Bielakowicz,civitas Radoszkowicze,Romanus Gilewski,Elisabetha Jumska?,,да
-RDS-K-0003,,1,1740-07-06,1740,С,Jerzy,,Józef Bildziukiewicz,Krystyna(?),Bildziukiewicz,,,,,да
-RDS-K-0004,,1,1747-06-24,1747,С,Jan,,Antoni Kunicki,Barbara,Kunicki,,,,,да
-RDS-K-0005,,1,1747-06-26,1747,С,Jan,,Ludwik Plewako,Eleonora,Plewako,,,,,да
-RDS-K-0006,,1,1747-06-26,1747,Д,Róża,,Wawrzyniec Kolenda,Eufrozyna,Kolenda,,,,,да
-RDS-K-0007,,1,1747-06-29,1747,С,Piotr,,Maciej Kunicki,Apolonia,Kunicki,,,,,да
-RDS-K-0008,,1,1747-07-01,1747,Д,Marianna,,Aleksander Bakun,Helena,Bakun,,,,,да
-RDS-K-0009,,1,1747-07-09,1747,С,Piotr,,Antoni Gorski,Tekla,Gorski,,,,,да
-RDS-K-0010,,1,1747-07-09,1747,С,Piotr,,Teodor Leszczynski,Zofia,Leszczynski,,,,,да
-RDS-K-0011,,1,1747-07-13,1747,С,Thado…,,Antoni Minokis…,Teresa,Minokis…,,,,,да
-RDS-K-0012,,1,1747-07-16,1747,С,Jakub,,Piotr Oniezakiewicz,Pudentia,Oniezakiewicz,,,,,да
-RDS-K-0013,,1,1747-07-16,1747,С,Franciszek,,Stanisław Oleszkiewicz,Klara,Oleszkiewicz,,,,,да
-RDS-K-0014,,1об,1747-07-23,1747,С,Piotr,,Kasper Bułgak,Justyna,Bułgak,Powiazyń,Jan Tkaczuk,Konstancja Bułgakowa,,да
-RDS-K-0015,,1об,1747-08-10,1747,С,Wawrzyniec,,Mikołaj Kunicki,Anna,Kunicki,Powiazyń,Matias Tkacz,Marianna Gilenska,,да
-RDS-K-0016,,1об,1747-08-14,1747,С,Wawrzyniec,,Szymon Horavsza,Ewa,Horavsza,,Ignacy Horavsza,Zofia Boriskowna,,да
-RDS-K-0017,,1об,1747-08-21,1747,Д,Konstancja,,Wawrzyniec (Kiszka?),Regina,(Kiszka?),Radoszkowicze,Stefan Oleszkiewicz,Marianna Jaworowska,,да
-RDS-K-0018,,1об,1747-08-21,1747,С,Tomasz,,Jakub Szeilloio,Marianna,Szeilloio,Putniki,Kazimierz(?) Dworecki,Zuzana Dworecka,,да
-RDS-K-0019,,1об,1747-08-25,1747,С,Kazimierz,,Jan Dworkowicz,Zofia,Dworkowicz,,Jerzy Loszezynski,Zofia Lauricka,,да
-RDS-K-0020,,1об,1747-08-25,1747,Д,Róża,,Andrzej Bułgak,Anastazja,Bułgak,Powiazyń,Stefan Bułgak,Tekla Bułgakowna,,да
-RDS-K-0021,,1об,1747-08-25,1747,С,Bartłomiej,,Stanisław Tkacz,Marianna,Tkacz,Powiazyń,Marcin Kunicki,Anna Potudzianka,,да
-RDS-K-0022,,1об,1747-09-03,1747,Д,Róża,,Jan Wolskije,Katarzyna,Wolskije,Radoszkowicze,Antoni Wolski,Anna Wolska,,да
-RDS-K-0023,,1об,,,,,,,,,,,,,да
-RDS-K-0024,,2,1747-12-16,1747,Д,Agata,,Jerzy Zajkowski,Marta,Zajkowski,Putniki,Stefan Kanink,Konstancja Jasinska,,да
-RDS-K-0025,,2,1747-12-17,1747,С,Tomasz,,Michał Kunicki,Krystyna,Kunicki,Powiazyń,,,,да
-RDS-K-0026,,2,1747-12-26,1747,С,Elżbieta,,Paweł Rabuszka,Marianna,Rabuszka,Wołodźki,Kazimierz Jaruk,Marta Jarukaniczowna,,да
-RDS-K-0027,,2,,,,,,,,,,,,,да
-RDS-K-0028,,2,1748-01-05,1748,С,Mikołaj,,Józef Szniejder,Marianna,Szniejder,Migowka,,,,да
-RDS-K-0029,,2,1750-02-15,1750,С,Jan,,Paweł Rabuszka,Marianna,Rabuszka,Wołodźki,Kazimierz Jaruk,Anna Rabuszczanka,,да
-RDS-K-0030,,3,1750-03-19,1750,Д,Marianna,,Benedykt Stanowski,…,Stanowski,,Kazimierz Bar…,Zofia Dworecka,,да
-RDS-K-0031,,5,1750-05-16,1750,С,Stanisław,,Michał Kunicki,Krystyna,Kunicki,Powiazyń,,,,да
-RDS-K-0032,,5,1750-07-19,1750,С,Jan,,Jerzy Zajkowski(?),Marianna,Zajkowski(?),Putniki,Stefan Jaruk,Konstancja Dworecka,,да
-RDS-K-0033,,6,1750-09-25,1750,Д,Anna,,Franciszek Dworecki,Marianna,Dworecki,Putniki,Adam Bildziuk,Kryśka Giorgina,,да
-RDS-K-0034,,7об,1751-02-27,1751,С,Aleksander,,Nikodem Bułgak,Regina,Bułgak,,,,,да
-RDS-K-0035,,8,1751-04-14,1751,Д,Anna,,Antoni Bułach,Marianna,Bułach,Powiazyń,,,,да
-RDS-K-0036,,9об,1751-08-22,1751,С,Wawrzyniec,,Józef Szniejder,Ewa,Szniejder,Migowka,Michał Kapiełan,Szymka Malinkowa,,да
-RDS-K-0037,,10об,1752-11-13,1752,Д,Anna,,Michał Kunicki,Krystyna,Kunicki,Powiazyń,,,,да
-RDS-K-0038,,11,1753-11-18,1753,Д,Anna,,Andrzej Kunicki,Marianna,Kunicki,,,,,да
-RDS-K-0039,,12об,1753-04-23,1753,Д,Katarzyna,,Franciszek Rabuszko,Anna,Rabuszko,Wołodźki,,,,да
-RDS-K-0040,,13об,1753-08-16,1753,Д,Magdalena,,Michał Kuziuk?,Helena,Kuziuk?,,,,,да
-RDS-K-0041,,14,1753-11-01,1753,С,Marcin,,Antoni Bułach,Marianna,Bułach,Powiazyń,,,,да
-RDS-K-0042,,14,1754-01-07,1754,С,Kasper,,Jan Bułach,Agata,Bułach,Putniki,,,,да
-RDS-K-0043,,15,январь 1754,,С,Franciszek,,Jan Rockiewicz,Anna,Rockiewicz,Manujły,Jerzy Wasilewski,Anna Kułakowiczewa,,да
-RDS-K-0044,,15,январь 1754,,С,Antoni,,(Fieńko) Kazimierz Chwynka,Marta,Chwynka,Głuszany,Kazimierz Kwicul(?),Marianna Chwieńkowa,,да
-RDS-K-0045,,15,январь 1754,,Д,Elżbieta,,Mikołaj Mleczko,Marianna Bujewska,Mleczko,Pieciuli,Atanazy Mleczko,Regina Bujewska,,да
-RDS-K-0046,,15,январь 1754,,С,Stanisław,,(Narbut?) Kazimierz Narubin,Agata,Narubin,Radoszkowicze,Ławrent Kalenda,Anna Nowicka,,да
-RDS-K-0047,,15,январь 1754,,Д,Agnieszka,,Jerzy Szyłak,Felicjana Korzeniewska,Szyłak,Wołodźki,,Andrzej Rabuszka; Marianna Jurkowa,,да
-RDS-K-0048,,15,январь 1754,,С,Antoni,,Kazimierz Filippowicz,Ewa(?) Kriwonosowna,Filippowicz,Rogowo,Adam Tricz,Teresa Kriwonosowa,,да
-RDS-K-0049,,15,январь 1754,,С,Paweł,,Jan Jaruk,Katarzyna Kuzikowna,Jaruk,Wołodźki,Fabian Jaruk,Agata Rabuszkowna,,да
-RDS-K-0050,,15,январь 1754,,С,Ludwik,,Józef Narubin,Katarzyna Racowna,Narubin,Włoki,Józef Bildziukiewicz,Agata Dulkiewicz,,да
-RDS-K-0051,,20,1754-05-12,1754,Д,Anna,,Antoni Wolski,Zofia,Wolski,Dekszniany,,,,да
-RDS-K-0052,,21,1754-07-07,1754,Д,Elżbieta,,Jan Jaruk,Prakseda,Jaruk,Powiazyń,Jan Jaruk,Marianna Jarukowna,,да
-RDS-K-0053,,22,1754-08-08,1754,Д,Marianna,,Antoni Bułach,Marianna,Bułach,Powiazyń,,,,да
-RDS-K-0054,,23,1754-11-14,1754,Д,Katarzyna,,Piotr Gurman,Eudokia,Gurman,Porewicze,,,,да
-RDS-K-0055,,24,1755-02-24,1755,С,Jacek (?),,Antoni Jaruk,Katarzyna Jaruk,Jaruk,Powiazyń,,,,да
-RDS-K-0056,,25,1755-05-11,1755,С,Stanisław,,Franciszek Dworecki,Marianna,Dworecki,Putniki,,,,да
-RDS-K-0057,,25об,1755-06-29,1755,С,Paweł,,Piotr Jaruk,Marianna,Jaruk,Wołodźki,,,,да
-RDS-K-0058,,25об,1755-06-29,1755,Д,Petronela,,Jerzy Zajkowski,Marianna,Zajkowski,Putniki,,,,да
-RDS-K-0059,,26об,1755-09-08,1755,С,Jan,,Michał Wolski,Róża,Wolski,,,,,да
-RDS-K-0060,,26об,1755-09-09,1755,С,Kazimierz,,Marianna Kunicka,,Kunicka,Powiazyń,,,,да
-RDS-K-0061,,27,1755-09-11,1755,С,Mateusz,,Grzegorz Jaruk,Marta,Jaruk,Wołodźki,,,,да
-RDS-K-0062,,27,1755-09-11,1755,Д,Marianna,,Dominik Romaszkiewicz,Agnieszka,Romaszkiewicz,,,,,да
-RDS-K-0063,,28об,1755-12-19,1755,С,Mikołaj,,Jan Jaruk,Katarzyna,Jaruk,Powiazyń,,,,да
-RDS-K-0064,,29,1755-12-30,1755,Д,Agnieszka,,Antoni Wolski,Marianna,Wolski,Radoszkowicze,,,,да
-RDS-K-0065,,29,1756-01-15,1756,С,Jan,,Jan Jaruk,Proska,Jaruk,Powiazyń,,,,да
-RDS-K-0066,,29об,1756-01-25,1756,Д,Agnieszka,,Józefa Zinkiewicz,Anna,Zinkiewicz,Tanielewo,,,,да
-RDS-K-0067,,,5 апреля 1756,,С,Jerzy (?),,Joachim Pisaronok,Róża,Pisaronok,Wojteli,Jan Wołodkowicz,Katardżyna Pisaronkowa,,да
-RDS-K-0068,,,6 апреля 1756,,Д,Anna,,Kazimierz Karalkiewicz,Eudokia Jarmoliczewna,Karalkiewicz,Powiazyń,Michał Karalkiewicz,Agata Kunicka,,да
-RDS-K-0069,,,7 апреля 1756,,С,Kazimierz,,Maciej Kluj,Marianna Kułakowiczewna,Kluj,Jermaki,Tomasz Kułakowicz,Anna Wołynieżykowa,,да
-RDS-K-0070,,,20 апреля 1756,,Д,Marianna,,Kazimierz Dowbysz,Katarzyna Iłlukowna,Dowbysz,Wołodźki,Piotr Jaksztel,Marta Kosiłowa,,да
-RDS-K-0071,,,13 апреля 1756,,Д,Zofia,,Franciszek Garasimowicz,Barbara Kowaleszczykowna,Garasimowicz,Szałowy (?),Michał Nołyj(?),Zofia Malinowska,,да
-RDS-K-0072,,,13 апреля 1756,,С,Kajetan,,Michał Cechanowski,Marianna Cechanowiczewna,Cechanowski,,,,,да
-RDS-K-0073,,,26 апреля 1756,,Д,Agata,,Jan Jaruk,Apolonia Dublakowa,Jaruk,Powiazyń,Jan Jaruk,Anna Jarukowna,,да
-RDS-K-0074,,,27 апреля 1756,,С,Piotr,,Michał Głuch,Konstancja Mażewska,Głuch,Radoszkowicze,Mikołaj Karenga,Agata Dulicka,,да
-RDS-K-0075,,,1 мая 1756,,Д,Anna,,Szymon Kułakowicz,Marta Abramowa,Kułakowicz,Głuszany,Mikołaj Rakoc,Agata Łosiewa,,да
-RDS-K-0076,,,2 мая 1756,,С,Jerzy,,Jan Dulewski,Marianna Chamusowiczewna(?),Dulewski,Radoszkowicze,Antoni Szymkiewicz,Marianna Kozłowna,,да
-RDS-K-0077,,,2 мая 1756,,Д,Magdalena,,Jan Derwinczyk,Marianna Czyrakowa,Derwinczyk,Pieciuli,Tomasz Brijewski(?),Marianna Gołubowa,,да
-RDS-K-0078,,,16 мая 1756,,Д,Katarzyna,,Maciej Bielski,Anna Wolska,Bielski,Radoszkowicze,Jerzy Spodoba,Anna Narbajewska(?),,да
-RDS-K-0079,,,16 мая 1756,,Д,Agata,,Jerzy Szyłak,Felicjana Połubiska,Szyłak,Dekszniany,,Jerzy Rabuszka; Anastazja Rabuszkowa,,да
-RDS-K-0080,,,16 мая 1756,,С,Stefan,,Stanisław Kułakowicz,Apolonia Awriszczenkowa(?),Kułakowicz,Głuszany,Jan Wariwoda,Zofia Kułakowiczewa,,да
-RDS-K-0081,,,16 мая 1756,,Д,Anna,,Szymon Lewin,Apolonia Baburkowa,Lewin,Łomżyn,,Andrzej Baburka; Konstancja Kurskowa(?),,да
-RDS-K-0082,,,26 мая 1756,,С,Jan,,Stefan Dzierbinski,Anna Dubowska,Dzierbinski,Wiazyń,Jakub Niechajczyk,Frużyna Szurpowa,,да
-RDS-K-0083,,,26 мая 1756,,Д,Agata,,Andrzej Szeremiet,Felicjana Szczałuszczanka,Szeremiet,..jarbicze,Michał Churman(?),Regina Makolska,,да
-RDS-K-0084,,,26 мая 1756,,С,Szymon,,Adam Trycz,Helena Pietlicka,Trycz,Zbarewicze,Józef Pietlicki,Katarzyna Kazakiewicz,,да
-RDS-K-0085,,,10 июня 1756,,Д,Marianna,,Jan Klucznik,Marianna Połuwcowa(?),Klucznik,Bakszty,Maciej …,,,да
-RDS-K-0086,,,14 июня 1756,,С,Antoni,,Jan Montyj(?),Marianna Kudrysowna,Montyj(?),nierazborczywo,Stefan Goranski,Tacjana(?) Graczewna,,да
-RDS-K-0087,,,14 июня 1756,,Д,Helena,,Jakub Kołysko(?),Anna Chramowna,Kołysko(?),Syczewicze,Gierogi Rudź,Chwieńkowa,,да
-RDS-K-0088,,,14 июня 1756,,С,Antoni,,Andrzej K…,Marianna …,K…,Dekszniany,Benedykt Ksieniewicz(?),Klara Cechanowska,,да
-RDS-K-0089,,,14 июня 1756,,С,Piotr,,Jarmoł Wariwoda,Katarzyna,Wariwoda,Głuszany,Kazimierz Koziel,Anna Ancypierowiczowna,,да
-RDS-K-0090,,,15 июня 1756,,С,Jan,,Piotr Pisaronok,Marianna Kus…owna,Pisaronok,Wojteli,Michał Bubusz,Helena Bubuszkowa,,да
-RDS-K-0091,,,15 июня 1756,,С,Jan,,Kazimierz Kosiło,Marianna Dworecka,Kosiło,Putniki,Łukasz Konoczyk,Anastazja Dworecka,,да
-RDS-K-0092,,,15 июня 1756,,Д,Marianna,,Maciej Kreszka(?),Marianna Chromowna,Kreszka(?),Syczywicze?,Kaspier Mamieczyk(?),Teodora Ławrinowna,,да
-RDS-K-0093,,32об,1756-08-26,1756,С,Konstanty,,Stefan Bułach,Marianna,Bułach,Powiazyń,,,,да
-RDS-K-0094,,34об,1757-04-13,1757,С,Jan,,Piotr Gurman,Eudokia,Gurman,Zbarewicze,Antoni (Dekszniany) Wolski,Eudokia Kaspierowicz,,да
-RDS-K-0095,,36об,1757-10-02,1757,Д,Teresa,,Dominik Romaszkiewicz,Agnieszka,Romaszkiewicz,villa Kalzyn,,,,да
-RDS-K-0096,,37,1757-12-04,1757,Д,Barbara,,Antoni Bułach,Marianna,Bułach,Powiazyń,,,,да
-RDS-K-0097,,37,1757-12-06,1757,С,Mikołaj,,Jan Sajkowski,Katarzyna,Sajkowski,Radoszkowicze,,,,да
-RDS-K-0098,,37,1757-12-08,1757,Д,Barbara,,Macei (Macieja?) Kunicki,,Kunicki,Powiazyń,,,,да
-RDS-K-0099,,37об,1758-01-16,1758,С,Antoni,,Franciszka? Rabuszko,,Rabuszko,Wołodźki,,,,да
-RDS-K-0100,,38об,1758-05-05,1758,С,Kazimierz,,Antoni Jaruk,Katarzyna,Jaruk,Powiazyń,,,,да
-RDS-K-0101,,40,1758-09-07,1758,С,Maciej,,Jan Jaruk,Anna,Jaruk,Powiazyń,,,,да
-RDS-K-0102,,41об,1759-01-06,1759,С,Kasper,,(Wojciecha?) Kunicka,,Kunicka,Powiazyń,,,,да
-RDS-K-0103,,44,1759-07-06,1759,С,Jan,,Michał Gurman,Marianna,Gurman,Porewicze,,,,да
-RDS-K-0104,,44об,1759-08-05,1759,Д,Kunegunda,,Michał Kunicki,Katarzyna,Kunicki,,,,,да
-RDS-K-0105,,44об,1759-09-08,1759,Д,Marianna,,Michał Rabuszko,Agnieszka,Rabuszko,Wołodźki,,,,да
-RDS-K-0106,,48об,1760-08-10,1760,С,Wawrzyniec,,Jan Jaruk,Katarzyna,Jaruk,Powiazyń,,,,да
-RDS-K-0107,,49,1760-08-31,1760,С,Jan,,Antoni Bułach,Marianna,Bułach,Powiazyń,,,,да
-RDS-K-0108,,49,1760-09-07,1760,С,Joachim,,Michał Dworecki,Marianna,Dworecki,Putniki,,,,да
-RDS-K-0109,,50,1760-01-08,1760,Д,Brygida,,Bazyli Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да
-RDS-K-0110,,51,1760-09-30,1760,Д,Julianna,,Franciszek Rabuszko,Regina,Rabuszko,Wołodźki,,,,да
-RDS-K-0111,,51,1760-10-21,1760,С,Tharniam?,,Jan Jaruk,Helena,Jaruk,Powiazyń,,,,да
-RDS-K-0112,,51об,1760-10-28,1760,С,Stefan,,Maciej Rabuszko,Dorota,Rabuszko,Wołodźki,Teodor Rabuszko,Marta Poykohiwosza?,,да
-RDS-K-0113,,51об,1761-01-10,1761,С,Stefan,,Franciszek Rabuszko,Anna,Rabuszko,Wołodźki,Daniel Kuziukowicz,Mariana Barowna,,да
-RDS-K-0114,,54,1761-06-07,1761,Д,Anna,,Tomasz Kunicki,Marianna,Kunicki,Powiazyń,,,,да
-RDS-K-0115,,54об,1761-08-16,1761,С,Hyacynthum?,,Piotr Jaruk,Marianna,Jaruk,Wołodźki,,,,да
-RDS-K-0116,,54об,1761-08-18,1761,Д,Magdalena,,Jan Gołubowicz,Ewa,Gołubowicz,,,,,да
-RDS-K-0117,,55,1761-08-30,1761,С,Joachim,,Jan Zinkiewicz,Eufrozyna,Zinkiewicz,Tanielewo,,,,да
-RDS-K-0118,,55,1761-09-18,1761,Д,Anna,,Bazyli Rabuszko,Konstancja,Rabuszko,Wołodźki,,,,да
-RDS-K-0119,,55,1761-09-20,1761,С,Maciej,,Kazimierz Zajkowski,Marianna,Zajkowski,Putniki,,,,да
-RDS-K-0120,,55,1761-09-20,1761,Д,Róża,,Jan Kononczyk,Martyna,Kononczyk,Putniki,,,,да
-RDS-K-0121,,56об,1762-03-04,1762,С,Kazimierz,,Antoni Rabuszko,Konstancja,Rabuszko,Wołodźki,,,,да
-RDS-K-0122,,56об,1762-03-07,1762,С,Franciszek,,Jakub Dworecki,Teodora,Dworecki,Szczemietowszczyna,,,,да
-RDS-K-0123,,57об,1762-03-30,1762,Д,Brygida,,Jan Kononczyk,Marianna,Kononczyk,Putniki,,,,да
-RDS-K-0124,,58,1762-05-02,1762,С,Filip,,Michał Dworecki,Marianna,Dworecki,,,,,да
-RDS-K-0125,,58об,1762-06-29,1762,Д,Magdalena,,Bartłomiej Kunicki,Klara,Kunicki,Powiazyń,,,,да
-RDS-K-0126,,58об,1762-07-04,1762,С,Filip,,Dominik Romaszkiewicz,Agnieszka,Romaszkiewicz,Kaszyh,,,,да
-RDS-K-0127,,59,1762-07-10,1762,Д,Anna,,Jerzy Rabuszko,Helena,Rabuszko,Wołodźki,,,,да
-RDS-K-0128,,,1762-08-30,1762,С,Joachim,,Jan Zienkiewicz,Eufrozyna,Zienkiewicz,Tanielewo,Piotr Gorelik; Awdokija Gorelik,,,да
-RDS-K-0129,,,1762-08-30,1762,Д,Eudokia,,Jan Filippowicz,Marianna,Filippowicz,Radoszkowicze,Wawrzyniec Rajski,Franciszka Fiedorowiczewna,,да
-RDS-K-0130,,,1762-08-28,1762,С,Joachim,,Jakub Litwiny,Eudokia,Litwiny,Szerszuny,Jakub Stasiewicz,Agata Bułdowna,,да
-RDS-K-0131,,,1762-09-06,1762,С,Joachim,,Michał Szyłak,Marianna,Szyłak,Pieciuli,Afanasi Spiecyan,Katarzyna Rudkowa,,да
-RDS-K-0132,,59об,1762-09-12,1762,Д,Róża,,Wawrzyniec Łytko,Marianna,Łytko,Guja,,,,да
-RDS-K-0133,,,1762-09-18,1762,Д,Anna,,Bazyli Rabuszka,Konstancja,Rabuszka,Wołodźki,Jerzy Siemiszko,Marianny Nickowa,,да
-RDS-K-0134,,,1762-09-18,1762,Д,Marianna,,Jerzy Kriwonos,Eufrozyna,Kriwonos,Zbarewicze,Szymon Kriwonos,Anastazja Kulikowna,,да
-RDS-K-0135,,,1762-09-19,1762,Д,Marianna,,Tomasz Daszko,Anna,Daszko,Daszki,Kondrat Daszko,Fieofiła Baranowa,,да
-RDS-K-0136,,,1762-09-20,1762,С,Maciej,,Kazimierz Zajkowski,Marianna,Zajkowski,Putniki,Bazyli Gałynski,Marianna Gałynska(?),,да
-RDS-K-0137,,,1762-09-20,1762,Д,Rozalia,,Jan Konon,Martyna,Konon,Putniki,Stanisław Osipowicz,Agata Niesterowna,,да
-RDS-K-0138,,59об,1762-09-19,1762,С,Gerazym,,Paweł Bułach,Marianna,Bułach,Powiazyń,,,,да
-RDS-K-0139,,60,1762-10-13,1762,С,Maciej,,Franciszek Rabuszko,Regina Rabuszko,Rabuszko,Wołodźki,,,,да
-RDS-K-0140,,60об,1762-12-14,1762,Д,Barbara,,Maciej Niechajczyk,Teodora,Niechajczyk,Gurnowicze,Jakub Piszczynski,Anna Czarbina,,да
-RDS-K-0141,,61,1763-02-10,1763,Д,Dorota,,Jan Kononczyk,Marta,Kononczyk,Putniki,,,,да
-RDS-K-0142,,62об,1763-02-26,1763,С,Kazimierz,,Franciszek Rabuszko,Anna,Rabuszko,Wołodźki,,,,да
-RDS-K-0143,,63,1763-03-31,1763,Д,Anna,,Dominik Zajkowski,Eufrozyna,Zajkowski,Putniki,,,,да
-RDS-K-0144,,63об,1763-04-10,1763,С,Tomasz,,Franciszek Rabuszko,Regina,Rabuszko,Dekszniany,Michał Rabuszko,Marianna Rabuszko,,да
-RDS-K-0145,,64,1763-05-29,1763,Д,Marianna,,Kazimierz Zajkowski,Marianna,Zajkowski,Putniki,,,,да
-RDS-K-0146,,65,1763-08-29,1763,С,Wawrzyniec,,Stanisław Dworecki,Apolonia,Dworecki,Putniki,,,,да
-RDS-K-0147,,65об,2.09/4.09.1763,,Д,Róża,,Antona Wolski,Zofia,Wolski,Dekszniany,Jerzy Stasilewicz,Agata Niesterowa,,да
-RDS-K-0148,,65об,1763-09-08,1763,С,Franciszek,,Maciej Rabuszko,Dorota,Rabuszko,Wołodźki,Teodor Rabuszko,Elżbieta Prykatniowna?,,да
-RDS-K-0149,,67,1763-12-28,1763,С,Stefan,,Mikołaj Rabuszko,Anna,Rabuszko,Wołodźki,,,,да
-RDS-K-0150,,68об,1764-02-12,1764,С,Adam,,Jan Rabuszko,Eudokia,Rabuszko,Wołodźki,,,,да
-RDS-K-0151,,68об,1764-02-26,1764,С,Kazimierz,,Bazyli Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да
-RDS-K-0152,,68,1764-02-28,1764,С,Kazimierz,,Antoni Zajkowski,Katarzyna,Zajkowski,Dekszniany,Antoni Wolski,Róża Brzezinlka?,,да
-RDS-K-0153,,71,1764-08-30,1764,С,Tomasz,,Jakub Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да
-RDS-K-0154,,71,1764-09-19,1764,С,Joachim,,Andrzej Jaruk,Agata,Jaruk,Wołodźki,,,,да
-RDS-K-0155,,71об,1764-11-28,1764,С,Andrzej,,Antoni Rabuszko,Konstancja,Rabuszko,Wołodźki,,,,да
-RDS-K-0156,,71об,1764-11-27,1764,С,Maciej,,Maciej Rabuszko,Anna,Rabuszko,Wołodźki,,,,да
-RDS-K-0157,,72,1764-12-18,1764,Д,Katarzyna,,Michał Dworecki,Katarzyna,Dworecki,Putniki,,,,да
-RDS-K-0158,,72об,1764-12-25,1764,С,Andrzej,,Jerzy Jaruk,Marta,Jaruk,Wołodźki,,,,да
-RDS-K-0159,,74,1765-03-19,1765,С,Konstanty,,Antoni Łytko,Marianna,Łytko,Guja,,,,да
-RDS-K-0160,,75об,1765-08-24,1765,С,Bartłomiej,,Tomasz Kunicki,Marianna,Kunicki,Powiazyń,,,,да
-RDS-K-0161,,76,1765-09-08,1765,С,Ludwik,,Piotr Jaruk,Marianna,Jaruk,Wołodźki,,,,да
-RDS-K-0162,,76,1765-19-14,1765,С,Michał,,Maciej Dworecki,Eufrozyna,Dworecki,Dekszniany,,,,да
-RDS-K-0163,,77,1765-10-26,1765,С,Szymon,,Marcin Budahonem?,Aksenia,Budahonem?,Powiazyń,,,,да
-RDS-K-0164,,78,1765-12-22,1765,С,Jan,,Maciej Bugłak,Apolonia,Bugłak,Bujki,,,,да
-RDS-K-0165,,78об,1766-02-17,1766,С,Ludwik,,Maciej Rabuszko,Dorota,Rabuszko,Wołodźki,,,,да
-RDS-K-0166,,79,1766-02-04,1766,Д,Agata,,Antoni Narbut,Agnieszka,Narbut,Wołoki,,,,да
-RDS-K-0167,,80об,1766-04-07,1766,С,Józef,,Jan Jaruk,Katarzyna,Jaruk,Powiazyń,,,,да
-RDS-K-0168,,80об,1766-05-11,1766,С,Jan,,Bartłomiej Kunicki,Klara,Kunicki,Powiazyń,,,,да
-RDS-K-0169,,80об,1766-05-27,1766,С,Jerzy,,Dominik Zajkowski,Eufrozyna,Zajkowski,Putniki,,,,да
-RDS-K-0170,,81,1766-06-09,1766,С,Hebmnam?,,Kazimierz Zajkowski,Marianna,Zajkowski,Putniki,,,,да
-RDS-K-0171,,81об,1766-07-29,1766,С,Jakub,,Antoni Wolski,Zofia,Wolski,Dekszniany,,,,да
-RDS-K-0172,,81об,1766-07-29,1766,Д,Magdalena,,Stanisław Osipowicz,Anastazja,Osipowicz,Putniki,,,,да
-RDS-K-0173,,81об,1766-08-03,1766,С,Ignacy,,Maciej Jaksztel,Marianna,Jaksztel,Wołodźki,,,,да
-RDS-K-0174,,82,1766-09-10,1766,С,Maciej,,Jan Kuziukiewicz,Marianna,Kuziukiewicz,Putniki,Jan Dworecki,Eufrozyna Dworecka,,да
-RDS-K-0175,,83об,1767-01-22,1767,С,Hebnman?,,Stanisław Dworecki,Apolonia,Dworecki,Putniki,,,,да
-RDS-K-0176,,83об,1767-01-25,1767,С,Tomasz,,Michał Zajkowski,Agata,Zajkowski,Wołoki/Wołodźki?,,,,да
-RDS-K-0177,,83об,1767-01-29,1767,С,Paweł,,Tomasz Kunicki,Marianna,Kunicki,Powiazyń,,,,да
-RDS-K-0178,,84,1767-02-01,1767,С,Ludwik,,Bazyli Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да
-RDS-K-0179,,84об,1767-02-25,1767,С,Kazimierz,,Maciej Kunicki,Julianna,Kunicki,Powiazyń,,,,да
-RDS-K-0180,,85,1767-03-04,1767,С,Kazimierz,,Jan Dworecki,Barbara,Dworecki,Putniki,,,,да
-RDS-K-0181,,85,1767-03-29,1767,Д,Elżbieta,,Łukasz Zajkowski,Magdalena,Zajkowski,Putniki,,,,да
-RDS-K-0182,,86об,1767-08-02,1767,С,Jerzy,,Paweł Bułach,Marcela,Bułach,Powiazyń,,,,да
-RDS-K-0183,,86об,1767-08-09,1767,Д,Agnieszka,,Franciszek Rabuszko,Julia,Rabuszko,Wołodźki,,,,да
-RDS-K-0184,,88об,1767-12-20,1767,Д,Ewa,,Antoni Łytko,Marianna,Łytko,Guja,,,,да
-RDS-K-0185,,88об,1767-12-21,1767,Д,Ewa,,Grzegorz Jaruk,Marianna,Jaruk,Wołodźki,,,,да
-RDS-K-0186,,88об,1768-01-30,1768,Д,Róża,,Antoni Rabuszko,Marianna,Rabuszko,Wołodźki,,,,да
-RDS-K-0187,,89,1768-02-25,1768,Д,Katarzyna,,Kazimierz Dworecki,Teodora,Dworecki,Putniki,,,,да
-RDS-K-0188,,89об,1768-03-25,1768,Д,Katarzyna,,Józef Kunicki,Anna,Kunicki,Powiazyń,,,,да
-RDS-K-0189,,90об,1768-06-18,1768,Д,Elżbieta,,Stanisław Dworecki,Apolonia,Dworecki,Putniki,Jakub Kosiło,Eufrozyna Zajkowska,,да
-RDS-K-0190,,90об,1768-08-07,1768,Д,Marianna,,Maciej Rabuszko,Dorota,Rabuszko,Wołodźki,,,,да
-RDS-K-0191,,90об,1768-08-21,1768,С,Bartłomiej,,Sofroniusz Łytko,Marianna,Łytko,Guja,,,,да
-RDS-K-0192,,92об,1768-10-11,1768,С,Franciszek,,Łukasz Zajkowski,Magdalena,Zajkowski,Putniki,,,,да
-RDS-K-0193,,92об,1768-10-18,1768,С,Stanisław,,Ignacy Kunicki,Julia,Kunicki,Powiazyń,,,,да
-RDS-K-0194,,92об,1768-10-23,1768,С,Szymon,,Maciej Gurman,Eudokia,Gurman,Powiazyń ?,Michał Kulbicki,Anna Michalczukowna,,да
-RDS-K-0195,,92об,1768-10-24,1768,С,Tadeusz,,Marcin Tkaczuk,Marianna,Tkaczuk,Powiazyń,,,,да
-RDS-K-0196,,92об,1768-11-18,1768,С,Stanisław,,Ignacy Kunicki,Julia,Kunicki,Powiazyń,,,,да
-RDS-K-0197,,93,1768-11-27,1768,Д,Barbara,,Stefan Jaruk,Justyna,Jaruk,Powiazyń,,,,да
-RDS-K-0198,,93,1768-12-07,1768,Д,Marianna,,Antoni Narbut,Agnieszka,Narbut,Wołoki,,,,да
-RDS-K-0199,,94,1769-02-04,1769,С,Józef,,Andrzej Kononczyk,Anna,Kononczyk,Putniki,,,,да
-RDS-K-0200,,94об,1769-03-03,1769,С,Kazimierz,,Dominik Zajkowski,Eufrozyna,Zajkowski,Dekszniany,,,,да
-RDS-K-0201,,94об,1769-03-22,1769,Д,Anna,,Jakub Rabuszko,Katarzyna,Rabuszko,Wołodźki,Michał Rabuszko,Dorota Rabuszko,,да
-RDS-K-0202,,95,1769-04-23,1769,С,Jerzy,,Maciej Tkacz,Magdalena,Tkacz,Powiazyń,,,,да
-RDS-K-0203,,95об,1769-05-14,1769,С,Jakub,,Stanisław Osipowicz,Anastazja,Osipowicz,Putniki,,,,да
-RDS-K-0204,,95об,1769-05-16,1769,Д,Marianna,,? Jan Hrablykow,Teodora,Hrablykow,Wołodźki,,,,да
-RDS-K-0205,,95об,1769-05-27,1769,Д,Marianna,,Franciszek Rabuszko,Anna,Rabuszko,Wołodźki,,,,да
-RDS-K-0206,,96,1769-06-15,1769,С,Bazyli,,Antoni Łytko,Marianna,Łytko,Guja,,,,да
-RDS-K-0207,,96об,1769-07-30,1769,С,Ignacy,,Jan Jaruk,Katarzyna Jaruk,Jaruk,Powiazyń,,,,да
-RDS-K-0208,,96об,1769-07-30,1769,С,Ignacy,,Kazimierz Zajkowski,Marianna,Zajkowski,Putniki,,,,да
-RDS-K-0209,,97,1769-08-10,1769,С,Wawrzyniec,,Bazyli Rabuszko,Katarzyna,Rabuszko,Wołodźki,Józef Rabuszko,Anna Stanowska,,да
-RDS-K-0210,,97,1769-08-15,1769,С,Ludwik,,Michał Zajkowski,Agata,Zajkowski,Wołoki,,,,да
-RDS-K-0211,,97об,1769-10-08,1769,С,Tadeusz (Tadeusz),,Andrzej Jaruk,Zofia,Jaruk,Powiazyń,,,,да
-RDS-K-0212,,98,1769-10-29,1769,Д,Magdalena,,Jaubiet? Romaszkiewicz,Marianna,Romaszkiewicz,Rogowo,,,,да
-RDS-K-0213,,98об,1769-11-30,1769,С,Bazyli,,Andrzej Jaruk,Agata,Jaruk,Powiazyń,,,,да
-RDS-K-0214,,98об,1769-12-03,1769,Д,Barbara,,Piotr Kunicki,Anna,Kunicki,Powiazyń,,,,да
-RDS-K-0215,,99,1769-12-19,1769,С,Mikołaj,,Paweł Bułach,Anna,Bułach,Powiazyń,,,,да
-RDS-K-0216,,100,1770-01-19,1770,С,Paweł,,Franciszek Rabuszko,Regina,Rabuszko,Powiazyń,,,,да
-RDS-K-0217,,101об,1770-05-27,1770,С,Stanisław,,Ignacy Kunicki,Julia,Kunicki,Powiazyń,,,,да
-RDS-K-0218,,102,1770-07-02,1770,С,Piotr,,Jerzy Jaruk,Marianna,Jaruk,Wołodźki,,,,да
-RDS-K-0219,,102,1770-07-14,1770,Д,Magdalena,,Bartłomiej Kunicki,Klara,Kunicki,Powiazyń,,,,да
-RDS-K-0220,,103,1770-08-20,1770,Д,Elżbieta,,Joachim Narubień,Marianna,Narubień,Wołoki,,,,да
-RDS-K-0221,,103,1770-09-21,1770,С,Michał,,Jerzy Rabuszko,Aleksandra,Rabuszko,Wołodźki,,,,да
-RDS-K-0222,,103об,1770-10-20,1770,С,Joachim,,Piotr Rabuszko,Elżbieta,Rabuszko,Wołodźki,,,,да
-RDS-K-0223,,103об,1770-10-25,1770,С,Józef,,Andrzej Bułach,Aksenia (Auxenia),Bułach,Powiazyń,,,,да
-RDS-K-0224,,104об,1771-01-13,1771,Д,Róża,,Jakub Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да
-RDS-K-0225,,108,1771-06-09,1771,Д,Agata,,Franciszek Rabuszko,Regina,Rabuszko,Wołodźki,,,,да
-RDS-K-0226,,108,1771-06-10,1771,Д,Elżbieta,,Antoni Rabuszko,Konstancja,Rabuszko,Wołodźki,,,,да
-RDS-K-0227,,109,1771-10-16,1771,Д,Katarzyna,,Stefan Gołub,Marianna,Gołub,Wołodźki,,,,да
-RDS-K-0228,,110,1771-12-18,1771,С,Jan,,Antoni Narubień,Agnieszka,Narubień,Wołoki,,,,да
-RDS-K-0229,,110об,1772-02-06,1772,С,Józef,,Jan Narubień,Marianna,Narubień,Wołoki,,,,да
-RDS-K-0230,,111об,1772-02-22,1772,С,Kazimierz,,Maciej Rabuszko,Dorota,Rabuszko,Wołodźki,,,,да
-RDS-K-0231,,111об,1772-03-10,1772,Д,Franciszka,,Tomasz Zinkiewicz,Katarzyna,Zinkiewicz,Putniki,,,,да
-RDS-K-0232,,112,1772-03-19,1772,Д,Marta,,Paweł Jaruk,Marianna,Jaruk,Putniki,,,,да
-RDS-K-0233,,112,1772-03-25,1772,С,Grzegorz,,Franciszek Rabuszko,Anna,Rabuszko,Wołodźki,,,,да
-RDS-K-0234,,113об,1772-08-09,1772,С,Wawrzyniec,,Ignacy Kunicki,Julia,Kunicki,Powiazyń,,,,да
-RDS-K-0235,,114,1772-09-06,1772,С,Stefan,,Kazimierz Zajkowski,Marianna,Zajkowski,Putniki,,,,да
-RDS-K-0236,,114об,1772-09-13,1772,Д,Anna,,Michał Rabuszko,Marianna,Rabuszko,Wazgiły,,,,да
-RDS-K-0237,,114об,1772-10-13,1772,С,Michał,,Andrzej Rabuszko,Anastazja,Rabuszko,Griczeniaty,,,,да
-RDS-K-0238,,103,1772-10-24,1772,С,Michał,,Jerzy Rabuszko,Aleksandra,Rabuszko,Wołodźki,,,,да
-RDS-K-0239,,115,1772-02-22,1772,С,Kazimierz,,Jan Kononczyk,Krystyna,Kononczyk,Putniki,,,,да
-RDS-K-0240,,115об,1772-12-06,1772,С,Mikołaj,,Piotr Rabuszko,Elżbieta,Rabuszko,Wołodźki,,,,да
-RDS-K-0241,,118,1773-03-28,1773,С,Benedykt,,Piotr Kunicki,Anna,Kunicki,Powiazyń,,,,да
-RDS-K-0242,,118,1773-04-30,1773,С,Józef,,Jakub Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да
-RDS-K-0243,,119,1773-07-11,1773,С,Jakub,,Maciej Zajkowski,Agata,Zajkowski,Powiazyń,,,,да
-RDS-K-0244,,119об,1773-07-30,1773,С,Jakub,,Michał Rabuszko,Marianna,Rabuszko,Wołodźki,,,,да
-RDS-K-0245,,119об,1773-12-24,1773,Д,Katarzyna,,Piotr Kunicki,Julia,Kunicki,Powiazyń,,,,да
-RDS-K-0246,,,1774,1774,,,,,,,,,,,да
-RDS-K-0247,,124об,1776-07-10,1776,С,Konstanty,,Antoni Witkowski,Anna,Witkowski,Wiazyń,,,,да
-RDS-K-0248,,125,1776-07-24,1776,Д,Marianna,,Mikołaj Bułach,Magdalena,Bułach,Powiazyń,,,,да
-RDS-K-0249,,125,1776-07-25,1776,С,Jakub,,Andrzej Nosihow?,Agata,Nosihow?,Powiazyń,,,,да
-RDS-K-0250,,125,1776-08-04,1776,Д,Krystyna,,Tadeusz Rymaszewicz,Anastazja,Rymaszewicz,Wazgiły,,,,да
-RDS-K-0251,,125об,1776-08-25,1776,С,Jakub,,Andrzej Jaruk,Zofia,Jaruk,Powiazyń,,,,да
-RDS-K-0252,,126об,1776-10-16,1776,С,Tomasz,,Joachim Kuziukiewicz,Anastazja,Kuziukiewicz,Rakowcy,,,,да
-RDS-K-0253,,127об,1776-12-12,1776,С,Andrzej,,Szymon Jaruk,Julia,Jaruk,Wołodźki,,,,да
-RDS-K-0254,,129об,1777-09-28,1777,Д,Zofia,,Piotr Jaruk,Katarzyna,Jaruk,Powiazyń,,,,да
-RDS-K-0255,,134об,1780-01-30,1780,Д,Agnieszka,,Piotr Kunicki,Anna,Kunicki,Powiazyń,,,,да
-RDS-K-0256,,135,1780-04-04,1780,Д,Katarzyna,,Michał Rabuszko,Marianna,Rabuszko,Wołodźki,,,,да
-RDS-K-0257,,135об,1780-06-18,1780,С,Jan,,Franciszek Rabuszko,Regina,Rabuszko,Wołodźki,,,,да
-RDS-K-0258,,136об,1780-09-10,1780,С,Mikołaj,,Antoni Narbut?,Agnieszka,Narbut?,Wołoki,,,,да
-RDS-K-0259,,136об,1780-11-16,1780,С,Marcin,,Mikołaj Bułach,Róża,Bułach,Powiazyń,,,,да
-RDS-K-0260,,137,1781-02-08,1781,С,Jan,,Jan Kunicki,Konstancja,Kunicki,Powiazyń,,,,да
-RDS-K-0261,,139,1781-10-21,1781,С,Stefan,,Jakub Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да
-RDS-K-0262,,139об,1781-11-24,1781,С,Teodor,,Marcin Bułach,Agata,Bułach,Powiazyń,,,,да
-RDS-K-0263,,139об,1781-11-24,1781,С,Mikołaj,,Antoni Raczkowski,Krystyna,Raczkowski,Grini,,,,да
-RDS-K-0264,,139об,1781-12-24,1781,С,Jan,,Jan Kunicki,Marianna,Kunicki,Powiazyń,,,,да
-RDS-K-0265,,139об,1782-01-27,1782,С,Paweł,,Józef Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да
-RDS-K-0266,,140,1782-03-06,1782,С,Kazimierz,,Wawrzyniec Kunicki,Klara,Kunicki,Powiazyń,,,,да
-RDS-K-0267,,142об,1782-11-17,1782,Д,Marianna,,Piotr Rabuszko,Elżbieta,Rabuszko,Wołodźki,,,,да
-RDS-K-0268,,143,1783-02-02,1783,С,Antoni,,Szymon Jaruk,Julia,Jaruk,Wołodźki,,,,да
-RDS-K-0269,,143об,1783-02-26,1783,С,Marcin,,Antoni Bułach,Marianna,Bułach,Powiazyń,,,,да
-RDS-K-0270,,143об,1783-03-25,1783,С,Antoni,,Stanisław Dworecki,Anna,Dworecki,Szczemietowszczyna,,,,да
-RDS-K-0271,,144,1783-05-10,1783,Д,Anna,,Ignacy Kunicki,Julia,Kunicki,Powiazyń,,,,да
-RDS-K-0272,,144,1783-05-25,1783,Д,Agata,,Piotr Jaruk,Katarzyna,Jaruk,Powiazyń,,,,да
-RDS-K-0273,,144,1783-06-03,1783,С,Józef,,Jan Kunicki,Katarzyna,Kunicki,Powiazyń,,,,да
-RDS-K-0274,,144об,1783-07-02,1783,С,Piotr,,Jan Romaszkiewicz,Helena,Romaszkiewicz,Wazgiły,,,,да
-RDS-K-0275,,144об,1783-07-07,1783,С,Piotr,,Andrzej Jaruk,Agata,Jaruk,Powiazyń,,,,да
-RDS-K-0276,,144об,1783-07-13,1783,Д,Marianna,,Tadeusz Romaszkiewicz,Anastazja,Romaszkiewicz,Wazgiły,,,,да
-RDS-K-0277,,145об,1783-11-06,1783,Д,Barbara,,Filip Kunicki,Anna,Kunicki,Powiazyń,,,,да
-RDS-K-0278,,146,1783-12-31,1783,С,Daniel,,Piotr Kunicki,Anna,Kunicki,Powiazyń,,,,да
-RDS-K-0279,,147,1784-04-13,1784,Д,Bogumiła,,Bazyli Rabuszko,Anna,Rabuszko,Wołodźki,,,,да
-RDS-K-0280,,148,1784-07-18,1784,Д,Anna,,Józef Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да
-RDS-K-0281,,148об,1784-08-09,1784,С,Tomasz,,Kazimierz Rabuszko,Apolonia,Rabuszko,Wołodźki,,,,да
-RDS-K-0282,,149,1784-09-18,1784,С,Maciej,,Jeży/Łuka? Zajkowski,Magdalena,Zajkowski,Putniki,,,,да
-RDS-K-0283,,149об,1784-12-11,1784,Д,Katarzyna,,Stefan Rabuszko,Róża,Rabuszko,Wołodźki,,,,да
-RDS-K-0284,,151,1785-03-25,1785,С,Józef,,Mikołaj Raczkowski,Anna Rabuszko,Raczkowski,Grini,,,,да
-RDS-K-0285,,152,1785-07-25,1785,С,Ignacy,,Michał Rabuszko,Marianna,Rabuszko,Wołodźki,,,,да
-RDS-K-0286,,152об,1785-09-04,1785,Д,Helena,,Marcin Bułach,Agata,Bułach,Powiazyń,,,,да
-RDS-K-0287,,153,1785-11-20,1785,С,Stanisław,,Stefan Zajkowski,Eudokia,Zajkowski,Putniki,,,,да
-RDS-K-0288,,153об,1786-01-01,1786,Д,Marianna,,Filip Kunicki,Anna,Kunicki,Powiazyń,,,,да
-RDS-K-0289,,156,1786-01-26,1786,С,Piotr,,Tomasz Rabuszko,Marianna,Rabuszko,Wołodźki,,,,да
-RDS-K-0290,,156,1786-02-28,1786,С,Jan,,Szymon Jaruk,Julia,Jaruk,Putniki,,,,да
-RDS-K-0291,,156об,1786-04-09,1786,Д,Helena,,Stefan Rabuszko,Róża,Rabuszko,Wołodźki,,,,да
-RDS-K-0292,,158,1786-10-05,1786,С,Maciej,,Jerzy? Zajkowski,Magdalena,Zajkowski,Putniki,,,,да
-RDS-K-0293,,158,1786-10-29,1786,С,Michał,,Stefan Niechajczyk,Eudokia,Niechajczyk,Gurnowicze,Paweł Rusak,Anna Tkaczewna,,да
-RDS-K-0294,,158об,1786-11-20,1786,С,Andrzej,,Jan Kunicki,Eudokia,Kunicki,Powiazyń,,,,да
-RDS-K-0295,,158об,1787-01-14,1787,Д,Marianna,,Bazyli Rabuszko,Elżbieta,Rabuszko,Wołodźki,,,,да
-RDS-K-0296,,159,1787-01-30,1787,Д,Marianna,,Jakub Rabuszko,Marianna,Rabuszko,Wołodźki,,,,да
-RDS-K-0297,,159об,1787-03-06,1787,С,Kazimierz,,Wawrzyniec Jaruk,Marta,Jaruk,Powiazyń,,,,да
-RDS-K-0298,,159об,1787-03-11,1787,Д,Anna,,Józef Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да
-RDS-K-0299,,160,1787-04-22,1787,С,Franciszek,,Maksym Jarmol,Klara,Jarmol,Wołodźki,,,,да
-RDS-K-0300,,161об,1787-11-11,1787,С,Marcin,,Bazyli Rabuszko,Anna,Rabuszko,Wołodźki,,,,да
-RDS-K-0301,,161об,1787-11-11,1787,С,Marcin,,Jan Bułach,Klara,Bułach,Powiazyń,,,,да
-RDS-K-0302,,161об,1787-11-23,1787,С,Paweł,,Justyn Kononczyk,Klara,Kononczyk,Putniki,,,,да
-RDS-K-0303,,161об,1787-12-04,1787,Д,Apolonia,,Stefan Rabuszko,Róża,Rabuszko,Wołodźki,,,,да
-RDS-K-0304,,162,1787-12-20,1787,С,Daniel,,Kazimierz Rabuszko,Marcela,Rabuszko,Dekszniany,,,,да
-RDS-K-0305,,162,1788-02-02,1788,С,Franciszek,,Paweł Gołub,Teresa,Gołub,Dekszniany,,,,да
-RDS-K-0306,,162об,1788-02-15,1788,С,Jan,,Paweł Romanowiczew?,Teodora,Romanowiczew?,Hanatopy,,,,да
-RDS-K-0307,,162об,1788-03-10,1788,Д,Marianna,,Jakub Dworecki,Katarzyna,Dworecki,Putniki,,,,да
-RDS-K-0308,,163,1788-04-22,1788,С,Piotr,,Filip Kunicki,Anna,Kunicki,Powiazyń,,,,да
-RDS-K-0309,,167,1789-07-19,1789,Д,Marianna,,Wawrzyniec Rabuszko,Anna,Rabuszko,Putniki,,,,да
-RDS-K-0310,,167об,1789-09-13,1789,Д,Marianna,,Józef Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да
-RDS-K-0311,,167об,1789-09-18,1789,С,Maciej,,Joachim Zinkiewicz,Marianna,Zinkiewicz,Szczerbiny,,,,да
-RDS-K-0312,,168,1789-11-08,1789,С,Andrzej,,Maksym? Rabuszko,Klara,Rabuszko,Wołodźki,,,,да
-RDS-K-0313,,168об,1790-01-17,1790,Д,Anna,,Stanisław Kononczyk,Konstancja Jaruk,Kononczyk,Putniki,,,,да
-RDS-K-0314,,169об,1790-03-27,1790,Д,Katarzyna,,Stanisław Kunicki,Anna Rudkowska,Kunicki,Powiazyń,,,,да
-RDS-K-0315,,170,1790-05-20,1790,С,Józef,,Marcin Bułach,Agata Hauryzanka?,Bułach,Powiazyń,,,,да
-RDS-K-0316,,170об,1790-08-01,1790,Д,Anna,,Paweł Kunicki,Apolonia,Kunicki,Powiazyń,,,,да
-RDS-K-0317,,170об,1790-08-01,1790,С,Maciej,,Stefan Rabuszko,Róża,Rabuszko,Wołodźki,,,,да
-RDS-K-0318,,171,1790-09-26,1790,С,Michał,,Stefan Zajkowski,Eudokia Szłojdowna,Zajkowski,Putniki,,,,да
-RDS-K-0319,,171,1790-10-10,1790,С,Michał,,Franciszek Rabuszko,Anna,Rabuszko,Wołodźki,,,,да
-RDS-K-0320,,171об,1790-11-13,1790,С,Marcin,,Jan Jarmol,Katarzyna,Jarmol,Putniki,,,,да
-RDS-K-0321,,173,1791-02-13,1791,Д,Marianna,,Wawrzyniec Kunicki,Julia,Kunicki,Putniki,,,,да
-RDS-K-0322,,173,1791-02-27,1791,Д,Helena,,Filip Kunicki,Anna,Kunicki,Powiazyń,,,,да
-RDS-K-0323,,173,1791-03-13,1791,С,Paweł,,Bazyli Rabuszko,Anna,Rabuszko,Wołodźki,,,,да
-RDS-K-0324,,173об,1791-03-25,1791,С,Franciszek,,Bazyli Rabuszko,Elżbieta,Rabuszko,Wołodźki,,,,да
-RDS-K-0325,,175,1791-11-06,1791,С,Stanisław,,Marcin Rabuszko,Teresa,Rabuszko,Wołodźki,,,,да
-RDS-K-0326,,175об,1792-11-01,1792,С,Stefan,,Jan Kunicki,Eudokia,Kunicki,Powiazyń,,,,да
-RDS-K-0327,,176,1792-02-12,1792,Д,Katarzyna,,Hieronim Kuziukiewicz,Agata Kunicka,Kuziukiewicz,Powiazyń,,,,да
-RDS-K-0328,,176об,1792-03-04,1792,С,Kazimierz,,Marcin Jasztel,Róża,Jasztel,Wołodźki,,,,да
-RDS-K-0329,,176об,1792-03-19,1792,С,Franciszek,,Józef Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да
-RDS-K-0330,,177об,1792-05-20,1792,С,Piotr,,Antoni Zajkowski,Marcela,Zajkowski,Powiazyń,,,,да
-RDS-K-0331,,179,1792-10-18,1792,С,Julian?,,Józef Zienkiewicz,Regina,Zienkiewicz,Wołodźki,,,,да
-RDS-K-0332,,180,1792-12-26,1792,Д,Ewa,,Filip Dworecki,Ewa,Dworecki,Putniki,,,,да
-RDS-K-0333,,179об,1793-06-30,1793,Д,Agata,,Andrzej Jemienczuk(?),Prakseda,Jemienczuk(?),Nowyj dwor,Adam Rak,Magdalena Mamczycowna,,да
-RDS-K-0334,,179об,1793-06-30,1793,Д,Elżbieta,,Andrzej Kaspierowicz,Marianna Dolinska,Kaspierowicz,Radoszkowicze,Jakub Kulikowski,Anna Lichodejewska; Marianna Rubkowa,,да
-RDS-K-0335,,179об,1793-07-03,1793,С,Piotr,,Jan Szczerbina,Anna Łozowska,Szczerbina,Szczerbiny,Maciej Szwiedko,Katarzyna Kołontajewa,,да
-RDS-K-0336,,179об,1793-07-14,1793,С,Jan,,Joachim Jaruk,Katarzyna,Jaruk,Putniki,Mikołaj Klucznik,Marianna Skorikowa,,да
-RDS-K-0337,,179об,1793-07-21,1793,С,Wincenty,,Stefan Paszkiewicz,Anna Sielicka,Paszkiewicz,Radoszkowicze,Jan Rudkowski; Jerzy Prokopowicz,Rozalia Bielicka; Rozalia Wolska,,да
-RDS-K-0338,,179об,1793-07-22,1793,С,Ignacy,,Jakub Bułach,Marianna,Bułach,Cyganowo,Antoni Chwieńko,Magdalena Zaleska(?),,да
-RDS-K-0339,,179об,1793-08-04,1793,С,Ignacy,,Stefan Stawinski,Teofila Młodiankowna,Stawinski,Migowka,Paweł Gołubowicz,Marianna Grudinska,,да
-RDS-K-0340,,179об,1793-08-04,1793,С,Maciej,,Dominik Kluj,Prakseda Komarowna,Kluj,Jermaki,Jan Kluj; Marek Zaleski,Marianna Buczowna(?); Anna Klujewa,,да
-RDS-K-0341,,179об,1793-08-04,1793,Д,Anna,,Bazyli Zienkiewicz,Małgorzata Łumkiewicz(?),Zienkiewicz,Radoszkowicze,Michał Stankiewicz,Klara Kraczkowska,,да
-RDS-K-0342,,179об,1793-08-06,1793,С,Ignacy,,Maciej Pietlicki,Marianna Chmiłanowna(?),Pietlicki,Szczerbiny,Joachim Piłakiewicz(?),Marianna Szypniewa(?),,да
-RDS-K-0343,,179об,1793-08-17,1793,С,Bartłomiej,,Ignacy Pietlicki,Magdalena,Pietlicki,Szczerbiny,Roman Starodub,Anna Łozowszczanka,,да
-RDS-K-0344,,179об,1793-08-18,1793,Д,Katarzyna,,Stanisław Kunicki,Franciszka Rudkowska,Kunicki,Radoszkowicze,Franciszek Mickiewicz(?); Andrzej Szczasnyj,Katarzyna Arasimowiczewa(?); Apolonia Jurkiewicz,,да
-RDS-K-0345,,179об,1793-08-25,1793,С,Bartłomiej Franciszek,,Franciszek Pielicki,Anastazja Ziwinowna(?),Pielicki,Szczerbiny,Tadeusz Pietlicki,Marianna Lipnicka,,да
-RDS-K-0346,,179об,1793-09-01,1793,С,Bartłomiej,,Paweł Gołubowicz,Agata,Gołubowicz,Migowka,Grigor Gołubowicz,Eudokia Gołubowiczewna,,да
-RDS-K-0347,,179об,1793-09-05,1793,С,Michał,,Felicjan Zaleski,Scholastyka,Zaleski,Radoszkowicze,Michał Stefanowicz; Aleksander Dulkiewicz; Stefan Cywinski(?),Marianna Sadowska; Helena Kalendowa; Marianna Cynowska,,да
-RDS-K-0348,,179об,1793-09-06,1793,Д,Ewa,,Michał Stackiewicz(?),,Stackiewicz(?),Manujły,Antoni Waszkiewicz,Krystyna Pietraszkiewiczowna,,да
-RDS-K-0349,,179об,1793-09-07,1793,С,Michał,,Paweł Szwiedko,Anna Szyłakowa,Szwiedko,Szczerbiny,Antoni Lipień,Ewa Szwiedkowa,,да
-RDS-K-0350,,179об,,,,,,,,,,,,,да
-RDS-K-0351,,179об,1796-01-03,1796,С,Józef,,Felicjan Anuszkiewicz,Antonina Gorska,Anuszkiewicz,Radoszkowicze,Michał Iwaszkiewicz,Helena Szwiednicka; Zakrzewska,,да
-RDS-K-0352,,179об,1793-01-05,1793,С,Józef,,Stanisław Garasimowicz,Katarzyna Szczasnowna,Garasimowicz,Radoszkowicze,Bazyli Rudkowski; Mikołaj Szczasnyj,Agata Narbutowiczewa; Katarzyna Kraczkowska,,да
-RDS-K-0353,,180,1793-01-06,1793,Д,Marianna,,Franciszek Rabuszko,Anna,Rabuszko,,Wołodźki,,,да
-RDS-K-0354,,180,1793-01-06,1793,Д,Anna,,Wawrzyniec Kunicki,Julia Malinowska,Kunicki,,Powiazyń,,,да
-RDS-K-0355,,180об,1793-02-11,1793,Д,Apolonia,,Paweł Gołub,Teresa Jaruk,Gołub,,Wojteli,,,да
-RDS-K-0356,,182,1793-06-16,1793,С,Antoni,,Stefan Rabuszko,Rozalia. Krestil: Jan Wolski. Wolska,Rabuszko,,Wołodźki,,,да
-RDS-K-0357,,184,1793-11-28,1793,С,Stanisław,,Tadeusz Zajkowski,Justyna Huclzinowiczowna/Kudzikowiczewna?,Zajkowski,,Putniki,,,да
-RDS-K-0358,,184,1794-02-09,1794,С,Jan,,Hieronim Kuziukowicz,Agata,Kuziukowicz,,Powiazyń,,,да
-RDS-K-0359,,185,1794-07-25,1794,Д,Anna,,Józef Rabuszko,Katarzyna Jzewedkowna?,Rabuszko,,Wołodźki,,,да
-RDS-K-0360,,186,1794-11-25,1794,С,Stanisław,,Wawrzyniec Zienkiewicz,Anna Rabuszko,Zienkiewicz,,Putniki,,,да
-RDS-K-0361,,186,1794-12-02,1794,С,Jakub,,Jerzy Rabuszko,Eufrozyna Zajkowska,Rabuszko,,Wołodźki,,,да
-RDS-K-0362,,186об,1794-12-06,1794,С,Andrzej,,Bazyli Rabuszko,Elżbieta Stanowska,Rabuszko,,Wołodźki,,,да
-RDS-K-0363,,187об,1795-07-19,1795,С,Malgonitam?,,Tomasz Zajkowski,Agata Kuziukowicz,Zajkowski,,Putniki,,,да
-RDS-K-0364,,187об,1795-07-19,1795,С,Tomasz,,Franciszek Rabuszko,Anna,Rabuszko,,Wołodźki,,,да
-RDS-K-0365,,188,1795-08-30,1795,С,Józef,,Wawrzyniec Kunicki,Julia Malinowska,Kunicki,,Powiazyń,,,да
-RDS-K-0366,,188,1795-09-06,1795,С,Joachim,,Justyn Kononczyk,Katarzyna Jaruk,Kononczyk,,Putniki,,,да
-RDS-K-0367,,188об,1795-11-01,1795,С,Karol,,Marcin Rabuszko,Teresa Bułach,Rabuszko,,Wołodźki,,,да
-RDS-K-0368,,188об,1795-11-01,1795,Д,Róża,,Karol Rabuszko,Prakseda Shzryhowna?,Rabuszko,Wołodźki,,,,да
-RDS-K-0369,,189,1795-11-29,1795,С,Andrzej,,Jerzy Zajkowski,Dorota Witkowska,Zajkowski,Putniki,,,,да
-RDS-K-0370,,189об,1796-01-11,1796,С,Antoni,,Józefa Sincewicz,Magdaleny Pileckiej,Sincewicz,Radoszkowicze,Tadeusz Zygarewicz; Józef Cynowski,Barbara Zygarewska; Magdalena Bildziukiewiczowna,,да
-RDS-K-0371,,189об,1796-01-14,1796,Д,Katarzyna,,Kazimiera Trycz,Apolonia Kottowna(?),Trycz,Grini,Michał Kriwonos,Agata Kriwonowiczewna,,да
-RDS-K-0372,,189об,1796-01-21,1796,С,Hieronim,,Tomasz Polaszczuk,Barbara Saczkowna(?),Polaszczuk,Gołowacze,Franciszek Szynkiewicz,Marianna Dragunowna,,да
-RDS-K-0373,,189об,1796-01-24,1796,С,Wincenty,,Jerzy Gołubowicz,Marianna Kulanowna,Gołubowicz,Migowka,Franciszek Szaszkowski,Katarzyna Gołubowiczowna,,да
-RDS-K-0374,,189об,1796-01-24,1796,С,Tymoteusz,,Jan Rak,Anastazja Kriwonosowna,Rak,Kosacze,Józef Mamczyc,Agata Sakowiczewa,,да
-RDS-K-0375,,189об,1796-01-25,1796,С,Józef i Tadeusz,,Antoni Ga..wicz,Ludwika Saukowska,Ga..wicz,Radoszkowicze,Antoni Piasiecki(?); Klemiens Iwaszkiewicz,Barbara Zagorewska; Katarzyna Sajkowska,,да
-RDS-K-0376,,189об,1796-01-30,1796,Д,Dorota,,Franciszek Stanowski,Agata Ło..kowna,Stanowski,Nowyj dwor,Antoni Zimnicki,Marianna Kaspierowiczewa,,да
-RDS-K-0377,,189об,1796-02-01,1796,Д,Brygida,,Maksymilian Dorożko,Prakseda Oszechewiczowna,Dorożko,Sieledczyki,Jan Daszko,Marta Kosiakowa(?),,да
-RDS-K-0378,,189об,1796-02-02,1796,С,Michał,,Kazimierz Rabuszka,Klara Szymanska,Rabuszka,Wołodźki,Mateusz Kukiel(?); Teofila Nunuwiczewa(?),Kasper Rabuszka; Marcełła Rabuszkowa,,да
-RDS-K-0379,,189об,1796-02-09,1796,С,Marcin i Teodor,,Kazimierz Swientorzecki,Oranowska Tiła(?),Swientorzecki,Bierucz (?),Kiriłl Oranowski; Mikołaj Oranowski; Ludwik Stocki; Stanisław Swientorzecki; Kazimierz Wysocki,Marianna Turska; Justyna Wajkowska; Judita Stocka; Marianna Stocka; Wincenta Stocka,,да
-RDS-K-0380,,189об,1796-02-13,1796,Д,Anna,,Marek Zardecki,Anna,Zardecki,Szczoki,,Benedykt Szczerbina; Rozalia Wierbicka,,да
-RDS-K-0381,,189об,1796-02-14,1796,Д,Eufrozyna,,Jan Za…,Anna Łozowska,Za…,Szczoki,Fracyszk Witkowski,Agata Łobaczewska,,да
-RDS-K-0382,,189об,1796-02-14,1796,Д,Dorota,,Stefan Rabuszka,Rozalia Wolska,Rabuszka,Wołodźki,Jan Wolski,Elżbieta Rabuszkowa,,да
-RDS-K-0383,,189об,1796-02-18,1796,С,Kazimierz Jan,,Dominik Żyżemski,Antonina Oziembłowska,Żyżemski,,Joachim Jurwinski(?),Katarzyna Żyżemska,,да
-RDS-K-0384,,190,1796-02-24,1796,С,Maciej,,Paweł Kunicki,Apolonia Chwieńko,Kunicki,Powiazyń,,,,да
-RDS-K-0385,,190,1796-03-13,1796,С,Grzegorz,,Jan Bułach,Klara Wariwoda,Bułach,Powiazyń,,,,да
-RDS-K-0386,,191,1796-06-12,1796,Д,Ewa,,Józef Rabuszko,Katarzyna Szwiedkowna?,Rabuszko,Wołodźki,,,,да
-RDS-K-0387,,191,1796-07-06,1796,С,Paweł,,Mikołaj Gurman,Helena,Gurman,Ponicze,,,,да
-RDS-K-0388,,191,1796-07-10,1796,С,Piotr,,Szymon Jaruk,Eudokia Stepanowicz,Jaruk,Wołodźki,,,,да
-RDS-K-0389,,192,1796-10-02,1796,С,Michał,,Jan Jaruk,Krystyna,Jaruk,Wołodźki,,,,да
-RDS-K-0390,,192об,1796-10-22,1796,С,Jenpiam?,,Hieronim Kuziukowicz,Agata,Kuziukowicz,Powiazyń,,,,да
-RDS-K-0391,,192об,1796-11-13,1796,С,Szymon,,Tomasz Rabuszko,Marianna,Rabuszko,Wołodźki,,,,да
-RDS-K-0392,,192об,1796-11-15,1796,С,Stanisław,,Wawrzyniec Kunicki,Helena,Kunicki,Powiazyń,,,,да
-RDS-K-0393,,193,1796-12-14,1796,Д,Barbara,,Bazyli Rabuszko,Elżbieta,Rabuszko,Powiazyń,,,,да
-RDS-K-0394,,193,1796-12-17,1796,С,Tomasz,,Jan Kunicki,Eudokia,Kunicki,Wołodźki,,,,да
-RDS-K-0395,,193,1796-12-19,1796,С,Tomasz,,Stefan Zajkowski,Prakseda,Zajkowski,Putniki,,,,да
-RDS-K-0396,,193об,1797-01-04,1797,С,Konstanty,,Jerzy Rabuszko,Franciszka,Rabuszko,Wołodźki,,,,да
-RDS-K-0397,,194об,1797-04-04,1797,Д,Ewa,,Tomasz Dworecki,Teresa,Dworecki,Putniki,,,,да
-RDS-K-0398,,196об,1797-10-17,1797,С,Stanisław,,Jerzy Dworecki,Marianna,Dworecki,Putniki,,,,да
-RDS-K-0399,,196об,1797-11-08,1797,Д,Marianna,,Stanisław Kunicki,Apolonia,Kunicki,Powiazyń,,,,да
-RDS-K-0400,,197,1797-11-26,1797,Д,Katarzyna,,Franciszek Rabuszko,Anna,Rabuszko,Wołodźki,,,,да
-RDS-K-0401,,197,1797-12-13,1797,С,Tomasz,,Kazimierz Rabuszko,Anna,Rabuszko,Wołodźki,,,,да
+ID,№,Лист,Дата,Год,Пол,Имя ребёнка,Имя при миропомазании,Отец,Мать,Фамилия (как в книге),Деревня / откуда кумовья,Восприемник,Восприемница,Дата рождения,Проверено,Занятие отца
+RDS-K-0001,1,209,1750-12-20,1750,М,Thomas,,Antoni Czartowicz,Nastasia,Czartowicz,Chocianowszczyzna,Casimirus Jurkiewicz,Rosalia Pilecka,,да,
+RDS-K-0002,2,210об,1752-08-11,1752,М,Laurentius,,Josephus Bielakowicz,Caecilia,Bielakowicz,civitas Radoszkowicze,Romanus Gilewski,Elisabetha Jumska?,,да,
+RDS-K-0003,,1,1740-07-06,1740,С,Jerzy,,Józef Bildziukiewicz,Krystyna(?),Bildziukiewicz,,,,,да,
+RDS-K-0004,,1,1747-06-24,1747,С,Jan,,Antoni Kunicki,Barbara,Kunicki,,,,,да,
+RDS-K-0005,,1,1747-06-26,1747,С,Jan,,Ludwik Plewako,Eleonora,Plewako,,,,,да,
+RDS-K-0006,,1,1747-06-26,1747,Д,Róża,,Wawrzyniec Kolenda,Eufrozyna,Kolenda,,,,,да,
+RDS-K-0007,,1,1747-06-29,1747,С,Piotr,,Maciej Kunicki,Apolonia,Kunicki,,,,,да,
+RDS-K-0008,,1,1747-07-01,1747,Д,Marianna,,Aleksander Bakun,Helena,Bakun,,,,,да,
+RDS-K-0009,,1,1747-07-09,1747,С,Piotr,,Antoni Gorski,Tekla,Gorski,,,,,да,
+RDS-K-0010,,1,1747-07-09,1747,С,Piotr,,Teodor Leszczynski,Zofia,Leszczynski,,,,,да,
+RDS-K-0011,,1,1747-07-13,1747,С,Thado…,,Antoni Minokis…,Teresa,Minokis…,,,,,да,
+RDS-K-0012,,1,1747-07-16,1747,С,Jakub,,Piotr Oniezakiewicz,Pudentia,Oniezakiewicz,,,,,да,
+RDS-K-0013,,1,1747-07-16,1747,С,Franciszek,,Stanisław Oleszkiewicz,Klara,Oleszkiewicz,,,,,да,
+RDS-K-0014,,1об,1747-07-23,1747,С,Piotr,,Kasper Bułgak,Justyna,Bułgak,Powiazyń,Jan Tkaczuk,Konstancja Bułgakowa,,да,
+RDS-K-0015,,1об,1747-08-10,1747,С,Wawrzyniec,,Mikołaj Kunicki,Anna,Kunicki,Powiazyń,Matias Tkacz,Marianna Gilenska,,да,
+RDS-K-0016,,1об,1747-08-14,1747,С,Wawrzyniec,,Szymon Horavsza,Ewa,Horavsza,,Ignacy Horavsza,Zofia Boriskowna,,да,
+RDS-K-0017,,1об,1747-08-21,1747,Д,Konstancja,,Wawrzyniec (Kiszka?),Regina,(Kiszka?),Radoszkowicze,Stefan Oleszkiewicz,Marianna Jaworowska,,да,
+RDS-K-0018,,1об,1747-08-21,1747,С,Tomasz,,Jakub Szeilloio,Marianna,Szeilloio,Putniki,Kazimierz(?) Dworecki,Zuzana Dworecka,,да,
+RDS-K-0019,,1об,1747-08-25,1747,С,Kazimierz,,Jan Dworkowicz,Zofia,Dworkowicz,,Jerzy Loszezynski,Zofia Lauricka,,да,
+RDS-K-0020,,1об,1747-08-25,1747,Д,Róża,,Andrzej Bułgak,Anastazja,Bułgak,Powiazyń,Stefan Bułgak,Tekla Bułgakowna,,да,
+RDS-K-0021,,1об,1747-08-25,1747,С,Bartłomiej,,Stanisław Tkacz,Marianna,Tkacz,Powiazyń,Marcin Kunicki,Anna Potudzianka,,да,
+RDS-K-0022,,1об,1747-09-03,1747,Д,Róża,,Jan Wolskije,Katarzyna,Wolskije,Radoszkowicze,Antoni Wolski,Anna Wolska,,да,
+RDS-K-0023,,1об,,,,,,,,,,,,,да,
+RDS-K-0024,,2,1747-12-16,1747,Д,Agata,,Jerzy Zajkowski,Marta,Zajkowski,Putniki,Stefan Kanink,Konstancja Jasinska,,да,
+RDS-K-0025,,2,1747-12-17,1747,С,Tomasz,,Michał Kunicki,Krystyna,Kunicki,Powiazyń,,,,да,
+RDS-K-0026,,2,1747-12-26,1747,С,Elżbieta,,Paweł Rabuszka,Marianna,Rabuszka,Wołodźki,Kazimierz Jaruk,Marta Jarukaniczowna,,да,
+RDS-K-0027,,2,,,,,,,,,,,,,да,
+RDS-K-0028,,2,1748-01-05,1748,С,Mikołaj,,Józef Szniejder,Marianna,Szniejder,Migowka,,,,да,
+RDS-K-0029,,2,1750-02-15,1750,С,Jan,,Paweł Rabuszka,Marianna,Rabuszka,Wołodźki,Kazimierz Jaruk,Anna Rabuszczanka,,да,
+RDS-K-0030,,3,1750-03-19,1750,Д,Marianna,,Benedykt Stanowski,…,Stanowski,,Kazimierz Bar…,Zofia Dworecka,,да,
+RDS-K-0031,,5,1750-05-16,1750,С,Stanisław,,Michał Kunicki,Krystyna,Kunicki,Powiazyń,,,,да,
+RDS-K-0032,,5,1750-07-19,1750,С,Jan,,Jerzy Zajkowski(?),Marianna,Zajkowski(?),Putniki,Stefan Jaruk,Konstancja Dworecka,,да,
+RDS-K-0033,,6,1750-09-25,1750,Д,Anna,,Franciszek Dworecki,Marianna,Dworecki,Putniki,Adam Bildziuk,Kryśka Giorgina,,да,
+RDS-K-0034,,7об,1751-02-27,1751,С,Aleksander,,Nikodem Bułgak,Regina,Bułgak,,,,,да,
+RDS-K-0035,,8,1751-04-14,1751,Д,Anna,,Antoni Bułach,Marianna,Bułach,Powiazyń,,,,да,
+RDS-K-0036,,9об,1751-08-22,1751,С,Wawrzyniec,,Józef Szniejder,Ewa,Szniejder,Migowka,Michał Kapiełan,Szymka Malinkowa,,да,
+RDS-K-0037,,10об,1752-11-13,1752,Д,Anna,,Michał Kunicki,Krystyna,Kunicki,Powiazyń,,,,да,
+RDS-K-0038,,11,1753-11-18,1753,Д,Anna,,Andrzej Kunicki,Marianna,Kunicki,,,,,да,
+RDS-K-0039,,12об,1753-04-23,1753,Д,Katarzyna,,Franciszek Rabuszko,Anna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0040,,13об,1753-08-16,1753,Д,Magdalena,,Michał Kuziuk?,Helena,Kuziuk?,,,,,да,
+RDS-K-0041,,14,1753-11-01,1753,С,Marcin,,Antoni Bułach,Marianna,Bułach,Powiazyń,,,,да,
+RDS-K-0042,,14,1754-01-07,1754,С,Kasper,,Jan Bułach,Agata,Bułach,Putniki,,,,да,
+RDS-K-0043,,15,январь 1754,,С,Franciszek,,Jan Rockiewicz,Anna,Rockiewicz,Manujły,Jerzy Wasilewski,Anna Kułakowiczewa,,да,
+RDS-K-0044,,15,январь 1754,,С,Antoni,,(Fieńko) Kazimierz Chwynka,Marta,Chwynka,Głuszany,Kazimierz Kwicul(?),Marianna Chwieńkowa,,да,
+RDS-K-0045,,15,январь 1754,,Д,Elżbieta,,Mikołaj Mleczko,Marianna Bujewska,Mleczko,Pieciuli,Atanazy Mleczko,Regina Bujewska,,да,
+RDS-K-0046,,15,январь 1754,,С,Stanisław,,(Narbut?) Kazimierz Narubin,Agata,Narubin,Radoszkowicze,Ławrent Kalenda,Anna Nowicka,,да,
+RDS-K-0047,,15,январь 1754,,Д,Agnieszka,,Jerzy Szyłak,Felicjana Korzeniewska,Szyłak,Wołodźki,,Andrzej Rabuszka; Marianna Jurkowa,,да,
+RDS-K-0048,,15,январь 1754,,С,Antoni,,Kazimierz Filippowicz,Ewa(?) Kriwonosowna,Filippowicz,Rogowo,Adam Tricz,Teresa Kriwonosowa,,да,
+RDS-K-0049,,15,январь 1754,,С,Paweł,,Jan Jaruk,Katarzyna Kuzikowna,Jaruk,Wołodźki,Fabian Jaruk,Agata Rabuszkowna,,да,
+RDS-K-0050,,15,январь 1754,,С,Ludwik,,Józef Narubin,Katarzyna Racowna,Narubin,Włoki,Józef Bildziukiewicz,Agata Dulkiewicz,,да,
+RDS-K-0051,,20,1754-05-12,1754,Д,Anna,,Antoni Wolski,Zofia,Wolski,Dekszniany,,,,да,
+RDS-K-0052,,21,1754-07-07,1754,Д,Elżbieta,,Jan Jaruk,Prakseda,Jaruk,Powiazyń,Jan Jaruk,Marianna Jarukowna,,да,
+RDS-K-0053,,22,1754-08-08,1754,Д,Marianna,,Antoni Bułach,Marianna,Bułach,Powiazyń,,,,да,
+RDS-K-0054,,23,1754-11-14,1754,Д,Katarzyna,,Piotr Gurman,Eudokia,Gurman,Porewicze,,,,да,
+RDS-K-0055,,24,1755-02-24,1755,С,Jacek (?),,Antoni Jaruk,Katarzyna Jaruk,Jaruk,Powiazyń,,,,да,
+RDS-K-0056,,25,1755-05-11,1755,С,Stanisław,,Franciszek Dworecki,Marianna,Dworecki,Putniki,,,,да,
+RDS-K-0057,,25об,1755-06-29,1755,С,Paweł,,Piotr Jaruk,Marianna,Jaruk,Wołodźki,,,,да,
+RDS-K-0058,,25об,1755-06-29,1755,Д,Petronela,,Jerzy Zajkowski,Marianna,Zajkowski,Putniki,,,,да,
+RDS-K-0059,,26об,1755-09-08,1755,С,Jan,,Michał Wolski,Róża,Wolski,,,,,да,
+RDS-K-0060,,26об,1755-09-09,1755,С,Kazimierz,,Marianna Kunicka,,Kunicka,Powiazyń,,,,да,
+RDS-K-0061,,27,1755-09-11,1755,С,Mateusz,,Grzegorz Jaruk,Marta,Jaruk,Wołodźki,,,,да,
+RDS-K-0062,,27,1755-09-11,1755,Д,Marianna,,Dominik Romaszkiewicz,Agnieszka,Romaszkiewicz,,,,,да,
+RDS-K-0063,,28об,1755-12-19,1755,С,Mikołaj,,Jan Jaruk,Katarzyna,Jaruk,Powiazyń,,,,да,
+RDS-K-0064,,29,1755-12-30,1755,Д,Agnieszka,,Antoni Wolski,Marianna,Wolski,Radoszkowicze,,,,да,
+RDS-K-0065,,29,1756-01-15,1756,С,Jan,,Jan Jaruk,Proska,Jaruk,Powiazyń,,,,да,
+RDS-K-0066,,29об,1756-01-25,1756,Д,Agnieszka,,Józefa Zinkiewicz,Anna,Zinkiewicz,Tanielewo,,,,да,
+RDS-K-0067,,,5 апреля 1756,,С,Jerzy (?),,Joachim Pisaronok,Róża,Pisaronok,Wojteli,Jan Wołodkowicz,Katardżyna Pisaronkowa,,да,
+RDS-K-0068,,,6 апреля 1756,,Д,Anna,,Kazimierz Karalkiewicz,Eudokia Jarmoliczewna,Karalkiewicz,Powiazyń,Michał Karalkiewicz,Agata Kunicka,,да,
+RDS-K-0069,,,7 апреля 1756,,С,Kazimierz,,Maciej Kluj,Marianna Kułakowiczewna,Kluj,Jermaki,Tomasz Kułakowicz,Anna Wołynieżykowa,,да,
+RDS-K-0070,,,20 апреля 1756,,Д,Marianna,,Kazimierz Dowbysz,Katarzyna Iłlukowna,Dowbysz,Wołodźki,Piotr Jaksztel,Marta Kosiłowa,,да,
+RDS-K-0071,,,13 апреля 1756,,Д,Zofia,,Franciszek Garasimowicz,Barbara Kowaleszczykowna,Garasimowicz,Szałowy (?),Michał Nołyj(?),Zofia Malinowska,,да,
+RDS-K-0072,,,13 апреля 1756,,С,Kajetan,,Michał Cechanowski,Marianna Cechanowiczewna,Cechanowski,,,,,да,
+RDS-K-0073,,,26 апреля 1756,,Д,Agata,,Jan Jaruk,Apolonia Dublakowa,Jaruk,Powiazyń,Jan Jaruk,Anna Jarukowna,,да,
+RDS-K-0074,,,27 апреля 1756,,С,Piotr,,Michał Głuch,Konstancja Mażewska,Głuch,Radoszkowicze,Mikołaj Karenga,Agata Dulicka,,да,
+RDS-K-0075,,,1 мая 1756,,Д,Anna,,Szymon Kułakowicz,Marta Abramowa,Kułakowicz,Głuszany,Mikołaj Rakoc,Agata Łosiewa,,да,
+RDS-K-0076,,,2 мая 1756,,С,Jerzy,,Jan Dulewski,Marianna Chamusowiczewna(?),Dulewski,Radoszkowicze,Antoni Szymkiewicz,Marianna Kozłowna,,да,
+RDS-K-0077,,,2 мая 1756,,Д,Magdalena,,Jan Derwinczyk,Marianna Czyrakowa,Derwinczyk,Pieciuli,Tomasz Brijewski(?),Marianna Gołubowa,,да,
+RDS-K-0078,,,16 мая 1756,,Д,Katarzyna,,Maciej Bielski,Anna Wolska,Bielski,Radoszkowicze,Jerzy Spodoba,Anna Narbajewska(?),,да,
+RDS-K-0079,,,16 мая 1756,,Д,Agata,,Jerzy Szyłak,Felicjana Połubiska,Szyłak,Dekszniany,,Jerzy Rabuszka; Anastazja Rabuszkowa,,да,
+RDS-K-0080,,,16 мая 1756,,С,Stefan,,Stanisław Kułakowicz,Apolonia Awriszczenkowa(?),Kułakowicz,Głuszany,Jan Wariwoda,Zofia Kułakowiczewa,,да,
+RDS-K-0081,,,16 мая 1756,,Д,Anna,,Szymon Lewin,Apolonia Baburkowa,Lewin,Łomżyn,,Andrzej Baburka; Konstancja Kurskowa(?),,да,
+RDS-K-0082,,,26 мая 1756,,С,Jan,,Stefan Dzierbinski,Anna Dubowska,Dzierbinski,Wiazyń,Jakub Niechajczyk,Frużyna Szurpowa,,да,
+RDS-K-0083,,,26 мая 1756,,Д,Agata,,Andrzej Szeremiet,Felicjana Szczałuszczanka,Szeremiet,..jarbicze,Michał Churman(?),Regina Makolska,,да,
+RDS-K-0084,,,26 мая 1756,,С,Szymon,,Adam Trycz,Helena Pietlicka,Trycz,Zbarewicze,Józef Pietlicki,Katarzyna Kazakiewicz,,да,
+RDS-K-0085,,,10 июня 1756,,Д,Marianna,,Jan Klucznik,Marianna Połuwcowa(?),Klucznik,Bakszty,Maciej …,,,да,
+RDS-K-0086,,,14 июня 1756,,С,Antoni,,Jan Montyj(?),Marianna Kudrysowna,Montyj(?),nierazborczywo,Stefan Goranski,Tacjana(?) Graczewna,,да,
+RDS-K-0087,,,14 июня 1756,,Д,Helena,,Jakub Kołysko(?),Anna Chramowna,Kołysko(?),Syczewicze,Gierogi Rudź,Chwieńkowa,,да,
+RDS-K-0088,,,14 июня 1756,,С,Antoni,,Andrzej K…,Marianna …,K…,Dekszniany,Benedykt Ksieniewicz(?),Klara Cechanowska,,да,
+RDS-K-0089,,,14 июня 1756,,С,Piotr,,Jarmoł Wariwoda,Katarzyna,Wariwoda,Głuszany,Kazimierz Koziel,Anna Ancypierowiczowna,,да,
+RDS-K-0090,,,15 июня 1756,,С,Jan,,Piotr Pisaronok,Marianna Kus…owna,Pisaronok,Wojteli,Michał Bubusz,Helena Bubuszkowa,,да,
+RDS-K-0091,,,15 июня 1756,,С,Jan,,Kazimierz Kosiło,Marianna Dworecka,Kosiło,Putniki,Łukasz Konoczyk,Anastazja Dworecka,,да,
+RDS-K-0092,,,15 июня 1756,,Д,Marianna,,Maciej Kreszka(?),Marianna Chromowna,Kreszka(?),Syczywicze?,Kaspier Mamieczyk(?),Teodora Ławrinowna,,да,
+RDS-K-0093,,32об,1756-08-26,1756,С,Konstanty,,Stefan Bułach,Marianna,Bułach,Powiazyń,,,,да,
+RDS-K-0094,,34об,1757-04-13,1757,С,Jan,,Piotr Gurman,Eudokia,Gurman,Zbarewicze,Antoni (Dekszniany) Wolski,Eudokia Kaspierowicz,,да,
+RDS-K-0095,,36об,1757-10-02,1757,Д,Teresa,,Dominik Romaszkiewicz,Agnieszka,Romaszkiewicz,villa Kalzyn,,,,да,
+RDS-K-0096,,37,1757-12-04,1757,Д,Barbara,,Antoni Bułach,Marianna,Bułach,Powiazyń,,,,да,
+RDS-K-0097,,37,1757-12-06,1757,С,Mikołaj,,Jan Sajkowski,Katarzyna,Sajkowski,Radoszkowicze,,,,да,
+RDS-K-0098,,37,1757-12-08,1757,Д,Barbara,,Macei (Macieja?) Kunicki,,Kunicki,Powiazyń,,,,да,
+RDS-K-0099,,37об,1758-01-16,1758,С,Antoni,,Franciszka? Rabuszko,,Rabuszko,Wołodźki,,,,да,
+RDS-K-0100,,38об,1758-05-05,1758,С,Kazimierz,,Antoni Jaruk,Katarzyna,Jaruk,Powiazyń,,,,да,
+RDS-K-0101,,40,1758-09-07,1758,С,Maciej,,Jan Jaruk,Anna,Jaruk,Powiazyń,,,,да,
+RDS-K-0102,,41об,1759-01-06,1759,С,Kasper,,(Wojciecha?) Kunicka,,Kunicka,Powiazyń,,,,да,
+RDS-K-0103,,44,1759-07-06,1759,С,Jan,,Michał Gurman,Marianna,Gurman,Porewicze,,,,да,
+RDS-K-0104,,44об,1759-08-05,1759,Д,Kunegunda,,Michał Kunicki,Katarzyna,Kunicki,,,,,да,
+RDS-K-0105,,44об,1759-09-08,1759,Д,Marianna,,Michał Rabuszko,Agnieszka,Rabuszko,Wołodźki,,,,да,
+RDS-K-0106,,48об,1760-08-10,1760,С,Wawrzyniec,,Jan Jaruk,Katarzyna,Jaruk,Powiazyń,,,,да,
+RDS-K-0107,,49,1760-08-31,1760,С,Jan,,Antoni Bułach,Marianna,Bułach,Powiazyń,,,,да,
+RDS-K-0108,,49,1760-09-07,1760,С,Joachim,,Michał Dworecki,Marianna,Dworecki,Putniki,,,,да,
+RDS-K-0109,,50,1760-01-08,1760,Д,Brygida,,Bazyli Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0110,,51,1760-09-30,1760,Д,Julianna,,Franciszek Rabuszko,Regina,Rabuszko,Wołodźki,,,,да,
+RDS-K-0111,,51,1760-10-21,1760,С,Tharniam?,,Jan Jaruk,Helena,Jaruk,Powiazyń,,,,да,
+RDS-K-0112,,51об,1760-10-28,1760,С,Stefan,,Maciej Rabuszko,Dorota,Rabuszko,Wołodźki,Teodor Rabuszko,Marta Poykohiwosza?,,да,
+RDS-K-0113,,51об,1761-01-10,1761,С,Stefan,,Franciszek Rabuszko,Anna,Rabuszko,Wołodźki,Daniel Kuziukowicz,Mariana Barowna,,да,
+RDS-K-0114,,54,1761-06-07,1761,Д,Anna,,Tomasz Kunicki,Marianna,Kunicki,Powiazyń,,,,да,
+RDS-K-0115,,54об,1761-08-16,1761,С,Hyacynthum?,,Piotr Jaruk,Marianna,Jaruk,Wołodźki,,,,да,
+RDS-K-0116,,54об,1761-08-18,1761,Д,Magdalena,,Jan Gołubowicz,Ewa,Gołubowicz,,,,,да,
+RDS-K-0117,,55,1761-08-30,1761,С,Joachim,,Jan Zinkiewicz,Eufrozyna,Zinkiewicz,Tanielewo,,,,да,
+RDS-K-0118,,55,1761-09-18,1761,Д,Anna,,Bazyli Rabuszko,Konstancja,Rabuszko,Wołodźki,,,,да,
+RDS-K-0119,,55,1761-09-20,1761,С,Maciej,,Kazimierz Zajkowski,Marianna,Zajkowski,Putniki,,,,да,
+RDS-K-0120,,55,1761-09-20,1761,Д,Róża,,Jan Kononczyk,Martyna,Kononczyk,Putniki,,,,да,
+RDS-K-0121,,56об,1762-03-04,1762,С,Kazimierz,,Antoni Rabuszko,Konstancja,Rabuszko,Wołodźki,,,,да,
+RDS-K-0122,,56об,1762-03-07,1762,С,Franciszek,,Jakub Dworecki,Teodora,Dworecki,Szczemietowszczyna,,,,да,
+RDS-K-0123,,57об,1762-03-30,1762,Д,Brygida,,Jan Kononczyk,Marianna,Kononczyk,Putniki,,,,да,
+RDS-K-0124,,58,1762-05-02,1762,С,Filip,,Michał Dworecki,Marianna,Dworecki,,,,,да,
+RDS-K-0125,,58об,1762-06-29,1762,Д,Magdalena,,Bartłomiej Kunicki,Klara,Kunicki,Powiazyń,,,,да,
+RDS-K-0126,,58об,1762-07-04,1762,С,Filip,,Dominik Romaszkiewicz,Agnieszka,Romaszkiewicz,Kaszyh,,,,да,
+RDS-K-0127,,59,1762-07-10,1762,Д,Anna,,Jerzy Rabuszko,Helena,Rabuszko,Wołodźki,,,,да,
+RDS-K-0128,,,1762-08-30,1762,С,Joachim,,Jan Zienkiewicz,Eufrozyna,Zienkiewicz,Tanielewo,Piotr Gorelik; Awdokija Gorelik,,,да,
+RDS-K-0129,,,1762-08-30,1762,Д,Eudokia,,Jan Filippowicz,Marianna,Filippowicz,Radoszkowicze,Wawrzyniec Rajski,Franciszka Fiedorowiczewna,,да,
+RDS-K-0130,,,1762-08-28,1762,С,Joachim,,Jakub Litwiny,Eudokia,Litwiny,Szerszuny,Jakub Stasiewicz,Agata Bułdowna,,да,
+RDS-K-0131,,,1762-09-06,1762,С,Joachim,,Michał Szyłak,Marianna,Szyłak,Pieciuli,Afanasi Spiecyan,Katarzyna Rudkowa,,да,
+RDS-K-0132,,59об,1762-09-12,1762,Д,Róża,,Wawrzyniec Łytko,Marianna,Łytko,Guja,,,,да,
+RDS-K-0133,,,1762-09-18,1762,Д,Anna,,Bazyli Rabuszka,Konstancja,Rabuszka,Wołodźki,Jerzy Siemiszko,Marianny Nickowa,,да,
+RDS-K-0134,,,1762-09-18,1762,Д,Marianna,,Jerzy Kriwonos,Eufrozyna,Kriwonos,Zbarewicze,Szymon Kriwonos,Anastazja Kulikowna,,да,
+RDS-K-0135,,,1762-09-19,1762,Д,Marianna,,Tomasz Daszko,Anna,Daszko,Daszki,Kondrat Daszko,Fieofiła Baranowa,,да,
+RDS-K-0136,,,1762-09-20,1762,С,Maciej,,Kazimierz Zajkowski,Marianna,Zajkowski,Putniki,Bazyli Gałynski,Marianna Gałynska(?),,да,
+RDS-K-0137,,,1762-09-20,1762,Д,Rozalia,,Jan Konon,Martyna,Konon,Putniki,Stanisław Osipowicz,Agata Niesterowna,,да,
+RDS-K-0138,,59об,1762-09-19,1762,С,Gerazym,,Paweł Bułach,Marianna,Bułach,Powiazyń,,,,да,
+RDS-K-0139,,60,1762-10-13,1762,С,Maciej,,Franciszek Rabuszko,Regina Rabuszko,Rabuszko,Wołodźki,,,,да,
+RDS-K-0140,,60об,1762-12-14,1762,Д,Barbara,,Maciej Niechajczyk,Teodora,Niechajczyk,Gurnowicze,Jakub Piszczynski,Anna Czarbina,,да,
+RDS-K-0141,,61,1763-02-10,1763,Д,Dorota,,Jan Kononczyk,Marta,Kononczyk,Putniki,,,,да,
+RDS-K-0142,,62об,1763-02-26,1763,С,Kazimierz,,Franciszek Rabuszko,Anna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0143,,63,1763-03-31,1763,Д,Anna,,Dominik Zajkowski,Eufrozyna,Zajkowski,Putniki,,,,да,
+RDS-K-0144,,63об,1763-04-10,1763,С,Tomasz,,Franciszek Rabuszko,Regina,Rabuszko,Dekszniany,Michał Rabuszko,Marianna Rabuszko,,да,
+RDS-K-0145,,64,1763-05-29,1763,Д,Marianna,,Kazimierz Zajkowski,Marianna,Zajkowski,Putniki,,,,да,
+RDS-K-0146,,65,1763-08-29,1763,С,Wawrzyniec,,Stanisław Dworecki,Apolonia,Dworecki,Putniki,,,,да,
+RDS-K-0147,,65об,2.09/4.09.1763,,Д,Róża,,Antona Wolski,Zofia,Wolski,Dekszniany,Jerzy Stasilewicz,Agata Niesterowa,,да,
+RDS-K-0148,,65об,1763-09-08,1763,С,Franciszek,,Maciej Rabuszko,Dorota,Rabuszko,Wołodźki,Teodor Rabuszko,Elżbieta Prykatniowna?,,да,
+RDS-K-0149,,67,1763-12-28,1763,С,Stefan,,Mikołaj Rabuszko,Anna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0150,,68об,1764-02-12,1764,С,Adam,,Jan Rabuszko,Eudokia,Rabuszko,Wołodźki,,,,да,
+RDS-K-0151,,68об,1764-02-26,1764,С,Kazimierz,,Bazyli Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0152,,68,1764-02-28,1764,С,Kazimierz,,Antoni Zajkowski,Katarzyna,Zajkowski,Dekszniany,Antoni Wolski,Róża Brzezinlka?,,да,
+RDS-K-0153,,71,1764-08-30,1764,С,Tomasz,,Jakub Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0154,,71,1764-09-19,1764,С,Joachim,,Andrzej Jaruk,Agata,Jaruk,Wołodźki,,,,да,
+RDS-K-0155,,71об,1764-11-28,1764,С,Andrzej,,Antoni Rabuszko,Konstancja,Rabuszko,Wołodźki,,,,да,
+RDS-K-0156,,71об,1764-11-27,1764,С,Maciej,,Maciej Rabuszko,Anna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0157,,72,1764-12-18,1764,Д,Katarzyna,,Michał Dworecki,Katarzyna,Dworecki,Putniki,,,,да,
+RDS-K-0158,,72об,1764-12-25,1764,С,Andrzej,,Jerzy Jaruk,Marta,Jaruk,Wołodźki,,,,да,
+RDS-K-0159,,74,1765-03-19,1765,С,Konstanty,,Antoni Łytko,Marianna,Łytko,Guja,,,,да,
+RDS-K-0160,,75об,1765-08-24,1765,С,Bartłomiej,,Tomasz Kunicki,Marianna,Kunicki,Powiazyń,,,,да,
+RDS-K-0161,,76,1765-09-08,1765,С,Ludwik,,Piotr Jaruk,Marianna,Jaruk,Wołodźki,,,,да,
+RDS-K-0162,,76,1765-19-14,1765,С,Michał,,Maciej Dworecki,Eufrozyna,Dworecki,Dekszniany,,,,да,
+RDS-K-0163,,77,1765-10-26,1765,С,Szymon,,Marcin Budahonem?,Aksenia,Budahonem?,Powiazyń,,,,да,
+RDS-K-0164,,78,1765-12-22,1765,С,Jan,,Maciej Bugłak,Apolonia,Bugłak,Bujki,,,,да,
+RDS-K-0165,,78об,1766-02-17,1766,С,Ludwik,,Maciej Rabuszko,Dorota,Rabuszko,Wołodźki,,,,да,
+RDS-K-0166,,79,1766-02-04,1766,Д,Agata,,Antoni Narbut,Agnieszka,Narbut,Wołoki,,,,да,
+RDS-K-0167,,80об,1766-04-07,1766,С,Józef,,Jan Jaruk,Katarzyna,Jaruk,Powiazyń,,,,да,
+RDS-K-0168,,80об,1766-05-11,1766,С,Jan,,Bartłomiej Kunicki,Klara,Kunicki,Powiazyń,,,,да,
+RDS-K-0169,,80об,1766-05-27,1766,С,Jerzy,,Dominik Zajkowski,Eufrozyna,Zajkowski,Putniki,,,,да,
+RDS-K-0170,,81,1766-06-09,1766,С,Hebmnam?,,Kazimierz Zajkowski,Marianna,Zajkowski,Putniki,,,,да,
+RDS-K-0171,,81об,1766-07-29,1766,С,Jakub,,Antoni Wolski,Zofia,Wolski,Dekszniany,,,,да,
+RDS-K-0172,,81об,1766-07-29,1766,Д,Magdalena,,Stanisław Osipowicz,Anastazja,Osipowicz,Putniki,,,,да,
+RDS-K-0173,,81об,1766-08-03,1766,С,Ignacy,,Maciej Jaksztel,Marianna,Jaksztel,Wołodźki,,,,да,
+RDS-K-0174,,82,1766-09-10,1766,С,Maciej,,Jan Kuziukiewicz,Marianna,Kuziukiewicz,Putniki,Jan Dworecki,Eufrozyna Dworecka,,да,
+RDS-K-0175,,83об,1767-01-22,1767,С,Hebnman?,,Stanisław Dworecki,Apolonia,Dworecki,Putniki,,,,да,
+RDS-K-0176,,83об,1767-01-25,1767,С,Tomasz,,Michał Zajkowski,Agata,Zajkowski,Wołoki/Wołodźki?,,,,да,
+RDS-K-0177,,83об,1767-01-29,1767,С,Paweł,,Tomasz Kunicki,Marianna,Kunicki,Powiazyń,,,,да,
+RDS-K-0178,,84,1767-02-01,1767,С,Ludwik,,Bazyli Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0179,,84об,1767-02-25,1767,С,Kazimierz,,Maciej Kunicki,Julianna,Kunicki,Powiazyń,,,,да,
+RDS-K-0180,,85,1767-03-04,1767,С,Kazimierz,,Jan Dworecki,Barbara,Dworecki,Putniki,,,,да,
+RDS-K-0181,,85,1767-03-29,1767,Д,Elżbieta,,Łukasz Zajkowski,Magdalena,Zajkowski,Putniki,,,,да,
+RDS-K-0182,,86об,1767-08-02,1767,С,Jerzy,,Paweł Bułach,Marcela,Bułach,Powiazyń,,,,да,
+RDS-K-0183,,86об,1767-08-09,1767,Д,Agnieszka,,Franciszek Rabuszko,Julia,Rabuszko,Wołodźki,,,,да,
+RDS-K-0184,,88об,1767-12-20,1767,Д,Ewa,,Antoni Łytko,Marianna,Łytko,Guja,,,,да,
+RDS-K-0185,,88об,1767-12-21,1767,Д,Ewa,,Grzegorz Jaruk,Marianna,Jaruk,Wołodźki,,,,да,
+RDS-K-0186,,88об,1768-01-30,1768,Д,Róża,,Antoni Rabuszko,Marianna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0187,,89,1768-02-25,1768,Д,Katarzyna,,Kazimierz Dworecki,Teodora,Dworecki,Putniki,,,,да,
+RDS-K-0188,,89об,1768-03-25,1768,Д,Katarzyna,,Józef Kunicki,Anna,Kunicki,Powiazyń,,,,да,
+RDS-K-0189,,90об,1768-06-18,1768,Д,Elżbieta,,Stanisław Dworecki,Apolonia,Dworecki,Putniki,Jakub Kosiło,Eufrozyna Zajkowska,,да,
+RDS-K-0190,,90об,1768-08-07,1768,Д,Marianna,,Maciej Rabuszko,Dorota,Rabuszko,Wołodźki,,,,да,
+RDS-K-0191,,90об,1768-08-21,1768,С,Bartłomiej,,Sofroniusz Łytko,Marianna,Łytko,Guja,,,,да,
+RDS-K-0192,,92об,1768-10-11,1768,С,Franciszek,,Łukasz Zajkowski,Magdalena,Zajkowski,Putniki,,,,да,
+RDS-K-0193,,92об,1768-10-18,1768,С,Stanisław,,Ignacy Kunicki,Julia,Kunicki,Powiazyń,,,,да,
+RDS-K-0194,,92об,1768-10-23,1768,С,Szymon,,Maciej Gurman,Eudokia,Gurman,Powiazyń ?,Michał Kulbicki,Anna Michalczukowna,,да,
+RDS-K-0195,,92об,1768-10-24,1768,С,Tadeusz,,Marcin Tkaczuk,Marianna,Tkaczuk,Powiazyń,,,,да,
+RDS-K-0196,,92об,1768-11-18,1768,С,Stanisław,,Ignacy Kunicki,Julia,Kunicki,Powiazyń,,,,да,
+RDS-K-0197,,93,1768-11-27,1768,Д,Barbara,,Stefan Jaruk,Justyna,Jaruk,Powiazyń,,,,да,
+RDS-K-0198,,93,1768-12-07,1768,Д,Marianna,,Antoni Narbut,Agnieszka,Narbut,Wołoki,,,,да,
+RDS-K-0199,,94,1769-02-04,1769,С,Józef,,Andrzej Kononczyk,Anna,Kononczyk,Putniki,,,,да,
+RDS-K-0200,,94об,1769-03-03,1769,С,Kazimierz,,Dominik Zajkowski,Eufrozyna,Zajkowski,Dekszniany,,,,да,
+RDS-K-0201,,94об,1769-03-22,1769,Д,Anna,,Jakub Rabuszko,Katarzyna,Rabuszko,Wołodźki,Michał Rabuszko,Dorota Rabuszko,,да,
+RDS-K-0202,,95,1769-04-23,1769,С,Jerzy,,Maciej Tkacz,Magdalena,Tkacz,Powiazyń,,,,да,
+RDS-K-0203,,95об,1769-05-14,1769,С,Jakub,,Stanisław Osipowicz,Anastazja,Osipowicz,Putniki,,,,да,
+RDS-K-0204,,95об,1769-05-16,1769,Д,Marianna,,? Jan Hrablykow,Teodora,Hrablykow,Wołodźki,,,,да,
+RDS-K-0205,,95об,1769-05-27,1769,Д,Marianna,,Franciszek Rabuszko,Anna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0206,,96,1769-06-15,1769,С,Bazyli,,Antoni Łytko,Marianna,Łytko,Guja,,,,да,
+RDS-K-0207,,96об,1769-07-30,1769,С,Ignacy,,Jan Jaruk,Katarzyna Jaruk,Jaruk,Powiazyń,,,,да,
+RDS-K-0208,,96об,1769-07-30,1769,С,Ignacy,,Kazimierz Zajkowski,Marianna,Zajkowski,Putniki,,,,да,
+RDS-K-0209,,97,1769-08-10,1769,С,Wawrzyniec,,Bazyli Rabuszko,Katarzyna,Rabuszko,Wołodźki,Józef Rabuszko,Anna Stanowska,,да,
+RDS-K-0210,,97,1769-08-15,1769,С,Ludwik,,Michał Zajkowski,Agata,Zajkowski,Wołoki,,,,да,
+RDS-K-0211,,97об,1769-10-08,1769,С,Tadeusz (Tadeusz),,Andrzej Jaruk,Zofia,Jaruk,Powiazyń,,,,да,
+RDS-K-0212,,98,1769-10-29,1769,Д,Magdalena,,Jaubiet? Romaszkiewicz,Marianna,Romaszkiewicz,Rogowo,,,,да,
+RDS-K-0213,,98об,1769-11-30,1769,С,Bazyli,,Andrzej Jaruk,Agata,Jaruk,Powiazyń,,,,да,
+RDS-K-0214,,98об,1769-12-03,1769,Д,Barbara,,Piotr Kunicki,Anna,Kunicki,Powiazyń,,,,да,
+RDS-K-0215,,99,1769-12-19,1769,С,Mikołaj,,Paweł Bułach,Anna,Bułach,Powiazyń,,,,да,
+RDS-K-0216,,100,1770-01-19,1770,С,Paweł,,Franciszek Rabuszko,Regina,Rabuszko,Powiazyń,,,,да,
+RDS-K-0217,,101об,1770-05-27,1770,С,Stanisław,,Ignacy Kunicki,Julia,Kunicki,Powiazyń,,,,да,
+RDS-K-0218,,102,1770-07-02,1770,С,Piotr,,Jerzy Jaruk,Marianna,Jaruk,Wołodźki,,,,да,
+RDS-K-0219,,102,1770-07-14,1770,Д,Magdalena,,Bartłomiej Kunicki,Klara,Kunicki,Powiazyń,,,,да,
+RDS-K-0220,,103,1770-08-20,1770,Д,Elżbieta,,Joachim Narubień,Marianna,Narubień,Wołoki,,,,да,
+RDS-K-0221,,103,1770-09-21,1770,С,Michał,,Jerzy Rabuszko,Aleksandra,Rabuszko,Wołodźki,,,,да,
+RDS-K-0222,,103об,1770-10-20,1770,С,Joachim,,Piotr Rabuszko,Elżbieta,Rabuszko,Wołodźki,,,,да,
+RDS-K-0223,,103об,1770-10-25,1770,С,Józef,,Andrzej Bułach,Aksenia (Auxenia),Bułach,Powiazyń,,,,да,
+RDS-K-0224,,104об,1771-01-13,1771,Д,Róża,,Jakub Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0225,,108,1771-06-09,1771,Д,Agata,,Franciszek Rabuszko,Regina,Rabuszko,Wołodźki,,,,да,
+RDS-K-0226,,108,1771-06-10,1771,Д,Elżbieta,,Antoni Rabuszko,Konstancja,Rabuszko,Wołodźki,,,,да,
+RDS-K-0227,,109,1771-10-16,1771,Д,Katarzyna,,Stefan Gołub,Marianna,Gołub,Wołodźki,,,,да,
+RDS-K-0228,,110,1771-12-18,1771,С,Jan,,Antoni Narubień,Agnieszka,Narubień,Wołoki,,,,да,
+RDS-K-0229,,110об,1772-02-06,1772,С,Józef,,Jan Narubień,Marianna,Narubień,Wołoki,,,,да,
+RDS-K-0230,,111об,1772-02-22,1772,С,Kazimierz,,Maciej Rabuszko,Dorota,Rabuszko,Wołodźki,,,,да,
+RDS-K-0231,,111об,1772-03-10,1772,Д,Franciszka,,Tomasz Zinkiewicz,Katarzyna,Zinkiewicz,Putniki,,,,да,
+RDS-K-0232,,112,1772-03-19,1772,Д,Marta,,Paweł Jaruk,Marianna,Jaruk,Putniki,,,,да,
+RDS-K-0233,,112,1772-03-25,1772,С,Grzegorz,,Franciszek Rabuszko,Anna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0234,,113об,1772-08-09,1772,С,Wawrzyniec,,Ignacy Kunicki,Julia,Kunicki,Powiazyń,,,,да,
+RDS-K-0235,,114,1772-09-06,1772,С,Stefan,,Kazimierz Zajkowski,Marianna,Zajkowski,Putniki,,,,да,
+RDS-K-0236,,114об,1772-09-13,1772,Д,Anna,,Michał Rabuszko,Marianna,Rabuszko,Wazgiły,,,,да,
+RDS-K-0237,,114об,1772-10-13,1772,С,Michał,,Andrzej Rabuszko,Anastazja,Rabuszko,Griczeniaty,,,,да,
+RDS-K-0238,,103,1772-10-24,1772,С,Michał,,Jerzy Rabuszko,Aleksandra,Rabuszko,Wołodźki,,,,да,
+RDS-K-0239,,115,1772-02-22,1772,С,Kazimierz,,Jan Kononczyk,Krystyna,Kononczyk,Putniki,,,,да,
+RDS-K-0240,,115об,1772-12-06,1772,С,Mikołaj,,Piotr Rabuszko,Elżbieta,Rabuszko,Wołodźki,,,,да,
+RDS-K-0241,,118,1773-03-28,1773,С,Benedykt,,Piotr Kunicki,Anna,Kunicki,Powiazyń,,,,да,
+RDS-K-0242,,118,1773-04-30,1773,С,Józef,,Jakub Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0243,,119,1773-07-11,1773,С,Jakub,,Maciej Zajkowski,Agata,Zajkowski,Powiazyń,,,,да,
+RDS-K-0244,,119об,1773-07-30,1773,С,Jakub,,Michał Rabuszko,Marianna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0245,,119об,1773-12-24,1773,Д,Katarzyna,,Piotr Kunicki,Julia,Kunicki,Powiazyń,,,,да,
+RDS-K-0246,,,1774,1774,,,,,,,,,,,да,
+RDS-K-0247,,124об,1776-07-10,1776,С,Konstanty,,Antoni Witkowski,Anna,Witkowski,Wiazyń,,,,да,
+RDS-K-0248,,125,1776-07-24,1776,Д,Marianna,,Mikołaj Bułach,Magdalena,Bułach,Powiazyń,,,,да,
+RDS-K-0249,,125,1776-07-25,1776,С,Jakub,,Andrzej Nosihow?,Agata,Nosihow?,Powiazyń,,,,да,
+RDS-K-0250,,125,1776-08-04,1776,Д,Krystyna,,Tadeusz Rymaszewicz,Anastazja,Rymaszewicz,Wazgiły,,,,да,
+RDS-K-0251,,125об,1776-08-25,1776,С,Jakub,,Andrzej Jaruk,Zofia,Jaruk,Powiazyń,,,,да,
+RDS-K-0252,,126об,1776-10-16,1776,С,Tomasz,,Joachim Kuziukiewicz,Anastazja,Kuziukiewicz,Rakowcy,,,,да,
+RDS-K-0253,,127об,1776-12-12,1776,С,Andrzej,,Szymon Jaruk,Julia,Jaruk,Wołodźki,,,,да,
+RDS-K-0254,,129об,1777-09-28,1777,Д,Zofia,,Piotr Jaruk,Katarzyna,Jaruk,Powiazyń,,,,да,
+RDS-K-0255,,134об,1780-01-30,1780,Д,Agnieszka,,Piotr Kunicki,Anna,Kunicki,Powiazyń,,,,да,
+RDS-K-0256,,135,1780-04-04,1780,Д,Katarzyna,,Michał Rabuszko,Marianna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0257,,135об,1780-06-18,1780,С,Jan,,Franciszek Rabuszko,Regina,Rabuszko,Wołodźki,,,,да,
+RDS-K-0258,,136об,1780-09-10,1780,С,Mikołaj,,Antoni Narbut?,Agnieszka,Narbut?,Wołoki,,,,да,
+RDS-K-0259,,136об,1780-11-16,1780,С,Marcin,,Mikołaj Bułach,Róża,Bułach,Powiazyń,,,,да,
+RDS-K-0260,,137,1781-02-08,1781,С,Jan,,Jan Kunicki,Konstancja,Kunicki,Powiazyń,,,,да,
+RDS-K-0261,,139,1781-10-21,1781,С,Stefan,,Jakub Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0262,,139об,1781-11-24,1781,С,Teodor,,Marcin Bułach,Agata,Bułach,Powiazyń,,,,да,
+RDS-K-0263,,139об,1781-11-24,1781,С,Mikołaj,,Antoni Raczkowski,Krystyna,Raczkowski,Grini,,,,да,
+RDS-K-0264,,139об,1781-12-24,1781,С,Jan,,Jan Kunicki,Marianna,Kunicki,Powiazyń,,,,да,
+RDS-K-0265,,139об,1782-01-27,1782,С,Paweł,,Józef Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0266,,140,1782-03-06,1782,С,Kazimierz,,Wawrzyniec Kunicki,Klara,Kunicki,Powiazyń,,,,да,
+RDS-K-0267,,142об,1782-11-17,1782,Д,Marianna,,Piotr Rabuszko,Elżbieta,Rabuszko,Wołodźki,,,,да,
+RDS-K-0268,,143,1783-02-02,1783,С,Antoni,,Szymon Jaruk,Julia,Jaruk,Wołodźki,,,,да,
+RDS-K-0269,,143об,1783-02-26,1783,С,Marcin,,Antoni Bułach,Marianna,Bułach,Powiazyń,,,,да,
+RDS-K-0270,,143об,1783-03-25,1783,С,Antoni,,Stanisław Dworecki,Anna,Dworecki,Szczemietowszczyna,,,,да,
+RDS-K-0271,,144,1783-05-10,1783,Д,Anna,,Ignacy Kunicki,Julia,Kunicki,Powiazyń,,,,да,
+RDS-K-0272,,144,1783-05-25,1783,Д,Agata,,Piotr Jaruk,Katarzyna,Jaruk,Powiazyń,,,,да,
+RDS-K-0273,,144,1783-06-03,1783,С,Józef,,Jan Kunicki,Katarzyna,Kunicki,Powiazyń,,,,да,
+RDS-K-0274,,144об,1783-07-02,1783,С,Piotr,,Jan Romaszkiewicz,Helena,Romaszkiewicz,Wazgiły,,,,да,
+RDS-K-0275,,144об,1783-07-07,1783,С,Piotr,,Andrzej Jaruk,Agata,Jaruk,Powiazyń,,,,да,
+RDS-K-0276,,144об,1783-07-13,1783,Д,Marianna,,Tadeusz Romaszkiewicz,Anastazja,Romaszkiewicz,Wazgiły,,,,да,
+RDS-K-0277,,145об,1783-11-06,1783,Д,Barbara,,Filip Kunicki,Anna,Kunicki,Powiazyń,,,,да,
+RDS-K-0278,,146,1783-12-31,1783,С,Daniel,,Piotr Kunicki,Anna,Kunicki,Powiazyń,,,,да,
+RDS-K-0279,,147,1784-04-13,1784,Д,Bogumiła,,Bazyli Rabuszko,Anna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0280,,148,1784-07-18,1784,Д,Anna,,Józef Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0281,,148об,1784-08-09,1784,С,Tomasz,,Kazimierz Rabuszko,Apolonia,Rabuszko,Wołodźki,,,,да,
+RDS-K-0282,,149,1784-09-18,1784,С,Maciej,,Jeży/Łuka? Zajkowski,Magdalena,Zajkowski,Putniki,,,,да,
+RDS-K-0283,,149об,1784-12-11,1784,Д,Katarzyna,,Stefan Rabuszko,Róża,Rabuszko,Wołodźki,,,,да,
+RDS-K-0284,,151,1785-03-25,1785,С,Józef,,Mikołaj Raczkowski,Anna Rabuszko,Raczkowski,Grini,,,,да,
+RDS-K-0285,,152,1785-07-25,1785,С,Ignacy,,Michał Rabuszko,Marianna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0286,,152об,1785-09-04,1785,Д,Helena,,Marcin Bułach,Agata,Bułach,Powiazyń,,,,да,
+RDS-K-0287,,153,1785-11-20,1785,С,Stanisław,,Stefan Zajkowski,Eudokia,Zajkowski,Putniki,,,,да,
+RDS-K-0288,,153об,1786-01-01,1786,Д,Marianna,,Filip Kunicki,Anna,Kunicki,Powiazyń,,,,да,
+RDS-K-0289,,156,1786-01-26,1786,С,Piotr,,Tomasz Rabuszko,Marianna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0290,,156,1786-02-28,1786,С,Jan,,Szymon Jaruk,Julia,Jaruk,Putniki,,,,да,
+RDS-K-0291,,156об,1786-04-09,1786,Д,Helena,,Stefan Rabuszko,Róża,Rabuszko,Wołodźki,,,,да,
+RDS-K-0292,,158,1786-10-05,1786,С,Maciej,,Jerzy? Zajkowski,Magdalena,Zajkowski,Putniki,,,,да,
+RDS-K-0293,,158,1786-10-29,1786,С,Michał,,Stefan Niechajczyk,Eudokia,Niechajczyk,Gurnowicze,Paweł Rusak,Anna Tkaczewna,,да,
+RDS-K-0294,,158об,1786-11-20,1786,С,Andrzej,,Jan Kunicki,Eudokia,Kunicki,Powiazyń,,,,да,
+RDS-K-0295,,158об,1787-01-14,1787,Д,Marianna,,Bazyli Rabuszko,Elżbieta,Rabuszko,Wołodźki,,,,да,
+RDS-K-0296,,159,1787-01-30,1787,Д,Marianna,,Jakub Rabuszko,Marianna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0297,,159об,1787-03-06,1787,С,Kazimierz,,Wawrzyniec Jaruk,Marta,Jaruk,Powiazyń,,,,да,
+RDS-K-0298,,159об,1787-03-11,1787,Д,Anna,,Józef Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0299,,160,1787-04-22,1787,С,Franciszek,,Maksym Jarmol,Klara,Jarmol,Wołodźki,,,,да,
+RDS-K-0300,,161об,1787-11-11,1787,С,Marcin,,Bazyli Rabuszko,Anna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0301,,161об,1787-11-11,1787,С,Marcin,,Jan Bułach,Klara,Bułach,Powiazyń,,,,да,
+RDS-K-0302,,161об,1787-11-23,1787,С,Paweł,,Justyn Kononczyk,Klara,Kononczyk,Putniki,,,,да,
+RDS-K-0303,,161об,1787-12-04,1787,Д,Apolonia,,Stefan Rabuszko,Róża,Rabuszko,Wołodźki,,,,да,
+RDS-K-0304,,162,1787-12-20,1787,С,Daniel,,Kazimierz Rabuszko,Marcela,Rabuszko,Dekszniany,,,,да,
+RDS-K-0305,,162,1788-02-02,1788,С,Franciszek,,Paweł Gołub,Teresa,Gołub,Dekszniany,,,,да,
+RDS-K-0306,,162об,1788-02-15,1788,С,Jan,,Paweł Romanowiczew?,Teodora,Romanowiczew?,Hanatopy,,,,да,
+RDS-K-0307,,162об,1788-03-10,1788,Д,Marianna,,Jakub Dworecki,Katarzyna,Dworecki,Putniki,,,,да,
+RDS-K-0308,,163,1788-04-22,1788,С,Piotr,,Filip Kunicki,Anna,Kunicki,Powiazyń,,,,да,
+RDS-K-0309,,167,1789-07-19,1789,Д,Marianna,,Wawrzyniec Rabuszko,Anna,Rabuszko,Putniki,,,,да,
+RDS-K-0310,,167об,1789-09-13,1789,Д,Marianna,,Józef Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0311,,167об,1789-09-18,1789,С,Maciej,,Joachim Zinkiewicz,Marianna,Zinkiewicz,Szczerbiny,,,,да,
+RDS-K-0312,,168,1789-11-08,1789,С,Andrzej,,Maksym? Rabuszko,Klara,Rabuszko,Wołodźki,,,,да,
+RDS-K-0313,,168об,1790-01-17,1790,Д,Anna,,Stanisław Kononczyk,Konstancja Jaruk,Kononczyk,Putniki,,,,да,
+RDS-K-0314,,169об,1790-03-27,1790,Д,Katarzyna,,Stanisław Kunicki,Anna Rudkowska,Kunicki,Powiazyń,,,,да,
+RDS-K-0315,,170,1790-05-20,1790,С,Józef,,Marcin Bułach,Agata Hauryzanka?,Bułach,Powiazyń,,,,да,
+RDS-K-0316,,170об,1790-08-01,1790,Д,Anna,,Paweł Kunicki,Apolonia,Kunicki,Powiazyń,,,,да,
+RDS-K-0317,,170об,1790-08-01,1790,С,Maciej,,Stefan Rabuszko,Róża,Rabuszko,Wołodźki,,,,да,
+RDS-K-0318,,171,1790-09-26,1790,С,Michał,,Stefan Zajkowski,Eudokia Szłojdowna,Zajkowski,Putniki,,,,да,
+RDS-K-0319,,171,1790-10-10,1790,С,Michał,,Franciszek Rabuszko,Anna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0320,,171об,1790-11-13,1790,С,Marcin,,Jan Jarmol,Katarzyna,Jarmol,Putniki,,,,да,
+RDS-K-0321,,173,1791-02-13,1791,Д,Marianna,,Wawrzyniec Kunicki,Julia,Kunicki,Putniki,,,,да,
+RDS-K-0322,,173,1791-02-27,1791,Д,Helena,,Filip Kunicki,Anna,Kunicki,Powiazyń,,,,да,
+RDS-K-0323,,173,1791-03-13,1791,С,Paweł,,Bazyli Rabuszko,Anna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0324,,173об,1791-03-25,1791,С,Franciszek,,Bazyli Rabuszko,Elżbieta,Rabuszko,Wołodźki,,,,да,
+RDS-K-0325,,175,1791-11-06,1791,С,Stanisław,,Marcin Rabuszko,Teresa,Rabuszko,Wołodźki,,,,да,
+RDS-K-0326,,175об,1792-11-01,1792,С,Stefan,,Jan Kunicki,Eudokia,Kunicki,Powiazyń,,,,да,
+RDS-K-0327,,176,1792-02-12,1792,Д,Katarzyna,,Hieronim Kuziukiewicz,Agata Kunicka,Kuziukiewicz,Powiazyń,,,,да,
+RDS-K-0328,,176об,1792-03-04,1792,С,Kazimierz,,Marcin Jasztel,Róża,Jasztel,Wołodźki,,,,да,
+RDS-K-0329,,176об,1792-03-19,1792,С,Franciszek,,Józef Rabuszko,Katarzyna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0330,,177об,1792-05-20,1792,С,Piotr,,Antoni Zajkowski,Marcela,Zajkowski,Powiazyń,,,,да,
+RDS-K-0331,,179,1792-10-18,1792,С,Julian?,,Józef Zienkiewicz,Regina,Zienkiewicz,Wołodźki,,,,да,
+RDS-K-0332,,180,1792-12-26,1792,Д,Ewa,,Filip Dworecki,Ewa,Dworecki,Putniki,,,,да,
+RDS-K-0333,,179об,1793-06-30,1793,Д,Agata,,Andrzej Jemienczuk(?),Prakseda,Jemienczuk(?),Nowyj dwor,Adam Rak,Magdalena Mamczycowna,,да,
+RDS-K-0334,,179об,1793-06-30,1793,Д,Elżbieta,,Andrzej Kaspierowicz,Marianna Dolinska,Kaspierowicz,Radoszkowicze,Jakub Kulikowski,Anna Lichodejewska; Marianna Rubkowa,,да,
+RDS-K-0335,,179об,1793-07-03,1793,С,Piotr,,Jan Szczerbina,Anna Łozowska,Szczerbina,Szczerbiny,Maciej Szwiedko,Katarzyna Kołontajewa,,да,
+RDS-K-0336,,179об,1793-07-14,1793,С,Jan,,Joachim Jaruk,Katarzyna,Jaruk,Putniki,Mikołaj Klucznik,Marianna Skorikowa,,да,
+RDS-K-0337,,179об,1793-07-21,1793,С,Wincenty,,Stefan Paszkiewicz,Anna Sielicka,Paszkiewicz,Radoszkowicze,Jan Rudkowski; Jerzy Prokopowicz,Rozalia Bielicka; Rozalia Wolska,,да,
+RDS-K-0338,,179об,1793-07-22,1793,С,Ignacy,,Jakub Bułach,Marianna,Bułach,Cyganowo,Antoni Chwieńko,Magdalena Zaleska(?),,да,
+RDS-K-0339,,179об,1793-08-04,1793,С,Ignacy,,Stefan Stawinski,Teofila Młodiankowna,Stawinski,Migowka,Paweł Gołubowicz,Marianna Grudinska,,да,
+RDS-K-0340,,179об,1793-08-04,1793,С,Maciej,,Dominik Kluj,Prakseda Komarowna,Kluj,Jermaki,Jan Kluj; Marek Zaleski,Marianna Buczowna(?); Anna Klujewa,,да,
+RDS-K-0341,,179об,1793-08-04,1793,Д,Anna,,Bazyli Zienkiewicz,Małgorzata Łumkiewicz(?),Zienkiewicz,Radoszkowicze,Michał Stankiewicz,Klara Kraczkowska,,да,
+RDS-K-0342,,179об,1793-08-06,1793,С,Ignacy,,Maciej Pietlicki,Marianna Chmiłanowna(?),Pietlicki,Szczerbiny,Joachim Piłakiewicz(?),Marianna Szypniewa(?),,да,
+RDS-K-0343,,179об,1793-08-17,1793,С,Bartłomiej,,Ignacy Pietlicki,Magdalena,Pietlicki,Szczerbiny,Roman Starodub,Anna Łozowszczanka,,да,
+RDS-K-0344,,179об,1793-08-18,1793,Д,Katarzyna,,Stanisław Kunicki,Franciszka Rudkowska,Kunicki,Radoszkowicze,Franciszek Mickiewicz(?); Andrzej Szczasnyj,Katarzyna Arasimowiczewa(?); Apolonia Jurkiewicz,,да,
+RDS-K-0345,,179об,1793-08-25,1793,С,Bartłomiej Franciszek,,Franciszek Pielicki,Anastazja Ziwinowna(?),Pielicki,Szczerbiny,Tadeusz Pietlicki,Marianna Lipnicka,,да,
+RDS-K-0346,,179об,1793-09-01,1793,С,Bartłomiej,,Paweł Gołubowicz,Agata,Gołubowicz,Migowka,Grigor Gołubowicz,Eudokia Gołubowiczewna,,да,
+RDS-K-0347,,179об,1793-09-05,1793,С,Michał,,Felicjan Zaleski,Scholastyka,Zaleski,Radoszkowicze,Michał Stefanowicz; Aleksander Dulkiewicz; Stefan Cywinski(?),Marianna Sadowska; Helena Kalendowa; Marianna Cynowska,,да,
+RDS-K-0348,,179об,1793-09-06,1793,Д,Ewa,,Michał Stackiewicz(?),,Stackiewicz(?),Manujły,Antoni Waszkiewicz,Krystyna Pietraszkiewiczowna,,да,
+RDS-K-0349,,179об,1793-09-07,1793,С,Michał,,Paweł Szwiedko,Anna Szyłakowa,Szwiedko,Szczerbiny,Antoni Lipień,Ewa Szwiedkowa,,да,
+RDS-K-0350,,179об,,,,,,,,,,,,,да,
+RDS-K-0351,,179об,1796-01-03,1796,С,Józef,,Felicjan Anuszkiewicz,Antonina Gorska,Anuszkiewicz,Radoszkowicze,Michał Iwaszkiewicz,Helena Szwiednicka; Zakrzewska,,да,
+RDS-K-0352,,179об,1793-01-05,1793,С,Józef,,Stanisław Garasimowicz,Katarzyna Szczasnowna,Garasimowicz,Radoszkowicze,Bazyli Rudkowski; Mikołaj Szczasnyj,Agata Narbutowiczewa; Katarzyna Kraczkowska,,да,
+RDS-K-0353,,180,1793-01-06,1793,Д,Marianna,,Franciszek Rabuszko,Anna,Rabuszko,,Wołodźki,,,да,
+RDS-K-0354,,180,1793-01-06,1793,Д,Anna,,Wawrzyniec Kunicki,Julia Malinowska,Kunicki,,Powiazyń,,,да,
+RDS-K-0355,,180об,1793-02-11,1793,Д,Apolonia,,Paweł Gołub,Teresa Jaruk,Gołub,,Wojteli,,,да,
+RDS-K-0356,,182,1793-06-16,1793,С,Antoni,,Stefan Rabuszko,Rozalia. Krestil: Jan Wolski. Wolska,Rabuszko,,Wołodźki,,,да,
+RDS-K-0357,,184,1793-11-28,1793,С,Stanisław,,Tadeusz Zajkowski,Justyna Huclzinowiczowna/Kudzikowiczewna?,Zajkowski,,Putniki,,,да,
+RDS-K-0358,,184,1794-02-09,1794,С,Jan,,Hieronim Kuziukowicz,Agata,Kuziukowicz,,Powiazyń,,,да,
+RDS-K-0359,,185,1794-07-25,1794,Д,Anna,,Józef Rabuszko,Katarzyna Jzewedkowna?,Rabuszko,,Wołodźki,,,да,
+RDS-K-0360,,186,1794-11-25,1794,С,Stanisław,,Wawrzyniec Zienkiewicz,Anna Rabuszko,Zienkiewicz,,Putniki,,,да,
+RDS-K-0361,,186,1794-12-02,1794,С,Jakub,,Jerzy Rabuszko,Eufrozyna Zajkowska,Rabuszko,,Wołodźki,,,да,
+RDS-K-0362,,186об,1794-12-06,1794,С,Andrzej,,Bazyli Rabuszko,Elżbieta Stanowska,Rabuszko,,Wołodźki,,,да,
+RDS-K-0363,,187об,1795-07-19,1795,С,Malgonitam?,,Tomasz Zajkowski,Agata Kuziukowicz,Zajkowski,,Putniki,,,да,
+RDS-K-0364,,187об,1795-07-19,1795,С,Tomasz,,Franciszek Rabuszko,Anna,Rabuszko,,Wołodźki,,,да,
+RDS-K-0365,,188,1795-08-30,1795,С,Józef,,Wawrzyniec Kunicki,Julia Malinowska,Kunicki,,Powiazyń,,,да,
+RDS-K-0366,,188,1795-09-06,1795,С,Joachim,,Justyn Kononczyk,Katarzyna Jaruk,Kononczyk,,Putniki,,,да,
+RDS-K-0367,,188об,1795-11-01,1795,С,Karol,,Marcin Rabuszko,Teresa Bułach,Rabuszko,,Wołodźki,,,да,
+RDS-K-0368,,188об,1795-11-01,1795,Д,Róża,,Karol Rabuszko,Prakseda Shzryhowna?,Rabuszko,Wołodźki,,,,да,
+RDS-K-0369,,189,1795-11-29,1795,С,Andrzej,,Jerzy Zajkowski,Dorota Witkowska,Zajkowski,Putniki,,,,да,
+RDS-K-0370,,189об,1796-01-11,1796,С,Antoni,,Józefa Sincewicz,Magdaleny Pileckiej,Sincewicz,Radoszkowicze,Tadeusz Zygarewicz; Józef Cynowski,Barbara Zygarewska; Magdalena Bildziukiewiczowna,,да,
+RDS-K-0371,,189об,1796-01-14,1796,Д,Katarzyna,,Kazimiera Trycz,Apolonia Kottowna(?),Trycz,Grini,Michał Kriwonos,Agata Kriwonowiczewna,,да,
+RDS-K-0372,,189об,1796-01-21,1796,С,Hieronim,,Tomasz Polaszczuk,Barbara Saczkowna(?),Polaszczuk,Gołowacze,Franciszek Szynkiewicz,Marianna Dragunowna,,да,
+RDS-K-0373,,189об,1796-01-24,1796,С,Wincenty,,Jerzy Gołubowicz,Marianna Kulanowna,Gołubowicz,Migowka,Franciszek Szaszkowski,Katarzyna Gołubowiczowna,,да,
+RDS-K-0374,,189об,1796-01-24,1796,С,Tymoteusz,,Jan Rak,Anastazja Kriwonosowna,Rak,Kosacze,Józef Mamczyc,Agata Sakowiczewa,,да,
+RDS-K-0375,,189об,1796-01-25,1796,С,Józef i Tadeusz,,Antoni Ga..wicz,Ludwika Saukowska,Ga..wicz,Radoszkowicze,Antoni Piasiecki(?); Klemiens Iwaszkiewicz,Barbara Zagorewska; Katarzyna Sajkowska,,да,
+RDS-K-0376,,189об,1796-01-30,1796,Д,Dorota,,Franciszek Stanowski,Agata Ło..kowna,Stanowski,Nowyj dwor,Antoni Zimnicki,Marianna Kaspierowiczewa,,да,
+RDS-K-0377,,189об,1796-02-01,1796,Д,Brygida,,Maksymilian Dorożko,Prakseda Oszechewiczowna,Dorożko,Sieledczyki,Jan Daszko,Marta Kosiakowa(?),,да,
+RDS-K-0378,,189об,1796-02-02,1796,С,Michał,,Kazimierz Rabuszka,Klara Szymanska,Rabuszka,Wołodźki,Mateusz Kukiel(?); Teofila Nunuwiczewa(?),Kasper Rabuszka; Marcełła Rabuszkowa,,да,
+RDS-K-0379,,189об,1796-02-09,1796,С,Marcin i Teodor,,Kazimierz Swientorzecki,Oranowska Tiła(?),Swientorzecki,Bierucz (?),Kiriłl Oranowski; Mikołaj Oranowski; Ludwik Stocki; Stanisław Swientorzecki; Kazimierz Wysocki,Marianna Turska; Justyna Wajkowska; Judita Stocka; Marianna Stocka; Wincenta Stocka,,да,
+RDS-K-0380,,189об,1796-02-13,1796,Д,Anna,,Marek Zardecki,Anna,Zardecki,Szczoki,,Benedykt Szczerbina; Rozalia Wierbicka,,да,
+RDS-K-0381,,189об,1796-02-14,1796,Д,Eufrozyna,,Jan Za…,Anna Łozowska,Za…,Szczoki,Fracyszk Witkowski,Agata Łobaczewska,,да,
+RDS-K-0382,,189об,1796-02-14,1796,Д,Dorota,,Stefan Rabuszka,Rozalia Wolska,Rabuszka,Wołodźki,Jan Wolski,Elżbieta Rabuszkowa,,да,
+RDS-K-0383,,189об,1796-02-18,1796,С,Kazimierz Jan,,Dominik Żyżemski,Antonina Oziembłowska,Żyżemski,,Joachim Jurwinski(?),Katarzyna Żyżemska,,да,
+RDS-K-0384,,190,1796-02-24,1796,С,Maciej,,Paweł Kunicki,Apolonia Chwieńko,Kunicki,Powiazyń,,,,да,
+RDS-K-0385,,190,1796-03-13,1796,С,Grzegorz,,Jan Bułach,Klara Wariwoda,Bułach,Powiazyń,,,,да,
+RDS-K-0386,,191,1796-06-12,1796,Д,Ewa,,Józef Rabuszko,Katarzyna Szwiedkowna?,Rabuszko,Wołodźki,,,,да,
+RDS-K-0387,,191,1796-07-06,1796,С,Paweł,,Mikołaj Gurman,Helena,Gurman,Ponicze,,,,да,
+RDS-K-0388,,191,1796-07-10,1796,С,Piotr,,Szymon Jaruk,Eudokia Stepanowicz,Jaruk,Wołodźki,,,,да,
+RDS-K-0389,,192,1796-10-02,1796,С,Michał,,Jan Jaruk,Krystyna,Jaruk,Wołodźki,,,,да,
+RDS-K-0390,,192об,1796-10-22,1796,С,Jenpiam?,,Hieronim Kuziukowicz,Agata,Kuziukowicz,Powiazyń,,,,да,
+RDS-K-0391,,192об,1796-11-13,1796,С,Szymon,,Tomasz Rabuszko,Marianna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0392,,192об,1796-11-15,1796,С,Stanisław,,Wawrzyniec Kunicki,Helena,Kunicki,Powiazyń,,,,да,
+RDS-K-0393,,193,1796-12-14,1796,Д,Barbara,,Bazyli Rabuszko,Elżbieta,Rabuszko,Powiazyń,,,,да,
+RDS-K-0394,,193,1796-12-17,1796,С,Tomasz,,Jan Kunicki,Eudokia,Kunicki,Wołodźki,,,,да,
+RDS-K-0395,,193,1796-12-19,1796,С,Tomasz,,Stefan Zajkowski,Prakseda,Zajkowski,Putniki,,,,да,
+RDS-K-0396,,193об,1797-01-04,1797,С,Konstanty,,Jerzy Rabuszko,Franciszka,Rabuszko,Wołodźki,,,,да,
+RDS-K-0397,,194об,1797-04-04,1797,Д,Ewa,,Tomasz Dworecki,Teresa,Dworecki,Putniki,,,,да,
+RDS-K-0398,,196об,1797-10-17,1797,С,Stanisław,,Jerzy Dworecki,Marianna,Dworecki,Putniki,,,,да,
+RDS-K-0399,,196об,1797-11-08,1797,Д,Marianna,,Stanisław Kunicki,Apolonia,Kunicki,Powiazyń,,,,да,
+RDS-K-0400,,197,1797-11-26,1797,Д,Katarzyna,,Franciszek Rabuszko,Anna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0401,,197,1797-12-13,1797,С,Tomasz,,Kazimierz Rabuszko,Anna,Rabuszko,Wołodźki,,,,да,
+RDS-K-0402,1,1,1920-09-04,1920,С,Julian,,Mikołaj Waszkiewicz,Stefanja z Piątkowskich,Waszkiewicz,Sielawszczyzna (?) Mińskiego powiatu parafji Zasław dyecezji Mińskiej,Piotr Witkowski,Elżbieta Waszkiewiczowa,1920-08-21,,rolnik
+RDS-K-0403,2,1,1920-09-04,1920,Д,Stanisława,,Jan Gawryłowicz,Walerja (?) z Maciejewskich,Gawryłowiczówna,"z Radaszkowicz, Mińska ul.",Antoni Sajkowski,Aleksandra Maciejewska,1920-07-31,,rolnik
+RDS-K-0404,3,1,1920-09-12,1920,С,Adolf,,Kasper Januszkiewicz,Emilja z Jankowskich,Januszkiewicz,"Sielaczyzna (?), dom Drzewińskiego (?)",Adolf Jankowski,Marja Stasińska (?),1920-09-08,,stolarz
+RDS-K-0405,4,1,1920-09-12,1920,Д,Eugenja,,Ignacy Archimowicz,Aleksandra z Łozowskich,Archimowiczówna,"Szczerbiny (?), dom własny",Antoni Drewścini (?),Barbara Jankowska,1920-09-03,,rolnik
+RDS-K-0406,5,1об,1920-09-12,1920,Д,Emilja,,Jan Stukiewicz (?),Marja z Baronów,Stukiewiczówna (?),Majątek Okopy pow. Wilejski parf. Radoszkowska,Andrzej Krzywonowski (?),Julja (?) Baronówna,1920-07-09,,kowal
+RDS-K-0407,6,1об,1920-09-18,1920,Д,Rozalja,,Jan Baranowicz,Jadwiga z Nastarowiczów,Baranowiczówna,Chorożyńce (?) gminy Hajeńskiej powiat Wilejski Dyecezja Mińska,Paweł Janowski,Stefanja Bohuszówna (?),1920-08-23,,rolnik
+RDS-K-0408,7,1об,1920-09-18,1920,Д,Jadwiga,,Apolinary Kolorowicz (?),Helena z Dobrowolskich,Kolorowiczówna (?),"Radaszkowicze, ulica Dubrowska",Józef Tumiłowicz,Konstancja Daszkiewiczowa,1920-09-11,,
+RDS-K-0409,8,1об,1920-09-18,1920,Д,Janina,,Feliks Kołokowicz (?),Marja z Ancyparowiczów (?),Kołokowiczówna (?),"Ojczyzna (?) folwark, powiat Wilejski, gmina Kurpiłowska (?), par. Hajeńska (?)",Paweł Janowski,Zofja Makowska,1920-07-02,,
+RDS-K-0410,9,1об,1920-09-26,1920,С,Edward,,Dymitr Mokrzycki,Zofja z Bodriajtów (?),Mokrzycki,Charużyńce (?) powiat Borysowski gub. Mińskiej par. Hajeńskiej,Paweł Janowski,Zofja Sawrycka (?),1920-07-30,,
+RDS-K-0411,10,2,1920-09-18,1920,Д,Zofja,,Wincenty Iwanowski,Marjanna z Wasewiczów (?),Iwanowska,Ojczyzna (?) folwark powiat Wilejski par. Łohojskiej,Ksawery Majewski,Antonina Majewska,1920-08-23,,
+RDS-K-0412,11,2,1920-09-26,1920,Д,Anna,,Mikołaj Żerdecki,Teodora z Dworeckich,Żerdecka,Wieś Szczołki (?) gmina Zasław gub. Mińskiej par. Zasławskiej,Wincenty Żardecki,Katarzyna Żardecka,1920-09-14,,
+RDS-K-0413,12,2,1920-11-02,1920,Д,Marja,,Franciszek Rukaniec (?),Malwina z Barszowiczów (?),Rukaniec (?),Majątek Bakszty parf. Radoszkowskiej,Józef Downar,Helena Raczkowska,1920-10-25,,
