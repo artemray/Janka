@@ -63780,5 +63780,805 @@
    "be": "Віленскі павет (?)",
    "en": "Vilna district (?)"
   }
+ },
+ {
+  "id": "maciucie-gir-inv",
+  "name": {
+   "ru": "Мацюце",
+   "be": "Мацюцэ",
+   "en": "Maciuce"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 104,
+    "households": 15,
+    "m": 57,
+    "f": 47,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Мацюце Мацюцэ Maciuce Maciucie",
+  "region": {
+   "ru": "Ошмянский повет (фольварк пробства Гераноны)",
+   "be": "Ашмянскі павет (фальварак прабоства Геранёны)",
+   "en": "Ašmiany district (Hieranioni provostry manor)"
+  }
+ },
+ {
+  "id": "kramniszki-gir-inv",
+  "name": {
+   "ru": "Крамнишки (Кромишки)",
+   "be": "Крамнішкі (Кромішкі)",
+   "en": "Kramniški (Kromiški)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 22,
+    "households": 3,
+    "m": 12,
+    "f": 10,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Крамнишки (Кромишки) Крамнішкі (Кромішкі) Kramniški (Kromiški) Kramniszki Kromiszki",
+  "region": {
+   "ru": "Ошмянский повет (фольварк пробства Гераноны)",
+   "be": "Ашмянскі павет (фальварак прабоства Геранёны)",
+   "en": "Ašmiany district (Hieranioni provostry manor)"
+  }
+ },
+ {
+  "id": "mizany-gir-inv",
+  "name": {
+   "ru": "Мизаны",
+   "be": "Мізаны",
+   "en": "Mizany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 51,
+    "households": 8,
+    "m": 33,
+    "f": 18,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Мизаны Мізаны Mizany",
+  "region": {
+   "ru": "Ошмянский повет (фольварк пробства Гераноны)",
+   "be": "Ашмянскі павет (фальварак прабоства Геранёны)",
+   "en": "Ašmiany district (Hieranioni provostry manor)"
+  }
+ },
+ {
+  "id": "bieczany-gir-inv",
+  "name": {
+   "ru": "Бечаны",
+   "be": "Бечаны",
+   "en": "Biečany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 56,
+    "households": 7,
+    "m": 32,
+    "f": 24,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Бечаны Biečany Bieczany",
+  "region": {
+   "ru": "Ошмянский повет (фольварк пробства Гераноны)",
+   "be": "Ашмянскі павет (фальварак прабоства Геранёны)",
+   "en": "Ašmiany district (Hieranioni provostry manor)"
+  }
+ },
+ {
+  "id": "winaki-gir-inv",
+  "name": {
+   "ru": "Винаки (Дашканы)",
+   "be": "Вінакі (Дашканы)",
+   "en": "Vinaki (Daškany)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 74,
+    "households": 11,
+    "m": 36,
+    "f": 38,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Винаки (Дашканы) Вінакі (Дашканы) Vinaki (Daškany) Winaki Daszkany",
+  "region": {
+   "ru": "Ошмянский повет (фольварк пробства Гераноны)",
+   "be": "Ашмянскі павет (фальварак прабоства Геранёны)",
+   "en": "Ašmiany district (Hieranioni provostry manor)"
+  }
+ },
+ {
+  "id": "koczany-gir-inv",
+  "name": {
+   "ru": "Кочаны",
+   "be": "Качаны",
+   "en": "Kačany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 26,
+    "households": 3,
+    "m": 13,
+    "f": 13,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Кочаны Качаны Kačany Koczany",
+  "region": {
+   "ru": "Ошмянский повет (фольварк пробства Гераноны)",
+   "be": "Ашмянскі павет (фальварак прабоства Геранёны)",
+   "en": "Ašmiany district (Hieranioni provostry manor)"
+  }
+ },
+ {
+  "id": "dowgidziszki-gir-inv",
+  "name": {
+   "ru": "Довгидишки",
+   "be": "Доўгідзішкі",
+   "en": "Doŭhidziški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 178,
+    "households": 25,
+    "m": 84,
+    "f": 94,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Довгидишки Доўгідзішкі Doŭhidziški Dowgidziszki",
+  "region": {
+   "ru": "Ошмянский повет (фольварк Довгидишки)",
+   "be": "Ашмянскі павет (фальварак Доўгідзішкі)",
+   "en": "Ašmiany district (Daŭhidziški manor)"
+  }
+ },
+ {
+  "id": "dubowicze-gir-inv",
+  "name": {
+   "ru": "Дубовичи",
+   "be": "Дубовічы",
+   "en": "Dubovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 26,
+    "households": 7,
+    "m": 15,
+    "f": 11,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Дубовичи Дубовічы Dubovičy Dubowicze",
+  "region": {
+   "ru": "Ошмянский повет (фольварк Довгидишки)",
+   "be": "Ашмянскі павет (фальварак Доўгідзішкі)",
+   "en": "Ašmiany district (Daŭhidziški manor)"
+  }
+ },
+ {
+  "id": "wereszczaki-gir-inv",
+  "name": {
+   "ru": "Верещаки",
+   "be": "Верашчакі",
+   "en": "Vieraščaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.026425,
+  "lng": 25.995403,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 70,
+    "households": 11,
+    "m": 36,
+    "f": 34,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Верещаки Верашчакі Vieraščaki Wereszczaki",
+  "region": {
+   "ru": "Ошмянский повет (фольварк Довгидишки)",
+   "be": "Ашмянскі павет (фальварак Доўгідзішкі)",
+   "en": "Ašmiany district (Daŭhidziški manor)"
+  }
+ },
+ {
+  "id": "popielniki-gir-inv",
+  "name": {
+   "ru": "Попельники",
+   "be": "Папельнікі",
+   "en": "Papielniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.01085,
+  "lng": 26.0485,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 113,
+    "households": 20,
+    "m": 64,
+    "f": 49,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Попельники Папельнікі Papielniki Popielniki",
+  "region": {
+   "ru": "Ошмянский повет (фольварк Довгидишки)",
+   "be": "Ашмянскі павет (фальварак Доўгідзішкі)",
+   "en": "Ašmiany district (Daŭhidziški manor)"
+  }
+ },
+ {
+  "id": "zoltuny-gir-inv",
+  "name": {
+   "ru": "Жолтуны",
+   "be": "Жалтуны",
+   "en": "Žałtuny"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 90,
+    "households": 11,
+    "m": 45,
+    "f": 45,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Жолтуны Жалтуны Žałtuny Żołtuny",
+  "region": {
+   "ru": "Виленский повет (фольварк Бузырышки)",
+   "be": "Віленскі павет (фальварак Бузырышкі)",
+   "en": "Vilna district (Buzyryszki manor)"
+  }
+ },
+ {
+  "id": "rymoszyszki-gir-inv",
+  "name": {
+   "ru": "Рымошишки (застенок)",
+   "be": "Рымашышкі (засценак)",
+   "en": "Rymašyški (zascienak)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 10,
+    "households": 1,
+    "m": 4,
+    "f": 6,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Рымошишки (застенок) Рымашышкі (засценак) Rymašyški (zascienak) Rymoszyszki",
+  "region": {
+   "ru": "Виленский повет (фольварк Бузырышки)",
+   "be": "Віленскі павет (фальварак Бузырышкі)",
+   "en": "Vilna district (Buzyryszki manor)"
+  }
+ },
+ {
+  "id": "podmerecze-gir-inv",
+  "name": {
+   "ru": "Подмеречье",
+   "be": "Падмерачча",
+   "en": "Padmieračča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 36,
+    "households": 3,
+    "m": 23,
+    "f": 13,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Подмеречье Падмерачча Padmieračča Podmerecze",
+  "region": {
+   "ru": "Виленский повет (фольварк Бузырышки)",
+   "be": "Віленскі павет (фальварак Бузырышкі)",
+   "en": "Vilna district (Buzyryszki manor)"
+  }
+ },
+ {
+  "id": "kalniszki-gir-inv",
+  "name": {
+   "ru": "Кальнишки",
+   "be": "Кальнішкі",
+   "en": "Kalniški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 50,
+    "households": 6,
+    "m": 28,
+    "f": 22,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Кальнишки Кальнішкі Kalniški Kalniszki",
+  "region": {
+   "ru": "Виленский повет (фольварк Бузырышки)",
+   "be": "Віленскі павет (фальварак Бузырышкі)",
+   "en": "Vilna district (Buzyryszki manor)"
+  }
+ },
+ {
+  "id": "bieciekielnie-gir-inv",
+  "name": {
+   "ru": "Бецекельне (?)",
+   "be": "Бецекельне (?)",
+   "en": "Bieciekielnie (?)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 40,
+    "households": 4,
+    "m": 20,
+    "f": 20,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Бецекельне (?) Bieciekielnie (?) Bieciekielnie",
+  "region": {
+   "ru": "Виленский повет (фольварк Бузырышки)",
+   "be": "Віленскі павет (фальварак Бузырышкі)",
+   "en": "Vilna district (Buzyryszki manor)"
+  }
+ },
+ {
+  "id": "mankuniszki-gir-inv",
+  "name": {
+   "ru": "Манкунишки",
+   "be": "Манкунішкі",
+   "en": "Mankuniški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 19,
+    "households": 2,
+    "m": 10,
+    "f": 9,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Манкунишки Манкунішкі Mankuniški Mankuniszki",
+  "region": {
+   "ru": "Виленский повет (фольварк Бузырышки)",
+   "be": "Віленскі павет (фальварак Бузырышкі)",
+   "en": "Vilna district (Buzyryszki manor)"
+  }
+ },
+ {
+  "id": "bohdziule-gir-inv",
+  "name": {
+   "ru": "Богдюли",
+   "be": "Багдзюлі",
+   "en": "Bahdziuli"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 23,
+    "households": 3,
+    "m": 14,
+    "f": 9,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Богдюли Багдзюлі Bahdziuli Bohdziule",
+  "region": {
+   "ru": "Виленский повет (фольварк Бузырышки)",
+   "be": "Віленскі павет (фальварак Бузырышкі)",
+   "en": "Vilna district (Buzyryszki manor)"
+  }
+ },
+ {
+  "id": "cieszkany-gir-inv",
+  "name": {
+   "ru": "Цешканы",
+   "be": "Цешканы",
+   "en": "Cieškany"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 17,
+    "households": 4,
+    "m": 8,
+    "f": 9,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Цешканы Cieškany Cieszkany",
+  "region": {
+   "ru": "Виленский повет (фольварк Бузырышки)",
+   "be": "Віленскі павет (фальварак Бузырышкі)",
+   "en": "Vilna district (Buzyryszki manor)"
+  }
+ },
+ {
+  "id": "mikuliszki-gir-inv",
+  "name": {
+   "ru": "Микулишки",
+   "be": "Мікулішкі",
+   "en": "Mikuliški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 27,
+    "households": 4,
+    "m": 17,
+    "f": 10,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Микулишки Мікулішкі Mikuliški Mikuliszki",
+  "region": {
+   "ru": "Виленский повет (фольварк Бузырышки)",
+   "be": "Віленскі павет (фальварак Бузырышкі)",
+   "en": "Vilna district (Buzyryszki manor)"
+  }
+ },
+ {
+  "id": "liszkuniszki-gir-inv",
+  "name": {
+   "ru": "Лишкунишки",
+   "be": "Лішкунішкі",
+   "en": "Liškuniški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "gir-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 34,
+    "households": 4,
+    "m": 19,
+    "f": 15,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Лишкунишки Лішкунішкі Liškuniški Liszkuniszki",
+  "region": {
+   "ru": "Виленский повет (фольварк Бузырышки)",
+   "be": "Віленскі павет (фальварак Бузырышкі)",
+   "en": "Vilna district (Buzyryszki manor)"
+  }
  }
 ]

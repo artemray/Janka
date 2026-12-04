@@ -1,0 +1,21 @@
+{
+ "key": "gir-inv-1805-20261204-223546",
+ "doc": "gir-inv-1805",
+ "credit": [
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 53,
+   "why": "инвентарь (ИИ): 1066 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "v:maciucie-gir-inv",
+   "rows": 533
+  },
+  {
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1",
+   "coins": 53,
+   "why": "инвентарь (ИИ): 1066 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "v:maciucie-gir-inv",
+   "rows": 533
+  }
+ ],
+ "appoint": []
+}
