@@ -1,0 +1,24 @@
+{
+ "id": "kryvica",
+ "name": {
+  "ru": "Кривица",
+  "be": "Крывіца",
+  "en": "Kryvica"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": "motal",
+ "alt": "Кривица Кривицы Крывіца Kryvica Krzywica",
+ "docs": [],
+ "lat": 52.250626,
+ "lng": 25.472912,
+ "region": {
+  "ru": "Пинский уезд, Минская губерния",
+  "be": "Пінскі павет, Мінская губерня",
+  "en": "Pinsk district, Minsk governorate"
+ },
+ "osmId": 242990500
+}

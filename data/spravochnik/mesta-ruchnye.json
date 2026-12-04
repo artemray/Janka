@@ -12242,6 +12242,60 @@
    "parish": "motal",
    "osmId": 242991026,
    "alt": "Калилы Калілы Kalily Kaliły"
+  },
+  {
+   "id": "kryvica",
+   "name": {
+    "ru": "Кривица",
+    "be": "Крывіца",
+    "en": "Kryvica"
+   },
+   "region": {
+    "ru": "Пинский уезд, Минская губерния",
+    "be": "Пінскі павет, Мінская губерня",
+    "en": "Pinsk district, Minsk governorate"
+   },
+   "lat": 52.250626,
+   "lng": 25.472912,
+   "parish": "motal",
+   "osmId": 242990500,
+   "alt": "Кривица Кривицы Крывіца Kryvica Krzywica"
+  },
+  {
+   "id": "upirava",
+   "name": {
+    "ru": "Упирово",
+    "be": "Упірава",
+    "en": "Upirava"
+   },
+   "region": {
+    "ru": "Пинский уезд, Минская губерния",
+    "be": "Пінскі павет, Мінская губерня",
+    "en": "Pinsk district, Minsk governorate"
+   },
+   "lat": 52.312086,
+   "lng": 25.496642,
+   "parish": "motal",
+   "osmId": 242990584,
+   "alt": "Упирово Упирова Упірава Upirava Upirowo"
+  },
+  {
+   "id": "pniuchi",
+   "name": {
+    "ru": "Пнюхи",
+    "be": "Пнюхі",
+    "en": "Pniuchi"
+   },
+   "region": {
+    "ru": "Пинский уезд, Минская губерния",
+    "be": "Пінскі павет, Мінская губерня",
+    "en": "Pinsk district, Minsk governorate"
+   },
+   "lat": 52.295838,
+   "lng": 25.466337,
+   "parish": "motal",
+   "osmId": 9460210555,
+   "alt": "Пнюхи Пнюхі Pniuchi Pniuchy"
   }
  ]
 }

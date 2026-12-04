@@ -57256,5 +57256,83 @@
    "en": "Pinsk district, Minsk governorate"
   },
   "osmId": 242991026
+ },
+ {
+  "id": "kryvica",
+  "name": {
+   "ru": "Кривица",
+   "be": "Крывіца",
+   "en": "Kryvica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.250626,
+  "lng": 25.472912,
+  "parish": "motal",
+  "revisions": [],
+  "page": true,
+  "alt": "Кривица Кривицы Крывіца Kryvica Krzywica",
+  "manual": true,
+  "region": {
+   "ru": "Пинский уезд, Минская губерния",
+   "be": "Пінскі павет, Мінская губерня",
+   "en": "Pinsk district, Minsk governorate"
+  },
+  "osmId": 242990500
+ },
+ {
+  "id": "upirava",
+  "name": {
+   "ru": "Упирово",
+   "be": "Упірава",
+   "en": "Upirava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.312086,
+  "lng": 25.496642,
+  "parish": "motal",
+  "revisions": [],
+  "page": true,
+  "alt": "Упирово Упирова Упірава Upirava Upirowo",
+  "manual": true,
+  "region": {
+   "ru": "Пинский уезд, Минская губерния",
+   "be": "Пінскі павет, Мінская губерня",
+   "en": "Pinsk district, Minsk governorate"
+  },
+  "osmId": 242990584
+ },
+ {
+  "id": "pniuchi",
+  "name": {
+   "ru": "Пнюхи",
+   "be": "Пнюхі",
+   "en": "Pniuchi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.295838,
+  "lng": 25.466337,
+  "parish": "motal",
+  "revisions": [],
+  "page": true,
+  "alt": "Пнюхи Пнюхі Pniuchi Pniuchy",
+  "manual": true,
+  "region": {
+   "ru": "Пинский уезд, Минская губерния",
+   "be": "Пінскі павет, Мінская губерня",
+   "en": "Pinsk district, Minsk governorate"
+  },
+  "osmId": 9460210555
  }
 ]
