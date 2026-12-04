@@ -18,6 +18,7 @@ const S = {
   now: L3('сейчас', 'цяпер', 'now'),
   offer: L3('список предлагает', 'спіс прапануе', 'the list suggests'),
   move: L3('перенести в…', 'перанесці ў…', 'move to…'),
+  ok: L3('Верно', 'Слушна', 'Correct'), okTip: L3('Место стоит в правильной волости — убрать из списка', 'Месца стаіць у правільнай воласці — прыбраць са спісу', 'The place is in the right volost — remove it from the list'),
   church: L3('храм — в волости своей деревни', 'храм — у воласці сваёй вёскі', 'a church follows its village'),
   done: L3('Всё проверено.', 'Усё праверана.', 'All checked.'),
   err: { forbidden: L3('Эту волость вы не держите.', 'Гэтую воласць вы не трымаеце.', 'You do not hold this volost.'),
@@ -44,7 +45,9 @@ const S = {
     const wName = (w) => (U.w[w] ? pick(U.w[w]).replace(/ (волость|воласць|volost)$/, '') : w);
     const uOf = (w) => (U.w[w] || {}).uezd;
     /* открыто: место ещё в той волости, где его пометили (перенесли — вопрос снят) */
-    const open = () => Object.entries(D.t).filter(([t, e]) => U.mw[t] === e.w && (gk || myU.has(uOf(e.w))));
+    /* «Верно» (04.12.2026): сервер отдаёт volosti.ok {место: волость} — тогда есть кнопка; отмеченное «Верно» из списка уходит */
+    const canOk = !!(O && O.volosti && O.volosti.ok); let OK = (canOk && O.volosti.ok) || {};
+    const open = () => Object.entries(D.t).filter(([t, e]) => U.mw[t] === e.w && OK[t] !== e.w && (gk || myU.has(uOf(e.w))));
     const canTo = (w) => gk || myU.has(uOf(w));
     const choices = (t, e) => {
       const near = Object.keys(U.w).filter((w) => w !== e.w && uOf(w) === uOf(e.w));
@@ -55,7 +58,7 @@ const S = {
       const ch = t[0] === 'v' ? choices(t, e) : [];
       return `<li data-t="${esc(t)}" data-w="${esc(e.w)}"><a href="${targetHref(t)}" target="_blank" rel="noopener">${esc(NM[t] || t.slice(2))}</a>
         <span class="mem-none"> · ${esc(S.now)}: <b>${esc(wName(e.w))}</b> · ${esc(S.why[e.why] || '')}${(e.to || []).length ? ` · ${esc(S.offer)}: ${esc(e.to.map(wName).join(', '))}` : ''}</span>
-        ${t[0] === 'v' ? (ch.length ? `<span class="vol-act"><select data-move aria-label="${esc(S.move)}"><option value="">${esc(S.move)}</option>${ch.map((w) => `<option value="${esc(w)}">${esc(wName(w))}${(e.to || []).indexOf(w) >= 0 ? ' ★' : ''}</option>`).join('')}</select></span>` : '')
+        ${t[0] === 'v' ? `<span class="vol-act">${canOk && canTo(e.w) ? `<button type="button" class="linkbtn" data-ok title="${esc(S.okTip)}">✓ ${esc(S.ok)}</button> ` : ''}${ch.length ? `<select data-move aria-label="${esc(S.move)}"><option value="">${esc(S.move)}</option>${ch.map((w) => `<option value="${esc(w)}">${esc(wName(w))}${(e.to || []).indexOf(w) >= 0 ? ' ★' : ''}</option>`).join('')}</select>` : ''}</span>`
         : ` <small class="mem-none">(${esc(S.church)})</small>`}</li>`;
     };
     const draw = () => {
@@ -69,6 +72,16 @@ const S = {
       mount.innerHTML = `<section class="acct-card vol"><h2>${esc(S.title)} <span class="mem-none">· ${L.length}</span></h2><p class="mem-none">${esc(S.lead)}</p>${blocks.join('') || `<p class="mem-none">${esc(S.done)}</p>`}</section>`;
     };
     draw();
+    mount.onclick = async (ev) => {   /* «Верно» — место в правильной волости */
+      const b = ev.target.closest('[data-ok]'); if (!b) return;
+      const li = b.closest('li'), t = li.dataset.t, w = li.dataset.w, box = li.closest('.vol-card');
+      b.disabled = true;
+      const r = await window.JankaApi('volostEdit', { w, place: t, op: 'check', name: NM[t] || '', why: 'проверка волостей 1909 г.: верно' }).catch(() => null);
+      if (r && r.ok) {
+        if (r.volosti) { OK = r.volosti.ok || OK; applyVolosti(U, r.volosti); try { sessionStorage.removeItem('janka-owners6'); } catch (e) {} }
+        OK[t] = w; draw();
+      } else { b.disabled = false; const m = box && box.querySelector('.vol-msg'); if (m) m.textContent = (r && S.err[r.err]) || S.err.any; }
+    };
     mount.onchange = async (ev) => {   /* свойство, а не addEventListener: при повторном входе обработчик не удваивается */
       const sel = ev.target.closest('[data-move]'); if (!sel || !sel.value) return;
       const li = sel.closest('li'), t = li.dataset.t, w = li.dataset.w, box = li.closest('.vol-card');
