@@ -1,0 +1,181 @@
+{
+ "id": "rudziki-rdz-inv",
+ "name": {
+  "ru": "Рудзики (Сыгайце)",
+  "be": "Рудзікі (Сыгайце)",
+  "en": "Rudziki (Syhajcie)"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Рудзики (Сыгайце) Рудзікі (Сыгайце) Rudziki (Syhajcie) Rudziki Rudzkie Sygajcie",
+ "region": {
+  "ru": "Дирвянский повет, Жмудское княжество",
+  "be": "Дзірвянскі павет, Жамойцкае княства",
+  "en": "Dyrviany district, Duchy of Samogitia"
+ },
+ "docs": [
+  {
+   "key": "rdz-inv-1777",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Инвентарь имения Рудзики (Сыгайце)",
+    "be": "Інвентар маёнтка Рудзікі (Сыгайце)",
+    "en": "Inventory of the Rudziki (Sygajcie) estate"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "1777 · Дирвянский повет, Жмудь",
+    "be": "1777 · Дзірвянскі павет, Жмудзь",
+    "en": "1777 · Dyrviany district, Samogitia"
+   },
+   "description": {
+    "ru": "Инвентарь имения Рудзики alias Сыгайце (в акте и «Rudzkie») в Дирвянском повете Жмудского княжества, внесённый в книги Шавельского земского суда 20 сентября 1777 года. Имение у супругов Казимира и Констанции Свашкевичей купил браславский коморник Франтишек Мирский. Это не перечень крестьян, а опись земли: одна хата с коморами и сенями, свиреня, гумно и около 18 полос и пашен с их названиями. За актом в книге — конец межевого свидетельства 1771 года (начала на снимках нет) с подписью коморника Яна Володкевича. В индексе — все названные в документе люди. Записи — как в документе, по-польски; «(?)» — неуверенное чтение. Индекс составлен с помощью ИИ.",
+    "be": "Інвентар маёнтка Рудзікі alias Сыгайце (у акце і «Rudzkie») у Дзірвянскім павеце Жамойцкага княства, унесены ў кнігі Шаўляйскага земскага суда 20 верасня 1777 года. Маёнтак у сужэнцаў Казіміра і Канстанцыі Свашкевічаў купіў браслаўскі каморнік Францішак Мірскі. Гэта не пералік сялян, а апіс зямлі: адна хата з каморамі і сенцамі, свіран, гумно і каля 18 палос і пашняў з іх назвамі. За актам у кнізе — канец межавога сведчання 1771 года (пачатку на здымках няма) з подпісам каморніка Яна Валодкевіча. У індэксе — усе названыя ў дакуменце людзі. Запісы — як у дакуменце, па-польску; «(?)» — няпэўнае чытанне. Індэкс складзены з дапамогай ШІ.",
+    "en": "Inventory of the Rudziki alias Sygajcie estate (also “Rudzkie” in the deed) in the Dyrviany district of the Duchy of Samogitia, entered in the books of the Šiauliai land court on 20 September 1777. Franciszek Mirski, land surveyor of Brasław, bought the estate from Kazimierz and Konstancja Swaszkiewicz. It is not a list of peasants but a description of the land: one house with storerooms and a hallway, a granary, a threshing barn and about 18 named strips and fields. After the deed the book holds the end of a boundary certificate of 1771 (its beginning is not in the scans), signed by the surveyor Jan Wołodkiewicz. The index lists everyone named in the document. Entries keep the Polish of the document; “(?)” marks an uncertain reading. The index was made with AI."
+   },
+   "csv": {
+    "zhiteli": "data/docs/rdz-inv/zhiteli.csv",
+    "itogi": "data/docs/rdz-inv/itogi.csv",
+    "familii": "data/docs/rdz-inv/familii.csv"
+   },
+   "finds": [
+    {
+     "kind": "record",
+     "date": "20.09.1777",
+     "source": "LVIA, f. 365, ap. 1, b. 13 (SA 14964), л. 997",
+     "tag": {
+      "ru": "Имение из одной хаты",
+      "be": "Маёнтак з адной хаты",
+      "en": "An estate of one house"
+     },
+     "text": {
+      "ru": "На усадьбе имения стояла всего одна хата с коморами и сенями, «очень разрушенная»; ещё были свиреня и гумно. Остальной инвентарь — это полосы земли.",
+      "be": "На сядзібе маёнтка стаяла ўсяго адна хата з каморамі і сенцамі, «вельмі разбураная»; яшчэ былі свіран і гумно. Астатні інвентар — гэта палосы зямлі.",
+      "en": "The estate yard had just one house with storerooms and a hallway, “badly ruined”, plus a granary and a threshing barn. The rest of the inventory is strips of land."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "20.09.1777",
+     "source": "LVIA, f. 365, ap. 1, b. 13 (SA 14964), л. 997–998",
+     "tag": {
+      "ru": "Названия полей",
+      "be": "Назвы палёў",
+      "en": "Field names"
+     },
+     "text": {
+      "ru": "Каждая из примерно 18 полос названа: Wiszyn (?), Kelupki (?), «под Липой» (Lypostawszcz (?)), Dangupkalnis alias Paberżnie (?), Szymmam (?), «к болоту». Такие названия помогают найти место на старых картах.",
+      "be": "Кожная з прыкладна 18 палос мае назву: Wiszyn (?), Kelupki (?), «пад Ліпай» (Lypostawszcz (?)), Dangupkalnis alias Paberżnie (?), Szymmam (?), «да балота». Такія назвы дапамагаюць знайсці месца на старых картах.",
+      "en": "Each of about 18 strips has a name: Wiszyn (?), Kelupki (?), “under the Linden” (Lypostawszcz (?)), Dangupkalnis alias Paberżnie (?), Szymmam (?), “to the marsh”. Such names help to locate the place on old maps."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "20.09.1777",
+     "source": "LVIA, f. 365, ap. 1, b. 13 (SA 14964), л. 998",
+     "tag": {
+      "ru": "Подписал за продавцов",
+      "be": "Падпісаў за прадаўцоў",
+      "en": "Signed for the sellers"
+     },
+     "text": {
+      "ru": "Инвентарь от имени супругов Свашкевичей, «не умеющих писать», подписал Ян Зыгмунт Станислав Клот (?), полковник поветов Дирвянского и Биржинянского (?).",
+      "be": "Інвентар ад імя сужэнцаў Свашкевічаў, «якія не ўмеюць пісаць», падпісаў Ян Зыгмунт Станіслаў Клот (?), палкоўнік паветаў Дзірвянскага і Біржынянскага (?).",
+      "en": "Jan Zygmunt Stanisław Klot (?), colonel of the Dyrviany and Birżyniany (?) districts, signed the inventory for the Swaszkiewicz couple, “who cannot write”."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "LVIA, f. 365, ap. 1, b. 13 (SA 14964)",
+     "doc": "Акт Шавельского земского суда от 20.09.1777: инвентарь имения Рудзики alias Сыгайце при покупке; конец межевого свидетельства 1771 г.",
+     "years": "1777",
+     "leaves": "л. 997–1000",
+     "records": "жители 9",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Ольга",
+     "sex": "f",
+     "what": {
+      "ru": "инвентарь 1777",
+      "be": "інвентар 1777",
+      "en": "inventory, 1777"
+     },
+     "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/rdz-inv-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/rdz-inv.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/rdz-inv/zhiteli.csv"
+    }
+   ],
+   "kindWord": {
+    "ru": "инвентарь",
+    "be": "інвентар",
+    "en": "inventory"
+   },
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "tabShort": {
+    "ru": "инв.",
+    "be": "інв.",
+    "en": "inv."
+   },
+   "year": "1777",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Рудзики (Сыгайце)"
+    ],
+    "main": [
+     "Рудзики (Сыгайце)"
+    ],
+    "year": "1777"
+   },
+   "findKeys": null,
+   "siblings": [
+    "rudziki-rdz-inv"
+   ],
+   "srcYear": "1777",
+   "leavesWord": "л.",
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ]
+}

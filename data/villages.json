@@ -63700,5 +63700,45 @@
    "be": "Койданаўская воласць, Мінскі павет",
    "en": "Kojdanaŭskaja volost, Minski district"
   }
+ },
+ {
+  "id": "rudziki-rdz-inv",
+  "name": {
+   "ru": "Рудзики (Сыгайце)",
+   "be": "Рудзікі (Сыгайце)",
+   "en": "Rudziki (Syhajcie)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "rdz-inv-1777",
+    "year": 1777,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 9,
+    "households": 1,
+    "m": 8,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1777",
+     "be": "інв. 1777",
+     "en": "inv. 1777"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Рудзики (Сыгайце) Рудзікі (Сыгайце) Rudziki (Syhajcie) Rudziki Rudzkie Sygajcie",
+  "region": {
+   "ru": "Дирвянский повет, Жмудское княжество",
+   "be": "Дзірвянскі павет, Жамойцкае княства",
+   "en": "Dyrviany district, Duchy of Samogitia"
+  }
  }
 ]
