@@ -219,7 +219,7 @@
     const main = isMain(d, r);
     const x = { id: r.ID, ok: isChecked(r), place: r['Населённый пункт'] || '', hh: main ? r['Двор'] || '' : '', cat: main ? r['Категория'] || (d.catCol ? r[d.catCol] : '') || '' : L3('упомянуты в документе', 'згаданыя ў дакуменце', 'named in the document'),
       raw: r['Как написано'] || '', name: [r['Имя (польск.)'], r['Фамилия (в записи)']].filter(Boolean).join(' '), famR: r['Фамилия двора (рус.)'] || '',
-      rel: [r['Отношение к главе'], r['Сем. положение']].filter(Boolean).join(', '), info: r['Сведения'] || '', age: r['Возраст'] || '', sex: r['Пол'] || '', s: [r['Лист'] && L3('л. ', 'л. ', 'f. ') + r['Лист'], (r['Кадр / снимок'] || r['Кадр']) && L3('кадр ', 'кадр ', 'fr. ') + (r['Кадр / снимок'] || r['Кадр']), r['Стр. инв.'] && L3('с. ', 'с. ', 'p. ') + r['Стр. инв.']].filter(Boolean).join(' · '), main };
+      rel: [r['Отношение к главе'], r['Сем. положение']].filter(Boolean).join(', '), info: r['Сведения'] || '', hoz: r['Хозяйство'] || '', age: r['Возраст'] || '', sex: r['Пол'] || '', s: [r['Лист'] && L3('л. ', 'л. ', 'f. ') + r['Лист'], (r['Кадр / снимок'] || r['Кадр']) && L3('кадр ', 'кадр ', 'fr. ') + (r['Кадр / снимок'] || r['Кадр']), r['Стр. инв.'] && L3('с. ', 'с. ', 'p. ') + r['Стр. инв.']].filter(Boolean).join(' · '), main };
     x.words = words([x.raw, x.name, x.famR, x.rel, x.info].join(' '));
     return x;
   };
@@ -283,6 +283,13 @@
         fams = Object.values(F).sort((p, q) => String(p['Фамилия (норм.)']).localeCompare(String(q['Фамилия (норм.)']), 'ru')); }
     } else {
       try { dvory = (await fromSheet(d, 'Дворы', 'Двор', d.csv.dvory)).filter((r) => inDoc(d, r) && isMain(d, r)); } catch (e) {}
+      /* подсказка «Хозяйство» у двора (04.12.2026): графы земли, скота, повинностей из листа «Дворы» — к записям того же двора */
+      { const SKIP = /^(Населённый пункт|Двор|Глава|Запись|Лист|Стр\. инв|Кадр|Категория|Год|Фамилия двора|В инвентаре|Та же фамилия|Всего душ|Сведения)/;
+        const H = {}; dvory.forEach((r) => { const g = r['Графы (земля, скот, повинности)'] || Object.keys(r).filter((k) => !SKIP.test(k) && String(r[k] == null ? '' : r[k]).trim())
+          .map((k) => `${k}: ${r[k]}`).join('; ');
+          if (g) H[[r['Год'] || '', r['Населённый пункт'] || '', r['Двор'] || ''].join('|')] = g; });
+        const seen = new Set(); if (Object.keys(H).length) recs.forEach((x) => { if (x.hoz || !x.hh) return; const r = x.row, kk = [r['Год'] || '', r['Населённый пункт'] || '', x.hh].join('|'); if (seen.has(kk)) return; seen.add(kk);
+          x.hoz = H[[r['Год'] || '', r['Населённый пункт'] || '', x.hh].join('|')] || H[['', r['Населённый пункт'] || '', x.hh].join('|')] || ''; }); }
     }
     if (d !== cur) return;
     /* итоги */
@@ -412,7 +419,7 @@
       const hhCell = `<td>${first ? `${r.hoz ? `<span class="hoz" title="${esc(r.hoz)}" style="border-bottom:1px dotted currentColor;cursor:help">${esc(r.hh || '•')}</span>` : esc(r.hh)}<span class="hhn">${esc(inv ? [r.famR, r.cat].filter(Boolean).join(' · ') : r.cat)}</span>` : ''}</td>`;
       if (cv) return `<tr${first && r.hh ? ' class="head1"' : ''}><td class="nowrap">${esc(r.date || String(cur.year))}</td><td>${esc(r.name)}${r.role && !/^присоедин|^перешедш/.test(r.role) ? `<span class="hhn">${esc(r.role)}</span>` : ''}${r.par ? `<span class="hhn">${esc(L3('родители: ', 'бацькі: ', 'parents: ') + r.par)}${r.born ? ' · ' + esc(r.born) : ''}</span>` : ''}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sx ? (r.age ? ' ' : '') + sx : ''}</td><td style="font-size:13px">${esc(r.est)}</td><td style="font-size:13px">${esc([r.from, r.to].filter(Boolean).join(' → ') || '—')}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
       if (lst) return `<tr><td>${esc(r.fam)}</td><td>${esc(r.name)}${ok}</td><td style="font-size:13.5px">${esc(r.rest)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
-      if (inv) return `<tr${first ? ' class="head1"' : ''}>${hhCell}<td class="raw">${esc(r.raw)}</td><td>${esc(r.name)}${ok}</td><td>${esc(r.rel)}${r.info ? `<span class="hhn">${esc(r.info)}</span>` : ''}</td><td class="nowrap">${esc(r.age)}${sx ? (r.age ? ' ' : '') + sx : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
+      if (inv) return `<tr${first ? ' class="head1"' : ''}>${hhCell}<td class="raw">${r.hoz && !first ? `<span title="${esc(r.hoz)}" style="border-bottom:1px dotted currentColor;cursor:help">${esc(r.raw)}</span>` : esc(r.raw)}</td><td>${esc(r.name)}${ok}</td><td>${esc(r.rel)}${r.info ? `<span class="hhn">${esc(r.info)}</span>` : ''}</td><td class="nowrap">${esc(r.age)}${sx ? (r.age ? ' ' : '') + sx : ''}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
       return `<tr${first ? ' class="head1"' : ''}>${hhCell}<td class="raw">${esc(r.fam)}</td><td>${r.hoz && !first ? `<span title="${esc(r.hoz)}" style="border-bottom:1px dotted currentColor;cursor:help">${esc(r.name)}</span>` : esc(r.name)}${ok}</td><td>${esc(r.rel)}</td><td class="nowrap">${esc(r.age)}${sx ? ' ' + sx : ''}</td>${hasPrev ? `<td>${esc([r.prevN && '№ ' + r.prevN, r.agePrev && (/^\d/.test(r.agePrev) ? r.agePrev + ' ' + L3('лет', 'гадоў', 'y.') : r.agePrev), r.out].filter(Boolean).join(' · '))}</td>` : ''}<td class="nowrap">${esc(r.born)}</td><td style="font-size:13px">${esc(r.pl)}</td><td class="nowrap" style="font-size:12px;color:var(--muted)">${esc(r.s)}</td></tr>`;
     }
     $('more').innerHTML = `<div class="pager">
