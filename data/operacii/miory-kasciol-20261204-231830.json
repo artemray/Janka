@@ -1,0 +1,21 @@
+{
+ "key": "miory-kasciol-20261204-231830",
+ "doc": "miory-kasciol",
+ "credit": [
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 232,
+   "why": "список прихожан 1926 (ИИ): 4632 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "p:miory-kasciol",
+   "rows": 2316
+  },
+  {
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1",
+   "coins": 231,
+   "why": "список прихожан 1926 (ИИ): 4632 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "p:miory-kasciol",
+   "rows": 2316
+  }
+ ],
+ "appoint": []
+}

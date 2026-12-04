@@ -3232,5 +3232,37 @@
    "hh": 251,
    "places": 67
   }
+ },
+ {
+  "id": "miory-kasciol",
+  "name": {
+   "ru": "Миоры",
+   "be": "Мёры",
+   "en": "Miory"
+  },
+  "church": {
+   "ru": "Костёл Успения Пресвятой Девы Марии",
+   "be": "Касцёл Унебаўзяцця Найсвяцейшай Панны Марыі",
+   "en": "Church of the Assumption of the Blessed Virgin Mary"
+  },
+  "rite": "latin",
+  "lat": 55.6222,
+  "lng": 27.6154,
+  "coverage": 1,
+  "years": "1926",
+  "stats": null,
+  "icon": null,
+  "page": true,
+  "alt": "Миоры Мёры Miory Mjory костёл касцёл kościół прихожане Миорский костёл Мёрскі касцёл Успения Дисненский уезд",
+  "selective": true,
+  "lists": [
+   "1926"
+  ],
+  "listStats": {
+   "year": "1926",
+   "people": 4632,
+   "hh": 947,
+   "places": 141
+  }
  }
 ]

@@ -1,0 +1,83 @@
+{
+ "id": "miory-kasciol",
+ "name": {
+  "ru": "Миоры",
+  "be": "Мёры",
+  "en": "Miory"
+ },
+ "church": {
+  "ru": "Миорский костёл · Дисненский уезд",
+  "be": "Мёрскі касцёл · Дзісенскі павет",
+  "en": "Miory church · Dzisna district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход в местечке Миоры Дисненского уезда Виленской губернии (в 1926 году — Дисненский повет Виленского воеводства, ныне город Миоры Витебской области); приходской храм — костёл Успения Пресвятой Девы Марии (кирпичный неоготический, 1907). Индекс — список прихожан Миорского костёла на 1926 год («Spis parafjan … w Miorach na 1926 rok», LVIA, ф. 694, оп. 5, д. 2620): копия, заверенная деканом 14 мая 1926 года. 4632 человека в 947 семьях — местечко Миоры и около 140 деревень, застенков, фольварков, имений и осад прихода; итог книги — 2251 мужчина и 2369 женщин (несколько номеров в книге повторены или пропущены). Индекс составлен с помощью ИИ, записи переданы в написании книги (по-польски); «(?)» — неуверенное прочтение.",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Мёры Дзісенскага павета Віленскай губерні (у 1926 годзе — Дзісенскі павет Віленскага ваяводства, цяпер горад Мёры Віцебскай вобласці); парафіяльны храм — касцёл Унебаўзяцця Найсвяцейшай Панны Марыі (цагляны неагатычны, 1907). Індэкс — спіс парафіян Мёрскага касцёла на 1926 год («Spis parafjan … w Miorach na 1926 rok», LVIA, ф. 694, воп. 5, спр. 2620): копія, засведчаная дэканам 14 мая 1926 года. 4632 чалавекі ў 947 сем'ях — мястэчка Мёры і каля 140 вёсак, засценкаў, фальваркаў, маёнткаў і асад парафіі; вынік кнігі — 2251 мужчына і 2369 жанчын (некалькі нумароў у кнізе паўтораныя або прапушчаныя). Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі (па-польску); «(?)» — няпэўнае прачытанне.",
+  "en": "Roman Catholic parish in the shtetl of Miory, Dzisna district, Vilna Governorate (in 1926 — Dzisna powiat, Wilno Voivodeship; now the town of Miory, Viciebsk Region); the parish church is the Church of the Assumption of the Blessed Virgin Mary (red-brick Neo-Gothic, 1907). Index: list of parishioners of the Miory church for 1926 (“Spis parafjan … w Miorach na 1926 rok”, LVIA, f. 694, inv. 5, file 2620), a copy certified by the dean on 14 May 1926. 4,632 people in 947 families — the shtetl of Miory and about 140 villages, zaścianki, folwarks, estates and osadas of the parish; the book's total is 2,251 men and 2,369 women (a few numbers are repeated or skipped in the book). The index was made with AI; entries keep the book's spelling (Polish); “(?)” marks an uncertain reading."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1926 год",
+  "be": "спіс парафіян за 1926 год",
+  "en": "list of parishioners for 1926"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/miory-kasciol-1926-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/miory-kasciol-1926.xlsx"
+  },
+  {
+   "label": "CSV · 1926",
+   "href": "data/parishes/miory-kasciol/prihozhane-1926.csv"
+  }
+ ],
+ "alt": "Миоры Мёры Miory Mjory костёл касцёл kościół прихожане Миорский костёл Мёрскі касцёл Успения Дисненский уезд",
+ "lists": [
+  {
+   "year": "1926",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/miory-kasciol/prihozhane-1926.csv",
+   "placesCsv": "data/parishes/miory-kasciol/mesta-1926.csv"
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 694, оп. 5, д. 2620",
+   "years": "1926",
+   "records": "прихожане 4632",
+   "link": "",
+   "leaves": "л. 1–84об"
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ]
+}

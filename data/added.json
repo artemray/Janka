@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:miory-kasciol",
+  "title": {
+   "ru": "Миоры — список прихожан 1926",
+   "be": "Мёры — спіс парафіян 1926",
+   "en": "Miory — list of parishioners, 1926"
+  },
+  "code": {
+   "ru": "LVIA, ф. 694, оп. 5, д. 2620 · 4 632 записи",
+   "be": "LVIA, ф. 694, оп. 5, д. 2620 · 4 632 запісы",
+   "en": "LVIA, ф. 694, оп. 5, д. 2620 · 4 632 entries"
+  },
+  "href": "prihod.html?p=miory-kasciol",
+  "date": "2026-12-04T23:19:22+01:00",
+  "n": 4632
+ },
+ {
   "key": "p:druja-kasciol",
   "title": {
    "ru": "Друя — список прихожан 1832",
