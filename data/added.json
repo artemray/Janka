@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:stary-svierzan#list-1928",
+  "title": {
+   "ru": "Старый Свержень — список прихожан 1928",
+   "be": "Стары Свержань — спіс парафіян 1928",
+   "en": "Stary Svieržań — list of parishioners, 1928"
+  },
+  "code": {
+   "ru": "1 813 записей",
+   "be": "1 813 запісаў",
+   "en": "1 813 entries"
+  },
+  "href": "prihod.html?p=stary-svierzan",
+  "date": "2026-12-04T01:56:29+01:00",
+  "n": 1813
+ },
+ {
   "key": "p:zuprany-kasciol",
   "title": {
    "ru": "Жупраны — список прихожан 1908",
