@@ -1,0 +1,507 @@
+{
+ "id": "bucacina",
+ "name": {
+  "ru": "Бучатино",
+  "be": "Бучаціна",
+  "en": "Bučacina"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Бучатино Бучаціна Bučacina Buczacin",
+ "region": {
+  "ru": "Слуцкий уезд",
+  "be": "Слуцкі павет",
+  "en": "Słucki district"
+ },
+ "docs": [
+  {
+   "key": "cmk-inv-1779",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Инвентарь графства Цимковичского",
+    "be": "Інвентар графства Цімкавіцкага",
+    "en": "Inventory of the County of Cimkavičy"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "1779 · Новогрудское воеводство · Радзивиллы",
+    "be": "1779 · Навагрудскае ваяводства · Радзівілы",
+    "en": "1779 · Navahrudak voivodeship · Radziwiłł estates"
+   },
+   "description": {
+    "ru": "Инвентарь графства Цимковичского (Hrabstwo Cimkowickie) Новогрудского воеводства и повета 1779 года из Архива Радзивиллов (AGAD). Графство — местечки Цимковичи и Семежево, местечко Столовичи с деревнями, 12 фольварков (Цимковичский, Скепьевский, Раёвский, Быстрицкий, Варшавский, Суховерецкий, Васильчицкий, Усовский, Бранчицкий, Киевицкий, Столовичский, Потейковский) и около 50 деревень и застенков нынешних Копыльского, Солигорского и Барановичского районов. Поимённо — хозяева дымов (в местечках — владельцы пляцев, в т. ч. евреи), с землёй в волоках, сенокосами, барщиной, гвалтами и чиншем (у номера двора — подсказка «Хозяйство»); также служба графства, пресвитеры, медведники Семежева, реестры имущества евреев Цимковичей и Семежева. Кроме списков — описание графства, церквей и застроек фольварков, корчем и мельниц, уставы повинностей и чиншей, инструкции бурмистрам, арендаторам и урядникам, сводки посевов и скота 1777–1779. Итоги по деревням в книге сходятся с числом выписанных дымов. Записи по-польски, как в книге; «(?)» — неуверенное чтение. Индекс сделан ИИ по сканам, не сверен вручную.",
+    "be": "Інвентар графства Цімкавіцкага (Hrabstwo Cimkowickie) Навагрудскага ваяводства і павета 1779 года з Архіва Радзівілаў (AGAD). Графства — мястэчкі Цімкавічы і Семежава, мястэчка Сталовічы з вёскамі, 12 фальваркаў і каля 50 вёсак і засценкаў цяперашніх Капыльскага, Салігорскага і Баранавіцкага раёнаў. Па імёнах — гаспадары дымоў (у мястэчках — уладальнікі пляцаў, у т. л. габрэі), з зямлёй у валоках, сенажацямі, паншчынай, гвалтамі і чыншам (каля нумара двара — падказка «Гаспадарка»); таксама служба графства, прэзбітэры, мядзведнікі Семежава, рэестры маёмасці габрэяў Цімкавіч і Семежава. Акрамя спісаў — апісанне графства, цэркваў і забудовы фальваркаў, карчмаў і млыноў, уставы павіннасцей і чыншаў, інструкцыі бурмістрам, арандатарам і ўраднікам, зводкі пасеваў і жывёлы 1777–1779. Вынікі па вёсках у кнізе сыходзяцца з колькасцю выпісаных дымоў. Запісы па-польску, як у кнізе; «(?)» — няпэўнае чытанне. Індэкс зроблены ШІ па сканах, не звераны ўручную.",
+    "en": "Inventory of the County of Cimkavičy (Hrabstwo Cimkowickie), Navahrudak voivodeship and district, 1779, from the Radziwiłł Archive (AGAD). The county comprised the small towns of Cimkavičy and Siamiežava, the town of Stalovičy with its villages, 12 manor farms and about 50 villages and zaścianki in today's Kapyĺ, Salihorsk and Baranavičy districts. Named are the heads of households (in the towns, holders of plots, including Jews), with land in włóki, hayfields, labour dues and rent (the “Holding” tooltip at the household number); also the county staff, priests, the bear-tamers of Siamiežava, and registers of Jewish property in Cimkavičy and Siamiežava. Besides the lists: a description of the county, churches, manor buildings, inns and mills, statutes of dues and rents, instructions to burgomasters, leaseholders and officials, and crop and livestock summaries for 1777–1779. Village totals in the book agree with the number of households indexed. Entries are in Polish as in the book; “(?)” marks uncertain readings. Indexed by AI from scans, not checked by hand."
+   },
+   "csv": {
+    "zhiteli": "data/docs/cmk-inv/zhiteli.csv",
+    "itogi": "data/docs/cmk-inv/itogi.csv",
+    "familii": "data/docs/cmk-inv/familii.csv"
+   },
+   "finds": [
+    {
+     "kind": "record",
+     "date": "1779",
+     "source": "AGAD, 1/354/0/25/533, с. 173",
+     "tag": {
+      "ru": "Цех медведников",
+      "be": "Цэх мядзведнікаў",
+      "en": "The bear-tamers’ guild"
+     },
+     "text": {
+      "ru": "В Семежеве жил целый цех медведников — 12 человек с цехмистром: они «niedźwiedzie chowają, uczą y z niemi po kraju chodzą». Ходить с медведем можно было только с паспортом двора и свидетельством пресвитера; с медведников брали особую подать.",
+      "be": "У Семежаве жыў цэлы цэх мядзведнікаў — 12 чалавек з цэхмістрам: яны «niedźwiedzie chowają, uczą y z niemi po kraju chodzą». Хадзіць з мядзведзем можна было толькі з пашпартам двара і пасведчаннем прэзбітэра; з мядзведнікаў бралі асобную падаць.",
+      "en": "Siamiežava had a whole guild of bear-tamers — 12 men with a guild master who “raise and train bears and go about the country with them”. They could travel only with a manor passport and a priest’s certificate, and paid a special levy."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1779",
+     "source": "AGAD, 1/354/0/25/533, с. 8",
+     "tag": {
+      "ru": "Курные хаты",
+      "be": "Курныя хаты",
+      "en": "Chimneyless huts"
+     },
+     "text": {
+      "ru": "Во всём графстве хаты курные: «Kominów nigdzie nie masz» — топят из избы в печь, а дым уходит под крышу.",
+      "be": "Ва ўсім графстве хаты курныя: «Kominów nigdzie nie masz» — паляць з хаты ў печ, а дым выходзіць пад страху.",
+      "en": "All huts in the county were chimneyless: “there are no chimneys anywhere” — the stove was fired from the room and the smoke went out under the roof."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1779",
+     "source": "AGAD, 1/354/0/25/533, с. 9, 179",
+     "tag": {
+      "ru": "Сплав в Кёнигсберг",
+      "be": "Сплаў у Каралявец",
+      "en": "Rafting to Königsberg"
+     },
+     "text": {
+      "ru": "Графство сплавляло лес и зерно по Неману в Королевец (Кёнигсберг) с пристани в Свержне, держало для этого шкипера и шафаря; подвода к пристани засчитывалась крестьянам как несколько дней барщины, а поездка в Вильно — как двенадцать.",
+      "be": "Графства сплаўляла лес і збожжа па Нёмане ў Каралявец з прыстані ў Свержані, трымала для гэтага шкіпера і шафара; падвода да прыстані залічвалася сялянам як некалькі дзён паншчыны, а паездка ў Вільню — як дванаццаць.",
+      "en": "The county floated timber and grain down the Nioman to Königsberg from the landing at Sviaržań, keeping a skipper and a steward for it; a cart trip to the landing counted as several days of labour dues, a trip to Vilnia as twelve."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1779",
+     "source": "AGAD, 1/354/0/25/533, с. 186",
+     "tag": {
+      "ru": "Детей — к бакалавру",
+      "be": "Дзяцей — да бакалаўра",
+      "en": "Children to the schoolmaster"
+     },
+     "text": {
+      "ru": "Устав 1779 года обязывал всех мещан отдавать детей к бакалавру учиться «czytać pisać y rachunkow»; за отказ — три талера в пользу учителя. Свадьбы — не дольше трёх дней.",
+      "be": "Устава 1779 года абавязвала ўсіх мяшчан аддаваць дзяцей да бакалаўра вучыцца «czytać pisać y rachunkow»; за адмову — тры талеры на карысць настаўніка. Вяселлі — не даўжэй за тры дні.",
+      "en": "The 1779 statute required all townspeople to send their children to the schoolmaster to learn reading, writing and arithmetic, on pain of three thalers to the teacher. Weddings were limited to three days."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1779",
+     "source": "AGAD, 1/354/0/25/533, с. 233, 250, 252",
+     "tag": {
+      "ru": "Касса погорельцев",
+      "be": "Каса пагарэльцаў",
+      "en": "A fund for fire victims"
+     },
+     "text": {
+      "ru": "Две трети штрафов шли в «Kassa na pogorzelców»: на пожарные крюки и «sikawki» в каждый фольварк и помощь погорельцам. Чтобы крестьяне не брали зерно у чужих под двойной процент, фольварк давал его взаймы: занял 9 гарцев — вернул 10.",
+      "be": "Дзве трэці штрафаў ішлі ў «Kassa na pogorzelców»: на пажарныя крукі і «sikawki» ў кожны фальварак і дапамогу пагарэльцам. Каб сяляне не бралі збожжа ў чужых пад падвойны працэнт, фальварак пазычаў яго: пазычыў 9 гарцаў — вярні 10.",
+      "en": "Two thirds of fines went to a fund for fire victims: fire hooks and pumps for every manor farm and aid to the burnt-out. To keep peasants from borrowing grain from outsiders at double interest, the manor lent it: borrow 9 garnets, return 10."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1689–1779",
+     "source": "AGAD, 1/354/0/25/533, с. 180, 197",
+     "tag": {
+      "ru": "Синагога и кладбище Тимкович",
+      "be": "Сінагога і могілкі Цімкавіч",
+      "en": "Synagogue and cemetery of Cimkavičy"
+     },
+     "text": {
+      "ru": "В книгу переписан привилей Радзивилла 1689 года евреям Тимкович: два пляца «na Szkołę y na Mogiłki» — под синагогу и кладбище, кромы в рынке и баня. Рядом — «Taxa Fortun»: состояние каждого еврея местечка, самое крупное — 8000 злотых.",
+      "be": "У кнігу перапісаны прывілей Радзівіла 1689 года габрэям Цімкавіч: два пляцы «na Szkołę y na Mogiłki» — пад сінагогу і могілкі, крамы ў рынку і лазня. Побач — «Taxa Fortun»: маёмасць кожнага габрэя мястэчка, найбольшая — 8000 злотых.",
+      "en": "The book copies Radziwiłł’s 1689 privilege to the Jews of Cimkavičy: two plots “for the synagogue and the cemetery”, shops in the market square and a bathhouse. Next to it, a “Taxa Fortun” values every Jewish household; the largest fortune is 8,000 złoty."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1779",
+     "source": "AGAD, 1/354/0/25/533, с. 210, 212",
+     "tag": {
+      "ru": "Кагал Тимкович",
+      "be": "Кагал Цімкавіч",
+      "en": "The Cimkavičy kahal"
+     },
+     "text": {
+      "ru": "Бюджет кагала Тимкович: католическому пробощу — 170 злотых в год, своему раввину — 224, раввину слуцкому — 10 «rekognicyi» и 44 «za Rayskie Jabłko w Słucku». Кагал обязан держать шпиталь, чтобы бедные евреи не ходили по милостыню.",
+      "be": "Бюджэт кагала Цімкавіч: каталіцкаму пробашчу — 170 злотых у год, свайму рабіну — 224, рабіну слуцкаму — 10 «rekognicyi» і 44 «za Rayskie Jabłko w Słucku». Кагал абавязаны трымаць шпіталь, каб бедныя габрэі не хадзілі па міласціну.",
+      "en": "The Cimkavičy kahal budget: 170 złoty a year to the Catholic parish priest, 224 to its own rabbi, 10 to the rabbi of Sluck and 44 “for the paradise apple in Sluck”. The kahal had to keep a hospice so that poor Jews would not go begging."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1779",
+     "source": "AGAD, 1/354/0/25/533, с. 263",
+     "tag": {
+      "ru": "Бобров не трогать",
+      "be": "Баброў не чапаць",
+      "en": "Hands off the beavers"
+     },
+     "text": {
+      "ru": "Разорять бобровые хаты и стрелять бобров запрещено «pod naysurowszą Karą»; охотиться в пуще мог только сам князь воевода Минский.",
+      "be": "Разбураць бабровыя хаткі і страляць баброў забаронена «pod naysurowszą Karą»; паляваць у пушчы мог толькі сам князь ваявода Мінскі.",
+      "en": "Destroying beaver lodges and shooting beavers was forbidden “under the severest penalty”; only the prince, voivode of Minsk, could hunt in the forest."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1779",
+     "source": "AGAD, 1/354/0/25/533, с. 252",
+     "tag": {
+      "ru": "Учёт душ",
+      "be": "Улік душ",
+      "en": "Counting souls"
+     },
+     "text": {
+      "ru": "Рахмистр графства каждый год вёл «Obrachowanie Dusz»: сколько подданных по фольваркам женилось, родилось, умерло и сколько осталось.",
+      "be": "Рахмістр графства кожны год вёў «Obrachowanie Dusz»: колькі падданых па фальварках ажанілася, нарадзілася, памерла і колькі засталося.",
+      "en": "Each year the county accountant kept a “count of souls”: how many subjects on each manor farm married, were born, died and remained."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1779",
+     "source": "AGAD, 1/354/0/25/533, с. 279",
+     "tag": {
+      "ru": "Кандалы в описи",
+      "be": "Кайданы ў вопісе",
+      "en": "Shackles in the inventory"
+     },
+     "text": {
+      "ru": "В описи хозяйственной утвари графства на 1 июля 1779 года рядом с котлами и мерами зерна есть графа «Kaydany: na nogi, na ręce, z łańcuchami».",
+      "be": "У вопісе гаспадарчага начыння графства на 1 ліпеня 1779 года побач з катламі і мерамі збожжа ёсць графа «Kaydany: na nogi, na ręce, z łańcuchami».",
+      "en": "The list of county equipment as of 1 July 1779 has, next to cauldrons and grain measures, a column for “shackles: for legs, for hands, with chains”."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1779",
+     "source": "AGAD, 1/354/0/25/533, с. 144",
+     "tag": {
+      "ru": "Трубачи и органист",
+      "be": "Трубачы і арганіст",
+      "en": "Trumpeters and an organist"
+     },
+     "text": {
+      "ru": "Среди жителей местечка Столовичи — два трубача Ростковских и органист: «Stanisław Rostkowski Trębacz», «Mikołay Falkowski Organista».",
+      "be": "Сярод жыхароў мястэчка Сталовічы — два трубачы Ростканскія і арганіст: «Stanisław Rostkowski Trębacz», «Mikołay Falkowski Organista».",
+      "en": "Among the residents of Stalovičy were two trumpeters named Rostkowski and an organist, Mikołaj Falkowski."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1779",
+     "source": "AGAD, 1/354/0/25/533, с. 50, 258",
+     "tag": {
+      "ru": "Невода и грибы",
+      "be": "Невады і грыбы",
+      "en": "Nets and mushrooms"
+     },
+     "text": {
+      "ru": "Полесские деревни Листопадовичи и Копацевичи вязали для двора невода и платили лесом: грибами («Grzybow Sztuk 100»), дубовыми кольями, драницами, лыком, а ещё «Rakowe» — раковый чинш.",
+      "be": "Палескія вёскі Лістападавічы і Капацэвічы вязалі для двара невады і плацілі лесам: грыбамі («Grzybow Sztuk 100»), дубовымі кольямі, дранкай, лыкам, а яшчэ «Rakowe» — ракавы чынш.",
+      "en": "The Polesian villages of Listapadavičy and Kapacevičy knotted fishing nets for the manor and paid in forest goods: mushrooms, oak stakes, shingles, bast, and even a “crayfish” rent."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1779",
+     "source": "AGAD, 1/354/0/25/533, с. 5",
+     "tag": {
+      "ru": "В церковь — в Копыль",
+      "be": "У царкву — у Капыль",
+      "en": "To church in Kapyĺ"
+     },
+     "text": {
+      "ru": "Подданные Усовского фольварка «są religii Schizmatyckiey» — православные — и ходят в церковь в местечко Копыль.",
+      "be": "Падданыя Усаўскага фальварка «są religii Schizmatyckiey» — праваслаўныя — і ходзяць у царкву ў мястэчка Капыль.",
+      "en": "The subjects of the Usava manor farm were Orthodox (“schismatics”) and went to church in the town of Kapyĺ."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "AGAD, Archiwum Warszawskie Radziwiłłów, 1/354/0/25/533",
+     "doc": "Inwentarz Hrabstwa Cimkowickiego 1779",
+     "years": "1779",
+     "leaves": "с. 1–279",
+     "records": "жители 2519",
+     "link": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1/354/0/25/533"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Jan Kabay",
+     "sex": "m",
+     "what": {
+      "ru": "инвентарь 1779",
+      "be": "інвентар 1779",
+      "en": "inventory 1779"
+     },
+     "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/cmk-inv-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/cmk-inv.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/cmk-inv/zhiteli.csv"
+    }
+   ],
+   "kindWord": {
+    "ru": "инвентарь",
+    "be": "інвентар",
+    "en": "inventory"
+   },
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "tabShort": {
+    "ru": "инв.",
+    "be": "інв.",
+    "en": "inv."
+   },
+   "year": "1779",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Бучатино"
+    ],
+    "main": [
+     "Бучатино"
+    ],
+    "year": "1779"
+   },
+   "findKeys": {
+    "mine": [
+     "Бучати"
+    ],
+    "all": [
+     "Барто",
+     "Берес",
+     "Блевчи",
+     "Боров",
+     "Брянчи",
+     "Бучати",
+     "Быстри",
+     "Ванелеви",
+     "Варшка",
+     "Васильчи",
+     "Веробьеви",
+     "Волк",
+     "Гулеви",
+     "Деречи",
+     "Домантови",
+     "Домашеви",
+     "Дядови",
+     "Жаби",
+     "Жилихо",
+     "Залуж",
+     "Заневедом",
+     "Запол",
+     "Киеви",
+     "Колодезн",
+     "Коното",
+     "Копацеви",
+     "Копацевич",
+     "Кузови",
+     "Кута",
+     "Лазю",
+     "Лешн",
+     "Листопадови",
+     "Листопадович",
+     "Лиходееви",
+     "Малино",
+     "Маляровщи",
+     "Махеви",
+     "Новосёл",
+     "Огородни",
+     "Пешку",
+     "Пива",
+     "Подмаж",
+     "Поляничи",
+     "Потей",
+     "Рачкеви",
+     "Раёв",
+     "Рудн",
+     "Семеже",
+     "Семежев",
+     "Смоли",
+     "Стари",
+     "Степу",
+     "Столови",
+     "Столович",
+     "Суховчи",
+     "Тимкови",
+     "Тимкович",
+     "Трояно",
+     "Тюкантови",
+     "Усов",
+     "Черногубо"
+    ]
+   },
+   "siblings": [
+    "cimkavicy",
+    "bystryca",
+    "dziarecyna",
+    "rudnaje",
+    "aharodniki-cimkavicy",
+    "kutaki",
+    "lesnia",
+    "bleucycy",
+    "rackievicy",
+    "carnahubava",
+    "sciapury",
+    "bartosy",
+    "siemiezava",
+    "machievicy",
+    "zylichava",
+    "bucacina",
+    "staryna",
+    "malinova",
+    "smalicy",
+    "vouka-cimkavicy",
+    "suchoucycy",
+    "pieskury",
+    "zaniaviedamka",
+    "hulevicy",
+    "vasilcycy",
+    "vierabievicy",
+    "vialikaja-rajouka",
+    "kanatopy",
+    "kalodzieznaje",
+    "kijavicy",
+    "padmazza",
+    "domantavicy",
+    "vusava",
+    "laziuki",
+    "vanielevicy",
+    "brancycy",
+    "pivasy",
+    "zabin",
+    "listapadavicy",
+    "kapacevicy",
+    "stalovicy",
+    "ciukantavicy",
+    "zapole",
+    "palanicycy",
+    "biaresni",
+    "zaluzza",
+    "damasevicy",
+    "kuzavicy",
+    "maliarouscyna",
+    "baraucy",
+    "paciejki",
+    "trajanava",
+    "varskaty",
+    "dziadovicy",
+    "navasiolki-paciejki",
+    "lichadziejevicy"
+   ],
+   "srcYear": "1779",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ]
+}

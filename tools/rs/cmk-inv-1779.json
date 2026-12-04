@@ -1,0 +1,641 @@
+{
+ "_": "Инвентарь графства Цимковичского 1779, AGAD 1/354/0/25/533 (прислал Jan Kabay, ИИ-индексация 04.12.2026)",
+ "key": "cmk-inv",
+ "prefix": "CMK",
+ "year": 1779,
+ "volost": "cimkavickaja",
+ "places": [
+  {
+   "id": "cimkavicy",
+   "ru": "Тимковичи",
+   "be": "Цімкавічы",
+   "kind": "town",
+   "as": [
+    "Cimkowicze"
+   ],
+   "osm": "243005431",
+   "volost": "cimkavickaja"
+  },
+  {
+   "id": "siemiezava",
+   "ru": "Семежево",
+   "be": "Семежава",
+   "kind": "town",
+   "as": [
+    "Siemieżów"
+   ],
+   "osm": "243005437",
+   "noVolost": true
+  },
+  {
+   "id": "aharodniki-cimkavicy",
+   "ru": "Огородники",
+   "be": "Агароднікі",
+   "kind": "village",
+   "as": [
+    "Ogrodniki"
+   ],
+   "osm": "243005485",
+   "noVolost": true
+  },
+  {
+   "id": "kutaki",
+   "ru": "Кутаки",
+   "be": "Кутакі",
+   "kind": "village",
+   "as": [
+    "Kutaki"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "lesnia",
+   "ru": "Лешня",
+   "be": "Лешня",
+   "kind": "village",
+   "as": [
+    "Leszna"
+   ],
+   "osm": "243005423",
+   "noVolost": true
+  },
+  {
+   "id": "bleucycy",
+   "ru": "Блевчицы",
+   "be": "Блеўчыцы",
+   "kind": "village",
+   "as": [
+    "Blewczyce"
+   ],
+   "osm": "243005428",
+   "noVolost": true
+  },
+  {
+   "id": "rackievicy",
+   "ru": "Рачкевичи",
+   "be": "Рачкевічы",
+   "kind": "village",
+   "as": [
+    "Raczkiewicze"
+   ],
+   "osm": "243005481",
+   "noVolost": true
+  },
+  {
+   "id": "carnahubava",
+   "ru": "Черногубово",
+   "be": "Чарнагубава",
+   "kind": "village",
+   "as": [
+    "Czarnohubów"
+   ],
+   "osm": "243005457",
+   "noVolost": true
+  },
+  {
+   "id": "sciapury",
+   "ru": "Степуры",
+   "be": "Сцяпуры",
+   "kind": "village",
+   "as": [
+    "Ściepury"
+   ],
+   "osm": "243005472",
+   "noVolost": true
+  },
+  {
+   "id": "bartosy",
+   "ru": "Бартоши",
+   "be": "Бартошы",
+   "kind": "village",
+   "as": [
+    "Bartosze"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "bystryca",
+   "ru": "Быстрица",
+   "be": "Быстрыца",
+   "kind": "village",
+   "as": [
+    "Bystrzyca"
+   ],
+   "osm": "243005426",
+   "volost": "bystryckaja"
+  },
+  {
+   "id": "dziarecyna",
+   "ru": "Деречино",
+   "be": "Дзярэчына",
+   "kind": "village",
+   "as": [
+    "Dereczyn"
+   ],
+   "osm": "243005500",
+   "noVolost": true
+  },
+  {
+   "id": "machievicy",
+   "ru": "Махевичи",
+   "be": "Махевічы",
+   "kind": "village",
+   "as": [
+    "Machiewicze"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "zylichava",
+   "ru": "Жилихово",
+   "be": "Жыліхава",
+   "kind": "village",
+   "as": [
+    "Żylichów"
+   ],
+   "osm": "243005454",
+   "noVolost": true
+  },
+  {
+   "id": "bucacina",
+   "ru": "Бучатино",
+   "be": "Бучаціна",
+   "kind": "village",
+   "as": [
+    "Buczacin"
+   ],
+   "osm": "243005434",
+   "noVolost": true
+  },
+  {
+   "id": "staryna",
+   "ru": "Старина",
+   "be": "Старына",
+   "kind": "village",
+   "as": [
+    "Starzyna"
+   ],
+   "osm": "243004207",
+   "noVolost": true
+  },
+  {
+   "id": "malinova",
+   "ru": "Малиново",
+   "be": "Малінова",
+   "kind": "village",
+   "as": [
+    "Malinów"
+   ],
+   "osm": "243005530",
+   "noVolost": true
+  },
+  {
+   "id": "smalicy",
+   "ru": "Смоличи",
+   "be": "Смалічы",
+   "kind": "village",
+   "as": [
+    "Smolicze"
+   ],
+   "osm": "243005539",
+   "noVolost": true
+  },
+  {
+   "id": "vouka-cimkavicy",
+   "ru": "Волка",
+   "be": "Воўка",
+   "kind": "village",
+   "as": [
+    "Wołka"
+   ],
+   "osm": "3193080477",
+   "noVolost": true
+  },
+  {
+   "id": "suchoucycy",
+   "ru": "Суховчицы",
+   "be": "Сухоўчыцы",
+   "kind": "village",
+   "as": [
+    "Suchowerzyce"
+   ],
+   "osm": "243007977",
+   "noVolost": true
+  },
+  {
+   "id": "pieskury",
+   "ru": "Пешкуры",
+   "be": "Пешкуры",
+   "kind": "village",
+   "as": [
+    "Pieszkury"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "zaniaviedamka",
+   "ru": "Заневедомка",
+   "be": "Заняведамка",
+   "kind": "village",
+   "as": [
+    "Zaniewiadomka"
+   ],
+   "osm": "243007941",
+   "noVolost": true
+  },
+  {
+   "id": "hulevicy",
+   "ru": "Гулевичи",
+   "be": "Гулевічы",
+   "kind": "village",
+   "as": [
+    "Hulewicze"
+   ],
+   "osm": "243005462",
+   "noVolost": true
+  },
+  {
+   "id": "vasilcycy",
+   "ru": "Васильчицы",
+   "be": "Васільчыцы",
+   "kind": "village",
+   "as": [
+    "Wasilczyce"
+   ],
+   "osm": "243007959",
+   "noVolost": true
+  },
+  {
+   "id": "vierabievicy",
+   "ru": "Веробьевичи",
+   "be": "Верабевічы",
+   "kind": "village",
+   "as": [
+    "Wierebiewicze"
+   ],
+   "osm": "2276728753",
+   "noVolost": true
+  },
+  {
+   "id": "vialikaja-rajouka",
+   "ru": "Большая Раёвка",
+   "be": "Вялікая Раёўка",
+   "kind": "village",
+   "as": [
+    "Rajówka"
+   ],
+   "osm": "243004312",
+   "noVolost": true
+  },
+  {
+   "id": "kanatopy",
+   "ru": "Конотопы",
+   "be": "Канатопы",
+   "kind": "village",
+   "as": [
+    "Konotopy"
+   ],
+   "osm": "243005475",
+   "noVolost": true
+  },
+  {
+   "id": "rudnaje",
+   "ru": "Рудное",
+   "be": "Руднае",
+   "kind": "village",
+   "as": [
+    "Rudno"
+   ],
+   "osm": "243005477",
+   "noVolost": true
+  },
+  {
+   "id": "kalodzieznaje",
+   "ru": "Колодезное",
+   "be": "Калодзезнае",
+   "kind": "village",
+   "as": [
+    "Kołodzierzna"
+   ],
+   "osm": "243005342",
+   "noVolost": true
+  },
+  {
+   "id": "kijavicy",
+   "ru": "Киевичи",
+   "be": "Кіявічы",
+   "kind": "village",
+   "as": [
+    "Kijewicze"
+   ],
+   "osm": "243005448",
+   "volost": "kijevickaja"
+  },
+  {
+   "id": "padmazza",
+   "ru": "Подмажье",
+   "be": "Падмажжа",
+   "kind": "village",
+   "as": [
+    "Podmaże"
+   ],
+   "osm": "13905263789",
+   "noVolost": true
+  },
+  {
+   "id": "domantavicy",
+   "ru": "Домантовичи",
+   "be": "Домантавічы",
+   "kind": "village",
+   "as": [
+    "Domontowicze"
+   ],
+   "osm": "243005414",
+   "noVolost": true
+  },
+  {
+   "id": "vusava",
+   "ru": "Усово",
+   "be": "Вусава",
+   "kind": "village",
+   "as": [
+    "Usowe"
+   ],
+   "osm": "243005327",
+   "noVolost": true
+  },
+  {
+   "id": "laziuki",
+   "ru": "Лазюки",
+   "be": "Лазюкі",
+   "kind": "village",
+   "as": [
+    "Łaziuki"
+   ],
+   "osm": "243008013",
+   "noVolost": true
+  },
+  {
+   "id": "vanielevicy",
+   "ru": "Ванелевичи",
+   "be": "Ванелевічы",
+   "kind": "village",
+   "as": [
+    "Iwanelewicze"
+   ],
+   "osm": "243007999",
+   "noVolost": true
+  },
+  {
+   "id": "brancycy",
+   "ru": "Брянчицы",
+   "be": "Бранчыцы",
+   "kind": "village",
+   "as": [
+    "Brańczyce"
+   ],
+   "osm": "243014820",
+   "noVolost": true
+  },
+  {
+   "id": "pivasy",
+   "ru": "Пиваши",
+   "be": "Півашы",
+   "kind": "village",
+   "as": [
+    "Piwosze"
+   ],
+   "osm": "243014823",
+   "noVolost": true
+  },
+  {
+   "id": "zabin",
+   "ru": "Жабин",
+   "be": "Жабін",
+   "kind": "village",
+   "as": [
+    "Żabin"
+   ],
+   "osm": "243014826",
+   "noVolost": true
+  },
+  {
+   "id": "listapadavicy",
+   "ru": "Листопадовичи",
+   "be": "Лістападавічы",
+   "kind": "village",
+   "as": [
+    "Listopadowicze"
+   ],
+   "osm": "243014871",
+   "noVolost": true
+  },
+  {
+   "id": "kapacevicy",
+   "ru": "Копацевичи",
+   "be": "Капацэвічы",
+   "kind": "village",
+   "as": [
+    "Kopacewicze"
+   ],
+   "osm": "243009494",
+   "noVolost": true
+  },
+  {
+   "id": "stalovicy",
+   "ru": "Столовичи",
+   "be": "Сталовічы",
+   "kind": "town",
+   "as": [
+    "Stwołowicze"
+   ],
+   "osm": "242994555",
+   "noVolost": true
+  },
+  {
+   "id": "ciukantavicy",
+   "ru": "Тюкантовичи",
+   "be": "Цюкантавічы",
+   "kind": "village",
+   "as": [
+    "Ciukontowicze"
+   ],
+   "osm": "242992569",
+   "noVolost": true
+  },
+  {
+   "id": "zapole",
+   "ru": "Заполье",
+   "be": "Заполле",
+   "kind": "village",
+   "as": [
+    "Zapole"
+   ],
+   "osm": "242992557",
+   "noVolost": true
+  },
+  {
+   "id": "palanicycy",
+   "ru": "Поляничицы",
+   "be": "Палянічыцы",
+   "kind": "village",
+   "as": [
+    "Polenczyce"
+   ],
+   "osm": "242992572",
+   "noVolost": true
+  },
+  {
+   "id": "biaresni",
+   "ru": "Бересни",
+   "be": "Бярэсні",
+   "kind": "village",
+   "as": [
+    "Beresnie"
+   ],
+   "osm": "6372551259",
+   "noVolost": true
+  },
+  {
+   "id": "zaluzza",
+   "ru": "Залужье",
+   "be": "Залужжа",
+   "kind": "village",
+   "as": [
+    "Załuże"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "damasevicy",
+   "ru": "Домашевичи",
+   "be": "Дамашэвічы",
+   "kind": "village",
+   "as": [
+    "Domaszewicze"
+   ],
+   "osm": "242992545",
+   "noVolost": true
+  },
+  {
+   "id": "kuzavicy",
+   "ru": "Кузовичи",
+   "be": "Кузавічы",
+   "kind": "village",
+   "as": [
+    "Kuzowicze"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "maliarouscyna",
+   "ru": "Маляровщина",
+   "be": "Маляроўшчына",
+   "kind": "village",
+   "as": [
+    "Melerowszczyzna"
+   ],
+   "osm": "5737804920",
+   "noVolost": true
+  },
+  {
+   "id": "baraucy",
+   "ru": "Боровцы",
+   "be": "Бараўцы",
+   "kind": "village",
+   "as": [
+    "Borowce"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "paciejki",
+   "ru": "Потейки",
+   "be": "Пацейкі",
+   "kind": "village",
+   "as": [
+    "Pociejki"
+   ],
+   "osm": "243005333",
+   "volost": "paciejkauskaja"
+  },
+  {
+   "id": "trajanava",
+   "ru": "Трояново",
+   "be": "Траянава",
+   "kind": "village",
+   "as": [
+    "Trojanów"
+   ],
+   "osm": "243005330",
+   "noVolost": true
+  },
+  {
+   "id": "varskaty",
+   "ru": "Варшкаты",
+   "be": "Варшкаты",
+   "kind": "village",
+   "as": [
+    "Warszkaty"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "dziadovicy",
+   "ru": "Дядовичи",
+   "be": "Дзядовічы",
+   "kind": "village",
+   "as": [
+    "Dziadowicze"
+   ],
+   "noVolost": true
+  },
+  {
+   "id": "navasiolki-paciejki",
+   "ru": "Новосёлки",
+   "be": "Навасёлкі",
+   "kind": "village",
+   "as": [
+    "Nowosiołki"
+   ],
+   "osm": "243005397",
+   "noVolost": true
+  },
+  {
+   "id": "lichadziejevicy",
+   "ru": "Лиходеевичи",
+   "be": "Ліхадзеевічы",
+   "kind": "village",
+   "as": [
+    "Lichodziejewicze"
+   ],
+   "noVolost": true
+  }
+ ],
+ "doc": {
+  "title": {
+   "ru": "Инвентарь графства Цимковичского",
+   "be": "Інвентар графства Цімкавіцкага",
+   "en": "Inventory of the County of Cimkavičy"
+  },
+  "subtitle": {
+   "ru": "1779 · Новогрудское воеводство · Радзивиллы",
+   "be": "1779 · Навагрудскае ваяводства · Радзівілы",
+   "en": "1779 · Navahrudak voivodeship · Radziwiłł estates"
+  },
+  "description": {
+   "ru": "Инвентарь графства Цимковичского (Hrabstwo Cimkowickie) Новогрудского воеводства и повета 1779 года из Архива Радзивиллов (AGAD). Графство — местечки Цимковичи и Семежево, местечко Столовичи с деревнями, 12 фольварков (Цимковичский, Скепьевский, Раёвский, Быстрицкий, Варшавский, Суховерецкий, Васильчицкий, Усовский, Бранчицкий, Киевицкий, Столовичский, Потейковский) и около 50 деревень и застенков нынешних Копыльского, Солигорского и Барановичского районов. Поимённо — хозяева дымов (в местечках — владельцы пляцев, в т. ч. евреи), с землёй в волоках, сенокосами, барщиной, гвалтами и чиншем (у номера двора — подсказка «Хозяйство»); также служба графства, пресвитеры, медведники Семежева, реестры имущества евреев Цимковичей и Семежева. Кроме списков — описание графства, церквей и застроек фольварков, корчем и мельниц, уставы повинностей и чиншей, инструкции бурмистрам, арендаторам и урядникам, сводки посевов и скота 1777–1779. Итоги по деревням в книге сходятся с числом выписанных дымов. Записи по-польски, как в книге; «(?)» — неуверенное чтение. Индекс сделан ИИ по сканам, не сверен вручную.",
+   "be": "Інвентар графства Цімкавіцкага (Hrabstwo Cimkowickie) Навагрудскага ваяводства і павета 1779 года з Архіва Радзівілаў (AGAD). Графства — мястэчкі Цімкавічы і Семежава, мястэчка Сталовічы з вёскамі, 12 фальваркаў і каля 50 вёсак і засценкаў цяперашніх Капыльскага, Салігорскага і Баранавіцкага раёнаў. Па імёнах — гаспадары дымоў (у мястэчках — уладальнікі пляцаў, у т. л. габрэі), з зямлёй у валоках, сенажацямі, паншчынай, гвалтамі і чыншам (каля нумара двара — падказка «Гаспадарка»); таксама служба графства, прэзбітэры, мядзведнікі Семежава, рэестры маёмасці габрэяў Цімкавіч і Семежава. Акрамя спісаў — апісанне графства, цэркваў і забудовы фальваркаў, карчмаў і млыноў, уставы павіннасцей і чыншаў, інструкцыі бурмістрам, арандатарам і ўраднікам, зводкі пасеваў і жывёлы 1777–1779. Вынікі па вёсках у кнізе сыходзяцца з колькасцю выпісаных дымоў. Запісы па-польску, як у кнізе; «(?)» — няпэўнае чытанне. Індэкс зроблены ШІ па сканах, не звераны ўручную.",
+   "en": "Inventory of the County of Cimkavičy (Hrabstwo Cimkowickie), Navahrudak voivodeship and district, 1779, from the Radziwiłł Archive (AGAD). The county comprised the small towns of Cimkavičy and Siamiežava, the town of Stalovičy with its villages, 12 manor farms and about 50 villages and zaścianki in today's Kapyĺ, Salihorsk and Baranavičy districts. Named are the heads of households (in the towns, holders of plots, including Jews), with land in włóki, hayfields, labour dues and rent (the “Holding” tooltip at the household number); also the county staff, priests, the bear-tamers of Siamiežava, and registers of Jewish property in Cimkavičy and Siamiežava. Besides the lists: a description of the county, churches, manor buildings, inns and mills, statutes of dues and rents, instructions to burgomasters, leaseholders and officials, and crop and livestock summaries for 1777–1779. Village totals in the book agree with the number of households indexed. Entries are in Polish as in the book; “(?)” marks uncertain readings. Indexed by AI from scans, not checked by hand."
+  },
+  "code": "AGAD, Archiwum Warszawskie Radziwiłłów, 1/354/0/25/533",
+  "srcDoc": "Inwentarz Hrabstwa Cimkowickiego 1779",
+  "leaves": "с. 1–279",
+  "link": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1/354/0/25/533",
+  "what": {
+   "ru": "инвентарь 1779",
+   "be": "інвентар 1779",
+   "en": "inventory 1779"
+  }
+ }
+}

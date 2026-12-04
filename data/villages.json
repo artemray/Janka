@@ -25623,6 +25623,21 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 8,
+    "households": 5,
+    "m": 7,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
    }
   ],
   "page": true,
@@ -59439,6 +59454,2206 @@
    "ru": "Станьковская волость, Минский уезд",
    "be": "Станькаўская воласць, Мінскі павет",
    "en": "Stańkaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "cimkavicy",
+  "name": {
+   "ru": "Тимковичи",
+   "be": "Цімкавічы",
+   "en": "Cimkavičy"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 53.072872,
+  "lng": 26.992043,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 299,
+    "households": 95,
+    "m": 283,
+    "f": 16,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Тимковичи Цімкавічы Cimkavičy Cimkowicze",
+  "region": {
+   "ru": "Тимковичская волость, Слуцкий уезд",
+   "be": "Цімкавіцкая воласць, Слуцкі павет",
+   "en": "Cimkavickaja volost, Słucki district"
+  }
+ },
+ {
+  "id": "bystryca",
+  "name": {
+   "ru": "Быстрица",
+   "be": "Быстрыца",
+   "en": "Bystryca"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.03392,
+  "lng": 27.07778,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 56,
+    "households": 48,
+    "m": 56,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Быстрица Быстрыца Bystryca Bystrzyca",
+  "region": {
+   "ru": "Быстрицкая волость, Слуцкий уезд",
+   "be": "Быстрыцкая воласць, Слуцкі павет",
+   "en": "Bystryckaja volost, Słucki district"
+  }
+ },
+ {
+  "id": "dziarecyna",
+  "name": {
+   "ru": "Деречино",
+   "be": "Дзярэчына",
+   "en": "Dziarečyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.014308,
+  "lng": 27.064884,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 46,
+    "households": 40,
+    "m": 45,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Деречино Дзярэчына Dziarečyna Dereczyn",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "rudnaje",
+  "name": {
+   "ru": "Рудное",
+   "be": "Руднае",
+   "en": "Rudnaje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.09959,
+  "lng": 26.93376,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 50,
+    "households": 43,
+    "m": 50,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Рудное Руднае Rudnaje Rudno",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "aharodniki-cimkavicy",
+  "name": {
+   "ru": "Огородники",
+   "be": "Агароднікі",
+   "en": "Aharodniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.06259,
+  "lng": 26.976033,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 40,
+    "households": 40,
+    "m": 39,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Огородники Агароднікі Aharodniki Ogrodniki",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "kutaki",
+  "name": {
+   "ru": "Кутаки",
+   "be": "Кутакі",
+   "en": "Kutaki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 32,
+    "households": 32,
+    "m": 32,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Кутаки Кутакі Kutaki",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "lesnia",
+  "name": {
+   "ru": "Лешня",
+   "be": "Лешня",
+   "en": "Lešnia"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.00736,
+  "lng": 26.997351,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 109,
+    "households": 109,
+    "m": 106,
+    "f": 3,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Лешня Lešnia Leszna",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "bleucycy",
+  "name": {
+   "ru": "Блевчицы",
+   "be": "Блеўчыцы",
+   "en": "Bleŭčycy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.013594,
+  "lng": 27.05193,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 87,
+    "households": 86,
+    "m": 85,
+    "f": 2,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Блевчицы Блеўчыцы Bleŭčycy Blewczyce",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "rackievicy",
+  "name": {
+   "ru": "Рачкевичи",
+   "be": "Рачкевічы",
+   "en": "Račkievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.059568,
+  "lng": 27.032916,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 24,
+    "households": 24,
+    "m": 23,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Рачкевичи Рачкевічы Račkievičy Raczkiewicze",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "carnahubava",
+  "name": {
+   "ru": "Черногубово",
+   "be": "Чарнагубава",
+   "en": "Čarnahubava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.082673,
+  "lng": 27.040725,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 59,
+    "households": 48,
+    "m": 56,
+    "f": 3,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Черногубово Чарнагубава Čarnahubava Czarnohubów",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "sciapury",
+  "name": {
+   "ru": "Степуры",
+   "be": "Сцяпуры",
+   "en": "Sciapury"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.1281,
+  "lng": 26.977131,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 20,
+    "households": 20,
+    "m": 20,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Степуры Сцяпуры Sciapury Ściepury",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "bartosy",
+  "name": {
+   "ru": "Бартоши",
+   "be": "Бартошы",
+   "en": "Bartošy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 2,
+    "f": 2,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Бартоши Бартошы Bartošy Bartosze",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "siemiezava",
+  "name": {
+   "ru": "Семежево",
+   "be": "Семежава",
+   "en": "Siemiežava"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 52.962738,
+  "lng": 26.997888,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 284,
+    "households": 245,
+    "m": 278,
+    "f": 6,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Семежево Семежава Siemiežava Siemieżów",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "machievicy",
+  "name": {
+   "ru": "Махевичи",
+   "be": "Махевічы",
+   "en": "Machievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 51,
+    "households": 51,
+    "m": 48,
+    "f": 3,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Махевичи Махевічы Machievičy Machiewicze",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "zylichava",
+  "name": {
+   "ru": "Жилихово",
+   "be": "Жыліхава",
+   "en": "Žylichava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.956808,
+  "lng": 27.070802,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 80,
+    "households": 80,
+    "m": 78,
+    "f": 2,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Жилихово Жыліхава Žylichava Żylichów",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "bucacina",
+  "name": {
+   "ru": "Бучатино",
+   "be": "Бучаціна",
+   "en": "Bučacina"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.91333,
+  "lng": 27.083361,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 115,
+    "households": 115,
+    "m": 115,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Бучатино Бучаціна Bučacina Buczacin",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "staryna",
+  "name": {
+   "ru": "Старина",
+   "be": "Старына",
+   "en": "Staryna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.864289,
+  "lng": 26.928862,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 52,
+    "households": 51,
+    "m": 52,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Старина Старына Staryna Starzyna",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "malinova",
+  "name": {
+   "ru": "Малиново",
+   "be": "Малінова",
+   "en": "Malinova"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.879002,
+  "lng": 27.048429,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 10,
+    "households": 5,
+    "m": 10,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Малиново Малінова Malinova Malinów",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "smalicy",
+  "name": {
+   "ru": "Смоличи",
+   "be": "Смалічы",
+   "en": "Smaličy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.862941,
+  "lng": 27.030389,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 16,
+    "households": 8,
+    "m": 16,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Смоличи Смалічы Smaličy Smolicze",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "vouka-cimkavicy",
+  "name": {
+   "ru": "Волка",
+   "be": "Воўка",
+   "en": "Voŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.857544,
+  "lng": 27.038966,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 23,
+    "households": 12,
+    "m": 21,
+    "f": 2,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Волка Воўка Voŭka Wołka",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "suchoucycy",
+  "name": {
+   "ru": "Суховчицы",
+   "be": "Сухоўчыцы",
+   "en": "Suchoŭčycy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.031406,
+  "lng": 27.143373,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 35,
+    "households": 35,
+    "m": 35,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Суховчицы Сухоўчыцы Suchoŭčycy Suchowerzyce",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "pieskury",
+  "name": {
+   "ru": "Пешкуры",
+   "be": "Пешкуры",
+   "en": "Pieškury"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Пешкуры Pieškury Pieszkury",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "zaniaviedamka",
+  "name": {
+   "ru": "Заневедомка",
+   "be": "Заняведамка",
+   "en": "Zaniaviedamka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.000917,
+  "lng": 27.126414,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 26,
+    "households": 26,
+    "m": 26,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Заневедомка Заняведамка Zaniaviedamka Zaniewiadomka",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "hulevicy",
+  "name": {
+   "ru": "Гулевичи",
+   "be": "Гулевічы",
+   "en": "Hulevičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.976391,
+  "lng": 27.075545,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 61,
+    "households": 61,
+    "m": 60,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Гулевичи Гулевічы Hulevičy Hulewicze",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "vasilcycy",
+  "name": {
+   "ru": "Васильчицы",
+   "be": "Васільчыцы",
+   "en": "Vasilčycy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.069879,
+  "lng": 27.12215,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 48,
+    "households": 48,
+    "m": 47,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Васильчицы Васільчыцы Vasilčycy Wasilczyce",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "vierabievicy",
+  "name": {
+   "ru": "Веробьевичи",
+   "be": "Верабевічы",
+   "en": "Vierabievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.05215,
+  "lng": 27.117287,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 40,
+    "households": 40,
+    "m": 39,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Веробьевичи Верабевічы Vierabievičy Wierebiewicze",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "vialikaja-rajouka",
+  "name": {
+   "ru": "Большая Раёвка",
+   "be": "Вялікая Раёўка",
+   "en": "Vialikaja Rajoŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.124913,
+  "lng": 26.883526,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 24,
+    "households": 24,
+    "m": 24,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Большая Раёвка Вялікая Раёўка Vialikaja Rajoŭka Rajówka",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "kanatopy",
+  "name": {
+   "ru": "Конотопы",
+   "be": "Канатопы",
+   "en": "Kanatopy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.082712,
+  "lng": 26.946864,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 14,
+    "households": 14,
+    "m": 14,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Конотопы Канатопы Kanatopy Konotopy",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "kalodzieznaje",
+  "name": {
+   "ru": "Колодезное",
+   "be": "Калодзезнае",
+   "en": "Kałodzieznaje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.132013,
+  "lng": 26.938362,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 28,
+    "households": 28,
+    "m": 26,
+    "f": 2,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Колодезное Калодзезнае Kałodzieznaje Kołodzierzna",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "kijavicy",
+  "name": {
+   "ru": "Киевичи",
+   "be": "Кіявічы",
+   "en": "Kijavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.987057,
+  "lng": 26.988537,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 39,
+    "households": 39,
+    "m": 39,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Киевичи Кіявічы Kijavičy Kijewicze",
+  "region": {
+   "ru": "Киевичская волость, Слуцкий уезд",
+   "be": "Кіевіцкая воласць, Слуцкі павет",
+   "en": "Kijevickaja volost, Słucki district"
+  }
+ },
+ {
+  "id": "padmazza",
+  "name": {
+   "ru": "Подмажье",
+   "be": "Падмажжа",
+   "en": "Padmažža"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.95996,
+  "lng": 26.982199,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 42,
+    "households": 42,
+    "m": 41,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Подмажье Падмажжа Padmažža Podmaże",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "domantavicy",
+  "name": {
+   "ru": "Домантовичи",
+   "be": "Домантавічы",
+   "en": "Domantavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.994145,
+  "lng": 26.966508,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 15,
+    "households": 14,
+    "m": 15,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Домантовичи Домантавічы Domantavičy Domontowicze",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "vusava",
+  "name": {
+   "ru": "Усово",
+   "be": "Вусава",
+   "en": "Vusava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.110934,
+  "lng": 27.104014,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 17,
+    "households": 17,
+    "m": 17,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Усово Вусава Vusava Usowe",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "laziuki",
+  "name": {
+   "ru": "Лазюки",
+   "be": "Лазюкі",
+   "en": "Łaziuki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.115384,
+  "lng": 27.144292,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 9,
+    "households": 9,
+    "m": 9,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Лазюки Лазюкі Łaziuki",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "vanielevicy",
+  "name": {
+   "ru": "Ванелевичи",
+   "be": "Ванелевічы",
+   "en": "Vanielevičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.09177,
+  "lng": 27.15546,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 43,
+    "households": 42,
+    "m": 41,
+    "f": 2,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Ванелевичи Ванелевічы Vanielevičy Iwanelewicze",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "brancycy",
+  "name": {
+   "ru": "Брянчицы",
+   "be": "Бранчыцы",
+   "en": "Brančycy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.881298,
+  "lng": 27.544252,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 51,
+    "households": 51,
+    "m": 51,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Брянчицы Бранчыцы Brančycy Brańczyce",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "pivasy",
+  "name": {
+   "ru": "Пиваши",
+   "be": "Півашы",
+   "en": "Pivašy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.839135,
+  "lng": 27.526939,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 41,
+    "households": 41,
+    "m": 40,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Пиваши Півашы Pivašy Piwosze",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "zabin",
+  "name": {
+   "ru": "Жабин",
+   "be": "Жабін",
+   "en": "Žabin"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.829132,
+  "lng": 27.500042,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 43,
+    "households": 43,
+    "m": 43,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Жабин Жабін Žabin Żabin",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "listapadavicy",
+  "name": {
+   "ru": "Листопадовичи",
+   "be": "Лістападавічы",
+   "en": "Listapadavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.733805,
+  "lng": 27.521713,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 25,
+    "households": 25,
+    "m": 25,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Листопадовичи Лістападавічы Listapadavičy Listopadowicze",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "kapacevicy",
+  "name": {
+   "ru": "Копацевичи",
+   "be": "Капацэвічы",
+   "en": "Kapacevičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 52.631548,
+  "lng": 27.369035,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 20,
+    "households": 18,
+    "m": 20,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Копацевичи Капацэвічы Kapacevičy Kopacewicze",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "stalovicy",
+  "name": {
+   "ru": "Столовичи",
+   "be": "Сталовічы",
+   "en": "Stałovičy"
+  },
+  "kind": {
+   "ru": "местечко",
+   "be": "мястэчка",
+   "en": "small town"
+  },
+  "lat": 53.214316,
+  "lng": 26.037767,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 75,
+    "households": 52,
+    "m": 70,
+    "f": 5,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Столовичи Сталовічы Stałovičy Stwołowicze",
+  "region": {
+   "ru": "Новогрудский уезд",
+   "be": "Навагрудскі павет",
+   "en": "Navahrudski district"
+  }
+ },
+ {
+  "id": "ciukantavicy",
+  "name": {
+   "ru": "Тюкантовичи",
+   "be": "Цюкантавічы",
+   "en": "Ciukantavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.22927,
+  "lng": 26.00035,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 56,
+    "households": 21,
+    "m": 56,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Тюкантовичи Цюкантавічы Ciukantavičy Ciukontowicze",
+  "region": {
+   "ru": "Новогрудский уезд",
+   "be": "Навагрудскі павет",
+   "en": "Navahrudski district"
+  }
+ },
+ {
+  "id": "zapole",
+  "name": {
+   "ru": "Заполье",
+   "be": "Заполле",
+   "en": "Zapołle"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.23013,
+  "lng": 26.02352,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 14,
+    "households": 14,
+    "m": 13,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Заполье Заполле Zapołle Zapole",
+  "region": {
+   "ru": "Новогрудский уезд",
+   "be": "Навагрудскі павет",
+   "en": "Navahrudski district"
+  }
+ },
+ {
+  "id": "palanicycy",
+  "name": {
+   "ru": "Поляничицы",
+   "be": "Палянічыцы",
+   "en": "Palaničycy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.208169,
+  "lng": 25.988737,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 51,
+    "households": 51,
+    "m": 48,
+    "f": 3,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Поляничицы Палянічыцы Palaničycy Polenczyce",
+  "region": {
+   "ru": "Новогрудский уезд",
+   "be": "Навагрудскі павет",
+   "en": "Navahrudski district"
+  }
+ },
+ {
+  "id": "biaresni",
+  "name": {
+   "ru": "Бересни",
+   "be": "Бярэсні",
+   "en": "Biaresni"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.231701,
+  "lng": 26.008771,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 10,
+    "households": 6,
+    "m": 10,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Бересни Бярэсні Biaresni Beresnie",
+  "region": {
+   "ru": "Новогрудский уезд",
+   "be": "Навагрудскі павет",
+   "en": "Navahrudski district"
+  }
+ },
+ {
+  "id": "zaluzza",
+  "name": {
+   "ru": "Залужье",
+   "be": "Залужжа",
+   "en": "Załužža"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Залужье Залужжа Załužža Załuże",
+  "region": {
+   "ru": "Новогрудский уезд",
+   "be": "Навагрудскі павет",
+   "en": "Navahrudski district"
+  }
+ },
+ {
+  "id": "kuzavicy",
+  "name": {
+   "ru": "Кузовичи",
+   "be": "Кузавічы",
+   "en": "Kuzavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "m": 6,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Кузовичи Кузавічы Kuzavičy Kuzowicze",
+  "region": {
+   "ru": "Новогрудский уезд",
+   "be": "Навагрудскі павет",
+   "en": "Navahrudski district"
+  }
+ },
+ {
+  "id": "maliarouscyna",
+  "name": {
+   "ru": "Маляровщина",
+   "be": "Маляроўшчына",
+   "en": "Malaroŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.246383,
+  "lng": 25.970933,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 2,
+    "households": 2,
+    "m": 2,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Маляровщина Маляроўшчына Malaroŭščyna Melerowszczyzna",
+  "region": {
+   "ru": "Новогрудский уезд",
+   "be": "Навагрудскі павет",
+   "en": "Navahrudski district"
+  }
+ },
+ {
+  "id": "baraucy",
+  "name": {
+   "ru": "Боровцы",
+   "be": "Бараўцы",
+   "en": "Baraŭcy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 40,
+    "households": 18,
+    "m": 40,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Боровцы Бараўцы Baraŭcy Borowce",
+  "region": {
+   "ru": "Новогрудский уезд",
+   "be": "Навагрудскі павет",
+   "en": "Navahrudski district"
+  }
+ },
+ {
+  "id": "paciejki",
+  "name": {
+   "ru": "Потейки",
+   "be": "Пацейкі",
+   "en": "Paciejki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.175798,
+  "lng": 26.959481,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 35,
+    "households": 35,
+    "m": 33,
+    "f": 2,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Потейки Пацейкі Paciejki Pociejki",
+  "region": {
+   "ru": "Поцейковская волость, Слуцкий уезд",
+   "be": "Пацейкаўская воласць, Слуцкі павет",
+   "en": "Paciejkaŭskaja volost, Słucki district"
+  }
+ },
+ {
+  "id": "trajanava",
+  "name": {
+   "ru": "Трояново",
+   "be": "Траянава",
+   "en": "Trajanava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.195574,
+  "lng": 26.932988,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 68,
+    "households": 68,
+    "m": 67,
+    "f": 1,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Трояново Траянава Trajanava Trojanów",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "varskaty",
+  "name": {
+   "ru": "Варшкаты",
+   "be": "Варшкаты",
+   "en": "Varškaty"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 15,
+    "households": 15,
+    "m": 15,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Варшкаты Varškaty Warszkaty",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "dziadovicy",
+  "name": {
+   "ru": "Дядовичи",
+   "be": "Дзядовічы",
+   "en": "Dziadovičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 16,
+    "households": 16,
+    "m": 16,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Дядовичи Дзядовічы Dziadovičy Dziadowicze",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "navasiolki-paciejki",
+  "name": {
+   "ru": "Новосёлки",
+   "be": "Навасёлкі",
+   "en": "Navasiołki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.208649,
+  "lng": 26.976158,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 34,
+    "households": 34,
+    "m": 34,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Новосёлки Навасёлкі Navasiołki Nowosiołki",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
+  }
+ },
+ {
+  "id": "lichadziejevicy",
+  "name": {
+   "ru": "Лиходеевичи",
+   "be": "Ліхадзеевічы",
+   "en": "Lichadziejevičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "cmk-inv-1779",
+    "year": 1779,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "m": 3,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1779",
+     "be": "інв. 1779",
+     "en": "inv. 1779"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Лиходеевичи Ліхадзеевічы Lichadziejevičy Lichodziejewicze",
+  "region": {
+   "ru": "Слуцкий уезд",
+   "be": "Слуцкі павет",
+   "en": "Słucki district"
   }
  }
 ]

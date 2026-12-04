@@ -1,5 +1,21 @@
 [
  {
+  "key": "d:Инвентарь графства Цимковичского",
+  "title": {
+   "ru": "Инвентарь графства Цимковичского, 1779",
+   "be": "Інвентар графства Цімкавіцкага, 1779",
+   "en": "Inventory of the County of Cimkavičy, 1779"
+  },
+  "code": {
+   "ru": "AGAD, Archiwum Warszawskie Radziwiłłów, 1/354/0/25/533 · 56 мест · 2 519 записей",
+   "be": "AGAD, Archiwum Warszawskie Radziwiłłów, 1/354/0/25/533 · 56 месцаў · 2 519 запісаў",
+   "en": "AGAD, Archiwum Warszawskie Radziwiłłów, 1/354/0/25/533 · 56 places · 2 519 entries"
+  },
+  "href": "derevnja.html?v=cimkavicy",
+  "date": "2026-12-04T17:13:36+01:00",
+  "n": 2519
+ },
+ {
   "key": "d:Инвентарь Станьковского ключа",
   "title": {
    "ru": "Инвентарь Станьковского ключа, 1795",
