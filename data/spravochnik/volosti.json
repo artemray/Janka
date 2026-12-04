@@ -2574,7 +2574,9 @@
   "en": "Puhlajeŭskaja volost",
   "uezd": "horecki",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:krapiuna"
+  ]
  },
  "ramanauskaja-horecki": {
   "ru": "Романовская волость",
@@ -2598,7 +2600,12 @@
   "en": "Svatošyckaja volost",
   "uezd": "horecki",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:horiany-ziamianskija"
+  ],
+  "provierit": [
+   "v:horiany-ziamianskija"
+  ]
  },
  "cholbnianskaja": {
   "ru": "Холбнянская волость",
@@ -2662,7 +2669,9 @@
   "en": "Mošeŭskaja volost",
   "uezd": "klimovicski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:trajanauka"
+  ]
  },
  "nadziejkavickaja": {
   "ru": "Надейковичская волость",
@@ -2694,7 +2703,9 @@
   "en": "Chacimskaja volost",
   "uezd": "klimovicski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:vasileuka"
+  ]
  },
  "chatavizskaja": {
   "ru": "Хотовижская волость",
@@ -2750,7 +2761,9 @@
   "en": "Kruhlanskaja volost",
   "uezd": "mahilouski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:sialec-arsa"
+  ]
  },
  "niezkauskaja": {
   "ru": "Нежковская волость",
@@ -2902,7 +2915,26 @@
   "en": "Alenavickaja volost",
   "uezd": "arsanski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:smaljany",
+   "v:viazmicy",
+   "v:ciulpin",
+   "v:kisialeva",
+   "v:filistava",
+   "v:zurauli",
+   "v:alonavicy",
+   "v:kryvyja",
+   "v:abolcy",
+   "v:danilkava",
+   "v:harbaceva",
+   "v:miezyjova",
+   "v:hanysava",
+   "v:karpauscyna",
+   "v:cuvatava",
+   "v:piscakina",
+   "v:subacava",
+   "v:prysmaki"
+  ]
  },
  "baranskaja": {
   "ru": "Баранская волость",
@@ -2910,7 +2942,9 @@
   "en": "Baranskaja volost",
   "uezd": "arsanski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:zabalaccie"
+  ]
  },
  "vysockaja": {
   "ru": "Высоцкая волость",
@@ -2918,7 +2952,9 @@
   "en": "Vysockaja volost",
   "uezd": "arsanski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:ivaskava"
+  ]
  },
  "vysocanskaja": {
   "ru": "Высочанская волость",
@@ -2942,7 +2978,10 @@
   "en": "Kachanaŭskaja volost",
   "uezd": "arsanski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:kucyna",
+   "v:lisuny"
+  ]
  },
  "lioznianskaja": {
   "ru": "Лиознянская волость",
@@ -2974,7 +3013,9 @@
   "en": "Moškaŭskaja volost",
   "uezd": "arsanski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:bahrynava"
+  ]
  },
  "nava-tuchinskaja": {
   "ru": "Ново-Тухинская волость",
@@ -3006,7 +3047,20 @@
   "en": "Stara-Tałočynskaja volost",
   "uezd": "arsanski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:talacyn",
+   "v:voukavicy",
+   "v:aziercy",
+   "v:ryzycy",
+   "v:hancarouka",
+   "v:drozdava",
+   "v:michajlauscyna",
+   "v:vuhaleuscyna",
+   "v:kanapielcycy"
+  ],
+  "provierit": [
+   "v:vuhaleuscyna"
+  ]
  },
  "starasielskaja-arsanski": {
   "ru": "Старосельская волость",
@@ -3030,7 +3084,9 @@
   "en": "Haradzieckaja volost",
   "uezd": "rahacouski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:vuhly-rahacou"
+  ]
  },
  "dauskaja": {
   "ru": "Довская волость",
@@ -3142,7 +3198,9 @@
   "en": "Bobrskaja volost",
   "uezd": "siennienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:dvorysca"
+  ]
  },
  "vysaka-haradzieckaja": {
   "ru": "Высоко-Городецкая волость",
@@ -3174,7 +3232,28 @@
   "en": "Kakoŭčynskaja volost",
   "uezd": "siennienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:prychaby",
+   "v:kakoucyna",
+   "v:dahanouka",
+   "v:lednievicy",
+   "v:scytniki",
+   "v:litusava",
+   "v:bortniki",
+   "v:hiermanava",
+   "v:semietauka",
+   "v:niakrasava",
+   "v:liplansk",
+   "v:bialenieva",
+   "v:krupiazyna",
+   "v:kuliki",
+   "v:zavazannie",
+   "v:suplaki"
+  ],
+  "provierit": [
+   "v:dahanouka",
+   "v:kuliki"
+  ]
  },
  "latyhauskaja": {
   "ru": "Латыговская волость",
@@ -3190,7 +3269,9 @@
   "en": "Lisičynskaja volost",
   "uezd": "siennienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:duby"
+  ]
  },
  "lukomlskaja": {
   "ru": "Лукомльская волость",
@@ -3198,7 +3279,10 @@
   "en": "Łukomlskaja volost",
   "uezd": "siennienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:kusniarouka",
+   "v:siabry"
+  ]
  },
  "moskanskaja": {
   "ru": "Мошканская волость",
@@ -3206,7 +3290,12 @@
   "en": "Moškanskaja volost",
   "uezd": "siennienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:kicyna",
+   "v:cudnia",
+   "v:varasyly",
+   "v:stryhi"
+  ]
  },
  "abcuhskaja": {
   "ru": "Обчугская волость",
@@ -3214,7 +3303,9 @@
   "en": "Abčuhskaja volost",
   "uezd": "siennienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:chvatynka"
+  ]
  },
  "astrovienskaja": {
   "ru": "Островенская волость",
@@ -3230,7 +3321,10 @@
   "en": "Pustynskaja volost",
   "uezd": "siennienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:pustynki",
+   "v:niamojta"
+  ]
  },
  "riasnianskaja-siennienski": {
   "ru": "Ряснянская волость",
@@ -3238,7 +3332,32 @@
   "en": "Riasnianskaja volost",
   "uezd": "siennienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:sybieki",
+   "v:niakludava",
+   "v:zybaly",
+   "v:mihulina",
+   "v:rasna",
+   "v:mazuleva",
+   "v:lemnica",
+   "v:uznosnaje",
+   "v:prusinicy",
+   "v:andrejcyki-arsa",
+   "v:hlebausk",
+   "v:mikulina-arsa",
+   "v:klimavicy-arsa",
+   "v:varonina",
+   "v:packava",
+   "v:cacanieva",
+   "v:vasilkova",
+   "v:pukalava"
+  ],
+  "provierit": [
+   "v:sybieki",
+   "v:lemnica",
+   "v:uznosnaje",
+   "v:prusinicy"
+  ]
  },
  "uljanavickaja": {
   "ru": "Ульяновичская волость",
@@ -3246,7 +3365,10 @@
   "en": "Uljanavickaja volost",
   "uezd": "siennienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:buj-arsa",
+   "v:raschodna"
+  ]
  },
  "cerejskaja": {
   "ru": "Черейская волость",
@@ -3254,7 +3376,9 @@
   "en": "Čerejskaja volost",
   "uezd": "siennienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:manastyr"
+  ]
  },
  "hladkauskaja": {
   "ru": "Гладковская волость",
@@ -3614,7 +3738,14 @@
   "en": "Kurynskaja volost",
   "uezd": "viciebski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:punisca-viciebsk",
+   "v:kazakova-viciebsk"
+  ],
+  "provierit": [
+   "v:punisca-viciebsk",
+   "v:kazakova-viciebsk"
+  ]
  },
  "leskavickaja": {
   "ru": "Лесковичская волость",
@@ -3678,7 +3809,15 @@
   "en": "Janavickaja volost",
   "uezd": "viciebski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:sibiaki",
+   "v:slabada-drycaluki",
+   "v:kaspliany"
+  ],
+  "provierit": [
+   "v:sibiaki",
+   "v:kaspliany"
+  ]
  },
  "bieskatauskaja": {
   "ru": "Бескатовская волость",
@@ -3686,7 +3825,9 @@
   "en": "Bieskataŭskaja volost",
   "uezd": "horodokski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:babinavicy"
+  ]
  },
  "baleckaja": {
   "ru": "Болецкая волость",
@@ -3878,7 +4019,9 @@
   "en": "Ihnalinskaja volost",
   "uezd": "dryssienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:maskalonki"
+  ]
  },
  "kamienskaja-dryssienski": {
   "ru": "Каменская волость",
@@ -3902,7 +4045,9 @@
   "en": "Kachanavickaja volost",
   "uezd": "dryssienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:azierniki"
+  ]
  },
  "asviejskaja": {
   "ru": "Освейская волость",
@@ -3990,7 +4135,10 @@
   "en": "Bielskaja volost",
   "uezd": "lepielski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:zanavinnie",
+   "v:zacyscie"
+  ]
  },
  "biesenkavickaja": {
   "ru": "Бешенковичская волость",
@@ -4006,7 +4154,10 @@
   "en": "Babynickaja volost",
   "uezd": "lepielski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:arechauna-nacha",
+   "v:sialco-nacha"
+  ]
  },
  "bacejkauskaja": {
   "ru": "Бочейковская волость",
@@ -4030,7 +4181,9 @@
   "en": "Varanieckaja volost",
   "uezd": "lepielski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:zaskarki"
+  ]
  },
  "varonskaja": {
   "ru": "Вороньская волость",
@@ -4038,7 +4191,9 @@
   "en": "Varońskaja volost",
   "uezd": "lepielski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:zavidzicy"
+  ]
  },
  "harodcevickaja": {
   "ru": "Городчевичская волость",
@@ -4046,7 +4201,12 @@
   "en": "Harodčevickaja volost",
   "uezd": "lepielski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:taraski",
+   "v:ludcycy",
+   "v:cercy",
+   "v:siarhiejeuscyna"
+  ]
  },
  "hutauskaja": {
   "ru": "Гутовская волость",
@@ -4070,7 +4230,9 @@
   "en": "Kamienskaja volost",
   "uezd": "lepielski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:varaski"
+  ]
  },
  "kopcievickaja": {
   "ru": "Коптевичская волость",
@@ -4078,7 +4240,11 @@
   "en": "Kopcievickaja volost",
   "uezd": "lepielski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:kopcievicy",
+   "v:fiedzki",
+   "v:casniki"
+  ]
  },
  "kublickaja": {
   "ru": "Кубличская волость",
@@ -4086,7 +4252,14 @@
   "en": "Kublickaja volost",
   "uezd": "lepielski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:zarcenicy",
+   "v:andrejcyki",
+   "v:mazujki"
+  ],
+  "provierit": [
+   "v:zarcenicy"
+  ]
  },
  "marcinauskaja": {
   "ru": "Мартиновская волость",
@@ -4110,7 +4283,12 @@
   "en": "Niesinskaja volost",
   "uezd": "lepielski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:ikonki"
+  ],
+  "provierit": [
+   "v:ikonki"
+  ]
  },
  "pysnianskaja": {
   "ru": "Пышнянская волость",
@@ -4126,7 +4304,10 @@
   "en": "Smalanieckaja volost",
   "uezd": "lepielski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:rahanavicy",
+   "v:lucik"
+  ]
  },
  "stanislavauskaja": {
   "ru": "Станиславовская волость",
@@ -4134,7 +4315,10 @@
   "en": "Stanisłavaŭskaja volost",
   "uezd": "lepielski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:scuki",
+   "v:puhacki"
+  ]
  },
  "stryzeuskaja": {
   "ru": "Стрижевская волость",
@@ -4190,7 +4374,9 @@
   "en": "Čerstviackaja volost",
   "uezd": "lepielski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:baharodzickaje"
+  ]
  },
  "bierozauskaja": {
   "ru": "Берёзовская волость",
@@ -4414,7 +4600,9 @@
   "en": "Zamšanskaja volost",
   "uezd": "polocki",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:kusliki"
+  ]
  },
  "lavozskaja": {
   "ru": "Ловожская волость",
@@ -4422,7 +4610,9 @@
   "en": "Łavožskaja volost",
   "uezd": "polocki",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:spaskaje-sumilina"
+  ]
  },
  "michalouscynskaja": {
   "ru": "Михаловщинская волость",
@@ -4438,7 +4628,10 @@
   "en": "Nikałajeŭskaja volost",
   "uezd": "polocki",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:sielniki",
+   "v:dretun"
+  ]
  },
  "pietra-paulauskaja": {
   "ru": "Петро-Павловская волость",
@@ -4446,7 +4639,10 @@
   "en": "Pietra-Paŭłaŭskaja volost",
   "uezd": "polocki",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:zadory",
+   "v:plihauki-spaskija"
+  ]
  },
  "strunskaja": {
   "ru": "Струнская волость",
@@ -4454,7 +4650,9 @@
   "en": "Strunskaja volost",
   "uezd": "polocki",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:lysaja"
+  ]
  },
  "turoulanskaja": {
   "ru": "Туровлянская волость",
@@ -6303,7 +6501,9 @@
   "en": "Vierchavickaja volost",
   "uezd": "brescki",
   "beAuto": true,
-  "places": []
+  "places": [
+   "p:viarchovicy"
+  ]
  },
  "vojskauskaja": {
   "ru": "Войсковская волость",
@@ -6375,7 +6575,9 @@
   "en": "Kamienica-Žyravickaja volost",
   "uezd": "brescki",
   "beAuto": true,
-  "places": []
+  "places": [
+   "p:hiersony"
+  ]
  },
  "kosickaja": {
   "ru": "Косичская волость",
@@ -6383,7 +6585,13 @@
   "en": "Kosickaja volost",
   "uezd": "brescki",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:cerni-cerni",
+   "v:masconka",
+   "v:sielachi",
+   "v:klimovicy",
+   "p:cerni"
+  ]
  },
  "lyscyckaja": {
   "ru": "Лыщицкая волость",
@@ -6399,7 +6607,9 @@
   "en": "Małaryckaja volost",
   "uezd": "brescki",
   "beAuto": true,
-  "places": []
+  "places": [
+   "p:malaryta"
+  ]
  },
  "miednianskaja": {
   "ru": "Меднянская волость",
@@ -6415,7 +6625,12 @@
   "en": "Matykalskaja volost",
   "uezd": "brescki",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:kacielnia-bajarskaja"
+  ],
+  "provierit": [
+   "v:kacielnia-bajarskaja"
+  ]
  },
  "altusskaja": {
   "ru": "Олтушская волость",
@@ -6487,7 +6702,24 @@
   "en": "Bajarskaja volost",
   "uezd": "volkovysski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:ciaraspal",
+   "v:jalava",
+   "v:ludzvinova",
+   "v:bojkavicy",
+   "v:studzieniki",
+   "v:pracucicy",
+   "v:bajary",
+   "v:janauscyna",
+   "v:bierniki",
+   "v:surycy",
+   "v:krapiunica",
+   "v:sakolniki",
+   "v:lasavicy"
+  ],
+  "provierit": [
+   "v:jalava"
+  ]
  },
  "vierejkauskaja": {
   "ru": "Верейковская волость",
@@ -6503,7 +6735,12 @@
   "en": "Dabravolskaja volost",
   "uezd": "volkovysski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:kalanaja"
+  ],
+  "provierit": [
+   "v:kalanaja"
+  ]
  },
  "zielvianskaja": {
   "ru": "Зельвянская волость",
@@ -6519,7 +6756,9 @@
   "en": "Zielzinskaja volost",
   "uezd": "volkovysski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:haloucycy"
+  ]
  },
  "izabielinskaja": {
   "ru": "Изабелинская волость",
@@ -6527,7 +6766,10 @@
   "en": "Izabielinskaja volost",
   "uezd": "volkovysski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:hryniavicy",
+   "v:kamianica"
+  ]
  },
  "lyskauskaja": {
   "ru": "Лысковская волость",
@@ -6535,7 +6777,13 @@
   "en": "Łyskaŭskaja volost",
   "uezd": "volkovysski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:janapol",
+   "v:hrusk",
+   "v:lyskava",
+   "v:lubianka",
+   "v:huta"
+  ]
  },
  "miezyreckaja": {
   "ru": "Межиречская волость",
@@ -6543,7 +6791,9 @@
   "en": "Miežyreckaja volost",
   "uezd": "volkovysski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:alaksandrauscyna"
+  ]
  },
  "mscibauskaja": {
   "ru": "Мстибовская волость",
@@ -6575,7 +6825,14 @@
   "en": "Padaroskaja volost",
   "uezd": "volkovysski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:padcarniejki",
+   "v:kraski",
+   "v:savani",
+   "v:halyski",
+   "v:hubcycy",
+   "v:kaniuchi"
+  ]
  },
  "porazava": {
   "ru": "Порозовская волость",
@@ -6583,7 +6840,26 @@
   "en": "Porazaŭskaja volost",
   "uezd": "volkovysski",
   "places": [
-   "p:porazava-kasciol"
+   "p:porazava-kasciol",
+   "v:porazava",
+   "v:zapolicy",
+   "v:carapki",
+   "v:varonicy",
+   "v:cielaki",
+   "v:dzieskaucy-staryja",
+   "v:subatka",
+   "v:vilejsy",
+   "v:chrustava",
+   "v:matasy",
+   "v:kavali-porazava",
+   "v:harnastajevicy",
+   "v:hruscany",
+   "v:dziamidavicy-porazava",
+   "v:kulavicy",
+   "v:bahudzienki"
+  ],
+  "provierit": [
+   "v:hruscany"
   ]
  },
  "rosskaja": {
@@ -6600,7 +6876,9 @@
   "en": "Samaravickaja volost",
   "uezd": "volkovysski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:reksci"
+  ]
  },
  "svislockaja": {
   "ru": "Свислочская волость",
@@ -6624,7 +6902,14 @@
   "en": "Tałočmanskaja volost",
   "uezd": "volkovysski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:vierabiejki",
+   "v:valiskauscyna"
+  ],
+  "provierit": [
+   "v:vierabiejki",
+   "v:valiskauscyna"
+  ]
  },
  "sylavickaja-volkovysski": {
   "ru": "Шиловичская волость",
@@ -6664,7 +6949,9 @@
   "en": "Baharodzickaja volost",
   "uezd": "hrodnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:kubielniki"
+  ]
  },
  "vielika-bierestavickaja": {
   "ru": "Велико-Берестовицкая волость",
@@ -6760,7 +7047,9 @@
   "en": "Krynskaja volost",
   "uezd": "hrodnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:kurcoucy"
+  ]
  },
  "lasanskaja": {
   "ru": "Лашанская волость",
@@ -6784,7 +7073,9 @@
   "en": "Mała-Bierestavickaja volost",
   "uezd": "hrodnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:piatroucy"
+  ]
  },
  "mostauskaja": {
   "ru": "Мостовская волость",
@@ -6800,7 +7091,9 @@
   "en": "Azierskaja volost",
   "uezd": "hrodnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:lakno"
+  ]
  },
  "skidzielskaja": {
   "ru": "Скидельская волость",
@@ -6808,7 +7101,10 @@
   "en": "Skidzielskaja volost",
   "uezd": "hrodnienski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:haraski",
+   "v:suchaulany"
+  ]
  },
  "sabolanskaja": {
   "ru": "Соболянская волость",
@@ -6920,7 +7216,9 @@
   "en": "Zbirohaŭskaja volost",
   "uezd": "kobrynski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:vialun"
+  ]
  },
  "zielauskaja": {
   "ru": "Зеловская волость",
@@ -7040,7 +7338,10 @@
   "en": "Siechnavickaja volost",
   "uezd": "kobrynski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:zycin",
+   "v:mielasy"
+  ]
  },
  "stryhauskaja": {
   "ru": "Стриговская волость",
@@ -7088,7 +7389,9 @@
   "en": "Haradziečnianskaja volost",
   "uezd": "pruzanski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:smolniki"
+  ]
  },
  "dabucynskaja": {
   "ru": "Добучинская волость",
@@ -7128,7 +7431,9 @@
   "en": "Masieŭskaja volost",
   "uezd": "pruzanski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:borki"
+  ]
  },
  "michajlauskaja": {
   "ru": "Михайловская волость",
@@ -7152,7 +7457,12 @@
   "en": "Nikicinskaja volost",
   "uezd": "pruzanski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:palonna"
+  ],
+  "provierit": [
+   "v:palonna"
+  ]
  },
  "noskauskaja": {
   "ru": "Носковская волость",
@@ -7386,7 +7696,9 @@
   "en": "Čemierskaja volost",
   "uezd": "slonimski",
   "beAuto": true,
-  "places": []
+  "places": [
+   "v:saleniki"
+  ]
  },
  "sylavickaja-slonimski": {
   "ru": "Шиловичская волость",

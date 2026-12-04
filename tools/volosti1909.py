@@ -123,7 +123,7 @@ def main(gub, MG):
         else: res['n'][o[0]].remove(int(i)); clash['снято у другой губернии'] += 1
     if clash: print('граница губерний:', dict(clash))
     for i, (v, k) in R.items(): res[k].setdefault(v, []).append(int(i))
-    gotovo = sorted(set(re.findall(r'[А-Я][а-я]+ая', old.get('_', '').split('Готово:')[-1])) | {gub}) if 'Готово:' in old.get('_', '') else [gub]
+    gotovo = sorted(set(re.findall(r'[А-ЯЁ][а-яё]+ая', old.get('_', '').split('Готово:')[-1])) | {gub}) if 'Готово:' in old.get('_', '') else [gub]
     out = {'_': 'Точки карты (узлы OSM из osm-mesta.tsv) → волость 1909 г. (id из volosti.json). s — название есть в списке населённых мест '
                 'волости 1909 г.; n — в списке не найдено, волость по соседним точкам (проверить). Правки державцев (лист «Состав волостей») — поверх. '
                 'Собрано tools/volosti1909.py. Готово: ' + ', '.join(gotovo) + '.',
