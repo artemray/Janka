@@ -2120,7 +2120,9 @@
   "be": "Быстрыцкая воласць",
   "en": "Bystryckaja volost",
   "uezd": "slucki",
-  "places": []
+  "places": [
+   "v:bystryca"
+  ]
  },
  "vyznienskaja": {
   "ru": "Вызнянская волость",
@@ -2173,7 +2175,9 @@
   "be": "Кіевіцкая воласць",
   "en": "Kijevickaja volost",
   "uezd": "slucki",
-  "places": []
+  "places": [
+   "v:kijavicy"
+  ]
  },
  "kleckaja": {
   "ru": "Клецкая волость",
@@ -2224,7 +2228,9 @@
   "be": "Пацейкаўская воласць",
   "en": "Paciejkaŭskaja volost",
   "uezd": "slucki",
-  "places": []
+  "places": [
+   "v:paciejki"
+  ]
  },
  "pukauskaja": {
   "ru": "Пуковская волость",
@@ -2274,7 +2280,8 @@
   "en": "Cimkavickaja volost",
   "uezd": "slucki",
   "places": [
-   "v:komsicy"
+   "v:komsicy",
+   "v:cimkavicy"
   ]
  },
  "careuskaja": {
