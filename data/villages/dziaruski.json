@@ -1,0 +1,185 @@
+{
+ "id": "dziaruski",
+ "name": {
+  "ru": "Дзерушки",
+  "be": "Дзярушкі",
+  "en": "Dziaruški"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Дзерушки Дзярушкі Dziaruški Dzieruszki",
+ "region": {
+  "ru": "Ошмянский уезд",
+  "be": "Ашмянскі павет",
+  "en": "Ašmianski district"
+ },
+ "docs": [
+  {
+   "key": "dzr-inv-1780",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Инвентарь имения Дзерушки",
+    "be": "Інвентар маёнтка Дзярушкі",
+    "en": "Inventory of the Dziaruški estate"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "1780 · Ошмянский повет",
+    "be": "1780 · Ашмянскі павет",
+    "en": "1780 · Ašmiany district"
+   },
+   "description": {
+    "ru": "Инвентарь имения Дзерушки Ошмянского повета, приложенный к купчей от 18 апреля 1780 года: Александр Подбипента продаёт имение навечно Иосифу и Юдите из Маркевичей Горновским (?). Инвентарь внесён в книги Трибунала ВКЛ 18 июня 1780 года. На месте живут два двора — 5 человек; ещё 11 человек «прочь разошлись», и право вернуть их по старым инвентарям продавец передаёт покупателям; двое (Гарасим и Хведор Лемешко) из этого права исключены. Записи — как в документе, по-польски; «(?)» — неуверенное чтение. Индекс составлен с помощью ИИ.",
+    "be": "Інвентар маёнтка Дзярушкі Ашмянскага павета, прыкладзены да купчай ад 18 красавіка 1780 года: Аляксандр Падбіпента прадае маёнтак навечна Юзафу і Юдыце з Маркевічаў Гарноўскім (?). Інвентар унесены ў кнігі Трыбунала ВКЛ 18 чэрвеня 1780 года. На месцы жывуць два двары — 5 чалавек; яшчэ 11 чалавек «прэч разышліся», і права вярнуць іх паводле старых інвентароў прадавец перадае пакупнікам; двое (Гарасім і Хвёдар Лемешка) з гэтага права выключаныя. Запісы — як у дакуменце, па-польску; «(?)» — няпэўнае чытанне. Індэкс складзены з дапамогай ШІ.",
+    "en": "Inventory of the Dziaruški estate, Ašmiany district, attached to the deed of sale of 18 April 1780: Aleksander Podbipięta sells the estate in perpetuity to Józef and Judyta née Markiewicz Hornowski (?). The inventory was entered in the books of the Lithuanian Tribunal on 18 June 1780. Two households (5 people) live on the estate; 11 more people had run away, and the seller passes the right to reclaim them under the old inventories to the buyers; two men (Harasim and Chwiedor Lemieszko) are excluded from this right. Entries keep the Polish of the document; “(?)” marks an uncertain reading. The index was made with AI."
+   },
+   "csv": {
+    "zhiteli": "data/docs/dzr-inv/zhiteli.csv",
+    "itogi": "data/docs/dzr-inv/itogi.csv",
+    "familii": "data/docs/dzr-inv/familii.csv"
+   },
+   "finds": [
+    {
+     "kind": "record",
+     "date": "18.04.1780",
+     "source": "LVIA, f. SA, b. 128, л. 603 об.",
+     "tag": {
+      "ru": "Деревня разбежалась",
+      "be": "Вёска разбеглася",
+      "en": "A village that ran away"
+     },
+     "text": {
+      "ru": "К 1780 году в Дзерушках жили только два двора — 5 человек, а 11 человек «прочь разошлись». Продавец не перечисляет всех беглых «именами и прозвищами»: покупатели могут разыскивать их по старым инвентарям.",
+      "be": "Да 1780 года ў Дзярушках жылі толькі два двары — 5 чалавек, а 11 чалавек «прэч разышліся». Прадавец не пералічвае ўсіх збеглых «імёнамі і мянушкамі»: пакупнікі могуць шукаць іх паводле старых інвентароў.",
+      "en": "By 1780 only two households (5 people) lived in Dziaruški, while 11 people had run away. The seller does not list every runaway “by name and nickname”: the buyers may reclaim them under the old inventories."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "18.04.1780",
+     "source": "LVIA, f. SA, b. 128, л. 603 об.–604",
+     "tag": {
+      "ru": "Брат, который ушёл раньше",
+      "be": "Брат, які сышоў раней",
+      "en": "The brother who left earlier"
+     },
+     "text": {
+      "ru": "Хведор Лемешко отделился от братьев ещё при отце продавца и жил в деревне Беликово (?) того же повета, поэтому его покупателям не уступили. Его братья Мацей, Павлюк и Антон жили в Дзерушках, а потом тоже ушли.",
+      "be": "Хвёдар Лемешка аддзяліўся ад братоў яшчэ пры бацьку прадаўца і жыў у вёсцы Белікава (?) таго ж павета, таму пакупнікам яго не саступілі. Яго браты Мацей, Паўлюк і Антон жылі ў Дзярушках, а потым таксама сышлі.",
+      "en": "Chwiedor Lemieszko had separated from his brothers in the time of the seller's father and lived in the village of Bielikowa (?) in the same district, so he was not passed to the buyers. His brothers Maciej, Pawluk and Anton lived in Dziaruški and then left as well."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "18.04.1780",
+     "source": "LVIA, f. SA, b. 128, л. 604",
+     "tag": {
+      "ru": "Земля имения",
+      "be": "Зямля маёнтка",
+      "en": "The estate's land"
+     },
+     "text": {
+      "ru": "Под живущими крестьянами — волока и три четверти, ещё четыре волоки — в «listoszach» (?); всего, по чтению, «włok dziewięć(?) y ćwierci trzy» — с суммой слагаемых итог не сходится.",
+      "be": "Пад жывымі сялянамі — валока і тры чвэрці, яшчэ чатыры валокі — у «listoszach» (?); усяго, паводле чытання, «włok dziewięć(?) y ćwierci trzy» — з сумай складнікаў вынік не сыходзіцца.",
+      "en": "The resident peasants held one and three-quarter włókas, with four more włókas “w listoszach” (?); the total, as read, is “włok dziewięć(?) y ćwierci trzy”, which does not match the sum."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "LVIA, f. SA, b. 128",
+     "doc": "Запись Трибунала ВКЛ от 18.06.1780: инвентарь имения Дзерушки при купчей от 18.04.1780",
+     "years": "1780",
+     "leaves": "л. 603–604 об.",
+     "records": "жители 18",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Олег Тимшин",
+     "sex": "m",
+     "what": {
+      "ru": "инвентарь 1780",
+      "be": "інвентар 1780",
+      "en": "inventory, 1780"
+     },
+     "uid": "czalc2cfaOSlFXn0BR40T9juTv13"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/dzr-inv-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/dzr-inv.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/dzr-inv/zhiteli.csv"
+    }
+   ],
+   "kindWord": {
+    "ru": "инвентарь",
+    "be": "інвентар",
+    "en": "inventory"
+   },
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "tabShort": {
+    "ru": "инв.",
+    "be": "інв.",
+    "en": "inv."
+   },
+   "year": "1780",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Дзерушки"
+    ],
+    "main": [
+     "Дзерушки"
+    ],
+    "year": "1780"
+   },
+   "findKeys": null,
+   "siblings": [
+    "dziaruski"
+   ],
+   "srcYear": "1780",
+   "leavesWord": {
+    "ru": "л.",
+    "be": "арк.",
+    "en": "f."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ]
+}

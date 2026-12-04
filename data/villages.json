@@ -57404,5 +57404,45 @@
    "en": "Pinsk district, Minsk governorate"
   },
   "osmId": 9460210555
+ },
+ {
+  "id": "dziaruski",
+  "name": {
+   "ru": "Дзерушки",
+   "be": "Дзярушкі",
+   "en": "Dziaruški"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "dzr-inv-1780",
+    "year": 1780,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 18,
+    "households": 2,
+    "m": 18,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1780",
+     "be": "інв. 1780",
+     "en": "inv. 1780"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Дзерушки Дзярушкі Dziaruški Dzieruszki",
+  "region": {
+   "ru": "Ошмянский уезд",
+   "be": "Ашмянскі павет",
+   "en": "Ašmianski district"
+  }
  }
 ]
