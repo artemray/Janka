@@ -97,6 +97,18 @@
     }
   }));
 
+  /* списки избирателей одного года — одна вкладка (правило автора 04.12.2026): разные дела (участки, фонды) видны в «Источниках» */
+  { const IZB = (d) => d.tab && d.tab.ru === 'Список избирателей' && d.type !== 'conv';
+    const by = {}; docs.filter(IZB).forEach((d) => { (by[d.year] = by[d.year] || []).push(d); });
+    Object.keys(by).filter((y) => by[y].length > 1).forEach((y) => {
+      const ps = by[y], i = docs.indexOf(ps[0]), snd = [];
+      ps.forEach((d) => (d.senders || []).forEach((x) => { if (!snd.some((z) => z.uid === x.uid && z.name === x.name)) snd.push(x); }));
+      const G = Object.assign({}, ps[0], { key: 'izb-' + y, parts: ps, senders: snd, placeInfo: null, findKeys: null,
+        title: { ru: 'Списки избирателей', be: 'Спісы выбаршчыкаў', en: 'Voter lists' },
+        siblings: [...new Set(ps.flatMap((d) => d.siblings || []))], downloads: ps.flatMap((d) => d.downloads || []), finds: ps.flatMap((d) => d.finds || []),
+        sources: ps.flatMap((d) => d.sources || []) });
+      ps.forEach((d) => docs.splice(docs.indexOf(d), 1)); docs.splice(Math.min(i, docs.length), 0, G);
+    }); }
   document.title = `${pick(v.name)} — Янка | Janka`;
   const house = '<svg class="vh" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11L12 4l8.5 7M6 9.5V20h12V9.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>';
   const parish = v.parish && places.find((p) => p.id === v.parish);
@@ -237,11 +249,12 @@
     const sibs = (d.siblings || []).filter((x) => x !== v.id).map((x) => vills.find((y) => y.id === x)).filter(Boolean);
     $('ddesc').hidden = false;
     const dk = d.key.replace(/@.*$/, ''), owner = d.key.includes('@') ? d.key.split('@')[1] : v.id;   /* документ присоединённого места */
-    const docId = dk.startsWith('ani-') && dk.endsWith('-' + owner) ? dk.slice(0, -(owner.length + 1)) : dk;
+    const docId = d.parts ? d.parts[0].key.replace(/@.*$/, '') : dk.startsWith('ani-') && dk.endsWith('-' + owner) ? dk.slice(0, -(owner.length + 1)) : dk;
     window.JankaDoc = docId; window.JankaDocInfo = { owners: (d.senders || []).map((x) => x.uid).filter(Boolean), places: [] };   /* правки записей и источников этого документа: владелец документа правит сразу (pravki.js → сервер) */
     /* кто прислал индекс документа (решение автора 30.11.2026; на местах — с 01.12.2026) */
-    $('ddesc').innerHTML = senderLine(d.senders).replace('class="votchina sender"', 'class="votchina sender sender-doc"') + `<p>${esc(pick(d.description))}</p>`
-      + `<p class="dlink"><a href="dokument.html?d=${encodeURIComponent(docId)}">${esc(L3('Документ целиком: все места, листы и записи →', 'Дакумент цалкам: усе месцы, аркушы і запісы →', 'The whole document: all places, folios and records →'))}</a></p>`
+    const whole = (k) => `<p class="dlink"><a href="dokument.html?d=${encodeURIComponent(k)}">${esc(L3('Документ целиком: все места, листы и записи →', 'Дакумент цалкам: усе месцы, аркушы і запісы →', 'The whole document: all places, folios and records →'))}</a></p>`;
+    $('ddesc').innerHTML = senderLine(d.senders).replace('class="votchina sender"', 'class="votchina sender sender-doc"')
+      + (d.parts ? d.parts.map((p) => `<p>${esc(pick(p.description))}</p>` + whole(p.key.replace(/@.*$/, ''))).join('') : `<p>${esc(pick(d.description))}</p>` + whole(docId))
       + (pi ? `<p class="dplace">${esc(L3('В документе', 'У дакуменце', 'In the document'))}: <i>${esc(pi.as)}</i>${pi.leaves ? `, ${esc(d.leavesWord ? pick(d.leavesWord) : L3('лл.', 'лл.', 'ff.'))} ${esc(pi.leaves)}` : ''}${LANG === 'ru' && pi.match ? ` · ${esc(pi.match)}${pi.status && pi.status !== 'совпадает' ? ` (${esc(pi.status)})` : ''}` : ''}${LANG === 'ru' && pi.prev && pi.prev !== '—' ? ` · в инвентаре 1765: ${esc(pi.prev)}` : ''}</p>` : '')
       + (sibs.length ? (() => {
         const lbl = L3('Другие места этого документа', 'Іншыя месцы гэтага дакумента', 'Other places in this document');
@@ -253,14 +266,21 @@
     $('ddesc').querySelectorAll('[data-snd]').forEach((b) => b.addEventListener('click', () => { if (window.JankaWrite) window.JankaWrite(b.dataset.snd, b.dataset.name); else if (window.JankaLogin) window.JankaLogin(); }));
     $('rstats').innerHTML = ''; $('tbody').innerHTML = `<tr><td class="empty">${esc(t('loading'))}</td></tr>`;
     let rows = [];
-    try { rows = await fromSheet(d, d.sheetByYear ? String(d.filter.year || d.year) : 'Жители', 'ID', d.csv.zhiteli); } catch (e) {}   /* sheetByYear: в таблице автора лист на каждую ревизию */
+    const PS = d.parts || [d];   /* объединённая вкладка (списки избирателей одного года) — записи всех дел подряд */
+    for (const p of PS) { let rr = []; try { rr = await fromSheet(p, p.sheetByYear ? String(p.filter.year || p.year) : 'Жители', 'ID', p.csv.zhiteli); } catch (e) {}   /* sheetByYear: в таблице автора лист на каждую ревизию */
+      rows = rows.concat(rr.filter((r) => inDoc(p, r)).map((r) => [r, p])); }
     if (d !== cur) return;
-    rows = rows.filter((r) => inDoc(d, r));
-    { const sh = lst ? shapeList : cv ? shapeConv : inv ? shapeInv(d) : shapeRev; recs = rows.map((r) => Object.assign(sh(r), { row: r })); }
+    { const sh = lst ? shapeList : cv ? shapeConv : inv ? shapeInv(d) : shapeRev; recs = rows.map(([r, p]) => Object.assign(sh(r), { row: r, part: p })); }
     itogi = []; fams = []; dvory = [];
     if (lst || cv) { /* у публикаций и дел о переходе — только список */ } else if (!inv) {
-      try { itogi = (await fromSheet(d, 'Итоги', 'Ревизия', d.csv.itogi)).filter((r) => inDoc(d, r)); } catch (e) {}
-      try { fams = await fromSheet(d, 'Фамилии', 'Фамилия (норм.)', d.csv.familii); } catch (e) {}
+      for (const p of PS) {
+        try { itogi = itogi.concat((await fromSheet(p, 'Итоги', 'Ревизия', p.csv.itogi)).filter((r) => inDoc(p, r))); } catch (e) {}
+        try { fams = fams.concat(await fromSheet(p, 'Фамилии', 'Фамилия (норм.)', p.csv.familii)); } catch (e) {}
+      }
+      if (PS.length > 1) { const F = {}; fams.forEach((r) => { const k = r['Фамилия (норм.)'], o = F[k];   /* одна фамилия из нескольких дел — одной строкой */
+        if (!o) { F[k] = Object.assign({}, r); return; }
+        ['Ревизия: НП, строк', 'Как в сказке (рус. / польск.)'].forEach((c) => { const a = String(o[c] || '').split(/;\s*|,\s*/).filter(Boolean); String(r[c] || '').split(/;\s*|,\s*/).forEach((x) => { if (x && !a.includes(x)) a.push(x); }); o[c] = a.join(c.startsWith('Ревизия') ? '; ' : ', '); }); });
+        fams = Object.values(F).sort((p, q) => String(p['Фамилия (норм.)']).localeCompare(String(q['Фамилия (норм.)']), 'ru')); }
     } else {
       try { dvory = (await fromSheet(d, 'Дворы', 'Двор', d.csv.dvory)).filter((r) => inDoc(d, r) && isMain(d, r)); } catch (e) {}
     }
@@ -337,12 +357,14 @@
     }
     /* куда вносить правку источника: таблица документа (у дел о переходе — таблица по направлению) */
     const srcId = d.sheet || (/^ani-/.test(d.key || '') ? '1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ' : d.type === 'conv' ? ((d.key || '').includes('1781-16-340') ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
-    await fixReady(); let src = srcRows(d.sources, srcId, docId);
-    try {
-      const s = await fromSheet(d, 'Источники', 'Архив, шифр');
-      const ss = srcList(s, d.sheet, d.srcWhere ? docId : '').map((x) => Object.assign(x, { code: x.row['Архив, шифр'] || '' }));
-      if (ss.length) src = d.srcYear ? ss.filter((x) => (x.years || '').startsWith(d.srcYear)) : ss;
-    } catch (e) {}
+    await fixReady(); let src = [];
+    for (const p of PS) { const pid = p === d ? docId : p.key.replace(/@.*$/, ''); let one = srcRows(p.sources, p === d ? srcId : p.sheet || '', pid);
+      try {
+        const s = await fromSheet(p, 'Источники', 'Архив, шифр');
+        const ss = srcList(s, p.sheet, p.srcWhere ? pid : '').map((x) => Object.assign(x, { code: x.row['Архив, шифр'] || '' }));
+        if (ss.length) one = p.srcYear ? ss.filter((x) => (x.years || '').startsWith(p.srcYear)) : ss;
+      } catch (e) {}
+      src = src.concat(one); }
     if (d !== cur) return;
     window.JankaSources = src;   /* «Где смотреть» в форме правки (pravki.js) */
     $('src-sec').hidden = !src.length;
@@ -380,9 +402,9 @@
     const delo = cv ? (cur.key || '').replace(/@.*$/, '').replace(/^per-/, '') : '';
     /* публикации Анищенко — общая таблица Anishchenko-dlya-Google, лист «Записи» (ID те же) */
     const ani = /^ani-/.test(cur.key || '');
-    const fxSheet = cur.sheetTab ? cur.sheetTab : cur.sheetByYear ? String(cur.filter.year || cur.year) : cv ? delo : ani ? 'Записи' : 'Жители';
-    const fxId = cur.sheet || (ani ? '1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ' : cv ? (delo === '1781-16-340' ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
-    $('tbody').innerHTML = list.slice(from, from + size).map((r) => withFix(rowHTML(r), r.row, fxSheet, fxId, !!(cur.local || !cur.sheet)).replace(/^<tr(?: class="([^"]*)")?/, (m0, c) => (recId && String((r.row || {}).ID || '') === recId ? `<tr class="${c ? c + ' ' : ''}hl"` : m0))).join('') || `<tr><td colspan="${cols.length}" class="empty">${esc(t('notFound'))}</td></tr>`;
+    const fxSheetOf = (c) => (c.sheetTab ? c.sheetTab : c.sheetByYear ? String(c.filter.year || c.year) : cv ? delo : ani ? 'Записи' : 'Жители');
+    const fxIdOf = (c) => c.sheet || (ani ? '1HaI1hm9kB6nncXAhCUa0fTVUf0r9GLrWuTw6nSB0XDQ' : cv ? (delo === '1781-16-340' ? '1N0I3wOX8E9-cWOJJbC-SVcY8xqJjjVOos2rbZN1yBUU' : '1XUc8a0c-vhrAV6Q8h3gjo3p73qxNxsWqlBWDZL4OlgE') : '');
+    $('tbody').innerHTML = list.slice(from, from + size).map((r) => { const c = r.part || cur; return withFix(rowHTML(r), r.row, fxSheetOf(c), fxIdOf(c), !!(c.local || !c.sheet)).replace(/^<tr(?: class="([^"]*)")?/, (m0, k) => (recId && String((r.row || {}).ID || '') === recId ? `<tr class="${k ? k + ' ' : ''}hl"` : m0)); }).join('') || `<tr><td colspan="${cols.length}" class="empty">${esc(t('notFound'))}</td></tr>`;
     function rowHTML(r) {
       const key = r.cat + '|' + r.hh, first = key !== prev; prev = key;
       const sx = r.sex === 'М' ? L3('м', 'м', 'm') : r.sex === 'Ж' ? L3('ж', 'ж', 'f') : '';
