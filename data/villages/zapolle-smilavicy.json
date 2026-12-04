@@ -123,6 +123,99 @@
    },
    "catCol": "Категория",
    "placeInfo": null
+  },
+  {
+   "key": "sd1926-30-2-6284",
+   "type": "list",
+   "kind": "list",
+   "sheet": "",
+   "local": true,
+   "tab": {
+    "ru": "Домохозяева 1926",
+    "be": "Гаспадары 1926",
+    "en": "Householders 1926"
+   },
+   "tabShort": {
+    "ru": "дом.",
+    "be": "гасп.",
+    "en": "hh."
+   },
+   "title": {
+    "ru": "Списки домохозяев (перепись 1926)",
+    "be": "Спісы гаспадароў (перапіс 1926)",
+    "en": "Lists of householders (1926 census)"
+   },
+   "subtitle": {
+    "ru": "Смиловичский район, Минский округ",
+    "be": "Смілавіцкі раён, Мінская акруга",
+    "en": "Smilavičy district, Minsk okrug"
+   },
+   "year": "1926",
+   "filter": {
+    "col": "Место (id)",
+    "vals": [
+     "zapolle-smilavicy"
+    ]
+   },
+   "cols": [
+    {
+     "ru": "Фамилия",
+     "be": "Прозвішча",
+     "en": "Surname"
+    },
+    {
+     "ru": "Имя и отчество",
+     "be": "Імя і імя па бацьку",
+     "en": "Name and patronymic"
+    },
+    {
+     "ru": "Народность и листки (муж., жен., всего)",
+     "be": "Народнасць і лісткі (муж., жан., усяго)",
+     "en": "Nationality and census sheets (male, female, total)"
+    },
+    {
+     "ru": "Лист",
+     "be": "Ліст",
+     "en": "Page"
+    }
+   ],
+   "description": {
+    "ru": "Всесоюзная перепись населения 1926 года, «Списки домохозяев» Смиловичского района Минского округа: домохозяин (как в бланке), народность и число личных листков на членов хозяйства — мужского, женского и обоего пола. Одна таблица на всё дело (район); на странице деревни — её хозяйства. В индексе: хозяйств — 91, человек по листкам — 482, населённых пунктов — 1. Записи как в источнике.",
+    "be": "Усесаюзны перапіс насельніцтва 1926 года, «Спісы гаспадароў» Смиловичского района Минского округа: гаспадар (як у бланку), народнасць і колькасць асабовых лісткоў на членаў гаспадаркі — мужчынскага, жаночага і абодвух полаў. Адна табліца на ўсю справу (раён); на старонцы вёскі — яе гаспадаркі. У індэксе: гаспадарак — 91, чалавек паводле лісткоў — 482, населеных пунктаў — 1. Запісы як у крыніцы.",
+    "en": "1926 All-Union census, “Lists of householders” of Смиловичского района Минского округа: head of household (as on the form), nationality and the number of personal census sheets for the household — male, female and total. One table for the whole file (district); a village page shows its own households. The index holds 91 households, 482 people by the sheets, 1 settlements. Entries are as in the source."
+   },
+   "households": 91,
+   "csv": {
+    "zhiteli": "data/docs/sd1926r/30-2-6284.csv"
+   },
+   "sources": [
+    {
+     "code": "НАРБ, ф. 30, оп. 2, д. 6284",
+     "doc": "Списки домохозяев Смиловичского района Минского округа (перепись 1926)",
+     "years": "1926",
+     "leaves": "",
+     "records": "хозяйств 91 (выписки)",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "CSV (всё дело)",
+     "href": "data/docs/sd1926r/30-2-6284.csv"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Ирина",
+     "uid": "Qq1TUy9QUBd9dQ3bhSBnqgImdw42",
+     "sex": "f",
+     "what": {
+      "ru": "список домохозяев 1926",
+      "be": "спіс гаспадароў 1926",
+      "en": "list of householders, 1926"
+     }
+    }
+   ]
   }
  ]
 }
