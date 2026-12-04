@@ -1,0 +1,82 @@
+{
+ "id": "vilejka-kasciol",
+ "name": {
+  "ru": "Вилейка",
+  "be": "Вілейка",
+  "en": "Vilejka"
+ },
+ "church": {
+  "ru": "Вилейский костёл · Вилейский уезд",
+  "be": "Вілейскі касцёл · Вілейскі павет",
+  "en": "Vilejka church · Vilejka district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход в Вилейке — уездном городе Виленской губернии (в 1926 году — Вилейка-Повятова, центр Вилейского повета Виленского воеводства; ныне город Вилейка Минской области). Индекс — список прихожан Вилейского костёла 1926 года (LVIA, ф. 694, оп. 5, д. 460), составленный настоятелем и деканом ks. Adolf Śnieżko: 1095 человек поимённо, 411 семей — плебания, улица Kolejowa, станция, железнодорожный пост полиции, приют «Ochrona» и жители города. Всего в итоге книги — 2391 прихожанин: ещё гарнизон, солдаты К.О.П., полиция, заключённые, ученики гимназии имени Сенкевича и школ, а также деревни прихода (Jackiewicze, Kutrymowo, Horodyszcze и др.) — они записаны только числом. Индекс составлен с помощью ИИ, записи переданы в написании книги (по-польски); «(?)» — неуверенное прочтение. Возрасты в книге записаны со сдвигом на строку и разнесены по порядку внутри семьи.",
+  "be": "Рыма-каталіцкая парафія ў Вілейцы — павятовым горадзе Віленскай губерні (у 1926 годзе — Вілейка-Павятовая, цэнтр Вілейскага павета Віленскага ваяводства; цяпер горад Вілейка Мінскай вобласці). Індэкс — спіс парафіян Вілейскага касцёла 1926 года (LVIA, ф. 694, воп. 5, спр. 460), складзены пробашчам і дэканам ks. Adolf Śnieżko: 1095 чалавек паіменна, 411 сем’яў — плябанія, вуліца Kolejowa, станцыя, чыгуначны пастарунак паліцыі, прытулак «Ochrona» і жыхары горада. Усяго ў выніку кнігі — 2391 парафіянін: яшчэ гарнізон, жаўнеры К.А.П., паліцыя, вязні, вучні гімназіі імя Сянкевіча і школ, а таксама вёскі парафіі (Jackiewicze, Kutrymowo, Horodyszcze і інш.) — яны запісаны толькі лікам. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі (па-польску); «(?)» — няпэўнае прачытанне. Узросты ў кнізе запісаны са зрухам на радок і разнесены па парадку ўнутры сям’і.",
+  "en": "Roman Catholic parish in Vilejka, a district town of Vilna governorate (in 1926 — Wilejka Powiatowa, seat of Wilejka county, Wilno voivodeship; now the town of Vilejka, Minsk region). The index is the list of parishioners of the Vilejka church for 1926 (LVIA, f. 694, inv. 5, file 460), compiled by the parish priest and dean Rev. Adolf Śnieżko: 1095 people by name in 411 families — the presbytery, Kolejowa street, the railway station, the railway police post, the “Ochrona” shelter and townspeople. The book’s total is 2391 parishioners: the garrison, K.O.P. soldiers, police, prisoners, pupils of the Sienkiewicz gymnasium and schools, and the parish villages (Jackiewicze, Kutrymowo, Horodyszcze and others) are given only as numbers. Indexed with AI; entries keep the spelling of the book (Polish); “(?)” marks an uncertain reading. Ages in the book are shifted by a line and were assigned in order within each family."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1926 год",
+  "be": "спіс парафіян за 1926 год",
+  "en": "list of parishioners for 1926"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/vilejka-kasciol-1926-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/vilejka-kasciol-1926.xlsx"
+  },
+  {
+   "label": "CSV · 1926",
+   "href": "data/parishes/vilejka-kasciol/prihozhane-1926.csv"
+  }
+ ],
+ "alt": "Вилейка Вілейка Vilejka Wilejka Wilejka Powiatowa костёл касцёл kościół прихожане Вилейский костёл Вилейский деканат Вилейский уезд",
+ "lists": [
+  {
+   "year": "1926",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/vilejka-kasciol/prihozhane-1926.csv",
+   "placesCsv": "data/parishes/vilejka-kasciol/mesta-1926.csv"
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 694, оп. 5, д. 460",
+   "years": "1926",
+   "records": "прихожане 1095",
+   "link": ""
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ]
+}

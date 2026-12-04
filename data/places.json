@@ -3328,5 +3328,36 @@
    "hh": 925,
    "places": 146
   }
+ },
+ {
+  "id": "vilejka-kasciol",
+  "name": {
+   "ru": "Вилейка",
+   "be": "Вілейка",
+   "en": "Vilejka"
+  },
+  "church": {
+   "ru": "Римско-католический костёл",
+   "be": "Рыма-каталіцкі касцёл",
+   "en": "Roman Catholic church"
+  },
+  "rite": "latin",
+  "lat": 54.488069,
+  "lng": 26.914523,
+  "coverage": 1,
+  "years": "1926",
+  "stats": null,
+  "page": true,
+  "alt": "Вилейка Вілейка Vilejka Wilejka Wilejka Powiatowa костёл касцёл kościół прихожане Вилейский костёл Вилейский деканат Вилейский уезд",
+  "selective": true,
+  "lists": [
+   "1926"
+  ],
+  "listStats": {
+   "year": "1926",
+   "people": 1095,
+   "hh": 412,
+   "places": 8
+  }
  }
 ]

@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:vilejka-kasciol",
+  "title": {
+   "ru": "Вилейка — список прихожан 1926",
+   "be": "Вілейка — спіс парафіян 1926",
+   "en": "Vilejka — list of parishioners, 1926"
+  },
+  "code": {
+   "ru": "LVIA, ф. 694, оп. 5, д. 460 · 1 095 записей",
+   "be": "LVIA, ф. 694, оп. 5, д. 460 · 1 095 запісаў",
+   "en": "LVIA, ф. 694, оп. 5, д. 460 · 1 095 entries"
+  },
+  "href": "prihod.html?p=vilejka-kasciol",
+  "date": "2026-12-05T00:01:44+01:00",
+  "n": 1095
+ },
+ {
   "key": "p:zadarozza-kasciol",
   "title": {
    "ru": "Задорожье — список прихожан 1926",
