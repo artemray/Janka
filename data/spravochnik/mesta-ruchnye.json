@@ -12296,6 +12296,52 @@
    "parish": "motal",
    "osmId": 9460210555,
    "alt": "Пнюхи Пнюхі Pniuchi Pniuchy"
+  },
+  {
+   "id": "arechauna-nacha",
+   "name": {
+    "ru": "Ореховно",
+    "be": "Арэхаўна",
+    "en": "Arechaŭna"
+   },
+   "kind": {
+    "ru": "имение",
+    "be": "маёнтак",
+    "en": "estate"
+   },
+   "region": {
+    "ru": "Начский сельсовет, Ветринский район, Полоцкий округ (1925); ныне Полоцкий р-н",
+    "be": "Нацкі сельсавет, Ветрынскі раён, Полацкая акруга (1925); цяпер Полацкі р-н",
+    "en": "Nača village council, Vietryna district, Polack okrug (1925); now Polack district"
+   },
+   "lat": 55.365648,
+   "lng": 28.387361,
+   "parish": null,
+   "alt": "Ореховно Арэхаўна Arechaŭna Orechowno Нача Ветрино",
+   "osmId": "243023080"
+  },
+  {
+   "id": "sialco-nacha",
+   "name": {
+    "ru": "Сельцо",
+    "be": "Сяльцо",
+    "en": "Sialco"
+   },
+   "kind": {
+    "ru": "деревня",
+    "be": "вёска",
+    "en": "village"
+   },
+   "region": {
+    "ru": "Начский сельсовет, Ветринский район, Полоцкий округ (1925); ныне Полоцкий р-н",
+    "be": "Нацкі сельсавет, Ветрынскі раён, Полацкая акруга (1925); цяпер Полацкі р-н",
+    "en": "Nača village council, Vietryna district, Polack okrug (1925); now Polack district"
+   },
+   "lat": 55.371687,
+   "lng": 28.306826,
+   "parish": null,
+   "alt": "Сельцо Сяльцо Sialco Sielce Нача Ветрино",
+   "osmId": "243023824"
   }
  ]
 }

@@ -14,103 +14,15 @@
  "alt": "Сибяки Себяки Сібякі Sibiaki Siebiaki Себякская школа",
  "docs": [
   {
-   "key": "sd1926-sibiaki",
+   "key": "sx1925-30-2-1465",
    "type": "list",
    "kind": "list",
    "sheet": "",
    "local": true,
    "tab": {
-    "ru": "Домохозяева",
-    "be": "Гаспадары",
-    "en": "Householders"
-   },
-   "tabShort": {
-    "ru": "дом.",
-    "be": "гасп.",
-    "en": "hh."
-   },
-   "title": {
-    "ru": "Список домохозяев (перепись 1926)",
-    "be": "Спіс гаспадароў (перапіс 1926)",
-    "en": "List of householders (1926 census)"
-   },
-   "year": "1926",
-   "filter": {
-    "col": "Место (id)",
-    "vals": [
-     "sibiaki"
-    ]
-   },
-   "cols": [
-    {
-     "ru": "Фамилия",
-     "be": "Прозвішча",
-     "en": "Surname"
-    },
-    {
-     "ru": "Имя и отчество",
-     "be": "Імя і імя па бацьку",
-     "en": "Name and patronymic"
-    },
-    {
-     "ru": "Народность и листки (муж., жен., всего)",
-     "be": "Народнасць і лісткі (муж., жан., усяго)",
-     "en": "Nationality and census sheets (male, female, total)"
-    },
-    {
-     "ru": "Лист",
-     "be": "Ліст",
-     "en": "Page"
-    }
-   ],
-   "description": {
-    "ru": "Всесоюзная перепись населения 1926 года, «Список домохозяев» (в документе — д. Себяки): домохозяин (как в бланке), народность и число личных листков, составленных на членов хозяйства, — мужского, женского и обоего пола. 56 хозяйств, 280 человек по листкам. Индекс набран вручную; записи как в источнике.",
-    "be": "Усесаюзны перапіс насельніцтва 1926 года, «Спіс гаспадароў» (у дакуменце — д. Себяки): гаспадар (як у бланку), народнасць і колькасць асабовых лісткоў, складзеных на членаў гаспадаркі, — мужчынскага, жаночага і абодвух полаў. 56 гаспадарак, 280 чалавек паводле лісткоў. Індэкс набраны ўручную; запісы як у крыніцы.",
-    "en": "1926 All-Union census, “List of householders” (д. Себяки in the document): head of household (as on the form), nationality and the number of personal census sheets filled in for the household — male, female and total. 56 households, 280 people by the sheets. The index was typed by hand; entries are as in the source."
-   },
-   "households": 56,
-   "csv": {
-    "zhiteli": "data/docs/sd1926/sibiaki.csv"
-   },
-   "sources": [
-    {
-     "code": "НАРБ, ф. 30, оп. 2, д. 6235",
-     "doc": "Перепись 1926 г., список домохозяев: д. Себяки",
-     "years": "1926",
-     "leaves": "лист 75, лист 75об",
-     "records": "хозяйств 56",
-     "link": ""
-    }
-   ],
-   "downloads": [
-    {
-     "label": "CSV",
-     "href": "data/docs/sd1926/sibiaki.csv"
-    }
-   ],
-   "senders": [
-    {
-     "name": "Дзяніс",
-     "uid": "5tQQ4Qoni2MZWbQa1PCu7Nxtltj1",
-     "sex": "m",
-     "what": {
-      "ru": "список домохозяев 1926",
-      "be": "спіс гаспадароў 1926",
-      "en": "list of householders, 1926"
-     }
-    }
-   ]
-  },
-  {
-   "key": "sx1925-sibiaki",
-   "type": "list",
-   "kind": "list",
-   "sheet": "",
-   "local": true,
-   "tab": {
-    "ru": "Хозяйства",
-    "be": "Гаспадаркі",
-    "en": "Households"
+    "ru": "Хозяйства 1925",
+    "be": "Гаспадаркі 1925",
+    "en": "Households 1925"
    },
    "tabShort": {
     "ru": "хоз.",
@@ -118,9 +30,14 @@
     "en": "hh."
    },
    "title": {
-    "ru": "Список хозяйств на 1 января 1925 г.",
-    "be": "Спіс гаспадарак на 1 студзеня 1925 г.",
-    "en": "List of households as of 1 January 1925"
+    "ru": "Списки крестьянских хозяйств на 1 января 1925 г.",
+    "be": "Спісы сялянскіх гаспадарак на 1 студзеня 1925 г.",
+    "en": "Lists of peasant households as of 1 January 1925"
+   },
+   "subtitle": {
+    "ru": "Суражский район, Витебский округ",
+    "be": "Суражскі раён, Віцебская акруга",
+    "en": "Suraž district, Viciebsk okrug"
    },
    "year": "1925",
    "filter": {
@@ -152,28 +69,28 @@
     }
    ],
    "description": {
-    "ru": "«Список хозяйств на 1 января 1925 года с краткими сведениями о них» (в документе — д. Сибяки): домохозяин (как в списке), национальность, есть ли земля и посев, как пользуется землёй (черезполосно, отрубом, хутором), всего душ, грамотных и отсутствующих, голов скота, молотилок и веялок. 55 хозяйств, 276 душ. Индекс набран вручную; записи как в источнике.",
-    "be": "«Спіс гаспадарак на 1 студзеня 1925 года з кароткімі звесткамі пра іх» (у дакуменце — д. Сибяки): гаспадар (як у спісе), нацыянальнасць, ці ёсць зямля і пасеў, як карыстаецца зямлёй (церазпалосна, адрубам, хутарам), усяго душ, пісьменных і адсутных, галоў жывёлы, малатарняў і веялак. 55 гаспадарак, 276 душ. Індэкс набраны ўручную; запісы як у крыніцы.",
-    "en": "“List of households as of 1 January 1925 with brief information on them” (д. Сибяки in the document): head of household (as in the list), nationality, whether the household has land and a field crop, how the land is held (in strips, as an otrub or a khutor), total persons, literate and absent persons, livestock, threshers and winnowers. 55 households, 276 persons. The index was typed by hand; entries are as in the source."
+    "ru": "«Списки крестьянских хозяйств Суражского района Витебского округа на 1 января 1925 г.» (сельскохозяйственная перепись): по каждому хозяйству — домохозяин, национальность, есть ли земля и посев, как пользуется землёй (черезполосно, отрубом, хутором), всего душ, грамотных и отсутствующих, скот, молотилки и веялки, промыслы. Одна таблица на всё дело (район); на странице деревни — её хозяйства. В индексе — выписки: хозяйств — 84, душ — 428, населённых пунктов — 3. Записи как в источнике.",
+    "be": "«Спісы сялянскіх гаспадарак Суражского района Витебского округа на 1 студзеня 1925 г.» (сельскагаспадарчы перапіс): па кожнай гаспадарцы — гаспадар, нацыянальнасць, ці ёсць зямля і пасеў, як карыстаецца зямлёй (церазпалосна, адрубам, хутарам), усяго душ, пісьменных і адсутных, жывёла, малатарні і веялкі, промыслы. Адна табліца на ўсю справу (раён); на старонцы вёскі — яе гаспадаркі. У індэксе — выпіскі: гаспадарак — 84, душ — 428, населеных пунктаў — 3. Запісы як у крыніцы.",
+    "en": "“Lists of peasant households of Суражского района Витебского округа as of 1 January 1925” (agricultural census): for every household — the head, nationality, whether it has land and a field crop, how the land is held (in strips, as an otrub or a khutor), total persons, the literate and the absent, livestock, threshers and winnowers, trades. One table for the whole file (district); a village page shows its own households. The index holds extracts: 84 households, 428 persons, 3 settlements. Entries are as in the source."
    },
    "households": 55,
    "csv": {
-    "zhiteli": "data/docs/sx1925/sibiaki.csv"
+    "zhiteli": "data/docs/sx1925r/30-2-1465.csv"
    },
    "sources": [
     {
      "code": "НАРБ, ф. 30, оп. 2, д. 1465",
-     "doc": "Список хозяйств на 1 января 1925 г.: д. Сибяки",
+     "doc": "Списки крестьянских хозяйств Суражского района Витебского округа на 1 января 1925 г.",
      "years": "1925",
-     "leaves": "лист 140, лист 140об, лист 141",
-     "records": "хозяйств 55",
+     "leaves": "",
+     "records": "хозяйств 84 (выписки)",
      "link": ""
     }
    ],
    "downloads": [
     {
-     "label": "CSV",
-     "href": "data/docs/sx1925/sibiaki.csv"
+     "label": "CSV (всё дело)",
+     "href": "data/docs/sx1925r/30-2-1465.csv"
     }
    ],
    "senders": [
@@ -185,6 +102,99 @@
       "ru": "список хозяйств 1925",
       "be": "спіс гаспадарак 1925",
       "en": "list of households, 1925"
+     }
+    }
+   ]
+  },
+  {
+   "key": "sd1926-30-2-6235",
+   "type": "list",
+   "kind": "list",
+   "sheet": "",
+   "local": true,
+   "tab": {
+    "ru": "Домохозяева 1926",
+    "be": "Гаспадары 1926",
+    "en": "Householders 1926"
+   },
+   "tabShort": {
+    "ru": "дом.",
+    "be": "гасп.",
+    "en": "hh."
+   },
+   "title": {
+    "ru": "Списки домохозяев (перепись 1926)",
+    "be": "Спісы гаспадароў (перапіс 1926)",
+    "en": "Lists of householders (1926 census)"
+   },
+   "subtitle": {
+    "ru": "Суражский район, Витебский округ",
+    "be": "Суражскі раён, Віцебская акруга",
+    "en": "Suraž district, Viciebsk okrug"
+   },
+   "year": "1926",
+   "filter": {
+    "col": "Место (id)",
+    "vals": [
+     "sibiaki"
+    ]
+   },
+   "cols": [
+    {
+     "ru": "Фамилия",
+     "be": "Прозвішча",
+     "en": "Surname"
+    },
+    {
+     "ru": "Имя и отчество",
+     "be": "Імя і імя па бацьку",
+     "en": "Name and patronymic"
+    },
+    {
+     "ru": "Народность и листки (муж., жен., всего)",
+     "be": "Народнасць і лісткі (муж., жан., усяго)",
+     "en": "Nationality and census sheets (male, female, total)"
+    },
+    {
+     "ru": "Лист",
+     "be": "Ліст",
+     "en": "Page"
+    }
+   ],
+   "description": {
+    "ru": "Всесоюзная перепись населения 1926 года, «Списки домохозяев» Суражского района Витебского округа: домохозяин (как в бланке), народность и число личных листков на членов хозяйства — мужского, женского и обоего пола. Одна таблица на всё дело (район); на странице деревни — её хозяйства. В индексе: хозяйств — 56, человек по листкам — 280, населённых пунктов — 1. Записи как в источнике.",
+    "be": "Усесаюзны перапіс насельніцтва 1926 года, «Спісы гаспадароў» Суражского района Витебского округа: гаспадар (як у бланку), народнасць і колькасць асабовых лісткоў на членаў гаспадаркі — мужчынскага, жаночага і абодвух полаў. Адна табліца на ўсю справу (раён); на старонцы вёскі — яе гаспадаркі. У індэксе: гаспадарак — 56, чалавек паводле лісткоў — 280, населеных пунктаў — 1. Запісы як у крыніцы.",
+    "en": "1926 All-Union census, “Lists of householders” of Суражского района Витебского округа: head of household (as on the form), nationality and the number of personal census sheets for the household — male, female and total. One table for the whole file (district); a village page shows its own households. The index holds 56 households, 280 people by the sheets, 1 settlements. Entries are as in the source."
+   },
+   "households": 56,
+   "csv": {
+    "zhiteli": "data/docs/sd1926r/30-2-6235.csv"
+   },
+   "sources": [
+    {
+     "code": "НАРБ, ф. 30, оп. 2, д. 6235",
+     "doc": "Списки домохозяев Суражского района Витебского округа (перепись 1926)",
+     "years": "1926",
+     "leaves": "",
+     "records": "хозяйств 56 (выписки)",
+     "link": ""
+    }
+   ],
+   "downloads": [
+    {
+     "label": "CSV (всё дело)",
+     "href": "data/docs/sd1926r/30-2-6235.csv"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Дзяніс",
+     "uid": "5tQQ4Qoni2MZWbQa1PCu7Nxtltj1",
+     "sex": "m",
+     "what": {
+      "ru": "список домохозяев 1926",
+      "be": "спіс гаспадароў 1926",
+      "en": "list of householders, 1926"
      }
     }
    ]
