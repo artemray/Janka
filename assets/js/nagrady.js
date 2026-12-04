@@ -35,7 +35,7 @@ function counts(m, u, ex) {
   const hist = m.hist || [];
   return {
     edits: (m.edits && m.edits.accepted) || 0, reviewed: m.reviewed || 0,
-    rowsSolo: m.rowsSolo == null ? null : m.rowsSolo, docsSolo: m.docsSolo == null ? null : m.docsSolo,   /* свои новые записи, присланные без соавторов («Число зверя», 03.12.2026) */
+    rowsSolo: m.rowsSolo == null ? null : m.rowsSolo, docsSolo: m.docsSolo == null ? null : m.docsSolo, docsJoint: m.docsJoint == null ? null : m.docsJoint,   /* документы, присланные вдвоём и больше («Обоих народов», 04.12.2026) */   /* свои новые записи, присланные без соавторов («Число зверя», 03.12.2026) */
     /* заработано за всё время: правки и разбор (earned) + начисления составителя; покупки не вычитаются */
     coins: (m.earned || 0) + hist.filter((h) => h.coins > 0 && !/^buy:/.test(h.why)).reduce((s, h) => s + h.coins, 0),
     gifts: hist.filter((h) => h.coins > 0 && !/^buy:/.test(h.why)).length,
