@@ -2837,11 +2837,12 @@
   "lat": 52.316672,
   "lng": 25.609241,
   "coverage": 1,
-  "years": "1799–1913",
+  "years": "1799–1941",
   "stats": {
    "b": 110,
    "m": 29,
-   "d": 48
+   "d": 48,
+   "o": 2330
   },
   "icon": "img/motal-icon.webp",
   "page": true,
