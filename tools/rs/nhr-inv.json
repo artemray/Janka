@@ -1,0 +1,678 @@
+{
+ "_": "Инвентарь имения Негорелое 1805, AGAD 1/354/0/25/2640 (прислал Jan Kabay, ИИ-индексация 04.12.2026)",
+ "key": "nhr-inv",
+ "prefix": "NHR",
+ "year": 1805,
+ "volost": "kojdanauskaja",
+ "places": [
+  {
+   "id": "niaharelaje",
+   "ru": "Негорелое",
+   "be": "Негарэлае",
+   "kind": "village",
+   "as": [
+    "Niehorełe"
+   ],
+   "noDedich": true,
+   "osm": "242979041",
+   "alt": [
+    "Niehorełe",
+    "Negorełe"
+   ]
+  },
+  {
+   "id": "curyly",
+   "ru": "Чурилы",
+   "be": "Чурылы",
+   "kind": "village",
+   "as": [
+    "Czuryły"
+   ],
+   "noDedich": true,
+   "osm": "243005215",
+   "alt": [
+    "Czuryły",
+    "Czuriły"
+   ]
+  },
+  {
+   "id": "mikulicy-niaharelaje",
+   "ru": "Микуличи",
+   "be": "Мікулічы",
+   "kind": "village",
+   "as": [
+    "Mikulicze"
+   ],
+   "noDedich": true,
+   "osm": "243005114",
+   "alt": [
+    "Mikulicze"
+   ]
+  },
+  {
+   "id": "vouka",
+   "ru": "Волка",
+   "be": "Воўка",
+   "kind": "village",
+   "as": [
+    "Wołka"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "liuje",
+   "ru": "Ливья",
+   "be": "Ліўе",
+   "kind": "village",
+   "as": [
+    "Liwie"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "klacki",
+   "ru": "Клочки",
+   "be": "Клачкі",
+   "kind": "village",
+   "as": [
+    "Kłoczki"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "rudnia-niaharelaje",
+   "ru": "Рудня",
+   "be": "Рудня",
+   "kind": "village",
+   "as": [
+    "Rudnia"
+   ],
+   "noDedich": true,
+   "osm": "5639588990",
+   "alt": [
+    "Rudnia"
+   ]
+  },
+  {
+   "id": "kamienka-niaharelaje",
+   "ru": "Каменка",
+   "be": "Каменка",
+   "kind": "village",
+   "as": [
+    "Kamionka"
+   ],
+   "noDedich": true,
+   "osm": "243005075",
+   "alt": [
+    "Kamionka"
+   ]
+  },
+  {
+   "id": "vajnidauscyna",
+   "ru": "Войнидовщина",
+   "be": "Вайнідаўшчына",
+   "kind": "village",
+   "as": [
+    "Woynidowszczyzna"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Woynidowszczyzna"
+   ]
+  },
+  {
+   "id": "masiscy",
+   "ru": "Мосищи",
+   "be": "Масішчы",
+   "kind": "village",
+   "as": [
+    "Mościszcze Borowe",
+    "Mościszcze Łuhowe/Łukowe(?)"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "vostrau-rudzica",
+   "ru": "Остров",
+   "be": "Востраў",
+   "kind": "village",
+   "as": [
+    "Ostrow Mnieyszy",
+    "Ostrow Większy"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "kamyl",
+   "ru": "Комыль",
+   "be": "Камыль",
+   "kind": "village",
+   "as": [
+    "Komyta Większa",
+    "Komyta Mnieysza"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Komyl",
+    "Komyle",
+    "Komyta"
+   ]
+  },
+  {
+   "id": "skarodnaje",
+   "ru": "Скородное",
+   "be": "Скароднае",
+   "kind": "village",
+   "as": [
+    "Skorodna"
+   ],
+   "noDedich": true,
+   "osm": "243005218",
+   "alt": [
+    "Skorodna"
+   ]
+  },
+  {
+   "id": "miazanauka",
+   "ru": "Межановка",
+   "be": "Мяжанаўка",
+   "kind": "village",
+   "as": [
+    "Miezianowka(?)"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "buchauscyna",
+   "ru": "Буховщина",
+   "be": "Бухаўшчына",
+   "kind": "village",
+   "as": [
+    "Buchowszczyzna"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "hadunauscyna",
+   "ru": "Гадуновщина",
+   "be": "Гадуноўшчына",
+   "kind": "village",
+   "as": [
+    "Hadunowszczyzna Większa",
+    "Hadunowszczyzna Mnieysza"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Hadunowszczyzna"
+   ]
+  },
+  {
+   "id": "rakasycy",
+   "ru": "Ракошичи",
+   "be": "Ракашычы",
+   "kind": "village",
+   "as": [
+    "Rakoszyce"
+   ],
+   "noDedich": true,
+   "osm": "243005189",
+   "alt": [
+    "Rakoszyce"
+   ]
+  },
+  {
+   "id": "zdaroviec",
+   "ru": "Здоровец",
+   "be": "Здаровец",
+   "kind": "village",
+   "as": [
+    "Zdorowiec"
+   ],
+   "noDedich": true,
+   "osm": "243005166",
+   "alt": [
+    "Zdorowiec"
+   ]
+  },
+  {
+   "id": "zubrevicy",
+   "ru": "Зубревичи",
+   "be": "Зубрэвічы",
+   "kind": "village",
+   "as": [
+    "Zubrewicze"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "marozava-niaharelaje",
+   "ru": "Морозово",
+   "be": "Марозава",
+   "kind": "village",
+   "as": [
+    "Morozowo"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Morozowo"
+   ]
+  },
+  {
+   "id": "haradzisca-niaharelaje",
+   "ru": "Городище",
+   "be": "Гарадзішча",
+   "kind": "village",
+   "as": [
+    "Horodyszcze"
+   ],
+   "noDedich": true,
+   "osm": "243005239",
+   "alt": [
+    "Horodyszcze"
+   ]
+  },
+  {
+   "id": "filipavicy-niaharelaje",
+   "ru": "Филиповичи",
+   "be": "Філіпавічы",
+   "kind": "village",
+   "as": [
+    "Filipowicze"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Filipowicze"
+   ]
+  },
+  {
+   "id": "malasauscyna",
+   "ru": "Малашевщина",
+   "be": "Малашэўшчына",
+   "kind": "village",
+   "as": [
+    "Małaszewszczyzna"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Małaszewszczyzna"
+   ]
+  },
+  {
+   "id": "baravaja-rudzica",
+   "ru": "Боровая",
+   "be": "Баравая",
+   "kind": "village",
+   "as": [
+    "Borowa"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "lucycy",
+   "ru": "Лучицы",
+   "be": "Лучыцы",
+   "kind": "village",
+   "as": [
+    "Łuczyce"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "dubrouscyna-rudzica",
+   "ru": "Дубровщина",
+   "be": "Дуброўшчына",
+   "kind": "village",
+   "as": [
+    "Dubrowszczyzna"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "kaladziejeuscyna",
+   "ru": "Колодеевщина",
+   "be": "Каладзееўшчына",
+   "kind": "village",
+   "as": [
+    "Kołodzieiewszczyzna"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "stracany",
+   "ru": "Строчаны",
+   "be": "Страчаны",
+   "kind": "village",
+   "as": [
+    "Streczany"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "palanievicy",
+   "ru": "Полоневичи",
+   "be": "Паланевічы",
+   "kind": "village",
+   "as": [
+    "Połoniewicze"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "andrejeuscyna-rudzica",
+   "ru": "Андреевщина",
+   "be": "Андрэеўшчына",
+   "kind": "village",
+   "as": [
+    "Andrzeiewszczyzna"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Andrzeiewszczyzna",
+    "Andrzejewszczyzna"
+   ]
+  },
+  {
+   "id": "sabuneuka",
+   "ru": "Шабуневка",
+   "be": "Шабунеўка",
+   "kind": "village",
+   "as": [
+    "Szabuniewka"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "kostrycauscyna",
+   "ru": "Кострычевщина",
+   "be": "Кострычаўшчына",
+   "kind": "village",
+   "as": [
+    "Kostryczowszczyzna"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "bakinava",
+   "ru": "Бакиново",
+   "be": "Бакінава",
+   "kind": "village",
+   "as": [
+    "Bakinowo"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "navikouscyna-rudzica",
+   "ru": "Новиковщина",
+   "be": "Навікоўшчына",
+   "kind": "village",
+   "as": [
+    "Nowickowszczyzna"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "hajeuscyna",
+   "ru": "Гаевщина",
+   "be": "Гаеўшчына",
+   "kind": "village",
+   "as": [
+    "Haiowszczyzna"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "rudzica-vioska",
+   "ru": "Рудица",
+   "be": "Рудзіца",
+   "kind": "village",
+   "as": [
+    "Stara Rudzica"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "krypauscyna",
+   "ru": "Криповщина",
+   "be": "Крыпаўшчына",
+   "kind": "village",
+   "as": [
+    "Kłypowszczyzna(?)"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "biazodnica",
+   "ru": "Безодница",
+   "be": "Бязодніца",
+   "kind": "village",
+   "as": [
+    "Biezodnica"
+   ],
+   "noDedich": true,
+   "osm": "243011083",
+   "alt": [
+    "Biezodnica"
+   ]
+  },
+  {
+   "id": "lisi-uhal",
+   "ru": "Лисий Угол",
+   "be": "Лісі Вугал",
+   "kind": "village",
+   "as": [
+    "Lisi Uchoł(?)"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Lisi Uchoł",
+    "Lisie Uchle"
+   ]
+  },
+  {
+   "id": "vajniacy",
+   "ru": "Войнячи",
+   "be": "Вайнячы",
+   "kind": "village",
+   "as": [
+    "Woyniacze"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Woyniacze"
+   ]
+  },
+  {
+   "id": "kaladniki",
+   "ru": "Колодники",
+   "be": "Калоднікі",
+   "kind": "village",
+   "as": [
+    "Kołodniki"
+   ],
+   "noDedich": true,
+   "osm": "243005102",
+   "alt": [
+    "Kołodniki"
+   ]
+  },
+  {
+   "id": "kamarouscyna",
+   "ru": "Комаровщина",
+   "be": "Камароўшчына",
+   "kind": "village",
+   "as": [
+    "Komarowszczyzna"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  },
+  {
+   "id": "mielkievicy",
+   "ru": "Мелькевичи",
+   "be": "Мелькевічы",
+   "kind": "village",
+   "as": [
+    "Mielkiewicze"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Mielkiewicze"
+   ]
+  },
+  {
+   "id": "pienkievicy",
+   "ru": "Пенькевичи",
+   "be": "Пенькевічы",
+   "kind": "village",
+   "as": [
+    "Pienkiewicze"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Pienkiewicze"
+   ]
+  },
+  {
+   "id": "rapcieuscyna",
+   "ru": "Рапцевщина",
+   "be": "Рапцеўшчына",
+   "kind": "village",
+   "as": [
+    "Rapciowszczyzna"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Rapciowszczyzna"
+   ]
+  },
+  {
+   "id": "butonscyna",
+   "ru": "Бутонщина",
+   "be": "Бутоншчына",
+   "kind": "village",
+   "as": [
+    "Butonszczyzna"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Butonszczyzna"
+   ]
+  },
+  {
+   "id": "sivozanka",
+   "ru": "Сивожанка",
+   "be": "Сівожанка",
+   "kind": "village",
+   "as": [
+    "Siwużynka(?)"
+   ],
+   "noDedich": true,
+   "osm": "2584678536",
+   "alt": [
+    "Siwużynka",
+    "Siwożyna"
+   ]
+  },
+  {
+   "id": "biarozavalada",
+   "ru": "Березовалада",
+   "be": "Бярозавалада",
+   "kind": "village",
+   "as": [
+    "Brzezowałada"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Brzezowałada"
+   ]
+  },
+  {
+   "id": "pazezyn",
+   "ru": "Пожезин",
+   "be": "Пажэзін",
+   "kind": "village",
+   "as": [
+    "Pożezyn"
+   ],
+   "noDedich": true,
+   "noVolost": true,
+   "alt": [
+    "Pożezyn",
+    "Pożezyna"
+   ]
+  },
+  {
+   "id": "harbuzy-stankava",
+   "ru": "Гарбузы",
+   "be": "Гарбузы",
+   "kind": "village",
+   "as": [
+    "Harbuzy"
+   ],
+   "noVolost": true,
+   "noDedich": true
+  }
+ ],
+ "doc": {
+  "title": {
+   "ru": "Инвентарь имения Негорелое",
+   "be": "Інвентар маёнтка Негарэлае",
+   "en": "Inventory of the Niehorełe estate"
+  },
+  "subtitle": {
+   "ru": "1805 · Минский повет · Радзивиллы",
+   "be": "1805 · Мінскі павет · Радзівілы",
+   "en": "1805 · Minsk district · Radziwiłł estates"
+  },
+  "description": {
+   "ru": "Инвентарь 1805 года имения Негорелое (Niehorełe) Минского повета и фольварков Рудица, Микуличи и Зубревичи из Архива Радзивиллов (AGAD). Составлен в Негорелом 30 мая 1805 г., утверждён князем Домиником Радзивиллом 5 июля 1805 г. — при передаче имения в пожизненно-залоговое владение Северину и Магдалене из Прушинских Ржевуским. Поимённо — крестьяне 9 деревень и жители 46 застенков (земяне и шляхта) с возрастом и родством; у главы двора — подсказка «Хозяйство»: скот, волоки и морги, панщина, дань и чинш, как в графах инвентаря. Кроме таблиц — описание фольварков, корчем (Негорелое на почтовом тракте Минск–Гродно, Комыль, Ракошицы, Рудица, Старая Рудица), мельниц, церквей в Рудице и Харбузах, лесов с границами, повинностей и доходов (40 600 зл. в год). Записи по-польски, как в инвентаре; «(?)» — неуверенное чтение. Индекс сделан ИИ по сканам; спорные фамилии сверены с метриками Рудицкой церкви и перечитаны по скану.",
+   "be": "Інвентар 1805 года маёнтка Негарэлае (Niehorełe) Мінскага павета і фальваркаў Рудзіца, Мікулічы і Зубрэвічы з Архіва Радзівілаў (AGAD). Складзены ў Негарэлым 30 мая 1805 г., зацверджаны князем Дамінікам Радзівілам 5 ліпеня 1805 г. — пры перадачы маёнтка ў пажыццёва-заставае ўладанне Севярыну і Магдалене з Прушынскіх Ржэвускім. Па імёнах — сяляне 9 вёсак і жыхары 46 засценкаў (зямяне і шляхта) з узростам і сваяцтвам; каля галавы двара — падказка «Гаспадарка»: жывёла, валокі і маргі, паншчына, даніна і чынш, як у графах інвентара. Акрамя табліц — апісанне фальваркаў, карчмаў (Негарэлае на паштовым тракце Мінск–Гродна, Камыль, Ракашычы, Рудзіца, Старая Рудзіца), млыноў, цэркваў у Рудзіцы і Гарбузах, лясоў з межамі, павіннасцей і даходаў (40 600 зл. у год). Запісы па-польску, як у інвентары; «(?)» — няпэўнае чытанне. Індэкс зроблены ШІ па сканах; спрэчныя прозвішчы звераны з метрыкамі Рудзіцкай царквы і перачытаны па скане.",
+   "en": "Inventory of 1805 of the Niehorełe estate (Minsk district) and the manor farms of Rudzica, Mikulicze and Zubrewicze, from the Radziwiłł Archive (AGAD). Drawn up at Niehorełe on 30 May 1805 and confirmed by Prince Dominik Radziwiłł on 5 July 1805, when the estate was pledged for life to Seweryn and Magdalena (née Pruszyńska) Rzewuski. It names the peasants of 9 villages and the residents of 46 zaścianki (landed commoners and szlachta) with ages and relationships; the head of each household carries a “Holding” tooltip with livestock, land, labour dues, tribute and rent as in the inventory columns. Besides the tables: descriptions of the manor farms, inns (Niehorełe on the Minsk–Hrodna post road, Komyl, Rakoszyce, Rudzica, Old Rudzica), mills, churches at Rudzica and Harbuzy, forests and boundaries, dues and income (40,600 zł a year). Entries are in Polish as in the inventory; “(?)” marks an uncertain reading. Indexed by AI from the scans; doubtful surnames were checked against the Rudzica church registers and re-read on the scan."
+  },
+  "code": "AGAD, Archiwum Warszawskie Radziwiłłów, 1/354/0/25/2640",
+  "srcDoc": "Inwentarz Majętności Niehorełe z folwarkami Rudzica, Mikulicze, Zubrewicze 1805",
+  "leaves": "кадры 1–105 (с. 1–147)",
+  "link": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1/354/0/25/2640",
+  "what": {
+   "ru": "инвентарь 1805",
+   "be": "інвентар 1805",
+   "en": "inventory 1805"
+  }
+ }
+}

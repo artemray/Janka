@@ -1,0 +1,314 @@
+{
+ "id": "sivozanka",
+ "name": {
+  "ru": "Сивожанка",
+  "be": "Сівожанка",
+  "en": "Sivožanka"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Сивожанка Сівожанка Sivožanka Siwużynka(?) Siwużynka Siwożyna",
+ "region": {
+  "ru": "Койдановская волость, Минский уезд",
+  "be": "Койданаўская воласць, Мінскі павет",
+  "en": "Kojdanaŭskaja volost, Minski district"
+ },
+ "docs": [
+  {
+   "key": "nhr-inv-1805",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Инвентарь имения Негорелое",
+    "be": "Інвентар маёнтка Негарэлае",
+    "en": "Inventory of the Niehorełe estate"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "1805 · Минский повет · Радзивиллы",
+    "be": "1805 · Мінскі павет · Радзівілы",
+    "en": "1805 · Minsk district · Radziwiłł estates"
+   },
+   "description": {
+    "ru": "Инвентарь 1805 года имения Негорелое (Niehorełe) Минского повета и фольварков Рудица, Микуличи и Зубревичи из Архива Радзивиллов (AGAD). Составлен в Негорелом 30 мая 1805 г., утверждён князем Домиником Радзивиллом 5 июля 1805 г. — при передаче имения в пожизненно-залоговое владение Северину и Магдалене из Прушинских Ржевуским. Поимённо — крестьяне 9 деревень и жители 46 застенков (земяне и шляхта) с возрастом и родством; у главы двора — подсказка «Хозяйство»: скот, волоки и морги, панщина, дань и чинш, как в графах инвентаря. Кроме таблиц — описание фольварков, корчем (Негорелое на почтовом тракте Минск–Гродно, Комыль, Ракошицы, Рудица, Старая Рудица), мельниц, церквей в Рудице и Харбузах, лесов с границами, повинностей и доходов (40 600 зл. в год). Записи по-польски, как в инвентаре; «(?)» — неуверенное чтение. Индекс сделан ИИ по сканам; спорные фамилии сверены с метриками Рудицкой церкви и перечитаны по скану.",
+    "be": "Інвентар 1805 года маёнтка Негарэлае (Niehorełe) Мінскага павета і фальваркаў Рудзіца, Мікулічы і Зубрэвічы з Архіва Радзівілаў (AGAD). Складзены ў Негарэлым 30 мая 1805 г., зацверджаны князем Дамінікам Радзівілам 5 ліпеня 1805 г. — пры перадачы маёнтка ў пажыццёва-заставае ўладанне Севярыну і Магдалене з Прушынскіх Ржэвускім. Па імёнах — сяляне 9 вёсак і жыхары 46 засценкаў (зямяне і шляхта) з узростам і сваяцтвам; каля галавы двара — падказка «Гаспадарка»: жывёла, валокі і маргі, паншчына, даніна і чынш, як у графах інвентара. Акрамя табліц — апісанне фальваркаў, карчмаў (Негарэлае на паштовым тракце Мінск–Гродна, Камыль, Ракашычы, Рудзіца, Старая Рудзіца), млыноў, цэркваў у Рудзіцы і Гарбузах, лясоў з межамі, павіннасцей і даходаў (40 600 зл. у год). Запісы па-польску, як у інвентары; «(?)» — няпэўнае чытанне. Індэкс зроблены ШІ па сканах; спрэчныя прозвішчы звераны з метрыкамі Рудзіцкай царквы і перачытаны па скане.",
+    "en": "Inventory of 1805 of the Niehorełe estate (Minsk district) and the manor farms of Rudzica, Mikulicze and Zubrewicze, from the Radziwiłł Archive (AGAD). Drawn up at Niehorełe on 30 May 1805 and confirmed by Prince Dominik Radziwiłł on 5 July 1805, when the estate was pledged for life to Seweryn and Magdalena (née Pruszyńska) Rzewuski. It names the peasants of 9 villages and the residents of 46 zaścianki (landed commoners and szlachta) with ages and relationships; the head of each household carries a “Holding” tooltip with livestock, land, labour dues, tribute and rent as in the inventory columns. Besides the tables: descriptions of the manor farms, inns (Niehorełe on the Minsk–Hrodna post road, Komyl, Rakoszyce, Rudzica, Old Rudzica), mills, churches at Rudzica and Harbuzy, forests and boundaries, dues and income (40,600 zł a year). Entries are in Polish as in the inventory; “(?)” marks an uncertain reading. Indexed by AI from the scans; doubtful surnames were checked against the Rudzica church registers and re-read on the scan."
+   },
+   "csv": {
+    "zhiteli": "data/docs/nhr-inv/zhiteli.csv",
+    "itogi": "data/docs/nhr-inv/itogi.csv",
+    "familii": "data/docs/nhr-inv/familii.csv"
+   },
+   "finds": [
+    {
+     "kind": "record",
+     "date": "1805",
+     "source": "AGAD, 1/354/0/25/2640, кадр 103",
+     "tag": {
+      "ru": "Зачем составлен инвентарь",
+      "be": "Навошта складзены інвентар",
+      "en": "Why the inventory was made"
+     },
+     "text": {
+      "ru": "Князь Доминик Радзивилл передал Негорелое в пожизненный залог генералу Северину Ржевускому и Магдалене из Прушинских, а инвентарь велел составить «dla moiey tylko wiadomości y rozgatunkowania Mieszkańców». Подписан в Негорелом 30 мая, утверждён князем 5 июля 1805 г.",
+      "be": "Князь Дамінік Радзівіл перадаў Негарэлае ў пажыццёвы заклад генералу Севярыну Ржэвускаму і Магдалене з Прушынскіх, а інвентар загадаў скласці «dla moiey tylko wiadomości y rozgatunkowania Mieszkańców». Падпісаны ў Негарэлым 30 мая, зацверджаны князем 5 ліпеня 1805 г.",
+      "en": "Prince Dominik Radziwiłł pledged Niehorełe for life to General Seweryn Rzewuski and Magdalena née Pruszyńska, and had the inventory made “for my information only and to sort out the inhabitants”. Signed at Niehorełe on 30 May and confirmed by the prince on 5 July 1805."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1805",
+     "source": "AGAD, 1/354/0/25/2640, кадр 53",
+     "tag": {
+      "ru": "Сгоревший фундуш Рудицкой церкви",
+      "be": "Згарэлы фундуш Рудзіцкай царквы",
+      "en": "The burnt charter of the Rudzica church"
+     },
+     "text": {
+      "ru": "Грекоуниатская церковь Преображения в Рудице: фундуш князя Иеронима Флориана Радзивилла 1752 г. сгорел вместе с церковью и плебанией, известен только по копии. Парохи — Леонард Марцин и Флориан z Olezna Верниковские.",
+      "be": "Грэка-уніяцкая царква Праабражэння ў Рудзіцы: фундуш князя Іераніма Фларыяна Радзівіла 1752 г. згарэў разам з царквой і плябаніяй, вядомы толькі па копіі. Парахі — Леанард Марцін і Фларыян z Olezna Верніковскія.",
+      "en": "The Greek Catholic Church of the Transfiguration at Rudzica: Prince Hieronim Florian Radziwiłł’s charter of 1752 burned with the church and the presbytery and is known only from a copy. The parish priests were Leonard Marcin and Floryan Wiernikowski z Olezna."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1805",
+     "source": "AGAD, 1/354/0/25/2640, кадр 54",
+     "tag": {
+      "ru": "Пиво для пароха",
+      "be": "Піва для пароха",
+      "en": "Beer for the parish priest"
+     },
+     "text": {
+      "ru": "Рудицкому пароху разрешено трижды в год варить «piwo kanonne» — на Троицу, Преображение и св. Яна, но держать корчму и шинковать водку, мёд и пиво запрещено.",
+      "be": "Рудзіцкаму пароху дазволена тройчы на год варыць «piwo kanonne» — на Тройцу, Праабражэнне і св. Яна, але трымаць карчму і шынкаваць гарэлку, мёд і піва забаронена.",
+      "en": "The Rudzica parish priest could brew “canonical beer” three times a year — at Pentecost, the Transfiguration and St John’s — but was forbidden to keep an inn or sell vodka, mead and beer."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1805",
+     "source": "AGAD, 1/354/0/25/2640, кадр 81",
+     "tag": {
+      "ru": "Церковь, которую построил Харбуз",
+      "be": "Царква, якую пабудаваў Гарбуз",
+      "en": "A church built by Harbuz"
+     },
+     "text": {
+      "ru": "В застенке Харбузы стоит деревянная церковь с двумя главами и колокольней «przez Harbuza wybudowana»; ограда кладбища не докончена.",
+      "be": "У засценку Гарбузы стаіць драўляная царква з дзвюма галовамі і званіцай «przez Harbuza wybudowana»; агароджа могілак не дакончана.",
+      "en": "In the zaścianek of Harbuzy stands a wooden church with two domes and a bell tower “built by Harbuz”; the cemetery fence was left unfinished."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1805",
+     "source": "AGAD, 1/354/0/25/2640, кадр 12",
+     "tag": {
+      "ru": "Корчмы и арендари",
+      "be": "Карчмы і арандатары",
+      "en": "Inns and leaseholders"
+     },
+     "text": {
+      "ru": "При корчмах Негорелого, Рудни, Комыля, Ракошиц, Волки, Рудицы и Кострычевщины хаты, бровары и хлевы построили сами евреи-арендари («Przez Żydow przybudowane»). Аренда корчем давала Негорелому 4150 зл., Рудице 2300, Микуличам 2700 зл. в год.",
+      "be": "Пры карчмах Негарэлага, Рудні, Камыля, Ракашыц, Воўкі, Рудзіцы і Кострычаўшчыны хаты, бровары і хлявы пабудавалі самі габрэі-арандатары («Przez Żydow przybudowane»). Арэнда карчмаў давала Негарэламу 4150 зл., Рудзіцы 2300, Мікулічам 2700 зл. у год.",
+      "en": "At the inns of Niehorełe, Rudnia, Komyl, Rakoszyce, Wołka, Rudzica and Kostryczowszczyzna the houses, breweries and sheds were built by the Jewish leaseholders themselves. The inn leases brought Niehorełe 4,150 zł, Rudzica 2,300 and Mikulicze 2,700 zł a year."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1805",
+     "source": "AGAD, 1/354/0/25/2640, кадр 95",
+     "tag": {
+      "ru": "Подчёркнутые красными чернилами",
+      "be": "Падкрэсленыя чырвоным чарнілам",
+      "en": "Underlined in red ink"
+     },
+     "text": {
+      "ru": "Земяне застенков, подчёркнутые в инвентаре красными чернилами, переводятся с чинша на тягло; продавать и закладывать землю запрещено. За «Wgayne» платили по 6 зл. с волоки — застенок Харбузы в Станьков.",
+      "be": "Зямяне засценкаў, падкрэсленыя ў інвентары чырвоным чарнілам, пераводзяцца з чыншу на цягла; прадаваць і закладваць зямлю забаронена. За «Wgayne» плацілі па 6 зл. з валокі — засценак Гарбузы ў Станькоў.",
+      "en": "Landholders of the zaścianki underlined in the inventory in red ink were moved from rent to labour service; selling or mortgaging land was forbidden. The “Wgayne” levy was 6 zł per włóka — Harbuzy paid it to Stańków."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    },
+    {
+     "kind": "record",
+     "date": "1805",
+     "source": "AGAD, 1/354/0/25/2640, кадр 52",
+     "tag": {
+      "ru": "Мельница-«карчак»",
+      "be": "Млын-«карчак»",
+      "en": "The “Karczak” mill"
+     },
+     "text": {
+      "ru": "Казённая мельница в Рудице с колесом «Karczak» не мелет ни в засуху летом, ни в сильные морозы зимой.",
+      "be": "Казённы млын у Рудзіцы з колам «Karczak» не меле ні ў засуху летам, ні ў моцныя маразы зімой.",
+      "en": "The manor mill at Rudzica with a “Karczak” wheel could not grind in summer drought or in hard winter frost."
+     },
+     "long": {
+      "ru": "",
+      "be": "",
+      "en": ""
+     }
+    }
+   ],
+   "sources": [
+    {
+     "code": "AGAD, Archiwum Warszawskie Radziwiłłów, 1/354/0/25/2640",
+     "doc": "Inwentarz Majętności Niehorełe z folwarkami Rudzica, Mikulicze, Zubrewicze 1805",
+     "years": "1805",
+     "leaves": "кадры 1–105 (с. 1–147)",
+     "records": "жители 3163",
+     "link": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1/354/0/25/2640"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Jan Kabay",
+     "sex": "m",
+     "what": {
+      "ru": "инвентарь 1805",
+      "be": "інвентар 1805",
+      "en": "inventory 1805"
+     },
+     "uid": "3xiWjUOjSCfhy2D3j0YLjOeH9dJ3"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/nhr-inv-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/nhr-inv.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/nhr-inv/zhiteli.csv"
+    }
+   ],
+   "kindWord": {
+    "ru": "инвентарь",
+    "be": "інвентар",
+    "en": "inventory"
+   },
+   "tab": {
+    "ru": "Инвентарь",
+    "be": "Інвентар",
+    "en": "Inventory"
+   },
+   "tabShort": {
+    "ru": "инв.",
+    "be": "інв.",
+    "en": "inv."
+   },
+   "year": "1805",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Сивожанка"
+    ],
+    "main": [
+     "Сивожанка"
+    ],
+    "year": "1805"
+   },
+   "findKeys": null,
+   "siblings": [
+    "niaharelaje",
+    "curyly",
+    "mikulicy-niaharelaje",
+    "vouka",
+    "liuje",
+    "klacki",
+    "rudnia-niaharelaje",
+    "kamienka-niaharelaje",
+    "vajnidauscyna",
+    "masiscy",
+    "vostrau-rudzica",
+    "kamyl",
+    "skarodnaje",
+    "miazanauka",
+    "buchauscyna",
+    "hadunauscyna",
+    "rakasycy",
+    "zdaroviec",
+    "zubrevicy",
+    "marozava-niaharelaje",
+    "haradzisca-niaharelaje",
+    "filipavicy-niaharelaje",
+    "malasauscyna",
+    "baravaja-rudzica",
+    "lucycy",
+    "dubrouscyna-rudzica",
+    "kaladziejeuscyna",
+    "stracany",
+    "palanievicy",
+    "andrejeuscyna-rudzica",
+    "sabuneuka",
+    "kostrycauscyna",
+    "bakinava",
+    "navikouscyna-rudzica",
+    "hajeuscyna",
+    "rudzica-vioska",
+    "krypauscyna",
+    "biazodnica",
+    "lisi-uhal",
+    "vajniacy",
+    "kaladniki",
+    "kamarouscyna",
+    "mielkievicy",
+    "pienkievicy",
+    "rapcieuscyna",
+    "butonscyna",
+    "sivozanka",
+    "biarozavalada",
+    "pazezyn",
+    "harbuzy-stankava"
+   ],
+   "srcYear": "1805",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ]
+}

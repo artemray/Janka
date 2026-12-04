@@ -1,5 +1,21 @@
 [
  {
+  "key": "d:Инвентарь имения Негорелое",
+  "title": {
+   "ru": "Инвентарь имения Негорелое, 1805",
+   "be": "Інвентар маёнтка Негарэлае, 1805",
+   "en": "Inventory of the Niehorełe estate, 1805"
+  },
+  "code": {
+   "ru": "AGAD, Archiwum Warszawskie Radziwiłłów, 1/354/0/25/2640 · 50 мест · 3 163 записи",
+   "be": "AGAD, Archiwum Warszawskie Radziwiłłów, 1/354/0/25/2640 · 50 месцаў · 3 163 запісы",
+   "en": "AGAD, Archiwum Warszawskie Radziwiłłów, 1/354/0/25/2640 · 50 places · 3 163 entries"
+  },
+  "href": "derevnja.html?v=baravaja-rudzica",
+  "date": "2026-12-04T18:40:56+01:00",
+  "n": 3163
+ },
+ {
   "key": "d:Инвентарь города Слуцка",
   "title": {
    "ru": "Инвентарь города Слуцка, 1765",

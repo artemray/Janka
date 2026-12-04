@@ -9470,6 +9470,21 @@
     "households": 50,
     "m": 49,
     "f": 1
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 40,
+    "households": 11,
+    "m": 24,
+    "f": 16,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -9540,6 +9555,21 @@
     "households": 14,
     "m": 14,
     "f": 0
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 64,
+    "households": 21,
+    "m": 36,
+    "f": 28,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -9575,6 +9605,21 @@
     "households": 6,
     "m": 5,
     "f": 1
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 56,
+    "households": 9,
+    "m": 29,
+    "f": 27,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -9610,6 +9655,21 @@
     "households": 4,
     "m": 4,
     "f": 0
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 34,
+    "households": 4,
+    "m": 16,
+    "f": 18,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -9645,6 +9705,21 @@
     "households": 10,
     "m": 10,
     "f": 0
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 94,
+    "households": 15,
+    "m": 44,
+    "f": 50,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -9680,6 +9755,21 @@
     "households": 15,
     "m": 15,
     "f": 0
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 47,
+    "households": 8,
+    "m": 26,
+    "f": 21,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -9715,6 +9805,21 @@
     "households": 9,
     "m": 8,
     "f": 1
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 40,
+    "households": 9,
+    "m": 22,
+    "f": 18,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -9760,6 +9865,21 @@
     "households": 1,
     "m": 1,
     "f": 0
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 190,
+    "households": 38,
+    "m": 100,
+    "f": 90,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -9840,6 +9960,21 @@
     "households": 1,
     "m": 6,
     "f": 8
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 250,
+    "households": 44,
+    "m": 116,
+    "f": 134,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -9895,6 +10030,21 @@
     "households": 16,
     "m": 90,
     "f": 54
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 97,
+    "households": 18,
+    "m": 52,
+    "f": 45,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -9930,6 +10080,21 @@
     "households": 12,
     "m": 11,
     "f": 2
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 59,
+    "households": 7,
+    "m": 29,
+    "f": 30,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -10027,6 +10192,21 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 305,
+    "households": 49,
+    "m": 153,
+    "f": 152,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -10072,6 +10252,21 @@
     "households": 5,
     "m": 26,
     "f": 19
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 133,
+    "households": 22,
+    "m": 73,
+    "f": 60,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -10107,6 +10302,21 @@
     "households": 7,
     "m": 8,
     "f": 0
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 50,
+    "households": 12,
+    "m": 24,
+    "f": 26,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -10142,6 +10352,21 @@
     "households": 4,
     "m": 4,
     "f": 0
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 31,
+    "households": 8,
+    "m": 13,
+    "f": 18,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -10177,6 +10402,21 @@
     "households": 4,
     "m": 4,
     "f": 0
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 23,
+    "households": 4,
+    "m": 10,
+    "f": 13,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -10212,6 +10452,21 @@
     "households": 9,
     "m": 9,
     "f": 0
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 62,
+    "households": 12,
+    "m": 27,
+    "f": 35,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -10247,6 +10502,21 @@
     "households": 11,
     "m": 10,
     "f": 1
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 76,
+    "households": 12,
+    "m": 40,
+    "f": 36,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -10317,6 +10587,21 @@
     "households": 7,
     "m": 7,
     "f": 0
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 27,
+    "households": 6,
+    "m": 16,
+    "f": 11,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -10352,6 +10637,21 @@
     "households": 3,
     "m": 3,
     "f": 0
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 44,
+    "households": 7,
+    "m": 24,
+    "f": 20,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -11345,6 +11645,21 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 15,
+    "households": 3,
+    "m": 6,
+    "f": 9,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -23267,6 +23582,21 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 61,
+    "households": 11,
+    "m": 30,
+    "f": 31,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -59261,6 +59591,21 @@
      "be": "інв. 1795",
      "en": "inv. 1795"
     }
+   },
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 67,
+    "households": 14,
+    "m": 28,
+    "f": 39,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
    }
   ],
   "page": true,
@@ -62274,6 +62619,1086 @@
    "ru": "Красная Слобода",
    "be": "Чырвоная Слабада",
    "en": "Čyrvonaja Słabada"
+  }
+ },
+ {
+  "id": "niaharelaje",
+  "name": {
+   "ru": "Негорелое",
+   "be": "Негарэлае",
+   "en": "Nieharełaje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.610734,
+  "lng": 27.073354,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 61,
+    "households": 8,
+    "m": 32,
+    "f": 29,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Негорелое Негарэлае Nieharełaje Niehorełe Negorełe",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "curyly",
+  "name": {
+   "ru": "Чурилы",
+   "be": "Чурылы",
+   "en": "Čuryły"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.605967,
+  "lng": 27.058579,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 29,
+    "households": 5,
+    "m": 15,
+    "f": 14,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Чурилы Чурылы Čuryły Czuryły Czuriły",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "mikulicy-niaharelaje",
+  "name": {
+   "ru": "Микуличи",
+   "be": "Мікулічы",
+   "en": "Mikuličy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.627258,
+  "lng": 27.092138,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 111,
+    "households": 20,
+    "m": 57,
+    "f": 54,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Микуличи Мікулічы Mikuličy Mikulicze",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "rudnia-niaharelaje",
+  "name": {
+   "ru": "Рудня",
+   "be": "Рудня",
+   "en": "Rudnia"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.613111,
+  "lng": 27.063751,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 133,
+    "households": 28,
+    "m": 65,
+    "f": 68,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Рудня Rudnia",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "kamienka-niaharelaje",
+  "name": {
+   "ru": "Каменка",
+   "be": "Каменка",
+   "en": "Kamienka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.60375,
+  "lng": 27.03675,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 37,
+    "households": 6,
+    "m": 20,
+    "f": 17,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Каменка Kamienka Kamionka",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "vajnidauscyna",
+  "name": {
+   "ru": "Войнидовщина",
+   "be": "Вайнідаўшчына",
+   "en": "Vajnidaŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 34,
+    "households": 9,
+    "m": 15,
+    "f": 19,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Войнидовщина Вайнідаўшчына Vajnidaŭščyna Woynidowszczyzna",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "kamyl",
+  "name": {
+   "ru": "Комыль",
+   "be": "Камыль",
+   "en": "Kamyl"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 52,
+    "households": 7,
+    "m": 24,
+    "f": 28,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Комыль Камыль Kamyl Komyta Większa Komyta Mnieysza Komyl Komyle Komyta",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "skarodnaje",
+  "name": {
+   "ru": "Скородное",
+   "be": "Скароднае",
+   "en": "Skarodnaje"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.543732,
+  "lng": 27.004968,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 59,
+    "households": 11,
+    "m": 34,
+    "f": 25,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Скородное Скароднае Skarodnaje Skorodna",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "hadunauscyna",
+  "name": {
+   "ru": "Гадуновщина",
+   "be": "Гадуноўшчына",
+   "en": "Hadunoŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 26,
+    "households": 13,
+    "m": 22,
+    "f": 4,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Гадуновщина Гадуноўшчына Hadunoŭščyna Hadunowszczyzna Większa Hadunowszczyzna Mnieysza Hadunowszczyzna",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "rakasycy",
+  "name": {
+   "ru": "Ракошичи",
+   "be": "Ракашычы",
+   "en": "Rakašyčy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.488846,
+  "lng": 27.065775,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 258,
+    "households": 56,
+    "m": 130,
+    "f": 128,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Ракошичи Ракашычы Rakašyčy Rakoszyce",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "zdaroviec",
+  "name": {
+   "ru": "Здоровец",
+   "be": "Здаровец",
+   "en": "Zdaroviec"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.476464,
+  "lng": 27.09539,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 10,
+    "households": 2,
+    "m": 5,
+    "f": 5,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Здоровец Здаровец Zdaroviec Zdorowiec",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "marozava-niaharelaje",
+  "name": {
+   "ru": "Морозово",
+   "be": "Марозава",
+   "en": "Marozava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 8,
+    "households": 2,
+    "m": 6,
+    "f": 2,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Морозово Марозава Marozava Morozowo",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "haradzisca-niaharelaje",
+  "name": {
+   "ru": "Городище",
+   "be": "Гарадзішча",
+   "en": "Haradzišča"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.550941,
+  "lng": 27.062696,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "m": 4,
+    "f": 0,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Городище Гарадзішча Haradzišča Horodyszcze",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "filipavicy-niaharelaje",
+  "name": {
+   "ru": "Филиповичи",
+   "be": "Філіпавічы",
+   "en": "Filipavičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 23,
+    "households": 6,
+    "m": 9,
+    "f": 14,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Филиповичи Філіпавічы Filipavičy Filipowicze",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "malasauscyna",
+  "name": {
+   "ru": "Малашевщина",
+   "be": "Малашэўшчына",
+   "en": "Małašeŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 38,
+    "households": 13,
+    "m": 23,
+    "f": 15,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Малашевщина Малашэўшчына Małašeŭščyna Małaszewszczyzna",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "andrejeuscyna-rudzica",
+  "name": {
+   "ru": "Андреевщина",
+   "be": "Андрэеўшчына",
+   "en": "Andrejeŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 56,
+    "households": 12,
+    "m": 30,
+    "f": 26,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Андреевщина Андрэеўшчына Andrejeŭščyna Andrzeiewszczyzna Andrzejewszczyzna",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "biazodnica",
+  "name": {
+   "ru": "Безодница",
+   "be": "Бязодніца",
+   "en": "Biazodnica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.636716,
+  "lng": 27.131488,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 5,
+    "households": 1,
+    "m": 3,
+    "f": 2,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Безодница Бязодніца Biazodnica Biezodnica",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "lisi-uhal",
+  "name": {
+   "ru": "Лисий Угол",
+   "be": "Лісі Вугал",
+   "en": "Lisi Vuhał"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 25,
+    "households": 4,
+    "m": 11,
+    "f": 14,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Лисий Угол Лісі Вугал Lisi Vuhał Lisi Uchoł(?) Lisi Uchoł Lisie Uchle",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "vajniacy",
+  "name": {
+   "ru": "Войнячи",
+   "be": "Вайнячы",
+   "en": "Vajniačy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 52,
+    "households": 8,
+    "m": 23,
+    "f": 29,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Войнячи Вайнячы Vajniačy Woyniacze",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "kaladniki",
+  "name": {
+   "ru": "Колодники",
+   "be": "Калоднікі",
+   "en": "Kałodniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.608127,
+  "lng": 27.107461,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 46,
+    "households": 6,
+    "m": 25,
+    "f": 21,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Колодники Калоднікі Kałodniki Kołodniki",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "mielkievicy",
+  "name": {
+   "ru": "Мелькевичи",
+   "be": "Мелькевічы",
+   "en": "Mielkievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 33,
+    "households": 7,
+    "m": 21,
+    "f": 12,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Мелькевичи Мелькевічы Mielkievičy Mielkiewicze",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "pienkievicy",
+  "name": {
+   "ru": "Пенькевичи",
+   "be": "Пенькевічы",
+   "en": "Pieńkievičy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 28,
+    "households": 7,
+    "m": 14,
+    "f": 14,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Пенькевичи Пенькевічы Pieńkievičy Pienkiewicze",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "rapcieuscyna",
+  "name": {
+   "ru": "Рапцевщина",
+   "be": "Рапцеўшчына",
+   "en": "Rapcieŭščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 26,
+    "households": 6,
+    "m": 14,
+    "f": 12,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Рапцевщина Рапцеўшчына Rapcieŭščyna Rapciowszczyzna",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "butonscyna",
+  "name": {
+   "ru": "Бутонщина",
+   "be": "Бутоншчына",
+   "en": "Butonščyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 24,
+    "households": 5,
+    "m": 11,
+    "f": 13,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Бутонщина Бутоншчына Butonščyna Butonszczyzna",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "sivozanka",
+  "name": {
+   "ru": "Сивожанка",
+   "be": "Сівожанка",
+   "en": "Sivožanka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.575683,
+  "lng": 27.141045,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 27,
+    "households": 8,
+    "m": 12,
+    "f": 15,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Сивожанка Сівожанка Sivožanka Siwużynka(?) Siwużynka Siwożyna",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "biarozavalada",
+  "name": {
+   "ru": "Березовалада",
+   "be": "Бярозавалада",
+   "en": "Biarozavałada"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 55,
+    "households": 7,
+    "m": 30,
+    "f": 25,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Березовалада Бярозавалада Biarozavałada Brzezowałada",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
+  }
+ },
+ {
+  "id": "pazezyn",
+  "name": {
+   "ru": "Пожезин",
+   "be": "Пажэзін",
+   "en": "Pažezin"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nhr-inv-1805",
+    "year": 1805,
+    "kind": "inv",
+    "state": "indexed",
+    "n": 38,
+    "households": 9,
+    "m": 20,
+    "f": 18,
+    "label": {
+     "ru": "инв. 1805",
+     "be": "інв. 1805",
+     "en": "inv. 1805"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Пожезин Пажэзін Pažezin Pożezyn Pożezyna",
+  "region": {
+   "ru": "Койдановская волость, Минский уезд",
+   "be": "Койданаўская воласць, Мінскі павет",
+   "en": "Kojdanaŭskaja volost, Minski district"
   }
  }
 ]
