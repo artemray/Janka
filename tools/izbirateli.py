@@ -183,7 +183,7 @@ for pid, p in used.items():
         V.append({'id': pid, 'name': name, 'kind': KIND[p.get('kind', 'village')], 'lat': round(float(o['lat']), 6) if o else None, 'lng': round(float(o['lon']), 6) if o else None,
                   'parish': None, 'revisions': [rev], 'page': True, 'alt': alt, 'region': region}); have[pid] = len(V) - 1
     doc = {'key': KEY, 'type': 'revision', 'sheet': a.sheet, 'title': T['title'], 'subtitle': T['subtitle'], 'description': desc,
-           'tab': {'ru': f'Список избирателей {YEAR}', 'be': f'Спіс выбаршчыкаў {YEAR}', 'en': f'Voter list {YEAR}'}, 'tabShort': {'ru': 'изб.', 'be': 'выб.', 'en': 'voters'},
+           'tab': {'ru': 'Список избирателей', 'be': 'Спіс выбаршчыкаў', 'en': 'Voter list'}, 'tabShort': {'ru': 'изб.', 'be': 'выб.', 'en': 'voters'},
            'csv': {'zhiteli': f'data/docs/{KEY}/zhiteli.csv', 'itogi': f'data/docs/{KEY}/itogi.csv', 'familii': f'data/docs/{KEY}/familii.csv'},
            'downloads': [{'label': 'Для ИИ (TXT)', 'href': f'downloads/{KEY}-dlya-ii.txt', 'primary': True}, {'label': 'Excel', 'href': 'xlsx'}, {'label': 'CSV', 'href': f'data/docs/{KEY}/zhiteli.csv'}],
            'year': str(YEAR), 'filter': {'col': 'Населённый пункт', 'vals': [p['ru']], 'main': [p['ru']]}, 'findKeys': None, 'siblings': sibs, 'srcYear': None,

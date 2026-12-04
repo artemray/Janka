@@ -38,9 +38,9 @@
     "en": "Death records of Horki volost, Babrujsk district, for 1922 (State Archive of Minsk Region, fond 2295, inventory 1, file 47 — January–April, file 48 — May–December): persons over 18 only, with surname and name, age, locality and leaf. 183 entries. Today the places lie in Sluck, Staryja Darohi and Liuban districts. Indexed by hand; entries are as in the index; “(?)” and “…” mark uncertain or illegible readings."
    },
    "tab": {
-    "ru": "Умершие 1922",
-    "be": "Памерлыя 1922",
-    "en": "Deaths 1922"
+    "ru": "Умершие",
+    "be": "Памерлыя",
+    "en": "Deaths"
    },
    "tabShort": {
     "ru": "умер.",

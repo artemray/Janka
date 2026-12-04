@@ -38,9 +38,9 @@
     "en": "Voter lists of polling district No. 35, polling station at the school in Dubrava, Raków commune, Wołożyn county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 35, 22 leaves). For each voter: surname and name, age or year of birth, occupation, village, manor, colony, settlement or hamlet, house number and since when resident there; entries in Polish. 1,457 people from 24 localities around present-day Dubrava and Rakaŭ. Indexed by hand; records are given as in the source."
    },
    "tab": {
-    "ru": "Список избирателей 1935",
-    "be": "Спіс выбаршчыкаў 1935",
-    "en": "Voter list 1935"
+    "ru": "Список избирателей",
+    "be": "Спіс выбаршчыкаў",
+    "en": "Voter list"
    },
    "tabShort": {
     "ru": "изб.",
@@ -157,9 +157,9 @@
     "en": "Voter lists of polling district No. 29 (Usza district), polling station at the school in Vazhely, Radoszkowice commune, Mołodeczno county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 31, 18 leaves). For each voter: surname and name, year of birth, occupation, locality and since when resident there; entries in Polish. 1,248 people from 23 localities. Indexed by hand; records are given as in the source."
    },
    "tab": {
-    "ru": "Список избирателей 1935",
-    "be": "Спіс выбаршчыкаў 1935",
-    "en": "Voter list 1935"
+    "ru": "Список избирателей",
+    "be": "Спіс выбаршчыкаў",
+    "en": "Voter list"
    },
    "tabShort": {
     "ru": "изб.",
@@ -247,16 +247,6 @@
       "be": "спіс выбаршчыкаў 1935",
       "en": "voter list of 1935"
      }
-    },
-    {
-     "name": "Влади Слав",
-     "uid": "Ubr4orV1t7V6wDzytFByJT41rqA2",
-     "sex": "m",
-     "what": {
-      "ru": "список избирателей 1935",
-      "be": "спіс выбаршчыкаў 1935",
-      "en": "voter list of 1935"
-     }
     }
    ],
    "sheetTab": "Участок 29",
@@ -283,9 +273,9 @@
     "en": "Voter lists of polling district No. 11 (Dziublieŭščyna, Alachnovičy, Starynki, Vajteli, Bajary, Kazły, Uša etc.), with a supplementary list, Krasne commune, Mołodeczno county, 1935 (Zonal State Archive in Maladziečna, fond 393, inventory 2, file 11, 35 leaves). For each voter: surname and name, year of birth, occupation, locality, house number and since when resident there; entries in Polish. Lines struck out in the list are marked in the “Left” column. 1,236 people from 41 localities. Indexed by hand; records are given as in the source."
    },
    "tab": {
-    "ru": "Список избирателей 1935",
-    "be": "Спіс выбаршчыкаў 1935",
-    "en": "Voter list 1935"
+    "ru": "Список избирателей",
+    "be": "Спіс выбаршчыкаў",
+    "en": "Voter list"
    },
    "tabShort": {
     "ru": "изб.",
