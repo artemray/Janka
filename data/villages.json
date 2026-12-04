@@ -63740,5 +63740,45 @@
    "be": "Дзірвянскі павет, Жамойцкае княства",
    "en": "Dyrviany district, Duchy of Samogitia"
   }
+ },
+ {
+  "id": "navasady-nvs-ved",
+  "name": {
+   "ru": "Новосады (имение Радзивиллов)",
+   "be": "Навасады (маёнтак Радзівілаў)",
+   "en": "Navasady (majontak Radziviłaŭ)"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "nvs-ved-1832",
+    "year": 1832,
+    "kind": "list",
+    "state": "indexed",
+    "n": 145,
+    "households": 65,
+    "m": 145,
+    "f": 0,
+    "label": {
+     "ru": "список 1832",
+     "be": "спіс 1832",
+     "en": "list 1832"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Новосады (имение Радзивиллов) Навасады (маёнтак Радзівілаў) Navasady (majontak Radziviłaŭ) Nowosady Nowosiady",
+  "region": {
+   "ru": "Виленский уезд (?)",
+   "be": "Віленскі павет (?)",
+   "en": "Vilna district (?)"
+  }
  }
 ]
