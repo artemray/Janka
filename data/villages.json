@@ -57077,5 +57077,80 @@
    "be": "Ракаўская гміна, Валожынскі павет (1935)",
    "en": "Raków commune, Wołożyn county (1935)"
   }
+ },
+ {
+  "id": "lesniki-krajsk",
+  "name": {
+   "ru": "Лесники",
+   "be": "Леснікі",
+   "en": "Lesniki"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 54.5823976,
+  "lng": 27.6107783,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Лесники Леснікі Lesniki Lesniki-Krajsk Крайск Краеўская Вилейский",
+  "manual": true,
+  "region": {
+   "ru": "Крайская волость, Вилейский уезд, Виленская губерния",
+   "be": "Крайская воласць, Вілейскі павет, Віленская губерня",
+   "en": "Krajsk volost, Vilejka district, Vilna governorate"
+  }
+ },
+ {
+  "id": "mihaljanka",
+  "name": {
+   "ru": "Михалянка",
+   "be": "Міхалянка",
+   "en": "Michalianka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.927,
+  "lng": 27.495,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Михалянка Міхалянка Michalianka Michalanka Масюковщина Масюкоўшчына Минск",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
+ },
+ {
+  "id": "padyhrusava",
+  "name": {
+   "ru": "Подыгрушево",
+   "be": "Падыгрушава",
+   "en": "Padyhrušava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.886,
+  "lng": 27.515,
+  "parish": null,
+  "revisions": [],
+  "page": true,
+  "alt": "Подыгрушево Падыгрушава Padyhrušava Podygruszewo Грушевка Грушаўка Минск",
+  "manual": true,
+  "region": {
+   "ru": "Минский уезд, Минская губерния",
+   "be": "Мінскі павет, Мінская губерня",
+   "en": "Minsk district, Minsk governorate"
+  }
  }
 ]

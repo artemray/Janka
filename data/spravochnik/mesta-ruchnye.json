@@ -12122,6 +12122,54 @@
    "lat": null,
    "lng": null,
    "alt": "Твердуновка Цвярдуноўка Cviardunoŭka Tverdunovka"
+  },
+  {
+   "id": "lesniki-krajsk",
+   "name": {
+    "ru": "Лесники",
+    "be": "Леснікі",
+    "en": "Lesniki"
+   },
+   "region": {
+    "ru": "Крайская волость, Вилейский уезд, Виленская губерния",
+    "be": "Крайская воласць, Вілейскі павет, Віленская губерня",
+    "en": "Krajsk volost, Vilejka district, Vilna governorate"
+   },
+   "lat": 54.5823976,
+   "lng": 27.6107783,
+   "alt": "Лесники Леснікі Lesniki Lesniki-Krajsk Крайск Краеўская Вилейский"
+  },
+  {
+   "id": "mihaljanka",
+   "name": {
+    "ru": "Михалянка",
+    "be": "Міхалянка",
+    "en": "Michalianka"
+   },
+   "region": {
+    "ru": "Минский уезд, Минская губерния",
+    "be": "Мінскі павет, Мінская губерня",
+    "en": "Minsk district, Minsk governorate"
+   },
+   "lat": 53.927,
+   "lng": 27.495,
+   "alt": "Михалянка Міхалянка Michalianka Michalanka Масюковщина Масюкоўшчына Минск"
+  },
+  {
+   "id": "padyhrusava",
+   "name": {
+    "ru": "Подыгрушево",
+    "be": "Падыгрушава",
+    "en": "Padyhrušava"
+   },
+   "region": {
+    "ru": "Минский уезд, Минская губерния",
+    "be": "Мінскі павет, Мінская губерня",
+    "en": "Minsk district, Minsk governorate"
+   },
+   "lat": 53.886,
+   "lng": 27.515,
+   "alt": "Подыгрушево Падыгрушава Padyhrušava Podygruszewo Грушевка Грушаўка Минск"
   }
  ]
 }
