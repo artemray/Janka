@@ -105,10 +105,11 @@ function addEdit(d, u) {
   const trusted = canApply(u.localId, target) || (!!doc && docTrusted(u.localId, doc));
   if (!trusted && n >= PER_HOUR) return { ok: false, err: 'limit' };
   cache.put(k, String(n + 1), 3600);
-  const ch = (Array.isArray(d.changes) ? d.changes : []).slice(0, 30);
+  const check = !!d.check && !d.add;   /* «✓ Проверено по скану — правок нет» (решение автора 04.12.2026): правка без полей, колонка CHECK */
+  const ch = check ? [{ col: CHECK }] : (Array.isArray(d.changes) ? d.changes : []).slice(0, 30);
   const comment = s(d.comment, 2000);
   if (d.add) return addNew(d, u, ch, comment, trusted, doc);
-  if ((!trusted && comment.length < 5) || !s(d.recId, 60)) return { ok: false, err: 'data' };
+  if ((!trusted && !check && comment.length < 5) || !s(d.recId, 60)) return { ok: false, err: 'data' };
   /* #doc= — документ правки (если адрес страницы его не называет); over=1 — сайт показывает запись по запасной копии, внесённое значение ложится поверх неё */
   const over = !!d.over, tags = [doc && !docOf(s(d.page, 300).replace(/#.*$/, '')) ? 'doc=' + encodeURIComponent(doc) : '', over ? 'over=1' : ''].filter(String);
   const page = s(d.page, 300).replace(/#.*$/, '') + (tags.length ? '#' + tags.join('&') : '');
@@ -118,7 +119,8 @@ function addEdit(d, u) {
   let applied = 0;
   const list = (ch.length ? ch : [{}]).map((c) => {
     const r = base.concat([s(c.col, 100), s(c.old, 1000), s(c.new, 1000)], [comment, who_, u.localId, s(d.lang, 5), '', ok_, s(d.src, 300)]);   /* Q «Где смотреть»: дело · лист · ссылка (03.12.2026) */
-    if (trusted && c.col) {
+    if (trusted && c.col === CHECK) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + rank(u.localId) + ')'; applied++; }   /* отметка: в таблице записи ничего не меняется */
+    else if (trusted && c.col) {
       const res = applyEdit(d.sheetId, d.sheet, d.recId, c.col, c.old, c.new);
       if (res === true) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + rank(u.localId) + ')' + (over ? '; ' + OVER : ''); applied++; }
       else if (NOTABLE.test(String(res))) { r[1] = 'внесено'; r[13] = 'внесено сразу (' + rank(u.localId) + '); ' + OVER; applied++; }
@@ -140,6 +142,10 @@ function addEdit(d, u) {
    В листе «Правки» это одна правка (одна отправка формы): строки с «Запись» = NEW, «Было» пусто; после внесения NEW заменяется на ID новой строки.
    Грош — как за правку (одна правка = одна запись). У записи обязательны лист, имя, фамилия и место (сайт проверяет то же по колонкам листа). */
 const NEW = 'новая запись';
+/* «Проверено, правок нет» (решение автора 04.12.2026): кто угодно с подтверждённой почтой — как правка (держатели — сразу, остальные — на разбор);
+   строка листа «Правки» с «Поле» = CHECK, «Было» и «Стало» пусто, комментарий — где проверял. Принята — запись сверена (✓).
+   Грош — как за правку, только первая отметка: запись уже сверена (ручной индекс или принятая правка/отметка) — без гроша, минусов отметка не даёт. */
+const CHECK = '✓ проверено';
 function addNew(d, u, ch, comment, trusted, doc) {
   ch = ch.filter((c) => s(c.col, 100) && s(c.new, 1000).trim());
   if (!ch.length || (!trusted && comment.length < 5) || !s(d.sheet, 100) || !/\/d\/[\w-]{20,}/.test(s(d.sheetId, 200))) return { ok: false, err: 'data' };
@@ -332,7 +338,7 @@ function okRecs() {
     if (!id || /^ИСТ-/.test(id)) return;
     const by = String(r[14] || ''), auto = /внесено сразу/.test(String(r[13] || '')) || !by || by === String(r[11]);
     m[id] = [r[0] instanceof Date ? Utilities.formatDate(r[0], SITE_TZ, 'yyyy-MM-dd') : String(r[0]).slice(0, 10),
-      String(r[10] || N[String(r[11])] || '').slice(0, 60), auto ? '' : (N[by] || '')];
+      String(r[10] || N[String(r[11])] || '').slice(0, 60), auto ? '' : (N[by] || ''), String(r[6]) === CHECK ? 1 : 0];
   });
   const res = { ok: true, recs: m, vals }, js = JSON.stringify(res);
   if (js.length < 95000) try { c.put('okrecs', js, 300); } catch (e) {}
@@ -711,6 +717,7 @@ function editGroups() {
     g.uid = String(g.r[11]);
     g.revs = {}; g.rows.forEach((r) => { if (String(r[14] || '')) g.revs[String(r[14])] = 1; });
     g.chk = g.rows.some((r) => String(r[15] || '').trim());
+    g.isCheck = g.rows.every((r) => String(r[6]) === CHECK);
   });
   return (EG = list);
 }
@@ -771,6 +778,7 @@ function review(d, u) {
       } else
       for (const i of open_) {
         const r = v[i]; if (!String(r[6]).trim()) continue;
+        if (String(r[6]) === CHECK) { notes[i] = 'проверено, правок нет; принято: ' + nm + ', ' + day + (why ? '; ' + why : ''); continue; }
         const k = rowKey(r), val = k in vals ? s(vals[k], 1000) : !d.group && d.value != null ? s(d.value, 1000) : String(r[8]);
         const res = applyEdit(r[5], r[4], r[3], r[6], r[7], val), over = (res !== true && NOTABLE.test(String(res))) || (res === true && /[#&]over=1/.test(String(r[2])));
         if (res !== true && !over) return { ok: false, err: 'apply', msg: String(r[6]) + ': ' + res };   // уже внесённые поля при повторе совпадут («уже стоит»)
@@ -1375,6 +1383,11 @@ function checkedInfo() {
     if (g.st !== 'внесено') return;
     const r = g.r, rec = [r[5], r[4], r[3]].join('|'), a = g.uid, acc = g.rows.filter((x) => String(x[1]).trim() === 'внесено');
     const t = r[0] instanceof Date ? r[0].getTime() : 0;
+    if (g.isCheck) {   /* отметка «проверено»: запись уже сверена — без гроша; минусов не даёт; автор отметки и одобривший — «правившие» запись */
+      if (g.chk || recBy[rec]) free[g.key] = 1;
+      const m = (recBy[rec] = recBy[rec] || {}); m[a] = 1; Object.keys(g.revs || {}).forEach((x) => { m[x] = 1; });
+      return;
+    }
     if (t >= NEW_RULE) {
       if (g.chk || recBy[rec]) {
         /* ручной индекс («Проверено = да») без принятых правок: «предыдущий автор» — составитель индекса */

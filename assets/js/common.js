@@ -524,9 +524,9 @@ function okMark(row) {
   const tips = [];
   if (isChecked(row)) tips.push(t('checked'));
   const x = OKREC && OKREC[row.ID];
-  if (x && !Object.values(row).some((v) => String(v || '').includes('?'))) {
+  if (x && (x[3] || !Object.values(row).some((v) => String(v || '').includes('?')))) {   /* x[3] — отметка «проверено, правок нет» (04.12.2026) */
     const d = new Date(x[0] + 'T12:00:00Z').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG === 'be' ? 'be-BY' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
-    tips.push(L('Правка внесена', 'Праўка ўнесена', 'Correction accepted') + ` ${d}` + (x[1] ? ` · ${L('предложил(а)', 'прапанаваў(ла)', 'by')} ${x[1]}` : '')
+    tips.push((x[3] ? L('Проверено по скану, правок нет', 'Праверана па скане, правак няма', 'Checked against the scan, no corrections') : L('Правка внесена', 'Праўка ўнесена', 'Correction accepted')) + ` ${d}` + (x[1] ? ` · ${x[3] ? L('проверил(а)', 'праверыў(ла)', 'by') : L('предложил(а)', 'прапанаваў(ла)', 'by')} ${x[1]}` : '')
       + (x[2] ? ` · ${L('одобрил(а)', 'ухваліў(ла)', 'approved by')} ${x[2]}` : ` · ${L('внесена сразу', 'унесена адразу', 'applied directly')}`));
   }
   if (!tips.length) return '';

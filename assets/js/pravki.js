@@ -43,6 +43,11 @@ const S = {
   add: L3('Добавить', 'Дадаць', 'Add'), addSend: L3('Отправить на рассмотрение', 'Адправіць на разгляд', 'Submit for review'),
   sending: L3('отправляется…', 'адпраўляецца…', 'sending…'), sent: L3('отправлена', 'адпраўлена', 'sent'), retry: L3('повторить', 'паўтарыць', 'retry'),
   lastOnPage: L3('Это последняя запись на этой странице таблицы.', 'Гэта апошні запіс на гэтай старонцы табліцы.', 'This is the last record on this page of the table.'),
+  okBtn: L3('✓ Проверено по скану — правок нет', '✓ Праверана па скане — правак няма', '✓ Checked against the scan — no corrections'),
+  okTip: L3('Запись сверена со сканом и верна. В поле «На чём основана правка» можно написать, где проверяли (лист, кадр).', 'Запіс звераны са сканам і правільны. У полі «На чым грунтуецца праўка» можна напісаць, дзе правяралі (аркуш, кадр).', 'The record matches the scan. You may note where you checked (folio, frame) in the reason field.'),
+  okChg: L3('Вы изменили поля — тогда это правка: нажмите «Отправить».', 'Вы змянілі палі — тады гэта праўка: націсніце «Адправіць».', 'You have changed fields, so this is a correction: press Submit.'),
+  okSent: L3('Отметка отправлена на рассмотрение.', 'Адзнака адпраўлена на разгляд.', 'The check has been sent for review.'),
+  okDone: L3('Готово! Запись отмечена как проверенная.', 'Гатова! Запіс адзначаны як правераны.', 'Done! The record is marked as checked.'),
   err: L3('Не получилось отправить. Попробуйте ещё раз.', 'Не атрымалася адправіць. Паспрабуйце яшчэ раз.', 'Could not submit. Please try again.'),
 };
 const HIDE = /^(ID|ID документа|Проверено|Место \(id\)|Приход из \(id\)|Приход в \(id\)|Год|Ревизия|Примечание|Искомые фамилии)$/;   /* + рабочие колонки автора не показываются */   /* служебные колонки не правятся */
@@ -152,7 +157,8 @@ function openDialog(i) {
       <label class="fix-why">${esc(S.why)}${role ? ` <small>(${esc(S.opt)})</small>` : ''}<textarea name="why" rows="2" maxlength="2000" placeholder="${esc(S.whyPh)}">${esc(lastWhy)}</textarea></label>
       <label class="chk"><input type="checkbox" name="anon"${lastAnon ? ' checked' : ''}> ${esc(S.anon)}${u.displayName ? ` <small>(${esc(u.displayName)})</small>` : ''}</label>
       <p class="al-msg" role="status"></p>
-      <div class="mem-btns"><button type="submit" class="al-main">${esc(role ? (next === null ? S.apply : S.applyNext) : (next === null ? S.send : S.sendNext))}</button><span class="fix-key">Ctrl+Enter</span></div>
+      <div class="mem-btns"><button type="submit" class="al-main">${esc(role ? (next === null ? S.apply : S.applyNext) : (next === null ? S.send : S.sendNext))}</button><span class="fix-key">Ctrl+Enter</span>
+        ${/^ИСТ-/.test(row.ID) ? '' : `<button type="button" class="linkbtn fix-ok" data-ok title="${esc(S.okTip)}">${esc(S.okBtn)}</button>`}</div>
     </form>` : `<p class="al-msg">${esc(S.verify)}</p>`}`;
   body.querySelector('.al-x').addEventListener('click', () => d.close());
   body.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => { if (b.dataset.go !== '') openDialog(+b.dataset.go); }));
@@ -164,23 +170,26 @@ function openDialog(i) {
   f.querySelectorAll('[data-col]').forEach((x) => x.addEventListener('input', () => x.classList.toggle('chg', x.value.trim() !== String(row[x.dataset.col] || '').trim())));
   f.addEventListener('keydown', (e) => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); f.requestSubmit(); } });
   const first = f.querySelector('[data-col]'); if (first) first.focus({ preventScroll: true });
-  f.addEventListener('submit', (ev) => {
-    ev.preventDefault();
+  const go = (check) => {
     const changes = [...f.querySelectorAll('[data-col]')].map((x) => ({ col: x.dataset.col, old: String(row[x.dataset.col] || ''), new: x.value.trim() }))
       .filter((c) => c.new !== c.old.trim()).slice(0, 30);
     const why = f.why.value.trim();
-    if (!changes.length && why.length < 10) { msg.textContent = S.none; return; }
-    if (!role && why.length < 5) { msg.textContent = S.whyShort; f.why.focus(); return; }
+    if (check && changes.length) { msg.textContent = S.okChg; return; }   /* отметка — только без изменений полей */
+    if (!check && !changes.length && why.length < 10) { msg.textContent = S.none; return; }
+    if (!check && !role && why.length < 5) { msg.textContent = S.whyShort; f.why.focus(); return; }
     lastWhy = why; lastAnon = f.anon.checked;
     send({ target: targetId(), doc: window.JankaDoc || '', over: rec.over ? 1 : 0, page: location.href.slice(0, 300), title: title.slice(0, 150), recId: String(row.ID), sheet: rec.sheet || '', sheetId: rec.sheetId ? `https://docs.google.com/spreadsheets/d/${rec.sheetId}/edit` : '',
-      changes, comment: why, anon: f.anon.checked, name: u.displayName || '', lang: LANG, src: /^ИСТ-/.test(row.ID) ? '' : srcText(srcOf(row)).slice(0, 300) }, String(row.ID), log,
+      changes: check ? [] : changes, check: check ? 1 : 0, comment: why, anon: f.anon.checked, name: u.displayName || '', lang: LANG, src: /^ИСТ-/.test(row.ID) ? '' : srcText(srcOf(row)).slice(0, 300) }, String(row.ID), log,
       () => changes.forEach((c) => { row[c.col] = c.new; }),
       next === null ? (a) => { const p = body.querySelector('.fix-end'); if (!p) return;
-        if (!a) p.textContent = S.err; else if (a.applied && !a.queued) p.textContent = S.done; else if (a.applied) p.textContent = S.partly(a.applied, a.queued); else p.textContent = role ? S.doneQ : S.thanks; } : null);
+        if (!a) p.textContent = S.err; else if (check) p.textContent = a.applied ? S.okDone : S.okSent;
+        else if (a.applied && !a.queued) p.textContent = S.done; else if (a.applied) p.textContent = S.partly(a.applied, a.queued); else p.textContent = role ? S.doneQ : S.thanks; } : null);
     sentN = sentN || 1;
     if (next !== null) openDialog(next);
     else f.outerHTML = `<p class="al-msg ok fix-end">${esc(S.sendingT)}</p><p class="mem-none">${esc(S.lastOnPage)}</p>`;   /* итог — по ответу сервера: «внесена» или «на рассмотрении» */
-  });
+  };
+  f.addEventListener('submit', (ev) => { ev.preventDefault(); go(false); });
+  const okB = f.querySelector('[data-ok]'); if (okB) okB.addEventListener('click', () => go(true));
 }
 
 /* ---------- новая запись / новый источник в имеющейся таблице (решение автора 02.12.2026) ----------

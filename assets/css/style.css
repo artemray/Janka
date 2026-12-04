@@ -425,6 +425,7 @@ th { font-size: 11px; }
 .mem-rules { margin: 0 0 10px; font-size: 12.5px; color: var(--muted); }
 .mem-btns { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
 .mem-btns .al-main { width: auto; padding: 0 22px; }
+.mem-btns .fix-ok { margin-left: auto; color: var(--accent, inherit); }   /* «✓ Проверено по скану — правок нет» (04.12.2026) */
 .mem-btns .btn-line { margin: 0; padding: 0 20px; background: none; font: inherit; cursor: pointer; }
 .mem-acc { margin-top: 16px; }
 .mem-acc h2 { font-size: 20px; margin-bottom: 10px; }

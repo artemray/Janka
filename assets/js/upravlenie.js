@@ -346,7 +346,7 @@ function draw(d) {
     <div class="tablebox"><table class="adm-t"><thead><tr><th>Дата</th><th>Статус</th><th>Запись</th><th>Поле: было → стало</th><th>Обоснование</th><th>Кто</th></tr></thead>
     <tbody class="ed-body">${d.recent.map((e) => `<tr><td class="nowrap">${esc(fmtD(e.date))}</td><td>${esc(e.status)}</td>
       <td class="nowrap"><a href="${esc(recUrl(e))}" target="_blank" rel="noopener">${esc(e.recId)}</a> · <a href="${esc(recUrl(e))}" target="_blank" rel="noopener">${esc(e.sheet || 'запись')}</a></td>
-      <td>${(e.fields || (e.col ? [e] : [])).map((f) => `<b>${esc(f.col)}</b>: <s>${esc(f.old || '—')}</s> → ${esc(f.now || '—')}`).join('<br>') || '—'}</td><td>${esc(e.why)}${e.note ? `<br><small>${esc(e.note)}</small>` : ''}</td><td>${esc(e.who || '—')}</td></tr>`).join('') || '<tr><td colspan="6" class="empty">Правок пока нет.</td></tr>'}</tbody></table></div>
+      <td>${(e.fields || (e.col ? [e] : [])).map((f) => (f.col === '✓ проверено' ? '<b>✓ проверено, правок нет</b>' : `<b>${esc(f.col)}</b>: <s>${esc(f.old || '—')}</s> → ${esc(f.now || '—')}`)).join('<br>') || '—'}</td><td>${esc(e.why)}${e.note ? `<br><small>${esc(e.note)}</small>` : ''}</td><td>${esc(e.who || '—')}</td></tr>`).join('') || '<tr><td colspan="6" class="empty">Правок пока нет.</td></tr>'}</tbody></table></div>
     <div class="pager" id="ed-pg"></div>
   `;
       edView();
