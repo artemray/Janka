@@ -5,7 +5,7 @@
 без почт и чужих данных. В конце проба снова становится копией живой базы (proba-obnovit.sh vse)."""
 import json, os, random, re, subprocess, sys, time, urllib.request
 
-NODE = 'http://127.0.0.1:8200/'
+NODE = os.environ.get('JANKA_NODE', 'http://127.0.0.1:8200/')   # 04.12.2026: живой сервер в работе — проба идёт через временный сервер записи в режиме пробы
 TEST = os.environ.get('JANKA_TEST_DB')   # проверка самого сценария на машине разработчика
 KEY = os.environ['JANKA_PROBA_KEY'] if TEST else open('/etc/janka/proba.key').read().strip()
 PROBA = TEST or open('/etc/janka/db.env').read().split('=', 1)[1].strip().rsplit('/', 1)[0] + '/janka_proba'

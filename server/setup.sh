@@ -221,7 +221,14 @@ if [ -f "$(dirname "$0")/POVTOR" ]; then echo "== повтор запросов:
 echo "== почта"; sudo -u ubuntu python3 /opt/janka/zapis/pochta.py proverka
 if [ -f "$(dirname "$0")/POCHTA_TEST" ]; then sudo -u ubuntu python3 /opt/janka/zapis/pochta.py test; sleep 2; psql "$LIVE" -XAtc "select 'пробное письмо: ' || coalesce('отправлено, Brevo ' || id_servisa, 'не ушло: ' || oshibka) from pochta_ochered where tema like 'Проверка почты сервера%' order by id desc limit 1" | sed -E 's/[^ "@<]+@[^ "@>]+\.[A-Za-z]{2,}/•@•/g'; fi
 if [ -f "$(dirname "$0")/FS_IMPORT" ]; then echo "== письма и воспоминания: Firestore → база"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/zapis/fs_import.py $(cat "$(dirname "$0")/FS_IMPORT") 2>&1 | tail -5; fi
-if [ -f "$(dirname "$0")/PROBA_Z" ]; then echo "== проба всех действий записи (база-копия janka_proba)"; sudo -u ubuntu timeout 1200 /opt/janka/venv/bin/python /opt/janka/zapis/proba_zapisi.py 2>&1 | sed -E 's#[a-z]+://[^ ]*@[^ ]*#‹адрес базы›#g; s/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -80 || true; fi
+if [ -f "$(dirname "$0")/PROBA_Z" ] && [ "$REZHIM" = rabota ]; then echo "== проба всех действий записи (временный сервер записи в режиме пробы, база-копия janka_proba)"
+  PDB="${LIVE%/janka}/janka_proba"; sudo -u postgres psql -tAc "select 1 from pg_database where datname='janka_proba'" | grep -q 1 || sudo -u ubuntu /opt/janka/zapis/proba-obnovit.sh vse >/dev/null 2>&1
+  psql "$PDB" -q -v ON_ERROR_STOP=1 -f /opt/janka/zapis/schema.sql >/dev/null 2>&1 || true
+  sudo -u ubuntu env TZ=Europe/Amsterdam JANKA_SHEET_TZ=Europe/Belgrade JANKA_FS=baza JANKA_REZHIM=proba PORT=8209 DATABASE_URL="$PDB" nohup /usr/bin/node /opt/janka/zapis/server.js >/tmp/zapis-proba.log 2>&1 &
+  PRP=$!; sleep 4
+  sudo -u ubuntu env JANKA_NODE=http://127.0.0.1:8209/ timeout 1200 /opt/janka/venv/bin/python /opt/janka/zapis/proba_zapisi.py 2>&1 | sed -E 's#[a-z]+://[^ ]*@[^ ]*#‹адрес базы›#g; s/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -90 || true
+  sudo kill $PRP 2>/dev/null; sleep 1; curl -s -m 2 http://127.0.0.1:8209/ >/dev/null && echo "!! временный сервер пробы ещё жив" || echo "-- временный сервер пробы остановлен"; curl -s -m 3 http://127.0.0.1:8200/ | head -c 80; echo
+elif [ -f "$(dirname "$0")/PROBA_Z" ]; then echo "== проба всех действий записи (база-копия janka_proba)"; sudo -u ubuntu timeout 1200 /opt/janka/venv/bin/python /opt/janka/zapis/proba_zapisi.py 2>&1 | sed -E 's#[a-z]+://[^ ]*@[^ ]*#‹адрес базы›#g; s/[^ "@]+@[^ "@]+\.[A-Za-z]{2,}/•@•/g' | tail -80 || true; fi
 if [ -f "$(dirname "$0")/GROSHI" ]; then echo "== пересчёт грошей (списки избирателей): $(cat "$(dirname "$0")/GROSHI")"
   if [ "$(cat "$(dirname "$0")/GROSHI")" = zhivaja ]; then sudo systemctl stop janka-zapis; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/zapis/groshi_pravka.py zhivaja "$(dirname "$0")/GROSHI_PLAN.json" 2>&1 | tail -60; sudo systemctl start janka-zapis
   else sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/zapis/groshi_pravka.py proba 2>&1 | tail -80; fi; fi
