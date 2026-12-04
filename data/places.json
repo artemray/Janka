@@ -3002,5 +3002,31 @@
    "hh": 0,
    "places": 4
   }
+ },
+ {
+  "id": "karsakavicy",
+  "name": {
+   "ru": "Корсаковичи",
+   "be": "Карсакавічы",
+   "en": "Karsakavičy"
+  },
+  "church": {
+   "ru": "Корсаковичская церковь, униатская",
+   "be": "Карсакавіцкая царква, уніяцкая",
+   "en": "Church of Karsakavičy, Uniate"
+  },
+  "rite": "east",
+  "lat": 54.45891,
+  "lng": 28.28721,
+  "coverage": 1,
+  "years": "1755–1834",
+  "stats": {
+   "b": 2586,
+   "m": 498,
+   "d": 418
+  },
+  "icon": "img/karsakavicy-icon.webp",
+  "page": true,
+  "alt": "Корсаковичи Карсакавічы Karsakavičy Korsakowicze Korsakowicz Борисовский"
  }
 ]

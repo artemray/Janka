@@ -1,0 +1,190 @@
+{
+ "id": "karsakavicy",
+ "name": {
+  "ru": "Корсаковичи",
+  "be": "Карсакавічы",
+  "en": "Karsakavičy"
+ },
+ "church": {
+  "ru": "Корсаковичская церковь · Борисовский уезд",
+  "be": "Карсакавіцкая царква · Барысаўскі павет",
+  "en": "Church of Karsakavičy · Barysaŭ district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Униатская, затем православная церковь Преображения Господня в селе Корсаковичи Борисовского уезда. В индексе — метрические книги 1755–1834 годов (НИАБ, ф. 136, оп. 13, д. 800, 888, 909, 910 и годовые дела): крещения 2586, браки 498, погребения 418 (1791–1821). Книги велись по-польски, записи переданы в написании книги. Индекс составлен с помощью ИИ и может содержать ошибки — нужны правки.",
+  "be": "Уніяцкая, потым праваслаўная царква Праабражэння Гасподняга ў сяле Карсакавічы Барысаўскага павета. У індэксе — метрычныя кнігі 1755–1834 гадоў (НГАБ, ф. 136, воп. 13, спр. 800, 888, 909, 910 і гадавыя справы): хрышчэнні 2586, шлюбы 498, пахаванні 418 (1791–1821). Кнігі вяліся па-польску, запісы перададзены ў напісанні кнігі. Індэкс складзены з дапамогай ШІ і можа мець памылкі — патрэбныя праўкі.",
+  "en": "A Uniate, later Orthodox Church of the Transfiguration in the village of Karsakavičy, Barysaŭ district. The index covers the registers of 1755–1834 (NIAB, f. 136, inv. 13, files 800, 888, 909, 910 and yearly files): 2,586 baptisms, 498 marriages, 418 burials (1791–1821). The books were kept in Polish; entries keep the spelling of the book. The index was made with AI and may contain errors — corrections are welcome."
+ },
+ "records": {
+  "kreshchenija": "data/parishes/karsakavicy/kreshchenija.csv",
+  "braki": "data/parishes/karsakavicy/braki.csv",
+  "pogrebenija": "data/parishes/karsakavicy/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/karsakavicy-1755-1834-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/karsakavicy-1755-1834.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/karsakavicy/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/karsakavicy/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/karsakavicy/pogrebenija.csv"
+  }
+ ],
+ "finds": [],
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 800",
+   "years": "1755–1784",
+   "records": "крещения 536",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 888",
+   "years": "1785–1813",
+   "records": "крещения 1427",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 959",
+   "years": "1814–1816",
+   "records": "крещения 120",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 999",
+   "years": "1817–1821",
+   "records": "крещения 204",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1020",
+   "years": "1822",
+   "records": "крещения 14",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1040",
+   "years": "1823",
+   "records": "крещения 25",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1048",
+   "years": "1825",
+   "records": "крещения 15",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1051",
+   "years": "1826",
+   "records": "крещения 24",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1056",
+   "years": "1827",
+   "records": "крещения 35",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1060",
+   "years": "1828",
+   "records": "крещения 48",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (шифр не установлен)",
+   "years": "1829–1834",
+   "records": "крещения 138",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 800",
+   "years": "1755–1786",
+   "records": "браки 142",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 909",
+   "years": "1791–1821",
+   "records": "браки 236",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1021",
+   "years": "1822",
+   "records": "браки 8",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1042",
+   "years": "1823",
+   "records": "браки 9",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1049",
+   "years": "1825",
+   "records": "браки 7",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1052",
+   "years": "1826",
+   "records": "браки 17",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 1057",
+   "years": "1827",
+   "records": "браки 17",
+   "link": ""
+  },
+  {
+   "code": "НИАБ (шифр не установлен)",
+   "years": "1829–1833",
+   "records": "браки 62",
+   "link": ""
+  },
+  {
+   "code": "НИАБ, ф. 136, оп. 13, д. 910",
+   "years": "1791–1821",
+   "records": "погребения 418",
+   "link": ""
+  }
+ ],
+ "alt": "Корсаковичи Карсакавічы Karsakavičy Korsakowicze Korsakowicz Борисовский",
+ "senders": [
+  {
+   "name": "Lizaveta B",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1755–1834",
+    "be": "метрычныя кнігі 1755–1834",
+    "en": "metric books, 1755–1834"
+   },
+   "uid": "FriveymIKqWXNm13HQI1sM8ADh82"
+  }
+ ],
+ "chartNote": {
+  "ru": "индекс ИИ — возможны ошибки; погребения только 1791–1821",
+  "be": "індэкс ШІ — магчымыя памылкі; пахаванні толькі 1791–1821",
+  "en": "AI index — errors possible; burials only 1791–1821"
+ },
+ "panorama": "img/karsakavicy-panorama.webp"
+}
