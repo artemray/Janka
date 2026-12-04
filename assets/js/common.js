@@ -416,8 +416,12 @@ function srcLinks(link) {
   const name = (u) => /familysearch/i.test(u) ? 'FamilySearch' : /archyvai\.lt/i.test(u) ? 'EAIS' : (u.match(/^https?:\/\/(?:www\.)?([^/]+)/) || [, u])[1];
   return us.map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener" style="color:var(--teal)">${esc(name(u))}</a>`).join(' · ');
 }
-/* «Лист» со ссылкой на скан (Поляны: «арк. 444; https://familysearch…»): ссылка — коротким «скан ↗» */
+/* «Лист» со ссылкой на скан (Поляны: «арк. 444; https://familysearch…»): кликабельным становится сам лист — «арк. 444 ↗»
+   (решение автора 04.12.2026); ссылка без листа или несколько ссылок — коротким «скан ↗» */
 function leafHtml(s) {
+  const urls = String(s || '').match(/https?:\/\/\S+?(?=;\s|\s|;?$)/g) || [];
+  const txt = String(s || '').replace(/https?:\/\/\S+?(?=;\s|\s|;?$)/g, '').replace(/[;\s]+$|^[;\s]+/g, '').replace(/;\s*;/g, ';');
+  if (urls.length === 1 && txt) return `<a href="${esc(urls[0]).replace(/&amp;/g, '&').replace(/"/g, '%22')}" target="_blank" rel="noopener" style="color:var(--teal)">${esc(txt)} ↗</a>`;
   return esc(s || '').replace(/https?:\/\/\S+?(?=;\s|\s|;?$)/g, (u) => `<a href="${u.replace(/&amp;/g, '&').replace(/"/g, '%22')}" target="_blank" rel="noopener" style="color:var(--teal)">${LANG === 'en' ? 'scan' : LANG === 'be' ? 'скан' : 'скан'} ↗</a>`);
 }
 /* без аккаунта (решение автора 29.11): нельзя скачивать таблицы, листать записи дальше первой страницы,
