@@ -99,7 +99,7 @@ def vnesti(a):
         dedich = []
     elif a.vid in ('rs', 'inv', 'perepis'):
         if not a.cfg: sys.exit('нужен --cfg tools/rs/<key>.json (места «как в документе» → места сайта)')
-        o = run([PY, T('rs_import.py'), a.file, a.cfg, '--vid', a.vid] + common + (['--list', a.list] if a.list else []) + (['--ai'] if a.ai else []) + (['--mesta-ok'] if a.mesta_ok else []))
+        o = run([PY, T('rs_import.py'), a.file, a.cfg, '--vid', a.vid] + common + (['--list', a.list] if a.list else []) + (['--ai'] if a.ai else []) + (['--mesta-ok'] if a.mesta_ok else []) + [y for x in a.also for y in ('--also', x)])
         m = re.search(r'^(\S+): (\d+) строк.*уникальных строк файла (\d+)', o, re.M)
         key, n, u = m.group(1), int(m.group(2)), int(m.group(3))
         dedich = (re.search(r'^дедичество: (.*)$', o, re.M).group(1) or '').split(', ')

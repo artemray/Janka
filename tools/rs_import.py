@@ -22,6 +22,7 @@ ap.add_argument('--sex', default='m'); ap.add_argument('--sheet', default=''); a
 ap.add_argument('--vid', default='rs', choices=['rs', 'inv', 'perepis'])
 ap.add_argument('--merge', action='store_true', help='добавить год к уже внесённым годам документа (общий zhiteli.csv, 04.12.2026)')
 ap.add_argument('--mesta-ok', action='store_true', help='места проверены (замечания tools/mesta_proverka.py приняты)')
+ap.add_argument('--also', action='append', default=[])   # ещё отправители «Имя|uid|f» — в senders документа (04.12.2026: Возный показывал одного)
 ap.add_argument('--ai', action='store_true')   # ИИ-индексация — без «Проверено»; ручная — «да» (правило автора 30.11.2026)
 a = ap.parse_args()
 C = json.load(open(a.cfg, encoding='utf-8'))
@@ -182,7 +183,7 @@ for pid, p in places_used.items():
     if VLABEL: rev['label'] = VLABEL
     doc = {'key': DK, 'type': 'revision', 'sheet': a.sheet, 'title': T['title'], 'sheetByYear': True, 'subtitle': T['subtitle'], 'description': T['description'],
            'csv': {'zhiteli': f'data/docs/{KEY}/zhiteli.csv', 'itogi': f'data/docs/{KEY}/itogi.csv', 'familii': f'data/docs/{KEY}/familii.csv'}, 'finds': [], 'sources': srcs,
-           'senders': [dict({'name': a.sender, 'sex': a.sex, 'what': T['what']}, **({'uid': a.uid} if a.uid else {}))],
+           'senders': [dict({'name': a.sender, 'sex': a.sex, 'what': T['what']}, **({'uid': a.uid} if a.uid else {}))] + [dict({'name': x.split('|')[0], 'sex': (x.split('|') + ['', ''])[2] or 'm', 'what': T['what']}, **({'uid': x.split('|')[1]} if len(x.split('|')) > 1 and x.split('|')[1] else {})) for x in a.also],
            'downloads': [{'label': 'Для ИИ (TXT)', 'href': f'downloads/{KEY}-dlya-ii.txt', 'primary': True}, {'label': 'Excel', 'href': 'xlsx'}, {'label': 'CSV', 'href': f'data/docs/{KEY}/zhiteli.csv'}],
            **({'kindWord': KWORD, 'tab': TAB, 'tabShort': TABS} if KWORD else {}), 'year': str(YEAR), 'filter': {'col': 'Населённый пункт', 'vals': [p['ru']], 'main': [p['ru']], 'year': str(YEAR)},
            'findKeys': None, 'siblings': sibs, 'srcYear': str(YEAR), 'leavesWord': {'ru': 'с.', 'be': 'с.', 'en': 'pp.'}, 'catCol': 'Категория', 'placeInfo': None}
