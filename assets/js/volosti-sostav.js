@@ -86,6 +86,7 @@ const keyOf = (v) => (/·\s*((?:v:[a-z0-9-]+)|(?:o:\d+))\s*$/.exec(v || '') || [
     /* новая деревня — в свои волости; великий князь — в любую (решение автора 05.12.2026) */
     const WN = GKr ? Object.keys(U.w).sort((a, b) => pick(U.w[a]).localeCompare(pick(U.w[b]))) : W;
     const wLabel = (w) => `${pick(U.w[w])}${U.w[w].uezd && U.u && U.u[U.w[w].uezd] ? ', ' + pick(U.u[U.w[w].uezd]) : ''}`;
+    const one = WN.length === 1;   /* одна волость — без поля «Волость» (и в отправке формы тоже: 05.12.2026 «one is not defined» — форма молча не отправлялась) */
     const wOf = (v) => (/·\s*([a-z0-9-]+)\s*$/.exec(v || '') || [])[1] || '';
     const V = await loadJSON('data/villages.json').catch(() => []);
     const NM = {}, REC = new Set(); V.forEach((v) => { NM['v:' + v.id] = pick(v.name); if ((v.revisions || []).length) REC.add('v:' + v.id); });
@@ -106,7 +107,6 @@ const keyOf = (v) => (/·\s*((?:v:[a-z0-9-]+)|(?:o:\d+))\s*$/.exec(v || '') || [
         <p class="mem-none vol-msg" role="status"></p></details>`;
     };
     const draw = () => {
-      const one = WN.length === 1;
       const nf = `<details class="vol-new vol-card" data-nf><summary>${esc(S.nf)}</summary><form class="vol-nf" data-new>
           <p class="mem-none">${esc(S.nfLead)}</p>
           ${one ? `<input type="hidden" name="w" value="${esc(WN[0])}">` : `<label>${esc(S.nfW)}<input name="w" list="vol-dw" placeholder="${esc(S.nfWPh)}" autocomplete="off" required><datalist id="vol-dw">${WN.map((w) => `<option value="${esc(wLabel(w))} · ${esc(w)}">`).join('')}</datalist></label>`}

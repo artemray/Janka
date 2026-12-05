@@ -1163,6 +1163,7 @@ function volostNew(d, u) {
   if (s(d.be, 120).trim().length < 2) return { ok: false, err: 'be' };   /* 05.12.2026: название по-белорусски и точка обязательны (решение автора) */
   { const la = +d.lat, lo = +d.lng; if (!(la > 45 && la < 60 && lo > 18 && lo < 40)) return { ok: false, err: 'coords' }; }
   if (why.length < 15) return { ok: false, err: 'why' };
+  if (!(w in siteMaps().wu)) return { ok: false, err: 'data' };   /* только существующая волость (05.12.2026: князю разрешено в любую) */
   if (!canVolost(u.localId, w)) return { ok: false, err: 'forbidden' };
   { const same = samePlaceNear([ru, s(d.be, 120)], +d.lat, +d.lng); if (same) return { ok: false, err: 'dup', target: same }; }   /* та же деревня в той же точке */
   const c = CacheService.getScriptCache(), k = 'np_' + u.localId, n = +(c.get(k) || 0);
