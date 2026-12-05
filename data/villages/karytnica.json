@@ -305,7 +305,19 @@
    "srcYear": "1795",
    "leavesWord": null,
    "catCol": null,
-   "placeInfo": null
+   "placeInfo": null,
+   "senders": [
+    {
+     "name": "Александр Клещенок",
+     "uid": "yWlonB01qecxOrirpdgEIAT20fz1",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки",
+      "be": "рэвізскія казкі",
+      "en": "revision lists"
+     }
+    }
+   ]
   },
   {
    "key": "pgs-rev-1800",
@@ -559,7 +571,19 @@
    "srcYear": "1800",
    "leavesWord": null,
    "catCol": null,
-   "placeInfo": null
+   "placeInfo": null,
+   "senders": [
+    {
+     "name": "Александр Клещенок",
+     "uid": "yWlonB01qecxOrirpdgEIAT20fz1",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки",
+      "be": "рэвізскія казкі",
+      "en": "revision lists"
+     }
+    }
+   ]
   },
   {
    "key": "pgs-rev-1811",
@@ -823,7 +847,19 @@
    "srcYear": "1811",
    "leavesWord": null,
    "catCol": null,
-   "placeInfo": null
+   "placeInfo": null,
+   "senders": [
+    {
+     "name": "Александр Клещенок",
+     "uid": "yWlonB01qecxOrirpdgEIAT20fz1",
+     "sex": "m",
+     "what": {
+      "ru": "ревизские сказки",
+      "be": "рэвізскія казкі",
+      "en": "revision lists"
+     }
+    }
+   ]
   }
  ]
 }

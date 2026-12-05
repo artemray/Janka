@@ -260,3 +260,5 @@ for f in _g.glob('data/villages/*.json'):
         elif d['key'].startswith('pgs-rev') and d.get('finds'): d['finds'] = [x for x in d['finds'] if 'д. 75' not in x.get('source', '')]; ch = True
     if ch: W(f, w)
 print('находки разведены')
+
+# 6. (после выкладки) подпись «Индекс прислал» у всех документов — Александр; Сорога и Юрково в «Возном» — датой прежней загрузки (29.11), это перенос, не новые

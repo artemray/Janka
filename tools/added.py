@@ -138,6 +138,20 @@ for it in items:
     if o and o.get('n') and n - o['n'] >= 200: date = now   # обновление документа — весть, если прибавилось 200+ записей (решение автора 03.12.2026)
     out.append(dict(it, date=date, n=n))
 out.sort(key=lambda x: x['date'], reverse=True)
+# у каждого документа должен быть указан, кто прислал (решение автора 05.12.2026: иначе «Возный» пишет «привезено» без имени
+# Без подписи — не страшно (вести без имени); выдумывать отправителя нельзя. Новая весть без подписи — просто сообщение в выводе.
+def _podpis(x):
+    m = re.search(r'derevnja\.html\?v=([^&#]+)', x.get('href', '')); tk = x['key'][2:] if x['key'].startswith('d:') else ''
+    try:
+        if m:
+            w = json.load(open(R + f'data/villages/{m.group(1)}.json', encoding='utf-8'))
+            return any(d.get('senders') and (not tk or (d.get('title') or {}).get('ru', '').startswith(tk)) for d in w.get('docs', []))
+        m = re.search(r'prihod\.html\?p=([^&#]+)', x.get('href', ''))
+        if m: return bool(json.load(open(R + f'data/parishes/{m.group(1)}.json', encoding='utf-8')).get('senders'))
+    except Exception: return True
+    return True
+_bez = [x['title']['ru'] for x in out if x['date'] == now and not _podpis(x)]
+if _bez: print('(для сведения) новые документы без подписи «Индекс прислал» — в «Возном» будут без имени:', '; '.join(_bez))
 json.dump(out, open(R + 'data/added.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(out)); [print(x['date'][:16], x['title']['ru'], '|', x['code']['ru']) for x in out[:6]]
 
