@@ -26694,6 +26694,46 @@
     "households": 105,
     "m": 420,
     "f": 380
+   },
+   {
+    "key": "azr-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 425,
+    "households": 105,
+    "m": 425,
+    "f": 0
+   },
+   {
+    "key": "azr-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 689,
+    "households": 94,
+    "m": 373,
+    "f": 316
+   },
+   {
+    "key": "azr-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 833,
+    "households": 108,
+    "m": 423,
+    "f": 410
+   },
+   {
+    "key": "azr-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 799,
+    "households": 100,
+    "m": 420,
+    "f": 379
    }
   ],
   "page": true,
