@@ -13,8 +13,9 @@ async function achLoad() {
 const achCell = (uid) => {
   if (!ACH) return '<small>…</small>';
   const a = (ACH[uid] || []).filter((i) => ACHL[i]); if (!a.length) return '<small>—</small>';
-  return a.map((i) => { const x = ACHL[i], nm = (x.name && x.name.ru) || i;
-    return /^img\//.test(x.icon || '') ? `<img src="${esc(x.icon)}" alt="${esc(nm)}" title="${esc(nm)}" loading="lazy">` : `<span title="${esc(nm)}">★</span>`; }).join('');
+  /* компактно: до 3 значков внахлёст + «+N»; все названия — в подсказке */
+  const names = a.map((i) => (ACHL[i].name && ACHL[i].name.ru) || i).join(', ');
+  return `<span class="ach-st" title="${esc(names)}">${a.slice(0, 3).map((i) => (/^img\//.test(ACHL[i].icon || '') ? `<img src="${esc(ACHL[i].icon)}" alt="" loading="lazy">` : '<i>★</i>')).join('')}${a.length > 3 ? `<b>+${a.length - 3}</b>` : ''}</span>`;
 };
 const box = document.getElementById('adm'), msg = document.getElementById('adm-msg');
 const money = (g) => (window.JankaMoney ? window.JankaMoney(g, 1) : g + ' гр.');

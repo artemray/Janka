@@ -715,7 +715,7 @@ function admin() {
   const people = rows('Люди').filter((r) => r[0]).map((r) => { const x = get(String(r[0]));
     return { uid: String(r[0]), name: String(r[1]), tag: tagOf(r), email: String(r[2]), first: fd(r[3]), last: fd(r[4]),
       rank: normRank(r[5]), sex: String(r[7] || ''),
-      lands: String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean),
+      lands: [...new Set(String(r[6] || '').split(',').map((t) => toV(t.trim())).filter(Boolean))],   /* двойники мест — одним адресом (05.12.2026: v:krylovicy → v:krylovicy-kojdanauskaja) */
       accepted: x.accepted, pending: x.pending, rejected: x.rejected, reviewed: x.reviewed,
       balance: (x.accepted - (x.free || 0) - (checkedInfo().minus[String(r[0])] || 0) + (MM[String(r[0])] || 0)) * p.edit + landIncome(String(r[0]), normRank(r[5]), String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean)).coins
         + docShare(String(r[0]), normRank(r[5]), String(r[6] || '').split(',').map((t) => t.trim()).filter(Boolean)).coins + x.ops - x.spent };
