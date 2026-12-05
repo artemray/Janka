@@ -150,7 +150,8 @@ def vnesti(a):
     rate = 10 if a.ai else 3
     coins = info['uniq'] // rate
     today = datetime.date.today().isoformat()
-    why = f"{info['what']} ({'ИИ' if a.ai else 'вручную'}): {info['uniq']} уникальных строк, 1 за {rate}"
+    model = a.ai if a.ai and a.ai != 'ИИ' else ''
+    why = f"{info['what']} ({('ИИ: ' + model) if model else 'ИИ' if a.ai else 'вручную'}): {info['uniq']} уникальных строк, 1 за {rate}"
     # индекс прислали несколько человек (--also "Имя|uid|f"): гроши и «Строк» поровну, остаток — первым по порядку
     who = [(a.sender, a.uid)] + [tuple((x.split('|') + [''])[:2]) for x in a.also]
     k = len(who); part = lambda tot, i: tot // k + (1 if i < tot % k else 0)
@@ -165,6 +166,7 @@ def vnesti(a):
     # начисления и назначения проводит сам сервер после выкладки (04.12.2026): data/operacii/<ключ>-<время>.json, каждый файл — один раз
     opf = operacii_fajl(a, info, ops, who)
     ishodnik(info['key'], [a.file])
+    if a.ai: ai_model_v_istochnik(a, model)
     print(f"{info['key']}: {info['rows']} строк ({info['uniq']} уникальных) → {coins} грошей (1 за {rate})")
     if colmap: print(colmap)
     g = info['google']
@@ -172,6 +174,22 @@ def vnesti(a):
                         else f"новая таблица «{g['title']}» в папку {' / '.join(g['folder']) or 'губернии'}") + f" — файл {g['xlsx']}")
     if info['dedich']: print('дедичество (если места свободны): ' + ', '.join(info['dedich']))
     print('гроши и назначения проведёт сервер через ~5 мин после выкладки: ' + os.path.relpath(opf, R) + ' (поправить файл до vylozhit, если нужно)')
+
+
+def ai_model_v_istochnik(a, model):
+    """Какая ИИ читала — в строку источника храма (последнюю, без пометки) и в напоминание (решение Артёма 05.12.2026)."""
+    if not model:
+        print('!! модель ИИ не указана (--ai Gemini / --ai Claude …) — спросить у Артёма и вписать в источник и описание'); return
+    p = os.path.join(R, 'data', 'parishes', a.prihod + '.json') if a.prihod else ''
+    if p and os.path.isfile(p):
+        s = open(p, encoding='utf-8').read(); d = json.loads(s); src = d.get('sources') or []
+        for x in reversed(src):
+            if 'ИИ-индекс' not in (x.get('records') or ''):
+                x['records'] = ((x.get('records') or '') + f' · ИИ-индекс ({model})').lstrip(' ·'); break
+        open(p, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + ('\n' if s.endswith('\n') else ''))
+        print(f'ИИ ({model}) — записано в источник храма; в описании указать «Индекс составлен ИИ ({model})»')
+    else:
+        print(f'ИИ ({model}): вписать в источник и описание документа вручную («ИИ-индекс ({model})»)')
 
 
 # кого не назначать калятаром/дедичем (памятка): Артём (Janka) — и всех при его совместных индексах (с Ольгой); Jan Kabay
@@ -351,7 +369,7 @@ def main():
     sp = ap.add_subparsers(dest='cmd', required=True)
     v = sp.add_parser('vnesti'); v.add_argument('file'); v.add_argument('--vid', required=True, choices=['metriki', 'obyski', 'prihozhane', 'rs', 'inv', 'perepis', 'sd1926', 'sx1925', 'sh1927', 'p1897', 'sx1925r', 'sx1916r'])
     v.add_argument('--sender', required=True); v.add_argument('--uid', default=''); v.add_argument('--sex', default='m', choices=['m', 'f'])
-    v.add_argument('--ai', action='store_true', help='ИИ-индексация: 1 грош за 10 строк, без «Проверено»')
+    v.add_argument('--ai', nargs='?', const='ИИ', default=None, metavar='МОДЕЛЬ', help='ИИ-индексация: 1 грош за 10 строк, без «Проверено»; модель — какая ИИ читала (--ai Gemini, --ai Claude): пишется в источник и в причину грошей (решение Артёма 05.12.2026)')
     v.add_argument('--prihod', default=''); v.add_argument('--razdel', default=''); v.add_argument('--god', default='')
     v.add_argument('--cfg', default=''); v.add_argument('--mesto', default=''); v.add_argument('--volost', default=''); v.add_argument('--mesta', action='append', default=[]); v.add_argument('--rajon', default=''); v.add_argument('--rajon-ru', default=''); v.add_argument('--rajon-be', default=''); v.add_argument('--rajon-en', default=''); v.add_argument('--as', dest='as_', default='')
     v.add_argument('--delo', default=''); v.add_argument('--link', default=''); v.add_argument('--list', default='')
