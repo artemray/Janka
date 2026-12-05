@@ -169,6 +169,21 @@
      "href": "data/docs/azr-sx/zhiteli.csv"
     }
    ],
+   "kindWord": {
+    "ru": "перепись",
+    "be": "перапіс",
+    "en": "census"
+   },
+   "tab": {
+    "ru": "Перепись",
+    "be": "Перапіс",
+    "en": "Census"
+   },
+   "tabShort": {
+    "ru": "перепись",
+    "be": "перапіс",
+    "en": "census"
+   },
    "year": "1916",
    "filter": {
     "col": "Населённый пункт",

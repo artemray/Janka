@@ -26673,12 +26673,17 @@
    {
     "key": "azr-sx-1916",
     "year": 1916,
-    "kind": "rev",
+    "kind": "list",
     "state": "indexed",
     "n": 64,
     "households": 64,
     "m": 64,
-    "f": 0
+    "f": 0,
+    "label": {
+     "ru": "список 1916",
+     "be": "спіс 1916",
+     "en": "list 1916"
+    }
    }
   ],
   "page": true,
