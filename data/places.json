@@ -3607,5 +3607,31 @@
    "hh": 940,
    "places": 139
   }
+ },
+ {
+  "id": "michalova-carkva",
+  "name": {
+   "ru": "Михалёво",
+   "be": "Міхалёва",
+   "en": "Michalova"
+  },
+  "church": {
+   "ru": "Михалёвская церковь · Бобруйский уезд",
+   "be": "Міхалёўская царква · Бабруйскі павет",
+   "en": "Michalova church · Babrujsk district"
+  },
+  "rite": "east",
+  "lat": 53.1141,
+  "lng": 29.5376,
+  "coverage": 1,
+  "years": "1799–1816",
+  "stats": {
+   "b": 705,
+   "m": 206,
+   "d": 579
+  },
+  "icon": "img/michalova-carkva-icon.webp",
+  "page": true,
+  "alt": "Михалёво Михалево Міхалёва Michalova Michałewo Михалёвская Михалевская униатская церковь царква Бортниковская волость Бобруйский уезд Бобруйский район"
  }
 ]

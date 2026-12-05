@@ -358,5 +358,18 @@
   }
  ],
  "alt": "Любоничи Любонічы Luboničy Lubonicze Lubanicy Lyubonichi Любаничи",
- "sheet": "1jQ7QUzjga4ag2c4eHolwuSu8PsIM_JS094COHrC4TuA"
+ "sheet": "1jQ7QUzjga4ag2c4eHolwuSu8PsIM_JS094COHrC4TuA",
+ "senders": [
+  {
+   "name": "Orgish",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1813–1816",
+    "be": "метрычныя кнігі 1813–1816",
+    "en": "metric books, 1813–1816"
+   },
+   "uid": "CcO2ohLCMoNlwYKQ8mIfDNkrSQ53"
+  }
+ ]
 }

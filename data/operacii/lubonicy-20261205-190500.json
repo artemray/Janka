@@ -1,0 +1,19 @@
+{
+ "key": "lubonicy-20261205-190500",
+ "doc": "lubonicy",
+ "credit": [
+  {
+   "uid": "CcO2ohLCMoNlwYKQ8mIfDNkrSQ53",
+   "coins": 103,
+   "why": "метрические книги 1813–1816 (ИИ): 1032 уникальных строк, 1 за 10",
+   "place": "p:lubonicy",
+   "rows": 1032
+  }
+ ],
+ "appoint": [
+  {
+   "land": "p:lubonicy",
+   "uid": "CcO2ohLCMoNlwYKQ8mIfDNkrSQ53"
+  }
+ ]
+}

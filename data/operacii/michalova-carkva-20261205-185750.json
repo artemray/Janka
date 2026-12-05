@@ -1,0 +1,19 @@
+{
+ "key": "michalova-carkva-20261205-185750",
+ "doc": "michalova-carkva",
+ "credit": [
+  {
+   "uid": "CcO2ohLCMoNlwYKQ8mIfDNkrSQ53",
+   "coins": 149,
+   "why": "метрические книги 1799–1816 (ИИ): 1490 уникальных строк, 1 за 10",
+   "place": "p:michalova-carkva",
+   "rows": 1490
+  }
+ ],
+ "appoint": [
+  {
+   "land": "p:michalova-carkva",
+   "uid": "CcO2ohLCMoNlwYKQ8mIfDNkrSQ53"
+  }
+ ]
+}
