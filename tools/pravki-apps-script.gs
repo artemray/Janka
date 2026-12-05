@@ -452,6 +452,7 @@ function setLands(d) {
 function starostaUezds(uid) { const r = rank(uid); return r === GK ? ['*'] : r === 'староста' ? lands(uid).filter((x) => /^u:/.test(x)) : []; }   /* '*' — великий князь: везде (кнопка на странице места, 02.12.2026) */
 function landUezd(t) { if (/^w:/.test(t)) { const uz = siteMaps().wu[t.slice(2)]; return uz ? 'u:' + uz : ''; } return uezdOf(t); }
 function appointInfo(u) {
+  MEMO = MEMO || {};   // листы и справочники — один раз на запрос: без этого у князя ~110 с (05.12.2026: каждое место — свои чтения листов)
   const my = starostaUezds(u.localId); if (!my.length) return { ok: false, err: 'forbidden' };
   const mine = (x) => my[0] === '*' || my.indexOf(landUezd(x)) >= 0;
   const people = rows('Люди').filter((r) => r[0]).map((r) => { const rk = normRank(r[5]);
