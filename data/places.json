@@ -3457,5 +3457,37 @@
    "hh": 603,
    "places": 99
   }
+ },
+ {
+  "id": "hruzdava-palacany-carkva",
+  "name": {
+   "ru": "Груздово",
+   "be": "Груздава",
+   "en": "Hruzdava"
+  },
+  "church": {
+   "ru": "Груздово-Полочанская церковь",
+   "be": "Груздава-Палачанская царква",
+   "en": "Hruzdava-Palačany church"
+  },
+  "rite": "east",
+  "lat": 54.2453,
+  "lng": 26.778,
+  "coverage": 1,
+  "years": "1915",
+  "stats": null,
+  "icon": "img/hruzdava-palacany-carkva-icon.webp",
+  "page": true,
+  "alt": "Груздово Груздава Hruzdava Hruzdowo Gruzdowo Полочаны Палачаны Palačany Połoczany церковь царква Груздово-Полочанская исповедная ведомость прихожане Воложинское благочиние Ошмянский уезд Молодечненский район",
+  "selective": true,
+  "lists": [
+   "1915"
+  ],
+  "listStats": {
+   "year": "1915",
+   "people": 2432,
+   "hh": 302,
+   "places": 20
+  }
  }
 ]

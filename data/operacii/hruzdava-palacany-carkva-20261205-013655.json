@@ -1,0 +1,21 @@
+{
+ "key": "hruzdava-palacany-carkva-20261205-013655",
+ "doc": "hruzdava-palacany-carkva",
+ "credit": [
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 122,
+   "why": "список прихожан 1915 (ИИ): 2432 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "p:hruzdava-palacany-carkva",
+   "rows": 1216
+  },
+  {
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1",
+   "coins": 121,
+   "why": "список прихожан 1915 (ИИ): 2432 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "p:hruzdava-palacany-carkva",
+   "rows": 1216
+  }
+ ],
+ "appoint": []
+}

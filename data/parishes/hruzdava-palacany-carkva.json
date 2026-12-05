@@ -1,0 +1,88 @@
+{
+ "id": "hruzdava-palacany-carkva",
+ "name": {
+  "ru": "Груздово",
+  "be": "Груздава",
+  "en": "Hruzdava"
+ },
+ "church": {
+  "ru": "Груздово-Полочанская церковь · Ошмянский уезд",
+  "be": "Груздава-Палачанская царква · Ашмянскі павет",
+  "en": "Hruzdava-Palačany church · Ashmiany district"
+ },
+ "rite": "east",
+ "panorama": "img/hruzdava-palacany-carkva-panorama.webp",
+ "description": {
+  "ru": "Православный приход в селе Груздово Ошмянского уезда Виленской губернии (Воложинское благочиние Литовской епархии; ныне деревня Груздово Молодечненского района Минской области — не путать с Груздово Поставского района); к приходу относилось и село Полочаны. Индекс — исповедная ведомость Груздово-Полочанской церкви за 1915 год (ЛГИА (LVIA), ф. 605, оп. 2, д. 2630, лл. 2–44): 2432 человека — причт, военные, сёла Груздово и Полочаны, имение Латыш и 15 деревень прихода (Блудово, Сечки, Гаевцы, Пузель, Поляны, Груздовка, Копачи, Оборка, Лапинцы, Черепы, Кобылки, Пропасть, Сломин, Литва). Индекс составлен с помощью ИИ, записи переданы в написании ведомости; «(?)» — неуверенное чтение. В «Сословии» — звание и пометки ведомости («в отлучке», «рим.-катол. вероисповедания», «умер»); обычные «был/была» и «по малолетству» не выводятся. Номера дворов с дробью (17½, 8¾) — как в индексе.",
+  "be": "Праваслаўная парафія ў сяле Груздава Ашмянскага павета Віленскай губерні (Валожынская благачыння Літоўскай епархіі; цяпер вёска Груздава Маладзечанскага раёна Мінскай вобласці — не блытаць з Груздавам Пастаўскага раёна); да парафіі належала і сяло Палачаны. Індэкс — спавядальная ведамасць Груздава-Палачанскай царквы за 1915 год (ЛДГА (LVIA), ф. 605, воп. 2, спр. 2630, арк. 2–44): 2432 чалавекі — прычт, вайскоўцы, сёлы Груздава і Палачаны, маёнтак Латыш і 15 вёсак парафіі (Блудава, Сечкі, Гаеўцы, Пузелі, Паляны, Груздаўка, Капачы, Аборак, Лапінцы, Чарапы, Кабылкі, Прапасць, Сломін, Літва). Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні ведамасці; «(?)» — няпэўнае прачытанне. У «Саслоўі» — званне і пазнакі ведамасці («в отлучке», «рим.-катол. вероисповедания», «умер»); звычайныя «был/была» і «по малолетству» не выводзяцца. Нумары двароў з дробам (17½, 8¾) — як у індэксе.",
+  "en": "Orthodox parish of the village of Hruzdava, Ashmiany district, Vilna Governorate (Valožyn deanery, Diocese of Lithuania; now the village of Hruzdava, Maladziečna District, Minsk Region — not to be confused with Hruzdava in Pastavy District); the village of Palačany also belonged to the parish. The index is the 1915 confession list of the Hruzdava-Palačany church (LVIA, f. 605, inv. 2, file 2630, ff. 2–44): 2432 people — the clergy, soldiers, the villages of Hruzdava and Palačany, the Łatysz manor and 15 villages of the parish. The index was made with AI help; records keep the spelling of the list; “(?)” marks an uncertain reading. The “Estate” column holds titles and notes from the list (absent, Roman Catholic, died); the routine “went to confession” and “too young” notes are omitted. Fractional household numbers (17½, 8¾) are as in the index."
+ },
+ "chartNote": {
+  "ru": "исповедная ведомость за 1915 год",
+  "be": "спавядальная ведамасць за 1915 год",
+  "en": "confession list for 1915"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/hruzdava-palacany-carkva-1915-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/hruzdava-palacany-carkva-1915.xlsx"
+  },
+  {
+   "label": "CSV · 1915",
+   "href": "data/parishes/hruzdava-palacany-carkva/prihozhane-1915.csv"
+  }
+ ],
+ "alt": "Груздово Груздава Hruzdava Hruzdowo Gruzdowo Полочаны Палачаны Palačany Połoczany церковь царква Груздово-Полочанская исповедная ведомость прихожане Воложинское благочиние Ошмянский уезд Молодечненский район",
+ "sources": [
+  {
+   "code": "ЛГИА (LVIA), ф. 605, оп. 2, д. 2630",
+   "years": "1915",
+   "records": "исповедная ведомость 2432 чел.",
+   "link": ""
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "исповедная ведомость 1915",
+    "be": "спавядальная ведамасць 1915",
+    "en": "confession list, 1915"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "исповедная ведомость 1915",
+    "be": "спавядальная ведамасць 1915",
+    "en": "confession list, 1915"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ],
+ "lists": [
+  {
+   "year": "1915",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/hruzdava-palacany-carkva/prihozhane-1915.csv",
+   "placesCsv": "data/parishes/hruzdava-palacany-carkva/mesta-1915.csv",
+   "label": {
+    "ru": "Исповедная ведомость",
+    "be": "Спавядальная ведамасць",
+    "en": "Confession list"
+   }
+  }
+ ]
+}
