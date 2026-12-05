@@ -1,0 +1,19 @@
+{
+ "key": "sd1926-30-2-6187-20261205-194523",
+ "doc": "sd1926-30-2-6187",
+ "credit": [
+  {
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1",
+   "coins": 6,
+   "why": "список домохозяев 1926 (вручную): 20 уникальных строк, 1 за 3",
+   "place": "v:zabalaccie-jurevickaja",
+   "rows": 20
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:zabalaccie-jurevickaja",
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1"
+  }
+ ]
+}

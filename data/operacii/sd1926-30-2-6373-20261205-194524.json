@@ -1,0 +1,19 @@
+{
+ "key": "sd1926-30-2-6373-20261205-194524",
+ "doc": "sd1926-30-2-6373",
+ "credit": [
+  {
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1",
+   "coins": 22,
+   "why": "список домохозяев 1926 (вручную): 68 уникальных строк, 1 за 3",
+   "place": "v:vusava",
+   "rows": 68
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:vusava",
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1"
+  }
+ ]
+}

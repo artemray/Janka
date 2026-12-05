@@ -59052,6 +59052,19 @@
      "be": "гаспадаркі 1925",
      "en": "households 1925"
     }
+   },
+   {
+    "key": "sd1926-30-2-6290",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 66,
+    "households": 66,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
    }
   ],
   "page": true,
@@ -62206,6 +62219,19 @@
      "ru": "инв. 1779",
      "be": "інв. 1779",
      "en": "inv. 1779"
+    }
+   },
+   {
+    "key": "sd1926-30-2-6373",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 68,
+    "households": 68,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
     }
    }
   ],
@@ -66889,5 +66915,85 @@
    "en": "Kaplancy village council, Bierazino district, Barysaŭ okrug (1925–1926); now Bierazino district"
   },
   "osmId": "243027731"
+ },
+ {
+  "id": "bozyna-bradzieckaja",
+  "name": {
+   "ru": "Божино",
+   "be": "Божына",
+   "en": "Božyna"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.723999,
+  "lng": 28.949579,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sd1926-30-2-6187",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 57,
+    "households": 57,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Божино Божина Божына Božyna",
+  "manual": true,
+  "region": {
+   "ru": "Перевозский сельсовет, Березинский район, Борисовский округ (1926); ныне Березинский р-н",
+   "be": "Перавозскі сельсавет, Бярэзінскі раён, Барысаўская акруга (1926); цяпер Бярэзінскі р-н",
+   "en": "Pieravoz village council, Bierazino district, Barysaŭ okrug (1926); now Bierazino district"
+  },
+  "osmId": "243029384"
+ },
+ {
+  "id": "zabalaccie-jurevickaja",
+  "name": {
+   "ru": "Заболотье",
+   "be": "Забалацце",
+   "en": "Zabalaccie"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.74726,
+  "lng": 28.83199,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sd1926-30-2-6187",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 20,
+    "households": 20,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Заболотье Забалацце Zabalaccie",
+  "manual": true,
+  "region": {
+   "ru": "Богушевичский сельсовет, Березинский район, Борисовский округ (1926); ныне Березинский р-н",
+   "be": "Багушэвіцкі сельсавет, Бярэзінскі раён, Барысаўская акруга (1926); цяпер Бярэзінскі р-н",
+   "en": "Bahuševičy village council, Bierazino district, Barysaŭ okrug (1926); now Bierazino district"
+  },
+  "osmId": "243025712"
  }
 ]

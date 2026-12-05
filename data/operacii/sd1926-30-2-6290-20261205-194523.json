@@ -1,0 +1,19 @@
+{
+ "key": "sd1926-30-2-6290-20261205-194523",
+ "doc": "sd1926-30-2-6290",
+ "credit": [
+  {
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1",
+   "coins": 22,
+   "why": "список домохозяев 1926 (вручную): 66 уникальных строк, 1 за 3",
+   "place": "v:chutar-lady",
+   "rows": 66
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:chutar-lady",
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1"
+  }
+ ]
+}

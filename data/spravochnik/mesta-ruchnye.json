@@ -12747,6 +12747,44 @@
    "alt": "Капланцы Каплянцы Kaplancy",
    "osmId": "243027731",
    "volost": "pahosckaja-ihumienski"
+  },
+  {
+   "id": "bozyna-bradzieckaja",
+   "name": {
+    "ru": "Божино",
+    "be": "Божына",
+    "en": "Božyna"
+   },
+   "region": {
+    "ru": "Перевозский сельсовет, Березинский район, Борисовский округ (1926); ныне Березинский р-н",
+    "be": "Перавозскі сельсавет, Бярэзінскі раён, Барысаўская акруга (1926); цяпер Бярэзінскі р-н",
+    "en": "Pieravoz village council, Bierazino district, Barysaŭ okrug (1926); now Bierazino district"
+   },
+   "lat": 53.723999,
+   "lng": 28.949579,
+   "parish": null,
+   "alt": "Божино Божина Божына Božyna",
+   "osmId": "243029384",
+   "volost": "bradzieckaja"
+  },
+  {
+   "id": "zabalaccie-jurevickaja",
+   "name": {
+    "ru": "Заболотье",
+    "be": "Забалацце",
+    "en": "Zabalaccie"
+   },
+   "region": {
+    "ru": "Богушевичский сельсовет, Березинский район, Борисовский округ (1926); ныне Березинский р-н",
+    "be": "Багушэвіцкі сельсавет, Бярэзінскі раён, Барысаўская акруга (1926); цяпер Бярэзінскі р-н",
+    "en": "Bahuševičy village council, Bierazino district, Barysaŭ okrug (1926); now Bierazino district"
+   },
+   "lat": 53.74726,
+   "lng": 28.83199,
+   "parish": null,
+   "alt": "Заболотье Забалацце Zabalaccie",
+   "osmId": "243025712",
+   "volost": "jurevickaja"
   }
  ]
 }

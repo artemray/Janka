@@ -1,0 +1,19 @@
+{
+ "key": "sd1926-30-2-6187-20261205-194522",
+ "doc": "sd1926-30-2-6187",
+ "credit": [
+  {
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1",
+   "coins": 19,
+   "why": "список домохозяев 1926 (вручную): 57 уникальных строк, 1 за 3",
+   "place": "v:bozyna-bradzieckaja",
+   "rows": 57
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:bozyna-bradzieckaja",
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1"
+  }
+ ]
+}

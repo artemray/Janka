@@ -1,0 +1,23 @@
+{
+ "delo": "НАРБ, ф. 30, оп. 2, д. 6373",
+ "rajon": {
+  "gen": "Копыльского района Слуцкого округа",
+  "ru": "Копыльский район, Слуцкий округ",
+  "be": "Капыльскі раён, Слуцкая акруга",
+  "en": "Kapyl district, Słuck okrug"
+ },
+ "total": "",
+ "notes": [],
+ "senders": [
+  {
+   "name": "Kanstancin Ładućka",
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1",
+   "sex": "m",
+   "what": {
+    "ru": "список домохозяев 1926",
+    "be": "спіс гаспадароў 1926",
+    "en": "list of householders, 1926"
+   }
+  }
+ ]
+}
