@@ -1,0 +1,109 @@
+{
+ "id": "krylovicy-kojdanauskaja",
+ "name": {
+  "ru": "Крыловичи",
+  "be": "Крыловічы",
+  "en": "Kryłovičy"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Крыловичи Крыловічы Kryłovičy",
+ "region": {
+  "ru": "Койдановская волость, Минский уезд",
+  "be": "Койданаўская воласць, Мінскі павет",
+  "en": "Kojdanaŭskaja volost, Minski district"
+ },
+ "docs": [
+  {
+   "key": "krl-rev-1834",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Ревизская сказка деревни Крыловичи",
+    "be": "Рэвізская казка вёскі Крыловічы",
+    "en": "Revision list of the village of Krylovičy"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизская сказка 1834 · Минский уезд",
+    "be": "Рэвізская казка 1834 · Мінскі павет",
+    "en": "Revision list 1834 · Minsk district"
+   },
+   "description": {
+    "ru": "Ревизская сказка деревни Крыловичи Минского уезда Минской губернии, 1834 г. (8-я ревизия; шифр не установлен): 10 дворов, 54 человек. Мужчины и женщины — с летами по прошлой ревизии (1816) и в 1834 году; выбывшие — с годом и причиной. Индекс отправителя, ручной. В сказке — «д. Крылово, помещицы Елисаветы Климонтовичевой»; дворовые и крестьяне — в «Категории».",
+    "be": "Рэвізская казка вёскі Крыловічы Мінскага павета Мінскай губерні, 1834 г. (8-я рэвізія; шыфр не ўстаноўлены): 10 двароў, 54 чалавек. Мужчыны і жанчыны — з гадамі па мінулай рэвізіі (1816) і у 1834 годзе; выбылыя — з годам і прычынай. Індэкс адпраўніка, ручны. У казцы — «д. Крылово, памешчыцы Елісаветы Клімантовічавай»; дваровыя і сяляне — у «Катэгорыі».",
+    "en": "Revision list of the village of Krylovičy, Minsk district, Minsk governorate, 1834 (8th revision; call number not established): 10 households, 54 people. Men and women are given with ages at the previous revision (1816) and in 1834; those who left — with year and reason. The sender’s manual index. In the list — “village of Krylovo, owned by Elisaveta Klimontovich”; household serfs and peasants are given in “Category”."
+   },
+   "csv": {
+    "zhiteli": "data/docs/krl-rev/zhiteli.csv",
+    "itogi": "data/docs/krl-rev/itogi.csv",
+    "familii": "data/docs/krl-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "(шифр не установлен)",
+     "doc": "Ревизская сказка деревни Крыловичи, 1834 г.",
+     "years": "1834",
+     "leaves": "",
+     "records": "жители 54",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Михаил",
+     "sex": "m",
+     "what": {
+      "ru": "ревизская сказка 1834",
+      "be": "рэвізская казка 1834",
+      "en": "revision list 1834"
+     },
+     "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/krl-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/krl-rev.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/krl-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1834",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Крыловичи"
+    ],
+    "main": [
+     "Крыловичи"
+    ],
+    "year": "1834"
+   },
+   "findKeys": null,
+   "siblings": [
+    "krylovicy-kojdanauskaja"
+   ],
+   "srcYear": "1834",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ]
+}

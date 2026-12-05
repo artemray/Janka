@@ -1,0 +1,19 @@
+{
+ "key": "krl-rev-1834-20261205-140018",
+ "doc": "krl-rev-1834",
+ "credit": [
+  {
+   "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2",
+   "coins": 18,
+   "why": "ревизская сказка (вручную): 54 уникальных строк, 1 за 3",
+   "place": "v:krylovicy-kojdanauskaja",
+   "rows": 54
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:krylovicy-kojdanauskaja",
+   "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2"
+  }
+ ]
+}

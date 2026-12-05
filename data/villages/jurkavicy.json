@@ -1849,6 +1849,180 @@
     "be": "інв.",
     "en": "inv."
    }
+  },
+  {
+   "key": "jrk-rev-1795",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Ревизская сказка деревни Юрковичи",
+    "be": "Рэвізская казка вёскі Юркавічы",
+    "en": "Revision list of the village of Jurkavičy"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизская сказка 1795 · Минский уезд",
+    "be": "Рэвізская казка 1795 · Мінскі павет",
+    "en": "Revision list 1795 · Minsk district"
+   },
+   "description": {
+    "ru": "Ревизская сказка деревни Юрковичи Минского уезда Минской губернии, 1795 г. (5-я ревизия; шифр не установлен): 1 дворов, 23 человек. Мужчины и женщины — с летами в 1795 году; выбывшие — с годом и причиной. Индекс отправителя, ручной. В сводке отправителя деревня записана «Юркевичи».",
+    "be": "Рэвізская казка вёскі Юркавічы Мінскага павета Мінскай губерні, 1795 г. (5-я рэвізія; шыфр не ўстаноўлены): 1 двароў, 23 чалавек. Мужчыны і жанчыны — з гадамі у 1795 годзе; выбылыя — з годам і прычынай. Індэкс адпраўніка, ручны. У зводцы адпраўніка вёска запісана «Юркевичи».",
+    "en": "Revision list of the village of Jurkavičy, Minsk district, Minsk governorate, 1795 (5th revision; call number not established): 1 households, 23 people. Men and women are given with ages in 1795; those who left — with year and reason. The sender’s manual index. In the sender’s summary the village is written “Jurkievičy”."
+   },
+   "csv": {
+    "zhiteli": "data/docs/jrk-rev/zhiteli.csv",
+    "itogi": "data/docs/jrk-rev/itogi.csv",
+    "familii": "data/docs/jrk-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "(шифр не установлен)",
+     "doc": "Ревизская сказка деревни Юрковичи, 1795 г.",
+     "years": "1795",
+     "leaves": "",
+     "records": "жители 23",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Михаил",
+     "sex": "m",
+     "what": {
+      "ru": "ревизская сказка 1795",
+      "be": "рэвізская казка 1795",
+      "en": "revision list 1795"
+     },
+     "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/jrk-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/jrk-rev.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/jrk-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1795",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Юрковичи"
+    ],
+    "main": [
+     "Юрковичи"
+    ],
+    "year": "1795"
+   },
+   "findKeys": null,
+   "siblings": [
+    "jurkavicy"
+   ],
+   "srcYear": "1795",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  },
+  {
+   "key": "jrk-rev-1811",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Ревизская сказка деревни Юрковичи",
+    "be": "Рэвізская казка вёскі Юркавічы",
+    "en": "Revision list of the village of Jurkavičy"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизская сказка 1811 · Минский уезд",
+    "be": "Рэвізская казка 1811 · Мінскі павет",
+    "en": "Revision list 1811 · Minsk district"
+   },
+   "description": {
+    "ru": "Ревизская сказка деревни Юрковичи Минского уезда Минской губернии, 1811 г. (6-я ревизия; шифр не установлен): 8 дворов, 31 человек. Мужчины и женщины — с летами по прошлой ревизии (1795) и в 1811 году; выбывшие — с годом и причиной. Индекс отправителя, ручной. В сводке отправителя деревня записана «Юркевичи».",
+    "be": "Рэвізская казка вёскі Юркавічы Мінскага павета Мінскай губерні, 1811 г. (6-я рэвізія; шыфр не ўстаноўлены): 8 двароў, 31 чалавек. Мужчыны і жанчыны — з гадамі па мінулай рэвізіі (1795) і у 1811 годзе; выбылыя — з годам і прычынай. Індэкс адпраўніка, ручны. У зводцы адпраўніка вёска запісана «Юркевичи».",
+    "en": "Revision list of the village of Jurkavičy, Minsk district, Minsk governorate, 1811 (6th revision; call number not established): 8 households, 31 people. Men and women are given with ages at the previous revision (1795) and in 1811; those who left — with year and reason. The sender’s manual index. In the sender’s summary the village is written “Jurkievičy”."
+   },
+   "csv": {
+    "zhiteli": "data/docs/jrk-rev/zhiteli.csv",
+    "itogi": "data/docs/jrk-rev/itogi.csv",
+    "familii": "data/docs/jrk-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "(шифр не установлен)",
+     "doc": "Ревизская сказка деревни Юрковичи, 1811 г.",
+     "years": "1811",
+     "leaves": "",
+     "records": "жители 31",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Михаил",
+     "sex": "m",
+     "what": {
+      "ru": "ревизская сказка 1811",
+      "be": "рэвізская казка 1811",
+      "en": "revision list 1811"
+     },
+     "uid": "Ay3bNVmC5zbK6k53k2wlTxHnxnD2"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/jrk-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/jrk-rev.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/jrk-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1811",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Юрковичи"
+    ],
+    "main": [
+     "Юрковичи"
+    ],
+    "year": "1811"
+   },
+   "findKeys": null,
+   "siblings": [
+    "jurkavicy"
+   ],
+   "srcYear": "1811",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
   }
  ]
 }
