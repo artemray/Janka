@@ -1,0 +1,19 @@
+{
+ "key": "viarchovicy-20261205-134038",
+ "doc": "viarchovicy",
+ "credit": [
+  {
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1",
+   "coins": 32,
+   "why": "метрические книги (вручную): 98 уникальных строк, 1 за 3",
+   "place": "p:viarchovicy",
+   "rows": 98
+  }
+ ],
+ "appoint": [
+  {
+   "land": "p:viarchovicy",
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1"
+  }
+ ]
+}

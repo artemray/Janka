@@ -25,12 +25,12 @@
  "downloads": [
   {
    "label": "Для ИИ (TXT)",
-   "href": "downloads/viarchovicy-1883-dlya-ii.txt",
+   "href": "downloads/viarchovicy-1880-1883-dlya-ii.txt",
    "primary": true
   },
   {
    "label": "Excel",
-   "href": "downloads/viarchovicy-1883.xlsx"
+   "href": "downloads/viarchovicy-1880-1883.xlsx"
   },
   {
    "label": "CSV: крещения",
@@ -52,6 +52,12 @@
    "years": "1883",
    "records": "крещения 10, браки 37, погребения 98",
    "link": ""
+  },
+  {
+   "code": "LVIA, ф. 605, оп. 20, д. 659",
+   "years": "1880",
+   "records": "погребения 98",
+   "link": ""
   }
  ],
  "alt": "Верховичи Вярховічы Viarchovičy Wierzchowice Verkhovichi церковь царква Николая Чудотворца Мікалая Каменецкий Брестский",
@@ -61,9 +67,9 @@
    "sex": "m",
    "sec": "records",
    "what": {
-    "ru": "метрические книги 1883",
-    "be": "метрычныя кнігі 1883",
-    "en": "metric books, 1883"
+    "ru": "метрические книги 1880, 1883",
+    "be": "метрычныя кнігі 1880, 1883",
+    "en": "metric books, 1880, 1883"
    },
    "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1"
   }
