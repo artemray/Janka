@@ -1,0 +1,27 @@
+{
+ "key": "sx1916-325-2-230-20261205-124327",
+ "doc": "sx1916-325-2-230",
+ "credit": [
+  {
+   "uid": "Qq1TUy9QUBd9dQ3bhSBnqgImdw42",
+   "coins": 66,
+   "why": "сельхозперепись 1916 (вручную): 198 уникальных строк, 1 за 3",
+   "place": "v:karzuny",
+   "rows": 200
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:karzuny",
+   "uid": "Qq1TUy9QUBd9dQ3bhSBnqgImdw42"
+  },
+  {
+   "land": "v:sniazki",
+   "uid": "Qq1TUy9QUBd9dQ3bhSBnqgImdw42"
+  },
+  {
+   "land": "v:zapolle-smilavicy",
+   "uid": "Qq1TUy9QUBd9dQ3bhSBnqgImdw42"
+  }
+ ]
+}
