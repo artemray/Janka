@@ -1,0 +1,91 @@
+{
+ "id": "smarhon-kasciol",
+ "name": {
+  "ru": "Сморгонь",
+  "be": "Смаргонь",
+  "en": "Smarhoń"
+ },
+ "church": {
+  "ru": "Костёл святого Михаила Архангела · Ошмянский уезд",
+  "be": "Касцёл святога Міхаіла Арханёла · Ашмянскі павет",
+  "en": "Church of St Michael the Archangel · Ašmianski district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Костёл святого Михаила Архангела в местечке Сморгонь Ошмянского уезда Виленской губернии (ныне город Сморгонь Гродненской области). После восстания 1863 года костёл закрыли и обратили в православную Михайло-Архангельскую церковь; после Первой мировой войны храм вернули католикам. Индекс — метрическая книга Сморгонской Михайло-Архангельской церкви за 1915 год, то есть православного прихода того времени (ЛГИА (LVIA), ф. 605, оп. 24, д. 3): крещения, браки, погребения и присоединившиеся к православию. Осенью 1915 года к Сморгони подошла линия фронта — записей за сентябрь, октябрь и декабрь нет. Индекс составлен с помощью ИИ, записи переданы в написании книги; «(?)» — неуверенное чтение.",
+  "be": "Касцёл святога Міхаіла Арханёла ў мястэчку Смаргонь Ашмянскага павета Віленскай губерні (цяпер горад Смаргонь Гродзенскай вобласці). Пасля паўстання 1863 года касцёл зачынілі і ператварылі ў праваслаўную Міхайла-Арханёлаўскую царкву; пасля Першай сусветнай вайны храм вярнулі католікам. Індэкс — метрычная кніга Смаргонскай Міхайла-Арханёлаўскай царквы за 1915 год, г. зн. праваслаўнай парафіі таго часу (ЛДГА (LVIA), ф. 605, воп. 24, спр. 3): хрышчэнні, шлюбы, пахаванні і далучаныя да праваслаўя. Восенню 1915 года да Смаргоні падышла лінія фронту — запісаў за верасень, кастрычнік і снежань няма. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі; «(?)» — няпэўнае чытанне.",
+  "en": "Church of St Michael the Archangel in the town of Smarhoń, Ašmiany district, Vilna province (today Smarhoń, Hrodna region). After the 1863 uprising the church was closed and turned into the Orthodox church of St Michael the Archangel; after the First World War it was returned to the Catholics. The index is the metric book of the Orthodox church of St Michael in Smarhoń for 1915 (LVIA, f. 605, inv. 24, file 3): baptisms, marriages, burials and converts to Orthodoxy. In autumn 1915 the front line reached Smarhoń, so there are no entries for September, October and December. The index was made with AI; records keep the spelling of the book; “(?)” marks an uncertain reading."
+ },
+ "chartNote": {
+  "ru": "метрическая книга Михайло-Архангельской церкви (православной после 1863 года) за 1915 год",
+  "be": "метрычная кніга Міхайла-Арханёлаўскай царквы (праваслаўнай пасля 1863 года) за 1915 год",
+  "en": "metric book of the Orthodox church of St Michael (Orthodox after 1863), 1915"
+ },
+ "records": {
+  "kreshchenija": "data/parishes/smarhon-kasciol/kreshchenija.csv",
+  "braki": "data/parishes/smarhon-kasciol/braki.csv",
+  "pogrebenija": "data/parishes/smarhon-kasciol/pogrebenija.csv",
+  "prisoedinenija": "data/parishes/smarhon-kasciol/prisoedinenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/smarhon-kasciol-1915-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/smarhon-kasciol-1915.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/smarhon-kasciol/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/smarhon-kasciol/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/smarhon-kasciol/pogrebenija.csv"
+  },
+  {
+   "label": "CSV: присоединившиеся",
+   "href": "data/parishes/smarhon-kasciol/prisoedinenija.csv"
+  }
+ ],
+ "finds": [],
+ "sources": [
+  {
+   "code": "ЛГИА (LVIA), ф. 605, оп. 24, д. 3",
+   "years": "1915",
+   "records": "крещения 77, браки 7, погребения 35, присоединившиеся 2",
+   "link": ""
+  }
+ ],
+ "alt": "Сморгонь Смаргонь Smarhoń Smorgonie Smorgon костёл касцёл kościół святого Михаила Архангела Михайло-Архангельская церковь метрическая книга 1915 Ошмянский уезд",
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1915",
+    "be": "метрычныя кнігі 1915",
+    "en": "metric books, 1915"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1915",
+    "be": "метрычныя кнігі 1915",
+    "en": "metric books, 1915"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ]
+}

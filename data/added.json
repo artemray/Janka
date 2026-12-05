@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:smarhon-kasciol",
+  "title": {
+   "ru": "Сморгонь — метрические книги 1915",
+   "be": "Смаргонь — метрычныя кнігі 1915",
+   "en": "Smarhoń — parish registers, 1915"
+  },
+  "code": {
+   "ru": "ЛГИА · 121 запись",
+   "be": "ЛГИА · 121 запіс",
+   "en": "ЛГИА · 121 entries"
+  },
+  "href": "prihod.html?p=smarhon-kasciol",
+  "date": "2026-12-05T02:33:27+01:00",
+  "n": 121
+ },
+ {
   "key": "p:zalessie-carkva",
   "title": {
    "ru": "Залесье — метрические книги 1915",
