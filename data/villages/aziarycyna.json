@@ -105,6 +105,108 @@
      }
     }
    ]
+  },
+  {
+   "key": "azr-sx-1916",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Сельскохозяйственная перепись 1916 года, Озеричино",
+    "be": "Сельскагаспадарчы перапіс 1916 года, Азярычына",
+    "en": "Agricultural census of 1916, Aziaryčyna"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Перепись 1916 · Игуменский уезд",
+    "be": "Перапіс 1916 · Ігуменскі павет",
+    "en": "Census 1916 · Ihumień district"
+   },
+   "description": {
+    "ru": "Список хозяев деревни Озеричина Дудичской волости Игуменского уезда по Всероссийской сельскохозяйственной переписи 1916 года (частичная выписка: номера хозяйств — как в выписке; где номера идут не подряд, хозяйства между ними не выписаны): номер, фамилия, имя и отчество. Ручной индекс Kanstancin Ładućka; записи даны как в источнике, сокращения отчеств («Вас.») сохранены.",
+    "be": "Спіс гаспадароў вёскі Азярычына Дудзіцкай воласці Ігуменскага павета паводле Усерасійскага сельскагаспадарчага перапісу 1916 года (частковая выпіска: нумары гаспадарак — як у выпісцы; дзе нумары ідуць не запар, гаспадаркі паміж імі не выпісаны): нумар, прозвішча, імя і імя па бацьку. Ручны індэкс Kanstancin Ładućka; запісы дадзены як у крыніцы, скарачэнні («Вас.») захаваны.",
+    "en": "List of householders of the village of Aziaryčyna, Dudzičy volost, Ihumień district, from the All-Russian agricultural census of 1916 (a partial extract: household numbers are as in the extract; where they skip, the households in between were not copied): number, surname, first name and patronymic. Manual index by Kanstancin Ładućka; records are as in the source, abbreviations (“Вас.”) kept."
+   },
+   "csv": {
+    "zhiteli": "data/docs/azr-sx/zhiteli.csv",
+    "itogi": "data/docs/azr-sx/itogi.csv",
+    "familii": "data/docs/azr-sx/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "(шифр не установлен)",
+     "doc": "Сельскохозяйственная перепись 1916",
+     "years": "1916",
+     "leaves": "",
+     "records": "жители 64",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Kanstancin Ładućka",
+     "sex": "m",
+     "what": {
+      "ru": "перепись 1916",
+      "be": "перапіс 1916",
+      "en": "census 1916"
+     },
+     "uid": "HJBpknzbhsStCghWZAL47TTLHTv1"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/azr-sx-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/azr-sx/zhiteli.csv"
+    }
+   ],
+   "kindWord": {
+    "ru": "перепись",
+    "be": "перапіс",
+    "en": "census"
+   },
+   "tab": {
+    "ru": "Перепись",
+    "be": "Перапіс",
+    "en": "Census"
+   },
+   "tabShort": {
+    "ru": "перепись",
+    "be": "перапіс",
+    "en": "census"
+   },
+   "year": "1916",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Озеричино"
+    ],
+    "main": [
+     "Озеричино"
+    ],
+    "year": "1916"
+   },
+   "findKeys": null,
+   "siblings": [
+    "aziarycyna"
+   ],
+   "srcYear": "1916",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
   }
  ],
  "lat": 53.574934,

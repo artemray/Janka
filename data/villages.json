@@ -26669,11 +26669,25 @@
      "be": "гаспадаркі 1925",
      "en": "households 1925"
     }
+   },
+   {
+    "key": "azr-sx-1916",
+    "year": 1916,
+    "kind": "list",
+    "state": "indexed",
+    "n": 64,
+    "households": 64,
+    "m": 64,
+    "f": 0,
+    "label": {
+     "ru": "список 1916",
+     "be": "спіс 1916",
+     "en": "list 1916"
+    }
    }
   ],
   "page": true,
-  "alt": "Озеричино Азярычына Aziaryčyna Ozieryczyna Озерычына",
-  "manual": true
+  "alt": "Озеричино Азярычына Aziaryčyna Ozieryczyna Озерычына"
  },
  {
   "id": "uzlany",

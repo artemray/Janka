@@ -1,0 +1,42 @@
+{
+ "_": "Сельхозперепись 1916, Озеричино (Kanstancin Ładućka, ручная; вход — /home/claude/work/azr1916_conv.py; годы рождения/смерти — пометки отправителя, не выводятся)",
+ "key": "azr-sx",
+ "prefix": "AZS",
+ "year": 1916,
+ "volost": "dudzicy",
+ "places": [
+  {
+   "id": "aziarycyna",
+   "ru": "Озеричино",
+   "be": "Азярычына",
+   "as": [
+    "Озеричина"
+   ]
+  }
+ ],
+ "doc": {
+  "code": "(шифр не установлен)",
+  "srcDoc": "Сельскохозяйственная перепись 1916",
+  "leaves": "",
+  "title": {
+   "ru": "Сельскохозяйственная перепись 1916 года, Озеричино",
+   "be": "Сельскагаспадарчы перапіс 1916 года, Азярычына",
+   "en": "Agricultural census of 1916, Aziaryčyna"
+  },
+  "subtitle": {
+   "ru": "Перепись 1916 · Игуменский уезд",
+   "be": "Перапіс 1916 · Ігуменскі павет",
+   "en": "Census 1916 · Ihumień district"
+  },
+  "description": {
+   "ru": "Список хозяев деревни Озеричина Дудичской волости Игуменского уезда по Всероссийской сельскохозяйственной переписи 1916 года (частичная выписка: номера хозяйств — как в выписке; где номера идут не подряд, хозяйства между ними не выписаны): номер, фамилия, имя и отчество. Ручной индекс Kanstancin Ładućka; записи даны как в источнике, сокращения отчеств («Вас.») сохранены.",
+   "be": "Спіс гаспадароў вёскі Азярычына Дудзіцкай воласці Ігуменскага павета паводле Усерасійскага сельскагаспадарчага перапісу 1916 года (частковая выпіска: нумары гаспадарак — як у выпісцы; дзе нумары ідуць не запар, гаспадаркі паміж імі не выпісаны): нумар, прозвішча, імя і імя па бацьку. Ручны індэкс Kanstancin Ładućka; запісы дадзены як у крыніцы, скарачэнні («Вас.») захаваны.",
+   "en": "List of householders of the village of Aziaryčyna, Dudzičy volost, Ihumień district, from the All-Russian agricultural census of 1916 (a partial extract: household numbers are as in the extract; where they skip, the households in between were not copied): number, surname, first name and patronymic. Manual index by Kanstancin Ładućka; records are as in the source, abbreviations (“Вас.”) kept."
+  },
+  "what": {
+   "ru": "перепись 1916",
+   "be": "перапіс 1916",
+   "en": "census 1916"
+  }
+ }
+}

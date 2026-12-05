@@ -1,0 +1,19 @@
+{
+ "key": "azr-sx-1916-20261205-220304",
+ "doc": "azr-sx-1916",
+ "credit": [
+  {
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1",
+   "coins": 21,
+   "why": "перепись (вручную): 64 уникальных строк, 1 за 3",
+   "place": "v:aziarycyna",
+   "rows": 64
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:aziarycyna",
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1"
+  }
+ ]
+}
