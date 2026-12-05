@@ -224,7 +224,10 @@ async function loadJSON(url) {
 async function newPlacesSoon() {
   for (let i = 0; i < 30 && !window.JANKA_EDITS; i++) await new Promise((r) => setTimeout(r, 50));
   const O = await Promise.race([loadOwners(), new Promise((r) => setTimeout(() => r(null), 2500))]);
-  return (O && O.newp) || {};
+  const np = Object.assign({}, (O && O.newp) || {}), vm = (O && O.volosti) || {};
+  /* новое место (не из OSM), убранное из волости, — удалено: на карте и в списках не показывать (05.12.2026, Цегельня у Куликов) */
+  Object.keys(np).forEach((id) => { if (!np[id].osm && (vm.del || {})['v:' + id] && !(vm.add || {})['v:' + id]) delete np[id]; });
+  return np;
 }
 function addNewPlaces(list, newp) {
   Object.entries(newp || {}).forEach(([id, n]) => {

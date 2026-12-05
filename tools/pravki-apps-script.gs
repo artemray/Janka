@@ -1151,7 +1151,9 @@ function samePlaceNear(names, lat, lng) {
   const V = siteJson('data/villages.json', 'vill1', (d) => d.filter((x) => x.lat && x.lng).map((x) => [x.id, nameKey(x.name && x.name.ru), nameKey(x.name && x.name.be), Math.round(x.lat * 1e5) / 1e5, Math.round(x.lng * 1e5) / 1e5])) || [];
   const hit = V.find((x) => (want.indexOf(x[1]) >= 0 || want.indexOf(x[2]) >= 0) && near(x[3], x[4]));
   if (hit) return 'v:' + hit[0];
-  const np = newPlaces().by, k = Object.keys(np).find((id) => np[id].lat && (want.indexOf(nameKey(np[id].ru)) >= 0 || want.indexOf(nameKey(np[id].be)) >= 0) && near(np[id].lat, np[id].lng));
+  const np = newPlaces().by;
+  const vm = volostMap(), gone = (id) => !np[id].osm && vm.del['v:' + id] && !vm.add['v:' + id];   /* новое место, убранное из волости, — удалено: не мешает добавить заново (05.12.2026) */
+  const k = Object.keys(np).find((id) => np[id].lat && !gone(id) && (want.indexOf(nameKey(np[id].ru)) >= 0 || want.indexOf(nameKey(np[id].be)) >= 0) && near(np[id].lat, np[id].lng));
   return k ? 'v:' + k : '';
 }
 /* новая деревня, которой нет в справочнике: адрес v:<латинка> в листе «Новые места» (без OSM) + сразу в волость */

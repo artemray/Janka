@@ -212,18 +212,23 @@
     layer.clearLayers();
     const z = map.getZoom();
     const list = onMap(mode === 'v' ? villages : places);
-    const gap = mode === 'v' ? (z >= 11 ? 30 : z >= 9 ? 20 : 14) : (z >= 12 ? 70 : z >= 10 ? 44 : 30);
+    const gap = z >= 16 ? 4 : mode === 'v' ? (z >= 11 ? 30 : z >= 9 ? 20 : 14) : (z >= 12 ? 70 : z >= 10 ? 44 : 30);
     const pts = list.map((p) => ({ p, pt: map.latLngToLayerPoint([p.lat, p.lng]) }));
     const groups = [];
     pts.forEach((o) => {
       const g = groups.find((gr) => gr.pt.distanceTo(o.pt) < gap);
       if (g) g.items.push(o); else groups.push({ pt: o.pt, items: [o] });
     });
+    /* вблизи (масштаб 16+) кучку не собирать: места в одной точке (слиплись при добавлении) разводятся по кругу, у каждого — своя подпись (05.12.2026) */
+    const fan = z >= 16;
     groups.forEach((g) => {
-      if (g.items.length === 1) {
-        const p = g.items[0].p;
+      if (g.items.length === 1 || fan) {
+        g.items.forEach((o, k) => {
+        const p = o.p, n = g.items.length;
+        const at = n === 1 ? [p.lat, p.lng] : map.layerPointToLatLng(g.pt.add(L.point(Math.cos(2 * Math.PI * k / n) * 18, Math.sin(2 * Math.PI * k / n) * 18)));
         const icon = L.divIcon({ className: '', html: mode === 'v' ? villageHtml(p, selected === p.id, z) : markerHtml(p, selected === p.id, z), iconSize: [0, 0] });
-        L.marker([p.lat, p.lng], { icon, zIndexOffset: selected === p.id ? 1000 : 0 }).addTo(layer).on('click', () => select(p.id));
+        L.marker(at, { icon, zIndexOffset: selected === p.id ? 1000 : 0 }).addTo(layer).on('click', () => select(p.id));
+        });
       } else {
         const lat = g.items.reduce((s2, o) => s2 + o.p.lat, 0) / g.items.length;
         const lng = g.items.reduce((s2, o) => s2 + o.p.lng, 0) / g.items.length;
