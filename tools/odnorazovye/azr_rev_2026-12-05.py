@@ -89,4 +89,146 @@ def post():
     json.dump(V, open(vp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 if __name__ == '__main__':
-    {'conv': conv, 'post': post}[sys.argv[1]]()
+    if sys.argv[1] in ('conv', 'post'): {'conv': conv, 'post': post}[sys.argv[1]]()
+
+
+# Шаг 3 (pometki, решение Артёма 05.12.2026): пометки исследователя — во всплывающую подсказку у имени (колонка «Пометки» перед «Лист»).
+# Номера дворов других ревизий, «сямейства», «нататкі», даты рождения/крещения/смерти/брака и безымянные колонки — как в файле.
+import datetime
+def pometki():
+    F = dict(FILES); F[1795] = '/home/claude/janka-originaly/2026-12/rk1795-uzl-azr__rk1795_azjarycyna.xlsx'
+    LBL = {'дата нараджэння': 'нар.', 'дата хрышчэння': 'хрышч.', 'дата смерці': 'пам.', 'шлюб': 'шлюб'}
+    def V(v):
+        if isinstance(v, datetime.datetime): return v.strftime('%d.%m.%Y')
+        return re.sub(r'\s+', ' ', S(v))
+    zp = R + 'data/docs/azr-rev/zhiteli.csv'
+    rows = list(csv.DictReader(open(zp, encoding='utf-8'))); head = [h for h in rows[0].keys() if h != 'Пометки']
+    head.insert(head.index('Лист'), 'Пометки')
+    for y in sorted(F):
+        path = F[y] if F[y].startswith('/') else UP + F[y]
+        g = list(openpyxl.load_workbook(path).worksheets[0].iter_rows(values_only=True)); H = [S(h) for h in g[0]]
+        iF, iN = H.index('Прозвішча'), H.index('Імя')
+        src = [list(r) + [None] * 40 for r in g[1:] if S(r[iF]) or S(r[iN])]
+        mine = [x for x in rows if x['Ревизия'] == str(y)]
+        assert len(src) == len(mine), (y, len(src), len(mine))
+        n = 0
+        for r, x in zip(src, mine):
+            assert S(r[iN]).split()[0] == x['Имя'] if S(r[iN]) else True, (y, x['ID'])
+            parts = []
+            for j, h in enumerate(H):
+                v = V(r[j])
+                if not v or v in ('-', '?'): continue
+                if re.fullmatch(r'1[78]\d\d', h) or '1811м' in h: parts.append(f'{h}: {v}')
+                elif h == 'сямейства': parts.append(f'сямейства: {v}')
+                elif h in LBL: parts.append(f'{LBL[h]} {v}')
+                elif h == 'нататкі' or (h == '' and j > iN): parts.append(v)
+            x['Пометки'] = ' · '.join(parts); n += bool(parts)
+        print(y, 'с пометками', n, 'из', len(mine))
+    s = io.StringIO(); w = csv.DictWriter(s, head, lineterminator='\r\n', extrasaction='ignore'); w.writeheader(); w.writerows(rows)
+    open(zp, 'w', encoding='utf-8', newline='').write(s.getvalue())
+
+if __name__ == '__main__' and sys.argv[1] == 'pometki': pometki()
+
+
+# Шаг 4 (nahodka, решение Артёма 05.12.2026): длинный пересказ приговора из пометки Хвілiны Прымакі (1858) — в находки документа azr-rev-1858;
+# в подсказке остаются короткая пометка и выписка. Повторный rs_import стирает finds — после него снова запустить этот шаг.
+def nahodka():
+    zp = R + 'data/docs/azr-rev/zhiteli.csv'
+    rows = list(csv.DictReader(open(zp, encoding='utf-8'))); head = list(rows[0].keys())
+    x = next(r for r in rows if r['ID'] == 'AZR-R1858-0728')
+    i = x['Пометки'].find(' · “З абвінавачаньня')
+    if i > 0:
+        long_be = x['Пометки'][i + 3:].strip()
+        x['Пометки'] = x['Пометки'][:i] + ' · пра суд 1883–1886 гл. «Знаходкі»'
+        json.dump(long_be, open(WORK + 'azr-sud-be.json', 'w', encoding='utf-8'), ensure_ascii=False)
+    long_be = json.load(open(WORK + 'azr-sud-be.json', encoding='utf-8'))
+    s = io.StringIO(); w = csv.DictWriter(s, head, lineterminator='\r\n'); w.writeheader(); w.writerows(rows)
+    open(zp, 'w', encoding='utf-8', newline='').write(s.getvalue())
+    find = {'kind': 'fact', 'date': '1883–1886', 'source': 'Пометки исследователя (Kanstancin Ładućka); дело «Ф183 В 2 Справа 655», как указано у исследователя',
+     'tag': {'ru': 'Колья против волостного старшины', 'be': 'Калы супраць валаснога старшыні', 'en': 'Stakes against the volost elder'},
+     'text': {
+      'ru': '27 ноября 1883 г. волостной старшина Шинкарык пришёл в Озеричино описывать скот Примаков за долг в 24 рубля. Герасим и Евдокия Примаки, Филина Граблюк и Пелагея Гринкевич отгоняли его кольями; Минский окружной суд в 1886 г. дал им от двух до шести месяцев тюрьмы.',
+      'be': '27 лістапада 1883 г. валасны старшыня Шынкарык прыйшоў у Азярычына апісваць быдла Прымакоў за доўг у 24 рублі. Герасім і Еўдакія Прымакі, Хвіліна Граблюк і Пелагея Грынкевіч адганялі яго каламі; Мінскі акруговы суд у 1886 г. даў ім ад двух да шасці месяцаў турмы.',
+      'en': 'On 27 November 1883 the volost elder Šynkaryk came to Aziaryčyna to list the Prymaks’ cattle for a debt of 24 roubles. Hierasim and Jeŭdakija Prymak, Chvilina Hrabluk and Pielaheja Hrynkievič drove him off with stakes; in 1886 the Minsk circuit court gave them two to six months in prison.'},
+     'long': {
+      'ru': 'По решению волостного суда с Герасима Примака следовало взыскать 24 рубля в пользу Зиновия Мурашки. Когда старшина начал описывать корову и другой скот, Герасим (28 лет), его жена Евдокия Иосифовна (30 лет) и его сестра Филина Михайловна Граблюк (40 лет) отгоняли старшину и бывших с ним людей кольями; Пелагея Михайловна Гринкевич (30 лет) замахнулась колом на старшину, толкнула в грудь и сбила шапку со старосты Рунца и ударила палкой по голове сборщицу Мурашко; старосту ещё и обругали. Присяжные признали Герасима, Евдокию и Пелагею заслуживающими снисхождения; суд счёл насилие маловажным и приговорил Герасима и Евдокию к трём месяцам тюрьмы каждого, Пелагею — к двум, Филину — к шести; судебные издержки — поровну, с круговой ответственностью. Приговор исполнен 3 февраля 1886 г. В ревизской сказке 1858 г. Филина (Хвіліна) — 18-летняя дочь Михаила Примака (двор 83), Герасим (Гарасім) — его двухлетний сын. Пересказ приговора по-белорусски — у исследователя, здесь — кратко.',
+      'be': long_be,
+      'en': 'By a decision of the volost court, 24 roubles were to be recovered from Hierasim Prymak for Zinovij Muraška. When the elder began to list the cow and other cattle, Hierasim (28), his wife Jeŭdakija (30) and his sister Chvilina Hrabluk (40) drove the elder and his companions off with stakes; Pielaheja Hrynkievič (30) swung a stake at the elder, pushed the village headman Runca and knocked off his cap, and hit the collector Muraška on the head with a stick; the headman was also cursed. The jury found Hierasim, Jeŭdakija and Pielaheja deserving of leniency; the court judged the violence minor and sentenced Hierasim and Jeŭdakija to three months each, Pielaheja to two and Chvilina to six; court costs were shared equally. The sentence was carried out on 3 February 1886. In the 1858 revision list Chvilina is the 18-year-old daughter of Michal Prymak (household 83), and Hierasim his two-year-old son.'}}
+    vf = R + 'data/villages/aziarycyna.json'; j = json.load(open(vf, encoding='utf-8'))
+    d = next(d for d in j['docs'] if d['key'] == 'azr-rev-1858')
+    d['finds'] = [f for f in d.get('finds', []) if f.get('date') != '1883–1886'] + [find]
+    json.dump(j, open(vf, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('находка в azr-rev-1858; пометка', len(x['Пометки']), 'знаков')
+
+if __name__ == '__main__' and sys.argv[1] == 'nahodka': nahodka()
+
+
+# Шаг 5 (ssylki): ссылки в пометках короче — у FamilySearch только адрес записи (без «?view=…»),
+# у ya.ru/archive — расшифрованный фрагмент текста («snippet») и адрес страницы без параметров.
+def ssylki():
+    import urllib.parse as U
+    zp = R + 'data/docs/azr-rev/zhiteli.csv'
+    rows = list(csv.DictReader(open(zp, encoding='utf-8'))); head = list(rows[0].keys())
+    def fix(m):
+        url = m.group(0)
+        if 'familysearch.org/ark:' in url: return url.split('?')[0]
+        if 'ya.ru/archive' in url:
+            q = U.parse_qs(U.urlsplit(url).query); sn = re.sub(r'[\x00-\x1f]', '', q.get('snippet', [''])[0]).strip()
+            return (f'«{sn}…» ' if sn else '') + url.split('?')[0]
+        return url
+    n = 0
+    for x in rows:
+        v = re.sub(r'https?://\S+', fix, x['Пометки'])
+        n += v != x['Пометки']; x['Пометки'] = v
+    s = io.StringIO(); w = csv.DictWriter(s, head, lineterminator='\r\n'); w.writeheader(); w.writerows(rows)
+    open(zp, 'w', encoding='utf-8', newline='').write(s.getvalue())
+    print('ссылки укорочены в', n, 'строках; самая длинная пометка', max(len(x['Пометки']) for x in rows))
+
+if __name__ == '__main__' and sys.argv[1] == 'ssylki': ssylki()
+
+
+# Шаг 6 (bez_fs, Артём 05.12.2026: «ссылки там на метрики, для нас не оч актуально»): ссылки FamilySearch из пометок убрать.
+def bez_fs():
+    zp = R + 'data/docs/azr-rev/zhiteli.csv'
+    rows = list(csv.DictReader(open(zp, encoding='utf-8'))); head = list(rows[0].keys())
+    n = 0
+    for x in rows:
+        v = re.sub(r'(?:[^\s·\\/]{2,12}:\s*)?https?://(?:www\.)?familysearch\.org/\S+', '', x['Пометки'])
+        if v != x['Пометки']:
+            parts = [re.sub(r'^[\s\\/]+|[\s\\/]+$', '', p) for p in v.split(' · ')]
+            v = ' · '.join(p for p in parts if p); n += 1
+        x['Пометки'] = v
+    s = io.StringIO(); w = csv.DictWriter(s, head, lineterminator='\r\n'); w.writeheader(); w.writerows(rows)
+    open(zp, 'w', encoding='utf-8', newline='').write(s.getvalue())
+    print('без ссылок FamilySearch:', n, 'строк; с пометками', sum(1 for x in rows if x['Пометки']), '; осталось ссылок', sum('familysearch' in x['Пометки'] for x in rows))
+
+if __name__ == '__main__' and sys.argv[1] == 'bez_fs': bez_fs()
+
+
+# Шаг 7 (justa): выписка о Юсте Мурашко (пометка исследователя, ссылка на ya.ru/archive) — прочитана целиком
+# (Ведомость справок о судимости, ч. 2, 1885, кн. 6, скан 61, № 44151) и вынесена в находки azr-rev-1858.
+def justa():
+    zp = R + 'data/docs/azr-rev/zhiteli.csv'
+    rows = list(csv.DictReader(open(zp, encoding='utf-8'))); head = list(rows[0].keys())
+    x = next(r for r in rows if r['ID'] == 'AZR-R1858-0287')
+    x['Пометки'] = re.sub(r'\s*·?\s*«41151\..*$', '', x['Пометки']).strip(' ·') + ' · пра суд 1885 гл. «Знаходкі»'
+    s = io.StringIO(); w = csv.DictWriter(s, head, lineterminator='\r\n'); w.writeheader(); w.writerows(rows)
+    open(zp, 'w', encoding='utf-8', newline='').write(s.getvalue())
+    q = 'МУРАШКО, Юста Мартынова. Кр. Игуменск. у., д. Дудичей (поденщ.), 27 л., род. того же у., Дудичск. в., въ д. Озеричнѣ; приг. Минск. Окр. С., по 169 ст. У. о нак., въ тюрьму на 3 м. Исп. 30 Марта 1885 г.'
+    find = {'kind': 'fact', 'date': '1885', 'source': 'Ведомость справок о судимости, ч. 2 (по приговорам общих судебных установлений), 1885, кн. 6, № 44151 — Национальная электронная библиотека; найдено исследователем (Kanstancin Ładućka)',
+     'tag': {'ru': 'Поденщица из Озеричина в тюрьме', 'be': 'Падзёншчыца з Азярычына ў турме', 'en': 'A day labourer from Aziaryčyna in prison'},
+     'text': {
+      'ru': 'Юста Мартыновна Мурашко, уроженка Озеричина, 27 лет, жила поденщицей в Дудичах. Минский окружной суд приговорил её по ст. 169 Устава о наказаниях, налагаемых мировыми судьями, к трём месяцам тюрьмы; приговор исполнен 30 марта 1885 г.',
+      'be': 'Юста Марцінаўна Мурашка, родам з Азярычына, 27 гадоў, жыла падзёншчыцай у Дудзічах. Мінскі акруговы суд прысудзіў яе паводле арт. 169 Статута аб пакараннях, якія накладаюцца міравымі суддзямі, да трох месяцаў турмы; прысуд выкананы 30 сакавіка 1885 г.',
+      'en': 'Justa Murashka, daughter of Marcin, born in Aziaryčyna, aged 27, worked as a day labourer in Dudzičy. The Minsk circuit court sentenced her under art. 169 of the Statute on Penalties Imposed by Justices of the Peace to three months in prison; the sentence was carried out on 30 March 1885.'},
+     'long': {
+      'ru': 'Статья 169 Устава о наказаниях — кража, мошенничество или присвоение чужого имущества на небольшую сумму; за что именно судили Юсту, справка не говорит. Запись справки: «' + q + '» В ревизской сказке 1858 г. она — двухлетняя Юста Марцінаўна Хурс(евіч), внучка (двор 32); Мурашко — по-видимому, фамилия по мужу (так связал записи исследователь).',
+      'be': 'Артыкул 169 Статута аб пакараннях — крадзеж, ашуканства або прысваенне чужой маёмасці на невялікую суму; за што менавіта судзілі Юсту, даведка не кажа. Запіс даведкі: «' + q + '» У рэвізскай казцы 1858 г. яна — двухгадовая Юста Марцінаўна Хурс(евіч), унучка (двор 32); Мурашка — відаць, прозвішча па мужу (так звязаў запісы даследчык).',
+      'en': 'Article 169 of the Statute on Penalties covers petty theft, fraud or misappropriation; the record does not say what exactly Justa did. The record reads: “' + q + '” In the 1858 revision list she is two-year-old Justa Churs(ievič), daughter of Marcin, a granddaughter in household 32; Muraška is apparently her married name (the researcher linked the records).'}}
+    vf = R + 'data/villages/aziarycyna.json'; j = json.load(open(vf, encoding='utf-8'))
+    d = next(d for d in j['docs'] if d['key'] == 'azr-rev-1858')
+    d['finds'] = [f for f in d.get('finds', []) if f.get('date') != '1885'] + [find]
+    json.dump(j, open(vf, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(x['Пометки'])
+
+if __name__ == '__main__' and sys.argv[1] == 'justa': justa()
