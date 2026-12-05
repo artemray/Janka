@@ -9323,6 +9323,16 @@
     "households": 9,
     "m": 26,
     "f": 28
+   },
+   {
+    "key": "mtr-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 189,
+    "households": 28,
+    "m": 110,
+    "f": 79
    }
   ],
   "page": true,

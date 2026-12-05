@@ -1,0 +1,19 @@
+{
+ "key": "mtr-rev-1816-20261205-013442",
+ "doc": "mtr-rev-1816",
+ "credit": [
+  {
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3",
+   "coins": 63,
+   "why": "ревизская сказка (вручную): 189 уникальных строк, 1 за 3",
+   "place": "v:matarova",
+   "rows": 189
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:matarova",
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3"
+  }
+ ]
+}

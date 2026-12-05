@@ -277,6 +277,93 @@
     "prev": "",
     "link": "https://www.radzima.net/ru/miejsce/matorova.html"
    }
+  },
+  {
+   "key": "mtr-rev-1816",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Ревизская сказка деревни Моторово",
+    "be": "Рэвізская казка вёскі Матарова",
+    "en": "Revision list of the village of Matarova"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизская сказка 1816 · Игуменский уезд",
+    "be": "Рэвізская казка 1816 · Ігуменскі павет",
+    "en": "Revision list 1816 · Ihumień district"
+   },
+   "description": {
+    "ru": "Ревизская сказка деревни Моторово Игуменского уезда Минской губернии, 4 марта 1816 года (7-я ревизия; НИАБ, ф. 333, оп. 9, д. 78, лл. 223об–232об): 28 дворов, 189 человек. Мужчины — с летами по прошлой ревизии (1811) и в 1816 году, женщины — с летами в 1816 году; выбывшие — с годом и причиной (умер, взят в рекруты). «Как написано» — запись сказки как в индексе; «с.» — страница выписок отправителя (1–5а); «(?)» — неуверенное чтение.",
+    "be": "Рэвізская казка вёскі Матарова Ігуменскага павета Мінскай губерні, 4 сакавіка 1816 года (7-я рэвізія; НГАБ, ф. 333, воп. 9, спр. 78, арк. 223адв–232адв): 28 двароў, 189 чалавек. Мужчыны — з гадамі па мінулай рэвізіі (1811) і ў 1816 годзе, жанчыны — з гадамі ў 1816 годзе; выбылыя — з годам і прычынай (памёр, узяты ў рэкруты). «Як напісана» — запіс казкі як у індэксе; «с.» — старонка выпісак адпраўніка (1–5а); «(?)» — няўпэўненае чытанне.",
+    "en": "Revision list of the village of Matarova, Ihumień district, Minsk governorate, 4 March 1816 (7th revision; NIAB, f. 333, inv. 9, file 78, ff. 223v–232v): 28 households, 189 people. Men are given with ages at the previous revision (1811) and in 1816, women with ages in 1816; those who left — with year and reason (died, taken as recruits). “As written” is the record as in the index; “p.” is the page of the sender’s extracts (1–5a); “(?)” marks an uncertain reading."
+   },
+   "csv": {
+    "zhiteli": "data/docs/mtr-rev/zhiteli.csv",
+    "itogi": "data/docs/mtr-rev/itogi.csv",
+    "familii": "data/docs/mtr-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 78",
+     "doc": "Ревизская сказка деревни Моторово, 4 марта 1816 г.",
+     "years": "1816",
+     "leaves": "лл. 223об–232об",
+     "records": "жители 189",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Shrubok",
+     "sex": "m",
+     "what": {
+      "ru": "ревизская сказка 1816",
+      "be": "рэвізская казка 1816",
+      "en": "revision list 1816"
+     },
+     "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/mtr-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/mtr-rev.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/mtr-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1816",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Моторово"
+    ],
+    "main": [
+     "Моторово"
+    ],
+    "year": "1816"
+   },
+   "findKeys": null,
+   "siblings": [
+    "matarova"
+   ],
+   "srcYear": "1816",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
   }
  ]
 }
