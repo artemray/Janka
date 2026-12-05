@@ -3,6 +3,8 @@
    или список 1909 г. ставит их в другую волость, или их нет в списке. Видят только староста (места своих уездов)
    и великий князь (все). Перенести — тем же volostEdit, что и в «Деревнях волости» (сервер проверяет права);
    перенесённое место из списка уходит. Храмы (p:) не переносятся: они в волости своей деревни. */
+/* свёрнут по умолчанию (просьба автора 05.12.2026); при перерисовке — как был */
+const OPEN = (m) => (m.querySelector(':scope > details[open]') ? ' open' : '');
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
   title: L3('Проверить волости 1909 г.', 'Праверыць воласці 1909 г.', 'Check the 1909 volosts'),
@@ -69,7 +71,7 @@ const S = {
         const R = by[uz].sort((a, b) => wName(a[1].w).localeCompare(wName(b[1].w)) || (NM[a[0]] || '').localeCompare(NM[b[0]] || ''));
         return `<details class="vol-card"${Object.keys(by).length <= 2 ? ' open' : ''}><summary><b>${esc(uName(uz))}</b> <span class="mem-none">· ${R.length}</span></summary><ul class="vol-list">${R.map(row).join('')}</ul><p class="mem-none vol-msg" role="status"></p></details>`;
       });
-      mount.innerHTML = `<section class="acct-card vol"><h2>${esc(S.title)} <span class="mem-none">· ${L.length}</span></h2><p class="mem-none">${esc(S.lead)}</p>${blocks.join('') || `<p class="mem-none">${esc(S.done)}</p>`}</section>`;
+      mount.innerHTML = `<details class="acct-card vol adm-lazy"${OPEN(mount)}><summary><h2>${esc(S.title)} <span class="mem-none">· ${L.length}</span></h2></summary><p class="mem-none">${esc(S.lead)}</p>${blocks.join('') || `<p class="mem-none">${esc(S.done)}</p>`}</details>`;
     };
     draw();
     mount.onclick = async (ev) => {   /* «Верно» — место в правильной волости */

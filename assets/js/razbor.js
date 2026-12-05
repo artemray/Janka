@@ -111,13 +111,14 @@ window.JankaRazbor = new Promise((r) => { done_ = r; });
 function draw(box, q, onPage) {
   const per = (q.prices && q.prices.review) || 1;
   let reviewed = q.reviewed | 0, left = q.list.length;
-  const sec = document.createElement('section'); sec.className = 'acct-card mem-acc rz'; sec.id = 'razbor';
-  const head = () => onPage ? `<h2>${esc(S.title)} <span class="mem-n">${left}</span></h2><p class="mem-none">${esc(S.leadPage)}</p>`
-    : `<h2>${esc(S.title)} <span class="mem-n">${left}</span></h2>
-    <p class="mem-none">${esc(q.all ? S.leadAll : S.leadDed)}</p><p class="rz-stat">${esc(S.done(reviewed))}</p>`;
+  /* в «Управлении» раздел свёрнут (просьба автора 05.12.2026); на странице места — открыт */
+  const sec = document.createElement(onPage ? 'section' : 'details'); sec.className = 'acct-card mem-acc rz' + (onPage ? '' : ' adm-lazy'); sec.id = 'razbor';
+  const h2 = () => `<h2>${esc(S.title)} <span class="mem-n">${left}</span></h2>`;
+  const head = () => onPage ? `${h2()}<p class="mem-none">${esc(S.leadPage)}</p>`
+    : `<p class="mem-none">${esc(q.all ? S.leadAll : S.leadDed)}</p><p class="rz-stat">${esc(S.done(reviewed))}</p>`;
   /* по 10 правок на лист (решение автора 01.12.2026; было 30 и «и ещё N») */
   const PER = 10; let page = 0;
-  sec.innerHTML = `<div class="rz-head">${head()}</div><div class="rz-list">${q.list.length ? q.list.map((e, i) => card(e, i, onPage)).join('') : `<p class="mem-none">${esc(S.none)}</p>`}</div>
+  sec.innerHTML = `${onPage ? '' : `<summary>${h2()}</summary>`}<div class="rz-head">${head()}</div><div class="rz-list">${q.list.length ? q.list.map((e, i) => card(e, i, onPage)).join('') : `<p class="mem-none">${esc(S.none)}</p>`}</div>
     <div class="pager rz-pg"></div>`;
   box.appendChild(sec);
   const view = () => {
@@ -129,7 +130,7 @@ function draw(box, q, onPage) {
     pg.querySelectorAll('[data-rp]').forEach((b) => b.addEventListener('click', () => { page += +b.dataset.rp; view(); sec.scrollIntoView({ block: 'start' }); }));
   };
   view();
-  if (location.hash === '#razbor') sec.scrollIntoView({ block: 'start' });
+  if (location.hash === '#razbor') { sec.open = true; sec.scrollIntoView({ block: 'start' }); }
   if (onPage) {
     /* номер записи — переход к ней в таблице этой же страницы без перезагрузки */
     sec.querySelectorAll('.rz-where a[href*="rec="]').forEach((a) => a.addEventListener('click', (ev) => {
@@ -161,7 +162,7 @@ function draw(box, q, onPage) {
       if (b.dataset.v !== 'pass') reviewed++;
       left--;
       c.classList.add('rz-done'); msg.textContent = S.res[r.status] || r.status; msg.className = 'rz-res ok';
-      sec.querySelector('.rz-head').innerHTML = head();
+      sec.querySelector('.rz-head').innerHTML = head(); if (!onPage) sec.querySelector(':scope > summary').innerHTML = h2();
       try { const u = ctx.auth.currentUser.uid; sessionStorage.removeItem('janka-me-' + u); sessionStorage.removeItem('janka-okrecs2'); sessionStorage.removeItem('janka-q-' + u); } catch (x) {}   /* janka-q — «!» на карте */
     } catch (x) { msg.textContent = S.err.any; msg.className = 'rz-res bad'; c.querySelectorAll('button').forEach((y) => { y.disabled = false; }); }
   })));
