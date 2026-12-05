@@ -270,7 +270,7 @@
    }
   },
   {
-   "id": "chislo-zverya",
+   "id": "chislo-zverya-ruchnaja",
    "icon": "img/nagrady/chislo-zverya.webp",
    "name": {
     "ru": "Число зверя",
@@ -283,12 +283,12 @@
     "en": "666 new records. In 1666 the Old Believers awaited the end of the world, and when it did not come they went to Vietka and started new books. It seems you will not stop either."
    },
    "need": {
-    "ru": "Самому, без соавторов, добавить 666 новых записей",
-    "be": "Самому, без сааўтараў, дадаць 666 новых запісаў",
-    "en": "Add 666 new records on your own, without co-authors"
+    "ru": "Самому, без соавторов, вручную проиндексировать 666 новых записей",
+    "be": "Самому, без сааўтараў, уручную праіндэксаваць 666 новых запісаў",
+    "en": "Index 666 new records by hand on your own, without co-authors"
    },
    "cond": {
-    "type": "rowsSolo",
+    "type": "rowsSoloHand",
     "n": 666
    }
   },

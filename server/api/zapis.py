@@ -535,7 +535,14 @@ class Z:
         if w.get('sales', {}).get('coins'): hist.append({'date': '', 'coins': w['sales']['coins'], 'why': 'sale:' + str(w['sales']['n']), 'from': ''})
         pr = self.people_first().get(uid)
         no_r = bool(S(pr[8]).strip()) if pr else False
-        return {'ok': True, 'noRating': no_r, 'claims': self.claim_list(uid), 'role': self.role(uid), 'rank': self.rank(uid), 'lands': self.lands(uid),
+        # счётчики присланных документов для ачивок (как в старом Apps Script; 06.12.2026 — после переезда их не было,
+        # «Число зверя», «Трилогия», «Обоих народов» никому не выдавались): только операции со «Строк» > 0
+        docs = [(S(r[4]), pint(r[7])) for r in (self.by_uid('Операции')(uid) or []) if len(r) > 7 and pint(r[7]) > 0]
+        joint = lambda w: bool(re.search(r'прислали|пополам', w, re.I))
+        solo = [(w, n) for w, n in docs if not joint(w)]
+        hand = [(w, n) for w, n in solo if not re.search(r'\(ИИ|1 за 10', w)]   # «Число зверя» — только ручные строки (решение автора 06.12.2026)
+        cnt = {'rowsSolo': sum(n for _, n in solo), 'docsSolo': len(solo), 'docsJoint': sum(1 for w, _ in docs if joint(w)), 'rowsSoloHand': sum(n for _, n in hand)}
+        return {'ok': True, **cnt, 'noRating': no_r, 'claims': self.claim_list(uid), 'role': self.role(uid), 'rank': self.rank(uid), 'lands': self.lands(uid),
                 'reviewed': w['reviewed'], 'balance': w['balance'], 'earned': w['earned'], 'edits': w['ed'], 'prices': w['p'],
                 'all': g2(w['allUntil']) if w['allUntil'] else None, 'items': w['items'], 'hist': hist}
 
