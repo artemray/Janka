@@ -174,9 +174,31 @@ async def csv_file(request):
     return FileResponse(p, media_type='text/csv; charset=utf-8', headers={'Cache-Control': 'no-cache'})
 
 
+# ---------- достижения людей для «Управления» (05.12.2026): флажки flagi/<UID> → показанные ачивки «a:<id>» ----------
+def nagrady_do(d):
+    u = VH.check_user(d.get('token'))
+    if not u: return {'ok': False, 'err': 'auth'}
+    if ZP.z(DB).rank(u['localId']) != ZP.GK: return {'ok': False, 'err': 'forbidden'}
+    with pool.connection() as con, con.cursor() as cur:
+        cur.execute("SELECT id, dannye->'list' FROM fs_docs WHERE kol = 'flagi' AND udalen IS NULL")
+        out = {}
+        for uid, ls in cur.fetchall():
+            a = [x[2:] for x in (ls or []) if isinstance(x, str) and x.startswith('a:')]
+            if a: out[uid] = a
+    return {'ok': True, 'nagrady': out}
+
+
+async def nagrady(request):
+    try: d = json.loads(await request.body() or b'{}')
+    except ValueError: return JSONResponse({'ok': False, 'err': 'data'}, status_code=400)
+    try: res = await run_in_threadpool(nagrady_do, d)
+    except Exception as e: res = {'ok': False, 'err': 'server', 'msg': str(e)[:200]}
+    return JSONResponse(res, headers={'Cache-Control': 'no-store'})
+
+
 async def poisk_geo(request):
     return JSONResponse(await run_in_threadpool(PS.geo), headers={'Cache-Control': 'no-store'})
 
 
-app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove), Route('/api/poisk', poisk), Route('/api/poisk/geo', poisk_geo), Route('/api/vladenija', vladenija), Route('/api/tablica', tablica, methods=['POST']), Route('/api/csv', csv_file), Route('/api/janka', janka, methods=['POST'])],
+app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove), Route('/api/poisk', poisk), Route('/api/poisk/geo', poisk_geo), Route('/api/vladenija', vladenija), Route('/api/tablica', tablica, methods=['POST']), Route('/api/csv', csv_file), Route('/api/nagrady', nagrady, methods=['POST']), Route('/api/janka', janka, methods=['POST'])],
                 middleware=[Middleware(GZipMiddleware, minimum_size=2000), Middleware(CORSMiddleware, allow_origins=['https://jankaby.com', 'https://www.jankaby.com', 'https://artemray.github.io', 'http://localhost:8765'], allow_methods=['GET', 'POST'])])

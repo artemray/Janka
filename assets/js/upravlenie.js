@@ -2,6 +2,20 @@
    Люди и сословия, начисление монет, правки, воспоминания (vosp.js → #adm-mem), посещения (GoatCounter).
    Данные — Apps Script (window.JANKA_EDITS): action admin / setRank / credit. */
 let ctx;
+/* достижения людей (05.12.2026): сервер /api/nagrady — показанные человеку ачивки (флажки «a:<id>»), названия — data/nagrady.json */
+let ACH = null, ACHL = {};
+async function achLoad() {
+  try {
+    const [r, L] = await Promise.all([fetch('https://api.jankaby.com/api/nagrady', { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ token: await ctx.auth.currentUser.getIdToken() }) }).then((x) => x.json()), loadJSON('data/nagrady.json')]);
+    (L.list || []).forEach((a) => { ACHL[a.id] = a; }); ACH = (r && r.nagrady) || {};
+  } catch (e) { ACH = {}; }
+}
+const achCell = (uid) => {
+  if (!ACH) return '<small>…</small>';
+  const a = (ACH[uid] || []).filter((i) => ACHL[i]); if (!a.length) return '<small>—</small>';
+  return a.map((i) => { const x = ACHL[i], nm = (x.name && x.name.ru) || i;
+    return /^img\//.test(x.icon || '') ? `<img src="${esc(x.icon)}" alt="${esc(nm)}" title="${esc(nm)}" loading="lazy">` : `<span title="${esc(nm)}">★</span>`; }).join('');
+};
 const box = document.getElementById('adm'), msg = document.getElementById('adm-msg');
 const money = (g) => (window.JankaMoney ? window.JankaMoney(g, 1) : g + ' гр.');
 async function api(action, extra) {
@@ -270,10 +284,10 @@ function draw(d) {
     <div class="adm-find"><input type="search" id="ppl-q" placeholder="Имя, @тег, почта или владение" autocomplete="off" value="${esc(PPL.q)}">
       <select id="ppl-r"><option value="">все сословия</option>${['великий князь', 'староста', 'державца', 'шляхтич', 'крестьянин'].map((r) => `<option${PPL.r === r ? ' selected' : ''}>${r}</option>`).join('')}<option value="*"${PPL.r === '*' ? ' selected' : ''}>все, кроме крестьян</option></select>
       <span class="mem-none" id="ppl-n"></span></div>
-    <div class="tablebox"><table class="adm-t adm-ppl"><thead><tr><th>Человек</th><th>Сословие</th><th>Впервые</th><th>Последний раз</th><th>Владения</th><th class="num" title="внесено · ждут · отклонено">Правки</th><th class="num">Разобрал</th><th class="num">Баланс</th><th></th></tr></thead>
+    <div class="tablebox"><table class="adm-t adm-ppl"><thead><tr><th>Человек</th><th>Сословие</th><th>Впервые</th><th>Последний раз</th><th title="Полученные достижения (показанные человеку на странице аккаунта)">Достижения</th><th>Владения</th><th class="num" title="внесено · ждут · отклонено">Правки</th><th class="num">Разобрал</th><th class="num">Баланс</th><th></th></tr></thead>
     <tbody>${P.map((p) => `<tr data-uid="${esc(p.uid)}" data-r="${esc(p.rank)}" data-s="${esc(norm([p.name, p.tag || '', p.email, (p.lands || []).map(landName).join(' ')].join(' ')))}"><td><b>${esc(p.name || '—')}</b>${p.tag ? ` <small class="p-tag" title="${p.tagChanged ? 'тег выбран самим человеком' : 'тег сделан сайтом из имени'}">${esc(tagAt(p))}</small>` : ''}<br><small>${esc(p.email)}</small><br><small class="p-uid" tabindex="0" title="UID — нажмите, чтобы скопировать">${esc(p.uid)}</small></td>
       <td>${p.rank === 'великий князь' ? `<span class="wal-rank">${esc(rankName(p.rank, p.sex))}</span>` : `<select data-rank>${[['', 'крестьянин'], ['шляхтич', 'шляхтич'], ['державца', 'державца'], ['староста', 'староста']].map(([v, n]) => `<option value="${v}"${p.rank === n ? ' selected' : ''}>${esc(rankName(n, p.sex))}</option>`).join('')}</select>`}</td>
-      <td class="nowrap">${esc(fmtD(p.first))}</td><td class="nowrap">${esc(fmtD(p.last))}</td>
+      <td class="nowrap">${esc(fmtD(p.first))}</td><td class="nowrap">${esc(fmtD(p.last))}</td><td class="adm-ach" data-ach>${achCell(p.uid)}</td>
       <td class="adm-lands">${p.rank === 'крестьянин' ? '<small>—</small>' : `${(p.lands || []).map((t) => `<span class="adm-land" data-t="${esc(t)}">${landLink(t)}<button type="button" title="убрать" data-rm>×</button></span>`).join('')}${p.rank === 'староста' ? '<input list="adm-uezdy" placeholder="+ уезд" data-add>' : p.rank === 'державца' ? '<input list="adm-volosti" placeholder="+ волость" data-add>' : ''}<input list="adm-places" placeholder="+ деревня или храм (и не на карте)" data-add>`}</td>
       <td class="num">${p.accepted} · ${p.pending} · ${p.rejected}</td><td class="num">${p.reviewed || 0}</td><td class="num nowrap">${esc(money(p.balance))}</td>
       <td><button type="button" class="linkbtn" data-pay>+ монеты</button></td></tr>`).join('')}</tbody></table></div>
@@ -283,6 +297,7 @@ function draw(d) {
     <div class="pager" id="ppl-pg"></div>
     <p class="mem-none">${P.length} чел. · старост: ${P.filter((p) => p.rank === 'староста').length} · державцев: ${P.filter((p) => p.rank === 'державца').length} · шляхтичей: ${P.filter((p) => p.rank === 'шляхтич').length} · крестьян: ${peasants}</p>
   `;
+  if (!ACH) achLoad().then(() => el.querySelectorAll('tr[data-uid] [data-ach]').forEach((td) => { td.innerHTML = achCell(td.closest('tr').dataset.uid); }));
   el.querySelectorAll('[data-rank]').forEach((sel) => sel.addEventListener('change', async () => {
     sel.disabled = true;
     try { const r = await api('setRank', { uid: sel.closest('tr').dataset.uid, rank: sel.value }); if (r.ok) { CLAIMS = r.claims || []; await osmFill(r.people); draw(r); syncDedichy(r.people); } else { alertRow(sel, r.err, r.msg); sel.disabled = false; } }
