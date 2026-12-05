@@ -28,7 +28,11 @@ const badge = (a) => (/^img\//.test(a.icon || '') ? `<img src="${esc(a.icon)}" a
   : `<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">${ICON[a.icon] || ICON.star}</svg>`);
 
 let ctx, LIST = null, extra = null;
-async function list() { if (!LIST) { try { LIST = (await loadJSON('data/nagrady.json')).list || []; } catch (e) { LIST = []; } } return LIST; }
+/* список не загрузился (сайт как раз обновлялся, сеть мигнула) — ещё две попытки и без запоминания пустого: иначе блок «Достижения» пропадал до перезагрузки (06.12.2026) */
+async function list() {
+  for (let i = 0; !LIST && i < 3; i++) { try { LIST = (await loadJSON('data/nagrady.json')).list || null; } catch (e) { await new Promise((r) => setTimeout(r, 1500 * (i + 1))); } }
+  return LIST || [];
+}
 
 /* сколько у человека по каждому типу условия */
 function counts(m, u, ex) {
@@ -101,7 +105,7 @@ async function syncFlags(u) {
     const F = await import(window.JANKA_FS), db = F.getFirestore(ctx.app), ref = F.doc(db, 'flagi', u.uid);
     let loc = []; try { loc = JSON.parse(localStorage.getItem('janka-flags') || '[]'); } catch (e) {}
     const s = await F.getDoc(ref), srv = (s.exists() && s.data().list) || [];
-    const all = [...new Set([...srv, ...loc])].slice(0, 50);
+    const all = [...new Set([...srv, ...loc])].slice(-200);   /* было 50 с начала, а addFlags — 50 с конца: при росте числа ачивок флажки могли теряться (06.12.2026) */
     if (all.length !== loc.length) try { localStorage.setItem('janka-flags', JSON.stringify(all)); } catch (e) {}
     if (all.length !== srv.length) await F.setDoc(ref, { list: all });
   } catch (e) { flagsSynced = false; }
@@ -109,7 +113,7 @@ async function syncFlags(u) {
 /* дописать флажки (браузер + сервер) — в т. ч. «a:<id>» — показанные ачивки (03.12.2026) */
 async function addFlags(u, add) {
   let loc = []; try { loc = JSON.parse(localStorage.getItem('janka-flags') || '[]'); } catch (e) {}
-  const all = [...new Set([...loc, ...add])].slice(-50);
+  const all = [...new Set([...loc, ...add])].slice(-200);
   if (all.length === loc.length) return;
   try { localStorage.setItem('janka-flags', JSON.stringify(all)); } catch (e) {}
   if (!window.JANKA_FS) return;
