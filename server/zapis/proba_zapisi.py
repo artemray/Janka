@@ -180,8 +180,10 @@ r = call(D, 'volostEdit', w=W, place=V4, op='check', name='Проба'); vv = r.
 check('volostEdit check: «Верно»', r, r.get('ok') and vv.get('ok', {}).get(V4) == W and vv.get('add', {}).get(V4) == W and vv.get('del') == r0.get('volosti', {}).get('del'))
 r = call(D, 'volostEdit', w=W + '-net', place=V4, op='check'); check('volostEdit check: чужая волость', r, not r.get('ok') and r.get('err') in ('forbidden', 'data'), r.get('err', ''))
 r = call(D, 'volostEdit', w=W, place=V3, op='remove'); check('volostEdit: занятую не убрать', r, not r.get('ok') and r.get('err') in ('owned', 'records', 'mentions', 'memories'), r.get('err', ''))
-r = call(D, 'volostNew', w=W, ru='Пробный хутор', slug='probny-hutar', why='проба: упомянут в ревизии 1834 года, лист 12', lat=53.7, lng=27.3)
+r = call(D, 'volostNew', w=W, ru='Пробный хутор', be='Пробны хутар', slug='probny-hutar', why='проба: упомянут в ревизии 1834 года, лист 12', lat=53.7, lng=27.3)
 check('volostNew: новый хутор', r, r.get('ok') and r.get('target', '').startswith('v:probny-hutar'))
+r = call(D, 'volostNew', w=W, ru='Хутор без точки', be='Хутар без пункта', slug='hutar-bez', why='проба: без координат — должен быть отказ', lat='', lng='')
+check('volostNew: без точки — отказ', r, r.get('err') == 'coords')
 
 # ---------- 6. назначения ----------
 r = call(GK, 'appointInfo'); check('appointInfo (князь)', r, r.get('ok') and r.get('uezds') == ['*'])

@@ -1158,6 +1158,8 @@ function samePlaceNear(names, lat, lng) {
 function volostNew(d, u) {
   const w = s(d.w, 80).replace(/^w:/, ''), ru = s(d.ru, 120).trim(), why = s(d.why, 500).trim();
   if (!/^[a-z0-9-]+$/.test(w) || ru.length < 2) return { ok: false, err: 'data' };
+  if (s(d.be, 120).trim().length < 2) return { ok: false, err: 'be' };   /* 05.12.2026: название по-белорусски и точка обязательны (решение автора) */
+  { const la = +d.lat, lo = +d.lng; if (!(la > 45 && la < 60 && lo > 18 && lo < 40)) return { ok: false, err: 'coords' }; }
   if (why.length < 15) return { ok: false, err: 'why' };
   if (!canVolost(u.localId, w)) return { ok: false, err: 'forbidden' };
   { const same = samePlaceNear([ru, s(d.be, 120)], +d.lat, +d.lng); if (same) return { ok: false, err: 'dup', target: same }; }   /* та же деревня в той же точке */
