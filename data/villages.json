@@ -26684,6 +26684,16 @@
      "be": "спіс 1916",
      "en": "list 1916"
     }
+   },
+   {
+    "key": "azr-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 800,
+    "households": 105,
+    "m": 420,
+    "f": 380
    }
   ],
   "page": true,
@@ -26704,10 +26714,20 @@
   "lat": 53.623451,
   "lng": 27.714859,
   "parish": "palany",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "uzl-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 525,
+    "households": 79,
+    "m": 286,
+    "f": 239
+   }
+  ],
   "page": true,
-  "alt": "Узляны Вузляны Uzlany Uzliany Vuzliany Поляны Паляны Palany Polany",
-  "manual": true
+  "alt": "Узляны Вузляны Uzlany Uzliany Vuzliany Поляны Паляны Palany Polany"
  },
  {
   "id": "zuki-rakau",

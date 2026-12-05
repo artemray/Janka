@@ -1,0 +1,19 @@
+{
+ "key": "uzl-rev-1795-20261205-221933",
+ "doc": "uzl-rev-1795",
+ "credit": [
+  {
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1",
+   "coins": 175,
+   "why": "ревизская сказка (вручную): 525 уникальных строк, 1 за 3",
+   "place": "v:uzlany",
+   "rows": 525
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:uzlany",
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "_": "РС 1795 Узляны (Kanstancin Ładućka, ручная, 05.12.2026; вход — /home/claude/work/rk1795_conv.py; «Польск.» дописан после импорта из колонок «(лац.)»; «1811м/1816ж», «сямейства», «нататкі» и даты — пометки исследователя, не выводятся)",
+ "key": "uzl-rev",
+ "prefix": "UZL",
+ "year": 1795,
+ "volost": "piarezyrskaja",
+ "prevYear": null,
+ "places": [
+  {
+   "id": "uzlany",
+   "ru": "Узляны",
+   "be": "Узляны",
+   "as": [
+    "Узляны"
+   ]
+  }
+ ],
+ "doc": {
+  "code": "(шифр не установлен)",
+  "srcDoc": "Ревизская сказка",
+  "leaves": "",
+  "link": "",
+  "title": {
+   "ru": "Ревизская сказка деревни Узляны",
+   "be": "Рэвізская казка вёскі Узляны",
+   "en": "Revision list of the village of Uzlany"
+  },
+  "subtitle": {
+   "ru": "Ревизская сказка 1795 · Игуменский уезд",
+   "be": "Рэвізская казка 1795 · Ігуменскі павет",
+   "en": "Revision list 1795 · Ihumień district"
+  },
+  "description": {
+   "ru": "Ревизская сказка 1795 года деревни Узляны Игуменского уезда (Пережирская волость; ныне Пуховичский район): 79 дворов, 525 человек; кадры FamilySearch 353–431. Ручной индекс Kanstancin Ładućka: каждый человек с возрастом, родством и занятием (хлебопашец, чернорабочий…); в колонке «Польск.» — параллельная польская запись. Записи даны как в источнике, «(?)» — неуверенное чтение.",
+   "be": "Рэвізская казка 1795 года вёскі Узляны Ігуменскага павета (Пяражырская воласць; цяпер Пухавіцкі раён): 79 двароў, 525 чалавек; кадры FamilySearch 353–431. Ручны індэкс Kanstancin Ładućka: кожны чалавек з узростам, сваяцтвам і заняткам (хлебопашец, чернорабочий…); у калонцы «Польск.» — паралельны польскі запіс. Запісы дадзены як у крыніцы, «(?)» — няўпэўненае чытанне.",
+   "en": "The 1795 revision list of the village of Uzlany, Ihumień district (Piarežyr volost; today Puchavičy district): 79 households, 525 people; FamilySearch frames 353–431. Manual index by Kanstancin Ładućka: every person with age, relationship and occupation (ploughman, labourer…); the “Polish” column gives the parallel Polish entry. Records are as in the source, “(?)” marks an uncertain reading."
+  },
+  "what": {
+   "ru": "ревизская сказка 1795",
+   "be": "рэвізская казка 1795",
+   "en": "revision list 1795"
+  }
+ }
+}
