@@ -325,11 +325,12 @@ class Z:
 
     def prices(self):
         def f():
-            p = {'month': 240, 'item': 60, 'edit': 1, 'review': 1, 'table': 20, 'tableOff': 25}
+            p = {'month': 240, 'item': 60, 'edit': 1, 'review': 1, 'table': 20, 'tableOff': 25, 'myto': 30}
             for r in self.R('Цены'):
                 k, v = S(r[0]).strip(), max(0, pint(r[1]))
                 if k == 'месяц': p['month'] = v
                 elif k == 'таблица': p['table'] = v
+                elif k == 'мыто, %': p['myto'] = min(v, 90)
                 elif k == 'скидка за все разделы, %': p['tableOff'] = min(v, 90)
                 elif k == 'храм или место': p['item'] = v
                 elif k == 'за правку': p['edit'] = v
@@ -414,6 +415,28 @@ class Z:
         c['coins'] = math.floor(c['frac'] + 1e-9)
         return c
 
+    def table_sales(self, uid, r=None, ls=None):
+        """продажи таблиц (05.12.2026), как tableSales в Apps Script: мыто сгорает; державца 1 %, староста 0,5 %; вкладчикам — остаток поровну"""
+        r = r or self.rank(uid); my = {self.toV(x) for x in (ls if ls is not None else self.lands(uid))}
+        T = site_json('data/tablicy.json', {}) or {}; p = self.prices(); vk = max(0, 100 - p.get('myto', 30) - SHARE['w'] - SHARE['u'])
+        c = {'n': 0, 'frac': 0, 'coins': 0}
+        for a in self.R('Доступ'):
+            what, coins = S(a[3]), pint(a[5])
+            if not what.startswith('t:') or coins <= 0 or S(a[1]) == uid: continue
+            i = what[2:]
+            mem = [k for k, e in T.items() if e.get('b') == i[4:]] if i.startswith('vse:') else ([i] if i in T else [])
+            if not mem: continue
+            g = 0
+            for k in mem:
+                e = T[k]; part = coins / len(mem); t = self.toV(e.get('place') or ''); to = e.get('to') or []
+                pct = vk / len(to) if uid in to else 0
+                if t and r in ('державца', 'староста') and self.volost_of(t) in my: pct += SHARE['w']
+                if t and r == 'староста' and self.uezd_of(t) in my: pct += SHARE['u']
+                g += part * pct / 100
+            if g > 0: c['n'] += 1; c['frac'] += g
+        c['coins'] = math.floor(c['frac'] + 1e-9)
+        return c
+
     def vol_added(self, uid):
         def f():
             last, n = {}, {}
@@ -458,8 +481,9 @@ class Z:
         land = self.land_income(uid)
         vols = self.vol_added(uid)
         share = self.doc_share(uid)
+        sales = self.table_sales(uid)
         minus = self.checked_info()['minus'].get(uid, 0)
-        earned = (ed['accepted'] - ed.get('free', 0) - minus + mems + vols) * p['edit'] + land['coins'] + share['coins']
+        earned = (ed['accepted'] - ed.get('free', 0) - minus + mems + vols) * p['edit'] + land['coins'] + share['coins'] + sales['coins']
         ops_sum = sum(o['coins'] for o in ops); spent = sum(a['coins'] for a in acc)
         now = dt.datetime.now(UTC)
         all_until, items = None, []
@@ -468,7 +492,7 @@ class Z:
                 t = jdate(a['until']) if a['until'] else None
                 if t and t > now and (not all_until or t > all_until): all_until = t
             elif not a['until'] or ((jdate(a['until']) or now) > now): items.append(a['what'])
-        return {'p': p, 'ed': ed, 'ops': ops, 'acc': acc, 'reviewed': reviewed, 'mems': mems, 'vols': vols, 'land': land, 'share': share,
+        return {'p': p, 'ed': ed, 'ops': ops, 'acc': acc, 'reviewed': reviewed, 'mems': mems, 'vols': vols, 'land': land, 'share': share, 'sales': sales,
                 'minus': minus, 'earned': earned, 'balance': earned + ops_sum - spent, 'allUntil': all_until, 'items': items}
 
     # ---------- заявки ----------
@@ -508,6 +532,7 @@ class Z:
         if w['vols']: hist.append({'date': '', 'coins': w['vols'] * w['p']['edit'], 'why': 'vols:' + str(w['vols']), 'from': ''})
         if w['minus']: hist.append({'date': '', 'coins': -w['minus'] * w['p']['edit'], 'why': 'fixed:' + str(w['minus']), 'from': ''})
         if w['share']['coins']: hist.append({'date': '', 'coins': w['share']['coins'], 'why': 'share:' + str(w['share']['n']), 'from': ''})
+        if w.get('sales', {}).get('coins'): hist.append({'date': '', 'coins': w['sales']['coins'], 'why': 'sale:' + str(w['sales']['n']), 'from': ''})
         pr = self.people_first().get(uid)
         no_r = bool(S(pr[8]).strip()) if pr else False
         return {'ok': True, 'noRating': no_r, 'claims': self.claim_list(uid), 'role': self.role(uid), 'rank': self.rank(uid), 'lands': self.lands(uid),

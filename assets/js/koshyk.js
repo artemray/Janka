@@ -134,9 +134,9 @@ window.JankaApi = (a, x) => api(a, x);
    (action kupitTablicu), потом сразу скачивание. bundle — 'p:<храм>': «Все разделы» со скидкой. */
 const TBS = {
   buy: (n) => L3(`Купить за ${n} ${plural(n, 'грош', 'гроша', 'грошей')}`, `Купіць за ${n} ${plural(n, 'грош', 'грошы', 'грошаў')}`, `Buy for ${n} grosze`),
-  lead: L3('Таблица платная: один раз купили — скачиваете сколько угодно, Excel и файл для ИИ. Плата идёт тем, кто прислал индекс, и держателям мест.',
-    'Табліца платная: адзін раз купілі — спампоўваеце колькі заўгодна, Excel і файл для ШІ. Плата ідзе тым, хто даслаў індэкс, і трымальнікам месцаў.',
-    'The table is paid: buy once and download any time, Excel and the AI file. The payment goes to those who sent the index and to the holders of the places.'),
+  lead: L3('Таблица платная: один раз купили — скачиваете сколько угодно, Excel и файл для ИИ. Из платы 30 % — мыто, сгорает; остальное — тем, кто прислал индекс, и державце со старостой.',
+    'Табліца платная: адзін раз купілі — спампоўваеце колькі заўгодна, Excel і файл для ШІ. З платы 30 % — мыта, згарае; астатняе — тым, хто даслаў індэкс, і дзяржаўцу са старастам.',
+    'The table is paid: buy once and download any time, Excel and the AI file. 30 % of the price is toll and burns; the rest goes to those who sent the index and to the derzhavtsa and starosta.'),
   bal: (n) => L3(`У вас ${n} ${plural(n, 'грош', 'гроша', 'грошей')}.`, `У вас ${n} ${plural(n, 'грош', 'грошы', 'грошаў')}.`, `You have ${n} grosze.`),
   money: L3('Не хватает грошей. Их дают за правки, воспоминания и присланные документы.', 'Не хапае грошаў. Іх даюць за праўкі, успаміны і дасланыя дакументы.', 'Not enough grosze. You earn them for corrections, memories and documents you send.'),
   all: L3('Все разделы', 'Усе раздзелы', 'All sections'),
@@ -482,6 +482,7 @@ function whyText(w) {
   if ((m = /^places:(\d+)$/.exec(w))) return S.whyPlaces(m[1]);
   if ((m = /^vols:(\d+)$/.exec(w))) return S.whyVols(m[1]);
   if ((m = /^share:(\d+)$/.exec(w))) return S.whyShare(m[1]);
+  if ((m = /^sale:(\d+)$/.exec(w))) return L3(`ваша доля с продаж таблиц: ${m[1]}`, `ваша доля з продажаў табліц: ${m[1]}`, `your share of table sales: ${m[1]}`);
   if ((m = /^fixed:(\d+)$/.exec(w))) return S.whyFixed(m[1]);
   return w;
 }

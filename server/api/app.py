@@ -10,6 +10,7 @@ from psycopg_pool import ConnectionPool
 from starlette.applications import Starlette
 from starlette.middleware import Middleware
 from starlette.middleware.cors import CORSMiddleware
+from starlette.middleware.gzip import GZipMiddleware
 from starlette.responses import JSONResponse, Response
 from starlette.routing import Route
 from starlette.concurrency import run_in_threadpool
@@ -144,9 +145,38 @@ async def tablica(request):
     return Response(res['file'], media_type=res['type'], headers={'Cache-Control': 'no-store', 'Content-Disposition': f"attachment; filename*=UTF-8''{quote(res['name'])}"})
 
 
+# ---------- записи сайта (CSV) — только с сервера (05.12.2026, задача «скрыть копии записей», шаги 1–2) ----------
+# GET /api/csv?f=data/…/x.csv&v=<версия сайта>. Пока всем (JANKA_OPEN); проверка доступа — потом, здесь.
+# Копия репозитория /srv/janka/repo обновляется раз в 5 минут; новая версия сайта (v) — сразу (не чаще раза в 20 с).
+import subprocess, threading, time
+from starlette.responses import FileResponse
+CSV_OK = re.compile(r'^data/[A-Za-z0-9_./-]+\.csv$')
+_rf = {'v': '', 't': 0.0}
+_rf_lock = threading.Lock()
+
+
+def repo_fresh(v):
+    if not v or v == _rf['v'] or time.time() - _rf['t'] < 20: return
+    with _rf_lock:
+        if v == _rf['v'] or time.time() - _rf['t'] < 20: return
+        _rf['t'] = time.time()
+        r = subprocess.run('git -C /srv/janka/repo fetch -q --depth=1 origin main && git -C /srv/janka/repo reset -q --hard origin/main', shell=True, timeout=60)
+        if r.returncode == 0: _rf['v'] = v
+
+
+async def csv_file(request):
+    f = request.query_params.get('f', ''); v = request.query_params.get('v', '')[:40]
+    if not CSV_OK.match(f) or '..' in f: return JSONResponse({'ok': False, 'err': 'data'}, status_code=400)
+    try: await run_in_threadpool(repo_fresh, v)
+    except Exception: pass
+    p = os.path.realpath(os.path.join('/srv/janka/repo', f))
+    if not p.startswith('/srv/janka/repo/data/') or not os.path.isfile(p): return JSONResponse({'ok': False, 'err': 'nofile'}, status_code=404)
+    return FileResponse(p, media_type='text/csv; charset=utf-8', headers={'Cache-Control': 'no-cache'})
+
+
 async def poisk_geo(request):
     return JSONResponse(await run_in_threadpool(PS.geo), headers={'Cache-Control': 'no-store'})
 
 
-app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove), Route('/api/poisk', poisk), Route('/api/poisk/geo', poisk_geo), Route('/api/vladenija', vladenija), Route('/api/tablica', tablica, methods=['POST']), Route('/api/janka', janka, methods=['POST'])],
-                middleware=[Middleware(CORSMiddleware, allow_origins=['https://jankaby.com', 'https://www.jankaby.com', 'https://artemray.github.io', 'http://localhost:8765'], allow_methods=['GET', 'POST'])])
+app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove), Route('/api/poisk', poisk), Route('/api/poisk/geo', poisk_geo), Route('/api/vladenija', vladenija), Route('/api/tablica', tablica, methods=['POST']), Route('/api/csv', csv_file), Route('/api/janka', janka, methods=['POST'])],
+                middleware=[Middleware(GZipMiddleware, minimum_size=2000), Middleware(CORSMiddleware, allow_origins=['https://jankaby.com', 'https://www.jankaby.com', 'https://artemray.github.io', 'http://localhost:8765'], allow_methods=['GET', 'POST'])])

@@ -98,10 +98,11 @@ const POISK_VER = ((document.currentScript && document.currentScript.src) || '')
      сервер не ответил за 4 с — прежний путь (указатель в браузере) */
   let SRV = null;
   if (!params.get('build') && typeof apiOn === 'function' && apiOn()) {
-    const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 4000);
+    const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), JANKA_LOCAL ? 4000 : 12000);
     try { const r = await fetch(`${JANKA_API}/api/poisk/geo`, { signal: ctl.signal, cache: 'no-store' }); if (r.ok) SRV = await r.json(); } catch (e) { SRV = null; } finally { clearTimeout(tm); }
   }
   let idxOk = !!SRV;
+  if (!params.get('build') && !SRV && !JANKA_LOCAL) { serverDown(); $('count').textContent = ''; return; }   /* поиск — только сервером (05.12.2026) */
   if (!params.get('build') && !SRV) {
     try {
       const r = await fetch(`data/poisk/idx.json${POISK_VER ? '?v=' + POISK_VER : ''}`);

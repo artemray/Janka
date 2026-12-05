@@ -295,8 +295,23 @@ async function osmNames(keys) {
   const m = await OSM_NAMES;
   return Object.fromEntries(need.filter((k) => m[k]).map((k) => [k, m[k]]));
 }
+/* записи — только с сервера (05.12.2026, задача «скрыть копии записей»): CSV сайта отдаёт api.jankaby.com, Google — тоже через сервер.
+   Локально (localhost: сборка указателя, проверки чатов) — файлы рядом, как раньше. Сервер недоступен — плашка, без запасного пути. */
+const JANKA_LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:';
+const SITE_V = ((document.querySelector('script[src*="common.js"]') || {}).src || '').replace(/^.*[?&]v=([\w-]+).*$/, '$1');
+const dataURL = (url) => (!JANKA_LOCAL && /^data\/.+\.csv$/.test(url) ? `https://api.jankaby.com/api/csv?f=${encodeURIComponent(url)}&v=${encodeURIComponent(SITE_V)}` : bust(url));
+let SRV_DOWN = false;
+function serverDown() {
+  if (SRV_DOWN) return; SRV_DOWN = true;
+  const L = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
+  const d = document.createElement('div'); d.className = 'srv-down'; d.setAttribute('role', 'alert');
+  d.textContent = L('Сервер с записями сейчас не отвечает — записи появятся, когда он заработает. Обновите страницу через минуту.', 'Сервер з запісамі зараз не адказвае — запісы з’явяцца, калі ён запрацуе. Абнавіце старонку праз хвіліну.', 'The records server is not responding — records will appear once it is back. Reload the page in a minute.');
+  (document.querySelector('main') || document.body).prepend(d);
+}
 async function loadCSV(url) {
-  const r = await fetch(bust(url), { cache: 'no-cache' }); if (!r.ok) throw new Error(url);
+  let r;
+  try { r = await fetch(dataURL(url), { cache: 'no-cache' }); } catch (e) { if (!JANKA_LOCAL) serverDown(); throw e; }
+  if (!r.ok) { if (!JANKA_LOCAL && r.status >= 500) serverDown(); throw new Error(url); }
   const rows = parseCSV(await r.text());
   /* записи документов без Google-таблицы: внесённые правки — поверх запасной копии (решение автора 02.12.2026) */
   if (rows.length && 'ID' in rows[0]) { await fixReady(); fixApply(rows); }
@@ -314,7 +329,7 @@ const sheetXLSX = (id) => `https://docs.google.com/spreadsheets/d/${id}/export?f
 const JANKA_API = 'https://api.jankaby.com';
 const apiOn = () => { try { return localStorage.getItem('janka-api') !== 'off'; } catch (e) { return true; } };
 async function loadSheetApi(id, name, needCol, where) {
-  const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 4000);
+  const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), JANKA_LOCAL ? 4000 : 15000);
   try {
     const q = new URLSearchParams({ id, list: name }); if (where) q.set('where', where);
     const r = await fetch(`${JANKA_API}/api/list?${q}`, { signal: ctl.signal, cache: 'no-store' });
@@ -325,6 +340,7 @@ async function loadSheetApi(id, name, needCol, where) {
   } finally { clearTimeout(tm); }
 }
 async function loadSheet(id, name, needCol, where) {
+  if (!JANKA_LOCAL) return loadSheetApi(id, name, needCol, where);   /* Google — только через сервер (05.12.2026) */
   if (apiOn()) { try { return await loadSheetApi(id, name, needCol, where); } catch (e) { /* сервер недоступен — Google */ } }
   const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 10000);
   try {
