@@ -1,0 +1,19 @@
+{
+ "key": "lgs-rev-1816-20261205-014949",
+ "doc": "lgs-rev-1816",
+ "credit": [
+  {
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3",
+   "coins": 73,
+   "why": "ревизская сказка (вручную): 219 уникальных строк, 1 за 3",
+   "place": "v:lohauskaja-slabada",
+   "rows": 219
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:lohauskaja-slabada",
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3"
+  }
+ ]
+}

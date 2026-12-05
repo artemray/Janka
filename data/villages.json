@@ -39,6 +39,16 @@
     "households": 29,
     "m": 124,
     "f": 103
+   },
+   {
+    "key": "lgs-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 219,
+    "households": 35,
+    "m": 120,
+    "f": 99
    }
   ],
   "page": true,
