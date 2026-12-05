@@ -1,0 +1,19 @@
+{
+ "key": "kosna-20261205-190450",
+ "doc": "kosna",
+ "credit": [
+  {
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1",
+   "coins": 12,
+   "why": "метрические книги 1913–1914 (вручную): 36 уникальных строк, 1 за 3",
+   "place": "p:kosna",
+   "rows": 36
+  }
+ ],
+ "appoint": [
+  {
+   "land": "p:kosna",
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1"
+  }
+ ]
+}

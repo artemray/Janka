@@ -3633,5 +3633,30 @@
   "icon": "img/michalova-carkva-icon.webp",
   "page": true,
   "alt": "Михалёво Михалево Міхалёва Michalova Michałewo Михалёвская Михалевская униатская церковь царква Бортниковская волость Бобруйский уезд Бобруйский район"
+ },
+ {
+  "id": "kosna",
+  "name": {
+   "ru": "Косна",
+   "be": "Косная",
+   "en": "Kośna"
+  },
+  "church": {
+   "ru": "Церковь Святого Николая",
+   "be": "Царква Святога Мікалая",
+   "en": "Church of St Nicholas"
+  },
+  "rite": "east",
+  "lat": 52.562778,
+  "lng": 23.256389,
+  "coverage": 1,
+  "years": "1914",
+  "stats": {
+   "d": 36
+  },
+  "icon": "img/kosna-icon.webp",
+  "page": true,
+  "alt": "Косна Косьна Косная Kośna Kosna Даши Dasze Дубяжин Dubiażyn церковь царква cerkiew Святого Николая Бельский уезд Подляское воеводство Польша",
+  "selective": true
  }
 ]

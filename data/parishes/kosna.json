@@ -1,0 +1,52 @@
+{
+ "id": "kosna",
+ "name": {
+  "ru": "Косна",
+  "be": "Косная",
+  "en": "Kośna"
+ },
+ "church": {
+  "ru": "Косненская церковь · Бельский уезд",
+  "be": "Косненская царква · Бельскі павет",
+  "en": "Kośna church · Bielsk district"
+ },
+ "rite": "east",
+ "panorama": "img/kosna-panorama.webp",
+ "description": {
+  "ru": "Церковь Святого Николая в деревне Косна (Косьна) Дубяжинской волости Бельского уезда Гродненской губернии, ныне Подляское воеводство, Польша. Приход был униатским, с 1838 года православный; нынешний храм построен в 1881 году на месте прежнего. В индексе — умершие за 1914 год: 36 записей по деревням Даши, Молочки, Жуки, Погребы и Петровщина. Ручной индекс; записи переданы как в книге.",
+  "be": "Царква Святога Мікалая ў вёсцы Косная (Косьна) Дубяжынскай воласці Бельскага павета Гродзенскай губерні, цяпер Падляшскае ваяводства, Польшча. Парафія была уніяцкай, з 1838 года праваслаўная; цяперашні храм пастаўлены ў 1881 годзе на месцы ранейшага. У індэксе — памерлыя за 1914 год: 36 запісаў па вёсках Даши, Молочки, Жуки, Погребы і Петровщина. Ручны індэкс; запісы перададзены як у кнізе.",
+  "en": "Church of St Nicholas in the village of Kośna, Dubiażyn volost, Bielsk district, Hrodna governorate, now Podlaskie Voivodeship, Poland. Originally a Uniate parish, Orthodox from 1838; the present church was built in 1881 in place of an earlier one. The index covers deaths of 1914: 36 entries from five villages of the parish. Manual index; entries as written in the book."
+ },
+ "records": {
+  "pogrebenija": "data/parishes/kosna/pogrebenija.csv"
+ },
+ "downloads": [],
+ "finds": [],
+ "sources": [
+  {
+   "code": "ГАБ, 4-541-24",
+   "years": "1914",
+   "records": "погребения 36",
+   "link": ""
+  }
+ ],
+ "alt": "Косна Косьна Косная Kośna Kosna Даши Dasze Дубяжин Dubiażyn церковь царква cerkiew Святого Николая Бельский уезд Подляское воеводство Польша",
+ "senders": [
+  {
+   "name": "Макарий",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "умершие 1914",
+    "be": "памерлыя 1914",
+    "en": "deaths, 1914"
+   },
+   "uid": "gkWuzVmKqGUYsnp3KeWV0FIUuYo1"
+  }
+ ],
+ "chartNote": {
+  "ru": "умершие за 1914 год",
+  "be": "памерлыя за 1914 год",
+  "en": "deaths for 1914"
+ }
+}
