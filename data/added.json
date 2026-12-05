@@ -1,5 +1,37 @@
 [
  {
+  "key": "p:hruzdava-kasciol",
+  "title": {
+   "ru": "Груздово — список прихожан 1926",
+   "be": "Груздава — спіс парафіян 1926",
+   "en": "Hruzdava — list of parishioners, 1926"
+  },
+  "code": {
+   "ru": "LVIA, ф. 694, оп. 5, д. 920 · 2 862 записи",
+   "be": "LVIA, ф. 694, оп. 5, д. 920 · 2 862 запісы",
+   "en": "LVIA, ф. 694, оп. 5, д. 920 · 2 862 entries"
+  },
+  "href": "prihod.html?p=hruzdava-kasciol",
+  "date": "2026-12-05T18:48:12+01:00",
+  "n": 2862
+ },
+ {
+  "key": "p:abarak-kasciol",
+  "title": {
+   "ru": "Оборок — список прихожан 1874",
+   "be": "Аборак — спіс парафіян 1874",
+   "en": "Abarak — list of parishioners, 1874"
+  },
+  "code": {
+   "ru": "LVIA, ф. 604, оп. 1, д. 9901 · 2 622 записи",
+   "be": "LVIA, ф. 604, оп. 1, д. 9901 · 2 622 запісы",
+   "en": "LVIA, ф. 604, оп. 1, д. 9901 · 2 622 entries"
+  },
+  "href": "prihod.html?p=abarak-kasciol",
+  "date": "2026-12-05T18:48:12+01:00",
+  "n": 2622
+ },
+ {
   "key": "d:Ревизские сказки деревни Каверляны",
   "title": {
    "ru": "Ревизские сказки деревни Каверляны, 1795–1816",
@@ -238,22 +270,6 @@
   "href": "derevnja.html?v=matarova",
   "date": "2026-12-05T01:35:34+01:00",
   "n": 314
- },
- {
-  "key": "p:hruzdava-kasciol",
-  "title": {
-   "ru": "Груздово — список прихожан 1874",
-   "be": "Груздава — спіс парафіян 1874",
-   "en": "Hruzdava — list of parishioners, 1874"
-  },
-  "code": {
-   "ru": "LVIA, ф. 694, оп. 5, д. 920 · 2 622 записи",
-   "be": "LVIA, ф. 694, оп. 5, д. 920 · 2 622 запісы",
-   "en": "LVIA, ф. 694, оп. 5, д. 920 · 2 622 entries"
-  },
-  "href": "prihod.html?p=hruzdava-kasciol",
-  "date": "2026-12-05T01:15:27+01:00",
-  "n": 2622
  },
  {
   "key": "p:pabalava",

@@ -3442,14 +3442,13 @@
   "lat": 55.0144,
   "lng": 27.0108,
   "coverage": 1,
-  "years": "1874–1926",
+  "years": "1926",
   "stats": null,
   "icon": "img/hruzdava-kasciol-icon.webp",
   "page": true,
   "alt": "Груздово Груздава Hruzdava Hruzdowo Gruzdowo Hrudowo костёл касцёл kościół прихожане Груздовский костёл Груздаўскі касцёл Воздвижения Святого Креста Надвилейский деканат Вилейский уезд Поставский район",
   "selective": true,
   "lists": [
-   "1874",
    "1926"
   ],
   "listStats": {
@@ -3575,6 +3574,38 @@
    "people": 2743,
    "hh": 374,
    "places": 26
+  }
+ },
+ {
+  "id": "abarak-kasciol",
+  "name": {
+   "ru": "Оборок",
+   "be": "Аборак",
+   "en": "Abarak"
+  },
+  "church": {
+   "ru": "Костёл Успения Девы Марии и св. Роха",
+   "be": "Касцёл Унебаўзяцця Дзевы Марыі і св. Роха",
+   "en": "Church of the Assumption and St Roch"
+  },
+  "rite": "latin",
+  "lat": 54.2193,
+  "lng": 26.7509,
+  "coverage": 1,
+  "years": "1874",
+  "stats": null,
+  "icon": "img/abarak-kasciol-icon.webp",
+  "page": true,
+  "alt": "Оборок Аборак Abarak Oborek Abarok Полочаны Палачаны Palačany Груздово Груздава Hruzdowo костёл касцёл kościół прихожане Груздово-Оборковский костёл Оборковский Успения Пресвятой Девы Марии святого Роха Вишневский деканат Ошмянский уезд Молодечненский район",
+  "selective": true,
+  "lists": [
+   "1874"
+  ],
+  "listStats": {
+   "year": "1874",
+   "people": 2622,
+   "hh": 940,
+   "places": 139
   }
  }
 ]
