@@ -29,9 +29,9 @@
     "en": "Revision list 1795 · Ihumień district"
    },
    "description": {
-    "ru": "Ревизская сказка 1795 года деревни Узляны Игуменского уезда (Пережирская волость; ныне Пуховичский район): 79 дворов, 525 человек; кадры FamilySearch 353–431. Ручной индекс Kanstancin Ładućka: каждый человек с возрастом, родством и занятием (хлебопашец, чернорабочий…); в колонке «Польск.» — параллельная польская запись. Записи даны как в источнике, «(?)» — неуверенное чтение.",
-    "be": "Рэвізская казка 1795 года вёскі Узляны Ігуменскага павета (Пяражырская воласць; цяпер Пухавіцкі раён): 79 двароў, 525 чалавек; кадры FamilySearch 353–431. Ручны індэкс Kanstancin Ładućka: кожны чалавек з узростам, сваяцтвам і заняткам (хлебопашец, чернорабочий…); у калонцы «Польск.» — паралельны польскі запіс. Запісы дадзены як у крыніцы, «(?)» — няўпэўненае чытанне.",
-    "en": "The 1795 revision list of the village of Uzlany, Ihumień district (Piarežyr volost; today Puchavičy district): 79 households, 525 people; FamilySearch frames 353–431. Manual index by Kanstancin Ładućka: every person with age, relationship and occupation (ploughman, labourer…); the “Polish” column gives the parallel Polish entry. Records are as in the source, “(?)” marks an uncertain reading."
+    "ru": "Ревизская сказка 1795 года деревни Узляны Игуменского уезда (Пережирская волость; ныне Пуховичский район): 79 дворов, 525 человек; помещик Викентий Иванов Гечевич; кадры FamilySearch (DGS 7766606) 353–431. Ручной индекс Kanstancin Ładućka: каждый человек с возрастом, родством и занятием (хлебопашец, чернорабочий…); в колонке «Польск.» — параллельная польская запись. Записи даны как в источнике, «(?)» — неуверенное чтение.",
+    "be": "Рэвізская казка 1795 года вёскі Узляны Ігуменскага павета (Пяражырская воласць; цяпер Пухавіцкі раён): 79 двароў, 525 чалавек; памешчык Вікенцій Іваноў Гечэвіч; кадры FamilySearch (DGS 7766606) 353–431. Ручны індэкс Kanstancin Ładućka: кожны чалавек з узростам, сваяцтвам і заняткам (хлебопашец, чернорабочий…); у калонцы «Польск.» — паралельны польскі запіс. Запісы дадзены як у крыніцы, «(?)» — няўпэўненае чытанне.",
+    "en": "The 1795 revision list of the village of Uzlany, Ihumień district (Piarežyr volost; today Puchavičy district): 79 households, 525 people; landowner Wincenty Hieczewicz, son of Jan; FamilySearch frames (DGS 7766606) 353–431. Manual index by Kanstancin Ładućka: every person with age, relationship and occupation (ploughman, labourer…); the “Polish” column gives the parallel Polish entry. Records are as in the source, “(?)” marks an uncertain reading."
    },
    "csv": {
     "zhiteli": "data/docs/uzl-rev/zhiteli.csv",
@@ -41,10 +41,10 @@
    "finds": [],
    "sources": [
     {
-     "code": "(шифр не установлен)",
+     "code": "НИАБ, ф. 333, оп. 9, д. 178",
      "doc": "Ревизская сказка",
      "years": "1795",
-     "leaves": "",
+     "leaves": "603 и далее",
      "records": "жители 525",
      "link": ""
     }
