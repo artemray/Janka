@@ -307,7 +307,7 @@ function person(d) {
   Object.assign(acc, acceptedBy());   /* правка = запись целиком (02.12.2026) */
   rows('Люди').forEach((r) => { const uid = String(r[0]); if (want.indexOf(uid) < 0 || people[uid]) return;
     people[uid] = { name: String(r[1] || '').slice(0, 80), tag: tagOf(r), rank: normRank(r[5]), sex: String(r[7] || ''),
-      lands: String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean), accepted: acc[uid] || 0,
+      lands: [...new Set(String(r[6] || '').split(',').map((x) => toV(x.trim())).filter(Boolean))], accepted: acc[uid] || 0,   /* двойник места (узел OSM → место сайта) — одной строкой (05.12.2026) */
       since: r[3] instanceof Date ? Utilities.formatDate(r[3], SITE_TZ, 'yyyy-MM-dd') : '' };
   });
   return { ok: true, people };

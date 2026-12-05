@@ -194,7 +194,7 @@ window.JankaTables = async function (box, ids, bundle) {
       const me = await getMe(u.uid), items = (me && me.items) || [], gk = me && /великий князь/.test(String(me.rank || ''));
       box.querySelectorAll('.tb-row[data-t]').forEach((r) => { const e = T[r.dataset.t];
         if (gk || (e.to || []).includes(u.uid) || items.includes('t:' + r.dataset.t) || (e.b && items.includes('t:vse:' + e.b))) { r.querySelector('.tb-lock')?.remove(); r.removeAttribute('title'); } });
-      if (bundle && items.includes('t:vse:' + bundle)) box.querySelector('.tb-all')?.remove();
+      if ((bundle && items.includes('t:vse:' + bundle)) || !box.querySelector('.tb-row[data-t] .tb-lock')) box.querySelector('.tb-all')?.remove();   /* всё уже открыто — «Купить все» не нужно */
     } catch (e) {}
   })();
   box.querySelectorAll('.tb-dl').forEach((b) => b.addEventListener('click', async () => {

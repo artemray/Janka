@@ -179,11 +179,16 @@ class Z:
             return {'by': by, 'osm': osm}
         return self.m('np', f)
 
-    def toV(self, t):
-        m = re.fullmatch(r'o:(\d+)', S(t))
-        if not m: return t
-        v = self.new_places()['osm'].get(m.group(1))
-        return 'v:' + v if v else t
+    def toV(self, t):   # как toV в Apps Script (04.12.2026): узел OSM — место сайта; двойник (новое место, чей узел стал местом сайта) — тем местом
+        import vladenija as VL
+        OS = VL.osm_site(); np = self.new_places(); t = S(t)
+        m = re.fullmatch(r'o:(\d+)', t)
+        if m:
+            if OS.get(m.group(1)): return 'v:' + OS[m.group(1)]
+            v = np['osm'].get(m.group(1)); return self.toV('v:' + v) if v else t
+        m = re.fullmatch(r'v:([a-z0-9-]+)', t); n = np['by'].get(m.group(1)) if m else None
+        if n and n.get('osm') and OS.get(n['osm']) and OS[n['osm']] != m.group(1): return 'v:' + OS[n['osm']]
+        return t
 
     def volost_map(self):
         def f():
@@ -517,7 +522,7 @@ class Z:
         for r in self.R('Люди'):
             uid = S(r[0])
             if uid not in want or uid in people: continue
-            people[uid] = {'name': S(r[1])[:80], 'rank': norm_rank(r[5]), 'sex': S(r[7]), 'lands': split_lands(r[6]),
+            people[uid] = {'name': S(r[1])[:80], 'rank': norm_rank(r[5]), 'sex': S(r[7]), 'lands': list(dict.fromkeys(self.toV(x) for x in split_lands(r[6]))),   # двойники — одной строкой (05.12.2026)
                            'accepted': acc.get(uid, 0), 'since': fd(r[3]) if isd(r[3]) else ''}
         return {'ok': True, 'people': people}
 

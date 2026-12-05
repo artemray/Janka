@@ -129,20 +129,19 @@ r = call(A, 'buy', what=V2); check('buy: деревня', r, r.get('ok') and V2 
 r = call(GK, 'credit', uid=A, coins=pr.get('month', 0), why='проба: на месяц')
 r = call(A, 'buy', what='month'); check('buy: месяц', r, r.get('ok') and r.get('all'), f"цена {pr.get('month')}, доступ до {r.get('all')}")
 r = call(A, 'buy', what='month'); check('buy: не хватает грошей', r, r.get('err') == 'money')
+r = call(A, 'me'); check('me: баланс после покупок', r, r.get('ok') and r.get('balance') == b0 - pr.get('item', 0), str(r.get('balance')))
 # платные таблицы (05.12.2026): 20 грошей раздел, набор храма — минус 25 % и минус уплаченное; второй раз — «have»
 TB = json.load(open(f'{REPO}/data/tablicy.json', encoding='utf-8'))
 PB = next(b for b in sorted({e['b'] for e in TB.values() if e.get('b')}) if sum(1 for e in TB.values() if e.get('b') == b) >= 3)
 SECS = sorted(k for k, e in TB.items() if e.get('b') == PB)
 r = call(GK, 'credit', uid=A, coins=200, why='проба: на таблицы')
-b0 = r.get('balance') if 'balance' in r else call(A, 'me').get('balance')
-b0 = call(A, 'me').get('balance')
-r = call(A, 'kupitTablicu', t=SECS[0]); check('таблица: раздел за 20', r, r.get('ok') and 't:' + SECS[0] in r.get('items', []) and r.get('balance') == b0 - 20, f"{b0} → {r.get('balance')}")
+bt = call(A, 'me').get('balance')
+r = call(A, 'kupitTablicu', t=SECS[0]); check('таблица: раздел за 20', r, r.get('ok') and 't:' + SECS[0] in r.get('items', []) and r.get('balance') == bt - 20, f"{bt} → {r.get('balance')}")
 r = call(A, 'kupitTablicu', t=SECS[0]); check('таблица: второй раз — уже куплено', r, r.get('err') == 'have')
 r = call(A, 'kupitTablicu', t='vse:' + PB); nn = len(SECS); want = round(20 * nn * 0.75) - 20
-check('таблица: все разделы храма — минус 25 % и уплаченное', r, r.get('ok') and r.get('balance') == b0 - 20 - want, f"{nn} разд.: доплата {want}, баланс {r.get('balance')}")
+check('таблица: все разделы храма — минус 25 % и уплаченное', r, r.get('ok') and r.get('balance') == bt - 20 - want, f"{nn} разд.: доплата {want}, баланс {r.get('balance')}")
 r = call(A, 'kupitTablicu', t='p:net-takogo:k'); check('таблица: нет такой', r, r.get('err') == 'data')
 r = call(GK, 'kupitTablicu', t=SECS[1]); check('таблица: князю бесплатно', r, r.get('err') == 'free')
-r = call(A, 'me'); check('me: баланс после покупок', r, r.get('ok') and r.get('balance') == b0 - pr.get('item', 0), str(r.get('balance')))
 r = call(A, 'noRating', hide=True); check('noRating', r, r.get('ok') and r.get('noRating') is True)
 
 # ---------- 4. заявки, места, OSM ----------
