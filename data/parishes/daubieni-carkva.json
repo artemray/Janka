@@ -1,0 +1,88 @@
+{
+ "id": "daubieni-carkva",
+ "name": {
+  "ru": "Довбени",
+  "be": "Даўбені",
+  "en": "Daŭbieni"
+ },
+ "church": {
+  "ru": "Довбенская церковь · Ошмянский уезд",
+  "be": "Даўбенская царква · Ашмянскі павет",
+  "en": "Daŭbieni church · Ashmiany district"
+ },
+ "rite": "east",
+ "panorama": "img/daubieni-carkva-panorama.webp",
+ "description": {
+  "ru": "Православный Преображенский приход в деревне Довбени Ошмянского уезда Виленской губернии (ныне Воложинский район Минской области). Индекс — исповедная ведомость Довбенской Св. Преображенской церкви за 1915 год (ЛГИА (LVIA), ф. 605, оп. 2, д. 2629; кадры 1–70): 2743 человека — причт, статские (учителя, волостной писарь, полиция Першаев), военные, село Першаи и 22 деревни и застенка прихода (Луково, Бобровичи, Довбени, Поморщина, Баньково, Пышкуры, Яшковичи, Поликщина, Лещатка, Голубы, Прудники, Конюшевщина, Огородники, Богушовка, Попки, Семерники, Захожово, Сусни, Лесники, Лещовцы, Смолевщина, заст. Прудище). Индекс составлен с помощью ИИ, записи переданы в написании ведомости; «(?)» — неуверенное чтение. В «Сословии» — звание и пометки ведомости («в отлучке», «р.-к.», «вдова»); обычные «были» и «по малолетству» не выводятся. «Лист» — номер кадра (1–70).",
+  "be": "Праваслаўная Праабражэнская парафія ў вёсцы Даўбені Ашмянскага павета Віленскай губерні (цяпер Валожынскі раён Мінскай вобласці). Індэкс — спавядальная ведамасць Даўбенскай Св. Праабражэнскай царквы за 1915 год (ЛДГА (LVIA), ф. 605, воп. 2, спр. 2629; кадры 1–70): 2743 чалавекі — прычт, цывільныя (настаўнікі, валасны пісар, паліцыя Першаяў), вайскоўцы, сяло Першаі і 22 вёскі і засценкі парафіі (Лукава, Бабровічы, Даўбені, Паморшчына, Банькава, Пышкуры, Яшкавічы, Палікшчына, Ляшчатка, Галубы, Пруднікі, Канюшэўшчына, Агароднікі, Багушоўка, Папкі, Семярнікі, Захожава, Сусні, Леснікі, Ляшчоўцы, Смалеўшчына, зас. Прудзішча). Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні ведамасці; «(?)» — няпэўнае прачытанне. У «Саслоўі» — званне і пазнакі ведамасці («в отлучке», «р.-к.», «вдова»); звычайныя «были» і «по малолетству» не выводзяцца. «Ліст» — нумар кадра (1–70).",
+  "en": "Orthodox Transfiguration parish of the village of Daŭbieni, Ashmiany district, Vilna Governorate (now Valožyn District, Minsk Region). The index is the 1915 confession list of the Daŭbieni Holy Transfiguration church (LVIA, f. 605, inv. 2, file 2629; frames 1–70): 2743 people — the clergy, civilians (teachers, the volost clerk, the Pieršai police), soldiers, the village of Pieršai and 22 villages and hamlets of the parish. The index was made with AI help; records keep the spelling of the list; “(?)” marks an uncertain reading. The “Estate” column holds titles and notes from the list (absent, Roman Catholic, widow); the routine “went to confession” and “too young” notes are omitted. “Sheet” is the frame number (1–70)."
+ },
+ "chartNote": {
+  "ru": "исповедная ведомость за 1915 год",
+  "be": "спавядальная ведамасць за 1915 год",
+  "en": "confession list for 1915"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/daubieni-carkva-1915-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/daubieni-carkva-1915.xlsx"
+  },
+  {
+   "label": "CSV · 1915",
+   "href": "data/parishes/daubieni-carkva/prihozhane-1915.csv"
+  }
+ ],
+ "alt": "Довбени Даўбені Daŭbieni Dowbienie Довбенская церковь царква Преображенская исповедная ведомость прихожане Першаи Першай Бобровичи Луково Ошмянский уезд Воложинский район",
+ "sources": [
+  {
+   "code": "ЛГИА (LVIA), ф. 605, оп. 2, д. 2629",
+   "years": "1915",
+   "records": "исповедная ведомость 2743 чел.",
+   "link": ""
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "исповедная ведомость 1915",
+    "be": "спавядальная ведамасць 1915",
+    "en": "confession list, 1915"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "исповедная ведомость 1915",
+    "be": "спавядальная ведамасць 1915",
+    "en": "confession list, 1915"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ],
+ "lists": [
+  {
+   "year": "1915",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/daubieni-carkva/prihozhane-1915.csv",
+   "placesCsv": "data/parishes/daubieni-carkva/mesta-1915.csv",
+   "label": {
+    "ru": "Исповедная ведомость",
+    "be": "Спавядальная ведамасць",
+    "en": "Confession list"
+   }
+  }
+ ]
+}
