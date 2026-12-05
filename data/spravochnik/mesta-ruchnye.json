@@ -12728,6 +12728,25 @@
    "alt": "Маховка Махоўка Machoŭka",
    "osmId": "243018138",
    "volost": "piarezyrskaja"
+  },
+  {
+   "id": "kaplancy-pahosckaja-ihumienski",
+   "name": {
+    "ru": "Капланцы",
+    "be": "Капланцы",
+    "en": "Kaplancy"
+   },
+   "region": {
+    "ru": "Капланецкий сельсовет, Березинский район, Борисовский округ (1925–1926); ныне Березинский р-н",
+    "be": "Капланецкі сельсавет, Бярэзінскі раён, Барысаўская акруга (1925–1926); цяпер Бярэзінскі р-н",
+    "en": "Kaplancy village council, Bierazino district, Barysaŭ okrug (1925–1926); now Bierazino district"
+   },
+   "lat": 53.7996,
+   "lng": 29.0919,
+   "parish": null,
+   "alt": "Капланцы Каплянцы Kaplancy",
+   "osmId": "243027731",
+   "volost": "pahosckaja-ihumienski"
   }
  ]
 }

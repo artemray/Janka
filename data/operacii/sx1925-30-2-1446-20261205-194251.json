@@ -1,0 +1,19 @@
+{
+ "key": "sx1925-30-2-1446-20261205-194251",
+ "doc": "sx1925-30-2-1446",
+ "credit": [
+  {
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1",
+   "coins": 61,
+   "why": "список хозяйств 1925 (вручную): 184 уникальных строк, 1 за 3",
+   "place": "v:kaplancy-pahosckaja-ihumienski",
+   "rows": 184
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:kaplancy-pahosckaja-ihumienski",
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1"
+  }
+ ]
+}

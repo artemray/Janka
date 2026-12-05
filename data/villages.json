@@ -66836,5 +66836,58 @@
    "en": "Uzlany village council, Samachvałavičy district, Minsk okrug (1925); now Puchavičy district"
   },
   "osmId": "243018138"
+ },
+ {
+  "id": "kaplancy-pahosckaja-ihumienski",
+  "name": {
+   "ru": "Капланцы",
+   "be": "Капланцы",
+   "en": "Kaplancy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.7996,
+  "lng": 29.0919,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1446",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 175,
+    "households": 175,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   },
+   {
+    "key": "sd1926-30-2-6187",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 180,
+    "households": 180,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Капланцы Каплянцы Kaplancy",
+  "manual": true,
+  "region": {
+   "ru": "Капланецкий сельсовет, Березинский район, Борисовский округ (1925–1926); ныне Березинский р-н",
+   "be": "Капланецкі сельсавет, Бярэзінскі раён, Барысаўская акруга (1925–1926); цяпер Бярэзінскі р-н",
+   "en": "Kaplancy village council, Bierazino district, Barysaŭ okrug (1925–1926); now Bierazino district"
+  },
+  "osmId": "243027731"
  }
 ]

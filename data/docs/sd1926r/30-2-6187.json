@@ -1,0 +1,23 @@
+{
+ "delo": "НАРБ, ф. 30, оп. 2, д. 6187",
+ "rajon": {
+  "gen": "Березинского района Борисовского округа",
+  "ru": "Березинский район, Борисовский округ",
+  "be": "Бярэзінскі раён, Барысаўская акруга",
+  "en": "Bierazino district, Barysaŭ okrug"
+ },
+ "total": "",
+ "notes": [],
+ "senders": [
+  {
+   "name": "Kanstancin Ładućka",
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1",
+   "sex": "m",
+   "what": {
+    "ru": "список домохозяев 1926",
+    "be": "спіс гаспадароў 1926",
+    "en": "list of householders, 1926"
+   }
+  }
+ ]
+}
