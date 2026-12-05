@@ -1,0 +1,21 @@
+{
+ "key": "carnievicy-carkva-20261206-000639",
+ "doc": "carnievicy-carkva",
+ "credit": [
+  {
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2",
+   "coins": 118,
+   "why": "список прихожан 1915 (ИИ: Gemini): 2366 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "p:carnievicy-carkva",
+   "rows": 1183
+  },
+  {
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1",
+   "coins": 118,
+   "why": "список прихожан 1915 (ИИ: Gemini): 2366 уникальных строк, 1 за 10; прислали вдвоём, поровну",
+   "place": "p:carnievicy-carkva",
+   "rows": 1183
+  }
+ ],
+ "appoint": []
+}
