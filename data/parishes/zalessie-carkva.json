@@ -1,0 +1,87 @@
+{
+ "id": "zalessie-carkva",
+ "name": {
+  "ru": "Залесье",
+  "be": "Залессе",
+  "en": "Zalessie"
+ },
+ "church": {
+  "ru": "Залесская церковь · Ошмянский уезд",
+  "be": "Залеская царква · Ашмянскі павет",
+  "en": "Zalessie church · Ashmiany district"
+ },
+ "rite": "east",
+ "panorama": "img/zalessie-carkva-panorama.webp",
+ "description": {
+  "ru": "Православная Свято-Покровская церковь в селе Залесье Ошмянского уезда Виленской губернии (Ошмянское благочиние; приход — деревни Беницкой волости; ныне агрогородок Залесье Сморгонского района Гродненской области). Индекс — метрическая книга за 1915 год (ЛГИА (LVIA), ф. 605, оп. 24, д. 4): крещения, браки и погребения. Осенью 1915 года через приход прошла линия фронта Первой мировой войны — записей за сентябрь–ноябрь почти нет. Индекс составлен с помощью ИИ, записи переданы в написании книги; «(?)» — неуверенное чтение.",
+  "be": "Праваслаўная Свята-Пакроўская царква ў сяле Залессе Ашмянскага павета Віленскай губерні (Ашмянская благачынне; парафія — вёскі Бяніцкай воласці; цяпер аграгарадок Залессе Смаргонскага раёна Гродзенскай вобласці). Індэкс — метрычная кніга за 1915 год (ЛДГА (LVIA), ф. 605, воп. 24, спр. 4): хрышчэнні, шлюбы і пахаванні. Восенню 1915 года праз парафію прайшла лінія фронту Першай сусветнай вайны — запісаў за верасень–лістапад амаль няма. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі; «(?)» — няпэўнае чытанне.",
+  "en": "Orthodox Church of the Protection of the Mother of God in the village of Zalessie, Ashmiany district, Vilna province (Ashmiany deanery; the parish covered villages of Bienica volost; today Zalessie, Smarhoń district, Hrodna region). The index is the metric book for 1915 (LVIA, f. 605, inv. 24, file 4): baptisms, marriages and burials. In autumn 1915 the front line of the First World War passed through the parish, so there are almost no entries for September–November. The index was made with AI; records keep the spelling of the book; “(?)” marks an uncertain reading."
+ },
+ "chartNote": {
+  "ru": "метрическая книга за 1915 год; осенью 1915 — линия фронта",
+  "be": "метрычная кніга за 1915 год; восенню 1915 — лінія фронту",
+  "en": "metric book for 1915; front line in autumn 1915"
+ },
+ "records": {
+  "kreshchenija": "data/parishes/zalessie-carkva/kreshchenija.csv",
+  "braki": "data/parishes/zalessie-carkva/braki.csv",
+  "pogrebenija": "data/parishes/zalessie-carkva/pogrebenija.csv"
+ },
+ "downloads": [
+  {
+   "label": "Для ИИ (.txt)",
+   "href": "downloads/zalessie-carkva-1915-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/zalessie-carkva-1915.xlsx"
+  },
+  {
+   "label": "CSV: крещения",
+   "href": "data/parishes/zalessie-carkva/kreshchenija.csv"
+  },
+  {
+   "label": "CSV: браки",
+   "href": "data/parishes/zalessie-carkva/braki.csv"
+  },
+  {
+   "label": "CSV: погребения",
+   "href": "data/parishes/zalessie-carkva/pogrebenija.csv"
+  }
+ ],
+ "finds": [],
+ "sources": [
+  {
+   "code": "ЛГИА (LVIA), ф. 605, оп. 24, д. 4",
+   "years": "1915",
+   "records": "крещения 86, браки 6, погребения 65",
+   "link": ""
+  }
+ ],
+ "alt": "Залесье Залессе Zalessie Zalesie Залесская Покровская церковь царква метрическая книга Ошмянское благочиние Беницкая волость Ошмянский уезд Сморгонский район",
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1915",
+    "be": "метрычныя кнігі 1915",
+    "en": "metric books, 1915"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "records",
+   "what": {
+    "ru": "метрические книги 1915",
+    "be": "метрычныя кнігі 1915",
+    "en": "metric books, 1915"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ]
+}
