@@ -1,0 +1,64 @@
+{
+ "key": "pgs-rev-perepodacha-20261205",
+ "doc": "pgs-rev-1795",
+ "credit": [
+  {
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1",
+   "coins": 112,
+   "why": "ревизские сказки 1795 прихода Погост — 9 новых мест (ИИ): 1128 строк, 1 за 10",
+   "place": "p:pahost",
+   "rows": 1128
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:saroha",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1",
+   "op": "remove"
+  },
+  {
+   "land": "v:sorahi",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1"
+  },
+  {
+   "land": "v:jurkava",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1"
+  },
+  {
+   "land": "v:kazlou-bierah-pahosckaja-ihumienski",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1"
+  },
+  {
+   "land": "v:bykovicy-pahosckaja-ihumienski",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1"
+  },
+  {
+   "land": "v:vysokaja-hara-pahosckaja-ihumienski",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1"
+  },
+  {
+   "land": "v:macask-pahosckaja-ihumienski",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1"
+  },
+  {
+   "land": "v:viasauka-pahosckaja-ihumienski",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1"
+  },
+  {
+   "land": "v:dulieby-pahosckaja-ihumienski",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1"
+  },
+  {
+   "land": "v:varykosycy-pgs-rev",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1"
+  },
+  {
+   "land": "v:kukarava-pahosckaja-ihumienski",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1"
+  },
+  {
+   "land": "v:tylkauka-pahosckaja-ihumienski",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1"
+  }
+ ]
+}

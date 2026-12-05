@@ -573,8 +573,8 @@
   "kind": "rev",
   "sources": [
    {
-    "year": "1795–1816",
-    "ru": "Ревизские сказки прихода Погост 1795–1816 (индекс на сайте)",
+    "year": "1795–1811",
+    "ru": "Ревизские сказки прихода Погост 1795–1811 (индекс на сайте)",
     "link": "dokument.html?d=pgs-rev-1795"
    }
   ],
@@ -681,20 +681,103 @@
     "y1811": "74"
    },
    {
-    "ru": "Сорога",
-    "be": "Сарога",
-    "en": "Saroha",
-    "kind": "застенок",
-    "site": "saroha",
-    "y1795": "74"
+    "ru": "Козлов Берег",
+    "be": "Казлоў Бераг",
+    "en": "Kazłoŭ Bierah",
+    "kind": "село",
+    "site": "kazlou-bierah-pahosckaja-ihumienski",
+    "lat": 53.8274,
+    "lng": 29.294,
+    "y1795": "103",
+    "km": 9.9
    },
    {
-    "ru": "Юрково",
-    "be": "Юркава",
-    "en": "Jurkava",
-    "kind": "застенок",
-    "site": "jurkava",
-    "y1816": "13"
+    "ru": "Быковичи",
+    "be": "Быковічы",
+    "en": "Bykovičy",
+    "kind": "село",
+    "site": "bykovicy-pahosckaja-ihumienski",
+    "lat": 53.817,
+    "lng": 29.2397,
+    "y1795": "77",
+    "km": 6.9
+   },
+   {
+    "ru": "Высокая Гора",
+    "be": "Высокая Гара",
+    "en": "Vysokaja Hara",
+    "kind": "деревня",
+    "site": "vysokaja-hara-pahosckaja-ihumienski",
+    "lat": 53.9615,
+    "lng": 29.2316,
+    "y1795": "87",
+    "km": 13.9
+   },
+   {
+    "ru": "Маческ",
+    "be": "Мачаск",
+    "en": "Mačask",
+    "kind": "деревня",
+    "site": "macask-pahosckaja-ihumienski",
+    "lat": 53.8208,
+    "lng": 29.3177,
+    "y1795": "80",
+    "km": 11.5
+   },
+   {
+    "ru": "Вешевка",
+    "be": "Вяшэўка",
+    "en": "Viašeŭka",
+    "kind": "деревня",
+    "site": "viasauka-pahosckaja-ihumienski",
+    "lat": 53.8822,
+    "lng": 29.1134,
+    "y1795": "126",
+    "km": 4.5
+   },
+   {
+    "ru": "Дулебы",
+    "be": "Дулебы",
+    "en": "Duleby",
+    "kind": "деревня",
+    "site": "dulieby-pahosckaja-ihumienski",
+    "lat": 53.7546,
+    "lng": 29.3232,
+    "y1795": "267",
+    "km": 15.4
+   },
+   {
+    "ru": "Варыкошичи",
+    "be": "Варыкошычы",
+    "en": "Varykošyčy",
+    "kind": "деревня",
+    "site": "varykosycy-pgs-rev",
+    "lat": null,
+    "lng": null,
+    "y1795": "215",
+    "km": null
+   },
+   {
+    "ru": "Кукорево",
+    "be": "Кукарава",
+    "en": "Kukarava",
+    "kind": "деревня",
+    "site": "kukarava-pahosckaja-ihumienski",
+    "lat": 53.895,
+    "lng": 29.2311,
+    "y1795": "132",
+    "km": 7.7
+   },
+   {
+    "ru": "Тыльковка",
+    "be": "Тылькаўка",
+    "en": "Tylkaŭka",
+    "kind": "деревня",
+    "site": "tylkauka-pahosckaja-ihumienski",
+    "lat": 53.9669,
+    "lng": 29.2641,
+    "y1795": "41",
+    "km": 15.4
    }
   ]
  },
@@ -704,9 +787,9 @@
    "uid": "yWlonB01qecxOrirpdgEIAT20fz1",
    "sex": "m",
    "what": {
-    "ru": "ревизские сказки 1795–1816",
-    "be": "рэвізскія казкі 1795–1816",
-    "en": "revision lists 1795–1816"
+    "ru": "ревизские сказки 1795–1811",
+    "be": "рэвізскія казкі 1795–1811",
+    "en": "revision lists 1795–1811"
    },
    "sec": "sostav"
   },

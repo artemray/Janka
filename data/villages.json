@@ -26491,7 +26491,7 @@
   },
   "lat": null,
   "lng": null,
-  "parish": "pahost",
+  "parish": null,
   "revisions": [
    {
     "key": "pgs-rev-1795",
@@ -26606,42 +26606,6 @@
   }
  },
  {
-  "id": "saroha",
-  "name": {
-   "ru": "Сорога",
-   "be": "Сарога",
-   "en": "Saroha"
-  },
-  "kind": {
-   "ru": "застенок",
-   "be": "засценак",
-   "en": "gentry hamlet"
-  },
-  "lat": null,
-  "lng": null,
-  "parish": "pahost",
-  "revisions": [
-   {
-    "key": "pgs-rev-1795",
-    "year": 1795,
-    "kind": "rev",
-    "state": "indexed",
-    "n": 74,
-    "households": 13,
-    "m": 37,
-    "f": 37
-   }
-  ],
-  "page": true,
-  "alt": "Сорога Сарога Saroha",
-  "owner": {
-   "year": 1795,
-   "ru": "кн. Доминик Радзивилл",
-   "be": "кн. Дамінік Радзівіл",
-   "en": "Prince Dominik Radziwiłł"
-  }
- },
- {
   "id": "jurkava",
   "name": {
    "ru": "Юрково",
@@ -26655,10 +26619,10 @@
   },
   "lat": null,
   "lng": null,
-  "parish": "pahost",
+  "parish": "piasocna-carkva",
   "revisions": [
    {
-    "key": "pgs-rev-1816",
+    "key": "psc-rev-1816",
     "year": 1816,
     "kind": "rev",
     "state": "indexed",
@@ -43889,7 +43853,7 @@
   },
   "lat": 53.031679,
   "lng": 27.925038,
-  "parish": null,
+  "parish": "jazyl-carkva",
   "revisions": [
    {
     "key": "hrk-1922",
@@ -43900,10 +43864,20 @@
     "households": 0,
     "m": 18,
     "f": 13
+   },
+   {
+    "key": "jzl-rev-1795",
+    "year": 1795,
+    "kind": "revision",
+    "state": "indexed",
+    "n": 74,
+    "households": 13,
+    "m": 37,
+    "f": 37
    }
   ],
   "page": true,
-  "alt": "Сороги Сорагі Sorahi Сорог",
+  "alt": "Сороги Сорагі Sorahi Сорог Сорога Сарога Saroha",
   "region": {
    "ru": "Горковская волость, Бобруйский уезд (1922)",
    "be": "Горкаўская воласць, Бабруйскі павет (1922)",
@@ -44099,7 +44073,7 @@
   },
   "lat": 52.978624,
   "lng": 27.970307,
-  "parish": null,
+  "parish": "jazyl-carkva",
   "revisions": [
    {
     "key": "hrk-1922",
@@ -66995,5 +66969,320 @@
    "en": "Bahuševičy village council, Bierazino district, Barysaŭ okrug (1926); now Bierazino district"
   },
   "osmId": "243025712"
+ },
+ {
+  "id": "kazlou-bierah-pahosckaja-ihumienski",
+  "name": {
+   "ru": "Козлов Берег",
+   "be": "Казлоў Бераг",
+   "en": "Kazłoŭ Bierah"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 53.8274,
+  "lng": 29.294,
+  "parish": "pahost",
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "revision",
+    "state": "indexed",
+    "n": 103,
+    "households": 11,
+    "m": 62,
+    "f": 41
+   }
+  ],
+  "page": true,
+  "alt": "Козлов Берег Казлоў Бераг Kazłoŭ Bierah",
+  "region": {
+   "ru": "Погостская волость, Игуменский уезд",
+   "be": "Пагосцкая воласць, Ігуменскі павет",
+   "en": "Pahost volost, Ihumien district"
+  }
+ },
+ {
+  "id": "bykovicy-pahosckaja-ihumienski",
+  "name": {
+   "ru": "Быковичи",
+   "be": "Быковічы",
+   "en": "Bykovičy"
+  },
+  "kind": {
+   "ru": "село",
+   "be": "сяло",
+   "en": "village"
+  },
+  "lat": 53.817,
+  "lng": 29.2397,
+  "parish": "pahost",
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "revision",
+    "state": "indexed",
+    "n": 77,
+    "households": 11,
+    "m": 46,
+    "f": 31
+   }
+  ],
+  "page": true,
+  "alt": "Быковичи Быковічы Bykovičy",
+  "region": {
+   "ru": "Погостская волость, Игуменский уезд",
+   "be": "Пагосцкая воласць, Ігуменскі павет",
+   "en": "Pahost volost, Ihumien district"
+  }
+ },
+ {
+  "id": "vysokaja-hara-pahosckaja-ihumienski",
+  "name": {
+   "ru": "Высокая Гора",
+   "be": "Высокая Гара",
+   "en": "Vysokaja Hara"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.9615,
+  "lng": 29.2316,
+  "parish": "pahost",
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "revision",
+    "state": "indexed",
+    "n": 87,
+    "households": 14,
+    "m": 45,
+    "f": 42
+   }
+  ],
+  "page": true,
+  "alt": "Высокая Гора Гара Vysokaja Hara",
+  "region": {
+   "ru": "Погостская волость, Игуменский уезд",
+   "be": "Пагосцкая воласць, Ігуменскі павет",
+   "en": "Pahost volost, Ihumien district"
+  }
+ },
+ {
+  "id": "macask-pahosckaja-ihumienski",
+  "name": {
+   "ru": "Маческ",
+   "be": "Мачаск",
+   "en": "Mačask"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.8208,
+  "lng": 29.3177,
+  "parish": "pahost",
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "revision",
+    "state": "indexed",
+    "n": 80,
+    "households": 9,
+    "m": 37,
+    "f": 43
+   }
+  ],
+  "page": true,
+  "alt": "Маческ Мачаск Mačask Мацеск Матеюсек Maciosek",
+  "region": {
+   "ru": "Погостская волость, Игуменский уезд",
+   "be": "Пагосцкая воласць, Ігуменскі павет",
+   "en": "Pahost volost, Ihumien district"
+  }
+ },
+ {
+  "id": "viasauka-pahosckaja-ihumienski",
+  "name": {
+   "ru": "Вешевка",
+   "be": "Вяшэўка",
+   "en": "Viašeŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.8822,
+  "lng": 29.1134,
+  "parish": "pahost",
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "revision",
+    "state": "indexed",
+    "n": 126,
+    "households": 22,
+    "m": 66,
+    "f": 60
+   }
+  ],
+  "page": true,
+  "alt": "Вешевка Вяшэўка Viašeŭka Вяшевичи Вяжевец Вяшевцы Wiaszewicze Wiażewiec",
+  "region": {
+   "ru": "Погостская волость, Игуменский уезд",
+   "be": "Пагосцкая воласць, Ігуменскі павет",
+   "en": "Pahost volost, Ihumien district"
+  }
+ },
+ {
+  "id": "dulieby-pahosckaja-ihumienski",
+  "name": {
+   "ru": "Дулебы",
+   "be": "Дулебы",
+   "en": "Duleby"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.7546,
+  "lng": 29.3232,
+  "parish": "pahost",
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "revision",
+    "state": "indexed",
+    "n": 267,
+    "households": 29,
+    "m": 142,
+    "f": 125
+   }
+  ],
+  "page": true,
+  "alt": "Дулебы Duleby",
+  "region": {
+   "ru": "Погостская волость, Игуменский уезд",
+   "be": "Пагосцкая воласць, Ігуменскі павет",
+   "en": "Pahost volost, Ihumien district"
+  }
+ },
+ {
+  "id": "varykosycy-pgs-rev",
+  "name": {
+   "ru": "Варыкошичи",
+   "be": "Варыкошычы",
+   "en": "Varykošyčy"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": "pahost",
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "revision",
+    "state": "indexed",
+    "n": 215,
+    "households": 29,
+    "m": 118,
+    "f": 97
+   }
+  ],
+  "page": true,
+  "alt": "Варыкошичи Варыкошычы Varykošyčy",
+  "region": {
+   "ru": "Погостская волость, Игуменский уезд",
+   "be": "Пагосцкая воласць, Ігуменскі павет",
+   "en": "Pahost volost, Ihumien district"
+  }
+ },
+ {
+  "id": "kukarava-pahosckaja-ihumienski",
+  "name": {
+   "ru": "Кукорево",
+   "be": "Кукарава",
+   "en": "Kukarava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.895,
+  "lng": 29.2311,
+  "parish": "pahost",
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "revision",
+    "state": "indexed",
+    "n": 132,
+    "households": 14,
+    "m": 72,
+    "f": 60
+   }
+  ],
+  "page": true,
+  "alt": "Кукорево Кукарава Kukarava Кукарево Кукарева",
+  "region": {
+   "ru": "Погостская волость, Игуменский уезд",
+   "be": "Пагосцкая воласць, Ігуменскі павет",
+   "en": "Pahost volost, Ihumien district"
+  }
+ },
+ {
+  "id": "tylkauka-pahosckaja-ihumienski",
+  "name": {
+   "ru": "Тыльковка",
+   "be": "Тылькаўка",
+   "en": "Tylkaŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.9669,
+  "lng": 29.2641,
+  "parish": "pahost",
+  "revisions": [
+   {
+    "key": "pgs-rev-1795",
+    "year": 1795,
+    "kind": "revision",
+    "state": "indexed",
+    "n": 41,
+    "households": 5,
+    "m": 24,
+    "f": 17
+   }
+  ],
+  "page": true,
+  "alt": "Тыльковка Тылькаўка Tylkaŭka Тылковка Тыльковичи",
+  "region": {
+   "ru": "Погостская волость, Игуменский уезд",
+   "be": "Пагосцкая воласць, Ігуменскі павет",
+   "en": "Pahost volost, Ihumien district"
+  }
  }
 ]

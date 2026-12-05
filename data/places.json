@@ -1815,9 +1815,9 @@
   "page": true,
   "alt": "Погост Пагост Pahost Pogost Pohost Петропавловская Петрапаўлаўская Березинский Игуменский",
   "revStats": {
-   "years": "1795–1816",
-   "people": 1108,
-   "places": 10
+   "years": "1795–1811",
+   "people": 2149,
+   "places": 17
   }
  },
  {
@@ -3658,5 +3658,59 @@
   "page": true,
   "alt": "Косна Косьна Косная Kośna Kosna Даши Dasze Дубяжин Dubiażyn церковь царква cerkiew Святого Николая Бельский уезд Подляское воеводство Польша",
   "selective": true
+ },
+ {
+  "id": "jazyl-carkva",
+  "name": {
+   "ru": "Языль",
+   "be": "Языль",
+   "en": "Jazyĺ"
+  },
+  "church": {
+   "ru": "Преображенская церковь",
+   "be": "Праабражэнская царква",
+   "en": "Church of the Transfiguration"
+  },
+  "rite": "east",
+  "lat": 52.978624,
+  "lng": 27.970307,
+  "coverage": 1,
+  "years": "1795",
+  "stats": null,
+  "page": true,
+  "icon": "img/jazyl-carkva-icon.webp",
+  "alt": "Языль Jazyĺ Преображенская Праабражэнская Бобруйский Слуцкий Стародорожский",
+  "revStats": {
+   "years": "1795",
+   "people": 74,
+   "places": 1
+  }
+ },
+ {
+  "id": "piasocna-carkva",
+  "name": {
+   "ru": "Песочно (Пясечна)",
+   "be": "Пясочна (Пясечна)",
+   "en": "Piasočna"
+  },
+  "church": {
+   "ru": "Покровская церковь",
+   "be": "Пакроўская царква",
+   "en": "Church of the Intercession"
+  },
+  "rite": "east",
+  "lat": 53.3361,
+  "lng": 27.1009,
+  "coverage": 1,
+  "years": "1816",
+  "stats": null,
+  "page": true,
+  "icon": "img/piasocna-carkva-icon.webp",
+  "alt": "Песочно Песочное Пясечна Пясечно Пясочна Piasočna Покровская Пакроўская Игуменский",
+  "revStats": {
+   "years": "1816",
+   "people": 13,
+   "places": 1
+  }
  }
 ]

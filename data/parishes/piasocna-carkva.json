@@ -1,0 +1,67 @@
+{
+ "id": "piasocna-carkva",
+ "name": {
+  "ru": "Песочно (Пясечна)",
+  "be": "Пясочна (Пясечна)",
+  "en": "Piasočna"
+ },
+ "church": {
+  "ru": "Покровская церковь · Игуменский уезд",
+  "be": "Пакроўская царква · Ігуменскі павет",
+  "en": "Church of the Intercession · Ihumien district"
+ },
+ "rite": "east",
+ "description": {
+  "ru": "Покровская церковь в Песочно (Пясечна), Игуменский уезд. В 1786–1802 гг. метрики прихода подшиты в сборный том Слуцкого уезда (НИАБ, ф. 136, оп. 13, тома 554–558), позже — Игуменский уезд; FamilySearch, каталог 1024538 «Песочное (Игумен): Покровская церковь, 1799–1860». Где село сейчас, точно не установлено: точка — деревня Песочное (Могильнянская волость, ныне Пуховичский район (?)) — проверить. Белорусская форма названия — тоже проверить. На сайте — ревизия 1816 года Михневичей застенка Юрково.",
+  "be": "Пакроўская царква ў Пясочне (Пясечна), Ігуменскі павет. У 1786–1802 гг. метрыкі парафіі падшытыя ў зборны том Слуцкага павета (НГАБ, ф. 136, воп. 13, тамы 554–558), пазней — Ігуменскі павет; FamilySearch, каталог 1024538 «Песочное (Игумен): Покровская церковь, 1799–1860». Дзе сяло цяпер, дакладна не ўстаноўлена: пункт — вёска Пясочнае (Магільнянская воласць) — праверыць. Беларуская форма назвы — таксама праверыць. На сайце — рэвізія 1816 года Міхневічаў засценка Юркава.",
+  "en": "Church of the Intercession at Piasočna (Pesochno), Ihumien district. In 1786–1802 the parish registers were bound into a combined Slucak district volume (NIAB f. 136 op. 13, vols 554–558), later Ihumien district; FamilySearch catalogue 1024538 “Pesochnoe (Igumen): Pokrovskaya church, 1799–1860”. The present-day location is not established: the point is the village of Piasočnaje (Mahilnaja volost) — to be checked; the Belarusian form of the name too. On the site: the 1816 revision of the Michniewicz family in the hamlet of Jurkava."
+ },
+ "sources": [
+  {
+   "code": "НИАБ, ф. 136, оп. 13, т. 554–558; дд. 573, 328, 582, 586, 587, 592",
+   "years": "1786–1819",
+   "records": "метрики (на сайте не индексированы)",
+   "link": "https://www.familysearch.org/search/catalog/1024538"
+  }
+ ],
+ "alt": "Песочно Песочное Пясечна Пясечно Пясочна Piasočna Покровская Пакроўская Игуменский",
+ "sostav": {
+  "kind": "rev",
+  "sources": [
+   {
+    "year": "1816",
+    "ru": "Песочно (Пясечна): ревизия 1816 (индекс на сайте)",
+    "link": "dokument.html?d=psc-rev-1816"
+   }
+  ],
+  "note": {
+   "ru": "В столбцах лет — число жителей в индексе ревизской сказки этого года.",
+   "be": "У слупках гадоў — колькасць жыхароў у індэксе рэвізскай казкі гэтага года.",
+   "en": "Year columns give the number of residents in the index of that year’s revision list."
+  },
+  "places": [
+   {
+    "ru": "Юрково",
+    "be": "Юркава",
+    "en": "Jurkava",
+    "kind": "застенок",
+    "site": "jurkava",
+    "y1816": "13"
+   }
+  ]
+ },
+ "senders": [
+  {
+   "name": "Александр Клещенок",
+   "uid": "yWlonB01qecxOrirpdgEIAT20fz1",
+   "sex": "m",
+   "what": {
+    "ru": "ревизская сказка 1816",
+    "be": "рэвізская казка 1816",
+    "en": "revision list 1816"
+   },
+   "sec": "sostav"
+  }
+ ],
+ "panorama": "img/piasocna-carkva-panorama.webp"
+}
