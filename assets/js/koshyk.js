@@ -128,6 +128,94 @@ async function api(action, extra) {
   return r && r.ok === false && r.err === 'auth' ? send(true) : r;
 }
 window.JankaApi = (a, x) => api(a, x);
+/* ---------- платные таблицы (решение автора 05.12.2026) ----------
+   window.JankaTables(box, ids, bundle): кнопки «Excel» и «Для ИИ (.txt)» по каждой таблице (раздел храма, список, документ).
+   Файл отдаёт сервер (POST /api/tablica): владельцам, держателям мест и купившим. Не куплено — окно «Купить за N грошей»
+   (action kupitTablicu), потом сразу скачивание. bundle — 'p:<храм>': «Все разделы» со скидкой. */
+const TBS = {
+  buy: (n) => L3(`Купить за ${n} ${plural(n, 'грош', 'гроша', 'грошей')}`, `Купіць за ${n} ${plural(n, 'грош', 'грошы', 'грошаў')}`, `Buy for ${n} grosze`),
+  lead: L3('Таблица платная: один раз купили — скачиваете сколько угодно, Excel и файл для ИИ. Плата идёт тем, кто прислал индекс, и держателям мест.',
+    'Табліца платная: адзін раз купілі — спампоўваеце колькі заўгодна, Excel і файл для ШІ. Плата ідзе тым, хто даслаў індэкс, і трымальнікам месцаў.',
+    'The table is paid: buy once and download any time, Excel and the AI file. The payment goes to those who sent the index and to the holders of the places.'),
+  bal: (n) => L3(`У вас ${n} ${plural(n, 'грош', 'гроша', 'грошей')}.`, `У вас ${n} ${plural(n, 'грош', 'грошы', 'грошаў')}.`, `You have ${n} grosze.`),
+  money: L3('Не хватает грошей. Их дают за правки, воспоминания и присланные документы.', 'Не хапае грошаў. Іх даюць за праўкі, успаміны і дасланыя дакументы.', 'Not enough grosze. You earn them for corrections, memories and documents you send.'),
+  all: L3('Все разделы', 'Усе раздзелы', 'All sections'),
+  off: L3('скидка 25 %', 'зніжка 25 %', '25 % off'),
+  err: L3('Не получилось. Попробуйте ещё раз.', 'Не атрымалася. Паспрабуйце яшчэ раз.', 'Something went wrong. Please try again.'),
+  cancel: L3('Отмена', 'Адмена', 'Cancel'),
+};
+async function tableFile(id, fmt) {
+  const u = ctx.auth.currentUser;
+  const send = async (fresh) => fetch(JANKA_API + '/api/tablica', { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ token: await u.getIdToken(fresh), t: id, fmt }) });
+  let r = await send(false);
+  if ((r.headers.get('content-type') || '').includes('json')) { const j = await r.json(); if (j.err === 'auth') { r = await send(true); if ((r.headers.get('content-type') || '').includes('json')) return r.json(); } else return j; }
+  const blob = await r.blob(), url = URL.createObjectURL(blob), a = document.createElement('a');
+  a.href = url; a.download = id.replace(/[:]/g, '-') + (fmt === 'txt' ? '-dlya-ii.txt' : '.xlsx'); document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 3000);
+  return { ok: true };
+}
+function tableBuy(id, price, title) {
+  return new Promise(async (done) => {
+    let me = null; try { me = await getMe(ctx.auth.currentUser.uid); } catch (e) {}
+    const bal = me && typeof me.balance === 'number' ? me.balance : null;
+    let d = document.getElementById('tb-dlg'); if (d) d.remove();
+    d = document.createElement('dialog'); d.id = 'tb-dlg'; d.className = 'acct-dlg';
+    d.innerHTML = `<button type="button" class="al-x" aria-label="${esc(TBS.cancel)}">×</button><h2>${esc(title)}</h2>
+      <p class="mem-rules">${esc(TBS.lead)}</p>${bal != null ? `<p class="mem-rules">${esc(TBS.bal(bal))}</p>` : ''}<p class="al-msg" role="status">${bal != null && bal < price ? esc(TBS.money) : ''}</p>
+      <div class="mem-btns"><button type="button" class="al-main"${bal != null && bal < price ? ' disabled' : ''}>${esc(TBS.buy(price))}</button><button type="button" class="linkbtn" data-c>${esc(TBS.cancel)}</button></div>`;
+    document.body.appendChild(d); d.showModal();
+    const close = (v) => { d.close(); d.remove(); done(v); };
+    d.querySelector('.al-x').onclick = () => close(false); d.querySelector('[data-c]').onclick = () => close(false);
+    d.querySelector('.al-main').onclick = async (ev) => {
+      ev.target.disabled = true; const msg = d.querySelector('.al-msg'); msg.textContent = '…';
+      try { const r = await api('kupitTablicu', { t: id }); if (r && (r.ok || r.err === 'have' || r.err === 'free')) return close(true); msg.textContent = r && r.err === 'money' ? TBS.money : TBS.err; }
+      catch (e) { msg.textContent = TBS.err; }
+      ev.target.disabled = false;
+    };
+  });
+}
+window.JankaTables = async function (box, ids, bundle) {
+  let T = {}; try { T = await loadJSON('data/tablicy.json'); } catch (e) {}
+  ids = ids.filter((i) => T[i]); if (!ids.length) { box.innerHTML = ''; return false; }
+  const price = 20, title = (i) => [pick(T[i].t || {}), pick(T[i].s || {})].filter(Boolean).filter((x, j, a) => j === 0 || !a[0].includes(x)).join(' — ');
+  const bIds = bundle ? Object.keys(T).filter((k) => T[k].b === bundle) : [];
+  /* навесной замок — таблица закрыта (не куплена и не своя); цена — во всплывающей подсказке (решение автора 05.12.2026) */
+  const LOCK = '<svg class="tb-lock" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 10.6V7.4a4.8 4.8 0 0 1 9.6 0v3.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.6 11.2c0-.7.6-1.2 1.3-1.2h12.2c.7 0 1.3.5 1.3 1.2 0 4.6-2.2 8.2-5.4 10.1a2.3 2.3 0 0 1-4 0c-3.2-1.9-5.4-5.5-5.4-10.1z" fill="currentColor"/><circle cx="12" cy="14.2" r="1.6" fill="var(--paper, #fdfbf5)"/><path d="M11.2 15.2h1.6l.5 3.3h-2.6z" fill="var(--paper, #fdfbf5)"/><circle cx="6.9" cy="12.1" r=".7" fill="var(--paper, #fdfbf5)"/><circle cx="17.1" cy="12.1" r=".7" fill="var(--paper, #fdfbf5)"/></svg>';   /* навесной замок XVIII в.: скоба дугой, корпус «щитом» с заклёпками и фигурной скважиной */
+  const tip = (n) => L3(`Закрыто · ${n} ${plural(n, 'грош', 'гроша', 'грошей')}, один раз — потом бесплатно`, `Закрыта · ${n} ${plural(n, 'грош', 'грошы', 'грошаў')}, адзін раз — потым бясплатна`, `Locked · ${n} grosze, once — then free`);
+  const row = (i, lab) => `<div class="tb-row" data-t="${esc(i)}" title="${esc(tip(price))}"><span class="tb-name">${LOCK}${esc(lab)}</span>
+      <button type="button" class="tb-dl primary" data-f="txt">${esc(L3('Для ИИ (.txt)', 'Для ШІ (.txt)', 'For AI (.txt)'))}</button><button type="button" class="tb-dl" data-f="xlsx">Excel</button></div>`;
+  const allP = Math.round(price * bIds.length * 0.75);
+  box.innerHTML = ids.map((i) => row(i, ids.length > 1 || bundle ? pick(T[i].s || {}) || title(i) : title(i))).join('')
+    + (bIds.length > 1 ? `<div class="tb-row tb-all" title="${esc(tip(allP) + ' · ' + TBS.off)}"><span class="tb-name">${LOCK}${esc(TBS.all)}</span><button type="button" class="tb-buyall">${esc(L3('Купить все разделы', 'Купіць усе раздзелы', 'Buy all sections'))}</button></div>` : '');
+  /* открыто: своё (прислал), князь или уже куплено — замок снимается */
+  (async () => {
+    try {
+      if (!ctx) ctx = await window.JankaReady; const u = ctx.auth.currentUser; if (!u) return;
+      const me = await getMe(u.uid), items = (me && me.items) || [], gk = me && /великий князь/.test(String(me.rank || ''));
+      box.querySelectorAll('.tb-row[data-t]').forEach((r) => { const e = T[r.dataset.t];
+        if (gk || (e.to || []).includes(u.uid) || items.includes('t:' + r.dataset.t) || (e.b && items.includes('t:vse:' + e.b))) { r.querySelector('.tb-lock')?.remove(); r.removeAttribute('title'); } });
+      if (bundle && items.includes('t:vse:' + bundle)) box.querySelector('.tb-all')?.remove();
+    } catch (e) {}
+  })();
+  box.querySelectorAll('.tb-dl').forEach((b) => b.addEventListener('click', async () => {
+    if (!ctx) ctx = await window.JankaReady;
+    if (!ctx.auth.currentUser) { if (window.JankaLogin) window.JankaLogin(); return; }
+    const id = b.closest('.tb-row').dataset.t; b.disabled = true;
+    try {
+      let r = await tableFile(id, b.dataset.f);
+      if (r && r.err === 'pay' && await tableBuy(id, price, title(id))) r = await tableFile(id, b.dataset.f);
+      if (r && !r.ok && r.err !== 'pay') alert(TBS.err);
+    } catch (e) { alert(TBS.err); }
+    b.disabled = false;
+  }));
+  const ba = box.querySelector('.tb-buyall');
+  if (ba) ba.addEventListener('click', async () => {
+    if (!ctx) ctx = await window.JankaReady;
+    if (!ctx.auth.currentUser) { if (window.JankaLogin) window.JankaLogin(); return; }
+    if (await tableBuy('vse:' + bundle, Math.round(price * bIds.length * 0.75), TBS.all)) { ba.disabled = true; ba.textContent = '✓'; }
+  });
+  return true;
+};
 window.JankaMe = async (fresh) => { if (!ctx) ctx = await window.JankaReady; return getMe(ctx.auth.currentUser.uid, fresh); };   /* звание и земли для окна правки (pravki.js), если кошелёк ещё не открывали в этой вкладке */
 
 /* баланс: запрос к серверу не чаще раза в 10 минут на вкладку (сервер небыстрый, у Google есть квоты) */

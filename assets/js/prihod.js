@@ -74,7 +74,11 @@
   }
 
   /* скачивание */
-  if (data.downloads && data.downloads.length) {
+  /* платные таблицы (05.12.2026): по разделам и спискам — с сервера после покупки; бесплатные файлы больше не выдаём */
+  tablesInto($('dl-links'), ['p:' + data.id + ':', 'l:' + data.id + ':'], 'p:' + data.id).then((ok) => {
+    if (!ok) return; $('dl-sec').hidden = false; $('dl-title').textContent = t('dlTitle'); $('dl-text').textContent = t('dlText');
+  });
+  if (false) {
     $('dl-sec').hidden = false;
     $('dl-title').textContent = t('dlTitle');
     $('dl-text').textContent = t('dlText');

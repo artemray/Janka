@@ -320,10 +320,12 @@ class Z:
 
     def prices(self):
         def f():
-            p = {'month': 240, 'item': 60, 'edit': 1, 'review': 1}
+            p = {'month': 240, 'item': 60, 'edit': 1, 'review': 1, 'table': 20, 'tableOff': 25}
             for r in self.R('Цены'):
                 k, v = S(r[0]).strip(), max(0, pint(r[1]))
                 if k == 'месяц': p['month'] = v
+                elif k == 'таблица': p['table'] = v
+                elif k == 'скидка за все разделы, %': p['tableOff'] = min(v, 90)
                 elif k == 'храм или место': p['item'] = v
                 elif k == 'за правку': p['edit'] = v
                 elif k == 'за 10 разборов': p['review'] = v

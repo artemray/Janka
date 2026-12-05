@@ -39,6 +39,7 @@ function doPost(e) {
     if (act === 'edit') return out(addEdit(d, u));
     if (act === 'me') { seen(u, d.sex); try { tagsFill(u.localId); } catch (e) { console.warn('tags', e); } MEMO = {}; try { pendApply(u); } catch (e) { console.warn('pend', e); } return out(me(u)); }
     if (act === 'buy') return out(buy(d, u));
+    if (act === 'kupitTablicu') return out(kupitTablicu(d, u));   // платная таблица (05.12.2026)
     if (act === 'setTag') return out(setTag(d, u));
     if (act === 'welcome') return out(welcome(d, u));   // окно «Вітаем у гэтым свеце»: наследство 1–9 грошей, тег, имя, пол, картинка (03.12.2026)
     if (act === 'noRating') return out(noRating(d, u));
@@ -910,9 +911,9 @@ function recChecked(url, sheetName, recId) {
 }
 
 function prices() {
-  const p = { month: 240, item: 60, edit: 1, review: 1 };
+  const p = { month: 240, item: 60, edit: 1, review: 1, table: 20, tableOff: 25 };
   rows('Цены').forEach((r) => { const k = String(r[0]).trim(), v = Math.max(0, parseInt(r[1], 10) || 0);
-    if (k === 'месяц') p.month = v; else if (k === 'храм или место') p.item = v; else if (k === 'за правку') p.edit = v; else if (k === 'за 10 разборов') p.review = v; });
+    if (k === 'месяц') p.month = v; else if (k === 'таблица') p.table = v; else if (k === 'скидка за все разделы, %') p.tableOff = Math.min(v, 90); else if (k === 'храм или место') p.item = v; else if (k === 'за правку') p.edit = v; else if (k === 'за 10 разборов') p.review = v; });
   return p;
 }
 
@@ -1534,6 +1535,58 @@ function buy(d, u) {
     append('Доступ', [[new Date(), u.localId, who(u), what === 'month' ? 'всё' : what, until, price]]);
   } finally { lock.releaseLock(); }
   return me(u);
+}
+
+/* ---------- платные таблицы (решение автора 05.12.2026) ----------
+   Реестр data/tablicy.json сайта (tools/tablicy.py): таблица = раздел храма (крещения, браки, погребения…), список прихожан
+   или документ. Цена — «таблица» в листе «Цены» (20 грошей); все метрические разделы храма — сумма минус «скидка за все
+   разделы, %» (25) и минус уже уплаченное за его разделы. Покупка — строка листа «Доступ» (t:<id> или t:vse:p:<храм>),
+   один раз. Бесплатно: великий князь, приславшие, держатели места/мест документа. Плата — приславшим поровну
+   (лист «Операции», место дела — храм или место документа: дедич, державца, староста и калятар получают свою долю
+   по налогу сами); приславшего нет в «Людях» — его часть Janka. Файл отдаёт сервер: POST /api/tablica. */
+const JANKA_UID = 'M0fc9tsXfKdE1h4x5zlXLitss4X2';
+function tablicy(fresh) {
+  if (fresh) CacheService.getScriptCache().remove('tablicy1');
+  return siteJson('data/tablicy.json', 'tablicy1', (d) => d || {}) || {};
+}
+function tableFree(uid, id, e) {
+  return rank(uid) === GK || (e.to || []).indexOf(uid) >= 0 || (!!e.place && canApply(uid, e.place)) || (e.k === 'd' && docTrusted(uid, id.slice(2)));
+}
+function kupitTablicu(d, u) {
+  const id = s(d.t, 160); let T = tablicy();
+  const vse = /^vse:p:[a-z0-9-]+$/.test(id);
+  if (!vse && !T[id]) T = tablicy(true);
+  const mem = vse ? Object.keys(T).filter((k) => T[k].b === id.slice(4)) : (T[id] ? [id] : []);
+  if (!mem.length) return { ok: false, err: 'data' };
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    MEMO = {};
+    const w = wallet(u.localId), p = w.p, have = (k) => w.items.indexOf('t:' + k) >= 0 || (T[k].b && w.items.indexOf('t:vse:' + T[k].b) >= 0);
+    if (!vse && tableFree(u.localId, id, T[id])) return { ok: false, err: 'free' };
+    if (vse ? w.items.indexOf('t:' + id) >= 0 : have(id)) return { ok: false, err: 'have' };
+    const todo = mem.filter((k) => !have(k) && !tableFree(u.localId, k, T[k]));
+    if (!todo.length) return { ok: false, err: 'have' };
+    let price = p.table;
+    if (vse) {
+      const paid = w.acc.filter((a) => mem.some((k) => a.what === 't:' + k)).reduce((a, x) => a + x.coins, 0);
+      price = Math.max(0, Math.round(p.table * mem.length * (100 - p.tableOff) / 100) - paid);
+    }
+    if (w.balance < price) return { ok: false, err: 'money', price };
+    append('Доступ', [[new Date(), u.localId, who(u), 't:' + id, '', price]]);
+    /* плата — приславшим каждой таблицы набора поровну; копейки — первому */
+    const people = {}; rows('Люди').forEach((r) => { people[String(r[0])] = r; });
+    const per = todo.length ? Math.floor(price / todo.length) : 0, ops = [];
+    todo.forEach((k, i) => {
+      const part = per + (i === 0 ? price - per * todo.length : 0); if (part <= 0) return;
+      const to = (T[k].to || []).filter((x) => people[x]); const rcv = to.length ? to : [JANKA_UID];
+      const one = Math.floor(part / rcv.length);
+      rcv.forEach((uid, j) => { const c = one + (j === 0 ? part - one * rcv.length : 0); if (c <= 0) return; const r = people[uid] || [uid, 'Janka', ''];
+        ops.push([new Date(), uid, [r[1], r[2]].filter(String).join(' · '), c, 'Таблица купили: ' + ((T[k].t || {}).ru || k) + (T[k].s && T[k].s.ru ? ' — ' + T[k].s.ru : ''), 'покупка таблицы', toV(T[k].place || ''), '']); });
+    });
+    if (ops.length) append('Операции', ops);
+    MEMO = {}; CacheService.getScriptCache().remove('rating1');
+  } finally { lock.releaseLock(); }
+  return Object.assign(me(u), { kupleno: id });
 }
 
 /* пол (m/f) — тот, что человек выбрал для аватарки; колонка H листа «Люди», для феминитивов (крестьянка, шляхтянка…) */

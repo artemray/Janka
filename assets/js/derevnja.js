@@ -405,8 +405,14 @@
     $('rcat').parentElement.hidden = cats.length < 2;
     $('rcat').innerHTML = `<option value="">${esc(L3('Все категории', 'Усе катэгорыі', 'All categories'))}</option>` + cats.map((c) => `<option>${esc(c)}</option>`).join('');
     /* скачать и источники */
-    $('dl-sec').hidden = !(d.downloads && d.downloads.length);
-    if (d.downloads) {
+    /* платная таблица документа (05.12.2026) */
+    $('dl-sec').hidden = true;
+    tablesInto($('dl-links'), ['d:' + docId], '').then((ok) => {
+      if (!ok) return; $('dl-sec').hidden = false;
+      $('dl-title').textContent = L3('Скачать документ', 'Спампаваць дакумент', 'Download the document');
+      $('dl-text').textContent = t('dlText') + (inv ? ' ' + L3('Файлы — весь инвентарь, по всем местам.', 'Файлы — увесь інвентар, па ўсіх месцах.', 'The files cover the whole inventory, all places.') : '');
+    });
+    if (false) {
       $('dl-title').textContent = L3('Скачать документ', 'Спампаваць дакумент', 'Download the document');
       $('dl-text').textContent = t('dlText') + (inv ? ' ' + L3('Файлы — весь инвентарь, по всем местам.', 'Файлы — увесь інвентар, па ўсіх месцах.', 'The files cover the whole inventory, all villages.') : '');
       $('dl-links').innerHTML = d.downloads.map((x) => `<a href="${esc(x.href === 'xlsx' ? sheetXLSX(d.sheet) : x.href)}" download${x.primary ? ' class="primary"' : ''}>${esc(x.label)}</a>`).join('');

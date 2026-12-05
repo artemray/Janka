@@ -120,9 +120,33 @@ async def janka(request):
     return JSONResponse(res, headers={'Cache-Control': 'no-store'})
 
 
+def tablica_do(d):
+    """платная таблица (05.12.2026): файл или {ok:false, err}"""
+    import tablica as TB
+    with pool.connection() as con:
+        return TB.get(con, d, ZP.z(DB))
+
+
+async def tablica(request):
+    try:
+        b = await request.body()
+        if len(b) > 20000: return JSONResponse({'ok': False, 'err': 'data'}, status_code=413)
+        d = json.loads(b or b'{}')
+        if not isinstance(d, dict): raise ValueError
+    except ValueError:
+        return JSONResponse({'ok': False, 'err': 'data'}, status_code=400)
+    try:
+        res = await run_in_threadpool(tablica_do, d)
+    except Exception as e:
+        res = {'ok': False, 'err': 'server', 'msg': str(e)[:300]}
+    if 'file' not in res: return JSONResponse(res, headers={'Cache-Control': 'no-store'})
+    from urllib.parse import quote
+    return Response(res['file'], media_type=res['type'], headers={'Cache-Control': 'no-store', 'Content-Disposition': f"attachment; filename*=UTF-8''{quote(res['name'])}"})
+
+
 async def poisk_geo(request):
     return JSONResponse(await run_in_threadpool(PS.geo), headers={'Cache-Control': 'no-store'})
 
 
-app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove), Route('/api/poisk', poisk), Route('/api/poisk/geo', poisk_geo), Route('/api/vladenija', vladenija), Route('/api/janka', janka, methods=['POST'])],
+app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove), Route('/api/poisk', poisk), Route('/api/poisk/geo', poisk_geo), Route('/api/vladenija', vladenija), Route('/api/tablica', tablica, methods=['POST']), Route('/api/janka', janka, methods=['POST'])],
                 middleware=[Middleware(CORSMiddleware, allow_origins=['https://jankaby.com', 'https://www.jankaby.com', 'https://artemray.github.io', 'http://localhost:8765'], allow_methods=['GET', 'POST'])])

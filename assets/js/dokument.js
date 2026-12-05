@@ -205,8 +205,11 @@
   }
 
   /* ---------- скачать и источники ---------- */
-  if (d.downloads && d.downloads.length) {
-    $('dl-sec').hidden = false;
+  tablesInto($('dl-links'), ['d:' + id], '').then((ok) => {   /* платная таблица (05.12.2026) */
+    if (!ok) return; $('dl-sec').hidden = false;
+    $('dl-title').textContent = L3('Скачать документ', 'Спампаваць дакумент', 'Download the document'); $('dl-text').textContent = t('dlText');
+  });
+  if (false) {
     $('dl-title').textContent = L3('Скачать документ', 'Спампаваць дакумент', 'Download the document');
     $('dl-text').textContent = t('dlText');
     $('dl-links').innerHTML = d.downloads.map((x) => `<a href="${esc(x.href === 'xlsx' ? sheetXLSX(d.sheet) : x.href)}" download${x.primary ? ' class="primary"' : ''}>${esc(x.label)}</a>`).join('');

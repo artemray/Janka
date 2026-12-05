@@ -208,6 +208,21 @@ td.nowrap { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .dl h2 { margin: 0 0 4px; font: 700 20px var(--serif); }
 .dl p { margin: 0; font-size: 14px; color: var(--muted); }
 .dl div:last-child { display: flex; flex-wrap: wrap; gap: 8px; }
+/* платные таблицы (05.12.2026): строка раздела — название, «Для ИИ», Excel, цена */
+#dl-links { flex-direction: column; gap: 8px; }
+.tb-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.tb-name { min-width: 130px; font-weight: 600; }
+.tb-row button { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid var(--ink); border-radius: 8px; background: transparent; color: var(--ink); font: inherit; font-size: 15px; cursor: pointer; }
+.tb-row button.primary, .tb-row .tb-buyall { background: var(--ink); color: var(--paper); }
+.tb-row button:disabled { opacity: .5; cursor: default; }
+.tb-lock { vertical-align: -3px; margin-right: 6px; color: #8a8580; }
+/* под таблицей записей (.dl-mini) — строкой, кнопки как ссылки */
+.dl-mini #dl-links { flex-direction: row; gap: 2px 16px; }
+.dl-mini .tb-row { gap: 0 8px; }
+.dl-mini .tb-name { min-width: 0; font-weight: 400; color: var(--muted); }
+.dl-mini .tb-row button, .dl-mini .tb-row button.primary, .dl-mini .tb-row .tb-buyall { min-height: 0; padding: 0; border: 0; background: none; color: var(--ink2); font-size: 13px; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.dl-mini .tb-row button:hover { text-decoration-color: var(--ink2); }
+.dl-mini .tb-lock { width: 13px; height: 13px; margin-right: 4px; }
 .dl a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--ink); border-radius: 8px; text-decoration: none; }
 .dl a.primary { background: var(--ink); color: var(--paper); }
 .sources { margin-top: 36px; margin-bottom: 48px; }
