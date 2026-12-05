@@ -1526,7 +1526,8 @@ function me(u) {
   const rowsSolo = soloOps.reduce((a_, r) => a_ + (parseInt(r[7], 10) || 0), 0), docsSolo = soloOps.length;
   /* документы, присланные вдвоём и больше (ачивка «Обоих народов», 04.12.2026): в описании «прислали», «Строк» > 0 */
   const docsJoint = rows('Операции').filter((r) => String(r[1]) === u.localId && /прислали|пополам/i.test(String(r[4])) && (parseInt(r[7], 10) || 0) > 0).length;   /* документов, присланных одному («Трилогия», 03.12.2026) */
-  return { ok: true, rowsSolo, docsSolo, docsJoint, tag: tagOf(meRow), tagChanged: !!String(meRow[10] || '').trim(), welcome: welcomeDue(meRow) ? { coins: parseInt(meRow[INH_COL - 1], 10) || 0 } : null, sexLocked: !!String(meRow[HELLO_COL - 1] || '').trim(), noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, SITE_TZ, 'yyyy-MM-dd') : null, items: w.items, hist };
+  const rowsSoloHand = soloOps.filter((r) => !/\(ИИ|1 за 10/.test(String(r[4]))).reduce((a_, r) => a_ + (parseInt(r[7], 10) || 0), 0);   /* «Число зверя» — только ручные строки (06.12.2026) */
+  return { ok: true, rowsSolo, rowsSoloHand, docsSolo, docsJoint, tag: tagOf(meRow), tagChanged: !!String(meRow[10] || '').trim(), welcome: welcomeDue(meRow) ? { coins: parseInt(meRow[INH_COL - 1], 10) || 0 } : null, sexLocked: !!String(meRow[HELLO_COL - 1] || '').trim(), noRating: noR, claims: claimList(u.localId), role: role(u.localId), rank: rank(u.localId), lands: lands(u.localId), reviewed: w.reviewed, balance: w.balance, earned: w.earned, edits: w.ed, prices: w.p, all: w.allUntil ? Utilities.formatDate(w.allUntil, SITE_TZ, 'yyyy-MM-dd') : null, items: w.items, hist };
 }
 
 function buy(d, u) {
