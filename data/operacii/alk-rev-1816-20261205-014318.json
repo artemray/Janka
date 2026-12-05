@@ -1,0 +1,23 @@
+{
+ "key": "alk-rev-1816-20261205-014318",
+ "doc": "alk-rev-1816",
+ "credit": [
+  {
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3",
+   "coins": 19,
+   "why": "ревизская сказка (вручную): 58 уникальных строк, 1 за 3",
+   "place": "v:alaksiejeuka",
+   "rows": 58
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:alaksiejeuka",
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3"
+  },
+  {
+   "land": "v:kryvapolle-hrabionskaja",
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3"
+  }
+ ]
+}

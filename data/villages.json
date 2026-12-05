@@ -30121,10 +30121,20 @@
   "lat": 53.729544,
   "lng": 27.665311,
   "parish": "karaliscavicy-kasciol",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "alk-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 54,
+    "households": 8,
+    "m": 31,
+    "f": 23
+   }
+  ],
   "page": true,
   "alt": "Алексеевка Аляксееўка Alaksiejeŭka Застенокъ Алексеевка",
-  "manual": true,
   "region": {
    "ru": "Минский уезд, Минская губерния",
    "be": "Мінскі павет, Мінская губерня",
@@ -65439,6 +65449,41 @@
    "ru": "Виленский уезд (?)",
    "be": "Віленскі павет (?)",
    "en": "Vilna district (?)"
+  }
+ },
+ {
+  "id": "kryvapolle-hrabionskaja",
+  "name": {
+   "ru": "Кривополье",
+   "be": "Крываполле",
+   "en": "Kryvapołle"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.751209,
+  "lng": 28.20316,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "alk-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 4,
+    "households": 1,
+    "m": 4,
+    "f": 0
+   }
+  ],
+  "page": true,
+  "alt": "Кривополье Крываполле Kryvapołle Кривое Поле",
+  "region": {
+   "ru": "Гребенская волость, Игуменский уезд",
+   "be": "Грабёнская воласць, Ігуменскі павет",
+   "en": "Hrabionskaja volost, Ihumienski district"
   }
  }
 ]
