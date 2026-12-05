@@ -23,7 +23,7 @@ P = lambda *a: os.path.join(R, *a)
 
 # раздел: (файл, буква ID, лист Google-таблицы, ключ stats, слова для названий листов файла, заголовок по умолчанию)
 RAZDEL = {
-    'kreshchenija': ('kreshchenija', 'K', 'Крещения', 'b', ('крещ', 'рожд', 'chrz', 'urodz', 'birth', 'bapt'),
+    'kreshchenija': ('kreshchenija', 'K', 'Крещения', 'b', ('крещ', 'рожд', 'родивш', 'chrz', 'urodz', 'birth', 'bapt'),
                      'ID,№,Лист,Дата,Год,Пол,Имя ребёнка,Имя при миропомазании,Отец,Мать,Фамилия (как в книге),Деревня / откуда кумовья,Восприемник,Восприемница,Дата рождения,Проверено'),
     'braki': ('braki', 'B', 'Браки', 'm', ('брак', 'венч', 'шлюб', 'ślub', 'slub', 'marr'),
               'ID,№,Лист,Дата,Год,Жених,Отец жениха,Жених: М/В,Невеста,Отец невесты,Невеста: Д/В,Жених откуда,Невеста откуда,Свидетели,Священник,Проверено'),
@@ -31,6 +31,8 @@ RAZDEL = {
                     'ID,№,Лист,Дата,Год,Пол,Умерший,Возраст,Деревня,Дата погребения,Причина смерти,Где погребён,Проверено'),
     'obyski': ('obyski', 'O', 'Брачные обыски', 'o', ('обыск',),
                'ID,№,Лист,Дата,Год,Вид (обыск / расписка),Жених,Жених: возраст,"Жених: сословие, вера",Невеста,Невеста: возраст,"Невеста: сословие, вера",Жених откуда,Невеста откуда,Поручители,Проверено'),
+    'prisoedinenija': ('prisoedinenija', 'J', 'Присоединившиеся', 'j', ('присоедин', 'далуч', 'convert'),   # часть 4 метрической книги (05.12.2026)
+                       'ID,№,Лист,Дата,Год,Пол,Присоединившийся,Звание и прежнее вероисповедание,Возраст,Свидетели,Проверено'),
     'prihozhane': ('prihozhane-{god}', 'S', 'Прихожане', None, ('прихож', 'испов', 'парафі', 'spis'),
                    'ID,№ м.,№ ж.,Двор,Населённый пункт,Как написано,Сословие,Имя,Отчество,Фамилия (в записи),Фамилия двора,Отношение к главе,Возраст,Пол,Лист,Проверено'),
 }
@@ -55,6 +57,7 @@ SYN = {
     'Вид (обыск / расписка)': ['вид', 'обыск/расписка', 'вид документа'], 'Жених: возраст': ['жених возраст', 'возраст жениха'], 'Невеста: возраст': ['невеста возраст', 'возраст невесты'],
     'Жених: сословие, вера': ['жених сословие', 'сословие жениха', 'жених сословие вера'], 'Невеста: сословие, вера': ['невеста сословие', 'сословие невесты', 'невеста сословие вера'],
     'Поручители': ['поручители', 'свидетели'],
+    'Присоединившийся': ['присоединившийся', 'присоединившаяся', 'кто присоединен', 'имя'], 'Звание и прежнее вероисповедание': ['звание и прежнее вероисповедание', 'прежнее вероисповедание', 'звание вероисповедание'],
     'Двор': ['двор', 'дом', '№ двора', 'дым'], 'Населённый пункт': ['населенный пункт', 'деревня', 'место', 'селение'], 'Как написано': ['как написано', 'запись', 'дословно', 'текст'],
     'Сословие': ['сословие'], 'Имя': ['имя'], 'Имя (польск.)': ['имя', 'имя польск'], 'Отчество': ['отчество'],
     'Фамилия (в записи)': ['фамилия', 'фамилия в записи'], 'Фамилия двора': ['фамилия двора'], 'Фамилия двора (рус.)': ['фамилия двора', 'фамилия двора рус'],
@@ -86,7 +89,7 @@ def add_sender(PJ, o):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('xlsx'); ap.add_argument('--prihod', required=True); ap.add_argument('--vid', required=True, choices=['metriki', 'obyski', 'prihozhane'])
-    ap.add_argument('--razdel', default='', help='kreshchenija|braki|pogrebenija — если в файле один лист без понятного названия')
+    ap.add_argument('--razdel', default='', help='kreshchenija|braki|pogrebenija|prisoedinenija — если в файле один лист без понятного названия')
     ap.add_argument('--god', default='', help='год списка прихожан'); ap.add_argument('--list', default='', help='лист файла (по умолчанию все)')
     ap.add_argument('--map', action='append', default=[]); ap.add_argument('--skip', action='append', default=[])
     ap.add_argument('--ai', action='store_true'); ap.add_argument('--delo', default=''); ap.add_argument('--link', default='')
@@ -112,7 +115,7 @@ def main():
             return None
         if a.razdel: return a.razdel
         n = ws.title.lower()
-        for k in ('kreshchenija', 'braki', 'pogrebenija'):
+        for k in ('kreshchenija', 'braki', 'pogrebenija', 'prisoedinenija'):
             if any(w in n for w in RAZDEL[k][4]): return k
         if len(sheets) == 1: sys.exit(f'лист «{ws.title}»: раздел не понятен — дайте --razdel kreshchenija|braki|pogrebenija')
         return None   # служебный лист («Как пользоваться», «Сводка») — пропускаем
@@ -217,7 +220,7 @@ def main():
     if not a.dry:
         PL = json.load(open(P('data/places.json'), encoding='utf-8')); pl = next(x for x in PL if x['id'] == a.prihod)
         st = pl.setdefault('stats', {'b': 0, 'm': 0, 'd': 0})
-        for rz in ('kreshchenija', 'braki', 'pogrebenija', 'obyski'):
+        for rz in ('kreshchenija', 'braki', 'pogrebenija', 'obyski', 'prisoedinenija'):
             fp = P('data/parishes', a.prihod, rz + '.csv')
             if os.path.exists(fp):
                 rows = list(csv.DictReader(open(fp, encoding='utf-8'))); st[RAZDEL[rz][3]] = len(rows)
@@ -254,7 +257,7 @@ def main():
             ys = sorted(years | set(_re.findall(r'\d{4}', str(pl.get('years', '')))))
             pl['years'] = ys[0] if len(ys) == 1 else f'{ys[0]}–{ys[-1]}'
         json.dump(PL, open(P('data/places.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-        recs = {'kreshchenija': 'крещения', 'braki': 'браки', 'pogrebenija': 'погребения', 'obyski': 'брачные обыски', 'prihozhane': 'прихожане'}
+        recs = {'kreshchenija': 'крещения', 'braki': 'браки', 'pogrebenija': 'погребения', 'obyski': 'брачные обыски', 'prisoedinenija': 'присоединившиеся', 'prihozhane': 'прихожане'}
         ny = sorted({r[d['head'].index('Год')] for d in done.values() if 'Год' in d['head'] for r in d['new'] if r[d['head'].index('Год')]} | ({a.god} if a.god else set()))
         yrs = (ny[0] if len(ny) == 1 else f'{ny[0]}–{ny[-1]}') if ny else ''
         PJ.setdefault('sources', []).append({'code': a.delo or '(шифр не установлен)', 'years': yrs,

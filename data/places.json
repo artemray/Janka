@@ -3510,7 +3510,8 @@
   "stats": {
    "b": 86,
    "m": 6,
-   "d": 65
+   "d": 65,
+   "j": 1
   },
   "icon": "img/zalessie-carkva-icon.webp",
   "page": true,

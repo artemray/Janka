@@ -13,9 +13,9 @@
  "rite": "east",
  "panorama": "img/zalessie-carkva-panorama.webp",
  "description": {
-  "ru": "Православная Свято-Покровская церковь в селе Залесье Ошмянского уезда Виленской губернии (Ошмянское благочиние; приход — деревни Беницкой волости; ныне агрогородок Залесье Сморгонского района Гродненской области). Индекс — метрическая книга за 1915 год (ЛГИА (LVIA), ф. 605, оп. 24, д. 4): крещения, браки и погребения. Осенью 1915 года через приход прошла линия фронта Первой мировой войны — записей за сентябрь–ноябрь почти нет. Индекс составлен с помощью ИИ, записи переданы в написании книги; «(?)» — неуверенное чтение.",
-  "be": "Праваслаўная Свята-Пакроўская царква ў сяле Залессе Ашмянскага павета Віленскай губерні (Ашмянская благачынне; парафія — вёскі Бяніцкай воласці; цяпер аграгарадок Залессе Смаргонскага раёна Гродзенскай вобласці). Індэкс — метрычная кніга за 1915 год (ЛДГА (LVIA), ф. 605, воп. 24, спр. 4): хрышчэнні, шлюбы і пахаванні. Восенню 1915 года праз парафію прайшла лінія фронту Першай сусветнай вайны — запісаў за верасень–лістапад амаль няма. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі; «(?)» — няпэўнае чытанне.",
-  "en": "Orthodox Church of the Protection of the Mother of God in the village of Zalessie, Ashmiany district, Vilna province (Ashmiany deanery; the parish covered villages of Bienica volost; today Zalessie, Smarhoń district, Hrodna region). The index is the metric book for 1915 (LVIA, f. 605, inv. 24, file 4): baptisms, marriages and burials. In autumn 1915 the front line of the First World War passed through the parish, so there are almost no entries for September–November. The index was made with AI; records keep the spelling of the book; “(?)” marks an uncertain reading."
+  "ru": "Православная Свято-Покровская церковь в селе Залесье Ошмянского уезда Виленской губернии (Ошмянское благочиние; приход — деревни Беницкой волости; ныне агрогородок Залесье Сморгонского района Гродненской области). Индекс — метрическая книга за 1915 год (ЛГИА (LVIA), ф. 605, оп. 24, д. 4): крещения, браки, погребения и присоединившиеся к православию. Осенью 1915 года через приход прошла линия фронта Первой мировой войны — записей за сентябрь–ноябрь почти нет. Индекс составлен с помощью ИИ, записи переданы в написании книги; «(?)» — неуверенное чтение.",
+  "be": "Праваслаўная Свята-Пакроўская царква ў сяле Залессе Ашмянскага павета Віленскай губерні (Ашмянская благачынне; парафія — вёскі Бяніцкай воласці; цяпер аграгарадок Залессе Смаргонскага раёна Гродзенскай вобласці). Індэкс — метрычная кніга за 1915 год (ЛДГА (LVIA), ф. 605, воп. 24, спр. 4): хрышчэнні, шлюбы, пахаванні і далучаныя да праваслаўя. Восенню 1915 года праз парафію прайшла лінія фронту Першай сусветнай вайны — запісаў за верасень–лістапад амаль няма. Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі; «(?)» — няпэўнае чытанне.",
+  "en": "Orthodox Church of the Protection of the Mother of God in the village of Zalessie, Ashmiany district, Vilna province (Ashmiany deanery; the parish covered villages of Bienica volost; today Zalessie, Smarhoń district, Hrodna region). The index is the metric book for 1915 (LVIA, f. 605, inv. 24, file 4): baptisms, marriages, burials and converts to Orthodoxy. In autumn 1915 the front line of the First World War passed through the parish, so there are almost no entries for September–November. The index was made with AI; records keep the spelling of the book; “(?)” marks an uncertain reading."
  },
  "chartNote": {
   "ru": "метрическая книга за 1915 год; осенью 1915 — линия фронта",
@@ -25,7 +25,8 @@
  "records": {
   "kreshchenija": "data/parishes/zalessie-carkva/kreshchenija.csv",
   "braki": "data/parishes/zalessie-carkva/braki.csv",
-  "pogrebenija": "data/parishes/zalessie-carkva/pogrebenija.csv"
+  "pogrebenija": "data/parishes/zalessie-carkva/pogrebenija.csv",
+  "prisoedinenija": "data/parishes/zalessie-carkva/prisoedinenija.csv"
  },
  "downloads": [
   {
@@ -48,6 +49,10 @@
   {
    "label": "CSV: погребения",
    "href": "data/parishes/zalessie-carkva/pogrebenija.csv"
+  },
+  {
+   "label": "CSV: присоединившиеся",
+   "href": "data/parishes/zalessie-carkva/prisoedinenija.csv"
   }
  ],
  "finds": [],
@@ -55,7 +60,7 @@
   {
    "code": "ЛГИА (LVIA), ф. 605, оп. 24, д. 4",
    "years": "1915",
-   "records": "крещения 86, браки 6, погребения 65",
+   "records": "крещения 86, браки 6, погребения 65, присоединившиеся 1",
    "link": ""
   }
  ],

@@ -11,7 +11,7 @@ const I18N = {
     owner: 'Владелец в %', parishWord: 'приход', openVillage: 'Место и документы →', pageSoon: 'Страница места готовится', vSoon: 'Здесь появятся деревни с ревизскими сказками и переписями: какие ревизии сохранились, сколько дворов и людей, кому принадлежала деревня. Первые таблицы готовятся.', demo: 'пример: данные условные',
     eastern: 'униатские и православные', latin: 'католические', jewish: 'еврейские общины', bJ: 'рождения', share: 'доля проиндексированных записей', lost: 'записи не сохранились',
     indexed: 'Проиндексировано', partly: 'Проиндексировано ≈', notPreserved: 'Записи не сохранились', selective: 'Выборочный индекс', listsOnly: 'Список прихожан', listsTitle: 'Списки прихожан', listW: 'прихожане', people: 'прихожан', placesN: 'населённых пунктов', allPlaces: 'Все места', byPlace: 'По населённым пунктам', noMetrics: 'Метрические книги этого прихода пока не проиндексированы — ниже список прихожан.', noMetricsRev: 'Метрические книги этого прихода пока не проиндексированы. Ниже — деревни прихода по ревизским сказкам: у каждой своя страница с жителями.', revOnly: 'Ревизии прихода', placeCol: 'Место', hhCol: 'Двор', avgAge: 'средний возраст', kids: 'детей до 15 лет', boys15: 'мальчиков до 15 лет', girls15: 'девочек до 15 лет', estates: 'Сословия',
-    b: 'крещения', m: 'браки', d: 'погребения', o: 'брачные обыски', fromBooks: 'Из книг', another: 'ещё ↻', anotherT: 'другая запись', openParish: 'Приход и записи →',
+    b: 'крещения', m: 'браки', d: 'погребения', o: 'брачные обыски', j: 'присоединившиеся', fromBooks: 'Из книг', another: 'ещё ↻', anotherT: 'другая запись', openParish: 'Приход и записи →',
     eras: ['План межевания', 'Карта Шуберта', 'Российские карты', 'Польские WIG', 'РККА 1:50 000', 'Сейчас'],
     erasSub: ['ПГМ', '1860-е', 'начало XX в.', '1920–30-е', '1924–1939', 'OpenStreetMap'],
     soon: 'Слой «%» готовится — скоро появится.', whyTitle: 'О чём этот проект', recentTitle: 'Недавно добавлено', allParishes: 'Все приходы',
@@ -36,7 +36,7 @@ const I18N = {
     owner: 'Уладальнік у %', parishWord: 'парафія', openVillage: 'Месца і дакументы →', pageSoon: 'Старонка месца рыхтуецца', vSoon: 'Тут з’явяцца вёскі з рэвізскімі казкамі і перапісамі: якія рэвізіі захаваліся, колькі двароў і людзей, каму належала вёска. Першыя табліцы рыхтуюцца.', demo: 'прыклад: даныя ўмоўныя',
     eastern: 'уніяцкія і праваслаўныя', latin: 'каталіцкія', jewish: 'яўрэйскія абшчыны', bJ: 'нараджэнні', share: 'доля праіндэксаваных запісаў', lost: 'запісы не захаваліся',
     indexed: 'Праіндэксавана', partly: 'Праіндэксавана ≈', notPreserved: 'Запісы не захаваліся', selective: 'Выбарачны індэкс', listsOnly: 'Спіс парафіян', listsTitle: 'Спісы парафіян', listW: 'парафіяне', people: 'парафіян', placesN: 'населеных пунктаў', allPlaces: 'Усе месцы', byPlace: 'Па населеных пунктах', noMetrics: 'Метрычныя кнігі гэтай парафіі яшчэ не праіндэксаваныя — ніжэй спіс парафіян.', noMetricsRev: 'Метрычныя кнігі гэтай парафіі яшчэ не праіндэксаваныя. Ніжэй — вёскі парафіі паводле рэвізскіх казак: у кожнай свая старонка з жыхарамі.', revOnly: 'Рэвізіі парафіі', placeCol: 'Месца', hhCol: 'Двор', avgAge: 'сярэдні ўзрост', kids: 'дзяцей да 15 гадоў', boys15: 'хлопчыкаў да 15 гадоў', girls15: 'дзяўчынак да 15 гадоў', estates: 'Саслоўі',
-    b: 'хросты', m: 'шлюбы', d: 'пахаванні', o: 'шлюбныя вобыскі', fromBooks: 'З кніг', another: 'яшчэ ↻', anotherT: 'іншы запіс', openParish: 'Парафія і запісы →',
+    b: 'хросты', m: 'шлюбы', d: 'пахаванні', o: 'шлюбныя вобыскі', j: 'далучаныя', fromBooks: 'З кніг', another: 'яшчэ ↻', anotherT: 'іншы запіс', openParish: 'Парафія і запісы →',
     eras: ['План межавання', 'Мапа Шуберта', 'Расійскія мапы', 'Польскія WIG', 'РСЧА 1:50 000', 'Цяпер'],
     erasSub: ['ПГМ', '1860-я', 'пачатак XX ст.', '1920–30-я', '1924–1939', 'OpenStreetMap'],
     soon: 'Пласт «%» рыхтуецца — хутка з’явіцца.', whyTitle: 'Пра што гэты праект', recentTitle: 'Нядаўна дададзена', allParishes: 'Усе парафіі',
@@ -61,7 +61,7 @@ const I18N = {
     owner: 'Owner in %', parishWord: 'parish', openVillage: 'Place and records →', pageSoon: 'Page in preparation', vSoon: 'Villages with revision lists and censuses will appear here: which revisions survive, how many households and people, who owned the village. The first tables are being prepared.', demo: 'example: placeholder data',
     eastern: 'Uniate and Orthodox', latin: 'Catholic', jewish: 'Jewish communities', bJ: 'births', share: 'share of records indexed', lost: 'records not preserved',
     indexed: 'Indexed', partly: 'Indexed ≈', notPreserved: 'Records not preserved', selective: 'Selective index', listsOnly: 'List of parishioners', listsTitle: 'Lists of parishioners', listW: 'parishioners', people: 'parishioners', placesN: 'places', allPlaces: 'All places', byPlace: 'By place', noMetrics: 'The registers of this parish are not indexed yet — the list of parishioners is below.', noMetricsRev: 'The registers of this parish are not indexed yet. Below are the villages of the parish from the revision lists, each with its own page of residents.', revOnly: 'Parish revisions', placeCol: 'Place', hhCol: 'Household', avgAge: 'average age', kids: 'children under 15', boys15: 'boys under 15', girls15: 'girls under 15', estates: 'Estates',
-    b: 'baptisms', m: 'marriages', d: 'burials', o: 'marriage inquiries', fromBooks: 'From the registers', another: 'next ↻', anotherT: 'another record', openParish: 'Parish and records →',
+    b: 'baptisms', m: 'marriages', d: 'burials', o: 'marriage inquiries', j: 'converts', fromBooks: 'From the registers', another: 'next ↻', anotherT: 'another record', openParish: 'Parish and records →',
     eras: ['Land survey plan', 'Schubert map', 'Russian Empire maps', 'Polish WIG', 'Red Army 1:50,000', 'Today'],
     erasSub: ['PGM', '1860s', 'early 20th c.', '1920s–30s', '1924–1939', 'OpenStreetMap'],
     soon: 'The “%” layer is being prepared.', whyTitle: 'What this project is about', recentTitle: 'Recently added', allParishes: 'All parishes',
@@ -295,7 +295,7 @@ async function loadCSV(url) {
 }
 
 /* Google-таблица прихода — главная копия; если она недоступна, берём запасную копию с сайта */
-const SHEET_TABS = { kreshchenija: 'Крещения', braki: 'Браки', pogrebenija: 'Погребения', obyski: 'Брачные обыски' };
+const SHEET_TABS = { kreshchenija: 'Крещения', braki: 'Браки', pogrebenija: 'Погребения', obyski: 'Брачные обыски', prisoedinenija: 'Присоединившиеся' };
 const sheetCSV = (id, name, where) => `https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(name)}${where ? '&tq=' + encodeURIComponent('select * where ' + where) : ''}`;   /* where — строки одного документа в общей таблице (Анищенко: B = 'ANI-0001') */
 /* архивный шифр: «ф. 572», «оп. 1», «д. 1» не разрываются */
 const codeNb = (c) => String(c || '').replace(/(ф|оп|д|л|лл|т|sygn|dz)\. (?=\S)/g, '$1.\u00a0');
@@ -464,8 +464,9 @@ const isChecked = (r) => /^(да|так|yes|✓|\+)$/i.test((r['Проверен
 
 /* записи в единый вид: дата, главное, детали, деревня, источник */
 /* брачные обыски — отдельный документ, не браки (решение автора 01.12.2026): своя вкладка, только у храмов, где они есть */
-const TYPES = ['kreshchenija', 'braki', 'pogrebenija', 'obyski'];
-const TYPE_KEY = { kreshchenija: 'b', braki: 'm', pogrebenija: 'd', obyski: 'o' };
+/* присоединившиеся к православию — часть метрической книги (часть 4), своя вкладка только у храмов, где есть (решение автора 05.12.2026) */
+const TYPES = ['kreshchenija', 'braki', 'pogrebenija', 'obyski', 'prisoedinenija'];
+const TYPE_KEY = { kreshchenija: 'b', braki: 'm', pogrebenija: 'd', obyski: 'o', prisoedinenija: 'j' };
 const ptypes = (data) => TYPES.filter((tp) => data.records && data.records[tp]);
 function shape(type, r) {
   const dt = r['Дата'] || r['Год'];
@@ -475,6 +476,7 @@ function shape(type, r) {
     const age = (v) => (v ? `, ${v}${/^\d+$/.test(v) ? (LANG === 'en' ? '' : ' л.') : ''}` : '');
     return { date: dt, year: r['Год'], a: (r['Жених'] || '') + age(r['Жених: возраст']), b: (r['Невеста'] || '') + age(r['Невеста: возраст']), c: [r['Жених откуда'], r['Невеста откуда']].filter((x) => x && x !== '—').join(' / '), e: r['Поручители'] || '', s: r['Лист'] };
   }
+  if (type === 'prisoedinenija') return { date: dt, year: r['Год'], a: r['Присоединившийся'] || '', b: r['Возраст'] || '', c: r['Звание и прежнее вероисповедание'] || '', e: r['Свидетели'] || '', s: r['Лист'] };
   return { date: dt, year: r['Год'], a: r['Умерший'], b: r['Возраст'], c: r['Деревня'], e: r['Причина смерти'] || '', s: r['Лист'] };
 }
 function shapeRow(type, r) { const s = shape(type, r); s.id = r.ID || ''; s.ok = isChecked(r); s.row = r; return s;
@@ -484,7 +486,8 @@ const COLS = {
   rozhdenija: { ru: ['Дата', 'Ребёнок', 'Родители и фамилия', 'Место', '', 'Источник'], be: ['Дата', 'Дзіця', 'Бацькі і прозвішча', 'Месца', '', 'Крыніца'], en: ['Date', 'Child', 'Parents, surname', 'Place', '', 'Source'] },   /* рождения еврейской общины (04.12.2026) */
   braki: { ru: ['Дата', 'Жених', 'Невеста', 'Откуда', 'Свидетели', 'Источник'], be: ['Дата', 'Жаніх', 'Нявеста', 'Адкуль', 'Сведкі', 'Крыніца'], en: ['Date', 'Groom', 'Bride', 'From', 'Witnesses', 'Source'] },
   pogrebenija: { ru: ['Дата', 'Умерший', 'Возраст', 'Деревня', '', 'Источник'], be: ['Дата', 'Памерлы', 'Узрост', 'Вёска', '', 'Крыніца'], en: ['Date', 'Deceased', 'Age', 'Village', '', 'Source'] },
-  obyski: { ru: ['Дата', 'Жених', 'Невеста', 'Откуда (жених / невеста)', 'Поручители', 'Источник'], be: ['Дата', 'Жаніх', 'Нявеста', 'Адкуль (жаніх / нявеста)', 'Паручыцелі', 'Крыніца'], en: ['Date', 'Groom', 'Bride', 'From (groom / bride)', 'Sureties', 'Source'] }
+  obyski: { ru: ['Дата', 'Жених', 'Невеста', 'Откуда (жених / невеста)', 'Поручители', 'Источник'], be: ['Дата', 'Жаніх', 'Нявеста', 'Адкуль (жаніх / нявеста)', 'Паручыцелі', 'Крыніца'], en: ['Date', 'Groom', 'Bride', 'From (groom / bride)', 'Sureties', 'Source'] },
+  prisoedinenija: { ru: ['Дата', 'Присоединившийся', 'Возраст', 'Звание и прежнее вероисповедание', 'Свидетели', 'Источник'], be: ['Дата', 'Далучаны', 'Узрост', 'Стан і ранейшае веравызнанне', 'Сведкі', 'Крыніца'], en: ['Date', 'Convert', 'Age', 'Status and former faith', 'Witnesses', 'Source'] }
 };
 /* Строка церкви без обряда: «церковь» — и так понятно (решение автора 28.11.2026); в таблицах слова остаются */
 function churchLine(s) {

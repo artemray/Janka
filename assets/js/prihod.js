@@ -434,8 +434,8 @@
   const allYears = PT.flatMap((tp) => recs[tp].map((r) => parseInt(r.year, 10)).filter((y) => y > 1500));
   const y0 = Math.min(...allYears), y1 = Math.max(...allYears);
   METR_YRS = y0 === y1 ? String(y0) : `${y0}–${y1}`;
-  const COLORS = { kreshchenija: '#2C6E7C', braki: '#C9A45C', pogrebenija: '#8C7F6E', obyski: '#7C6A8E' };
-  const PL = { kreshchenija: data.rite === 'jewish' ? ['рождение', 'рождения', 'рождений'] : ['крещение', 'крещения', 'крещений'], braki: ['брак', 'брака', 'браков'], pogrebenija: ['погребение', 'погребения', 'погребений'], obyski: ['обыск', 'обыска', 'обысков'] };
+  const COLORS = { kreshchenija: '#2C6E7C', braki: '#C9A45C', pogrebenija: '#8C7F6E', obyski: '#7C6A8E', prisoedinenija: '#5E8C6A' };
+  const PL = { kreshchenija: data.rite === 'jewish' ? ['рождение', 'рождения', 'рождений'] : ['крещение', 'крещения', 'крещений'], braki: ['брак', 'брака', 'браков'], pogrebenija: ['погребение', 'погребения', 'погребений'], obyski: ['обыск', 'обыска', 'обысков'], prisoedinenija: ['присоединение', 'присоединения', 'присоединений'] };
   const plural = (n, f) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? f[0] : a >= 2 && a <= 4 && (b < 12 || b > 14) ? f[1] : f[2]; };
   $('chart-sec').hidden = false;
   $('chart-title').textContent = t('byYear');
