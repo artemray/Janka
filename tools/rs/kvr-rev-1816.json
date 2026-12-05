@@ -1,0 +1,44 @@
+{
+ "_": "РС деревни Каверляны 1816 (прислала Sviatlana, 05.12.2026, ручная индексация; один лист, три ревизии — вход собран /home/claude/work/kvr_conv.py: фамилия — по двору; пометка при живом — «Как написано», при выбывшем — «Выбыл»)",
+ "key": "kvr-rev",
+ "prefix": "KVR",
+ "year": 1816,
+ "volost": "kojdanauskaja",
+ "prevYear": 1811,
+ "places": [
+  {
+   "id": "kaviarliany",
+   "ru": "Каверляны",
+   "be": "Кавярляны",
+   "as": [
+    "Каверляны"
+   ]
+  }
+ ],
+ "doc": {
+  "code": "НИАБ, ф. 333, оп. 9, д. 965",
+  "srcDoc": "Ревизская сказка",
+  "leaves": "",
+  "link": "",
+  "title": {
+   "ru": "Ревизские сказки деревни Каверляны",
+   "be": "Рэвізскія казкі вёскі Кавярляны",
+   "en": "Revision lists of the village of Kaviarlany"
+  },
+  "subtitle": {
+   "ru": "Ревизская сказка 1816 · Минский уезд",
+   "be": "Рэвізская казка 1816 · Мінскі павет",
+   "en": "Revision list 1816 · Minsk district"
+  },
+  "description": {
+   "ru": "Ревизская сказка 1816 года деревни Каверляны Минского уезда (Койдановская волость; ныне Дзержинский район): крестьяне по дворам: возраст по прошлой ревизии 1811 г. и в 1816 г., пометки о выбывших (умер, бежал) и вернувшихся. НИАБ, ф. 333, оп. 9, д. 965. Ручной индекс Sviatlana. Фамилия записана в сказке только у главы двора — у остальных взята по двору; записи даны как в источнике, «(?)» — неуверенное чтение.",
+   "be": "Рэвізская казка 1816 года вёскі Кавярляны Мінскага павета (Койданаўская воласць; цяпер Дзяржынскі раён): сяляне па дварах: узрост паводле мінулай рэвізіі 1811 г. і ў 1816 г., пазнакі пра выбылых (памёр, уцёк) і тых, хто вярнуўся. НГАБ, ф. 333, воп. 9, спр. 965. Ручны індэкс Sviatlana. Прозвішча ў казцы запісана толькі ў гаспадара двара — у астатніх узята па двары; запісы дадзены як у крыніцы, «(?)» — няўпэўненае чытанне.",
+   "en": "The 1816 revision list of the village of Kaviarlany, Minsk district (Kojdanaŭ volost; today Dziaržynsk district): peasants by household: age at the previous revision of 1811 and in 1816, notes on those who left (died, fled) and returned. NIAB, f. 333, inv. 9, file 965. Manual index by Sviatlana. The list gives the surname only for the head of the household — for the others it is taken from the household; records are as in the source, “(?)” marks an uncertain reading."
+  },
+  "what": {
+   "ru": "ревизская сказка 1816",
+   "be": "рэвізская казка 1816",
+   "en": "revision list 1816"
+  }
+ }
+}

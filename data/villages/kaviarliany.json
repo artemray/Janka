@@ -12,7 +12,269 @@
  },
  "parish": null,
  "alt": "Каверляны Кавярляны Kaviarlany Kawierlany Kaverlyany",
- "docs": [],
+ "docs": [
+  {
+   "key": "kvr-rev-1795",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Ревизские сказки деревни Каверляны",
+    "be": "Рэвізскія казкі вёскі Кавярляны",
+    "en": "Revision lists of the village of Kaviarlany"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизская сказка 1795 · Минский уезд",
+    "be": "Рэвізская казка 1795 · Мінскі павет",
+    "en": "Revision list 1795 · Minsk district"
+   },
+   "description": {
+    "ru": "Ревизская сказка 1795 года деревни Каверляны Минского уезда (Койдановская волость; ныне Дзержинский район): крестьяне по дворам (коренные уроженцы оседлые) и неоседлые при господском доме, с возрастами. Сказка есть в двух делах НИАБ — ф. 333, оп. 9, д. 7 (с. 753) и д. 5 (с. 346а). Ручной индекс Sviatlana. Фамилия записана в сказке только у главы двора — у остальных взята по двору; записи даны как в источнике, «(?)» — неуверенное чтение.",
+    "be": "Рэвізская казка 1795 года вёскі Кавярляны Мінскага павета (Койданаўская воласць; цяпер Дзяржынскі раён): сяляне па дварах (карэнныя ўраджэнцы аселыя) і неаселыя пры панскім доме, з узростамі. Казка ёсць у дзвюх справах НГАБ — ф. 333, воп. 9, спр. 7 (с. 753) і спр. 5 (с. 346а). Ручны індэкс Sviatlana. Прозвішча ў казцы запісана толькі ў гаспадара двара — у астатніх узята па двары; запісы дадзены як у крыніцы, «(?)» — няўпэўненае чытанне.",
+    "en": "The 1795 revision list of the village of Kaviarlany, Minsk district (Kojdanaŭ volost; today Dziaržynsk district): peasants by household (native settled) and the unsettled at the manor house, with ages. The list survives in two NIAB files — f. 333, inv. 9, file 7 (p. 753) and file 5 (p. 346a). Manual index by Sviatlana. The list gives the surname only for the head of the household — for the others it is taken from the household; records are as in the source, “(?)” marks an uncertain reading."
+   },
+   "csv": {
+    "zhiteli": "data/docs/kvr-rev/zhiteli.csv",
+    "itogi": "data/docs/kvr-rev/itogi.csv",
+    "familii": "data/docs/kvr-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 7 (с. 753); д. 5 (с. 346а)",
+     "doc": "Ревизская сказка",
+     "years": "1795",
+     "leaves": "753; 346а",
+     "records": "жители 30",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-D756-W?cat=767311&i=45&lang=ru"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Sviatlana",
+     "sex": "f",
+     "what": {
+      "ru": "ревизская сказка 1795",
+      "be": "рэвізская казка 1795",
+      "en": "revision list 1795"
+     },
+     "uid": "9zk6tLQfRhZspKN519JCff2iT2U2"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/kvr-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/kvr-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1795",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Каверляны"
+    ],
+    "main": [
+     "Каверляны"
+    ],
+    "year": "1795"
+   },
+   "findKeys": null,
+   "siblings": [
+    "kaviarliany"
+   ],
+   "srcYear": "1795",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  },
+  {
+   "key": "kvr-rev-1811",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Ревизские сказки деревни Каверляны",
+    "be": "Рэвізскія казкі вёскі Кавярляны",
+    "en": "Revision lists of the village of Kaviarlany"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизская сказка 1811 · Минский уезд",
+    "be": "Рэвізская казка 1811 · Мінскі павет",
+    "en": "Revision list 1811 · Minsk district"
+   },
+   "description": {
+    "ru": "Ревизская сказка 1811 года деревни Каверляны Минского уезда (Койдановская волость; ныне Дзержинский район): крестьяне по дворам: возраст по прошлой ревизии 1795 г. и в 1811 г., пометки о выбывших (умер, бежал, отдан в рекруты, переведён) и прибывших. НИАБ, ф. 333, оп. 9, д. 195, л. 838. Ручной индекс Sviatlana. Фамилия записана в сказке только у главы двора — у остальных взята по двору; записи даны как в источнике, «(?)» — неуверенное чтение.",
+    "be": "Рэвізская казка 1811 года вёскі Кавярляны Мінскага павета (Койданаўская воласць; цяпер Дзяржынскі раён): сяляне па дварах: узрост паводле мінулай рэвізіі 1795 г. і ў 1811 г., пазнакі пра выбылых (памёр, уцёк, аддадзены ў рэкруты, пераведзены) і прыбылых. НГАБ, ф. 333, воп. 9, спр. 195, л. 838. Ручны індэкс Sviatlana. Прозвішча ў казцы запісана толькі ў гаспадара двара — у астатніх узята па двары; запісы дадзены як у крыніцы, «(?)» — няўпэўненае чытанне.",
+    "en": "The 1811 revision list of the village of Kaviarlany, Minsk district (Kojdanaŭ volost; today Dziaržynsk district): peasants by household: age at the previous revision of 1795 and in 1811, notes on those who left (died, fled, sent to the army, transferred) and arrived. NIAB, f. 333, inv. 9, file 195, f. 838. Manual index by Sviatlana. The list gives the surname only for the head of the household — for the others it is taken from the household; records are as in the source, “(?)” marks an uncertain reading."
+   },
+   "csv": {
+    "zhiteli": "data/docs/kvr-rev/zhiteli.csv",
+    "itogi": "data/docs/kvr-rev/itogi.csv",
+    "familii": "data/docs/kvr-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 195",
+     "doc": "Ревизская сказка",
+     "years": "1811",
+     "leaves": "838",
+     "records": "жители 48",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMD-BXR4?i=611&cat=767311"
+    }
+   ],
+   "senders": [
+    {
+     "name": "Sviatlana",
+     "sex": "f",
+     "what": {
+      "ru": "ревизская сказка 1811",
+      "be": "рэвізская казка 1811",
+      "en": "revision list 1811"
+     },
+     "uid": "9zk6tLQfRhZspKN519JCff2iT2U2"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/kvr-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/kvr-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1811",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Каверляны"
+    ],
+    "main": [
+     "Каверляны"
+    ],
+    "year": "1811"
+   },
+   "findKeys": null,
+   "siblings": [
+    "kaviarliany"
+   ],
+   "srcYear": "1811",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  },
+  {
+   "key": "kvr-rev-1816",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Ревизские сказки деревни Каверляны",
+    "be": "Рэвізскія казкі вёскі Кавярляны",
+    "en": "Revision lists of the village of Kaviarlany"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизская сказка 1816 · Минский уезд",
+    "be": "Рэвізская казка 1816 · Мінскі павет",
+    "en": "Revision list 1816 · Minsk district"
+   },
+   "description": {
+    "ru": "Ревизская сказка 1816 года деревни Каверляны Минского уезда (Койдановская волость; ныне Дзержинский район): крестьяне по дворам: возраст по прошлой ревизии 1811 г. и в 1816 г., пометки о выбывших (умер, бежал) и вернувшихся. НИАБ, ф. 333, оп. 9, д. 965. Ручной индекс Sviatlana. Фамилия записана в сказке только у главы двора — у остальных взята по двору; записи даны как в источнике, «(?)» — неуверенное чтение.",
+    "be": "Рэвізская казка 1816 года вёскі Кавярляны Мінскага павета (Койданаўская воласць; цяпер Дзяржынскі раён): сяляне па дварах: узрост паводле мінулай рэвізіі 1811 г. і ў 1816 г., пазнакі пра выбылых (памёр, уцёк) і тых, хто вярнуўся. НГАБ, ф. 333, воп. 9, спр. 965. Ручны індэкс Sviatlana. Прозвішча ў казцы запісана толькі ў гаспадара двара — у астатніх узята па двары; запісы дадзены як у крыніцы, «(?)» — няўпэўненае чытанне.",
+    "en": "The 1816 revision list of the village of Kaviarlany, Minsk district (Kojdanaŭ volost; today Dziaržynsk district): peasants by household: age at the previous revision of 1811 and in 1816, notes on those who left (died, fled) and returned. NIAB, f. 333, inv. 9, file 965. Manual index by Sviatlana. The list gives the surname only for the head of the household — for the others it is taken from the household; records are as in the source, “(?)” marks an uncertain reading."
+   },
+   "csv": {
+    "zhiteli": "data/docs/kvr-rev/zhiteli.csv",
+    "itogi": "data/docs/kvr-rev/itogi.csv",
+    "familii": "data/docs/kvr-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 965",
+     "doc": "Ревизская сказка",
+     "years": "1816",
+     "leaves": "",
+     "records": "жители 50",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Sviatlana",
+     "sex": "f",
+     "what": {
+      "ru": "ревизская сказка 1816",
+      "be": "рэвізская казка 1816",
+      "en": "revision list 1816"
+     },
+     "uid": "9zk6tLQfRhZspKN519JCff2iT2U2"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/kvr-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/kvr-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1816",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Каверляны"
+    ],
+    "main": [
+     "Каверляны"
+    ],
+    "year": "1816"
+   },
+   "findKeys": null,
+   "siblings": [
+    "kaviarliany"
+   ],
+   "srcYear": "1816",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ],
  "lat": 53.778893,
  "lng": 27.226838
 }

@@ -27551,10 +27551,40 @@
   "lat": 53.778893,
   "lng": 27.226838,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "kvr-rev-1795",
+    "year": 1795,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 30,
+    "households": 4,
+    "m": 21,
+    "f": 9
+   },
+   {
+    "key": "kvr-rev-1811",
+    "year": 1811,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 48,
+    "households": 10,
+    "m": 48,
+    "f": 0
+   },
+   {
+    "key": "kvr-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 50,
+    "households": 7,
+    "m": 35,
+    "f": 15
+   }
+  ],
   "page": true,
   "alt": "Каверляны Кавярляны Kaviarlany Kawierlany Kaverlyany",
-  "manual": true,
   "notAs": [
    "Karolina",
    "Karolino"
