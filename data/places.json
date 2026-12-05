@@ -3425,5 +3425,37 @@
   "icon": "img/chalapienicy-icon.webp",
   "page": true,
   "alt": "Холопеничи Халапенічы Chałapieničy Chalopienicze Холопеничская Борисовский Крупский"
+ },
+ {
+  "id": "hruzdava-kasciol",
+  "name": {
+   "ru": "Груздово",
+   "be": "Груздава",
+   "en": "Hruzdava"
+  },
+  "church": {
+   "ru": "Костёл Воздвижения Святого Креста",
+   "be": "Касцёл Узвышэння Святога Крыжа",
+   "en": "Church of the Exaltation of the Holy Cross"
+  },
+  "rite": "latin",
+  "lat": 55.0144,
+  "lng": 27.0108,
+  "coverage": 1,
+  "years": "1926",
+  "stats": null,
+  "icon": null,
+  "page": true,
+  "alt": "Груздово Груздава Hruzdava Hruzdowo Gruzdowo Hrudowo костёл касцёл kościół прихожане Груздовский костёл Груздаўскі касцёл Воздвижения Святого Креста Надвилейский деканат Вилейский уезд Поставский район",
+  "selective": true,
+  "lists": [
+   "1926"
+  ],
+  "listStats": {
+   "year": "1926",
+   "people": 2862,
+   "hh": 603,
+   "places": 99
+  }
  }
 ]

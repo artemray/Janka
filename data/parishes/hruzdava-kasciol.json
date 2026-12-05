@@ -1,0 +1,83 @@
+{
+ "id": "hruzdava-kasciol",
+ "name": {
+  "ru": "Груздово",
+  "be": "Груздава",
+  "en": "Hruzdava"
+ },
+ "church": {
+  "ru": "Груздовский костёл · Вилейский уезд",
+  "be": "Груздаўскі касцёл · Вілейскі павет",
+  "en": "Hruzdava church · Vilejka district"
+ },
+ "rite": "latin",
+ "description": {
+  "ru": "Римско-католический приход в местечке Груздово (Hruzdowo) Вилейского уезда Виленской губернии (в 1926 году — Виленское воеводство, Надвилейский деканат; ныне деревня Груздава Поставского района Витебской области); приходской храм — костёл Воздвижения Святого Креста (первый храм поставлен прихожанами в 1618 году, в XIX веке — каплица Лучайского прихода; сожжён в 1943 году вместе с местечком). Индекс — список прихожан Груздовского костёла на 1926 год («Spis parafjalny Kościoła R.-K. w Hruzdowie», LVIA, ф. 694, оп. 5, д. 920): копия, заверенная настоятелем 4 марта и Надвилейским деканом 22 мая 1926 года. 2862 человека, 603 двора, 99 мест — местечко Груздово и около 90 деревень, застенков, фольварков, осад и гаёвок прихода; последний номер книги — 2890 (писец нумеровал и пустые строки, есть пропуски и повторы номеров). Индекс составлен с помощью ИИ, записи переданы в написании книги (по-польски); «(?)» — неуверенное прочтение, «[…]» — не читается (на части страниц пятна от воды).",
+  "be": "Рыма-каталіцкая парафія ў мястэчку Груздава (Hruzdowo) Вілейскага павета Віленскай губерні (у 1926 годзе — Віленскае ваяводства, Надвілейскі дэканат; цяпер вёска Груздава Пастаўскага раёна Віцебскай вобласці); парафіяльны храм — касцёл Узвышэння Святога Крыжа (першы храм пабудавалі парафіяне ў 1618 годзе, у XIX стагоддзі — капліца Лучайскай парафіі; спалены ў 1943 годзе разам з мястэчкам). Індэкс — спіс парафіян Груздаўскага касцёла на 1926 год («Spis parafjalny Kościoła R.-K. w Hruzdowie», LVIA, ф. 694, воп. 5, спр. 920): копія, засведчаная пробашчам 4 сакавіка і Надвілейскім дэканам 22 мая 1926 года. 2862 чалавекі, 603 двары, 99 месцаў — мястэчка Груздава і каля 90 вёсак, засценкаў, фальваркаў, асад і гаёвак парафіі; апошні нумар кнігі — 2890 (пісар нумараваў і пустыя радкі, ёсць пропускі і паўторы нумароў). Індэкс складзены з дапамогай ШІ, запісы перададзены ў напісанні кнігі (па-польску); «(?)» — няпэўнае прачытанне, «[…]» — не чытаецца (на частцы старонак плямы ад вады).",
+  "en": "Roman Catholic parish in the shtetl of Hruzdava (Hruzdowo), Vilejka district, Vilna Governorate (in 1926 — Wilno Voivodeship, Nadwilejski deanery; now the village of Hruzdava, Pastavy district, Viciebsk Region); the parish church is the Church of the Exaltation of the Holy Cross (the first church was built by parishioners in 1618; in the 19th century it was a chapel of the Łuczaj parish; burnt in 1943 together with the shtetl). Index: list of parishioners of the Hruzdava church for 1926 (“Spis parafjalny Kościoła R.-K. w Hruzdowie”, LVIA, f. 694, inv. 5, file 920), a copy certified by the parish priest on 4 March and by the Nadwilejski dean on 22 May 1926. 2,862 people, 603 households, 99 places — the shtetl of Hruzdava and about 90 villages, zaścianki, folwarks, osadas and forester’s lodges of the parish; the book’s last number is 2,890 (the scribe also numbered blank lines; some numbers are skipped or repeated). The index was made with AI; entries keep the book’s spelling (Polish); “(?)” marks an uncertain reading, “[…]” an illegible one (water stains on some pages)."
+ },
+ "chartNote": {
+  "ru": "список прихожан за 1926 год",
+  "be": "спіс парафіян за 1926 год",
+  "en": "list of parishioners for 1926"
+ },
+ "finds": [],
+ "downloads": [
+  {
+   "label": "Для ИИ (TXT)",
+   "href": "downloads/hruzdava-kasciol-1926-dlya-ii.txt",
+   "primary": true
+  },
+  {
+   "label": "Excel",
+   "href": "downloads/hruzdava-kasciol-1926.xlsx"
+  },
+  {
+   "label": "CSV · 1926",
+   "href": "data/parishes/hruzdava-kasciol/prihozhane-1926.csv"
+  }
+ ],
+ "alt": "Груздово Груздава Hruzdava Hruzdowo Gruzdowo Hrudowo костёл касцёл kościół прихожане Груздовский костёл Груздаўскі касцёл Воздвижения Святого Креста Надвилейский деканат Вилейский уезд Поставский район",
+ "lists": [
+  {
+   "year": "1926",
+   "sheet": "Прихожане",
+   "places": "Места",
+   "csv": "data/parishes/hruzdava-kasciol/prihozhane-1926.csv",
+   "placesCsv": "data/parishes/hruzdava-kasciol/mesta-1926.csv"
+  }
+ ],
+ "sources": [
+  {
+   "code": "LVIA, ф. 694, оп. 5, д. 920",
+   "years": "1926",
+   "records": "прихожане 2862",
+   "link": "",
+   "leaves": "стр. 1–86; указатель мест и заверения — без номеров страниц"
+  }
+ ],
+ "senders": [
+  {
+   "name": "Janka",
+   "sex": "m",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "M0fc9tsXfKdE1h4x5zlXLitss4X2"
+  },
+  {
+   "name": "Ольга",
+   "sex": "f",
+   "sec": "lists",
+   "what": {
+    "ru": "список прихожан 1926",
+    "be": "спіс парафіян 1926",
+    "en": "list of parishioners, 1926"
+   },
+   "uid": "rYv3dl40ugPsicLYnjpe3I6C1ml1"
+  }
+ ]
+}
