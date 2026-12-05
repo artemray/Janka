@@ -26692,7 +26692,21 @@
   "lat": 53.574934,
   "lng": 27.755997,
   "parish": "palany",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1483",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 339,
+    "households": 339,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Озеричино Азярычына Aziaryčyna Ozieryczyna Озерычына",
   "manual": true
@@ -66702,5 +66716,125 @@
    "be": "Койданаўская воласць, Мінскі павет",
    "en": "Kojdanaŭskaja volost, Minski district"
   }
+ },
+ {
+  "id": "saliahi-cytvianskaja",
+  "name": {
+   "ru": "Шелеги",
+   "be": "Шалягі",
+   "en": "Šaliahi"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.592419,
+  "lng": 27.74271,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1483",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 32,
+    "households": 32,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Шелеги Шалягі Šaliahi Szelegi",
+  "manual": true,
+  "region": {
+   "ru": "Узлянский сельсовет, Самохваловичский район, Минский округ (1925); ныне Пуховичский р-н",
+   "be": "Узлянскі сельсавет, Самахвалавіцкі раён, Мінская акруга (1925); цяпер Пухавіцкі р-н",
+   "en": "Uzlany village council, Samachvałavičy district, Minsk okrug (1925); now Puchavičy district"
+  },
+  "osmId": "243017961"
+ },
+ {
+  "id": "baravaja-slabada-cytvianskaja",
+  "name": {
+   "ru": "Боровая Слобода",
+   "be": "Баравая Слабада",
+   "en": "Baravaja Slabada"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.605026,
+  "lng": 27.762136,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1483",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 19,
+    "households": 19,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Боровая Слобода Баравая Слабада Baravaja Slabada",
+  "manual": true,
+  "region": {
+   "ru": "Узлянский сельсовет, Самохваловичский район, Минский округ (1925); ныне Пуховичский р-н",
+   "be": "Узлянскі сельсавет, Самахвалавіцкі раён, Мінская акруга (1925); цяпер Пухавіцкі р-н",
+   "en": "Uzlany village council, Samachvałavičy district, Minsk okrug (1925); now Puchavičy district"
+  },
+  "osmId": "2963994061"
+ },
+ {
+  "id": "machouka-piarezyrskaja",
+  "name": {
+   "ru": "Маховка",
+   "be": "Махоўка",
+   "en": "Machoŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.60593,
+  "lng": 27.702505,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1483",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
+  "page": true,
+  "alt": "Маховка Махоўка Machoŭka",
+  "manual": true,
+  "region": {
+   "ru": "Узлянский сельсовет, Самохваловичский район, Минский округ (1925); ныне Пуховичский р-н",
+   "be": "Узлянскі сельсавет, Самахвалавіцкі раён, Мінская акруга (1925); цяпер Пухавіцкі р-н",
+   "en": "Uzlany village council, Samachvałavičy district, Minsk okrug (1925); now Puchavičy district"
+  },
+  "osmId": "243018138"
  }
 ]

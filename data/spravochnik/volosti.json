@@ -652,7 +652,8 @@
    "p:karaliscavicy-kasciol",
    "v:alaksiejeuka-piarezyrskaja",
    "v:felicyjanava-piarezyrskaja",
-   "v:liesnica-piarezyrskaja"
+   "v:liesnica-piarezyrskaja",
+   "v:machouka-piarezyrskaja"
   ],
   "provierit": [
    "v:slabada-baravaja"
@@ -734,7 +735,10 @@
   "be": "Цытвянская воласць",
   "en": "Cytvianskaja volost",
   "uezd": "ihumienski",
-  "places": []
+  "places": [
+   "v:saliahi-cytvianskaja",
+   "v:baravaja-slabada-cytvianskaja"
+  ]
  },
  "sackaja": {
   "ru": "Шацкая волость",

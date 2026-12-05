@@ -12671,6 +12671,63 @@
    "parish": null,
    "alt": "Большие Амхиничи Великие Амхиничи Б. Амхиничи Амхиничи Вялікія Амхінічы Vialikija Amchiničy Луполовский",
    "osmId": "243042494"
+  },
+  {
+   "id": "saliahi-cytvianskaja",
+   "name": {
+    "ru": "Шелеги",
+    "be": "Шалягі",
+    "en": "Šaliahi"
+   },
+   "region": {
+    "ru": "Узлянский сельсовет, Самохваловичский район, Минский округ (1925); ныне Пуховичский р-н",
+    "be": "Узлянскі сельсавет, Самахвалавіцкі раён, Мінская акруга (1925); цяпер Пухавіцкі р-н",
+    "en": "Uzlany village council, Samachvałavičy district, Minsk okrug (1925); now Puchavičy district"
+   },
+   "lat": 53.592419,
+   "lng": 27.74271,
+   "parish": null,
+   "alt": "Шелеги Шалягі Šaliahi Szelegi",
+   "osmId": "243017961",
+   "volost": "cytvianskaja"
+  },
+  {
+   "id": "baravaja-slabada-cytvianskaja",
+   "name": {
+    "ru": "Боровая Слобода",
+    "be": "Баравая Слабада",
+    "en": "Baravaja Slabada"
+   },
+   "region": {
+    "ru": "Узлянский сельсовет, Самохваловичский район, Минский округ (1925); ныне Пуховичский р-н",
+    "be": "Узлянскі сельсавет, Самахвалавіцкі раён, Мінская акруга (1925); цяпер Пухавіцкі р-н",
+    "en": "Uzlany village council, Samachvałavičy district, Minsk okrug (1925); now Puchavičy district"
+   },
+   "lat": 53.605026,
+   "lng": 27.762136,
+   "parish": null,
+   "alt": "Боровая Слобода Баравая Слабада Baravaja Slabada",
+   "osmId": "2963994061",
+   "volost": "cytvianskaja"
+  },
+  {
+   "id": "machouka-piarezyrskaja",
+   "name": {
+    "ru": "Маховка",
+    "be": "Махоўка",
+    "en": "Machoŭka"
+   },
+   "region": {
+    "ru": "Узлянский сельсовет, Самохваловичский район, Минский округ (1925); ныне Пуховичский р-н",
+    "be": "Узлянскі сельсавет, Самахвалавіцкі раён, Мінская акруга (1925); цяпер Пухавіцкі р-н",
+    "en": "Uzlany village council, Samachvałavičy district, Minsk okrug (1925); now Puchavičy district"
+   },
+   "lat": 53.60593,
+   "lng": 27.702505,
+   "parish": null,
+   "alt": "Маховка Махоўка Machoŭka",
+   "osmId": "243018138",
+   "volost": "piarezyrskaja"
   }
  ]
 }

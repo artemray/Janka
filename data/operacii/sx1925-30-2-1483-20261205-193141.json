@@ -1,0 +1,31 @@
+{
+ "key": "sx1925-30-2-1483-20261205-193141",
+ "doc": "sx1925-30-2-1483",
+ "credit": [
+  {
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1",
+   "coins": 206,
+   "why": "список хозяйств 1925 (вручную): 620 уникальных строк, 1 за 3",
+   "place": "v:aziarycyna",
+   "rows": 620
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:aziarycyna",
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1"
+  },
+  {
+   "land": "v:saliahi-cytvianskaja",
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1"
+  },
+  {
+   "land": "v:baravaja-slabada-cytvianskaja",
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1"
+  },
+  {
+   "land": "v:machouka-piarezyrskaja",
+   "uid": "HJBpknzbhsStCghWZAL47TTLHTv1"
+  }
+ ]
+}
