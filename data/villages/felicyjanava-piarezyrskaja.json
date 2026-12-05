@@ -1,0 +1,283 @@
+{
+ "id": "felicyjanava-piarezyrskaja",
+ "name": {
+  "ru": "Фелицианово",
+  "be": "Феліцыянава",
+  "en": "Fielicyjanava"
+ },
+ "kind": {
+  "ru": "деревня",
+  "be": "вёска",
+  "en": "village"
+ },
+ "parish": null,
+ "alt": "Фелицианово Феліцыянава Fielicyjanava",
+ "region": {
+  "ru": "Пережирская волость, Игуменский уезд",
+  "be": "Пярэжырская воласць, Ігуменскі павет",
+  "en": "Piarežyrskaja volost, Ihumienski district"
+ },
+ "docs": [
+  {
+   "key": "fel-rev-1834",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Ревизская сказка дворовых людей имения Фелицианово",
+    "be": "Рэвізская казка дваровых людзей маёнтка Феліцыянава",
+    "en": "Revision list of the household serfs of the Fielicyjanava estate"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизская сказка 1834 · Игуменский уезд",
+    "be": "Рэвізская казка 1834 · Ігуменскі павет",
+    "en": "Revision list 1834 · Ihumień district"
+   },
+   "description": {
+    "ru": "Ревизская сказка дворовых людей имения Фелицианово Игуменского уезда Минской губернии, 19 апреля 1834 г. (8-я ревизия; (шифр не установлен), с. 385): 11 дворов, 19 человек (15 мужчин и 4 женщин в индексе). Мужчины — с летами по прошлой ревизии (1816) и в 1834 году, женщины — с летами в 1834 году; выбывшие — с годом и причиной. Индекс — ИИ-чтение рукописных выписок отправителя из сказки; карандашные приписки выписок не вносились. «Как написано» — запись как в выписке, в [ ] — пометка о прибытии из другой деревни; «Лист» — страница выписок; «(?)» — неуверенное чтение.",
+    "be": "Рэвізская казка дваровых людзей маёнтка Феліцыянава Ігуменскага павета Мінскай губерні, 19 красавіка 1834 г. (8-я рэвізія; (шыфр не ўстаноўлены), с. 385): 11 двароў, 19 чалавек (15 мужчын і 4 жанчын у індэксе). Мужчыны — з гадамі па мінулай рэвізіі (1816) і ў 1834 годзе, жанчыны — з гадамі ў 1834 годзе; выбылыя — з годам і прычынай. Індэкс — ШІ-чытанне рукапісных выпісак адпраўніка з казкі; алоўкавыя прыпіскі выпісак не ўносіліся. «Як напісана» — запіс як у выпісцы, у [ ] — пазнака пра прыбыццё з іншай вёскі; «Ліст» — старонка выпісак; «(?)» — няўпэўненае чытанне.",
+    "en": "Revision list of the household serfs of the Fielicyjanava estate, Ihumień district, Minsk governorate, 19 April 1834 (8th revision; (call number not established), p. 385): 11 households, 19 people (15 men and 4 women in the index). Men are given with ages at the previous revision (1816) and in 1834, women with ages in 1834; those who left — with year and reason. The index is an AI reading of the sender’s handwritten extracts from the list; pencil notes in the extracts were not included. “As written” is the record as in the extract; in [ ] — a note on arrival from another village; “Sheet” is the page of the extracts; “(?)” marks an uncertain reading."
+   },
+   "csv": {
+    "zhiteli": "data/docs/fel-rev/zhiteli.csv",
+    "itogi": "data/docs/fel-rev/itogi.csv",
+    "familii": "data/docs/fel-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "(шифр не установлен)",
+     "doc": "Ревизская сказка дворовых людей имения Фелицианово, 19 апреля 1834 г.",
+     "years": "1834",
+     "leaves": "с. 385",
+     "records": "жители 19",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Shrubok",
+     "sex": "m",
+     "what": {
+      "ru": "ревизская сказка 1834",
+      "be": "рэвізская казка 1834",
+      "en": "revision list 1834"
+     },
+     "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/fel-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/fel-rev.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/fel-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1834",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Фелицианово"
+    ],
+    "main": [
+     "Фелицианово"
+    ],
+    "year": "1834"
+   },
+   "findKeys": null,
+   "siblings": [
+    "felicyjanava-piarezyrskaja"
+   ],
+   "srcYear": "1834",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  },
+  {
+   "key": "fel-rev-1850",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Ревизская сказка дворовых людей имения Фелицианово",
+    "be": "Рэвізская казка дваровых людзей маёнтка Феліцыянава",
+    "en": "Revision list of the household serfs of the Fielicyjanava estate"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизская сказка 1850 · Игуменский уезд",
+    "be": "Рэвізская казка 1850 · Ігуменскі павет",
+    "en": "Revision list 1850 · Ihumień district"
+   },
+   "description": {
+    "ru": "Ревизская сказка дворовых людей имения Фелицианово Игуменского уезда Минской губернии, 28 октября 1850 г. (9-я ревизия; НИАБ, ф. 333, оп. 9, д. 648): 16 дворов, 41 человек (26 мужчин и 15 женщин в индексе). Мужчины — с летами по прошлой ревизии (1834) и в 1850 году, женщины — с летами в 1850 году; выбывшие — с годом и причиной. Индекс — ИИ-чтение рукописных выписок отправителя из сказки; карандашные приписки выписок не вносились. «Как написано» — запись как в выписке, в [ ] — пометка о прибытии из другой деревни; «Лист» — страница выписок; «(?)» — неуверенное чтение.",
+    "be": "Рэвізская казка дваровых людзей маёнтка Феліцыянава Ігуменскага павета Мінскай губерні, 28 кастрычніка 1850 г. (9-я рэвізія; НГАБ, ф. 333, воп. 9, спр. 648): 16 двароў, 41 чалавек (26 мужчын і 15 жанчын у індэксе). Мужчыны — з гадамі па мінулай рэвізіі (1834) і ў 1850 годзе, жанчыны — з гадамі ў 1850 годзе; выбылыя — з годам і прычынай. Індэкс — ШІ-чытанне рукапісных выпісак адпраўніка з казкі; алоўкавыя прыпіскі выпісак не ўносіліся. «Як напісана» — запіс як у выпісцы, у [ ] — пазнака пра прыбыццё з іншай вёскі; «Ліст» — старонка выпісак; «(?)» — няўпэўненае чытанне.",
+    "en": "Revision list of the household serfs of the Fielicyjanava estate, Ihumień district, Minsk governorate, 28 October 1850 (9th revision; NIAB, f. 333, inv. 9, file 648): 16 households, 41 people (26 men and 15 women in the index). Men are given with ages at the previous revision (1834) and in 1850, women with ages in 1850; those who left — with year and reason. The index is an AI reading of the sender’s handwritten extracts from the list; pencil notes in the extracts were not included. “As written” is the record as in the extract; in [ ] — a note on arrival from another village; “Sheet” is the page of the extracts; “(?)” marks an uncertain reading."
+   },
+   "csv": {
+    "zhiteli": "data/docs/fel-rev/zhiteli.csv",
+    "itogi": "data/docs/fel-rev/itogi.csv",
+    "familii": "data/docs/fel-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 648",
+     "doc": "Ревизская сказка дворовых людей имения Фелицианово, 28 октября 1850 г.",
+     "years": "1850",
+     "leaves": "",
+     "records": "жители 41",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Shrubok",
+     "sex": "m",
+     "what": {
+      "ru": "ревизская сказка 1850",
+      "be": "рэвізская казка 1850",
+      "en": "revision list 1850"
+     },
+     "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/fel-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/fel-rev.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/fel-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1850",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Фелицианово"
+    ],
+    "main": [
+     "Фелицианово"
+    ],
+    "year": "1850"
+   },
+   "findKeys": null,
+   "siblings": [
+    "felicyjanava-piarezyrskaja"
+   ],
+   "srcYear": "1850",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  },
+  {
+   "key": "fel-rev-1858",
+   "type": "revision",
+   "sheet": "",
+   "title": {
+    "ru": "Ревизская сказка дворовых людей имения Фелицианово",
+    "be": "Рэвізская казка дваровых людзей маёнтка Феліцыянава",
+    "en": "Revision list of the household serfs of the Fielicyjanava estate"
+   },
+   "sheetByYear": true,
+   "subtitle": {
+    "ru": "Ревизская сказка 1858 · Игуменский уезд",
+    "be": "Рэвізская казка 1858 · Ігуменскі павет",
+    "en": "Revision list 1858 · Ihumień district"
+   },
+   "description": {
+    "ru": "Ревизская сказка дворовых людей имения Фелицианово Игуменского уезда Минской губернии, 1858 г. (10-я ревизия; НИАБ, ф. 333, оп. 9, д. 1012, с. 485): 10 дворов, 40 человек (22 мужчин и 18 женщин в индексе). Мужчины — с летами по прошлой ревизии (1850) и в 1858 году, женщины — с летами в 1858 году; выбывшие — с годом и причиной. Индекс — ИИ-чтение рукописных выписок отправителя из сказки, сверенное с выписками построчно; карандашные приписки выписок не вносились. «Как написано» — запись как в выписке, в [ ] — пометка о прибытии из другой деревни; «Лист» — страница выписок; «(?)» — неуверенное чтение.",
+    "be": "Рэвізская казка дваровых людзей маёнтка Феліцыянава Ігуменскага павета Мінскай губерні, 1858 г. (10-я рэвізія; НГАБ, ф. 333, воп. 9, спр. 1012, с. 485): 10 двароў, 40 чалавек (22 мужчын і 18 жанчын у індэксе). Мужчыны — з гадамі па мінулай рэвізіі (1850) і ў 1858 годзе, жанчыны — з гадамі ў 1858 годзе; выбылыя — з годам і прычынай. Індэкс — ШІ-чытанне рукапісных выпісак адпраўніка з казкі, звераны з выпіскамі радок за радком; алоўкавыя прыпіскі выпісак не ўносіліся. «Як напісана» — запіс як у выпісцы, у [ ] — пазнака пра прыбыццё з іншай вёскі; «Ліст» — старонка выпісак; «(?)» — няўпэўненае чытанне.",
+    "en": "Revision list of the household serfs of the Fielicyjanava estate, Ihumień district, Minsk governorate, 1858 (10th revision; NIAB, f. 333, inv. 9, file 1012, p. 485): 10 households, 40 people (22 men and 18 women in the index). Men are given with ages at the previous revision (1850) and in 1858, women with ages in 1858; those who left — with year and reason. The index is an AI reading of the sender’s handwritten extracts from the list, checked against the extracts line by line; pencil notes in the extracts were not included. “As written” is the record as in the extract; in [ ] — a note on arrival from another village; “Sheet” is the page of the extracts; “(?)” marks an uncertain reading."
+   },
+   "csv": {
+    "zhiteli": "data/docs/fel-rev/zhiteli.csv",
+    "itogi": "data/docs/fel-rev/itogi.csv",
+    "familii": "data/docs/fel-rev/familii.csv"
+   },
+   "finds": [],
+   "sources": [
+    {
+     "code": "НИАБ, ф. 333, оп. 9, д. 1012",
+     "doc": "Ревизская сказка дворовых людей имения Фелицианово, 1858 г.",
+     "years": "1858",
+     "leaves": "с. 485",
+     "records": "жители 40",
+     "link": ""
+    }
+   ],
+   "senders": [
+    {
+     "name": "Shrubok",
+     "sex": "m",
+     "what": {
+      "ru": "ревизская сказка 1858",
+      "be": "рэвізская казка 1858",
+      "en": "revision list 1858"
+     },
+     "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3"
+    }
+   ],
+   "downloads": [
+    {
+     "label": "Для ИИ (TXT)",
+     "href": "downloads/fel-rev-dlya-ii.txt",
+     "primary": true
+    },
+    {
+     "label": "Excel",
+     "href": "downloads/fel-rev.xlsx"
+    },
+    {
+     "label": "CSV",
+     "href": "data/docs/fel-rev/zhiteli.csv"
+    }
+   ],
+   "year": "1858",
+   "filter": {
+    "col": "Населённый пункт",
+    "vals": [
+     "Фелицианово"
+    ],
+    "main": [
+     "Фелицианово"
+    ],
+    "year": "1858"
+   },
+   "findKeys": null,
+   "siblings": [
+    "felicyjanava-piarezyrskaja"
+   ],
+   "srcYear": "1858",
+   "leavesWord": {
+    "ru": "с.",
+    "be": "с.",
+    "en": "pp."
+   },
+   "catCol": "Категория",
+   "placeInfo": null
+  }
+ ]
+}

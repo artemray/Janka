@@ -1,0 +1,19 @@
+{
+ "key": "snk-rev-1858-20261205-134355",
+ "doc": "snk-rev-1858",
+ "credit": [
+  {
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3",
+   "coins": 19,
+   "why": "ревизская сказка (ИИ): 198 уникальных строк, 1 за 10",
+   "place": "v:slabada-baravaja",
+   "rows": 198
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:slabada-baravaja",
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3"
+  }
+ ]
+}

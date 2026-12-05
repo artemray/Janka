@@ -9413,6 +9413,36 @@
     "households": 3,
     "m": 8,
     "f": 8
+   },
+   {
+    "key": "snk-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 145,
+    "households": 16,
+    "m": 87,
+    "f": 58
+   },
+   {
+    "key": "snk-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 203,
+    "households": 20,
+    "m": 110,
+    "f": 93
+   },
+   {
+    "key": "snk-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 198,
+    "households": 21,
+    "m": 110,
+    "f": 88
    }
   ],
   "page": true,
@@ -9465,6 +9495,26 @@
     "households": 19,
     "m": 100,
     "f": 35
+   },
+   {
+    "key": "psk-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 144,
+    "households": 19,
+    "m": 87,
+    "f": 57
+   },
+   {
+    "key": "psk-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 161,
+    "households": 21,
+    "m": 89,
+    "f": 72
    }
   ],
   "page": true,
@@ -66448,6 +66498,26 @@
     "households": 8,
     "m": 31,
     "f": 23
+   },
+   {
+    "key": "alk-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 58,
+    "households": 7,
+    "m": 37,
+    "f": 21
+   },
+   {
+    "key": "alk-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 63,
+    "households": 7,
+    "m": 43,
+    "f": 20
    }
   ],
   "page": true,
@@ -66456,6 +66526,96 @@
    "ru": "Игуменский уезд, Минская губерния",
    "be": "Ігуменскі павет, Мінская губерня",
    "en": "Ihumien district, Minsk governorate"
+  }
+ },
+ {
+  "id": "felicyjanava-piarezyrskaja",
+  "name": {
+   "ru": "Фелицианово",
+   "be": "Феліцыянава",
+   "en": "Fielicyjanava"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.754131,
+  "lng": 27.80168,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "fel-rev-1834",
+    "year": 1834,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 19,
+    "households": 11,
+    "m": 15,
+    "f": 4
+   },
+   {
+    "key": "fel-rev-1850",
+    "year": 1850,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 41,
+    "households": 16,
+    "m": 26,
+    "f": 15
+   },
+   {
+    "key": "fel-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 40,
+    "households": 10,
+    "m": 22,
+    "f": 18
+   }
+  ],
+  "page": true,
+  "alt": "Фелицианово Феліцыянава Fielicyjanava",
+  "region": {
+   "ru": "Пережирская волость, Игуменский уезд",
+   "be": "Пярэжырская воласць, Ігуменскі павет",
+   "en": "Piarežyrskaja volost, Ihumienski district"
+  }
+ },
+ {
+  "id": "liesnica-piarezyrskaja",
+  "name": {
+   "ru": "Лешница",
+   "be": "Лешніца",
+   "en": "Lešnica"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": 53.722314,
+  "lng": 27.76877,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "lsn-rev-1858",
+    "year": 1858,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 196,
+    "households": 18,
+    "m": 103,
+    "f": 93
+   }
+  ],
+  "page": true,
+  "alt": "Лешница Лешніца Lešnica",
+  "region": {
+   "ru": "Пережирская волость, Игуменский уезд",
+   "be": "Пярэжырская воласць, Ігуменскі павет",
+   "en": "Piarežyrskaja volost, Ihumienski district"
   }
  }
 ]

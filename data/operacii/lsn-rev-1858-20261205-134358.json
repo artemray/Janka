@@ -1,0 +1,19 @@
+{
+ "key": "lsn-rev-1858-20261205-134358",
+ "doc": "lsn-rev-1858",
+ "credit": [
+  {
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3",
+   "coins": 19,
+   "why": "ревизская сказка (ИИ): 196 уникальных строк, 1 за 10",
+   "place": "v:liesnica-piarezyrskaja",
+   "rows": 196
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:liesnica-piarezyrskaja",
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3"
+  }
+ ]
+}
