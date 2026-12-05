@@ -1541,8 +1541,8 @@ function buy(d, u) {
 
 /* ---------- платные таблицы (решение автора 05.12.2026) ----------
    Реестр data/tablicy.json сайта (tools/tablicy.py): таблица = раздел храма (крещения, браки, погребения…), список прихожан
-   или документ. Цена — «таблица» в листе «Цены» (20 грошей); все метрические разделы храма — сумма минус «скидка за все
-   разделы, %» (25) и минус уже уплаченное за его разделы. Покупка — строка листа «Доступ» (t:<id> или t:vse:p:<храм>),
+   или документ. Цена — pr из реестра (1/5 начисления за загрузку: строки/15 вручную, строки/50 ИИ, не меньше 1); все
+   метрические разделы храма — сумма минус «скидка за все разделы, %» (25) и минус уже уплаченное за его разделы. Покупка — строка листа «Доступ» (t:<id> или t:vse:p:<храм>),
    один раз. Бесплатно: великий князь, приславшие, держатели места/мест документа. Файл отдаёт сервер: POST /api/tablica.
    Деление по программе реформ (claude/prodazha-dokumentov-za-groshi.md, 05.12.2026): мыто («мыто, %» в «Цены», 30) сгорает;
    державца волости места — 1 %, староста уезда — 0,5 %; вкладчикам (приславшим; державные — Janka, скарб князя) — остаток поровну.
@@ -1587,10 +1587,11 @@ function kupitTablicu(d, u) {
     if (vse ? w.items.indexOf('t:' + id) >= 0 : have(id)) return { ok: false, err: 'have' };
     const todo = mem.filter((k) => !have(k) && !tableFree(u.localId, k, T[k]));
     if (!todo.length) return { ok: false, err: 'have' };
-    let price = p.table;
+    const pr = (k) => Math.max(1, parseInt(T[k].pr, 10) || p.table);   /* цена таблицы — из реестра: 1/5 начисления за загрузку (05.12.2026) */
+    let price = vse ? 0 : pr(id);
     if (vse) {
       const paid = w.acc.filter((a) => mem.some((k) => a.what === 't:' + k)).reduce((a, x) => a + x.coins, 0);
-      price = Math.max(0, Math.round(p.table * mem.length * (100 - p.tableOff) / 100) - paid);
+      price = Math.max(0, Math.round(mem.reduce((a, k) => a + pr(k), 0) * (100 - p.tableOff) / 100) - paid);
     }
     if (w.balance < price) return { ok: false, err: 'money', price };
     append('Доступ', [[new Date(), u.localId, who(u), 't:' + id, '', price]]);
