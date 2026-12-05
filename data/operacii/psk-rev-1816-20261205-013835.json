@@ -1,0 +1,19 @@
+{
+ "key": "psk-rev-1816-20261205-013835",
+ "doc": "psk-rev-1816",
+ "credit": [
+  {
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3",
+   "coins": 45,
+   "why": "ревизская сказка (вручную): 135 уникальных строк, 1 за 3",
+   "place": "v:piaski-dukora",
+   "rows": 135
+  }
+ ],
+ "appoint": [
+  {
+   "land": "v:piaski-dukora",
+   "uid": "qoWWDOMvfrd5x9aT1ORb1ouHY9D3"
+  }
+ ]
+}

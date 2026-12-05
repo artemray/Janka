@@ -9445,6 +9445,16 @@
     "households": 6,
     "m": 18,
     "f": 16
+   },
+   {
+    "key": "psk-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 135,
+    "households": 19,
+    "m": 100,
+    "f": 35
    }
   ],
   "page": true,
