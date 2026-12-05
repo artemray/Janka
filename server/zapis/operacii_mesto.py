@@ -25,6 +25,9 @@ A, E, G = kol[0], kol[4], kol[6]
 hit = [(n, d) for n, d in rows if str(d.get(G) or '').strip() == plan['old'] and plan['why'] in str(d.get(E) or '')
        and str(d.get(A) or '') >= plan.get('s', '')]
 print(f"найдено строк: {len(hit)} (ждали {plan['n']}) — " + ', '.join(f"№{n} · {d.get(kol[3])} · {d.get(G)}" for n, d in hit))
+if plan.get('check'):   # только посмотреть: сколько строк с этим текстом и на каком месте
+    print('проверка:', ', '.join(f"№{n} · {d.get(kol[3])} · {d.get(G)}" for n, d in rows if plan['why'] in str(d.get(E) or '') and str(d.get(A) or '') >= plan.get('s', '')))
+    raise SystemExit(0)
 if len(hit) != plan['n']: raise SystemExit('число строк не сходится — ничего не меняю')
 upd = []
 for n, d in hit:
@@ -35,5 +38,5 @@ body = json.dumps({'listy': [{'ist': P, 'list': 'Операции', 'kolonki': k
 assert '$om$' not in body
 r = subprocess.run(['psql', LIVE, '-XAt', '-v', 'ON_ERROR_STOP=1'], input=f"SELECT zapis_primenit($om${body}$om$::jsonb);", capture_output=True, text=True)
 print('журнал записи №', r.stdout.strip() if not r.returncode else 'ошибка: ' + r.stderr.strip()[:300])
-after = json.loads(q(f"SELECT coalesce(json_agg(dannye->>{json.dumps(G).replace(chr(34), chr(39))}), '[]') FROM stroki WHERE istochnik='{P}' AND list='Операции' AND removed_at IS NULL AND nomer IN ({','.join(str(n) for n, _ in hit)})"))
-print('место теперь:', after)
+after = json.loads(q(f"SELECT coalesce(json_agg(dannye), '[]') FROM stroki WHERE istochnik='{P}' AND list='Операции' AND removed_at IS NULL AND nomer IN ({','.join(str(n) for n, _ in hit)})"))
+print('место теперь:', [x.get(G) for x in after])
