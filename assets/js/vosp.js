@@ -340,13 +340,17 @@ async function docsSection(u) {
   if (!list.length) { rows.innerHTML = `<p class="mem-none">${esc(S.docsNone)}</p>`; return; }
   const P = await livePeople([...new Set(list.flatMap((x) => x.co || []))]);
   const and = LANG === 'be' ? ' і ' : LANG === 'en' ? ' and ' : ' и ';
-  rows.innerHTML = list.map((x) => {
+  /* свёрнуто изначально (решение автора 05.12.2026: документов бывает много) */
+  const nAll = list.reduce((t, x) => t + (+x.n || 0), 0);
+  const nd = list.length, rec = nAll ? ` · ${S.docsRec(nAll)}` : '';
+  const sum = LANG === 'be' ? `Паказаць: ${nd} ${plural(nd, ['дакумент', 'дакументы', 'дакументаў'])}${rec}` : LANG === 'en' ? `Show: ${nd} ${nd === 1 ? 'document' : 'documents'}${rec}` : `Показать: ${nd} ${plural(nd, ['документ', 'документа', 'документов'])}${rec}`;
+  rows.innerHTML = `<details class="mem-pub doc-fold"><summary>${esc(sum)}</summary>` + list.map((x) => {
     const co = (x.co || []).map((c) => P[c] && P[c].name).filter(Boolean);
     const what = x.w ? pick(x.w) : x.y || '';
     return `<div class="mem-row"><div><a href="${esc(x.h)}">${esc(pick(x.t))}</a>${x.m ? ` · ${esc(pick(x.m))}` : ''}${what ? ` <span class="mem-date">${esc(what)}</span>` : ''}`
       + `${co.length ? `<span class="mem-date">${esc(S.docsWith)} ${esc(co.join(and))}</span>` : ''}</div>`
       + `${x.n ? `<div><span class="mem-st">${esc(S.docsRec(x.n))}</span></div>` : ''}</div>`;
-  }).join('');
+  }).join('') + '</details>';
 }
 /* воспоминания своих мест: администратор (документ admins/<uid>) — все, на странице «Управление»;
    дедич/староста (lands) — только своих мест («Управление владением»). Новые уже опубликованы: «Подтвердить» (verified) или
