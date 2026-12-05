@@ -85,7 +85,7 @@ async function pageMode() {
     const tb = document.getElementById('tbody'), sec = tb && tb.closest('section');
     if (sec) sec.before(box); else (document.querySelector('main') || document.body).append(box);
     const qq = Object.assign({}, q, { list, places });
-    draw(box, qq, true); if (places.length) drawPlaces(box, qq);
+    draw(box, qq, true); if (places.length) { await osmNamesTo(qq.places); drawPlaces(box, qq); }
   });
 }
 
@@ -104,7 +104,7 @@ window.JankaRazbor = new Promise((r) => { done_ = r; });
     let q;
     try { [q] = await Promise.all([api('queue'), loadNames()]); } catch (e) { return done_(false); }
     if (!q || !q.ok || !Array.isArray(q.list)) return done_(false);   // не дедич и не князь — раздела нет
-    draw(box, q); if (q.places && q.places.length) drawPlaces(box, q); done_(true);
+    draw(box, q); if (q.places && q.places.length) { await osmNamesTo(q.places); drawPlaces(box, q); } done_(true);
   });
 })();
 
@@ -187,19 +187,21 @@ function card(e, i, onPage) {
 const SP = {
   title: L3('Названия и точки мест', 'Назвы і пункты месцаў', 'Place names and locations'),
   lead: L3('Предложения участников. «Принять» — изменение сразу появится на сайте.', 'Прапановы ўдзельнікаў. «Прыняць» — змена адразу з’явіцца на сайце.', 'Suggestions from participants. “Accept” — the change appears on the site at once.'),
-  f: { ru: L3('название (рус.)', 'назва (рус.)', 'name (Russian)'), be: L3('название (бел.)', 'назва (бел.)', 'name (Belarusian)'), en: L3('латинка', 'лацінка', 'Latin'), pt: L3('точка', 'пункт', 'location'), merge: L3('то же место, что', 'тое ж месца, што', 'same place as') },
+  f: { ru: L3('название (рус.)', 'назва (рус.)', 'name (Russian)'), be: L3('название (бел.)', 'назва (бел.)', 'name (Belarusian)'), en: L3('латинка', 'лацінка', 'Latin'), pt: L3('точка', 'пункт', 'location'), merge: L3('то же место, что', 'тое ж месца, што', 'same place as'), link: L3('деревня документа — это', 'вёска дакумента — гэта', 'the document’s village is') },
   map: L3('на карте', 'на мапе', 'on the map'), none: L3('не было', 'не было', 'none'),
   accept: L3('Принять', 'Прыняць', 'Accept'), reject: L3('Отклонить', 'Адхіліць', 'Decline'),
   res: { 'внесено': L3('✓ принято — уже на сайте', '✓ прынята — ужо на сайце', '✓ accepted — on the site'), 'отклонено': L3('отклонено', 'адхілена', 'declined') },
 };
 const osm = (v) => { const m = /(-?\d+(?:\.\d+)?),\s*(-?\d+(?:\.\d+)?)/.exec(v || ''); return m ? `https://www.openstreetmap.org/?mlat=${m[1]}&mlon=${m[2]}#map=15/${m[1]}/${m[2]}` : ''; };
-const val = (f, v) => (!v ? `<i>${esc(SP.none)}</i>` : f === 'merge' ? `<a href="derevnja.html?v=${encodeURIComponent(v.slice(2))}&stay=1" target="_blank" rel="noopener">${esc(nameOf(v))}</a>` : f === 'pt' && osm(v) ? `${esc(v)} <a href="${osm(v)}" target="_blank" rel="noopener">${esc(SP.map)} ↗</a>` : esc(v));
+const val = (f, v) => (!v ? `<i>${esc(SP.none)}</i>` : f === 'link' ? `<a href="${targetHref(v)}" target="_blank" rel="noopener">${esc(nameOf(v))}</a>` : f === 'merge' ? `<a href="derevnja.html?v=${encodeURIComponent(v.slice(2))}&stay=1" target="_blank" rel="noopener">${esc(nameOf(v))}</a>` : f === 'pt' && osm(v) ? `${esc(v)} <a href="${osm(v)}" target="_blank" rel="noopener">${esc(SP.map)} ↗</a>` : esc(v));
+/* названия мест OSM в предложениях (привязка деревни документа к месту OSM, 05.12.2026) */
+async function osmNamesTo(list) { try { const m = await osmNames(list.flatMap((e) => (e.fields || []).flatMap((x) => [x.old, x.now]))); Object.assign(NAMES, m); } catch (e) {} }
 function drawPlaces(box, q) {
   let left = q.places.length;
   const sec = document.createElement('section'); sec.className = 'acct-card mem-acc rz'; sec.id = 'razbor-mesta';
   const head = () => `<h2>${esc(SP.title)} <span class="mem-n">${left}</span></h2><p class="mem-none">${esc(SP.lead)}</p>`;
   sec.innerHTML = `<div class="rz-head">${head()}</div><div class="rz-list">${q.places.map((e, i) => `<article class="rz-card" data-i="${i}">
-      <p class="rz-where"><a href="${targetHref(e.target)}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a><span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
+      <p class="rz-where">${/^r:/.test(e.target) ? (() => { const [k, f] = e.target.slice(2).split('|'); return `<a href="dokument.html?d=${encodeURIComponent(k)}" target="_blank" rel="noopener">${esc(k)}</a> · <a href="${targetHref(f)}" target="_blank" rel="noopener">${esc(nameOf(f))}</a>`; })() : `<a href="${targetHref(e.target)}" target="_blank" rel="noopener">${esc(nameOf(e.target))}</a>`}<span class="mem-date">${esc(e.who || S.anon)} · ${esc(fmtD(e.date))}</span></p>
       ${e.fields.map((x) => `<div class="rz-ch"><span class="rz-col">${esc(SP.f[x.f] || x.f)}</span><s>${val(x.f, x.old)}</s><span aria-hidden="true">→</span><b>${val(x.f, x.now)}</b></div>`).join('')}
       <div class="rz-btns"><button type="button" class="btn-line" data-v="accept">${esc(SP.accept)}</button><button type="button" class="btn-line rz-no" data-v="reject">${esc(SP.reject)}</button></div>
       <p class="rz-res" role="status"></p></article>`).join('')}</div>`;

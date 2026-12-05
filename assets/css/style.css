@@ -747,6 +747,12 @@ tr.fixing td { background: #FFF4D6; }
 .mesto-names { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 @media (max-width: 600px) { .mesto-names { grid-template-columns: minmax(0, 1fr); } }
 .mesto-map { height: 300px; border-radius: 8px; background: var(--line2); }
+/* «Другая деревня» — выбор места для деревни документа (mesto.js, 05.12.2026) */
+.link-hits { display: flex; flex-direction: column; gap: 2px; max-height: 320px; overflow-y: auto; margin: 6px 0; }
+.link-hit { display: block; padding: 6px 8px; border-radius: 6px; font-size: 14px; cursor: pointer; }
+.link-hit:hover { background: var(--line2); }
+.link-hit input { margin-right: 6px; }
+.dk-ln { font-size: 14px; }
 .mesto-dlg label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
 .mesto-dlg input { font: inherit; font-size: 15px; color: var(--ink); padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
 .mesto-dlg input[readonly] { background: var(--line2); color: var(--ink2); }

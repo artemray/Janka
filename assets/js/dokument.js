@@ -112,7 +112,15 @@
   /* ---------- места ---------- */
   const O = await Promise.race([loadOwners(), new Promise((r) => setTimeout(() => r(null), 2500))]);
   if (O) applyPlaces(vills, O.places);
-  const P = d.places.map((p) => ({ ...p, v: V[p.id] || { id: p.id, name: { ru: p.id } } }));
+  /* перепривязка деревни документа к другому месту (лист «Места», r:<документ>|v:<место> → привязка; 05.12.2026) */
+  const OPm = (O && O.places) || {};
+  const lk = (id) => (OPm['r:' + d.id + '|v:' + id] || {}).link || '';
+  const oN = await osmNames(d.places.map((p) => lk(p.id)));
+  const P = d.places.map((p) => {
+    const to = lk(p.id); if (!to) return { ...p, v: V[p.id] || { id: p.id, name: { ru: p.id } } };
+    const tv = to[0] === 'v' ? V[to.slice(2)] : oN[to] && (oN[to].site ? V[oN[to].site] : { id: '', name: oN[to], lat: oN[to].lat, lng: oN[to].lng });
+    return { ...p, from: p.id, to, v: Object.assign({ id: to.slice(2), name: { ru: to.slice(2) } }, tv || {}), href: targetHref(to) };
+  });
   const pts = P.filter((p) => p.v.lat != null);
   const hint = pts.length ? { center: [pts.reduce((a, p) => a + p.v.lat, 0) / pts.length, pts.reduce((a, p) => a + p.v.lng, 0) / pts.length], zoom: 10 } : null;
   if (P.length) {
@@ -120,7 +128,8 @@
     $('pl-title').textContent = `${L3('Места документа', 'Месцы дакумента', 'Places in the document')} · ${P.length}`;
     const nop = P.length - pts.length;
     $('pl-head').innerHTML = `<tr><th>${esc(L3('Место', 'Месца', 'Place'))}</th><th>${esc(L3('В документе', 'У дакуменце', 'In the document'))}</th><th class="num">${esc(L3('Записей', 'Запісаў', 'Records'))}</th><th>${esc(L3('Точка', 'Пункт', 'Location'))}${nop ? ` <span class="dk-nop">${esc(L3('нет у', 'няма ў', 'missing for'))} ${nop}</span>` : ''}</th></tr>`;
-    $('pl-body').innerHTML = P.sort((a, b) => (a.v.lat == null) - (b.v.lat == null) || b.n - a.n).map((p) => `<tr data-id="${esc(p.id)}"><td><a href="derevnja.html?v=${encodeURIComponent(p.id)}">${esc(pick(p.v.name))}</a></td><td style="font-size:13px">${esc(p.as || (p.vals || []).join(', '))}</td><td class="num">${fmt(p.n)}</td>
+    const was = (p) => (p.to ? ` <span class="mem-date">${esc(L3('перепривязано, было:', 'перапрывязана, было:', 'relinked, was:'))} <a href="derevnja.html?v=${encodeURIComponent(p.from)}&stay=1">${esc(pick((V[p.from] || {}).name || { ru: p.from }))}</a></span>` : '');
+    $('pl-body').innerHTML = P.sort((a, b) => (a.v.lat == null) - (b.v.lat == null) || b.n - a.n).map((p) => `<tr data-id="${esc(p.id)}"${p.to ? ` data-to="${esc(p.to)}"` : ''}><td><a href="${p.href || `derevnja.html?v=${encodeURIComponent(p.id)}`}">${esc(pick(p.v.name))}</a>${was(p)} <button type="button" class="linkbtn dk-ln" title="${esc(L3('Не та деревня? Привязать к другой', 'Не тая вёска? Прывязаць да іншай', 'Wrong village? Link to another'))}">↔</button></td><td style="font-size:13px">${esc(p.as || (p.vals || []).join(', '))}</td><td class="num">${fmt(p.n)}</td>
       <td class="nowrap">${p.v.lat != null ? '<span class="dk-ok">✓</span>' : `<span class="dk-no">${esc(L3('нет точки', 'няма пункта', 'no location'))}</span>`} <button type="button" class="linkbtn dk-pt" hidden>${esc(p.v.lat != null ? '✎' : L3('поставить', 'паставіць', 'set'))}</button></td></tr>`).join('');
     const un = d.unplaced || { n: 0 };
     $('pl-un').textContent = un.n ? `${L3('Записей без места', 'Запісаў без месца', 'Records without a place')}: ${fmt(un.n)}${un.names.some(([n]) => n !== '—') ? ' (' + un.names.filter(([n]) => n !== '—').map(([n, c]) => `${n} ${c}`).join(', ') + ')' : ''}` : '';
@@ -129,10 +138,15 @@
       if (!window.JankaCanEditPlace) return;
       for (const tr of document.querySelectorAll('#pl-body tr')) {
         const b = tr.querySelector('.dk-pt'); if (!b.hidden) continue;
-        if (await window.JankaCanEditPlace('v:' + tr.dataset.id)) { b.hidden = false; b.onclick = () => window.JankaPlaceEdit('v:' + tr.dataset.id, hint); }
+        const tg = tr.dataset.to || 'v:' + tr.dataset.id; if (await window.JankaCanEditPlace(tg)) { b.hidden = false; b.onclick = () => window.JankaPlaceEdit(tg, hint); }
       }
     };
     document.addEventListener('janka-me', btns); setTimeout(btns, 1500);
+    /* «↔» — привязать деревню документа к другому месту (mesto.js; предложить может каждый вошедший) */
+    document.querySelectorAll('#pl-body .dk-ln').forEach((b) => b.addEventListener('click', () => {
+      const tr = b.closest('tr'), p = P.find((x) => x.id === tr.dataset.id);
+      if (window.JankaLinkEdit) window.JankaLinkEdit(d.id, 'v:' + p.id, p.as || (p.vals || []).join(', '), hint);
+    }));
     /* карта */
     if (window.L && pts.length) try {
       const map = L.map('dk-map', { scrollWheelZoom: false }).setView(hint.center, 10);

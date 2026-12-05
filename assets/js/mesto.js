@@ -115,6 +115,71 @@ window.JankaPlaceEdit = async function (target, hint) {
   });
 };
 
+/* «↔ Другая деревня» (решение автора 05.12.2026): деревня документа выбрана не та (например, не та Алексеевка) — привязать её записи
+   к другому месту. Правило — как у названий: авторы документа, держатели его мест и великий князь (или держатель обоих мест) — сразу,
+   остальные — предложение на одобрение. Журнал — лист «Места», цель r:<документ>|v:<место>, поле «привязка» (пусто — вернуть как было).
+   window.JankaLinkEdit(key, from, inDoc, hint): key — документ, from — 'v:<место>', inDoc — как написано в документе. */
+const SL = {
+  title: L3('Другая деревня', 'Іншая вёска', 'A different village'),
+  lead: (w, n) => L3(`В документе: «${w}». Сейчас привязано к месту «${n}». Если это другая деревня (например, другая Алексеевка), выберите её — записи документа перейдут туда.`,
+    `У дакуменце: «${w}». Цяпер прывязана да месца «${n}». Калі гэта іншая вёска (напрыклад, іншая Аляксееўка), выберыце яе — запісы дакумента пяройдуць туды.`,
+    `In the document: “${w}”. Now linked to “${n}”. If it is a different village (say, another Aliaksiejeŭka), choose it — the document's records will move there.`),
+  find: L3('Название деревни — начните вводить', 'Назва вёскі — пачніце ўводзіць', 'Village name — start typing'),
+  pick: L3('Выберите деревню из списка.', 'Выберыце вёску са спісу.', 'Choose a village from the list.'),
+  back: L3('Вернуть как было', 'Вярнуць як было', 'Restore the original'),
+  km: L3('км от мест документа', 'км ад месцаў дакумента', 'km from the document’s places'),
+  site: L3('на сайте', 'на сайце', 'on the site'),
+};
+let REFV = null;
+const refV = () => (REFV = REFV || loadJSON('data/mesta-vybor.json').then((X) => X.p.map((e) => {
+  const key = typeof e[0] === 'number' ? (X.s && X.s[e[0]] ? 'v:' + X.s[e[0]] : 'o:' + e[0]) : e[0], d = X.d[e[5]];
+  return { key, ru: e[1] || e[2], be: e[2] || e[1], lat: e[3], lng: e[4], d: d ? d[LANG === 'be' ? 1 : 0] : '', n: norm(e[1] || ''), nb: norm(e[2] || ''), alt: norm(e[8] || '') };
+})));
+const kmTo = (a, b) => { const r = Math.PI / 180, x = Math.sin((b[0] - a[0]) * r / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin((b[1] - a[1]) * r / 2) ** 2; return 12742 * Math.asin(Math.sqrt(x)); };
+window.JankaLinkEdit = async function (key, from, inDoc, hint) {
+  if (!ctx || !ctx.auth.currentUser) { if (window.JankaLogin) window.JankaLogin(S.login); return; }
+  const o = await loadOwners(), rt = 'r:' + key + '|' + from, cur = ((o && o.places[rt]) || {}).link || '';
+  let meta = {}; try { meta = await loadJSON(`data/docs/meta/${encodeURIComponent(key)}.json`); } catch (e) {}
+  const direct = (meta.owners || []).includes(ctx.auth.currentUser.uid) || await canApply(from)
+    || (await Promise.all((meta.places || []).slice(0, 60).map((p) => canApply('v:' + p.id)))).some(Boolean);   /* как на сервере (docTrusted); решает всё равно сервер */
+  const X = await refV(), me0 = X.find((x) => x.key === from), c0 = hint && hint.center;
+  let d = document.getElementById('mesto-dlg'); if (d) d.remove();
+  d = document.createElement('dialog'); d.id = 'mesto-dlg'; d.className = 'acct-dlg mesto-dlg';
+  d.innerHTML = `<button type="button" class="al-x" aria-label="${esc(S.cancel)}">×</button><h2>${esc(SL.title)}</h2>
+    <form><p class="mem-rules">${esc(SL.lead(inDoc, me0 ? (LANG === 'be' ? me0.be : me0.ru) : from.slice(2)))}</p>
+      <label>${esc(SL.find)}<input name="q" autocomplete="off" value="${esc(String(inDoc || '').replace(/\s*\(\?\)/g, '').split(',')[0])}"></label>
+      <div class="link-hits" role="listbox"></div>
+      <p class="mem-rules">${esc(direct ? S.note : S.noteProp)}</p><p class="al-msg" role="status"></p>
+      <div class="mem-btns"><button type="submit" class="al-main">${esc(direct ? S.save : S.saveProp)}</button>${cur ? `<button type="button" class="linkbtn" data-back>${esc(SL.back)}</button>` : ''}<button type="button" class="linkbtn" data-c>${esc(S.cancel)}</button></div></form>`;
+  document.body.appendChild(d); d.showModal();
+  const f = d.querySelector('form'), msg = d.querySelector('.al-msg'), box = d.querySelector('.link-hits');
+  let chosen = '';
+  const draw = () => {
+    const q = norm(f.q.value).trim(); chosen = '';
+    if (q.length < 2) { box.innerHTML = ''; return; }
+    const hit = X.filter((x) => x.key !== from && (x.n.startsWith(q) || x.nb.startsWith(q) || x.alt.includes(q)))
+      .map((x) => ({ x, km: c0 && x.lat != null ? kmTo(c0, [x.lat, x.lng]) : null }))
+      .sort((a, b) => (a.km == null) - (b.km == null) || (a.km || 0) - (b.km || 0) || a.x.n.length - b.x.n.length).slice(0, 12);
+    box.innerHTML = hit.map(({ x, km }) => `<label class="link-hit"><input type="radio" name="to" value="${esc(x.key)}"${x.key === cur ? ' checked' : ''}> <b>${esc(LANG === 'be' ? x.be : x.ru)}</b>${x.d ? ` · ${esc(x.d)}` : ''}${km != null ? ` · ${Math.round(km)} ${esc(SL.km)}` : ''}${x.key[0] === 'v' ? ` · <i>${esc(SL.site)}</i>` : ''}</label>`).join('');
+  };
+  f.q.addEventListener('input', draw); draw();
+  box.addEventListener('change', (e) => { chosen = e.target.value; });
+  d.querySelector('.al-x').addEventListener('click', () => d.close());
+  d.querySelector('[data-c]').addEventListener('click', () => d.close());
+  const send = async (link) => {
+    const b = f.querySelector('.al-main'); b.disabled = true; msg.textContent = '…';
+    try {
+      const r = await window.JankaApi('place', { target: rt, link, old: { link: cur } });
+      if (!r || !r.ok) { msg.textContent = r && r.err === 'limit' ? S.limit : S.err; b.disabled = false; return; }
+      if (r.pending) { f.innerHTML = `<p class="al-msg ok">${esc(S.sent)}</p>`; setTimeout(() => d.close(), 2500); return; }
+      try { const c = JSON.parse(sessionStorage.getItem('janka-owners6') || 'null'); if (c) { c.o.places = r.places || {}; sessionStorage.setItem('janka-owners6', JSON.stringify(c)); } } catch (e) {}
+      location.reload();
+    } catch (e) { msg.textContent = S.err; b.disabled = false; }
+  };
+  const bk = d.querySelector('[data-back]'); if (bk) bk.addEventListener('click', () => send(''));
+  f.addEventListener('submit', (ev) => { ev.preventDefault(); const t = chosen || (box.querySelector('input:checked') || {}).value; if (!t) { msg.textContent = SL.pick; return; } send(t); });
+};
+
 /* страница места: имя из правок и кнопка для тех, кому можно */
 (async function () {
   ctx = await window.JankaReady;

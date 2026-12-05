@@ -263,7 +263,8 @@ function volostOf(target) {
 }
 /* держит ли человек это место: шляхтич — как дедич; державца — ещё и всё в своей волости; староста — всё в своём уезде */
 const HOLDERS = ['шляхтич', 'державца', 'староста'];
-function covers(uid, r, my, target) { target = toV(target); return !!target && (my.indexOf(target) >= 0 || (r === 'староста' && my.indexOf(uezdOf(target)) >= 0)
+function covers(uid, r, my, target) { if (/^r:/.test(String(target))) target = String(target).split('|').pop();   /* привязка деревни документа: r:<документ>|<место> — по месту */
+  target = toV(target); return !!target && (my.indexOf(target) >= 0 || (r === 'староста' && my.indexOf(uezdOf(target)) >= 0)
   || ((r === 'державца' || r === 'староста') && my.indexOf(volostOf(target)) >= 0)); }
 /* владения: колонка G листа «Люди» — «p:<приход>, v:<место>, o:<узел OSM>» через запятую; у места один дедич, у храма может быть несколько калятаров */
 function lands(uid) { const r = peopleRow(uid); return r ? String(r[6] || '').split(',').map((x) => x.trim()).filter(Boolean) : []; }
@@ -554,7 +555,7 @@ function pendApply(u) {
 /* ---------- названия и точки мест (решение автора 29.11.2026) ----------
    Шляхтич — в своих деревнях, староста — в своём уезде, великий князь — везде: правка сразу видна на сайте
    (сайт получает её вместе с owners). Журнал — лист «Места»: Дата, Место, Поле, Было, Стало, Кто, UID; действует последняя строка. */
-const PF = { ru: 'название ru', be: 'название be', en: 'название en', pt: 'точка', merge: 'объединить' };   // merge — «то же место, что …» (v:<id>)
+const PF = { ru: 'название ru', be: 'название be', en: 'название en', pt: 'точка', merge: 'объединить', link: 'привязка' };   // link — r:<документ>|<место>: деревня документа на самом деле — другое место (05.12.2026)   // merge — «то же место, что …» (v:<id>)
 /* лист «Места»: Дата, Место, Поле, Было, Стало, Кто, UID, Статус (пусто/«внесено» — действует; «новая» — ждёт одобрения; «отклонено»),
    Рассмотрел (UID), Заявка (общий номер строк одного предложения) */
 const PH = ['Дата', 'Место', 'Поле', 'Было', 'Стало', 'Кто', 'UID', 'Статус', 'Рассмотрел (UID)', 'Заявка'];
@@ -577,6 +578,10 @@ function placesMap() {
   return m;
 }
 function placeEdit(d, u) {
+  /* r:<документ>|<место> — перепривязать деревню документа к другому месту (решение автора 05.12.2026): сразу — авторы документа,
+     держатели его мест и великий князь (как название документа) или держатель обоих мест; остальные — предложение */
+  const rm = /^r:([\w.@-]{1,120})\|((?:v:[a-z0-9-]+)|(?:o:\d+))$/.exec(String(d.target || ''));
+  if (rm) return linkEdit(d, u, rm[1], toV(rm[2]));
   const t = /^d:/.test(String(d.target || '')) ? s(d.target, 130) : toV(s(d.target, 120));
   /* d:<документ> — название документа (решение автора 04.12.2026): правят сразу авторы документа (owners), держатели его мест и великий князь */
   const isDoc = /^d:[\w.@-]{1,120}$/.test(t);
@@ -604,6 +609,24 @@ function placeEdit(d, u) {
   if (!list.length) return { ok: true, places: placesMap() };
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
   try { const sh = placesSheet(); sh.getRange(sh.getLastRow() + 1, 1, list.length, PH.length).setValues(list.map(safe)); } finally { lock.releaseLock(); }
+  if (direct) CacheService.getScriptCache().remove('owners3');
+  return { ok: true, pending: !direct, places: placesMap() };
+}
+function linkEdit(d, u, key, from) {
+  const m = docMeta(key); if (!from || !m || m.places.indexOf(from) < 0) return { ok: false, err: 'data' };   // место должно быть в документе
+  const to = d.link ? toV(s(d.link, 120)) : '';
+  if (d.link && (!/^(v:[a-z0-9-]+|o:\d+)$/.test(to) || to === from)) return { ok: false, err: 'data' };
+  const t = 'r:' + key + '|' + from, old = s((d.old || {}).link, 120);
+  if (to === old) return { ok: true, places: placesMap() };
+  const direct = docTrusted(u.localId, key) || (canApply(u.localId, from) && (!to || canApply(u.localId, to)));
+  if (!direct) {
+    const cache = CacheService.getScriptCache(), k = 'pl_' + u.localId, n = +(cache.get(k) || 0);
+    if (n >= 20) return { ok: false, err: 'limit' };
+    cache.put(k, String(n + 1), 3600);
+  }
+  const row = [new Date(), t, PF.link, old, to, s(u.displayName || u.email, 80), u.localId, direct ? 'внесено' : 'новая', '', Utilities.getUuid().slice(0, 8)];
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try { const sh = placesSheet(); sh.getRange(sh.getLastRow() + 1, 1, 1, PH.length).setValues([safe(row)]); } finally { lock.releaseLock(); }
   if (direct) CacheService.getScriptCache().remove('owners3');
   return { ok: true, pending: !direct, places: placesMap() };
 }

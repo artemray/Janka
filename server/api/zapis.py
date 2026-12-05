@@ -20,7 +20,7 @@ GK = 'великий князь'
 HOLDERS = ['шляхтич', 'державца', 'староста']
 NEW = 'новая запись'
 OVER = 'поверх запасной копии сайта'
-PF = {'ru': 'название ru', 'be': 'название be', 'en': 'название en', 'pt': 'точка', 'merge': 'объединить'}
+PF = {'ru': 'название ru', 'be': 'название be', 'en': 'название en', 'pt': 'точка', 'merge': 'объединить', 'link': 'привязка'}
 LAND = {'d': 10, 'k': 20, 'w': 25, 'u': 50, 'all': 100}
 SHARE = {'d': 2, 'k': 0.5, 'w': 1, 'u': 0.5, 'all': 0.1}
 EDITS_URL = f'https://docs.google.com/spreadsheets/d/{LS.PRAVKI}/edit'
@@ -234,6 +234,7 @@ class Z:
         return res
 
     def covers(self, uid, r, my, target):
+        if S(target).startswith('r:'): target = S(target).split('|')[-1]   # привязка деревни документа (05.12.2026)
         target = self.toV(target)
         return bool(target) and (target in my or (r == 'староста' and self.uezd_of(target) in my)
                                  or (r in ('державца', 'староста') and self.volost_of(target) in my))

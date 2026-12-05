@@ -145,6 +145,15 @@ check('place: чужая деревня → предложение', r, r.get('o
 pq = call(GK, 'queue').get('places', []); req = next((x['req'] for x in pq if x['target'] == V1), None)
 r = call(GK, 'placeReview', req=req, verdict='accept') if req else {'ok': False}
 check('placeReview (князь)', r, r.get('ok') and r.get('places', {}).get(V1, {}).get('lat') == 53.9)
+# привязка деревни документа к другому месту (05.12.2026): крестьянин — предложение, князь принимает; отменить — пустая привязка
+DK = next(m['id'] for m in (json.load(open(f, encoding='utf-8')) for f in sorted(__import__('glob').glob(f'{REPO}/data/docs/meta/*.json'))) if m.get('places') and not m.get('owners'))
+DF = 'v:' + json.load(open(f'{REPO}/data/docs/meta/{DK}.json', encoding='utf-8'))['places'][0]['id']; RT = f'r:{DK}|{DF}'
+r = call(A, 'place', target=RT, link=V2, old={}); check('place link: крестьянин → предложение', r, r.get('ok') and r.get('pending'))
+pq = call(GK, 'queue').get('places', []); req = next((x['req'] for x in pq if x['target'] == RT), None)
+r = call(GK, 'placeReview', req=req, verdict='accept') if req else {'ok': False}
+check('place link: князь принял', r, r.get('ok') and r.get('places', {}).get(RT, {}).get('link') == V2)
+r = call(GK, 'place', target=RT, link='', old={'link': V2}); check('place link: князь вернул сразу', r, r.get('ok') and not r.get('pending') and not r.get('places', {}).get(RT, {}).get('link'))
+r = call(A, 'place', target=f'r:{DK}|v:net-takogo-mesta', link=V2, old={}); check('place link: места нет в документе', r, r.get('err') == 'data')
 r = call(A, 'osmPlace', target='o:999000001', slug='proba-osm', ru='Проба OSM', lat=53.5, lng=27.1)
 check('osmPlace: новое место из OSM', r, r.get('ok') and r.get('target', '').startswith('v:proba-osm'))
 r = call(A, 'osmAdd', target='o:999000002'); check('osmAdd: место OSM на карту', r, r.get('ok'))

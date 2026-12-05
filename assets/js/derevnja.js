@@ -54,6 +54,24 @@
       (w.docs || []).forEach((d) => { if (!docs.some((y) => y.key === d.key && JSON.stringify(y.filter) === JSON.stringify(d.filter))) docs.push(Object.assign({}, d, { key: d.key + '@' + x, joinName: w.name })); });
     } catch (e) {}
   }
+  /* перепривязка деревни документа (лист «Места», r:<документ>|v:<место> → привязка; 05.12.2026):
+     отсюда увезённые — убрать с пометкой, сюда привезённые — вкладкой, как у объединённых мест */
+  const midOf = (d, own) => (/^ani-/.test(d.key) && d.key.endsWith('-' + own) ? d.key.slice(0, -(own.length + 1)) : d.key);
+  const moved = [];
+  if (!osmOf) for (let i = docs.length - 1; i >= 0; i--) {
+    const d = docs[i]; if (d.key.includes('@')) continue;
+    const to = (OP['r:' + midOf(d, id) + '|v:' + id] || {}).link;
+    if (to) { moved.unshift({ d, to }); docs.splice(i, 1); }
+  }
+  const here = new Set([id && 'v:' + id, osmOf && 'o:' + osmOf].filter(Boolean));
+  for (const k of Object.keys(OP).filter((k) => /^r:/.test(k) && here.has(OP[k].link))) {
+    const [mid, from] = k.slice(2).split('|'); if (!/^v:/.test(from || '')) continue;
+    try {
+      const w = await loadJSON(`data/villages/${encodeURIComponent(from.slice(2))}.json`); applyPlaces(w, OP);
+      (w.docs || []).filter((d) => midOf(d, from.slice(2)) === mid).forEach((d) => docs.push(Object.assign({}, d, { key: d.key + '@' + from.slice(2), joinName: w.name, linked: 1 })));
+      if (!joined.some((j) => j.id === from.slice(2))) joined.push({ id: from.slice(2), name: w.name, linked: 1 });
+    } catch (e) {}
+  }
   let places = [], vills = [];
   try { [places, vills] = await Promise.all([loadJSON('data/places.json'), loadJSON('data/villages.json')]); } catch (e) {}
 
@@ -123,10 +141,16 @@
     if (W) v.region = Object.fromEntries(['ru', 'be', 'en'].map((k) => [k, `${W[k]}${UZ ? ', ' + UZ[k] : ''} (1909${guess ? L3(', по соседним деревням', ', па суседніх вёсках', ', by neighbouring villages') : ''})`]));
   } catch (e) {}
   const sub = [pick(v.kind), v.nameNow ? `${L3('ныне', 'цяпер', 'now')} ${pick(v.nameNow)}` : '', (v.oldNames || []).length ? `${v.oldNames.length > 1 ? L3('старые названия', 'старыя назвы', 'old names') : L3('старое название', 'старая назва', 'old name')}: ${v.oldNames.map(pick).join(', ')}` : '', v.region ? pick(v.region) : '', ve.owner ? `${t('owner').replace('%', ve.owner.year).toLowerCase()}: ${pick(ve.owner)}` : ''].filter(Boolean).join(' · ');
-  const alsoAs = joined.length ? `<p class="v-also">${esc(L3('Объединено с: ', 'Аб’яднана з: ', 'Merged with: '))}${joined.map((j) => `<a href="derevnja.html?v=${encodeURIComponent(j.id)}&stay=1">${esc(pick(j.name))}</a>`).join(', ')}</p>` : '';
+  const jl = (arr) => arr.map((j) => `<a href="derevnja.html?v=${encodeURIComponent(j.id)}&stay=1">${esc(pick(j.name))}</a>`).join(', ');
+  const jm = joined.filter((j) => !j.linked), jk = joined.filter((j) => j.linked);
+  const mvN = moved.length ? await osmNames(moved.map((m) => m.to)) : {};
+  const mvName = (t) => (t[0] === 'v' ? pick((vills.find((x) => x.id === t.slice(2)) || {}).name || { ru: t.slice(2) }) : pick(mvN[t] || { ru: t.slice(2) }));
+  const alsoAs = (jm.length ? `<p class="v-also">${esc(L3('Объединено с: ', 'Аб’яднана з: ', 'Merged with: '))}${jl(jm)}</p>` : '')
+    + (jk.length ? `<p class="v-also">${esc(L3('Сюда перепривязаны записи документа с места: ', 'Сюды перапрывязаны запісы дакумента з месца: ', 'Document records relinked here from: '))}${jl(jk)}</p>` : '')
+    + moved.map((m) => `<p class="v-also">${esc(L3('Записи документа', 'Запісы дакумента', 'Records of'))} «${esc(pick(m.d.title || {}) || m.d.key)}» ${esc(L3('перепривязаны к месту', 'перапрывязаны да месца', 'were relinked to'))} <a href="${targetHref(m.to)}">${esc(mvName(m.to))}</a></p>`).join('');
   $('hero').innerHTML = `<div><h1>${esc(pick(v.name))}</h1><p>${house}${esc(sub)}${parish ? ` · <a href="prihod.html?p=${encodeURIComponent(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</p>${alsoAs}</div>`;
   $('desc').hidden = true;
-  if (v.osm) { $('desc').hidden = false; $('desc').innerHTML = `<p class="mem-none">${esc(L3('Документов об этом месте на сайте пока нет. Название и точка — по OpenStreetMap; их можно поправить кнопкой «✎ Название и точка»', 'Дакументаў пра гэта месца на сайце пакуль няма. Назва і пункт — паводле OpenStreetMap; іх можна паправіць кнопкай «✎ Назва і пункт»', 'There are no documents about this place on the site yet. The name and location are from OpenStreetMap; they can be corrected with “✎ Name and location”'))} (<a href="https://www.openstreetmap.org/node/${encodeURIComponent(osmOf)}" target="_blank" rel="noopener">${(+v.osm[0]).toFixed(4)}, ${(+v.osm[1]).toFixed(4)}</a>).</p>`; }
+  if (v.osm && !docs.length) { $('desc').hidden = false; $('desc').innerHTML = `<p class="mem-none">${esc(L3('Документов об этом месте на сайте пока нет. Название и точка — по OpenStreetMap; их можно поправить кнопкой «✎ Название и точка»', 'Дакументаў пра гэта месца на сайце пакуль няма. Назва і пункт — паводле OpenStreetMap; іх можна паправіць кнопкай «✎ Назва і пункт»', 'There are no documents about this place on the site yet. The name and location are from OpenStreetMap; they can be corrected with “✎ Name and location”'))} (<a href="https://www.openstreetmap.org/node/${encodeURIComponent(osmOf)}" target="_blank" rel="noopener">${(+v.osm[0]).toFixed(4)}, ${(+v.osm[1]).toFixed(4)}</a>).</p>`; }
   /* где искать место без точки — средняя точка соседних мест его документов (для окна «Название и точка», mesto.js) */
   { const near = [...new Set(docs.flatMap((d) => d.siblings || []))].map((x) => vills.find((y) => y.id === x)).filter((x) => x && x.lat != null);
     if (ve.lat != null) window.JankaPlaceHint = { center: [ve.lat, ve.lng], zoom: 13 };
@@ -276,6 +300,7 @@
     const whole = (k) => `<p class="dlink"><a href="dokument.html?d=${encodeURIComponent(k)}">${esc(L3('Документ целиком: все места, листы и записи →', 'Дакумент цалкам: усе месцы, аркушы і запісы →', 'The whole document: all places, folios and records →'))}</a></p>`;
     $('ddesc').innerHTML = senderLine(d.senders).replace('class="votchina sender"', 'class="votchina sender sender-doc"')
       + (d.parts ? d.parts.map((p) => `<p>${esc(pick(p.description))}</p>` + whole(p.key.replace(/@.*$/, ''))).join('') : `<p>${esc(pick(d.description))}</p>` + whole(docId))
+      + (d.parts || /^ani-/.test(dk) ? '' : `<p class="dlink"><button type="button" class="linkbtn dk-ln" data-k="${esc(docId)}" data-from="${esc(owner)}">↔ ${esc(L3('Не та деревня? Привязать записи к другой', 'Не тая вёска? Прывязаць запісы да іншай', 'Wrong village? Link the records to another'))}</button></p>`)
       + (pi ? `<p class="dplace">${esc(L3('В документе', 'У дакуменце', 'In the document'))}: <i>${esc(pi.as)}</i>${pi.leaves ? `, ${esc(d.leavesWord ? pick(d.leavesWord) : L3('лл.', 'лл.', 'ff.'))} ${esc(pi.leaves)}` : ''}${LANG === 'ru' && pi.match ? ` · ${esc(pi.match)}${pi.status && pi.status !== 'совпадает' ? ` (${esc(pi.status)})` : ''}` : ''}${LANG === 'ru' && pi.prev && pi.prev !== '—' ? ` · в инвентаре 1765: ${esc(pi.prev)}` : ''}</p>` : '')
       + (sibs.length ? (() => {
         const lbl = L3('Другие места этого документа', 'Іншыя месцы гэтага дакумента', 'Other places in this document');
@@ -284,6 +309,9 @@
         return sibs.length > 15 ? `<details class="dplace sibs"><summary>${esc(lbl)} (${sibs.length})</summary><p>${links}</p></details>` : `<p class="dplace">${esc(lbl)}: ${links}</p>`;
       })() : '')
       + (d.srcNote ? `<p class="dplace">${esc(L3('Место на карте — по справочнику населённых мест', 'Месца на мапе — паводле даведніка населеных месцаў', 'Map location from the gazetteer'))} <a href="${esc(pick(d.srcNote).replace(/^radzima\.net: /, ''))}" target="_blank" rel="noopener">radzima.net</a></p>` : '');
+    $('ddesc').querySelectorAll('.dk-ln').forEach((b) => b.addEventListener('click', () => {   /* mesto.js: привязать к другому месту (05.12.2026) */
+      if (window.JankaLinkEdit) window.JankaLinkEdit(b.dataset.k, 'v:' + b.dataset.from, (pi && pi.as) || ((d.filter || {}).vals || []).join(', '), window.JankaPlaceHint);
+    }));
     $('ddesc').querySelectorAll('[data-snd]').forEach((b) => b.addEventListener('click', () => { if (window.JankaWrite) window.JankaWrite(b.dataset.snd, b.dataset.name); else if (window.JankaLogin) window.JankaLogin(); }));
     $('rstats').innerHTML = ''; $('tbody').innerHTML = `<tr><td class="empty">${esc(t('loading'))}</td></tr>`;
     let rows = [];

@@ -10,7 +10,7 @@ import psycopg
 
 PRAVKI = '1gdwLJweHuFZLQPu2fTuSMMgudLiKE-3a5DtPTJK-h-g'
 GK = 'великий князь'
-PF = {'ru': 'название ru', 'be': 'название be', 'en': 'название en', 'pt': 'точка', 'merge': 'объединить'}
+PF = {'ru': 'название ru', 'be': 'название be', 'en': 'название en', 'pt': 'точка', 'merge': 'объединить', 'link': 'привязка'}
 _cache = {'t': 0, 'v': None}
 _os = {'mt': 0, 'v': {}}
 REPO = os.environ.get('JANKA_REPO', '/srv/janka/repo')
