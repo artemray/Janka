@@ -222,7 +222,9 @@ echo "== почта"; sudo -u ubuntu python3 /opt/janka/zapis/pochta.py proverka
 if [ -f "$(dirname "$0")/POCHTA_TEST" ]; then sudo -u ubuntu python3 /opt/janka/zapis/pochta.py test; sleep 2; psql "$LIVE" -XAtc "select 'пробное письмо: ' || coalesce('отправлено, Brevo ' || id_servisa, 'не ушло: ' || oshibka) from pochta_ochered where tema like 'Проверка почты сервера%' order by id desc limit 1" | sed -E 's/[^ "@<]+@[^ "@>]+\.[A-Za-z]{2,}/•@•/g'; fi
 if [ -f "$(dirname "$0")/FS_IMPORT" ]; then echo "== письма и воспоминания: Firestore → база"; sudo -u ubuntu /opt/janka/venv/bin/python /opt/janka/zapis/fs_import.py $(cat "$(dirname "$0")/FS_IMPORT") 2>&1 | tail -5; fi
 if [ -f "$(dirname "$0")/PROBA_Z" ] && [ "$REZHIM" = rabota ]; then echo "== проба всех действий записи (временный сервер записи в режиме пробы, база-копия janka_proba)"
-  PDB="${LIVE%/janka}/janka_proba"; sudo -u postgres psql -tAc "select 1 from pg_database where datname='janka_proba'" | grep -q 1 || sudo -u ubuntu /opt/janka/zapis/proba-obnovit.sh vse >/dev/null 2>&1
+  PDB="${LIVE%/janka}/janka_proba"
+  # копия базы для пробы: если её нет — или в флаге слово «obnovit» (свежая копия живой базы, 05.12.2026)
+  if grep -q obnovit "$(dirname "$0")/PROBA_Z" || ! sudo -u postgres psql -tAc "select 1 from pg_database where datname='janka_proba'" | grep -q 1; then echo "== свежая копия базы для пробы"; sudo -u ubuntu /opt/janka/zapis/proba-obnovit.sh vse >/dev/null 2>&1 || echo "!! копия для пробы не обновлена"; fi
   psql "$PDB" -q -v ON_ERROR_STOP=1 -f /opt/janka/zapis/schema.sql >/dev/null 2>&1 || true
   sudo -u ubuntu env TZ=Europe/Amsterdam JANKA_SHEET_TZ=Europe/Belgrade JANKA_FS=baza JANKA_REZHIM=proba PORT=8209 DATABASE_URL="$PDB" nohup /usr/bin/node /opt/janka/zapis/server.js >/tmp/zapis-proba.log 2>&1 &
   PRP=$!; sleep 4
