@@ -20,26 +20,27 @@
   const into = (OP['v:' + id] || {}).merge || (NP[id] || {}).merge, qs = new URLSearchParams(location.search);
   if (into && !qs.get('stay')) { location.replace(`derevnja.html?v=${encodeURIComponent(into.slice(2))}&from=${encodeURIComponent(id)}`); return; }
   let v;
-  let fresh = '';   /* место, получившее адрес, но ещё без своего файла: страница — как у места OSM */
-  if (!oid && NP[id]) { try { await loadJSON(`data/villages/${encodeURIComponent(id)}.json`); } catch (e) { fresh = NP[id].osm; } }
-  const osmOf = oid || fresh;
-  if (osmOf) {
+  let fresh = false;   /* место, получившее адрес, но ещё без своего файла: страница — как у места OSM */
+  if (!oid && NP[id]) { try { await loadJSON(`data/villages/${encodeURIComponent(id)}.json`); } catch (e) { fresh = true; } }
+  const osmOf = oid || (fresh ? NP[id].osm : '');   /* новая деревня не из OSM (добавлена в волость, 05.12.2026) — без узла: раньше «Ничего не нашлось» */
+  if (oid || fresh) {
     /* страница места OSM: название, вид, нынешний район и область — из data/mesta-vybor.json (tools/mesta_vybor.py); документов нет, только воспоминания */
     try {
-      const X = await loadJSON('data/mesta-vybor.json'), e = X.p.find((x) => String(x[0]) === osmOf);
+      const X = await loadJSON('data/mesta-vybor.json'), e = osmOf ? X.p.find((x) => String(x[0]) === osmOf) : null;
       if (oid && X.s && X.s[oid]) { location.replace(`derevnja.html?v=${encodeURIComponent(X.s[oid])}`); return; }   /* узел OSM уже стал местом сайта */
       if (!e && !fresh) throw new Error(osmOf);
-      const e2 = e || [+osmOf, NP[id].ru, NP[id].be, NP[id].lat, NP[id].lng, null, null, ''];
+      const e2 = e || [+osmOf || 0, NP[id].ru || NP[id].be, NP[id].be || NP[id].ru, NP[id].lat, NP[id].lng, null, null, ''];
       const K = { c: ['город', 'горад', 'town'], h: ['хутор', 'хутар', 'farmstead'], l: ['урочище', 'урочышча', 'locality'], n: ['часть населённого пункта', 'частка населенага пункта', 'part of a settlement'] }[e2[7]] || ['деревня', 'вёска', 'village'];
       const di = X.d[e2[5]], ob = X.o[e2[6]];
       const reg = (i) => [di, ob].filter(Boolean).map((x) => (i === 2 ? latBe(x[1]).replace(/ rajon$/, ' district').replace(/ voblasć$/, ' region') : x[i])).join(', ');
       v = { id: fresh ? id : 'o' + oid, name: { ru: e2[1], be: e2[2], en: latBe(e2[2]) }, kind: { ru: K[0], be: K[1], en: K[2] }, region: { ru: reg(0), be: reg(1), en: reg(2) }, docs: [], osm: [e2[3], e2[4]] };
-      const ed = Object.assign({}, OP['o:' + osmOf] || {}, fresh ? OP['v:' + id] || {} : {});   /* правки названия и точки (лист «Места», как у мест сайта) */
+      const ed = Object.assign({}, osmOf ? OP['o:' + osmOf] || {} : {}, fresh ? OP['v:' + id] || {} : {});   /* правки названия и точки (лист «Места», как у мест сайта) */
       ['ru', 'be', 'en'].forEach((k) => { if (ed[k]) v.name[k] = ed[k]; }); if (ed.be && !ed.en) v.name.en = latBe(ed.be);
       if (ed.lat != null) v.osm = [ed.lat, ed.lng];
-      window.JankaPlaceCur = { name: Object.assign({}, v.name), lat: v.osm[0], lng: v.osm[1] };
+      if (v.osm[0] == null) v.osm = null;   /* старое новое место без точки — точку можно поставить в «Название и точка» */
+      window.JankaPlaceCur = { name: Object.assign({}, v.name), lat: v.osm ? v.osm[0] : null, lng: v.osm ? v.osm[1] : null };
       v.region = null;   /* без привязки к нынешнему району (решение автора 30.11.2026) */
-      window.JankaPlaceHint = { center: v.osm, zoom: 13 };
+      if (v.osm) window.JankaPlaceHint = { center: v.osm, zoom: 13 };
     } catch (err) { $('desc').textContent = t('notFound'); return; }
   } else {
     try { v = await loadJSON(`data/villages/${encodeURIComponent(id)}.json`); }
@@ -150,7 +151,7 @@
     + moved.map((m) => `<p class="v-also">${esc(L3('Записи документа', 'Запісы дакумента', 'Records of'))} «${esc(pick(m.d.title || {}) || m.d.key)}» ${esc(L3('перепривязаны к месту', 'перапрывязаны да месца', 'were relinked to'))} <a href="${targetHref(m.to)}">${esc(mvName(m.to))}</a></p>`).join('');
   $('hero').innerHTML = `<div><h1>${esc(pick(v.name))}</h1><p>${house}${esc(sub)}${parish ? ` · <a href="prihod.html?p=${encodeURIComponent(parish.id)}">${esc(pick(parish.name))}</a>` : ''}</p>${alsoAs}</div>`;
   $('desc').hidden = true;
-  if (v.osm && !docs.length) { $('desc').hidden = false; $('desc').innerHTML = `<p class="mem-none">${esc(L3('Документов об этом месте на сайте пока нет. Название и точка — по OpenStreetMap; их можно поправить кнопкой «✎ Название и точка»', 'Дакументаў пра гэта месца на сайце пакуль няма. Назва і пункт — паводле OpenStreetMap; іх можна паправіць кнопкай «✎ Назва і пункт»', 'There are no documents about this place on the site yet. The name and location are from OpenStreetMap; they can be corrected with “✎ Name and location”'))} (<a href="https://www.openstreetmap.org/node/${encodeURIComponent(osmOf)}" target="_blank" rel="noopener">${(+v.osm[0]).toFixed(4)}, ${(+v.osm[1]).toFixed(4)}</a>).</p>`; }
+  if ((v.osm || fresh) && !docs.length) { $('desc').hidden = false; $('desc').innerHTML = `<p class="mem-none">${esc(L3('Документов об этом месте на сайте пока нет. Название и точка — по OpenStreetMap; их можно поправить кнопкой «✎ Название и точка»', 'Дакументаў пра гэта месца на сайце пакуль няма. Назва і пункт — паводле OpenStreetMap; іх можна паправіць кнопкай «✎ Назва і пункт»', 'There are no documents about this place on the site yet. The name and location are from OpenStreetMap; they can be corrected with “✎ Name and location”'))} (<a href="https://www.openstreetmap.org/node/${encodeURIComponent(osmOf)}" target="_blank" rel="noopener">${(+v.osm[0]).toFixed(4)}, ${(+v.osm[1]).toFixed(4)}</a>).</p>`; }
   /* где искать место без точки — средняя точка соседних мест его документов (для окна «Название и точка», mesto.js) */
   { const near = [...new Set(docs.flatMap((d) => d.siblings || []))].map((x) => vills.find((y) => y.id === x)).filter((x) => x && x.lat != null);
     if (ve.lat != null) window.JankaPlaceHint = { center: [ve.lat, ve.lng], zoom: 13 };
