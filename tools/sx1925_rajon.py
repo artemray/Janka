@@ -83,7 +83,7 @@ else:
     cur = ['', '', '']
     for r in grid[hi + 1:]:
         r = (r + [''] * 24)[:24]
-        if not r[3] or r[3] in ('4',): continue
+        if r[3] in ('4',) or not any(r[3:]): continue   # пустое ФИО при других пометках в строке — строку оставить (решение Артёма 05.12.2026)
         for j in range(3):
             if r[j]: cur[j] = r[j]
         rows.append([cur[0], cur[1], cur[2]] + r[3:23] + [r[23] if len(r) > 23 else ''])
@@ -122,7 +122,7 @@ for x in M.values():
 
 # --- CSV дела: старые строки остаются, повтор целиком не добавляется
 old = list(csv.DictReader(open(P(CSV), encoding='utf-8'))) if os.path.exists(P(CSV)) else []
-sig = lambda d: tuple(d.get(k, '') for k in ['Населённый пункт', 'Лист', 'Как у автора'] + G[4:])
+sig = lambda d: tuple(d.get(k, '') for k in ['Населённый пункт', 'Лист', 'Как у автора'] + G[4:] + (['Семья и прочее'] if F16 else []))   # 1916: номер двора — в «Семья и прочее»; тёзки из разных дворов не склеиваются (решение Артёма 05.12.2026)
 seen = {sig(d) for d in old}
 for d in old:   # новые сопоставления мест применяются и к прежним строкам
     if not d['Место (id)']: d['Место (id)'] = M.get(f"{d['Населённый пункт']}|{d.get('Сельсовет', '')}", M.get(d['Населённый пункт'], ''))
