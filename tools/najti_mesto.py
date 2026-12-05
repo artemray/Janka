@@ -54,14 +54,18 @@ def main():
             for o in ids: osm_vol.setdefault(int(o), (vid, '✓' if flag == 's' else '~'))
     site_of = {int(k): v for k, v in MV['s'].items() if str(k).isdigit()}
     site_vol = {pl[2:]: vid for vid, x in VOL.items() if vid != '_' for pl in x.get('places', []) if pl.startswith('v:')}   # состав волостей сайта
-    cand = []   # (ключи, ru, be, lat, lng, volost, flag, site)
+    seen = set(); cand = []   # (ключи, ru, be, lat, lng, volost, flag, site)
     for p in MV['p']:
-        if not isinstance(p[0], int): continue
+        if not isinstance(p[0], int):   # место сайта в общем списке: 'v:<id>'
+            sid = str(p[0])[2:]; vol, fl = (site_vol[sid], '✓') if sid in site_vol else ('', '')
+            cand.append(({norm(x) for x in [p[1], p[2]] + re.split(r'[;\s]+', p[8] if len(p) > 8 and p[8] else '') if x}, p[1], p[2], p[3], p[4], vol, fl, sid, '')); seen.add(sid)
+            continue
         vol, fl = osm_vol.get(p[0], ('', ''))
         if site_of.get(p[0]) in site_vol: vol, fl = site_vol[site_of[p[0]]], '✓'
+        if site_of.get(p[0]): seen.add(site_of[p[0]])
         cand.append(({norm(x) for x in [p[1], p[2]] + re.split(r'[;\s]+', p[8] if len(p) > 8 and p[8] else '') if x}, p[1], p[2], p[3], p[4], vol, fl, site_of.get(p[0], ''), f'o:{p[0]}'))
     for v in J('data/villages.json'):   # места сайта без точки OSM (новые, «название-документ»)
-        if v.get('osm') or v['id'] in site_of.values(): continue
+        if v['id'] in seen: continue
         nm = v.get('name') or {}
         keys = {norm(x) for x in [nm.get('ru'), nm.get('be'), nm.get('en')] + (v.get('alt') or '').split() if x}
         cand.append((keys, nm.get('ru', ''), nm.get('be', ''), v.get('lat'), v.get('lng'), site_vol.get(v['id'], ''), '✓' if v['id'] in site_vol else '', v['id'], ''))

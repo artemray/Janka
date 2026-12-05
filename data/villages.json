@@ -16829,6 +16829,19 @@
     "households": null,
     "m": null,
     "f": null
+   },
+   {
+    "key": "sx1925-30-2-1488",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 98,
+    "households": 98,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
    }
   ],
   "page": true,
@@ -26829,7 +26842,20 @@
   "lat": 52.156911,
   "lng": 23.529049,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "p1897-kacielnia-bajarskaja",
+    "year": 1897,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "label": {
+     "ru": "перепись 1897",
+     "be": "перапіс 1897",
+     "en": "census 1897"
+    }
+   }
+  ],
   "page": true,
   "alt": "Котельня Боярская Кацельня Баярская Kacieĺnia Bajarskaja Kotelnia Bojarska Каменица Жировецкая",
   "manual": true,
@@ -27367,7 +27393,21 @@
   "lat": 51.687408,
   "lng": 29.151987,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sd1926-30-2-6318",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 63,
+    "households": 63,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
   "page": true,
   "alt": "Ансельмовка Ансельмаўка Ansielmaŭka Anselmówka Anselmowka немецкая колония Роза Люксембург Roza Liuksiemburh",
   "manual": true,
@@ -27397,7 +27437,21 @@
   "lat": null,
   "lng": null,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sd1926-30-2-6318",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 24,
+    "households": 24,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
   "page": true,
   "alt": "Олесская (Алеська) Алеська Aleśka Алеськая Olesska Oleska Роза Люксембург Roza Liuksiemburh",
   "manual": true,
@@ -27656,7 +27710,21 @@
   "lat": 53.004742,
   "lng": 28.67827,
   "parish": "hlusk-kasciol",
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sd1926-juzafova",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 4,
+    "households": 4,
+    "label": {
+     "ru": "домохозяева",
+     "be": "гаспадары",
+     "en": "householders"
+    }
+   }
+  ],
   "page": true,
   "alt": "Юзефово Юзафова Juzafova Юзефов",
   "manual": true,
@@ -30131,20 +30199,10 @@
   "lat": 53.729544,
   "lng": 27.665311,
   "parish": "karaliscavicy-kasciol",
-  "revisions": [
-   {
-    "key": "alk-rev-1816",
-    "year": 1816,
-    "kind": "rev",
-    "state": "indexed",
-    "n": 54,
-    "households": 8,
-    "m": 31,
-    "f": 23
-   }
-  ],
+  "revisions": [],
   "page": true,
   "alt": "Алексеевка Аляксееўка Alaksiejeŭka Застенокъ Алексеевка",
+  "manual": true,
   "region": {
    "ru": "Минский уезд, Минская губерния",
    "be": "Мінскі павет, Мінская губерня",
@@ -42388,6 +42446,45 @@
     "households": 8,
     "m": 39,
     "f": 44
+   },
+   {
+    "key": "sx1916-325-2-235",
+    "year": 1916,
+    "kind": "list",
+    "state": "indexed",
+    "n": 31,
+    "households": 31,
+    "label": {
+     "ru": "хозяйства 1916",
+     "be": "гаспадаркі 1916",
+     "en": "households 1916"
+    }
+   },
+   {
+    "key": "sx1925-30-2-1488",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 34,
+    "households": 34,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   },
+   {
+    "key": "sd1926-bahapolle",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 35,
+    "households": 35,
+    "label": {
+     "ru": "домохозяева",
+     "be": "гаспадары",
+     "en": "householders"
+    }
    }
   ],
   "page": true,
@@ -44649,7 +44746,34 @@
   "lat": 55.191001,
   "lng": 30.606394,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-dubrova-kotava",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 23,
+    "households": 23,
+    "label": {
+     "ru": "хозяйства",
+     "be": "гаспадаркі",
+     "en": "households"
+    }
+   },
+   {
+    "key": "sd1926",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 24,
+    "households": 24,
+    "label": {
+     "ru": "домохозяева",
+     "be": "гаспадары",
+     "en": "householders"
+    }
+   }
+  ],
   "page": true,
   "alt": "Дуброва Dubrova Котово Котава Сураж",
   "manual": true,
@@ -44674,7 +44798,20 @@
   "lat": 52.8951,
   "lng": 30.3791,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "ugl-1923",
+    "year": 1923,
+    "kind": "list",
+    "state": "indexed",
+    "n": 66,
+    "label": {
+     "ru": "сельсовет",
+     "be": "сельсавет",
+     "en": "village council"
+    }
+   }
+  ],
   "page": true,
   "alt": "Углы Вуглы Uhły Vuhly Городец",
   "manual": true,
@@ -47250,7 +47387,34 @@
   "lat": null,
   "lng": null,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-varonicy-hresk",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 15,
+    "households": 15,
+    "label": {
+     "ru": "хозяйства",
+     "be": "гаспадаркі",
+     "en": "households"
+    }
+   },
+   {
+    "key": "sd1926-varonicy-hresk",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 18,
+    "households": 18,
+    "label": {
+     "ru": "домохозяева",
+     "be": "гаспадары",
+     "en": "householders"
+    }
+   }
+  ],
   "page": true,
   "alt": "Вороничи Варонічы Varoničy Застенок Вороничи Поликаровка Грэск Греск",
   "manual": true,
@@ -47275,7 +47439,34 @@
   "lat": 53.164119,
   "lng": 28.26987,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-zialonaja-dubrova",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 55,
+    "households": 55,
+    "label": {
+     "ru": "хозяйства",
+     "be": "гаспадаркі",
+     "en": "households"
+    }
+   },
+   {
+    "key": "sd1926-zialonaja-dubrova",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 61,
+    "households": 61,
+    "label": {
+     "ru": "домохозяева",
+     "be": "гаспадары",
+     "en": "householders"
+    }
+   }
+  ],
   "page": true,
   "alt": "Зелёная Дуброва Зялёная Дуброва Zialonaja Dubrova Zialionaja Dubrova Житин Старые Дороги",
   "manual": true,
@@ -47300,7 +47491,34 @@
   "lat": 52.975071,
   "lng": 28.505356,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-baravisca-hlusk",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 46,
+    "households": 46,
+    "label": {
+     "ru": "хозяйства",
+     "be": "гаспадаркі",
+     "en": "households"
+    }
+   },
+   {
+    "key": "sd1926-baravisca-hlusk",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 31,
+    "households": 31,
+    "label": {
+     "ru": "домохозяева",
+     "be": "гаспадары",
+     "en": "householders"
+    }
+   }
+  ],
   "page": true,
   "alt": "Боровище Баравішча Baravišča хутор Боровище",
   "manual": true,
@@ -47325,7 +47543,34 @@
   "lat": null,
   "lng": null,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-mascisca-2",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "label": {
+     "ru": "хозяйства",
+     "be": "гаспадаркі",
+     "en": "households"
+    }
+   },
+   {
+    "key": "sd1926-mascisca-2",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "label": {
+     "ru": "домохозяева",
+     "be": "гаспадары",
+     "en": "householders"
+    }
+   }
+  ],
   "page": true,
   "alt": "Мостище 2 Масцішча 2 Mascišča 2 хутор Мостище",
   "manual": true,
@@ -47350,7 +47595,21 @@
   "lat": null,
   "lng": null,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sd1926-bierlicau-roh",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "label": {
+     "ru": "домохозяева",
+     "be": "гаспадары",
+     "en": "householders"
+    }
+   }
+  ],
   "page": true,
   "alt": "Берличев Рог Берлічаў Рог Bierličaŭ Roh",
   "manual": true,
@@ -47375,7 +47634,21 @@
   "lat": null,
   "lng": null,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sd1926-puciakou",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "label": {
+     "ru": "домохозяева",
+     "be": "гаспадары",
+     "en": "householders"
+    }
+   }
+  ],
   "page": true,
   "alt": "Путяков Пуцякоў Puciakoŭ",
   "manual": true,
@@ -47400,7 +47673,21 @@
   "lat": 52.979891,
   "lng": 28.544317,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sd1926-arechauka-hlusk",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "label": {
+     "ru": "домохозяева",
+     "be": "гаспадары",
+     "en": "householders"
+    }
+   }
+  ],
   "page": true,
   "alt": "Ореховка Арэхаўка Arechaŭka",
   "manual": true,
@@ -47425,7 +47712,21 @@
   "lat": null,
   "lng": null,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sd1926-lysaja-hara-hlusk",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 5,
+    "households": 5,
+    "label": {
+     "ru": "домохозяева",
+     "be": "гаспадары",
+     "en": "householders"
+    }
+   }
+  ],
   "page": true,
   "alt": "Лысая Гора Лысая Гара Łysaja Hara Лысые Горы",
   "manual": true,
@@ -50524,6 +50825,19 @@
      "ru": "список 1864",
      "be": "спіс 1864",
      "en": "list 1864"
+    }
+   },
+   {
+    "key": "sd1926-30-2-6284",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 91,
+    "households": 91,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
     }
    }
   ],
@@ -56710,7 +57024,21 @@
   "lat": 51.5734,
   "lng": 29.6744,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sd1926-30-2-6321",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 24,
+    "households": 24,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
   "page": true,
   "alt": "Майдан Majdan колония Майдан Берёзовский с/с Новый Майдан Новы Майдан Novy Majdan",
   "manual": true,
@@ -56741,7 +57069,21 @@
   "lat": null,
   "lng": null,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sd1926-30-2-6318",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 12,
+    "households": 12,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
   "page": true,
   "alt": "Усох Усохи Usoch хутор Усох Кузьмичский с/с Каролинский р-н",
   "manual": true,
@@ -56771,7 +57113,34 @@
   "lat": 55.453644,
   "lng": 30.796587,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1465",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 55,
+    "households": 55,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   },
+   {
+    "key": "sd1926-30-2-6235",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 56,
+    "households": 56,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
   "page": true,
   "alt": "Сибяки Себяки Сібякі Sibiaki Siebiaki Себякская школа",
   "manual": true,
@@ -56797,7 +57166,21 @@
   "lat": 55.474831,
   "lng": 30.732054,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1465",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Пунище Пунішча Punišča",
   "manual": true,
@@ -56823,7 +57206,33 @@
   "lat": 55.469048,
   "lng": 30.737007,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1465",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 28,
+    "households": 28,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   },
+   {
+    "key": "sh1927-kazakova-viciebsk",
+    "year": 1927,
+    "kind": "list",
+    "state": "indexed",
+    "n": 8,
+    "label": {
+     "ru": "ученики",
+     "be": "вучні",
+     "en": "pupils"
+    }
+   }
+  ],
   "page": true,
   "alt": "Казаково Козаково Казакова Kazakova Kozakowo Казаковская школа",
   "manual": true,
@@ -56849,7 +57258,20 @@
   "lat": 55.468533,
   "lng": 30.854097,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sh1927-konki-viciebsk",
+    "year": 1927,
+    "kind": "list",
+    "state": "indexed",
+    "n": 38,
+    "label": {
+     "ru": "ученики",
+     "be": "вучні",
+     "en": "pupils"
+    }
+   }
+  ],
   "page": true,
   "alt": "Коньки Канькі Kańki Konki",
   "manual": true,
@@ -56875,7 +57297,20 @@
   "lat": 55.391434,
   "lng": 30.72126,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sh1927-slabada-drycaluki",
+    "year": 1927,
+    "kind": "list",
+    "state": "indexed",
+    "n": 46,
+    "label": {
+     "ru": "ученики",
+     "be": "вучні",
+     "en": "pupils"
+    }
+   }
+  ],
   "page": true,
   "alt": "Слобода Слабада Slabada Słoboda Дрычалукская школа Дрычалуки",
   "manual": true,
@@ -56901,7 +57336,20 @@
   "lat": null,
   "lng": null,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sh1927-prianiki-viciebsk",
+    "year": 1927,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "label": {
+     "ru": "ученики",
+     "be": "вучні",
+     "en": "pupils"
+    }
+   }
+  ],
   "page": true,
   "alt": "Пряники Прянікі Prianiki Стукалинская школа",
   "manual": true,
@@ -56926,7 +57374,20 @@
   "lat": 55.374278,
   "lng": 30.765809,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sh1927-kaspliany",
+    "year": 1927,
+    "kind": "list",
+    "state": "indexed",
+    "n": 2,
+    "label": {
+     "ru": "ученики",
+     "be": "вучні",
+     "en": "pupils"
+    }
+   }
+  ],
   "page": true,
   "alt": "Каспляны Kaspliany Касплянская школа",
   "manual": true,
@@ -56952,7 +57413,34 @@
   "lat": 55.36448,
   "lng": 29.419138,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1464",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 22,
+    "households": 22,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   },
+   {
+    "key": "sd1926-30-2-6232",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 25,
+    "households": 25,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
   "page": true,
   "alt": "Спасское Спаскае Spaskaje Spasskoje Сиротино Шумилино",
   "manual": true,
@@ -56978,7 +57466,34 @@
   "lat": null,
   "lng": null,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1464",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 6,
+    "households": 6,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   },
+   {
+    "key": "sd1926-30-2-6232",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 7,
+    "households": 7,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
   "page": true,
   "alt": "Спасское погост Спасское село Спаскае пагост Spaskaje pahost Сиротино Шумилино",
   "manual": true,
@@ -57003,7 +57518,34 @@
   "lat": 55.366045,
   "lng": 29.400204,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1464",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 20,
+    "households": 20,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   },
+   {
+    "key": "sd1926-30-2-6232",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 22,
+    "households": 22,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
   "page": true,
   "alt": "Плиговки Плиговки Спасские Плиговки 1 Плігаўкі Plihaŭki",
   "manual": true,
@@ -57034,7 +57576,34 @@
   "lat": null,
   "lng": null,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1464",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 17,
+    "households": 17,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   },
+   {
+    "key": "sd1926-30-2-6232",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 20,
+    "households": 20,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
   "page": true,
   "alt": "Твердуновка Цвярдуноўка Cviardunoŭka Tverdunovka",
   "manual": true,
@@ -58056,7 +58625,21 @@
   "lat": 55.365648,
   "lng": 28.387361,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1530",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 1,
+    "households": 1,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Ореховно Арэхаўна Arechaŭna Orechowno Нача Ветрино",
   "manual": true,
@@ -58082,7 +58665,21 @@
   "lat": 55.371687,
   "lng": 28.306826,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1530",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Сельцо Сяльцо Sialco Sielce Нача Ветрино",
   "manual": true,
@@ -58143,7 +58740,34 @@
   "lat": 54.583456,
   "lng": 28.237935,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1448",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 83,
+    "households": 83,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   },
+   {
+    "key": "sd1926-30-2-6191",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 117,
+    "households": 117,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
   "page": true,
   "alt": "Маковье Макаўе Makaŭje Мстижский Зембинский",
   "manual": true,
@@ -58169,7 +58793,21 @@
   "lat": 54.60446,
   "lng": 28.237635,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sd1926-30-2-6191",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 79,
+    "households": 79,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
   "page": true,
   "alt": "Холмовка Халмоўка Chalmoŭka Мстижский Зембинский",
   "manual": true,
@@ -58195,7 +58833,34 @@
   "lat": 54.560434,
   "lng": 28.285695,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1448",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 52,
+    "households": 52,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   },
+   {
+    "key": "sd1926-30-2-6191",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 60,
+    "households": 60,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
   "page": true,
   "alt": "Уборок Уборак Uborak Мстижский Зембинский",
   "manual": true,
@@ -58221,7 +58886,21 @@
   "lat": 53.760812,
   "lng": 28.6845,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1488",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 66,
+    "households": 66,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Хутор Хутар Chutar Хуторский Червенский Лядский",
   "manual": true,
@@ -58247,7 +58926,21 @@
   "lat": 53.757047,
   "lng": 28.655758,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1488",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 32,
+    "households": 32,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Карпиловка Карпілаўка Karpilaŭka Хуторский Червенский Лядский",
   "manual": true,
@@ -58273,7 +58966,21 @@
   "lat": 53.71199,
   "lng": 28.70058,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1488",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 12,
+    "households": 12,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Осово Восава Vosava Хуторский Червенский Лядский",
   "manual": true,
@@ -58299,7 +59006,21 @@
   "lat": 53.73791,
   "lng": 28.70067,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1488",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 8,
+    "households": 8,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Городище Гарадзішча Haradzišča Хуторский Червенский Лядский",
   "manual": true,
@@ -58325,7 +59046,21 @@
   "lat": 53.761984,
   "lng": 28.620105,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1488",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 16,
+    "households": 16,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Старый Пруд Стары Пруд Stary Prud Хуторский Червенский Лядский",
   "manual": true,
@@ -58351,7 +59086,21 @@
   "lat": 53.804066,
   "lng": 28.598489,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1488",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 15,
+    "households": 15,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Короб Кораб Korab Хуторский Червенский Лядский",
   "manual": true,
@@ -58377,7 +59126,21 @@
   "lat": 53.77705,
   "lng": 28.59801,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1488",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 38,
+    "households": 38,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Анаполье Анаполле Anapollie Хуторский Червенский Лядский",
   "manual": true,
@@ -58403,7 +59166,21 @@
   "lat": 53.71113,
   "lng": 28.71517,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1488",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 40,
+    "households": 40,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Малая Ганута Малая Ганута Malaja Hanuta Хуторский Червенский Лядский",
   "manual": true,
@@ -58429,7 +59206,21 @@
   "lat": 53.70718,
   "lng": 28.74556,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1488",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 81,
+    "households": 81,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Большая Ганута Вялікая Ганута Vialikaja Hanuta Хуторский Червенский Лядский",
   "manual": true,
@@ -58455,7 +59246,21 @@
   "lat": 53.728083,
   "lng": 28.730581,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1488",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 17,
+    "households": 17,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Барановка Баранаўка Baranaŭka Хуторский Червенский Лядский",
   "manual": true,
@@ -58481,7 +59286,21 @@
   "lat": 53.67791,
   "lng": 28.57287,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1916-325-2-235",
+    "year": 1916,
+    "kind": "list",
+    "state": "indexed",
+    "n": 56,
+    "households": 56,
+    "label": {
+     "ru": "хозяйства 1916",
+     "be": "гаспадаркі 1916",
+     "en": "households 1916"
+    }
+   }
+  ],
   "page": true,
   "alt": "Великополье Велікаполле Vielikapollie Хуторская Игуменский",
   "manual": true,
@@ -58507,7 +59326,21 @@
   "lat": 53.268501,
   "lng": 31.6499,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1470",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 84,
+    "households": 84,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Яновка Яноўка Janoŭka Янаўка Козельско-Будский Краснопольский",
   "manual": true,
@@ -58533,7 +59366,21 @@
   "lat": 53.44857,
   "lng": 32.06917,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1469",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 23,
+    "households": 23,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Малая Волосковня Малая Валаскоўня Malaja Valaskoŭnia Волосковня Валаскоўня М. Волосковня Низковский Костюковичский",
   "manual": true,
@@ -58564,7 +59411,34 @@
   "lat": 53.878784,
   "lng": 30.64115,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1497",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 35,
+    "households": 35,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   },
+   {
+    "key": "sd1926-30-2-6299",
+    "year": 1926,
+    "kind": "list",
+    "state": "indexed",
+    "n": 43,
+    "households": 43,
+    "label": {
+     "ru": "домохозяева 1926",
+     "be": "гаспадары 1926",
+     "en": "householders 1926"
+    }
+   }
+  ],
   "page": true,
   "alt": "Левковщина Лёвковщина Лёўкаўшчына Lioŭkaŭščyna Амхиничский Луполовский",
   "manual": true,
@@ -58590,7 +59464,21 @@
   "lat": 53.856636,
   "lng": 30.663449,
   "parish": null,
-  "revisions": [],
+  "revisions": [
+   {
+    "key": "sx1925-30-2-1497",
+    "year": 1925,
+    "kind": "list",
+    "state": "indexed",
+    "n": 3,
+    "households": 3,
+    "label": {
+     "ru": "хозяйства 1925",
+     "be": "гаспадаркі 1925",
+     "en": "households 1925"
+    }
+   }
+  ],
   "page": true,
   "alt": "Большие Амхиничи Великие Амхиничи Б. Амхиничи Амхиничи Вялікія Амхінічы Vialikija Amchiničy Луполовский",
   "manual": true,
@@ -65494,6 +66382,41 @@
    "ru": "Гребенская волость, Игуменский уезд",
    "be": "Грабёнская воласць, Ігуменскі павет",
    "en": "Hrabionskaja volost, Ihumienski district"
+  }
+ },
+ {
+  "id": "alaksiejeuka-piarezyrskaja",
+  "name": {
+   "ru": "Алексеевка",
+   "be": "Аляксееўка",
+   "en": "Alaksiejeŭka"
+  },
+  "kind": {
+   "ru": "деревня",
+   "be": "вёска",
+   "en": "village"
+  },
+  "lat": null,
+  "lng": null,
+  "parish": null,
+  "revisions": [
+   {
+    "key": "alk-rev-1816",
+    "year": 1816,
+    "kind": "rev",
+    "state": "indexed",
+    "n": 54,
+    "households": 8,
+    "m": 31,
+    "f": 23
+   }
+  ],
+  "page": true,
+  "alt": "Алексеевка Аляксееўка Alaksiejeŭka",
+  "region": {
+   "ru": "Игуменский уезд, Минская губерния",
+   "be": "Ігуменскі павет, Мінская губерня",
+   "en": "Ihumien district, Minsk governorate"
   }
  }
 ]

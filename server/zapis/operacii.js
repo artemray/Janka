@@ -1,7 +1,7 @@
 'use strict';
 /* Начисления и назначения после загрузки документа — сам сервер (решение автора 04.12.2026).
    Скрипт загрузки (tools/zagruzka.py vnesti) кладёт в репозиторий data/operacii/<ключ>.json:
-     {"key": "...", "credit": [{"uid","coins","why","place","rows"}], "appoint": [{"land","uid"}]}
+     {"key": "...", "credit": [{"uid","coins","why","place","rows"}], "appoint": [{"land","uid","op"?}]}   (op: 'remove' — снять владение, 05.12.2026)
    Сервер записи раз в 3 минуты смотрит копию репозитория (/srv/janka/repo, её обновляет sinhron.py) и проводит
    новые файлы от имени великого князя тем же кодом, что и кнопки сайта (credit, appoint). Каждый ключ — один раз:
    таблица operacii_sdelano (ключ записывается ДО проведения; повтор невозможен, даже если файл поменяют).
@@ -36,7 +36,7 @@ module.exports = function ({ psql, lit, runAs, CFG }) {
         out.credit.push({ uid: String(c.uid || '').slice(0, 6), coins: c.coins, ok: !!o.ok, err: o.ok ? undefined : o.err });
       });
       (Array.isArray(d.appoint) ? d.appoint : []).slice(0, 200).forEach((a) => {
-        let o = {}; try { o = JSON.parse(runAs(K[0], { action: 'appoint', land: a.land, uid: a.uid }, K[1], K[2])); } catch (e) { o = { err: 'server' }; }
+        let o = {}; try { o = JSON.parse(runAs(K[0], { action: 'appoint', land: a.land, uid: a.uid, ...(a.op === 'remove' ? { op: 'remove' } : {}) }, K[1], K[2])); } catch (e) { o = { err: 'server' }; }
         out.appoint.push({ land: a.land, ok: !!o.ok, err: o.ok ? undefined : o.err });
       });
     }
