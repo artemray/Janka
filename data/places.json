@@ -3442,13 +3442,14 @@
   "lat": 55.0144,
   "lng": 27.0108,
   "coverage": 1,
-  "years": "1926",
+  "years": "1874–1926",
   "stats": null,
   "icon": "img/hruzdava-kasciol-icon.webp",
   "page": true,
   "alt": "Груздово Груздава Hruzdava Hruzdowo Gruzdowo Hrudowo костёл касцёл kościół прихожане Груздовский костёл Груздаўскі касцёл Воздвижения Святого Креста Надвилейский деканат Вилейский уезд Поставский район",
   "selective": true,
   "lists": [
+   "1874",
    "1926"
   ],
   "listStats": {
