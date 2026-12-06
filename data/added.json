@@ -1,5 +1,21 @@
 [
  {
+  "key": "p:luzki-carkva",
+  "title": {
+   "ru": "Лужки — список прихожан 1916",
+   "be": "Лужкі — спіс парафіян 1916",
+   "en": "Lužki — list of parishioners, 1916"
+  },
+  "code": {
+   "ru": "ЛГИА · 4 081 запись",
+   "be": "ЛГИА · 4 081 запіс",
+   "en": "ЛГИА · 4 081 entries"
+  },
+  "href": "prihod.html?p=luzki-carkva",
+  "date": "2026-12-06T01:17:48+01:00",
+  "n": 4081
+ },
+ {
   "key": "p:carnievicy-carkva",
   "title": {
    "ru": "Черневичи — список прихожан 1915",
