@@ -330,6 +330,19 @@ const sheetXLSX = (id) => `https://docs.google.com/spreadsheets/d/${id}/export?f
 /* свой сервер (03.12.2026, этап Э2): листы — из базы на сервере в том же виде, что gviz Google;
    не ответил за 4 с или нет листа — Google, как раньше. Выключить у себя: localStorage 'janka-api' = 'off' */
 const JANKA_API = 'https://api.jankaby.com';
+/* запрос к серверу правок с повтором, пока сервер перезапускается после выкладки (06.12.2026: «Не удалось загрузить данные» в «Управлении»):
+   502/503/504 — запрос до сервера не дошёл, повторяем любой; обрыв сети — только чтение. До ~25 с, потом ошибка как раньше. */
+const JANKA_READ = /^(admin|owners|me|appointInfo|vesti|top|prices|operacii|tablicy|claimList|person)$/;
+async function jankaPost(url, body, action) {
+  const waits = [1000, 2000, 3000, 4000, 5000, 5000, 5000], pause = (k) => new Promise((ok) => setTimeout(ok, waits[k]));
+  for (let i = 0; ; i++) {
+    let r;
+    try { r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: typeof body === 'function' ? await body() : body }); }
+    catch (e) { if (!JANKA_READ.test(action || '') || i >= waits.length) throw e; await pause(i); continue; }
+    if (r.status >= 502 && r.status <= 504 && i < waits.length) { await pause(i); continue; }
+    return r.json();
+  }
+}
 const apiOn = () => { try { return localStorage.getItem('janka-api') !== 'off'; } catch (e) { return true; } };
 async function loadSheetApi(id, name, needCol, where) {
   const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), JANKA_LOCAL ? 4000 : 15000);

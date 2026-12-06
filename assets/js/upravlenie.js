@@ -26,9 +26,7 @@ async function api(action, extra) {
     const U = await loadUezd(), mine = extra.lands.filter((x) => /^u:/.test(x)).map((x) => x.slice(2));
     extra = Object.assign({}, extra, { lands: extra.lands.filter((x) => !(/^w:/.test(x) && U.w[x.slice(2)] && mine.indexOf(U.w[x.slice(2)].uezd) >= 0)) });
   }
-  const r = await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-    body: JSON.stringify(Object.assign({ action, token: await ctx.auth.currentUser.getIdToken() }, extra || {})) });
-  return r.json();
+  return jankaPost(window.JANKA_EDITS, async () => JSON.stringify(Object.assign({ action, token: await ctx.auth.currentUser.getIdToken() }, extra || {})), action);
 }
 const fmtD = (iso) => (iso ? new Date(iso + 'T12:00:00Z').toLocaleDateString('ru-RU', { day: '2-digit', month: '2-digit', year: '2-digit' }) : '');
 /* названия храмов и мест для владений дедичей */

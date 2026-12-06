@@ -122,7 +122,7 @@ async function api(action, extra) {
     if (/^o:\d+$/.test(extra.target || '')) extra.target = await siteTarget(extra.target);
     if (Array.isArray(extra.lands)) extra.lands = await Promise.all(extra.lands.map((x) => siteTarget(x)));
   }
-  const send = async (fresh) => (await fetch(window.JANKA_EDITS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(Object.assign({ action, token: await u.getIdToken(fresh) }, extra || {})) })).json();
+  const send = (fresh) => jankaPost(window.JANKA_EDITS, async () => JSON.stringify(Object.assign({ action, token: await u.getIdToken(fresh) }, extra || {})), action);   /* сервер перезапускается — повтор (06.12.2026) */
   const r = await send(false);
   /* токен истёк, пока вкладка спала (журнал сервера 04.12.2026: «me · auth» у 20 человек) — один повтор со свежим */
   return r && r.ok === false && r.err === 'auth' ? send(true) : r;
