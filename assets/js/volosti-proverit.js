@@ -61,7 +61,7 @@ const S = {
       return `<li data-t="${esc(t)}" data-w="${esc(e.w)}"><a href="${targetHref(t)}" target="_blank" rel="noopener">${esc(NM[t] || t.slice(2))}</a>
         <span class="mem-none"> · ${esc(S.now)}: <b>${esc(wName(e.w))}</b> · ${esc(S.why[e.why] || '')}${(e.to || []).length ? ` · ${esc(S.offer)}: ${esc(e.to.map(wName).join(', '))}` : ''}</span>
         ${t[0] === 'v' ? `<span class="vol-act">${canOk && canTo(e.w) ? `<button type="button" class="linkbtn" data-ok title="${esc(S.okTip)}">✓ ${esc(S.ok)}</button> ` : ''}${ch.length ? `<select data-move aria-label="${esc(S.move)}"><option value="">${esc(S.move)}</option>${ch.map((w) => `<option value="${esc(w)}">${esc(wName(w))}${(e.to || []).indexOf(w) >= 0 ? ' ★' : ''}</option>`).join('')}</select>` : ''}</span>`
-        : ` <small class="mem-none">(${esc(S.church)})</small>`}</li>`;
+        : ` <small class="mem-none">(${esc(S.church)})</small>${canOk && canTo(e.w) ? ` <span class="vol-act"><button type="button" class="linkbtn" data-ok title="${esc(S.okTip)}">✓ ${esc(S.ok)}</button></span>` : ''}`}</li>`;   /* храм — тоже «Верно» (06.12.2026) */
     };
     const draw = () => {
       const L = open();
@@ -71,6 +71,7 @@ const S = {
         const R = by[uz].sort((a, b) => wName(a[1].w).localeCompare(wName(b[1].w)) || (NM[a[0]] || '').localeCompare(NM[b[0]] || ''));
         return `<details class="vol-card"${Object.keys(by).length <= 2 ? ' open' : ''}><summary><b>${esc(uName(uz))}</b> <span class="mem-none">· ${R.length}</span></summary><ul class="vol-list">${R.map(row).join('')}</ul><p class="mem-none vol-msg" role="status"></p></details>`;
       });
+      if (!L.length) { mount.innerHTML = ''; return; }   /* всё проверено — раздела нет (просьба автора 06.12.2026) */
       mount.innerHTML = `<details class="acct-card vol adm-lazy"${OPEN(mount)}><summary><h2>${esc(S.title)} <span class="mem-none">· ${L.length}</span></h2></summary><p class="mem-none">${esc(S.lead)}</p>${blocks.join('') || `<p class="mem-none">${esc(S.done)}</p>`}</details>`;
     };
     draw();

@@ -1080,7 +1080,8 @@ function volostRow(w, op, place, name, why, u) {
 function volostEdit(d, u) {
   const w = s(d.w, 80).replace(/^w:/, ''), to = s(d.to, 80).replace(/^w:/, ''), place = toV(s(d.place, 80));
   const op = d.op === 'remove' ? 'убрана' : d.op === 'add' ? 'добавлена' : d.op === 'move' ? 'move' : d.op === 'check' ? 'проверена' : '';   /* check — «Верно» в «Проверить волости 1909 г.» (04.12.2026): без грошей */
-  if (!/^[a-z0-9-]+$/.test(w) || !/^(v:[a-z0-9-]+|o:\d+)$/.test(place) || !op || (op === 'move' && !/^[a-z0-9-]+$/.test(to))) return { ok: false, err: 'data' };
+  /* храм (p:) — только «Верно»: он в волости своей деревни, переносить его нечего (06.12.2026) */
+  if (!/^[a-z0-9-]+$/.test(w) || !(/^(v:[a-z0-9-]+|o:\d+)$/.test(place) || (op === 'проверена' && /^p:[a-z0-9-]+$/.test(place))) || !op || (op === 'move' && !/^[a-z0-9-]+$/.test(to))) return { ok: false, err: 'data' };
   if (!canVolost(u.localId, w) || (op === 'move' && !canVolost(u.localId, to))) return { ok: false, err: 'forbidden' };
   if (op === 'убрана') {   /* убрать можно только пустую деревню: без дедича, записей, упоминаний в документах и воспоминаний (решение автора 01.12.2026); перенос — можно */
     const busy = placeBusy(place, s(d.place, 80));
