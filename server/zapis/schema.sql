@@ -106,3 +106,18 @@ BEGIN
     ON CONFLICT DO NOTHING;
   UPDATE fs_docs SET udalen = now(), versija = versija + 1, kto = w WHERE kol = k AND id = i AND udalen IS NULL;
 END $f$;
+
+-- Вложения писем (06.12.2026): Excel, Word, сжатые картинки. Содержимое — в базе (попадает в ночные копии).
+-- Ничего не удаляется. Видят — загрузивший и участники письма, к которому файл приложен (server/api/vlozhenija.py).
+CREATE TABLE IF NOT EXISTS vlozhenija (
+  id      text PRIMARY KEY,
+  uid     text NOT NULL,                          -- кто загрузил
+  imja    text NOT NULL,                          -- имя файла
+  tip     text NOT NULL,                          -- MIME
+  razmer  int  NOT NULL,
+  sha     text NOT NULL,
+  dannye  bytea NOT NULL,
+  sozdan  timestamptz NOT NULL DEFAULT now(),
+  udalen  timestamptz
+);
+CREATE INDEX IF NOT EXISTS vlozhenija_uid ON vlozhenija (uid, sozdan);

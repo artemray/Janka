@@ -196,9 +196,34 @@ async def nagrady(request):
     return JSONResponse(res, headers={'Cache-Control': 'no-store'})
 
 
+# ---------- вложения писем (06.12.2026): Excel, Word, сжатые картинки — server/api/vlozhenija.py ----------
+def vlozhenie_do(d):
+    import vlozhenija as VZ
+    with pool.connection() as con:
+        if d.get('op') == 'put': return VZ.put(con, d)
+        if d.get('op') == 'get': return VZ.get(con, d)
+    return {'ok': False, 'err': 'data'}
+
+
+async def vlozhenie(request):
+    try:
+        b = await request.body()
+        if len(b) > 7500000: return JSONResponse({'ok': False, 'err': 'big'}, status_code=413)
+        d = json.loads(b or b'{}')
+        if not isinstance(d, dict): raise ValueError
+    except ValueError:
+        return JSONResponse({'ok': False, 'err': 'data'}, status_code=400)
+    try: res = await run_in_threadpool(vlozhenie_do, d)
+    except Exception as e: res = {'ok': False, 'err': 'server', 'msg': str(e)[:200]}
+    if 'file' not in res: return JSONResponse(res, headers={'Cache-Control': 'no-store'})
+    from urllib.parse import quote
+    return Response(res['file'], media_type=res['type'], headers={'Cache-Control': 'private, no-store', 'X-Content-Type-Options': 'nosniff',
+                    'Content-Disposition': f"attachment; filename*=UTF-8''{quote(res['name'])}"})
+
+
 async def poisk_geo(request):
     return JSONResponse(await run_in_threadpool(PS.geo), headers={'Cache-Control': 'no-store'})
 
 
-app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove), Route('/api/poisk', poisk), Route('/api/poisk/geo', poisk_geo), Route('/api/vladenija', vladenija), Route('/api/tablica', tablica, methods=['POST']), Route('/api/csv', csv_file), Route('/api/nagrady', nagrady, methods=['POST']), Route('/api/janka', janka, methods=['POST'])],
+app = Starlette(routes=[Route('/api/list', sheet), Route('/api/zdorove', zdorove), Route('/api/poisk', poisk), Route('/api/poisk/geo', poisk_geo), Route('/api/vladenija', vladenija), Route('/api/vlozhenie', vlozhenie, methods=['POST']), Route('/api/tablica', tablica, methods=['POST']), Route('/api/csv', csv_file), Route('/api/nagrady', nagrady, methods=['POST']), Route('/api/janka', janka, methods=['POST'])],
                 middleware=[Middleware(GZipMiddleware, minimum_size=2000), Middleware(CORSMiddleware, allow_origins=['https://jankaby.com', 'https://www.jankaby.com', 'https://artemray.github.io', 'http://localhost:8765'], allow_methods=['GET', 'POST'])])

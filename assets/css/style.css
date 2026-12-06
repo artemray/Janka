@@ -927,7 +927,22 @@ dialog.priv::backdrop { background: rgba(35, 24, 8, .6); }
 .ml-reply { margin-top: 12px; display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; align-items: end; }
 .ml-reply textarea { width: 100%; box-sizing: border-box; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font: 14.5px/1.45 var(--serif); background: #fff; resize: vertical; }
 .ml-reply .al-main { width: auto; padding: 0 20px; }
-.ml-reply .al-msg { grid-column: 1 / -1; grid-row: 2; margin: 0; }
+.ml-reply .al-msg { grid-column: 1 / -1; grid-row: 3; margin: 0; }
+/* вложения писем (06.12.2026) */
+.ml-reply .pis-att { grid-column: 1 / -1; grid-row: 2; }
+.ml-reply .pis-att .al-msg { grid-row: auto; }
+.pis-att { margin: 4px 0 8px; font-size: 13px; }
+.pis-att-b { cursor: pointer; font-size: 14px; }
+.pis-att-h { display: block; color: var(--muted); margin-top: 2px; }
+.pis-att ul, .ml-files { list-style: none; margin: 6px 0 0; padding: 0; }
+.pis-att li { margin: 2px 0; } .pis-att li small { color: var(--muted); }
+.pis-att .pis-att-m:empty { display: none; }
+.ml-files { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.ml-files li { margin: 0; }
+.ml-img { display: block; padding: 0; border: 1px solid var(--line); border-radius: 8px; background: #fff; cursor: zoom-in; overflow: hidden; min-width: 90px; min-height: 60px; }
+.ml-img span { display: block; padding: 18px 10px; font-size: 12px; color: var(--muted); max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ml-img img { display: block; max-width: 260px; max-height: 200px; }
+.ml-doc small { color: var(--muted); }
 .pis-f { display: block; font-size: 13px; color: var(--muted); margin-bottom: 8px; }
 .pis-f input { display: block; width: 100%; box-sizing: border-box; margin-top: 3px; min-height: 38px; border: 1px solid var(--line); border-radius: 8px; padding: 0 10px; font: inherit; font-size: 15px; color: var(--ink); background: #fff; }
 @media (max-width: 799px) {

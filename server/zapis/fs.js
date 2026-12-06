@@ -43,14 +43,23 @@ module.exports = function (psql, lit, verifyIdToken) {
   const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
   const affected = (o, n) => [...new Set([...Object.keys(o), ...Object.keys(n)])].filter((k) => !same(o[k], n[k]));
   const STORY_KEYS = ['target', 'targetName', 'title', 'text', 'authorUid', 'authorName', 'status', 'createdAt', 'lang'];
-  const LETTER_KEYS = ['fromUid', 'fromName', 'toUid', 'toName', 'subject', 'thread', 'text', 'target', 'createdAt', 'read'];
+  const LETTER_KEYS = ['fromUid', 'fromName', 'toUid', 'toName', 'subject', 'thread', 'text', 'target', 'createdAt', 'read', 'files'];
+  /* вложения письма (06.12.2026): до 5 файлов, загруженных этим же человеком (таблица vlozhenija, server/api/vlozhenija.py) */
+  const filesOk = (a, f) => {
+    if (f === undefined) return true;
+    if (!Array.isArray(f) || f.length > 5 || !f.every((x) => x && typeof x === 'object' && !Array.isArray(x) && hasOnly(x, ['id', 'name', 'type', 'size'])
+      && str(x.id) && /^[A-Za-z0-9]{20}$/.test(x.id) && str(x.name) && x.name.length <= 120 && str(x.type) && x.type.length <= 100 && Number.isInteger(x.size))) return false;
+    if (!f.length) return true;
+    const own = psql(`SELECT count(*) FROM vlozhenija WHERE uid = ${lit(a.uid)} AND udalen IS NULL AND id IN (${f.map((x) => lit(x.id)).join(', ')});`).trim();
+    return +own === new Set(f.map((x) => x.id)).size;
+  };
 
   const rules = {
     /* флажки достижений человека (03.12.2026; раньше — только localStorage браузера): свой документ flagi/<UID> {list: [...]} */
     flagi: {
       read: (a, id) => signedIn(a) && a.uid === id,
-      create: (a, id, n) => signedIn(a) && a.uid === id && hasOnly(n, ['list']) && Array.isArray(n.list) && n.list.length <= 50 && n.list.every((x) => str(x) && x.length <= 40),
-      update: (a, id, r, n) => signedIn(a) && a.uid === id && hasOnly(n, ['list']) && Array.isArray(n.list) && n.list.length <= 50 && n.list.every((x) => str(x) && x.length <= 40),
+      create: (a, id, n) => signedIn(a) && a.uid === id && hasOnly(n, ['list']) && Array.isArray(n.list) && n.list.length <= 200 && n.list.every((x) => str(x) && x.length <= 40),
+      update: (a, id, r, n) => signedIn(a) && a.uid === id && hasOnly(n, ['list']) && Array.isArray(n.list) && n.list.length <= 200 && n.list.every((x) => str(x) && x.length <= 40),
       delete: () => false,
     },
     admins: { read: (a, id) => signedIn(a) && a.uid === id, create: () => false, update: () => false, delete: () => false },
@@ -70,7 +79,7 @@ module.exports = function (psql, lit, verifyIdToken) {
         && (!('subject' in n) || (str(n.subject) && n.subject.length <= 150)) && (!('thread' in n) || (str(n.thread) && n.thread.length <= 60))
         && n.fromUid === a.uid && str(n.toUid) && n.toUid.length > 0 && n.toUid.length <= 60 && n.toUid !== a.uid && n.read === false
         && isTs(n.createdAt) && n.createdAt.__ts === now && str(n.text) && n.text.length >= 2 && n.text.length <= 3000
-        && str(n.fromName) && n.fromName.length <= 80 && str(n.toName) && n.toName.length <= 80 && str(n.target) && n.target.length <= 120,
+        && str(n.fromName) && n.fromName.length <= 80 && str(n.toName) && n.toName.length <= 80 && str(n.target) && n.target.length <= 120 && filesOk(a, n.files),
       update: (a, id, r, n) => signedIn(a) && ((r.toUid === a.uid && hasOnly(Object.fromEntries(affected(r, n).map((k) => [k, 1])), ['read', 'trashT', 'goneT']))
         || (r.fromUid === a.uid && hasOnly(Object.fromEntries(affected(r, n).map((k) => [k, 1])), ['trashF', 'goneF']))),
       delete: (a, id, r) => signedIn(a) && (r.fromUid === a.uid || r.toUid === a.uid),

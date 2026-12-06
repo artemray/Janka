@@ -209,6 +209,14 @@ def fs(who, **kw):
 ST = {'__fs': 'serverTimestamp'}
 r = fs(A, op='add', col='letters', data={'fromUid': A, 'fromName': 'Проба', 'toUid': B, 'toName': 'Проба', 'subject': 'проба', 'text': 'Добрый день!', 'target': '', 'createdAt': ST, 'read': False})
 lid = r.get('id'); check('письмо: отправить', r, lid)
+# вложения (06.12.2026): свой файл — можно, чужой — отказ
+q("INSERT INTO vlozhenija (id, uid, imja, tip, razmer, sha, dannye) VALUES ('ProbaFajlA0000000001', " + lit(A) + ", 'proba.webp', 'image/webp', 4, 'x', '\\x52494646') ON CONFLICT DO NOTHING")
+q("INSERT INTO vlozhenija (id, uid, imja, tip, razmer, sha, dannye) VALUES ('ProbaFajlD0000000001', " + lit(D) + ", 'proba.docx', 'application/msword', 4, 'x', '\\x504b0304') ON CONFLICT DO NOTHING")
+F1 = {'id': 'ProbaFajlA0000000001', 'name': 'proba.webp', 'type': 'image/webp', 'size': 4}
+r = fs(A, op='add', col='letters', data={'fromUid': A, 'fromName': 'Проба', 'toUid': B, 'toName': 'Проба', 'subject': 'проба', 'text': 'С картинкой', 'target': '', 'createdAt': ST, 'read': False, 'files': [F1]})
+check('письмо: со своим вложением', r, r.get('id'))
+r = fs(A, op='add', col='letters', data={'fromUid': A, 'fromName': 'Проба', 'toUid': B, 'toName': 'Проба', 'subject': 'проба', 'text': 'С чужим', 'target': '', 'createdAt': ST, 'read': False, 'files': [dict(F1, id='ProbaFajlD0000000001')]})
+check('письмо: с чужим вложением — отказ', r, (r.get('error') or {}).get('code') == 'permission-denied')
 r = fs(B, op='query', col='letters', where=[['toUid', '==', B]]); check('письмо: входящие получателя', r, any(x['id'] == lid for x in r.get('docs', [])))
 r = fs(D, op='query', col='letters', where=[['toUid', '==', B]]); check('письмо: чужой не видит', r, not r.get('docs'))
 r = fs(B, op='update', col='letters', id=lid, data={'read': True}); check('письмо: прочитано', r, r.get('id') == lid)

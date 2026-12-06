@@ -1,11 +1,20 @@
 /* Почта: письма между участниками сайта (Firestore, коллекция letters; правила — firestore.rules).
    Адреса почты друг другу не раскрываются: получателю приходит уведомление от сервера (Apps Script, action notify).
-   Письмо: {fromUid, fromName, toUid, toName, subject, thread, text, target, createdAt, read}.
+   Письмо: {fromUid, fromName, toUid, toName, subject, thread, text, target, createdAt, read, files?}.
    Ветка = thread (id первого письма); у старых писем без темы и ветки — вся переписка с этим человеком.
    window.JankaWrite(uid, name) — окно «Написать» (карточка дедича); страница pochta.html (#mail) — ветки и письма;
    в шапке у «Почты» — число непрочитанных. */
 const L3 = (ru, be, en) => (LANG === 'be' ? be : LANG === 'en' ? en : ru);
 const S = {
+  att: L3('Прикрепить файл', 'Прымацаваць файл', 'Attach a file'),
+  attHint: L3('Excel, Word или картинка (скриншот, фото) — до 5 файлов, до 5 МБ каждый; картинки сжимаются сами.', 'Excel, Word або карцінка (скрыншот, фота) — да 5 файлаў, да 5 МБ кожны; карцінкі сціскаюцца самі.', 'Excel, Word or an image (screenshot, photo) — up to 5 files, 5 MB each; images are compressed automatically.'),
+  attUp: L3('загружается…', 'загружаецца…', 'uploading…'), attRm: L3('убрать', 'прыбраць', 'remove'),
+  attType: L3('Можно только Excel (.xlsx, .xls), Word (.docx, .doc) и картинки.', 'Можна толькі Excel (.xlsx, .xls), Word (.docx, .doc) і карцінкі.', 'Only Excel (.xlsx, .xls), Word (.docx, .doc) and images are allowed.'),
+  attBig: L3('Файл больше 5 МБ.', 'Файл большы за 5 МБ.', 'The file is larger than 5 MB.'),
+  attMax: L3('Не больше 5 файлов в письме.', 'Не больш за 5 файлаў у лісце.', 'No more than 5 files per letter.'),
+  attLimit: L3('На сегодня лимит файлов исчерпан — попробуйте завтра.', 'На сёння ліміт файлаў вычарпаны — паспрабуйце заўтра.', 'Today’s file limit is reached — try tomorrow.'),
+  attErr: L3('Файл не загрузился. Попробуйте ещё раз.', 'Файл не загрузіўся. Паспрабуйце яшчэ раз.', 'The file did not upload. Try again.'),
+  attWait: L3('Подождите, файлы ещё загружаются.', 'Пачакайце, файлы яшчэ загружаюцца.', 'Wait, files are still uploading.'),
   write: L3('Написать', 'Напісаць', 'Write'),
   to: L3('Письмо', 'Ліст', 'Letter to'),
   newL: L3('Новое письмо', 'Новы ліст', 'New letter'),
@@ -96,13 +105,96 @@ async function notify(u, toUid, subject) {
   } catch (e) { /* письмо уже на сайте; уведомление не дошло — не страшно */ }
 }
 /* отправка: новое письмо (thread пустой → ветка = id этого письма) или ответ в ветку */
-async function sendLetter(u, { toUid, toName, subject, thread, text, target }) {
+async function sendLetter(u, { toUid, toName, subject, thread, text, target, files }) {
   const data = { fromUid: u.uid, fromName: (u.displayName || '').slice(0, 80), toUid, toName: String(toName || '').slice(0, 80),
     subject: String(subject || '').slice(0, 150), text, target: target || '', createdAt: F.serverTimestamp(), read: false };
   if (thread) data.thread = thread;
+  if (files && files.length) data.files = files.map((x) => ({ id: x.id, name: x.name, type: x.type, size: x.size }));
   const ref = await F.addDoc(F.collection(db, 'letters'), data);
   notify(u, toUid, subject);
   return ref.id;
+}
+
+/* ---------- вложения (06.12.2026): Excel, Word, сжатые картинки — server/api/vlozhenija.py ----------
+   Файл загружается сразу при выборе (POST /api/vlozhenie, op put), в письмо уходит список {id, name, type, size}.
+   Видят файл только участники письма: сервер отдаёт его по входу (op get), открытой ссылки нет. */
+const VZ = 'https://api.jankaby.com/api/vlozhenie';
+const ATT_ACCEPT = '.xlsx,.xls,.docx,.doc,image/*';
+const DOC_EXT = /\.(xlsx|xls|docx|doc)$/i;
+const kb = (n) => (n >= 1048576 ? (n / 1048576).toFixed(1).replace('.', ',') + ' МБ' : Math.max(1, Math.round(n / 1024)) + ' КБ');
+/* картинка → WebP (или JPEG, если браузер не умеет WebP), не больше 1600 px по длинной стороне */
+async function shrink(file) {
+  const img = await new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = URL.createObjectURL(file); });
+  const k = Math.min(1, 1600 / Math.max(img.naturalWidth, img.naturalHeight));
+  const c = document.createElement('canvas'); c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
+  const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
+  URL.revokeObjectURL(img.src);
+  let b = await new Promise((ok) => c.toBlob(ok, 'image/webp', 0.82));
+  if (!b || b.type !== 'image/webp') b = await new Promise((ok) => c.toBlob(ok, 'image/jpeg', 0.85));
+  const base = (file.name || 'image').replace(/\.[^.]+$/, '') || 'image';
+  return { blob: b, name: base + (b.type === 'image/webp' ? '.webp' : '.jpg') };
+}
+const b64 = (blob) => new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(',')[1] || ''); r.onerror = no; r.readAsDataURL(blob); });
+async function upload(u, blob, name) {
+  const body = JSON.stringify({ op: 'put', token: await u.getIdToken(), name, b64: await b64(blob) });
+  const r = await fetch(VZ, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body });
+  return r.json();
+}
+async function fetchFile(id) {
+  const u = ctx && ctx.auth.currentUser; if (!u) throw new Error('auth');
+  const r = await fetch(VZ, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ op: 'get', id, token: await u.getIdToken() }) });
+  if (!r.ok || /json/.test(r.headers.get('Content-Type') || '')) throw new Error('get');
+  return r.blob();
+}
+/* блок «Прикрепить файл» в форме; возвращает { list(), busy() } */
+function attachBox(form, u) {
+  const box = form.querySelector('.pis-att'); if (!box) return { list: () => [], busy: () => false };
+  const L = [], ul = box.querySelector('ul'), inp = box.querySelector('input'), msg = box.querySelector('.pis-att-m');
+  const draw = () => { ul.innerHTML = L.map((x, i) => `<li>${x.up ? '⏳' : '📎'} <span>${esc(x.name)}</span> <small>${x.up ? esc(S.attUp) : kb(x.size)}</small>${x.up ? '' : ` <button type="button" class="linkbtn" data-rm="${i}">${esc(S.attRm)}</button>`}</li>`).join('');
+    ul.querySelectorAll('[data-rm]').forEach((b) => b.onclick = () => { L.splice(+b.dataset.rm, 1); draw(); }); };
+  inp.addEventListener('change', async () => {
+    msg.textContent = '';
+    for (const f of [...inp.files]) {
+      if (L.length >= 5) { msg.textContent = S.attMax; break; }
+      const img = /^image\//.test(f.type) && !/svg/.test(f.type), doc = DOC_EXT.test(f.name || '');
+      if (!img && !doc) { msg.textContent = S.attType; continue; }
+      const x = { name: f.name, up: true }; L.push(x); draw();
+      try {
+        let blob = f, name = f.name;
+        if (img) ({ blob, name } = await shrink(f));
+        if (blob.size > 5 * 1048576) throw Object.assign(new Error('big'), { err: 'big' });
+        const r = await upload(u, blob, name);
+        if (!r || !r.ok) throw Object.assign(new Error('up'), { err: r && r.err });
+        Object.assign(x, { id: r.id, name: r.name, type: r.type, size: r.size, up: false });
+      } catch (e) {
+        L.splice(L.indexOf(x), 1);
+        msg.textContent = e.err === 'big' ? S.attBig : e.err === 'type' ? S.attType : e.err === 'limit' ? S.attLimit : S.attErr;
+      }
+      draw();
+    }
+    inp.value = '';
+  });
+  return { list: () => L.filter((x) => x.id), busy: () => L.some((x) => x.up) };
+}
+const attHtml = () => `<div class="pis-att"><label class="linkbtn pis-att-b">📎 ${esc(S.att)}<input type="file" multiple accept="${ATT_ACCEPT}" hidden></label>
+  <small class="pis-att-h">${esc(S.attHint)}</small><ul></ul><p class="al-msg pis-att-m" role="status"></p></div>`;
+/* файлы письма: картинки — превью (по клику — во весь размер), документы — кнопка-скачивание */
+function filesHtml(l) {
+  const f = l.files || []; if (!f.length) return '';
+  return `<ul class="ml-files">${f.map((x) => /^image\//.test(x.type)
+    ? `<li><button type="button" class="ml-img" data-f="${esc(x.id)}" data-n="${esc(x.name)}" title="${esc(x.name)}"><span>${esc(x.name)}</span></button></li>`
+    : `<li><button type="button" class="linkbtn ml-doc" data-f="${esc(x.id)}" data-n="${esc(x.name)}">📎 ${esc(x.name)} <small>${kb(x.size || 0)}</small></button></li>`).join('')}</ul>`;
+}
+function bindFiles(root) {
+  root.querySelectorAll('.ml-img[data-f]').forEach(async (b) => {
+    try { const url = URL.createObjectURL(await fetchFile(b.dataset.f)); b.innerHTML = `<img src="${url}" alt="${esc(b.dataset.n)}">`; b.onclick = () => window.open(url, '_blank'); } catch (e) {}
+  });
+  root.querySelectorAll('.ml-doc[data-f]').forEach((b) => b.addEventListener('click', async () => {
+    b.disabled = true;
+    try { const url = URL.createObjectURL(await fetchFile(b.dataset.f)); const a = document.createElement('a'); a.href = url; a.download = b.dataset.n; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 60000); }
+    catch (e) { alert(S.attErr); }
+    b.disabled = false;
+  }));
 }
 
 /* окно «Написать» (из карточки дедича или «Новое письмо» на странице почты) */
@@ -121,6 +213,7 @@ function openWrite(toUid, toName, opts) {
         <datalist id="pis-people">${(opts.people || []).map((p) => `<option value="${esc(p.label)}">`).join('')}</datalist>` : ''}
       <label class="pis-f">${esc(S.subj)}<input name="s" maxlength="150" required placeholder="${esc(S.subjPh)}" value="${esc(opts.subj || '')}"></label>
       <textarea name="t" rows="7" maxlength="3000" required placeholder="${esc(opts.ph || S.ph)}"></textarea>
+      ${attHtml()}
       <p class="al-msg" role="status"></p>
       <div class="mem-btns"><button type="submit" class="al-main">${esc(S.send)}</button><button type="button" class="linkbtn" data-c>${esc(S.cancel)}</button></div></form>`}`;
   d.querySelector('.al-x').onclick = () => d.close();
@@ -128,9 +221,10 @@ function openWrite(toUid, toName, opts) {
   const f = d.querySelector('form'); if (!f) return;
   d.querySelector('[data-c]').onclick = () => d.close();
   (pickTo ? f.to : opts.subj ? f.t : f.s).focus();
+  const AT = attachBox(f, u);
   f.addEventListener('submit', async (ev) => {
     ev.preventDefault();
-    const t = f.t.value.trim(), s = f.s.value.trim(), msg = f.querySelector('.al-msg'), b = f.querySelector('.al-main');
+    const t = f.t.value.trim(), s = f.s.value.trim(), msg = f.querySelector('.al-msg:not(.pis-att-m)'), b = f.querySelector('.al-main');
     let to = toUid, name = toName;
     if (pickTo) {
       const tv = f.to.value.trim(), tg = /^@[A-Za-z][A-Za-z0-9_.]{1,29}$/.test(tv) ? tv.slice(1).toLowerCase() : '';
@@ -143,9 +237,10 @@ function openWrite(toUid, toName, opts) {
       to = p.uid; name = p.name;
     }
     if (t.length < 2 || !s) return;
+    if (AT.busy()) { msg.textContent = S.attWait; return; }
     b.disabled = true;
     try {
-      const id = await sendLetter(u, { toUid: to, toName: name, subject: s, text: t, target: pickTo ? '' : targetHere() });
+      const id = await sendLetter(u, { toUid: to, toName: name, subject: s, text: t, target: pickTo ? '' : targetHere(), files: AT.list() });
       if (opts.onSent) { d.close(); opts.onSent(id); return; }
       f.outerHTML = `<p class="al-msg ok">${esc(S.sent)} <a href="pochta.html?t=${encodeURIComponent(id)}">${esc(S.open)}</a></p>`;
     } catch (e) {
@@ -278,9 +373,9 @@ function thread(t) {
             <button type="button" class="linkbtn" data-rest>${esc(S.restore)}</button> <button type="button" class="linkbtn danger" data-del>${esc(S.forever)}</button>`
             : `<button type="button" class="linkbtn danger" data-del>${esc(S.del)}</button>`}</p>
         ${l.subject && l.subject !== t.subject ? `<p class="ml-s2">${esc(l.subject)}</p>` : ''}
-        <div class="pis-text">${paras(l.text)}</div></article>`).join('')}</div>
+        <div class="pis-text">${paras(l.text)}</div>${filesHtml(l)}</article>`).join('')}</div>
     ${M.filter === 'trash' ? '' : M.u.emailVerified ? `<form class="ml-reply"><textarea name="t" rows="4" maxlength="3000" required placeholder="${esc(S.replyPh)}"></textarea>
-      <p class="al-msg" role="status"></p><button type="submit" class="al-main">${esc(S.send)}</button></form>` : `<p class="al-msg">${esc(S.verify)}</p>`}`;
+      ${attHtml()}<p class="al-msg" role="status"></p><button type="submit" class="al-main">${esc(S.send)}</button></form>` : `<p class="al-msg">${esc(S.verify)}</p>`}`;
 }
 function bindThread(t) {
   const v = M.box.querySelector('.ml-view');
@@ -303,15 +398,17 @@ function bindThread(t) {
     redo(T ? forget : toTrash, t.letters);
   });
   const rt = v.querySelector('.ml-rest'); if (rt) rt.addEventListener('click', () => redo(unTrash, t.letters));
-  const f = v.querySelector('.ml-reply');
+  bindFiles(v);
+  const f = v.querySelector('.ml-reply'), AT = f ? attachBox(f, M.u) : null;
   if (f) f.addEventListener('submit', async (ev) => {
     ev.preventDefault();
     const text = f.t.value.trim(), b = f.querySelector('.al-main'); if (text.length < 2) return;
+    if (AT.busy()) { f.querySelector('.al-msg:not(.pis-att-m)').textContent = S.attWait; return; }
     b.disabled = true;
     try {
-      await sendLetter(M.u, { toUid: t.other, toName: t.otherName, subject: t.subject, thread: t.root, text, target: (t.letters.map((l) => l.target).filter(Boolean)[0]) || '' });
+      await sendLetter(M.u, { toUid: t.other, toName: t.otherName, subject: t.subject, thread: t.root, text, files: AT.list(), target: (t.letters.map((l) => l.target).filter(Boolean)[0]) || '' });
       await load(M.u); M.cur = (M.threads.find((x) => x.root === t.root) || {}).key || M.cur; render();
-    } catch (e) { f.querySelector('.al-msg').textContent = S.err; b.disabled = false; }
+    } catch (e) { f.querySelector('.al-msg:not(.pis-att-m)').textContent = S.err; b.disabled = false; }
   });
 }
 /* название места/храма письма (target p:/v:) */
